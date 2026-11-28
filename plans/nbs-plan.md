@@ -523,3 +523,25 @@ Known beforehand: runs 2–8 (run 7's jumps all between 0.53533606 and 0.5353360
 10⁻¹⁰ or less; run 8 finished at 15,468 flights with a window from a wide span). The risk I see: the windows are tiny,
 one per dense jump, so the band is given up only piecewise and the map may chase the chatter between them toward the
 cap (M1, M7). Not worked out.
+
+### Run 9, results (28 Nov 2026; `runs/nbs/nbs9.mjs`, outputs `runs/nbs/nbs-run9.txt`, `nbs9-*.json`, `run9-*.log`)
+
+- **M1 KILLED.** Two rails at S = 16 hit the cap (200,002 flights, 24,736 jumps, 21,211 pieces, 80 minutes); at S = 64
+  they finished at 15,361 flights. The risk named in the plan came true at S = 16: each window is a jump's own, about
+  10⁻⁹ rad wide inside the band, so the band is given up one jump at a time while the map keeps splitting the chatter
+  between windows (the last spans 1.3·10⁻¹² rad). At S = 64 a jump found from a wide span far from the band was given
+  up with a radius set by its sparse neighbours, 0.0119 rad (0.5294–0.5413), which swallowed the band whole.
+- **M2 not killed** in its letter: S = 16's one window left is 9.9·10⁻⁹ rad, all inside 0.5352–0.5356. But that map
+  was capped, so the windows are what was given up before the cap, not the map's answer.
+- **M3 KILLED.** Of PEB run 5's 108 jumps outside the windows, 46 were found; the 62 missed run from 0.538 to 6.19 rad,
+  the parts the capped S = 16 map never reached (jumps are found left to right).
+- **M4, M5 not killed.** The cut unchanged: 137 jumps, nothing given up, 9,149 flights at S = 16 (8,954 at S = 64);
+  151 of 151 wide pieces held (worst 5.6·10⁻⁹), 222 of 222 on the cut.
+- **M6 KILLED.** Outside both windows S = 16's jumps hold all 102 of S = 64's, but S = 64 holds 103 of S = 16's 184,
+  and flights differ by a factor 13 (0.077). **M7 KILLED** (200,002 against 18,484).
+
+So a radius set by the place is sharp enough inside the band (10⁻⁹ rad, against run 8's 0.0625) but too sharp to stop
+the map: given up a jump at a time, the chatter between the windows never ends. Where the jumps are sparse the same rule
+gives a radius of hundredths of a radian, coarser than run 8's. Neither failure is the bridge's: both are where the
+window's edge is set. Not run: a window that, once given up, joins the windows within its radius into one span and
+stops splitting between them.
