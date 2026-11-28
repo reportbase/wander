@@ -1,0 +1,11 @@
+cut16: flights 9149, capped false, 137 jumps, 348 pieces, unmapped 0 windows, 0.000e+0 rad: ; longest shot 17 events, chatter flights 0
+cut64: flights 8954, capped false, 137 jumps, 378 pieces, unmapped 0 windows, 0.000e+0 rad: ; longest shot 17 events, chatter flights 0
+tworail16: flights 15468, capped false, 266 jumps, 620 pieces, unmapped 1 windows, 6.252e-2 rad: 0.5040783..0.5665938; longest shot 599914 events, chatter flights 47
+tworail64: flights 15363, capped false, 274 jumps, 660 pieces, unmapped 1 windows, 1.343e-2 rad: 0.5286220..0.5420501; longest shot 599923 events, chatter flights 53
+I1 not killed
+I2 KILLED (two rails unmapped 6.252e-2 rad, 0.6% inside 0.5352–0.5356)
+I3 not killed (PEB jumps outside unmapped 100, found 100; missed at -)
+I4 not killed (cut 137 jumps, unmapped 0.00e+0, flights 9149 against 9149)
+I5 not killed (294/294, worst 5.61e-9; cut 222/222)
+I6 not killed (outside both windows: 16 in 64 166/166, 64 in 16 167/167; flights 0.993)
+I7 not killed (two rails 15468 against 4 × 4,621 = 18,484)

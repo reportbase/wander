@@ -1,0 +1,27 @@
+stations 17, x -3.0 to 5.0, gradient -21.9 to 167.5 E
+  -3.00    167.48  ±22.89 (total ±29.19)
+  -2.50    133.50  ±16.91 (total ±24.76)
+  -2.00    135.25  ±18.50 (total ±25.80)
+  -1.50    145.19  ±14.84 (total ±24.69)
+  -1.00     58.20  ±28.24 (total ±33.59)
+  -0.50     42.17  ±14.36 (total ±23.00)
+  +0.00      0.00  ±0.00 (total ±18.83)
+  +0.50     47.04  ±12.44 (total ±23.24)
+  +1.00    -21.92  ±19.63 (total ±28.01)
+  +1.50     68.55  ±13.25 (total ±22.40)
+  +2.00     79.97  ±19.60 (total ±26.62)
+  +2.50    165.92  ±11.95 (total ±25.98)
+  +3.00    101.11  ±18.26 (total ±25.70)
+  +3.50    155.06  ±16.05 (total ±25.11)
+  +4.00    105.31  ±22.18 (total ±28.65)
+  +4.50     78.15  ±15.15 (total ±24.72)
+  +5.00    111.53  ±21.54 (total ±28.10)
+total       J1 point line   : x0 +0.395 ± 0.138, depth 2.019 ± 0.389 m, A 472.1, c +115.0; chi2 23.4 on 13 (1.80); zero crossings -1.62, +2.41
+total       J1' sensor pair : x0 +0.396 ± 0.139, depth 2.639 ± 0.388 m, A -504.3, c +115.9; chi2 23.8 on 13 (1.83); zero crossings -2.70, +3.49
+J3: depth moves by 0.00025764954924500927
+J1 not killed (z 2.019 ± 0.389)
+J2 not killed (1.80)
+J3 KILLED
+J4 not killed (crossings -1.62, +2.41; stations -3.0 to 5.0)
+J1' KILLED (D1 2.639 ± 0.388 against 2.0; x0 +0.396 ± 0.139 against +0.53; chi2/dof 1.83)
+post hoc J3, tight tolerances: depth moves by 1.5139272058206643e-08

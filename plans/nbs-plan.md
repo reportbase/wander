@@ -480,3 +480,25 @@ parts outside the windows, as before. Everything else is run 7's.
 Known beforehand: runs 2–7 (run 7's 24,645 jumps of two rails all between 0.53533606 and 0.53533608; spans there were
 cut from spans as wide as 0.098 rad, so a jump's r may be as large as 10⁻²). The risk I see: a jump found early, by a
 wide span, keeps a wide r, and once its right side fills it may give up a window as wide as run 6's (I2). Not worked out.
+
+### Run 8 (28 Nov 2026; `runs/nbs/nbs8.mjs`, outputs `runs/nbs/nbs8-{cut,tworail}-{16,64}.json`, `nbs-run8.txt`, logs `run8-*.log`)
+
+The cut is unchanged to the flight (9,149 and 8,954, 137 jumps, nothing unmapped). Both two-rail maps finish: 15,468 and
+15,363 flights, 266 and 274 jumps, 620 and 660 pieces, about 50 s each (run 7 capped at 200,000 after 80 minutes). Each
+gives up one window: 0.5040783–0.5665938 (6.25·10⁻² rad) at S = 16, 0.5286220–0.5420501 (1.34·10⁻²) at S = 64.
+
+- **I1 not killed**: both finish under the cap.
+- **I2 KILLED**: 6.25·10⁻² rad given up at S = 16, 0.6% of it in 0.5352–0.5356.
+- **I3 not killed**: all 100 of PEB run 5's jumps outside the window found.
+- **I4 not killed**: the cut as before.
+- **I5 not killed**: 294 of 294 wide pieces held (worst 5.6·10⁻⁹); the cut 222 of 222.
+- **I6 not killed**: outside both windows 166 of 166 and 167 of 167 jumps shared; flights 0.993.
+- **I7 not killed**: 15,468 flights against 18,484.
+
+**What it shows.** Counting again later does what run 7's count could not: once a place's right side has been looked at,
+its count is taken, and the chattering band is given up early, so the map finishes at 3.3 times the 1,024-aim scan's
+flights, finds every jump outside the window, and holds every wide piece. What is killed is the window's width, the
+risk the plan named: a jump keeps the radius of the span that found it. A window of 2r = 0.0625 rad means r = 0.031, the
+eighth of a span 0.25 rad wide, so the window took in the band's sparse neighbours with it. At S = 64 the starting spans
+are a quarter as wide and the window about a fifth (0.21). A radius set by the place, for example the
+distance to the 33rd jump on its thinner side, would end the dependence on S; not run.

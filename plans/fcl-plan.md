@@ -1095,3 +1095,32 @@ So one prediction more, committed now:
   and constant free, gives D₁ within 2 errors of 2.0 m (1.5 m to the centre plus 0.5 m to the lower sensor) and within
   25% of it, and its place within 2 errors of 0.53 m. The ground's rise along the line (about 0.19 m at the tunnel by the
   paper) and the walls are left out of the model; a miss is to be said as theirs only if shown.
+
+### Run 13 (`runs/fcl/fcl13.py`, output `runs/fcl/fcl13-run.txt`), 28 November: J1′ killed by its 25% clause, J3 by my set-up
+
+Data: Source Data Fig. 3 (`41586_2021_4315_MOESM4_ESM.xlsx`, sha256 `d17b73b6…94aadc`, not committed), sheet Figure3a:
+17 stations from −3.0 to +5.0 m, gradient −21.9 to 167.5 E. Found on reading: the values are referenced to the station at
+0 m (its value and its statistical error are both 0), so the constant c carries that, and the fit uses the total errors
+(18.8 to 33.6 E), the statistical ones being 0 there.
+
+| model | place x₀ | depth | χ² on 13 | zero crossings |
+| --- | --- | --- | --- | --- |
+| a line seen from one point | +0.395 ± 0.138 m | z = 2.02 ± 0.39 m | 23.4 (1.80) | −1.62, +2.41 |
+| a line seen by the sensor pair (b = 1 m) | +0.396 ± 0.139 m | D₁ = 2.64 ± 0.39 m | 23.8 (1.83) | −2.70, +3.49 |
+
+- **J1 not killed**: z = 2.02 ± 0.39 m, inside 1.89–2.09 and 1.5% from 1.99. Not a pass worth counting: the reference was
+  the paper's inference and the distance the wrong one (the note above).
+- **J2 not killed**: χ² per degree of freedom 1.80.
+- **J3 KILLED by my set-up**: 7× the values moved z by 2.6·10⁻⁴ m. The fit stopped at its default tolerance from an
+  unscaled start. Post hoc, with tolerances at 10⁻¹⁵ and the amplitude started at 7×, z moved by 1.5·10⁻⁸ m.
+- **J4 not killed**: both crossings inside the stations' span.
+- **J1′ KILLED**: D₁ = 2.64 ± 0.39 m against the plans' 2.0 m, 1.65 errors off (inside 2) but 32% off (outside 25%). The
+  place, +0.40 ± 0.14 m against +0.53, holds.
+
+**What it says.** On the second measured site the gradient's form holds (one line, a flat constant, χ²/dof 1.8, with
+no density and no G). Its depth is right to within its errors but 32% long against the building plans, and the errors
+are 15%, which 17 stations at 20–30 E on a signal of about 150 E allow. The model leaves out three things that go the
+same way: the ground rising toward the tunnel (about 0.19 m), the tunnel's size (2.05 m square at 1.5 m is far from a
+line), and the walls past both ends. Their effects were not computed, so the 32% is not laid to them. With Březno
+(15.6 ± 1.4 m against 16.75, run 11) the rule now has two measured sites, one 7% short, one 32% long, both within two
+errors.
