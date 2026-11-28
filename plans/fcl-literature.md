@@ -55,3 +55,17 @@ is known independently. None meets all three. The nearest:
 - Lanzarote's Cueva de Los Naturalistas (gravity with a laser-scanned tube): no data release found; would need the authors.
 - Figures only or paywalled: Liverpool's Williamson tunnels, Lavrion, the Nevada test-site tunnels; USGS ScienceBase
   microgravity releases are volcanic or aquifer surveys, no voids; textbook profiles are synthetic.
+
+## A second clean site for the depth rule: a search (28 Nov 2026; Tom: "1 2 3")
+
+A fresh agent searched, without computing anything, for open tabulated gravity across one buried body of independently
+known depth: Zenodo, figshare, Mendeley, USGS, the theses and open journals.
+
+**None found.** The nearest leads:
+- **Technos's Wakulla Springs test line** (diver-mapped conduits, ceilings 210 and 257 ft) and the **Woodville Karst Plain
+  conduit** (about 50 ft deep). Both are in the Florida Geological Survey's 2006 microgravity report, as figures only.
+- **Chromčák et al. 2016**, a known cellar in Senec (Contrib. Geophys. Geod. 46(1)). A grid survey, and its PDF could not
+  be opened.
+
+Not found open with tables: the Lavrion tunnels and the Williamson tunnels. Asking the authors (Technos, Pašteka's
+group, Blecha and Mašín) is the next step. §7's item (3) stays open.

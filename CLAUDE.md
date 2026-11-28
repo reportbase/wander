@@ -631,6 +631,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Lorentzian fits give J, the CH₂/CH₃ total (1.2%) and the multiplet shares (within 6%); the matrix pencil as built fails
   (killed by my method). In *Reads and Writes* §7 and essay 33 §16 (R1275).
   SEP run 4 (`runs/sep/sep4.py`, post hoc `sep4-posthoc.py`; SPN R1279; Tom: "1"): which noise keeps the difficulty to the hyperbolic distance alone: counted noise exactly (draws binned); even-frequency channels 20–29% off; channels even in the turn about i keep its turns exactly and nearby pairs to 0.6–4% (T4 killed by my bound), T2 by its letter. Not in any paper.
+  BNT run 2 (`runs/bnt/weihs.py <unzipped dir> run`, 28 Nov; SPN R1292; Tom: "1 2 3"): Weihs's raw time tags (Zenodo
+  7185335, not committed; sha256s in the plan): binomial scatter, no heavy tail (Q4, Q5 not killed); the bias scan's
+  shape test not made (flat-topped, offset, the settings half a period apart: Q1–Q3 killed by my set-up).
   BNT (`plans/bnt-plan.md` + `runs/bnt/bnt.py`, 28 Nov; SPN R1291; Tom: "Merge, then run the test that can fail"): Weihs
   1998's CHSH counts (Gill, arXiv:2209.00702, App. E). The draft's linear (Cauchy) share killed at 30 σ (S = 2.728
   ± 0.024); Born's half-slope share reaches it. P1 (one visibility) and P3 (coincidence marginals, the detection
@@ -674,6 +677,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the spacing and one width held, failing below d ≈ 1.4; the counting bound killed by the lines' shape (not Lorentzians);
   run 4's claim untested on data. `separate.html` and its `demos.html` card.
   R1277 (27 Nov; Tom: "add it to the papers and merge"): SEP sorted by reads and writes in *Reads and Writes* §7 and essay 33 §16: place and width the standpoint (J a read), the area paint (2 : 3 a count, the payload's), noise an amount breaking the invariance, the total kept, a measured line a chain of reads (natural + the magnet's) so one pole a line fails, the spectrometer's filter a write read as a record. Claude's reading, not ruled.
+  NBS run 7 (`runs/nbs/nbs7.mjs`, as run 4; SPN R1293; Tom: "1 2 3"): the count about a place, w/8 each side, both
+  sides over 32; never fired on two rails (spans opened left first, the right side empty), both maps capped, H1, H3, H6,
+  H7 killed by my rule; the cut unchanged. A place's count must wait for both sides opened; not run.
   NBS run 6 (`runs/nbs/nbs6.mjs`, as run 4; SPN R1284; Tom: "Run 6"): the 65 jumps nearest the new one given up when narrower than its span's eighth; both maps finish, the cut unchanged, G2 killed by my rule: the jumps are found left to right, so the window (the last 65) slid out of the band over the sparse jumps past it (1.46·10⁻² rad, 1.8% in the band).
   NBS run 5 (`runs/nbs/nbs5.mjs`, as run 4; SPN R1283; Tom: "Merge, then run 5"): only the smallest busy span given up;
   every number run 4's, F2 killed by my rule: B′'s spans end at jumps, so a cluster always sits at a span's edge and no
