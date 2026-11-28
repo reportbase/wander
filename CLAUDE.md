@@ -680,7 +680,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   FCL run 13 (`runs/fcl/fcl13.py`, 28 Nov; SPN R1296; Tom: "Merge than 1 2 3"): the depth rule on a measured gravity gradient
   (Stray et al. 2022's Birmingham tunnel, Source Data Fig. 3, not committed): a sensor pair's zero crossings at ±√(D₁D₂);
   the independent depth from the authors' site model (`Physics_tunnel_model.nb`, read by byte ranges from their 6 GB zip,
-  its offsets shifted 191,173,323 bytes). The line fits (1.8/dof), D₁ 2.64 ± 0.39 m against 2.0 (J1′ killed by its 25%).
+  its offsets shifted 191,173,323 bytes). The line fits (1.8/dof); run 13 reported D₁ 2.64 (J1′ killed), but that was the mirror solution D₁ < 0 taken as |D₁| (my
+  code; the model is unchanged under D₁ ↦ −D₁ − b): held positive D₁ = 1.64 ± 0.39 m against 2.0, J1′ not killed (SPN R1297). Run 14
+  (`runs/fcl/fcl14.py`): the tunnel alone reads 2.11 m (a box reads nearly as a line), the authors' site model 1.82 m (the walls
+  and ground 14% shallower), the data within half an error of the model. Hold a fitted depth's sign, not its absolute value.
   NBS run 8 (`runs/nbs/nbs8.mjs`, as run 7; SPN R1295): the count taken again every 64 jumps; two rails finish (15,468
   flights, every jump outside found, every wide piece held), I2 killed by the window's width (6.25·10⁻² rad, a 0.25 rad
   span's radius kept). BNT run 3 (`runs/bnt/locus.py <dir>`, post hoc `locus-posthoc.py`; SPN R1294): the map-free locus
