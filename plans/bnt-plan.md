@@ -189,3 +189,70 @@ apart, so the circle and the diamond cannot be told apart. Not run.
 - On the raw time tags the counts scatter as binomial at 0.25 and 1 s, with no heavy tail (kurtosis about 0, no block
   past 4σ). So nothing of a Cauchy is in the outcome frequencies, as the re-read said.
 - At 4 s the variance is 1.32: a slow drift of the share (the source or the alignment), more than counting.
+
+### Run 3, predictions (28 Nov 2026; committed before any outcome statistic of the new folders was computed)
+
+Tom: "Merge than 1 2 3", the first being run 2's proposed test free of the map. A file of a scan holds all four setting
+pairs at one bias, so each file gives, for one side's switch and the other side's setting held, a point
+(E(s = 0), E(s = 1)). The bias need not be known: under either rule both coordinates are functions of one phase θ (the
+bias's angle, through an unknown monotone map), so the points of a scan lie on one closed curve whatever the map:
+- **Born (the read's share):** x = v₀ cos θ, y = v₁ cos(θ + δ), an ellipse centred at 0;
+- **the linear share:** x = v₀ T(θ), y = v₁ T(θ + δ), a parallelogram centred at 0.
+
+Each is fitted with v₀, v₁, δ free and θ free for every point (an orthogonal fit, binomial errors on both coordinates,
+θ on a grid of 3,600 and refined), n − 3 degrees of freedom. A locus is **void** when the fitted |sin δ| < 0.5 under the
+ellipse (the two settings nearly 0 or half a period apart, where ellipse and parallelogram both shrink to a line), or
+when it has fewer than 10 points.
+
+**What I looked at before writing this.** The headers (parameters only) and the switch bits, which are settings: the
+folders `scanblue` (71 files, Alice's bias swept), `scanred` (102 files on both sides, Bob's swept, some with Alice's
+bias moved), `sinered` (48), `sineblue` (44), `wignerscanalice` (27, Alice's swept); every one has both switches
+working (about half the detections on each setting). Known beforehand: run 2's scanblue fit put both switches at about
+175° (so its loci are likely void) and its correlations between −0.92 and +0.33.
+
+Four loci a folder (each side's switch, at each of the other side's settings), up to 20 in all.
+- **R1 (some are not void).** At least 4 loci are not void.
+- **R2 (the ellipse fits).** On every non-void locus the ellipse's χ²/dof ≤ 3.
+- **R3 (the parallelogram does not).** On every non-void locus the parallelogram's χ² exceeds the ellipse's by at least
+  25, and summed over them by at least 200.
+- **R4 (no offset).** Freeing a centre (c_x, c_y) for the ellipse moves it by under 0.05 in each coordinate on every
+  non-void locus (Born's E is centred; a shifted centre is the source or the modulator, and is to be said).
+
+If R1 fails the test is not made, and that is to be said. If the ellipse fails as well (R2), neither rule's shape fits
+and the cause is to be sought in the apparatus (visibility changing with the bias), not fixed.
+
+### Run 3 (28 Nov 2026; `runs/bnt/locus.py <dir>`, output `runs/bnt/run3.txt`; post hoc `runs/bnt/locus-posthoc.py`, `run3-posthoc.txt`)
+
+292 files over the five folders, every one with a coincidence peak. Of the 20 loci 8 are void: scanblue's four
+(|sin δ| 0.04–0.05, the settings half a period apart, as run 2 found), two of scanred's (0.45, 0.49) and two of
+wignerscanalice's (0.17, 0.20).
+
+| folder (files) | non-void loci | ellipse χ²/dof | parallelogram χ²/dof | parallelogram less ellipse |
+| --- | --- | --- | --- | --- |
+| scanred (102) | 2 | 12.1, 12.9 | 9.3, 10.0 | −279, −292 |
+| sinered (48) | 4 | 45–53 | 20–29 | −734 to −1,393 |
+| sineblue (44) | 4 | 63–76 | 34–38 | −1,112 to −1,652 |
+| wignerscanalice (27) | 2 | 2.41, 2.21 | 2.92, 2.51 | +12, +7 |
+
+Summed over the 12: ellipse 22,692, parallelogram 12,075.
+
+- **R1 not killed**: 12 loci not void.
+- **R2 KILLED**: the ellipse's χ²/dof is under 3 only on wignerscanalice's two.
+- **R3 KILLED**: the parallelogram fits *better* on 10 of the 12, by 10,618 summed; where the ellipse wins (wignerscanalice)
+  it is by 12 and 7, not 25.
+- **R4 KILLED**: the freed centre moves past 0.05 on several loci (sinered up to 0.06, wignerscanalice 0.13–0.18, and one
+  fit off to −4, a fit that failed).
+
+**Why, post hoc (the four correlations of each sine-scan file, `run3-posthoc.txt`).** The premise "the points of a scan
+lie on one closed curve" fails in these folders. The sine scans' headers say the red side was modulated "each with an
+alternating offset on red", and in 7 of sinered's 48 files and 6 of sineblue's 44 all four correlations sit near zero
+(the sum of the four |E| down to 0.43, against up to 2.76 in the others). Those points lie inside both curves. A thin
+parallelogram (δ near 130° or 230°, as fitted) passes closer to the middle than an ellipse of the same three numbers, so
+it wins by geometry. Both still miss by 20 to 76 times the counting error. Other faults of my set-up, seen in the table:
+- the fits were not bounded at v ≤ 1, and on the near-void loci the ellipse ran to v of 7 to 8;
+- the folders' files were taken as one sweep, where scanred mixes runs at two fixed biases on the other side.
+
+So **Q1–Q3 of run 2 and R2–R4 here are killed by my set-up, and the shape test is still not made.** It needs a scan in
+which one side's two settings stay a fixed rotation apart while the other side is swept, every file in one
+configuration, and a visibility that holds across the sweep. None of these five folders was taken for that. **Run 1's P2
+stands**: on the CHSH counts the linear share fails whatever the visibility, and that needs no map.

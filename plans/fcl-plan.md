@@ -1046,3 +1046,81 @@ order as I wrote above the Runs line: a cone with its apex at the place and roun
 So the likeness holds in place and in parallax, and stops at the lay. Classical throughout: the column; depth from a
 gradient (used in geophysics as Euler deconvolution, from memory, not opened); the quadrupole's 3(a/d)². Not a
 mechanism and not new physics; a pull is not a read.
+
+## Run 13, planned 28 November: the depth rule on a measured gradient (Tom: "Merge than 1 2 3", the third)
+
+Item (3) has one measured site (Březno, run 11). The second-site searches (`plans/fcl-literature.md`) found no open table
+of g over a body of known depth; the nearest open data is a gradient: **Stray et al. 2022**, *Nature* 602, 590–594
+(doi:10.1038/s41586-021-04315-3, CC BY 4.0), a quantum gravity gradiometer over a utility tunnel on the Birmingham
+campus, Source Data for Fig. 3 (sheet "Figure3a": 17 stations 0.5 m apart over 8.5 m, with uncertainties). The target,
+by the search's reading of the paper: a concrete tunnel 2 m × 2 m inside, walls about 0.2 m, its top about 0.89 m down.
+Not looked at before writing this: the spreadsheet's numbers.
+
+**The rule restated for the gradient.** A line of mass per length λ at depth z below a level line gives, at the surface,
+g = 2Gλ·z/(x² + z²), and its vertical gradient ∂g/∂h = 2Gλ·(x² − z²)/(x² + z²)². It is zero at x = ±z: the
+half-distance between the two zero crossings is the depth, with no density and no G. Its centre over its side extrema
+(at x = ±√3·z) is −8. This is the classical half-width rule moved to the gradient; it is the stage's Cauchy's derivative
+in height, as the pull's is the Cauchy.
+
+Fit: (x² − z²)/(x² + z²)², place x₀, amplitude A and a constant c free, least squares on the stated errors.
+- **J1 (the depth).** The fitted z lies within 2 errors of the built centre depth, taken as 1.89–2.09 m (top 0.89 m; a
+  2 m interior plus walls of 0.2 m puts the outer centre at 2.09, the inside's at 1.89), and within 25% of 1.99 m.
+- **J2 (the line fits).** χ² per degree of freedom ≤ 2.
+- **J3 (no amount).** All values × 7 move z by under 10⁻⁶ m.
+- **J4 (the shape).** The fitted curve's two zero crossings both lie inside the stations' span (so the depth is read,
+  not extrapolated).
+
+Known beforehand: the paper's own inferred centre 1.89 (−0.59/+2.3) m, its errors 15–30 E on a signal of about 150 E,
+and that the line covers only about ±2 depths. The box is not a line: a square 2.4 m outside at 2 m is shallow for its
+size, so the line's z may come out biased, and that is a kill of J1, said as a kill.
+
+**Found before the fit (28 Nov; the spreadsheet's gradient values not yet read).** Two faults in the predictions above, found
+reading the paper and the authors' code archive (edata.bham.ac.uk/740, `QuantumSensingForGravityCartographyDataCode_1.zip`,
+read by byte ranges; its central directory sits 191,173,323 bytes past where the file's length puts it, so every offset was
+shifted by that amount; `Physics_tunnel_model.nb` sha256 `9c80648f…de59b70`):
+- **The 0.89 m is not independent.** The paper's "top of the tunnel at approximately 0.89 m" is its gravity inference's
+  centre (1.89 m) less half the tunnel's height. The independent depth is the site model the authors built from the
+  building plans and checked by ground-penetrating radar, "AgreedModelParameters" in that notebook: the tunnel's centre
+  0.53 m along the line and 1.5 m below ground, 2.05 m by 2.02 m outside. Nearby walls in the same model (0.35 m thick at
+  x = −5.16 m, 5 m deep; 0.4 m at x = 6.75 m, 10.83 m deep) lie past the line's ends.
+- **The instrument is not at the surface.** The model takes the lower sensor 0.5 m above ground and the baseline 1.0 m,
+  and the measured gradient is (g(lower) − g(upper))/baseline. For a line at distances D₁ (to the lower sensor) and
+  D₂ = D₁ + b (the upper), that difference is zero where x² = D₁·D₂: **the zero crossings sit at ± the geometric mean of
+  the two sensors' distances**, not at ±D. With the agreed model, D₁ = 2.0 m, D₂ = 3.0 m, and the crossings are at
+  ±√6 = ±2.45 m about the tunnel. J1 as written (1.89–2.09 m from the surface) was set against the wrong distance and
+  the wrong source; it is scored as written all the same.
+
+So one prediction more, committed now:
+- **J1′ (the depth, the instrument placed).** The model D₁/(x² + D₁²) − D₂/(x² + D₂²) with D₂ = D₁ + 1.0 m, place, amplitude
+  and constant free, gives D₁ within 2 errors of 2.0 m (1.5 m to the centre plus 0.5 m to the lower sensor) and within
+  25% of it, and its place within 2 errors of 0.53 m. The ground's rise along the line (about 0.19 m at the tunnel by the
+  paper) and the walls are left out of the model; a miss is to be said as theirs only if shown.
+
+### Run 13 (`runs/fcl/fcl13.py`, output `runs/fcl/fcl13-run.txt`), 28 November: J1′ killed by its 25% clause, J3 by my set-up
+
+Data: Source Data Fig. 3 (`41586_2021_4315_MOESM4_ESM.xlsx`, sha256 `d17b73b6…94aadc`, not committed), sheet Figure3a:
+17 stations from −3.0 to +5.0 m, gradient −21.9 to 167.5 E. Found on reading: the values are referenced to the station at
+0 m (its value and its statistical error are both 0), so the constant c carries that, and the fit uses the total errors
+(18.8 to 33.6 E), the statistical ones being 0 there.
+
+| model | place x₀ | depth | χ² on 13 | zero crossings |
+| --- | --- | --- | --- | --- |
+| a line seen from one point | +0.395 ± 0.138 m | z = 2.02 ± 0.39 m | 23.4 (1.80) | −1.62, +2.41 |
+| a line seen by the sensor pair (b = 1 m) | +0.396 ± 0.139 m | D₁ = 2.64 ± 0.39 m | 23.8 (1.83) | −2.70, +3.49 |
+
+- **J1 not killed**: z = 2.02 ± 0.39 m, inside 1.89–2.09 and 1.5% from 1.99. Not a pass worth counting: the reference was
+  the paper's inference and the distance the wrong one (the note above).
+- **J2 not killed**: χ² per degree of freedom 1.80.
+- **J3 KILLED by my set-up**: 7× the values moved z by 2.6·10⁻⁴ m. The fit stopped at its default tolerance from an
+  unscaled start. Post hoc, with tolerances at 10⁻¹⁵ and the amplitude started at 7×, z moved by 1.5·10⁻⁸ m.
+- **J4 not killed**: both crossings inside the stations' span.
+- **J1′ KILLED**: D₁ = 2.64 ± 0.39 m against the plans' 2.0 m, 1.65 errors off (inside 2) but 32% off (outside 25%). The
+  place, +0.40 ± 0.14 m against +0.53, holds.
+
+**What it says.** On the second measured site the gradient's form holds (one line, a flat constant, χ²/dof 1.8, with
+no density and no G). Its depth is right to within its errors but 32% long against the building plans, and the errors
+are 15%, which 17 stations at 20–30 E on a signal of about 150 E allow. The model leaves out three things that go the
+same way: the ground rising toward the tunnel (about 0.19 m), the tunnel's size (2.05 m square at 1.5 m is far from a
+line), and the walls past both ends. Their effects were not computed, so the 32% is not laid to them. With Březno
+(15.6 ± 1.4 m against 16.75, run 11) the rule now has two measured sites, one 7% short, one 32% long, both within two
+errors.

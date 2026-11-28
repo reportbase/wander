@@ -677,6 +677,15 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the spacing and one width held, failing below d ≈ 1.4; the counting bound killed by the lines' shape (not Lorentzians);
   run 4's claim untested on data. `separate.html` and its `demos.html` card.
   R1277 (27 Nov; Tom: "add it to the papers and merge"): SEP sorted by reads and writes in *Reads and Writes* §7 and essay 33 §16: place and width the standpoint (J a read), the area paint (2 : 3 a count, the payload's), noise an amount breaking the invariance, the total kept, a measured line a chain of reads (natural + the magnet's) so one pole a line fails, the spectrometer's filter a write read as a record. Claude's reading, not ruled.
+  FCL run 13 (`runs/fcl/fcl13.py`, 28 Nov; SPN R1296; Tom: "Merge than 1 2 3"): the depth rule on a measured gravity gradient
+  (Stray et al. 2022's Birmingham tunnel, Source Data Fig. 3, not committed): a sensor pair's zero crossings at ±√(D₁D₂);
+  the independent depth from the authors' site model (`Physics_tunnel_model.nb`, read by byte ranges from their 6 GB zip,
+  its offsets shifted 191,173,323 bytes). The line fits (1.8/dof), D₁ 2.64 ± 0.39 m against 2.0 (J1′ killed by its 25%).
+  NBS run 8 (`runs/nbs/nbs8.mjs`, as run 7; SPN R1295): the count taken again every 64 jumps; two rails finish (15,468
+  flights, every jump outside found, every wide piece held), I2 killed by the window's width (6.25·10⁻² rad, a 0.25 rad
+  span's radius kept). BNT run 3 (`runs/bnt/locus.py <dir>`, post hoc `locus-posthoc.py`; SPN R1294): the map-free locus
+  test (ellipse against parallelogram); R2–R4 killed by my set-up (the sine scans' alternating offset puts points inside
+  both curves); the shape test still not made, run 1's P2 stands.
   NBS run 7 (`runs/nbs/nbs7.mjs`, as run 4; SPN R1293; Tom: "1 2 3"): the count about a place, w/8 each side, both
   sides over 32; never fired on two rails (spans opened left first, the right side empty), both maps capped, H1, H3, H6,
   H7 killed by my rule; the cut unchanged. A place's count must wait for both sides opened; not run.
