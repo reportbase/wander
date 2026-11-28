@@ -1073,3 +1073,25 @@ Fit: (x² − z²)/(x² + z²)², place x₀, amplitude A and a constant c free,
 Known beforehand: the paper's own inferred centre 1.89 (−0.59/+2.3) m, its errors 15–30 E on a signal of about 150 E,
 and that the line covers only about ±2 depths. The box is not a line: a square 2.4 m outside at 2 m is shallow for its
 size, so the line's z may come out biased, and that is a kill of J1, said as a kill.
+
+**Found before the fit (28 Nov; the spreadsheet's gradient values not yet read).** Two faults in the predictions above, found
+reading the paper and the authors' code archive (edata.bham.ac.uk/740, `QuantumSensingForGravityCartographyDataCode_1.zip`,
+read by byte ranges; its central directory sits 191,173,323 bytes past where the file's length puts it, so every offset was
+shifted by that amount; `Physics_tunnel_model.nb` sha256 `9c80648f…de59b70`):
+- **The 0.89 m is not independent.** The paper's "top of the tunnel at approximately 0.89 m" is its gravity inference's
+  centre (1.89 m) less half the tunnel's height. The independent depth is the site model the authors built from the
+  building plans and checked by ground-penetrating radar, "AgreedModelParameters" in that notebook: the tunnel's centre
+  0.53 m along the line and 1.5 m below ground, 2.05 m by 2.02 m outside. Nearby walls in the same model (0.35 m thick at
+  x = −5.16 m, 5 m deep; 0.4 m at x = 6.75 m, 10.83 m deep) lie past the line's ends.
+- **The instrument is not at the surface.** The model takes the lower sensor 0.5 m above ground and the baseline 1.0 m,
+  and the measured gradient is (g(lower) − g(upper))/baseline. For a line at distances D₁ (to the lower sensor) and
+  D₂ = D₁ + b (the upper), that difference is zero where x² = D₁·D₂: **the zero crossings sit at ± the geometric mean of
+  the two sensors' distances**, not at ±D. With the agreed model, D₁ = 2.0 m, D₂ = 3.0 m, and the crossings are at
+  ±√6 = ±2.45 m about the tunnel. J1 as written (1.89–2.09 m from the surface) was set against the wrong distance and
+  the wrong source; it is scored as written all the same.
+
+So one prediction more, committed now:
+- **J1′ (the depth, the instrument placed).** The model D₁/(x² + D₁²) − D₂/(x² + D₂²) with D₂ = D₁ + 1.0 m, place, amplitude
+  and constant free, gives D₁ within 2 errors of 2.0 m (1.5 m to the centre plus 0.5 m to the lower sensor) and within
+  25% of it, and its place within 2 errors of 0.53 m. The ground's rise along the line (about 0.19 m at the tunnel by the
+  paper) and the walls are left out of the model; a miss is to be said as theirs only if shown.
