@@ -109,3 +109,42 @@ This fits the reading of P3's kill as the Weihs selection's. It was seen after t
   it.
 
 *Correction (28 Nov):* the paper above the Runs line is cited as "Gill et al."; its sole author is Richard D. Gill.
+
+### Run 2, predictions (28 Nov 2026; committed before any statistic of the raw data was computed)
+
+Tom: "1 2 3", the first being BNT on raw counts. The data are Weihs's raw time tags, Zenodo 7185335 (CC BY 4.0, cite
+Weihs et al. 1998). Alice.zip sha256 e491063c2b366f6f3eb0d2c1a5cecc0535e36f9f0f2c1f5bdc52b6b96f25251b, Bob.zip
+21b3011aa25f07f9498fca50f9bc6e67e7fbdf37a6295ca6b0b4cbf965018b8d (not committed).
+
+**What I looked at before writing this.** Only the record's description, the file list and the `_H.txt` headers, which
+hold parameters, not outcomes:
+- `scanblue` (remote, both sides switching between their two settings) holds 71 files at Alice's modulator biases −100
+  to +100 in steps of 5, some biases twice. Bob's bias is 0 throughout.
+- `longtime` holds one 5-minute run, about 1.8 M detections a side.
+- The format, as stated: `_V` times in big-endian doubles, `_C` big-endian int16 codes, detector in bit 0, switch in
+  bit 1.
+
+**Coincidences.** For each file, the Alice − Bob time differences of nearby tags are histogrammed over ±2 µs in 0.5 ns
+bins. The offset is the histogram's peak and the window is ±3 ns about it. This uses the count of pairs only, never
+their outcomes. It is a choice of mine; Weihs used a few ns. Where the peak is under 5 times the median bin, the file
+is dropped and counted.
+
+**The two rules.** Born (the read's share) gives E = v·cos(κB + φ_ab) in Alice's bias B. The draft's linear share
+gives E = v·T(κB + φ_ab), with T the triangle wave, ±1 at its peaks and linear in the phase between. For each, κ is
+shared by all four setting pairs and v and φ_ab are per pair (9 free numbers). Errors are binomial,
+√((1 − E²)/N).
+
+- **Q1 (the read's share fits).** The cosine fits the 4 × 71 points with χ²/dof ≤ 3.
+- **Q2 (the linear share does not).** The triangle's best χ² exceeds the cosine's by at least 100.
+  - Q1 and Q2 are void, and said so, if the fitted κ·200 (the phase swept) is under π/2.
+- **Q3 (the settings a quarter of the correlation's period apart).** Alice's two settings, 45° of polarisation apart,
+  give fitted phases 90° ± 10° apart at each Bob setting. Bob's two settings likewise, at each Alice setting.
+- **Q4 (binomial scatter).** In `longtime`, cut into 1 s blocks, each setting pair's share of like outcomes per block,
+  standardised by its binomial error about the pair's whole-run share. The variance of the standardised values is in
+  [0.7, 1.5], the excess kurtosis in [−1, 1], and no block lies past 5.
+- **Q5 (scatter as 1/√N).** The standard deviation of that share over blocks of 0.25, 1 and 4 s falls with the
+  blocks' mean count N with slope −0.5 ± 0.15 in log–log, the binomial law with no heavy tail.
+
+Each prediction is killed by its own number. Known beforehand: run 1's summary (S = 2.73) and that the scans were taken
+to show a sinusoid (their folder names). The bias-to-angle map is unknown to me. If it is not linear, Q1 fails for the
+cosine as well as Q2 for the triangle, and that is to be said, not fixed.
