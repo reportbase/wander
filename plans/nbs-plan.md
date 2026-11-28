@@ -404,3 +404,31 @@ span 0.054 wide, so the window slid on over them and gave up the table's own pie
 for places outside it; the flights are the chatter's (the first window came only at the 249th jump). A count about a
 place needs the place's own neighbourhood on both sides, or a radius set by the place rather than by the jumps behind
 it; for example, the jumps within w/K on each side of the new one counted separately. Not run.
+
+### Run 7, planned (28 Nov 2026). Predictions written before any script changes
+
+Run 6 counted the 65 jumps nearest a new one, and since B′ finds jumps left to right those were the 64 behind it, so the
+window slid on past the band's edge. Run 7 counts **on both sides of a place, within a radius set by the span**. When a
+new jump is found at x (the middle of its bracket) while cutting a span of width w, let r = w/K. Count L, the jumps found
+so far (x not among them) with x − r ≤ y < x, and R, those with x < y ≤ x + r. The window [x − r, x + r] is given up only
+when L > 32 and R > 32 and no piece found so far that overlaps it is wider than r. As in run 6, a span popped later that
+overlaps a given-up window is cut down to its parts outside it, and the windows are joined afterwards. Everything else is
+run 6's (no width floor, K = 8, 10⁻⁷, the cap of 200,000 flights, the bracket rule at 10⁻¹², the engine, the report).
+
+- **H1 (it finishes).** Both maps finish under the cap at S = 16 and S = 64.
+- **H2 (only where the engine chatters).** On two rails the unmapped windows total under 10⁻³ rad, at least 90% of their
+  measure within 0.5352–0.5356.
+- **H3 (the jumps outside).** On two rails every jump of PEB run 5 not inside an unmapped window has a B′ jump within
+  10⁻⁹ rad.
+- **H4 (the cut unchanged).** On the cut nothing unmapped, the same 137 jumps, flights within 5% of 9,149.
+- **H5 (pieces held).** On two rails at least 95% of pieces wider than 10⁻⁴ rad held to 10⁻⁶.
+- **H6 (no N).** On two rails S = 16 and S = 64 find the same jumps outside both runs' windows, flights within 20%.
+- **H7 (cost).** Two rails' flights at most 4 × 4,621.
+
+Each killed by its own number. Known beforehand: runs 2–6 (the band at least 0.53533–0.53537, all of run 6's 877 and 893
+jumps in it within 4.55·10⁻⁵ rad; runs 2 and 3 capped at 200,000 with 7,475 jumps found in the band; run 6's first window
+at the 249th jump; spans B′ makes inside the band reach back to a far end, run 5's span 0.098 rad and run 6's 0.054). Two
+risks I can see and keep: the radius r is the span's eighth, and those spans are wide, so a window given up may be far
+wider than the band (H2); and because jumps are found mostly left to right, a new jump has few jumps already found on its
+right, so R may rarely pass 32 and the map may run on to the cap as runs 2 and 3 did (H1, H7). Which wins I have not
+worked out.
