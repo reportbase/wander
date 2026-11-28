@@ -1124,3 +1124,22 @@ same way: the ground rising toward the tunnel (about 0.19 m), the tunnel's size 
 line), and the walls past both ends. Their effects were not computed, so the 32% is not laid to them. With Březno
 (15.6 ± 1.4 m against 16.75, run 11) the rule now has two measured sites, one 7% short, one 32% long, both within two
 errors.
+
+## Run 14, planned 28 November: where run 13's 32% comes from (Tom: "1 2")
+
+Run 13 read D₁ = 2.64 ± 0.39 m against the site model's 2.0 m and left three things uncomputed: the tunnel's size, the
+walls, the ground. This run puts the same two fits on curves with no noise, so each can only be the model's:
+- **the authors' own site model**, sampled at the 17 stations from Source Data Fig. 3a's "data model" column (the
+  gravity they computed from the building plans: the tunnel, the walls, the ground);
+- **the tunnel alone**, a 2.05 m × 2.02 m rectangle centred 0.53 m along the line and 1.5 m down, as long as the
+  agreed model (50 m, so treated as endless), the lower sensor 0.5 m up and the upper 1.5 m, its gradient computed
+  here by integrating the line-source form over the rectangle.
+
+Not looked at before writing this: the model column's values, and the rectangle's computed curve.
+- **K1 (the bias is the model's).** Fitted to the authors' site model, the sensor-pair rule reads D₁ within 10% of the
+  data's 2.64 m. If so, the 32% is how the line rule reads this site, not noise in the data.
+- **K2 (the box reads as a line).** Fitted to the tunnel alone, the rule reads D₁ within 10% of 2.0 m.
+- **K3 (the rest moves it).** The site model's reading and the tunnel's differ by more than 10%: the walls and the ground
+  together move the depth read.
+
+K1 and K3 can both hold only if K2 does too or the box's own bias is small. Killed each by its number.
