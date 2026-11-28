@@ -1,0 +1,11 @@
+it 20000 flights 89426 stack 63 jumps 10521 pieces 9275 cache 89426 span -1.11e-16 at 0.535336
+it 40000 flights 170084 stack 63 jumps 21296 pieces 18500 cache 170084 span 1.11e-16 at 0.535336
+mapped 200001 jumps 25486 pieces 21755 at 1795897765414
+held check 20 flights 204019 1795897765731
+held check 40 flights 208019 1795897766005
+held check 60 flights 212019 1795897766245
+held check 80 flights 216019 1795897766470
+held check 100 flights 220019 1795897766732
+held check 120 flights 224019 1795897767012
+held check 140 flights 228019 1795897767248
+tworail 64 unmapped windows 0 measure 0 longest 599923 chatter 5320 flights 200001 jumps 25486 pieces 21755 capped true s 4701.236

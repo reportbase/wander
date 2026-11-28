@@ -432,3 +432,28 @@ risks I can see and keep: the radius r is the span's eighth, and those spans are
 wider than the band (H2); and because jumps are found mostly left to right, a new jump has few jumps already found on its
 right, so R may rarely pass 32 and the map may run on to the cap as runs 2 and 3 did (H1, H7). Which wins I have not
 worked out.
+
+### Run 7 (28 Nov 2026; `runs/nbs/nbs7.mjs`, outputs `runs/nbs/nbs7-{cut,tworail}-{16,64}.json`, `nbs-run7.txt`, logs `run7-*.log`)
+
+The cut is unchanged to the flight (9,149 and 8,954 flights, 137 jumps, nothing unmapped). Two rails ran to the cap at both
+S: 200,007 and 200,001 flights, 24,748 and 25,486 jumps, 21,249 and 21,755 pieces, no window given up at all. Of the jumps,
+24,645 (S = 16) and 25,383 (S = 64) lie in the chattering band, between 0.53533606 and 0.53533608 at S = 16; the map never
+got past it to the rest of the table.
+
+- **H1 KILLED**: both two-rail maps capped at 200,000 flights.
+- **H2 not killed, in its letter only**: nothing was given up, so the unmapped measure is 0, under 10⁻³. It tests nothing.
+- **H3 KILLED**: of PEB run 5's 109 jumps (none inside a window), 47 found at S = 16; the 62 missed lie past the band
+  (0.5379 to 6.19), where the cap stopped the map.
+- **H4, H5 not killed**: the cut as before; 151 of 151 wide pieces held on two rails (worst 5.6·10⁻⁹), 222 of 222 on the cut.
+- **H6 KILLED** in its jumps clause: outside the (empty) windows 24,747 of 24,748 and 25,484 of 25,486 shared, a few
+  apart; the flights agree (1.000), both at the cap.
+- **H7 KILLED**: 200,007 flights against 18,484.
+
+**Why it never fired.** The second risk named in the plan, not the first. B′ opens spans depth first, left part before
+right, so when a jump is found nearly every jump already found lies to its left; the only ones to its right are the
+brackets of the spans it was cut from. R, the count on the right within w/K, never passed 32, so the two-sided count
+that stopped run 6's window creeping also stopped any window at all, and the map spent its flights in the band as runs 2
+and 3 did. Killed by my rule: a count on both sides of a place can only be taken once the place's right side has been
+looked at, which in B′'s order is after the place's own jump. A rule that works in this order would have to test a place
+behind the newest jump (for example the jump 33 places back, with a radius set by the place) or be checked again when a
+span to the right closes. Not run.
