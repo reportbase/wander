@@ -1046,3 +1046,30 @@ order as I wrote above the Runs line: a cone with its apex at the place and roun
 So the likeness holds in place and in parallax, and stops at the lay. Classical throughout: the column; depth from a
 gradient (used in geophysics as Euler deconvolution, from memory, not opened); the quadrupole's 3(a/d)². Not a
 mechanism and not new physics; a pull is not a read.
+
+## Run 13, planned 28 November: the depth rule on a measured gradient (Tom: "Merge than 1 2 3", the third)
+
+Item (3) has one measured site (Březno, run 11). The second-site searches (`plans/fcl-literature.md`) found no open table
+of g over a body of known depth; the nearest open data is a gradient: **Stray et al. 2022**, *Nature* 602, 590–594
+(doi:10.1038/s41586-021-04315-3, CC BY 4.0), a quantum gravity gradiometer over a utility tunnel on the Birmingham
+campus, Source Data for Fig. 3 (sheet "Figure3a": 17 stations 0.5 m apart over 8.5 m, with uncertainties). The target,
+by the search's reading of the paper: a concrete tunnel 2 m × 2 m inside, walls about 0.2 m, its top about 0.89 m down.
+Not looked at before writing this: the spreadsheet's numbers.
+
+**The rule restated for the gradient.** A line of mass per length λ at depth z below a level line gives, at the surface,
+g = 2Gλ·z/(x² + z²), and its vertical gradient ∂g/∂h = 2Gλ·(x² − z²)/(x² + z²)². It is zero at x = ±z: the
+half-distance between the two zero crossings is the depth, with no density and no G. Its centre over its side extrema
+(at x = ±√3·z) is −8. This is the classical half-width rule moved to the gradient; it is the stage's Cauchy's derivative
+in height, as the pull's is the Cauchy.
+
+Fit: (x² − z²)/(x² + z²)², place x₀, amplitude A and a constant c free, least squares on the stated errors.
+- **J1 (the depth).** The fitted z lies within 2 errors of the built centre depth, taken as 1.89–2.09 m (top 0.89 m; a
+  2 m interior plus walls of 0.2 m puts the outer centre at 2.09, the inside's at 1.89), and within 25% of 1.99 m.
+- **J2 (the line fits).** χ² per degree of freedom ≤ 2.
+- **J3 (no amount).** All values × 7 move z by under 10⁻⁶ m.
+- **J4 (the shape).** The fitted curve's two zero crossings both lie inside the stations' span (so the depth is read,
+  not extrapolated).
+
+Known beforehand: the paper's own inferred centre 1.89 (−0.59/+2.3) m, its errors 15–30 E on a signal of about 150 E,
+and that the line covers only about ±2 depths. The box is not a line: a square 2.4 m outside at 2 m is shallow for its
+size, so the line's z may come out biased, and that is a kill of J1, said as a kill.

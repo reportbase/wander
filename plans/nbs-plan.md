@@ -457,3 +457,26 @@ and 3 did. Killed by my rule: a count on both sides of a place can only be taken
 looked at, which in B′'s order is after the place's own jump. A rule that works in this order would have to test a place
 behind the newest jump (for example the jump 33 places back, with a radius set by the place) or be checked again when a
 span to the right closes. Not run.
+
+### Run 8, planned (28 Nov 2026). Predictions written before any script changes
+
+Tom: "Merge than 1 2 3", the second being run 7's fix. Run 7's count about a new jump could not see the jump's right
+side, which B′ looks at later. Run 8 **counts again later**. Each jump found keeps its own radius, r = w/K of the span
+that found it. As in run 7 it is tested when found; and every 64 jumps found, every jump not yet inside a given-up window
+is tested again, its L and R counted afresh among all jumps found so far within its own r. A jump passing (L > 32,
+R > 32, no piece overlapping [x − r, x + r] wider than r) gives that window up, and spans popped later are cut to their
+parts outside the windows, as before. Everything else is run 7's.
+
+- **I1 (it finishes).** Both two-rail maps finish under the cap at S = 16 and S = 64.
+- **I2 (only where the engine chatters).** On two rails the unmapped windows total under 10⁻³ rad, at least 90% of their
+  measure within 0.5352–0.5356.
+- **I3 (the jumps outside).** On two rails every jump of PEB run 5 not inside an unmapped window has a B′ jump within
+  10⁻⁹ rad.
+- **I4 (the cut unchanged).** On the cut nothing unmapped, the same 137 jumps, flights within 5% of 9,149.
+- **I5 (pieces held).** On two rails at least 95% of pieces wider than 10⁻⁴ rad held to 10⁻⁶.
+- **I6 (no N).** On two rails S = 16 and S = 64 find the same jumps outside both runs' windows, flights within 20%.
+- **I7 (cost).** Two rails' flights at most 4 × 4,621.
+
+Known beforehand: runs 2–7 (run 7's 24,645 jumps of two rails all between 0.53533606 and 0.53533608; spans there were
+cut from spans as wide as 0.098 rad, so a jump's r may be as large as 10⁻²). The risk I see: a jump found early, by a
+wide span, keeps a wide r, and once its right side fills it may give up a window as wide as run 6's (I2). Not worked out.

@@ -189,3 +189,34 @@ apart, so the circle and the diamond cannot be told apart. Not run.
 - On the raw time tags the counts scatter as binomial at 0.25 and 1 s, with no heavy tail (kurtosis about 0, no block
   past 4σ). So nothing of a Cauchy is in the outcome frequencies, as the re-read said.
 - At 4 s the variance is 1.32: a slow drift of the share (the source or the alignment), more than counting.
+
+### Run 3, predictions (28 Nov 2026; committed before any outcome statistic of the new folders was computed)
+
+Tom: "Merge than 1 2 3", the first being run 2's proposed test free of the map. A file of a scan holds all four setting
+pairs at one bias, so each file gives, for one side's switch and the other side's setting held, a point
+(E(s = 0), E(s = 1)). The bias need not be known: under either rule both coordinates are functions of one phase θ (the
+bias's angle, through an unknown monotone map), so the points of a scan lie on one closed curve whatever the map:
+- **Born (the read's share):** x = v₀ cos θ, y = v₁ cos(θ + δ), an ellipse centred at 0;
+- **the linear share:** x = v₀ T(θ), y = v₁ T(θ + δ), a parallelogram centred at 0.
+
+Each is fitted with v₀, v₁, δ free and θ free for every point (an orthogonal fit, binomial errors on both coordinates,
+θ on a grid of 3,600 and refined), n − 3 degrees of freedom. A locus is **void** when the fitted |sin δ| < 0.5 under the
+ellipse (the two settings nearly 0 or half a period apart, where ellipse and parallelogram both shrink to a line), or
+when it has fewer than 10 points.
+
+**What I looked at before writing this.** The headers (parameters only) and the switch bits, which are settings: the
+folders `scanblue` (71 files, Alice's bias swept), `scanred` (102 files on both sides, Bob's swept, some with Alice's
+bias moved), `sinered` (48), `sineblue` (44), `wignerscanalice` (27, Alice's swept); every one has both switches
+working (about half the detections on each setting). Known beforehand: run 2's scanblue fit put both switches at about
+175° (so its loci are likely void) and its correlations between −0.92 and +0.33.
+
+Four loci a folder (each side's switch, at each of the other side's settings), up to 20 in all.
+- **R1 (some are not void).** At least 4 loci are not void.
+- **R2 (the ellipse fits).** On every non-void locus the ellipse's χ²/dof ≤ 3.
+- **R3 (the parallelogram does not).** On every non-void locus the parallelogram's χ² exceeds the ellipse's by at least
+  25, and summed over them by at least 200.
+- **R4 (no offset).** Freeing a centre (c_x, c_y) for the ellipse moves it by under 0.05 in each coordinate on every
+  non-void locus (Born's E is centred; a shifted centre is the source or the modulator, and is to be said).
+
+If R1 fails the test is not made, and that is to be said. If the ellipse fails as well (R2), neither rule's shape fits
+and the cause is to be sought in the apparatus (visibility changing with the bias), not fixed.
