@@ -684,6 +684,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   code; the model is unchanged under D₁ ↦ −D₁ − b): held positive D₁ = 1.64 ± 0.39 m against 2.0, J1′ not killed (SPN R1297). Run 14
   (`runs/fcl/fcl14.py`): the tunnel alone reads 2.11 m (a box reads nearly as a line), the authors' site model 1.82 m (the walls
   and ground 14% shallower), the data within half an error of the model. Hold a fitted depth's sign, not its absolute value.
+  NBS run 9 (`runs/nbs/nbs9.mjs`, as run 7; SPN R1298): the radius set by the place (33rd jump each side); two rails at S = 16
+  capped (10⁻⁹ rad windows, the chatter between them endless), at S = 64 a sparse jump's 0.0119 rad window finishing it;
+  M1, M3, M6, M7 killed, the cut unchanged. Windows given up must join, not run.
   NBS run 8 (`runs/nbs/nbs8.mjs`, as run 7; SPN R1295): the count taken again every 64 jumps; two rails finish (15,468
   flights, every jump outside found, every wide piece held), I2 killed by the window's width (6.25·10⁻² rad, a 0.25 rad
   span's radius kept). BNT run 3 (`runs/bnt/locus.py <dir>`, post hoc `locus-posthoc.py`; SPN R1294): the map-free locus
