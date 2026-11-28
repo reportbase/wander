@@ -1,0 +1,14 @@
+scan files 71, dropped 0, points 284, coincidences 403799
+cos: chi2 22045.4 on 275, chi2/dof 80.16; kappa 0.03211 rad/V, swept 6.42 rad; v [0.543 0.662 0.671 0.535]; phases(deg) [ 13.6 190.9 186.6 193.6]
+tri: chi2 19909.4 on 275, chi2/dof 72.40; kappa 0.03276 rad/V, swept 6.55 rad; v [0.641 0.765 0.782 0.633]; phases(deg) [ 16.3   7.7   6.7 196. ]
+Q3 phase gaps (deg): Alice settings at Bob 0: 173.0  at Bob 1: -177.4 ; Bob settings at Alice 0: 177.3  at Alice 1: -173.0
+delta chi2 (tri - cos): -2136.0
+longtime: coincidences 34580, segments 29, offset range 9.7 to 27.2 ns
+ block 0.25 s: var(z) 1.013, excess kurtosis -0.071, max |z| 3.75, mean sd 0.1676, mean N 8.6
+  pair (0,0) share 0.2842, blocks 279, mean N 22.3
+  pair (0,1) share 0.6274, blocks 279, mean N 40.4
+  pair (1,0) share 0.6318, blocks 279, mean N 41.9
+  pair (1,1) share 0.2419, blocks 279, mean N 19.3
+ block  1.0 s: var(z) 1.096, excess kurtosis -0.068, max |z| 3.91, mean sd 0.0914, mean N 31.0
+ block  4.0 s: var(z) 1.319, excess kurtosis -0.041, max |z| 3.65, mean sd 0.0500, mean N 123.5
+Q5 slope log sd / log N, 0.25 s to 4 s: -0.453

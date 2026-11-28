@@ -148,3 +148,44 @@ shared by all four setting pairs and v and φ_ab are per pair (9 free numbers). 
 Each prediction is killed by its own number. Known beforehand: run 1's summary (S = 2.73) and that the scans were taken
 to show a sinusoid (their folder names). The bias-to-angle map is unknown to me. If it is not linear, Q1 fails for the
 cosine as well as Q2 for the triangle, and that is to be said, not fixed.
+
+### Run 2 (28 Nov 2026; `runs/bnt/weihs.py <dir> run`, output `runs/bnt/run2.txt`)
+
+**The coincidences.**
+- All 71 scan files gave a coincidence peak (offsets −6 to +15 ns), none dropped; 403,799 coincidences.
+- Two departures from the plan, both found from counts alone, before any outcome statistic, and said here:
+  - the peak test against the median bin was empty (the median is 0 at 0.5 ns), so the peak was set against the mean
+    of bins more than 50 ns off;
+  - in `longtime` the two clocks drift (the offset 10 → 27 ns over the run), so its offset was found per 10 s segment
+    (29 segments, 34,580 coincidences).
+
+**Q1 KILLED.** The cosine fits with χ²/dof = 80.2 (22,045 on 275).
+
+**Q2 KILLED.** The triangle fits better, not worse: χ² 19,909, 2,136 below the cosine. Neither fits.
+
+**Q3 KILLED.** The fitted phases of Alice's two settings are 173° and 177° apart, and Bob's 177° and 173°, not 90°.
+
+**Q4 not killed.** On 1 s blocks the variance of the standardised shares is 1.096 and the excess kurtosis −0.07, with no
+block past 3.91. The variance is 1.013 at 0.25 s and 1.319 at 4 s.
+
+**Q5 not killed.** The slope is −0.453.
+
+**Why Q1–Q3 died (post hoc, from the table of E against bias the same script's arithmetic gives).** The scan's
+correlations swing between −0.92 and +0.33, not ±v:
+- the curves are flat-topped near +0.3 for |B| ≥ 70 and round-bottomed at B = 0;
+- Alice's two settings give mirror images (E₀ᵧ against E₁ᵧ), so the switch here moves the correlation by half its
+  period, not a quarter.
+
+The plan's own caveat applies. With the map from bias to angle unknown and not linear, and an offset no visibility
+model holds, a fit of either rule in B tests the modulator, not the share. **The shape test between the cosine and the
+linear share is not made by these data**, and Q1–Q3 are killed by my set-up: I assumed a linear map and a 45° switch.
+
+A test free of the map would need two settings a quarter period apart at each bias. In the cosine they lie on the
+circle E₀² + E₁² = v²; in the linear share, on the diamond |E₀| + |E₁| = v. Here the two settings are half a period
+apart, so the circle and the diamond cannot be told apart. Not run.
+
+**What stands.**
+- Run 1's P2 stands: the measured S kills the linear share whatever the visibility.
+- On the raw time tags the counts scatter as binomial at 0.25 and 1 s, with no heavy tail (kurtosis about 0, no block
+  past 4σ). So nothing of a Cauchy is in the outcome frequencies, as the re-read said.
+- At 4 s the variance is 1.32: a slow drift of the share (the source or the alignment), more than counting.
