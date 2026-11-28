@@ -597,9 +597,12 @@ from one stage, with the inside of a shell the one shorter route, and no new phy
 
 On data, twice. A railway tunnel's depth from the width of its gravity dip, no density (the Březno tunnel, two profiles
 read from a figure): 18.9 ± 2.3 m and 13.6 ± 1.8 m against 16.25 and 17.25 m, the classical depth rule to about 12%.
+A tunnel's depth from the zero crossings of its gravity gradient (Stray et al. 2022, a sensor pair, the crossings at
+±√(D₁D₂)): 1.64 ± 0.39 m against the plans' 2.0 m, within half an error of the authors' own site model read the same way
+(1.82 m; the tunnel alone 2.11 m, the walls and ground the rest).
 S2's orbit about Sgr A* (Gillessen et al. 2017): the places give the clock in the observer's years and the shape, the size
 only as an angle; the radial velocities, amounts, give the distance and the mass (8.6 kpc, 4.6·10⁶ suns), within 4% of
-the paper's; a gap of 1–3% stays, not the frame, the amounts or the light's travel time. [data: FCL run 11, KPL]
+the paper's; a gap of 1–3% stays, not the frame, the amounts or the light's travel time. [data: FCL runs 11, 13–14, KPL]
 
 ## 7. Distance
 
@@ -734,6 +737,9 @@ and part at CHSH's 45° and 135°, where the linear share bounds |S| by 2 for an
   which depend on the other side's setting through the detection loophole.
 - **Post hoc, not counted.** Zhang et al.'s event-ready atoms (2022), with no coincidence selection, give S = 2.58 ± 0.08
   and setting-free marginals.
+- **On the raw tags** (Weihs's Zenodo record): binomial scatter, no heavy tail. The correlation's shape, cosine against
+  line, not made: the bias scans' settings sit half a period apart and the sine scans mix configurations (my set-up,
+  twice); it needs one configuration with one side's settings a fixed rotation apart.
 
 This is quantum mechanics passing. The sort places the pieces and gives no mechanism for the correlations, which is
 Bell's.
@@ -1078,6 +1084,8 @@ Schumacher, R. A. and Tarbet, B. (2009). A short Foucault pendulum free of ellip
 
 Secrest, N. J. et al. (2021). A test of the cosmological principle with quasars. *Astrophysical Journal Letters* 908,
 L51.
+
+Stray, B., Lamb, A., Kaushik, A., Vovrosh, J., Rodgers, A., Winch, J., Hayati, F., Boddice, D., Stabrawa, A., Niggebaum, A., Langlois, M., Lien, Y.-H., Lellouch, S., Roshanmanesh, S., Ridley, K., de Villiers, G., Brown, G., Cross, T., Tuckwell, G., Faramarzi, A., Metje, N., Bongs, K. and Holynski, M. (2022). Quantum sensing for gravity cartography. *Nature* 602, 590–594.
 
 Summhammer, J., Rauch, H. and Tuppinger, D. (1987). Stochastic and deterministic absorption in neutron-interference
 experiments. *Physical Review A* 36, 4447.

@@ -1124,3 +1124,51 @@ same way: the ground rising toward the tunnel (about 0.19 m), the tunnel's size 
 line), and the walls past both ends. Their effects were not computed, so the 32% is not laid to them. With Březno
 (15.6 ± 1.4 m against 16.75, run 11) the rule now has two measured sites, one 7% short, one 32% long, both within two
 errors.
+
+## Run 14, planned 28 November: where run 13's 32% comes from (Tom: "1 2")
+
+Run 13 read D₁ = 2.64 ± 0.39 m against the site model's 2.0 m and left three things uncomputed: the tunnel's size, the
+walls, the ground. This run puts the same two fits on curves with no noise, so each can only be the model's:
+- **the authors' own site model**, sampled at the 17 stations from Source Data Fig. 3a's "data model" column (the
+  gravity they computed from the building plans: the tunnel, the walls, the ground);
+- **the tunnel alone**, a 2.05 m × 2.02 m rectangle centred 0.53 m along the line and 1.5 m down, as long as the
+  agreed model (50 m, so treated as endless), the lower sensor 0.5 m up and the upper 1.5 m, its gradient computed
+  here by integrating the line-source form over the rectangle.
+
+Not looked at before writing this: the model column's values, and the rectangle's computed curve.
+- **K1 (the bias is the model's).** Fitted to the authors' site model, the sensor-pair rule reads D₁ within 10% of the
+  data's 2.64 m. If so, the 32% is how the line rule reads this site, not noise in the data.
+- **K2 (the box reads as a line).** Fitted to the tunnel alone, the rule reads D₁ within 10% of 2.0 m.
+- **K3 (the rest moves it).** The site model's reading and the tunnel's differ by more than 10%: the walls and the ground
+  together move the depth read.
+
+K1 and K3 can both hold only if K2 does too or the box's own bias is small. Killed each by its number.
+
+### Run 14 (`runs/fcl/fcl14.py`, output `runs/fcl/fcl14-run.txt`), 28 November: run 13's J1′ kill was my code's; K1 killed narrowly
+
+**Run 13 corrected first.** The sensor-pair model is unchanged if D₁ ↦ −D₁ − b and A ↦ −A: a negative D₁ is the same
+curve with the two sensors swapped. Run 13's best fit landed on that mirror, D₁ = −2.639 (so D₂ = −1.639), and the
+script took |D₁|, reporting the *upper* sensor's distance as the lower's. Every start of run 13's own fit, listed again
+here, finds the two mirrors at the same χ² 23.755. With D₁ held positive: **D₁ = 1.639 ± 0.388 m**, place +0.396 ± 0.139 m,
+the zero crossings at ±√(D₁D₂) = ±2.08 m about it. Against the plans' 2.0 m that is 0.93 errors and 18% short, so **J1′ is
+not killed**: run 13's kill was my code's, not the data's. The point-line fit (J1, z = 2.02 ± 0.39) is unaffected (z
+enters only squared). The note under run 13 that read the 32% as unexplained is superseded by this.
+
+**Run 14**, the depth held positive in every fit:
+
+| curve | point line z | sensor pair D₁ | χ² on the data's errors |
+| --- | --- | --- | --- |
+| the data | 2.019 m | 1.639 m | 23.4, 23.8 |
+| the authors' site model (Fig. 3a's model column) | 2.222 m | 1.821 m | 5.6 (the model itself, no noise) |
+| the tunnel alone (2.05 × 2.02 m at 1.5 m) | 2.523 m | 2.114 m | 0.04 |
+
+- **K1 KILLED, narrowly**: the site model reads 1.821 m, 11.1% above the data's 1.639 (my bound 10%).
+- **K2 not killed**: the tunnel alone reads 2.114 m, 5.7% deeper than its centre's 2.0.
+- **K3 not killed**: the site model reads 0.861 of the tunnel alone; the walls and the ground move the reading 14% shallower.
+
+**What it says.** The rule restated for the sensor pair reads this tunnel nearly as a line: a box 2 m across at 1.5 m reads
+6% deep. The site's other bodies pull the reading 14% the other way, so the model the authors built from the plans reads
+1.82 m by the same rule, and the data read 1.64 ± 0.39, within half an error of that. On its second measured site the
+depth rule, read from the gradient's zero crossings with no density and no G, lands within one error of the plans' depth
+(18% short) and within half an error of what the plans' own model gives by the same rule. With Březno (7% short) the two
+measured sites both read within their errors.

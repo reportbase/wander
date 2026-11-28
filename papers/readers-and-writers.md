@@ -2181,7 +2181,14 @@ gives the depth from the profile's width alone, with no density: 18.9 ± 2.3 m a
 16.25 m and 17.25 m, their mean 15.6 ± 1.4 m against 16.75 m. So the rule holds there to the profile's noise, about
 2 m in 17, and no better; the same data cannot tell the line's curve from the ball's. On a messy site (Medford Cave,
 Butler 1983) a passage 24 ft down reads as 7 ft, shallow bodies owning the profile. Classical, and a test of the depth
-rule only. Open still: a second clean site, which needs a table the open search did not find. (4) Begun (MVM,
+rule only. A second site (FCL runs 13–14): a quantum gravity gradiometer over a utility tunnel in Birmingham (Stray et
+al. 2022, its Source Data), where the rule moves to the gradient. Its two sensors, at distances D₁ and D₁ + b from a
+line, read zero where x² = D₁(D₁ + b): the crossings sit at the geometric mean of the two distances, the exchange's
+corner again. The fit gives D₁ = 1.64 ± 0.39 m against the 2.0 m the building plans give (my first report, 2.64 m, was
+the fit's mirror solution with the sensors swapped, taken by its absolute value; my code). On curves with no noise the
+tunnel alone, a box 2 m across, reads 2.11 m, nearly as a line, and the walls and ground of the authors' own site model
+pull the reading to 1.82 m; the data sit within half an error of that. Two measured sites, both within their errors,
+with no density and no G; still two sites, and errors of 9–24%. (4) Begun (MVM,
 exact) for a mass in uniform motion: a look and a pull, one direction at rest, part. The look points where the light
 left, the retarded place, and the present place follows only with the speed and the distance carried in; the pull in
 linearized gravity points where the mass is now, departing only at order β² (a uniformly moving charge's field points
@@ -3174,7 +3181,12 @@ at 0°, 90° and 180° and part at a Bell test's settings. On Weihs et al.'s 199
 past its ceiling of 1, so it is killed, and the read's share reaches it. Predicting one visibility for every setting
 pair, and marginals read from coincidences, were killed by my set-up (the apparatus, and the detection loophole). This is
 quantum mechanics passing. The sort says where each piece sits and adds no mechanism for Bell's correlations.
-**Checked** (BNT).
+On the raw time tags (Weihs's Zenodo record) the counts scatter as counts do, binomial with no heavy tail. The shape of
+the correlation, cosine against the straight line, was tried twice and not made: once fitted against a modulator's bias
+whose map to an angle is not known, once as a locus free of the map (a scan's points lie on an ellipse for the cosine, a
+parallelogram for the line, whatever the map). Both failed by my set-up: these scans' settings sat half a period apart,
+and the sine scans mix configurations, some files with every correlation near zero. The shape needs a scan in one
+configuration with one side's settings a fixed rotation apart. **Checked** (BNT runs 1–3).
 
 **Berry's phase.** A spin carried slowly round a closed loop of field directions comes back with two phases (Berry
 1984). The geometric one is half the solid angle the loop of directions encloses: the same taken twice as slowly, in a
@@ -3466,6 +3478,7 @@ The mountain walk's two corners and paces: `plans/breath-note.md` §5. The strid
 - Srinivasan, M. V., Zhang, S. W., Chahl, J. S., Barth, E. and Venkatesh, S. (2000). How honeybees make grazing
   landings on flat surfaces. *Biological Cybernetics* 83(3), 171–183.
 - Staudt, K. G. C. von (1847). *Geometrie der Lage.* Nürnberg: Bauer und Raspe.
+- Stray, B., Lamb, A., Kaushik, A., Vovrosh, J., Rodgers, A., Winch, J., Hayati, F., Boddice, D., Stabrawa, A., Niggebaum, A., Langlois, M., Lien, Y.-H., Lellouch, S., Roshanmanesh, S., Ridley, K., de Villiers, G., Brown, G., Cross, T., Tuckwell, G., Faramarzi, A., Metje, N., Bongs, K. and Holynski, M. (2022). Quantum sensing for gravity cartography. *Nature* 602, 590–594.
 - Takenaka, S. (1925). On the orthogonal functions and a new formula of interpolation. *Japanese Journal of
   Mathematics* 2, 129–145.
 - Thomas, L. H. (1926). The motion of the spinning electron. *Nature* 117, 514.

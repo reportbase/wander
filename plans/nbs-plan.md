@@ -502,3 +502,24 @@ risk the plan named: a jump keeps the radius of the span that found it. A window
 eighth of a span 0.25 rad wide, so the window took in the band's sparse neighbours with it. At S = 64 the starting spans
 are a quarter as wide and the window about a fifth (0.21). A radius set by the place, for example the
 distance to the 33rd jump on its thinner side, would end the dependence on S; not run.
+
+### Run 9, planned (28 Nov 2026). Predictions written before any script changes
+
+Tom: "1 2", the second the radius set by the place. Run 8's window was 2r with r the eighth of the span that found the
+jump, and so 0.0625 rad. Run 9 keeps run 8's order (each jump tested when found and again every 64 jumps) and changes
+only the radius: for a jump at x, let ℓ be the distance to the 33rd jump found to its left and ρ to the 33rd to its
+right, and r = max(ℓ, ρ) (the radius at which both sides first hold more than 32). The window [x − r, x + r] is given up
+when that r is under the span's eighth w/K and no piece found overlapping it is wider than r. A jump with fewer than 33
+on a side is not tested yet.
+
+- **M1 (it finishes).** Both two-rail maps finish under the cap at S = 16 and S = 64.
+- **M2 (only where the engine chatters).** On two rails the unmapped windows total under 10⁻³ rad, at least 90% of their
+  measure within 0.5352–0.5356.
+- **M3–M7** as run 8's I3–I7: every jump of PEB run 5 outside the windows found within 10⁻⁹ rad; the cut unchanged (137
+  jumps, flights within 5% of 9,149); 95% of pieces wider than 10⁻⁴ rad held to 10⁻⁶; S = 16 and 64 sharing the jumps
+  outside both runs' windows, flights within 20%; two rails' flights at most 18,484.
+
+Known beforehand: runs 2–8 (run 7's jumps all between 0.53533606 and 0.53533608, so inside the band r should be about
+10⁻¹⁰ or less; run 8 finished at 15,468 flights with a window from a wide span). The risk I see: the windows are tiny,
+one per dense jump, so the band is given up only piecewise and the map may chase the chatter between them toward the
+cap (M1, M7). Not worked out.
