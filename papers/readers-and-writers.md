@@ -2282,7 +2282,13 @@ corner again. The fit gives D₁ = 1.64 ± 0.39 m against the 2.0 m the building
 the fit's mirror solution with the sensors swapped, taken by its absolute value; my code). On curves with no noise the
 tunnel alone, a box 2 m across, reads 2.11 m, nearly as a line, and the walls and ground of the authors' own site model
 pull the reading to 1.82 m; the data sit within half an error of that. Two measured sites, both within their errors,
-with no density and no G; still two sites, and errors of 9–24%. (4) Begun (MVM,
+with no density and no G; still two sites, and errors of 9–24%. The same curve's height (DEN, R1311): with the depth read,
+A = 2Gλ gives the missing mass per metre, G carried in; −3,778 ± 1,434 kg/m against the plans' −7,454 (the box at
+−1,800 kg/m³), 49% short and killed, but within half an error of the authors' site model read the same way (−4,377). The
+walls and ground move the depth read 14% and the mass read 46%: the width is the stage's and hardly notices the
+neighbours, the height is the paint's and takes up everything in view. No density comes out of the curve; one comes out
+only with the plans' area divided in (R1197), and with the tunnel's area alone it reads 912 kg/m³, half the soil's,
+because the mass is the site's. (4) Begun (MVM,
 exact) for a mass in uniform motion: a look and a pull, one direction at rest, part. The look points where the light
 left, the retarded place, and the present place follows only with the speed and the distance carried in; the pull in
 linearized gravity points where the mass is now, departing only at order β² (a uniformly moving charge's field points

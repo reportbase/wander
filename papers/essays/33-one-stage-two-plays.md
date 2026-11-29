@@ -555,11 +555,21 @@ to be one curve: too shallow and the stand-ins ripple between stations by 1/sinh
 ill-conditioned by cosh(πu), and the one is the other squared, near enough. Put together: when a read sees a row as
 pieces is a matter of layout, not of counting; even spacing buys a resonance; a finite survey keeps the law only where
 its two ends do not cancel; and the surveyors' lower bound has some reason other than discreteness. None of it has yet
-been looked for in a measured profile. And for a body of 27 masses the join ends all, none or half mass by mass, and counts the ones inside.
+been looked for in a measured profile.
+
+A measured profile did test the other half of the curve (DEN). Over the Birmingham tunnel, the gradiometer's curve had
+given its depth from its width, with no mass and no G. Its height, once the depth is read, gives the missing mass along
+each metre of tunnel, with G carried in: about 3,800 kilograms a metre, give or take 1,400. The building plans, a box
+2 m across where 1,800 kg of soil a cubic metre is missing, say 7,450. Killed, 49% short. But the authors' own model of
+the whole site, walls and ground and all, read the same way, gives 4,400, within half an error of the data. The site's
+other bodies move the depth read by 14% and the mass read by 46%. The width is the stage's and hardly notices the
+neighbours; the height is the paint's and takes up everything in view. And no density comes out of the curve at all:
+divide in the tunnel's area from the plans and it reads 900 kg a cubic metre, half the soil's, because the mass the curve
+carries is the site's. And for a body of 27 masses the join ends all, none or half mass by mass, and counts the ones inside.
 
 ## 17. What was killed
 
-Thirty-three runs, about a hundred and eighty-five predictions. Eighteen were killed, all by Claude's own guesses, arithmetic or code, and they
+Thirty-four runs, about a hundred and ninety predictions. Twenty were killed, all by Claude's own guesses, arithmetic or code, and they
 stay recorded as killed.
 
 - GRV's third prediction guessed that the pairing of opposite columns holds between two cubes as it does between two
@@ -584,6 +594,9 @@ stay recorded as killed.
   sooner; the parting point, worked out in run 2, is 4.8 places a mass.
 - In ACS, Claude guessed the even stations' law would hold on the whole segment; it fails where the two ends cancel,
   and holds end by end (run 3). A loop in Claude's code stepped past its own bracket and was run again.
+- In DEN, Claude set the tunnel's mass from the plans against a curve that carries the whole site's; it read 49% short,
+  as the authors' site model does. A second clause said the data could not tell the plans from a lined tunnel; they
+  can, by its letter, though the unlined site model sits there too.
 - In CLM, both numerical checks of the outside shell were killed by Claude's numerics: an inverse square root at the
   edge direction loses half the digits. The exact identity they checked stands.
 

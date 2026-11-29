@@ -1,0 +1,15 @@
+lambda from the plans: -7453.8 kg/m; a 0.2 m concrete lining at 2300 would give about -4077 kg/m
+tunnel alone at the stations: -158.0 to 20.1 E (the data -21.9 to 167.5)
+data        : x0 +0.396 +- 0.139 m, D1 1.639 +- 0.388 m, A -504.3 +- 191.4 E m^2, lambda -3778 +- 1434 kg/m, chi2 23.75
+site model  : x0 +0.360 +- 0.152 m, D1 1.821 +- 0.441 m, A -584.3 +- 238.2 E m^2, lambda -4377 +- 1785 kg/m, chi2 5.62
+tunnel alone: x0 +0.530 +- 0.111 m, D1 2.114 +- 0.378 m, A -1073.5 +- 340.2 E m^2, lambda -8042 +- 2549 kg/m, chi2 0.06
+signs of A: site model -1.0  tunnel alone (deficit, computed) -1.0  data -1.0
+
+M0: u = D1/s >= 3.28; 1/sinh(2 pi u) = 2.26e-09 not killed
+M1 not killed (tunnel alone -8042 against -7454, +7.9%)
+M2 KILLED (data -3778 +- 1434 against -7454: 2.56 errors, -49.3%; density with the outside area 912 +- 346 kg/m^3 against 1800)
+M3 not killed (data -3778 against the site model read the same way -4377: 0.42 errors)
+M4 not killed (x7: A ratio 7.00000011, D1 moved 1.5e-08 m; lengths x3: D1 ratio 2.99999999, lambda ratio 8.99999994, density read 1942.10 against 1942.10)
+M5 KILLED (the two candidates 3374 kg/m apart; 2 errors = 2867)
+
+post hoc, D1 held at 2.0 m: lambda -343 +- 670 kg/m, chi2 75.53
