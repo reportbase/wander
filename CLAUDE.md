@@ -701,6 +701,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Gravity told in three layers: write geometry alone, read geometry reading it, the observer's bookkeeping (the unusual
   layer, DEN's 49%). Narrows R1128 to one direction; refines R1041, R1234. *Reads and Writes* §7 "Three layers, gravity
   first". **For new writing on gravity: start with write geometry alone, add the read, then the bookkeeping.**
+  R1314 (Tom: "Dhv is a synthesis of shv reads, nothing to do with write geometry."; "the write geometries play is the
+  ubiverse itself. The read geometries play is the write geometry."): two stages, two plays; the DHV after reads, from
+  reads, write geometry before them. *Reads and Writes* §7 "Two stages, two plays". **Never call write geometry the DHV.**
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and

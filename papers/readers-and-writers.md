@@ -1810,6 +1810,16 @@ writes there is heat and no paint; write geometry needs no read. That keeps R112
 for read geometry and narrows R1128's "each requires the other in turn" to one direction. "Stage" below, where it is
 shared by a look and a pull, is the geometry both have; the face is the read's alone.
 
+*Two stages, two plays* (R1314; Tom: "Dhv is a synthesis of shv reads, nothing to do with write geometry. Write geometry
+exists prior to being read, the write geometries play is the ubiverse itself. The read geometries play is the write
+geometry."). Each geometry is a stage with its own play. Write geometry's play is the universe itself: the bodies, their
+masses and pulls, their motion, there before any read. Read geometry's play is write geometry: what a read takes as paint
+is what write geometry holds. (R1041's "the read is the stage, the write is the play" is the second of these.) The DHV is
+neither stage. It is a synthesis of single-vantage reads, their facings joined and completed (R1239), and has nothing to do
+with write geometry: a write has no vantage because no point is picked on it (R1286), not because it holds both
+hemispheres as the DHV does, and gravity's take at a place is write geometry's, not the DHV's (R1240). So the DHV comes
+after reads, from reads; write geometry comes before them.
+
 *One stage.* From a place, every direction, each with the same weight: the Cauchy's heat about a look, the Poisson
 kernel's weight over a plane. It is the law of a standpoint's directions, not of anything in them, so a look with no
 mass in it and a pull from any arrangement of matter stand on the same stage. What differs is what each takes along a
