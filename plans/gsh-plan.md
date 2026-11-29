@@ -125,3 +125,20 @@ Run 1's script with the two changes named, the same seeded draws.
    home, set beside Euler's identity as a join of slopes that reaches the horizon.
 5. **What it does not show.** Nothing about how gravity does the sum; the joins are our account of it, and only a point
    mass (or a sum of them) is checked. A continuous body adds the same way mass by mass.
+
+### Run 3 predictions (committed before run 3; Tom: "1 2 3", the third step: a body, not one point)
+
+A body made of point masses: the 27 points of a 3 × 3 × 3 cube lattice centred at (½, ⅓, ¼) with spacing 1 (each mass
+1), and a closed surface, the irregular octahedron of run 1 scaled by 0.5 (vertices at ±1.5, ±2.5, ±3.5, ±4.5, ±5.5,
+±6.5 on the axes), so some masses are inside and some outside. The corners' distances from a mass are no longer whole,
+so each join is done in mpmath at 60 digits, the pair's real and imaginary parts compared with 10⁻⁴⁰.
+
+- **Q1.** For every mass, the join of the eight faces' pairs ends a positive real number, with one wrap where the mass
+  is inside the octahedron and none where it is outside (inside decided by exact rational tests, not by the join).
+- **Q2.** The count of "all" endings equals the number of masses inside, and the flux of the summed field through the
+  octahedron by quadrature (each face as in run 2's P4′, the 27 fields summed, no π in the code) equals 4π times
+  that count to 10⁻⁹. (4π here only in the check's last line, the count converted to steradians to compare.)
+- **Q3.** A mass placed on a face (the centroid of a face, by exact rationals) ends the join at half: a negative real
+  number (half-angle π), to 10⁻⁴⁰.
+
+My expectation, stated before: all pass; the joins add mass by mass, so a body adds nothing new (said in R1301's reply).
