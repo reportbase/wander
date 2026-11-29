@@ -34,3 +34,27 @@ each predicted from the slow end to 0.4%).
   conformally mapped quadrature (tan-map quadrature, Boyd's rational Chebyshev), not as a survey design.
 
 ## Search
+
+Eighteen queries and fetches by a fresh agent. Opened: Trefethen and Weideman 2014 (full text), Wikipedia's
+"Bernoulli polynomials" and "Euler–Maclaurin formula". Everything else at snippet depth. Davis and Rabinowitz not
+checked.
+
+| | verdict | sources |
+| --- | --- | --- |
+| Y1 midpoint rule by Poisson summation | found (opened) | L. N. Trefethen and J. A. C. Weideman, "The exponentially convergent trapezoidal rule", *SIAM Review* 56(3), 385–458 (2014), doi:10.1137/130932132: §5 I_h − I = 2π Σ_{j≠0} ŵ(2πj/h) (Poisson 1820s; Turing 1943; Davis 1959); its sharpness example, a Lorentzian sampled evenly, I_h = (π/L)·coth(πL/h), is CDW's equal row read from a height. The x/sinh x factor: the midpoint rule on e^{λx} is off by (λh/2)/sinh(λh/2), the Bernoulli generating function at ½ (Wikipedia, opened); the step to t/(2 sinh(t/2)) is one line, not seen stated. No gravity |
+| Y2 equivalent sources, point-mass error | partly (snippets) | C. N. G. Dampney, "The equivalent source technique", *Geophysics* 34(1), 39–53 (1969), doi:10.1190/1.1439996: sources at depth 2.5 to 6 station spacings, empirical, ill-conditioned outside (Harmonica's default 4.5, github.com/fatiando/harmonica issue 424); Heck and Seitz, *J. Geodesy* 81, 121–136 (2007), doi:10.1007/s00190-006-0094-0 (the point mass the tesseroid's zero order); Grombein, Seitz and Heck, *J. Geodesy* (2013), doi:10.1007/s00190-013-0636-1; Uieda, Barbosa and Braitenberg, *Geophysics* 81(5), F41–F48 (2016), doi:10.1190/geo2015-0204.1 (a distance–size ratio D, empirical, about 1 for attraction, 4 for gradients); Soler and Uieda, *GJI* 227(3), 1768–1783 (2021). All rules of thumb in distance over spacing; none closed, none a count of stations, none tied to a far end |
+| Y3 station spacing and aliasing | partly (snippets) | Nyquist, e^{−kz} damping, "a body as big as it is deep" (EPA); Keating 1993, Lynch and King 1983. No rule tying the telling apart of discrete sources to the density of stations |
+| Y4 the threshold in this form | not found | |
+| Y5 x/sinh x − 1 in a potential-field setting | not found | only as the midpoint rule's kernel (Y1) |
+| Y6 places equal in harmonic measure | partly (snippets) | J. P. Boyd, *J. Comput. Phys.* (1987), doi:10.1016/0021-9991(87)90158-6 (y = L·cot t: equal steps of the Poisson kernel's measure from height L); Boyd, *JCP* 70(1), 63–88 (1987); N. Hale and L. N. Trefethen, "New quadrature formulas from conformal maps", *SIAM J. Numer. Anal.* 46(2), 930–948 (2008), doi:10.1137/07068607X; tanh-sinh (Trefethen–Weideman §14). Nothing in survey design |
+
+## What the search shows
+
+My expectations held: Y1 found, Y2, Y3 and Y6 found in part (as rules of thumb and as quadrature, as I expected),
+Y4 and Y5 not found. The mechanism is classical numerical analysis, in print whole (Trefethen and Weideman's
+Lorentzian row is our equal row). The geophysics has the question in empirical form: Dampney's sources at 2.5 to 6
+spacings deep and Uieda's distance–size ratio are the field's answer to "when do point masses stand in for a body",
+found by trial. Not found: that answer in closed form, as a count of the read's places per mass (κ*, 2.5 to 38 by
+geometry), set by the read's rate at the matter's far end. So the parts are classical and the assembly was not seen;
+by R1206 it is not well known. Snippet depth only (R925): a citation trace through Dampney's and Uieda's citing
+papers is the next check before anything is claimed outside the working papers.

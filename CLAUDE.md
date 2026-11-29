@@ -684,6 +684,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   code; the model is unchanged under D₁ ↦ −D₁ − b): held positive D₁ = 1.64 ± 0.39 m against 2.0, J1′ not killed (SPN R1297). Run 14
   (`runs/fcl/fcl14.py`): the tunnel alone reads 2.11 m (a box reads nearly as a line), the authors' site model 1.82 m (the walls
   and ground 14% shallower), the data within half an error of the model. Hold a fitted depth's sign, not its absolute value.
+  R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
+  Weideman 2014, the midpoint rule by Poisson summation); geophysics has the question empirically (Dampney 1969's 2.5 to 6
+  spacings deep, Uieda et al. 2016's distance–size ratio); the closed-form count κ* by the far end not found. Snippets only.
   R1305 (29 Nov; Tom: "Yes"): ACT run 3 (`runs/act/act3.py`, nothing killed): the parting constant predicted across six
   geometries from the slow end alone (|x/sinh x − 1| = 1, x = κ·L·u′/2), 2.53 to 38.3, each within 0.4% at N = 256, the
   order as predicted: a law of the stage. Not in any paper.
