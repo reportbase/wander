@@ -115,3 +115,36 @@ condition number of 7.7·10⁷. Discreteness does not explain his lower bound at
 explains why a window exists and why its two ends are tied. Classical in its parts (Feynman's grid, the circulant
 structure); the closed forms and their product were not found in the citation trace (`plans/act-literature.md`,
 Search 2), with Oliveira et al. 2026 still to read. Dampney's own criterion (2.5 or 2) and its reasons not read.
+
+### Run 3, planned (29 Nov; Tom: "1 2"): the ratio taken end by end
+
+Predictions written and committed before the run (`runs/acs/acs3.py`, not yet written when this was committed).
+
+The aliasing from the mass's upper pole p = m + ic is complex, Z(m) = −π·r(m)·(cot(πp/Δ) + i), r(m) its residue, and
+for a real point mass E_point(m) = 2·Re Z(m) + E_read(m), E_read the read's own poles' term (no phase in m, of order
+e^(−2πd/Δ)). Z decays upward, so the smear's integral of Z splits exactly at its ends by deforming the path onto the
+vertical lines through them: ∫_a^b Z dm = ∫_a^(a+i∞) Z − ∫_b^(b+i∞) Z + 2πi·Res_(m=3i) Z (r's one pole above the axis).
+A ray of masses with one end (a, or b) and its far end 1,000 away gives the row's and the smear's terms of that end
+alone (the far end's share 2.5·10⁻⁵ by |r(±1000)/r(end)|). Worked out before the run: by Poisson summation the
+midpoint row's end term against the integral's, for h = r·e^(iωm), ω = 2π/Δ, x = ωs/2 = πs/Δ, is, at either end,
+
+ρ_end = (x/sin x)·[1 + i·(r′/r)(end)·(s/2)·(cot x − 1/x) + O(s²)],
+
+so the whole-segment law fails only by the phase: real parts taken of a sum of two end terms that rotate apart.
+|r′/r| = 0.26 at a = −3 and 0.25 at b = 5, so the first-order term is about 1.6%·|cot x − 1/x| at s = 0.125
+(2.8% at x = 2.5, 4% at 2.7) and twice that at s = 0.25. The second harmonic (weight e^(−2πc/Δ), its own factor
+2x/sin 2x) adds under 0.1% at s = 0.125 and under 0.5% at s = 0.25 on this grid.
+
+- **G0 (check).** 2·Re Z + E_read equals E_point (run 1's cot form) to 10⁻²⁵ at three Δ and three m.
+- **F1 (no blow-up end by end).** For each end alone, |ρ_end/(x/sin x) − 1| ≤ 5% at s = 0.125 and ≤ 10% at s = 0.25,
+  on run 1's twelve x and x = 2.3, 2.4, 2.45, 2.55, 2.6, 2.7 (where run 1's whole-segment ratio was off 4.8% to 681%).
+- **F2 (the first order).** ρ_end against the first-order formula: within 1% at s = 0.125 on the same x and at x = 2.9,
+  within 3% at s = 0.25 (x ≤ 2.7).
+- **F3 (it is first order in s).** Where the deviation from x/sin x exceeds 0.5% at s = 0.125, the deviation at
+  s = 0.25 over the one at s = 0.125 is within 20% of 2.
+- **F4 (run 1's misses explained).** The whole-segment real ratio predicted from the two ends (each end's exact smear
+  term times its first-order ρ_end, real parts taken, E_read added to both) is off the actual by at most a fifth of
+  x/sin x's miss, at N = 64, x = 2.5 and 2.7, and N = 32, x = 2.5.
+
+Kill: any clause outside its tolerance. F1 is the test that can fail: if an end's own ratio strays as the whole
+segment's did, the cancellation reading (run 1, post hoc) is wrong.
