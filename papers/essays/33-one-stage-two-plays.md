@@ -552,7 +552,10 @@ and at exactly one station per mass the row resonates, reading a thousand times 
 own places never do. The law belongs to each end of the row; a whole survey adds the two ends, and where they cancel
 it can stray as far as it likes. And the surveyors' rule of thumb for how deep to put their stand-in masses turns out
 to be one curve: too shallow and the stand-ins ripple between stations by 1/sinh(2πu), too deep and fitting them is
-ill-conditioned by cosh(πu), and the one is the other squared, near enough. And for a body of 27 masses the join ends all, none or half mass by mass, and counts the ones inside.
+ill-conditioned by cosh(πu), and the one is the other squared, near enough. Put together: when a read sees a row as
+pieces is a matter of layout, not of counting; even spacing buys a resonance; a finite survey keeps the law only where
+its two ends do not cancel; and the surveyors' lower bound has some reason other than discreteness. None of it has yet
+been looked for in a measured profile. And for a body of 27 masses the join ends all, none or half mass by mass, and counts the ones inside.
 
 ## 17. What was killed
 
