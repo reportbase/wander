@@ -684,6 +684,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   code; the model is unchanged under D₁ ↦ −D₁ − b): held positive D₁ = 1.64 ± 0.39 m against 2.0, J1′ not killed (SPN R1297). Run 14
   (`runs/fcl/fcl14.py`): the tunnel alone reads 2.11 m (a box reads nearly as a line), the authors' site model 1.82 m (the walls
   and ground 14% shallower), the data within half an error of the model. Hold a fitted depth's sign, not its absolute value.
+  R1300 (29 Nov; Tom: "the cauchy works for distance and density"; "close mass has more gravity than far away mass";
+  "do the search, then add it to the papers"): **gravity's Cauchy is one curve: width the mass's distance, total the mass
+  (2πG·M, Gauss), height what is felt at the foot (GM/d²)**; the body's size not given. Searched: textbook geophysics,
+  stated apart (Hammer 1945; Blakely 1995 §3.4, ch. 10, §12.1), kernel never called Cauchy, none in Wikipedia's *Gravity
+  anomaly*. *Reads and Writes* §7 "One curve", physics paper §6.4. Discreteness and density as actors: a reading, untested.
   GAR (`plans/gar-plan.md` + `runs/gar/`, 29 Nov; SPN R1299; Tom: "gravity is the payload, we can just create a place holder
   array to make the math work, look for beautiful patterns"): exact. Gravity's pull on a line as an array read at the read's K
   equal-heat places: error one closed form in a = the mass's mirror seen from the standpoint, |a| = tanh(D/2); exact from two
