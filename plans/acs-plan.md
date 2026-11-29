@@ -148,3 +148,27 @@ so the whole-segment law fails only by the phase: real parts taken of a sum of t
 
 Kill: any clause outside its tolerance. F1 is the test that can fail: if an end's own ratio strays as the whole
 segment's did, the cancellation reading (run 1, post hoc) is wrong.
+
+### Run 3 (`runs/acs/acs3.py`, output `acs-run3.txt`)
+
+- **G0 not killed.** 2·Re Z + E_read equals E_point to 4.9·10⁻³².
+- **F1 not killed.** Each end alone stays near x/sin x everywhere: worst 3.9% at s = 0.125 (x = 2.7) and 7.7% at
+  s = 0.25, growing smoothly with x, both ends alike (left and right within 0.1 percentage point). No blow-up where
+  run 1's whole-segment ratio was off 12.9% (x = 2.5) and 681% (x = 2.7).
+- **F2 not killed.** Against the first-order formula the ends are within 0.13% at s = 0.125 to x = 2.7 (0.51% at
+  x = 2.9) and within 0.63% at s = 0.25.
+- **F3 not killed.** At all 28 points with a deviation over 0.5%, doubling s doubles it: 1.978 to 2.02, worst
+  |q/2 − 1| = 0.011.
+- **F4 not killed.** The whole segment rebuilt from its two ends: 3.6370 against the actual 3.6382 (x/sin x 4.177) at
+  N = 64, x = 2.5; 49.70 against 49.34 (x/sin x 6.318) at x = 2.7; 4.471 against 4.448 (x/sin x 4.177) at N = 32,
+  x = 2.5. The misses are 0.09 to 0.0085 of x/sin x's (worst 0.085 of it, against my 0.2).
+
+### What run 3 shows
+
+The law of even stations is an end's law: each end's row term over its smear term is x/sin x to first order in s, its
+correction i·(r′/r)·(s/2)·(cot x − 1/x) complex, so it turns the phase and hardly the size. A real reading adds two
+such terms whose phases e^(2πiL₁/Δ) and e^(2πiL₂/Δ) rotate apart as Δ changes; where their real parts nearly cancel,
+the small phase turn is all that is left, and the whole segment's ratio leaves x/sin x by any amount (run 1's 681%).
+So E1's and E3's kills are explained, not repaired: judged on a whole segment the law fails wherever the ends cancel,
+and that is a property of a real survey too. Classical in its parts (Poisson summation, end corrections of the
+midpoint rule).

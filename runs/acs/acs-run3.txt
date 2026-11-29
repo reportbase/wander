@@ -1,0 +1,112 @@
+G0: 2 Re Z + E_read against E_point, worst 4.93e-32 -> not killed
+ends, s = 0.125
+  x= 0.2  left  rho=     (1.00618 - 0.00101102j)  dev from x/sin x   0.00113  from first order  0.000437
+  x= 0.2 right  rho=    (1.00634 + 0.000947862j)  dev from x/sin x   0.00101  from first order  0.000419
+  x= 0.4  left  rho=      (1.02702 - 0.0022481j)  dev from x/sin x   0.00219  from first order   4.37e-5
+  x= 0.4 right  rho=      (1.0273 + 0.00218934j)  dev from x/sin x   0.00213  from first order   5.56e-5
+  x= 0.6  left  rho=     (1.06229 - 0.00347688j)  dev from x/sin x   0.00329  from first order    6.3e-5
+  x= 0.6 right  rho=     (1.06273 + 0.00336557j)  dev from x/sin x   0.00317  from first order   4.41e-5
+  x= 0.8  left  rho=     (1.11476 - 0.00496055j)  dev from x/sin x   0.00447  from first order   6.28e-5
+  x= 0.8 right  rho=      (1.11538 + 0.0048102j)  dev from x/sin x   0.00432  from first order   4.81e-5
+  x= 1.0  left  rho=     (1.18779 - 0.00677681j)  dev from x/sin x   0.00573  from first order   7.16e-5
+  x= 1.0 right  rho=     (1.18864 + 0.00657668j)  dev from x/sin x   0.00554  from first order   5.96e-5
+  x= 1.2  left  rho=     (1.28669 - 0.00910976j)  dev from x/sin x    0.0071  from first order   8.39e-5
+  x= 1.2 right  rho=     (1.28782 + 0.00884805j)  dev from x/sin x   0.00688  from first order   7.59e-5
+  x= 1.4  left  rho=      (1.41959 - 0.0122389j)  dev from x/sin x   0.00865  from first order  0.000101
+  x= 1.4 right  rho=       (1.4211 + 0.0118972j)  dev from x/sin x   0.00838  from first order   9.77e-5
+  x= 1.6  left  rho=        (1.5992 - 0.016632j)  dev from x/sin x    0.0104  from first order  0.000126
+  x= 1.6 right  rho=      (1.60125 + 0.0161819j)  dev from x/sin x    0.0101  from first order  0.000129
+  x= 1.8  left  rho=      (1.84626 - 0.0231301j)  dev from x/sin x    0.0126  from first order  0.000165
+  x= 1.8 right  rho=      (1.84909 + 0.0225277j)  dev from x/sin x    0.0122  from first order  0.000176
+  x= 2.0  left  rho=       (2.19647 - 0.033367j)  dev from x/sin x    0.0152  from first order  0.000224
+  x= 2.0 right  rho=       (2.20051 + 0.032541j)  dev from x/sin x    0.0148  from first order  0.000247
+  x= 2.2  left  rho=      (2.71638 - 0.0508721j)  dev from x/sin x    0.0188  from first order  0.000321
+  x= 2.2 right  rho=      (2.72247 + 0.0496964j)  dev from x/sin x    0.0183  from first order  0.000365
+  x= 2.3  left  rho=      (3.07823 - 0.0646958j)  dev from x/sin x    0.0211  from first order  0.000397
+  x= 2.3 right  rho=      (3.08593 + 0.0632706j)  dev from x/sin x    0.0205  from first order  0.000459
+  x= 2.4  left  rho=        (3.545 - 0.0845039j)  dev from x/sin x    0.0239  from first order  0.000502
+  x= 2.4 right  rho=      (3.55497 + 0.0827501j)  dev from x/sin x    0.0233  from first order  0.000588
+  x=2.45  left  rho=      (3.83204 - 0.0977926j)  dev from x/sin x    0.0256  from first order  0.000572
+  x=2.45 right  rho=      (3.84351 + 0.0958411j)  dev from x/sin x     0.025  from first order  0.000675
+  x= 2.5  left  rho=       (4.16605 - 0.114306j)  dev from x/sin x    0.0275  from first order  0.000656
+  x= 2.5 right  rho=       (4.17938 + 0.112123j)  dev from x/sin x    0.0268  from first order  0.000779
+  x=2.55  left  rho=       (4.55898 - 0.135169j)  dev from x/sin x    0.0297  from first order  0.000763
+  x=2.55 right  rho=       (4.57462 + 0.132719j)  dev from x/sin x     0.029  from first order  0.000913
+  x= 2.6  left  rho=        (5.02715 - 0.16207j)  dev from x/sin x    0.0323  from first order  0.000898
+  x= 2.6 right  rho=       (5.04574 + 0.159321j)  dev from x/sin x    0.0316  from first order   0.00108
+  x= 2.7  left  rho=       (6.29144 - 0.245675j)  dev from x/sin x    0.0391  from first order    0.0013
+  x= 2.7 right  rho=       (6.31894 + 0.242205j)  dev from x/sin x    0.0383  from first order   0.00161
+  x= 2.9  left  rho=        (12.017 - 0.823805j)  dev from x/sin x    0.0685  from first order   0.00389
+  x= 2.9 right  rho=        (12.098 + 0.820247j)  dev from x/sin x    0.0677  from first order   0.00514
+ends, s = 0.25
+  x= 0.2  left  rho=     (1.00817 - 0.00135616j)  dev from x/sin x   0.00199  from first order   0.00181
+  x= 0.2 right  rho=     (1.00398 + 0.00242471j)  dev from x/sin x   0.00362  from first order   0.00282
+  x= 0.4  left  rho=     (1.02498 - 0.00412571j)  dev from x/sin x   0.00455  from first order   0.00183
+  x= 0.4 right  rho=     (1.02561 + 0.00386425j)  dev from x/sin x   0.00406  from first order   0.00176
+  x= 0.6  left  rho=     (1.06153 - 0.00785007j)  dev from x/sin x   0.00746  from first order     0.001
+  x= 0.6 right  rho=     (1.06323 + 0.00593727j)  dev from x/sin x   0.00562  from first order   0.00079
+  x= 0.8  left  rho=      (1.11454 - 0.0101037j)  dev from x/sin x   0.00908  from first order  0.000196
+  x= 0.8 right  rho=     (1.11577 + 0.00988162j)  dev from x/sin x   0.00888  from first order   0.00027
+  x= 1.0  left  rho=       (1.1871 - 0.0134127j)  dev from x/sin x    0.0113  from first order  0.000242
+  x= 1.0 right  rho=      (1.18862 + 0.0132894j)  dev from x/sin x    0.0112  from first order  0.000361
+  x= 1.2  left  rho=      (1.28561 - 0.0181641j)  dev from x/sin x    0.0142  from first order  0.000381
+  x= 1.2 right  rho=       (1.28791 + 0.017651j)  dev from x/sin x    0.0137  from first order  0.000335
+  x= 1.4  left  rho=       (1.4182 - 0.0244685j)  dev from x/sin x    0.0173  from first order  0.000416
+  x= 1.4 right  rho=      (1.42129 + 0.0237901j)  dev from x/sin x    0.0168  from first order  0.000358
+  x= 1.6  left  rho=      (1.59721 - 0.0330037j)  dev from x/sin x    0.0207  from first order  0.000609
+  x= 1.6 right  rho=      (1.60113 + 0.0321614j)  dev from x/sin x    0.0201  from first order  0.000689
+  x= 1.8  left  rho=      (1.84364 - 0.0460801j)  dev from x/sin x    0.0251  from first order  0.000645
+  x= 1.8 right  rho=      (1.84919 + 0.0450677j)  dev from x/sin x    0.0244  from first order  0.000698
+  x= 2.0  left  rho=      (2.19258 - 0.0663784j)  dev from x/sin x    0.0303  from first order   0.00087
+  x= 2.0 right  rho=       (2.20044 + 0.065075j)  dev from x/sin x    0.0296  from first order  0.000982
+  x= 2.2  left  rho=       (2.71019 - 0.101039j)  dev from x/sin x    0.0373  from first order   0.00124
+  x= 2.2 right  rho=      (2.72187 + 0.0993518j)  dev from x/sin x    0.0365  from first order   0.00145
+  x= 2.3  left  rho=       (3.07013 - 0.128358j)  dev from x/sin x    0.0419  from first order   0.00153
+  x= 2.3 right  rho=       (3.08473 + 0.126441j)  dev from x/sin x     0.041  from first order   0.00182
+  x= 2.4  left  rho=       (3.53402 - 0.167467j)  dev from x/sin x    0.0474  from first order   0.00192
+  x= 2.4 right  rho=       (3.55268 + 0.165321j)  dev from x/sin x    0.0465  from first order   0.00233
+  x=2.45  left  rho=       (3.81907 - 0.193661j)  dev from x/sin x    0.0508  from first order   0.00218
+  x=2.45 right  rho=       (3.84038 + 0.191408j)  dev from x/sin x    0.0498  from first order   0.00267
+  x= 2.5  left  rho=       (4.15053 - 0.226202j)  dev from x/sin x    0.0545  from first order   0.00249
+  x= 2.5 right  rho=       (4.17504 + 0.223872j)  dev from x/sin x    0.0536  from first order   0.00309
+  x=2.55  left  rho=        (4.5401 - 0.267273j)  dev from x/sin x    0.0589  from first order   0.00288
+  x=2.55 right  rho=       (4.56853 + 0.264898j)  dev from x/sin x    0.0579  from first order   0.00362
+  x= 2.6  left  rho=       (5.00381 - 0.320165j)  dev from x/sin x     0.064  from first order   0.00337
+  x= 2.6 right  rho=       (5.03713 + 0.317812j)  dev from x/sin x     0.063  from first order   0.00428
+  x= 2.7  left  rho=       (6.25307 - 0.484347j)  dev from x/sin x    0.0773  from first order   0.00485
+  x= 2.7 right  rho=        (6.3004 + 0.482458j)  dev from x/sin x    0.0764  from first order   0.00634
+F1: worst deviation from x/sin x, s=0.125: 0.0391  s=0.25: 0.0773 -> not killed
+F2: worst from first order, s=0.125 (to 2.9): 0.00514  s=0.25: 0.00634 -> not killed
+  F3 left x=1.0: ratio of deviations 1.98
+  F3 right x=1.0: ratio of deviations 2.02
+  F3 left x=1.2: ratio of deviations 1.997
+  F3 right x=1.2: ratio of deviations 1.994
+  F3 left x=1.4: ratio of deviations 2.002
+  F3 right x=1.4: ratio of deviations 1.999
+  F3 left x=1.6: ratio of deviations 1.987
+  F3 right x=1.6: ratio of deviations 1.986
+  F3 left x=1.8: ratio of deviations 1.995
+  F3 right x=1.8: ratio of deviations 2.0
+  F3 left x=2.0: ratio of deviations 1.992
+  F3 right x=2.0: ratio of deviations 1.999
+  F3 left x=2.2: ratio of deviations 1.989
+  F3 right x=2.2: ratio of deviations 1.998
+  F3 left x=2.3: ratio of deviations 1.987
+  F3 right x=2.3: ratio of deviations 1.998
+  F3 left x=2.4: ratio of deviations 1.985
+  F3 right x=2.4: ratio of deviations 1.997
+  F3 left x=2.45: ratio of deviations 1.984
+  F3 right x=2.45: ratio of deviations 1.997
+  F3 left x=2.5: ratio of deviations 1.983
+  F3 right x=2.5: ratio of deviations 1.996
+  F3 left x=2.55: ratio of deviations 1.982
+  F3 right x=2.55: ratio of deviations 1.996
+  F3 left x=2.6: ratio of deviations 1.98
+  F3 right x=2.6: ratio of deviations 1.995
+  F3 left x=2.7: ratio of deviations 1.978
+  F3 right x=2.7: ratio of deviations 1.993
+F3: 28 points; worst |q/2 - 1| 0.0111 -> not killed
+F4 N=64 x=2.5: actual 3.63824  from ends 3.63702  x/sin x 4.1773  (decomposed smear off 1.08e-11)  miss 0.000335 against 0.148
+F4 N=64 x=2.7: actual 49.3364  from ends 49.7001  x/sin x 6.31756  (decomposed smear off 9.94e-9)  miss 0.00737 against 0.872
+F4 N=32 x=2.5: actual 4.44789  from ends 4.47096  x/sin x 4.1773  (decomposed smear off 5.13e-21)  miss 0.00519 against 0.0608
+F4: worst miss over x/sin x miss 0.0852 -> not killed
