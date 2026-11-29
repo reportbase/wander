@@ -691,6 +691,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Run 3 (R1309; Tom: "1 2"): the law end by end, x/sin x·(1 + i(r′/r)(s/2)(cot x − 1/x)), nothing killed; the whole
   segment fails only where its ends cancel. ACS in *Reads and Writes* §7, the physics paper §6.4, essay 33 §16–§17.
   R1310 (Tom: "Add it to the papers and merge"): the fine-read runs' lessons together in the same three places; no new claim.
+  DEN (`plans/den-plan.md` + `runs/den/den.py <MOESM4 xlsx>`, 29 Nov; SPN R1311; Tom: "Density is of great interest to me"):
+  Stray's measured gradient's height read as the missing mass per metre, λ = A/(2G): data −3,778 ± 1,434 kg/m against the
+  plans' −7,454 (M2 killed), the authors' site model read the same way −4,377 (M3 not killed); neighbours move the depth
+  read 14%, the mass read 46%. The density only with the plans' area carried in. M5 killed by its letter. Not in any paper.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and

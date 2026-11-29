@@ -55,3 +55,42 @@ a statement about the data's power.
 ## Runs
 
 (below this line, written after the run)
+
+### Run 1 (`runs/den/den.py`, output `runs/den/den-run1.txt`), 29 November: M2 and M5 killed; the mass is the site's, as the depth was
+
+Data as FCL run 13 (Source Data Fig. 3, `41586_2021_4315_MOESM4_ESM.xlsx`, sha256 `d17b73b6…94aadc`, not committed). The
+sensor-pair fit of FCL run 14, its errors from the fit's Jacobian on the stated errors (unscaled), G = 6.674·10⁻¹¹:
+
+| curve | D₁ | A (E m²) | λ = A/2G | χ² |
+| --- | --- | --- | --- | --- |
+| the data | 1.639 ± 0.388 m | −504 ± 191 | **−3,778 ± 1,434 kg/m** | 23.8 |
+| the authors' site model (Fig. 3a's model column) | 1.821 ± 0.441 m | −584 ± 238 | −4,377 ± 1,785 kg/m | 5.6 |
+| the tunnel alone (2.05 × 2.02 m at −1,800) | 2.114 ± 0.378 m | −1,074 ± 340 | −8,042 ± 2,549 kg/m | 0.06 |
+
+All three A come out negative, the deficit's sign; the data's values are referenced to the station at 0 m, which the
+constant carries.
+
+- **M0 not killed**: u = D₁/s ≥ 3.28, the discreteness ripple 1/sinh(2πu) = 2.3·10⁻⁹. The even stations add nothing here.
+- **M1 not killed**: the box read as a line gives −8,042 kg/m against its true −7,454, 7.9% high (it reads 6% deep, so a
+  little more height is needed, as expected).
+- **M2 KILLED**: the data give −3,778 ± 1,434 kg/m against the plans' −7,454, 2.56 errors and 49% short. With the outside
+  area, a density of 912 ± 346 kg/m³ against 1,800.
+- **M3 not killed**: the authors' own site model read by the same rule gives −4,377, 0.42 errors from the data.
+- **M4 not killed**: values × 7 give A × 7.0000001 with D₁ moved 1.5·10⁻⁸ m; lengths × 3 at one density give D₁ × 3 and λ × 9,
+  the same density read (1,942 kg/m³ both).
+- **M5 KILLED by its letter**: the plans' −7,454 and a lined tunnel's −4,077 are 3,374 kg/m apart, more than the 2,867 of two
+  errors, so the data do tell them apart, and sit at the lined value (0.21 errors from it). But M3 says why not to read
+  that as the lining: the authors' model has no lining and reads −4,377 too. What lowers the height is the site's other
+  bodies (the walls and the ground), and the data cannot tell those from a lining.
+
+Post hoc, reported: with D₁ held at the plans' 2.0 m the fit is poor (χ² 75.5) and λ falls to −343 ± 670; the mass and the
+depth are read together and are strongly tied.
+
+**What it says.** On the one open measured curve over a body known from its plans, the curve's width and height give the
+two things the sorting says they give: the depth with no amount, and the missing mass per metre with G carried in. No
+density comes out of the curve; one comes out only when the plans' area is divided in. Both readings agree with the
+authors' own model of the site read the same way (depth within half an error, mass within half an error). Against the
+tunnel alone they part, and they part unequally: the site's other bodies move the depth read 14% (2.11 → 1.82 m) but the
+mass read 46% (−8,042 → −4,377). The width is the stage's and barely notices the neighbours; the height is the paint's
+and takes up everything else in view. The measured mass is the site's, not the tunnel's, and the density read from it
+with the tunnel's area alone (912 kg/m³) is half the soil's for that reason, as far as these 17 stations can say.
