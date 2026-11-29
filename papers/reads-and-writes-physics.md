@@ -574,6 +574,23 @@ ring √(θ₊|θ₋|), the geometric mean of their distances, and place a lens 
 of their distances' ratio; an isothermal sphere's ring is the arithmetic mean instead. A mass in each case needs G and a
 length carried in. [exact: FCL, GDI]
 
+One curve, three readings. Gravity's Cauchy on a plane below which a mass lies has a width, a total and a height, and
+each is a different thing. The width is the mass's distance (a line mass's half-width its depth exactly; a point mass's
+two-dimensional Cauchy has scale d, its profile through the foot half-width 0.766·d); the total is the mass, 2πG·M
+through the plane whatever the depth or shape, Gauss's law; the height is what is felt at the foot, the total over the
+spread, GM/d² for a point, so a near mass pulls harder there than a far one of the same mass and the inverse square is
+that height. Each piece is textbook gravity prospecting (Hammer 1945; Blakely 1995, §3.4, ch. 10, §12.1), stated apart
+and never with the kernel named; the general account (Wikipedia's *Gravity anomaly*) has none of them. The body's own
+size and shape are not given: a ball and a point alike. [exact: GRV, FCL; *Reads and Writes* §7]
+
+Gauss's law with no π. A point mass's pull through a patch is in proportion to the share of directions it fills, and a
+triangle's share has the half-slope N/D of Van Oosterom and Strackee (1983), a whole-number pair for corners with whole
+coordinates and distances; triangles join by multiplying the pairs D + iN. Around the mass the join comes home after one
+pass of the horizon, a positive real number ("all", the DHV's 4πG); not around it, home with none; a cap on a plane
+through the mass reaches the horizon, a negative real number ("half", Euler's −1). Newton's field integrated with no π
+gives the angle the pair names. The pieces are classical (with Heaviside's rationalized units); the reading beside
+Euler's identity is ours, and no number differs. [exact: GSH; *Reads and Writes* §7]
+
 Motion and delay. A moving mass's look points where the light left; its weak-field pull points where it is now, off only
 at the speed's square (on the line of motion past c/√3 a body at rest is pushed, a known result). A mass at rest but
 accelerating is looked at, and pulled by an opposite charge, toward ½aT² along its acceleration, T the light-time; its
@@ -962,6 +979,8 @@ A* 392, 45–57.
 Bitter, T. and Dubbers, D. (1987). Manifestation of Berry's topological phase in neutron spin rotation. *Physical Review
 Letters* 59, 251–254.
 
+Blakely, R. J. (1995). *Potential Theory in Gravity and Magnetic Applications.* Cambridge University Press.
+
 Bondi, H. (1964). *Relativity and Common Sense*. Doubleday.
 
 Bramon, A., Garbarino, G. and Hiesmayr, B. C. (2004). Quantitative complementarity in two-path interferometry.
@@ -1024,6 +1043,8 @@ Greenberger, D. M. and Yasin, A. (1988). Simultaneous wave and particle knowledg
 Letters A* 128, 391–394.
 
 Haff, P. K. (1983). Grain flow as a fluid-mechanical phenomenon. *Journal of Fluid Mechanics* 134, 401.
+
+Hammer, S. (1945). Estimating ore masses in gravity prospecting. *Geophysics* 10(1), 50–62.
 
 Hagley, E. W. and Pipkin, F. M. (1994). Separated oscillatory field measurement of hydrogen 2S₁/₂–2P₃/₂ fine structure
 interval. *Physical Review Letters* 72, 1172–1175.

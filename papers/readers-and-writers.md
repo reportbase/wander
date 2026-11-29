@@ -1827,6 +1827,49 @@ give a mass: masses stand to pulls as V stands to a read, one strength in a unit
 carried in. Two pull strengths a counted step apart give a distance in steps, d/B = 1/(√ρ − 1), a parallax of gravity's
 own with no mass in it (FCL run 12).
 
+*One curve: its width, its total and its height* (R1300; Tom: "The cauchy works for distance and density, the physical
+extent, how far out extends, and the physical mass, how much mass it has."; "But close mass has more gravity than far
+away mass."). Gravity's Cauchy carries two numbers, and they part. Its width is how far off the mass is: a line mass c
+below a line pulls on it as C(x; m, c), half-width c exactly; a point mass d below a plane pulls on it as the
+two-dimensional Cauchy of scale d, which along a profile through its foot is (1 + x²/d²)^(−3/2), half-width 0.766·d. Its
+total is how much mass there is: 2πG·M through the whole plane, whatever the depth or the shape (2πG times the mass per
+unit length for a line). Its height is what is felt at the foot, the total over its spread: 2GM′/c for the line, GM/d²
+for the point. So a near mass pulls harder there than a far one of the same mass, the same total gathered into a tall,
+narrow curve, and the inverse square is that height. The width is a ratio, read in the reader's own height and unmoved
+by scaling; the total is an amount, G and a unit carried in. What the curve does not give is the body's own size or
+shape: a ball and a point of one mass at one centre draw it alike (R1197), and a body's size shows only as a departure
+from one Cauchy (FCL runs 8, 12).
+
+In the standard accounts these are textbook geophysics, stated apart. The total gives the excess mass, by Gauss's law,
+"no assumptions … about the shape of the source or how the density is distributed" (Hammer 1945; Blakely 1995, §3.4,
+eq. 3.25); the width gives the depth (the half-width rules, Blakely 1995, ch. 10, about 1.3 half-widths to a sphere's
+centre along a profile); the peak of a sphere is GM/d²; a reader raised is the Poisson integral, upward continuation
+(Blakely 1995, §12.1, after Henderson). Blakely's text names Cauchy only for the Cauchy–Riemann conditions, never the
+kernel; the general account (Wikipedia's *Gravity anomaly*, read 29 November 2026) states none of the four and sends
+its formulas to *Gravity of Earth*. So by R1206 the pieces are well known within gravity prospecting and not in the
+general account, and nowhere found are they said to be one curve's width, total and height, or the kernel called the
+read's law. The sorting is ours; the physics is not new.
+
+*The whole pull with no π* (R1301; Tom: "it knows this in real time, it does not use pi to calculate it. That is our dhv
+explanation."; "you don't have a vantage to gravity. It's surrounds you continuously"; "there must be a simplification
+like we did with ehulers identity, without pi and e"). Gravity adds every direction at a place, now, as arrows, and gives
+no vantage: no facing, no point picked, nothing hidden behind anything, no horizon; a place, and turning it changes
+nothing (by the equivalence principle the uniform part cannot even be felt at one point, only differences between
+places). The 4πG of Gauss's law is the DHV's account of that sum, and it has a form with no π, as Euler's identity has.
+A point mass sends its pull through a patch in proportion to the share of directions the patch fills; a triangle's share
+has the half-slope N/D of Van Oosterom and Strackee (1983), a whole-number pair when the corners have whole coordinates
+and whole distances from the mass, and triangles join by multiplying their pairs D + iN, tangent addition kept as a pair.
+A closed surface around the mass is the join that comes home after passing the horizon once: a positive real number,
+"all". One not around it comes home with no pass, "none". A cap whose rim lies in a plane through the mass is the join
+that reaches the horizon: a negative real number, "half", Euler's −1. So e^(iπ) = −1 is the slopes' join reaching the
+horizon and Gauss's law the shares' join coming home, the one root in either a corner's distance (GSH: 200 tetrahedra
+around the mass and 200 not, an irregular octahedron, 20 caps, all exact; Newton's field integrated with no π giving the
+angle the pair names to 5.6·10⁻¹⁵; run 1's P3 killed by my code, P4 by my quadrature). The formula, Gauss's law and
+Heaviside's rationalized units, which move the 4π between the field law and the point law, are classical, and given the
+formula the runs check the code and the claim of rationality; the reading, Gauss's law beside Euler's identity as two
+joins of rational half-slopes, was not found. It is the same result derived more simply (R1229), and it says nothing of
+how gravity does the sum: the join is our account of it.
+
 *Where a look and a pull part.* A pull has no facing; given one for a moment, its two halves subtract to the pull along
 it, where a read's two halves add to all there is: the read's is an order statistic, the pull's a first moment, a sum,
 gravity on the paint's side of §4's split (FCL runs 6, 10). A hidden body adds nothing to a look and its whole share to
@@ -3387,6 +3430,7 @@ The mountain walk's two corners and paces: `plans/breath-note.md` §5. The strid
   A* 392, 45–57.
 - Bitter, T. and Dubbers, D. (1987). Manifestation of Berry's topological phase in neutron spin rotation. *Physical Review
   Letters* 59, 251–254.
+- Blakely, R. J. (1995). *Potential Theory in Gravity and Magnetic Applications.* Cambridge University Press.
 - Bonnet, O. (1848). Mémoire sur la théorie générale des surfaces. *Journal de l'École Polytechnique* 19, 1–146.
 - Boole, G. (1857). On the comparison of transcendents, with certain applications to the theory of definite
   integrals. *Philosophical Transactions of the Royal Society of London* 147, 745–803.
@@ -3437,6 +3481,7 @@ The mountain walk's two corners and paces: `plans/breath-note.md` §5. The strid
 - Greenberger, D. M. and Yasin, A. (1988). Simultaneous wave and particle knowledge in a neutron interferometer.
   *Physics Letters A* 128, 391–394.
 - Haar, A. (1933). Der Massbegriff in der Theorie der kontinuierlichen Gruppen. *Annals of Mathematics* 34, 147–169.
+- Hammer, S. (1945). Estimating ore masses in gravity prospecting. *Geophysics* 10(1), 50–62.
 - Hölder, O. (1889). Ueber einen Mittelwerthssatz. *Göttinger Nachrichten*, 38–47.
 - IAU (2015). Resolution B2, on recommended zero points for the absolute and apparent bolometric magnitude scales
   (the parsec as 648000/π au). XXIXth General Assembly, Honolulu.
@@ -3488,6 +3533,8 @@ The mountain walk's two corners and paces: `plans/breath-note.md` §5. The strid
   10, 545–551.
 - Ulam, S. M. and von Neumann, J. (1947). On combination of stochastic and deterministic processes (abstract).
   *Bulletin of the American Mathematical Society* 53(11), 1120.
+- Van Oosterom, A. and Strackee, J. (1983). The solid angle of a plane triangle. *IEEE Transactions on Biomedical
+  Engineering* BME-30(2), 125–126.
 - Viète, F. (1593). *Variorum de rebus mathematicis responsorum liber VIII.* Tours.
 - Wallis, J. (1656). *Arithmetica infinitorum.* Oxford.
 - Wantzel, P. L. (1837). Recherches sur les moyens de reconnaître si un problème de géométrie peut se résoudre avec la

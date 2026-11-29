@@ -1,0 +1,23 @@
+G1 cfg M=1 m=0.3 c=1.0 d=2.0: |a| 0.346283, tanh(D/2) 0.346283
+G1 cfg M=2.5 m=-1.7 c=0.4 d=1.0: |a| 0.818598, tanh(D/2) 0.818598
+G1 cfg M=1 m=4.0 c=3.0 d=0.5: |a| 0.887474, tanh(D/2) 0.887474
+G1 cfg M=0.7 m=0 c=2.0 d=0.59999999999999997779553950749686919152736663818359375: |a| 0.538462, tanh(D/2) 0.538462
+G1 cfg M=3 m=10 c=0.2 d=5.0: |a| 0.984131, tanh(D/2) 0.984131
+G1 worst |E - formula|/R_inf over 5 configs, K 1..40: 7.16e-59
+G2 |a1 - a2| 3.89e-62; worst difference of relative error K 1..30: 3.9e-61 (the only other (m, c, d) with the same a is a scaled copy: a fixes z0/d)
+G3 read at the mirror: max |R_K - R_inf| K 2..40 2.92e-62; K = 1 error / R_inf 1.0
+G4 c=1 d=2.5 (higher): signs K 1..12 [1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1] as predicted
+G4 c=1 d=1.3000000000000000444089209850062616169452667236328125 (higher): signs K 1..12 [1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1] as predicted
+G4 c=2 d=0.5 (lower): signs K 1..12 [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] as predicted
+G4 c=3 d=2.899999999999999911182158029987476766109466552734375 (lower): signs K 1..12 [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] as predicted
+G5 sum-of-formulas worst 8.75e-62; max|a| 0.994722 (mass 1); envelope |E_K|^(1/K), K 190..210: 0.97114, ratio 0.97629
+G5 nearest in the hyperbolic sense is mass 1; heaviest is mass 6; nearest on the line is mass 0
+G6 n=1: max|a| 0.98902, places for 1e-6 with all masses None, with the nearest alone None
+G6 n=12: max|a| 0.98271, places for 1e-6 with all masses None, with the nearest alone None
+G6 n=120: max|a| 0.9948, places for 1e-6 with all masses None, with the nearest alone None
+G1 not killed
+G2 not killed
+G3 not killed
+G4 not killed
+G5 KILLED
+G6 KILLED

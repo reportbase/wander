@@ -1,0 +1,6 @@
+G5' envelope slope -0.005288622 against ln max|a| -0.0052922376: ratio 0.999317
+G6' n=1: max|a| 0.989019, next -; places for 1e-6: all masses 1250, nearest alone 1250
+G6' n=12: max|a| 0.982714, next 0.96683; places for 1e-6: all masses 607, nearest alone 607
+G6' n=120: max|a| 0.994796, next 0.994171; places for 1e-6: all masses 1185, nearest alone 961
+G5' not killed
+G6' KILLED

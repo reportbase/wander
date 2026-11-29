@@ -684,6 +684,23 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   code; the model is unchanged under D₁ ↦ −D₁ − b): held positive D₁ = 1.64 ± 0.39 m against 2.0, J1′ not killed (SPN R1297). Run 14
   (`runs/fcl/fcl14.py`): the tunnel alone reads 2.11 m (a box reads nearly as a line), the authors' site model 1.82 m (the walls
   and ground 14% shallower), the data within half an error of the model. Hold a fitted depth's sign, not its absolute value.
+  GSH (`plans/gsh-plan.md` + `runs/gsh/`, 29 Nov; SPN R1301; Tom: "it does not use pi to calculate it. That is our dhv
+  explanation."; "you don't have a vantage to gravity"; "there must be a simplification like we did with ehulers identity"):
+  gravity adds every direction at a place with no π and gives no vantage, only a place; Gauss's law with no π, each
+  triangle seen from the mass a whole-number pair (Van Oosterom–Strackee half-slope), joined by multiplying: around the
+  mass a positive real after one wrap ("all"), not around it none, a cap on a plane through it a negative real ("half",
+  Euler's −1); the one root each corner's distance. Run 1's P3 killed by my code, P4 by my quadrature; run 2 not. Then (Tom: "add it to the papers and merge"): *Reads and
+  Writes* §7 "The whole pull with no π", physics paper §6.4, essay 33 §16.
+  R1300 (29 Nov; Tom: "the cauchy works for distance and density"; "close mass has more gravity than far away mass";
+  "do the search, then add it to the papers"): **gravity's Cauchy is one curve: width the mass's distance, total the mass
+  (2πG·M, Gauss), height what is felt at the foot (GM/d²)**; the body's size not given. Searched: textbook geophysics,
+  stated apart (Hammer 1945; Blakely 1995 §3.4, ch. 10, §12.1), kernel never called Cauchy, none in Wikipedia's *Gravity
+  anomaly*. *Reads and Writes* §7 "One curve", physics paper §6.4. Discreteness and density as actors: a reading, untested.
+  GAR (`plans/gar-plan.md` + `runs/gar/`, 29 Nov; SPN R1299; Tom: "gravity is the payload, we can just create a place holder
+  array to make the math work, look for beautiful patterns"): exact. Gravity's pull on a line as an array read at the read's K
+  equal-heat places: error one closed form in a = the mass's mirror seen from the standpoint, |a| = tanh(D/2); exact from two
+  places at the mirror (height = depth); alternating above, overshooting below; decay set by the hyperbolically nearest mass,
+  never by N. G5, G6 killed by my set-up, G6′ by two near-equal masses. Not in any paper.
   NBS run 9 (`runs/nbs/nbs9.mjs`, as run 7; SPN R1298): the radius set by the place (33rd jump each side); two rails at S = 16
   capped (10⁻⁹ rad windows, the chatter between them endless), at S = 64 a sparse jump's 0.0119 rad window finishing it;
   M1, M3, M6, M7 killed, the cut unchanged. Windows given up must join, not run.
