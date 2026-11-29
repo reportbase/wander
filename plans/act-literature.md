@@ -58,3 +58,21 @@ found by trial. Not found: that answer in closed form, as a count of the read's 
 geometry), set by the read's rate at the matter's far end. So the parts are classical and the assembly was not seen;
 by R1206 it is not well known. Snippet depth only (R925): a citation trace through Dampney's and Uieda's citing
 papers is the next check before anything is claimed outside the working papers.
+
+## Search 2: a citation trace (expectations committed first)
+
+29 Nov 2026 (Tom: "1 2"). Through the papers that cite Dampney 1969, Uieda et al. 2016 and Trefethen and Weideman 2014,
+and work on the discretisation error of gravity forward modelling, looking for the threshold in closed form.
+
+- **Z1.** Equivalent-source papers state Dampney's window as a rule of thumb and justify it numerically or by
+  conditioning; none gives a closed form in source depth over spacing. Expected.
+- **Z2.** The periodic row's ripple (1/sinh(2πu), or e^(−2πu) to leading order) is in print in potential-field work
+  (gridding, aliasing of a line of sources, Fourier-domain upward continuation). Better than even odds found.
+- **Z3.** The circulant condition number cosh(πu) of the equivalent-source matrix, or its Nyquist form e^(πz/Δ), is in
+  print. Even odds.
+- **Z4.** A threshold as stations per source of the form |x/sin x − 1| or |x/sinh x − 1|, or the row-against-smear
+  parting point, in any field. Expected not found.
+
+### Search 2 results
+
+(below, after the search)
