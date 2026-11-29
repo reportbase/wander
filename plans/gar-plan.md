@@ -56,3 +56,29 @@ the roots of w^K = ε, ε = (−1)^(K+1). So
 Kill: any clause failing its stated tolerance.
 
 ## Runs
+
+### Run 1 (29 Nov 2026; `runs/gar/gar.py`, output `runs/gar/gar-run1.txt`)
+
+- **G1 not killed.** The closed form holds to 7·10⁻⁵⁹ of R_∞ over five configurations and K = 1 … 40; |a| equals
+  tanh(D/2) at every one.
+- **G2 not killed**, but weaker than it was written: a fixes z₀/d, so the only other configuration with the same a is a
+  scaled copy (agreement 4·10⁻⁶¹). It is the scale test, nothing more.
+- **G3 not killed.** At the mirror (straight above the mass, height equal to its depth) every read with K ≥ 2 places is
+  exact (3·10⁻⁶²), and one place reads exactly twice the value.
+- **G4 not killed.** Higher than the mass is deep, the error alternates sign with K, odd too high; lower, too high at
+  every K (four configurations, K 1 … 30).
+- **G5 KILLED by my set-up.** The sum of single-mass formulas holds (9·10⁻⁶²), and the nearest mass in the hyperbolic
+  sense (|a| = 0.9947, mass 1) is neither the heaviest (6) nor the nearest along the line (0). But |E_K|^(1/K) at
+  K 190 … 210 is 0.9711, 2.4% under max |a|: my masses run to 20 along the line from a read 1.5 high, so |a| is close
+  to 1 and the prefactor's K-th root, C^(1/K), still pulls the envelope down at K = 200. The bound was mine.
+- **G6 KILLED by my set-up.** With |a| from 0.983 to 0.995 a relative error of 10⁻⁶ needs about 1,400 to 2,600 places;
+  my cap was 400, so no count came back.
+
+Post hoc, not counted: a mass far along the line is read worst, whatever its weight (m → ∞ sends |a| → 1, the
+horizon), and so is a mass deep below the read (c ≫ d sends a → −1), but there the prefactor (1 + ā)² goes to zero.
+
+### Run 2, planned (29 Nov 2026). Predictions written before the change
+
+- **G5′.** The envelope of ln |E_K| (the largest value in each window of 25 places) fitted against K over 400 places
+  starting at K₀ = 400 has slope ln max |a_i| within 1% of it, for the same 12 masses.
+- **G6′.** G6 as written, with the cap raised to 20,000 places.
