@@ -1820,6 +1820,19 @@ with write geometry: a write has no vantage because no point is picked on it (R1
 hemispheres as the DHV does, and gravity's take at a place is write geometry's, not the DHV's (R1240). So the DHV comes
 after reads, from reads; write geometry comes before them.
 
+*A face, and the record* (R1316; Tom: "a read has a face. The natural world records it's reads as writes. A write has
+already been written. It's lost is face, writes are faceless, but writes organize into shv reads, which creates more
+writes."). A read has a face: one standpoint, one hemisphere in front, now (R1039, R651). The world keeps what a read
+took only by writing it: a body pulled moves, a stone struck is cratered, a leaf turned to the light grows, each a change
+of state with a size, met by every later read (R1174). Once made a write is past (R644): it has lost the face it was read
+with, and no later read can tell from it which standpoint read or which way it faced. But writes are what reads stand
+on and take in: a body is the standpoint a read is taken from, and the writes about it are its paint. So the cycle runs
+read, write, read: each read is faced and now, each write faceless and kept, and the writes, gathered into new single-
+vantage reads, give rise to more writes. Claude's precisions, not ruled: not every read leaves a write (a look that
+changes nothing is lost, R1048's temporary writes aside); the face goes, the write's own geometry stays, so write
+geometry is that of the faceless (R1313); and the cycle is the same as R900's read, keep, read, keep, now told of the
+world and not of an observer.
+
 *One stage.* From a place, every direction, each with the same weight: the Cauchy's heat about a look, the Poisson
 kernel's weight over a plane. It is the law of a standpoint's directions, not of anything in them, so a look with no
 mass in it and a pull from any arrangement of matter stand on the same stage. What differs is what each takes along a
@@ -2317,7 +2330,9 @@ with no density and no G; still two sites, and errors of 9–24%. The same curve
 A = 2Gλ gives the missing mass per metre, G carried in; −3,778 ± 1,434 kg/m against the plans' −7,454 (the box at
 −1,800 kg/m³), 49% short and killed, but within half an error of the authors' site model read the same way (−4,377). The
 walls and ground move the depth read 14% and the mass read 46%: the width is the stage's and hardly notices the
-neighbours, the height is the paint's and takes up everything in view. No density comes out of the curve; one comes out
+neighbours, the height is the paint's and takes up everything in view. Put as a rule (R1315): **the width reads where,
+unmoved by the neighbours; the height reads how much, of everything in view**, so a mass read from a curve is the
+whole site's until the other bodies are known and taken out, and naming it one body's is bookkeeping. No density comes out of the curve; one comes out
 only with the plans' area divided in (R1197), and with the tunnel's area alone it reads 912 kg/m³, half the soil's,
 because the mass is the site's. (4) Begun (MVM,
 exact) for a mass in uniform motion: a look and a pull, one direction at rest, part. The look points where the light

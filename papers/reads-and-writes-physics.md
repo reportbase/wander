@@ -561,7 +561,8 @@ the universe itself. Read geometry is the same geometry with a face, a point pic
 play is write geometry: a plumb line, a bent ray or a gradiometer is a body whose own take is read. The observer's
 bookkeeping comes last (names, units, amounts carried in, which body a mass is said to belong to), and it is the layer a
 measured reading most often gets wrong with every number right (DEN: the site's mass named the tunnel's). The DHV is
-neither: a synthesis of single-vantage reads, after them and from them, with nothing to do with write geometry.
+neither: a synthesis of single-vantage reads, after them and from them, with nothing to do with write geometry. A read has a face; the world keeps it only as a write, which has lost the face
+it was read with, and writes, read again from new standpoints, give more writes (R1316).
 
 Gravity sorts by the same two tests, and its inverse square is light's in form (essay 33; *Reads and Writes* §7). The
 pull at a place is a fixed weight over directions times the matter met along each, its column. Through a plane that
@@ -641,7 +642,8 @@ A tunnel's depth from the zero crossings of its gravity gradient (Stray et al. 2
 ±√(D₁D₂)): 1.64 ± 0.39 m against the plans' 2.0 m, within half an error of the authors' own site model read the same way
 (1.82 m; the tunnel alone 2.11 m, the walls and ground the rest). Its height, with the depth read, the missing mass
 per metre (A = 2Gλ, G carried in): −3,778 ± 1,434 kg/m against the plans' −7,454, killed at 2.6 errors, but within half an
-error of the site model read the same way (−4,377); the neighbours move the depth 14% and the mass 46%. A density needs
+error of the site model read the same way (−4,377); the neighbours move the depth 14% and the mass 46%. The width reads where, unmoved by the neighbours; the height reads how much, of
+everything in view (R1315). A density needs
 the cross-section carried in.
 S2's orbit about Sgr A* (Gillessen et al. 2017): the places give the clock in the observer's years and the shape, the size
 only as an angle; the radial velocities, amounts, give the distance and the mass (8.6 kpc, 4.6·10⁶ suns), within 4% of
