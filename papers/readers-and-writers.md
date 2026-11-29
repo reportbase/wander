@@ -1870,6 +1870,22 @@ formula the runs check the code and the claim of rationality; the reading, Gauss
 joins of rational half-slopes, was not found. It is the same result derived more simply (R1229), and it says nothing of
 how gravity does the sum: the join is our account of it.
 
+*On real ground, on a fine read, and for a body* (R1302; Tom: "1 2 3", the three next steps). Three checks of the one
+curve and the join. On data, the Březno railway tunnel's two gravity profiles (OCD, read from Blecha and Mašín's figure):
+the curve's total gives the tunnel's missing mass, 71 and 61 t/m against 75–97 t/m from its size, its lining and the
+clay's measured density, and its height from total and depth lands within 11% of the peaks seen. But the total cannot be
+had without the depth on a real profile: a 100 m window with the regional trend taken from its ends keeps only about half
+the curve's area, and how much it keeps moves 36% between the tunnel's roof and its floor (O2 killed by my 15%). So the
+mass-without-depth reading holds for the whole plane and not for a finite survey, where the depth is carried in (R1197).
+On a fine read (ACT, exact; Tom: "discreteness and density are actors on the cauchy stage"): a smooth smear of mass and
+a row of N point masses over the same stretch read alike at few places, the smear's error fading at its far end's
+tanh(D/2) with a further 1/K for its edge, the row's faster, at its last mass's; they part at K = 9, 27, 66 for
+N = 4, 8, 16, about N^1.4 (A4 killed by my bound: earlier than K = N). Discreteness is an actor only for a read fine
+enough to see it, as a read past a thumb cannot tell its writes from a continuum (CDW). For a body (GSH run 3): 27 masses
+and an octahedron round 18 of them, every mass's join ending all, none or half by where it sits and the flux counting
+the 18; a body adds nothing new. And GAR's "hyperbolically nearest" mass, which sets the read's slowest decay, is the
+farthest (max tanh(D/2)), corrected; no number changed.
+
 *Where a look and a pull part.* A pull has no facing; given one for a moment, its two halves subtract to the pull along
 it, where a read's two halves add to all there is: the read's is an order statistic, the pull's a first moment, a sum,
 gravity on the paint's side of §4's split (FCL runs 6, 10). A hidden body adds nothing to a look and its whole share to

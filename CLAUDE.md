@@ -684,6 +684,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   code; the model is unchanged under D₁ ↦ −D₁ − b): held positive D₁ = 1.64 ± 0.39 m against 2.0, J1′ not killed (SPN R1297). Run 14
   (`runs/fcl/fcl14.py`): the tunnel alone reads 2.11 m (a box reads nearly as a line), the authors' site model 1.82 m (the walls
   and ground 14% shallower), the data within half an error of the model. Hold a fitted depth's sign, not its absolute value.
+  R1303 (29 Nov; Tom: "Add it to the papers and merge"): R1302 in *Reads and Writes* §7 "On real ground, on a fine read,
+  and for a body", the physics paper §6.4 and essay 33 §16; no new claim.
   R1302 (29 Nov; Tom: "1 2 3"): GAR's "hyperbolically nearest" corrected to farthest (max tanh(D/2)). OCD
   (`plans/ocd-plan.md` + `runs/ocd/`, Březno): the total, window-corrected at the built depth, gives 71 and 61 t/m against
   75–97 t/m independent (O1 not killed); the window keeps half the total and the depth leaks in 36% (O2 killed by my

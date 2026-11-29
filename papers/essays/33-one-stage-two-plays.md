@@ -535,6 +535,13 @@ field integrated with no π giving the angle the pair names. The pieces are clas
 identity, one join coming home and one reaching the horizon, is ours. It says how to state the sum, not how gravity
 does it.
 
+Three checks followed (R1302). On real ground, the Březno tunnel's profiles: the curve's area gives the tunnel's missing
+mass, 71 and 61 tonnes a metre against 75 to 97 from its size and the clay, roughly right; but a survey a hundred metres
+wide, its trend taken from its ends, keeps only about half the area, and how much depends on the depth, so on real ground
+the depth has to be brought in. On a fine read: a smooth smear of mass and a row of separate masses look alike until the
+read has places enough, 9, 27 and 66 for 4, 8 and 16 masses (ACT), so discreteness acts only on a read fine enough to see
+it. And for a body of 27 masses the join ends all, none or half mass by mass, and counts the ones inside.
+
 ## 17. What was killed
 
 Twenty-four runs, about a hundred and forty-five predictions. Eleven were killed, all by Claude's own guesses, arithmetic or code, and they
