@@ -69,3 +69,29 @@ Kill conditions: any one tetrahedron, fan or triangle that fails its prediction 
 ## Runs
 
 (below this line, written after the run)
+
+### Run 1 (`runs/gsh/gsh.py`, output `runs/gsh/gsh-run1.txt`; 3 s)
+
+3,900 points with whole coordinates and whole distance (224 in the plane z = 0).
+
+- **P1 not killed.** 200 tetrahedra around the mass and the irregular octahedron (3, 5, 7, 9, 11, 13): every product a
+  positive real number, imaginary part exactly 0, one wrap. Gauss's law, "all", as a join of whole-number pairs.
+- **P2 not killed.** 200 tetrahedra not around it: positive real, no wrap.
+- **P3 killed by my code.** The run printed KILLED, 20 of 20 caps failing. Read afterwards: every cap's product is a
+  negative real number with imaginary part exactly 0, which is P3 as written; the code also required no wrap, a clause
+  not in the prediction, and it oriented the caps' faces toward the mass, so each came out at half-angle −π, one wrap
+  backward (all 20, checked). The octahedron's four upper faces gave exactly −1, no wrap. By the plan's letter P3 holds;
+  the run's verdict stands as recorded.
+- **P4 killed by my quadrature.** Worst 1.95·10⁻⁸ against my 10⁻¹⁰. Suspected: triangles nearly edge-on to the mass, where
+  r̂·n/r² varies sharply and a fixed subdivision is too coarse. Not checked before run 2.
+- **P5 not killed.** 200 spatial quads split by either diagonal: the two products point the same way, exactly.
+- **P6 not killed.** A corner at distance √3 gives the half-slope (1610 − 1403√3)/6263, not rational.
+
+### Run 2 predictions (committed before run 2)
+
+- **P3′.** The same 20 caps with faces oriented away from the mass (normals pointing out of the cap's side), and the
+  octahedron's upper half: product a negative real number, imaginary part exactly 0, no wrap (half-angle +π). The lower
+  caps with faces oriented away from the mass likewise.
+- **P4′.** The same 50 triangles, quadrature refined adaptively: each triangle subdivided until two successive levels
+  agree to 10⁻¹³ (40-point Gauss–Legendre on the Duffy square, at most depth 9). Worst deviation from the half-slope
+  below 10⁻¹⁰. Also reported: the worst triangle's distance of its plane from the mass over its size.
