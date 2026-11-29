@@ -541,7 +541,11 @@ wide, its trend taken from its ends, keeps only about half the area, and how muc
 the depth has to be brought in. On a fine read: a smooth smear of mass and a row of separate masses look alike until the
 read has places enough, about 4.8 places for every mass (ACT: 9, 27 and 66 for 4, 8 and 16, climbing to 4.81 per mass
 as the row grows, the midpoint rule's aliasing in closed form), so discreteness acts only on a read fine enough to see
-it. And for a body of 27 masses the join ends all, none or half mass by mass, and counts the ones inside.
+it. And the 4.8 is not fixed: it is set by where the read stands and where the matter ends. Worked out from the far
+end of the row alone, it was predicted for six different layouts, from 2.5 to 38 places a mass, and each came out within
+half a percent. The arithmetic behind it is the textbook midpoint rule; surveyors of gravity have long had rules of thumb
+for when point masses can stand in for a body (equivalent sources a few station spacings deep); the threshold in closed
+form was not found in one search. It is the first thing in this essay the framing predicted rather than recovered. And for a body of 27 masses the join ends all, none or half mass by mass, and counts the ones inside.
 
 ## 17. What was killed
 

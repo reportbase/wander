@@ -1883,7 +1883,16 @@ tanh(D/2) with a further 1/K for its edge, the row's faster, at its last mass's;
 N = 4, 8, 16 (A4 killed by my bound: earlier than K = N), and that apparent N^1.4 is an approach to a straight line
 (ACT run 2): the row is the smear's integral done by the midpoint rule, the difference the rule's aliasing at the far end,
 summed in closed form to x/sinh x − 1 with x = 4(K/N)·u′, u = ln a, so they part at K = 4.807·N (611 against 615 at
-N = 128, the gap halving with each doubling; the local exponent 1.01). Discreteness is an actor only for a read fine
+N = 128, the gap halving with each doubling; the local exponent 1.01). The 4.807 is not a constant but a law of the
+stage (ACT run 3): with x = κ·L·u′(e)/2 at the slow end e (the end farther from the read's foot), the row parts where
+|x/sinh x − 1| = 1, and that predicted the parting count from the slow end alone across six geometries (a deeper
+mass, a higher read, short and long segments, the slow end on either side), 2.53 to 38.3 places a mass, each measured
+within 0.4% at N = 256. When a read sees a row of masses as pieces is fixed by where it stands and where the matter
+ends. The parts are classical (the midpoint rule by Poisson summation, Trefethen and Weideman 2014, whose own example is
+a Lorentzian row read from a height; geophysics' empirical rules for equivalent sources, Dampney 1969's 2.5 to 6
+station spacings deep, Uieda et al. 2016's distance–size ratio); the threshold in closed form, as places a mass set by
+the far end, was not found in one search at snippet depth (`plans/act-literature.md`): the first result here the
+framing predicted rather than recovered, a derived law, not new mathematics or physics. Discreteness is an actor only for a read fine
 enough to see it, as a read past a thumb cannot tell its writes from a continuum (CDW). For a body (GSH run 3): 27 masses
 and an octahedron round 18 of them, every mass's join ending all, none or half by where it sits and the flux counting
 the 18; a body adds nothing new. And GAR's "hyperbolically nearest" mass, which sets the read's slowest decay, is the
@@ -3477,6 +3486,7 @@ The mountain walk's two corners and paces: `plans/breath-note.md` §5. The strid
   Mathematik* 32, 119–123.
 - Crofton, M. W. (1868). On the theory of local probability. *Philosophical Transactions of the Royal Society* 158,
   181–199.
+- Dampney, C. N. G. (1969). The equivalent source technique. *Geophysics* 34(1), 39–53.
 - de Moivre, A. (1733). *Approximatio ad summam terminorum binomii (a + b)ⁿ in seriem expansi.* London.
 - Ellis, G. F. R. and Baldwin, J. E. (1984). On the expected anisotropy of radio source counts. *Monthly Notices of the
   Royal Astronomical Society* 206, 377.
@@ -3548,8 +3558,12 @@ The mountain walk's two corners and paces: `plans/breath-note.md` §5. The strid
 - Thomas, L. H. (1926). The motion of the spinning electron. *Nature* 117, 514.
 - Tomita, A. and Chiao, R. Y. (1986). Observation of Berry's topological phase by use of an optical fiber. *Physical
   Review Letters* 57, 937–940.
+- Trefethen, L. N. and Weideman, J. A. C. (2014). The exponentially convergent trapezoidal rule. *SIAM Review*
+  56(3), 385–458.
 - Trotter, H. F. (1959). On the product of semi-groups of operators. *Proceedings of the American Mathematical Society*
   10, 545–551.
+- Uieda, L., Barbosa, V. C. F. and Braitenberg, C. (2016). Tesseroids: forward-modeling gravitational fields in
+  spherical coordinates. *Geophysics* 81(5), F41–F48.
 - Ulam, S. M. and von Neumann, J. (1947). On combination of stochastic and deterministic processes (abstract).
   *Bulletin of the American Mathematical Society* 53(11), 1120.
 - Van Oosterom, A. and Strackee, J. (1983). The solid angle of a plane triangle. *IEEE Transactions on Biomedical
