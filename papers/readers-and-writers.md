@@ -1844,6 +1844,22 @@ again, read by read. Whether the cycle has a first term, a first read with no wr
 reading, not ruled: a body's pull at a place is its own take (R1240), and the motion that take gives is that body's read
 written, not a write with no read behind it.
 
+*Gravity as read, write, read, write, at the limit* (R1318; Tom: "I think gravity is just this read write read write at the
+limit."; "let's see if we can make this read write cycle rigorous not intuition."). Each body reads the pull at its place
+from the others' current writes and changes only its velocity, along the lines to its sources; then it writes, putting
+itself down a step on its own velocity; and reads again. RWC (`plans/rwc-plan.md`, runs 1–2, exact and in float64) made it
+rigorous; it is classical, Hamiltonian splitting, the way a symplectic integrator steps an orbit. Each finite cycle is a law
+of its own: at every step size it keeps momentum and angular momentum exactly, because the reads are equal and opposite
+along the lines between bodies and each write moves a body along its own velocity. What no finite cycle keeps is what the
+limit adds: the energy wanders in a band (never drifting over 10⁴ orbits, shrinking as the step squared), and the orbit
+closes turned, a precession per orbit in the step squared. Newton's closed ellipse at fixed energy is the cycle's limit,
+the completed account (R807, R1239), as e^(iπ) = −1 is the limit of (1 + iπ/n)ⁿ (R900). For one oscillator the finite
+cycle is an exact turn with cos φ = 1 − (ωh)²/2, a fraction, no trigonometry, the limit's angle ωh the DHV's. Read-then-
+write and write-then-read are one cycle seen a read apart (exactly), so inside the cycle no first term can be observed;
+and the cycle passes the scale test (lengths × k, masses × k³, velocities × k). That a pull is the read half of the cycle
+narrows R1183: a pull is still not a look, but it is a read. Not shown: that the world steps; a finite tick would leave its
+own precession in the step squared, which bounds a tick and finds none.
+
 *One stage.* From a place, every direction, each with the same weight: the Cauchy's heat about a look, the Poisson
 kernel's weight over a plane. It is the law of a standpoint's directions, not of anything in them, so a look with no
 mass in it and a pull from any arrangement of matter stand on the same stage. What differs is what each takes along a

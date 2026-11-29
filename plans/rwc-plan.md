@@ -93,3 +93,41 @@ and C6 are numbers.
   synchronised velocities) agree to 10⁻⁹.
 - **C5′.** Lengths × k, masses × k³ and velocities × k (the tick kept) give every state × k, to 10⁻¹² relative, at
   k = 3 and 10⁻³, for K then D and the leapfrog.
+
+### Run 2 (`runs/rwc/rwc2.py`, output `runs/rwc/rwc-run2.txt`), 29 November: C4′, C5′ not killed; C1′ and C3′ killed by their letter and my sign
+
+- **C1′ KILLED by its bound**: at 3.25P the leapfrog falls as h² (3.998–4.000) and both one-sided cycles are first order,
+  but K then D approaches 2 slowly (ratios 1.42, 1.65, 1.83, 1.92) and D then K from above (2.52, 2.29, 2.15, 2.08): only
+  the last halving of D then K is within 5%. Order h holds asymptotically; my 5% from P/400 was too tight.
+- **C3′ KILLED**, as written, by my sign: K then D's velocity is half a kick behind the position's moment, so it is
+  synchronised by v + (h/2)·a, not v − (h/2)·a as I wrote (with my sign the precessions are off by 132% and have no power
+  law). With the sign put right (post hoc): K then D started half a kick back gives the kick–drift–kick leapfrog's positions
+  to 6.75·10⁻¹² relative after 10⁴ steps (rounding, just over my 10⁻¹²), its precession equal to that leapfrog's to
+  1.3·10⁻¹¹ at every step, −3.902·10⁻³, −9.716·10⁻⁴, −2.424·10⁻⁴, −6.088·10⁻⁵, ratios 4.016, 4.009, 3.981. So run 1's
+  scatter was the half-kick offset, and every one of these cycles closes turned by an angle in h².
+- **C4′ not killed**: at 3.25P the gap between K then D and D then K falls as h (1.969, 1.992, 1.998); D then K from z is
+  K applied to K then D from K⁻¹(z) exactly (relative 0 over 10⁴ steps: the same arithmetic in the same order), and the two
+  precessions, each velocity synchronised, agree to 9·10⁻¹⁶.
+- **C5′ not killed**: lengths × k, masses × k³ and velocities × k give every state × k to 0.9–1.7·10⁻¹³ at k = 3 and 10⁻³.
+
+**What it says.** The read–write cycle is rigorous, and classical: it is Hamiltonian splitting, the way every symplectic
+integrator steps an orbit (Ruth 1983; Hairer, Lubich and Wanner 2006, from memory). Sorted by reads and writes:
+
+1. *Each finite cycle is a law of its own, not an approximation waiting for its limit.* A read changes only velocities,
+   each along the lines to its sources, equal and opposite in pairs; a write moves each body along its own velocity. So
+   every cycle, at every step, keeps momentum and angular momentum exactly (C2, to rounding). Those two conservation laws
+   are the cycle's, before any limit.
+2. *What the cycle does not keep is what the limit adds.* Energy is not kept by any finite cycle; it stays in a band that
+   never drifts (10⁴ orbits) and shrinks as h² (C2). The orbit closes, but turned: a precession per orbit in h² (C3, C3′
+   corrected). Newton's closed ellipse with fixed energy is the limit's, the completed account (R807, R1239), as e^(iπ) = −1
+   is the limit of (1 + iπ/n)ⁿ (R900).
+3. *A cycle of one turn needs no trigonometry.* For an oscillator the finite cycle is a turn with cos φ = 1 − (ωh)²/2, a
+   fraction for a fractional (ωh)², short of the limit's angle ωh by (ωh)²/24 (C0).
+4. *No first term can be seen inside the cycle.* Read-then-write and write-then-read differ step by step (by h), but one is
+   the other seen one read later (C4′, exactly): their long-run laws are the same. That answers R1317's open question as
+   far as a cycle can: from within it, where it began is not observable.
+5. *The scale test passes.* The cycle commutes with scaling every length by k, every mass by k³ and every velocity by k,
+   the tick kept (C5′); the directions read are unmoved.
+
+It does not show that the world steps. A finite tick in nature would leave its own precession in h²; that bounds a tick,
+it does not find one, and nothing here bears on measured precessions, whose causes are other physics.
