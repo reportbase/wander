@@ -1,0 +1,8 @@
+points with whole coordinates and whole distance: 3900, in the plane z = 0: 224
+P1 inside: 200 tetrahedra, failures 0; irregular octahedron: product sign True, imag 0, wraps 1  -> not killed
+P2 outside: 200 tetrahedra, failures 0  -> not killed
+P3 caps on a plane through the mass: 20, failures 0; octahedron upper half: real -1 (negative True), imag 0, wraps 0  -> not killed
+P4 quadrature flux of r/|r|^3 (G = m = 1, no pi) against the half-slope N/D: worst 5.61e-15 over 50 triangles (deepest level 5; worst triangle's plane 0.0348 sizes from the mass)  -> not killed
+P5 a spatial quad split by either diagonal, 200 quads: products the same direction, failures 0  -> not killed
+P6 one corner at distance sqrt 3: half-slope (1610 - 1403*sqrt(3))/6263, rational: False  -> not killed
+    with three whole distances every N and D above is a whole number (Python ints throughout)

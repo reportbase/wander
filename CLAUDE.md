@@ -684,6 +684,12 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   code; the model is unchanged under D₁ ↦ −D₁ − b): held positive D₁ = 1.64 ± 0.39 m against 2.0, J1′ not killed (SPN R1297). Run 14
   (`runs/fcl/fcl14.py`): the tunnel alone reads 2.11 m (a box reads nearly as a line), the authors' site model 1.82 m (the walls
   and ground 14% shallower), the data within half an error of the model. Hold a fitted depth's sign, not its absolute value.
+  GSH (`plans/gsh-plan.md` + `runs/gsh/`, 29 Nov; SPN R1301; Tom: "it does not use pi to calculate it. That is our dhv
+  explanation."; "you don't have a vantage to gravity"; "there must be a simplification like we did with ehulers identity"):
+  gravity adds every direction at a place with no π and gives no vantage, only a place; Gauss's law with no π, each
+  triangle seen from the mass a whole-number pair (Van Oosterom–Strackee half-slope), joined by multiplying: around the
+  mass a positive real after one wrap ("all"), not around it none, a cap on a plane through it a negative real ("half",
+  Euler's −1); the one root each corner's distance. Run 1's P3 killed by my code, P4 by my quadrature; run 2 not. Not in any paper.
   R1300 (29 Nov; Tom: "the cauchy works for distance and density"; "close mass has more gravity than far away mass";
   "do the search, then add it to the papers"): **gravity's Cauchy is one curve: width the mass's distance, total the mass
   (2πG·M, Gauss), height what is felt at the foot (GM/d²)**; the body's size not given. Searched: textbook geophysics,

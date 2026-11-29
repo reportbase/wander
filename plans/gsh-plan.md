@@ -95,3 +95,33 @@ Kill conditions: any one tetrahedron, fan or triangle that fails its prediction 
 - **P4′.** The same 50 triangles, quadrature refined adaptively: each triangle subdivided until two successive levels
   agree to 10⁻¹³ (40-point Gauss–Legendre on the Duffy square, at most depth 9). Worst deviation from the half-slope
   below 10⁻¹⁰. Also reported: the worst triangle's distance of its plane from the mass over its size.
+
+### Run 2 (`runs/gsh/gsh2.py`, output `runs/gsh/gsh-run2.txt`; under a second)
+
+Run 1's script with the two changes named, the same seeded draws.
+
+- **P3′ not killed.** All 20 caps (10 above, 10 below) oriented away from the mass and the octahedron's upper half: the
+  product exactly a negative real number, imaginary part 0, no wrap.
+- **P4′ not killed.** Worst 5.6·10⁻¹⁵ over the 50 triangles, deepest refinement 5 levels; the worst triangle's plane is
+  0.035 of its size from the mass (nearly edge-on, as suspected). The flux of m·r̂/r², written and integrated with no π,
+  is the angle whose half-slope is the formula's N/D.
+
+### What the two runs show
+
+1. **Gauss's law with no π.** A point mass's pull through any surface is fixed by a joining of whole-number pairs
+   w = D + iN, one per triangle of the surface, multiplied (tangent addition of half-slopes kept as a pair). A closed
+   surface around the mass gives a positive real number after one wrap; one not around it gives a positive real number
+   with none; a cap on a plane through the mass gives a negative real number. "All", "none" and "half" are the three
+   endings of one join, as +1, i and −1 are the endings of Euler's family: the 4πG of Gauss's law is the DHV's name for
+   the first ending, the "half" of R1300's plane the third.
+2. **The one root is the distance.** With whole coordinates and whole distances every number is a whole number; one
+   corner at an irrational distance makes the half-slope irrational. So the share of a mass's pull a patch takes needs
+   the corners and their distances, and nothing else: no angle, no π, no trigonometric call (R793's one square root).
+3. **The flux is that angle.** Quadrature of Newton's field, which has no π, gives the angle whose half-slope the
+   formula names (P4′), so the π in "4πG" enters only when the angle is counted against the whole sphere.
+4. **What is classical.** Van Oosterom and Strackee's formula, Gauss's law, solid angles adding, and Heaviside's
+   rationalized units are known; given the formula, P1–P3 and P5 follow, and the runs check my code and the claim of
+   rationality. What we did not find stated is the reading: Gauss's law as a join of rational half-slopes that comes
+   home, set beside Euler's identity as a join of slopes that reaches the horizon.
+5. **What it does not show.** Nothing about how gravity does the sum; the joins are our account of it, and only a point
+   mass (or a sum of them) is checked. A continuous body adds the same way mass by mass.
