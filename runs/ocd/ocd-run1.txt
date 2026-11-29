@@ -1,0 +1,17 @@
+OCD run 1, Brezno tunnel: the total gives the mass
+
+P1: trapezoid total -1.5022 mGal m; window share F at mid 0.502, roof 0.598, floor 0.420
+  lambda_direct 71.4 t/m (roof 59.9, floor 85.3; swing 35.6%)
+  predicted peak after end-line -0.0491 mGal against observed -0.0455 (+8.0%)
+  O1 not killed, O2 KILLED, O3 not killed
+  O4: against FCL run 11 fit A/(2G) 78.1 t/m; independent range 75-97 t/m
+
+P2: trapezoid total -1.2195 mGal m; window share F at mid 0.477, roof 0.570, floor 0.399
+  lambda_direct 60.9 t/m (roof 51.1, floor 72.9; swing 35.8%)
+  predicted peak after end-line -0.0384 mGal against observed -0.0431 (-11.0%)
+  O1 not killed, O2 KILLED, O3 not killed
+  O4: against FCL run 11 fit A/(2G) 48.9 t/m; independent range 75-97 t/m
+
+station noise on the total: +- 0.0883 mGal m (independent stations; the end-line removal not propagated)
+  P1: +- 4.2 t/m
+  P2: +- 4.4 t/m

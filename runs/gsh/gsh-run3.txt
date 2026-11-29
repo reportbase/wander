@@ -1,0 +1,4 @@
+Q1: 27 masses, 18 inside by exact test; joins failing: 0 -> not killed
+Q2: "all" endings 18, inside 18; quadrature flux 226.194671058465 against 4pi x 18 = 226.194671058465, rel 0.0e+00 -> not killed
+Q3: centroid on face (exact test 0); the other seven faces join to (-1.0 - 9.81472407863e-62j), wraps 0
+   -> not killed (half: a negative real)

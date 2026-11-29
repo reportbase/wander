@@ -107,3 +107,10 @@ On the line, with gravity's pull laid out as an array and read at the read's own
 
 All of it is the aliasing law of the Tangent Bridge (§18) and the relay (CRC) applied to this payload; the closed form
 and its reading by the hyperbolic distance were worked out here. Not in any paper.
+
+### Correction (29 Nov 2026, after GSH; SPN R1302)
+
+"Nearest" above is backwards. The rate is max |a_i| with |a| = tanh(D/2), which grows with D, so the mass that sets how
+fast the read settles is the one **farthest** in the hyperbolic sense (point 4's own last sentence says it: a mass near
+the horizon is read slowest). G5, G5′, G6, G6′ and points 4 and 5 should read "farthest" for "nearest"; the numbers and
+verdicts are unchanged. Where the mass sits at the read's mirror (D = 0, a = 0) its share is read exactly, the fastest.
