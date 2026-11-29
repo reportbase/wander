@@ -631,10 +631,13 @@ On data, twice. A railway tunnel's depth from the width of its gravity dip, no d
 read from a figure): 18.9 ± 2.3 m and 13.6 ± 1.8 m against 16.25 and 17.25 m, the classical depth rule to about 12%.
 A tunnel's depth from the zero crossings of its gravity gradient (Stray et al. 2022, a sensor pair, the crossings at
 ±√(D₁D₂)): 1.64 ± 0.39 m against the plans' 2.0 m, within half an error of the authors' own site model read the same way
-(1.82 m; the tunnel alone 2.11 m, the walls and ground the rest).
+(1.82 m; the tunnel alone 2.11 m, the walls and ground the rest). Its height, with the depth read, the missing mass
+per metre (A = 2Gλ, G carried in): −3,778 ± 1,434 kg/m against the plans' −7,454, killed at 2.6 errors, but within half an
+error of the site model read the same way (−4,377); the neighbours move the depth 14% and the mass 46%. A density needs
+the cross-section carried in.
 S2's orbit about Sgr A* (Gillessen et al. 2017): the places give the clock in the observer's years and the shape, the size
 only as an angle; the radial velocities, amounts, give the distance and the mass (8.6 kpc, 4.6·10⁶ suns), within 4% of
-the paper's; a gap of 1–3% stays, not the frame, the amounts or the light's travel time. [data: FCL runs 11, 13–14, KPL]
+the paper's; a gap of 1–3% stays, not the frame, the amounts or the light's travel time. [data: FCL runs 11, 13–14, DEN, KPL]
 
 ## 7. Distance
 
