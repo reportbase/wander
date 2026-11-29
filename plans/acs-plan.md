@@ -65,3 +65,53 @@ criterion and its reasons unread); D1, D2 are exact.
 ## Runs
 
 (below this line, written after the run)
+
+### Run 1 (`runs/acs/acs.py`, `runs/acs/acs1b.py`; outputs `acs-run1.txt`, `acs-run1b.txt`)
+
+Run 1 was stopped by the ten-minute limit after E3; its second half ran as `acs1b.py` with the same predictions.
+
+- **E0 not killed.** The cot closed form equals the direct station sum to 1.2·10⁻⁶¹.
+- **E1 KILLED.** For N = 64 the ratio E_row/E_smear follows x/sin x within 1.4% at eleven of the twelve points
+  (x = 0.2 to 2.2; 0.05% at x = 1.6), and is 12.9% off at x = 2.5 against my 5%.
+- **E3 KILLED.** N = 32 strays up to 6.5% from x/sin x (5.8% at x = 0.8), and differs from N = 64 by 22% at x = 2.5.
+- **E2 KILLED by my code.** The scan's refining loop stepped by 0.0025 past its own bracket by rounding and returned
+  nothing; the law was not tested. Run 2 repeats it.
+- **E4 not killed.** At one station per mass (x = π), |E_row/E_smear| = 1,234: the resonance.
+- **D1 not killed.** The row of equal sources' half-ripple over its mean is 1/sinh(2πu) to 4·10⁻⁴²: 0.0866, 3.73·10⁻³,
+  3.01·10⁻⁷, 8.48·10⁻¹⁷ at u = 0.5, 1, 2.5, 6.
+- **D2 not killed.** The circulant matrix's condition number is cosh(πu) to 5·10⁻³⁴: 2.51, 11.6, 1,288, 7.68·10⁷;
+  ripple × cond² = 0.545, 0.502, 0.5000002, 0.5.
+- **D3 not killed.** At Dampney's lower bound the ripple is 3.0·10⁻⁷; the 10⁻³ point is u = 1.21; at his upper bound
+  the condition number is 7.7·10⁷.
+
+Post hoc (not a prediction), N = 64 near x = 2.5: the deviation is 4.8%, 2.5%, 0.1%, 12.9%, 7.0%, 5.2%, 681% at
+x = 2.3, 2.4, 2.45, 2.5, 2.55, 2.6, 2.7, and it is large exactly where the smear's error, stripped of its e^(−2πc/Δ),
+is small (−4.4·10⁻⁴ at 2.5, −1.2·10⁻⁵ at 2.7, against about 10⁻³ elsewhere). The smear's error is the sum of its two
+ends' terms, each carrying the phase e^(2πiL/Δ); where they nearly cancel, the leading term vanishes and the next one
+(the residue's slope along the row, of order s·r′/r) is all that is left, which x/sin x does not include. So the
+law is the ratio of the end terms, and judged on the sum it fails wherever the ends cancel; my twelve points did not
+avoid those places, and the wider row (N = 32, twice the s) carries twice the next-order term. Not tested here: the
+ratio taken end by end, which should hold everywhere.
+
+### Run 2 (`runs/acs/acs2.py`, output `acs-run2.txt`)
+
+E2 again, the same prediction, the points listed (s/Δ = 0.560 to 0.650 by 0.005).
+
+- **E2′ not killed.** First parting at s/Δ = 0.610 against 0.6034 predicted (1.1% off). The gap is not monotone near
+  the crossing (0.98 at 0.605, 1.29 at 0.61, 1.00 at 0.625), the same end-cancellation as E1's misses.
+
+### What runs 1–2 show
+
+On evenly spaced stations ACT's law has a trigonometric twin: the row's error against the smear's is x/sin x, x = π
+times the stations per mass, where on the read's equal-heat places it was x/sinh x. It holds to about 1% wherever the
+smear's two ends do not cancel, the row parts from the smear at 0.6 stations per mass (0.61 against 0.603), and at one
+station per mass the even survey resonates (1,234 times), which the read's own spacing never does. The law in the sum
+is killed where the ends cancel (E1, E3): the next-order term then dominates.
+
+Dampney's window, exactly: the row's half-ripple 1/sinh(2πu) and the equivalent-source matrix's condition number
+cosh(πu) are one exponential (ripple × cond² → ½), so "too shallow" and "too deep" are the two ends of one curve. His
+lower bound sits at a ripple of 3·10⁻⁷ (a working precision of 10⁻³ is passed at 1.2 spacings), his upper at a
+condition number of 7.7·10⁷. Discreteness does not explain his lower bound at any survey's precision; the exponential
+explains why a window exists and why its two ends are tied. Classical in its parts (Feynman's grid, the circulant
+structure); the closed forms and their product were not found in the citation trace (`plans/act-literature.md`,
+Search 2), with Oliveira et al. 2026 still to read. Dampney's own criterion (2.5 or 2) and its reasons not read.
