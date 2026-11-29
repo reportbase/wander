@@ -521,6 +521,20 @@ its shrinking size alone the read has half the ticks since the rock was let go, 
 any steady pull. The landing, a dent and a sound, is the write. Gravity is in the paint, the law by which the rock's
 directions change.
 
+And the whole pull, round about, needs no π. Tom: "Gravity has a way of adding the mass from all directions, from your
+perspective"; "it knows this in real time, it does not use pi to calculate it. That is our dhv explanation."; "unlike
+observation, you don't have a vantage to gravity. It's surrounds you continuously"; and "It feels like there must be a
+simplification like we did with ehulers identity, without pi and e." There is. A mass sends its pull through a patch in
+proportion to the share of directions the patch fills, and a triangle's share comes with a half-slope given by its
+corners and their distances (Van Oosterom and Strackee, 1983): with whole corners at whole distances, a pair of whole
+numbers. Join the triangles of a surface by multiplying their pairs and the join ends one of three ways: around the mass
+it comes home after passing the horizon once, a positive number, all of the pull; not around it, home with no pass,
+none; a cap whose rim lies in a plane through the mass, a negative number, half, Euler's −1. That is Gauss's law with no
+4π in it, and the 4πG is the dual vantage's name for "all". Checked exactly (GSH): 400 tetrahedra, 20 caps, Newton's
+field integrated with no π giving the angle the pair names. The pieces are classical; setting Gauss's law beside Euler's
+identity, one join coming home and one reaching the horizon, is ours. It says how to state the sum, not how gravity
+does it.
+
 ## 17. What was killed
 
 Twenty-four runs, about a hundred and forty-five predictions. Eleven were killed, all by Claude's own guesses, arithmetic or code, and they
@@ -630,6 +644,7 @@ front. That is why it can show which way is down.
   think this is more than sorting, it shows a different derivation path."; "seems like this offers great support for the
   read / write framing."; "read write framing is supported when it derives the same results."; "the connection between
   observation and gravity is potentially very interesting."
+- `plans/gsh-plan.md`, `runs/gsh/` (Tom, 29 November).
 - `plans/grv-plan.md`, `runs/grv/`; `plans/fcl-plan.md`, `runs/fcl/` (runs 1 to 12, with 2b and 4b);
   `plans/discussion-note.md` item 24.
 - Essays 4 (`04-near-and-far.md`), 17 (`17-the-cauchy-map.md`), 23 (`23-one-share-and-the-shape-of-a-law.md`) and 30

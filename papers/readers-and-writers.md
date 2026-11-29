@@ -1850,6 +1850,26 @@ its formulas to *Gravity of Earth*. So by R1206 the pieces are well known within
 general account, and nowhere found are they said to be one curve's width, total and height, or the kernel called the
 read's law. The sorting is ours; the physics is not new.
 
+*The whole pull with no π* (R1301; Tom: "it knows this in real time, it does not use pi to calculate it. That is our dhv
+explanation."; "you don't have a vantage to gravity. It's surrounds you continuously"; "there must be a simplification
+like we did with ehulers identity, without pi and e"). Gravity adds every direction at a place, now, as arrows, and gives
+no vantage: no facing, no point picked, nothing hidden behind anything, no horizon; a place, and turning it changes
+nothing (by the equivalence principle the uniform part cannot even be felt at one point, only differences between
+places). The 4πG of Gauss's law is the DHV's account of that sum, and it has a form with no π, as Euler's identity has.
+A point mass sends its pull through a patch in proportion to the share of directions the patch fills; a triangle's share
+has the half-slope N/D of Van Oosterom and Strackee (1983), a whole-number pair when the corners have whole coordinates
+and whole distances from the mass, and triangles join by multiplying their pairs D + iN, tangent addition kept as a pair.
+A closed surface around the mass is the join that comes home after passing the horizon once: a positive real number,
+"all". One not around it comes home with no pass, "none". A cap whose rim lies in a plane through the mass is the join
+that reaches the horizon: a negative real number, "half", Euler's −1. So e^(iπ) = −1 is the slopes' join reaching the
+horizon and Gauss's law the shares' join coming home, the one root in either a corner's distance (GSH: 200 tetrahedra
+around the mass and 200 not, an irregular octahedron, 20 caps, all exact; Newton's field integrated with no π giving the
+angle the pair names to 5.6·10⁻¹⁵; run 1's P3 killed by my code, P4 by my quadrature). The formula, Gauss's law and
+Heaviside's rationalized units, which move the 4π between the field law and the point law, are classical, and given the
+formula the runs check the code and the claim of rationality; the reading, Gauss's law beside Euler's identity as two
+joins of rational half-slopes, was not found. It is the same result derived more simply (R1229), and it says nothing of
+how gravity does the sum: the join is our account of it.
+
 *Where a look and a pull part.* A pull has no facing; given one for a moment, its two halves subtract to the pull along
 it, where a read's two halves add to all there is: the read's is an order statistic, the pull's a first moment, a sum,
 gravity on the paint's side of §4's split (FCL runs 6, 10). A hidden body adds nothing to a look and its whole share to
@@ -3513,6 +3533,8 @@ The mountain walk's two corners and paces: `plans/breath-note.md` §5. The strid
   10, 545–551.
 - Ulam, S. M. and von Neumann, J. (1947). On combination of stochastic and deterministic processes (abstract).
   *Bulletin of the American Mathematical Society* 53(11), 1120.
+- Van Oosterom, A. and Strackee, J. (1983). The solid angle of a plane triangle. *IEEE Transactions on Biomedical
+  Engineering* BME-30(2), 125–126.
 - Viète, F. (1593). *Variorum de rebus mathematicis responsorum liber VIII.* Tours.
 - Wallis, J. (1656). *Arithmetica infinitorum.* Oxford.
 - Wantzel, P. L. (1837). Recherches sur les moyens de reconnaître si un problème de géométrie peut se résoudre avec la

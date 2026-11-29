@@ -689,7 +689,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   gravity adds every direction at a place with no π and gives no vantage, only a place; Gauss's law with no π, each
   triangle seen from the mass a whole-number pair (Van Oosterom–Strackee half-slope), joined by multiplying: around the
   mass a positive real after one wrap ("all"), not around it none, a cap on a plane through it a negative real ("half",
-  Euler's −1); the one root each corner's distance. Run 1's P3 killed by my code, P4 by my quadrature; run 2 not. Not in any paper.
+  Euler's −1); the one root each corner's distance. Run 1's P3 killed by my code, P4 by my quadrature; run 2 not. Then (Tom: "add it to the papers and merge"): *Reads and
+  Writes* §7 "The whole pull with no π", physics paper §6.4, essay 33 §16.
   R1300 (29 Nov; Tom: "the cauchy works for distance and density"; "close mass has more gravity than far away mass";
   "do the search, then add it to the papers"): **gravity's Cauchy is one curve: width the mass's distance, total the mass
   (2πG·M, Gauss), height what is felt at the foot (GM/d²)**; the body's size not given. Searched: textbook geophysics,

@@ -583,6 +583,14 @@ that height. Each piece is textbook gravity prospecting (Hammer 1945; Blakely 19
 and never with the kernel named; the general account (Wikipedia's *Gravity anomaly*) has none of them. The body's own
 size and shape are not given: a ball and a point alike. [exact: GRV, FCL; *Reads and Writes* §7]
 
+Gauss's law with no π. A point mass's pull through a patch is in proportion to the share of directions it fills, and a
+triangle's share has the half-slope N/D of Van Oosterom and Strackee (1983), a whole-number pair for corners with whole
+coordinates and distances; triangles join by multiplying the pairs D + iN. Around the mass the join comes home after one
+pass of the horizon, a positive real number ("all", the DHV's 4πG); not around it, home with none; a cap on a plane
+through the mass reaches the horizon, a negative real number ("half", Euler's −1). Newton's field integrated with no π
+gives the angle the pair names. The pieces are classical (with Heaviside's rationalized units); the reading beside
+Euler's identity is ours, and no number differs. [exact: GSH; *Reads and Writes* §7]
+
 Motion and delay. A moving mass's look points where the light left; its weak-field pull points where it is now, off only
 at the speed's square (on the line of motion past c/√3 a body at rest is pushed, a known result). A mass at rest but
 accelerating is looked at, and pulled by an opposite charge, toward ½aT² along its acceleration, T the light-time; its
