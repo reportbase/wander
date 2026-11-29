@@ -1,0 +1,23 @@
+E2: first s/Delta parting None  predicted 0.60335  -> KILLED
+E4: at s/Delta = 1, |E_row/E_smear| = 1233.5 -> not killed
+D1: half-ripple / mean against 1/sinh(2 pi u)
+  u=0.5  half-ripple 0.086589538  1/sinh 0.086589538
+  u=1.0  half-ripple 0.0037348985  1/sinh 0.0037348985
+  u=2.5  half-ripple 3.0140346e-7  1/sinh 3.0140346e-7
+  u=6.0  half-ripple 8.4823024e-17  1/sinh 8.4823024e-17
+  worst 4.34e-42 -> not killed
+D2: condition number, 64 sources under 64 stations (periodic), against cosh(pi u)
+  u=0.5  cond 2.509178479  cosh(pi u) 2.509178479  ripple*cond^2 0.54516571
+  u=1.0  cond 11.59195328  cosh(pi u) 11.59195328  ripple*cond^2 0.50187094
+  u=2.5  cond 1287.985442  cosh(pi u) 1287.985442  ripple*cond^2 0.50000015
+  u=6.0  cond 76776467.7  cosh(pi u) 76776467.7  ripple*cond^2 0.5
+  worst relative 4.75e-34 -> not killed
+D3: ripple at u=2.5 3.014e-7 ; 1e-3 at u = 1.21 ; cond at u=6 7.678e+7 -> not killed
+POST HOC (not a prediction): N=64 near x=2.5, and E_smear against its trend
+  x=2.3  E_smear=9.346e-20  E_smear*e^(2pi c/D)=0.00089673  dev=0.0477
+  x=2.4  E_smear=3.9639e-20  E_smear*e^(2pi c/D)=0.0018838  dev=0.0254
+  x=2.45  E_smear=-7.8229e-21  E_smear*e^(2pi c/D)=-0.00082739  dev=0.00101
+  x=2.5  E_smear=-1.8888e-21  E_smear*e^(2pi c/D)=-0.0004446  dev=0.129
+  x=2.55  E_smear=2.3764e-21  E_smear*e^(2pi c/D)=0.0012449  dev=0.0702
+  x=2.6  E_smear=-1.1043e-21  E_smear*e^(2pi c/D)=-0.0012875  dev=0.0522
+  x=2.7  E_smear=-2.0496e-24  E_smear*e^(2pi c/D)=-1.1836e-5  dev=6.81

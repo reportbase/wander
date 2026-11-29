@@ -1,0 +1,20 @@
+  s/Delta=0.56  |E_row-E_smear|/|E_smear| = 0.766095
+  s/Delta=0.565  |E_row-E_smear|/|E_smear| = 0.911909
+  s/Delta=0.57  |E_row-E_smear|/|E_smear| = 0.844132
+  s/Delta=0.575  |E_row-E_smear|/|E_smear| = 0.843285
+  s/Delta=0.58  |E_row-E_smear|/|E_smear| = 0.732591
+  s/Delta=0.585  |E_row-E_smear|/|E_smear| = 0.939926
+  s/Delta=0.59  |E_row-E_smear|/|E_smear| = 0.936692
+  s/Delta=0.595  |E_row-E_smear|/|E_smear| = 0.955164
+  s/Delta=0.6  |E_row-E_smear|/|E_smear| = 0.975706
+  s/Delta=0.605  |E_row-E_smear|/|E_smear| = 0.979535
+  s/Delta=0.61  |E_row-E_smear|/|E_smear| = 1.2933
+  s/Delta=0.615  |E_row-E_smear|/|E_smear| = 1.08129
+  s/Delta=0.62  |E_row-E_smear|/|E_smear| = 1.08176
+  s/Delta=0.625  |E_row-E_smear|/|E_smear| = 1.00471
+  s/Delta=0.63  |E_row-E_smear|/|E_smear| = 1.19437
+  s/Delta=0.635  |E_row-E_smear|/|E_smear| = 1.18571
+  s/Delta=0.64  |E_row-E_smear|/|E_smear| = 1.16957
+  s/Delta=0.645  |E_row-E_smear|/|E_smear| = 1.40158
+  s/Delta=0.65  |E_row-E_smear|/|E_smear| = 1.31536
+E2': first s/Delta parting 0.61  predicted 0.60335  off 0.011 -> not killed

@@ -1,0 +1,32 @@
+(run 1 stopped by the 10-minute limit after E3; E2, E4, D1-D3 in acs-run1b.txt from runs/acs/acs1b.py)
+E0: cot closed form against the direct station sum
+  worst |difference| = 1.17e-61 -> not killed
+E1/E3: N = 64, s = 0.125
+  x= 0.2  Delta=  1.9635  E_smear=  0.00018497  ratio= 0.9978122  x/sin x=  1.006698  dev=0.00883
+  x= 0.4  Delta= 0.98175  E_smear=   5.0918e-6  ratio=  1.041661  x/sin x=  1.027173  dev=0.0141
+  x= 0.6  Delta=  0.6545  E_smear=  -3.3782e-7  ratio=  1.071034  x/sin x=  1.062619  dev=0.00792
+  x= 0.8  Delta= 0.49087  E_smear=   1.5581e-8  ratio=  1.122121  x/sin x=  1.115206  dev=0.0062
+  x= 1.0  Delta=  0.3927  E_smear= -6.4614e-10  ratio=  1.194341  x/sin x=  1.188395  dev=0.005
+  x= 1.2  Delta= 0.32725  E_smear=  2.5321e-11  ratio=  1.292397  x/sin x=    1.2875  dev=0.0038
+  x= 1.4  Delta=  0.2805  E_smear= -9.5232e-13  ratio=  1.424029  x/sin x=  1.420671  dev=0.00236
+  x= 1.6  Delta= 0.24544  E_smear=  3.4546e-14  ratio=  1.601413  x/sin x=  1.600683  dev=0.000456
+  x= 1.8  Delta= 0.21817  E_smear=  -1.209e-15  ratio=  1.844186  x/sin x=  1.848338  dev=0.00225
+  x= 2.0  Delta= 0.19635  E_smear=   4.069e-17  ratio=  2.185559  x/sin x=    2.1995  dev=0.00634
+  x= 2.2  Delta=  0.1785  E_smear= -1.3079e-18  ratio=  2.685587  x/sin x=  2.721101  dev=0.0131
+  x= 2.5  Delta= 0.15708  E_smear= -1.8888e-21  ratio=  3.638241  x/sin x=  4.177304  dev=0.129
+  worst deviation from x/sin x: 0.129 -> KILLED
+E1/E3: N = 32, s = 0.25
+  x= 0.2  Delta=   3.927  E_smear=  -0.0011602  ratio=  1.021616  x/sin x=  1.006698  dev=0.0148
+  x= 0.4  Delta=  1.9635  E_smear=  0.00018497  ratio= 0.9908366  x/sin x=  1.027173  dev=0.0354
+  x= 0.6  Delta=   1.309  E_smear=   5.6615e-5  ratio=  1.060912  x/sin x=  1.062619  dev=0.00161
+  x= 0.8  Delta= 0.98175  E_smear=   5.0918e-6  ratio=  1.180429  x/sin x=  1.115206  dev=0.0585
+  x= 1.0  Delta=  0.7854  E_smear=  -1.5302e-6  ratio=  1.188268  x/sin x=  1.188395  dev=0.000107
+  x= 1.2  Delta=  0.6545  E_smear=  -3.3782e-7  ratio=  1.331352  x/sin x=    1.2875  dev=0.0341
+  x= 1.4  Delta=   0.561  E_smear=   4.9959e-8  ratio=   1.41844  x/sin x=  1.420671  dev=0.00157
+  x= 1.6  Delta= 0.49087  E_smear=   1.5581e-8  ratio=  1.646338  x/sin x=  1.600683  dev=0.0285
+  x= 1.8  Delta= 0.43633  E_smear=  -1.7803e-9  ratio=  1.841277  x/sin x=  1.848338  dev=0.00382
+  x= 2.0  Delta=  0.3927  E_smear= -6.4614e-10  ratio=  2.256652  x/sin x=    2.1995  dev=0.026
+  x= 2.2  Delta=   0.357  E_smear=  6.5752e-11  ratio=  2.695973  x/sin x=  2.721101  dev=0.00923
+  x= 2.5  Delta= 0.31416  E_smear= -3.9755e-12  ratio=  4.447893  x/sin x=  4.177304  dev=0.0648
+  worst deviation from x/sin x: 0.0648 -> KILLED
+E3: N = 32 against N = 64, worst 0.223 -> KILLED

@@ -684,6 +684,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   code; the model is unchanged under D₁ ↦ −D₁ − b): held positive D₁ = 1.64 ± 0.39 m against 2.0, J1′ not killed (SPN R1297). Run 14
   (`runs/fcl/fcl14.py`): the tunnel alone reads 2.11 m (a box reads nearly as a line), the authors' site model 1.82 m (the walls
   and ground 14% shallower), the data within half an error of the model. Hold a fitted depth's sign, not its absolute value.
+  ACS (`plans/acs-plan.md` + `runs/acs/`, 29 Nov; SPN R1308; Tom: "1 2"): ACT on evenly spaced stations: the row over the
+  smear x/sin x (x = π·stations per mass), parting at 0.61 (0.603 predicted), resonating at one station per mass; E1, E3
+  killed where the smear's two ends cancel, E2 by my code. Dampney's window: ripple 1/sinh(2πu), condition cosh(πu), one
+  exponential; his lower bound not discreteness's. ACT's citation trace: nothing closed-form found; Oliveira et al. 2026 unread.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and

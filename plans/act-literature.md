@@ -58,3 +58,38 @@ found by trial. Not found: that answer in closed form, as a count of the read's 
 geometry), set by the read's rate at the matter's far end. So the parts are classical and the assembly was not seen;
 by R1206 it is not well known. Snippet depth only (R925): a citation trace through Dampney's and Uieda's citing
 papers is the next check before anything is claimed outside the working papers.
+
+## Search 2: a citation trace (expectations committed first)
+
+29 Nov 2026 (Tom: "1 2"). Through the papers that cite Dampney 1969, Uieda et al. 2016 and Trefethen and Weideman 2014,
+and work on the discretisation error of gravity forward modelling, looking for the threshold in closed form.
+
+- **Z1.** Equivalent-source papers state Dampney's window as a rule of thumb and justify it numerically or by
+  conditioning; none gives a closed form in source depth over spacing. Expected.
+- **Z2.** The periodic row's ripple (1/sinh(2πu), or e^(−2πu) to leading order) is in print in potential-field work
+  (gridding, aliasing of a line of sources, Fourier-domain upward continuation). Better than even odds found.
+- **Z3.** The circulant condition number cosh(πu) of the equivalent-source matrix, or its Nyquist form e^(πz/Δ), is in
+  print. Even odds.
+- **Z4.** A threshold as stations per source of the form |x/sin x − 1| or |x/sinh x − 1|, or the row-against-smear
+  parting point, in any field. Expected not found.
+
+### Search 2 results
+
+(below, after the search)
+
+Thirty queries and fetches by a fresh agent: Semantic Scholar's citations of Dampney (first 100 of 290), OpenAlex's
+citing works of Uieda et al. 2016 (221) and Trefethen and Weideman 2014 (752), direct searches. Opened: Chapman, Hewett
+and Trefethen 2015; Trefethen and Weideman 2014; Phillips 1996; Oliveira Jr et al. 2023 (its first 100,000 characters).
+The rest at abstract or snippet depth; Springer, Wiley and Scribd blocked; Google Scholar not tried.
+
+| | verdict | sources |
+| --- | --- | --- |
+| Z1 Dampney's window justified | as expected: empirical | Dampney 1969 (an OCR snippet: about 2.5Δx < depth < 6Δx, the upper bound "based empirically on the case history"); Oliveira Jr et al., "Computational aspects of the equivalent-layer technique: review", *Front. Earth Sci.* 11:1253148 (2023), doi:10.3389/feart.2023.1253148 (opened in part: every depth rule empirical; it quotes Dampney as two to six spacings, so check the original; BTTB/BCCB structure diagonalised by the DFT, Takahashi et al. 2020, 2022); Reis et al. 2020, Cordell 1992, Soler and Uieda 2021 (empirical). **To read first:** Oliveira, Gerhards, Barbosa, Reis, Luza and Huang, "Planar equivalent layers for potential fields: 1. Theoretical insights", *Pure Appl. Geophys.* (2026), doi:10.1007/s00024-026-04151-4 (abstract only: replaces "the largely empirical equivalent-layer principle" by closed forms; whether it has a depth/spacing criterion unknown) |
+| Z2 the row's ripple | in print, not in geophysics as found | Feynman, *Lectures on Physics* II §7-5, "The electrostatic field of a grid" (harmonics e^(−2πnz/a); snippets); Chapman, Hewett and Trefethen, "Mathematics of the Faraday cage", *SIAM Review* 57(3), 398–417 (2015), doi:10.1137/140984452 (opened: point charges sampled from a smooth density reproduce the continuum exponentially, the periodic trapezoidal rule; the nearest published discrete-row-against-continuum analysis); Trefethen and Weideman's coth example. The exact 1/sinh(2πz/Δ) for a row of masses not seen in potential-field work. Reid 1980 and Saltus, Chulliat and Blakely 2026 (aeromagnetic aliasing, rules of thumb) sample a field, not a row |
+| Z3 cosh(πz/Δ) the condition number | not found | the circulant structure is in print (Takahashi et al. 2020, doi:10.1190/geo2019-0826.1), the extremes not; singular values decaying with depth stated qualitatively |
+| Z4 a stations-per-source threshold | not found | nearest: Chapman et al. 2015 and Trefethen and Weideman 2014 (error laws, no threshold); forward-modelling criteria empirical (Ku 1977, Uieda et al. 2016, Qiu and Chen 2020) |
+
+All four as expected, Z2 and Z3 a little under (the ripple in print through Feynman's grid, not in geophysics; the
+condition number not found). The closed-form parting point is still not found; the one paper that could hold a
+depth/spacing derivation (Oliveira et al. 2026) was read only as its abstract. Before the threshold is called
+unpublished outside the working papers: that paper, Dampney's own text, and Saltus et al. 2026.
