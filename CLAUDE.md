@@ -684,13 +684,25 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   code; the model is unchanged under D₁ ↦ −D₁ − b): held positive D₁ = 1.64 ± 0.39 m against 2.0, J1′ not killed (SPN R1297). Run 14
   (`runs/fcl/fcl14.py`): the tunnel alone reads 2.11 m (a box reads nearly as a line), the authors' site model 1.82 m (the walls
   and ground 14% shallower), the data within half an error of the model. Hold a fitted depth's sign, not its absolute value.
+  R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
+  §6.4 and essay 33 §16; three references added. No new claim.
+  R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
+  Weideman 2014, the midpoint rule by Poisson summation); geophysics has the question empirically (Dampney 1969's 2.5 to 6
+  spacings deep, Uieda et al. 2016's distance–size ratio); the closed-form count κ* by the far end not found. Snippets only.
+  R1305 (29 Nov; Tom: "Yes"): ACT run 3 (`runs/act/act3.py`, nothing killed): the parting constant predicted across six
+  geometries from the slow end alone (|x/sinh x − 1| = 1, x = κ·L·u′/2), 2.53 to 38.3, each within 0.4% at N = 256, the
+  order as predicted: a law of the stage. Not in any paper.
+  R1304 (29 Nov; Tom: "1 2"): ACT run 2 (`runs/act/act2.py`, nothing killed): the row is the smear integrated by the
+  midpoint rule; the aliasing at the far end sums to x/sinh x − 1, x = 4(K/N)·u′(L₂), so K_part = 4.807·N (611/128,
+  the gap halving each doubling, exponent 1.01); run 1's N^1.4 the approach. In *Reads and Writes* §7, the physics
+  paper §6.4, essay 33 §16; essay 33 §17's kills brought up to date (30 runs, 15 killed).
   R1303 (29 Nov; Tom: "Add it to the papers and merge"): R1302 in *Reads and Writes* §7 "On real ground, on a fine read,
   and for a body", the physics paper §6.4 and essay 33 §16; no new claim.
   R1302 (29 Nov; Tom: "1 2 3"): GAR's "hyperbolically nearest" corrected to farthest (max tanh(D/2)). OCD
   (`plans/ocd-plan.md` + `runs/ocd/`, Březno): the total, window-corrected at the built depth, gives 71 and 61 t/m against
   75–97 t/m independent (O1 not killed); the window keeps half the total and the depth leaks in 36% (O2 killed by my
   estimate); the height within 11% (O3). ACT (`plans/act-plan.md` + `runs/act/`, exact): a smeared segment decays at its far
-  end's tanh(D/2) (with 1/K), a row of N at its last mass's; the row parts from the smear at K ∝ ~N^1.4 (A5); A4 killed by
+  end's tanh(D/2) (with 1/K), a row of N at its last mass's; the row parts from the smear at K = 9, 27, 66 (A5; run 2: the approach to K = 4.807·N, the midpoint rule's aliasing x/sinh x − 1); A4 killed by
   my bound. GSH run 3: 27 masses, every join by where the mass sits. Not in any paper.
   GSH (`plans/gsh-plan.md` + `runs/gsh/`, 29 Nov; SPN R1301; Tom: "it does not use pi to calculate it. That is our dhv
   explanation."; "you don't have a vantage to gravity"; "there must be a simplification like we did with ehulers identity"):

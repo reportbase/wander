@@ -1,0 +1,10 @@
+G1 [-3,5] c 1 d 1.5: kappa* 4.8072 (predicted 4.8072); quad 8.4e-14; K_part/N N=64: 303 (4.7344), N=128: 611 (4.7734), N=256: 1226 (4.7891); off 1.52%, 0.70%, 0.38%; law dev 1.39e-03, 6.27e-03
+G2 [-3,5] c 2 d 1.5: kappa* 6.6406 (predicted 6.6406); quad 2.0e-14; K_part/N N=64: 420 (6.5625), N=128: 845 (6.6016), N=256: 1695 (6.6211); off 1.18%, 0.59%, 0.29%; law dev 1.23e-03, 2.58e-03
+G3 [-3,5] c 1 d 4: kappa* 2.5319 (predicted 2.5319); quad 7.5e-14; K_part/N N=64: 161 (2.5156), N=128: 323 (2.5234), N=256: 647 (2.5273); off 0.64%, 0.33%, 0.18%; law dev 9.49e-04, 5.05e-03
+G4 [-1,3] c 0.5 d 1: kappa* 5.1005 (predicted 5.1005); quad 6.2e-14; K_part/N N=64: 323 (5.0469), N=128: 650 (5.0781), N=256: 1302 (5.0859); off 1.05%, 0.44%, 0.29%; law dev 1.15e-03, 5.70e-03
+G5 [-10,2] c 1 d 1.5: kappa* 11.1187 (predicted 11.1187); quad 5.9e-13; K_part/N N=64: 706 (11.0312), N=128: 1418 (11.0781), N=256: 2841 (11.0977); off 0.79%, 0.36%, 0.19%; law dev 1.12e-03, 6.31e-03
+G6 [0,20] c 1 d 1: kappa* 38.3257 (predicted 38.3257); quad 4.0e-12; K_part/N N=64: 2448 (38.2500), N=128: 4897 (38.2578), N=256: 9803 (38.2930); off 0.20%, 0.18%, 0.09%; law dev 9.54e-04, 5.73e-03
+C0 quadrature -> not killed
+C1 constant within 3% at N=256 and shrinking -> not killed
+C2 law within 0.05 at N=256 -> not killed
+C3 order ['G3', 'G1', 'G4', 'G2', 'G5', 'G6'] -> not killed

@@ -1,0 +1,12 @@
+ACT run 2: u'(L2) = 0.038020-0.099802j, kappa* = 4.807226
+  quadrature: 20 against 40 panels, worst relative 6.8e-14
+B0 real parts against the direct errors (N = 16): worst relative 9.5e-14 -> not killed
+  K/N = 1: |F| 0.0309;  N=16: 2.24e-02  N=32: 3.10e-03  N=64: 1.70e-03  N=128: 8.64e-04
+  K/N = 2: |F| 0.1297;  N=16: 2.02e-02  N=32: 8.33e-03  N=64: 4.21e-03  N=128: 2.09e-03
+  K/N = 4: |F| 0.6263;  N=16: 9.81e-02  N=32: 3.47e-02  N=64: 1.64e-02  N=128: 7.98e-03
+  K/N = 8: |F| 2.7846;  N=16: 1.16e-01  N=32: 6.65e-02  N=64: 3.58e-02  N=128: 1.86e-02
+B1 -> not killed
+B2 K_part (|rho| >= 1): N=16: 71 (4.4375)  N=32: 149 (4.6562)  N=64: 303 (4.7344)  N=128: 611 (4.7734)
+   distance from kappa*: 0.3697, 0.1510, 0.0729, 0.0338 -> not killed
+B3 run 1's measure: N=16: 66 (4.125)  N=32: 139 (4.344)  N=64: 284 (4.438) -> not killed
+B4 local exponent 64 -> 128: 1.0119 -> not killed
