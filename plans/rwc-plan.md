@@ -55,3 +55,41 @@ and C6 are numbers.
 ## Runs
 
 (below this line, written after the run)
+
+### Run 1 (`runs/rwc/rwc.py`, output `runs/rwc/rwc-run1.txt`), 29 November: C0, C2, C6 not killed; C1, C3, C4, C5 killed, each by me
+
+- **C0 not killed** (sympy, exact): the leapfrog cycle is [[1 − (ωh)²/2, h − ω²h³/4], [−ω²h, 1 − (ωh)²/2]], determinant 1,
+  trace 2 − (ωh)²; cos φ = 1 − (ωh)²/2 exactly (¾ at (ωh)² = ½, no trigonometry); φ/(ωh) − 1 = (ωh)²/24 + 3(ωh)⁴/640; at
+  ωh = 2.1 the trace is −2.41, no longer a turn.
+- **C1 KILLED by my reasoning**: the leapfrog falls as h² (ratios 3.998–4.000), but K then D and D then K also fall as h²
+  at T = 3P (ratios 3.999–4.005), not h. The same argument I used for C3 applies here: the first-order term is a time
+  derivative, a near-identity change of coordinates, and at whole periods the orbit is back at its start, so the change
+  cancels. I chose a whole number of periods; the order-h error should show between them.
+- **C2 not killed**: momentum and angular momentum kept to 1.2–7.3·10⁻¹⁵ of Σ m|x||v| for the binary and the figure eight,
+  every cycle, both steps; the leapfrog's energy band 3.1586·10⁻⁴ in the first 100 orbits and the last 100 of 10⁴ alike
+  (no drift), 7.9141·10⁻⁵ at P/400, ratio 3.991.
+- **C3 KILLED** for K then D: the leapfrog's precession per orbit −3.873·10⁻³, −9.741·10⁻⁴, −2.439·10⁻⁴, −6.100·10⁻⁵
+  (ratios 3.976, 3.994, 3.999); K then D's −3.877·10⁻³, −4.293·10⁻⁴, −1.687·10⁻⁵, −4.819·10⁻⁵, no power law. Suspected
+  (post hoc, my measure): K then D's velocity is half a kick off the position's moment, an order-h offset in the
+  Laplace–Runge–Lenz vector that varies with the orbit's phase, which drifts across 100 orbits and so enters the fitted slope.
+- **C4 KILLED**: the gap between K then D and D then K at T = 3P falls as h³ (ratios 8.05, 8.00, 8.00), not h (whole
+  periods again, my set-up); the conjugacy clause failed by my code: K then D's map is D∘K, so D then K's (K∘D) is
+  K∘(D∘K)∘K⁻¹, and I applied the kicks the other way round (relative error 2.5).
+- **C5 KILLED by my code**: lengths × k and masses × k³ make every pull × k, so velocities go × k too; I scaled the
+  positions and left the velocities. The directions read were unchanged (10⁻¹⁶), and lengths × 3 with masses kept moved
+  the run (13.7), as predicted.
+- **C6 not killed**: the figure eight's leapfrog error at one period falls as h² (ratios 3.998–4.000).
+
+### Run 2 predictions (written after run 1, before run 2)
+
+- **C1′.** At T = 3.25P (not a whole period), K then D and D then K fall as h¹ (ratios per halving within 5% of 2, from
+  P/400 to P/6400), the leapfrog as h² (within 5% of 4).
+- **C3′.** K then D's positions are exactly the positions of the kick–drift–kick leapfrog (K(h/2) D(h) K(h/2)) started from
+  the same place with its velocity half a kick back, to rounding (10⁻¹² relative over 10⁴ steps). So with the velocity
+  synchronised (v − (h/2)·a), K then D's precession per orbit equals that leapfrog's to 10⁻⁹ relative and scales as h²
+  (ratios within 3% of 4).
+- **C4′.** At T = 3.25P the gap between K then D and D then K falls as h (ratios within 10% of 2). D then K from z equals
+  K applied to K then D from K⁻¹(z), to 10⁻¹² relative over 10⁴ steps, and the two precessions (measured with
+  synchronised velocities) agree to 10⁻⁹.
+- **C5′.** Lengths × k, masses × k³ and velocities × k (the tick kept) give every state × k, to 10⁻¹² relative, at
+  k = 3 and 10⁻³, for K then D and the leapfrog.
