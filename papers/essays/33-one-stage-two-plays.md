@@ -545,11 +545,18 @@ it. And the 4.8 is not fixed: it is set by where the read stands and where the m
 end of the row alone, it was predicted for six different layouts, from 2.5 to 38 places a mass, and each came out within
 half a percent. The arithmetic behind it is the textbook midpoint rule; surveyors of gravity have long had rules of thumb
 for when point masses can stand in for a body (equivalent sources a few station spacings deep); the threshold in closed
-form was not found in one search. It is the first thing in this essay the framing predicted rather than recovered. And for a body of 27 masses the join ends all, none or half mass by mass, and counts the ones inside.
+form was not found in one search. It is the first thing in this essay the framing predicted rather than recovered.
+A real survey does not stand at the read's places but on stations spaced evenly along the ground (ACS). There the same
+law turns from a hyperbolic sine to an ordinary one: the row and the smear part at about 0.6 stations for every mass,
+and at exactly one station per mass the row resonates, reading a thousand times worse than the smear, which the read's
+own places never do. The law belongs to each end of the row; a whole survey adds the two ends, and where they cancel
+it can stray as far as it likes. And the surveyors' rule of thumb for how deep to put their stand-in masses turns out
+to be one curve: too shallow and the stand-ins ripple between stations by 1/sinh(2πu), too deep and fitting them is
+ill-conditioned by cosh(πu), and the one is the other squared, near enough. And for a body of 27 masses the join ends all, none or half mass by mass, and counts the ones inside.
 
 ## 17. What was killed
 
-Thirty runs, about a hundred and seventy predictions. Fifteen were killed, all by Claude's own guesses, arithmetic or code, and they
+Thirty-three runs, about a hundred and eighty-five predictions. Eighteen were killed, all by Claude's own guesses, arithmetic or code, and they
 stay recorded as killed.
 
 - GRV's third prediction guessed that the pairing of opposite columns holds between two cubes as it does between two
@@ -572,6 +579,8 @@ stay recorded as killed.
   the depth has to be brought in.
 - In ACT, Claude guessed that a row of masses reads like a smear while the read has no more places than masses. They part
   sooner; the parting point, worked out in run 2, is 4.8 places a mass.
+- In ACS, Claude guessed the even stations' law would hold on the whole segment; it fails where the two ends cancel,
+  and holds end by end (run 3). A loop in Claude's code stepped past its own bracket and was run again.
 - In CLM, both numerical checks of the outside shell were killed by Claude's numerics: an inverse square root at the
   edge direction loses half the digits. The exact identity they checked stands.
 

@@ -1892,7 +1892,21 @@ ends. The parts are classical (the midpoint rule by Poisson summation, Trefethen
 a Lorentzian row read from a height; geophysics' empirical rules for equivalent sources, Dampney 1969's 2.5 to 6
 station spacings deep, Uieda et al. 2016's distance–size ratio); the threshold in closed form, as places a mass set by
 the far end, was not found in one search at snippet depth (`plans/act-literature.md`): the first result here the
-framing predicted rather than recovered, a derived law, not new mathematics or physics. Discreteness is an actor only for a read fine
+framing predicted rather than recovered, a derived law, not new mathematics or physics. On a survey's evenly spaced
+stations the same law has a trigonometric twin (ACS, exact): the row's error over the smear's is x/sin x with x = π
+times the stations per mass, where on the read's equal-heat places it was x/sinh x; the row parts from the smear at 0.61
+stations per mass (0.603 predicted), and at one station per mass it resonates (1,234 times), which the read's own
+spacing never does. The law belongs to each end of the row: taken end by end it holds everywhere, its first-order
+correction i·(r′/r)·(s/2)·(cot x − 1/x) turning the phase and hardly the size (each end within 0.13% of that formula;
+doubling the spacing doubles the departure, 1.98 to 2.02), while a whole segment's reading adds the two ends' terms,
+which rotate apart, and wherever they cancel leaves x/sin x by any amount (E1, E3 killed there; run 3 rebuilds those
+misses from the ends within a twelfth). Dampney's window for equivalent sources, in the same terms: a row of sources
+one per station at u spacings deep ripples between stations by exactly 1/sinh(2πu) of its mean, and the matrix that
+fits them has condition number exactly cosh(πu), so ripple × condition² → ½: his "too shallow" and "too deep" are
+the two ends of one exponential (his lower bound a ripple of 3·10⁻⁷, his upper a condition of 7.7·10⁷). Discreteness
+does not set his lower bound; one exponential ties his two ends. The ripple is in print (Feynman's grid; Chapman, Hewett
+and Trefethen 2015), the product and the stations-per-mass threshold were not found (`plans/act-literature.md`).
+Discreteness is an actor only for a read fine
 enough to see it, as a read past a thumb cannot tell its writes from a continuum (CDW). For a body (GSH run 3): 27 masses
 and an octahedron round 18 of them, every mass's join ending all, none or half by where it sits and the flux counting
 the 18; a body adds nothing new. And GAR's "hyperbolically nearest" mass, which sets the read's slowest decay, is the
