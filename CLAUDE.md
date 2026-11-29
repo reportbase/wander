@@ -684,6 +684,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   code; the model is unchanged under D₁ ↦ −D₁ − b): held positive D₁ = 1.64 ± 0.39 m against 2.0, J1′ not killed (SPN R1297). Run 14
   (`runs/fcl/fcl14.py`): the tunnel alone reads 2.11 m (a box reads nearly as a line), the authors' site model 1.82 m (the walls
   and ground 14% shallower), the data within half an error of the model. Hold a fitted depth's sign, not its absolute value.
+  R1305 (29 Nov; Tom: "Yes"): ACT run 3 (`runs/act/act3.py`, nothing killed): the parting constant predicted across six
+  geometries from the slow end alone (|x/sinh x − 1| = 1, x = κ·L·u′/2), 2.53 to 38.3, each within 0.4% at N = 256, the
+  order as predicted: a law of the stage. Not in any paper.
   R1304 (29 Nov; Tom: "1 2"): ACT run 2 (`runs/act/act2.py`, nothing killed): the row is the smear integrated by the
   midpoint rule; the aliasing at the far end sums to x/sinh x − 1, x = 4(K/N)·u′(L₂), so K_part = 4.807·N (611/128,
   the gap halving each doubling, exponent 1.01); run 1's N^1.4 the approach. In *Reads and Writes* §7, the physics

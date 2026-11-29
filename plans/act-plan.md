@@ -151,3 +151,29 @@ N = 64, 128, 256; the smear's integral by Gauss–Legendre, 40 panels × 200 nod
 
 Kill: any clause outside its tolerance. What could fail: the far end's term being the whole of the aliasing (the near end's,
 or the matter's interior, could weigh in where the two ends' |a| are close), and the law holding off run 2's one geometry.
+
+### Run 3 (`runs/act/act3.py`, output `runs/act/act-run3.txt`; 160 s)
+
+The smear's quadrature, 40 against 80 panels, agrees to 6·10⁻¹² or better in every geometry (C0 not killed).
+
+| | κ* predicted | K_part/N at N = 64, 128, 256 | off at 256 | law dev at κ*/2, κ* |
+|---|---|---|---|---|
+| G1 | 4.8072 | 4.7344, 4.7734, 4.7891 | 0.38% | 1.4·10⁻³, 6.3·10⁻³ |
+| G2 | 6.6406 | 6.5625, 6.6016, 6.6211 | 0.29% | 1.2·10⁻³, 2.6·10⁻³ |
+| G3 | 2.5319 | 2.5156, 2.5234, 2.5273 | 0.18% | 9.5·10⁻⁴, 5.1·10⁻³ |
+| G4 | 5.1005 | 5.0469, 5.0781, 5.0859 | 0.29% | 1.2·10⁻³, 5.7·10⁻³ |
+| G5 | 11.1187 | 11.0312, 11.0781, 11.0977 | 0.19% | 1.1·10⁻³, 6.3·10⁻³ |
+| G6 | 38.3257 | 38.2500, 38.2578, 38.2930 | 0.09% | 9.5·10⁻⁴, 5.7·10⁻³ |
+
+- **C1 not killed.** Every K_part/N within 0.4% of its predicted κ* at N = 256, approaching from below in all six.
+- **C2 not killed.** The law x/sinh x − 1 holds to under 0.7% in all six at N = 256.
+- **C3 not killed.** The order is the predicted one, G3 < G1 < G4 < G2 < G5 < G6, over a fifteenfold range of κ*.
+
+### What run 3 shows
+
+The parting constant is a law of the geometry, predicted before each run from the slow end alone: the end of the matter
+farther from the foot, its hyperbolic rate's change u′ there, the segment's length L, and the root of |x/sinh x − 1| = 1
+at x = κ·L·u′/2. A deeper mass, a higher reader, a shorter or longer segment, the slow end on either side: each read
+parts from its smear where the formula says, to 0.1–0.4% at 256 masses. Discreteness becomes visible to the read at a
+number of places per piece fixed by where the read stands and where the matter ends, nothing else. Classical (the
+midpoint rule's aliasing, Poisson summation); the reading ours.
