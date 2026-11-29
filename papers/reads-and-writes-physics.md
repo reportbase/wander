@@ -555,6 +555,14 @@ by light are reads.
 
 ### 6.4 A pull on the same stage [exact, data]
 
+Told in order (*Reads and Writes* §7, R1313, R1314): gravity first lives in write geometry alone, the bodies, their
+masses, the pull summed at each place and the motion it gives, complete with no one reading it; write geometry's play is
+the universe itself. Read geometry is the same geometry with a face, a point picked and one hemisphere in front, and its
+play is write geometry: a plumb line, a bent ray or a gradiometer is a body whose own take is read. The observer's
+bookkeeping comes last (names, units, amounts carried in, which body a mass is said to belong to), and it is the layer a
+measured reading most often gets wrong with every number right (DEN: the site's mass named the tunnel's). The DHV is
+neither: a synthesis of single-vantage reads, after them and from them, with nothing to do with write geometry.
+
 Gravity sorts by the same two tests, and its inverse square is light's in form (essay 33; *Reads and Writes* §7). The
 pull at a place is a fixed weight over directions times the matter met along each, its column. Through a plane that
 weight is the Cauchy, the law a look lays on the same plane: a point mass d off a plane pulls through it as the

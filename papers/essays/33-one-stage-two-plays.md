@@ -624,7 +624,15 @@ each joined to its opposite by subtracting.
 
 ## 19. What it changes
 
-For the series, seven things, each a reading.
+For the series, eight things, each a reading.
+
+There are two stages, and the look is not the first (R1313, R1314; Tom, 29 November: "Read geometry reads write
+geometry"; "Read geometry is the same as write geometry but it has a face"; "the write geometries play is the ubiverse
+itself. The read geometries play is the write geometry."). The masses, their pulls and their motions are write
+geometry, and they go on perfectly well with no one reading them: that stage's play is the universe. A look is the same
+geometry given a face, and its play is the first stage. So gravity is told first with no observer at all, then read, and
+only then named and measured by someone, the unusual part, where the tunnel's mass came out half what the plans said
+because the curve held the whole site's. The dual vantage stands on neither stage: it is a synthesis of looks.
 
 The stage is wider than the look. The Cauchy was met as the weight a standpoint lays over directions. It is also the
 weight a mass lays over a plane, the weight a sheet's pull is averaged with, and, along a line, a law the bending of
