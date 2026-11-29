@@ -52,3 +52,27 @@ Kill: any profile outside its O1–O3 bound.
 ## Runs
 
 (below this line, written after the run)
+
+### Run 1 (`runs/ocd/ocd.py`, output `runs/ocd/ocd-run1.txt`; under a second)
+
+| | total (mGal m) | window share F (mid / roof / floor) | λ_direct (t/m) | roof–floor swing | predicted peak vs observed |
+|---|---|---|---|---|---|
+| P1 | −1.502 | 0.502 / 0.598 / 0.420 | 71.4 ± 4.2 | 35.6% | −0.0491 vs −0.0455 (+8%) |
+| P2 | −1.220 | 0.477 / 0.570 / 0.399 | 60.9 ± 4.4 | 35.8% | −0.0384 vs −0.0431 (−11%) |
+
+- **O1 not killed.** 71.4 and 60.9 t/m, inside [60, 110]; both below the independent 75–97 t/m (P1 by 5%, P2 by 19%).
+  P2's total gives 61 t/m where FCL run 11's amplitude fit gave 49: the total does better than the fit there.
+- **O2 KILLED.** The swing is 36% on both profiles, against my 15%. The 100 m window and the end-line removal keep only
+  about half the line's total (F ≈ 0.5 at the mid-height), and that half depends on the depth: roof 0.60, floor 0.42.
+  My bound took the window's cut of the tails ((2/π)·atan(50/d), 0.80 at 16 m) and missed how much the regional line
+  fitted to the ends removes on top of it (another ~0.3 of the total). Killed by my set-up's estimate.
+- **O3 not killed.** The height from the total and the built depth, 2Gλ/d, lands within 8% and 11% of the observed
+  peaks.
+
+### What run 1 shows
+
+On a real profile "the total gives the mass with no depth" survives only in principle. Gauss's law needs the whole
+line; a 100 m profile with its ends used for the regional keeps half the total, and which half depends on the depth.
+With the built depth supplied, the total gives the missing mass to 5% (P1) and 19% (P2) of the independent figure, and
+then the height follows to about 10%. So in data the three numbers of R1300's curve are not independent: the width is
+needed to correct the total. Hammer's method is used on surveys much wider than the anomaly for that reason.

@@ -45,3 +45,27 @@ Kill: any clause outside its tolerance. A2–A5 are the test of Tom's reading as
 ## Runs
 
 (below this line, written after the run)
+
+### Run 1 (`runs/act/act.py`, output `runs/act/act-run1.txt`; 76 s)
+
+|a| at the far end (x = 5) 0.89889; at the row's last mass 0.85460 (N = 4, x = 4), 0.87954 (N = 8), 0.88981 (N = 16).
+
+- **A1 not killed.** The row's error equals GAR's closed forms summed, to 1.6·10⁻⁸¹.
+- **A2 not killed.** The smear's ln(K·|E|) falls at 0.99630 of ln |a_e| over K 300 … 600 (without the K, 1.018): the
+  far end's hyperbolic distance sets the rate, with the extra 1/K of an end.
+- **A3 not killed.** The four-mass row falls at 0.99551 of ln |a_N|, its last mass's: inside the end, faster than the
+  smear. At K = 512 the smear's error is 5.5·10⁻²⁸ and the row's 1.6·10⁻³⁷.
+- **A4 KILLED.** For N = 4 the row and the smear part by more than 10% already at K = 2–4, for N = 8 at K = 8 (N = 16
+  holds). My bound "the read cannot tell the pieces apart while K ≤ N" was too generous by a factor of about 2–3.
+- **A5 not killed.** K_part 9, 27, 66 for N = 4, 8, 16; the ratio 7.3, inside [2.5, 8]. It grows faster than N
+  (about N^1.4), and post hoc 1/ln(|a_e|/|a_N|) (20, 46, 98) tracks it within a factor of 2, not a constant one.
+
+### What run 1 shows
+
+Tom's reading holds in the form tested, with one bound of mine too loose. On the read's stage the matter's density (how
+far it extends, where it ends) sets how slowly the read settles: the smear decays at its far end's tanh(D/2), with a
+1/K for an end. Its discreteness (how many pieces) sets when the read starts to see pieces, and after that the rate:
+the row decays at its last mass's tanh(D/2), half a piece inside the end, so faster. The more pieces, the later the
+read parts from the smear (K_part grows a little faster than N). Both actors act through the same thing, a hyperbolic
+distance from the standpoint; they differ in which point it is measured to. Classical (endpoint against pole
+asymptotics of a quadrature); the sorting ours. Not in any paper.

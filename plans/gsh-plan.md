@@ -142,3 +142,15 @@ so each join is done in mpmath at 60 digits, the pair's real and imaginary parts
   number (half-angle π), to 10⁻⁴⁰.
 
 My expectation, stated before: all pass; the joins add mass by mass, so a body adds nothing new (said in R1301's reply).
+
+### Run 3 (`runs/gsh/gsh3.py`, output `runs/gsh/gsh-run3.txt`; 9 s)
+
+- **Q1 not killed.** 27 masses, 18 inside by the exact test; every join ends a positive real number, with one wrap for
+  the 18 inside and none for the 9 outside.
+- **Q2 not killed.** 18 "all" endings; the summed field's flux through the octahedron by quadrature, 226.194671058465,
+  equals 4π × 18 to the double's last place.
+- **Q3 not killed.** At a face's centroid the face it sits on subtends nothing (its pair N = 0 and drops out), and the
+  other seven faces join to −1 (imaginary part 10⁻⁶¹): half.
+
+As expected, a body adds nothing new: the joins add mass by mass, each mass's ending "all", "none" or "half" by where it
+sits, and the flux counts the masses inside.
