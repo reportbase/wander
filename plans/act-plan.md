@@ -122,3 +122,32 @@ smear's integral done by the midpoint rule, and the read tells them apart exactl
 end, x/sinh x − 1 in closed form, grows as large as the smear's own error. The constant is set by u′ at the far end, how
 fast the hyperbolic rate changes along the matter: discreteness shows when the read has about 4.8 places for each piece.
 Classical (Poisson summation, the midpoint rule's error); the sorting ours.
+
+### Run 3 predictions (committed before run 3; Tom: "Yes", to predicting the parting constant across geometries)
+
+Run 2's law, carried to any segment [L₁, L₂] at depth c read from height d over x = 0: the read's slowest end is the one
+with the larger |a| = tanh(D/2), which is the end farther from the foot (|a(m)|² = (m² + (c − d)²)/(m² + (c + d)²) grows
+with |m|); call it e. Then (row − smear)/smear → F(x) = x/sinh x − 1 with x = κ·L·u′(e)/2, κ = K/N, L = L₂ − L₁,
+u′(e) = conj(2id/(z² + d²)), z = e + ic (F is even, so the end's side does not matter). The parting K_part = κ*·N, κ*
+the root of |F| = 1, computed here before any run of the new geometries:
+
+| | L₁ | L₂ | c | d | slow end | κ* |
+|---|---|---|---|---|---|---|
+| G1 (run 2's) | −3 | 5 | 1 | 1.5 | 5 | 4.8072 |
+| G2 deeper | −3 | 5 | 2 | 1.5 | 5 | 6.6406 |
+| G3 higher reader | −3 | 5 | 1 | 4 | 5 | 2.5319 |
+| G4 short | −1 | 3 | 0.5 | 1 | 3 | 5.1005 |
+| G5 slow end on the left | −10 | 2 | 1 | 1.5 | −10 | 11.1187 |
+| G6 long, from the foot | 0 | 20 | 1 | 1 | 20 | 38.3257 |
+
+N = 64, 128, 256; the smear's integral by Gauss–Legendre, 40 panels × 200 nodes.
+
+- **C0 (check).** The smear's complex error at 40 and 80 panels agrees to 10⁻⁹ relative at the largest K used, in every
+  geometry.
+- **C1 (the constant).** K_part/N within 3% of κ* at N = 256 in all six, and its distance from κ* shrinking from N = 64
+  to N = 256 in each.
+- **C2 (the law).** |ρ − F|/(1 + |F|) below 0.05 at N = 256, at K/N = κ*/2 and at κ*, in all six.
+- **C3 (order).** The six K_part/N at N = 256 in the order of their κ*: G3 < G1 < G4 < G2 < G5 < G6.
+
+Kill: any clause outside its tolerance. What could fail: the far end's term being the whole of the aliasing (the near end's,
+or the matter's interior, could weigh in where the two ends' |a| are close), and the law holding off run 2's one geometry.
