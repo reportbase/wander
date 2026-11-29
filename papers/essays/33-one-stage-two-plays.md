@@ -565,7 +565,9 @@ the whole site, walls and ground and all, read the same way, gives 4,400, within
 other bodies move the depth read by 14% and the mass read by 46%. The width is the stage's and hardly notices the
 neighbours; the height is the paint's and takes up everything in view. And no density comes out of the curve at all:
 divide in the tunnel's area from the plans and it reads 900 kg a cubic metre, half the soil's, because the mass the curve
-carries is the site's. And for a body of 27 masses the join ends all, none or half mass by mass, and counts the ones inside.
+carries is the site's. Put as a rule: the width reads where, and the neighbours barely touch it; the height reads
+how much, of everything in view, and a mass read from a curve is the whole site's until the other bodies are known and
+taken out (R1315). And for a body of 27 masses the join ends all, none or half mass by mass, and counts the ones inside.
 
 ## 17. What was killed
 
@@ -624,7 +626,13 @@ each joined to its opposite by subtracting.
 
 ## 19. What it changes
 
-For the series, eight things, each a reading.
+For the series, nine things, each a reading.
+
+A read has a face, and a write has lost it (R1316; Tom, 29 November: "The natural world records it's reads as writes. A
+write has already been written. It's lost is face, writes are faceless, but writes organize into shv reads, which creates
+more writes."). A plumb line read the pull at its place and hung, and the hanging is a write: anyone can meet it later,
+and no one can tell from it which way the reading faced. Writes are what later reads stand on and take in, and those
+reads write again. Read, write, read: the faced and the faceless in turn.
 
 There are two stages, and the look is not the first (R1313, R1314; Tom, 29 November: "Read geometry reads write
 geometry"; "Read geometry is the same as write geometry but it has a face"; "the write geometries play is the ubiverse

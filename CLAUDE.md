@@ -704,6 +704,13 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   R1314 (Tom: "Dhv is a synthesis of shv reads, nothing to do with write geometry."; "the write geometries play is the
   ubiverse itself. The read geometries play is the write geometry."): two stages, two plays; the DHV after reads, from
   reads, write geometry before them. *Reads and Writes* §7 "Two stages, two plays". **Never call write geometry the DHV.**
+  R1315 (Tom: "Here is the most important point.", of DEN, then "Yes"): **a curve's width reads where, unmoved by the
+  neighbours; its height reads how much, of everything in view**; a mass read from a curve is the whole site's until the
+  other bodies are taken out, naming it one body's bookkeeping. *Reads and Writes* §7, physics §6.4, essay 33 §16.
+  R1316 (Tom: "a read has a face. The natural world records it's reads as writes. … writes are faceless, but writes
+  organize into shv reads, which creates more writes."): **a read has a face; the world records reads as writes, which
+  have lost the face; writes organize into SHV reads, which create more writes.** *Reads and Writes* §7 "A face, and the
+  record"; physics §6.4; essay 33 §19.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
