@@ -1906,6 +1906,15 @@ fits them has condition number exactly cosh(πu), so ripple × condition² → �
 the two ends of one exponential (his lower bound a ripple of 3·10⁻⁷, his upper a condition of 7.7·10⁷). Discreteness
 does not set his lower bound; one exponential ties his two ends. The ripple is in print (Feynman's grid; Chapman, Hewett
 and Trefethen 2015), the product and the stations-per-mass threshold were not found (`plans/act-literature.md`).
+What the fine-read runs taught, together (ACT runs 1–3, ACS runs 1–3; R1310): when a read sees a row of masses as
+pieces is fixed by layout, not by how many masses there are (the slow end's x, for the read's places and for a survey's
+stations alike); spacing evenly in metres rather than by heat buys a resonance the read's own spacing never has; the law
+belongs to each end, so on a whole finite survey it holds only where the ends do not cancel, a property of real surveys,
+not an error of the law; and Dampney's two warnings are one exponential, while his lower bound is set by something other
+than discreteness (his reasons unread). The mechanism is classical; the closed forms were not found at snippet depth, and
+not found is not absent. Of the four kills, three were Claude's (two whole-segment tests where the law is an end's, one
+loop), and the predictions written first caught all three. Untested: an evenly spaced measured profile with an
+independently known depth, where the parting at 0.6 stations a mass and the resonance at one could be looked for.
 Discreteness is an actor only for a read fine
 enough to see it, as a read past a thumb cannot tell its writes from a continuum (CDW). For a body (GSH run 3): 27 masses
 and an octahedron round 18 of them, every mass's join ending all, none or half by where it sits and the flux counting

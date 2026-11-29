@@ -690,6 +690,7 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   exponential; his lower bound not discreteness's. ACT's citation trace: nothing closed-form found; Oliveira et al. 2026 unread.
   Run 3 (R1309; Tom: "1 2"): the law end by end, x/sin x·(1 + i(r′/r)(s/2)(cot x − 1/x)), nothing killed; the whole
   segment fails only where its ends cancel. ACS in *Reads and Writes* §7, the physics paper §6.4, essay 33 §16–§17.
+  R1310 (Tom: "Add it to the papers and merge"): the fine-read runs' lessons together in the same three places; no new claim.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
