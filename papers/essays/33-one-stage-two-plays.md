@@ -632,7 +632,8 @@ A read has a face, and a write has lost it (R1316; Tom, 29 November: "The natura
 write has already been written. It's lost is face, writes are faceless, but writes organize into shv reads, which creates
 more writes."). A plumb line read the pull at its place and hung, and the hanging is a write: anyone can meet it later,
 and no one can tell from it which way the reading faced. Writes are what later reads stand on and take in, and those
-reads write again. Read, write, read: the faced and the faceless in turn.
+reads write again. Read, write, read: the faced and the faceless in turn. And never a write first (R1317; Tom: "You can't write, without
+first having read."): every write was a read once. Whether the cycle has a first read is open.
 
 There are two stages, and the look is not the first (R1313, R1314; Tom, 29 November: "Read geometry reads write
 geometry"; "Read geometry is the same as write geometry but it has a face"; "the write geometries play is the ubiverse

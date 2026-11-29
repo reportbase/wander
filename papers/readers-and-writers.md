@@ -269,8 +269,8 @@ so every read meets it as it is now; that is why reads are always current, while
 geometry's. What an observer sets down about the painting (a count, a measured amount, a record kept) is the observer's
 write, not the painting's. And the painting reads and writes too: each thing in it reads its surroundings from its own
 standpoint and, from that read, writes its own state (§7, "A single vantage and the DHV, side by side": each thing
-carries its own state). A stone's size is the stone's write. A write needs no read to be made, and reading, though
-common, is not required. Things without life read too, but differently: they turn no look, aim at nothing and keep
+carries its own state). A stone's size is the stone's write. There is no write without a read first (R1317, reversing R1088's "a write needs no
+read"): the stone's state is what its read of its surroundings wrote. Things without life read too, but differently: they turn no look, aim at nothing and keep
 nothing. How is open; one reading, untested, is the inverse square's form, each source's share of the thing's sky times
 that source's amount (§1, "A flight, many writes"). So it goes on without end: a read reads the writes of
 another, which were written from that one's read of yet another's writes. No one holds the whole; each holds its own
@@ -1806,7 +1806,8 @@ bent ray, a gradiometer: each is a body whose own take is read. (3) *The observe
 mass this is), units, and amounts carried in (G in SI, a plan's area). This is the unusual layer, and it is where a
 reading of gravity most often goes wrong without any number being wrong: DEN's measured curve held the whole site's mass,
 and only naming it the tunnel's made it 49% short (`plans/den-plan.md`). Read geometry needs writes to read, so without
-writes there is heat and no paint; write geometry needs no read. That keeps R1127 ("geometry requires a previous write")
+writes there is heat and no paint; write geometry needs no later read (made by reads, R1317, it needs no one to read it
+afterwards). That keeps R1127 ("geometry requires a previous write")
 for read geometry and narrows R1128's "each requires the other in turn" to one direction. "Stage" below, where it is
 shared by a look and a pull, is the geometry both have; the face is the read's alone.
 
@@ -1832,6 +1833,16 @@ vantage reads, give rise to more writes. Claude's precisions, not ruled: not eve
 changes nothing is lost, R1048's temporary writes aside); the face goes, the write's own geometry stays, so write
 geometry is that of the faceless (R1313); and the cycle is the same as R900's read, keep, read, keep, now told of the
 world and not of an observer.
+
+*No write without a read* (R1317; Tom: "There are no writes if there was first not a read. Reads write."; "You can't
+write, without first having read."). Every write is made by a read: a thing reads its surroundings from its own
+standpoint and what it writes is that read recorded (R1065, R1316). This reverses R1088's "a write needs no read". It
+leaves R1313 and R1314 standing in the sense that write geometry needs no later reader: made by reads, it is complete
+with no one reading it afterwards. But the order between the two is no longer one way: a read needs writes to read (or
+it has heat and no paint), and a write needs a read to make it, so R1128's "each requires the other in turn" holds
+again, read by read. Whether the cycle has a first term, a first read with no write before it, is open. Claude's
+reading, not ruled: a body's pull at a place is its own take (R1240), and the motion that take gives is that body's read
+written, not a write with no read behind it.
 
 *One stage.* From a place, every direction, each with the same weight: the Cauchy's heat about a look, the Poisson
 kernel's weight over a plane. It is the law of a standpoint's directions, not of anything in them, so a look with no

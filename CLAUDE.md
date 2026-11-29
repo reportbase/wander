@@ -711,6 +711,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   organize into shv reads, which creates more writes."): **a read has a face; the world records reads as writes, which
   have lost the face; writes organize into SHV reads, which create more writes.** *Reads and Writes* §7 "A face, and the
   record"; physics §6.4; essay 33 §19.
+  R1317 (Tom: "There are no writes if there was first not a read. Reads write."; "You can't write, without first having
+  read."): **no write without a read first; every write a read recorded.** Reverses R1088; R1313/R1314 read as "no later
+  reader needed"; R1128's two-way cycle back; the first term open. *Reads and Writes* §1, §7; essays 30, 33; physics §6.4.
+  **Never say a write needs no read.**
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
