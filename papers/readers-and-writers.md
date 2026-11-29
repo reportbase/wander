@@ -1791,6 +1791,35 @@ called the Cauchy), the sorting a reading. No new physics: Newton's law, placed.
 **Gravity on the stage, in one account.** What the runs below add up to, said once; the record, run by run, follows
 it. Every number here is classical and every one was checked exactly; what is put together is the sorting.
 
+*Three layers, gravity first* (R1313; Tom: "Humans are the weird part. The unusual situation. We need to be able to
+explain gravity without humans first, than add humans read of it"; "Maybe writes have they're own geometry, and exist
+perfectly fine with no one reading it. Read geometry reads write geometry."; "Read geometry is the same as write
+geometry but it has a face."). The account is told in three layers, in this order. (1) *Write geometry alone.* Bodies
+with mass, size and shape, in their places; the pull at each place, every direction summed with its column, both
+hemispheres, no facing, no point picked; the bodies moving by it, which is more writing. Orbits, falls and tides happen
+here with no read anywhere. It needs the masses and G and nothing else, and it is complete: write geometry exists
+perfectly well with no one reading it. (2) *Read geometry reading it.* Read geometry is the same geometry with a face:
+a point taken, another picked, one hemisphere in front, the size divided out of every direction (§0, R1039). It adds
+nothing to the bodies; it reads what write geometry already holds, as paint, and its density and gravity's share their
+form for different reasons ("Two densities" below), which is why a read of a pull composes cleanly (CRC). A plumb line, a
+bent ray, a gradiometer: each is a body whose own take is read. (3) *The observer's bookkeeping on top.* Names (whose
+mass this is), units, and amounts carried in (G in SI, a plan's area). This is the unusual layer, and it is where a
+reading of gravity most often goes wrong without any number being wrong: DEN's measured curve held the whole site's mass,
+and only naming it the tunnel's made it 49% short (`plans/den-plan.md`). Read geometry needs writes to read, so without
+writes there is heat and no paint; write geometry needs no read. That keeps R1127 ("geometry requires a previous write")
+for read geometry and narrows R1128's "each requires the other in turn" to one direction. "Stage" below, where it is
+shared by a look and a pull, is the geometry both have; the face is the read's alone.
+
+*Two stages, two plays* (R1314; Tom: "Dhv is a synthesis of shv reads, nothing to do with write geometry. Write geometry
+exists prior to being read, the write geometries play is the ubiverse itself. The read geometries play is the write
+geometry."). Each geometry is a stage with its own play. Write geometry's play is the universe itself: the bodies, their
+masses and pulls, their motion, there before any read. Read geometry's play is write geometry: what a read takes as paint
+is what write geometry holds. (R1041's "the read is the stage, the write is the play" is the second of these.) The DHV is
+neither stage. It is a synthesis of single-vantage reads, their facings joined and completed (R1239), and has nothing to do
+with write geometry: a write has no vantage because no point is picked on it (R1286), not because it holds both
+hemispheres as the DHV does, and gravity's take at a place is write geometry's, not the DHV's (R1240). So the DHV comes
+after reads, from reads; write geometry comes before them.
+
 *One stage.* From a place, every direction, each with the same weight: the Cauchy's heat about a look, the Poisson
 kernel's weight over a plane. It is the law of a standpoint's directions, not of anything in them, so a look with no
 mass in it and a pull from any arrangement of matter stand on the same stage. What differs is what each takes along a
@@ -1953,7 +1982,9 @@ problems that never touch: the write geometry still decides how the columns vary
 does not make a body's pull simple. A ball is the case where the write geometry comes down to one number, Gρ·(4R/3),
 and the pull carries no distance; a cube is the matter's shape coming back through the columns, never through the stage.
 The parting holds exactly where the premise does: a medium that adds an amount per length breaks it, as absorption broke
-light's half (LGS). A way to organize known gravity, not new physics (R1229).
+light's half (LGS). A way to organize known gravity, not new physics (R1229). Since R1313 the two are not two geometries of different kinds:
+read geometry is write geometry with a face, so "the stage" here is the geometry the matter already has, met from a
+point picked, and the read adds the face (one hemisphere, the size divided out), never anything to the matter.
 
 *Two densities: the read's and gravity's* (R1235, R1240; Tom: "The observation read is shv cauchy. We observe the gravity,
 which is itself a dhv cauchy"; "That means we need separate two cauchies"). The stage's weight per direction is one, the
