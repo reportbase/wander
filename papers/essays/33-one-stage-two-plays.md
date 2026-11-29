@@ -539,12 +539,13 @@ Three checks followed (R1302). On real ground, the Březno tunnel's profiles: th
 mass, 71 and 61 tonnes a metre against 75 to 97 from its size and the clay, roughly right; but a survey a hundred metres
 wide, its trend taken from its ends, keeps only about half the area, and how much depends on the depth, so on real ground
 the depth has to be brought in. On a fine read: a smooth smear of mass and a row of separate masses look alike until the
-read has places enough, 9, 27 and 66 for 4, 8 and 16 masses (ACT), so discreteness acts only on a read fine enough to see
+read has places enough, about 4.8 places for every mass (ACT: 9, 27 and 66 for 4, 8 and 16, climbing to 4.81 per mass
+as the row grows, the midpoint rule's aliasing in closed form), so discreteness acts only on a read fine enough to see
 it. And for a body of 27 masses the join ends all, none or half mass by mass, and counts the ones inside.
 
 ## 17. What was killed
 
-Twenty-four runs, about a hundred and forty-five predictions. Eleven were killed, all by Claude's own guesses, arithmetic or code, and they
+Thirty runs, about a hundred and seventy predictions. Fifteen were killed, all by Claude's own guesses, arithmetic or code, and they
 stay recorded as killed.
 
 - GRV's third prediction guessed that the pairing of opposite columns holds between two cubes as it does between two
@@ -561,6 +562,12 @@ stay recorded as killed.
 - In GDI, the lens's brightness ratio was predicted as the fourth power of the images' distance ratio; it is the square.
 - In GDI's orbit, the fit was to find one solution; it found the same pair a second time with its labels swapped.
 - In MVM, the look's angle relation left out a ratio of distances.
+- In GSH run 1, the caps' check added a clause the prediction did not have and oriented the faces toward the mass; and
+  a fixed subdivision of nearly edge-on triangles was too coarse (2·10⁻⁸ against 10⁻¹⁰). Run 2 put both right.
+- In OCD, Claude guessed that the survey's window would move with the depth by 15%. It moves by 36%: on a finite survey
+  the depth has to be brought in.
+- In ACT, Claude guessed that a row of masses reads like a smear while the read has no more places than masses. They part
+  sooner; the parting point, worked out in run 2, is 4.8 places a mass.
 - In CLM, both numerical checks of the outside shell were killed by Claude's numerics: an inverse square root at the
   edge direction loses half the digits. The exact identity they checked stands.
 

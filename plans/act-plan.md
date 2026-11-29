@@ -102,3 +102,23 @@ The complex error: each mass's closed form without the Re, E_c(m, K) = M·(1 + �
 
 Kill: any clause outside its tolerance. Known beforehand: the midpoint rule's aliasing and the sinh sum (Poisson
 summation, classical); run 1's numbers.
+
+### Run 2 (`runs/act/act2.py`, output `runs/act/act-run2.txt`; 3 s)
+
+u′(L₂) = 0.038020 − 0.099802i, κ* = 4.807226. The smear's quadrature, 20 against 40 panels, agrees to 6.8·10⁻¹⁴.
+
+- **B0 not killed.** The complex errors' real parts equal the direct errors at N = 16 to 9.5·10⁻¹⁴.
+- **B1 not killed.** |ρ − F|/(1 + |F|) at N = 16, 32, 64, 128: K/N = 1, 2.2·10⁻² → 8.6·10⁻⁴; K/N = 2, 2.0·10⁻² →
+  2.1·10⁻³; K/N = 4, 9.8·10⁻² → 8.0·10⁻³; K/N = 8, 0.116 → 1.9·10⁻²; each halving at each doubling from N = 32.
+- **B2 not killed.** K_part 71, 149, 303, 611 (K/N 4.438, 4.656, 4.734, 4.773), the distance from κ* 0.370, 0.151,
+  0.073, 0.034, halving each doubling: an O(1/N) approach.
+- **B3 not killed.** Run 1's measure: 66, 139, 284 at N = 16, 32, 64 (4.13, 4.34, 4.44), 7.7% from κ* at N = 64.
+- **B4 not killed.** The local exponent from 64 to 128 is 1.012.
+
+### What run 2 shows
+
+Run 1's "about N^1.4" was not a law: it was the approach of K_part/N to a constant, 4.807 here. A row of masses is the
+smear's integral done by the midpoint rule, and the read tells them apart exactly when the rule's aliasing at the far
+end, x/sinh x − 1 in closed form, grows as large as the smear's own error. The constant is set by u′ at the far end, how
+fast the hyperbolic rate changes along the matter: discreteness shows when the read has about 4.8 places for each piece.
+Classical (Poisson summation, the midpoint rule's error); the sorting ours.

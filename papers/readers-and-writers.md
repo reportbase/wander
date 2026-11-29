@@ -1880,7 +1880,10 @@ mass-without-depth reading holds for the whole plane and not for a finite survey
 On a fine read (ACT, exact; Tom: "discreteness and density are actors on the cauchy stage"): a smooth smear of mass and
 a row of N point masses over the same stretch read alike at few places, the smear's error fading at its far end's
 tanh(D/2) with a further 1/K for its edge, the row's faster, at its last mass's; they part at K = 9, 27, 66 for
-N = 4, 8, 16, about N^1.4 (A4 killed by my bound: earlier than K = N). Discreteness is an actor only for a read fine
+N = 4, 8, 16 (A4 killed by my bound: earlier than K = N), and that apparent N^1.4 is an approach to a straight line
+(ACT run 2): the row is the smear's integral done by the midpoint rule, the difference the rule's aliasing at the far end,
+summed in closed form to x/sinh x − 1 with x = 4(K/N)·u′, u = ln a, so they part at K = 4.807·N (611 against 615 at
+N = 128, the gap halving with each doubling; the local exponent 1.01). Discreteness is an actor only for a read fine
 enough to see it, as a read past a thumb cannot tell its writes from a continuum (CDW). For a body (GSH run 3): 27 masses
 and an octahedron round 18 of them, every mass's join ending all, none or half by where it sits and the flux counting
 the 18; a body adds nothing new. And GAR's "hyperbolically nearest" mass, which sets the read's slowest decay, is the

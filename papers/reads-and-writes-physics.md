@@ -595,7 +595,7 @@ On real ground. On the Březno railway tunnel's two published gravity profiles t
 71 and 61 t/m against 75–97 t/m from the tunnel's size and the clay's measured density, and its height lands within 11%
 of the peaks; but a finite survey with its regional trend taken from the window's ends keeps about half the area, a share
 that moves 36% with the depth, so on data the depth is carried in. A smear of mass and a row of point masses read alike
-until the read has places enough (9, 27, 66 for 4, 8, 16 masses). [data: OCD; exact: ACT; *Reads and Writes* §7]
+until the read has places enough, 4.81 places a mass as the row grows (the midpoint rule's aliasing in closed form). [data: OCD; exact: ACT; *Reads and Writes* §7]
 
 Motion and delay. A moving mass's look points where the light left; its weak-field pull points where it is now, off only
 at the speed's square (on the line of motion past c/√3 a body at rest is pushed, a known result). A mass at rest but
