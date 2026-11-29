@@ -82,3 +82,28 @@ horizon), and so is a mass deep below the read (c ≫ d sends a → −1), but t
 - **G5′.** The envelope of ln |E_K| (the largest value in each window of 25 places) fitted against K over 400 places
   starting at K₀ = 400 has slope ln max |a_i| within 1% of it, for the same 12 masses.
 - **G6′.** G6 as written, with the cap raised to 20,000 places.
+
+### Run 2 (29 Nov 2026; `runs/gar/gar2.py`, output `runs/gar/gar-run2.txt`)
+
+- **G5′ not killed.** The envelope's slope over K 400 … 800 is −0.0052886 against ln max |a| = −0.0052922 (ratio
+  0.9993): the read's error decays at the nearest mass's tanh(D/2) a place.
+- **G6′ KILLED.** One mass: 1,250 places for 10⁻⁶, the same alone. Twelve: 607 and 607. A hundred and twenty: 1,185
+  with all masses against 961 for the nearest alone: the second nearest has |a| 0.99417 against 0.99480, so close that
+  it decays nearly as slowly and is not negligible at 10⁻⁶. "At most one place" was too strong where two masses are
+  nearly as near; the count is still set by the |a| alone, never by N.
+
+### What the two runs show
+
+On the line, with gravity's pull laid out as an array and read at the read's own K equal-heat places:
+
+1. The read's error is one closed form, Re[(1 + ā)²·ε·ā^(K−1)/(1 − ε·ā^K)], set by a single number a per mass: the
+   mass's mirror point seen from the read's standpoint, |a| = tanh(D/2), D the hyperbolic distance between them.
+2. Standing straight above a mass at a height equal to its depth (the mirror, a = 0: the read's height and the
+   mass's depth at their corner, d/c = 1) two places already read its pull exactly, and every K after.
+3. Higher than the mass is deep, the K-place read overshoots and undershoots alternately; lower, it always overshoots.
+4. Many masses: the errors add, and how fast the read settles is set by the mass nearest in the hyperbolic sense, not
+   the heaviest, not the nearest along the line. A mass far along the line, near the horizon, is read slowest.
+5. Nothing depends on how many masses there are: N never enters, only the |a| of the nearest ones.
+
+All of it is the aliasing law of the Tangent Bridge (§18) and the relay (CRC) applied to this payload; the closed form
+and its reading by the hyperbolic distance were worked out here. Not in any paper.
