@@ -731,6 +731,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   result; claim no new physics.**
   R1321 (Tom: "Update the essays and demos"): R1315–R1320 in essays 1 §2, 4 §13 and 22 §10, notes on `pool.html`,
   `write.html`, `look-pull.html` and their `demos.html` cards; no new claim.
+  R1322 (Tom: "Is the write Omega and the read 1/omega", "Yes, add your clarification"): **both ends, Ω and 1/Ω, are the
+  read's (a face); the write is the faceless 1 they leave together** (R1033, R1039, R1042). *Reads and Writes* §9 "Which is
+  the read and which the write". **Never assign Ω to the write and 1/Ω to the read.**
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
