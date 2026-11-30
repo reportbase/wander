@@ -314,6 +314,11 @@ continuous: a count completed, the number line whole (the marks actually on the 
 the limit's). Held by a read–write cycle, it is discrete in what is written and continuous in each read, the two taking
 turns, never whole at once. No read settles it: past the corner a read cannot tell discrete writes from a continuum.
 
+Whatever holds the whole is an organizer, the thing that synthesizes reads (Tom, R1338): memory, a page, an equation
+written down. An organizer keeps the reads it joins, so it writes; a read keeps nothing and joins nothing, so a read is
+never an organizer. Reads go in, writes come out, and the writes are read again. An organizer is not awareness, and a
+pull summed at a place is not one; which things in the world organize is left open.
+
 The framing of this section is Tom's (SPN R1017, R1018, R1020–R1024, R1026, R1027, R1028, R1029, R1030, R1031, R1110, R1112, R1114), the wording mine. Older wordings in the series
 that give a facing "a half turn" (R233, R450, `facing.html`'s facing turning to 180°) predate it and are to be
 brought to it. Since R1043 the two facings are the near and far readings, s and 1/s; since R1110 Ω and 1/Ω sit at
