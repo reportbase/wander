@@ -300,6 +300,15 @@ perturbation (Tom, R1329), where it falls short in length: its reach at a direct
 the circle perturbed, a shape, r = exp(f(θ)). No direction moves; the shape is the thing's own, write geometry, and its
 size is in no ratio. A trace short only in direction is not a perturbation, just a shorter piece of the same arc.
 
+But the pivot a trace starts from cannot see its own shortfall (Tom, R1331): from one pivot a read has only directions,
+and how far each reach gets is an amount, so every direction reads alike whether the reach is one thumb or not. A
+perturbation is read only from a new pivot, a second standpoint kept in a write, and the reach that crossing gives is a
+new thumb. The same thumb gives only the round. That makes the circle the one shape that costs nothing past the thumb
+(R1332). Yet even the circle is not a read: one facing is all a read holds, and past it is a synthesis, which a read
+does not make (Tom). Something else holds it: memory, a count kept privately; writes, the circle drawn on paper or the
+equation written down; or an organizer, which stays open. A geometric law is a synthesis too, across reads: it holds every
+case at once where a read holds one, so a read meets one member of a law and never holds the law.
+
 The framing of this section is Tom's (SPN R1017, R1018, R1020–R1024, R1026, R1027, R1028, R1029, R1030, R1031, R1110, R1112, R1114), the wording mine. Older wordings in the series
 that give a facing "a half turn" (R233, R450, `facing.html`'s facing turning to 180°) predate it and are to be
 brought to it. Since R1043 the two facings are the near and far readings, s and 1/s; since R1110 Ω and 1/Ω sit at
