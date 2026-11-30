@@ -753,6 +753,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   trace (pivot shared, the new trace from where the last ended); traces counted, never thumbs**; stopped partway s ⊕ a,
   the read's; run to the horizon the facings' join, the DHV's; a pivot moved is a step, a count of thumbs. *Reads and
   Writes* §9.
+  R1329 (Tom: "If the trace does not complete, than it it is a pertibation", "Yes, add it and merge"): **a trace short in
+  length (its reach not the one thumb) is a perturbation, the shape, write geometry, no direction moved; short in
+  direction it is only a partial sweep; facings not closing are holonomy.** *Reads and Writes* §9.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
