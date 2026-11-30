@@ -1,0 +1,42 @@
+C0 leapfrog matrix [[-h**2*w**2/2 + 1, -h**3*w**2/4 + h], [-h*w**2, -h**2*w**2/2 + 1]] det 1 trace -h**2*w**2 + 2
+C0 phi/(wh) - 1 = 3*x**4/640 + x**2/24
+C0 cos phi at (wh)^2 = 1/2: 3/4 ; |trace| at wh = 2.1: -241/100
+
+C1 position error at T = 3P
+  KD ['8.150e-02', '2.038e-02', '5.095e-03', '1.274e-03', '3.184e-04'] ratios ['3.9985', '4.0010', '4.0004', '4.0001']
+  DK ['8.165e-02', '2.039e-02', '5.095e-03', '1.274e-03', '3.184e-04'] ratios ['4.0049', '4.0018', '4.0005', '4.0001']
+  LF ['8.997e-03', '2.250e-03', '5.627e-04', '1.407e-04', '3.517e-05'] ratios ['3.9979', '3.9995', '3.9999', '4.0000']
+
+C3 precession per orbit (rad)
+  LF ['-3.872765e-03', '-9.740503e-04', '-2.439091e-04', '-6.100015e-05'] ratios ['3.9759', '3.9935', '3.9985']
+  KD ['-3.876602e-03', '-4.293420e-04', '-1.686606e-05', '-4.818552e-05'] ratios ['9.0292', '25.4560', '0.3500']
+
+C4
+  KD-DK gap at 3P ['2.924e-03', '3.632e-04', '4.537e-05', '5.671e-06'] ratios ['8.0499', '8.0045', '8.0006']
+  conjugacy DK^n(z) vs K^-1 KD^n K(z), rel 2.46e+00 ; precession KD(from Kz) -9.721377731555e-04 DK -1.546354808461e-03 rel 3.71e-01
+
+C2 momentum and angular momentum
+  binary KD h=0.01  dev 1.58e-15
+  binary KD h=0.002  dev 3.35e-15
+  binary DK h=0.01  dev 1.58e-15
+  binary DK h=0.002  dev 2.45e-15
+  binary LF h=0.01  dev 2.04e-15
+  binary LF h=0.002  dev 3.28e-15
+  figure eight KD h=0.01  dev 3.87e-15
+  figure eight KD h=0.002  dev 7.29e-15
+  figure eight DK h=0.01  dev 1.22e-15
+  figure eight DK h=0.002  dev 4.45e-15
+  figure eight LF h=0.01  dev 5.65e-15
+  figure eight LF h=0.002  dev 5.95e-15
+  energy band LF P/200: first 100 orbits 3.1586e-04, last 100 of 10^4 3.1586e-04; P/400 7.9141e-05; ratio 3.9910
+
+C5
+  k=3 KD rel 1.38e+01
+  k=3 LF rel 2.32e+02
+  k=0.001 KD rel 1.86e+04
+  k=0.001 LF rel 1.86e+04
+  unit vectors unchanged by k=3: 1.1e-16; lengths x3 masses kept: moved 1.370e+01
+
+C6 figure eight LF error at T ['6.003e-04', '1.501e-04', '3.754e-05', '9.385e-06', '2.346e-06'] ratios ['3.9981', '3.9995', '3.9999', '4.0000']
+
+verdicts: C0 not killed, C1 KILLED, C3 KILLED, C4 KILLED, C2 not killed, C5 KILLED, C6 not killed
