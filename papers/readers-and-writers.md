@@ -3098,6 +3098,18 @@ computation and no time, not no holder. A reading (Claude's, R1332; Tom: "A unit
 writes or some organizer.", "A price of paper or an equation is also a synthesis", "A geometric law is a synthesis",
 "Yes, add it and merge").
 
+**Continuous or discrete, by who synthesizes.** Whether the universe is continuous or discrete is a question about the
+whole, and the whole is a synthesis (R1239), so the answer depends on what holds it (Tom). Held by a page, the paper at
+the limit (R808), it is continuous: a count completed, the number line whole, π and e (R646's writer's continuity). The
+page's marks as actually made are writes and discrete; its continuity is the limit's, not the ink's. Held by a read–write
+cycle, it is discrete in what is written and continuous in each read (R640, R896), the two alternating and never whole at
+once. No read can decide between them: past the corner a continuous read does not tell discrete writes from a continuum,
+the ripple about 2e^(−2πH) (CDW), and any test of the question is itself a read. A reading, and a consequence of the
+central hypothesis where the holder is the cycle; not a claim about the world (R645, R900, R1229). (R1334; Tom: "This may
+provide the answer to it the question is the universe contiunuos or discreet. Depends on who the synthesizer is. If the
+synthsizer is a peice of paper, it's continuous, if it's some kind of read write cycle, it's discrete.", "Yes, add it
+and merge").
+
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,
