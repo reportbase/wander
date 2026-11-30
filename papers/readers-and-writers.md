@@ -3010,7 +3010,9 @@ at once, no facing, the discrete value of one thumb (R1033, R1042). That faceles
 (R1319): a read takes a face, its slope now, 1/Ω a pointing; the write records it as a faceless 1 and joins the pool;
 the next read takes a face again within the pool. Read as calculus (R1113), the pivot's rate is the read, the trace's
 total Ω what a count of writes heads toward and never reaches, and each counted 1 a write. A reading, put together from
-the rulings named (Claude's, R1322; Tom: "Yes, add your clarification").
+the rulings named (Claude's, R1322; Tom: "Yes, add your clarification"). In Tom's words (R1323): **the trace and the pivot are the
+read of the write's thumb.** The thumb is the bar, a write (R1126), the faceless 1; read, it parts into two faced ends,
+and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω, which stays the read's limit.
 
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,

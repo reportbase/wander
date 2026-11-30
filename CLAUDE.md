@@ -734,6 +734,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   R1322 (Tom: "Is the write Omega and the read 1/omega", "Yes, add your clarification"): **both ends, Ω and 1/Ω, are the
   read's (a face); the write is the faceless 1 they leave together** (R1033, R1039, R1042). *Reads and Writes* §9 "Which is
   the read and which the write". **Never assign Ω to the write and 1/Ω to the read.**
+  R1323 (Tom: "The trace and the pivot are the read to the writes thumb.", "Yes and merge"): **the trace and the pivot are
+  the read of the write's thumb**: the thumb the bar, a write, the faceless 1; read, two faced ends, Ω × 1/Ω = 1 the read
+  handing back the write. The thumb is never Ω. *Reads and Writes* §9.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
