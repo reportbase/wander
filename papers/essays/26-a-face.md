@@ -291,6 +291,15 @@ legs h and v set every relation one facing holds, from all of h to all of v. Mor
 semicircle, four the circle, eight the sphere, but they do not add a dimension; the legs do. Four facings of h and v
 close the circle and stop there; the sphere takes a third leg, v₂, and eight facings of it.
 
+How is a second value joined to the first? By the same thumb and a new trace (Tom, R1328): the pivot shared, the length
+still one thumb, the new trace starting where the last one ended. So what is counted is traces, never thumbs. A trace
+stopped partway makes a new zero, and the next runs on from it, s ⊕ a, exactly. A trace run to the end of its facing
+meets the horizon, which no read reaches, so the next facing joined there is the dual hemispherical vantage's join, and
+four of them close the circle, round because every trace is the one thumb. And a trace that does not complete is a
+perturbation (Tom, R1329), where it falls short in length: its reach at a direction is not the one thumb, and that is
+the circle perturbed, a shape, r = exp(f(θ)). No direction moves; the shape is the thing's own, write geometry, and its
+size is in no ratio. A trace short only in direction is not a perturbation, just a shorter piece of the same arc.
+
 The framing of this section is Tom's (SPN R1017, R1018, R1020–R1024, R1026, R1027, R1028, R1029, R1030, R1031, R1110, R1112, R1114), the wording mine. Older wordings in the series
 that give a facing "a half turn" (R233, R450, `facing.html`'s facing turning to 180°) predate it and are to be
 brought to it. Since R1043 the two facings are the near and far readings, s and 1/s; since R1110 Ω and 1/Ω sit at

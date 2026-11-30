@@ -3051,6 +3051,23 @@ ratio, the shape, f's modes n ≥ 1, read from ratios of reaches. The perturbati
 (R1313): the thumb stays one thumb, and what the trace meets short of it or past it is the thing's. A third shortfall, joined
 facings that do not come home, is not a shape but the sphere's leftover turn (holonomy, §8). A reading (Claude's, R1329;
 Tom: "If the trace does not complete, than it it is a pertibation", "Yes, add it and merge").
+But the pivot a trace starts from cannot read its shortfall (Tom, R1331: "a pertibation requires a new pivot and a new
+thumb"). From one pivot a read has directions only; the reach along a direction is an amount, so every direction reads
+alike whether the reach is one thumb or not (SHG's caveat: the modes come from ratios of reaches the payload or other
+standpoints supply). A perturbation is read from a new pivot, the same part met along two directions (parallax, the first
+look kept in a write, R1324), and the reach that crossing gives is a new thumb, H₂ against H₁, a ratio of thumbs. The same
+thumb and a new trace give only the round (R1328); whatever is not round takes the thumb itself changed, had only from
+elsewhere. Free from one pivot is the outline's edge as directions, the silhouette: the outer boundary with no reach. So a
+read describes a shape as much as is star-shaped from where it stands and no more, and even that only in directions;
+every bump is held by more than one standpoint. A highly irregular shape sorts three ways: rough but star-shaped, many
+modes, held to the level of detail the reads resolve (R345); folded (overhangs, pockets, holes, a ray meeting it more than
+once), more pivots each owning a piece star-shaped from it, the silhouettes bounding it from outside (the visual hull,
+Laurentini) and pockets no outside direction reaches only by ranging, a write; rough at every scale, held down to the
+finest level resolved and the rest arriving only as paint. A curve written along its own length (x(t), y(t), as draw's
+TVF writes it) takes any closed shape with no pivot, but it is the walk counted, write geometry; it and a pivot's f(θ) are
+one curve in two charts exactly where the shape is star-shaped. The tools are classical; what the sorting adds is where a
+read runs out: at the first shape not star-shaped from it, set by the shape, not by distance or size. A reading (Claude's,
+R1331, case 3 the least tested; Tom: "Yes, add it and merge").
 
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
