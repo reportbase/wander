@@ -130,7 +130,9 @@ the verb for the continuous and writing the verb for the discrete, and the two m
 read or written. The friction between continuous and discrete shows wherever one is made to hold the other, a count
 holding a slope no fraction lands on, or a walk cut into strides so that the looks at its two ends give a size. π and e
 are not in the table. Each is a pure ratio that scaling does not move and that no count reaches; they are how both
-hemispheres at once, completeness and a view from no standpoint are put into numbers (essay 15).
+hemispheres at once, completeness and a view from no standpoint are put into numbers (essay 15). So whether the
+universe itself is continuous or discrete depends on what holds the whole: the page at the limit holds a continuum, a
+read–write cycle holds discrete writes read continuously, and no read can tell the two apart (R1334; essay 26 §7).
 
 The rest of the essay takes these two acts apart. They have a structure, and the structure has two sides.
 
