@@ -741,6 +741,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   relations for a single facing … sphere and circle are created with additional facings.", "Yes, add it and merge"): **the
   taken point the pivot (a new one parallax), the picked the trace (sets the thumb; a new one recentres); the legs set one
   facing's range, more facings close the shape, the number of legs the dimension.** *Reads and Writes* §9.
+  R1325 (Tom: "h+v=1 is used for collision detection.   Very similar to the h² + v² = 1", "Yes, add it and merge"): **the
+  contact's sum (collinear parts, two readers' readings) and the circle's squares (perpendicular legs, one read's shares)
+  are one "fill the 1"**, agreeing at the ends, parting at the corner; the sum a sum in every dimension, no square root.
+  *Reads and Writes* §1 "The sum for contact, the squares for the circle".
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and

@@ -407,6 +407,17 @@ started from touching (§9). And when, for all balls at once, is the DHV's: the 
 the integrator, the stop and the order being the program's and removable. Where and which way is read, how much is
 written, and when is the DHV's. **A reading** of classical impulse contact; the arithmetic is POL's and ENG's.
 
+**The sum for contact, the squares for the circle.** The contact h + v = 1 and the circle's h² + v² = 1 are one "fill
+the 1" for two ways the parts stand (Tom, R1325: "very similar"). In a contact h = r_A/d and v = r_B/d lie along the one
+line of centres, end to end, and lengths along one line add: r_A + r_B = d. In the circle h and v are one thumb's legs,
+square to each other, and their squares add (Pythagoras). The two cut the same quadrant: they agree at its ends and part
+at the corner, (½, ½) two equal balls against (1/√2, 1/√2), two of §9's three 1s (the largest part, max(h, v) = 1, the
+third), the sum the chord and the squares the arc. They differ in whose parts they are: the sum joins two readers' readings,
+each ball its own (the product shared, the ratio owned, above), the squares are one read's shares of its one thumb. And the
+sum stays a sum in every dimension, since the line of centres is always one line (three balls meeting pairwise are three
+sums), where the circle becomes a sphere by a third leg; and it needs no square root, where the shares carry the one a read
+has, √(1 + s²) (ENG found none in the contact physics). A reading (Claude's, R1325; Tom: "Yes, add it and merge").
+
 **A flight, many writes.** A cannonball is the other kind of case (CNB). In a vacuum its shape is all read: every shape
 number a fraction of the launch slope s (the range share 2s/(1 + s²), the same at s and 1/s and greatest at the corner;
 the apex at half the range, seen from the cannon at slope s/2; the landing at −s); the pull g only writes how far and how
