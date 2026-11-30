@@ -802,6 +802,13 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   itself is not a synthesis (a read at its place, a faceless sum); a law of gravity is, held by an organizer. Not ruled:
   gravity as the ultimate synthesizer or the writes' baseline. *Reads and Writes* §7. **Say "gravity's take, laid on a
   plane, has the stage's form", never that gravity "uses" the Cauchy; ease of derivation persuades, it is not evidence.**
+  R1344 (30 Nov; Tom: "Maybe the inverse square law is the base line.", "So cauchy then inverse square law then gravity",
+  "Yes, add it and merge"): ISD (`plans/isd-plan.md` + `runs/isd/isd.py`, exact, nothing killed): uniform directions from
+  a point land on a flat surface as the D-dimensional Cauchy (D = 2–5), height c_D/(2d^(D−1)), an inverse square only at
+  D = 3. The corner per thumb is at 1 in every D, the radial median d only in the plane, and the Lambert share's
+  exchange and half only at D = 3. **Cauchy, then the inverse square (the stage's height in space), then gravity (the
+  inverse square carrying mass, a premise, CLM), each adding one thing; an order of need, not of time or cause; light
+  beside gravity at the third step.** *Reads and Writes* §7. No new physics.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and

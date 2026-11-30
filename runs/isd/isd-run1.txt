@@ -1,0 +1,32 @@
+Q1  landing law
+  D=2: total 0.5
+  D=3: total 0.5
+  D=4: total 0.5
+  D=5: total 0.5
+  worst mass-share 6.68e-52  total-1/2 1.34e-51
+Q2  height
+  D=2: height(d)/height(2d) = 2.0  (2^(D-1) = 2)
+  D=3: height(d)/height(2d) = 4.0  (2^(D-1) = 4)
+  D=4: height(d)/height(2d) = 8.0  (2^(D-1) = 8)
+  D=5: height(d)/height(2d) = 16.0  (2^(D-1) = 16)
+  worst Q2h 2.61e-54
+  worst Q2r 0
+  worst Q2s 6.68e-52
+  worst Q2k 1.47e-39
+Q3  one coordinate's slope (share of landings with |x_i| <= d, of those that land)
+  D=2: 0.5
+  D=3: 0.5
+  D=4: 0.5
+  D=5: 0.5
+  worst 0
+Q4  radial median of the landings
+  D=2: theta 45.0 deg, R/d = 1.0
+  D=3: theta 60.0 deg, R/d = 1.73205080757
+  D=4: theta 66.17322942 deg, R/d = 2.26443741589
+  D=5: theta 69.67796298 deg, R/d = 2.70015913779
+Q5  Lambert share of a disc, s = d/a
+  D=2: E(1) = 0.707106781187;  E(s)+E(1/s) at s=0.1,0.5,1,3: 1.094540909, 1.341640786, 1.414213562, 1.264911064;  s^(D-1)·E at s=1e6: 0.999999999999;  E(1e-3) = 0.9999995
+  D=3: E(1) = 0.5;  E(s)+E(1/s) at s=0.1,0.5,1,3: 1.0, 1.0, 1.0, 1.0;  s^(D-1)·E at s=1e6: 0.999999999999;  E(1e-3) = 0.999999
+  D=4: E(1) = 0.353553390593;  E(s)+E(1/s) at s=0.1,0.5,1,3: 0.9861705222, 0.8049844719, 0.7071067812, 0.8854377448;  s^(D-1)·E at s=1e6: 0.999999999998;  E(1e-3) = 0.9999985
+  D=5: E(1) = 0.25;  E(s)+E(1/s) at s=0.1,0.5,1,3: 0.980394079, 0.68, 0.5, 0.82;  s^(D-1)·E at s=1e6: 0.999999999998;  E(1e-3) = 0.999998
+  worst closed form 4.01e-51

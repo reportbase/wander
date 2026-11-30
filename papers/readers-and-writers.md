@@ -2187,6 +2187,26 @@ organizer's (R1334). Ease of derivation persuades; it is not evidence that the w
 stays the central hypothesis's question, and no new physics is claimed (R1229). A reading (Claude's wording, Tom's
 ruling).
 
+*Cauchy, then the inverse square, then gravity* (R1344; Tom: "Maybe the inverse square law is the base line."; "So
+cauchy then inverse square law then gravity"; "Yes, add it and merge"). There are three steps, each adding one thing
+and keeping what came before. The order is one of what each step needs, not of time or cause.
+- **The Cauchy** is the stage, from one length turned: no amount, no unit, and in any number of thumbs.
+- **The inverse square** is the stage's height in space. Uniform directions from a point land on a flat surface d away
+  as the D-dimensional Cauchy of scale d, ½·c_D·d/(d² + r²)^(D/2) with c_D = Γ(D/2)/π^(D/2). Its shares are unmoved by
+  scaling. Its height c_D/(2d^(D−1)) falls as 1/d² only at D = 3 (ISD, exact at D = 2 to 5). Read as a share, (Δ/d)²,
+  it is still a read (R977). Space is also where the corner of the cosine-weighted view comes together with it: a
+  disc's Lambert share (1 + s²)^(−(D−1)/2), s = d/a, has the exchange E(s) + E(1/s) = 1 and its half at s = 1 only at
+  D = 3. Per thumb the corner is at 1 in every dimension; in radius it is at d only in the plane (√3·d in space). So
+  the inverse square looks like a baseline here because space is where it and the share's corner coincide. As a law it
+  is the D = 3 member of the stage's family, not prior to it.
+- **Gravity**, like light (LGS), is the inverse square carrying an amount: mass with G, summed at a place over both
+  hemispheres, each direction weighed by its column (CLM). This step is given, not derived: "a direction's pull is its
+  column" is equivalent to the inverse square (CLM), and the geometry does not supply it. So the chain places gravity
+  without explaining it. The third step branches (light beside gravity); R1240 and R1343 stand.
+
+All of it is classical (the half-space's Poisson kernel, projected solid angle, Newton's shells); the ordering is ours,
+and no new physics is claimed. A reading (Claude's wording, Tom's ruling).
+
 *A write's heat, from no point picked* (R1286; Tom: "Cauchy asks us to pick a point and the heat map builds out from
 there. So the first cauchy is shv by definitionb because we have a vantage or facing. A discrete object has heat map as
 well, but we can't pick a point on it, so it has no vantage, it must be a dhv."; then "Agreed, dhv is not actually
