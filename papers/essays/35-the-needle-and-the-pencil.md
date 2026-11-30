@@ -1,8 +1,8 @@
 # The needle and the pencil: two points, one thumb, and who holds the rest
 
 *The thirty-fifth of a series of essays on what can be known from where one stands. Draft, 30 November 2026. It gathers
-the rulings of 29 and 30 November (R1322 to R1341) in *Reads and Writes* §9 and §1, and one test made for it, PTB, which
-puts R1331 (a perturbation needs a new pivot and a new thumb) to exact arithmetic. Nothing here is new physics; the tools
+the rulings of 29 and 30 November (R1322 to R1341, and R1346 since) in *Reads and Writes* §9 and §1, and one test made
+for it, PTB, which puts R1331 (a perturbation needs a new pivot and a new thumb) to exact arithmetic. Nothing here is new physics; the tools
 are classical, and the sorting is the series'.*
 
 A pair of compasses has two points. One is a steel needle, pushed into the paper, and it stays put. The other is a pencil,
@@ -11,7 +11,8 @@ It cannot draw an egg, a coastline or a letter U. To draw anything that is not r
 go, or lift the needle and put it down somewhere else.
 
 This essay is about those two moves, and about one more: once the drawing is done, the circle sits on the page, whole,
-every part of it at once. Nothing that turned the handle ever held it whole like that. Something else does.
+every part of it at once. Nothing that turned the handle ever held it whole like that. The whole is a synthesis, and
+there is more than one way to make one.
 
 ---
 
@@ -139,32 +140,35 @@ Every other shape costs a new pivot, a new thumb and a look kept (§4), the more
 
 But closing even the circle goes past one facing, and **a read does not synthesize** (Tom). A read holds one facing,
 keeps nothing (R652) and composes only within it. The joins of facings are the DHV's, and the DHV is a synthesis (R1239).
-So something else holds the drawn circle. It may be memory, a count held privately. It may be a write in the world: the
-circle on paper, which holds every facing at once and is then read one facing at a time. It may be an equation. Tom's
-general word for it is an organizer.
+So the drawn circle is a synthesis: the arcs joined into a round. The paper holds it, every facing at once, and it is then
+read one facing at a time.
 
 A geometric law is a synthesis too. w(s)·w(1/s) = −1 holds every slope at once, where a read holds one: a read is one
 member of the law and never holds it. The law needs no memory of steps taken (§1 of the paper, "A law needs no memory"),
 but it is held when it is stated.
 
-## 8. Organizers
+## 8. Ways of synthesis
 
-**An organizer is whatever synthesizes reads** (Tom, R1338). Memory, a page and an equation written down are organizers.
-So is whatever holds the DHV or a geometric law, which are an organizer's products.
+A sweep is synthesized into larger shapes, and that can be done in various ways (Tom, R1346). Each way adds one thing
+the sweep does not have, and each reaches only some shapes. The compass has met most of them already:
 
-An organizer keeps the reads it joins, so it writes (R1317). A read keeps nothing and joins nothing, so a read is never an
-organizer. The two halves of the central hypothesis meet here: an organizer takes reads in and holds them as writes, and
-writes are read again (R1316). In the compass's terms, the hand turns the handle (reads, one facing at a time), the paper
-keeps the line (a write), and the circle whole is what the paper holds.
+| Way | What it builds | What it adds |
+| --- | --- | --- |
+| facings joined | the semicircle, circle and sphere | the signs, and the turn's total to close the round |
+| a new arc from the same needle | a second value, s ⊕ a (§3) | nothing past the sweep; stopped partway it stays a read |
+| a new needle | a changed spread's shape, in the baseline (§4) | a step between the needles |
+| more needles | a fold placed whole (§5: four for the U) | the needles' places |
+| silhouettes from outside | the convex hull (§5: 16.006 against the U's 13) | nothing, and the fold stays open |
+| a count of steps | a size in strides | a repeated step |
 
-Two things an organizer is not. It is not awareness: reads never were (R1065), and "reads" here is the geometry of a
-standpoint. And a pull summed at a place is not an organizer (R1240): gravity adds every direction at a place, but it
-keeps nothing it can read again. Which things in the world organize is left open.
+The ways are not interchangeable. Joining facings gives the round but never a bump. Silhouettes give the hull but never a
+fold. None of this says what does the synthesizing (R1346): the essay names the way, not who takes it. What stands from
+§7 is that a read takes none of them: it keeps nothing and joins nothing.
 
-## 9. Continuous or discrete, by who holds the whole
+## 9. Continuous or discrete, by the way it is held
 
 Is the universe continuous or discrete? The question is about the whole, and the whole is a synthesis, so the answer
-depends on what holds it (Tom, R1334).
+depends on the way it is held (Tom, R1334, read by R1346 as the way rather than who holds it).
 - **Held by a page**, the paper at the limit (R808), it is continuous: a count completed, the number line whole, π and e.
   The page's marks as actually made are discrete writes; the continuity is the limit's, not the ink's.
 - **Held by a read–write cycle**, it is discrete in what is written and continuous in each read, the two alternating and
@@ -173,7 +177,7 @@ depends on what holds it (Tom, R1334).
   the ripple is about 2e^(−2πH), four parts in a thousand at one thumb (CDW). And any test of the question is itself a
   read.
 
-This is a reading, and a consequence of the central hypothesis where the holder is the cycle. It is not a claim about the
+This is a reading, and a consequence of the central hypothesis where the whole is held as the cycle holds it. It is not a claim about the
 world (R645, R900). Whether the world is discrete is physics' question, settled by measurement, not by this sorting.
 
 ## 10. What it comes to
@@ -185,14 +189,15 @@ The compass makes the whole of this essay visible.
   needle cannot see, so it takes another needle, and the baseline between the needles is the new thumb.
 - A fold takes needles inside it; from outside, only the convex hull.
 - Touching is a sum on one line; the round is squares of one thumb's legs.
-- The circle drawn whole is held by the page, an organizer. Continuous or discrete is the organizer's to say.
+- The circle drawn whole is a synthesis, held on the page. A sweep becomes a larger shape in several ways (facings
+  joined, new needles, silhouettes, a count), each adding one thing. Continuous or discrete depends on the way.
 
 What is classical: triangulation, the art gallery theorem, visual hulls, sampling and aliasing, Pythagoras, impulse
 contact. All of PTB's numbers could be predicted, and were, before it ran. What the series adds is the sorting:
 - which end of the compass is a read,
 - what the needle cannot know,
 - where a read runs out (at the first shape not star-shaped from it),
-- and what holds the circle once it is drawn.
+- and the ways a sweep becomes the circle and the shapes beyond it.
 
 The read–write cycle remains the series' central hypothesis, not a result.
 
@@ -202,7 +207,8 @@ The read–write cycle remains the series' central hypothesis, not a result.
 
 *Reads and Writes* (`papers/readers-and-writers.md`) §9: "Which is the read and which the write" (R1322, R1323), the
 same thumb and a new trace (R1328), a trace short of its thumb (R1329), the needle that cannot read it (R1331), "One
-thumb, one facing, and who synthesizes" (R1332), the organizer (R1338), "Continuous or discrete, by who synthesizes"
+thumb, one facing, and who synthesizes" (R1332), "A sweep is synthesized into larger shapes, in various ways"
+(R1346, which narrows R1338's organizer to the way), "Continuous or discrete, by who synthesizes"
 (R1334), "The two points' roles, the legs and the facings" (R1324); §1, "The sum for contact, the squares for the circle"
 (R1325, R1326). *Reads and Writes in Physics* §1.1 and §10 (R1336, R1340).
 

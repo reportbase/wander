@@ -305,19 +305,20 @@ and how far each reach gets is an amount, so every direction reads alike whether
 perturbation is read only from a new pivot, a second standpoint kept in a write, and the reach that crossing gives is a
 new thumb. The same thumb gives only the round. That makes the circle the one shape that costs nothing past the thumb
 (R1332). Yet even the circle is not a read: one facing is all a read holds, and past it is a synthesis, which a read
-does not make (Tom). Something else holds it: memory, a count kept privately; writes, the circle drawn on paper or the
-equation written down; or an organizer, which stays open. A geometric law is a synthesis too, across reads: it holds every
+does not make (Tom). The circle is a synthesis: facings joined, held on paper or in an equation written down. A
+geometric law is a synthesis too, across reads: it holds every
 case at once where a read holds one, so a read meets one member of a law and never holds the law.
 
-So whether the universe is continuous or discrete depends on who holds the whole (Tom, R1334). Held by a page at the limit, it is
+So whether the universe is continuous or discrete depends on the way the whole is held (Tom, R1334). Held by a page at the limit, it is
 continuous: a count completed, the number line whole (the marks actually on the page are discrete; the continuity is
 the limit's). Held by a read–write cycle, it is discrete in what is written and continuous in each read, the two taking
 turns, never whole at once. No read settles it: past the corner a read cannot tell discrete writes from a continuum.
 
-Whatever holds the whole is an organizer, the thing that synthesizes reads (Tom, R1338): memory, a page, an equation
-written down. An organizer keeps the reads it joins, so it writes; a read keeps nothing and joins nothing, so a read is
-never an organizer. Reads go in, writes come out, and the writes are read again. An organizer is not awareness, and a
-pull summed at a place is not one; which things in the world organize is left open.
+A sweep is synthesized into larger shapes, and that can be done in various ways (Tom, R1346). Each way adds one thing
+the sweep does not have and reaches only some shapes: facings joined add the signs and give the round; a new trace gives a
+second value; a new pivot adds a step and gives a perturbation, in the baseline; more pivots give a fold; silhouettes
+give only the convex hull; a count of steps gives a size in strides. Nothing here says what does the synthesizing; a read
+takes none of these ways, since it keeps nothing and joins nothing.
 
 The framing of this section is Tom's (SPN R1017, R1018, R1020–R1024, R1026, R1027, R1028, R1029, R1030, R1031, R1110, R1112, R1114), the wording mine. Older wordings in the series
 that give a facing "a half turn" (R233, R450, `facing.html`'s facing turning to 180°) predate it and are to be

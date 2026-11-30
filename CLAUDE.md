@@ -818,6 +818,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   adding one thing and reaching only some shapes** (facings joined, a new trace, a new pivot, more pivots, silhouettes, a
   count of steps). *Reads and Writes* §9. **For new writing: name the way of synthesis, make no statement about what does
   the synthesizing** (narrows R1338's rule).
+  R1347 (30 Nov; Tom: "Update the essays and demos"): R1343–R1346 in essays 35 (§8 "Ways of synthesis"), 26 §7, 1, 33
+  §18–§19 and 4 §13, README and `essays.html` cards 33 and 35, notes on `two-points.html`, `one-read.html`,
+  `look-pull.html`, `thin.html` and their `demos.html` cards; no "organizer" left in essays or demos; no new claim.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
