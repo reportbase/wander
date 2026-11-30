@@ -809,6 +809,15 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   exchange and half only at D = 3. **Cauchy, then the inverse square (the stage's height in space), then gravity (the
   inverse square carrying mass, a premise, CLM), each adding one thing; an order of need, not of time or cause; light
   beside gravity at the third step.** *Reads and Writes* §7. No new physics.
+  R1345 (30 Nov; Tom: "A write has no face, so it reads in all directions.", "Yes, add both and merge"): **a write reads
+  in all directions at its place, a faceless sum (not a synthesis, not the DHV)**; it keeps the inverse square (plain
+  solid angle, (1 − cos α)/2 ~ (a/d)²/4) and loses the corner (the exchange and the half at s = 1 need a face's cosine);
+  the falloff every read's, the corner a face's. *Reads and Writes* §7.
+  R1346 (30 Nov; Tom: "Let's avoid statements about the organizer.    A sweep is synthesized into  larger shapes and that
+  can done in various was.", "Yes, add both and merge"): **a sweep is synthesized into larger shapes in various ways, each
+  adding one thing and reaching only some shapes** (facings joined, a new trace, a new pivot, more pivots, silhouettes, a
+  count of steps). *Reads and Writes* §9. **For new writing: name the way of synthesis, make no statement about what does
+  the synthesizing** (narrows R1338's rule).
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
