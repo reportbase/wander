@@ -417,6 +417,15 @@ each ball its own (the product shared, the ratio owned, above), the squares are 
 sum stays a sum in every dimension, since the line of centres is always one line (three balls meeting pairwise are three
 sums), where the circle becomes a sphere by a third leg; and it needs no square root, where the shares carry the one a read
 has, √(1 + s²) (ENG found none in the contact physics). A reading (Claude's, R1325; Tom: "Yes, add it and merge").
+Does a contact in space take a third leg (Tom, R1326)? Deciding whether two balls touch does not: h + v = 1 on the one
+line of centres in any dimension. An engine that holds positions finds d from three legs, d² = Δx² + Δy² + Δz² (and so
+compares d² with (r_A + r_B)², no square root), but that is the frame's, the DHV's; a ball reading from its standpoint
+has v = r/d with no legs. Where the contact points does take them: the line of centres is a direction, one slope in the
+plane, two in space (v/h and v₂/h). So does what crosses the contact: along the line one component, the bounce, alike in
+every dimension; across it the plane square to that line, one component in the plane and two in space, where friction,
+throw, spin passed on and the spin's axis act (the trick-shot engine's jumps and massés lift and bend only with the
+height in the contact). Whether is one sum on one line; where and what take a leg a dimension. A reading (Claude's,
+R1326; Tom: "Yes, add it and merge").
 
 **A flight, many writes.** A cannonball is the other kind of case (CNB). In a vacuum its shape is all read: every shape
 number a fraction of the launch slope s (the range share 2s/(1 + s²), the same at s and 1/s and greatest at the corner;
