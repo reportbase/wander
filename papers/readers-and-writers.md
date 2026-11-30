@@ -3042,6 +3042,15 @@ there (the horizon of one the home of the next, s turned to −1/s) is the DHV's
 and eight the sphere with a third leg, round because every trace is the one thumb's. A step that moves the pivot to the
 trace's end is not this join: nothing turns, lengths add, a count of thumbs (parallax, the walk, the contact's sum). A
 reading (Claude's, R1328; Tom: "Same thumb new trace", "Yes, add it and merge").
+And a trace that does not complete is a perturbation (Tom, R1329), where it falls short in length, not in direction. A
+trace stopped short of the horizon, the same thumb, is still on the round, a shorter piece of the one arc, composed on by
+s ⊕ a: a partial sweep, nothing bent. A trace whose reach at a direction is not the one thumb, r(θ) = exp(f(θ)), ln r =
+a₀ + f(θ), is the circle perturbed, the shape (SHG, R291): the radial map moves no direction, so the read's heat by
+direction stays the Cauchy at every strength and only the heat counted along the outline changes; the size, a₀, is in no
+ratio, the shape, f's modes n ≥ 1, read from ratios of reaches. The perturbation is write geometry, the thing's own
+(R1313): the thumb stays one thumb, and what the trace meets short of it or past it is the thing's. A third shortfall, joined
+facings that do not come home, is not a shape but the sphere's leftover turn (holonomy, §8). A reading (Claude's, R1329;
+Tom: "If the trace does not complete, than it it is a pertibation", "Yes, add it and merge").
 
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
