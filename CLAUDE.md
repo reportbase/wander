@@ -785,6 +785,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   R1339 (Tom: "Update the essays and demos"): R1338 in essays 26 §7 and 1, a note on `two-points.html` and its
   `demos.html` card; no new claim.
   R1340 (Tom: "Update the physics paper"): R1338 in *Reads and Writes in Physics* §1.1 and its revision line; no new claim.
+  R1341 (Tom: "Update the demos with the physics changes"): R1340's §1.1 in `one-read.html`'s "In physics" note and
+  its `demos.html` card; visible wording only.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
