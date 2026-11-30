@@ -2207,6 +2207,27 @@ and keeping what came before. The order is one of what each step needs, not of t
 All of it is classical (the half-space's Poisson kernel, projected solid angle, Newton's shells); the ordering is ours,
 and no new physics is claimed. A reading (Claude's wording, Tom's ruling).
 
+*A write has no face, so it reads in all directions* (R1345; Tom: "A write has no face, so it reads in all directions.";
+"Yes, add both and merge"). A write is faceless (R1039, R1316), and its read has its place for a face rather than a
+direction (R1319, R1343). So it takes in both hemispheres at once (R1240): a read but not a look (R1318), focused on its
+place and current there. Three precisions go with it.
+- **It sums; it joins nothing.** Joining facings is a synthesis (R1332). A write has no facings to join: it adds every
+  direction at its place and keeps only totals, the three numbers of a take and its moments from afar (FCL). That is why
+  it is not the DHV (R1240, R1286).
+- **It keeps the inverse square and loses the corner.** A face weights what arrives by the cosine (Lambert), and that
+  weight is what gives a disc's share its exchange E(s) + E(1/s) = 1 and its half at s = 1 (ISX, ISD Q5). A faceless take
+  counts plain solid angle instead: a disc of radius a at distance d, of angular radius α (tan α = a/d), takes
+  (1 − cos α)/2 of the sphere. Far off that still falls as (a/d)²/4, so the inverse square survives, but it has no
+  complementary pair and no half at d = a. The falloff belongs to every read, faced or not; the corner, the near/far
+  split and the Cauchy's median at 1 belong to a face. This is R1344's order from the other side: the inverse square is
+  the stage's height, and the corner needs a facing. It is also R1088's candidate made precise (the share of the sky
+  times the source's amount): the inverse square is how a write reads.
+- **Direction comes back only by taking a facing.** A faceless take tells which way something lies only through the sign
+  of a difference, F(n) − F(−n) (FCL run 6).
+
+The cycle closes: reads write (R1317), and writes read their place, which makes more writes (R1316, R1319). The faceless
+share's far power is classical (solid angle); the sorting is ours. A reading (Claude's wording, Tom's ruling).
+
 *A write's heat, from no point picked* (R1286; Tom: "Cauchy asks us to pick a point and the heat map builds out from
 there. So the first cauchy is shv by definitionb because we have a vantage or facing. A discrete object has heat map as
 well, but we can't pick a point on it, so it has no vantage, it must be a dhv."; then "Agreed, dhv is not actually
@@ -3165,6 +3186,27 @@ central hypothesis where the holder is the cycle; not a claim about the world (R
 provide the answer to it the question is the universe contiunuos or discreet. Depends on who the synthesizer is. If the
 synthsizer is a peice of paper, it's continuous, if it's some kind of read write cycle, it's discrete.", "Yes, add it
 and merge").
+
+**A sweep is synthesized into larger shapes, in various ways** (R1346; Tom: "Basic geometry reveals the truth, however we
+must serve as the synthisizer to build shapes beyond the sweep.", "Let's avoid statements about the organizer. A sweep is
+synthesized into larger shapes and that can done in various was.", "Yes, add both and merge"). The sweep gives, free,
+everything one facing holds. Larger shapes are synthesized from it, and the ways differ. Each adds one thing the sweep
+does not have, and reaches only some shapes:
+
+| Way | What it builds | What it adds |
+| --- | --- | --- |
+| facings joined | the semicircle, circle and sphere (2, 4, 8 facings; R805, R1114) | the signs, and the turn's total to close the round |
+| a new trace from the same pivot | a second value, s ⊕ a (R1328) | nothing past the sweep; stopped partway it stays a read |
+| a new pivot | a perturbation's shape, in the baseline (R1324, R1331; PTB) | a step between the pivots |
+| more pivots | a fold placed whole (PTB: four for the U octagon) | the pivots' places |
+| silhouettes from outside | the convex hull (PTB: 16.006 against the U's 13) | nothing, and the fold stays open |
+| a count of steps | a size in strides (R1048, WLK) | a repeated step |
+
+The ways are not interchangeable: joining facings gives the round but no perturbation, silhouettes give the hull but
+never a fold. No statement is made about what does the synthesizing. For new writing this narrows R1338's rule: say a
+sweep is synthesized into larger shapes and name the way, not who does it; and where the paragraphs above say
+"organizer" or "who synthesizes" (R1332, R1334, R1338), read the way of synthesis (a completed count against steps
+taken, for R1334). R1332's core stands: a read does not synthesize. A reading (Claude's wording, Tom's ruling).
 
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
