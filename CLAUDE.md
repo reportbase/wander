@@ -782,6 +782,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   R1338 (Tom: "An organizer is the thing that synthesize reads.", "Yes, add it and merge"): **an organizer is whatever
   synthesizes reads** (memory, a page, an equation; the DHV and a law its products); it keeps what it joins, so it writes;
   a read is never one; not awareness, not a pull. *Reads and Writes* §9. **For new writing: say an organizer synthesizes.**
+  R1339 (Tom: "Update the essays and demos"): R1338 in essays 26 §7 and 1, a note on `two-points.html` and its
+  `demos.html` card; no new claim.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and

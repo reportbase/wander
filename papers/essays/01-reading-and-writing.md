@@ -132,7 +132,8 @@ holding a slope no fraction lands on, or a walk cut into strides so that the loo
 are not in the table. Each is a pure ratio that scaling does not move and that no count reaches; they are how both
 hemispheres at once, completeness and a view from no standpoint are put into numbers (essay 15). So whether the
 universe itself is continuous or discrete depends on what holds the whole: the page at the limit holds a continuum, a
-read–write cycle holds discrete writes read continuously, and no read can tell the two apart (R1334; essay 26 §7).
+read–write cycle holds discrete writes read continuously, and no read can tell the two apart (R1334; essay 26 §7). Whatever holds the whole is an organizer, the thing that
+synthesizes reads; it keeps what it joins, so it writes, and a read is never one (R1338).
 
 The rest of the essay takes these two acts apart. They have a structure, and the structure has two sides.
 
