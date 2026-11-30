@@ -729,6 +729,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   cycle is *Reads and Writes*' central hypothesis**, stated before its abstract with what stands behind it, its one handle
   (a bound on a tick) and its precedents compared (Whitehead the nearest). **Call it the central hypothesis, never a
   result; claim no new physics.**
+  R1321 (Tom: "Update the essays and demos"): R1315–R1320 in essays 1 §2, 4 §13 and 22 §10, notes on `pool.html`,
+  `write.html`, `look-pull.html` and their `demos.html` cards; no new claim.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
