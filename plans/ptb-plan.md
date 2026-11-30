@@ -67,3 +67,35 @@ a count.
 ## Runs
 
 (below this line, written after the run)
+
+### Run 1 (`runs/ptb/ptb.py`, output `runs/ptb/ptb-run1.txt`), 30 November: Q1 (a), (b), Q2, Q3, Q4 not killed; Q1 (c) killed by my code
+
+- **Q1 (a), (b) not killed.** From the centre the readings of every outline point are the same pairs for τ = 0, 1, 2
+  and a₀ = ln 3, ln 300, to 2.7·10⁻⁵¹. The reaches differ by up to 1.68 between τ = 0 and τ = 1, and the shape × 7
+  multiplies every reach by 7 (to 4·10⁻⁵⁰) and moves no reading.
+- **Q1 (c) killed, by my code.** The pivot stood at (20, 0), so its silhouette directions point along −x. I measured
+  them with atan2, whose cut lies at ±π: both shapes gave −π and +π, "differing" by 2·10⁻⁴⁶. The measure was wrong,
+  not the shape. TWS run 1 made the same mistake with atan2's cut.
+- **Q2 not killed.** Crossing P₁'s and P₂'s pairs places every point at r/b to 1.2·10⁻⁴⁷. The modes n ≥ 1 give
+  f's 0.3, 0.2 and 0.1 to 10⁻⁴⁹. The mean is a₀ − ln b to 3·10⁻⁵⁰. H₁ is no argument of the recovery. Scaling the world
+  (k = 7, 10⁻³) moves nothing (2.9·10⁻⁴⁷); scaling the shape alone moves the mean by ln k and no mode (4·10⁻⁴⁹).
+- **Q3 not killed.** At K = 16 the recovered c₆ is 0.05, the cos 10θ moved to 16 − 10. Every other coefficient up to
+  n = 7 is f's, to 3.4·10⁻⁵⁰.
+- **Q4 not killed.**
+  - (a) The most any one grid pivot sees is 0.700 of the boundary, from (5/4, 1/4).
+  - (b) 2,025 pairs of the 165 grid pivots see all of it, e.g. (¼, ¼) with (11/4, ¼), one at the foot of each arm.
+  - (c) The largest share any pair sees together is 0.693; among the pairs that see everything, at most 0.400. No
+    triple leaves every sample seen by two. A quadruple does: (¼, ¼), (¼, ½), (11/4, ¼), (11/4, ½), two pivots a step
+    apart at the foot of each arm. So the least number is 4, at the top of the predicted bound.
+  - (d) The visual hull's area is 22.20 from 3 pivots, 16.006 from 8, 16.006 from 36 and 16.0058 from 360: within
+    0.04% of the convex hull's 16, and never near the U's 13.
+  - (e) Scaled by 7 with its pivots, the visibility is exactly the same at every pivot checked.
+
+Post hoc: a pivot does not need to be in what it sees. The best single pivot sits under the slot and sees 0.7 of the
+boundary. Placing every point takes two pivots in each arm: in the U, parallax needs a baseline inside each fold.
+
+### Run 2, predictions (committed before the run)
+
+- **Q1 (c′).** The silhouette directions from the pivot at (20, 0) are measured as turns from that pivot's direction to
+  the centre, which keeps the cut behind the pivot. They differ between τ = 0 and τ = 1 by more than 10⁻³ rad on at
+  least one side. For τ = 0 the two half-angles are equal, ± arcsin(3/20), to 10⁻²⁰.

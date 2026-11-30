@@ -1,0 +1,27 @@
+Q1 (one pivot cannot read its shortfall)
+  (a) readings from P1, worst difference over a0 in {ln3, ln300}, tau in {0,1,2}: 2.6728e-51
+  (b) reaches tau=0 vs tau=1 differ by up to 1.676 ; shape x7: reach ratio worst |r7/r - 7| = 4.2764e-50 ; readings moved 2.6728e-51
+  (c) exterior pivot at 20: silhouette directions (rad) tau=0 ['-3.141592654', '3.141592654'] tau=1 ['-3.141592654', '3.141592654'] differ by 2.1386e-46
+Q2 (a new pivot reads it; its reach is a new thumb)
+  (a) placed at r/b, worst |rho - r/b| = 1.2402e-47
+  (b) modes n>=1 against f, worst error = 9.9602e-50 ; c2, s3, c5 = 0.3 0.2 0.1
+  (c) mean 2.01490302054 against a0 - ln b 2.01490302054 diff -2.6728e-50
+  (d) H1 is no argument of recover(): the readings are pairs; to state rho in H1 multiply by b/H1, carried in
+  (e) world scaled (k=7, 1e-3): worst change 2.8994e-47 ; shape alone: mean moves by ln k and modes not, worst 4.2606e-49
+Q3 (rough: modes up to the level of detail), K = 16 with cos 10θ added
+  recovered c1..c7: ['-8.35239e-51', '0.3', '5.84667e-51', '-8.20993e-51', '0.1', '0.05', '-6.34782e-51'] s1..s7: ['-3.34096e-51', '4.34324e-51', '0.2', '2.33867e-51', '0.0', '-2.20503e-50', '-1.85423e-50']
+  worst error against f with 0.05 moved from n=10 to n=6: 3.3911e-50
+Q4 (folded: the U octagon)
+  samples 4000 pivots 165
+  visibility computed in 74 s
+  (a) largest fraction seen from one pivot: 0.7 at (Fraction(5, 4), Fraction(1, 4))
+  (b) pairs seeing all of it: 2025 e.g. (Fraction(1, 4), Fraction(1, 4)) (Fraction(11, 4), Fraction(1, 4))
+  (c) largest share seen by both of a pair: 0.69325 at (Fraction(11, 4), Fraction(1, 4)) (Fraction(3, 1), Fraction(1, 4))
+      among covering pairs, share seen by both at most 0.4
+      a triple with every sample seen by two: None
+      a quadruple with every sample seen by two: [(Fraction(1, 4), Fraction(1, 4)), (Fraction(1, 4), Fraction(1, 2)), (Fraction(11, 4), Fraction(1, 4)), (Fraction(11, 4), Fraction(1, 2))]
+  (d) visual hull from N = 3 pivots: area 22.199155
+  (d) visual hull from N = 8 pivots: area 16.005951
+  (d) visual hull from N = 36 pivots: area 16.005917
+  (d) visual hull from N = 360 pivots: area 16.005837
+  (e) scaled by 7, visibility masks unchanged at every 20th pivot: True
