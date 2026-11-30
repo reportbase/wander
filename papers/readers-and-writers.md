@@ -3001,6 +3001,19 @@ where R1032 had placed them on the facings; the facings stay the near and far re
 with the trace at the middle of the length is withdrawn (R1110). The paper said "a bar" for the two points until R1153
 (Tom: "I don't think it's a bar, it's two points.").
 
+**Which is the read and which the write.** It is tempting to give the two ends to the two acts, the write Ω and the
+read 1/Ω (Tom asked it so, R1322). They do not sort that way. Both ends belong to the read: a read has a face (R1316),
+and its one sweep has the pivot pointing (1/Ω) and the trace walking (Ω), facing V reading s and facing away reading
+1/s. A write has no face (R1039), so it cannot be either end, and it is discrete and finite, where Ω is a limit no count
+reaches (R807, R913). What has no face is what the two ends leave together: s × (1/s) = 1 and Ω × 1/Ω = 1, both facings
+at once, no facing, the discrete value of one thumb (R1033, R1042). That faceless 1 is the write. In the cycle
+(R1319): a read takes a face, its slope now, 1/Ω a pointing; the write records it as a faceless 1 and joins the pool;
+the next read takes a face again within the pool. Read as calculus (R1113), the pivot's rate is the read, the trace's
+total Ω what a count of writes heads toward and never reaches, and each counted 1 a write. A reading, put together from
+the rulings named (Claude's, R1322; Tom: "Yes, add your clarification"). In Tom's words (R1323): **the trace and the pivot are the
+read of the write's thumb.** The thumb is the bar, a write (R1126), the faceless 1; read, it parts into two faced ends,
+and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω, which stays the read's limit.
+
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,

@@ -477,7 +477,12 @@ along it its source lies. For light it is the brightness theorem, a surface as b
 gravity it is that a direction's pull is the matter along it, wherever that matter sits. Each is the inverse square and
 nothing else, and from it, summing the directions, come Newton's shell theorems and a ball's light and pull on one share
 of the sky, their ratio free of distance (CLM, LGS, exact; essay 33 §15). The near and far of this essay is a look's; the
-premise is why a pull has none of its own along a direction, and only the amount.
+premise is why a pull has none of its own along a direction, and only the amount. Read on a curve, the split is the same one: a pull's width
+reads where the mass is, unmoved by its neighbours, and its height reads how much, of everything in view, so a mass
+read from a curve is the whole site's until the other bodies are taken out (DEN, R1315; essay 33 §16). And gravity in
+time is a read and a write in turn, each body reading the pull of the others' writes at its place and moving by it:
+every finite step of that cycle keeps momentum and angular momentum exactly, and Newton's motion is its limit (RWC,
+exact; essay 33 §19).
 
 ---
 
