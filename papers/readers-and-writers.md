@@ -3033,6 +3033,15 @@ total Ω what a count of writes heads toward and never reaches, and each counted
 the rulings named (Claude's, R1322; Tom: "Yes, add your clarification"). In Tom's words (R1323): **the trace and the pivot are the
 read of the write's thumb.** The thumb is the bar, a write (R1126), the faceless 1; read, it parts into two faced ends,
 and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω, which stays the read's limit.
+A second value is connected by the same thumb and a new trace (Tom, R1328): the pivot shared, the length one thumb, the
+new trace starting where the last one ended. What is counted is traces, never thumbs: one thumb is read again and again.
+Where the last trace ended sorts the join. Stopped partway, at a slope s, that place is the new zero (R327) and the next
+trace runs on from it, s ⊕ a exact and rational, the read's own composition (and a new pick from the same taken point,
+R1168). Run to the end of its facing, a trace ends at the horizon, which no read reaches, so starting the next facing
+there (the horizon of one the home of the next, s turned to −1/s) is the DHV's join (R1105): four close the circle, 4Ω,
+and eight the sphere with a third leg, round because every trace is the one thumb's. A step that moves the pivot to the
+trace's end is not this join: nothing turns, lengths add, a count of thumbs (parallax, the walk, the contact's sum). A
+reading (Claude's, R1328; Tom: "Same thumb new trace", "Yes, add it and merge").
 
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
