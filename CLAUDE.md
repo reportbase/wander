@@ -766,6 +766,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   add it and merge"): **the round costs one thumb; past one facing is a synthesis, never a read's; it is held by memory,
   writes (paper, an equation) or an organizer; a geometric law is a synthesis across reads.** *Reads and Writes* §9 "One
   thumb, one facing, and who synthesizes". **For new writing: never say a read synthesizes or holds a law.**
+  R1333 (Tom: "Update the essays and demos"): R1331–R1332 in essays 26 §7, 2 §9 and 1, notes on `two-points.html`,
+  `levels.html`, `one-read.html` and two `demos.html` cards; no new claim.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and

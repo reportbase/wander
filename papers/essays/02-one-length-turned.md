@@ -610,7 +610,9 @@ which the famous identity is the one member that needs the horizon and i × i = 
 same relation held two ways. The algebra joining the two forms is ordinary, and they are equivalent; which one a read
 holds is this series' reading. The home and horizon member is the DHV's, since no read holds the horizon, and it is
 the one that carries π. "Law" here means a geometric law, a relation among one read's directions; laws in general are
-many things and are not a third kind beside reading and writing.
+many things and are not a third kind beside reading and writing. A law is a synthesis, though (R1332): it holds every
+case at once, where a read holds one, so "needs no memory" means no memory of the steps taken, not nothing holding it. A
+law stated is held, in an equation, on paper or in memory, and a read meets one member of it at a time.
 
 **No dial, and the quarter turn's two numbers.** The circle of this essay is the DHV's in a stronger sense than
 its shape. A read is one sweep from h to v on the thumb H, with no V in it; it stops at its horizon and closes nothing,

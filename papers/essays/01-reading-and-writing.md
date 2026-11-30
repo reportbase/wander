@@ -30,7 +30,8 @@ pebble, in which whatever is kept is kept, and where physics enters. A count of 
 laid over the writes, with no unit in it.
 "Law" here means a geometric law, a relation among the directions of one read. Laws in general are many things, and
 a physical law carries units; they are not a third kind beside reading and writing. That the geometry's laws are of
-this kind may be why it needs no memory.
+this kind may be why it needs no memory. A law is still a synthesis, held where it is stated, in an equation, on paper
+or in memory, and never by a read, which holds one facing and meets one member of a law at a time (R1332).
 
 The plainest example is Euler's identity. The dual hemispherical vantage (DHV; informally, a blueprint), which here means classical geometry with its view from no standpoint, brought in only for comparison, states it as e^(iπ) = −1, with an exponential, the number e and a
 half turn measured by π. The same relation is there in a form that uses none of them: write a direction of slope s as
