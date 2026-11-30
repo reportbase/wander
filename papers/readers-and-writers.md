@@ -3224,6 +3224,21 @@ the other ways are forms of the cycle is a sorting by hand, not a test: a check 
 as reads and kept writes and look for any part that is neither, the total in "facings joined" the candidate. A reading
 (Claude's wording, Tom's ruling).
 
+**The heart: the cycle as the synthesizer** (R1351; Tom: "The heart rate has a cycle, with both reads and writes. It
+also is a synthesis of sweeps, each with a discrete purpose.", "Synthesizer is the point, heart beats consist of
+discreet writes, each with a different function. The cycle is the synthesizer it stiches together the writes", "Yes, add
+it and merge"). A heartbeat is not one write but several, each with its own function: the sinoatrial node fires, the
+atria contract to top up the ventricles, the AV node holds them back while the ventricles fill, the ventricles contract
+to eject, the valves shut in turn to stop the blood flowing back and to hold the pressure, the muscle resets. None is a
+beat alone. Each is set off by reading the write before it (R1317), and the cycle orders them; it is what stitches
+discrete writes into one beat. Here the synthesizer is the way itself, the read–write cycle, with nothing outside it:
+that narrows R1346, which forbids naming an organizer beyond the way (memory, a page, an equation), not saying that the
+cycle synthesizes. What the cycle keeps is the order (R652). It never closes exactly (R1348): no two beats are equal,
+and the variability between them is the closure's shortfall. Slower cycles (breathing at 0.15 to 0.4 Hz, the baroreflex
+near 0.1 Hz) set the interval between beats in the same way, each focused on its own read (lung stretch, arterial
+pressure; R1319); "72 beats a minute" is the observer's bookkeeping about the writes (R1176). The physiology is
+classical (the cardiac cycle; the Task Force of 1996 on heart rate variability); the sorting is ours.
+
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,

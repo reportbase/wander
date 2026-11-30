@@ -829,6 +829,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   card 35, notes on `two-points.html`, `look-pull.html` and the two-points card; no new claim.
   R1350 (30 Nov; Tom: "Update the physics paper"): R1343–R1348 in *Reads and Writes in Physics* §1.1, §6.1, §6.4 and its
   head; the organizer replaced by the ways of synthesis; no new claim.
+  R1351 (30 Nov; Tom: "The cycle is the synthesizer it stiches together the writes", "Yes, add it and merge"): **a
+  heartbeat is several discrete writes, each with its own function; the cycle is the synthesizer, stitching them into one
+  beat**, each set off by reading the one before; it keeps the order and never closes exactly (the variability between
+  beats). *Reads and Writes* §9 after R1348. **Narrows R1346: say "the cycle synthesizes" (the way itself); never name an
+  organizer beyond the way.**
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
