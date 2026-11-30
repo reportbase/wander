@@ -236,6 +236,15 @@ pair's two shares, equal balls at the corner. All three are unmoved when the wor
 played this way, each ball in its own size, falls on h + v = 1 to rounding, and the game is the referee's (POL runs 1, 9;
 POR).
 
+The contact's sum sits beside the circle's squares, h² + v² = 1, and the two are one "fill the 1" for two ways the parts
+stand (R1325). In a contact the radii lie end to end on the line of centres, and lengths on one line add; in the circle
+h and v are one thumb's legs, square to each other, and their squares add. They agree at the ends and part at the corner,
+(½, ½) for two equal balls against (1/√2, 1/√2). The sum joins two readers' readings; the squares are one read's shares.
+And the sum stays a sum in every dimension: does a contact in space need a third leg? Deciding whether two balls touch
+does not, since the line of centres is always one line (R1326); the engine that finds d from three coordinates is using
+the frame. Where the contact points does, two slopes in space, and so does what crosses it, the sliding in the plane
+square to the line, where friction, throw and spin act.
+
 The program that plays the table was then audited for where each kind of mathematics sits (ENG, `plans/eng-plan.md`).
 The three things above use no angle: contact, the push along the line of centres and the mass ratio call no
 trigonometric function at all. Trigonometry comes in once a shot, where a person aims, and the cut in degrees is only
