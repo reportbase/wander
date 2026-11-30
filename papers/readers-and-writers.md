@@ -677,6 +677,10 @@ computed, with no time in it. It can still be taken apart into intermediate step
 another, or (1 + iθ/n)ⁿ step by step (§9), and that is how a law is understood and checked. The steps are the DHV's
 account of the law, a journey told afterwards; they are not the law, and the law does not wait on them. That the law
 stands in for memory is a **reading**; what is free is the relation, never the value of Ω or e.
+Since R1332 (Tom: "A geometric law is a synthesis"): a law holds every case at once, where a read holds one look, so a
+law is a synthesis across reads; a read instantiates one member of it and never holds it. So "needs no memory" means no
+memory of the steps taken, not no holder: a law, stated, is held, in an equation, on paper or in memory (§9, "One thumb,
+one facing, and who synthesizes"). Free stays free: no computation, no time, but a holding.
 
 One expression does this for sequences without number. "n strides are one slide of n rungs" holds for every n;
 w(s)·w(1/s) = −1 holds for every slope. What is collapsed is every sequence, of any length, at once, by an expression
@@ -3068,6 +3072,31 @@ TVF writes it) takes any closed shape with no pivot, but it is the walk counted,
 one curve in two charts exactly where the shape is star-shaped. The tools are classical; what the sorting adds is where a
 read runs out: at the first shape not star-shaped from it, set by the shape, not by distance or size. A reading (Claude's,
 R1331, case 3 the least tested; Tom: "Yes, add it and merge").
+
+**One thumb, one facing, and who synthesizes.** The round is the one shape that costs nothing past the thumb (R1332):
+one pivot, one thumb, traces joined end to start, four facings home at 4Ω, with no new pivot and no new thumb, since every
+trace is the same length and nothing has to be compared; every other shape costs a new pivot, a new thumb and a kept look
+(R1331), the more so the further from round. But past one facing is a synthesis, and a read does not synthesize (Tom). A
+read holds one facing, keeps nothing (R652, R1319), and composes only within it (s ⊕ a, short of the horizon, R1328); the
+joins of facings are the DHV's (R1105), and the DHV is a synthesis (R1239). A facing here is one quarter turn, home to
+horizon, carrying both readings, s toward V and 1/s away, which meet at the corner; R1106's "two facings" of a hemisphere
+are those two halves of one quarter turn, and in space the hemisphere in front is the read's one facing about its look,
+its octants the thumbs' signs carving it, the DHV's. So something else does the synthesis (Tom): memory (a count held
+privately, the observer's bookkeeping, R1174–R1176), writes (a record in the world: the circle drawn on paper, which holds
+every facing at once and is then read one facing at a time, R644, R797), an equation (a record of notation when written,
+bookkeeping when held in mind), or an organizer (writes organizing into reads, R1316; what that is stays open). The
+circle is the cheapest synthesis: its holder holds a count, four facings, and the one thumb used again, no amounts; a
+perturbation's holder holds reaches and kept looks, amounts. A geometric law is a synthesis too (Tom), across reads: it
+holds every case at once where a read holds one, so a read instantiates one member and never holds the law. Two kinds
+are kept apart: across reads within one facing (s ⊕ a, s × 1/s = 1, w(s)·w(1/s) = −1 for 0 < s < ∞), rational, in the
+read's own terms; across facings (the circle closed, signs, x² + y² = r², e^(iπ) = −1, the home–horizon member), needing
+the DHV's joins. An equation is a synthesis by what its notation joins, chiefly its signs: x² + y² = r² with signs holds
+every facing; 1 + s² = (c/a)² for one facing states what one read has. This re-reads R853 ("its laws need none"): a law
+needs no memory of steps taken, but is held when stated (§1, "A law needs no memory"); and R864's "free" stands as no
+computation and no time, not no holder. A reading (Claude's, R1332; Tom: "A unit circle only needs only one thumb",
+"Beyond one facing is a synthesis, a read does not synthesize.", "Some thing else is doing the synthesis, memory, or
+writes or some organizer.", "A price of paper or an equation is also a synthesis", "A geometric law is a synthesis",
+"Yes, add it and merge").
 
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
