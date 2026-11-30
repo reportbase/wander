@@ -564,7 +564,11 @@ measured reading most often gets wrong with every number right (DEN: the site's 
 neither: a synthesis of single-vantage reads, after them and from them, with nothing to do with write geometry. A read has a face; the world keeps it only as a write, which has lost the face
 it was read with, and writes, read again from new standpoints, give more writes (R1316). There is no write without a read first (R1317). Gravity is that cycle at its limit (R1318, RWC): each finite read-then-
 write cycle (Hamiltonian splitting) keeps momentum and angular momentum exactly at every step; the energy's band and the
-orbit's precession shrink as the step squared, and Newton's closed ellipse is the limit's. [exact: RWC]
+orbit's precession shrink as the step squared, and Newton's closed ellipse is the limit's. [exact: RWC] *Reads and
+Writes* takes the cycle as its central hypothesis (R1320): what happens in the world is focused reads and faceless
+writes in turn, continuous laws the cycle's limit. It is a hypothesis, predicting no new physics; its one handle on data
+is a bound on a tick, and its nearest precedent is Whitehead's process philosophy (*Reads and Writes*, "The central
+hypothesis").
 
 Gravity sorts by the same two tests, and its inverse square is light's in form (essay 33; *Reads and Writes* §7). The
 pull at a place is a fixed weight over directions times the matter met along each, its column. Through a plane that
