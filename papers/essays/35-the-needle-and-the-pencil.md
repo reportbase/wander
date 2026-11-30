@@ -165,6 +165,15 @@ The ways are not interchangeable. Joining facings gives the round but never a bu
 fold. None of this says what does the synthesizing (R1346): the essay names the way, not who takes it. What stands from
 §7 is that a read takes none of them: it keeps nothing and joins nothing.
 
+The read–write cycle is a way too, and perhaps the one under most of the others (R1348). It adds keeping: a read is
+recorded as a write and read again. Look down the table's last column and every entry that adds a step, a place, an
+edge or a count is something kept from one read for the next, so those ways are the cycle, differing in what each write
+keeps. The cycle reaches shapes: gravity read as a kick and written as a drift, taken in turn, traces an orbit, the
+closed ellipse its limit (RWC). But it never completes a count, so it closes a shape only as a limit; the round closed
+with its total is exact only on paper at the limit. That the others are its forms is a sorting by hand, not a test, and
+the part most likely to break it is the total in "facings joined". Who takes the cycle is still not said here; whether
+the world does is the series' central hypothesis.
+
 ## 9. Continuous or discrete, by the way it is held
 
 Is the universe continuous or discrete? The question is about the whole, and the whole is a synthesis, so the answer
