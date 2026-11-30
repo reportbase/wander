@@ -33,6 +33,80 @@ turn, a whole line and the classical statements keep π: the circle's 2π and π
 Gaussian's 2π, Euler's e^(iπ) = −1, the parsec, Basel's sum, Lindemann's theorem. π is written too where the
 DHV's own number is meant, both hemispheres at once.
 
+## The central hypothesis: the read–write cycle
+
+**Stated** (R1320; Tom: "This is read write cycle is very elegant, so much so that it might be engine of reality. Just a
+hypothesis."; then "record it, add to the papers as the central hypothesis and include the historical context and
+similar theories and how they are similar and different."). *What happens in the world is reads and writes in turn.* A
+read is specific: one standpoint, one pick, one focus, its heat over the hemisphere in front (R1319, §0). A write records
+that read, or does something because of it (R1316, R1317): a thing with a size, a change of state others can meet. Once
+made, a write has lost the face it was read with, so it joins every earlier write in one pool, none of them saying which
+read made it. The next read focuses within that pool, reading at its own pick the writes of many earlier reads at once,
+and writes in turn (R1065: a read reads the writes of another read of another write). A read narrows, from everything
+written to something read; a write widens, adding one more to what any read can meet. Continuous laws, where they hold,
+are this cycle at its limit, the cycle's finite steps the world's and the completed law the DHV's account (R807, R1239).
+**This is a hypothesis, the paper's central one, not a result and not a claim that anything is or is not real (R900).**
+
+**What already stands behind it.**
+- *Built:* the pool engine played from inside each ball (POL, ENG): each ball reads the others' directions and writes
+  its own contact at h + v = 1, and the game is the referee's to rounding (§1, "The engine, audited").
+- *Exact:* gravity as the cycle (RWC, §7): each body reads the pull at its place from the others' current writes and
+  writes a step; every finite cycle keeps momentum and angular momentum exactly, its energy in a band and its orbit's
+  precession shrinking as the step squared, Newton's closed ellipse the limit. One oscillator's cycle is an exact
+  rational turn, cos φ = 1 − (ωh)²/2. Read-then-write and write-then-read are one cycle seen a read apart, so no first
+  term is observable inside it. Classical as mathematics (Hamiltonian splitting; Ruth 1983); the sorting is ours.
+- *Expected, untested:* that natural processes sort the same way, their continuous dynamics reads and their discrete
+  results writes (R1062).
+
+**What it would take to fail.** The hypothesis predicts no new physics (R1229). Its one handle on data is a bound: if the
+world steps, a finite tick leaves its own leftover (in RWC a precession per orbit in the step squared); that limits a
+tick and finds none. It fails as an account wherever a write is found with no read behind it, or a read with no focus.
+Open: whether the cycle has a first read (R1317); what sets a tick, if there is one; whether the limit is ever reached
+or the continuum is only the account.
+
+**Historical context, and how it differs.** The picture is old; what is offered here is the sorting done exactly. Each
+of the following is cited from memory and is to be checked against its source.
+- *Heraclitus* (fragments, c. 500 BC): all is flux, the world an ever-living fire kindled and quenched in measures.
+  Similar: process before things. Different: no read, no standpoint, nothing kept as a write.
+- *Leibniz, Monadology* (1714): the world made of monads, each a perspective on the whole, mirroring it from its point of
+  view. Similar: every standpoint has its own view, and there is nothing over and above the views. Different: monads are
+  windowless, read nothing from one another and write nothing to one another; their agreement is pre-established. Here
+  every read meets the writes of others, and agreement is what the pool of writes gives.
+- *Whitehead, Process and Reality* (1929): the nearest. Actual occasions each take up ("prehend") the settled occasions
+  before them from their own standpoint, become themselves ("concrescence") and perish into data for later occasions
+  ("objective immortality"): "the many become one, and are increased by one". Similar: almost point for point, the focused
+  read, the write that loses its subjectivity and becomes a datum, the pool, the cycle. Different: Whitehead's occasions
+  feel, with a subjective form, and his scheme needs eternal objects and God's primordial nature to supply possibility;
+  here a read is the geometry of a standpoint and nothing more (no awareness, R1065), its stage the uniform turn with its
+  Cauchy heat, and the scale test sorts read from write. Whitehead gives no arithmetic; here the cycle is checked where it
+  can be (RWC).
+- *Peirce* (1890s): habits forming out of chance, laws as the world's acquired regularities. Similar: laws as what
+  repeated acts leave. Different: here a law is the limit of the cycle, not a habit grown.
+- *Zuse, Rechnender Raum* (1969); *Fredkin*; *Wolfram, A New Kind of Science* (2002): the world as a cellular automaton,
+  each cell updated from its neighbours' states. Similar: local rules on stored states, the next state written from what is
+  read. Different: one global tick and a grid held whole from no standpoint (the DHV's), and a cell reads its
+  neighbourhood with no facing and no focus; here every read has a standpoint and a pick, and nothing is held whole.
+  Wolfram's later hypergraph rewriting (2020) and its causal invariance sit close to RWC's finding that the order of read
+  and write is not observable from inside.
+- *Wheeler, "it from bit" and the participatory universe* (1983–1990): "no elementary phenomenon is a phenomenon until it
+  is a registered phenomenon". Similar: an act of registration makes a fact that others can then meet. Different: Wheeler's
+  acts are yes–no answers to quantum questions, bits; here a read is continuous with no unit and a write is a thing with a
+  size, and nothing quantum is claimed.
+- *Rovelli, relational quantum mechanics* (1996): facts are relative to systems, every system an observer of others.
+  Similar: every read is relative to its standpoint, and every thing reads. Different: it concerns quantum states and the
+  facts they settle; here the claim is geometric.
+- *Causal sets* (Bombelli, Lee, Meyer and Sorkin 1987; Rideout and Sorkin 2000, sequential growth): spacetime as discrete
+  elements born one at a time, each above some earlier ones, "order plus number equals geometry". Similar: a pool of
+  discrete events growing one at a time, order before metric. Different: no read and no focus; a new element is placed by
+  a random growth law, not by a standpoint's take of the pool.
+- *Gibson* (1979): the ambient optic array, the light at a point carrying the layout around it (§3). Similar: the read's
+  side, the hemisphere painted. Different: it is about perception, and says nothing of writes.
+
+What the series adds to these is not the cycle, which they have in many forms, but its sorting by a test: a read is what
+scaling the world leaves alone and a write what it moves; a read has a face and a focus, a write has neither; what only a
+completed account holds (π, e, a closed orbit) is neither. Where the cycle can be computed it has been, and it gives the
+classical result (R1229).
+
 ## Abstract
 
 A point seen from a standpoint can be written, in the dual hemispherical vantage's notation, ln(z/H) = ln(d/H) + iθ, with H the thumb held out
@@ -2081,7 +2155,11 @@ thing (Tom: "But the read is not for a specific objective, but for their complet
 discrete objects in visual frame"): its heat is one heat over the whole hemisphere in front of the standpoint (R700,
 R701), built about the look, the same whatever is there and however many things (R1107), and the many discrete things in
 view land in it together as paint, each at its own directions. Each of them has its own heat with no vantage; the read
-has one, with a vantage, and holds them all at once. The point picked is where the look falls, not a thing chosen.
+has one, with a vantage, and holds them all at once. The point picked is where the look falls, not a thing chosen. So a
+read is focused (R1319; Tom: "Reading neads to read some thing, it needs to be focused. You can't read everything, or
+nothing, you read something."): its something is the pick, where the heat is centred and the grain finest, while the heat
+still covers the hemisphere about it. A read of nothing would have no pick, a stage with no near or far; a read of
+everything would be both hemispheres from no standpoint, the DHV, which is no read.
 
 *A rock dropped from the hand: reading gravity's effects* (R1241; Tom: "we observe the affects of gravity. dropping a
 rock from your hand. where is read geometry in that", then "yes and merge"). What is observed is gravity's effects, never

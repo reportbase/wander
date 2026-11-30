@@ -722,6 +722,13 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   rational turn cos φ = 1 − (ωh)²/2; read-then-write and write-then-read conjugate (no first term seen inside); scale test
   passed. Run 1 C1 killed by my reasoning (whole periods), C3–C5 by my code; run 2 C1′ by its bound, C3′ by my sign. A pull
   is a read, not a look (R1183 narrowed). *Reads and Writes* §7, physics §6.4, essay 33 §19.
+  R1319 (30 Nov; Tom: "Reading neads to read some thing, it needs to be focused."; "Now that write is written, it can be
+  read along with all the other read's writes."): **a read is focused, a write records it and joins the faceless pool,
+  the next read focuses within the pool**; a body's read focused on its place, reading the pool there. R1320 (Tom: "it
+  might be engine of reality. Just a hypothesis.", "add to the papers as the central hypothesis"): **the read–write
+  cycle is *Reads and Writes*' central hypothesis**, stated before its abstract with what stands behind it, its one handle
+  (a bound on a tick) and its precedents compared (Whitehead the nearest). **Call it the central hypothesis, never a
+  result; claim no new physics.**
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
