@@ -17,8 +17,9 @@ writes; and an extent, a distance in thumbs, is had by two looks held together (
 record, `papers/physics.md`, and from the plans and runs it names; a new physics result goes into the record first and
 is carried out to this paper. Since 30 November (R1336) it carries R1325–R1334 where they touch physics: contact as a
 sum against the circle's squares (§10), the face that one standpoint cannot read (§10), a law as a synthesis and the
-continuous or discrete question by who holds the whole (§1.1). Since R1340 it names the organizer, whatever synthesizes
-reads (§1.1).*
+continuous or discrete question by who holds the whole (§1.1). Since R1340 it named the organizer; since R1350 (R1343–R1348
+carried in) it names instead the ways a sweep is synthesized into larger shapes (§1.1), the stage's order (the Cauchy, the
+inverse square, gravity; §6.1, §6.4), and a write's read in all directions (§6.1, §6.4).*
 
 ## Abstract
 
@@ -82,10 +83,13 @@ descriptions, not acts. π and e sit in no box of the table: pure ratios that sc
 they are how both hemispheres at once, completeness and no standpoint are put into numbers (*Reads and Writes* §1, §9).
 
 A law is a synthesis (*Reads and Writes* §9, R1332). It holds every case at once, and a read holds one facing and meets
-one member of it; what holds a law is an organizer, whatever synthesizes reads (R1338): a page, an equation written
-down, memory. An organizer keeps the reads it joins, so it writes; a read is never an organizer. It is not awareness, and
-a pull summed at a place is not one (§6.4); which physical things organize is open. So whether the world physics describes is continuous or discrete depends on the organizer that holds
-the whole (R1334). Held by a page at the limit, the number line whole, it is continuous: a count completed. Held by a read–write
+one member of it. A sweep is synthesized into larger shapes in various ways (R1346), each adding one thing the sweep
+lacks and reaching only some shapes: facings joined (the signs and a total; the round), a new trace (a second value), a
+new pivot (a step; a perturbation, as in triangulation), more pivots (places; a fold), silhouettes (the convex hull), a
+count of steps (a size). The read–write cycle is among them and perhaps the form of most, adding keeping and closing a
+shape only as a limit (R1348; RWC's orbit, §6.4). No statement is made about what does the synthesizing; a read takes
+none of the ways. So whether the world physics describes is continuous or discrete depends on the way the whole is held
+(R1334). Held by a page at the limit, the number line whole, it is continuous: a count completed. Held by a read–write
 cycle, it is discrete in what is written and continuous in each read, the two taking turns and never whole at once. No
 read can decide between them: past the corner a continuous read cannot tell discrete writes from a continuum, the
 ripple about 2e^(−2πH) [exact: CDW], and any test of the question is itself a read. This is a reading, a consequence of
@@ -533,6 +537,15 @@ precision; it is not this paper's to test. What the sort says is where it lives.
   b = d. Its slope on logarithmic axes at b = d is −1.637: −1 from the paint and −2/π from the directions.
 - **The dimension.** The cosine-weighted share sin^(D−1)θ is symmetric under the reciprocal only in three dimensions:
   D = 3 is singled out by Lambert's cosine, not by the turn, whose one-axis marginal is the Cauchy in every dimension.
+- **The stage, then the inverse square.** Spread evenly from a point and laid on a flat surface, directions land as the
+  D-dimensional Cauchy of scale d, ½·c_D·d/(d² + r²)^(D/2), its shares unmoved by scaling and its height c_D/(2d^(D−1)):
+  the inverse square only at D = 3, and only at D = 3 does the disc's cosine-weighted share keep its exchange and its half
+  at one radius [exact: ISD, D = 2–5]. So the Cauchy is the stage, the inverse square its height in space, and gravity
+  and light the inverse square carrying an amount (R1343, R1344; §6.4).
+- **A faceless take keeps the falloff and loses the corner.** Counted by plain solid angle with no face, a disc of angular
+  radius α takes (1 − cos α)/2 of the sky, still (a/d)²/4 far off: the inverse square survives, the exchange and the half
+  at one radius do not. The falloff belongs to every read, the corner to a face; a write, having no face, reads its place
+  in all directions this way, as a sum (R1345).
 - **1/d² needs distance; counts by flux are a read.** Scale every length by k with the paint fixed, and every solid angle,
   irradiance and flux is unchanged. So 1/d² compares standpoints with the source's size held fixed, and needs d as a
   ratio at least, an extent, from two standpoints a baseline apart or a kind carried in (a standard candle), and as an
@@ -583,6 +596,14 @@ Writes* takes the cycle as its central hypothesis (R1320): what happens in the w
 writes in turn, continuous laws the cycle's limit. It is a hypothesis, predicting no new physics; its one handle on data
 is a bound on a tick, and its nearest precedent is Whitehead's process philosophy (*Reads and Writes*, "The central
 hypothesis").
+
+The stage is the Cauchy, from one length turned, and a pull at its place meets it by the same step a look does: anything
+even over directions from a point lays the stage where it is met (R1343). In order of what each adds: the stage; the
+inverse square, its height in three dimensions (ISD, §6.1); gravity, the inverse square carrying a mass, a premise the
+geometry does not supply (CLM's equivalence), with light beside it carrying a luminosity (R1344). A pull is the
+faceless case: a write reads its place in all directions, sums them and keeps totals, so it keeps the inverse square and
+not the corner (R1345). And RWC's orbit is a synthesis in the sense of R1346: reads kept as writes build the ellipse,
+closed only in the limit (R1348). No new physics; ease of derivation persuades and is not evidence.
 
 Gravity sorts by the same two tests, and its inverse square is light's in form (essay 33; *Reads and Writes* §7). The
 pull at a place is a fixed weight over directions times the matter met along each, its column. Through a plane that
