@@ -15,7 +15,9 @@ continuous or discrete, moved by scaling or not: a read is continuous and unmove
 bounded thing with a size or an amount put down in a unit; a count is discrete and unmoved, a description laid over
 writes; and an extent, a distance in thumbs, is had by two looks held together (reading) or counted out (a count). Its physics comes from the working
 record, `papers/physics.md`, and from the plans and runs it names; a new physics result goes into the record first and
-is carried out to this paper.*
+is carried out to this paper. Since 30 November (R1336) it carries R1325–R1334 where they touch physics: contact as a
+sum against the circle's squares (§10), the face that one standpoint cannot read (§10), a law as a synthesis and the
+continuous or discrete question by who holds the whole (§1.1).*
 
 ## Abstract
 
@@ -77,6 +79,16 @@ acts the two properties are one: a discrete thing has a boundary, so a size, so 
 neither. Reading is the verb for the continuous and writing the verb for the discrete; a count and the number line are
 descriptions, not acts. π and e sit in no box of the table: pure ratios that scaling does not move and no count reaches,
 they are how both hemispheres at once, completeness and no standpoint are put into numbers (*Reads and Writes* §1, §9).
+
+A law is a synthesis (*Reads and Writes* §9, R1332). It holds every case at once, and a read holds one facing and meets
+one member of it; what holds a law is a page, an equation written down, memory, or something that organizes writes into
+reads, never a read. So whether the world physics describes is continuous or discrete depends on what holds the whole
+(R1334). Held by a page at the limit, the number line whole, it is continuous: a count completed. Held by a read–write
+cycle, it is discrete in what is written and continuous in each read, the two taking turns and never whole at once. No
+read can decide between them: past the corner a continuous read cannot tell discrete writes from a continuum, the
+ripple about 2e^(−2πH) [exact: CDW], and any test of the question is itself a read. This is a reading, a consequence of
+*Reads and Writes*' central hypothesis where the cycle holds the whole, and no claim about the world: whether space,
+time or matter is discrete is physics' question, settled, if at all, by measurement.
 
 This paper takes the line at its word and turns to physics. If physics is the writing, two questions follow. Which
 parts of a known physical result could have been read, from a standpoint, or placed, from several, before any amount
@@ -835,7 +847,12 @@ Each simulation here is checked against a referee that computes the known physic
   over the distance between centres, one unit, so shares with no bridge. Contact is h + v = 1, the sum cut of two
   standpoints' reads; equal balls touch at the corner. A cushion is a ball meeting its own mirror image, always at the
   corner. Played from inside, each ball in its own size, a game of pool equals the referee's to rounding, and scaling the
-  world moves no reading and no contact. The pair's product r_a·r_b/d² is shared and its ratio r_b/r_a owned (MRL's two
+  world moves no reading and no contact. Contact's sum and the circle's squares fill one 1 two ways (*Reads and Writes*
+§1, R1325): h + v = 1 adds two radii end to end along one line, two standpoints' reads; h² + v² = 1 adds one read's two
+perpendicular shares. They agree at the ends and part at the corner (½ and ½ against 1/√2 and 1/√2), and the sum needs no
+square root. In three dimensions whether two balls touch is still one sum on the one line of centres, with no third leg
+(R1326): the distance from Δx² + Δy² + Δz² is the frame's, the DHV's. Where the contact points, and what crosses it
+(friction, throw, spin), takes a leg a dimension. The pair's product r_a·r_b/d² is shared and its ratio r_b/r_a owned (MRL's two
   laws); the sum is contact. A contact multiplies an aim error (a slope) by s/(2r·√(1 − f²)), f the line's offset
   from the object's centre over 2r (the dual hemispherical vantage's s/(2r·cos φ)); for a full hit 1/(h + v) − 1 = 2^L − 1 with
   L = log₂(1/(h + v)), so each contact spends about the binary digits the pair started from touching: 1.5 to 2 a contact
@@ -872,7 +889,9 @@ Each simulation here is checked against a referee that computes the known physic
 - **Ranging is writing.** A lumpy moon crossing the view from one standpoint: with a range on each direction (the signal's round trip
   times its speed, an amount carried in) the face is recovered to 4%, and distance and speed to 0.25%. With directions
   alone the outline is free, the visual hull (Laurentini 1994), tight where an edge touched the moon, keeping none of the
-  face elsewhere, and unmoved when the world is scaled.
+  face elsewhere, and unmoved when the world is scaled. One standpoint cannot read its own reach: from one pivot every
+  direction reads alike whatever the distance along it, so the face, a perturbation of the round, is read only from a
+  new standpoint (a look kept, a write) with a new thumb, or by ranging (*Reads and Writes* §9, R1331).
 
 ## 11. Where the sort failed
 

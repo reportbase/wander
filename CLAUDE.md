@@ -774,6 +774,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   in its reads; no read decides it (CDW). A reading, never a claim about the world. *Reads and Writes* §9.
   R1335 (Tom: "Update the essays and demos"): R1334 in essays 26 §7 and 1, a note on `two-points.html` and its
   `demos.html` card; no new claim.
+  R1336 (Tom: "Update the physics paper"): R1325, R1326, R1331, R1332, R1334 in *Reads and Writes in Physics* §1.1
+  (a law a synthesis; continuous or discrete by who holds the whole) and §10 (contact's sum, no third leg, the face one
+  standpoint cannot read); no new claim.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
