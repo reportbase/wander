@@ -99,3 +99,24 @@ boundary. Placing every point takes two pivots in each arm: in the U, parallax n
 - **Q1 (c′).** The silhouette directions from the pivot at (20, 0) are measured as turns from that pivot's direction to
   the centre, which keeps the cut behind the pivot. They differ between τ = 0 and τ = 1 by more than 10⁻³ rad on at
   least one side. For τ = 0 the two half-angles are equal, ± arcsin(3/20), to 10⁻²⁰.
+
+### Run 2 (`runs/ptb/ptb.py --q1c`, output `runs/ptb/ptb-run2.txt`), 30 November: Q1 (c′) not killed
+
+Measured as turns from the pivot's line to the centre, the circle's silhouette sits at ± 0.15057, which is
+± arcsin(3/20) to 5·10⁻⁵¹. The perturbed shape's sits at −0.12840 and +0.14656. The two differ by up to 0.0222 rad,
+and the perturbed one is lopsided. A pivot outside reads the tangent lines free, and they move with the perturbation,
+but they give nothing of what lies between them.
+
+## Reading the runs
+
+R1331 holds as tested:
+- From the pivot a trace starts from, every star-shaped perturbation reads the same pairs; only the reaches, amounts,
+  carry it.
+- A second pivot crossing its pairs with the first's places every point, the perturbation's modes exact, in the
+  baseline b, the new thumb. The first thumb H₁ enters nothing, so stating the shape in H₁ needs b/H₁ carried in.
+- Rough: K directions hold the modes below K/2, and above that they fold in.
+- Folded: no pivot sees a fold whole. Two pivots can see everything, but placing it took four here, two in each arm.
+  Silhouettes from outside give the convex hull and leave the fold open.
+
+All of it is classical (triangulation, sampling, art galleries, visual hulls); the sorting by pivot, thumb and write is R1331's.
+"Rough at every scale" stays untested.

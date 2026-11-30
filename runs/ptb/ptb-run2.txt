@@ -1,0 +1,4 @@
+Q1 (one pivot cannot read its shortfall)
+  (a) readings from P1, worst difference over a0 in {ln3, ln300}, tau in {0,1,2}: 2.6728e-51
+  (b) reaches tau=0 vs tau=1 differ by up to 1.676 ; shape x7: reach ratio worst |r7/r - 7| = 4.2764e-50 ; readings moved 2.6728e-51
+  (c) exterior pivot at 20: silhouette directions (rad) tau=0 ['-0.1505682728', '0.1505682728'] tau=1 ['-0.1284023577', '0.1465616689'] differ by 0.022166 ; tau=0 against +-asin(3/20): 5.0114e-51
