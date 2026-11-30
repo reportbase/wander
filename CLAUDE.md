@@ -768,6 +768,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   thumb, one facing, and who synthesizes". **For new writing: never say a read synthesizes or holds a law.**
   R1333 (Tom: "Update the essays and demos"): R1331–R1332 in essays 26 §7, 2 §9 and 1, notes on `two-points.html`,
   `levels.html`, `one-read.html` and two `demos.html` cards; no new claim.
+  R1334 (Tom: "Depends on who the synthesizer is. If the synthsizer is a peice of paper, it's continuous, if it's some kind
+  of read write cycle, it's discrete.", "Yes, add it and merge"): **continuous or discrete depends on who synthesizes the
+  whole**: the paper at the limit continuous (a count completed), a read–write cycle discrete in its writes and continuous
+  in its reads; no read decides it (CDW). A reading, never a claim about the world. *Reads and Writes* §9.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
