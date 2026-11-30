@@ -761,6 +761,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   R1331 (Tom: "a pertibation requires a new pivot and  a new thumb", "Yes, add it and merge"): **refines R1329: the pivot
   cannot read a trace's shortfall; a perturbation is read from a new pivot, its reach a new thumb; one pivot describes
   what is star-shaped from it, in directions; folds need more pivots and a write.** *Reads and Writes* §9.
+  R1332 (Tom: "A unit circle only needs only one thumb"; "Beyond one facing is a synthesis, a read does not synthesize.";
+  "Some thing else is doing the synthesis, memory, or writes or some organizer."; "A geometric law is a synthesis"; "Yes,
+  add it and merge"): **the round costs one thumb; past one facing is a synthesis, never a read's; it is held by memory,
+  writes (paper, an equation) or an organizer; a geometric law is a synthesis across reads.** *Reads and Writes* §9 "One
+  thumb, one facing, and who synthesizes". **For new writing: never say a read synthesizes or holds a law.**
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
