@@ -3098,6 +3098,14 @@ computation and no time, not no holder. A reading (Claude's, R1332; Tom: "A unit
 writes or some organizer.", "A price of paper or an equation is also a synthesis", "A geometric law is a synthesis",
 "Yes, add it and merge").
 
+An organizer is whatever synthesizes reads (Tom, R1338). Memory, a page and an equation written down are organizers; so
+is whatever holds the DHV or a geometric law, which are an organizer's products. An organizer keeps the reads it joins,
+so it writes (R1317): synthesis needs a write, while a read keeps nothing and joins nothing, so a read is never an
+organizer. The two halves of the cycle meet here: an organizer takes reads in and holds them together as writes, and
+writes are read again (R1316). Whether the whole is continuous or discrete is the organizer's (R1334). An organizer is
+not awareness (reads never were, R1065), and a pull summed at a place is not an organizer (R1240). Which things in the
+world organize is open. (Tom: "An organizer is the thing that synthesize reads.", "Yes, add it and merge".)
+
 **Continuous or discrete, by who synthesizes.** Whether the universe is continuous or discrete is a question about the
 whole, and the whole is a synthesis (R1239), so the answer depends on what holds it (Tom). Held by a page, the paper at
 the limit (R808), it is continuous: a count completed, the number line whole, π and e (R646's writer's continuity). The
