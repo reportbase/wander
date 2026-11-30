@@ -795,6 +795,13 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   (atan2's cut), run 2 not. In *Reads and Writes* §9 after R1331. Essay 35,
   `papers/essays/35-the-needle-and-the-pencil.md`, *The needle and the pencil* (a pair of compasses): R1322–R1341 and
   PTB as one essay; README row ("thirty-five essays"), `essays.html` card, smoke count 35 (not run).
+  R1343 (30 Nov; Tom: "Is gravity a synthesis", "The basline might me cauchy actually", "The fact that can cauchy is so
+  easily derive from basic geometry persuades me of its fundamental importance, even gravity uses it.", "Yes, add it and
+  merge"): **the Cauchy is the stage, from one length turned; anything even over directions from a point lays it where
+  met, a pull included, so R1240's "different reasons" are one reason (evenness from a point), two plays.** The pull
+  itself is not a synthesis (a read at its place, a faceless sum); a law of gravity is, held by an organizer. Not ruled:
+  gravity as the ultimate synthesizer or the writes' baseline. *Reads and Writes* §7. **Say "gravity's take, laid on a
+  plane, has the stage's form", never that gravity "uses" the Cauchy; ease of derivation persuades, it is not evidence.**
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
