@@ -51,3 +51,33 @@ Kill: any clause outside its bound. Q1–Q3 are identities and can fail only by 
 ## Runs
 
 (below this line, written after the run)
+
+### Run 1 (`runs/isd/isd.py`, output `runs/isd/isd-run1.txt`), 30 November: nothing killed
+
+- **Q1 not killed.** At D = 2, 3, 4, 5 the mass of ½·c_D·d/(d² + r²)^(D/2) within R equals the share of the sphere's
+  directions with tan θ ≤ R/d, to 6.7·10⁻⁵², at R/d = 0.1, 1 and 10. Every total is ½ (to 1.3·10⁻⁵¹).
+- **Q2 not killed.** The height is c_D/(2d^(D−1)) (to 2.6·10⁻⁵⁴). Doubling d divides it by exactly 2, 4, 8 and 16. Scaling
+  the world by 7 and 10⁻³ moves no landing share (6.7·10⁻⁵²). It scales the height by k^(−(D−1)), with relative error
+  about 10⁻⁵¹ (the absolute 1.5·10⁻³⁹ is on a ratio of 10¹² at D = 5, k = 10⁻³).
+- **Q3 not killed.** At every D, half the landings have |x_i| ≤ d (to 0 printed digits off).
+- **Q4 not killed.** The radial median is d at D = 2 (45°) and √3·d at D = 3 (60°). At D = 4 it is 2.2644·d (66.17°),
+  inside the bound. Post hoc, at D = 5 it is 2.7002·d (69.68°).
+- **Q5 not killed.** The Lambert share is (1 + s²)^(−(D−1)/2), to 4·10⁻⁵¹. Far off, s^(D−1)·E → 1 at every D, so the
+  inverse square appears only at D = 3. Near, E → 1 at every D. E(1) is ½ only at D = 3; it is 0.7071, 0.3536 and ¼ at
+  D = 2, 4 and 5. E(s) + E(1/s) is 1 at every s only at D = 3. At D = 2 the sum peaks at √2 at s = 1; at D = 4 it dips to
+  2^(−1/2); at D = 5 it dips to ½.
+
+## Reading the run
+
+The proposed reading holds as tested.
+- **The stage is one family over D.** Uniform directions from a point land on a flat surface as the D-dimensional Cauchy
+  of scale d. Its shares are reads, unmoved by scaling. Its height c_D/(2d^(D−1)) is an amount per area.
+- **The inverse square is that height at D = 3,** and the far chart of the disc's share there.
+- **The corner belongs to the share, not to the falloff, and sorts by what is counted.**
+  - Per thumb (one coordinate's slope) the corner is at 1 in every dimension.
+  - In radius it is at d only in the plane.
+  - As a share of the cosine-weighted view (Lambert's), with its exchange E(s) + E(1/s) = 1 and its half at s = 1, it
+    belongs to space alone.
+- So space is where the inverse square, the Lambert share's exchange and its corner come together. That is why the
+  inverse square looks like a baseline in our world. As a law it is the D = 3 member of the stage's family, not prior
+  to it. All of it is classical (the Poisson kernel of the half-space, projected solid angle); the sorting is ours.
