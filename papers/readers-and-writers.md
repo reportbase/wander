@@ -2165,6 +2165,28 @@ compose (CRC). That they share it is the one premise both rest on, even over dir
 by a turn and once by a law of pull; it is not one density owned by both, and the stage's "same for a look and a pull"
 (R1195, R1234) is to be read so: the same form, different reasons. Nothing in the numbers changes.
 
+*One stage, from one length turned; and a pull at its place* (R1343; Tom: "Is gravity a synthesis"; "probably it's
+cleanest explanation, that ties it all together"; "The cauchy is the stage, the fact that it is used for such different
+phenomenon seems important"; "The fact that can cauchy is so easily derive from basic geometry persuades me of its
+fundamental importance, even gravity uses it."; "Yes, add it and merge"). The Cauchy is the stage, and it takes almost
+nothing to derive: one length turned evenly, its slope s landing with weight ds/(1 + s²), with no V, no unit and no
+amount (§0); the circle's own equation divided by its length (§1). Anything even over directions from a point lays the
+same stage where it is met (R1184), and a pull is such a thing: the inverse square is a mass even over directions (each
+direction its column, CLM), and that evenness met on a plane d away is the 2D Cauchy, times 2πGM the pull through the
+plane (GRV; R1300's one curve). So gravity's take, laid on a plane, has the stage's form by the same step a look does,
+and on that count the "different reasons" above are one reason at root, evenness from a point, with two plays on it: a
+look with no amount, a pull carrying one. The form appears on the plane; at the point the pull is a sum. That the
+Cauchy turns up under such different phenomena (a read, a pull, light from a source, a resonance's phase, diffusion's
+landings, an orbit's anomaly) is the spread of standpoints, each case even from its own point and met elsewhere; it is
+the stage only where that point and what is even can be named apart from the curve (R719), and it fixes the heat, never
+the payload (R1197). The pull itself is not a synthesis: a read at its place (R1318), its face the place rather than a
+direction (R1319), so it joins no facings and keeps nothing, a faceless sum; R1240 and R1338 stand. What is a synthesis
+is a law of gravity (Gauss's law, the inverse square, the field at every place at once, Newton's continuous motion as
+the cycle's limit, RWC), held by an organizer (R1332, R1338); whether that whole is continuous or discrete is the
+organizer's (R1334). Ease of derivation persuades; it is not evidence that the world is arranged by the stage, which
+stays the central hypothesis's question, and no new physics is claimed (R1229). A reading (Claude's wording, Tom's
+ruling).
+
 *A write's heat, from no point picked* (R1286; Tom: "Cauchy asks us to pick a point and the heat map builds out from
 there. So the first cauchy is shv by definitionb because we have a vantage or facing. A discrete object has heat map as
 well, but we can't pick a point on it, so it has no vantage, it must be a dhv."; then "Agreed, dhv is not actually
@@ -3071,7 +3093,13 @@ finest level resolved and the rest arriving only as paint. A curve written along
 TVF writes it) takes any closed shape with no pivot, but it is the walk counted, write geometry; it and a pivot's f(θ) are
 one curve in two charts exactly where the shape is star-shaped. The tools are classical; what the sorting adds is where a
 read runs out: at the first shape not star-shaped from it, set by the shape, not by distance or size. A reading (Claude's,
-R1331, case 3 the least tested; Tom: "Yes, add it and merge").
+R1331, case 3 the least tested; Tom: "Yes, add it and merge"). Tested in exact arithmetic (PTB, R1342): from one pivot the
+directions of every star-shaped perturbation read the same, to 3·10⁻⁵¹, the reaches alone carrying it; a second pivot's
+crossing places every point and every mode at r/b, b the baseline between the pivots (the new thumb), the first pivot's
+thumb entering nothing; K directions hold the modes below K/2 and fold the rest in; a U-shaped octagon is seen at most 70%
+from any one pivot inside it, whole from two, and placed whole (every point seen by two) only from four, while silhouettes
+from outside give its convex hull and leave the fold open. Classical throughout; run 1 lost one clause to my code (atan2's
+cut).
 
 **One thumb, one facing, and who synthesizes.** The round is the one shape that costs nothing past the thumb (R1332):
 one pivot, one thumb, traces joined end to start, four facings home at 4Ω, with no new pivot and no new thumb, since every
