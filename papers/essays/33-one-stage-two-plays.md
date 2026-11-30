@@ -3,7 +3,7 @@
 *The thirty-third of a series of essays on what can be known from where one stands. Draft, 24 November 2026; brought up
 to FCL's twelfth run on 25 November, and to ORB's orbit (§13) the same day; on 25 November too, bodies, motion and light's delay (§14, GDI, MVM, LDL, ACC and COS,
 `plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`, `plans/cos-plan.md`), and one premise for light and gravity (§15, CLM, LGS, LNS, `plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`); on 26 November, a read laid over a pull and a rock let go (§16, CRC, `plans/crc-plan.md`, `runs/crc/`). It writes up these tests and three earlier ones: GRV (`plans/grv-plan.md`, `runs/grv/`), the twelve runs
-of FCL (`plans/fcl-plan.md`, `runs/fcl/`) and ORB runs 2–8 (`plans/orb-plan.md`, `runs/orb/`). Every run but one had its predictions committed before it ran (the exception,
+of FCL (`plans/fcl-plan.md`, `runs/fcl/`) and ORB runs 2–8 (`plans/orb-plan.md`, `runs/orb/`). On 30 November §19 gained the stage's order, the Cauchy, then the inverse square, then gravity (ISD, `plans/isd-plan.md`, `runs/isd/`, R1343, R1344), and a write's read in all directions (R1345). Every run but one had its predictions committed before it ran (the exception,
 on measured data, is said in §11), and the kills are gathered in §17. Every number below is from those runs. It began as
 exploration and ends on one ruling (§18): a place with no facing is not a read. The pull is never called a
 read, and nothing here is new physics. The mathematics is classical throughout and is named where it is used; the sorting is the series' own,
@@ -611,9 +611,10 @@ It does not say what gravity is. Tom, the same day: "what is gravity specificaly
 Every formula here is Newton's or older, or the textbook lens equation taken as given. The size of the Einstein radius
 is general relativity's and was not tested.
 
-It does not say that the pull is a read. The series keeps that word for a standpoint facing one way, taking the first
+It does not say that the pull is a look. The series keeps that word for a standpoint facing one way, taking the first
 thing on each line, with no amount. A pull has none of those three. What the runs show is narrower: the weight over
-directions is shared.
+directions is shared. (Since 29 November a pull is counted a read, but never a look: a read whose face is its place
+rather than a direction, R1318, R1319; §19.)
 
 It does not say that anything in the world takes a pull with a facing. The faced take is a definition, made to test
 one sentence.
@@ -626,7 +627,7 @@ each joined to its opposite by subtracting.
 
 ## 19. What it changes
 
-For the series, nine things, each a reading.
+For the series, eleven things, each a reading.
 
 A read has a face, and a write has lost it (R1316; Tom, 29 November: "The natural world records it's reads as writes. A
 write has already been written. It's lost is face, writes are faceless, but writes organize into shv reads, which creates
@@ -662,6 +663,25 @@ hemispheres at once, summed at a place. So this is no new physics and no mechani
 observation and gravity: one geometric fact, used twice, with light and sound from a point as further uses. Tom
 narrowed the point on 24 November: "The cauchy provides new ways to think about gravity. Even small insights are
 valuable." A way of thinking about known gravity is what the runs give, and that is said plainly here.
+
+The stage comes first, and the steps after it each add one thing (R1343, R1344; Tom, 30 November: "The basline might me
+cauchy actually"; "So cauchy then inverse square law then gravity"). The Cauchy takes almost nothing: one length turned,
+no amount, no unit, any number of thumbs. That is why its turning up under so many plays is the spread of standpoints,
+not a coincidence. The inverse square is the stage's height in space. Uniform directions from a point land on a flat
+surface as the Cauchy of that dimension, and its height falls as 1/d^(D−1), checked exactly in two to five dimensions
+(ISD): it is the inverse square only at D = 3. Space is also the one dimension where a disc's share keeps its exchange
+and its half at one thumb, so in space the falloff and the corner come together, which is why the inverse square looks
+like a baseline. Gravity, like light, is the inverse square carrying an amount, mass with G, summed at a place. That last
+step is given, not derived: the geometry places gravity and does not explain it. Ease of derivation persuades; it is not
+evidence.
+
+And a write reads in all directions (R1345; Tom, 30 November: "A write has no face, so it reads in all directions."). A
+write has no face, so its read takes every direction at its place and adds them up, keeping only totals. That is a sum,
+not a synthesis, and not the dual vantage. What it keeps and what it loses can be said exactly. Counted by plain solid
+angle, a disc of angular radius α takes (1 − cos α)/2 of the sky, which far off still falls as (a/d)²/4: the inverse
+square survives with no face. What is lost is the corner. The exchange and the half at one thumb need a face's cosine
+weight, so the falloff belongs to every read and the corner only to one that faces. The plumb line is that again: it
+reads its place in all directions and shows only the sum, down.
 
 The heat and the paint come apart. Tom, 25 November: "classical does not distinguish the payload from the heat. We show
 that gravity is separate from the heat". The classical formula does have two factors, a weight over directions and the
@@ -739,4 +759,6 @@ front. That is why it can show which way is down.
   trans. C. H. Davis, 1857 (Book I, Arts. 8, 21, 29, opened); "Gudermannian – Kepler Equations of Planetary Motion",
   academia.edu/3832741 (abstract only). Tom, 25 November: "We would have to create a payload that gives the same results"; "Record your
   findings in the read write papers and essays for later confirmations."
-- SPN rulings cited: R890, R967, R1173, R1174–R1178, R1180–R1183, R1197–R1202.
+- `plans/isd-plan.md`, `runs/isd/` (run 1, nothing killed). Tom, 30 November: "The basline might me cauchy actually";
+  "So cauchy then inverse square law then gravity"; "A write has no face, so it reads in all directions."
+- SPN rulings cited: R890, R967, R1173, R1174–R1178, R1180–R1183, R1197–R1202, R1318, R1319, R1343–R1345.

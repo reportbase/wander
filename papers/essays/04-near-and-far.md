@@ -484,6 +484,16 @@ time is a read and a write in turn, each body reading the pull of the others' wr
 every finite step of that cycle keeps momentum and angular momentum exactly, and Newton's motion is its limit (RWC,
 exact; essay 33 §19).
 
+Near and far also say which dimension the inverse square belongs to. Spread evenly from a point and laid on a flat
+surface, directions land as the Cauchy of that dimension, its height falling as 1/d^(D−1): the inverse square only at
+D = 3, checked exactly from two to five dimensions (ISD, `../../plans/isd-plan.md`). Space is also the one dimension
+where the disc's share keeps its corner, the exchange and the half at d = a; elsewhere the far power changes and the
+corner goes. So the order is the stage first, the inverse square its height in space, and gravity the inverse square
+carrying an amount (R1343, R1344). And a read with no face, a write reading its place in all directions, keeps the
+inverse square and loses the corner: counted by plain solid angle the disc takes (1 − cos α)/2 of the sky, still
+(a/d)²/4 far off, with no complement and no half at one thumb. The falloff belongs to every read, the corner to a face
+(R1345; essay 33 §19).
+
 ---
 
 ## 14. What it comes to
