@@ -745,6 +745,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   contact's sum (collinear parts, two readers' readings) and the circle's squares (perpendicular legs, one read's shares)
   are one "fill the 1"**, agreeing at the ends, parting at the corner; the sum a sum in every dimension, no square root.
   *Reads and Writes* §1 "The sum for contact, the squares for the circle".
+  R1326 (Tom: "Does 3d collision require a third leg", "Yes, add it and merge"): **whether two balls touch, one sum on one
+  line in any dimension, no leg; where the contact points and what crosses it, a leg a dimension.** *Reads and Writes* §1.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
