@@ -7607,6 +7607,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   a look kept, a reach counted), "what is kept is a write" where the keeping may be private, R568's "reading and writing
   are the scale-invariant and the scale-variant", the older "writer" as an observer, headings and titles. The physics
   paper and the demos not swept.
+- **R1342** (30 Nov 2026; Tom: "R1331 and essay 36"): PTB (`plans/ptb-plan.md`, `runs/ptb/`), R1331 tested exactly,
+predictions first. One pivot cannot read a perturbation (its pairs the same for every star-shaped shape to 3·10⁻⁵¹, the
+reaches carrying it); a new pivot reads it, every point and mode placed in the baseline b (the new thumb), H₁ entering
+nothing, the world's scale moving nothing; rough shapes alias past K/2; a folded U is seen at most 0.70 from one pivot,
+whole from two (Chvátal), placed whole only from four (a baseline inside each fold), and its visual hull from 360 outside
+pivots is the convex hull (16.006, not 13). Run 1's Q1(c) killed by my code (atan2's cut), run 2's Q1(c′) not. In *Reads
+and Writes* §9 after R1331. Essay 35 (the next free number; Tom said 36), `papers/essays/35-the-needle-and-the-pencil.md`,
+*The needle and the pencil: two points, one thumb, and who holds the rest*, opening on a pair of compasses: R1322–R1341
+and PTB as one essay. No new claim beyond PTB.
 - **R1341** (30 Nov 2026; Tom: "Update the demos with the physics changes"): R1340's §1.1 in the "In physics" note of `one-read.html` and its `demos.html` card (a law held by an organizer, never a read; continuous or discrete the organizer's); `two-points.html` already had the organizer (R1339). Visible wording only.
 - **R1340** (30 Nov 2026; Tom: "Update the physics paper"): R1338 in *Reads and Writes in Physics* §1.1 (a law held by an organizer, whatever synthesizes reads; it keeps what it joins, so writes; a read never one; not awareness, not a pull; which physical things organize open; continuous or discrete the organizer's) and its revision line. No new claim.
 - **R1339** (30 Nov 2026; Tom: "Update the essays and demos"): R1338 in essays 26 §7 and 1, the note "One thumb, one facing" on `two-points.html` and its `demos.html` card. No new claim, no script changed.

@@ -787,6 +787,14 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   R1340 (Tom: "Update the physics paper"): R1338 in *Reads and Writes in Physics* §1.1 and its revision line; no new claim.
   R1341 (Tom: "Update the demos with the physics changes"): R1340's §1.1 in `one-read.html`'s "In physics" note and
   its `demos.html` card; visible wording only.
+  R1342 (30 Nov; Tom: "R1331 and essay 36", the essay numbered 35, the next free): PTB (`plans/ptb-plan.md` +
+  `runs/ptb/ptb.py`, exact at 50 digits, predictions first) tests R1331: one pivot's pairs the same for every star-shaped
+  perturbation (3·10⁻⁵¹), the reaches carrying it; a second pivot's crossing places every point and mode in the baseline,
+  the new thumb, H₁ entering nothing; aliasing past K/2; a U octagon seen at most 70% from one pivot, whole from two,
+  placed whole only from four, its visual hull the convex hull (16.006 against 13). Run 1's Q1(c) killed by my code
+  (atan2's cut), run 2 not. In *Reads and Writes* §9 after R1331. Essay 35,
+  `papers/essays/35-the-needle-and-the-pencil.md`, *The needle and the pencil* (a pair of compasses): R1322–R1341 and
+  PTB as one essay; README row ("thirty-five essays"), `essays.html` card, smoke count 35 (not run).
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
@@ -5353,7 +5361,7 @@ In short:
   6. **sphere.html:** the address is the same at any scale, the octant's area is π/2, and the body's bands are off far
      away and on close up.
   7. **demos.html:** every page it links to is there, and the flying page's "demos" button opens it; **essays.html:**
-     thirty-four essays, every page of the site it links to there. **explainers.html:** its links into the site answer.
+     thirty-five essays, every page of the site it links to there. **explainers.html:** its links into the site answer.
   8. **thin.html:** grains lit × brightest grain is the light caught, 1/v² everywhere; near full brightness, far one grain dimming 4× per doubling.
   9. **ladder.html:** parallax gives out by 30,000, width by 400,000, light reads past both (and gives out with photons counted).
   10. **sky.html:** the lit share within 0.01 of 1 − e^(−L/λ); always been, the whole sky lit.

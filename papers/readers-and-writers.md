@@ -3071,7 +3071,13 @@ finest level resolved and the rest arriving only as paint. A curve written along
 TVF writes it) takes any closed shape with no pivot, but it is the walk counted, write geometry; it and a pivot's f(θ) are
 one curve in two charts exactly where the shape is star-shaped. The tools are classical; what the sorting adds is where a
 read runs out: at the first shape not star-shaped from it, set by the shape, not by distance or size. A reading (Claude's,
-R1331, case 3 the least tested; Tom: "Yes, add it and merge").
+R1331, case 3 the least tested; Tom: "Yes, add it and merge"). Tested in exact arithmetic (PTB, R1342): from one pivot the
+directions of every star-shaped perturbation read the same, to 3·10⁻⁵¹, the reaches alone carrying it; a second pivot's
+crossing places every point and every mode at r/b, b the baseline between the pivots (the new thumb), the first pivot's
+thumb entering nothing; K directions hold the modes below K/2 and fold the rest in; a U-shaped octagon is seen at most 70%
+from any one pivot inside it, whole from two, and placed whole (every point seen by two) only from four, while silhouettes
+from outside give its convex hull and leave the fold open. Classical throughout; run 1 lost one clause to my code (atan2's
+cut).
 
 **One thumb, one facing, and who synthesizes.** The round is the one shape that costs nothing past the thumb (R1332):
 one pivot, one thumb, traces joined end to start, four facings home at 4Ω, with no new pivot and no new thumb, since every
