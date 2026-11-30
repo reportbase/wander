@@ -3024,6 +3024,18 @@ number in another measure. And in space the join is more than a count: turns in 
 facings in different planes do not, and a loop through them comes back turned (§8, the loop's leftover). That leftover is
 what the sphere's join adds beyond eight sweeps.
 
+**The two points' roles, the legs and the facings.** The two points do opposite work (R1324). The taken point is the
+pivot: it stays put through a sweep, carries no distance, and is where the read stands; taking a new one is parallax,
+which places things and needs the earlier look kept in a write. The picked point is the trace: it sets the thumb, as the
+hypotenuse (R1170), and with it the corner and the focus; picking a new one recentres the same stage and gives new
+directions, no place (R1167, R1168). With the thumb the hypotenuse, its legs are the shares h and v, and they set the
+range of every v and h relation one facing holds, from all of h to all of v, h² + v² = 1 (Tom, R1324): one facing is
+the legs. More facings close the shape (two the semicircle, four the circle, eight the sphere, above), but they do not
+raise the dimension: that is set by the number of legs (§7, "One thumb, two thumbs"). Four facings of h and v close the
+circle and stop there; the sphere takes a third leg, v₂, which makes each facing an octant, and eight facings of it. The
+legs set the dimension and the range of one facing; the facings close the shape within it. A reading, put together from
+the rulings named (Claude's, R1324; Tom: "Yes, add it and merge").
+
 **Two points, turned, and all of it.** Strip it to what it is: an extent is two points (Tom, R1131). By itself an
 extent has no geometry; the sweep and the extent together create it (Tom, R1130). Turn two points about one of them and
 the one is the pivot, 1/Ω, pointing, the other the trace, Ω, walking. Everything in this section and §3 follows from
