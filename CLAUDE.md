@@ -747,6 +747,12 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   *Reads and Writes* §1 "The sum for contact, the squares for the circle".
   R1326 (Tom: "Does 3d collision require a third leg", "Yes, add it and merge"): **whether two balls touch, one sum on one
   line in any dimension, no leg; where the contact points and what crosses it, a leg a dimension.** *Reads and Writes* §1.
+  R1327 (Tom: "Update the essays and demos"): R1322–R1326 in essays 26 §7 and 30 §10, notes on `two-points.html` and
+  `pool.html` and their `demos.html` cards; no new claim.
+  R1328 (Tom: "Same thumb new trace", "Yes, add it and merge"): **a second value is connected by the same thumb and a new
+  trace (pivot shared, the new trace from where the last ended); traces counted, never thumbs**; stopped partway s ⊕ a,
+  the read's; run to the horizon the facings' join, the DHV's; a pivot moved is a step, a count of thumbs. *Reads and
+  Writes* §9.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and

@@ -269,6 +269,12 @@ Multiply the readings themselves, not where they land, and the near field times 
 facing at all, the discrete, faceless value of one thumb (Tom, R1042). The −1 belongs to the landing points, which carry
 the turn; the readings, multiplied, carry none, as facing V and facing away from V at once leave none.
 
+So which is the read and which the write? Not Ω the write and 1/Ω the read. Both ends belong to the read: it has a
+face, and its one sweep has the pivot pointing (1/Ω) and the trace walking (Ω). The write has no face, and what has no
+face is what the two ends leave together, 1, one thumb (Tom, R1322). Put the other way round: the trace and the pivot
+are the read of the write's thumb (Tom, R1323). The thumb is the write, the faceless 1; read, it parts into two faced
+ends, and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω, which stays the read's limit.
+
 What, then, are e and π doing in e^(iπ)? They are the dual hemispherical vantage's way of writing the same quarter turn: π measures it as
 an angle on a circle drawn whole, where the landing goes halfway round, and e writes turning as a power. They arrive as a
 pair and cancel, and what is left is the −1 the thumb already had (discussion note item 20). From one vantage, with
@@ -277,6 +283,13 @@ one thumb, Euler's identity needs no circle, no angle, no π and no e: a horizon
 
 **Into the sphere.** Euler's formula takes all of this into the sphere, and nothing new comes in with it: it is still
 just H and V, with one more degree of freedom.
+
+The two points do different work (R1324). The point taken is the pivot: it stays put, carries no distance, and is where
+the read stands; take a new one and that is parallax. The point picked is the trace: it sets the thumb as the
+hypotenuse, and with it the corner; pick a new one and the same stage is recentred. With the thumb the hypotenuse, its
+legs h and v set every relation one facing holds, from all of h to all of v. More facings close the shape, two the
+semicircle, four the circle, eight the sphere, but they do not add a dimension; the legs do. Four facings of h and v
+close the circle and stop there; the sphere takes a third leg, v₂, and eight facings of it.
 
 The framing of this section is Tom's (SPN R1017, R1018, R1020–R1024, R1026, R1027, R1028, R1029, R1030, R1031, R1110, R1112, R1114), the wording mine. Older wordings in the series
 that give a facing "a half turn" (R233, R450, `facing.html`'s facing turning to 180°) predate it and are to be
