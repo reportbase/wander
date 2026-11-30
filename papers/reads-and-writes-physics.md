@@ -17,7 +17,8 @@ writes; and an extent, a distance in thumbs, is had by two looks held together (
 record, `papers/physics.md`, and from the plans and runs it names; a new physics result goes into the record first and
 is carried out to this paper. Since 30 November (R1336) it carries R1325–R1334 where they touch physics: contact as a
 sum against the circle's squares (§10), the face that one standpoint cannot read (§10), a law as a synthesis and the
-continuous or discrete question by who holds the whole (§1.1).*
+continuous or discrete question by who holds the whole (§1.1). Since R1340 it names the organizer, whatever synthesizes
+reads (§1.1).*
 
 ## Abstract
 
@@ -81,9 +82,10 @@ descriptions, not acts. π and e sit in no box of the table: pure ratios that sc
 they are how both hemispheres at once, completeness and no standpoint are put into numbers (*Reads and Writes* §1, §9).
 
 A law is a synthesis (*Reads and Writes* §9, R1332). It holds every case at once, and a read holds one facing and meets
-one member of it; what holds a law is a page, an equation written down, memory, or something that organizes writes into
-reads, never a read. So whether the world physics describes is continuous or discrete depends on what holds the whole
-(R1334). Held by a page at the limit, the number line whole, it is continuous: a count completed. Held by a read–write
+one member of it; what holds a law is an organizer, whatever synthesizes reads (R1338): a page, an equation written
+down, memory. An organizer keeps the reads it joins, so it writes; a read is never an organizer. It is not awareness, and
+a pull summed at a place is not one (§6.4); which physical things organize is open. So whether the world physics describes is continuous or discrete depends on the organizer that holds
+the whole (R1334). Held by a page at the limit, the number line whole, it is continuous: a count completed. Held by a read–write
 cycle, it is discrete in what is written and continuous in each read, the two taking turns and never whole at once. No
 read can decide between them: past the corner a continuous read cannot tell discrete writes from a continuum, the
 ripple about 2e^(−2πH) [exact: CDW], and any test of the question is itself a read. This is a reading, a consequence of
