@@ -821,6 +821,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   R1347 (30 Nov; Tom: "Update the essays and demos"): R1343–R1346 in essays 35 (§8 "Ways of synthesis"), 26 §7, 1, 33
   §18–§19 and 4 §13, README and `essays.html` cards 33 and 35, notes on `two-points.html`, `one-read.html`,
   `look-pull.html`, `thin.html` and their `demos.html` cards; no "organizer" left in essays or demos; no new claim.
+  R1348 (30 Nov; Tom: "Is it among the set of possible ways it could be done?", of the read–write cycle, "Yes, add it and
+  merge"): **the read–write cycle is among the ways of synthesis (it adds keeping); the ways adding a step, a place, an
+  edge or a count are its forms; it closes a shape only as a limit (RWC), the round with its total exact only on paper
+  at the limit.** No statement about what takes it; the world's taking it the central hypothesis. *Reads and Writes* §9.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and

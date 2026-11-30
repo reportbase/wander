@@ -3208,6 +3208,22 @@ sweep is synthesized into larger shapes and name the way, not who does it; and w
 "organizer" or "who synthesizes" (R1332, R1334, R1338), read the way of synthesis (a completed count against steps
 taken, for R1334). R1332's core stands: a read does not synthesize. A reading (Claude's wording, Tom's ruling).
 
+**The read–write cycle among the ways** (R1348; Tom: "The question than is the read write cycle another possible
+synthesis. Is it among the set of possible ways it could be done?", "Yes, add it and merge"). The read–write cycle is
+among the ways a sweep is synthesized into larger shapes: it adds keeping, a read recorded as a write and read again
+(R1316, R1317, R1319). It reaches shapes: RWC's kick (a read) and drift (a write), taken in turn, trace an orbit, each
+finite cycle keeping momentum exactly and the closed ellipse its limit. The ways in the table that add a step, a place,
+an edge or a count are forms of it, differing in what each write keeps: a new pivot keeps a step (R1324), more pivots
+keep places, silhouettes keep the edges of many reads together, a count keeps steps counted, facings joined keep the
+signs. It never completes a count, being discrete in its writes (R1334), so it closes a shape only as a limit: RWC's
+orbits miss closing by the step squared. A synthesis needing a completion, the round closed with its total (π,
+e^(iπ) = −1), is had exactly only at the limit, on paper. So the ways sort in two: those reached in finitely many steps
+(new traces, new pivots, more pivots, silhouettes, counts), and the round closed with its total. As R1346 requires, no
+statement is made about what takes the cycle; whether the world does is the central hypothesis's question (R1320). That
+the other ways are forms of the cycle is a sorting by hand, not a test: a check that could fail is to write each way out
+as reads and kept writes and look for any part that is neither, the total in "facings joined" the candidate. A reading
+(Claude's wording, Tom's ruling).
+
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,
