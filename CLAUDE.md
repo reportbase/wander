@@ -758,6 +758,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   direction it is only a partial sweep; facings not closing are holonomy.** *Reads and Writes* §9.
   R1330 (Tom: "Update the essays and demos"): R1328–R1329 in essay 26 §7, notes on `two-points.html` and `levels.html`
   and their `demos.html` cards; no new claim.
+  R1331 (Tom: "a pertibation requires a new pivot and  a new thumb", "Yes, add it and merge"): **refines R1329: the pivot
+  cannot read a trace's shortfall; a perturbation is read from a new pivot, its reach a new thumb; one pivot describes
+  what is star-shaped from it, in directions; folds need more pivots and a write.** *Reads and Writes* §9.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
