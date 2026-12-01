@@ -3341,6 +3341,18 @@ basis at 400 digits (a bound, not a proof). Its edge at each heading carries a r
 screen's units is a second length drawn on the read's chart, and the elliptic comes with it. One read holds genus 0; the
 link is Claude's reading. Run 1's search found a chance relation at 200 digits, run 2 nothing.
 
+*Two pivots, and which rule brings the elliptic* (TPG, R1376–R1377; `plans/tpg-plan.md`, `runs/tpg/`; Tom: "add it and
+merge"). The gardener's oval is two pivots held together by a kept length. With pivots one unit either side of a middle,
+four rules on a point's two distances r₁ and r₂ draw four curves. The ratio r₁/r₂, which scaling the world leaves alone,
+draws Apollonius's circle; found ray by ray from the rule, its length is 2π times a rational radius (8π/3 at ratio ½, 3π/2
+at ⅓). The sum (the string), the difference and the product, each moved by scaling, draw the ellipse, the hyperbola and
+Cassini's ovals; their lengths are related to no π, root or logarithm in the basis searched (300 digits, coefficients up to
+10¹²), the product's lemniscate exactly Γ(¼)²/√π, the lemniscatic kind. Only the rule that is a reading keeps the length
+element genus 0. What the line sorts is the length, not the curve: the ellipse and the lemniscate are themselves rational
+curves (a walk of slopes lands 511 rational points on the ellipse, none missing; Bernoulli's form satisfies the lemniscate
+exactly), and the areas do not follow it either (πab, and the lemniscate's exactly 2). Classical; the absences bounded, not
+proved; the sorting is Claude's reading. Nothing killed.
+
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,
