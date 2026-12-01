@@ -57,3 +57,26 @@ S1–S3 and the lemniscate's surface are classical; the Cassini surfaces' absenc
 not proved); S5's sorting is the reading.
 
 ## Runs
+
+### Run 1 (1 December; `runs/tps/tps.py`, output `runs/tps/tps-run1.txt`)
+
+Stopped at S4 by my code. Near the lemniscate's end cos 2θ rounded just below zero, its square root came out complex, and
+PSLQ could not take it, so S4 was never tested. Before that, S1–S3 came out as predicted, each relation holding at 600
+digits: the sphere 64π/9; the spheroids (96π + 200π·arcsin(3/5))/27 and (36π + 75π·arcsin(4/5))/32; the cap
+(1919π − 3600π·ln(10/9))/12500.
+
+### Run 2 (1 December; `runs/tps/tps2.py`, output `runs/tps/tps-run2.txt`)
+
+Run 1 again with the lemniscate's cos 2θ taken absolutely, the predictions unchanged. Nothing killed. 3 minutes 49 seconds.
+
+- **S1–S3 not killed**, as in run 1. The spheroid and cap quadratures meet their closed forms to 10⁻⁵⁰.
+- **S4 not killed.** The lemniscate's surface is 8π − 4π√2 = 4π(2 − √2) (holding at 600 digits), elementary where its length
+  was lemniscatic. The Cassini surfaces β² = 2 (20.81174151…) and β² = 4 (46.04606966…) are related to nothing in the
+  eleven-number basis, Γ(¼)²/√π included. The geometry matches the y·ds formula with its √(β⁴ − sin² 2θ) to 10⁻⁵⁰.
+- **S5 not killed.** In space the read/write line does not sort the areas. Spinning sends the sum's and the difference's
+  rims to genus 0 (π·arcsin and π·ln), so two of the three rules built from amounts give elementary surfaces. The product
+  stays elliptic except at the lemniscate, where the root is a perfect square. What decides is DEG's degree under the root,
+  as before. The ratio's place in TPG was a fact about lengths in the plane, not a rule.
+
+Classical (the spheroid's area; the lemniscate's surface). The Cassini surfaces' absences are bounded by the basis and the
+10¹² norm, not proved. The sorting is Claude's reading. Since R1379 it is in *Reads and Writes* §9.
