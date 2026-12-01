@@ -1,0 +1,19 @@
+{
+  "source": "J. C. de Oliveira, R. C. de F. Pinto, T. F. de Oliveira, C. de Souza, 'Solução Teórica para o Período do Pêndulo Simples Não-Linear e Aferição Experimental Utilizando o Arduino', Revista Brasileira de Física 4(3), e202411040301 (2024), Table 1. Zenodo 14197568, doi:10.5281/zenodo.14197568.",
+  "licence": "CC BY 4.0 (record); CC BY-ND 4.0 (PDF footer)",
+  "setup": "simple pendulum, l = 1.0000 +- 0.0005 m; angle read on a transparent protractor in front of the string; 30 timings of the first full oscillation per angle (Arduino, infrared gates); mean and population standard deviation given",
+  "stated_errors": {"time": "population sd over 30 timings per angle", "angle": "none stated", "length": "0.0005 m"},
+  "L_m": 1.0, "g_ms2": 9.786,
+  "angle_err_deg": 1.0,
+  "rows": [
+    {"theta0_deg": 10, "period_s": 2.00852273, "sd_s": 0.01330889, "n": 30},
+    {"theta0_deg": 20, "period_s": 2.01986510, "sd_s": 0.01051733, "n": 30},
+    {"theta0_deg": 30, "period_s": 2.04208618, "sd_s": 0.01335545, "n": 30},
+    {"theta0_deg": 40, "period_s": 2.06427503, "sd_s": 0.01266895, "n": 30},
+    {"theta0_deg": 50, "period_s": 2.10811305, "sd_s": 0.02425379, "n": 30},
+    {"theta0_deg": 60, "period_s": 2.13654842, "sd_s": 0.02613489, "n": 30},
+    {"theta0_deg": 70, "period_s": 2.19915236, "sd_s": 0.02734043, "n": 30},
+    {"theta0_deg": 80, "period_s": 2.25985208, "sd_s": 0.02176728, "n": 30},
+    {"theta0_deg": 90, "period_s": 2.32822630, "sd_s": 0.03256368, "n": 30}
+  ]
+}
