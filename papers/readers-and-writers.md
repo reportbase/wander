@@ -3217,8 +3217,9 @@ an edge or a count are forms of it, differing in what each write keeps: a new pi
 keep places, silhouettes keep the edges of many reads together, a count keeps steps counted, facings joined keep the
 signs. It never completes a count, being discrete in its writes (R1334), so it closes a shape only as a limit: RWC's
 orbits miss closing by the step squared. A synthesis needing a completion, the round closed with its total (π,
-e^(iπ) = −1), is had exactly only at the limit, on paper. So the ways sort in two: those reached in finitely many steps
-(new traces, new pivots, more pivots, silhouettes, counts), and the round closed with its total. As R1346 requires, no
+e^(iπ) = −1), is had exactly only at the limit, on paper. So the targets sort in two, not the ways (WOS, below): those
+reached in finitely many steps (whatever new traces, new pivots, more pivots, polygon silhouettes and counts give), and
+those needing the round's total. As R1346 requires, no
 statement is made about what takes the cycle; whether the world does is the central hypothesis's question (R1320). That
 the other ways are forms of the cycle is a sorting by hand, not a test: a check that could fail is to write each way out
 as reads and kept writes and look for any part that is neither, the total in "facings joined" the candidate. A reading
@@ -3237,6 +3238,22 @@ the share of n-th landings within one round's height of the start is (2/π)·ata
 the exchange s ↦ −1/s return every slope. Run 1's three kills were my set-up (a nested quadrature short of my bound,
 tolerances of one to three standard errors); run 2, the same claims done right, killed nothing. The mathematics is
 classical (Lévy; McCullagh 1996); the reading as the cycle is Claude's.
+
+*The test R1348 asked for* (WOS, R1359–R1360; `plans/wos-plan.md`, `runs/wos/`; Tom: "add it and merge"). Each way was
+written out in exact fractions as reads (slopes, composed by s ⊕ a), kept writes and counts, with a tally of every angle,
+trigonometric call, π, square root and limit it needed. A new trace (½ ⊕ ⅓ = 1), a new pivot (a point placed from two
+slopes and one step), more pivots (a U octagon, each corner hidden from some single pivot, placed whole and exactly from
+four), the silhouettes of a polygon (its hull from as many looks as it has edges), a count of steps (3 as 4 strides of
+7/10 and 2/7 of one) and the join of four facings (t ↦ (t + 1)/(1 − t) four times returns every t) all came out with
+every tally zero: each is a finite read–write cycle and nothing else. The parts that are neither appeared only where the
+target needs a completion. One is the round's total: no rational half-slope but 0 and 1 returns within 200 composed reads
+(Niven), and reads of half-slope 1/m pass the horizon at counts N with 2N/m above π (4, 16/5, 79/25, 1571/500). The other
+is the hull of a curved outline: n tangent looks at rational points of the circle give a rational area above π at every n,
+by 0.858 at n = 4 down to 1.8·10⁻⁴ at n = 256. Post hoc, the two completions are one number: the curved hull tends to the
+round's area, π, the total the facings need. So silhouettes are finite for a polygon and a limit for a curve; the split
+is by the target, finite or needing the round's total, and whichever way asks for that total meets it only as a limit.
+Runs 1–2 were killed by my code (the tally counted the `log` calls of the comparisons with π and of their printing); run 3
+killed nothing. A reading, Claude's.
 
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
