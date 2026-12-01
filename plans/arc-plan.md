@@ -54,3 +54,34 @@ A1 and A2's relation are classical identities, so a kill there would be my code.
 inside the stated basis would mean the third kind is not needed for these two curves.
 
 ## Runs
+
+### Run 1 (1 December; `runs/arc/arc.py`, output `runs/arc/arc-run1.txt`)
+
+A1 not killed. A2, A3, A4 and so A5 killed, by my code and my set-up.
+
+- **A1 not killed.** The circle's tangent polygon is rational at every n, the same rational from tangent subtraction and
+  from the vertices' distances, with no root and no call; 2π exceeded by 1.72 at 4 sides down to 3.5·10⁻⁴ at 256,
+  fourfold a doubling.
+- **A2 killed by my code.** The relation came out as predicted, L = √5 + ½·ln(2 + √5), and the shortfall fell exactly
+  fourfold a doubling. But the tally counted 2n − 1 calls a run: mpmath's own `math` calls while adding the roots' values
+  inside the tallied section (the same fault as WOS runs 1–2). The roots are counted correctly; their evaluation is a
+  check, not part of the construction. Also wrong in the letter: more chords than the middle one have rational length,
+  where 1 + (x₁ + x₂)² is a square (x₁ + x₂ = ±3/4 gives 5/4), so 6 roots at n = 8, not 7.
+- **A3, A4 killed by my set-up.** PSLQ found "relations" with coefficients near 10⁷ for both. Checked at 200 digits
+  afterwards they leave residuals of 3.7·10⁻⁶⁰ and 1.3·10⁻⁶⁰, where a true relation would leave about 10⁻¹⁹⁵: spurious.
+  Ten numbers at 80 digits admit chance relations near 10⁸, so my bound of 10¹⁰ was beyond what the precision supports.
+  The polygons behaved as predicted: the ellipse's above P = 9.68844822 by 2.31 at 4 sides down to 6.7·10⁻⁴ at 256, the
+  hyperbola's chords below Λ = 1.13209039 by 1.4·10⁻² down to 2.6·10⁻⁷, both fourfold a doubling. Two chords of the
+  hyperbola happened to be rational (n = 4, 32).
+
+## Run 2: predictions (committed before the run)
+
+The same claims, the two faults repaired.
+
+- The constructions keep each side as its squared length, a fraction, and count it as a root when that is not a square;
+  the values are summed outside the tallied section. Every tally zero.
+- PSLQ at 300 digits with coefficients up to 10¹² (ten numbers then admit chance relations only near 10³⁰). Any relation
+  found is checked at 600 digits; a relation is real only if it holds there to 10⁻⁵⁸⁰.
+- **A1′–A4′** as A1–A4 with those changes; A2′ predicts the relation [2, 0, −2, −1] again and no count of rational
+  chords. **A5′** as A5: killed if A1′ needs a root, if A2′'s relation is not found, or if a real relation is found for
+  A3′ or A4′.
