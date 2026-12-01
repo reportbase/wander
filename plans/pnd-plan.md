@@ -93,3 +93,24 @@ again, at the same 5.36·10⁻¹³⁸: mpmath's tanh-sinh reports its own error 
 
 N1‴ only: u = w², so the integrand 2w/√(4·(g/L)·sin(θ₀ − w²/2)·sin(w²/2)) on [0, √θ₀] is smooth; the four (L, g) agree to
 10⁻²⁵⁰ and R is within 10⁻²⁵⁰ of (2/π)·K.
+
+### Run 4 (1 December; `runs/pnd/pnd.py`, output `runs/pnd/pnd-run4.txt`)
+
+Nothing killed. N1‴ not killed: with u = w² the four (L, g) agree to 2.4·10⁻²⁷¹ and R meets (2/π)·K to 2.4·10⁻²⁷¹. The
+others as in runs 2 and 3.
+
+So, with every prediction standing:
+- The large swing's period over the small swing's is a reading, moved by no scaling of L or g, and set by the start
+  alone.
+- At three rational starts it is related to no π, logarithm or fraction in the basis (300 digits, 10¹²); at 90° it is
+  lemniscatic, ½·Γ(¼)²/π^(3/2). It is the elliptic, on one length turned.
+- It is 1/AGM(1, k′): one arithmetic mean a fraction, then roots at every step, the gap squaring, never closed. A count
+  of means completed, as SEC's Gauss–Kummer series was a count of fractions completed.
+- Its departure from the small swing is second order, ¼·k².
+
+So SEC's letter is killed: the elliptic is not only where a second length enters a curve. The swing's turn is held
+against time (the tick's count, T₀ its unit), and that is where it enters. Claude's narrowed reading, not ruled: the
+elliptic enters where something besides the turn's own measure is held against the turn, a second length (SEC) or a
+count of ticks (PND). Run 1 was killed by my basis (a dependent logarithm), my quadrature and my precision, runs 2–3 by my
+quadrature (tanh-sinh not converging past half the digits on a 1/√ end) and my loop. Classical throughout (Huygens,
+Legendre, Gauss, Chudnovsky); the placing is Claude's. Not in any paper.

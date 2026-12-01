@@ -859,6 +859,12 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   10⁻⁴¹; the final landing keeps only the sums (order lost), kept writes give each round back; a turn between rounds keeps
   the family, a Gaussian round breaks it; never closes, (2/π)·atan(1/n). Classical. R1357 (Tom: "add it and merge"):
   in *Reads and Writes* §9, the worked example under "The read–write cycle among the ways", where the heart was.
+  PND (`plans/pnd-plan.md` + `runs/pnd/pnd.py`, 1 Dec; SPN R1367; Tom: "yes"): the large swing, a test that could kill
+  SEC's letter. The period ratio (2/π)·K(k²), k = sin(θ₀/2), a reading (L, g moving nothing); at k = 3/5, 5/13, 8/17 no
+  relation (300 digits, 10¹²), at 90° ½·Γ(¼)²/π^(3/2); 1/AGM(1, k′), never closed; departure ¼k². SEC's letter killed:
+  the elliptic appears on one length turned once the turn is held against ticks. Runs 1–3 killed by my basis (a dependent
+  logarithm), quadrature (tanh-sinh stalls at half the digits on a 1/√ end: substitute u = w²) and loop; run 4 nothing.
+  Not in any paper.
   SEC (`plans/sec-plan.md` + `runs/sec/sec.py`, 1 Dec; SPN R1365; Tom: "yes"): where ARC's elliptic completion comes from.
   Nothing killed: c = 1 gives 2π; c = 1/2, 1/3, 2/3, 9/10 related to no π, root or log (300 digits, 10¹²); the departure
   (P − π(1 + c)) ~ (π/8)(1 − c)²; the elliptic π(1 + c) times Gauss–Kummer's series of fractions in h; xy = 1's exchange
