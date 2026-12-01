@@ -84,4 +84,4 @@ Post hoc, not predicted: the hyperbola's area is a reading (unmoved by scaling, 
 the circle's angle is a reading of the turn. The two completions are the totals of the read's two charts, the turn's
 and the scale's, which is where π and e sit in *Reads and Writes* §5 ("π with the direction, e with the distance").
 P1, P2 and P3's identities are classical (Archimedes, Simpson, Saint-Vincent, Lindemann). The sorting is Claude's
-reading and is not ruled; nothing has gone into a paper.
+reading and is not ruled. Since R1362 it is in *Reads and Writes* §9.

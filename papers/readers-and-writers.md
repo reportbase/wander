@@ -3255,6 +3255,18 @@ is by the target, finite or needing the round's total, and whichever way asks fo
 Runs 1–2 were killed by my code (the tally counted the `log` calls of the comparisons with π and of their printing); run 3
 killed nothing. A reading, Claude's.
 
+*Is the completion π, or only a limit?* (CPL, R1361–R1362; `plans/cpl-plan.md`, `runs/cpl/`; Tom: "add it and merge").
+Three curved targets were read the same way, in exact fractions, every tally zero. An ellipse's tangent hull is exactly ab
+times the circle's from the same rational points, so its limit is π again. A parabolic segment is a limit for Archimedes'
+exhaustion (short by exactly 4/3·4⁻ᵏ) and for its tangent hull (over by exactly 2/(3n²)), yet Simpson's rule on three
+reads gives its 4/3 exactly: a law in place of the limit (R864). The area under xy = 1 from 1 to 2 is bracketed by
+rational chords above and rational tangents below at every n, and no finite rule reaches it: it is ln 2. That area is
+the same, exactly, on [a, 2a] for every a, so it is a reading, unmoved by scaling, as the turn's share is. So the part
+that is neither read nor kept write is a completion whose value no fraction is, and there are at least two: π for the turn
+and the logarithm for the scale, the totals of the read's two charts ("π with the direction, e with the distance", §5).
+A curve whose total is a fraction needs none. Classical throughout (Archimedes, Simpson, Saint-Vincent, Lindemann); the
+sorting is Claude's.
+
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,

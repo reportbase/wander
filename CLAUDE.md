@@ -862,7 +862,7 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   CPL (`plans/cpl-plan.md` + `runs/cpl/cpl.py`, 1 Dec; SPN R1361; Tom: "yes"): is WOS's completion π or only a limit? Exact,
   nothing killed, tallies zero: the ellipse's hull ab times the circle's (π again); the parabola a limit by exhaustion and
   tangents, exact by Simpson on three reads (a law in place of the limit); the hyperbola's area a reading, never reached
-  (ln 2). The part that is neither is a transcendental completion, π for the turn and the logarithm for the scale. Not in any paper.
+  (ln 2). The part that is neither is a transcendental completion, π for the turn and the logarithm for the scale. R1362 (Tom: "add it and merge."): in *Reads and Writes* §9 after WOS.
   WOS (`plans/wos-plan.md` + `runs/wos/`, 1 Dec; SPN R1359; Tom: "yes"): each way of synthesis written as reads, kept
   writes and counts in exact fractions, every angle, π, root or limit tallied. Runs 1–2's W4, W6, W7 killed by my code
   (mpmath's `log` in the π checks tallied); run 3 nothing killed, every tally zero: new trace, new pivot, more pivots,
