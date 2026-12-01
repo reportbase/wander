@@ -3288,9 +3288,22 @@ no π, root or logarithm in the bases searched (300 digits, coefficients up to 1
 times the Gauss–Kummer series, every term a fraction in h = ((1 − c)/(1 + c))², and no finite count of its terms closes
 it: a completion again, of a count of fractions. On xy = 1 the exchange holds (its arc on [1/2, 1] equals its arc on
 [1, 2]), and the unit hyperbola's arc to the rational point (5/4, 3/4) is related to nothing in its basis. So the
-elliptic completion appears where a second length enters, a stretch or the boost's sign, and never on the one length
-turned. The identities are classical (Legendre, Gauss, Kummer, Ivory, Liouville, Schneider); the absence of a relation
+elliptic completion appears where a second length enters, a stretch or the boost's sign, and never on the curve the one
+length traces (but see the swing, next). The identities are classical (Legendre, Gauss, Kummer, Ivory, Liouville, Schneider); the absence of a relation
 is bounded by the search, not proved; the placing is Claude's reading. Nothing killed.
+
+*The swing, where it enters on one length* (PND, R1367–R1368; `plans/pnd-plan.md`, `runs/pnd/`; Tom: "add it and
+merge"). A pendulum on a large swing is one length turned, with no second length drawn, and its period over the small
+swing's is (2/π)·K(k²), k = sin(θ₀/2). That ratio is a reading: scaling the length, the pull or both moves it not at all,
+and it is set by the start alone. At the rational starts k = 3/5, 5/13, 8/17 it is related to no π, logarithm or
+fraction in the basis searched (300 digits, coefficients up to 10¹²); at 90° it is lemniscatic, ½·Γ(¼)²/π^(3/2). It is
+1/AGM(1, k′), Gauss's mean of two lengths taken again and again, one arithmetic mean a fraction and then roots at every
+step, the gap squaring and never closed: a count of means completed. Its departure from the small swing is ¼·k², second
+order again. So SEC's sentence holds only of the curve: the elliptic appears on the one length turned once the turn is
+held against time, the swing's angle against the tick. Claude's reading, not ruled: the elliptic enters wherever
+something besides the turn's own measure is held against the turn, a second length or a count of ticks. Runs 1–3 were
+killed by my basis, quadrature, precision and loop; run 4 killed nothing. Classical (Huygens, Legendre, Gauss,
+Chudnovsky).
 
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
