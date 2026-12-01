@@ -865,6 +865,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   10⁻⁴¹; the final landing keeps only the sums (order lost), kept writes give each round back; a turn between rounds keeps
   the family, a Gaussian round breaks it; never closes, (2/π)·atan(1/n). Classical. R1357 (Tom: "add it and merge"):
   in *Reads and Writes* §9, the worked example under "The read–write cycle among the ways", where the heart was.
+  TPG (`plans/tpg-plan.md` + `runs/tpg/tpg.py`, 1 Dec; SPN R1376; Tom: "yes and proceed"): two pivots, four rules on r₁, r₂,
+  exact, nothing killed: the ratio (unmoved by scaling) Apollonius's circle, length 2π·radius; the sum, the difference and
+  the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
+  genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. Not in any paper.
   R1375 (1 Dec; Tom: "yes"): essay 36, `papers/essays/36-what-a-count-cannot-finish.md`, *What a count cannot finish*
   (a gardener's oval): WOS–RGZ as one essay, no new claim; README row ("thirty-six essays"), `essays.html` card, smoke
   count 36 (not run).
