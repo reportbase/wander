@@ -3353,6 +3353,17 @@ curves (a walk of slopes lands 511 rational points on the ellipse, none missing;
 exactly), and the areas do not follow it either (πab, and the lemniscate's exactly 2). Classical; the absences bounded, not
 proved; the sorting is Claude's reading. Nothing killed.
 
+*And in space, where the line stops* (TPS, R1378–R1379; `plans/tps-plan.md`, `runs/tps/`; Tom: "add it and merge"). The same
+four rules, each curve spun about the line through the pivots, give surfaces of area 2π∫ y ds, and there the line does not
+hold. The ratio's sphere is 64π/9. The sum's spheroids are (96π + 200π·arcsin(3/5))/27 and (36π + 75π·arcsin(4/5))/32, and
+the difference's cap (1919π − 3600π·ln(10/9))/12500: elementary, though their rims were elliptic, because for a conic y·ds
+has only a quadratic under its root. The product's lemniscate surface is 4π(2 − √2), elementary where its length was
+lemniscatic (the root a perfect square). The other Cassini surfaces are related to nothing in the basis searched (300
+digits, coefficients up to 10¹², Γ(¼)²/√π included). So in space two of the three rules built from amounts give elementary
+areas, and what decides is still the degree under the root (DEG). The ratio's place in the plane was a fact about lengths,
+not a law that writes bring the elliptic. Classical; the absences bounded; the sorting Claude's. Run 1 was stopped by my
+code (a cosine rounded below zero at the lemniscate's end); run 2 killed nothing.
+
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,

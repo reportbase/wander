@@ -1,0 +1,33 @@
+S1 the ratio
+sphere (q = 1/2), area: 22.3402144255274185846232418367
+   relation: -9*X + 64*pi = 0
+   at 600 digits the relation leaves 0.0
+
+S2 the sum
+spheroid a = 5/3, b = 4/3, area: 26.1450579976664391310435367255
+   relation: 27*X + -96*pi + -200*pi*asin(3/5) = 0
+   at 600 digits the relation leaves 0.0
+spheroid a = 5/4, b = 3/4, area: 10.3620663710294801616808727108
+   relation: -32*X + 36*pi + 75*pi*asin(4/5) = 0
+   at 600 digits the relation leaves 3.5675e-599
+
+S3 the difference
+cap a = 3/5, b = 4/5 to u = 109/100, area: 0.386969355452015924957532262005
+   relation: -12500*X + 1919*pi + -3600*pi*ln2 + 7200*pi*ln3 + -3600*pi*ln5 = 0
+   at 600 digits the relation leaves 0.0
+
+S4 the product
+lemniscate surface (beta = 1), area: 7.36120947608488091963762310599
+   relation: -1*X + 8*pi + -4*pi*sqrt2 = 0
+   at 600 digits the relation leaves 0.0
+Cassini beta^2 = 2, area: 20.8117415197924651408902552523
+   no relation in the basis (coefficients up to 1e12, 300 digits)
+Cassini beta^2 = 4, area: 46.0460696665169600459240600748
+   no relation in the basis (coefficients up to 1e12, 300 digits)
+
+the closed forms, for comparison (50 digits)
+  spheroid 5/3: 4.2764e-50
+  cap: -6.6819e-52
+  lemniscate: -2.1382e-50
+  Cassini beta^4 = 4: geometry minus formula 0.0
+  Cassini beta^4 = 16: geometry minus formula -8.5528e-50

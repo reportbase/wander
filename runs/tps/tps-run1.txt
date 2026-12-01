@@ -1,0 +1,40 @@
+
+real	2m41.646s
+user	2m39.886s
+sys	0m0.075s
+S1 the ratio
+sphere (q = 1/2), area: 22.3402144255274185846232418367
+   relation: -9*X + 64*pi = 0
+   at 600 digits the relation leaves 0.0
+
+S2 the sum
+spheroid a = 5/3, b = 4/3, area: 26.1450579976664391310435367255
+   relation: 27*X + -96*pi + -200*pi*asin(3/5) = 0
+   at 600 digits the relation leaves 0.0
+spheroid a = 5/4, b = 3/4, area: 10.3620663710294801616808727108
+   relation: -32*X + 36*pi + 75*pi*asin(4/5) = 0
+   at 600 digits the relation leaves 3.5675e-599
+
+S3 the difference
+cap a = 3/5, b = 4/5 to u = 109/100, area: 0.386969355452015924957532262005
+   relation: -12500*X + 1919*pi + -3600*pi*ln2 + 7200*pi*ln3 + -3600*pi*ln5 = 0
+   at 600 digits the relation leaves 0.0
+
+S4 the product
+Traceback (most recent call last):
+  File "/home/user/wander/runs/tps/tps.py", line 67, in <module>
+    check('lemniscate surface (beta = 1), area', lemniscate, ['pi', 'pi*sqrt2'], lambda: [mp.pi, mp.pi*mp.sqrt(2)])
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/wander/runs/tps/tps.py", line 45, in check
+    rel = mp.pslq([X] + basisf(), maxcoeff=10**12, maxsteps=10**6)
+  File "/usr/local/lib/python3.13/site-packages/mpmath/identification.py", line 164, in pslq
+    x = [None] + [ctx.to_fixed(ctx.mpf(xk), prec) for xk in x]
+                               ~~~~~~~^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/ctx_mp_python.py", line 79, in __new__
+    v._mpf_ = mpf_pos(cls.mpf_convert_arg(val, prec, rounding), prec, rounding)
+                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/ctx_mp_python.py", line 98, in mpf_convert_arg
+    raise TypeError("cannot create mpf from " + repr(x))
+TypeError: cannot create mpf from mpc(real='7.3612094760848809196376231059932482791188684374980856754579743106367920778917763467229708636778755944035438413653432877193123628030221478843014898263301888464851575425919980363906625125783655509324436375207176104431659277593713750323678539230338909753847810580479346381186336661205595627466983641948716', imag='0.0')
+
+[exited with code 0]
