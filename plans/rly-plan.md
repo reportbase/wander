@@ -140,4 +140,4 @@ Nothing killed.
     largest CDF gap;
   - it never closes: the share near the start falls as (2/π)·atan(1/n).
 
-Classical throughout (Lévy; McCullagh 1996); the reading is Claude's and is not ruled. Nothing has gone into a paper.
+Classical throughout (Lévy; McCullagh 1996); the reading is Claude's and is not ruled. Since R1357 it is in *Reads and Writes* §9.
