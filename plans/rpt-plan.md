@@ -42,3 +42,37 @@ arc's root); genus 1, y² = 1 − x⁴ (the lemniscate's), y² = x³ − x, y² 
 
 R1–R4 are classical (Diophantus, Mordell, Néron–Tate, Faltings, the known ranks), so a kill there would be my code; R5's
 link between the slope walk and DEG's completions is the reading.
+
+## Runs
+
+### Run 1 (1 December; `runs/rpt/rpt.py`, output `runs/rpt/rpt-run1.txt`)
+
+Nothing killed. Exact integers and fractions throughout.
+
+- **R1 not killed.** On each conic every rational slope p/q with |p|, q ≤ 40 gives a rational point, but for the poles:
+  - circle: 1,959 of 1,959;
+  - hyperbola: 1,957 (poles ±1);
+  - conic: 1,957 (poles ±2).
+
+  The search finds 159, 323, 635 points (circle), 158, 322, 634 (hyperbola) and 183, 365, 731 (conic) at N = 250, 500,
+  1000. The log-log slopes are 0.999, 1.002, 0.999.
+- **R2 not killed.** At every N the search finds only these, nothing more:
+  - y² = 1 − x⁴ and y² = x³ − x: x ∈ {0, ±1};
+  - y² = x³ − 2: {3, 129/100}, P and 2P.
+
+  Of 1,959 slopes through (3, 5), one meets the curve again rationally (0.05%). By R2's own arithmetic it is the
+  tangent, 27/10, the one that gives 2P.
+- **R3 not killed.** The digits of x(nP) on y² = x³ − 2 are 1, 3, 6, 10, 15, 21, 29, 38, 48, 59, 71, 85, about 0.59·n².
+  The ratio at 12 over 6 is 4.05.
+- **R4 not killed.** On y² = x⁵ − x + 1 the search finds the same five x at every N: −1, 0, 1, 7/9, 8.
+- **R5 not killed.** The reach of a slope walk depends on the genus:
+  - genus 0: a walk from one point reaches every rational point, in proportion to the height allowed;
+  - genus 1: a finitely generated group whose heights grow as n², found the same at every N (and only the tangent among
+    1,959 slopes leads anywhere);
+  - genus 2: a finite list.
+
+  So the read's half-slope fills exactly the curves whose completions are elementary (DEG's degree ≤ 2). The elliptic
+  and beyond are reached by no walk of slopes, only by a completion.
+
+Classical (Diophantus, Mordell, Néron–Tate, Faltings, Fermat's right-triangle theorem). The searches are bounded at
+N = 1000, not proved. The link to the read's half-slope and to DEG's completions is Claude's reading. Not in any paper.
