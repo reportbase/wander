@@ -1,0 +1,22 @@
+source: J. C. de Oliveira, R. C. de F. Pinto, T. F. de Oliveira, C. de Souza, 'Solução Teórica para o Período do Pêndulo Simples Não-Linear e Aferição Experimental Util
+rows: 9  amplitudes 10 to 90 deg;  angle error used 1.0 deg
+
+E elliptic: T0 = 2.00283 s, chi2 = 22.68 on 8 dof, chi2/dof = 2.84
+   pulls: +0.74 +0.68 +1.29 -0.33 +0.92 -1.82 -1.02 -2.10 -3.21
+
+Q first correction: T0 = 2.01221 s, chi2 = 157.28 on 8 dof, chi2/dof = 19.66
+   pulls: -2.95 -3.08 -1.16 -1.86 +1.09 -0.23 +3.31 +6.78 +8.73
+
+C constant: T0 = 2.06961 s, chi2 = 6565.53 on 8 dof, chi2/dof = 820.69
+   pulls: -25.14 -25.91 -11.29 -2.31 +8.70 +14.03 +25.95 +47.87 +43.50
+
+S three-term series (post hoc reference): T0 = 2.00454 s, chi2 = 4.51 on 8 dof, chi2/dof = 0.56
+   pulls: +0.06 -0.02 +0.80 -0.70 +0.85 -1.60 -0.10 +0.02 +0.29
+
+E+delta: delta = +2.820 deg (1-sigma +2.060 to +3.575), T0 = 2.00905 s, chi2 = 9.58 on 7 dof
+   pulls: -1.00 -0.23 +1.36 +0.27 +1.77 -0.76 +0.32 -0.47 -1.60
+
+Delta chi2: Q - E = 134.59,  C - E = 6542.85
+P4: 2 pi sqrt(L/g) = 2.00853 s against fitted T0 2.00283 s
+
+scale test: R depends on theta0 alone; scaling L and g together or apart moves no R (by construction).

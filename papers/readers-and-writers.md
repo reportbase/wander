@@ -3304,6 +3304,26 @@ held against time, the swing's angle against the tick (what decides, DEG, next).
 killed by my basis, quadrature, precision and loop; run 4 killed nothing. Classical (Huygens, Legendre, Gauss,
 Chudnovsky).
 
+*And on a measured pendulum* (PDM, R1381–R1383; `plans/pdm-plan.md`, `runs/pdm/`; Tom: "pendulum", "Video", "add it and
+merge"). The ratio meets measurement:
+- **Angles read by eye fail.** Two open tables of periods against a release angle read by eye (Oliveira et al. 2024,
+  read before the plan and so reported after the fact; Oliveira and Rodrigues 2023, found blind) both fall short of the
+  ratio at wide swings, as though each angle were read 3–7° too high. Run 1's predictions were killed in their letter,
+  but by the apparatus: these tables do not test the ratio, because the one number it depends on, the start, is what
+  they measure worst.
+- **One instrument for both passes.** Run 2's predictions were committed before any recording was chosen. Its
+  recording read the angle and the time with one instrument: an encoder 1,000 times a second on a pendulum arm decaying
+  from 149° (Kaheman et al. 2022, Zenodo 6633719). Over 190 half-swings from 135° to 2°, the ratio fits with one free
+  scale and no length or pull: its residuals are 0.77 of the timing noise, and it holds to about 0.1% in every 15° band.
+  At 135° the swing takes 1.53 times the small swing's time. The first correction alone misses by 9 times the noise,
+  the series cut after three terms by 5, and the angle needs no offset (−0.28°).
+- **Small departures, untested:** 0.2% short below 15°, where the bearing's friction takes up to 12% of a half-swing's
+  amplitude; up to 0.15% long above 120°.
+
+So the reading R holds on a real swing: (2/π)·K(k²), the elliptic completion on one length held against the tick,
+measured to a tenth of a percent. The first test of the completions to meet data. Classical (Legendre's period and the
+physical pendulum's same law); the reading's framing is the series'.
+
 *What decides: the degree under the root* (DEG, R1369–R1370; `plans/deg-plan.md`, `runs/deg/`; Tom: "add it and
 merge"). "A second length or ticks held against the turn" is not the cut. A steady turn held against ticks gives π,
 and so does Kepler's period (125π/32 at e = 3/5); the ellipse's area, with two lengths, is π/4; the lemniscate, one
