@@ -45,3 +45,23 @@ on the screen, ∫ρ(1 + ρ²)^(−3/2) dρ = −1/√(1 + ρ²), so a region me
 
 G1–G3 are classical (the cone's 2π(1 − cos α), Van Oosterom–Strackee); G4 is what can fail within its basis, and G5's
 sorting is the reading.
+
+## Runs
+
+### Run 1 (1 December; `runs/rgz/rgz.py`, output `runs/rgz/rgz-run1.txt`)
+
+G1–G3 not killed. G4's letter failed by my set-up, its kill condition not met.
+
+- **G1 not killed.** The disc about the look: 1 − 1/√2, exactly to the precision carried.
+- **G2 not killed.** The cone of tan α = ½ about (1, 0) and about (3/2, 1): both 1 − 2/√5 = 0.10557281, to 10⁻⁹¹.
+- **G3 not killed.** The square ⅓; the triangle 0.11440407, the quadrature equal to Van Oosterom–Strackee to 10⁻⁹², and
+  share·π = atan(6/15.9689…) exactly.
+- **G4 by my set-up.** The off-centre circle's share is 0.26055312. PSLQ at 200 digits returned a "relation" with
+  coefficients near 3·10¹¹ that leaves 1.2·10⁻¹⁵⁰ at 400 digits, where a real one would leave about 10⁻³⁸⁰: chance.
+  Fourteen numbers at 200 digits admit chance relations near 10^(200/14) ≈ 10¹⁴, above my 10¹² bound, so "no relation
+  found" was not a fair letter. The kill condition (a real relation) is not met.
+
+## Run 2: prediction (committed before the run)
+
+G4 only, at 400 digits (chance relations among fourteen numbers then near 10²⁸), the same basis and bound 10¹²: no
+relation found; any found checked at 800 digits. G5 as before.
