@@ -59,3 +59,28 @@ against the turn" applies (the cut under test).
 D1, D2's closed forms and the genus classification are classical, so a kill there would be my code (most likely a
 reduction's factor). D2's and D3's relation searches are what can fail within their bases; D4's cut is my own reading,
 predicted killed.
+
+## Runs
+
+### Run 1 (1 December; `runs/deg/deg.py`, output `runs/deg/deg-run1.txt`)
+
+Stopped at D3. D1 and D2 killed by my code, D3 not reached (my set-up), D4 not reached.
+
+- **D1 killed by my check.** Every value was as predicted: C1 = π, C3 = √5 + ½·ln(2 + √5), C4 = π/4, and C2 = 12.27184630
+  with the relation 32·I = 125·π, which is 2π·125/64. But my check accepted only [64, −250], and PSLQ returns the
+  relation in lowest terms.
+- **D2 killed by my reduction factor.** C5, C6, C7, C8 met their closed forms exactly, and C9 met Byrd–Friedman 235.00 to
+  10⁻³²⁰. C10 missed by 2.65, exactly half its value: 259.00 over the whole interval runs its angle to π, so it gives
+  2·g·K, not g·K. No elementary relation was found for C5, C7, C8, C9 or C10.
+  Post hoc, not predicted: C9's roots are (√3 − 1)/2, −½ and −(√3 + 1)/2, so its modulus is exactly ½, the lemniscatic one.
+- **D3 not reached: my set-up.** At E = ½ the quintic oscillator is above its barrier on the left (V = x²/2 + x⁵/5 peaks
+  at 0.3 at x = −1). There is no left turning point and the motion escapes, so my code found no negative root and stopped.
+
+## Run 2: predictions (committed before the run)
+
+The same claims, the three faults repaired.
+- D1′: the C2 check accepts the relation in lowest terms, [32, −125].
+- D2′: C10's closed form is 4√3·K(m)/√(AB).
+- D3′: C11 is taken at E = 1/10 (P = 1/5 − x² − ⅖x⁵), below the barrier, with turning points on both sides.
+
+D4′ is D4.
