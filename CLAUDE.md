@@ -862,7 +862,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   RPT (`plans/rpt-plan.md` + `runs/rpt/rpt.py`, 1 Dec; SPN R1371; Tom: "yes and proceed"): what a slope walk reaches, by
   genus, exact, nothing killed. Genus 0: every rational slope through one point a point (but the poles), counts ∝ N;
   genus 1: y² = 1 − x⁴, x³ − x trivial points only, x³ − 2 only P, 2P to N = 1000, nP's digits ~0.59·n²; genus 2: five
-  points. The half-slope fills exactly the genus-0 curves (DEG's elementary ones). Not in any paper.
+  points. The half-slope fills exactly the genus-0 curves (DEG's elementary ones). R1372 (Tom: "add and merge"): in
+  *Reads and Writes* §9 after DEG.
   DEG (`plans/deg-plan.md` + `runs/deg/deg.py`, 1 Dec; SPN R1369; Tom: "Yes and proceed"): what sets the kind of
   completion. Eleven cases sorted by the degree under the root after reduction (the genus): ≤ 2 elementary (steady turn,
   Kepler, parabola's arc, ellipse's area), 3–4 elliptic at the roots' modulus to 10⁻³²⁰ (ellipse's rim, lemniscate,

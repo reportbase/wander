@@ -3318,6 +3318,18 @@ the degree rises; the degree decides which completion a target needs. Classical 
 Byrd and Friedman); the sorting into reads and completions is Claude's. Run 1 was killed by my check, a reduction factor
 and an energy above a barrier; run 2 killed nothing.
 
+*What a walk of slopes reaches* (RPT, R1371–R1372; `plans/rpt-plan.md`, `runs/rpt/`; Tom: "add and merge"). The read's
+one root, √(1 + s²), has a quadratic under it, genus 0, and that is why the half-slope works: the lines of every
+rational slope through one rational point of a conic meet it again at a rational point. On the circle, the unit
+hyperbola and y² = 1 + 4x² every one of 1,959 rational slopes gave a point but the poles, and the points of height up to
+N grew as N. Past genus 0 the walk stops reaching. On y² = 1 − x⁴ (the lemniscate's quartic) and y² = x³ − x only
+x = 0 and ±1 were found up to height 1,000; on y² = x³ − 2 only P = (3, 5) and 2P, one slope in 1,959 (the tangent)
+leading anywhere, and the digits of nP growing as about 0.59·n², a finitely generated group (Mordell), not a fill; on the
+genus-2 curve y² = x⁵ − x + 1 the same five points at every height. So the half-slope fills exactly the curves whose
+completions are elementary (DEG's degree two or less); the elliptic and beyond are reached by no walk of slopes, only by
+a completion. Classical (Diophantus, Mordell, Néron–Tate, Faltings); the searches are bounded at height 1,000, not
+proved; the link to the read is Claude's reading. Nothing killed.
+
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,

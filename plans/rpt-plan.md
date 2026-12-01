@@ -75,4 +75,4 @@ Nothing killed. Exact integers and fractions throughout.
   and beyond are reached by no walk of slopes, only by a completion.
 
 Classical (Diophantus, Mordell, Néron–Tate, Faltings, Fermat's right-triangle theorem). The searches are bounded at
-N = 1000, not proved. The link to the read's half-slope and to DEG's completions is Claude's reading. Not in any paper.
+N = 1000, not proved. The link to the read's half-slope and to DEG's completions is Claude's reading. Since R1372 it is in *Reads and Writes* §9.
