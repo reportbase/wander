@@ -848,10 +848,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   write** (in the heart the conduction system, tissue read along every beat; R1316); within the cycle, not outside it
   (R1353), never an agent. *Reads and Writes* §9, the heart's passage. **Narrows R1346: name the organizer only as a
   lasting write within the cycle, never as an agent or anything outside the reads and writes.**
-  R1355 (1 Dec; Tom: "Remove the heart rate example."): the heart passages taken out of *Reads and Writes* §9; the
+  R1355 (1 Dec; Tom: "Remove the heart rate example.", "It's not a clean cauchy based example"): not a clean
+  Cauchy-based example, so the heart passages taken out of *Reads and Writes* §9; the
   essays and demos never carried them. R1351–R1354 above are the record only: nothing of them is in any paper, and
   R1346's rule stands as before (name the way of synthesis, nothing about what synthesizes). **Do not use the heart as
-  an example.**
+  an example; take examples that are cleanly Cauchy-based.**
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
