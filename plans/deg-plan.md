@@ -84,3 +84,39 @@ The same claims, the three faults repaired.
 - D3′: C11 is taken at E = 1/10 (P = 1/5 − x² − ⅖x⁵), below the barrier, with turning points on both sides.
 
 D4′ is D4.
+
+### Run 2 (1 December; `runs/deg/deg.py`, output `runs/deg/deg-run2.txt`)
+
+Nothing killed.
+
+- **D1′ not killed.** Every degree-0-to-2 case is elementary:
+  - C1 = π.
+  - C2 = 125π/32 = 2π·125/64.
+  - C3 = √5 + ½·ln(2 + √5).
+  - C4 = π/4.
+- **D2′ not killed.** Every degree-3-or-4 case meets its Legendre form at the modulus its roots set, to 10⁻³²⁰, and none
+  has an elementary relation (up to 10¹² at 300 digits):
+  - C5: 4E(3/4).
+  - C6: Γ(¼)²/(4√(2π)).
+  - C7: 2K(9/25).
+  - C8: 4K(¼)/√2.
+  - C9: 4√(3/2)·K(½)/√(e₁ − e₃), lemniscatic.
+  - C10: 4√3·K(0.0329584…)/√(AB). It is a sextic reduced to a quartic by u = x².
+- **D3′ not killed.** C11's period at E = 1/10 (6.30336805, turning points −0.45594 and 0.43979) has no relation with
+  the elementary basis or Γ(¼)²/π^(3/2). That shows it is neither elementary nor lemniscatic, not that it is
+  hyperelliptic.
+- **D4′ not killed.** The degree after reduction sorts all eleven cases. The cut "a second length or ticks held against
+  the turn" misplaces four:
+  - C1, a steady turn: ticks, π.
+  - C2, Kepler's period: ticks, π.
+  - C4, the ellipse's area: two lengths, π.
+  - C6, the lemniscate: one length, elliptic.
+
+So my narrowed reading of PND is killed. What sets the kind of completion is the degree of the polynomial under the root,
+after any reduction a symmetry allows (the genus, 0, 1 or 2):
+- One length turned at a steady rate puts nothing under a root: π.
+- One length's arc on a parabola puts a quadratic there: a logarithm.
+- A second length on a curve, a swing's uneven rate, or a lemniscate's doubled angle each put a quartic there: the elliptic.
+
+A second length and ticks are two of the ways the degree rises, not what decides. Classical throughout (Abel, Jacobi,
+Legendre's reduction, Byrd and Friedman, Kepler); the sorting into reads and completions is Claude's. Not in any paper.

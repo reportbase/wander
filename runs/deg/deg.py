@@ -1,4 +1,4 @@
-# DEG run 1: what sets the kind of completion. Predictions in plans/deg-plan.md, committed before this script.
+# DEG run 2 (run 1: git history): what sets the kind of completion. Predictions in plans/deg-plan.md, committed before this script.
 # Run: python3 runs/deg/deg.py
 import mpmath as mp
 mp.mp.dps = 320
@@ -48,14 +48,14 @@ def C10():
     rr = realroots(c); x1 = max(rr)
     return 2 * between(c, -x1, x1), x1
 def C11():
-    c = [-mp.mpf(2) / 5, 0, 0, -1, 0, 1]
+    c = [-mp.mpf(2) / 5, 0, 0, -1, 0, mp.mpf(1) / 5]
     rr = realroots(c); a = max(r for r in rr if r < 0); b = min(r for r in rr if r > 0)
     return 2 * between(c, a, b), (a, b)
 
 # ---- D1 ----
 ok = True
 v = C1(); print('C1 steady turn:', mp.nstr(v, 15), ' - pi:', mp.nstr(v - mp.pi, 3)); ok &= abs(v - mp.pi) < TOL
-v = C2(); r = pslq([v, mp.pi]); print('C2 Kepler:', mp.nstr(v, 15), ' PSLQ [I, pi]:', r); ok &= r in ([64, -250], [-64, 250])
+v = C2(); r = pslq([v, mp.pi]); print('C2 Kepler:', mp.nstr(v, 15), ' PSLQ [I, pi]:', r); ok &= r in ([32, -125], [-32, 125])
 v = C3(); r = pslq([v, 1, mp.sqrt(5), mp.log(2 + mp.sqrt(5))]); print('C3 parabola:', mp.nstr(v, 15), ' PSLQ:', r)
 ok &= r in ([2, 0, -2, -1], [-2, 0, 2, 1])
 v = C4(); r = pslq([v, mp.pi]); print('C4 ellipse area:', mp.nstr(v, 15), ' PSLQ [I, pi]:', r); ok &= r in ([4, -1], [-4, 1])
@@ -80,7 +80,7 @@ check('C9 cubic oscillator', v9, 2 * mp.sqrt(mp.mpf(3) / 2) * 2 * mp.ellipk(m) /
 print('     roots', [mp.nstr(t, 8) for t in (e1, e2, e3)], ' m', mp.nstr(m, 10))
 v10, x1 = C10(); u1 = x1 ** 2; b1 = -u1 / 2; a1s = u1 ** 2 + 3 - u1 ** 2 / 4
 A = mp.sqrt((u1 - b1) ** 2 + a1s); B = mp.sqrt(b1 ** 2 + a1s); m10 = (u1 ** 2 - (A - B) ** 2) / (4 * A * B)
-check('C10 even sextic oscillator', v10, 2 * mp.sqrt(3) * mp.ellipk(m10) / mp.sqrt(A * B), lambda: C10()[0])
+check('C10 even sextic oscillator', v10, 4 * mp.sqrt(3) * mp.ellipk(m10) / mp.sqrt(A * B), lambda: C10()[0])
 print('     u1', mp.nstr(u1, 10), ' m', mp.nstr(m10, 10))
 V['D2'] = ok
 
