@@ -89,4 +89,4 @@ Nothing killed. 3 minutes 15 seconds.
 Two cautions. The ellipse's area was computed as ½∫(x dy − y dx), whose integrand is the constant ab/2, so T2's area checks
 the arithmetic, not a completion; CPL had already shown the ellipse's hull reaching π. The absences are bounded by the basis
 and the 10¹² norm, not proved; that these lengths are not elementary is classical (Legendre, Liouville). The read/write
-sorting of the four rules is Claude's reading. Not in any paper.
+sorting of the four rules is Claude's reading. Since R1377 it is in *Reads and Writes* §9.
