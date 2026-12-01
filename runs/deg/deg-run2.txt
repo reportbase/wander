@@ -1,0 +1,20 @@
+C1 steady turn: 3.14159265358979  - pi: 0.0
+C2 Kepler: 12.2718463030851  PSLQ [I, pi]: [-32, 125]
+C3 parabola: 2.95788571508919  PSLQ: [2, 0, -2, -1]
+C4 ellipse area: 0.785398163397448  PSLQ [I, pi]: [-4, 1]
+C5 ellipse rim: 4.84422411027384, closed form gap 0.0
+     elementary relation: None
+C6 lemniscate: 1.31102877714606, closed form gap 0.0
+C7 large swing: 3.50150760583151, closed form gap 0.0
+     elementary relation: None
+C8 Duffing: 4.76802202910246, closed form gap 0.0
+     elementary relation: None
+C9 cubic oscillator: 6.90164361533926, closed form gap 1.01e-320
+     elementary relation: None
+     roots ['0.3660254', '-0.5', '-1.3660254']  m 0.5
+C10 even sextic oscillator: 5.30114968580989, closed form gap 1.01e-320
+     elementary relation: None
+     u1 0.8177316739  m 0.03295841107
+C11 quintic oscillator: 6.30336804878736  turning points -0.45594003 0.43979402  relation: None
+D4 cases the cut misplaces: ['C1', 'C2', 'C4', 'C6']
+verdicts: {'D1': 'not killed', 'D2': 'not killed', 'D3': 'not killed', 'D4': 'not killed'}

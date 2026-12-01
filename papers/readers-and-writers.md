@@ -3300,10 +3300,23 @@ fraction in the basis searched (300 digits, coefficients up to 10¹²); at 90° 
 1/AGM(1, k′), Gauss's mean of two lengths taken again and again, one arithmetic mean a fraction and then roots at every
 step, the gap squaring and never closed: a count of means completed. Its departure from the small swing is ¼·k², second
 order again. So SEC's sentence holds only of the curve: the elliptic appears on the one length turned once the turn is
-held against time, the swing's angle against the tick. Claude's reading, not ruled: the elliptic enters wherever
-something besides the turn's own measure is held against the turn, a second length or a count of ticks. Runs 1–3 were
+held against time, the swing's angle against the tick (what decides, DEG, next). Runs 1–3 were
 killed by my basis, quadrature, precision and loop; run 4 killed nothing. Classical (Huygens, Legendre, Gauss,
 Chudnovsky).
+
+*What decides: the degree under the root* (DEG, R1369–R1370; `plans/deg-plan.md`, `runs/deg/`; Tom: "add it and
+merge"). "A second length or ticks held against the turn" is not the cut. A steady turn held against ticks gives π,
+and so does Kepler's period (125π/32 at e = 3/5); the ellipse's area, with two lengths, is π/4; the lemniscate, one
+length with its angle doubled, is elliptic. What sorted all eleven cases tried is the degree of the polynomial under
+the square root, counted after any reduction a symmetry allows (the genus of y² = P). Nothing under a root, or a
+quadratic, gives an elementary completion: π for the turn, a root and a logarithm for the parabola's arc. A cubic or a
+quartic gives the elliptic: the ellipse's rim, the lemniscate, the large swing, Duffing's oscillator, the cubic
+oscillator (its modulus exactly ½, the lemniscatic one) and the sextic oscillator that u = x² reduces to a quartic, each
+its Legendre form at the modulus its roots set, to 10⁻³²⁰, none related to anything elementary. A quintic is neither
+elementary nor lemniscatic, past the elliptic. So a second length, a swing's uneven rate and a doubled angle are ways
+the degree rises; the degree decides which completion a target needs. Classical (Abel, Jacobi, Legendre's reduction,
+Byrd and Friedman); the sorting into reads and completions is Claude's. Run 1 was killed by my check, a reduction factor
+and an energy above a barrier; run 2 killed nothing.
 
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
