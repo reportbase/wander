@@ -1,0 +1,41 @@
+T1 the ratio (a read)
+ratio q = 1/2, length: 8.37758040957278196923371568875
+   relation: 3*X + -8*pi = 0
+   at 600 digits the relation leaves 0.0
+ratio q = 1/3, length: 4.71238898038468985769396507492
+   relation: 2*X + -3*pi = 0
+   at 600 digits the relation leaves 0.0
+
+T2 the sum (the string)
+sum a = 5/3, b = 4/3, area: 6.98131700797731830769476307395
+   relation: -9*X + 20*pi = 0
+   at 600 digits the relation leaves 0.0
+sum a = 5/3, b = 4/3, perimeter: 9.4538892963248282104519546374
+   no relation in the basis (coefficients up to 1e12, 300 digits)
+sum a = 5/4, b = 3/4, perimeter: 6.38174971584953211654466550125
+   no relation in the basis (coefficients up to 1e12, 300 digits)
+
+T3 the difference
+difference a = 3/5, b = 4/5, arc to (3/4, 3/5): 0.623232897829788290578194136946
+   no relation in the basis (coefficients up to 1e12, 300 digits)
+
+T4 the product
+product beta = 1 (lemniscate), length: 7.41629870920548767373540138878
+   relation: 1*X + -1*G(1/4)^2/sqrt(pi) = 0
+   at 600 digits the relation leaves 0.0
+product beta = 1 (lemniscate), area: 2.0
+   relation: -1*X + 2*1 = 0
+   at 600 digits the relation leaves 0.0
+product beta^2 = 2, length: 9.04045637594258316334537088412
+   no relation in the basis (coefficients up to 1e12, 300 digits)
+product beta^2 = 4, length: 12.6167003749121220688426028366
+   no relation in the basis (coefficients up to 1e12, 300 digits)
+product beta^2 = 2, area: 5.86984883735770862183918106796
+   no relation in the basis (coefficients up to 1e12, 300 digits)
+
+T5 the curves themselves
+ellipse: 511 rational points from slopes |p|, q <= 20, 0 slopes missing the curve
+lemniscate a = 1, Bernoulli form, symbolically: 0
+lemniscate at rational t (|p| <= 15, q <= 15): 0 failures
+
+scale test: scaling the world by k leaves q, moves 2a by k and beta^2 by k^2 (by construction)

@@ -66,3 +66,27 @@ T1, T2's area, T4's lemniscate and T5 are classical; T2–T4's absences are what
 proved); T6's sorting is the reading.
 
 ## Runs
+
+### Run 1 (1 December; `runs/tpg/tpg.py`, output `runs/tpg/tpg-run1.txt`)
+
+Nothing killed. 3 minutes 15 seconds.
+
+- **T1 not killed.** The ratio's curve, found from the rule ray by ray from A, has length 8π/3 at q = ½ (3X − 8π = 0) and
+  3π/2 at q = ⅓ (2X − 3π = 0), each holding at 600 digits: 2π times the radius 4/3 and 3/4.
+- **T2 not killed.** The ellipse a = 5/3, b = 4/3 has area 20π/9 = πab (holding at 600 digits). Its perimeter 9.45388929…
+  and that of a = 5/4, b = 3/4 (6.38174971…) are related to nothing in the basis.
+- **T3 not killed.** The hyperbola's arc from (3/5, 0) to (3/4, 3/5), 0.62323289…, is related to nothing in the basis.
+- **T4 not killed.** The lemniscate's length is Γ(¼)²/√π (7.41629870…) and its area exactly 2, both holding at 600 digits.
+  The Cassini ovals β² = 2 and 4 have lengths 9.04045637… and 12.61670037… and the β² = 2 oval area 5.86984883…, each
+  related to nothing in the basis, Γ(¼)²/√π included.
+- **T5 not killed.** Every slope p/q with |p|, q ≤ 20 from (5/3, 0) lands on the ellipse at a rational point (511 distinct,
+  none missing). Bernoulli's form satisfies (x² + y²)² = x² − y² symbolically and at every rational t tried.
+- **T6 not killed.** Of the four rules only the ratio, the one scaling the world leaves alone, gives a length with no root
+  under it. The sum, the difference and the product give lengths of the elliptic kind (the lemniscate's the lemniscatic
+  one). The curves' own genus does not follow the line (the ellipse and the lemniscate are rational curves), and neither
+  do the areas (πab and 2 elementary, the β² = 2 oval's not).
+
+Two cautions. The ellipse's area was computed as ½∫(x dy − y dx), whose integrand is the constant ab/2, so T2's area checks
+the arithmetic, not a completion; CPL had already shown the ellipse's hull reaching π. The absences are bounded by the basis
+and the 10¹² norm, not proved; that these lengths are not elementary is classical (Legendre, Liouville). The read/write
+sorting of the four rules is Claude's reading. Not in any paper.
