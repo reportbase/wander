@@ -3279,6 +3279,19 @@ the scale's and the elliptic. That last is bounded by the search, not proved; th
 classical (Liouville; Schneider 1937). Run 1 was killed by my code and my search bound (chance relations at 80 digits);
 run 2 killed nothing. A reading, Claude's.
 
+*Where the elliptic comes from* (SEC, R1365–R1366; `plans/sec-plan.md`, `runs/sec/`; Tom: "add it and merge"). The
+two curves that needed the third kind have something in common: the ellipse is the one-length circle drawn with two
+lengths (V = cH, c ≠ 1; R533), and the hyperbola is the circle's rule with the boost's sign (PYK's κ = −1). With one
+length turned (c = 1) the perimeter is 2π, the turn's alone. Drawn with two (c = 1/2, 1/3, 2/3, 9/10) it is related to
+no π, root or logarithm in the bases searched (300 digits, coefficients up to 10¹²). The second length enters smoothly:
+(P − π(1 + c))/(1 − c)² tends to π/8, so the departure from the turn's π(1 + c) is second order. The elliptic is π(1 + c)
+times the Gauss–Kummer series, every term a fraction in h = ((1 − c)/(1 + c))², and no finite count of its terms closes
+it: a completion again, of a count of fractions. On xy = 1 the exchange holds (its arc on [1/2, 1] equals its arc on
+[1, 2]), and the unit hyperbola's arc to the rational point (5/4, 3/4) is related to nothing in its basis. So the
+elliptic completion appears where a second length enters, a stretch or the boost's sign, and never on the one length
+turned. The identities are classical (Legendre, Gauss, Kummer, Ivory, Liouville, Schneider); the absence of a relation
+is bounded by the search, not proved; the placing is Claude's reading. Nothing killed.
+
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,
