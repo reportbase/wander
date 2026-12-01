@@ -162,7 +162,7 @@ the sweep does not have, and each reaches only some shapes. The compass has met 
 | a count of steps | a size in strides | a repeated step |
 
 The ways are not interchangeable. Joining facings gives the round but never a bump. Silhouettes give the hull but never a
-fold. None of this says what does the synthesizing (R1346): the essay names the way, not who takes it. What stands from
+fold. Nothing here names an agent that does the synthesizing (R1346, narrowed by R1354 below): the essay names the way. What stands from
 §7 is that a read takes none of them: it keeps nothing and joins nothing.
 
 The read–write cycle is a way too, and perhaps the one under most of the others (R1348). It adds keeping: a read is
@@ -171,8 +171,22 @@ edge or a count is something kept from one read for the next, so those ways are 
 keeps. The cycle reaches shapes: gravity read as a kick and written as a drift, taken in turn, traces an orbit, the
 closed ellipse its limit (RWC). But it never completes a count, so it closes a shape only as a limit; the round closed
 with its total is exact only on paper at the limit. That the others are its forms is a sorting by hand, not a test, and
-the part most likely to break it is the total in "facings joined". Who takes the cycle is still not said here; whether
-the world does is the series' central hypothesis.
+the part most likely to break it is the total in "facings joined". Whether the world takes the cycle is the series'
+central hypothesis.
+
+A heartbeat shows the cycle at work (R1351–R1354). A beat is not one write but several, each with its own job: the
+sinoatrial node fires, the atria top up the ventricles, the AV node holds them while they fill, the ventricles eject, the
+valves shut in turn, the muscle resets. Each is set off by reading the one before, so the beat is a read, then a write,
+repeatedly; nothing stitches them from outside, and the synthesis is the complete cycle, which is the beat. It completes
+because its last write, the reset, is the return: exact in order every round, never in amounts, for no two beats are
+equal. Unlike Euler's alternation, complete only at the limit, it completes in a handful of steps, and unlike a circle
+that cycles it holds no count of the round. What drives the rate is the read: running or asleep the writes are the
+same, and what the chemoreceptors read sets how steeply the node climbs to its threshold, so how soon the next beat
+comes (a faster read shortens the filling far more than the ejection). And what organizes the reads and the writes is
+itself a write, one that lasts: the conduction system, tissue laid down before any beat, fixes where each starts, which
+way it runs, how long it is held, what fires next, and every beat reads along it. So the organizer may be named, but
+only as a lasting write within the cycle, never as an agent outside it. The physiology is classical; the sorting is the
+series'.
 
 ## 9. Continuous or discrete, by the way it is held
 
@@ -217,7 +231,8 @@ The read–write cycle remains the series' central hypothesis, not a result.
 *Reads and Writes* (`papers/readers-and-writers.md`) §9: "Which is the read and which the write" (R1322, R1323), the
 same thumb and a new trace (R1328), a trace short of its thumb (R1329), the needle that cannot read it (R1331), "One
 thumb, one facing, and who synthesizes" (R1332), "A sweep is synthesized into larger shapes, in various ways"
-(R1346, which narrows R1338's organizer to the way), "Continuous or discrete, by who synthesizes"
+(R1346, which narrows R1338's organizer to the way), the heart as a read–write cycle (R1351–R1354: the synthesis the
+complete cycle, the read driving the rate, the organizer a lasting write), "Continuous or discrete, by who synthesizes"
 (R1334), "The two points' roles, the legs and the facings" (R1324); §1, "The sum for contact, the squares for the circle"
 (R1325, R1326). *Reads and Writes in Physics* §1.1 and §10 (R1336, R1340).
 

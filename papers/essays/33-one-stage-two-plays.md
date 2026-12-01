@@ -638,7 +638,8 @@ first having read."): every write was a read once. Whether the cycle has a first
 was checked exactly (RWC): each body reads its pull, moves a step, reads again. Every finite cycle keeps momentum and
 angular momentum exactly; only its energy and its orbit's closing are short, by the step squared, and the closed ellipse
 is the limit (R1318). The cycle is also a way of synthesis, building a shape (the orbit) from reads kept as writes, and
-closing it only in the limit (R1348). Read-then-write and write-then-read are one cycle seen a read apart, so from inside it no first
+closing it only in the limit (R1348); a heartbeat is one that closes every round in order, its last write the return, its
+order kept by a lasting write, the conduction system (R1351–R1354). Read-then-write and write-then-read are one cycle seen a read apart, so from inside it no first
 term shows. A read is specific, focused on something; a write records it and joins every other write, faceless; the next
 read focuses within them all (R1319). Tom then took the step to a hypothesis: that this cycle "might be engine of
 reality" (R1320). *Reads and Writes* now opens on it as its central hypothesis, with its precedents (Leibniz's monads,

@@ -317,10 +317,12 @@ turns, never whole at once. No read settles it: past the corner a read cannot te
 A sweep is synthesized into larger shapes, and that can be done in various ways (Tom, R1346). Each way adds one thing
 the sweep does not have and reaches only some shapes: facings joined add the signs and give the round; a new trace gives a
 second value; a new pivot adds a step and gives a perturbation, in the baseline; more pivots give a fold; silhouettes
-give only the convex hull; a count of steps gives a size in strides. Nothing here says what does the synthesizing; a read
+give only the convex hull; a count of steps gives a size in strides. Nothing here names an agent that synthesizes; a read
 takes none of these ways, since it keeps nothing and joins nothing. The read–write cycle is a way too (R1348): it adds
 keeping, and the ways that add a step, a place, an edge or a count are its forms; it closes a shape only as a limit, the
-round with its total exact only on paper.
+round with its total exact only on paper. In a heartbeat the synthesis is the complete cycle, and what organizes it is
+itself a lasting write, the conduction system read along every beat (R1353, R1354): named as a write within the
+cycle, never as an agent.
 
 The framing of this section is Tom's (SPN R1017, R1018, R1020–R1024, R1026, R1027, R1028, R1029, R1030, R1031, R1110, R1112, R1114), the wording mine. Older wordings in the series
 that give a facing "a half turn" (R233, R450, `facing.html`'s facing turning to 180°) predate it and are to be
