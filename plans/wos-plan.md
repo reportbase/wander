@@ -72,3 +72,26 @@ W1, W2, W5 and W6(a) are identities, so a kill there would be my code. What can 
 direction, W6(b)'s Niven range and the verdict's sorting.
 
 ## Runs
+
+### Run 1 (1 December; `runs/wos/wos.py`, output `runs/wos/wos-run1.txt`)
+
+W1, W2, W3 and W5 not killed. W4 and W6 killed, and so W7, by my code: the tally counted 24 `log` calls, and they were
+not in the constructions. They came from mpmath turning each rational area or count into a float to compare it with π.
+That comparison is the check, not the way, and I had put it inside the tallied section. Everything else came out as
+predicted:
+- **W1:** ½ ⊕ ⅓ = 1.
+- **W2:** (3, 7) back exactly.
+- **W3:** every corner seen by two or three pivots and placed exactly; 5, 5, 2 and 2 corners hidden from each single
+  pivot.
+- **W4(a):** the hull back exactly from four looks.
+- **W4(b):** hull areas 4, 10/3, 3.18759 …, 3.14177 at n = 4 … 256, all rational, above π by 0.858 down to 1.8·10⁻⁴,
+  falling about fourfold a doubling.
+- **W5:** 4 strides and 2/7 of one.
+- **W6(a):** four quarter turns return every t.
+- **W6(b):** no return within 200 counts for half-slopes ½, ⅓, ⅔, ¾, ⅕ (½ returns at 4); 2N/m = 4, 16/5, 79/25 and
+  1571/500, all above π.
+
+## Run 2: predictions (committed before the run)
+
+The same predictions W1–W7, with the tally switched off while a result is compared with π (the comparisons are checks,
+not parts of a way). Nothing else changes.
