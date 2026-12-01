@@ -119,4 +119,4 @@ after any reduction a symmetry allows (the genus, 0, 1 or 2):
 - A second length on a curve, a swing's uneven rate, or a lemniscate's doubled angle each put a quartic there: the elliptic.
 
 A second length and ticks are two of the ways the degree rises, not what decides. Classical throughout (Abel, Jacobi,
-Legendre's reduction, Byrd and Friedman, Kepler); the sorting into reads and completions is Claude's. Not in any paper.
+Legendre's reduction, Byrd and Friedman, Kepler); the sorting into reads and completions is Claude's. Since R1370 it is in *Reads and Writes* §9.

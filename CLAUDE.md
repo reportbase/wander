@@ -864,7 +864,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Kepler, parabola's arc, ellipse's area), 3–4 elliptic at the roots' modulus to 10⁻³²⁰ (ellipse's rim, lemniscate,
   large swing, Duffing, cubic oscillator at m = ½, even sextic by u = x²), the quintic neither elementary nor
   lemniscatic. PND's narrowed cut (a second length or ticks) misplaces four, killed; the degree decides. Run 1 killed by my
-  check, a reduction factor (259.00 gives 2gK) and an energy above the barrier; run 2 nothing. Not in any paper.
+  check, a reduction factor (259.00 gives 2gK) and an energy above the barrier; run 2 nothing. R1370 (Tom: "add it and
+  merge"): in *Reads and Writes* §9 after PND, replacing PND's narrowed sentence.
   PND (`plans/pnd-plan.md` + `runs/pnd/pnd.py`, 1 Dec; SPN R1367; Tom: "yes"): the large swing, a test that could kill
   SEC's letter. The period ratio (2/π)·K(k²), k = sin(θ₀/2), a reading (L, g moving nothing); at k = 3/5, 5/13, 8/17 no
   relation (300 digits, 10¹²), at 90° ½·Γ(¼)²/π^(3/2); 1/AGM(1, k′), never closed; departure ¼k². SEC's letter killed:
