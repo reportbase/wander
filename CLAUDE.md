@@ -859,6 +859,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   10⁻⁴¹; the final landing keeps only the sums (order lost), kept writes give each round back; a turn between rounds keeps
   the family, a Gaussian round breaks it; never closes, (2/π)·atan(1/n). Classical. R1357 (Tom: "add it and merge"):
   in *Reads and Writes* §9, the worked example under "The read–write cycle among the ways", where the heart was.
+  WOS (`plans/wos-plan.md` + `runs/wos/`, 1 Dec; SPN R1359; Tom: "yes"): each way of synthesis written as reads, kept
+  writes and counts in exact fractions, every angle, π, root or limit tallied. Runs 1–2's W4, W6, W7 killed by my code
+  (mpmath's `log` in the π checks tallied); run 3 nothing killed, every tally zero: new trace, new pivot, more pivots,
+  polygon silhouettes, a count and the four-facing join all finite cycles; only completions are neither (the round's
+  total, a curved outline's hull), and post hoc both are π. Corrects R1348's sorting (by target, not way). Not in any paper.
   R1358 (Tom: "update the essays and demos and merge"): in essays 35 §8, 26 §7 and 1, README and `essays.html` card 35,
   the note on `two-points.html` and its `demos.html` card; no new claim.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper

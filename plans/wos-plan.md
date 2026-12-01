@@ -106,3 +106,22 @@ The constructions' numbers are unchanged from run 1.
 
 The same predictions W1–W7. The tally is now taken only across each way's construction statements: a snapshot before
 and after the lines that build the product, with every comparison and print outside it.
+
+### Run 3 (1 December; `runs/wos/wos3.py`, output `runs/wos/wos-run3.txt`)
+
+Nothing killed. Every tally is zero.
+
+- **W1–W3, W4(a), W5 and W6(a)** come out as in run 1, every product exact from reads, kept writes and counts alone.
+- **W4(b):** the hull of a curved outline, read by n tangent looks, has a rational area above π at every n, by 0.858 at
+  n = 4 down to 1.8·10⁻⁴ at n = 256, about fourfold a doubling.
+- **W6(b):** the round's total is never met by a finite cycle. No half-slope but 0 and 1 returns within 200 counts, and
+  2N/m stays above π.
+- **W7 not killed.** Every way's product for a finite target is a read–write cycle with nothing else in it. The parts
+  that are neither (a limit, π) appear only where the target needs a completion, whichever way asks for it.
+
+Post hoc, not predicted: the two completions are one number. The curved hull's area tends to the unit circle's, π, the
+same total that facings joined need. So what no finite cycle reaches is the round's total, met by two ways.
+
+What this corrects in R1348's text: silhouettes are not wholly among the ways "reached in finitely many steps". For a
+polygon they are; for a curved outline they reach it only as a limit, and that limit is π. The split is by the target
+(finite, or needing the round's total), not by the way. A reading, not ruled; nothing has gone into a paper.
