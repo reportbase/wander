@@ -95,3 +95,14 @@ predicted:
 
 The same predictions W1–W7, with the tally switched off while a result is compared with π (the comparisons are checks,
 not parts of a way). Nothing else changes.
+
+### Run 2 (1 December; `runs/wos/wos2.py`, output `runs/wos/wos-run2.txt`)
+
+W4, W6 and W7 killed again by my code. The tally still counted 22 `log` calls. Post hoc: `mp.nstr`, which I called in
+the printed lines outside the excluded section, makes 2 `log` calls each, and a float made from a fraction makes none.
+The constructions' numbers are unchanged from run 1.
+
+## Run 3: predictions (committed before the run)
+
+The same predictions W1–W7. The tally is now taken only across each way's construction statements: a snapshot before
+and after the lines that build the product, with every comparison and print outside it.
