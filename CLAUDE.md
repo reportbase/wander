@@ -859,6 +859,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   10⁻⁴¹; the final landing keeps only the sums (order lost), kept writes give each round back; a turn between rounds keeps
   the family, a Gaussian round breaks it; never closes, (2/π)·atan(1/n). Classical. R1357 (Tom: "add it and merge"):
   in *Reads and Writes* §9, the worked example under "The read–write cycle among the ways", where the heart was.
+  ARC (`plans/arc-plan.md` + `runs/arc/arc2.py`, 1 Dec; SPN R1363; Tom: "yes"): does length need a third completion? Run 1's
+  A2 killed by my code (mpmath's calls tallied), A3, A4 by my PSLQ bound (spurious relations); run 2 nothing killed: the
+  circle's tangent polygon rational, no root; the parabola's chords a root each, its limit √5 + ½·ln(2 + √5); the ellipse's
+  and hyperbola's limits related to no π, log or root in the bases (300 digits, 10¹²). Length: roots in finite steps, three
+  kinds of completion (turn, scale, elliptic). Bounded, not proved. Not in any paper.
   CPL (`plans/cpl-plan.md` + `runs/cpl/cpl.py`, 1 Dec; SPN R1361; Tom: "yes"): is WOS's completion π or only a limit? Exact,
   nothing killed, tallies zero: the ellipse's hull ab times the circle's (π again); the parabola a limit by exhaustion and
   tangents, exact by Simpson on three reads (a law in place of the limit); the hyperbola's area a reading, never reached

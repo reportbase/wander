@@ -85,3 +85,28 @@ The same claims, the two faults repaired.
 - **A1′–A4′** as A1–A4 with those changes; A2′ predicts the relation [2, 0, −2, −1] again and no count of rational
   chords. **A5′** as A5: killed if A1′ needs a root, if A2′'s relation is not found, or if a real relation is found for
   A3′ or A4′.
+
+### Run 2 (1 December; `runs/arc/arc2.py`, output `runs/arc/arc-run2.txt`)
+
+Nothing killed. Every construction's tally is zero; the roots are counted and evaluated outside.
+
+- **A1′ not killed.** The circle's tangent polygon is rational at every n, with no root. Its sides are twice the tangent
+  of a rational half-gap, composed by tangent subtraction, so not even the read's one root √(1 + s²) is needed.
+- **A2′ not killed.** The parabola's chords need about one root each (2, 4, 6, 14, 32, … at n = 2, 4, 8, 16, 32: a few
+  chords come out rational), the shortfall falls fourfold a doubling, and PSLQ at 300 digits finds
+  2L − 2√5 − ln(2 + √5) = 0.
+- **A3′ not killed.** The ellipse's tangent polygon needs a root for every side off the axes (252 of 256 at n = 64); its
+  perimeter exceeds P = 9.68844822 fourfold less a doubling; PSLQ at 300 digits finds no relation of P with 1, π, π², √3,
+  π√3, ln 2, ln 3, ln(2 + √3) and √3·ln(2 + √3) with coefficients up to 10¹².
+- **A4′ not killed.** The hyperbola's chords likewise (a root each, but for two rational ones); PSLQ finds no relation of
+  Λ = 1.13209039 with 1, √2, √5, √17, ln 2, ln(1 + √2), ln(1 + √5), ln(4 + √17) and π up to 10¹².
+- **A5′ not killed.** For area the completions were the turn's and the scale's (CPL). For length:
+  - a polygon already needs roots, unless its sides lie along rational directions of the circle, where tangent
+    subtraction gives each side as a fraction;
+  - the limits are of three kinds: the turn's (π, the circle), the scale's (a logarithm with a root, the parabola) and a
+    third, the elliptic (the ellipse and the hyperbola), with no relation to the other two within the bases searched.
+
+The absence of a relation is bounded (the bases and the 10¹² norm at 300 digits), not proved. That these perimeters are
+not elementary is classical (Liouville; their transcendence, Schneider 1937); the run reproduces it inside a read–write
+construction and does not prove it. Post hoc: the ellipse's polygon at 4 sides is the bounding rectangle, all four sides
+along the axes, so no root. A reading, Claude's; not in any paper.
