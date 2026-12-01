@@ -3330,6 +3330,17 @@ completions are elementary (DEG's degree two or less); the elliptic and beyond a
 a completion. Classical (Diophantus, Mordell, Néron–Tate, Faltings); the searches are bounded at height 1,000, not
 proved; the link to the read is Claude's reading. Nothing killed.
 
+*What one read holds.* The same sorting asked of one read (RGZ). Its heat on a flat screen square to the look is
+(1/2π)(1 + r²)^(−3/2), r in thumbs from the crosshair, and a region's share of it is exact for the read's own figures: a disc
+about the look 1 − 1/√(1 + r²) (1 − 1/√2 at one thumb); a round cone of directions of half-slope t the same 1 − 1/√(1 + t²)
+wherever it points (its image on the screen an ellipse); any figure with straight edges a sum of arctangents of fractions
+and roots (the square about the look exactly ⅓; Van Oosterom and Strackee's form for a triangle). A circle drawn on the
+screen off the look (centre ½ a thumb out, radius one thumb) gives 0.26055312…, related to no π, root or logarithm in its
+basis at 400 digits (a bound, not a proof). Its edge at each heading carries a root of its own, nested in the heat's
+√(1 + ρ²), so the degree under the root reaches four, DEG's elliptic. Round in the read's terms stays genus 0; round in the
+screen's units is a second length drawn on the read's chart, and the elliptic comes with it. One read holds genus 0; the
+link is Claude's reading. Run 1's search found a chance relation at 200 digits, run 2 nothing.
+
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,

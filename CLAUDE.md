@@ -869,7 +869,7 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   of a disc about the look 1 − 1/√2, of a round cone anywhere 1 − cos α, of the square ⅓, of a triangle Van Oosterom–
   Strackee's arctangent; a circle on the screen off the look related to nothing elementary (400 digits, 10¹²): the elliptic
   enters with a second length drawn on the read's chart. Run 1's G4 a chance relation at 200 digits (14 numbers admit ~10¹⁴),
-  run 2 nothing. Not in any paper.
+  run 2 nothing. R1374 (Tom: "add it and merge"): in *Reads and Writes* §9 after RPT, "What one read holds".
   RPT (`plans/rpt-plan.md` + `runs/rpt/rpt.py`, 1 Dec; SPN R1371; Tom: "yes and proceed"): what a slope walk reaches, by
   genus, exact, nothing killed. Genus 0: every rational slope through one point a point (but the poles), counts ∝ N;
   genus 1: y² = 1 − x⁴, x³ − x trivial points only, x³ − 2 only P, 2P to N = 1000, nP's digits ~0.59·n²; genus 2: five

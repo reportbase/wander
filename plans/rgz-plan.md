@@ -82,4 +82,4 @@ So, within the bases searched:
 
 Classical (the cone's 2π(1 − cos α); Van Oosterom and Strackee 1983; the off-axis disc's elliptic solid angle, Paxton
 1959). The absence of an elementary relation is bounded by the basis and the 10¹² norm, not proved, and the share's
-elliptic form was not written down here. The sorting is Claude's reading. Not in any paper.
+elliptic form was not written down here. The sorting is Claude's reading. Since R1374 it is in *Reads and Writes* §9.
