@@ -843,6 +843,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   outside; it completes because its last write (the reset) is the return, exact in order, never in amounts; finite,
   unlike Euler's alternation (R901), and holding no count, unlike R1289's circle. Refines R1351. **For new writing: say
   the synthesis is the complete cycle; name no organizer beyond it.**
+  R1354 (1 Dec; Tom: "Point is read gathers information, the write does something with that information.  Something
+  needs to organize that.", "Add and merge"): **a read gathers, a write acts, and the organizer is itself a lasting
+  write** (in the heart the conduction system, tissue read along every beat; R1316); within the cycle, not outside it
+  (R1353), never an agent. *Reads and Writes* §9, the heart's passage. **Narrows R1346: name the organizer only as a
+  lasting write within the cycle, never as an agent or anything outside the reads and writes.**
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
