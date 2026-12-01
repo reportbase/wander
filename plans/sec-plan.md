@@ -43,3 +43,25 @@ S1, S3, S4 and S5's exchange are classical, so a kill there would be my code. S2
 fail within their bases, and S6's location of the elliptic in the second length is the reading under test.
 
 ## Runs
+
+### Run 1 (1 December; `runs/sec/sec.py`, output `runs/sec/sec-run1.txt`)
+
+Nothing killed.
+
+- **S1 not killed.** At c = 1, PSLQ finds P = 2π.
+- **S2 not killed.** At c = 1/2, 1/3, 2/3, 9/10 (P = 4.84422411, 4.45496441, 5.28847986, 5.97316043) no relation with
+  π, π², the root s = √(1 − c²), πs or the logarithms ln c, ln(1 + s), s·ln((1 + s)/c), up to 10¹² at 300 digits.
+- **S3 not killed.** (P − π(1 + c))/(1 − c)² is 0.394673, 0.392896, 0.392719, 0.392699 at 1 − c = 10⁻², 10⁻³, 10⁻⁴,
+  10⁻⁶, against π/8 = 0.392699, the gap falling tenfold with 1 − c (2.0·10⁻⁷ at the last).
+- **S4 not killed.** At c = 1/2 (h = 1/9) the Gauss–Kummer partial sums, each a fraction, miss P/(π(1 + c)) by
+  2.0·10⁻⁴, 5.6·10⁻⁶, 2.2·10⁻¹⁵, 9.9·10⁻⁴⁶ at N = 1, 2, 10, 40, never zero; the ratio a term falls toward 1/h = 9
+  (9.69 at N = 40).
+- **S5 not killed.** The arc of xy = 1 on [1/2, 1] equals its arc on [1, 2] exactly at 320 digits (the exchange). The
+  unit hyperbola's arc from (1, 0) to (5/4, 3/4), 0.80050879, has no relation in its basis up to 10¹².
+- **S6 not killed.** The elliptic completion appears where a second length enters (the stretch c, or the boost's sign),
+  never on the one length turned. It is π(1 + c) times a completed series of fractions in h, departing from the arithmetic
+  mean's π(1 + c) at second order, with coefficient π/8.
+
+Classical throughout (Legendre, Gauss–Kummer, Ivory, Liouville, Schneider). What is the reading: placing the elliptic in
+the second length, a write's (V = cH is a writer's drawing, R533), with the reader's one length turned needing π alone.
+The absence of a relation is bounded by the bases and the 10¹² norm, not proved. A reading, Claude's; not in any paper.

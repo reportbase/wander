@@ -859,6 +859,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   10⁻⁴¹; the final landing keeps only the sums (order lost), kept writes give each round back; a turn between rounds keeps
   the family, a Gaussian round breaks it; never closes, (2/π)·atan(1/n). Classical. R1357 (Tom: "add it and merge"):
   in *Reads and Writes* §9, the worked example under "The read–write cycle among the ways", where the heart was.
+  SEC (`plans/sec-plan.md` + `runs/sec/sec.py`, 1 Dec; SPN R1365; Tom: "yes"): where ARC's elliptic completion comes from.
+  Nothing killed: c = 1 gives 2π; c = 1/2, 1/3, 2/3, 9/10 related to no π, root or log (300 digits, 10¹²); the departure
+  (P − π(1 + c)) ~ (π/8)(1 − c)²; the elliptic π(1 + c) times Gauss–Kummer's series of fractions in h; xy = 1's exchange
+  kept, the unit hyperbola's arc to (5/4, 3/4) related to nothing. The elliptic enters with a second length (a stretch or
+  the boost's sign), never on one length turned. Not in any paper.
   ARC (`plans/arc-plan.md` + `runs/arc/arc2.py`, 1 Dec; SPN R1363; Tom: "yes"): does length need a third completion? Run 1's
   A2 killed by my code (mpmath's calls tallied), A3, A4 by my PSLQ bound (spurious relations); run 2 nothing killed: the
   circle's tangent polygon rational, no root; the parabola's chords a root each, its limit √5 + ½·ln(2 + √5); the ellipse's
