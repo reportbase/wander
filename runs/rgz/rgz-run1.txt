@@ -1,0 +1,9 @@
+G1 disc about the look, r = 1: 0.2928932188134524756  - (1 - 1/sqrt2): 0.0
+G2 cone tan(alpha)=1/2 about (1,0): 0.10557280900008412144  about (3/2,1): 0.10557280900008412144  1 - 2/sqrt5: 0.10557280900008412144
+   gaps 9.2e-92 1.07e-91
+G3 square |x|,|y| <= 1: 0.33333333333333333333  - 1/3: 0.0
+G3 triangle quadrature: 0.11440406891394429103  Van Oosterom-Strackee Omega/2pi: 0.11440406891394429103  gap -1.53e-92
+   PSLQ [share*pi, atan(num/den)]: [1, -1]  num, den: 6.0 15.968891255
+G4 circle centre (1/2,0) radius 1: share 0.26055312223161119905  relation: [90902188907, -304917873232, 81657091591, 163903642902, -5569239369, 132838540065, 162201363583, -214549379678, -228501692138, 208135909864, -236861968904, 189738164097, -193053029513, -169286386477]
+   residual at 400 digits: 1.2319e-150
+verdicts: {'G1': 'not killed', 'G2': 'not killed', 'G3': 'not killed', 'G4': 'not killed', 'G5': 'not killed'}
