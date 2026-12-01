@@ -69,6 +69,20 @@ try {
   }
   await page.mouse.click(640, 400);              // a tap: goes round a body if one is under it
   await page.waitForTimeout(2000);
+  { // the foot's button (1 Dec 2026, "do the same for wanderer"): in the upper left, it puts the reading strip away and brings
+    // it back; with it away the foot of the canvas holds none of the strip's marks; and the world is drawn to the window's foot
+    const strip = () => page.evaluate(() => { const c = document.getElementById('c'), x = c.getContext('2d'), d = window.devicePixelRatio || 1, w = c.width, h = c.height;
+      const px = x.getImageData(0, h - Math.round(60 * d), w, Math.round(60 * d)).data; let n = 0; for (let i = 3; i < px.length; i += 4) if (px[i] > 40) n++; return n; });
+    const b = await page.evaluate(() => { const r = document.getElementById('footBtn').getBoundingClientRect(); return [r.left, r.top, r.width]; });
+    if (!(b[0] < 30 && b[1] < 80 && b[2] > 20)) failures.push(`[fly] the foot's button is not in the upper left (${b})`);
+    const on = await strip();
+    await page.click('#footBtn'); await page.waitForTimeout(400);
+    const off = await strip(), st = await page.evaluate(() => [window.__foot.off, document.getElementById('footBtn').getAttribute('aria-expanded')].join());
+    await page.click('#footBtn'); await page.waitForTimeout(400);
+    const back = await strip();
+    if (!(on > 500 && off < on / 10 && back > 500 && st === 'true,false')) failures.push(`[fly] the foot's button did not put the strip away and bring it back (marks ${on}, ${off}, ${back}; ${st})`);
+    await page.evaluate(() => { try { localStorage.removeItem('wander.footOffV1'); } catch (_) {} });
+  }
   console.log(`${failures.length ? 'FAIL' : 'ok  '} fly`);
 
   // ── 1b. the suns, planets and moons from res/*.tvf3d: they load, every system's star wears a sun and its planets
