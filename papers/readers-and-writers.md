@@ -3230,11 +3230,17 @@ discreet writes, each with a different function. The cycle is the synthesizer it
 it and merge"). A heartbeat is not one write but several, each with its own function: the sinoatrial node fires, the
 atria contract to top up the ventricles, the AV node holds them back while the ventricles fill, the ventricles contract
 to eject, the valves shut in turn to stop the blood flowing back and to hold the pressure, the muscle resets. None is a
-beat alone. Each is set off by reading the write before it (R1317), and the cycle orders them; it is what stitches
-discrete writes into one beat. Here the synthesizer is the way itself, the read–write cycle, with nothing outside it:
-that narrows R1346, which forbids naming an organizer beyond the way (memory, a page, an equation), not saying that the
-cycle synthesizes. What the cycle keeps is the order (R652). It never closes exactly (R1348): no two beats are equal,
-and the variability between them is the closure's shortfall. Slower cycles (breathing at 0.15 to 0.4 Hz, the baroreflex
+beat alone. The beat alternates: a read, then a write, repeatedly, each write set off by reading the one before (R1317):
+the node's ion ratios climbing, the node fires; the atrial wave arriving, the atria contract; the AV node's delay, the
+ventricles contract; the pressures across the valves, the valves shut; the muscle repolarizes and the node is back at its
+start. Nothing stitches them from outside; the synthesis is the complete cycle, and the complete cycle is the beat
+(R1353; Tom: "The heart beat cycle reads than writes repeatedly. The synthesis is the complete cycle.", "Yes, add it
+and merge"). That narrows R1346, which forbids naming an organizer beyond the way (memory, a page, an equation), not
+saying that the synthesis is the cycle. What the cycle keeps is the order (R652). It completes because its last write,
+the reset, returns the node to its start: exact in order every round, never exact in amounts (R1348): no two beats are
+equal, and the variability between them is the closure's shortfall. Unlike Euler's alternation (R901), which reaches −1
+only at the limit, the heart completes in finitely many steps, since the return is one of its writes; and unlike a
+circle that cycles (R1289), it needs no count of the round held, the return being built into its last write. Slower cycles (breathing at 0.15 to 0.4 Hz, the baroreflex
 near 0.1 Hz) set the interval between beats in the same way, each focused on its own read (lung stretch, arterial
 pressure; R1319); "72 beats a minute" is the observer's bookkeeping about the writes (R1176). The physiology is
 classical (the cardiac cycle; the Task Force of 1996 on heart rate variability); the sorting is ours.
