@@ -1,0 +1,4 @@
+Q1 post hoc maxdegree 6: rel diff 5.16e-6 (89 s)
+Q1 post hoc maxdegree 8: rel diff 2.18e-7 (509 s)
+Q3 post hoc quartiles over 20 seeds: mean [-1.0004  1.9979] sd [0.0134 0.0166] worst off [0.0253 0.0356]
+Q2 post hoc single-round half IQR off: sd 0.36%, worst 0.74% over 20 seeds

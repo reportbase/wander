@@ -1,0 +1,42 @@
+Q1 x=   -5  relay 0.033953198051564457615  one read 0.033953054526271004964  rel diff 4.23e-6
+Q1 x=   -1  relay 0.052685909035081929914  one read 0.052685774264903283565  rel diff 2.56e-6
+Q1 x=    0  relay 0.052685907021091739096  one read 0.052685774264903283565  rel diff 2.52e-6
+Q1 x=  0.7  relay 0.051011331092751971638  one read 0.051011199708940812746  rel diff 2.58e-6
+Q1 x=    3  relay 0.039582703597303669021  one read 0.039582576520264124958  rel diff 3.21e-6
+Q1 x=   10  relay 0.013058982724288908749  one read 0.013058867125488848063  rel diff 8.85e-6
+Q1 worst 8.85e-6  (408 s) -> KILLED
+Q2 heights (1, 2, 3): half IQR 5.9868 (off 0.22%)
+Q2   KS (1, 2, 3) vs (3, 2, 1): 0.0042
+Q2   KS (1, 2, 3) vs (2, 2, 2): 0.0050
+Q2   KS (1, 2, 3) vs (6,): 0.0036
+Q2 heights (3, 2, 1): half IQR 5.9843 (off 0.26%)
+Q2   KS (3, 2, 1) vs (2, 2, 2): 0.0061
+Q2   KS (3, 2, 1) vs (6,): 0.0048
+Q2 heights (2, 2, 2): half IQR 5.9710 (off 0.48%)
+Q2   KS (2, 2, 2) vs (6,): 0.0056
+Q2 heights (6,): half IQR 6.0721 (off 1.20%)
+Q2 kept write, round gamma 1: half IQR 0.9968 (off 0.32%)
+Q2 kept write, round gamma 2: half IQR 1.9941 (off 0.30%)
+Q2 kept write, round gamma 3: half IQR 3.0139 (off 0.46%)
+Q2 -> KILLED
+Q3 g(i) = (0.5 + 0.5j)
+Q3 x=   -5  turned relay 0.014691225516174954089  predicted 0.014691225516174954071  rel diff 1.22e-18
+Q3 x=   -1  turned relay 0.10610329539459689051  predicted 0.10610329539459689051  rel diff 0.0
+Q3 x=    0  turned relay 0.19098593171027440292  predicted 0.19098593171027440292  rel diff 0.0
+Q3 x=  0.7  turned relay 0.20849992544789781978  predicted 0.20849992544789781978  rel diff 1.38e-41
+Q3 x=    3  turned relay 0.056172332855963059683  predicted 0.056172332855963059683  rel diff 1.28e-41
+Q3 x=   10  turned relay 0.0051617819381155244033  predicted 0.0051617819381155244033  rel diff 1.74e-41
+Q3 seeded quartiles -0.9703 2.0280 (predicted -1.0, 2.0)
+Q3 worst 1.22e-18 -> KILLED
+Q4 best Cauchy scale 1.29923, largest CDF gap 0.01675
+Q4 -> not killed
+Q5 n= 1: share within gamma1 0.4996, exact 0.5000
+Q5 n= 4: share within gamma1 0.1556, exact 0.1560
+Q5 n=16: share within gamma1 0.0400, exact 0.0397
+Q5 contrast: s -> -1/s twice: [0.3, 2.0, -5.0]
+Q5 -> not killed
+Q6 k=1: share within one composed half-width 0.4995 (exact 0.5)
+Q6 k=1000: share within one composed half-width 0.4961 (exact 0.5)
+Q6 -> not killed
+
+VERDICTS: {'Q1': 'KILLED', 'Q2': 'KILLED', 'Q3': 'KILLED', 'Q4': 'not killed', 'Q5': 'not killed', 'Q6': 'not killed', 'Q7': 'KILLED'}

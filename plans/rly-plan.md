@@ -80,3 +80,42 @@ Q1, Q3 and Q6 are classical identities, so a kill there would be my set-up. Q2's
 are what can fail.
 
 ## Runs
+
+### Run 1 (1 December; `runs/rly/rly.py`, output `runs/rly/rly-run1.txt`)
+
+Q1, Q2 and Q3 killed; Q4, Q5 and Q6 not killed; Q7 killed (it rests on Q1–Q3).
+
+- **Q1 killed by my set-up.** The nested 40-digit quadrature (a convolution inside a convolution, both over the whole
+  line) agreed with Cauchy(−0.5 + 6i) only to 2.5–8.9·10⁻⁶, against my 10⁻²⁵. Post hoc (`runs/rly/rly1-posthoc.py`,
+  output `rly1-posthoc.txt`): more quadrature degree at x = 0 takes it from 5.2·10⁻⁶ to 2.2·10⁻⁷. The gap is the
+  quadrature's, not the relay's; I chose a method that could not reach my own bound.
+- **Q2 killed by my tolerance.** The relays (1, 2, 3), (3, 2, 1) and (2, 2, 2) had half interquartile ranges within
+  0.5% of 6, every pair's KS distance was 0.0036–0.0061 (under 0.008), and the kept writes gave each round back within
+  0.5%. The kill was the single round (6): 1.20% off against my 1%. Post hoc, over 20 seeds that estimator's spread is
+  0.36%, so my 1% was under three standard errors.
+- **Q3 killed by my set-up and my tolerance.** The exact part held to 10⁻⁴¹ at five of the six points and 1.2·10⁻¹⁸ at
+  x = −5 (the quadrature, against my 10⁻²⁰). The seeded quartiles were −0.970 and 2.028, against ±0.02. Post hoc, over
+  20 seeds their spread is 0.013–0.017, so my 0.02 was little more than one standard error.
+- **Q4 not killed.** The Cauchy round followed by a Gaussian step: the best Cauchy fit (scale 1.299) still misses the
+  law by 0.0168 in the largest CDF gap. A round that is not a turn breaks the family.
+- **Q5 not killed.** The share of n-th landings within γ₁ of the start was 0.4996, 0.1556 and 0.0400 at n = 1, 4, 16,
+  against (2/π)·atan(1/n) = 0.5000, 0.1560 and 0.0397. Two exchanges s ↦ −1/s return every s.
+- **Q6 not killed.** The share within one composed half-width was 0.4995 at k = 1 and 0.4961 at k = 10³.
+
+## Run 2: predictions (committed before the run)
+
+The same claims, each kill above repaired in its method or its bound. Q4–Q6 stand from run 1 and are not rerun.
+
+- **Q1′ (n rounds are one read), exact, step by step.** Each step is one convolution by 40-digit quadrature, the
+  integrand split at its poles' real parts: f₁ ∗ f₂ equals Cauchy(0.5 + 3i), and Cauchy(0.5 + 3i) ∗ f₃ equals
+  Cauchy(−0.5 + 6i), at the six points of Q1 to 10⁻³⁰. *Killed* if any point misses.
+- **Q2′ (kept and lost), seeded.** As Q2, with every bound set at four standard errors from run 1's post hoc spread.
+  - Pairwise KS distances under 0.008.
+  - Each sample's half interquartile range within 1.5% of 6.
+  - Each kept round's increment within 1.5% of its γ_k.
+  - Fresh seed. *Killed* if any fails.
+- **Q3′ (a turn between rounds keeps the family).**
+  - Exact as Q3, with the integrand split at the poles of both factors, to 10⁻³⁰.
+  - Seeded with a fresh seed: quartiles within 0.07 of −1 and 2.
+  - *Killed* if either fails.
+- **Q7′ (the verdict).** As Q7, on Q1′, Q2′, Q3′ and run 1's Q5.
