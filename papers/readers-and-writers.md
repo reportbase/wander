@@ -3224,6 +3224,20 @@ the other ways are forms of the cycle is a sorting by hand, not a test: a check 
 as reads and kept writes and look for any part that is neither, the total in "facings joined" the candidate. A reading
 (Claude's wording, Tom's ruling).
 
+*A worked example: the relay* (RLY, R1356–R1357; `plans/rly-plan.md`, `runs/rly/`; Tom: "add it and merge"). The
+cleanest Cauchy-based instance of the cycle is the relay of standpoints (SUM, CRC). A round reads by a uniform turn from
+a standpoint at height γ_k above the line, its foot m_k from where the last round landed. It writes the landing, a point
+on the line that keeps no direction, and the next round reads from that point. The complete cycle of n rounds is one read
+from the summed standpoint Σ(m_k + iγ_k), exactly (each convolution to 10⁻⁴¹). What it keeps is the sums. What it
+loses is how many rounds there were and their order: relays of heights (1, 2, 3), (3, 2, 1), (2, 2, 2) and one round
+of 6 land with one law. If the writes in between are kept, each round comes back (within 0.64% from 10⁵ relays). A turn
+of the chart between rounds (a real Möbius map) keeps the family. A round that adds an amount instead, a Gaussian step,
+breaks it: the best Cauchy fit misses by 0.017 in its largest CDF gap. The cycle never closes: the heights only add, so
+the share of n-th landings within one round's height of the start is (2/π)·atan(1/n), falling to 0, where two turns of
+the exchange s ↦ −1/s return every slope. Run 1's three kills were my set-up (a nested quadrature short of my bound,
+tolerances of one to three standard errors); run 2, the same claims done right, killed nothing. The mathematics is
+classical (Lévy; McCullagh 1996); the reading as the cycle is Claude's.
+
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,

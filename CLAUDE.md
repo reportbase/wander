@@ -853,6 +853,12 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   essays and demos never carried them. R1351–R1354 above are the record only: nothing of them is in any paper, and
   R1346's rule stands as before (name the way of synthesis, nothing about what synthesizes). **Do not use the heart as
   an example; take examples that are cleanly Cauchy-based.**
+  RLY (`plans/rly-plan.md` + `runs/rly/`, 1 Dec; SPN R1356; Tom: "Yes", to a clean Cauchy-based example of the
+  read–write cycle): SUM's relay read as R1348's cycle (a round reads by a turn from height γ_k, writes a faceless
+  landing). Run 1's Q1–Q3 killed by my quadrature and tolerances; run 2 nothing killed: n rounds one read from Σz to
+  10⁻⁴¹; the final landing keeps only the sums (order lost), kept writes give each round back; a turn between rounds keeps
+  the family, a Gaussian round breaks it; never closes, (2/π)·atan(1/n). Classical. R1357 (Tom: "add it and merge"):
+  in *Reads and Writes* §9, the worked example under "The read–write cycle among the ways", where the heart was.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
