@@ -57,3 +57,31 @@ P1's ratio, P2's sums and P3's scaling are identities (Archimedes, Saint-Vincent
 What can fail is the sorting in P4 and the rates I stated (1/n² for the parabola's hull and the hyperbola's gap).
 
 ## Runs
+
+### Run 1 (1 December; `runs/cpl/cpl.py`, output `runs/cpl/cpl-run1.txt`)
+
+Nothing killed. Every construction's tally is zero (the 141 `log` calls counted are mpmath's, in the comparisons and
+prints outside the constructions, as WOS run 3 arranged).
+
+- **P1 not killed.** The ellipse's tangent hull is exactly ab = 2 times the circle's at every n (4 looks: 8 against 4).
+  It is rational and above 2π, by 1.72 at 4 looks down to 3.5·10⁻⁴ at 256, fourfold a doubling. The inscribed polygon
+  is below 2π by twice as much.
+- **P2 not killed.**
+  - Archimedes' exhaustion leaves exactly 4/3 · 4⁻ᵏ (1/3, 1/12, 1/48 … 1/824633720832 at k = 20).
+  - The tangent hull's excess is exactly 2/(3n²) at every n: a fraction, never 0.
+  - Simpson on three reads gives 4/3 exactly.
+- **P3 not killed.**
+  - Chords above ln 2 and midpoint tangents below it at every n, the gap times n² rising to 3/32.
+  - Both areas exactly the same on [a, 2a] for a = 1/3, 7, 1000.
+  - Simpson is rational and misses ln 2, by 1.3·10⁻³ at n = 1 down to 4.5·10⁻¹³ at 256, sixteenfold a doubling.
+- **P4 not killed.** A curved target needs a limit only where its value is not a fraction.
+  - The parabola's 4/3 is reached exactly by a finite rule with rational weights: a law in place of the limit.
+  - The round (circle and ellipse, π) and the hyperbola (ln 2, e's inverse) are reached by no finite cycle.
+  - So WOS's "part that is neither" is a transcendental completion, at least two of them: π for the turn and the
+    logarithm for the scale. Not π alone.
+
+Post hoc, not predicted: the hyperbola's area is a reading (unmoved by scaling, a function of the ratio b/a alone), as
+the circle's angle is a reading of the turn. The two completions are the totals of the read's two charts, the turn's
+and the scale's, which is where π and e sit in *Reads and Writes* §5 ("π with the direction, e with the distance").
+P1, P2 and P3's identities are classical (Archimedes, Simpson, Saint-Vincent, Lindemann). The sorting is Claude's
+reading and is not ruled; nothing has gone into a paper.
