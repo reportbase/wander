@@ -37,3 +37,29 @@ test that can kill SEC's reading in its letter. Tom: "yes". Predictions committe
   if N2 finds a real relation (holding at 600 digits) for any k.
 
 N1, N3, N4 and N5 are classical, so a kill there would be my code. N2 is what can fail; N6's narrowing is the reading.
+
+## Runs
+
+### Run 1 (1 December; `runs/pnd/pnd.py`, output `runs/pnd/pnd-run1.txt`)
+
+N3 and N5 not killed. N1, N2, N4 and so N6 killed, each by my set-up.
+
+- **N1 killed by my quadrature.** The four (L, g) give the same R to 2.4·10⁻²⁷¹ (scaling moves nothing), but the
+  quadrature met (2/π)·K only to 5·10⁻¹³⁸: cos t − cos θ₀ loses its digits by cancellation near the end.
+- **N2 killed by my basis.** At k = 3/5 PSLQ found −2·ln 2 + ln 5 + ln(4/5) = 0 (holding at 600 digits), a relation
+  among the basis's own logarithms with R's coefficient 0: ln k′ was not independent of ln 2 and ln 5. At k = 5/13 and
+  8/17 (R = 1.04041637, 1.06353988) no relation.
+- **N3 not killed.** At 90°, R = 1.18034060: nothing in the elementary basis, and R = ½·Γ(¼)²/π^(3/2).
+- **N4 killed by my precision.** The first arithmetic mean is 9/10, the first geometric mean √(4/5), a root, and from
+  there every mean carries roots. The gap squares a step (5.6·10⁻³, 4.3·10⁻⁶, 2.6·10⁻¹², 9.5·10⁻²⁵, 1.3·10⁻⁴⁹,
+  2.2·10⁻⁹⁹) and 1/AGM(1, 4/5) is R to 10⁻³⁰¹; but by step 8 the gap is below the 300 digits carried and reads as 0.
+- **N5 not killed.** (R − 1)/k² is 0.2514, 0.250014, 0.25000014 at k = 10⁻¹, 10⁻², 10⁻³.
+
+## Run 2: predictions (committed before the run)
+
+The same claims, the three faults repaired. N1′: the quadrature written with cos t − cos θ₀ = 2·sin((θ₀ + t)/2)·
+sin((θ₀ − t)/2), which has no cancellation, and the same four (L, g); R within 10⁻²⁵⁰ of (2/π)·K. N2′: the basis
+{R, 1, π, 1/π, π², ln 2, ln 3, ln 5, ln 13, ln 17} for all three k (its logarithms of distinct primes independent).
+N4′: the AGM followed while the gap stays above 10⁻²⁸⁰, every gap there above zero and below twice the last one's square.
+N3, N5 rerun unchanged. N6′ as N6: my prediction killed, and SEC's letter standing, if N2′ finds a real relation that
+involves R.
