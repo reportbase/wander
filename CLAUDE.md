@@ -864,7 +864,7 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   relation (300 digits, 10¹²), at 90° ½·Γ(¼)²/π^(3/2); 1/AGM(1, k′), never closed; departure ¼k². SEC's letter killed:
   the elliptic appears on one length turned once the turn is held against ticks. Runs 1–3 killed by my basis (a dependent
   logarithm), quadrature (tanh-sinh stalls at half the digits on a 1/√ end: substitute u = w²) and loop; run 4 nothing.
-  Not in any paper.
+  R1368 (Tom: "add it and merge"): in *Reads and Writes* §9 after SEC, SEC's sentence narrowed to the curve.
   SEC (`plans/sec-plan.md` + `runs/sec/sec.py`, 1 Dec; SPN R1365; Tom: "yes"): where ARC's elliptic completion comes from.
   Nothing killed: c = 1 gives 2π; c = 1/2, 1/3, 2/3, 9/10 related to no π, root or log (300 digits, 10¹²); the departure
   (P − π(1 + c)) ~ (π/8)(1 − c)²; the elliptic π(1 + c) times Gauss–Kummer's series of fractions in h; xy = 1's exchange

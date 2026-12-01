@@ -113,4 +113,4 @@ against time (the tick's count, T₀ its unit), and that is where it enters. Cla
 elliptic enters where something besides the turn's own measure is held against the turn, a second length (SEC) or a
 count of ticks (PND). Run 1 was killed by my basis (a dependent logarithm), my quadrature and my precision, runs 2–3 by my
 quadrature (tanh-sinh not converging past half the digits on a 1/√ end) and my loop. Classical throughout (Huygens,
-Legendre, Gauss, Chudnovsky); the placing is Claude's. Not in any paper.
+Legendre, Gauss, Chudnovsky); the placing is Claude's. Since R1368 it is in *Reads and Writes* §9.
