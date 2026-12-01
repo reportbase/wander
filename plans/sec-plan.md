@@ -63,5 +63,5 @@ Nothing killed.
   mean's π(1 + c) at second order, with coefficient π/8.
 
 Classical throughout (Legendre, Gauss–Kummer, Ivory, Liouville, Schneider). What is the reading: placing the elliptic in
-the second length, a write's (V = cH is a writer's drawing, R533), with the reader's one length turned needing π alone.
+the second length (V = cH, a drawing with two lengths, not the read's; R533), with the one length turned needing π alone.
 The absence of a relation is bounded by the bases and the 10¹² norm, not proved. A reading, Claude's; not in any paper.
