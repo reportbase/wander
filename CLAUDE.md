@@ -876,7 +876,7 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
   R1375 (1 Dec; Tom: "yes"): essay 36, `papers/essays/36-what-a-count-cannot-finish.md`, *What a count cannot finish*
   (a gardener's oval): WOS–RGZ as one essay, no new claim; README row ("thirty-six essays"), `essays.html` card, smoke
-  count 36 (not run).
+  count 36 (not run). R1380 (Tom: "essay"): TPG and TPS in it, §8 "The gardener's two pegs" (later sections 9–11).
   RGZ (`plans/rgz-plan.md` + `runs/rgz/`, 1 Dec; SPN R1373; Tom: "2 and proceed"): is one read genus 0? The heat's share
   of a disc about the look 1 − 1/√2, of a round cone anywhere 1 − cos α, of the square ⅓, of a triangle Van Oosterom–
   Strackee's arctangent; a circle on the screen off the look related to nothing elementary (400 digits, 10¹²): the elliptic

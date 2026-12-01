@@ -1,8 +1,8 @@
 # What a count cannot finish: three completions, and what decides between them
 
 *The thirty-sixth of a series of essays on what can be known from where one stands. Draft, 1 December 2026. It gathers
-eight tests run on that one day, WOS, CPL, ARC, SEC, PND, DEG, RPT and RGZ, and their places in *Reads and Writes* §9
-(R1359 to R1374). Nothing here is new mathematics or new physics: every identity is classical, and the sorting is the
+ten tests run on that one day, WOS, CPL, ARC, SEC, PND, DEG, RPT, RGZ, TPG and TPS, and their places in *Reads and
+Writes* §9 (R1359 to R1379). Nothing here is new mathematics or new physics: every identity is classical, and the sorting is the
 series'.*
 
 A gardener who wants an oval flower bed pushes two pegs into the lawn, drops a loop of string over them, and walks a
@@ -11,7 +11,7 @@ covers and there is a short answer: π times the long half-width times the short
 rim and there is no such answer. Every handbook gives an approximation (Ramanujan's is famous), or a series to be summed
 as far as patience allows. The bed's area closes and its rim does not, though the same string drew both.
 
-This essay is about why. It follows eight tests run on one day. Each took a target, wrote out exactly what reaching it
+This essay is about why. It follows ten tests run on one day. Each took a target, wrote out exactly what reaching it
 takes in reads, kept writes and counts, and tallied everything else the target asked for. The answer comes in steps:
 - what reads and counts reach with nothing left over;
 - the two completions everyone knows, π and the logarithm;
@@ -19,7 +19,8 @@ takes in reads, kept writes and counts, and tallied everything else the target a
 - where that third kind comes from;
 - what decides between the three;
 - what a walk of slopes reaches;
-- and what one read, by itself, holds.
+- what one read, by itself, holds;
+- and back to the gardener's two pegs, first on the lawn and then in space.
 
 ---
 
@@ -197,9 +198,51 @@ So one read holds genus 0. Its own figures give shares a walk of slopes could re
 completion. Everything past that, the third kind and beyond, needs something added to the read: a second length, a
 clock, a doubled turn, a circle drawn in someone else's units. Linking the test to the read this way is Claude's reading.
 
-## 8. The kills
+## 8. The gardener's two pegs
 
-All eight tests were written with predictions first. Where a prediction failed, it failed by the tester:
+The string is two pivots held together by a kept length. TPG (`plans/tpg-plan.md`) took the gardener's two pegs and asked
+which way of combining a point's two distances from them, r₁ and r₂, brings the elliptic. Four rules, each a curve:
+- **the ratio** r₁/r₂ fixed: Apollonius's circle;
+- **the sum** r₁ + r₂ fixed: the gardener's ellipse;
+- **the difference** fixed: a hyperbola;
+- **the product** fixed: Cassini's oval, the lemniscate when it passes between the pegs.
+
+Scaling the world leaves the ratio where it was, so the ratio is a reading. The sum, the difference and the product move
+with it, so each is an amount in a unit, the string's length or its like.
+
+Of the four, only the ratio gives a rim whose length needs no root: 8π/3 for the ratio ½, 3π/2 for ⅓, each 2π times its
+radius. The ellipse's rim (9.4538892…) and the hyperbola's arc (0.6232328…) are related to nothing elementary, and the
+lemniscate's length is Γ(¼)²/√π, the lemniscatic constant itself. The other Cassini ovals tried are related to nothing,
+the lemniscatic constant included.
+
+Two things did not follow the line. The curves themselves: the ellipse and the lemniscate are both genus 0 as curves (a
+walk of slopes from one rational point fills the ellipse, 511 points from slopes up to 20, and Bernoulli's form
+parametrizes the lemniscate rationally); it is the length element's curve that rises. And the areas: the ellipse's πab
+and the lemniscate's 2 are elementary, while a general Cassini oval's area is elliptic.
+
+So in the plane, on two pegs, the read/write line falls where the degree falls: the reading keeps the root away from the
+rim, and every rule built from amounts puts a quartic under it. That is the gardener's trouble again, from the other side.
+The gardener's string is a sum, an amount.
+
+Then TPS (`plans/tps-plan.md`) spun each curve about the line through the pegs, and asked whether the surfaces' areas
+follow the same line. They do not:
+- **the ratio** spins to a sphere, 64π/9;
+- **the sum** to spheroids, (96π + 200π·arcsin(3/5))/27 and (36π + 75π·arcsin(4/5))/32;
+- **the difference** to a cap of a hyperboloid, (1919π − 3600π·ln(10/9))/12500;
+- **the product** to the lemniscate's surface, 4π(2 − √2), while the other Cassini surfaces (20.8117… and 46.0460…) are
+  related to nothing elementary.
+
+Spinning multiplies the length element by the height off the axis, and for a conic that factor takes the second length
+out from under the root: a quadratic again, π with an arcsine or a logarithm. For Cassini's oval it does so only at the
+lemniscate, where the root becomes a perfect square. Two of the three rules built from amounts give elementary surfaces.
+
+So the read/write line sorted lengths in the plane and stopped there. What sorted both, rims and surfaces, was the degree
+under the root. The ratio's clean place in TPG was a fact about lengths on a flat lawn, not a rule; the degree is the rule
+that survived the move into space. The sorting of the four rules as a reading and three amounts is Claude's reading.
+
+## 9. The kills
+
+All ten tests were written with predictions first. Where a prediction failed, it failed by the tester:
 - **WOS runs 1–2:** my code. The tally counted the logarithm calls made while printing and comparing with π. Run 3 killed
   nothing.
 - **ARC run 1:** my code and my search bound. At 80 digits the integer-relation search found chance relations.
@@ -216,7 +259,9 @@ All eight tests were written with predictions first. Where a prediction failed, 
   Run 2 killed nothing.
 - **RGZ run 1:** my set-up. Fourteen numbers at 200 digits admit chance relations near 10¹⁴, and one turned up. At 400
   digits there was none.
-- **CPL, SEC and RPT** killed nothing.
+- **TPS run 1:** my code. Near the lemniscate's end cos 2θ rounded just below zero and its root came out complex, so
+  the product was never tested. Run 2 killed nothing.
+- **CPL, SEC, RPT and TPG** killed nothing.
 
 The one prediction killed on its merits was mine, and it was useful: SEC's "never on one length", which the pendulum
 undid.
@@ -225,7 +270,7 @@ One lesson runs through the kills. An integer-relation search on n numbers at D 
 10^(D/n). A "relation found" has to be checked again at twice the digits before it means anything, and "nothing found"
 is a bound on the coefficients, not a proof.
 
-## 9. What it does not say
+## 10. What it does not say
 
 It does not say that any of these values is new. The ellipse's rim, the pendulum's period, the lemniscate and the solid
 angle of a tilted disc (Paxton 1959) are all in the handbooks. That they are not elementary is in Liouville, Abel and
@@ -238,9 +283,12 @@ and a coefficient size.
 It does not say the world is genus 0, or that anything natural avoids the elliptic. Pendulums swing wide, and planets'
 orbits have rims. It says which acts bring which completions.
 
+It does not say that the read/write line decides completions. It sorted the two pegs' lengths in the plane and failed
+to sort their surfaces in space; the degree under the root is what held in both.
+
 It does not take the read–write cycle, the series' central hypothesis, any further than a hypothesis.
 
-## 10. What it changes
+## 11. What it changes
 
 It gives one account in place of several facts:
 - **What reads and kept writes finish:** whatever has a fraction for its total. Each way of synthesis is then a finite
@@ -249,7 +297,8 @@ It gives one account in place of several facts:
   the scale.
 - **What lies past both:** the elliptic and its kin.
 - **What decides between them:** the degree under the root. A read alone has a quadratic there and so stays at genus 0,
-  where a walk of slopes fills the curve.
+  where a walk of slopes fills the curve. On two pegs, the reading (the ratio) keeps the rim's length elementary and the
+  amounts do not; spun into space, that line no longer sorts, and the degree still does.
 
 The gardener's two questions come apart cleanly. The bed's area is a stretched disc, with a quadratic under its root,
 and π finishes it. The rim's length has a quartic under its root; no count of strides, chords or terms of a series
@@ -271,15 +320,18 @@ is put beside it.
 - "The swing, where it enters on one length" (PND, R1367–R1368);
 - "What decides: the degree under the root" (DEG, R1369–R1370);
 - "What a walk of slopes reaches" (RPT, R1371–R1372);
-- "What one read holds" (RGZ, R1373–R1374).
+- "What one read holds" (RGZ, R1373–R1374);
+- "Two pivots, and which rule brings the elliptic" (TPG, R1376–R1377);
+- "And in space, where the line stops" (TPS, R1378–R1379).
 
 Plans and runs: `plans/wos-plan.md`, `cpl-plan.md`, `arc-plan.md`, `sec-plan.md`, `pnd-plan.md`, `deg-plan.md`,
-`rpt-plan.md`, `rgz-plan.md`, with their scripts and outputs in `runs/wos/` to `runs/rgz/`.
+`rpt-plan.md`, `rgz-plan.md`, `tpg-plan.md`, `tps-plan.md`, with their scripts and outputs in `runs/wos/` to `runs/tps/`.
 
 Classical: Archimedes (exhaustion of the parabola); Simpson; Saint-Vincent (the hyperbola's area); Huygens and Legendre
 (the pendulum and the elliptic integrals); Gauss (the arithmetic–geometric mean) and Kummer (the series); Ivory; Abel and
 Jacobi; Liouville; Lindemann; Niven; Schneider (1937); Byrd and Friedman (the reductions); Diophantus, Mordell, Néron–Tate
-and Faltings (rational points); Van Oosterom and Strackee (1983) and Paxton (1959) (solid angles); Ramanujan's
+and Faltings (rational points); Apollonius and Cassini (the two pegs' curves); Bernoulli (the lemniscate); the
+spheroid's area; Van Oosterom and Strackee (1983) and Paxton (1959) (solid angles); Ramanujan's
 approximation to the ellipse's perimeter.
 
 Earlier essays:
