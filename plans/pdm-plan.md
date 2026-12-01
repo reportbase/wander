@@ -165,3 +165,51 @@ came out of the check:
 - **A weakness in P6:** with the true law built in, P6 was *killed*. Q's RMS was 1.78 times E's, not 2, because timing
   one turning point from three noisy samples leaves a floor of 9.5 ms. A recording that is noisy at its turning points
   can kill P6 even when R is exactly right. The predictions stand as written, and a kill of P6 will be read against this.
+
+### Run 2 (1 December; `runs/pdm/extract_kaheman.py`, `runs/pdm/pdm2.py`, output `runs/pdm/pdm-run2.txt`)
+
+**The recording.** A fresh agent found it after the predictions above were committed, and checked only the first extreme
+to confirm the 45° threshold.
+- **Source:** Kaheman, Fasel, Bramburger, Strom, Kutz and Brunton 2022, *The Experimental Multi-Arm Pendulum on a Cart*
+  (Zenodo 6633719, DOI 10.5281/zenodo.6633719; arXiv:2205.06231), CC BY 4.0.
+- **File:** `SinglePendulumArm_RawData_1.mat`, sha256 a036ac5b7c21a4e282b2e44c6db45f3053bf0a57fad28689180da85bbdfaf221,
+  taken out of the record's zip and not committed.
+- **What it holds:** the first aluminium arm of their pendulum swinging alone on a fixed cart, a physical pendulum. Its
+  angle was read by an optical encoder of 10,000 counts a turn, 1,000 times a second, for 97 s. The encoder's angle is
+  used as given, with straight down as zero. No pivot fit was needed.
+
+**The result.** 190 half-swings, from 135° (the first, cut-off swing from 149° is dropped by the method) down to 2°.
+The noise floor, from 306 pairs of half-swings within 1° of each other, is 2.09 ms. The script ran unchanged from the
+simulated check.
+
+| Model | One free scale | RMS of the residuals | RMS / floor |
+| --- | --- | --- | --- |
+| E (exact) | T₀/2 = 0.39234 s | 1.61 ms | 0.77 |
+| Q (first correction) | 0.40054 s | 18.74 ms | 8.97 |
+| C (constant) | 0.41771 s | 38.14 ms | 18.26 |
+| three-term series (post hoc reference) | 0.39635 s | 11.32 ms | 5.42 |
+| E with an angle offset | δ = −0.28° | 1.59 ms | |
+
+By 15° band, measured over fitted for E: 0.9984 (under 15°), then 1.0000, 1.0005, 1.0006, 1.0004, 1.0005, 1.0005, 1.0003,
+1.0008, and 1.0015 for the one half-swing past 135°. At 135° R is 1.52, so the period there is half as long again as the
+small swing's, and the curve meets it to 0.1%.
+
+- **P5 not killed.** E's RMS is 0.77 of the floor.
+- **P6 not killed.** Q's RMS is 11.7 times E's and C's larger still. The simulated check had warned that noise could
+  kill P6; this recording's encoder times its turning points far more finely.
+- **P7 not killed.** δ = −0.28°: with the angle read by the same instrument as the period, no offset is needed.
+- **P8 not killed.** Pairing each half-swing with its starting amplitude instead of the mean of its two raises the RMS by
+  0.40 ms, under the floor. The decay per half-swing is 1.5% at the median. It reaches 12% at the smallest swings,
+  where the bearing's friction dominates, so P8's condition of under 2% does not hold there.
+
+**What the run says.** R stands on measurement. Read by one instrument for both the angle and the time, a real
+pendulum's period follows (2/π)·K(k²) over 2° to 135° to about a tenth of a percent, with one free scale and no length
+or gravity entering. The first correction and the three-term series are clearly ruled out at wide swings. Run 1's
+departures were the apparatus: an angle read by eye. Two small departures remain:
+- below 15° the measured over fitted ratio is 0.998, where friction takes up to 12% of the amplitude in a half-swing;
+- above 120° the ratio is 1.0008 to 1.0015, a hint of drag or of the arm's own shape.
+Neither is tested here.
+
+Classical (the large-swing period, Legendre; a physical pendulum obeys the same function of the amplitude). R as a reading,
+the shape with no length or gravity in it, is the series' framing. This is the first test in the completions thread to
+meet measurement. Not in any paper.

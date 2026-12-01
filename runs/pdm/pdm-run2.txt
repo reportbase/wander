@@ -1,0 +1,27 @@
+samples 97265 mean step 0.001 s;  pivot fit None
+half-swings 190  amplitude from 135.13 to 2.45 deg
+decay per half-swing: median 1.544 %, max 11.838 %
+noise floor 2.089 ms (306 pairs within 1 deg)
+E: T0/2 = 0.392337 s, RMS 1.605 ms, RMS/floor 0.77
+Q: T0/2 = 0.400543 s, RMS 18.742 ms, RMS/floor 8.97
+C: T0/2 = 0.417711 s, RMS 38.143 ms, RMS/floor 18.26
+S3 (post hoc reference): T0/2 = 0.396346 s, RMS 11.315 ms, RMS/floor 5.42
+E+delta: delta = -0.275 deg, RMS 1.590 ms, T0/2 0.392104 s
+P8 check, paired with the starting amplitude: RMS 2.009 ms against 1.605 ms
+
+P5 (E RMS <= 1.5 floor): not killed
+P6 (Q >= 2 E, C larger): not killed
+P7 (|delta| <= 1 deg): not killed
+P8 (start-pairing change below the floor where decay < 2%): not killed
+
+band (deg)  n  mean measured/fitted ratio of E
+  0- 15   43  0.99835
+ 15- 30   38  1.00001
+ 30- 45   34  1.00049
+ 45- 60   25  1.00059
+ 60- 75   17  1.00040
+ 75- 90   13  1.00051
+ 90-105    9  1.00052
+105-120    6  1.00031
+120-135    4  1.00079
+135-150    1  1.00152
