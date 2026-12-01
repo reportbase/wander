@@ -1,0 +1,36 @@
+Q1' f1*f2 vs C(0.5+3i)  x=   -5  rel diff 0.0
+Q1' f1*f2 vs C(0.5+3i)  x=   -1  rel diff 0.0
+Q1' f1*f2 vs C(0.5+3i)  x=    0  rel diff 0.0
+Q1' f1*f2 vs C(0.5+3i)  x=  0.7  rel diff 0.0
+Q1' f1*f2 vs C(0.5+3i)  x=    3  rel diff 0.0
+Q1' f1*f2 vs C(0.5+3i)  x=   10  rel diff 0.0
+Q1' C(0.5+3i)*f3 vs C(-0.5+6i)  x=   -5  rel diff 0.0
+Q1' C(0.5+3i)*f3 vs C(-0.5+6i)  x=   -1  rel diff 1.36e-41
+Q1' C(0.5+3i)*f3 vs C(-0.5+6i)  x=    0  rel diff 1.36e-41
+Q1' C(0.5+3i)*f3 vs C(-0.5+6i)  x=  0.7  rel diff 1.41e-41
+Q1' C(0.5+3i)*f3 vs C(-0.5+6i)  x=    3  rel diff 0.0
+Q1' C(0.5+3i)*f3 vs C(-0.5+6i)  x=   10  rel diff 1.37e-41
+Q1' worst 1.41e-41
+Q2' (1, 2, 3): half IQR off 0.08%
+Q2'   KS (1, 2, 3) vs (3, 2, 1): 0.0049
+Q2'   KS (1, 2, 3) vs (2, 2, 2): 0.0026
+Q2'   KS (1, 2, 3) vs (6,): 0.0021
+Q2' (3, 2, 1): half IQR off 0.35%
+Q2'   KS (3, 2, 1) vs (2, 2, 2): 0.0038
+Q2'   KS (3, 2, 1) vs (6,): 0.0047
+Q2' (2, 2, 2): half IQR off 0.67%
+Q2'   KS (2, 2, 2) vs (6,): 0.0035
+Q2' (6,): half IQR off 0.30%
+Q2' kept write gamma 1: off 0.64%
+Q2' kept write gamma 2: off 0.64%
+Q2' kept write gamma 3: off 0.24%
+Q3' x=   -5 rel diff 1.22e-41
+Q3' x=   -1 rel diff 0.0
+Q3' x=    0 rel diff 0.0
+Q3' x=  0.7 rel diff 1.38e-41
+Q3' x=    3 rel diff 1.28e-41
+Q3' x=   10 rel diff 1.74e-41
+Q3' quartiles -1.0009 1.9975
+Q3' worst 1.74e-41
+
+VERDICTS: {"Q1'": 'not killed', "Q2'": 'not killed', "Q3'": 'not killed', "Q7'": 'not killed'}

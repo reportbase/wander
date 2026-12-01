@@ -119,3 +119,25 @@ The same claims, each kill above repaired in its method or its bound. Q4–Q6 st
   - Seeded with a fresh seed: quartiles within 0.07 of −1 and 2.
   - *Killed* if either fails.
 - **Q7′ (the verdict).** As Q7, on Q1′, Q2′, Q3′ and run 1's Q5.
+
+### Run 2 (1 December; `runs/rly/rly2.py`, output `runs/rly/rly-run2.txt`)
+
+Nothing killed.
+
+- **Q1′ not killed.** Both convolution steps agree with the summed standpoint to 1.4·10⁻⁴¹ at all six points:
+  f₁ ∗ f₂ = Cauchy(0.5 + 3i), then Cauchy(0.5 + 3i) ∗ f₃ = Cauchy(−0.5 + 6i).
+- **Q2′ not killed.**
+  - Final landings of (1, 2, 3), (3, 2, 1), (2, 2, 2) and (6): half interquartile ranges within 0.67% of 6; pairwise
+    KS distances 0.0021–0.0049.
+  - Kept writes give each round's γ back within 0.64%.
+- **Q3′ not killed.** The turned relay matches Cauchy(0.5 + 1.5i) to 1.7·10⁻⁴¹; the seeded quartiles are −1.0009 and
+  1.9975.
+- **Q7′ not killed.** With run 1's Q4–Q6, the relay is a read–write cycle in R1348's sense:
+  - reads that turn, writes that land and keep no direction, and a complete cycle that is one read from the summed
+    standpoint;
+  - it keeps the sums and loses the layers and their order unless the writes are kept, which give each round back;
+  - a turn between rounds keeps the family; a round that is not a turn (a Gaussian step) breaks it, 0.017 in the
+    largest CDF gap;
+  - it never closes: the share near the start falls as (2/π)·atan(1/n).
+
+Classical throughout (Lévy; McCullagh 1996); the reading is Claude's and is not ruled. Nothing has gone into a paper.
