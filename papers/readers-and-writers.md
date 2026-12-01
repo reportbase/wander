@@ -3255,6 +3255,16 @@ read reshapes the beat as well as its tempo: a faster read shortens the filling 
 (R1176); what differs is what is read. Reads write (R1317), here as cause: change what is read and the writes come
 faster. The physiology is classical; the sorting is ours.
 
+*The organizer is a lasting write* (R1354; Tom: "Point is read gathers information, the write does something with that
+information. Something needs to organize that.", "Add and merge"). A read gathers; a write does something with what was
+gathered; and something organizes the two. In the heart the organizer is itself a write, one that lasts: the conduction
+system (the sinoatrial node, the AV node, the bundle of His, the Purkinje fibres), tissue laid down before any beat,
+fixes where each beat starts, which way it runs, how long it is held and what fires next. Every beat reads along it. So
+a short-lived write (a contraction) is organized by a long-lived one (the wiring), as R1316 has it: writes organize
+into reads, which create more writes. The organizer is not outside the cycle (R1353 stands); it is the cycle's own
+lasting write, read again each round, and the order it keeps (R652) is kept in tissue. It is a thing in the world with
+a size, never an agent. This narrows R1346: what organizes may be named, but only as a lasting write within the cycle.
+
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,
