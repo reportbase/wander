@@ -1,4 +1,4 @@
-# PND run 1: the large swing. Predictions in plans/pnd-plan.md, committed before this script. Run: python3 runs/pnd/pnd.py
+# PND run 2 (run 1: git history): the large swing. Predictions in plans/pnd-plan.md, committed before this script. Run: python3 runs/pnd/pnd.py
 import mpmath as mp
 from fractions import Fraction as F
 from math import isqrt
@@ -14,7 +14,7 @@ k = mp.mpf(3) / 5; th0 = 2 * mp.asin(k)
 Rs = []
 for L, g in [(1, 1), (7, 1), (1, mp.mpf(1) / 3), (1000, mp.mpf('9.81'))]:
     L, g = mp.mpf(L), mp.mpf(g)
-    T = 4 * mp.quad(lambda t: 1 / mp.sqrt(2 * g / L * (mp.cos(t) - mp.cos(th0))), [0, th0 / 2, th0])
+    T = 4 * mp.quad(lambda t: 1 / mp.sqrt(2 * g / L * 2 * mp.sin((th0 + t) / 2) * mp.sin((th0 - t) / 2)), [0, th0 / 2, th0])
     Rs.append(T / (2 * mp.pi * mp.sqrt(L / g)))
 spread = max(abs(r - Rs[0]) for r in Rs); gapK = abs(Rs[0] - R_of(k))
 print('N1 R at four (L, g):', mp.nstr(Rs[0], 15), ' spread', mp.nstr(spread, 3), ' against (2/pi)K', mp.nstr(gapK, 3))
@@ -22,8 +22,8 @@ V['N1'] = spread < mp.mpf(10) ** -250 and gapK < mp.mpf(10) ** -250
 
 # N2
 def basis2(kn, kd, kpn):
-    k = mp.mpf(kn) / kd; kp = mp.mpf(kpn) / kd
-    return [R_of(k), 1, mp.pi, 1 / mp.pi, mp.pi ** 2, mp.log(2), mp.log(3), mp.log(5), mp.log(kp)]
+    k = mp.mpf(kn) / kd
+    return [R_of(k), 1, mp.pi, 1 / mp.pi, mp.pi ** 2, mp.log(2), mp.log(3), mp.log(5), mp.log(13), mp.log(17)]
 ok = True
 for kn, kd, kpn in [(3, 5, 4), (5, 13, 12), (8, 17, 15)]:
     mp.mp.dps = 300
@@ -32,7 +32,7 @@ for kn, kd, kpn in [(3, 5, 4), (5, 13, 12), (8, 17, 15)]:
     print(f'N2 k = {kn}/{kd}: R = {mp.nstr(vals[0], 15)}, relation: {rel}')
     if rel is not None:
         mp.mp.dps = 620
-        if real(rel, basis2(kn, kd, kpn)): ok = False
+        if real(rel, basis2(kn, kd, kpn)) and rel[0] != 0: ok = False
 V['N2'] = ok
 
 # N3
@@ -53,7 +53,9 @@ mp.mp.dps = 300
 a, b = mp.mpf(1), mp.mpf(4) / 5
 aq, bq = F(1), F(4, 5)          # exact while rational, None once a root has entered
 ok, prev = True, None
-for n in range(1, 11):
+n = 0
+while abs(a - b) > mp.mpf(10) ** -280:
+    n += 1
     a_new, b_new = (a + b) / 2, mp.sqrt(a * b)
     if aq is not None and bq is not None:
         p = aq * bq; root_rational = isqrt(p.numerator) ** 2 == p.numerator and isqrt(p.denominator) ** 2 == p.denominator
@@ -67,8 +69,9 @@ for n in range(1, 11):
     gap = abs(a - b)
     if n <= 6: print(f'   step {n}: gap {mp.nstr(gap, 4)}')
     ok &= gap > 0
-    if prev is not None and n <= 5: ok &= gap < prev ** 2 * 2
+    if prev is not None and gap > mp.mpf(10) ** -280: ok &= gap < prev ** 2 * 2
     prev = gap
+print('   steps while the gap was above 1e-280:', n)
 Ragm = 1 / a
 print('   1/AGM(1, 4/5) - R(3/5):', mp.nstr(abs(Ragm - R_of(mp.mpf(3) / 5)), 3))
 ok &= abs(Ragm - R_of(mp.mpf(3) / 5)) < mp.mpf(10) ** -250

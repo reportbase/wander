@@ -63,3 +63,22 @@ sin((θ₀ − t)/2), which has no cancellation, and the same four (L, g); R wit
 N4′: the AGM followed while the gap stays above 10⁻²⁸⁰, every gap there above zero and below twice the last one's square.
 N3, N5 rerun unchanged. N6′ as N6: my prediction killed, and SEC's letter standing, if N2′ finds a real relation that
 involves R.
+
+### Run 2 (1 December; `runs/pnd/pnd.py`, output `runs/pnd/pnd-run2.txt`)
+
+N2′, N3, N5 and N6′ not killed. N1′ and N4′ killed, by my code.
+
+- **N2′ not killed.** At k = 3/5, 5/13, 8/17 (R = 1.11456449, 1.04041637, 1.06353988) PSLQ at 300 digits finds no
+  relation with 1, π, 1/π, π², ln 2, ln 3, ln 5, ln 13 or ln 17 up to 10¹².
+- **N1′ killed by my code.** The product form did not help: the error, 5·10⁻¹³⁸, is about √(10⁻²⁷⁰). The variable t is
+  stored to 270 digits, so θ₀ − t near the singular end keeps only the digits left over, and the integrand ~ (θ₀ − t)^(−½)
+  carries half of them. The singular end must be the quadrature's own origin.
+- **N4′ killed by my code.** Eight steps took the gap below 10⁻²⁸⁰, each above zero and under twice the last one's
+  square, and 1/AGM(1, 4/5) is R to 1.9·10⁻³⁰¹. But my loop applied "above zero" to the eighth gap too, the one already
+  below the range, where 300 digits read it as 0.
+
+## Run 3: predictions (committed before the run)
+
+Only N1 and N4 again. N1″: the quadrature in u = θ₀ − t, the integrand 1/√(4·(g/L)·sin(θ₀ − u/2)·sin(u/2)), singular at
+u = 0; the four (L, g) agree to 10⁻²⁵⁰ and R is within 10⁻²⁵⁰ of (2/π)·K. N4″: the checks (above zero, under twice the
+last square) applied only to gaps above 10⁻²⁸⁰. N6″ is N6′, unchanged by these.
