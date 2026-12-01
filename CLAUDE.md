@@ -882,7 +882,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   error stated): P1–P3 killed in the letter, by the apparatus (angle read by eye, amplitude lost); both tables fit R with
   the amplitude 3–7° lower. Run 2 (R1382; Tom: "Video"; `runs/pdm/extract_kaheman.py`, `pdm2.py`): Kaheman et al.
   2022's encoder pendulum (Zenodo 6633719), angle and time from one instrument, 190 half-swings 135° to 2°: R fits at
-  0.77 of the noise, within 0.1% a band; Q 9× the floor; P5–P8 not killed. R stands on measurement. Not in any paper.
+  0.77 of the noise, within 0.1% a band; Q 9× the floor; P5–P8 not killed. R stands on measurement. R1383 (Tom: "Add it and merge"): in *Reads and Writes*
+  §9 after PND.
   RGZ (`plans/rgz-plan.md` + `runs/rgz/`, 1 Dec; SPN R1373; Tom: "2 and proceed"): is one read genus 0? The heat's share
   of a disc about the look 1 − 1/√2, of a round cone anywhere 1 − cos α, of the square ⅓, of a triangle Van Oosterom–
   Strackee's arctangent; a circle on the screen off the look related to nothing elementary (400 digits, 10¹²): the elliptic

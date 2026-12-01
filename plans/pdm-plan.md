@@ -212,4 +212,4 @@ Neither is tested here.
 
 Classical (the large-swing period, Legendre; a physical pendulum obeys the same function of the amplitude). R as a reading,
 the shape with no length or gravity in it, is the series' framing. This is the first test in the completions thread to
-meet measurement. Not in any paper.
+meet measurement. Since R1383 it is in *Reads and Writes* §9.
