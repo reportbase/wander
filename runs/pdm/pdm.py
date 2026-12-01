@@ -34,13 +34,13 @@ def fit_scale(rows, f, dth, off=0.0):
         w = []
         for r in rows:
             th = r['th'] - off
-            sig2 = r['s'] ** 2 + (T0 * deriv(f, th) * dth) ** 2
+            sig2 = max(r['s'] ** 2 + (T0 * deriv(f, th) * dth) ** 2, 1e-30)  # model C with no timing error: no error at all
             w.append((f(th), r['T'], sig2))
         T0 = sum(fx * T / s2 for fx, T, s2 in w) / sum(fx * fx / s2 for fx, T, s2 in w)
     chi2 = sum((T - T0 * fx) ** 2 / s2 for fx, T, s2 in w)
     return T0, chi2, [(T - T0 * fx) / math.sqrt(s2) for fx, T, s2 in w]
 
-def main(path):
+def main(path, scatter=False):
     d = json.load(open(path))
     dth = math.radians(d.get('angle_err_deg') or 1.0)
     rows = []
@@ -52,7 +52,18 @@ def main(path):
         else:
             s = 0.0
         rows.append({'th': math.radians(r['theta0_deg']), 'deg': r['theta0_deg'], 'T': r['period_s'], 's': s})
-    print('source:', d['source'][:160])
+    if scatter:
+        # POST HOC (not in the plan's predictions): no stated timing error, so one common timing error is taken
+        # from the scatter, set so that model E has chi2/dof = 1 with the angle term included.
+        lo_, hi_ = 1e-6, 1.0
+        for _ in range(100):
+            mid = (lo_ + hi_) / 2
+            for r in rows: r['s'] = mid
+            c = fit_scale(rows, R_exact, dth)[1] / (len(rows) - 1)
+            lo_, hi_ = (mid, hi_) if c > 1 else (lo_, mid)
+        print(f'POST HOC: common timing error from the scatter, {mid:.4f} s (E at chi2/dof = 1)')
+    src = d['source'] if isinstance(d['source'], str) else d['source']['citation']
+    print('source:', src[:160])
     print('rows:', len(rows), ' amplitudes', rows[0]['deg'], 'to', rows[-1]['deg'], 'deg;  angle error used',
           round(math.degrees(dth), 3), 'deg')
     n = len(rows)
@@ -89,4 +100,4 @@ def main(path):
     print('\nscale test: R depends on theta0 alone; scaling L and g together or apart moves no R (by construction).')
 
 if __name__ == '__main__':
-    main(sys.argv[1])
+    main(sys.argv[1], '--scatter' in sys.argv[2:])

@@ -1,0 +1,158 @@
+{
+ "source": {
+  "citation": "E. F. de Oliveira and C. G. Rodrigues, 'Simple pendulum: period dependent on amplitude of oscillation' (Pêndulo simples: período dependente da amplitude de oscilação), Cuadernos de Educación y Desarrollo (Portugal) 15(12), 17662-17685 (2023), Table 2 (p. 17681)",
+  "url": "https://ojs.cuadernoseducacion.com/ojs/index.php/ced/article/view/2316",
+  "pdf_url": "https://ojs.cuadernoseducacion.com/ojs/index.php/ced/article/download/2316/1994",
+  "doi": "10.55905/cuadv15n12-137"
+ },
+ "licence": "CC BY-NC 4.0 (per the article page, creativecommons.org/licenses/by-nc/4.0)",
+ "downloaded_file": "oliveira-rodrigues-2023-cuadernos.pdf",
+ "sha256": "79c2b75c04fe8c0c76a84aff7cce6d1343f724ad63e00d7f34929a0b4aba0b30",
+ "setup_notes": {
+  "length": "50 cm (L = 0.5 m)",
+  "kind": "simple pendulum: solid sphere on nylon wire, frame of PVC pipes, levelled with a mason level",
+  "angle": "release angle read on a protractor attached to the frame; 1° then 5° to 90° in 5° steps",
+  "timings": "number of timings per amplitude not stated",
+  "what_timed": "one complete oscillation per angle, timed by hand with a cell-phone stopwatch (start at release, stop when the bob returns to maximum amplitude)"
+ },
+ "stated_errors": {
+  "time": "none stated numerically (error sources listed qualitatively in the final comments: timing start/stop, air, friction)",
+  "angle": "none stated numerically (angle-reading error listed qualitatively)",
+  "length": "none stated numerically"
+ },
+ "rows": [
+  {
+   "theta0_deg": 1,
+   "period_s": 1.427,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 5,
+   "period_s": 1.427,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 10,
+   "period_s": 1.427,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 15,
+   "period_s": 1.43,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 20,
+   "period_s": 1.43,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 25,
+   "period_s": 1.434,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 30,
+   "period_s": 1.457,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 35,
+   "period_s": 1.461,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 40,
+   "period_s": 1.465,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 45,
+   "period_s": 1.477,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 50,
+   "period_s": 1.483,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 55,
+   "period_s": 1.505,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 60,
+   "period_s": 1.512,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 65,
+   "period_s": 1.524,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 70,
+   "period_s": 1.549,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 75,
+   "period_s": 1.557,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 80,
+   "period_s": 1.589,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 85,
+   "period_s": 1.621,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  },
+  {
+   "theta0_deg": 90,
+   "period_s": 1.641,
+   "period_err_s": null,
+   "n": null,
+   "note": "Table 2, copied as printed (degrees, seconds; no conversion)"
+  }
+ ]
+}

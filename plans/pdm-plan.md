@@ -60,3 +60,68 @@ apparatus rather than by R. The plan says so now so that a kill is read rightly.
 For dataset A the same four fits are run and reported as post hoc, with no verdicts.
 
 ## Runs
+
+### Run 1 (1 December; `runs/pdm/pdm.py`; outputs `runs/pdm/pdm-A.txt`, `pdm-B-letter.txt`, `pdm-B-posthoc.txt`)
+
+**Dataset B.** E. F. de Oliveira and C. G. Rodrigues, "Simple pendulum: period dependent on amplitude of oscillation",
+*Cuadernos de Educación y Desarrollo* 15(12), 17662–17685 (2023), Table 2, doi:10.55905/cuadv15n12-137, CC BY-NC 4.0.
+The PDF has sha256 79c2b75c04fe8c0c76a84aff7cce6d1343f724ad63e00d7f34929a0b4aba0b30 and is not committed. Its 19 rows
+are in `runs/pdm/datasetB.json`. A fresh agent found it and saved it, and Claude read none of its values until the
+predictions above were committed. About a dozen other candidates were rejected: they stopped at 30° or below, gave one or
+two amplitudes, showed the data only in figures, or were paywalled.
+
+The set-up: L = 0.5 m; release angles from 1° to 90°, read on a protractor fixed to the frame; one complete oscillation
+timed by hand on a phone stopwatch. **No error is stated** for time, angle or length, and the number of timings is not
+given. The plan did not foresee a table with no timing error. Under its rule (the stated error, the angle term added at
+±1°) the only error left is the angle's, and that error vanishes at small swings.
+
+- **P1 killed in its letter, by the apparatus.** Model E gives χ²/dof = 25.9, and the misfit grows with θ₀: the pulls
+  run −5 to −8 past 60°. The weights are almost all the angle term, so this verdict is about the timing the table does
+  not report, not about R. The plan said beforehand that this could happen.
+- **P2 killed.** Model Q fits better than E (Δχ² = Q − E = −19.1 under the plan's rule; −3.3 post hoc, below). Both
+  far exceed C (Δχ² of order 10², or larger).
+- **P3 killed.** Model E+δ needs δ = +4.3° (±0.3°) under the plan's rule and +6.8° (±1.8°) post hoc, against twice the
+  ±1° assumed for an angle read by eye.
+- **P4 not tested.** g is not given.
+
+**Post hoc on B** (not a prediction). One timing error common to every row, set from the scatter so that E has
+χ²/dof = 1, comes out at 0.013 s. Its fits:
+
+| Model | χ² on 18 dof |
+| --- | --- |
+| E (exact) | 18.0 |
+| Q (first correction) | 14.7 |
+| three-term series | 7.2 |
+| C (constant) | 480 |
+| E with an angle offset of 6.8° | 3.5 on 17 dof |
+
+The wide swings are shorter than the exact curve gives for the angles as read. An angle read too high, or an amplitude
+lost before the swing was timed, makes them agree.
+
+**Dataset A, post hoc** (read before the plan, so no verdicts):
+
+| Model | χ² on 8 dof |
+| --- | --- |
+| E (exact) | 22.7 (χ²/dof 2.8) |
+| three-term series | 4.5 |
+| Q (first correction) | 157 |
+| C (constant) | 6,566 |
+| E with an angle offset of 2.8° (±0.8°) | 9.6 on 7 dof |
+
+P4's comparison is circular for A: the paper's g came from its own 10° period through the small-swing formula. The fitted
+T₀ (2.0028 s) differs from 2π√(L/g) (2.0085 s) by 0.3%.
+
+**What the run says.** The two tables agree with each other and not with R as read. In both, the periods follow R's
+shape with an amplitude a few degrees below the one written down. The other way to see it: the series cut short, which
+falls below R at wide swings, fits each table better than R itself. That is the apparatus. The angle is read by eye at
+release and the bob loses amplitude during the oscillation timed: the paper behind dataset A reports the decay itself,
+which is why it times only the first swing. Neither table tests R, because the one number R depends on, θ₀, is the
+number these set-ups measure worst. The kills are the tables' error budgets and the plan's error rule, which did not
+foresee a table with no timing error. R stands as PND left it: exact on paper, and untested by measurement.
+
+A fair test needs the amplitude measured by the same instrument as the period, for example a video track of the swing
+timed, its own amplitude read from the track, and many swings. That is run 2, if a dataset or a recording can be found;
+Zenodo 22760051 (Echiburu, video of a pendulum, CC BY 4.0) is one place to look.
+
+Classical (the large-swing period, Huygens and Legendre; teaching-lab large-amplitude pendulums since at least Hall and
+Shea 1977). R as a reading is the series' framing. Not in any paper.
