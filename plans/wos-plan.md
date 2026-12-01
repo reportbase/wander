@@ -124,4 +124,4 @@ same total that facings joined need. So what no finite cycle reaches is the roun
 
 What this corrects in R1348's text: silhouettes are not wholly among the ways "reached in finitely many steps". For a
 polygon they are; for a curved outline they reach it only as a limit, and that limit is π. The split is by the target
-(finite, or needing the round's total), not by the way. A reading, not ruled; nothing has gone into a paper.
+(finite, or needing the round's total), not by the way. A reading, not ruled. Since R1360 it is in *Reads and Writes* §9.

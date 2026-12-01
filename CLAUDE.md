@@ -863,7 +863,7 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   writes and counts in exact fractions, every angle, π, root or limit tallied. Runs 1–2's W4, W6, W7 killed by my code
   (mpmath's `log` in the π checks tallied); run 3 nothing killed, every tally zero: new trace, new pivot, more pivots,
   polygon silhouettes, a count and the four-facing join all finite cycles; only completions are neither (the round's
-  total, a curved outline's hull), and post hoc both are π. Corrects R1348's sorting (by target, not way). Not in any paper.
+  total, a curved outline's hull), and post hoc both are π. Corrects R1348's sorting (by target, not way). Not in any paper. R1360 (Tom: "add it and merge."): in *Reads and Writes* §9 after the relay; R1348's sentence sorts targets, not ways.
   R1358 (Tom: "update the essays and demos and merge"): in essays 35 §8, 26 §7 and 1, README and `essays.html` card 35,
   the note on `two-points.html` and its `demos.html` card; no new claim.
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
