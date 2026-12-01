@@ -177,6 +177,41 @@
         display: none
     }
 
+    /* the foot's button: upper left, under the ring of directions; gold while the strip is put away (THE FOOT HAS NO PLATE) */
+    #footBtn {
+        position: absolute;
+        left: 10px;
+        top: 40px;
+        width: 38px;
+        height: 38px;
+        min-height: 0;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+        background: rgba(20, 20, 28, 0.82);
+        border: 1px solid var(--line);
+        color: var(--fg, #e6e4ee);
+        cursor: pointer
+    }
+
+    #footBtn svg {
+        width: 20px;
+        height: 20px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.7;
+        stroke-linecap: round;
+        stroke-linejoin: round
+    }
+
+    #footBtn.on {
+        background: #d4a052;
+        border-color: #d4a052;
+        color: #14141a
+    }
+
     .card {
         max-width: 540px;
         width: 100%;
@@ -431,6 +466,7 @@
         </canvas>
         <canvas id="c" aria-label="The reader's view: the front half, horizon at each side, the vanishing point ahead; the whole ring above; the Cauchy below">
         </canvas>
+        <button id="footBtn" type="button" aria-label="Reading strip" aria-expanded="true" title="hide the reading strip"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M3.5 14.5h17"/><path d="M7.5 17h.01M12 17h.01M16.5 17h.01"/></svg></button>
         <div class="overlay" id="intro">
             <div class="card">
                 <h2>Wander</h2>
@@ -1522,8 +1558,46 @@
             turn = 0,
             cool = 0;
         const K = () => (W / 2) / (Math.PI / 2),
-            viewH = () => H - SCAN - STRIP,
+            // THE FOOT HAS NO PLATE, AND A BUTTON PUTS IT AWAY (1 Dec 2026, Tom: "do the same for wanderer", after draw's "Show
+            // button in upper left to show hide" and "Remove the background from the footer", 3d's "the footer background should be
+            // transparent" and the games page's the same day). The reading strip at the foot (the addresses, their payload, the
+            // address law) stood on an opaque band 104 px tall and the world stopped above it. The world runs to the foot of the
+            // window now and the strip is drawn over it with no band behind; the button in the upper left (#footBtn) takes the
+            // strip away and brings it back, remembered. The strip is a chart drawn on the canvas, not a row of buttons, so
+            // draw's other two changes (a tile's name in its popup, a ring to both ends) have nothing here to change: it already
+            // runs the window's width, and its few words are the chart's own marks (home, corner, 2, 4, 8).
+            viewH = () => H - SCAN,
             cyV = () => SCAN + viewH() / 2;
+        let footOff = false;
+        try {
+            footOff = localStorage.getItem('wander.footOffV1') === '1';
+        } catch (_) {}
+        {
+            const b = document.getElementById('footBtn');
+            const sync = () => {
+                b.classList.toggle('on', footOff);
+                b.setAttribute('aria-expanded', String(!footOff));
+                b.title = footOff ? 'show the reading strip' : 'hide the reading strip';
+            };
+            const set = off => {
+                footOff = !!off;
+                try {
+                    localStorage.setItem('wander.footOffV1', footOff ? '1' : '0');
+                } catch (_) {}
+                sync();
+                try {
+                    draw();
+                } catch (_) {}
+            };
+            for (const t of ['pointerdown', 'mousedown', 'touchstart'])
+                b.addEventListener(t, e => e.stopPropagation()); // not a look, not a tap on a body
+            b.addEventListener('click', e => {
+                e.stopPropagation();
+                set(!footOff);
+            });
+            sync();
+            window.__foot = { set, get off() { return footOff; } };
+        }
 
         // ── pieces and the patterns they come in ─────────────────────────────────
         const R = (a, b) => a + Math.random() * (b - a),
@@ -4569,14 +4643,10 @@
             const wts = new Float64Array(M);
             const pTop = y0 + 20,
                 pBot = y0 + 50;
-            ctx.fillStyle = '#0e0e14';
-            ctx.fillRect(0, y0, W, STRIP);
-            ctx.strokeStyle = 'rgba(255,255,255,0.08)';
+            // (no band behind it and no rule over it since 1 Dec 2026, and nothing of it while it is put away: THE FOOT HAS NO PLATE)
+            if (footOff)
+                return;
             ctx.lineWidth = 1;
-            ctx.beginPath();
-            ctx.moveTo(0, y0 + 0.5);
-            ctx.lineTo(W, y0 + 0.5);
-            ctx.stroke();
             const slotW = (W / M) * 0.7;
             // each turn's nearest reading: over every address at that turn, the first border with the largest g
             // each turn's entries in the range, read down its column: they point back to the systems found there

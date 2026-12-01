@@ -20,6 +20,12 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
 - `index.html`: the flying page (the world drawn, the controls, the readout, the
   live-view test hooks). Its "lab" button opens `labs.html` and its "demos" button `demos.html`; `?lab=CODE` and
   `?lab=all` forward there; `?lab=0` hides the button.
+  Since 1 Dec 2026 (Tom: "do the same for wanderer", after draw's, 3d's and the games page's foot the same day; THE FOOT
+  HAS NO PLATE in the script) the reading strip at the foot has no band behind it: the world is drawn to the window's foot
+  (`viewH` is H − SCAN) and the strip over it; `#footBtn`, in the upper left under the ring of directions, puts the strip
+  away and brings it back (gold while away, remembered as `wander.footOffV1`; `window.__foot`). `STRIP` in `world.js` is
+  unchanged and still where the strip is drawn. The strip is a chart on the canvas, not buttons, so draw's "names in a
+  popup" and "the ring to both ends" have nothing to change here.
 - `labs.html`: **the lab, and the file to edit for any lab.** The explainer and a
   card per lab on top; then THE LAB BUDGET comment, the lab notes (`#labPane`,
   hidden, the cards are built from it), and the script with THE LAB GUIDE and every
