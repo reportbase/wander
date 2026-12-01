@@ -135,7 +135,8 @@ universe itself is continuous or discrete depends on the way the whole is held: 
 continuum, a read–write cycle holds discrete writes read continuously, and no read can tell the two apart (R1334; essay
 26 §7). A sweep is synthesized into larger shapes in various ways (facings joined, new pivots, silhouettes, a count of
 steps), each adding one thing the sweep lacks; a read takes none of them (R1346; essay 35 §8). The read–write cycle is among them, perhaps the form of most: it adds
-keeping, and closes a shape only as a limit (R1348).
+keeping, and closes a shape only as a limit (R1348). Its cleanest example is a relay: reads turned from a height, each
+landing a faceless write the next reads from, any number of them one read with the heights added (R1356).
 
 The rest of the essay takes these two acts apart. They have a structure, and the structure has two sides.
 
