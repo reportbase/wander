@@ -3224,47 +3224,6 @@ the other ways are forms of the cycle is a sorting by hand, not a test: a check 
 as reads and kept writes and look for any part that is neither, the total in "facings joined" the candidate. A reading
 (Claude's wording, Tom's ruling).
 
-**The heart: the cycle as the synthesizer** (R1351; Tom: "The heart rate has a cycle, with both reads and writes. It
-also is a synthesis of sweeps, each with a discrete purpose.", "Synthesizer is the point, heart beats consist of
-discreet writes, each with a different function. The cycle is the synthesizer it stiches together the writes", "Yes, add
-it and merge"). A heartbeat is not one write but several, each with its own function: the sinoatrial node fires, the
-atria contract to top up the ventricles, the AV node holds them back while the ventricles fill, the ventricles contract
-to eject, the valves shut in turn to stop the blood flowing back and to hold the pressure, the muscle resets. None is a
-beat alone. The beat alternates: a read, then a write, repeatedly, each write set off by reading the one before (R1317):
-the node's ion ratios climbing, the node fires; the atrial wave arriving, the atria contract; the AV node's delay, the
-ventricles contract; the pressures across the valves, the valves shut; the muscle repolarizes and the node is back at its
-start. Nothing stitches them from outside; the synthesis is the complete cycle, and the complete cycle is the beat
-(R1353; Tom: "The heart beat cycle reads than writes repeatedly. The synthesis is the complete cycle.", "Yes, add it
-and merge"). That narrows R1346, which forbids naming an organizer beyond the way (memory, a page, an equation), not
-saying that the synthesis is the cycle. What the cycle keeps is the order (R652). It completes because its last write,
-the reset, returns the node to its start: exact in order every round, never exact in amounts (R1348): no two beats are
-equal, and the variability between them is the closure's shortfall. Unlike Euler's alternation (R901), which reaches −1
-only at the limit, the heart completes in finitely many steps, since the return is one of its writes; and unlike a
-circle that cycles (R1289), it needs no count of the round held, the return being built into its last write. Slower cycles (breathing at 0.15 to 0.4 Hz, the baroreflex
-near 0.1 Hz) set the interval between beats in the same way, each focused on its own read (lung stretch, arterial
-pressure; R1319); "72 beats a minute" is the observer's bookkeeping about the writes (R1176). The physiology is
-classical (the cardiac cycle; the Task Force of 1996 on heart rate variability); the sorting is ours.
-
-*What drives the rate is the read* (R1352; Tom: "The read is what drives the heat rate, running vs sleeping,", "Yes,
-add it and merge"). The writes and the cycle that stitches them are the same running or asleep; the read sets how often
-they come. The sinoatrial node's voltage climbs continuously to a fixed threshold, and the read sets the climb's slope:
-running, the chemoreceptors read CO₂ and acid rising and the sympathetic nerves steepen it, so the beats come sooner;
-asleep, the reads are quiet and the vagus flattens it. A continuous read governs a discrete write's timing (R896). The
-read reshapes the beat as well as its tempo: a faster read shortens the filling (diastole) far more than the ejection
-(systole), keeping the writes' order but not their shares. Sixty beats a minute or a hundred and fifty is bookkeeping
-(R1176); what differs is what is read. Reads write (R1317), here as cause: change what is read and the writes come
-faster. The physiology is classical; the sorting is ours.
-
-*The organizer is a lasting write* (R1354; Tom: "Point is read gathers information, the write does something with that
-information. Something needs to organize that.", "Add and merge"). A read gathers; a write does something with what was
-gathered; and something organizes the two. In the heart the organizer is itself a write, one that lasts: the conduction
-system (the sinoatrial node, the AV node, the bundle of His, the Purkinje fibres), tissue laid down before any beat,
-fixes where each beat starts, which way it runs, how long it is held and what fires next. Every beat reads along it. So
-a short-lived write (a contraction) is organized by a long-lived one (the wiring), as R1316 has it: writes organize
-into reads, which create more writes. The organizer is not outside the cycle (R1353 stands); it is the cycle's own
-lasting write, read again each round, and the order it keeps (R652) is kept in tissue. It is a thing in the world with
-a size, never an agent. This narrows R1346: what organizes may be named, but only as a lasting write within the cycle.
-
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,
