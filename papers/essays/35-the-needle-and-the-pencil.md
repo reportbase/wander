@@ -174,6 +174,14 @@ with its total is exact only on paper at the limit. That the others are its form
 the part most likely to break it is the total in "facings joined". Who takes the cycle is still not said here; whether
 the world does is the series' central hypothesis.
 
+The cleanest example is a relay of standpoints (RLY, R1356–R1357). Each round reads by a uniform turn from some height
+above a line and writes where the turn lands: a point on the line that keeps no direction, the next round's foot. Any
+number of rounds come out exactly as one read from the standpoint got by adding every round's foot and height. The
+cycle keeps those sums and loses the rest: heights 1, 2 and 3 in any order, three heights of 2, and one round of 6 all
+land alike. Keep the landings in between and each round comes back. A turn of the chart between rounds keeps the
+family; a round that adds an amount instead, a Gaussian step, breaks it. And it never closes: the heights only add, so
+the landings drift from the start, the share within one round's height falling as (2/π)·atan(1/n).
+
 ## 9. Continuous or discrete, by the way it is held
 
 Is the universe continuous or discrete? The question is about the whole, and the whole is a synthesis, so the answer
@@ -219,10 +227,10 @@ same thumb and a new trace (R1328), a trace short of its thumb (R1329), the need
 thumb, one facing, and who synthesizes" (R1332), "A sweep is synthesized into larger shapes, in various ways"
 (R1346, which narrows R1338's organizer to the way), "Continuous or discrete, by who synthesizes"
 (R1334), "The two points' roles, the legs and the facings" (R1324); §1, "The sum for contact, the squares for the circle"
-(R1325, R1326). *Reads and Writes in Physics* §1.1 and §10 (R1336, R1340).
+(R1325, R1326); §9, "A worked example: the relay" (R1356–R1357). *Reads and Writes in Physics* §1.1 and §10 (R1336, R1340).
 
 PTB: `plans/ptb-plan.md`, `runs/ptb/ptb.py` (runs 1–2; run 1's Q1(c) killed by my code, atan2's cut, and run 2's Q1(c′)
-not). Known beforehand: draw's RCC, UDV and SMP labs (`reportbase/draw`, `labs/`); wander's SHG, CFH, RSH and CDW.
+not). RLY: `plans/rly-plan.md`, `runs/rly/` (run 1's Q1–Q3 killed by my quadrature and tolerances, run 2 not). Known beforehand: draw's RCC, UDV and SMP labs (`reportbase/draw`, `labs/`); wander's SHG, CFH, RSH and CDW.
 Classical: Chvátal (1975), the art gallery theorem; Laurentini (1994), the visual hull; Nyquist and Shannon on sampling.
 
 Earlier essays: 26, *A face* (§7, the bar's two ends); 30, *Reading each other* (the contact's sum); 31, *Calculus from one

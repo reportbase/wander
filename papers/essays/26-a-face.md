@@ -320,7 +320,9 @@ second value; a new pivot adds a step and gives a perturbation, in the baseline;
 give only the convex hull; a count of steps gives a size in strides. Nothing here says what does the synthesizing; a read
 takes none of these ways, since it keeps nothing and joins nothing. The read–write cycle is a way too (R1348): it adds
 keeping, and the ways that add a step, a place, an edge or a count are its forms; it closes a shape only as a limit, the
-round with its total exact only on paper.
+round with its total exact only on paper. Its cleanest example is a relay of standpoints: each round a turn read
+from some height, landing on a faceless point the next round reads from; any number of rounds are one read with the
+heights added, and the heights only add, so it never closes (RLY, R1356).
 
 The framing of this section is Tom's (SPN R1017, R1018, R1020–R1024, R1026, R1027, R1028, R1029, R1030, R1031, R1110, R1112, R1114), the wording mine. Older wordings in the series
 that give a facing "a half turn" (R233, R450, `facing.html`'s facing turning to 180°) predate it and are to be
