@@ -865,6 +865,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   10⁻⁴¹; the final landing keeps only the sums (order lost), kept writes give each round back; a turn between rounds keeps
   the family, a Gaussian round breaks it; never closes, (2/π)·atan(1/n). Classical. R1357 (Tom: "add it and merge"):
   in *Reads and Writes* §9, the worked example under "The read–write cycle among the ways", where the heart was.
+  R1375 (1 Dec; Tom: "yes"): essay 36, `papers/essays/36-what-a-count-cannot-finish.md`, *What a count cannot finish*
+  (a gardener's oval): WOS–RGZ as one essay, no new claim; README row ("thirty-six essays"), `essays.html` card, smoke
+  count 36 (not run).
   RGZ (`plans/rgz-plan.md` + `runs/rgz/`, 1 Dec; SPN R1373; Tom: "2 and proceed"): is one read genus 0? The heat's share
   of a disc about the look 1 − 1/√2, of a round cone anywhere 1 − cos α, of the square ⅓, of a triangle Van Oosterom–
   Strackee's arctangent; a circle on the screen off the look related to nothing elementary (400 digits, 10¹²): the elliptic
@@ -5475,7 +5478,7 @@ In short:
   6. **sphere.html:** the address is the same at any scale, the octant's area is π/2, and the body's bands are off far
      away and on close up.
   7. **demos.html:** every page it links to is there, and the flying page's "demos" button opens it; **essays.html:**
-     thirty-five essays, every page of the site it links to there. **explainers.html:** its links into the site answer.
+     thirty-six essays, every page of the site it links to there. **explainers.html:** its links into the site answer.
   8. **thin.html:** grains lit × brightest grain is the light caught, 1/v² everywhere; near full brightness, far one grain dimming 4× per doubling.
   9. **ladder.html:** parallax gives out by 30,000, width by 400,000, light reads past both (and gives out with photons counted).
   10. **sky.html:** the lit share within 0.01 of 1 − e^(−L/λ); always been, the whole sky lit.
