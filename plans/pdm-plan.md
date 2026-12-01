@@ -155,3 +155,13 @@ predictions are committed before any recording is chosen or read.
   its starting amplitude and comparing the two fits.
 
 *Killed* as written. *Void* if no tracked swing reaching 45° can be found, which would be reported as such.
+
+**A check on the script, before any recording was read** (`runs/pdm/pdm2.py`). The script was run on a simulated
+swing: L = 0.5 m, a start of 100°, light damping, sampled at 120 a second, 1 mm of noise on each coordinate. It
+recovered T₀/2 = 0.7092 s against 0.7095 s, δ = −0.3°, and the exact curve to 0.1–0.2% in every 15° band. Two things
+came out of the check:
+- **An implementation detail:** the turning points are found one to a swing, between crossings of the rest line (with
+  2° of hysteresis). This settles how the extreme is located; the plan did not say.
+- **A weakness in P6:** with the true law built in, P6 was *killed*. Q's RMS was 1.78 times E's, not 2, because timing
+  one turning point from three noisy samples leaves a floor of 9.5 ms. A recording that is noisy at its turning points
+  can kill P6 even when R is exactly right. The predictions stand as written, and a kill of P6 will be read against this.
