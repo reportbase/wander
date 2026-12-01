@@ -1,0 +1,18 @@
+N1 R at four (L, g): 1.1145644874839  spread 2.37e-271  against (2/pi)K 5.36e-138
+N2 k = 3/5: R = 1.1145644874839, relation: None
+N2 k = 5/13: R = 1.04041637481651, relation: None
+N2 k = 8/17: R = 1.06353988373703, relation: None
+N3 theta0 = 90 deg: R = 1.1803405990161  elementary basis: None  with Gamma(1/4)^2/pi^1.5: [2, -1]
+N4 step 1: arithmetic mean 9/10 (a fraction), geometric mean sqrt(4/5), a root
+   step 1: gap 0.005573
+   step 2: gap 4.327e-6
+   step 3: gap 2.608e-12
+   step 4: gap 9.478e-25
+   step 5: gap 1.251e-49
+   step 6: gap 2.182e-99
+   steps while the gap was above 1e-280: 8
+   1/AGM(1, 4/5) - R(3/5): 1.87e-301
+N5 k = 1e-1: (R - 1)/k^2 = 0.251416091004, gap from 1/4 0.00142
+N5 k = 1e-2: (R - 1)/k^2 = 0.250014063477, gap from 1/4 1.41e-5
+N5 k = 1e-3: (R - 1)/k^2 = 0.250000140625, gap from 1/4 1.41e-7
+verdicts: {'N1': 'KILLED', 'N2': 'not killed', 'N3': 'not killed', 'N4': 'not killed', 'N5': 'not killed', 'N6': 'not killed'}

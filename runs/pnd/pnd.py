@@ -1,4 +1,4 @@
-# PND run 2 (run 1: git history): the large swing. Predictions in plans/pnd-plan.md, committed before this script. Run: python3 runs/pnd/pnd.py
+# PND run 3 (runs 1-2: git history): the large swing. Predictions in plans/pnd-plan.md, committed before this script. Run: python3 runs/pnd/pnd.py
 import mpmath as mp
 from fractions import Fraction as F
 from math import isqrt
@@ -14,7 +14,7 @@ k = mp.mpf(3) / 5; th0 = 2 * mp.asin(k)
 Rs = []
 for L, g in [(1, 1), (7, 1), (1, mp.mpf(1) / 3), (1000, mp.mpf('9.81'))]:
     L, g = mp.mpf(L), mp.mpf(g)
-    T = 4 * mp.quad(lambda t: 1 / mp.sqrt(2 * g / L * 2 * mp.sin((th0 + t) / 2) * mp.sin((th0 - t) / 2)), [0, th0 / 2, th0])
+    T = 4 * mp.quad(lambda u: 1 / mp.sqrt(4 * g / L * mp.sin(th0 - u / 2) * mp.sin(u / 2)), [0, th0 / 2, th0])
     Rs.append(T / (2 * mp.pi * mp.sqrt(L / g)))
 spread = max(abs(r - Rs[0]) for r in Rs); gapK = abs(Rs[0] - R_of(k))
 print('N1 R at four (L, g):', mp.nstr(Rs[0], 15), ' spread', mp.nstr(spread, 3), ' against (2/pi)K', mp.nstr(gapK, 3))
@@ -68,7 +68,7 @@ while abs(a - b) > mp.mpf(10) ** -280:
     a, b = a_new, b_new
     gap = abs(a - b)
     if n <= 6: print(f'   step {n}: gap {mp.nstr(gap, 4)}')
-    ok &= gap > 0
+    if gap > mp.mpf(10) ** -280: ok &= gap > 0
     if prev is not None and gap > mp.mpf(10) ** -280: ok &= gap < prev ** 2 * 2
     prev = gap
 print('   steps while the gap was above 1e-280:', n)

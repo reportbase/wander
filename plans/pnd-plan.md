@@ -82,3 +82,14 @@ N2′, N3, N5 and N6′ not killed. N1′ and N4′ killed, by my code.
 Only N1 and N4 again. N1″: the quadrature in u = θ₀ − t, the integrand 1/√(4·(g/L)·sin(θ₀ − u/2)·sin(u/2)), singular at
 u = 0; the four (L, g) agree to 10⁻²⁵⁰ and R is within 10⁻²⁵⁰ of (2/π)·K. N4″: the checks (above zero, under twice the
 last square) applied only to gaps above 10⁻²⁸⁰. N6″ is N6′, unchanged by these.
+
+### Run 3 (1 December; `runs/pnd/pnd.py`, output `runs/pnd/pnd-run3.txt`)
+
+N4″ not killed (eight steps above 10⁻²⁸⁰, each gap under twice the last one's square). N1″ killed by my quadrature
+again, at the same 5.36·10⁻¹³⁸: mpmath's tanh-sinh reports its own error as 10⁻¹³⁸ at every degree tried (default, 10,
+14), so it does not converge to 270 digits on a 1/√u end, cancellation or not. N2′, N3, N5, N6′ as in run 2.
+
+## Run 4: prediction (committed before the run)
+
+N1‴ only: u = w², so the integrand 2w/√(4·(g/L)·sin(θ₀ − w²/2)·sin(w²/2)) on [0, √θ₀] is smooth; the four (L, g) agree to
+10⁻²⁵⁰ and R is within 10⁻²⁵⁰ of (2/π)·K.
