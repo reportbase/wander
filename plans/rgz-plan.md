@@ -65,3 +65,21 @@ G1–G3 not killed. G4's letter failed by my set-up, its kill condition not met.
 
 G4 only, at 400 digits (chance relations among fourteen numbers then near 10²⁸), the same basis and bound 10¹²: no
 relation found; any found checked at 800 digits. G5 as before.
+
+### Run 2 (1 December; `runs/rgz/rgz2.py`, output `runs/rgz/rgz-run2.txt`)
+
+Nothing killed. The quadrature agrees with itself at 410 and 430 digits to 6·10⁻⁴¹², and at 400 digits PSLQ finds no
+relation of the off-centre circle's share (0.2605531222316111990503759) with 1, π, 1/π, √2, √5, √13, π√2, π√5, π√13,
+ln 2, ln 3, ln 5 or ln 13 up to 10¹². G4 and so G5 not killed.
+
+So, within the bases searched:
+- What one read holds is genus 0, its completions elementary: its heat, its shares, the share of any round cone of
+  directions wherever it points (one number, 1 − cos α, unmoved by where), and any region bounded by great circles
+  (straight lines on the screen; Van Oosterom–Strackee's arctangent).
+- The elliptic enters with a region drawn on the flat screen by a second length, a circle whose centre is not the look:
+  its offset and its radius. That is a drawing on the read's chart, not a set of directions the read's measure makes
+  round. SEC's second length again, met inside one read's chart.
+
+Classical (the cone's 2π(1 − cos α); Van Oosterom and Strackee 1983; the off-axis disc's elliptic solid angle, Paxton
+1959). The absence of an elementary relation is bounded by the basis and the 10¹² norm, not proved, and the share's
+elliptic form was not written down here. The sorting is Claude's reading. Not in any paper.

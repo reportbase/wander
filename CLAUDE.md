@@ -865,6 +865,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   10⁻⁴¹; the final landing keeps only the sums (order lost), kept writes give each round back; a turn between rounds keeps
   the family, a Gaussian round breaks it; never closes, (2/π)·atan(1/n). Classical. R1357 (Tom: "add it and merge"):
   in *Reads and Writes* §9, the worked example under "The read–write cycle among the ways", where the heart was.
+  RGZ (`plans/rgz-plan.md` + `runs/rgz/`, 1 Dec; SPN R1373; Tom: "2 and proceed"): is one read genus 0? The heat's share
+  of a disc about the look 1 − 1/√2, of a round cone anywhere 1 − cos α, of the square ⅓, of a triangle Van Oosterom–
+  Strackee's arctangent; a circle on the screen off the look related to nothing elementary (400 digits, 10¹²): the elliptic
+  enters with a second length drawn on the read's chart. Run 1's G4 a chance relation at 200 digits (14 numbers admit ~10¹⁴),
+  run 2 nothing. Not in any paper.
   RPT (`plans/rpt-plan.md` + `runs/rpt/rpt.py`, 1 Dec; SPN R1371; Tom: "yes and proceed"): what a slope walk reaches, by
   genus, exact, nothing killed. Genus 0: every rational slope through one point a point (but the poles), counts ∝ N;
   genus 1: y² = 1 − x⁴, x³ − x trivial points only, x³ − 2 only P, 2P to N = 1000, nP's digits ~0.59·n²; genus 2: five
