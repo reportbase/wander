@@ -125,3 +125,33 @@ Zenodo 22760051 (Echiburu, video of a pendulum, CC BY 4.0) is one place to look.
 
 Classical (the large-swing period, Huygens and Legendre; teaching-lab large-amplitude pendulums since at least Hall and
 Shea 1977). R as a reading is the series' framing. Not in any paper.
+
+### Run 2 planned (1 December; Tom: "Video"): the amplitude read by the same instrument as the period
+
+Run 1 showed that tables of periods against an angle read by eye do not test R. Run 2 takes a tracked swing instead: a
+recorded time series of the bob's place, the pivot found from the track, and the angle and the timing both read from it.
+A decaying swing then gives the whole curve in one recording, each half-swing paired with its own amplitude. These
+predictions are committed before any recording is chosen or read.
+
+**The method, fixed now.**
+- **The pivot and the angle:** the pivot is the centre of the circle fitted to the track, and the angle is the bob's
+  direction from it. Where the source gives angles, they are used as given.
+- **The turning points:** each one is the time and angle of a turning point, found by a parabola through the three
+  samples nearest the extreme.
+- **Each half-swing:** paired with the mean of its two bounding amplitudes; its duration is the difference of the two
+  turning times.
+- **The fits:** models E, Q, C and E+δ as above, the one free scale T₀/2, every half-swing weighted alike.
+- **The noise floor:** the scatter of the half-swing durations among swings whose amplitudes are within 1° of each other.
+  Where there are too few such swings, half the root mean square of successive differences of the durations is used
+  instead.
+
+**Predictions.**
+- **P5 (the shape).** E's residuals have an RMS no larger than 1.5 times the noise floor.
+- **P6 (the elliptic, not its first term).** If the swing reaches 60° or more, Q's residual RMS is at least twice E's,
+  and C's larger still. *Void* below 60°.
+- **P7 (no offset).** Under E+δ, |δ| ≤ 1°: the angle is now read from the track, not by eye.
+- **P8 (no lag from the decay).** The ratio's error from pairing a half-swing with its mean amplitude is below the noise
+  floor wherever the amplitude decays by less than 2% a half-swing. This is checked by also pairing each half-swing with
+  its starting amplitude and comparing the two fits.
+
+*Killed* as written. *Void* if no tracked swing reaching 45° can be found, which would be reported as such.
