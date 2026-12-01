@@ -838,6 +838,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   drives the rate is the read**: the writes and the cycle the same running or asleep, the read setting the slope of the
   node's continuous climb to a fixed threshold; a faster read shortens diastole far more than systole (order kept, shares
   not); beats a minute bookkeeping. *Reads and Writes* §9, in R1351's passage.
+  R1353 (1 Dec; Tom: "The heart beat cycle reads than writes repeatedly.  The synthesis is the complete cycle.", "Yes,
+  add it and merge"): **the beat alternates read and write; the synthesis is the complete cycle**, nothing stitching from
+  outside; it completes because its last write (the reset) is the return, exact in order, never in amounts; finite,
+  unlike Euler's alternation (R901), and holding no count, unlike R1289's circle. Refines R1351. **For new writing: say
+  the synthesis is the complete cycle; name no organizer beyond it.**
   R1307 (29 Nov; Tom: "Add it to the papers and merge"): ACT run 3 and R1306 in *Reads and Writes* §7, the physics paper
   §6.4 and essay 33 §16; three references added. No new claim.
   R1306 (29 Nov; Tom: "Yes", to a prior-work search): `plans/act-literature.md`: ACT's mechanism classical (Trefethen and
