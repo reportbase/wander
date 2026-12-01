@@ -3239,6 +3239,16 @@ near 0.1 Hz) set the interval between beats in the same way, each focused on its
 pressure; R1319); "72 beats a minute" is the observer's bookkeeping about the writes (R1176). The physiology is
 classical (the cardiac cycle; the Task Force of 1996 on heart rate variability); the sorting is ours.
 
+*What drives the rate is the read* (R1352; Tom: "The read is what drives the heat rate, running vs sleeping,", "Yes,
+add it and merge"). The writes and the cycle that stitches them are the same running or asleep; the read sets how often
+they come. The sinoatrial node's voltage climbs continuously to a fixed threshold, and the read sets the climb's slope:
+running, the chemoreceptors read CO₂ and acid rising and the sympathetic nerves steepen it, so the beats come sooner;
+asleep, the reads are quiet and the vagus flattens it. A continuous read governs a discrete write's timing (R896). The
+read reshapes the beat as well as its tempo: a faster read shortens the filling (diastole) far more than the ejection
+(systole), keeping the writes' order but not their shares. Sixty beats a minute or a hundred and fifty is bookkeeping
+(R1176); what differs is what is read. Reads write (R1317), here as cause: change what is read and the writes come
+faster. The physiology is classical; the sorting is ours.
+
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,
