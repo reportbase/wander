@@ -863,7 +863,7 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   A2 killed by my code (mpmath's calls tallied), A3, A4 by my PSLQ bound (spurious relations); run 2 nothing killed: the
   circle's tangent polygon rational, no root; the parabola's chords a root each, its limit √5 + ½·ln(2 + √5); the ellipse's
   and hyperbola's limits related to no π, log or root in the bases (300 digits, 10¹²). Length: roots in finite steps, three
-  kinds of completion (turn, scale, elliptic). Bounded, not proved. Not in any paper.
+  kinds of completion (turn, scale, elliptic). Bounded, not proved. R1364 (Tom: "add it and merge."): in *Reads and Writes* §9 after CPL.
   CPL (`plans/cpl-plan.md` + `runs/cpl/cpl.py`, 1 Dec; SPN R1361; Tom: "yes"): is WOS's completion π or only a limit? Exact,
   nothing killed, tallies zero: the ellipse's hull ab times the circle's (π again); the parabola a limit by exhaustion and
   tangents, exact by Simpson on three reads (a law in place of the limit); the hyperbola's area a reading, never reached

@@ -109,4 +109,4 @@ Nothing killed. Every construction's tally is zero; the roots are counted and ev
 The absence of a relation is bounded (the bases and the 10¹² norm at 300 digits), not proved. That these perimeters are
 not elementary is classical (Liouville; their transcendence, Schneider 1937); the run reproduces it inside a read–write
 construction and does not prove it. Post hoc: the ellipse's polygon at 4 sides is the bounding rectangle, all four sides
-along the axes, so no root. A reading, Claude's; not in any paper.
+along the axes, so no root. A reading, Claude's. Since R1364 it is in *Reads and Writes* §9.

@@ -3267,6 +3267,18 @@ and the logarithm for the scale, the totals of the read's two charts ("π with t
 A curve whose total is a fraction needs none. Classical throughout (Archimedes, Simpson, Saint-Vincent, Lindemann); the
 sorting is Claude's.
 
+*And for length* (ARC, R1363–R1364; `plans/arc-plan.md`, `runs/arc/`; Tom: "add it and merge"). Length reaches further than
+area. A segment between rational points has length √(a fraction), so a polygon's perimeter already needs roots where its
+area did not. The exception is the circle: a tangent polygon at its rational points has each side twice the tangent of a
+rational half-gap, composed by tangent subtraction, so its perimeter is a fraction with no root at all, above 2π at every
+n. The parabola's chords need a root each, and their limit is √5 + ½·ln(2 + √5), a root and the scale's logarithm, found
+exactly by an integer-relation search. The ellipse's rim (a = 2, b = 1, 9.68844822…) and the arc of xy = 1 from 1 to 2
+(1.13209039…) need a root for nearly every side, and their limits are related to no π, logarithm or root in the bases
+searched (300 digits, coefficients up to 10¹²). So the completions length needs are of at least three kinds: the turn's,
+the scale's and the elliptic. That last is bounded by the search, not proved; that these lengths are not elementary is
+classical (Liouville; Schneider 1937). Run 1 was killed by my code and my search bound (chance relations at 80 digits);
+run 2 killed nothing. A reading, Claude's.
+
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,
