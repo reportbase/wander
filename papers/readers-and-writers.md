@@ -3239,6 +3239,47 @@ the exchange s ↦ −1/s return every slope. Run 1's three kills were my set-up
 tolerances of one to three standard errors); run 2, the same claims done right, killed nothing. The mathematics is
 classical (Lévy; McCullagh 1996); the reading as the cycle is Claude's.
 
+**Completions, in one account** (R1386; Tom: "1 2", to Claude's offer of one account at the head of this stretch). The
+eleven passages that follow are the record, in the order the tests were run, and two of their answers were overturned
+on the way. This is where they came out, and the place to start. It makes no new claim.
+
+1. **A finite target takes a finite cycle.** Every way of making a sweep into a larger shape (a new trace, a new pivot,
+   more pivots, a polygon's silhouettes, a count of steps, the join of four facings) comes out as reads and kept writes
+   in exact fractions, with no angle, root or limit, whenever the target's total is a fraction (WOS). The sorting is
+   by the target, not by the way.
+2. **What is neither read nor kept write is a completion.** It appears only where the target's total is no fraction,
+   and then it is met as a limit: fractions at every step, the value at none (WOS, CPL).
+3. **There are three kinds.**
+   - The turn's: π, the round's total and a curved outline's hull.
+   - The scale's: the logarithm, the area under xy = 1, itself a reading (the same on [a, 2a] for every a).
+   - The elliptic: the ellipse's rim, the hyperbola's arc, the lemniscate, the large swing (ARC).
+4. **A law can stand in for a limit.** Simpson's rule on three reads gives the parabola's 4/3 exactly, where exhaustion
+   only approaches it (CPL; R864).
+5. **Two answers did not survive.** "The elliptic enters with a second length" (SEC) fell to the pendulum, which is one
+   length turned (PND). "A second length, or the turn held against ticks" fell to four cases: a steady turn against
+   ticks and Kepler's period give π, the ellipse's area gives π, and the lemniscate, one length, is elliptic (DEG).
+6. **What decides is the degree under the root.** Counted after any reduction a symmetry allows (the genus of
+   y² = P): nothing under the root, or a quadratic, gives an elementary completion; a cubic or quartic gives the
+   elliptic; a quintic is past it (DEG, eleven cases, none misplaced). A second length, an uneven rate and a doubled
+   angle are ways the degree rises.
+7. **The read sits exactly at degree two.** Its one root is √(1 + s²). A walk of rational slopes fills every curve of
+   that kind and stops reaching past it (RPT). One read's own figures are elementary: a round cone of directions has
+   the share 1 − 1/√(1 + t²) wherever it points. A circle drawn on its flat screen off the look, round in the screen's
+   units, is elliptic (RGZ).
+8. **Where the read/write line sorts, and where it stops.** With two pivots, the one rule that scaling leaves alone,
+   the ratio of the two distances, is the only one of four that keeps a rim's length elementary; the sum, the
+   difference and the product do not (TPG). That is a fact about lengths in the plane. The curves themselves, and
+   their areas, do not follow it, and spun into surfaces two of the three rules built from amounts give elementary
+   areas (TPS). The degree under the root held throughout; the read/write line did not.
+9. **One of these has met measurement.** The large swing's ratio, the elliptic completion on one length, fits an
+   encoder's recording of a real pendulum from 135° down to 2° to within the timing noise, with one free scale and no
+   length or pull; the series cut short misses measurably (PDM). The rest is exact arithmetic.
+
+What is bounded and not proved: every "related to nothing elementary" is an integer-relation search at 300 or 400
+digits with coefficients up to 10¹², and the rational-point searches stop at height 1,000. That these values are not
+elementary is classical (Liouville, Abel, Schneider), as is the genus as the thing that decides. The sorting into
+reads, kept writes and completions is Claude's reading.
+
 *The test R1348 asked for* (WOS, R1359–R1360; `plans/wos-plan.md`, `runs/wos/`; Tom: "add it and merge"). Each way was
 written out in exact fractions as reads (slopes, composed by s ⊕ a), kept writes and counts, with a tally of every angle,
 trigonometric call, π, square root and limit it needed. A new trace (½ ⊕ ⅓ = 1), a new pivot (a point placed from two

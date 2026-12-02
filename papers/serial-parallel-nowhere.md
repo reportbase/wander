@@ -7614,6 +7614,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1386** (2 Dec 2026; Tom: "1 2", to Claude's two offers after essay 36). (1) *Reads and Writes* §9 gains
+  "Completions, in one account" at the head of the completions stretch, before WOS's passage: nine numbered points (a
+  finite target a finite cycle; a completion what is neither read nor kept write; three kinds; a law in place of a limit;
+  the two answers that fell, SEC's and PND's; the degree under the root; the read at degree two; where the read/write
+  line sorts and where it stops; the pendulum on measurement) and what is bounded, not proved. The eleven passages below
+  it stay as the record. No new claim. (2) `two-pegs.html`, essay 36 §8 as a demo: the four rules on two distances, each
+  curve's length, area and spun surface by chords beside its closed form, marked elementary or elliptic. One probe in
+  headless Chromium: every measure within 10⁻⁷ of TPG's and TPS's values at their cases, the held rule constant along
+  each curve, no page errors. Two faults of mine found by the probe and fixed (the cap taken to x = 5a/4 where TPS's
+  ends at 1.09a; rounding noise on the lemniscate's inner branch adding 0.003 to its length). A `demos.html` card and a
+  link on essay 36's card. `npm test` not run.
 - **R1385** (2 Dec 2026; Tom: "merge, then essay"): #643 merged (DPC's record). PDM in essay 36 §4 ("On a measured
   pendulum": angles by eye do not test the ratio, one instrument for both does, the completion needed measurably), its
   kills, sources, README row and `essays.html` card. No new claim.
