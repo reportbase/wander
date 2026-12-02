@@ -1,0 +1,10 @@
+tally before: sqrt 0
+{'name': 'star', 'n': 10, 'hull': 5, 'r1': True, 'pos': True, 'walk': 0, 'past': 0, 'e2': 4.440892098500626e-16, 'e3': np.float64(2.0147459078442264e-16), 'roots': 5, 'e4': np.float64(4.440892098500626e-16), 'lap': 8.881784197001252e-16, 'perim': 17.633556990826186, 'lowest': np.float64(-1.0202496152511932e-16), 'off_hull_pivots': []}
+{'name': 'pentagram', 'n': 5, 'hull': 5, 'r1': True, 'pos': True, 'walk': 0, 'past': 0, 'e2': 4.440892098500626e-16, 'e3': np.float64(2.0147459078442264e-16), 'roots': 5, 'e4': np.float64(8.881784197001252e-16), 'lap': 8.881784197001252e-16, 'perim': 17.633556990826186, 'lowest': np.float64(-1.0202496152511932e-16), 'off_hull_pivots': []}
+{'name': 'star x7/3', 'n': 10, 'hull': 5, 'r1': True, 'pos': True, 'walk': 0, 'past': 0, 'e2': 8.881784197001252e-16, 'e3': np.float64(1.7269250638664803e-16), 'roots': 5, 'e4': np.float64(1.7763568394002505e-15), 'lap': 1.7763568394002505e-15, 'perim': 41.14496631192775, 'lowest': np.float64(-1.3535111597708573e-17), 'off_hull_pivots': []}
+R5 turns equal (from pairs, exact): True; perimeter ratio 2.333333333333 (7/3 = 2.333333333333)
+library: 100 shapes; every prediction held on 99
+  off: {'name': 'koch', 'n': 768, 'hull': 7, 'r1': False, 'pos': True, 'walk': 0, 'past': 0, 'e2': 8.881784197001252e-16, 'e3': 0.0, 'roots': 7, 'e4': np.float64(4.440892098500626e-16), 'lap': 1.0471975511965983, 'perim': 7.0, 'lowest': np.float64(-2.411806207028789e-16), 'off_hull_pivots': [640]}
+hull corners past square (x < 0): [('triangle', 3), ('diamond', 2), ('parallel', 2), ('trapezoid', 2), ('wedge', 2), ('chevron', 1), ('check', 1), ('heart', 1), ('leaf', 1), ('flame', 1), ('bolt', 2), ('sprout', 2), ('sierpinski', 3)]
+shapes whose outline has corners off the hull (never pivots): 61
+square roots: 9488 (one per link length, the travel; the turns from pairs used none but t's |z|)
