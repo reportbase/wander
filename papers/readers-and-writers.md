@@ -3453,6 +3453,22 @@ both hemispheres. At a pivot read geometry is write geometry with a face (R1313)
 faceless turn. The pivot's whole turn is not the DHV, which is a synthesis of reads (R1314); a shape's own turn is
 write geometry (R1286).
 
+*Classical neighbours of the chain* (R1409; a ChatGPT comparison pasted by Tom, taken where Claude agrees, R863; Tom:
+"Add it"). The chain's mathematics is classical throughout. The read at a pivot, z = a_(k+1)/a_k, is the next link
+written in the frame of the link just walked: the transition of a discrete moving frame (Cartan's method in discrete
+form, the discrete Frenet frame of discrete differential geometry), as turtle geometry and the Whewell–Cesàro equation
+already name above. That a simple closed outline turns exactly once, and a crossing one any number of times, is Hopf's
+turning-number theorem (*Umlaufsatz*, 1935; cited from memory, to check), which runs 3–4 found on the library; what is
+ours is only the reading that the count is kept along the chain, never read at a pivot. The surveyor's traverse is the
+chain on the ground: each station oriented by a backsight to the one before, its angular closure checked against a
+count the surveyor keeps (*Reads and Writes in Physics* §1.1). The philosophical neighbour is Whitehead, named with the
+central hypothesis, and the observer-centred one Gibson, named beside the reader's sphere; a read here is the geometry
+of a standpoint, never perception. Active inference (sensing, acting, sensing) is not taken: it models an agent that
+predicts and acts, and a read predicts nothing, while a write is a thing in the world, not an action chosen. What is
+ours is the sorting (the sweep the read, the link the write, the next pivot where a new SHV stands), not the
+mathematics, and it claims no new physics (R1229). Left open, as R1390 left it: what selects the next pivot in a given
+shape.
+
 *Parallax is the smallest chain* (R1392): two pivots and one link, a read, a write and a read. The two reads held
 together across the link give B/d = 1/s₁ + 1/s₂, the place in links; s₁·s₂ = 1 on the circle on the link, the link's
 own corner, its inside the near field and its outside the far. Along a chain each pivot reads only the next (a
@@ -4347,6 +4363,8 @@ The mountain walk's two corners and paces: `plans/breath-note.md` §5. The strid
   *Physics Letters A* 128, 391–394.
 - Haar, A. (1933). Der Massbegriff in der Theorie der kontinuierlichen Gruppen. *Annals of Mathematics* 34, 147–169.
 - Hammer, S. (1945). Estimating ore masses in gravity prospecting. *Geophysics* 10(1), 50–62.
+- Hopf, H. (1935). Über die Drehung der Tangenten und Sehnen ebener Kurven. *Compositio Mathematica* 2, 50–62. (From
+  memory, unchecked.)
 - Hölder, O. (1889). Ueber einen Mittelwerthssatz. *Göttinger Nachrichten*, 38–47.
 - IAU (2015). Resolution B2, on recommended zero points for the absolute and apparent bolometric magnitude scales
   (the parsec as 648000/π au). XXIXth General Assembly, Honolulu.

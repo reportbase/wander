@@ -7614,6 +7614,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1409** (2 Dec 2026; a ChatGPT comparison pasted by Tom, Claude's reply, then "Add it"): *Reads and Writes* §9
+  "Classical neighbours of the chain": the read at a pivot is a discrete moving frame's transition (Cartan, discrete
+  Frenet frames); the rounds Hopf's turning-number theorem (1935, from memory, to check); the traverse; Whitehead and
+  Gibson pointed to where they stand; active inference not taken (an agent that predicts and acts). The sorting is ours,
+  the mathematics classical; what selects the next pivot stays open (R1390).
 - **R1408** (2 Dec 2026; Tom: "Update the demos with the physics changes"): R1407's §1.1 (the surveyor's traverse:
   backsight, the turn read from one link behind, one length the size, angular closure against a count kept) as an "In
   physics" note on `two-points.html` (new) and a sentence in `parallax.html`'s, with their `demos.html` cards; visible
