@@ -7614,6 +7614,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1402** (2 Dec 2026; Tom: "Add it"): CHN runs 3–4 in *Reads and Writes* §9, "On a shape library nobody chose for
+  the test", after the star passage: the chain holds on every loop, every corner past square marked by the pair's sign,
+  the inside at a pivot ½ − σφ/(2π) (the angle the writer's, marked), closing never giving the rounds, the read silent
+  only at a repeated pivot and a walk back (both resolved by the link, the write), and one pivot enough exactly for what
+  is star-shaped from it. Claude's readings, not ruled; no new claim beyond the runs.
 - **R1401** (2 Dec 2026; Tom: "Run it"): CHN run 4 (`runs/chn/chn4.py`), the library again with run 3's set-up faults
   removed, predictions M1–M5 first. Run 4a killed M4, M5 by my code (the bisector turned the wrong way); run 4b, the fix
   alone: M1 (square turns held: square and rectangle 0, diamond, parallel, trapezoid 2 at their acute corners), M2 (the
@@ -7621,7 +7626,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   pivots dropped) not killed; M4 killed by my bound (23 of 4,264 past 0.01, about 20 expected from sampling; past five sd
   only the rose's crossing pivot and the mug's walk back); M5 not killed but at the window, whose panes poke past its
   frame in draw's library (a data fault). The read cannot speak at a repeated pivot or a walk back; both need something
-  kept along the chain. Run 3's diamond clause corrected: a rhombus, its 2 real. Not in any paper.
+  kept along the chain. Run 3's diamond clause corrected: a rhombus, its 2 real. In *Reads and Writes* since R1402.
 - **R1400** (2 Dec 2026; Tom: "We have a shape library. Let's verify hypothesis with it."): CHN run 3 (`plans/chn-plan.md`,
   `runs/chn/chn3.py`, `runs/chn/library-dump.mjs`), draw's 100 library shapes read as chains of pivots, predictions L1–L6
   first. The chain held on every loop (L1, identities). Killed: L2 by the data (four outlines with pivots repeated to

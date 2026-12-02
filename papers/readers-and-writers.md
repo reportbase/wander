@@ -3398,6 +3398,32 @@ Claude's reading, not ruled.
   times its area outside it. So "the interior is the near field" is said of the outline as a whole, with the reach to
   the outline as the thumb, never of one link's circle.
 
+*On a shape library nobody chose for the test* (R1400–R1402; Tom: "We have a shape library. Let's verify hypothesis
+with it."; "Run it"; "Add it"). The chain was then read on draw's library of 100 shapes (CHN runs 3–4; its outlines as
+the editor makes them, 1 to 1,024 pivots a loop, holes and self-crossings included; predictions first). Run 3's kills
+were of my set-up and my guesses, run 4's of my code (the probe turned the wrong way, fixed and rerun) and my bound;
+the record is in the plan. What follows the first sentence of each point is Claude's reading, not ruled.
+
+- **The chain holds wherever it can.** On every loop the pairs are fractions, they multiply to 1, the closure sum is 0
+  and the outline comes back exactly; the count is 2n − 4 on every loop once pivots repeated to rounding are dropped.
+- **Every corner sharper than square is marked by the pair's sign**, and only those: the triangle 3, the diamond, the
+  parallelogram and the trapezoid 2 each (their acute corners), the five- to eight-pointed stars their tips, the
+  regular polygons, the square and the smooth round shapes 0, the cardioid's cusp 1 and the astroid's 4, once a square
+  turn in floats is held as square.
+- **The inside at a pivot is the pair's and the loop's sense.** At the pivot's own scale (a disc meeting only its two
+  edges) the share inside is ½ − σφ/(2π) at all 4,008 pivots of the simple loops to 10⁻⁹, but the window's four, where
+  the library's panes poke past its frame. φ is the writer's angle of the pair, marked; σ is the sign of the loop's
+  area, a sum of cross products. No size and no place enter.
+- **Closing never gives the rounds.** Loops that cross themselves go round 3, −2 and −4 to −7 with the pairs still
+  multiplying to 1. The count of rounds is kept along the chain, as R1398 found on the pentagram.
+- **The read is silent at exactly two kinds of pivot.** One repeated to rounding has no direction to read. One where
+  the outline walks straight back (the pair a negative real, the mug's handle) is a half turn with no sense and no
+  inside angle, so the count of rounds there is ambiguous by one. Both are resolved only by something kept along the
+  chain, the link, the write.
+- **Folded is not the same as needing a chain.** An L, stairs and a crescent are each seen whole from one pivot (an
+  inner corner); a fork, a Koch curve, a Hilbert curve and a spirograph are not. One pivot suffices for what is
+  star-shaped from it, R1331's statement, and the library sorts by that, not by how folded a shape looks.
+
 *Parallax is the smallest chain* (R1392): two pivots and one link, a read, a write and a read. The two reads held
 together across the link give B/d = 1/s₁ + 1/s₂, the place in links; s₁·s₂ = 1 on the circle on the link, the link's
 own corner, its inside the near field and its outside the far. Along a chain each pivot reads only the next (a
