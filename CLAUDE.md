@@ -874,6 +874,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
   genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. R1377 (Tom:
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
+  R1406 (2 Dec; Tom: "Update the essays and demos"): R1398–R1405 in essays 35 §8 and 26 §7, README row 35 and its
+  `essays.html` card, a note on `two-points.html` and its `demos.html` card; no new claim.
   R1405 (2 Dec; Tom: "So a pivot is the shv"; "Add it"): *Reads and Writes* §9 "A pivot is where an SHV stands": a
   chain of pivots is SHVs joined by writes; the pivot's whole turn the shape's write geometry, reached by an SHV from
   one link behind, never the DHV. **For new writing: say a pivot's read is an SHV; never call a pivot's whole turn the DHV.**

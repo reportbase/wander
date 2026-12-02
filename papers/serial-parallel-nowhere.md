@@ -7614,6 +7614,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1406** (2 Dec 2026; Tom: "Update the essays and demos"): R1398–R1405 in essay 35 §8 (four points: not held to one
+  side, the library, a needle's whole turn as a read's half, a needle an SHV) and its closing list, essay 26 §7, README
+  row 35 and its `essays.html` card, a note on `two-points.html` and its `demos.html` card; no new claim, no script changed.
 - **R1405** (2 Dec 2026; Tom: "So a pivot is the shv"; "Add it"): *Reads and Writes* §9, "A pivot is where an SHV
   stands": each pivot's read, faced at the next pivot, one hemisphere; the whole turn round it the shape's (write
   geometry, no face), held by no read there, reached by a second SHV from one link behind, placed by the incoming link

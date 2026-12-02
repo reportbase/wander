@@ -221,6 +221,24 @@ Two cautions. Several of these checks are identities, true by how the chain is b
 consistent, not that it is right. And the chain is the cycle of the paragraph above, so it stands where that stands: a
 way of synthesis and the central hypothesis, not a result.
 
+Three things followed the same day (Tom, R1398–R1405; *Reads and Writes* §9; CHN runs 2–5, predictions first). What
+follows each first sentence is Claude's reading, not ruled.
+- **The dividers are not held to one side.** A read has one hemisphere in front of it; a shape has no face, so the next
+  needle may stand anywhere round the last, back past square as at a star's tip. The sign of the pair's first number
+  marks that turn back, which a slope cannot; and coming home does not say how many times round (a star once, a
+  pentagram twice), which is a count kept along the chain.
+- **On a library of 100 shapes nobody chose for the test**, the chain holds everywhere it can: every corner sharper than
+  square is marked by that sign, the inside at a needle is fixed by the pair and the loop's sense alone, and one needle
+  is enough exactly for what is star-shaped from it (an L and stairs are; a Koch curve is not). The read is silent at two
+  kinds of needle only: one set down twice in the same place, and one where the outline walks straight back.
+- **A needle has the whole turn; a read has half.** The half-slope t = y/(|z| + x) runs once along a line as the next
+  needle goes once round, its corner the square turn and its horizon the walk back. It is the slope read from the point
+  one link behind, on the line the dividers came in on (Euclid III.20), the previous needle itself when the links are
+  equal. Counting by signs how often the product of 1 + i·t crosses its square line gives the rounds with no angle.
+- **So a needle is where a single hemispherical vantage stands**, and a chain is such vantages joined by writes, the
+  links kept. The whole turn round a needle is the shape's, with no face; no read at the needle holds it, and it is not
+  the dual vantage, which is a synthesis of reads.
+
 ## 9. Continuous or discrete, by the way it is held
 
 Is the universe continuous or discrete? The question is about the whole, and the whole is a synthesis, so the answer
@@ -245,7 +263,8 @@ The compass makes the whole of this essay visible.
   needle cannot see, so it takes another needle, and the baseline between the needles is the new thumb.
 - A fold takes needles inside it; from outside, only the convex hull.
 - An irregular shape is a chain of needles, a unit circle at each: the swing the read, the stretch to the next needle
-  the write, the interior the near field and the exterior the far.
+  the write, the interior the near field and the exterior the far; each needle a single hemispherical vantage, its
+  whole turn reached from one link behind.
 - Touching is a sum on one line; the round is squares of one thumb's legs.
 - The circle drawn whole is a synthesis, held on the page. A sweep becomes a larger shape in several ways (facings
   joined, new needles, silhouettes, a count), each adding one thing. Continuous or discrete depends on the way.
