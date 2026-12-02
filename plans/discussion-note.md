@@ -683,5 +683,6 @@ scaling, a write discrete and moved by it; a count and the number line in a unit
     and 1/s (the next pivot from this one, this one from the next), Ω the limit, met by no link; so the write is the 1
     (R1322 kept) and the new part is the chain, a unit circle a pivot. Then: the write is the scale-variant stretch between two pivots (neither the
     landing nor the pivot). **Tested:** CHN (R1388), nothing killed; as a single slope the other end reads −s, the
-    pair 1/z. **Open:** a ruling, then the paper. **Next step:** Tom's stress test, then a ruling, then the
+    pair 1/z. Then (Tom): each pivot is the next Cauchy heat, the same law set down again at
+    every pivot. **Open:** a ruling, then the paper. **Next step:** Tom's stress test, then a ruling, then the
     paper's §9 and §0.

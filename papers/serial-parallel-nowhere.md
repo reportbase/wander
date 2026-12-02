@@ -7680,6 +7680,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   word: R882 and R1038 keep bare "extent" for a distance in thumbs, which scaling does not move; here Tom says "scale
   variant extent", the stretch itself, so in new writing say "the stretch between the pivots" or "the link" for the write.
   Open: a test that could fail (a chain built from s, 1/s and thumb ratios alone, on irregular outlines).
+  Then, after CHN (Tom: "Each pivot is the next cauchy heat"): **each pivot is the next Cauchy heat**: the heat is
+  not one map over the whole shape but is set down again at every pivot, the same law each time (R1107), centred there
+  and scaled by that link's thumb. Claude's reading, not ruled: this is the relay (SUM, RLY) laid out along a shape, each
+  round a read from its pivot and a write of the link; in CHN's terms where the next pivot falls on this pivot's heat is
+  the reading z, its heat the share x²/(x² + y²), a fraction; a square turn puts the next pivot at the heat's horizon
+  when the zero is the link just walked.
 - **R1386** (2 Dec 2026; Tom: "1 2", to Claude's two offers after essay 36). (1) *Reads and Writes* §9 gains
   "Completions, in one account" at the head of the completions stretch, before WOS's passage: nine numbered points (a
   finite target a finite cycle; a completion what is neither read nor kept write; three kinds; a law in place of a limit;
