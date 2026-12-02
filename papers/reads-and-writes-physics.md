@@ -27,7 +27,8 @@ backsight and angular closure as the physical instance. Since R1416 (R1409–R14
 (the ground picking the next pivot, the hull's corners), a room swept from one pivot with many traces (an open path
 needing no closure) and parallax as the change of the pivot (§7.1). Since R1420 (R1418 carried in) a pull is said to
 be not a look, a read with no face (the abstract, §6.4), and the run-by-run record behind *Reads and Writes* is named in
-Code and data (`papers/reads-and-writes-runs.md`).*
+Code and data (`papers/reads-and-writes-runs.md`). Since R1422 (R1421 carried in) an amount in a unit is bookkeeping about a write,
+never a write, whatever the R788 and R896 lines above say of their day; the body already says so (§1.1).*
 
 ## Abstract
 

@@ -7614,6 +7614,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1422** (2 Dec 2026; Tom: "1 2"): R1421 carried on. *Reads and Writes in Physics*' head says an amount in a unit
+  is bookkeeping about a write, whatever its R788 and R896 lines said of their day (the essays already were clean). The
+  physics paper's §6.4 wording (a pull is not a look but a read with no face) in an "In physics" note on `look-pull.html`,
+  `thin.html`'s note and the look-pull card on `demos.html`; `look-pull.html`'s "nothing here calls the pull a read" now
+  "a look". Visible wording only.
 - **R1421** (2 Dec 2026; a second review of *Reads and Writes* pasted by Tom, taken where Claude agrees, R863): D4's
   drift closed: seventeen places that still called an amount in a unit (metres, seconds, a curvature, a speed, ranges,
   areas, a₀) "a write" now say "an amount" or "bookkeeping about a write", the unit's bearer the write; two references to
