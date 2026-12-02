@@ -7614,6 +7614,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1418** (2 Dec 2026; a Gemini review of *Reads and Writes* pasted by Tom, taken where Claude agrees, R863; Tom: "1 2 3
+  4"): (1) **a pull is a read with no face, not a look** (R1318, R1345 carried through): D2's read is the faced read, the
+  look; a place with no facing takes in every direction summed, a faceless read; the seven older "a pull is not a read"
+  in §7 now say "not a look". (2) **Withdrawn wording taken out of the body**: R1235's "gravity's take is the DHV's" and
+  "the DHV met in the world" (withdrawn by R1240), and R1338's organizer passage and every "who synthesizes" (narrowed
+  by R1346; "Continuous or discrete, by the way the whole is held"); the record stays here. (3) Five stale
+  cross-references fixed (§5 "K and N", §1's DHV heading, §2's "π with the direction", §8's "One thumb, two thumbs,
+  three", §1's "The Cauchy averages to itself"). (4) **The run record kept apart**: §7's "Gravity on the stage: the
+  record, run by run" (with its open items, all answered or tried), §9's CHN runs ("Tested", "On a shape library") and
+  the eleven completion runs (WOS–TPS) moved word for word to `papers/reads-and-writes-runs.md`, each replaced by a
+  pointer; the paper 83,517 → 75,414 words. A new run's record goes there, its account into the paper. Essay 36's
+  sources point to it. No claim changed.
 - **R1417** (2 Dec 2026; Tom: "Update the demos with the physics changes"): R1416's §1.1 and §7.1 in the "In physics" notes
   of `two-points.html` (rolling contact; a room swept from one pivot, Donders' and Listing's laws, unchecked),
   `parallax.html` and `head-turn.html` (parallax the change of the pivot; a pure turn places nothing) and their

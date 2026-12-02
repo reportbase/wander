@@ -1,0 +1,441 @@
+# Reads and Writes: the run record
+
+*A companion to* Reads and Writes *(`papers/readers-and-writers.md`). Since 2 December 2026 (SPN R1418; Tom: "1 2 3 4",
+to a Gemini review taken where Claude agrees, R863) the paper keeps the definitions, the accounts and the open
+questions, and the run-by-run record lives here, moved word for word from the paper, unchanged. Where a passage below
+says "above" or "below", it means the paper as it stood when the passage was written. The paper's accounts ("Gravity on
+the stage, in one account", §7; "A shape is a chain of pivots", §9; "Completions, in one account", §9) are the place to
+start; this file is what they rest on. A new run's record goes here, its account into the paper.*
+
+## 1. From §7: gravity on the stage, run by run
+
+**Gravity on the stage: the record, run by run.** A working record, kept here so later work can tighten the
+connection between observation and gravity. Each item is exact arithmetic on Newton's pulls or the thin lens, checked in
+FCL's runs (`plans/fcl-plan.md`, `runs/fcl/`; essay 33; the demo `look-pull.html`), and each is classical in its
+mathematics. What is ours, and unsearched, is setting them beside the read.
+
+*What the Cauchy gives as ways to think about gravity.* The thread's product is a way of thinking about known gravity,
+and small insights count (R1190). That the stage's account and the classical one give the same results wherever both
+were worked is itself a result (R1189): each run is a place the two could have parted and did not, and what
+distinguishes the forms is what each needs, never a different number. What the stage's account adds is a separation
+(R1195). The classical formula has two factors, a weight over directions and the matter met along each, and holds both
+as gravity's, the weight a consequence of the inverse square. Here the weight is the stage's heat: the law of a
+standpoint's directions, the same for a look with no mass in it and for every arrangement of matter. What is gravity's
+is on the paint's side, the amount along each direction. The separation is of roles; a pull needs both, and no
+classical number changes. The separation runs one way only (R1197): the Cauchy form, a theorem for any pull falling as the inverse square (its potential harmonic, the Poisson kernel its weight), fixes the heat and says nothing about the paint, and different paints can give the same pull outright (a point mass and a uniform shell of the same mass pull alike everywhere outside the shell; matter rearranged inside a body without changing its outer field is not met outside), the classical non-uniqueness of the gravity inverse problem. So a density, a shape or a depth comes from elsewhere (run 11's line and ball curves not told apart). Each item below is a case of it. Eight so far, each from a run, each classical in
+its mathematics, the details in the lists below:
+
+1. *Corners without an amount.* A pull through a plane has the look's corners (half within one height across a thumb,
+   a third in the square); the mass sets only the size (run 2).
+2. *Depth from shape.* A buried line's depth is its profile's half-width at half height, read with no density (run 7).
+   Checked once on measurements: a railway tunnel's depth to about 12%, the reading unmoved when every value is
+   multiplied by 7 (run 11).
+3. *A balance point as a fixed point.* Two pulls cancel where the distances' ratio is the square root of the masses'
+   ratio, the fixed point of an exchange, as the corner is for a read; but the place is owned by an amount (run 3).
+4. *Lensing.* The Einstein ring is that exchange's fixed circle, half of all images inside it; along a line through
+   the lens the Cauchy is kept, by one mass or several (runs 5, 8).
+5. *Masses stand to pulls as V stands to a read.* No ratio of directions or of strengths gives a mass; ratios give the
+   masses' ratio, and one strength in a unit gives GM (run 9).
+6. *Add against subtract.* A look's two halves add and a pull's subtract: the read's is a median, an order statistic,
+   and the pull's a first moment, a sum, so gravity is on the paint's side of §4's split (runs 6, 10).
+7. *A look takes the front; a pull takes the depth.* Split by direction, the pull at a place is a fixed weight a
+   direction times the mass along it: the inverse square cancels against the way volume grows with distance, so the
+   distance drops out and each direction gives its column, the density times how deep the matter goes along that line
+   (GRV). For an even density that is the depth itself: more depth along a direction, more pull from it. A look takes
+   only the first thing met along a direction, and no depth is in it, which is why a read holds no distance; a pull
+   takes everything along the direction, front to back, nothing hidden behind anything. So the stage's heat is the same
+   for both and the paint differs: the front for a look, the depth for a pull, and the depth is why a pull carries an
+   amount. Three classical cases, worked by hand and not a run: inside a shell opposite directions have equal depth and
+   cancel (Newton's own argument); on an even ball the depth along a direction is the chord, and the chords sum to the
+   surface's pull, (4/3)πGρR; above a flat slab the depth grows with the slant exactly as the facing's cosine shrinks,
+   so every direction counts alike (run 7). This depth is the matter along a line, not how far down a body lies: a body
+   buried deeper gives a wider, lower curve with the same total (item 2). Observation has a depth of its own, how far
+   along a direction in thumbs, laid on a read by the thumb or had from two looks (§6); it seems the counterpart of
+   gravity's depth, both lying along the direction where the stage's heat lies across it. How far the likeness goes
+   was then checked (run 12, exact, nothing killed). It holds in how each depth is had from two places: a counted step
+   turns two takes into a depth in steps with no amount, two looks by 1/(d/B) = 1/s₁ + 1/s₂ and two pull strengths
+   along the line by d/B = 1/(√ρ − 1), ρ their ratio, with no mass in it; gravity has a parallax of its own. It stops
+   at the lay. Observation's depth is laid by the thumb: half within one thumb, the exchange d ↔ H²/d, unmoved by
+   scaling. Gravity's is laid flat: every length of matter counts alike at any distance, the half point is the middle
+   of the matter and not a length of the place's, no exchange fits it (the best misses by 0.17), and scaling moves it.
+   So the one is a ratio and the other an amount. And a pull's direction is a sum: two of them cross on a single mass,
+   but on a pair of masses 2a apart they cross off the centre by 3(a/d)², where two looks at a thing cross on it.
+8. *An orbit as a stage and a payload.* A two-body orbit splits the same way (ORB runs 2–3, exact). Its stage:
+   taken evenly in the eccentric anomaly, the direction of the planet from the Sun has the wrapped Cauchy of width
+   β = (1 − √(1 − e²))/e, centred on the orbit's far point, set by the eccentricity alone, with no amount in it. Its
+   payload: the time spent per direction is that stage times r/a, the distance in the orbit's own size, exactly, and
+   nothing else does it once the stage is fixed (the clock divided by the stage). The payload averages 1 over the stage
+   and 1 + e²/2 over time. Summed over the stage it is Kepler's equation, M = E − e·sin E, so the one step that takes an
+   iteration, where the planet is at a given time, is the payload's sum inverted. The amounts come in only at the
+   period, 2π√(a³/GM), which has no e in it; scaling the orbit moves neither stage nor payload. The clock's own law
+   over directions, 1/(1 + e·cos ν)², is on no wrapped Cauchy (the nearest misses by 5%, 25% and 129% at e = 0.3,
+   0.6, 0.9). Where the stage stands (runs 4–5, exact): β is the half-slope of the angular eccentricity (e = sin φ,
+   β = tan(φ/2)), and with e = tanh η the map from E to ν is a hyperbolic translation by η, the form of relativistic
+   aberration with the speed e; two such maps compose by velocity addition, and the stage's far-over-near ratio is
+   r_max/r_min. A shared form, not a claim that an orbit is a boost. Classical in every part (the half-angle relation,
+   β as Brouwer and Clemence define it, the areal law, McCullagh's 1996 closure of the wrapped Cauchy under maps of the
+   circle); the sorting is the item. A prior-work search, its expectations committed first (`plans/orb-literature.md`,
+   two searches; Gauss's *Theoria Motus* opened, Brouwer and Clemence not) found the map in Gauss's own form (Book I,
+   Art. 8, tan ½E = tan ½v·tan(45° − ½φ)) and β in the textbooks. The likeness to aberration is named once, in an
+   unrefereed paper, "Gudermannian – Kepler Equations of Planetary Motion" (academia.edu/3832741, author and date
+   unknown, its abstract seen, its text not), writes the anomaly relation as a Lorentz transformation "similar to light
+   aberration equations"; it is not in the standard accounts (Wikipedia's "Relativistic aberration", "Eccentric
+   anomaly" and "True anomaly", opened), where a known result would be explained (Tom, 25 November), so it is not well
+   known. Not found: the composition by velocity addition, the stage as a wrapped Cauchy from −β, time
+   per direction as the stage times r/a. Recorded for later confirmation, not claimed. Past the ellipse (runs 6–8,
+   exact): on the parabola the directions from the focus, taken evenly, land across the axis as the Cauchy of scale p,
+   y = p·tan(ν/2), the lighthouse at half the rate, and the clock over y is that density inverted (Barker's equation
+   its sum); on the hyperbola the even directions give tan(ν/2) the Cauchy cut at the asymptote's half-slope; the
+   payload r/a holds on every conic (dM = (r/a)·dF); and the ellipse of eccentricity e and the hyperbola of 1/e share
+   k exactly (tanh η and coth η), their maps differing by tan ↔ tanh, the parabola the exchange's fixed point.
+
+None of this is new physics or a mechanism, and a pull is not a look (R1183, R1318). "New" is said of the way of thinking: the
+formulas are classical, and that an even spread from a point lands on a plane as the Cauchy is in print for light.
+
+*Where a pull keeps the read's law.*
+
+- A point mass one height d from a plane spreads its pull through the plane as the Cauchy of scale d: half within √3·d
+  of the foot round it, half within d across one thumb, a third inside the square of side 2d. These are the read's own
+  shares (§3), with the height in the thumb's place.
+- A flat sheet's pull at a height is 2πG times the Cauchy-weighted average of its density, and a ripple in the density
+  fades as e^(−kh) with height, which is §3's stepping back. The sheet leans away from the place, carrying √(1 + r²) of
+  matter per direction at slope r, and a facing takes exactly that back, so the sheet's pull straight down is even per
+  direction, the uniform turn.
+- A buried body is found as a standpoint is. Along the ground over a long buried cylinder the pull is exactly a Cauchy
+  curve, and its depth is the curve's half-width at half height; over a ball the half-width is 0.77 of the depth. This is
+  "find the z" (§2) used in practice: the law's scale is the distance to its source. (Geophysics' depth rules, checked in Unsworth's lecture notes, and
+  upward continuation, Blakely 1995 §12.1; `plans/fcl-literature.md`.)
+- Light bent past masses on one line keeps the Cauchy along that line: images that follow the Cauchy with point z come
+  from sources that follow the Cauchy with point z − Σ εᵢ/(z − aᵢ), and Cauchy sources are seen as one Cauchy per
+  image. With one mass the two images multiply to −1 in units of its ring, the read's own exchange (§9), and half of
+  all images lie inside the ring whatever the sky. Over the whole screen the family is not kept.
+
+*Where a pull differs.*
+
+- It carries an amount. From one place a pull gives only M/d², never M or d; the direction of a pull is unmoved by
+  scaling and its strength is not.
+- It has no facing. Given one for a moment, what is taken from in front less what is taken from behind is the pull along
+  that facing, where a read's two halves add to all there is. Six facings give the whole pull. The facings without their
+  directions give one amount only. Inside an even shell every facing equals its opposite: the nothing there is a balance,
+  each side far from nothing.
+- One facing of an endless even world has no total (a sideways take over a sheet grows without limit), as the Cauchy has
+  no mean; only the difference of opposite facings has a limit.
+
+*Corners that an amount owns.* The read's corner sits where the thumb puts it. The corners below have the same exchange
+and are placed by masses.
+
+- Two masses at rest: the pulls cancel where the distances' ratio is the square root of the masses' ratio, ρ = √μ, the
+  fixed point of ρ ↔ μ/ρ. Scaling every length, or both masses alike, does not move it. The places of equal pull are a
+  sphere (Apollonius), and every net pull on it points at the meeting place.
+- The same pair in orbit: five balance points; the two off the line stand at equal distance from both masses for every
+  mass ratio, the corner back at 1; between the masses the square root becomes a cube root.
+- A ball: inside, the pull grows in proportion to the distance from the centre, and outside it falls as 1/x², greatest
+  at the surface. With size, two balls keep the meeting place where points have it while it is outside both, and each
+  gains a balance point near its own centre. The meeting place never enters a ball: it meets that inner point one third
+  of the way between the centres and both go.
+- A lens: its ring, where the two images exchange.
+
+*Open, for later sessions.* (1) Answered (FCL run 10, exact but for two seeded checks): the subtraction is on the
+read's side too. A read has one odd moment of its own, the heat met below the corner less the heat met above it; it is
+zero on the bare stage, which is the corner being the median, and to first order it is how far a lopsided paint moves
+the median of what is met (by −ε·∫ of the near half, for a weight 1 + ε·f). A pull is the same parity taken with
+amounts: the first moment of the paint, each source's amount over its distance squared times its direction, over two
+looks back to back. Opposite halves subtract because that moment is a vector, as a total's halves add because it is a
+scalar; "a look adds, a pull subtracts" is order 0 against order 1 of one paint, and an even paint gives neither. The
+two are different moments: the read's weighs a direction by which half it is in, the pull's by its amount and its
+cosine to the facing, so a paint can move one and not the other (a circle painted 1 + ε(cos θ + 0.8·cos(3θ − 1)) has
+its first moment at 0° and its balance axis at 8.25°), and an increasing map of the amounts moves the pull and never
+the count. So the read's is an order statistic and the pull's a sum: §4's split, the median the heat's and the mean the
+paint's, with gravity on the paint's side, its centre of gravity in the literal sense. Where light goes with mass the
+pull's direction is the sky's brightness dipole (known, and used for the Local Group; from memory). And a read-side
+moment with the cosine weight and no amount exists (COS, exact): take the paint as presence only, a direction occupied
+or not; its first moment D = ∫ o(u)·u dΩ is the projected solid angle (the view factor, classical), a facing's take
+less its opposite's is n·D, and scaling the world or any increasing map of the densities leaves it where it is. A pull
+is the same integral with each occupied direction weighed by an amount, its column: for a ball D = π(R/d)², an inverse
+square in a ratio of lengths, and the pull is G·ρ·(4R/3)·D at every distance outside (for a shell (4/3)(R³ − a³)/R²),
+the cosine-weighted mean column one number fixed by the body (Newton's shell theorem read so); a cube's changes 43%
+between half a side and twenty sides off. A read counts a direction once, a pull sums all along it: a ball hidden
+behind another adds nothing to D and its whole share to the pull. Taken as a starting point, this is a derivation
+path (CLM, exact): "a direction's pull depends only on how much matter lies along it, not where" is equivalent to the
+inverse square (1/r^(D−1) in D dimensions); from it alone, summing directions gives the shell theorems with no field
+equation solved, outside the mass at the centre, inside nothing (a chord meets a sphere at equal angles at its two
+ends, so each direction and its opposite carry equal columns); the outside theorem alone also admits a force growing as
+r, and the inside one removes it. The path is Newton's own (*Principia* I, Propositions 70 and 71; the converse is in
+the standard account), with Gauss's law its field-equation form: known, and here it is the read's cosine weight with
+each direction weighed by its column. What it says about the framing (R1228): the inverse square is the one law under
+which a pull, like a read, holds no distance along a direction. A read has each direction and what paints it, never how
+far along; a place's pull has each direction and how much matter lies along it, never where along it. The law keeps the
+pull to the read's situation and adds per direction only the amount, so the stage and the paint are the line along which
+the classical law is built. This is support of the kind the framing can have (R1229): it derives the same result,
+no new or different physics (Newton's cone argument already holds the content), and here a simpler route to one part,
+the inside of a shell from a chord's two equal angles with no field equation; and a pull is still not a look: it shares the stage
+and sums along each direction where a read counts once. Light and gravity stand on it alike (LGS, LNS, exact): the
+brightness theorem (radiance unchanged along a ray) is light's inverse square as the column is gravity's, so a ball's
+light is B·D and its pull Gρ(4R/3)·D on one D, and one ball's pull over its light is a mass-to-light reading with no
+distance in it (a cube's moves 76% between half a side and twenty sides; a medium that absorbs breaks light's half);
+and a lens reads the pull's own take, the column along the line of sight, laid on the sky's plane with the pull's law
+one dimension down (1/r), so only the column inside the impact radius bends the light. What the look sees bent is a
+column's pull, carried to it as directions. Classical in every part; support by the same results.
+(2) Answered for two masses at rest (FCL run 9, doubles): yes. On the line between them the meeting place is where the
+pull's direction flips, found with no strength, no mass and no G; off the line, the pull's directions at four places a
+counted step apart, or directions and ratios of strengths at three, give both masses' places and their ratio in steps.
+The masses are in no ratio: they stand to the pulls as V stands to a read, and even one strength in a unit gives only
+GM, G being a second amount carried in. The distances' ratio at the meeting place, squared, is the masses' ratio, as a
+read's corner gives a breadth in thumbs. The same holds for a ball, a lens and the pair in orbit (GDI, exact): a ball's
+centre from two directions and never its radius, which only strength ratios inside it give, in steps; a point lens's
+ring √(θ₊|θ₋|) and the source's place from the images' directions, their brightness ratio the square of their
+distances' ratio, so the unseen lens is placed by it; the turning pair's mass ratio, separation and places from six
+directions, unmoved by scaling with Kepler's rate. The lens's mass needs its distances. For a point mass the ring is the
+geometric mean of the images' distances, the exchange's corner; for an isothermal sphere it is their arithmetic mean:
+which mean is the corner belongs to the deflection law, the paint, not to the stage. (3) Tried once (FCL run 11), on the one clean site an open search found: two measured profiles across a railway tunnel
+of built depth (Blecha and Mašín, the Březno tunnel; the values read from the paper's figure). Fitting the Cauchy's curve
+gives the depth from the profile's width alone, with no density: 18.9 ± 2.3 m and 13.6 ± 1.8 m against mid-heights of
+16.25 m and 17.25 m, their mean 15.6 ± 1.4 m against 16.75 m. So the rule holds there to the profile's noise, about
+2 m in 17, and no better; the same data cannot tell the line's curve from the ball's. On a messy site (Medford Cave,
+Butler 1983) a passage 24 ft down reads as 7 ft, shallow bodies owning the profile. Classical, and a test of the depth
+rule only. A second site (FCL runs 13–14): a quantum gravity gradiometer over a utility tunnel in Birmingham (Stray et
+al. 2022, its Source Data), where the rule moves to the gradient. Its two sensors, at distances D₁ and D₁ + b from a
+line, read zero where x² = D₁(D₁ + b): the crossings sit at the geometric mean of the two distances, the exchange's
+corner again. The fit gives D₁ = 1.64 ± 0.39 m against the 2.0 m the building plans give (my first report, 2.64 m, was
+the fit's mirror solution with the sensors swapped, taken by its absolute value; my code). On curves with no noise the
+tunnel alone, a box 2 m across, reads 2.11 m, nearly as a line, and the walls and ground of the authors' own site model
+pull the reading to 1.82 m; the data sit within half an error of that. Two measured sites, both within their errors,
+with no density and no G; still two sites, and errors of 9–24%. The same curve's height (DEN, R1311): with the depth read,
+A = 2Gλ gives the missing mass per metre, G carried in; −3,778 ± 1,434 kg/m against the plans' −7,454 (the box at
+−1,800 kg/m³), 49% short and killed, but within half an error of the authors' site model read the same way (−4,377). The
+walls and ground move the depth read 14% and the mass read 46%: the width is the stage's and hardly notices the
+neighbours, the height is the paint's and takes up everything in view. Put as a rule (R1315): **the width reads where,
+unmoved by the neighbours; the height reads how much, of everything in view**, so a mass read from a curve is the
+whole site's until the other bodies are known and taken out, and naming it one body's is bookkeeping. No density comes out of the curve; one comes out
+only with the plans' area divided in (R1197), and with the tunnel's area alone it reads 912 kg/m³, half the soil's,
+because the mass is the site's. (4) Begun (MVM,
+exact) for a mass in uniform motion: a look and a pull, one direction at rest, part. The look points where the light
+left, the retarded place, and the present place follows only with the speed and the distance carried in; the pull in
+linearized gravity points where the mass is now, departing only at order β² (a uniformly moving charge's field points
+there exactly). Scaling every length and time moves neither direction. Past β = 1/√3 the pull on the line of motion
+reverses (known, and debated). Light's delay past a lens sorts the same way (LDL, exact): the two images' delay has
+its shape from their directions alone, for a point mass ½(q − 1/q) for the extra path and ln q for the slowing, q the
+ratio of the images' distances from the lens (the slowing the exchange's own logarithm, the geometric part never the
+smaller), while for an isothermal sphere the extra paths cancel and the delay is all the slowing; its size is an amount,
+4GM(1 + z)/c³ for the point mass, so a delay counted in days gives the mass with no distance. An accelerated mass
+(ACC, the exact retarded fields) sorts the same way: a source at rest but accelerating is looked at, and pulled by an
+opposite charge, toward one place, ½aT² along its acceleration (T the light-time), where it will be a light-time later;
+its weak-field gravity pulls toward a place seven times as far, (7/2)aT², the departure a·r/c² times the sine of the
+angle, unmoved by scaling every length and time. What accelerates the mass is left out, and its own field would add,
+so the 7/2 was the moving mass's part of the pull; a pair in orbit, each mass accelerated by the other and nothing left out at the first post-Newtonian order (ACC run 2, checked exactly against the Einstein–Infeld–Hoffmann equation), keeps it: the partner adds terms in G² and in the velocities and none with an acceleration (classical). (5) Done once (`plans/fcl-literature.md`): that an even spread from a point lands on a plane as the Cauchy is in
+print for light (Lu 2020; Dupuy, Belcour and Heitz 2019); its statement for gravity beside a standpoint's directions,
+the add-and-subtract difference and the Cauchy kept along a line of lens masses were not found, in one search. None of
+this is new physics, and a pull is not a look (R1318).
+
+## 2. From §9: a shape as a chain of pivots, the tests (CHN)
+
+*Tested* (CHN, R1388; `plans/chn-plan.md`, `runs/chn/`; predictions first, nothing killed). To test it the read at a
+pivot had to be made definite. As run, the definition was Claude's: standing at a pivot with the link just walked as the
+thumb and as the zero, the next pivot is read as a pair z = [x : y], its reach along the thumb and its reach across,
+both in thumbs. The slope is y/x, and the next thumb against this one is √(x² + y²), the read's one root. Since R1390
+(Tom: "Yes, add both and merge") the read at a pivot is aimed at the next pivot, as point 9 has it: the thumb and the
+zero are the link ahead, the next pivot is the corner, and what carries the shape is where the previous pivot falls,
+the pair −1/z. The numbers are the same ones counted from the other zero, so the run stands as it is; the results below
+are stated in z. The shapes were
+PTB's U-shaped octagon, a 16-vertex spiral corridor and a seeded irregular 12-gon, all with rational pivots.
+
+- **The chain is fractions.** Every pair is two fractions, with no root, angle or limit.
+- **It holds no size, place or facing.** Moving, turning or scaling the shape changes no pair. The links' lengths squared
+  change by the scale squared. So the chain is a read and each link a write.
+- **The count is the shape's.** n pivots give 2n − 4 free numbers (12, 28 and 20 here), the shape with place, facing and
+  size taken off.
+- **The shape comes back exactly** from the pairs alone, and one link given a size gives every other.
+- **One pivot cannot do this.** The best single pivot sees 72% of the U's outline and 38% of the spiral's. The chain
+  reaches all of both, since each pivot needs only the next.
+- **From the other end.** The chain walked the other way has the reciprocal pairs, and the thumb ratio inverts. As a
+  single slope the other end reads −s; it reads 1/s only with the frame's two legs exchanged. So "s and 1/s" is exact
+  for the pair and for the thumbs, and for the slope it names the other facing. Where a turn is square, x = 0 and the
+  slope chart puts the link at its horizon; only the pair states it.
+- **A root is forced only by evenness all round.** Of the regular polygons with 3 to 12 sides, only the square has pairs
+  of fractions (Niven). Irregular shapes with rational pivots force none.
+- **A misread link is detected and not placed.** The chain then fails to close by exactly δ times the stretch from the
+  misread pivot back to the start, and every pivot could have made the same gap.
+- **A curve's own numbers are approached, never reached.** With uneven pivots on a circle, the curvature squared comes
+  out exactly 1/R² and the turns compose to one round with no 2π used. On an ellipse the curvature's error falls
+  fourfold a doubling of pivots, and the chain's perimeter is short at every count. Curvature times the thumb is unmoved
+  by scaling; curvature is not (R1104).
+
+Several of these are identities once the pair is defined (the fractions, the invariance, the rebuilding), so they check
+the definition more than a claim. The ones that could have failed are the count, the single-pivot bounds, the misread
+link's exact form, the regular polygons and the ellipse's rate. All of it is classical: a polygon's intrinsic
+description (turtle geometry, a curve's Whewell or Cesàro equation), Menger's curvature, Niven's theorem. The sorting,
+the sweep the read and the link the write, is Tom's, and it is the central hypothesis drawn as a figure, not a result
+about the world.
+
+*On a shape library nobody chose for the test* (R1400–R1402; Tom: "We have a shape library. Let's verify hypothesis
+with it."; "Run it"; "Add it"). The chain was then read on draw's library of 100 shapes (CHN runs 3–4; its outlines as
+the editor makes them, 1 to 1,024 pivots a loop, holes and self-crossings included; predictions first). Run 3's kills
+were of my set-up and my guesses, run 4's of my code (the probe turned the wrong way, fixed and rerun) and my bound;
+the record is in the plan. What follows the first sentence of each point is Claude's reading, not ruled.
+
+- **The chain holds wherever it can.** On every loop the pairs are fractions, they multiply to 1, the closure sum is 0
+  and the outline comes back exactly; the count is 2n − 4 on every loop once pivots repeated to rounding are dropped.
+- **Every corner sharper than square is marked by the pair's sign**, and only those: the triangle 3, the diamond, the
+  parallelogram and the trapezoid 2 each (their acute corners), the five- to eight-pointed stars their tips, the
+  regular polygons, the square and the smooth round shapes 0, the cardioid's cusp 1 and the astroid's 4, once a square
+  turn in floats is held as square.
+- **The inside at a pivot is the pair's and the loop's sense.** At the pivot's own scale (a disc meeting only its two
+  edges) the share inside is ½ − σφ/(2π) at all 4,008 pivots of the simple loops to 10⁻⁹, but the window's four, where
+  the library's panes poke past its frame. φ is the writer's angle of the pair, marked; σ is the sign of the loop's
+  area, a sum of cross products. No size and no place enter.
+- **Closing never gives the rounds.** Loops that cross themselves go round 3, −2 and −4 to −7 with the pairs still
+  multiplying to 1. The count of rounds is kept along the chain, as R1398 found on the pentagram.
+- **The read is silent at exactly two kinds of pivot.** One repeated to rounding has no direction to read. One where
+  the outline walks straight back (the pair a negative real, the mug's handle) is a half turn with no sense and no
+  inside angle, so the count of rounds there is ambiguous by one. Both are resolved only by something kept along the
+  chain, the link, the write.
+- **Folded is not the same as needing a chain.** An L, stairs and a crescent are each seen whole from one pivot (an
+  inner corner); a fork, a Koch curve, a Hilbert curve and a spirograph are not. One pivot suffices for what is
+  star-shaped from it, R1331's statement, and the library sorts by that, not by how folded a shape looks.
+
+## 3. From §9: completions, run by run
+
+*The test R1348 asked for* (WOS, R1359–R1360; `plans/wos-plan.md`, `runs/wos/`; Tom: "add it and merge"). Each way was
+written out in exact fractions as reads (slopes, composed by s ⊕ a), kept writes and counts, with a tally of every angle,
+trigonometric call, π, square root and limit it needed. A new trace (½ ⊕ ⅓ = 1), a new pivot (a point placed from two
+slopes and one step), more pivots (a U octagon, each corner hidden from some single pivot, placed whole and exactly from
+four), the silhouettes of a polygon (its hull from as many looks as it has edges), a count of steps (3 as 4 strides of
+7/10 and 2/7 of one) and the join of four facings (t ↦ (t + 1)/(1 − t) four times returns every t) all came out with
+every tally zero: each is a finite read–write cycle and nothing else. The parts that are neither appeared only where the
+target needs a completion. One is the round's total: no rational half-slope but 0 and 1 returns within 200 composed reads
+(Niven), and reads of half-slope 1/m pass the horizon at counts N with 2N/m above π (4, 16/5, 79/25, 1571/500). The other
+is the hull of a curved outline: n tangent looks at rational points of the circle give a rational area above π at every n,
+by 0.858 at n = 4 down to 1.8·10⁻⁴ at n = 256. Post hoc, the two completions are one number: the curved hull tends to the
+round's area, π, the total the facings need. So silhouettes are finite for a polygon and a limit for a curve; the split
+is by the target, finite or needing the round's total, and whichever way asks for that total meets it only as a limit.
+Runs 1–2 were killed by my code (the tally counted the `log` calls of the comparisons with π and of their printing); run 3
+killed nothing. A reading, Claude's.
+
+*Is the completion π, or only a limit?* (CPL, R1361–R1362; `plans/cpl-plan.md`, `runs/cpl/`; Tom: "add it and merge").
+Three curved targets were read the same way, in exact fractions, every tally zero. An ellipse's tangent hull is exactly ab
+times the circle's from the same rational points, so its limit is π again. A parabolic segment is a limit for Archimedes'
+exhaustion (short by exactly 4/3·4⁻ᵏ) and for its tangent hull (over by exactly 2/(3n²)), yet Simpson's rule on three
+reads gives its 4/3 exactly: a law in place of the limit (R864). The area under xy = 1 from 1 to 2 is bracketed by
+rational chords above and rational tangents below at every n, and no finite rule reaches it: it is ln 2. That area is
+the same, exactly, on [a, 2a] for every a, so it is a reading, unmoved by scaling, as the turn's share is. So the part
+that is neither read nor kept write is a completion whose value no fraction is, and there are at least two: π for the turn
+and the logarithm for the scale, the totals of the read's two charts ("π with the direction, e with the distance", §2).
+A curve whose total is a fraction needs none. Classical throughout (Archimedes, Simpson, Saint-Vincent, Lindemann); the
+sorting is Claude's.
+
+*And for length* (ARC, R1363–R1364; `plans/arc-plan.md`, `runs/arc/`; Tom: "add it and merge"). Length reaches further than
+area. A segment between rational points has length √(a fraction), so a polygon's perimeter already needs roots where its
+area did not. The exception is the circle: a tangent polygon at its rational points has each side twice the tangent of a
+rational half-gap, composed by tangent subtraction, so its perimeter is a fraction with no root at all, above 2π at every
+n. The parabola's chords need a root each, and their limit is √5 + ½·ln(2 + √5), a root and the scale's logarithm, found
+exactly by an integer-relation search. The ellipse's rim (a = 2, b = 1, 9.68844822…) and the arc of xy = 1 from 1 to 2
+(1.13209039…) need a root for nearly every side, and their limits are related to no π, logarithm or root in the bases
+searched (300 digits, coefficients up to 10¹²). So the completions length needs are of at least three kinds: the turn's,
+the scale's and the elliptic. That last is bounded by the search, not proved; that these lengths are not elementary is
+classical (Liouville; Schneider 1937). Run 1 was killed by my code and my search bound (chance relations at 80 digits);
+run 2 killed nothing. A reading, Claude's.
+
+*Where the elliptic comes from* (SEC, R1365–R1366; `plans/sec-plan.md`, `runs/sec/`; Tom: "add it and merge"). The
+two curves that needed the third kind have something in common: the ellipse is the one-length circle drawn with two
+lengths (V = cH, c ≠ 1; R533), and the hyperbola is the circle's rule with the boost's sign (PYK's κ = −1). With one
+length turned (c = 1) the perimeter is 2π, the turn's alone. Drawn with two (c = 1/2, 1/3, 2/3, 9/10) it is related to
+no π, root or logarithm in the bases searched (300 digits, coefficients up to 10¹²). The second length enters smoothly:
+(P − π(1 + c))/(1 − c)² tends to π/8, so the departure from the turn's π(1 + c) is second order. The elliptic is π(1 + c)
+times the Gauss–Kummer series, every term a fraction in h = ((1 − c)/(1 + c))², and no finite count of its terms closes
+it: a completion again, of a count of fractions. On xy = 1 the exchange holds (its arc on [1/2, 1] equals its arc on
+[1, 2]), and the unit hyperbola's arc to the rational point (5/4, 3/4) is related to nothing in its basis. So the
+elliptic completion appears where a second length enters, a stretch or the boost's sign, and never on the curve the one
+length traces (but see the swing, next). The identities are classical (Legendre, Gauss, Kummer, Ivory, Liouville, Schneider); the absence of a relation
+is bounded by the search, not proved; the placing is Claude's reading. Nothing killed.
+
+*The swing, where it enters on one length* (PND, R1367–R1368; `plans/pnd-plan.md`, `runs/pnd/`; Tom: "add it and
+merge"). A pendulum on a large swing is one length turned, with no second length drawn, and its period over the small
+swing's is (2/π)·K(k²), k = sin(θ₀/2). That ratio is a reading: scaling the length, the pull or both moves it not at all,
+and it is set by the start alone. At the rational starts k = 3/5, 5/13, 8/17 it is related to no π, logarithm or
+fraction in the basis searched (300 digits, coefficients up to 10¹²); at 90° it is lemniscatic, ½·Γ(¼)²/π^(3/2). It is
+1/AGM(1, k′), Gauss's mean of two lengths taken again and again, one arithmetic mean a fraction and then roots at every
+step, the gap squaring and never closed: a count of means completed. Its departure from the small swing is ¼·k², second
+order again. So SEC's sentence holds only of the curve: the elliptic appears on the one length turned once the turn is
+held against time, the swing's angle against the tick (what decides, DEG, next). Runs 1–3 were
+killed by my basis, quadrature, precision and loop; run 4 killed nothing. Classical (Huygens, Legendre, Gauss,
+Chudnovsky).
+
+*And on a measured pendulum* (PDM, R1381–R1383; `plans/pdm-plan.md`, `runs/pdm/`; Tom: "pendulum", "Video", "add it and
+merge"). The ratio meets measurement:
+- **Angles read by eye fail.** Two open tables of periods against a release angle read by eye (Oliveira et al. 2024,
+  read before the plan and so reported after the fact; Oliveira and Rodrigues 2023, found blind) both fall short of the
+  ratio at wide swings, as though each angle were read 3–7° too high. Run 1's predictions were killed in their letter,
+  but by the apparatus: these tables do not test the ratio, because the one number it depends on, the start, is what
+  they measure worst.
+- **One instrument for both passes.** Run 2's predictions were committed before any recording was chosen. Its
+  recording read the angle and the time with one instrument: an encoder 1,000 times a second on a pendulum arm decaying
+  from 149° (Kaheman et al. 2022, Zenodo 6633719). Over 190 half-swings from 135° to 2°, the ratio fits with one free
+  scale and no length or pull: its residuals are 0.77 of the timing noise, and it holds to about 0.1% in every 15° band.
+  At 135° the swing takes 1.53 times the small swing's time. The first correction alone misses by 9 times the noise,
+  the series cut after three terms by 5, and the angle needs no offset (−0.28°).
+- **Small departures, untested:** 0.2% short below 15°, where the bearing's friction takes up to 12% of a half-swing's
+  amplitude; up to 0.15% long above 120°.
+
+So the reading R holds on a real swing: (2/π)·K(k²), the elliptic completion on one length held against the tick,
+measured to a tenth of a percent. The first test of the completions to meet data. Classical (Legendre's period and the
+physical pendulum's same law); the reading's framing is the series'.
+
+*What decides: the degree under the root* (DEG, R1369–R1370; `plans/deg-plan.md`, `runs/deg/`; Tom: "add it and
+merge"). "A second length or ticks held against the turn" is not the cut. A steady turn held against ticks gives π,
+and so does Kepler's period (125π/32 at e = 3/5); the ellipse's area, with two lengths, is π/4; the lemniscate, one
+length with its angle doubled, is elliptic. What sorted all eleven cases tried is the degree of the polynomial under
+the square root, counted after any reduction a symmetry allows (the genus of y² = P). Nothing under a root, or a
+quadratic, gives an elementary completion: π for the turn, a root and a logarithm for the parabola's arc. A cubic or a
+quartic gives the elliptic: the ellipse's rim, the lemniscate, the large swing, Duffing's oscillator, the cubic
+oscillator (its modulus exactly ½, the lemniscatic one) and the sextic oscillator that u = x² reduces to a quartic, each
+its Legendre form at the modulus its roots set, to 10⁻³²⁰, none related to anything elementary. A quintic is neither
+elementary nor lemniscatic, past the elliptic. So a second length, a swing's uneven rate and a doubled angle are ways
+the degree rises; the degree decides which completion a target needs. Classical (Abel, Jacobi, Legendre's reduction,
+Byrd and Friedman); the sorting into reads and completions is Claude's. Run 1 was killed by my check, a reduction factor
+and an energy above a barrier; run 2 killed nothing.
+
+*What a walk of slopes reaches* (RPT, R1371–R1372; `plans/rpt-plan.md`, `runs/rpt/`; Tom: "add and merge"). The read's
+one root, √(1 + s²), has a quadratic under it, genus 0, and that is why the half-slope works: the lines of every
+rational slope through one rational point of a conic meet it again at a rational point. On the circle, the unit
+hyperbola and y² = 1 + 4x² every one of 1,959 rational slopes gave a point but the poles, and the points of height up to
+N grew as N. Past genus 0 the walk stops reaching. On y² = 1 − x⁴ (the lemniscate's quartic) and y² = x³ − x only
+x = 0 and ±1 were found up to height 1,000; on y² = x³ − 2 only P = (3, 5) and 2P, one slope in 1,959 (the tangent)
+leading anywhere, and the digits of nP growing as about 0.59·n², a finitely generated group (Mordell), not a fill; on the
+genus-2 curve y² = x⁵ − x + 1 the same five points at every height. So the half-slope fills exactly the curves whose
+completions are elementary (DEG's degree two or less); the elliptic and beyond are reached by no walk of slopes, only by
+a completion. Classical (Diophantus, Mordell, Néron–Tate, Faltings); the searches are bounded at height 1,000, not
+proved; the link to the read is Claude's reading. Nothing killed.
+
+*What one read holds.* The same sorting asked of one read (RGZ). Its heat on a flat screen square to the look is
+(1/2π)(1 + r²)^(−3/2), r in thumbs from the crosshair, and a region's share of it is exact for the read's own figures: a disc
+about the look 1 − 1/√(1 + r²) (1 − 1/√2 at one thumb); a round cone of directions of half-slope t the same 1 − 1/√(1 + t²)
+wherever it points (its image on the screen an ellipse); any figure with straight edges a sum of arctangents of fractions
+and roots (the square about the look exactly ⅓; Van Oosterom and Strackee's form for a triangle). A circle drawn on the
+screen off the look (centre ½ a thumb out, radius one thumb) gives 0.26055312…, related to no π, root or logarithm in its
+basis at 400 digits (a bound, not a proof). Its edge at each heading carries a root of its own, nested in the heat's
+√(1 + ρ²), so the degree under the root reaches four, DEG's elliptic. Round in the read's terms stays genus 0; round in the
+screen's units is a second length drawn on the read's chart, and the elliptic comes with it. One read holds genus 0; the
+link is Claude's reading. Run 1's search found a chance relation at 200 digits, run 2 nothing.
+
+*Two pivots, and which rule brings the elliptic* (TPG, R1376–R1377; `plans/tpg-plan.md`, `runs/tpg/`; Tom: "add it and
+merge"). The gardener's oval is two pivots held together by a kept length. With pivots one unit either side of a middle,
+four rules on a point's two distances r₁ and r₂ draw four curves. The ratio r₁/r₂, which scaling the world leaves alone,
+draws Apollonius's circle; found ray by ray from the rule, its length is 2π times a rational radius (8π/3 at ratio ½, 3π/2
+at ⅓). The sum (the string), the difference and the product, each moved by scaling, draw the ellipse, the hyperbola and
+Cassini's ovals; their lengths are related to no π, root or logarithm in the basis searched (300 digits, coefficients up to
+10¹²), the product's lemniscate exactly Γ(¼)²/√π, the lemniscatic kind. Only the rule that is a reading keeps the length
+element genus 0. What the line sorts is the length, not the curve: the ellipse and the lemniscate are themselves rational
+curves (a walk of slopes lands 511 rational points on the ellipse, none missing; Bernoulli's form satisfies the lemniscate
+exactly), and the areas do not follow it either (πab, and the lemniscate's exactly 2). Classical; the absences bounded, not
+proved; the sorting is Claude's reading. Nothing killed.
+
+*And in space, where the line stops* (TPS, R1378–R1379; `plans/tps-plan.md`, `runs/tps/`; Tom: "add it and merge"). The same
+four rules, each curve spun about the line through the pivots, give surfaces of area 2π∫ y ds, and there the line does not
+hold. The ratio's sphere is 64π/9. The sum's spheroids are (96π + 200π·arcsin(3/5))/27 and (36π + 75π·arcsin(4/5))/32, and
+the difference's cap (1919π − 3600π·ln(10/9))/12500: elementary, though their rims were elliptic, because for a conic y·ds
+has only a quadratic under its root. The product's lemniscate surface is 4π(2 − √2), elementary where its length was
+lemniscatic (the root a perfect square). The other Cassini surfaces are related to nothing in the basis searched (300
+digits, coefficients up to 10¹², Γ(¼)²/√π included). So in space two of the three rules built from amounts give elementary
+areas, and what decides is still the degree under the root (DEG). The ratio's place in the plane was a fact about lengths,
+not a law that writes bring the elliptic. Classical; the absences bounded; the sorting Claude's. Run 1 was stopped by my
+code (a cosine rounded below zero at the lemniscate's end); run 2 killed nothing.
