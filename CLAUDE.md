@@ -874,6 +874,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
   genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. R1377 (Tom:
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
+  R1408 (2 Dec; Tom: "Update the demos with the physics changes"): R1407's traverse in the "In physics" notes of
+  `two-points.html` and `parallax.html` and their `demos.html` cards; visible wording only.
   R1407 (2 Dec; Tom: "Update the physics paper"): R1398–R1405 in *Reads and Writes in Physics* §1.1 and its head, the
   traverse's backsight and angular closure the classical instance; no new claim.
   R1406 (2 Dec; Tom: "Update the essays and demos"): R1398–R1405 in essays 35 §8 and 26 §7, README row 35 and its
