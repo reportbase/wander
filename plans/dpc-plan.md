@@ -70,3 +70,34 @@ A kill is reported with its cause, as mine (method, set-up, bound) or the data's
 predictions.
 
 ## Runs
+
+### Run 1 (2 December 2026; `runs/dpc/dpc.py`, output `runs/dpc/dpc-run1.txt`)
+
+| | run 1 | run 2 | run 3 | run 4 |
+| --- | --- | --- | --- | --- |
+| λ_early (/s), rule's span | 7.0, 0–0.09 s | 9.1, 0–0.10 s | 5.2, 0–0.09 s | 8.4, 0–0.11 s |
+| rise of L over that span | 0.76 | 0.91 | 0.63 | 0.96 |
+| λ_late (/s) | 20.4 | 17.5 | 28.6 | 1.4 |
+| median d₀ early (late) | 0.073 (0.024) | 0.128 (0.025) | 0.124 (0.025) | 0.050 (0.000) |
+
+- **P1 killed:** no early window rises by 2 on the rule's span.
+- **P2 killed:** max/min 1.75.
+- **P3 killed:** λ_late exceeds λ_early in runs 1–3.
+- **P4:** not killed by its letter (slope 0.083 s a bit against ln 2/λ = 0.094, ratio 0.89). It means nothing, since λ is the
+  transient's rate below.
+- **P5 killed** by its span: only 1.5 bits of starting closeness had 20 pairs.
+
+**Cause: my method, against a data set weaker than assumed.** The rate rule took the steepest stretch of L and required it
+to start within 0.3 s. That stretch is the first 0.1 s in every window, early and late: the nearest-neighbour jump
+Rosenstein et al. warn of, where the part of the starting distance off the attractor and the encoder's steps decay or
+spread first. It is not a stretch of the rule. The late windows hang nearly still, and in run 4 the swing has stopped
+(median d₀ 0.000), so λ_late measured nothing.
+
+**Post hoc, no verdicts** (`dpc_diag`, read after the run):
+- The releases are low: the first arm starts at 1.2–1.45 rad (70–80°) and the second arm ±1.9 rad, and both lose a third
+  of their swing within 10 s.
+- Past 0.2 s, L rises slowly over the 3 s: about 0.5 (run 1), 0.6 (run 2) and 1.5 (run 3), and not at all in run 4.
+- The analogues start far apart (median d₀ 0.05–0.13 of a coordinate's RMS), so before saturation there is room for
+  only a factor of about 10 to 20.
+- Linear growth in t (a stretch) and in ln t (shear of a quasi-periodic swing) cannot be told apart over this range.
+- So these free swings neither show nor exclude chaos at the measured energies, and the rate is not read from them.

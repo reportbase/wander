@@ -1,0 +1,20 @@
+run 1: 170834 samples, early window from 0.00 s; pairs 2000, 2000
+   early: lambda 7.005 /s over (0.0, 0.09), rise 0.76;  late: lambda 20.383 /s over (0.0, 0.068), rise 1.67; median start distance early 0.0733, late 0.0243
+run 2: 182529 samples, early window from 0.18 s; pairs 2000, 2000
+   early: lambda 9.060 /s over (0.0, 0.097), rise 0.91;  late: lambda 17.518 /s over (0.0, 0.068), rise 1.46; median start distance early 0.1276, late 0.0254
+run 3: 150020 samples, early window from 0.16 s; pairs 2000, 2000
+   early: lambda 5.170 /s over (0.0, 0.09), rise 0.63;  late: lambda 28.638 /s over (0.0, 0.069), rise 2.45; median start distance early 0.1240, late 0.0245
+run 4: 208921 samples, early window from 0.22 s; pairs 2000, 2000
+   early: lambda 8.378 /s over (0.0, 0.106), rise 0.96;  late: lambda 1.402 /s over (0.0, 3.0), rise 4.22; median start distance early 0.0504, late 0.0000
+
+P1: every early rise >= 2 and lambda > 0 (see above)
+P2: lambda_early 7.005, 9.060, 5.170, 8.378; max/min 1.753: KILLED
+P3: lambda_late 20.383, 17.518, 28.638, 1.402: KILLED
+
+digits: 1562 close pairs, 562 parted within 3 s
+   bits  3.25: n  211, median t_p 1.212 s
+   bits  3.75: n  275, median t_p 1.243 s
+   bits  4.25: n   72, median t_p 1.295 s
+slope 0.0830 s a bit against ln2/lambda 0.0936 (ratio 0.886); intercept 0.939 s
+P4: not killed
+P5: worst bin off the line 0.6%, span 1.5 bits: KILLED
