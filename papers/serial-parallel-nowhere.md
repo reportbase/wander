@@ -7614,6 +7614,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1388** (2 Dec 2026; Tom: "Yes, write the plan and run the test"): CHN (`plans/chn-plan.md` + `runs/chn/chn.py`), a
+  test of R1387, predictions committed first. The read at a pivot taken (Claude's definition, not ruled) as the next link
+  in terms of the link just walked, the pair z_k = a_(k+1)/a_k. Run 1, nothing killed. For the U-shaped octagon, a
+  16-vertex spiral and a seeded 12-gon: every z a pair of fractions with no root, angle or limit; 2n − 4 numbers (rank 12,
+  28, 20; ∏z = 1 and one closure sum the four conditions); unmoved by place, facing and size, the links' lengths squared
+  × 49/9; the outline rebuilt exactly, and every length squared from one link given a unit. The chain walked the other
+  way is 1/z reversed; as a single slope the other end reads −s, 1/s only with the legs exchanged, and a square turn is
+  at the slope chart's horizon (only the pair states it). Regular n-gons, n = 3–12: fractions only for the square. One
+  pivot sees at most 72.0% of the U and 38.1% of the spiral; the chain reaches all. A misread link opens the chain by
+  exactly δ·(P₀ − P_(j+1)) and every pivot fits the same gap. On a circle Menger's κ² is exactly 1/R² from uneven pivots
+  with ∏z = 1 and no 2π; κ·thumb unmoved by scaling, κ not; the ellipse's error falling 3.66, 3.91, 3.98 a doubling, its
+  chain perimeter short at every n. Several checks are identities and say so. Classical (intrinsic description of a
+  polygon, Menger, Niven). In no paper.
 - **R1387** (2 Dec 2026; Tom: "I think I have it figured out. Let's discuss. The read is Omega and the write is
   1/Omega."; "The cauchy sweep is the arc, its a sweep because it's continuous and has a face. This is the scale
   invarient read. It requires a pivot, from which the sweep is performed. The sweep moves to the next pivot, which always

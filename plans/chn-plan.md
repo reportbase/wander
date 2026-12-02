@@ -72,3 +72,45 @@ a chain of pivots, one at each perturbation, and the unit circle is at each pivo
 A kill is reported with its cause, as mine (definition, code, bound) or the statement's.
 
 ## Runs
+
+### Run 1 (2 December 2026; `runs/chn/chn.py`, output `runs/chn/chn-run1.txt`)
+
+Nothing killed. Under a minute.
+
+| | U (n = 8) | spiral (n = 16) | rough (n = 12) |
+| --- | --- | --- | --- |
+| K1 every z a pair of fractions, tally | yes, 0 | yes, 0 | yes, 0 |
+| K2 ∏z = 1, closure sum 0, rank | yes, yes, 12 | yes, yes, 28 | yes, yes, 20 |
+| K3 z unmoved; \|a\|² × 49/9; mirror gives the conjugate | yes | yes | yes |
+| K4 rebuilt exactly; lengths² from one unit | yes | yes | yes |
+| K5 the other way round is 1/z reversed | yes | yes | yes |
+| K7 best single pivot sees | 72.0% | 38.1% | (star-shaped) |
+| K8 gap δ·(P₀ − P_(j+1)); pivots that fit one gap | yes; 7 of 7 | yes; 15 of 15 | yes; 11 of 11 |
+
+- **K1–K4 not killed.** The chain is fractions throughout, carries 2n − 4 numbers, is unmoved by place, facing and size,
+  and gives the outline back exactly. The link lengths squared move by 49/9.
+- **K5 not killed.** On the rough shape the slope told from the other end is −s on 12 of 12 links and 1/s on none. On the
+  U and the spiral every turn is square, so every z has x = 0: in the slope chart every link sits at the horizon, and
+  only the pair [x : y] states it. So "s and 1/s for every link" (R1387) holds for the pair, z and 1/z, and for the thumb
+  ratio. As a single slope the other end reads −s; 1/s is the same link with the frame's legs exchanged.
+- **K6 not killed.** Of the regular n-gons, n = 3 to 12, only the square has a z of fractions.
+- **K7 not killed**, the spiral near its bound (38.1% against 40%). PTB had 70% for the U from its own sampling.
+- **K8 not killed.** A misread link opens the chain by exactly δ·(P₀ − P_(j+1)), and every pivot could have made the
+  same gap with a δ of its own.
+- **K9 not killed.** On the circle Menger's κ² is exactly 1/R² at all ten uneven pivots, ∏z = 1 with every turn the same
+  way, and nothing but fractions was used. Scaled by 7/3, κ²·|a|² is unchanged and κ² is multiplied by 9/49. The ellipse's
+  worst curvature error fell by 3.66, 3.91 and 3.98 a doubling. The chain's perimeter is short at every n (the ellipse by
+  6.2·10⁻², 1.6·10⁻², 3.9·10⁻³, 9.7·10⁻⁴).
+
+**Cautions.** K1, K3, K4 and K5's first clause are identities once z is defined as a quotient, so they check the code and
+the definition, not a claim that could have gone otherwise. The tally counts calls to this script's own root function,
+and the exact parts are written without it. What could have failed and did not: the rank (K2), the single-pivot
+bounds (K7), the gap's exact form and its failure to place the link (K8), the regular polygons (K6), the ellipse's rate
+(K9). The definition of the read at a pivot (the next link in terms of this one) is Claude's, not ruled. All of it is
+classical (a polygon's intrinsic description, Menger, Niven).
+
+**What it says about R1387.** A shape with rational pivots is a chain of reads in fractions, with no size in it, and
+one link given a size gives every other. A root is forced only by asking for evenness all round (a regular polygon
+other than the square), and a curve's own numbers are approached and never reached by any finite chain. One pivot cannot
+do this for a folded shape, and a chain can. The cost is that a misread link is detected by the chain failing to close
+and cannot be placed from the gap.
