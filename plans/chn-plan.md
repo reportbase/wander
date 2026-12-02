@@ -284,3 +284,35 @@ marked every turn past square that the float data did not round away (L4), and c
 crossing loops: 3, −2, −4 to −7, all with ∏z = 1). The data showed two things the chain must carry and a slope could
 not: a pivot repeated to rounding (no direction to read) and an outline that walks back on itself (z a negative real,
 the turn exactly a half). Being folded is not what my guesses took it to be: an L and stairs need only one pivot.
+
+Before run 4, one correction to run 3's record, found while writing run 4's predictions: the diamond is a rhombus
+(corners (0, ±1), (±0.72, 0)), its top and bottom corners acute, so its 2 turn-backs are real. That clause of L4 was
+killed by my guess, not by float rounding; the square's and rectangle's 2 are the float's.
+
+## Run 4, planned: the library again, the set-up fixed (2 December 2026; SPN R1401)
+
+Tom: "Run it", to the second run proposed after run 3. The same 100 shapes and dump. Written and committed before
+`runs/chn/chn4.py` is run. Each prediction says which of run 3's faults it removes.
+
+- **M1 (the square held exactly).** A turn is called square when the pair's first number is within 10⁻¹² of its length
+  (float pivots of an exact square). With that, square 0 and rectangle 0; diamond, parallel and trapezoid 2 each (their
+  acute corners). Every other count as run 3. (Removes run 3's float fault.)
+- **M2 (the walk back).** A pivot where the outline walks exactly back (the pair a negative real) is a half turn whose
+  sense no read gives: counted as +½ round it gives one count of rounds, as −½ another, one apart. Predicted: the mug's
+  outer loop is the only such loop among the 100 shapes' loops, and of its two counts one is ±1. Every other simple loop
+  ±1 as before. (Removes run 3's code fault by stating the ambiguity rather than skipping it.)
+- **M3 (the count, with repeated pivots dropped).** Pivots closer than 10⁻⁹ of the loop's longest link to the one before
+  are dropped first. Then rank 2n − 4 on every loop of 200 pivots or fewer, the four run 3 failed included. (Removes run
+  3's data fault.)
+- **M4 (the near field at a pivot's own scale).** The disc at each pivot is a quarter of the smallest of: the link
+  before, the link after, the distance to every other edge of the shape. Its share inside the shape, by 20,000 seeded
+  samples, equals the inside angle over the whole turn within 0.01 at every pivot tried (up to 64 per first loop).
+  (Removes run 3's L5 fault; this disc meets only its own two edges by construction, so the check is of the code and the
+  reading, nearly an identity.)
+- **M5 (the inside angle from the pair).** On every simple loop the inside angle over the whole turn is
+  ½ − σ·φ/(2π), with φ the turn read from the pair (the writer's angle of z, marked) and σ the loop's sense (the sign of
+  its area, a sum of cross products of pivots, no angle). Checked at every pivot of every simple first loop against M4's
+  probe: within 10⁻⁹. Predicted to fail on hole loops (their inside is on the other side) and on crossing loops; those
+  are recorded.
+
+A kill is reported with its cause, as mine or the statement's.
