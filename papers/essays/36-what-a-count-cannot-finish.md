@@ -1,8 +1,8 @@
 # What a count cannot finish: three completions, and what decides between them
 
-*The thirty-sixth of a series of essays on what can be known from where one stands. Draft, 1 December 2026. It gathers
-ten tests run on that one day, WOS, CPL, ARC, SEC, PND, DEG, RPT, RGZ, TPG and TPS, and their places in *Reads and
-Writes* §9 (R1359 to R1379). Nothing here is new mathematics or new physics: every identity is classical, and the sorting is the
+*The thirty-sixth of a series of essays on what can be known from where one stands. Draft, 1 December 2026, with the
+measured pendulum added on 2 December. It gathers ten tests run on that one day, WOS, CPL, ARC, SEC, PND, DEG, RPT, RGZ,
+TPG and TPS, and one on measured data the day after, PDM, with their places in *Reads and Writes* §9 (R1359 to R1383). Nothing here is new mathematics or new physics: every identity is classical, and the sorting is the
 series'.*
 
 A gardener who wants an oval flower bed pushes two pegs into the lawn, drops a loop of string over them, and walks a
@@ -123,6 +123,25 @@ in pendulum lengths. (The DHV writes k = sin(θ₀/2) from the starting angle; t
 
 SEC's sentence held only of the curve. The elliptic appears on one length once the turn is held against something
 else, here the swing against the clock's tick.
+
+**On a measured pendulum.** Everything else in this essay is arithmetic. This one ratio was then taken to a real
+pendulum (PDM, `plans/pdm-plan.md`), with the predictions written before any recording was chosen. The measurements
+state the start as an angle, the DHV's number, so angles appear here as the data give them.
+- **Angles read by eye do not test it.** Two published tables of periods against a release angle read by eye both fall
+  short of the ratio at wide swings, as though every angle had been read 3 to 7 degrees too high. The first run's
+  predictions were killed in their letter, but by the apparatus: the ratio depends on one number, the start, and that
+  is the number these tables measure worst.
+- **One instrument for both does.** The second run used a pendulum arm whose angle was read by an encoder a thousand
+  times a second while the swing died away from 149 degrees (Kaheman et al. 2022). Angle and time came from the same
+  instrument. Over 190 half-swings, from 135 degrees down to 2, the ratio fits with one free scale and no length or
+  pull: what is left over is 0.77 of the timing noise, and it holds to about a part in a thousand in every band of the
+  swing. At 135 degrees the swing takes 1.53 times the small swing's time.
+- **The completion is needed, and measurably.** The first correction alone, 1 + ¼·k², misses by 9 times the noise, and
+  the series cut after three terms by 5. A count of terms stopped early is visibly not the swing.
+
+So the ratio is a reading on a real arm as well as on paper: one free scale absorbs the length and the pull, and the
+start alone sets the rest. Two small departures are left untested: about 0.2% below 15 degrees, where friction takes
+up to an eighth of the swing each half-period, and about 0.1% above 120.
 
 ## 5. What decides: the degree under the root
 
@@ -261,6 +280,8 @@ All ten tests were written with predictions first. Where a prediction failed, it
   digits there was none.
 - **TPS run 1:** my code. Near the lemniscate's end cos 2θ rounded just below zero and its root came out complex, so
   the product was never tested. Run 2 killed nothing.
+- **PDM run 1:** the apparatus, which my plan had not checked. Its tables read the release angle by eye. Run 2, on an
+  encoder's recording, killed nothing. (Before the fix, my turning-point finder also took noise wiggles for swings.)
 - **CPL, SEC, RPT and TPG** killed nothing.
 
 The one prediction killed on its merits was mine, and it was useful: SEC's "never on one length", which the pendulum
@@ -318,6 +339,7 @@ is put beside it.
 - "And for length" (ARC, R1363–R1364);
 - "Where the elliptic comes from" (SEC, R1365–R1366);
 - "The swing, where it enters on one length" (PND, R1367–R1368);
+- "And on a measured pendulum" (PDM, R1381–R1383);
 - "What decides: the degree under the root" (DEG, R1369–R1370);
 - "What a walk of slopes reaches" (RPT, R1371–R1372);
 - "What one read holds" (RGZ, R1373–R1374);
@@ -325,7 +347,11 @@ is put beside it.
 - "And in space, where the line stops" (TPS, R1378–R1379).
 
 Plans and runs: `plans/wos-plan.md`, `cpl-plan.md`, `arc-plan.md`, `sec-plan.md`, `pnd-plan.md`, `deg-plan.md`,
-`rpt-plan.md`, `rgz-plan.md`, `tpg-plan.md`, `tps-plan.md`, with their scripts and outputs in `runs/wos/` to `runs/tps/`.
+`rpt-plan.md`, `rgz-plan.md`, `tpg-plan.md`, `tps-plan.md`, `pdm-plan.md`, with their scripts and outputs in `runs/wos/`
+to `runs/tps/` and `runs/pdm/`.
+
+Data: Kaheman, Fasel, Bramburger, Strom, Kutz and Brunton (2022), *The Experimental Multi-Arm Pendulum on a Cart*
+(Zenodo 6633719, CC BY 4.0); Oliveira et al. (2024) and Oliveira and Rodrigues (2023) for the two tables.
 
 Classical: Archimedes (exhaustion of the parabola); Simpson; Saint-Vincent (the hyperbola's area); Huygens and Legendre
 (the pendulum and the elliptic integrals); Gauss (the arithmetic–geometric mean) and Kummer (the series); Ivory; Abel and

@@ -876,7 +876,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
   R1375 (1 Dec; Tom: "yes"): essay 36, `papers/essays/36-what-a-count-cannot-finish.md`, *What a count cannot finish*
   (a gardener's oval): WOS–RGZ as one essay, no new claim; README row ("thirty-six essays"), `essays.html` card, smoke
-  count 36 (not run). R1380 (Tom: "essay"): TPG and TPS in it, §8 "The gardener's two pegs" (later sections 9–11).
+  count 36 (not run). R1380 (Tom: "essay"): TPG and TPS in it, §8 "The gardener's two pegs" (later sections 9–11). R1385 (2 Dec; Tom: "merge, then essay"):
+  PDM in it, §4 "On a measured pendulum", with its kills, sources, README row and card.
   DPC (`plans/dpc-plan.md` + `runs/dpc/`, 2 Dec; SPN R1384; Tom: "Chaos"): essay 21 §9's chaos reading on measured
   data (Kaheman et al.'s free swings, Zenodo 6633719), predictions first. Run 1 (double): P1–P3, P5 killed by my rate rule
   (the analogues' first-0.1 s jump) against low, fast-fading releases; run 2 (triple): no near returns in six
