@@ -7614,6 +7614,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1421** (2 Dec 2026; a second review of *Reads and Writes* pasted by Tom, taken where Claude agrees, R863): D4's
+  drift closed: seventeen places that still called an amount in a unit (metres, seconds, a curvature, a speed, ranges,
+  areas, a₀) "a write" now say "an amount" or "bookkeeping about a write", the unit's bearer the write; two references to
+  "A record the size of what it records" point to §5; §7's stale "Open: a second measured site …; S2's orbit" points to
+  the runs file §1 and §11; the Cauchy in the Born passage is the heat made a normalized density, whose total needs π;
+  the central hypothesis's failure clause says a look's focus is the direction picked, a faceless read's its place
+  (R1319, R1345); closed O1–O3 and O7 are one line each, their closures moved word for word to the runs file §4, R796's
+  two stages kept in a sentence. Not taken: moving CHN runs 2 and 5 and RLL stage 1 out of §9, since their bullets are
+  the readings, not run logs. No new claim.
 - **R1420** (2 Dec 2026; Tom: "Merge, then update the physics paper, then merge"): R1418 in *Reads and Writes in Physics*:
   a pull "not a look", a read with no face (the abstract, §6.4), the head's line, and the run record named in Code and
   data. No new claim.
