@@ -7645,6 +7645,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   or both; what R1322's faceless 1 becomes; and the question that began the exchange (Tom: "Does life have a face, by
   definition"; Claude: no, a face needs only a boundary with an outward side, a rock's surface has one; a candidate, not
   ruled: life is a face that aims itself by its own record). In `plans/discussion-note.md` item 25.
+  Then (Tom: "The read has a face. 1 stays 1. Reality does not multiply 1 * pi/2 and the multiple it again by 2/pi.
+  That would be stupid. Pi/2 ad 2/pi are where the next pivot is."): **the 1 is never multiplied; it stays 1. Ω and 1/Ω
+  are not factors applied to it and taken off again: they say where the next pivot is.** Settles the first open question
+  (the 1 is the link itself, not a product performed) and withdraws Claude's "read × write = Ω × 1/Ω = 1" as a mechanism;
+  the product is a writer's check that the two accounts are of one link. Claude's reading, not ruled: Ω and 1/Ω are the
+  one link told from its two ends, the next pivot seen from this one and this one seen from the next, as s and 1/s are one
+  direction counted from either end (R1119, R1043); put so, the write is again the 1 (R1322, R1323) and the new part is
+  the chain, a unit circle a pivot. Open: whether for a link that is not a full sweep the pair is s and 1/s, with Ω and
+  1/Ω their values when the sweep runs its whole quarter turn.
 - **R1386** (2 Dec 2026; Tom: "1 2", to Claude's two offers after essay 36). (1) *Reads and Writes* §9 gains
   "Completions, in one account" at the head of the completions stretch, before WOS's passage: nine numbered points (a
   finite target a finite cycle; a completion what is neither read nor kept write; three kinds; a law in place of a limit;
