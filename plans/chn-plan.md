@@ -114,3 +114,55 @@ one link given a size gives every other. A root is forced only by asking for eve
 other than the square), and a curve's own numbers are approached and never reached by any finite chain. One pivot cannot
 do this for a folded shape, and a chain can. The cost is that a misread link is detected by the chain failing to close
 and cannot be placed from the gap.
+
+## Run 2, planned: a star (2 December 2026; SPN R1398)
+
+Tom: "Notice a shape does not have a restriction to one hemisphere, the next pivot can be like a star arm", then "Run
+it". Written and committed before `runs/chn/chn2.py` is run; nothing in this section above "Run 2, as it came out" is
+edited afterwards.
+
+**The statement (Tom's).** A shape is not restricted to one hemisphere: the next pivot can lie back past square, as at a
+star's arm.
+
+**Claude's reading, to be tested.** The one-hemisphere limit is the read's, not the shape's. In the pair
+z_k = [x_k : y_k] a turn back past square is x_k < 0. A single slope y/x cannot say it; the pair can.
+
+**Shapes**, fixed in the script before running, all with rational vertices:
+
+- Star: ten pivots, tips on radius 3 and notches on radius 1, alternating, at directions 36°·j given as half-slopes
+  rounded to thousandths (so the points are exact fractions on the two circles).
+- Pentagram: five pivots on radius 3 at directions 72°·j (same rounding), joined 0, 2, 4, 1, 3. It crosses itself.
+- Needles: the pivots (−1, 0), (0, 0), (−1, w) for w = 1, 1/10, 1/100, 1/1000: a tip that narrows.
+- Controls for S4 and S6 (floats, the writer's bookkeeping): a square, an equilateral triangle, a regular hexagon.
+
+**Predictions.**
+
+- **S1 (the turn back is in the pair).** On the star x < 0 at all five tips and x > 0 at all five notches, with y of
+  opposite sign at tips and notches. On the pentagram x < 0 at all five pivots. Worked by hand for the exact star
+  (turn 150° at a tip, 78° at a notch) before writing this; the rounding should not change a sign.
+- **S2 (the chain still holds).** K1, K2 and K4 hold for the star and the pentagram: fractions only with tally zero,
+  ∏z = 1 and the closure sum zero, rank 2n − 4, the outline rebuilt exactly. *K1 and K4 are identities; the rank could
+  fail.*
+- **S3 (rounds are not in the closure).** ∏z = 1 for both, yet the star turns once round and the pentagram twice. The
+  number of rounds is recovered only by a count kept along the chain (the times the link's direction crosses the first
+  link's, counted exactly from signs, no angle): 1 and 2. So the closure states that the chain comes home, not how many
+  times it went round.
+- **S4 (near and far, pivot by pivot).** Take the disc of one thumb about a pivot (radius the link to the next pivot).
+  The share of it inside the shape: square about 25%; star tips under 15%; star notches between 25% and 54%. No
+  pivot's disc lies inside the shape. The union of the star's ten discs covers the star's interior (99.9% by sampling)
+  and more than twice the star's area outside it. If so, "interior near, exterior far" (R1390) does not hold pivot by
+  pivot for any polygon, convex ones included, and the star is not special in this; it can only be a statement about
+  the outline as a whole.
+- **S5 (a star needs no chain to be seen).** The star is star-shaped: the best single interior pivot (the same grid and
+  sampling as K7) sees 100% of its boundary. So turning back past square is not what makes a shape need more than one
+  pivot (the U and the spiral needed it, with every turn square).
+- **S6 (what a faced read at a pivot holds).** At pivot P_(k+1), aimed at P_(k+2), the previous pivot is in front
+  exactly when x_k < 0 (*an identity*). Counting every other pivot: at each star tip all nine others are in front; at
+  each star notch at least one is behind. Controls: triangle, none behind at any pivot; square, none strictly behind;
+  regular hexagon, something behind at every pivot. So the faced read holds the whole shape at the star's tips and
+  not at its notches, the reverse of what "turning back" suggests.
+- **S7 (the needle).** As w → 0 the tip's pair tends to [−1 : 0] and its slope to 0 from the negative side: the same
+  slope as walking straight on ([1 : 0]). At w = 1/1000 the slope is within 1/500 of 0 and x within 10⁻⁵ of −1. *An
+  identity once written; it states the limit case.*
+
+A kill is reported with its cause, as mine or the statement's.
