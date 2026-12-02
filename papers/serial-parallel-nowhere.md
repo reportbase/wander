@@ -7614,6 +7614,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1404** (2 Dec 2026; Tom: "Add it"): CHN run 5 in *Reads and Writes* §9, "A pivot has the whole turn; a read has
+  half", after the library passage: the half-slope's corner the square turn, its horizon the walk back, t the slope from
+  one link behind (III.20), the rounds from ∏(1 + i·t) with no angle. Claude's readings, not ruled; no new claim.
 - **R1403** (2 Dec 2026; Tom: "Notice that the shapes pivots have 360 degree of freedom, not 180", then "Run it"): CHN
   run 5 planned (`plans/chn-plan.md`, N1–N6, committed before the run): the pivot's whole turn read as a half turn by
   the half-slope t = y/(|z| + x), its corner the square turn and its horizon the walk back, seen from the point one link
@@ -7622,7 +7625,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   turn-backs on all 100 shapes; the slope from Q is t to 10⁻¹²; the horizon only at the mug's walk back; the rounds
   from ∏(1 + i·t) equal run 4's on 172 loops, the walk back's ±i giving its two counts). N1's identity held, its "no
   rational t" clause killed by my guess (3 of 15); N4's identity held, its list killed by my guess (34 shapes have equal
-  links, not 12). Not in any paper.
+  links, not 12). In *Reads and Writes* since R1404.
 - **R1402** (2 Dec 2026; Tom: "Add it"): CHN runs 3–4 in *Reads and Writes* §9, "On a shape library nobody chose for
   the test", after the star passage: the chain holds on every loop, every corner past square marked by the pair's sign,
   the inside at a pivot ½ − σφ/(2π) (the angle the writer's, marked), closing never giving the rounds, the read silent

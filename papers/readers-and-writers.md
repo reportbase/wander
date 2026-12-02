@@ -3424,6 +3424,26 @@ the record is in the plan. What follows the first sentence of each point is Clau
   inner corner); a fork, a Koch curve, a Hilbert curve and a spirograph are not. One pivot suffices for what is
   star-shaped from it, R1331's statement, and the library sorts by that, not by how folded a shape looks.
 
+*A pivot has the whole turn; a read has half* (R1403–R1404; Tom: "Notice that the shapes pivots have 360 degree of
+freedom, not 180"; "Run it"; "Add it"). The next pivot may lie anywhere round a pivot, so the pair z = (x, y) turns
+through the whole turn, while a slope y/x repeats every half turn and cannot tell a turn from the same turn plus a half.
+The half-slope t = y/(|z| + x) runs once along a line as the next pivot goes once round, with no angle (its |z| the one
+square root). Tested on draw's library (CHN run 5; predictions first; run 5a's count of rounds killed by my code, two
+guessed clauses by my guesses). What follows the first sentence of each point is Claude's reading, not ruled.
+
+- **The square turn is the half-slope's corner.** |t| > 1 exactly where the pair's first number is negative, at every
+  one of run 4's turn-backs on all 100 shapes: the read's hemisphere edge is |t| = 1.
+- **The walk back is the half-slope's horizon.** t is infinite at one pivot of the library, the mug's walk back, the one
+  place run 4 found the read silent.
+- **t is a slope read from one link behind.** From the point one next-link length behind the pivot, on the line it
+  came in on, the slope to the next pivot is t (to 10⁻¹² at 64,054 pivots): Euclid's inscribed angle (III.20). With
+  equal links that point is the previous pivot itself (34 shapes of the library). So a pivot's whole turn is a read's
+  half turn taken from a point on the pivot's own circle; what places that point is the incoming link, kept, the write.
+- **The rounds without an angle.** Multiplying the factors 1 + i·t along a loop and counting, by signs only, how often
+  the product crosses its square line gives the loop's rounds, equal to the writer's sum of turns on all 172 loops
+  compared. At the walk back the factor is +i or −i, and the two give the two counts run 4 found: the ambiguity by one
+  is the horizon's.
+
 *Parallax is the smallest chain* (R1392): two pivots and one link, a read, a write and a read. The two reads held
 together across the link give B/d = 1/s₁ + 1/s₂, the place in links; s₁·s₂ = 1 on the circle on the link, the link's
 own corner, its inside the near field and its outside the far. Along a chain each pivot reads only the next (a
