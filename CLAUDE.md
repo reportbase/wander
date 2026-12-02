@@ -874,6 +874,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
   genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. R1377 (Tom:
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
+  R1394 (2 Dec; Tom: "Update the physics paper"): R1387–R1392 in *Reads and Writes in Physics*, its head, §1.1 (a
+  shape a chain of pivots), §7.1 (parallax as read, link, read) and §7.3 (a rung a link); no new claim.
   R1393 (2 Dec; Tom: "Update the essays and demos"): R1392 in essay 6 §4 ("Read, write, read"), essay 35 §8, README row
   6, a note on `parallax.html` and its `demos.html` card; no new claim, no script changed.
   R1392 (2 Dec; Tom: "Describe parallax using this better read write insights."): `papers/parallax.md` §5¾, parallax as
