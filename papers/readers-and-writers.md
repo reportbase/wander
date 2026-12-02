@@ -3492,6 +3492,24 @@ the first sentence of each point is Claude's reading, not ruled.
 What could fail is a measured roll (slipping, bouncing, a contact the read cannot place), and no data have been found
 for it yet.
 
+*A room swept from one place* (R1413; Tom: "When you sweep the room you focus on various things in the room, that is
+each pivot, creating an irregular path or shape, closure is not needed", then "Yes, the pivot is where your standing,
+your tracing with the same pivot"). **The pivot is where the observer stands; sweeping a room is tracing with that same
+pivot.** Each thing focused on is where one trace stops and the next starts (R1328): the same thumb, a new trace, the
+stop a new zero (R327), the stage recentred on it (R1167). The foci make an irregular, open path, and nothing requires it
+to close. What follows is Claude's reading, not ruled.
+
+- **The path is a chain of traces, not of pivots.** Its legs compose by s ⊕ a, exact and rational, the read's own
+  composition. It holds directions and the turns between them, no lengths: nothing has been walked, so the path is a shape
+  in turns, not in places. A new pivot is a step, and with it parallax and a length (the chain of pivots above).
+- **Closure is not needed.** A read closes nothing (R837), and the rounds came from a count kept along the chain, never
+  from closing (CHN). An open path loses nothing it read.
+- **What an open path gives up is the check.** A loop shows a misread leg; an open path does not (R321's tower, CHN's
+  misread link). Keeping the path's order at all is a write (R652).
+- **In space an open path still depends on its order.** Turns about different axes do not commute, so a scan comes back
+  with the frame rolled though it never closed (TWG, BRL); in the plane none. Classical neighbours, from memory and
+  unchecked: scanpaths (Noton and Stark 1971) and Donders' and Listing's laws, which fix that roll for each direction.
+
 *Parallax is the smallest chain* (R1392): two pivots and one link, a read, a write and a read. The two reads held
 together across the link give B/d = 1/s₁ + 1/s₂, the place in links; s₁·s₂ = 1 on the circle on the link, the link's
 own corner, its inside the near field and its outside the far. Along a chain each pivot reads only the next (a
