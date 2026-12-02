@@ -3326,6 +3326,12 @@ description (turtle geometry, a curve's Whewell or Cesàro equation), Menger's c
 the sweep the read and the link the write, is Tom's, and it is the central hypothesis drawn as a figure, not a result
 about the world.
 
+*Parallax is the smallest chain* (R1392): two pivots and one link, a read, a write and a read. The two reads held
+together across the link give B/d = 1/s₁ + 1/s₂, the place in links; s₁·s₂ = 1 on the circle on the link, the link's
+own corner, its inside the near field and its outside the far. Along a chain each pivot reads only the next (a
+traverse); parallax is what two neighbouring pivots do to a thing off the chain. Told in full in `papers/parallax.md`
+§5¾; no number there is new.
+
 **Completions, in one account** (R1386; Tom: "1 2", to Claude's offer of one account at the head of this stretch). The
 eleven passages that follow are the record, in the order the tests were run, and two of their answers were overturned
 on the way. This is where they came out, and the place to start. It makes no new claim.

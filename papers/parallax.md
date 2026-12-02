@@ -35,6 +35,8 @@ Proposition 11(a)–(c), which this paper builds on.*
   distance the bar is, and that far reading is the annual parallax itself.
 - 21 November (SPN R1164; Tom: "1,2"): §5½ said as two points turned (R1153), the pivot and the trace one thumb apart;
   "bar" left only in the 19 November entry above, the record. No number changed.
+- 2 December (SPN R1392; Tom: "Describe parallax using this better read write insights."): §5¾, parallax as one link
+  of a chain of pivots: read, write, read. No number changed; the formulas are §1's and §6's, said in slopes.
 
 **Standing marks.** Each claim carries one:
 - **[classical]**: established outside this corpus (geometry, surveying, stereo vision, astrometry), quoted;
@@ -247,6 +249,65 @@ corner, d = B/2 (§1). **[reading]** for the words; the numbers are §3–§5's.
 - **Where the thumb's length comes from.** "How much of the thumb" is a distance in thumbs. One look gives directions
   only; two looks held together, a baseline apart, give it (§2). The thumb in metres is a further amount carried in (B,
   the bridge).
+
+## 5¾. Parallax as one link: read, write, read
+
+*SPN R1392, after R1387–R1390 (a shape is a chain of pivots, a unit circle at each; Reads and Writes §9). The numbers
+are this paper's own, restated in slopes; the words are a* **[reading]**, *and where a step is Claude's it says so.*
+
+Parallax is the smallest chain: two pivots and one link. Told in the order it happens:
+
+1. **A read, from the first pivot.** One standpoint, one sweep. The thing lands on a direction, a slope s₁, taken off
+   the line toward the next pivot (each pivot's read is aimed at the next, R1390). The sweep is continuous, has a face,
+   and scaling the world moves nothing in it. It gives no distance: every place along that direction reads the same.
+2. **A write: the link.** The stretch from the first pivot to the second, the baseline. It is the one thing here with a
+   size, so the one thing scaling moves. In itself it is 1. It has no face: nothing about it says which way either
+   look was turned.
+3. **A read, from the second pivot.** The same law of directions set down again (each pivot is the next heat). The
+   thing lands at s₂, taken off the line back toward the first pivot.
+4. **The two reads held together.** With the thing at height d over the link and the link's length B,
+
+       B/d = 1/s₁ + 1/s₂
+
+   a sum of two fractions, with no angle and no π. **[exact]** (it is d = B/(cot α + cot β) in the writer's chart, §6).
+   What comes out is d/B, a distance in links: how many of the write the thing is away. It is not itself a write and
+   not a third read; it is two reads joined across one write.
+5. **The size, last.** d in metres needs the link in metres, an amount carried in (§2, the bridge). Every other number
+   above is unmoved by scaling.
+
+**What is whose.**
+
+| | in parallax | moved by scaling? |
+| --- | --- | --- |
+| the reads | s₁, s₂; their order; each read's own heat | no |
+| the write | the link, B | yes |
+| the reads joined across the write | d/B, the place in links | no |
+| the observer's bookkeeping | d in metres; the parsec | yes, through B |
+| the completed turn's chart (the DHV's) | the angle γ, γ/sin γ, π/2 at the corner, 648000/π | no |
+
+**The link's own corner.** The two reads multiply to 1, s₁·s₂ = 1, exactly where the thing sees the link square: the
+circle on the link (§1's Thales circle). **[exact]** That circle is the link's corner all the way round. Inside it is
+the link's near field, where the link is a ruler (d/H, §5½); outside it the far field, where the link is a fraction of
+the distance (H/d, the annual parallax). This is R1390's "interior near, exterior far" for a shape of one link.
+
+**Why the place is fine near the corner and lost far off.** Each read carries the turn's own law of error, and the
+depth from two reads is again that law (§3; a sum of reads). Its width is least at the corner and the same at d and
+at (B/2)²/d. Far out the link's share of the distance falls under one grain, and the two reads are one read: a
+direction, no place, near d = B/ε (Proposition 4). In the chain's words, the second pivot was set down too close to
+the first to be a new standpoint for that thing.
+
+**More links.** A walk toward a thing, or a survey, is the same three steps repeated: read, write a link, read.
+- Along the chain itself each pivot reads only the next pivot. That is a traverse, and it holds the outline: n pivots
+  are 2n − 4 fractions, unmoved by place, facing and size (CHN).
+- Parallax is what any two neighbouring pivots do to a thing off the chain. A survey does both at once: each triangle's
+  side is the next link (Snellius).
+- One link given a length gives every other; a second measured link adds no scale, only a check.
+- A misread link shows as a gap when a loop comes round, and the gap does not say which link (the closing error).
+- Each pivot is the next corner (R1390): one thumb out. For parallax that is the known best baseline, the thing half
+  a link off (§4); a chain that wants a far thing placed needs a link about as long as the thing is far.
+
+**Open** (Claude's, not tested): a chain places only what lies within about 1/ε of its own links. Whether that limits
+which shapes a chain of a given grain can hold has not been checked.
 
 ## 6. Working back from what is known
 
