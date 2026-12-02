@@ -197,6 +197,11 @@ pencil meets the outline again, put the needle down there. Then swing again.
 - **Inside and outside.** The shape's interior is the near field, its exterior the far field, and the outline is the
   corner all the way round.
 
+Parallax is the smallest such chain: two needles and one link (essay 6 §4). A read from the first needle, the link, a
+read from the second; held together the two reads give a thing's distance in links, B/d = 1/s₁ + 1/s₂. Along a chain
+each needle reads only the next, which is a traverse; parallax is what two neighbouring needles do to a thing off the
+chain.
+
 Swing, set down, swing: this is the read–write cycle, drawn as a shape. Whether the result is continuous or discrete
 still depends on the way it is held (§9).
 

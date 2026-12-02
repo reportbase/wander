@@ -189,6 +189,19 @@ Repeating the reads shows the order again. Averaging the reciprocal depths gains
 Cauchy of the same scale; the median of the depths narrows. Parallax is the Cauchy's own composition carried across two
 standpoints, and the baseline is the one amount in it.
 
+**Read, write, read.** Parallax is the smallest chain of pivots: two standpoints and the one link between them (R1392,
+after R1387–R1390; `papers/parallax.md` §5¾). Told in the order it happens:
+- From the first standpoint, a read. The target lands on a direction and nothing more.
+- Then the link, the step to the second standpoint. It is the one thing here with a size, so the one thing that scaling
+  the world moves. It is the write.
+- From the second standpoint, a read again: the same law of directions, set down in a new place.
+- The two reads held together across the link give the target's distance in links. Metres come last, when the link is
+  given a length.
+
+The corner circle below is the link's own corner, all the way round. Inside it the link is a ruler, and the target is
+some share of it away. Outside it the link is a fraction of the distance. A longer walk or a survey is the same three
+steps repeated, each side the next link; one measured link gives the scale, and a second only checks it.
+
 **The place never needed π.** State parallax in slopes and no angle is left in it. Two standpoints a step B
 apart each read the target's slope off the line between them, s₁ and s₂, measured inward; the depth d off that line is
 given by 1/(d/B) = 1/s₁ + 1/s₂. Slopes 3 and 6 put the target exactly 2 steps off. The two looks held together have

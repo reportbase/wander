@@ -7614,6 +7614,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1393** (2 Dec 2026; Tom: "Update the essays and demos"): R1392 carried into essay 6 §4 ("Read, write, read",
+  before "The place never needed π"), a paragraph in essay 35 §8's chain passage, README row 6, a note on
+  `parallax.html` and a line on its `demos.html` card. Visible wording only, no script changed, no new claim.
 - **R1392** (2 Dec 2026; Tom: "How does this affect parallax", then "Yes. Describe parallax using this better read
   write insights."): `papers/parallax.md` §5¾ "Parallax as one link: read, write, read". Parallax is the smallest chain
   of pivots: a read from the first pivot (s₁, aimed at the next), the link (the write, the one thing scaling moves, 1 in
