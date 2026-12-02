@@ -7654,6 +7654,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   direction counted from either end (R1119, R1043); put so, the write is again the 1 (R1322, R1323) and the new part is
   the chain, a unit circle a pivot. Open: whether for a link that is not a full sweep the pair is s and 1/s, with Ω and
   1/Ω their values when the sweep runs its whole quarter turn.
+  Then (Tom: "s and 1/s for every link, Omega is the limit"): **every link is told by s and 1/s; Ω (and 1/Ω) is the
+  limit**, what the pair tends to as a sweep runs on, met by no link. Closes that question and agrees with R1043 (the
+  facings s and 1/s, Ω and 1/Ω only limits at the horizon) and R913. So, as it stands: a pivot; from it a faced sweep, the
+  read; the sweep meets the next pivot at slope s, told back from that pivot as 1/s; the link is 1 and stays 1, the write;
+  a shape is the chain, with a unit circle at each pivot; nothing in a finite chain is Ω. Tom's opening line, "the read is
+  Omega and the write is 1/Omega", reads now as the limit's statement of it.
 - **R1386** (2 Dec 2026; Tom: "1 2", to Claude's two offers after essay 36). (1) *Reads and Writes* §9 gains
   "Completions, in one account" at the head of the completions stretch, before WOS's passage: nine numbered points (a
   finite target a finite cycle; a completion what is neither read nor kept write; three kinds; a law in place of a limit;

@@ -679,7 +679,8 @@ scaling, a write discrete and moved by it; a count and the number line in a unit
     irregular shape is the chain, a pivot a perturbation; the unit circle belongs to each pivot; discrete or continuous by
     who synthesizes (R1334). **Claude's reading, not ruled:** the shape is carried by each sweep's turn before landing and
     each thumb against the last (reads); a finite chain is a finite cycle with no completion (WOS, R1386), the limit of
-    pivots where π, the logarithm and the elliptic enter; classical twin the intrinsic equation of a curve. **Open:** what
-    "always 1" means (the thumb in itself, Ω × 1/Ω on one link, or both); what becomes of R1322's faceless 1; whether the
-    landing or the pivot is the write; a test that could fail. **Next step:** Tom's stress test, then a ruling, then the
+    pivots where π, the logarithm and the elliptic enter; classical twin the intrinsic equation of a curve. **Settled since by Tom:** the 1 is never multiplied and stays 1; every link is told by s
+    and 1/s (the next pivot from this one, this one from the next), Ω the limit, met by no link; so the write is the 1
+    (R1322 kept) and the new part is the chain, a unit circle a pivot. **Open:** whether the landing or the pivot is the
+    write; a test that could fail. **Next step:** Tom's stress test, then a ruling, then the
     paper's §9 and §0.
