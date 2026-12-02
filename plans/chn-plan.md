@@ -212,3 +212,42 @@ itself. Three things come with it, all Claude's readings:
 And one correction to R1390 as Claude had carried it: "interior near, exterior far" is not true pivot by pivot for any
 polygon tried (a square's pivot has a quarter of its near field inside, a star's tip a twelfth); it can only be said of
 the outline as a whole.
+
+## Run 3, planned: draw's shape library (2 December 2026; SPN R1400)
+
+Tom: "We have a shape library. Let's verify hypothesis with it." The library is draw's `PRIMITIVES` (`draw.html`, 100
+shapes, 1 to 180 loops each), read by `runs/chn/library-dump.mjs` from draw's own block (draw at `03825a7`), every loop
+taken as a chain of pivots, its points the pivots. Floats are taken as the exact fractions they are, so the exact
+checks are exact. Written and committed before `runs/chn/chn3.py` is run.
+
+**What is tested.** R1387–R1390 and R1398 on outlines nobody chose for the test: a shape is a chain of pivots, the read
+at a pivot the pair z (Claude's definition), the chain needs no size, place or facing; the turn back is the pair's
+sign; closing is not the count of rounds; one pivot is enough only for what is star-shaped from it; the near field is
+the reach to the outline, not one link's circle (R1399).
+
+**Predictions.**
+
+- **L1 (the chain, everywhere).** On every loop of every shape: each pair two fractions with tally zero, ∏z = 1, the
+  closure sum 0, the loop rebuilt exactly from its pairs and first link. *Identities; they check the reading of the
+  library and the code.* Any zero link (two equal pivots in a row) is reported as a fault of the data, not a kill.
+- **L2 (the count).** On every loop of 200 pivots or fewer the map from the pivots to the pairs has rank 2n − 4
+  (numerical, as K2). Could fail where pivots are nearly coincident.
+- **L3 (rounds).** Every loop that does not cross itself goes round once (±1, a count kept along the chain from signs).
+  The infinity sign, which crosses itself once, goes round 0. Other crossing loops (rose, spiro, the hinges and
+  grazes if they cross) are recorded, not predicted.
+- **L4 (where the chain turns back).** A pivot has the pair's first number negative exactly where the outline turns by
+  more than a square there. Predicted counts: triangle 3; square, rectangle, diamond 0; regular 5- to 12-gons 0; star5
+  5, star6 6, star8 8 (every tip); burst every tip (12). On shapes marked round: cardioid 1, astroid 4, crescent 2;
+  circle, ellipse, oval, egg, pill, roundsq, squircle, flower, blob, cloud 0. The rest recorded, not predicted.
+- **L5 (one link's circle at a pivot, the near field's share).** At a pivot whose one-link disc (radius the link to the
+  next pivot) meets no edge but its two own, the share of that disc inside the shape is exactly the interior angle
+  over the whole turn. Checked by 40,000 seeded samples at up to 64 pivots of each shape's first loop: every qualifying
+  pivot within 0.01. The interior angle is read from the pair and the link before (a writer's angle, marked). So the
+  one-link circle is half inside at a straight pivot, under half at a convex corner, over half at a reflex one; it is
+  never the interior (R1399).
+- **L6 (one pivot or a chain).** For each shape's first loop the best of a 20 × 20 grid of interior pivots, 4,000
+  boundary samples, as K7. Predicted 99.5% or more: circle, ellipse, oval, egg, square, rectangle, triangle, the
+  regular polygons, star5, star6, star8, flower, blob, heart, reuleaux. Predicted under 99.5%: ell, stairs, crescent,
+  fork, koch, hilbert, spiro. The rest recorded. The chain holds every outline (L1).
+
+A kill is reported with its cause, as mine (definition, code, bound) or the statement's.
