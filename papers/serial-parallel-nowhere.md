@@ -7614,6 +7614,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1397** (2 Dec 2026; Tom: "Update the essays and demos"): R1396's §0 step 16 (the picked point taken as the next
+  pivot) carried into essays 26 §7, 35 §1 and 2 §7, the caption over `two-points.html`'s steps and its `demos.html`
+  card. Visible wording only, no script changed; the page's fourteen tappable steps are not changed.
 - **R1396** (2 Dec 2026; Tom: "Update §0 and the abstract with the chain of pivots"): *Reads and Writes*' abstract gains
   "A shape is a chain of pivots, with a unit circle at each" after "One point taken, one point picked"; §0 gains step 16
   "The next pivot: a chain" (the picked point taken in its turn; the sweep the read and the link the write; s and 1/s a
