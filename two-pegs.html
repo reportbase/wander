@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>Two pegs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Serif+Display&display=swap">
+    <!--
+    two-pegs.html: two pegs, four rules (2 December 2026, SPN R1386; TPG, TPS; essay 36 §8; Tom: "1 2"). A standalone
+    page like three-kinds.html, plain canvas.
+      Two pegs one unit either side of a middle; r₁ and r₂ a point's distances to them. Four rules on the two distances,
+      each drawing its curve: the ratio r₁/r₂ = q (Apollonius's circle), the sum r₁ + r₂ = 2a (the ellipse), the
+      difference |r₁ − r₂| = 2a (the hyperbola), the product r₁·r₂ = β² (Cassini's ovals, the lemniscate at β² = 1).
+      Only the ratio is unmoved by scaling the world. A point rides the curve with its two strings and the four numbers,
+      the rule's one held still. The readout: the rim's length, the area and the area of the surface made by spinning
+      the curve about the pegs' line, each measured from the drawn curve (chords) and, where there is one, beside its
+      closed form, marked elementary or elliptic (TPG's and TPS's values at the presets). Right: the curve spun.
+    Links: ?rule=ratio|sum|diff|product&p=&u=. Test hook: window.__twoPegs (curve, measure, closed, at, set, state).
+    -->
+    <style>
+    :root { color-scheme: dark; --ground: #0c0c11; --panel: #14141b; --line: rgba(255,255,255,0.09); --ink: #c8c8d0;
+        --dim: #8a8a96; --bright: #e6e4ee; --gold: #d4a052; --teal: #8ce6cd; --red: #d96e5b; --violet: #b59cf0 }
+    * { box-sizing: border-box }
+    body { margin: 0; background: var(--ground); color: var(--ink); font: 14px/1.5 'DM Mono', ui-monospace, monospace }
+    main { max-width: 980px; margin: 0 auto; padding: 24px 16px 48px }
+    h1 { font: 400 32px/1.1 'DM Serif Display', Georgia, serif; color: var(--bright); margin: 0 0 6px }
+    .lede { color: var(--dim); margin: 0 0 14px; max-width: 72ch }
+    .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin: 0 0 14px }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 6px 0 }
+    button { max-width: 100%; font: inherit; color: var(--bright); background: #1d1d27; border: 1px solid var(--line);
+        border-radius: 6px; padding: 5px 10px; cursor: pointer; touch-action: manipulation }
+    button.on { border-color: var(--gold); color: var(--gold) }
+    input[type=range] { flex: 1 1 220px; min-width: 0; accent-color: var(--gold) }
+    label { color: var(--dim) }
+    .grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 10px }
+    @media (max-width: 720px) { .grid { grid-template-columns: 1fr } }
+    canvas { width: 100%; display: block; background: #101017; border-radius: 8px }
+    .k { color: var(--bright); margin: 4px 0 2px }
+    .out { white-space: pre-wrap; color: var(--bright); font-size: 12.5px; overflow-wrap: anywhere }
+    .note { color: var(--dim); font-size: 12.5px; max-width: 76ch }
+    .el { color: var(--teal) } .ell { color: var(--violet) }
+    table { border-collapse: collapse; width: 100%; font-size: 12.5px }
+    td, th { text-align: left; padding: 3px 8px 3px 0; vertical-align: top; border-bottom: 1px solid var(--line) }
+    th { color: var(--dim); font-weight: 400 }
+    .scroll { overflow-x: auto }
+    </style>
+</head>
+<body>
+<main>
+    <h1>Two pegs</h1>
+    <p class="lede">Two pegs in the ground, and a point's two distances to them, r₁ and r₂. Hold one thing about the pair
+    still and the point draws a curve. Four rules: their ratio, their sum, their difference, their product. Only the
+    ratio is a reading (scale the garden and it does not move); the other three hold an amount.</p>
+
+    <div class="panel">
+        <div class="row"><label>the rule</label>
+            <button data-rule="ratio">ratio r₁/r₂</button><button data-rule="sum">sum r₁ + r₂</button>
+            <button data-rule="diff">difference |r₁ − r₂|</button><button data-rule="product">product r₁·r₂</button></div>
+        <div class="row"><label for="tp" id="plab">held at</label><input id="tp" type="range" min="0" max="1000" value="500"><span id="pval" class="k"></span></div>
+        <div class="row"><label>TPG's cases</label><span id="presets"></span></div>
+        <div class="row"><label for="tu">the point</label><input id="tu" type="range" min="0" max="1000" value="120"></div>
+    </div>
+
+    <div class="grid">
+        <div class="panel"><div class="k" id="t1">the curve</div><canvas id="c" width="600" height="440"></canvas><div id="o1" class="out"></div></div>
+        <div class="panel"><div class="k">spun about the pegs' line</div><canvas id="s" width="400" height="440"></canvas><div id="o2" class="out"></div></div>
+    </div>
+
+    <div class="panel"><div class="k">what each measure comes to</div><div class="scroll"><table id="tab"></table></div></div>
+
+    <div class="panel"><div class="k">the four rules, side by side</div><div class="scroll"><table>
+        <tr><th>rule</th><th>scaling the world</th><th>curve</th><th>rim's length</th><th>area inside</th><th>spun surface</th></tr>
+        <tr><td>ratio</td><td>unmoved</td><td>circle</td><td class="el">elementary: 2π × radius</td><td class="el">π × radius²</td><td class="el">4π × radius²</td></tr>
+        <tr><td>sum</td><td>moved</td><td>ellipse</td><td class="ell">elliptic</td><td class="el">π·a·b</td><td class="el">π and an arcsine</td></tr>
+        <tr><td>difference</td><td>moved</td><td>hyperbola</td><td class="ell">elliptic</td><td>open</td><td class="el">π and a logarithm (a cap)</td></tr>
+        <tr><td>product</td><td>moved</td><td>Cassini's ovals</td><td class="ell">elliptic (lemniscatic at β² = 1)</td><td>2 at β² = 1, else elliptic</td><td>4π(2 − √2) at β² = 1, else elliptic</td></tr>
+    </table></div></div>
+
+    <p class="note">In the plane, the one rule a read can hold, the ratio, is the only one whose rim closes in elementary
+    terms. That is a fact about lengths in the plane and not a rule: the areas do not follow it, and spun into surfaces
+    two of the three rules built from amounts come out elementary. What decides every cell is the degree under the square
+    root in the measure, after any reduction a symmetry allows: two or less gives π, a logarithm or an arcsine; three or
+    four gives the elliptic. The numbers on this page are sums of chords along the drawn curve, good to about six
+    figures; the closed forms and the searches that found none are in <code>plans/tpg-plan.md</code> and
+    <code>plans/tps-plan.md</code> (exact, 600 digits; "elliptic" there means related to nothing elementary in a bounded
+    search, and classically known not to be). <em>Reads and Writes</em> §9, "Completions, in one account"; essay 36 §8,
+    "The gardener's two pegs".</p>
+</main>
+<script>
+(function () {
+    const PI = Math.PI, G14 = 3.6256099082219083;           // Γ(¼)
+    const RULES = {
+        ratio:   { lab: 'ratio q = r₁/r₂', min: 0.1, max: 0.9, def: 0.5, presets: [['q = 1/2', 0.5], ['q = 1/3', 1 / 3]] },
+        sum:     { lab: 'half the sum, a', min: 1.05, max: 2.5, def: 5 / 3, presets: [['a = 5/3', 5 / 3], ['a = 5/4', 1.25]] },
+        diff:    { lab: 'half the difference, a', min: 0.1, max: 0.95, def: 0.6, presets: [['a = 3/5', 0.6]] },
+        product: { lab: 'product β²', min: 0.5, max: 4, def: 1, presets: [['β² = 1, the lemniscate', 1], ['β² = 2', 2], ['β² = 4', 4]] }
+    };
+    const st = { rule: 'ratio', p: 0.5, u: 0.12 };
+
+    // The curve as pieces, each a list of [x, y] taken evenly in its own parameter; pegs at (−1, 0) and (1, 0).
+    function curve(rule, p, n) {
+        n = n || 4000;
+        const P = [];
+        if (rule === 'ratio') {                                   // r₁ = q·r₂: centre −(1 + q²)/(1 − q²), radius 2q/(1 − q²)
+            const R = 2 * p / (1 - p * p), cx = -(1 + p * p) / (1 - p * p);
+            for (let i = 0; i <= n; i++) { const t = 2 * PI * i / n; P.push([cx + R * Math.cos(t), R * Math.sin(t)]); }
+            return [P];
+        }
+        if (rule === 'sum') {
+            const b = Math.sqrt(p * p - 1);
+            for (let i = 0; i <= n; i++) { const t = 2 * PI * i / n; P.push([p * Math.cos(t), b * Math.sin(t)]); }
+            return [P];
+        }
+        if (rule === 'diff') {                                    // the right branch's upper arc, vertex to x = 5a/4 (TPG's arc; TPS's cap is its part to x = 1.09a)
+            const b = Math.sqrt(1 - p * p), T1 = Math.acosh(1.09), T = Math.acosh(1.25), n1 = Math.round(n / 2);
+            for (let i = 0; i <= n1; i++) { const t = T1 * i / n1; P.push([p * Math.cosh(t), b * Math.sinh(t)]); }   // TPS's cap ends here
+            for (let i = 1; i <= n - n1; i++) { const t = T1 + (T - T1) * i / (n - n1); P.push([p * Math.cosh(t), b * Math.sinh(t)]); }
+            return [P];
+        }
+        const B = p * p;                                           // β⁴; r² = cos 2θ ± √(β⁴ − sin² 2θ)
+        if (p > 1) {
+            for (let i = 0; i <= n; i++) { const t = 2 * PI * i / n, s = Math.sin(2 * t);
+                const r = Math.sqrt(Math.cos(2 * t) + Math.sqrt(B - s * s)); P.push([r * Math.cos(t), r * Math.sin(t)]); }
+            return [P];
+        }
+        const tm = 0.5 * Math.asin(Math.min(1, p)), Q = [];        // one oval round the right peg (a loop of the lemniscate at β² = 1)
+        for (let i = 0; i <= n; i++) {                             // bunched toward the ends, where r turns fastest
+            const t = tm * Math.sin(PI * (i / n - 0.5)), s = Math.sin(2 * t), w = Math.sqrt(Math.max(0, B - s * s));
+            const ro = Math.sqrt(Math.max(0, Math.cos(2 * t) + w)), ri = p >= 1 ? 0 : Math.sqrt(Math.max(0, Math.cos(2 * t) - w));
+            P.push([ro * Math.cos(t), ro * Math.sin(t)]); Q.push([ri * Math.cos(t), ri * Math.sin(t)]);
+        }
+        const right = P.concat(Q.reverse());
+        return [right, right.map(([x, y]) => [-x, -y])];
+    }
+    // Length, area (shoelace) and the surface spun about the pegs' line (2π ∫ |y| ds over the upper half), by chords.
+    function measure(rule, p, n) {
+        const pcs = curve(rule, p, n || 60000);
+        let L = 0, A = 0, S = 0;
+        for (const P of pcs) for (let i = 1; i < P.length; i++) {
+            const [x0, y0] = P[i - 1], [x1, y1] = P[i], ds = Math.hypot(x1 - x0, y1 - y0);
+            L += ds; A += 0.5 * (x0 * y1 - x1 * y0);
+            if (y0 >= 0 && y1 >= 0 && (rule !== 'diff' || x1 <= 1.09 * p + 1e-12)) S += 2 * PI * 0.5 * (y0 + y1) * ds;
+        }
+        return { length: L, area: rule === 'diff' ? null : Math.abs(A), surface: S };
+    }
+    const near = (a, b) => Math.abs(a - b) < 1e-9;
+    // Closed forms where there are any; kind 'el' elementary, 'ell' elliptic (no elementary form).
+    function closed(rule, p) {
+        if (rule === 'ratio') { const R = 2 * p / (1 - p * p);
+            return { length: { v: 2 * PI * R, f: '2π·R, R = 2q/(1 − q²)', k: 'el' }, area: { v: PI * R * R, f: 'π·R²', k: 'el' },
+                     surface: { v: 4 * PI * R * R, f: '4π·R²' + (near(p, 0.5) ? ' = 64π/9' : ''), k: 'el' } }; }
+        if (rule === 'sum') { const b = Math.sqrt(p * p - 1), e = 1 / p;
+            return { length: { f: 'none: 4a·E(1/a), elliptic', k: 'ell' }, area: { v: PI * p * b, f: 'π·a·b', k: 'el' },
+                     surface: { v: 2 * PI * b * b + 2 * PI * p * b * Math.asin(e) / e,
+                                f: '2πb² + 2πa²b·arcsin(1/a)' + (near(p, 5 / 3) ? ' = (96π + 200π·arcsin(3/5))/27' : near(p, 1.25) ? ' = (36π + 75π·arcsin(4/5))/32' : ''), k: 'el' } }; }
+        if (rule === 'diff')
+            return { length: { f: 'none: elliptic', k: 'ell' }, area: null,
+                     surface: (() => { const b = Math.sqrt(1 - p * p), F = u => 0.5 * (u * Math.sqrt(u * u - p * p) - p * p * Math.log(u + Math.sqrt(u * u - p * p)));
+                         return { v: 2 * PI * b * (F(1.09) - F(1)), f: 'π and a logarithm' + (near(p, 0.6) ? ': (1919π − 3600π·ln(10/9))/12500' : ''), k: 'el' }; })() };
+        if (near(p, 1))
+            return { length: { v: G14 * G14 / Math.sqrt(PI), f: 'Γ(¼)²/√π, lemniscatic', k: 'ell' }, area: { v: 2, f: '2', k: 'el' },
+                     surface: { v: 4 * PI * (2 - Math.SQRT2), f: '4π(2 − √2)', k: 'el' } };
+        return { length: { f: 'none: elliptic', k: 'ell' }, area: { f: 'none: elliptic', k: 'ell' }, surface: { f: 'none: elliptic', k: 'ell' } };
+    }
+    // The riding point and its two distances.
+    function at(rule, p, u) {
+        const pcs = curve(rule, p, 2000), P = pcs[0], i = Math.min(P.length - 1, Math.max(0, Math.round(u * (P.length - 1))));
+        const [x, y] = P[i], r1 = Math.hypot(x + 1, y), r2 = Math.hypot(x - 1, y);
+        return { x, y, r1, r2, ratio: r1 / r2, sum: r1 + r2, diff: Math.abs(r1 - r2), product: r1 * r2 };
+    }
+
+    const $ = id => document.getElementById(id), f6 = v => v.toFixed(6);
+    function view(pcs) {
+        let m = 1.4;
+        for (const P of pcs) for (const [x, y] of P) m = Math.max(m, Math.abs(x) + 0.25, Math.abs(y) * 1.45 + 0.25);
+        return Math.min(m, 6);
+    }
+    function draw() {
+        const R = RULES[st.rule], pcs = curve(st.rule, st.p, 1200), c = $('c'), g = c.getContext('2d'), W = c.width, H = c.height;
+        const ext = view(pcs), k = W / (2 * ext), X = x => W / 2 + x * k, Y = y => H / 2 - y * k;
+        g.clearRect(0, 0, W, H);
+        g.strokeStyle = 'rgba(255,255,255,0.12)'; g.lineWidth = 1; g.beginPath(); g.moveTo(0, H / 2); g.lineTo(W, H / 2); g.stroke();
+        const strokeAll = (list, col, lw) => { g.strokeStyle = col; g.lineWidth = lw;
+            for (const P of list) { g.beginPath(); P.forEach(([x, y], i) => i ? g.lineTo(X(x), Y(y)) : g.moveTo(X(x), Y(y))); g.stroke(); } };
+        if (st.rule === 'diff') {                                  // the whole hyperbola faint, the measured arc bright
+            const b = Math.sqrt(1 - st.p * st.p), br = [];
+            for (const sx of [1, -1]) { const P = []; for (let i = -200; i <= 200; i++) { const t = 3 * i / 200; P.push([sx * st.p * Math.cosh(t), b * Math.sinh(t)]); } br.push(P); }
+            strokeAll(br, 'rgba(140,230,205,0.35)', 1.2);
+        }
+        strokeAll(pcs, '#8ce6cd', 2);
+        const a = at(st.rule, st.p, st.u);
+        g.strokeStyle = '#d4a052'; g.lineWidth = 1.4; g.beginPath(); g.moveTo(X(-1), Y(0)); g.lineTo(X(a.x), Y(a.y)); g.stroke();
+        g.strokeStyle = '#b59cf0'; g.beginPath(); g.moveTo(X(1), Y(0)); g.lineTo(X(a.x), Y(a.y)); g.stroke();
+        g.fillStyle = '#e6e4ee'; for (const px of [-1, 1]) { g.beginPath(); g.arc(X(px), Y(0), 4.5, 0, 2 * PI); g.fill(); }
+        g.fillStyle = '#d96e5b'; g.beginPath(); g.arc(X(a.x), Y(a.y), 4.5, 0, 2 * PI); g.fill();
+        const mark = n => st.rule === n ? '  ← held' : '';
+        $('o1').textContent = 'r₁ ' + a.r1.toFixed(4) + '   r₂ ' + a.r2.toFixed(4) +
+            '\nratio      ' + a.ratio.toFixed(4) + mark('ratio') + '\nsum        ' + a.sum.toFixed(4) + mark('sum') +
+            '\ndifference ' + a.diff.toFixed(4) + mark('diff') + '\nproduct    ' + a.product.toFixed(4) + mark('product');
+
+        // the curve spun about the pegs' line: rings at stations along it
+        const s = $('s'), h = s.getContext('2d'), w = s.width, hh = s.height, k2 = w / (2 * ext), SX = x => w / 2 + x * k2, SY = y => hh / 2 - y * k2;
+        h.clearRect(0, 0, w, hh);
+        for (const P of pcs) {
+            const up = P.filter(q => q[1] >= -1e-9);
+            h.strokeStyle = 'rgba(140,230,205,0.9)'; h.lineWidth = 1.5;
+            for (const sg of [1, -1]) { h.beginPath(); up.forEach(([x, y], i) => i ? h.lineTo(SX(x), SY(sg * y)) : h.moveTo(SX(x), SY(sg * y))); h.stroke(); }
+            h.strokeStyle = 'rgba(181,156,240,0.45)'; h.lineWidth = 1;
+            const step = Math.max(1, Math.floor(up.length / 26));
+            for (let i = 0; i < up.length; i += step) { const [x, y] = up[i]; if (y * k2 < 1) continue;
+                h.beginPath(); h.ellipse(SX(x), SY(0), Math.max(0.5, y * k2 * 0.28), y * k2, 0, 0, 2 * PI); h.stroke(); }
+        }
+        h.fillStyle = '#e6e4ee'; for (const px of [-1, 1]) { h.beginPath(); h.arc(SX(px), SY(0), 3, 0, 2 * PI); h.fill(); }
+
+        const m = measure(st.rule, st.p), cf = closed(st.rule, st.p);
+        const row = (name, v, c) => '<tr><td>' + name + '</td><td>' + (v == null ? 'open' : f6(v)) + '</td><td class="' + (c ? c.k : '') + '">' +
+            (c ? c.f + (c.v != null ? ' = ' + f6(c.v) : '') : '') + '</td><td class="' + (c ? c.k : '') + '">' + (c ? (c.k === 'el' ? 'elementary' : 'elliptic') : '') + '</td></tr>';
+        const what = st.rule === 'diff' ? ' (the arc from the vertex to x = 5a/4)' : st.rule === 'product' && st.p <= 1 && !near(st.p, 1) ? ' (both ovals)' : '';
+        $('tab').innerHTML = '<tr><th>measure' + what + '</th><th>by chords</th><th>closed form</th><th>kind</th></tr>' +
+            row("rim's length", m.length, cf.length) + row('area inside', m.area, cf.area) + row(st.rule === 'diff' ? 'spun surface (the cap to x = 1.09a)' : 'spun surface', m.surface, cf.surface);
+        $('o2').textContent = st.rule === 'ratio' ? 'a sphere' : st.rule === 'sum' ? 'a spheroid, long along the pegs' :
+            st.rule === 'diff' ? 'a cap of the two-sheeted hyperboloid' : near(st.p, 1) ? "the lemniscate's two lobes" : st.p < 1 ? 'two eggs' : st.p < 2 ? 'a waisted oval' : 'an oval';
+        $('plab').textContent = R.lab; $('pval').textContent = st.p.toFixed(4);
+        $('t1').textContent = { ratio: "Apollonius's circle", sum: 'the ellipse', diff: 'the hyperbola', product: "Cassini's ovals" }[st.rule];
+        document.querySelectorAll('[data-rule]').forEach(b => b.classList.toggle('on', b.dataset.rule === st.rule));
+        $('tp').value = Math.round(1000 * (st.p - R.min) / (R.max - R.min)); $('tu').value = Math.round(1000 * st.u);
+    }
+    function presets() {
+        const el = $('presets'); el.innerHTML = '';
+        for (const [lab, v] of RULES[st.rule].presets) { const b = document.createElement('button'); b.textContent = lab; b.onclick = () => set({ p: v }); el.appendChild(b); el.appendChild(document.createTextNode(' ')); }
+    }
+    function set(o) {
+        if (o.rule && RULES[o.rule] && o.rule !== st.rule) { st.rule = o.rule; st.p = RULES[o.rule].def; }
+        if (o.p != null && isFinite(o.p)) { const R = RULES[st.rule]; st.p = Math.min(R.max, Math.max(R.min, +o.p)); }
+        if (o.u != null && isFinite(o.u)) st.u = Math.min(1, Math.max(0, +o.u));
+        presets(); draw(); return state();
+    }
+    const state = () => ({ rule: st.rule, p: st.p, u: st.u });
+    document.querySelectorAll('[data-rule]').forEach(b => b.onclick = () => set({ rule: b.dataset.rule }));
+    $('tp').oninput = e => { const R = RULES[st.rule]; set({ p: R.min + (R.max - R.min) * e.target.value / 1000 }); };
+    $('tu').oninput = e => set({ u: e.target.value / 1000 });
+    const q = new URLSearchParams(location.search), o = {};
+    if (q.get('rule')) o.rule = q.get('rule');
+    set(o);
+    const o2 = {}; if (q.get('p')) o2.p = parseFloat(q.get('p')); if (q.get('u')) o2.u = parseFloat(q.get('u'));
+    set(o2);
+    window.__twoPegs = { curve, measure, closed, at, set, state, RULES };
+})();
+</script>
+</body>
+</html>

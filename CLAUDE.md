@@ -874,6 +874,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
   genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. R1377 (Tom:
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
+  R1386 (2 Dec; Tom: "1 2"): *Reads and Writes* §9 "Completions, in one account", nine points at the head of the
+  completions stretch (WOS–TPS and PDM), **the place to start on completions**; the run-by-run passages below it are the
+  record. `two-pegs.html` (see Files), a `demos.html` card, a link on essay 36's card. No new claim.
   R1375 (1 Dec; Tom: "yes"): essay 36, `papers/essays/36-what-a-count-cannot-finish.md`, *What a count cannot finish*
   (a gardener's oval): WOS–RGZ as one essay, no new claim; README row ("thirty-six essays"), `essays.html` card, smoke
   count 36 (not run). R1380 (Tom: "essay"): TPG and TPS in it, §8 "The gardener's two pegs" (later sections 9–11). R1385 (2 Dec; Tom: "merge, then essay"):
@@ -2136,6 +2139,13 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   class, or all three; the cross-table. Data embedded from `runs/dva/laws.json` (`python3 runs/dva/export.py > runs/dva/laws.json`; rebuild the
   page's JSON block if a run changes). `?s=p/q&n=&k=&group=list|tag|cls|cross&law=NTN-21`; hook `window.__notation` (`laws`, `counts`,
   `cross`, `groupsOf`, `turns`, `back`, `leibniz`, `wallis`, `set`, `state`). Not in the flying page.
+- `two-pegs.html`: **two pegs** (2 Dec 2026, SPN R1386; TPG, TPS; essay 36 §8; Tom: "1 2"), a standalone page like
+  `three-kinds.html`, plain canvas. Pegs at (±1, 0); the ratio r₁/r₂ = q (Apollonius's circle), the sum 2a (ellipse), the
+  difference 2a (hyperbola: the arc from the vertex to x = 5a/4, the cap to 1.09a) and the product β² (Cassini's ovals); a
+  point riding the curve with its two strings and the four numbers; the rim's length, the area and the surface spun about
+  the pegs' line by chords beside the closed form, marked elementary or elliptic; the curve spun, drawn as rings.
+  `?rule=ratio|sum|diff|product&p=&u=`; hook `window.__twoPegs` (`curve`, `measure`, `closed`, `at`, `set`, `state`). Not
+  in the flying page.
 - `three-kinds.html`: **three kinds** (16 Nov 2026, SPN R1061; PYK; Tom: "1 2 3"), a standalone page like `notation.html`,
   plain canvas, exact BigInt fractions. One rule (s + a)/(1 − κsa) walked n steps from home for κ = 1 (circle), −1
   (hyperbola, boosts) and 0 (the line, strides), each point kept as its half-slope pair [p : q]; the rational points from
