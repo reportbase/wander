@@ -7614,6 +7614,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1411** (2 Dec 2026; Tom: "Run it"): RLL stage 1 (`runs/rll/rll.py`). Run 1a killed R1 by my code (the roll's
+  direction round the hull reversed; a float square counted past square); run 1b: the contacts are the hull's corners
+  in order on the star, the pentagram and 99 of 100 library outlines (the Koch curve missed by my hull code, a float
+  tie), no off-hull corner ever touching; the turns the hull's pairs to 5·10⁻¹², no walk back or repeated pivot in any
+  roll, one turn a lap; the travel the links' lengths, one square root a link; arcs one a contact; scale moves no pair.
+  R2's star-tip clause killed by my guess (a star's hull is a pentagon). Classical, an illustration; stage 2 waits on
+  data. Not in any paper.
 - **R1410** (2 Dec 2026; Tom: "Merge, then yes"): RLL planned (`plans/rll-plan.md`), a shape rolling without slipping
   read as a chain of pivots. Stage 1 exact and classical, predictions R1–R5 (the roll reads only the convex hull; the
   turns the hull's pairs, the read's silent cases never arising; the travel the links' lengths, the write; a marked
