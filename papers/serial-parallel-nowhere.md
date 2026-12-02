@@ -7614,6 +7614,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1395** (2 Dec 2026; Tom: "Update the demos with the physics changes"): R1394's §1.1, §7.1 and §7.3 in the "In
+  physics" notes of `one-read.html`, `parallax.html` and `ladder.html` and their `demos.html` cards. Visible wording only.
 - **R1394** (2 Dec 2026; Tom: "Update the physics paper"): R1387–R1392 carried into *Reads and Writes in Physics*: its
   head; §1.1 (the cycle drawn as a chain of pivots, a unit circle at each, interior near and exterior far, CHN's count as
   triangulation's: angles fix a figure, one base its size); §7.1's opening (parallax as read, link, read; B/d =
