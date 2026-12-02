@@ -7614,6 +7614,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1391** (2 Dec 2026; Tom: "Update the essays and demos"): R1387–R1390 and CHN carried into the essays and demos, no
+  new claim. Essay 35 §8 ("A shape as a chain of needles": dividers stepped along a coastline; the swing the read, the
+  stretch to the next needle the write, 1 in itself and never multiplied; s and 1/s a link, Ω the limit; each needle the
+  next heat and the next corner; interior near field, exterior far; CHN's results with its definition marked Claude's and
+  its identities named) and a bullet in §10; a paragraph in essay 26 §7 and two sentences in essay 1; README row 35 and
+  the `essays.html` card; a note on `two-points.html` and a line on its `demos.html` card. Visible wording only, no
+  script changed. Not done: *Reads and Writes* §0 and its abstract, still on the one-pivot picture.
 - **R1390** (2 Dec 2026; Tom: "That must mean then that each pivot is the next corner. In observation, it is the thumb,
   in irregular shapes, it some other criteria."; "Makes sense, the interior of the shape is the near field. The exterior
   of the shape is the far field."; "Yes, add both and merge"): **each pivot is the next corner; the interior of a shape

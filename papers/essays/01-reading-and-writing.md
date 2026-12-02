@@ -136,7 +136,9 @@ continuum, a read–write cycle holds discrete writes read continuously, and no 
 26 §7). A sweep is synthesized into larger shapes in various ways (facings joined, new pivots, silhouettes, a count of
 steps), each adding one thing the sweep lacks; a read takes none of them (R1346; essay 35 §8). The read–write cycle is among them, perhaps the form of most: it adds
 keeping, and closes a shape only as a limit (R1348). Its cleanest example is a relay: reads turned from a height, each
-landing a faceless write the next reads from, any number of them one read with the heights added (R1356).
+landing a faceless write the next reads from, any number of them one read with the heights added (R1356). An irregular
+shape shows the same cycle: a chain of pivots, the sweep from each the read, the stretch to the next the write, the unit
+circle at each pivot and not round the whole shape (R1389; essay 35 §8).
 
 The rest of the essay takes these two acts apart. They have a structure, and the structure has two sides.
 

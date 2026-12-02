@@ -324,6 +324,13 @@ round with its total exact only on paper. Its cleanest example is a relay of sta
 from some height, landing on a faceless point the next round reads from; any number of rounds are one read with the
 heights added, and the heights only add, so it never closes (RLY, R1356).
 
+An irregular shape puts the cycle in one picture (Tom, R1387–R1390). The shape is a chain of pivots. The sweep from a
+pivot is the read: continuous, faced, unmoved by scaling. It ends on the next pivot, and the stretch between the two is
+the write: it has a size, and in itself it is 1, never multiplied by Ω and then by 1/Ω. Every link is told by s and 1/s,
+with Ω only the limit. Each pivot is the next heat and the next corner, so the unit circle is at each pivot, not round
+the whole shape; the interior is the near field and the exterior the far. In exact arithmetic a polygon is 2n − 4
+fractions, unmoved by place, facing and size, and rebuilt exactly from them (CHN; several of its checks are identities).
+
 The framing of this section is Tom's (SPN R1017, R1018, R1020–R1024, R1026, R1027, R1028, R1029, R1030, R1031, R1110, R1112, R1114), the wording mine. Older wordings in the series
 that give a facing "a half turn" (R233, R450, `facing.html`'s facing turning to 180°) predate it and are to be
 brought to it. Since R1043 the two facings are the near and far readings, s and 1/s; since R1110 Ω and 1/Ω sit at
