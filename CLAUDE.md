@@ -874,6 +874,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
   genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. R1377 (Tom:
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
+  R1399 (2 Dec; Tom: "Merge and update"): R1398 in *Reads and Writes* §9 ("A shape is not held to one hemisphere") and
+  §0 step 16. **For new writing: the one-hemisphere limit is the read's, never the shape's; "the interior is the near
+  field" takes the reach to the outline as the thumb, never one link's circle.** Essays and demos not changed.
   R1398 (2 Dec; Tom: "Notice a shape does not have a restriction to one hemisphere, the next pivot can be like a star
   arm", "Run it"): CHN run 2 (`runs/chn/chn2.py`, a star and a self-crossing pentagram, predictions first, nothing
   killed): the one-hemisphere limit is the read's, not the shape's; the turn back is the sign of the pair's first number

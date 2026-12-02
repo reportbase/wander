@@ -7614,6 +7614,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1399** (2 Dec 2026; Tom: "Merge and update"): #654 merged. R1398 carried into *Reads and Writes*: §9, "A shape is
+  not held to one hemisphere" after CHN's results (Tom's statement, then CHN run 2's six points, each marked Claude's
+  reading), and §0 step 16 (two bullets: the near field's thumb is the reach to the outline, not one link; the next
+  pivot may lie back past square). Found while writing: the paper's point 10 already takes the thumb as the reach to
+  the outline, so run 2's S4 does not correct the paper, only Claude's shorter carrying of R1390 ("interior near"
+  said with the link as the thumb). No new claim; essays and demos not changed.
 - **R1398** (2 Dec 2026; Tom: "Notice a shape does not have a restriction to one hemisphere, the next pivot can be like
   a star arm", then "Run it"): CHN run 2 (`plans/chn-plan.md`, `runs/chn/chn2.py`), predictions S1–S7 committed before
   the run, on a ten-pivot star and a self-crossing pentagram with rational pivots. Nothing killed. Tom's statement
