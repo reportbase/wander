@@ -7614,6 +7614,37 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1387** (2 Dec 2026; Tom: "I think I have it figured out. Let's discuss. The read is Omega and the write is
+  1/Omega."; "The cauchy sweep is the arc, its a sweep because it's continuous and has a face. This is the scale
+  invarient read. It requires a pivot, from which the sweep is performed. The sweep moves to the next pivot, which always
+  gives 1 to write. Picture an irregular shape with lots of pertibations, each of which is a new pivot connected by
+  sweeps that always equal 1. This is the read write cycle."; "The question of is this a discrete or continuous, it
+  depends on who's doing the synthesis."; "This is the solution we have been circling around for some time. it snaps
+  into place when you stop thinking circles and start thinking irregular shapes. The unit circles are at each pivot, not
+  the whole shape."). **Discussion, recorded at Tom's "Yes"; no paper, essay or demo changed.** Tom's statement:
+  - **the read is Ω, the sweep (the arc: continuous, faced, unmoved by scale); the write is 1/Ω, the pivot;**
+  - **a sweep is performed from a pivot and ends at the next pivot, which is the write; each such link is 1;**
+  - **an irregular shape is a chain of pivots, one at each perturbation, joined by sweeps: that chain is the read–write
+    cycle;**
+  - **the unit circle is at each pivot, not the whole shape;** it comes clear on leaving circles for irregular shapes;
+  - whether the chain is discrete or continuous depends on who synthesizes (R1334, restated on the chain).
+
+  It would revise R1322 ("both ends the read's, the write the faceless 1 they leave together; never assign Ω to the write
+  and 1/Ω to the read"): here the write is one end, the pivot, and the 1 is the link, read × write. R1110's placing
+  (trace Ω, pivot 1/Ω) stands and is what it rests on. Claude's reading of why it is clean, not ruled: each act sits at
+  one end of one thumb; the pivot is a point, so it is discrete, stays put and has no face (it meets every direction
+  alike, R1345), while the trace walks, is continuous and faces the pivot; an inverse needs the thing it inverts (R1317)
+  and a sweep needs a pivot, so neither is first; a new pivot is a step, which was already parallax and a write (R1324).
+  With every link 1 in its own thumb, a shape is carried only by how far each sweep turned before landing and by each
+  thumb against the last, both reads, so no size enters until one thumb is given a unit. It joins R1328 (same thumb, new
+  trace), R1331 (a perturbation needs a new pivot and a new thumb) and R1348 (the cycle among the ways). Classical twin:
+  a curve's intrinsic equation, or turtle geometry (turn, step). Tied to R1386 by Claude: a finite chain is a finite
+  cycle, every tally zero (WOS); π, the logarithm and the elliptic enter only when the pivots are taken to the limit, so
+  "discrete or continuous" and "fraction or completion" are one question; the 1 per link survives both (ds/ds at the
+  limit). Open, put to Tom before any stress test: whether "always 1" means each thumb in itself, or Ω × 1/Ω on one link,
+  or both; what R1322's faceless 1 becomes; and the question that began the exchange (Tom: "Does life have a face, by
+  definition"; Claude: no, a face needs only a boundary with an outward side, a rock's surface has one; a candidate, not
+  ruled: life is a face that aims itself by its own record). In `plans/discussion-note.md` item 25.
 - **R1386** (2 Dec 2026; Tom: "1 2", to Claude's two offers after essay 36). (1) *Reads and Writes* §9 gains
   "Completions, in one account" at the head of the completions stretch, before WOS's passage: nine numbered points (a
   finite target a finite cycle; a completion what is neither read nor kept write; three kinds; a law in place of a limit;

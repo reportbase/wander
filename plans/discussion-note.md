@@ -669,3 +669,17 @@ scaling, a write discrete and moved by it; a count and the number line in a unit
     - Written up as essay 33 (R1181). Run 8 (R1182): with size, the meeting point is unmoved outside the bodies, each body gains a balance point near its centre, and the meeting point never enters a body (it meets the inner point a third of the way across and both go); two lens masses on a line keep the Cauchy along it. Demo: `look-pull.html`. In *Reads and Writes* §7 as a working record with five open items (R1185). Run 10 (R1187): the subtraction on the read's side is its one odd moment, near half less far half; the pull the same parity with amounts, a sum where the read's is a count. Run 9 and a prior-work search (R1186): the meeting place had from pull directions alone, the masses in no ratio; the light case of "even from a point" is in print. Ruled (R1183): a place with no facing is not a read; a look and a pull share the stage and are different plays.
     Standing: a working thread. Nothing in any paper. What gravity is stays untouched (Tom: "what is gravity
     specificaly. but lets not get bogged down").
+
+25. **The read is Ω, the write is 1/Ω: a chain of pivots** (2 Dec; Tom: "The read is Omega and the write is 1/Omega.";
+    "The sweep moves to the next pivot, which always gives 1 to write. Picture an irregular shape with lots of
+    pertibations, each of which is a new pivot connected by sweeps that always equal 1. This is the read write cycle.";
+    "The unit circles are at each pivot, not the whole shape."; SPN R1387). **Whose:** Tom's. **Standing:** discussion,
+    recorded, not in any paper; it would revise R1322. **What it says:** the sweep from a pivot is the read (Ω: continuous,
+    faced, unmoved by scale); landing on the next pivot is the write (1/Ω: a point, discrete, faceless); each link is 1; an
+    irregular shape is the chain, a pivot a perturbation; the unit circle belongs to each pivot; discrete or continuous by
+    who synthesizes (R1334). **Claude's reading, not ruled:** the shape is carried by each sweep's turn before landing and
+    each thumb against the last (reads); a finite chain is a finite cycle with no completion (WOS, R1386), the limit of
+    pivots where π, the logarithm and the elliptic enter; classical twin the intrinsic equation of a curve. **Open:** what
+    "always 1" means (the thumb in itself, Ω × 1/Ω on one link, or both); what becomes of R1322's faceless 1; whether the
+    landing or the pivot is the write; a test that could fail. **Next step:** Tom's stress test, then a ruling, then the
+    paper's §9 and §0.
