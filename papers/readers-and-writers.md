@@ -3444,6 +3444,15 @@ guessed clauses by my guesses). What follows the first sentence of each point is
   compared. At the walk back the factor is +i or −i, and the two give the two counts run 4 found: the ambiguity by one
   is the horizon's.
 
+*A pivot is where an SHV stands* (R1405; Tom: "So a pivot is the shv"; "Add it"). Each pivot's read, faced at the next
+pivot, holds one hemisphere: it is a single hemispherical vantage. What follows is Claude's reading, not ruled. The
+whole turn round the pivot is the shape's, write geometry with no face, and no one read at the pivot holds it; it is
+reached by a second SHV, read from the point one link behind, which takes the pivot's whole turn as its own half turn,
+placed there by the incoming link kept. So a chain of pivots is SHVs joined by writes, and no standpoint in it holds
+both hemispheres. At a pivot read geometry is write geometry with a face (R1313): the face takes half of the shape's
+faceless turn. The pivot's whole turn is not the DHV, which is a synthesis of reads (R1314); a shape's own turn is
+write geometry (R1286).
+
 *Parallax is the smallest chain* (R1392): two pivots and one link, a read, a write and a read. The two reads held
 together across the link give B/d = 1/s₁ + 1/s₂, the place in links; s₁·s₂ = 1 on the circle on the link, the link's
 own corner, its inside the near field and its outside the far. Along a chain each pivot reads only the next (a

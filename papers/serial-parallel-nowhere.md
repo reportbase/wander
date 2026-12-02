@@ -7614,6 +7614,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1405** (2 Dec 2026; Tom: "So a pivot is the shv"; "Add it"): *Reads and Writes* §9, "A pivot is where an SHV
+  stands": each pivot's read, faced at the next pivot, one hemisphere; the whole turn round it the shape's (write
+  geometry, no face), held by no read there, reached by a second SHV from one link behind, placed by the incoming link
+  kept; a chain is SHVs joined by writes, no standpoint holding both hemispheres; the pivot's turn not the DHV (R1314,
+  R1286). Claude's reading, not ruled.
 - **R1404** (2 Dec 2026; Tom: "Add it"): CHN run 5 in *Reads and Writes* §9, "A pivot has the whole turn; a read has
   half", after the library passage: the half-slope's corner the square turn, its horizon the walk back, t the slope from
   one link behind (III.20), the rounds from ∏(1 + i·t) with no angle. Claude's readings, not ruled; no new claim.
