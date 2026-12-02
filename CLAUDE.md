@@ -874,6 +874,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
   genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. R1377 (Tom:
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
+  R1401 (2 Dec; Tom: "Run it"): CHN run 4 (`runs/chn/chn4.py`), the library with run 3's set-up fixed: square turns
+  held, the mug's walk back an unread half turn (rounds 0 or −1), full rank once repeated pivots dropped, the inside at
+  a pivot ½ − σφ/2π from the pair and the loop's sense; run 4a killed by my code, 4b's M4 by my bound; draw's window
+  shape has its panes past its frame (data). Not in any paper.
   R1400 (2 Dec; Tom: "We have a shape library. Let's verify hypothesis with it."): CHN run 3 on draw's 100 `PRIMITIVES`
   (`runs/chn/library-dump.mjs ../draw/draw.html` reads draw's own block; `runs/chn/chn3.py`, 12 minutes): the chain holds
   on every loop; L2–L4, L6 killed (data with repeated pivots, my rounds code, float rounding and my guesses), L5 void;

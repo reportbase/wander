@@ -316,3 +316,31 @@ Tom: "Run it", to the second run proposed after run 3. The same 100 shapes and d
   are recorded.
 
 A kill is reported with its cause, as mine or the statement's.
+
+### Run 4, as it came out (2 December 2026; `runs/chn/chn4.py`; run 4a's output `runs/chn/chn-run4a.txt`, run 4b's `chn-run4.txt`)
+
+**Run 4a killed M4 and M5 by my code**: the inside angle's bisector was turned from the previous link to the next
+instead of from the next to the previous, so the probe often landed on the wrong side (M4 worst 0.98; M5 off at 3,656
+of 4,008 pivots). Fixed in run 4b, same predictions, same seed; nothing else changed. M1–M3 are the same in both.
+
+- **M1 not killed.** With a square turn held as square: square 0, rectangle 0, diamond 2, parallel 2, trapezoid 2,
+  triangle 3, star tips and the rest as run 3.
+- **M2 not killed.** The mug's outer loop is the only loop of the 100 shapes that walks exactly back, once; taken as +½
+  it goes round 0, as −½ it goes round −1. The read gives no sense to a half turn, so the count of rounds is ambiguous
+  by one there.
+- **M3 not killed.** With pivots repeated to rounding dropped, rank 2n − 4 on every loop of 200 pivots or fewer.
+- **M4 killed by my bound (run 4b).** At 4,264 pivots the disc's share and the inside angle over the whole turn differ
+  by more than 0.01 at 23; sampling alone (20,000 samples, sd 0.0035) puts about 20 there, so the bound was three
+  standard deviations and too tight for that many pivots. Past 0.0175 (five sd) only two: the rose's pivot at its own
+  crossing (the disc of radius 10⁻¹⁸, no room) and the mug's walk-back pivot (0.994: a half turn has no inside angle).
+- **M5 not killed on the simple loops but one (run 4b).** On every simple first loop, at 4,008 pivots, the inside angle
+  is ½ − σφ/(2π) to 10⁻⁹ except the window's 4: post hoc the library's window has its panes poking past its frame
+  (panes to 0.80, frame to 0.71), so the outer corners lie in a pane and are outside the shape. A fault of the data.
+  The crossing loops fail as predicted (infinity 32 of 64, spiro 13, rosette 18).
+
+**What it says, with run 3.** Once the set-up is fixed the library agrees with the chain everywhere it can: every
+corner sharper than square is marked by the pair's sign; the inside at a pivot, at the pivot's own scale, is fixed by
+the pair and the loop's sense alone (no size, no place); closing never gives the rounds. The two places the read cannot
+speak are the two the data threw up: a pivot repeated to rounding (no direction) and a walk back (a half turn, no sense
+and no inside angle, so the count of rounds is ambiguous by one). Both need something kept along the chain, which is
+the write's part (R1398). The library itself has one fault the chain found: the window's panes past its frame.
