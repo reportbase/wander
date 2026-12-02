@@ -7614,6 +7614,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1400** (2 Dec 2026; Tom: "We have a shape library. Let's verify hypothesis with it."): CHN run 3 (`plans/chn-plan.md`,
+  `runs/chn/chn3.py`, `runs/chn/library-dump.mjs`), draw's 100 library shapes read as chains of pivots, predictions L1–L6
+  first. The chain held on every loop (L1, identities). Killed: L2 by the data (four outlines with pivots repeated to
+  rounding), L3 by my code (the mug's outline walks back on itself at one pivot, a half turn my count skips), L4 in two
+  clauses (the square's float rounding, my set-up; the crescent's tips spread over two pivots, my guess), L6 by my
+  guesses (ell, stairs and crescent are star-shaped from one pivot); L5 void by my set-up. Held: every star tip and the
+  triangle's corners turn back, the regular 5- to 12-gons do not; closing never gives the rounds (crossing loops 3, −2,
+  −4 to −7). Not in any paper.
 - **R1399** (2 Dec 2026; Tom: "Merge and update"): #654 merged. R1398 carried into *Reads and Writes*: §9, "A shape is
   not held to one hemisphere" after CHN's results (Tom's statement, then CHN run 2's six points, each marked Claude's
   reading), and §0 step 16 (two bullets: the near field's thumb is the reach to the outline, not one link; the next

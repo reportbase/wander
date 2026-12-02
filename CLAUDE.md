@@ -874,6 +874,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
   genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. R1377 (Tom:
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
+  R1400 (2 Dec; Tom: "We have a shape library. Let's verify hypothesis with it."): CHN run 3 on draw's 100 `PRIMITIVES`
+  (`runs/chn/library-dump.mjs ../draw/draw.html` reads draw's own block; `runs/chn/chn3.py`, 12 minutes): the chain holds
+  on every loop; L2–L4, L6 killed (data with repeated pivots, my rounds code, float rounding and my guesses), L5 void;
+  star tips and the triangle turn back, closing never gives the rounds. Not in any paper.
   R1399 (2 Dec; Tom: "Merge and update"): R1398 in *Reads and Writes* §9 ("A shape is not held to one hemisphere") and
   §0 step 16. **For new writing: the one-hemisphere limit is the read's, never the shape's; "the interior is the near
   field" takes the reach to the outline as the thumb, never one link's circle.** Essays and demos not changed.

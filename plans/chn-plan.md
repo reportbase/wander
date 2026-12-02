@@ -251,3 +251,36 @@ the reach to the outline, not one link's circle (R1399).
   fork, koch, hilbert, spiro. The rest recorded. The chain holds every outline (L1).
 
 A kill is reported with its cause, as mine (definition, code, bound) or the statement's.
+
+### Run 3, as it came out (2 December 2026; `runs/chn/chn3.py`, output `runs/chn/chn-run3.txt`, `chn-run3.json`)
+
+All 100 shapes, 12 minutes. Tally zero. Three predictions killed, two of them by my set-up, one by my own guesses.
+
+- **L1 not killed.** Every loop of every shape (the globes' 1,024-pivot loops included): the pairs fractions, ∏z = 1,
+  the closure sum 0, the outline rebuilt exactly. One zero link in the data (shield; dropped, reported).
+- **L2 killed in its letter by the data.** Rank 2n − 4 on every loop checked but four shapes: reuleaux, clover, tree and
+  padlock. Post hoc each has pivots repeated to rounding (shortest link 10⁻¹⁵ to 10⁻¹⁷ of the longest; padlock one exact
+  repeat), so the numerical rank cannot see the direction there. A fault of the outlines, not of the chain.
+- **L3 killed by my code.** Every simple loop goes round ±1 but the mug's outer loop, read 0; the infinity sign 0 as
+  predicted. Post hoc the mug's outline walks exactly back on itself at one pivot (z a negative real, its second number
+  0), a case my count of rounds skips; by the summed turns it goes round −1. Crossing loops recorded: rose 3, spiro −2,
+  rosette's loops −4 to −7.
+- **L4 killed in two clauses.** Held: triangle 3, regular 5- to 12-gons 0, star5 5, star6 6, star8 8, burst 12;
+  cardioid 1, astroid 4; circle, ellipse, oval, egg, pill, roundsq, squircle, flower, blob, cloud 0. Killed: square,
+  rectangle and diamond read 2, not 0 (my set-up: a 90° turn in floats is a hair either side of zero, so a square
+  pivot's first number is ±10⁻¹⁷); crescent read 0, not 2 (its tips are turned across two pivots, neither past a
+  square: my guess about how the library samples them). Recorded: heart 2, leaf 1, flame 1, tulip 4, snowflake 30,
+  koch 258, sunflower 20, bolt 6.
+- **L5 void by my set-up.** One pivot of thousands qualified (clover's, off by 0.031). A disc of one link's radius
+  reaches the neighbouring pivot whenever the links are near equal, and so meets the edge beyond it; the condition
+  hardly ever holds. Untested.
+- **L6 killed by my guesses.** Every shape predicted at 99.5% or more held (heart 99.9%, the rest 100%), and fork 77%,
+  koch 17%, hilbert 1.8%, spiro 20% fell short as predicted; but ell, stairs and crescent are seen whole from one pivot
+  (100%): each is star-shaped from its inner corner or inner side. Shapes with holes read low because the holes block
+  the outer outline (window 17%, globefine 0%).
+
+**What it says.** On 100 outlines nobody chose for the test, the chain held everywhere it could (L1), the pair's sign
+marked every turn past square that the float data did not round away (L4), and closing never gave the rounds (L3's
+crossing loops: 3, −2, −4 to −7, all with ∏z = 1). The data showed two things the chain must carry and a slope could
+not: a pivot repeated to rounding (no direction to read) and an outline that walks back on itself (z a negative real,
+the turn exactly a half). Being folded is not what my guesses took it to be: an L and stairs need only one pivot.

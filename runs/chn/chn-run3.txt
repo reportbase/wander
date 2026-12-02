@@ -1,0 +1,105 @@
+circle       loops   1 n0   160 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+ellipse      loops   1 n0   160 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+oval         loops   1 n0   160 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+egg          loops   1 n0   160 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+pill         loops   1 n0    98 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+square       loops   1 n0     4 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   2 L5 0/4 maxerr nan L6 100.0%
+rectangle    loops   1 n0     4 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   2 L5 0/4 maxerr nan L6 100.0%
+roundsq      loops   1 n0   160 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+squircle     loops   1 n0   160 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+triangle     loops   1 n0     3 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   3 L5 0/3 maxerr nan L6 100.0%
+diamond      loops   1 n0     4 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   2 L5 0/4 maxerr nan L6 100.0%
+parallel     loops   1 n0     4 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   2 L5 0/4 maxerr nan L6 100.0%
+trapezoid    loops   1 n0     4 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   2 L5 0/4 maxerr nan L6 100.0%
+ell          loops   1 n0     6 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/6 maxerr nan L6 100.0%
+stairs       loops   1 n0     8 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/8 maxerr nan L6 100.0%
+wedge        loops   1 n0    42 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   3 L5 0/42 maxerr nan L6 100.0%
+pie          loops   1 n0   122 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   3 L5 0/64 maxerr nan L6 100.0%
+pentagon     loops   1 n0     5 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/5 maxerr nan L6 100.0%
+hexagon      loops   1 n0     6 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/6 maxerr nan L6 100.0%
+heptagon     loops   1 n0     7 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/7 maxerr nan L6 100.0%
+octagon      loops   1 n0     8 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/8 maxerr nan L6 100.0%
+nonagon      loops   1 n0     9 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/9 maxerr nan L6 100.0%
+decagon      loops   1 n0    10 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/10 maxerr nan L6 100.0%
+dodecagon    loops   1 n0    12 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/12 maxerr nan L6 100.0%
+reuleaux     loops   1 n0   147 zeros 0 L1 True L2 False rounds [1] simple [True] neg0   3 L5 0/64 maxerr nan L6 100.0%
+star5        loops   1 n0    10 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   5 L5 0/10 maxerr nan L6 100.0%
+star6        loops   1 n0    12 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   6 L5 0/12 maxerr nan L6 100.0%
+star8        loops   1 n0    16 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   8 L5 0/16 maxerr nan L6 100.0%
+burst        loops   1 n0    24 zeros 0 L1 True L2 True rounds [1] simple [True] neg0  12 L5 0/24 maxerr nan L6 100.0%
+arrow        loops   1 n0     7 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   2 L5 0/7 maxerr nan L6 100.0%
+arrowup      loops   1 n0     7 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   4 L5 0/7 maxerr nan L6 100.0%
+arrow2       loops   1 n0    10 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   4 L5 0/10 maxerr nan L6 77.1%
+chevron      loops   1 n0     6 zeros 0 L1 True L2 True rounds [-1] simple [True] neg0   4 L5 0/6 maxerr nan L6 100.0%
+cross        loops   1 n0    12 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/12 maxerr nan L6 100.0%
+xmark        loops   1 n0    12 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   8 L5 0/12 maxerr nan L6 100.0%
+check        loops   1 n0     6 zeros 0 L1 True L2 True rounds [-1] simple [True] neg0   5 L5 0/6 maxerr nan L6 100.0%
+banner       loops   1 n0     6 zeros 0 L1 True L2 True rounds [-1] simple [True] neg0   4 L5 0/6 maxerr nan L6 100.0%
+bubble       loops   1 n0    47 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   1 L5 0/47 maxerr nan L6 100.0%
+graze3       loops   1 n0   720 zeros 0 L1 True L2 None rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+graze8       loops   1 n0   720 zeros 0 L1 True L2 None rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+graze21      loops   1 n0   720 zeros 0 L1 True L2 None rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 81.0%
+graze68      loops   1 n0   720 zeros 0 L1 True L2 None rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 60.7%
+graze200     loops   1 n0   720 zeros 0 L1 True L2 None rounds [1] simple [True] neg0   2 L5 0/64 maxerr nan L6 53.6%
+hinge3       loops   1 n0   720 zeros 0 L1 True L2 None rounds [1] simple [True] neg0   3 L5 0/64 maxerr nan L6 100.0%
+hinge4       loops   1 n0   720 zeros 0 L1 True L2 None rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+hinge5       loops   1 n0   720 zeros 0 L1 True L2 None rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+hinge7       loops   1 n0   721 zeros 0 L1 True L2 None rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+crescent     loops   1 n0   150 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+teardrop     loops   1 n0   160 zeros 0 L1 True L2 True rounds [-1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+heart        loops   1 n0   160 zeros 0 L1 True L2 True rounds [-1] simple [True] neg0   2 L5 0/64 maxerr nan L6 99.9%
+flower       loops   1 n0   200 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+blob         loops   1 n0   200 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+rose         loops   1 n0   240 zeros 0 L1 True L2 None rounds [3] simple [False] neg0   0 L5 0/64 maxerr nan L6 25.0%
+cardioid     loops   1 n0   200 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   1 L5 0/64 maxerr nan L6 100.0%
+astroid      loops   1 n0   160 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   4 L5 0/64 maxerr nan L6 99.8%
+infinity     loops   1 n0   200 zeros 0 L1 True L2 True rounds [0] simple [False] neg0   0 L5 0/64 maxerr nan L6 50.0%
+spiro        loops   1 n0   360 zeros 0 L1 True L2 None rounds [-2] simple [False] neg0   0 L5 0/64 maxerr nan L6 20.0%
+leaf         loops   1 n0   160 zeros 0 L1 True L2 True rounds [-1] simple [True] neg0   1 L5 0/64 maxerr nan L6 100.0%
+cloud        loops   1 n0   220 zeros 0 L1 True L2 None rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+flame        loops   1 n0   200 zeros 0 L1 True L2 True rounds [-1] simple [True] neg0   1 L5 0/64 maxerr nan L6 100.0%
+shield       loops   1 n0    81 zeros 1 L1 True L2 True rounds [-1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+gear         loops   1 n0    60 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/60 maxerr nan L6 100.0%
+bolt         loops   1 n0     6 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   6 L5 0/6 maxerr nan L6 100.0%
+daisy        loops   2 n0   280 zeros 0 L1 True L2 True rounds [1, 1] simple [True, True] neg0   0 L5 0/64 maxerr nan L6 36.9%
+sunflower    loops   2 n0   360 zeros 0 L1 True L2 True rounds [1, 1] simple [True, True] neg0  20 L5 0/64 maxerr nan L6 14.3%
+tulip        loops   1 n0   147 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   4 L5 0/64 maxerr nan L6 93.3%
+clover       loops   1 n0    69 zeros 0 L1 True L2 False rounds [1] simple [True] neg0   6 L5 1/64 maxerr 0.0306 L6 98.4%
+tree         loops   1 n0   119 zeros 0 L1 True L2 False rounds [1] simple [True] neg0   4 L5 0/64 maxerr nan L6 100.0%
+sprout       loops   1 n0    91 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   6 L5 0/64 maxerr nan L6 75.4%
+snowflake    loops   1 n0    84 zeros 0 L1 True L2 True rounds [1] simple [True] neg0  30 L5 0/64 maxerr nan L6 80.8%
+spoon        loops   1 n0   128 zeros 0 L1 True L2 True rounds [-1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+fork         loops   1 n0   183 zeros 0 L1 True L2 True rounds [-1] simple [True] neg0   0 L5 0/64 maxerr nan L6 77.0%
+knife        loops   1 n0    98 zeros 0 L1 True L2 True rounds [-1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+bottle       loops   1 n0   102 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 96.9%
+bulb         loops   1 n0   118 zeros 0 L1 True L2 True rounds [1] simple [True] neg0   0 L5 0/64 maxerr nan L6 100.0%
+mug          loops   2 n0    75 zeros 0 L1 True L2 True rounds [0, 1] simple [True, True] neg0   2 L5 0/64 maxerr nan L6 84.6%
+key          loops   2 n0    59 zeros 0 L1 True L2 True rounds [1, 1] simple [True, True] neg0   0 L5 0/59 maxerr nan L6 67.8%
+magnifier    loops   2 n0    78 zeros 0 L1 True L2 True rounds [1, 1] simple [True, True] neg0   0 L5 0/64 maxerr nan L6 57.6%
+padlock      loops   3 n0    60 zeros 0 L1 True L2 False rounds [-1, -1, 1] simple [True, True, True] neg0   0 L5 0/60 maxerr nan L6 83.3%
+house        loops   3 n0     7 zeros 0 L1 True L2 True rounds [1, 1, 1] simple [True, True, True] neg0   2 L5 0/7 maxerr nan L6 73.2%
+donut        loops   2 n0   160 zeros 0 L1 True L2 True rounds [1, 1] simple [True, True] neg0   0 L5 0/64 maxerr nan L6 62.8%
+frame        loops   2 n0     4 zeros 0 L1 True L2 True rounds [1, 1] simple [True, True] neg0   2 L5 0/4 maxerr nan L6 60.1%
+hexnut       loops   2 n0     6 zeros 0 L1 True L2 True rounds [1, 1] simple [True, True] neg0   0 L5 0/6 maxerr nan L6 64.9%
+gearhub      loops   2 n0    60 zeros 0 L1 True L2 True rounds [1, 1] simple [True, True] neg0   0 L5 0/60 maxerr nan L6 34.8%
+bullseye     loops   4 n0   160 zeros 0 L1 True L2 True rounds [1, 1, 1, 1] simple [True, True, True, True] neg0   0 L5 0/64 maxerr nan L6 44.8%
+pierced      loops   2 n0    10 zeros 0 L1 True L2 True rounds [1, 1] simple [True, True] neg0   5 L5 0/10 maxerr nan L6 64.0%
+window       loops   5 n0     4 zeros 0 L1 True L2 True rounds [1, 1, 1, 1] simple [True, True, True, True] neg0   2 L5 0/4 maxerr nan L6 17.0%
+letterO      loops   2 n0   160 zeros 0 L1 True L2 True rounds [1, 1] simple [True, True] neg0   0 L5 0/64 maxerr nan L6 59.1%
+mandala      loops  47 n0    96 zeros 0 L1 True L2 True rounds [1, 1, 1, 1] simple [True, True, True, True] neg0   0 L5 0/64 maxerr nan L6 14.4%
+rosette      loops   5 n0   720 zeros 0 L1 True L2 None rounds [-4, -5, -6, -7] simple [False, False, False, False] neg0   0 L5 0/64 maxerr nan L6 7.3%
+clockface    loops  63 n0   120 zeros 0 L1 True L2 True rounds [1, 1, -1, -1] simple [True, True, True, True] neg0   0 L5 0/64 maxerr nan L6 23.4%
+geartrain    loops   6 n0   100 zeros 0 L1 True L2 True rounds [1, 1, 1, 1] simple [True, True, True, True] neg0   0 L5 0/64 maxerr nan L6 48.4%
+perforated   loops  65 n0     4 zeros 0 L1 True L2 True rounds [1, 1, 1, 1] simple [True, True, True, True] neg0   0 L5 0/4 maxerr nan L6 38.8%
+honeycomb    loops  20 n0     6 zeros 0 L1 True L2 True rounds [1, 1, 1, 1] simple [True, True, True, True] neg0   0 L5 0/6 maxerr nan L6 35.5%
+sierpinski   loops  41 n0     3 zeros 0 L1 True L2 True rounds [1, 1, 1, 1] simple [True, True, True, True] neg0   3 L5 0/3 maxerr nan L6 4.2%
+koch         loops   2 n0   768 zeros 0 L1 True L2 True rounds [1, 1] simple [True, True] neg0 258 L5 0/64 maxerr nan L6 17.0%
+hilbert      loops   1 n0   512 zeros 0 L1 True L2 None rounds [-1] simple [True] neg0   0 L5 0/64 maxerr nan L6 1.8%
+phyllotaxis  loops 180 n0    16 zeros 0 L1 True L2 True rounds [1, 1, 1, 1] simple [True, True, True, True] neg0   0 L5 0/16 maxerr nan L6 100.0%
+globe        loops  12 n0  1024 zeros 0 L1 True L2 None rounds [1, 1, 1, 1] simple [True, True, True, True] neg0   0 L5 0/64 maxerr nan L6 7.3%
+globefine    loops  24 n0  1024 zeros 0 L1 True L2 None rounds [1, 1, 1, 1] simple [True, True, True, True] neg0   0 L5 0/64 maxerr nan L6 0.0%
+tally {'root': 0, 'trig': 0, 'limit': 0}
+
+real	12m19.871s
+user	10m24.916s
+sys	2m5.618s
