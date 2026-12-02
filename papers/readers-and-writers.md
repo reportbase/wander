@@ -3510,6 +3510,13 @@ to close. What follows is Claude's reading, not ruled.
   with the frame rolled though it never closed (TWG, BRL); in the plane none. Classical neighbours, from memory and
   unchecked: scanpaths (Noton and Stark 1971) and Donders' and Listing's laws, which fix that roll for each direction.
 
+**Parallax is the change of the pivot** (Tom, R1414: "Parallax is the change of the pivot"). The same pivot with a new
+trace is a sweep; a new pivot is parallax. As R1324 and R1392 have it, a new taken point is parallax, the smallest chain
+of pivots. Claude's reading, not ruled: a sweep gives turns only, nothing placed; moving the pivot is a step, a count of
+thumbs, a write, and the two reads held across that link place a thing, B/d = 1/s₁ + 1/s₂, a distance in links. Two
+pivots read at once (two eyes) are the change held together, with nothing kept between them (R895); one pivot moved needs
+the first read kept as a write.
+
 *Parallax is the smallest chain* (R1392): two pivots and one link, a read, a write and a read. The two reads held
 together across the link give B/d = 1/s₁ + 1/s₂, the place in links; s₁·s₂ = 1 on the circle on the link, the link's
 own corner, its inside the near field and its outside the far. Along a chain each pivot reads only the next (a

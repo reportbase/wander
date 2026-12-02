@@ -884,6 +884,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   tracing with the same pivot**, each focus a new trace (R1328) and a new zero (R327), an irregular open path that need
   not close; never call a focus from one standpoint a new pivot (a new pivot is a step). *Reads and Writes* §9 "A room
   swept from one place" (Claude's readings: turns, no lengths; no closure, so no check on a misread; in space a roll).
+  R1414 (2 Dec; Tom: "Parallax is the change of the pivot", "Add it"): **a new trace is a sweep, a new pivot is
+  parallax**; closing the same passage.
   R1409 (2 Dec; a ChatGPT comparison, then "Add it"): *Reads and Writes* §9 "Classical neighbours of the chain": the
   pivot's read a discrete moving frame's transition, the rounds Hopf's Umlaufsatz (unchecked), the traverse; active
   inference not taken. The chain's mathematics classical, the sorting ours.
