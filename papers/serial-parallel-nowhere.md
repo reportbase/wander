@@ -7614,6 +7614,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1415** (2 Dec 2026; Tom: "Update the essays and demos"): R1409–R1414 in essay 35 §8 (a paragraph: the moving frame
+  and Hopf, rolling, a room swept from one pivot with many traces, parallax the change of the pivot), essay 26 §7, README
+  row 35 and its `essays.html` card, notes on `two-points.html` and `parallax.html` and their `demos.html` cards; no new
+  claim, no script changed.
 - **R1414** (2 Dec 2026; Tom: "Parallax is the change of the pivot", then "Add it"): **the same pivot with a new trace is a
   sweep; a new pivot is parallax** (R1324, R1392). Claude's reading, not ruled: a sweep gives turns, nothing placed; a
   moved pivot is a step, a count of thumbs, a write, and the two reads across the link place a thing (B/d = 1/s₁ + 1/s₂);

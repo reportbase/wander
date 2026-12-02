@@ -886,6 +886,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   swept from one place" (Claude's readings: turns, no lengths; no closure, so no check on a misread; in space a roll).
   R1414 (2 Dec; Tom: "Parallax is the change of the pivot", "Add it"): **a new trace is a sweep, a new pivot is
   parallax**; closing the same passage.
+  R1415 (2 Dec; Tom: "Update the essays and demos"): R1409–R1414 in essays 35 §8 and 26 §7, README row 35 and its
+  `essays.html` card, notes on `two-points.html` and `parallax.html` and their `demos.html` cards; no new claim.
   R1409 (2 Dec; a ChatGPT comparison, then "Add it"): *Reads and Writes* §9 "Classical neighbours of the chain": the
   pivot's read a discrete moving frame's transition, the rounds Hopf's Umlaufsatz (unchecked), the traverse; active
   inference not taken. The chain's mathematics classical, the sorting ours.

@@ -239,6 +239,17 @@ follows each first sentence is Claude's reading, not ruled.
   links kept. The whole turn round a needle is the shape's, with no face; no read at the needle holds it, and it is not
   the dual vantage, which is a synthesis of reads.
 
+And four more on 2 December (R1409–R1414; *Reads and Writes* §9; RLL stage 1, predictions first). The needle's read is a
+discrete moving frame's step, and the rounds are Hopf's turning count, unchecked (R1409). Rolled on a line, a shape
+pivots only on the corners of its convex hull, in order: the ground picks the next needle, the turns are the hull's
+pairs, and how far it goes is the sum of the links' lengths, the write (R1410–R1412). Sweeping a room from where one
+stands is the other case (R1413): **the needle stays where one stands, and each thing looked at is a new arc from it**,
+the stop a new zero; the things looked at make an irregular, open path that need not close, turns with no lengths,
+nothing having been walked. And **parallax is the change of the needle** (Tom, R1414): a new arc is a sweep, a new needle
+is parallax, the step between them a write whose two reads place a thing. Claude's readings, not ruled, beyond Tom's
+two sentences: an open path gives up the check a loop would give on a misread arc, and in space it comes back with the
+frame rolled though it never closed.
+
 ## 9. Continuous or discrete, by the way it is held
 
 Is the universe continuous or discrete? The question is about the whole, and the whole is a synthesis, so the answer

@@ -336,7 +336,9 @@ the whole shape; the interior is the near field and the exterior the far. In exa
 fractions, unmoved by place, facing and size, and rebuilt exactly from them (CHN; several of its checks are identities).
 A pivot is where a face stands (R1405): its read, faced at the next pivot, holds one hemisphere, while the shape, with no
 face, may turn the whole way round it (R1398). That whole turn is reached by a second face, read from the point one link
-behind, which takes it as its own half turn (CHN run 5, III.20); the chain is faces joined by writes.
+behind, which takes it as its own half turn (CHN run 5, III.20); the chain is faces joined by writes. A room swept from
+where one stands is one pivot with many traces (R1413): each thing focused on a new trace and a new zero, the path open
+and irregular, with no closure needed. Parallax is the change of the pivot (Tom, R1414).
 
 The framing of this section is Tom's (SPN R1017, R1018, R1020–R1024, R1026, R1027, R1028, R1029, R1030, R1031, R1110, R1112, R1114), the wording mine. Older wordings in the series
 that give a facing "a half turn" (R233, R450, `facing.html`'s facing turning to 180°) predate it and are to be
