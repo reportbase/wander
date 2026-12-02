@@ -295,9 +295,9 @@ The read–write cycle remains the series' central hypothesis, not a result.
 
 *Reads and Writes* (`papers/readers-and-writers.md`) §9: "Which is the read and which the write" (R1322, R1323), the
 same thumb and a new trace (R1328), a trace short of its thumb (R1329), the needle that cannot read it (R1331), "One
-thumb, one facing, and who synthesizes" (R1332), "A sweep is synthesized into larger shapes, in various ways"
-(R1346, which narrows R1338's organizer to the way), "Continuous or discrete, by who synthesizes"
-(R1334), "The two points' roles, the legs and the facings" (R1324); §1, "The sum for contact, the squares for the circle"
+thumb, one facing, and synthesis" (R1332), "A sweep is synthesized into larger shapes, in various ways"
+(R1346), "Continuous or discrete, by the way the whole is held" (R1334; R1338's organizer taken out of the paper,
+R1418), "The two points' roles, the legs and the facings" (R1324); §1, "The sum for contact, the squares for the circle"
 (R1325, R1326); §9, "A worked example: the relay" (R1356–R1357). *Reads and Writes in Physics* §1.1 and §10 (R1336, R1340).
 
 PTB: `plans/ptb-plan.md`, `runs/ptb/ptb.py` (runs 1–2; run 1's Q1(c) killed by my code, atan2's cut, and run 2's Q1(c′)
@@ -305,7 +305,7 @@ not). RLY: `plans/rly-plan.md`, `runs/rly/` (run 1's Q1–Q3 killed by my quadra
 Classical: Chvátal (1975), the art gallery theorem; Laurentini (1994), the visual hull; Nyquist and Shannon on sampling.
 
 Earlier essays: 26, *A face* (§7, the bar's two ends); 30, *Reading each other* (the contact's sum); 31, *Calculus from one
-standpoint*; 33, *One stage, two plays* (a pull is not a read).
+standpoint*; 33, *One stage, two plays* (a pull is not a look, a faceless read).
 
 *Demos: `two-points.html` (the pivot and the trace, facings 1, 2 and 4); `levels.html` (a perturbed circle across the
 levels); `pool.html` (contact on h + v = 1); `one-read.html` (one turn, one read).*

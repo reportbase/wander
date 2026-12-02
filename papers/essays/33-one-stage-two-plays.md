@@ -5,8 +5,8 @@ to FCL's twelfth run on 25 November, and to ORB's orbit (§13) the same day; on 
 `plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`, `plans/cos-plan.md`), and one premise for light and gravity (§15, CLM, LGS, LNS, `plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`); on 26 November, a read laid over a pull and a rock let go (§16, CRC, `plans/crc-plan.md`, `runs/crc/`). It writes up these tests and three earlier ones: GRV (`plans/grv-plan.md`, `runs/grv/`), the twelve runs
 of FCL (`plans/fcl-plan.md`, `runs/fcl/`) and ORB runs 2–8 (`plans/orb-plan.md`, `runs/orb/`). On 30 November §19 gained the stage's order, the Cauchy, then the inverse square, then gravity (ISD, `plans/isd-plan.md`, `runs/isd/`, R1343, R1344), and a write's read in all directions (R1345). Every run but one had its predictions committed before it ran (the exception,
 on measured data, is said in §11), and the kills are gathered in §17. Every number below is from those runs. It began as
-exploration and ends on one ruling (§18): a place with no facing is not a read. The pull is never called a
-read, and nothing here is new physics. The mathematics is classical throughout and is named where it is used; the sorting is the series' own,
+exploration and ends on one ruling (§18): a place with no facing is not a look (since R1318 a faceless read, R1418). The pull is never
+called a look, and nothing here is new physics. The mathematics is classical throughout and is named where it is used; the sorting is the series' own,
 and is marked as a reading.*
 
 A plumb line is a weight on a string. Let it hang and it shows which way is down. Builders have used one for as long as
@@ -620,7 +620,7 @@ It does not say that anything in the world takes a pull with a facing. The faced
 one sentence.
 
 The question it started from, whether a place with no facing is a second way to read, is settled by a ruling made after
-the runs (24 November): it is not a read. A read is one facing, continuous, unmoved by scaling, and carries no amount. A
+the runs (24 November): it is not a read, narrowed since (R1318, R1418) to not a look, a faceless read. A look is one facing, continuous, unmoved by scaling, and carries no amount. A
 pull has no facing, is a sum, moves with scaling, and carries an amount. What the two share is the stage. The sixth run
 gives the exact sense in which no facing is all facings at once: each facing taken with its direction attached, and
 each joined to its opposite by subtracting.

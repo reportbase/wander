@@ -7614,6 +7614,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1419** (2 Dec 2026; Tom: "Update the essays and demos"): R1418 in essays 33 (the ruling now "not a look", a
+  faceless read) and 35 (its sources' headings; the organizer gone), and on `gravity-ring.html`, `look-pull.html`,
+  `one-read.html` and `demos.html`'s fingers-browsing-gravity card: a pull "not a look", a read with no face. Visible
+  wording only; no new claim. The physics paper still says "a pull is not a read" in §1.1 and §6.4, left for its update.
 - **R1418** (2 Dec 2026; a Gemini review of *Reads and Writes* pasted by Tom, taken where Claude agrees, R863; Tom: "1 2 3
   4"): (1) **a pull is a read with no face, not a look** (R1318, R1345 carried through): D2's read is the faced read, the
   look; a place with no facing takes in every direction summed, a faceless read; the seven older "a pull is not a read"

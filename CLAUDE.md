@@ -898,6 +898,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   `papers/reads-and-writes-runs.md`** (§7's gravity record, §9's CHN runs and completion runs, moved word for word).
   **For new writing: a run's record goes into the runs file, its account into the paper; take withdrawn wording out of
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
+  R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
+  `one-read.html` and a `demos.html` card; visible wording only.
   R1409 (2 Dec; a ChatGPT comparison, then "Add it"): *Reads and Writes* §9 "Classical neighbours of the chain": the
   pivot's read a discrete moving frame's transition, the rounds Hopf's Umlaufsatz (unchecked), the traverse; active
   inference not taken. The chain's mathematics classical, the sorting ours.
