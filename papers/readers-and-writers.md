@@ -3099,7 +3099,8 @@ the next read takes a face again within the pool. Read as calculus (R1113), the 
 total Ω what a count of writes heads toward and never reaches, and each counted 1 a write. A reading, put together from
 the rulings named (Claude's, R1322; Tom: "Yes, add your clarification"). In Tom's words (R1323): **the trace and the pivot are the
 read of the write's thumb.** The thumb is the bar, a write (R1126), the faceless 1; read, it parts into two faced ends,
-and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω, which stays the read's limit.
+and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω, which stays the read's limit. Where the thumb
+sits in a shape with many pivots, one a link, is "A shape is a chain of pivots" below (R1387).
 A second value is connected by the same thumb and a new trace (Tom, R1328): the pivot shared, the length one thumb, the
 new trace starting where the last one ended. What is counted is traces, never thumbs: one thumb is read again and again.
 Where the last trace ended sorts the join. Stopped partway, at a slope s, that place is the new zero (R327) and the next
@@ -3238,6 +3239,69 @@ the share of n-th landings within one round's height of the start is (2/π)·ata
 the exchange s ↦ −1/s return every slope. Run 1's three kills were my set-up (a nested quadrature short of my bound,
 tolerances of one to three standard errors); run 2, the same claims done right, killed nothing. The mathematics is
 classical (Lévy; McCullagh 1996); the reading as the cycle is Claude's.
+
+**A shape is a chain of pivots, with a unit circle at each** (R1387–R1389; Tom: "it snaps into place when you stop
+thinking circles and start thinking irregular shapes. The unit circles are at each pivot, not the whole shape."; "Yes,
+add it to the paper and merge"). The pictures so far had one pivot and one round. An irregular shape has many pivots.
+Tom's statement, in order:
+
+1. **The sweep is the read.** From a pivot the sweep is continuous, has a face and is unmoved by scale. It needs a pivot
+   to be performed from.
+2. **The sweep ends at the next pivot.** A shape with many perturbations has a pivot at each, and the sweeps join them.
+3. **The stretch between two pivots is the write.** It is the thing with a size, which scaling the world moves (Tom: "The
+   write is the scale variant extent between the pivots."). Counted in itself it is 1.
+4. **The 1 stays 1.** Nothing multiplies it by Ω and then by 1/Ω (Tom: "Reality does not multiply 1 * pi/2 and the
+   multiple it again by 2/pi. That would be stupid."). Ω × 1/Ω = 1 is a check that two accounts are of one link, not
+   something performed.
+5. **Every link is told by s and 1/s, and Ω is the limit** (Tom). The two accounts are the link told from its two ends.
+   No link in a finite chain has Ω or 1/Ω; they are what the pair tends to as a sweep runs on (R1043, R913).
+6. **Each pivot is the next Cauchy heat** (Tom). The heat is not one map over the shape. It is the same law set down
+   again at every pivot (R1107), centred there and scaled by that link's thumb. The shape decides only where the next
+   pivot falls on it.
+7. **This is the read–write cycle** (R1348): read from a pivot, write the link, read from the next.
+8. **Discrete or continuous depends on who synthesizes** (R1334). Between two pivots the sweep is continuous, and each
+   pivot is one countable thing. A finite cycle takes finitely many pivots; only the count carried to its limit gives
+   the smooth curve.
+
+This keeps the paragraph above ("Which is the read and which the write"): the write is still the faceless 1, the thumb,
+and both ends are the read's accounts. What is new is where it sits. The thumb is each link of a chain, and the
+one-pivot round is the special shape in which every sweep turns alike and every thumb equals the last, so that one pivot
+can stand for all. It also joins three earlier rulings into one: the same thumb with a new trace (R1328), a
+perturbation needing a new pivot and a new thumb (R1331), and the cycle among the ways of synthesis (R1348).
+
+*Tested* (CHN, R1388; `plans/chn-plan.md`, `runs/chn/`; predictions first, nothing killed). To test it the read at a
+pivot had to be made definite, and this definition is Claude's, not ruled: standing at a pivot with the link just walked
+as the thumb and as the zero, the next pivot is read as a pair [x : y], its reach along the thumb and its reach across,
+both in thumbs. The slope is y/x, and the next thumb against this one is √(x² + y²), the read's one root. The shapes were
+PTB's U-shaped octagon, a 16-vertex spiral corridor and a seeded irregular 12-gon, all with rational pivots.
+
+- **The chain is fractions.** Every pair is two fractions, with no root, angle or limit.
+- **It holds no size, place or facing.** Moving, turning or scaling the shape changes no pair. The links' lengths squared
+  change by the scale squared. So the chain is a read and each link a write.
+- **The count is the shape's.** n pivots give 2n − 4 free numbers (12, 28 and 20 here), the shape with place, facing and
+  size taken off.
+- **The shape comes back exactly** from the pairs alone, and one link given a size gives every other.
+- **One pivot cannot do this.** The best single pivot sees 72% of the U's outline and 38% of the spiral's. The chain
+  reaches all of both, since each pivot needs only the next.
+- **From the other end.** The chain walked the other way has the reciprocal pairs, and the thumb ratio inverts. As a
+  single slope the other end reads −s; it reads 1/s only with the frame's two legs exchanged. So "s and 1/s" is exact
+  for the pair and for the thumbs, and for the slope it names the other facing. Where a turn is square, x = 0 and the
+  slope chart puts the link at its horizon; only the pair states it.
+- **A root is forced only by evenness all round.** Of the regular polygons with 3 to 12 sides, only the square has pairs
+  of fractions (Niven). Irregular shapes with rational pivots force none.
+- **A misread link is detected and not placed.** The chain then fails to close by exactly δ times the stretch from the
+  misread pivot back to the start, and every pivot could have made the same gap.
+- **A curve's own numbers are approached, never reached.** With uneven pivots on a circle, the curvature squared comes
+  out exactly 1/R² and the turns compose to one round with no 2π used. On an ellipse the curvature's error falls
+  fourfold a doubling of pivots, and the chain's perimeter is short at every count. Curvature times the thumb is unmoved
+  by scaling; curvature is not (R1104).
+
+Several of these are identities once the pair is defined (the fractions, the invariance, the rebuilding), so they check
+the definition more than a claim. The ones that could have failed are the count, the single-pivot bounds, the misread
+link's exact form, the regular polygons and the ellipse's rate. All of it is classical: a polygon's intrinsic
+description (turtle geometry, a curve's Whewell or Cesàro equation), Menger's curvature, Niven's theorem. The sorting,
+the sweep the read and the link the write, is Tom's, and it is the central hypothesis drawn as a figure, not a result
+about the world.
 
 **Completions, in one account** (R1386; Tom: "1 2", to Claude's offer of one account at the head of this stretch). The
 eleven passages that follow are the record, in the order the tests were run, and two of their answers were overturned
@@ -4049,7 +4113,7 @@ aimed terms: `plans/epi-plan.md`, `runs/epi/`. The seed kernels: `plans/tcf-plan
 runs as they came out, the killed ones too, and none alone establishes the sort. Pages: `read.html`, `pinhole.html`,
 `crosshairs.html`, `heat-cube.html`, `euler.html`, `approach.html`, `slide-rule.html`, `star-field.html`. The read as a
 control: reportbase/calendar (`dial.js`, `dome.js`, `horizon.html`, `dome.html`, `dome-map.html`, `dome-instrument.html`).
-The mountain walk's two corners and paces: `plans/breath-note.md` §5. The stride and the fixed share: `plans/wlk-plan.md`, `plans/one-plan.md`, `runs/wlk/`. The denominator paradoxes and the exchange: `papers/denominator-paradox.md`. The rewrite's map from the record and its checklist:
+The mountain walk's two corners and paces: `plans/breath-note.md` §5. The stride and the fixed share: `plans/wlk-plan.md`, `plans/one-plan.md`, `runs/wlk/`. A shape as a chain of pivots: `plans/chn-plan.md`, `runs/chn/`. The denominator paradoxes and the exchange: `papers/denominator-paradox.md`. The rewrite's map from the record and its checklist:
 `plans/rw-rewrite-outline.md`. The known physics sorted by the two tests is the companion *Reads and Writes in Physics*
 (`papers/reads-and-writes-physics.md`), brought to R788's kinds (§12, O7).
 

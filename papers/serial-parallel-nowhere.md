@@ -7614,6 +7614,88 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1389** (2 Dec 2026; Tom: "Yes, add it to the paper and merge"): **R1387 ruled and carried into *Reads and Writes***
+  §9, "A shape is a chain of pivots, with a unit circle at each", before "Completions, in one account": Tom's eight
+  points in order (the sweep the read; it ends at the next pivot; the stretch between two pivots the write, 1 in itself;
+  the 1 never multiplied; every link told by s and 1/s, Ω the limit; each pivot the next Cauchy heat; this the read–write
+  cycle; discrete or continuous by who synthesizes), how it keeps R1322 (the write still the faceless 1, now each link)
+  and joins R1328, R1331 and R1348, and CHN's results with their cautions. A pointer from "Which is the read and which
+  the write"; Code and data names the plan. The definition of the read at a pivot (the next link in terms of this one)
+  is marked Claude's, not ruled. **For new writing: the unit circle is at each pivot, not the whole shape; a shape is a
+  chain of pivots, the sweep from each the read, the link to the next the write; the one-pivot round is the special
+  case. Never write Ω × 1/Ω = 1 as something performed.** Not done: §0, the abstract, the essays and the demos.
+- **R1388** (2 Dec 2026; Tom: "Yes, write the plan and run the test"): CHN (`plans/chn-plan.md` + `runs/chn/chn.py`), a
+  test of R1387, predictions committed first. The read at a pivot taken (Claude's definition, not ruled) as the next link
+  in terms of the link just walked, the pair z_k = a_(k+1)/a_k. Run 1, nothing killed. For the U-shaped octagon, a
+  16-vertex spiral and a seeded 12-gon: every z a pair of fractions with no root, angle or limit; 2n − 4 numbers (rank 12,
+  28, 20; ∏z = 1 and one closure sum the four conditions); unmoved by place, facing and size, the links' lengths squared
+  × 49/9; the outline rebuilt exactly, and every length squared from one link given a unit. The chain walked the other
+  way is 1/z reversed; as a single slope the other end reads −s, 1/s only with the legs exchanged, and a square turn is
+  at the slope chart's horizon (only the pair states it). Regular n-gons, n = 3–12: fractions only for the square. One
+  pivot sees at most 72.0% of the U and 38.1% of the spiral; the chain reaches all. A misread link opens the chain by
+  exactly δ·(P₀ − P_(j+1)) and every pivot fits the same gap. On a circle Menger's κ² is exactly 1/R² from uneven pivots
+  with ∏z = 1 and no 2π; κ·thumb unmoved by scaling, κ not; the ellipse's error falling 3.66, 3.91, 3.98 a doubling, its
+  chain perimeter short at every n. Several checks are identities and say so. Classical (intrinsic description of a
+  polygon, Menger, Niven). In *Reads and Writes* §9 since R1389.
+- **R1387** (2 Dec 2026; Tom: "I think I have it figured out. Let's discuss. The read is Omega and the write is
+  1/Omega."; "The cauchy sweep is the arc, its a sweep because it's continuous and has a face. This is the scale
+  invarient read. It requires a pivot, from which the sweep is performed. The sweep moves to the next pivot, which always
+  gives 1 to write. Picture an irregular shape with lots of pertibations, each of which is a new pivot connected by
+  sweeps that always equal 1. This is the read write cycle."; "The question of is this a discrete or continuous, it
+  depends on who's doing the synthesis."; "This is the solution we have been circling around for some time. it snaps
+  into place when you stop thinking circles and start thinking irregular shapes. The unit circles are at each pivot, not
+  the whole shape."). **Discussion, recorded at Tom's "Yes"; no paper, essay or demo changed.** Tom's statement:
+  - **the read is Ω, the sweep (the arc: continuous, faced, unmoved by scale); the write is 1/Ω, the pivot;**
+  - **a sweep is performed from a pivot and ends at the next pivot, which is the write; each such link is 1;**
+  - **an irregular shape is a chain of pivots, one at each perturbation, joined by sweeps: that chain is the read–write
+    cycle;**
+  - **the unit circle is at each pivot, not the whole shape;** it comes clear on leaving circles for irregular shapes;
+  - whether the chain is discrete or continuous depends on who synthesizes (R1334, restated on the chain).
+
+  It would revise R1322 ("both ends the read's, the write the faceless 1 they leave together; never assign Ω to the write
+  and 1/Ω to the read"): here the write is one end, the pivot, and the 1 is the link, read × write. R1110's placing
+  (trace Ω, pivot 1/Ω) stands and is what it rests on. Claude's reading of why it is clean, not ruled: each act sits at
+  one end of one thumb; the pivot is a point, so it is discrete, stays put and has no face (it meets every direction
+  alike, R1345), while the trace walks, is continuous and faces the pivot; an inverse needs the thing it inverts (R1317)
+  and a sweep needs a pivot, so neither is first; a new pivot is a step, which was already parallax and a write (R1324).
+  With every link 1 in its own thumb, a shape is carried only by how far each sweep turned before landing and by each
+  thumb against the last, both reads, so no size enters until one thumb is given a unit. It joins R1328 (same thumb, new
+  trace), R1331 (a perturbation needs a new pivot and a new thumb) and R1348 (the cycle among the ways). Classical twin:
+  a curve's intrinsic equation, or turtle geometry (turn, step). Tied to R1386 by Claude: a finite chain is a finite
+  cycle, every tally zero (WOS); π, the logarithm and the elliptic enter only when the pivots are taken to the limit, so
+  "discrete or continuous" and "fraction or completion" are one question; the 1 per link survives both (ds/ds at the
+  limit). Open, put to Tom before any stress test: whether "always 1" means each thumb in itself, or Ω × 1/Ω on one link,
+  or both; what R1322's faceless 1 becomes; and the question that began the exchange (Tom: "Does life have a face, by
+  definition"; Claude: no, a face needs only a boundary with an outward side, a rock's surface has one; a candidate, not
+  ruled: life is a face that aims itself by its own record). In `plans/discussion-note.md` item 25.
+  Then (Tom: "The read has a face. 1 stays 1. Reality does not multiply 1 * pi/2 and the multiple it again by 2/pi.
+  That would be stupid. Pi/2 ad 2/pi are where the next pivot is."): **the 1 is never multiplied; it stays 1. Ω and 1/Ω
+  are not factors applied to it and taken off again: they say where the next pivot is.** Settles the first open question
+  (the 1 is the link itself, not a product performed) and withdraws Claude's "read × write = Ω × 1/Ω = 1" as a mechanism;
+  the product is a writer's check that the two accounts are of one link. Claude's reading, not ruled: Ω and 1/Ω are the
+  one link told from its two ends, the next pivot seen from this one and this one seen from the next, as s and 1/s are one
+  direction counted from either end (R1119, R1043); put so, the write is again the 1 (R1322, R1323) and the new part is
+  the chain, a unit circle a pivot. Open: whether for a link that is not a full sweep the pair is s and 1/s, with Ω and
+  1/Ω their values when the sweep runs its whole quarter turn.
+  Then (Tom: "s and 1/s for every link, Omega is the limit"): **every link is told by s and 1/s; Ω (and 1/Ω) is the
+  limit**, what the pair tends to as a sweep runs on, met by no link. Closes that question and agrees with R1043 (the
+  facings s and 1/s, Ω and 1/Ω only limits at the horizon) and R913. So, as it stands: a pivot; from it a faced sweep, the
+  read; the sweep meets the next pivot at slope s, told back from that pivot as 1/s; the link is 1 and stays 1, the write;
+  a shape is the chain, with a unit circle at each pivot; nothing in a finite chain is Ω. Tom's opening line, "the read is
+  Omega and the write is 1/Omega", reads now as the limit's statement of it.
+  Then (Tom: "The write is the scale variant extent between the pivots."): **the write is the stretch between two
+  pivots, the thing with a size that scaling the world moves**; neither the landing nor the pivot. Closes that question.
+  It is R896's write (discrete, bounded, moved by scaling) and R1323's thumb, now placed: one write a link. The read
+  about it is unmoved (s from one end, 1/s from the other); the same stretch counted in itself is the 1. A note on the
+  word: R882 and R1038 keep bare "extent" for a distance in thumbs, which scaling does not move; here Tom says "scale
+  variant extent", the stretch itself, so in new writing say "the stretch between the pivots" or "the link" for the write.
+  Open: a test that could fail (a chain built from s, 1/s and thumb ratios alone, on irregular outlines).
+  Then, after CHN (Tom: "Each pivot is the next cauchy heat"): **each pivot is the next Cauchy heat**: the heat is
+  not one map over the whole shape but is set down again at every pivot, the same law each time (R1107), centred there
+  and scaled by that link's thumb. Claude's reading, not ruled: this is the relay (SUM, RLY) laid out along a shape, each
+  round a read from its pivot and a write of the link; in CHN's terms where the next pivot falls on this pivot's heat is
+  the reading z, its heat the share x²/(x² + y²), a fraction; a square turn puts the next pivot at the heat's horizon
+  when the zero is the link just walked.
 - **R1386** (2 Dec 2026; Tom: "1 2", to Claude's two offers after essay 36). (1) *Reads and Writes* §9 gains
   "Completions, in one account" at the head of the completions stretch, before WOS's passage: nine numbered points (a
   finite target a finite cycle; a completion what is neither read nor kept write; three kinds; a law in place of a limit;

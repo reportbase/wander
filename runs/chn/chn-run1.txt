@@ -1,0 +1,31 @@
+U: n 8, simple True
+  K1 fractions only: True; tally {'root': 0, 'trig': 0, 'limit': 0}
+  K2 prod z = 1: True; closure sum = 0: True; rank 12 (2n-4 = 12), next sv/first 8.3e-12
+  K3 z unchanged under scale, turn, shift: True; |a|^2 x49/9: True; mirror -> conjugate: True
+  K4 rebuilt = original up to one similarity: True; lengths^2 from one unit: True
+  K5 other way round = 1/z reversed: True; backward slope = -s on 0 of 0, = 1/s on 0
+spiral: n 16, simple True
+  K1 fractions only: True; tally {'root': 0, 'trig': 0, 'limit': 0}
+  K2 prod z = 1: True; closure sum = 0: True; rank 28 (2n-4 = 28), next sv/first 1.5e-12
+  K3 z unchanged under scale, turn, shift: True; |a|^2 x49/9: True; mirror -> conjugate: True
+  K4 rebuilt = original up to one similarity: True; lengths^2 from one unit: True
+  K5 other way round = 1/z reversed: True; backward slope = -s on 0 of 0, = 1/s on 0
+rough: n 12, simple True
+  K1 fractions only: True; tally {'root': 0, 'trig': 0, 'limit': 0}
+  K2 prod z = 1: True; closure sum = 0: True; rank 20 (2n-4 = 20), next sv/first 9.7e-14
+  K3 z unchanged under scale, turn, shift: True; |a|^2 x49/9: True; mirror -> conjugate: True
+  K4 rebuilt = original up to one similarity: True; lengths^2 from one unit: True
+  K5 other way round = 1/z reversed: True; backward slope = -s on 12 of 12, = 1/s on 0
+K6 regular n-gon, z a pair of fractions: [4] (n = 3..12 tried)
+K7 U: best single pivot sees 72.0% of the boundary (at (np.float64(1.5), np.float64(0.1))); the chain reaches 100% (every vertex rebuilt, K4)
+K7 spiral: best single pivot sees 38.1% of the boundary (at (np.float64(8.775), np.float64(0.225))); the chain reaches 100% (every vertex rebuilt, K4)
+K8 U: gap = delta*(P0 - P_(j+1)) at every j: True; pivots that could have made one gap: 7 of 7
+K8 spiral: gap = delta*(P0 - P_(j+1)) at every j: True; pivots that could have made one gap: 15 of 15
+K8 rough: gap = delta*(P0 - P_(j+1)) at every j: True; pivots that could have made one gap: 11 of 11
+K9 circle, 10 uneven rational pivots: Menger kappa^2 = 1/R^2 at every pivot: True; prod z = 1: True, every turn the same way: True (one round, no 2 pi used); tally {'root': 0, 'trig': 0, 'limit': 0}
+   scaled 7/3: kappa^2*|a|^2 unchanged True, kappa^2 x9/49 True
+   perimeter in first thumbs 10.473628 against the circle's 10.682570
+   ellipse n   16: worst curvature error 1.025e-01; chain perimeter 9.62635036 against 9.68844822 (short by 6.21e-02)
+   ellipse n   32: worst curvature error 2.801e-02, fell by 3.66; chain perimeter 9.67289238 against 9.68844822 (short by 1.56e-02)
+   ellipse n   64: worst curvature error 7.171e-03, fell by 3.91; chain perimeter 9.68455785 against 9.68844822 (short by 3.89e-03)
+   ellipse n  128: worst curvature error 1.804e-03, fell by 3.98; chain perimeter 9.68747554 against 9.68844822 (short by 9.73e-04)

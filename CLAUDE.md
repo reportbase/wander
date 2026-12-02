@@ -874,6 +874,22 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
   genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. R1377 (Tom:
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
+  R1389 (2 Dec; Tom: "Yes, add it to the paper and merge"): **a shape is a chain of pivots, with a unit circle at each**:
+  the sweep from a pivot the read, the stretch to the next pivot the write (scale-variant; 1 in itself, never multiplied),
+  every link told by s and 1/s with Ω the limit, each pivot the next Cauchy heat; the one-pivot round the special case.
+  R1322 kept (the write the faceless 1, now each link). *Reads and Writes* §9, with CHN. **For new writing: the unit
+  circle is at each pivot, not the whole shape; never write Ω × 1/Ω = 1 as something performed.** Not done: §0, the
+  abstract, essays, demos.
+  CHN (`plans/chn-plan.md` + `runs/chn/chn.py`, 2 Dec; SPN R1388; Tom: "Yes, write the plan and run the test"): R1387's
+  chain tested, the read at a pivot the next link in terms of this one (z = a_(k+1)/a_k, Claude's definition). Nothing
+  killed: fractions only, 2n − 4 numbers, unmoved by place, facing and size, the outline rebuilt exactly; the other end
+  reads 1/z (as a slope −s, not 1/s); roots forced only by regular polygons but the square; one pivot sees 72% of the U
+  and 38% of a spiral, the chain all; a misread link detected, not placed; a curve's numbers approached, never reached.
+  Several checks identities.
+  R1387 (2 Dec; Tom: "The read is Omega and the write is 1/Omega."; "each of which is a new pivot connected by sweeps that
+  always equal 1. This is the read write cycle."; "The unit circles are at each pivot, not the whole shape."): **discussion, recorded** (in the paper since R1389): the sweep from a pivot the read (Ω), the landing on the next pivot the write (1/Ω), each link 1,
+  an irregular shape a chain of pivots, one a perturbation; it would revise R1322. `plans/discussion-note.md` item 25.
+  Ruled and carried in by R1389.
   R1386 (2 Dec; Tom: "1 2"): *Reads and Writes* §9 "Completions, in one account", nine points at the head of the
   completions stretch (WOS–TPS and PDM), **the place to start on completions**; the run-by-run passages below it are the
   record. `two-pegs.html` (see Files), a `demos.html` card, a link on essay 36's card. No new claim.
