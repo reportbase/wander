@@ -310,7 +310,9 @@ whatever it draws whole. So s × 1/s = 1 is not two parties meeting; it is one o
 1/(1 + s²), gathered from home toward the horizon, totals π/2, approached by a count. Both faces stand on H (essay 26 §7).
 Where the two do sit is the two points of one turn: a point picked one thumb from the point taken, turned a quarter turn
 about it, the trace is π/2 and the pivot 2/π, the sweep's one face between them (R1110; essay 26 §7, "One point taken,
-one point picked").
+one point picked"). The round of this essay is that pair once, one pivot with its facings joined; take the picked point
+as the next point taken and the pair repeats, a chain of pivots with a unit circle at each, which is how a shape that
+is not round is built (*Reads and Writes* §0, step 16; essay 35 §8).
 Their product, 1, is also the number of the DHV, which has no standpoint and faces neither
 way. Face V and face away from V at the same time and no facing is left: the non-facing, discrete value of 1 thumb.
 π/2 and 2/π stay the DHV's arithmetic, since the single hemispherical vantage (SHV) holds no π.

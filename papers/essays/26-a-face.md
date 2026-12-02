@@ -241,6 +241,10 @@ against the other. The slope, the Cauchy, the corner, the horizon with no mean, 
 and sphere joined from it: every one of them follows from one point taken and one point picked from it. It takes no
 angle, no circle and no unit. What the turn makes is the stage; what lands on it is the world's.
 
+And it does not stop at two points. Take the picked point as the next point taken, and pick again from it (*Reads and
+Writes* §0, step 16). Everything above happens again there, whole. Repeated, that is a chain of pivots, and a shape that
+is not round is such a chain, each pivot with its own unit circle (below, and essay 35 §8).
+
 **Euler's identity, in thumbs.** Everyone knows e^(iπ) = −1. Here it is from one vantage, with one thumb, and
 nothing else.
 

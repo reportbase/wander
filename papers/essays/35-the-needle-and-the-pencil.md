@@ -21,7 +21,9 @@ there is more than one way to make one.
 *Reads and Writes* §0 starts the geometry with two points: take any point, and from it pick another (R1157). The compass
 is that start in steel and graphite. The point taken is the **pivot**, the needle. The point picked is the **trace**, the
 pencil. The spread between them is the **thumb**, H, the one length the read holds (R1154, R1170: the thumb is the
-hypotenuse, the distance to what is picked).
+hypotenuse, the distance to what is picked). §0 ends by taking the picked point as the next point taken (its step 16):
+the needle lifted and set down where the pencil stood. That is §8's chain of needles, and it is how a compass draws
+anything that is not round.
 
 The two points do opposite work (R1324). The pivot stays put through a sweep, carries no distance, and is where the read
 stands. A new pivot is parallax: it places things, and it needs the earlier look kept in a write. The trace sets the

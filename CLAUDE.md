@@ -874,6 +874,14 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
   genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. R1377 (Tom:
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
+  R1398 (2 Dec; Tom: "Notice a shape does not have a restriction to one hemisphere, the next pivot can be like a star
+  arm", "Run it"): CHN run 2 (`runs/chn/chn2.py`, a star and a self-crossing pentagram, predictions first, nothing
+  killed): the one-hemisphere limit is the read's, not the shape's; the turn back is the sign of the pair's first number
+  (a slope cannot say it); closing does not give the rounds (1 and 2, a count kept along the chain); the star is seen
+  whole from one pivot; "interior near, exterior far" (R1390) holds only of the outline as a whole, not pivot by pivot
+  (square 25% of a pivot's one-thumb disc inside, star tip 8.4%). Claude's readings, not ruled; not in any paper.
+  R1397 (2 Dec; Tom: "Update the essays and demos"): §0's step 16 in essays 26 §7, 35 §1 and 2 §7, the caption over
+  `two-points.html`'s steps and its `demos.html` card; visible wording only, the page's steps unchanged.
   R1396 (2 Dec; Tom: "Update §0 and the abstract with the chain of pivots"): *Reads and Writes*' abstract ("A shape is
   a chain of pivots, with a unit circle at each") and §0 step 16 "The next pivot: a chain" (the picked point taken in its
   turn), with sentences in steps 8 and 15; R1389's "not done" closed. No new claim.
