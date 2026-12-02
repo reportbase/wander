@@ -21,7 +21,9 @@ continuous or discrete question by who holds the whole (§1.1). Since R1340 it n
 carried in) it names instead the ways a sweep is synthesized into larger shapes (§1.1), the stage's order (the Cauchy, the
 inverse square, gravity; §6.1, §6.4), and a write's read in all directions (§6.1, §6.4). Since 2 December (R1394;
 R1387–R1392 carried in) a shape is a chain of pivots with a unit circle at each (§1.1), and parallax is its smallest
-case, a read, a link and a read (§7.1, §7.3).*
+case, a read, a link and a read (§7.1, §7.3). Since R1407 (R1398–R1405 carried in) §1.1 adds that a shape is not held to
+one hemisphere, that each pivot is where an SHV stands, its whole turn read from one link behind, and the traverse's
+backsight and angular closure as the physical instance.*
 
 ## Abstract
 
@@ -92,10 +94,17 @@ count of steps (a size). The read–write cycle is among them and perhaps the fo
 shape only as a limit (R1348; RWC's orbit, §6.4). Drawn as a shape, the cycle is a chain of pivots (R1387–R1390): the
 sweep from a pivot is the read, the stretch to the next pivot is the write (it has a size; in itself it is 1), and the
 same law of directions is set down again at each pivot, so the unit circle is at each pivot and not round the whole
-shape. A shape's interior is then the near field and its exterior the far. In exact arithmetic a polygon of n corners is
+shape. A shape's interior is then the near field and its exterior the far, with the reach to the outline as the thumb,
+never one link's circle (R1399). In exact arithmetic a polygon of n corners is
 2n − 4 fractions, unmoved by place, facing and size, and one link given a length gives every other (CHN; several of its
 checks are identities). For physics this is triangulation's familiar count: angles fix a figure, one base fixes its
-size (§7). No statement is made about what does the synthesizing; a read takes
+size (§7). A shape is not held to one hemisphere (R1398): a read has one hemisphere in front of it, but the next pivot
+may lie anywhere round the last, and coming home does not say how many times round (a count kept along the chain). Each
+pivot is where an SHV stands (R1405); the whole turn round it is the shape's, and it is read as a half turn from the
+point one link behind on the incoming line (CHN run 5, Euclid III.20; checked on 100 library outlines). Surveying does
+exactly this, classically: a traverse station is oriented by a backsight to the previous station and the turn to the
+foresight is read from it, and the angular closure condition (the turns summing to a whole number of rounds) is checked
+against a count the surveyor keeps, never read off any one station. No statement is made about what does the synthesizing; a read takes
 none of the ways. So whether the world physics describes is continuous or discrete depends on the way the whole is held
 (R1334). Held by a page at the limit, the number line whole, it is continuous: a count completed. Held by a read–write
 cycle, it is discrete in what is written and continuous in each read, the two taking turns and never whole at once. No

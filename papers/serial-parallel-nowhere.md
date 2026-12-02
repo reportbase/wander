@@ -7614,6 +7614,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1407** (2 Dec 2026; Tom: "Update the physics paper"): R1398–R1405 in *Reads and Writes in Physics* §1.1 and its
+  head: the near field's thumb the reach to the outline (R1399); not held to one hemisphere, the rounds a count kept;
+  each pivot an SHV, its whole turn read from one link behind (III.20); the surveyor's traverse (backsight, angular
+  closure) as the classical physical instance. No new claim.
 - **R1406** (2 Dec 2026; Tom: "Update the essays and demos"): R1398–R1405 in essay 35 §8 (four points: not held to one
   side, the library, a needle's whole turn as a read's half, a needle an SHV) and its closing list, essay 26 §7, README
   row 35 and its `essays.html` card, a note on `two-points.html` and its `demos.html` card; no new claim, no script changed.
