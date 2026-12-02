@@ -7614,6 +7614,21 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1390** (2 Dec 2026; Tom: "That must mean then that each pivot is the next corner. In observation, it is the thumb,
+  in irregular shapes, it some other criteria."; "Makes sense, the interior of the shape is the near field. The exterior
+  of the shape is the far field."; "Yes, add both and merge"): **each pivot is the next corner; the interior of a shape
+  is the near field and its exterior the far field.** The next pivot is one thumb out (d/H = 1), the corner in distance
+  by construction, and in direction too when the read is aimed at it. In observation the next pivot is picked (the thumb
+  given to what is looked at); in a shape it is given, by a criterion still open (a vertex; where the pivot's unit circle
+  stops fitting; the last point seen: Claude's candidates, untested). With the thumb along each direction the reach to
+  the outline, d/H < 1 is inside, 1 the outline, > 1 outside: the outline the corner all the way round (R1116 with the
+  thumb differing by direction, R1329). Claude's limits, not ruled: it covers what a pivot sees (a folded shape's
+  interior the pieces together); it needs a bounded thing (no interior toward a horizon, R570); the exchange d ↔ H²/d
+  through the outline is per pivot, one map only for a circle from its centre. **CHN's definition restated**: the read at
+  a pivot is aimed at the next pivot (thumb and zero the link ahead), the previous pivot at the pair −1/z; the same
+  numbers from the other zero, the run unchanged. *Reads and Writes* §9, points 9 and 10 of "A shape is a chain of
+  pivots". Also Claude's, recorded only: picked against given as a candidate for the line between a living thing and a
+  rock (R1387's question). **For new writing: aim each pivot's read at the next pivot.**
 - **R1389** (2 Dec 2026; Tom: "Yes, add it to the paper and merge"): **R1387 ruled and carried into *Reads and Writes***
   §9, "A shape is a chain of pivots, with a unit circle at each", before "Completions, in one account": Tom's eight
   points in order (the sweep the read; it ends at the next pivot; the stretch between two pivots the write, 1 in itself;

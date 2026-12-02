@@ -3262,6 +3262,25 @@ Tom's statement, in order:
 8. **Discrete or continuous depends on who synthesizes** (R1334). Between two pivots the sweep is continuous, and each
    pivot is one countable thing. A finite cycle takes finitely many pivots; only the count carried to its limit gives
    the smooth curve.
+9. **Each pivot is the next corner** (R1390; Tom: "That must mean then that each pivot is the next corner. In
+   observation, it is the thumb, in irregular shapes, it some other criteria."). The thumb is the link, so the next
+   pivot is exactly one thumb out, d/H = 1: the corner in distance, by construction. It is the corner in direction too
+   when the read is aimed at it, as a pick is (§0). What chooses the next pivot differs. In observation it is picked: the
+   thumb is given to whatever is looked at. In a shape it is given by the shape, by some criterion of its own. Which
+   criterion is open; candidates, untested, are a vertex, the place where this pivot's unit circle stops fitting the
+   outline, and the last point this pivot can see.
+10. **The interior of the shape is the near field, the exterior the far field** (Tom). From a pivot inside, take the
+    thumb along each direction to be the reach to the outline there. A point at distance d then reads d/H: under 1
+    inside the shape, 1 on the outline, over 1 outside. The outline is the corner drawn all the way round, and the shape
+    is its own near field. This is "the near field is the thumb itself" (R1116) with the thumb allowed to differ by
+    direction, which is what a perturbation is (R1329).
+
+Three things about point 10 (Claude's, not ruled). It covers what the pivot can see: for a folded shape each pivot's
+near field is the piece of interior star-shaped from it, and the interior is those pieces together, which is why a chain
+was needed. It needs a bounded thing: toward a horizon there is no interior or exterior, only the plain thumb (§1). And
+the exchange d ↔ H²/d, which swaps inside and outside along each direction and puts half the distance overlay's heat on
+each side (§5), depends on the pivot: only a circle read from its centre has one such map for the whole shape
+(inversion), so "the exterior as the interior's mirror" is said per pivot.
 
 This keeps the paragraph above ("Which is the read and which the write"): the write is still the faceless 1, the thumb,
 and both ends are the read's accounts. What is new is where it sits. The thumb is each link of a chain, and the
@@ -3270,9 +3289,13 @@ can stand for all. It also joins three earlier rulings into one: the same thumb 
 perturbation needing a new pivot and a new thumb (R1331), and the cycle among the ways of synthesis (R1348).
 
 *Tested* (CHN, R1388; `plans/chn-plan.md`, `runs/chn/`; predictions first, nothing killed). To test it the read at a
-pivot had to be made definite, and this definition is Claude's, not ruled: standing at a pivot with the link just walked
-as the thumb and as the zero, the next pivot is read as a pair [x : y], its reach along the thumb and its reach across,
-both in thumbs. The slope is y/x, and the next thumb against this one is √(x² + y²), the read's one root. The shapes were
+pivot had to be made definite. As run, the definition was Claude's: standing at a pivot with the link just walked as the
+thumb and as the zero, the next pivot is read as a pair z = [x : y], its reach along the thumb and its reach across,
+both in thumbs. The slope is y/x, and the next thumb against this one is √(x² + y²), the read's one root. Since R1390
+(Tom: "Yes, add both and merge") the read at a pivot is aimed at the next pivot, as point 9 has it: the thumb and the
+zero are the link ahead, the next pivot is the corner, and what carries the shape is where the previous pivot falls,
+the pair −1/z. The numbers are the same ones counted from the other zero, so the run stands as it is; the results below
+are stated in z. The shapes were
 PTB's U-shaped octagon, a 16-vertex spiral corridor and a seeded irregular 12-gon, all with rational pivots.
 
 - **The chain is fractions.** Every pair is two fractions, with no root, angle or limit.
