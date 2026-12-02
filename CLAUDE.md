@@ -900,6 +900,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1421 (a second review pasted, taken where Claude agrees): *Reads and Writes*' D4 drift closed (seventeen amounts in a
+  unit called "a write" now "an amount", the unit's bearer the write); §5 references fixed; §7's stale open line pointed
+  to the runs file and §11; Born's Cauchy a normalized density; the hypothesis's failure clause names a look's focus
+  (a direction) and a faceless read's (its place); closed O1–O3, O7 one line each, moved word for word to the runs
+  file §4. **For new writing: a number in a unit is an amount, never a write, in every section, not only D4.**
   R1420 (Tom: "Merge, then update the physics paper, then merge"): R1418 in *Reads and Writes in Physics* (a pull not a
   look, the abstract and §6.4; the run record in Code and data); no new claim.
   R1409 (2 Dec; a ChatGPT comparison, then "Add it"): *Reads and Writes* §9 "Classical neighbours of the chain": the

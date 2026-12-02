@@ -63,7 +63,8 @@ are this cycle at its limit, the cycle's finite steps the world's and the comple
 
 **What it would take to fail.** The hypothesis predicts no new physics (R1229). Its one handle on data is a bound: if the
 world steps, a finite tick leaves its own leftover (in RWC a precession per orbit in the step squared); that limits a
-tick and finds none. It fails as an account wherever a write is found with no read behind it, or a read with no focus.
+tick and finds none. It fails as an account wherever a write is found with no read behind it, or a read with no focus
+(a look's focus is the direction picked, a faceless read's its place: R1319, R1345).
 Open: whether the cycle has a first read (R1317); what sets a tick, if there is one; whether the limit is ever reached
 or the continuum is only the account.
 
@@ -370,7 +371,8 @@ where they cross gives how far off it is, in strides: the room now has a shape a
 walked with a stride twice as long, gives the same extents. That is still reading, two looks held together, and nothing
 in it has a size in any unit; the stride itself is a write, a thing with a size, and the number of strides a count laid
 over it. Put the stride against a metre bar, and the room is
-in metres; a room twice as large now gives numbers twice as large. That is a write.
+in metres; a room twice as large now gives numbers twice as large. That is an amount, bookkeeping about the writes (the
+strides, the bar), not a write (D4).
 
 **A read and a write.** Two properties sort everything this paper discusses. One is whether a thing is continuous or
 discrete. The other is whether scaling the world, the thumb included, moves it.
@@ -382,8 +384,8 @@ read: the distance they give, in the step between them, is a continuous ratio of
 1/(d/B) = 1/s₁ + 1/s₂ (§6), with no count in it.
 
 *A write is discrete and moved by scaling.* It is a bounded thing with a size: a stone, a stride, a mark on a wall, a
-metre bar. An amount put down in a unit, so many metres, is a write too: a mark, and a number of units that scaling the
-world changes. A write is over once it is made, and it is used only by being read (§7). Reading is continuous, and what
+metre bar. An amount put down in a unit, so many metres, is not a write but bookkeeping about writes (the thing measured,
+the unit's bearer): a number of units that scaling the world changes (D4). A write is over once it is made, and it is used only by being read (§7). Reading is continuous, and what
 is read is discrete.
 
 *Whose writes.* A write belongs to whoever made it. The painting, everything there is to read, never stops being painted,
@@ -536,10 +538,10 @@ hemispherical vantage (DHV) needs, each placed by a test that could have failed 
 | **DHV** (for comparison) | completions: π the turn whole, e the scale whole, the circle held at a size, totals over both hemispheres; an integrand's sum carried to its limit, ln and the arctangent; the clock time a step stands for (Kepler's equation, a damped oscillator's e^(−γt)) | PYK (only the turn's heat has a total), BLD (no count is π or e), NTN (every limit keeps its π); CLC, RIC, ORB; the Tangent Bridge's variational half, the rim's sign (TBH, §9) |
 
 Calculus sorts the same way (CLC, RIC, ORB; essay 31). A slope of one length on another is a read; the second
-derivative is divided by k when the world is scaled by k, so a curvature or an acceleration in a unit is a write; taken against the curve's own length (curvature times arc
+derivative is divided by k when the world is scaled by k, so a curvature or an acceleration in a unit is an amount; taken against the curve's own length (curvature times arc
 length) or against another curvature it is unmoved, a read again, so the read has the bend of a curve, never its size in
 a unit; a speedometer's
-rate against the clock is a write at first order. For functions built from fractions the derivative needs no limit, and
+rate against the clock is an amount at first order. For functions built from fractions the derivative needs no limit, and
 an antiderivative's differences telescope to F(b) − F(a) at every partition, so the count of strips drops out; the
 integrand summed strip by strip misses by about (b − a)(f(b) − f(a))/(2N), and N returns wherever the antiderivative
 leaves the fractions (0 of 200 generic rational functions had a rational one). The slope's own equation, the Riccati,
@@ -642,7 +644,7 @@ a membrane's potential and its spike, a stream from a tap and the drop that pinc
   what keeps it is a write. It has two named cases: a *parallax distance*, d/H,
   along the line of sight, and a *parallax breadth*, V\*/H, across it. The word says how far or how large, not where: a
   read has no position (below, "Steps, never positions"), and an extent is not one either. In this paper "extent"
-  without more is always in thumbs or steps; a size in a unit is a write (D4). The verb stays "to place": a step places
+  without more is always in thumbs or steps; a size in a unit is an amount, bookkeeping about a write (D4). The verb stays "to place": a step places
   a thing, and what it gives is an extent. V\*/H, a party's true breadth in thumbs, is an extent. An extent is a relation
   between standpoints and named things in space; not every number had from two reads is one (§12, O9).
 - **D4. A write** is discrete and moved by scaling: a bounded thing with a size. A stone, a stride, a mark on a wall
@@ -688,7 +690,7 @@ a membrane's potential and its spike, a stream from a tap and the drop that pinc
   the look or a change of motion does; it has an inverse, and maps compose. An order and a map hold no gap. A map's
   coordinate, a turn's angle or a boost's rapidity, is a representation of the map, not a further relation. This names
   the relation being formed; it does not say every relation between reads is one of the three (§12, O4, O9). A count of
-  strides is a whole-number description of a ratio d/stride, an extent; the same count with the stride in metres is a write.
+  strides is a whole-number description of a ratio d/stride, an extent; the same count with the stride in metres is an amount.
   A quantity's kind is what it is, not how it was had: an extent is a scale-invariant gap across, usually had by parallax,
   and a distance in thumbs handed over by another observer is still an extent. The kind attaches to the variable, not to
   its law: a Cauchy law on a direction's slope and a Cauchy law on the quotient of two amounts are two variables with
@@ -936,7 +938,7 @@ walk or count.
 held whole by nothing but the apple, back, inside and seeds included. A representation of it is drawn from
 no standpoint; any representation actually made is the drawer's record (its writes are the drawer's, §1 "Whose writes") and
 falls short of the apple. A representation the size of the apple leaves nothing out, and then it is no longer a
-representation: it is the apple (Tom, R1095; §6, "A record the size of what it records", the same at the scale of one
+representation: it is the apple (Tom, R1095; §5, "A record the size of what it records", the same at the scale of one
 thing). So the thing is made of writes, and a representation only stands for them; no reads or writes make the DHV
 (R890, R922). **Reading.**
 
@@ -959,7 +961,7 @@ reading **a reading**.
 
 **V.** V is the other party's breadth, the mountain in the distance that the thumb is held up against. A reading is a
 ratio of the thumb's own shares; V was never in it, and it does not "cancel" from it. V\*/H is an extent, had by walking;
-V in metres is a write, had by walking and a unit. Neither is a shortcoming of the read: the horizon, the corner as a
+V in metres is an amount, had by walking and a unit. Neither is a shortcoming of the read: the horizon, the corner as a
 median and the absence of any mean are what a read with no breadth in it is.
 
 **Four things: the universe, an apple, a human and a sheet of paper.** Two reads, a thing held and turned and, for comparison, the DHV, and where V stands in each.
@@ -1123,7 +1125,7 @@ a corner of its own (Klein 1872). It can be reached two ways: as lines through t
 divided out, the DHV's route; or from incidence and order alone, with no length to set aside (von Staudt 1847), the
 read's. Extents, had by two looks together, add gaps across, still with no unit: the shape and size of a room in the step between the looks. *Physical geometry* has
 the unit: lengths and sizes in amounts, the DHV's cube with a number line on each axis, x² + y² = r² with r in
-metres. Physics enters with the write, a thing with a size, and a unit is a write carried in: it injects physics into a relation. The two are orthogonal. The
+metres. Physics enters with the write, a thing with a size, and a unit's bearer is a write carried in: it injects physics into a relation. The two are orthogonal. The
 geometry is complete without physics: every read, and every relation among reads, stands with no unit anywhere; and
 physics, when it enters, assigns amounts and moves none of them. Picture reality as a sheet of paper
 every physical thing writes on, a stone's mass, a planet's path, a cell dividing, each in amounts. A read adds nothing to
@@ -1221,7 +1223,7 @@ Derived from what is held, it comes in three forms.
   against each other, as √2 needs the square's two sides.
 - *A line in the world.* A lamp turning on its pivot lights a shore at distance d; each landing is x = m + d·s, s the
   lamp's slope against the perpendicular, so the landings follow C(m, d), quartiles m ± d where the slope is ∓1, the
-  lamp's corners. In metres both parameters are writes. The slopes follow the heat whatever d is; the scale appears only
+  lamp's corners. In metres both parameters are amounts. The slopes follow the heat whatever d is; the scale appears only
   when the landings are laid on a ruler along the shore. (The DHV writes the landing m + d·tan θ.)
 
 The ratio of two zero-mean normal amounts gives the same three: equal spreads (the first), spreads σ₁ and σ₂ (scale
@@ -1342,7 +1344,7 @@ standpoints as extents, in the stride; with a unit, in metres. The
 read's side is whole; the shape was never the read's to lack.
 
 **Passive.** A read sends nothing. It is not a radar. A ranging instrument carries in the signal's speed and a
-clock, two amounts, so its ranges are writes.
+clock, two amounts, so its ranges are amounts.
 
 ## 4. The paint
 
@@ -1370,7 +1372,7 @@ stable.
   by scaling: the light along one direction over the light along another, one colour channel over another, the radius in
   one direction over the radius in another. A shape about a centre, ln r = a₀ + f(θ) (the real part of ln z as a function
   of the turn), comes back this way: every mode of f from ratios of radii, exactly. The modes are extents (gaps across,
-  D3); a₀, the overall size, is the across value against a unit, a write, and no ratio gives it. Radio astronomy reads
+  D3); a₀, the overall size, is the across value against a unit, an amount, and no ratio gives it. Radio astronomy reads
   polarization this way: a source's intrinsic polarization angle, from the ratio of its Stokes U to Q, is unmoved by
   scale, while the Faraday rotation that turns it, RM·λ², carries the rotation measure in radians per square metre, a
   write (Burn 1966).
@@ -1404,7 +1406,7 @@ Mercator's chart (1569). It keeps every direction and pays in area, stretched by
 drawn about as large as Africa, which is some fourteen times its area. The equal-area chart draws c = cos² of the
 latitude and gives up the bearings. Each keeps what it was made to keep; only the globe keeps both. Mercator's map is
 also not the read: it is a chart of the whole field, every stretch where the reading halves alike, with no focus; the
-read is the turn, finest where it looks. Bearings are reads; areas in a unit are writes. **Classical.**
+read is the turn, finest where it looks. Bearings are reads; areas in a unit are amounts. **Classical.**
 
 **A moving sky.** An observer moving through a field of stars at a fraction β of the speed of light sees each star change
 in two ways, and special relativity writes them as two formulas. Where the star is seen moves: aberration,
@@ -1553,7 +1555,7 @@ a scale at a time: sech(k·ln 2) at k scales from the focus, 1, 0.8, 0.47, 0.25,
 every scale is finite, so scales without end, up or down, are held at a fixed K, finest at the focus. With each scale
 given the same share instead, the total is infinite. The view at any depth is the same view, and the readings take no more
 digits at depth, since the depth's factor is in both terms of every slope and cancels. Only the observer's own position
-takes more digits, about one decimal digit for every 3⅓ scales down: that is a write, and writes are moved by scaling.
+takes more digits, about one decimal digit for every 3⅓ scales down: that is an amount, and amounts are moved by scaling.
 **Checked** (`thumbs-walk.html`, TWK runs 4–5: about 4.5 times the focus scale's count in all, with 8 or 40 scales above
 and down to 40 below, against π/ln 2 ≈ 4.53; the view 2⁻²⁰ deep within 4% of the start's; the slopes' digits the same).
 Keeping things by their size on screen is classical (level of detail); the share law across scales, and no N anywhere,
@@ -1628,7 +1630,7 @@ ghost of the room, twice as far and twice as large, gives the same readings. A s
 the two. Two standpoints held at once, as two eyes are, need nothing kept and nothing counted; one standpoint moved
 needs the earlier look kept, in a write, and the step taken, a write. Each point, matched in both looks, is two rays crossing, and its distance comes out of the crossing, in the step's
 length. More standpoints give every extent seen. This is how an observer reconstructs the shape of the dual hemispherical vantage's cube,
-in its own stride; the cube in metres needs the stride counted in metres, a write (§7).
+in its own stride; the cube in metres needs the stride counted in metres, an amount (§7).
 
 **Parallax is a sum of reads.** Put two standpoints a step B apart and let each read a point in its h/v chart along the
 step, cot a from one end and cot b from the other (a and b the DHV's names for the two directions; each read is
@@ -1663,9 +1665,9 @@ it needs to stop is the distance it has. Sorted: from two reads a tick apart the
 the two reads. That is a ratio of two distances, unmoved by scaling and held by no single read, and so far it is D3's
 gap across with nothing temporal in it. Read as a time, the ticks still to come, it adds a premise no read holds: that
 the steps go on alike. The ticks to come are not a count in this paper's sense, since a count describes writes made and none of them is made yet, though they rest on a count's premise; what kind they are is left open (§12, O9). τ in seconds
-is a write. One stream cannot tell
+is an amount. One stream cannot tell
 a thing coming nearer from a thing growing where it stands; a neighbour at the same depth, read at once, tells them apart,
-approach moving both readings and growth one. A speed in metres a second is a write twice over. **Classical** (Lee);
+approach moving both readings and growth one. A speed in metres a second is an amount twice over. **Classical** (Lee);
 the sorting is ours.
 
 **Walking to the mountain.** Hold the thumb out at arm's length, H against the arm L, and walk toward a mountain whose
@@ -2154,7 +2156,7 @@ physics, and a pull is still not a look (R1183, R1318). What it gives is support
 results from one stage, and a shorter route in one place, the inside of a shell from a chord's two angles (R1229); the
 outside is no shorter than Gauss's law. Each part is in print (Newton's Propositions 70 and 71, the brightness theorem,
 the thin lens, the Einstein–Infeld–Hoffmann equation); setting them on one stage beside the read was not found in the
-searches made (`plans/fcl-literature.md`, CLM's). Open: a second measured site for the depth rule; S2's orbit (KPL).
+searches made (`plans/fcl-literature.md`, CLM's). A second measured site for the depth rule (FCL runs 13–14, DEN) is in the runs file, §1; S2's orbit (KPL) in §11.
 
 *Two geometries, kept apart* (R1234; Tom: "Describing gravity in terms of read and write separates two very
 complicated geometries."). Classical gravity holds two geometries in one formula, a kernel times a density over the
@@ -2404,7 +2406,7 @@ step behind (TWK runs 15–17). The read's own present is not the world's either
 that left its sources earlier, starlight by years. It is the only now there is from a standpoint, and nothing has to have
 been written for it. No one has the world's now from no standpoint; simultaneity far off is a convention, the observer's bookkeeping; the
 DHV's now is assembled afterwards from records. And the record grows toward the size of what it records
-(§6, "A record the size of what it records"; R1050). **Reading.**
+(§5, "A record the size of what it records"; R1050). **Reading.**
 
 **Similarity from one standpoint and from none.** The same comparison in another field. An embedding, as AI builds it,
 holds every vector at once in one frame, each coordinate an amount on its own orthogonal axis: the dual hemispherical
@@ -3352,7 +3354,7 @@ The arc is the one path on which the gain per step is the share itself, h, the s
 direction of space averages ½, and the correction is 2 (the wedge's numbers, §8). So "Ω is the price", above, is the
 plane's price. Three cautions keep the statement exact. The 1 is the thumb, H in H, not V*: nothing here gives the
 mountain's size (D4). One read is one share h; 1/Ω is their average over the turn, a sum, so a limit the turning tends to and no read holds. And the walk
-here is counted in thumbs, an extent as a count; it is an amount, a write, only once the thumb has a unit. The mathematics is old: the mean
+here is counted in thumbs, an extent as a count; it is an amount only once the thumb has a unit. The mathematics is old: the mean
 projection of a segment over all directions is 1/Ω of its length (Cauchy 1841), a curve's length is Ω times its mean
 projection (Cauchy 1841; Crofton 1868), and Buffon's needle (1777) is the same 1/Ω met as a chance. It is the DHV's
 statement, in angles and π; the read's own 1 is near times far, s × 1/s (R1042, R1043). **Classical**.
@@ -3725,7 +3727,7 @@ two ends (home and the horizon, swapped by the exchange, even at the corner). Th
 slope with no angle and no π. Normalisation is the one-length circle, and the Bloch sphere held whole is the DHV. Each
 click is a write and a frequency a count, which tends to the share and is never it. That the count does tend there is
 Born's rule, the bridge; nothing here derives it. The Cauchy is not Born's weight: it is the read's heat over the
-hemisphere, a density that needs π. Read as a share, it would make two sides' outcomes correlate linearly in the angle
+hemisphere made a normalized density, whose total needs π. Read as a share, it would make two sides' outcomes correlate linearly in the angle
 between their analysers, where the read's share makes them correlate as (1 − t²)/(1 + t²), t the half-slope. The two agree
 at 0°, 90° and 180° and part at a Bell test's settings. On Weihs et al.'s 1998 counts (as tabulated by Gill 2023;
 14,573 coincidences), S = 2.728 ± 0.024: the linear share could reach it only with a visibility 30 standard deviations
@@ -3791,26 +3793,11 @@ before the data can show where it is not. **Checked** (TCF; killed).
 
 ## 12. Open questions
 
-- **O1. The word for D3's distance in thumbs.** *Closed:* "parallax extent", "extent" for short, a word for what it
-  is (it was "place" until
-  11 November, a working name that said position where the paper says a read has none). Its scope is fixed by D3 (a gap
-  across, unmoved by scaling, needing two standpoints).
-- **O2. The thumb.** *Closed (R792):* the thumb is the across axis's chosen zero, as home is the up axis's, as D5
-  already requires; the record's "the read's own length" describes how it is chosen, not a different kind.
-- **O3. Completed joins, and their name.** *Closed (12 November):* a completed join (π, the one-length circle, the
-  facings joined) is unmoved by scaling, so it is not a write; it had only an informal name until a word was chosen.
-  The word is the **dual hemispherical vantage** (DHV): both hemispheres at once, from no standpoint, apart from reads and writes (§1, "Reads, writes and
-  the dual hemispherical vantage"). *Settled (R890, R891; R922):* it is neither a kind beside D1–D7 nor their sum. It has no standpoint, so
-  it has nothing to do with reads and writes, and no reads or writes, finite or carried to a limit, make it; it is
-  classical geometry, set beside a read's form only for comparison. *Sharpened
-  (R796):* what an angle needs comes in two stages. The ratio s = v/h needs nothing; it is the read. The shares h and v
-  with h² + v² = 1 need the other party held at the one length (V = H, the one-length circle): with them come
-  cos and sin as the shares themselves, √(1 + s²) = 1/h, and halving a turn, t = v/(1 + h). The angle θ needs the circle
-  and the turn completed as well (π, a limit): an arc over the radius, counted against the whole. Neither stage needs a
-  true breadth V* or a unit, so neither is a write; both are completed joins, the circle first and π second. *And (R797):* the exact V is a third, the limit of parallax:
-  unknowable against the universe, knowable across one hemisphere, known only held or written (§1, "Four things").
-  *And (R798–R801):* the completed joins are the DHV's, both hemispheres at once with no facing; four identities
-  state them, and each has a read's form about the exchange and the corner (§9, "Four identities, one exchange").
+- **O1–O3. Closed:** D3's word is "extent" (§1, D3); the thumb is the across axis's chosen zero (R792); a completed
+  join is the dual hemispherical vantage's, neither a kind beside D1–D7 nor their sum (§1, "Reads, writes and the dual
+  hemispherical vantage"; §9, "Four identities, one exchange"). What an angle needs comes in two stages (R796): the
+  shares h² + v² = 1 need the one-length circle, the angle θ needs that and π; neither needs V* or a unit. Their closures are kept word for word in
+  `papers/reads-and-writes-runs.md`, §4.
 - **O4. Joinings with no gap.** *Orders (R792):* an order of reads is a joining with no gap in it, not an extent.
   *Widened, and open (R825, R826):* there are at least two such joinings, and they are different structures. An order is
   a relation with no cycle. A map carries one read's directions to another's; it has an inverse and can cycle (a turn
@@ -3840,8 +3827,7 @@ before the data can show where it is not. **Checked** (TCF; killed).
   is found in a domain chosen beforehand. A pass counts only if the turn is named from the apparatus before the data and
   the Cauchy is found in the direction, not in the channels' own amounts (R1243): the seeds and the geomagnetic amounts
   show a Cauchy-like tail with no turn anywhere.
-- **O7. The essays, the demos and *Reads and Writes in Physics*.** *Closed (R792):* all three brought to R788's kinds;
-  the last place still calling an extent a write, the demos page's card for `write.html`, now says the move places.
+- **O7. Closed (R792):** the essays, the demos and *Reads and Writes in Physics* brought to the kinds; the runs file, §4.
 - **O8. Why the sky is conformal.** The moving sky's Möbius map rests on motion keeping angles on the sky. SRB (runs 1–2)
   replaces that premise by four: a change of standpoint acts on directions alone, chains included; it is fixed by finitely
   many numbers; the turns are among the changes; a motion carries directions from the back toward the front. With Lie's

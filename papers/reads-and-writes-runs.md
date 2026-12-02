@@ -439,3 +439,31 @@ digits, coefficients up to 10¹², Γ(¼)²/√π included). So in space two of 
 areas, and what decides is still the degree under the root (DEG). The ratio's place in the plane was a fact about lengths,
 not a law that writes bring the elliptic. Classical; the absences bounded; the sorting Claude's. Run 1 was stopped by my
 code (a cosine rounded below zero at the lemniscate's end); run 2 killed nothing.
+
+## 4. From §12: open questions closed
+
+*Moved word for word from §12 on 2 December 2026 (R1421), where each is now one line. They are closures, not
+runs, kept here with the record so the paper's open questions show only what is open.*
+
+- **O1. The word for D3's distance in thumbs.** *Closed:* "parallax extent", "extent" for short, a word for what it
+  is (it was "place" until
+  11 November, a working name that said position where the paper says a read has none). Its scope is fixed by D3 (a gap
+  across, unmoved by scaling, needing two standpoints).
+- **O2. The thumb.** *Closed (R792):* the thumb is the across axis's chosen zero, as home is the up axis's, as D5
+  already requires; the record's "the read's own length" describes how it is chosen, not a different kind.
+- **O3. Completed joins, and their name.** *Closed (12 November):* a completed join (π, the one-length circle, the
+  facings joined) is unmoved by scaling, so it is not a write; it had only an informal name until a word was chosen.
+  The word is the **dual hemispherical vantage** (DHV): both hemispheres at once, from no standpoint, apart from reads and writes (§1, "Reads, writes and
+  the dual hemispherical vantage"). *Settled (R890, R891; R922):* it is neither a kind beside D1–D7 nor their sum. It has no standpoint, so
+  it has nothing to do with reads and writes, and no reads or writes, finite or carried to a limit, make it; it is
+  classical geometry, set beside a read's form only for comparison. *Sharpened
+  (R796):* what an angle needs comes in two stages. The ratio s = v/h needs nothing; it is the read. The shares h and v
+  with h² + v² = 1 need the other party held at the one length (V = H, the one-length circle): with them come
+  cos and sin as the shares themselves, √(1 + s²) = 1/h, and halving a turn, t = v/(1 + h). The angle θ needs the circle
+  and the turn completed as well (π, a limit): an arc over the radius, counted against the whole. Neither stage needs a
+  true breadth V* or a unit, so neither is a write; both are completed joins, the circle first and π second. *And (R797):* the exact V is a third, the limit of parallax:
+  unknowable against the universe, knowable across one hemisphere, known only held or written (§1, "Four things").
+  *And (R798–R801):* the completed joins are the DHV's, both hemispheres at once with no facing; four identities
+  state them, and each has a read's form about the exchange and the corner (§9, "Four identities, one exchange").
+- **O7. The essays, the demos and *Reads and Writes in Physics*.** *Closed (R792):* all three brought to R788's kinds;
+  the last place still calling an extent a write, the demos page's card for `write.html`, now says the move places.
