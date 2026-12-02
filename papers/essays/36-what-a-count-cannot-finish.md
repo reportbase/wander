@@ -333,7 +333,8 @@ is put beside it.
 
 ## Sources
 
-*Reads and Writes* (`papers/readers-and-writers.md`) §9:
+*Reads and Writes* (`papers/readers-and-writers.md`) §9, "Completions, in one account"; the passages, moved word for word
+in R1418, are in `papers/reads-and-writes-runs.md` §3:
 - "The test R1348 asked for" (WOS, R1359–R1360);
 - "Is the completion π, or only a limit?" (CPL, R1361–R1362);
 - "And for length" (ARC, R1363–R1364);

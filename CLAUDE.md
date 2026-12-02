@@ -892,6 +892,12 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   and its head; no new claim.
   R1417 (Tom: "Update the demos with the physics changes"): R1416 in the "In physics" notes of `two-points.html`,
   `parallax.html`, `head-turn.html` and their `demos.html` cards; visible wording only.
+  R1418 (2 Dec; a Gemini review pasted, Tom: "1 2 3 4"): **a pull is a faceless read, not a look** (D2's read is the
+  look; "a pull is not a read" now "not a look"); withdrawn wording out of the body (R1235's DHV take, the organizer);
+  five cross-references fixed; **the run-by-run record of *Reads and Writes* is kept apart in
+  `papers/reads-and-writes-runs.md`** (§7's gravity record, §9's CHN runs and completion runs, moved word for word).
+  **For new writing: a run's record goes into the runs file, its account into the paper; take withdrawn wording out of
+  the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1409 (2 Dec; a ChatGPT comparison, then "Add it"): *Reads and Writes* §9 "Classical neighbours of the chain": the
   pivot's read a discrete moving frame's transition, the rounds Hopf's Umlaufsatz (unchecked), the traverse; active
   inference not taken. The chain's mathematics classical, the sorting ours.
