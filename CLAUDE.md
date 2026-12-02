@@ -874,6 +874,16 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
   genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. R1377 (Tom:
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
+  R1405 (2 Dec; Tom: "So a pivot is the shv"; "Add it"): *Reads and Writes* §9 "A pivot is where an SHV stands": a
+  chain of pivots is SHVs joined by writes; the pivot's whole turn the shape's write geometry, reached by an SHV from
+  one link behind, never the DHV. **For new writing: say a pivot's read is an SHV; never call a pivot's whole turn the DHV.**
+  R1404 (2 Dec; Tom: "Add it"): CHN run 5 in *Reads and Writes* §9 ("A pivot has the whole turn; a read has half"). No
+  new claim.
+  R1403 (2 Dec; Tom: "Notice that the shapes pivots have 360 degree of freedom, not 180", "Run it"): CHN run 5
+  (`runs/chn/chn5.py`): the pivot's whole turn as one line of half-slopes t = y/(|z| + x), its corner |t| = 1 the square
+  turn, its horizon the walk back; t the slope read from the point one link behind the pivot (III.20), the previous
+  pivot when links are equal; rounds from ∏(1 + i·t) with no angle, equal to run 4's on 172 loops. Run 5a's N6 killed
+  by my code, N1's and N4's guessed clauses killed by my guesses. In *Reads and Writes* §9 since R1404.
   R1402 (2 Dec; Tom: "Add it"): CHN runs 3–4 in *Reads and Writes* §9 ("On a shape library nobody chose for the test",
   after R1398's star passage): the chain holds on every loop, the pair's sign marks every corner past square, the inside
   at a pivot ½ − σφ/(2π), closing never gives the rounds, the read silent only at a repeated pivot and a walk back, one

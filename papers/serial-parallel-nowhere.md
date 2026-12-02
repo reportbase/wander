@@ -7614,6 +7614,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1405** (2 Dec 2026; Tom: "So a pivot is the shv"; "Add it"): *Reads and Writes* §9, "A pivot is where an SHV
+  stands": each pivot's read, faced at the next pivot, one hemisphere; the whole turn round it the shape's (write
+  geometry, no face), held by no read there, reached by a second SHV from one link behind, placed by the incoming link
+  kept; a chain is SHVs joined by writes, no standpoint holding both hemispheres; the pivot's turn not the DHV (R1314,
+  R1286). Claude's reading, not ruled.
+- **R1404** (2 Dec 2026; Tom: "Add it"): CHN run 5 in *Reads and Writes* §9, "A pivot has the whole turn; a read has
+  half", after the library passage: the half-slope's corner the square turn, its horizon the walk back, t the slope from
+  one link behind (III.20), the rounds from ∏(1 + i·t) with no angle. Claude's readings, not ruled; no new claim.
+- **R1403** (2 Dec 2026; Tom: "Notice that the shapes pivots have 360 degree of freedom, not 180", then "Run it"): CHN
+  run 5 planned (`plans/chn-plan.md`, N1–N6, committed before the run): the pivot's whole turn read as a half turn by
+  the half-slope t = y/(|z| + x), its corner the square turn and its horizon the walk back, seen from the point one link
+  behind the pivot (III.20); rounds counted from half-slopes with no angle. Run 5a killed N6 by my code (a landing on the square line counted as a
+  crossing); run 5b: N2, N3, N5, N6 not killed (t = tan(φ/2) to 10⁻¹³ over 64,054 pivots; |t| > 1 exactly at run 4's
+  turn-backs on all 100 shapes; the slope from Q is t to 10⁻¹²; the horizon only at the mug's walk back; the rounds
+  from ∏(1 + i·t) equal run 4's on 172 loops, the walk back's ±i giving its two counts). N1's identity held, its "no
+  rational t" clause killed by my guess (3 of 15); N4's identity held, its list killed by my guess (34 shapes have equal
+  links, not 12). In *Reads and Writes* since R1404.
 - **R1402** (2 Dec 2026; Tom: "Add it"): CHN runs 3–4 in *Reads and Writes* §9, "On a shape library nobody chose for
   the test", after the star passage: the chain holds on every loop, every corner past square marked by the pair's sign,
   the inside at a pivot ½ − σφ/(2π) (the angle the writer's, marked), closing never giving the rounds, the read silent

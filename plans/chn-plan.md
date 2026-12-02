@@ -344,3 +344,64 @@ the pair and the loop's sense alone (no size, no place); closing never gives the
 speak are the two the data threw up: a pivot repeated to rounding (no direction) and a walk back (a half turn, no sense
 and no inside angle, so the count of rounds is ambiguous by one). Both need something kept along the chain, which is
 the write's part (R1398). The library itself has one fault the chain found: the window's panes past its frame.
+
+## Run 5, planned: the pivot's whole turn as a read's half (2 December 2026; SPN R1403)
+
+Tom: "Notice that the shapes pivots have 360 degree of freedom, not 180", then "Run it", to Claude's reading: the next
+pivot may lie anywhere round a pivot, so the pair z turns through the whole turn while a slope v/h repeats every half
+turn; the half-slope t = y/(|z| + x) (the pair z = (x, y)) runs along the whole line as the turn goes once round, the
+walk back its horizon; and t is the slope seen from Q, the point one next-link length behind the pivot on the line it
+came in on (Euclid III.20, the inscribed angle), Q the previous pivot when the links are equal. Written and committed
+before `runs/chn/chn5.py` is run. Its |z| is the one square root (R793's exception); no angle or trigonometric call
+enters a prediction's own check (tallied), the writer's tan(φ/2) only where marked.
+
+- **N1 (exact, the star and the pentagram).** 2t/(1 − t²) = y/x at every pivot, exactly in the field ℚ(|z|) (an
+  identity, said so). |t| > 1 exactly where x < 0: every tip and every pentagram point, no notch; so the read's
+  hemisphere edge (a square turn) is the half-slope's corner, |t| = 1. t is rational exactly where x² + y² is a square
+  of a fraction; predicted at none of the 15 pivots (pivots from rounded half-slopes give generic links).
+- **N2 (the library, floats).** At every pivot of every loop t = tan(φ/2) to 10⁻⁹ relative (the writer's check,
+  marked), and the count of pivots with |t| > 1 on each shape's first loop equals run 4's M1 count (square turns held,
+  |t| within 10⁻¹² of 1 counted as square).
+- **N3 (the inscribed angle).** With u the unit incoming direction, Q = a_k − |a_(k+1) − a_k|·u, the direction from Q
+  to a_(k+1), in the frame of u and its square, has slope t to 10⁻⁹ relative at every pivot but walk-backs.
+- **N4 (Q the previous pivot).** Q = a_(k−1) to 10⁻⁹ of the link exactly at pivots whose two links are equal (an
+  identity, said so). Predicted shapes with every link equal to 10⁻⁹: triangle, square, diamond, the regular 5- to
+  12-gons, star5, star6, star8 and burst; recorded which others.
+- **N5 (the walk back is the horizon).** |z| + x ≤ 10⁻¹² |z| (t infinite) at exactly one pivot of the library, the
+  mug's walk back; nowhere else.
+- **N6 (rounds from half-slopes, no angle).** H = ∏(1 + i·t), renormalised by a positive number each step; the signed
+  count of H crossing Re H = 0 (sign of t for the direction) is the loop's rounds. Equal to run 4's rounds on every
+  loop with no walk back; at the mug's walk back, the factor taken as +i gives one of run 4's two counts and −i the
+  other. Trigonometric calls in the count: zero.
+
+A kill is reported with its cause, as mine or the statement's.
+
+### Run 5, as it came out (2 December 2026; `runs/chn/chn5.py`; run 5a's output `runs/chn/chn-run5a.txt`, run 5b's `chn-run5.txt`)
+
+**Run 5a killed N6 by my code**: a half-direction landing exactly on Re H = 0 and turning back was counted as a
+crossing, so ell and stairs (square turns, the half-turn reaching exactly 90°) read 2 and 3 rounds against 1. Run 5b
+counts a crossing only when the side of Re H changes (zero taken as no side), its sense from Im H; nothing else
+changed. N1–N5 are the same in both.
+
+- **N1 killed in one clause by my guess.** The identity holds exactly at all 15 pivots, and |t| > 1 exactly where x < 0:
+  every tip (t ≈ +3.727) and every pentagram point (≈ +3.077), no notch (≈ −0.809). But t is rational at 2 of the
+  star's 10 pivots and 1 of the pentagram's 5, not none: rounded half-slopes do leave some link ratios Pythagorean.
+- **N2 not killed.** t = tan(φ/2) to 1.2·10⁻¹³ relative over 64,054 pivots (the writer's check). The count with
+  |t| > 1 equals run 4's M1 on all 100 shapes.
+- **N3 not killed.** From Q, one next-link length behind the pivot on its incoming line, the slope to the next pivot is t
+  to 2.2·10⁻¹² relative at every pivot but the walk back.
+- **N4 not killed in the identity, killed in its list by my guess.** Q is the previous pivot on every shape with every
+  link equal; but those are 34 shapes, not my 12: the circle, Reuleaux's triangle, the hinges, the Koch curve, the
+  globes and every shape with a hole whose outer loop is a regular polygon (donut, frame, hexnut, bullseye, window …),
+  since draw samples many curves at equal steps.
+- **N5 not killed.** t is infinite (the horizon) at one pivot of the library, the mug's walk back.
+- **N6 not killed (run 5b).** The rounds counted from half-slopes, ∏(1 + i·t) renormalised, signs only, equal run 4's
+  on all 172 loops compared; at the mug's walk back +i gives 0 and −i gives −1, run 4's two counts. No trigonometric
+  call in any prediction's own check.
+
+**What it says.** A pivot's whole turn is one line of half-slopes, a fraction where the link ratio is Pythagorean and in
+ℚ(|z|) always, with no angle. Its corner |t| = 1 is the square turn, the read's hemisphere edge, and its horizon is the
+walk back, the one place run 4 found the read silent. Geometrically t is the slope read from the point one link behind
+the pivot (III.20), the previous pivot itself when the links are equal: the pivot's 360° is a read's 180° taken from a
+point on the pivot's own circle. Counting the times the half-direction crosses its square line gives the rounds with
+no angle. What fixes where that point stands is the incoming link, kept.

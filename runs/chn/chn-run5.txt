@@ -1,0 +1,25 @@
+N1 star: identity fails at 0; |t|>1 iff x<0 at every pivot True; rational t at 2 of 10
+    pivot 1 (notch): x<0 False, |t|>1 False, t -0.80865
+    pivot 2 (tip): x<0 True, |t|>1 True, t +3.72837
+    pivot 3 (notch): x<0 False, |t|>1 False, t -0.80985
+    pivot 4 (tip): x<0 True, |t|>1 True, t +3.72698
+    pivot 5 (notch): x<0 False, |t|>1 False, t -0.80941
+    pivot 6 (tip): x<0 True, |t|>1 True, t +3.72698
+    pivot 7 (notch): x<0 False, |t|>1 False, t -0.80985
+    pivot 8 (tip): x<0 True, |t|>1 True, t +3.72837
+    pivot 9 (notch): x<0 False, |t|>1 False, t -0.80865
+    pivot 0 (tip): x<0 True, |t|>1 True, t +3.72692
+N1 pentagram: identity fails at 0; |t|>1 iff x<0 at every pivot True; rational t at 1 of 5
+    pivot 1 (point): x<0 True, |t|>1 True, t +3.07612
+    pivot 2 (point): x<0 True, |t|>1 True, t +3.07909
+    pivot 3 (point): x<0 True, |t|>1 True, t +3.07909
+    pivot 4 (point): x<0 True, |t|>1 True, t +3.07612
+    pivot 0 (point): x<0 True, |t|>1 True, t +3.07800
+N2 worst |t - tan(phi/2)| (relative) over 64054 pivots: 1.16e-13
+N2 |t|>1 count = run 4 M1 count on 100 of 100 shapes; differ: []
+N3 worst |slope from Q - t| (relative): 2.22e-12
+N4 shapes with every link equal: ['circle', 'square', 'triangle', 'diamond', 'pentagon', 'hexagon', 'heptagon', 'octagon', 'nonagon', 'decagon', 'dodecagon', 'reuleaux', 'star5', 'star6', 'star8', 'burst', 'hinge3', 'hinge4', 'hinge5', 'hinge7', 'donut', 'frame', 'hexnut', 'bullseye', 'pierced', 'window', 'mandala', 'clockface', 'perforated', 'honeycomb', 'sierpinski', 'koch', 'globe', 'globefine']; Q is the previous pivot on all of them: True
+N5 pivots with t infinite (the horizon): [('mug', 0, 74)]
+N6 loops compared 172; disagree: []
+N6 walk-back loops: [('mug', 0, 0, -1, [1, 0, -1])]
+trig calls inside the predictions' own checks: 0
