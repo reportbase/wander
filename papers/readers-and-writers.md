@@ -318,7 +318,10 @@ new place. Repeated, this is a chain of pivots, and a shape is such a chain.
   joined, is the special case of a chain of one. A shape that is not round is not one circle perturbed (§9's
   perturbation is a single link changed); it is many pivots, each with its own.
 - *Inside and outside.* For a closed chain the interior is the near field and the exterior the far field, the outline
-  the corner all the way round: step 10's split, carried along the chain.
+  the corner all the way round: step 10's split, carried along the chain. The thumb here is the reach to the outline
+  along each direction, not one link: a link's own circle lies mostly outside the shape (§9, R1398).
+- *Not held to one hemisphere.* A read has one hemisphere in front; a shape has no face, so the next pivot may lie
+  back past square, as at a star's tip (Tom, R1398). The pair of the read says so by its sign; a single slope cannot.
 - *What it is.* Read, write, read, write: the read–write cycle, drawn as a shape (the central hypothesis, not a
   result). Whether the whole is continuous or discrete depends on the way it is held (§9).
 
@@ -3367,6 +3370,59 @@ link's exact form, the regular polygons and the ellipse's rate. All of it is cla
 description (turtle geometry, a curve's Whewell or Cesàro equation), Menger's curvature, Niven's theorem. The sorting,
 the sweep the read and the link the write, is Tom's, and it is the central hypothesis drawn as a figure, not a result
 about the world.
+
+*A shape is not held to one hemisphere* (R1398; Tom: "Notice a shape does not have a restriction to one hemisphere,
+the next pivot can be like a star arm"). A read has one hemisphere in front of it. A shape has no face, so its next
+link may lie anywhere round the pivot, back past square as at a star's tip. The one-hemisphere limit is the read's, not
+the shape's. Tested in a second run (CHN run 2; predictions first, nothing killed) on a ten-pivot star and a
+five-pivot pentagram that crosses itself, both with rational pivots. What follows the first sentence of each point is
+Claude's reading, not ruled.
+
+- **The chain is the same data when it turns back.** Both shapes are fractions throughout, carry 2n − 4 numbers and
+  are rebuilt exactly, the crossing outline included.
+- **The turn back is in the pair, not the slope.** At every tip the pair's first number is negative (about −0.87); at
+  every notch it is positive. A tip's slope, −0.578, is also the slope of a gentle corner turning the other way. A
+  single slope has no sign for "behind"; the pair has.
+- **Coming home does not say how many times round.** Both chains close. The star goes round once and the pentagram
+  twice, and that number is had only by a count kept in order along the chain (from signs, with no angle). So the
+  round's total is a count, as R1289 has it for any cycle.
+- **Turning back is not what makes one pivot insufficient.** One pivot inside the star sees all of its outline. The U
+  and the spiral needed a chain with every turn square.
+- **What a faced read at a pivot holds.** Aimed at the next pivot, a star's tip has all nine other pivots in front of
+  it, and a notch has six behind. The previous pivot is in front exactly where the pair's first number is negative, so
+  at a tip the read sees where it came from and at a gentle corner it does not; there, where it came from is kept only
+  by the link, the write.
+- **Point 10 needs its own thumb.** Point 10 takes the thumb along each direction to be the reach to the outline. With
+  the link as the one thumb instead, a pivot's near field is not the interior for any polygon tried: a square's pivot
+  has 25% of its one-thumb disc inside the shape, a star's tip 8.4%, a notch 44%, and the star's ten discs cover 7.3
+  times its area outside it. So "the interior is the near field" is said of the outline as a whole, with the reach to
+  the outline as the thumb, never of one link's circle.
+
+*On a shape library nobody chose for the test* (R1400–R1402; Tom: "We have a shape library. Let's verify hypothesis
+with it."; "Run it"; "Add it"). The chain was then read on draw's library of 100 shapes (CHN runs 3–4; its outlines as
+the editor makes them, 1 to 1,024 pivots a loop, holes and self-crossings included; predictions first). Run 3's kills
+were of my set-up and my guesses, run 4's of my code (the probe turned the wrong way, fixed and rerun) and my bound;
+the record is in the plan. What follows the first sentence of each point is Claude's reading, not ruled.
+
+- **The chain holds wherever it can.** On every loop the pairs are fractions, they multiply to 1, the closure sum is 0
+  and the outline comes back exactly; the count is 2n − 4 on every loop once pivots repeated to rounding are dropped.
+- **Every corner sharper than square is marked by the pair's sign**, and only those: the triangle 3, the diamond, the
+  parallelogram and the trapezoid 2 each (their acute corners), the five- to eight-pointed stars their tips, the
+  regular polygons, the square and the smooth round shapes 0, the cardioid's cusp 1 and the astroid's 4, once a square
+  turn in floats is held as square.
+- **The inside at a pivot is the pair's and the loop's sense.** At the pivot's own scale (a disc meeting only its two
+  edges) the share inside is ½ − σφ/(2π) at all 4,008 pivots of the simple loops to 10⁻⁹, but the window's four, where
+  the library's panes poke past its frame. φ is the writer's angle of the pair, marked; σ is the sign of the loop's
+  area, a sum of cross products. No size and no place enter.
+- **Closing never gives the rounds.** Loops that cross themselves go round 3, −2 and −4 to −7 with the pairs still
+  multiplying to 1. The count of rounds is kept along the chain, as R1398 found on the pentagram.
+- **The read is silent at exactly two kinds of pivot.** One repeated to rounding has no direction to read. One where
+  the outline walks straight back (the pair a negative real, the mug's handle) is a half turn with no sense and no
+  inside angle, so the count of rounds there is ambiguous by one. Both are resolved only by something kept along the
+  chain, the link, the write.
+- **Folded is not the same as needing a chain.** An L, stairs and a crescent are each seen whole from one pivot (an
+  inner corner); a fork, a Koch curve, a Hilbert curve and a spirograph are not. One pivot suffices for what is
+  star-shaped from it, R1331's statement, and the library sorts by that, not by how folded a shape looks.
 
 *Parallax is the smallest chain* (R1392): two pivots and one link, a read, a write and a read. The two reads held
 together across the link give B/d = 1/s₁ + 1/s₂, the place in links; s₁·s₂ = 1 on the circle on the link, the link's

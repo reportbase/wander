@@ -874,6 +874,21 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
   genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. R1377 (Tom:
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
+  R1402 (2 Dec; Tom: "Add it"): CHN runs 3–4 in *Reads and Writes* §9 ("On a shape library nobody chose for the test",
+  after R1398's star passage): the chain holds on every loop, the pair's sign marks every corner past square, the inside
+  at a pivot ½ − σφ/(2π), closing never gives the rounds, the read silent only at a repeated pivot and a walk back, one
+  pivot enough for what is star-shaped from it. No new claim.
+  R1401 (2 Dec; Tom: "Run it"): CHN run 4 (`runs/chn/chn4.py`), the library with run 3's set-up fixed: square turns
+  held, the mug's walk back an unread half turn (rounds 0 or −1), full rank once repeated pivots dropped, the inside at
+  a pivot ½ − σφ/2π from the pair and the loop's sense; run 4a killed by my code, 4b's M4 by my bound; draw's window
+  shape has its panes past its frame (data). Not in any paper.
+  R1400 (2 Dec; Tom: "We have a shape library. Let's verify hypothesis with it."): CHN run 3 on draw's 100 `PRIMITIVES`
+  (`runs/chn/library-dump.mjs ../draw/draw.html` reads draw's own block; `runs/chn/chn3.py`, 12 minutes): the chain holds
+  on every loop; L2–L4, L6 killed (data with repeated pivots, my rounds code, float rounding and my guesses), L5 void;
+  star tips and the triangle turn back, closing never gives the rounds. Not in any paper.
+  R1399 (2 Dec; Tom: "Merge and update"): R1398 in *Reads and Writes* §9 ("A shape is not held to one hemisphere") and
+  §0 step 16. **For new writing: the one-hemisphere limit is the read's, never the shape's; "the interior is the near
+  field" takes the reach to the outline as the thumb, never one link's circle.** Essays and demos not changed.
   R1398 (2 Dec; Tom: "Notice a shape does not have a restriction to one hemisphere, the next pivot can be like a star
   arm", "Run it"): CHN run 2 (`runs/chn/chn2.py`, a star and a self-crossing pentagram, predictions first, nothing
   killed): the one-hemisphere limit is the read's, not the shape's; the turn back is the sign of the pair's first number

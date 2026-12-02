@@ -1,0 +1,108 @@
+circle       dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+ellipse      dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+oval         dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+egg          dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+pill         dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+square       dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 0/4
+rectangle    dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 0/4
+roundsq      dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+squircle     dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+triangle     dropped 0 M1   3 rounds [(0, 1, 1)] M5 off 0/3
+diamond      dropped 0 M1   2 rounds [(0, 1, 1)] M5 off 0/4
+parallel     dropped 0 M1   2 rounds [(0, 1, 1)] M5 off 0/4
+trapezoid    dropped 0 M1   2 rounds [(0, 1, 1)] M5 off 0/4
+ell          dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 1/6
+stairs       dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 2/8
+wedge        dropped 0 M1   2 rounds [(0, 1, 1)] M5 off 39/42
+pie          dropped 0 M1   3 rounds [(0, 1, 1)] M5 off 63/64
+pentagon     dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 0/5
+hexagon      dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 2/6
+heptagon     dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 7/7
+octagon      dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 8/8
+nonagon      dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 9/9
+decagon      dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 10/10
+dodecagon    dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 12/12
+reuleaux     dropped 3 M1   0 rounds [(0, 1, 1)] M5 off 62/64
+star5        dropped 0 M1   5 rounds [(0, 1, 1)] M5 off 5/10
+star6        dropped 0 M1   6 rounds [(0, 1, 1)] M5 off 6/12
+star8        dropped 0 M1   8 rounds [(0, 1, 1)] M5 off 8/16
+burst        dropped 0 M1  12 rounds [(0, 1, 1)] M5 off 12/24
+arrow        dropped 0 M1   2 rounds [(0, 1, 1)] M5 off 2/7
+arrowup      dropped 0 M1   2 rounds [(0, 1, 1)] M5 off 2/7
+arrow2       dropped 0 M1   4 rounds [(0, 1, 1)] M5 off 4/10
+chevron      dropped 0 M1   2 rounds [(0, -1, -1)] M5 off 5/6
+cross        dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 4/12
+xmark        dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 4/12
+check        dropped 0 M1   2 rounds [(0, -1, -1)] M5 off 5/6
+banner       dropped 0 M1   4 rounds [(0, -1, -1)] M5 off 4/6
+bubble       dropped 0 M1   1 rounds [(0, 1, 1)] M5 off 46/47
+graze3       dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+graze8       dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+graze21      dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+graze68      dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+graze200     dropped 0 M1   2 rounds [(0, 1, 1)] M5 off 64/64
+hinge3       dropped 0 M1   3 rounds [(0, 1, 1)] M5 off 64/64
+hinge4       dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+hinge5       dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+hinge7       dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+crescent     dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+teardrop     dropped 0 M1   0 rounds [(0, -1, -1)] M5 off 64/64
+heart        dropped 0 M1   2 rounds [(0, -1, -1)] M5 off 63/64
+flower       dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+blob         dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+rose         dropped 0 M1   0 rounds [(0, 3, 3)] M5 off 64/64
+cardioid     dropped 0 M1   1 rounds [(0, 1, 1)] M5 off 64/64
+astroid      dropped 0 M1   4 rounds [(0, 1, 1)] M5 off 62/64
+infinity     dropped 0 M1   0 rounds [(0, 0, 0)] M5 off 32/64
+spiro        dropped 0 M1   0 rounds [(0, -2, -2)] M5 off 51/64
+leaf         dropped 0 M1   1 rounds [(0, -1, -1)] M5 off 64/64
+cloud        dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 37/64
+flame        dropped 0 M1   1 rounds [(0, -1, -1)] M5 off 64/64
+shield       dropped 1 M1   0 rounds [(0, -1, -1)] M5 off 64/64
+gear         dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 36/60
+bolt         dropped 0 M1   6 rounds [(0, 1, 1)] M5 off 2/6
+daisy        dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1)] M5 off 64/64
+sunflower    dropped 0 M1  20 rounds [(0, 1, 1), (0, 1, 1)] M5 off 64/64
+tulip        dropped 0 M1   4 rounds [(0, 1, 1)] M5 off 62/64
+clover       dropped 2 M1   6 rounds [(0, 1, 1)] M5 off 62/64
+tree         dropped 4 M1   2 rounds [(0, 1, 1)] M5 off 63/64
+sprout       dropped 0 M1   6 rounds [(0, 1, 1)] M5 off 60/64
+snowflake    dropped 0 M1  30 rounds [(0, 1, 1)] M5 off 52/64
+spoon        dropped 0 M1   0 rounds [(0, -1, -1)] M5 off 64/64
+fork         dropped 0 M1   0 rounds [(0, -1, -1)] M5 off 61/64
+knife        dropped 0 M1   0 rounds [(0, -1, -1)] M5 off 64/64
+bottle       dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 64/64
+bulb         dropped 0 M1   0 rounds [(0, 1, 1)] M5 off 61/64
+mug          dropped 0 M1   2 rounds [(1, 0, -1), (0, 1, 1)] M5 off 61/64
+key          dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1)] M5 off 53/59
+magnifier    dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1)] M5 off 64/64
+padlock      dropped 1 M1   0 rounds [(0, -1, -1), (0, -1, -1), (0, 1, 1)] M5 off 58/60
+house        dropped 0 M1   2 rounds [(0, 1, 1), (0, 1, 1), (0, 1, 1)] M5 off 2/7
+donut        dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1)] M5 off 64/64
+frame        dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1)] M5 off 0/4
+hexnut       dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1)] M5 off 2/6
+gearhub      dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1)] M5 off 36/60
+bullseye     dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1), (0, 1, 1), (0, 1, 1)] M5 off 64/64
+pierced      dropped 0 M1   5 rounds [(0, 1, 1), (0, 1, 1)] M5 off 5/10
+window       dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1), (0, 1, 1), (0, 1, 1)] M5 off 4/4
+letterO      dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1)] M5 off 64/64
+mandala      dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1), (0, 1, 1), (0, 1, 1)] M5 off 64/64
+rosette      dropped 0 M1   0 rounds [(0, -4, -4), (0, -5, -5), (0, -6, -6), (0, -7, -7)] M5 off 46/64
+clockface    dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1), (0, -1, -1), (0, -1, -1)] M5 off 64/64
+geartrain    dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1), (0, 1, 1), (0, 1, 1)] M5 off 39/64
+perforated   dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1), (0, 1, 1), (0, 1, 1)] M5 off 0/4
+honeycomb    dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1), (0, 1, 1), (0, 1, 1)] M5 off 2/6
+sierpinski   dropped 0 M1   3 rounds [(0, 1, 1), (0, 1, 1), (0, 1, 1), (0, 1, 1)] M5 off 0/3
+koch         dropped 0 M1 258 rounds [(0, 1, 1), (0, 1, 1)] M5 off 40/64
+hilbert      dropped 0 M1   0 rounds [(0, -1, -1)] M5 off 27/64
+phyllotaxis  dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1), (0, 1, 1), (0, 1, 1)] M5 off 16/16
+globe        dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1), (0, 1, 1), (0, 1, 1)] M5 off 64/64
+globefine    dropped 0 M1   0 rounds [(0, 1, 1), (0, 1, 1), (0, 1, 1), (0, 1, 1)] M5 off 64/64
+M2 walk-backs (shape, loop, count, +half, -half, simple): [('mug', 0, 1, 0, -1, True)]
+M3 rank failures (loops <= 200): []
+M4 worst |share - inside angle/2pi| over 4264 pivots: 0.9796
+M5 simple first loops (pivots, off): [4008, 3656]  shapes with any off: [('circle', 64, 64, True), ('ellipse', 64, 64, True), ('oval', 64, 64, True), ('egg', 64, 64, True), ('pill', 64, 64, True), ('roundsq', 64, 64, True), ('squircle', 64, 64, True), ('ell', 1, 6, True), ('stairs', 2, 8, True), ('wedge', 39, 42, True), ('pie', 63, 64, True), ('hexagon', 2, 6, True), ('heptagon', 7, 7, True), ('octagon', 8, 8, True), ('nonagon', 9, 9, True), ('decagon', 10, 10, True), ('dodecagon', 12, 12, True), ('reuleaux', 62, 64, True), ('star5', 5, 10, True), ('star6', 6, 12, True), ('star8', 8, 16, True), ('burst', 12, 24, True), ('arrow', 2, 7, True), ('arrowup', 2, 7, True), ('arrow2', 4, 10, True), ('chevron', 5, 6, True), ('cross', 4, 12, True), ('xmark', 4, 12, True), ('check', 5, 6, True), ('banner', 4, 6, True), ('bubble', 46, 47, True), ('graze3', 64, 64, True), ('graze8', 64, 64, True), ('graze21', 64, 64, True), ('graze68', 64, 64, True), ('graze200', 64, 64, True), ('hinge3', 64, 64, True), ('hinge4', 64, 64, True), ('hinge5', 64, 64, True), ('hinge7', 64, 64, True), ('crescent', 64, 64, True), ('teardrop', 64, 64, True), ('heart', 63, 64, True), ('flower', 64, 64, True), ('blob', 64, 64, True), ('rose', 64, 64, False), ('cardioid', 64, 64, True), ('astroid', 62, 64, True), ('infinity', 32, 64, False), ('spiro', 51, 64, False), ('leaf', 64, 64, True), ('cloud', 37, 64, True), ('flame', 64, 64, True), ('shield', 64, 64, True), ('gear', 36, 60, True), ('bolt', 2, 6, True), ('daisy', 64, 64, True), ('sunflower', 64, 64, True), ('tulip', 62, 64, True), ('clover', 62, 64, True), ('tree', 63, 64, True), ('sprout', 60, 64, True), ('snowflake', 52, 64, True), ('spoon', 64, 64, True), ('fork', 61, 64, True), ('knife', 64, 64, True), ('bottle', 64, 64, True), ('bulb', 61, 64, True), ('mug', 61, 64, True), ('key', 53, 59, True), ('magnifier', 64, 64, True), ('padlock', 58, 60, True), ('house', 2, 7, True), ('donut', 64, 64, True), ('hexnut', 2, 6, True), ('gearhub', 36, 60, True), ('bullseye', 64, 64, True), ('pierced', 5, 10, True), ('window', 4, 4, True), ('letterO', 64, 64, True), ('mandala', 64, 64, True), ('rosette', 46, 64, False), ('clockface', 64, 64, True), ('geartrain', 39, 64, True), ('honeycomb', 2, 6, True), ('koch', 40, 64, True), ('hilbert', 27, 64, True), ('phyllotaxis', 16, 16, True), ('globe', 64, 64, True), ('globefine', 64, 64, True)]
+
+real	1m52.652s
+user	2m7.981s
+sys	0m0.046s

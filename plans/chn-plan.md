@@ -212,3 +212,135 @@ itself. Three things come with it, all Claude's readings:
 And one correction to R1390 as Claude had carried it: "interior near, exterior far" is not true pivot by pivot for any
 polygon tried (a square's pivot has a quarter of its near field inside, a star's tip a twelfth); it can only be said of
 the outline as a whole.
+
+## Run 3, planned: draw's shape library (2 December 2026; SPN R1400)
+
+Tom: "We have a shape library. Let's verify hypothesis with it." The library is draw's `PRIMITIVES` (`draw.html`, 100
+shapes, 1 to 180 loops each), read by `runs/chn/library-dump.mjs` from draw's own block (draw at `03825a7`), every loop
+taken as a chain of pivots, its points the pivots. Floats are taken as the exact fractions they are, so the exact
+checks are exact. Written and committed before `runs/chn/chn3.py` is run.
+
+**What is tested.** R1387–R1390 and R1398 on outlines nobody chose for the test: a shape is a chain of pivots, the read
+at a pivot the pair z (Claude's definition), the chain needs no size, place or facing; the turn back is the pair's
+sign; closing is not the count of rounds; one pivot is enough only for what is star-shaped from it; the near field is
+the reach to the outline, not one link's circle (R1399).
+
+**Predictions.**
+
+- **L1 (the chain, everywhere).** On every loop of every shape: each pair two fractions with tally zero, ∏z = 1, the
+  closure sum 0, the loop rebuilt exactly from its pairs and first link. *Identities; they check the reading of the
+  library and the code.* Any zero link (two equal pivots in a row) is reported as a fault of the data, not a kill.
+- **L2 (the count).** On every loop of 200 pivots or fewer the map from the pivots to the pairs has rank 2n − 4
+  (numerical, as K2). Could fail where pivots are nearly coincident.
+- **L3 (rounds).** Every loop that does not cross itself goes round once (±1, a count kept along the chain from signs).
+  The infinity sign, which crosses itself once, goes round 0. Other crossing loops (rose, spiro, the hinges and
+  grazes if they cross) are recorded, not predicted.
+- **L4 (where the chain turns back).** A pivot has the pair's first number negative exactly where the outline turns by
+  more than a square there. Predicted counts: triangle 3; square, rectangle, diamond 0; regular 5- to 12-gons 0; star5
+  5, star6 6, star8 8 (every tip); burst every tip (12). On shapes marked round: cardioid 1, astroid 4, crescent 2;
+  circle, ellipse, oval, egg, pill, roundsq, squircle, flower, blob, cloud 0. The rest recorded, not predicted.
+- **L5 (one link's circle at a pivot, the near field's share).** At a pivot whose one-link disc (radius the link to the
+  next pivot) meets no edge but its two own, the share of that disc inside the shape is exactly the interior angle
+  over the whole turn. Checked by 40,000 seeded samples at up to 64 pivots of each shape's first loop: every qualifying
+  pivot within 0.01. The interior angle is read from the pair and the link before (a writer's angle, marked). So the
+  one-link circle is half inside at a straight pivot, under half at a convex corner, over half at a reflex one; it is
+  never the interior (R1399).
+- **L6 (one pivot or a chain).** For each shape's first loop the best of a 20 × 20 grid of interior pivots, 4,000
+  boundary samples, as K7. Predicted 99.5% or more: circle, ellipse, oval, egg, square, rectangle, triangle, the
+  regular polygons, star5, star6, star8, flower, blob, heart, reuleaux. Predicted under 99.5%: ell, stairs, crescent,
+  fork, koch, hilbert, spiro. The rest recorded. The chain holds every outline (L1).
+
+A kill is reported with its cause, as mine (definition, code, bound) or the statement's.
+
+### Run 3, as it came out (2 December 2026; `runs/chn/chn3.py`, output `runs/chn/chn-run3.txt`, `chn-run3.json`)
+
+All 100 shapes, 12 minutes. Tally zero. Three predictions killed, two of them by my set-up, one by my own guesses.
+
+- **L1 not killed.** Every loop of every shape (the globes' 1,024-pivot loops included): the pairs fractions, ∏z = 1,
+  the closure sum 0, the outline rebuilt exactly. One zero link in the data (shield; dropped, reported).
+- **L2 killed in its letter by the data.** Rank 2n − 4 on every loop checked but four shapes: reuleaux, clover, tree and
+  padlock. Post hoc each has pivots repeated to rounding (shortest link 10⁻¹⁵ to 10⁻¹⁷ of the longest; padlock one exact
+  repeat), so the numerical rank cannot see the direction there. A fault of the outlines, not of the chain.
+- **L3 killed by my code.** Every simple loop goes round ±1 but the mug's outer loop, read 0; the infinity sign 0 as
+  predicted. Post hoc the mug's outline walks exactly back on itself at one pivot (z a negative real, its second number
+  0), a case my count of rounds skips; by the summed turns it goes round −1. Crossing loops recorded: rose 3, spiro −2,
+  rosette's loops −4 to −7.
+- **L4 killed in two clauses.** Held: triangle 3, regular 5- to 12-gons 0, star5 5, star6 6, star8 8, burst 12;
+  cardioid 1, astroid 4; circle, ellipse, oval, egg, pill, roundsq, squircle, flower, blob, cloud 0. Killed: square,
+  rectangle and diamond read 2, not 0 (my set-up: a 90° turn in floats is a hair either side of zero, so a square
+  pivot's first number is ±10⁻¹⁷); crescent read 0, not 2 (its tips are turned across two pivots, neither past a
+  square: my guess about how the library samples them). Recorded: heart 2, leaf 1, flame 1, tulip 4, snowflake 30,
+  koch 258, sunflower 20, bolt 6.
+- **L5 void by my set-up.** One pivot of thousands qualified (clover's, off by 0.031). A disc of one link's radius
+  reaches the neighbouring pivot whenever the links are near equal, and so meets the edge beyond it; the condition
+  hardly ever holds. Untested.
+- **L6 killed by my guesses.** Every shape predicted at 99.5% or more held (heart 99.9%, the rest 100%), and fork 77%,
+  koch 17%, hilbert 1.8%, spiro 20% fell short as predicted; but ell, stairs and crescent are seen whole from one pivot
+  (100%): each is star-shaped from its inner corner or inner side. Shapes with holes read low because the holes block
+  the outer outline (window 17%, globefine 0%).
+
+**What it says.** On 100 outlines nobody chose for the test, the chain held everywhere it could (L1), the pair's sign
+marked every turn past square that the float data did not round away (L4), and closing never gave the rounds (L3's
+crossing loops: 3, −2, −4 to −7, all with ∏z = 1). The data showed two things the chain must carry and a slope could
+not: a pivot repeated to rounding (no direction to read) and an outline that walks back on itself (z a negative real,
+the turn exactly a half). Being folded is not what my guesses took it to be: an L and stairs need only one pivot.
+
+Before run 4, one correction to run 3's record, found while writing run 4's predictions: the diamond is a rhombus
+(corners (0, ±1), (±0.72, 0)), its top and bottom corners acute, so its 2 turn-backs are real. That clause of L4 was
+killed by my guess, not by float rounding; the square's and rectangle's 2 are the float's.
+
+## Run 4, planned: the library again, the set-up fixed (2 December 2026; SPN R1401)
+
+Tom: "Run it", to the second run proposed after run 3. The same 100 shapes and dump. Written and committed before
+`runs/chn/chn4.py` is run. Each prediction says which of run 3's faults it removes.
+
+- **M1 (the square held exactly).** A turn is called square when the pair's first number is within 10⁻¹² of its length
+  (float pivots of an exact square). With that, square 0 and rectangle 0; diamond, parallel and trapezoid 2 each (their
+  acute corners). Every other count as run 3. (Removes run 3's float fault.)
+- **M2 (the walk back).** A pivot where the outline walks exactly back (the pair a negative real) is a half turn whose
+  sense no read gives: counted as +½ round it gives one count of rounds, as −½ another, one apart. Predicted: the mug's
+  outer loop is the only such loop among the 100 shapes' loops, and of its two counts one is ±1. Every other simple loop
+  ±1 as before. (Removes run 3's code fault by stating the ambiguity rather than skipping it.)
+- **M3 (the count, with repeated pivots dropped).** Pivots closer than 10⁻⁹ of the loop's longest link to the one before
+  are dropped first. Then rank 2n − 4 on every loop of 200 pivots or fewer, the four run 3 failed included. (Removes run
+  3's data fault.)
+- **M4 (the near field at a pivot's own scale).** The disc at each pivot is a quarter of the smallest of: the link
+  before, the link after, the distance to every other edge of the shape. Its share inside the shape, by 20,000 seeded
+  samples, equals the inside angle over the whole turn within 0.01 at every pivot tried (up to 64 per first loop).
+  (Removes run 3's L5 fault; this disc meets only its own two edges by construction, so the check is of the code and the
+  reading, nearly an identity.)
+- **M5 (the inside angle from the pair).** On every simple loop the inside angle over the whole turn is
+  ½ − σ·φ/(2π), with φ the turn read from the pair (the writer's angle of z, marked) and σ the loop's sense (the sign of
+  its area, a sum of cross products of pivots, no angle). Checked at every pivot of every simple first loop against M4's
+  probe: within 10⁻⁹. Predicted to fail on hole loops (their inside is on the other side) and on crossing loops; those
+  are recorded.
+
+A kill is reported with its cause, as mine or the statement's.
+
+### Run 4, as it came out (2 December 2026; `runs/chn/chn4.py`; run 4a's output `runs/chn/chn-run4a.txt`, run 4b's `chn-run4.txt`)
+
+**Run 4a killed M4 and M5 by my code**: the inside angle's bisector was turned from the previous link to the next
+instead of from the next to the previous, so the probe often landed on the wrong side (M4 worst 0.98; M5 off at 3,656
+of 4,008 pivots). Fixed in run 4b, same predictions, same seed; nothing else changed. M1–M3 are the same in both.
+
+- **M1 not killed.** With a square turn held as square: square 0, rectangle 0, diamond 2, parallel 2, trapezoid 2,
+  triangle 3, star tips and the rest as run 3.
+- **M2 not killed.** The mug's outer loop is the only loop of the 100 shapes that walks exactly back, once; taken as +½
+  it goes round 0, as −½ it goes round −1. The read gives no sense to a half turn, so the count of rounds is ambiguous
+  by one there.
+- **M3 not killed.** With pivots repeated to rounding dropped, rank 2n − 4 on every loop of 200 pivots or fewer.
+- **M4 killed by my bound (run 4b).** At 4,264 pivots the disc's share and the inside angle over the whole turn differ
+  by more than 0.01 at 23; sampling alone (20,000 samples, sd 0.0035) puts about 20 there, so the bound was three
+  standard deviations and too tight for that many pivots. Past 0.0175 (five sd) only two: the rose's pivot at its own
+  crossing (the disc of radius 10⁻¹⁸, no room) and the mug's walk-back pivot (0.994: a half turn has no inside angle).
+- **M5 not killed on the simple loops but one (run 4b).** On every simple first loop, at 4,008 pivots, the inside angle
+  is ½ − σφ/(2π) to 10⁻⁹ except the window's 4: post hoc the library's window has its panes poking past its frame
+  (panes to 0.80, frame to 0.71), so the outer corners lie in a pane and are outside the shape. A fault of the data.
+  The crossing loops fail as predicted (infinity 32 of 64, spiro 13, rosette 18).
+
+**What it says, with run 3.** Once the set-up is fixed the library agrees with the chain everywhere it can: every
+corner sharper than square is marked by the pair's sign; the inside at a pivot, at the pivot's own scale, is fixed by
+the pair and the loop's sense alone (no size, no place); closing never gives the rounds. The two places the read cannot
+speak are the two the data threw up: a pivot repeated to rounding (no direction) and a walk back (a half turn, no sense
+and no inside angle, so the count of rounds is ambiguous by one). Both need something kept along the chain, which is
+the write's part (R1398). The library itself has one fault the chain found: the window's panes past its frame.
