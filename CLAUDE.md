@@ -890,6 +890,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   `essays.html` card, notes on `two-points.html` and `parallax.html` and their `demos.html` cards; no new claim.
   R1416 (Tom: "Merge, then update the physics paper, then merge"): R1409–R1414 in *Reads and Writes in Physics* §1.1, §7.1
   and its head; no new claim.
+  R1417 (Tom: "Update the demos with the physics changes"): R1416 in the "In physics" notes of `two-points.html`,
+  `parallax.html`, `head-turn.html` and their `demos.html` cards; visible wording only.
   R1409 (2 Dec; a ChatGPT comparison, then "Add it"): *Reads and Writes* §9 "Classical neighbours of the chain": the
   pivot's read a discrete moving frame's transition, the rounds Hopf's Umlaufsatz (unchecked), the traverse; active
   inference not taken. The chain's mathematics classical, the sorting ours.
