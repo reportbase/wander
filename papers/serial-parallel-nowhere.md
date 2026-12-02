@@ -7614,6 +7614,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1389** (2 Dec 2026; Tom: "Yes, add it to the paper and merge"): **R1387 ruled and carried into *Reads and Writes***
+  §9, "A shape is a chain of pivots, with a unit circle at each", before "Completions, in one account": Tom's eight
+  points in order (the sweep the read; it ends at the next pivot; the stretch between two pivots the write, 1 in itself;
+  the 1 never multiplied; every link told by s and 1/s, Ω the limit; each pivot the next Cauchy heat; this the read–write
+  cycle; discrete or continuous by who synthesizes), how it keeps R1322 (the write still the faceless 1, now each link)
+  and joins R1328, R1331 and R1348, and CHN's results with their cautions. A pointer from "Which is the read and which
+  the write"; Code and data names the plan. The definition of the read at a pivot (the next link in terms of this one)
+  is marked Claude's, not ruled. **For new writing: the unit circle is at each pivot, not the whole shape; a shape is a
+  chain of pivots, the sweep from each the read, the link to the next the write; the one-pivot round is the special
+  case. Never write Ω × 1/Ω = 1 as something performed.** Not done: §0, the abstract, the essays and the demos.
 - **R1388** (2 Dec 2026; Tom: "Yes, write the plan and run the test"): CHN (`plans/chn-plan.md` + `runs/chn/chn.py`), a
   test of R1387, predictions committed first. The read at a pivot taken (Claude's definition, not ruled) as the next link
   in terms of the link just walked, the pair z_k = a_(k+1)/a_k. Run 1, nothing killed. For the U-shaped octagon, a
@@ -7626,7 +7636,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   exactly δ·(P₀ − P_(j+1)) and every pivot fits the same gap. On a circle Menger's κ² is exactly 1/R² from uneven pivots
   with ∏z = 1 and no 2π; κ·thumb unmoved by scaling, κ not; the ellipse's error falling 3.66, 3.91, 3.98 a doubling, its
   chain perimeter short at every n. Several checks are identities and say so. Classical (intrinsic description of a
-  polygon, Menger, Niven). In no paper.
+  polygon, Menger, Niven). In *Reads and Writes* §9 since R1389.
 - **R1387** (2 Dec 2026; Tom: "I think I have it figured out. Let's discuss. The read is Omega and the write is
   1/Omega."; "The cauchy sweep is the arc, its a sweep because it's continuous and has a face. This is the scale
   invarient read. It requires a pivot, from which the sweep is performed. The sweep moves to the next pivot, which always
