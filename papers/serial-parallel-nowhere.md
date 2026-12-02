@@ -7614,6 +7614,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1392** (2 Dec 2026; Tom: "How does this affect parallax", then "Yes. Describe parallax using this better read
+  write insights."): `papers/parallax.md` §5¾ "Parallax as one link: read, write, read". Parallax is the smallest chain
+  of pivots: a read from the first pivot (s₁, aimed at the next), the link (the write, the one thing scaling moves, 1 in
+  itself, faceless), a read from the second (s₂, the same law set down again); the reads held together across the write
+  give B/d = 1/s₁ + 1/s₂, a distance in links; metres last, the link given an amount. A table of what is whose; the
+  circle on the link the link's corner all round (s₁·s₂ = 1), inside near and outside far (R1390 for one link); the far
+  edge as a second pivot too close to be a new standpoint; more links (the chain itself a traverse, parallax what two
+  neighbours do to a thing off it; one measured link the scale, a second a check; closure). Claude's and marked so: the
+  traverse/triangulation distinction and the open item (a chain places only within about 1/ε of its links). A short
+  pointer in *Reads and Writes* §9 after the chain passage. No number changed, no test run.
 - **R1391** (2 Dec 2026; Tom: "Update the essays and demos"): R1387–R1390 and CHN carried into the essays and demos, no
   new claim. Essay 35 §8 ("A shape as a chain of needles": dividers stepped along a coastline; the swing the read, the
   stretch to the next needle the write, 1 in itself and never multiplied; s and 1/s a link, Ω the limit; each needle the
