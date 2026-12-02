@@ -19,7 +19,9 @@ is carried out to this paper. Since 30 November (R1336) it carries R1325–R1334
 sum against the circle's squares (§10), the face that one standpoint cannot read (§10), a law as a synthesis and the
 continuous or discrete question by who holds the whole (§1.1). Since R1340 it named the organizer; since R1350 (R1343–R1348
 carried in) it names instead the ways a sweep is synthesized into larger shapes (§1.1), the stage's order (the Cauchy, the
-inverse square, gravity; §6.1, §6.4), and a write's read in all directions (§6.1, §6.4).*
+inverse square, gravity; §6.1, §6.4), and a write's read in all directions (§6.1, §6.4). Since 2 December (R1394;
+R1387–R1392 carried in) a shape is a chain of pivots with a unit circle at each (§1.1), and parallax is its smallest
+case, a read, a link and a read (§7.1, §7.3).*
 
 ## Abstract
 
@@ -87,7 +89,13 @@ one member of it. A sweep is synthesized into larger shapes in various ways (R13
 lacks and reaching only some shapes: facings joined (the signs and a total; the round), a new trace (a second value), a
 new pivot (a step; a perturbation, as in triangulation), more pivots (places; a fold), silhouettes (the convex hull), a
 count of steps (a size). The read–write cycle is among them and perhaps the form of most, adding keeping and closing a
-shape only as a limit (R1348; RWC's orbit, §6.4). No statement is made about what does the synthesizing; a read takes
+shape only as a limit (R1348; RWC's orbit, §6.4). Drawn as a shape, the cycle is a chain of pivots (R1387–R1390): the
+sweep from a pivot is the read, the stretch to the next pivot is the write (it has a size; in itself it is 1), and the
+same law of directions is set down again at each pivot, so the unit circle is at each pivot and not round the whole
+shape. A shape's interior is then the near field and its exterior the far. In exact arithmetic a polygon of n corners is
+2n − 4 fractions, unmoved by place, facing and size, and one link given a length gives every other (CHN; several of its
+checks are identities). For physics this is triangulation's familiar count: angles fix a figure, one base fixes its
+size (§7). No statement is made about what does the synthesizing; a read takes
 none of the ways. So whether the world physics describes is continuous or discrete depends on the way the whole is held
 (R1334). Held by a page at the limit, the number line whole, it is continuous: a count completed. Held by a read–write
 cycle, it is discrete in what is written and continuous in each read, the two taking turns and never whole at once. No
@@ -694,6 +702,15 @@ the paper's; a gap of 1–3% stays, not the frame, the amounts or the light's tr
 
 ### 7.1 Parallax is a sum of reads [exact]
 
+Parallax is the smallest chain of pivots: two standpoints and the one link between them (R1392; `papers/parallax.md`
+§5¾). In the order it happens: a read from the first standpoint, which gives the point a direction and no distance; the
+link, the step B, the one thing here with a size and so the one thing scaling moves, the write; a read from the second
+standpoint, the same law set down again. With each read taken as a slope off the link, s₁ and s₂, the two held together
+give B/d = 1/s₁ + 1/s₂, the distance in links, with no angle and no π. Metres come last, when the link is given a
+length (§1.3's bridge). The circle on the link, s₁·s₂ = 1, is the link's own corner: inside it the link is a ruler,
+outside it a fraction of the distance (the annual parallax). The rest of this section is the same fact in the DHV's
+cotangents, with the reads' errors.
+
 Two standpoints a step B apart each read a point: cot a from one end and cot b from the other. Then cot a + cot b is B
 over the point's distance from the step's line, and the depth is the reciprocal of a sum of two reads. Those are the two
 operations the Cauchy family is closed under (§2), so parallax never takes a read out of the family. If each read is
@@ -755,7 +772,9 @@ flat against an independent distance. On Cosmicflows-4 (Tully et al. 2023), Hubb
 (slopes 0.79 and 0.16 against 1): his brightest-star rung was a stretch, a ruler of another kind, not a factor. An
 apparent drift between the fundamental plane and type Ia supernovae belongs to the 58 galaxies the two share, not to the
 rungs; away from that overlap neither drifts by more than 0.016 mag per mag. A network of loops whose routes cross
-different objects locates a misread link; a single comparison cannot.
+different objects locates a misread link; a single comparison cannot. Read as a chain of pivots (§1.1), each rung is a
+link: one measured link gives the scale, a second adds a check and no scale, and a misread link shows as a gap where a
+loop closes, without saying which link (CHN).
 
 In a simulation of our own, a figure of 20 landmarks read by 16 to 4,096 standpoints with one outside length carried in
 at 1% error: the shape improved as N^(−0.49), the scale never moved from the outside length's 1%, and by 4,096
