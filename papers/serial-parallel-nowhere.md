@@ -7614,6 +7614,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1420** (2 Dec 2026; Tom: "Merge, then update the physics paper, then merge"): R1418 in *Reads and Writes in Physics*:
+  a pull "not a look", a read with no face (the abstract, §6.4), the head's line, and the run record named in Code and
+  data. No new claim.
 - **R1419** (2 Dec 2026; Tom: "Update the essays and demos"): R1418 in essays 33 (the ruling now "not a look", a
   faceless read) and 35 (its sources' headings; the organizer gone), and on `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and `demos.html`'s fingers-browsing-gravity card: a pull "not a look", a read with no face. Visible

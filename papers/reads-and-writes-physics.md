@@ -25,7 +25,9 @@ case, a read, a link and a read (§7.1, §7.3). Since R1407 (R1398–R1405 carri
 one hemisphere, that each pivot is where an SHV stands, its whole turn read from one link behind, and the traverse's
 backsight and angular closure as the physical instance. Since R1416 (R1409–R1414 carried in) §1.1 adds rolling contact
 (the ground picking the next pivot, the hull's corners), a room swept from one pivot with many traces (an open path
-needing no closure) and parallax as the change of the pivot (§7.1).*
+needing no closure) and parallax as the change of the pivot (§7.1). Since R1420 (R1418 carried in) a pull is said to
+be not a look, a read with no face (the abstract, §6.4), and the run-by-run record behind *Reads and Writes* is named in
+Code and data (`papers/reads-and-writes-runs.md`).*
 
 ## Abstract
 
@@ -51,7 +53,7 @@ rotation left by two boosts joined, Thomas and Wigner's, is inferred from three 
 joining, never to one boost: a map between the looks, not an extent. A line's Lorentzian is the heat of a phase's turn, and its width and the decay time it
 answers to are one quantity read two ways. The quasar dipole's expected size is 2β from directions plus a payload term
 read from the catalogue, the payload carrying 60–70% of it. Interference's visibility is bounded by 2hv, the two paths'
-shares, at most 1 at their corner. A pull stands on the stage a look lays (the Cauchy through a plane) and is not a read:
+shares, at most 1 at their corner. A pull stands on the stage a look lays (the Cauchy through a plane) and is not a look (a faceless read):
 its directions give places and ratios, its mass an amount, and a mass speeding up pulls toward a place seven times as
 far along its acceleration as the look points. Each case is checked on published data or in exact arithmetic, with its prediction
 written before its run, and the cases where the sort failed are kept.
@@ -638,7 +640,7 @@ pull at a place is a fixed weight over directions times the matter met along eac
 weight is the Cauchy, the law a look lays on the same plane: a point mass d off a plane pulls through it as the
 two-dimensional Cauchy of scale d, half within √3 heights of the foot, and above a sheet the pull is 2πG times the
 sheet's Cauchy-weighted density, a ripple fading as e^(−kh). The connection is a shared stage, not a mechanism, and a pull
-is not a read: it has no facing, takes both hemispheres, sums its directions and carries an amount; given a facing for a
+is not a look, a read with no face (R1318, R1418): it has no facing, takes both hemispheres, sums its directions and carries an amount; given a facing for a
 moment, its two halves subtract to the pull along the facing where a look's two halves add to all there is. A read has a
 cosine weight of its own with no amount, the projected solid angle D of what it meets; a pull is D's integral with each
 direction weighed by its column, for a ball G·ρ·(4R/3)·D at every distance outside, for a cube not (Newton's shell
@@ -1041,7 +1043,8 @@ It changes no physics. It sorts, and the sort gives four working rules.
 ## Code and data
 
 The checks and measurements cited are in the repository that holds this paper (reportbase/wander), each with its plan
-written before it was run and its runs recorded as they came out, the killed ones too. By section:
+written before it was run and its runs recorded as they came out, the killed ones too. The run-by-run record behind *Reads and Writes*' accounts of gravity, the chain of pivots and the completions is
+`papers/reads-and-writes-runs.md` (R1418). By section:
 
 - §2: the one pole and the phasor against five other kernels, `plans/opl-plan.md`, `runs/opl/`; relays, `plans/sum-plan.md`.
 - §4: motion from reads and special relativity in shares, `plans/mot-plan.md`, `runs/mot/`; E² = (pc)² + (mc²)²,
