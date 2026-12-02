@@ -3469,6 +3469,29 @@ ours is the sorting (the sweep the read, the link the write, the next pivot wher
 mathematics, and it claims no new physics (R1229). Left open, as R1390 left it: what selects the next pivot in a given
 shape.
 
+*A shape rolling* (R1410–R1412; a ChatGPT note pasted by Tom, Claude's proposal, Tom: "Merge, then yes"; "Run it";
+"Add it"). A shape rolling without slipping on a line turns about the corner touching the ground until the next corner
+lands, so the contacts are pivots and the roll is a chain made physical. Checked exactly (RLL stage 1, the
+star, the pentagram and draw's 100 library outlines; predictions first; run 1a killed by my code, one guessed clause by
+my guess, one shape missed by my hull code). All classical; an illustration of the sorting, not evidence. What follows
+the first sentence of each point is Claude's reading, not ruled.
+
+- **In a roll the ground selects the next pivot**, the question left open above: the next corner of the outline's
+  convex hull. That answers it for a roll only, not for a shape in general.
+- **The roll reads the hull alone.** The contacts are the hull's corners in order, and a corner off the hull never
+  touches: a star rolls on its five tips, its notches never meet the ground (61 of the library's outlines have such
+  corners).
+- **The turn at each contact is the hull pair's.** Every hull half-slope is finite and positive, so neither of the
+  read's silent cases, a walk back or a repeated pivot, ever arises in a roll, and every lap is one turn (Hopf, a convex
+  loop). Turns past square come only at hull corners that sharp (a triangle's three), not at a star's tips: its hull
+  is a pentagon.
+- **How far it goes is the write.** The contacts lie at the running sums of the hull's link lengths, one square root a
+  link; the turns need none. Scaling moves no pair and multiplies every distance.
+- **A marked point traces one arc a contact**, centred on it, sweeping that contact's turn.
+
+What could fail is a measured roll (slipping, bouncing, a contact the read cannot place), and no data have been found
+for it yet.
+
 *Parallax is the smallest chain* (R1392): two pivots and one link, a read, a write and a read. The two reads held
 together across the link give B/d = 1/s₁ + 1/s₂, the place in links; s₁·s₂ = 1 on the circle on the link, the link's
 own corner, its inside the near field and its outside the far. Along a chain each pivot reads only the next (a

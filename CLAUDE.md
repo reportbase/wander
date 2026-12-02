@@ -878,7 +878,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   stage 1 exact (the hull's corners the pivots, the turns its pairs, the travel the write), stage 2 measured data, not
   yet found. Stage 1 run (R1411): the roll reads the hull's corners in order (99 of 100, Koch my hull code), turns
   its pairs, travel its links' lengths, no silent case; R1 run 1a killed by my code, R2's star-tip clause by my guess.
-  Stage 2 not run. Not in any paper.
+  Stage 2 not run. In *Reads and Writes* §9 "A shape rolling" since R1412 (the ground selects the next pivot, for a
+  roll only).
   R1409 (2 Dec; a ChatGPT comparison, then "Add it"): *Reads and Writes* §9 "Classical neighbours of the chain": the
   pivot's read a discrete moving frame's transition, the rounds Hopf's Umlaufsatz (unchecked), the traverse; active
   inference not taken. The chain's mathematics classical, the sorting ours.

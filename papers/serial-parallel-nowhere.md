@@ -7614,6 +7614,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1412** (2 Dec 2026; Tom: "Add it"): RLL stage 1 in *Reads and Writes* §9, "A shape rolling", after "Classical
+  neighbours of the chain": the ground selects the next pivot (the hull's next corner; for a roll only), the roll reads
+  the hull alone, the turns the hull's pairs with no silent case, the travel the write, one arc a contact; measured
+  rolling still the part that could fail. Claude's readings, not ruled.
 - **R1411** (2 Dec 2026; Tom: "Run it"): RLL stage 1 (`runs/rll/rll.py`). Run 1a killed R1 by my code (the roll's
   direction round the hull reversed; a float square counted past square); run 1b: the contacts are the hull's corners
   in order on the star, the pentagram and 99 of 100 library outlines (the Koch curve missed by my hull code, a float
