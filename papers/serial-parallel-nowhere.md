@@ -7614,6 +7614,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1416** (2 Dec 2026; Tom: "Merge, then update the physics paper, then merge"): R1409–R1414 in *Reads and Writes in
+  Physics* §1.1 (moving frame and Hopf, rolling contact, a room swept from one pivot with Donders' and Listing's laws as
+  the classical constraint on its roll, unchecked) and §7.1 (parallax the change of the pivot), and its head; no new claim.
 - **R1415** (2 Dec 2026; Tom: "Update the essays and demos"): R1409–R1414 in essay 35 §8 (a paragraph: the moving frame
   and Hopf, rolling, a room swept from one pivot with many traces, parallax the change of the pivot), essay 26 §7, README
   row 35 and its `essays.html` card, notes on `two-points.html` and `parallax.html` and their `demos.html` cards; no new

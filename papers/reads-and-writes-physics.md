@@ -23,7 +23,9 @@ inverse square, gravity; §6.1, §6.4), and a write's read in all directions (§
 R1387–R1392 carried in) a shape is a chain of pivots with a unit circle at each (§1.1), and parallax is its smallest
 case, a read, a link and a read (§7.1, §7.3). Since R1407 (R1398–R1405 carried in) §1.1 adds that a shape is not held to
 one hemisphere, that each pivot is where an SHV stands, its whole turn read from one link behind, and the traverse's
-backsight and angular closure as the physical instance.*
+backsight and angular closure as the physical instance. Since R1416 (R1409–R1414 carried in) §1.1 adds rolling contact
+(the ground picking the next pivot, the hull's corners), a room swept from one pivot with many traces (an open path
+needing no closure) and parallax as the change of the pivot (§7.1).*
 
 ## Abstract
 
@@ -104,7 +106,16 @@ pivot is where an SHV stands (R1405); the whole turn round it is the shape's, an
 point one link behind on the incoming line (CHN run 5, Euclid III.20; checked on 100 library outlines). Surveying does
 exactly this, classically: a traverse station is oriented by a backsight to the previous station and the turn to the
 foresight is read from it, and the angular closure condition (the turns summing to a whole number of rounds) is checked
-against a count the surveyor keeps, never read off any one station. No statement is made about what does the synthesizing; a read takes
+against a count the surveyor keeps, never read off any one station. In the discrete differential geometry of curves the
+pivot's read is a moving frame's step, and the rounds are Hopf's turning number (R1409; from memory, unchecked). A
+shape rolling without slipping is the chain made physical (R1410–R1412) [exact: RLL stage 1]: it pivots only on its
+convex hull's corners, in order, so in a roll the ground picks the next pivot; the turns are the hull's pairs, and the
+distance rolled is the sum of the hull's link lengths, the write (classical rolling contact; measured rolling untested,
+no data found). A room swept from where one stands is the other case (R1413): one pivot and many traces, each thing
+focused on a new trace and a new zero, the foci an irregular open path that needs no closure, turns with no lengths. It
+gives up the check a loop would give on a misread leg, and in space it comes back with the frame rolled though it never
+closed; Donders' and Listing's laws are the classical constraint that fixes that roll for each direction of gaze (from
+memory, unchecked; Claude's readings, not ruled). Changing the pivot is parallax (R1414, §7.1). No statement is made about what does the synthesizing; a read takes
 none of the ways. So whether the world physics describes is continuous or discrete depends on the way the whole is held
 (R1334). Held by a page at the limit, the number line whole, it is continuous: a count completed. Held by a read–write
 cycle, it is discrete in what is written and continuous in each read, the two taking turns and never whole at once. No
@@ -712,7 +723,8 @@ the paper's; a gap of 1–3% stays, not the frame, the amounts or the light's tr
 ### 7.1 Parallax is a sum of reads [exact]
 
 Parallax is the smallest chain of pivots: two standpoints and the one link between them (R1392; `papers/parallax.md`
-§5¾). In the order it happens: a read from the first standpoint, which gives the point a direction and no distance; the
+§5¾). It is the change of the pivot (R1414): turning at one standpoint is a new trace from the same pivot, a sweep that
+places nothing; a new pivot, with the step to it, is parallax. In the order it happens: a read from the first standpoint, which gives the point a direction and no distance; the
 link, the step B, the one thing here with a size and so the one thing scaling moves, the write; a read from the second
 standpoint, the same law set down again. With each read taken as a slope off the link, s₁ and s₂, the two held together
 give B/d = 1/s₁ + 1/s₂, the distance in links, with no angle and no π. Metres come last, when the link is given a
