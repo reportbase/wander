@@ -7614,6 +7614,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1410** (2 Dec 2026; Tom: "Merge, then yes"): RLL planned (`plans/rll-plan.md`), a shape rolling without slipping
+  read as a chain of pivots. Stage 1 exact and classical, predictions R1–R5 (the roll reads only the convex hull; the
+  turns the hull's pairs, the read's silent cases never arising; the travel the links' lengths, the write; a marked
+  point's arcs; scale), an illustration, not evidence. Stage 2, measured rolling, the part that could fail, waits on
+  data (the trajectoids' Zenodo record refused here, their frames on request).
 - **R1409** (2 Dec 2026; a ChatGPT comparison pasted by Tom, Claude's reply, then "Add it"): *Reads and Writes* §9
   "Classical neighbours of the chain": the read at a pivot is a discrete moving frame's transition (Cartan, discrete
   Frenet frames); the rounds Hopf's turning-number theorem (1935, from memory, to check); the traverse; Whitehead and

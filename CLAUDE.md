@@ -874,6 +874,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
   genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. R1377 (Tom:
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
+  RLL (`plans/rll-plan.md`, 2 Dec; SPN R1410; Tom: "Merge, then yes"): rolling contact as a chain of pivots, planned:
+  stage 1 exact (the hull's corners the pivots, the turns its pairs, the travel the write), stage 2 measured data, not
+  yet found. Not run.
   R1409 (2 Dec; a ChatGPT comparison, then "Add it"): *Reads and Writes* §9 "Classical neighbours of the chain": the
   pivot's read a discrete moving frame's transition, the rounds Hopf's Umlaufsatz (unchecked), the traverse; active
   inference not taken. The chain's mathematics classical, the sorting ours.
