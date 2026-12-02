@@ -7614,6 +7614,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1398** (2 Dec 2026; Tom: "Notice a shape does not have a restriction to one hemisphere, the next pivot can be like
+  a star arm", then "Run it"): CHN run 2 (`plans/chn-plan.md`, `runs/chn/chn2.py`), predictions S1–S7 committed before
+  the run, on a ten-pivot star and a self-crossing pentagram with rational pivots. Nothing killed. Tom's statement
+  stands: the next link may lie anywhere round the pivot, and the chain is the same data when it does (fractions,
+  2n − 4 numbers, exact rebuilding), the crossing outline included. Claude's readings from the run, not ruled: the turn
+  back is the sign of the pair's first number (negative at every tip), which a single slope cannot say (a tip and a
+  gentle corner the other way share a slope); closing (∏z = 1) does not give the number of rounds, 1 for the star and 2
+  for the pentagram, had only by a count kept along the chain; the star is seen whole from one pivot, so turning back
+  is not what makes one pivot insufficient; at a tip the read aimed at the next pivot has all nine other pivots in
+  front, at a notch six behind. One correction to R1390 as carried: "interior near, exterior far" fails pivot by pivot
+  for every polygon tried (a square's pivot has 25% of its one-thumb disc inside, a star's tip 8.4%, a notch 44%; the
+  star's discs cover 7.3 times its area outside it), so it is a statement of the outline as a whole. S7 weaker than
+  written by my set-up. Not in any paper.
 - **R1397** (2 Dec 2026; Tom: "Update the essays and demos"): R1396's §0 step 16 (the picked point taken as the next
   pivot) carried into essays 26 §7, 35 §1 and 2 §7, the caption over `two-points.html`'s steps and its `demos.html`
   card. Visible wording only, no script changed; the page's fourteen tappable steps are not changed.

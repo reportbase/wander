@@ -166,3 +166,49 @@ z_k = [x_k : y_k] a turn back past square is x_k < 0. A single slope y/x cannot 
   identity once written; it states the limit case.*
 
 A kill is reported with its cause, as mine or the statement's.
+
+### Run 2, as it came out (2 December 2026; `runs/chn/chn2.py`, output `runs/chn/chn-run2.txt`)
+
+Nothing killed. Under a minute.
+
+| | star (n = 10) | pentagram (n = 5) |
+| --- | --- | --- |
+| S1 the pair at a turn back | tips [−0.866 : +0.501], notches [+0.209 : −0.978] | every pivot [−0.809 : +0.588] |
+| S2 fractions, tally; ∏z = 1; closure 0; rank; rebuilt | yes, 0; yes; yes; 16; exactly | yes, 0; yes; yes; 6; exactly |
+| S3 rounds counted along the chain | 1 | 2 |
+
+- **S1 not killed.** The turn back is the sign of x: negative at all five tips and all five pentagram pivots, positive at
+  the notches. The tip's slope, −0.578, is also the slope of a gentle corner [+0.866 : −0.501] turning the other way, so
+  the single slope does not say which; the pair does.
+- **S2 not killed.** Rank 2n − 4 for both, the crossing pentagram included. The chain does not need the outline to be
+  simple.
+- **S3 not killed.** Both chains close with ∏z = 1. The count of rounds is 1 for the star and 2 for the pentagram, had
+  only from signs kept in order along the chain.
+- **S4 not killed.** One-thumb discs inside the shape: square 24.8–25.1%, star tips 8.3–8.5%, star notches
+  43.9–44.1%. The union of the star's discs covers all of its interior (100.00% of 2 million samples' interior points)
+  and 7.29 times the star's area outside it.
+- **S5 not killed.** One pivot inside the star sees 100.0% of its boundary.
+- **S6 not killed.** At every star tip all nine other pivots are in front of the read aimed at the next pivot; at every
+  notch three are in front and six behind. Triangle: none behind. Square: none behind, one on the edge. Hexagon: one
+  behind at every pivot. Pentagram: all four in front at every pivot.
+- **S7 not killed**, and weaker than written: with the pivots as fixed, x is exactly −1 at every w (my set-up), so only
+  the slope moves: −1, −1/10, −1/100, −1/1000.
+
+**Cautions.** S2's fractions and rebuilding, S6's first clause and S7 are identities. S1's signs were worked by hand
+first, so they check the rounding and the code. What could have failed: the ranks, the count of rounds, S4's shares and
+cover, S5, and S6's counts at tips and notches. S4 and S5 use sampling in floats. "In front" in S6 is the half-plane
+ahead of the pivot along the next link, Claude's reading of a faced read aimed at the next pivot.
+
+**What it says about Tom's statement.** It stands. A chain's next link may lie anywhere round the pivot, and the chain
+is the same kind of data when it does (fractions, 2n − 4 numbers, exact rebuilding), even when the outline crosses
+itself. Three things come with it, all Claude's readings:
+
+1. The turn back is carried by the pair, not by a slope: a star's tip and a gentle corner the other way share a slope.
+2. Closing does not say how many times the chain went round; that is a count kept along it.
+3. Turning back past square is not what makes one pivot insufficient (the star is seen whole from one pivot, the U and
+   the spiral are not, with every turn square), and at a tip the faced read holds the whole star in front while at a
+   notch it does not.
+
+And one correction to R1390 as Claude had carried it: "interior near, exterior far" is not true pivot by pivot for any
+polygon tried (a square's pivot has a quarter of its near field inside, a star's tip a twelfth); it can only be said of
+the outline as a whole.

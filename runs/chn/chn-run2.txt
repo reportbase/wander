@@ -1,0 +1,40 @@
+star: n 10, simple True
+   pivot 0 (tip): x -0.8657, y +0.5006, slope y/x -0.5783
+   pivot 1 (notch): x +0.2093, y -0.9780, slope y/x -4.6731
+   pivot 2 (tip): x -0.8654, y +0.5002, slope y/x -0.5780
+   pivot 3 (notch): x +0.2079, y -0.9786, slope y/x -4.7065
+   pivot 4 (tip): x -0.8656, y +0.5005, slope y/x -0.5783
+   pivot 5 (notch): x +0.2084, y -0.9781, slope y/x -4.6942
+   pivot 6 (tip): x -0.8658, y +0.5007, slope y/x -0.5783
+   pivot 7 (notch): x +0.2077, y -0.9778, slope y/x -4.7065
+   pivot 8 (tip): x -0.8662, y +0.5007, slope y/x -0.5780
+   pivot 9 (notch): x +0.2092, y -0.9778, slope y/x -4.6731
+  S1 x<0 at every tip True; x>0 at every notch True; y of opposite sign True
+  S2 fractions only True, tally {'root': 0, 'trig': 0, 'limit': 0}; prod z = 1 True; closure sum 0 True; rank 16 (2n-4 = 16); rebuilt exactly True
+  S3 rounds counted along the chain: 1
+pentagram: n 5, simple False
+   pivot 0 (point): x -0.8091, y +0.5877, slope y/x -0.7265
+   pivot 1 (point): x -0.8087, y +0.5880, slope y/x -0.7270
+   pivot 2 (point): x -0.8094, y +0.5877, slope y/x -0.7261
+   pivot 3 (point): x -0.8089, y +0.5874, slope y/x -0.7261
+   pivot 4 (point): x -0.8089, y +0.5881, slope y/x -0.7270
+  S1 x<0 at every pivot True
+  S2 fractions only True, tally {'root': 0, 'trig': 0, 'limit': 0}; prod z = 1 True; closure sum 0 True; rank 6 (2n-4 = 6); rebuilt exactly True
+  S3 rounds counted along the chain: 2
+S4 square: share of each one-thumb disc inside ['24.8%', '24.9%', '25.1%', '24.8%']
+S4 star tips: ['8.5%', '8.4%', '8.4%', '8.5%', '8.3%']
+   star notches: ['44.1%', '44.0%', '43.9%', '44.0%', '44.1%']
+   star area 8.819; interior covered by the union of discs 100.00%; union outside the star 64.27 = 7.29 x the star
+S5 star: best single pivot sees 100.0% of the boundary (at (np.float64(-0.663), np.float64(-0.143)))
+S6 previous pivot in front exactly when x<0 (star, exact): True
+   star tips (front, on the edge, behind): [(9, 0, 0), (9, 0, 0), (9, 0, 0), (9, 0, 0), (9, 0, 0)]
+   star notches: [(3, 0, 6), (3, 0, 6), (3, 0, 6), (3, 0, 6), (3, 0, 6)]
+   triangle: [(2, 0, 0), (2, 0, 0), (2, 0, 0)]
+   square: [(2, 1, 0), (2, 1, 0), (2, 1, 0), (2, 1, 0)]
+   hexagon: [(3, 1, 1), (3, 1, 1), (3, 1, 1), (3, 1, 1), (3, 1, 1), (3, 1, 1)]
+   pentagram: [(4, 0, 0), (4, 0, 0), (4, 0, 0), (4, 0, 0), (4, 0, 0)]
+S7 needle w 1: tip pair [-1.00000000 : +1.00000000], slope -1.000000, x+1 = 0.00e+00
+S7 needle w 1/10: tip pair [-1.00000000 : +0.10000000], slope -0.100000, x+1 = 0.00e+00
+S7 needle w 1/100: tip pair [-1.00000000 : +0.01000000], slope -0.010000, x+1 = 0.00e+00
+S7 needle w 1/1000: tip pair [-1.00000000 : +0.00100000], slope -0.001000, x+1 = 0.00e+00
+   straight on: pair [1 : 0], slope 0; tally {'root': 0, 'trig': 0, 'limit': 0}
