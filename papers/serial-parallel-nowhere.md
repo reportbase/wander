@@ -7660,6 +7660,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   read; the sweep meets the next pivot at slope s, told back from that pivot as 1/s; the link is 1 and stays 1, the write;
   a shape is the chain, with a unit circle at each pivot; nothing in a finite chain is Ω. Tom's opening line, "the read is
   Omega and the write is 1/Omega", reads now as the limit's statement of it.
+  Then (Tom: "The write is the scale variant extent between the pivots."): **the write is the stretch between two
+  pivots, the thing with a size that scaling the world moves**; neither the landing nor the pivot. Closes that question.
+  It is R896's write (discrete, bounded, moved by scaling) and R1323's thumb, now placed: one write a link. The read
+  about it is unmoved (s from one end, 1/s from the other); the same stretch counted in itself is the 1. A note on the
+  word: R882 and R1038 keep bare "extent" for a distance in thumbs, which scaling does not move; here Tom says "scale
+  variant extent", the stretch itself, so in new writing say "the stretch between the pivots" or "the link" for the write.
+  Open: a test that could fail (a chain built from s, 1/s and thumb ratios alone, on irregular outlines).
 - **R1386** (2 Dec 2026; Tom: "1 2", to Claude's two offers after essay 36). (1) *Reads and Writes* §9 gains
   "Completions, in one account" at the head of the completions stretch, before WOS's passage: nine numbered points (a
   finite target a finite cycle; a completion what is neither read nor kept write; three kinds; a law in place of a limit;
