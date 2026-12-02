@@ -133,3 +133,35 @@ samples each at 10 kHz (60 s). Not committed. sha256:
   or a median d₀ below 10⁻³.
 - **Q4 (digits spent at the rule's rate).** The pooled slope of median t_p against log₂(D/d₀) is ln 2/λ̄_early within 30%.
 - **Q5 (a straight line).** The bins lie within 25% of that line over at least 2 bits.
+
+### Run 2 (2 December 2026; `runs/dpc/dpc2.py`, output `runs/dpc/dpc-run2.txt`)
+
+| | run 1 | run 2 | run 3 |
+| --- | --- | --- | --- |
+| max \|θ₁\|, first 10 s (30–40 s) | 0.66 (0.34) rad | 0.73 (0.28) rad | 0.51 (0.24) rad |
+| early: L_sat, L(0), median d₀ | 1.13, 0.09, 1.13 | 1.15, −0.16, 0.81 | 1.14, 0.19, 1.28 |
+| early span reaching L_sat − 1 | none (L(0.2) already past it) | 0.2–0.36 s, under 0.5 s | none |
+| middle: λ (/s) over 0.2–3 s | −0.03 | −0.04 | −0.03 |
+
+- **Q1 and Q2 killed:** no run has an early rate.
+- **Q3:** printed "killed" in every run, but my code counts a missing early rate as a kill, where the plan's rule makes it
+  void. Read correctly, Q3 is void.
+- **Q4 and Q5:** not reached.
+
+**Cause: the data set, which my plan did not check.**
+- The triple pendulum's releases are lower than the double's (the first arm at 0.5–0.73 rad).
+- In six coordinates, 10 s of record holds no near returns: the nearest analogues start about as far apart as random
+  pairs (L(0) is within 1.2 of L_sat, against the 1 the rule needs before it can fit anything).
+- The middle windows' analogues do not part at all (λ ≈ −0.03/s). That is what a regular swing gives, but by the plan it
+  cannot be counted.
+
+**Where DPC stands: untested, not refuted.** Neither of the deposit's free-swing sets can test essay 21 §9's reading:
+- the releases are low and fade within tens of seconds;
+- a single release has too few near returns for analogues.
+
+A test needs one of two things:
+- many releases from nearly the same start, so that twin runs replace analogues (the double pendulum videos of Asseman,
+  Kornuta and Ozcan 2018, from memory, unchecked);
+- or a long driven record that stays chaotic.
+
+Nothing goes into any paper.

@@ -1,0 +1,16 @@
+run 1: start 0.00 s; max|th1| first 10 s 0.66, 30-40 s 0.34 rad; pairs 1000, 1000
+   early: Lsat 1.13, span (0.2, 0.2), lambda None, (rise, rms t, rms ln t) None, median d0 1.1281
+   middle: Lsat 1.06, span (0.2, 3.0), lambda -0.028763269060532524, (np.float64(-0.12022785563735267), 0.022540446366259737, 0.023424217033973595), median d0 0.6437
+   early L at 0,.2,.5,1,1.5,2,3 s: [0.09, 0.19, 0.28, 0.25, 0.26, 0.28, 0.34]
+run 2: start 0.20 s; max|th1| first 10 s 0.73, 30-40 s 0.28 rad; pairs 1000, 1000
+   early: Lsat 1.15, span (0.2, 0.364), lambda None, (rise, rms t, rms ln t) None, median d0 0.8082
+   middle: Lsat 1.10, span (0.2, 3.0), lambda -0.04483609907497088, (np.float64(-0.12853046783908753), 0.008337249236779892, 0.012258194864919822), median d0 0.8851
+   early L at 0,.2,.5,1,1.5,2,3 s: [-0.16, 0.02, 0.21, 0.56, 0.76, 0.87, 0.99]
+run 3: start 0.00 s; max|th1| first 10 s 0.51, 30-40 s 0.24 rad; pairs 1000, 1000
+   early: Lsat 1.14, span (0.2, 0.2), lambda None, (rise, rms t, rms ln t) None, median d0 1.2765
+   middle: Lsat 1.06, span (0.2, 3.0), lambda -0.03448666870481715, (np.float64(-0.1316620567713313), 0.01897841965602073, 0.020593217695363052), median d0 0.6284
+   early L at 0,.2,.5,1,1.5,2,3 s: [0.19, 0.25, 0.36, 0.28, 0.33, 0.29, 0.35]
+
+Q1: KILLED
+Q2: KILLED (a run has no early rate)
+Q3 by run: ['killed', 'killed', 'killed'] -> KILLED
