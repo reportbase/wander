@@ -101,3 +101,35 @@ spread first. It is not a stretch of the rule. The late windows hang nearly stil
   only a factor of about 10 to 20.
 - Linear growth in t (a stretch) and in ln t (shear of a quasi-periodic swing) cannot be told apart over this range.
 - So these free swings neither show nor exclude chaos at the measured energies, and the rate is not read from them.
+
+### Run 2, planned (2 December 2026, before any triple-pendulum value is read)
+
+The double pendulum's releases were low and faded fast. The same deposit has three free swings of the triple pendulum,
+which is more sensitive. Only their names, shapes and sha256s have been read:
+`Datas/TriplePendulum/TripleDataFreeSwing_{1,2,3}_Dt_0_0001.mat` hold `Theta1–3`, `dTheta1–3` and `Time`, 600,001
+samples each at 10 kHz (60 s). Not committed. sha256:
+- 1: 23b0685bf768e766056ac71bad8b883383531322dad5f21f59a46d4517389f2a
+- 2: 4fd6d17dd230fa53aaefbad9ea4673ffcaef485f4e808a94cd0730ae0de2d437
+- 3: b510d44b33005dae3344cc672af06786802c615c026416258f87108c9d784cb8
+
+**Method (run 1's, with four changes):**
+1. **State and sampling.** Six coordinates, each over its window's RMS, taken every 10th sample (1 kHz).
+2. **Windows.** Early is the first 10 s after the first sample where |θ₁ − median| exceeds half its maximum. Middle is 30 to
+   40 s after that same sample.
+3. **Analogues.** Pairs with d₀ = 0 are dropped, since they are encoder steps and not states.
+4. **Rate.** The first 0.2 s, the analogues' jump, is skipped. Let L_sat be the mean ln distance of 20,000 random pairs
+   from the window. λ is the least-squares slope of L(t) from 0.2 s to the first time L reaches L_sat − 1 (or 3 s). The
+   span must be at least 0.5 s, or the window has no rate.
+5. **Stretch or shear.** Over the same span, L is also fitted against ln t. A stretch fits t better: lower RMS. Shear of a
+   quasi-periodic swing fits ln t better.
+6. **Digits.** D = exp(L_sat − 1). Pairs with d₀ < D/8 are kept, and t_p is the first time the distance passes D. Bins are
+   half a bit wide with at least 10 pairs each.
+
+**Predictions (Q1–Q5):**
+- **Q1 (a stretch).** In every run's early window, L rises by at least 1.5 over the span, and the fit in t has a lower RMS
+  than the fit in ln t.
+- **Q2 (one rate).** The three λ_early lie within a factor 1.5.
+- **Q3 (fading with the swing).** In every run, λ_middle < 0.5·λ_early. A run is void here if the middle window has no rate
+  or a median d₀ below 10⁻³.
+- **Q4 (digits spent at the rule's rate).** The pooled slope of median t_p against log₂(D/d₀) is ln 2/λ̄_early within 30%.
+- **Q5 (a straight line).** The bins lie within 25% of that line over at least 2 bits.
