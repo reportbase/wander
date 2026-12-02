@@ -1,0 +1,72 @@
+# DPC: chaos on a measured double pendulum
+
+*1 December 2026, SPN R1384. Tom: "Chaos", to Claude's proposal to take essay 21 §9's reading of chaos to data. The plan
+and its predictions are written and committed before any trajectory is read. Nothing above the "Runs" line is edited
+afterwards.*
+
+## The question
+
+Essay 21 §9 and R927 say that chaos's stretch belongs to the rule and its unpredictability to the record. The rule
+stretches nearby states apart at a rate λ that does not depend on how carefully anyone measures. A run spends the
+binary digits of its recorded start at λ/ln 2 a unit of time, so the horizon of prediction is the length of what was
+written divided by that rate. CXB (R928) found that this holds for chaos in general (Pesin), and that the cleaner
+picture, a chart in which the rule is one constant stretch, holds only for exceptional maps. All of that was exact
+arithmetic on maps. Here it meets a measured chaotic system.
+
+## Data
+
+- **Source:** Kaheman, Fasel, Bramburger, Strom, Kutz and Brunton 2022, *The Experimental Multi-Arm Pendulum on a Cart*
+  (Zenodo 6633719, DOI 10.5281/zenodo.6633719; arXiv:2205.06231), CC BY 4.0. These are the same deposit and encoders as
+  PDM run 2.
+- **Files:** `Datas/DoublePendulum/DoubleDataFreeSwing_{1,2,3,4}_Dt_0_001.mat`, four free swings of the double pendulum
+  with the cart held still. Each file holds `Time`, `Theta1`, `Theta2`, `dTheta1`, `dTheta2` and `dt`, sampled at 1 kHz,
+  with 170,834, 182,529, 150,020 and 208,921 samples (150 to 209 s). Not committed. sha256:
+  - 1: 2af828048debc0ec33dcd9f46538b747a72a7bfaa3b333852cc474db5ada7633
+  - 2: b0f94afdc6f1bb20285ca9fd416ddb249521ac678ac84f45c0881f4d9dcb8ff2
+  - 3: 8e8369479e135b8bbd3fc292b051b314eec61e1ac98dc56cb871ceb8299978eb
+  - 4: 2876a0d76708725723bf382dce3e42a1c37327d88775671abb6c9ebd448c77c6
+- **What has been seen before this plan:** the folder's DataExplanation.md, the variable names and the array lengths. No
+  value of any array has been read.
+
+## Known beforehand
+
+- The double pendulum is a standard chaotic system at large energy and quasi-periodic at small swings (Shinbrot et al.
+  1992 measured its sensitivity on a real one). These are from memory and unchecked.
+- Measured systems have no repeated start, so λ is read from analogues: pairs of moments in one run whose states happen
+  to lie close, followed forward (Lorenz 1969's analogues; Rosenstein, Collins and De Luca 1993; Kantz 1994). The method
+  below is theirs.
+- A free swing loses energy to friction, so the chaos is early in each run and the late swing is small.
+- λ in reciprocal seconds is an amount in the observer's ticks (a write, by R649). The stretch per tick is the rule's,
+  and changing the angle's unit cannot move it: that holds by construction (a ratio of distances), so it is stated, not
+  tested.
+
+## Method (fixed now)
+
+1. **State.** x(t) = (θ₁, θ₂, ω₁, ω₂), each coordinate divided by its own root-mean-square over the window, so that no
+   coordinate's unit weighs more than another's. The angles are unwrapped as given.
+2. **Windows.** For each run, "early" is the first 20 s after the first sample whose |θ₁| exceeds half its run maximum.
+   "Late" is the last 20 s of the run.
+3. **Analogues.** Every 10th sample of a window is a reference. Its partner is the nearest state, in the same window,
+   that is more than 2 s away in time and has at least 3 s of record after it. The pair is followed for k = 0 … 3 s.
+4. **Rate.** L(k) is the mean over references of ln |x(i + k) − x(j + k)|. λ is the slope of L(k) fitted by least
+   squares over the longest run of k on which L rises with local slope ≥ 0.5 of its maximum, which must start within
+   the first 0.3 s.
+5. **Digits.** For each early pair with d₀ = |x(i) − x(j)| below 0.05, record the first time t_p at which the distance
+   passes D = 0.5. Bin the pairs by log₂(D/d₀) into half-bit bins with at least 20 pairs each. Fit the bins' medians of
+   t_p against log₂(D/d₀) by least squares. The slope is the seconds a bit costs; the prediction is ln 2/λ.
+
+## Predictions (P1–P5)
+
+- **P1 (a stretch).** In every run's early window, L(k) rises linearly by at least 2 (a factor e² ≈ 7.4 in distance)
+  before it levels off, and λ_early > 0.
+- **P2 (one rate).** The four λ_early agree within a factor 1.5 (max/min ≤ 1.5).
+- **P3 (none when small).** In every run, λ_late < 0.25·λ_early.
+- **P4 (digits spent at the rule's rate).** The slope of t_p against log₂(D/d₀) is ln 2/λ_early within 30%, pooled over
+  the four runs, with λ_early the pooled mean.
+- **P5 (a straight line).** In that fit, the bins' medians lie within 25% of the line in every bin, over at least 3 bits
+  of starting closeness.
+
+A kill is reported with its cause, as mine (method, set-up, bound) or the data's. Run 2, if needed, gets new
+predictions.
+
+## Runs
