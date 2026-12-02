@@ -874,6 +874,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
   genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. R1377 (Tom:
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
+  R1390 (2 Dec; Tom: "each pivot is the next corner"; "the interior of the shape is the near field. The exterior of the
+  shape is the far field."; "Yes, add both and merge"): **each pivot is the next corner (one thumb out; picked in
+  observation, given in a shape, the criterion open); a shape's interior is the near field, its exterior the far field,
+  the outline the corner all the way round.** CHN's read restated: aimed at the next pivot, the previous at −1/z, the
+  run unchanged. *Reads and Writes* §9, points 9–10. **For new writing: aim each pivot's read at the next pivot.**
   R1389 (2 Dec; Tom: "Yes, add it to the paper and merge"): **a shape is a chain of pivots, with a unit circle at each**:
   the sweep from a pivot the read, the stretch to the next pivot the write (scale-variant; 1 in itself, never multiplied),
   every link told by s and 1/s with Ω the limit, each pivot the next Cauchy heat; the one-pivot round the special case.
