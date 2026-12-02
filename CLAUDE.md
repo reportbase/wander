@@ -874,6 +874,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
   genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. R1377 (Tom:
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
+  R1391 (2 Dec; Tom: "Update the essays and demos"): R1387–R1390 and CHN in essay 35 §8 ("A shape as a chain of
+  needles", dividers stepped along a coastline) and §10, essays 26 §7 and 1, README row 35 and its `essays.html` card, a
+  note on `two-points.html` and its `demos.html` card; no new claim, no script changed.
   R1390 (2 Dec; Tom: "each pivot is the next corner"; "the interior of the shape is the near field. The exterior of the
   shape is the far field."; "Yes, add both and merge"): **each pivot is the next corner (one thumb out; picked in
   observation, given in a shape, the criterion open); a shape's interior is the near field, its exterior the far field,

@@ -182,6 +182,38 @@ land alike. Keep the landings in between and each round comes back. A turn of th
 family; a round that adds an amount instead, a Gaussian step, breaks it. And it never closes: the heights only add, so
 the landings drift from the start, the share within one round's height falling as (2/π)·atan(1/n).
 
+**A shape as a chain of needles.** One more way, and it changes where the unit circle sits (Tom, R1387–R1390; *Reads and
+Writes* §9). Stop thinking of the round and think of an irregular shape, a coastline. A draughtsman does not draw it
+with one needle; they step a pair of dividers along it. Put the needle on a point of the outline, swing, and where the
+pencil meets the outline again, put the needle down there. Then swing again.
+- **The swing is the read.** It is continuous, it has a face, and scaling the drawing moves nothing in it.
+- **The stretch from one needle to the next is the write.** It has a size, so scaling moves it. In itself it is 1, the
+  faceless 1 of §2, now one for each link. Nothing multiplies it by Ω and then by 1/Ω; those two say where the next
+  needle is, as limits. Every link is told by a slope and its reciprocal, s and 1/s.
+- **Each needle is the next heat.** The same law of directions is set down again at every needle, so the unit circle is
+  at each needle, not round the whole shape. The compass's circle of §1 is the special case of one needle.
+- **Each needle is the next corner.** It is one thumb out from the last. In observation the next point is picked (the
+  thumb held out); in a given shape it falls by some other rule, and which rule is open.
+- **Inside and outside.** The shape's interior is the near field, its exterior the far field, and the outline is the
+  corner all the way round.
+
+Swing, set down, swing: this is the read–write cycle, drawn as a shape. Whether the result is continuous or discrete
+still depends on the way it is held (§9).
+
+It was put to exact arithmetic (CHN), with one definition that is Claude's and not Tom's: the read at a needle is the
+next link taken in terms of the link just walked, a pair of whole numbers. Nothing was killed.
+- A polygon of n corners is 2n − 4 such numbers, all fractions, and from them the outline is rebuilt exactly.
+- They do not move when the shape is moved, turned or scaled. Its size is in the links, never in the reads.
+- Walked the other way, each read is the reciprocal pair.
+- Regular polygons force a square root at every needle, except the square.
+- From the best single needle 72% of a letter U is seen, and 38% of a spiral. The chain holds all of both.
+- A misread link shows as a gap when the chain comes round, but the gap does not say which link.
+- On a curve the numbers are approached as the steps shrink, never reached.
+
+Two cautions. Several of these checks are identities, true by how the chain is built, so they show the account is
+consistent, not that it is right. And the chain is the cycle of the paragraph above, so it stands where that stands: a
+way of synthesis and the central hypothesis, not a result.
+
 ## 9. Continuous or discrete, by the way it is held
 
 Is the universe continuous or discrete? The question is about the whole, and the whole is a synthesis, so the answer
@@ -205,6 +237,8 @@ The compass makes the whole of this essay visible.
 - The same spread draws only the round, arc after arc. A shape that is not round takes the spread changed, which the
   needle cannot see, so it takes another needle, and the baseline between the needles is the new thumb.
 - A fold takes needles inside it; from outside, only the convex hull.
+- An irregular shape is a chain of needles, a unit circle at each: the swing the read, the stretch to the next needle
+  the write, the interior the near field and the exterior the far.
 - Touching is a sum on one line; the round is squares of one thumb's legs.
 - The circle drawn whole is a synthesis, held on the page. A sweep becomes a larger shape in several ways (facings
   joined, new needles, silhouettes, a count), each adding one thing. Continuous or discrete depends on the way.
