@@ -7614,6 +7614,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1414** (2 Dec 2026; Tom: "Parallax is the change of the pivot", then "Add it"): **the same pivot with a new trace is a
+  sweep; a new pivot is parallax** (R1324, R1392). Claude's reading, not ruled: a sweep gives turns, nothing placed; a
+  moved pivot is a step, a count of thumbs, a write, and the two reads across the link place a thing (B/d = 1/s₁ + 1/s₂);
+  two pivots read at once are the change held together, nothing kept (R895). *Reads and Writes* §9, closing "A room
+  swept from one place".
+- **R1413** (2 Dec 2026; Tom: "When you sweep the room you focus on various things in the room, that is each pivot,
+  creating an irregular path or shape, closure is not needed"; then, to Claude's distinction between a new pick from one
+  place and a new place stood at, "Yes, the pivot is where your standing, your tracing with the same pivot"): **the pivot
+  is where the observer stands; sweeping a room is tracing with the same pivot**, each focus a new trace (R1328), a new
+  zero (R327), the stage recentred (R1167); the foci an irregular open path that need not close. Claude's readings, not
+  ruled: a chain of traces in turns, no lengths (a new pivot a step, parallax); closure not needed (R837; CHN), but an
+  open path has no check on a misread leg (R321); in space the frame comes back rolled without closing (TWG, BRL),
+  scanpaths and Donders' and Listing's laws the classical neighbours (from memory, unchecked). *Reads and Writes* §9,
+  "A room swept from one place", after "A shape rolling".
 - **R1412** (2 Dec 2026; Tom: "Add it"): RLL stage 1 in *Reads and Writes* §9, "A shape rolling", after "Classical
   neighbours of the chain": the ground selects the next pivot (the hull's next corner; for a roll only), the roll reads
   the hull alone, the turns the hull's pairs with no silent case, the travel the write, one arc a contact; measured
