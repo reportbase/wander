@@ -874,6 +874,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the product (moved by it) elliptic lengths, the lemniscate's Γ(¼)²/√π; only the read's rule keeps the length element
   genus 0. The curves' own genus (ellipse, lemniscate rational) and the areas (πab, 2) do not follow the line. R1377 (Tom:
   "add it and merge"): in *Reads and Writes* §9 after "What one read holds".
+  R1396 (2 Dec; Tom: "Update §0 and the abstract with the chain of pivots"): *Reads and Writes*' abstract ("A shape is
+  a chain of pivots, with a unit circle at each") and §0 step 16 "The next pivot: a chain" (the picked point taken in its
+  turn), with sentences in steps 8 and 15; R1389's "not done" closed. No new claim.
   R1395 (2 Dec; Tom: "Update the demos with the physics changes"): R1394 in the "In physics" notes of `one-read.html`,
   `parallax.html`, `ladder.html` and their `demos.html` cards; visible wording only.
   R1394 (2 Dec; Tom: "Update the physics paper"): R1387–R1392 in *Reads and Writes in Physics*, its head, §1.1 (a

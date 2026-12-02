@@ -178,13 +178,26 @@ pointing, come the walk per pointing 1/(1 + s²) (the Cauchy), its corner and ex
 total Ω and its joins into the semicircle, circle and sphere, and calculus's two halves (§0 walks through it in order;
 §3, "The Cauchy, by the two points"; §9). What the pick and the turn give is the stage; the paint is the world's.
 
+**A shape is a chain of pivots, with a unit circle at each** (Tom, R1387–R1390). The two points are one link, and a
+shape is many. The sweep from a pivot is the read: continuous, with a face, unmoved by scaling. It ends on the next
+pivot, and the stretch between the two is the write: it has a size, so scaling moves it, and in itself it is 1. Every
+link is told by a slope and its reciprocal, s and 1/s, with Ω only the limit; nothing multiplies the 1 by Ω and then by
+1/Ω. The picked point then becomes the point taken, and the same law of directions is set down again there: each pivot
+is the next heat and the next corner. So the unit circle is at each pivot, not round the whole shape; the one-pivot
+round is the special case. A shape's interior is the near field, its exterior the far field, and its outline the corner
+all the way round. This is the read–write cycle of the central hypothesis drawn as a shape, and parallax is its
+smallest case, two pivots and one link (§0, step 16; §9, "A shape is a chain of pivots"). In exact arithmetic a polygon
+of n corners is 2n − 4 fractions, unmoved by place, facing and size, and rebuilt exactly from them (CHN; several of its
+checks are identities).
+
 ## 0. The geometry of one point taken and one point picked
 
 Everything this paper calls the read's geometry is built from two acts: take any point, and from it pick another
 (Tom, R1157). This section walks through it in order, each step from the ones before, in the single vantage's own words
 (the pivot and the trace, pointing and walking, slopes), with no angle, no trigonometric function, no circle drawn and
 no unit. Each step names where the rest of the paper takes it up, and each claim is checked exactly in GEN
-(`plans/gen-plan.md`, G1–G13).
+(`plans/gen-plan.md`, G1–G13). Steps 1 to 15 are one pivot and one pick, a single link; step 16 takes the picked point
+as the next pivot, which is how a shape that is not round is built (checked in CHN, `plans/chn-plan.md`).
 
 **1. One point taken.** Take any point. It is the *pivot*, the standpoint, and it never moves. By itself it already has
 every direction from it and the heat on them (§3), but nothing near or far, and no length.
@@ -245,7 +258,8 @@ s·ds/(1 + s²), which never closes, so the heat has a median and no mean (§3; 
 and no rational step reaches it: of all rational half-slopes only 0 and 1 ever come back home (G8). Divided by it, the
 heat becomes the law (1/Ω)·1/(1 + s²), totalling 1. So the trace is Ω, the pivot 1/Ω, and they multiply to 1 (§9, "The
 two points: Ω and 1/Ω"). That the product is 1 is arithmetic; that Ω and 1/Ω sit at the two points, one walking and one
-pointing, is the paper's reading. Ω is a limit, a count of the walk never finished.
+pointing, is the paper's reading. Ω is a limit, a count of the walk never finished. Nothing performs the
+multiplication: the thumb is 1 in itself, and Ω and 1/Ω say how the sweep stands to it (R1389).
 
 **9. Turns compose.** One turn after another composes by s ⊕ a = (s + a)/(1 − sa), in fractions and exactly; the
 composed shares again square to 1, and the walk ds/(1 + s²) is the one weight composition leaves alone (G4, G5; §9,
@@ -284,9 +298,36 @@ derivative. The trace carries the total, Ω: the integral, the completion. The t
 theorem (§1, R1113).
 
 **15. Extents, and the first write.** A turn carries the trace through a chord; the pivot goes nowhere. Two looks, one
-kept, give a second extent, measured in thumbs: parallax (Tom, R1123, R1129; EYE). A count of thumbs, or one amount
+kept, give a second extent, measured in thumbs: parallax (Tom, R1123, R1129; EYE), the smallest chain of step 16, a
+read, a link and a read (`papers/parallax.md` §5¾). A count of thumbs, or one amount
 carried in, turns that extent into a size. That is where the geometry hands over to physics, and physics hands back by
 giving the next point to pick (Tom, R1127, R1128; §6, §7).
+
+**16. The next pivot: a chain.** Take the picked point as the next point taken, and pick again from it (Tom,
+R1387–R1390). Steps 1 to 15 then happen again there, whole: the same heat, corner, exchange and horizon, set down at a
+new place. Repeated, this is a chain of pivots, and a shape is such a chain.
+- *The sweep is the read, the link the write.* The sweep from a pivot is continuous, has a face, and is unmoved by
+  scaling. It ends on the next pivot. The stretch between the two pivots, step 2's thumb, has a size and no face; it is
+  the write, one for each link, and each is 1 in itself.
+- *s and 1/s for every link, Ω the limit.* A link read from its near end is s, from its far end 1/s. Ω and 1/Ω are
+  where those run to; they are never multiplied through the 1.
+- *Each pivot is the next heat and the next corner.* The picked point is one thumb off, the corner (step 10), so the
+  next pivot is the corner of the last. In observation it is picked; in a given shape it falls by some other rule, and
+  which rule is open.
+- *The unit circle is at each pivot, not round the whole shape.* Steps 4 and 11's round, one pivot with its facings
+  joined, is the special case of a chain of one. A shape that is not round is not one circle perturbed (§9's
+  perturbation is a single link changed); it is many pivots, each with its own.
+- *Inside and outside.* For a closed chain the interior is the near field and the exterior the far field, the outline
+  the corner all the way round: step 10's split, carried along the chain.
+- *What it is.* Read, write, read, write: the read–write cycle, drawn as a shape (the central hypothesis, not a
+  result). Whether the whole is continuous or discrete depends on the way it is held (§9).
+
+Checked exactly (CHN), with the read at a pivot defined as the next link in terms of the link just walked, a
+definition that is Claude's: every such read is a pair of fractions; n pivots are 2n − 4 numbers, unmoved by the
+shape's place, facing and size; the outline is rebuilt exactly from them; walked the other way each read is the
+reciprocal pair; one pivot sees 72% of a letter U and 38% of a spiral where the chain holds all of both; a misread
+link shows as a gap when the chain closes without saying which link; on a curve the numbers are approached and never
+reached. Several of these checks are identities, true by how the chain is built (§9, "A shape is a chain of pivots").
 
 **One derivation, and why it is this one.** Picking sets the hypotenuse (Tom, R1170). Laying the thumb along a leg
 instead (R1161, withdrawn) made every reading a leg and left the root in the hypotenuse: cleaner arithmetic, but not
@@ -302,14 +343,15 @@ the radius of the sphere about the pivot through the picked point. In the single
 the pivot, one thumb for every pick, and a writer drawing them all sees a sphere of radius 1 (Tom, R1170: "the
 hypotenuse or radius").
 
-**What the pick does not give.** It gives no size for anything met (V*), no paint, no position, and no value of Ω. The
+**What the pick does not give.** It gives no size for anything met (V*), no paint, no position, and no value of Ω. Nor
+does it say where the next pivot falls on a given shape (step 16). The
 pick and the turn make the stage, the same for every world (R1107); what lands on it, and how big it is, is the world's
 (R1119).
 
 **Classical, and the paper's.** Each formula above is classical: Pythagoras, d(arctan s)/ds = 1/(1 + s²), tangent
 addition, w(s) = (1 + is)/(1 − is), the Cauchy's median, Girard's octant, the fundamental theorem. What is the paper's is
 the reading: that all of them follow, in this order, from one point taken and one point picked from it, one at 1/Ω and
-one at Ω. It is a compact generative reading of familiar mathematics, not a proof that geometry needs no prior
+one at Ω, and that a shape is that pair repeated, the picked point taken in its turn. It is a compact generative reading of familiar mathematics, not a proof that geometry needs no prior
 structure: what it rests on is a length assigned to the pick, legs of equal extent, and a turn that is a rigid motion
 and returns (steps 2–4). No circle is drawn, no angle is used, and no V or unit enters.
 
