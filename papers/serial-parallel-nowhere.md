@@ -7614,6 +7614,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1435** (3 Dec 2026; a review pasted by Tom, `plans/rw-review-6.md`, then "proceed with your recommendations"): **a place
+  with no facing that takes in every direction summed is a *take*, not a read** (R1318's and R1345's "faceless read"
+  withdrawn as a name: it fails every test of D2, D5, D6); R1317 reads "no write without a read or a take", R1313's "no
+  read anywhere" no look anywhere. The hypothesis's failure clause cannot fail for a take (its focus its place); spontaneous
+  decay the first clause's test case; RWC's kick and drift the separable case. A facing is a quarter turn, s and 1/s its
+  two halves (after R1114). CHN's ratio holds a read (the turn's direction) and an extent (the links' length ratio); the
+  half-slope's viewpoint needs the next link's length, the DHV's account. "A discrete thing has a size" narrowed to writes
+  with an extent. *Reads and Writes* only; Claude's choices, Tom's to overturn.
 - **R1434** (3 Dec 2026; Tom: "1 2 then 5"): COA (`plans/coa-plan.md` + `runs/coa/`), R1427 and R1431 on sixteen
   Natural Earth islands at 1:110m, 1:50m and 1:10m, predictions committed before the data. One pivot sees less of a finer
   coast (D1, 16 of 16; medians 0.93, 0.68, 0.51) and more pivots are needed to see it (D2, medians 2, 7, 31); placing
