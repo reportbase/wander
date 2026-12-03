@@ -268,6 +268,23 @@ of the outline may be hidden by the part in front, and even in plain view a need
 since from one needle every star-shaped outline reads alike. So the chain is built link by link and never closes
 exactly. From no standpoint the same shape is a list of positions in one frame, every needle known at once.
 
+A football field shows the same thing in a straight line (Tom, R1436: "It's like football chains for first downs").
+Claude's reading, not ruled:
+- **The chain is one length, carried along.** Ten yards, never changed, as the thumb never changes. A drive is a chain
+  of links, and where the next one starts is not known until the play is run: the needles ahead are unread.
+- **Planting the stakes is the write.** At each first down the rear stake is set at the new spot, a mark everyone on
+  the field can meet: a new needle, parallax and not a new arc.
+- **The question is order, not amount.** Short of the stake, or past it? Nobody reports 9.7 yards. Order is what a read
+  gives free, and stretching the field would not change it.
+- **The chain comes out only when it is close.** Most first downs are called from where the officials stand. Only when
+  the ball sits near the stake, where that cannot decide it, is the counted length brought out: reading settles most
+  things, and a write settles what reading cannot.
+- **The yard lines are the blueprint**, the number line painted beforehand. The chain is used anyway, because a carried
+  length is checked on the spot.
+
+Where the picture stops: the chain runs straight and never turns. It is the even stride, not the turning chain of an
+irregular outline, which is like a drive where each series could also turn the field.
+
 ## 9. Continuous or discrete, by the way it is held
 
 Is the universe continuous or discrete? The question is about the whole, and the whole is a synthesis, so the answer

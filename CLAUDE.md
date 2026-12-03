@@ -900,6 +900,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1436 (Tom: "It's like football chains for first downs", "Ok"): the chain crew in essay 35 §8 as the chain of pivots
+  in a straight line (one length carried, the stake a write, "short or past" an order, the chain out only when close,
+  the yard lines the blueprint); Claude's reading, not ruled, no new claim.
   R1435 (Tom: "proceed with your recommendations", to review 6, `plans/rw-review-6.md`): **a pull, or any place with no
   facing summing every direction, is a *take*, not a read** (R1318, R1345, R1418's "faceless read" withdrawn as a name);
   R1317 "no write without a read or a take"; a facing a quarter turn, s and 1/s its two halves (R1106's labels narrowed);

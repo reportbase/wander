@@ -7622,6 +7622,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   two halves (after R1114). CHN's ratio holds a read (the turn's direction) and an extent (the links' length ratio); the
   half-slope's viewpoint needs the next link's length, the DHV's account. "A discrete thing has a size" narrowed to writes
   with an extent. *Reads and Writes* only; Claude's choices, Tom's to overturn.
+- **R1436** (3 Dec 2026; Tom, of COA and the chain of pivots: "It's like football chains for first downs", then "Ok"):
+  the chain crew as a picture of the chain of pivots in a straight line, in essay 35 §8. Claude's reading, not ruled: one
+  length carried (the thumb); the stake planted the write, a new pivot (parallax); "short or past" an order, a read's;
+  the chain brought out only when close, reading settling most and a write the rest; the yard lines the blueprint. It
+  stops where the chain stops turning: the even stride, not an irregular outline. No new claim.
 - **R1434** (3 Dec 2026; Tom: "1 2 then 5"): COA (`plans/coa-plan.md` + `runs/coa/`), R1427 and R1431 on sixteen
   Natural Earth islands at 1:110m, 1:50m and 1:10m, predictions committed before the data. One pivot sees less of a finer
   coast (D1, 16 of 16; medians 0.93, 0.68, 0.51) and more pivots are needed to see it (D2, medians 2, 7, 31); placing
