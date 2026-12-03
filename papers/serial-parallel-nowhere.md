@@ -7627,6 +7627,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   length carried (the thumb); the stake planted the write, a new pivot (parallax); "short or past" an order, a read's;
   the chain brought out only when close, reading settling most and a write the rest; the yard lines the blueprint. It
   stops where the chain stops turning: the even stride, not an irregular outline. No new claim.
+- **R1438** (3 Dec 2026; Tom: "I've figured out the why of shv, not just the what", a note "SHV and DHV: Real-Time
+  Response and Historical Integration", then, of Claude's sharpening, "I agree … It identifies the missing explanatory
+  link"): **the SHV is present, the DHV historical; the median is what one moment can compute, the mean what a history
+  can carry.** One read holds the hemisphere at once, so its median (the corner) needs no unit and no past; a record
+  carries amounts, and a running mean's sufficient summary is a sum and a count, where an exact median needs richer
+  information about the past distribution (Tom's qualification: incremental medians exist, so not "the whole history";
+  Munro and Paterson 1980 cited from memory). Under R1239's simplification and correctness, not replacing it; extends
+  R1049. Read and write stay geometric and operational (no agency, R1065, R1346); the interacting-signals discussion is
+  motivation, not evidence (R1355); the aim explanatory compression, not universal uniformity. A test proposed, not
+  run: predict median-like or mean-like behaviour from a process's structure before looking. *Reads and Writes* §1
+  "Why the read, deeper: the present and the past".
 - **R1437** (3 Dec 2026; Tom: "What about needle point sewing", then "Add it"): needlepoint in essay 35 §8 after the
   chains. Claude's reading, not ruled: the canvas a frame given beforehand (the DHV's positions, R1428), the stitches a
   chain of links each a direction and a count of holes (rational slopes, no trig), the chart unmoved by the canvas's

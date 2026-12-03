@@ -138,6 +138,25 @@ of observing: a read gives a standpoint only what a standpoint has, one hemisphe
 that hands an observer both hemispheres hands it what no standpoint holds. The DHV's results are not wrong; they are a
 synthesis's, and a read's are a standpoint's.
 
+**Why the read, deeper: the present and the past** (R1438; Tom: "I've figured out the why of shv, not just the what",
+and, of Claude's sharpening, "It identifies the missing explanatory link"). Under simplification and correctness sits
+one asymmetry. A read is present: it holds the whole hemisphere of directions at one moment, and needs nothing from the
+past to do what it does. The DHV is historical: any DHV held is a record of writes already made (R1049), and the record
+exists only because they were. The two statistics follow from that, not merely accompany it. **The median is what one
+moment can compute; the mean is what a history can carry.** One read has every direction together, so its heat's
+median (the corner) is there at once, with no unit and no stored past (Theorem 6, §3). A record carries amounts, and
+a running mean has the most compact summary a history can keep, a sum and a count; an exact median over a history can
+be kept up step by step, but only with something richer than any fixed pair of numbers, information about the
+distribution of what was kept, generally growing with the history (Munro and Paterson 1980, on one-pass selection;
+cited from memory, to check). So the median is the SHV's because it is present-tense, and the mean the DHV's because it
+is carried. *Read* and *write* stay geometric and operational words here: nothing in this responds, chooses or is
+aware (R1065, R1346). The aim is explanatory compression, not universal uniformity: a few principles that organize many
+systems, each system keeping its own mechanism, and no system required to compute a median or a mean literally. Where
+many signals act together on a real process, the principle is offered as what to investigate, not as evidence for any
+distribution. Its test is a prediction committed first: from a process's temporal and informational structure (acting
+on what is present, or on an accumulated record), say beforehand whether it should behave median-like or mean-like,
+then compare with what it does. Not yet run.
+
 **The stage is always the same.** The Cauchy relation space is the same for every shape. Whatever is met, a wall, a
 row of trees, a moon, a room or nothing at all, and at whatever size or distance, the read's directions are laid by one
 uniform turn with one heat, its corner at s = 1 and its exchange s ↔ 1/s; the shape changes only the paint and where it
