@@ -7614,6 +7614,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1428** (3 Dec 2026; Tom: "how does DHV draw an irregular polygon?", then "add it"): **the DHV holds any shape whole,
+  as positions in one frame, and closes it exactly; its regularity is the frame, not the shape's sides.** The positions
+  come from the SHV's chain (read, move, read) completed and plotted, a synthesis (R1314); the circle the one shape
+  needing no frame. Refines R1427's "the regular shape is the DHV's" (now "the DHV holds any shape whole"). *Reads and
+  Writes* §9 after R1427's passage.
 - **R1427** (3 Dec 2026; Tom: "seems to me that irregular shapes are the best way to conceptualize this."; "and the
   contrast between irregular shapes and circles. SHV is irregular, DHV is regular."; "add it"): **the SHV is irregular,
   the DHV regular.** A shape's irregularity is what a read cannot see and a write reveals (one pivot reads every

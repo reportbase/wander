@@ -3256,8 +3256,19 @@ it"). The irregularity of a shape is exactly what a read cannot see and a write 
 star-shaped outline reads alike (PTB: the pairs the same for every star-shaped perturbation, the reaches carrying it,
 R1331), and only a moved pivot, its move the scale (R1426), tells them apart. The circle is the one shape that needs no
 write: every reach the thumb, nothing to place. So the SHV meets the irregular, built pivot by pivot and never closed
-(CHN, RWC's precession, the relay's sums), while the regular shape, held whole, is the DHV's (R643, R717, R1289). The
-SHV's stage stays regular, the same at every look (R1107); what is irregular is the paint and the path.
+(CHN, RWC's precession, the relay's sums), while the DHV holds any shape whole (R643, R717, R1289). The SHV's stage stays
+regular, the same at every look (R1107); what is irregular is the paint and the path.
+
+*How the DHV draws an irregular polygon* (R1428; Tom: "how does DHV draw an irregular polygon?", then "add it"). As a
+blueprint does: every vertex a position in one frame, x and y as amounts from a shared origin, held at once and joined in
+order; no pivot, no move, no parallax, a lumpy outline as easily as an even one. Its regularity is the frame, not the
+shape's sides: whatever the outline, it closes exactly, the edges summing to zero and the exterior turns to one whole
+turn, where a chain from a standpoint closes only if every link is read right, a misread a gap. The positions no
+standpoint reads (steps, never positions, R842); they come from the SHV's chain, read, move, read round the outline, the
+moves the scale, laid down in one frame: a traverse completed and plotted, the DHV a synthesis of reads (R1314). The
+circle is the one shape needing no frame and no list, one length turned. So the contrast is not irregular against
+regular shapes: from a standpoint every shape but the circle is built by moves and never closes exactly; in the DHV
+every shape is held whole in one frame and closes exactly.
 
 *An irregular polygon is built by parallax too* (R1423; Tom: "The irregular polygons also use paralax of they reset the
 pivot"; "Add it"). One pivot describes, in directions, only what is star-shaped from it (R1331). A regular polygon has
