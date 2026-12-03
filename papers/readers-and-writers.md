@@ -187,6 +187,16 @@ smallest case, two pivots and one link (§0, step 16; §9, "A shape is a chain o
 of n corners is 2n − 4 fractions, unmoved by place, facing and size, and rebuilt exactly from them (CHN; several of its
 checks are identities).
 
+**An irregular shape, drawn from one standpoint and from none** (Tom, R1431). From a standpoint (the SHV) an irregular
+shape is drawn forward, one pivot at a time: the read from the pivot reached finds the next, and nothing past it has been
+read. What limits it is not the hemisphere behind but the pivots ahead. The next turn of the outline may be hidden by
+the part in front, and even in plain view a read from here has not read several pivots ahead: from one pivot every
+star-shaped outline reads alike, the reaches unread (R1331). So the chain is built link by link, the next pivot found
+only on reaching it, and it never closes exactly (a misread link a gap). From no standpoint (the DHV) the same shape is
+held whole: every vertex a position in one frame, every pivot known at once, the outline closing exactly; those
+positions are the chain completed and plotted, a synthesis of reads (R1428). The circle needs neither: one length
+turned, nothing ahead to find (R1427).
+
 ## 0. The geometry of one point taken and one point picked
 
 Everything this paper calls the read's geometry is built from two acts: take any point, and from it pick another
@@ -3255,7 +3265,7 @@ conceptualize this."; "and the contrast between irregular shapes and circles. SH
 it"). The irregularity of a shape is exactly what a read cannot see and a write reveals: from one pivot every
 star-shaped outline reads alike (PTB: the pairs the same for every star-shaped perturbation, the reaches carrying it,
 R1331), and only a moved pivot, its move the scale (R1426), tells them apart. The circle is the one shape that needs no
-write: every reach the thumb, nothing to place. So the SHV meets the irregular, built pivot by pivot and never closed
+write: every reach the thumb, nothing to place. So the SHV meets the irregular, built pivot by pivot and never closed, the pivots ahead unread (R1431)
 (CHN, RWC's precession, the relay's sums), while the DHV holds any shape whole (R643, R717, R1289). The SHV's stage stays
 regular, the same at every look (R1107); what is irregular is the paint and the path.
 
