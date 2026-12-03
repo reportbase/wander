@@ -250,6 +250,18 @@ is parallax, the step between them a write whose two reads place a thing. Claude
 two sentences: an open path gives up the check a loop would give on a misread arc, and in space it comes back with the
 frame rolled though it never closed.
 
+And six more on 3 December (R1423–R1428; *Reads and Writes* §9). **The write is the needle's move, and its size is the
+scale** (R1426): a read has no scale, a write is anything with a size, and parallax is the needle changing place, so
+read, write, read is parallax, the distance counted in moves (B/d = 1/s₁ + 1/s₂); with the needle fixed, a change of
+focus is a new arc and gives no scale. **The irregularity of a shape is exactly what a read cannot see and a write
+reveals** (R1427): from one needle every star-shaped outline reads alike, and only a moved needle tells them apart; the
+circle is the one shape that needs no write. So an irregular polygon needs its needle reset, each reset parallax
+(R1423), while a regular one can be drawn from its centre. From no standpoint the contrast is not irregular against
+regular (R1428): the DHV holds any shape whole, as positions in one frame, and closes it exactly; its regularity is the
+frame, not the shape's sides, and its positions are the needle's chain completed and plotted. The cycle itself reads in
+two steps, each read faced and now, each write faceless and kept (R1424–R1425); on the stage it collapses to one read
+(the relay's heights add), in the play it does not close (RWC's precession).
+
 ## 9. Continuous or discrete, by the way it is held
 
 Is the universe continuous or discrete? The question is about the whole, and the whole is a synthesis, so the answer

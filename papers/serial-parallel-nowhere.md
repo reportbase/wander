@@ -7614,6 +7614,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1429** (3 Dec 2026; Tom: "update the essays and demos and merge"): R1423–R1428 in essays 35 §8, 26 §7 and 6 §4, README
+  row 35 and its `essays.html` card, notes on `two-points.html` and `parallax.html` and their `demos.html` cards; no new
+  claim, no script changed, no eyes in the wording.
 - **R1428** (3 Dec 2026; Tom: "how does DHV draw an irregular polygon?", then "add it"): **the DHV holds any shape whole,
   as positions in one frame, and closes it exactly; its regularity is the frame, not the shape's sides.** The positions
   come from the SHV's chain (read, move, read) completed and plotted, a synthesis (R1314); the circle the one shape
