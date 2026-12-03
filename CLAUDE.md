@@ -900,6 +900,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1429 (Tom: "update the essays and demos and merge"): R1423–R1428 in essays 35 §8, 26 §7 and 6 §4, README row 35 and its
+  `essays.html` card, notes on `two-points.html` and `parallax.html` and their `demos.html` cards; no new claim.
   R1428 (Tom: "how does DHV draw an irregular polygon?", "add it"): **the DHV holds any shape whole, as positions in one
   frame, closing it exactly; its regularity is the frame, not the sides**; the positions the SHV's chain completed and
   plotted; the circle the one shape needing no frame. Refines R1427. *Reads and Writes* §9.

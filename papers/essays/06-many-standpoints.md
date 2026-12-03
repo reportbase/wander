@@ -198,6 +198,10 @@ after R1387–R1390; `papers/parallax.md` §5¾). Told in the order it happens:
 - The two reads held together across the link give the target's distance in links. Metres come last, when the link is
   given a length.
 
+The write is the pivot's move, and its size is the only scale that enters (R1426): the two reads have none, and with the
+pivot fixed a change of focus is a sweep that places nothing. That is why an irregular shape needs its pivot moved and a
+circle never does (R1427).
+
 The corner circle below is the link's own corner, all the way round. Inside it the link is a ruler, and the target is
 some share of it away. Outside it the link is a fraction of the distance. A longer walk or a survey is the same three
 steps repeated, each side the next link; one measured link gives the scale, and a second only checks it.
