@@ -40,14 +40,7 @@ DHV's own number is meant, both hemispheres at once.
 
 **Stated** (R1320; Tom: "This is read write cycle is very elegant, so much so that it might be engine of reality. Just a
 hypothesis."; then "record it, add to the papers as the central hypothesis and include the historical context and
-similar theories and how they are similar and different."). *What happens in the world is reads and writes in turn.* A
-read is specific: one standpoint, one pick, one focus, its heat over the hemisphere in front (R1319, §0). A write records
-that read, or does something because of it (R1316, R1317): a thing with a size, a change of state others can meet. Once
-made, a write has lost the face it was read with, so it joins every earlier write in one pool, none of them saying which
-read made it. The next read focuses within that pool, reading at its own pick the writes of many earlier reads at once,
-and writes in turn (R1065: a read reads the writes of another read of another write). A read narrows, from everything
-written to something read; a write widens, adding one more to what any read can meet. Continuous laws, where they hold,
-are this cycle at its limit, the cycle's finite steps the world's and the completed law the DHV's account (R807, R1239).
+similar theories and how they are similar and different."). *What happens in the world is reads and writes in turn.* A read focuses on one pick and takes in what is there. A write is what the read leaves: a change of state, with a size, that any later read can meet. The next read focuses on whatever writes have accumulated. Continuous laws, where they hold, are this cycle at its limit (R807, R1239).
 **This is a hypothesis, the paper's central one, not a result and not a claim that anything is or is not real (R900).**
 
 **What already stands behind it.**
@@ -1978,12 +1971,7 @@ writes."). A read has a face: one standpoint, one hemisphere in front, now (R103
 took only by writing it: a body pulled moves, a stone struck is cratered, a leaf turned to the light grows, each a change
 of state with a size, met by every later read (R1174). Once made a write is past (R644): it has lost the face it was read
 with, and no later read can tell from it which standpoint read or which way it faced. But writes are what reads stand
-on and take in: a body is the standpoint a read is taken from, and the writes about it are its paint. So the cycle runs
-read, write, read: each read is faced and now, each write faceless and kept, and the writes, gathered into new single-
-vantage reads, give rise to more writes. Claude's precisions, not ruled: not every read leaves a write (a look that
-changes nothing is lost, R1048's temporary writes aside); the face goes, the write's own geometry stays, so write
-geometry is that of the faceless (R1313); and the cycle is the same as R900's read, keep, read, keep, now told of the
-world and not of an observer.
+on and take in: a body is the standpoint a read is taken from, and the writes about it are its paint. The cycle is read, write, read. Each read focuses on something and each write is what it leaves; the writes gathered together are what the next read focuses on. It is the same as R900's read, keep, read, keep, told of the world and not of an observer.
 
 *No write without a read* (R1317; Tom: "There are no writes if there was first not a read. Reads write."; "You can't
 write, without first having read."). Every write is made by a read: a thing reads its surroundings from its own

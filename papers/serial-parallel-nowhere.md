@@ -7614,6 +7614,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1424** (3 Dec 2026; Tom: "I wonder if the complete cycle could be simplifed", "Maybe both", then "add it"): the read–write
+  cycle stated in two steps, read then write then read. A read focuses on one pick; a write is what the read leaves; the next
+  read focuses on the writes accumulated. The central hypothesis (§ "The central hypothesis"), §1 and §9's chain item keep
+  the same two steps; "faced", "faceless", "pool", "keep" and "organizer" drop out of the cycle's statements and stay in D2
+  and R1319. Claude's wording, the cycle unchanged in content; R1317 stands.
 - **R1423** (3 Dec 2026; Tom: "The irregular polygons also use paralax of they reset the pivot", then "Add it"): *Reads and
   Writes* §9, "An irregular polygon is built by parallax too": one pivot holds only what is star-shaped from it (R1331);
   a regular polygon's centre is such a point, an irregular polygon often has none, so its pivot is reset and each reset

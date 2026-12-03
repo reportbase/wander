@@ -900,6 +900,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1424 (Tom: "I wonder if the complete cycle could be simplifed", "Maybe both", "add it"): the read–write cycle in two steps,
+  read, write, read; a read focuses on a pick, a write is what it leaves, the next read focuses on the accumulated writes. The
+  central hypothesis, *Reads and Writes* §1 and §9's chain item. "Faced", "faceless", "pool", "keep", "organizer" leave the cycle's
+  statements and stay in D2 and R1319. No new claim; R1317 stands.
   R1423 (Tom: "The irregular polygons also use paralax of they reset the pivot", "Add it"): *Reads and Writes* §9 "An
   irregular polygon is built by parallax too": one pivot holds what is star-shaped from it, a regular polygon's centre is
   such a point, an irregular polygon's pivot must be reset and each reset is parallax (CHN, PTB); Claude's reading kept as such.
