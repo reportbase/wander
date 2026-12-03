@@ -7614,6 +7614,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1426** (3 Dec 2026; Tom: "seems to me that this is the math of changing focus."; "for observation, the write is
+  memory"; "the point is the write can be anything with scale. the scale is the paralox."; "human vision is very
+  complicated so we should not lean on it to explain simple geometric concepts if we can avoid it."; "but paralaox requires
+  a change in the position of the pivot."; "add it."): **a write is anything with a size, and its size is the scale;
+  parallax is the pivot's change of position, so read, write, read is parallax and the read–write cycle and parallax are
+  one structure.** The distance comes counted in moves (B/d = 1/s₁ + 1/s₂); with the pivot fixed a change of focus is a
+  sweep (s ↦ s ⊕ a, nothing written, no scale); metres are bookkeeping. Claude's reading, not ruled: the move carries the
+  first read, one write. *Reads and Writes* §9 after "Parallax is the change of the pivot", whose sentence on two pivots
+  read at once (two eyes, R895) is taken out: parallax needs the pivot moved. Memory was one case of a write, not the
+  point. **For new writing: no eyes or human vision to explain geometry (as R627, R1166).**
 - **R1425** (3 Dec 2026; Tom: "what is your take on this", then "yes"): corrects R1424. Its rewrite of §7's "A face, and
   the record" (R1316) had cut the face from the cycle, the passage's whole point; restored in shorter sentences (each read
   faced and now, each write faceless and kept) with Claude's three precisions back. R1424's record said §1; the passage is

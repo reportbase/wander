@@ -3232,9 +3232,17 @@ to close. What follows is Claude's reading, not ruled.
 **Parallax is the change of the pivot** (Tom, R1414: "Parallax is the change of the pivot"). The same pivot with a new
 trace is a sweep; a new pivot is parallax. As R1324 and R1392 have it, a new taken point is parallax, the smallest chain
 of pivots. Claude's reading, not ruled: a sweep gives turns only, nothing placed; moving the pivot is a step, a count of
-thumbs, a write, and the two reads held across that link place a thing, B/d = 1/s₁ + 1/s₂, a distance in links. Two
-pivots read at once (two eyes) are the change held together, with nothing kept between them (R895); one pivot moved needs
-the first read kept as a write.
+thumbs, a write, and the two reads held across that link place a thing, B/d = 1/s₁ + 1/s₂, a distance in links.
+
+*The write is the pivot's move, and its size is the scale* (R1426; Tom: "the point is the write can be anything with
+scale. the scale is the paralox."; "but paralaox requires a change in the position of the pivot."; "add it."). A read
+has no scale: directions and slopes only, unmoved by scaling the world. A write is anything with a size. Parallax is the
+pivot's change of position: read at A, the pivot moves (the write, whose size is the only scale that enters), read at
+B; the distance comes counted in moves, B/d = 1/s₁ + 1/s₂. So read, write, read is parallax, and the read–write cycle
+and parallax are one structure. With the pivot fixed, a change of focus is a sweep (R1413), a recentring of the stage
+s ↦ s ⊕ a with nothing written, and gives no scale. Metres need the move's size in a unit carried in, which is
+bookkeeping (R1176), not the write. Claude's reading, not ruled: the first slope must still be there when the second is
+read, so the move carries the earlier read with it, one write and not two.
 
 *Parallax is the smallest chain* (R1392): two pivots and one link, a read, a write and a read. The two reads held
 together across the link give B/d = 1/s₁ + 1/s₂, the place in links; s₁·s₂ = 1 on the circle on the link, the link's
