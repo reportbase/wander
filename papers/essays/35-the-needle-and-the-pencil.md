@@ -262,6 +262,12 @@ frame, not the shape's sides, and its positions are the needle's chain completed
 two steps, each read faced and now, each write faceless and kept (R1424–R1425); on the stage it collapses to one read
 (the relay's heights add), in the play it does not close (RWC's precession).
 
+What the needle lacks is not the hemisphere behind it but the needles ahead (R1431). An irregular shape is drawn forward,
+one needle at a time: the arc from the needle reached finds the next, and nothing past it has been read. The next turn
+of the outline may be hidden by the part in front, and even in plain view a needle has not read several needles ahead,
+since from one needle every star-shaped outline reads alike. So the chain is built link by link and never closes
+exactly. From no standpoint the same shape is a list of positions in one frame, every needle known at once.
+
 ## 9. Continuous or discrete, by the way it is held
 
 Is the universe continuous or discrete? The question is about the whole, and the whole is a synthesis, so the answer
