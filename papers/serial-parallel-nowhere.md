@@ -7614,6 +7614,45 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1428** (3 Dec 2026; Tom: "how does DHV draw an irregular polygon?", then "add it"): **the DHV holds any shape whole,
+  as positions in one frame, and closes it exactly; its regularity is the frame, not the shape's sides.** The positions
+  come from the SHV's chain (read, move, read) completed and plotted, a synthesis (R1314); the circle the one shape
+  needing no frame. Refines R1427's "the regular shape is the DHV's" (now "the DHV holds any shape whole"). *Reads and
+  Writes* §9 after R1427's passage.
+- **R1427** (3 Dec 2026; Tom: "seems to me that irregular shapes are the best way to conceptualize this."; "and the
+  contrast between irregular shapes and circles. SHV is irregular, DHV is regular."; "add it"): **the SHV is irregular,
+  the DHV regular.** A shape's irregularity is what a read cannot see and a write reveals (one pivot reads every
+  star-shaped outline alike, PTB; a moved pivot, its move the scale, tells them apart); the circle the one shape needing
+  no write. Claude's precision, kept: the SHV's stage is regular (R1107); the paint and the path are irregular. *Reads and
+  Writes* §9 before "An irregular polygon is built by parallax too".
+- **R1426** (3 Dec 2026; Tom: "seems to me that this is the math of changing focus."; "for observation, the write is
+  memory"; "the point is the write can be anything with scale. the scale is the paralox."; "human vision is very
+  complicated so we should not lean on it to explain simple geometric concepts if we can avoid it."; "but paralaox requires
+  a change in the position of the pivot."; "add it."): **a write is anything with a size, and its size is the scale;
+  parallax is the pivot's change of position, so read, write, read is parallax and the read–write cycle and parallax are
+  one structure.** The distance comes counted in moves (B/d = 1/s₁ + 1/s₂); with the pivot fixed a change of focus is a
+  sweep (s ↦ s ⊕ a, nothing written, no scale); metres are bookkeeping. Claude's reading, not ruled: the move carries the
+  first read, one write. *Reads and Writes* §9 after "Parallax is the change of the pivot", whose sentence on two pivots
+  read at once (two eyes, R895) is taken out: parallax needs the pivot moved. Memory was one case of a write, not the
+  point. **For new writing: no eyes or human vision to explain geometry (as R627, R1166).**
+- **R1425** (3 Dec 2026; Tom: "what is your take on this", then "yes"): corrects R1424. Its rewrite of §7's "A face, and
+  the record" (R1316) had cut the face from the cycle, the passage's whole point; restored in shorter sentences (each read
+  faced and now, each write faceless and kept) with Claude's three precisions back. R1424's record said §1; the passage is
+  §7. The central hypothesis keeps R1424's short form (D2 carries the face). Added after the relay in §9: on the stage the
+  complete cycle collapses to one read (the writes leave only the sums, RLY); in the play it does not (RWC closes an orbit
+  only at the limit, a precession of order the step squared each round). `runs/rly/relay-exact.py` marked redundant: the
+  Cauchy's closure under addition is textbook (characteristic functions), and RLY run 2 checked n rounds with the turn to
+  10⁻⁴¹; the script checks two rounds without the turn.
+- **R1424** (3 Dec 2026; Tom: "I wonder if the complete cycle could be simplifed", "Maybe both", then "add it"): the read–write
+  cycle stated in two steps, read then write then read. A read focuses on one pick; a write is what the read leaves; the next
+  read focuses on the writes accumulated. The central hypothesis keeps
+  the same two steps; "faced", "faceless", "pool", "keep" and "organizer" drop out of the cycle's statements and stay in D2
+  and R1319. Claude's wording, the cycle unchanged in content; R1317 stands.
+- **R1423** (3 Dec 2026; Tom: "The irregular polygons also use paralax of they reset the pivot", then "Add it"): *Reads and
+  Writes* §9, "An irregular polygon is built by parallax too": one pivot holds only what is star-shaped from it (R1331);
+  a regular polygon's centre is such a point, an irregular polygon often has none, so its pivot is reset and each reset
+  is parallax (R1414); CHN's 72% (U) and 38% (spiral) from one pivot, PTB's U octagon seen from two, placed from four.
+  Claude's reading, not ruled: sweeps give the star-shaped part, parallax the rest. No new claim beyond the runs.
 - **R1422** (2 Dec 2026; Tom: "1 2"): R1421 carried on. *Reads and Writes in Physics*' head says an amount in a unit
   is bookkeeping about a write, whatever its R788 and R896 lines said of their day (the essays already were clean). The
   physics paper's §6.4 wording (a pull is not a look but a read with no face) in an "In physics" note on `look-pull.html`,

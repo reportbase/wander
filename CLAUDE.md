@@ -900,6 +900,29 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1428 (Tom: "how does DHV draw an irregular polygon?", "add it"): **the DHV holds any shape whole, as positions in one
+  frame, closing it exactly; its regularity is the frame, not the sides**; the positions the SHV's chain completed and
+  plotted; the circle the one shape needing no frame. Refines R1427. *Reads and Writes* §9.
+  R1427 (Tom: "SHV is irregular, DHV is regular."; "add it"): **the SHV meets the irregular, built pivot by pivot and never
+  closed; the regular shape held whole is the DHV's**; irregularity is what a read cannot see and a write reveals, the
+  circle the one shape needing no write; the SHV's stage stays regular (R1107), the paint and path irregular. *Reads and
+  Writes* §9 before R1423's passage.
+  R1426 (Tom: "the write can be anything with scale. the scale is the paralox."; "parallax requires a change in the position
+  of the pivot."; "add it."): **a write is anything with a size, its size the scale; parallax is the pivot's change of
+  position, so read, write, read is parallax**, the distance counted in moves; a fixed pivot's change of focus a sweep, no
+  scale. *Reads and Writes* §9 after "Parallax is the change of the pivot"; its two-eyes sentence removed. **For new writing:
+  don't explain geometry with eyes or human vision.**
+  R1425 (Tom: "what is your take on this", "yes"): corrects R1424: §7's "A face, and the record" gets the face back (each
+  read faced and now, each write faceless and kept) with the three precisions; after the relay in §9, on the stage the
+  complete cycle collapses to one read, in the play (RWC) it does not close; `runs/rly/relay-exact.py` marked redundant with
+  RLY run 2. **For new writing: a shorter wording must not drop a passage's point.**
+  R1424 (Tom: "I wonder if the complete cycle could be simplifed", "Maybe both", "add it"): the read–write cycle in two steps,
+  read, write, read; a read focuses on a pick, a write is what it leaves, the next read focuses on the accumulated writes. The
+  central hypothesis and *Reads and Writes* §7 (corrected by R1425). "Faced", "faceless", "pool", "keep", "organizer" leave the cycle's
+  statements and stay in D2 and R1319. No new claim; R1317 stands.
+  R1423 (Tom: "The irregular polygons also use paralax of they reset the pivot", "Add it"): *Reads and Writes* §9 "An
+  irregular polygon is built by parallax too": one pivot holds what is star-shaped from it, a regular polygon's centre is
+  such a point, an irregular polygon's pivot must be reset and each reset is parallax (CHN, PTB); Claude's reading kept as such.
   R1422 (Tom: "1 2"): R1421 in the physics paper's head (an amount in a unit bookkeeping); §6.4's "a pull not a look,
   a read with no face" as notes on `look-pull.html`, `thin.html` and the look-pull card; visible wording only.
   R1421 (a second review pasted, taken where Claude agrees): *Reads and Writes*' D4 drift closed (seventeen amounts in a

@@ -40,14 +40,7 @@ DHV's own number is meant, both hemispheres at once.
 
 **Stated** (R1320; Tom: "This is read write cycle is very elegant, so much so that it might be engine of reality. Just a
 hypothesis."; then "record it, add to the papers as the central hypothesis and include the historical context and
-similar theories and how they are similar and different."). *What happens in the world is reads and writes in turn.* A
-read is specific: one standpoint, one pick, one focus, its heat over the hemisphere in front (R1319, §0). A write records
-that read, or does something because of it (R1316, R1317): a thing with a size, a change of state others can meet. Once
-made, a write has lost the face it was read with, so it joins every earlier write in one pool, none of them saying which
-read made it. The next read focuses within that pool, reading at its own pick the writes of many earlier reads at once,
-and writes in turn (R1065: a read reads the writes of another read of another write). A read narrows, from everything
-written to something read; a write widens, adding one more to what any read can meet. Continuous laws, where they hold,
-are this cycle at its limit, the cycle's finite steps the world's and the completed law the DHV's account (R807, R1239).
+similar theories and how they are similar and different."). *What happens in the world is reads and writes in turn.* A read focuses on one pick and takes in what is there. A write is what the read leaves: a change of state, with a size, that any later read can meet. The next read focuses on whatever writes have accumulated. Continuous laws, where they hold, are this cycle at its limit (R807, R1239).
 **This is a hypothesis, the paper's central one, not a result and not a claim that anything is or is not real (R900).**
 
 **What already stands behind it.**
@@ -1979,8 +1972,8 @@ took only by writing it: a body pulled moves, a stone struck is cratered, a leaf
 of state with a size, met by every later read (R1174). Once made a write is past (R644): it has lost the face it was read
 with, and no later read can tell from it which standpoint read or which way it faced. But writes are what reads stand
 on and take in: a body is the standpoint a read is taken from, and the writes about it are its paint. So the cycle runs
-read, write, read: each read is faced and now, each write faceless and kept, and the writes, gathered into new single-
-vantage reads, give rise to more writes. Claude's precisions, not ruled: not every read leaves a write (a look that
+read, write, read. Each read is faced and now; each write is what it leaves, faceless and kept; the writes gathered are
+what the next read, faced again, focuses on. Claude's precisions, not ruled: not every read leaves a write (a look that
 changes nothing is lost, R1048's temporary writes aside); the face goes, the write's own geometry stays, so write
 geometry is that of the faceless (R1313); and the cycle is the same as R900's read, keep, read, keep, now told of the
 world and not of an observer.
@@ -3062,7 +3055,9 @@ from the summed standpoint Σ(m_k + iγ_k), exactly (each convolution to 10⁻�
 loses is how many rounds there were and their order: relays of heights (1, 2, 3), (3, 2, 1), (2, 2, 2) and one round
 of 6 land with one law. If the writes in between are kept, each round comes back (within 0.64% from 10⁵ relays). A turn
 of the chart between rounds (a real Möbius map) keeps the family. A round that adds an amount instead, a Gaussian step,
-breaks it: the best Cauchy fit misses by 0.017 in its largest CDF gap. The cycle never closes: the heights only add, so
+breaks it: the best Cauchy fit misses by 0.017 in its largest CDF gap. So on the stage the complete cycle collapses to
+one read, its writes leaving only the sums; in the play it does not: the gravity cycle (RWC, §7) closes an orbit only at
+the limit, each finite round leaving a precession of the order of the step squared (R1425). The cycle never closes: the heights only add, so
 the share of n-th landings within one round's height of the start is (2/π)·atan(1/n), falling to 0, where two turns of
 the exchange s ↦ −1/s return every slope. Run 1's three kills were my set-up (a nested quadrature short of my bound,
 tolerances of one to three standard errors); run 2, the same claims done right, killed nothing. The mathematics is
@@ -3237,15 +3232,52 @@ to close. What follows is Claude's reading, not ruled.
 **Parallax is the change of the pivot** (Tom, R1414: "Parallax is the change of the pivot"). The same pivot with a new
 trace is a sweep; a new pivot is parallax. As R1324 and R1392 have it, a new taken point is parallax, the smallest chain
 of pivots. Claude's reading, not ruled: a sweep gives turns only, nothing placed; moving the pivot is a step, a count of
-thumbs, a write, and the two reads held across that link place a thing, B/d = 1/s₁ + 1/s₂, a distance in links. Two
-pivots read at once (two eyes) are the change held together, with nothing kept between them (R895); one pivot moved needs
-the first read kept as a write.
+thumbs, a write, and the two reads held across that link place a thing, B/d = 1/s₁ + 1/s₂, a distance in links.
+
+*The write is the pivot's move, and its size is the scale* (R1426; Tom: "the point is the write can be anything with
+scale. the scale is the paralox."; "but paralaox requires a change in the position of the pivot."; "add it."). A read
+has no scale: directions and slopes only, unmoved by scaling the world. A write is anything with a size. Parallax is the
+pivot's change of position: read at A, the pivot moves (the write, whose size is the only scale that enters), read at
+B; the distance comes counted in moves, B/d = 1/s₁ + 1/s₂. So read, write, read is parallax, and the read–write cycle
+and parallax are one structure. With the pivot fixed, a change of focus is a sweep (R1413), a recentring of the stage
+s ↦ s ⊕ a with nothing written, and gives no scale. Metres need the move's size in a unit carried in, which is
+bookkeeping (R1176), not the write. Claude's reading, not ruled: the first slope must still be there when the second is
+read, so the move carries the earlier read with it, one write and not two.
 
 *Parallax is the smallest chain* (R1392): two pivots and one link, a read, a write and a read. The two reads held
 together across the link give B/d = 1/s₁ + 1/s₂, the place in links; s₁·s₂ = 1 on the circle on the link, the link's
 own corner, its inside the near field and its outside the far. Along a chain each pivot reads only the next (a
 traverse); parallax is what two neighbouring pivots do to a thing off the chain. Told in full in `papers/parallax.md`
 §5¾; no number there is new.
+
+*Irregular shapes and the circle: the SHV and the DHV* (R1427; Tom: "seems to me that irregular shapes are the best way to
+conceptualize this."; "and the contrast between irregular shapes and circles. SHV is irregular, DHV is regular."; "add
+it"). The irregularity of a shape is exactly what a read cannot see and a write reveals: from one pivot every
+star-shaped outline reads alike (PTB: the pairs the same for every star-shaped perturbation, the reaches carrying it,
+R1331), and only a moved pivot, its move the scale (R1426), tells them apart. The circle is the one shape that needs no
+write: every reach the thumb, nothing to place. So the SHV meets the irregular, built pivot by pivot and never closed
+(CHN, RWC's precession, the relay's sums), while the DHV holds any shape whole (R643, R717, R1289). The SHV's stage stays
+regular, the same at every look (R1107); what is irregular is the paint and the path.
+
+*How the DHV draws an irregular polygon* (R1428; Tom: "how does DHV draw an irregular polygon?", then "add it"). As a
+blueprint does: every vertex a position in one frame, x and y as amounts from a shared origin, held at once and joined in
+order; no pivot, no move, no parallax, a lumpy outline as easily as an even one. Its regularity is the frame, not the
+shape's sides: whatever the outline, it closes exactly, the edges summing to zero and the exterior turns to one whole
+turn, where a chain from a standpoint closes only if every link is read right, a misread a gap. The positions no
+standpoint reads (steps, never positions, R842); they come from the SHV's chain, read, move, read round the outline, the
+moves the scale, laid down in one frame: a traverse completed and plotted, the DHV a synthesis of reads (R1314). The
+circle is the one shape needing no frame and no list, one length turned. So the contrast is not irregular against
+regular shapes: from a standpoint every shape but the circle is built by moves and never closes exactly; in the DHV
+every shape is held whole in one frame and closes exactly.
+
+*An irregular polygon is built by parallax too* (R1423; Tom: "The irregular polygons also use paralax of they reset the
+pivot"; "Add it"). One pivot describes, in directions, only what is star-shaped from it (R1331). A regular polygon has
+such a point, its centre, so traces from one pivot reach every corner; an irregular one often has none, and part of its
+outline is hidden or turns back from any one pivot, so the pivot has to be reset, and each reset is a link counted with a
+read at either end: parallax (R1414). The runs show it: one pivot saw 72% of the U and 38% of a spiral, the chain all of
+both (CHN); a U octagon was seen whole from two pivots and placed whole only from four (PTB). Claude's reading, not
+ruled: the regular case is the exception, and the irregularity is what moves the pivot, so sweeps give the star-shaped
+part and parallax the rest. Classical (the traverse, R1407); the sorting ours.
 
 **Completions, in one account** (R1386; Tom: "1 2", to Claude's offer of one account at the head of this stretch). The
 eleven runs behind it are the record, kept in the order they were run in `papers/reads-and-writes-runs.md`, §3, and two
