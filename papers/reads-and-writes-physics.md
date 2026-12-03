@@ -32,7 +32,9 @@ never a write, whatever the R788 and R896 lines above say of their day; the body
 (R1423–R1428 carried in) §1.1 says the pivot's move is the write, its size the only scale; a shape's irregularity is
 what one pivot cannot see and a moved pivot reveals, the DHV holding any shape whole as positions in one frame, as a
 plotted traverse does; and the read–write cycle collapses to one read on the stage (the relay) and does not close in
-the play (RWC).*
+the play (RWC). Since R1433 (R1431 carried in) §1.1 adds that from a standpoint the shape is drawn forward, its
+limit the stations ahead, not the hemisphere behind, and the rolled frame of a room swept is said as holonomy, the
+classical laws of eye movement taken out (R1426).*
 
 ## Abstract
 
@@ -121,13 +123,14 @@ distance rolled is the sum of the hull's link lengths, the write (classical roll
 no data found). A room swept from where one stands is the other case (R1413): one pivot and many traces, each thing
 focused on a new trace and a new zero, the foci an irregular open path that needs no closure, turns with no lengths. It
 gives up the check a loop would give on a misread leg, and in space it comes back with the frame rolled though it never
-closed; Donders' and Listing's laws are the classical constraint that fixes that roll for each direction of gaze (from
-memory, unchecked; Claude's readings, not ruled). Changing the pivot is parallax (R1414, §7.1), and the
+closed, the leftover a loop of turns leaves in space (holonomy, §5.4; Claude's readings, not ruled). Changing the pivot is parallax (R1414, §7.1), and the
 pivot's move is the write: anything with a size, its size the only scale that enters, the distance counted in moves
 (R1426). A shape's irregularity is what one pivot cannot see and a moved pivot reveals; the circle is the one shape
 needing no move (R1423, R1427). From no standpoint any shape is held whole, as positions in one frame, and closes exactly
 (R1428): a surveyor's traverse once plotted, its positions the chain's completed, where the traverse in the field closes
-only if every station is read right. The read–write cycle itself collapses to one read on the stage (the relay's
+only if every station is read right. From a standpoint the same shape is drawn forward a station at a time, and what
+limits it is the stations ahead, not the hemisphere behind: the next may be hidden by the part in front, and even in
+plain view no station has been read from more than the one it stands at (R1431). The read–write cycle itself collapses to one read on the stage (the relay's
 heights add) and does not close in the play (RWC's precession, the step squared each round; R1425). No statement is made about what does the synthesizing; a read takes
 none of the ways. So whether the world physics describes is continuous or discrete depends on the way the whole is held
 (R1334). Held by a page at the limit, the number line whole, it is continuous: a count completed. Held by a read–write

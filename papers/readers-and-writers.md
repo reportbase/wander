@@ -3236,8 +3236,8 @@ to close. What follows is Claude's reading, not ruled.
 - **What an open path gives up is the check.** A loop shows a misread leg; an open path does not (R321's tower, CHN's
   misread link). Keeping the path's order at all is a write (R652).
 - **In space an open path still depends on its order.** Turns about different axes do not commute, so a scan comes back
-  with the frame rolled though it never closed (TWG, BRL); in the plane none. Classical neighbours, from memory and
-  unchecked: scanpaths (Noton and Stark 1971) and Donders' and Listing's laws, which fix that roll for each direction.
+  with the frame rolled though it never closed (TWG, BRL); in the plane none. The roll is the holonomy of the turns
+  (§8, HOL), told here without eyes (R1426).
 
 **Parallax is the change of the pivot** (Tom, R1414: "Parallax is the change of the pivot"). The same pivot with a new
 trace is a sweep; a new pivot is parallax. As R1324 and R1392 have it, a new taken point is parallax, the smallest chain
