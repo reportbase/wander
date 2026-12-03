@@ -7614,6 +7614,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1423** (3 Dec 2026; Tom: "The irregular polygons also use paralax of they reset the pivot", then "Add it"): *Reads and
+  Writes* §9, "An irregular polygon is built by parallax too": one pivot holds only what is star-shaped from it (R1331);
+  a regular polygon's centre is such a point, an irregular polygon often has none, so its pivot is reset and each reset
+  is parallax (R1414); CHN's 72% (U) and 38% (spiral) from one pivot, PTB's U octagon seen from two, placed from four.
+  Claude's reading, not ruled: sweeps give the star-shaped part, parallax the rest. No new claim beyond the runs.
 - **R1422** (2 Dec 2026; Tom: "1 2"): R1421 carried on. *Reads and Writes in Physics*' head says an amount in a unit
   is bookkeeping about a write, whatever its R788 and R896 lines said of their day (the essays already were clean). The
   physics paper's §6.4 wording (a pull is not a look but a read with no face) in an "In physics" note on `look-pull.html`,

@@ -3247,6 +3247,15 @@ own corner, its inside the near field and its outside the far. Along a chain eac
 traverse); parallax is what two neighbouring pivots do to a thing off the chain. Told in full in `papers/parallax.md`
 §5¾; no number there is new.
 
+*An irregular polygon is built by parallax too* (R1423; Tom: "The irregular polygons also use paralax of they reset the
+pivot"; "Add it"). One pivot describes, in directions, only what is star-shaped from it (R1331). A regular polygon has
+such a point, its centre, so traces from one pivot reach every corner; an irregular one often has none, and part of its
+outline is hidden or turns back from any one pivot, so the pivot has to be reset, and each reset is a link counted with a
+read at either end: parallax (R1414). The runs show it: one pivot saw 72% of the U and 38% of a spiral, the chain all of
+both (CHN); a U octagon was seen whole from two pivots and placed whole only from four (PTB). Claude's reading, not
+ruled: the regular case is the exception, and the irregularity is what moves the pivot, so sweeps give the star-shaped
+part and parallax the rest. Classical (the traverse, R1407); the sorting ours.
+
 **Completions, in one account** (R1386; Tom: "1 2", to Claude's offer of one account at the head of this stretch). The
 eleven runs behind it are the record, kept in the order they were run in `papers/reads-and-writes-runs.md`, §3, and two
 of their answers were overturned on the way. This is where they came out, and the place to start. It makes no new claim.

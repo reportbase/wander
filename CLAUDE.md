@@ -900,6 +900,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1423 (Tom: "The irregular polygons also use paralax of they reset the pivot", "Add it"): *Reads and Writes* §9 "An
+  irregular polygon is built by parallax too": one pivot holds what is star-shaped from it, a regular polygon's centre is
+  such a point, an irregular polygon's pivot must be reset and each reset is parallax (CHN, PTB); Claude's reading kept as such.
   R1422 (Tom: "1 2"): R1421 in the physics paper's head (an amount in a unit bookkeeping); §6.4's "a pull not a look,
   a read with no face" as notes on `look-pull.html`, `thin.html` and the look-pull card; visible wording only.
   R1421 (a second review pasted, taken where Claude agrees): *Reads and Writes*' D4 drift closed (seventeen amounts in a
