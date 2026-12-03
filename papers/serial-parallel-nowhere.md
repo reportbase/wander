@@ -7614,9 +7614,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1425** (3 Dec 2026; Tom: "what is your take on this", then "yes"): corrects R1424. Its rewrite of §7's "A face, and
+  the record" (R1316) had cut the face from the cycle, the passage's whole point; restored in shorter sentences (each read
+  faced and now, each write faceless and kept) with Claude's three precisions back. R1424's record said §1; the passage is
+  §7. The central hypothesis keeps R1424's short form (D2 carries the face). Added after the relay in §9: on the stage the
+  complete cycle collapses to one read (the writes leave only the sums, RLY); in the play it does not (RWC closes an orbit
+  only at the limit, a precession of order the step squared each round). `runs/rly/relay-exact.py` marked redundant: the
+  Cauchy's closure under addition is textbook (characteristic functions), and RLY run 2 checked n rounds with the turn to
+  10⁻⁴¹; the script checks two rounds without the turn.
 - **R1424** (3 Dec 2026; Tom: "I wonder if the complete cycle could be simplifed", "Maybe both", then "add it"): the read–write
   cycle stated in two steps, read then write then read. A read focuses on one pick; a write is what the read leaves; the next
-  read focuses on the writes accumulated. The central hypothesis (§ "The central hypothesis"), §1 and §9's chain item keep
+  read focuses on the writes accumulated. The central hypothesis keeps
   the same two steps; "faced", "faceless", "pool", "keep" and "organizer" drop out of the cycle's statements and stay in D2
   and R1319. Claude's wording, the cycle unchanged in content; R1317 stands.
 - **R1423** (3 Dec 2026; Tom: "The irregular polygons also use paralax of they reset the pivot", then "Add it"): *Reads and

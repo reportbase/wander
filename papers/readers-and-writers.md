@@ -1971,7 +1971,12 @@ writes."). A read has a face: one standpoint, one hemisphere in front, now (R103
 took only by writing it: a body pulled moves, a stone struck is cratered, a leaf turned to the light grows, each a change
 of state with a size, met by every later read (R1174). Once made a write is past (R644): it has lost the face it was read
 with, and no later read can tell from it which standpoint read or which way it faced. But writes are what reads stand
-on and take in: a body is the standpoint a read is taken from, and the writes about it are its paint. The cycle is read, write, read. Each read focuses on something and each write is what it leaves; the writes gathered together are what the next read focuses on. It is the same as R900's read, keep, read, keep, told of the world and not of an observer.
+on and take in: a body is the standpoint a read is taken from, and the writes about it are its paint. So the cycle runs
+read, write, read. Each read is faced and now; each write is what it leaves, faceless and kept; the writes gathered are
+what the next read, faced again, focuses on. Claude's precisions, not ruled: not every read leaves a write (a look that
+changes nothing is lost, R1048's temporary writes aside); the face goes, the write's own geometry stays, so write
+geometry is that of the faceless (R1313); and the cycle is the same as R900's read, keep, read, keep, now told of the
+world and not of an observer.
 
 *No write without a read* (R1317; Tom: "There are no writes if there was first not a read. Reads write."; "You can't
 write, without first having read."). Every write is made by a read: a thing reads its surroundings from its own
@@ -3050,7 +3055,9 @@ from the summed standpoint Σ(m_k + iγ_k), exactly (each convolution to 10⁻�
 loses is how many rounds there were and their order: relays of heights (1, 2, 3), (3, 2, 1), (2, 2, 2) and one round
 of 6 land with one law. If the writes in between are kept, each round comes back (within 0.64% from 10⁵ relays). A turn
 of the chart between rounds (a real Möbius map) keeps the family. A round that adds an amount instead, a Gaussian step,
-breaks it: the best Cauchy fit misses by 0.017 in its largest CDF gap. The cycle never closes: the heights only add, so
+breaks it: the best Cauchy fit misses by 0.017 in its largest CDF gap. So on the stage the complete cycle collapses to
+one read, its writes leaving only the sums; in the play it does not: the gravity cycle (RWC, §7) closes an orbit only at
+the limit, each finite round leaving a precession of the order of the step squared (R1425). The cycle never closes: the heights only add, so
 the share of n-th landings within one round's height of the start is (2/π)·atan(1/n), falling to 0, where two turns of
 the exchange s ↦ −1/s return every slope. Run 1's three kills were my set-up (a nested quadrature short of my bound,
 tolerances of one to three standard errors); run 2, the same claims done right, killed nothing. The mathematics is

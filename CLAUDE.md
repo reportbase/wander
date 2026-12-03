@@ -900,9 +900,13 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1425 (Tom: "what is your take on this", "yes"): corrects R1424: §7's "A face, and the record" gets the face back (each
+  read faced and now, each write faceless and kept) with the three precisions; after the relay in §9, on the stage the
+  complete cycle collapses to one read, in the play (RWC) it does not close; `runs/rly/relay-exact.py` marked redundant with
+  RLY run 2. **For new writing: a shorter wording must not drop a passage's point.**
   R1424 (Tom: "I wonder if the complete cycle could be simplifed", "Maybe both", "add it"): the read–write cycle in two steps,
   read, write, read; a read focuses on a pick, a write is what it leaves, the next read focuses on the accumulated writes. The
-  central hypothesis, *Reads and Writes* §1 and §9's chain item. "Faced", "faceless", "pool", "keep", "organizer" leave the cycle's
+  central hypothesis and *Reads and Writes* §7 (corrected by R1425). "Faced", "faceless", "pool", "keep", "organizer" leave the cycle's
   statements and stay in D2 and R1319. No new claim; R1317 stands.
   R1423 (Tom: "The irregular polygons also use paralax of they reset the pivot", "Add it"): *Reads and Writes* §9 "An
   irregular polygon is built by parallax too": one pivot holds what is star-shaped from it, a regular polygon's centre is

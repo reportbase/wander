@@ -1,3 +1,6 @@
+# Redundant check (R1425). The Cauchy's closure under addition is textbook: characteristic functions
+# e^(imt - g|t|) multiply. RLY run 2 (runs/rly/rly2.py) already checked n rounds, with the turn, to 1e-41.
+# This script checks two rounds only, without the turn: max difference 1.4e-42 at 40 digits.
 from mpmath import mp, mpf, quad, pi, inf
 mp.dps = 40
 def C(x, m, g): return g/(pi*((x-m)**2+g**2))
