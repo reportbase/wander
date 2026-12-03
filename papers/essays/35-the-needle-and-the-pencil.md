@@ -285,6 +285,22 @@ Claude's reading, not ruled:
 Where the picture stops: the chain runs straight and never turns. It is the even stride, not the turning chain of an
 irregular outline, which is like a drive where each series could also turn the field.
 
+Needlepoint shows what the chains do not (Tom, R1437: "What about needle point sewing"). Claude's reading, not ruled:
+- **The canvas is a frame laid down beforehand.** Every stitch lands on a hole of one grid, a position in one frame, as
+  the DHV holds a shape (R1428); the chart is the shape square by square, its regularity the grid's.
+- **The stitches are still a chain.** The needle comes up at one hole and goes down at the next: a link. Each is a
+  direction and a count of holes, so every direction is a fraction (one over one, two over one), with no angle and no
+  trigonometry, as a line on pixels; a curve on the canvas is stepped and only approached as the mesh grows finer.
+- **The chart passes the scale test.** One chart worked on a coarse canvas and on a fine one gives one picture at two
+  sizes: the chart is counts of holes, unmoved by scaling; the finished size needs the canvas's gauge, the unit carried in.
+- **The front loses the order; the back keeps it.** The front holds only where each stitch landed. Two ways of working
+  the same picture give the same front and quite different backs: the back is the record of the order the thread went
+  in. So the front is like the relay's last landing, which keeps the sums and loses the order (RLY), and the back is the
+  kept write that holds it. Only the back says how the picture was made.
+
+Where it stops: the canvas hands the stitcher its frame, and with a chart in hand even the next stitch is known ahead. It
+lies between the chains (one length carried, no frame) and a coastline (no frame, the needles ahead unread).
+
 ## 9. Continuous or discrete, by the way it is held
 
 Is the universe continuous or discrete? The question is about the whole, and the whole is a synthesis, so the answer

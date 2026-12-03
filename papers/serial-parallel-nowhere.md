@@ -7627,6 +7627,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   length carried (the thumb); the stake planted the write, a new pivot (parallax); "short or past" an order, a read's;
   the chain brought out only when close, reading settling most and a write the rest; the yard lines the blueprint. It
   stops where the chain stops turning: the even stride, not an irregular outline. No new claim.
+- **R1437** (3 Dec 2026; Tom: "What about needle point sewing", then "Add it"): needlepoint in essay 35 §8 after the
+  chains. Claude's reading, not ruled: the canvas a frame given beforehand (the DHV's positions, R1428), the stitches a
+  chain of links each a direction and a count of holes (rational slopes, no trig), the chart unmoved by the canvas's
+  gauge (the unit carried in), and the front keeping positions while the back keeps the order (RLY's lost order, a kept
+  write). No new claim.
 - **R1434** (3 Dec 2026; Tom: "1 2 then 5"): COA (`plans/coa-plan.md` + `runs/coa/`), R1427 and R1431 on sixteen
   Natural Earth islands at 1:110m, 1:50m and 1:10m, predictions committed before the data. One pivot sees less of a finer
   coast (D1, 16 of 16; medians 0.93, 0.68, 0.51) and more pivots are needed to see it (D2, medians 2, 7, 31); placing

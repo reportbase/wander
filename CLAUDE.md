@@ -900,6 +900,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1437 (Tom: "What about needle point sewing", "Add it"): needlepoint in essay 35 §8 after the chains (the canvas a
+  frame given beforehand, stitches a chain in counts of holes, the chart unmoved by the gauge, the front keeping
+  positions and the back the order); Claude's reading, not ruled, no new claim.
   R1436 (Tom: "It's like football chains for first downs", "Ok"): the chain crew in essay 35 §8 as the chain of pivots
   in a straight line (one length carried, the stake a write, "short or past" an order, the chain out only when close,
   the yard lines the blueprint); Claude's reading, not ruled, no new claim.
