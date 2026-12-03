@@ -7622,6 +7622,27 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   two halves (after R1114). CHN's ratio holds a read (the turn's direction) and an extent (the links' length ratio); the
   half-slope's viewpoint needs the next link's length, the DHV's account. "A discrete thing has a size" narrowed to writes
   with an extent. *Reads and Writes* only; Claude's choices, Tom's to overturn.
+- **R1436** (3 Dec 2026; Tom, of COA and the chain of pivots: "It's like football chains for first downs", then "Ok"):
+  the chain crew as a picture of the chain of pivots in a straight line, in essay 35 §8. Claude's reading, not ruled: one
+  length carried (the thumb); the stake planted the write, a new pivot (parallax); "short or past" an order, a read's;
+  the chain brought out only when close, reading settling most and a write the rest; the yard lines the blueprint. It
+  stops where the chain stops turning: the even stride, not an irregular outline. No new claim.
+- **R1438** (3 Dec 2026; Tom: "I've figured out the why of shv, not just the what", a note "SHV and DHV: Real-Time
+  Response and Historical Integration", then, of Claude's sharpening, "I agree … It identifies the missing explanatory
+  link"): **the SHV is present, the DHV historical; the median is what one moment can compute, the mean what a history
+  can carry.** One read holds the hemisphere at once, so its median (the corner) needs no unit and no past; a record
+  carries amounts, and a running mean's sufficient summary is a sum and a count, where an exact median needs richer
+  information about the past distribution (Tom's qualification: incremental medians exist, so not "the whole history";
+  Munro and Paterson 1980 cited from memory). Under R1239's simplification and correctness, not replacing it; extends
+  R1049. Read and write stay geometric and operational (no agency, R1065, R1346); the interacting-signals discussion is
+  motivation, not evidence (R1355); the aim explanatory compression, not universal uniformity. A test proposed, not
+  run: predict median-like or mean-like behaviour from a process's structure before looking. *Reads and Writes* §1
+  "Why the read, deeper: the present and the past".
+- **R1437** (3 Dec 2026; Tom: "What about needle point sewing", then "Add it"): needlepoint in essay 35 §8 after the
+  chains. Claude's reading, not ruled: the canvas a frame given beforehand (the DHV's positions, R1428), the stitches a
+  chain of links each a direction and a count of holes (rational slopes, no trig), the chart unmoved by the canvas's
+  gauge (the unit carried in), and the front keeping positions while the back keeps the order (RLY's lost order, a kept
+  write). No new claim.
 - **R1434** (3 Dec 2026; Tom: "1 2 then 5"): COA (`plans/coa-plan.md` + `runs/coa/`), R1427 and R1431 on sixteen
   Natural Earth islands at 1:110m, 1:50m and 1:10m, predictions committed before the data. One pivot sees less of a finer
   coast (D1, 16 of 16; medians 0.93, 0.68, 0.51) and more pivots are needed to see it (D2, medians 2, 7, 31); placing

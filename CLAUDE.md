@@ -900,6 +900,17 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1438 (3 Dec; Tom: "I've figured out the why of shv, not just the what"): **the SHV is present, the DHV historical;
+  the median is what one moment can compute, the mean what a history can carry** (a running mean's summary a sum and a
+  count, an exact median's richer). Under R1239, extending R1049. *Reads and Writes* §1 "Why the read, deeper". A test
+  proposed, not run (median-like or mean-like predicted from a process's structure first). **For new writing: say the
+  median is the read's because it is present-tense, the mean the DHV's because it is carried; no agency in "read".**
+  R1437 (Tom: "What about needle point sewing", "Add it"): needlepoint in essay 35 §8 after the chains (the canvas a
+  frame given beforehand, stitches a chain in counts of holes, the chart unmoved by the gauge, the front keeping
+  positions and the back the order); Claude's reading, not ruled, no new claim.
+  R1436 (Tom: "It's like football chains for first downs", "Ok"): the chain crew in essay 35 §8 as the chain of pivots
+  in a straight line (one length carried, the stake a write, "short or past" an order, the chain out only when close,
+  the yard lines the blueprint); Claude's reading, not ruled, no new claim.
   R1435 (Tom: "proceed with your recommendations", to review 6, `plans/rw-review-6.md`): **a pull, or any place with no
   facing summing every direction, is a *take*, not a read** (R1318, R1345, R1418's "faceless read" withdrawn as a name);
   R1317 "no write without a read or a take"; a facing a quarter turn, s and 1/s its two halves (R1106's labels narrowed);
