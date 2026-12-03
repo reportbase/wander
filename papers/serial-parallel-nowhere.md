@@ -7614,6 +7614,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1430** (3 Dec 2026; Tom: "update the physics paper and merge"): R1423–R1428 in *Reads and Writes in Physics* §1.1
+  and its head (the pivot's move the write, its size the only scale; irregularity what one pivot cannot see; the DHV any
+  shape whole in one frame, as a plotted traverse; the cycle collapsing on the stage, not closing in the play); no new
+  claim.
 - **R1429** (3 Dec 2026; Tom: "update the essays and demos and merge"): R1423–R1428 in essays 35 §8, 26 §7 and 6 §4, README
   row 35 and its `essays.html` card, notes on `two-points.html` and `parallax.html` and their `demos.html` cards; no new
   claim, no script changed, no eyes in the wording.
