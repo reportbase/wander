@@ -1,0 +1,11 @@
+D1: lower at 10m than 110m for 16/16 (100%); medians 110m 0.934, 50m 0.677, 10m 0.511
+   D1 not killed
+D2: 10m >= 110m for 16/16, strictly more for 16/16
+   D2 not killed []
+D3: place > see fails at []; median place/see 3.24
+   D3 KILLED
+D4: run ahead shorter at 10m for 16/16
+   D4 not killed
+  1:110m  median see 2.0  place 5.5  run ahead 116.4 km  capped place 0
+  1:50m  median see 7.0  place 23.5  run ahead 14.5 km  capped place 0
+  1:10m  median see 31.0  place 60.0  run ahead 0.0 km  capped place 12

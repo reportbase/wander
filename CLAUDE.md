@@ -900,6 +900,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  COA (`plans/coa-plan.md` + `runs/coa/`, 3 Dec; SPN R1434; Tom: "1 2 then 5"): R1427/R1431 on sixteen Natural Earth
+  islands at three scales (data not committed, sha256s in the plan). D1, D2 not killed (one pivot sees less of a finer coast,
+  more pivots to see it); D3 killed by my band (place/see 3.24, not 1.3–2.5); D4 not killed in its letter, degenerate at
+  1:10m (my samples coarser than the vertices). Not in any paper. Run with
+  `python3 -I runs/coa/coa.py <dir>` (shapely 2), then `python3 runs/coa/score.py`.
   R1433 (Tom: "1 2 then 5"): R1431 in the physics paper §1.1 and its head, notes on `two-points.html` and its `demos.html`
   card; Donders' and Listing's laws and scanpaths removed from physics §1.1, *Reads and Writes* §9 and both demos (R1426),
   the rolled frame said as holonomy. No new claim.

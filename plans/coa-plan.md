@@ -65,3 +65,33 @@ a new run with its own prediction.
 ## Runs
 
 (below this line, results as they came out; nothing above is edited after the run)
+
+### Run 1 (3 Dec 2026; `runs/coa/coa.py`, scored by `runs/coa/score.py`; output `runs/coa/coa1.txt`, `score1.txt`, `coa1.json`)
+
+Data (not committed): `ne_110m_land.geojson` 9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9,
+`ne_50m_land.geojson` e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b, `ne_10m_land.geojson`
+1ac90796408bc6ad6911d69448485d3c4dbf2190370080368a09976e1c9f7416 (`nvkelso/natural-earth-vector`, `master`, fetched
+3 Dec 2026). No island dropped: all sixteen found at every scale, their areas within 30% across scales.
+
+- **C1 (check):** every 1:10m outline (356 to 3,706 links) rebuilt from its reads and one link closes to under 1.2·10⁻¹⁵
+  of its perimeter. An identity, as said.
+- **D1 not killed.** The best single pivot sees less of the 1:10m coast than of the 1:110m for 16 of 16; medians 0.934,
+  0.677, 0.511 at 110m, 50m, 10m. Six islands are seen whole from one pivot at 1:110m (Iceland, Ireland, Sri Lanka,
+  Tasmania, South Island, Sicily), none at 1:50m.
+- **D2 not killed.** Pivots to see 99%: 10m more than 110m for 16 of 16 (medians 2, 7, 31). Five islands reach the cap
+  of 60 at 1:10m still short of 99% (Great Britain 0.973, Iceland 0.975, Ireland 0.989, Newfoundland 0.964, North Island
+  hits 56 and makes it), so their true counts are higher; the prediction holds regardless.
+- **D3 KILLED** (its ratio clause). Placing always took more pivots than seeing (48 of 48 island-scales), but the median
+  ratio place/see is 3.24, outside my band 1.3–2.5. The cap only lowers it: over the 36 uncapped island-scales the median
+  is 3.33 (3.0 at 110m, 3.39 at 50m). My band was guessed from PTB's octagon (2 to see, 4 to place), not derived.
+- **D4 not killed in its letter, but degenerate at 1:10m: my set-up.** The run ahead is shorter at 1:10m for 16 of 16
+  (medians 116.4, 14.5, 0.0 km). The 0.0 km medians (11 islands at 1:10m) mean the very next coast sample is hidden from
+  the one before: at 1:10m my 800 samples are 1.2 to 12.7 km apart, coarser than the outline's own vertices (1.6 to
+  3.6 km), so a chord between neighbouring samples crosses water at an inlet the sampling skips. The 110m → 50m fall
+  (116 → 14.5 km, samples finer than vertices at both) is the meaningful part; the 10m comparison measures my sampling.
+
+Post hoc, not tested: placing a coastline costs about three pivots for each pivot that sees it, at every scale, more than
+the octagon's two; seeing and placing both grow fast with the map's detail (the coast's roughness, Richardson), so the
+pivots ahead never run out on a finer map: R1431's reading holds on these outlines, its numbers are the coast's.
+A run 2, if wanted: D3′ with a band derived beforehand (from the share of coast inside inlets narrower than 2·tan 15°
+of their depth, which a pair at 30° cannot both see), and D4′ with the samples at the outline's own vertices.

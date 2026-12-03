@@ -7614,6 +7614,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1434** (3 Dec 2026; Tom: "1 2 then 5"): COA (`plans/coa-plan.md` + `runs/coa/`), R1427 and R1431 on sixteen
+  Natural Earth islands at 1:110m, 1:50m and 1:10m, predictions committed before the data. One pivot sees less of a finer
+  coast (D1, 16 of 16; medians 0.93, 0.68, 0.51) and more pivots are needed to see it (D2, medians 2, 7, 31); placing
+  always costs more than seeing, but about 3.2 times, not my guessed 1.3–2.5 (D3 killed by my band); the run ahead
+  shortens (D4 in its letter, degenerate at 1:10m where my samples are coarser than the outline's vertices). Claude's
+  reading: on a measured coast the pivots ahead never run out with detail. Not in any paper.
 - **R1433** (3 Dec 2026; Tom: "1 2 then 5"): R1431 in *Reads and Writes in Physics* §1.1 and its head (the stations
   ahead, not the hemisphere behind), and notes on `two-points.html` and the two-points card on `demos.html`. The laws of eye
   movement (Donders, Listing) and scanpaths taken out of the physics paper §1.1, *Reads and Writes* §9 and the two demos,
