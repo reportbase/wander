@@ -900,6 +900,20 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1435 (Tom: "proceed with your recommendations", to review 6, `plans/rw-review-6.md`): **a pull, or any place with no
+  facing summing every direction, is a *take*, not a read** (R1318, R1345, R1418's "faceless read" withdrawn as a name);
+  R1317 "no write without a read or a take"; a facing a quarter turn, s and 1/s its two halves (R1106's labels narrowed);
+  CHN's ratio a read (direction) plus an extent (length ratio); the half-slope's viewpoint needs a length ahead; discrete
+  states with no size open. *Reads and Writes* only; essays, physics paper, demos not yet carried. **For new writing: say a
+  take, never a faceless read; a facing is a quarter turn.**
+  COA (`plans/coa-plan.md` + `runs/coa/`, 3 Dec; SPN R1434; Tom: "1 2 then 5"): R1427/R1431 on sixteen Natural Earth
+  islands at three scales (data not committed, sha256s in the plan). D1, D2 not killed (one pivot sees less of a finer coast,
+  more pivots to see it); D3 killed by my band (place/see 3.24, not 1.3–2.5); D4 not killed in its letter, degenerate at
+  1:10m (my samples coarser than the vertices). Not in any paper. Run with
+  `python3 -I runs/coa/coa.py <dir>` (shapely 2), then `python3 runs/coa/score.py`.
+  R1433 (Tom: "1 2 then 5"): R1431 in the physics paper §1.1 and its head, notes on `two-points.html` and its `demos.html`
+  card; Donders' and Listing's laws and scanpaths removed from physics §1.1, *Reads and Writes* §9 and both demos (R1426),
+  the rolled frame said as holonomy. No new claim.
   R1432 (Tom: "update the essays and merge"): R1431 in essays 35 §8, 26 §7 and 6 §4, README row 35 and its `essays.html`
   card; no new claim.
   R1431 (Tom: "its no so much that you can't see the back hemispere, rather you can't know the next perturbation or pivot,

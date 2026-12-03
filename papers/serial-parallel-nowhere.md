@@ -7614,6 +7614,24 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1435** (3 Dec 2026; a review pasted by Tom, `plans/rw-review-6.md`, then "proceed with your recommendations"): **a place
+  with no facing that takes in every direction summed is a *take*, not a read** (R1318's and R1345's "faceless read"
+  withdrawn as a name: it fails every test of D2, D5, D6); R1317 reads "no write without a read or a take", R1313's "no
+  read anywhere" no look anywhere. The hypothesis's failure clause cannot fail for a take (its focus its place); spontaneous
+  decay the first clause's test case; RWC's kick and drift the separable case. A facing is a quarter turn, s and 1/s its
+  two halves (after R1114). CHN's ratio holds a read (the turn's direction) and an extent (the links' length ratio); the
+  half-slope's viewpoint needs the next link's length, the DHV's account. "A discrete thing has a size" narrowed to writes
+  with an extent. *Reads and Writes* only; Claude's choices, Tom's to overturn.
+- **R1434** (3 Dec 2026; Tom: "1 2 then 5"): COA (`plans/coa-plan.md` + `runs/coa/`), R1427 and R1431 on sixteen
+  Natural Earth islands at 1:110m, 1:50m and 1:10m, predictions committed before the data. One pivot sees less of a finer
+  coast (D1, 16 of 16; medians 0.93, 0.68, 0.51) and more pivots are needed to see it (D2, medians 2, 7, 31); placing
+  always costs more than seeing, but about 3.2 times, not my guessed 1.3–2.5 (D3 killed by my band); the run ahead
+  shortens (D4 in its letter, degenerate at 1:10m where my samples are coarser than the outline's vertices). Claude's
+  reading: on a measured coast the pivots ahead never run out with detail. Not in any paper.
+- **R1433** (3 Dec 2026; Tom: "1 2 then 5"): R1431 in *Reads and Writes in Physics* §1.1 and its head (the stations
+  ahead, not the hemisphere behind), and notes on `two-points.html` and the two-points card on `demos.html`. The laws of eye
+  movement (Donders, Listing) and scanpaths taken out of the physics paper §1.1, *Reads and Writes* §9 and the two demos,
+  by R1426: a room swept's rolled frame is said as holonomy. No new claim.
 - **R1432** (3 Dec 2026; Tom: "update the essays and merge"): R1431 in essays 35 §8, 26 §7 and 6 §4, README row 35 and its
   `essays.html` card; no new claim.
 - **R1431** (3 Dec 2026; Tom: "lets foreground the contrast between shv and dhv how they draw irregular shapes. its no so
