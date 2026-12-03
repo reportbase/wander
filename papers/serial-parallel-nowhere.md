@@ -7614,6 +7614,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1427** (3 Dec 2026; Tom: "seems to me that irregular shapes are the best way to conceptualize this."; "and the
+  contrast between irregular shapes and circles. SHV is irregular, DHV is regular."; "add it"): **the SHV is irregular,
+  the DHV regular.** A shape's irregularity is what a read cannot see and a write reveals (one pivot reads every
+  star-shaped outline alike, PTB; a moved pivot, its move the scale, tells them apart); the circle the one shape needing
+  no write. Claude's precision, kept: the SHV's stage is regular (R1107); the paint and the path are irregular. *Reads and
+  Writes* §9 before "An irregular polygon is built by parallax too".
 - **R1426** (3 Dec 2026; Tom: "seems to me that this is the math of changing focus."; "for observation, the write is
   memory"; "the point is the write can be anything with scale. the scale is the paralox."; "human vision is very
   complicated so we should not lean on it to explain simple geometric concepts if we can avoid it."; "but paralaox requires

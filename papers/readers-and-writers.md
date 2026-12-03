@@ -3250,6 +3250,15 @@ own corner, its inside the near field and its outside the far. Along a chain eac
 traverse); parallax is what two neighbouring pivots do to a thing off the chain. Told in full in `papers/parallax.md`
 §5¾; no number there is new.
 
+*Irregular shapes and the circle: the SHV and the DHV* (R1427; Tom: "seems to me that irregular shapes are the best way to
+conceptualize this."; "and the contrast between irregular shapes and circles. SHV is irregular, DHV is regular."; "add
+it"). The irregularity of a shape is exactly what a read cannot see and a write reveals: from one pivot every
+star-shaped outline reads alike (PTB: the pairs the same for every star-shaped perturbation, the reaches carrying it,
+R1331), and only a moved pivot, its move the scale (R1426), tells them apart. The circle is the one shape that needs no
+write: every reach the thumb, nothing to place. So the SHV meets the irregular, built pivot by pivot and never closed
+(CHN, RWC's precession, the relay's sums), while the regular shape, held whole, is the DHV's (R643, R717, R1289). The
+SHV's stage stays regular, the same at every look (R1107); what is irregular is the paint and the path.
+
 *An irregular polygon is built by parallax too* (R1423; Tom: "The irregular polygons also use paralax of they reset the
 pivot"; "Add it"). One pivot describes, in directions, only what is star-shaped from it (R1331). A regular polygon has
 such a point, its centre, so traces from one pivot reach every corner; an irregular one often has none, and part of its
