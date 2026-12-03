@@ -7614,6 +7614,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (it took the analogues' first 0.1 s jump) against low, fast-fading releases. Run 2 (three triple-pendulum swings): Q1,
   Q2 killed and Q3 void, because there are no near returns in six coordinates over 10 s. Untested, not refuted: a test
   needs repeated releases from one start, or a long chaotic record. In no paper.
+- **R1431** (3 Dec 2026; Tom: "lets foreground the contrast between shv and dhv how they draw irregular shapes. its no so
+  much that you can't see the back hemispere, rather you can't know the next perturbation or pivot, it might be occluded,
+  regardless, you have not read that multiple pivots ahead."): **from a standpoint an irregular shape is drawn forward,
+  one pivot at a time, the pivots ahead unread (hidden, or in plain view but not yet read from); the limit is the pivots
+  ahead, not the hemisphere behind. From no standpoint every pivot is known at once, as positions in one frame.**
+  *Reads and Writes*' front, after the chain-of-pivots paragraph ("An irregular shape, drawn from one standpoint and from
+  none"), and a clause in §9's R1427 passage. Claude's precision: even unhidden, one pivot reads every star-shaped
+  outline alike (R1331), so the next pivot is found only on reaching it.
 - **R1430** (3 Dec 2026; Tom: "update the physics paper and merge"): R1423–R1428 in *Reads and Writes in Physics* §1.1
   and its head (the pivot's move the write, its size the only scale; irregularity what one pivot cannot see; the DHV any
   shape whole in one frame, as a plotted traverse; the cycle collapsing on the stage, not closing in the play); no new

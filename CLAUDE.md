@@ -900,6 +900,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1431 (Tom: "its no so much that you can't see the back hemispere, rather you can't know the next perturbation or pivot,
+  it might be occluded, regardless, you have not read that multiple pivots ahead."): **from a standpoint an irregular shape
+  is drawn forward, a pivot at a time, the pivots ahead unread; from no standpoint every pivot is known at once.**
+  Foregrounded in *Reads and Writes*' front (after the chain-of-pivots paragraph) and §9. **For new writing: say the
+  SHV's limit is the pivots ahead, not the hemisphere behind.**
   R1430 (Tom: "update the physics paper and merge"): R1423–R1428 in *Reads and Writes in Physics* §1.1 and its head; no
   new claim.
   R1429 (Tom: "update the essays and demos and merge"): R1423–R1428 in essays 35 §8, 26 §7 and 6 §4, README row 35 and its
