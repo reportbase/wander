@@ -341,7 +341,9 @@ where one stands is one pivot with many traces (R1413): each thing focused on a 
 and irregular, with no closure needed. Parallax is the change of the pivot (Tom, R1414): the pivot's move is the write,
 its size the only scale, and the distance comes counted in moves (R1426). A shape's irregularity is what one face cannot
 see and a moved pivot reveals; the circle is the one shape needing no move, and the DHV holds any shape whole, as
-positions in one frame (R1427–R1428).
+positions in one frame (R1427–R1428). What a face lacks is not the hemisphere behind it but the pivots ahead: an
+irregular shape is drawn forward a pivot at a time, the next found only on reaching it, hidden or simply not yet read
+from (R1431).
 
 The framing of this section is Tom's (SPN R1017, R1018, R1020–R1024, R1026, R1027, R1028, R1029, R1030, R1031, R1110, R1112, R1114), the wording mine. Older wordings in the series
 that give a facing "a half turn" (R233, R450, `facing.html`'s facing turning to 180°) predate it and are to be
