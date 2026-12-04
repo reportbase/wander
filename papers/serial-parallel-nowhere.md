@@ -7644,6 +7644,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1456** (4 Dec 2026; Tom: "Did you add the discussion about trig and arc tan", then "Yes"): R1453–R1454 in essay 14 §6,
+  "An angle is a completion, and a tower hides in it", and its sources. No new claim.
 - **R1455** (4 Dec 2026; Tom: "Update the papers"): PEX, PTA, MJA and the shared engine carried into the papers: *Reads and
   Writes in Physics* §10 "Three engines, one tower" and its Code and data; `physics.md` §2.4; the run record
   (`papers/reads-and-writes-runs.md` §5); *Reads and Writes*' Code and data. No new claim.

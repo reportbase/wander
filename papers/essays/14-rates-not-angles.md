@@ -288,6 +288,21 @@ runs; *Reads and Writes* §1 "Where π and e are content"; the twenty-third essa
 On 107 standard formulas the count is 18 (NTX): a textbook's laws mostly carry amounts. Laws that relate directions
 and take no limit lose π or e about three times in five on either list (DVA, looked at afterwards).
 
+**An angle is a completion, and a tower hides in it.** Two more differences between the angle and the rate came out of
+a pool engine. First, a sine or an arctangent is had only as a limit, a series or an iteration cut off at some precision
+with π inside it; a slope or a share is had in a fixed number of steps, fractions and at most one square root. The line
+is finite against completed, not algorithm against none: a rate costs arithmetic too, but it finishes. The engine plays
+its whole game, every contact, cushion and spin, with no trigonometric call; the angles are the dual hemispherical
+vantage's way of writing the game down afterwards. ("The universe does not have a CPU," Tom put it: his reading, since
+these essays say how a description is written, not what the world does.) Second, a system's constants, each stated
+against the one above, cancel down a tower to one amount at the top (a/b · b/c = a/c); written in angles the same chain
+is a sum of angles, each term reached through one transcendental function and read back through another, and the
+cancellation happens out of sight. The cushion's contact, quoted with an angle and its sine and cosine, is in rates the
+height of the cushion's nose over the ball's radius, s = h/R − 1, and √(1 − s²): one step down from the ball, in view.
+So the arctangent's index and the angle's hidden tower are one complaint: an angle stands where a sweep's steps should,
+and the steps are where the geometry is easiest to see. Whether that matters is a preference; that it is a difference is
+not (*Reads and Writes* §1, after "Collapsing the tower is such a law").
+
 ## 7. It has been done
 
 This is not only a way of talking. The draw project's Tangent Bridge, the theorem behind its curve format, was proved in
@@ -623,4 +638,4 @@ can be trig-free").
 
 The geometry is in *Observation from Somewhere* (archived since 30 October and kept for its proofs; the current account is *Reads and Writes*, rewritten 10 November on R788 with read and write): §2, "Zero, and a new zero" (the turn met, not computed; tangent
 addition); §4, "Why the corner sits at 45°", "Why there are two sweeps, and only two" and "Rates, not angles" (arc over
-chord and chord over arc, the dual hemispherical vantage's 1, and payload per direction); §7.1 (the uniform turn and the Cauchy).
+chord and chord over arc, the dual hemispherical vantage's 1, and payload per direction); §7.1 (the uniform turn and the Cauchy). The pool engine with no trigonometric call and one top is in `plans/eng-plan.md` and `plans/pex-plan.md` (`pool-engine.js`); the angle as a completion and the tower it hides, in *Reads and Writes* §1 (R1453, R1454).
