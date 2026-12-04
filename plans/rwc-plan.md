@@ -142,7 +142,8 @@ tightened them the same day, before any code.
 
 Set-up. Two bodies, G = 1, total mass 1, separation 1 on a circle (and e = 0.5 where said), leapfrog, h = P/2000 unless
 said. A late take: body i takes body j's pull from j's written place at the retarded time t_r with
-|x_i(t) − x_j(t_r)| = c·(t − t_r), found by bisection on j's kept history (the history is writes, kept). v/c from 0.005 to
+|x_i(t) − x_j(t_r)| = c·(t − t_r), found on j's kept history (the history is writes, kept) by fixed-point iteration t_r ← t − |x_i(t) − x_j(t_r)|/c, a
+contraction by v/c, in place of bisection (amended before any code, for speed), j's place between written steps by a cubic through four. v/c from 0.005 to
 0.04, v the bodies' speed in the centre-of-mass frame. Per-body clocks: body i kicks itself only at its own ticks h_i,
 taking j's latest written place; drifts as before.
 
@@ -153,13 +154,16 @@ taking j's latest written place; drifts as before.
   equal masses (2π·v/c in each body's own speed v = v_rel/2), (3π/4)·v_rel/c for masses 1 : 3. Worked out by hand before
   the run (the two tangential pulls' torques summed over a period; the same formula a Gemini note gave, checked). Bounds:
   the first orbit's gain within 10% of the formula for v/c ≤ 0.02 at both mass ratios, positive, linear (the gain per
-  doubling of v/c within 20% of 2), and secular (the gain in orbits 91–100 within 30% of that in orbits 1–10 at
-  v_rel/c = 0.005). v/c below means v_rel/c. Kill: no secular growth, the wrong sign, or any bound missed.
+  doubling of v/c within 20% of 2), and secular (the gain ΔL per orbit, in absolute terms, in orbits 91–100 within 30% of that in
+  orbits 1–10 at v_rel/c = 0.005: as the orbit grows the torque falls as a^(−3/2) and the period rises as a^(3/2), so the
+  absolute gain per orbit stays put while the relative one falls with v_rel; amended before any code, the relative form
+  would have been killed by the orbit's own growth). v/c below means v_rel/c. Kill: no secular growth, the wrong sign, or any bound missed.
 - **L2 (the third law breaks with mass, and with drift).** In the centre-of-mass frame (total momentum zero at the start):
   equal masses keep total momentum to rounding (10⁻¹² of Σ m|v|; the half turn about the centre of mass carries each late
   pull onto the other's negative). Masses 1 : 3: the two tangential pulls differ by (Gm₁m₂/a²)·|v₂ − v₁|/c, a net force
   turning with the orbit, so total momentum oscillates at first order in v/c (its amplitude per doubling within 20% of 2)
-  and does not drift on the circle (the mean over orbits 91–100 within 10% of that over orbits 1–10). Equal masses with the
+  and does not grow (its largest size in orbits 91–100 at most its largest in orbits 1–10; the amplitude falls as 1/a as
+the orbit widens; amended before any code from a "mean" form the widening would have broken). Equal masses with the
   pair given a drift of 0.1·v_rel in a fixed direction: momentum not kept, the symmetry gone. Kill: momentum kept at
   1 : 3 or under the drift, or broken at 1 : 1 in the centre-of-mass frame.
 - **L3 (aim at where the partner is carried to).** Taking the pull toward the partner's retarded place carried forward by
@@ -183,7 +187,10 @@ taking j's latest written place; drifts as before.
 - **A4 (the pairing keeps the laws, not the energy band).** A3's sequence is symplectic Euler with variable steps, each step
   symplectic. h₂ = 2h₁: the merged steps repeat every 2h₁, so the energy error stays in a band (its spread over orbits 91–100
   within 50% of that over orbits 1–10). h₂ = √2·h₁: the merged steps never repeat, and the energy error drifts (a straight
-  line fitted to it over 100 orbits more than three of its own standard errors from flat). Kill: a drift at 2, or a band at
+  line fitted to it over 100 orbits more than three of its own standard errors from flat, the energy read once an orbit at
+  the same phase, when the line between the bodies passes its starting direction, so the fit's errors are not the
+  in-orbit wiggle). Clock 2 starts at t₀ = 0.3·h₁ in both (a note, 4 Dec, taken: started together, every tick of the
+  2h₁ clock falls on one of the h₁ clock's and the merged steps are plain h₁; offset, they run 0.3h₁, 0.7h₁, h₁, repeating). Kill: a drift at 2, or a band at
   √2. This one is a guess: whether an aperiodic sequence of symplectic steps drifts is not settled here by any argument.
 
 What would count: L1 and L2 are classical (Laplace's argument that gravity's speed must far exceed light's unless the
