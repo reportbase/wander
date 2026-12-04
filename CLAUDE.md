@@ -911,6 +911,13 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   (`runs/pta/pta.py asis|dimless|all`, a venv with pooltool and Panda3D 1.10.16): A1 killed in its letter (an angle
   prefilter, a share test in content), A2–A4 not killed, A6 killed (19 of 20 scaled shots part); with Alciatore's c,
   `u_sp_proportionality` and the 10⁻⁶ m contact spacer scaled, all 20 bitwise the same game. Not in any paper.
+  PEX (`plans/pex-plan.md` + `runs/pex/pex.mjs scale|han|squirt|roll|jaws|solve`, 4 Dec; SPN R1449; Tom: "expland the pool
+  engine … integrate … the tower"): `play-trick.html` rewritten with one top (R, G; `setTop`, `RATIO`), every amount a
+  ratio of its unit, and four new pieces of physics: Han's cushion (`han`, shares, no angle), squirt (a slope), the cloth's
+  slope (`?slope=`), pockets with jaws (`RAILS`, `NOSES`, `HOLES`). 35 shots bitwise the same at four times the top (X1);
+  Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
+  at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
+  `__trick.scaleTest(4, __trick.refShots())`.**
   MJA (`plans/mja-plan.md` + `runs/mja/mja.py asis|scaled|order`, 4 Dec; SPN R1448; Tom: "Proceed"): PTA's audit on MuJoCo
   4.1.0 (a venv, not committed; source read at tag 4.1.0), a stepped soft-contact engine. B1, B3, B6 not killed (the only
   angle the quaternion's turn; reversed order order-free under Newton, not PGS; with tick, `solref` and `solimp`'s width
@@ -3071,10 +3078,12 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   textbook checks run with it off); a ball in the air above the cushion's nose (1.27 R) flies off the table and is
   respotted. Tried and taken out: the cloth's grip during the slate press (at 0.195 it kinked massés instead of curving).
   Power 2–60; `?tip=fx,fy&chalk=0&el=`; hook `strikeOf`, `tip`, `chalk`, `elev`, `spinChecks`.
+  Since PEX (4 Dec, SPN R1449): one top (R, G), every amount a ratio (`__trick.scaleTest`); Han's cushion, squirt, the
+  cloth's slope (`?slope=`) and pockets with jaws; hook adds `top`, `scaleTest`, `refShots`, `han`, `slope`, `cushions`.
   Challenges (11 Oct, Tom: "yes", to a challenges mode): fifteen puzzles in the layout menu, one mechanic each (½-ball,
   bank, kick, jump, massé, a blind thin cut, stun, draw, follow, two rails, cannon, combination, the throw, the row of
-  four, the break; two rails and the throw added with play and feel, Tom: "1,3": the throw is a frozen pair 8° off the
-  pocket that only a slow hit grips in, power 10–17 on this engine, almost none with the grip off). Each
+  four, the break; two rails and the throw added with play and feel, Tom: "1,3": the throw is a frozen pair 13° off the
+  pocket (8° until PEX's jaws) that only a slow hit grips in, power 11–13 on this engine, almost none with the grip off). Each
   fixes "see" (0 shows only the white to the ghost ball; the later ones put the pot past sight); balls can't be moved; a
   missed try puts them back and says why; par from the window of aim around a reference shot (`sol`, found by search on
   this engine). Best per challenge in localStorage only. `?challenge=<id>`; hook `challenges`, `setChallenge`, `trial`,

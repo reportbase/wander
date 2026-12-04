@@ -315,7 +315,11 @@ try {
     // the strike: the tip meets the white on h + v = 1 where chosen on its face; bare, it turns the white sin φ = fx (30° at ½);
     // chalked, inside the grip, the white stays on the cue's line and takes spin; the textbook results of spin on this engine
     const b30 = T.strikeOf(0, 0.5, 0, 14, 0), bl = T.strikeOf(0, -0.5, 0, 14, 0), g = T.strikeOf(0, 0.3, 0.2, 14, T.MU_TIP), sc = T.spinChecks();
-    o.strike = T.strikeOf(0, 0, 0).dir === 0 && Math.abs(b30.turn + 30) < 1e-9 && Math.abs(bl.turn - 30) < 1e-9 && b30.w.every(x => Math.abs(x) < 1e-9) && g.grip && g.turn === 0 && g.w[1] > 0;
+    o.strike = T.strikeOf(0, 0, 0).dir === 0 && Math.abs(b30.turn + 30) < 1e-9 && Math.abs(bl.turn - 30) < 1e-9 && b30.w.every(x => Math.abs(x) < 1e-9) && g.grip && g.w[1] > 0
+      // chalked inside the grip, struck right, the white squirts left of the cue's line (PEX 3): tan α = (5/2)b√(1 − b²)/(1 + 20 + (5/2)(1 − b²))
+      && Math.abs(Math.tan(-g.turn * Math.PI / 180) - 2.5 * 0.3 * Math.sqrt(0.91) / (21 + 2.5 * 0.91)) < 1e-9;
+    // the tower (PEX X1): three reference shots at four times the top, the same game bit for bit
+    o.tower = T.scaleTest(4, T.refShots().filter(r => ['half', 'bank', 'masse'].includes(r.id))).every(r => r.same);
     o.spin = { roll: sc.rollSlip < 1e-9, follow: Math.abs(sc.follow - sc.followPred) < 0.005, stun: Math.abs(sc.stun) < 0.05, draw: sc.draw < 0.5, english: sc.englishVx * sc.rightX > 0.3, miscue: !sc.miscue.grip && sc.miscue.turn < 0 && sc.miscue.turn > -44.5,
       cutThrow: sc.cutThrow > 0.5 && sc.cutThrow < 4.5, sideThrow: sc.sideThrow < -0.3 && sc.sideThrow > -4.5, passed: sc.passed < 0, masse: Math.abs(sc.masseBend) > 10, jump: sc.jumpCleared && sc.jumpPeak > 2 * 0.45,
       followGrip: sc.followGrip < sc.followPred - 0.01 && sc.followGrip > 0.15, backspinPassed: sc.backspinPassed > 0, offTable: sc.offTable };
@@ -330,7 +334,7 @@ try {
     // the throw challenge is the grip's (CUE run 2): with the balls' grip off, its reference shot misses
     T.setChallenge('throw'); T.solve(); T.grip(0); o.throwNeedsGrip = T.check() !== null; T.grip(null); o.throwSolves = T.check() === null;
     T.setLayout('rack'); o.chOff = T.challenge() === null; return o; });
-  if (!pt.same || !pt.full || !pt.hv || !pt.exact || !pt.plays || pt.combo !== '4' || pt.sight !== '/4' || !pt.rt || !pt.strike || !pt.spinOK || pt.chFail.length || !pt.chTries || !pt.chOff || !pt.throwNeedsGrip || !pt.throwSolves) failures.push(`[play-trick.html] ${JSON.stringify(pt)}`);
+  if (!pt.same || !pt.full || !pt.hv || !pt.exact || !pt.plays || pt.combo !== '4' || pt.sight !== '/4' || !pt.rt || !pt.strike || !pt.tower || !pt.spinOK || pt.chFail.length || !pt.chTries || !pt.chOff || !pt.throwNeedsGrip || !pt.throwSolves) failures.push(`[play-trick.html] ${JSON.stringify(pt)}`);
   // play and feel: a shot played through (not jumped to its end) sounds the cue's tap, each ball on ball and each pocket;
   // and pulling the strip down and letting go shoots
   {

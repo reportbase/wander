@@ -1,0 +1,10 @@
+{
+ "x1same": 35,
+ "x1worst": 0,
+ "x1": [],
+ "x1bsame": 35,
+ "x1bworst": 0,
+ "ctlSame": 0,
+ "ctlWorst": 1,
+ "n": 35
+}

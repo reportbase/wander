@@ -1,0 +1,137 @@
+[
+ {
+  "id": "half",
+  "was": null,
+  "found": {
+   "a": -56.75,
+   "p": 12
+  },
+  "window": 1.75
+ },
+ {
+  "id": "bank",
+  "was": null,
+  "found": {
+   "a": 54.9,
+   "p": 12
+  },
+  "window": 0.41000000000000003
+ },
+ {
+  "id": "kick",
+  "was": null,
+  "found": {
+   "a": 55.8,
+   "p": 18
+  },
+  "window": 0.61
+ },
+ {
+  "id": "jump",
+  "was": null,
+  "found": {
+   "a": 22.2,
+   "p": 60
+  },
+  "window": 1.59
+ },
+ {
+  "id": "masse",
+  "was": null,
+  "found": {
+   "a": 26,
+   "p": 26
+  },
+  "window": 0.89
+ },
+ {
+  "id": "thin",
+  "was": null,
+  "found": {
+   "a": 70,
+   "p": 16
+  },
+  "window": 2.41
+ },
+ {
+  "id": "stun",
+  "was": null,
+  "found": {
+   "a": 29.25,
+   "p": 20
+  },
+  "window": 2.69
+ },
+ {
+  "id": "draw",
+  "was": null,
+  "found": {
+   "a": -23.43,
+   "p": 23
+  },
+  "window": 1.85
+ },
+ {
+  "id": "follow",
+  "was": null,
+  "found": {
+   "a": 49.19,
+   "p": 12
+  },
+  "window": 1.3
+ },
+ {
+  "id": "tworail",
+  "was": null,
+  "found": {
+   "a": 16.85,
+   "p": 36.5
+  },
+  "window": 0.33
+ },
+ {
+  "id": "cannon",
+  "was": null,
+  "found": {
+   "a": -19.1,
+   "p": 30
+  },
+  "window": 1.68
+ },
+ {
+  "id": "combo",
+  "was": null,
+  "found": {
+   "a": 14.65,
+   "p": 12
+  },
+  "window": 1.8
+ },
+ {
+  "id": "throw",
+  "was": null,
+  "found": {
+   "a": -68,
+   "p": 12
+  },
+  "window": 0.21
+ },
+ {
+  "id": "row",
+  "was": null,
+  "found": {
+   "a": 24,
+   "p": 16
+  },
+  "window": 4.01
+ },
+ {
+  "id": "break",
+  "was": null,
+  "found": {
+   "a": 7.5,
+   "p": 50
+  },
+  "window": 0.85
+ }
+]

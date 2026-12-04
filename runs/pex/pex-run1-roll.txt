@@ -1,0 +1,8 @@
+{
+ "acc": -0.6500029563903809,
+ "want57": 0.55,
+ "wantNet": -0.6499999999999999,
+ "MU": 1.2,
+ "restMoved2pc": true,
+ "restMoved": false
+}
