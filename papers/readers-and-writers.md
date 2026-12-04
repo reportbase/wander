@@ -884,7 +884,13 @@ its order in view. Tom (R1458): "actors sweep, they don't index. if your pivot i
 pologyon. if your sweep is not achored, your sweep has a new pivot." Whatever has a standpoint (and everything reads, R1065) engages the
 stage by sweeping, never by index: with its pivot anchored, focus after focus is a new trace from the same pivot, and the
 path they draw is an irregular polygon, built forward and never closed by a read (§9, "A room swept from one place",
-R1413, R1427); with the pivot not anchored, the sweep has a new pivot, which is parallax (R1414, R1426). The second objection: an angle's sine or arctangent is had only as a limit, a series or an iteration
+R1413, R1427); with the pivot not anchored, the sweep has a new pivot, which is parallax (R1414, R1426). With the pivot stable there are two
+things going on (Tom, R1460: "with a stable pivot, you sweep between each trace. there are two things going on, the trace
+itself, and the sweep that connects each trace."): each trace, the fan from the pivot's home to a focus; and the sweep that
+connects one trace to the next, a turn counted from where the last ended, its slope composed with the last by (s + a)/(1 − sa)
+(R1328). Each trace starts a new zero (R327), so the connecting sweeps are relations between traces, never totals. The
+arctangent measures every direction as a total from one fixed home, so it runs the two together, and the connecting sweeps
+disappear into one number (Claude's reading of how the two points meet). The second objection: an angle's sine or arctangent is had only as a limit, a series or an iteration
 cut off at a chosen precision, π inside it, where a slope or a share is had in a fixed number of steps (finite arithmetic
 and, at most, a root; WOS, ARC); the pool engine ran its whole game with no trigonometric call (ENG, PEX). In Tom's words
 the universe has no CPU, kept as his reading, since this paper says how a description is written, not what the world

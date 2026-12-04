@@ -7644,6 +7644,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1460** (4 Dec 2026; Tom: "with a stable pivot, you sweep between each trace.   there are two things going on, the trace
+  itself, and the sweep that connects each trace."): **two things with a stable pivot: each trace (the fan to a focus) and the
+  sweep connecting traces (a turn from where the last ended, composed by (s + a)/(1 − sa), R1328)**. Claude's reading, not
+  ruled: arctan, a total from one fixed home, runs the two together. *Reads and Writes* §1, after R1458's sentence.
 - **R1459** (4 Dec 2026; Tom: "the point I'm trying to make is that arctan conflates the sweep to make it look like an
   index."): **arctan folds the sweep (the ordered fan from home) into one number, so a direction looks like a slot gone to**;
   the integral is how it does it. The lead of R1457's paragraph in *Reads and Writes* §1 and essay 14 §6.
