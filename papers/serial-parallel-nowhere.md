@@ -7635,6 +7635,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   not the DHV (R1240); the look the retarded place, the pull the present (MVM). A test proposed, not run: a multistep
   integrator keeps momentum (a linear invariant) but not angular momentum or the energy band. README row ("thirty-eight
   essays"), `essays.html` card, smoke count 38 (not run). No paper changed.
+- **R1445** (4 Dec 2026; Tom: "Proceed with the test"): essay 38 §6's test run as MST (`plans/mst-plan.md`,
+  `runs/mst/`), predictions committed first, doubles and 40 digits, two and three bodies, 1000 orbits. Adams–Bashforth
+  2–4 (a record of earlier pulls) keeps momentum to rounding and loses angular momentum and the energy band, drifting
+  about linearly, 10⁵–10¹⁰ past leapfrog at the same step; leapfrog and Störmer's two-place form keep both laws to the
+  arithmetic (10⁻³⁶ – 10⁻⁴⁰ at 40 digits). Run 1's M1, M2 killed by my bound and measure (doubles' rounding), M4, M5 by
+  my set-up (a linear drift sits on "≥ 10×"); run 2's N4′, N5′ killed in their letter by my broken-run clause (three
+  broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
+  record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
+  essay 38 §6 refined. Classical.
 - **R1443** (4 Dec 2026; a review of *Reads and Writes* pasted by Tom, taken where Claude agrees, R863): the four
   R1438–R1442 paragraphs in the Abstract collapsed into one ("Why the read, deeper: the present and the past; the mean
   and the median"), with the stage's median (the corner, fixed by the exchange, computed from nothing) kept apart from the

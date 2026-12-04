@@ -92,3 +92,27 @@ are broken.
 - **N5′.** In every unbroken Adams–Bashforth run the energy's late error is ≥ 3 × its early error; for leapfrog late ≤ 1.1
   × early in all four runs.
 - **N6′.** Leapfrog's energy band at P/600 is between 3.5 and 4.5 times smaller than at P/300, in both systems.
+
+### Run 2 (4 Dec 2026, `runs/mst/mst2.py`, output `runs/mst/mst-run2.txt`)
+
+N1′, N3′, N6′ not killed; N4′ and N5′ killed in their letter by my broken-run clause, every unbroken run passing them.
+
+- **N1′ not killed.** In 40-digit arithmetic, 4,000 steps: leapfrog keeps momentum to 2·10⁻⁴⁰ and angular momentum to
+  1·10⁻³⁸; Störmer's two-place form 2·10⁻³⁷ and 8·10⁻³⁶. Run 1's M1 and M2 kills were the doubles' rounding: both laws
+  are kept exactly, to the arithmetic's precision.
+- **N3′ not killed.** Adams–Bashforth keeps momentum to 1·10⁻¹⁴ – 3·10⁻¹⁴ in all twelve runs.
+- **N6′ not killed.** Leapfrog's band 3.99 (A) and 4.02 (B) times smaller at P/600.
+- **N4′, N5′ killed by the clause "more than two broken".** Three runs broke at the coarser step (A P/300 AB2 and AB3,
+  B P/300 AB3: energy off 0.77, 12.4, 10.3). In all nine unbroken runs angular momentum's late error is 8.3–12.4 × its
+  early one and ≥ 6.1·10⁴ × leapfrog's at the same step (AB4, B, P/600: 2.7·10⁻⁶ against
+  4.4·10⁻¹¹; AB2, A, P/600: 2.1·10⁻² against 6.9·10⁻¹¹); the energy's late error is 8.6–12.4 × its early one; leapfrog's
+  1.000–1.004. So the drift is there in every run that kept its orbit; the coarse step broke more Adams–Bashforth runs
+  than I allowed.
+
+What the two runs show, read together (Claude's, not ruled): a record of earlier pulls (Adams–Bashforth) keeps momentum,
+a linear law, to rounding, and loses angular momentum and the energy's band, drifting about linearly in time, by five to
+ten orders past leapfrog at the same step; a record of two places (Störmer) keeps both exactly, being the sum in other
+coordinates, and pays only in floating point, through difference quotients. So essay 38 §6's "keeping only the sum" is
+refined: what keeps the exact laws is a record *equivalent to* the present place and the carried sum, not a record of
+the past pulls; the record's size is not the point. Classical throughout (symplectic and symmetric methods against
+Adams–Bashforth); no run 3 planned.

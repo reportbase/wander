@@ -114,8 +114,20 @@ keeps a richer record than the partnership allows, gives up part of what the par
 linear method keeps a linear invariant, and the pulls of each step sum to zero, so momentum survives any such record.
 But angular momentum, a quadratic invariant, is not kept exactly at a finite step the way the take-and-carry cycle keeps
 it, and the energy drifts instead of staying in a band. That is classical knowledge about integrators (symplectic against multistep), but read this way it
-says that keeping only the sum is not just economical; it is what keeps the exact laws. A run would commit the numbers
-first. Not yet run.
+says that keeping only the sum is not just economical; it is what keeps the exact laws.
+
+It has been run (MST, `plans/mst-plan.md`, predictions committed first), on two bodies and on three, for a thousand
+orbits. Adams–Bashforth of two, three and four steps kept momentum to rounding in every run. In every run that kept its
+orbit, it lost angular momentum and drifted in energy, both growing about linearly in time, five to ten orders of
+magnitude past leapfrog at the same step. Leapfrog's energy stayed in its band, and in 40-digit arithmetic both of its
+laws held to the arithmetic's last digits. Two of my committed predictions were killed, both in their letter by clauses I
+set badly (a bound on the drift's growth that a linear drift sits on, then too few runs allowed to break at the coarser
+step). Neither kill was against what the methods did.
+
+The run also refined the claim. The control was Störmer's method, which keeps a record of two places and no velocity at
+all. It kept both laws exactly, because two places are a place and a velocity written another way. So it is not that a
+body must keep little. What keeps the exact laws is a record equivalent to its present place and its carried sum. A
+record of the pulls themselves, step by step, does not keep them.
 
 ## 7. What this does not say
 

@@ -900,6 +900,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  MST (`plans/mst-plan.md` + `runs/mst/`, 4 Dec; SPN R1445; Tom: "Proceed with the test"): essay 38 §6's test. Adams–Bashforth
+  keeps momentum and loses angular momentum and the energy band (10⁵–10¹⁰ past leapfrog); leapfrog and Störmer's two places
+  keep both to the arithmetic. M1, M2, M4, M5, N4′, N5′ killed by my bounds, measure and clauses, the substance holding.
+  What keeps the exact laws is a record equivalent to place and carried sum, not a small record; essay 38 §6 refined.
   R1444 (4 Dec; Tom: "Gravity may be this partnership", "Create a new essay that explores this."): essay 38,
   `papers/essays/38-the-pull-and-the-carried-sum.md` (Newton's cannon): the present pull (a take, no memory) and the
   carried sum (velocity); halves differ by tense, not statistic. Claude's reading. Smoke count 38 (not run).
