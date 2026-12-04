@@ -900,6 +900,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1439 (4 Dec; Tom: "'DHV is the mean; SHV is the median' may be the cleanest statement of the principle"): **DHV is
+  the mean, SHV the median; the read is independent of the history, never erasing it** (a read writes nothing; a write
+  made from the present read can depart from the average; the record changes only by a write). *Reads and Writes* §1.
+  **For new writing: never say the SHV discards or erases history; say the next write departs from the average.**
   R1438 (3 Dec; Tom: "I've figured out the why of shv, not just the what"): **the SHV is present, the DHV historical;
   the median is what one moment can compute, the mean what a history can carry** (a running mean's summary a sum and a
   count, an exact median's richer). Under R1239, extending R1049. *Reads and Writes* §1 "Why the read, deeper". A test

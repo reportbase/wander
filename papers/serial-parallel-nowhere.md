@@ -7627,6 +7627,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   length carried (the thumb); the stake planted the write, a new pivot (parallax); "short or past" an order, a read's;
   the chain brought out only when close, reading settling most and a write the rest; the yard lines the blueprint. It
   stops where the chain stops turning: the even stride, not an irregular outline. No new claim.
+- **R1439** (4 Dec 2026; Tom: "'DHV is the mean; SHV is the median' may be the cleanest statement of the principle";
+  "DHV is what history averages; SHV is what the present can select"; "Yes", to Claude's reading of independence, not
+  erasure): **DHV is the mean, SHV the median**; the present read is not bound to the history. By R652, R653 and R1143 a
+  read writes nothing and never carried the history (the past reaches it only as paint), so the SHV does not erase the
+  record; the write made from the present read can depart from the average, and the record changes only by a write.
+  The record a resource, not a command; what is retained decided by writes, what governs the next write the read. Tom's
+  closing question (erase, or act independently?) answered as independently. *Reads and Writes* §1 "DHV is the mean;
+  SHV is the median". A passage in it attributed "discarding history" to Claude; it was not Claude's.
 - **R1438** (3 Dec 2026; Tom: "I've figured out the why of shv, not just the what", a note "SHV and DHV: Real-Time
   Response and Historical Integration", then, of Claude's sharpening, "I agree … It identifies the missing explanatory
   link"): **the SHV is present, the DHV historical; the median is what one moment can compute, the mean what a history
