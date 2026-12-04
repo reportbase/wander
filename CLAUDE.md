@@ -918,6 +918,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  MPD (`plans/mpd-plan.md` + `runs/mpd/mpd.mjs`, 4 Dec; SPN R1467): `pool-engine.js` against measured shots (Mathavan et al.
+  2014's five snooker shots, 2009's cushion; PDFs not committed, sha256s in the plan), no constant changed: ball speeds and
+  the cue ball's angle within 3.8% and 1.8° but for one shot both the engine and the paper's model miss; Han's cushion a flat
+  0.811 against a measured ratio rising to 0.95 and falling (C2 killed). A pool cushion's measurements would be the fair test.
   R1466 (4 Dec; Tom: "ok proceed"): RWC run 4 (`runs/rwc/rwc4.mjs`, 1 s): three bodies, a clock per pair, never together, the
   time common; momentum and angular momentum exact (T1); the figure-eight broken at T₈/500 and /1000 by the unequal steps
   (T2, T3 killed; post hoc a shared tick or equal offset clocks keep it), kept with a first-order band from T₈/2000 (T4).

@@ -7644,6 +7644,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1467** (4 Dec 2026; Tom: "ok, lets return to the pool engine. whats next", then "proceed"): MPD (`plans/mpd-plan.md`,
+  `runs/mpd/mpd.mjs`), the pool engine's first test against measured shots, predictions first, no constant changed. Mathavan
+  et al. 2014's five rolling snooker shots: the object ball's speed within 3.8% (S1 not killed), the cue ball's speed and
+  angle within 3.0% and 1.8° on four, shot 1 off by 11.6% and 3.0° (S2, S3 killed), where the paper's own model misses the
+  same way. Mathavan et al. 2009's square cushion rebounds: the engine's ratio a flat 0.811 (C1), the measured rising to 0.95
+  near 1 m/s and falling to 0.80 (C2 killed): Han's fixed restitution is wrong in shape against a snooker cushion. Classical.
 - **R1466** (4 Dec 2026; Tom: "ok proceed", to the three-body run offered after RWC run 3): RWC run 4 (`plans/rwc-plan.md`,
   `runs/rwc/rwc4.mjs`), predictions committed first. Three bodies on the figure-eight, a clock per pair (h, √2·h, √3·h,
   never ticking together), each pair's impulse equal and opposite, every body drifted to the tick's moment (the time
