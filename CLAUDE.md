@@ -918,6 +918,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  R1464 (4 Dec; Tom: "merge #691 … run RWC run 3"): RWC run 3 (`runs/rwc/rwc3.mjs`, 2 s): late takes break angular momentum
+  secularly at 4π(μ/M)(v_rel/c) an orbit and momentum for unequal masses (L1, L2); aimed where the partner is carried, third
+  order (L3); per-body clocks keep the laws only paired, a shared tick at the pair's level (A2, A3); A1 killed by my code, A4
+  killed (a never-repeating clock kept its energy band). Not in any paper.
   R1463 (4 Dec; Tom: "Hemisphere"): **a read holds the whole front hemisphere, plane and space; the facing is the sweep from
   the look to the horizon, held every way round it; quadrants and octants the DHV's sign slices.** r ↔ 1/r and the corner
   belong to each sweep, not to the solid angle (0.293 within one thumb, half within √3). Narrows R1105, R1106.

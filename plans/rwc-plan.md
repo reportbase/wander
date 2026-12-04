@@ -201,3 +201,43 @@ momentum L2 loses must be carried by writes in the medium between the bodies as 
 here as a reading to look at after the run, not ruled. The test is whether the cycle's exact laws (run 2's C2)
 belong to the shared tick and the present take, and which piece of the DHV's referee each one needs. Nothing here is new
 physics. Not yet run.
+
+### Run 3 (4 Dec 2026; SPN R1464; Tom: "merge #691, offset the 2:1 clock in A4, and run RWC run 3")
+
+`node runs/rwc/rwc3.mjs` (2 s; output `runs/rwc/rwc3-out.json`), post hoc `node runs/rwc/rwc3-posthoc.mjs`. Four amendments
+were made before any code (above, marked): L1's secular test in absolute gain, L2's 1 : 3 bound on the largest size, A4's
+offset clock and once-an-orbit fit, the retarded solve by iteration. Verdicts: L1, L2, L3, A2, A3 not killed; A1 killed by
+my code; A4 killed.
+
+- **L1, not killed.** First orbit against 4π(μ/M)(v_rel/c): 1 : 1 at 0.005, 0.01, 0.02, 0.04 ratio 1.0000, 1.0001, 1.0003,
+  1.0012; 1 : 3 1.0000, 1.0000, 1.0001, 1.0005; per doubling 2.0001 to 2.0017. Secular: ΔL per orbit 3.92706·10⁻³ in orbits
+  1–10 and 3.92700·10⁻³ in 91–100 (ratio 1.0000) while L grew ×2.571 (1,358,717 steps): the late take pumps the orbit out
+  at a fixed angular momentum per orbit, Laplace's result.
+- **L2, not killed.** Equal masses in the centre-of-mass frame: total momentum 0 exactly over 100 orbits (the two bodies'
+  arithmetic is each other's negative, bit for bit). Masses 1 : 3: the largest |ΔP|/Σm|v| 2.48·10⁻³ in orbits 1–10, 1.16·10⁻³
+  in 91–100 (the amplitude falling with the widening orbit); first-orbit amplitude per doubling of v/c 1.986, 1.973, 1.949,
+  first order. Equal masses drifting at 0.1·v_rel: 4.66·10⁻³ in three orbits.
+- **L3, not killed.** The carried aim's gain per orbit 1.309·10⁻⁷, 1.047·10⁻⁶, 8.371·10⁻⁶, 6.681·10⁻⁵ at 0.005 … 0.04, per
+  doubling 7.999, 7.995, 7.981: third order; at 0.01 3.3·10⁻⁵ of L1's. Controls: the instantaneous pull −1.7·10⁻¹⁵; h
+  halved at 0.005, 1.30896·10⁻⁷ against 1.30903·10⁻⁷. Post hoc, not predicted: the equal-mass gain is (π/3)(v_rel/c)³ to
+  four figures (1.0470 at 0.01).
+- **A1, killed by my code.** "Bitwise the same: false": the shared leapfrog took round(T/h) = 20000 steps and the clocks
+  19999 ticks (n·h ≤ T in floating point). Post hoc at equal counts: bitwise the same, at 1 : 1 and 1 : 3. Momentum 0 and
+  angular momentum 4.9·10⁻¹⁵ in the run as made.
+- **A2, not killed.** Unpaired, over ten orbits, h₁ then h₁/2: h₂ = 2h₁ momentum 1.57·10⁻³ → 7.84·10⁻⁴ (×1.996), angular
+  momentum 2.33·10⁻² → 1.20·10⁻² (×1.945); h₂ = √2h₁ 2.19·10⁻³ → 1.11·10⁻³ (×1.982), 5.23·10⁻² → 2.78·10⁻² (×1.881).
+- **A3, not killed.** Paired on the merged clocks (306,000 and 348,250 events over 100 orbits): momentum 0 exactly,
+  angular momentum 2.5·10⁻¹⁴ and 3.6·10⁻¹⁴. As said before the run, with two bodies this is a variable-step shared tick.
+- **A4, killed.** The √2 clock, whose merged steps never repeat, kept a band like the 2 : 1 clock's (7.2067·10⁻⁷ in orbits
+  1–10 and in 91–100; the once-an-orbit slope −0.37 standard errors): the guess was wrong, no drift in 100 orbits. The 2 : 1
+  clause was also killed in its letter by my measure: its band held (ratio 1.0000), but its once-an-orbit energy drifts by
+  1.6·10⁻¹⁵ an orbit, 8.9 standard errors, which is rounding (1.5·10⁻¹³ over 100 orbits against a band of 7.7·10⁻⁷); a
+  slope measured against its own scatter at the rounding floor tests the arithmetic. Post hoc: the energy read once an orbit
+  at one phase is the same to 10⁻¹³ in both (the band is the in-orbit wiggle).
+
+What it says, Claude's reading, not ruled: the cycle's exact laws in runs 1–2 (momentum, angular momentum) belong to the
+present take and the pairing. Take the pull late and both go at first order (angular momentum secularly, momentum with
+unequal masses or a drift); aim the take where the partner is carried to and the loss falls to third order (the content
+of a moving source's field, MVM, inside the cycle; Carlip 1999's cancellation is general relativity's own). Clocks per body
+keep the laws only paired, and paired they are a shared tick again at the pair's level, with the energy band kept even on
+a schedule that never repeats. Classical throughout (Laplace 1805, multiple time stepping); nothing here is new physics.
