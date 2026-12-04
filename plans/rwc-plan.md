@@ -160,7 +160,8 @@ taking j's latest written place; drifts as before.
   would have been killed by the orbit's own growth). v/c below means v_rel/c. Kill: no secular growth, the wrong sign, or any bound missed.
 - **L2 (the third law breaks with mass, and with drift).** In the centre-of-mass frame (total momentum zero at the start):
   equal masses keep total momentum to rounding (10⁻¹² of Σ m|v|; the half turn about the centre of mass carries each late
-  pull onto the other's negative). Masses 1 : 3: the two tangential pulls differ by (Gm₁m₂/a²)·|v₂ − v₁|/c, a net force
+  pull onto the other's negative). Masses 1 : 3: the two tangential pulls differ by (Gm₁m₂/a²)·|v₁ + v₂|/c (as vectors; the plan first wrote |v₂ − v₁| meaning the
+  difference of the speeds, corrected after the run, the numbers unchanged), a net force
   turning with the orbit, so total momentum oscillates at first order in v/c (its amplitude per doubling within 20% of 2)
   and does not grow (its largest size in orbits 91–100 at most its largest in orbits 1–10; the amplitude falls as 1/a as
 the orbit widens; amended before any code from a "mean" form the widening would have broken). Equal masses with the
@@ -171,7 +172,7 @@ the orbit widens; amended before any code from a "mean" form the widening would 
   a charge and for linearized gravity), cancels L1's first-order gain: what is left is the acceleration's ½a·(t − t_r)²,
   radial at the retarded time, so the tangential part and the torque are third order. Bounds: the gain per orbit at
   v/c = 0.01 at most a hundredth of L1's, and scaling as (v/c)³ (per doubling within 25% of 8). Kill: less than a
-  hundredfold drop, or a scaling slower than (v/c)². (General relativity's own cancellation, Carlip 1999, is the classical
+  hundredfold drop, or a scaling slower than (v/c)². (General relativity's own cancellation, Carlip 2000, is the classical
   neighbour: there the velocity terms come from the field's equations, here from the take's aim.)
 - **A1 (the shared tick, the control).** Per-body clocks with h₁ = h₂: runs 1–2's leapfrog exactly (bitwise), momentum and
   angular momentum kept to rounding.
@@ -201,3 +202,80 @@ momentum L2 loses must be carried by writes in the medium between the bodies as 
 here as a reading to look at after the run, not ruled. The test is whether the cycle's exact laws (run 2's C2)
 belong to the shared tick and the present take, and which piece of the DHV's referee each one needs. Nothing here is new
 physics. Not yet run.
+
+### Run 3 (4 Dec 2026; SPN R1464; Tom: "merge #691, offset the 2:1 clock in A4, and run RWC run 3")
+
+`node runs/rwc/rwc3.mjs` (2 s; output `runs/rwc/rwc3-out.json`), post hoc `node runs/rwc/rwc3-posthoc.mjs`. Four amendments
+were made before any code (above, marked): L1's secular test in absolute gain, L2's 1 : 3 bound on the largest size, A4's
+offset clock and once-an-orbit fit, the retarded solve by iteration. Verdicts: L1, L2, L3, A2, A3 not killed; A1 killed by
+my code; A4 killed.
+
+- **L1, not killed.** First orbit against 4π(μ/M)(v_rel/c): 1 : 1 at 0.005, 0.01, 0.02, 0.04 ratio 1.0000, 1.0001, 1.0003,
+  1.0012; 1 : 3 1.0000, 1.0000, 1.0001, 1.0005; per doubling 2.0001 to 2.0017. Secular: ΔL per orbit 3.92706·10⁻³ in orbits
+  1–10 and 3.92700·10⁻³ in 91–100 (ratio 1.0000) while L grew ×2.571 (1,358,717 steps): the late take pumps the orbit out
+  at a fixed angular momentum per orbit, Laplace's result.
+- **L2, not killed.** Equal masses in the centre-of-mass frame: total momentum 0 exactly over 100 orbits (the two bodies'
+  arithmetic is each other's negative, bit for bit). Masses 1 : 3: the largest |ΔP|/Σm|v| 2.48·10⁻³ in orbits 1–10, 1.16·10⁻³
+  in 91–100 (the amplitude falling with the widening orbit); first-orbit amplitude per doubling of v/c 1.986, 1.973, 1.949,
+  first order. Equal masses drifting at 0.1·v_rel: 4.66·10⁻³ in three orbits.
+- **L3, not killed.** The carried aim's gain per orbit 1.309·10⁻⁷, 1.047·10⁻⁶, 8.371·10⁻⁶, 6.681·10⁻⁵ at 0.005 … 0.04, per
+  doubling 7.999, 7.995, 7.981: third order; at 0.01 3.3·10⁻⁵ of L1's. Controls: the instantaneous pull −1.7·10⁻¹⁵; h
+  halved at 0.005, 1.30896·10⁻⁷ against 1.30903·10⁻⁷. Post hoc, not predicted: the equal-mass gain is (π/3)(v_rel/c)³ to
+  four figures (1.0470 at 0.01).
+- **A1, killed by my code.** "Bitwise the same: false": the shared leapfrog took round(T/h) = 20000 steps and the clocks
+  19999 ticks (n·h ≤ T in floating point). Post hoc at equal counts: bitwise the same, at 1 : 1 and 1 : 3. Momentum 0 and
+  angular momentum 4.9·10⁻¹⁵ in the run as made.
+- **A2, not killed.** Unpaired, over ten orbits, h₁ then h₁/2: h₂ = 2h₁ momentum 1.57·10⁻³ → 7.84·10⁻⁴ (×1.996), angular
+  momentum 2.33·10⁻² → 1.20·10⁻² (×1.945); h₂ = √2h₁ 2.19·10⁻³ → 1.11·10⁻³ (×1.982), 5.23·10⁻² → 2.78·10⁻² (×1.881).
+- **A3, not killed.** Paired on the merged clocks (306,000 and 348,250 events over 100 orbits): momentum 0 exactly,
+  angular momentum 2.5·10⁻¹⁴ and 3.6·10⁻¹⁴. As said before the run, with two bodies this is a variable-step shared tick.
+- **A4, killed.** The √2 clock, whose merged steps never repeat, kept a band like the 2 : 1 clock's (7.2067·10⁻⁷ in orbits
+  1–10 and in 91–100; the once-an-orbit slope −0.37 standard errors): the guess was wrong, no drift in 100 orbits. The 2 : 1
+  clause was also killed in its letter by my measure: its band held (ratio 1.0000), but its once-an-orbit energy drifts by
+  1.6·10⁻¹⁵ an orbit, 8.9 standard errors, which is rounding (1.5·10⁻¹³ over 100 orbits against a band of 7.7·10⁻⁷); a
+  slope measured against its own scatter at the rounding floor tests the arithmetic. Post hoc: the energy read once an orbit
+  at one phase is the same to 10⁻¹³ in both (the band is the in-orbit wiggle).
+
+What it says, Claude's reading, not ruled: the cycle's exact laws in runs 1–2 (momentum, angular momentum) belong to the
+present take and the pairing. Take the pull late and both go at first order (angular momentum secularly, momentum with
+unequal masses or a drift); aim the take where the partner is carried to and the loss falls to third order (the content
+of a moving source's field, MVM, inside the cycle; Carlip 2000's cancellation is general relativity's own). Clocks per body
+keep the laws only paired, and paired they are a shared tick again at the pair's level, with the energy band kept even on
+a schedule that never repeats. Classical throughout (Laplace 1805, multiple time stepping); nothing here is new physics.
+
+Post hoc 2 (4 Dec, after the run; a Gemini note on L2, checked, R863; `node runs/rwc/rwc3-posthoc2.mjs`). To first order in
+v/c the net force on the pair is F₁₂ + F₂₁ = (Gm₁m₂/(r²c))·[3(r̂·(v₁ + v₂))r̂ − (v₁ + v₂)] (rederived here: each body's
+pull toward the partner's place a delay r/c back, its direction lagging by −v_j·r/c and its strength changed by the
+distance's lag). The three cases are its three values of v₁ + v₂: zero for equal masses in the centre-of-mass frame;
+−2v₂ for 1 : 3, square to r̂ and turning with the orbit, so |ΔP| reaches 2|F_net|/ω, 2.500·10⁻³ of Σm|v| against the run's
+2.482·10⁻³; 2V for a drift in the orbit's plane, whose orbit average is V·Gm₁m₂/(r²c), a steady push along the drift
+(side by side a drag −2V, end on +4V), 5.06·10⁻³ over the run's three orbits against its largest 4.66·10⁻³ (the turning part
+riding on it). Taken: the formula, checked against the run. Not taken as a result, kept as a reading: that the momentum
+the pair loses must be held as writes in the space between, without a shared clock (classically it is the field's
+momentum; R1316, R1317 bear on it; not ruled). The carried aim (L3's) on L2's two broken cases, three orbits: 1 : 3
+1.25·10⁻⁵, 5.00·10⁻⁵, 2.00·10⁻⁴ at v/c = 0.005, 0.01, 0.02 (second order, against the late take's first order); the drift
+1.18·10⁻⁷, 9.42·10⁻⁷, 7.53·10⁻⁶ (third order). The aim ahead removes L2's first-order breach as it removes L1's.
+
+Post hoc 3 (4 Dec; a second Gemini note, checked, R863; no new run). The carried aim leaves each body misjudging its
+partner by −½a_j·τ², radial (the centripetal pull), so each apparent distance is longer by ½a_j·τ² and each pull weaker.
+With a_i = Gm_j/r² the two weakenings differ unless m₁ = m₂, a net radial force Gm₁m₂·|a₁ − a₂|·τ²/r³ turning with the orbit;
+with r = 1, M = 1 and τ = r/c the largest |ΔP|/Σm|v| is ((m₂ − m₁)/M)·(v_rel/c)², 0.5·(0.005)² = 1.25·10⁻⁵ for 1 : 3,
+against post hoc 2's 1.250·10⁻⁵. The ½ there is the mass difference, not a constant. For the drift (equal masses, the two
+weakenings equal at second order) the run shows third order; the note's mechanism (the two delays differing by O(V/c)) is
+plausible and not worked out here, and its match to (v/c)³ is in scale only. Not taken: that no direct body-to-body take
+closes the momentum budget without a shared clock or a field. Only a linear carry was tested; classically a direct
+interaction conserves momentum to first post-Newtonian order (the Darwin and Einstein–Infeld–Hoffmann Lagrangians, with
+forces off the line between the bodies), and Wheeler–Feynman's direct action keeps it at every order with half-advanced
+takes. A take that carries the acceleration too, or the EIH force, would test it; not planned.
+
+A note after the run (4 Dec; a third Gemini note, checked, R863; nothing run). On A4, a reading kept, not tested: the
+merged clocks' steps do not depend on where the bodies are, so each step is symplectic with its own shadow energy
+(symplectic Euler: H + h·H₁ + …, first order, not leapfrog's h²), and on a schedule neither resonant with the orbit nor set
+by the state the shifts between shadows average out instead of adding; a state-set step (shorter when the bodies are
+closer) or a clock resonant with the orbit is the classical way to make a band drift. One √2 schedule over 100 orbits is
+all A4 shows. On the direct-action counterexamples: Darwin's and EIH's forces are expansions at equal coordinate times
+(radiation reaction takes energy at 2.5PN; linear momentum's recoil is 3.5PN, not 2.5PN as the note had it), and
+Wheeler–Feynman needs advanced takes, so a strictly late take without a common time is the case run 3 touched, and only
+with a velocity carry. On A3 with three bodies (the note's suggestion, not planned): pair clocks AB, BC, CA, each pair's
+impulses equal and opposite on its own ticks, keep momentum and angular momentum exactly, but every impulse still needs
+both bodies drifted to one moment, so the schedule is the pairs' and the time they drift in is still common.

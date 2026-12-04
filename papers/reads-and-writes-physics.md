@@ -1074,6 +1074,21 @@ It changes no physics. It sorts, and the sort gives four working rules.
   frame and the simultaneity of distant events would fail that test and be measured; in a world without one they pass.
   Stated before any run, it could be put to real data where a convention is in question (a parallax zero-point; the
   epoch of a clock).
+- **The cycle without a shared tick, for later consideration** (RWC run 3, R1464; [exact], not counted as support; `plans/rwc-plan.md`, `runs/rwc/rwc3.mjs`).
+  RWC's runs 1–2 keep momentum and angular momentum exactly, but they step every body on one tick and take each pull from
+  the partner's present place, both the DHV's. Run 3 took them away one at a time on two bodies. Taken late (the
+  partner's place a light time back), angular momentum grows by 4π(μ/M)(v_rel/c) an orbit, secularly (Laplace's 1805
+  result), and momentum breaks at first order for unequal masses or a drifting pair, the net force
+  (Gm₁m₂/(r²c))·[3(r̂·(v₁ + v₂))r̂ − (v₁ + v₂)]. Aimed where the partner is carried by its velocity, the losses fall to
+  third order (angular momentum, (π/3)(v_rel/c)³ for equal masses) and second or third (momentum, ((m₂ − m₁)/M)(v_rel/c)²
+  for unequal masses), as a moving source's field carries them (MVM; Carlip 2000 for general relativity). A clock per
+  body keeps both laws only when the kicks are paired, and paired the pair's ticks are a shared clock again; the energy
+  band survived a never-repeating schedule. Every number is classical. What it says about the central hypothesis, read
+  plainly: the cycle's exact laws, as RWC has them, belong to the present take and a common time, so a cycle of late takes
+  with no common time does not yet keep them; whether a take carrying more (the acceleration, or EIH's velocity terms)
+  or something in the space between closes the budget is open. Recorded here, not in *Reads and Writes*; Darwin's and
+  EIH's direct interactions keep momentum to first post-Newtonian order at equal coordinate times, and Wheeler–Feynman's
+  with advanced takes, so a field is not shown to be needed.
 
 ## Code and data
 
@@ -1148,15 +1163,22 @@ Review* 4, 345–376.
 Bullock, J. M., Mallada González, L., Tamme, R., Götzenberger, L., White, S. M., Pärtel, M. and Hooftman, D. A. P.
 (2017). A synthesis of empirical plant dispersal kernels. *Journal of Ecology* 105(1), 6–19.
 
+Carlip, S. (2000). Aberration and the speed of gravity. *Physics Letters A* 267, 81–87.
+
 Clark, J. S., Silman, M., Kern, R., Macklin, E. and HilleRisLambers, J. (1999). Seed dispersal near and far: patterns
 across temperate and tropical forests. *Ecology* 80(5), 1475–1494.
 
 Curry, J. J., Den Hartog, E. A. and Lawler, J. E. (1997). Radiative lifetimes of Dy I and Dy II. *Journal of the Optical Society of America B* 14, 2788.
 
+Darwin, C. G. (1920). The dynamical motions of charged particles. *Philosophical Magazine* 39, 537–551.
+
 Drescher, M. et al. (2002). Time-resolved atomic inner-shell spectroscopy. *Nature* 419, 803–807.
 
 Einstein, A. (1915). Die Feldgleichungen der Gravitation. *Sitzungsberichte der Königlich Preußischen Akademie der
 Wissenschaften* 1915, 844–847.
+
+Einstein, A., Infeld, L. and Hoffmann, B. (1938). The gravitational equations and the problem of motion. *Annals of
+Mathematics* 39, 65–100.
 
 Ellis, G. F. R. and Baldwin, J. E. (1984). On the expected anisotropy of radio source counts. *Monthly Notices of the
 Royal Astronomical Society* 206, 377.
@@ -1198,10 +1220,10 @@ Letters A* 128, 391–394.
 
 Haff, P. K. (1983). Grain flow as a fluid-mechanical phenomenon. *Journal of Fluid Mechanics* 134, 401.
 
-Hammer, S. (1945). Estimating ore masses in gravity prospecting. *Geophysics* 10(1), 50–62.
-
 Hagley, E. W. and Pipkin, F. M. (1994). Separated oscillatory field measurement of hydrogen 2S₁/₂–2P₃/₂ fine structure
 interval. *Physical Review Letters* 72, 1172–1175.
+
+Hammer, S. (1945). Estimating ore masses in gravity prospecting. *Geophysics* 10(1), 50–62.
 
 Henderson, D. (1975). A simple equation of state for hard discs. *Molecular Physics* 30, 971.
 
@@ -1218,6 +1240,8 @@ Advances* 6, eaaz1310.
 
 Kato, S. and McCullagh, P. (2020). Some properties of a Cauchy family on the sphere derived from the Möbius
 transformations. *Bernoulli* 26(4), 3224–3248.
+
+Laplace, P.-S. (1805). *Traité de mécanique céleste*, vol. 4. Paris: Courcier.
 
 Larin, I. et al. (PrimEx-II Collaboration) (2020). Precision measurement of the neutral pion lifetime. *Science* 368, 506–509.
 
@@ -1248,10 +1272,10 @@ lifetime discrepancy.
 Peebles, P. J. E. and Wilkinson, D. T. (1968). Comment on the anisotropy of the primeval fireball. *Physical Review* 174,
 2168.
 
-Penrose, R. and Rindler, W. (1984). *Spinors and Space-Time*, Volume 1. Cambridge University Press.
-
 Penrose, R. (1959). The apparent shape of a relativistically moving sphere. *Proceedings of the Cambridge Philosophical
 Society* 55, 137.
+
+Penrose, R. and Rindler, W. (1984). *Spinors and Space-Time*, Volume 1. Cambridge University Press.
 
 Planck Collaboration (2020). Planck 2018 results VI: cosmological parameters. *Astronomy and Astrophysics* 641, A6.
 
@@ -1285,6 +1309,9 @@ Einstein locality conditions. *Physical Review Letters* 81, 5039–5043.
 
 Weisskopf, V. and Wigner, E. (1930). Berechnung der natürlichen Linienbreite auf Grund der Diracschen Lichttheorie.
 *Zeitschrift für Physik* 63, 54–73.
+
+Wheeler, J. A. and Feynman, R. P. (1945). Interaction with the absorber as the mechanism of radiation. *Reviews of
+Modern Physics* 17, 157–181.
 
 Wigner, E. (1939). On unitary representations of the inhomogeneous Lorentz group. *Annals of Mathematics* 40(1),
 149–204.

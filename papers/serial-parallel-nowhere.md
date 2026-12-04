@@ -7644,6 +7644,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1464** (4 Dec 2026; Tom: "merge #691, offset the 2:1 clock in A4, and run RWC run 3"): #691 merged; RWC run 3 run
+  (`plans/rwc-plan.md`, `runs/rwc/rwc3.mjs`), four amendments before any code. L1 not killed (the late take's gain per orbit
+  4π(μ/M)(v_rel/c) to 10⁻³, secular at a fixed ΔL per orbit as the orbit widens, Laplace); L2 not killed (equal masses in the
+  centre-of-mass frame keep momentum exactly, 1 : 3 and a drift break it at first order, oscillating); L3 not killed (the carried
+  aim leaves a third-order gain, post hoc (π/3)(v_rel/c)³); A1 killed by my code (a step count), equal post hoc; A2 not killed
+  (unpaired clocks lose both laws at order h); A3 not killed (paired, kept to rounding, a shared tick at the pair's level); A4
+  killed (the never-repeating clock kept its energy band; the 2 : 1 slope a rounding artifact of my measure). Claude's reading,
+  not ruled: the cycle's exact laws belong to the present take and the pairing. Not in any paper.
 - **R1463** (4 Dec 2026; Tom, choosing "Hemisphere (Recommended)" with a Gemini note pasted): **a read holds the whole
   hemisphere in front, in the plane and in space**; the facing (slope 0 to ∞, the exchange, the corner at 1) is the sweep
   from the look out to the horizon, held in every direction round the look; quadrants and octants are the DHV's sign
