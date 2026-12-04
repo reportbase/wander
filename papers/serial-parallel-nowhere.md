@@ -7644,6 +7644,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1459** (4 Dec 2026; Tom: "the point I'm trying to make is that arctan conflates the sweep to make it look like an
+  index."): **arctan folds the sweep (the ordered fan from home) into one number, so a direction looks like a slot gone to**;
+  the integral is how it does it. The lead of R1457's paragraph in *Reads and Writes* §1 and essay 14 §6.
 - **R1458** (4 Dec 2026; Tom: "the sweep is how the actors engage with the stage."; "actors sweep, they don't index.    if your
   pivot is anchored, your sweep creates an irregular pologyon.      if your sweep is not achored, your sweep has a new
   pivot."): **actors sweep, never index**: anchored, focus after focus is a new trace from one pivot and draws an irregular

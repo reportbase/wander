@@ -863,8 +863,10 @@ from shares. So R793's split (a read in slopes, the DHV in angles) is also a bui
 shows, in angles it must be dug out. That is a clear difference; whether it matters is a preference, as Ω against π is (R918).
 **A reading**, resting on PEX; not ruled.
 
-Two further objections to the angle form, Tom's, are not preference. The first and stronger: the arctangent is an
-integral. θ = arctan s = ∫₀ˢ du/(1 + u²) is the accumulated measure of the sweep from home to s (the Cauchy's heat, §3), read
+Two further objections to the angle form, Tom's, are not preference. The first and stronger, in Tom's words (R1459):
+"arctan conflates the sweep to make it look like an index." It takes the sweep from home to a direction, the ordered fan
+with everything between, and hands back one number, so the sweep looks like a slot gone to. That is what the arctangent
+is: an integral. θ = arctan s = ∫₀ˢ du/(1 + u²) is the accumulated measure of the sweep from home to s (the Cauchy's heat, §3), read
 against its completed total Ω = ∫₀^∞ du/(1 + u²). A slope s = v/h is a local relation, had at the standpoint with nothing
 summed; an angle is a total over the fan from home, which is why it reads as an index, as though the turn were a dial
 already completed whose slots can be gone to from outside, as an index goes to a slot of an array whose length is known
