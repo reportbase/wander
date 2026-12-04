@@ -1,0 +1,22 @@
+V1 same as main: 35 of 35
+V6 trig calls during 35 event shots: {"cos":35,"sin":35,"asin":35} | ms events 473 tick 464
+V2 scale test bit for bit: 35 of 35 
+V3 spinChecks (switch on): {"rollSlip":1.7763568394002505e-15,"follow":0.2998460749102105,"followPred":0.3,"stun":0.02301369047619067,"draw":0.23631398809522597,"englishVx":-0.8072600936524605,"rightX":-1,"grip":{"turn":-1.7606708353246625,"w":[0,16.666666666666664,-11.111111111111112],"grip":true},"bare":{"turn":-29.99999999
+V4: 12 of 15 solve; [{"id":"masse","solved":false,"why":"the 2 stayed up","near":[24.05,27]},{"id":"throw","solved":false,"why":"the 2 stayed up","near":null},{"id":"break","solved":false,"why":"none went in","near":[5.75,51.5]}]
+V5 half       1.84e-2 2.40e-3 2.91e-4 true
+V5 bank       1.02e-2 9.24e-4 2.15e-4 true
+V5 kick       1.79e-2 1.50e-3 5.27e-4 true
+V5 jump       4.58e-3 7.30e-1 7.75e-1 false
+V5 masse      Infinity 9.58e-1 1.21e+0 false
+V5 thin       1.40e-2 4.64e-3 1.57e-3 true
+V5 stun       1.41e-2 3.01e-3 6.90e-4 true
+V5 draw       1.93e-1 9.09e-2 5.75e-3 true
+V5 follow     9.12e-3 1.19e-3 8.71e-5 true
+V5 tworail    1.97e-1 2.06e-2 2.35e-3 true
+V5 cannon     1.29e+0 1.16e+0 4.60e-1 false
+V5 combo      1.17e-2 8.31e-4 2.72e-4 true
+V5 throw      Infinity 3.08e-1 2.69e-1 false
+V5 row        1.23e-2 1.28e-2 1.27e-3 false
+V5 break      Infinity 1.94e+0 1.07e-1 true
+V5 shots converging (≥2 each fourfold): 10 of 15
+{"V1":true,"V2":true,"V4":false,"V5":true,"V6":false}

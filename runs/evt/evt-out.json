@@ -1,0 +1,537 @@
+{
+ "V1": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "V6": {
+  "calls": {
+   "cos": 35,
+   "sin": 35,
+   "asin": 35
+  },
+  "shots": 35
+ },
+ "timing": {
+  "eventsMs": 473.4863579999999,
+  "tickMs": 463.6722350000002,
+  "events": [
+   8,
+   8,
+   10,
+   116,
+   75,
+   12,
+   5,
+   5,
+   6,
+   13,
+   22,
+   10,
+   16,
+   15,
+   159,
+   96,
+   113,
+   255,
+   277,
+   268,
+   205,
+   1039,
+   69,
+   146,
+   278,
+   158,
+   380,
+   230,
+   71,
+   152,
+   210,
+   229,
+   410,
+   78,
+   105
+  ],
+  "airTicks": [
+   0,
+   0,
+   0,
+   114,
+   63,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "V2": [
+  {
+   "id": "half",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "bank",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "kick",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "jump",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "masse",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "thin",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "stun",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "draw",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "follow",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "tworail",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "cannon",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "combo",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "throw",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "row",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break0",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break1",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break2",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break3",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break4",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break5",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break6",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break7",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break8",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break9",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break10",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break11",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break12",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break13",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break14",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break15",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break16",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break17",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break18",
+   "same": true,
+   "worst": 0
+  },
+  {
+   "id": "break19",
+   "same": true,
+   "worst": 0
+  }
+ ],
+ "V3": {
+  "rollSlip": 1.7763568394002505e-15,
+  "follow": 0.2998460749102105,
+  "followPred": 0.3,
+  "stun": 0.02301369047619067,
+  "draw": 0.23631398809522597,
+  "englishVx": -0.8072600936524605,
+  "rightX": -1,
+  "grip": {
+   "turn": -1.7606708353246625,
+   "w": [
+    0,
+    16.666666666666664,
+    -11.111111111111112
+   ],
+   "grip": true
+  },
+  "bare": {
+   "turn": -29.99999999999999,
+   "w": [
+    0,
+    0,
+    0
+   ],
+   "grip": false
+  },
+  "miscue": {
+   "turn": -13.46324746873218,
+   "w": [
+    0,
+    23.804761428476162,
+    0
+   ],
+   "grip": false
+  },
+  "cutThrow": 3.5104302109697265,
+  "sideThrow": -3.3893176261079283,
+  "passed": -2.660137860032949,
+  "masseBend": 48.21660020602103,
+  "backspinPassed": 3.4497704006008254,
+  "offTable": true,
+  "followGrip": 0.2543312561674007,
+  "jumpVy": 22.98133329356934,
+  "jumpLand": 33,
+  "jumpPeak": 1.6665749549865723,
+  "jumpCleared": true
+ },
+ "V4": [
+  {
+   "id": "half",
+   "solved": true
+  },
+  {
+   "id": "bank",
+   "solved": true
+  },
+  {
+   "id": "kick",
+   "solved": true
+  },
+  {
+   "id": "jump",
+   "solved": true
+  },
+  {
+   "id": "masse",
+   "solved": false,
+   "why": "the 2 stayed up",
+   "near": [
+    24.05,
+    27
+   ]
+  },
+  {
+   "id": "thin",
+   "solved": true
+  },
+  {
+   "id": "stun",
+   "solved": true
+  },
+  {
+   "id": "draw",
+   "solved": true
+  },
+  {
+   "id": "follow",
+   "solved": true
+  },
+  {
+   "id": "tworail",
+   "solved": true
+  },
+  {
+   "id": "cannon",
+   "solved": true
+  },
+  {
+   "id": "combo",
+   "solved": true
+  },
+  {
+   "id": "throw",
+   "solved": false,
+   "why": "the 2 stayed up",
+   "near": null
+  },
+  {
+   "id": "row",
+   "solved": true
+  },
+  {
+   "id": "break",
+   "solved": false,
+   "why": "none went in",
+   "near": [
+    5.75,
+    51.5
+   ]
+  }
+ ],
+ "V5": [
+  {
+   "id": "half",
+   "g4": 0.01835634539595698,
+   "g16": 0.002401497489176497,
+   "g64": 0.000291256064944287,
+   "ok": true
+  },
+  {
+   "id": "bank",
+   "g4": 0.010173360732743811,
+   "g16": 0.0009236600292391856,
+   "g64": 0.0002147165693440563,
+   "ok": true
+  },
+  {
+   "id": "kick",
+   "g4": 0.017921823263533792,
+   "g16": 0.0015032264608144507,
+   "g64": 0.0005265590209062682,
+   "ok": true
+  },
+  {
+   "id": "jump",
+   "g4": 0.004582233778048414,
+   "g16": 0.7297681926489146,
+   "g64": 0.7754231302108338,
+   "ok": false
+  },
+  {
+   "id": "masse",
+   "g4": null,
+   "g16": 0.957949573430303,
+   "g64": 1.2145059065673964,
+   "ok": false
+  },
+  {
+   "id": "thin",
+   "g4": 0.013970420957161007,
+   "g16": 0.004642506331731563,
+   "g64": 0.001571301084767577,
+   "ok": true
+  },
+  {
+   "id": "stun",
+   "g4": 0.01407841820899649,
+   "g16": 0.003012589348694479,
+   "g64": 0.0006898858247658395,
+   "ok": true
+  },
+  {
+   "id": "draw",
+   "g4": 0.19315843227223595,
+   "g16": 0.0908977680111371,
+   "g64": 0.005745327128482749,
+   "ok": true
+  },
+  {
+   "id": "follow",
+   "g4": 0.009123711326693025,
+   "g16": 0.001186936084897947,
+   "g64": 0.00008705867990548732,
+   "ok": true
+  },
+  {
+   "id": "tworail",
+   "g4": 0.1972395426210292,
+   "g16": 0.02063033741287446,
+   "g64": 0.00235251247586466,
+   "ok": true
+  },
+  {
+   "id": "cannon",
+   "g4": 1.2904369477902498,
+   "g16": 1.1629493014259058,
+   "g64": 0.46023321986408783,
+   "ok": false
+  },
+  {
+   "id": "combo",
+   "g4": 0.011680685537560274,
+   "g16": 0.0008305304968605178,
+   "g64": 0.0002721517868798584,
+   "ok": true
+  },
+  {
+   "id": "throw",
+   "g4": null,
+   "g16": 0.3075497310603641,
+   "g64": 0.26887927452733795,
+   "ok": false
+  },
+  {
+   "id": "row",
+   "g4": 0.01233974551977306,
+   "g16": 0.012815160556903887,
+   "g64": 0.0012738032798807807,
+   "ok": false
+  },
+  {
+   "id": "break",
+   "g4": null,
+   "g16": 1.9438570018924808,
+   "g64": 0.1066634439240525,
+   "ok": true
+  }
+ ],
+ "verdict": {
+  "V1": true,
+  "V2": true,
+  "V4": false,
+  "V5": true,
+  "V6": false
+ }
+}

@@ -478,6 +478,7 @@
         han: (b, n) => { const x = { y: 0, vy: 0, m: 1, r: R, ...b }; han(x, n); return x; },
         slope: (sx, sz) => { SLOPE = [sx || 0, sz || 0]; dirty = true; },
         absSlip: on => { ABS_SLIP = !!on; },
+        events: on => { useEvents(on); dirty = true; },   // EVT: the event integrator in place of the tick (off by default)
         table: spec => { setTable(spec); dirty = true; }, withTable,
         cushions: () => ({ rails: RAIL_SEGS.map(c => ({ ...c })), noses: NOSES.map(c => ({ ...c })), holes: HOLES.map(c => ({ ...c })) }),
         challenge: () => ch && { id: ch.id, tries, solvedIn, lastWhy, see, balls: balls.map(b => ({ n: b.n, x: b.x, z: b.z, sunk: b.sunk })) }, firstStop: deg => { const c = balls.find(b => b.cue && !b.sunk), s = firstStop(balls, c, deg * D); return { t: s.t, n: s.ball ? s.ball.n : null }; },

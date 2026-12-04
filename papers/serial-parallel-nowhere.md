@@ -7644,6 +7644,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1468** (4 Dec 2026; Tom: "proceed", after MPD): EVT (`plans/evt-plan.md`, `runs/evt/`), predictions first. An
+  event-driven integrator in `pool-engine.js` behind `useEvents`, off by default: closed forms between events, the next event
+  the least root (a slip's end, a stop, h + v = 1, a rail, a facing's end, a nose, a hole), the engine's own responses at it,
+  a jump's flight and the tick-only features handed to the tick. Switch off, the 35 shots bit for bit as before (V1); on, the
+  scale test bit for bit (V2) and the tick closing on it as its substeps shrink on 10 of 15 (V5); 12 of 15 challenges solve
+  (V4 killed: the throw's reference shot, on a narrow window, drops under the tick and not by events, the 2 leaving 0.008°
+  apart); V6 killed by my wording (the strike's cos and sin); V3 void (`spinChecks` never calls `simulate`).
 - **R1467** (4 Dec 2026; Tom: "ok, lets return to the pool engine. whats next", then "proceed"): MPD (`plans/mpd-plan.md`,
   `runs/mpd/mpd.mjs`), the pool engine's first test against measured shots, predictions first, no constant changed. Mathavan
   et al. 2014's five rolling snooker shots: the object ball's speed within 3.8% (S1 not killed), the cue ball's speed and

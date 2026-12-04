@@ -918,6 +918,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  EVT (`plans/evt-plan.md` + `runs/evt/`, 4 Dec; SPN R1468; Tom: "proceed"): an event integrator in `pool-engine.js`, off by
+  default. V1 (35 of 35 bit for bit as before, switch off), V2 (35 of 35 scale test, switch on), V5 (10 of 15 converge) not
+  killed; V4 killed (12 of 15 challenges solve, the throw not), V6 by its letter (the strike's cos and sin); V3 void.
   MPD (`plans/mpd-plan.md` + `runs/mpd/mpd.mjs`, 4 Dec; SPN R1467): `pool-engine.js` against measured shots (Mathavan et al.
   2014's five snooker shots, 2009's cushion; PDFs not committed, sha256s in the plan), no constant changed: ball speeds and
   the cue ball's angle within 3.8% and 1.8° but for one shot both the engine and the paper's model miss; Han's cushion a flat
@@ -3184,7 +3187,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   `// >>> copied from wander, unchanged: pool-engine` and `// <<< end of pool-engine` (games' `tests/pool-sync.mjs` and its
   "Pool sync" workflow fail when they differ). **This file is the source: change the engine here, then copy it into games.html
   (a PR in games), or tell Tom both need doing.** It reads nothing of a page; keep it so, and keep one top (a new constant a
-  ratio in `RATIO`; `scaleTest(4, refShots())` bit for bit).
+  ratio in `RATIO`; `scaleTest(4, refShots())` bit for bit). Since EVT (4 Dec, SPN R1468, `plans/evt-plan.md`): `useEvents(true)`
+  hands `simulate` to `simulateEvents`, the same physics placed at its moments (closed forms between events, quartic roots);
+  off by default, so games plays as before; a jump's flight, a slope, rails, fixed balls, TRAP and crowds stay on the tick.
+  The challenges' reference shots were found on the tick (the throw's does not solve by events). Run `node runs/evt/evt.mjs <old engine>`.
 - `demos.html`: **the list of pages** (7 Oct 2026): the world, the lab and the demos (sweep, dial, sphere, facing, one sweep and three paths, two readers, the pinhole and writing step by step, the room and walking it, the room in ratios, sampling a boosted sky, the payload doesn't matter (in 2D and 3D), an infinite star field, in 2D and 3D, browsing the stars with the dial, one blueprint and three vantages (in 2D and 3D), the writer's box, the stained-glass box, the central reader, one's own height, recovering a body, one moon, the face from home, the floor's depth, one turn and one read, planes of directions, why the plane is special, arrays on the sweeps, online decisions at the corner and a dynamic array, the focus is the corner, the crosshair is the corner, friend or foe, sweeping from zero, the writer and two readers, Theorem 6 at a glance, what is H and the chain from H, levels, walk, the mountain and the thumb, H is a zoom, parallax from the corner, the sphere in the cube, the wedge, browsing the wedge, pool, the infinite table) and the three on the physics correspondence, the gameplay sketches (marbles among them), each
   with a description and a few direct links. No script. Add a card when a page is added. The flying page's "demos" button opens it.
 - `essays.html`: **the essays' own page** (29 Oct 2026, Tom: "lets create an index page just for the essays in
