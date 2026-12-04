@@ -7644,6 +7644,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1450** (4 Dec 2026; Tom: "Seems to me this is similar math, simpler to conceptualize about."; "correct results are
+  correct, the bar is not more correct, but the simplicity and how easy it is to build complicated systems with."; "once
+  correctness is provided, then question becomes more of a preference."; "Collapsing the tower is a kind of geometric law
+  or rule.  Where it is found, it becomes easier to reason about and use to  build complex situations with"; "Yes"):
+  **collapsing the tower is a geometric law of R985's shape (middles cancel, one top left); where it is found a system
+  is reasoned about in ratios and built with one amount carried in.** Correct results are the floor; the claim past it
+  is simplicity of building and checking. Claude's limits, kept with it: found, not everywhere (threads, MOD); in PEX
+  partly imposed (the world's materials are amounts); past correctness partly preference (R918), partly fit (the scale
+  check a capability). *Reads and Writes* §1 "Collapsing the tower is such a law". Not ruled beyond Tom's words.
 - **R1449** (4 Dec 2026; Tom: "Let's move to expland the pool engine to support more physics, and integrate simplification
   ideas from the paper such as the tower.", then Claude's options taken: the four physics, "ratios, one top", in
   `play-trick.html`): PEX (`plans/pex-plan.md`, `runs/pex/`), predictions first. The trick-shot engine rewritten with one
