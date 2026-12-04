@@ -54,7 +54,7 @@ the natural statistic of a history: it compresses everything that happened into 
 
 A median of a history is a different matter. You can keep one up as you go (there are standard ways to do it), but
 never with two numbers. An exact median needs to know, in effect, how the whole past is spread out, and in general that
-summary grows with the history (Munro and Paterson 1980, on selection in one pass; cited from memory, to check). So a
+summary grows with the history (Munro and Paterson 1980, on selection with limited storage). So a
 history carries a mean easily and a median only at a price.
 
 Underneath both is what each operation requires. A mean has to be put together: it joins amounts across observations,
@@ -135,5 +135,5 @@ each is the kind of number it is.
 and the past" and "DHV is the mean; SHV is the median" (R1438, R1439); the central hypothesis (R1320) and the gravity
 cycle (RWC). The Cauchy's median at the corner and missing mean: essay 2, essay 17, `theorem6.html`. Records as
 history: essay 22 §13, essay 27 §11. Munro, J. I., and Paterson, M. S. (1980), "Selection and sorting with limited
-storage", *Theoretical Computer Science* 12(3), 315–323 (cited from memory, to check). Demos: `theorem6.html` (the
+storage", *Theoretical Computer Science* 12(3), 315–323. Demos: `theorem6.html` (the
 median kept, the mean not), `one-read.html` (one read), `pool.html` (the cycle played).

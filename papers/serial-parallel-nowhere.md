@@ -7627,6 +7627,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   length carried (the thumb); the stake planted the write, a new pivot (parallax); "short or past" an order, a read's;
   the chain brought out only when close, reading settling most and a write the rest; the yard lines the blueprint. It
   stops where the chain stops turning: the even stride, not an irregular outline. No new claim.
+- **R1443** (4 Dec 2026; a review of *Reads and Writes* pasted by Tom, taken where Claude agrees, R863): the four
+  R1438–R1442 paragraphs in the Abstract collapsed into one ("Why the read, deeper: the present and the past; the mean
+  and the median"), with the stage's median (the corner, fixed by the exchange, computed from nothing) kept apart from the
+  paint's median (an order statistic, but over directions held in one read); R1435's *take* carried into the passages
+  that still said a write, a ball or a lifeless thing "reads" (§1 "Whose writes", "A flight, many writes"; §7 RWC's
+  pull and R1345's heading); R1427 and R1428 merged into one §9 passage around R1428's statement (R1418's rule).
+  Munro and Paterson 1980 checked (*TCS* 12(3), 315–323) and the "to check" dropped. Not taken: nothing; §11's end and
+  §12 not reviewed (the paste was cut off). No new claim.
 - **R1442** (4 Dec 2026; Tom: "This new insight makes shv and dhv partners not competitive"): **the SHV and the DHV are
   partners, not competitors**: placed by what each requires (R1441), neither can do the other's part; the DHV carries
   the mean (stability), the SHV the median and the read a departing write is made from; the cycle needs both. R1104's
