@@ -36,6 +36,23 @@ turn, a whole line and the classical statements keep π: the circle's 2π and π
 Gaussian's 2π, Euler's e^(iπ) = −1, the parsec, Basel's sum, Lindemann's theorem. π is written too where the
 DHV's own number is meant, both hemispheres at once.
 
+## Start here: the mean and the median
+
+**The way in** (R1440; Tom, of R1438–R1439: "This is an important clarifying insight. One that others will use as the on
+ramp to the larger hypothesis"). A weather report gives the normal for the date, averaged from years of records, and the
+sky now. Neither replaces the other. The paper's two vantages are those two kinds of number. **The DHV is the mean; the
+SHV is the median: the mean is what a history can carry, the median what one moment can compute.** One read holds a
+whole hemisphere of directions at once, so its heat's median (the corner) is there at once, with no unit and nothing
+remembered, and its law has no mean at all. A record of writes is always a record of what has happened (R1049), and the
+least it can carry forward is a running mean, a sum and a count; an exact median of a history needs more, information
+about how the whole past is spread. And the present is not bound to the past: a read writes nothing and never carried the
+history, so a write made from the present read can depart from the average, and the record changes only if a write
+changes it. The record is a resource, not a command. Read the other way round, this is the cycle the next section states
+as the paper's central hypothesis: a read holds the present, leaves a write, writes accumulate into a record, and the next
+read meets them as paint. Worked out in §1, "Why the read, deeper: the present and the past" and "DHV is the mean; SHV
+is the median"; told as an essay in essay 37. The weather is a picture, not evidence; the principles are the two
+vantages' characteristic ones, not formulas every system computes.
+
 ## The central hypothesis: the read–write cycle
 
 **Stated** (R1320; Tom: "This is read write cycle is very elegant, so much so that it might be engine of reality. Just a

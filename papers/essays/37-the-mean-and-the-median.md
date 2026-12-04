@@ -1,0 +1,127 @@
+# The mean and the median: what a history carries, and what one moment can compute
+
+*The thirty-seventh of a series of essays on what can be known from where one stands. Draft, 4 December 2026. It
+gathers R1438 and R1439, with their place in *Reads and Writes* §1 and the paper's opening ("Start here"). It is meant
+as the series' way in: it needs nothing from the essays before it, and it ends where the larger hypothesis, the
+read–write cycle, begins. Nothing here is new mathematics or new physics: the statistics are classical, and the sorting
+is the series'.*
+
+A weather report gives two kinds of number. One is the average for the date: the normal high for the fourth of
+December, worked out from thirty years of records. The other is what the sky is doing now. Nobody confuses them, and
+nobody throws either away. The average is what you plan a season by. The sky now is what you dress by. On most days they
+agree well enough that the difference does not matter. On the day it does, you go by the sky, and the thirty years of
+records are still there, unchanged, for next year.
+
+This essay is about those two kinds of number. It is a picture, not evidence: weather is not where the claims below are
+tested. But the picture holds the whole idea in small, and the idea is this:
+
+> **The mean is what a history can carry. The median is what one moment can compute.**
+
+The series calls the two vantages they belong to the *dual hemispherical vantage* (DHV), the account held whole from no
+standpoint, and the *single hemispherical vantage* (SHV), one standpoint at one moment. So, in short:
+**the DHV is the mean; the SHV is the median.** The rest of the essay says why each statistic belongs where it does,
+what follows from it, and where it leads.
+
+---
+
+## 1. One moment holds a whole hemisphere
+
+Stand anywhere and look out. What arrives at that moment is not one thing: it comes from every direction in front of
+you at once, a whole hemisphere of directions, each painted by whatever lies along it. The series calls that one moment
+from one standpoint a *read*.
+
+A read has a geometry of its own, the same whatever is out there. Directions are laid evenly by the turn, and how
+crowded they are, the *heat*, follows one law: the Cauchy, hottest straight ahead and thinning toward the edge of the
+view. That law has a middle, a median, at a fixed place, the *corner*, where what is ahead and what is to the side
+balance. It has no mean: its tails are too heavy for an average to settle. These are classical facts about the Cauchy.
+What the series adds is where they sit: they are facts about the read, not about what it reads. Change the paint, a
+wall or a forest or nothing at all, and the median stays at the corner.
+
+So a read can compute a median at once. Everything it needs is in front of it in one moment, and the median needs no
+unit and nothing remembered. It is present-tense through and through. A mean, by contrast, is not even available to
+one read: the read's own law has none.
+
+## 2. A history carries a sum and a count
+
+Now keep things. Every read leaves something behind, a change in the world that a later read can meet: the series calls
+that a *write*. Writes accumulate. Thirty years of daily highs is a pile of writes. Any account held whole, every
+measurement in one frame, is a record of writes already made, and so it is always a little behind: it can only hold what
+has happened (R1049).
+
+What is the cheapest thing such a record can carry forward? An average. To keep a running mean you need two numbers, a
+total and a count, and each new write updates both. Nothing else about the past has to be kept. That is why a mean is
+the natural statistic of a history: it compresses everything that happened into the least that can be carried.
+
+A median of a history is a different matter. You can keep one up as you go (there are standard ways to do it), but
+never with two numbers. An exact median needs to know, in effect, how the whole past is spread out, and in general that
+summary grows with the history (Munro and Paterson 1980, on selection in one pass; cited from memory, to check). So a
+history carries a mean easily and a median only at a price.
+
+Put the two sections together and the pairing is no longer an association but a reason. The median belongs to the read
+because one moment holds everything it needs. The mean belongs to the record because a sum and a count are what a
+history can carry. **The median is what one moment can compute; the mean is what a history can carry.**
+
+## 3. The record is a resource, not a command
+
+Why have both? Because they do different jobs. The average is stable: it smooths out what one day throws at you, and
+most of the time that smoothing is exactly what is wanted. But smoothing gives up the particular moment. Sometimes the
+moment is the thing that matters.
+
+Here the geometry says something precise. A read writes nothing: it plants no flag and changes no record (R652, R653).
+And a read never carried the history in the first place. Each read stands alone; the past reaches it only as paint, as
+whatever writes are there to be met now (R1143). So the present read is not bound to the average. It does not have to
+fight the record, overrule it, or erase it. It simply never held it.
+
+What departs from the average, when something does, is the next write: a change made from what the present read took in,
+not from the record's mean. If any of the history is dropped, that too is a write, made after a read. So:
+
+> **The DHV carries the average of history. The SHV holds none of it, so a write made from the present read can depart
+> from that average, and the record changes only if a write changes it.**
+
+The record is a resource, not a command. It gives stability; the present read makes departure possible. What is kept
+is decided by writes. What governs the next write is the read.
+
+Two words need care. "Read" and "write" here are geometric and operational words, not words about anyone deciding
+anything. Nothing in this paragraph chooses, intends or is aware (R1065). And "the present can select" means only that
+a read focuses on one pick out of what is in front of it (R1319); the response, if there is one, is the write that
+follows.
+
+## 4. What this does not say
+
+It does not say that every system computes a median or a mean. These are the characteristic principles of the two
+vantages, not formulas any system must run. A process acting on what is in front of it should behave median-like, and
+one acting on an accumulated record mean-like; that is a prediction, and it can be tested by saying beforehand which a
+given process should be, from its structure alone, and then looking (R1438; proposed, not yet run).
+
+It does not use the picture of many signals acting together as evidence. Real processes are full of signals that
+compete and combine, and isolating one can remove what shapes the response. That is a reason to look for principles at
+the level of the whole, but it is motivation, not proof of any distribution.
+
+It does not reduce everything to one rule. The aim is explanatory compression, not universal uniformity: a few
+principles that organize many systems, each system keeping its own mechanism.
+
+And it does not say the record is wrong or the average useless. The view held whole, from no standpoint, states the same
+results as the read wherever both apply; it is a synthesis of reads, made and kept, not a place anyone stands (R1239).
+
+## 5. Where it leads
+
+Look at what the last three sections described: a read that holds the present and leaves a write; writes that
+accumulate into a record; a next read that meets those writes as paint and leaves another write. That is a cycle, and
+the series' central hypothesis is that it is not only how observing works but what happens in the world: reads and
+writes in turn (*Reads and Writes*, "The central hypothesis").
+
+The mean and the median are the cycle seen at its two ends. The median is what the cycle's present half can compute;
+the mean is what its kept half can carry. In the exact cases the series has run, the cycle does real work: a gravity
+simulation built as reads and writes keeps momentum and angular momentum exactly at every step, with Newton's ellipse
+as its limit; a pool game played from inside each ball matches the referee's to rounding. The hypothesis is still a
+hypothesis. But the way into it is the weather report: a normal for the date, and the sky right now, and the reason
+each is the kind of number it is.
+
+---
+
+**Sources and demos.** *Reads and Writes*, "Start here: the mean and the median", §1 "Why the read, deeper: the present
+and the past" and "DHV is the mean; SHV is the median" (R1438, R1439); the central hypothesis (R1320) and the gravity
+cycle (RWC). The Cauchy's median at the corner and missing mean: essay 2, essay 17, `theorem6.html`. Records as
+history: essay 22 §13, essay 27 §11. Munro, J. I., and Paterson, M. S. (1980), "Selection and sorting with limited
+storage", *Theoretical Computer Science* 12(3), 315–323 (cited from memory, to check). Demos: `theorem6.html` (the
+median kept, the mean not), `one-read.html` (one read), `pool.html` (the cycle played).
