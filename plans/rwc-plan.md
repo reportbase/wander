@@ -279,3 +279,28 @@ Wheeler–Feynman needs advanced takes, so a strictly late take without a common
 with a velocity carry. On A3 with three bodies (the note's suggestion, not planned): pair clocks AB, BC, CA, each pair's
 impulses equal and opposite on its own ticks, keep momentum and angular momentum exactly, but every impulse still needs
 both bodies drifted to one moment, so the schedule is the pairs' and the time they drift in is still common.
+
+### Run 4 predictions (4 Dec 2026, written before any code; Tom: "ok proceed", to the three-body energy-band run offered after run 3)
+
+What is run, said plainly first: three bodies on the figure-eight (Chenciner and Montgomery 2000, Simó's values, G = m = 1,
+period T₈ = 6.32591398), each pair with its own clock: AB ticks every h, BC every √2·h, CA every √3·h, started at 0, h/π
+and h/e so that no two clocks ever tick together. At a pair's tick all three bodies are drifted to that moment, and the pair
+alone takes an equal and opposite impulse, its pull now times the time since that pair's last tick (run 3's paired rule,
+A3, carried to three). **The schedule is the pairs'; the time every body is drifted in is common.** So this tests whether
+a cycle whose reads are kept by pairs on clocks that never meet keeps its laws and its energy band, not whether bodies can do
+without a shared time (run 3 settled that they cannot, at first order).
+
+- **T1 (the laws, algebra).** Momentum and angular momentum unchanged to rounding at every event over 100 periods:
+  |ΔP|/Σm|v| and |ΔL|/Σm|x||v| (L₀ is 0 on the figure-eight) under 10⁻¹² at h = T₈/500, T₈/1000,
+  T₈/2000. Each impulse is equal, opposite and along the line between the pair at one moment.
+- **T2 (a band, not a drift).** The energy at each period's end (the first event past kT₈), fitted against k = 1 … 100:
+  the slope within 3 of its standard errors of zero, and its size over 100 periods under a tenth of the band (the largest
+  |E − E₀|/|E₀| over the run), at all three h.
+- **T3 (first order).** The band halves with h: band(h)/band(h/2) in [1.6, 2.4] for both halvings (each pair's step is a
+  kick of symplectic Euler, so the shadow energy is first order, as A4's).
+- **T4 (the orbit kept).** After one period, each body's distance from a shared-tick leapfrog reference at h = T₈/64000,
+  relative to the orbit's size, falls by a factor in [1.6, 2.4] per halving (first order), and the figure-eight survives
+  100 periods at h = T₈/2000: the three bodies' largest distance from the origin stays under 1.5 (it starts 1.0).
+
+Kill: any clause outside its bound. T1 is algebra and fails only by a slip; T2–T4 are numbers. Not predicted: the band's
+size against the shared leapfrog's (reported, h² against h).
