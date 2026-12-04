@@ -72,4 +72,45 @@ length L = 2.54 m.
 
 ## Runs
 
-(none yet)
+### Run 1 (4 Dec 2026; `runs/mja/mja.py`, outputs `runs/mja/mja-run1-{asis,scaled,order}.txt`; the C source read at tag
+4.1.0 after the plan was committed)
+
+18 of the 20 shots move two balls or more (a contact made); two move only the cue ball.
+
+- **B1 not killed.** In a stepped game of spheres, a plane and boxes, the only trigonometric call per step is in
+  `mju_quatIntegrate` (`engine_util_spatial.c:272`, called from `mj_integratePos`, `engine_support.c:710`), through
+  `mji_axisAngle2Quat` (`engine_inline.h`): sin and cos of |ω|h/2, a turn written as an angle. `mjraw_SphereSphere`,
+  `mjraw_PlaneSphere` and `mjraw_SphereBox` call none; the solver none. The engine's other trig calls are actuators,
+  flex and cable elasticity, sensors, camera set-up and model compilation, none in this scene's step.
+- **B2 killed in its letter.** Sphere–sphere contact is decided by the squared distance, `cdist_sqr > min_dist²` with
+  `min_dist = margin + R₁ + R₂` (`engine_collision_primitive.c:268–276`): the share test multiplied out with no root,
+  as in pooltool; the square root is taken only afterwards, for the depth `dist`. Sphere–plane is a dot product against
+  `margin + R` (linear: the share test with a plane, multiplied out); sphere–box takes a root (the distance to the
+  box's clamped point) and compares it less the radius with `margin`. In content every contact is the share test
+  against an amount (`margin`), zero here.
+- **B3 not killed.** Bodies declared in reverse order, 1 s: Newton 0 of 20 apart past 10⁻⁶ L, worst 2.1·10⁻¹⁴ L; PGS
+  6 of 20 apart, worst 9.0·10⁻⁴ L. One tick for every body, no event time, no order imposed on simultaneous contacts
+  by the Newton solver; PGS's sweep is an order and shows it.
+- **B4 not killed in its letter.** `mj_step` holds no test that ends a simulation. Post hoc, two referee's acts not
+  predicted: `mj_checkPos`/`mj_checkVel` reset the whole state when a number goes bad (`engine_forward.c:58–90`), and
+  an opt-in sleep (an enable flag, off by default) puts a tree at rest to sleep once its speed is under
+  `sleep_tolerance` = 10⁻³ (an amount, m/s) for `mjMINAWAKE` = 10 steps: an "at rest" test exists, per island, off.
+- **B5 listed.** The step reads: `timestep` 0.002 s, `gravity` m/s², masses from `density`, `margin` and `gap` m,
+  `solref`'s time constant s, `solimp`'s width m, and here unused `ccd_tolerance` 10⁻⁶ m (convex pairs),
+  `sleep_tolerance` 10⁻³ m/s (sleep off), wind, magnetic field, medium density and viscosity (zero). Hard-coded:
+  `mjMINVAL` 10⁻¹⁵ (where it guards a normal, a length: coincident centres only) and `mjMAXVAL` 10¹⁰ (the bad-value
+  bound). `tolerance` 10⁻⁸ is on the solver's relative improvement.
+- **B6 not killed.** (a) geometry and motion scaled, the tick and soft contacts left: 20 of 20 part, worst 0.40 L.
+  (b) the tick ×2, `solref`'s time constant ×2, `solimp`'s width ×4 as well: all 20 the same game, worst 8.5·10⁻¹⁴ L;
+  0 of 20 bitwise (as predicted, not bitwise).
+
+### What the run shows (post hoc, Claude's reading, not ruled)
+
+The sorting holds on an engine built the other way. Contact is the share test multiplied out, as in ours and in
+pooltool; the only angle in the step is a turn written as one; the clock and the order are the blueprint's (one tick,
+solved together), and where a solver sweeps contacts one at a time the order shows in the game. Units enter only in
+named amounts: here the tick and the soft contact's stiffness and width, the engine's own choices for how hard a
+contact is; with those carried by their dimensions the scaled game is the same to rounding. In pooltool the units were
+in the world's measured amounts (grip, spin) and one spacer; in MuJoCo they are in the soft contact, which is the
+blueprint's way of writing contact, not the world's. Classical: Froude scaling and dimensional analysis; nothing
+here is new physics.
