@@ -1,0 +1,151 @@
+# The pull and the carried sum: gravity as the present and the past in partnership
+
+*The thirty-eighth of a series of essays on what can be known from where one stands. Draft, 4 December 2026. It follows
+essay 37 (the mean and the median) into gravity, after Tom's remark "Gravity may be this partnership" (SPN R1444), using
+the read–write cycle of RWC (`plans/rwc-plan.md`), MVM's moving mass (`plans/mvm-plan.md`), GRV and FCL on the pull, and
+R1435's *take*. Nothing here is new physics: Newton's laws, symplectic integration and the speed of gravity are
+classical, and the sorting is the series'. The whole essay is Claude's reading, not ruled.*
+
+Newton drew it as a cannon on a mountain. Fire the ball gently and it falls near the foot. Fire it harder and it lands
+farther round the curve of the Earth. Fire it hard enough and it falls all the way round and never lands: it is in orbit.
+At every moment the ball is doing two things. It is going on the way it was already going, and it is being pulled toward
+the Earth from where it is now. The orbit is nothing but those two, taken together, over and over.
+
+Essay 37 found a partnership between two vantages: what one moment can compute, and what a history can carry. The
+present read and the kept record. This essay asks whether gravity is that partnership, and finds that its shape is, with
+one change of word and one change of statistic.
+
+---
+
+## 1. Two halves of every moment
+
+Split the cannonball's motion the way RWC split it, into a take and a write, and repeat.
+
+- **The take.** At its place, the ball takes in the pull of everything else, from where everything else is *now*: each
+  source's amount over its distance squared, along the line to it. Nothing in the pull remembers. Put the Earth where it
+  is, and the pull is fixed, whatever the Earth or the ball did before.
+- **The write.** The ball puts itself down a step on, along its velocity.
+
+What the ball carries from one moment to the next is its velocity and its place. And here is the whole point: the
+velocity is the running sum of every pull it has taken (its starting velocity plus each pull times its step), and the
+place is the running sum of its velocities. The ball does not keep its history. It keeps the sum of its history, in a
+fixed handful of numbers, however long it has been falling.
+
+That is exactly what essay 37 called what a history can carry. A running mean needs only a total and a count; the ball
+needs only its velocity, which is a running total of pulls. The past enters nowhere else.
+
+So each moment has a present half (the pull, from now, with no memory) and a historical half (the velocity, the past
+summed). Newton's first two laws say the same thing in his words. The first: a body goes on as it was going, the past
+carried. The second: a force changes that, and the force is the present's.
+
+## 2. The record is a resource, not a command
+
+Essay 37's other phrase fits as well. The carried velocity is the record, and the record does not decide where the ball
+goes next. The present pull does. A ball with a great deal of velocity carried keeps going a long way before the pulls
+bend it; a ball with little falls almost at once. Either way the record is used, not obeyed: each new take adds its bit,
+and the sum departs from what it would have been without it.
+
+Nothing erases the record. A pull does not wipe the velocity; it adds to it. The record changes only by being added to,
+step by step, which is the essay 37 statement put into physics: the record changes only if a write changes it.
+
+## 3. The cycle keeps what it should, exactly
+
+RWC made this cycle exact on the computer (Hamiltonian splitting, the way a symplectic integrator steps an orbit; Ruth
+1983). Three things it found are worth having here.
+
+- **What the cycle keeps, it keeps exactly.** Total momentum and total angular momentum come out the same at every step,
+  at every step size, not approximately. The reason is the partnership itself: every pull is taken from the present
+  places, so each pair's pulls are equal and opposite, and the carried sums trade them without loss.
+- **The orbit is the cycle's limit.** With a finite step, the energy wobbles in a band and the orbit's long axis creeps
+  round a little each turn, both shrinking as the step squared. Newton's closed ellipse is what the take-and-carry
+  alternation becomes as the step goes to nothing.
+- **There is no first term.** Take then carry, and carry then take, are one cycle seen a step apart; nothing inside the
+  motion says which came first.
+
+For a single oscillator the cycle is a turn in exact fractions: each step turns its state by an angle whose cosine is
+1 − (ωh)²/2, rational whenever (ωh)² is. The limit's smooth turn is the completed account of it (R807).
+
+## 4. Where the picture changes: a take, and a sum
+
+Two things in gravity are not as they were in essay 37, and they matter.
+
+**The present half is a take, not a read.** A read has a face: it looks out one way, holds one hemisphere, and is unmoved
+by scaling the world. A pull has no face. It sums every direction at the place, both hemispheres at once, and carries an
+amount (the sources' masses), so scaling the world moves it (R1183, R1435). It shares the read's tense, now and nothing
+kept, but not its geometry.
+
+**The present half is a sum, not a median.** Essay 37's present half was the median, a statistic one moment can hold
+without any past. The pull is not an order statistic; it is a sum over amounts, the first moment of what is around
+(GRV, R1187). So in gravity both halves are sums: the take sums the present, the velocity sums the past. What divides
+them is not the statistic but the tense. The present sum needs no record because everything it adds is there now. The
+past sum needs a record because what it adds is gone.
+
+That is a sharper statement of the partnership than essay 37 could give, because it takes the statistics out of it.
+What the partnership is, underneath, is **a sum over now and a sum over then**, and gravity is the plainest case where
+both are sums and the only difference is when.
+
+Nor is the carried velocity the DHV, the view held whole from no standpoint. Gravity's take holds both hemispheres but
+has no vantage (R1240), and the velocity is a body's own record, held at its place. The partnership here is a take and a
+carried sum, two parts of one body's motion, not two vantages.
+
+## 5. The present is not quite now
+
+There is one more thing the word "now" hides. Nothing reaches a place instantly. Light from a moving mass arrives from
+where the mass was when the light left: a look points at the retarded place (MVM, exactly, with aberration's form).
+
+The pull, though, does not point where the look does. For a mass moving steadily, linearized gravity's pull points at
+the mass's present place, to first order in its speed (MVM; the classical result on the speed of gravity is that the
+moving source's field is aimed at where the source is projected to be now, Carlip 2000). The look takes the past
+place; the pull takes, in effect, the present one, because the source's own steady motion is carried in the field. The
+field, too, carries a sum of its past.
+
+So the partnership turns up twice: in the body, whose velocity carries its past pulls, and in the field, whose pull
+carries its source's steady motion. In both, what arrives from the past is used to give the present.
+
+## 6. A test that could fail
+
+The claim can be put as a test. In the take-and-carry cycle, everything a body needs at the next step should be the
+present positions of all bodies plus its own running sums (velocity and place): nothing else from the past.
+
+That is true by construction of the simple cycle (leapfrog keeps only x and v), so on its own it is not much of a test.
+What makes it one is the contrast with integrators that do keep more of the past. A multistep method such as
+Adams–Bashforth uses the pulls of several earlier steps, not just their sum. The prediction is that such a method, which
+keeps a richer record than the partnership allows, gives up part of what the partnership keeps. Not momentum: every
+linear method keeps a linear invariant, and the pulls of each step sum to zero, so momentum survives any such record.
+But angular momentum, a quadratic invariant, is not kept exactly at a finite step the way the take-and-carry cycle keeps
+it, and the energy drifts instead of staying in a band. That is classical knowledge about integrators (symplectic against multistep), but read this way it
+says that keeping only the sum is not just economical; it is what keeps the exact laws. A run would commit the numbers
+first. Not yet run.
+
+## 7. What this does not say
+
+It does not say gravity is a read. The pull is a take, with no face and an amount (R1435).
+
+It does not claim any new physics. Newton's laws, the splitting, the conservation laws and the speed of gravity are all
+classical; the partnership is a way of sorting them, the series' own, and Claude's reading here, not a ruling.
+
+It does not say every force sorts this way. The clean split into a pull from present places and a carried velocity is the
+separable case. A force that depends on velocity (a magnetic one) or relativistic gravity needs other splittings (Boris's
+for the first), so the cycle is shown for Newtonian gravity, not for every force (R1435).
+
+And it does not say gravity is the partnership in essay 37's exact terms. Gravity has no median in it. What survives is
+the deeper part: a present that keeps nothing, a past kept only as a sum, and an orbit made of the two.
+
+## 8. Where it leads
+
+Essay 37 was offered as the way in to the series' central hypothesis, that what happens in the world is reads and writes
+in turn. Gravity was already the hypothesis's best exact case (RWC). Seen through the partnership it is also the clearest
+picture of it: a body takes what is there now, writes itself a step on, carries only the sum of what it took, and takes
+again. Newton's cannonball falls round the Earth that way, a present pull and a carried sum, for as long as nothing else
+writes on it.
+
+---
+
+**Sources and demos.** *Reads and Writes* §7 (RWC, "Gravity as read, write, read, write, at the limit"; R1435's take;
+R1345), §1 "Why the read, deeper: the present and the past; the mean and the median" (R1438–R1443); essay 33 (*One stage,
+two plays*), essay 37 (*The mean and the median*). Newton, *A Treatise of the System of the World* (1728), the cannon on
+the mountain; *Principia* (1687), Laws I and II. Ruth, R. D. (1983), "A canonical integration technique", *IEEE
+Transactions on Nuclear Science* 30, 2669–2671 (from memory, to check). Carlip, S. (2000), "Aberration and the speed of gravity", *Physics
+Letters A* 267, 81–87 (from memory, to check). Plans: `plans/rwc-plan.md`, `plans/mvm-plan.md`, `plans/grv-plan.md`,
+`plans/fcl-plan.md`. Demos: `look-pull.html` (a look and a pull), `gravity-ring.html`, `pool.html` (a cycle played from
+inside).

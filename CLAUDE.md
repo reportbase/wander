@@ -900,6 +900,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1444 (4 Dec; Tom: "Gravity may be this partnership", "Create a new essay that explores this."): essay 38,
+  `papers/essays/38-the-pull-and-the-carried-sum.md` (Newton's cannon): the present pull (a take, no memory) and the
+  carried sum (velocity); halves differ by tense, not statistic. Claude's reading. Smoke count 38 (not run).
   R1443 (4 Dec; a review pasted): R1438–R1442 one paragraph in *Reads and Writes*' Abstract (the stage's median fixed by
   the exchange, the paint's an order statistic within one read); *take* swept into §1 and §7's leftover "reads"; R1427
   and R1428 merged; Munro and Paterson checked.
@@ -5696,7 +5699,7 @@ In short:
   6. **sphere.html:** the address is the same at any scale, the octant's area is π/2, and the body's bands are off far
      away and on close up.
   7. **demos.html:** every page it links to is there, and the flying page's "demos" button opens it; **essays.html:**
-     thirty-seven essays, every page of the site it links to there. **explainers.html:** its links into the site answer.
+     thirty-eight essays, every page of the site it links to there. **explainers.html:** its links into the site answer.
   8. **thin.html:** grains lit × brightest grain is the light caught, 1/v² everywhere; near full brightness, far one grain dimming 4× per doubling.
   9. **ladder.html:** parallax gives out by 30,000, width by 400,000, light reads past both (and gives out with photons counted).
   10. **sky.html:** the lit share within 0.01 of 1 − e^(−L/λ); always been, the whole sky lit.

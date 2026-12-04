@@ -7627,6 +7627,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   length carried (the thumb); the stake planted the write, a new pivot (parallax); "short or past" an order, a read's;
   the chain brought out only when close, reading settling most and a write the rest; the yard lines the blueprint. It
   stops where the chain stops turning: the even stride, not an irregular outline. No new claim.
+- **R1444** (4 Dec 2026; Tom: "Gravity may be this partnership", then "Create a new essay that explores this."): essay
+  38, `papers/essays/38-the-pull-and-the-carried-sum.md`, *The pull and the carried sum* (Newton's cannon). Claude's
+  reading, not ruled: each body takes the pull from the present places (no memory) and carries only the sum of its past
+  (velocity a running sum of pulls); Newton's first and second laws the two halves; RWC's exact momentum and angular
+  momentum; the present half a take (R1435) and a sum, not a median (R1187), so the halves differ by tense, not statistic;
+  not the DHV (R1240); the look the retarded place, the pull the present (MVM). A test proposed, not run: a multistep
+  integrator keeps momentum (a linear invariant) but not angular momentum or the energy band. README row ("thirty-eight
+  essays"), `essays.html` card, smoke count 38 (not run). No paper changed.
 - **R1443** (4 Dec 2026; a review of *Reads and Writes* pasted by Tom, taken where Claude agrees, R863): the four
   R1438–R1442 paragraphs in the Abstract collapsed into one ("Why the read, deeper: the present and the past; the mean
   and the median"), with the stage's median (the corner, fixed by the exchange, computed from nothing) kept apart from the
