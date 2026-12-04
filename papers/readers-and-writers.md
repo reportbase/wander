@@ -842,6 +842,17 @@ every engine compared. What the collapse gives past the floor is how simply a co
 built and checked; past correctness, the choice of notation is partly preference (as Ω against π, R918) and partly fit
 to the task (the scale check is a capability, not a taste). **A reading**, resting on PEX, PTA and MJA; not ruled.
 
+The classical form of the collapse, and where it stops, is dimensional analysis. Every physical law is dimensionally
+homogeneous, so it can be restated in dimensionless ratios, Buckingham's π groups (Buckingham 1914), which with one base
+unit are exactly the wedge's directions (BPI, R528); the laws collapse as the engine does, down to the few amounts that
+set the units. Taking c, G and ħ as the top (Planck's units) turns every other amount into a ratio of them. What does
+not cancel is a set of pure numbers, about two dozen in present physics: the fine-structure constant (about 1/137), the
+proton's mass over the electron's, and the like. They are unmoved by any scaling, yet no law yet gives them; each is a
+level that does not collapse, a table entry carried in, as a thread's pitch is. The same leftovers are why the world does
+not scale as the engine does: atoms keep their size, so a table four times larger is not the same game. So the
+collapse holds down to those numbers and stops there. **Classical**; that the leftover constants are where the tower
+stops is a **reading**, and it says how laws can be written, not what the world does.
+
 **A denominator is scaffolding.** Every reading is one thing in terms of another, and the other, the denominator, is
 half of it: a reading with nothing under it is no reading. For a read the denominator is the thumb's share. Two things
 are true of it together. Any size will do: 3 and 4 read against 1, 7, 1000 or 0.004 give 3/4 every time, which is the

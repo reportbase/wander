@@ -918,6 +918,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  R1451 (4 Dec; Tom: "something the universe would do", "Yes"): the collapse's classical form is dimensional analysis;
+  it stops at the dimensionless constants (α, m_p/m_e), levels no law gives. *Reads and Writes* §1. Never say the
+  universe collapses its towers; say how its laws can be written and where that stops.
   R1450 (4 Dec; Tom: "Collapsing the tower is a kind of geometric law or rule.  Where it is found, it becomes easier to
   reason about and use to  build complex situations with", "Yes"): **collapsing the tower is a geometric law (middles
   cancel, one top left); correct results are the floor, the claim past it is how simply complicated systems are built
