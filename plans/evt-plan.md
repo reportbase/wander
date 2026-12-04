@@ -66,3 +66,57 @@ under the tick; the tick's 2 drops, the events' stays up. The challenge was set 
 window on the event engine is narrower than my search grid or elsewhere, not found. Claude's reading, not ruled: nothing
 here shows the event engine wrong; the challenge's reference shot belongs to the integrator it was found on, and a
 challenge on so narrow a window will need its reference shot found again if the page plays by events.
+
+### Run 2 predictions (4 Dec 2026, Tom: "yes", to finding the throw's reference shot again; written before the run)
+
+The throw challenge's reference shot (−68°, power 12) solves on the tick and not on events (run 1, V4). Search the throw's
+own set-up only, the engine unchanged, on a grid of aim −72° to −64° by 0.01° and power 9 to 15 by 0.25, under both
+integrators, with the challenge's own goal.
+
+- **R1.** Under events some shot solves the throw; the set of shots both integrators solve is not empty.
+- **R2.** At the power where the joint set is widest in aim, its widest unbroken run of aims is at least 0.05° wide, and
+  the new reference shot is its middle (so at least 0.025° from a miss on either side, under both).
+- **R3.** With the new reference shot, the throw is solved on both integrators, and the challenge's premise holds: with the
+  grip off (`grip(0)`), the new shot misses under both.
+- **R4.** The other 14 challenges are untouched (their reference shots unchanged; the tick still solves all 15).
+
+Kill: R1 if no shot solves under events (or none under both); R2 if the widest joint run is under 0.05°; R3 if the new
+shot misses on either integrator, or pots with the grip off on either; R4 if any other challenge fails on the tick.
+My expectation: R1 and R3 hold; R2 is the doubtful one, since run 1 found the window narrower than 0.05° on events near −68°.
+
+### Run 2 (`runs/evt/evt2.mjs`, output `evt2-run.txt`, `evt2-out.json`), 4 Dec 2026: R1, R2, R3 killed; R4 not killed
+
+- **R1 killed.** On the grid (aim −72° to −64° by 0.01°, power 9 to 15 by 0.25; 20,025 shots), the events solve none; the
+  tick 222. R2 and R3 fall with it (no joint run, no new shot).
+- **R4 not killed.** The tick solves all 15 challenges as set.
+
+Post hoc (written after the run). `evt2-posthoc.mjs` (p 10, 12, 14): both integrators send the 2 to the same corner, its
+final places a few hundredths of a ball apart, the 1–2 contact 0.9 ms apart; the 2 reaches the jaws and stays out.
+`evt2-posthoc2.mjs` (`evt2-posthoc.txt`): the tick's 222 solves are not a window but a comb, 1 to 9 hundredths of a degree
+wide, about 0.12° apart (longest 0.09°), at powers 10.75 to 13; read as the fixed tick's rounding at the jaw, which the
+event engine does not have. `evt2-posthoc3.mjs` (`evt2-posthoc3.txt`): the set-up rebuilt at 8° to 13° off the pocket,
+aim −80° to −56° by 0.05°, power 8 to 16 by 0.5. At 8° about half the pots need no grip; at 9° to 11° wide windows
+(10–14°), a few pots with the grip off; at 12° windows of 6.6° (events) and 7.2° (tick) and no pot at all with the grip off;
+at 13° (the page's) 30 solves under events and 52 under the tick, the widest 0.35° on both, near −60° at power 15–16,
+outside run 2's grid (my set-up chose the grid round the old shot).
+
+### Run 3 predictions (4 Dec 2026; written before the run)
+
+The page's set-up kept at 13°. Search aim −62° to −58° by 0.01°, power 14 to 16 by 0.25, both integrators.
+
+- **S1.** A joint unbroken run in aim at least 0.1° wide exists; the new reference shot is its middle.
+- **S2.** The new shot misses on both with the grip off.
+- **S3.** The tick still solves all 15 with it; nothing else changes.
+
+Kill: S1 if the widest joint run is under 0.1°; S2 if it pots with the grip off on either; S3 if any challenge fails on the
+tick. If S1 is killed, the set-up is the question (12° gives the widest clean window), and that is Tom's to rule.
+
+### Run 3 (`runs/evt/evt3.mjs`, output `evt3-run.txt`, `evt3-out.json`), 4 Dec 2026: S1, S2, S3 not killed
+
+- **S1 not killed.** The widest joint run in aim at each power: 0.17° (14) rising to 0.33° (16), −60.21° to −59.89° at power 16;
+  the new reference shot its middle, −60.05° at power 16 (the grid's top power: wider may lie above it, unsearched).
+- **S2 not killed.** With the grip off the new shot misses on both.
+- **S3 not killed.** The tick solves all 15 with it.
+
+Set in `pool-engine.js` (the throw's `sol`, and its comment). With the switch on, 13 of 15 reference shots solve; massé and
+the break still do not with their own shots (run 1 found shots beside them that do, 24.05° at 27 and 5.75° at 51.5).
