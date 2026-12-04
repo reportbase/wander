@@ -3082,8 +3082,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   cloth's slope (`?slope=`) and pockets with jaws; hook adds `top`, `scaleTest`, `refShots`, `han`, `slope`, `cushions`.
   Challenges (11 Oct, Tom: "yes", to a challenges mode): fifteen puzzles in the layout menu, one mechanic each (½-ball,
   bank, kick, jump, massé, a blind thin cut, stun, draw, follow, two rails, cannon, combination, the throw, the row of
-  four, the break; two rails and the throw added with play and feel, Tom: "1,3": the throw is a frozen pair 8° off the
-  pocket that only a slow hit grips in, power 10–17 on this engine, almost none with the grip off). Each
+  four, the break; two rails and the throw added with play and feel, Tom: "1,3": the throw is a frozen pair 13° off the
+  pocket (8° until PEX's jaws) that only a slow hit grips in, power 11–13 on this engine, almost none with the grip off). Each
   fixes "see" (0 shows only the white to the ghost ball; the later ones put the pot past sight); balls can't be moved; a
   missed try puts them back and says why; par from the window of aim around a reference shot (`sol`, found by search on
   this engine). Best per challenge in localStorage only. `?challenge=<id>`; hook `challenges`, `setChallenge`, `trial`,
