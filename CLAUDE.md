@@ -918,6 +918,12 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  R1450 (4 Dec; Tom: "Collapsing the tower is a kind of geometric law or rule.  Where it is found, it becomes easier to
+  reason about and use to  build complex situations with", "Yes"): **collapsing the tower is a geometric law (middles
+  cancel, one top left); correct results are the floor, the claim past it is how simply complicated systems are built
+  and checked**; found not everywhere (threads), in PEX partly imposed, past correctness partly preference (R918).
+  *Reads and Writes* §1 "Collapsing the tower is such a law". **Never claim the framing is more correct; say what it
+  makes simpler to build or check.**
   MJA (`plans/mja-plan.md` + `runs/mja/mja.py asis|scaled|order`, 4 Dec; SPN R1448; Tom: "Proceed"): PTA's audit on MuJoCo
   4.1.0 (a venv, not committed; source read at tag 4.1.0), a stepped soft-contact engine. B1, B3, B6 not killed (the only
   angle the quaternion's turn; reversed order order-free under Newton, not PGS; with tick, `solref` and `solimp`'s width

@@ -824,6 +824,24 @@ law either. The law gives the expression; one write fills its empty place. This 
 limit and reaches none: it covers every finite chain at once, and a limiting value such as π is the DHV's at the
 limit, never had by shortening. **A reading**, resting on WLK and ONE.
 
+**Collapsing the tower is such a law, and it is found, not everywhere.** A system's constants can be stated the way a
+law's chain is: each in terms of the one above it, so the middles cancel (a/b · b/c = a/c) and one amount is left at
+the top. Where that holds, the system is reasoned about in ratios and built with one amount carried in. The trick-shot
+engine was rewritten so (PEX, R1449): every number a ratio of the ball's radius R or the table's pull G, the tick a
+share of √(R/G), a threshold a share of what it compares. Four pieces of physics then went in with no new top (the
+cushion per Han in the share s = h/R − 1 and √(1 − s²), squirt as a slope, a cloth's tilt as a share of G, pockets in
+R), and one check tells whether a constant slipped in as an amount: scale the top by four and the game must come out
+the same bit for bit (35 shots of 35; with the tick left in seconds, none). Two engines written the usual way passed the
+same check only after their hidden amounts were named and scaled by hand (pooltool three, MuJoCo its soft contact's
+stiffness and width; PTA, MJA). Three limits. The collapse is not everywhere: a screw thread's pitch against its diameter
+is a table of amounts, one a level (ISO 261; MOD), and each level that does not collapse costs an amount of its own. In
+the engine it is partly imposed: written so, it scales by construction, while the world does not (a table four times
+larger is not the same game, its materials amounts, Galileo's square and cube), so a real table is the case with the
+world's own amounts taken at that one top. And it makes nothing more correct: correct results are the floor, met by
+every engine compared. What the collapse gives past the floor is how simply a complicated system is reasoned about,
+built and checked; past correctness, the choice of notation is partly preference (as Ω against π, R918) and partly fit
+to the task (the scale check is a capability, not a taste). **A reading**, resting on PEX, PTA and MJA; not ruled.
+
 **A denominator is scaffolding.** Every reading is one thing in terms of another, and the other, the denominator, is
 half of it: a reading with nothing under it is no reading. For a read the denominator is the thumb's share. Two things
 are true of it together. Any size will do: 3 and 4 read against 1, 7, 1000 or 0.004 give 3/4 every time, which is the
