@@ -7644,6 +7644,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1448** (4 Dec 2026; Tom: "What's next", then "Proceed", to Claude's recommendation): MJA (`plans/mja-plan.md`,
+  `runs/mja/mja.py`), PTA's audit put to MuJoCo 4.1.0, a stepped engine with soft contacts solved together, predictions
+  B1–B6 committed before its source was read. Run 1: B1 not killed (the only angle in a step a turn written as one, the
+  quaternion's sin and cos of |ω|h/2); B2 killed in its letter (sphere–sphere decided by the squared distance against
+  (margin + R₁ + R₂)², the share test multiplied out with no root, the root only for the depth); B3 not killed (reversed
+  body order: Newton 0 of 20 apart, worst 2·10⁻¹⁴ L; PGS 6 of 20, worst 9·10⁻⁴ L); B4 not killed in its letter (no
+  stop; post hoc an auto-reset on bad numbers and an opt-in sleep at 10⁻³ m/s); B6 not killed (20 of 20 part with the
+  tick and soft contacts left; with the tick, `solref`'s time constant and `solimp`'s width scaled, all 20 the same
+  game to 8.5·10⁻¹⁴ L, not bitwise). Claude's reading, not ruled: the sorting holds on an engine built the other way;
+  its units sit in the soft contact, the blueprint's way of writing contact. Classical; not in any paper.
 - **R1447** (4 Dec 2026; Tom: "The pool engine may be our best original evidence for the thesis.", then "Yes"): PTA
   (`plans/pta-plan.md`), planned, not run: ENG's audit of our own engine was not blind, so the same sorting is put to
   pooltool 0.6.0 (Apache-2.0, an event engine written for pool, not for the thesis), predictions A1–A6 committed before

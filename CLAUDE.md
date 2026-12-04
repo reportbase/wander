@@ -911,6 +911,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   (`runs/pta/pta.py asis|dimless|all`, a venv with pooltool and Panda3D 1.10.16): A1 killed in its letter (an angle
   prefilter, a share test in content), A2–A4 not killed, A6 killed (19 of 20 scaled shots part); with Alciatore's c,
   `u_sp_proportionality` and the 10⁻⁶ m contact spacer scaled, all 20 bitwise the same game. Not in any paper.
+  MJA (`plans/mja-plan.md` + `runs/mja/mja.py asis|scaled|order`, 4 Dec; SPN R1448; Tom: "Proceed"): PTA's audit on MuJoCo
+  4.1.0 (a venv, not committed; source read at tag 4.1.0), a stepped soft-contact engine. B1, B3, B6 not killed (the only
+  angle the quaternion's turn; reversed order order-free under Newton, not PGS; with tick, `solref` and `solimp`'s width
+  scaled all 20 shots the same to 10⁻¹³ L); B2 killed in its letter (contact by squared distance, the share test
+  multiplied out); B4's letter holds, an auto-reset and an opt-in sleep found. Not in any paper.
   MST (`plans/mst-plan.md` + `runs/mst/`, 4 Dec; SPN R1445; Tom: "Proceed with the test"): essay 38 §6's test. Adams–Bashforth
   keeps momentum and loses angular momentum and the energy band (10⁵–10¹⁰ past leapfrog); leapfrog and Störmer's two places
   keep both to the arithmetic. M1, M2, M4, M5, N4′, N5′ killed by my bounds, measure and clauses, the substance holding.
