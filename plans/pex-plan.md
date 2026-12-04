@@ -63,4 +63,37 @@ memory); WPA pocket specifications (from memory); the engine's present constants
 
 ## Runs
 
-(none yet)
+### Run 1 (4 Dec 2026; `node runs/pex/pex.mjs scale|han|squirt|roll|jaws|solve`, outputs `runs/pex/pex-run1-*.txt`;
+pooltool's reference `python -I runs/pex/han_ref.py` in PTA's venv, `runs/pex/han_ref.json`)
+
+- **X1 not killed.** 35 shots (the fifteen challenges' reference shots, twenty seeded breaks) at four times the top:
+  35 of 35 the same game bit for bit, every frame and the final state. Control (the tick left in its old amount, the
+  rest scaled): 0 of 35.
+- **X1b killed.** With the slip threshold absolute (10⁻¹² units a second) all 35 still the same bit for bit: the
+  threshold never decides in these shots. It is a top in principle (an amount in a unit) but here never reached.
+- **X2 not killed.** 200 seeded states: the page's cushion equals pooltool's `han2005` to 8.5·10⁻¹⁶ (relative), 2.3·10⁻¹³
+  (absolute); no trigonometric call in it.
+- **X3 not killed.** The departure's slope off the cue's line equals the formula to 7·10⁻¹⁸ for b from −0.5 to 0.5,
+  zero at 0, odd; 0.0473 at b = 0.5.
+- **X4 killed in its letter.** A rolling ball downhill on σ = 0.005 changes speed at −0.6500 units per unit time against
+  (5/7)·Gσ − μ_roll·G = −0.6500 (to 5·10⁻⁶, frames in single precision): my prediction left out the cloth's drag. A ball
+  at rest on σ = 0.005 does not start (my set-up: (5/7)σ = 0.0036 is under the drag's 0.0078); on σ = 0.02 it does.
+- **X5.** (a) not killed: along the corner's bisector a ball drops at speeds 4 and 8 (at 2 it stops 1.7 units short of
+  the mouth). (b) not killed: frozen to the rail, it drops into the corner at 5, 10, 15 and 20. (c) killed: 1.2 R off the
+  bisector the facing turns it in; 1.5 R and more do not drop. (d) not killed: frozen to the long rail at 10 and 20 it
+  passes the side pocket (and drops in the far corner); at 3 and 5 it stops before.
+- **X6 not killed, after changes recorded here.** Han's cushion and squirt moved four reference shots (bank 54.6° → 54.9°,
+  kick 64° power 22 → 55.8° power 18, massé 26.7° → 26°, two rails 15.1° power 29 → 16.85° power 36.5); all fifteen solve,
+  windows 0.33° to 4°. The throw's set-up moved from 8° to 13° off the pocket's line: at 8° the jaws' facing took the 2 in
+  without any grip, so the challenge lost its point; at 13° only power 11–13 throws it in, and with the grip off the
+  reference shot misses. The textbook checks hold (the grip check now shows squirt: struck right, the white leaves left).
+
+### What the run shows (post hoc, Claude's reading, not ruled)
+
+The tower is real in the engine: one top (R, G), every other number a ratio of its unit, and the whole game scales bit for
+bit; with the tick alone left as an amount, every shot parts. The four new pieces of physics went in without a new top:
+Han's cushion needs only the share s = h/R − 1 and √(1 − s²) (no angle), squirt is a slope from shares, the cloth's slope
+is a share of G, the jaws are lengths in R. The one threshold tested as an amount never decided, so for these shots it
+was harmless; it would decide only at rest, where a write (the stop) is the referee's anyway. The physics itself is
+classical (Han 2005, Alciatore, WPA's pockets); what is ours is only the writing, every amount stated against the one
+above it.

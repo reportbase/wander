@@ -7644,6 +7644,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1449** (4 Dec 2026; Tom: "Let's move to expland the pool engine to support more physics, and integrate simplification
+  ideas from the paper such as the tower.", then Claude's options taken: the four physics, "ratios, one top", in
+  `play-trick.html`): PEX (`plans/pex-plan.md`, `runs/pex/`), predictions first. The trick-shot engine rewritten with one
+  top (R, G), every other amount a ratio of its unit; Han's cushion in shares (s = h/R − 1, no angle), squirt as a slope,
+  the cloth's slope a share of G, pockets with jaws. Run 1: X1 not killed (35 of 35 shots the same game bit for bit at four
+  times the top; 0 of 35 with the tick left an amount); X1b killed (the absolute slip threshold never decides); X2 (Han
+  equal to pooltool's to 8.5·10⁻¹⁶, no trig), X3 (squirt to 7·10⁻¹⁸) not killed; X4 killed in its letter (the drag left
+  out, and a slope under it); X5 (c) killed (the facing turns in a ball 1.2 R off), the rest not; X6 not killed after four
+  reference shots re-found and the throw's set-up moved to 13°. Claude's reading, not ruled: the tower holds in a working
+  engine, and new physics enters without a new top. Classical physics; not in any paper.
 - **R1448** (4 Dec 2026; Tom: "What's next", then "Proceed", to Claude's recommendation): MJA (`plans/mja-plan.md`,
   `runs/mja/mja.py`), PTA's audit put to MuJoCo 4.1.0, a stepped engine with soft contacts solved together, predictions
   B1–B6 committed before its source was read. Run 1: B1 not killed (the only angle in a step a turn written as one, the
