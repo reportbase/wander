@@ -172,7 +172,7 @@ the orbit widens; amended before any code from a "mean" form the widening would 
   a charge and for linearized gravity), cancels L1's first-order gain: what is left is the acceleration's ½a·(t − t_r)²,
   radial at the retarded time, so the tangential part and the torque are third order. Bounds: the gain per orbit at
   v/c = 0.01 at most a hundredth of L1's, and scaling as (v/c)³ (per doubling within 25% of 8). Kill: less than a
-  hundredfold drop, or a scaling slower than (v/c)². (General relativity's own cancellation, Carlip 1999, is the classical
+  hundredfold drop, or a scaling slower than (v/c)². (General relativity's own cancellation, Carlip 2000, is the classical
   neighbour: there the velocity terms come from the field's equations, here from the take's aim.)
 - **A1 (the shared tick, the control).** Per-body clocks with h₁ = h₂: runs 1–2's leapfrog exactly (bitwise), momentum and
   angular momentum kept to rounding.
@@ -239,7 +239,7 @@ my code; A4 killed.
 What it says, Claude's reading, not ruled: the cycle's exact laws in runs 1–2 (momentum, angular momentum) belong to the
 present take and the pairing. Take the pull late and both go at first order (angular momentum secularly, momentum with
 unequal masses or a drift); aim the take where the partner is carried to and the loss falls to third order (the content
-of a moving source's field, MVM, inside the cycle; Carlip 1999's cancellation is general relativity's own). Clocks per body
+of a moving source's field, MVM, inside the cycle; Carlip 2000's cancellation is general relativity's own). Clocks per body
 keep the laws only paired, and paired they are a shared tick again at the pair's level, with the energy band kept even on
 a schedule that never repeats. Classical throughout (Laplace 1805, multiple time stepping); nothing here is new physics.
 
