@@ -299,7 +299,7 @@ against the one above, cancel down a tower to one amount at the top (a/b · b/c 
 is a sum of angles, each term reached through one transcendental function and read back through another, and the
 cancellation happens out of sight. The cushion's contact, quoted with an angle and its sine and cosine, is in rates the
 height of the cushion's nose over the ball's radius, s = h/R − 1, and √(1 − s²): one step down from the ball, in view.
-So the arctangent's index and the angle's hidden tower are one complaint: an angle stands where a sweep's steps should,
+The arctangent conflates the sweep to make it look like an index (Tom's words): it folds the sweep from home into one number, so a direction seems a slot gone to. It does that by being an integral, arctan s = ∫₀ˢ du/(1 + u²), the sweep's heat summed from home against its whole: a slope is a relation had where one stands, an angle a total over the fan from home, which is why it reads as an index. "Passed first" means order, not time: a direction is a place in the ordered fan anchored at home, every direction there at once. So the arctangent's index and the angle's hidden tower are one complaint: an angle stands where a sweep's steps should,
 and the steps are where the geometry is easiest to see. Whether that matters is a preference; that it is a difference is
 not (*Reads and Writes* §1, after "Collapsing the tower is such a law").
 
