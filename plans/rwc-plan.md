@@ -267,3 +267,15 @@ closes the momentum budget without a shared clock or a field. Only a linear carr
 interaction conserves momentum to first post-Newtonian order (the Darwin and Einstein–Infeld–Hoffmann Lagrangians, with
 forces off the line between the bodies), and Wheeler–Feynman's direct action keeps it at every order with half-advanced
 takes. A take that carries the acceleration too, or the EIH force, would test it; not planned.
+
+A note after the run (4 Dec; a third Gemini note, checked, R863; nothing run). On A4, a reading kept, not tested: the
+merged clocks' steps do not depend on where the bodies are, so each step is symplectic with its own shadow energy
+(symplectic Euler: H + h·H₁ + …, first order, not leapfrog's h²), and on a schedule neither resonant with the orbit nor set
+by the state the shifts between shadows average out instead of adding; a state-set step (shorter when the bodies are
+closer) or a clock resonant with the orbit is the classical way to make a band drift. One √2 schedule over 100 orbits is
+all A4 shows. On the direct-action counterexamples: Darwin's and EIH's forces are expansions at equal coordinate times
+(radiation reaction takes energy at 2.5PN; linear momentum's recoil is 3.5PN, not 2.5PN as the note had it), and
+Wheeler–Feynman needs advanced takes, so a strictly late take without a common time is the case run 3 touched, and only
+with a velocity carry. On A3 with three bodies (the note's suggestion, not planned): pair clocks AB, BC, CA, each pair's
+impulses equal and opposite on its own ticks, keep momentum and angular momentum exactly, but every impulse still needs
+both bodies drifted to one moment, so the schedule is the pairs' and the time they drift in is still common.
