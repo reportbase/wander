@@ -918,6 +918,12 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  R1463 (4 Dec; Tom: "Hemisphere"): **a read holds the whole front hemisphere, plane and space; the facing is the sweep from
+  the look to the horizon, held every way round it; quadrants and octants the DHV's sign slices.** r ↔ 1/r and the corner
+  belong to each sweep, not to the solid angle (0.293 within one thumb, half within √3). Narrows R1105, R1106.
+  R1462 (4 Dec; a third Gemini critique, taken where Claude agrees): π needs facings joined (not "both hemispheres"); RWC's
+  bodies take the pull, its shared tick the DHV's, the cycle without it untested; R1106's two facings the halves of one
+  quarter turn; the distance overlay's sech a chart chosen, not derived. What a read holds in space settled by R1463.
   R1461 (4 Dec; Gemini's critique, Tom: "yes"): "Start here" on the lighthouse; the stage's median had, the paint's computed; a
   compressed history carries only a mean, narrowing only for a finite first moment; the present facing an open horizon holds
   a median. MMT planned (`plans/mmt-plan.md`). **Say "finite first moment", never "bounded", for when a mean settles.**

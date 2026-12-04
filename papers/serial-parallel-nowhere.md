@@ -7644,6 +7644,24 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1463** (4 Dec 2026; Tom, choosing "Hemisphere (Recommended)" with a Gemini note pasted): **a read holds the whole
+  hemisphere in front, in the plane and in space**; the facing (slope 0 to ∞, the exchange, the corner at 1) is the sweep
+  from the look out to the horizon, held in every direction round the look; quadrants and octants are the DHV's sign
+  slices. Narrows R1105's "SHV one facing" and R1106's "faces one facing at a time"; settles R1462's open question.
+  Precision kept (Gemini's, checked): r ↔ 1/r and the corner at 1 belong to each sweep from the look, not to the
+  hemisphere's unweighted solid angle (heat r·dr·dφ/(1 + r²)^(3/2): 0.293 within one thumb, half within √3; the
+  cosine-weighted share r²/(1 + r²) half at 1). Also: RWC run 3 to be planned, not run (late takes and per-body clocks);
+  K against γ logged open, DYH's K ≈ 1/γ the bridge.
+- **R1462** (4 Dec 2026; a third Gemini critique pasted by Tom, "three seams", taken where Claude agrees (R863)): *Reads and
+  Writes* corrected in four places. π "takes both hemispheres" was a slip (in the plane one hemisphere is π, two quarter
+  turns): π needs facings joined, which no read holds. RWC's bodies *take* the pull (R1435), and its one shared tick is the
+  DHV's (as ENG and PEB found); whether the cycle holds without it is untested. R1106's "two facings" named s and 1/s, two
+  halves of one quarter turn, while the plane's hemisphere is two quarter turns side by side; in space the read takes in
+  the hemisphere in front (R700). The distance overlay's sech(ln(d/H)) is a chart chosen for the overlay (the turn's law
+  borrowed: the thumb seen from the thing at slope 1/x), not a derived invariant; scaling alone gives dx/x. Not taken: a
+  continuous read set against a finite K (already §6: K a fineness read continuously, counted only by a count, R645, R706).
+  Open for Tom: in space a read takes in the hemisphere in front (R700) while §1 says a read faces one facing at a time
+  (an octant in space); which a read holds in space is not ruled.
 - **R1461** (4 Dec 2026; a Gemini critique of "Start here" pasted twice by Tom, taken where Claude agrees (R863); Tom:
   "yes"): "Start here" opens on the lighthouse (the corner splits the landings at once; their running average never settles),
   not the weather report (whose "sky now" was one reading, not a median); the stage's median had, the paint's computed; the

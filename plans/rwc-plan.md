@@ -131,3 +131,73 @@ integrator steps an orbit (Ruth 1983; Hairer, Lubich and Wanner 2006, from memor
 
 It does not show that the world steps. A finite tick in nature would leave its own precession in h²; that bounds a tick,
 it does not find one, and nothing here bears on measured precessions, whose causes are other physics.
+
+## Run 3, planned (4 Dec 2026; SPN R1462, R1463): the cycle without the DHV's shared tick
+
+R1462 noted that runs 1–2 step every body on one shared tick and read every place at the same moment: that tick is the
+DHV's (as ENG and PEB found for the pool engine). Run 3 asks what the cycle keeps without it, in two ways, a take made
+late and a clock per body. Predictions written here before any code; the plan's rule stands (kill = any clause outside its
+bound). Two warnings from a Gemini review (taken, R863) are written in as predictions, not discovered afterwards; a second note
+tightened them the same day, before any code.
+
+Set-up. Two bodies, G = 1, total mass 1, separation 1 on a circle (and e = 0.5 where said), leapfrog, h = P/2000 unless
+said. A late take: body i takes body j's pull from j's written place at the retarded time t_r with
+|x_i(t) − x_j(t_r)| = c·(t − t_r), found on j's kept history (the history is writes, kept) by fixed-point iteration t_r ← t − |x_i(t) − x_j(t_r)|/c, a
+contraction by v/c, in place of bisection (amended before any code, for speed), j's place between written steps by a cubic through four. v/c from 0.005 to
+0.04, v the bodies' speed in the centre-of-mass frame. Per-body clocks: body i kicks itself only at its own ticks h_i,
+taking j's latest written place; drifts as before.
+
+- **L1 (late takes pump the orbit: Laplace).** Taking the pull from the partner's retarded place gives a component along
+  each body's motion, of size about v/c of the pull, so energy and angular momentum grow secularly and the orbit spirals
+  out. On the circle, to first order (retarded time a/c, the partner's lag v_j·a/c along its motion), the angular
+  momentum's relative gain per orbit is ΔL/L = 4π·(μ/M)·(v_rel/c), v_rel the relative speed, μ = m₁m₂/M: π·v_rel/c for
+  equal masses (2π·v/c in each body's own speed v = v_rel/2), (3π/4)·v_rel/c for masses 1 : 3. Worked out by hand before
+  the run (the two tangential pulls' torques summed over a period; the same formula a Gemini note gave, checked). Bounds:
+  the first orbit's gain within 10% of the formula for v/c ≤ 0.02 at both mass ratios, positive, linear (the gain per
+  doubling of v/c within 20% of 2), and secular (the gain ΔL per orbit, in absolute terms, in orbits 91–100 within 30% of that in
+  orbits 1–10 at v_rel/c = 0.005: as the orbit grows the torque falls as a^(−3/2) and the period rises as a^(3/2), so the
+  absolute gain per orbit stays put while the relative one falls with v_rel; amended before any code, the relative form
+  would have been killed by the orbit's own growth). v/c below means v_rel/c. Kill: no secular growth, the wrong sign, or any bound missed.
+- **L2 (the third law breaks with mass, and with drift).** In the centre-of-mass frame (total momentum zero at the start):
+  equal masses keep total momentum to rounding (10⁻¹² of Σ m|v|; the half turn about the centre of mass carries each late
+  pull onto the other's negative). Masses 1 : 3: the two tangential pulls differ by (Gm₁m₂/a²)·|v₂ − v₁|/c, a net force
+  turning with the orbit, so total momentum oscillates at first order in v/c (its amplitude per doubling within 20% of 2)
+  and does not grow (its largest size in orbits 91–100 at most its largest in orbits 1–10; the amplitude falls as 1/a as
+the orbit widens; amended before any code from a "mean" form the widening would have broken). Equal masses with the
+  pair given a drift of 0.1·v_rel in a fixed direction: momentum not kept, the symmetry gone. Kill: momentum kept at
+  1 : 3 or under the drift, or broken at 1 : 1 in the centre-of-mass frame.
+- **L3 (aim at where the partner is carried to).** Taking the pull toward the partner's retarded place carried forward by
+  its retarded velocity, x_j(t_r) + v_j(t_r)·(t − t_r) (the first-order content of a moving source's field, as MVM found for
+  a charge and for linearized gravity), cancels L1's first-order gain: what is left is the acceleration's ½a·(t − t_r)²,
+  radial at the retarded time, so the tangential part and the torque are third order. Bounds: the gain per orbit at
+  v/c = 0.01 at most a hundredth of L1's, and scaling as (v/c)³ (per doubling within 25% of 8). Kill: less than a
+  hundredfold drop, or a scaling slower than (v/c)². (General relativity's own cancellation, Carlip 1999, is the classical
+  neighbour: there the velocity terms come from the field's equations, here from the take's aim.)
+- **A1 (the shared tick, the control).** Per-body clocks with h₁ = h₂: runs 1–2's leapfrog exactly (bitwise), momentum and
+  angular momentum kept to rounding.
+- **A2 (unpaired clocks).** h₂ = 2h₁ and h₂ = √2·h₁, each kick taken alone: total momentum and angular momentum not kept,
+  their errors of order h (the error at fixed T falls by 2 within 20% per halving of h₁), nonzero for both ratios.
+- **A3 (paired, event by event).** The same unequal clocks; at each tick of either body one impulse is computed, the pull at
+  that moment times the time since the pair's last impulse (never a body's own h, so nothing is counted twice), and given to
+  both bodies equal and opposite, the body not ticking having drifted to that moment. Momentum kept to rounding, and angular
+  momentum too, since the impulse lies along the line between the two places it was computed at. Kill: either not kept at
+  10⁻¹². Said before the run: with two bodies this is a variable-step shared tick, the union of the two clocks, since a
+  drift splits exactly; the pairing brings the DHV's referee back at the pair's level, and A3 shows that, not a cycle free
+  of it.
+- **A4 (the pairing keeps the laws, not the energy band).** A3's sequence is symplectic Euler with variable steps, each step
+  symplectic. h₂ = 2h₁: the merged steps repeat every 2h₁, so the energy error stays in a band (its spread over orbits 91–100
+  within 50% of that over orbits 1–10). h₂ = √2·h₁: the merged steps never repeat, and the energy error drifts (a straight
+  line fitted to it over 100 orbits more than three of its own standard errors from flat, the energy read once an orbit at
+  the same phase, when the line between the bodies passes its starting direction, so the fit's errors are not the
+  in-orbit wiggle). Clock 2 starts at t₀ = 0.3·h₁ in both (a note, 4 Dec, taken: started together, every tick of the
+  2h₁ clock falls on one of the h₁ clock's and the merged steps are plain h₁; offset, they run 0.3h₁, 0.7h₁, h₁, repeating). Kill: a drift at 2, or a band at
+  √2. This one is a guess: whether an aperiodic sequence of symplectic steps drifts is not settled here by any argument.
+
+What would count: L1 and L2 are classical (Laplace's argument that gravity's speed must far exceed light's unless the
+velocity terms are there; the late action's failure of the third law, momentum held in a field); L3 restates MVM inside
+the cycle; A1–A3 are the bookkeeping of multiple time stepping. A Gemini note (4 Dec, taken where checked, R863) pinned L1's factor, the
+centre-of-mass condition in L2, the double count and the collapse in A3, A4, and L3's third order; its reading, that the
+momentum L2 loses must be carried by writes in the medium between the bodies as a field carries it classically, is kept
+here as a reading to look at after the run, not ruled. The test is whether the cycle's exact laws (run 2's C2)
+belong to the shared tick and the present take, and which piece of the DHV's referee each one needs. Nothing here is new
+physics. Not yet run.

@@ -30,11 +30,11 @@ Cauchy's coefficient is 1/Ω, and the corner has Ω/2 on each side. Ω and its i
 horizon of one sweep (§9, "Facing V and facing away from V"; with the picked point turned a quarter turn about the point taken, the trace is Ω and the pivot 1/Ω, §9, "The two points: Ω and 1/Ω"), and π, two sweeps' worth joined, is the DHV's own. Both are limits, and they are the limits a read and a write actually encounter: 1/Ω is
 what the thumb's share tends to as a sweep runs on toward the horizon, and Ω is what a count of the walk tends to,
 stride by stride. No finite sweep and no finite count has either value, but each is headed for its own. π is a limit
-neither encounters, since it takes both hemispheres at once. From here on the paper writes Ω where it helps and π where it does
+neither encounters, since it needs facings joined, which no read holds (two quarter turns make π, four the turn's 2π). From here on the paper writes Ω where it helps and π where it does
 not. One sweep is written in Ω: the half-Cauchy, the thumb's share, the arc in thumbs, the corner, e^(iΩ) = i. A whole
 turn, a whole line and the classical statements keep π: the circle's 2π and π, the standard Cauchy's 1/π, the
 Gaussian's 2π, Euler's e^(iπ) = −1, the parsec, Basel's sum, Lindemann's theorem. π is written too where the
-DHV's own number is meant, both hemispheres at once.
+DHV's own number is meant, facings joined.
 
 ## Start here: the mean and the median
 
@@ -73,14 +73,16 @@ similar theories and how they are similar and different."). *What happens in the
 **What already stands behind it.**
 - *Built:* the pool engine played from inside each ball (POL, ENG): each ball reads the others' directions and writes
   its own contact at h + v = 1, and the game is the referee's to rounding (§1, "The engine, audited").
-- *Exact:* gravity as the cycle (RWC, §7): each body reads the pull at its place from the others' current writes and
-  writes a step; every finite cycle keeps momentum and angular momentum exactly, its energy in a band and its orbit's
+- *Exact:* gravity as the cycle (RWC, §7): each body takes the pull at its place from the others' current writes (a
+  take, not a read, R1435) and writes a step; every finite cycle keeps momentum and angular momentum exactly, its energy in a band and its orbit's
   precession shrinking as the step squared, Newton's closed ellipse the limit. One oscillator's cycle is an exact
   rational turn, cos φ = 1 − (ωh)²/2. Read-then-write and write-then-read are one cycle seen a read apart, so no first
   term is observable inside it. Classical as mathematics (Hamiltonian splitting; Ruth 1983); the sorting is ours. The
   clean kick and drift is the separable case, a pull that depends only on places; a force that depends on velocity (a
   magnetic one) or relativistic gravity needs other splittings (Boris's for the first), so RWC shows the cycle for
-  Newtonian gravity, not for every force (R1435).
+  Newtonian gravity, not for every force (R1435). And RWC steps every body on one shared tick, using every place at
+  the same moment: that tick is the DHV's, as ENG and PEB found for the pool engine. Whether the cycle holds without
+  it, each body on its own clock or taking the others' writes late, is untested.
 - *Expected, untested:* that natural processes sort the same way, their continuous dynamics reads and their discrete
   results writes (R1062).
 
@@ -202,8 +204,14 @@ they differ only in how many facings they hold. A facing is the quarter turn, ev
 relate, one slope s from all of h to all of v, with its heat ds/(1 + s²), its corner s = 1 and its exchange s ↔ 1/s; it
 is the same in every facing, and only the signs tell facings apart. One hemisphere is two facings, two quarter turns side by side;
 each holds every slope, its near half s < 1 and its far half s > 1 (the reading s and its exchange 1/s) meeting at its
-corner, so s and 1/s are the two halves of one facing, not two facings (R1435, after R1114). A read holds one
-hemisphere and faces one of its two facings at a time. The DHV holds both hemispheres, the facings joined, four in the plane and eight in space. The Cauchy is always the
+corner, so s and 1/s are the two halves of one facing, not two facings (R1435, after R1114). A read holds the whole
+hemisphere in front, in the plane and in space (R1463): the facing is the one sweep from the look out to the horizon,
+r = 0 to ∞ thumbs off the look, its corner at r = 1, and the read holds that sweep in every direction round the look,
+both sides of it in the plane, every way round it in space. Quadrants and octants are sign slices of that hemisphere,
+made only by the DHV's axes. The exchange r ↔ 1/r and the corner at 1 belong to each sweep from the look (and to the
+ratio of two legs); the hemisphere's unweighted directions in space do not keep them: per unit of solid angle the heat
+is r·dr·dφ/(1 + r²)^(3/2), so 1 − 1/√2 (0.293) of the directions lie within one thumb of the look and half within √3,
+while the cosine-weighted share r²/(1 + r²) keeps its half at 1. The DHV holds both hemispheres, the facings joined, four in the plane and eight in space. The Cauchy is always the
 relation, never the paint, so it is one law in one facing, two or eight. What the count of facings changes is the total,
 Ω for one, 2Ω = π for a hemisphere's two, 4Ω = 2π for four, 8Ω = 4π for eight, and with it everything a total brings: a period, a clock time, the circle held at a size. So
 where the two vantages agree they agree because the relation is one, and where the DHV is needed it is needed for the
@@ -1596,6 +1604,10 @@ at two thumbs, 0.47 at one in 4 and four, 0.25 at one in 8 and eight, never zero
 them at d/H = tan(kΩ/K), the first K/2 inside one thumb. Past it the share left beyond x thumbs is, by the exchange, the share below 1/x (the DHV's (1/Ω)·arctan(1/x)),
 0.295 past two thumbs, 0.156 past four, 0.079 past eight: a heavy tail, so no mean of distances. The split is a mark at
 one thumb on every direction, each one's median, not a body. Take the overlay away and the Cauchy is unchanged.
+Why this law and not another: nothing in a read forces it. Scaling alone lays distances evenly in ln x, and any law
+unchanged by x ↔ 1/x puts its half at one thumb. The overlay borrows the turn's law: seen from the thing, the thumb held
+square at the eye stands at the slope H/d = 1/x, and distances laid evenly by that turn give this heat. It is a chart
+chosen for the overlay, not a derived invariant (R703).
 **Classical.**
 
 **The hot spot.** Put the two heats together and the read has two centres. The eye is where every direction starts, a
@@ -3151,8 +3163,9 @@ trace is the same length and nothing has to be compared; every other shape costs
 read holds one facing, keeps nothing (R652, R1319), and composes only within it (s ⊕ a, short of the horizon, R1328); the
 joins of facings are the DHV's (R1105), and the DHV is a synthesis (R1239). A facing here is one quarter turn, home to
 horizon, carrying both readings, s toward V and 1/s away, which meet at the corner; R1106's "two facings" of a hemisphere
-are those two halves of one quarter turn, and in space the hemisphere in front is the read's one facing about its look,
-its octants the thumbs' signs carving it, the DHV's. So the synthesis is made some other way (Tom): a count held
+named those two halves, s and 1/s, of one quarter turn; the read holds the whole hemisphere in front, the sweep from
+the look to the horizon held in every direction round the look, in the plane and in space (R700, R1463; §1, "One relation
+space, different facings"); its quadrants and octants are the thumbs' signs carving it, the DHV's. So the synthesis is made some other way (Tom): a count held
 privately (the observer's bookkeeping, R1174–R1176), a record in the world (the circle drawn on paper, which holds every
 facing at once and is then read one facing at a time, R644, R797), or an equation (a record of notation when written,
 bookkeeping when held in mind); the ways are listed below ("A sweep is synthesized into larger shapes"). The circle is
