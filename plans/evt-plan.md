@@ -135,3 +135,16 @@ power 40 to 60 by 1.
 Kill: M1 or B1 if the widest joint run is under 0.2°; A1 if any challenge fails on either integrator. My expectation: M1
 holds (the massé's flight is the tick's in both, so they should agree where it lands); B1 is doubtful, since a break of
 sixteen balls may part between the integrators shot to shot, its solves a scatter, not a window.
+
+### Run 4 (`runs/evt/evt4.mjs`, output `evt4-run.txt`, `evt4-out.json`), 4 Dec 2026: M1, B1, A1 not killed
+
+- **M1 not killed.** Massé: the tick solves 257 of the grid, events 252; the widest joint run 0.9° (22.70° to 23.55°, power 28),
+  0.4–0.9° at every power from 23 to 30. New reference shot 23.15° at power 28 (cue up 66°, tip −0.3 as before).
+- **B1 not killed.** The break: the tick solves 566, events 306; the joint runs 0.1–0.4° wide, the widest 0.4° at power 45
+  (3.05° to 3.4°, at the grid's low edge). New reference shot 3.25° at power 45. My doubt held in part: the integrators part
+  on about half the tick's breaks, and the joint windows are narrow beside massé's.
+- **A1 not killed.** All 15 challenges solve on the tick and all 15 by events; the scale test at four times the top on the
+  15 reference shots bit for bit on both.
+
+Set in `pool-engine.js` (massé's and the break's `sol`). With runs 3 and 4 every challenge's reference shot solves on both
+integrators, so the switch can be turned on without a challenge failing; whether to turn it on is Tom's.

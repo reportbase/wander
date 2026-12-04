@@ -918,6 +918,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  R1470 (4 Dec; Tom: "continue"): EVT run 4, massé's and the break's reference shots found again (23.15° at power 28; 3.25° at
+  45): all 15 challenges now solve on both integrators, the scale test bit for bit on both. The switch stays off until Tom says.
   R1469 (4 Dec; Tom: "yes"): EVT runs 2–3, the throw challenge's reference shot found again on both integrators: −60.05° at
   power 16 (a 0.33° window on each, missing with the grip off); the old −68° at 12 solved by the tick's rounding alone. With
   events on, 13 of 15 challenges solve (massé and the break not with their own shots).

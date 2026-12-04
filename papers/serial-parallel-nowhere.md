@@ -7644,6 +7644,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1470** (4 Dec 2026; Tom: "continue"): EVT run 4 (`runs/evt/evt4.mjs`), predictions first, nothing killed: massé's
+  reference shot found again on both integrators (a joint window 0.9° wide; 23.15° at power 28) and the break's (0.4°; 3.25°
+  at power 45, the integrators parting on about half the tick's breaks); all 15 challenges solve on the tick and by events,
+  the scale test bit for bit on both. Set in `pool-engine.js`; whether to turn the switch on is Tom's.
 - **R1469** (4 Dec 2026; Tom: "yes", to finding the throw challenge's reference shot again): EVT runs 2–3
   (`runs/evt/evt2.mjs`, `evt3.mjs`), predictions first. Run 2 searched round the old shot (−68°, power 12): the events solve
   none (R1 killed); post hoc the tick's 222 solves are a comb of teeth 0.01–0.09° wide about 0.12° apart, the fixed tick's
