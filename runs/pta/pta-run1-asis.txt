@@ -1,0 +1,23 @@
+PTA run 1, variant asis, k = 4.0
+shot  0: events  28 /  41  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 5 of 28/41: ('ball_ball', ('2', '4')) vs ('ball_linear_cushion', ('3', 'cue'))
+shot  1: events  32 /  33  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 6 of 32/33: ('ball_linear_cushion', ('15', '3')) vs ('ball_circular_cushion', ('14t', '3'))
+shot  2: events  21 /  29  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 13 of 21/29: ('rolling_stationary', ('1',)) vs ('ball_ball', ('1', '5'))
+shot  3: events  20 /  18  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 12 of 20/18: ('sliding_rolling', ('4',)) vs ('ball_linear_cushion', ('4', '9'))
+shot  4: events  16 /  15  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 6 of 16/15: ('ball_ball', ('6', 'cue')) vs ('ball_linear_cushion', ('3', '6'))
+shot  5: events  40 /  32  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 12 of 40/32: ('ball_linear_cushion', ('12', 'cue')) vs ('sliding_rolling', ('2',))
+shot  6: events  16 /  23  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 7 of 16/23: ('ball_circular_cushion', ('14t', 'cue')) vs ('ball_linear_cushion', ('12', '3'))
+shot  7: events  44 /  22  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 9 of 44/22: ('sliding_rolling', ('6',)) vs ('sliding_rolling', ('4',))
+shot  8: events  26 /  28  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 7 of 26/28: ('sliding_rolling', ('cue',)) vs ('sliding_rolling', ('4',))
+shot  9: events  17 /  17  same order True   max |r/k - r|/L 4.28e-02  max |t/sqrt k / t - 1| 5.67e-02 
+shot 10: events  30 /  24  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 15 of 30/24: ('rolling_stationary', ('1',)) vs ('ball_pocket', ('4', 'lc'))
+shot 11: events  14 /  13  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 6 of 14/13: ('sliding_rolling', ('cue',)) vs ('ball_linear_cushion', ('9', 'cue'))
+shot 12: events  16 /  16  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 5 of 16/16: ('sliding_rolling', ('cue',)) vs ('sliding_rolling', ('6',))
+shot 13: events  24 /  26  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 11 of 24/26: ('ball_linear_cushion', ('3', 'cue')) vs ('ball_linear_cushion', ('18', 'cue'))
+shot 14: events  22 /  24  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 7 of 22/24: ('sliding_rolling', ('2',)) vs ('ball_linear_cushion', ('15', 'cue'))
+shot 15: events  15 /  10  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 4 of 15/10: ('sliding_rolling', ('cue',)) vs ('ball_linear_cushion', ('12', 'cue'))
+shot 16: events  24 /  17  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 8 of 24/17: ('ball_pocket', ('3', 'rt')) vs ('ball_linear_cushion', ('11', '3'))
+shot 17: events  19 /  19  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 7 of 19/19: ('sliding_rolling', ('5',)) vs ('ball_linear_cushion', ('18', '2'))
+shot 18: events  23 /  23  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 7 of 23/23: ('ball_linear_cushion', ('6', 'cue')) vs ('ball_circular_cushion', ('7t', 'cue'))
+shot 19: events  17 /  19  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 10 of 17/19: ('ball_linear_cushion', ('3', 'cue')) vs ('ball_ball', ('6', 'cue'))
+sequences differing: 19 of 20
+A6 KILLED (killed if more than 2 of 20 differ)

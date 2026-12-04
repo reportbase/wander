@@ -907,7 +907,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   discriminating, equal fall a premise. *Reads and Writes* §7 "Two apples", essay 38 §4. **For new writing: name which
   role a part of a pull plays; never treat equal fall as derived by the framing.**
   PTA (`plans/pta-plan.md`, 4 Dec; SPN R1447; Tom: "The pool engine may be our best original evidence for the thesis.",
-  "Yes"): ENG's sorting put blind to pooltool 0.6.0 (sha256 in the plan, not committed), predictions A1–A6 first; not run.
+  "Yes"): ENG's sorting put blind to pooltool 0.6.0 (sha256 in the plan, not committed), predictions A1–A6 first. Run 1
+  (`runs/pta/pta.py asis|dimless|all`, a venv with pooltool and Panda3D 1.10.16): A1 killed in its letter (an angle
+  prefilter, a share test in content), A2–A4 not killed, A6 killed (19 of 20 scaled shots part); with Alciatore's c,
+  `u_sp_proportionality` and the 10⁻⁶ m contact spacer scaled, all 20 bitwise the same game. Not in any paper.
   MST (`plans/mst-plan.md` + `runs/mst/`, 4 Dec; SPN R1445; Tom: "Proceed with the test"): essay 38 §6's test. Adams–Bashforth
   keeps momentum and loses angular momentum and the energy band (10⁵–10¹⁰ past leapfrog); leapfrog and Störmer's two places
   keep both to the arithmetic. M1, M2, M4, M5, N4′, N5′ killed by my bounds, measure and clauses, the substance holding.

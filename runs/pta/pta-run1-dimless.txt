@@ -1,0 +1,23 @@
+PTA run 1, variant dimless, k = 4.0
+shot  0: events  28 /  28  same order True   max |r/k - r|/L 4.13e-03  max |t/sqrt k / t - 1| 3.37e-02 
+shot  1: events  32 /  32  same order True   max |r/k - r|/L 7.23e-03  max |t/sqrt k / t - 1| 8.94e-03 
+shot  2: events  21 /  21  same order True   max |r/k - r|/L 3.37e-05  max |t/sqrt k / t - 1| 3.30e-04 
+shot  3: events  20 /  20  same order True   max |r/k - r|/L 5.40e-04  max |t/sqrt k / t - 1| 2.78e-03 
+shot  4: events  16 /  16  same order True   max |r/k - r|/L 1.96e-04  max |t/sqrt k / t - 1| 1.64e-04 
+shot  5: events  40 /  40  same order True   max |r/k - r|/L 1.00e-04  max |t/sqrt k / t - 1| 1.28e-04 
+shot  6: events  16 /  16  same order True   max |r/k - r|/L 9.71e-05  max |t/sqrt k / t - 1| 5.23e-04 
+shot  7: events  44 /  44  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 30 of 44/44: ('ball_ball', ('2', '5')) vs ('ball_linear_cushion', ('12', '6'))
+shot  8: events  26 /  26  same order True   max |r/k - r|/L 1.70e-03  max |t/sqrt k / t - 1| 3.29e-03 
+shot  9: events  17 /  17  same order True   max |r/k - r|/L 2.67e-04  max |t/sqrt k / t - 1| 4.62e-04 
+shot 10: events  30 /  32  same order False  max |r/k - r|/L nan  max |t/sqrt k / t - 1| nan first difference at event 26 of 30/32: ('rolling_stationary', ('4',)) vs ('ball_linear_cushion', ('6', 'cue'))
+shot 11: events  14 /  14  same order True   max |r/k - r|/L 1.13e-03  max |t/sqrt k / t - 1| 2.34e-03 
+shot 12: events  16 /  16  same order True   max |r/k - r|/L 1.05e-05  max |t/sqrt k / t - 1| 1.58e-05 
+shot 13: events  24 /  24  same order True   max |r/k - r|/L 2.69e-03  max |t/sqrt k / t - 1| 7.46e-03 
+shot 14: events  22 /  22  same order True   max |r/k - r|/L 2.86e-03  max |t/sqrt k / t - 1| 7.33e-04 
+shot 15: events  15 /  15  same order True   max |r/k - r|/L 5.21e-06  max |t/sqrt k / t - 1| 2.65e-05 
+shot 16: events  24 /  24  same order True   max |r/k - r|/L 1.32e-03  max |t/sqrt k / t - 1| 2.39e-03 
+shot 17: events  19 /  19  same order True   max |r/k - r|/L 3.77e-05  max |t/sqrt k / t - 1| 1.15e-04 
+shot 18: events  23 /  23  same order True   max |r/k - r|/L 2.32e-05  max |t/sqrt k / t - 1| 2.30e-05 
+shot 19: events  17 /  17  same order True   max |r/k - r|/L 5.50e-05  max |t/sqrt k / t - 1| 7.00e-05 
+sequences differing: 2 of 20
+A6 not killed (killed if more than 2 of 20 differ)

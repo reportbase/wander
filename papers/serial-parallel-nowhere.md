@@ -7652,6 +7652,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   stop and the order the referee's (A4), the writes listed (A5), and a Froude scale test on twenty shots that can fail in
   the numbers (A6). Claude's reading, not ruled: our engine shows a working physics can be written as reads and writes;
   it does not show the world works so.
+  Run 1 (Tom: "Run it"): A1 killed in its letter (the ball–ball prefilter compares an angle, in content the share test
+  sin α > (R₁ + R₂)/d); A2 not killed (every contact the share test multiplied out); A3, A4 not killed (the next event
+  the least time over all balls on one clock; the stop a test over all; simultaneous events ordered by energy, the
+  referee's); A6 killed (19 of 20 scaled shots part), its source named exactly: Alciatore's grip constant c (s/m),
+  `u_sp_proportionality` (1/m) and the 10⁻⁶ m contact spacer; with those three scaled, all 20 shots the same game bitwise.
+  Claude's reading, not ruled: the sorting holds on a third party's engine; units only in the world's amounts and one
+  spacer of the referee's. Classical.
 - **R1446** (4 Dec 2026; Tom: "Hey about dropping an apple from your hand"; "Two different masses fall at the same
   rate"; "Seems the same as saying that a read is scale free"; "Is that classical"; "Classical does not separate the stage
   from the play."; "Combining the stage and the play does not give the wrong number but it obfuscates what that number

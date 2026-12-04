@@ -1,0 +1,23 @@
+PTA run 1, variant all, k = 4.0
+shot  0: events  28 /  28  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot  1: events  32 /  32  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot  2: events  21 /  21  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot  3: events  20 /  20  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot  4: events  16 /  16  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot  5: events  40 /  40  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot  6: events  16 /  16  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot  7: events  44 /  44  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot  8: events  26 /  26  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot  9: events  17 /  17  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot 10: events  30 /  30  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot 11: events  14 /  14  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot 12: events  16 /  16  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot 13: events  24 /  24  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot 14: events  22 /  22  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot 15: events  15 /  15  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot 16: events  24 /  24  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot 17: events  19 /  19  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot 18: events  23 /  23  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+shot 19: events  17 /  17  same order True   max |r/k - r|/L 0.00e+00  max |t/sqrt k / t - 1| 0.00e+00 
+sequences differing: 0 of 20
+A6 not killed (killed if more than 2 of 20 differ)
