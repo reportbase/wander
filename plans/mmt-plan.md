@@ -1,0 +1,64 @@
+# MMT: median-like or mean-like, predicted from a system's structure
+
+4 Dec 2026, SPN R1461. Tom: "yes", to the test *Reads and Writes*' "Start here" names (R1438: "from a process's structure,
+acting on what is present or on an accumulated record, predict beforehand whether it behaves median-like or mean-like, then
+compare"), with three refinements from a Gemini review taken where Claude agrees (R863): a finite first moment, not
+"bounded"; the two axes interlocked (a compressed history carries only a mean; an open vantage facing a horizon holds only
+a median); and a test with teeth, on engineered systems whose behaviour is not fixed by their definitions, not on
+conservation laws (momentum and mass are sums by definition, so "mean-like" could not fail there) and not on biology
+(R261: the papers claim what a reader should do, not what readers do).
+
+**Status: planned, not run.** Nothing below has been computed.
+
+## The claim under test
+
+A system's own structure says which statistic it tracks, before any data:
+
+- **Present, facing an open horizon** (its input a ratio or a direction with no natural size, read as it arrives): it can
+  hold a median-like centre and no mean. A mean-like tracker fed such a signal does not settle.
+- **A compressed record of writes** (fixed memory, a summary carried forward): it can carry only a mean-like centre. A
+  median-like tracker given fixed memory K on a growing stream keeps an error floor set by K, not by the count.
+
+## Cases
+
+Each is simulated (seeded) or computed exactly; no hardware. Each has its structure named and its prediction written here
+before its code exists.
+
+1. **Crossing A: a running mean on an open ratio.** The input a stream of ratios v/h of two independent zero-centred
+   normals (a Cauchy direction, the open horizon). Trackers: the running mean, the running median (exact, all kept), and an
+   exponential moving average. *Prediction:* the running mean's spread about the true centre does not shrink with the count
+   N (its interquartile range at N = 10⁴ within 20% of its value at N = 10); the median's shrinks as N^(−1/2) (slope −0.5 ±
+   0.05 on a log–log fit, N from 10² to 10⁵); the moving average's spread stays at a floor set by its time constant, never
+   below a single sample's scaled by that constant (classical: the Cauchy is stable; stated so the run can check its code).
+2. **Crossing B: an online median with fixed memory K on a growing stream of finite-moment amounts.** The input normal or
+   exponential amounts. Trackers: the running mean (sum and count), and an online median keeping K values (a reservoir of K,
+   and the P² estimator, Jain and Chlamtac 1985). *Prediction:* the running mean's error falls as N^(−1/2); each
+   fixed-memory median's error stops falling past N ≈ K² (a floor within a factor 3 of its value at N = K² from there to
+   N = 100·K²) for K = 16, 64, 256. Killed if a fixed-K median keeps improving as N^(−1/2) past 10·K².
+3. **An automatic gain control loop, two detectors.** A loop that holds an output level by dividing by a running estimate
+   of its input's size; its detector either averages the input's magnitude (an RMS or mean-absolute detector, the usual
+   design) or tracks the log of it and steers to its corner (a log detector). The input: a carrier whose amplitude is
+   scaled by a heavy-tailed factor (a Cauchy ratio, an open horizon) or by a finite-moment one (lognormal with σ = 0.5).
+   *Prediction, from structure:* with the heavy-tailed scaling the mean-absolute loop's gain does not settle (its spread over
+   windows of 10³ samples does not fall as windows lengthen), the log loop's does (spread falling as window^(−1/2)); with
+   the finite-moment scaling both settle. Killed if the mean-absolute loop settles under the heavy-tailed input, or the log
+   loop does not.
+4. **A phase-locked loop on a phase read as a direction.** A first-order loop locking to a carrier whose phase noise is a
+   wrapped Cauchy (a direction with heavy tails) or a wrapped normal of the same median spread. Two phase detectors: the
+   usual mixer (its output the sine of the error, a projection, mean-like in the error's sine) and a sign detector (a
+   bang-bang detector, its lock point the median of the error). *Prediction:* under the wrapped Cauchy the sign detector's
+   lock sits within 0.05 rad of the true phase and the mixer's is spread at least twice as wide over 100 seeded runs; under
+   the wrapped normal the two within 30% of each other. Killed if the mixer is not at least twice as wide under the wrapped
+   Cauchy.
+
+## What would count, and what would not
+
+The cases are built so the prediction comes from the structure (what the system holds, and whether its input faces an open
+horizon), not from the statistic's definition. Cases 1 and 2 are classical (the Cauchy's stability; streaming quantiles'
+memory) and are checks of the set-up and the code as much as tests; cases 3 and 4 are the ones that could surprise, since
+engineers choose detectors for many reasons. Whatever comes out, nothing here is new physics or new statistics; the test
+is of the sorting: whether "present facing a horizon" and "compressed record" pick the right statistic beforehand.
+
+## Runs
+
+(none yet)
