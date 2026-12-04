@@ -740,6 +740,13 @@ that holds less of it can be tested against the referee exactly. That is evidenc
   fast. Made the fit (run 2), the engine follows it to 0.13°, and the challenges still solve. The cushion agrees at
   medium speed and parts at slow speed, where the engine's weaker bounce resembles a speed-dependent restitution that
   pooltool keeps but does not use; measured data must decide.
+- **Three engines, one tower** (PEX, PTA, MJA; `plans/pex-plan.md`, `plans/pta-plan.md`, `plans/mja-plan.md`; SPN
+  R1447–R1452). Froude scaling by four: our engine rewritten with one top (R, G) plays 35 shots bitwise the same (none
+  with the tick left in seconds); pooltool 0.6.0 does only once three amounts are scaled by hand (Alciatore's c, the spin
+  proportionality, a 10⁻⁶ m spacer), MuJoCo 4.1.0 once its tick and soft contact are. Han's cushion carried in shares equal
+  to pooltool's to 8.5·10⁻¹⁶. The tower is the engine's construction, not the world's (materials are amounts); its
+  classical form dimensional analysis, stopping at the dimensionless constants (R1451). The engine is `pool-engine.js`,
+  shared with the games page (R1452). [simulation]
 - **A world held by distance loses a signal on its way** (runs 16–18; §3). Level of detail by distance holds for what
   stays put and averages out; what travels toward the reader must be held at its own size until it arrives. Adaptive
   mesh refinement already does this, by gradients. In SPN's terms (corrected by POR, §1½): the payload must not be folded

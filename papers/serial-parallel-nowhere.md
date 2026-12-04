@@ -7644,6 +7644,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1455** (4 Dec 2026; Tom: "Update the papers"): PEX, PTA, MJA and the shared engine carried into the papers: *Reads and
+  Writes in Physics* §10 "Three engines, one tower" and its Code and data; `physics.md` §2.4; the run record
+  (`papers/reads-and-writes-runs.md` §5); *Reads and Writes*' Code and data. No new claim.
 - **R1454** (4 Dec 2026; Tom: "My biggest objection to trig is that it is an algorithm.  It requires CPU.   The universe does
   not have a CPU."; "Arctan suggest you can move to an angle directly, like it is an index to an array.  You can't, you must
   sweep to it.   That is not a minor difference and makes conceptualizing about geometry harder."): the angle form's sine and
