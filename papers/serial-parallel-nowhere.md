@@ -7644,6 +7644,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1452** (4 Dec 2026; Tom: "Do the correct thing because we will be using the pool engine as a stand alone in both
+  repositories."): the trick-shot engine moved out of `play-trick.html` into `pool-engine.js`, a classic script with no page in
+  it, merged with the games page's additions (fixed balls, rails, the TRAP hook, the cell grid, swappable tables, now
+  `setTable`/`withTable`), the tower kept (the cell grid's pad a ratio); games.html carries it verbatim with a sync check.
+  PEX run 1's outputs come out the same through it. Engineering, no claim.
 - **R1451** (4 Dec 2026; Tom: "This tower idea is cool, it seems clean, something the universe would do.", then "Yes"):
   the classical form of the collapse is dimensional analysis (laws homogeneous, π groups the wedge's directions, BPI);
   it stops at the dimensionless constants (α, m_p/m_e, about two dozen), unmoved by scaling and derived by no law, the

@@ -918,6 +918,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  R1452 (4 Dec; Tom: "Do the correct thing because we will be using the pool engine as a stand alone in both repositories."):
+  the engine out of `play-trick.html` into `pool-engine.js` (see Files), merged with the games page's own additions since 22 Oct;
+  games carries it verbatim. PEX's runs give the same output through it. Old `runs/peb/` builders read the engine from
+  `play-trick.html`'s text and need the file now.
   R1451 (4 Dec; Tom: "something the universe would do", "Yes"): the collapse's classical form is dimensional analysis;
   it stops at the dimensionless constants (α, m_p/m_e), levels no law gives. *Reads and Writes* §1. Never say the
   universe collapses its towers; say how its laws can be written and where that stops.
@@ -3134,6 +3138,19 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   first and second octive"). Plain doublings, no depth or recursion (Tom: "its plain doublings, ordinary math. but now we know
   why, its a consequence of setting V = H, which creates the unit circle"; SPN R188 records it, restoring 8 Oct's reading over
   9 Oct's corrections); by metres the edges slide. `?v=&lod=none|metres|vh&still=1`; hook `recoverAt(h, x, y, grain)`; strip folded / h/v / v/h (Tom: "what happens if we don't flip at the corner?": unfolded, one side runs off); `?strip=`; hook also `stripAt(h/v, mode)`; hook `window.__flight`. Not in the flying page.
+- `pool-engine.js`: **the pool engine, shared with the games page** (4 Dec 2026, SPN R1452; Tom: "Do the correct thing because
+  we will be using the pool engine as a stand alone in both repositories."). The table played from inside as one classic
+  script with no page in it: the tower (one top R, G; `RATIO`, `setTop`), the table (`setTable`, `withTable`: six pockets with
+  jaws, `pockets: 'none'`, plain holes at given points, rails moved `out`; `POCKETS` the pockets as a game numbers and aims at
+  them, `POCK` their reach, `HOLES` with each hole's `name` that number, `RAIL_SEGS`, `NOSES`, `CUSHIONS` the rails as lines),
+  the physics (contact on h + v = 1, Han's cushion, cloth, spin, throw, squirt, jumps, slope), games' additions (fixed balls,
+  balls on a rail, the `TRAP` hook, the cell grid past `CROWD_N` balls), `simulate`, `sightOf`, the layouts and fifteen
+  challenges, `strikeOf(a, fx, fy, pw, mu, el)`, `firstStop(balls, c, a)`, `respot(balls)`, `spinChecks`, `scaleTest`,
+  `refShots`. `play-trick.html` loads it; games.html carries it **verbatim** inside `TRICK_APP` between
+  `// >>> copied from wander, unchanged: pool-engine` and `// <<< end of pool-engine` (games' `tests/pool-sync.mjs` and its
+  "Pool sync" workflow fail when they differ). **This file is the source: change the engine here, then copy it into games.html
+  (a PR in games), or tell Tom both need doing.** It reads nothing of a page; keep it so, and keep one top (a new constant a
+  ratio in `RATIO`; `scaleTest(4, refShots())` bit for bit).
 - `demos.html`: **the list of pages** (7 Oct 2026): the world, the lab and the demos (sweep, dial, sphere, facing, one sweep and three paths, two readers, the pinhole and writing step by step, the room and walking it, the room in ratios, sampling a boosted sky, the payload doesn't matter (in 2D and 3D), an infinite star field, in 2D and 3D, browsing the stars with the dial, one blueprint and three vantages (in 2D and 3D), the writer's box, the stained-glass box, the central reader, one's own height, recovering a body, one moon, the face from home, the floor's depth, one turn and one read, planes of directions, why the plane is special, arrays on the sweeps, online decisions at the corner and a dynamic array, the focus is the corner, the crosshair is the corner, friend or foe, sweeping from zero, the writer and two readers, Theorem 6 at a glance, what is H and the chain from H, levels, walk, the mountain and the thumb, H is a zoom, parallax from the corner, the sphere in the cube, the wedge, browsing the wedge, pool, the infinite table) and the three on the physics correspondence, the gameplay sketches (marbles among them), each
   with a description and a few direct links. No script. Add a card when a page is added. The flying page's "demos" button opens it.
 - `essays.html`: **the essays' own page** (29 Oct 2026, Tom: "lets create an index page just for the essays in
