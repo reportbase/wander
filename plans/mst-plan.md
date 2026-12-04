@@ -52,3 +52,43 @@ A kill of M2 would refute the control's reading (that a record equivalent to the
 M5 would refute §6's prediction.
 
 ## Runs
+
+### Run 1 (4 Dec 2026, `runs/mst/mst.py 1000`, output `runs/mst/mst-run1.txt`)
+
+M3 and M6 not killed; M1, M2, M4, M5 killed, each by my set-up or my bound, not by what the methods do.
+
+- **M3 not killed.** Adams–Bashforth 2, 3, 4 keep momentum to 5·10⁻¹⁵ – 9·10⁻¹⁴ in every case.
+- **M6 not killed.** Leapfrog's energy band 4.00 (A) and 4.05 (B) times smaller at P/400 than at P/200.
+- **M1 killed by my bound.** Leapfrog's angular momentum drifts to 1.4·10⁻¹¹ – 6.4·10⁻¹¹ over 200,000–400,000 steps, past
+  my 10⁻¹¹; momentum stays at ≤ 5·10⁻¹⁴. The law is algebraic (each kick sums central pair forces, each drift leaves
+  x × v unchanged), so what grows is the doubles' rounding, accumulated; the bound took no account of the step count.
+- **M2 killed by my measure.** Störmer's two-place form: angular momentum off by 4·10⁻⁷ – 5·10⁻⁶, momentum 5·10⁻¹⁰ –
+  2·10⁻⁹. Its velocity and kept angular momentum are difference quotients of positions, (x_{n+1} − x_n)/h, which lose
+  about log₁₀(|x|/(h|v|)) digits, and the two-term recurrence carries the positions' rounding forward undamped (the
+  reason Störmer's method is run in summed form). The identity is exact; doubles do not keep it at these magnitudes.
+- **M4 and M5 killed by my set-up.** A steady linear drift gives a late max over an early max of almost exactly 10
+  (the last tenth's end over the first tenth's end), so my "≥ 10×" sat on its own boundary: AB4's energy 9.2× (A, P/200),
+  10.5×, 11.7×, 12.1×; AB2's 3.0–7.6×. Where the coarse step broke the orbit (A, P/200, AB3: the energy off 808 times
+  at once, a body sent off), the error is large early and does not grow. The size is not in doubt: Adams–Bashforth loses
+  angular momentum by 2·10⁻⁵ (AB4, B, P/400) to 0.81 (AB3, A, P/400), five to ten orders past leapfrog at the same step,
+  and its energy drifts where leapfrog's band holds (late/early 1.00–1.01).
+
+Post hoc reading, not a verdict: the prediction's substance (a record of earlier pulls keeps momentum and loses angular
+momentum and the band) shows; my thresholds did not test it. Run 2 tests it with thresholds that can tell drift from a
+band, at new step sizes so the numbers are not those already seen.
+
+## Run 2: predictions (committed before the run)
+
+Same systems and methods; h = P/300 and P/600; 1000 P. "Early" the max over the first 10%, "mid" over 45–55%, "late"
+over the last 10%. A run is *broken* when its energy error passes 0.5 anywhere (the orbit destroyed); broken runs are
+reported and excluded from N4′ and N5′, and N4′ and N5′ are killed if more than two of the twelve Adams–Bashforth runs
+are broken.
+
+- **N1′.** Rounding, not the method: leapfrog in 40-digit arithmetic (mpmath), system A, h = P/200, 20 P, keeps angular
+  momentum and momentum to ≤ 10⁻³⁵; Störmer's two-place form likewise to ≤ 10⁻³⁰.
+- **N3′.** Adams–Bashforth keeps momentum to ≤ 10⁻¹² in all twelve runs (doubles).
+- **N4′.** In every unbroken Adams–Bashforth run, angular momentum's late error is ≥ 3 × its early error, and ≥ 10⁴ ×
+  leapfrog's late error at the same step and system.
+- **N5′.** In every unbroken Adams–Bashforth run the energy's late error is ≥ 3 × its early error; for leapfrog late ≤ 1.1
+  × early in all four runs.
+- **N6′.** Leapfrog's energy band at P/600 is between 3.5 and 4.5 times smaller than at P/300, in both systems.
