@@ -157,6 +157,21 @@ distribution. Its test is a prediction committed first: from a process's tempora
 on what is present, or on an accumulated record), say beforehand whether it should behave median-like or mean-like,
 then compare with what it does. Not yet run.
 
+**DHV is the mean; SHV is the median** (R1439; Tom: "'DHV is the mean; SHV is the median' may be the cleanest statement
+of the principle", and "DHV is what history averages; SHV is what the present can select"). The mean characterizes
+accumulated writes; the median characterizes the read's present heat. The point is not only which statistic, but that
+the present is not bound to the past. In this paper's own terms that comes out as independence, not erasure. A read
+writes nothing (it plants no flag and adds nothing to the record, R652, R653, which is also why reads never race with
+writes), so a read cannot erase a history: erasing is a change of state, a write. Nor did a read ever carry the
+history: each read stands alone (R652), and the past reaches it only as paint, whatever writes are there now to be met
+(R1143). What departs from the average is the next write, made from the present read and not from the record's mean;
+if any history is dropped, that too is a write, made after a read. So: **the DHV carries the average of history; the SHV
+holds none of it, so a write made from the present read can depart from that average, and the record changes only if a
+write changes it.** The record is a resource, not a command: it gives stability, the present read makes departure
+possible. What is retained is decided by writes; what governs the next write is the read. "Select" here is the read's
+pick (R1319), and the response is the write, not the read (R1065, R1346). As with R1438, these are the characteristic
+principles of the two vantages, not a rule that every system computes a mean or a median.
+
 **The stage is always the same.** The Cauchy relation space is the same for every shape. Whatever is met, a wall, a
 row of trees, a moon, a room or nothing at all, and at whatever size or distance, the read's directions are laid by one
 uniform turn with one heat, its corner at s = 1 and its exchange s ↔ 1/s; the shape changes only the paint and where it
