@@ -1,0 +1,3 @@
+balls 0,4.1366,2.6955 | 1,5.6995,-0.9865 | 2,6.4645,-1.4645 gap 1–2 in R 4.444e-3
+tick   contacts 0-1@0.3436 1-2@0.3438 0-1@0.4574 | 2 leaves -36.854° | 2 sunk true goal solved
+events contacts 0-1@0.3427 1-2@0.3430 0-1@0.4561 | 2 leaves -36.862° | 2 sunk false goal the 2 stayed up
