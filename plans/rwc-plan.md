@@ -160,7 +160,8 @@ taking j's latest written place; drifts as before.
   would have been killed by the orbit's own growth). v/c below means v_rel/c. Kill: no secular growth, the wrong sign, or any bound missed.
 - **L2 (the third law breaks with mass, and with drift).** In the centre-of-mass frame (total momentum zero at the start):
   equal masses keep total momentum to rounding (10⁻¹² of Σ m|v|; the half turn about the centre of mass carries each late
-  pull onto the other's negative). Masses 1 : 3: the two tangential pulls differ by (Gm₁m₂/a²)·|v₂ − v₁|/c, a net force
+  pull onto the other's negative). Masses 1 : 3: the two tangential pulls differ by (Gm₁m₂/a²)·|v₁ + v₂|/c (as vectors; the plan first wrote |v₂ − v₁| meaning the
+  difference of the speeds, corrected after the run, the numbers unchanged), a net force
   turning with the orbit, so total momentum oscillates at first order in v/c (its amplitude per doubling within 20% of 2)
   and does not grow (its largest size in orbits 91–100 at most its largest in orbits 1–10; the amplitude falls as 1/a as
 the orbit widens; amended before any code from a "mean" form the widening would have broken). Equal masses with the
@@ -241,3 +242,16 @@ unequal masses or a drift); aim the take where the partner is carried to and the
 of a moving source's field, MVM, inside the cycle; Carlip 1999's cancellation is general relativity's own). Clocks per body
 keep the laws only paired, and paired they are a shared tick again at the pair's level, with the energy band kept even on
 a schedule that never repeats. Classical throughout (Laplace 1805, multiple time stepping); nothing here is new physics.
+
+Post hoc 2 (4 Dec, after the run; a Gemini note on L2, checked, R863; `node runs/rwc/rwc3-posthoc2.mjs`). To first order in
+v/c the net force on the pair is F₁₂ + F₂₁ = (Gm₁m₂/(r²c))·[3(r̂·(v₁ + v₂))r̂ − (v₁ + v₂)] (rederived here: each body's
+pull toward the partner's place a delay r/c back, its direction lagging by −v_j·r/c and its strength changed by the
+distance's lag). The three cases are its three values of v₁ + v₂: zero for equal masses in the centre-of-mass frame;
+−2v₂ for 1 : 3, square to r̂ and turning with the orbit, so |ΔP| reaches 2|F_net|/ω, 2.500·10⁻³ of Σm|v| against the run's
+2.482·10⁻³; 2V for a drift in the orbit's plane, whose orbit average is V·Gm₁m₂/(r²c), a steady push along the drift
+(side by side a drag −2V, end on +4V), 5.06·10⁻³ over the run's three orbits against its largest 4.66·10⁻³ (the turning part
+riding on it). Taken: the formula, checked against the run. Not taken as a result, kept as a reading: that the momentum
+the pair loses must be held as writes in the space between, without a shared clock (classically it is the field's
+momentum; R1316, R1317 bear on it; not ruled). The carried aim (L3's) on L2's two broken cases, three orbits: 1 : 3
+1.25·10⁻⁵, 5.00·10⁻⁵, 2.00·10⁻⁴ at v/c = 0.005, 0.01, 0.02 (second order, against the late take's first order); the drift
+1.18·10⁻⁷, 9.42·10⁻⁷, 7.53·10⁻⁶ (third order). The aim ahead removes L2's first-order breach as it removes L1's.
