@@ -2372,6 +2372,30 @@ reads. Gravity is in the paint, the law by which the rock's directions change; t
 corner at one arm, the size ratio) and recovers from the paint g/L and t/2, never the amount g (R1197). Classical in its
 parts (Galileo's fall; Lee's τ, here read on a body falling away); the sorting ours, the numbers unchanged (R1229).
 
+*Two apples: the stage, the play and the occupant* (R1446; Tom: "Two different masses fall at the same rate";
+"Classical does not separate the stage from the play."; "Combining the stage and the play does not give the wrong
+number but it obfuscates what that number means."; "If gravity also has this characteristic, that is strong support
+for the claim that cauchy is the stage."; "Yes"). Two apples of different mass let go together fall together, and a
+read of one against the other stays at 1 throughout: nothing in the read of a fall tells the masses apart. Sorted, the
+pull at a place has three roles, not two. The stage is the weight per direction from the place, the unit vector times
+its solid angle, the same at every place and for every set of sources: the read's own weight (GRV, COS), which on a
+plane is the Cauchy and in space falls as the inverse square (ISD, CLM). The play is the amount along each direction,
+the column of mass met (R1192). The occupant is the body taking the pull, and it enters neither: its mass multiplies
+the pull and its inertia alike and cancels, and what it carries from step to step is its velocity, a running sum of
+pulls per unit mass (RWC; essay 38), so the record too is mass-free. Classical writes one object, the field
+g(x) = ∫ Gρ(y)(y − x)/|y − x|³ dy, built from the sources and defined at the place, and then says the test body does
+not enter (Galileo; Newton's pendulums, *Principia* Book III, Proposition 6; Eötvös; the weak equivalence principle).
+The number is right; fused, it does not say which part answers which question. Why the inverse square: the stage, which
+is why light falls the same way (LGS). How much pull: the play. Why the mass drops out: the occupant is part of neither.
+So gravity's take has both properties a stage must have, an even weight per direction (the Cauchy, laid on a plane)
+and an independence from whoever stands there (equal fall). The two come from separate facts: equal fall alone would not
+single out the Cauchy, since any force m·f(x) drops the taker's mass whatever its falloff; it is the pair that fits a
+stage. This is support of the kind R1229 names, the same results with each part given its role, and consistent rather
+than discriminating (R1228): classical physics holds both facts, and equal fall is a premise here (CLM), not something
+the framing derives. Were it to fail, the occupant would enter the take and the stage reading would fail for gravity,
+not the framing as a whole. Say that gravity's take, laid on a plane, has the stage's form, never that gravity uses
+the Cauchy (R1343). Claude's reading, not ruled; classical in every part, the sorting ours, the numbers unchanged.
+
 *A Cauchy reading a Cauchy* (R1237; Tom: "This is worth understanding in more detail.  A cauchy reading another
 cauchy."; then "yes, add it to §7 and merge"; CRC, `plans/crc-plan.md`); on a line, `gravity-ring.html`, R1267: Tom, "Gravity has its own cautchy. So fingers browsing fingers browsing gravity
 array"). Lay the read's heat over gravity's take: a

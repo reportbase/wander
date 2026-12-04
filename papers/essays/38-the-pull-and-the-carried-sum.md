@@ -88,6 +88,20 @@ Nor is the carried velocity the DHV, the view held whole from no standpoint. Gra
 has no vantage (R1240), and the velocity is a body's own record, held at its place. The partnership here is a take and a
 carried sum, two parts of one body's motion, not two vantages.
 
+**Two apples.** Let go of a light apple and a heavy one together and they fall together (Galileo's result, checked
+since by Newton's pendulums and Eötvös's balance). Seen as the partnership, this has a plain reason. The pull at a place
+has three roles in it, not two. The stage is the weight per direction from the place, the same at every place and for
+every source; laid on a plane it is the Cauchy, and in space it falls as the inverse square. The play is the amount of
+mass met along each direction. The occupant is the apple, and it enters neither: its mass multiplies the pull and its
+resistance alike and cancels. Its record is mass-free too, since what it carries is velocity, a sum of pulls per unit
+mass. Classical writes the stage and the play as one field and then adds that the test body does not matter. The number
+comes out right; fused, it does not say which part answers which question: the inverse square is the stage's (which is
+why light dims the same way), how much pull is the play's, and the apple's mass drops out because the apple is neither.
+So gravity's take has both marks of a stage: an even weight per direction, and an independence from whoever stands in
+it. That is strong support for reading the Cauchy as the stage, of the kind the series accepts: the same results, each
+part in its place. It is not a test that could have failed, since classical physics already has both facts and equal
+fall is a premise here, not a conclusion (SPN R1446; Claude's reading, not ruled).
+
 ## 5. The present is not quite now
 
 There is one more thing the word "now" hides. Nothing reaches a place instantly. Light from a moving mass arrives from
@@ -114,8 +128,20 @@ keeps a richer record than the partnership allows, gives up part of what the par
 linear method keeps a linear invariant, and the pulls of each step sum to zero, so momentum survives any such record.
 But angular momentum, a quadratic invariant, is not kept exactly at a finite step the way the take-and-carry cycle keeps
 it, and the energy drifts instead of staying in a band. That is classical knowledge about integrators (symplectic against multistep), but read this way it
-says that keeping only the sum is not just economical; it is what keeps the exact laws. A run would commit the numbers
-first. Not yet run.
+says that keeping only the sum is not just economical; it is what keeps the exact laws.
+
+It has been run (MST, `plans/mst-plan.md`, predictions committed first), on two bodies and on three, for a thousand
+orbits. Adams–Bashforth of two, three and four steps kept momentum to rounding in every run. In every run that kept its
+orbit, it lost angular momentum and drifted in energy, both growing about linearly in time, five to ten orders of
+magnitude past leapfrog at the same step. Leapfrog's energy stayed in its band, and in 40-digit arithmetic both of its
+laws held to the arithmetic's last digits. Two of my committed predictions were killed, both in their letter by clauses I
+set badly (a bound on the drift's growth that a linear drift sits on, then too few runs allowed to break at the coarser
+step). Neither kill was against what the methods did.
+
+The run also refined the claim. The control was Störmer's method, which keeps a record of two places and no velocity at
+all. It kept both laws exactly, because two places are a place and a velocity written another way. So it is not that a
+body must keep little. What keeps the exact laws is a record equivalent to its present place and its carried sum. A
+record of the pulls themselves, step by step, does not keep them.
 
 ## 7. What this does not say
 

@@ -7635,6 +7635,41 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   not the DHV (R1240); the look the retarded place, the pull the present (MVM). A test proposed, not run: a multistep
   integrator keeps momentum (a linear invariant) but not angular momentum or the energy band. README row ("thirty-eight
   essays"), `essays.html` card, smoke count 38 (not run). No paper changed.
+- **R1445** (4 Dec 2026; Tom: "Proceed with the test"): essay 38 §6's test run as MST (`plans/mst-plan.md`,
+  `runs/mst/`), predictions committed first, doubles and 40 digits, two and three bodies, 1000 orbits. Adams–Bashforth
+  2–4 (a record of earlier pulls) keeps momentum to rounding and loses angular momentum and the energy band, drifting
+  about linearly, 10⁵–10¹⁰ past leapfrog at the same step; leapfrog and Störmer's two-place form keep both laws to the
+  arithmetic (10⁻³⁶ – 10⁻⁴⁰ at 40 digits). Run 1's M1, M2 killed by my bound and measure (doubles' rounding), M4, M5 by
+  my set-up (a linear drift sits on "≥ 10×"); run 2's N4′, N5′ killed in their letter by my broken-run clause (three
+  broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
+  record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
+  essay 38 §6 refined. Classical.
+- **R1447** (4 Dec 2026; Tom: "The pool engine may be our best original evidence for the thesis.", then "Yes"): PTA
+  (`plans/pta-plan.md`), planned, not run: ENG's audit of our own engine was not blind, so the same sorting is put to
+  pooltool 0.6.0 (Apache-2.0, an event engine written for pool, not for the thesis), predictions A1–A6 committed before
+  reading its source (what CUE had read and pooltool's event design stated as known beforehand): angles only directions
+  in an angle's dress (A1), contact the share test (A2), event times and the global next event the blueprint's (A3), the
+  stop and the order the referee's (A4), the writes listed (A5), and a Froude scale test on twenty shots that can fail in
+  the numbers (A6). Claude's reading, not ruled: our engine shows a working physics can be written as reads and writes;
+  it does not show the world works so.
+  Run 1 (Tom: "Run it"): A1 killed in its letter (the ball–ball prefilter compares an angle, in content the share test
+  sin α > (R₁ + R₂)/d); A2 not killed (every contact the share test multiplied out); A3, A4 not killed (the next event
+  the least time over all balls on one clock; the stop a test over all; simultaneous events ordered by energy, the
+  referee's); A6 killed (19 of 20 scaled shots part), its source named exactly: Alciatore's grip constant c (s/m),
+  `u_sp_proportionality` (1/m) and the 10⁻⁶ m contact spacer; with those three scaled, all 20 shots the same game bitwise.
+  Claude's reading, not ruled: the sorting holds on a third party's engine; units only in the world's amounts and one
+  spacer of the referee's. Classical.
+- **R1446** (4 Dec 2026; Tom: "Hey about dropping an apple from your hand"; "Two different masses fall at the same
+  rate"; "Seems the same as saying that a read is scale free"; "Is that classical"; "Classical does not separate the stage
+  from the play."; "Combining the stage and the play does not give the wrong number but it obfuscates what that number
+  means."; "If gravity also has this characteristic, that is strong support for the claim that cauchy is the stage.";
+  "Yes"): **the pull at a place has three roles: the stage (weight per direction, the place's, the Cauchy on a plane and the
+  inverse square in space), the play (the mass along each direction) and the occupant (the taker, in neither; equal fall).**
+  Classical fuses stage and play into one field; the number is right, but which part answers which question is hidden.
+  Gravity's take has both marks of a stage (even per direction; independent of the occupant), from two separate facts
+  (equal fall alone holds for any m·f(x)): support in R1229's sense, consistent not discriminating (R1228), equal fall a
+  premise (CLM). A read is free of the world's scale, a take of the taker's mass: same shape, different scalings. Claude's
+  reading, not ruled. *Reads and Writes* §7 "Two apples"; essay 38 §4.
 - **R1443** (4 Dec 2026; a review of *Reads and Writes* pasted by Tom, taken where Claude agrees, R863): the four
   R1438–R1442 paragraphs in the Abstract collapsed into one ("Why the read, deeper: the present and the past; the mean
   and the median"), with the stage's median (the corner, fixed by the exchange, computed from nothing) kept apart from the
