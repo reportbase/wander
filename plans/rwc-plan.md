@@ -160,7 +160,7 @@ taking j's latest written place; drifts as before.
   pull onto the other's negative). Masses 1 : 3: the two tangential pulls differ by (Gm₁m₂/a²)·|v₂ − v₁|/c, a net force
   turning with the orbit, so total momentum oscillates at first order in v/c (its amplitude per doubling within 20% of 2)
   and does not drift on the circle (the mean over orbits 91–100 within 10% of that over orbits 1–10). Equal masses with the
-  pair given a drift of 0.1·v_rel across the line between them: momentum not kept, the symmetry gone. Kill: momentum kept at
+  pair given a drift of 0.1·v_rel in a fixed direction: momentum not kept, the symmetry gone. Kill: momentum kept at
   1 : 3 or under the drift, or broken at 1 : 1 in the centre-of-mass frame.
 - **L3 (aim at where the partner is carried to).** Taking the pull toward the partner's retarded place carried forward by
   its retarded velocity, x_j(t_r) + v_j(t_r)·(t − t_r) (the first-order content of a moving source's field, as MVM found for
