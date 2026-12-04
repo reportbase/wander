@@ -255,3 +255,15 @@ the pair loses must be held as writes in the space between, without a shared clo
 momentum; R1316, R1317 bear on it; not ruled). The carried aim (L3's) on L2's two broken cases, three orbits: 1 : 3
 1.25·10⁻⁵, 5.00·10⁻⁵, 2.00·10⁻⁴ at v/c = 0.005, 0.01, 0.02 (second order, against the late take's first order); the drift
 1.18·10⁻⁷, 9.42·10⁻⁷, 7.53·10⁻⁶ (third order). The aim ahead removes L2's first-order breach as it removes L1's.
+
+Post hoc 3 (4 Dec; a second Gemini note, checked, R863; no new run). The carried aim leaves each body misjudging its
+partner by −½a_j·τ², radial (the centripetal pull), so each apparent distance is longer by ½a_j·τ² and each pull weaker.
+With a_i = Gm_j/r² the two weakenings differ unless m₁ = m₂, a net radial force Gm₁m₂·|a₁ − a₂|·τ²/r³ turning with the orbit;
+with r = 1, M = 1 and τ = r/c the largest |ΔP|/Σm|v| is ((m₂ − m₁)/M)·(v_rel/c)², 0.5·(0.005)² = 1.25·10⁻⁵ for 1 : 3,
+against post hoc 2's 1.250·10⁻⁵. The ½ there is the mass difference, not a constant. For the drift (equal masses, the two
+weakenings equal at second order) the run shows third order; the note's mechanism (the two delays differing by O(V/c)) is
+plausible and not worked out here, and its match to (v/c)³ is in scale only. Not taken: that no direct body-to-body take
+closes the momentum budget without a shared clock or a field. Only a linear carry was tested; classically a direct
+interaction conserves momentum to first post-Newtonian order (the Darwin and Einstein–Infeld–Hoffmann Lagrangians, with
+forces off the line between the bodies), and Wheeler–Feynman's direct action keeps it at every order with half-advanced
+takes. A take that carries the acceleration too, or the EIH force, would test it; not planned.
