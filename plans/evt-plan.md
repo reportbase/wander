@@ -120,3 +120,18 @@ tick. If S1 is killed, the set-up is the question (12° gives the widest clean w
 
 Set in `pool-engine.js` (the throw's `sol`, and its comment). With the switch on, 13 of 15 reference shots solve; massé and
 the break still do not with their own shots (run 1 found shots beside them that do, 24.05° at 27 and 5.75° at 51.5).
+
+### Run 4 predictions (4 Dec 2026, Tom: "continue", after the throw; written before the run)
+
+Massé (26°, power 26, cue up 66°, tip −0.3 across) and the break (7.5°, power 50) solve on the tick and not by events with
+their own reference shots (run 1). Search each set-up only, the engine unchanged, both integrators, each challenge's own
+goal: massé aim 22° to 30° by 0.05°, power 22 to 30 by 0.5, elevation and tip held; the break aim 3° to 12° by 0.05°,
+power 40 to 60 by 1.
+
+- **M1.** Massé has a joint unbroken run in aim at least 0.2° wide at some power; its middle is the new reference shot.
+- **B1.** The break has a joint unbroken run in aim at least 0.2° wide at some power; its middle is the new reference shot.
+- **A1.** With both set, all 15 challenges solve on the tick and all 15 by events.
+
+Kill: M1 or B1 if the widest joint run is under 0.2°; A1 if any challenge fails on either integrator. My expectation: M1
+holds (the massé's flight is the tick's in both, so they should agree where it lands); B1 is doubtful, since a break of
+sixteen balls may part between the integrators shot to shot, its solves a scatter, not a window.
