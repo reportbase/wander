@@ -853,6 +853,16 @@ not scale as the engine does: atoms keep their size, so a table four times large
 collapse holds down to those numbers and stops there. **Classical**; that the leftover constants are where the tower
 stops is a **reading**, and it says how laws can be written, not what the world does.
 
+Written with angles, the same tower is there but out of sight. A chain of ratios cancels its middles as a product
+(a/b · b/c = a/c); the same chain in angles is a sum (θ₁ + θ₂ + …), each term reached through a transcendental function and
+read back through another, so the cancellation happens as a telescoping sum on Euler's plane (an angle the logarithm of a
+landing point) and is not seen; and an angle brings a unit of its own (degrees, or π's radians), easy to leave unscaled. The
+pool engine showed both ways: Han's cushion, written classically with an angle and its sine and cosine, is in shares the
+contact's height over the ball's radius, s = h/R − 1, and √(1 − s²), one step below R; squirt, quoted as an angle, is a slope
+from shares. So R793's split (a read in slopes, the DHV in angles) is also a builder's: in slopes and shares a system's tower
+shows, in angles it must be dug out. That is a clear difference; whether it matters is a preference, as Ω against π is (R918).
+**A reading**, resting on PEX; not ruled.
+
 **A denominator is scaffolding.** Every reading is one thing in terms of another, and the other, the denominator, is
 half of it: a reading with nothing under it is no reading. For a read the denominator is the thumb's share. Two things
 are true of it together. Any size will do: 3 and 4 read against 1, 7, 1000 or 0.004 give 3/4 every time, which is the

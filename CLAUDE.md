@@ -918,6 +918,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  R1453 (4 Dec; Tom: "trig obfuscates these tower opportunities", "That is a clear difference.  Whether it matters is more of a
+  preference."): in angles a tower is a hidden telescoping sum, in slopes and shares it shows; a difference, its weight a
+  preference (R918). *Reads and Writes* §1. Say so; never call the angle form wrong.
   R1452 (4 Dec; Tom: "Do the correct thing because we will be using the pool engine as a stand alone in both repositories."):
   the engine out of `play-trick.html` into `pool-engine.js` (see Files), merged with the games page's own additions since 22 Oct;
   games carries it verbatim. PEX's runs give the same output through it. Old `runs/peb/` builders read the engine from

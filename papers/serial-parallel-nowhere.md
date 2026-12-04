@@ -7644,6 +7644,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1453** (4 Dec 2026; Tom: "Seems to me trig obfuscates these tower opportunities."; "Yes.   That is a clear difference.
+  Whether it matters is more of a preference."): in angles the tower is a telescoping sum through transcendental functions,
+  its cancellation unseen and its unit easy to leave unscaled; in slopes and shares it shows (PEX: Han's cushion in
+  s = h/R − 1, squirt a slope). A clear difference; whether it matters a preference (R918). *Reads and Writes* §1, after
+  R1451's paragraph.
 - **R1452** (4 Dec 2026; Tom: "Do the correct thing because we will be using the pool engine as a stand alone in both
   repositories."): the trick-shot engine moved out of `play-trick.html` into `pool-engine.js`, a classic script with no page in
   it, merged with the games page's additions (fixed balls, rails, the TRAP hook, the cell grid, swappable tables, now
