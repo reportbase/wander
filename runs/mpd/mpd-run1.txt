@@ -1,0 +1,14 @@
+{"V0":1.539,"cut":33.83,"measCue":0.816,"measObj":0.836,"measCueAng":35.96,"cue":0.91065,"obj":0.86754,"cueAng":32.96,"objAng":32.834,"lineDeg":33.83,"tSlipCue":0.175,"tSlipObj":0.2,"errObj":0.037733,"errCue":0.116,"dAng":-3.0001}
+{"V0":1.032,"cut":26.36,"measCue":0.52,"measObj":0.629,"measCueAng":33.2,"cue":0.5045,"obj":0.6131,"cueAng":34.227,"objAng":25.149,"lineDeg":26.36,"tSlipCue":0.12083,"tSlipObj":0.15,"errObj":-0.025277,"errCue":-0.029805,"dAng":1.0273}
+{"V0":1.364,"cut":40.52,"measCue":0.925,"measObj":0.7,"measCueAng":30.5,"cue":0.91086,"obj":0.70172,"cueAng":30.93,"objAng":39.191,"lineDeg":40.52,"tSlipCue":0.14167,"tSlipObj":0.1625,"errObj":0.0024607,"errCue":-0.015292,"dAng":0.42965}
+{"V0":1.731,"cut":46.5,"measCue":1.275,"measObj":0.787,"measCueAng":27.97,"cue":1.2803,"obj":0.81538,"cueAng":28.066,"objAng":45.376,"lineDeg":46.5,"tSlipCue":0.16667,"tSlipObj":0.18333,"errObj":0.036055,"errCue":0.0041207,"dAng":0.096388}
+{"V0":0.942,"cut":18.05,"measCue":0.365,"measObj":0.581,"measCueAng":29.86,"cue":0.36442,"obj":0.58851,"cueAng":31.666,"objAng":17.13,"lineDeg":18.05,"tSlipCue":0.11667,"tSlipObj":0.14583,"errObj":0.012934,"errCue":-0.0015936,"dAng":1.8059}
+{"x":0.28,"engine":0.22717,"engRatio":0.81132,"fit":0.2145,"fitRatio":0.76609,"dRatio":0.045238}
+{"x":0.5,"engine":0.40566,"engRatio":0.81132,"fit":0.44828,"fitRatio":0.89655,"dRatio":-0.085225}
+{"x":1,"engine":0.81132,"engRatio":0.81132,"fit":0.948,"fitRatio":0.948,"dRatio":-0.13668}
+{"x":1.5,"engine":1.217,"engRatio":0.81132,"fit":1.4039,"fitRatio":0.93592,"dRatio":-0.12459}
+{"x":2,"engine":1.6226,"engRatio":0.81132,"fit":1.8159,"fitRatio":0.90795,"dRatio":-0.096625}
+{"x":2.5,"engine":2.0283,"engRatio":0.81132,"fit":2.1841,"fitRatio":0.87363,"dRatio":-0.062305}
+{"x":3,"engine":2.434,"engRatio":0.81132,"fit":2.5084,"fitRatio":0.83613,"dRatio":-0.024809}
+{"x":3.5,"engine":2.8396,"engRatio":0.81132,"fit":2.7889,"fitRatio":0.79682,"dRatio":0.014503}
+{"S1":true,"S2":false,"S3":false,"C1":true,"C2":false}
