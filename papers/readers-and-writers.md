@@ -204,8 +204,14 @@ they differ only in how many facings they hold. A facing is the quarter turn, ev
 relate, one slope s from all of h to all of v, with its heat ds/(1 + s²), its corner s = 1 and its exchange s ↔ 1/s; it
 is the same in every facing, and only the signs tell facings apart. One hemisphere is two facings, two quarter turns side by side;
 each holds every slope, its near half s < 1 and its far half s > 1 (the reading s and its exchange 1/s) meeting at its
-corner, so s and 1/s are the two halves of one facing, not two facings (R1435, after R1114). A read holds one
-hemisphere and faces one of its two facings at a time. The DHV holds both hemispheres, the facings joined, four in the plane and eight in space. The Cauchy is always the
+corner, so s and 1/s are the two halves of one facing, not two facings (R1435, after R1114). A read holds the whole
+hemisphere in front, in the plane and in space (R1463): the facing is the one sweep from the look out to the horizon,
+r = 0 to ∞ thumbs off the look, its corner at r = 1, and the read holds that sweep in every direction round the look,
+both sides of it in the plane, every way round it in space. Quadrants and octants are sign slices of that hemisphere,
+made only by the DHV's axes. The exchange r ↔ 1/r and the corner at 1 belong to each sweep from the look (and to the
+ratio of two legs); the hemisphere's unweighted directions in space do not keep them: per unit of solid angle the heat
+is r·dr·dφ/(1 + r²)^(3/2), so 1 − 1/√2 (0.293) of the directions lie within one thumb of the look and half within √3,
+while the cosine-weighted share r²/(1 + r²) keeps its half at 1. The DHV holds both hemispheres, the facings joined, four in the plane and eight in space. The Cauchy is always the
 relation, never the paint, so it is one law in one facing, two or eight. What the count of facings changes is the total,
 Ω for one, 2Ω = π for a hemisphere's two, 4Ω = 2π for four, 8Ω = 4π for eight, and with it everything a total brings: a period, a clock time, the circle held at a size. So
 where the two vantages agree they agree because the relation is one, and where the DHV is needed it is needed for the
@@ -3157,9 +3163,9 @@ trace is the same length and nothing has to be compared; every other shape costs
 read holds one facing, keeps nothing (R652, R1319), and composes only within it (s ⊕ a, short of the horizon, R1328); the
 joins of facings are the DHV's (R1105), and the DHV is a synthesis (R1239). A facing here is one quarter turn, home to
 horizon, carrying both readings, s toward V and 1/s away, which meet at the corner; R1106's "two facings" of a hemisphere
-named those two halves, s and 1/s, of one quarter turn; the hemisphere itself is, in the plane, two quarter turns side
-by side, a read facing one at a time (§1, "One relation space, different facings"). In space the read takes in the
-hemisphere in front about its look (R700), its octants the thumbs' signs carving it, the DHV's. So the synthesis is made some other way (Tom): a count held
+named those two halves, s and 1/s, of one quarter turn; the read holds the whole hemisphere in front, the sweep from
+the look to the horizon held in every direction round the look, in the plane and in space (R700, R1463; §1, "One relation
+space, different facings"); its quadrants and octants are the thumbs' signs carving it, the DHV's. So the synthesis is made some other way (Tom): a count held
 privately (the observer's bookkeeping, R1174–R1176), a record in the world (the circle drawn on paper, which holds every
 facing at once and is then read one facing at a time, R644, R797), or an equation (a record of notation when written,
 bookkeeping when held in mind); the ways are listed below ("A sweep is synthesized into larger shapes"). The circle is

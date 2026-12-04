@@ -131,3 +131,43 @@ integrator steps an orbit (Ruth 1983; Hairer, Lubich and Wanner 2006, from memor
 
 It does not show that the world steps. A finite tick in nature would leave its own precession in h²; that bounds a tick,
 it does not find one, and nothing here bears on measured precessions, whose causes are other physics.
+
+## Run 3, planned (4 Dec 2026; SPN R1462, R1463): the cycle without the DHV's shared tick
+
+R1462 noted that runs 1–2 step every body on one shared tick and read every place at the same moment: that tick is the
+DHV's (as ENG and PEB found for the pool engine). Run 3 asks what the cycle keeps without it, in two ways, a take made
+late and a clock per body. Predictions written here before any code; the plan's rule stands (kill = any clause outside its
+bound). Two warnings from a Gemini review (taken, R863) are written in as predictions, not discovered afterwards.
+
+Set-up. Two bodies, G = 1, total mass 1, separation 1 on a circle (and e = 0.5 where said), leapfrog, h = P/2000 unless
+said. A late take: body i takes body j's pull from j's written place at the retarded time t_r with
+|x_i(t) − x_j(t_r)| = c·(t − t_r), found by bisection on j's kept history (the history is writes, kept). v/c from 0.005 to
+0.04, v the bodies' speed in the centre-of-mass frame. Per-body clocks: body i kicks itself only at its own ticks h_i,
+taking j's latest written place; drifts as before.
+
+- **L1 (late takes pump the orbit: Laplace).** Taking the pull from the partner's retarded place gives a component along
+  each body's motion, of size about v/c of the pull, so energy and angular momentum grow secularly and the orbit spirals
+  out. For the equal-mass circle the angular momentum's relative gain per orbit is 2π·(v/c) within a factor 2, positive,
+  linear in v/c (the ratio over a doubling of v/c within 20% of 2 for the gain divided by v/c, i.e. the gain itself ×2 ±20%),
+  and secular (the gain in orbits 91–100 within 30% of that in orbits 1–10 at v/c = 0.005). Kill: no secular growth, the
+  wrong sign, or the scaling off by more than the bounds.
+- **L2 (the third law breaks with mass).** Equal masses on the circle: total momentum kept to rounding (10⁻¹² of Σ m|v|,
+  the half-turn symmetry makes the two late pulls opposite). Masses 1 : 3: total momentum not kept, its error first order
+  in v/c (the ratio per doubling within 20% of 2). Kill: momentum kept at 1 : 3, or broken at 1 : 1.
+- **L3 (aim at where the partner is carried to).** Taking the pull toward the partner's retarded place carried forward by
+  its retarded velocity, x_j(t_r) + v_j(t_r)·(t − t_r) (the first-order content of a moving source's field, as MVM found for
+  a charge and for linearized gravity), cancels L1's first-order gain: the angular momentum's gain per orbit at v/c = 0.01 at
+  most a tenth of L1's, and scaling as (v/c)² or faster. Kill: less than a tenfold drop.
+- **A1 (the shared tick, the control).** Per-body clocks with h₁ = h₂: runs 1–2's leapfrog exactly (bitwise), momentum and
+  angular momentum kept to rounding.
+- **A2 (unpaired clocks).** h₂ = 2h₁ and h₂ = √2·h₁, each kick taken alone: total momentum and angular momentum not kept,
+  their errors of order h (the error at fixed T falls by 2 within 20% per halving of h₁), nonzero for both ratios.
+- **A3 (paired, event by event).** The same unequal clocks, but each kick taken as one impulse computed once and given to
+  both bodies equal and opposite (at whichever body's tick comes): momentum kept to rounding, and angular momentum too, since
+  the impulse lies along the line between the two places it was computed at. Kill: either not kept at 10⁻¹².
+
+What would count: L1 and L2 are classical (Laplace's argument that gravity's speed must far exceed light's unless the
+velocity terms are there; the late action's failure of the third law, momentum held in a field); L3 restates MVM inside
+the cycle; A1–A3 are the bookkeeping of multiple time stepping. The test is whether the cycle's exact laws (run 2's C2)
+belong to the shared tick and the present take, and which piece of the DHV's referee each one needs. Nothing here is new
+physics. Not yet run.

@@ -7644,6 +7644,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1463** (4 Dec 2026; Tom, choosing "Hemisphere (Recommended)" with a Gemini note pasted): **a read holds the whole
+  hemisphere in front, in the plane and in space**; the facing (slope 0 to ∞, the exchange, the corner at 1) is the sweep
+  from the look out to the horizon, held in every direction round the look; quadrants and octants are the DHV's sign
+  slices. Narrows R1105's "SHV one facing" and R1106's "faces one facing at a time"; settles R1462's open question.
+  Precision kept (Gemini's, checked): r ↔ 1/r and the corner at 1 belong to each sweep from the look, not to the
+  hemisphere's unweighted solid angle (heat r·dr·dφ/(1 + r²)^(3/2): 0.293 within one thumb, half within √3; the
+  cosine-weighted share r²/(1 + r²) half at 1). Also: RWC run 3 to be planned, not run (late takes and per-body clocks);
+  K against γ logged open, DYH's K ≈ 1/γ the bridge.
 - **R1462** (4 Dec 2026; a third Gemini critique pasted by Tom, "three seams", taken where Claude agrees (R863)): *Reads and
   Writes* corrected in four places. π "takes both hemispheres" was a slip (in the plane one hemisphere is π, two quarter
   turns): π needs facings joined, which no read holds. RWC's bodies *take* the pull (R1435), and its one shared tick is the
