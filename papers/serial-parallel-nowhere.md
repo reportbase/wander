@@ -7644,6 +7644,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1454** (4 Dec 2026; Tom: "My biggest objection to trig is that it is an algorithm.  It requires CPU.   The universe does
+  not have a CPU."; "Arctan suggest you can move to an angle directly, like it is an index to an array.  You can't, you must
+  sweep to it.   That is not a minor difference and makes conceptualizing about geometry harder."): the angle form's sine and
+  arctangent are completions (a limit cut off at a precision), slopes and shares finite arithmetic plus at most a root; the
+  arctangent reads as an index where a read must sweep (R327, R841, R1287). Claude's precision: the line is finite against
+  completed, not algorithm against none (shares cost arithmetic too); "no CPU" kept as Tom's reading. *Reads and Writes* §1.
 - **R1453** (4 Dec 2026; Tom: "Seems to me trig obfuscates these tower opportunities."; "Yes.   That is a clear difference.
   Whether it matters is more of a preference."): in angles the tower is a telescoping sum through transcendental functions,
   its cancellation unseen and its unit easy to leave unscaled; in slopes and shares it shows (PEX: Han's cushion in

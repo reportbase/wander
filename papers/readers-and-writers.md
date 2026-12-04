@@ -863,6 +863,17 @@ from shares. So R793's split (a read in slopes, the DHV in angles) is also a bui
 shows, in angles it must be dug out. That is a clear difference; whether it matters is a preference, as Ω against π is (R918).
 **A reading**, resting on PEX; not ruled.
 
+Two further objections to the angle form, Tom's, are not preference. First, an angle's sine or arctangent is had only as a
+limit: a series or an iteration cut off at a chosen precision, π inside it, where a slope or a share is had in a fixed number
+of steps (finite arithmetic and, at most, a root; WOS, ARC). The pool engine ran its whole game with no trigonometric call
+(ENG, PEX); the angle form is the DHV's way of writing it down afterwards. In Tom's words the universe has no CPU; kept here
+as his reading, since this paper says how a description is written, not what the world does. Second, the arctangent reads
+as an index: it seems to move to an angle directly, as an index moves to a slot of an array whose length is known. A read
+cannot do that; it sweeps from home, everything between passed first, and a stop is the next home (§2, "Sweeping from zero";
+R327, R841; without N there is no index, only a sweep, §6). Written with arctangents the geometry looks like a table looked
+up; written in slopes composed by (s + a)/(1 − sa) it is a sweep with its steps in view. That makes the geometry harder to
+think about in the angle form, not merely different. **A reading**; not ruled.
+
 **A denominator is scaffolding.** Every reading is one thing in terms of another, and the other, the denominator, is
 half of it: a reading with nothing under it is no reading. For a read the denominator is the thumb's share. Two things
 are true of it together. Any size will do: 3 and 4 read against 1, 7, 1000 or 0.004 give 3/4 every time, which is the
