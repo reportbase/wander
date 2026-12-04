@@ -900,6 +900,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1440 (4 Dec; Tom: "One that others will use as the on ramp to the larger hypothesis", then "1 2 3"): **the mean and the
+  median are the way in**: *Reads and Writes* "Start here" before the central hypothesis; essay 37,
+  `papers/essays/37-the-mean-and-the-median.md` (a weather report; needs no earlier essay); lines at the head of the
+  physics paper and in `demos.html`'s and `essays.html`'s ledes. Smoke count 37 (not run).
   R1439 (4 Dec; Tom: "'DHV is the mean; SHV is the median' may be the cleanest statement of the principle"): **DHV is
   the mean, SHV the median; the read is independent of the history, never erasing it** (a read writes nothing; a write
   made from the present read can depart from the average; the record changes only by a write). *Reads and Writes* §1.
@@ -5686,7 +5690,7 @@ In short:
   6. **sphere.html:** the address is the same at any scale, the octant's area is π/2, and the body's bands are off far
      away and on close up.
   7. **demos.html:** every page it links to is there, and the flying page's "demos" button opens it; **essays.html:**
-     thirty-six essays, every page of the site it links to there. **explainers.html:** its links into the site answer.
+     thirty-seven essays, every page of the site it links to there. **explainers.html:** its links into the site answer.
   8. **thin.html:** grains lit × brightest grain is the light caught, 1/v² everywhere; near full brightness, far one grain dimming 4× per doubling.
   9. **ladder.html:** parallax gives out by 30,000, width by 400,000, light reads past both (and gives out with photons counted).
   10. **sky.html:** the lit share within 0.01 of 1 − e^(−L/λ); always been, the whole sky lit.

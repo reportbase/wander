@@ -4,6 +4,11 @@
 
 *Tom Brinkman. Draft, begun 8 November 2026. Written with AI assistance (Claude).*
 
+*Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
+the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
+no mean). A read holds no history, so a write made from the present can depart from the average. This is the way into
+the central hypothesis of* Reads and Writes *(its "Start here"; essay 37).*
+
 *A first full draft (8 November 2026), from the outline in `plans/phy-outline.md`. Its geometry is* Reads and Writes*'s
 (`papers/readers-and-writers.md`), and where the two differ that paper stands. A read uses no trigonometry (*Reads
 and Writes* §1): where this paper writes an angle or a trigonometric function it speaks from the dual hemispherical vantage (DHV;

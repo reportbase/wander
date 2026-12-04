@@ -7627,6 +7627,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   length carried (the thumb); the stake planted the write, a new pivot (parallax); "short or past" an order, a read's;
   the chain brought out only when close, reading settling most and a write the rest; the yard lines the blueprint. It
   stops where the chain stops turning: the even stride, not an irregular outline. No new claim.
+- **R1441** (4 Dec 2026; Tom: "A mean requires synthesis beyond the current moment; a median can characterize the present
+  read", "The mean requires a history to synthesize; the median can characterize a present read. DHV is historical; SHV
+  is present. Their statistical distinction may arise from their different temporal structures."): what each operation
+  requires, not which statistic is better. Tom's own qualification kept: a mean of simultaneous amounts needs no
+  history; the claim is the DHV's mean across accumulated writes against the read's median within one read. Claude's
+  one change, by R1332: Tom's "synthesis within a moment" said as no synthesis (a read synthesizes nothing; its median is
+  a property of the heat it holds). *Reads and Writes* §1 "What each requires" and "Start here"; essay 37 §2.
+- **R1440** (4 Dec 2026; Tom: "This is an important clarifying insight. One that others will use as the on ramp to
+  the larger hypothesis", then "1 2 3"): R1438–R1439 made the way in. *Reads and Writes* opens its body with "Start here:
+  the mean and the median" before the central hypothesis (the weather report's normal and sky now as a picture, not
+  evidence); essay 37, `papers/essays/37-the-mean-and-the-median.md`, *The mean and the median: what a history carries,
+  and what one moment can compute*, written to need no earlier essay, ending at the read–write cycle; a line at the head
+  of *Reads and Writes in Physics* and in `demos.html`'s lede; the essays page's lede points to it first. README row
+  ("thirty-seven essays"), `essays.html` card, smoke count 37 (not run). No new claim.
 - **R1439** (4 Dec 2026; Tom: "'DHV is the mean; SHV is the median' may be the cleanest statement of the principle";
   "DHV is what history averages; SHV is what the present can select"; "Yes", to Claude's reading of independence, not
   erasure): **DHV is the mean, SHV the median**; the present read is not bound to the history. By R652, R653 and R1143 a
