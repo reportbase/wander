@@ -7644,6 +7644,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1447** (4 Dec 2026; Tom: "The pool engine may be our best original evidence for the thesis.", then "Yes"): PTA
+  (`plans/pta-plan.md`), planned, not run: ENG's audit of our own engine was not blind, so the same sorting is put to
+  pooltool 0.6.0 (Apache-2.0, an event engine written for pool, not for the thesis), predictions A1–A6 committed before
+  reading its source (what CUE had read and pooltool's event design stated as known beforehand): angles only directions
+  in an angle's dress (A1), contact the share test (A2), event times and the global next event the blueprint's (A3), the
+  stop and the order the referee's (A4), the writes listed (A5), and a Froude scale test on twenty shots that can fail in
+  the numbers (A6). Claude's reading, not ruled: our engine shows a working physics can be written as reads and writes;
+  it does not show the world works so.
 - **R1446** (4 Dec 2026; Tom: "Hey about dropping an apple from your hand"; "Two different masses fall at the same
   rate"; "Seems the same as saying that a read is scale free"; "Is that classical"; "Classical does not separate the stage
   from the play."; "Combining the stage and the play does not give the wrong number but it obfuscates what that number
