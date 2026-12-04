@@ -304,3 +304,31 @@ without a shared time (run 3 settled that they cannot, at first order).
 
 Kill: any clause outside its bound. T1 is algebra and fails only by a slip; T2–T4 are numbers. Not predicted: the band's
 size against the shared leapfrog's (reported, h² against h).
+
+### Run 4 (`runs/rwc/rwc4.mjs`, outputs `runs/rwc/rwc4-run.txt`, `rwc4-out.json`), 4 Dec 2026: T1, T4 not killed; T2, T3 killed by the figure-eight breaking up at the two coarser steps
+
+No two clocks ever ticked together (0 ties in 114,222, 228,444 and 456,890 events).
+
+- **T1 not killed.** |ΔP|/Σm|v| at most 4.6·10⁻¹⁴, |ΔL|/Σm|x||v| at most 1.5·10⁻¹⁴, at all three steps, even where the
+  orbit broke up: the laws are the pairing's, whatever the schedule.
+- **T2 killed.** At h = T₈/500 and T₈/1000 the energy ran away (band 2.2·10³ and 2.95, slopes 13.6 and 7.1 standard errors
+  from zero) and the bodies left the figure-eight (largest distance 22,938 and 46.8). At T₈/2000 it holds: band 4.55·10⁻³, the
+  slope 0.8 standard errors from zero, 100 periods' drift 4.6·10⁻⁴, a tenth of the band.
+- **T3 killed** (ratios 753 and 648), by the same breakup; not a test of first order there.
+- **T4 not killed.** The one-period error against the fine leapfrog 0.0577, 0.0278, 0.0136 (ratios 2.08 and 2.04, first
+  order); at T₈/2000 the largest distance 1.084 over 100 periods. The shared leapfrog's band, for comparison: 9.46·10⁻⁵,
+  2.36·10⁻⁵, 5.90·10⁻⁶ (h²), 770 times smaller than the pair clocks' at T₈/2000.
+
+Post hoc (`runs/rwc/rwc4-posthoc.mjs`, output `rwc4-posthoc.txt`; written after the run). The same rule with one shared tick
+(symplectic Euler) holds the figure-eight at every step (band 2.83·10⁻³ at T₈/500, halving with h); three clocks at one
+step h but offset (never together) hold it too, band five times the shared one's (1.39·10⁻² at T₈/500); the run's unequal
+clocks with their mean step matched to h still break up at T₈/500 (band 12.6, distance 48.6) and hold from T₈/1000. So
+what breaks the orbit is the clocks' unequal steps, not their never meeting and not first order alone: once fine enough
+(T₈/2000 to T₈/4000, ratio 2.02) the band halves with h and does not drift, A4's result carried to three bodies. Why
+unequal steps cost stability is not worked out here (a reading, not tested: the figure-eight needs its three pairs treated
+alike, and a pair kicked less often takes longer impulses through the close passes).
+
+Read plainly: pair clocks that never meet keep momentum and angular momentum exactly with three bodies, and keep a first-
+order energy band once the steps are fine; but the time every impulse is taken in is common (each needs all bodies drifted to
+its moment), and unequal clocks lose the orbit at steps a shared tick survives. Nothing here is new or bears on bodies doing
+without a shared time; classical (multirate symplectic splitting).
