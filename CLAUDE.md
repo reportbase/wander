@@ -918,6 +918,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  R1457 (4 Dec; Gemini's critique, Tom: "the fan"): arctan an integral (the sweep's measure from home against Ω), so an index;
+  starting a read's account from θ a category error, θ correct as the DHV's chart. **"Passed first" means order in the fan
+  anchored at home, not time: never describe a read as a scan in time.** *Reads and Writes* §1, essay 14 §6.
   R1454 (4 Dec; Tom: "trig ... is an algorithm.  It requires CPU."; "Arctan suggest you can move to an angle directly, like it is
   an index to an array.  You can't, you must sweep to it."): trig a completion against finite arithmetic; arctan reads as an
   index where a read sweeps. *Reads and Writes* §1. Say finite against completed; never claim what the universe computes.

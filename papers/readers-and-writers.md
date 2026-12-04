@@ -863,16 +863,26 @@ from shares. So R793's split (a read in slopes, the DHV in angles) is also a bui
 shows, in angles it must be dug out. That is a clear difference; whether it matters is a preference, as Ω against π is (R918).
 **A reading**, resting on PEX; not ruled.
 
-Two further objections to the angle form, Tom's, are not preference. First, an angle's sine or arctangent is had only as a
-limit: a series or an iteration cut off at a chosen precision, π inside it, where a slope or a share is had in a fixed number
-of steps (finite arithmetic and, at most, a root; WOS, ARC). The pool engine ran its whole game with no trigonometric call
-(ENG, PEX); the angle form is the DHV's way of writing it down afterwards. In Tom's words the universe has no CPU; kept here
-as his reading, since this paper says how a description is written, not what the world does. Second, the arctangent reads
-as an index: it seems to move to an angle directly, as an index moves to a slot of an array whose length is known. A read
-cannot do that; it sweeps from home, everything between passed first, and a stop is the next home (§2, "Sweeping from zero";
-R327, R841; without N there is no index, only a sweep, §6). Written with arctangents the geometry looks like a table looked
-up; written in slopes composed by (s + a)/(1 − sa) it is a sweep with its steps in view. That makes the geometry harder to
-think about in the angle form, not merely different. **A reading**; not ruled.
+Two further objections to the angle form, Tom's, are not preference. The first and stronger: the arctangent is an
+integral. θ = arctan s = ∫₀ˢ du/(1 + u²) is the accumulated measure of the sweep from home to s (the Cauchy's heat, §3), read
+against its completed total Ω = ∫₀^∞ du/(1 + u²). A slope s = v/h is a local relation, had at the standpoint with nothing
+summed; an angle is a total over the fan from home, which is why it reads as an index, as though the turn were a dial
+already completed whose slots can be gone to from outside, as an index goes to a slot of an array whose length is known
+(without N there is no index, §6). What arrives at a standpoint is the pair [h : v], unintegrated, and its own composition
+is (s + a)/(1 − sa), with no integral in it. Angles do add locally (Δθ₁ + Δθ₂, the turn's Lie algebra), but only once
+arctan has turned the directions into arc lengths; the objection is to arctan as the bridge from what is read to an angle,
+not to adding angles. So starting the account of a read from θ hands the standpoint the output of an integral as though the
+world arrived pre-indexed: as a description of what a read holds, a category error. As the DHV's chart, where the turn is
+held whole, θ is correct, and nothing here judges its use there (R335, R364, R1442). "Passed first" in this paper means
+order, not time (Tom, R1457: "the fan"): a read is every direction at once (§0, R648), and a direction exists only as a
+place in the continuous ordered fan anchored at home, with everything between it and home, never as a slot detached from
+them; a stop makes a new home (§2, "Sweeping from zero"; R327, R841), and a count of steps is a write. Written with
+arctangents the geometry looks like a table looked up; written in slopes composed by (s + a)/(1 − sa) it is the fan with
+its order in view. The second objection: an angle's sine or arctangent is had only as a limit, a series or an iteration
+cut off at a chosen precision, π inside it, where a slope or a share is had in a fixed number of steps (finite arithmetic
+and, at most, a root; WOS, ARC); the pool engine ran its whole game with no trigonometric call (ENG, PEX). In Tom's words
+the universe has no CPU, kept as his reading, since this paper says how a description is written, not what the world
+does; the integral argument does not rest on it. **A reading**; not ruled beyond Tom's "the fan".
 
 **A denominator is scaffolding.** Every reading is one thing in terms of another, and the other, the denominator, is
 half of it: a reading with nothing under it is no reading. For a read the denominator is the thumb's share. Two things

@@ -7644,6 +7644,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1457** (4 Dec 2026; a Gemini critique pasted by Tom, taken where Claude agrees (R863); Tom, to "passed first": "the
+  fan"): the arctangent is an integral, ∫₀ˢ du/(1 + u²), the sweep's measure summed from home against Ω, so it reads as an
+  index; what arrives is [h : v], composing by (s + a)/(1 − sa); angles add locally only after arctan has paid the integral;
+  as a description of what a read holds, starting from θ a category error, as the DHV's chart correct (R335, R364, R1442 kept).
+  "Passed first" means order, not time: a direction a place in the ordered fan anchored at home, every direction at once.
+  The integral argument first, "no CPU" after it as Tom's reading. *Reads and Writes* §1 (R1454's paragraph rewritten),
+  essay 14 §6. Not taken: "category error" said of classical geometry unscoped.
 - **R1456** (4 Dec 2026; Tom: "Did you add the discussion about trig and arc tan", then "Yes"): R1453–R1454 in essay 14 §6,
   "An angle is a completion, and a tower hides in it", and its sources. No new claim.
 - **R1455** (4 Dec 2026; Tom: "Update the papers"): PEX, PTA, MJA and the shared engine carried into the papers: *Reads and
