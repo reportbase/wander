@@ -918,6 +918,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  R1465 (4 Dec; Tom: "B: scope the table"): **the 2×2 table sorts geometric observables; continuous physical fields are
+  outside it**, nothing claimed about their being fundamental. *Reads and Writes* §1. **Don't place a field in the number
+  line's box or call it a write.**
   R1464 (4 Dec; Tom: "merge #691 … run RWC run 3"): RWC run 3 (`runs/rwc/rwc3.mjs`, 2 s): late takes break angular momentum
   secularly at 4π(μ/M)(v_rel/c) an orbit and momentum for unequal masses (L1, L2); aimed where the partner is carried, third
   order (L3); per-body clocks keep the laws only paired, a shared tick at the pair's level (A2, A3); A1 killed by my code, A4

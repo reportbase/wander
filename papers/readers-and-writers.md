@@ -368,7 +368,7 @@ corner each leg is 1/√3 of the thumb. One thing changes from the plane: in one
 loop of turns comes back turned (§7, §8).
 
 **14. Calculus.** The pivot carries the rate, 1/(1 + s²), a fraction at every fractional s with no limit taken: the
-derivative. The trace carries the total, Ω: the integral, the completion. The turn between them is the fundamental
+derivative. The rate needs no Ω; 1/Ω enters only as what makes the rate's total 1, and that is had only with the total. The trace carries the total, Ω: the integral, the completion. The turn between them is the fundamental
 theorem (§1, R1113).
 
 **15. Extents, and the first write.** A turn carries the trace through a chord; the pivot goes nowhere. Two looks, one
@@ -381,7 +381,8 @@ giving the next point to pick (Tom, R1127, R1128; §6, §7).
 R1387–R1390). Steps 1 to 15 then happen again there, whole: the same heat, corner, exchange and horizon, set down at a
 new place. Repeated, this is a chain of pivots, and a shape is such a chain.
 - *The sweep is the read, the link the write.* The sweep from a pivot is continuous, has a face, and is unmoved by
-  scaling. It ends on the next pivot. The stretch between the two pivots, step 2's thumb, has a size and no face; it is
+  scaling. It ends on the next pivot: what the read holds there is the direction to it; how long the next link is,
+  against the last, is an extent, had once the link is walked (R1435). The stretch between the two pivots, step 2's thumb, has a size and no face; it is
   the write, one for each link, and each is 1 in itself.
 - *s and 1/s for every link, Ω the limit.* A link read from its near end is s, from its far end 1/s. Ω and 1/Ω are
   where those run to; they are never multiplied through the 1.
@@ -514,9 +515,12 @@ the rest places are smooth to the edge, linear in the distance to it (every one 
 just happens, they go as the square root of that distance on the side where it happens and linearly on the side where it
 misses, which is the cut's own √(1 − f²) and not the program's. A piece ending at a graze is held in the root's chart. So
 the bridge holds the game where the game is the table's, and the fixed tick was the dual vantage's clock, which is what it
-could not hold. About a third of the pieces are still not held to 10⁻⁶ with 128 leaves, for a reason not yet found.
-**Checked** (PEB runs 1–4 on the open table's cut and the two-rail challenge, the break's map still running; P2, P3, P4
-and runs 2–3's maps killed, by my guess and by the tick).
+could not hold. In run 4 about a third of the pieces were not held to 10⁻⁶ with 128 leaves. Run 5 found most of why: the
+table's clipped rules (a grip sticking or slipping, a slide or a spin ending, a ball stopping) are events too, and with them
+in the record 160 of 184 pieces are held, most by 6 leaves. Of the 24 left, 5 hide a jump the 1,024-aim map never looked
+for (my set-up) and 19 converge slowly, an end of a root's kind not charted or a kink not recorded, not yet found which.
+**Checked** (PEB runs 1–5 on the open table's cut and the two-rail challenge; P2, P3, P4 and runs 2–3's maps killed, by my
+guess and by the tick; run 5's S2 killed at 87% against 90%, S3 in its root clause by my rule).
 
 **A collision, sorted.** Put together, one contact between two balls sorts in four steps. Before it, only reads: the two
 slopes, their shared product, owned ratio and the sum that decides contact. At it, h + v = 1 is the last read, the walk's
@@ -580,7 +584,11 @@ here, and its completed ratios, π, e and the one-length circle, which scaling d
 density's formula and this table are descriptions, and a read is described by them. When something will not sit on the
 diagonal, the first thing to ask is whether it is a description. Heat and paint, used below, are pictures of the density
 and of what is met along a direction, and the definition does not rest on them. **A reading**, offered as a way to sort;
-it claims nothing about what the world is made of. The two tests (D5, D6) keep their work.
+it claims nothing about what the world is made of. The two tests (D5, D6) keep their work. The table sorts
+geometric observables: directions, extents, orders, maps, bounded sizes and counts. A continuous physical field, a mass
+density, a temperature, the electromagnetic field, the metric, is continuous and moved by scaling and is in the world, so it
+is not the number line's box, a description; it is outside the table, and nothing is claimed here about whether it is
+fundamentally continuous or a limit of writes (Tom, R1465).
 
 *Two verbs, two nouns.* Among acts the two properties are one, for writes with an extent. A discrete thing with a boundary has a size, so
 scaling moves it (a dimensionless discrete state, a spin's sign, a winding number, a count of electrons, is not moved by
@@ -3359,7 +3367,7 @@ faceless turn. The pivot's whole turn is not the DHV, which is a synthesis of re
 write geometry (R1286).
 
 *Classical neighbours of the chain* (R1409; a ChatGPT comparison pasted by Tom, taken where Claude agrees, R863; Tom:
-"Add it"). The chain's mathematics is classical throughout. The read at a pivot, z = a_(k+1)/a_k, is the next link
+"Add it"). The chain's mathematics is classical throughout. The ratio at a pivot, z = a_(k+1)/a_k (its direction the read, its length ratio an extent, R1435), is the next link
 written in the frame of the link just walked: the transition of a discrete moving frame (Cartan's method in discrete
 form, the discrete Frenet frame of discrete differential geometry), as turtle geometry and the Whewell–Cesàro equation
 already name above. That a simple closed outline turns exactly once, and a crossing one any number of times, is Hopf's

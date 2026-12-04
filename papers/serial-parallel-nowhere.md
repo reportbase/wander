@@ -7644,6 +7644,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1465** (4 Dec 2026; Tom, choosing "B: scope the table" after a Gemini note on the 2×2 table): **the 2×2 table of *Reads
+  and Writes* §1 sorts geometric observables** (directions, extents, orders, maps, bounded sizes, counts); a continuous
+  physical field (a density, a temperature, the electromagnetic field, the metric), continuous and moved by scaling and in
+  the world, is outside it, not the number line's box; nothing claimed about whether fields are fundamentally continuous.
+  Not taken: a field as the DHV's synthesis over discrete writes (option A), which would tie the definitions to the central
+  hypothesis. The same PR: PEB run 5 brought into §1, step 14's rate needs no Ω, one read at a pivot holds the direction.
+  R651's "τ̇ a write" is older wording; the paper's d₁/B as a gap across with the ticks open (O9) stands.
 - **R1464** (4 Dec 2026; Tom: "merge #691, offset the 2:1 clock in A4, and run RWC run 3"): #691 merged; RWC run 3 run
   (`plans/rwc-plan.md`, `runs/rwc/rwc3.mjs`), four amendments before any code. L1 not killed (the late take's gain per orbit
   4π(μ/M)(v_rel/c) to 10⁻³, secular at a fixed ΔL per orbit as the orbit widens, Laplace); L2 not killed (equal masses in the
