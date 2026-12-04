@@ -900,6 +900,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1443 (4 Dec; a review pasted): R1438–R1442 one paragraph in *Reads and Writes*' Abstract (the stage's median fixed by
+  the exchange, the paint's an order statistic within one read); *take* swept into §1 and §7's leftover "reads"; R1427
+  and R1428 merged; Munro and Paterson checked.
   R1442 (4 Dec; Tom: "This new insight makes shv and dhv partners not competitive"): **SHV and DHV are partners, not
   competitors** (R1104's "competes" withdrawn). **For new writing: never say the SHV competes with or beats the DHV; say
   what part each does.**

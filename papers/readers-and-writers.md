@@ -156,59 +156,31 @@ of observing: a read gives a standpoint only what a standpoint has, one hemisphe
 that hands an observer both hemispheres hands it what no standpoint holds. The DHV's results are not wrong; they are a
 synthesis's, and a read's are a standpoint's.
 
-**Why the read, deeper: the present and the past** (R1438; Tom: "I've figured out the why of shv, not just the what",
-and, of Claude's sharpening, "It identifies the missing explanatory link"). Under simplification and correctness sits
-one asymmetry. A read is present: it holds the whole hemisphere of directions at one moment, and needs nothing from the
-past to do what it does. The DHV is historical: any DHV held is a record of writes already made (R1049), and the record
-exists only because they were. The two statistics follow from that, not merely accompany it. **The median is what one
-moment can compute; the mean is what a history can carry.** One read has every direction together, so its heat's
-median (the corner) is there at once, with no unit and no stored past (Theorem 6, §3). A record carries amounts, and
-a running mean has the most compact summary a history can keep, a sum and a count; an exact median over a history can
-be kept up step by step, but only with something richer than any fixed pair of numbers, information about the
-distribution of what was kept, generally growing with the history (Munro and Paterson 1980, on one-pass selection;
-cited from memory, to check). So the median is the SHV's because it is present-tense, and the mean the DHV's because it
-is carried. *Read* and *write* stay geometric and operational words here: nothing in this responds, chooses or is
-aware (R1065, R1346). The aim is explanatory compression, not universal uniformity: a few principles that organize many
-systems, each system keeping its own mechanism, and no system required to compute a median or a mean literally. Where
-many signals act together on a real process, the principle is offered as what to investigate, not as evidence for any
-distribution. Its test is a prediction committed first: from a process's temporal and informational structure (acting
-on what is present, or on an accumulated record), say beforehand whether it should behave median-like or mean-like,
-then compare with what it does. Not yet run.
-
-**DHV is the mean; SHV is the median** (R1439; Tom: "'DHV is the mean; SHV is the median' may be the cleanest statement
-of the principle", and "DHV is what history averages; SHV is what the present can select"). The mean characterizes
-accumulated writes; the median characterizes the read's present heat. The point is not only which statistic, but that
-the present is not bound to the past. In this paper's own terms that comes out as independence, not erasure. A read
-writes nothing (it plants no flag and adds nothing to the record, R652, R653, which is also why reads never race with
-writes), so a read cannot erase a history: erasing is a change of state, a write. Nor did a read ever carry the
-history: each read stands alone (R652), and the past reaches it only as paint, whatever writes are there now to be met
-(R1143). What departs from the average is the next write, made from the present read and not from the record's mean;
-if any history is dropped, that too is a write, made after a read. So: **the DHV carries the average of history; the SHV
-holds none of it, so a write made from the present read can depart from that average, and the record changes only if a
-write changes it.** The record is a resource, not a command: it gives stability, the present read makes departure
-possible. What is retained is decided by writes; what governs the next write is the read. "Select" here is the read's
-pick (R1319), and the response is the write, not the read (R1065, R1346). As with R1438, these are the characteristic
-principles of the two vantages, not a rule that every system computes a mean or a median.
-
-**What each requires** (R1441; Tom: "A mean requires synthesis beyond the current moment; a median can characterize the
-present read"). The distinction is not which statistic is better but what each operation needs. **The mean requires a
-history to synthesize; the median can characterize a present read.** The DHV's mean joins amounts across accumulated
-writes, so it depends on more than the current moment; the read's median is had within the one read, because the read
-holds its hemisphere of directions at once. The asymmetry is synthesis across time against no synthesis at all: a read
-synthesizes nothing (R1332), and its median is a property of the heat it already holds, not something put together. So
-the statistics follow from the two vantages' temporal structures, the architecture, not from a choice of statistic. The
-qualification that keeps it exact: a mean needs no history as such, since several simultaneous amounts can be averaged;
-the claim is about the DHV's mean, which synthesizes across accumulated writes, against the SHV's median, available from
-the directions inside a single read, whose own law has no mean.
-
-**Partners, not competitors** (R1442; Tom: "This new insight makes shv and dhv partners not competitive"). Once each is
-placed by what it requires, neither can stand in for the other, so they are not rivals for the same job. The DHV carries
-what a history can carry, the mean, stable and reusable; the SHV holds what one moment can hold, the median, and the read
-from which a write can depart from that average. The read–write cycle needs both: reads leave writes, writes accumulate
-into the record, and the next read meets the record as paint. Earlier wording that the SHV "competes" with the DHV
-(R1104, of the calculus runs) meant only that it reaches the same results where both apply (R1229); it is withdrawn as a
-picture. Where the two state the same result, they are two statements of one thing; where they differ, each does a part
-the other cannot.
+**Why the read, deeper: the present and the past; the mean and the median** (R1438–R1442; Tom: "I've figured out the
+why of shv, not just the what"; "'DHV is the mean; SHV is the median' may be the cleanest statement of the principle";
+"A mean requires synthesis beyond the current moment; a median can characterize the present read"; "This new insight
+makes shv and dhv partners not competitive"). Under simplification and correctness sits one asymmetry. A read is
+present: it holds the whole hemisphere of directions at one moment and needs nothing from the past. The DHV is
+historical: any DHV held is a record of writes already made (R1049). **The mean requires a history to synthesize; the
+median can characterize a present read.** Two medians are meant, kept apart. The stage's median, the corner s = 1, is
+not computed from anything: the exchange s ↔ 1/s fixes it, the same at every look (Theorem 6, §3). The paint's median,
+the median direction of what arrives, moves off the corner and is an order statistic, but over directions held together
+in one read, so it too needs no stored past and no unit. A record carries amounts; a running mean's sufficient summary
+is a sum and a count, while an exact median over a history can be kept up only with information about the past's whole
+spread, which grows with the history (Munro and Paterson 1980, one-pass selection). A mean needs no history as such
+(simultaneous amounts can be averaged); the claim is the DHV's mean, synthesized across accumulated writes, against the
+SHV's median, had inside one read, which synthesizes nothing (R1332) and whose own law has no mean. The present is not
+bound to the past, and that comes out as independence, not erasure: a read writes nothing (R652, R653) and never carried
+the history (the past reaches it only as paint, R1143), so **the DHV carries the average of history; the SHV holds none
+of it, so a write made from the present read can depart from that average, and the record changes only if a write
+changes it.** The record is a resource, not a command. So the two are **partners, not competitors**: each does a part
+the other cannot, and the read–write cycle needs both (R1104's "competes" withdrawn; it meant only the same results,
+R1229). *Read* and *write* stay geometric and operational words: nothing responds, chooses or is aware (R1065, R1346);
+"select" is the read's pick (R1319), and the response is the write. These are the two vantages' characteristic
+principles, not formulas every system computes; the aim is explanatory compression, not universal uniformity, and many
+signals acting together are a reason to investigate, not evidence for any distribution. Its test, not yet run: from a
+process's structure (acting on what is present, or on an accumulated record), predict beforehand whether it behaves
+median-like or mean-like, then compare.
 
 **The stage is always the same.** The Cauchy relation space is the same for every shape. Whatever is met, a wall, a
 row of trees, a moon, a room or nothing at all, and at whatever size or distance, the read's directions are laid by one
@@ -476,8 +448,8 @@ geometry's. What an observer sets down about the painting (a count, a measured a
 write, not the painting's. And the painting reads and writes too: each thing in it reads its surroundings from its own
 standpoint and, from that read, writes its own state (§7, "A single vantage and the DHV, side by side": each thing
 carries its own state). A stone's size is the stone's write. There is no write without a read or a take first (R1317, R1435, reversing R1088's "a write needs no
-read"): the stone's state is what its take of its surroundings wrote. Things without life read too, but differently: they turn no look, aim at nothing and keep
-nothing. How is open; one reading, untested, is the inverse square's form, each source's share of the thing's sky times
+read"): the stone's state is what its take of its surroundings wrote. Things without life take in too, but differently: they turn no look, aim at nothing and keep
+nothing (a take, R1435). How is open; one reading, untested, is the inverse square's form, each source's share of the thing's sky times
 that source's amount (§1, "A flight, many writes"). So it goes on without end: a read reads the writes of
 another, which were written from that one's read of yet another's writes. No one holds the whole; each holds its own
 writes and reads the rest. That a thing reads means only that what reaches it from its own standpoint arrives as
@@ -565,11 +537,11 @@ the apex at half the range, seen from the cannon at slope s/2; the landing at �
 long. With air a write reaches the shape, but only as a ratio of writes, β = v₀²/(g·L), L the drag length: any (v₀, g, L)
 with one β fly one shape to 10⁻¹¹, the best slope falling below the corner and the flat shot of each pair carrying
 farther. A real flight, though, is written by many things at once and all along it (gravity, air, wind changing with
-height, spin, the ball's surface), each adding a ratio, and its path is what all of them wrote. The ball reads too, but not as the person who
-shoots it does: it has no look to turn, aims at nothing and keeps nothing. What reaches it may be read as each source's
+height, spin, the ball's surface), each adding a ratio, and its path is what all of them wrote. The ball takes in too (a take, R1435), not as the person who
+shoots it reads: it has no look to turn, aims at nothing and keeps nothing. What reaches it may be read as each source's
 share of its sky times that source's amount, the inverse square's form (a uniform sphere's pull is (4/3)·G·ρ·R times its
 cosine-weighted share π·(R/d)², exactly, as an evenly glowing sphere's light is its brightness times the same share); how
-a thing without a look reads is open, and that form a reading. The shooter's reads are of another kind (the launch slope
+a thing without a look takes in is open, and that form a reading. The shooter's reads are of another kind (the launch slope
 set at the muzzle, the apex seen from the cannon at s/2, the fall watched). One such read of the path cannot sort which
 did what; that takes more reads or amounts carried in. Pool is the clean
 case because between contacts little is written and at a contact one pair's readings decide; a flight is the opposite.
@@ -2082,8 +2054,8 @@ R1317 reads "no write without a read or a take": narrowed to looks alone it woul
 R1313's orbits with no look anywhere deny. R1313's "no read" means no look.
 
 *Gravity as read, write, read, write, at the limit* (R1318; Tom: "I think gravity is just this read write read write at the
-limit."; "let's see if we can make this read write cycle rigorous not intuition."). Each body reads the pull at its place
-from the others' current writes and changes only its velocity, along the lines to its sources; then it writes, putting
+limit."; "let's see if we can make this read write cycle rigorous not intuition."). Each body takes the pull at its place
+from the others' current writes (a take, R1435; kept as "read" in the plan's name) and changes only its velocity, along the lines to its sources; then it writes, putting
 itself down a step on its own velocity; and reads again. RWC (`plans/rwc-plan.md`, runs 1–2, exact and in float64) made it
 rigorous; it is classical, Hamiltonian splitting, the way a symplectic integrator steps an orbit. Each finite cycle is a law
 of its own: at every step size it keeps momentum and angular momentum exactly, because the reads are equal and opposite
@@ -2344,7 +2316,7 @@ and keeping what came before. The order is one of what each step needs, not of t
 All of it is classical (the half-space's Poisson kernel, projected solid angle, Newton's shells); the ordering is ours,
 and no new physics is claimed. A reading (Claude's wording, Tom's ruling).
 
-*A write has no face, so it reads in all directions* (R1345; Tom: "A write has no face, so it reads in all directions.";
+*A write has no face, so it takes in all directions* (R1345; Tom: "A write has no face, so it reads in all directions.";
 "Yes, add both and merge"). A write is faceless (R1039, R1316), and what it takes in has its place for a focus rather than a
 direction (R1319, R1343). So it takes in both hemispheres at once (R1240): a take, not a read (R1435; R1318 said a read
 but not a look), focused on its place and current there. Three precisions go with it.
@@ -2355,14 +2327,14 @@ but not a look), focused on its place and current there. Three precisions go wit
   weight is what gives a disc's share its exchange E(s) + E(1/s) = 1 and its half at s = 1 (ISX, ISD Q5). A faceless take
   counts plain solid angle instead: a disc of radius a at distance d, of angular radius α (tan α = a/d), takes
   (1 − cos α)/2 of the sphere. Far off that still falls as (a/d)²/4, so the inverse square survives, but it has no
-  complementary pair and no half at d = a. The falloff belongs to every read, faced or not; the corner, the near/far
+  complementary pair and no half at d = a. The falloff belongs to every read and every take; the corner, the near/far
   split and the Cauchy's median at 1 belong to a face. This is R1344's order from the other side: the inverse square is
   the stage's height, and the corner needs a facing. It is also R1088's candidate made precise (the share of the sky
-  times the source's amount): the inverse square is how a write reads.
+  times the source's amount): the inverse square is how a write takes in.
 - **Direction comes back only by taking a facing.** A faceless take tells which way something lies only through the sign
   of a difference, F(n) − F(−n) (FCL run 6).
 
-The cycle closes: reads write (R1317), and writes read their place, which makes more writes (R1316, R1319). The faceless
+The cycle closes: reads write (R1317), and writes take their place, which makes more writes (R1316, R1319). The faceless
 share's far power is classical (solid angle); the sorting is ours. A reading (Claude's wording, Tom's ruling).
 
 *A write's heat, from no point picked* (R1286; Tom: "Cauchy asks us to pick a point and the heat map builds out from
@@ -3346,25 +3318,19 @@ own corner, its inside the near field and its outside the far. Along a chain eac
 traverse); parallax is what two neighbouring pivots do to a thing off the chain. Told in full in `papers/parallax.md`
 §5¾; no number there is new.
 
-*Irregular shapes and the circle: the SHV and the DHV* (R1427; Tom: "seems to me that irregular shapes are the best way to
-conceptualize this."; "and the contrast between irregular shapes and circles. SHV is irregular, DHV is regular."; "add
-it"). The irregularity of a shape is exactly what a read cannot see and a write reveals: from one pivot every
-star-shaped outline reads alike (PTB: the pairs the same for every star-shaped perturbation, the reaches carrying it,
-R1331), and only a moved pivot, its move the scale (R1426), tells them apart. The circle is the one shape that needs no
-write: every reach the thumb, nothing to place. So the SHV meets the irregular, built pivot by pivot and never closed, the pivots ahead unread (R1431)
-(CHN, RWC's precession, the relay's sums), while the DHV holds any shape whole (R643, R717, R1289). The SHV's stage stays
-regular, the same at every look (R1107); what is irregular is the paint and the path.
-
-*How the DHV draws an irregular polygon* (R1428; Tom: "how does DHV draw an irregular polygon?", then "add it"). As a
-blueprint does: every vertex a position in one frame, x and y as amounts from a shared origin, held at once and joined in
-order; no pivot, no move, no parallax, a lumpy outline as easily as an even one. Its regularity is the frame, not the
-shape's sides: whatever the outline, it closes exactly, the edges summing to zero and the exterior turns to one whole
-turn, where a chain from a standpoint closes only if every link is read right, a misread a gap. The positions no
-standpoint reads (steps, never positions, R842); they come from the SHV's chain, read, move, read round the outline, the
-moves the scale, laid down in one frame: a traverse completed and plotted, the DHV a synthesis of reads (R1314). The
-circle is the one shape needing no frame and no list, one length turned. So the contrast is not irregular against
-regular shapes: from a standpoint every shape but the circle is built by moves and never closes exactly; in the DHV
-every shape is held whole in one frame and closes exactly.
+*Irregular shapes, the circle, and how the DHV draws a polygon* (R1427, R1428; Tom: "seems to me that irregular shapes are
+the best way to conceptualize this."; "how does DHV draw an irregular polygon?"). The irregularity of a shape is what a
+read cannot see and a moved pivot reveals: from one pivot every star-shaped outline reads alike (PTB: the pairs the same
+for every star-shaped perturbation, the reaches carrying it, R1331), and only a moved pivot, its move the scale (R1426),
+tells them apart. From a standpoint every shape but the circle is built pivot by pivot, the pivots ahead unread (R1431),
+and closes only if every link is read right, a misread a gap (CHN, RWC's precession, the relay's sums). The DHV draws any
+polygon as a blueprint does: every vertex a position in one frame, x and y as amounts from a shared origin, held at once
+and joined in order, a lumpy outline as easily as an even one, closing exactly (the edges summing to zero, the exterior
+turns to one whole turn). Its regularity is the frame, not the sides. Those positions no standpoint reads (steps, never
+positions, R842); they are the SHV's chain, read, move, read round the outline, laid down in one frame: a traverse
+completed and plotted, the DHV a synthesis of reads (R1314). The circle is the one shape needing no move, no frame and
+no list, one length turned, every reach the thumb. The SHV's stage stays regular, the same at every look (R1107); what is
+irregular is the paint and the path.
 
 *An irregular polygon is built by parallax too* (R1423; Tom: "The irregular polygons also use paralax of they reset the
 pivot"; "Add it"). One pivot describes, in directions, only what is star-shaped from it (R1331). A regular polygon has
