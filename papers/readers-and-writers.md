@@ -584,7 +584,11 @@ here, and its completed ratios, π, e and the one-length circle, which scaling d
 density's formula and this table are descriptions, and a read is described by them. When something will not sit on the
 diagonal, the first thing to ask is whether it is a description. Heat and paint, used below, are pictures of the density
 and of what is met along a direction, and the definition does not rest on them. **A reading**, offered as a way to sort;
-it claims nothing about what the world is made of. The two tests (D5, D6) keep their work.
+it claims nothing about what the world is made of. The two tests (D5, D6) keep their work. The table sorts
+geometric observables: directions, extents, orders, maps, bounded sizes and counts. A continuous physical field, a mass
+density, a temperature, the electromagnetic field, the metric, is continuous and moved by scaling and is in the world, so it
+is not the number line's box, a description; it is outside the table, and nothing is claimed here about whether it is
+fundamentally continuous or a limit of writes (Tom, R1465).
 
 *Two verbs, two nouns.* Among acts the two properties are one, for writes with an extent. A discrete thing with a boundary has a size, so
 scaling moves it (a dimensionless discrete state, a spin's sign, a winding number, a count of electrons, is not moved by
