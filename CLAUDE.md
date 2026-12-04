@@ -918,6 +918,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  R1458 (4 Dec; Tom: "actors sweep, they don't index"): an actor engages the stage by sweeping; anchored pivot, an irregular
+  polygon of traces; unanchored, a new pivot (parallax). *Reads and Writes* §1. **Never say an actor indexes or only lands.**
   R1457 (4 Dec; Gemini's critique, Tom: "the fan"): arctan an integral (the sweep's measure from home against Ω), so an index;
   starting a read's account from θ a category error, θ correct as the DHV's chart. **"Passed first" means order in the fan
   anchored at home, not time: never describe a read as a scan in time.** *Reads and Writes* §1, essay 14 §6.

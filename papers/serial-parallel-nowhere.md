@@ -7644,6 +7644,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1458** (4 Dec 2026; Tom: "the sweep is how the actors engage with the stage."; "actors sweep, they don't index.    if your
+  pivot is anchored, your sweep creates an irregular pologyon.      if your sweep is not achored, your sweep has a new
+  pivot."): **actors sweep, never index**: anchored, focus after focus is a new trace from one pivot and draws an irregular
+  polygon (R1413, R1427); not anchored, a new pivot, parallax (R1414, R1426). Corrects Claude's precision that the engaging is
+  the stage's and an actor does not sweep. *Reads and Writes* §1, in R1457's paragraph.
 - **R1457** (4 Dec 2026; a Gemini critique pasted by Tom, taken where Claude agrees (R863); Tom, to "passed first": "the
   fan"): the arctangent is an integral, ∫₀ˢ du/(1 + u²), the sweep's measure summed from home against Ω, so it reads as an
   index; what arrives is [h : v], composing by (s + a)/(1 − sa); angles add locally only after arctan has paid the integral;

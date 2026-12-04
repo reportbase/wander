@@ -878,7 +878,11 @@ order, not time (Tom, R1457: "the fan"): a read is every direction at once (§0,
 place in the continuous ordered fan anchored at home, with everything between it and home, never as a slot detached from
 them; a stop makes a new home (§2, "Sweeping from zero"; R327, R841), and a count of steps is a write. Written with
 arctangents the geometry looks like a table looked up; written in slopes composed by (s + a)/(1 − sa) it is the fan with
-its order in view. The second objection: an angle's sine or arctangent is had only as a limit, a series or an iteration
+its order in view. Tom (R1458): "actors sweep, they don't index. if your pivot is anchored, your sweep creates an irregular
+pologyon. if your sweep is not achored, your sweep has a new pivot." Whatever has a standpoint (and everything reads, R1065) engages the
+stage by sweeping, never by index: with its pivot anchored, focus after focus is a new trace from the same pivot, and the
+path they draw is an irregular polygon, built forward and never closed by a read (§9, "A room swept from one place",
+R1413, R1427); with the pivot not anchored, the sweep has a new pivot, which is parallax (R1414, R1426). The second objection: an angle's sine or arctangent is had only as a limit, a series or an iteration
 cut off at a chosen precision, π inside it, where a slope or a share is had in a fixed number of steps (finite arithmetic
 and, at most, a root; WOS, ARC); the pool engine ran its whole game with no trigonometric call (ENG, PEX). In Tom's words
 the universe has no CPU, kept as his reading, since this paper says how a description is written, not what the world
