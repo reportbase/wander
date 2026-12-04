@@ -900,6 +900,12 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1446 (4 Dec; Tom: "Two different masses fall at the same rate"; "Classical does not separate the stage from the play.";
+  "If gravity also has this characteristic, that is strong support for the claim that cauchy is the stage.", "Yes"): **a
+  pull has three roles, the stage (weight per direction, the place's), the play (mass along each direction) and the
+  occupant (in neither: equal fall)**; fused, the number is right and its meaning hidden; support in R1229's sense, not
+  discriminating, equal fall a premise. *Reads and Writes* §7 "Two apples", essay 38 §4. **For new writing: name which
+  role a part of a pull plays; never treat equal fall as derived by the framing.**
   MST (`plans/mst-plan.md` + `runs/mst/`, 4 Dec; SPN R1445; Tom: "Proceed with the test"): essay 38 §6's test. Adams–Bashforth
   keeps momentum and loses angular momentum and the energy band (10⁵–10¹⁰ past leapfrog); leapfrog and Störmer's two places
   keep both to the arithmetic. M1, M2, M4, M5, N4′, N5′ killed by my bounds, measure and clauses, the substance holding.

@@ -88,6 +88,20 @@ Nor is the carried velocity the DHV, the view held whole from no standpoint. Gra
 has no vantage (R1240), and the velocity is a body's own record, held at its place. The partnership here is a take and a
 carried sum, two parts of one body's motion, not two vantages.
 
+**Two apples.** Let go of a light apple and a heavy one together and they fall together (Galileo's result, checked
+since by Newton's pendulums and Eötvös's balance). Seen as the partnership, this has a plain reason. The pull at a place
+has three roles in it, not two. The stage is the weight per direction from the place, the same at every place and for
+every source; laid on a plane it is the Cauchy, and in space it falls as the inverse square. The play is the amount of
+mass met along each direction. The occupant is the apple, and it enters neither: its mass multiplies the pull and its
+resistance alike and cancels. Its record is mass-free too, since what it carries is velocity, a sum of pulls per unit
+mass. Classical writes the stage and the play as one field and then adds that the test body does not matter. The number
+comes out right; fused, it does not say which part answers which question: the inverse square is the stage's (which is
+why light dims the same way), how much pull is the play's, and the apple's mass drops out because the apple is neither.
+So gravity's take has both marks of a stage: an even weight per direction, and an independence from whoever stands in
+it. That is strong support for reading the Cauchy as the stage, of the kind the series accepts: the same results, each
+part in its place. It is not a test that could have failed, since classical physics already has both facts and equal
+fall is a premise here, not a conclusion (SPN R1446; Claude's reading, not ruled).
+
 ## 5. The present is not quite now
 
 There is one more thing the word "now" hides. Nothing reaches a place instantly. Light from a moving mass arrives from

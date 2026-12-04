@@ -7644,6 +7644,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1446** (4 Dec 2026; Tom: "Hey about dropping an apple from your hand"; "Two different masses fall at the same
+  rate"; "Seems the same as saying that a read is scale free"; "Is that classical"; "Classical does not separate the stage
+  from the play."; "Combining the stage and the play does not give the wrong number but it obfuscates what that number
+  means."; "If gravity also has this characteristic, that is strong support for the claim that cauchy is the stage.";
+  "Yes"): **the pull at a place has three roles: the stage (weight per direction, the place's, the Cauchy on a plane and the
+  inverse square in space), the play (the mass along each direction) and the occupant (the taker, in neither; equal fall).**
+  Classical fuses stage and play into one field; the number is right, but which part answers which question is hidden.
+  Gravity's take has both marks of a stage (even per direction; independent of the occupant), from two separate facts
+  (equal fall alone holds for any m·f(x)): support in R1229's sense, consistent not discriminating (R1228), equal fall a
+  premise (CLM). A read is free of the world's scale, a take of the taker's mass: same shape, different scalings. Claude's
+  reading, not ruled. *Reads and Writes* §7 "Two apples"; essay 38 §4.
 - **R1443** (4 Dec 2026; a review of *Reads and Writes* pasted by Tom, taken where Claude agrees, R863): the four
   R1438–R1442 paragraphs in the Abstract collapsed into one ("Why the read, deeper: the present and the past; the mean
   and the median"), with the stage's median (the corner, fixed by the exchange, computed from nothing) kept apart from the
