@@ -65,3 +65,33 @@ deceleration and sliding grip (snooker cloth's constants, not a law the engine c
 ## Runs
 
 (below this line, written after the run)
+
+### Run 1 (`runs/mpd/mpd.mjs`, outputs `runs/mpd/mpd-run1.txt`, `mpd-out.json`), 4 Dec 2026: S1, C1 not killed; S2, S3 killed by shot 1; C2 killed
+
+| Shot | V₀ (m/s) | cut | object ball: measured, engine | cue ball: measured, engine | cue ball's angle: measured, engine |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 1.539 | 33.83° | 0.836, 0.868 (+3.8%) | 0.816, 0.911 (+11.6%) | 35.96°, 32.96° (−3.00°) |
+| 2 | 1.032 | 26.36° | 0.629, 0.613 (−2.5%) | 0.520, 0.505 (−3.0%) | 33.20°, 34.23° (+1.03°) |
+| 3 | 1.364 | 40.52° | 0.700, 0.702 (+0.2%) | 0.925, 0.911 (−1.5%) | 30.50°, 30.93° (+0.43°) |
+| 4 | 1.731 | 46.5° | 0.787, 0.815 (+3.6%) | 1.275, 1.280 (+0.4%) | 27.97°, 28.07° (+0.10°) |
+| 5 | 0.942 | 18.05° | 0.581, 0.589 (+1.3%) | 0.365, 0.364 (−0.2%) | 29.86°, 31.67° (+1.81°) |
+
+- **S1 not killed.** The object ball's speed within 3.8% on all five.
+- **S2 killed** by shot 1 (+11.6%); the other four within 3.0%.
+- **S3 killed** by shot 1 (−3.0001°, past 3° in the fourth digit); the other four within 1.8°.
+- **C1 not killed.** The engine's rebound ratio 0.8113 at every speed (to rounding).
+- **C2 killed.** The measured fit's ratio rises from 0.77 at 0.28 m/s (the fit's intercept, −0.095 m/s, pulls its low end down;
+  the paper gives the slow slope as about 0.910) to 0.95 at 1 m/s and falls to 0.80 at 3.5 m/s; the engine's flat 0.811 is
+  within 0.05 only at 0.28, 3 and 3.5 m/s, 0.137 short at 1 m/s. Its ratio is close to the paper's straight-line mean
+  (0.818), which says nothing about the shape.
+
+Post hoc (Claude's reading, not ruled). On shot 1 the engine and the paper's own model agree with each other (cue ball
+0.911 and 0.914 m/s, 32.96° and 31.93°) and both miss the measurement by the same way (+11% and +11%, −3° and −4°), as on no
+other shot; an unmeasured side spin on the cue ball, which the paper says it could not measure, or a measurement fault,
+would do it, and neither is shown. Set beside the paper's model shot by shot, the engine is as close on the four others (its
+largest miss 3.0% and 1.8°, theirs 4.8% and 0.75°). The engine's object ball leaves 0.9°–1.3° short of the line of centres
+(its throw); the paper took its cut angle from the object ball's direction, so the line of centres was in fact about that
+much wider, unknown here. The cushion is the one place the engine is wrong in shape: Han's model with fixed e and μ gives a
+rebound in proportion to the incident speed, where a real (snooker) cushion's ratio rises to about 0.95 near 1 m/s and falls
+at speed, which the paper reads as the cushion deforming. A pool cushion's own measurements would be the fair test; none
+were found open. Nothing in the engine was changed.
