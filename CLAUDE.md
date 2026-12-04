@@ -900,6 +900,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   the paper's body rather than patching it in the next paragraph; say "not a look" of a pull.**
   R1419 (Tom: "Update the essays and demos"): R1418 in essays 33 and 35, `gravity-ring.html`, `look-pull.html`,
   `one-read.html` and a `demos.html` card; visible wording only.
+  R1442 (4 Dec; Tom: "This new insight makes shv and dhv partners not competitive"): **SHV and DHV are partners, not
+  competitors** (R1104's "competes" withdrawn). **For new writing: never say the SHV competes with or beats the DHV; say
+  what part each does.**
   R1440 (4 Dec; Tom: "One that others will use as the on ramp to the larger hypothesis", then "1 2 3"): **the mean and the
   median are the way in**: *Reads and Writes* "Start here" before the central hypothesis; essay 37,
   `papers/essays/37-the-mean-and-the-median.md` (a weather report; needs no earlier essay); lines at the head of the
