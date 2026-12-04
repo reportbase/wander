@@ -918,6 +918,9 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  R1461 (4 Dec; Gemini's critique, Tom: "yes"): "Start here" on the lighthouse; the stage's median had, the paint's computed; a
+  compressed history carries only a mean, narrowing only for a finite first moment; the present facing an open horizon holds
+  a median. MMT planned (`plans/mmt-plan.md`). **Say "finite first moment", never "bounded", for when a mean settles.**
   R1458 (4 Dec; Tom: "actors sweep, they don't index"): an actor engages the stage by sweeping; anchored pivot, an irregular
   polygon of traces; unanchored, a new pivot (parallax). *Reads and Writes* §1. **Never say an actor indexes or only lands.**
   R1457 (4 Dec; Gemini's critique, Tom: "the fan"): arctan an integral (the sweep's measure from home against Ω), so an index;

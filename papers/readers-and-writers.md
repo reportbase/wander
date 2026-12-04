@@ -39,20 +39,29 @@ DHV's own number is meant, both hemispheres at once.
 ## Start here: the mean and the median
 
 **The way in** (R1440; Tom, of R1438–R1439: "This is an important clarifying insight. One that others will use as the on
-ramp to the larger hypothesis"). A weather report gives the normal for the date, averaged from years of records, and the
-sky now. Neither replaces the other. The paper's two vantages are those two kinds of number. **The DHV is the mean; the
-SHV is the median: the mean is what a history can carry, the median what one moment can compute.** One read holds a
-whole hemisphere of directions at once, so its heat's median (the corner) is there at once, with no unit and nothing
-remembered, and its law has no mean at all. A record of writes is always a record of what has happened (R1049), and the
-least it can carry forward is a running mean, a sum and a count; an exact median of a history needs more, information
-about how the whole past is spread. And the present is not bound to the past: a read writes nothing and never carried the
-history, so a write made from the present read can depart from the average, and the record changes only if a write
-changes it. The record is a resource, not a command. What each requires is the root of it: the mean requires a history
-to synthesize; the median can characterize a present read. So the two are partners, not competitors (R1442). Read the other way round, this is the cycle the next section states
-as the paper's central hypothesis: a read holds the present, leaves a write, writes accumulate into a record, and the next
-read meets them as paint. Worked out in §1, "Why the read, deeper: the present and the past" and "DHV is the mean; SHV
-is the median"; told as an essay in essay 37. The weather is a picture, not evidence; the principles are the two
-vantages' characteristic ones, not formulas every system computes.
+ramp to the larger hypothesis"; the picture and three precisions since R1461). A lamp turns steadily beside a straight
+shore, one lamp-distance from its nearest point, the foot. Over the quarter turn from the foot to the horizon its beam lands
+on the shore at the lamp-distance times the slope of the turn: half the landings fall within one lamp-distance of the foot,
+the other half beyond it, the split at the corner, where the beam meets the shore at its square; that is had at once, with
+no unit and nothing remembered. A running average of where the beams land never settles: one beam near the horizon lands
+as far out as it likes, and the average of N landings is spread no narrower than a single landing (the Cauchy, §3). The
+paper's two vantages are those two kinds of number. **The DHV is the mean; the SHV is the median: the mean is what a
+history can carry, the median what an open vantage facing a horizon holds.** Two medians are kept apart. The stage's
+median, the corner, is not computed: the exchange of a slope with its reciprocal gives it, the same in every scene. The
+paint's median, the median direction of what arrives, is computed, by holding the hemisphere's payload at once. A record
+of writes is always a record of what has happened (R1049), and the least it can carry forward is a running mean, a sum and
+a count; an exact median of a history needs more, information about how the whole past is spread (Munro and Paterson). The
+two axes interlock: the present alone does not force a median (amounts held at one moment can be averaged with no history,
+as gravity's take at a place is, §7); the present facing an open horizon does. A compressed history of writes can carry
+only a mean, and that mean narrows as writes accumulate only for amounts with a finite first moment; for slopes running to
+a horizon it never settles. And the present is not bound to the past: a read writes nothing and never carried the history,
+so a write made from the present read can depart from the average, and the record changes only if a write changes it. The
+record is a resource, not a command. So the two are partners, not competitors (R1442). Read the other way round, this is
+the cycle the next section states as the paper's central hypothesis: a read holds the present, leaves a write, writes
+accumulate into a record, and the next read meets them as paint. Worked out in §1, "Why the read, deeper: the present and
+the past" and "DHV is the mean; SHV is the median"; told as an essay in essay 37; a test planned in `plans/mmt-plan.md`.
+The lighthouse is a picture of the two statistics, not evidence for the hypothesis; the principles are the two vantages'
+characteristic ones, not formulas every system computes.
 
 ## The central hypothesis: the read–write cycle
 

@@ -7644,6 +7644,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1461** (4 Dec 2026; a Gemini critique of "Start here" pasted twice by Tom, taken where Claude agrees (R863); Tom:
+  "yes"): "Start here" opens on the lighthouse (the corner splits the landings at once; their running average never settles),
+  not the weather report (whose "sky now" was one reading, not a median); the stage's median had, the paint's computed; the
+  axes interlocked (the present alone does not force a median, the present facing an open horizon does; a compressed
+  history carries only a mean, narrowing only for a finite first moment). R1438's present-against-history kept as the
+  headline. MMT (`plans/mmt-plan.md`) planned, not run: two crossings (a running mean on an open ratio; a fixed-memory median
+  on a growing finite-moment stream), an AGC loop's two detectors, a PLL's two phase detectors. Not taken: a windshield
+  (R1426), biology (R261), conservation laws as cases (mean-like by definition).
 - **R1460** (4 Dec 2026; Tom: "with a stable pivot, you sweep between each trace.   there are two things going on, the trace
   itself, and the sweep that connects each trace."): **two things with a stable pivot: each trace (the fan to a focus) and the
   sweep connecting traces (a turn from where the last ended, composed by (s + a)/(1 − sa), R1328)**. Claude's reading, not
