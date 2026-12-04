@@ -1,0 +1,4 @@
+500 shared Euler {"band":0.002834,"maxR":1.088} clocks equal, offset {"band":0.01388,"maxR":1.088} run 4 clocks {"band":2221,"maxR":22938.079} run 4 clocks, mean step matched {"band":12.56,"maxR":48.573}
+1000 shared Euler {"band":0.001272,"maxR":1.084} clocks equal, offset {"band":0.006883,"maxR":1.085} run 4 clocks {"band":2.95,"maxR":46.836} run 4 clocks, mean step matched {"band":0.006609,"maxR":1.085}
+2000 shared Euler {"band":0.0006019,"maxR":1.083} clocks equal, offset {"band":0.003427,"maxR":1.083} run 4 clocks {"band":0.004551,"maxR":1.084} run 4 clocks, mean step matched {"band":0.003251,"maxR":1.083}
+4000 shared Euler {"band":0.0002926,"maxR":1.082} clocks equal, offset {"band":0.00171,"maxR":1.082} run 4 clocks {"band":0.002252,"maxR":1.083} run 4 clocks, mean step matched {"band":0.001622,"maxR":1.082}

@@ -1088,7 +1088,10 @@ It changes no physics. It sorts, and the sort gives four working rules.
   with no common time does not yet keep them; whether a take carrying more (the acceleration, or EIH's velocity terms)
   or something in the space between closes the budget is open. Recorded here, not in *Reads and Writes*; Darwin's and
   EIH's direct interactions keep momentum to first post-Newtonian order at equal coordinate times, and Wheeler–Feynman's
-  with advanced takes, so a field is not shown to be needed.
+  with advanced takes, so a field is not shown to be needed. Run 4 (R1466) gave three bodies on the figure-eight a clock per
+  pair, never ticking together: momentum and angular momentum stay exact, and the energy keeps a first-order band once the
+  steps are fine, but every impulse is still taken with all bodies drifted to one moment, and unequal clocks broke the orbit
+  at steps a shared tick survives.
 
 ## Code and data
 

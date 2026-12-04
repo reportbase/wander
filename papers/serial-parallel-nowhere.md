@@ -7644,6 +7644,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1466** (4 Dec 2026; Tom: "ok proceed", to the three-body run offered after RWC run 3): RWC run 4 (`plans/rwc-plan.md`,
+  `runs/rwc/rwc4.mjs`), predictions committed first. Three bodies on the figure-eight, a clock per pair (h, √2·h, √3·h,
+  never ticking together), each pair's impulse equal and opposite, every body drifted to the tick's moment (the time
+  common). T1 not killed (momentum and angular momentum to 10⁻¹⁴ at every step); T2, T3 killed (at T₈/500 and T₈/1000 the
+  orbit broke up and the energy ran away); T4 not killed (first order, the orbit kept 100 periods at T₈/2000, band
+  4.6·10⁻³ with no drift). Post hoc: one shared tick, or three equal clocks offset, keep the orbit at every step; the
+  unequal steps break it. Classical (multirate splitting); not in any paper but the physics paper's §12.2 entry.
 - **R1465** (4 Dec 2026; Tom, choosing "B: scope the table" after a Gemini note on the 2×2 table): **the 2×2 table of *Reads
   and Writes* §1 sorts geometric observables** (directions, extents, orders, maps, bounded sizes, counts); a continuous
   physical field (a density, a temperature, the electromagnetic field, the metric), continuous and moved by scaling and in
