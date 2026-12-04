@@ -7644,6 +7644,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1469** (4 Dec 2026; Tom: "yes", to finding the throw challenge's reference shot again): EVT runs 2–3
+  (`runs/evt/evt2.mjs`, `evt3.mjs`), predictions first. Run 2 searched round the old shot (−68°, power 12): the events solve
+  none (R1 killed); post hoc the tick's 222 solves are a comb of teeth 0.01–0.09° wide about 0.12° apart, the fixed tick's
+  rounding at the jaw, and the set-up rebuilt at 8°–13° finds the page's 13° solved on both near −60° at power 15–16, outside
+  run 2's grid (my set-up). Run 3 there, nothing killed: a joint window 0.33° wide; the new reference shot −60.05° at power 16,
+  missing on both with the grip off; the tick still solves all 15. Set in `pool-engine.js`. With events on, 13 of 15 solve
+  (massé and the break with their own shots not, shots beside them do).
 - **R1468** (4 Dec 2026; Tom: "proceed", after MPD): EVT (`plans/evt-plan.md`, `runs/evt/`), predictions first. An
   event-driven integrator in `pool-engine.js` behind `useEvents`, off by default: closed forms between events, the next event
   the least root (a slip's end, a stop, h + v = 1, a rail, a facing's end, a nose, a hole), the engine's own responses at it,

@@ -1,0 +1,6 @@
+8° {"tick":{"solved":4124,"potsWithGripOff":1999,"widestDeg":14.85,"middle":[-72.6,16]},"events":{"solved":4093,"potsWithGripOff":2003,"widestDeg":14.85,"middle":[-72.6,16]}}
+9° {"tick":{"solved":3835,"potsWithGripOff":99,"widestDeg":14.1,"middle":[-71.325,14]},"events":{"solved":3777,"potsWithGripOff":101,"widestDeg":13.85,"middle":[-71.05,16]}}
+10° {"tick":{"solved":3355,"potsWithGripOff":92,"widestDeg":12.55,"middle":[-69.35,15.5]},"events":{"solved":3293,"potsWithGripOff":92,"widestDeg":12.3,"middle":[-69.225,15.5]}}
+11° {"tick":{"solved":2804,"potsWithGripOff":77,"widestDeg":11.2,"middle":[-67.575,16]},"events":{"solved":2734,"potsWithGripOff":80,"widestDeg":10.75,"middle":[-67.4,15.5]}}
+12° {"tick":{"solved":1866,"potsWithGripOff":0,"widestDeg":7.2,"middle":[-67.125,13.5]},"events":{"solved":1714,"potsWithGripOff":0,"widestDeg":6.6,"middle":[-66.975,15]}}
+13° {"tick":{"solved":52,"potsWithGripOff":0,"widestDeg":0.35,"middle":[-60.05,16]},"events":{"solved":30,"potsWithGripOff":0,"widestDeg":0.35,"middle":[-60.1,15]}}

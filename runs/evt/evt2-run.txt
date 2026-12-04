@@ -1,0 +1,3 @@
+solves: tick 222 events 0 both 0 of 20025
+R4 tick solves: 15 of 15 
+{"R1":false,"R2":false,"R3":false,"R4":true}

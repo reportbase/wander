@@ -1,0 +1,73 @@
+{
+ "nT": 222,
+ "nE": 0,
+ "nJ": 0,
+ "R4": [
+  [
+   "half",
+   true
+  ],
+  [
+   "bank",
+   true
+  ],
+  [
+   "kick",
+   true
+  ],
+  [
+   "jump",
+   true
+  ],
+  [
+   "masse",
+   true
+  ],
+  [
+   "thin",
+   true
+  ],
+  [
+   "stun",
+   true
+  ],
+  [
+   "draw",
+   true
+  ],
+  [
+   "follow",
+   true
+  ],
+  [
+   "tworail",
+   true
+  ],
+  [
+   "cannon",
+   true
+  ],
+  [
+   "combo",
+   true
+  ],
+  [
+   "throw",
+   true
+  ],
+  [
+   "row",
+   true
+  ],
+  [
+   "break",
+   true
+  ]
+ ],
+ "verdict": {
+  "R1": false,
+  "R2": false,
+  "R3": false,
+  "R4": true
+ }
+}
