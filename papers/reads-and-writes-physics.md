@@ -959,6 +959,22 @@ square root. In three dimensions whether two balls touch is still one sum on the
   below the corner (≈ 1 − 0.2100·β small). A real flight is written by many things at once (air, wind with height, spin);
   the ball reads too, differently (no look, no aim, nothing kept; possibly each source's share of its sky times its
   amount, the inverse square's form), the shooter's reads are of another kind, and one read of the path cannot separate them; pool is the clean case (CNB runs 1–2). [exact]
+- **Three engines, one tower.** Froude scaling (lengths ×4, times and speeds ×2, gravity kept) asks of an engine where
+  its units enter. Our trick-shot engine, rewritten so every amount is a ratio of one top (the ball's radius R and the
+  table's pull G: the tick a share of √(R/G), the cloth's grip and drag of G, a threshold of what it compares), plays 35
+  shots the same bit for bit at four times the size, and with only the tick left in seconds none of them; it took four
+  pieces of physics with no new top (Han's cushion, in the share s = h/R − 1 and √(1 − s²), no angle; squirt as a slope;
+  a cloth's slope a share of G; pockets with jaws in R), Han's cushion equal to pooltool's to 10⁻¹⁵ (PEX). Two engines
+  written the usual way passed only once their hidden amounts were named and scaled by hand: pooltool 0.6.0 three, all
+  the world's measured ones or a spacer (Alciatore's grip constant, the spin's proportionality, a 10⁻⁶ m contact spacer;
+  20 shots then bitwise the same, PTA), MuJoCo 4.1.0 its own soft contact (the tick, the contact's time constant and
+  width; 20 shots then the same to 10⁻¹³ of the table, PTA's audit as MJA). In all three, contact is the share test
+  multiplied out and the only angle in a step is a turn written as one. The engine's tower is built in: a real table four
+  times larger is not the same game, its materials amounts (the square–cube law). Dimensional analysis is the classical
+  form (Buckingham's π groups the wedge's directions), and it stops at the dimensionless constants, levels no law
+  collapses (*Reads and Writes* §1, R1450–R1451). Nothing here is more correct than the usual engines; what the tower
+  gives is how simply a complicated engine is built and checked. Written with angles the same tower is there as a
+  telescoping sum through transcendental functions, its cancellation unseen (R1453–R1454). [simulation]
 - **Cooling counted in contacts.** Five hundred smooth inelastic spheres, contact found where h + v = 1. Per contact per
   sphere the temperature falls by (1 − e²)/3 of itself to 0.8% wherever the gas stays even (Haff 1983). Density,
   diameter and pair correlation leave the count; the clock needs them all, and near the clustering instability goes
@@ -1082,8 +1098,8 @@ written before it was run and its runs recorded as they came out, the killed one
   twirl, `plans/qso-plan.md`, `plans/wvr-plan.md`; Born's weight and the Bell test, `plans/born-reread.md`,
   `plans/bnt-plan.md`, `runs/bnt/`.
 - §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`.
-- §10: pool from inside, `plans/pol-plan.md`, `plans/por-plan.md`; cooling, `plans/mrb-plan.md`; the face from home,
-  `plans/cfh-plan.md`.
+- §10: pool from inside, `plans/pol-plan.md`, `plans/por-plan.md`; the engines' tower, `plans/pex-plan.md`, `plans/pta-plan.md`,
+  `plans/mja-plan.md`, the engine `pool-engine.js`; cooling, `plans/mrb-plan.md`; the face from home, `plans/cfh-plan.md`.
 - §11: seeds, `plans/tcf-plan.md`, `runs/tcf/`; relief, `plans/ref-plan.md`.
 - §12: D6, `papers/physics.md` §5.1 and `papers/archive/d6-dark-energy.md`.
 

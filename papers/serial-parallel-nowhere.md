@@ -7644,6 +7644,32 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1456** (4 Dec 2026; Tom: "Did you add the discussion about trig and arc tan", then "Yes"): R1453–R1454 in essay 14 §6,
+  "An angle is a completion, and a tower hides in it", and its sources. No new claim.
+- **R1455** (4 Dec 2026; Tom: "Update the papers"): PEX, PTA, MJA and the shared engine carried into the papers: *Reads and
+  Writes in Physics* §10 "Three engines, one tower" and its Code and data; `physics.md` §2.4; the run record
+  (`papers/reads-and-writes-runs.md` §5); *Reads and Writes*' Code and data. No new claim.
+- **R1454** (4 Dec 2026; Tom: "My biggest objection to trig is that it is an algorithm.  It requires CPU.   The universe does
+  not have a CPU."; "Arctan suggest you can move to an angle directly, like it is an index to an array.  You can't, you must
+  sweep to it.   That is not a minor difference and makes conceptualizing about geometry harder."): the angle form's sine and
+  arctangent are completions (a limit cut off at a precision), slopes and shares finite arithmetic plus at most a root; the
+  arctangent reads as an index where a read must sweep (R327, R841, R1287). Claude's precision: the line is finite against
+  completed, not algorithm against none (shares cost arithmetic too); "no CPU" kept as Tom's reading. *Reads and Writes* §1.
+- **R1453** (4 Dec 2026; Tom: "Seems to me trig obfuscates these tower opportunities."; "Yes.   That is a clear difference.
+  Whether it matters is more of a preference."): in angles the tower is a telescoping sum through transcendental functions,
+  its cancellation unseen and its unit easy to leave unscaled; in slopes and shares it shows (PEX: Han's cushion in
+  s = h/R − 1, squirt a slope). A clear difference; whether it matters a preference (R918). *Reads and Writes* §1, after
+  R1451's paragraph.
+- **R1452** (4 Dec 2026; Tom: "Do the correct thing because we will be using the pool engine as a stand alone in both
+  repositories."): the trick-shot engine moved out of `play-trick.html` into `pool-engine.js`, a classic script with no page in
+  it, merged with the games page's additions (fixed balls, rails, the TRAP hook, the cell grid, swappable tables, now
+  `setTable`/`withTable`), the tower kept (the cell grid's pad a ratio); games.html carries it verbatim with a sync check.
+  PEX run 1's outputs come out the same through it. Engineering, no claim.
+- **R1451** (4 Dec 2026; Tom: "This tower idea is cool, it seems clean, something the universe would do.", then "Yes"):
+  the classical form of the collapse is dimensional analysis (laws homogeneous, π groups the wedge's directions, BPI);
+  it stops at the dimensionless constants (α, m_p/m_e, about two dozen), unmoved by scaling and derived by no law, the
+  levels that do not collapse. *Reads and Writes* §1, after R1450's passage. Claude's reading: how laws can be written,
+  not what the world does (R900).
 - **R1450** (4 Dec 2026; Tom: "Seems to me this is similar math, simpler to conceptualize about."; "correct results are
   correct, the bar is not more correct, but the simplicity and how easy it is to build complicated systems with."; "once
   correctness is provided, then question becomes more of a preference."; "Collapsing the tower is a kind of geometric law

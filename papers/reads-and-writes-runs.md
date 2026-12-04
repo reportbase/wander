@@ -467,3 +467,28 @@ runs, kept here with the record so the paper's open questions show only what is 
   state them, and each has a read's form about the exchange and the corner (§9, "Four identities, one exchange").
 - **O7. The essays, the demos and *Reads and Writes in Physics*.** *Closed (R792):* all three brought to R788's kinds;
   the last place still calling an extent a write, the demos page's card for `write.html`, now says the move places.
+
+## 5. From §1: the engines and the tower, run by run
+
+The account is *Reads and Writes* §1, "Collapsing the tower is such a law" and the paragraphs after it (R1450–R1454);
+the predictions and full records are in the plans.
+
+- **PTA** (`plans/pta-plan.md`, `runs/pta/`, 4 Dec, SPN R1447): ENG's sorting put blind to pooltool 0.6.0. A1 killed in its
+  letter (an angle prefilter before a share test in content), A2–A4 not killed, A6 killed (19 of 20 Froude-scaled shots
+  part). With Alciatore's c, `u_sp_proportionality` and the 10⁻⁶ m contact spacer scaled, all 20 bitwise the same game.
+- **MJA** (`plans/mja-plan.md`, `runs/mja/`, 4 Dec, SPN R1448): the same audit on MuJoCo 4.1.0. B1, B3, B6 not killed (the
+  only angle in a step the quaternion's turn; reversed body order changes nothing under Newton, 6 of 20 under PGS; with
+  the tick, `solref`'s time constant and `solimp`'s width scaled, all 20 the same to 8.5·10⁻¹⁴ L); B2 killed in its letter
+  (sphere contact by squared distance: the share test multiplied out); B4's letter holds, an auto-reset and an opt-in
+  sleep found.
+- **PEX** (`plans/pex-plan.md`, `runs/pex/`, 4 Dec, SPN R1449): the trick-shot engine rewritten with one top. X1 not killed
+  (35 of 35 bitwise at four times the top; 0 of 35 with the tick in seconds); X1b killed (the absolute slip threshold never
+  decides); X2 (Han equal to pooltool's to 8.5·10⁻¹⁶, no trig call) and X3 (squirt to 7·10⁻¹⁸) not killed; X4 killed in its
+  letter (the drag left out); X5 (c) killed (a facing turns in a ball 1.2 R off the bisector); X6 not killed after four
+  reference shots re-found and the throw's set-up moved to 13°.
+- **The shared engine** (SPN R1452): the engine moved into `pool-engine.js`, merged with the games page's additions; PEX
+  run 1's outputs (scale, solve, Han, squirt, roll, jaws) come out the same through it. Two faults found by the games
+  page's tests and fixed in the engine, both leaving PEX's outputs unchanged: a fast ball could pass a rail's segment
+  (each rail now keeps its side, and a table without pockets reads its rails as whole lines, as the old engine did), and a
+  ball smaller than a pool ball met the cushion past Han's share of 1 (its share now held to a pool ball's).
+

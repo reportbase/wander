@@ -842,6 +842,38 @@ every engine compared. What the collapse gives past the floor is how simply a co
 built and checked; past correctness, the choice of notation is partly preference (as Ω against π, R918) and partly fit
 to the task (the scale check is a capability, not a taste). **A reading**, resting on PEX, PTA and MJA; not ruled.
 
+The classical form of the collapse, and where it stops, is dimensional analysis. Every physical law is dimensionally
+homogeneous, so it can be restated in dimensionless ratios, Buckingham's π groups (Buckingham 1914), which with one base
+unit are exactly the wedge's directions (BPI, R528); the laws collapse as the engine does, down to the few amounts that
+set the units. Taking c, G and ħ as the top (Planck's units) turns every other amount into a ratio of them. What does
+not cancel is a set of pure numbers, about two dozen in present physics: the fine-structure constant (about 1/137), the
+proton's mass over the electron's, and the like. They are unmoved by any scaling, yet no law yet gives them; each is a
+level that does not collapse, a table entry carried in, as a thread's pitch is. The same leftovers are why the world does
+not scale as the engine does: atoms keep their size, so a table four times larger is not the same game. So the
+collapse holds down to those numbers and stops there. **Classical**; that the leftover constants are where the tower
+stops is a **reading**, and it says how laws can be written, not what the world does.
+
+Written with angles, the same tower is there but out of sight. A chain of ratios cancels its middles as a product
+(a/b · b/c = a/c); the same chain in angles is a sum (θ₁ + θ₂ + …), each term reached through a transcendental function and
+read back through another, so the cancellation happens as a telescoping sum on Euler's plane (an angle the logarithm of a
+landing point) and is not seen; and an angle brings a unit of its own (degrees, or π's radians), easy to leave unscaled. The
+pool engine showed both ways: Han's cushion, written classically with an angle and its sine and cosine, is in shares the
+contact's height over the ball's radius, s = h/R − 1, and √(1 − s²), one step below R; squirt, quoted as an angle, is a slope
+from shares. So R793's split (a read in slopes, the DHV in angles) is also a builder's: in slopes and shares a system's tower
+shows, in angles it must be dug out. That is a clear difference; whether it matters is a preference, as Ω against π is (R918).
+**A reading**, resting on PEX; not ruled.
+
+Two further objections to the angle form, Tom's, are not preference. First, an angle's sine or arctangent is had only as a
+limit: a series or an iteration cut off at a chosen precision, π inside it, where a slope or a share is had in a fixed number
+of steps (finite arithmetic and, at most, a root; WOS, ARC). The pool engine ran its whole game with no trigonometric call
+(ENG, PEX); the angle form is the DHV's way of writing it down afterwards. In Tom's words the universe has no CPU; kept here
+as his reading, since this paper says how a description is written, not what the world does. Second, the arctangent reads
+as an index: it seems to move to an angle directly, as an index moves to a slot of an array whose length is known. A read
+cannot do that; it sweeps from home, everything between passed first, and a stop is the next home (§2, "Sweeping from zero";
+R327, R841; without N there is no index, only a sweep, §6). Written with arctangents the geometry looks like a table looked
+up; written in slopes composed by (s + a)/(1 − sa) it is a sweep with its steps in view. That makes the geometry harder to
+think about in the angle form, not merely different. **A reading**; not ruled.
+
 **A denominator is scaffolding.** Every reading is one thing in terms of another, and the other, the denominator, is
 half of it: a reading with nothing under it is no reading. For a read the denominator is the thumb's share. Two things
 are true of it together. Any size will do: 3 and 4 read against 1, 7, 1000 or 0.004 give 3/4 every time, which is the
@@ -4022,13 +4054,13 @@ read, and what carries an observer from one kind to the next.
 ## Code and data
 
 The checks and measurements cited are in this repository (reportbase/wander), each with its plan written before it was
-run (the run-by-run record of the gravity, chain and completion runs in `papers/reads-and-writes-runs.md`); plan codes in the text name them. The one pole, the constant and the phasor: `plans/opl-plan.md`, `runs/opl/`. Two
+run (the run-by-run record of the gravity, chain, completion and engine runs in `papers/reads-and-writes-runs.md`); plan codes in the text name them. The one pole, the constant and the phasor: `plans/opl-plan.md`, `runs/opl/`. Two
 boosts joined: `plans/twg-plan.md`, `runs/twg/`. Why the sky is conformal: `plans/srb-plan.md`, `runs/srb/`. Time and the Cauchy's point: `plans/tim-plan.md`, `runs/tim/`. The floor's
 cells: `plans/dyh-plan.md`, `runs/dyh/`. The Cauchy's routes: `plans/cauchy-routes.md`, `runs/crt/`. Parallax as a sum of
 reads: `plans/pxs-plan.md`, `runs/pxs/`. Formats as text: `plans/txt-plan.md`, `runs/txt/`. The read's math in slopes: `plans/slp-plan.md`, `runs/slp/`. The tower and two thumbs:
 `runs/two/two_thumbs.py`. Three thumbs at the crosshair: `plans/thm-plan.md`, `runs/thm/`. The shape swept:
 `plans/swp-plan.md`, `runs/swp/`. Three laws on the sphere: `plans/eul-plan.md`, `runs/eul/`. Euler's formula as a count of
-reads: `plans/elm-plan.md`, `runs/elm/`. The three loops: `plans/brl-plan.md`, `runs/brl/`. Loops among standpoints: `plans/tlp-plan.md`, `plans/mny-plan.md`, `runs/tlp/`, `runs/mny/`. Student's t between the Cauchy and the Gaussian: `plans/stt-plan.md`, `runs/stt/`. Chaos as the turn added to itself: `plans/chs-plan.md`, `runs/chs/`. The two completions tested blind, and the odd sums: `plans/twc-plan.md`, `runs/twc/`. The distance between
+reads: `plans/elm-plan.md`, `runs/elm/`. The three loops: `plans/brl-plan.md`, `runs/brl/`. Loops among standpoints: `plans/tlp-plan.md`, `plans/mny-plan.md`, `runs/tlp/`, `runs/mny/`. Student's t between the Cauchy and the Gaussian: `plans/stt-plan.md`, `runs/stt/`. Chaos as the turn added to itself: `plans/chs-plan.md`, `runs/chs/`. The two completions tested blind, and the odd sums: `plans/twc-plan.md`, `runs/twc/`. The engines' tower (one top, the scale test on three engines): `plans/pex-plan.md`, `plans/pta-plan.md`, `plans/mja-plan.md`, `runs/pex/`, `runs/pta/`, `runs/mja/`, the engine `pool-engine.js` (shared with the games page). The distance between
 standpoints: `plans/frg-plan.md`, `runs/frg/frg.py`. A flat chart in space: `plans/flc-plan.md`, `runs/flc/`. Epicycles and
 aimed terms: `plans/epi-plan.md`, `runs/epi/`. The seed kernels: `plans/tcf-plan.md`, `runs/tcf/`. The pull by direction: `plans/grv-plan.md`, `runs/grv/`. Bodies, motion, delay and the cosine weight (§7, items 1, 2 and 4): `plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`, `plans/cos-plan.md`, `plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`, with `runs/gdi/`, `runs/mvm/`, `runs/ldl/`, `runs/acc/`, `runs/cos/`, `runs/clm/`, `runs/lgs/`, `runs/lns/`; "find the z" in the geomagnetic field, `plans/gmf-plan.md`, `runs/gmf/`. The data cases:
 `plans/lgo-plan.md`, `plans/ebd-plan.md`, `plans/wvp-plan.md`, `plans/phr-plan.md`, `plans/frd-plan.md`, `plans/kpl-plan.md`, `plans/bnt-plan.md`, with `runs/lgo/`, `runs/ebd/`, `runs/wvp/`, `runs/phr/`, `runs/frd/`, `runs/kpl/`, `runs/bnt/`; each records its
