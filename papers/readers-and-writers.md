@@ -47,7 +47,8 @@ remembered, and its law has no mean at all. A record of writes is always a recor
 least it can carry forward is a running mean, a sum and a count; an exact median of a history needs more, information
 about how the whole past is spread. And the present is not bound to the past: a read writes nothing and never carried the
 history, so a write made from the present read can depart from the average, and the record changes only if a write
-changes it. The record is a resource, not a command. Read the other way round, this is the cycle the next section states
+changes it. The record is a resource, not a command. What each requires is the root of it: the mean requires a history
+to synthesize; the median can characterize a present read. Read the other way round, this is the cycle the next section states
 as the paper's central hypothesis: a read holds the present, leaves a write, writes accumulate into a record, and the next
 read meets them as paint. Worked out in §1, "Why the read, deeper: the present and the past" and "DHV is the mean; SHV
 is the median"; told as an essay in essay 37. The weather is a picture, not evidence; the principles are the two
@@ -188,6 +189,17 @@ write changes it.** The record is a resource, not a command: it gives stability,
 possible. What is retained is decided by writes; what governs the next write is the read. "Select" here is the read's
 pick (R1319), and the response is the write, not the read (R1065, R1346). As with R1438, these are the characteristic
 principles of the two vantages, not a rule that every system computes a mean or a median.
+
+**What each requires** (R1441; Tom: "A mean requires synthesis beyond the current moment; a median can characterize the
+present read"). The distinction is not which statistic is better but what each operation needs. **The mean requires a
+history to synthesize; the median can characterize a present read.** The DHV's mean joins amounts across accumulated
+writes, so it depends on more than the current moment; the read's median is had within the one read, because the read
+holds its hemisphere of directions at once. The asymmetry is synthesis across time against no synthesis at all: a read
+synthesizes nothing (R1332), and its median is a property of the heat it already holds, not something put together. So
+the statistics follow from the two vantages' temporal structures, the architecture, not from a choice of statistic. The
+qualification that keeps it exact: a mean needs no history as such, since several simultaneous amounts can be averaged;
+the claim is about the DHV's mean, which synthesizes across accumulated writes, against the SHV's median, available from
+the directions inside a single read, whose own law has no mean.
 
 **The stage is always the same.** The Cauchy relation space is the same for every shape. Whatever is met, a wall, a
 row of trees, a moon, a room or nothing at all, and at whatever size or distance, the read's directions are laid by one

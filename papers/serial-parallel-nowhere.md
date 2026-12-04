@@ -7627,6 +7627,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   length carried (the thumb); the stake planted the write, a new pivot (parallax); "short or past" an order, a read's;
   the chain brought out only when close, reading settling most and a write the rest; the yard lines the blueprint. It
   stops where the chain stops turning: the even stride, not an irregular outline. No new claim.
+- **R1441** (4 Dec 2026; Tom: "A mean requires synthesis beyond the current moment; a median can characterize the present
+  read", "The mean requires a history to synthesize; the median can characterize a present read. DHV is historical; SHV
+  is present. Their statistical distinction may arise from their different temporal structures."): what each operation
+  requires, not which statistic is better. Tom's own qualification kept: a mean of simultaneous amounts needs no
+  history; the claim is the DHV's mean across accumulated writes against the read's median within one read. Claude's
+  one change, by R1332: Tom's "synthesis within a moment" said as no synthesis (a read synthesizes nothing; its median is
+  a property of the heat it holds). *Reads and Writes* §1 "What each requires" and "Start here"; essay 37 §2.
 - **R1440** (4 Dec 2026; Tom: "This is an important clarifying insight. One that others will use as the on ramp to
   the larger hypothesis", then "1 2 3"): R1438–R1439 made the way in. *Reads and Writes* opens its body with "Start here:
   the mean and the median" before the central hypothesis (the weather report's normal and sky now as a picture, not

@@ -57,6 +57,14 @@ never with two numbers. An exact median needs to know, in effect, how the whole 
 summary grows with the history (Munro and Paterson 1980, on selection in one pass; cited from memory, to check). So a
 history carries a mean easily and a median only at a price.
 
+Underneath both is what each operation requires. A mean has to be put together: it joins amounts across observations,
+and the mean of a record joins them across everything that has been written, so it needs more than the present moment.
+The read's median is not put together at all. It is a property of the heat the read already holds, there in one
+moment because the hemisphere is there in one moment. (A mean needs no history as such: several amounts taken at the
+same moment can be averaged. The claim is about the record's mean, which reaches across accumulated writes, against the
+read's median, which is inside one read, whose own law has no mean.) **The mean requires a history to synthesize; the
+median can characterize a present read.**
+
 Put the two sections together and the pairing is no longer an association but a reason. The median belongs to the read
 because one moment holds everything it needs. The mean belongs to the record because a sum and a count are what a
 history can carry. **The median is what one moment can compute; the mean is what a history can carry.**
