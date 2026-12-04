@@ -111,6 +111,10 @@ principles that organize many systems, each system keeping its own mechanism.
 And it does not say the record is wrong or the average useless. The view held whole, from no standpoint, states the same
 results as the read wherever both apply; it is a synthesis of reads, made and kept, not a place anyone stands (R1239).
 
+So the two vantages are partners, not competitors. Each does what the other cannot: the record carries the average,
+stable and reusable; the present read holds the moment, and a write made from it can depart from the average. Neither
+replaces the other, just as the weather report keeps both its numbers.
+
 ## 5. Where it leads
 
 Look at what the last three sections described: a read that holds the present and leaves a write; writes that

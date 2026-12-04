@@ -7627,6 +7627,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   length carried (the thumb); the stake planted the write, a new pivot (parallax); "short or past" an order, a read's;
   the chain brought out only when close, reading settling most and a write the rest; the yard lines the blueprint. It
   stops where the chain stops turning: the even stride, not an irregular outline. No new claim.
+- **R1442** (4 Dec 2026; Tom: "This new insight makes shv and dhv partners not competitive"): **the SHV and the DHV are
+  partners, not competitors**: placed by what each requires (R1441), neither can do the other's part; the DHV carries
+  the mean (stability), the SHV the median and the read a departing write is made from; the cycle needs both. R1104's
+  "competes" withdrawn as a picture (it meant the same results, R1229); its sentences in *Reads and Writes* §1 and essay
+  31 reworded. *Reads and Writes* §1 "Partners, not competitors", "Start here", essay 37 §4.
 - **R1441** (4 Dec 2026; Tom: "A mean requires synthesis beyond the current moment; a median can characterize the present
   read", "The mean requires a history to synthesize; the median can characterize a present read. DHV is historical; SHV
   is present. Their statistical distinction may arise from their different temporal structures."): what each operation

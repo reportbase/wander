@@ -48,7 +48,7 @@ least it can carry forward is a running mean, a sum and a count; an exact median
 about how the whole past is spread. And the present is not bound to the past: a read writes nothing and never carried the
 history, so a write made from the present read can depart from the average, and the record changes only if a write
 changes it. The record is a resource, not a command. What each requires is the root of it: the mean requires a history
-to synthesize; the median can characterize a present read. Read the other way round, this is the cycle the next section states
+to synthesize; the median can characterize a present read. So the two are partners, not competitors (R1442). Read the other way round, this is the cycle the next section states
 as the paper's central hypothesis: a read holds the present, leaves a write, writes accumulate into a record, and the next
 read meets them as paint. Worked out in §1, "Why the read, deeper: the present and the past" and "DHV is the mean; SHV
 is the median"; told as an essay in essay 37. The weather is a picture, not evidence; the principles are the two
@@ -200,6 +200,15 @@ the statistics follow from the two vantages' temporal structures, the architectu
 qualification that keeps it exact: a mean needs no history as such, since several simultaneous amounts can be averaged;
 the claim is about the DHV's mean, which synthesizes across accumulated writes, against the SHV's median, available from
 the directions inside a single read, whose own law has no mean.
+
+**Partners, not competitors** (R1442; Tom: "This new insight makes shv and dhv partners not competitive"). Once each is
+placed by what it requires, neither can stand in for the other, so they are not rivals for the same job. The DHV carries
+what a history can carry, the mean, stable and reusable; the SHV holds what one moment can hold, the median, and the read
+from which a write can depart from that average. The read–write cycle needs both: reads leave writes, writes accumulate
+into the record, and the next read meets the record as paint. Earlier wording that the SHV "competes" with the DHV
+(R1104, of the calculus runs) meant only that it reaches the same results where both apply (R1229); it is withdrawn as a
+picture. Where the two state the same result, they are two statements of one thing; where they differ, each does a part
+the other cannot.
 
 **The stage is always the same.** The Cauchy relation space is the same for every shape. Whatever is met, a wall, a
 row of trees, a moon, a room or nothing at all, and at whatever size or distance, the read's directions are laid by one
@@ -631,8 +640,8 @@ fundamental theorem. Read the other way, the picked point turned steadily is the
 pointing exact by tangent addition, its walk the clock. One turn, one parameter: s′ = t + s² has none. **Classical**
 (d arctan s/ds = 1/(1 + s²); tan solves s′ = 1 + s²); the placing at the two points **a reading**.
 In each, the steps are the read's and the clock is the completion. **Exact** (the three runs, nothing killed in their
-final runs); the sorting **a reading**. What it shows is that the single hemispherical vantage competes with the dual
-hemispherical vantage across calculus (R1104): the same results, exactly, in fractions with no limit and no N, where the
+final runs); the sorting **a reading**. What it shows is that the single hemispherical vantage stands beside the dual
+hemispherical vantage across calculus (R1104, R1442: partners, not competitors): the same results, exactly, in fractions with no limit and no N, where the
 classical route takes ln, arctan or π; the dual vantage is still needed for the clock and the totals. Said by facings
 (R1105): every exact step stays in one facing, and every completion is a total over facings joined, the clock time of a
 step its share of Ω, an oscillator's period four facings (2π/ω), Kepler's period the whole turn and his time to a point

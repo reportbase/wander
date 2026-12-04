@@ -227,7 +227,8 @@ classical tools are not the explanation (R1071); what they mean in a read or a w
 
 Nothing in how calculus is done. Solvers will go on stepping in time, and the limit will go on defining the integral.
 
-What it shows is that the single hemispherical vantage competes with the dual one (R1104): across differentiation,
+What it shows is that the single hemispherical vantage stands beside the dual one, a partner, not a competitor (R1104,
+R1442): across differentiation,
 integration by antiderivative and the equations with constant coefficients it reaches the same results, exactly, in
 fractions, with no limit and no N, where the classical statement takes ln, arctan or π. The dual vantage is needed for
 the clock and the totals, and nowhere else in these runs.
