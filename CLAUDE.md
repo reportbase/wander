@@ -918,6 +918,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  R1471 (5 Dec; Tom: "Flip it"): events on by default in `pool-engine.js` (`EVENTS = true`) and on `play-trick.html` (the
+  button's remembered choice still wins); games carries the engine verbatim, so its games play by events once copied.
   R1470 (4 Dec; Tom: "continue"): EVT run 4, massé's and the break's reference shots found again (23.15° at power 28; 3.25° at
   45): all 15 challenges now solve on both integrators, the scale test bit for bit on both. The switch stays off until Tom says.
   R1469 (4 Dec; Tom: "yes"): EVT runs 2–3, the throw challenge's reference shot found again on both integrators: −60.05° at
@@ -3196,7 +3198,7 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   (a PR in games), or tell Tom both need doing.** It reads nothing of a page; keep it so, and keep one top (a new constant a
   ratio in `RATIO`; `scaleTest(4, refShots())` bit for bit). Since EVT (4 Dec, SPN R1468, `plans/evt-plan.md`): `useEvents(true)`
   hands `simulate` to `simulateEvents`, the same physics placed at its moments (closed forms between events, quartic roots);
-  off by default, so games plays as before; a jump's flight, a slope, rails, fixed balls, TRAP and crowds stay on the tick.
+  on by default since 5 Dec (R1471, "Flip it"; `useEvents(false)` for the tick); a jump's flight, a slope, rails, fixed balls, TRAP and crowds stay on the tick.
   The challenges' reference shots were found on the tick (the throw's does not solve by events). Run `node runs/evt/evt.mjs <old engine>`.
 - `demos.html`: **the list of pages** (7 Oct 2026): the world, the lab and the demos (sweep, dial, sphere, facing, one sweep and three paths, two readers, the pinhole and writing step by step, the room and walking it, the room in ratios, sampling a boosted sky, the payload doesn't matter (in 2D and 3D), an infinite star field, in 2D and 3D, browsing the stars with the dial, one blueprint and three vantages (in 2D and 3D), the writer's box, the stained-glass box, the central reader, one's own height, recovering a body, one moon, the face from home, the floor's depth, one turn and one read, planes of directions, why the plane is special, arrays on the sweeps, online decisions at the corner and a dynamic array, the focus is the corner, the crosshair is the corner, friend or foe, sweeping from zero, the writer and two readers, Theorem 6 at a glance, what is H and the chain from H, levels, walk, the mountain and the thumb, H is a zoom, parallax from the corner, the sphere in the cube, the wedge, browsing the wedge, pool, the infinite table) and the three on the physics correspondence, the gameplay sketches (marbles among them), each
   with a description and a few direct links. No script. Add a card when a page is added. The flying page's "demos" button opens it.

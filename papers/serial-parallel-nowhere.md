@@ -7644,6 +7644,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1471** (5 Dec 2026; Tom: "Flip it .    Is it flipped on games?"): the event integrator on by default, `EVENTS = true`
+  in `pool-engine.js` and the trick-shot page's button starting on; `useEvents(false)` keeps the fixed tick. Games carries
+  the engine verbatim, so its pool games play by events once the copy follows.
 - **R1470** (4 Dec 2026; Tom: "continue"): EVT run 4 (`runs/evt/evt4.mjs`), predictions first, nothing killed: massé's
   reference shot found again on both integrators (a joint window 0.9° wide; 23.15° at power 28) and the break's (0.4°; 3.25°
   at power 45, the integrators parting on about half the tick's breaks); all 15 challenges solve on the tick and by events,

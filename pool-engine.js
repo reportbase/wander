@@ -347,8 +347,8 @@ function own(B, h, onSink, onRail) {
 
 /* ══ EVENTS: the same physics placed at its moments (4 Dec 2026, EVT, plans/evt-plan.md; Tom: "proceed", after PEB found the
    fixed tick hiding events, a slip ending within a tick, the cloth's pull between a contact and the tick's end). An option:
-   `useEvents(true)` hands `simulate` to `simulateEvents`, which returns the same record; off (the default) nothing changes, so
-   games and the baked games play as before. Between events every ball on the cloth moves in closed form (sliding, its slip
+   `useEvents(true)` hands `simulate` to `simulateEvents`, which returns the same record; on by default since 5 Dec 2026 (Tom:
+   "Flip it", after every challenge's reference shot was found again on both integrators); `useEvents(false)` for the tick. Between events every ball on the cloth moves in closed form (sliding, its slip
    shrinks at 3.5·MU_S along one direction, the 2/7 and 5/7 shares as the tick's; rolling, its speed falls at MU; at rest), and
    the next event is the least root ahead of: a slip ending, a ball stopping, two balls touching (h + v = 1, multiplied out, a
    quartic in t), a ball touching a rail or a facing (its centre's reach to the line, a quadratic, or to an end, a quartic), a
@@ -356,7 +356,7 @@ function own(B, h, onSink, onRail) {
    cloth is stepped by the tick until all are back on it; a slope, a ball on a rail, a fixed ball, a TRAP or a crowd plays by the
    tick whole (eventsFit). Every tolerance is of the top (lengths in R, times in √(R/G)), so the scale test still holds. No
    trigonometry but the first contact's recorded cut, as in simulate. ══ */
-let EVENTS = false;
+let EVENTS = true;   // on by default since 5 Dec 2026 (Tom: "Flip it"); useEvents(false) for the fixed tick
 function useEvents(on) { EVENTS = !!on; }
 const eventsFit = B0 => !TRAP && !SLOPE[0] && !SLOPE[1] && B0.length <= CROWD_N && B0.every(b => !b.rail && !b.fixed);
 const pev = (c, x) => { let s = 0; for (let i = c.length - 1; i >= 0; i--) s = s * x + c[i]; return s; };
