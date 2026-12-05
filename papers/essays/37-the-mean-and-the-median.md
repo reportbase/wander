@@ -55,7 +55,10 @@ the natural statistic of a history: it compresses everything that happened into 
 A median of a history is a different matter. You can keep one up as you go (there are standard ways to do it), but
 never with two numbers. An exact median needs to know, in effect, how the whole past is spread out, and in general that
 summary grows with the history (Munro and Paterson 1980, on selection with limited storage). So a
-history carries a mean easily and a median only at a price.
+history carries a mean easily and a median only at a price. A fixed memory can follow a median approximately (an
+estimator that keeps five numbers, Jain and Chlamtac's P², narrows as a mean does), but only while the stream holds still:
+fed the same values in a drifting order, or sorted, it stops narrowing. A sample of K values kept at random holds a
+median in any order, but only to a floor that K sets. The mean alone is exact, in two numbers, whatever the order.
 
 Underneath both is what each operation requires. A mean has to be put together: it joins amounts across observations,
 and the mean of a record joins them across everything that has been written, so it needs more than the present moment.
