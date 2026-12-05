@@ -7654,6 +7654,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   crowd), M4 not killed (0.17 disturbed), M5 killed in substance (the white's own speed as cap gives the same game: the cap's
   size untested). Claude's reading: the shared clock buys one order of arithmetic (reproducible digits), not causality.
   `plans/lck-plan.md` run 3, `runs/lck/lck3.mjs`, `lck3-posthoc.mjs`. Not in any paper.
+- **R1474** (5 Dec 2026; Tom: "I never want games in wander"): a game goes in the games repo, never in wander.
+  `play-chain.html` (R1472's domino chains) removed from wander; the older gameplay sketches stand until Tom rules.
 - **R1473** (5 Dec 2026; Tom: "Proceed"): LCK run 2. Break6's orders part where contacts at one instant inside a cluster of
   touching balls were committed as separate events (a push crosses a ball at once; run 1's premise of disjoint events was
   wrong there). Joining one instant's events through touching balls, and a local reach (each ball's path exact to its own
