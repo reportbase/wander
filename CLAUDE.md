@@ -3133,6 +3133,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   textbook checks run with it off); a ball in the air above the cushion's nose (1.27 R) flies off the table and is
   respotted. Tried and taken out: the cloth's grip during the slate press (at 0.195 it kinked massés instead of curving).
   Power 2–60; `?tip=fx,fy&chalk=0&el=`; hook `strikeOf`, `tip`, `chalk`, `elev`, `spinChecks`.
+  Since 5 Dec (Tom: "Add a menu option"): a "physics: ticks / events" button turns the event integrator on and off (EVT;
+  kept as `wander.trick.events`, `?events=1|0` overrides; the hook's `events(on)` sets the button too).
   Since PEX (4 Dec, SPN R1449): one top (R, G), every amount a ratio (`__trick.scaleTest`); Han's cushion, squirt, the
   cloth's slope (`?slope=`) and pockets with jaws; hook adds `top`, `scaleTest`, `refShots`, `han`, `slope`, `cushions`.
   Challenges (11 Oct, Tom: "yes", to a challenges mode): fifteen puzzles in the layout menu, one mechanic each (½-ball,

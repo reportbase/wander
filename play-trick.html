@@ -123,6 +123,7 @@
     <button id="chalk">tip: chalked</button>
     <select id="layout" aria-label="layout or challenge"><optgroup label="free play"><option value="rack">rack</option><option value="scatter">scattered</option><option value="line">a row of four</option><option value="jump">jump</option><option value="masse">massé</option></optgroup><optgroup id="chgroup" label="challenges"></optgroup></select>
     <button id="next" class="go" hidden>next ▸</button>
+    <button id="events" aria-label="the physics: by fixed ticks or by events">physics: ticks</button>
     <button id="sound" aria-label="sound on or off">sound: on</button>
     <button id="full" aria-label="full screen">⛶</button>
 </div>
@@ -399,6 +400,14 @@
     $('sound').addEventListener('click', () => { soundOn = !soundOn; try { localStorage.setItem('wander.trick.sound', soundOn ? 'on' : 'off'); } catch (e) { /* not kept */ }
         soundLabel(); if (soundOn) audio(); });
     soundLabel();
+    // the physics by its events or by the fixed tick (5 Dec 2026, Tom: "Add a menu option"; EVT, plans/evt-plan.md): the
+    // event integrator places each slip's end, stop, contact and cushion at its own moment; a jump's flight, a slope and the
+    // games' extras stay on the tick either way. Off by default; `?events=1` or `0` overrides, and the choice is kept here.
+    let eventsOn = q.get('events') != null ? q.get('events') === '1' : (() => { try { return localStorage.getItem('wander.trick.events') === 'on'; } catch (e) { return false; } })();
+    const eventsLabel = () => { $('events').textContent = 'physics: ' + (eventsOn ? 'events' : 'ticks'); };
+    const setEvents = on => { eventsOn = !!on; useEvents(eventsOn); eventsLabel(); dirty = true; };
+    $('events').addEventListener('click', () => { if (anim) return; setEvents(!eventsOn); try { localStorage.setItem('wander.trick.events', eventsOn ? 'on' : 'off'); } catch (e) { /* not kept */ } });
+    setEvents(eventsOn);
     // pull and let go: the strip's top is no shot; drag down it, and the shot is as hard as the drag is long (all the way,
     // the hardest); the preview follows; let go to shoot. Let go near the top and nothing is shot (the power goes back).
     let pull = null;
@@ -478,7 +487,7 @@
         han: (b, n) => { const x = { y: 0, vy: 0, m: 1, r: R, ...b }; han(x, n); return x; },
         slope: (sx, sz) => { SLOPE = [sx || 0, sz || 0]; dirty = true; },
         absSlip: on => { ABS_SLIP = !!on; },
-        events: on => { useEvents(on); dirty = true; },   // EVT: the event integrator in place of the tick (off by default)
+        events: on => setEvents(on),   // EVT: the event integrator in place of the tick (off by default)
         table: spec => { setTable(spec); dirty = true; }, withTable,
         cushions: () => ({ rails: RAIL_SEGS.map(c => ({ ...c })), noses: NOSES.map(c => ({ ...c })), holes: HOLES.map(c => ({ ...c })) }),
         challenge: () => ch && { id: ch.id, tries, solvedIn, lastWhy, see, balls: balls.map(b => ({ n: b.n, x: b.x, z: b.z, sunk: b.sunk })) }, firstStop: deg => { const c = balls.find(b => b.cue && !b.sunk), s = firstStop(balls, c, deg * D); return { t: s.t, n: s.ball ? s.ball.n : null }; },
