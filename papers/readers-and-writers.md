@@ -176,86 +176,6 @@ the verbs for the continuous and the discrete: there is no reader and no writer 
 is the *dual hemispherical vantage* (DHV), both hemispheres at once, which no standpoint holds and which exists only as drawn, so it is neither a read nor a write. It is classical geometry, the view
 from no standpoint, and it is in this paper only as a point of comparison: the paper is about reads and writes.
 
-**Why the read: simplification and correctness** (R1239; Tom: "maybe the why is simplification and correctness", then
-"correct, it exists as a synethis, not as a vantage."). A read and the DHV state the same results (R1229), so the reason to
-state them from a read is not a different number. It is two things. Simplification: wherever the question is how things
-relate from a standpoint, a read states the result in fractions, the exchange s ↔ 1/s, the corner and one square root,
-with no angle and no limit, where the DHV states it with angles, π and e (Euler's w(s)·w(1/s) = −1 beside e^(iπ) = −1;
-the Cauchy's heat h² beside (1/π)/(1 + x²); parallax 1/s₁ + 1/s₂; a pull through a plane, its share r²/(1 + r²)); π and
-e then come in only where a whole is what is asked for (a total, a period, a size in a unit). Correctness, as an account
-of observing: a read gives a standpoint only what a standpoint has, one hemisphere, directions and ratios, no V and no
-π. The DHV exists as a synthesis, not as a vantage: it is drawn and held whole, but no one stands at it, and an account
-that hands an observer both hemispheres hands it what no standpoint holds. The DHV's results are not wrong; they are a
-synthesis's, and a read's are a standpoint's.
-
-**Why the read, deeper: the present and the past; the mean and the median** (R1438–R1442; Tom: "I've figured out the
-why of shv, not just the what"; "'DHV is the mean; SHV is the median' may be the cleanest statement of the principle";
-"A mean requires synthesis beyond the current moment; a median can characterize the present read"; "This new insight
-makes shv and dhv partners not competitive"). Under simplification and correctness sits one asymmetry. A read is
-present: it holds the whole hemisphere of directions at one moment and needs nothing from the past. The DHV is
-historical: any DHV held is a record of writes already made (R1049). **The mean requires a history to synthesize; the
-median can characterize a present read.** Two medians are meant, kept apart. The stage's median, the corner s = 1, is
-not computed from anything: the exchange s ↔ 1/s fixes it, the same at every look (Theorem 6, §3). The paint's median,
-the median direction of what arrives, moves off the corner and is an order statistic, but over directions held together
-in one read, so it too needs no stored past and no unit. A record carries amounts; a running mean's sufficient summary
-is a sum and a count, while an exact median over a history can be kept up only with information about the past's whole
-spread, which grows with the history (Munro and Paterson 1980, one-pass selection). A mean needs no history as such
-(simultaneous amounts can be averaged); the claim is the DHV's mean, synthesized across accumulated writes, against the
-SHV's median, had inside one read, which synthesizes nothing (R1332) and whose own law has no mean. The present is not
-bound to the past, and that comes out as independence, not erasure: a read writes nothing (R652, R653) and never carried
-the history (the past reaches it only as paint, R1143), so **the DHV carries the average of history; the SHV holds none
-of it, so a write made from the present read can depart from that average, and the record changes only if a write
-changes it.** The record is a resource, not a command. So the two are **partners, not competitors**: each does a part
-the other cannot, and the read–write cycle needs both (R1104's "competes" withdrawn; it meant only the same results,
-R1229). *Read* and *write* stay geometric and operational words: nothing responds, chooses or is aware (R1065, R1346);
-"select" is the read's pick (R1319), and the response is the write. These are the two vantages' characteristic
-principles, not formulas every system computes; the aim is explanatory compression, not universal uniformity, and many
-signals acting together are a reason to investigate, not evidence for any distribution. Its test (MMT, `plans/mmt-plan.md`): from a
-process's structure (acting on what is present, or on an accumulated record), predict beforehand whether it behaves
-median-like or mean-like, then compare. Run 1 held the present-facing-a-horizon half (a running mean on a Cauchy ratio
-never narrows, the median does; an averaging gain control never settles under a heavy-tailed amplitude, a log detector
-does) and killed the claim that a compressed record carries only a mean; run 2 sorted what a fixed memory does carry, as
-stated in "Start here".
-
-*Not every median is the read's* (R1486; GMD, `plans/gmd-plan.md`, exact at 60 digits). The geometric median of points
-in the plane is the place where their unit directions balance, Σ(x − xᵢ)/‖x − xᵢ‖ = 0.
-- Every distance from it cancels: a point pushed any distance along its ray from the median moves nothing (G1), while
-  the centroid follows it (G2).
-- It is still not a read. It sums unit directions over both hemispheres with no face: a take with no falloff, one of a
-  family with the centroid (pull ∝ r) and gravity's balance point (pull ∝ 1/r²).
-- It is a place in the frame, carried by scaling the world (G5), and its invariance holds only along its own rays
-  (G3).
-- Only on the line is it the order median, where a unit direction is a sign and the sum of signs a count (G6). In the
-  plane it is not a point that every line through it splits in half (G7).
-
-The read's median is an order statistic of one hemisphere's directions; "directions only" does not make a statistic a
-read. Classical (Weiszfeld 1937; Kuhn 1973; no closed form in radicals for five or more points, Bajaj 1988); the
-sorting is ours.
-
-**The stage is always the same.** The Cauchy relation space is the same for every shape. Whatever is met, a wall, a
-row of trees, a moon, a room or nothing at all, and at whatever size or distance, the read's directions are laid by one
-uniform turn with one heat, its corner at s = 1 and its exchange s ↔ 1/s; the shape changes only the paint and where it
-lands (Theorem 6, §3). The read is the stage and the write the play (R1041), and the stage never changes: it is the
-ultimate invariant, unmoved by scaling the world, by the paint, by the shape and by which way the look is turned.
-
-**One relation space, different facings.** The single and the dual hemispherical vantage hold the same relation space;
-they differ only in how many facings they hold. A facing is the quarter turn, every way the vertical and the horizontal
-relate, one slope s from all of h to all of v, with its heat ds/(1 + s²), its corner s = 1 and its exchange s ↔ 1/s; it
-is the same in every facing, and only the signs tell facings apart. One hemisphere is two facings, two quarter turns side by side;
-each holds every slope, its near half s < 1 and its far half s > 1 (the reading s and its exchange 1/s) meeting at its
-corner, so s and 1/s are the two halves of one facing, not two facings (R1435, after R1114). A read holds the whole
-hemisphere in front, in the plane and in space (R1463): the facing is the one sweep from the look out to the horizon,
-r = 0 to ∞ thumbs off the look, its corner at r = 1, and the read holds that sweep in every direction round the look,
-both sides of it in the plane, every way round it in space. Quadrants and octants are sign slices of that hemisphere,
-made only by the DHV's axes. The exchange r ↔ 1/r and the corner at 1 belong to each sweep from the look (and to the
-ratio of two legs); the hemisphere's unweighted directions in space do not keep them: per unit of solid angle the heat
-is r·dr·dφ/(1 + r²)^(3/2), so 1 − 1/√2 (0.293) of the directions lie within one thumb of the look and half within √3,
-while the cosine-weighted share r²/(1 + r²) keeps its half at 1. The DHV holds both hemispheres, the facings joined, four in the plane and eight in space. The Cauchy is always the
-relation, never the paint, so it is one law in one facing, two or eight. What the count of facings changes is the total,
-Ω for one, 2Ω = π for a hemisphere's two, 4Ω = 2π for four, 8Ω = 4π for eight, and with it everything a total brings: a period, a clock time, the circle held at a size. So
-where the two vantages agree they agree because the relation is one, and where the DHV is needed it is needed for the
-facings joined. In space the join is more than a count: the eight facings are joined by turns that do not commute (§8).
-
 The read's directions are laid by the uniform turn, whose law in the reading v/h is the Cauchy: its median at the corner
 v = h, its horizon never reached, no mean. It is best read as a *heat*, a continuous weight over the readings, hottest
 along the look and given before anything arrives. What arrives along a direction is the *payload*, the paint. *The heat
@@ -272,37 +192,6 @@ reciprocal, and at the corner i·i = −1 (§1, "The same relation, held two way
 
 None of the mathematics is new. What is offered is a division of it: which parts one standpoint has, which need two, and
 which need a unit, with the plane as the frame that holds the division in one line.
-
-**One point taken, one point picked.** All of this geometry is built from two acts: take any point, and from it pick
-another (Tom, R1157). The distance between them is assigned: it is the thumb, the hypotenuse, and the legs are derived
-from it, their ratios the readings (Tom, R1159, R1170). The first point is the pivot, 1/Ω, which points; the second, turned about
-it, is the trace, Ω, which walks (§9, "The two points: Ω and 1/Ω"). From those two points and one reading, the slope of the
-pointing, come the walk per pointing 1/(1 + s²) (the Cauchy), its corner and exchange, its horizon and missing mean, the
-total Ω and its joins into the semicircle, circle and sphere, and calculus's two halves (§0 walks through it in order;
-§3, "The Cauchy, by the two points"; §9). What the pick and the turn give is the stage; the paint is the world's.
-
-**A shape is a chain of pivots, with a unit circle at each** (Tom, R1387–R1390). The two points are one link, and a
-shape is many. The sweep from a pivot is the read: continuous, with a face, unmoved by scaling. It ends on the next
-pivot, and the stretch between the two is the write: it has a size, so scaling moves it, and in itself it is 1. Every
-link is told by a slope and its reciprocal, s and 1/s, with Ω only the limit; nothing multiplies the 1 by Ω and then by
-1/Ω. The picked point then becomes the point taken, and the same law of directions is set down again there: each pivot
-is the next heat and the next corner. So the unit circle is at each pivot, not round the whole shape; the one-pivot
-round is the special case. A second construction, not a step of the chain, reads a shape from one pivot inside, with
-the thumb the reach to the outline along each direction: then the shape's interior is the near field, its exterior the
-far field, and its outline the corner all the way round (R1484). This is the read–write cycle of the central hypothesis drawn as a shape, and parallax is its
-smallest case, two pivots and one link (§0, step 16; §9, "A shape is a chain of pivots"). In exact arithmetic a polygon
-of n corners is 2n − 4 fractions, unmoved by place, facing and size, and rebuilt exactly from them (CHN; several of its
-checks are identities).
-
-**An irregular shape, drawn from one standpoint and from none** (Tom, R1431). From a standpoint (the SHV) an irregular
-shape is drawn forward, one pivot at a time: the read from the pivot reached finds the next, and nothing past it has been
-read. What limits it is not the hemisphere behind but the pivots ahead. The next turn of the outline may be hidden by
-the part in front, and even in plain view a read from here has not read several pivots ahead: from one pivot every
-star-shaped outline reads alike, the reaches unread (R1331). So the chain is built link by link, the next pivot found
-only on reaching it, and it never closes exactly (a misread link a gap). From no standpoint (the DHV) the same shape is
-held whole: every vertex a position in one frame, every pivot known at once, the outline closing exactly; those
-positions are the chain completed and plotted, a synthesis of reads (R1428). The circle needs neither: one length
-turned, nothing ahead to find (R1427).
 
 ## 0. The geometry of one point taken and one point picked
 
@@ -475,6 +364,117 @@ structure: what it rests on is a length assigned to the pick, legs of equal exte
 and returns (steps 2–4). No circle is drawn, no angle is used, and no V or unit enters.
 
 ## 1. Definitions
+
+**Why the read: simplification and correctness** (R1239; Tom: "maybe the why is simplification and correctness", then
+"correct, it exists as a synethis, not as a vantage."). A read and the DHV state the same results (R1229), so the reason to
+state them from a read is not a different number. It is two things. Simplification: wherever the question is how things
+relate from a standpoint, a read states the result in fractions, the exchange s ↔ 1/s, the corner and one square root,
+with no angle and no limit, where the DHV states it with angles, π and e (Euler's w(s)·w(1/s) = −1 beside e^(iπ) = −1;
+the Cauchy's heat h² beside (1/π)/(1 + x²); parallax 1/s₁ + 1/s₂; a pull through a plane, its share r²/(1 + r²)); π and
+e then come in only where a whole is what is asked for (a total, a period, a size in a unit). Correctness, as an account
+of observing: a read gives a standpoint only what a standpoint has, one hemisphere, directions and ratios, no V and no
+π. The DHV exists as a synthesis, not as a vantage: it is drawn and held whole, but no one stands at it, and an account
+that hands an observer both hemispheres hands it what no standpoint holds. The DHV's results are not wrong; they are a
+synthesis's, and a read's are a standpoint's.
+
+**Why the read, deeper: the present and the past; the mean and the median** (R1438–R1442; Tom: "I've figured out the
+why of shv, not just the what"; "'DHV is the mean; SHV is the median' may be the cleanest statement of the principle";
+"A mean requires synthesis beyond the current moment; a median can characterize the present read"; "This new insight
+makes shv and dhv partners not competitive"). Under simplification and correctness sits one asymmetry. A read is
+present: it holds the whole hemisphere of directions at one moment and needs nothing from the past. The DHV is
+historical: any DHV held is a record of writes already made (R1049). **The mean requires a history to synthesize; the
+median can characterize a present read.** Two medians are meant, kept apart. The stage's median, the corner s = 1, is
+not computed from anything: the exchange s ↔ 1/s fixes it, the same at every look (Theorem 6, §3). The paint's median,
+the median direction of what arrives, moves off the corner and is an order statistic, but over directions held together
+in one read, so it too needs no stored past and no unit. A record carries amounts; a running mean's sufficient summary
+is a sum and a count, while an exact median over a history can be kept up only with information about the past's whole
+spread, which grows with the history (Munro and Paterson 1980, one-pass selection). A mean needs no history as such
+(simultaneous amounts can be averaged); the claim is the DHV's mean, synthesized across accumulated writes, against the
+SHV's median, had inside one read, which synthesizes nothing (R1332) and whose own law has no mean. The present is not
+bound to the past, and that comes out as independence, not erasure: a read writes nothing (R652, R653) and never carried
+the history (the past reaches it only as paint, R1143), so **the DHV carries the average of history; the SHV holds none
+of it, so a write made from the present read can depart from that average, and the record changes only if a write
+changes it.** The record is a resource, not a command. So the two are **partners, not competitors**: each does a part
+the other cannot, and the read–write cycle needs both (R1104's "competes" withdrawn; it meant only the same results,
+R1229). *Read* and *write* stay geometric and operational words: nothing responds, chooses or is aware (R1065, R1346);
+"select" is the read's pick (R1319), and the response is the write. These are the two vantages' characteristic
+principles, not formulas every system computes; the aim is explanatory compression, not universal uniformity, and many
+signals acting together are a reason to investigate, not evidence for any distribution. Its test (MMT, `plans/mmt-plan.md`): from a
+process's structure (acting on what is present, or on an accumulated record), predict beforehand whether it behaves
+median-like or mean-like, then compare. Run 1 held the present-facing-a-horizon half (a running mean on a Cauchy ratio
+never narrows, the median does; an averaging gain control never settles under a heavy-tailed amplitude, a log detector
+does) and killed the claim that a compressed record carries only a mean; run 2 sorted what a fixed memory does carry, as
+stated in "Start here".
+
+*Not every median is the read's* (R1486; GMD, `plans/gmd-plan.md`, exact at 60 digits). The geometric median of points
+in the plane is the place where their unit directions balance, Σ(x − xᵢ)/‖x − xᵢ‖ = 0.
+- Every distance from it cancels: a point pushed any distance along its ray from the median moves nothing (G1), while
+  the centroid follows it (G2).
+- It is still not a read. It sums unit directions over both hemispheres with no face: a take with no falloff, one of a
+  family with the centroid (pull ∝ r) and gravity's balance point (pull ∝ 1/r²).
+- It is a place in the frame, carried by scaling the world (G5), and its invariance holds only along its own rays
+  (G3).
+- Only on the line is it the order median, where a unit direction is a sign and the sum of signs a count (G6). In the
+  plane it is not a point that every line through it splits in half (G7).
+
+The read's median is an order statistic of one hemisphere's directions; "directions only" does not make a statistic a
+read. Classical (Weiszfeld 1937; Kuhn 1973; no closed form in radicals for five or more points, Bajaj 1988); the
+sorting is ours.
+
+**The stage is always the same.** The Cauchy relation space is the same for every shape. Whatever is met, a wall, a
+row of trees, a moon, a room or nothing at all, and at whatever size or distance, the read's directions are laid by one
+uniform turn with one heat, its corner at s = 1 and its exchange s ↔ 1/s; the shape changes only the paint and where it
+lands (Theorem 6, §3). The read is the stage and the write the play (R1041), and the stage never changes: it is the
+ultimate invariant, unmoved by scaling the world, by the paint, by the shape and by which way the look is turned.
+
+**One relation space, different facings.** The single and the dual hemispherical vantage hold the same relation space;
+they differ only in how many facings they hold. A facing is the quarter turn, every way the vertical and the horizontal
+relate, one slope s from all of h to all of v, with its heat ds/(1 + s²), its corner s = 1 and its exchange s ↔ 1/s; it
+is the same in every facing, and only the signs tell facings apart. One hemisphere is two facings, two quarter turns side by side;
+each holds every slope, its near half s < 1 and its far half s > 1 (the reading s and its exchange 1/s) meeting at its
+corner, so s and 1/s are the two halves of one facing, not two facings (R1435, after R1114). A read holds the whole
+hemisphere in front, in the plane and in space (R1463): the facing is the one sweep from the look out to the horizon,
+r = 0 to ∞ thumbs off the look, its corner at r = 1, and the read holds that sweep in every direction round the look,
+both sides of it in the plane, every way round it in space. Quadrants and octants are sign slices of that hemisphere,
+made only by the DHV's axes. The exchange r ↔ 1/r and the corner at 1 belong to each sweep from the look (and to the
+ratio of two legs); the hemisphere's unweighted directions in space do not keep them: per unit of solid angle the heat
+is r·dr·dφ/(1 + r²)^(3/2), so 1 − 1/√2 (0.293) of the directions lie within one thumb of the look and half within √3,
+while the cosine-weighted share r²/(1 + r²) keeps its half at 1. The DHV holds both hemispheres, the facings joined, four in the plane and eight in space. The Cauchy is always the
+relation, never the paint, so it is one law in one facing, two or eight. What the count of facings changes is the total,
+Ω for one, 2Ω = π for a hemisphere's two, 4Ω = 2π for four, 8Ω = 4π for eight, and with it everything a total brings: a period, a clock time, the circle held at a size. So
+where the two vantages agree they agree because the relation is one, and where the DHV is needed it is needed for the
+facings joined. In space the join is more than a count: the eight facings are joined by turns that do not commute (§8).
+
+**One point taken, one point picked.** All of this geometry is built from two acts: take any point, and from it pick
+another (Tom, R1157). The distance between them is assigned: it is the thumb, the hypotenuse, and the legs are derived
+from it, their ratios the readings (Tom, R1159, R1170). The first point is the pivot, 1/Ω, which points; the second, turned about
+it, is the trace, Ω, which walks (§9, "The two points: Ω and 1/Ω"). From those two points and one reading, the slope of the
+pointing, come the walk per pointing 1/(1 + s²) (the Cauchy), its corner and exchange, its horizon and missing mean, the
+total Ω and its joins into the semicircle, circle and sphere, and calculus's two halves (§0 walks through it in order;
+§3, "The Cauchy, by the two points"; §9). What the pick and the turn give is the stage; the paint is the world's.
+
+**A shape is a chain of pivots, with a unit circle at each** (Tom, R1387–R1390). The two points are one link, and a
+shape is many. The sweep from a pivot is the read: continuous, with a face, unmoved by scaling. It ends on the next
+pivot, and the stretch between the two is the write: it has a size, so scaling moves it, and in itself it is 1. Every
+link is told by a slope and its reciprocal, s and 1/s, with Ω only the limit; nothing multiplies the 1 by Ω and then by
+1/Ω. The picked point then becomes the point taken, and the same law of directions is set down again there: each pivot
+is the next heat and the next corner. So the unit circle is at each pivot, not round the whole shape; the one-pivot
+round is the special case. A second construction, not a step of the chain, reads a shape from one pivot inside, with
+the thumb the reach to the outline along each direction: then the shape's interior is the near field, its exterior the
+far field, and its outline the corner all the way round (R1484). This is the read–write cycle of the central hypothesis drawn as a shape, and parallax is its
+smallest case, two pivots and one link (§0, step 16; §9, "A shape is a chain of pivots"). In exact arithmetic a polygon
+of n corners is 2n − 4 fractions, unmoved by place, facing and size, and rebuilt exactly from them (CHN; several of its
+checks are identities).
+
+**An irregular shape, drawn from one standpoint and from none** (Tom, R1431). From a standpoint (the SHV) an irregular
+shape is drawn forward, one pivot at a time: the read from the pivot reached finds the next, and nothing past it has been
+read. What limits it is not the hemisphere behind but the pivots ahead. The next turn of the outline may be hidden by
+the part in front, and even in plain view a read from here has not read several pivots ahead: from one pivot every
+star-shaped outline reads alike, the reaches unread (R1331). So the chain is built link by link, the next pivot found
+only on reaching it, and it never closes exactly (a misread link a gap). From no standpoint (the DHV) the same shape is
+held whole: every vertex a position in one frame, every pivot known at once, the outline closing exactly; those
+positions are the chain completed and plotted, a synthesis of reads (R1428). The circle needs neither: one length
+turned, nothing ahead to find (R1427).
 
 **The room, without a ruler.** Stand in a corner of a room, look at each thing, and note where it is: so far round, so
 far up. You have every thing's direction and nothing's distance; a room twice as large, seen from the same corner, gives
@@ -1122,8 +1122,7 @@ It is classical geometry, with its eye above the figure seeing every side at onc
 writes; the DHV is brought in as the point of comparison, the familiar statement a read's or a write's form is
 set beside (e^(iπ) = −1 beside w(s)·w(1/s) = −1), and no result here is a result about it. The two hold one relation
 space with different facings: a read one hemisphere, two facings, faced one at a time; the DHV four or eight joined
-(Tom, R1105, R1106; the abstract, "One
-relation space, different facings"). "Dual hemispherical vantage" and "from no standpoint" say the same thing: a standpoint faces
+(Tom, R1105, R1106; above, "One relation space, different facings"). "Dual hemispherical vantage" and "from no standpoint" say the same thing: a standpoint faces
 one way, so both hemispheres at once can only be drawn. The circle held whole, the sphere and the cube, the angle and trigonometry, π and e
 are the DHV's. Whole, with π at its exact value, it is a limit. Any representation actually held, a map, a stored world,
 a table of measurements, is finite, and it is historical: a record of writes that have occurred, so it lags what it

@@ -7689,6 +7689,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1492** (5 Dec 2026; Tom: "It's own", the audit's second item as its own PR): *Reads and Writes*' Abstract cut from
+  2,768 to 663 words, its own paragraphs kept; the seven run-in passages that had grown in it ("Why the read", "Why the
+  read, deeper", "The stage is always the same", "One relation space, different facings", "One point taken, one point
+  picked", "A shape is a chain of pivots", "An irregular shape, drawn from one standpoint and from none") moved whole to
+  the head of §1, where the paper's references already placed them. Every line kept; one reference reworded. Left for a
+  later pass: those passages now sit just after §0, which walks some of the same ground.
 - **R1491** (5 Dec 2026; Tom: "Yes", to an audit of *Reads and Writes* §§1, 7, 8, 9 after #712–#718, then "It's own" for
   the Abstract's move): the audit's mechanical fixes. A reference to a §2 heading that does not exist pointed to §0 (R327);
   §9's Gaussian polar split, stated twice, folded into its later passage (with the read/count/DHV table); §7's second
