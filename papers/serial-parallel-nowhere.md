@@ -7644,6 +7644,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1476** (5 Dec 2026; Tom: "Merge, what is next", then "Yes"): LCK run 4, predictions first: G1 not killed (the order of
+  commits is not why the crowd parted), G2 killed (nor the order of arithmetic), G3 killed (a shared carrying with a free
+  order is worse), G4 killed (the parting contacts are not grazes: run 3's reading wrong). Post hoc: the cause is a bug in the
+  engine's `simulateEvents`, which asks for a ball's holes only outside the cushions' box less its reach, while the corner
+  holes' circles reach into that box (0.10 of a hole radius for a full ball, 0.47 for crowd pool's half-size balls), so a
+  ball can cross a pocket's circle without falling; the global engine misses crowd9-2's ball 4 and sinks crowd11-1's ball 29
+  0.47 s late. Patched in a copy, nothing of the 35 full-size shots changes and the global engine gives the local engine's
+  pots. The local engine, with no shared clock and a constant cap, was the one in the right. The engine fix is put to Tom.
+  `plans/lck-plan.md` run 4, `runs/lck/lck4.mjs`, `lck4-posthoc.mjs`, `lck4-holes.mjs`. Not in any paper.
 - **R1475** (5 Dec 2026; Tom: "What's next for events.  Is it helping or thesis?", then "Yes"): LCK run 3, predictions
   first. A constant cap (twice the strongest strike's speed, carried in like light's speed) in place of rule 2's bound from
   the table's total energy: M1 not killed (33 of 33 shots, pots and five orders bit for bit, no violation), and post hoc the

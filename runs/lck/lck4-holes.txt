@@ -1,0 +1,9 @@
+ball r 0.45: the box's corner for it (9.55, 4.55) lies 0.902 hole radii from the corner hole's centre
+ball r 0.225: the box's corner for it (9.775, 4.775) lies 0.530 hole radii from the corner hole's centre
+crowd9-0: pots same, a sinking moved up to 0.0697 s
+crowd9-1: pots same, a sinking moved up to 0.0108 s
+crowd9-2: pots DIFFER [[3,4],[6,4],[21,5],[28,5],[29,2],[37,2],[45,5]] → [[3,4],[4,1],[6,4],[21,5],[28,5],[29,2],[37,2],[45,5]], a sinking moved up to 0.0397 s
+crowd11-0: pots same, a sinking moved up to 0.0055 s
+crowd11-1: pots same, a sinking moved up to 0.4714 s
+crowd11-2: pots same, a sinking moved up to 0.3852 s
+41 shots: pots differ on 1, a sinking's time moved on 6

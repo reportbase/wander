@@ -1,0 +1,11 @@
+crowd9-0: base pots = d 3.0e-11; earliest pots = d 3.0e-11; earliest+sync pots = d 1.4e-10; sync×5 pots DIFF seeds false d 1.0e+0; contacts 248, square p05 0.337 p50 0.909
+crowd9-1: base pots = d 7.8e-10; earliest pots = d 7.8e-10; earliest+sync pots = d 4.9e-10; sync×5 pots = seeds false d 4.9e-2; contacts 217, square p05 0.000 p50 0.894
+crowd9-2: base pots DIFF d 1.0e+0; earliest pots DIFF d 1.0e+0; earliest+sync pots DIFF d 1.0e+0; sync×5 pots DIFF seeds false d 1.0e+0; parting contact [{"t":2.625374156896396,"sq":0.9713322011215686}]; contacts 278, square p05 0.294 p50 0.893
+crowd11-0: base pots = d 2.4e-10; earliest pots = d 2.4e-10; earliest+sync pots = d 4.9e-10; sync×5 pots = seeds false d 9.7e-3; contacts 382, square p05 0.000 p50 0.898
+crowd11-1: base pots DIFF d 2.0e-11; earliest pots DIFF d 2.0e-11; earliest+sync pots DIFF d 9.8e-11; sync×5 pots DIFF seeds false d 1.0e+0; parting contact [{"t":2.6103891271694137,"sq":0.12117943800831753}]; contacts 422, square p05 0.269 p50 0.871
+crowd11-2: base pots = d 4.8e-10; earliest pots = d 4.8e-10; earliest+sync pots = d 1.1e-9; sync×5 pots = seeds false d 1.9e-2; contacts 413, square p05 0.238 p50 0.889
+
+G1 {"crowd92PotsDiffer":true,"crowd111d":2.0237189701788338e-11}
+G2 {"potsSame":4,"maxD":1}
+G3 {"potsSame":3,"seedsBitSame":0}
+G4 {"crowd92":[{"t":2.625374156896396,"sq":0.9713322011215686}],"crowd111":[{"t":2.6103891271694137,"sq":0.12117943800831753}]}

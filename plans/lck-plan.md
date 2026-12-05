@@ -243,3 +243,74 @@ not needed. What a shared clock does still buy on a crowded table is one order f
 the same physics, with no event out of causal order, but not the same digits, and a near graze can carry the digits into a
 pot. That is a reproducibility the blueprint's one order gives, not a causality it gives. Untested: that grazes are the
 cause (a run forcing the global engine's order of arithmetic on the local one, or exact arithmetic, would show it).
+
+## Run 4: is it the order of arithmetic? (predictions written before the code)
+
+5 Dec 2026, Tom: "Merge, what is next", then "Yes" to this test. Run 3's post hoc reading: the local engine parts from the
+global one on two crowd breaks because each ball's place is carried on its own clock in pieces, an order of arithmetic the
+global engine does not use, and a near graze amplifies the difference. Two options isolate the two things the local engine
+changes, the order of commits and the order of arithmetic, on run 3's six crowd breaks (under change 1, rule 2 and the cap):
+
+- `earliest`: always commit the earliest candidate (the global engine's order of events; ties by the lowest ball), each ball
+  still carried on its own clock.
+- `sync`: after each commit, every other ball whose next event is later is carried to the commit's time, as the global
+  engine carries every ball from event to event (the arithmetic's order the global engine's; the commit order still free).
+
+And each ball-pair contact is logged with how square it is: the closing speed along the line of centres over the relative
+speed (1 head on, 0 a graze).
+
+Predictions:
+
+- **G1 (the commit order is not the cause).** With `earliest` alone, crowd9-2 still parts from `simulateEvents` in its pots
+  and crowd11-1 still differs from it by more than 10⁻¹⁵ of the table in a final place.
+- **G2 (the arithmetic is).** With `earliest` and `sync`, all six crowd breaks keep `simulateEvents`'s pots, and every final
+  place is within 10⁻¹² of the table of its place.
+- **G3 (and orders agree once it is shared).** With `sync` and a random order, all six are bit for bit the same over five
+  orders and keep the global pots. I am less sure of this one: commits out of order can still carry two balls to one time by
+  different routes.
+- **G4 (a graze).** Where run 3's local engine first parts from the global one (crowd9-2's balls 20 and 44, crowd11-1's white
+  and ball 39), the contact is a graze: closing over relative speed under 0.1.
+
+Kill: G1 if crowd9-2 keeps the global pots under `earliest` (then the order of commits mattered); G2, G3 on any break that
+parts as stated; G4 at 0.1 or more for either contact (then the amplifier is not a graze, and the reading is wrong).
+
+### Run 4 (`node runs/lck/lck.mjs run4`, output `lck4.txt`, `lck4.json`), 5 Dec 2026
+
+- **G1 not killed.** Under `earliest` crowd9-2 still parts from `simulateEvents` in its pots and crowd11-1 by 2·10⁻¹¹ of the
+  table; `earliest` gives exactly the default engine's numbers on all six. The order of commits is not the cause.
+- **G2 killed.** With `earliest` and `sync` (the global order of events and the global carrying of every ball) crowd9-2 and
+  crowd11-1 still part from the global pots. The order of arithmetic is not the cause either.
+- **G3 killed.** With `sync` and a random order, no break is bit for bit over five orders and three part from the global pots:
+  carrying balls to the times of commits made out of order makes the arithmetic depend on the order, as I half expected.
+- **G4 killed.** The contacts run 3 named as the parting point are not grazes: crowd9-2's 0.97 (nearly head on), crowd11-1's
+  0.12. Run 3's reading (a graze amplifying rounding) is wrong.
+
+### Post hoc (`lck4-posthoc.mjs`, `node runs/lck/lck.mjs run4post` and `run4post b|c|d`; `lck4-holes.mjs`)
+
+- Resolving every event within TOL of the earliest at one instant, as the global engine does (`lumpAll`), changes nothing:
+  the same two breaks part (`lck4-posthoc.txt`).
+- The global engine is not fragile there: with the balls listed reversed or shuffled it sinks the same balls in the same
+  pockets on all six (`lck4-posthoc-b.txt`).
+- Compared as sets (ball and pocket), crowd11-1's pots are the same in both engines; only the times differ, by up to 0.47 s
+  for one ball, while every final place agrees to 2·10⁻¹¹ (`lck4-posthoc-c.txt`). Run 3's contact times were no locator
+  either: the two engines log some contact times 10⁻⁷ apart where their places agree to 10⁻¹⁰.
+- **Where each engine says a ball went down** (`lck4-posthoc-d.txt`): the local engine sinks each ball as its centre reaches
+  the hole's edge (1.00 to 1.03 hole radii a frame before). The global engine sinks crowd11-1's ball 29 when the global
+  frames already had it 0.55 hole radii from the pocket's centre, and ball 36 at 0.92; in crowd9-2 it never sinks ball 4,
+  which its own frames bring to 1.004 radii and the local engine sinks.
+- **The cause is a bug in `simulateEvents`**, not the clocks: it asks for a ball's rails, noses *and holes* only when the
+  ball is outside `CUSH_BOX` less its radius and its reach, a test that holds for every rail and nose (the box is drawn so)
+  but not for the holes, whose corner circles reach inside the box. For a full ball the box's corner lies 0.90 hole radii from
+  the corner pocket's centre (a sliver of the hole inside the box); for crowd pool's half-size balls 0.53. A ball there is
+  not asked about the hole until it leaves the box's margin, and can roll across the pocket's circle without falling. The
+  tick checks holes before its box test and has no such gap. The global engine's horizon is the whole table's next event, so
+  its reach is small in a crowd and the test skips often; the local engine's horizon is the ball's own, and its larger reach
+  mostly escapes the same code.
+- **Patched in a copy** (`lck4-holes.mjs`: the hole loop out of the box test, the engine file unchanged): on the 35 full-size
+  shots of runs 1–3 nothing changes; on the six crowd breaks the global engine now sinks crowd9-2's ball 4 (the local
+  engine's pots) and moves a sinking's time on six breaks, crowd11-1's by 0.47 s, to where the local engine had it.
+
+So the crowd's partings in run 3 were the global engine's error, which the local engine, run another way, did not make. Run
+3's M2 kill stands in its letter (the engines did part) but its account is replaced: nothing found here costs the local
+engine causality or needs a shared clock. Games play crowds (past 40 balls) on the tick, which has no gap, and full-size
+balls lose at most a sliver; the engine's fix is put to Tom, not made here.

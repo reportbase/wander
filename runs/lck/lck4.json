@@ -1,0 +1,198 @@
+{
+ "breaks": [
+  {
+   "id": "crowd9-0",
+   "earliest": {
+    "potsSame": true,
+    "d": 3.0063129763391314e-11
+   },
+   "earliestSync": {
+    "potsSame": true,
+    "d": 1.3753536087790507e-10
+   },
+   "sync": {
+    "potsSame": false,
+    "seedsBitSame": false,
+    "d": 1
+   },
+   "base": {
+    "potsSame": true,
+    "d": 3.0063129763391314e-11
+   },
+   "ms": 47419,
+   "squareQuantiles": {
+    "n": 248,
+    "p05": 0.33738678669662037,
+    "p50": 0.9093231171561666
+   }
+  },
+  {
+   "id": "crowd9-1",
+   "earliest": {
+    "potsSame": true,
+    "d": 7.806566559853678e-10
+   },
+   "earliestSync": {
+    "potsSame": true,
+    "d": 4.85888485002306e-10
+   },
+   "sync": {
+    "potsSame": true,
+    "seedsBitSame": false,
+    "d": 0.04937616929204687
+   },
+   "base": {
+    "potsSame": true,
+    "d": 7.806566559853678e-10
+   },
+   "ms": 52050,
+   "squareQuantiles": {
+    "n": 217,
+    "p05": 3.1583654014672257e-7,
+    "p50": 0.8942979381259377
+   }
+  },
+  {
+   "id": "crowd9-2",
+   "earliest": {
+    "potsSame": false,
+    "d": 1
+   },
+   "earliestSync": {
+    "potsSame": false,
+    "d": 1
+   },
+   "sync": {
+    "potsSame": false,
+    "seedsBitSame": false,
+    "d": 1
+   },
+   "base": {
+    "potsSame": false,
+    "d": 1
+   },
+   "ms": 67358,
+   "graze": [
+    {
+     "t": 2.625374156896396,
+     "sq": 0.9713322011215686
+    }
+   ],
+   "squareQuantiles": {
+    "n": 278,
+    "p05": 0.29367022054449227,
+    "p50": 0.8926253485088803
+   }
+  },
+  {
+   "id": "crowd11-0",
+   "earliest": {
+    "potsSame": true,
+    "d": 2.429350054455881e-10
+   },
+   "earliestSync": {
+    "potsSame": true,
+    "d": 4.889121107964911e-10
+   },
+   "sync": {
+    "potsSame": true,
+    "seedsBitSame": false,
+    "d": 0.009692114762848768
+   },
+   "base": {
+    "potsSame": true,
+    "d": 2.429350054455881e-10
+   },
+   "ms": 104777,
+   "squareQuantiles": {
+    "n": 382,
+    "p05": 0.00014709151003398162,
+    "p50": 0.8981320693763011
+   }
+  },
+  {
+   "id": "crowd11-1",
+   "earliest": {
+    "potsSame": false,
+    "d": 2.0237189701788338e-11
+   },
+   "earliestSync": {
+    "potsSame": false,
+    "d": 9.774780984628251e-11
+   },
+   "sync": {
+    "potsSame": false,
+    "seedsBitSame": false,
+    "d": 1
+   },
+   "base": {
+    "potsSame": false,
+    "d": 2.0237189701788338e-11
+   },
+   "ms": 142096,
+   "graze": [
+    {
+     "t": 2.6103891271694137,
+     "sq": 0.12117943800831753
+    }
+   ],
+   "squareQuantiles": {
+    "n": 422,
+    "p05": 0.26944321573854313,
+    "p50": 0.8707427781965122
+   }
+  },
+  {
+   "id": "crowd11-2",
+   "earliest": {
+    "potsSame": true,
+    "d": 4.781052886926318e-10
+   },
+   "earliestSync": {
+    "potsSame": true,
+    "d": 1.0993964738581496e-9
+   },
+   "sync": {
+    "potsSame": true,
+    "seedsBitSame": false,
+    "d": 0.019128496359126855
+   },
+   "base": {
+    "potsSame": true,
+    "d": 4.781052886926318e-10
+   },
+   "ms": 126570,
+   "squareQuantiles": {
+    "n": 413,
+    "p05": 0.23835176473197175,
+    "p50": 0.8894127155788304
+   }
+  }
+ ],
+ "G1": {
+  "crowd92PotsDiffer": true,
+  "crowd111d": 2.0237189701788338e-11
+ },
+ "G2": {
+  "potsSame": 4,
+  "maxD": 1
+ },
+ "G3": {
+  "potsSame": 3,
+  "seedsBitSame": 0
+ },
+ "G4": {
+  "crowd92": [
+   {
+    "t": 2.625374156896396,
+    "sq": 0.9713322011215686
+   }
+  ],
+  "crowd111": [
+   {
+    "t": 2.6103891271694137,
+    "sq": 0.12117943800831753
+   }
+  ]
+ }
+}
