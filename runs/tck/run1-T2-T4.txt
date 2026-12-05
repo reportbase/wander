@@ -1,0 +1,14 @@
+T2, the tick (1-sigma measured anomalous periapsis rates):
+Mercury, INPOP10a (0.4 +- 0.6 mas/cy): P = 87.9691 d, e = 0.20563, C(e) = -1.8069; sigma per orbit 7.006e-12 rad -> h/P <= 3.134e-07, h <= 2.38 s
+Mercury, INPOP15a (0.0 +- 2.1 mas/cy): P = 87.9691 d, e = 0.20563, C(e) = -1.8069; sigma per orbit 2.452e-11 rad -> h/P <= 5.863e-07, h <= 4.46 s
+Double pulsar, k_obs/k_GR = 1.000015(26): P = 0.102252 d, e = 0.0877775, C(e) = -1.6106; sigma per orbit 2.147e-09 rad -> h/P <= 5.811e-06, h <= 0.0513 s
+T2: Mercury h/P < 1e-4 and h > 1 s, double pulsar h < 1 s -> not killed
+
+T3, T4: late takes, the Sun and an inner planet (c, v orbital speed; Delta a/a = 2 Delta L/L):
+measured envelope |da/dt|/a <= 1.34e-12 per year (dAU/dt ~ 15-20 m/cy, the largest reported)
+  Mercury     naive 2.74e-09/yr (0.158 km/yr)  aimed 2.28e-17/yr   naive/bound 2.0e+03  aimed/bound 1.7e-05
+  Venus       naive 1.17e-08/yr (1.26 km/yr)  aimed 5.31e-17/yr   naive/bound 8.7e+03  aimed/bound 4.0e-05
+  Earth+Moon  naive 7.59e-09/yr (1.14 km/yr)  aimed 2.50e-17/yr   naive/bound 5.7e+03  aimed/bound 1.9e-05
+  Mars        naive 3.46e-10/yr (0.079 km/yr)  aimed 7.45e-19/yr   naive/bound 2.6e+02  aimed/bound 5.6e-07
+T3 (the plan's letter, Earth): naive/bound 5.7e+03 (need >= 1e3) -> not killed; least over the four planets 2.6e+02 (Mars), every one above 1
+T4: largest aimed/bound 4.0e-05 (need < 1) -> not killed

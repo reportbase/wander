@@ -71,3 +71,41 @@ aberration in the cycle's terms; their point here is only which way of taking th
 orbits leave standing. No new physics is claimed (R1229).
 
 ## Runs
+
+### Run 1 (5 Dec 2026; `runs/tck/tck1.py` → `run1-T1.txt`, `runs/tck/tck2.py` → `run1-T2-T4.txt`)
+
+**Sources** (read after the plan was committed; not committed):
+- Mercury: the supplementary perihelion rates from INPOP10a (Fienga et al. 2011), 0.4 ± 0.6 mas/cy, and INPOP15a
+  (Fienga et al. 2016), 0.0 ± 2.1 mas/cy, as tabulated in Iorio, arXiv:1612.03783 Table 1 (sha256 4a40d17b…397c).
+  Per century, not per year: my rough number in T2 was a hundred times too loose.
+- Double pulsar: Kramer et al. 2021, *Phys. Rev. X* 11, 041050 (arXiv:2112.06795, sha256 9d1b5b4d…c6a4):
+  ω̇ = 16.899323(13)° a year, P_b = 0.10225156248 d, e = 0.0877775, and the s–Ṗ_b–k test, k_obs/k_GR = 1.000015(26):
+  any extra periastron advance is under 2.6·10⁻⁵ of ω̇ (1σ), with the masses fixed by the other parameters.
+- Semimajor axes: the largest reported secular change of the astronomical unit, dAU/dt ≈ 15 ± 4 m/cy (Krasinsky and
+  Brumberg 2004) to about 20 m/cy (Pitjeva and Standish), itself disputed, taken as an envelope: |ȧ|/a ≤ 1.3·10⁻¹² a
+  year for the inner planets. A dedicated Mars-ranging bound would be tighter; none was looked up.
+
+**Verdicts:**
+- **T1 not killed in substance, killed in one clause by my bound.** C(e) < 0 at all nine e from 0.05 to 0.9: the
+  periapsis regresses. C(0.5) = −3.954, 0.9% from −3.92. The scaling per halving of h is 3.987–3.999 for e ≤ 0.617,
+  3.967 at 0.7 (within 2%), but 3.83 at e = 0.9 even at P/1600 → P/3200: the clause fails there. My bound: at high e the
+  step should be measured against the periapsis passage, about (1 − e)^(3/2)·P, not P. C(e): −1.583 (0.05), −1.611
+  (0.088), −1.807 (0.2056), −2.131 (0.3), −3.954 (0.5), −13.26 (0.7), about −270 (0.9). Post hoc, unchecked: C(e) → −π/2 as
+  e → 0 (1.583 at 0.05).
+- **T2 not killed.** The tick, from each 1σ rate:
+  - Mercury (INPOP10a): h/P ≤ 3.1·10⁻⁷, h ≤ 2.4 s (INPOP15a: 5.9·10⁻⁷, 4.5 s);
+  - double pulsar: h/P ≤ 5.8·10⁻⁶, h ≤ 0.051 s.
+  As a share of the orbit Mercury binds best; in seconds the double pulsar does.
+- **T3 not killed.** Late takes from the partner's retarded place drive the semimajor axis out by 1.1 km a year for Earth,
+  5.7·10³ times the envelope (Venus 8.7·10³, Mercury 2.0·10³, Mars 2.6·10²). Scored first over all four planets by my
+  code; the plan's letter is Earth, rescored before this record, the all-planet number kept beside it.
+- **T4 not killed.** Takes aimed where the partner is carried to (RWC L3) drift 10⁻¹⁷ a year or less, at most 4·10⁻⁵ of the
+  envelope. The mass scaling (4μ/M) is my guess from RWC's equal masses.
+
+**What stands.** Measured orbits leave the take–write cycle two conditions. Its tick, if it has one, is under
+3·10⁻⁷ of Mercury's orbit and under a twentieth of a second in the double pulsar: well below anything a leapfrog
+integrator is run at, and no trace of it is seen. Its takes cannot be of where the partner was: Laplace's argument,
+restated, excludes that by two to four orders of magnitude; takes aimed at where the partner is carried, as GR's
+aberration and velocity terms combine to give, pass by four to six orders. Neither condition is evidence for the
+hypothesis, and neither finds a tick; they say what form it must take to stand. Classical throughout: the leapfrog's
+precession, Laplace (1805), and the known cancellation (Carlip 2000) in other words.
