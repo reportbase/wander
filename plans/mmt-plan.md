@@ -147,3 +147,27 @@ values (a uniform K-subset of all values so far, drawn by reservoir sampling as 
 If M2 and M3 hold, the corrected line is: a fixed memory carries the mean exactly in any order; a median it carries
 either narrowing only on a stream that holds still (a tracker like P²), or in any order but only to a floor set by the
 memory (a reservoir, which needs its own random draws).
+
+### Run 2: results (5 Dec)
+
+`runs/mmt/mmt2.py`, output `runs/mmt/run2.txt` and `mmt2-out.json`, fifteen seconds. Errors are root-mean-square over 50
+seeds against the record's own median (or mean).
+
+- **M1, not killed.** The running mean matched the record's mean to 1.4·10⁻¹⁶ (iid) and at most 8.4·10⁻¹⁴ (ascending), in
+  the stream's spread.
+- **M2, killed in its letter by two clauses; its kill condition not met, the substance holding.** On the iid stream P²'s
+  error fell from 0.058 at N = 10² to 1.06·10⁻⁴ at 10⁶, slope −0.69: it narrowed faster than N^(−½), outside my
+  ±0.1 band (it tracks the record's own median, which is itself an N^(−½) estimate, so the two errors partly cancel; my
+  band was the population's rate, the wrong one). On the drift its error fell to 0.0023 at 10⁴ and then grew, to 0.042 at
+  10⁶ (slope +0.63 from 10⁴), under my 0.05 floor. On the blocks it rose to 0.181 at 10⁶ (+0.93), on the ascending stream
+  stayed near 0.1 throughout (0.061 to 0.114). On no stream that did not hold still did P² narrow (the kill was slope
+  −0.4 or steeper; the steepest was +0.055).
+- **M3, not killed.** The reservoir's error over the K-sample median's expected error (1/(2f√K), f the record's density at
+  its median) was 1.03, 1.14, 0.78 and 0.90 at N = 10⁶ on the four streams, and no stream narrowed past 10⁴. Its error
+  grows with N on the three that do not hold still only because their records spread out (on the blocks 0.45, expected
+  0.58).
+- The first checkpoint (N = 10², under K) is left out of the verdicts: the reservoir then holds every value.
+
+**The corrected line**, now in *Reads and Writes*' "Start here" and §1 and in essay 37: a fixed memory carries the mean
+exactly, in two numbers and in any order; a median it carries only approximately, narrowing with the count (P²) only while
+the stream holds still, or in any order (a reservoir, with its own random draws) only to a floor set by the memory.

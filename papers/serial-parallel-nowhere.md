@@ -7667,6 +7667,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   killed (the mean-absolute AGC unsettled under a Cauchy amplitude, slope −0.08; the log detector −0.50). Case 4 killed by
   my set-up: a phase is a closed circle, no open horizon, and the mixer's sin e bounds the tail (ratio 1.12, not 2). The
   paper's sentence not yet changed; put to Tom.
+- **R1479** (5 Dec 2026; Tom: "Yes", to testing run 1's candidate line and rewriting the sentence): MMT run 2, predictions
+  first. M1 not killed (the running mean the record's to 10⁻¹³ in every order). M2 killed in its letter by two clauses (P²
+  on iid narrowing faster than my band, slope −0.69; on a drift its error 0.042, under my 0.05) but not by its kill: on a
+  drift, two blocks and a sorted stream P² stopped narrowing (slopes +0.63, +0.93, +0.06 from 10⁴). M3 not killed (a
+  reservoir of 256 at its K-sample floor in every order, 0.78–1.14 of expected). *Reads and Writes* "Start here" now says
+  a fixed memory carries the mean exactly in any order, a median only approximately: narrowing only while the stream holds
+  still (P²), or in any order to a floor set by the memory (a reservoir); §1's "not yet run" and essay 37 brought to it.
 - **R1475** (5 Dec 2026; Tom: "What's next for events.  Is it helping or thesis?", then "Yes"): LCK run 3, predictions
   first. A constant cap (twice the strongest strike's speed, carried in like light's speed) in place of rule 2's bound from
   the table's total energy: M1 not killed (33 of 33 shots, pots and five orders bit for bit, no violation), and post hoc the

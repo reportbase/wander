@@ -52,14 +52,17 @@ paint's median, the median direction of what arrives, is computed, by holding th
 of writes is always a record of what has happened (R1049), and the least it can carry forward is a running mean, a sum and
 a count; an exact median of a history needs more, information about how the whole past is spread (Munro and Paterson). The
 two axes interlock: the present alone does not force a median (amounts held at one moment can be averaged with no history,
-as gravity's take at a place is, §7); the present facing an open horizon does. A compressed history of writes can carry
-only a mean, and that mean narrows as writes accumulate only for amounts with a finite first moment; for slopes running to
-a horizon it never settles. And the present is not bound to the past: a read writes nothing and never carried the history,
+as gravity's take at a place is, §7); the present facing an open horizon does. A compressed history of writes carries its
+mean exactly, in two numbers and whatever the order the writes came in, and that mean narrows as writes accumulate only
+for amounts with a finite first moment; for slopes running to a horizon it never settles. A median it carries only
+approximately: a tracker of five numbers (P², Jain and Chlamtac 1985) narrows as the count grows only while the stream
+holds still, and a reservoir of K values holds it in any order but only to a floor set by K (MMT runs 1–2). And the
+present is not bound to the past: a read writes nothing and never carried the history,
 so a write made from the present read can depart from the average, and the record changes only if a write changes it. The
 record is a resource, not a command. So the two are partners, not competitors (R1442). Read the other way round, this is
 the cycle the next section states as the paper's central hypothesis: a read holds the present, leaves a write, writes
 accumulate into a record, and the next read meets them as paint. Worked out in §1, "Why the read, deeper: the present and
-the past" and "DHV is the mean; SHV is the median"; told as an essay in essay 37; a test planned in `plans/mmt-plan.md`.
+the past" and "DHV is the mean; SHV is the median"; told as an essay in essay 37; tested in `plans/mmt-plan.md` (MMT runs 1–2).
 The lighthouse is a picture of the two statistics, not evidence for the hypothesis; the principles are the two vantages'
 characteristic ones, not formulas every system computes.
 
@@ -189,9 +192,12 @@ the other cannot, and the read–write cycle needs both (R1104's "competes" with
 R1229). *Read* and *write* stay geometric and operational words: nothing responds, chooses or is aware (R1065, R1346);
 "select" is the read's pick (R1319), and the response is the write. These are the two vantages' characteristic
 principles, not formulas every system computes; the aim is explanatory compression, not universal uniformity, and many
-signals acting together are a reason to investigate, not evidence for any distribution. Its test, not yet run: from a
+signals acting together are a reason to investigate, not evidence for any distribution. Its test (MMT, `plans/mmt-plan.md`): from a
 process's structure (acting on what is present, or on an accumulated record), predict beforehand whether it behaves
-median-like or mean-like, then compare.
+median-like or mean-like, then compare. Run 1 held the present-facing-a-horizon half (a running mean on a Cauchy ratio
+never narrows, the median does; an averaging gain control never settles under a heavy-tailed amplitude, a log detector
+does) and killed the claim that a compressed record carries only a mean; run 2 sorted what a fixed memory does carry, as
+stated in "Start here".
 
 **The stage is always the same.** The Cauchy relation space is the same for every shape. Whatever is met, a wall, a
 row of trees, a moon, a room or nothing at all, and at whatever size or distance, the read's directions are laid by one
@@ -4202,6 +4208,8 @@ The mountain walk's two corners and paces: `plans/breath-note.md` §5. The strid
 - Hölder, O. (1889). Ueber einen Mittelwerthssatz. *Göttinger Nachrichten*, 38–47.
 - IAU (2015). Resolution B2, on recommended zero points for the absolute and apparent bolometric magnitude scales
   (the parsec as 648000/π au). XXIXth General Assembly, Honolulu.
+- Jain, R. and Chlamtac, I. (1985). The P² algorithm for dynamic calculation of quantiles and histograms without storing
+  observations. *Communications of the ACM* 28(10), 1076–1085.
 - Jaynes, E. T. (1968). Prior probabilities. *IEEE Transactions on Systems Science and Cybernetics* 4(3), 227–241.
 - Jaynes, E. T. (1973). The well-posed problem. *Foundations of Physics* 3, 477–492.
 - Kakutani, S. (1944). Two-dimensional Brownian motion and harmonic functions. *Proceedings of the Imperial Academy

@@ -980,6 +980,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   case 1's EMA clause false in substance (scale 1 whatever τ); case 2 killed (P², five numbers, tracks the median at N^(−½):
   "a compressed history can carry only a mean" in *Reads and Writes* is wrong as stated, not yet changed); case 4 killed by
   my set-up (a wrapped phase has no open horizon). Case 2 takes about twelve minutes (numba).
+  Run 2 (`runs/mmt/mmt2.py`, R1479; Tom: "Yes"): on a drift, two blocks and a sorted stream P² stops narrowing, a
+  reservoir holds its K floor in any order, the mean exact in any order; *Reads and Writes*' "Start here", §1 and essay 37
+  now say a fixed memory carries the mean exactly in any order and a median only approximately (M2 killed in its letter by
+  my bands, not by its kill).
   R1461 (4 Dec; Gemini's critique, Tom: "yes"): "Start here" on the lighthouse; the stage's median had, the paint's computed; a
   compressed history carries only a mean, narrowing only for a finite first moment; the present facing an open horizon holds
   a median. MMT planned (`plans/mmt-plan.md`). **Say "finite first moment", never "bounded", for when a mean settles.**
