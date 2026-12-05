@@ -93,3 +93,13 @@ only the sorting: κ the one extra write, the floor the square of the exchange's
 material through n and κ alone; the leading law holds to 5% up to κ = 0.1 and fails at metal-like losses. As with CNB's β,
 one ratio of two writes moves the best point off the corner. Classical in substance (the pseudo-Brewster angle); the two
 closed forms (n² − 2)/(2n) and (n² + 1)/n² were found after the run and not looked up. Stage 2, measured data, not yet run.
+
+### Note (5 Dec 2026, after run 1): prior work, searched once
+
+A fresh agent's search (five web searches, snippets mostly; Azzam's full texts returned 403) did not find either closed
+coefficient, (n² − 1)/(2n²) for the floor or (n² − 2)/(2n) for the slope's shift, nor the sign change at n = √2, nor
+the slope product's (n² + 1)/n². Seen: Azzam 1983 (JOSA 73, 959; the exact minimum condition), Kim and Vedam 1986 (JOSA
+A; the exact pseudo-Brewster angle), Humphreys-Owen 1961 (an exact analysis), arXiv:1904.10075 (opened; a k² correction
+for a film on an absorbing substrate, its coefficient the film's). Unread and likely to settle it: Azzam's
+dielectric–conductor approximations, Azzam and Bashara, Lekner's *Theory of Reflection*. So the two coefficients are
+"found after the run, not found in print in one shallow search", not new.
