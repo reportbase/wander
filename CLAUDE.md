@@ -1096,6 +1096,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   geometric mean; Kepler kept exact by its own clock (log-Hamiltonian) and drifting under a naive one; a subdivided
   Cauchy keeping its jumps; Haar on turns the 3D Cauchy, a loop of least turns its solid angle (6/17). H4, L3 killed by
   my bounds, G3 by my test (the 3D family not closed, `clk1-posthoc-g3.py`). Not in any paper yet.
+  TCK (`plans/tck-plan.md` + `runs/tck/`, 5 Dec; SPN R1503; Tom: "Go"): the take–write tick bounded by measured orbits,
+  predictions before data. The cycle's periapsis regresses C(e)·(2πh/P)² an orbit; Mercury (INPOP10a, 0.6 mas/cy) gives
+  h/P ≤ 3.1·10⁻⁷ (2.4 s), the double pulsar h ≤ 0.051 s; takes from the retarded place excluded (Earth 5.7·10³ over the
+  envelope), aimed takes pass. T1's scaling clause killed at e = 0.9 by my bound. Bounds, classical. Not in any paper.
   ABR (`plans/abr-plan.md` + `runs/abr/abr.py`, 5 Dec; SPN R1490; Tom: "Yes"): Brewster on an absorbing material n + ik,
   stage 1 exact, nothing killed: t₁t₂ = 1 broken at first order in κ = k/n (coefficient (n² + 1)/n²), R_p's floor its
   square, ((n² − 1)/(2n²))²κ², the pseudo-Brewster slope moved (n² − 2)/(2n)·κ². Stage 2 (runs 2–3, `runs/abr/abr2.py`, `abr3.py`; SPN R1501; Tom:

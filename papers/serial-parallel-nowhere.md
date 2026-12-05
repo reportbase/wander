@@ -7689,6 +7689,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1503** (5 Dec 2026; Tom: "Go", to TCK): the central hypothesis's handle, a bound on the tick, from measured orbits
+  (`plans/tck-plan.md`, `runs/tck/`), predictions before data. The take–write cycle's periapsis regresses by
+  C(e)·(2πh/P)² an orbit (C(0.2056) = −1.81, C(0.5) = −3.95; T1's scaling clause killed at e = 0.9 by my bound).
+  INPOP10a's 0.6 mas/cy for Mercury gives h/P ≤ 3.1·10⁻⁷ (h ≤ 2.4 s); the double pulsar's k_obs/k_GR = 1.000015(26)
+  gives h ≤ 0.051 s. Takes from the partner's retarded place drive Earth's orbit out 5.7·10³ times the measured envelope
+  (Laplace, restated); takes aimed where the partner is carried pass by 10⁴. Nothing killed in substance. Bounds, not a
+  finding; classical. Not in any paper.
 - **R1502** (5 Dec 2026; Tom: "Does this help or thesis", then "Yes, fix it and merge"): R1501's "the depth also holds
   the film's d/λ, a length against the light's", read in the plan as a write against κ a read, corrected: d/λ is a ratio
   of two lengths, unmoved by scaling the world (as CNB's β), and so is κ. The place depends on n and κ alone, the depth
