@@ -7689,6 +7689,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1495** (5 Dec 2026; Tom: "Proceed", the review's last structural item): *Reads and Writes* §7's "Gravity, one"
+  regrouped from two bold passages and eleven italic ones into five headed parts: "A write's own heat: the pull"; "One
+  stage, even from a point" (the old "Even from a point", "One stage" and "One stage, from one length turned"); "Cauchy,
+  then the inverse square, then gravity" (with "One premise" in its gravity step and "What follows by summing" after
+  it); "A write takes in, with no face" (R1345 and R1286 together); "The take–write cycle" (R1314, R1316–R1318). The
+  cycle moved last. Repeats cut (3,336 → 3,016 words); every number, run code and plan path kept, every R tag kept at
+  least once; the two names cited from elsewhere ("A write's own heat: the pull", "Cauchy, then the inverse square,
+  then gravity") kept as headings. No claim changed.
 - **R1494** (5 Dec 2026; Tom: "D1–D7 first", the review's structural item): *Reads and Writes*' definitions D1–D7 moved
   whole to the head of §1, where the paper's own note ("The definitions come first and are numbered") says they are;
   they had sat mid-§1 after the Cauchy-averaging passage. Every line kept (a sorted-line diff shows one change: D3's
