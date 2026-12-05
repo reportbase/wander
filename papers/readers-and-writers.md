@@ -706,6 +706,9 @@ R1229); what changes is what each form needs. Rows where nothing reduces are kep
 | a disc's light | the inverse square over a source, 4π the sphere's | one share 1/(1 + s²); E(s) + E(1/s) = πL, half at d = a (ISX) | the total πL |
 | two lines apart | the bound a function of every parameter and the channels' laying | one distance, cosh d = 1 + |z₁ − z₂|²/(2γ₁γ₂), with counted noise (SEP, R1281) | the width ratio under even channels: the number line's chart |
 | turns in a program | float sines and cosines, drifting (2.9·10⁻¹³ at 10⁵) | rational half-slopes, exact return (ALG, TWK) | digits growing with the turns |
+| the thin lens | 1/u + 1/v = 1/f, lengths in a unit | from the focal points, Newton's x·x′ = f² is s·(1/s) = 1, m = −1/s, the corner u = v = 2f; from the lens, f/u + f/v = 1 is h + v = 1, pool's contact (BLS) | f, the unit the readings are told against |
+| Brewster | tan θ_B = n, through angles and Fresnel's functions of them | r_p = 0 exactly when the incident and refracted slopes multiply to 1; the amplitude r_s = (1 − n²)/(1 + n²) = h² − v² of [1 : n] = Re w(n) (BLS) | a general refraction: the slope t₁/√(n² + (n² − 1)t₁²) is rational only where the root is |
+| the Smith chart | Γ = (Z − Z₀)/(Z + Z₀), a line rotating Γ by 2βℓ | the Cayley map of w(s): a line is tangent addition on the reactance, a quarter-wave the exchange z ↦ 1/z, Γ ↦ −Γ (BLS) | Z₀, the unit carried in |
 | **nothing reduces** | the Gaussian (e and π both its content); Kepler's time to a point; the circle's area; Basel's π²/6; generic chaos | a pair's direction only (the Cauchy, R816); the orbit's shape rational, its time not (ORB); no constant-stretch chart (CXB) | the completion is the result |
 
 **Exact** where each row's run says so; the rows and the sorting **a reading**. The pattern the table shows: what the
@@ -2101,6 +2104,18 @@ pair is scaled together. A pendulum and a Kepler orbit make the bounce's move in
 alone and T·√(GM/a³) = 2π, so a counted period gives the length or the axis once g or GM is carried in.
 **Checked** (RWX, `plans/rwx-plan.md`, each case computed from its own physics, nothing killed); the formulas classical,
 the sorting a reading, and not blind (a case chosen by someone else could need a fourth kind).
+
+Three more classical cases are the same exchange (BLS). A thin lens, counted from its focal points in focal lengths, puts
+object and image at s and 1/s (Newton's x·x′ = f²), life size at the corner u = v = 2f, where the separation is least;
+counted from the lens, f/u + f/v = 1 is the sum h + v = 1, the pool table's contact (§1). At Brewster's incidence the
+p-reflection vanishes exactly when the incident and refracted slopes multiply to 1, at the rational slope tan θ_B = n; the
+refracted slope is t₁/√(n² + (n² − 1)t₁²), and at t₁ = n the radicand is n⁴, so the root that a general refraction needs
+falls away. The s-wave's amplitude there, r_s = (1 − n²)/(1 + n²), is h² − v² of the direction [1 : n], the real part of
+w(n), §9's "whole content of the −1" (its power R_s the square). At normal incidence the amplitude r₀ = (1 − n)/(1 + n) is
+−Γ(n) on the Smith chart, n ↦ 1/n flips its sign and leaves R₀ unchanged, and the transmittance 1 − R₀ = 4n/(1 + n)² is
+the best point above. The chart itself is the Cayley map of w(s): a lossless line is tangent addition on the reactance, a
+quarter-wave line the exchange z ↦ 1/z, Γ ↦ −Γ, and Z₀ the unit carried in. **Exact** (fractions, no angle, no π); the
+formulas classical, the sorting a reading; the record in `papers/reads-and-writes-runs.md`, §7.
 
 **Gravity on the stage, in one account.** What the runs add up to, said once; the record, run by run, is kept in
 `papers/reads-and-writes-runs.md`, §1. Every number here is classical and every one was checked exactly; what is put together is the sorting.
