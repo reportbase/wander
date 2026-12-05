@@ -74,3 +74,34 @@ Through break9 in order, then hung on break10: a ball rolling along the line tan
 rounding, was read as closing (2·P·Q < 0 by about 10⁻¹⁹) while `meet` found it not approaching and changed nothing, so the
 same touch was committed without end. The global engine uses the same test but happened not to meet this graze. Fixed: a
 touch now counts as closing only above 10⁻¹² √(GR), a tolerance of the top. Predictions unchanged for run 1c.
+
+### Run 1c (`runs/lck/lck.mjs`, output `lck-run1c.txt`, `lck-out.json`), 5 Dec 2026: L1, L3, L5 not killed; L2, L4 killed
+
+33 shots kept (jump and massé left out: the ball leaves the cloth). Each line of the output gives the pots of the global
+engine (G), the global engine with its aim moved by 2⁻⁵⁰ (P), the local engine (L) and the naive one, the largest final
+difference as a share of the table, and the commits against the global engine's events.
+
+- **L1 not killed.** The local engine pots the same balls in the same pockets as the global engine on 33 of 33 shots, as
+  does the perturbed global engine. Median final difference 6.8·10⁻¹⁵ of the table against the perturbed engine's
+  5.0·10⁻¹⁴: the local engine sits closer to the global than a rounding of the aim does. Its largest differences are on
+  breaks with a pair chattering (break9 1.7·10⁻⁴, break11 2.3·10⁻⁵, break6 1.8·10⁻⁵), pots still the same.
+- **L2 killed** on one shot of 33. Over five random orders, 32 shots are the same bit for bit; break6 is not: 160 contacts
+  alike, then the touch of balls 4 and 12 falls 2·10⁻⁷ later in four orders out of five, final places 5·10⁻¹¹ of the table
+  apart, the pots the same. Balls 4 and 12 chatter there (the local engine commits 601 events where the global engine takes
+  1,039). My reasoning that no number depends on the order is wrong somewhere; the cause is not found. Post hoc
+  (`runs/lck/lck-b6.mjs`): the five orders give 599–601 commits.
+- **L3 not killed.** Without the reach check, 20 of 21 breaks end with balls overlapping (up to 1.4 R); the naive engine
+  pots as the global does on 16 of 33 shots, against 33 for the perturbed. My violation count (an event before a
+  participant's own clock) never fired: the naive engine breaks causality by passing balls through each other, not by
+  going back in time.
+- **L4 killed.** The median share of the other balls in reach is 0.93 on the breaks (0.93 over all). As I doubted: V, the
+  bound from the strike's whole energy, makes the reach the whole table for most of a break, so the rule consults nearly
+  every ball. A local reach needs a bound on speed that is itself local (each ball's own energy, or the speed of what can
+  reach it), not one number for the table.
+- **L5 not killed.** At four times the top, 33 of 33 the same bit for bit (final places ÷ 4, pots).
+
+So the table does not need one clock: each ball keeping its own time, committing an event when nothing in reach is
+earlier, plays the same games as the global least root, to rounding, and plays them alike at every scale. It does need a
+shared bound on speed, and with the strike's energy as that bound the reach is the table: no clock is shared, but nearly
+every ball is still consulted. The order of commits is free in all but one shot, where a chattering pair let it move a
+contact by 2·10⁻⁷.

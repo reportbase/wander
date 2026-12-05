@@ -918,6 +918,12 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  LCK (`plans/lck-plan.md` + `runs/lck/lck.mjs`, 5 Dec; SPN R1472; Tom: "Yes"): the event engine with no table-wide clock,
+  predictions first. A clock a ball, an event committed when nothing in reach (one bound on speed from the strike's energy) is
+  earlier, in random order: the same pots as the global least root on 33 of 33 shots, nearer it than a 2⁻⁵⁰ turn of the aim
+  (L1), bit for bit at four times the top (L5); without the reach check 20 of 21 breaks end overlapped (L3). L2 killed on one
+  shot (break6, a chattering pair; cause not found), L4 killed (0.93 of the balls in reach: the shared bound is the whole
+  table). Runs 1 and 1b stopped by my code. Not in any paper. Run with `node runs/lck/lck.mjs` (about 15 minutes).
   R1471 (5 Dec; Tom: "Flip it"): events on by default in `pool-engine.js` (`EVENTS = true`) and on `play-trick.html` (the
   button's remembered choice still wins); games carries the engine verbatim, so its games play by events once copied.
   R1470 (4 Dec; Tom: "continue"): EVT run 4, massé's and the break's reference shots found again (23.15° at power 28; 3.25° at
