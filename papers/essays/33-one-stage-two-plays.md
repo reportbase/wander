@@ -3,9 +3,9 @@
 *The thirty-third of a series of essays on what can be known from where one stands. Draft, 24 November 2026; brought up
 to FCL's twelfth run on 25 November, and to ORB's orbit (§13) the same day; on 25 November too, bodies, motion and light's delay (§14, GDI, MVM, LDL, ACC and COS,
 `plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`, `plans/cos-plan.md`), and one premise for light and gravity (§15, CLM, LGS, LNS, `plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`); on 26 November, a read laid over a pull and a rock let go (§16, CRC, `plans/crc-plan.md`, `runs/crc/`). It writes up these tests and three earlier ones: GRV (`plans/grv-plan.md`, `runs/grv/`), the twelve runs
-of FCL (`plans/fcl-plan.md`, `runs/fcl/`) and ORB runs 2–8 (`plans/orb-plan.md`, `runs/orb/`). On 30 November §19 gained the stage's order, the Cauchy, then the inverse square, then gravity (ISD, `plans/isd-plan.md`, `runs/isd/`, R1343, R1344), and a write's read in all directions (R1345). Every run but one had its predictions committed before it ran (the exception,
+of FCL (`plans/fcl-plan.md`, `runs/fcl/`) and ORB runs 2–8 (`plans/orb-plan.md`, `runs/orb/`). On 30 November §19 gained the stage's order, the Cauchy, then the inverse square, then gravity (ISD, `plans/isd-plan.md`, `runs/isd/`, R1343, R1344), and a write's take in all directions (R1345, R1435). Every run but one had its predictions committed before it ran (the exception,
 on measured data, is said in §11), and the kills are gathered in §17. Every number below is from those runs. It began as
-exploration and ends on one ruling (§18): a place with no facing is not a look (since R1318 a faceless read, R1418). The pull is never
+exploration and ends on one ruling (§18): a place with no facing is not a look (since R1318 a faceless read, R1418; since R1435 a take). The pull is never
 called a look, and nothing here is new physics. The mathematics is classical throughout and is named where it is used; the sorting is the series' own,
 and is marked as a reading.*
 
@@ -614,13 +614,13 @@ is general relativity's and was not tested.
 It does not say that the pull is a look. The series keeps that word for a standpoint facing one way, taking the first
 thing on each line, with no amount. A pull has none of those three. What the runs show is narrower: the weight over
 directions is shared. (Since 29 November a pull is counted a read, but never a look: a read whose face is its place
-rather than a direction, R1318, R1319; §19.)
+rather than a direction, R1318, R1319; §19. Since R1435 it is named a take, not a read.)
 
 It does not say that anything in the world takes a pull with a facing. The faced take is a definition, made to test
 one sentence.
 
 The question it started from, whether a place with no facing is a second way to read, is settled by a ruling made after
-the runs (24 November): it is not a read, narrowed since (R1318, R1418) to not a look, a faceless read. A look is one facing, continuous, unmoved by scaling, and carries no amount. A
+the runs (24 November): it is not a read, narrowed since (R1318, R1418) to not a look, a faceless read, and since R1435 named for what it is, a take. A look is one facing, continuous, unmoved by scaling, and carries no amount. A
 pull has no facing, is a sum, moves with scaling, and carries an amount. What the two share is the stage. The sixth run
 gives the exact sense in which no facing is all facings at once: each facing taken with its direction attached, and
 each joined to its opposite by subtracting.
@@ -635,7 +635,7 @@ more writes."). A plumb line read the pull at its place and hung, and the hangin
 and no one can tell from it which way the reading faced. Writes are what later reads stand on and take in, and those
 reads write again. Read, write, read: the faced and the faceless in turn. And never a write first (R1317; Tom: "You can't write, without
 first having read."): every write was a read once. Whether the cycle has a first read is open. Tom's next step, "gravity is just this read write read write at the limit",
-was checked exactly (RWC): each body reads its pull, moves a step, reads again. Every finite cycle keeps momentum and
+was checked exactly (RWC): each body takes its pull, moves a step, takes again (a take, R1435). Every finite cycle keeps momentum and
 angular momentum exactly; only its energy and its orbit's closing are short, by the step squared, and the closed ellipse
 is the limit (R1318). The cycle is also a way of synthesis, building a shape (the orbit) from reads kept as writes, and
 closing it only in the limit (R1348). Read-then-write and write-then-read are one cycle seen a read apart, so from inside it no first
@@ -676,13 +676,13 @@ like a baseline. Gravity, like light, is the inverse square carrying an amount, 
 step is given, not derived: the geometry places gravity and does not explain it. Ease of derivation persuades; it is not
 evidence.
 
-And a write reads in all directions (R1345; Tom, 30 November: "A write has no face, so it reads in all directions."). A
-write has no face, so its read takes every direction at its place and adds them up, keeping only totals. That is a sum,
+And a write takes in every direction at its place (R1345, R1435; Tom, 30 November: "A write has no face, so it reads in all directions."). A
+write has no face, so it takes in every direction at its place and adds them up, keeping only totals. That is a sum,
 not a synthesis, and not the dual vantage. What it keeps and what it loses can be said exactly. Counted by plain solid
 angle, a disc of angular radius α takes (1 − cos α)/2 of the sky, which far off still falls as (a/d)²/4: the inverse
 square survives with no face. What is lost is the corner. The exchange and the half at one thumb need a face's cosine
-weight, so the falloff belongs to every read and the corner only to one that faces. The plumb line is that again: it
-reads its place in all directions and shows only the sum, down.
+weight, so the falloff belongs to every read and every take, and the corner only to a read, which faces. The plumb line is that again: it
+takes in its place in all directions and shows only the sum, down.
 
 The heat and the paint come apart. Tom, 25 November: "classical does not distinguish the payload from the heat. We show
 that gravity is separate from the heat". The classical formula does have two factors, a weight over directions and the
@@ -762,4 +762,4 @@ front. That is why it can show which way is down.
   findings in the read write papers and essays for later confirmations."
 - `plans/isd-plan.md`, `runs/isd/` (run 1, nothing killed). Tom, 30 November: "The basline might me cauchy actually";
   "So cauchy then inverse square law then gravity"; "A write has no face, so it reads in all directions."
-- SPN rulings cited: R890, R967, R1173, R1174–R1178, R1180–R1183, R1197–R1202, R1318, R1319, R1343–R1345.
+- SPN rulings cited: R890, R967, R1173, R1174–R1178, R1180–R1183, R1197–R1202, R1318, R1319, R1343–R1345, R1435.

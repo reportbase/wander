@@ -249,7 +249,7 @@ needs no list once places change with time.
 So interaction alone is not where a read from T stops. A law in T is: where there is one, the read needs no list; where
 there is none, the state to keep spreads to everything that has touched, and each thing has to carry its own. On the page
 that state would be a stored list; in the world there is no list, only the things, each carrying its own state, which the
-read meets as paint (R950, R951). The state each thing carries is its own write, made from its own read of what reaches it (R1065). A stone reads differently from an observer, with no look to turn and nothing kept (R1088). And no state is written without a read before it: each write is some read recorded, faceless once written, there for the next read to focus within (R1316, R1317, R1319). Classical geometry agrees with the read wherever both apply, since they share the
+read meets as paint (R950, R951). The state each thing carries is its own write, made from its own read of what reaches it (R1065). A stone takes in differently from an observer, with no look to turn and nothing kept: a take, not a read (R1088, R1435). And no state is written without a read or a take before it: each write is some read or take recorded, faceless once written, there for the next read to focus within (R1316, R1317, R1319). Classical geometry agrees with the read wherever both apply, since they share the
 geometry; the runs matched it to the digit. The dual hemispherical vantage is the idealization that holds the whole at once, from no
 standpoint; a read always has one.
 

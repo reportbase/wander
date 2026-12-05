@@ -205,8 +205,8 @@ The two columns hold one relation space with different facings (R1105, R1106). A
 all of h to all of v, with the same heat, corner and exchange in every facing. The left column stays within one facing,
 and so stays in fractions. The right column is a total over facings joined: the clock time a step stands for is its
 share of Ω, one facing's total; an oscillator's period is four facings, 2π/ω; Kepler's period is the whole turn, and his
-time to a point a part of it. One hemisphere is two facings, facing V and facing away from V (the near reading s and
-the far reading 1/s); a read holds one hemisphere and faces one at a time, and the dual vantage holds both, four facings.
+time to a point a part of it. One hemisphere is two facings, two quarter turns side by side, each with two halves, facing V and facing away from V
+(the near reading s and the far reading 1/s), meeting at its corner; a read holds one hemisphere, and the dual vantage holds both, four facings.
 The Cauchy is the relation, not the paint, so it is the same law in one facing, two or four; only the total changes. And it is
 the same for every shape (R1107): the curve differentiated, the orbit, the oscillator's path change the paint, never the
 stage the steps are taken on.
