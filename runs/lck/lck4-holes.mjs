@@ -3,7 +3,9 @@
 // test), and every shot of runs 1–3 flown both ways. Run as: node runs/lck/lck4-holes.mjs
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
-const src = readFileSync('pool-engine.js', 'utf8');
+import { execSync } from 'node:child_process';
+// the engine as it stood before the fix (Dec 5, R1477: the hole loop is now out of the box test in pool-engine.js itself)
+const src = execSync('git show 7129217:pool-engine.js', { encoding: 'utf8', maxBuffer: 1 << 26 });
 const A = '\n                for (let k = 0; k < HOLES.length; k++) {\n                    const hl = HOLES[k], P = [X[0] - hl.c[0], X[1] - hl.c[1]];';
 if (src.split(A).length !== 2) throw new Error('hole loop not found once');
 const patched = src.replace(A, '\n            }\n            {' + A);

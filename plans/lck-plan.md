@@ -314,3 +314,7 @@ So the crowd's partings in run 3 were the global engine's error, which the local
 3's M2 kill stands in its letter (the engines did part) but its account is replaced: nothing found here costs the local
 engine causality or needs a shared clock. Games play crowds (past 40 balls) on the tick, which has no gap, and full-size
 balls lose at most a sliver; the engine's fix is put to Tom, not made here.
+
+**Fixed (5 Dec, SPN R1477; Tom: "Yes fix it and merge").** The hole loop in `simulateEvents` now runs for every moving
+ball, outside the box test. The fifteen challenges solve as before on both integrators and `scaleTest(4, refShots())` is
+bit for bit on both. `lck4-holes.mjs` reads the engine as it stood before the fix (`git show 7129217:pool-engine.js`).
