@@ -7644,6 +7644,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1474** (5 Dec 2026; Tom: "I never want games in wander"): a game goes in the games repo, never in wander.
+  `play-chain.html` (R1472's domino chains) removed from wander; the older gameplay sketches stand until Tom rules.
 - **R1473** (5 Dec 2026; Tom: "Proceed"): LCK run 2. Break6's orders part where contacts at one instant inside a cluster of
   touching balls were committed as separate events (a push crosses a ball at once; run 1's premise of disjoint events was
   wrong there). Joining one instant's events through touching balls, and a local reach (each ball's path exact to its own

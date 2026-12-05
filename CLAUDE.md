@@ -9,6 +9,9 @@ Claude Code: changes go on a branch, as a PR, and the owner merges. Merging to
 ## Files
 Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13 Oct things may load from outside (Tom:
 "things can be loaded from outside"): Google Fonts, and three.js from the jsDelivr CDN for `sphere-cube.html`:
+**No games in wander** (5 Dec 2026, Tom: "I never want games in wander"): a new game goes in the games repo
+(`reportbase/games`), never here. Domino chains (`play-chain.html`, built here the same day) was taken out; the older
+`play-*.html` gameplay sketches predate the rule and stay until Tom says otherwise.
 - `world.js`: **Wander's world, shared by both pages**: the constants, the solids,
   the systems and their ticks (`tickSystem`), the signals' speed and arrival
   pieces, the readout's distance step, and the reading functions the live readout
@@ -3164,18 +3167,6 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   localStorage); a strip at the side to pull down and let go (power by the pull; let go near the top and nothing is
   shot); controls a finger can hit on touch screens. Hooks `heard`, `sound`, `playing`, `grip` (a number, or null for the
   fit).
-  Not in the flying page.
-- `play-chain.html`: **domino chains** (5 Dec 2026; Tom: "What kind of games could we create that could use lots of balls", then
-  "Domino chains."). A gameplay sketch on `pool-engine.js` (the event integrator): one shot must set off every ball, the gold
-  (ball 1) into the ringed pocket, no red (16+) touched; some chain balls locked, the rest dragged from a tray below the table.
-  The preview shows the white to its first ball only (`?see=all` the whole chain). A level is made from the pocket backwards
-  (`gen`: the gold on a line into a corner, each ball before it a cut of up to 35° back along the cut's line from its ghost
-  ball, of 40 places the one with most room to the rails; narrower cuts and shorter gaps for longer chains), then played by
-  the engine with the white's aim searched about the chain's line; kept only if a shot wins, so every level is solvable. A
-  chain of 7 is about what the 44 × 22 ball table holds; past level 9 harder by more to place and more reds. Seeded by the
-  level (a seed that fails gives way to the next, `variant`); a level made is kept in localStorage (`wander.chain.L<n>`) and
-  checked by its own solution on loading. Levels 1–20 made and solved; the slowest took 22 s to make.
-  `?level=&see=all&a=&p=`; hook `window.__chain` (`level`, `gen`, `place`, `solve`, `check`, `trial`, `shoot`, `state`).
   Not in the flying page.
 - `play-marbles.html`: **a bowl of marbles** (12 Oct 2026, Tom: "a huge collection of marbles, say 500? would this be
   helpful?", then "both", a physics test and a game). A gameplay sketch, standalone, and MRB part 2's engine (`MARBLES`,
