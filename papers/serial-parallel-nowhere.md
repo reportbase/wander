@@ -7695,6 +7695,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   picked", "A shape is a chain of pivots", "An irregular shape, drawn from one standpoint and from none") moved whole to
   the head of §1, where the paper's references already placed them. Every line kept; one reference reworded. Left for a
   later pass: those passages now sit just after §0, which walks some of the same ground.
+- **R1491** (5 Dec 2026; Tom: "Yes", to an audit of *Reads and Writes* §§1, 7, 8, 9 after #712–#718, then "It's own" for
+  the Abstract's move): the audit's mechanical fixes. A reference to a §2 heading that does not exist pointed to §0 (R327);
+  §9's Gaussian polar split, stated twice, folded into its later passage (with the read/count/DHV table); §7's second
+  pointer to the runs file cut; ruling history taken out of §1 (the take's former name) and §9 (the angle account withdrawn
+  by R1043, R1032's placing and the "bar", R1110, R1153), current rules with bare tags; "blueprint" down to R1096's one use.
+  Found and left for its own PR: the Abstract holds seven §1 passages (2,768 words), two references to §1 landing in it.
+  ABR's prior-art note: the coefficients not found in print in one shallow search.
 - **R1490** (5 Dec 2026; Tom: "Yes", to the absorbing-material Brewster test, framed as CNB's β's twin): **ABR**
   (`plans/abr-plan.md` + `runs/abr/abr.py`), stage 1 exact, nothing killed. With index n + ik the exchange t₁t₂ = 1 breaks at
   first order in κ = k/n (|t₁t₂ − 1| ≈ (n² + 1)/n²·κ), the p-reflection's floor is its square, R_p,min ≈

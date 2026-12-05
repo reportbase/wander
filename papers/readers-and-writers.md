@@ -756,8 +756,7 @@ a membrane's potential and its spike, a stream from a tap and the drop that pinc
   standpoint at one moment. *Reading*, the act, is anything continuous and unmoved by scaling had with nothing kept.
   Two looks held together at once, with nothing kept
   between them, are still reading (D3), though they are two reads and not one; closing a circle, with its π and 2π, is a join of several (D7), and a join is not a read. The read defined here is the faced read, the look: one
-  hemisphere, a facing, no amount. A place with no facing takes in every direction summed: a *take* (R1435; R1318
-  and R1345 called it a faceless read): a pull, or any write at its place, every direction, an amount, a sum. A take is not
+  hemisphere, a facing, no amount. A place with no facing takes in every direction summed: a *take* (R1435): a pull, or any write at its place, every direction, an amount, a sum. A take is not
   a read: it holds both hemispheres, carries an amount, is a sum and moves under scaling, failing every test that
   defines a read here. "A read" in this paper always means the look.
 - **D3. A distance in thumbs**, called a parallax extent, or *extent*, in this paper, is a gap across: d/H, or one
@@ -854,8 +853,8 @@ computed, with no time in it. It can still be taken apart into intermediate step
 another, or (1 + iθ/n)ⁿ step by step (§9), and that is how a law is understood and checked. The steps are the DHV's
 account of the law, a journey told afterwards; they are not the law, and the law does not wait on them. That the law
 stands in for memory is a **reading**; what is free is the relation, never the value of Ω or e.
-Since R1332 (Tom: "A geometric law is a synthesis"): a law holds every case at once, where a read holds one look, so a
-law is a synthesis across reads; a read instantiates one member of it and never holds it. So "needs no memory" means no
+A law holds every case at once, where a read holds one look, so a
+law is a synthesis across reads (R1332); a read instantiates one member of it and never holds it. So "needs no memory" means no
 memory of the steps taken, not no holder: a law, stated, is held, in an equation, on paper or in memory (§9, "One thumb,
 one facing, and synthesis"). Free stays free: no computation, no time, but a holding.
 
@@ -946,7 +945,7 @@ world arrived pre-indexed: as a description of what a read holds, a category err
 held whole, θ is correct, and nothing here judges its use there (R335, R364, R1442). "Passed first" in this paper means
 order, not time (Tom, R1457: "the fan"): a read is every direction at once (§0, R648), and a direction exists only as a
 place in the continuous ordered fan anchored at home, with everything between it and home, never as a slot detached from
-them; a stop makes a new home (§2, "Sweeping from zero"; R327, R841), and a count of steps is a write. Written with
+them; a stop makes a new home (§0; R327, R841), and a count of steps is a write. Written with
 arctangents the geometry looks like a table looked up; written in slopes composed by (s + a)/(1 − sa) it is the fan with
 its order in view. Tom (R1458): "actors sweep, they don't index. if your pivot is anchored, your sweep creates an irregular
 pologyon. if your sweep is not achored, your sweep has a new pivot." Whatever has a standpoint (and everything reads, R1065) engages the
@@ -2574,11 +2573,6 @@ outside is no shorter than Gauss's law. Each part is in print (Newton's Proposit
 the thin lens, the Einstein–Infeld–Hoffmann equation); setting them on one stage beside the read was not found in the
 searches made (`plans/fcl-literature.md`, CLM's). A second measured site for the depth rule (FCL runs 13–14, DEN) is in the runs file, §1; S2's orbit (KPL) in §11.
 
-**Gravity on the stage: the record, run by run** is kept in `papers/reads-and-writes-runs.md`, §1: what the Cauchy
-gives as ways to think about gravity, where a pull keeps the read's law and where it differs, the corners an amount
-owns, and the items once left open for later sessions, all since answered or tried. The account above is the place to
-start.
-
 **A single vantage and the DHV, side by side.** A read is a single hemispherical vantage; the DHV is the dual,
 drawn from no standpoint. Where the DHV is what is wanted, the list above says so: what acts out of view with no law
 in time, whose state has to be stepped whether anyone looks; more than one standpoint, which must agree on something that
@@ -3101,14 +3095,6 @@ heat gathered to the horizon is (1/2i)·ln w with w reaching −1, the arc Ω; c
 read's where roots are the DHV's: w = (h + iv)² = (h² − v²) + 2i·hv is rational in s and h + iv is not, the doubling
 and the halving of §1; h² − v² and 2hv are the double slit's predictability and visibility (§11), |w| = 1 their bound met.
 
-The Gaussian shows the same split from the DHV's side. In polar form (1/2π)·e^(−r²/2) dx dy =
-(dθ/2π)·(e^(−r²/2) r dr): the uniform turn, whose slope is the Cauchy, times a law for the length, an amount, the payload.
-Two independent zero-mean Gaussian amounts of one spread, divided, give the standard Cauchy; of spreads in a ratio c, a
-Cauchy of scale c. Dividing by the thumb integrates the length away, taking e with it and leaving Ω. So the Cauchy is a
-law of directions, a heat made a probability only when it is closed, on the DHV, and the Gaussian a law of amounts. The Gaussian
-says nothing about facing either: it is entirely a distribution of the dual hemispherical vantage (Tom, R1036).
-**Classical**; the read's forms checked by hand; the assignment is a reading.
-
 **Facing V and facing away from V.** The facing is neither walking nor reading: does one face V, or face away from V
 (Tom, R1032)? Facing V is the near reading s = v/h, V in terms of H; facing away from V is the far reading 1/s = h/v,
 H in terms of V (Tom, R1043). Both stand on H over one quarter turn, never a half (essay 26 §7). Facing V and facing
@@ -3117,8 +3103,7 @@ discrete value of 1 thumb (Tom, R1033, R1042); the −1 is the landing points', 
 s = 1/s = 1, the one reading that is that value itself. The exchange swaps the two, and the heat below the corner equals
 the heat above it (§6). The DHV has no standpoint and faces neither way, and its number is the same 1. Ω and 1/Ω are
 limits at the horizon: the heat's total ∫₀^∞ ds/(1 + s²) = Ω, approached by a count, and the thumb's mean share 1/Ω,
-values held by no SHV or count. An earlier account in angles, two sweeps pivoting at a circle's centre and on it, is
-withdrawn (R1043).
+values held by no SHV or count (R1043).
 
 **The two points: Ω and 1/Ω.** Where the two limits sit has a plain picture (Tom, R1110). Take a point and pick
 another one thumb off (§0), and turn the picked point one quarter turn about the first. The sweep has one face, not two.
@@ -3130,10 +3115,8 @@ those are its words, and describing the SHV in them is the trap (Tom, R1110). Th
 pivot, one walking and one pointing. Multiplied, the two give 1, with no facing, the same 1 as near times far. So the
 two points are not just a length of 1: each has a meaning (Tom: "It's not just a bar of 1."). The pivot travels
 nothing, so 1/Ω there is not a distance; it is the thumb measured against its trace, 1 over Ω, held at the pivot (a
-reading). Ω × 1/Ω = 1 is arithmetic; what is new is where the two numbers sit. This places Ω and 1/Ω on the two points,
-where R1032 had placed them on the facings; the facings stay the near and far readings, s and 1/s, and an earlier picture
-with the trace at the middle of the length is withdrawn (R1110). The paper said "a bar" for the two points until R1153
-(Tom: "I don't think it's a bar, it's two points.").
+reading). Ω × 1/Ω = 1 is arithmetic; what is new is where the two numbers sit: on the two points (R1110, R1153),
+while the facings stay the near and far readings, s and 1/s.
 
 **Which is the read and which the write.** It is tempting to give the two ends to the two acts, the write Ω and the
 read 1/Ω (Tom asked it so, R1322). They do not sort that way. Both ends belong to the read: a read has a face (R1316),
@@ -3483,7 +3466,7 @@ read cannot see and a moved pivot reveals: from one pivot every star-shaped outl
 for every star-shaped perturbation, the reaches carrying it, R1331), and only a moved pivot, its move the scale (R1426),
 tells them apart. From a standpoint every shape but the circle is built pivot by pivot, the pivots ahead unread (R1431),
 and closes only if every link is read right, a misread a gap (CHN, RWC's precession, the relay's sums). The DHV draws any
-polygon as a blueprint does: every vertex a position in one frame, x and y as amounts from a shared origin, held at once
+polygon as positions: every vertex a position in one frame, x and y as amounts from a shared origin, held at once
 and joined in order, a lumpy outline as easily as an even one, closing exactly (the edges summing to zero, the exterior
 turns to one whole turn). Its regularity is the frame, not the sides. Those positions no standpoint reads (steps, never
 positions, R842); they are the SHV's chain, read, move, read round the outline, laid down in one frame: a traverse
@@ -3758,11 +3741,16 @@ sorting this section began with:
 A square root is not a limit as Ω is: it is exact as a length made in one step from two lengths, so it is the DHV's
 and not only the DHV's.
 
-The Gaussian, the law of amounts (above), shows where its π and its e each come from. In polar form it is a turn times a
+The Gaussian, the law of amounts (R799), shows where its π and its e each come from. In polar form it is a turn times a
 length, (1/2π)·e^(−r²/2) dx dy = (dθ/2π) × (e^(−r²/2)·r dr). The turn's part carries all the π: the 2π is the circle
 whole, Ω of relations in four facings, and an amount, having both signs, needs all four. The length's part carries
 the e and totals a plain 1, ∫₀^∞ e^(−r²/2)·r dr = 1, with no π in it. So the Gaussian's π is the circle's and nothing
-else; the same split is why the square of ∫ e^(−x²) dx is π, a full turn 2π times a half.
+else; the same split is why the square of ∫ e^(−x²) dx is π, a full turn 2π times a half. Two independent zero-mean
+Gaussian amounts of one spread, divided, give the standard Cauchy; of spreads in a ratio c, a Cauchy of scale c:
+dividing by the thumb integrates the length away, taking e with it and leaving Ω. So the Cauchy is a law of directions,
+a heat made a probability only when it is closed, on the DHV, and the Gaussian a law of amounts, which says nothing
+about facing: it is entirely a distribution of the DHV (R1036). **Classical**; the read's forms checked by hand; the
+assignment is a reading.
 
 | who | what it holds of the Gaussian |
 |---|---|
