@@ -1090,6 +1090,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1489 (Tom: "run the §7 folding pass"): §7 compressed, no new claim, no result dropped; the read / gravity's take / DHV
   split has one home, the table "A read, gravity's take and the DHV" (was "Two densities" and "Not the DHV, and only a
   density"). **For new writing in §7: point to that table, don't re-argue the split; no history of superseded wording.**
+  ABR (`plans/abr-plan.md` + `runs/abr/abr.py`, 5 Dec; SPN R1490; Tom: "Yes"): Brewster on an absorbing material n + ik,
+  stage 1 exact, nothing killed: t₁t₂ = 1 broken at first order in κ = k/n (coefficient (n² + 1)/n²), R_p's floor its
+  square, ((n² − 1)/(2n²))²κ², the pseudo-Brewster slope moved (n² − 2)/(2n)·κ². Stage 2 (measured data) not run. Not in any paper.
   COA (`plans/coa-plan.md` + `runs/coa/`, 3 Dec; SPN R1434; Tom: "1 2 then 5"): R1427/R1431 on sixteen Natural Earth
   islands at three scales (data not committed, sha256s in the plan). D1, D2 not killed (one pivot sees less of a finer coast,
   more pivots to see it); D3 killed by my band (place/see 3.24, not 1.3–2.5); D4 not killed in its letter, degenerate at

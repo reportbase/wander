@@ -70,3 +70,26 @@ loss. The closed leading form above was derived here and not looked up first; it
 only the sorting: κ the one extra write, the floor the square of the exchange's breaking.
 
 ## Runs
+
+### Run 1 (5 Dec 2026; `runs/abr/abr.py`, output `runs/abr/run1.txt`, stage 1, exact and 50 digits): nothing killed
+
+- **A1 not killed.** r_p written in t₁ = tan θ, n and κ has no angle in it (sympy).
+- **A2 not killed.** n² has imaginary part 2κn², so tan²θ = n² has no real solution for κ > 0; R_p,min > 0 at all 24
+  (n, κ).
+- **A3 not killed.** R_p,min over ((n² − 1)/(2n²))²·κ² departs from 1 by 5·10⁻⁸, 1·10⁻⁸, 2·10⁻⁹ and 3·10⁻⁹ at κ = 10⁻⁴
+  (n = 1.5, 2, 3.5, 4), falling as κ², faster than the plan required.
+- **A4 not killed.** (tan θ_pB − n)/κ² tends to 0.08333, 0.5, 1.46429 and 1.75. Post hoc these are (n² − 2)/(2n) to every
+  digit printed: the angle of least R_p moves outward for n > √2 and would move inward below it.
+- **A5 not killed.** R_p,min/R_s over ((n² + 1)/(2n²))²·κ² tends to 1 at every n.
+- **A6 not killed.** |t₁t₂ − 1|/κ tends to 1.44444, 1.25, 1.08163 and 1.0625: post hoc (n² + 1)/n². With A3 this gives, to
+  leading order, |r_p,min| = ½·|r_s(θ_B)|·|t₁t₂ − 1|, since (n² − 1)/(n² + 1) is the lossless r_s at Brewster (BLS): the
+  floor is half the s-amplitude times the exchange's breaking.
+- **A7 not killed.** The leading law is within 4.9% for κ ≤ 0.1 at all four n (worst 1.048 at n = 1.5), and off by 72%,
+  4%, 23% and 25% at κ = 1: more than 10% at three of four n.
+
+**What stands.** On an absorbing material the exchange t₁·t₂ = 1 is broken at first order in κ = k/n, with coefficient
+(n² + 1)/n², and the p-reflection's floor is its square: R_p,min ≈ ((n² − 1)/(2n²))²κ², equivalently |r_p,min| ≈
+½·|r_s|·|t₁t₂ − 1|. The angle moves only at second order, by (n² − 2)/(2n)·κ² in the slope. All of it depends on the
+material through n and κ alone; the leading law holds to 5% up to κ = 0.1 and fails at metal-like losses. As with CNB's β,
+one ratio of two writes moves the best point off the corner. Classical in substance (the pseudo-Brewster angle); the two
+closed forms (n² − 2)/(2n) and (n² + 1)/n² were found after the run and not looked up. Stage 2, measured data, not yet run.
