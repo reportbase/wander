@@ -139,7 +139,8 @@ and stops. Never a half turn.
 - **Facing away from V**, the same relation reads as H in terms of V: the far reading 1/s.
 
 Opposite facings, opposite readings, and no angle in either: each is a fraction. That is all "continuous" turns out to
-mean here, the distance a facing sweeps, and there are only two facings to have it.
+mean here, the distance a facing sweeps, and there are only two ways to have it: the two halves of one facing, a quarter
+turn, meeting at its corner.
 
 **On the face of it, absurd.** Now look at what has just been said. The Ω sweep is every possible relation of H to V.
 Each one of them ought to have a single value, whatever it is. Each has two. A relation reads s or it reads 1/s, and
@@ -195,14 +196,14 @@ beyond it, every tower of ratios ending on the thumb, with no circle, no angle a
 any amount. And every relation of H to V has two values, s or 1/s, chosen only by the way you happened to face. A complete geometry, from one vantage, facing one direction, with one thumb, of a V you will never
 know.
 
-**The two facings multiply to 1.** Here is the way out, and it is the thing everyone forgets. The two values were never
-rivals. They are the one relation read from its two facings, and multiplied together they give 1: s × 1/s = 1, at every
+**The two halves of the facing multiply to 1.** Here is the way out, and it is the thing everyone forgets. The two values were never
+rivals. They are the one relation read from the two halves of its one facing, and multiplied together they give 1: s × 1/s = 1, at every
 point of the turn. They are not two values of the same thing; they are the two faces of one value, and that value is 1. In a single hemispherical vantage, 1 is one thumb: thumb = 1. So
-the two facings multiply back to the very thing the geometry was made with, the one thumb held out, and nothing else.
+the two halves multiply back to the very thing the geometry was made with, the one thumb held out, and nothing else.
 Face V and face away from V at the same time, and there is no facing left: what remains is the non-facing, discrete
-value of 1 thumb. At the corner the two facings read the same, s = 1/s = 1: there the one reading is that value
+value of 1 thumb. At the corner the two halves meet and read the same, s = 1/s = 1: there the one reading is that value
 itself.
-The absurdity was in taking either facing alone. The demo `faces.html` runs both readings along the thumb's quarter
+The absurdity was in taking either half alone. The demo `faces.html` runs both readings along the thumb's quarter
 turn, s and 1/s, and keeps their product, 1 at every point of the turn.
 
 **One point taken, one point picked.** There is a plainer way to see where Ω and 1/Ω live, and it starts from less
@@ -347,7 +348,8 @@ from (R1431).
 
 The framing of this section is Tom's (SPN R1017, R1018, R1020–R1024, R1026, R1027, R1028, R1029, R1030, R1031, R1110, R1112, R1114), the wording mine. Older wordings in the series
 that give a facing "a half turn" (R233, R450, `facing.html`'s facing turning to 180°) predate it and are to be
-brought to it. Since R1043 the two facings are the near and far readings, s and 1/s; since R1110 Ω and 1/Ω sit at
+brought to it. Since R1043 the two facings are the near and far readings, s and 1/s, and since R1435 they are the two halves of one
+facing, a quarter turn; since R1110 Ω and 1/Ω sit at
 the two points, the trace and the pivot, and not on the facings; since R1153 and R1157 the two points are one taken and
 one picked from it, not a bar, and since R1170 the pick sets the thumb as the hypotenuse (R1161's thumb on a leg withdrawn).
 

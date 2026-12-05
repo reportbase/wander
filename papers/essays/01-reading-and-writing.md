@@ -113,11 +113,11 @@ others and writes its own contact at h + v = 1 (pool played from inside, `pool.h
 A read has a face and a write has lost it (R1316). A read is focused: it reads something, the place where the look
 falls, never everything and never nothing (R1319). A write records that read, and once written it has lost its face and
 joins every other write, faceless, in one pool; the next read focuses within that pool and writes again. There is no
-write without a read before it (R1317): a stone's size, a stride, a mark are each some read recorded. So reading and
+write without a read or a take before it (R1317, R1435): a stone's size, a stride, a mark are each some read or take recorded. So reading and
 writing run as a cycle, read, write, read, and *Reads and Writes* takes that cycle as its central hypothesis, that it
 may be the engine of reality: a hypothesis, stated with what stands behind it and what would make it fail, never a
-result. Gravity is the cycle's one worked case: a read (each body taking the pull of the others' writes at its own
-place) and a write (each moving by what it read), stepped in turn, keep momentum and angular momentum exactly at every
+result. Gravity is the cycle's one worked case: a take (each body taking the pull of the others' writes at its own
+place; a take, not a read, R1435) and a write (each moving by what it took), stepped in turn, keep momentum and angular momentum exactly at every
 step, and Newton's motion is their limit as the step shrinks (RWC, exact; essay 33 §19).
 
 Among acts the two properties are one. A thing that is discrete has a boundary, so it has a size, so scaling moves it;

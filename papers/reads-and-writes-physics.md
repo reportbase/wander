@@ -39,7 +39,9 @@ what one pivot cannot see and a moved pivot reveals, the DHV holding any shape w
 plotted traverse does; and the read–write cycle collapses to one read on the stage (the relay) and does not close in
 the play (RWC). Since R1433 (R1431 carried in) §1.1 adds that from a standpoint the shape is drawn forward, its
 limit the stations ahead, not the hemisphere behind, and the rolled frame of a room swept is said as holonomy, the
-classical laws of eye movement taken out (R1426).*
+classical laws of eye movement taken out (R1426). Since R1435 a pull, or any place with no facing that sums every
+direction, is a take, not a read (the name "faceless read" withdrawn), there is no write without a read or a take, and
+a facing is a quarter turn whose two halves are s and 1/s.*
 
 ## Abstract
 
@@ -65,7 +67,7 @@ rotation left by two boosts joined, Thomas and Wigner's, is inferred from three 
 joining, never to one boost: a map between the looks, not an extent. A line's Lorentzian is the heat of a phase's turn, and its width and the decay time it
 answers to are one quantity read two ways. The quasar dipole's expected size is 2β from directions plus a payload term
 read from the catalogue, the payload carrying 60–70% of it. Interference's visibility is bounded by 2hv, the two paths'
-shares, at most 1 at their corner. A pull stands on the stage a look lays (the Cauchy through a plane) and is not a look (a faceless read):
+shares, at most 1 at their corner. A pull stands on the stage a look lays (the Cauchy through a plane) and is not a look (a take):
 its directions give places and ratios, its mass an amount, and a mass speeding up pulls toward a place seven times as
 far along its acceleration as the look points. Each case is checked on published data or in exact arithmetic, with its prediction
 written before its run, and the cases where the sort failed are kept.
@@ -593,8 +595,8 @@ precision; it is not this paper's to test. What the sort says is where it lives.
   and light the inverse square carrying an amount (R1343, R1344; §6.4).
 - **A faceless take keeps the falloff and loses the corner.** Counted by plain solid angle with no face, a disc of angular
   radius α takes (1 − cos α)/2 of the sky, still (a/d)²/4 far off: the inverse square survives, the exchange and the half
-  at one radius do not. The falloff belongs to every read, the corner to a face; a write, having no face, reads its place
-  in all directions this way, as a sum (R1345).
+  at one radius do not. The falloff belongs to every read and every take, the corner to a face; a write, having no face, takes in its place
+  in all directions this way, as a sum (R1345, R1435).
 - **1/d² needs distance; counts by flux are a read.** Scale every length by k with the paint fixed, and every solid angle,
   irradiance and flux is unchanged. So 1/d² compares standpoints with the source's size held fixed, and needs d as a
   ratio at least, an extent, from two standpoints a baseline apart or a kind carried in (a standard candle), and as an
@@ -638,7 +640,7 @@ play is write geometry: a plumb line, a bent ray or a gradiometer is a body whos
 bookkeeping comes last (names, units, amounts carried in, which body a mass is said to belong to), and it is the layer a
 measured reading most often gets wrong with every number right (DEN: the site's mass named the tunnel's). The DHV is
 neither: a synthesis of single-vantage reads, after them and from them, with nothing to do with write geometry. A read has a face; the world keeps it only as a write, which has lost the face
-it was read with, and writes, read again from new standpoints, give more writes (R1316). There is no write without a read first (R1317). Gravity is that cycle at its limit (R1318, RWC): each finite read-then-
+it was read with, and writes, read again from new standpoints, give more writes (R1316). There is no write without a read or a take first (R1317, R1435). Gravity is that cycle at its limit (R1318, RWC): each finite read-then-
 write cycle (Hamiltonian splitting) keeps momentum and angular momentum exactly at every step; the energy's band and the
 orbit's precession shrink as the step squared, and Newton's closed ellipse is the limit's. [exact: RWC] *Reads and
 Writes* takes the cycle as its central hypothesis (R1320): what happens in the world is focused reads and faceless
@@ -650,7 +652,7 @@ The stage is the Cauchy, from one length turned, and a pull at its place meets i
 even over directions from a point lays the stage where it is met (R1343). In order of what each adds: the stage; the
 inverse square, its height in three dimensions (ISD, §6.1); gravity, the inverse square carrying a mass, a premise the
 geometry does not supply (CLM's equivalence), with light beside it carrying a luminosity (R1344). A pull is the
-faceless case: a write reads its place in all directions, sums them and keeps totals, so it keeps the inverse square and
+faceless case, a take: a write takes in its place in all directions, sums them and keeps totals, so it keeps the inverse square and
 not the corner (R1345). And RWC's orbit is a synthesis in the sense of R1346: reads kept as writes build the ellipse,
 closed only in the limit (R1348). No new physics; ease of derivation persuades and is not evidence.
 
@@ -659,7 +661,7 @@ pull at a place is a fixed weight over directions times the matter met along eac
 weight is the Cauchy, the law a look lays on the same plane: a point mass d off a plane pulls through it as the
 two-dimensional Cauchy of scale d, half within √3 heights of the foot, and above a sheet the pull is 2πG times the
 sheet's Cauchy-weighted density, a ripple fading as e^(−kh). The connection is a shared stage, not a mechanism, and a pull
-is not a look, a read with no face (R1318, R1418): it has no facing, takes both hemispheres, sums its directions and carries an amount; given a facing for a
+is not a look; it is a take (R1435; R1318 and R1418 called it a faceless read): it has no facing, takes both hemispheres, sums its directions and carries an amount; given a facing for a
 moment, its two halves subtract to the pull along the facing where a look's two halves add to all there is. A read has a
 cosine weight of its own with no amount, the projected solid angle D of what it meets; a pull is D's integral with each
 direction weighed by its column, for a ball G·ρ·(4R/3)·D at every distance outside, for a cube not (Newton's shell
@@ -957,7 +959,7 @@ square root. In three dimensions whether two balls touch is still one sum on the
 - **A flight, many writes.** A cannonball in a vacuum is all read (shape set by the launch slope alone; g gives only
   size); with quadratic drag the shape depends only on β = v₀²/(g·L), a ratio of two amounts (to 10⁻¹¹), the best slope
   below the corner (≈ 1 − 0.2100·β small). A real flight is written by many things at once (air, wind with height, spin);
-  the ball reads too, differently (no look, no aim, nothing kept; possibly each source's share of its sky times its
+  the ball takes in too, differently (a take: no look, no aim, nothing kept; possibly each source's share of its sky times its
   amount, the inverse square's form), the shooter's reads are of another kind, and one read of the path cannot separate them; pool is the clean case (CNB runs 1–2). [exact]
 - **Three engines, one tower.** Froude scaling (lengths ×4, times and speeds ×2, gravity kept) asks of an engine where
   its units enter. Our trick-shot engine, rewritten so every amount is a ratio of one top (the ball's radius R and the

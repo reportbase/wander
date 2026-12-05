@@ -170,7 +170,7 @@ fold. None of this says what does the synthesizing (R1346): the essay names the 
 The read–write cycle is a way too, and perhaps the one under most of the others (R1348). It adds keeping: a read is
 recorded as a write and read again. Look down the table's last column and every entry that adds a step, a place, an
 edge or a count is something kept from one read for the next, so those ways are the cycle, differing in what each write
-keeps. The cycle reaches shapes: gravity read as a kick and written as a drift, taken in turn, traces an orbit, the
+keeps. The cycle reaches shapes: gravity taken as a kick (a take, R1435) and written as a drift, taken in turn, traces an orbit, the
 closed ellipse its limit (RWC). But it never completes a count, so it closes a shape only as a limit; the round closed
 with its total is exact only on paper at the limit. That the others are its forms is a sorting by hand, not a test, and
 the part most likely to break it is the total in "facings joined". Who takes the cycle is still not said here; whether
@@ -356,7 +356,7 @@ not). RLY: `plans/rly-plan.md`, `runs/rly/` (run 1's Q1–Q3 killed by my quadra
 Classical: Chvátal (1975), the art gallery theorem; Laurentini (1994), the visual hull; Nyquist and Shannon on sampling.
 
 Earlier essays: 26, *A face* (§7, the bar's two ends); 30, *Reading each other* (the contact's sum); 31, *Calculus from one
-standpoint*; 33, *One stage, two plays* (a pull is not a look, a faceless read).
+standpoint*; 33, *One stage, two plays* (a pull is not a look; it is a take).
 
 *Demos: `two-points.html` (the pivot and the trace, facings 1, 2 and 4); `levels.html` (a perturbed circle across the
 levels); `pool.html` (contact on h + v = 1); `one-read.html` (one turn, one read).*

@@ -5,7 +5,7 @@
 The first essay ended on a claim: a read with no second length has no circle, yet has the circle's geometry, because its
 own single length, pointed at the mountain and turned, generates it. This essay takes that claim slowly. It asks what
 pointing one length gives you, why the turn, drawn whole, is a circle and not some other curve, and why there is one
-special direction, at 45°. It also shows the two facings, the near reading and the far reading, and how the dual hemispherical vantage (DHV),
+special direction, at 45°. It also shows the two halves of one facing, the near reading and the far reading, and how the dual hemispherical vantage (DHV),
 informally a blueprint, names one point of its circle twice, once as a ratio and once as a square.
 
 All of it is classical geometry, most of it in Euclid. What is new is the order in which it is read. Usually the circle
@@ -185,7 +185,7 @@ turns through an angle θ, the crossing moves round the circle by twice that ang
 
 ---
 
-## 6. Two facings, and one point named twice
+## 6. One facing's two halves, and one point named twice
 
 That factor of two is Euclid again, in Book III: an angle at the edge of a circle is half the angle at the centre that
 stands on the same arc. It is called the inscribed angle theorem. From the dual hemispherical vantage (DHV) it gives one point of the arc two
@@ -193,9 +193,9 @@ names: the ray from A at θ, and the radius from the middle of the chord at 2θ,
 Both names are the DHV's, in angles. The standpoint is at A, a point the DHV's circle passes through. The
 centre belongs to the pair, A and B, and is neither party's place.
 
-### The two facings
+### The two halves of the facing
 
-What the standpoint has is its readings, and they come in two facings. Facing V, it has the near reading s = v/h, V in
+What the standpoint has is its readings, and they come as the two halves of one facing, a quarter turn. Facing V, it has the near reading s = v/h, V in
 terms of H. Facing away from V, it has the far reading 1/s = h/v, H in terms of V. The two multiply to 1 at every
 reading, s × 1/s = 1, and they meet at 1 at the corner, where s and 1/s are equal. Taken at even steps of turning, the
 readings follow the Cauchy law: the heat below the corner equals the heat above it, the median at 1, and no mean.
@@ -297,8 +297,8 @@ Cauchy, its readings and their corner at 1, where v fills exactly as fast as h e
 something per something, the payload per direction: the per is read, the of is the paint, met. The fourteenth essay, "Rates, not angles", takes this up, and with it why
 the tangent and arctangent, which convert a direction into a share of the whole turn and back, are the DHV's tools.
 
-**Two facings and the DHV.** The two facings are the two readings. Facing V is the near reading s, V in terms
-of H; facing away from V is the far reading 1/s, H in terms of V. Each is a single hemispherical vantage; they multiply
+**One facing's two halves and the DHV.** The two halves of the facing are the two readings. Facing V is the near reading s, V in terms
+of H; facing away from V is the far reading 1/s, H in terms of V. They are one quarter turn of a single hemispherical vantage, meeting at its corner; they multiply
 to 1 at every reading and meet at 1 at the corner. The DHV is both hemispheres at once,
 drawn, with no facing and no standpoint, and its number is the 1. A person takes both readings, and draws
 besides: it reads the far world from home, faces the thing in front of it across one hemisphere, and has a representation in
@@ -654,7 +654,7 @@ and each one a fact about the exchange s ↔ 1/s, whose fixed point is the corne
 |---|---|---|---|
 | the circle | h² + v² = 1 | 1/(1 + s²) + s²/(1 + s²) = 1 | the heat in the v/h chart and the heat in the h/v chart share one whole |
 | the half turn | e^(iπ) = −1 | w(s)·w(1/s) = −1, w = (1 + is)/(1 − is) | a direction and its reciprocal compose to the half turn |
-| the two facings | π/2 × 2/π = 1 | s × (1/s) = 1 | the exchange undoes itself; the corner is its fixed point |
+| the facing's two halves | π/2 × 2/π = 1 | s × (1/s) = 1 | the exchange undoes itself; the corner is its fixed point |
 | the total | (2/π)·∫₀^∞ ds/(1 + s²) = 1 | ∫₀¹ ds/(1 + s²) = ∫₁^∞ ds/(1 + s²) | the corner splits the heat in equal halves |
 
 The heat per unit of s is h²; turn the reading over, t = 1/s, and the heat per unit of t is 1/(1 + t²) = v². So
@@ -754,7 +754,7 @@ when it stands still (the sixth essay, "From one look to two, and to an amount";
 lengths, a thing one length made.
 
 **Everything special about the circle is available from one length pointed, with no circle held.** That includes the corner
-at 45°, its two mirrored halves, the right angle on the chord, and the two facings, the near reading s and the far
+at 45°, its two mirrored halves, the right angle on the chord, and the two halves of the facing, the near reading s and the far
 reading 1/s, whose product is 1. So is the DHV's arc-over-chord measure, π/2 and 2/π, whose product returns the
 observer's own length. None of it needs a second length or the size of anything.
 

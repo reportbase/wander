@@ -480,7 +480,7 @@ of the sky, their ratio free of distance (CLM, LGS, exact; essay 33 §15). The n
 premise is why a pull has none of its own along a direction, and only the amount. Read on a curve, the split is the same one: a pull's width
 reads where the mass is, unmoved by its neighbours, and its height reads how much, of everything in view, so a mass
 read from a curve is the whole site's until the other bodies are taken out (DEN, R1315; essay 33 §16). And gravity in
-time is a read and a write in turn, each body reading the pull of the others' writes at its place and moving by it:
+time is a take and a write in turn, each body taking the pull of the others' writes at its place and moving by it:
 every finite step of that cycle keeps momentum and angular momentum exactly, and Newton's motion is its limit (RWC,
 exact; essay 33 §19).
 
@@ -489,10 +489,10 @@ surface, directions land as the Cauchy of that dimension, its height falling as 
 D = 3, checked exactly from two to five dimensions (ISD, `../../plans/isd-plan.md`). Space is also the one dimension
 where the disc's share keeps its corner, the exchange and the half at d = a; elsewhere the far power changes and the
 corner goes. So the order is the stage first, the inverse square its height in space, and gravity the inverse square
-carrying an amount (R1343, R1344). And a read with no face, a write reading its place in all directions, keeps the
+carrying an amount (R1343, R1344). And a take, a write taking in every direction at its place with no face, keeps the
 inverse square and loses the corner: counted by plain solid angle the disc takes (1 − cos α)/2 of the sky, still
-(a/d)²/4 far off, with no complement and no half at one thumb. The falloff belongs to every read, the corner to a face
-(R1345; essay 33 §19).
+(a/d)²/4 far off, with no complement and no half at one thumb. The falloff belongs to every read and every take, the corner to a face
+(R1345, R1435; essay 33 §19).
 
 ---
 
