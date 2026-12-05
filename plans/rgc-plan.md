@@ -55,3 +55,33 @@ corpus has the loops (TWG, BRL in quaternions) but not this chart. What is teste
 with one term, and where the chart stops.
 
 ## Runs
+
+### Run 1 (5 Dec 2026; `runs/rgc/rgc.py`, output `runs/rgc/run1.txt`, 2 s): Q1–Q7 not killed, Q8 killed by my factor
+
+All checks are equalities of fractions.
+- **Q1, Q2 not killed.** For 1,000 rational g: RᵀR = I, det 1, R·g = g, and trace R = (3 − g·g)/(1 + g·g).
+- **Q3 not killed, the sign as predicted.** R(g₂)R(g₁) = R((g₁ + g₂ + g₂ × g₁)/(1 − g₁·g₂)) on 999 of 999 pairs, the one
+  pair with g₁·g₂ = 1 set aside. The opposite sign holds on only 2, both pairs whose cross product vanishes.
+- **Q4 not killed.** For parallel pairs the cross term vanishes and the half-slope along the axis is tangent addition,
+  |g₁|(1 + t)/(1 − t|g₁|²).
+- **Q5 not killed.** The two orders differ by exactly 2(g₂ × g₁)/(1 − g₁·g₂), and they commute exactly when the cross
+  product vanishes.
+- **Q6 not killed.** At g₁·g₂ = 1 the composite is a half turn on all 199 pairs (trace −1, R + I of rank one), and no
+  finite g reaches trace −1.
+- **Q7 not killed.**
+  - x then y gives g = (1, 1, −1); y then x gives (1, 1, 1).
+  - Both are 120° turns (‖g‖² = 3).
+  - Their axes are body diagonals with cosine ⅓ between them (70.5°). So §8's "120° apart" is each composite's angle,
+    not the angle between the axes.
+- **Q8 killed by my factor.** The loop (g₁, g₂, −g₁, −g₂) at ε comes back with half-slope **2**ε²(g₂ × g₁) + O(ε³), not
+  ε²(g₂ × g₁).
+  - Post hoc (`rgc-q8-posthoc.py`): the coefficient along g₂ × g₁ is 1.961–1.9998 at ε = 1/100 and 1.999996–2.0000 at
+    1/10000, and the part off that line falls as ε³.
+  - The factor is mine: the half-slope is the half-angle, and the group commutator of turns by 2εa and 2εb is a turn by
+    4ε²(b × a), so a half-slope of 2ε²(b × a).
+
+**What stands.** In space, turns compose in exact fractions with no angle, no root and no trigonometric call, by the
+plane's tangent addition plus one term, g₂ × g₁. That term is the whole of the order dependence, and its leading
+leftover round a small loop is the loop's own cross product, holonomy in this chart. The chart stops at the half turn
+(g₁·g₂ = 1), its horizon; the double cover (unit quaternions) is the completed account. Classical throughout (Rodrigues
+1840; Gibbs 1901; Cayley 1846); the sorting is ours.

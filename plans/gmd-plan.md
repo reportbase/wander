@@ -52,3 +52,35 @@ Known beforehand:
 - G7's 20% is a guess.
 
 ## Runs
+
+### Run 1 (5 Dec 2026; `runs/gmd/gmd.py`, output `runs/gmd/run1.txt`, 60 digits, 5½ min): G3 killed at n = 12 by my threshold, the rest not killed
+
+Sets whose median fell on a data point were set aside: 79, 46, 25 and 25 of 200 at n = 3, 5, 7 and 12 (at n = 3, a
+triangle with an angle of 120° or more).
+- **G1 not killed.** After each move along the ray from the median (λ = 10⁻¹ … 10⁹), the old median still balances,
+  with residual at most 1.9·10⁻⁴⁵. A fresh solve at λ = 10 returns to it.
+- **G2 not killed.** The centroid moves by exactly (λ − 1)(xᵢ − m)/n, to 10⁻⁵².
+- **G3 killed at n = 12 by my threshold.** The same move along the ray from the centroid moves the median by more than
+  10⁻³ in 121/121, 152/154, 167/175 and 163/175 sets (100, 98.7, 95.4 and 93.1%), against my 95%.
+  - Post hoc: where the centroid's ray to a point nearly lines up with the median's, the move is small.
+  - The invariance is tied to the median's own rays; it holds from no other point.
+- **G4:** an identity, as stated.
+- **G5 not killed.** Scaling by 7 about the median leaves it, and about the origin carries it to 7m (residual
+  1.9·10⁻⁴⁵).
+- **G6 not killed.** On the line the minimiser of Σ|x − xᵢ| is the order median exactly, in 2,000 rational sets,
+  n = 3 … 21.
+- **G7 not killed.** At n = 7 the geometric median's halfspace depth is below 4 in 170 of 170 sets, against my 20%.
+  - Post hoc: a point of depth ⌈n/2⌉ is rare in the plane; none of these sets had one.
+
+**What stands.**
+- The geometric median is "directions only" in the exact sense: every distance from the median cancels, so pushing a
+  point any distance along its ray from the median moves nothing.
+- That makes it a take with no falloff: a faceless sum of unit directions over both hemispheres, balanced at a place.
+  It is not a read's order statistic. It is a place in the frame, carried by scaling (G5), an amount, as the centroid
+  is.
+- The centroid (pull ∝ r), the geometric median (pull ∝ 1) and gravity's balance point (pull ∝ 1/r²) are one family of
+  takes.
+- Only on the line does the take with no falloff become the order median, because there a unit direction is a sign and
+  the sum of signs is a count (G6). In the plane the two part (G7).
+- Classical (Weiszfeld 1937; Kuhn 1973; Bajaj 1988: no closed form in radicals for five or more points); the sorting is
+  ours.
