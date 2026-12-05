@@ -8,7 +8,7 @@ a median); and a test with teeth, on engineered systems whose behaviour is not f
 conservation laws (momentum and mass are sums by definition, so "mean-like" could not fail there) and not on biology
 (R261: the papers claim what a reader should do, not what readers do).
 
-**Status: planned, not run.** Nothing below has been computed.
+**Status: run 1 (5 Dec 2026).** The predictions above "Runs" are as written on 4 Dec.
 
 ## The claim under test
 
@@ -61,4 +61,23 @@ is of the sorting: whether "present facing a horizon" and "compressed record" pi
 
 ## Runs
 
-(none yet)
+### Run 1: how the plan's words are read (written 5 Dec, before any output; Tom: "1", to "run MMT")
+
+`runs/mmt/mmt.py`, seeded, numpy and numba. Where the plan left a choice open:
+
+- A spread is an interquartile range over seeds (or windows); "settles" is a log–log slope of the spread near −½.
+- Case 1: 400 seeds, N = 10 … 10⁵. The moving average has time constants 10, 100 and 1,000, read after 20 of them. "A
+  floor set by its time constant" is taken to mean the three floors differ by more than 20%; "never below a single
+  sample's scaled by that constant" as never below 2/τ (2 is one standard Cauchy draw's interquartile range).
+- Case 2: the reservoir at count N is a uniform K-subset of the first N (what reservoir sampling holds on an iid stream),
+  its median's root-mean-square error at N = K/4·K … 100·K², 200 seeds (60 for K = 256). P² keeps five markers, not K, so
+  it is run once as fixed memory 5, N to 10⁶, 100 seeds. The kill ("a fixed-K median keeps improving as N^(−½) past
+  10·K²") is read as a slope of −0.45 or steeper.
+- Case 3: each loop's settled gain over a window of W samples, 1/mean|x| for the mean-absolute detector and
+  1/exp(mean ln|x|) for the log detector, 200 windows each at W = 10³, 10⁴, 10⁵. "Does not fall" is a slope of the
+  log-gain's spread shallower than −0.25; "falls as window^(−½)" a slope within 0.1 of −0.5.
+- Case 4: true phase 0, wrapped Cauchy γ = 0.5, the wrapped normal's σ set so its median |error| equals the wrapped
+  Cauchy's; loop gain μ = 0.01, 20,000 steps, the lock point the loop's mean over the second half; 100 runs. "Sits within
+  0.05 rad" is read as every run's lock within 0.05; "spread" as the standard deviation over runs.
+
+(Results below, added after the run.)
