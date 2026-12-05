@@ -3257,6 +3257,52 @@ the exchange s ↦ −1/s return every slope. Run 1's three kills were my set-up
 tolerances of one to three standard errors); run 2, the same claims done right, killed nothing. The mathematics is
 classical (Lévy; McCullagh 1996); the reading as the cycle is Claude's.
 
+**The clock: the bridge between the continuous and the discrete** (R1497, R1498; Tom: "the clock can be many different
+things, but the clock must do one thing, bridge the continuous and discrete"; "the clock is cautchy heat trail connecting
+the sweeps or thumbs"; "The trail is a synthesis of multiple cauchy reads"). A clock has one job: to hold something
+continuous and a count of it together. It can be many things: a drawn dial, a geometric law, an equation, a system's
+own cycle. A read is none of them. One sweep, from the point taken to the point picked a thumb away, is a single read
+and holds no time (D2; §6, "Motion, from reads"); a clock cannot live inside it.
+
+The read's own clock is the *heat trail*. Each new pick from the same pivot is a new sweep, the heat recentred on it
+(R1167; "A room swept from one place", below), and the trail is what those sweeps make together: a synthesis of Cauchy
+reads, one of the ways a sweep is synthesized (R1346), counted by its traces, never its thumbs (R1328). Its count is the
+discrete half; the heat it carries from one sweep to the next, the same Cauchy heat each time, is the continuous half.
+It is not a read, which synthesizes nothing (R1332), and it is not the DHV: it stays anchored to its pivot and never
+completes. Checked exactly (CLK, `plans/clk-plan.md`, H1–H3): a trail stepped by one rational slope a, the sweep kept as
+a pair [q : p] and composed by (q + ip)(1 + ia), passes the same heat at every step, (2/π)·atan a, to 10⁻⁶⁰; for every
+rational a in (0, 1) it never lands on the corner or the horizon in 10⁴ steps (only a = 1 does, Niven); and the number of
+steps before it passes the horizon, ⌈(π/2)/atan a⌉, is read off the pair's sign, with no total held. A clock with no
+last tick, which needs no N.
+
+The other clocks do the same job as other syntheses, each checked where it can be (CLK run 1):
+- *Two clocks and a signal* (Bondi's k-calculus, B1–B4, exact). A sends at t₁, B receives and returns at τ_B, A receives
+  at t₂. The traveller's count is the geometric mean, τ_B = √(t₁t₂): the corner. The completed account's time is the
+  arithmetic mean, (t₁ + t₂)/2, which is γ·τ_B with γ = (k + 1/k)/2; β = (k² − 1)/(k² + 1), with no root and no angle;
+  k ↦ 1/k is the exchange, and the two means agree only at k = 1, at rest. The trail reads the corner; the DHV's time t
+  is the completion.
+- *An orbit's own clock* (L1–L3, float64, Kepler at e = 0.88). Stepped by the logarithmic Hamiltonian, whose ticks the
+  orbit sets, the ellipse keeps its shape to rounding (the pericentre turns 1.2·10⁻¹⁴ rad in 1000 orbits), while a fixed
+  tick turns it 1.4·10⁻³ rad an orbit and a tick set naively from the place drifts in energy (10.9 times as far by 1000
+  orbits as by 100). The time the orbit's clock keeps drifts from the seconds' by 0.11 in 6283: the clock that keeps the
+  shape is not the one that counts seconds. That orbit stepping is RWC's take–write cycle (§7).
+- *A law subdivided* (J1–J2). A Cauchy transition cut into n chained steps keeps its endpoint exactly and its jumps: the
+  median largest step stays near 2γ/(π·ln 2) = 0.918γ at every n, where a Gaussian's falls as √(2 ln n/n). The law
+  holds the whole; the count of steps does not wear it away.
+- *A drawn dial and an equation.* A dial's marks count a turn drawn whole, the total known; Kepler's equation counts the
+  eccentric anomaly's continuous turn by the mean anomaly's even ticks, dM/ds = (2/(1 + s²))·(r/a) (ORB).
+
+Whether a clock's whole is continuous or discrete depends on the way it is synthesized (R1334): held as a trail of reads
+it is discrete in its count and continuous in its heat; completed on paper it is continuous time t, the DHV's. Turns of
+space keep the same stage: written in half-slopes their uniform (Haar) law is the 3D Cauchy, (1 + |g|²)⁻², carried onto
+itself exactly by every turn (G1), so the share within one thumb runs ½ on the line, 1 − 1/√2 in the plane and ½ − 1/π
+for turns of space (G2); a loop of least turns among picks comes back turned by its solid angle, exactly 6/17 in
+fractions (G4); and, unlike the plane's, the scaled family does not compose into itself (G3, shown by the turns'
+characters). Three of run 1's predictions were killed by my bounds or my test (H4, L3, G3), none against the substance.
+Classical throughout (Bondi 1964; Mikkola and Tanikawa 1999; Preto and Tremaine 1999; Lévy; Haar; Rodrigues 1840; Van
+Oosterom and Strackee 1983); the sorting, a clock as a synthesis and the heat trail as the read's, is Claude's reading
+of Tom's ruling.
+
 **A shape is a chain of pivots, with a unit circle at each** (R1387–R1389; Tom: "it snaps into place when you stop
 thinking circles and start thinking irregular shapes. The unit circles are at each pivot, not the whole shape."; "Yes,
 add it to the paper and merge"). The pictures so far had one pivot and one round. An irregular shape has many pivots.
@@ -4162,6 +4208,7 @@ The mountain walk's two corners and paces: `plans/breath-note.md` §5. The strid
 - Bitter, T. and Dubbers, D. (1987). Manifestation of Berry's topological phase in neutron spin rotation. *Physical Review
   Letters* 59, 251–254.
 - Blakely, R. J. (1995). *Potential Theory in Gravity and Magnetic Applications.* Cambridge University Press.
+- Bondi, H. (1964). *Relativity and Common Sense.* Garden City, NY: Doubleday.
 - Bonnet, O. (1848). Mémoire sur la théorie générale des surfaces. *Journal de l'École Polytechnique* 19, 1–146.
 - Boole, G. (1857). On the comparison of transcendents, with certain applications to the theory of definite
   integrals. *Philosophical Transactions of the Royal Society of London* 147, 745–803.
@@ -4246,13 +4293,16 @@ The mountain walk's two corners and paces: `plans/breath-note.md` §5. The strid
   donné de points. *Comptes Rendus du Sixième Congrès des Mathématiciens Scandinaves* (Copenhagen, 1925), 253–259.
 - McCullagh, P. (1992). Conditional inference and Cauchy models. *Biometrika* 79, 247–259.
 - Mercator, G. (1569). *Nova et aucta orbis terrae descriptio ad usum navigantium emendate accommodata.* Duisburg.
+- Mikkola, S. and Tanikawa, K. (1999). Explicit symplectic algorithms for time-transformed Hamiltonians. *Celestial Mechanics and Dynamical Astronomy* 74, 287–295.
 - Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica.* London.
 - Niven, I. (1956). *Irrational Numbers.* Carus Mathematical Monographs 11. Mathematical Association of America.
 - Poincaré, H. (1902). *La Science et l'hypothèse.* Paris. (1908). *Science et méthode.* Paris.
+- Preto, M. and Tremaine, S. (1999). A class of symplectic integrators with adaptive time step for separable Hamiltonian systems. *The Astronomical Journal* 118, 2532–2541.
 - Qian, T. and Wang, Y.-B. (2011). Adaptive Fourier series, a variation of greedy algorithm. *Advances in
   Computational Mathematics* 34, 279–293.
 - Rieger, D., Günzler, S. et al. (2023). Fano interference in microwave resonator measurements. Data: Zenodo
   10.5281/zenodo.7767046.
+- Rodrigues, O. (1840). Des lois géométriques qui régissent les déplacements d'un système solide dans l'espace. *Journal de Mathématiques Pures et Appliquées* 5, 380–440.
 - Roy, W. (1785). An account of the measurement of a base on Hounslow-Heath. *Philosophical Transactions* 75, 385–480.
 - Secrest, N. J. et al. (2021). A test of the cosmological principle with quasars. *Astrophysical Journal Letters* 908,
   L51.

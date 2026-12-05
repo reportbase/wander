@@ -7689,6 +7689,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1498** (5 Dec 2026; Tom: "the clock can be many different things, but the clock must do one thing, bridge the
+  continuous and discrete. The sweep is from the taken point and the selected point, the thumb, that is a single read,
+  the clock is cautchy heat trail connecting the sweeps or thumbs."; "The trail is a synthesis of multiple cauchy
+  reads."; "Merge both, then write the passage"): **a clock's one job is to bridge the continuous and the discrete; one
+  sweep (point taken to point picked) is a single read and holds no time; the read's own clock is the Cauchy heat trail
+  connecting sweeps from one pivot, a synthesis of Cauchy reads, counted by its traces, continuous in their heat, never
+  completed; the dial, a law, an equation and a system's own cycle are other syntheses doing the same job; the DHV's
+  time t is the completed one.** *Reads and Writes* §9 "The clock: the bridge between the continuous and the discrete",
+  after the relay, with CLK run 1's numbers (H1–H3, B1–B4, L1–L3, J1–J2, G1–G4) and its three kills; four references
+  added (Bondi 1964, Mikkola and Tanikawa 1999, Preto and Tremaine 1999, Rodrigues 1840). **For new writing: say a
+  clock is a synthesis that bridges the continuous and the discrete; never put a clock inside one read.**
 - **R1497** (5 Dec 2026; Tom: the clock "the bridge between the continuous and the discrete"; "a drawn shape, a
   geometric law, an equation, or something specific to that system"; "The cauchy heat trail is also an example"; then
   "Yes, proceed in that order. If you agree with Gemini points"): CLK (`plans/clk-plan.md` + `runs/clk/`), predictions
