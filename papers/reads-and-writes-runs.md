@@ -492,3 +492,20 @@ the predictions and full records are in the plans.
   (each rail now keeps its side, and a table without pockets reads its rails as whole lines, as the old engine did), and a
   ball smaller than a pool ball met the cushion past Han's share of 1 (its share now held to a pool ball's).
 
+## 6. From the central hypothesis: the take–write cycle without a shared tick (RWC runs 3–4)
+
+*Added 5 Dec 2026 (R1484). The full record, predictions first, is in `plans/rwc-plan.md`; the account is in the paper's
+"The central hypothesis".*
+- **Run 3** (`runs/rwc/rwc3.mjs`, R1464):
+  - Late takes break angular momentum secularly at 4π(μ/M)(v_rel/c) an orbit, and momentum for unequal masses
+    (L1, L2); this is Laplace's 1805 argument.
+  - Takes aimed where the partner is carried leave a third-order error (L3); Carlip 2000's cancellation is general
+    relativity's own.
+  - Clocks per body keep the laws only paired, and paired they share that pair's tick (A2, A3). A1 was killed by my
+    code; A4 was killed because a clock that never repeats kept its energy band.
+- **Run 4** (`runs/rwc/rwc4.mjs`, R1466):
+  - Three bodies with a clock per pair, never together; the time each impulse is taken in is common.
+  - Momentum and angular momentum exact (T1).
+  - The figure-eight is broken at T₈/500 and T₈/1000 by the unequal steps (T2, T3 killed). Post hoc, a shared tick or
+    equal offset clocks keep it.
+  - From T₈/2000 it is kept, with a first-order energy band (T4).

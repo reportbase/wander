@@ -1064,6 +1064,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   CHN's ratio a read (direction) plus an extent (length ratio); the half-slope's viewpoint needs a length ahead; discrete
   states with no size open. *Reads and Writes* only; essays, physics paper, demos not yet carried. **For new writing: say a
   take, never a faceless read; a facing is a quarter turn.**
+  R1484 (5 Dec; review 7, `plans/rw-review-7.md`; Tom: "Merge and a"): **the central hypothesis is two cycles on one stage,
+  take–write (dynamics with no face; RWC's evidence) and read–write (faced observation)**; **D4 relaxed: a write is
+  registered in the world, discrete and moved by scaling, mass and pull typical, not required** (a stride, a dent, a
+  notch). RWC runs 3–4 in the hypothesis (classical; no global N-body clock, but a tick per pair); R1463's "half" marked;
+  the chain of pivots split (points 1–9 the walk, point 10 the interior reach). **For new writing: say take–write or
+  read–write, never require a write to have mass.**
   COA (`plans/coa-plan.md` + `runs/coa/`, 3 Dec; SPN R1434; Tom: "1 2 then 5"): R1427/R1431 on sixteen Natural Earth
   islands at three scales (data not committed, sha256s in the plan). D1, D2 not killed (one pivot sees less of a finer coast,
   more pivots to see it); D3 killed by my band (place/see 3.24, not 1.3–2.5); D4 not killed in its letter, degenerate at

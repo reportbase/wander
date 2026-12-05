@@ -7689,6 +7689,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1484** (5 Dec 2026; review 7 of *Reads and Writes*, `plans/rw-review-7.md`, and a second AI's notes on it pasted by
+  Tom; Tom: "Merge and a"):
+  - **The central hypothesis is two cycles on one stage.** A take–write cycle is for dynamics with no face; a read–write
+    cycle is for faced observation. Both lay what is even from a point, and both act on one pool of writes. RWC bears on
+    the take–write cycle only.
+  - **D4 relaxed (option a, relaxing R1175).** A write is registered in the world, discrete and moved by scaling, where
+    other reads and takes can meet it. Mass and pull are typical of writes, not required: a stride, a dent or a notch is a
+    write.
+  - In *Reads and Writes*, the same PR:
+    - RWC runs 3–4 carried into the hypothesis's evidence (classical: Laplace 1805; Carlip 2000). No global N-body
+      clock, but each pair keeps its own tick.
+    - R1463's "half" in space marked as the leg-ratio sweep's or Lambert's share, never the unweighted solid angle's.
+    - The chain of pivots split into the walk along the outline (points 1–9) and the interior reach (point 10).
+  - **For new writing:** say take–write or read–write, never "the cycle" for both, and never require a write to have mass.
 - **R1483** (5 Dec 2026; Tom: "Wander is for physics moving forward."): **wander's new work is physics**, tested on measured
   data or exact mathematics. Pages and engine work come only where they serve a physics test.
 - **R1475** (5 Dec 2026; Tom: "What's next for events.  Is it helping or thesis?", then "Yes"): LCK run 3, predictions
