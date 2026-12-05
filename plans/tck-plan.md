@@ -1,0 +1,73 @@
+# TCK: how fine the take–write tick must be, from measured orbits
+
+*Plan written 5 December 2026, before any code and before any measured value was looked up. SPN R1503. Tom: "Go", to
+turning the central hypothesis's one handle into a number from measured data.*
+
+## What is asked
+
+*Reads and Writes*' central hypothesis puts gravity as a take–write cycle with Newton its limit (R1318–R1320, R1484), and
+names one handle: a finite tick would leave its own traces, so measured orbits bound it. RWC found the traces in exact
+and simulated arithmetic:
+
+1. **The tick.** A take–write cycle with tick h (leapfrog; K then D and D then K are conjugate to it, RWC C3′, C4) keeps
+   momentum and angular momentum exactly, but its orbit closes turned: the periapsis moves by a fixed angle per orbit
+   in (h/P)², P the orbital period (RWC C3: −3.873·10⁻³ rad at e = 0.5, h = P/200).
+2. **Late takes.** Taking the partner's retarded place pumps the orbit: angular momentum gains ΔL/L = 4π(μ/M)(v_rel/c)
+   per orbit, first order in v/c (RWC run 3, L1); taking it where the partner is carried to leaves a third-order gain
+   (L3: 1.309·10⁻⁷ at v_rel/c = 0.005 for equal masses, i.e. about (π/3)(v_rel/c)³).
+
+Neither is a prediction of the hypothesis, which fixes no h and no aim. This run asks what measured orbits allow:
+the largest tick, and whether each way of aiming a late take survives.
+
+## Derived before any code
+
+**The tick's precession.** Per orbit δϖ = C(e)·(2πh/P)², C(e) a number fixed by the eccentricity. From RWC's
+e = 0.5 value C(0.5) ≈ −3.873·10⁻³ / (2π/200)² ≈ −3.92. C(e) at other e is computed in this run from the leapfrog itself
+(the closed form is not derived here). Against a measured anomalous periapsis rate σ (rad per unit time, the bound
+on any precession beyond what is already modelled), the tick is bounded by
+
+  (2πh/P)² ≤ σ·P / |C(e)|,  so  h/P ≤ (1/2π)·√(σP/|C(e)|).
+
+Two readings of h: a tick that is a fixed share of each pair's period (h/P the same everywhere; the scale test's form,
+RWC C5, where the rate follows the masses), bounded best by the system measured most finely per orbit; and a tick
+fixed in seconds, bounded best by the shortest well-measured orbit.
+
+**Late takes on the Sun and a planet.** μ/M ≈ m_p/M_☉. ΔL/L per orbit = 4π(m_p/M_☉)(v/c), and with L ∝ √a on a
+near-circle, Δa/a = 2ΔL/L per orbit. Earth: m/M ≈ 3.0·10⁻⁶, v/c ≈ 1.0·10⁻⁴, so Δa/a ≈ 7.5·10⁻⁹ a year, about 1.1 km a
+year at 1 au. This is Laplace's old argument (1805) put in the cycle's terms; classical.
+
+## Data wanted (to be read after this plan is committed)
+
+- **Mercury.** A published bound or fitted value for an anomalous perihelion rate beyond GR, from a planetary ephemeris
+  (INPOP or EPM), with its stated error.
+- **A fast binary.** The double pulsar PSR J0737−3039A/B: the measured periastron advance and its agreement with GR's
+  prediction from the masses fixed by the other post-Keplerian parameters, with errors; giving σ for a 2.45-hour orbit.
+- **The semimajor axes.** A published bound on a secular change of planetary semimajor axes (or of the astronomical
+  unit) from ephemerides.
+
+Each value's source and, where a file is downloaded, its sha256 go in the run's record.
+
+## Predictions (fixed now)
+
+- **T1 (the tick's sign and order, exact arithmetic).** C(e) is negative (the periapsis regresses) for every e in
+  [0.05, 0.9], the precession per orbit scaling as (h/P)² (ratio per halving of h within 2% of 4 at h ≤ P/400). C(0.5)
+  within 2% of −3.92. Kill: a positive C(e) anywhere in the range, or a scaling off by more than the bound.
+- **T2 (the tick is coarse in seconds and fine as a share).** From Mercury's σ, the bound on h/P is below 10⁻⁴ and the
+  bound on h above 1 s; from the double pulsar, the bound on h is below 1 s. (Claude's rough numbers before the data:
+  Mercury σ near 1 mas a year gives h/P ≲ 3·10⁻⁶, h ≲ 25 s; the double pulsar at 10⁻⁴ of its 16.9° a year gives
+  h ≲ 0.1 s.) Kill: either inequality the other way for the measured σ.
+- **T3 (naive late takes are excluded by measured orbits).** The secular drift of 2 above exceeds the measured bound on
+  planetary semimajor-axis changes by at least a factor 10³ for Earth. Kill: the measured bound is looser than the
+  drift.
+- **T4 (aimed late takes survive).** The third-order gain, (π/3)(v/c)³·(4μ/M)-scaled as RWC's L3 shape suggests, is
+  below the measured bound for every planet with a bound. Kill: it exceeds one. (The mass scaling of L3 was not
+  measured in RWC beyond equal masses; T4 uses the equal-mass coefficient times (4μ/M), my guess, stated as such.)
+
+## What the run can and cannot say
+
+It bounds the tick; it does not find one. A finite tick hidden under these bounds is untouched, and none of this is
+evidence that the world steps (RWC's caution stands). T3 and T4 restate Laplace and the known cancellation in GR's
+aberration in the cycle's terms; their point here is only which way of taking the hypothesis's late takes measured
+orbits leave standing. No new physics is claimed (R1229).
+
+## Runs
