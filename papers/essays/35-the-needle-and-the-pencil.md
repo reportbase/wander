@@ -316,6 +316,14 @@ depends on the way it is held (Tom, R1334, read by R1346 as the way rather than 
 This is a reading, and a consequence of the central hypothesis where the whole is held as the cycle holds it. It is not a claim about the
 world (R645, R900). Whether the world is discrete is physics' question, settled by measurement, not by this sorting.
 
+A clock is where this shows (R1498). Its one job is to bridge the continuous and the discrete, and it does it as a
+synthesis. One sweep of the compass, needle to pencil, is a single read with no time in it. Turn the pencil to point
+after point from the same needle and the sweeps leave a trail, the same heat recentred on each: counted by its sweeps,
+continuous in its heat, never closed. That trail is the read's own clock. Stepped by one rational slope it passes the
+same heat every step, lands on the corner or the horizon only if the slope is 1, and tells how many steps reach the
+horizon by a sign alone, with no total held (CLK). A drawn dial, a law, an equation and a pendulum's own swing are
+other clocks, other syntheses; the completed time t of the page is the one held whole.
+
 ## 10. What it comes to
 
 The compass makes the whole of this essay visible.
