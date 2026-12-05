@@ -7674,6 +7674,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   reservoir of 256 at its K-sample floor in every order, 0.78–1.14 of expected). *Reads and Writes* "Start here" now says
   a fixed memory carries the mean exactly in any order, a median only approximately: narrowing only while the stream holds
   still (P²), or in any order to a floor set by the memory (a reservoir); §1's "not yet run" and essay 37 brought to it.
+- **R1480** (5 Dec 2026; Tom: "2 3", the third the event engine for games' crowds): EVC (`plans/evc-plan.md` +
+  `runs/evc/`), a probe, not a test. Crowd breaks by events cost 3 times the tick at 46 balls and 25 to 28 times at 154
+  (11 s against 0.4 s). Neither a cell grid nor pairs kept until a ball changes its motion helped much. Kept pairs cut
+  the cost an event to a third, but the events are many: every contact in a packed rack, and near-Zeno chatter in
+  touching chains (11,000 contacts in two pairs). Crowds stay on the tick; `pool-engine.js` unchanged. Faster crowds by
+  events need a resting-contact rule (touching balls as one group), Tom's call.
 - **R1475** (5 Dec 2026; Tom: "What's next for events.  Is it helping or thesis?", then "Yes"): LCK run 3, predictions
   first. A constant cap (twice the strongest strike's speed, carried in like light's speed) in place of rule 2's bound from
   the table's total energy: M1 not killed (33 of 33 shots, pots and five orders bit for bit, no violation), and post hoc the
