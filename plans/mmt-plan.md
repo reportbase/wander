@@ -120,3 +120,30 @@ in about twelve minutes.
   adversarially ordered stream would test it.
 - So of the plan's two interlocked axes, the present-facing-a-horizon half held where it applied (cases 1 and 3), and the
   compressed-record half failed (case 2).
+
+### Run 2 predictions (5 Dec, written before any code ran; Tom: "Yes", to testing run 1's candidate line)
+
+Run 1's candidate for the corrected line: a compressed record carries the mean exactly and in any order; it carries a
+median only approximately, and only while the stream holds still. Run 2 puts fixed-memory medians on streams that do
+not hold still. The target is the record's own median (the exact median of every value so far), so the question is what
+a fixed memory carries of the history, not of a moving present.
+
+Streams, N = 10⁶ values each, 50 seeds, checked at N = 10², 10³, 10⁴, 10⁵, 10⁶:
+(a) iid standard normal (run 1's control); (b) a slow drift, standard normal plus a line rising 4 over the stream;
+(c) two blocks, the first half N(−2, 1), the second N(+2, 1); (d) the same iid normal values presented in ascending order.
+
+Trackers: the running mean (sum and count, against the record's exact mean); P² (five numbers); a reservoir of K = 256
+values (a uniform K-subset of all values so far, drawn by reservoir sampling as the stream arrives).
+
+- **M1.** The running mean equals the record's mean to 10⁻⁹ (relative to the stream's spread) on every stream and seed.
+- **M2.** P²'s error against the record's median falls as N^(−½) on (a) (slope within 0.1 of −0.5), and does not on (b),
+  (c), (d): at N = 10⁶ its root-mean-square error is at least 0.05 on each, and its slope from 10⁴ to 10⁶ shallower than
+  −0.25. Killed if P² narrows like N^(−½) (slope −0.4 or steeper) on any of (b), (c), (d).
+- **M3.** The reservoir's error against the record's median has the same floor on all four streams, near the K-sample
+  median's error for the record's own spread (within a factor 2 of 1.2533·σ_record/√K at the record's median density,
+  read off the record), and does not narrow past N = 10⁴. Killed if its error on (b), (c) or (d) differs from (a)'s,
+  scaled by the record's density, by more than a factor 2.
+
+If M2 and M3 hold, the corrected line is: a fixed memory carries the mean exactly in any order; a median it carries
+either narrowing only on a stream that holds still (a tracker like P²), or in any order but only to a floor set by the
+memory (a reservoir, which needs its own random draws).
