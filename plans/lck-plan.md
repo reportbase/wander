@@ -243,3 +243,33 @@ not needed. What a shared clock does still buy on a crowded table is one order f
 the same physics, with no event out of causal order, but not the same digits, and a near graze can carry the digits into a
 pot. That is a reproducibility the blueprint's one order gives, not a causality it gives. Untested: that grazes are the
 cause (a run forcing the global engine's order of arithmetic on the local one, or exact arithmetic, would show it).
+
+## Run 4: is it the order of arithmetic? (predictions written before the code)
+
+5 Dec 2026, Tom: "Merge, what is next", then "Yes" to this test. Run 3's post hoc reading: the local engine parts from the
+global one on two crowd breaks because each ball's place is carried on its own clock in pieces, an order of arithmetic the
+global engine does not use, and a near graze amplifies the difference. Two options isolate the two things the local engine
+changes, the order of commits and the order of arithmetic, on run 3's six crowd breaks (under change 1, rule 2 and the cap):
+
+- `earliest`: always commit the earliest candidate (the global engine's order of events; ties by the lowest ball), each ball
+  still carried on its own clock.
+- `sync`: after each commit, every other ball whose next event is later is carried to the commit's time, as the global
+  engine carries every ball from event to event (the arithmetic's order the global engine's; the commit order still free).
+
+And each ball-pair contact is logged with how square it is: the closing speed along the line of centres over the relative
+speed (1 head on, 0 a graze).
+
+Predictions:
+
+- **G1 (the commit order is not the cause).** With `earliest` alone, crowd9-2 still parts from `simulateEvents` in its pots
+  and crowd11-1 still differs from it by more than 10⁻¹⁵ of the table in a final place.
+- **G2 (the arithmetic is).** With `earliest` and `sync`, all six crowd breaks keep `simulateEvents`'s pots, and every final
+  place is within 10⁻¹² of the table of its place.
+- **G3 (and orders agree once it is shared).** With `sync` and a random order, all six are bit for bit the same over five
+  orders and keep the global pots. I am less sure of this one: commits out of order can still carry two balls to one time by
+  different routes.
+- **G4 (a graze).** Where run 3's local engine first parts from the global one (crowd9-2's balls 20 and 44, crowd11-1's white
+  and ball 39), the contact is a graze: closing over relative speed under 0.1.
+
+Kill: G1 if crowd9-2 keeps the global pots under `earliest` (then the order of commits mattered); G2, G3 on any break that
+parts as stated; G4 at 0.1 or more for either contact (then the amplifier is not a graze, and the reading is wrong).
