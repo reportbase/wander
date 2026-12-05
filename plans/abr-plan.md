@@ -103,3 +103,51 @@ A; the exact pseudo-Brewster angle), Humphreys-Owen 1961 (an exact analysis), ar
 for a film on an absorbing substrate, its coefficient the film's). Unread and likely to settle it: Azzam's
 dielectric–conductor approximations, Azzam and Bashara, Lekner's *Theory of Reflection*. So the two coefficients are
 "found after the run, not found in print in one shallow search", not new.
+
+## Stage 2, designed (5 Dec 2026, after run 1, before any data was looked for; Tom: "Go")
+
+### What can fail
+
+Stage 1's forms are consequences of Fresnel's equations, so on their own they cannot fail. What can fail is the step from
+a material's tabulated n and k to a measurement made another way on that material: if the dip's depth and place, worked
+out from n and k alone, miss the measured ones, either the tables, the Fresnel model of a real surface (oxide, roughness,
+anisotropy) or the leading forms fail there. The test uses the depth of the dip as a *read* of the loss: to leading order
+the dip's floor gives κ = k/n with no other number than n.
+
+### Quantities
+
+Ellipsometric data give ρ = r_p/r_s = tan Ψ·e^(iΔ) at each angle; reflectance data give R_p(θ) (and R_s). From stage 1,
+to leading order in κ:
+
+- the slope of least R_p: tan θ_pB ≈ n + ((n² − 2)/(2n))·κ²;
+- the floor: R_p,min ≈ ((n² − 1)/(2n²))²·κ², and against R_s there, |r_p/r_s|_min ≈ ((n² + 1)/(2n²))·κ;
+- so from a measured floor alone, κ̂ = |r_p/r_s|_min · 2n²/(n² + 1) (or κ̂ = √R_p,min · 2n²/(n² − 1)), n from the
+  dip's place (tan θ_min).
+
+Note: tan Ψ's own minimum is not R_p's (R_s also changes with θ); each quantity is compared with the same quantity worked
+out exactly from n, k, never mixed.
+
+### Data wanted, in order of preference
+
+1. Angle-resolved ellipsometry (Ψ, Δ at several angles about the principal angle) of a bare absorbing surface, with n, k for
+   the same material and wavelength from an independent source (another group's tables).
+2. Angle-resolved p-reflectance R_p(θ) of such a surface, likewise.
+3. Either of the above read from a published figure: said so, and the test called weaker.
+
+Materials with κ between about 0.01 and 0.3 (where stage 1's leading law holds to 5% and the dip is measurable): GaAs,
+germanium or silicon in their absorbing visible bands, or similar. If no measured pair is found, stage 2 is not run.
+
+### Predictions (fixed now, for whatever data is found)
+
+- **B1 (the place).** The measured angle of least R_p (or of least |r_p/r_s|, or where Δ crosses 90°, whichever the data
+  give) lies within its stated error, or within 0.5° where none is stated, of the angle worked out exactly from the
+  tabulated n and k.
+- **B2 (the depth).** The measured floor (R_p,min, or tan Ψ_min) agrees with the one worked out exactly from n and k
+  within its stated error, or within 30% where none is stated.
+- **B3 (the loss read from the dip).** κ̂ from the measured floor by the leading form agrees with the tabulated κ within
+  30% (larger than the leading form's own error at these κ, which run 1 put under 5%).
+- **B4 (the leading forms against exact).** At the data's n and κ the leading forms of the place and depth agree with
+  the exact ones within 5% of the depth and 0.1° of the place (a check that the leading forms apply; not data).
+
+Kill conditions: each by its own number. If the surface is known to carry an oxide or film that the source models, the
+bare-surface prediction is still made first and reported; a model with the film is a second run with its own prediction.
