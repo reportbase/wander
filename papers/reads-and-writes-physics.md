@@ -41,7 +41,10 @@ the play (RWC). Since R1433 (R1431 carried in) §1.1 adds that from a standpoint
 limit the stations ahead, not the hemisphere behind, and the rolled frame of a room swept is said as holonomy, the
 classical laws of eye movement taken out (R1426). Since R1435 a pull, or any place with no facing that sums every
 direction, is a take, not a read (the name "faceless read" withdrawn), there is no write without a read or a take, and
-a facing is a quarter turn whose two halves are s and 1/s.*
+a facing is a quarter turn whose two halves are s and 1/s. Since R1500 (R1498 carried in) a clock is a synthesis that
+bridges the continuous and the discrete, the read's own the heat trail of sweeps, the coordinate time the completed one
+(§4.1); Bondi's two clocks read a corner and a mean (§5.1); an orbit's own clock keeps its shape and parts from seconds
+(§6.4).*
 
 ## Abstract
 
@@ -310,6 +313,12 @@ clock, in ticks.
   height in its own breadths. Under the same pull the scaled ball takes √k times the ticks. The pull is an amount in a unit,
   so a bounce's ticks, counted, give its size, A = gP²/8: Galileo's square–cube law, where the unit enters motion
   (`sky-city.html`, the slopes unchanged and the ticks doubled at k = 4).
+- **The clock is a synthesis.** A clock's one job is to bridge the continuous and the discrete (R1498). One look, one
+  sweep from the standpoint to what it picks, holds no time; what joins the looks is a clock. The read's own clock is
+  the trail of sweeps from one standpoint, counted by its sweeps and continuous in the heat each carries, never
+  completed: stepped by one rational slope it passes equal heat each step and reaches the corner or the horizon exactly
+  only when the slope is 1. A dial, a law, an equation and a system's own cycle are other clocks, other syntheses; the
+  coordinate time t is the completed one, the DHV's. [exact: CLK]
 
 The corners of motion come in two kinds. A quantity unchanged when its pair swaps, f(k) = f(1/k), is stationary at the
 corner: a launch's range at a fixed speed, (2U²/g)·k/(1 + k²), longest at 45° with complementary launches equal; the
@@ -412,7 +421,9 @@ A moving observer's sky is the clearest place in physics where a read and a writ
   exactly (1 + β)/(1 − β) = k² at every speed, a ratio; a linear dipole fit reads β = 0.6 as 0.67 (Peebles and Wilkinson
   1968). Radar: two echo times give the Doppler factor as their ratio, t₂/t₁ = k², and the interval as their product,
   t₁t₂ = τ² (Bondi 1964). A common rescale of both stamps leaves the ratio and moves the product: one pair of stamps, a
-  ratio unmoved by scaling and an amount in the stamps' unit.
+  ratio unmoved by scaling and an amount in the stamps' unit. The two clocks' counts sort as a corner and a mean: the
+  traveller's τ = √(t₁t₂) is their geometric mean, the corner, and the radar time (t₁ + t₂)/2, the coordinate time, is
+  their arithmetic mean, γτ; the two agree only at rest, and the twins' count T(k + 1/k) ≥ 2T. [exact: CLK]
 
 ### 5.2 The quasar dipole [data]
 
@@ -640,9 +651,13 @@ play is write geometry: a plumb line, a bent ray or a gradiometer is a body whos
 bookkeeping comes last (names, units, amounts carried in, which body a mass is said to belong to), and it is the layer a
 measured reading most often gets wrong with every number right (DEN: the site's mass named the tunnel's). The DHV is
 neither: a synthesis of single-vantage reads, after them and from them, with nothing to do with write geometry. A read has a face; the world keeps it only as a write, which has lost the face
-it was read with, and writes, read again from new standpoints, give more writes (R1316). There is no write without a read or a take first (R1317, R1435). Gravity is that cycle at its limit (R1318, RWC): each finite read-then-
+it was read with, and writes, read again from new standpoints, give more writes (R1316). There is no write without a read or a take first (R1317, R1435). Gravity is that cycle at its limit (R1318, RWC): each finite take-then-
 write cycle (Hamiltonian splitting) keeps momentum and angular momentum exactly at every step; the energy's band and the
-orbit's precession shrink as the step squared, and Newton's closed ellipse is the limit's. [exact: RWC] *Reads and
+orbit's precession shrink as the step squared, and Newton's closed ellipse is the limit's. [exact: RWC] Stepped by
+the orbit's own clock (the logarithmic Hamiltonian, ticks set by the orbit), a Kepler ellipse at e = 0.88 keeps its
+shape to rounding (the pericentre turned 10⁻¹⁴ rad in 1000 orbits), where a fixed tick turns it 1.4·10⁻³ rad an orbit
+and a tick set naively by the place drifts in energy; the orbit's clock parts from the seconds' by 0.11 in 6283.
+The clock that keeps the shape is not the one that counts seconds. [float64: CLK] *Reads and
 Writes* takes the cycle as its central hypothesis (R1320): what happens in the world is focused reads and faceless
 writes in turn, continuous laws the cycle's limit. It is a hypothesis, predicting no new physics; its one handle on data
 is a bound on a tick, and its nearest precedent is Whitehead's process philosophy (*Reads and Writes*, "The central
@@ -1103,7 +1118,8 @@ written before it was run and its runs recorded as they came out, the killed one
 
 - §2: the one pole and the phasor against five other kernels, `plans/opl-plan.md`, `runs/opl/`; relays, `plans/sum-plan.md`.
 - §4: motion from reads and special relativity in shares, `plans/mot-plan.md`, `runs/mot/`; E² = (pc)² + (mc²)²,
-  `plans/emc-plan.md`, `runs/emc/`; time and the standpoint, `plans/tim-plan.md`, `runs/tim/`.
+  `plans/emc-plan.md`, `runs/emc/`; time and the standpoint, `plans/tim-plan.md`, `runs/tim/`; the clock (the heat
+  trail, Bondi's two clocks, an orbit's own clock), `plans/clk-plan.md`, `runs/clk/`.
 - §5: the moving sky, `plans/sra-plan.md`, `plans/srr-plan.md`, `runs/sra/`, `runs/srr/`; the quasar dipole,
   `plans/ebd-plan.md`, `runs/ebd/`; two boosts joined, `plans/twg-plan.md`, `runs/twg/`; loops that come home turned, `plans/hol-plan.md`,
   `runs/hol/`; a black hole's three layers, `plans/eho-plan.md`, `runs/eho/`, from `plans/discussion-note.md` item 21.
@@ -1270,6 +1286,9 @@ Lundeen, S. R. and Pipkin, F. M. (1981). Measurement of the Lamb shift in hydrog
 Lutz, T. E. and Kelker, D. H. (1973). On the use of trigonometric parallaxes for the calibration of luminosity systems.
 *Publications of the Astronomical Society of the Pacific* 85, 573.
 
+Mikkola, S. and Tanikawa, K. (1999). Explicit symplectic algorithms for time-transformed Hamiltonians.
+*Celestial Mechanics and Dynamical Astronomy* 74, 287–295.
+
 Oates, C. W., Vogel, K. R. and Hall, J. L. (1996). High precision linewidth measurement of laser-cooled atoms: resolution of the Na 3p ²P₃/₂
 lifetime discrepancy.
 *Physical Review Letters* 76, 2866.
@@ -1283,6 +1302,9 @@ Society* 55, 137.
 Penrose, R. and Rindler, W. (1984). *Spinors and Space-Time*, Volume 1. Cambridge University Press.
 
 Planck Collaboration (2020). Planck 2018 results VI: cosmological parameters. *Astronomy and Astrophysics* 641, A6.
+
+Preto, M. and Tremaine, S. (1999). A class of symplectic integrators with adaptive time step for separable
+Hamiltonian systems. *The Astronomical Journal* 118, 2532–2541.
 
 Schumacher, R. A. and Tarbet, B. (2009). A short Foucault pendulum free of ellipsoidal precession. arXiv:0902.1829.
 
