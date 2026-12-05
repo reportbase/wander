@@ -7689,6 +7689,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1496** (5 Dec 2026; a Gemini brief pasted, Tom: "Yes, proceed in that order. If you agree with Gemini points"; taken
+  where Claude agrees, R863): *Reads and Writes* §0 step 1 now gives a lone pivot every direction alike and no heat (it
+  said "and the heat on them", against R1286 and step 5); step 2 says the pick breaks that sameness; step 16 says a new
+  pivot is the same stage about a new place (R1107), the move the write with parallax (R1426), and a new pick from one
+  pivot recentres the stage (R1168, R1328); §1's "One point taken" aligned. Classical neighbours: §2 names Cayley–Klein
+  (Cayley 1859; Klein 1871) as the nearest metric geometry, giving the measure ds/(1 + κs²) and PYK's rule but not the
+  corner, and oriented projective geometry (Stolfi 1991); §9 gives w = CR(0, s; −i, i), Laguerre's formula (1853;
+  checked numerically); PYK and RAH point to them; "Classical neighbours of the chain" closes on Claude's placement.
+  Not taken: "re-picking spawns a fresh vantage" (R1168: one stage recentred), "stored picks make a DHV synthesis"
+  (R1405), "retires the old relation space" (R1107). Reference details from memory (Laguerre's pages to check).
 - **R1495** (5 Dec 2026; Tom: "Proceed", the review's last structural item): *Reads and Writes* §7's "Gravity, one"
   regrouped from two bold passages and eleven italic ones into five headed parts: "A write's own heat: the pull"; "One
   stage, even from a point" (the old "Even from a point", "One stage" and "One stage, from one length turned"); "Cauchy,
