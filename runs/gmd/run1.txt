@@ -1,0 +1,6 @@
+n=3: sets used 121, median on a point 79, slow 0; G1 worst 1.48e-45; G2 worst 8.42e-53; G3 moved 121/121; G5 worst 1.48e-45
+n=5: sets used 154, median on a point 46, slow 0; G1 worst 6.14e-46; G2 worst 4.3e-53; G3 moved 152/154; G5 worst 6.14e-46
+n=7: sets used 175, median on a point 25, slow 0; G1 worst 1.82e-45; G2 worst 2.95e-53; G3 moved 167/175; G5 worst 1.82e-45
+n=12: sets used 175, median on a point 25, slow 0; G1 worst 1.86e-45; G2 worst 1.48e-53; G3 moved 163/175; G5 worst 1.86e-45
+G6 1D: minimiser is the order median, exactly: True
+G7 n=7: depth below 4 in 170/170 sets (100.0%)

@@ -7689,6 +7689,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1486** (5 Dec 2026; Tom: "Yes", to running two of six classical results from a pasted list, Claude's assessment
+  being that the geometric median is a take, not a read):
+  - **GMD** (`plans/gmd-plan.md` + `runs/gmd/`, 60 digits): the geometric median's balance Σ(x − xᵢ)/‖x − xᵢ‖ = 0 cancels
+    every distance from it (G1), while the centroid follows a moved point (G2).
+    - It is a take with no falloff, in one family with the centroid and gravity's balance point.
+    - It is a place carried by scaling (G5), invariant only along its own rays (G3 killed at n = 12 by my 95%: 93.1%).
+    - It equals the order median only on the line (G6), and part from it in the plane (G7, 100% against my 20%).
+  - **RGC** (`plans/rgc-plan.md` + `runs/rgc/`, exact): turns of space by half-slopes compose as the plane's tangent
+    addition plus g₂ × g₁ (Q3, sign as predicted).
+    - That term is the whole of the order (Q5), and the half turn is the chart's horizon (Q6).
+    - Two quarter turns end 120° apart, each a 120° turn (Q7).
+    - Q8 killed by my factor: a small loop's leftover half-slope is 2ε²(g₂ × g₁), not ε².
+  - Both accounts are in *Reads and Writes* (§1 "Not every median is the read's"; §8 "Turns of space by their
+    half-slopes").
+  - **For new writing:** "directions only" does not make a statistic a read. A faceless sum of unit directions is a
+    take.
 - **R1485** (5 Dec 2026; review 7's item 5, a brief pasted by Tom): *Reads and Writes* §7's gravity passages regrouped,
   a refactor only. The lead and "Three layers, gravity first" stand first, then four homes:
   1. write geometry and the take–write cycle;

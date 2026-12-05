@@ -217,6 +217,21 @@ never narrows, the median does; an averaging gain control never settles under a 
 does) and killed the claim that a compressed record carries only a mean; run 2 sorted what a fixed memory does carry, as
 stated in "Start here".
 
+*Not every median is the read's* (R1486; GMD, `plans/gmd-plan.md`, exact at 60 digits). The geometric median of points
+in the plane is the place where their unit directions balance, Σ(x − xᵢ)/‖x − xᵢ‖ = 0.
+- Every distance from it cancels: a point pushed any distance along its ray from the median moves nothing (G1), while
+  the centroid follows it (G2).
+- It is still not a read. It sums unit directions over both hemispheres with no face: a take with no falloff, one of a
+  family with the centroid (pull ∝ r) and gravity's balance point (pull ∝ 1/r²).
+- It is a place in the frame, carried by scaling the world (G5), and its invariance holds only along its own rays
+  (G3).
+- Only on the line is it the order median, where a unit direction is a sign and the sum of signs a count (G6). In the
+  plane it is not a point that every line through it splits in half (G7).
+
+The read's median is an order statistic of one hemisphere's directions; "directions only" does not make a statistic a
+read. Classical (Weiszfeld 1937; Kuhn 1973; no closed form in radicals for five or more points, Bajaj 1988); the
+sorting is ours.
+
 **The stage is always the same.** The Cauchy relation space is the same for every shape. Whatever is met, a wall, a
 row of trees, a moon, a room or nothing at all, and at whatever size or distance, the read's directions are laid by one
 uniform turn with one heat, its corner at s = 1 and its exchange s ↔ 1/s; the shape changes only the paint and where it
@@ -2735,6 +2750,19 @@ through a boost, keeps the Möbius maps; neither is the other's image. A quarter
 120° away from the same two in the other order. What survives is the split between direction and payload, heat and paint,
 the corners and the wedge seen from home: both tests still sort every quantity, and every pair of thumbs still has its
 corner at the median, since those need only the exchange of two shares, not commuting turns. **Checked** (EUL).
+
+*Turns of space by their half-slopes* (R1486; RGC, `plans/rgc-plan.md`, exact in fractions). A turn by θ about the axis
+n̂ is held as the half-slope vector g = n̂·tan(θ/2) (Rodrigues 1840; Gibbs 1901), its matrix the Cayley transform
+I + 2(G + G²)/(1 + g·g), G = [g]×: rational, with no angle, no root and no trigonometric call.
+- Two turns compose as R(g₂)R(g₁) = R((g₁ + g₂ + g₂ × g₁)/(1 − g₁·g₂)). This is the plane's tangent addition plus one
+  term.
+- That term, g₂ × g₁, is the whole of the order: the two orders differ by exactly 2(g₂ × g₁)/(1 − g₁·g₂).
+- A small loop at ε comes back turned by the half-slope 2ε²(g₂ × g₁): holonomy, read in this chart.
+- Two quarter turns give (1, 1, −1) and (1, 1, 1), each a 120° turn, ending 120° apart.
+- The chart's horizon is the half turn, g₁·g₂ = 1, which no finite g reaches. Holding it needs the double cover (unit
+  quaternions), the completed account.
+
+Classical in every part (Cayley 1846); the sorting is ours.
 
 **Three loops.** Undo each of two motions in turn and see what is left. These are compositions, joinings, so each loop
 is the DHV's account of motions, not a read.

@@ -1073,6 +1073,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1485 (5 Dec; review 7's item 5): *Reads and Writes* §7's gravity regrouped, refactor only. After the lead and "Three
   layers", four homes ("Gravity, one" … "four"). Passages are moved whole, their quoted rulings left in SPN, every other
   sentence checked word for word. **New gravity passages go in one of the four homes; quote no ruling inline, tag it.**
+  GMD (`plans/gmd-plan.md` + `runs/gmd/gmd.py`, 5 Dec; SPN R1486; Tom: "Yes"): the geometric median, 60 digits. Its
+  balance cancels every distance from it, but it is a take with no falloff (one family with the centroid and gravity's
+  balance point), a place carried by scaling, the order median only on the line. G3 killed at n = 12 by my 95%.
+  RGC (`plans/rgc-plan.md` + `runs/rgc/rgc.py`, 5 Dec; SPN R1486): turns of space by half-slopes in exact fractions;
+  composition is tangent addition plus g₂ × g₁, that term the whole of the order, the half turn the horizon. Q8 killed
+  by my factor (a loop leaves 2ε²(g₂ × g₁)). Both in *Reads and Writes* §1 and §8. **For new writing: "directions
+  only" does not make a statistic a read.**
   COA (`plans/coa-plan.md` + `runs/coa/`, 3 Dec; SPN R1434; Tom: "1 2 then 5"): R1427/R1431 on sixteen Natural Earth
   islands at three scales (data not committed, sha256s in the plan). D1, D2 not killed (one pivot sees less of a finer coast,
   more pivots to see it); D3 killed by my band (place/see 3.24, not 1.3–2.5); D4 not killed in its letter, degenerate at
