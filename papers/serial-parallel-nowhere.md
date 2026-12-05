@@ -7689,6 +7689,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1500** (5 Dec 2026; Tom: "Update the physics paper"): R1498 carried into *Reads and Writes in Physics*: §4.1 "The
+  clock is a synthesis" (the read's own the heat trail of sweeps, the coordinate time the completed one); §5.1 Bondi's
+  two clocks as a corner (τ = √(t₁t₂)) and a mean ((t₁ + t₂)/2 = γτ); §6.4 the orbit's own clock keeping the ellipse
+  and parting from seconds, and "read-then-write" made take-then-write; the head's revision line, Code and data (CLK),
+  two references. No new claim.
 - **R1499** (5 Dec 2026; Tom: "Update the essays and demos"): R1496 and R1498 carried out. Essay 26 §7: the point taken
   alone has every direction alike and no heat. Essay 6 §2: what joins reads over time is a clock, a synthesis bridging the
   continuous and the discrete; the read's own the heat trail; Bondi's corner and mean; an orbit's clock not the
