@@ -7689,6 +7689,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1505** (5 Dec 2026; Tom: "1 then 2"): TCK run 2 predicted: the tick's precession coefficient in closed form,
+  C(e) = (π/8)(1/G⁴ − 5/G⁶), G² = 1 − e², from the leapfrog's modified Hamiltonian averaged over the orbit
+  (⟨W⟩ = 1/(16G⁵) − 1/(48G³)); derived after run 1's numbers were seen, so D1 is not blind; D2 (e = 0.9 at finer h)
+  and D3 (drift–kick–drift) are.
 - **R1503** (5 Dec 2026; Tom: "Go", to TCK): the central hypothesis's handle, a bound on the tick, from measured orbits
   (`plans/tck-plan.md`, `runs/tck/`), predictions before data. The take–write cycle's periapsis regresses by
   C(e)·(2πh/P)² an orbit (C(0.2056) = −1.81, C(0.5) = −3.95; T1's scaling clause killed at e = 0.9 by my bound).
