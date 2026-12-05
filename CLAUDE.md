@@ -1087,6 +1087,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   *Reads and Writes* §1's table, one paragraph in §7 "The same share elsewhere", the record in the runs file §7; Brewster's
   r_s an amplitude (Re w(n)), its slope rational (radicand n⁴). No routine Brewster data test; only an absorbing (n + ik)
   material or a thin film, where the exchange breaks.
+  R1489 (Tom: "run the §7 folding pass"): §7 compressed, no new claim, no result dropped; the read / gravity's take / DHV
+  split has one home, the table "A read, gravity's take and the DHV" (was "Two densities" and "Not the DHV, and only a
+  density"). **For new writing in §7: point to that table, don't re-argue the split; no history of superseded wording.**
   COA (`plans/coa-plan.md` + `runs/coa/`, 3 Dec; SPN R1434; Tom: "1 2 then 5"): R1427/R1431 on sixteen Natural Earth
   islands at three scales (data not committed, sha256s in the plan). D1, D2 not killed (one pivot sees less of a finer coast,
   more pivots to see it); D3 killed by my band (place/see 3.24, not 1.3–2.5); D4 not killed in its letter, degenerate at
