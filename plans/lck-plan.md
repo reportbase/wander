@@ -144,3 +144,27 @@ Predictions, on run 1's 33 shots and baselines:
   10⁻⁶ R, and the summed energy never rises from one commit to the next by more than 10⁻¹² of itself.
 
 Kill as before; L2′ if any shot differs in any bit under either configuration; L4′ at a half or more; L6 on any violation.
+
+### Run 2 (`runs/lck/lck.mjs group` and `both`, outputs `lck2-group.txt`, `lck2-both.txt`, `.json`), 5 Dec 2026: nothing killed
+
+Before the full run, break6 alone under change 1 was run once as a check of the code (bit for bit over five orders); the
+predictions were already written.
+
+- **L2′ not killed.** With one instant's events joined through touching balls, all 33 shots are the same bit for bit over five
+  orders, under rule 1's reach and under rule 2. Break6's difference was the instantaneous cascade in a touching cluster.
+- **L1′ not killed.** 33 of 33 pots the same as the global engine's (as the perturbed engine's); median final difference
+  8.7·10⁻¹⁵ of the table against the perturbed run's 5.0·10⁻¹⁴. The two configurations give the same numbers to the last
+  digit.
+- **L4′ not killed.** Rule 2's median share disturbed is 0 (mean 0.009) on the breaks.
+- **L5′ not killed.** 33 of 33 bit for bit at four times the top, under both.
+- **L6 not killed.** No violation, no overlap, the summed energy never rising.
+- (Run 1's L3, rerun with change 1: the naive engine still ends 18 of 21 breaks overlapping and pots as the global engine on
+  19 of 33.)
+
+Post hoc (`runs/lck/lck2-share.mjs`, `lck2-share.txt`, the 21 breaks under rule 2, 4,170 commits): L4′ passing so easily
+says more about the measure than the rule. At only 1.7% of commits does any other ball have an earlier next event; at the
+rest the event committed is the table's earliest, and nothing needs consulting under either rule. Run 1's share (0.93,
+every ball in reach at all) counted balls the rule never consulted, since it compares only with balls whose next event is
+earlier: L4's kill was in part my measure. The current energy halves V on average (V now over V at the strike: median
+0.44). So the local engine keeps no clock and consults almost nothing, but it also has almost nothing to do out of order: a
+pool table's events are rarely independent enough to run apart.

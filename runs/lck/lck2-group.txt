@@ -1,0 +1,42 @@
+half: pots G [[1,2]] P = L = naive =; dP 3.1e-15 dL 2.2e-17 dN 2.2e-17; seeds same true; commits 8 (global events 8); viol L 0 N 0 overlapN 0.0e+0; share med 1.000
+bank: pots G [[1,5]] P = L = naive =; dP 1.6e-15 dL 4.4e-17 dN 4.4e-17; seeds same true; commits 8 (global events 8); viol L 0 N 0 overlapN 0.0e+0; share med 0.750
+kick: pots G [[1,2]] P = L = naive =; dP 3.0e-15 dL 2.2e-16 dN 2.2e-16; seeds same true; commits 10 (global events 10); viol L 0 N 0 overlapN 0.0e+0; share med 1.000
+jump: left out (air ticks 114)
+masse: left out (air ticks 67)
+thin: pots G [[1,5]] P = L = naive =; dP 4.6e-15 dL 4.4e-17 dN 4.4e-17; seeds same true; commits 12 (global events 12); viol L 0 N 0 overlapN 0.0e+0; share med 1.000
+stun: pots G [[1,5]] P = L = naive =; dP 2.8e-16 dL 0.0e+0 dN 0.0e+0; seeds same true; commits 5 (global events 5); viol L 0 N 0 overlapN 0.0e+0; share med 1.000
+draw: pots G [[1,2]] P = L = naive =; dP 1.1e-15 dL 2.2e-17 dN 2.2e-17; seeds same true; commits 5 (global events 5); viol L 0 N 0 overlapN 0.0e+0; share med 1.000
+follow: pots G [[1,4]] P = L = naive =; dP 1.9e-15 dL 2.2e-17 dN 2.2e-17; seeds same true; commits 6 (global events 6); viol L 0 N 0 overlapN 0.0e+0; share med 1.000
+tworail: pots G [[1,0]] P = L = naive =; dP 1.5e-15 dL 1.8e-16 dN 1.8e-16; seeds same true; commits 13 (global events 13); viol L 0 N 0 overlapN 0.0e+0; share med 1.000
+cannon: pots G [] P = L = naive =; dP 5.0e-14 dL 8.4e-16 dN 1.5e-1; seeds same true; commits 22 (global events 22); viol L 0 N 0 overlapN 0.0e+0; share med 1.000
+combo: pots G [[2,5]] P = L = naive =; dP 8.9e-16 dL 2.2e-16 dN 2.2e-16; seeds same true; commits 10 (global events 10); viol L 0 N 0 overlapN 0.0e+0; share med 1.000
+throw: pots G [[2,2]] P = L = naive []; dP 1.7e-14 dL 1.3e-15 dN 1.0e+0; seeds same true; commits 16 (global events 16); viol L 0 N 0 overlapN 0.0e+0; share med 1.000
+row: pots G [[4,5]] P = L = naive =; dP 3.2e-15 dL 1.9e-16 dN 1.9e-16; seeds same true; commits 15 (global events 15); viol L 0 N 0 overlapN 0.0e+0; share med 1.000
+break: pots G [[13,4]] P = L = naive []; dP 4.7e-11 dL 3.4e-11 dN 1.0e+0; seeds same true; commits 275 (global events 281); viol L 0 N 0 overlapN 0.0e+0; share med 0.933
+break0: pots G [] P = L = naive =; dP 5.8e-15 dL 5.4e-15 dN 5.7e-1; seeds same true; commits 96 (global events 96); viol L 0 N 0 overlapN 1.7e+0; share med 1.000
+break1: pots G [] P = L = naive =; dP 4.0e-12 dL 1.7e-12 dN 7.5e-1; seeds same true; commits 116 (global events 113); viol L 0 N 0 overlapN 1.1e+0; share med 1.000
+break2: pots G [] P = L = naive [[15,5]]; dP 3.8e-12 dL 5.1e-12 dN 1.0e+0; seeds same true; commits 261 (global events 255); viol L 0 N 0 overlapN 1.1e+0; share med 0.867
+break3: pots G [] P = L = naive =; dP 1.5e-13 dL 4.1e-12 dN 6.9e-1; seeds same true; commits 274 (global events 277); viol L 0 N 0 overlapN 1.7e+0; share med 0.929
+break4: pots G [] P = L = naive =; dP 3.2e-13 dL 6.2e-13 dN 2.7e-1; seeds same true; commits 271 (global events 268); viol L 0 N 0 overlapN 5.0e-1; share med 0.857
+break5: pots G [[15,2],[13,2]] P = L = naive []; dP 1.3e-11 dL 1.7e-11 dN 1.0e+0; seeds same true; commits 217 (global events 205); viol L 0 N 0 overlapN 1.0e+0; share med 0.933
+break6: pots G [] P = L = naive =; dP 3.4e-10 dL 1.8e-5 dN 5.6e-1; seeds same true; commits 582 (global events 1039); viol L 0 N 0 overlapN 0.0e+0; share med 0.933
+break7: pots G [[0,2]] P = L = naive []; dP 8.9e-16 dL 8.0e-16 dN 1.0e+0; seeds same true; commits 69 (global events 69); viol L 0 N 0 overlapN 3.8e-1; share med 0.933
+break8: pots G [] P = L = naive [[0,2],[15,3]]; dP 1.0e-12 dL 1.8e-12 dN 1.0e+0; seeds same true; commits 140 (global events 146); viol L 0 N 0 overlapN 1.5e+0; share med 1.000
+break9: pots G [[0,5]] P = L = naive [[13,2]]; dP 4.9e-12 dL 1.7e-4 dN 1.0e+0; seeds same true; commits 245 (global events 278); viol L 0 N 0 overlapN 0.0e+0; share med 0.933
+break10: pots G [[0,5]] P = L = naive =; dP 5.6e-13 dL 6.1e-13 dN 6.1e-1; seeds same true; commits 152 (global events 158); viol L 0 N 0 overlapN 2.0e-1; share med 1.000
+break11: pots G [[0,2]] P = L = naive []; dP 1.0e-12 dL 2.3e-5 dN 1.0e+0; seeds same true; commits 286 (global events 380); viol L 0 N 0 overlapN 1.3e+0; share med 0.867
+break12: pots G [] P = L = naive [[4,4]]; dP 2.5e-14 dL 8.7e-14 dN 1.0e+0; seeds same true; commits 224 (global events 230); viol L 0 N 0 overlapN 4.0e-1; share med 1.000
+break13: pots G [[0,5]] P = L = naive []; dP 2.3e-16 dL 2.9e-16 dN 1.0e+0; seeds same true; commits 71 (global events 71); viol L 0 N 0 overlapN 1.4e+0; share med 0.933
+break14: pots G [[0,5]] P = L = naive =; dP 3.2e-12 dL 9.6e-14 dN 7.6e-1; seeds same true; commits 146 (global events 152); viol L 0 N 0 overlapN 8.0e-2; share med 0.933
+break15: pots G [[13,5]] P = L = naive []; dP 6.9e-12 dL 8.7e-11 dN 1.0e+0; seeds same true; commits 210 (global events 210); viol L 0 N 0 overlapN 3.1e-1; share med 1.000
+break16: pots G [[0,2]] P = L = naive []; dP 4.5e-13 dL 3.3e-13 dN 1.0e+0; seeds same true; commits 223 (global events 229); viol L 0 N 0 overlapN 3.8e-1; share med 0.857
+break17: pots G [[13,2]] P = L = naive []; dP 1.0e-11 dL 2.6e-11 dN 1.0e+0; seeds same true; commits 413 (global events 410); viol L 0 N 0 overlapN 6.1e-1; share med 0.933
+break18: pots G [] P = L = naive =; dP 1.7e-15 dL 2.8e-15 dN 4.1e-1; seeds same true; commits 78 (global events 78); viol L 0 N 0 overlapN 1.1e+0; share med 0.933
+break19: pots G [[0,5]] P = L = naive []; dP 3.5e-13 dL 2.9e-12 dN 1.0e+0; seeds same true; commits 96 (global events 105); viol L 0 N 0 overlapN 1.4e+0; share med 0.933
+
+L1 {"kept":33,"potsSameP":33,"potsSameL":33,"medDP":4.9804604884684525e-14,"medDL":8.730793865652231e-14}
+L2 {"allSeedsBitSame":true,"shotsDiffering":[]}
+L3 {"breaks":21,"causalityBrokenBreaks":18,"potsSameNaive":19}
+L4 {"medianShareBreaks":0.9333333333333333,"medianShareAll":0.9333333333333333}
+L5 {"same":33,"of":33,"differ":[]}
+L6 {"violations":0,"maxOverlap":0,"maxErise":0}
