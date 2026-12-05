@@ -1,0 +1,14 @@
+gamma=0.5: the scale matching l=1 after composing: 0.82449092 (plane: 0.8)
+  l=1: composed 0.06721536351  family at that scale 0.06721536351  differ 0.0
+  l=2: composed 0.006639231824  family at that scale 0.00590829293  differ 0.000731
+  l=3: composed 0.0006998684247  family at that scale 0.0005453684131  differ 0.000155
+  l=4: composed 7.547613208e-5  family at that scale 5.123389274e-5  differ 2.42e-5
+  l=5: composed 8.22650271e-6  family at that scale 4.853303541e-6  differ 3.37e-6
+  l=6: composed 9.018685815e-7  family at that scale 4.618610744e-7  differ 4.4e-7
+gamma=0.05: the scale matching l=1 after composing: 0.10057453 (plane: 0.099750623)
+  l=1: composed 0.7674448632  family at that scale 0.7674448632  differ 0.0
+  l=2: composed 0.6200138262  family at that scale 0.6190433723  differ 0.00097
+  l=3: composed 0.5046722127  family at that scale 0.5030523204  differ 0.00162
+  l=4: composed 0.4118205281  family at that scale 0.409816773  differ 0.002
+  l=5: composed 0.336436921  family at that scale 0.3342426928  differ 0.00219
+  l=6: composed 0.2750219742  family at that scale 0.2727733021  differ 0.00225
