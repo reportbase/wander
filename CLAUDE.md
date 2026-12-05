@@ -975,6 +975,11 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   R1462 (4 Dec; a third Gemini critique, taken where Claude agrees): π needs facings joined (not "both hemispheres"); RWC's
   bodies take the pull, its shared tick the DHV's, the cycle without it untested; R1106's two facings the halves of one
   quarter turn; the distance overlay's sech a chart chosen, not derived. What a read holds in space settled by R1463.
+  MMT run 1 (`runs/mmt/mmt.py <1|2|3|4>`, 5 Dec; SPN R1478; Tom: "1"): cases 1, 3 not killed (the running mean flat on a
+  Cauchy ratio, the median at N^(−½); a mean-absolute AGC unsettled under a Cauchy amplitude, the log detector settling);
+  case 1's EMA clause false in substance (scale 1 whatever τ); case 2 killed (P², five numbers, tracks the median at N^(−½):
+  "a compressed history can carry only a mean" in *Reads and Writes* is wrong as stated, not yet changed); case 4 killed by
+  my set-up (a wrapped phase has no open horizon). Case 2 takes about twelve minutes (numba).
   R1461 (4 Dec; Gemini's critique, Tom: "yes"): "Start here" on the lighthouse; the stage's median had, the paint's computed; a
   compressed history carries only a mean, narrowing only for a finite first moment; the present facing an open horizon holds
   a median. MMT planned (`plans/mmt-plan.md`). **Say "finite first moment", never "bounded", for when a mean settles.**

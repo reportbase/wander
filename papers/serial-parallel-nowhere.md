@@ -7658,6 +7658,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the quartic only within reach). All fifteen challenges solve by their reference shots on both integrators as before, and
   `scaleTest(4, refShots())` is bit for bit on both; the 35 full-size shots unchanged. Games carries the engine verbatim,
   so it is copied there. `runs/lck/lck4-holes.mjs` now reads the engine before the fix from git.
+- **R1478** (5 Dec 2026; Tom: "1", to "run MMT"): MMT run 1 (`plans/mmt-plan.md`, `runs/mmt/mmt.py`), seeded, the plan's
+  readings written before the output. Case 1 not killed in its letter (the running mean's spread flat, the median's slope
+  −0.479), its moving-average clause false in substance (an EMA of Cauchy draws is a Cauchy of scale 1 whatever τ; my 20%
+  test passed on noise). Case 2 killed: P², five numbers of fixed memory, tracked the median at N^(−½) to N = 10⁶ on normal
+  and exponential streams, so *Reads and Writes*' "a compressed history of writes can carry only a mean" is wrong as
+  stated (an exact median still needs a growing record, Munro and Paterson; a mean is exact in any order). Case 3 not
+  killed (the mean-absolute AGC unsettled under a Cauchy amplitude, slope −0.08; the log detector −0.50). Case 4 killed by
+  my set-up: a phase is a closed circle, no open horizon, and the mixer's sin e bounds the tail (ratio 1.12, not 2). The
+  paper's sentence not yet changed; put to Tom.
 - **R1475** (5 Dec 2026; Tom: "What's next for events.  Is it helping or thesis?", then "Yes"): LCK run 3, predictions
   first. A constant cap (twice the strongest strike's speed, carried in like light's speed) in place of rule 2's bound from
   the table's total energy: M1 not killed (33 of 33 shots, pots and five orders bit for bit, no violation), and post hoc the

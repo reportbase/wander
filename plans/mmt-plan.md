@@ -80,4 +80,43 @@ is of the sorting: whether "present facing a horizon" and "compressed record" pi
   Cauchy's; loop gain μ = 0.01, 20,000 steps, the lock point the loop's mean over the second half; 100 runs. "Sits within
   0.05 rad" is read as every run's lock within 0.05; "spread" as the standard deviation over runs.
 
-(Results below, added after the run.)
+### Run 1: results (5 Dec)
+
+Outputs in `runs/mmt/run1-c14.txt`, `run1-c2.txt`, `run1-c3.txt`, `mmt-out.json`. Cases 1, 3 and 4 run in seconds, case 2
+in about twelve minutes.
+
+- **Case 1, not killed in its letter; its moving-average clause false in substance.** The running mean's spread stayed
+  flat (IQR 2.18 at N = 10, 1.86 at 10⁴, 1.96 at 10⁵); the running median's fell with slope −0.479 (10² to 10⁵). The
+  moving average's floor was 2.06, 1.67 and 1.81 at τ = 10, 100 and 1,000, so my 20% test for "set by its time constant"
+  passed (ratio 1.23). That is sampling noise: a moving average of standard Cauchy draws is exactly a Cauchy of scale equal
+  to the sum of its weights, 1 − (1 − 1/τ)^(20τ), within 10⁻⁸ of 1 at every τ here, so its IQR is 2 whatever τ is. The
+  plan's clause was wrong and my measure let noise pass it.
+- **Case 2, killed.** The running mean fell as N^(−½) (slopes −0.495 to −0.507); the reservoir's median floored past K²
+  for K = 16, 64, 256 on both streams (slopes past K² between −0.024 and +0.021). The reservoir's floor is its
+  construction: on an iid stream a reservoir is K iid draws, so its median's error is the K-sample median's, never mind N.
+  P², five numbers of fixed memory, did not floor: its error fell from 0.139 at N = 10² to 0.00119 at 10⁶ (normal, slope
+  −0.518) and from 0.107 to 0.00102 (exponential, −0.490). A compressed record carried a median, narrowing as N^(−½).
+- **Case 3, not killed.** Under the Cauchy-scaled amplitude the mean-absolute loop's log-gain spread fell only from 0.468
+  to 0.329 over windows of 10³ to 10⁵ (slope −0.077); the log loop's fell as −0.498. Under the lognormal both settled
+  (−0.524, −0.543).
+- **Case 4, killed.** Under the wrapped Cauchy the sign detector held every lock within 0.0213 rad, but the mixer's
+  spread was only 1.12 times the sign detector's (sd 0.0093 against 0.0083), not twice; under the wrapped normal the ratio
+  was 0.80, within 30%.
+
+**Post hoc.**
+
+- Case 4's kill is my set-up, by the plan's own rule: a phase is a direction on a closed circle, so it faces no open
+  horizon (on a circle the horizon closes and a mean returns, HZT's H5). The mixer acts on sin e, which is bounded, so a
+  wrapped Cauchy's wild errors arrive bounded and the mixer is not ruined. The structure rule, applied properly, predicted
+  no large gap; I wrote the case as if a heavy tail alone were an open horizon. Untested: a detector acting on the
+  unbounded chart (tan e) would be the open-horizon case.
+- Case 2's kill is substantive, and it reaches the paper. *Reads and Writes*' "Start here" says "a compressed history of
+  writes can carry only a mean". P² is Robbins and Monro's kind of tracker (stochastic approximation; the papers' archived
+  OFS §7.6 named "a median in two registers"), and it carries a median in five numbers whose error falls as N^(−½) on a
+  stationary stream. What stays true: an exact median of a history needs memory growing with it (Munro and Paterson), and a
+  running mean is exact in two numbers whatever the order of the stream. Untested candidate for the corrected line: a
+  compressed record carries the mean exactly and in any order; it carries a median only approximately, and only while the
+  stream holds still (P²'s markers, adjusted by counts, follow the order the values came in). A run with a drifting or
+  adversarially ordered stream would test it.
+- So of the plan's two interlocked axes, the present-facing-a-horizon half held where it applied (cases 1 and 3), and the
+  compressed-record half failed (case 2).
