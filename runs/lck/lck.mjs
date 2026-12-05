@@ -113,7 +113,10 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
         const items = []; const ids = new Set();
         for (const i of C) for (const e of N[i].items) { const key = e.k + ':' + e.i + ':' + (e.j ?? e.s ?? e.h ?? e.id ?? ''); if (!ids.has(key)) { ids.add(key); items.push(e); } }
         if (opts.naive) for (const e of items) if (e.k === 'ball') for (const q of [e.i, e.j]) if (!C.includes(q)) C.push(q);
-        for (const i of C) { if (T[i] > tau + TOL) violations++; const dt = tau - T[i], m = M[i]; advanceBall(B[i], m, dt, moving(m) && Math.abs(T[i] + m.T - tau) <= TOL); T[i] = tau; }
+        for (const i of C) { if (T[i] > tau + TOL) violations++; const m = M[i], end = moving(m) && Math.abs(T[i] + m.T - tau) <= TOL;
+            // a law that ends here is run its own whole length (run 1 hung: a slip ending within a rounding of the ball's clock gave
+            // dt = 0, which advanceBall skips, so the slip never ended and the same event came back without end)
+            advanceBall(B[i], m, end ? m.T : tau - T[i], end); T[i] = tau; }
         const ord = { hole: 0, ball: 1, seg: 2, pt: 2, end: 3 };
         items.sort((a, b) => ord[a.k] - ord[b.k] || a.i - b.i || (a.j ?? 0) - (b.j ?? 0) || String(a.s ?? a.id ?? '').localeCompare(String(b.s ?? b.id ?? '')));
         for (const e of items) if (e.k === 'hole') { const b = B[e.i]; if (b.sunk) continue; b.sunk = true; b.vx = b.vz = b.wx = b.wy = b.wz = 0; sunk.push({ n: b.n, pocket: HOLES[e.h].name, t: tau }); }
@@ -156,6 +159,7 @@ const median = a => { const s = a.slice().sort((x, y) => x - y); return s.length
 
 const rows = [], out = { shots: [] };
 for (const sh of S) {
+    const t0 = performance.now(); console.error('start', sh.id);
     const g = glob(sh); if (g.airTicks > 0) { rows.push(`${sh.id}: left out (air ticks ${g.airTicks})`); continue; }
     const p = glob(sh, 2 ** -50), runs = [1, 2, 3, 4, 5].map(seed => loc(sh, { seed }));
     if (runs.some(r => r.air)) { rows.push(`${sh.id}: left out (a ball left the cloth in the local engine)`); continue; }
@@ -165,7 +169,7 @@ for (const sh of S) {
         commits: l.commits, events: g.events, violationsL: l.violations, violationsN: naive.violations ?? null, overlapN: naive.overlap ?? null,
         shareMedian: median(l.share), shares: l.share };
     out.shots.push(o);
-    rows.push(`${sh.id}: pots G ${o.potsG} P ${o.potsP === o.potsG ? '=' : o.potsP} L ${o.potsL === o.potsG ? '=' : o.potsL} naive ${o.potsN === o.potsG ? '=' : o.potsN}; dP ${o.dP.toExponential(1)} dL ${o.dL.toExponential(1)} dN ${o.dN?.toExponential(1)}; seeds same ${o.seedsBitSame}; commits ${o.commits} (global events ${o.events}); viol L ${o.violationsL} N ${o.violationsN} overlapN ${o.overlapN?.toExponential(1)}; share med ${o.shareMedian.toFixed(3)}`);
+    console.error(`${sh.id} ${(performance.now() - t0) | 0} ms`); rows.push(`${sh.id}: pots G ${o.potsG} P ${o.potsP === o.potsG ? '=' : o.potsP} L ${o.potsL === o.potsG ? '=' : o.potsL} naive ${o.potsN === o.potsG ? '=' : o.potsN}; dP ${o.dP.toExponential(1)} dL ${o.dL.toExponential(1)} dN ${o.dN?.toExponential(1)}; seeds same ${o.seedsBitSame}; commits ${o.commits} (global events ${o.events}); viol L ${o.violationsL} N ${o.violationsN} overlapN ${o.overlapN?.toExponential(1)}; share med ${o.shareMedian.toFixed(3)}`);
 }
 const K = out.shots, br = K.filter(o => o.id.startsWith('break'));
 out.L1 = { kept: K.length, potsSameP: K.filter(o => o.potsP === o.potsG).length, potsSameL: K.filter(o => o.potsL === o.potsG).length, medDP: median(K.map(o => o.dP)), medDL: median(K.map(o => o.dL)) };

@@ -59,3 +59,11 @@ My expectations: L1 and L2 hold; L3 holds (on a break the cue ball races ahead o
 bound from the strike's whole energy and so its reach is wide early in a break; L5 holds if every tolerance is of the top.
 
 ## Runs
+
+### Run 1 (`runs/lck/lck.mjs`), 5 Dec 2026: stopped by my code, nothing measured
+
+The run hung on break4 and was stopped at the half hour. A sliding ball's slip ended within one rounding of its own clock:
+τ = t_i + T rounded to t_i, `advanceBall` skips dt = 0, so the slip never ended and the same event was committed without end
+(commit 300 on: ball 12's end, again and again). The global engine does not meet it, since it advances the table by its least
+root and its end flag carries the snap. Fixed: a law that ends at an event is run its own whole length (dt = T). The
+predictions above are unchanged for run 1b.
