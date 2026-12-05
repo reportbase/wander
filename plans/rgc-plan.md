@@ -71,8 +71,9 @@ All checks are equalities of fractions.
 - **Q7 not killed.**
   - x then y gives g = (1, 1, −1); y then x gives (1, 1, 1).
   - Both are 120° turns (‖g‖² = 3).
-  - Their axes are body diagonals with cosine ⅓ between them (70.5°). So §8's "120° apart" is each composite's angle,
-    not the angle between the axes.
+  - Their axes are body diagonals with cosine ⅓ between them (70.5°).
+  - The two end orientations differ by a 120° turn too: the relative half-slope is (1, −1, 1), g·g = 3, checked after
+    the run. So §8's "ends 120° away from the same two in the other order" is right as written.
 - **Q8 killed by my factor.** The loop (g₁, g₂, −g₁, −g₂) at ε comes back with half-slope **2**ε²(g₂ × g₁) + O(ε³), not
   ε²(g₂ × g₁).
   - Post hoc (`rgc-q8-posthoc.py`): the coefficient along g₂ × g₁ is 1.961–1.9998 at ε = 1/100 and 1.999996–2.0000 at
