@@ -1,0 +1,6 @@
+crowd9-0 {"reversedSamePots":true,"shuffledSamePots":true,"sunk":11}
+crowd9-1 {"reversedSamePots":true,"shuffledSamePots":true,"sunk":11}
+crowd9-2 {"reversedSamePots":true,"shuffledSamePots":true,"sunk":7}
+crowd11-0 {"reversedSamePots":true,"shuffledSamePots":true,"sunk":10}
+crowd11-1 {"reversedSamePots":true,"shuffledSamePots":true,"sunk":10}
+crowd11-2 {"reversedSamePots":true,"shuffledSamePots":true,"sunk":6}

@@ -273,3 +273,44 @@ Predictions:
 
 Kill: G1 if crowd9-2 keeps the global pots under `earliest` (then the order of commits mattered); G2, G3 on any break that
 parts as stated; G4 at 0.1 or more for either contact (then the amplifier is not a graze, and the reading is wrong).
+
+### Run 4 (`node runs/lck/lck.mjs run4`, output `lck4.txt`, `lck4.json`), 5 Dec 2026
+
+- **G1 not killed.** Under `earliest` crowd9-2 still parts from `simulateEvents` in its pots and crowd11-1 by 2·10⁻¹¹ of the
+  table; `earliest` gives exactly the default engine's numbers on all six. The order of commits is not the cause.
+- **G2 killed.** With `earliest` and `sync` (the global order of events and the global carrying of every ball) crowd9-2 and
+  crowd11-1 still part from the global pots. The order of arithmetic is not the cause either.
+- **G3 killed.** With `sync` and a random order, no break is bit for bit over five orders and three part from the global pots:
+  carrying balls to the times of commits made out of order makes the arithmetic depend on the order, as I half expected.
+- **G4 killed.** The contacts run 3 named as the parting point are not grazes: crowd9-2's 0.97 (nearly head on), crowd11-1's
+  0.12. Run 3's reading (a graze amplifying rounding) is wrong.
+
+### Post hoc (`lck4-posthoc.mjs`, `node runs/lck/lck.mjs run4post` and `run4post b|c|d`; `lck4-holes.mjs`)
+
+- Resolving every event within TOL of the earliest at one instant, as the global engine does (`lumpAll`), changes nothing:
+  the same two breaks part (`lck4-posthoc.txt`).
+- The global engine is not fragile there: with the balls listed reversed or shuffled it sinks the same balls in the same
+  pockets on all six (`lck4-posthoc-b.txt`).
+- Compared as sets (ball and pocket), crowd11-1's pots are the same in both engines; only the times differ, by up to 0.47 s
+  for one ball, while every final place agrees to 2·10⁻¹¹ (`lck4-posthoc-c.txt`). Run 3's contact times were no locator
+  either: the two engines log some contact times 10⁻⁷ apart where their places agree to 10⁻¹⁰.
+- **Where each engine says a ball went down** (`lck4-posthoc-d.txt`): the local engine sinks each ball as its centre reaches
+  the hole's edge (1.00 to 1.03 hole radii a frame before). The global engine sinks crowd11-1's ball 29 when the global
+  frames already had it 0.55 hole radii from the pocket's centre, and ball 36 at 0.92; in crowd9-2 it never sinks ball 4,
+  which its own frames bring to 1.004 radii and the local engine sinks.
+- **The cause is a bug in `simulateEvents`**, not the clocks: it asks for a ball's rails, noses *and holes* only when the
+  ball is outside `CUSH_BOX` less its radius and its reach, a test that holds for every rail and nose (the box is drawn so)
+  but not for the holes, whose corner circles reach inside the box. For a full ball the box's corner lies 0.90 hole radii from
+  the corner pocket's centre (a sliver of the hole inside the box); for crowd pool's half-size balls 0.53. A ball there is
+  not asked about the hole until it leaves the box's margin, and can roll across the pocket's circle without falling. The
+  tick checks holes before its box test and has no such gap. The global engine's horizon is the whole table's next event, so
+  its reach is small in a crowd and the test skips often; the local engine's horizon is the ball's own, and its larger reach
+  mostly escapes the same code.
+- **Patched in a copy** (`lck4-holes.mjs`: the hole loop out of the box test, the engine file unchanged): on the 35 full-size
+  shots of runs 1–3 nothing changes; on the six crowd breaks the global engine now sinks crowd9-2's ball 4 (the local
+  engine's pots) and moves a sinking's time on six breaks, crowd11-1's by 0.47 s, to where the local engine had it.
+
+So the crowd's partings in run 3 were the global engine's error, which the local engine, run another way, did not make. Run
+3's M2 kill stands in its letter (the engines did part) but its account is replaced: nothing found here costs the local
+engine causality or needs a shared clock. Games play crowds (past 40 balls) on the tick, which has no gap, and full-size
+balls lose at most a sliver; the engine's fix is put to Tom, not made here.

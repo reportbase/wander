@@ -1,0 +1,6 @@
+crowd9-0 {"lumpSync":{"potsSame":true,"d":1.3753536087790507e-10,"part":null},"lumpNoSync":{"potsSame":true,"d":3.0063129763391314e-11}}
+crowd9-1 {"lumpSync":{"potsSame":true,"d":4.85888485002306e-10,"part":{"i":159,"p":[14,19,0.3362469752938012],"q":[14,19,0.33624683042322234]}},"lumpNoSync":{"potsSame":true,"d":7.806566559853678e-10}}
+crowd9-2 {"lumpSync":{"potsSame":false,"d":1,"part":{"i":277,"p":[20,44,2.625374104105832],"q":[20,44,2.62537417291896]}},"lumpNoSync":{"potsSame":false,"d":1}}
+crowd11-0 {"lumpSync":{"potsSame":true,"d":4.889121107964911e-10,"part":{"i":330,"p":[45,48,1.978711784557934],"q":[45,48,1.9787117835465715]}},"lumpNoSync":{"potsSame":true,"d":2.429350054455881e-10}}
+crowd11-1 {"lumpSync":{"potsSame":false,"d":9.774780984628251e-11,"part":{"i":419,"p":[39,48,2.4435089420208973],"q":[39,48,2.4435089436683155]}},"lumpNoSync":{"potsSame":false,"d":2.0237189701788338e-11}}
+crowd11-2 {"lumpSync":{"potsSame":true,"d":1.0993964738581496e-9,"part":{"i":389,"p":[36,55,1.5340453496281723],"q":[36,55,1.5340453510455756]}},"lumpNoSync":{"potsSame":true,"d":4.781052886926318e-10}}

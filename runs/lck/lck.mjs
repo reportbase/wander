@@ -87,7 +87,7 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
     // and rule 2's flood of disturbed regions (plans/lck-plan.md, run 2)
     const energy = () => { let e = 0; for (const b of B) if (!b.sunk) e += 0.5 * b.m * (b.vx * b.vx + b.vz * b.vz + b.vy * b.vy) + 0.2 * b.m * b.r * b.r * (b.wx * b.wx + b.wy * b.wy + b.wz * b.wz); return e; };
     const trav = (j, t) => { const m = M[j]; if (!moving(m)) return 0; const dt = Math.max(0, Math.min(t, T[j] + m.T) - T[j]); return Math.hypot(B[j].vx, B[j].vz) * dt + 0.5 * Math.hypot(m.ax, m.az) * dt * dt; };
-    let Vnow = opts.cap || V, Erise = 0, Elast = energy(); let ooo = 0; const oooShare = [];   // (run 3: a constant cap in place of the energy; the commits with any other ball earlier)
+    let Vnow = opts.cap || V, Erise = 0, Elast = energy(); let ooo = 0; const oooShare = [], grazes = [];   // (run 3: a constant cap in place of the energy; the commits with any other ball earlier)
     function flood(c) {   // the disturbed balls for candidate c, or null when a participant's exact path meets one
         const tau = c.tau, rho = new Array(n).fill(0), dist = new Array(n).fill(false); let tmin = Infinity;
         for (let k = 0; k < n; k++) { if (B[k].sunk || c.C.includes(k)) continue;
@@ -131,6 +131,10 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
                             cands[a] = { tau: Math.min(cands[a].tau, cands[b].tau), C: [...cands[a].C, ...cands[b].C].sort((x, y) => x - y) };
                             cands.splice(b, 1); merged = true; break outer; } } } }
         }
+        if (opts.lumpAll && cands.length) {   // (run 4, post hoc: as the global engine, every candidate within TOL of the earliest is one event, touching or not)
+            const t0 = Math.min(...cands.map(c => c.tau)), L = cands.filter(c => c.tau <= t0 + TOL), rest = cands.filter(c => c.tau > t0 + TOL);
+            cands.length = 0; cands.push({ tau: t0, C: [...new Set(L.flatMap(c => c.C))].sort((x, y) => x - y) }, ...rest);
+        }
         if (opts.rule2) { const e = energy(); if (e > Elast * (1 + 1e-12)) Erise = Math.max(Erise, e / Elast - 1); Elast = e; if (!opts.cap) Vnow = Math.sqrt(2 * e / mMin); }
         let pick;
         if (opts.naive) pick = cands[Math.floor(rnd() * cands.length)];
@@ -139,7 +143,7 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
             if (opts.rule2) {
                 const ok2 = []; for (const c of cands) { const f = flood(c); if (f !== null) ok2.push({ c, f }); }
                 if (!ok2.length) throw new Error('nothing committable');
-                const p2 = ok2[Math.floor(rnd() * ok2.length)]; pick = p2.c; share.push(p2.f);
+                const p2 = opts.earliest ? ok2.slice().sort((a, b) => a.c.tau - b.c.tau || Math.min(...a.c.C) - Math.min(...b.c.C))[0] : ok2[Math.floor(rnd() * ok2.length)]; pick = p2.c; share.push(p2.f);   // (run 4: earliest, the global order)
                 if (B.some((b, k) => !b.sunk && !pick.C.includes(k) && N[k].t < pick.tau - TOL)) { ooo++; oooShare.push(p2.f); }
             } else {
             const ok = cands.filter(c => { for (let k = 0; k < n; k++) { if (B[k].sunk || c.C.includes(k) || !(N[k].t < c.tau - TOL)) continue; if (c.C.some(i => reachOf(i, k, c.tau))) return false; } return true; });
@@ -163,7 +167,10 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
         const ord = { hole: 0, ball: 1, seg: 2, pt: 2, end: 3 };
         items.sort((a, b) => ord[a.k] - ord[b.k] || a.i - b.i || (a.j ?? 0) - (b.j ?? 0) || String(a.s ?? a.id ?? '').localeCompare(String(b.s ?? b.id ?? '')));
         for (const e of items) if (e.k === 'hole') { const b = B[e.i]; if (b.sunk) continue; b.sunk = true; b.vx = b.vz = b.wx = b.wy = b.wz = 0; sunk.push({ n: b.n, pocket: HOLES[e.h].name, t: tau }); }
-        for (const e of items) if (e.k === 'ball') meet(B[e.i], B[e.j], log, true);
+        for (const e of items) if (e.k === 'ball') {   // (run 4: how square each contact is, closing over relative speed)
+            const A = B[e.i], Bb = B[e.j], nx = Bb.x - A.x, nz = Bb.z - A.z, d = Math.hypot(nx, nz), rx = Bb.vx - A.vx, rz = Bb.vz - A.vz, rel = Math.hypot(rx, rz);
+            grazes.push({ t: tau, a: A.n, b: Bb.n, sq: rel > 0 ? -(rx * nx + rz * nz) / (d * rel) : NaN });
+            meet(A, Bb, log, true); }
         for (const e of items) {
             if (e.k !== 'seg' && e.k !== 'pt') continue;
             const b = B[e.i]; if (b.sunk) continue; let nn;
@@ -172,18 +179,23 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
             han(b, nn); cushions.push({ n: b.n, t: tau });
         }
         for (const i of C) M[i] = motionOf(B[i]);
+        if (opts.sync) for (let k = 0; k < n; k++) {   // (run 4: every other ball carried to this time, as the global engine carries all)
+            if (B[k].sunk || C.includes(k) || !(T[k] < tau) || !(N[k].t > tau + TOL)) continue;
+            advanceBall(B[k], M[k], tau - T[k], false); T[k] = tau; M[k] = motionOf(B[k]); }
         if (M.some(m => m.ph === 'air')) return { air: true };
         N = B.map((_, i) => nextOf(i));
     }
     let overlap = 0;
     for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) { if (B[i].sunk || B[j].sunk) continue; const d = Math.hypot(B[i].x - B[j].x, B[i].z - B[j].z); overlap = Math.max(overlap, (B[i].r + B[j].r - d) / R); }
     contacts.sort((a, b) => a.t - b.t); sunk.sort((a, b) => a.t - b.t);
-    return { final: B, contacts, sunk, cushions, commits, violations, overlap, share, V, Erise, ooo, oooShare };
+    return { final: B, contacts, sunk, cushions, commits, violations, overlap, share, V, Erise, ooo, oooShare, grazes };
 }`;
-const EXPOSE = '\n;this.E = { simulate, simulateEvents, ballOf, HEAD: () => HEAD, simulateLocal, refShots, LAYOUTS, strikeOf, setTop, D, MU_TIP, R: () => R, G: () => G, LX: () => LX };';
+const EXPOSE = '\n;this.E = { HOLES: () => HOLES, FRAME: () => FRAME, simulate, simulateEvents, ballOf, HEAD: () => HEAD, simulateLocal, refShots, LAYOUTS, strikeOf, setTop, D, MU_TIP, R: () => R, G: () => G, LX: () => LX };';
 const ctx = vm.createContext({ Math, Float32Array, console });
 vm.runInContext(readFileSync('pool-engine.js', 'utf8') + LOCAL + EXPOSE, ctx);
 const E = ctx.E;
+if (process.argv[2] === 'run4post') { const P = await import('./lck4-posthoc.mjs'); await (process.argv[3] === 'b' ? P.post4b(E) : process.argv[3] === 'c' ? P.post4c(E) : process.argv[3] === 'd' ? P.post4d(E) : P.post4(E)); process.exit(0); }
+if (process.argv[2] === 'run4') { const { run4 } = await import('./lck4.mjs'); await run4(E); process.exit(0); }
 if (process.argv[2] === 'run3post') { const { post } = await import('./lck3-posthoc.mjs'); await post(E); process.exit(0); }
 if (process.argv[2] === 'run3') { const { run3 } = await import('./lck3.mjs'); await run3(E); process.exit(0); }
 
