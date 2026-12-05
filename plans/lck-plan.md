@@ -168,3 +168,38 @@ every ball in reach at all) counted balls the rule never consulted, since it com
 earlier: L4's kill was in part my measure. The current energy halves V on average (V now over V at the strike: median
 0.44). So the local engine keeps no clock and consults almost nothing, but it also has almost nothing to do out of order: a
 pool table's events are rarely independent enough to run apart.
+
+## Run 3: the table's energy taken out, and a crowded table (predictions written before the code)
+
+5 Dec 2026, Tom: "What's next for events.  Is it helping or thesis?", then "Yes" to this test. Run 2's rule 2 consults
+almost nothing, but its bound on speed is still the table's *total* energy, summed over every ball: no ball can read that
+from where it is, so a number of the whole table stays under the local rule. And a 15-ball table has almost nothing to run
+out of order (1.7% of commits). Run 3 changes both, as options, the engine unchanged:
+
+1. **A constant cap in place of the energy (`cap`).** Rule 2's flood grows a disturbed region by a speed c fixed for the
+   table before the shot, never read from its state: c = 2·v₆₀, twice the white's speed at the strongest strike the game
+   allows (power 60; the factor 2 for a heavy ball meeting a light one, which can leave at up to 2/(1 + m′/m) of its speed).
+   It is an amount carried in, as light's speed is, not a read.
+2. **Crowded tables.** Crowd pool's racks, built as the games page builds them (`rackCr`): balls half a pool ball across and
+   an eighth of its weight in a triangle of 9 rows (45 balls) and 11 rows (66), the white a full ball on the head string, six
+   breaks (three a size, seeded aim within ±3°, power 52). The global reference is the engine's own `simulateEvents` called
+   directly (the engine sends crowds past 40 balls to the tick; the event integrator itself runs on any number).
+
+Predictions:
+
+- **M1 (the cap is enough on the 33 shots).** Under change 1 and rule 2 with the cap: 33 of 33 pots the same as the global
+  engine's, every shot bit for bit the same over five orders, no violation (L6 as in run 2).
+- **M2 (and on the crowd).** On the six crowd breaks, with the cap: pots the same as `simulateEvents` on all six, five orders
+  bit for bit on all six, no violation, no overlap past 10⁻⁶ R.
+- **M3 (the crowd tests it).** On the crowd breaks the share of commits at which any other ball has an earlier next event is
+  over 10% (run 2's 15-ball breaks: 1.7%).
+- **M4 (still local).** At those commits, the median share of the other balls disturbed is under one half. I am not sure of
+  this: a cap of twice the strongest strike is generous and the crowd is dense, so a disturbance may flood most of it.
+- **M5 (the cap has to be a true bound).** With c set to the struck white's own speed in that shot (no room for a light ball
+  leaving faster than the white), at least one crowd break differs from `simulateEvents` (in pots or by more than 10⁻⁹ of
+  the table in a final place) or records a violation; on the 33 equal-mass shots it changes nothing. If no crowd break
+  differs, M5 is killed and the cap's size was not tested by these breaks.
+
+Kill: M1, M2 on any shot differing in pots or between orders, or any violation; M3 at 10% or less; M4 at a half or more.
+If M1 or M2 is killed, no constant of the table I chose stands in for its energy, and the strong statement ("no table-wide
+number at all") does not hold for this engine.
