@@ -71,12 +71,20 @@ characteristic ones, not formulas every system computes.
 **Stated** (R1320; Tom: "This is read write cycle is very elegant, so much so that it might be engine of reality. Just a
 hypothesis."; then "record it, add to the papers as the central hypothesis and include the historical context and
 similar theories and how they are similar and different."). *What happens in the world is reads and writes in turn.* A read focuses on one pick and takes in what is there. A write is what the read leaves: a change of state, with a size, that any later read can meet. The next read focuses on whatever writes have accumulated. Where nothing looks, what takes in is a *take* (R1435): a place's sum of every direction, as a pull. Continuous laws, where they hold, are this cycle at its limit (R807, R1239).
+*Two cycles, one stage* (R1484; review 7). A take fails every test that defines a read (D2): it has no face, holds both
+hemispheres, is a sum and moves under scaling. So the hypothesis is two claims, kept apart:
+- a **take–write cycle** for dynamics with no face: each thing takes the sum at its place and writes its own change;
+- a **read–write cycle** for faced observation: a read focuses on a pick, a write records it.
+
+What joins them is the stage and the pool, nothing more. Both lay what is even over directions from a point (§7,
+"Cauchy, then the inverse square, then gravity"). Both act on the one pool of writes: a take's writes are what a read
+meets, and a read's writes are among what a take sums. The evidence below is sorted by which cycle it bears on.
 **This is a hypothesis, the paper's central one, not a result and not a claim that anything is or is not real (R900).**
 
 **What already stands behind it.**
-- *Built:* the pool engine played from inside each ball (POL, ENG): each ball reads the others' directions and writes
+- *Built, for the read–write cycle:* the pool engine played from inside each ball (POL, ENG): each ball reads the others' directions and writes
   its own contact at h + v = 1, and the game is the referee's to rounding (§1, "The engine, audited").
-- *Exact:* gravity as the cycle (RWC, §7): each body takes the pull at its place from the others' current writes (a
+- *Exact, for the take–write cycle (RWC has no read in it):* gravity as the cycle (RWC, §7): each body takes the pull at its place from the others' current writes (a
   take, not a read, R1435) and writes a step; every finite cycle keeps momentum and angular momentum exactly, its energy in a band and its orbit's
   precession shrinking as the step squared, Newton's closed ellipse the limit. One oscillator's cycle is an exact
   rational turn, cos φ = 1 − (ωh)²/2. Read-then-write and write-then-read are one cycle seen a read apart, so no first
@@ -84,8 +92,17 @@ similar theories and how they are similar and different."). *What happens in the
   clean kick and drift is the separable case, a pull that depends only on places; a force that depends on velocity (a
   magnetic one) or relativistic gravity needs other splittings (Boris's for the first), so RWC shows the cycle for
   Newtonian gravity, not for every force (R1435). And RWC steps every body on one shared tick, using every place at
-  the same moment: that tick is the DHV's, as ENG and PEB found for the pool engine. Whether the cycle holds without
-  it, each body on its own clock or taking the others' writes late, is untested.
+  the same moment: that tick is the DHV's, as ENG and PEB found for the pool engine. Without it (RWC runs 3–4, R1464, R1466; classical,
+  Laplace 1805):
+  - takes of the partner's place made late, at a finite speed c, break angular momentum secularly, at
+    4π(μ/M)(v_rel/c) an orbit, and momentum for unequal masses; a take of place alone fails at first order;
+  - aimed where the partner is carried (its place and velocity taken), the error falls to third order. Carlip 2000's
+    cancellation is general relativity's own form of this: surviving a finite speed needs velocity taken too, or
+    momentum kept in a field;
+  - with no global clock but a clock per pair, three bodies keep momentum and angular momentum exactly, since each pair's
+    kick is one equal and opposite impulse. A pair's two bodies still share that pair's tick, so this is no global N-body
+    clock, not independent clocks for each body. Its energy ran away at steps of T₈/500 and T₈/1000 and stayed in a
+    first-order band from T₈/2000. The time each impulse is taken in is still common.
 - *Expected, untested:* that natural processes sort the same way, their continuous dynamics reads and their discrete
   results writes (R1062).
 
@@ -735,7 +752,7 @@ a membrane's potential and its spike, a stream from a tap and the drop that pinc
   a thing, and what it gives is an extent. V\*/H, a party's true breadth in thumbs, is an extent. An extent is a relation
   between standpoints and named things in space; not every number had from two reads is one (§12, O9).
 - **D4. A write** is discrete and moved by scaling: a bounded thing with a size. A stone, a stride, a mark on a wall
-  and a metre bar are writes. A write has scale: it is a thing in the world, with mass and so with a pull (§7, "A write's own heat"), where other reads can meet it. A thought, a count held or a mark kept for oneself is the observer's own bookkeeping and no write (R1174, R1175). The test is the world's: what does not affect the world in some way is not a write. So an amount put down in a unit, "3 metres", is not a write but bookkeeping about one; the write is the thing measured, and the unit's bearer, a metre bar or an agreed notch that others can meet, is another. The exact amount, a real number with no last digit, is the number line's, the DHV's
+  and a metre bar are writes. A write has scale: it is registered in the world, discrete and moved by scaling, where other reads and takes can meet it. Most writes are things with mass, and so with a pull (§7, "A write's own heat"), but that is typical, not required (R1484, relaxing R1175): a stride, a dent or a notch is a write without being a body of its own. A thought, a count held or a mark kept for oneself is the observer's own bookkeeping and no write (R1174, R1175). The test is the world's: what does not affect the world in some way is not a write. So an amount put down in a unit, "3 metres", is not a write but bookkeeping about one; the write is the thing measured, and the unit's bearer, a metre bar or an agreed notch that others can meet, is another. The exact amount, a real number with no last digit, is the number line's, the DHV's
   (§6, "Extents come by degrees"). For the geometry the unit ties the across axis's zero to such a bearer, and one tie serves
   every extent hung from the same thumb (§7). What arrives has its writes too, the sources themselves; a frequency in hertz or a brightness in watts is bookkeeping about them.
   A write is the writer's own: a stone's size is the stone's, a stride counted the walker's (§1, "Whose writes"). Scaling the world in a write's own dimension moves it (D5). A change of units is a different operation from scaling
@@ -1633,7 +1650,10 @@ direction the triple corner [1 : 1 : 1], in distance d/H = 1, the point fixed wh
 and the median as well as the peak. The two corners meet there only because the thumbs are pointed at a thing and
 takes that thing as its thumb; pointed elsewhere, the heat moves and no direction does. From the hot spot the heat thins
 every way: across the look as (1 + r²)^(−3/2), along it as sech(ln(d/H)). The near field runs from the eye to the hot spot,
-distance in proportion; the far field from the hot spot to the horizon, in ratios; each holds half the heat. Joining the cuts on every direction, the DHV
+distance in proportion; the far field from the hot spot to the horizon, in ratios; each holds half the heat along every direction (the
+distance overlay's split, sech(ln(d/H))). Across the look the split is not a half: the unweighted share of directions within
+one thumb of the look is 1 − 1/√2 (0.293), half lies within √3, and the half at one thumb belongs to each leg-ratio sweep
+or to Lambert's cosine-weighted share r²/(1 + r²) (R1463). Joining the cuts on every direction, the DHV
 draws the near-field sphere of radius H (§8). A read holds only the mark one
 thumb out on each direction it reads.
 
@@ -3292,6 +3312,13 @@ Tom's statement, in order:
    thumb is given to whatever is looked at. In a shape it is given by the shape, by some criterion of its own. Which
    criterion is open; candidates, untested, are a vertex, the place where this pivot's unit circle stops fitting the
    outline, and the last point this pivot can see.
+*Two constructions, not one* (R1484; review 7). Points 1–9 are a walk along the outline: the pivots are on it, and the
+thumb is the link from one pivot to the next. Point 10 is a different construction: one pivot inside the shape, and a
+thumb that varies with direction, the reach to the outline. It is not a further step of the walk. CHN run 2 showed the
+two clash when one thumb is made to serve both. With the link as the thumb, a square's unit disc lies 75% outside the
+square, and a star tip's 92% (§9, "A shape is not held to one hemisphere"). So point 10 needs its own thumb, and it is
+stated apart.
+
 10. **The interior of the shape is the near field, the exterior the far field** (Tom). From a pivot inside, take the
     thumb along each direction to be the reach to the outline there. A point at distance d then reads d/H: under 1
     inside the shape, 1 on the outline, over 1 outside. The outline is the corner drawn all the way round, and the shape
