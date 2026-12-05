@@ -113,6 +113,14 @@ tick and finds none. It fails as an account wherever a write is found with no re
 focus (a look's focus is the direction picked: R1319). A take's focus is its place (R1345), so that clause cannot fail
 for a take; the handle is the first clause and the tick's bound. A stochastic event, a nucleus decaying, is the case the
 first clause has to meet: what read or take sets when it happens is not given here (R1435).
+**The handle, with numbers** (TCK, `plans/tck-plan.md`, R1503). A finite take–write tick turns the periapsis back by
+C(e)·(2πh/P)² an orbit, C(e) a fixed number at each eccentricity (−1.81 at Mercury's, −3.95 at e = ½). Mercury's
+perihelion, which the INPOP10a ephemeris allows to move only 0.6 mas a century beyond what is modelled, puts the tick
+under 3·10⁻⁷ of the orbit (2.4 s); the double pulsar, whose periastron advance agrees with GR to 2.6·10⁻⁵, puts it under
+0.05 s. Late takes are bounded too: a take from where the partner was drives Earth's orbit out by a kilometre a year,
+thousands of times what the ephemerides allow (Laplace's argument, restated), while a take aimed at where the partner is
+carried passes by four orders or more. So the cycle, if the world takes it, has a tick far below these, and aims its
+takes ahead. Bounds, classical, and no tick found.
 Open: whether the cycle has a first read (R1317); what sets a tick, if there is one; whether the limit is ever reached
 or the continuum is only the account.
 
@@ -2125,6 +2133,17 @@ period gives the length or the axis once g or GM is carried in. **Checked** (RWX
 from its own physics, nothing killed; BLS, exact fractions, no angle, no π, its record in
 `papers/reads-and-writes-runs.md`, §7); the formulas classical, the sorting a reading, and not blind (a case chosen by
 someone else could need a fourth kind).
+
+**On a real surface the exchange breaks, and the dip shows where** (ABR, `plans/abr-plan.md`, R1490, R1501, R1502). An
+absorbing material, n + ik, breaks t₁t₂ = 1 at first order in κ = k/n (coefficient (n² + 1)/n²): R_p no longer
+vanishes, its floor is that breaking squared, ((n² − 1)/(2n²))²κ², and the angle of least R_p moves only at second
+order, by (n² − 2)/(2n)·κ² in the slope [exact]. On a measured germanium wafer (variable-angle ellipsometry, 665–1530 nm)
+against independent bulk tables, the dip's place follows from n and κ alone to a fifth of a degree across a factor of ten
+in κ; its depth is two to three times the bare surface's, and one native oxide of 4.56 nm, the same at every wavelength,
+accounts for it. The place reads the material; the depth reads everything on the surface at once, here the loss and the
+film's d/λ added in quadrature, and names the loss only once the film is taken out: the lesson of a curve's width and
+height in gravity (R1315), met again in optics. Both κ and d/λ are ratios unmoved by scaling; what tells them apart is
+which feature depends on which. [data; classical in substance]
 
 **Gravity on the stage, in one account.** What the runs add up to, said once; the record, run by run, is kept in
 `papers/reads-and-writes-runs.md`, §1. Every number here is classical and every one was checked exactly; what is put together is the sorting.
@@ -4183,7 +4202,7 @@ runs as they came out, the killed ones too, and none alone establishes the sort.
 `crosshairs.html`, `heat-cube.html`, `euler.html`, `approach.html`, `slide-rule.html`, `star-field.html`. The read as a
 control: reportbase/calendar (`dial.js`, `dome.js`, `horizon.html`, `dome.html`, `dome-map.html`, `dome-instrument.html`).
 The mountain walk's two corners and paces: `plans/breath-note.md` §5. The stride and the fixed share: `plans/wlk-plan.md`, `plans/one-plan.md`, `runs/wlk/`. A shape as a chain of pivots: `plans/chn-plan.md`, `runs/chn/`. The denominator paradoxes and the exchange: `papers/denominator-paradox.md`. The rewrite's map from the record and its checklist:
-`plans/rw-rewrite-outline.md`. The known physics sorted by the two tests is the companion *Reads and Writes in Physics*
+`plans/rw-rewrite-outline.md`. The tick bounded by measured orbits: `plans/tck-plan.md`, `runs/tck/`. Brewster on an absorbing material, exact and on a measured Ge wafer: `plans/abr-plan.md`, `runs/abr/`. The known physics sorted by the two tests is the companion *Reads and Writes in Physics*
 (`papers/reads-and-writes-physics.md`), brought to R788's kinds (§12, O7).
 
 ## References

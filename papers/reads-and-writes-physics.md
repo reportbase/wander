@@ -660,7 +660,8 @@ and a tick set naively by the place drifts in energy; the orbit's clock parts fr
 The clock that keeps the shape is not the one that counts seconds. [float64: CLK] *Reads and
 Writes* takes the cycle as its central hypothesis (R1320): what happens in the world is focused reads and faceless
 writes in turn, continuous laws the cycle's limit. It is a hypothesis, predicting no new physics; its one handle on data
-is a bound on a tick, and its nearest precedent is Whitehead's process philosophy (*Reads and Writes*, "The central
+is a bound on a tick (measured orbits put any tick under 3·10⁻⁷ of Mercury's orbit and under 0.05 s in the double
+pulsar, and require late takes aimed where the partner is carried, not where it was: [data: TCK]), and its nearest precedent is Whitehead's process philosophy (*Reads and Writes*, "The central
 hypothesis").
 
 The stage is the Cauchy, from one length turned, and a pull at its place meets it by the same step a look does: anything
@@ -1127,6 +1128,8 @@ written before it was run and its runs recorded as they came out, the killed one
   stars, `plans/mag-plan.md`, `plans/cnt-plan.md`, `plans/gcn-plan.md`; gravity on the stage, `plans/grv-plan.md`,
   `plans/fcl-plan.md`, `plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`,
   `plans/cos-plan.md`, `plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`, `plans/kpl-plan.md`, with their `runs/`.
+- §6.4: the take–write tick bounded by measured orbits (Mercury's perihelion, the double pulsar, late takes against
+  the ephemerides), `plans/tck-plan.md`, `runs/tck/`.
 - §7: parallax as a sum of reads, `plans/pxs-plan.md`, `runs/pxs/`, after `plans/tri-plan.md`; parallax from the corner,
   `plans/pxc-plan.md`, `runs/pxc/`; the ladder, `plans/lth-plan.md`, `plans/ltr-plan.md`; many standpoints,
   `plans/stc-plan.md`, `runs/stc/`.
