@@ -7689,6 +7689,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1497** (5 Dec 2026; Tom: the clock "the bridge between the continuous and the discrete"; "a drawn shape, a
+  geometric law, an equation, or something specific to that system"; "The cauchy heat trail is also an example"; then
+  "Yes, proceed in that order. If you agree with Gemini points"): CLK (`plans/clk-plan.md` + `runs/clk/`), predictions
+  first. Run 1: H1–H3 (the heat trail ticks in equal heat, lands on corner or horizon only at a = 1, its count to the
+  horizon read off a sign), B1–B4 (Bondi: τ_B the geometric mean, the corner; the radar time the arithmetic mean; ratio
+  γ), L1–L2 (fixed tick a band; a naive adaptive clock drifts ×10.9), J1–J2 (a subdivided Cauchy keeps its endpoint and
+  its jumps, 0.918γ), G1, G2 (Haar in half-slopes is the 3D Cauchy; within one thumb ½, 0.293, 0.182), G4 (a loop of
+  least turns returns as 6/17, its solid angle) not killed. H4 killed by my bound (the gap's 1/(1 − as)), L3 narrowly by
+  my bound (energy 1.02·10⁻¹² against 10⁻¹²; the shape exact to 10⁻¹⁴ rad), G3 in its letter by my test (the 3D family
+  is not closed, shown exactly post hoc by characters, ℓ = 2 off 11%, but the radial KS could not see it). Not in any
+  paper yet; the §9 passage next.
 - **R1495** (5 Dec 2026; Tom: "Proceed", the review's last structural item): *Reads and Writes* §7's "Gravity, one"
   regrouped from two bold passages and eleven italic ones into five headed parts: "A write's own heat: the pull"; "One
   stage, even from a point" (the old "Even from a point", "One stage" and "One stage, from one length turned"); "Cauchy,

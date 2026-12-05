@@ -1090,6 +1090,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1489 (Tom: "run the §7 folding pass"): §7 compressed, no new claim, no result dropped; the read / gravity's take / DHV
   split has one home, the table "A read, gravity's take and the DHV" (was "Two densities" and "Not the DHV, and only a
   density"). **For new writing in §7: point to that table, don't re-argue the split; no history of superseded wording.**
+  CLK (`plans/clk-plan.md` + `runs/clk/clk.py [H B L J G]`, 5 Dec; SPN R1497; Tom: the clock "the bridge between the
+  continuous and the discrete"): five kinds of clock (a drawn dial, a law, an equation, the system's own, the Cauchy heat
+  trail), checked where each can be: the trail's equal ticks in heat and its count to the horizon; Bondi's corner as the
+  geometric mean; Kepler kept exact by its own clock (log-Hamiltonian) and drifting under a naive one; a subdivided
+  Cauchy keeping its jumps; Haar on turns the 3D Cauchy, a loop of least turns its solid angle (6/17). H4, L3 killed by
+  my bounds, G3 by my test (the 3D family not closed, `clk1-posthoc-g3.py`). Not in any paper yet.
   ABR (`plans/abr-plan.md` + `runs/abr/abr.py`, 5 Dec; SPN R1490; Tom: "Yes"): Brewster on an absorbing material n + ik,
   stage 1 exact, nothing killed: t₁t₂ = 1 broken at first order in κ = k/n (coefficient (n² + 1)/n²), R_p's floor its
   square, ((n² − 1)/(2n²))²κ², the pseudo-Brewster slope moved (n² − 2)/(2n)·κ². Stage 2 (measured data) not run. Not in any paper.
