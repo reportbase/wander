@@ -365,6 +365,95 @@ and returns (steps 2–4). No circle is drawn, no angle is used, and no V or uni
 
 ## 1. Definitions
 
+- **D1. One point, two parts.** A point seen from a standpoint is, in the DHV's notation, ln(z/H) = ln(d/H) + iθ, H
+  the thumb held out at arm's length: up the direction θ, across the distance in thumbs. In space the point is d·u, u a
+  direction, and the across part ln(d/H) is unchanged (§2). θ is the DHV's coordinate on the direction, the one in
+  which turns add; a read holds the direction itself, [h : v], or its slope s = v/h, and uses no trigonometry (§1,
+  "A read uses no trigonometry").
+- **D2. A read** is the direction: [h : v] in the plane, [h : v : v₂] in space, up on the plane. It is every sweep of the
+  thumb at once, from one standpoint, *home*, at one moment, given whole (§3). A relation among the directions
+  of one read, the separation of two of them, is of the read. The heat is the read's own measure on its directions,
+  given with them and part of the read, not a further kind (§3). The paint met along a direction accompanies the read
+  and is no part of it (§4). One read holds no distance. Its sweep runs from h to v on the thumb H alone, with no V in
+  it, and stops at its horizon: a read closes nothing. Each read is orthogonal to every other, in the plain sense of
+  independent: it stands by itself and shares nothing with them. No inner product is meant, and two reads can still
+  be related from outside, by an extent, an order or a map (D7). Three words are kept apart. A *reading* is one direction's slope. A *read* is the whole of them from one
+  standpoint at one moment. *Reading*, the act, is anything continuous and unmoved by scaling had with nothing kept.
+  Two looks held together at once, with nothing kept
+  between them, are still reading (D3), though they are two reads and not one; closing a circle, with its π and 2π, is a join of several (D7), and a join is not a read. The read defined here is the faced read, the look: one
+  hemisphere, a facing, no amount. A place with no facing takes in every direction summed: a *take* (R1435): a pull, or any write at its place, every direction, an amount, a sum. A take is not
+  a read: it holds both hemispheres, carries an amount, is a sum and moves under scaling, failing every test that
+  defines a read here. "A read" in this paper always means the look.
+- **D3. A distance in thumbs**, called a parallax extent, or *extent*, in this paper, is a gap across: d/H, or one
+  distance against another, d₁/d₂. Scaling the world
+  leaves it unchanged, as it leaves a read; but no single look holds it. Two looks held together give it, as a
+  continuous ratio of their slopes: parallax (§6), which is why it carries that name. So had, it is reading (two reads held together, not one read): two eyes have it with nothing kept and nothing counted. Counted out, so many thumbs or strides, it is a count,
+  a description (below, "A read and a write"). Where one standpoint moves, the earlier look has to be kept to be there for the later one, and
+  what keeps it is a write. It has two named cases: a *parallax distance*, d/H,
+  along the line of sight, and a *parallax breadth*, V\*/H, across it. The word says how far or how large, not where: a
+  read has no position (below, "Steps, never positions"), and an extent is not one either. In this paper "extent"
+  without more is always in thumbs or steps; a size in a unit is an amount, bookkeeping about a write (D4). The verb stays "to place": a step places
+  a thing, and what it gives is an extent. V\*/H, a party's true breadth in thumbs, is an extent. An extent is a relation
+  between standpoints and named things in space; not every number had from two reads is one (§12, O9).
+- **D4. A write** is discrete and moved by scaling: a bounded thing with a size. A stone, a stride, a mark on a wall
+  and a metre bar are writes. A write has scale: it is registered in the world, discrete and moved by scaling, where other reads and takes can meet it. Most writes are things with mass, and so with a pull (§7, "A write's own heat"), but that is typical, not required (R1484, relaxing R1175): a stride, a dent or a notch is a write without being a body of its own. A thought, a count held or a mark kept for oneself is the observer's own bookkeeping and no write (R1174, R1175). The test is the world's: what does not affect the world in some way is not a write. So an amount put down in a unit, "3 metres", is not a write but bookkeeping about one; the write is the thing measured, and the unit's bearer, a metre bar or an agreed notch that others can meet, is another. The exact amount, a real number with no last digit, is the number line's, the DHV's
+  (§6, "Extents come by degrees"). For the geometry the unit ties the across axis's zero to such a bearer, and one tie serves
+  every extent hung from the same thumb (§7). What arrives has its writes too, the sources themselves; a frequency in hertz or a brightness in watts is bookkeeping about them.
+  A write is the writer's own: a stone's size is the stone's, a stride counted the walker's (§1, "Whose writes"). Scaling the world in a write's own dimension moves it (D5). A change of units is a different operation from scaling
+  the world: it moves every write's number and no extent, no read as a read holds it (an angle in degrees is the
+  DHV's coordinate on a read, and its number follows the DHV's choice of degree or radian).
+- **D5. The first test.** Multiply every length in the world by k, the observer's thumb and stride included; the units
+  stay outside the world. What moves is a write's size, or a number kept about one; being moved is needed for a write and is not enough, since the number is bookkeeping and only the thing is the write (D4). Among the geometry's quantities, what stays is reading, a distance in thumbs
+  among it; a count of the observer's own strides stays too, and is a count.
+  This is the geometric test, and it
+  sorts the geometry. In general the test is a named scaling, one dimension at a time: multiply every amount of that
+  dimension in the world by k, the world's constants of that dimension included, the unit staying outside. A quantity
+  in another unit is tested by that unit's scaling: a frequency in hertz moves when every time is scaled, and its ratio
+  to a rest frequency does not. Nothing here makes times follow lengths; a test that scales both says so. This is the old line of dimensional
+  analysis between the scale-variant and the scale-invariant (Bridgman 1922; Buckingham 1914), a sorting by invariance
+  under the scaling group, as Klein (1872) sorts geometries by their groups. **Classical**; the names are ours.
+- **D6. The second test.** Change what arrives, keeping the standpoint and the turn: repaint the world, move the light,
+  replace a wall by a row of trees. The directions and their heat stay; the paint changes. The first test does not do
+  this work: a probability, or a ratio of two amounts, is unmoved by scaling and is still not a direction. The second
+  test tells a direction from a ratio of payloads. It tests a candidate once its standpoint and its turn have been
+  named, as D2 names them before anything arrives; it does not find a read in a bare number, and where no standpoint
+  and turn can be named it cannot be run and nothing is concluded (§11). The direction it keeps is the direction of
+  arrival at the standpoint: light bent on the way, by a lens or by refraction, changes which source paints a
+  direction and moves no direction, and where that source lies is a further inference, the DHV's. And the test
+  sorts quantities, not causes: one cause can move both, as a boost moves where a star appears and the colour of what
+  arrives from it (§4, "A moving sky"). The standpoint includes its state of motion where motion bears on what is
+  read: a boost is a change of standpoint, so it is not among the changes of what arrives, and it moves the read. A
+  relation between two standpoints that is not a distance is, where it carries one read's directions to the other's,
+  a map (D7), and a number such as the rapidity is that map's coordinate, not a read (§4). Whether every such relation
+  is an extent, an order or a map is not claimed and stays open (§12, O4, O9). A worked case, with
+  everything named. The standpoint is a floor corner, the look along one wall; a red wall stands 3 m off, and one
+  point of it lies at slope ½. Three candidates: that point's slope; its share h² = 4/5; and the brightness arriving
+  from it over the brightness arriving from a second point at slope 2. Held fixed: the standpoint and the look.
+  Changed: the wall is repainted blue, then taken away for a row of trees 10 m off. The slope is ½ and the share 4/5
+  before and after; they are of the read. The ratio of brightnesses changes at each step; it is a ratio of payloads,
+  though scaling the world never moved it.
+- **D7. Joining and recording.** Joining reads, two standpoints or two moments, can give extents, orders or maps, not
+  writes. These are distinct relations, told apart by what each is. An extent involves a gap in space (D3). An order is a
+  relation with no cycle: which read is before which. A map carries one read's directions to another's, as a turn of
+  the look or a change of motion does; it has an inverse, and maps compose. An order and a map hold no gap. A map's
+  coordinate, a turn's angle or a boost's rapidity, is a representation of the map, not a further relation. This names
+  the relation being formed; it does not say every relation between reads is one of the three (§12, O4, O9). A count of
+  strides is a whole-number description of a ratio d/stride, an extent; the same count with the stride in metres is an amount.
+  A quantity's kind is what it is, not how it was had: an extent is a scale-invariant gap across, usually had by parallax,
+  and a distance in thumbs handed over by another observer is still an extent. The kind attaches to the variable, not to
+  its law: a Cauchy law on a direction's slope and a Cauchy law on the quotient of two amounts are two variables with
+  one law, and the law alone does not say which is which. And a read is a direction, not a pairing of a direction with
+  a source: which thing paints a direction is part of what arrives. Likewise an extent is a gap to a named thing, not to
+  whatever is met along a direction. What is classified, throughout, is a variable: a quantity said of something named,
+  this direction, that gap, this light's frequency. A relation between two variables is another variable and is put to
+  the same tests; it does not inherit the kind of what it relates. A representation of a variable, its number in a
+  coordinate, a count, a mark kept, has the variable's kind: an angle in degrees and a pixel's index are reads in the
+  DHV's coordinate and count. A count is neither a read nor a write: a write is to the world, where every read meets it and all share it, and a count is the counter's own. A mark that is the counter's alone is no write either; a mark others can meet, a tree notched or a flag planted, is one (R1174). It is discrete, and no scaling of the world
+  moves it: a count of steps taken, an extent put on paper in thumbs. The steps are writes, things with a size; the
+  count is a description laid over them. Kept by the counter alone it stays the counter's own; put where others can
+  meet it, as marks or pebbles, it is kept in writes. Physics enters with the first write, a thing with a size, not only with the unit. The
+  geometry itself keeps nothing ("A law needs no memory", below).
+
 **Why the read: simplification and correctness** (R1239; Tom: "maybe the why is simplification and correctness", then
 "correct, it exists as a synethis, not as a vantage."). A read and the DHV state the same results (R1229), so the reason to
 state them from a read is not a different number. It is two things. Simplification: wherever the question is how things
@@ -740,95 +829,6 @@ a write's tool, which is why a read has none (§3); π appears only where someth
 tested: non-human natural processes sort the same way, the ongoing continuous dynamics a read (its relations unmoved by
 scaling) and the discrete results writes (each with a size an amount from outside fixes): a tree's growth and its ring,
 a membrane's potential and its spike, a stream from a tap and the drop that pinches off. **A reading**, the tests named.
-
-- **D1. One point, two parts.** A point seen from a standpoint is, in the DHV's notation, ln(z/H) = ln(d/H) + iθ, H
-  the thumb held out at arm's length: up the direction θ, across the distance in thumbs. In space the point is d·u, u a
-  direction, and the across part ln(d/H) is unchanged (§2). θ is the DHV's coordinate on the direction, the one in
-  which turns add; a read holds the direction itself, [h : v], or its slope s = v/h, and uses no trigonometry (§1,
-  "A read uses no trigonometry").
-- **D2. A read** is the direction: [h : v] in the plane, [h : v : v₂] in space, up on the plane. It is every sweep of the
-  thumb at once, from one standpoint, *home*, at one moment, given whole (§3). A relation among the directions
-  of one read, the separation of two of them, is of the read. The heat is the read's own measure on its directions,
-  given with them and part of the read, not a further kind (§3). The paint met along a direction accompanies the read
-  and is no part of it (§4). One read holds no distance. Its sweep runs from h to v on the thumb H alone, with no V in
-  it, and stops at its horizon: a read closes nothing. Each read is orthogonal to every other, in the plain sense of
-  independent: it stands by itself and shares nothing with them. No inner product is meant, and two reads can still
-  be related from outside, by an extent, an order or a map (D7). Three words are kept apart. A *reading* is one direction's slope. A *read* is the whole of them from one
-  standpoint at one moment. *Reading*, the act, is anything continuous and unmoved by scaling had with nothing kept.
-  Two looks held together at once, with nothing kept
-  between them, are still reading (D3), though they are two reads and not one; closing a circle, with its π and 2π, is a join of several (D7), and a join is not a read. The read defined here is the faced read, the look: one
-  hemisphere, a facing, no amount. A place with no facing takes in every direction summed: a *take* (R1435): a pull, or any write at its place, every direction, an amount, a sum. A take is not
-  a read: it holds both hemispheres, carries an amount, is a sum and moves under scaling, failing every test that
-  defines a read here. "A read" in this paper always means the look.
-- **D3. A distance in thumbs**, called a parallax extent, or *extent*, in this paper, is a gap across: d/H, or one
-  distance against another, d₁/d₂. Scaling the world
-  leaves it unchanged, as it leaves a read; but no single look holds it. Two looks held together give it, as a
-  continuous ratio of their slopes: parallax (§6), which is why it carries that name. So had, it is reading (two reads held together, not one read): two eyes have it with nothing kept and nothing counted. Counted out, so many thumbs or strides, it is a count,
-  a description (above). Where one standpoint moves, the earlier look has to be kept to be there for the later one, and
-  what keeps it is a write. It has two named cases: a *parallax distance*, d/H,
-  along the line of sight, and a *parallax breadth*, V\*/H, across it. The word says how far or how large, not where: a
-  read has no position (below, "Steps, never positions"), and an extent is not one either. In this paper "extent"
-  without more is always in thumbs or steps; a size in a unit is an amount, bookkeeping about a write (D4). The verb stays "to place": a step places
-  a thing, and what it gives is an extent. V\*/H, a party's true breadth in thumbs, is an extent. An extent is a relation
-  between standpoints and named things in space; not every number had from two reads is one (§12, O9).
-- **D4. A write** is discrete and moved by scaling: a bounded thing with a size. A stone, a stride, a mark on a wall
-  and a metre bar are writes. A write has scale: it is registered in the world, discrete and moved by scaling, where other reads and takes can meet it. Most writes are things with mass, and so with a pull (§7, "A write's own heat"), but that is typical, not required (R1484, relaxing R1175): a stride, a dent or a notch is a write without being a body of its own. A thought, a count held or a mark kept for oneself is the observer's own bookkeeping and no write (R1174, R1175). The test is the world's: what does not affect the world in some way is not a write. So an amount put down in a unit, "3 metres", is not a write but bookkeeping about one; the write is the thing measured, and the unit's bearer, a metre bar or an agreed notch that others can meet, is another. The exact amount, a real number with no last digit, is the number line's, the DHV's
-  (§6, "Extents come by degrees"). For the geometry the unit ties the across axis's zero to such a bearer, and one tie serves
-  every extent hung from the same thumb (§7). What arrives has its writes too, the sources themselves; a frequency in hertz or a brightness in watts is bookkeeping about them.
-  A write is the writer's own: a stone's size is the stone's, a stride counted the walker's (§1, "Whose writes"). Scaling the world in a write's own dimension moves it (D5). A change of units is a different operation from scaling
-  the world: it moves every write's number and no extent, no read as a read holds it (an angle in degrees is the
-  DHV's coordinate on a read, and its number follows the DHV's choice of degree or radian).
-- **D5. The first test.** Multiply every length in the world by k, the observer's thumb and stride included; the units
-  stay outside the world. What moves is a write's size, or a number kept about one; being moved is needed for a write and is not enough, since the number is bookkeeping and only the thing is the write (D4). Among the geometry's quantities, what stays is reading, a distance in thumbs
-  among it; a count of the observer's own strides stays too, and is a count.
-  This is the geometric test, and it
-  sorts the geometry. In general the test is a named scaling, one dimension at a time: multiply every amount of that
-  dimension in the world by k, the world's constants of that dimension included, the unit staying outside. A quantity
-  in another unit is tested by that unit's scaling: a frequency in hertz moves when every time is scaled, and its ratio
-  to a rest frequency does not. Nothing here makes times follow lengths; a test that scales both says so. This is the old line of dimensional
-  analysis between the scale-variant and the scale-invariant (Bridgman 1922; Buckingham 1914), a sorting by invariance
-  under the scaling group, as Klein (1872) sorts geometries by their groups. **Classical**; the names are ours.
-- **D6. The second test.** Change what arrives, keeping the standpoint and the turn: repaint the world, move the light,
-  replace a wall by a row of trees. The directions and their heat stay; the paint changes. The first test does not do
-  this work: a probability, or a ratio of two amounts, is unmoved by scaling and is still not a direction. The second
-  test tells a direction from a ratio of payloads. It tests a candidate once its standpoint and its turn have been
-  named, as D2 names them before anything arrives; it does not find a read in a bare number, and where no standpoint
-  and turn can be named it cannot be run and nothing is concluded (§11). The direction it keeps is the direction of
-  arrival at the standpoint: light bent on the way, by a lens or by refraction, changes which source paints a
-  direction and moves no direction, and where that source lies is a further inference, the DHV's. And the test
-  sorts quantities, not causes: one cause can move both, as a boost moves where a star appears and the colour of what
-  arrives from it (§4, "A moving sky"). The standpoint includes its state of motion where motion bears on what is
-  read: a boost is a change of standpoint, so it is not among the changes of what arrives, and it moves the read. A
-  relation between two standpoints that is not a distance is, where it carries one read's directions to the other's,
-  a map (D7), and a number such as the rapidity is that map's coordinate, not a read (§4). Whether every such relation
-  is an extent, an order or a map is not claimed and stays open (§12, O4, O9). A worked case, with
-  everything named. The standpoint is a floor corner, the look along one wall; a red wall stands 3 m off, and one
-  point of it lies at slope ½. Three candidates: that point's slope; its share h² = 4/5; and the brightness arriving
-  from it over the brightness arriving from a second point at slope 2. Held fixed: the standpoint and the look.
-  Changed: the wall is repainted blue, then taken away for a row of trees 10 m off. The slope is ½ and the share 4/5
-  before and after; they are of the read. The ratio of brightnesses changes at each step; it is a ratio of payloads,
-  though scaling the world never moved it.
-- **D7. Joining and recording.** Joining reads, two standpoints or two moments, can give extents, orders or maps, not
-  writes. These are distinct relations, told apart by what each is. An extent involves a gap in space (D3). An order is a
-  relation with no cycle: which read is before which. A map carries one read's directions to another's, as a turn of
-  the look or a change of motion does; it has an inverse, and maps compose. An order and a map hold no gap. A map's
-  coordinate, a turn's angle or a boost's rapidity, is a representation of the map, not a further relation. This names
-  the relation being formed; it does not say every relation between reads is one of the three (§12, O4, O9). A count of
-  strides is a whole-number description of a ratio d/stride, an extent; the same count with the stride in metres is an amount.
-  A quantity's kind is what it is, not how it was had: an extent is a scale-invariant gap across, usually had by parallax,
-  and a distance in thumbs handed over by another observer is still an extent. The kind attaches to the variable, not to
-  its law: a Cauchy law on a direction's slope and a Cauchy law on the quotient of two amounts are two variables with
-  one law, and the law alone does not say which is which. And a read is a direction, not a pairing of a direction with
-  a source: which thing paints a direction is part of what arrives. Likewise an extent is a gap to a named thing, not to
-  whatever is met along a direction. What is classified, throughout, is a variable: a quantity said of something named,
-  this direction, that gap, this light's frequency. A relation between two variables is another variable and is put to
-  the same tests; it does not inherit the kind of what it relates. A representation of a variable, its number in a
-  coordinate, a count, a mark kept, has the variable's kind: an angle in degrees and a pixel's index are reads in the
-  DHV's coordinate and count. A count is neither a read nor a write: a write is to the world, where every read meets it and all share it, and a count is the counter's own. A mark that is the counter's alone is no write either; a mark others can meet, a tree notched or a flag planted, is one (R1174). It is discrete, and no scaling of the world
-  moves it: a count of steps taken, an extent put on paper in thumbs. The steps are writes, things with a size; the
-  count is a description laid over them. Kept by the counter alone it stays the counter's own; put where others can
-  meet it, as marks or pebbles, it is kept in writes. Physics enters with the first write, a thing with a size, not only with the unit. The
-  geometry itself keeps nothing ("A law needs no memory", below).
 
 **A law needs no memory.** The geometry keeps nothing, and yet it holds functions that describe the composing of any
 number of steps: tangent addition, w(s) × w(1/s) = −1, Euler's formula. There is no conflict, because two things that
