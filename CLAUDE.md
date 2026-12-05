@@ -978,6 +978,10 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   EVC (`plans/evc-plan.md` + `runs/evc/probe.mjs`, 5 Dec; SPN R1480; Tom: "2 3"): games' crowds on the event engine, probed.
   At 154 balls 25–28× the tick (11 s), pair search or kept pairs alike; touching chains chatter (near-Zeno contacts). Crowds stay on
   the tick, the engine unchanged; a resting-contact rule (touching balls as one group) would be needed, Tom's call.
+  Run 2 (R1481; Tom: "With lots of balls we need to loosen up the rules and allow optimizations that would not be possible on
+  the natural world."): crowds play by events (`eventsFit` admits them), pairs kept, a pair just met not asked again for a tick,
+  holes asked only near an edge: 2.6 s at 154 balls (5× the tick), below CROWD_N bit for bit. **For crowds, name each shortcut no
+  nature allows and keep one top.** Games not yet copied.
   MMT run 1 (`runs/mmt/mmt.py <1|2|3|4>`, 5 Dec; SPN R1478; Tom: "1"): cases 1, 3 not killed (the running mean flat on a
   Cauchy ratio, the median at N^(−½); a mean-absolute AGC unsettled under a Cauchy amplitude, the log detector settling);
   case 1's EMA clause false in substance (scale 1 whatever τ); case 2 killed (P², five numbers, tracks the median at N^(−½):

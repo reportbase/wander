@@ -7680,6 +7680,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the cost an event to a third, but the events are many: every contact in a packed rack, and near-Zeno chatter in
   touching chains (11,000 contacts in two pairs). Crowds stay on the tick; `pool-engine.js` unchanged. Faster crowds by
   events need a resting-contact rule (touching balls as one group), Tom's call.
+- **R1481** (5 Dec 2026; Tom: "With lots of balls we need to loosen up the rules and allow optimizations that would not be
+  possible on the natural world."): EVC run 2. A crowd plays by events with its pairs kept, and with one law let off: a pair
+  that has just met is not asked again for one tick. The chatter is gone (2,855 events at 154 balls, not 30,492). Crowd
+  breaks take 0.3, 1.4 and 2.6 s at 46, 92 and 154 balls, about 5 times the tick. Below `CROWD_N` nothing changes to the
+  bit (the reference shots and the scale test). Crowd breaks end at rest with no overlap and keep one top. **For crowds,
+  shortcuts no nature allows are allowed; name each and keep one top.**
 - **R1475** (5 Dec 2026; Tom: "What's next for events.  Is it helping or thesis?", then "Yes"): LCK run 3, predictions
   first. A constant cap (twice the strongest strike's speed, carried in like light's speed) in place of rule 2's bound from
   the table's total energy: M1 not killed (33 of 33 shots, pots and five orders bit for bit, no violation), and post hoc the

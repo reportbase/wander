@@ -32,3 +32,35 @@ Events cost 3 times the tick at 46 balls and 25 to 28 times at 154. The rest is 
 themselves: every contact in a packed rack, and the chatter of touching chains. Faster crowds by events would need a
 resting-contact rule: touching balls joined into one moving group, as LCK run 2's `group` joins contacts at one instant.
 That is new physics in the engine, Tom's call. Not done. Nothing in games changes.
+
+## Run 2: the rules loosened (5 Dec 2026)
+Tom, after run 1: "With lots of balls we need to loosen up the rules and allow optimizations that would not be possible on
+the natural world." So a crowd (more than `CROWD_N` balls) now plays by events in `pool-engine.js`, with three changes,
+all in the crowd path:
+
+1. **Pairs kept.** Each pair's next meeting is asked once, over the stretch until either ball's motion ends, and asked again
+   only when one of the two has changed. A pair farther apart than both can still go (`travel`) is not asked at all.
+2. **One law let off.** A pair that has just met is not asked again for one tick (the tick's own substep, a ratio of the
+   top). In nature, rolling balls pressed together bounce ever more finely. Here they meet at most once a tick, and any
+   overlap a tick leaves is settled then, as the tick settles it.
+3. **Holes asked only near an edge.** A crowd's ball farther inside the cushions' box than every hole's radius asks no
+   hole.
+
+`eventsFit` no longer turns crowds away.
+
+| balls | tick | events (run 2) | events by count | contacts |
+| ---: | ---: | ---: | ---: | ---: |
+| 46 | ~0.1 s | ~0.3 s | 517 | |
+| 92 | ~0.3 s | ~1.4 s | 1,656 | |
+| 154 | ~0.5 s | ~2.6 s | 2,855 (30,492 before the rule) | 1,371 (12,792 before) |
+
+**Checks.**
+- The fifteen reference shots come out the same to the bit as on `main`, and so does the ×4 scale test.
+- Six crowd breaks (9, 13 and 17 rows) end at rest with no overlap, and two pass the ×4 scale test bit for bit.
+
+**What is left.** Events still cost about 5 times the tick on a crowd. What is left is the quartic roots
+(`rootsIn`'s halving), the pair scan at every event, and per-ball work. The pots part from the tick's, as any crowd break
+does (it is chaotic).
+
+**Not done.** Copying the engine into games, and baking games' crowd boards again (`tools/bake-pool.mjs`). Those wait
+until this is merged.
