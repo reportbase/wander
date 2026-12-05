@@ -1070,6 +1070,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   notch). RWC runs 3–4 in the hypothesis (classical; no global N-body clock, but a tick per pair); R1463's "half" marked;
   the chain of pivots split (points 1–9 the walk, point 10 the interior reach). **For new writing: say take–write or
   read–write, never require a write to have mass.**
+  R1485 (5 Dec; review 7's item 5): *Reads and Writes* §7's gravity regrouped, refactor only. After the lead and "Three
+  layers", four homes ("Gravity, one" … "four"). Passages are moved whole, their quoted rulings left in SPN, every other
+  sentence checked word for word. **New gravity passages go in one of the four homes; quote no ruling inline, tag it.**
   COA (`plans/coa-plan.md` + `runs/coa/`, 3 Dec; SPN R1434; Tom: "1 2 then 5"): R1427/R1431 on sixteen Natural Earth
   islands at three scales (data not committed, sha256s in the plan). D1, D2 not killed (one pivot sees less of a finer coast,
   more pivots to see it); D3 killed by my band (place/see 3.24, not 1.3–2.5); D4 not killed in its letter, degenerate at
