@@ -7644,6 +7644,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1472** (5 Dec 2026; Tom: "Yes", to dropping the table-wide least root, a clock a ball; then "Domino chains."): LCK
+  (`plans/lck-plan.md`, `runs/lck/`), predictions first. Each ball its own clock, an event committed when no ball in reach
+  (a shared bound on speed, √(2E₀/m)) has an earlier one, a random order: on 33 shots the same pots as the global engine,
+  closer to it than a 2⁻⁵⁰ turn of the aim (L1), bit for bit at four times the top (L5); without the reach balls pass through
+  each other (L3). L2 killed on break6 (a chattering pair, a contact 2·10⁻⁷ moved by the order, cause not found), L4 killed
+  (the strike's energy makes the reach the whole table: 0.93 of the balls consulted). No shared clock is needed; a shared
+  bound on speed is, and as built it is not local. Runs 1 and 1b stopped by my code (a slip ending within a rounding; a graze
+  read as closing). And `play-chain.html`, domino chains, a gameplay sketch on the event engine.
 - **R1471** (5 Dec 2026; Tom: "Flip it .    Is it flipped on games?"): the event integrator on by default, `EVENTS = true`
   in `pool-engine.js` and the trick-shot page's button starting on; `useEvents(false)` keeps the fixed tick. Games carries
   the engine verbatim, so its pool games play by events once the copy follows.

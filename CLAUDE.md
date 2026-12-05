@@ -918,6 +918,12 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Han equal to pooltool's to 10⁻¹⁵ (X2); X1b, X4's letter, X5 (c) killed; four reference shots re-found, the throw's set-up
   at 13°. **The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with
   `__trick.scaleTest(4, __trick.refShots())`.**
+  LCK (`plans/lck-plan.md` + `runs/lck/lck.mjs`, 5 Dec; SPN R1472; Tom: "Yes"): the event engine with no table-wide clock,
+  predictions first. A clock a ball, an event committed when nothing in reach (one bound on speed from the strike's energy) is
+  earlier, in random order: the same pots as the global least root on 33 of 33 shots, nearer it than a 2⁻⁵⁰ turn of the aim
+  (L1), bit for bit at four times the top (L5); without the reach check 20 of 21 breaks end overlapped (L3). L2 killed on one
+  shot (break6, a chattering pair; cause not found), L4 killed (0.93 of the balls in reach: the shared bound is the whole
+  table). Runs 1 and 1b stopped by my code. Not in any paper. Run with `node runs/lck/lck.mjs` (about 15 minutes).
   R1471 (5 Dec; Tom: "Flip it"): events on by default in `pool-engine.js` (`EVENTS = true`) and on `play-trick.html` (the
   button's remembered choice still wins); games carries the engine verbatim, so its games play by events once copied.
   R1470 (4 Dec; Tom: "continue"): EVT run 4, massé's and the break's reference shots found again (23.15° at power 28; 3.25° at
@@ -3152,6 +3158,18 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   localStorage); a strip at the side to pull down and let go (power by the pull; let go near the top and nothing is
   shot); controls a finger can hit on touch screens. Hooks `heard`, `sound`, `playing`, `grip` (a number, or null for the
   fit).
+  Not in the flying page.
+- `play-chain.html`: **domino chains** (5 Dec 2026; Tom: "What kind of games could we create that could use lots of balls", then
+  "Domino chains."). A gameplay sketch on `pool-engine.js` (the event integrator): one shot must set off every ball, the gold
+  (ball 1) into the ringed pocket, no red (16+) touched; some chain balls locked, the rest dragged from a tray below the table.
+  The preview shows the white to its first ball only (`?see=all` the whole chain). A level is made from the pocket backwards
+  (`gen`: the gold on a line into a corner, each ball before it a cut of up to 35° back along the cut's line from its ghost
+  ball, of 40 places the one with most room to the rails; narrower cuts and shorter gaps for longer chains), then played by
+  the engine with the white's aim searched about the chain's line; kept only if a shot wins, so every level is solvable. A
+  chain of 7 is about what the 44 × 22 ball table holds; past level 9 harder by more to place and more reds. Seeded by the
+  level (a seed that fails gives way to the next, `variant`); a level made is kept in localStorage (`wander.chain.L<n>`) and
+  checked by its own solution on loading. Levels 1–20 made and solved; the slowest took 22 s to make.
+  `?level=&see=all&a=&p=`; hook `window.__chain` (`level`, `gen`, `place`, `solve`, `check`, `trial`, `shoot`, `state`).
   Not in the flying page.
 - `play-marbles.html`: **a bowl of marbles** (12 Oct 2026, Tom: "a huge collection of marbles, say 500? would this be
   helpful?", then "both", a physics test and a game). A gameplay sketch, standalone, and MRB part 2's engine (`MARBLES`,
