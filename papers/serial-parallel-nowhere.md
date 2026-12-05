@@ -7689,6 +7689,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1494** (5 Dec 2026; Tom: "D1–D7 first", the review's structural item): *Reads and Writes*' definitions D1–D7 moved
+  whole to the head of §1, where the paper's own note ("The definitions come first and are numbered") says they are;
+  they had sat mid-§1 after the Cauchy-averaging passage. Every line kept (a sorted-line diff shows one change: D3's
+  "(above)" now "(below, "A read and a write")"); cross-references resolve. Next, if wanted: "Gravity, one" compressed.
 - **R1493** (5 Dec 2026; a pasted review of *Reads and Writes*, taken where Claude agrees, R863): the take–write passages
   lose their leftover "read" wording (the central hypothesis's and §7's "one cycle seen a read apart" now "begun half a
   cycle apart", "reads again" and "the reads are equal and opposite" now takes, "Expected, untested" and "Whose writes"
