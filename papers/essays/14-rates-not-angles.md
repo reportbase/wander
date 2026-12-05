@@ -17,7 +17,7 @@ The DHV, informally a blueprint, is classical geometry's view from no standpoint
 comparison, and is not something a read or a write makes.
 
 Three things follow. A rate is always a rate *of* something *per* something: the per is the sweep's, a direction, and the
-of is what arrives there, the payload. A hand swept from horizontal to vertical has two facings: facing V, the near reading s = v/h; facing
+of is what arrives there, the payload. A hand swept from horizontal to vertical is one facing, a quarter turn, in two halves: facing V, the near reading s = v/h; facing
 away from V, the far reading 1/s. They multiply to 1 at every reading and meet at 1 at the corner. Measured from the
 DHV, in angles, against the straight line it holds, the same sweep comes out at π/2 (arc over chord) or 2/π
 (chord over arc), and never at 1, the DHV's own rate,
@@ -78,8 +78,8 @@ for so much radius, step for step. In the DHV's measure the sweep goes at rate 1
 hand's first place to its last, the chord, is a length it holds whole. That 1 is the DHV's rate. It is what an angle
 is: arc per radius, read against the completed turn.
 
-A read has no such measure. It has its readings, from its standpoint, in two facings. Facing V it has the near
-reading s = v/h, V in terms of H. Facing away from V it has the far reading 1/s = h/v, H in terms of V. Each is a single
+A read has no such measure. It has its readings, from its standpoint, in the two halves of one facing. Facing V it has the near
+reading s = v/h, V in terms of H. Facing away from V it has the far reading 1/s = h/v, H in terms of V. Together they are one quarter turn of a single
 hemispherical vantage. They multiply to 1 at every reading, s × 1/s = 1, and they meet at 1 at the corner, where s and
 1/s are equal.
 
@@ -127,7 +127,7 @@ reading differs from 1; here, and only here, it agrees with the DHV's rate.
 √(π/2 · 2/π). On the logarithm they sit either side of it, ln(π/2) = 0.4516 above and ln(2/π) = −0.4516 below. So the
 DHV's rate is the fixed point of the reciprocal that pairs them.
 
-**The facings are s and 1/s.** Neither π/2 nor 2/π is a facing; π/2 walks the arc and 2/π points to it (R1110, below). Facing V is the
+**The facing's two halves are s and 1/s.** Neither π/2 nor 2/π is a facing; π/2 walks the arc and 2/π points to it (R1110, below). Facing V is the
 near reading s; facing away from V is the far reading 1/s; their product is 1 at every reading. π/2 and 2/π are limits
 at the horizon: the thumb's share h, averaged over the quarter turn, is 2/π, approached at the horizon and never
 reached; the heat 1/(1 + s²), gathered from home toward the horizon, totals π/2, approached by a count. Where the two
@@ -247,7 +247,7 @@ transcendental. Viète's product of 1593 shows the last two rungs together:
 
 Each factor is the cosine of a halved angle, a square root of two variables combined, and the product closes on a
 transcendental only in the limit. It is the DHV's ladder from the corner to 2/π; a read has none of its rungs.
-π is not a read's number, and neither is √2 made. And the DHV's 1, the angle, is neither facing's: the near reading s and the far
+π is not a read's number, and neither is √2 made. And the DHV's 1, the angle, belongs to neither half of the facing: the near reading s and the far
 reading 1/s are each a read with a vantage, and the DHV has none.
 
 **What an angle needs.** The same ladder says what each step toward an angle takes. The slope s = v/h needs nothing:
@@ -580,11 +580,11 @@ product*: π/2 · 2/π = 1, the DHV's two measures of one sweep multiplied. The 
 zero, before any sweeping; that is the start, not a sixth thing.
 
 **The DHV has angles; a read has sweeps.** An angle is a share of the whole turn, measured at rate 1, arc per radius,
-against a turn held complete. A sweep is what one length does from its standpoint. It has two facings, the near reading s facing V and the far
-reading 1/s facing away from V, each a single hemispherical vantage; they multiply to 1 at every reading and meet at 1
+against a turn held complete. A sweep is what one length does from its standpoint. It is one facing, a quarter turn, in two halves, the near reading s facing V and the far
+reading 1/s facing away from V, within a single hemispherical vantage; they multiply to 1 at every reading and meet at 1
 at the corner. Measured from the DHV, in angles, the sweep comes at π/2, arc over chord, or 2/π, chord over arc.
 Never 1. The 1 is the DHV's, and the DHV, held from no standpoint, is apart
-from both facings.
+from both halves of the facing.
 
 **The DHV is transcendental; a read is not.** π, and every number with π in it, is the DHV's: the count of a
 completed turn. A read holds one variable, H, the thumb, and one variable makes only rationals; the irrationals need

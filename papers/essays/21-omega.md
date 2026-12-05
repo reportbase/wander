@@ -172,7 +172,7 @@ chart is what one has when it is not. That is a mistake, and the letter Ω makes
 one read, whatever is or is not known. What knowing a size changes is something else: a size is a write's, and an amount in a unit
 is bookkeeping about it; neither is a property of either chart.
 
-What the paper does distinguish is two facings. Facing V, the near reading s = v/h gives V in terms of H; facing away
+What the paper does distinguish is the two halves of one facing, a quarter turn. Facing V, the near reading s = v/h gives V in terms of H; facing away
 from V, the far reading 1/s = h/v gives H in terms of V. They multiply to 1 at every reading and meet at 1 at the
 corner. Ω and 1/Ω stay at the horizon, as limits: Ω the total of the heat, approached by a count, 1/Ω the mean share.
 
