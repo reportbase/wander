@@ -151,3 +151,26 @@ germanium or silicon in their absorbing visible bands, or similar. If no measure
 
 Kill conditions: each by its own number. If the surface is known to carry an oxide or film that the source models, the
 bare-surface prediction is still made first and reported; a model with the film is a second run with its own prediction.
+
+### Data found, and run 2's details (fixed before any number was computed from them)
+
+- **Measurement.** Solcore's example file `examples/data/ge_ellipsometry_data.dat` (github.com/qpv-research-group/solcore5,
+  BSD-style licence, Imperial College; sha256 ec61128262d97b2643a4fc39141eae665d1ca712e504c836e3c0c46cea1c2723, not
+  committed): a Sylarus Ge wafer, J. A. Woollam VASE, 6 Jan 2017, 300–1700 nm, at 75°, 77° and 79°, columns λ, θ, Ψ, Δ,
+  σΨ, σΔ. Solcore's own example models it with a 4.4 nm GeO₂ native oxide. Only the header and the first 16 rows at 75°
+  had been seen.
+- **Tables** (refractiveindex.info database, CC0): Nunley et al. 2016 (*J. Vac. Sci. Technol. B* 34, 061205; sha256
+  66dccd2b…5997), the primary, covering the whole range; Aspnes and Studna 1983 (sha256 66faa488…6bf) and Jellison 1992
+  (sha256 64bf6410…89b) as checks where they reach (to 827 and 840 nm). All three are bulk Ge with the oxide modelled
+  away by their authors, so this run is the bare-surface prediction the plan asks for first.
+- **Measured quantities, per wavelength.** ρ = tan Ψ·e^(iΔ) at the three angles. The place: where Δ crosses 90° (linear in
+  θ between the two angles bracketing it). The depth: tan Ψ's least value, from the parabola through the three points,
+  used only where its vertex lies inside [75°, 79°]; its vertex is also a second place.
+- **Predicted quantities.** The same, from Fresnel with the table's n + ik on a bare surface: exact, θ continuous (the
+  plan's letter); and, reported beside it, the same three-angle processing applied to the predicted ρ (so the processing's
+  own error is seen).
+- **Scored wavelengths.** Those where the table's κ = k/n is in [0.01, 0.3] and the measured crossing lies inside
+  [75°, 79°].
+- **Aggregate rule** (added now, since the plan's kill conditions were per number): B1–B3 are each killed if they fail at
+  more than a tenth of the scored wavelengths; the worst case is reported either way. B3's n is the table's n at the
+  measured place's slope, taken as tan θ_Δ90 (the plan's "n from the dip's place").
