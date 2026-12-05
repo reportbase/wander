@@ -202,10 +202,13 @@ no unit. Each step names where the rest of the paper takes it up, and each claim
 (`plans/gen-plan.md`, G1–G13). Steps 1 to 15 are one pivot and one pick, a single link; step 16 takes the picked point
 as the next pivot, which is how a shape that is not round is built (checked in CHN, `plans/chn-plan.md`).
 
-**1. One point taken.** Take any point. It is the *pivot*, the standpoint, and it never moves. By itself it already has
-every direction from it and the heat on them (§3), but nothing near or far, and no length.
+**1. One point taken.** Take any point. It is the *pivot*, the standpoint, and it never moves. By itself it has every
+direction from it, and every one alike: no facing, no heat, no corner, nothing near or far, and no length. The heat
+builds out only from a point picked (step 5; R1286).
 
-**2. One point picked.** From the first point, pick another, any point: the *trace*. The distance between them is not
+**2. One point picked.** From the first point, pick another, any point: the *trace*. The pick breaks the lone pivot's
+sameness: it is what the facing, the heat (step 5), the corner and the split into near and far (step 10) are built
+about. The distance between them is not
 measured but assigned: it is the thumb, H, held at arm's length, so whatever is picked is one thumb off (Tom, R1156).
 Having a length, the thumb is a write (Tom, R1126); it is the one given length, and what the rest of this section keeps
 (Tom, R1154). Picking sets the hypotenuse, not a leg (Tom, R1170): the thumb is the distance from the pivot to the
@@ -308,7 +311,8 @@ giving the next point to pick (Tom, R1127, R1128; §6, §7).
 
 **16. The next pivot: a chain.** Take the picked point as the next point taken, and pick again from it (Tom,
 R1387–R1390). Steps 1 to 15 then happen again there, whole: the same heat, corner, exchange and horizon, set down at a
-new place. Repeated, this is a chain of pivots, and a shape is such a chain.
+new place. It is the same stage (R1107), now about the new pivot; moving the pivot is the write, and with it comes
+parallax (R1426). A new pick from the same pivot moves no pivot: it recentres the stage (R1168), a new trace (R1328). Repeated, this is a chain of pivots, and a shape is such a chain.
 - *The sweep is the read, the link the write.* The sweep from a pivot is continuous, has a face, and is unmoved by
   scaling. It ends on the next pivot: what the read holds there is the direction to it; how long the next link is,
   against the last, is an extent, had once the link is walked (R1435). The stretch between the two pivots, step 2's thumb, has a size and no face; it is
@@ -535,7 +539,8 @@ where the two vantages agree they agree because the relation is one, and where t
 facings joined. In space the join is more than a count: the eight facings are joined by turns that do not commute (§8).
 
 **One point taken, one point picked.** All of this geometry is built from two acts: take any point, and from it pick
-another (Tom, R1157). The distance between them is assigned: it is the thumb, the hypotenuse, and the legs are derived
+another (Tom, R1157). The point taken alone has every direction alike and no heat; the pick is what the heat, the
+corner and near and far are built about (§0, steps 1–2; R1286). The distance between them is assigned: it is the thumb, the hypotenuse, and the legs are derived
 from it, their ratios the readings (Tom, R1159, R1170). The first point is the pivot, 1/Ω, which points; the second, turned about
 it, is the trace, Ω, which walks (§9, "The two points: Ω and 1/Ω"). From those two points and one reading, the slope of the
 pointing, come the walk per pointing 1/(1 + s²) (the Cauchy), its corner and exchange, its horizon and missing mean, the
@@ -1321,7 +1326,13 @@ shares of one thumb, the corner, the horizon, the Cauchy, order. Classically it 
 through one point, projective geometry seen from a standpoint (incidence, order, cross ratio, no length), with a home and
 a corner of its own (Klein 1872). It can be reached two ways: as lines through the origin of a plane with the scale
 divided out, the DHV's route; or from incidence and order alone, with no length to set aside (von Staudt 1847), the
-read's. Extents, had by two looks together, add gaps across, still with no unit: the shape and size of a room in the step between the looks. *Physical geometry* has
+read's. Bare projective geometry has no measure on the line. The nearest classical geometry with one is Cayley–Klein's
+(Cayley 1859; Klein 1871): fixing an absolute, the pair h² + κv² = 0, gives the invariant measure ds/(1 + κs²) and one
+composition rule, (s + a)/(1 − κsa), for κ = 1, 0, −1 (§9, PYK). It does not give the corner: under that geometry's own
+group every point is alike, and s = 1 needs home and the horizon named, the point the exchange s ↔ 1/s leaves fixed.
+Keeping the two signs of a direction apart, the read's front and back, is oriented projective geometry (Stolfi 1991;
+§9, RAH). Both are the DHV's in standpoint: neither has one hemisphere held from one place, the Cauchy as that place's
+statistics, or writes. Extents, had by two looks together, add gaps across, still with no unit: the shape and size of a room in the step between the looks. *Physical geometry* has
 the unit: lengths and sizes in amounts, the DHV's cube with a number line on each axis, x² + y² = r² with r in
 metres. Physics enters with the write, a thing with a size, and a unit's bearer is a write carried in: it injects physics into a relation. The two are orthogonal. The
 geometry is complete without physics: every read, and every relation among reads, stands with no unit anywhere; and
@@ -2907,7 +2918,8 @@ class: rational in the read's slopes, even on the sphere (a quantity a direction
 read alone. The square root that this section places as where the DHV comes in, the halving's one root, two lengths
 combined, is also the line between what one hemisphere holds and what needs the other. **Checked** (RAH,
 `plans/rah-plan.md`, predictions first, R2 killed by my bound when the fastest converged faster than I allowed, the rate
-N^(−a) found after the run); the parity and the projective plane classical, the sorting a reading. `dial-bridge.html`
+N^(−a) found after the run); the parity and the projective plane classical (with signs kept, oriented projective
+geometry, Stolfi 1991; §2), the sorting a reading. `dial-bridge.html`
 shows the dial's window.
 
 **Measured content behind the dial.** The bridge's own properties are theorems and no data can contradict them; what
@@ -2997,13 +3009,14 @@ The form with no limit in it is two corner steps, i × i = −1 (below). **A rea
 
 **The Cauchy's constant, from the same turn.** The quotient that took the length away, w = (1 + is)/(1 − is), does more,
 in three exact steps. For every real s, |w| = 1: w = (1 − s² + 2is)/(1 + s²), both parts rational for rational s. With
-s = tan θ, w = e^(2iθ). Following the logarithm continuously as s runs on from 0, (1/2i)·d(ln w)/ds = 1/(1 + s²): the
+s = tan θ, w = e^(2iθ). w is the cross ratio of home, s and the two points ∓i, w = CR(0, s; −i, i) =
+(i·(s − i))/((−i)·(s + i)), so θ = (1/2i)·ln CR is Laguerre's formula for an angle. Following the logarithm continuously as s runs on from 0, (1/2i)·d(ln w)/ds = 1/(1 + s²): the
 kernel is the rate at which the arc turns per unit of reading. From home to the horizon ln w gathers iπ, so
 ∫₀^∞ ds/(1 + s²) = Ω, and the half-Cauchy's 1/Ω is one over that gathered arc; over the whole line w goes once round
 and the total is π, the standard Cauchy's 1/π. The constant comes from the identity, the logarithm and the change of
 variable together, and enters in no single read, only in the completed total. Composing reads multiplies their w's,
 (1 + ia)(1 + ib) = (1 − ab) + i(a + b), tangent addition, closed among complex numbers with rational parts. **Classical**
-(Cayley 1846; the residue theorem); where the constant enters is the reading.
+(Cayley 1846; Laguerre 1853; the residue theorem); where the constant enters is the reading.
 
 **One pole, the constant and the phasor.** Put the standpoint anywhere, z = m + iγ, γ > 0; its kernel
 (1/π)·γ/((s − m)² + γ²) has one pole above the line, at z. Weight it by e^(its), t ≥ 0, close the line through the upper
@@ -3047,7 +3060,7 @@ ds/(1 + κs²), the turn's heat, the rapidity, plain ds; only the turn's has a t
 corner and π belong to the one composition that closes. The boost has no corner of equal shares; its exchange s ↦ −s
 (the Doppler factor k ↦ 1/k) fixes rest, and composition fixes the light cone s = ±1, which no boost reaches. Both curves
 take the half-slope's one rational lattice, only the square keeps either, and no rational boost closes. **Exact**; the
-sorting ours.
+sorting ours. The three are the line's three Cayley–Klein geometries, elliptic, hyperbolic and parabolic (§2).
 
 **Four identities, one exchange.** Four equations state the completed joins: h² + v² = 1, e^(iπ) = −1, Ω · 1/Ω = 1
 and (1/Ω)·∫₀^∞ ds/(1 + s²) = 1. Each is the DHV's completion of something a read holds without Ω, rational in the
@@ -3376,7 +3389,9 @@ central hypothesis, and the observer-centred one Gibson, named beside the reader
 of a standpoint, never perception. Active inference (sensing, acting, sensing) is not taken: it models an agent that
 predicts and acts, and a read predicts nothing, while a write is a thing in the world, not an action chosen. What is
 ours is the sorting (the sweep the read, the link the write, the next pivot where a new SHV stands), not the
-mathematics, and it claims no new physics (R1229). Left open, as R1390 left it: what selects the next pivot in a given
+mathematics, and it claims no new physics (R1229). Put together, Claude's reading of the nearest classical placement:
+Cayley–Klein geometry on the line, oriented, at one standpoint (§2), chained pivot by pivot as a discrete moving frame,
+and sorted by what can be had without knowing N. Left open, as R1390 left it: what selects the next pivot in a given
 shape.
 
 *A shape rolling* (R1410–R1412; a ChatGPT note pasted by Tom, Claude's proposal, Tom: "Merge, then yes"; "Run it";
@@ -4172,6 +4187,7 @@ The mountain walk's two corners and paces: `plans/breath-note.md` §5. The strid
   surfaces. *Comptes rendus de l'Académie des Sciences* 13, 1060–1063.
 - Cayley, A. (1846). Sur quelques propriétés des déterminants gauches. *Journal für die reine und angewandte
   Mathematik* 32, 119–123.
+- Cayley, A. (1859). A sixth memoir upon quantics. *Philosophical Transactions of the Royal Society* 149, 61–90.
 - Crofton, M. W. (1868). On the theory of local probability. *Philosophical Transactions of the Royal Society* 158,
   181–199.
 - Dampney, C. N. G. (1969). The equivalent source technique. *Geophysics* 34(1), 39–53.
@@ -4210,9 +4226,11 @@ The mountain walk's two corners and paces: `plans/breath-note.md` §5. The strid
 - Jaynes, E. T. (1973). The well-posed problem. *Foundations of Physics* 3, 477–492.
 - Kakutani, S. (1944). Two-dimensional Brownian motion and harmonic functions. *Proceedings of the Imperial Academy
   (Tokyo)* 20(10), 706–714.
+- Klein, F. (1871). Über die sogenannte Nicht-Euklidische Geometrie. *Mathematische Annalen* 4, 573–625.
 - Klein, F. (1872). *Vergleichende Betrachtungen über neuere geometrische Forschungen.* Erlangen.
 - Lambert, J. H. (1772). *Anmerkungen und Zusätze zur Entwerfung der Land- und Himmelscharten.* In *Beyträge zum
   Gebrauche der Mathematik*, Theil III. Berlin.
+- Laguerre, E. (1853). Note sur la théorie des foyers. *Nouvelles annales de mathématiques* 12, 57–66.
 - Lee, D. N. (1976). A theory of visual control of braking based on information about time-to-collision. *Perception*
   5, 437–459.
 - Leibniz, G. W., and Clarke, S. (1717). *A Collection of Papers … Relating to the Principles of Natural Philosophy and
@@ -4244,6 +4262,7 @@ The mountain walk's two corners and paces: `plans/breath-note.md` §5. The strid
 - Srinivasan, M. V., Zhang, S. W., Chahl, J. S., Barth, E. and Venkatesh, S. (2000). How honeybees make grazing
   landings on flat surfaces. *Biological Cybernetics* 83(3), 171–183.
 - Staudt, K. G. C. von (1847). *Geometrie der Lage.* Nürnberg: Bauer und Raspe.
+- Stolfi, J. (1991). *Oriented Projective Geometry: A Framework for Geometric Computations.* Academic Press.
 - Stray, B., Lamb, A., Kaushik, A., Vovrosh, J., Rodgers, A., Winch, J., Hayati, F., Boddice, D., Stabrawa, A., Niggebaum, A., Langlois, M., Lien, Y.-H., Lellouch, S., Roshanmanesh, S., Ridley, K., de Villiers, G., Brown, G., Cross, T., Tuckwell, G., Faramarzi, A., Metje, N., Bongs, K. and Holynski, M. (2022). Quantum sensing for gravity cartography. *Nature* 602, 590–594.
 - Takenaka, S. (1925). On the orthogonal functions and a new formula of interpolation. *Japanese Journal of
   Mathematics* 2, 129–145.
