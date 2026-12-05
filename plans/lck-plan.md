@@ -168,3 +168,78 @@ every ball in reach at all) counted balls the rule never consulted, since it com
 earlier: L4's kill was in part my measure. The current energy halves V on average (V now over V at the strike: median
 0.44). So the local engine keeps no clock and consults almost nothing, but it also has almost nothing to do out of order: a
 pool table's events are rarely independent enough to run apart.
+
+## Run 3: the table's energy taken out, and a crowded table (predictions written before the code)
+
+5 Dec 2026, Tom: "What's next for events.  Is it helping or thesis?", then "Yes" to this test. Run 2's rule 2 consults
+almost nothing, but its bound on speed is still the table's *total* energy, summed over every ball: no ball can read that
+from where it is, so a number of the whole table stays under the local rule. And a 15-ball table has almost nothing to run
+out of order (1.7% of commits). Run 3 changes both, as options, the engine unchanged:
+
+1. **A constant cap in place of the energy (`cap`).** Rule 2's flood grows a disturbed region by a speed c fixed for the
+   table before the shot, never read from its state: c = 2·v₆₀, twice the white's speed at the strongest strike the game
+   allows (power 60; the factor 2 for a heavy ball meeting a light one, which can leave at up to 2/(1 + m′/m) of its speed).
+   It is an amount carried in, as light's speed is, not a read.
+2. **Crowded tables.** Crowd pool's racks, built as the games page builds them (`rackCr`): balls half a pool ball across and
+   an eighth of its weight in a triangle of 9 rows (45 balls) and 11 rows (66), the white a full ball on the head string, six
+   breaks (three a size, seeded aim within ±3°, power 52). The global reference is the engine's own `simulateEvents` called
+   directly (the engine sends crowds past 40 balls to the tick; the event integrator itself runs on any number).
+
+Predictions:
+
+- **M1 (the cap is enough on the 33 shots).** Under change 1 and rule 2 with the cap: 33 of 33 pots the same as the global
+  engine's, every shot bit for bit the same over five orders, no violation (L6 as in run 2).
+- **M2 (and on the crowd).** On the six crowd breaks, with the cap: pots the same as `simulateEvents` on all six, five orders
+  bit for bit on all six, no violation, no overlap past 10⁻⁶ R.
+- **M3 (the crowd tests it).** On the crowd breaks the share of commits at which any other ball has an earlier next event is
+  over 10% (run 2's 15-ball breaks: 1.7%).
+- **M4 (still local).** At those commits, the median share of the other balls disturbed is under one half. I am not sure of
+  this: a cap of twice the strongest strike is generous and the crowd is dense, so a disturbance may flood most of it.
+- **M5 (the cap has to be a true bound).** With c set to the struck white's own speed in that shot (no room for a light ball
+  leaving faster than the white), at least one crowd break differs from `simulateEvents` (in pots or by more than 10⁻⁹ of
+  the table in a final place) or records a violation; on the 33 equal-mass shots it changes nothing. If no crowd break
+  differs, M5 is killed and the cap's size was not tested by these breaks.
+
+Kill: M1, M2 on any shot differing in pots or between orders, or any violation; M3 at 10% or less; M4 at a half or more.
+If M1 or M2 is killed, no constant of the table I chose stands in for its energy, and the strong statement ("no table-wide
+number at all") does not hold for this engine.
+
+### Run 3 (`node runs/lck/lck.mjs run3 shots|crowd`, outputs `lck3-shots.txt`, `lck3-crowd.txt`, `.json`), 5 Dec 2026
+
+The cap c = 2·v₆₀ = 120 (v₆₀ = 60 in the engine's units). The 33 shots ran in about 1 minute, the six crowd breaks in
+4 minutes.
+
+- **M1 not killed.** With the constant cap in place of the table's energy: 33 of 33 pots the same as the global engine's,
+  33 of 33 bit for bit over five orders, no violation, median final difference 8.7·10⁻¹⁴ of the table.
+- **M2 killed.** On the crowd: pots the same as `simulateEvents` on 4 of 6 (crowd9-2 one ball's fate differs, crowd11-1 two
+  pots in another order, its final places 2·10⁻¹¹ apart); bit for bit over five orders on 4 of 6 (crowd9-0, crowd11-1 not).
+  No violation and no overlap on any.
+- **M3 killed.** Out of order at 3.6% of the crowd's commits (0.5% on the 15-ball shots here). A crowd of small balls adds
+  little: its events still mostly come one after another, each set off by the last.
+- **M4 not killed.** Where something was out of order, the median share of the other balls disturbed was 0.17.
+- **M5 killed in substance.** Its letter is met (two crowd breaks differ from the global engine with c the white's own speed),
+  but with that cap every shot, crowd and 15-ball alike, comes out exactly as with 2·v₆₀: the differences are not the cap's,
+  and these breaks did not test how large the cap must be. (On the 15-ball shots my 10⁻⁹ line also caught break6, break9 and
+  break11, which differ from the global engine by 2·10⁻⁵ to 2·10⁻⁴ under either cap and did in run 2.)
+
+### Post hoc (`runs/lck/lck3-posthoc.mjs`, `node runs/lck/lck.mjs run3post`, output `lck3-posthoc.txt`)
+
+Each crowd break under the table's energy (run 2's rule 2) and under the cap, two orders each, against `simulateEvents` and
+against `simulateEvents` with the aim turned by 2⁻⁵⁰:
+
+- **The cap and the energy give the same game to the last digit on all six** (final places 0 apart). So M2's failures are
+  not the cap's: run 2's rule, with the table's energy, fails the same two breaks. Taking the table's energy out cost nothing.
+- **The global engine is not itself on a knife edge there**: turned by 2⁻⁵⁰ it keeps every pot on all six.
+- **Where the local engine parts from the global one**, it is the same contact a little earlier or later: crowd9-2's balls
+  20 and 44 at τ = 2.62537410 in the global engine and 2.62537416 in the local one (5·10⁻⁸ apart), crowd11-1's white and
+  ball 39 by 9·10⁻⁸, and in crowd11-1 two orders of the local engine part at that same contact. Five to nine parts in 10⁸
+  is far above rounding at one step (10⁻¹⁵ of the time). My reading, not tested: each ball's place is carried on its own
+  clock in pieces (to a partner's time, then on), so the arithmetic is done in a different order than the global engine's
+  one step for all; at a nearly grazing contact the time of touching goes as the square root of the gap, so a difference of
+  10⁻¹⁵ in places becomes about 3·10⁻⁸ in time, and in a crowd one such contact can change which ball goes down.
+
+So: a constant of the table stands in for its total energy exactly, here and on the crowd, and the global energy number is
+not needed. What a shared clock does still buy on a crowded table is one order for the arithmetic: without it the game is
+the same physics, with no event out of causal order, but not the same digits, and a near graze can carry the digits into a
+pot. That is a reproducibility the blueprint's one order gives, not a causality it gives. Untested: that grazes are the
+cause (a run forcing the global engine's order of arithmetic on the local one, or exact arithmetic, would show it).

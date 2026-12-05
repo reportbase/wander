@@ -1,0 +1,167 @@
+{
+ "cap": 120,
+ "v60": 60,
+ "shots": [
+  {
+   "id": "crowd9-0",
+   "n": 46,
+   "crowd": true,
+   "potsSame": true,
+   "dL": 3.0063129763391314e-11,
+   "seedsBitSame": false,
+   "violations": 0,
+   "overlap": 0,
+   "commits": 559,
+   "ooo": 26,
+   "oooFrac": 0.046511627906976744,
+   "oooShareMed": 0.2159090909090909,
+   "shareMed": 0,
+   "white": {
+    "potsSame": true,
+    "d": 3.0063129763391314e-11,
+    "violations": 0,
+    "overlap": 0
+   },
+   "ms": 41080
+  },
+  {
+   "id": "crowd9-1",
+   "n": 46,
+   "crowd": true,
+   "potsSame": true,
+   "dL": 7.806566559853678e-10,
+   "seedsBitSame": true,
+   "violations": 0,
+   "overlap": 0,
+   "commits": 536,
+   "ooo": 13,
+   "oooFrac": 0.024253731343283583,
+   "oooShareMed": 0.11363636363636363,
+   "shareMed": 0,
+   "white": {
+    "potsSame": true,
+    "d": 7.806566559853678e-10,
+    "violations": 0,
+    "overlap": 0
+   },
+   "ms": 40497
+  },
+  {
+   "id": "crowd9-2",
+   "n": 46,
+   "crowd": true,
+   "potsSame": false,
+   "dL": 1,
+   "seedsBitSame": true,
+   "violations": 0,
+   "overlap": 0,
+   "commits": 628,
+   "ooo": 15,
+   "oooFrac": 0.02388535031847134,
+   "oooShareMed": 0.22727272727272727,
+   "shareMed": 0,
+   "white": {
+    "potsSame": false,
+    "d": 1,
+    "violations": 0,
+    "overlap": 0
+   },
+   "ms": 53008
+  },
+  {
+   "id": "crowd11-0",
+   "n": 67,
+   "crowd": true,
+   "potsSame": true,
+   "dL": 2.429350054455881e-10,
+   "seedsBitSame": true,
+   "violations": 0,
+   "overlap": 0,
+   "commits": 933,
+   "ooo": 39,
+   "oooFrac": 0.04180064308681672,
+   "oooShareMed": 0.09230769230769231,
+   "shareMed": 0,
+   "white": {
+    "potsSame": true,
+    "d": 2.429350054455881e-10,
+    "violations": 0,
+    "overlap": 0
+   },
+   "ms": 82799
+  },
+  {
+   "id": "crowd11-1",
+   "n": 67,
+   "crowd": true,
+   "potsSame": false,
+   "dL": 2.0237189701788338e-11,
+   "seedsBitSame": false,
+   "violations": 0,
+   "overlap": 0,
+   "commits": 908,
+   "ooo": 31,
+   "oooFrac": 0.034140969162995596,
+   "oooShareMed": 0.18461538461538463,
+   "shareMed": 0,
+   "white": {
+    "potsSame": false,
+    "d": 2.0237189701788338e-11,
+    "violations": 0,
+    "overlap": 0
+   },
+   "ms": 120331
+  },
+  {
+   "id": "crowd11-2",
+   "n": 67,
+   "crowd": true,
+   "potsSame": true,
+   "dL": 4.781052886926318e-10,
+   "seedsBitSame": true,
+   "violations": 0,
+   "overlap": 0,
+   "commits": 882,
+   "ooo": 35,
+   "oooFrac": 0.03968253968253968,
+   "oooShareMed": 0.15384615384615385,
+   "shareMed": 0,
+   "white": {
+    "potsSame": true,
+    "d": 4.783939466790343e-10,
+    "violations": 0,
+    "overlap": 0
+   },
+   "ms": 97403
+  }
+ ],
+ "M1": {
+  "kept": 0,
+  "potsSame": 0,
+  "seedsBitSame": 0,
+  "violations": 0,
+  "medDL": null
+ },
+ "M2": {
+  "kept": 6,
+  "potsSame": 4,
+  "seedsBitSame": 4,
+  "violations": 0,
+  "maxOverlap": 0,
+  "medDL": 3.6052014706910993e-10
+ },
+ "M3": {
+  "crowdOooFrac": 0.03576248313090418,
+  "shotsOooFrac": 0
+ },
+ "M4": {
+  "crowdMedianDisturbedAtOoo": 0.16923076923076924
+ },
+ "M5": {
+  "crowdDiffer": [
+   "crowd9-2",
+   "crowd11-1"
+  ],
+  "shotsDiffer": []
+ }
+}

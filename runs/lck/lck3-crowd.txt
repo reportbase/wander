@@ -1,0 +1,14 @@
+crowd9-0 (46): pots = dL 3.0e-11 seeds false viol 0 overlap 0.0e+0; commits 559, out of order 26 (4.7%), disturbed there med 0.216; white's cap: pots = d 3.0e-11 viol 0
+crowd9-1 (46): pots = dL 7.8e-10 seeds true viol 0 overlap 0.0e+0; commits 536, out of order 13 (2.4%), disturbed there med 0.114; white's cap: pots = d 7.8e-10 viol 0
+crowd9-2 (46): pots DIFF dL 1.0e+0 seeds true viol 0 overlap 0.0e+0; commits 628, out of order 15 (2.4%), disturbed there med 0.227; white's cap: pots DIFF d 1.0e+0 viol 0
+crowd11-0 (67): pots = dL 2.4e-10 seeds true viol 0 overlap 0.0e+0; commits 933, out of order 39 (4.2%), disturbed there med 0.092; white's cap: pots = d 2.4e-10 viol 0
+crowd11-1 (67): pots DIFF dL 2.0e-11 seeds false viol 0 overlap 0.0e+0; commits 908, out of order 31 (3.4%), disturbed there med 0.185; white's cap: pots DIFF d 2.0e-11 viol 0
+crowd11-2 (67): pots = dL 4.8e-10 seeds true viol 0 overlap 0.0e+0; commits 882, out of order 35 (4.0%), disturbed there med 0.154; white's cap: pots = d 4.8e-10 viol 0
+
+cap 120 (2·v60, v60 60)
+M1 {"kept":0,"potsSame":0,"seedsBitSame":0,"violations":0,"medDL":null}
+M2 {"kept":6,"potsSame":4,"seedsBitSame":4,"violations":0,"maxOverlap":0,"medDL":3.6052014706910993e-10}
+M3 {"crowdOooFrac":0.03576248313090418,"shotsOooFrac":0}
+M4 {"crowdMedianDisturbedAtOoo":0.16923076923076924}
+M5 {"crowdDiffer":["crowd9-2","crowd11-1"],"shotsDiffer":[]}
+EXIT 0

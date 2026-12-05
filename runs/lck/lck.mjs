@@ -87,7 +87,7 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
     // and rule 2's flood of disturbed regions (plans/lck-plan.md, run 2)
     const energy = () => { let e = 0; for (const b of B) if (!b.sunk) e += 0.5 * b.m * (b.vx * b.vx + b.vz * b.vz + b.vy * b.vy) + 0.2 * b.m * b.r * b.r * (b.wx * b.wx + b.wy * b.wy + b.wz * b.wz); return e; };
     const trav = (j, t) => { const m = M[j]; if (!moving(m)) return 0; const dt = Math.max(0, Math.min(t, T[j] + m.T) - T[j]); return Math.hypot(B[j].vx, B[j].vz) * dt + 0.5 * Math.hypot(m.ax, m.az) * dt * dt; };
-    let Vnow = V, Erise = 0, Elast = energy();
+    let Vnow = opts.cap || V, Erise = 0, Elast = energy(); let ooo = 0; const oooShare = [];   // (run 3: a constant cap in place of the energy; the commits with any other ball earlier)
     function flood(c) {   // the disturbed balls for candidate c, or null when a participant's exact path meets one
         const tau = c.tau, rho = new Array(n).fill(0), dist = new Array(n).fill(false); let tmin = Infinity;
         for (let k = 0; k < n; k++) { if (B[k].sunk || c.C.includes(k)) continue;
@@ -131,7 +131,7 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
                             cands[a] = { tau: Math.min(cands[a].tau, cands[b].tau), C: [...cands[a].C, ...cands[b].C].sort((x, y) => x - y) };
                             cands.splice(b, 1); merged = true; break outer; } } } }
         }
-        if (opts.rule2) { const e = energy(); if (e > Elast * (1 + 1e-12)) Erise = Math.max(Erise, e / Elast - 1); Elast = e; Vnow = Math.sqrt(2 * e / mMin); }
+        if (opts.rule2) { const e = energy(); if (e > Elast * (1 + 1e-12)) Erise = Math.max(Erise, e / Elast - 1); Elast = e; if (!opts.cap) Vnow = Math.sqrt(2 * e / mMin); }
         let pick;
         if (opts.naive) pick = cands[Math.floor(rnd() * cands.length)];
         else {
@@ -140,6 +140,7 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
                 const ok2 = []; for (const c of cands) { const f = flood(c); if (f !== null) ok2.push({ c, f }); }
                 if (!ok2.length) throw new Error('nothing committable');
                 const p2 = ok2[Math.floor(rnd() * ok2.length)]; pick = p2.c; share.push(p2.f);
+                if (B.some((b, k) => !b.sunk && !pick.C.includes(k) && N[k].t < pick.tau - TOL)) { ooo++; oooShare.push(p2.f); }
             } else {
             const ok = cands.filter(c => { for (let k = 0; k < n; k++) { if (B[k].sunk || c.C.includes(k) || !(N[k].t < c.tau - TOL)) continue; if (c.C.some(i => reachOf(i, k, c.tau))) return false; } return true; });
             if (!ok.length) throw new Error('nothing committable');
@@ -177,12 +178,14 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
     let overlap = 0;
     for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) { if (B[i].sunk || B[j].sunk) continue; const d = Math.hypot(B[i].x - B[j].x, B[i].z - B[j].z); overlap = Math.max(overlap, (B[i].r + B[j].r - d) / R); }
     contacts.sort((a, b) => a.t - b.t); sunk.sort((a, b) => a.t - b.t);
-    return { final: B, contacts, sunk, cushions, commits, violations, overlap, share, V, Erise };
+    return { final: B, contacts, sunk, cushions, commits, violations, overlap, share, V, Erise, ooo, oooShare };
 }`;
-const EXPOSE = '\n;this.E = { simulate, simulateLocal, refShots, LAYOUTS, strikeOf, setTop, D, MU_TIP, R: () => R, G: () => G, LX: () => LX };';
+const EXPOSE = '\n;this.E = { simulate, simulateEvents, ballOf, HEAD: () => HEAD, simulateLocal, refShots, LAYOUTS, strikeOf, setTop, D, MU_TIP, R: () => R, G: () => G, LX: () => LX };';
 const ctx = vm.createContext({ Math, Float32Array, console });
 vm.runInContext(readFileSync('pool-engine.js', 'utf8') + LOCAL + EXPOSE, ctx);
 const E = ctx.E;
+if (process.argv[2] === 'run3post') { const { post } = await import('./lck3-posthoc.mjs'); await post(E); process.exit(0); }
+if (process.argv[2] === 'run3') { const { run3 } = await import('./lck3.mjs'); await run3(E); process.exit(0); }
 
 // the 35 shots of runs/evt/evt.mjs: the fifteen reference shots and PEX's twenty seeded breaks
 const S = E.refShots().map(s => ({ id: s.id, B: s.B, st: s.st }));

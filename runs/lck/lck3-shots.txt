@@ -1,0 +1,43 @@
+half (3): pots = dL 2.2e-17 seeds true viol 0 overlap 0.0e+0; commits 8, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 2.2e-17 viol 0
+bank (3): pots = dL 4.4e-17 seeds true viol 0 overlap 0.0e+0; commits 8, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 4.4e-17 viol 0
+kick (5): pots = dL 2.2e-16 seeds true viol 0 overlap 0.0e+0; commits 10, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 2.2e-16 viol 0
+jump: left out (air ticks 114)
+masse: left out (air ticks 67)
+thin (2): pots = dL 4.4e-17 seeds true viol 0 overlap 0.0e+0; commits 12, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 4.4e-17 viol 0
+stun (2): pots = dL 0.0e+0 seeds true viol 0 overlap 0.0e+0; commits 5, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 0.0e+0 viol 0
+draw (2): pots = dL 2.2e-17 seeds true viol 0 overlap 0.0e+0; commits 5, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 2.2e-17 viol 0
+follow (2): pots = dL 2.2e-17 seeds true viol 0 overlap 0.0e+0; commits 6, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 2.2e-17 viol 0
+tworail (2): pots = dL 1.8e-16 seeds true viol 0 overlap 0.0e+0; commits 13, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 1.8e-16 viol 0
+cannon (3): pots = dL 8.4e-16 seeds true viol 0 overlap 0.0e+0; commits 22, out of order 1 (4.5%), disturbed there med 0.500; white's cap: pots = d 8.4e-16 viol 0
+combo (4): pots = dL 2.2e-16 seeds true viol 0 overlap 0.0e+0; commits 10, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 2.2e-16 viol 0
+throw (3): pots = dL 1.3e-15 seeds true viol 0 overlap 0.0e+0; commits 16, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 1.3e-15 viol 0
+row (10): pots = dL 1.9e-16 seeds true viol 0 overlap 0.0e+0; commits 15, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 1.9e-16 viol 0
+break (16): pots = dL 3.4e-11 seeds true viol 0 overlap 0.0e+0; commits 275, out of order 1 (0.4%), disturbed there med 1.000; white's cap: pots = d 3.4e-11 viol 0
+break0 (16): pots = dL 5.4e-15 seeds true viol 0 overlap 0.0e+0; commits 96, out of order 2 (2.1%), disturbed there med 0.967; white's cap: pots = d 5.4e-15 viol 0
+break1 (16): pots = dL 1.7e-12 seeds true viol 0 overlap 0.0e+0; commits 116, out of order 1 (0.9%), disturbed there med 0.067; white's cap: pots = d 1.7e-12 viol 0
+break2 (16): pots = dL 5.1e-12 seeds true viol 0 overlap 0.0e+0; commits 261, out of order 4 (1.5%), disturbed there med 0.179; white's cap: pots = d 5.1e-12 viol 0
+break3 (16): pots = dL 4.1e-12 seeds true viol 0 overlap 0.0e+0; commits 274, out of order 1 (0.4%), disturbed there med 0.800; white's cap: pots = d 4.1e-12 viol 0
+break4 (16): pots = dL 6.2e-13 seeds true viol 0 overlap 0.0e+0; commits 271, out of order 2 (0.7%), disturbed there med 1.000; white's cap: pots = d 6.2e-13 viol 0
+break5 (16): pots = dL 1.7e-11 seeds true viol 0 overlap 0.0e+0; commits 217, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 1.7e-11 viol 0
+break6 (16): pots = dL 1.8e-5 seeds true viol 0 overlap 0.0e+0; commits 582, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 1.8e-5 viol 0
+break7 (16): pots = dL 8.0e-16 seeds true viol 0 overlap 0.0e+0; commits 69, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 8.0e-16 viol 0
+break8 (16): pots = dL 1.8e-12 seeds true viol 0 overlap 0.0e+0; commits 140, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 1.8e-12 viol 0
+break9 (16): pots = dL 1.7e-4 seeds true viol 0 overlap 0.0e+0; commits 245, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 1.7e-4 viol 0
+break10 (16): pots = dL 6.1e-13 seeds true viol 0 overlap 0.0e+0; commits 152, out of order 1 (0.7%), disturbed there med 0.071; white's cap: pots = d 6.1e-13 viol 0
+break11 (16): pots = dL 2.3e-5 seeds true viol 0 overlap 0.0e+0; commits 286, out of order 1 (0.3%), disturbed there med 0.200; white's cap: pots = d 2.3e-5 viol 0
+break12 (16): pots = dL 8.7e-14 seeds true viol 0 overlap 0.0e+0; commits 224, out of order 1 (0.4%), disturbed there med 1.000; white's cap: pots = d 8.7e-14 viol 0
+break13 (16): pots = dL 2.9e-16 seeds true viol 0 overlap 0.0e+0; commits 71, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 2.9e-16 viol 0
+break14 (16): pots = dL 9.6e-14 seeds true viol 0 overlap 0.0e+0; commits 146, out of order 0 (0.0%), disturbed there med -; white's cap: pots = d 9.6e-14 viol 0
+break15 (16): pots = dL 8.7e-11 seeds true viol 0 overlap 0.0e+0; commits 210, out of order 1 (0.5%), disturbed there med 1.000; white's cap: pots = d 8.7e-11 viol 0
+break16 (16): pots = dL 3.3e-13 seeds true viol 0 overlap 0.0e+0; commits 223, out of order 3 (1.3%), disturbed there med 0.214; white's cap: pots = d 3.3e-13 viol 0
+break17 (16): pots = dL 2.6e-11 seeds true viol 0 overlap 0.0e+0; commits 413, out of order 3 (0.7%), disturbed there med 0.933; white's cap: pots = d 2.6e-11 viol 0
+break18 (16): pots = dL 2.8e-15 seeds true viol 0 overlap 0.0e+0; commits 78, out of order 1 (1.3%), disturbed there med 0.143; white's cap: pots = d 2.8e-15 viol 0
+break19 (16): pots = dL 2.9e-12 seeds true viol 0 overlap 0.0e+0; commits 96, out of order 1 (1.0%), disturbed there med 0.200; white's cap: pots = d 2.9e-12 viol 0
+
+cap 120 (2·v60, v60 60)
+M1 {"kept":33,"potsSame":33,"seedsBitSame":33,"violations":0,"medDL":8.730793865652231e-14}
+M2 {"kept":0,"potsSame":0,"seedsBitSame":0,"violations":0,"maxOverlap":0,"medDL":null}
+M3 {"crowdOooFrac":0,"shotsOooFrac":0.005245901639344262}
+M4 {"crowdMedianDisturbedAtOoo":null}
+M5 {"crowdDiffer":[],"shotsDiffer":["break6","break9","break11"]}
+EXIT 0
