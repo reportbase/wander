@@ -7689,6 +7689,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1492** (5 Dec 2026; Tom: "It's own", the audit's second item as its own PR): *Reads and Writes*' Abstract cut from
+  2,768 to 663 words, its own paragraphs kept; the seven run-in passages that had grown in it ("Why the read", "Why the
+  read, deeper", "The stage is always the same", "One relation space, different facings", "One point taken, one point
+  picked", "A shape is a chain of pivots", "An irregular shape, drawn from one standpoint and from none") moved whole to
+  the head of §1, where the paper's references already placed them. Every line kept; one reference reworded. Left for a
+  later pass: those passages now sit just after §0, which walks some of the same ground.
 - **R1490** (5 Dec 2026; Tom: "Yes", to the absorbing-material Brewster test, framed as CNB's β's twin): **ABR**
   (`plans/abr-plan.md` + `runs/abr/abr.py`), stage 1 exact, nothing killed. With index n + ik the exchange t₁t₂ = 1 breaks at
   first order in κ = k/n (|t₁t₂ − 1| ≈ (n² + 1)/n²·κ), the p-reflection's floor is its square, R_p,min ≈
