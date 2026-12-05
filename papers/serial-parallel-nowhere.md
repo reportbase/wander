@@ -7689,6 +7689,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1490** (5 Dec 2026; Tom: "Yes", to the absorbing-material Brewster test, framed as CNB's β's twin): **ABR**
+  (`plans/abr-plan.md` + `runs/abr/abr.py`), stage 1 exact, nothing killed. With index n + ik the exchange t₁t₂ = 1 breaks at
+  first order in κ = k/n (|t₁t₂ − 1| ≈ (n² + 1)/n²·κ), the p-reflection's floor is its square, R_p,min ≈
+  ((n² − 1)/(2n²))²κ² = (½·|r_s|·|t₁t₂ − 1|)², the pseudo-Brewster slope moves by (n² − 2)/(2n)·κ²; the leading law within
+  5% to κ = 0.1, failing at metal-like κ = 1. The two closed coefficients found after the run. Stage 2 (measured n, k with
+  an independently measured R_p(θ)) not yet run. Not in any paper.
 - **R1489** (5 Dec 2026; Tom: "Merge #716 and run the §7 folding pass next", with four guardrails: pure compression, no
   new claim, no dropped result): *Reads and Writes* §7 folded, about 420 words shorter. BLS woven into "The same share
   elsewhere" (one passage, the lens on the crossover's side, normal incidence on the best point's); the history of
