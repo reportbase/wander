@@ -469,8 +469,8 @@ is read is discrete.
 *Whose writes.* A write belongs to whoever made it. The painting, everything there is to read, never stops being painted,
 so every read meets it as it is now; that is why reads are always current, while each read's continuity, its heat, is the
 geometry's. What an observer sets down about the painting (a count, a measured amount, a record kept) is the observer's
-write, not the painting's. And the painting reads and writes too: each thing in it reads its surroundings from its own
-standpoint and, from that read, writes its own state (§7, "A single vantage and the DHV, side by side": each thing
+write, not the painting's. And the painting takes in and writes too: each thing in it takes in its surroundings at its own
+place (a take, R1435; a read only where it has a face) and from that writes its own state (§7, "A single vantage and the DHV, side by side": each thing
 carries its own state). A stone's size is the stone's write. There is no write without a read or a take first (R1317, R1435, reversing R1088's "a write needs no
 read"): the stone's state is what its take of its surroundings wrote. Things without life take in too, but differently: they turn no look, aim at nothing and keep
 nothing (a take, R1435). How is open; one reading, untested, is the inverse square's form, each source's share of the thing's sky times
@@ -1042,7 +1042,10 @@ of the DHV: the angle is the chart in which turns add and theorems about the who
 the chart in which the read's operations run. The two are one projective line in two coordinates, joined by the
 half-angle, s = tan(φ/2) for the DHV's angle φ of total 2π (or s = tan θ for θ of total π); putting s = tan φ in its place
 moves every result. This is draw's *Tangent Bridge* (its classical presentation, `tb_classical.md`, and its algebraic one,
-`tb_algebra.md`): the reconstruction proved in the angle chart and run in the slope chart, with no trigonometric call.
+`tb_algebra.md`): the reconstruction proved in the angle chart and run in the slope chart, with no trigonometric call. The nearest classical neighbour of the shares is Wildberger's rational trigonometry (*Divine Proportions*, 2005): his
+spread of two lines is v²/(h² + v²) and his cross h²/(h² + v²), the read's two shares, and he too does geometry with no
+angle and no transcendental function. His program is the DHV's in its standpoint (every line at once, no vantage, no
+heat, no horizon); what is used here from the same quantities is a single open hemisphere read from one place.
 
 Two independent questions sort the geometric quantities, those about directions and distances from standpoints: does
 scaling the world move it (D5), and does one standpoint hold it (Proposition 8 of the archived paper: no read holds a
@@ -3230,7 +3233,7 @@ and name the way. R1332's core stands: a read does not synthesize. A reading (Cl
 **The read–write cycle among the ways** (R1348; Tom: "The question than is the read write cycle another possible
 synthesis. Is it among the set of possible ways it could be done?", "Yes, add it and merge"). The read–write cycle is
 among the ways a sweep is synthesized into larger shapes: it adds keeping, a read recorded as a write and read again
-(R1316, R1317, R1319). It reaches shapes: RWC's kick (a read) and drift (a write), taken in turn, trace an orbit, each
+(R1316, R1317, R1319). It reaches shapes: RWC's kick (a take, R1435) and drift (a write), taken in turn, trace an orbit, each
 finite cycle keeping momentum exactly and the closed ellipse its limit. The ways in the table that add a step, a place,
 an edge or a count are forms of it, differing in what each write keeps: a new pivot keeps a step (R1324), more pivots
 keep places, silhouettes keep the edges of many reads together, a count keeps steps counted, facings joined keep the
