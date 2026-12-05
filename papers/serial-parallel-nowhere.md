@@ -7689,6 +7689,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1493** (5 Dec 2026; a pasted review of *Reads and Writes*, taken where Claude agrees, R863): the take–write passages
+  lose their leftover "read" wording (the central hypothesis's and §7's "one cycle seen a read apart" now "begun half a
+  cycle apart", "reads again" and "the reads are equal and opposite" now takes, "Expected, untested" and "Whose writes"
+  give the take its place, §7's "A face, and the record" calls a body pulled a take written); §7 cites RWC runs 3–4; the
+  DHV's symmetry cell says every turn alike, not "none"; RGC's horizon says a single turn's g grows without bound at
+  the half turn and two compose to one at g₁·g₂ = 1; a table row for RGC; the Brewster row names t₁; GAR's orphan
+  erratum out of §7 (it stands in `plans/gar-plan.md`); "Fingers reading fingers" shortened to what CRC does not already
+  say. Not taken: a GMD row (a take with no simplification to show). Left for later: D1–D7 to the head of §1, and the
+  compression of "Gravity, one". No claim changed.
 - **R1492** (5 Dec 2026; Tom: "It's own", the audit's second item as its own PR): *Reads and Writes*' Abstract cut from
   2,768 to 663 words, its own paragraphs kept; the seven run-in passages that had grown in it ("Why the read", "Why the
   read, deeper", "The stage is always the same", "One relation space, different facings", "One point taken, one point
