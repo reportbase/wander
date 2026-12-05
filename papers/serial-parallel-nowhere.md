@@ -7689,6 +7689,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1488** (5 Dec 2026; Tom: "Merge #715 … tighten three small details … Carry BLS into the paper, lightly, and skip a
+  routine Brewster data test"): BLS carried into *Reads and Writes* lightly: three rows in §1's table (the thin lens,
+  Brewster, the Smith chart), one paragraph in §7 "The same share elsewhere", the record in `papers/reads-and-writes-runs.md`
+  §7. Three precisions taken: Brewster's s-reflection is the amplitude r_s = (1 − n²)/(1 + n²) = h² − v² of [1 : n] = Re w(n)
+  (R_s its square); tan θ_B = n is a rational slope, the root falling away because the radicand at t₁ = n is n⁴; from the
+  lens the thin lens is h + v = 1 (pool's contact), from the focal points s·(1/s) = 1, and at normal incidence
+  r₀ = −Γ(n), its sign flipped by n ↦ 1/n, T = 4n/(1 + n)² §7's best point. A data test only on an absorbing material
+  (n + ik) or a thin film, where the exchange breaks.
 - **R1487** (5 Dec 2026; Tom: "Yes", to one exact plan for the three classical results left from his list): **BLS**
   (`plans/bls-plan.md` + `runs/bls/`, exact fractions, predictions first).
   - The thin lens, Brewster and the Smith chart are each the exchange s ↔ 1/s, the corner at its fixed point, in

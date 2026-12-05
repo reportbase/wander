@@ -509,3 +509,17 @@ the predictions and full records are in the plans.
   - The figure-eight is broken at T₈/500 and T₈/1000 by the unequal steps (T2, T3 killed). Post hoc, a shared tick or
     equal offset clocks keep it.
   - From T₈/2000 it is kept, with a first-order energy band (T4).
+
+## 7. From §7: the thin lens, Brewster and the Smith chart as the exchange (BLS)
+
+*Added 5 Dec 2026 (R1488). The full record, predictions first, is in `plans/bls-plan.md`; the account is in §7, "The same
+share elsewhere".*
+- **Run 1** (`runs/bls/bls.py`, R1487): L1, L2 and B2 killed by my denominators (degenerate draws set aside but counted:
+  497/500, 478/500); the other twelve not killed.
+- **Run 2** (`runs/bls/bls2.py`): the denominators fixed, nothing killed.
+  - The lens: s′ = 1/s, m = −1/s, the corner u = v = 2f the least separation; a lens guide's cell trace 2 − d/f, elliptic,
+    parabolic or hyperbolic by d against 4f; at d = 2f the cell squared is −I (two corners, i·i = −1).
+  - Brewster: r_p = 0 exactly when t₁t₂ = 1, at t₁ = n; the amplitude r_s = (1 − n²)/(1 + n²) = Re w(n) (the plan's "share"
+    corrected to an amplitude, R1488); R(n) = R(1/n); a random rational incidence refracts to a rational slope 5 times in 329.
+  - The Smith chart: Γ(ix) = −1/w(x); a line tangent addition, Γ′ = Γ·w(t)⁻¹; a quarter-wave z ↦ 1/z, Γ ↦ −Γ; Z₀ the unit.
+

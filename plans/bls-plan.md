@@ -133,3 +133,20 @@ Classical throughout (Newton; Kogelnik and Li 1966; Brewster 1815; Fresnel 1823;
 identities of my algebra. What is ours is the sorting: one exchange in three fields, the lens guide's −1 as Euler's, and
 the chart's Z₀ as the carried unit. Not in any paper. The measured-data test (Brewster on a published p-reflectance
 minimum against an independently measured index) is the next run, not yet planned.
+
+### Note (5 Dec 2026, after run 2; SPN R1488): three precisions, nothing rerun
+
+Tom's review, checked and taken:
+- **Amplitude, not power.** "The s-reflection is the share h² − v²" means the amplitude r_s = (1 − n²)/(1 + n²), which is
+  h² − v² of [1 : n] and the real part of w(n), *Reads and Writes* §9's "whole content of the −1". The power
+  R_s = ((1 − n²)/(1 + n²))² is its square.
+- **Why the root falls away at Brewster.** In t₂ = t₁/√(n² + (n² − 1)t₁²), t₁ = n makes the radicand n⁴, so t₂ = 1/n. The
+  slope is rational; "rational angle" in a chat reply was wrong (B5 already said slope).
+- **The links.** From the focal points the lens is s·(1/s) = 1; from the lens, f/u + f/v = 1 is h + v = 1, pool's contact.
+  At normal incidence r₀ = (1 − n)/(1 + n) = −Γ(n), n ↦ 1/n flips its sign and keeps R₀, and T = 4n/(1 + n)² is RWX's
+  best point.
+
+Carried lightly into *Reads and Writes*: three rows in §1's table, one paragraph in §7, the record in the runs file §7.
+The data test above is withdrawn as routine; the one worth running is an absorbing material (n + ik) or a thin oxide film,
+where the exchange breaks.
+

@@ -1083,7 +1083,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   BLS (`plans/bls-plan.md` + `runs/bls/bls2.py`, 5 Dec; SPN R1487; Tom: "Yes"): the thin lens, Brewster and the Smith
   chart each the exchange s ↔ 1/s in fractions: Newton's s′ = 1/s (corner 2f), r_p = 0 iff t₁t₂ = 1 (tan θ_B = n), the
   chart the Cayley map of w(s) (a line tangent addition, a quarter-wave the exchange); a lens guide at d = 2f squares to −I.
-  Run 1's L1, L2, B2 killed by my denominators, run 2 not. Not in any paper. A measured Brewster test is next.
+  Run 1's L1, L2, B2 killed by my denominators, run 2 not. R1488 (Tom: "Carry BLS into the paper, lightly"): three rows in
+  *Reads and Writes* §1's table, one paragraph in §7 "The same share elsewhere", the record in the runs file §7; Brewster's
+  r_s an amplitude (Re w(n)), its slope rational (radicand n⁴). No routine Brewster data test; only an absorbing (n + ik)
+  material or a thin film, where the exchange breaks.
   COA (`plans/coa-plan.md` + `runs/coa/`, 3 Dec; SPN R1434; Tom: "1 2 then 5"): R1427/R1431 on sixteen Natural Earth
   islands at three scales (data not committed, sha256s in the plan). D1, D2 not killed (one pivot sees less of a finer coast,
   more pivots to see it); D3 killed by my band (place/see 3.24, not 1.3–2.5); D4 not killed in its letter, degenerate at
