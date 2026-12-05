@@ -7689,6 +7689,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1505** (5 Dec 2026; Tom: "1 then 2"): TCK run 2 predicted: the tick's precession coefficient in closed form,
+  C(e) = (π/8)(1/G⁴ − 5/G⁶), G² = 1 − e², from the leapfrog's modified Hamiltonian averaged over the orbit
+  (⟨W⟩ = 1/(16G⁵) − 1/(48G³)); derived after run 1's numbers were seen, so D1 is not blind; D2 (e = 0.9 at finer h)
+  and D3 (drift–kick–drift) are.
+  Run 2: D1, D3, D4 not killed (D3, unseen, within 0.10%); D2's ratio clause killed by my measure (12 orbits; post hoc
+  with 120 the gap falls 1.405, 0.352, 0.092%, as h²). The formula stands; bounds unchanged.
 - **R1504** (5 Dec 2026; Tom: "1 then 2"): TCK in *Reads and Writes*' central hypothesis ("The handle, with numbers")
   and in *Reads and Writes in Physics* §6.4; ABR in *Reads and Writes* §7 after BLS ("On a real surface the exchange
   breaks"), with R1502's wording (κ and d/λ both ratios; R1315's lesson in optics). No new claim.

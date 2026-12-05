@@ -1,0 +1,26 @@
+D1 (run 1 at P/800, seen):
+  e 0.05   run1 -1.58340  formula -1.58363  -0.014%
+  e 0.088  run1 -1.61078  formula -1.61097  -0.012%
+  e 0.1    run1 -1.62274  formula -1.62293  -0.011%
+  e 0.2056 run1 -1.80678  formula -1.80700  -0.012%
+  e 0.3    run1 -2.13105  formula -2.13137  -0.015%
+  e 0.5    run1 -3.95446  formula -3.95608  -0.041%
+  e 0.617  run1 -7.23447  formula -7.24229  -0.108%
+  e 0.7    run1 -13.25526  formula -13.29216  -0.278%
+D1: worst 0.278% (need <= 0.5%) -> not killed
+
+D2 (e = 0.9, unseen):
+  P/3200: C -271.428  formula -275.387  -1.438%
+  P/6400: C -273.909  formula -275.387  -0.537%
+  P/12800: C -273.616  formula -275.387  -0.643%
+D2: at P/12800 0.643% (<= 1%), gap ratio P/6400 -> P/12800 0.83 (3-5) -> KILLED
+
+D3 (drift-kick-drift, unseen, P/800):
+  e 0.2056: DKD -1.80682  formula -1.80700  -0.010%
+  e 0.5: DKD -3.95511  formula -3.95608  -0.025%
+  e 0.7: DKD -13.27978  formula -13.29216  -0.093%
+D3: worst 0.093% (need <= 0.5%) -> not killed
+
+D4 (bounds with the formula):
+  Mercury: C -1.8071, h/P <= 3.13e-07, h <= 2.38 s
+  double pulsar: C -1.6108, h/P <= 5.81e-06, h <= 0.0513 s

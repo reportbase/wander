@@ -109,3 +109,50 @@ restated, excludes that by two to four orders of magnitude; takes aimed at where
 aberration and velocity terms combine to give, pass by four to six orders. Neither condition is evidence for the
 hypothesis, and neither finds a tick; they say what form it must take to stand. Classical throughout: the leapfrog's
 precession, Laplace (1805), and the known cancellation (Carlip 2000) in other words.
+
+### Run 2, predicted before computing (5 Dec 2026; SPN R1505; Tom: "1 then 2"): C(e) in closed form
+
+**Derived by hand.** Kick–drift–kick with H = p²/2 + V(q) is the time-h map of a modified Hamiltonian
+H̃ = H + h²·W + O(h⁴), W = −(1/24)·pᵀ∇²V p + (1/12)·|∇V|² (the oscillator's cos φ = 1 − (ωh)²/2 fixes the two
+coefficients' sum at 1/24, RWC C0; their split is the standard one for Strang splitting). For V = −1/r (GM = 1, a = 1):
+pᵀ∇²V p = (p² − 3ṙ²)/r³ and |∇V|² = 1/r⁴; with the energy, W = −G²/(8r⁵) + 1/(4r⁴) − 1/(12r³), G the angular momentum.
+The orbit's time averages ⟨r⁻³⟩ = G⁻³, ⟨r⁻⁴⟩ = (1 + e²/2)·G⁻⁵, ⟨r⁻⁵⟩ = (1 + 3e²/2)·G⁻⁷ with e² = 1 − G² give
+
+  ⟨W⟩ = 1/(16G⁵) − 1/(48G³),
+
+and the periapsis moves at dϖ/dt = h²·∂⟨W⟩/∂G (Delaunay, a held), so per orbit (P = 2π, 2πh/P = h)
+
+  C(e) = (π/8)·(1/G⁴ − 5/G⁶),  G² = 1 − e²;  C → −π/2 as e → 0, C(½) = −3.9563.
+
+Drift–kick–drift has W = (1/12)·pᵀ∇²V p − (1/24)·|∇V|²; averaged it gives the same ⟨W⟩, so the same C(e).
+**Not blind:** run 1's nine values (and the guess −π/2 at e → 0) were seen before this derivation. What is new is below.
+Probably classical (the error Hamiltonian of symplectic integrators on Kepler problems; Kinoshita, Yoshida and Nakai 1991;
+Saha and Tremaine 1992), not looked up.
+
+- **D1 (run 1, seen).** At h = P/800 the formula is within 0.5% of run 1's C(e) for every e ≤ 0.7.
+- **D2 (the high-e limit, unseen).** At e = 0.9 the measured C(e) approaches −275.42 as h shrinks: at h = P/12800 within
+  1%, and the gap to the formula falling about fourfold per halving of h (a ratio between 3 and 5 from P/6400 to P/12800).
+- **D3 (drift–kick–drift, unseen).** DKD's C(e) equals the formula within 0.5% at e = 0.2056, 0.5, 0.7 (h = P/800).
+- **D4 (the bound restated).** With the formula, Mercury's tick bound is h/P ≤ (1/2π)·√(σP/|C(e)|) unchanged to the
+  quoted digits (3.1·10⁻⁷), the pulsar's likewise (5.8·10⁻⁶).
+
+Kill: each by its own number.
+
+### Run 2 (5 Dec 2026; `runs/tck/tck3.py` → `run2.txt`; post hoc `tck3-posthoc.py` → `run2-posthoc.txt`)
+
+- **D1 not killed** (not blind): run 1's eight values for e ≤ 0.7 within 0.28% of C(e) = (π/8)(1/G⁴ − 5/G⁶); within
+  0.015% for e ≤ 0.3, the gap growing with e as the step's higher orders do.
+- **D2 killed in its ratio clause by my measure.** At e = 0.9 the measured C comes within 0.64% of −275.39 at P/12800
+  (the 1% clause holds), but the gap did not shrink from P/6400 to P/12800 (ratio 0.83, not 3–5): only 12 orbits were
+  fitted there, too few for a precession per orbit of 6·10⁻⁵ rad against the orbit's own wobble. Post hoc with 120 orbits
+  each, the gaps are 1.405%, 0.352%, 0.092% at P/3200, P/6400, P/12800: ratios 3.99 and 3.83, the formula approached
+  as h².
+- **D3 not killed.** Drift–kick–drift gives the same C(e) to 0.10% at e = 0.2056, 0.5 and 0.7.
+- **D4 not killed.** The bounds are unchanged: Mercury h/P ≤ 3.13·10⁻⁷ (2.38 s), the double pulsar 5.81·10⁻⁶
+  (0.0513 s).
+
+**What stands.** The take–write tick's leftover has a closed form: the periapsis regresses by
+(π/8)(1/(1 − e²)² − 5/(1 − e²)³)·(2πh/P)² each orbit, −(π/2)(2πh/P)² on a near circle, both orderings alike. It is
+the average over one Kepler orbit of the cycle's error Hamiltonian, ⟨W⟩ = 1/(16G⁵) − 1/(48G³), in exact fractions
+of the angular momentum; no angle enters until P = 2π is written. TCK's bounds now rest on a formula, not a table. Likely
+classical, not looked up.
