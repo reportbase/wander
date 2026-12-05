@@ -1124,12 +1124,12 @@ written before it was run and its runs recorded as they came out, the killed one
 - §5: the moving sky, `plans/sra-plan.md`, `plans/srr-plan.md`, `runs/sra/`, `runs/srr/`; the quasar dipole,
   `plans/ebd-plan.md`, `runs/ebd/`; two boosts joined, `plans/twg-plan.md`, `runs/twg/`; loops that come home turned, `plans/hol-plan.md`,
   `runs/hol/`; a black hole's three layers, `plans/eho-plan.md`, `runs/eho/`, from `plans/discussion-note.md` item 21.
-- §6.4: the take–write tick bounded by measured orbits (Mercury's perihelion, the double pulsar, late takes against
-  the ephemerides), `plans/tck-plan.md`, `runs/tck/`.
 - §6: the inverse square, `plans/isr-plan.md`, `runs/isr/`; the near field, `plans/nrf-plan.md`; light and number on the
   stars, `plans/mag-plan.md`, `plans/cnt-plan.md`, `plans/gcn-plan.md`; gravity on the stage, `plans/grv-plan.md`,
   `plans/fcl-plan.md`, `plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`,
   `plans/cos-plan.md`, `plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`, `plans/kpl-plan.md`, with their `runs/`.
+- §6.4: the take–write tick bounded by measured orbits (Mercury's perihelion, the double pulsar, late takes against
+  the ephemerides), `plans/tck-plan.md`, `runs/tck/`.
 - §7: parallax as a sum of reads, `plans/pxs-plan.md`, `runs/pxs/`, after `plans/tri-plan.md`; parallax from the corner,
   `plans/pxc-plan.md`, `runs/pxc/`; the ladder, `plans/lth-plan.md`, `plans/ltr-plan.md`; many standpoints,
   `plans/stc-plan.md`, `runs/stc/`.
