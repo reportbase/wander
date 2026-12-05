@@ -96,12 +96,13 @@ meets, and a read's writes are among what a take sums. The evidence below is sor
   Laplace 1805):
   - takes of the partner's place made late, at a finite speed c, break angular momentum secularly, at
     4π(μ/M)(v_rel/c) an orbit, and momentum for unequal masses; a take of place alone fails at first order;
-  - aimed where the partner is carried (its place and velocity taken), the error falls to third order. Carlip 2000's
-    cancellation is general relativity's own form of this: surviving a finite speed needs velocity taken too, or
-    momentum kept in a field;
+  - aimed where the partner is carried (its place and velocity taken), the error falls to third order in the run. In
+    general relativity nothing aims. The aberration is almost exactly cancelled by velocity-dependent terms of the
+    interaction itself, and the leftover is radiation reaction (Carlip 2000). Surviving a finite speed needs velocity
+    taken too, or momentum kept in a field;
   - with no global clock but a clock per pair, three bodies keep momentum and angular momentum exactly, since each pair's
     kick is one equal and opposite impulse. A pair's two bodies still share that pair's tick, so this is no global N-body
-    clock, not independent clocks for each body. Its energy ran away at steps of T₈/500 and T₈/1000 and stayed in a
+    clock, not independent clocks for each body. With T₈ the figure-eight orbit's period, its energy ran away at steps of T₈/500 and T₈/1000 and stayed in a
     first-order band from T₈/2000. The time each impulse is taken in is still common.
 - *Expected, untested:* that natural processes sort the same way, their continuous dynamics reads and their discrete
   results writes (R1062).
@@ -167,7 +168,7 @@ factor (the observer's own thumb and stride with it), leaves the direction and t
 and moves only that last term, the thumb in metres, by the same amount for every point. Two properties sort
 what an observer has: whether it is continuous or discrete, and whether that scaling moves it. A **read** is continuous
 and unmoved by scaling: the direction, [h : v], from one standpoint, its slopes spread by one density. Two looks held
-together are still reading: the distance they give in thumbs is a continuous ratio of their slopes (parallax). A **write** is discrete and moved by scaling: a bounded thing with a size and a mass, in the world where other reads can meet it: a
+together are still reading: the distance they give in thumbs is a continuous ratio of their slopes (parallax). A **write** is discrete and moved by scaling: a bounded thing with a size, registered in the world (most have a mass; that is not required, R1484) where other reads can meet it: a
 stone, a stride, a mark on a tree, a metre bar. What an observer calls it, "3 metres", is the observer's own bookkeeping and no write; nothing that leaves the world as it was is one. The
 write is the discrete, scale-variant companion of the read. The two mixed cases are tools of description: a count,
 discrete and unmoved by scaling, and the number line in a unit, continuous and moved by it. Read and write are acts,
@@ -271,8 +272,9 @@ pivot, and the stretch between the two is the write: it has a size, so scaling m
 link is told by a slope and its reciprocal, s and 1/s, with Ω only the limit; nothing multiplies the 1 by Ω and then by
 1/Ω. The picked point then becomes the point taken, and the same law of directions is set down again there: each pivot
 is the next heat and the next corner. So the unit circle is at each pivot, not round the whole shape; the one-pivot
-round is the special case. A shape's interior is the near field, its exterior the far field, and its outline the corner
-all the way round. This is the read–write cycle of the central hypothesis drawn as a shape, and parallax is its
+round is the special case. A second construction, not a step of the chain, reads a shape from one pivot inside, with
+the thumb the reach to the outline along each direction: then the shape's interior is the near field, its exterior the
+far field, and its outline the corner all the way round (R1484). This is the read–write cycle of the central hypothesis drawn as a shape, and parallax is its
 smallest case, two pivots and one link (§0, step 16; §9, "A shape is a chain of pivots"). In exact arithmetic a polygon
 of n corners is 2n − 4 fractions, unmoved by place, facing and size, and rebuilt exactly from them (CHN; several of its
 checks are identities).
@@ -415,7 +417,7 @@ new place. Repeated, this is a chain of pivots, and a shape is such a chain.
 - *The unit circle is at each pivot, not round the whole shape.* Steps 4 and 11's round, one pivot with its facings
   joined, is the special case of a chain of one. A shape that is not round is not one circle perturbed (§9's
   perturbation is a single link changed); it is many pivots, each with its own.
-- *Inside and outside.* For a closed chain the interior is the near field and the exterior the far field, the outline
+- *Inside and outside* (a second construction, not a step of the chain, R1484). For a closed chain the interior is the near field and the exterior the far field, the outline
   the corner all the way round: step 10's split, carried along the chain. The thumb here is the reach to the outline
   along each direction, not one link: a link's own circle lies mostly outside the shape (§9, R1398).
 - *Not held to one hemisphere.* A read has one hemisphere in front; a shape has no face, so the next pivot may lie
@@ -637,7 +639,7 @@ hemispherical vantage (DHV) needs, each placed by a test that could have failed 
 | | its mathematics | placed by |
 |---|---|---|
 | **read** (continuous, unmoved by scaling) | slopes and ratios; composing them, (s + a)/(1 − κsa); the exchange s ↔ 1/s and the corner; the heat ds/(1 + s²); order: the median and quantiles; relations with no unit; one square root, √(1 + s²); in calculus, the first derivative of one length on another, the derivatives of rational functions with no limit (a number with ε² = 0, the stride kind), the chain rule as a tower, a curvature taken against the curve's own length or against another curvature, an antiderivative that telescopes, and the slope's own equation (the Riccati, constant coefficients) stepped by rational maps; an oscillator's direction and an orbit's shape. No angle, no trigonometry, no π, no unit | PYT, PYK (§9); Theorem 6's order statistics (§3); ALG's exact turns and lines (§9, "Run as code"); NTN and DVA, relations among directions with π only a name ("Where π and e are content"); CLC, RIC, ORB (essay 31); the Tangent Bridge's constructive half, TBH and RAH (what is rational in the slopes, held by one hemisphere), DBR's ratio window and MSR's measured ratio content (§9) |
-| **write** (discrete, moved by scaling; a thing with mass) | things with a size, and, as bookkeeping about them, amounts in a unit, sums and means; a size fixed by an amount carried in (a stride, a pull, a refractive index); a higher derivative or a curvature in a unit, and every rate against a clock | the walk counted (ONE, WLK; §6), the bounce (§7), the scale test (D5); CLC (dⁿy/dxⁿ moved as k^(1−n)); content with a size held only in its own units (DBR, MSR's tide, §9) |
+| **write** (discrete, moved by scaling; registered in the world) | things with a size, and, as bookkeeping about them, amounts in a unit, sums and means; a size fixed by an amount carried in (a stride, a pull, a refractive index); a higher derivative or a curvature in a unit, and every rate against a clock | the walk counted (ONE, WLK; §6), the bounce (§7), the scale test (D5); CLC (dⁿy/dxⁿ moved as k^(1−n)); content with a size held only in its own units (DBR, MSR's tide, §9) |
 | **DHV** (for comparison) | completions: π the turn whole, e the scale whole, the circle held at a size, totals over both hemispheres; an integrand's sum carried to its limit, ln and the arctangent; the clock time a step stands for (Kepler's equation, a damped oscillator's e^(−γt)) | PYK (only the turn's heat has a total), BLD (no count is π or e), NTN (every limit keeps its π); CLC, RIC, ORB; the Tangent Bridge's variational half, the rim's sign (TBH, §9) |
 
 Calculus sorts the same way (CLC, RIC, ORB; essay 31). A slope of one length on another is a read; the second
@@ -3924,7 +3926,7 @@ and the tower is 15 metres tall and 60 away: the one amount. **Checked** (`runs/
 
 **What it changes.** No mathematics. It sorts.
 - **Every result is a read, a write, or bookkeeping about them.** A result unmoved by scaling and held by one standpoint is a read; unmoved
-  and needing two, still reading, two reads held together (a gap across, in thumbs); a thing in the world, with a size and a mass, is a write; a count, or an amount in a unit, is the observer's bookkeeping, and an amount needs a unit carried in.
+  and needing two, still reading, two reads held together (a gap across, in thumbs); a thing in the world with a size, registered where others can meet it, is a write; a count, or an amount in a unit, is the observer's bookkeeping, and an amount needs a unit carried in.
 - **A Cauchy-type quantity is a direction where a turn that lays it can be named, apart from the law's shape.** A fat
   tail alone is no evidence of a turn: a mixture of amounts makes one too.
 - **The constants have owners.** π and e are the dual hemispherical vantage's; Ω, 1/Ω and the hemisphere's 2 and ½ are
