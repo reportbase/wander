@@ -7689,6 +7689,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1489** (5 Dec 2026; Tom: "Merge #716 and run the §7 folding pass next", with four guardrails: pure compression, no
+  new claim, no dropped result): *Reads and Writes* §7 folded, about 420 words shorter. BLS woven into "The same share
+  elsewhere" (one passage, the lens on the crossover's side, normal incidence on the best point's); the history of
+  superseded wording taken out of the body (R1318's "read" now "take", R1435; R1317 stated with "or a take"; R1088,
+  R1127, R1128 kept as bare tags), left here in SPN; the read / gravity's take / DHV split given one home, a three-column
+  table ("A read, gravity's take and the DHV", replacing "Two densities" and "Not the DHV, and only a density"), the
+  paragraphs that re-argued it cut to pointers. Checked: every run code in §7 kept as often or more (GRV 3, FCL 11, CLM 10,
+  LGS 7, COS 3, LNS 3, GSH 2, CRC 3, CDW 4, ACT 4, ACS 2, DEN 2, OCD 2, RWC 4, SEP 1, BLS 2, and the rest), the nine
+  "killed" notes kept, and no number lost but ruling tags. The DHV column's cells each a ruling already made (R909,
+  R950, R967, R1239, R1439).
 - **R1488** (5 Dec 2026; Tom: "Merge #715 … tighten three small details … Carry BLS into the paper, lightly, and skip a
   routine Brewster data test"): BLS carried into *Reads and Writes* lightly: three rows in §1's table (the thin lens,
   Brewster, the Smith chart), one paragraph in §7 "The same share elsewhere", the record in `papers/reads-and-writes-runs.md`

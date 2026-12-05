@@ -1118,7 +1118,7 @@ every reading, no facing, one thumb, and meet at 1 at the corner (Tom, R1042, R1
 read. Two looks held together are joined with no write. Neither a read
 nor a write holds both hemispheres. What holds both at once is the **dual hemispherical vantage** (DHV): the drawn shape, with both signs of every axis, the turn completed, the
 facings joined. It exists only as drawn: no standpoint holds both hemispheres, so the DHV is drawn, never stood at. Reads and writes are what is done from a standpoint, so the DHV has nothing to do
-with reads and writes: it is not a third act beside them, not a read of a larger kind, and not what they add up to. (Gravity's take also holds both hemispheres, but it is not the DHV: it has no vantage and is no synthesis, a sum gathered at a place in the world: §7, "Two densities", R1240.)
+with reads and writes: it is not a third act beside them, not a read of a larger kind, and not what they add up to. (Gravity's take also holds both hemispheres, but it is not the DHV: it has no vantage and is no synthesis, a sum gathered at a place in the world: §7, "A read, gravity's take and the DHV", R1240.)
 It is classical geometry, with its eye above the figure seeing every side at once. This paper is about reads and
 writes; the DHV is brought in as the point of comparison, the familiar statement a read's or a write's form is
 set beside (e^(iπ) = −1 beside w(s)·w(1/s) = −1), and no result here is a result about it. The two hold one relation
@@ -2100,22 +2100,21 @@ leaves the share unchanged, so the corner is a stationary best point: an elastic
 power from its source and light crossing between two indices at normal incidence all give exactly
 4k/(1 + k)² = sech²(½ ln k) (equal masses, the matched load, the same index), and a driven series RLC gives
 P/P_max = 1/(1 + s²) with s = 2Q·sinh(ln(ω/ω₀)), unchanged by ω ↔ ω₀²/ω. In each the share is a read, unmoved when the
-pair is scaled together. A pendulum and a Kepler orbit make the bounce's move instead: T·√(g/ℓ) depends on the amplitude
-alone and T·√(GM/a³) = 2π, so a counted period gives the length or the axis once g or GM is carried in.
-**Checked** (RWX, `plans/rwx-plan.md`, each case computed from its own physics, nothing killed); the formulas classical,
-the sorting a reading, and not blind (a case chosen by someone else could need a fourth kind).
-
-Three more classical cases are the same exchange (BLS). A thin lens, counted from its focal points in focal lengths, puts
-object and image at s and 1/s (Newton's x·x′ = f²), life size at the corner u = v = 2f, where the separation is least;
-counted from the lens, f/u + f/v = 1 is the sum h + v = 1, the pool table's contact (§1). At Brewster's incidence the
-p-reflection vanishes exactly when the incident and refracted slopes multiply to 1, at the rational slope tan θ_B = n; the
-refracted slope is t₁/√(n² + (n² − 1)t₁²), and at t₁ = n the radicand is n⁴, so the root that a general refraction needs
-falls away. The s-wave's amplitude there, r_s = (1 − n²)/(1 + n²), is h² − v² of the direction [1 : n], the real part of
-w(n), §9's "whole content of the −1" (its power R_s the square). At normal incidence the amplitude r₀ = (1 − n)/(1 + n) is
-−Γ(n) on the Smith chart, n ↦ 1/n flips its sign and leaves R₀ unchanged, and the transmittance 1 − R₀ = 4n/(1 + n)² is
-the best point above. The chart itself is the Cayley map of w(s): a lossless line is tangent addition on the reactance, a
-quarter-wave line the exchange z ↦ 1/z, Γ ↦ −Γ, and Z₀ the unit carried in. **Exact** (fractions, no angle, no π); the
-formulas classical, the sorting a reading; the record in `papers/reads-and-writes-runs.md`, §7.
+pair is scaled together. The exchange itself, not only the share, turns up three more times (BLS). On the crossover's
+side, a thin lens counted from its focal points in focal lengths puts object and image at s and 1/s (Newton's
+x·x′ = f²), life size at the corner u = v = 2f, where the separation is least; counted from the lens, f/u + f/v = 1 is the
+sum h + v = 1, the pool table's contact (§1). Brewster's p-reflection vanishes exactly when the incident and refracted
+slopes multiply to 1, at the rational slope tan θ_B = n: the refracted slope t₁/√(n² + (n² − 1)t₁²) needs a root in
+general, but at t₁ = n the radicand is n⁴. The s-wave's amplitude there, r_s = (1 − n²)/(1 + n²), is h² − v² of
+[1 : n], Re w(n), §9's "whole content of the −1" (its power R_s the square). On the best point's side, the
+normal-incidence amplitude r₀ = (1 − n)/(1 + n) is −Γ(n) on the Smith chart, n ↦ 1/n flips its sign and leaves R₀ alone,
+and the transmittance 1 − R₀ is the 4k/(1 + k)² above. The chart is the Cayley map of w(s): a lossless line is tangent
+addition on the reactance, a quarter-wave line the exchange z ↦ 1/z, Γ ↦ −Γ, Z₀ the unit carried in. A pendulum and a
+Kepler orbit make the bounce's move instead: T·√(g/ℓ) depends on the amplitude alone and T·√(GM/a³) = 2π, so a counted
+period gives the length or the axis once g or GM is carried in. **Checked** (RWX, `plans/rwx-plan.md`, each case computed
+from its own physics, nothing killed; BLS, exact fractions, no angle, no π, its record in
+`papers/reads-and-writes-runs.md`, §7); the formulas classical, the sorting a reading, and not blind (a case chosen by
+someone else could need a fourth kind).
 
 **Gravity on the stage, in one account.** What the runs add up to, said once; the record, run by run, is kept in
 `papers/reads-and-writes-runs.md`, §1. Every number here is classical and every one was checked exactly; what is put together is the sorting.
@@ -2127,15 +2126,14 @@ here with no look anywhere, a take at every place (R1435). It needs the masses a
 perfectly well with no one reading it. (2) *Read geometry reading it.* Read geometry is the same geometry with a face:
 a point taken, another picked, one hemisphere in front, the size divided out of every direction (§0, R1039). It adds
 nothing to the bodies; it reads what write geometry already holds, as paint, and its density and gravity's share their
-form for different reasons ("Two densities" below), which is why a read of a pull composes cleanly (CRC). A plumb line, a
+form for different reasons (the table in "Gravity, two"), which is why a read of a pull composes cleanly (CRC). A plumb line, a
 bent ray, a gradiometer: each is a body whose own take is read. (3) *The observer's bookkeeping on top.* Names (whose
 mass this is), units, and amounts carried in (G in SI, a plan's area). This is the unusual layer, and it is where a
 reading of gravity most often goes wrong without any number being wrong: DEN's measured curve held the whole site's mass,
 and only naming it the tunnel's made it 49% short (`plans/den-plan.md`). Read geometry needs writes to read, so without
-writes there is heat and no paint; write geometry needs no later read (made by takes and reads, R1317, R1435, it needs no one to
-read it afterwards). That keeps R1127 ("geometry requires a previous write")
-for read geometry and narrows R1128's "each requires the other in turn" to one direction. "Stage" below, where it is
-shared by a look and a pull, is the geometry both have; the face is the read's alone.
+writes there is heat and no paint (R1127); write geometry, made by takes and reads, needs no one to read it afterwards
+(R1317, R1435). "Stage" below, where it is shared by a look and a pull, is the geometry both have; the face is the read's
+alone.
 
 **Gravity, one: write geometry and the take–write cycle.** With no look anywhere: the pull as a write's own heat, the
 stage it shares with a read, the cycle it runs, and the inverse square as the stage's height in space.
@@ -2160,7 +2158,7 @@ pull grows in proportion to the distance from the centre, outside it falls as th
 strongest at the surface; proportion gives way to ratio there, though not by the exact exchange (x against 1/x²). The
 two heats are alike, not the same. A read takes one hemisphere, its fineness is no amount, and its slopes have
 no mean; a pull takes every direction about the write, its strength is the write's amount, and it is a sum of
-amounts, as §4's paint is. So a pull is not a look (a take, R1435; R1318 had called it a faceless read), and a place with no facing is not a second way to look: taken with a facing for a moment, a pull's two halves, in front and behind, subtract to the pull along that facing, where a read's two halves add to all there is; a look and a pull stand on one stage and are different plays (FCL, `plans/fcl-plan.md`). 
+amounts, as §4's paint is. So a pull is not a look but a take (R1435), and a place with no facing is not a second way to look: taken with a facing for a moment, a pull's two halves, in front and behind, subtract to the pull along that facing, where a read's two halves add to all there is; a look and a pull stand on one stage and are different plays (FCL, `plans/fcl-plan.md`). 
 
 **Even from a point: what joins the read, the pull and the dual hemispherical vantage.** The Cauchy is not gravity's and
 not observation's. It is the law of anything spread evenly over directions from one point, laid on a flat plane: an even
@@ -2168,12 +2166,9 @@ spread from a point one height off a plane lands as the Cauchy of that height. A
 turn is uniform. A point mass's pull is even over directions because the same total crosses every surface round it
 (Gauss; that the total is kept is physics, as is the count of dimensions). So one geometric fact is used twice, and the
 same holds for light or sound from a point (§7, the candle). What differs is how much of the sphere is taken and whether
-an amount rides on it. A read, the single hemispherical vantage, takes one hemisphere, faces one way and carries no
-amount. A pull takes both hemispheres at once, as the dual hemispherical vantage does, and carries an amount. But a pull
-is not the dual hemispherical vantage either: that vantage holds every direction apart, from no standpoint, while a pull
-is at a place and sums them, each facing less its opposite, to three numbers whatever the scene. So the pull sits between
-the two: both hemispheres like the dual vantage, one place like the single one, and neither's kind (not a look; no view of
-the whole; since R1240 the pull is not the DHV either, below, "Two densities"). The connection is a shared stage, not a mechanism: the Cauchy does not say why mass pulls, only how an even
+an amount rides on it: a read takes one hemisphere and no amount, a pull both hemispheres, summed at a place to three
+numbers whatever the scene, with an amount; it is neither a look nor the DHV (the table in "Gravity, two" sets the three
+apart). The connection is a shared stage, not a mechanism: the Cauchy does not say why mass pulls, only how an even
 spread lands. A reading; classical in its parts (the Poisson kernel of the half-space, Gauss's law). One standpoint has from a pull only M/d², never M or d, as a read never has V; two pulls a counted step
 apart place the source in steps, and the mass then needs G carried in. **Checked** (GRV, `plans/grv-plan.md`, exact at
 50 digits; one clause of one prediction killed by my guess, how many of a cube shell's opposite columns differ); the
@@ -2182,11 +2177,8 @@ called the Cauchy), the sorting a reading. No new physics: Newton's law, placed.
 
 *Two stages, two plays* (R1314). Each geometry is a stage with its own play. Write geometry's play is the universe itself: the bodies, their
 masses and pulls, their motion, there before any read. Read geometry's play is write geometry: what a read takes as paint
-is what write geometry holds. (R1041's "the read is the stage, the write is the play" is the second of these.) The DHV is
-neither stage. It is a synthesis of single-vantage reads, their facings joined and completed (R1239), and has nothing to do
-with write geometry: a write has no vantage because no point is picked on it (R1286), not because it holds both
-hemispheres as the DHV does, and gravity's take at a place is write geometry's, not the DHV's (R1240). So the DHV comes
-after reads, from reads; write geometry comes before them.
+is what write geometry holds (the second is R1041's). The DHV is neither stage: it comes after reads, from reads, a
+synthesis (R1239); write geometry comes before them (R1240, R1286; the table in "Gravity, two").
 
 *A face, and the record* (R1316). A read has a face: one standpoint, one hemisphere in front, now (R1039, R651). The world keeps what a read
 took only by writing it: a body pulled moves, a stone struck is cratered, a leaf turned to the light grows, each a change
@@ -2199,19 +2191,15 @@ changes nothing is lost, R1048's temporary writes aside); the face goes, the wri
 geometry is that of the faceless (R1313); and the cycle is the same as R900's read, keep, read, keep, now told of the
 world and not of an observer.
 
-*No write without a read* (R1317). Every write is made by a read: a thing reads its surroundings from its own
-standpoint and what it writes is that read recorded (R1065, R1316). This reverses R1088's "a write needs no read". It
-leaves R1313 and R1314 standing in the sense that write geometry needs no later reader: made by reads, it is complete
-with no one reading it afterwards. But the order between the two is no longer one way: a read needs writes to read (or
-it has heat and no paint), and a write needs a read to make it, so R1128's "each requires the other in turn" holds
-again, read by read. Whether the cycle has a first term, a first read with no write before it, is open. Claude's
-reading, not ruled: a body's pull at a place is its own take (R1240), and the motion that take gives is that body's read
-written, not a write with no read behind it. Since R1435 that take is named for what it is, a take and not a read, and
-R1317 reads "no write without a read or a take": narrowed to looks alone it would say every orbit follows a look, which
-R1313's orbits with no look anywhere deny. R1313's "no read" means no look.
+*No write without a read or a take* (R1317, R1435). Every write is made by a read or a take: a thing reads its
+surroundings from its own standpoint, or takes the pull at its place, and what it writes is that recorded (R1065, R1316).
+A read needs writes to read (or it has heat and no paint), and a write needs a read or a take to make it, so each
+requires the other in turn, read by read (R1128); write geometry still needs no later reader (R1313, R1314). Whether
+the cycle has a first term is open. Claude's reading, not ruled: the motion a body's take gives (R1240) is that take
+written, so orbits with no look anywhere (R1313) are takes written, not writes with nothing behind them.
 
-*Gravity as read, write, read, write, at the limit* (R1318). Each body takes the pull at its place
-from the others' current writes (a take, R1435; kept as "read" in the plan's name) and changes only its velocity, along the lines to its sources; then it writes, putting
+*Gravity as take, write, take, write, at the limit* (R1318, R1435). Each body takes the pull at its place
+from the others' current writes (RWC's plan calls it a read) and changes only its velocity, along the lines to its sources; then it writes, putting
 itself down a step on its own velocity; and reads again. RWC (`plans/rwc-plan.md`, runs 1–2, exact and in float64) made it
 rigorous; it is classical, Hamiltonian splitting, the way a symplectic integrator steps an orbit. Each finite cycle is a law
 of its own: at every step size it keeps momentum and angular momentum exactly, because the reads are equal and opposite
@@ -2221,8 +2209,8 @@ closes turned, a precession per orbit in the step squared. Newton's closed ellip
 the completed account (R807, R1239), as e^(iπ) = −1 is the limit of (1 + iπ/n)ⁿ (R900). For one oscillator the finite
 cycle is an exact turn with cos φ = 1 − (ωh)²/2, a fraction, no trigonometry, the limit's angle ωh the DHV's. Read-then-
 write and write-then-read are one cycle seen a read apart (exactly), so inside the cycle no first term can be observed;
-and the cycle passes the scale test (lengths × k, masses × k³, velocities × k). That a pull is the read half of the cycle
-narrows R1183: a pull is still not a look; R1318 called it a read, and since R1435 it is a take. Not shown: that the world steps; a finite tick would leave its
+and the cycle passes the scale test (lengths × k, masses × k³, velocities × k). The pull is the cycle's take half, not a
+look (R1183, R1435). Not shown: that the world steps; a finite tick would leave its
 own precession in the step squared, which bounds a tick and finds none.
 
 *One stage.* From a place, every direction, each with the same weight: the Cauchy's heat about a look, the Poisson
@@ -2254,12 +2242,12 @@ amount (§0); the circle's own equation divided by its length (§1). Anything ev
 same stage where it is met (R1184), and a pull is such a thing: the inverse square is a mass even over directions (each
 direction its column, CLM), and that evenness met on a plane d away is the 2D Cauchy, times 2πGM the pull through the
 plane (GRV; R1300's one curve). So gravity's take, laid on a plane, has the stage's form by the same step a look does,
-and on that count the "different reasons" of "Not the DHV, and only a density" (below) are one reason at root, evenness from a point, with two plays on it: a
+and on that count the "different reasons" of the table in "Gravity, two" are one reason at root, evenness from a point, with two plays on it: a
 look with no amount, a pull carrying one. The form appears on the plane; at the point the pull is a sum. That the
 Cauchy turns up under such different phenomena (a read, a pull, light from a source, a resonance's phase, diffusion's
 landings, an orbit's anomaly) is the spread of standpoints, each case even from its own point and met elsewhere; it is
 the stage only where that point and what is even can be named apart from the curve (R719), and it fixes the heat, never
-the payload (R1197). The pull itself is not a synthesis: a take at its place (R1435; R1318 said a read), its focus the place rather than a
+the payload (R1197). The pull itself is not a synthesis: a take at its place (R1435), its focus the place rather than a
 direction (R1319), so it joins no facings and keeps nothing, a faceless sum; R1240 stands. What is a synthesis
 is a law of gravity (Gauss's law, the inverse square, the field at every place at once, Newton's continuous motion as
 the cycle's limit, RWC), a synthesis by its way (R1332, R1346); whether that whole is continuous or discrete depends on
@@ -2287,8 +2275,8 @@ All of it is classical (the half-space's Poisson kernel, projected solid angle, 
 and no new physics is claimed. A reading (Claude's wording, Tom's ruling).
 
 *A write has no face, so it takes in all directions* (R1345). A write is faceless (R1039, R1316), and what it takes in has its place for a focus rather than a
-direction (R1319, R1343). So it takes in both hemispheres at once (R1240): a take, not a read (R1435; R1318 said a read
-but not a look), focused on its place and current there. Three precisions go with it.
+direction (R1319, R1343). So it takes in both hemispheres at once (R1240): a take, not a read (R1435), focused on its place and current
+there. Three precisions go with it.
 - **It sums; it joins nothing.** Joining facings is a synthesis (R1332). A write has no facings to join: it adds every
   direction at its place and keeps only totals, the three numbers of a take and its moments from afar (FCL). That is why
   it is not the DHV (R1240, R1286).
@@ -2298,8 +2286,8 @@ but not a look), focused on its place and current there. Three precisions go wit
   (1 − cos α)/2 of the sphere. Far off that still falls as (a/d)²/4, so the inverse square survives, but it has no
   complementary pair and no half at d = a. The falloff belongs to every read and every take; the corner, the near/far
   split and the Cauchy's median at 1 belong to a face. This is R1344's order from the other side: the inverse square is
-  the stage's height, and the corner needs a facing. It is also R1088's candidate made precise (the share of the sky
-  times the source's amount): the inverse square is how a write takes in.
+  the stage's height, and the corner needs a facing. The share of the sky times the source's amount (R1088) is how a
+  write takes in.
 - **Direction comes back only by taking a facing.** A faceless take tells which way something lies only through the sign
   of a difference, F(n) − F(−n) (FCL run 6).
 
@@ -2309,8 +2297,7 @@ share's far power is classical (solid angle); the sorting is ours. A reading (Cl
 *A write's heat, from no point picked* (R1286). The read's heat is single-vantage by definition: the Cauchy asks for a point taken and another picked
 (§0), and only then does its heat 1/(1 + s²) build out about the look. A discrete thing, a write, has a heat too
 (gravity's take about a mass; the ripple a row of writes leaves under a read, CDW), but no point of its own is picked to
-build it from, so it has no vantage and no facing. It is still not the DHV, which is not physically possible: the DHV is
-a synthesis (R1239, R1240). So the read's heat and a write's heat are the same heat map, derived differently: the read's
+build it from, so it has no vantage and no facing, and is still not the DHV (the table in "Gravity, two"). So the read's heat and a write's heat are the same heat map, derived differently: the read's
 from a point picked and an even turn about it, the write's from the thing itself, from no point. And the read is not of a
 thing: its heat is one heat over the whole hemisphere in front of the standpoint (R700,
 R701), built about the look, the same whatever is there and however many things (R1107), and the many discrete things in
@@ -2359,45 +2346,36 @@ problems that never touch: the write geometry still decides how the columns vary
 does not make a body's pull simple. A ball is the case where the write geometry comes down to one number, Gρ·(4R/3),
 and the pull carries no distance; a cube is the matter's shape coming back through the columns, never through the stage.
 The parting holds exactly where the premise does: a medium that adds an amount per length breaks it, as absorption broke
-light's half (LGS). A way to organize known gravity, not new physics (R1229). Since R1313 the two are not two geometries of different kinds:
+light's half (LGS). A way to organize known gravity, not new physics (R1229). The two are not of different kinds (R1313):
 read geometry is write geometry with a face, so "the stage" here is the geometry the matter already has, met from a
 point picked, and the read adds the face (one hemisphere, the size divided out), never anything to the matter.
 
-*Two densities: the read's and gravity's* (R1235, R1240). The stage's weight per direction is one, the
-same in every facing (R1105); what is done with it is two, and they are kept apart here by name. The read's is the single
-hemispherical vantage's Cauchy; gravity's take at a place has both hemispheres and no vantage, but is not the DHV
-(below).
+*A read, gravity's take and the DHV* (R1235, R1240). The stage's weight per direction is one, the same in every facing
+(R1105); what is done with it is two in the world, the read's density and gravity's, and the DHV is a third thing, no
+use of it at all. This table is the one place the three are set apart; elsewhere the section points here.
 
-| | the read's density | gravity's density (its take at a place) |
-|---|---|---|
-| Directions | one hemisphere, in front of a facing | every direction, both hemispheres |
-| What it weighs | nothing: a law of directions | the column along each direction, an amount |
-| How the halves join | they add, front and behind together all there is | opposites subtract, u against −u (nothing inside a shell) |
-| Its statistic | order: a median at the corner, no mean | a first moment: a sum, with a mean |
-| Its symmetry | the exchange s ↔ 1/s, fixed at the corner | opposite directions u ↔ −u, fixed nowhere |
-| Total | one facing's (Ω), a share | every facing's, the whole sphere |
-| Scaling | unmoved | moved: the pull × k as lengths × k |
-| Who holds it | a standpoint, now | the matter at a place, held by no one |
-| How it is met | it is the read | only through a read of its effects (a plumb line, a lens) |
+| | the read's density | gravity's density (its take at a place) | the DHV |
+|---|---|---|---|
+| Directions | one hemisphere, in front of a facing | every direction, both hemispheres, summed | every direction, both hemispheres, held apart |
+| Where | a standpoint, now | one place, now | nowhere: drawn and completed |
+| What it weighs | nothing: a law of directions | the column along each direction, an amount | the whole, in amounts |
+| How the halves join | they add, front and behind together all there is | opposites subtract, u against −u (nothing inside a shell) | facings joined into the closed turn (π its total) |
+| Its statistic | order: a median at the corner, no mean | a first moment: a sum, with a mean | the mean (R1439) |
+| Its symmetry | the exchange s ↔ 1/s, fixed at the corner | opposite directions u ↔ −u, fixed nowhere | none: no facing, so no exchange to keep |
+| Total | one facing's (Ω), a share | every facing's, the whole sphere | the whole, completed (π and e its completions, R909) |
+| Scaling | unmoved | moved: the pull × k as lengths × k | moved: its amounts in a unit |
+| Who holds it | a standpoint | the matter at a place, held by no one (R950) | no one: a synthesis of reads (R1239) |
+| How it is met | it is the read | only through a read of its effects (a plumb line, a lens) | never stood at, only drawn (R967) |
 
-Each row was found in its own run (FCL runs 6 and 10, COS, LGS, LNS, CLM); here they are set side by side. Two cautions.
-They are two uses of one weight, not two laws per direction: gravity's density stays the turn's law of directions, with an
-amount carried along each, never a Cauchy of amounts (R1203). And gravity's take is made by the matter and held by no
-observer (R950: no one holds the whole, the things carry it). A pull is still not a look (R1183, R1318). So observing
-gravity is a read of gravity's take: what a plumb line or a bent ray shows the look is the whole
-sphere's columns summed at a place, reaching one hemisphere as directions (LNS). A way to organize known gravity, not new
-physics (R1229); no number changes.
-
-*Not the DHV, and only a density* (R1240). Gravity's take holds both hemispheres and has no facing, but it is not the dual hemispherical vantage: the
-DHV is a synthesis, drawn and completed, held by no one and happening nowhere; gravity's take happens at one place, now,
-and gathers only what is there. So there are three: a read (one hemisphere, a vantage), gravity's take (both
-hemispheres, no vantage, in the world) and the DHV (both hemispheres, no vantage, a synthesis). And "the Cauchy" is only
-the name for a density, used for want of a better word. The read has a density over its directions, from a standpoint's
-even turn; gravity has a density over a plane, the pull through it, from the inverse square (each direction its column,
-CLM). The two have the same form, a/(2π(a² + ρ²)^(3/2)) on a plane, for different reasons, and the same form is why they
-compose (CRC). That they share it is the one premise both rest on, even over directions from a point (R1184), met once
-by a turn and once by a law of pull; it is not one density owned by both, and the stage's "same for a look and a pull"
-(R1195, R1234) is to be read so: the same form, different reasons. Nothing in the numbers changes.
+The first two columns' rows were each found in their own run (FCL runs 6 and 10, COS, LGS, LNS, CLM). Two cautions. The
+first two are two uses of one weight, not two laws per direction: gravity's density stays the turn's law of directions,
+with an amount carried along each, never a Cauchy of amounts (R1203). And "the Cauchy" is only the name for a density:
+the read's is over its directions, from a standpoint's even turn; gravity's over a plane, from the inverse square (each
+direction its column, CLM). They have the same form, a/(2π(a² + ρ²)^(3/2)) on a plane, for different reasons, the one
+premise both rest on, even over directions from a point (R1184), and the same form is why they compose (CRC); the
+stage's "same for a look and a pull" (R1195, R1234) means that. So observing gravity is a read of gravity's take: what a
+plumb line or a bent ray shows the look is the whole sphere's columns summed at a place, reaching one hemisphere as
+directions (LNS). A way to organize known gravity, not new physics (R1229); no number changes.
 
 *A rock dropped from the hand: reading gravity's effects* (R1241). What is observed is gravity's effects, never
 its take; a dropped rock shows where the read sits. Held at arm's length L and let go, the rock is a direction going down,
@@ -2458,8 +2436,7 @@ is a law of amounts, wholly the write's side, and index 3/2, not the turn's (R12
 results the same (R1229).
 
 *Fingers reading fingers reading the payload* (R1238). The run has three layers: the reader's fingers (the read's heat, one hemisphere, no amount), the plane's
-fingers (gravity's take at each painted place, both hemispheres, each finger weighing its column; a take, not a read (R1435),
-R1183, R1318) and the payload (the matter). Stacked, the fingers are one set of fingers: two layers at heights a and h compose
+fingers (gravity's take at each painted place, both hemispheres, each finger weighing its column; a take, R1435) and the payload (the matter). Stacked, the fingers are one set of fingers: two layers at heights a and h compose
 exactly to one at a + h, a third adds c, and any number make one, the heights summed. So only the total reaches the
 reading: a plane at 1 over matter at 2 reads as a plane at 2 over matter at 1, and no reader can count the layers between
 it and the payload or say how the reach was shared among them (the inverse problem's non-uniqueness in this form). Every
@@ -2592,7 +2569,7 @@ mass-without-depth reading holds for the whole plane and not for a finite survey
 
 *What it takes as given, and what it does not do.* It takes the inverse square, as the column premise, or equivalently
 Gauss's law; and the masses and G as amounts. It says nothing about why mass pulls: no mechanism, no new or different
-physics, and a pull is still not a look (R1183, R1318). What it gives is support of the kind the framing can have, the same
+physics, and a pull is still not a look (R1183, R1435). What it gives is support of the kind the framing can have, the same
 results from one stage, and a shorter route in one place, the inside of a shell from a chord's two angles (R1229); the
 outside is no shorter than Gauss's law. Each part is in print (Newton's Propositions 70 and 71, the brightness theorem,
 the thin lens, the Einstein–Infeld–Hoffmann equation); setting them on one stage beside the read was not found in the
