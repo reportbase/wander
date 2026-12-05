@@ -41,7 +41,9 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
             if (Math.hypot(P[0], P[1]) - rr > Math.hypot(Q[0], Q[1]) * tm + Math.hypot(A2[0], A2[1]) * tm * tm + 1e-9 * R) continue;
             const poly = quart(P, Q, A2, rr);
             const pe = { k: 'ball', i: Math.min(i, j), j: Math.max(i, j) };
-            if (poly[0] <= 1e-12 * rr * rr) { if (poly[1] < 0) consider(T0, pe); continue; }
+            // touching now: closing only above a tolerance of the top (run 1b hung on break10: a ball rolling along the tangent of a still
+            // one read closing by a rounding, meet found it not approaching and did nothing, and the same touch came back without end)
+            if (poly[0] <= 1e-12 * rr * rr) { if (-poly[1] / (2 * rr) > 1e-12 * Math.sqrt(G * R)) consider(T0, pe); continue; }
             for (const r of rootsIn(poly, 0, tm, TU)) if (pev(pder(poly), r) < 0) { consider(T0 + r, pe); break; }
         }
         if (moving(m)) {
@@ -82,7 +84,7 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
         return { t: tBest, items };
     }
     const reachOf = (i, k, tau) => { const d = Math.hypot(B[i].x - B[k].x, B[i].z - B[k].z); return d <= B[i].r + B[k].r + V * (tau - T[i]) + V * (tau - T[k]) + 1e-9 * R; };
-    let N = B.map((_, i) => nextOf(i));
+    let N = B.map((_, i) => nextOf(i)), lastKey = '', repeats = 0;
     while (commits < 200000) {
         // the candidate events: a ball's next event, joined through its pairs with the balls they name (one moment, TOL)
         const cands = [], seen = new Set();
@@ -110,6 +112,8 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
             if (others) share.push(inReach / others);
         }
         const tau = pick.tau, C = pick.C; now = tau; commits++;
+        // a guard (after runs 1 and 1b): one event come back a thousand times at one moment ends the shot as stuck, reported
+        const key = tau + ':' + C.join(','); if (key === lastKey) { if (++repeats > 1000) return { stuck: key }; } else { lastKey = key; repeats = 0; }
         const items = []; const ids = new Set();
         for (const i of C) for (const e of N[i].items) { const key = e.k + ':' + e.i + ':' + (e.j ?? e.s ?? e.h ?? e.id ?? ''); if (!ids.has(key)) { ids.add(key); items.push(e); } }
         if (opts.naive) for (const e of items) if (e.k === 'ball') for (const q of [e.i, e.j]) if (!C.includes(q)) C.push(q);
@@ -162,8 +166,9 @@ for (const sh of S) {
     const t0 = performance.now(); console.error('start', sh.id);
     const g = glob(sh); if (g.airTicks > 0) { rows.push(`${sh.id}: left out (air ticks ${g.airTicks})`); continue; }
     const p = glob(sh, 2 ** -50), runs = [1, 2, 3, 4, 5].map(seed => loc(sh, { seed }));
+    if (runs.some(r => r.stuck)) { rows.push(`${sh.id}: STUCK ${runs.find(r => r.stuck).stuck}`); console.error(sh.id, 'stuck'); continue; }
     if (runs.some(r => r.air)) { rows.push(`${sh.id}: left out (a ball left the cloth in the local engine)`); continue; }
-    const l = runs[0], naive = loc(sh, { seed: 1, naive: true });
+    const l = runs[0], naive = loc(sh, { seed: 1, naive: true }); if (naive.stuck) naive.air = true;
     const o = { id: sh.id, potsG: pots(g), potsP: pots(p), potsL: pots(l), potsN: naive.air ? null : pots(naive),
         dP: diff(g, p), dL: diff(g, l), dN: naive.air ? null : diff(g, naive), seedsBitSame: runs.every(r => bits(r, l)),
         commits: l.commits, events: g.events, violationsL: l.violations, violationsN: naive.violations ?? null, overlapN: naive.overlap ?? null,

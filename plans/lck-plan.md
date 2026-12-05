@@ -67,3 +67,10 @@ The run hung on break4 and was stopped at the half hour. A sliding ball's slip e
 (commit 300 on: ball 12's end, again and again). The global engine does not meet it, since it advances the table by its least
 root and its end flag carries the snap. Fixed: a law that ends at an event is run its own whole length (dt = T). The
 predictions above are unchanged for run 1b.
+
+### Run 1b, 5 Dec 2026: stopped by my code again, nothing recorded
+
+Through break9 in order, then hung on break10: a ball rolling along the line tangent to a still ball, touching it to a
+rounding, was read as closing (2·P·Q < 0 by about 10⁻¹⁹) while `meet` found it not approaching and changed nothing, so the
+same touch was committed without end. The global engine uses the same test but happened not to meet this graze. Fixed: a
+touch now counts as closing only above 10⁻¹² √(GR), a tolerance of the top. Predictions unchanged for run 1c.
