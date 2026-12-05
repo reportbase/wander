@@ -137,3 +137,22 @@ Saha and Tremaine 1992), not looked up.
   quoted digits (3.1·10⁻⁷), the pulsar's likewise (5.8·10⁻⁶).
 
 Kill: each by its own number.
+
+### Run 2 (5 Dec 2026; `runs/tck/tck3.py` → `run2.txt`; post hoc `tck3-posthoc.py` → `run2-posthoc.txt`)
+
+- **D1 not killed** (not blind): run 1's eight values for e ≤ 0.7 within 0.28% of C(e) = (π/8)(1/G⁴ − 5/G⁶); within
+  0.015% for e ≤ 0.3, the gap growing with e as the step's higher orders do.
+- **D2 killed in its ratio clause by my measure.** At e = 0.9 the measured C comes within 0.64% of −275.39 at P/12800
+  (the 1% clause holds), but the gap did not shrink from P/6400 to P/12800 (ratio 0.83, not 3–5): only 12 orbits were
+  fitted there, too few for a precession per orbit of 6·10⁻⁵ rad against the orbit's own wobble. Post hoc with 120 orbits
+  each, the gaps are 1.405%, 0.352%, 0.092% at P/3200, P/6400, P/12800: ratios 3.99 and 3.83, the formula approached
+  as h².
+- **D3 not killed.** Drift–kick–drift gives the same C(e) to 0.10% at e = 0.2056, 0.5 and 0.7.
+- **D4 not killed.** The bounds are unchanged: Mercury h/P ≤ 3.13·10⁻⁷ (2.38 s), the double pulsar 5.81·10⁻⁶
+  (0.0513 s).
+
+**What stands.** The take–write tick's leftover has a closed form: the periapsis regresses by
+(π/8)(1/(1 − e²)² − 5/(1 − e²)³)·(2πh/P)² each orbit, −(π/2)(2πh/P)² on a near circle, both orderings alike. It is
+the average over one Kepler orbit of the cycle's error Hamiltonian, ⟨W⟩ = 1/(16G⁵) − 1/(48G³), in exact fractions
+of the angular momentum; no angle enters until P = 2π is written. TCK's bounds now rest on a formula, not a table. Likely
+classical, not looked up.

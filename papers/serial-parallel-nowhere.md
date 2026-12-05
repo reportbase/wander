@@ -7693,6 +7693,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   C(e) = (π/8)(1/G⁴ − 5/G⁶), G² = 1 − e², from the leapfrog's modified Hamiltonian averaged over the orbit
   (⟨W⟩ = 1/(16G⁵) − 1/(48G³)); derived after run 1's numbers were seen, so D1 is not blind; D2 (e = 0.9 at finer h)
   and D3 (drift–kick–drift) are.
+  Run 2: D1, D3, D4 not killed (D3, unseen, within 0.10%); D2's ratio clause killed by my measure (12 orbits; post hoc
+  with 120 the gap falls 1.405, 0.352, 0.092%, as h²). The formula stands; bounds unchanged.
 - **R1503** (5 Dec 2026; Tom: "Go", to TCK): the central hypothesis's handle, a bound on the tick, from measured orbits
   (`plans/tck-plan.md`, `runs/tck/`), predictions before data. The take–write cycle's periapsis regresses by
   C(e)·(2πh/P)² an orbit (C(0.2056) = −1.81, C(0.5) = −3.95; T1's scaling clause killed at e = 0.9 by my bound).
