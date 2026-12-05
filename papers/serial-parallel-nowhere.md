@@ -7689,6 +7689,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1504** (5 Dec 2026; Tom: "1 then 2"): TCK in *Reads and Writes*' central hypothesis ("The handle, with numbers")
+  and in *Reads and Writes in Physics* §6.4; ABR in *Reads and Writes* §7 after BLS ("On a real surface the exchange
+  breaks"), with R1502's wording (κ and d/λ both ratios; R1315's lesson in optics). No new claim.
 - **R1503** (5 Dec 2026; Tom: "Go", to TCK): the central hypothesis's handle, a bound on the tick, from measured orbits
   (`plans/tck-plan.md`, `runs/tck/`), predictions before data. The take–write cycle's periapsis regresses by
   C(e)·(2πh/P)² an orbit (C(0.2056) = −1.81, C(0.5) = −3.95; T1's scaling clause killed at e = 0.9 by my bound).

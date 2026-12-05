@@ -660,7 +660,8 @@ and a tick set naively by the place drifts in energy; the orbit's clock parts fr
 The clock that keeps the shape is not the one that counts seconds. [float64: CLK] *Reads and
 Writes* takes the cycle as its central hypothesis (R1320): what happens in the world is focused reads and faceless
 writes in turn, continuous laws the cycle's limit. It is a hypothesis, predicting no new physics; its one handle on data
-is a bound on a tick, and its nearest precedent is Whitehead's process philosophy (*Reads and Writes*, "The central
+is a bound on a tick (measured orbits put any tick under 3·10⁻⁷ of Mercury's orbit and under 0.05 s in the double
+pulsar, and require late takes aimed where the partner is carried, not where it was: [data: TCK]), and its nearest precedent is Whitehead's process philosophy (*Reads and Writes*, "The central
 hypothesis").
 
 The stage is the Cauchy, from one length turned, and a pull at its place meets it by the same step a look does: anything
@@ -1120,6 +1121,8 @@ written before it was run and its runs recorded as they came out, the killed one
 - §4: motion from reads and special relativity in shares, `plans/mot-plan.md`, `runs/mot/`; E² = (pc)² + (mc²)²,
   `plans/emc-plan.md`, `runs/emc/`; time and the standpoint, `plans/tim-plan.md`, `runs/tim/`; the clock (the heat
   trail, Bondi's two clocks, an orbit's own clock), `plans/clk-plan.md`, `runs/clk/`.
+- The take–write tick bounded by measured orbits (Mercury's perihelion, the double pulsar, late takes against
+  the ephemerides): `plans/tck-plan.md`, `runs/tck/`.
 - §5: the moving sky, `plans/sra-plan.md`, `plans/srr-plan.md`, `runs/sra/`, `runs/srr/`; the quasar dipole,
   `plans/ebd-plan.md`, `runs/ebd/`; two boosts joined, `plans/twg-plan.md`, `runs/twg/`; loops that come home turned, `plans/hol-plan.md`,
   `runs/hol/`; a black hole's three layers, `plans/eho-plan.md`, `runs/eho/`, from `plans/discussion-note.md` item 21.
