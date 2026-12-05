@@ -1121,11 +1121,11 @@ written before it was run and its runs recorded as they came out, the killed one
 - §4: motion from reads and special relativity in shares, `plans/mot-plan.md`, `runs/mot/`; E² = (pc)² + (mc²)²,
   `plans/emc-plan.md`, `runs/emc/`; time and the standpoint, `plans/tim-plan.md`, `runs/tim/`; the clock (the heat
   trail, Bondi's two clocks, an orbit's own clock), `plans/clk-plan.md`, `runs/clk/`.
-- The take–write tick bounded by measured orbits (Mercury's perihelion, the double pulsar, late takes against
-  the ephemerides): `plans/tck-plan.md`, `runs/tck/`.
 - §5: the moving sky, `plans/sra-plan.md`, `plans/srr-plan.md`, `runs/sra/`, `runs/srr/`; the quasar dipole,
   `plans/ebd-plan.md`, `runs/ebd/`; two boosts joined, `plans/twg-plan.md`, `runs/twg/`; loops that come home turned, `plans/hol-plan.md`,
   `runs/hol/`; a black hole's three layers, `plans/eho-plan.md`, `runs/eho/`, from `plans/discussion-note.md` item 21.
+- §6.4: the take–write tick bounded by measured orbits (Mercury's perihelion, the double pulsar, late takes against
+  the ephemerides), `plans/tck-plan.md`, `runs/tck/`.
 - §6: the inverse square, `plans/isr-plan.md`, `runs/isr/`; the near field, `plans/nrf-plan.md`; light and number on the
   stars, `plans/mag-plan.md`, `plans/cnt-plan.md`, `plans/gcn-plan.md`; gravity on the stage, `plans/grv-plan.md`,
   `plans/fcl-plan.md`, `plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`,
