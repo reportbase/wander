@@ -1,0 +1,15 @@
+scored 152, fitted d at 152: median 4.56 nm, range 4.17-4.70
+  705 nm kappa 0.0822  d 4.52
+  780 nm kappa 0.0614  d 4.56
+  855 nm kappa 0.0508  d 4.57
+  930 nm kappa 0.0440  d 4.58
+  1005 nm kappa 0.0384  d 4.59
+  1080 nm kappa 0.0335  d 4.55
+  1155 nm kappa 0.0273  d 4.59
+  1230 nm kappa 0.0236  d 4.54
+  1305 nm kappa 0.0203  d 4.54
+  1450 nm kappa 0.0149  d 4.35
+  1525 nm kappa 0.0114  d 4.30
+C1: within +-30% of median at 100% (need >=90, and d found at all 152) -> not killed
+C2: median d 4.56 nm in [0.5, 5] -> not killed
+C3: with d = 4.56 nm, place within 0.5 deg at 100%, floor within 30% at 100% -> not killed

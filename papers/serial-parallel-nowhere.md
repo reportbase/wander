@@ -7689,6 +7689,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1501** (5 Dec 2026; Tom: "Go", to ABR stage 2): the absorbing Brewster dip on measured data (`plans/abr-plan.md`,
+  runs 2–3). Solcore's VASE data of a Ge wafer (300–1700 nm at 75°, 77°, 79°) against Nunley's, Aspnes's and Jellison's
+  bulk Ge tables, predictions fixed before the data and again before each run. The dip's place, from n and k alone,
+  within 0.19° at 160 wavelengths (κ 0.013–0.13): B1 not killed. Its depth 1.9 to 3.2 times the bare surface's: B2 and B3
+  killed (in part by my three-angle parabola, post hoc not the cause). Run 3: one GeO₂ film fitted per wavelength comes
+  out 4.56 nm (4.17–4.70) at every one, a native oxide, and with that one thickness the place and floor match at all 152:
+  C1–C3 not killed. The place reads the material (κ, a ratio); the depth also holds the film's d/λ, a length against the
+  light's. Claude's reading, not ruled. Not in any paper.
 - **R1500** (5 Dec 2026; Tom: "Update the physics paper"): R1498 carried into *Reads and Writes in Physics*: §4.1 "The
   clock is a synthesis" (the read's own the heat trail of sweeps, the coordinate time the completed one); §5.1 Bondi's
   two clocks as a corner (τ = √(t₁t₂)) and a mean ((t₁ + t₂)/2 = γτ); §6.4 the orbit's own clock keeping the ellipse
