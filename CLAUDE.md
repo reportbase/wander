@@ -1098,7 +1098,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   my bounds, G3 by my test (the 3D family not closed, `clk1-posthoc-g3.py`). Not in any paper yet.
   ABR (`plans/abr-plan.md` + `runs/abr/abr.py`, 5 Dec; SPN R1490; Tom: "Yes"): Brewster on an absorbing material n + ik,
   stage 1 exact, nothing killed: t₁t₂ = 1 broken at first order in κ = k/n (coefficient (n² + 1)/n²), R_p's floor its
-  square, ((n² − 1)/(2n²))²κ², the pseudo-Brewster slope moved (n² − 2)/(2n)·κ². Stage 2 (measured data) not run. Not in any paper.
+  square, ((n² − 1)/(2n²))²κ², the pseudo-Brewster slope moved (n² − 2)/(2n)·κ². Stage 2 (runs 2–3, `runs/abr/abr2.py`, `abr3.py`; SPN R1501; Tom:
+  "Go"): Solcore's VASE data of a Ge wafer (not committed) against Nunley's bulk table: the dip's place within 0.19° from
+  n, k alone (B1); its depth 2–3 times the bare surface's (B2, B3 killed); one native GeO₂ film, 4.56 nm at every
+  wavelength (4.17–4.70), accounts for it (C1–C3 not killed). Not in any paper.
   COA (`plans/coa-plan.md` + `runs/coa/`, 3 Dec; SPN R1434; Tom: "1 2 then 5"): R1427/R1431 on sixteen Natural Earth
   islands at three scales (data not committed, sha256s in the plan). D1, D2 not killed (one pivot sees less of a finer coast,
   more pivots to see it); D3 killed by my band (place/see 3.24, not 1.3–2.5); D4 not killed in its letter, degenerate at

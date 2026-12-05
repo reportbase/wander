@@ -213,3 +213,24 @@ Nunley's Ge; d fitted at each scored wavelength so that the three-angle floor of
 
 Kill conditions as written. If C1 fails, the film is not the floor's cause (or not its only cause); candidates then are
 roughness, depolarization or the back surface, each a further run with its own prediction.
+
+### Run 3 (5 Dec 2026; `runs/abr/abr3.py`, output `runs/abr/run3.txt`): one native oxide, nothing killed
+
+- **C1 not killed.** A GeO₂ layer fitted to the floor at each of the 152 scored wavelengths comes out 4.17 to 4.70 nm,
+  every one within 9% of the median (the test allowed 30%); from 705 to 1300 nm it stays between 4.52 and 4.59 nm, falling
+  only near the band edge (4.30 nm at 1525 nm).
+- **C2 not killed.** Median d = 4.56 nm, a native oxide. Solcore's example, fitted to the same data with a Sellmeier
+  GeO₂ and another Ge table, put 4.4 nm; that number was not used, and the two agree within 4%.
+- **C3 not killed.** With that one d, the place is within 0.5° and the three-angle floor within 30% of the measured at
+  all 152 wavelengths.
+
+**What stands.** On a real Ge wafer the absorbing Brewster dip *places* the material: its angle follows from the
+tabulated n and k alone, to a fifth of a degree across a factor of ten in κ, the film barely moving it. Its *depth* does
+not read the loss alone: it carries a second term, a film's thickness against the wavelength, d/λ, which adds to the
+loss's in quadrature and here is the larger of the two. One film of 4.56 nm accounts for it at every wavelength, so the
+loss can be read from the dip only once that film is known (or the dip's depth read at two wavelengths, the loss's κ(λ)
+and the film's d/λ changing differently). Claude's reading, not ruled: in BLS's terms the place is the exchange t₁t₂ = 1
+broken only by the material's ratio κ, a read of the material; the depth also holds d/λ, a length against the light's,
+what lies on the surface, a write. Classical in substance (ellipsometry fits exactly this film); what is new here is only
+the test's order: the place and the floor predicted from independent tables before the data were computed, the film
+predicted to be one thickness before it was fitted.

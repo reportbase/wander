@@ -1,0 +1,11 @@
+n=145: measured/predicted floor (same processing) median 2.57, range 1.85-3.24
+  740 nm  2.02
+  815 nm  1.88
+  890 nm  2.07
+  965 nm  2.32
+  1040 nm  2.61
+  1115 nm  2.88
+  1190 nm  3.24
+  1265 nm  3.21
+  1340 nm  3.00
+  1485 nm  2.46
