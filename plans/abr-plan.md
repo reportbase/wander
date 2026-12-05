@@ -234,3 +234,13 @@ broken only by the material's ratio κ, a read of the material; the depth also h
 what lies on the surface, a write. Classical in substance (ellipsometry fits exactly this film); what is new here is only
 the test's order: the place and the floor predicted from independent tables before the data were computed, the film
 predicted to be one thickness before it was fitted.
+
+### Correction (5 Dec 2026, after run 3; SPN R1502; Tom: "Yes, fix it and merge")
+
+Run 3's "What stands" called the film's d/λ "a write" set against κ "a read". That is wrong by the scale test: scale the
+world, film and light together, and d/λ does not move; it is a ratio of two lengths, as CNB's β is. κ does not move
+either. What tells the place from the depth is not read against write but which ratios each depends on: the place on
+the material's n and κ alone, the depth on those and on d/λ, what lies on the surface. Said so, this is R1315's lesson
+(DEN) measured in optics: a feature's *where* reads one thing, untouched by the rest in view; its *how much* reads
+everything in view at once, and names one part only once the others are taken out. Modest support for the sorting's
+use; not a test of the framing, which no outcome here could have gone against (R1229).

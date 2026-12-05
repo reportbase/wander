@@ -7689,6 +7689,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1502** (5 Dec 2026; Tom: "Does this help or thesis", then "Yes, fix it and merge"): R1501's "the depth also holds
+  the film's d/λ, a length against the light's", read in the plan as a write against κ a read, corrected: d/λ is a ratio
+  of two lengths, unmoved by scaling the world (as CNB's β), and so is κ. The place depends on n and κ alone, the depth
+  also on d/λ: R1315's lesson (a curve's where reads one thing, its how much everything in view) measured in optics.
+  Modest support for the sorting's use; not a test of the framing (R1229). Correction note in `plans/abr-plan.md`.
 - **R1501** (5 Dec 2026; Tom: "Go", to ABR stage 2): the absorbing Brewster dip on measured data (`plans/abr-plan.md`,
   runs 2–3). Solcore's VASE data of a Ge wafer (300–1700 nm at 75°, 77°, 79°) against Nunley's, Aspnes's and Jellison's
   bulk Ge tables, predictions fixed before the data and again before each run. The dip's place, from n and k alone,
