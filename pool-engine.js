@@ -348,8 +348,8 @@ function own(B, h, onSink, onRail) {
 /* ══ EVENTS: the same physics placed at its moments (4 Dec 2026, EVT, plans/evt-plan.md; Tom: "proceed", after PEB found the
    fixed tick hiding events, a slip ending within a tick, the cloth's pull between a contact and the tick's end). An option:
    `useEvents(true)` hands `simulate` to `simulateEvents`, which returns the same record; on by default since 5 Dec 2026 (Tom:
-   "Flip it", after every challenge's reference shot was found again on both integrators); `useEvents(false)` for the tick. Between events every ball on the cloth moves in closed form (sliding, its slip
-   shrinks at 3.5·MU_S along one direction, the 2/7 and 5/7 shares as the tick's; rolling, its speed falls at MU; at rest), and
+   "Flip it", after every challenge's reference shot was found again on both integrators); `useEvents(false)` for the tick.
+   Between events every ball on the cloth moves in closed form (sliding, its slip shrinks at 3.5·MU_S along one direction, the 2/7 and 5/7 shares as the tick's; rolling, its speed falls at MU; at rest), and
    the next event is the least root ahead of: a slip ending, a ball stopping, two balls touching (h + v = 1, multiplied out, a
    quartic in t), a ball touching a rail or a facing (its centre's reach to the line, a quadratic, or to an end, a quartic), a
    jaw's nose and a pocket's hole (quartics). At an event the engine's own responses act (meet, han, the hole). A ball off the
