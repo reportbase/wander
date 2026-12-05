@@ -7689,6 +7689,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1499** (5 Dec 2026; Tom: "Update the essays and demos"): R1496 and R1498 carried out. Essay 26 §7: the point taken
+  alone has every direction alike and no heat. Essay 6 §2: what joins reads over time is a clock, a synthesis bridging the
+  continuous and the discrete; the read's own the heat trail; Bondi's corner and mean; an orbit's clock not the
+  seconds'. Essay 35 §9: the clock as where "continuous or discrete by the way it is held" shows. Notes on
+  `two-points.html` (a clock; the lone pivot has no heat) and `approach.html` (the ticks are a clock), and lines on their
+  `demos.html` cards; visible wording only. No new claim.
 - **R1498** (5 Dec 2026; Tom: "the clock can be many different things, but the clock must do one thing, bridge the
   continuous and discrete. The sweep is from the taken point and the selected point, the thumb, that is a single read,
   the clock is cautchy heat trail connecting the sweeps or thumbs."; "The trail is a synthesis of multiple cauchy

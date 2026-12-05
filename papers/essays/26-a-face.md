@@ -214,7 +214,8 @@ the arc it draws faces the pivot. At one thumb off the trace is Ω long. So the 
 the arc; 1/Ω points to it: one goes along the arc, the other stays put and points at where it is. Someone drawing the
 whole circle would call these the centre and the radius, and they would not be wrong; but those are the dual
 hemispherical vantage's words, and describing a single vantage in them is the trap. From one vantage there is only a
-point that walks and a point that points.
+point that walks and a point that points. Alone, before anything is picked, the point taken has every direction from
+it and every one alike: no heat, no corner, nothing near or far. The heat builds out only about the pick (R1286, R1496).
 Multiply the two and you get 1, with no facing, the same one thumb that near times far gave. The two points are not just
 a length of one thumb any more: each means something. (The pivot goes nowhere, so its 1/Ω is not a distance it travels;
 it is the thumb held against its own trace, one over Ω. And Ω × 1/Ω = 1 is only arithmetic; what is new is where each

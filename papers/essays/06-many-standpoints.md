@@ -64,6 +64,17 @@ open. The braking rule, ticks per tick, is unmoved by any clock and by scaling t
 since no single read holds a rate of change. Only seconds make an amount: a unit carried in from a clock. The rate at which the standpoint turns cancels from every reading,
 as the thumb's length does. And a speed in metres a second is an amount twice over: a metre and a second, both carried in.
 
+What joins the reads over time is a clock, and a clock has one job: to bridge the continuous and the discrete (Tom,
+R1498). One sweep, from where one stands to the point picked a thumb away, is a single read with no time in it. The
+read's own clock is the trail those sweeps leave, each new pick from the same place the same Cauchy heat recentred: a
+synthesis of reads, counted by its sweeps (the discrete half) and continuous in the heat it carries from one to the
+next (the continuous half), never completed. A dial, a law, an equation and a system's own cycle are other clocks,
+other syntheses doing the same job. Two clocks exchanging a signal show the difference in numbers (Bondi's
+k-calculus): the traveller's count is the geometric mean of the times sent and returned, √(t₁t₂), the corner; the
+completed account's time is their arithmetic mean, (t₁ + t₂)/2; their ratio is γ, in fractions with no angle (CLK).
+And a clock that keeps an orbit's shape exact, its ticks set by the orbit, is not the one that counts seconds: over a
+thousand orbits they part by 0.11 in 6283 (*Reads and Writes* §9, "The clock").
+
 **A shared denominator gives relative payloads.** Two readings taken at the same moment against the same thing, say two
 objects side by side at the same distance, have a ratio in which the distance cancels. So a neighbour at the same depth
 tells growth from approach: under approach the ratio of the two readings holds still, and under growth it follows the
