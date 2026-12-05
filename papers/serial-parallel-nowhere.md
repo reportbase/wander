@@ -7644,6 +7644,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1475** (5 Dec 2026; Tom: "What's next for events.  Is it helping or thesis?", then "Yes"): LCK run 3, predictions
+  first. A constant cap (twice the strongest strike's speed, carried in like light's speed) in place of rule 2's bound from
+  the table's total energy: M1 not killed (33 of 33 shots, pots and five orders bit for bit, no violation), and post hoc the
+  cap gives the same game as the energy to the last digit on six crowd pool breaks: no table-wide number is needed for the
+  bound. M2 killed: on the crowd (45 and 66 small balls) 4 of 6 breaks keep the global engine's pots and 4 of 6 are bit for
+  bit over orders, under the cap and under the energy alike; the parting is one contact moved 5·10⁻⁸ in time (likely a near
+  graze amplifying the per-ball clocks' different order of arithmetic, untested). M3 killed (3.6% out of order on the
+  crowd), M4 not killed (0.17 disturbed), M5 killed in substance (the white's own speed as cap gives the same game: the cap's
+  size untested). Claude's reading: the shared clock buys one order of arithmetic (reproducible digits), not causality.
+  `plans/lck-plan.md` run 3, `runs/lck/lck3.mjs`, `lck3-posthoc.mjs`. Not in any paper.
 - **R1473** (5 Dec 2026; Tom: "Proceed"): LCK run 2. Break6's orders part where contacts at one instant inside a cluster of
   touching balls were committed as separate events (a push crosses a ball at once; run 1's premise of disjoint events was
   wrong there). Joining one instant's events through touching balls, and a local reach (each ball's path exact to its own

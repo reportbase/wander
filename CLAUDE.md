@@ -930,6 +930,12 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   over five orders, the same pots, ×4 bit for bit, no violation; nothing killed. Post hoc (`lck2-share.mjs`) only 1.7% of
   commits have any ball with an earlier event: run 1's 0.93 counted balls the rule never consults (L4's kill partly my
   measure), and a pool table has almost nothing to run out of order. `node runs/lck/lck.mjs group|both`.
+  Run 3 (R1475; Tom: "What's next for events.  Is it helping or thesis?", "Yes"): the table's energy replaced by a constant cap
+  (2·v₆₀, carried in like light's speed): 33 of 33 bit for bit (M1), and on six crowd pool breaks the cap's game equals the
+  energy's to the last digit; but the crowd parts from the global engine on 2 of 6 (pots) and between orders on 2 of 6 (M2
+  killed), under either bound: one contact moved 5·10⁻⁸ in time, likely a near graze amplifying the per-ball clocks' order of
+  arithmetic (untested). M3 killed (3.6% out of order), M4 not (0.17), M5 killed in substance. A shared clock buys one order
+  of arithmetic, not causality. `node runs/lck/lck.mjs run3 shots|crowd`, `run3post`.
   R1471 (5 Dec; Tom: "Flip it"): events on by default in `pool-engine.js` (`EVENTS = true`) and on `play-trick.html` (the
   button's remembered choice still wins); games carries the engine verbatim, so its games play by events once copied.
   R1470 (4 Dec; Tom: "continue"): EVT run 4, massé's and the break's reference shots found again (23.15° at power 28; 3.25° at
