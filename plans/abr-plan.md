@@ -174,3 +174,42 @@ bare-surface prediction is still made first and reported; a model with the film 
 - **Aggregate rule** (added now, since the plan's kill conditions were per number): B1–B3 are each killed if they fail at
   more than a tenth of the scored wavelengths; the worst case is reported either way. B3's n is the table's n at the
   measured place's slope, taken as tan θ_Δ90 (the plan's "n from the dip's place").
+
+### Run 2 (5 Dec 2026; `runs/abr/abr2.py`, output `runs/abr/run2.txt`, Nunley's table): the place holds, the depth does not
+
+- **B1 not killed.** At all 160 scored wavelengths (665–1530 nm, κ from 0.013 to 0.13) the measured crossing of
+  Re ρ = 0 lies within 0.5° of the exact one from Nunley's n + ik: median −0.05°, worst −0.19°. tan Ψ's vertex likewise
+  (152 with a vertex inside the range): median −0.13°, worst +0.28°. With Aspnes's and Jellison's tables, where they
+  reach, the crossing is off by −0.21° and −0.17° (median), also inside 0.5°.
+- **B2 killed.** The measured floor tan Ψ_min is above the bare surface's exact |ρ|_min at every scored wavelength, by a
+  median factor 2.9 (worst 5.0).
+- **B3 killed**, with B2: κ̂ read from the floor is 2.9 times the table's κ (median).
+- **B4 not killed** (no data): over the scored range the leading forms are within 0.008° of the exact place and 0.3% of
+  the exact depth.
+- **Killed partly by my set-up.** The three-angle parabola cannot follow the dip's sharp V: put through the same
+  processing, the bare prediction's own floor comes out up to 89% too high. Post hoc (`runs/abr/abr2-posthoc.py`,
+  `run2-posthoc.txt`), measured against the prediction processed the same way: still 1.85 to 3.24 times (median 2.57,
+  145 wavelengths), lowest near 800 nm and highest near 1200 nm. So the gap is real, not the processing's.
+- Outside the scored range: from 550 to 650 nm the predicted crossing lies past 79°, outside the measured angles, and no
+  crossing is measured there either; past 1550 nm (κ under 0.006) the measured floor rises to 0.03–0.09 where the bare
+  prediction goes to zero (the wafer becoming transparent; a back-surface reflection is the likely cause, untested).
+
+**What stands so far.** From tabulated n and k alone, the place of the absorbing Brewster dip on a real Ge wafer is
+predicted to a fifth of a degree across a factor of ten in κ. Its depth is not: the real surface's floor is two to three
+times the bare surface's, so κ cannot be read from the dip's depth on this surface without a model of what lies on it.
+
+### Run 3, predicted before computing: the native oxide
+
+Bulk tables leave out the oxide every Ge surface in air carries (Solcore's own example puts 4.4 nm of GeO₂ on this wafer;
+that number was fitted to these data, so it is not used here). A transparent film of index n_f and thickness d on the
+substrate adds to r_p near Brewster a term of first order in d/λ, in quadrature with the loss's, so it can raise the
+floor and barely move the place. Model: a single GeO₂ layer, n_f = 1.60 (constant over 700–1500 nm; no loss), on
+Nunley's Ge; d fitted at each scored wavelength so that the three-angle floor of the model equals the measured one.
+
+- **C1 (one film).** The fitted d is the same at every scored wavelength within ±30% of its median (at ≥ 90% of them).
+- **C2 (a native oxide).** The median d lies in [0.5, 5] nm.
+- **C3 (both, with one d).** With the median d, the place stays within 0.5° and the three-angle floor matches the measured
+  within 30%, each at ≥ 90% of the scored wavelengths.
+
+Kill conditions as written. If C1 fails, the film is not the floor's cause (or not its only cause); candidates then are
+roughness, depolarization or the back surface, each a further run with its own prediction.
