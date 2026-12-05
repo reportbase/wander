@@ -7689,6 +7689,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1487** (5 Dec 2026; Tom: "Yes", to one exact plan for the three classical results left from his list): **BLS**
+  (`plans/bls-plan.md` + `runs/bls/`, exact fractions, predictions first).
+  - The thin lens, Brewster and the Smith chart are each the exchange s ↔ 1/s, the corner at its fixed point, in
+    fractions with no angle and no π:
+    - Newton's x·x′ = f² is s′ = 1/s, the corner u = v = 2f;
+    - r_p = 0 exactly when the incident and refracted slopes multiply to 1 (tan θ_B = n), with r_s = (1 − n²)/(1 + n²)
+      there;
+    - the chart is the Cayley map of w(s), a lossless line tangent addition on the reactance, a quarter-wave line the
+      exchange (Γ ↦ −Γ).
+  - A lens guide at d = 2f squares to −I: Euler's −1 from two corners. Elliptic, parabolic or hyperbolic by d against 4f.
+  - Run 1's L1, L2 and B2 killed by my code (degenerate draws set aside but counted in the denominator); run 2 nothing
+    killed. Classical; the sorting ours. Not in any paper.
 - **R1486** (5 Dec 2026; Tom: "Yes", to running two of six classical results from a pasted list, Claude's assessment
   being that the geometric median is a take, not a read):
   - **GMD** (`plans/gmd-plan.md` + `runs/gmd/`, 60 digits): the geometric median's balance Σ(x − xᵢ)/‖x − xᵢ‖ = 0 cancels

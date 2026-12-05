@@ -84,3 +84,52 @@ could fail as stated are the forms in slopes (B1, S2), L5's exact −I, and B5's
 each is the exchange, its corner a fixed point, its stop where a root enters.
 
 ## Runs
+
+### Run 1 (5 Dec 2026; `runs/bls/bls.py`, output `runs/bls/run1.txt`, 1 min): L1, L2 and B2 killed by my code, the rest not killed
+
+The three kills are in the counting, not the arithmetic. Each loop set aside degenerate draws (u = f for the lens, n = 1
+for Brewster) but kept 500 as the denominator. So L1 and L2 read 497/500 and B2 478/500, though every case tried held.
+The other twelve:
+- **L3, L4, L5 not killed.**
+  - The separation 2 + s + 1/s has its only critical point at s = 1, where u = v = 2f and m = −1.
+  - Lens and gap are each trace 2, the cell's trace is 2 − d/f, and its kind follows d against 4f (390 elliptic,
+    12 parabolic, 98 hyperbolic).
+  - At d = 2f the cell squared is −I in 500 of 500. The cosine per cell is 1 − d/(2f), rational, in 500 of 500.
+- **B1, B3, B4, B5 not killed.**
+  - r_p's slope form equals the angle form (sympy simplifies the difference to 0; 200 of 200 at 50 digits). Its zeros
+    in t₂ are 1/t₁ and t₁, the second the trivial t₁ = t₂.
+  - At Brewster r_s = (1 − n²)/(1 + n²).
+  - R(n) = R(1/n) = tanh²(½ ln n), and T = 4n/(1 + n)².
+  - A random rational incidence refracts to a rational slope 5 times in 329 (1.5%); Brewster's always does.
+- **S1–S5 not killed.**
+  - Γ(ix) = −1/w(x) on the rim (500 of 500).
+  - A line adds its slope to a reactance by tangent addition, and Γ′ = Γ·w(t)⁻¹ for any load. Two lines are one of slope
+    t ⊕ t′ (every case tried, those with a pole set aside).
+  - A quarter-wave line is z ↦ 1/z, Γ ↦ −Γ.
+  - Scaling Z with Z₀ moves nothing; scaling Z alone moves z.
+  - 1 − |Γ|² = 4r/(1 + r)² for a resistance and 4r/((1 + r)² + x²) with reactance.
+
+### Run 2 (5 Dec 2026; `runs/bls/bls2.py`, output `runs/bls/run2.txt`): nothing killed
+
+Run 1's script with only the denominators fixed, to count the cases actually tried. L1 497/497, L2 497/497, B2 478/478
+(and solved symbolically: Snell with t₁·t₂ = 1 has the one solution t₁ = n, t₂ = 1/n). Every other number is run 1's.
+
+**What stands.** All three are the exchange, each with its corner at the exchange's fixed point, and each holds in
+fractions with no angle and no π:
+- **The thin lens.** Counted from the focal points in focal lengths, object and image are s and 1/s. The corner u = v = 2f
+  is where the separation is least and the image life size.
+- **Brewster.** The p-reflection vanishes exactly when the incident and refracted slopes multiply to 1, at tan θ_B = n.
+  There the s-reflection is the share h² − v² of the direction [1 : n].
+- **The Smith chart.** It is the Cayley map of the papers' w(s). A lossless line is tangent addition on the reactance, a
+  quarter-wave line the exchange, Euler's −1 on Γ.
+
+Where each stops:
+- A lens guide joins lenses and gaps, each parabolic, into a turn, a stride or a boost by d against 4f. At d = 2f two
+  cells give back −I: two corners, i·i = −1, in fractions.
+- Brewster's slope is rational, but a general refraction needs a square root (1.5% of random rational cases escape it).
+- The chart's unit Z₀ is the write a reading is told against: z is a ratio, unmoved by scaling, and Z alone is an amount.
+
+Classical throughout (Newton; Kogelnik and Li 1966; Brewster 1815; Fresnel 1823; Smith 1939), and most checks are
+identities of my algebra. What is ours is the sorting: one exchange in three fields, the lens guide's −1 as Euler's, and
+the chart's Z₀ as the carried unit. Not in any paper. The measured-data test (Brewster on a published p-reflectance
+minimum against an independently measured index) is the next run, not yet planned.
