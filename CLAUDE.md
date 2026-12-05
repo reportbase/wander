@@ -1070,6 +1070,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   notch). RWC runs 3–4 in the hypothesis (classical; no global N-body clock, but a tick per pair); R1463's "half" marked;
   the chain of pivots split (points 1–9 the walk, point 10 the interior reach). **For new writing: say take–write or
   read–write, never require a write to have mass.**
+  R1485 (5 Dec; review 7's item 5): *Reads and Writes* §7's gravity regrouped, refactor only. After the lead and "Three
+  layers", four homes ("Gravity, one" … "four"). Passages are moved whole, their quoted rulings left in SPN, every other
+  sentence checked word for word. **New gravity passages go in one of the four homes; quote no ruling inline, tag it.**
   GMD (`plans/gmd-plan.md` + `runs/gmd/gmd.py`, 5 Dec; SPN R1486; Tom: "Yes"): the geometric median, 60 digits. Its
   balance cancels every distance from it, but it is a take with no falloff (one family with the centroid and gravity's
   balance point), a place carried by scaling, the order median only on the line. G3 killed at n = 12 by my 95%.

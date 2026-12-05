@@ -7705,6 +7705,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     half-slopes").
   - **For new writing:** "directions only" does not make a statistic a read. A faceless sum of unit directions is a
     take.
+- **R1485** (5 Dec 2026; review 7's item 5, a brief pasted by Tom): *Reads and Writes* §7's gravity passages regrouped,
+  a refactor only. The lead and "Three layers, gravity first" stand first, then four homes:
+  1. write geometry and the take–write cycle;
+  2. read geometry reading gravity, and the two densities;
+  3. one curve, the joins with no π, and the fine read;
+  4. bookkeeping and measured ground.
+
+  Every passage was moved whole under its old heading, R1302's split into "On a fine read, and for a body" and "On real
+  ground". The quoted rulings in the passages' openings were taken out of the paper; they are in this file, under each
+  (Rxxxx), and the bare tags stay inline. A script checked that every other sentence survives word for word. One
+  cross-reference was fixed ("above" became "below"), and one sentence the text had already garbled was set right (CDW
+  run 3's). No prose was merged and no claim was changed. Folding the passages' repeated points into one another is
+  left for a later pass.
 - **R1484** (5 Dec 2026; review 7 of *Reads and Writes*, `plans/rw-review-7.md`, and a second AI's notes on it pasted by
   Tom; Tom: "Merge and a"):
   - **The central hypothesis is two cycles on one stage.** A take–write cycle is for dynamics with no face; a read–write
