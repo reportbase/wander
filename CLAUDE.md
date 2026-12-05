@@ -9,6 +9,8 @@ Claude Code: changes go on a branch, as a PR, and the owner merges. Merging to
 ## Files
 Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13 Oct things may load from outside (Tom:
 "things can be loaded from outside"): Google Fonts, and three.js from the jsDelivr CDN for `sphere-cube.html`:
+**Wander is for physics moving forward** (5 Dec 2026, Tom: "Wander is for physics moving forward."): new work here is physics,
+tested on measured data or exact mathematics; pages and engine work only where they serve a physics test.
 **No games in wander** (5 Dec 2026, Tom: "I never want games in wander"): a new game goes in the games repo
 (`reportbase/games`), never here. Domino chains (`play-chain.html`, built here the same day) was taken out; the older
 `play-*.html` gameplay sketches predate the rule and stay until Tom says otherwise.
