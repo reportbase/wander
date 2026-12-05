@@ -7644,6 +7644,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   broke at P/300, two allowed), every unbroken run passing. Claude's reading, not ruled: what keeps the exact laws is a
   record equivalent to the present place and the carried sum (Störmer's two places are that), not a small record as such;
   essay 38 §6 refined. Classical.
+- **R1473** (5 Dec 2026; Tom: "Proceed"): LCK run 2. Break6's orders part where contacts at one instant inside a cluster of
+  touching balls were committed as separate events (a push crosses a ball at once; run 1's premise of disjoint events was
+  wrong there). Joining one instant's events through touching balls, and a local reach (each ball's path exact to its own
+  next event, V from the table's current energy, the disturbance flooded through any ball it can meet), every shot is the
+  same bit for bit over five orders, pots as the global engine's, bit for bit at four times the top; nothing killed. Post
+  hoc, only 1.7% of commits have any other ball with an earlier event: run 1's 0.93 counted balls the rule never consults,
+  and on a pool table the events are rarely independent enough to run out of order. Not in any paper.
 - **R1472** (5 Dec 2026; Tom: "Yes", to dropping the table-wide least root, a clock a ball; then "Domino chains."): LCK
   (`plans/lck-plan.md`, `runs/lck/`), predictions first. Each ball its own clock, an event committed when no ball in reach
   (a shared bound on speed, √(2E₀/m)) has an earlier one, a random order: on 33 shots the same pots as the global engine,

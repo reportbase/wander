@@ -924,6 +924,12 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   (L1), bit for bit at four times the top (L5); without the reach check 20 of 21 breaks end overlapped (L3). L2 killed on one
   shot (break6, a chattering pair; cause not found), L4 killed (0.93 of the balls in reach: the shared bound is the whole
   table). Runs 1 and 1b stopped by my code. Not in any paper. Run with `node runs/lck/lck.mjs` (about 15 minutes).
+  Run 2 (R1473; Tom: "Proceed"): break6's cause traced (`lck-b6trace.mjs`): contacts at one instant in a touching cluster
+  committed apart. Events at one instant joined through touching balls (`group`), and a local reach (`both`: exact paths to
+  each ball's next event, V from the current energy, the disturbance flooded through balls it can meet): 33 of 33 bit for bit
+  over five orders, the same pots, ×4 bit for bit, no violation; nothing killed. Post hoc (`lck2-share.mjs`) only 1.7% of
+  commits have any ball with an earlier event: run 1's 0.93 counted balls the rule never consults (L4's kill partly my
+  measure), and a pool table has almost nothing to run out of order. `node runs/lck/lck.mjs group|both`.
   R1471 (5 Dec; Tom: "Flip it"): events on by default in `pool-engine.js` (`EVENTS = true`) and on `play-trick.html` (the
   button's remembered choice still wins); games carries the engine verbatim, so its games play by events once copied.
   R1470 (4 Dec; Tom: "continue"): EVT run 4, massé's and the break's reference shots found again (23.15° at power 28; 3.25° at

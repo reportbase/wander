@@ -105,3 +105,66 @@ earlier, plays the same games as the global least root, to rounding, and plays t
 shared bound on speed, and with the strike's energy as that bound the reach is the table: no clock is shared, but nearly
 every ball is still consulted. The order of commits is free in all but one shot, where a chattering pair let it move a
 contact by 2·10⁻⁷.
+
+### Post hoc on run 1c: where break6's orders part (`runs/lck/lck-b6trace.mjs`)
+
+Traced commit by commit, seeds 1 and 2 agree until τ = 1.47400141915, where five contacts fall at one instant in a cluster of
+touching balls (8, 9, 11, 12): 8 with 12, then, made by that response at the same instant, 8 with 9 and 11 with 12. Those two
+share no ball, so each is committed by itself, and the random order takes them either way round; but 8 and 12 touch, so the
+second sees the first's response. My premise for L2 (committed events touch disjoint balls, so no number depends on which goes
+first) was wrong in this case: balls that touch are not independent at the instant they touch, and a push crosses a ball at once.
+The same hole is in the reach rule for events at different times: a ball at rest between k and i carries k's push across its
+own diameter instantly, which `reachOf` (radii of k and i only) does not allow for. Run 1c's L1 held, so it was not met in a way
+that changed a pot, but the rule is not safe as written.
+
+## Run 2: events at one instant joined through touching balls, and a local reach (predictions written before the code)
+
+Two changes to the local engine, as options, the engine itself unchanged:
+
+1. **One instant, one cluster, one event.** Candidates within TOL of one another in time whose participants touch (gap at τ
+   under 10⁻⁹ R, joined transitively) are one event: their items are resolved together in the fixed order run 1 used (holes,
+   ball pairs by index, rails, ends). The random order chooses only among events that do not touch.
+2. **A local reach (rule 2).** Each ball's path is exact until its own next event (closed form: travel at most
+   |v|·dt + |a|·dt²/2). A ball k whose next event comes before τ is *disturbed*: after its event it may be anywhere within
+   V·(τ − e_k) of where its exact path puts it, V now from the table's **current** energy (the sum of every ball's energy at its
+   own clock, translation and spin; friction, rails, pockets and contacts only lose it), not the strike's. A ball whose exact
+   path to τ can meet a disturbed region becomes disturbed itself (a push crosses it at once), its region growing by V from the
+   earliest disturbance; repeated until nothing changes. An event is committed when no participant's exact path meets a
+   disturbed region. The share consulted is the disturbed balls over the other balls.
+
+Predictions, on run 1's 33 shots and baselines:
+
+- **L1′** as L1: pots the same as the global engine's on at least as many shots as the perturbed engine's less two; median
+  final difference within ten times the perturbed run's.
+- **L2′** with change 1 alone (rule 1's reach) and with both: over five orders every shot bit for bit the same, break6 included.
+- **L4′** with rule 2: the median share of other balls disturbed at a commit, on the breaks, under one half. I am not sure of
+  this: the energy falls slowly in a break and V stays large; I expect 0.3 to 0.6.
+- **L5′** as L5: bit for bit at four times the top on every shot.
+- **L6** rule 2 is safe: no committed event lies before a participant's own clock, no two balls end overlapping by more than
+  10⁻⁶ R, and the summed energy never rises from one commit to the next by more than 10⁻¹² of itself.
+
+Kill as before; L2′ if any shot differs in any bit under either configuration; L4′ at a half or more; L6 on any violation.
+
+### Run 2 (`runs/lck/lck.mjs group` and `both`, outputs `lck2-group.txt`, `lck2-both.txt`, `.json`), 5 Dec 2026: nothing killed
+
+Before the full run, break6 alone under change 1 was run once as a check of the code (bit for bit over five orders); the
+predictions were already written.
+
+- **L2′ not killed.** With one instant's events joined through touching balls, all 33 shots are the same bit for bit over five
+  orders, under rule 1's reach and under rule 2. Break6's difference was the instantaneous cascade in a touching cluster.
+- **L1′ not killed.** 33 of 33 pots the same as the global engine's (as the perturbed engine's); median final difference
+  8.7·10⁻¹⁵ of the table against the perturbed run's 5.0·10⁻¹⁴. The two configurations give the same numbers to the last
+  digit.
+- **L4′ not killed.** Rule 2's median share disturbed is 0 (mean 0.009) on the breaks.
+- **L5′ not killed.** 33 of 33 bit for bit at four times the top, under both.
+- **L6 not killed.** No violation, no overlap, the summed energy never rising.
+- (Run 1's L3, rerun with change 1: the naive engine still ends 18 of 21 breaks overlapping and pots as the global engine on
+  19 of 33.)
+
+Post hoc (`runs/lck/lck2-share.mjs`, `lck2-share.txt`, the 21 breaks under rule 2, 4,170 commits): L4′ passing so easily
+says more about the measure than the rule. At only 1.7% of commits does any other ball have an earlier next event; at the
+rest the event committed is the table's earliest, and nothing needs consulting under either rule. Run 1's share (0.93,
+every ball in reach at all) counted balls the rule never consulted, since it compares only with balls whose next event is
+earlier: L4's kill was in part my measure. The current energy halves V on average (V now over V at the strike: median
+0.44). So the local engine keeps no clock and consults almost nothing, but it also has almost nothing to do out of order: a
+pool table's events are rarely independent enough to run apart.

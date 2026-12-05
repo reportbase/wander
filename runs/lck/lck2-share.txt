@@ -1,0 +1,5 @@
+active (earlier next event): mean 0.002 median 0.000 p90 0.000 share > 0 0.017
+run 1 share (in reach at all, strike V): mean 0.909 median 0.933 p90 1.000 share > 0 0.999
+run 2 share (disturbed): mean 0.009 median 0.000 p90 0.000 share > 0 0.017
+V now / V at the strike: mean 0.475 median 0.435 p90 0.774 share > 0 1.000
+commits 4170

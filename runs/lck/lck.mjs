@@ -83,6 +83,25 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
         }
         return { t: tBest, items };
     }
+    // run 2: the table's energy now (each ball at its own clock), a ball's exact travel to a time within its own law,
+    // and rule 2's flood of disturbed regions (plans/lck-plan.md, run 2)
+    const energy = () => { let e = 0; for (const b of B) if (!b.sunk) e += 0.5 * b.m * (b.vx * b.vx + b.vz * b.vz + b.vy * b.vy) + 0.2 * b.m * b.r * b.r * (b.wx * b.wx + b.wy * b.wy + b.wz * b.wz); return e; };
+    const trav = (j, t) => { const m = M[j]; if (!moving(m)) return 0; const dt = Math.max(0, Math.min(t, T[j] + m.T) - T[j]); return Math.hypot(B[j].vx, B[j].vz) * dt + 0.5 * Math.hypot(m.ax, m.az) * dt * dt; };
+    let Vnow = V, Erise = 0, Elast = energy();
+    function flood(c) {   // the disturbed balls for candidate c, or null when a participant's exact path meets one
+        const tau = c.tau, rho = new Array(n).fill(0), dist = new Array(n).fill(false); let tmin = Infinity;
+        for (let k = 0; k < n; k++) { if (B[k].sunk || c.C.includes(k)) continue;
+            if (N[k].t < tau - TOL) { dist[k] = true; tmin = Math.min(tmin, N[k].t); rho[k] = B[k].r + trav(k, N[k].t) + Vnow * (tau - N[k].t); }
+            else rho[k] = B[k].r + trav(k, tau); }
+        const gap = (a, b) => Math.hypot(B[a].x - B[b].x, B[a].z - B[b].z) - rho[a] - rho[b] <= 1e-9 * R;
+        let grew = true;
+        while (grew) { grew = false;
+            for (let j = 0; j < n; j++) { if (B[j].sunk || dist[j] || c.C.includes(j)) continue;
+                for (let k = 0; k < n; k++) if (dist[k] && gap(j, k)) { dist[j] = true; rho[j] += Vnow * (tau - tmin); grew = true; break; } } }
+        for (const i of c.C) { rho[i] = B[i].r + trav(i, tau); for (let k = 0; k < n; k++) if (dist[k] && gap(i, k)) return null; }
+        let d = 0, o = 0; for (let k = 0; k < n; k++) if (!B[k].sunk && !c.C.includes(k)) { o++; if (dist[k]) d++; }
+        return o ? d / o : 0;
+    }
     const reachOf = (i, k, tau) => { const d = Math.hypot(B[i].x - B[k].x, B[i].z - B[k].z); return d <= B[i].r + B[k].r + V * (tau - T[i]) + V * (tau - T[k]) + 1e-9 * R; };
     let N = B.map((_, i) => nextOf(i)), lastKey = '', repeats = 0;
     while (commits < 200000) {
@@ -100,16 +119,35 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
             cands.push({ tau, C: [...C] });
         }
         if (!cands.length) break;
+        if (opts.group) {   // run 2, change 1: candidates at one instant whose participants touch are one event
+            const pos = (i, t) => { const c = at(i, Math.max(t, T[i])); return [c.x, c.z]; };
+            let merged = true;
+            while (merged) { merged = false;
+                outer: for (let a = 0; a < cands.length; a++) for (let b = a + 1; b < cands.length; b++) {
+                    if (Math.abs(cands[a].tau - cands[b].tau) > TOL) continue;
+                    const t = Math.max(cands[a].tau, cands[b].tau);
+                    for (const i of cands[a].C) for (const j of cands[b].C) { const p = pos(i, t), q = pos(j, t);
+                        if (Math.hypot(p[0] - q[0], p[1] - q[1]) - B[i].r - B[j].r <= 1e-9 * R) {
+                            cands[a] = { tau: Math.min(cands[a].tau, cands[b].tau), C: [...cands[a].C, ...cands[b].C].sort((x, y) => x - y) };
+                            cands.splice(b, 1); merged = true; break outer; } } } }
+        }
+        if (opts.rule2) { const e = energy(); if (e > Elast * (1 + 1e-12)) Erise = Math.max(Erise, e / Elast - 1); Elast = e; Vnow = Math.sqrt(2 * e / mMin); }
         let pick;
         if (opts.naive) pick = cands[Math.floor(rnd() * cands.length)];
         else {
             // committable: every other ball with an earlier next event is out of reach of every participant
+            if (opts.rule2) {
+                const ok2 = []; for (const c of cands) { const f = flood(c); if (f !== null) ok2.push({ c, f }); }
+                if (!ok2.length) throw new Error('nothing committable');
+                const p2 = ok2[Math.floor(rnd() * ok2.length)]; pick = p2.c; share.push(p2.f);
+            } else {
             const ok = cands.filter(c => { for (let k = 0; k < n; k++) { if (B[k].sunk || c.C.includes(k) || !(N[k].t < c.tau - TOL)) continue; if (c.C.some(i => reachOf(i, k, c.tau))) return false; } return true; });
             if (!ok.length) throw new Error('nothing committable');
             pick = ok[Math.floor(rnd() * ok.length)];
             let others = 0, inReach = 0;
             for (let k = 0; k < n; k++) { if (B[k].sunk || pick.C.includes(k)) continue; others++; if (pick.C.some(i => reachOf(i, k, pick.tau))) inReach++; }
             if (others) share.push(inReach / others);
+            }
         }
         const tau = pick.tau, C = pick.C; now = tau; commits++;
         // a guard (after runs 1 and 1b): one event come back a thousand times at one moment ends the shot as stuck, reported
@@ -139,7 +177,7 @@ function simulateLocal(B0, ang, power, w, vy, opts = {}) {
     let overlap = 0;
     for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) { if (B[i].sunk || B[j].sunk) continue; const d = Math.hypot(B[i].x - B[j].x, B[i].z - B[j].z); overlap = Math.max(overlap, (B[i].r + B[j].r - d) / R); }
     contacts.sort((a, b) => a.t - b.t); sunk.sort((a, b) => a.t - b.t);
-    return { final: B, contacts, sunk, cushions, commits, violations, overlap, share, V };
+    return { final: B, contacts, sunk, cushions, commits, violations, overlap, share, V, Erise };
 }`;
 const EXPOSE = '\n;this.E = { simulate, simulateLocal, refShots, LAYOUTS, strikeOf, setTop, D, MU_TIP, R: () => R, G: () => G, LX: () => LX };';
 const ctx = vm.createContext({ Math, Float32Array, console });
@@ -153,7 +191,10 @@ const S = E.refShots().map(s => ({ id: s.id, B: s.B, st: s.st }));
     S.push({ id: 'break' + k, B, st: E.strikeOf(deg * E.D, fx, fy, pw, E.MU_TIP, 0) }); } }
 const cp = B => B.map(b => ({ ...b }));
 const glob = (sh, d = 0) => E.simulate(cp(sh.B), sh.st.dir * (1 + d), sh.st.speed, sh.st.w, sh.st.vy);
-const loc = (sh, o) => E.simulateLocal(cp(sh.B), sh.st.dir, sh.st.speed, sh.st.w, sh.st.vy, o);
+const CFG = { run1: {}, group: { group: true }, both: { group: true, rule2: true } }[process.argv[2] || 'run1'];
+const OUT = process.argv[2] ? 'runs/lck/lck2-' + process.argv[2] + '.json' : 'runs/lck/lck-out.json';
+const ONLY = process.argv[3];
+const loc = (sh, o) => E.simulateLocal(cp(sh.B), sh.st.dir, sh.st.speed, sh.st.w, sh.st.vy, { ...CFG, ...o });
 const pots = r => JSON.stringify(r.sunk.slice().sort((a, b) => a.t - b.t).map(s => [s.n, s.pocket]));
 const diff = (a, b) => { let w = 0; for (let i = 0; i < a.final.length; i++) { const p = a.final[i], q = b.final[i];
     if (p.sunk !== q.sunk) { w = Math.max(w, 1); continue; } if (!p.sunk) w = Math.max(w, Math.abs(p.x - q.x) / E.LX(), Math.abs(p.z - q.z) / E.LX()); } return w; };
@@ -163,6 +204,7 @@ const median = a => { const s = a.slice().sort((x, y) => x - y); return s.length
 
 const rows = [], out = { shots: [] };
 for (const sh of S) {
+    if (ONLY && sh.id !== ONLY) continue;
     const t0 = performance.now(); console.error('start', sh.id);
     const g = glob(sh); if (g.airTicks > 0) { rows.push(`${sh.id}: left out (air ticks ${g.airTicks})`); continue; }
     const p = glob(sh, 2 ** -50), runs = [1, 2, 3, 4, 5].map(seed => loc(sh, { seed }));
@@ -172,7 +214,7 @@ for (const sh of S) {
     const o = { id: sh.id, potsG: pots(g), potsP: pots(p), potsL: pots(l), potsN: naive.air ? null : pots(naive),
         dP: diff(g, p), dL: diff(g, l), dN: naive.air ? null : diff(g, naive), seedsBitSame: runs.every(r => bits(r, l)),
         commits: l.commits, events: g.events, violationsL: l.violations, violationsN: naive.violations ?? null, overlapN: naive.overlap ?? null,
-        shareMedian: median(l.share), shares: l.share };
+        shareMedian: median(l.share), shares: l.share, Erise: Math.max(...runs.map(r => r.Erise || 0)), overlapL: l.overlap };
     out.shots.push(o);
     console.error(`${sh.id} ${(performance.now() - t0) | 0} ms`); rows.push(`${sh.id}: pots G ${o.potsG} P ${o.potsP === o.potsG ? '=' : o.potsP} L ${o.potsL === o.potsG ? '=' : o.potsL} naive ${o.potsN === o.potsG ? '=' : o.potsN}; dP ${o.dP.toExponential(1)} dL ${o.dL.toExponential(1)} dN ${o.dN?.toExponential(1)}; seeds same ${o.seedsBitSame}; commits ${o.commits} (global events ${o.events}); viol L ${o.violationsL} N ${o.violationsN} overlapN ${o.overlapN?.toExponential(1)}; share med ${o.shareMedian.toFixed(3)}`);
 }
@@ -187,13 +229,14 @@ const r0 = E.R(), g0 = E.G(); let l5 = [];
 for (const sh of S) {
     if (!K.find(o => o.id === sh.id)) continue;
     const a = loc(sh, { seed: 1 }); E.setTop(r0 * 4, g0);
-    const b = E.simulateLocal(sh.B.map(x => ({ ...x, x: x.x * 4, z: x.z * 4, r: x.r * 4 })), sh.st.dir, sh.st.speed * 2, sh.st.w.map(x => x / 2), sh.st.vy * 2, { seed: 1 });
+    const b = E.simulateLocal(sh.B.map(x => ({ ...x, x: x.x * 4, z: x.z * 4, r: x.r * 4 })), sh.st.dir, sh.st.speed * 2, sh.st.w.map(x => x / 2), sh.st.vy * 2, { ...CFG, seed: 1 });
     E.setTop(r0, g0);
     const same = pots(a) === pots(b) && a.final.every((p, i) => { const q = b.final[i]; return p.sunk === q.sunk && (p.sunk || (p.x === q.x / 4 && p.z === q.z / 4)); });
     l5.push({ id: sh.id, same });
 }
+out.L6 = { violations: K.reduce((a, o) => a + o.violationsL, 0), maxOverlap: Math.max(...K.map(o => o.overlapL)), maxErise: Math.max(...K.map(o => o.Erise)) };
 out.L5 = { same: l5.filter(x => x.same).length, of: l5.length, differ: l5.filter(x => !x.same).map(x => x.id) };
 for (const o of K) delete o.shares;
-const summary = ['L1 ' + JSON.stringify(out.L1), 'L2 ' + JSON.stringify(out.L2), 'L3 ' + JSON.stringify(out.L3), 'L4 ' + JSON.stringify(out.L4), 'L5 ' + JSON.stringify(out.L5)];
+const summary = ['L1 ' + JSON.stringify(out.L1), 'L2 ' + JSON.stringify(out.L2), 'L3 ' + JSON.stringify(out.L3), 'L4 ' + JSON.stringify(out.L4), 'L5 ' + JSON.stringify(out.L5), 'L6 ' + JSON.stringify(out.L6)];
 console.log(rows.join('\n') + '\n\n' + summary.join('\n'));
-writeFileSync('runs/lck/lck-out.json', JSON.stringify(out, null, 1));
+writeFileSync(OUT, JSON.stringify(out, null, 1));
