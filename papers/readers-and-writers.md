@@ -87,7 +87,7 @@ meets, and a read's writes are among what a take sums. The evidence below is sor
 - *Exact, for the take–write cycle (RWC has no read in it):* gravity as the cycle (RWC, §7): each body takes the pull at its place from the others' current writes (a
   take, not a read, R1435) and writes a step; every finite cycle keeps momentum and angular momentum exactly, its energy in a band and its orbit's
   precession shrinking as the step squared, Newton's closed ellipse the limit. One oscillator's cycle is an exact
-  rational turn, cos φ = 1 − (ωh)²/2. Read-then-write and write-then-read are one cycle seen a read apart, so no first
+  rational turn, cos φ = 1 − (ωh)²/2. Take-then-write and write-then-take are one cycle begun half a cycle apart, so no first
   term is observable inside it. Classical as mathematics (Hamiltonian splitting; Ruth 1983); the sorting is ours. The
   clean kick and drift is the separable case, a pull that depends only on places; a force that depends on velocity (a
   magnetic one) or relativistic gravity needs other splittings (Boris's for the first), so RWC shows the cycle for
@@ -104,8 +104,8 @@ meets, and a read's writes are among what a take sums. The evidence below is sor
     kick is one equal and opposite impulse. A pair's two bodies still share that pair's tick, so this is no global N-body
     clock, not independent clocks for each body. With T₈ the figure-eight orbit's period, its energy ran away at steps of T₈/500 and T₈/1000 and stayed in a
     first-order band from T₈/2000. The time each impulse is taken in is still common.
-- *Expected, untested:* that natural processes sort the same way, their continuous dynamics reads and their discrete
-  results writes (R1062).
+- *Expected, untested:* that natural processes sort the same way, their continuous dynamics a take (a read where there is a
+  face, R1435) and their discrete results writes (R1062).
 
 **What it would take to fail.** The hypothesis predicts no new physics (R1229). Its one handle on data is a bound: if the
 world steps, a finite tick leaves its own leftover (in RWC a precession per orbit in the step squared); that limits a
@@ -497,7 +497,7 @@ read: the distance they give, in the step between them, is a continuous ratio of
 
 *A write is discrete and moved by scaling.* It is a bounded thing with a size: a stone, a stride, a mark on a wall, a
 metre bar. An amount put down in a unit, so many metres, is not a write but bookkeeping about writes (the thing measured,
-the unit's bearer): a number of units that scaling the world changes (D4). A write is over once it is made, and it is used only by being read (§7). Reading is continuous, and what
+the unit's bearer): a number of units that scaling the world changes (D4). A write is over once it is made, and it is used only by being read or taken (§7). Reading is continuous, and what
 is read is discrete.
 
 *Whose writes.* A write belongs to whoever made it. The painting, everything there is to read, never stops being painted,
@@ -508,8 +508,8 @@ place (a take, R1435; a read only where it has a face) and from that writes its 
 carries its own state). A stone's size is the stone's write. There is no write without a read or a take first (R1317, R1435, reversing R1088's "a write needs no
 read"): the stone's state is what its take of its surroundings wrote. Things without life take in too, but differently: they turn no look, aim at nothing and keep
 nothing (a take, R1435). How is open; one reading, untested, is the inverse square's form, each source's share of the thing's sky times
-that source's amount (§1, "A flight, many writes"). So it goes on without end: a read reads the writes of
-another, which were written from that one's read of yet another's writes. No one holds the whole; each holds its own
+that source's amount (§1, "A flight, many writes"). So it goes on without end: a read or a take meets the writes of
+another, which were written from that one's read or take of yet another's writes. No one holds the whole; each holds its own
 writes and reads the rest. That a thing reads means only that what reaches it from its own standpoint arrives as
 directions and slopes with no scale; it says nothing of awareness. It is shown where it has been built (pool played from
 inside each ball, POL: each ball reads the others' directions and writes its own contact at h + v = 1 in its own size,
@@ -707,8 +707,9 @@ R1229); what changes is what each form needs. Rows where nothing reduces are kep
 | two lines apart | the bound a function of every parameter and the channels' laying | one distance, cosh d = 1 + |z₁ − z₂|²/(2γ₁γ₂), with counted noise (SEP, R1281) | the width ratio under even channels: the number line's chart |
 | turns in a program | float sines and cosines, drifting (2.9·10⁻¹³ at 10⁵) | rational half-slopes, exact return (ALG, TWK) | digits growing with the turns |
 | the thin lens | 1/u + 1/v = 1/f, lengths in a unit | from the focal points, Newton's x·x′ = f² is s·(1/s) = 1, m = −1/s, the corner u = v = 2f; from the lens, f/u + f/v = 1 is h + v = 1, pool's contact (BLS) | f, the unit the readings are told against |
-| Brewster | tan θ_B = n, through angles and Fresnel's functions of them | r_p = 0 exactly when the incident and refracted slopes multiply to 1; the amplitude r_s = (1 − n²)/(1 + n²) = h² − v² of [1 : n] = Re w(n) (BLS) | a general refraction: the slope t₁/√(n² + (n² − 1)t₁²) is rational only where the root is |
+| Brewster | tan θ_B = n, through angles and Fresnel's functions of them | r_p = 0 exactly when the incident and refracted slopes multiply to 1; the amplitude r_s = (1 − n²)/(1 + n²) = h² − v² of [1 : n] = Re w(n) (BLS) | a general refraction: the refracted slope t₁/√(n² + (n² − 1)t₁²), t₁ the incident one, is rational only where the root is |
 | the Smith chart | Γ = (Z − Z₀)/(Z + Z₀), a line rotating Γ by 2βℓ | the Cayley map of w(s): a line is tangent addition on the reactance, a quarter-wave the exchange z ↦ 1/z, Γ ↦ −Γ (BLS) | Z₀, the unit carried in |
+| turns of space | rotation matrices, Euler angles or quaternions, through cos and sin | half-slope vectors g = n̂·tan(θ/2) composed by (g₁ + g₂ + g₂ × g₁)/(1 − g₁·g₂), rational; the order is the one term g₂ × g₁ (RGC) | the half turn, held only by the double cover |
 | **nothing reduces** | the Gaussian (e and π both its content); Kepler's time to a point; the circle's area; Basel's π²/6; generic chaos | a pair's direction only (the Cauchy, R816); the orbit's shape rational, its time not (ORB); no constant-stretch chart (CXB) | the completion is the result |
 
 **Exact** where each row's run says so; the rows and the sorting **a reading**. The pattern the table shows: what the
@@ -2179,7 +2180,7 @@ is what write geometry holds (the second is R1041's). The DHV is neither stage: 
 synthesis (R1239); write geometry comes before them (R1240, R1286; the table in "Gravity, two").
 
 *A face, and the record* (R1316). A read has a face: one standpoint, one hemisphere in front, now (R1039, R651). The world keeps what a read
-took only by writing it: a body pulled moves, a stone struck is cratered, a leaf turned to the light grows, each a change
+or a take met only by writing it: a body pulled moves (a take written, R1435), a stone struck is cratered, a leaf turned to the light grows, each a change
 of state with a size, met by every later read (R1174). Once made a write is past (R644): it has lost the face it was read
 with, and no later read can tell from it which standpoint read or which way it faced. But writes are what reads stand
 on and take in: a body is the standpoint a read is taken from, and the writes about it are its paint. So the cycle runs
@@ -2198,15 +2199,16 @@ written, so orbits with no look anywhere (R1313) are takes written, not writes w
 
 *Gravity as take, write, take, write, at the limit* (R1318, R1435). Each body takes the pull at its place
 from the others' current writes (RWC's plan calls it a read) and changes only its velocity, along the lines to its sources; then it writes, putting
-itself down a step on its own velocity; and reads again. RWC (`plans/rwc-plan.md`, runs 1–2, exact and in float64) made it
+itself down a step on its own velocity; and takes again. RWC (`plans/rwc-plan.md`, runs 1–2, exact and in float64; runs 3–4,
+late takes and a clock per pair, in the central hypothesis) made it
 rigorous; it is classical, Hamiltonian splitting, the way a symplectic integrator steps an orbit. Each finite cycle is a law
-of its own: at every step size it keeps momentum and angular momentum exactly, because the reads are equal and opposite
+of its own: at every step size it keeps momentum and angular momentum exactly, because the takes are equal and opposite
 along the lines between bodies and each write moves a body along its own velocity. What no finite cycle keeps is what the
 limit adds: the energy wanders in a band (never drifting over 10⁴ orbits, shrinking as the step squared), and the orbit
 closes turned, a precession per orbit in the step squared. Newton's closed ellipse at fixed energy is the cycle's limit,
 the completed account (R807, R1239), as e^(iπ) = −1 is the limit of (1 + iπ/n)ⁿ (R900). For one oscillator the finite
-cycle is an exact turn with cos φ = 1 − (ωh)²/2, a fraction, no trigonometry, the limit's angle ωh the DHV's. Read-then-
-write and write-then-read are one cycle seen a read apart (exactly), so inside the cycle no first term can be observed;
+cycle is an exact turn with cos φ = 1 − (ωh)²/2, a fraction, no trigonometry, the limit's angle ωh the DHV's. Take-then-
+write and write-then-take are one cycle begun half a cycle apart (exactly), so inside the cycle no first term can be observed;
 and the cycle passes the scale test (lengths × k, masses × k³, velocities × k). The pull is the cycle's take half, not a
 look (R1183, R1435). Not shown: that the world steps; a finite tick would leave its
 own precession in the step squared, which bounds a tick and finds none.
@@ -2359,7 +2361,7 @@ use of it at all. This table is the one place the three are set apart; elsewhere
 | What it weighs | nothing: a law of directions | the column along each direction, an amount | the whole, in amounts |
 | How the halves join | they add, front and behind together all there is | opposites subtract, u against −u (nothing inside a shell) | facings joined into the closed turn (π its total) |
 | Its statistic | order: a median at the corner, no mean | a first moment: a sum, with a mean | the mean (R1439) |
-| Its symmetry | the exchange s ↔ 1/s, fixed at the corner | opposite directions u ↔ −u, fixed nowhere | none: no facing, so no exchange to keep |
+| Its symmetry | the exchange s ↔ 1/s, fixed at the corner | opposite directions u ↔ −u, fixed nowhere | every turn of space alike: no facing, so no direction or exchange singled out |
 | Total | one facing's (Ω), a share | every facing's, the whole sphere | the whole, completed (π and e its completions, R909) |
 | Scaling | unmoved | moved: the pull × k as lengths × k | moved: its amounts in a unit |
 | Who holds it | a standpoint | the matter at a place, held by no one (R950) | no one: a synthesis of reads (R1239) |
@@ -2433,15 +2435,12 @@ Holtsmark's law of random pulls (Holtsmark 1919; Chandrasekhar 1943), the place 
 is a law of amounts, wholly the write's side, and index 3/2, not the turn's (R1203). The sorting is the stage's, the
 results the same (R1229).
 
-*Fingers reading fingers reading the payload* (R1238). The run has three layers: the reader's fingers (the read's heat, one hemisphere, no amount), the plane's
-fingers (gravity's take at each painted place, both hemispheres, each finger weighing its column; a take, R1435) and the payload (the matter). Stacked, the fingers are one set of fingers: two layers at heights a and h compose
-exactly to one at a + h, a third adds c, and any number make one, the heights summed. So only the total reaches the
-reading: a plane at 1 over matter at 2 reads as a plane at 2 over matter at 1, and no reader can count the layers between
-it and the payload or say how the reach was shared among them (the inverse problem's non-uniqueness in this form). Every
-layer passes on directions; the amount enters once, where the last fingers meet the matter (R1197). Two limits, both
-from the run: a read passed through a take comes out a sum, its median lost (59%); and every layer must have nothing on
-its own side, or what is there is folded into its mirror. Classical: the Poisson semigroup and the relay of standpoints
-(SUM), one of them the matter's.
+*Fingers reading fingers reading the payload* (R1238). The same run read as layers: the reader's fingers (the read's
+heat, one hemisphere, no amount), the plane's (gravity's take at each painted place, each finger weighing its column) and
+the payload. Stacked, they are one set of fingers, the heights summed, so only the total reaches the reading: a plane at
+1 over matter at 2 reads as a plane at 2 over matter at 1, and no reader can count the layers or say how the reach was
+shared among them (the inverse problem's non-uniqueness in this form). Every layer passes on directions; the amount
+enters once, where the last fingers meet the matter (R1197). The limits are CRC's above.
 
 **Gravity, three: one curve, the joins with no π, and the fine read.** What one curve gives, how a pull is summed with no
 π, and when a read sees writes as pieces.
@@ -2526,8 +2525,7 @@ independently known depth, where the parting at 0.6 stations a mass and the reso
 Discreteness is an actor only for a read fine
 enough to see it, as a read past a thumb cannot tell its writes from a continuum (CDW). For a body (GSH run 3): 27 masses
 and an octahedron round 18 of them, every mass's join ending all, none or half by where it sits and the flux counting
-the 18; a body adds nothing new. And GAR's "hyperbolically nearest" mass, which sets the read's slowest decay, is the
-farthest (max tanh(D/2)), corrected; no number changed.
+the 18; a body adds nothing new.
 
 *Writes the read takes for a continuum* (R1268–R1270; CDW, `plans/cdw-plan.md`,
 `runs/cdw/`; on a line, `gravity-ring.html`'s row). The read's heat laid over writes at the whole numbers sums exactly
@@ -2744,7 +2742,8 @@ I + 2(G + G²)/(1 + g·g), G = [g]×: rational, with no angle, no root and no tr
 - That term, g₂ × g₁, is the whole of the order: the two orders differ by exactly 2(g₂ × g₁)/(1 − g₁·g₂).
 - A small loop at ε comes back turned by the half-slope 2ε²(g₂ × g₁): holonomy, read in this chart.
 - Two quarter turns give (1, 1, −1) and (1, 1, 1), each a 120° turn, ending 120° apart.
-- The chart's horizon is the half turn, g₁·g₂ = 1, which no finite g reaches. Holding it needs the double cover (unit
+- The chart's horizon is the half turn: one turn's g = n̂·tan(θ/2) grows without bound as θ → π, and two finite turns
+  compose to a half turn exactly when g₁·g₂ = 1, where the denominator vanishes. Holding it needs the double cover (unit
   quaternions), the completed account.
 
 Classical in every part (Cayley 1846); the sorting is ours.
