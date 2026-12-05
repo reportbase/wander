@@ -1,0 +1,38 @@
+== The thin lens ==
+L1 Newton x·x′ = f², s′ = 1/s, m = −1/s = −s′: 497/497 (u = f set aside)
+L2 scaled by k: s, s′, m unchanged, v moved by k: 497/497
+L3 critical points of 2 + s + 1/s: [1]; separation identity and ≥ 4f and s↔1/s: 500/500; u = 2f gives v = 2f, m = −1: True
+L4 lens, gap each trace 2; cell trace 2 − d/f, det 1, kind by d vs 4f: 500/500  {'elliptic': 390, 'parabolic': 12, 'hyperbolic': 98}
+L5 d = 2f: cell² = −I exactly: 500/500; cos of the turn per cell = 1 − d/(2f), rational: 500/500
+
+== Brewster ==
+B1 r_p slope form minus angle form, simplified: 0; numeric agreement at 50 digits: 200/200; zeros in T2: [1/T1, T1]
+B2 t1 = n, t2 = 1/n satisfies Snell exactly and reflected ⟂ refracted: 478/478 (n = 1 set aside)
+   solving Snell with t1·t2 = 1 symbolically: [{t1: n, t2: 1/n}]
+B3 sin(a−b)/sin(a+b) − (ta − tb)/(ta + tb): 0; r_s at Brewster: (1 - n**2)/(n**2 + 1); R_s: (n - 1)**2*(n + 1)**2/(n**2 + 1)**2
+B4 other side: Brewster slope 1/n (n·(1/n) = 1, complementary); R(n) = R(1/n) = tanh²(½ ln n); T = 4n/(1+n)²: 500/500
+B5 rational refracted slope from a random rational (n, t1): 5/329 = 0.0152; at Brewster always: True
+
+== The Smith chart ==
+S1 Γ(1) = 0, Γ(0) = −1, Γ(∞) = +1: True; reactance on |Γ| = 1 with Γ(ix) = −1/w(x): 500/500
+S2 reactance x ↦ (x + t)/(1 − xt): 498; Γ′ = Γ·w(t)⁻¹ for any load: 498; two lines = one of slope t ⊕ t′: 496 (of ~500)
+S3 quarter-wave z ↦ 1/z, Γ ↦ −Γ, twice back to z: 500/500; z = 1 fixed: True
+S4 Z, Z0 scaled together leave z, Γ; Z alone moves them: 500/500
+S5 1 − |Γ|² = 4r/(1+r)², unchanged by r ↦ 1/r, SWR max(r, 1/r), with reactance 4r/((1+r)² + x²): 500/500
+
+== Verdicts ==
+L1: not killed
+L2: not killed
+L3: not killed
+L4: not killed
+L5: not killed
+B1: not killed
+B2: not killed
+B3: not killed
+B4: not killed
+B5: not killed
+S1: not killed
+S2: not killed
+S3: not killed
+S4: not killed
+S5: not killed
