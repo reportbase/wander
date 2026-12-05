@@ -46,7 +46,7 @@ all in the crowd path:
 3. **Holes asked only near an edge.** A crowd's ball farther inside the cushions' box than every hole's radius asks no
    hole.
 
-`eventsFit` no longer turns crowds away.
+(`eventsFit` let crowds in for this run.)
 
 | balls | tick | events (run 2) | events by count | contacts |
 | ---: | ---: | ---: | ---: | ---: |
@@ -64,3 +64,14 @@ does (it is chaotic).
 
 **Not done.** Copying the engine into games, and baking games' crowd boards again (`tools/bake-pool.mjs`). Those wait
 until this is merged.
+
+## Decision (5 Dec 2026)
+Tom, after run 2: "Why events again?" Then, to keeping crowds on the tick: "Yes".
+
+Run 2's crowd path gave a crowd the tick's own rule (a pair met is not asked for a tick), at 5 times the tick's cost. The
+exactness events buy is in aimed single shots. In a scramble of 154 small balls nobody can see it, and the pots part
+anyway. So **`pool-engine.js` is back as on `main`**, and crowds play on the tick (`eventsFit` turns them away). Run 2's
+change is kept as a record in `runs/evc/run2-crowd-events.diff`. It applies to `main` as of this date.
+
+The rule stands: for crowds, shortcuts no nature allows are allowed, each named and keeping one top. The tick is already
+such a shortcut.

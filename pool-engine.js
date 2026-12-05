@@ -354,12 +354,12 @@ function own(B, h, onSink, onRail) {
    the next event is the least root ahead of: a slip ending, a ball stopping, two balls touching (h + v = 1, multiplied out, a
    quartic in t), a ball touching a rail or a facing (its centre's reach to the line, a quadratic, or to an end, a quartic), a
    jaw's nose and a pocket's hole (quartics). At an event the engine's own responses act (meet, han, the hole). A ball off the
-   cloth is stepped by the tick until all are back on it; a slope, a ball on a rail, a fixed ball or a TRAP plays by the
-   tick whole (eventsFit); a crowd plays by events since 5 Dec 2026 (EVC), with its pairs kept and one rule loosened (below). Every tolerance is of the top (lengths in R, times in √(R/G)), so the scale test still holds. No
+   cloth is stepped by the tick until all are back on it; a slope, a ball on a rail, a fixed ball, a TRAP or a crowd plays by the
+   tick whole (eventsFit). Every tolerance is of the top (lengths in R, times in √(R/G)), so the scale test still holds. No
    trigonometry but the first contact's recorded cut, as in simulate. ══ */
 let EVENTS = true;   // on by default since 5 Dec 2026 (Tom: "Flip it"); useEvents(false) for the fixed tick
 function useEvents(on) { EVENTS = !!on; }
-const eventsFit = B0 => !TRAP && !SLOPE[0] && !SLOPE[1] && B0.every(b => !b.rail && !b.fixed);
+const eventsFit = B0 => !TRAP && !SLOPE[0] && !SLOPE[1] && B0.length <= CROWD_N && B0.every(b => !b.rail && !b.fixed);
 const pev = (c, x) => { let s = 0; for (let i = c.length - 1; i >= 0; i--) s = s * x + c[i]; return s; };
 const pder = c => c.slice(1).map((v, i) => v * (i + 1));
 function rootsIn(c, a, b, tu) {   // the real roots of the polynomial c (lowest power first) in [a, b], by its turning points and halving
@@ -395,10 +395,6 @@ function advanceBall(b, m, dt, end) {
     if (m.ph === 'roll' || end) { b.wx = b.vz / b.r; b.wz = -b.vx / b.r; }
 }
 // the quartic |P + Q·t + A·t²|² − ρ², lowest power first
-// how far a ball can go in its present motion within H: a rolling ball slows along its own path, so v·H − ½a·H² (H no
-// longer than its stop); a sliding one's pull is not along its path, so v·H + ½a·H² at most
-const travel = (b, m, H) => { if (!(m.ph === 'slide' || m.ph === 'roll')) return 0; const v = Math.hypot(b.vx, b.vz), a = Math.hypot(m.ax, m.az), h = Math.min(H, m.T);
-    return m.ph === 'roll' ? v * h - 0.5 * a * h * h : v * h + 0.5 * a * h * h; };
 const quart = (P, Q, A, rho) => [P[0] * P[0] + P[1] * P[1] - rho * rho, 2 * (P[0] * Q[0] + P[1] * Q[1]), Q[0] * Q[0] + Q[1] * Q[1] + 2 * (P[0] * A[0] + P[1] * A[1]),
     2 * (Q[0] * A[0] + Q[1] * A[1]), A[0] * A[0] + A[1] * A[1]];
 function simulateEvents(B0, ang, power, w, vy) {
@@ -424,34 +420,16 @@ function simulateEvents(B0, ang, power, w, vy) {
     const fixLog = c0 => { for (let k = c0; k < contacts.length; k++) { const c = contacts[k]; if (!c.A) continue; c.va = [c.A.vx, c.A.vz]; c.vb = [c.Bb.vx, c.Bb.vz]; delete c.A; delete c.Bb; } };
     const onSink = (b, k) => sunk.push({ n: b.n, pocket: k, t });
     const onRail = b => { cushions.push({ n: b.n, t, w: Math.hypot(b.vx, b.vz) }); if (b.cue && !first) rails++; };
-    const ver = new Int32Array(n), cvi = new Int32Array(n * n).fill(-1), cvj = new Int32Array(n * n), cT = new Float64Array(n * n), cN = new Float64Array(n * n);
-    let holeGate = 0; for (const hl of HOLES) holeGate = Math.max(holeGate, hl.r);   // the holes lie past the cushions' box, so a ball further than every hole's radius inside it meets none
     while (t < tEnd && events < 200000) {
         const M = B.map(motionOf);
         if (M.some(m => m.ph === 'air')) {   // a ball off the cloth: the tick, on the frames' grid, until all are back on it
             while (nextF <= t + TOL && frames.length < 2701) { snapAt(B.map(() => ({ ph: 'still' })), 0); nextF += FRAME; }
             t += h; airTicks++; events++; own(B, h, onSink, onRail); const c0 = contacts.length; pairs(B, log); fixLog(c0);
-            for (let i = 0; i < n; i++) ver[i]++;
             continue;
         }
         let Tm = Infinity; for (const m of M) if (m.ph === 'slide' || m.ph === 'roll') Tm = Math.min(Tm, m.T);
         if (!isFinite(Tm)) break;
-        // A crowd (more than CROWD_N balls, Dec 5, EVC): every pair asked afresh at every event is 11,700 pairs for 154 balls
-        // over thousands of events. But a pair's meeting depends only on the two balls' motions, and a ball's motion changes
-        // only at its own events (a contact, a rail, a hole, its slip ending or its stop). So a crowd keeps, for each pair, the
-        // moment it next meets (in the shot's time), asked once over the stretch until either one's motion ends, and asked
-        // again only when one of the two has changed (`ver`, a count a ball). A pair farther apart than both can still go
-        // (`travel`) is not asked at all. The pairs are told over in the whole loop's order (i, then each j > i).
-        // A crowd is also let off one law of nature (Dec 5, Tom: "With lots of balls we need to loosen up the rules and allow
-        // optimizations that would not be possible on the natural world."): a pair that has just met is not asked again for
-        // one tick (`cN`, the tick's own substep, a ratio of the top), so two rolling balls pressed together, which in nature
-        // bounce ever more finely (11,000 contacts in one break, EVC), meet at most once a tick, and any overlap a tick leaves
-        // is settled then, as the tick settles it. And a crowd's ball farther inside the cushions' box than every hole's
-        // radius asks no hole. Below CROWD_N (every rack of the other games) none of this runs: their shots are unchanged to
-        // the bit (EVC: the fifteen reference shots and the scale test).
-        const crowd = n > CROWD_N, Hc = Infinity;
-        let tBest = Math.min(Tm, Hc), found = [];
-        const tr = crowd ? M.map((m, i) => travel(B[i], m, m.T)) : null;   // how far each can still go in its present motion
+        let tBest = Tm, found = [];
         const consider = (tt, e) => { if (tt < tBest - TOL) { tBest = tt; found = [e]; } else if (tt <= tBest + TOL) found.push(e); };
         for (let i = 0; i < n; i++) {
             const b = B[i], m = M[i]; if (b.sunk) continue;
@@ -459,26 +437,6 @@ function simulateEvents(B0, ang, power, w, vy) {
             for (let j = i + 1; j < n; j++) {
                 const c = B[j], mc = M[j]; if (c.sunk) continue;
                 if (!mv && !(mc.ph === 'slide' || mc.ph === 'roll')) continue;
-                if (crowd) {
-                    const k = i * n + j;
-                    if (!(cvi[k] === ver[i] && cvj[k] === ver[j])) {
-                        let r0 = Infinity;
-                        const ex = c.x - b.x, ez = c.z - b.z, rr = b.r + c.r, lim = rr + tr[i] + tr[j] + 1e-9 * R;
-                        if (ex * ex + ez * ez <= lim * lim) {   // else farther apart than both can go before either one's motion ends
-                        const H = Math.min(mv ? m.T : Infinity, mc.ph === 'slide' || mc.ph === 'roll' ? mc.T : Infinity);   // until either one's motion ends
-                        const P = [ex, ez], Q = [c.vx - b.vx, c.vz - b.vz], A2 = [(mc.ax - m.ax) / 2, (mc.az - m.az) / 2];
-                        const lo = Math.max(0, cN[k] - t);   // a pair that has just met is not asked again until a tick has passed
-                        if (lo < H && !(Math.hypot(P[0], P[1]) - rr > Math.hypot(Q[0], Q[1]) * H + Math.hypot(A2[0], A2[1]) * H * H + 1e-9 * R)) {
-                            const poly = quart(P, Q, A2, rr), dp = pder(poly);
-                            if (pev(poly, lo) <= 1e-12 * rr * rr) { if (pev(dp, lo) < 0) r0 = lo; }   // touching or overlapping, closing: now
-                            else for (const r of rootsIn(poly, lo, H, TU)) if (pev(dp, r) < 0) { r0 = r; break; }
-                        }
-                        }
-                        cvi[k] = ver[i]; cvj[k] = ver[j]; cT[k] = t + r0;
-                    }
-                    if (cT[k] - t <= tBest + TOL) consider(Math.max(0, cT[k] - t), { k: 'ball', i, j });
-                    continue;
-                }
                 const P = [c.x - b.x, c.z - b.z], Q = [c.vx - b.vx, c.vz - b.vz], A2 = [(mc.ax - m.ax) / 2, (mc.az - m.az) / 2], rr = b.r + c.r, tm = Math.min(tBest + TOL, Tm);
                 if (Math.hypot(P[0], P[1]) - rr > Math.hypot(Q[0], Q[1]) * tm + Math.hypot(A2[0], A2[1]) * tm * tm + 1e-9 * R) continue;
                 const poly = quart(P, Q, A2, rr);
@@ -486,7 +444,7 @@ function simulateEvents(B0, ang, power, w, vy) {
                 for (const r of rootsIn(poly, 0, tm, TU)) if (pev(pder(poly), r) < 0) { consider(r, { k: 'ball', i, j }); break; }
             }
             if (!mv) continue;
-            const tm = Math.min(tBest + TOL, Tm, Hc), reach = Math.hypot(b.vx, b.vz) * tm + Math.hypot(Ab[0], Ab[1]) * tm * tm;
+            const tm = Math.min(tBest + TOL, Tm), reach = Math.hypot(b.vx, b.vz) * tm + Math.hypot(Ab[0], Ab[1]) * tm * tm;
             const X = [b.x, b.z], V = [b.vx, b.vz];
             if (!(Math.abs(b.x) < CUSH_BOX[0] - b.r - reach && Math.abs(b.z) < CUSH_BOX[1] - b.r - reach)) {
                 for (let k = 0; k < RAIL_SEGS.length; k++) {   // a rail or a facing: its line within the segment, then its two ends
@@ -516,7 +474,6 @@ function simulateEvents(B0, ang, power, w, vy) {
             // holes reach into the box, 0.10 of a hole's radius for a full ball and 0.47 for a half-size one, so a ball inside
             // the box could cross a hole's edge unasked; the tick asks the holes before its box test and never had the gap).
             // Each hole costs one distance against the reach, the quartic only for a hole within it.
-            if (crowd && Math.abs(b.x) < CUSH_BOX[0] - holeGate - reach && Math.abs(b.z) < CUSH_BOX[1] - holeGate - reach) continue;   // a crowd's ball far from every edge asks no hole
             for (let k = 0; k < HOLES.length; k++) {
                 const hl = HOLES[k], P = [X[0] - hl.c[0], X[1] - hl.c[1]];
                 if (Math.hypot(P[0], P[1]) - hl.r > reach + 1e-9 * R) continue;
@@ -527,10 +484,9 @@ function simulateEvents(B0, ang, power, w, vy) {
         }
         const dt = Math.min(tBest, tEnd - t);
         while (nextF <= t + dt && frames.length < 2701) { snapAt(M, nextF - t); nextF += FRAME; }
-        B.forEach((b, i) => { const end = (M[i].ph === 'slide' || M[i].ph === 'roll') && Math.abs(M[i].T - dt) <= TOL; advanceBall(b, M[i], dt, end); if (end) ver[i]++; });
+        B.forEach((b, i) => advanceBall(b, M[i], dt, (M[i].ph === 'slide' || M[i].ph === 'roll') && Math.abs(M[i].T - dt) <= TOL));
         t += dt; events++;
         if (!found.length) continue;   // a slip ended or a ball stopped
-        for (const e of found) { ver[e.i]++; if (e.k === 'ball') { ver[e.j]++; if (n > CROWD_N) cN[e.i * n + e.j] = t + h; } }
         for (const e of found) if (e.k === 'hole') { const b = B[e.i]; if (b.sunk) continue; b.sunk = true; b.vx = b.vz = b.wx = b.wy = b.wz = 0; onSink(b, HOLES[e.h].name); }
         const c0 = contacts.length;
         for (const e of found) if (e.k === 'ball') meet(B[e.i], B[e.j], log, true);

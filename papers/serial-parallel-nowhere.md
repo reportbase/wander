@@ -7686,6 +7686,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   breaks take 0.3, 1.4 and 2.6 s at 46, 92 and 154 balls, about 5 times the tick. Below `CROWD_N` nothing changes to the
   bit (the reference shots and the scale test). Crowd breaks end at rest with no overlap and keep one top. **For crowds,
   shortcuts no nature allows are allowed; name each and keep one top.**
+- **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
+  tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
+  `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
 - **R1475** (5 Dec 2026; Tom: "What's next for events.  Is it helping or thesis?", then "Yes"): LCK run 3, predictions
   first. A constant cap (twice the strongest strike's speed, carried in like light's speed) in place of rule 2's bound from
   the table's total energy: M1 not killed (33 of 33 shots, pots and five orders bit for bit, no violation), and post hoc the

@@ -981,7 +981,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   Run 2 (R1481; Tom: "With lots of balls we need to loosen up the rules and allow optimizations that would not be possible on
   the natural world."): crowds play by events (`eventsFit` admits them), pairs kept, a pair just met not asked again for a tick,
   holes asked only near an edge: 2.6 s at 154 balls (5× the tick), below CROWD_N bit for bit. **For crowds, name each shortcut no
-  nature allows and keep one top.** Games not yet copied.
+  nature allows and keep one top.** R1482 (Tom: "Why events again?", "Yes"): crowds stay on the tick, the engine back as on `main`,
+  run 2 kept as `runs/evc/run2-crowd-events.diff`.
   MMT run 1 (`runs/mmt/mmt.py <1|2|3|4>`, 5 Dec; SPN R1478; Tom: "1"): cases 1, 3 not killed (the running mean flat on a
   Cauchy ratio, the median at N^(−½); a mean-absolute AGC unsettled under a Cauchy amplitude, the log detector settling);
   case 1's EMA clause false in substance (scale 1 whatever τ); case 2 killed (P², five numbers, tracks the median at N^(−½):
