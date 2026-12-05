@@ -943,7 +943,8 @@ Since 6 Oct 2026 (Tom's choice) the site is three files, no build step. Since 13
   graze (G4 killed). Post hoc: a bug in `simulateEvents`, whose hole test sits inside the CUSH_BOX skip though the corner holes
   reach into the box (0.10 hole radii for a full ball, 0.47 for a half-size one); patched in a copy (`lck4-holes.mjs`) the
   global engine gives the local engine's crowd pots and none of the 35 full-size shots changes. The local engine was right.
-  The engine's fix not made (put to Tom). `node runs/lck/lck.mjs run4`, `run4post [b|c|d]`, `node runs/lck/lck4-holes.mjs`.
+  Fixed in `pool-engine.js` (R1477; Tom: "Yes fix it and merge"): the holes asked of every moving ball, challenges and
+  scale test unchanged; games carries the copy. `node runs/lck/lck.mjs run4`, `run4post [b|c|d]`, `node runs/lck/lck4-holes.mjs`.
   R1471 (5 Dec; Tom: "Flip it"): events on by default in `pool-engine.js` (`EVENTS = true`) and on `play-trick.html` (the
   button's remembered choice still wins); games carries the engine verbatim, so its games play by events once copied.
   R1470 (4 Dec; Tom: "continue"): EVT run 4, massé's and the break's reference shots found again (23.15° at power 28; 3.25° at

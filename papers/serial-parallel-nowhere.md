@@ -7653,6 +7653,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   0.47 s late. Patched in a copy, nothing of the 35 full-size shots changes and the global engine gives the local engine's
   pots. The local engine, with no shared clock and a constant cap, was the one in the right. The engine fix is put to Tom.
   `plans/lck-plan.md` run 4, `runs/lck/lck4.mjs`, `lck4-posthoc.mjs`, `lck4-holes.mjs`. Not in any paper.
+- **R1477** (5 Dec 2026; Tom: "Yes fix it and merge"): the hole test in `pool-engine.js`'s `simulateEvents` fixed:
+  every moving ball is asked for the holes, not only those outside the cushions' box less their reach (one distance a hole,
+  the quartic only within reach). All fifteen challenges solve by their reference shots on both integrators as before, and
+  `scaleTest(4, refShots())` is bit for bit on both; the 35 full-size shots unchanged. Games carries the engine verbatim,
+  so it is copied there. `runs/lck/lck4-holes.mjs` now reads the engine before the fix from git.
 - **R1475** (5 Dec 2026; Tom: "What's next for events.  Is it helping or thesis?", then "Yes"): LCK run 3, predictions
   first. A constant cap (twice the strongest strike's speed, carried in like light's speed) in place of rule 2's bound from
   the table's total energy: M1 not killed (33 of 33 shots, pots and five orders bit for bit, no violation), and post hoc the
