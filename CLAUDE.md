@@ -254,6 +254,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   sphere held whole" for the DHV's, never "the sphere" bare.**
   R1512: the thumb's sphere x² + y² + z² = H² divided by x² is the read's Cauchy (projection from P, measure for measure;
   SCI run 2); a pick is a point on it; the near sphere is the Cauchy's inversion. `thumb-sphere.html`'s gold dot, hook `thumbAt`.
+  R1513 (Tom: "Pi is needed to infer the sphere, and picking a thumb does not provide that."): from a pivot and a pick the
+  Cauchy comes directly (heat, corner, shares round the look, no π); the sphere is inferred with π, as is the Cauchy's total.
+  The SHV is the pick and its Cauchy, the DHV the sphere inferred with π. **Say the sphere is inferred with π; never that
+  the pick lies on a sphere we have** (corrects R1512's "a pick is a point on it").
   SCI (`plans/sci-plan.md` + `runs/sci/sci.py`, SPN R1509; Tom: "Something like sphere = 1/cauchy"), exact, predictions
   first. The sphere is 1/conj of the line in one sweep, 1/q̄ in space (inversion in the thumb's ball). 2σ − 1 is Euler's
   landing point. The corner s = 1: a mirror on the sphere, r ↦ 1/r on the line. In one sweep the read's even turn is the
