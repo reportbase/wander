@@ -2806,6 +2806,23 @@ side, and it is why the Cauchy needs no mechanism (it is one sweep) and every cl
 Gravity sorts the same way: its take at every place is the same stage, and what it and the spin decide is how those
 identical sweeps fit into a body. A reading.
 
+**Writes laid uniformly, and whether a sphere can be written.** (R1522.) Each sweep has the same structure and its own
+thumb, picked afresh, so a read is uniform with nothing carried: the turn is even by its own measure. A write has no
+face (D4), so "uniform over directions" says nothing of writes; uniform writes are one step laid again and again from a
+kept mark, one stride carried, a unit brought in, the write's counterpart of one thumb and a premise, not given. On a
+plane such writes go on without end (a lattice, a tiling). On a sphere, marks all exactly alike form one orbit of a
+finite group of turns: a cyclic group's orbits lie on a ring (one spindle, a circle, R1519), a dihedral group's on two;
+only the tetrahedral, octahedral and icosahedral groups spread marks over the sphere, and their orbits hold at most 60
+(120 with reflections). Past that, no set of writes on a sphere is all alike. A near-tiling by the plane's hexagons must
+carry exactly 12 defects (Euler: V − E + F = 2), each pentagon carrying a deficit of π/3 (five triangles at the dual's corner, 300° of 360°), together Descartes's total
+deficit 4π, so on the write's side the sphere's π appears as a count of irregular places fixed by the 2. A ball can be
+written (a lapped bearing ball is in the world, with a size others meet), but what is written is a polyhedron or a ball
+to a tolerance, its roundness a departure measured against a turn, its atoms in a flat lattice forced into steps and
+defects at the surface; the exact sphere is the limit such writes tend to, inferred with π (R1513). So: reads uniform
+for free, each with its own thumb; writes uniform only with one stride carried, without end on a plane and to 120 on a
+sphere; the sphere exact neither's. The groups and Euler's and Descartes's counts are classical; reading the 12 defects
+as the write's form of π is Claude's, not ruled.
+
 **A cube of dots, read from one of them.** Lay a box of dots one unit apart, the DHV's, 12 a side, stand at one dot and
 look at another, and colour every dot by the read's heat, cos³α × sech(ln(d/H)), the thumb set on the dot looked at
 (`heat-cube.html`). The cube never changes, only its colours, and only when the look does. Choosing what to look at is

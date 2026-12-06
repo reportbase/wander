@@ -6,7 +6,7 @@ Tom's remarks of the same day: "The dhv seems to be uniquely human, inference is
 any thing at all is completed" (SPN R1515); §6 adds his "Only a very uniform repeated mechanism could possibly do that"
 of the sphere's eight facings (R1516), his "Measuring a rotating irregular sphere synchronously is one such mechanical
 process" (R1517), "But that creates a circle, not a sphere" (R1519) "Gravity also seems to force spheroids not
-spheres" (R1520) and "the sweep itself is invarient, always the same. How the sweeps organize is the difference" (R1521). It draws on R1513 (the sphere inferred with π), R1239 (the DHV a synthesis,
+spheres" (R1520) and "the sweep itself is invarient, always the same. How the sweeps organize is the difference" (R1521), and "The sweeps are the same structurally, but they each have their own selected thumb. Can writes be laid down uniformly? Can you write a sphere?" (R1522). It draws on R1513 (the sphere inferred with π), R1239 (the DHV a synthesis,
 not a vantage), R1049–R1050 (every DHV held is a record), RWC's read–write cycle and GSH's pull with no π. Nothing in it is
 new physics, and the classical history is told from memory. The whole essay is a reading, not ruled.*
 
@@ -134,7 +134,15 @@ facing; the repetition gives the rest; the completed whole is what we write down
 Measuring a round thing shows the same split from the other side (R1517). On a roundness gauge, the machinist's
 instrument, a part turns on a precision spindle under a probe that rests on its surface. The circle the part is
 measured against belongs to the spindle: it is the record of one steady turn, repeated. The part adds nothing to that
-circle. But one spindle gives only a circle, the slice the probe sits in; the part could be any shape off it. To measure
+circle. What the probe records is how the part departs from it, its bumps and flats, its own shape. And the sampling is
+locked to the turn: the same number of readings from the same mark every time round, a cycle whose count is known, so
+one turn can be laid on the next and compared. Unlock it and the record never closes. An asteroid's brightness folded
+on its counted period, or a strobe light making a spinning wheel stand still, is the same arrangement. Whenever we
+measure something as a closed shape, a uniform repeated mechanism sits somewhere in the chain (one turn for a closed
+curve, turns about every axis for a closed surface), and the shape is read
+against it.
+
+But one spindle gives only a circle, the slice the probe sits in; the part could be any shape off it. To measure
 a sphere takes a second turn, the probe stepped along a meridian or the part turned about a second axis between circles,
 and the two turns must be true turns of space, or the circles will not knit into one surface. Making a sphere is the
 same: a bearing ball is lapped between grooved plates, spinning about an axis that keeps changing, until it has been
@@ -154,13 +162,29 @@ to the horizon is the same sweep, with the same heat and the same corner, whatev
 sweeps are put together: about one axis, a circle; about every axis evenly, a sphere; about every axis with one picked
 out by spin, a spheroid; with the reach or the standpoint shifting from one sweep to the next, an irregular shape; never
 joined at all, an open path, like a look round a room. None of the shape is in the sweep. All of it is in the
-organization, and the organization is the mechanism. What the probe records is how the part departs from it, its bumps and flats, its own shape. And the sampling is
-locked to the turn: the same number of readings from the same mark every time round, a cycle whose count is known, so
-one turn can be laid on the next and compared. Unlock it and the record never closes. An asteroid's brightness folded
-on its counted period, or a strobe light making a spinning wheel stand still, is the same arrangement. Whenever we
-measure something as a closed shape, a uniform repeated mechanism sits somewhere in the chain (one turn for a closed
-curve, turns about every axis for a closed surface), and the shape is read
-against it.
+organization, and the organization is the mechanism.
+
+Each sweep also brings its own thumb (R1522). The structure is the same every time, but the reach is picked afresh, and
+that is why a read is uniform for nothing: a turn is even by its own measure, and nothing has to be carried from one
+sweep to the next. Writes are another matter. A write has no face, so "even over directions" means nothing to it; for
+writes, uniform can only mean the same step laid again and again from a kept mark, one stride carried, which is a unit
+brought in. On a flat floor that goes on without end: a lattice, a tiling, every place like every other. On a sphere it
+cannot. For every mark to sit exactly as every other does, the marks must be one orbit of a finite group of turns. One
+repeated turn gives as many marks as you like, but all on a ring, the circle again; add half turns and there are two
+rings. The only groups that spread marks over the whole ball are the tetrahedron's, the octahedron's and the
+icosahedron's, and they stop at 60 marks, or 120 if mirror images count. Past that, no set of marks on a sphere is all
+alike. Try to cover it with the floor's hexagons and the count Euler found for any closed polyhedron (corners less
+edges plus faces makes 2) forces exactly twelve places that are not hexagons: the twelve pentagons of a football, a
+buckyball or a virus's shell. Each pentagon carries a shortfall of a sixth of a half turn (seen from the other side, five triangles meeting at a
+corner make 300 degrees where six make a full 360), and twelve of them
+make up the whole shortfall Descartes found for every closed polyhedron, four half turns, 4π. So on the write's side the
+sphere's π turns up as a count of irregular places, twelve, fixed by the 2.
+
+So can a sphere be written? A ball can. A lapped bearing ball is in the world, with a size anyone can meet, so it is a
+write. But what is written is a polyhedron, or a ball round to a tolerance: its roundness is a departure measured
+against a turn, and even its surface, made of atoms laid in a flat crystal's rows, has to carry steps and defects to
+close. The sphere itself, exactly round, is what such writes would come to in the limit, inferred with π, held by no
+write and by no read.
 
 ## 7. The marvel, placed
 
