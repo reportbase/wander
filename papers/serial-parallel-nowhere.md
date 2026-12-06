@@ -7689,6 +7689,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1525** (6 Dec 2026; Tom: "If V becomes known, than DHV math using pi  and limits is appropriate."; then "Yes"):
+  **the boundary is V: unknown, a read (slopes, heat, corner; no π, no limit); known, the DHV's mathematics (π, e,
+  limits, totals) is appropriate, the reads' account once V is written in.** Claude's precisions, kept with it: V known
+  only by writing, so π enters where the scale test moves things; known by degrees (R598), so the classical form is
+  exact only for the exact V, a limit, and a real write uses it to the precision V is known. *Reads and Writes*' opening,
+  after R1524's paragraph; essay 21's head note.
 - **R1524** (6 Dec 2026; Tom: "Omega is not correct, it is simply the sweep for horizontal to vertical, not PI/2 or 45
   degrees.. V is not known, only H thumb is known . So so the read is the sweep from the selected thumb forward. The read
   has no idea how far towards V it is traveled. No pi no limits are ever involved in continuous reads. The sum of all h

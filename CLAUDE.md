@@ -297,6 +297,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   π/2 marked the DHV's. *Reads and Writes*' opening and limit passages, essays 21 (head correction, retitled), 22, 26, 35,
   39, README row 21, `essays.html`. **For new writing: never call Ω π/2, a total or a limit a read tends to; never say a
   read is "even by its own measure".**
+  R1525 (Tom: "If V becomes known, than DHV math using pi  and limits is appropriate."): **V unknown, a read, no π or
+  limit; V known (by a write, to its precision, R598), π and limits appropriate.** *Reads and Writes*' opening, essay 21's
+  head. **For new writing: slopes until a V is carried in; past that classical π, naming how V became known.**
   SCI (`plans/sci-plan.md` + `runs/sci/sci.py`, SPN R1509; Tom: "Something like sphere = 1/cauchy"), exact, predictions
   first. The sphere is 1/conj of the line in one sweep, 1/q̄ in space (inversion in the thumb's ball). 2σ − 1 is Euler's
   landing point. The corner s = 1: a mirror on the sphere, r ↦ 1/r on the line. In one sweep the read's even turn is the

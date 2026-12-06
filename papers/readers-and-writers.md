@@ -35,6 +35,16 @@ here (Ω = π/2 as one letter for the total, R910; Ω and 1/Ω as limits a read 
 helps and π where not, R916) is withdrawn. π is written where the DHV's own number is meant (facings joined, the turn
 completed) and where a classical statement is quoted by name.
 
+**When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: H alone,
+the slope, the heat, composition and the corner, no π, no limit, no total. Once V becomes known the circle closes on a
+size, the whole has a sum, and the DHV's mathematics (π, e, limits, the totals Ω and 1/Ω stand for) is the right tool:
+the reads' account once V is written in, correct as a synthesis (R1239), not a rival to the read. Two precisions. V
+becomes known only by writing (a counted step, a unit carried in, ranging), so π enters exactly where the scale test
+starts to move things. And V is known by degrees (R598): to a tolerance, of near things before far, so the classical
+form is exact only for the exact V, itself a limit, and a real write uses it as a model good to the precision V is
+known. In writing: state a passage in slopes until a V has been carried in; past that, classical π is appropriate, and
+the passage names how V became known.
+
 ## Start here: the mean and the median
 
 **The way in** (R1440; Tom, of R1438–R1439: "This is an important clarifying insight. One that others will use as the on
