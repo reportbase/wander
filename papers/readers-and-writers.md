@@ -2794,6 +2794,18 @@ a sphere is what is left when all but the first are taken away, a perfect fluid,
 figures of equilibrium are classical (Maclaurin 1742, Jacobi 1834; the flattening measured in Lapland by Maupertuis's
 expedition of 1736–37, all from memory).
 
+**One sweep; the shape is how sweeps are organized.** (R1521.) The four paragraphs above are cases of one principle.
+The sweep itself never changes: every quarter turn from home to its horizon is the same, with the same heat and the
+same corner, whatever is being made (§1, "The stage is always the same"; a new pick only recentres it). What differs is
+how sweeps are organized: joined about one axis with one thumb, a circle; about every axis evenly, turns of one rigid
+kind, a sphere; about every axis with one singled out by spin, a spheroid; with the thumb or the pivot changing from
+sweep to sweep, an irregular shape (a perturbation, a new pivot, §9); from one pivot with new traces and no join, an
+open path (a room swept, §9). None of the shape lives in the sweep; all of it lives in the organization: which sweeps,
+about which axes, in what order, with what thumb, joined or not. That is §9's ways of synthesis seen from the shape's
+side, and it is why the Cauchy needs no mechanism (it is one sweep) and every closed shape does (it is many, organized).
+Gravity sorts the same way: its take at every place is the same stage, and what it and the spin decide is how those
+identical sweeps fit into a body. A reading.
+
 **A cube of dots, read from one of them.** Lay a box of dots one unit apart, the DHV's, 12 a side, stand at one dot and
 look at another, and colour every dot by the read's heat, cos³α × sech(ln(d/H)), the thumb set on the dot looked at
 (`heat-cube.html`). The cube never changes, only its colours, and only when the look does. Choosing what to look at is

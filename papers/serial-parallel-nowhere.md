@@ -7689,6 +7689,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1521** (6 Dec 2026; Tom: "But the sweep itself is invarient, always the same. How the sweeps organize is the
+  difference."; "Add it to the papers and essays and merge"): **the sweep never changes; the shape is how sweeps are
+  organized** (one axis a circle, every axis a sphere, every axis with one singled out by spin a spheroid, the thumb or
+  pivot changing an irregular shape, no join an open path). R1516, R1519, R1520 its cases; R1107's stage and R1346's ways
+  of synthesis seen from the shape's side; the Cauchy one sweep, every closed shape many organized. *Reads and Writes* §8,
+  essay 39 §6.
 - **R1520** (6 Dec 2026; Tom: "Gravity also seems to force spheroids not spheres"; "Add it to the papers and essays and
   merge"): **gravity's take, even over every direction, alone rounds a fluid into a sphere (the every-axis case); spin
   adds one axis repeated, so a spheroid, every section square to the axis a circle and the meridian flattened (Maclaurin,
