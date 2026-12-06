@@ -261,6 +261,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1514 (Tom: "Two for parallex and three for curviture."): one read a direction, two parallax, three curvature (Menger on a
   curve, a three-read loop's rational leftover on a surface; SCI run 3); curvature local and π-free, its total over the whole
   π's (the sphere).
+  R1515 (Tom: "The dhv seems to be uniquely human, inference is human, not the universe"; "the universe acts like it knows
+  the whole, but it doesn't, it just the mechanism of the universe, and we marvel that any thing at all is completed.";
+  "Write an essay about this"): essay 39, `papers/essays/39-nothing-is-finished.md`, *Nothing is finished* (a soap bubble):
+  the world takes and writes at each place, nothing holds the whole; an orbit's closing a fact about the sum of its steps;
+  least action the global statement of a local law; π the mark of the inference; the DHV's wholes correct as the mechanism
+  summed. Who infers left alone (R1346). README row ("thirty-nine essays"), `essays.html` card, smoke count 39 (not run).
   SCI (`plans/sci-plan.md` + `runs/sci/sci.py`, SPN R1509; Tom: "Something like sphere = 1/cauchy"), exact, predictions
   first. The sphere is 1/conj of the line in one sweep, 1/q̄ in space (inversion in the thumb's ball). 2σ − 1 is Euler's
   landing point. The corner s = 1: a mirror on the sphere, r ↦ 1/r on the line. In one sweep the read's even turn is the
@@ -5937,7 +5943,7 @@ In short:
   6. **sphere.html:** the address is the same at any scale, the octant's area is π/2, and the body's bands are off far
      away and on close up.
   7. **demos.html:** every page it links to is there, and the flying page's "demos" button opens it; **essays.html:**
-     thirty-eight essays, every page of the site it links to there. **explainers.html:** its links into the site answer.
+     thirty-nine essays, every page of the site it links to there. **explainers.html:** its links into the site answer.
   8. **thin.html:** grains lit × brightest grain is the light caught, 1/v² everywhere; near full brightness, far one grain dimming 4× per doubling.
   9. **ladder.html:** parallax gives out by 30,000, width by 400,000, light reads past both (and gives out with photons counted).
   10. **sky.html:** the lit share within 0.01 of 1 − e^(−L/λ); always been, the whole sky lit.
