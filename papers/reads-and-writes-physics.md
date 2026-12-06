@@ -44,7 +44,8 @@ direction, is a take, not a read (the name "faceless read" withdrawn), there is 
 a facing is a quarter turn whose two halves are s and 1/s. Since R1500 (R1498 carried in) a clock is a synthesis that
 bridges the continuous and the discrete, the read's own the heat trail of sweeps, the coordinate time the completed one
 (§4.1); Bondi's two clocks read a corner and a mean (§5.1); an orbit's own clock keeps its shape and parts from seconds
-(§6.4).*
+(§6.4). Since R1510 (R1508–R1510 carried in) one pick from a pivot sets a sphere and a flat screen at once, each the
+other's inversion in the thumb's ball (§6.2, §8.1).*
 
 ## Abstract
 
@@ -625,6 +626,17 @@ about it, σ(s) + σ(1/s) = −2. A sphere counted from its surface does the sam
 unprojected solid angle, the switch moves off s = 1 and is not symmetric. The corner holds where the light counted is a
 share of the directions.
 
+The near field and the far field have their own surfaces, both set by one pick. Pick a point one thumb H along the look
+from a standpoint P. The flat screen through it square to the look is the far field's (the read's Cauchy lies on it,
+d ≥ H on every ray); the sphere through P and the pick with the thumb as its diameter is the near field's (d ≤ H).
+Inversion in the ball of radius H about P carries either onto the other: the pick stays, P and the horizon trade places,
+and on each ray the distances multiply to H². That inversion is Kelvin's, the one behind the method of images for a
+grounded sphere and the reason a point charge's potential outside a ball is that of its image inside; here it is the
+pick's own map, set with nothing else chosen. In one sweep the read's even turn lands evenly round the sphere's circle;
+in space the read's law per unit of the sphere's area is its even law times √(1 + s²)/2, so the points invert exactly
+and the measure does not (SCI, `plans/sci-plan.md`, `runs/sci/sci.py`). [exact; classical: Kelvin 1845, the
+Riemann sphere]
+
 ### 6.3 Light and number on the stars [data]
 
 - **Light falls as the inverse square of distance, for one kind.** On the Hipparcos stars (ESA 1997), with distance
@@ -850,7 +862,9 @@ A qubit's state is a ray with real amplitudes h and v, a direction [h : v] (at �
 read. Its Bloch point is at 2θ, (2hv, 0, h² − v²): the point at twice the angle (Euclid III.20, the DHV's), in the
 read's slope s = v/h the doubled turn (1 + is)/(1 − is). Born's rule is the point's foot, h².
 Orthogonal states are antipodal on the sphere; a turn of the state by 2π gives −ψ, so 720° returns it; the complex ratio
-ψ₁/ψ₀ is the Bloch sphere's stereographic chart; a pure state lies on the sphere and a mixture inside. All textbook; the
+ψ₁/ψ₀ is the Bloch sphere's stereographic chart; a pure state lies on the sphere and a mixture inside. In one sweep the
+chart and the circle are §6.2's pick: the read's line point 1 + is and the circle's point (1 + is)/(1 + s²) are each
+other's 1/conj, the line's even turn the circle's even arc, and the corner s = 1 the circle's equator. All textbook; the
 reading is the sort's. Entanglement, Bell's theorem and measurement are not touched here; §8.4 sorts measurement.
 
 ### 8.2 The duality relation [exact, data]
@@ -1124,7 +1138,8 @@ written before it was run and its runs recorded as they came out, the killed one
 - §5: the moving sky, `plans/sra-plan.md`, `plans/srr-plan.md`, `runs/sra/`, `runs/srr/`; the quasar dipole,
   `plans/ebd-plan.md`, `runs/ebd/`; two boosts joined, `plans/twg-plan.md`, `runs/twg/`; loops that come home turned, `plans/hol-plan.md`,
   `runs/hol/`; a black hole's three layers, `plans/eho-plan.md`, `runs/eho/`, from `plans/discussion-note.md` item 21.
-- §6: the inverse square, `plans/isr-plan.md`, `runs/isr/`; the near field, `plans/nrf-plan.md`; light and number on the
+- §6: the inverse square, `plans/isr-plan.md`, `runs/isr/`; the near field, `plans/nrf-plan.md`; the sphere and the
+  screen from one pick, `plans/sci-plan.md`, `runs/sci/`, `thumb-sphere.html`; light and number on the
   stars, `plans/mag-plan.md`, `plans/cnt-plan.md`, `plans/gcn-plan.md`; gravity on the stage, `plans/grv-plan.md`,
   `plans/fcl-plan.md`, `plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`,
   `plans/cos-plan.md`, `plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`, `plans/kpl-plan.md`, with their `runs/`.
@@ -1261,6 +1276,9 @@ Ignatowski, W. von (1910). Einige allgemeine Bemerkungen zum Relativitätsprinzi
 
 Johnson, M. D. et al. (2020). Universal interferometric signatures of a black hole's photon ring. *Science
 Advances* 6, eaaz1310.
+
+Kelvin: Thomson, W. (1845). Extrait d'une lettre de M. William Thomson à M. Liouville. *Journal de mathématiques pures
+et appliquées* 10, 364–367. (Inversion in a sphere; the method of images.)
 
 Kato, S. and McCullagh, P. (2020). Some properties of a Cauchy family on the sphere derived from the Möbius
 transformations. *Bernoulli* 26(4), 3224–3248.
