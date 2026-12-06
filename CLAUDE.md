@@ -288,6 +288,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   uniform only with one stride carried, endless on a plane, on a sphere all alike only to 120 (the finite groups' orbits;
   one repeated turn only a ring), past that 12 defects (Euler, Descartes's 4π); a ball written, the exact sphere the
   limit inferred with π. *Reads and Writes* §8, essay 39 §6; the 12 as the write's π Claude's reading.
+  R1523 (Tom: "Update the demos"): R1520–R1522 as notes on `thumb-sphere.html` (its About) and `sweep-zero.html`, and
+  their `demos.html` cards; visible wording only.
   SCI (`plans/sci-plan.md` + `runs/sci/sci.py`, SPN R1509; Tom: "Something like sphere = 1/cauchy"), exact, predictions
   first. The sphere is 1/conj of the line in one sweep, 1/q̄ in space (inversion in the thumb's ball). 2σ − 1 is Euler's
   landing point. The corner s = 1: a mirror on the sphere, r ↦ 1/r on the line. In one sweep the read's even turn is the
