@@ -60,4 +60,37 @@ algebra. P5 and P9 are the ones with content I am less sure of.
 
 ## Runs
 
-(none yet)
+### Run 1 (`runs/sci/sci.py`, output `runs/sci/run1-as-run.txt`), 6 Dec
+
+P1's space check was killed by my code: 24 of 1,209 points failed, but the exact difference was 0 at every one. I had
+compared through `nsimplify`, which turned exact fractions such as 660/10309 into products of fractional powers. P7 showed a
+worst error of 7.1·10⁻⁴: offsets up to 10⁶ with a thumb down to 10⁻⁶ put |T|/H near 10¹², and rounding is that times 2⁻⁵².
+The rest is as in run 1b.
+
+### Run 1b (the same script, exact difference; P7 also within 10³ thumbs and in rationals; output `runs/sci/run1b.txt`)
+
+| | Verdict | What came out |
+| --- | --- | --- |
+| P1 | not killed | σ = 1/conj(ℓ) at all 97 rational s; in space 1/q̄ equals Kelvin's x/|x|² and lies on the sphere at all 1,209 points (13 rational azimuths), d_s·d_l = 1 |
+| P2 | not killed | 2σ − 1 − (1 + is)/(1 − is) = 0; C is w = +1, both ends of the line w = −1 at P |
+| P3 | not killed | σ(1/s) = 1 − conj σ(s); the sphere's exchange changed no distance in 1,035 pairs; the line's kept a distance in only 11 (pairs on either side of the one-thumb circle that happen to match), r ↔ 1/r fixing only r = 1 |
+| P4 | not killed | |dσ/ds|² = 1/(1 + s²)² exactly; the whole line maps to arc π, the circumference of diameter 1 |
+| P5 | not killed | on the plane the sphere's even area law is 1/(π(1 + r²)²) (sympy left it as √(4r² + (r² − 1)²)/(π(1 + r²)³), and 4r² + (r² − 1)² = (1 + r²)²); both laws total 1; Cauchy over sphere-even = √(1 + r²)/2 |
+| P6 | not killed | s = Im σ/Re σ, so one to one; σ → 0 (P) at both s → +∞ and s → −∞ |
+| P7 | not killed | as run, 7.1·10⁻⁴, all rounding (see run 1); within 10³ thumbs 2.7·10⁻¹²; in rationals, moved by 10⁹ with H = 7/3, exactly 0 |
+| P8 | not killed | max d_sphere = 1 and min d_line = 1, both at C; the slope split at along ½ (the equator) and one thumb across; per sweep ½ within |s| ≤ 1; over the hemisphere 1 − √2/2 |
+| P9 | **killed** | besides the ball about P (f constant), f² = c·sin 2α also gives area per solid angle f·√(f² + f′²) = c: Bernoulli's lemniscate spun about the look. The ODE u′ = 2√(c² − u²) for u = f² has u = c·sin(2α + φ) and the constant u = c; only φ = 0 covers the whole front hemisphere, touching P along the look and at the horizon. My claim "only the sphere about P" was wrong. |
+
+What run 1b says, in Tom's words "sphere = 1/cauchy":
+
+- **Points, exactly.** In one sweep the sphere is 1/conj of the Cauchy line: σ = 1/conj(1 + is). In space it is 1/q̄ for the
+  quaternion q = 1 + s·u, which is inversion in the thumb's ball. The conjugate is the "not so simple" for points: 1/ℓ
+  alone would put the sphere's point at slope −s, the mirror across the look.
+- **The exchange, differently.** The thumb's corner s = 1 is the sphere's equator and the line's one-thumb circle. The
+  sphere swaps s and 1/s by a mirror (rigid); the line by r ↔ 1/r (a squeeze of the whole outside onto the inside).
+- **The measure, one sweep: equal.** The read's even turn is the sphere-circle's own even arc measure, nothing left over.
+  The Cauchy on the line is the circle's uniform measure seen through the inversion (stereographic projection from P).
+- **The measure, in space: off by exactly the one root.** The read's law is the sphere's even law times √(1 + s²)/2. This
+  is the measure's "not so simple".
+- **Closure.** The line plus one point (the horizon, both ends) is the sphere; the horizon is P.
+- **Which surface the read lands on evenly by area** (P9, killed): the thumb's ball, and also a spun lemniscate, not the sphere through P.
