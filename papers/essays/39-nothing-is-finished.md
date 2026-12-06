@@ -4,7 +4,8 @@
 Tom's remarks of the same day: "The dhv seems to be uniquely human, inference is human, not the universe", and then:
 "the universe acts like it knows the whole, but it doesn't, it just the mechanism of the universe, and we marvel that
 any thing at all is completed" (SPN R1515); §6 adds his "Only a very uniform repeated mechanism could possibly do that"
-of the sphere's eight facings (R1516). It draws on R1513 (the sphere inferred with π), R1239 (the DHV a synthesis,
+of the sphere's eight facings (R1516), and his "Measuring a rotating irregular sphere synchronously is one such mechanical
+process" (R1517). It draws on R1513 (the sphere inferred with π), R1239 (the DHV a synthesis,
 not a vantage), R1049–R1050 (every DHV held is a record), RWC's read–write cycle and GSH's pull with no π. Nothing in it is
 new physics, and the classical history is told from memory. The whole essay is a reading, not ruled.*
 
@@ -129,6 +130,16 @@ sphere is the record of one mechanism repeated exactly, eight times over: a unif
 is the record of a turn that comes back once. Where a sphere turns up in the world (a bubble, an orbit's closed path, a
 ball turned on a lathe), its roundness tells of the mechanism that made it, not of the geometry. The geometry gives one
 facing; the repetition gives the rest; the completed whole is what we write down when we have seen the repetition.
+
+Measuring a round thing shows the same split from the other side (R1517). On a roundness gauge, the machinist's
+instrument, a part turns on a precision spindle under a probe that rests on its surface. The circle the part is
+measured against belongs to the spindle: it is the record of one steady turn, repeated. The part adds nothing to that
+circle. What the probe records is how the part departs from it, its bumps and flats, its own shape. And the sampling is
+locked to the turn: the same number of readings from the same mark every time round, a cycle whose count is known, so
+one turn can be laid on the next and compared. Unlock it and the record never closes. An asteroid's brightness folded
+on its counted period, or a strobe light making a spinning wheel stand still, is the same arrangement. Whenever we
+measure something as a closed shape, a uniform repeated mechanism sits somewhere in the chain, and the shape is read
+against it.
 
 ## 7. The marvel, placed
 

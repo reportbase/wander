@@ -271,6 +271,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   sphere would have to create with 8 separate facings. On a very uniform repeated mechanism could possibly do that."):
   **a sphere needs a mechanism, the Cauchy does not**: eight facings joined, round only with one thumb, one step repeated,
   the signs held and (in space) one rigid kind of turn; otherwise irregular. *Reads and Writes* §8, essay 39 §6.
+  R1517 (Tom: "Measuring a rotating irregular sphere synchronously is one such mechanical process."): a roundness gauge's
+  circle the spindle's turn repeated, the part only its departure, the sampling locked to the turn a known count (R1289).
+  *Reads and Writes* §8, essay 39 §6.
   SCI (`plans/sci-plan.md` + `runs/sci/sci.py`, SPN R1509; Tom: "Something like sphere = 1/cauchy"), exact, predictions
   first. The sphere is 1/conj of the line in one sweep, 1/q̄ in space (inversion in the thumb's ball). 2σ − 1 is Euler's
   landing point. The corner s = 1: a mirror on the sphere, r ↦ 1/r on the line. In one sweep the read's even turn is the
