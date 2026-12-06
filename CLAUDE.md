@@ -300,6 +300,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1525 (Tom: "If V becomes known, than DHV math using pi  and limits is appropriate."): **V unknown, a read, no π or
   limit; V known (by a write, to its precision, R598), π and limits appropriate.** *Reads and Writes*' opening, essay 21's
   head. **For new writing: slopes until a V is carried in; past that classical π, naming how V became known.**
+  R1526 (Tom: "Update the essays and demos"): R1524–R1525 in essays 2, 14, 28, 31 and on `faces.html`, `two-points.html`,
+  `thumbs-walk.html` and two `demos.html` cards; visible wording only.
   SCI (`plans/sci-plan.md` + `runs/sci/sci.py`, SPN R1509; Tom: "Something like sphere = 1/cauchy"), exact, predictions
   first. The sphere is 1/conj of the line in one sweep, 1/q̄ in space (inversion in the thumb's ball). 2σ − 1 is Euler's
   landing point. The corner s = 1: a mirror on the sphere, r ↦ 1/r on the line. In one sweep the read's even turn is the

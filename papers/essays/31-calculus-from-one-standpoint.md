@@ -165,8 +165,8 @@ walks the arc. A step ds of pointing moves the trace by ds/(1 + s²), so the wal
 
 a fraction at every fractional s: the derivative of §2, given with no limit. The trace's whole walk over the quarter
 turn is Ω, which is the antiderivative's total of §3 and §4, the place where the integral leaves the fractions (the
-arctangent, the log part). So the two points are the two halves of calculus: **the pivot is the derivative, 1/Ω, a read;
-the trace is the integral, Ω, the completion**. The turn joining them is the fundamental theorem: the walk the trace has
+arctangent, the log part). So the two points are the two halves of calculus: **the pivot is the derivative, the rate 1/(1 + s²), a read (1/Ω as a number is the DHV's normalization, R1524);
+the trace is the integral, its total π/2 the completion, the DHV's once V is known (R1524, R1525)**. The turn joining them is the fundamental theorem: the walk the trace has
 made is the pointing's rate gathered along the way, and Ω × 1/Ω = 1 is that total measured by its own coefficient.
 
 Read the other way round, the pivot's pointing changes per unit walked as ds/dw = 1 + s². That is §5's slope equation

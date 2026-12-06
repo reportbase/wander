@@ -211,7 +211,7 @@ Some theorems keep a π that can be renamed but not removed. The Cauchy's normal
 
 From one standpoint the heat 1/(1 + s²) is there with no π, and so are its ratios, its median at the corner and the
 equality of the heat below the corner with the heat above it. What needs π is the total: the 2/π that makes the heat
-add to 1. Write Ω for the total of one sweep and the constant is 1/Ω (essay 21). That makes the statement shorter and
+add to 1. Write Ω for the total of one sweep and the constant is 1/Ω (essay 21); since R1524 that total is the DHV's, used by no read, and Ω names the sweep itself. That makes the statement shorter and
 says it is about one sweep. It does not make the total a single vantage's, since no finite count of a sweep reaches it.
 
 **Kind: only renamed.** The equal halves are whole; the total is renamed.

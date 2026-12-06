@@ -744,7 +744,7 @@ function exactOf(t) {
     return { t, x, facing, pairs, closure, closureOK: closure ? Fr.eq(closure, ONE) : false, m };
 }
 
-// the shares of each pair's sweep out of Ω: Ω itself is a limit, so these are the one place the page uses atan (the
+// the shares of each pair's sweep out of Ω: Ω as a number is the DHV's total (R1524), so these are the one place the page uses atan (the
 // blueprint's formula, for display and check K3 only; nothing in turning, projecting, picking or walking calls it)
 function sharesOf(X) {
     for (const p of X.pairs) { if (!p.s) continue;
@@ -1041,7 +1041,7 @@ function panelHtml() {
         h += '<p>At the corner (s = 1) w = i, and i · i = −1. Home and the horizon are the one pair with no standpoint: e^(iπ) = −1.</p>';
     }
     if (S.show.omega && X) {
-        h += '<h3>the shares in Ω</h3><p>Each pair\'s sweep, home to its horizon, weighs Ω (the heat (1/Ω)/(1 + s²) over the slope). The corner sits at Ω/2 on each side.</p>';
+        h += '<h3>the shares in Ω</h3><p>Each pair\'s sweep, home to its horizon, weighs Ω (the heat (1/Ω)/(1 + s²) over the slope). The corner sits at Ω/2 on each side. As a number Ω is π/2, the DHV\'s total, which no read uses: the read has the slope and the corner, not the total (R1524).</p>';
         X.pairs.forEach(p => { if (p.share === null) { h += `<p>${p.name}: another facing</p>`; return; }
             h += `<p>${p.name}: ${(p.share).toFixed(4)} of Ω passed below s, ${(p.shareI).toFixed(4)} below 1/s, together <span class="${Math.abs(p.share + p.shareI - 1) < 1e-12 ? 'ok' : 'bad'}">${(p.share + p.shareI).toFixed(12)}</span></p>
                   <div class="bar"><i style="width:${(100 * p.share).toFixed(2)}%"></i><b></b></div>`; });

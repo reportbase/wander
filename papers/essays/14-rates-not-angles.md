@@ -128,9 +128,10 @@ reading differs from 1; here, and only here, it agrees with the DHV's rate.
 DHV's rate is the fixed point of the reciprocal that pairs them.
 
 **The facing's two halves are s and 1/s.** Neither π/2 nor 2/π is a facing; π/2 walks the arc and 2/π points to it (R1110, below). Facing V is the
-near reading s; facing away from V is the far reading 1/s; their product is 1 at every reading. π/2 and 2/π are limits
-at the horizon: the thumb's share h, averaged over the quarter turn, is 2/π, approached at the horizon and never
-reached; the heat 1/(1 + s²), gathered from home toward the horizon, totals π/2, approached by a count. Where the two
+near reading s; facing away from V is the far reading 1/s; their product is 1 at every reading. π/2 and 2/π are the
+DHV's sums: the thumb's share h averaged over the quarter turn is 2/π, the heat 1/(1 + s²) totals π/2, and no read
+uses, computes or tends to either, since a read has no V and no count of how far toward V it has swept (R1524); with V
+known, by a write, π and limits are appropriate (R1525). Where the two
 sit is the two points of one turn, a point picked one thumb from the point taken and turned a quarter turn about it:
 the trace π/2, the pivot 2/π (R1110; essay 26 §7). Face V and
 face away from V at the same time and no facing is left: the non-facing,
