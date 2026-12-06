@@ -280,6 +280,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   joining the circles, the two composing as true rotations of space (a lapped bearing ball, every axis in turn).
   R1520 (Tom: "Gravity also seems to force spheroids not spheres"): gravity alone a sphere, with one spin axis a spheroid
   (circles about the axis), tides and lumps the rest. *Reads and Writes* §8, essay 39 §6.
+  R1521 (Tom: "But the sweep itself is invarient, always the same. How the sweeps organize is the difference."): **the
+  sweep never changes; the shape is how sweeps are organized** (R1516, R1519, R1520 its cases). *Reads and Writes* §8,
+  essay 39 §6. **For new writing on shapes: put the shape in the organization of sweeps, never in the sweep.**
   SCI (`plans/sci-plan.md` + `runs/sci/sci.py`, SPN R1509; Tom: "Something like sphere = 1/cauchy"), exact, predictions
   first. The sphere is 1/conj of the line in one sweep, 1/q̄ in space (inversion in the thumb's ball). 2σ − 1 is Euler's
   landing point. The corner s = 1: a mirror on the sphere, r ↦ 1/r on the line. In one sweep the read's even turn is the

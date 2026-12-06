@@ -5,8 +5,8 @@ Tom's remarks of the same day: "The dhv seems to be uniquely human, inference is
 "the universe acts like it knows the whole, but it doesn't, it just the mechanism of the universe, and we marvel that
 any thing at all is completed" (SPN R1515); §6 adds his "Only a very uniform repeated mechanism could possibly do that"
 of the sphere's eight facings (R1516), his "Measuring a rotating irregular sphere synchronously is one such mechanical
-process" (R1517), "But that creates a circle, not a sphere" (R1519) and "Gravity also seems to force spheroids not
-spheres" (R1520). It draws on R1513 (the sphere inferred with π), R1239 (the DHV a synthesis,
+process" (R1517), "But that creates a circle, not a sphere" (R1519) "Gravity also seems to force spheroids not
+spheres" (R1520) and "the sweep itself is invarient, always the same. How the sweeps organize is the difference" (R1521). It draws on R1513 (the sphere inferred with π), R1239 (the DHV a synthesis,
 not a vantage), R1049–R1050 (every DHV held is a record), RWC's read–write cycle and GSH's pull with no π. Nothing in it is
 new physics, and the classical history is told from memory. The whole essay is a reading, not ruled.*
 
@@ -147,7 +147,14 @@ while the equator bulges and the poles do not. Newton worked out that the Earth 
 Maupertuis led to Lapland in 1736–37 measured it, about one part in 298. Jupiter, spinning faster, is flattened about
 one part in fifteen. A neighbour's tides stretch a body toward it, and a body too small for its own pull to win over
 its stiffness, an asteroid, never rounds at all. The shape found is the record of several mechanisms at once; the
-sphere is what is left when all but one are imagined away. What the probe records is how the part departs from it, its bumps and flats, its own shape. And the sampling is
+sphere is what is left when all but one are imagined away.
+
+Under all of these is one plain fact (R1521). The sweep itself never changes. Every quarter turn from where one stands
+to the horizon is the same sweep, with the same heat and the same corner, whatever is being made. What changes is how
+sweeps are put together: about one axis, a circle; about every axis evenly, a sphere; about every axis with one picked
+out by spin, a spheroid; with the reach or the standpoint shifting from one sweep to the next, an irregular shape; never
+joined at all, an open path, like a look round a room. None of the shape is in the sweep. All of it is in the
+organization, and the organization is the mechanism. What the probe records is how the part departs from it, its bumps and flats, its own shape. And the sampling is
 locked to the turn: the same number of readings from the same mark every time round, a cycle whose count is known, so
 one turn can be laid on the next and compared. Unlock it and the record never closes. An asteroid's brightness folded
 on its counted period, or a strobe light making a spinning wheel stand still, is the same arrangement. Whenever we
