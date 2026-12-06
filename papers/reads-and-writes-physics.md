@@ -46,7 +46,9 @@ bridges the continuous and the discrete, the read's own the heat trail of sweeps
 (§4.1); Bondi's two clocks read a corner and a mean (§5.1); an orbit's own clock keeps its shape and parts from seconds
 (§6.4). Since R1510 (R1508–R1510 carried in) one pick from a pivot sets a sphere and a flat screen at once, each the
 other's inversion in the thumb's ball (§6.2, §8.1). Since R1511 the screen's Cauchy is the single vantage's and the
-sphere held whole the dual vantage's, the sphere through the standpoint reached by one read but not closed or even (§6.2).*
+sphere held whole the dual vantage's, the sphere through the standpoint reached by one read but not closed or even (§6.2).
+Since R1512 the thumb's sphere about the standpoint, every pick a point on it, divided by x² is the read's Cauchy,
+projected from the standpoint measure for measure (§6.1, §6.2).*
 
 ## Abstract
 
@@ -644,6 +646,15 @@ front and back) is the dual vantage's outright. The sphere through the standpoin
 direction in front landing once; what that read lacks is its closing (the horizon returned to P) and an even measure.
 Kelvin's method of images is the same split in physics: the image charge is placed by the inversion alone, a read's map,
 while the potential over the whole grounded sphere is a sum held whole.
+
+A third sphere sits between those two, touching both at the pick: the thumb's sphere, x² + y² + z² = H² about P, every
+pick a point on it (R1512). Divided by x² (x along the look) it is 1 + a² + b² = (H/x)² in the two slopes, and its area
+is H²·da·db/(1 + a² + b²)^(3/2), H only a factor: over the front half, 2πH², the read's two-dimensional Cauchy exactly.
+The map is projection from P onto the screen at the pick, not the inversion. This is §6.1's cos³ law of illumination
+read backwards: an even source spread over the thumb's sphere lights the flat screen as the two-dimensional Cauchy, the
+inverse square its height on the axis; the sphere carries the measure whole, and the screen is where it lands. The near
+sphere through P matches the screen point for point (inversion); the thumb's sphere matches it measure for measure
+(projection). SCI run 2, `runs/sci/sci2.py`, exact. [exact; classical: central projection]
 
 ### 6.3 Light and number on the stars [data]
 
