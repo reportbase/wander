@@ -2761,6 +2761,18 @@ exactly across eight facings: where one is found (a bubble's film, an orbit clos
 held at one length), its regularity speaks of the mechanism, not of the geometry, which gives only the facing. A
 reading, after essay 39; the parts are classical (Proposition 3(g), Haar's measure on turns).
 
+**Measured against a turn: the roundness gauge.** (R1517.) Measuring a rotating irregular body synchronously is such a
+mechanism. On a roundness gauge the part turns on a precision spindle under a probe, and the record is the part's
+radius at each turn, r(θ). The reference circle is the spindle's, the record of one uniform turn repeated; the part
+adds nothing to it. What the probe reads is the part's departure from that circle, its shape, write geometry laid
+against the facing (a perturbation, §9). Synchronous means the sampling is locked to the turn, the same N samples from
+the same mark each time round, a cycle with its count known (§6, "A circle that cycles is N known"); that is what lets
+turn after turn be averaged and compared, and without the lock the record does not close. An asteroid's light curve
+folded on its counted period and a stroboscope's flash locked to a spinning part are the same arrangement. Whatever is
+measured as a closed shape has a uniform repeated mechanism somewhere in the chain, and the shape is read against it;
+take the mechanism away and there is one standpoint, one facing, directions and their paint. A reading; roundness
+measurement is classical.
+
 **A cube of dots, read from one of them.** Lay a box of dots one unit apart, the DHV's, 12 a side, stand at one dot and
 look at another, and colour every dot by the read's heat, cos³α × sech(ln(d/H)), the thumb set on the dot looked at
 (`heat-cube.html`). The cube never changes, only its colours, and only when the look does. Choosing what to look at is

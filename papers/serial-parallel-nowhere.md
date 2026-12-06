@@ -7689,6 +7689,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1517** (6 Dec 2026; Tom: "Measuring a rotating irregular sphere synchronously is one such mechanical process.";
+  "Add it to the papers and essays and merge"): **a roundness gauge: the reference circle is the spindle's, one uniform
+  turn repeated; the part contributes only its departure, its shape (write geometry against the facing); the sampling
+  locked to the turn is a cycle with its count known (R1289).** Whatever is measured as a closed shape has a uniform
+  repeated mechanism in the chain; light curves folded on a period and the stroboscope the same. Claude's reading.
+  *Reads and Writes* §8, essay 39 §6.
 - **R1516** (6 Dec 2026; Tom: "It interesting, the reader must do a uniform turn to create the sphere, which implies a
   mechanical process only."; "Otherwise., you get an irregular shape. The sphere would have to create with 8 separate
   facings. On a very uniform repeated mechanism could possibly do that."; "Add it to the papers and essays and merge"):
