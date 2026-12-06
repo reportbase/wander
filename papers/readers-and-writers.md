@@ -2714,6 +2714,41 @@ the far field point for point onto the near field, infinity to the eye, which is
 distance heat. Its filling is the read's heat: along each ray the half-Cauchy in distance, H/(Ω(H² + d²)); across
 directions cos³α off the look.
 
+**One pick, three surfaces, and where π enters.** All there is to start with is a pivot P and a thumb: a point picked
+one thumb H along one direction, the look. That pick sets three surfaces, all round about the look and all touching at
+the pick, square to the look there:
+
+- the **screen**, the plane through the pick square to the look, on which the read's two-dimensional Cauchy lies;
+- the **thumb's sphere**, x² + y² + z² = H² about P, the thumb on every direction;
+- the **near sphere**, the one sphere through P and the pick round about the look, its diameter P to the pick.
+
+Inversion in the thumb's sphere (d ↦ H²/d on every ray, the distance corner's own exchange) leaves the thumb's sphere
+where it is and swaps the other two: the screen and the near sphere are each other's inversion, the pick kept, P traded
+with the horizon. Point for point it is exact: in one sweep the near circle's point is 1/conj of the line's,
+(1 + is)/(1 + s²) against 1 + is, and the read's even turn lands evenly round it; in space it is 1/q̄, but the measure
+does not follow, the read's law being the near sphere's even law times √(1 + s²)/2. Projection from P, not inversion, is
+what carries the thumb's sphere onto the screen measure for measure: divided by x² its equation is
+1 + a² + b² = (H/x)², its area H²·da·db/(1 + a² + b²)^(3/2) with H only a factor, and over the front half that is the
+two-dimensional Cauchy exactly (in the plane, H·ds/(1 + s²), the Cauchy of the circle). This is "The paper in one
+equation" carrying the measure as well as the equation.
+
+What the pick gives and what takes π. With the pick come the Cauchy's heat about the look, its ratios, the corner
+splitting it in half by the exchange, and its shares round the look (1 − 1/√(1 + r²), half within √3): none with π.
+Every total takes π: the sphere's area 4πH² and its closing, and equally the 1/(2π) that makes the heat a probability.
+So the sphere is not had. It is the thumb inferred on every direction, and π is that inference, the turn completed. **The
+Cauchy is the single vantage's, given by the pick; the sphere held whole, closed and even, is the dual vantage's,
+inferred with π.** Of the near sphere one read reaches every point (each direction in front lands on it once); what it
+lacks is the closing and an even measure.
+
+Between the pick and the inferred whole, reads find the sphere's bend without π, one difference at a time: one read a
+direction, two a distance (parallax, a first difference), three a curvature (a second). On a curve three points fix the
+circle through them, curvature² = 16·Area²/(a²b²c²) in fractions (Menger); in a line, none. On a surface three reads in
+a loop, each carried to the next, come back turned by the triangle's excess, area/R² (Girard), its half-slope a fraction
+(Van Oosterom–Strackee): the same leftover as the loops among standpoints after "Two boosts joined" below (TLP, MNY). The curvature comes in
+steps or thumbs, in a unit only with an amount carried in; added up over the whole it is 4π, the sphere again. The parts
+are classical (inversion, the Riemann sphere, central projection, Menger, Girard, Gauss–Bonnet); the sorting is the
+paper's. `thumb-sphere.html` draws the three surfaces; the runs are in the runs file, §8 (SCI).
+
 **A cube of dots, read from one of them.** Lay a box of dots one unit apart, the DHV's, 12 a side, stand at one dot and
 look at another, and colour every dot by the read's heat, cos³α × sech(ln(d/H)), the thumb set on the dot looked at
 (`heat-cube.html`). The cube never changes, only its colours, and only when the look does. Choosing what to look at is

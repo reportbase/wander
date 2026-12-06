@@ -523,3 +523,18 @@ share elsewhere".*
     corrected to an amplitude, R1488); R(n) = R(1/n); a random rational incidence refracts to a rational slope 5 times in 329.
   - The Smith chart: Γ(ix) = −1/w(x); a line tangent addition, Γ′ = Γ·w(t)⁻¹; a quarter-wave z ↦ 1/z, Γ ↦ −Γ; Z₀ the unit.
 
+## 8. From §8: the sphere and the Cauchy from one pick (SCI)
+
+`plans/sci-plan.md`, `runs/sci/`; SPN R1508–R1514. Exact (sympy), predictions first.
+
+- Run 1: P1's space check killed by my code (`nsimplify` on exact fractions); run 1b: P1–P8 not killed, P9 killed. Points:
+  σ = 1/conj(1 + is) in one sweep, 1/q̄ in space, d_s·d_l = H². The corner s = 1 the near sphere's equator (a mirror)
+  and the screen's one-thumb circle (r ↔ 1/r). The measure: equal in one sweep; in space the read's law is the near
+  sphere's even law times √(1 + s²)/2. P9 killed: the read is even by area on the thumb's ball and on a spun lemniscate
+  f² = c·sin 2α, not only on the ball.
+- Run 2 (R1512): x² + y² + z² = H² over x², area H²·da·db/(1 + a² + b²)^(3/2) (squares compared; unsquared sympy left the
+  root unsimplified and read False), front half 2πH², the share the 2D Cauchy exactly, H gone; in the plane 1/(π(1 + s²)).
+- R1513 (no run): the Cauchy with the pick, the sphere inferred with π.
+- Run 3 (R1514): three rational points on a circle of radius 7/2, curvature² = 4/49 exactly; collinear 0; three rational
+  points of the unit sphere read in a loop come back turned by the excess, tan(E/2) = 1/6 and 1770794/1929881, equal to
+  Van Oosterom–Strackee's. Two vacuous "ok" lines in a first draft taken out before the record.
