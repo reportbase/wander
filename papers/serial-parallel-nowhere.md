@@ -7689,6 +7689,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1522** (6 Dec 2026; Tom: "The sweeps are the same structurally, but they each have their own selected thumb.   Can
+  writes be laid down uniformly ?  Can you write a sphere?"; then "Yes", to recording Claude's answer): **every sweep the
+  same structure with its own thumb, so a read is uniform with nothing carried; writes are uniform only with one stride
+  carried (a unit, a premise), without end on a plane, on a sphere all alike only as one orbit of a finite group of
+  turns: rings for cyclic and dihedral groups (R1519's circle), at most 60 (120 with reflections) spread over the sphere;
+  past that the curvature shows as defects, 12 for a hexagonal covering (Euler's 2; each pentagon a deficit of π/3, Descartes's
+  4π in all). A ball can be written (a lapped ball, a thing with size); the exact sphere is the limit, inferred with π.**
+  The groups and counts classical; the 12 defects as the write's form of π Claude's reading. *Reads and Writes* §8,
+  essay 39 §6.
 - **R1521** (6 Dec 2026; Tom: "But the sweep itself is invarient, always the same. How the sweeps organize is the
   difference."; "Add it to the papers and essays and merge"): **the sweep never changes; the shape is how sweeps are
   organized** (one axis a circle, every axis a sphere, every axis with one singled out by spin a spheroid, the thumb or
