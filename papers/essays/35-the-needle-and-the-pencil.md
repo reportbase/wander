@@ -30,6 +30,11 @@ stands. A new pivot is parallax: it places things, and it needs the earlier look
 thumb, and with it the corner and the focus. A new trace from the same pivot recentres the same stage (R1168) and gives
 new directions, but no place.
 
+In space the pick does more than set the thumb. The one sphere through the needle and the pencil, round about the line
+between them, has that line as its diameter; the one plane through the pencil, square to it, is where the read's Cauchy
+lies; and turning the plane inside out through the ball of one thumb about the needle gives the sphere. A compass set once
+has fixed both, and the map between them (SPN R1510; `thumb-sphere.html`).
+
 With the thumb as the hypotenuse, its legs are the shares h and v. They run over every way h and v can stand in one
 facing, from all of h to all of v, with h² + v² = 1. **One facing is the legs.** More facings close the shape: two give
 the semicircle, four the circle, eight the sphere. But they do not add a dimension. The number of legs sets that: two

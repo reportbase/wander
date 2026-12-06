@@ -19,7 +19,7 @@ other. The fifth essay added a second party and found that most of what mattered
 question. Of everything a read has in the plane, what is a fact about reads, and what is a fact about the plane?
 
 *Demos: `plane-sphere.html` (the four parts as one curve in the plane and three on the sphere, walkers released at the
-standpoint, and a book turned two ways); `central-reader.html` (step 5, a standpoint off the centre of a circle: its uniform turn lands unevenly, and the
+standpoint, and a book turned two ways); `thumb-sphere.html` (the sphere and the Cauchy from one pick, inverses in the thumb's ball); `central-reader.html` (step 5, a standpoint off the centre of a circle: its uniform turn lands unevenly, and the
 landing, doubled less the uniform, is harmonic measure); `one-read.html` (the landing point ½e^(2iθ) and the Cayley
 disc); `boost-sky.html` (a sky seen under a boost: the spherical Cauchy); `wedge.html` (step 7, position, then sweep);
 `sphere-cube.html` (step 7, altitude and azimuth).*
@@ -251,6 +251,18 @@ five dimensions alike, checked at thirty digits. What breaks the agreement is a 
 standpoint. Inside a ball, from halfway out, the share landing within 45° of straight ahead is 0.482 for the walker and
 0.359 for the straight turn. The Cauchy has other routes besides these two: a pole off the line, a sum, a Möbius map. All
 reach the same measure on a flat boundary, and only what their height tracks tells them apart (`plans/cauchy-routes.md`).
+
+**The sphere and the Cauchy, from one pick** (SPN R1508–R1510; SCI). Take a point and pick another one thumb along the
+look. That pick fixes two surfaces with nothing else chosen: the one sphere through both points round about the look (its
+diameter the thumb) and the one plane through the pick square to the look, where the read's two-dimensional Cauchy lies.
+Inversion in the ball of one thumb about the point carries either onto the other: the pick stays, the point and the
+horizon trade places, and on every ray the two distances multiply to one thumb squared. In one sweep the sphere's point is
+1/conj of the line's, σ = 1/conj(1 + is), and the even turn lands evenly round the sphere's circle: there sphere and
+Cauchy are one measure in two charts. In space the points still invert exactly (σ = 1/q̄), but the measure does not
+follow: the read's law is the sphere's even law times √(1 + s²)/2. That factor is this essay's subject seen once more:
+what the plane gives whole, space keeps for points and loses for the measure. The thumb's corner, s = 1, is the sphere's
+equator and the plane's one-thumb circle; the sphere swaps s and 1/s by a mirror, the plane by r ↔ 1/r. The pieces are
+classical (inversion, Riemann's sphere); that one pick from a standpoint sets both is the reading.
 
 ---
 
