@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>The sphere and the Cauchy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Serif+Display&display=swap">
+    <!--
+    thumb-sphere.html: the sphere and the Cauchy from one point (6 December 2026, SPN R1508; Tom: "What we need is a
+    visualization of the cauchy in 3 dimensions in terms of the sphere. Let's say the sphere and the cauchy start from the
+    same point in space. The sphere wraps around in 3 dimensions and comes back to the same point. The cauchy starts from the
+    same point, but instead of wrapping, it goes to the horizon. In both cases, the near and far fields are defined by the
+    thumb.").
+
+    One point P (the pivot) and one length H (the thumb), the look along +z. The thumb's ball, radius H about P, splits the
+    near field from the far. Two surfaces start at P's look and meet at C = P + H·look, the corner:
+
+      the sphere: diameter P to C, inside the thumb's ball. A ray from P at slope s off the look meets it at
+                  H·(s, 1)/(1 + s²) (along the look 1, across it s), the Thales point, H/√(1 + s²) from P. As s runs to
+                  the horizon the point runs back to P: the sphere wraps round and comes home. Near field, all of it.
+      the Cauchy: the plane square to the look at C, H·(s, 1), H·√(1 + s²) from P. As s runs on, the point runs out
+                  without end: the horizon, never reached. Far field, all of it.
+
+    The two distances multiply to H² on every ray (the exchange d ↔ H²/d; classically the sphere is the plane inverted in the
+    thumb's ball), so one direction reads the same number on both, 1/√(1 + s²) as d/H on the sphere and as H/d on the plane.
+    They touch only at C (s = 0), the one place one thumb from P. Every point is worked out in slopes and fractions; the only
+    root is √(1 + s²) (the distances), and the azimuth's cos and sin are the drawing's (the DHV's chart, used to lay the mesh).
+
+    Colour: the read's heat of each direction, (1 + s²)^(-3/2) (cos³ off the look: the 2D Cauchy per unit of the plane), the
+    same colour on both surfaces for the same direction. The dots: uniform directions over the front hemisphere, landed on
+    both: on the plane they thin to the horizon (the Cauchy); on the sphere they crowd back toward P (per area √(1 + s²)).
+    The heat within slope s is 1 − 1/√(1 + s²) of the whole, a half at s = √3.
+
+    The slider is t = s/(1 + s) (the sweep's share on the line h + v = 1, rational both ways). ▶ sweeps one ray through the
+    look, s from one horizon through C to the other: the sphere's track closes, the plane's does not.
+    ?t=&az=<degrees>&H=<log2 H>&dots=0&heat=0&play=1&about=1
+    Hook window.__thumbSphere: sphereAt(s, az), planeAt(s, az), dist(s), share(s), counts(), set({…}), state(), frames, webgl.
+    -->
+    <script type="importmap">{ "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
+    <style>
+    :root { --bg: #07090f; --ink: #e6e9f2; --dim: #8a91a8; --gold: #f2c14e; --teal: #4fd1c5; --violet: #a78bfa }
+    html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font: 13px/1.45 'DM Mono', ui-monospace, monospace; overflow: hidden }
+    canvas#stage { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; touch-action: none }
+    .glass { background: rgba(14, 18, 30, .84); border: 1px solid rgba(255,255,255,.08); border-radius: 12px; backdrop-filter: blur(6px) }
+    #menuBtn { position: fixed; top: 14px; left: 14px; z-index: 7; width: 38px; height: 38px; font-size: 18px }
+    #panel { position: fixed; top: 60px; left: 14px; width: 340px; padding: 12px 14px; max-height: calc(100vh - 80px); overflow: auto; z-index: 6 }
+    #panel.off { display: none }
+    h1 { font: 24px/1.1 'DM Serif Display', serif; margin: 0 0 6px }
+    .sub { color: var(--dim); margin: 0 0 8px }
+    .ctl { display: grid; grid-template-columns: 6.5em 1fr 4.5em; gap: 6px; align-items: center; margin: 6px 0 }
+    .ctl output { text-align: right; color: var(--gold) }
+    .row { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 }
+    button { background: #1b2236; color: var(--ink); border: 1px solid #2c3550; border-radius: 8px; padding: 5px 9px; font: inherit; cursor: pointer; min-height: 30px }
+    button.on { background: #2b3554; border-color: var(--gold); color: var(--gold) }
+    #read { white-space: pre-wrap; margin-top: 8px }
+    #read b { color: var(--gold); font-weight: 500 }
+    .t { color: var(--dim); font-size: 12px }
+    .t b { color: var(--ink); font-weight: 500 }
+    .near { color: var(--teal) } .far { color: var(--violet) } .cor { color: var(--gold) }
+    #nogl { position: fixed; inset: 0; display: none; place-items: center; text-align: center; color: var(--dim) }
+    @media (max-width: 760px) { #panel { top: auto; bottom: 10px; width: calc(100vw - 48px); max-height: 50vh } }
+    </style>
+</head>
+<body>
+<canvas id="stage"></canvas>
+<div id="nogl">This page needs WebGL to draw. The hook window.__thumbSphere still answers.</div>
+<button id="menuBtn" class="glass" title="menu">☰</button>
+<div id="panel" class="glass">
+    <h1>The sphere and the Cauchy</h1>
+    <p class="sub">One point, one thumb. The <span class="near">sphere</span> wraps round and comes home; the
+    <span class="far">Cauchy</span> runs on to the horizon. They touch at the <span class="cor">corner</span>, one thumb out.</p>
+    <div class="ctl"><label for="t">slope s</label><input id="t" type="range" min="0" max="0.995" step="0.001"><output id="tOut"></output></div>
+    <div class="ctl"><label for="az">round the look</label><input id="az" type="range" min="0" max="360" step="1"><output id="azOut"></output></div>
+    <div class="ctl"><label for="h">thumb H</label><input id="h" type="range" min="-2" max="2" step="0.1"><output id="hOut"></output></div>
+    <div class="row">
+        <button id="play">▶ sweep one ray</button>
+        <button id="dots" class="on">dots</button>
+        <button id="heat" class="on">heat</button>
+        <button id="about">about</button>
+    </div>
+    <div id="read"></div>
+    <div id="aboutText" class="t" style="display:none">
+        <p><b>P</b> is the point both start from; <b>H</b> the thumb. The faint ball of radius H about P is the split: inside it
+        the near field, outside the far.</p>
+        <p>A ray from P at slope s off the look meets the <span class="near">sphere</span> (diameter P to the corner) at
+        H/√(1 + s²) from P and the <span class="far">plane</span> square to the look at the corner at H·√(1 + s²). The two
+        multiply to H² on every ray: one reading, 1/√(1 + s²), is d/H on the sphere and H/d on the plane.</p>
+        <p>As s runs to the horizon, the sphere's point runs back to P: the round closes, held whole. The plane's point runs
+        out without end: the Cauchy's horizon, never reached. The sphere is all near field, the Cauchy all far field; they
+        share only the corner, s = 0, one thumb from P.</p>
+        <p>Colour is the read's heat of each direction, (1 + s²)<sup>−3/2</sup>, the same on both. The heat within slope s is
+        1 − 1/√(1 + s²) of the whole: a half at s = √3. Scaling the world (H with it) moves no reading.</p>
+    </div>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+// ── the geometry, in slopes (no angle for the read) ──────────────────────────────────────────────────────────────
+// s: slope off the look; (cx, cy): the azimuth's unit direction across the look (the drawing's).
+const Q = new URLSearchParams(location.search);
+const num = (k, d) => { const v = parseFloat(Q.get(k)); return isFinite(v) ? v : d; };
+const S = {
+    t: Math.min(0.995, Math.max(0, num('t', 0.5))),
+    az: num('az', 30),
+    H: Math.pow(2, num('H', 0)),
+    dots: Q.get('dots') !== '0',
+    heat: Q.get('heat') !== '0',
+    playing: Q.get('play') === '1',
+    about: Q.get('about') === '1',
+};
+const sOf = t => t / (1 - t);                       // the sweep's share on h + v = 1, back to the slope
+const tOf = s => s / (1 + s);
+const azDir = az => [Math.cos(az * Math.PI / 180), Math.sin(az * Math.PI / 180)];   // the drawing's azimuth
+function sphereAt(s, az, H = S.H) {                 // the Thales point: H·(s, 1)/(1 + s²)
+    const [cx, cy] = azDir(az), q = H / (1 + s * s);
+    return [q * s * cx, q * s * cy, q];
+}
+function planeAt(s, az, H = S.H) {                  // the plane square to the look at the corner: H·(s, 1)
+    const [cx, cy] = azDir(az);
+    return [H * s * cx, H * s * cy, H];
+}
+const dist = (s, H = S.H) => ({ sphere: H / Math.sqrt(1 + s * s), plane: H * Math.sqrt(1 + s * s) });
+const heatOf = s => Math.pow(1 + s * s, -1.5);      // the read's heat per unit of the plane (cos³ off the look)
+const share = s => 1 - 1 / Math.sqrt(1 + s * s);    // the heat within slope s
+
+// ── the drawing ──────────────────────────────────────────────────────────────────────────────────────────────────
+const canvas = document.getElementById('stage');
+let renderer = null;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true }); } catch (e) { renderer = null; }
+const hook = { frames: 0, webgl: !!renderer };
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x07090f);
+scene.fog = new THREE.Fog(0x07090f, 6, 14);
+const camera = new THREE.PerspectiveCamera(45, 1, 0.01, 400);
+camera.position.set(6.2, 3.0, -2.2);
+let controls = null;
+if (renderer) {
+    renderer.setPixelRatio(Math.min(2, devicePixelRatio || 1));
+    controls = new OrbitControls(camera, canvas);
+    controls.target.set(0, 0, 1);
+    controls.enableDamping = true;
+} else document.getElementById('nogl').style.display = 'grid';
+
+const world = new THREE.Group();          // everything scales with H through this group (drawn at H = 1)
+scene.add(world);
+
+// colour ramp for the heat (dark → violet → teal → gold → white)
+const RAMP = [[0.08, 0.09, 0.15], [0.23, 0.16, 0.43], [0.17, 0.5, 0.63], [0.31, 0.82, 0.77], [0.95, 0.76, 0.31], [1, 0.96, 0.85]];
+function ramp(x) {
+    x = Math.max(0, Math.min(1, x)) * (RAMP.length - 1);
+    const i = Math.min(RAMP.length - 2, Math.floor(x)), f = x - i, a = RAMP[i], b = RAMP[i + 1];
+    return [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f];
+}
+const PLAIN_NEAR = [0.31, 0.82, 0.77], PLAIN_FAR = [0.65, 0.55, 0.98];
+
+// One polar grid of directions, rings by t (the share on h + v = 1), laid on both surfaces.
+const RINGS = 180, SEGS = 96, TMAX = 0.997;
+function surface(at, plain) {
+    const pos = [], col = [], idx = [];
+    for (let i = 0; i <= RINGS; i++) {
+        const t = TMAX * i / RINGS, s = sOf(t);
+        for (let j = 0; j <= SEGS; j++) {
+            const p = at(s, 360 * j / SEGS, 1);
+            pos.push(p[0], p[1], p[2]);
+            col.push(0, 0, 0);
+        }
+    }
+    for (let i = 0; i < RINGS; i++) for (let j = 0; j < SEGS; j++) {
+        const a = i * (SEGS + 1) + j, b = a + SEGS + 1;
+        idx.push(a, b, a + 1, a + 1, b, b + 1);
+    }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+    g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+    g.setIndex(idx);
+    g.computeVertexNormals();
+    const m = new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.DoubleSide, transparent: true, opacity: 0.8, depthWrite: false });
+    const mesh = new THREE.Mesh(g, m);
+    mesh.userData.plain = plain;
+    return mesh;
+}
+function paint(mesh) {
+    const c = mesh.geometry.attributes.color;
+    for (let i = 0; i <= RINGS; i++) {
+        const s = sOf(TMAX * i / RINGS);
+        const rgb = S.heat ? ramp(Math.pow(heatOf(s), 0.45)) : mesh.userData.plain;
+        for (let j = 0; j <= SEGS; j++) c.setXYZ(i * (SEGS + 1) + j, rgb[0], rgb[1], rgb[2]);
+    }
+    c.needsUpdate = true;
+}
+const sphereMesh = surface(sphereAt, PLAIN_NEAR), planeMesh = surface(planeAt, PLAIN_FAR);
+sphereMesh.material.opacity = 0.62;
+planeMesh.material.opacity = 0.5;
+world.add(sphereMesh, planeMesh);
+
+// the thumb's ball: the near/far split
+const thumbBall = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 24),
+    new THREE.MeshBasicMaterial({ color: 0xf2c14e, wireframe: true, transparent: true, opacity: 0.07 }));
+world.add(thumbBall);
+// P, C, the look
+function marker(color, r) {
+    const m = new THREE.Mesh(new THREE.SphereGeometry(r, 20, 12), new THREE.MeshBasicMaterial({ color }));
+    world.add(m); return m;
+}
+const mP = marker(0xffffff, 0.035), mC = marker(0xf2c14e, 0.04);
+mC.position.set(0, 0, 1);
+const lookLine = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0, 0, -0.4), new THREE.Vector3(0, 0, 1)]),
+    new THREE.LineDashedMaterial({ color: 0x8a91a8, dashSize: 0.05, gapSize: 0.04 }));
+lookLine.computeLineDistances(); world.add(lookLine);
+
+// the ray at (s, az), its two landings
+const ray = new THREE.Line(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.85 }));
+world.add(ray);
+const mS = marker(0x4fd1c5, 0.035), mL = marker(0xa78bfa, 0.045);
+
+// the tracks of one ray swept through the look: the sphere's closes, the plane's runs off
+const N_TR = 600;
+function track(at) {
+    const pts = [];
+    for (let k = 0; k <= N_TR; k++) {
+        const v = -0.999 + 1.998 * k / N_TR, s = Math.abs(v) / (1 - Math.abs(v));
+        pts.push(new THREE.Vector3(...at(s, S.az + (v < 0 ? 180 : 0), 1)));
+    }
+    return pts;
+}
+const trS = new THREE.Line(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: 0x4fd1c5 }));
+const trL = new THREE.Line(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: 0xa78bfa }));
+world.add(trS, trL);
+
+// uniform directions over the front hemisphere (even in the height along the look: Archimedes), landed on both
+const N_DOTS = 1600;
+const dirs = [];
+for (let i = 0; i < N_DOTS; i++) {
+    const z = 1 - (i + 0.5) / N_DOTS;                 // the share along the look, even
+    const r = Math.sqrt(1 - z * z), a = i * Math.PI * (3 - Math.sqrt(5));   // the drawing's golden turn
+    dirs.push({ s: r / z, az: a * 180 / Math.PI });
+}
+function dotCloud(at, color, size) {
+    const pos = [];
+    for (const d of dirs) pos.push(...at(d.s, d.az, 1));
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+    return new THREE.Points(g, new THREE.PointsMaterial({ color, size, sizeAttenuation: true, transparent: true, opacity: 0.9 }));
+}
+const dotsS = dotCloud(sphereAt, 0xe6fffb, 0.012), dotsL = dotCloud(planeAt, 0xf1ecff, 0.03);
+world.add(dotsS, dotsL);
+
+// ── the panel ──────────────────────────────────────────────────────────────────────────────────────────────────────
+const $ = id => document.getElementById(id);
+const fmt = x => !isFinite(x) ? '∞' : Math.abs(x) >= 1000 ? x.toExponential(2) : x.toFixed(x >= 100 ? 1 : 3);
+let sweepV = -0.99;
+function update() {
+    const s = sOf(S.t), d = dist(s);
+    world.scale.setScalar(S.H);
+    const a = sphereAt(s, S.az, 1), b = planeAt(s, S.az, 1);
+    mS.position.set(...a); mL.position.set(...b);
+    ray.geometry.setFromPoints([new THREE.Vector3(0, 0, 0), new THREE.Vector3(...b)]);
+    trS.geometry.setFromPoints(track(sphereAt)); trL.geometry.setFromPoints(track(planeAt));
+    paint(sphereMesh); paint(planeMesh);
+    dotsS.visible = dotsL.visible = S.dots;
+    $('t').value = S.t; $('tOut').textContent = fmt(s);
+    $('az').value = ((S.az % 360) + 360) % 360; $('azOut').textContent = Math.round($('az').value) + '°';
+    $('h').value = Math.log2(S.H); $('hOut').textContent = fmt(S.H);
+    $('play').classList.toggle('on', S.playing); $('dots').classList.toggle('on', S.dots); $('heat').classList.toggle('on', S.heat);
+    $('aboutText').style.display = S.about ? 'block' : 'none'; $('about').classList.toggle('on', S.about);
+    const r = 1 / Math.sqrt(1 + s * s);
+    $('read').innerHTML =
+        `slope s <b>${fmt(s)}</b>   heat <b>${fmt(heatOf(s))}</b>\n` +
+        `<span class="near">sphere</span> d <b>${fmt(d.sphere)}</b>   d/H <b>${fmt(r)}</b>  near\n` +
+        `<span class="far">plane</span>  d <b>${fmt(d.plane)}</b>   H/d <b>${fmt(r)}</b>  far\n` +
+        `product <b>${fmt(d.sphere * d.plane)}</b> = H² <b>${fmt(S.H * S.H)}</b>\n` +
+        `heat within s <b>${fmt(share(s))}</b>  (½ at s = √3)\n` +
+        (s === 0 ? `<span class="cor">at the corner: both one thumb from P</span>` :
+            `as s → ∞: sphere → P (home), plane → horizon`);
+}
+function set(o) { Object.assign(S, o); if (o.t != null) S.t = Math.min(0.995, Math.max(0, o.t)); update(); return state(); }
+function state() {
+    const s = sOf(S.t), d = dist(s);
+    return { t: S.t, s, az: S.az, H: S.H, sphere: sphereAt(s, S.az), plane: planeAt(s, S.az), dSphere: d.sphere, dPlane: d.plane,
+        product: d.sphere * d.plane, heat: heatOf(s), share: share(s), dots: S.dots, heatOn: S.heat, playing: S.playing };
+}
+// counts over the dots: near (within the thumb) and far, by surface
+function counts() {
+    let sNear = 0, pFar = 0, sMax = 0, pMin = Infinity;
+    for (const d of dirs) {
+        const e = dist(d.s, 1);
+        if (e.sphere <= 1 + 1e-12) sNear++;
+        if (e.plane >= 1 - 1e-12) pFar++;
+        sMax = Math.max(sMax, e.sphere); pMin = Math.min(pMin, e.plane);
+    }
+    let half = 0; for (const d of dirs) if (d.s <= Math.sqrt(3)) half++;
+    return { n: dirs.length, sphereNear: sNear, planeFar: pFar, sphereMax: sMax, planeMin: pMin, withinRoot3: half / dirs.length };
+}
+$('t').oninput = e => set({ t: +e.target.value });
+$('az').oninput = e => set({ az: +e.target.value });
+$('h').oninput = e => set({ H: Math.pow(2, +e.target.value) });
+$('play').onclick = () => { S.playing = !S.playing; sweepV = -0.99; update(); };
+$('dots').onclick = () => set({ dots: !S.dots });
+$('heat').onclick = () => set({ heat: !S.heat });
+$('about').onclick = () => set({ about: !S.about });
+$('menuBtn').onclick = () => $('panel').classList.toggle('off');
+
+window.__thumbSphere = Object.assign(hook, { sphereAt, planeAt, dist, share, heatOf, sOf, tOf, counts, set, state });
+
+function resize() {
+    const w = innerWidth, h = innerHeight;
+    camera.aspect = w / h; camera.updateProjectionMatrix();
+    if (renderer) renderer.setSize(w, h, false);
+}
+addEventListener('resize', resize); resize();
+update();
+let last = performance.now();
+function frame(now) {
+    const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    if (S.playing) {           // one ray swept through the look: s from one horizon, through C, to the other
+        sweepV += dt * 0.18;
+        if (sweepV > 0.99) sweepV = -0.99;
+        const v = sweepV, s = Math.abs(v) / (1 - Math.abs(v));
+        S.t = Math.min(0.995, tOf(s));
+        const az0 = ((S.az % 180) + 180) % 180;
+        S.az = v < 0 ? az0 + 180 : az0;
+        update();
+    }
+    if (renderer) { controls.update(); renderer.render(scene, camera); hook.frames++; }
+    requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
