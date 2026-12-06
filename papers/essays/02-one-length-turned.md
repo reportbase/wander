@@ -456,11 +456,21 @@ equation leaves out is the paint, which is the second test. Said in parts: H, V 
 sphere (an ellipsoid, unless written equal); H, H and H, one thumb crossed with itself, make the read's Cauchy.
 
 The division carries the measure too, not only the equation (SPN R1512; SCI run 2). Take the thumb's sphere,
-x² + y² + z² = H², the thumb held out in every direction; any point picked one thumb away lies on it. In the readings its
+x² + y² + z² = H², the thumb held out in every direction. A pick is one thumb along one direction; the sphere is that thumb
+inferred on every direction, and the inference takes π (SPN R1513). In the readings its
 point sits at x = H/√(1 + s² + s₂²), and its area is H²·ds·ds₂/(1 + s² + s₂²)^(3/2), H only a factor. Divided by the
 front half's 2πH², that is the two-dimensional Cauchy exactly; in the plane, H·ds/(1 + s²) over πH, the Cauchy of the
 circle. The step is the ray from the pivot carrying each point of the sphere out to the screen one thumb along the look:
 even area on the thumb's sphere becomes the read's heat on the screen, measure for measure.
+
+Where π enters is worth seeing. The heat's shape, 1/(1 + s² + s₂²)^(3/2), comes with the pick and has no π; nor has the
+share round the look within a reading, 1 − 1/√(1 + s² + s₂²), since the whole way round the look stands on both sides and
+cancels. π comes in only with a total: the front half's 2πH², the 1/(2π) that makes the heat a probability, the sphere's
+4πH² and its closing. That is the line between the two vantages. From a pivot and a pick the Cauchy comes directly; the
+sphere held whole is inferred, with π (R1513). Between them, reads can find the sphere's bend without π, one difference at
+a time: one read a direction, two a distance (parallax), three a curvature, three points fixing a circle, or three reads in
+a loop coming back turned by the triangle's excess (R1514; SCI run 3). Curvature is local; adding it up over the whole,
+4π, is the sphere again, and π's work.
 
 ### Circular mathematics without V
 
