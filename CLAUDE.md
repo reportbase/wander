@@ -306,6 +306,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   π becomes appropriate, to its precision) and §2; no physics changed.
   R1528 (Tom: "Update the demos with the physics changes"): R1527 in the "In physics" notes of `one-read.html`,
   `ladder.html` and their `demos.html` cards; visible wording only.
+  R1529 (Tom: "Update the essays with the physics changes"): R1527 in the "In physics" paragraphs of essays 6, 15, 17.
   SCI (`plans/sci-plan.md` + `runs/sci/sci.py`, SPN R1509; Tom: "Something like sphere = 1/cauchy"), exact, predictions
   first. The sphere is 1/conj of the line in one sweep, 1/q̄ in space (inversion in the thumb's ball). 2σ − 1 is Euler's
   landing point. The corner s = 1: a mirror on the sphere, r ↦ 1/r on the line. In one sweep the read's even turn is the

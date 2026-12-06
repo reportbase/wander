@@ -339,7 +339,8 @@ places a computer counts on it are a counted sampling, useful and not the thing 
 is a standpoint z = m + iγ, the line's centre the rate, its half-width the fading. A photograph's dark corners are the
 cos³ law of illumination and a lens's cos⁴. And seeds are this essay's caution met in data: wind-dispersed seed kernels
 have fat tails but not the turn's shape (median p 0.10 against the turn's ½), a mixture over wind speeds (*Reads and
-Writes in Physics* (`../reads-and-writes-physics.md`), §4.3, §6.1, §11).
+Writes in Physics* (`../reads-and-writes-physics.md`), §4.3, §6.1, §11). The heat's own form is 1/(1 + s²) with no
+constant; the 1/π or 2/π that makes a line's profile a probability is the DHV's total, which no read uses (§2; R1524).
 
 ## 11. What it changes
 
