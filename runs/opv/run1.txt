@@ -1,0 +1,45 @@
+O1, O2, O5 done
+O4 done
+O3 done
+O1: pivots 48 | events are the visible vertices: True | nullity = 2n - v + 1: True | turn and scale in the kernel: True
+   family modulo turn and scale = nullity - 2 = 2n - v - 1: True
+   star12 [(12, 5, 20), (12, 7, 18), (12, 6, 19), (12, 5, 20), (12, 5, 20), (12, 7, 18)]
+   star20 [(20, 10, 31), (20, 12, 29), (20, 7, 34), (20, 6, 35), (20, 10, 31), (20, 8, 33)]
+   star30 [(30, 8, 53), (30, 8, 53), (30, 11, 50), (30, 11, 50), (30, 9, 52), (30, 10, 51)]
+   star40 [(40, 11, 70), (40, 14, 67), (40, 14, 67), (40, 12, 69), (40, 15, 66), (40, 11, 70)]
+   U [(8, 5, 12), (8, 3, 14), (8, 5, 12), (8, 3, 14), (8, 5, 12), (8, 5, 12)]
+   comb [(12, 3, 22), (12, 3, 22), (12, 3, 22), (12, 7, 18), (12, 7, 18), (12, 3, 22)]
+   Lpocket [(10, 3, 18), (10, 8, 13), (10, 6, 15), (10, 3, 18), (10, 7, 14), (10, 7, 14)]
+   spiral [(14, 3, 26), (14, 5, 24), (14, 3, 26), (14, 3, 26), (14, 3, 26), (14, 3, 26)]
+O2: steps 96 | nullity = n1 + 2 n0 (+ collinear): True | any collinear: 0
+   star12 [('1/10', 5, 0, 7, 14), ('1/2', 5, 0, 7, 14), ('1/10', 7, 0, 5, 10), ('1/2', 5, 3, 4, 11), ('1/10', 6, 0, 6, 12), ('1/2', 6, 0, 6, 12), ('1/10', 5, 0, 7, 14), ('1/2', 5, 0, 7, 14), ('1/10', 5, 0, 7, 14), ('1/2', 5, 0, 7, 14), ('1/10', 7, 0, 5, 10), ('1/2', 7, 0, 5, 10)]
+   star20 [('1/10', 10, 0, 10, 20), ('1/2', 9, 1, 10, 21), ('1/10', 12, 0, 8, 16), ('1/2', 7, 5, 8, 21), ('1/10', 6, 1, 13, 27), ('1/2', 7, 1, 12, 25), ('1/10', 6, 0, 14, 28), ('1/2', 6, 0, 14, 28), ('1/10', 10, 0, 10, 20), ('1/2', 10, 0, 10, 20), ('1/10', 8, 0, 12, 24), ('1/2', 8, 0, 12, 24)]
+   star30 [('1/10', 8, 0, 22, 44), ('1/2', 8, 0, 22, 44), ('1/10', 8, 1, 21, 43), ('1/2', 8, 1, 21, 43), ('1/10', 11, 0, 19, 38), ('1/2', 10, 2, 18, 38), ('1/10', 11, 0, 19, 38), ('1/2', 11, 0, 19, 38), ('1/10', 9, 1, 20, 41), ('1/2', 8, 1, 21, 43), ('1/10', 10, 0, 20, 40), ('1/2', 10, 0, 20, 40)]
+   star40 [('1/10', 11, 0, 29, 58), ('1/2', 10, 3, 27, 57), ('1/10', 13, 2, 25, 52), ('1/2', 8, 9, 23, 55), ('1/10', 14, 0, 26, 52), ('1/2', 12, 2, 26, 54), ('1/10', 12, 0, 28, 56), ('1/2', 12, 0, 28, 56), ('1/10', 15, 0, 25, 50), ('1/2', 14, 1, 25, 51), ('1/10', 11, 0, 29, 58), ('1/2', 11, 0, 29, 58)]
+   U [('1/10', 5, 0, 3, 6), ('1/2', 5, 1, 2, 5), ('1/10', 3, 0, 5, 10), ('1/2', 3, 0, 5, 10), ('1/10', 5, 0, 3, 6), ('1/2', 5, 0, 3, 6), ('1/10', 3, 0, 5, 10), ('1/2', 3, 0, 5, 10), ('1/10', 5, 0, 3, 6), ('1/2', 5, 0, 3, 6), ('1/10', 5, 0, 3, 6), ('1/2', 5, 0, 3, 6)]
+   comb [('1/10', 3, 0, 9, 18), ('1/2', 3, 0, 9, 18), ('1/10', 3, 0, 9, 18), ('1/2', 3, 0, 9, 18), ('1/10', 2, 1, 9, 19), ('1/2', 3, 0, 9, 18), ('1/10', 7, 0, 5, 10), ('1/2', 7, 0, 5, 10), ('1/10', 7, 0, 5, 10), ('1/2', 7, 0, 5, 10), ('1/10', 3, 0, 9, 18), ('1/2', 3, 0, 9, 18)]
+   Lpocket [('1/10', 3, 0, 7, 14), ('1/2', 3, 0, 7, 14), ('1/10', 8, 0, 2, 4), ('1/2', 8, 0, 2, 4), ('1/10', 6, 1, 3, 7), ('1/2', 6, 1, 3, 7), ('1/10', 3, 0, 7, 14), ('1/2', 2, 1, 7, 15), ('1/10', 7, 0, 3, 6), ('1/2', 7, 0, 3, 6), ('1/10', 7, 0, 3, 6), ('1/2', 7, 0, 3, 6)]
+   spiral [('1/10', 3, 0, 11, 22), ('1/2', 2, 1, 11, 23), ('1/10', 5, 0, 9, 18), ('1/2', 4, 2, 8, 18), ('1/10', 3, 0, 11, 22), ('1/2', 3, 0, 11, 22), ('1/10', 3, 0, 11, 22), ('1/2', 3, 0, 11, 22), ('1/10', 3, 0, 11, 22), ('1/2', 3, 0, 11, 22), ('1/10', 3, 0, 11, 22), ('1/2', 3, 0, 11, 22)]
+O5: composition by tangent addition equals one read: True
+O4: one pivot reads alike at every depth: True
+   eps 1/1000 b 1/100 delta 1/10 found 0.135955  formula 0.121  off +0.124  exact law off +3.2e-19
+   eps 1/1000 b 1/100 delta 1/2  found 0.264706  formula 0.225  off +0.176  exact law off +2.5e-18
+   eps 1/1000 b 1/20  delta 1/10 found 0.0247444  formula 0.0242  off +0.022  exact law off +2.2e-17
+   eps 1/1000 b 1/20  delta 1/2  found 0.0463918  formula 0.045  off +0.031  exact law off +1.8e-17
+   eps 1/1000 b 1/10  delta 1/10 found 0.0122346  formula 0.0121  off +0.011  exact law off +3.9e-17
+   eps 1/1000 b 1/10  delta 1/2  found 0.0228426  formula 0.0225  off +0.015  exact law off +3.6e-17
+   eps 1/10000 b 1/100 delta 1/10 found 0.0122346  formula 0.0121  off +0.011  exact law off +3.9e-17
+   eps 1/10000 b 1/100 delta 1/2  found 0.0228426  formula 0.0225  off +0.015  exact law off +3.6e-17
+   eps 1/10000 b 1/20  delta 1/10 found 0.00242534  formula 0.00242  off +0.002  exact law off +1.2e-16
+   eps 1/10000 b 1/20  delta 1/2  found 0.00451354  formula 0.0045  off +0.003  exact law off +7.4e-17
+   eps 1/10000 b 1/10  delta 1/10 found 0.00121133  formula 0.00121  off +0.001  exact law off +1.6e-16
+   eps 1/10000 b 1/10  delta 1/2  found 0.00225338  formula 0.00225  off +0.002  exact law off +8.6e-17
+O4 within 10%: False
+O3 star12 {'pivots': 604, 'skipped_degenerate': 0, 'neighbour_pairs_differing': 280, 'separated_by_a_vertex_line': 280, 'unexplained': [], 'distinct_strings': 39}
+O3 star20 {'pivots': 604, 'skipped_degenerate': 0, 'neighbour_pairs_differing': 438, 'separated_by_a_vertex_line': 438, 'unexplained': [], 'distinct_strings': 69}
+O3 star30 {'pivots': 606, 'skipped_degenerate': 0, 'neighbour_pairs_differing': 593, 'separated_by_a_vertex_line': 593, 'unexplained': [], 'distinct_strings': 107}
+O3 star40 {'pivots': 601, 'skipped_degenerate': 1, 'neighbour_pairs_differing': 624, 'separated_by_a_vertex_line': 624, 'unexplained': [], 'distinct_strings': 157}
+O3 U {'pivots': 595, 'skipped_degenerate': 0, 'neighbour_pairs_differing': 116, 'separated_by_a_vertex_line': 116, 'unexplained': [], 'distinct_strings': 14}
+O3 comb {'pivots': 607, 'skipped_degenerate': 0, 'neighbour_pairs_differing': 161, 'separated_by_a_vertex_line': 161, 'unexplained': [], 'distinct_strings': 20}
+O3 Lpocket {'pivots': 593, 'skipped_degenerate': 0, 'neighbour_pairs_differing': 193, 'separated_by_a_vertex_line': 193, 'unexplained': [], 'distinct_strings': 28}
+O3 spiral {'pivots': 590, 'skipped_degenerate': 0, 'neighbour_pairs_differing': 144, 'separated_by_a_vertex_line': 144, 'unexplained': [], 'distinct_strings': 18}

@@ -7689,6 +7689,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1507** (6 Dec 2026; Tom: "I want spend sometime with irregular shapes and compare it parallax and standing in place
+  and sweeping the room with your eyes.", then "Yes", to the first direction): OPV (`plans/opv-plan.md`, `runs/opv/opv.py`),
+  exact, predictions first. From one pivot, sweeping with any number of focuses is one read (O5, an identity). The read is
+  the visible vertices in turning order and the edges' jumps, leaving 2n − v − 1 numbers free beyond turn and scale (O1). A
+  notch facing the pivot reads alike at every depth. A step places each vertex both pivots see, in its unit (nullity
+  n₁ + 2n₀, O2), and tells depths apart to ε(D + δ)²/(b − ε(D + δ)). O4 was killed in its letter by my first-order
+  εd²/b, 12–18% low at ε = 10⁻³, b = D/100. The read changes only across lines through vertex pairs (O3, every one of
+  2,549 differing neighbour pairs). A step places and barely adds sight: n₁ is mostly 0 to 3, and on the comb 9 of 12
+  vertices are unseen from both. Seeing more needs pivots elsewhere. Classical; not in any paper.
 - **R1506** (6 Dec 2026; Tom: "Yes", to TCK's aimed takes against the binary pulsars): TCK run 3 (`plans/tck-plan.md`,
   `runs/tck/tck4.mjs`, `tck4-bounds.py`), predictions first. The carried aim (RWC L3) pumps the period by
   π(4μ/M)(v/c)³ an orbit (U1, U2: the mass scaling run 1 guessed, to 0.02%); at the double pulsar's own masses and

@@ -1096,6 +1096,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   geometric mean; Kepler kept exact by its own clock (log-Hamiltonian) and drifting under a naive one; a subdivided
   Cauchy keeping its jumps; Haar on turns the 3D Cauchy, a loop of least turns its solid angle (6/17). H4, L3 killed by
   my bounds, G3 by my test (the 3D family not closed, `clk1-posthoc-g3.py`). Not in any paper yet.
+  OPV (`plans/opv-plan.md` + `runs/opv/opv.py`, 6 Dec; SPN R1507; Tom: "irregular shapes … parallax and standing in place"):
+  exact, 1.4 s. One pivot's sweep (any number of focuses) is one read: the visible vertices in order, 2n − v − 1 free; a
+  facing notch reads alike at every depth; a step places what both pivots see (nullity n₁ + 2n₀), depth to
+  ε(D + δ)²/(b − ε(D + δ)) (O4 killed by my first-order εd²/b); the read changes only across vertex-pair lines (O3). A
+  step places, it barely adds sight. Classical; not in any paper.
   TCK (`plans/tck-plan.md` + `runs/tck/`, 5 Dec; SPN R1503; Tom: "Go"): the take–write tick bounded by measured orbits,
   predictions before data. The cycle's periapsis regresses C(e)·(2πh/P)² an orbit; Mercury (INPOP10a, 0.6 mas/cy) gives
   h/P ≤ 3.1·10⁻⁷ (2.4 s), the double pulsar h ≤ 0.051 s; takes from the retarded place excluded (Earth 5.7·10³ over the

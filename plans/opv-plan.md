@@ -84,3 +84,26 @@ It does not say anything about eyes or any reader in nature (R1426), and claims 
 triangulation's, the partition the aspect graph's, the resolution stereo's. The point is the sorting: tracing from one
 pivot is a read (directions, no lengths), a step is parallax (places, in the step's unit), and only a step turns the one
 into the other.
+
+## Run 1 (6 December 2026, `runs/opv/opv.py`, `runs/opv/run1.txt`, `runs/opv/opv-out.json`; 1.4 s)
+
+Eight polygons (n = 8 to 40) and 48 pivots for O1, O2 and O5, 96 steps for O2, and a grid of about 600 pivots outside the
+hull for each polygon in O3. All in exact arithmetic. Two errors of my code were fixed before the run below:
+- the simplicity check counted the U's two collinear top edges as crossing;
+- O4's block was shallower than the bisection's deepest notch.
+
+| | Verdict | What came out |
+| --- | --- | --- |
+| O1 | not killed | The events are exactly the visible vertices at all 48 pivots. The read Jacobian's nullity is 2n − v + 1 everywhere. Turn and scale about O are always in its kernel, so the family reading alike is 2n − v − 1, as predicted. The plan said "checked as the nullity" where it meant the nullity less those two. One pivot reads 3 to 15 of n vertices. |
+| O2 | not killed | Nullity n₁ + 2n₀ at all 96 steps (no vertex collinear with a baseline turned up). |
+| O3 | not killed | 2,549 neighbour pairs with different strings; every one has a vertex-pair line between them. Distinct strings on the grid: 39, 69, 107 and 157 for the stars of 12 to 40 vertices; 14, 20, 28 and 18 for the U, the comb, the L with a pocket and the spiral. |
+| O4 | killed in its letter by my approximation | One pivot reads alike at every depth (exact). From the step, the least depth told apart follows the exact law Δ_min = ε(D + δ)²/(b − ε(D + δ)) to 10⁻¹⁶. My εd²/b is its first term, 12% and 18% low at ε = 10⁻³, b = D/100, where ε(D + δ)/b is not small; within 3% elsewhere. |
+| O5 | not killed (an identity) | Reads from 2, 5 and 17 focuses, composed by tangent addition, give one read exactly. |
+
+The sorting this run makes, in its own terms:
+- **Standing in one place.** Sweeping from one pivot with any number of focuses is one read (O5). It gives the turning order of the vertices it reads and the jumps between edges, and leaves one distance per read vertex unknown, up to scale (O1). It leaves every unread vertex wholly unknown: a notch facing the pivot reads alike at every depth (O4).
+- **A step.** A step is parallax. It places each vertex both pivots read, in the step's unit, so the scale comes with it (O2). Depth is told apart to ε(D + δ)²/(b − ε(D + δ)).
+- **A step places; it barely adds sight.** Across the 96 steps, n₁ (seen from one pivot only) is mostly 0 to 3. On the comb, the U and the spiral most vertices stay unseen from both: 9 of 12, 3 to 5 of 8, 8 to 11 of 14. A step turns what is seen into places. Seeing more takes pivots elsewhere: the read changes only across lines through vertex pairs (O3, the aspect graph), PTB's four pivots, and draw's art gallery lab.
+
+Classical throughout (triangulation, stereo resolution, Koenderink and van Doorn's aspect graph, Chvátal); nothing new
+claimed. Not in any paper.
