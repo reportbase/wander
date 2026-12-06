@@ -7689,6 +7689,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1515** (6 Dec 2026; Tom: "The dhv seems to be uniquely human, inference is human, not the universe"; "the universe
+  acts like it knows the whole, but it doesn't, it just the mechanism of the universe, and we marvel that any thing at all
+  is completed."; "Write an essay about this"): **the world acts only at each place (a take, then a write) and holds no
+  whole; a completion (a closed orbit, a round bubble, a least-action path, a total with π) is the mechanism summed, made
+  in records; its π the mark of the inference; correct because it is the sum (R1239), and the marvel at it ours.** Who or
+  what infers is left alone (R1346; Claude's precision on "uniquely human"). Essay 39, *Nothing is finished*. Claude's
+  reading, no paper changed.
 - **R1514** (6 Dec 2026; Tom: "However we can infer the spheres curviture with multiple reads. Because of the shared
   denomiator."; "Two for parallex and three for curviture."; "Yes add and merge"): **one read a direction, two reads
   parallax, three reads curvature** (the order of differences, as R1099's dual numbers: a slope from two, a bend from
