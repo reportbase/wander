@@ -1,0 +1,20 @@
+P1 sweep: sigma = 1/conj(ell) fails at 0 of 97 rational s
+P1 space: 1/qbar = Kelvin inversion, on the sphere, d_s*d_l = 1; failures 24 of 1209 points
+P2: 2 sigma - 1 - w = 0
+P2: s=0 -> 1 ; s->oo -> -1 ; s->-oo -> -1
+P3 sphere: sigma(1/s) - (1 - conj sigma(s)) = 0
+P3: pairs 1035 ; sphere exchange changes a distance in 0 ; line exchange keeps a distance in 11
+P3 line: across r -> 1/r keeps r only at [1]
+P4: |dsigma/ds|^2 - 1/(1+s^2)^2 = 0
+P4: circumference = int ds/(1+s^2) over the line = pi
+P5: sphere-even law on the plane = sqrt(4*r**2 + (r**2 - 1)**2)/(pi*(r**2 + 1)**3) ; totals 1 1
+P5: Cauchy / sphere-even = (r**2 + 1)**(3/2)/(2*sqrt(r**4 + 2*r**2 + 1))
+P6: s from sigma: Im/Re = sr (so one to one)
+P6: limits at +oo, -oo: 0 0
+P7: 50 placements, worst relative error 7.1e-04
+P8: distance split: max d_sphere = 1 , min d_line = 1 (both at s = 0, C)
+P8: slope split on the sphere at along = 1/2 (the equator); on the line across = 1
+P8: one sweep, share within |s| <= 1 = 1/2
+P8: hemisphere, share within s <= 1 = 1 - sqrt(2)/2
+P9: sphere about P, f = sqrt(c): 0
+P9: f^2 = c sin(2 alpha) (a lemniscate of revolution): f*sqrt(f^2+f'^2) - c = 0

@@ -7689,6 +7689,29 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1509** (6 Dec 2026; Tom: "The key point here is that the sphere and the cauchy can be mapped to any point in the
+  universe. The thumb is just what separates where v is in terms of h and h is in terms of v. But they do it differently.";
+  "I think this is worth a significant amount of time to get correct, because it might just be the most important idea to
+  get clear about"; "What I hope to show is that the sphere is the cauchy, and the the cauchy is the sphere, something like
+  they are the inversions of each other, but it is not so simple, but it's a start. Something like sphere = 1/cauchy"): SCI
+  (`plans/sci-plan.md` + `runs/sci/sci.py`), exact, predictions first. Run 1's P1 (space) killed by my code (`nsimplify` on
+  exact fractions); run 1b, P1–P8 not killed, P9 killed:
+  - **Points.** In one sweep the sphere is 1/conj of the line, σ = 1/conj(1 + is). In space it is 1/q̄ for q = 1 + s·u,
+    inversion in the thumb's ball; d_s·d_l = H². The conjugate is the first "not so simple".
+  - **Euler.** 2σ − 1 = (1 + is)/(1 − is): the sphere's circle is the landing point's circle halved. C is +1, P is −1.
+  - **The thumb's corner, done differently.** s = 1 is the sphere's equator and the line's one-thumb circle. The sphere
+    swaps s and 1/s by a mirror (no distance changed in 1,035 pairs); the line by r ↦ 1/r, the endless outside squeezed
+    inside.
+  - **The measure in one sweep: equal.** |dσ/ds| = 1/(1 + s²), so the read's even turn is the circle's own even arc
+    measure: the Cauchy is the circle's uniform law seen through the inversion.
+  - **The measure in space: by exactly the one root.** The read's law is the sphere's even area law times √(1 + s²)/2, the
+    second "not so simple".
+  - **Closure.** The line plus one point, the horizon reached at both ends, is the sphere: the horizon is P.
+  - **P9 killed.** The read lands evenly by area on the thumb's ball and also on a spun lemniscate, f² = c·sin 2α (my "only
+    the ball" was wrong).
+
+  Claude's reading, not ruled; nothing in *Reads and Writes* until Tom has the wording. `thumb-sphere.html` draws the
+  corner rings and the 1/s partner; its distance ball is the overlay, a different split.
 - **R1508** (6 Dec 2026; Tom: "What we need is a visualization of the cauchy in 3 dimensions in terms of the sphere. Let's
   say the sphere and the cauchy start from the same point in space. The sphere wraps around in 3 dimensions and comes back
   to the same point. The cauchy starts from the same point, but instead of wrapping, it goes to the horizon. In both cases,

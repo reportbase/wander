@@ -244,7 +244,16 @@ tested on measured data or exact mathematics; pages and engine work only where t
   coloured by the direction's heat (1 + s²)^(−3/2); 1,600 uniform directions landed on both; the heat within s
   1 − 1/√(1 + s²), half at √3. Slider t = s/(1 + s); ▶ sweeps one ray through the look (the sphere's track closes, the
   plane's runs off). `?t=&az=&H=<log2 H>&dots=0&heat=0&play=1&about=1`; hook `window.__thumbSphere` (`sphereAt`, `planeAt`,
-  `dist`, `share`, `heatOf`, `sOf`, `tOf`, `counts`, `set`, `state`, `frames`, `webgl`). Not in the flying page.
+  `dist`, `share`, `heatOf`, `sOf`, `tOf`, `counts`, `sweep`, `set`, `state`, `frames`, `webgl`). Not in the flying page.
+  Since R1509 (SCI) it draws the thumb's corner s = 1 in gold, the sphere's equator and the plane's one-thumb circle, and
+  the ray's partner at 1/s (the sphere's mirror, the plane's r ↦ 1/r); the distance ball is a toggle (`?ball=0`); the hook's
+  `sweep(s)` gives σ = 1/conj(1 + is), the mirror and the partner.
+  SCI (`plans/sci-plan.md` + `runs/sci/sci.py`, SPN R1509; Tom: "Something like sphere = 1/cauchy"), exact, predictions
+  first. The sphere is 1/conj of the line in one sweep, 1/q̄ in space (inversion in the thumb's ball). 2σ − 1 is Euler's
+  landing point. The corner s = 1: a mirror on the sphere, r ↦ 1/r on the line. In one sweep the read's even turn is the
+  circle's own arc measure; in space it is the sphere's even area law times √(1 + s²)/2. The line plus the horizon is the
+  sphere. P9 killed: the read is even by area on the thumb's ball and on a spun lemniscate f² = c·sin 2α. Run 1's P1 killed
+  by my code. Not in *Reads and Writes* until Tom has the wording.
 - `cube-atmosphere.html`: **the payload cube and the hemisphere** (7 Nov 2026, SPN R733; Tom: "lets say the cube is infinite
   in all directions. the dots are uniform within it. put it next to a hemisphere. connect each dot in the cube to a dot on the
   cauchy atmosphere.", then "the payload cube and cauchy hemisphere. every dot from the cube should point to a dot on the
