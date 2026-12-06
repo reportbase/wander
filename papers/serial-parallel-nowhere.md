@@ -7689,6 +7689,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1512** (6 Dec 2026; Tom: "The sphere is just the thumb in all directions. So picking a point is just picking a
+  point on the thumbs sphere surface"; "Can you convert the equation that creates the sphere directly into the cauchy";
+  "Yes, add it and merge"): **the thumb's sphere, x² + y² + z² = H² about the pivot, divided by x², is the read's Cauchy.**
+  The pick lies on it by construction (the pick sets the radius, R1170), so a pick is a direction on the thumb's sphere.
+  In the slopes a = y/x, b = z/x the equation reads 1 + a² + b² = (H/x)²; its area is H²·da·db/(1 + a² + b²)^(3/2), H only
+  a factor; over the front half's 2πH² that is 1/(2π(1 + r²)^(3/2)), the 2D Cauchy, exactly (in the plane H·ds/(1 + s²),
+  1/(π(1 + s²))). The step is projection from P onto the screen at the pick, not the inversion. Three surfaces, all set by
+  the pick and touching there: the near sphere through P (inside), the thumb's sphere (between; the inversion's own,
+  every point kept), the screen (outside). The thumb's sphere projects onto the Cauchy measure for measure; the near sphere
+  is the Cauchy's inversion, points exact, measure off by √(1 + s²)/2 (R1508–R1511 concern that one). SCI run 2
+  (`runs/sci/sci2.py`), exact, nothing predicted against. Classical (central projection); the reading ours: dividing by
+  x² is the read's own step, and H drops out.
 - **R1511** (6 Dec 2026; Tom: "Is shv the cauchy and the dhv the sphere", then "Yes, add it and merge"): **the Cauchy is
   the SHV's; the sphere held whole is the DHV's.** The SHV's heat is the Cauchy by definition (R1286): one standpoint, the
   hemisphere in front, its horizon never reached. The sphere as a closed shape, both hemispheres and the round completed,

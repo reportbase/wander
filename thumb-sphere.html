@@ -42,7 +42,7 @@
     The slider is t = s/(1 + s) (the sweep's share on the line h + v = 1, rational both ways). ▶ sweeps one ray through the
     look, s from one horizon through C to the other: the sphere's track closes, the plane's does not.
     ?t=&az=<degrees>&H=<log2 H>&dots=0&heat=0&ball=0&play=1&about=1
-    Hook window.__thumbSphere: sphereAt(s, az), planeAt(s, az), dist(s), share(s), counts(), set({…}), state(), frames, webgl.
+    Hook window.__thumbSphere: sphereAt(s, az), planeAt(s, az), thumbAt(s, az), dist(s), share(s), counts(), set({…}), state(), frames, webgl.
     -->
     <script type="importmap">{ "imports": {
         "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js",
@@ -112,6 +112,12 @@
         squeezed inside the circle). Both put half of each sweep on either side.</p>
         <p>Colour is the read's heat of each direction, (1 + s²)<sup>−3/2</sup>, the same on both. The heat within slope s is
         1 − 1/√(1 + s²) of the whole: a half at s = √3. Scaling the world (H with it) moves no reading.</p>
+        <p>The faint ball is the thumb's sphere: the thumb held out in every direction, x² + y² + z² = H², and the pick C is a
+        point on it (gold dot on the ray). Divide its equation by x² (x along the look) and it reads 1 + a² + b² = (H/x)² in the
+        two slopes; its even area, H²·da·db/(1 + a² + b²)<sup>3/2</sup>, has H only as a factor, so per half its area it is
+        the read's Cauchy, 1/(2π(1 + r²)<sup>3/2</sup>), exactly. The step is the ray from P: the gold dot on the thumb's
+        sphere goes straight out to the violet dot on the screen. The teal sphere is that screen's inversion in the thumb's
+        sphere, its points exact, its measure off by √(1 + s²)/2. All three touch at C.</p>
         <p><b>In physics.</b> The map between the two is Kelvin's inversion, the one behind the method of images for a
         sphere. The sphere is the near field's surface and the plane the far field's, both set by the one pick. In one sweep
         it is also the Bloch sphere's stereographic chart: the line point 1 + is and the circle point are 1/conj of each
@@ -148,6 +154,10 @@ function sphereAt(s, az, H = S.H) {                 // the Thales point: H·(s, 
 function planeAt(s, az, H = S.H) {                  // the plane square to the look at the corner: H·(s, 1)
     const [cx, cy] = azDir(az);
     return [H * s * cx, H * s * cy, H];
+}
+function thumbAt(s, az, H = S.H) {                  // the thumb's sphere, radius H about P: H·(s, 1)/√(1 + s²)
+    const [cx, cy] = azDir(az), q = H / Math.sqrt(1 + s * s);
+    return [q * s * cx, q * s * cy, q];
 }
 const dist = (s, H = S.H) => ({ sphere: H / Math.sqrt(1 + s * s), plane: H * Math.sqrt(1 + s * s) });
 const heatOf = s => Math.pow(1 + s * s, -1.5);      // the read's heat per unit of the plane (cos³ off the look)
@@ -247,7 +257,7 @@ lookLine.computeLineDistances(); world.add(lookLine);
 // the ray at (s, az), its two landings
 const ray = new THREE.Line(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.85 }));
 world.add(ray);
-const mS = marker(0x4fd1c5, 0.035), mL = marker(0xa78bfa, 0.045);
+const mS = marker(0x4fd1c5, 0.035), mL = marker(0xa78bfa, 0.045), mB = marker(0xf2c14e, 0.03);   // mB on the thumb's sphere
 // the partner at 1/s: hollow
 function ringMarker(color, r) {
     const m = new THREE.Mesh(new THREE.SphereGeometry(r, 16, 10), new THREE.MeshBasicMaterial({ color, wireframe: true }));
@@ -295,7 +305,7 @@ function update() {
     const s = sOf(S.t), d = dist(s);
     world.scale.setScalar(S.H);
     const a = sphereAt(s, S.az, 1), b = planeAt(s, S.az, 1);
-    mS.position.set(...a); mL.position.set(...b);
+    mS.position.set(...a); mL.position.set(...b); mB.position.set(...thumbAt(s, S.az, 1));
     const inv = s > 0 ? 1 / s : 1e9;
     mS2.position.set(...sphereAt(inv, S.az, 1)); mL2.position.set(...planeAt(Math.min(inv, 1e3), S.az, 1));
     mL2.visible = s > 1e-3; thumbBall.visible = S.ball;
@@ -355,7 +365,7 @@ function sweep(s) {
     const sInv = s ? [s * s / (1 + s * s), s / (1 + s * s)] : [1, 0];   // σ(1/s)
     return { line: l, sphere: sig, invConj, mirror: [1 - sig[0], sig[1]], partner: sInv };
 }
-window.__thumbSphere = Object.assign(hook, { sphereAt, planeAt, dist, share, heatOf, sOf, tOf, counts, sweep, set, state });
+window.__thumbSphere = Object.assign(hook, { sphereAt, planeAt, thumbAt, dist, share, heatOf, sOf, tOf, counts, sweep, set, state });
 
 function resize() {
     const w = innerWidth, h = innerHeight;
