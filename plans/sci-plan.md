@@ -100,3 +100,9 @@ point."): nothing is chosen but C. The sphere through P and C round about the lo
 diameter PC; the plane through C round about the look is square to it at C; the inversion in the ball of radius |PC| about
 P fixes C and swaps P with the horizon. One pick, both surfaces and the map between them. No run needed: uniqueness by the
 symmetry about the look.
+
+Run 2 (`runs/sci/sci2.py`, output `runs/sci/run2.txt`; SPN R1512): the thumb's sphere x² + y² + z² = H² about P, divided by
+x², is 1 + a² + b² = (H/x)²; its area H²·da·db/(1 + a² + b²)^(3/2) (squares compared, exact); the front half 2πH²; the
+share 1/(2π(1 + r²)^(3/2)), H gone; projection from P lands each point at (H, Ha, Hb). In the plane H·ds/(1 + s²), share
+1/(π(1 + s²)), total 1. All true. Run 1b's √(1 + s²)/2 belongs to the near sphere through P, not the thumb's sphere.
+(A first pass compared dA unsquared and sympy left the root unsimplified, reading False; squares compared, True.)
