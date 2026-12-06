@@ -7689,6 +7689,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1514** (6 Dec 2026; Tom: "However we can infer the spheres curviture with multiple reads. Because of the shared
+  denomiator."; "Two for parallex and three for curviture."; "Yes add and merge"): **one read a direction, two reads
+  parallax, three reads curvature** (the order of differences, as R1099's dual numbers: a slope from two, a bend from
+  three). Curvature is local and needs no π; π enters only when it is added up over the whole (Gauss–Bonnet's 4π, R1513's
+  inferred sphere). On a curve, three points fix a circle and its curvature, 16·Area²/(a²b²c²) = 1/R² exactly in rationals
+  (Menger); collinear, zero. On a surface, three reads in a loop, each carried to the next, come back turned by the
+  triangle's excess, area/R² (Girard), its half-tangent rational, equal to Van Oosterom–Strackee's (TLP, R1072, R1075).
+  The third read must leave the line of the first two; the curvature comes in steps or thumbs, in a unit only with an
+  amount carried in. Corrects Claude's same-day "sag" route (several directions from one pivot at one thumb), which
+  assumed the pivot the sphere's centre and so had the curvature given, not found; its identity stands as Archimedes'
+  (the sag 1 − 1/√(1 + r²) in thumbs equals the heat share within r). The ladder: one read, a direction and its Cauchy;
+  two, a distance; three, a bend; all of them closed with π, the sphere. SCI run 3 (`runs/sci/sci3.py`), exact, all true.
+  Classical (Menger, Girard, Gauss–Bonnet); the ladder the reading.
 - **R1513** (6 Dec 2026; Tom: "We have a pivot and thumb. That is all we have. The sphere is not something we have. We
   must use pi to infer the sphere"; "We don't need to infer the cauchy, it come directly from the selection of the point
   in space from the pivot."; "That is an enormous conceptual insight. It explains the shv and dhv distinction. Pi is

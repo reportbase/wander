@@ -258,6 +258,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Cauchy comes directly (heat, corner, shares round the look, no π); the sphere is inferred with π, as is the Cauchy's total.
   The SHV is the pick and its Cauchy, the DHV the sphere inferred with π. **Say the sphere is inferred with π; never that
   the pick lies on a sphere we have** (corrects R1512's "a pick is a point on it").
+  R1514 (Tom: "Two for parallex and three for curviture."): one read a direction, two parallax, three curvature (Menger on a
+  curve, a three-read loop's rational leftover on a surface; SCI run 3); curvature local and π-free, its total over the whole
+  π's (the sphere).
   SCI (`plans/sci-plan.md` + `runs/sci/sci.py`, SPN R1509; Tom: "Something like sphere = 1/cauchy"), exact, predictions
   first. The sphere is 1/conj of the line in one sweep, 1/q̄ in space (inversion in the thumb's ball). 2σ − 1 is Euler's
   landing point. The corner s = 1: a mirror on the sphere, r ↦ 1/r on the line. In one sweep the read's even turn is the
