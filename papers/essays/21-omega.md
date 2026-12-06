@@ -12,7 +12,9 @@ and no limit enters a continuous read. Summed over every relation of h to v the 
 dual hemispherical vantage's synthesis, of no use to a read and computed at no point in one. Read every Ω below that
 stands as a number (a total, 1/Ω, Ω/2, 4Ω, 8Ω, a limit tended to) as π/2 marked the DHV's. What survives untouched is
 the part with no Ω in it: the slope s, s ⊕ a, the exchange and its fixed point the corner, the shares, the heat
-1/(1 + s²) before any normalizing, the horizon.
+1/(1 + s²) before any normalizing, the horizon. Once V becomes known, by a write (a counted step, a unit carried in),
+π and limits are appropriate again, to the precision V is known (R1525); that is where the essay's Ω-as-a-number
+formulas belong.
 
 Open a door until it stands square to the wall. Nobody doing it thinks of an angle. The door starts flat against the
 frame, it swings, and it stops when it is square. What was done was one sweep, from one edge to the edge square to it.
