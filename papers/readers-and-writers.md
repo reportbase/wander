@@ -2757,19 +2757,27 @@ the archived OFS's Proposition 3(g)), and its signs held so the eight meet; in s
 bounded, rigid kind, since turns about different axes do not commute and sweeps that each return in a measure of their
 own can compose without bound. Let any of these vary from facing to facing and the join is irregular, which is what a
 pivot meets in general (§9, the SHV meets the irregular). So a regular sphere is the record of one mechanism repeated
-exactly across eight facings: where one is found (a bubble's film, an orbit closing under the inverse square, a pen
-held at one length), its regularity speaks of the mechanism, not of the geometry, which gives only the facing. A
+exactly across eight facings: where one is found (a bubble's film, a bearing ball lapped between plates), its regularity speaks of the mechanism, not of the geometry, which gives only the facing. A
 reading, after essay 39; the parts are classical (Proposition 3(g), Haar's measure on turns).
 
-**Measured against a turn: the roundness gauge.** (R1517.) Measuring a rotating irregular body synchronously is such a
-mechanism. On a roundness gauge the part turns on a precision spindle under a probe, and the record is the part's
-radius at each turn, r(θ). The reference circle is the spindle's, the record of one uniform turn repeated; the part
-adds nothing to it. What the probe reads is the part's departure from that circle, its shape, write geometry laid
+**Measured against a turn: the roundness gauge.** (R1517, corrected by R1519.) Measuring a rotating irregular body
+synchronously is such a mechanism, and it shows how many turns a shape takes. On a roundness gauge the part turns on a
+precision spindle under a probe, and the record is the part's radius at each turn, r(θ). The reference circle is the
+spindle's, the record of one uniform turn repeated; the part adds nothing to it. One spindle gives a circle, not a
+sphere: the plane the probe sits in, the part free to be anything off it. A sphere takes a second turn: measuring
+sphericity, the probe is stepped along a meridian or the part indexed about a second axis between circles, each
+circle read against the spindle and the second turn joining them into a surface (one turn the four facings of a plane,
+the second carrying them round into space). The two turns must compose as true rotations of space, one rigid kind with
+one thumb; turns about different axes do not commute, and circles joined by anything else leave a twist where they
+meet (a loop of two reads, BRL). A sphere is made the same way: a bearing ball lapped between grooved plates spins about
+an axis that keeps changing, every axis in turn, the turns' own even measure (whose half-slopes are the 3D Cauchy, CLK);
+one axis repeated gives a circle or, on a lathe, a cylinder. What the probe reads is the part's departure from that circle, its shape, write geometry laid
 against the facing (a perturbation, §9). Synchronous means the sampling is locked to the turn, the same N samples from
 the same mark each time round, a cycle with its count known (§6, "A circle that cycles is N known"); that is what lets
 turn after turn be averaged and compared, and without the lock the record does not close. An asteroid's light curve
 folded on its counted period and a stroboscope's flash locked to a spinning part are the same arrangement. Whatever is
-measured as a closed shape has a uniform repeated mechanism somewhere in the chain, and the shape is read against it;
+measured as a closed shape has a uniform repeated mechanism somewhere in the chain (one turn for a closed curve, turns
+about every axis for a closed surface), and the shape is read against it;
 take the mechanism away and there is one standpoint, one facing, directions and their paint. A reading; roundness
 measurement is classical.
 

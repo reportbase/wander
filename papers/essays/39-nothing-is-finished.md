@@ -126,19 +126,23 @@ different axes do not commute, so all eight must be turns of one rigid kind, or 
 put together.
 
 Let any of that vary and the shape is irregular, which is what a standpoint meets almost everywhere. So the regular
-sphere is the record of one mechanism repeated exactly, eight times over: a uniform turn that comes back, as the circle
-is the record of a turn that comes back once. Where a sphere turns up in the world (a bubble, an orbit's closed path, a
-ball turned on a lathe), its roundness tells of the mechanism that made it, not of the geometry. The geometry gives one
+sphere is the record of one mechanism repeated exactly, eight times over, where the circle is the record of a turn that
+comes back once. Where a sphere turns up in the world (a bubble, a bearing ball lapped between plates), its roundness tells of the mechanism that made it, not of the geometry. The geometry gives one
 facing; the repetition gives the rest; the completed whole is what we write down when we have seen the repetition.
 
 Measuring a round thing shows the same split from the other side (R1517). On a roundness gauge, the machinist's
 instrument, a part turns on a precision spindle under a probe that rests on its surface. The circle the part is
 measured against belongs to the spindle: it is the record of one steady turn, repeated. The part adds nothing to that
-circle. What the probe records is how the part departs from it, its bumps and flats, its own shape. And the sampling is
+circle. But one spindle gives only a circle, the slice the probe sits in; the part could be any shape off it. To measure
+a sphere takes a second turn, the probe stepped along a meridian or the part turned about a second axis between circles,
+and the two turns must be true turns of space, or the circles will not knit into one surface. Making a sphere is the
+same: a bearing ball is lapped between grooved plates, spinning about an axis that keeps changing, until it has been
+turned about every axis evenly. One axis repeated makes a circle, or on a lathe a cylinder; every axis makes a ball. What the probe records is how the part departs from it, its bumps and flats, its own shape. And the sampling is
 locked to the turn: the same number of readings from the same mark every time round, a cycle whose count is known, so
 one turn can be laid on the next and compared. Unlock it and the record never closes. An asteroid's brightness folded
 on its counted period, or a strobe light making a spinning wheel stand still, is the same arrangement. Whenever we
-measure something as a closed shape, a uniform repeated mechanism sits somewhere in the chain, and the shape is read
+measure something as a closed shape, a uniform repeated mechanism sits somewhere in the chain (one turn for a closed
+curve, turns about every axis for a closed surface), and the shape is read
 against it.
 
 ## 7. The marvel, placed

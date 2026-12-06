@@ -7689,6 +7689,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1519** (6 Dec 2026; Tom: "But that creates a circle, not a sphere."; "Yes, fix it and merge"): corrects R1517 and
+  R1516's examples: **one spindle traces a circle (the probe's plane), not a sphere; a sphere takes a second turn joining
+  the circles (sphericity: the probe stepped along a meridian or the part indexed about a second axis), the two composing
+  as true rotations of space, one rigid kind and one thumb, or the circles leave a twist where they meet (BRL)**. Making
+  one likewise: a bearing ball lapped between plates, turned about every axis evenly (the turns' even measure, CLK); one
+  axis repeated a circle, on a lathe a cylinder. R1516's "a pen held at one length" and "an orbit closing" and essay
+  39's "a ball turned on a lathe" removed as sphere examples (they close curves). *Reads and Writes* §8, essay 39 §6,
+  `thumb-sphere.html`, `sweep-zero.html`, `demos.html`.
 - **R1517** (6 Dec 2026; Tom: "Measuring a rotating irregular sphere synchronously is one such mechanical process.";
   "Add it to the papers and essays and merge"): **a roundness gauge: the reference circle is the spindle's, one uniform
   turn repeated; the part contributes only its departure, its shape (write geometry against the facing); the sampling
