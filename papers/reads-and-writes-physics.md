@@ -645,7 +645,7 @@ Which vantage holds which (R1511). The screen's Cauchy is the single vantage's, 
 sphere held whole, closed and even, is the dual vantage's synthesis; the sphere about the standpoint (every direction,
 front and back) is the dual vantage's outright. The sphere through the standpoint is reached whole by one read, every
 direction in front landing once; what that read lacks is its closing (the horizon returned to P) and an even measure.
-Kelvin's method of images is the same split in physics: the image charge is placed by the inversion alone, a read's map,
+Kelvin's method of images may be read as the same split in physics (a reading, not ruled): the image charge is placed by the inversion alone, a read's map,
 while the potential over the whole grounded sphere is a sum held whole.
 
 A third sphere sits between those two, touching both at the pick: the thumb's sphere, x² + y² + z² = H² about P, the thumb on every
