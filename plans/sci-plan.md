@@ -106,3 +106,10 @@ x², is 1 + a² + b² = (H/x)²; its area H²·da·db/(1 + a² + b²)^(3/2) (squ
 share 1/(2π(1 + r²)^(3/2)), H gone; projection from P lands each point at (H, Ha, Hb). In the plane H·ds/(1 + s²), share
 1/(π(1 + s²)), total 1. All true. Run 1b's √(1 + s²)/2 belongs to the near sphere through P, not the thumb's sphere.
 (A first pass compared dA unsquared and sympy left the root unsimplified, reading False; squares compared, True.)
+
+Run 3 (`runs/sci/sci3.py`, output `runs/sci/run3.txt`; SPN R1514): two reads give parallax (an identity as built); three
+rational points on a circle of radius 7/2 give curvature² = 4/49 exactly (three triples), collinear 0; three rational
+points of the unit sphere read in a loop (each carried to the next by the rational turn about their cross product) come
+back turned about the first by the triangle's excess, tan(E/2) = 1/6 and 1770794/1929881, equal to Van Oosterom–Strackee's
+exactly. All true. A first draft printed two "ok" lines that tested nothing (radius scaling, a plane loop); taken out
+before the record.
