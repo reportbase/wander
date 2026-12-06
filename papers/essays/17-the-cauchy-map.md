@@ -51,7 +51,9 @@ That screen, put through the thing looked at one thumb out, has a partner: inver
 eye it becomes the sphere whose diameter is the eye to that thing. Every point of the screen lands on the sphere (a
 distance d on one ray, one thumb squared over d on the other), the thing looked at stays put, and the horizon comes back
 to the eye. The screen is all far field and the sphere all near; one pick sets both (SPN R1510). The heat does not carry
-over whole: per unit of the sphere's area it is the even law times √(1 + s²)/2 (essay 13 §5).
+over whole: per unit of the sphere's area it is the even law times √(1 + s²)/2 (essay 13 §5). The look reaches every
+point of that sphere; it is held closed and even only by the dual hemispherical vantage (SPN R1511). The map stays the
+single vantage's: open, its horizon never reached.
 
 In the plane, with one thumb instead of two crossed, the same construction gives the familiar Cauchy, (2/π)/(1 + s²) per
 unit of the reading s = v/h (falling as cos²θ, in the DHV's angle).

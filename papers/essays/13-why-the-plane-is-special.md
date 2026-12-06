@@ -264,6 +264,12 @@ what the plane gives whole, space keeps for points and loses for the measure. Th
 equator and the plane's one-thumb circle; the sphere swaps s and 1/s by a mirror, the plane by r ↔ 1/r. The pieces are
 classical (inversion, Riemann's sphere); that one pick from a standpoint sets both is the reading.
 
+Which vantage holds which (SPN R1511): the Cauchy is the single hemispherical vantage's, open to a horizon it never
+reaches. The sphere held whole, closed and even, is the dual hemispherical vantage's synthesis. The sphere *about* the
+standpoint, every direction front and back, belongs there outright: no read holds its back half. The sphere *through* the
+standpoint is different: one read reaches all of it, each direction in front landing once, as the Cauchy's inversion. What
+the read lacks there is the closing (the horizon coming back to the standpoint) and an even measure (the √(1 + s²)/2).
+
 ---
 
 ## 6. Which law a statement means
