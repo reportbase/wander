@@ -156,3 +156,66 @@ Kill: each by its own number.
 the average over one Kepler orbit of the cycle's error Hamiltonian, ⟨W⟩ = 1/(16G⁵) − 1/(48G³), in exact fractions
 of the angular momentum; no angle enters until P = 2π is written. TCK's bounds now rest on a formula, not a table. Likely
 classical, not looked up.
+
+## Run 3, predicted before any code (6 Dec 2026; SPN R1506; Tom: "Yes", to TCK's aimed takes against binary pulsars)
+
+### Why
+
+Run 1 let the aimed take pass (T4): aimed where the partner is carried to (RWC L3), its angular-momentum gain per orbit is
+third order, (π/3)(v_rel/c)³ for equal masses, and on the planets, where μ/M is 10⁻⁶ to 10⁻³ and v/c 10⁻⁴, it is far under
+any bound. But the scaling (4μ/M) was my guess, and the planets are the wrong place to look: the gain is largest for
+**equal masses at high speed**, which is a binary pulsar. The double pulsar's masses are nearly equal (μ/M = 0.2496), its
+v_rel/c about 2·10⁻³, and its orbital period's decay is measured to 6·10⁻⁵ of general relativity's prediction. GR's own
+leading dissipation is fifth order ((v/c)⁵, the quadrupole); a third-order pump, if real, would be (v/c)⁻² times larger.
+
+### Derived by hand before any code
+
+- On a near circle the take's pull along the motion does work at the rate it torques: ΔE = ω·ΔL, so Δa/a = 2·ΔL/L and,
+  P ∝ a^(3/2), ΔP/P = 3·ΔL/L per orbit, positive: the orbit is pumped outward, the period grows.
+- Double pulsar (Kramer et al. 2021, read in run 1): m_A = 1.338185, m_B = 1.248868 M_☉, P_b = 0.10225156248 d =
+  8834.535 s, e = 0.0878. With GM_☉ = 1.32712·10²⁰ m³/s², a = (GM P_b²/4π²)^(1/3) ≈ 8.78·10⁸ m, v_rel = 2πa/P_b ≈
+  6.25·10⁵ m/s, v_rel/c ≈ 2.08·10⁻³. If the gain is (π/3)(v/c)³·(4μ/M): ΔL/L ≈ 9.4·10⁻⁹ an orbit, ΔP/P ≈ 2.8·10⁻⁸ an orbit,
+  so Ṗ_b = ΔP per orbit / P_b ≈ +2.8·10⁻⁸ (seconds per second), against a measured −1.25·10⁻¹² that agrees with GR to
+  6·10⁻⁵ (about 8·10⁻¹⁷ absolute, 1σ). The aimed take would be excluded by about 10⁸.
+- A take aimed with the partner's acceleration too, x_j + v_j·τ + ½a_j·τ² (τ = t − t_r), leaves the next term, ⅙ȧ_jτ³:
+  on a circle ȧ is along the motion, so the torque it leaves is fourth order in v/c at the least; whether its orbit
+  average vanishes is not worked out here.
+
+### Method
+
+`runs/tck/tck4.mjs`: RWC run 3's late-take engine (shared leapfrog, history interpolated by cubics, retarded time by
+iteration), with three aims: `carried` (L3's), `accel` (adding ½a·τ², a from the history's second derivative) and `now`
+(the control). G = 1, M = 1. Circular starts as RWC's; eccentric starts from the exact Kepler orbit (its history before
+t = 0 too), v/c given as √(GM/a)/c. The gain read per orbit from L and from the Kepler period of the energy,
+P = 2π·(a)^(3/2), a = m₁m₂/(−2E) with G = M = 1 (so P = 2π at the start).
+
+### Data wanted (read after this plan is committed)
+
+- The double pulsar's Ṗ_b and its agreement with GR (Kramer et al. 2021, already in run 1's sources).
+- The Hulse–Taylor pulsar B1913+16: P_b, e, both masses, Ṗ_b corrected and against GR, with errors (Weisberg and Huang
+  2016 or later).
+
+### Predictions (fixed now)
+
+- **U1 (the mass scaling, my run 1 guess).** The carried aim's first-orbit ΔL/L at v/c = 0.01 is (π/3)(v/c)³·(4μ/M) within
+  5% at masses 1 : 1, 1 : 3 and 1 : 10. Kill: off by more at either unequal ratio.
+- **U2 (it pumps the period).** On the circle, at 1 : 1 and 1 : 3, the first orbit's ΔP/P is 3·ΔL/L within 5%, positive,
+  and the gain is secular (ΔP/P per orbit in orbits 9–10 within 20% of orbit 1's, at v/c = 0.01).
+- **U3 (the double pulsar excludes the carried aim).** With its own masses, e and v/c (eccentric start, the gain measured
+  at v/c = 0.01, 0.02, 0.04 and carried down as (v/c)³), the predicted Ṗ_b exceeds the 3σ allowed excess over GR by at
+  least 10⁴. Kill: by less.
+- **U4 (the Hulse–Taylor pulsar too, eccentric).** Likewise at its e ≈ 0.6: exceeds its 3σ allowance by at least 10³.
+  The eccentricity's effect on the coefficient is not predicted beyond this. Kill: by less.
+- **U5 (aiming by acceleration buys at least one order).** The `accel` aim's first-orbit ΔL/L scales at least as (v/c)⁴
+  (per doubling of v/c from 0.02 to 0.08, at least 14), at 1 : 1 on the circle; its sign and whether it is fifth order not
+  predicted. Kill: per doubling under 14.
+- **U6 (and the pulsars on it).** Carried down from the measured coefficient and order, the `accel` aim's Ṗ_b for the
+  double pulsar is stated against the 3σ allowance; no verdict predicted (it may sit near GR's own fifth-order size).
+
+### What it can and cannot say
+
+If U3 holds, the take–write cycle cannot aim its takes only where the partner is carried at constant velocity: the
+double pulsar wants the pull's direction right to beyond third order, as general relativity's field gives it (the
+cancellation of aberration by velocity terms to high order, Carlip 2000; and no dipole radiation for gravity, so no
+third-order loss). Classical: this is the known argument that gravity's apparent speed must far exceed light's unless
+the velocity terms are there, carried one order further. No new physics (R1229); it says what an aim must hold.
