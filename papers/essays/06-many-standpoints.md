@@ -476,7 +476,9 @@ unit carried in, σ_d/d = σ_p/p the far limit of γ/sin γ, and Lutz and Kelker
 amount. A distance ladder is a tower of extents, reads joined across baselines and one unit at the top, each rung one factor only where it is flat against an
 independent distance; on Cosmicflows-4, Hubble's 1929 rungs are not. And in a simulation of many standpoints with one
 length carried in at 1% error, the shape improved as N^(−0.49) while the scale never left the 1%: the reads averaged
-down, the one amount carried in did not (*Reads and Writes in Physics* (`../reads-and-writes-physics.md`), §7).
+down, the one amount carried in did not (*Reads and Writes in Physics* (`../reads-and-writes-physics.md`), §7). The
+astronomical unit is the bridge that makes V known, and with it the classical formula, π in it, is appropriate, to the
+precision the unit and the parallax are known (§1.3).
 
 Gravity sorts the same way when its directions are read from many places (GDI, exact; essay 33 §14). Plumb lines at two
 places point to a ball's centre and never give its radius; a ratio of pull strengths inside it does, in counted steps. A
