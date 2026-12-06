@@ -278,6 +278,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   their `demos.html` cards; visible wording only.
   R1519 (Tom: "But that creates a circle, not a sphere."): corrects R1517: one spindle a circle; a sphere a second turn
   joining the circles, the two composing as true rotations of space (a lapped bearing ball, every axis in turn).
+  R1520 (Tom: "Gravity also seems to force spheroids not spheres"): gravity alone a sphere, with one spin axis a spheroid
+  (circles about the axis), tides and lumps the rest. *Reads and Writes* §8, essay 39 §6.
   SCI (`plans/sci-plan.md` + `runs/sci/sci.py`, SPN R1509; Tom: "Something like sphere = 1/cauchy"), exact, predictions
   first. The sphere is 1/conj of the line in one sweep, 1/q̄ in space (inversion in the thumb's ball). 2σ − 1 is Euler's
   landing point. The corner s = 1: a mirror on the sphere, r ↦ 1/r on the line. In one sweep the read's even turn is the

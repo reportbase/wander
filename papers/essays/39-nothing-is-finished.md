@@ -4,8 +4,9 @@
 Tom's remarks of the same day: "The dhv seems to be uniquely human, inference is human, not the universe", and then:
 "the universe acts like it knows the whole, but it doesn't, it just the mechanism of the universe, and we marvel that
 any thing at all is completed" (SPN R1515); §6 adds his "Only a very uniform repeated mechanism could possibly do that"
-of the sphere's eight facings (R1516), and his "Measuring a rotating irregular sphere synchronously is one such mechanical
-process" (R1517). It draws on R1513 (the sphere inferred with π), R1239 (the DHV a synthesis,
+of the sphere's eight facings (R1516), his "Measuring a rotating irregular sphere synchronously is one such mechanical
+process" (R1517), "But that creates a circle, not a sphere" (R1519) and "Gravity also seems to force spheroids not
+spheres" (R1520). It draws on R1513 (the sphere inferred with π), R1239 (the DHV a synthesis,
 not a vantage), R1049–R1050 (every DHV held is a record), RWC's read–write cycle and GSH's pull with no π. Nothing in it is
 new physics, and the classical history is told from memory. The whole essay is a reading, not ruled.*
 
@@ -137,7 +138,16 @@ circle. But one spindle gives only a circle, the slice the probe sits in; the pa
 a sphere takes a second turn, the probe stepped along a meridian or the part turned about a second axis between circles,
 and the two turns must be true turns of space, or the circles will not knit into one surface. Making a sphere is the
 same: a bearing ball is lapped between grooved plates, spinning about an axis that keeps changing, until it has been
-turned about every axis evenly. One axis repeated makes a circle, or on a lathe a cylinder; every axis makes a ball. What the probe records is how the part departs from it, its bumps and flats, its own shape. And the sampling is
+turned about every axis evenly. One axis repeated makes a circle, or on a lathe a cylinder; every axis makes a ball.
+
+Gravity sorts shapes the same way (R1520). A fluid body's own pull at each place takes in every direction alike, no
+axis preferred, so a fluid left alone, still and far from anything, settles into a sphere. But almost nothing is left
+alone. Spin it, and one axis comes in: every slice square to the axis stays a circle, the record of that one turn,
+while the equator bulges and the poles do not. Newton worked out that the Earth must be flattened so; the expedition
+Maupertuis led to Lapland in 1736–37 measured it, about one part in 298. Jupiter, spinning faster, is flattened about
+one part in fifteen. A neighbour's tides stretch a body toward it, and a body too small for its own pull to win over
+its stiffness, an asteroid, never rounds at all. The shape found is the record of several mechanisms at once; the
+sphere is what is left when all but one are imagined away. What the probe records is how the part departs from it, its bumps and flats, its own shape. And the sampling is
 locked to the turn: the same number of readings from the same mark every time round, a cycle whose count is known, so
 one turn can be laid on the next and compared. Unlock it and the record never closes. An asteroid's brightness folded
 on its counted period, or a strobe light making a spinning wheel stand still, is the same arrangement. Whenever we

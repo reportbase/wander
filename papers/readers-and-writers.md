@@ -2781,6 +2781,19 @@ about every axis for a closed surface), and the shape is read against it;
 take the mechanism away and there is one standpoint, one facing, directions and their paint. A reading; roundness
 measurement is classical.
 
+**Gravity's shape: a spheroid, not a sphere.** (R1520.) A self-gravitating fluid shows the same count of turns. Its own
+pull at each place is a take over every direction, no axis preferred (§7), and alone, at rest and isolated, it settles
+into a sphere, the every-axis case. Spin adds one turn repeated about one axis, and one axis gives circles: with
+gravity it makes a spheroid, every section square to the axis a circle (the turn's record), the meridian flattened as
+the spin pushes the equator out and the poles not (Newton, *Principia*, 1687; a slow spin a Maclaurin spheroid, a fast
+one a three-axis Jacobi ellipsoid); a neighbour's tides draw it out along the line to the neighbour. The Earth is
+flattened about one part in 298, Jupiter one in 15, Saturn one in 10 (from memory); bodies too small for their pull to
+overcome their rigidity, below a few hundred kilometres, stay irregular. So the shape found is the record of several
+mechanisms at once, gravity's evenness over directions, one spin axis, the neighbours' pulls and the body's own lumps;
+a sphere is what is left when all but the first are taken away, a perfect fluid, no spin, nothing near. A reading; the
+figures of equilibrium are classical (Maclaurin 1742, Jacobi 1834; the flattening measured in Lapland by Maupertuis's
+expedition of 1736–37, all from memory).
+
 **A cube of dots, read from one of them.** Lay a box of dots one unit apart, the DHV's, 12 a side, stand at one dot and
 look at another, and colour every dot by the read's heat, cos³α × sech(ln(d/H)), the thumb set on the dot looked at
 (`heat-cube.html`). The cube never changes, only its colours, and only when the look does. Choosing what to look at is
