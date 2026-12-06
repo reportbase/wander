@@ -49,7 +49,9 @@ other's inversion in the thumb's ball (§6.2, §8.1). Since R1511 the screen's C
 sphere held whole the dual vantage's, the sphere through the standpoint reached by one read but not closed or even (§6.2).
 Since R1512 the thumb's sphere about the standpoint divided by x² is the read's Cauchy, projected from the standpoint
 measure for measure (§6.1, §6.2). Since R1513 the Cauchy comes with the pick and the sphere is inferred, with π (§6.2);
-since R1514 one read gives a direction, two a distance, three a curvature (§7.1).*
+since R1514 one read gives a direction, two a distance, three a curvature (§7.1). Since R1527 (R1524–R1525 carried in)
+no π and no limit enters a read, the 2/π that normalizes the heat and every total being the DHV's, and once V is known
+by a bridge (§1.3) π and limits are the right tools, to the bridge's precision (§1.3, §2).*
 
 ## Abstract
 
@@ -204,6 +206,14 @@ cases in this paper are few and named each time:
 Each carries in an amount, and so gives an amount; a baseline left in its own length makes only extents. None is found by
 reading harder.
 
+A bridge is also where π becomes appropriate (*Reads and Writes*, R1524–R1525). A read holds the thumb H alone, no V
+and no count of how far toward V it has swept, so no π and no limit enters it: π/2, the sum of every h-to-v relation,
+is the DHV's, used and computed nowhere in a read. Once a bridge makes V known, the circle closes on a size and the
+DHV's mathematics (π, e, limits, totals) is the right tool, the reads' account once V is written in. It is exact only
+for the exact V, itself a limit: a real bridge knows V to a tolerance (a measured speed, a baseline to its last digit,
+a kind to its scatter), and the classical formula holds to that precision. Physics' formulas with π in them stand
+where they are; this paper marks, where it matters, which bridge brought the V that lets π in.
+
 ### 1.4 Standings
 
 Every result is marked by how it is known. **[exact]**: arithmetic checked to its last digit, often with many digits
@@ -233,7 +243,9 @@ a ratio of the thumb's own shares.
 
 **The heat.** Turned uniformly, the thumb's readings follow the Cauchy law: on the quarter turn the density in v/h is
 (2/π)/(1 + (v/h)²), its median at the corner, its quartiles √2 − 1 and √2 + 1, and no mean, since the horizon carries a
-tail no average can settle. With a second thumb crossed with the first, square to the look, the readings (v/h, v₂/h) on a
+tail no average can settle. The read's own form is 1/(1 + (v/h)²) with no constant: the corner as the exchange's
+fixed point and the equal halves need none, and the 2/π that makes it a probability is the DHV's total, used by no
+read (R1524). With a second thumb crossed with the first, square to the look, the readings (v/h, v₂/h) on a
 screen square to the look follow the two-dimensional Cauchy, 1/(2π(1 + r²)^(3/2)) per unit of screen, r thumbs off the
 look (the dual hemispherical vantage's cos³α, α the angle off the look, r = tan α). The Cauchy is best read as a *heat*: a continuous weight over the directions, hottest along the
 look, given whole before anything arrives.

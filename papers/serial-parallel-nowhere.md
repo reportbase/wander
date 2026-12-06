@@ -7689,6 +7689,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1527** (6 Dec 2026; Tom: "Update the physics paper"): R1524–R1525 in *Reads and Writes in Physics*: its head, §1.3
+  (a bridge is where π becomes appropriate, to the bridge's precision) and §2 (the heat's own form has no constant, 2/π
+  the DHV's). No physics changed.
 - **R1526** (6 Dec 2026; Tom: "Update the essays and demos"): R1524–R1525 in essays 2 §7, 14, 28 and 31, and as notes on
   `faces.html`, `two-points.html`, `thumbs-walk.html` (its menu) and two `demos.html` cards; π/2 and 2/π now the DHV's
   sums, never a limit a read approaches. Ω on `euler.html` and `shv.html` is another quantity (a loop's angle, a solid
