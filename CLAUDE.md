@@ -232,6 +232,18 @@ tested on measured data or exact mathematics; pages and engine work only where t
   screen; S or `?lay=area` the equal-area (compressed) screen, the edges bent. `?n=&eye=i,j,k&look=i,j,k&h=&k=<log10 k>&color=heat|fields&view=reader&lay=flat|area&dots=0`;
   hook `window.__heatCube` (`heat`, `heats`, `compressed`, `readerView`, `front`, `pairs`, `stand`, `lookAt`, `set`, `state`, `frames`, `webgl`).
   Not in the flying page.
+- `thumb-sphere.html`: **the sphere and the Cauchy** (6 Dec 2026, SPN R1508; Tom: "a visualization of the cauchy in 3
+  dimensions in terms of the sphere … The sphere wraps around in 3 dimensions and comes back to the same point. The cauchy
+  starts from the same point, but instead of wrapping, it goes to the horizon. In both cases, the near and far fields are
+  defined by the thumb."), full screen, three.js like `heat-cube.html` for the drawing only. A point P, the thumb H, the
+  look along +z; the thumb's ball (radius H about P) the split. A ray at slope s meets the sphere of diameter P to C
+  (C = P + H·look) at H·(s, 1)/(1 + s²), H/√(1 + s²) from P (near field, all of it; as s runs on it comes back to P), and
+  the plane square to the look at C at H·(s, 1), H·√(1 + s²) (far field, all of it; out to the horizon); the product H² on
+  every ray (inversion in the thumb's ball), one reading d/H on one and H/d on the other; they touch only at C. Both
+  coloured by the direction's heat (1 + s²)^(−3/2); 1,600 uniform directions landed on both; the heat within s
+  1 − 1/√(1 + s²), half at √3. Slider t = s/(1 + s); ▶ sweeps one ray through the look (the sphere's track closes, the
+  plane's runs off). `?t=&az=&H=<log2 H>&dots=0&heat=0&play=1&about=1`; hook `window.__thumbSphere` (`sphereAt`, `planeAt`,
+  `dist`, `share`, `heatOf`, `sOf`, `tOf`, `counts`, `set`, `state`, `frames`, `webgl`). Not in the flying page.
 - `cube-atmosphere.html`: **the payload cube and the hemisphere** (7 Nov 2026, SPN R733; Tom: "lets say the cube is infinite
   in all directions. the dots are uniform within it. put it next to a hemisphere. connect each dot in the cube to a dot on the
   cauchy atmosphere.", then "the payload cube and cauchy hemisphere. every dot from the cube should point to a dot on the
