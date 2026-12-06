@@ -47,8 +47,9 @@ bridges the continuous and the discrete, the read's own the heat trail of sweeps
 (§6.4). Since R1510 (R1508–R1510 carried in) one pick from a pivot sets a sphere and a flat screen at once, each the
 other's inversion in the thumb's ball (§6.2, §8.1). Since R1511 the screen's Cauchy is the single vantage's and the
 sphere held whole the dual vantage's, the sphere through the standpoint reached by one read but not closed or even (§6.2).
-Since R1512 the thumb's sphere about the standpoint, every pick a point on it, divided by x² is the read's Cauchy,
-projected from the standpoint measure for measure (§6.1, §6.2).*
+Since R1512 the thumb's sphere about the standpoint divided by x² is the read's Cauchy, projected from the standpoint
+measure for measure (§6.1, §6.2). Since R1513 the Cauchy comes with the pick and the sphere is inferred, with π (§6.2);
+since R1514 one read gives a direction, two a distance, three a curvature (§7.1).*
 
 ## Abstract
 
@@ -647,14 +648,22 @@ direction in front landing once; what that read lacks is its closing (the horizo
 Kelvin's method of images is the same split in physics: the image charge is placed by the inversion alone, a read's map,
 while the potential over the whole grounded sphere is a sum held whole.
 
-A third sphere sits between those two, touching both at the pick: the thumb's sphere, x² + y² + z² = H² about P, every
-pick a point on it (R1512). Divided by x² (x along the look) it is 1 + a² + b² = (H/x)² in the two slopes, and its area
+A third sphere sits between those two, touching both at the pick: the thumb's sphere, x² + y² + z² = H² about P, the thumb on every
+direction (R1512). Divided by x² (x along the look) it is 1 + a² + b² = (H/x)² in the two slopes, and its area
 is H²·da·db/(1 + a² + b²)^(3/2), H only a factor: over the front half, 2πH², the read's two-dimensional Cauchy exactly.
 The map is projection from P onto the screen at the pick, not the inversion. This is §6.1's cos³ law of illumination
 read backwards: an even source spread over the thumb's sphere lights the flat screen as the two-dimensional Cauchy, the
 inverse square its height on the axis; the sphere carries the measure whole, and the screen is where it lands. The near
 sphere through P matches the screen point for point (inversion); the thumb's sphere matches it measure for measure
 (projection). SCI run 2, `runs/sci/sci2.py`, exact. [exact; classical: central projection]
+
+What the pick gives and what takes π (R1513). We have the pivot and the thumb; the pick is one thumb along one direction.
+With it come the read's heat about the look, its corner and its shares round the look (1 − 1/√(1 + r²), half within √3),
+none with π. Every total takes π: the sphere's area 4πH² and its closing, and equally the Cauchy's 1/(2π) that makes the
+heat a probability. So the thumb's sphere is not had; it is the thumb inferred on every direction, and π is that
+inference. In physics the same line runs through every law with a 4π in it: the inverse square's 1/(4πd²) is the
+source's total spread over the inferred sphere, while what one receiver catches, its share of the sky, is fixed by the
+directions alone (§6.1). The single vantage is the pick and its Cauchy; the dual vantage is the sphere inferred with π.
 
 ### 6.3 Light and number on the stars [data]
 
@@ -816,6 +825,16 @@ Two things leave the family, each visibly. The extent across the line of sight i
 over each standpoint is infinite; two standpoints each turning only a quarter turn give a depth whose tail falls as
 1/d³, with a mean. And two standpoints' scales add, so a second standpoint never averages a read's spread down: more
 standpoints improve the figure, never the scale.
+
+One read, two, three (R1514). One read gives a direction; two, a step apart, give a distance (parallax, a first
+difference); three give a curvature (a second difference). On a curve three points fix the circle through them, its
+curvature² = 16·Area²/(a²b²c²) in rationals (Menger), zero when they lie on a line. On a surface three reads in a loop,
+each carried to the next, come back turned by the triangle's excess, area/R² (Girard), its half-slope a fraction
+(Van Oosterom–Strackee). Geodesy has used this since Legendre: a large survey triangle's angles sum past π by its
+spherical excess, a third of it taken from each angle (Legendre's theorem, 1787), and the excess is how a triangle of
+sightings shows the Earth's curvature without leaving the surface. The curvature comes in steps or thumbs; in metres it
+needs a measured base, as parallax does. It is local and needs no π; added up over the whole it is 4π, the sphere. SCI
+run 3, `runs/sci/sci3.py`, exact. [exact; classical: Menger, Girard, Legendre]
 
 ### 7.2 The error's shape, and what parallax already knows [exact]
 
