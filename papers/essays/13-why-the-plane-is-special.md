@@ -270,10 +270,16 @@ standpoint, every direction front and back, belongs there outright: no read hold
 standpoint is different: one read reaches all of it, each direction in front landing once, as the Cauchy's inversion. What
 the read lacks there is the closing (the horizon coming back to the standpoint) and an even measure (the √(1 + s²)/2).
 
-There is a third sphere, between those two: the thumb's sphere about the standpoint, every pick a point on it (R1512).
+There is a third sphere, between those two: the thumb's sphere about the standpoint, the thumb on every direction, inferred with π (R1512, R1513).
 It does carry the measure. Its even area, projected from the standpoint onto the screen, is the read's Cauchy exactly; its
 equation divided by x² is the read's law. So of the two spheres that touch the screen at the pick, the thumb's is the one
 that matches the Cauchy measure for measure; the one through the standpoint matches it point for point.
+
+What a read can find of a sphere without inferring it whole is its bend, and the count of reads says how much (R1514). One
+read gives a direction, two give a distance (parallax), three give a curvature: three reads in a loop, each carried to the
+next, come back turned by the triangle's excess, its half-slope a fraction (Van Oosterom–Strackee's), exactly the plane's
+missing leftover seen in section 4. Curvature is local and needs no π; added up over the whole it is 4π, and that total is
+the sphere inferred.
 
 ---
 

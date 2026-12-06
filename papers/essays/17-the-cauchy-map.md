@@ -55,6 +55,8 @@ over whole: per unit of the sphere's area it is the even law times √(1 + s²)/
 point of that sphere; it is held closed and even only by the dual hemispherical vantage (SPN R1511). The map stays the
 single vantage's: open, its horizon never reached. The sphere that gives this map whole is a third one, the thumb's
 sphere about the eye: projected from the eye onto the screen, its even area is the map exactly (SPN R1512; essay 2 §9).
+But the map does not need that sphere: it comes with the pick. The sphere is inferred, and the inference takes π, the
+same π that turns the map's heat into a probability (R1513).
 
 In the plane, with one thumb instead of two crossed, the same construction gives the familiar Cauchy, (2/π)/(1 + s²) per
 unit of the reading s = v/h (falling as cos²θ, in the DHV's angle).

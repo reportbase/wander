@@ -35,9 +35,10 @@ between them, has that line as its diameter; the one plane through the pencil, s
 lies; and turning the plane inside out through the ball of one thumb about the needle gives the sphere. A compass set once
 has fixed both, and the map between them (SPN R1510; `thumb-sphere.html`). The pencil reaches every point of that sphere
 from the one needle; holding it closed and even, as a whole, is not a read's but the synthesis of both hemispheres
-(R1511). The circle the pencil would draw round the needle, swung every way, is the thumb's sphere, and the pencil's
-point is on it by construction; seen from the needle on the flat screen, that sphere's even area is the read's Cauchy
-exactly (R1512).
+(R1511). The circle the pencil would draw round the needle, swung every way, is the thumb's sphere; the pencil marks one
+point of it, and the rest is inferred, with π (R1513). Seen from the needle on the flat screen, that sphere's even area is
+the read's Cauchy exactly (R1512). The compass knows the count too: two needle holes a step apart place a point
+(parallax), and three points fix the circle through them, its bend found with no π (R1514).
 
 With the thumb as the hypotenuse, its legs are the shares h and v. They run over every way h and v can stand in one
 facing, from all of h to all of v, with h² + v² = 1. **One facing is the legs.** More facings close the shape: two give
