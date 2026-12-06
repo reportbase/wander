@@ -455,6 +455,13 @@ off to the horizon. The Cauchy's long tail never completes, which is why it has 
 equation leaves out is the paint, which is the second test. Said in parts: H, V and V₂ held as amounts make the DHV's
 sphere (an ellipsoid, unless written equal); H, H and H, one thumb crossed with itself, make the read's Cauchy.
 
+The division carries the measure too, not only the equation (SPN R1512; SCI run 2). Take the thumb's sphere,
+x² + y² + z² = H², the thumb held out in every direction; any point picked one thumb away lies on it. In the readings its
+point sits at x = H/√(1 + s² + s₂²), and its area is H²·ds·ds₂/(1 + s² + s₂²)^(3/2), H only a factor. Divided by the
+front half's 2πH², that is the two-dimensional Cauchy exactly; in the plane, H·ds/(1 + s²) over πH, the Cauchy of the
+circle. The step is the ray from the pivot carrying each point of the sphere out to the screen one thumb along the look:
+even area on the thumb's sphere becomes the read's heat on the screen, measure for measure.
+
 ### Circular mathematics without V
 
 That raises a fair question. The circle's equation seems to need V. On a page it reads (x/H)² + (y/V)² = 1, and it is a
