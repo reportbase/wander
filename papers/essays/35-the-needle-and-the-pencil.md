@@ -51,13 +51,13 @@ legs for the plane, a third, v₂, for space.
 It is tempting to give the compass's two ends to the two acts, the pencil (Ω, walking the arc) to the write and the needle
 (1/Ω, pointing at it) to the read. Tom asked it that way (R1322), and the answer was no. Both ends belong to the read.
 A read has a face (R1316), and its one sweep has both: the needle pointing, reading the slope s toward V, and the pencil
-walking, reading 1/s away. A write has no face (R1039). It cannot be either end. And Ω is a limit no count reaches
-(R807), where a write is discrete and finite.
+walking, reading 1/s away. A write has no face (R1039). It cannot be either end. And Ω, as a number, is π/2, the DHV's total,
+which no count reaches and no read computes (R807, R1524), where a write is discrete and finite.
 
 What has no face is what the two ends leave together: s × (1/s) = 1, Ω × 1/Ω = 1, both facings at once, no facing, the
 discrete value of one thumb (R1033, R1042). **That faceless 1 is the write.** In Tom's words (R1323): *the trace and the
 pivot are the read of the write's thumb.* The spread of the compass, set and kept, is the write. Read, it parts into a
-needle and a pencil, and their product hands back the spread it read. The thumb is never Ω; Ω stays the read's limit.
+needle and a pencil, and their product hands back the spread it read. The thumb is never Ω; Ω is the sweep, and π/2 its DHV total, never the read's (R1524).
 
 ## 3. Same spread, a new arc
 

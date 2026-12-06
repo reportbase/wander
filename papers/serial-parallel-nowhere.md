@@ -7689,6 +7689,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1524** (6 Dec 2026; Tom: "Omega is not correct, it is simply the sweep for horizontal to vertical, not PI/2 or 45
+  degrees.. V is not known, only H thumb is known . So so the read is the sweep from the selected thumb forward. The read
+  has no idea how far towards V it is traveled. No pi no limits are ever involved in continuous reads. The sum of all h
+  to v relations happens to be pi/2, but that is no use nore calculated at any point in reads."; then "Yes"): **Ω is the
+  sweep itself, from the picked thumb forward toward vertical, not π/2 and not 45°; a read holds H alone, no V, no count
+  of how far toward V it has gone; no π and no limit enters a continuous read; π/2, the sum of every h-to-v relation, is
+  the DHV's, used and computed nowhere in a read.** Supersedes R910–R916 (Ω = π/2 as a letter; Ω and 1/Ω limits a read
+  and a write encounter, R913; Ω where it helps), and narrows R1112, R1322, R1387 (Ω and 1/Ω as totals or limits at the
+  ends). Where Ω still stands as a number in the papers (1/Ω, Ω/2, 4Ω, 8Ω) it is π/2 marked the DHV's. Also corrects
+  Claude's R1522 wording "a turn is even by its own measure" ("even" said only from outside). *Reads and Writes*' opening
+  paragraph and its limit passages; essays 21 (a correction at its head, retitled), 22, 26, 35, 39; README row 21 and its
+  `essays.html` card.
+- **R1523** (6 Dec 2026; Tom: "Update the demos"): R1520–R1522 as notes on `thumb-sphere.html` and `sweep-zero.html`
+  and their `demos.html` cards; visible wording only.
 - **R1522** (6 Dec 2026; Tom: "The sweeps are the same structurally, but they each have their own selected thumb.   Can
   writes be laid down uniformly ?  Can you write a sphere?"; then "Yes", to recording Claude's answer): **every sweep the
   same structure with its own thumb, so a read is uniform with nothing carried; writes are uniform only with one stride

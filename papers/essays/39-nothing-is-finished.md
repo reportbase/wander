@@ -165,7 +165,7 @@ joined at all, an open path, like a look round a room. None of the shape is in t
 organization, and the organization is the mechanism.
 
 Each sweep also brings its own thumb (R1522). The structure is the same every time, but the reach is picked afresh, and
-that is why a read is uniform for nothing: a turn is even by its own measure, and nothing has to be carried from one
+that is why a read is uniform for nothing: each sweep starts from its own thumb, "even" is only said of it from outside (R1524), and nothing has to be carried from one
 sweep to the next. Writes are another matter. A write has no face, so "even over directions" means nothing to it; for
 writes, uniform can only mean the same step laid again and again from a kept mark, one stride carried, which is a unit
 brought in. On a flat floor that goes on without end: a lattice, a tiling, every place like every other. On a sphere it

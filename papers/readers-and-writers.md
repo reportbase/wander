@@ -22,19 +22,18 @@ from this paper, this paper stands.
 needs one, and it is then simplified as far as that point allows: a thing with a place and one amount, at one moment,
 with whatever else it has in the world left out. Each such passage names what it left out. **Reading.**
 
-**One letter, Ω = π/2.** A read is one sweep, from home to the horizon, and the total of one sweep is π/2: the
-weight ds/(1 + s²), the one weight that composing slopes leaves unchanged, summed over every slope from 0 up. π is two
-sweeps' worth. Since the paper's subject is the single sweep, its constants are mostly π/2 and 2/π, and it is simpler to
-give that total its own letter than to keep halving π: Ω = π/2, so 2/π is 1/Ω, the turn is 4Ω and the sphere 8Ω, the
-Cauchy's coefficient is 1/Ω, and the corner has Ω/2 on each side. Ω and its inverse are to reads and writes what π is to the dual hemispherical vantage: the limits at the
-horizon of one sweep (§9, "Facing V and facing away from V"; with the picked point turned a quarter turn about the point taken, the trace is Ω and the pivot 1/Ω, §9, "The two points: Ω and 1/Ω"), and π, two sweeps' worth joined, is the DHV's own. Both are limits, and they are the limits a read and a write actually encounter: 1/Ω is
-what the thumb's share tends to as a sweep runs on toward the horizon, and Ω is what a count of the walk tends to,
-stride by stride. No finite sweep and no finite count has either value, but each is headed for its own. π is a limit
-neither encounters, since it needs facings joined, which no read holds (two quarter turns make π, four the turn's 2π). From here on the paper writes Ω where it helps and π where it does
-not. One sweep is written in Ω: the half-Cauchy, the thumb's share, the arc in thumbs, the corner, e^(iΩ) = i. A whole
-turn, a whole line and the classical statements keep π: the circle's 2π and π, the standard Cauchy's 1/π, the
-Gaussian's 2π, Euler's e^(iπ) = −1, the parsec, Basel's sum, Lindemann's theorem. π is written too where the
-DHV's own number is meant, facings joined.
+**Ω is the sweep, not a number.** (R1524.) Ω names the sweep itself: from the thumb picked, horizontal, forward
+toward vertical. It is not π/2 and not 45°. Only H, the thumb, is held; V is not known, so a read has no idea how far
+toward V it has gone, and nothing in it is counted against a whole. No π and no limit enters a continuous read. Summed
+over every relation of h to v, weighed by the turn's heat, the sweep happens to come to π/2; that sum is the dual
+hemispherical vantage's synthesis, of no use to a read and computed at no point in one. So the read's own forms carry no
+constant: the slope s, the heat 1/(1 + s²) before any normalizing, composition s ⊕ a, and the corner as the fixed point
+of s ↦ 1/s. Wherever this paper still writes Ω or 1/Ω as a number (the Cauchy's coefficient 1/Ω, the corner's Ω/2 each
+side, the turn's 4Ω and the sphere's 8Ω, a share tending to 1/Ω), that number is the DHV's total, π/2 or its
+reciprocal, a normalization made from outside the read, and should be read as π/2 marked the DHV's. The earlier wording
+here (Ω = π/2 as one letter for the total, R910; Ω and 1/Ω as limits a read and a write encounter, R913; Ω where it
+helps and π where not, R916) is withdrawn. π is written where the DHV's own number is meant (facings joined, the turn
+completed) and where a classical statement is quoted by name.
 
 ## Start here: the mean and the median
 
@@ -2807,7 +2806,7 @@ Gravity sorts the same way: its take at every place is the same stage, and what 
 identical sweeps fit into a body. A reading.
 
 **Writes laid uniformly, and whether a sphere can be written.** (R1522.) Each sweep has the same structure and its own
-thumb, picked afresh, so a read is uniform with nothing carried: the turn is even by its own measure. A write has no
+thumb, picked afresh, so a read is uniform with nothing carried: each sweep starts from its own thumb, and "even" is said of it only from outside (R1524). A write has no
 face (D4), so "uniform over directions" says nothing of writes; uniform writes are one step laid again and again from a
 kept mark, one stride carried, a unit brought in, the write's counterpart of one thumb and a premise, not given. On a
 plane such writes go on without end (a lattice, a tiling). On a sphere, marks all exactly alike form one orbit of a
@@ -3243,12 +3242,12 @@ while the facings stay the near and far readings, s and 1/s.
 **Which is the read and which the write.** It is tempting to give the two ends to the two acts, the write Ω and the
 read 1/Ω (Tom asked it so, R1322). They do not sort that way. Both ends belong to the read: a read has a face (R1316),
 and its one sweep has the pivot pointing (1/Ω) and the trace walking (Ω), facing V reading s and facing away reading
-1/s. A write has no face (R1039), so it cannot be either end, and it is discrete and finite, where Ω is a limit no count
-reaches (R807, R913). What has no face is what the two ends leave together: s × (1/s) = 1 and Ω × 1/Ω = 1, both facings
+1/s. A write has no face (R1039), so it cannot be either end, and it is discrete and finite, where Ω, as a number, is the DHV's
+total, which no read uses and no count reaches (R807, R1524). What has no face is what the two ends leave together: s × (1/s) = 1 and Ω × 1/Ω = 1, both facings
 at once, no facing, the discrete value of one thumb (R1033, R1042). That faceless 1 is the write. In the cycle
 (R1319): a read takes a face, its slope now, 1/Ω a pointing; the write records it as a faceless 1 and joins the pool;
 the next read takes a face again within the pool. Read as calculus (R1113), the pivot's rate is the read, the trace's
-total Ω what a count of writes heads toward and never reaches, and each counted 1 a write. A reading, put together from
+total Ω (π/2) the DHV's sum, which no count of writes reaches and no read computes, and each counted 1 a write. A reading, put together from
 the rulings named (Claude's, R1322; Tom: "Yes, add your clarification"). In Tom's words (R1323): **the trace and the pivot are the
 read of the write's thumb.** The thumb is the bar, a write (R1126), the faceless 1; read, it parts into two faced ends,
 and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω, which stays the read's limit. Where the thumb
@@ -3444,8 +3443,8 @@ Tom's statement, in order:
 4. **The 1 stays 1.** Nothing multiplies it by Ω and then by 1/Ω (Tom: "Reality does not multiply 1 * pi/2 and the
    multiple it again by 2/pi. That would be stupid."). Ω × 1/Ω = 1 is a check that two accounts are of one link, not
    something performed.
-5. **Every link is told by s and 1/s, and Ω is the limit** (Tom). The two accounts are the link told from its two ends.
-   No link in a finite chain has Ω or 1/Ω; they are what the pair tends to as a sweep runs on (R1043, R913).
+5. **Every link is told by s and 1/s** (Tom). The two accounts are the link told from its two ends. No link in a
+   finite chain has Ω or 1/Ω as a value; π/2 and 2/π are the DHV's totals, never met by a read (R1043, R1524).
 6. **Each pivot is the next Cauchy heat** (Tom). The heat is not one map over the shape. It is the same law set down
    again at every pivot (R1107), centred there and scaled by that link's thumb. The shape decides only where the next
    pivot falls on it.
@@ -3759,7 +3758,7 @@ The arc is the one path on which the gain per step is the share itself, h, the s
 Ω is what the split costs when the path is the turn. In space the split has no Ω in it: one thumb seen from every
 direction of space averages ½, and the correction is 2 (the wedge's numbers, §8). So "Ω is the price", above, is the
 plane's price. Three cautions keep the statement exact. The 1 is the thumb, H in H, not V*: nothing here gives the
-mountain's size (D4). One read is one share h; 1/Ω is their average over the turn, a sum, so a limit the turning tends to and no read holds. And the walk
+mountain's size (D4). One read is one share h; 1/Ω (2/π) is their average over the turn, a sum the DHV makes, which no read holds, tends to or computes (R1524). And the walk
 here is counted in thumbs, an extent as a count; it is an amount only once the thumb has a unit. The mathematics is old: the mean
 projection of a segment over all directions is 1/Ω of its length (Cauchy 1841), a curve's length is Ω times its mean
 projection (Cauchy 1841; Crofton 1868), and Buffon's needle (1777) is the same 1/Ω met as a chance. It is the DHV's
@@ -3802,14 +3801,12 @@ corner, and that the two facings, s and 1/s, multiply to 1; how much the whole i
 completed sum. That is the exact sense of "Ω is the price", above: the price is an
 infinity, paid only at the limit, and a read never pays it because a read never needs the value.
 
-So there are a read and a count, both the standpoint's own, and the classical statement set beside them for comparison. A read has slopes, the corner and equal halves; it does not use Ω, and 1/Ω is the limit its share of the thumb tends to as the sweep runs on toward the horizon ("Facing V and facing away from V", above). A count
+So there are a read and a count, both the standpoint's own, and the classical statement set beside them for comparison. A read has slopes, the corner and equal halves; it uses no total and tends to no limit, since it holds no count of how far toward V it has swept (R1524). A count
 is of a walk actually made, and any such walk is finite, so a count holds fractions: 11/7, 355/226, a series
-stopped at some term, each nearer Ω and none of them Ω. A count uses Ω's name and its approximants, and never has its
-value; Ω is the limit it tends to, stride by stride. So Ω and 1/Ω are limits a read and a count actually encounter, each
-headed for its own and neither reaching it. What neither encounters is π, two sweeps joined: the DHV's, every
-facing at once, the total of a sum no one finishes. The DHV, whole, is therefore a limit, as the exact V is (§6,
-"Extents come by degrees"), and never a thing anyone has made. What is exact is that Ω is defined as the total of one
-sweep, and reached by no finite sweep or count.
+stopped at some term, each nearer π/2 and none of them π/2. A count uses the total's name and its approximants, and never
+has its value. The total itself, π/2 for one sweep and π for two joined, is the DHV's: every facing at once, the total
+of a sum no one finishes. The DHV, whole, is therefore a limit, as the exact V is (§6, "Extents come by degrees"), and
+never a thing anyone has made; a read does not head for it.
 
 The equation Ω × 1/Ω = 1 is then worth a second look, since it names the read and the walk and neither a read nor
 a count has Ω's value. It does not need Ω. The two factors are reciprocals, and x × (1/x) = 1 for every x: Ω is in
@@ -3930,8 +3927,8 @@ assignment is a reading.
 
 The count's tier is de Moivre's (1733): tossing and counting is what counting does, and the Gaussian is
 what the counts tend to. Ω arrives in that limit through Wallis's product (1656),
-Ω = (2·2)/(1·3) × (4·4)/(3·5) × (6·6)/(5·7) × …, every partial product a fraction: the Ω of the trace,
-approached by counting. And what is exact flips once more. For the Cauchy the exact facts were the median and the equal halves, and
+Ω = (2·2)/(1·3) × (4·4)/(3·5) × (6·6)/(5·7) × …, every partial product a fraction: π/2, the DHV's total,
+approached by counting and held by no read (R1524). And what is exact flips once more. For the Cauchy the exact facts were the median and the equal halves, and
 there was no mean; for the Gaussian the exact facts a count holds are the mean and the variance, which are
 sums. The Cauchy is kept by order and the Gaussian by sums, a law of directions and a law of amounts. This is no fifth
 read's identity: a read holds nothing of one Gaussian amount, only the direction of a pair, which is the Cauchy it
