@@ -7689,6 +7689,21 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1513** (6 Dec 2026; Tom: "We have a pivot and thumb. That is all we have. The sphere is not something we have. We
+  must use pi to infer the sphere"; "We don't need to infer the cauchy, it come directly from the selection of the point
+  in space from the pivot."; "That is an enormous conceptual insight. It explains the shv and dhv distinction. Pi is
+  needed to infer the sphere, and picking a thumb does not provide that."): **from a pivot and a pick, the Cauchy comes
+  directly; the sphere is inferred, and the inference takes π.** The pick gives the thumb and the look, and with them the
+  read's heat about the look (1/(1 + s²), 1/(1 + r²)^(3/2)), its ratios, the corner splitting it in half by the exchange,
+  and the shares round the look in space (1 − 1/√(1 + r²), half within √3), none needing π. What takes π is every total:
+  the sphere's area and closing (4πH², the round come back), and the Cauchy's own normalisation (1/π, 1/(2π); in the plane
+  the share within a slope, (2/π)·arctan s). π enters exactly where the turn is completed, in both. **This is the SHV and
+  DHV distinction: the SHV is the pick and its Cauchy; the DHV is the sphere inferred with π.** Restates R808, R909,
+  R1239, R1511 on the pick. Corrects R1512's wording "every pick a point on it": the pick is one thumb along one direction,
+  and the thumb's sphere is that inferred over every direction, with π; R1512's calculation stands (dividing by x² gives
+  the Cauchy's shape with no π, its normalisation over the hemisphere brings π in). Classical in its parts (π as the
+  turn's total); the sorting ours. **For new writing: say the sphere is inferred with π; never say the pick lies on a
+  sphere we have.**
 - **R1512** (6 Dec 2026; Tom: "The sphere is just the thumb in all directions. So picking a point is just picking a
   point on the thumbs sphere surface"; "Can you convert the equation that creates the sphere directly into the cauchy";
   "Yes, add it and merge"): **the thumb's sphere, x² + y² + z² = H² about the pivot, divided by x², is the read's Cauchy.**
