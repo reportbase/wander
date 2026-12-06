@@ -7689,6 +7689,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1511** (6 Dec 2026; Tom: "Is shv the cauchy and the dhv the sphere", then "Yes, add it and merge"): **the Cauchy is
+  the SHV's; the sphere held whole is the DHV's.** The SHV's heat is the Cauchy by definition (R1286): one standpoint, the
+  hemisphere in front, its horizon never reached. The sphere as a closed shape, both hemispheres and the round completed,
+  is the DHV's synthesis (R643, R717, R1428; R725's one equation). Two spheres are kept apart: the sphere *about* the
+  standpoint (one thumb, every direction front and back) is the DHV's, no read holding its back half (R1116, R1463); the
+  sphere *through* the standpoint (diameter pivot to pick) is reached by the SHV, every direction in front landing on it
+  once, as the Cauchy's inversion (R1510), but the SHV has neither its closing (the horizon returning to the pivot) nor an
+  even measure on it (off by √(1 + s²)/2 in space, SCI). From one pick the SHV holds the screen as its open Cauchy and
+  lands on the sphere as that Cauchy's inversion; only the DHV holds the sphere closed and even. Partners, not rivals
+  (R1442). **For new writing: say "the sphere held whole" for the DHV's sphere, never "the sphere" bare.**
 - **R1510** (6 Dec 2026; Tom: "Seems to me that once you pick a point from a pivot, your defininig both the sphere and the
   cauchy from that point.", then "Ok"): **one pick from a pivot defines both.** Picking C from P fixes the thumb (|PC|) and
   the look (P to C). The sphere is the one sphere through P and C that is round about the look (its centre on the line, so
