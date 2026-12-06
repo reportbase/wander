@@ -45,7 +45,8 @@ a facing is a quarter turn whose two halves are s and 1/s. Since R1500 (R1498 ca
 bridges the continuous and the discrete, the read's own the heat trail of sweeps, the coordinate time the completed one
 (§4.1); Bondi's two clocks read a corner and a mean (§5.1); an orbit's own clock keeps its shape and parts from seconds
 (§6.4). Since R1510 (R1508–R1510 carried in) one pick from a pivot sets a sphere and a flat screen at once, each the
-other's inversion in the thumb's ball (§6.2, §8.1).*
+other's inversion in the thumb's ball (§6.2, §8.1). Since R1511 the screen's Cauchy is the single vantage's and the
+sphere held whole the dual vantage's, the sphere through the standpoint reached by one read but not closed or even (§6.2).*
 
 ## Abstract
 
@@ -636,6 +637,13 @@ pick's own map, set with nothing else chosen. In one sweep the read's even turn 
 in space the read's law per unit of the sphere's area is its even law times √(1 + s²)/2, so the points invert exactly
 and the measure does not (SCI, `plans/sci-plan.md`, `runs/sci/sci.py`). [exact; classical: Kelvin 1845, the
 Riemann sphere]
+
+Which vantage holds which (R1511). The screen's Cauchy is the single vantage's, open to a horizon it never reaches. The
+sphere held whole, closed and even, is the dual vantage's synthesis; the sphere about the standpoint (every direction,
+front and back) is the dual vantage's outright. The sphere through the standpoint is reached whole by one read, every
+direction in front landing once; what that read lacks is its closing (the horizon returned to P) and an even measure.
+Kelvin's method of images is the same split in physics: the image charge is placed by the inversion alone, a read's map,
+while the potential over the whole grounded sphere is a sum held whole.
 
 ### 6.3 Light and number on the stars [data]
 
