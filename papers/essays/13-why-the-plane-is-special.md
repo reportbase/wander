@@ -279,7 +279,7 @@ What a read can find of a sphere without inferring it whole is its bend, and the
 read gives a direction, two give a distance (parallax), three give a curvature: three reads in a loop, each carried to the
 next, come back turned by the triangle's excess, its half-slope a fraction (Van Oosterom–Strackee's), exactly the plane's
 missing leftover seen in section 4. Curvature is local and needs no π; added up over the whole it is 4π, and that total is
-the sphere inferred.
+the sphere inferred. (*Reads and Writes* §8, "One pick, three surfaces, and where π enters".)
 
 ---
 
