@@ -94,3 +94,9 @@ What run 1b says, in Tom's words "sphere = 1/cauchy":
   is the measure's "not so simple".
 - **Closure.** The line plus one point (the horizon, both ends) is the sphere; the horizon is P.
 - **Which surface the read lands on evenly by area** (P9, killed): the thumb's ball, and also a spun lemniscate, not the sphere through P.
+
+Since (SPN R1510; Tom: "once you pick a point from a pivot, your defininig both the sphere and the cauchy from that
+point."): nothing is chosen but C. The sphere through P and C round about the look has its centre on the look, so halfway,
+diameter PC; the plane through C round about the look is square to it at C; the inversion in the ball of radius |PC| about
+P fixes C and swaps P with the horizon. One pick, both surfaces and the map between them. No run needed: uniqueness by the
+symmetry about the look.

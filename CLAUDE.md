@@ -248,6 +248,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Since R1509 (SCI) it draws the thumb's corner s = 1 in gold, the sphere's equator and the plane's one-thumb circle, and
   the ray's partner at 1/s (the sphere's mirror, the plane's r ↦ 1/r); the distance ball is a toggle (`?ball=0`); the hook's
   `sweep(s)` gives σ = 1/conj(1 + is), the mirror and the partner.
+  R1510: one pick from the pivot defines the sphere, the plane and the inversion between them.
   SCI (`plans/sci-plan.md` + `runs/sci/sci.py`, SPN R1509; Tom: "Something like sphere = 1/cauchy"), exact, predictions
   first. The sphere is 1/conj of the line in one sweep, 1/q̄ in space (inversion in the thumb's ball). 2σ − 1 is Euler's
   landing point. The corner s = 1: a mirror on the sphere, r ↦ 1/r on the line. In one sweep the read's even turn is the
