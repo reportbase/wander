@@ -1,0 +1,12 @@
+double pulsar J0737−3039A/B: a = 8.7884e+08 m, v/c = sqrt(GM/a)/c = 2.08489e-03; 3-sigma allowance on extra Pbdot 2.37e-16
+  source: Kramer et al. 2021 Table IV and eqs (42), (47), (48): Pb_int -1.247752(79)e-12, GR -1.247827e-12, ratio 0.999963(63)
+  carried: coefficient dP/P per orbit / (v/c)^3 = 3.13723, 3.13530, 3.12736 (per doubling 7.995, 7.980)
+    predicted extra Pbdot +2.843e-08 s/s = 1.20e+08 times the allowance, 2.28e+04 times the whole measured decay
+  accel: coefficient dP/P per orbit / (v/c)^3 = -1.56852, -1.56738, -1.56337 (per doubling 7.994, 7.980)
+    predicted extra Pbdot -1.421e-08 s/s = 6.00e+07 times the allowance, 1.14e+04 times the whole measured decay
+Hulse–Taylor B1913+16: a = 1.9490e+09 m, v/c = sqrt(GM/a)/c = 1.46374e-03; 3-sigma allowance on extra Pbdot 1.20e-14
+  source: Weisberg and Huang 2016: Pb 0.322997448918(3) d, e 0.6171340(4), masses 1.438, 1.390; corrected Pbdot -(2.398 +- 0.004)e-12, ratio to GR 0.9983(16)
+  carried: coefficient dP/P per orbit / (v/c)^3 = 3.14006, 3.13813, 3.13018 (per doubling 7.995, 7.980)
+    predicted extra Pbdot +9.848e-09 s/s = 8.21e+05 times the allowance, 4.11e+03 times the whole measured decay
+  accel: coefficient dP/P per orbit / (v/c)^3 = -1.56994, -1.56880, -1.56478 (per doubling 7.994, 7.979)
+    predicted extra Pbdot -4.924e-09 s/s = 4.10e+05 times the allowance, 2.05e+03 times the whole measured decay

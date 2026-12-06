@@ -219,3 +219,52 @@ double pulsar wants the pull's direction right to beyond third order, as general
 cancellation of aberration by velocity terms to high order, Carlip 2000; and no dipole radiation for gravity, so no
 third-order loss). Classical: this is the known argument that gravity's apparent speed must far exceed light's unless
 the velocity terms are there, carried one order further. No new physics (R1229); it says what an aim must hold.
+
+### Run 3 (6 Dec 2026; `node runs/tck/tck4.mjs` → `run3.txt` and `tck4-out.json`, then `python3 runs/tck/tck4-bounds.py` → `run3-bounds.txt`): the binary pulsars exclude both aims
+
+**Sources** (read after the plan was committed; not committed):
+- Double pulsar: Kramer et al. 2021 (arXiv:2112.06795, as run 1): P_b = 0.1022515592973(10) d, intrinsic
+  Ṗ_b = −1.247752(79)·10⁻¹² (their eq. 42), GR −1.247827·10⁻¹² (eq. 47), ratio 0.999963(63) (eq. 48). Run 1's record
+  wrote P_b as 0.10225156248 d, a slip in the eighth digit; it changes no bound.
+- Hulse–Taylor: Weisberg and Huang 2016 (arXiv:1606.02744, sha256 5461a5ed…e0c1): P_b = 0.322997448918(3) d,
+  e = 0.6171340(4), masses 1.438 and 1.390 M_☉, Ṗ_b corrected for the Galaxy −(2.398 ± 0.004)·10⁻¹², ratio to GR
+  0.9983(16). The run used e = 0.6171334 and the masses from memory before the paper was opened; they agree to the
+  digits that matter.
+- Allowance on any extra Ṗ_b: three times the stated error, 2.4·10⁻¹⁶ (double pulsar), 1.2·10⁻¹⁴ (Hulse–Taylor).
+
+**Verdicts:**
+- **U1 not killed.** The carried aim's first-orbit ΔL/L at v/c = 0.01 is (π/3)(v/c)³·(4μ/M) to 0.02% at 1 : 1, 1 : 3 and
+  1 : 10: run 1's guessed mass scaling is right.
+- **U2 not killed.** ΔP/P = 3·ΔL/L to four figures at 1 : 1 and 1 : 3, positive; orbits 9–10 within 0.01% of orbit 1.
+  So the carried aim lengthens the period by π(4μ/M)(v/c)³ every orbit.
+- **U3 not killed.** At the double pulsar's own masses and e, the coefficient is 3.137 (ΔP/P per orbit over (v/c)³; per
+  doubling of v/c 7.995, 7.980), and at its v/c = √(GM/a)/c = 2.085·10⁻³ the carried aim gives Ṗ_b = +2.84·10⁻⁸:
+  1.2·10⁸ times the allowance, and 2.3·10⁴ times the whole measured decay, of the wrong sign.
+- **U4 not killed.** Hulse–Taylor (e = 0.617, v/c = 1.46·10⁻³): +9.8·10⁻⁹, 8.2·10⁵ times its allowance.
+- **U5 killed by my reasoning.** The aim with the acceleration is still third order (per doubling 7.998, 7.994, 7.976, on
+  the circle at 1 : 1), half the size and of the other sign: ΔL/L = −(π/6)(v/c)³, the period shortening by
+  (π/2)(4μ/M)(v/c)³ an orbit. My plan expected the leftover ⅙ȧτ³ to be fourth order; it is not. On a circle every
+  derivative of the place is ωᵏ·r, and τ ≈ r/c, so the term a Taylor aim leaves out, (ωτ)ⁿ⁺¹r/(n + 1)!, is (v/c)ⁿ⁺¹ in
+  units of r: the velocity aim's leftover is radial and second order (no torque until third), the acceleration aim's is
+  tangential and third order, a torque at once. Adding one more term of the history's series does not buy an order of
+  the torque.
+- **U6 (stated, no verdict predicted).** The acceleration aim on the pulsars: Ṗ_b = −1.42·10⁻⁸ (double pulsar), 6.0·10⁷
+  times the allowance; −4.9·10⁻⁹ (Hulse–Taylor), 4.1·10⁵ times. Excluded as well.
+- Controls: the instantaneous take ('now') changes the period by under 3·10⁻¹⁴ an orbit at both e (the leapfrog's
+  rounding); the acceleration aim at 0.04 with h halved gives the same ΔL/L to five figures.
+
+**Post hoc, not predicted.** With v/c read as √(GM/a)/c, the coefficient hardly depends on the eccentricity: 3.137 at
+e = 0.088 and 3.140 at 0.617, each π·(4μ/M) to 0.1% (4μ/M = 0.9985 and 0.9997). Why the orbit average comes out
+independent of e was not worked out.
+
+**What stands.** Run 1 let the aimed take pass on the planets, where it is tiny; on the binary pulsars, the place it is
+largest, it fails by eight and six orders of magnitude, and so does an aim that adds the partner's acceleration. A
+take built by extending the partner's written history forward, term by term, leaves a third-order torque whatever the
+number of terms; the measured decay of the double pulsar's orbit is fifth order (GR's quadrupole) and matches GR to
+6·10⁻⁵, so any third-order pump must be under 10⁻⁸ of what these aims give. Claude's reading, not ruled: for the
+take–write cycle to stand, its take must point at the partner's present place to well beyond what a reconstruction
+from the record supplies; the present take ('now', run 1's and RWC's instantaneous pull) is the one that passes, as it
+must, since it is Newton's. That is R1438's "the read is present, the record historical" met in a pull: a take
+assembled from writes already made fails. Classical in substance: Laplace's argument and Carlip 2000's cancellation, in
+which general relativity's field supplies the present direction to high order; and the absence of dipole (third-order)
+radiation in gravity, which the double pulsar measures. No new physics (R1229).
