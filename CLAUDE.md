@@ -267,6 +267,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the world takes and writes at each place, nothing holds the whole; an orbit's closing a fact about the sum of its steps;
   least action the global statement of a local law; π the mark of the inference; the DHV's wholes correct as the mechanism
   summed. Who infers left alone (R1346). README row ("thirty-nine essays"), `essays.html` card, smoke count 39 (not run).
+  R1516 (Tom: "the reader must do a uniform turn to create the sphere, which implies a mechanical process only."; "The
+  sphere would have to create with 8 separate facings. On a very uniform repeated mechanism could possibly do that."):
+  **a sphere needs a mechanism, the Cauchy does not**: eight facings joined, round only with one thumb, one step repeated,
+  the signs held and (in space) one rigid kind of turn; otherwise irregular. *Reads and Writes* §8, essay 39 §6.
   SCI (`plans/sci-plan.md` + `runs/sci/sci.py`, SPN R1509; Tom: "Something like sphere = 1/cauchy"), exact, predictions
   first. The sphere is 1/conj of the line in one sweep, 1/q̄ in space (inversion in the thumb's ball). 2σ − 1 is Euler's
   landing point. The corner s = 1: a mirror on the sphere, r ↦ 1/r on the line. In one sweep the read's even turn is the

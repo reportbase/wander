@@ -7689,6 +7689,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1516** (6 Dec 2026; Tom: "It interesting, the reader must do a uniform turn to create the sphere, which implies a
+  mechanical process only."; "Otherwise., you get an irregular shape. The sphere would have to create with 8 separate
+  facings. On a very uniform repeated mechanism could possibly do that."; "Add it to the papers and essays and merge"):
+  **a sphere needs a mechanism; the Cauchy does not.** The pick's Cauchy is given whole; a sphere held whole is eight
+  facings joined, round only with one thumb, one step repeated and the signs held, and in space turns of one rigid
+  kind; any variation gives an irregular shape. A regular sphere is the record of one uniform mechanism repeated exactly;
+  its roundness tells of the mechanism, not the geometry. Claude's precisions: the reader does not make the sphere
+  (R1513) and the given turn is not performed (R454, R458); only the stepped, closing turn is mechanical. *Reads and
+  Writes* §8, essay 39 §6.
 - **R1515** (6 Dec 2026; Tom: "The dhv seems to be uniquely human, inference is human, not the universe"; "the universe
   acts like it knows the whole, but it doesn't, it just the mechanism of the universe, and we marvel that any thing at all
   is completed."; "Write an essay about this"): **the world acts only at each place (a take, then a write) and holds no

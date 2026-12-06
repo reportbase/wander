@@ -3,7 +3,8 @@
 *The thirty-ninth of a series of essays on what can be known from where one stands. Draft, 6 December 2026. It follows
 Tom's remarks of the same day: "The dhv seems to be uniquely human, inference is human, not the universe", and then:
 "the universe acts like it knows the whole, but it doesn't, it just the mechanism of the universe, and we marvel that
-any thing at all is completed" (SPN R1515). It draws on R1513 (the sphere inferred with π), R1239 (the DHV a synthesis,
+any thing at all is completed" (SPN R1515); §6 adds his "Only a very uniform repeated mechanism could possibly do that"
+of the sphere's eight facings (R1516). It draws on R1513 (the sphere inferred with π), R1239 (the DHV a synthesis,
 not a vantage), R1049–R1050 (every DHV held is a record), RWC's read–write cycle and GSH's pull with no π. Nothing in it is
 new physics, and the classical history is told from memory. The whole essay is a reading, not ruled.*
 
@@ -113,7 +114,23 @@ But they are correct in a particular way. They are true of the sum. They are not
 does. The universe never adds its own steps; it takes the next one. When we write the ellipse we are not reading off
 something the planet keeps. We are finishing a job the planet never starts.
 
-## 6. The marvel, placed
+## 6. A sphere takes a mechanism
+
+The same holds for the plainest completion there is, the sphere itself (R1516). From one standpoint, a point picked
+gives the Cauchy whole: where the heat is greatest, where the corner falls, the share within any reading, with no step
+taken and nothing turned through. A sphere is not given that way. It is eight facings, each a quarter turn from home to
+its horizon, joined edge to edge, and the join comes out round only if every facing uses the same thumb, turns by the
+same step repeated, and meets its neighbours with the signs held. In space there is a further condition: turns about
+different axes do not commute, so all eight must be turns of one rigid kind, or the pieces leave a gap when they are
+put together.
+
+Let any of that vary and the shape is irregular, which is what a standpoint meets almost everywhere. So the regular
+sphere is the record of one mechanism repeated exactly, eight times over: a uniform turn that comes back, as the circle
+is the record of a turn that comes back once. Where a sphere turns up in the world (a bubble, an orbit's closed path, a
+ball turned on a lathe), its roundness tells of the mechanism that made it, not of the geometry. The geometry gives one
+facing; the repetition gives the rest; the completed whole is what we write down when we have seen the repetition.
+
+## 7. The marvel, placed
 
 Tom put it this way: "we marvel that any thing at all is completed."
 
@@ -130,7 +147,7 @@ There is something humbling in that. A good part of what we call understanding a
 does: closing it. We hold the orbit whole; the planet holds its velocity. We state the least-action path; the light keeps
 to Snell's law at each surface it meets.
 
-## 7. What this does not say
+## 8. What this does not say
 
 It does not say the completed descriptions are wrong, or not real. By R900 the series says neither of anything. The
 ellipse, the sphere and π are correct; what has no counterpart in the world is the act of holding them whole.
@@ -148,7 +165,7 @@ Neither reading changes a number.
 And none of the history is new. Fermat, Maupertuis, Huygens, Euler and Lagrange, Plateau, Gauss: each is told here from
 memory, as the context the reading sits in, not as evidence for it.
 
-## 8. Where it leads
+## 9. Where it leads
 
 Essay 37 sorted the mean from the median: what a history can carry, against what one moment can compute. Essay 38 found
 gravity as a partnership of a present pull and a carried sum. This essay goes one step further back. The world has the

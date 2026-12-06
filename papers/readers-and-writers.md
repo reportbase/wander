@@ -2749,6 +2749,18 @@ steps or thumbs, in a unit only with an amount carried in; added up over the who
 are classical (inversion, the Riemann sphere, central projection, Menger, Girard, Gauss–Bonnet); the sorting is the
 paper's. `thumb-sphere.html` draws the three surfaces; the runs are in the runs file, §8 (SCI).
 
+**A sphere needs a mechanism; the Cauchy does not.** (R1516.) The pick's Cauchy is given whole, with no steps and no
+time. A sphere held whole is something else: eight facings, each a quarter turn from home to its horizon, joined edge
+to edge (§9). For the join to come out round every facing must take the same thumb (a facing whose reach falls short is
+a perturbation, §9), the same step repeated (a uniform, linear sweep that returns traces a circle in its own measure,
+the archived OFS's Proposition 3(g)), and its signs held so the eight meet; in space the turns must also be of one
+bounded, rigid kind, since turns about different axes do not commute and sweeps that each return in a measure of their
+own can compose without bound. Let any of these vary from facing to facing and the join is irregular, which is what a
+pivot meets in general (§9, the SHV meets the irregular). So a regular sphere is the record of one mechanism repeated
+exactly across eight facings: where one is found (a bubble's film, an orbit closing under the inverse square, a pen
+held at one length), its regularity speaks of the mechanism, not of the geometry, which gives only the facing. A
+reading, after essay 39; the parts are classical (Proposition 3(g), Haar's measure on turns).
+
 **A cube of dots, read from one of them.** Lay a box of dots one unit apart, the DHV's, 12 a side, stand at one dot and
 look at another, and colour every dot by the read's heat, cos³α × sech(ln(d/H)), the thumb set on the dot looked at
 (`heat-cube.html`). The cube never changes, only its colours, and only when the look does. Choosing what to look at is
