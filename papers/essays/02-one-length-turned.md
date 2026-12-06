@@ -469,7 +469,8 @@ cancels. π comes in only with a total: the front half's 2πH², the 1/(2π) tha
 4πH² and its closing. That is the line between the two vantages. From a pivot and a pick the Cauchy comes directly; the
 sphere held whole is inferred, with π (R1513). Between them, reads can find the sphere's bend without π, one difference at
 a time: one read a direction, two a distance (parallax), three a curvature, three points fixing a circle, or three reads in
-a loop coming back turned by the triangle's excess (R1514; SCI run 3). Curvature is local; adding it up over the whole,
+a loop coming back turned by the triangle's excess (R1514; SCI run 3). *Reads and Writes* §8, "One pick, three
+surfaces, and where π enters", gives the whole account. Curvature is local; adding it up over the whole,
 4π, is the sphere again, and π's work.
 
 ### Circular mathematics without V
