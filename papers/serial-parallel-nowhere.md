@@ -7689,6 +7689,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1508** (6 Dec 2026; Tom: "What we need is a visualization of the cauchy in 3 dimensions in terms of the sphere. Let's
+  say the sphere and the cauchy start from the same point in space. The sphere wraps around in 3 dimensions and comes back
+  to the same point. The cauchy starts from the same point, but instead of wrapping, it goes to the horizon. In both cases,
+  the near and far fields are defined by the thumb."): `thumb-sphere.html`. Claude's construction, not ruled: from one
+  point P with the thumb H, the sphere of diameter one thumb along the look and the plane square to the look at its end.
+  A ray at slope s meets the sphere at H/√(1 + s²) (the Thales point, III.31) and the plane at H·√(1 + s²); the two
+  multiply to H² on every ray (the sphere is the plane inverted in the thumb's ball, classical), so one reading,
+  1/√(1 + s²), is d/H on the sphere and H/d on the plane. As s runs to the horizon the sphere's point returns to P (the
+  round closes: the whole held at once) and the plane's runs out without end (the Cauchy's horizon). The thumb's ball
+  splits them exactly: the sphere is all near field (d ≤ H), the plane all far (d ≥ H), touching only at the corner s = 0.
+  Checked on the page: the product H² to rounding at s from 0 to 1000; 1,600 uniform directions all inside on the sphere
+  and all outside on the plane; half of them within s = √3. No test, no new claim.
 - **R1507** (6 Dec 2026; Tom: "I want spend sometime with irregular shapes and compare it parallax and standing in place
   and sweeping the room with your eyes.", then "Yes", to the first direction): OPV (`plans/opv-plan.md`, `runs/opv/opv.py`),
   exact, predictions first. From one pivot, sweeping with any number of focuses is one read (O5, an identity). The read is
