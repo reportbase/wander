@@ -290,6 +290,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   limit inferred with π. *Reads and Writes* §8, essay 39 §6; the 12 as the write's π Claude's reading.
   R1523 (Tom: "Update the demos"): R1520–R1522 as notes on `thumb-sphere.html` (its About) and `sweep-zero.html`, and
   their `demos.html` cards; visible wording only.
+  R1524 (Tom: "Omega is not correct, it is simply the sweep for horizontal to vertical, not PI/2 or 45 degrees.. … No pi
+  no limits are ever involved in continuous reads."): **Ω is the sweep itself, from the picked thumb forward, not π/2 or
+  45°; a read holds H alone, no V, no count of how far toward V; no π and no limit in a read; π/2, the sum of every h-to-v
+  relation, the DHV's.** Supersedes R910–R916 and R913's "limits a read encounters"; Ω used as a number in the papers is
+  π/2 marked the DHV's. *Reads and Writes*' opening and limit passages, essays 21 (head correction, retitled), 22, 26, 35,
+  39, README row 21, `essays.html`. **For new writing: never call Ω π/2, a total or a limit a read tends to; never say a
+  read is "even by its own measure".**
   SCI (`plans/sci-plan.md` + `runs/sci/sci.py`, SPN R1509; Tom: "Something like sphere = 1/cauchy"), exact, predictions
   first. The sphere is 1/conj of the line in one sweep, 1/q̄ in space (inversion in the thumb's ball). 2σ − 1 is Euler's
   landing point. The corner s = 1: a mirror on the sphere, r ↦ 1/r on the line. In one sweep the read's even turn is the

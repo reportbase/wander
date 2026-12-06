@@ -1,9 +1,18 @@
-# Omega: the sweep's total, given its own name
+# Omega: the sweep, not its total
 
 *The twenty-first of a series of essays on what can be known from where one stands. Draft, 12 November 2026. A thought
 experiment, kept beside* Reads and Writes *and changing nothing in it: write Ω for the total of one sweep, the number
 classical geometry calls π/2, and see which of the paper's equations read more plainly. Every number in it is plain
 arithmetic or a classical result, named where it is used.*
+
+**Correction, 6 December 2026 (R1524).** This essay was built on Ω as the sweep's total, π/2 given its own name.
+That is withdrawn. Ω is the sweep itself, from the thumb picked, horizontal, forward toward vertical: not π/2 and not
+45°. A read holds only H, the thumb; V is not known, so the read has no idea how far toward V it has gone, and no π
+and no limit enters a continuous read. Summed over every relation of h to v the sweep comes to π/2, but that sum is the
+dual hemispherical vantage's synthesis, of no use to a read and computed at no point in one. Read every Ω below that
+stands as a number (a total, 1/Ω, Ω/2, 4Ω, 8Ω, a limit tended to) as π/2 marked the DHV's. What survives untouched is
+the part with no Ω in it: the slope s, s ⊕ a, the exchange and its fixed point the corner, the shares, the heat
+1/(1 + s²) before any normalizing, the horizon.
 
 Open a door until it stands square to the wall. Nobody doing it thinks of an angle. The door starts flat against the
 frame, it swings, and it stops when it is square. What was done was one sweep, from one edge to the edge square to it.

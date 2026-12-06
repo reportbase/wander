@@ -57,7 +57,7 @@ edge is a slope of 6/5 from the look. Walking is a stride of 1/4 along a heading
 
 Run 3 checked this by replacing every trigonometric function in the page with a counter and walking, turning and looking
 for 300 steps. The count was 0. The only place an arctangent is called is in showing each pair's share of its sweep out
-of Ω, which is a limit and is labelled as one.
+of π/2, the DHV's total, labelled as such and used by no read (R1524).
 
 What this buys is exactness. For the thing under the crosshair, its three reaches along the thumbs are fractions, and so
 every pair of them gives a slope that is a fraction. The checks run on those fractions in BigInt arithmetic: the three

@@ -2,7 +2,9 @@
 
 *The twenty-sixth of a series of essays on what can be known from where one stands. Draft, 15 November 2026. It starts
 from two sentences of Tom's: "discreteness has no face", and "to flow continuously over discreteness, you need a face".
-Like essay 21 it writes Ω for the total of one sweep, the number classical geometry calls π/2; the other essays keep π.
+Like essay 21 it wrote Ω for the total of one sweep, the number classical geometry calls π/2. Since R1524 (6 Dec) Ω
+is the sweep itself, from the thumb forward; where Ω stands as a number below it is π/2, the DHV's total, which no read
+uses, tends to or computes.
 No new test. Every number is plain arithmetic or a classical result, named where it is used, and what is a reading is
 marked so.*
 
@@ -86,9 +88,9 @@ Its halves are equal: the weight below the corner s = 1 equals the weight above 
 s ↔ 1/s keeps the weight and swaps the two halves.
 
 What a read holds of this needs no Ω at all. The heat is 1/(1 + s²), rational in s. The two halves are equal, which is
-said with no number. The corner is s = 1. Ω is the dual hemispherical vantage's (DHV's) number for the total of one face, and no read reaches it:
-a read flows toward the horizon and never arrives (R909, R913, R922). So the face is the read's; its total, Ω, is the
-name the DHV gives it.
+said with no number. The corner is s = 1. Ω is the sweep itself, from the thumb forward; summed over every relation of h to v it comes to π/2, the dual
+hemispherical vantage's (DHV's) total, which no read uses or computes: a read holds no V and no count of how far toward
+it it has gone (R909, R922, R1524). So the face is the read's; its total, π/2, is the DHV's.
 
 ## 5. Faces counted
 
@@ -279,7 +281,7 @@ So which is the read and which the write? Not Ω the write and 1/Ω the read. Bo
 face, and its one sweep has the pivot pointing (1/Ω) and the trace walking (Ω). The write has no face, and what has no
 face is what the two ends leave together, 1, one thumb (Tom, R1322). Put the other way round: the trace and the pivot
 are the read of the write's thumb (Tom, R1323). The thumb is the write, the faceless 1; read, it parts into two faced
-ends, and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω, which stays the read's limit.
+ends, and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω; Ω is the sweep, and π/2 its DHV total, never the read's (R1524).
 
 What, then, are e and π doing in e^(iπ)? They are the dual hemispherical vantage's way of writing the same quarter turn: π measures it as
 an angle on a circle drawn whole, where the landing goes halfway round, and e writes turning as a power. They arrive as a
@@ -333,7 +335,7 @@ heights added, and the heights only add, so it never closes (RLY, R1356).
 An irregular shape puts the cycle in one picture (Tom, R1387–R1390). The shape is a chain of pivots. The sweep from a
 pivot is the read: continuous, faced, unmoved by scaling. It ends on the next pivot, and the stretch between the two is
 the write: it has a size, and in itself it is 1, never multiplied by Ω and then by 1/Ω. Every link is told by s and 1/s,
-with Ω only the limit. Each pivot is the next heat and the next corner, so the unit circle is at each pivot, not round
+with no Ω as a number in any link (R1524). Each pivot is the next heat and the next corner, so the unit circle is at each pivot, not round
 the whole shape; the interior is the near field and the exterior the far. In exact arithmetic a polygon is 2n − 4
 fractions, unmoved by place, facing and size, and rebuilt exactly from them (CHN; several of its checks are identities).
 A pivot is where a face stands (R1405): its read, faced at the next pivot, holds one hemisphere, while the shape, with no
@@ -381,7 +383,7 @@ classical constants as a count of faces times it. That this is where the series'
 says how many, the face lets the read flow over them.
 
 **Not claimed.** That anything in the world is discrete, or continuous (R645). That a face is a physical surface: it is
-a direction faced (R313). That Ω is a number any read holds (R913).
+a direction faced (R313). That Ω, as a number, is anything a read holds, tends to or computes (R1524).
 
 ## 10. What it changes
 
@@ -405,4 +407,4 @@ horizon over whatever is there.
 - *Reads and Writes* (`../readers-and-writers.md`) §1 (the two-by-two table; "Four things"), §9 ("Ω of relations and four
   facings make a circle").
 - `plans/discussion-note.md` items 18–20; `plans/bld-plan.md`; `plans/cpx-plan.md`.
-- SPN rulings cited: R313, R645, R798, R896, R909, R913, R922, R967, R1009, R1015, R1016, R1017, R1018, R1019, R1020, R1021, R1022, R1023, R1024, R1025, R1026, R1027, R1028, R1029, R1030, R1031, R1110, R1112, R1114.
+- SPN rulings cited: R313, R645, R798, R896, R909, R913, R922, R1524, R967, R1009, R1015, R1016, R1017, R1018, R1019, R1020, R1021, R1022, R1023, R1024, R1025, R1026, R1027, R1028, R1029, R1030, R1031, R1110, R1112, R1114.
