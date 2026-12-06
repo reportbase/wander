@@ -7689,6 +7689,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1510** (6 Dec 2026; Tom: "Seems to me that once you pick a point from a pivot, your defininig both the sphere and the
+  cauchy from that point.", then "Ok"): **one pick from a pivot defines both.** Picking C from P fixes the thumb (|PC|) and
+  the look (P to C). The sphere is the one sphere through P and C that is round about the look (its centre on the line, so
+  halfway: diameter PC); the Cauchy is the one plane through C round about the look (square to PC, touching the sphere at
+  C); the corner rings come with them. Roundness about the look is no added choice: the pick has no preferred way round it.
+  The inversion joining them is fixed by the pick too (the ball of radius |PC| about P): C its fixed point, P and the
+  horizon swapped. One thing seen two ways, not two things. Classical (inversion, the Riemann sphere); the reading ours.
+  In space the measure is still off by √(1 + s²)/2 (SCI). Not in *Reads and Writes* until Tom has the wording.
 - **R1509** (6 Dec 2026; Tom: "The key point here is that the sphere and the cauchy can be mapped to any point in the
   universe. The thumb is just what separates where v is in terms of h and h is in terms of v. But they do it differently.";
   "I think this is worth a significant amount of time to get correct, because it might just be the most important idea to
