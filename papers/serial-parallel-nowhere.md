@@ -7689,6 +7689,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1506** (6 Dec 2026; Tom: "Yes", to TCK's aimed takes against the binary pulsars): TCK run 3 (`plans/tck-plan.md`,
+  `runs/tck/tck4.mjs`, `tck4-bounds.py`), predictions first. The carried aim (RWC L3) pumps the period by
+  π(4μ/M)(v/c)³ an orbit (U1, U2: the mass scaling run 1 guessed, to 0.02%); at the double pulsar's own masses and
+  e that is Ṗ_b = +2.8·10⁻⁸, 1.2·10⁸ times what Kramer et al. 2021 allow (U3), and 8·10⁵ times for Hulse–Taylor
+  (Weisberg and Huang 2016; U4). U5 killed by my reasoning: an aim adding the acceleration is still third order, half
+  the size and the other sign (on a circle each omitted term of the history's series is (v/c)ⁿ⁺¹; the acceleration aim's
+  leftover is tangential at once), and excluded as well (U6, 6·10⁷). Post hoc: the coefficient π(4μ/M) does not depend
+  on e (0.1%). Claude's reading, not ruled: the take must point at the partner's present place beyond what a
+  reconstruction from the record gives; the present take (Newton's) is the one that passes. Classical (Laplace, Carlip
+  2000, no dipole radiation); no new physics.
 - **R1505** (5 Dec 2026; Tom: "1 then 2"): TCK run 2 predicted: the tick's precession coefficient in closed form,
   C(e) = (π/8)(1/G⁴ − 5/G⁶), G² = 1 − e², from the leapfrog's modified Hamiltonian averaged over the orbit
   (⟨W⟩ = 1/(16G⁵) − 1/(48G³)); derived after run 1's numbers were seen, so D1 is not blind; D2 (e = 0.9 at finer h)

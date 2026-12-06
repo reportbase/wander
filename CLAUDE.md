@@ -1099,9 +1099,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   TCK (`plans/tck-plan.md` + `runs/tck/`, 5 Dec; SPN R1503; Tom: "Go"): the take–write tick bounded by measured orbits,
   predictions before data. The cycle's periapsis regresses C(e)·(2πh/P)² an orbit; Mercury (INPOP10a, 0.6 mas/cy) gives
   h/P ≤ 3.1·10⁻⁷ (2.4 s), the double pulsar h ≤ 0.051 s; takes from the retarded place excluded (Earth 5.7·10³ over the
-  envelope), aimed takes pass. T1's scaling clause killed at e = 0.9 by my bound. Run 2 (`runs/tck/tck3.py`, R1505):
+  envelope), aimed takes pass on the planets. T1's scaling clause killed at e = 0.9 by my bound. Run 2 (`runs/tck/tck3.py`, R1505):
   C(e) = (π/8)(1/G⁴ − 5/G⁶), G² = 1 − e², from the cycle's error Hamiltonian averaged over the orbit; drift–kick–drift
   alike (0.10%); D2's ratio clause killed by my measure (too few orbits; post hoc as h²). Bounds, classical.
+  Run 3 (`node runs/tck/tck4.mjs`, then `python3 runs/tck/tck4-bounds.py`; R1506): on the binary pulsars the aimed
+  take fails: π(4μ/M)(v/c)³ an orbit in the period, Ṗ_b +2.8·10⁻⁸ for the double pulsar, 1.2·10⁸ times its allowance
+  (Hulse–Taylor 8·10⁵); an aim adding the acceleration is still third order (U5 killed by my reasoning) and fails too.
+  Only the present take (Newton's) passes. Classical (Laplace, Carlip 2000).
   ABR (`plans/abr-plan.md` + `runs/abr/abr.py`, 5 Dec; SPN R1490; Tom: "Yes"): Brewster on an absorbing material n + ik,
   stage 1 exact, nothing killed: t₁t₂ = 1 broken at first order in κ = k/n (coefficient (n² + 1)/n²), R_p's floor its
   square, ((n² − 1)/(2n²))²κ², the pseudo-Brewster slope moved (n² − 2)/(2n)·κ². Stage 2 (runs 2–3, `runs/abr/abr2.py`, `abr3.py`; SPN R1501; Tom:
