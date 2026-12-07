@@ -14,7 +14,8 @@ the corpus, Ω_m = 1/π (§12.2), is a registered prediction whose derivation is
 heat map, synchronous and combinational (§2; R1539–R1542); real against complex amplitudes (§8.1; R1548); a weak-value
 test that failed (§11; R1549); arctan replaced by slopes in quantum mechanics (§8.1; R1552); entanglement as the heat per ratio
 (§8.4; R1555–R1557); heat and paint in quantum mechanics, only ρ met (§8.1, §8.4; R1558, R1559);
-one stage under a look, a pull and a measurement, the paint the play (abstract, §8.1; R1560).*
+one stage under a look, a pull and a measurement, the paint the play (abstract, §8.1; R1560); the inverse square's form
+as Born's weight's far side, in the slope (§8.1; R1561).*
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
@@ -1369,6 +1370,20 @@ one. Born's weight is the slope's throughout, 1/(1 + s²). The angle enters with
 needs one tan, tan(Ωt/2), where R1525 puts π. Textbook formulas (Cayley, Rodrigues, stereographic projection,
 Breit–Wigner); a rewriting checked to the last digit, not a claim about nature. Not tried: many entangled qubits,
 continuous variables, a phase from a path length. [exact; run 1's Q3 killed by my code, run 1b clean]
+
+**The inverse square's form** (R1561; ISX, QSL). Born's weight is the curve an evenly bright disc gives along its own
+axis, 1/(1 + s²), s there the distance over the disc's radius and here the slope between the state and the analyser
+(§6.1). It reads in the same three parts. Near, it is flat: a state close to the analyser almost always passes. Far, it
+falls as 1/s², the inverse square's form: a state nearly crossed with the analyser passes about once in s² copies. As
+with the disc, the exchange s ↔ 1/s makes the two sides complements, and here the complements are the two outcomes: the
+block at s is the pass at 1/s, 1/(1 + s²) + s²/(1 + s²) = 1, half each at the corner. This inverse square is in the
+slope, a ratio of amplitudes, not in a distance: 1/d² needs a distance and a size held fixed (§6.1), and a measurement
+has neither, so Born's weight has the stage's far side and not its height in space. Where particles do cross space, sent
+evenly from a point, an inverse square in distance comes back for light's reason: an outgoing spherical wave falls as
+1/r in amplitude, so its chance of a click per unit area falls as 1/r², the same total crossing every sphere about the
+source, and on a flat detector d away the clicks land as the 2D Cauchy, its height at the foot falling as 1/d². That
+premise is space's, three dimensions and conservation, not the measurement's. [exact: ISX, QSL; the spherical wave not
+checked here]
 
 ### 8.2 The duality relation [exact, data]
 

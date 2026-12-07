@@ -312,6 +312,18 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1561 (7 Dec; Tom: "does quatum also have the inverse square?", then "yes, add it"): **the inverse square's form in a
+  measurement.** Born's weight, 1/(1 + s²) (QSL), is the curve an evenly bright disc gives along its axis (ISX, §6.1),
+  so it reads in the same three parts: flat near, 1/s² far (the inverse square's form: a state nearly crossed with the
+  analyser passes about once in s² copies), and the exchange s ↔ 1/s making the two sides complements, here the two
+  outcomes (the block at s is the pass at 1/s), half each at the corner. The square is in the slope, a ratio of
+  amplitudes, not in a distance: §6.1's 1/d² needs a distance and a size held fixed, and a measurement has neither, so
+  Born's weight has the stage's far side, not its height in space (R1343). An inverse square in distance comes back only
+  where particles cross space, sent evenly from a point (a spherical wave's clicks per unit area fall as 1/r²; on a flat
+  detector they land as the 2D Cauchy, its height falling as 1/d²), from space's premise, three dimensions and
+  conservation; stated, not checked here. Exact by ISX and QSL; no new run. Said in chat and not added: the
+  inverse-square force between charges is given to quantum mechanics, and quantum field theory ties its exact square to
+  the photon having no mass. In *Reads and Writes in Physics* §8.1, "The inverse square's form", and the head line.
   R1560 (7 Dec; Tom: "the cauchy is the stage, but the paint can be different things, for example in gravity,
   observation and quantum.   i expect all three to have the same shv and dhv framing.", then "the play that takes place
   on the stage is very different for each, but seems to me that the stage is the same for all.   so we have at least

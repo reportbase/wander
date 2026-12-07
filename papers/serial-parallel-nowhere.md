@@ -7689,6 +7689,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1561** (7 Dec 2026; Tom: "does quatum also have the inverse square?", then "yes, add it"): Born's weight,
+  1/(1 + s²), is the curve an evenly bright disc gives along its axis (ISX), so its far side falls as 1/s², the inverse
+  square's form, its near side is flat, and the exchange s ↔ 1/s makes the two outcomes complements, half each at the
+  corner. The square is in the slope, not in a distance: a measurement has the stage's far side, not its height in space
+  (R1343). An inverse square in distance comes back only where particles cross space from a point, from three dimensions
+  and conservation. Added to *Reads and Writes in Physics* §8.1; exact by ISX and QSL, no new run.
 - **R1560** (7 Dec 2026; Tom: "the cauchy is the stage, but the paint can be different things, for example in gravity,
   observation and quantum.   i expect all three to have the same shv and dhv framing.", then "the play that takes place
   on the stage is very different for each, but seems to me that the stage is the same for all.   so we have at least
