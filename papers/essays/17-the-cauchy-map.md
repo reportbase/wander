@@ -115,6 +115,12 @@ It is the lighthouse in a menu, the bar its shore. Cauchy without Cauchy: the he
 computed, which is also why it is so easily taken for a design choice. (The bar's code is the dual vantage's, written in
 angles and π, a ring that closes; essay 27 §5. R1265.)
 
+The map is the read (R1540, R1541). Not one value on it, which is what an angle or an arctangent makes of it, but all
+of it at once: a frame whose layout is the heat and whose slots the paint fills together, at one moment, from one
+standpoint. How the heat looks depends on what it is counted per: per unit of slope it is highest at home, per unit of
+ratio (ln s) it is hv, highest at the corner. What lands together was written at different times; the read is
+synchronous in what arrives, not in the world's events.
+
 ## 3. What it is not
 
 There is an easy way to get this backward, and it is worth getting it wrong once on purpose.

@@ -92,6 +92,12 @@ collector moves objects under their references. Each is repaired by rebuilding t
 indirection tables, copies kept for the readers, versions that leave the old addresses standing. A read's directions
 need none of it. They and their heat are the turn's, given before anything arrives, and nothing written can move them.
 
+A read is also one frame, not a loop (R1541, R1542). Its heat map is a fixed layout and the paint lands in every slot
+at once, as a graphics pass writes every pixel of a frame in the same step: nothing in it comes first, so there is no
+order inside a read to race. In digital-logic terms it is combinational, not sequential: what it holds depends only on
+what arrives now, with no stored state and no clock, and its fineness is K whatever N. State and order begin where a
+write latches the frame.
+
 ### The projection is the dereference
 
 In memory, an address and the value it reaches are the same kind of thing: a pattern of bits, an integer in a layout of

@@ -137,6 +137,10 @@ first ten slots.
 
 ---
 
+So a read is not an array laid out and stepped through (R1540, R1541). An array has a length and slots gone to one at
+a time; a read is one frame, the heat map its layout and the paint landing in every slot at once, with no length and
+no index. The array is how a writer lays the read down; the frame is what the read is.
+
 ## 4. The horizon
 
 What happens at the far end of the sweep depends on whether there is an N to reach.
