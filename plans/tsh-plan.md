@@ -37,3 +37,28 @@ corner when the correlations are unequal, and where.
 ## Runs
 
 (below, as they come out; nothing above this line edited after the run)
+
+### Run 1 (7 December 2026; `python3 runs/tsh/tsh.py`, 4 min; output `runs/tsh/tsh-out.txt`)
+
+Before any output, the family's S check was found wrong in my code (Alice's unnormalized direction dotted into b + b');
+fixed to 2cos φ·|Tu| + 2sin φ·|Tu'| and the run started again. Then: **H1 and C not killed; H2 and H3 killed.**
+
+- **H1, not killed.** With t₁ = t₂ every pair of every member of the family at ln s = 0 (to 4·10⁻¹⁶), S = 2√2 along it.
+- **C, not killed.** Random settings: median ln s 0.547 against ln √3 = 0.549, off the corner, as known.
+- **H2, killed.** The family's S equals Horodecki's at all 204 states, but the densest bin is off the corner at all 204,
+  and the median is off by up to 1.1 in ln s. The median sits near the corner when the correlations are nearly equal
+  (−0.0016 at t₂/t₁ = 0.92, −0.012 at 0.8) and drifts below it as they part (−0.063 at 0.6, −0.20 at 0.38).
+- **H3, killed.** The optimizer's 2,000 landings give the same medians (−0.012, −0.063, −0.200, −0.002), so the two
+  weights agree; quartiles ±0.223, ±0.511, ±0.956, ±0.080.
+
+Post hoc (`runs/tsh/tsh-posthoc.py`, `tsh-posthoc.txt`; after the kills, not a prediction): the heat spreads between
+about m and 1/m (m = t₂/t₁) and piles at its ends, the densest bin near the lower end (−0.298 at m = 0.8, against
+ln m = −0.223), with little at the corner (10% within |ln s| < 0.05 at m = 0.8, 2.5% at 0.38). Its quartiles are ±ln m to
+four digits for m = 0.92, 0.8, 0.6 and 0.38 (not at m = 0.1, where the upper quartile is +0.51), noticed here and not
+explained.
+
+What it shows: as a heat map, the best Bell settings are densest at the corner only when the state's two largest
+correlations are equal (then all of the heat is there). When they differ, the heat lies across a band from about m to
+1/m, densest at its ends, not at the corner; the corner is near its middle (the median) only while the two are close.
+So Tom's statement holds for the maximally entangled state and its noisy versions, and fails as a peak for every other
+state tried. The weight over the family (ψ uniform) is a choice; the optimizer's own landings gave the same answer.

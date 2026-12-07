@@ -7689,6 +7689,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1556** (7 Dec 2026; Tom: "I didn't understand.  It's a heat map, with most density at the corner", then "Yes"):
+  TSH (`plans/tsh-plan.md` + `runs/tsh/`), predictions first. The best CHSH settings read as a heat map: all the heat at
+  the corner when the state's two largest correlations are equal; otherwise spread over about t₂/t₁ to t₁/t₂, densest at
+  the ends, the median near the corner only while the two are close (H2, H3 killed). Not in any paper.
 - **R1555** (7 Dec 2026; Tom: "Test the corner and Tsirelson remark"): TSR (`plans/tsr-plan.md` + `runs/tsr/`),
   predictions first. Run 1 killed all four by my pairing; run 2 (the pairing in the state's frames): the corner forced at
   every optimal CHSH setting for Φ⁺ and for Werner states at every size; for unequal correlations the optimum is a family
