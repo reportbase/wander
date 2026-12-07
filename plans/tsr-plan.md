@@ -48,3 +48,23 @@ two equal correlations. What a T1 or T3 failure would show: the remark wrong as 
 ## Runs
 
 (below, as they come out; nothing above this line edited after the run)
+
+### Run 1 (7 December 2026; `python3 runs/tsr/tsr.py`, 3.5 min; output `runs/tsr/tsr-run1.txt`)
+
+T1, T2, T3 and T4 all killed, in their letter, by my measure of a pair. Every maximum found agreed with Horodecki's value
+(T1 2√2 at all 2,000 starts; T2, T3, T4 to 10⁻¹⁵), a ⊥ a' and b ⊥ b' held, the exact Q(√2) slopes were ±1 and the
+exact S² rational; but the four slopes read as |a × b|/|a·b| scattered (T1 worst |a·b| off 1/√2 by 0.71; T4 off at all
+200 states). The cause: the correlation is a·T·b, not a·b. For Φ⁺, T = diag(1, −1, 1) mirrors one axis, so the optimum
+is a whole family of settings, each with a·T·b at the corner and a·b anywhere; read in a plane the mirror leaves alone
+(the polarizer case, QSL Q6) the two agree. A pair has to be read in the state's own frames.
+
+### Run 2 (the pairing corrected; prediction committed before the run)
+
+A pair is read as a against O·b, O = UVᵀ the orthogonal part of T = U·diag(t)·Vᵀ (unique where T is invertible); in the
+singular frames this is Horodecki's: a ∥ c, a' ∥ c', O·b, O·b' = cos φ·c ± sin φ·c', tan φ = t₂/t₁. Predicted, with the
+same starts (seed changed), states and tolerances as T1–T4:
+- T1: every start within 10⁻⁶ of 2√2 has all four pairs at |a·O·b| = 1/√2 to 10⁻⁴, the corner.
+- T2: slopes sin 2α (two pairs) and 1/sin 2α (two pairs) to 10⁻⁴.
+- T3: slope 1 at every p to 10⁻⁴.
+- T4: slopes t₂/t₁ and t₁/t₂ to 10⁻³ at every state; the corner only where t₂/t₁ is within 10⁻³ of 1.
+Kill: any of these failing.
