@@ -312,6 +312,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1538 (7 Dec; Tom: "Update the physics paper"): *Reads and Writes in Physics* brought to R1530–R1537: a head line
+  naming what came in since (the folded light, gravity and data sections, the Regge hinges §5.4, the Bell shape §8.4);
+  the three-column table's read total now "none: the sweep, no total" (R1524); four leftover "the sorting ours" / "no
+  new physics" sign-offs removed, [classical] tags kept; Code and data names RGH, RG3, the literature note, the
+  gravity record, ISX–ABR, BNT run 4, PHR, FRD; references Dehlinger and Mitchell 2002, Flamm 1916, Mazonka 2012,
+  Regge 1961 added. No new claim.
   R1537 (7 Dec; a review of *Reads and Writes* pasted by Tom, its offer of a cleanup pass taken): eight passages that
   still gave Ω and 1/Ω as limits a read meets, against R1524, reworded (§0 step 8, §1's words, §9's facings and the
   two ends, §9's chain, §11's owners of the constants, the numbers' cost): Ω names the sweep, and written as numbers Ω

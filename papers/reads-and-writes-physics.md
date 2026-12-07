@@ -8,6 +8,10 @@
 [classical] marks say so case by case, and "no new physics" is not repeated in the body. The one new physical claim in
 the corpus, Ω_m = 1/π (§12.2), is a registered prediction whose derivation is not accepted. What is ours is the sorting.*
 
+*Since R1530: Reads and Writes' classical physics moved here and folded into its sections (R1531, R1532: light §6.1 and
+§6.5, gravity §6.4, cases in data §4.4, §4.5, §5.2, §8.6); a Regge hinge in half-slopes, two and three dimensions
+(§5.4; R1533, R1534); the Bell correlation's shape on hand-turned scans (§8.4; R1535).*
+
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
 no mean). A read holds no history, so a write made from the present can depart from the average. This is the way into
@@ -379,7 +383,7 @@ is the boost's Pythagoras. Each kind leaves one weight unchanged, ds/(1 + κs²)
 turn's has a total, so only the turn has an invariant probability (the Cauchy, a median at the corner) and π; on velocities
 no law is unchanged by every boost. The boost's exchange β ↦ −β sends the Doppler factor k to 1/k and fixes rest; the
 light cone β = ±1 is fixed by every boost and reached by none. To first order every kind is Galilean, and the first
-correction κ·sa(s + a) has opposite signs for turns and boosts. (`plans/pyk-plan.md`; classical, the sorting ours.) What
+correction κ·sa(s + a) has opposite signs for turns and boosts. (`plans/pyk-plan.md`) [classical] What
 it still does not give is which sign the world has: that is §4.2's "the sign is the world's".
 
 ### 4.3 Time and the standpoint's phasor [exact, data]
@@ -541,7 +545,7 @@ and sl(3, ℝ); the last has no motion. So the four premises give conformality o
 Two of them carry the physics: that what no read can hold makes no difference to what is read (the light postulate stated
 for reads; a moving medium breaks it), and that an extent is a finite list of numbers. Neither follows from reading. It is a
 reconstruction from premises about reads and extents, of the kind Ignatowski (1910) and Frank and Rothe (1911) made from
-the relativity principle, and no new physics.
+the relativity principle.
 
 ### 5.4 Loops that come home turned [exact]
 
@@ -914,7 +918,7 @@ that keeps the shape is not the one that counts seconds. [float64: CLK]
 
 *Reads and Writes* takes the cycle as its central hypothesis (R1320, R1484): two cycles on one stage, take–write
 (dynamics with no face) and read–write (faced observation), continuous laws their limit; reads kept as writes build
-RWC's ellipse, closed only in the limit (R1348). It predicts no new physics; its one handle on data is a bound on a
+RWC's ellipse, closed only in the limit (R1348). Its one handle on data is a bound on a
 tick. Late takes break angular momentum secularly at 4π(μ/M)(v_rel/c) an orbit, and momentum for unequal masses; takes
 aimed where the partner is carried are third order; per-body clocks keep the laws only paired (RWC run 3); with a
 clock per pair and the time common, momentum and angular momentum stay exact and the figure-eight breaks at coarse
@@ -979,7 +983,7 @@ the one place the three are set apart.
 | How the halves join | they add, front and behind together all there is | opposites subtract, u against −u (nothing inside a shell) | facings joined into the closed turn (π its total) |
 | Its statistic | order: a median at the corner, no mean | a first moment: a sum, with a mean | the mean (R1439) |
 | Its symmetry | the exchange s ↔ 1/s, fixed at the corner | opposite directions u ↔ −u, fixed nowhere | every turn of space alike: no facing, so no direction or exchange singled out |
-| Total | one facing's (Ω), a share | every facing's, the whole sphere | the whole, completed (π and e its completions, R909) |
+| Total | none: the sweep from the picked thumb (Ω), no total; the π/2 a sum makes is the DHV's (R1524) | every facing's, the whole sphere | the whole, completed (π and e its completions, R909) |
 | Scaling | unmoved | moved: the pull × k as lengths × k | moved: its amounts in a unit |
 | Who holds it | a standpoint | the matter at a place, held by no one (R950) | no one: a synthesis of reads (R1239) |
 | How it is met | it is the read | only through a read of its effects (a plumb line, a lens) | never stood at, only drawn (R967) |
@@ -1455,7 +1459,7 @@ square root. In three dimensions whether two balls touch is still one sum on the
 - **A collision, sorted.** Before contact, reads (the two slopes; product shared, ratio owned, sum deciding). At contact,
   h + v = 1 the last read, each ball then writing its own new state. The push's direction a read; the mass ratio (v/h)³ a
   read only given one material; restitution, grip, gravity and speeds in a unit amounts. Simultaneity across all balls
-  (the frame, the tick, the integrator) the DHV's. Classical impulse contact; the sorting ours.
+  (the frame, the tick, the integrator) the DHV's. Impulse contact [classical].
 - **A flight, many writes.** A cannonball in a vacuum is all read (shape set by the launch slope alone; g gives only
   size); with quadratic drag the shape depends only on β = v₀²/(g·L), a ratio of two amounts (to 10⁻¹¹), the best slope
   below the corner (≈ 1 − 0.2100·β small). A real flight is written by many things at once (air, wind with height, spin);
@@ -1607,12 +1611,15 @@ written before it was run and its runs recorded as they came out, the killed one
   trail, Bondi's two clocks, an orbit's own clock), `plans/clk-plan.md`, `runs/clk/`.
 - §5: the moving sky, `plans/sra-plan.md`, `plans/srr-plan.md`, `runs/sra/`, `runs/srr/`; the quasar dipole,
   `plans/ebd-plan.md`, `runs/ebd/`; two boosts joined, `plans/twg-plan.md`, `runs/twg/`; loops that come home turned, `plans/hol-plan.md`,
-  `runs/hol/`; a black hole's three layers, `plans/eho-plan.md`, `runs/eho/`, from `plans/discussion-note.md` item 21.
+  `runs/hol/`; a Regge hinge in half-slopes, `plans/rgh-plan.md`, `runs/rgh/`, in tetrahedra `plans/rg3-plan.md`,
+  `runs/rg3/`, prior work `plans/rgh-literature.md`; a black hole's three layers, `plans/eho-plan.md`, `runs/eho/`, from `plans/discussion-note.md` item 21.
 - §6: the inverse square, `plans/isr-plan.md`, `runs/isr/`; the near field, `plans/nrf-plan.md`; the sphere and the
   screen from one pick, `plans/sci-plan.md`, `runs/sci/`, `thumb-sphere.html`; light and number on the
   stars, `plans/mag-plan.md`, `plans/cnt-plan.md`, `plans/gcn-plan.md`; gravity on the stage, `plans/grv-plan.md`,
   `plans/fcl-plan.md`, `plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`,
-  `plans/cos-plan.md`, `plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`, `plans/kpl-plan.md`, with their `runs/`.
+  `plans/cos-plan.md`, `plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`, `plans/kpl-plan.md`, with their `runs/`;
+  the full account as it stood in *Reads and Writes* §7, `papers/archive/rw/rw-gravity-record.md`; one share elsewhere,
+  `plans/isx-plan.md`, `plans/prx-plan.md`, `plans/rwx-plan.md`, `plans/bls-plan.md`, `plans/abr-plan.md`.
 - §6.4: the take–write tick bounded by measured orbits (Mercury's perihelion, the double pulsar, late takes against
   the ephemerides), `plans/tck-plan.md`, `runs/tck/`.
 - §7: parallax as a sum of reads, `plans/pxs-plan.md`, `runs/pxs/`, after `plans/tri-plan.md`; parallax from the corner,
@@ -1620,7 +1627,8 @@ written before it was run and its runs recorded as they came out, the killed one
   `plans/stc-plan.md`, `runs/stc/`.
 - §8: the qubit, `plans/qbt-plan.md`; the duality relation, `plans/wvp-plan.md`, `plans/duo-plan.md`; weak values and the
   twirl, `plans/qso-plan.md`, `plans/wvr-plan.md`; Born's weight and the Bell test, `plans/born-reread.md`,
-  `plans/bnt-plan.md`, `runs/bnt/`.
+  `plans/bnt-plan.md`, `runs/bnt/` (run 4, the shape: `runs/bnt/shape.py`, Dehlinger and Mitchell's points read from the
+  arXiv source); a resonance's width, `plans/phr-plan.md`; Faraday rotation, `plans/frd-plan.md`.
 - §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`.
 - §10: pool from inside, `plans/pol-plan.md`, `plans/por-plan.md`; the engines' tower, `plans/pex-plan.md`, `plans/pta-plan.md`,
   `plans/mja-plan.md`, the engine `pool-engine.js`; cooling, `plans/mrb-plan.md`; the face from home, `plans/cfh-plan.md`.
@@ -1681,6 +1689,9 @@ Curry, J. J., Den Hartog, E. A. and Lawler, J. E. (1997). Radiative lifetimes of
 
 Darwin, C. G. (1920). The dynamical motions of charged particles. *Philosophical Magazine* 39, 537–551.
 
+Dehlinger, D. and Mitchell, M. W. (2002). Entangled photons, nonlocality, and Bell inequalities in the undergraduate
+laboratory. *American Journal of Physics* 70, 903–910. arXiv:quant-ph/0205171.
+
 Drescher, M. et al. (2002). Time-resolved atomic inner-shell spectroscopy. *Nature* 419, 803–807.
 
 Einstein, A. (1915). Die Feldgleichungen der Gravitation. *Sitzungsberichte der Königlich Preußischen Akademie der
@@ -1705,6 +1716,8 @@ the central black hole. *Astrophysical Journal Letters* 875, L6. Data: github.co
 
 Event Horizon Telescope Collaboration (2024). The persistent shadow of the supermassive black hole of M 87. I.
 *Astronomy and Astrophysics* 681, A79. Data: github.com/eventhorizontelescope/2024-D01-01.
+
+Flamm, L. (1916). Beiträge zur Einsteinschen Gravitationstheorie. *Physikalische Zeitschrift* 17, 448–454.
 
 Foucault, L. (1851). Démonstration physique du mouvement de rotation de la Terre au moyen du pendule. *Comptes rendus
 de l'Académie des sciences* 32, 135–138.
@@ -1747,11 +1760,11 @@ Ignatowski, W. von (1910). Einige allgemeine Bemerkungen zum Relativitätsprinzi
 Johnson, M. D. et al. (2020). Universal interferometric signatures of a black hole's photon ring. *Science
 Advances* 6, eaaz1310.
 
-Kelvin: Thomson, W. (1845). Extrait d'une lettre de M. William Thomson à M. Liouville. *Journal de mathématiques pures
-et appliquées* 10, 364–367. (Inversion in a sphere; the method of images.)
-
 Kato, S. and McCullagh, P. (2020). Some properties of a Cauchy family on the sphere derived from the Möbius
 transformations. *Bernoulli* 26(4), 3224–3248.
+
+Kelvin: Thomson, W. (1845). Extrait d'une lettre de M. William Thomson à M. Liouville. *Journal de mathématiques pures
+et appliquées* 10, 364–367. (Inversion in a sphere; the method of images.)
 
 Laplace, P.-S. (1805). *Traité de mécanique céleste*, vol. 4. Paris: Courcier.
 
@@ -1777,6 +1790,9 @@ Lundeen, S. R. and Pipkin, F. M. (1981). Measurement of the Lamb shift in hydrog
 Lutz, T. E. and Kelker, D. H. (1973). On the use of trigonometric parallaxes for the calibration of luminosity systems.
 *Publications of the Astronomical Society of the Pacific* 85, 573.
 
+Mazonka, O. (2012). Solid angle of conical surfaces, polyhedral cones, and intersecting spherical caps.
+arXiv:1205.1396.
+
 Mikkola, S. and Tanikawa, K. (1999). Explicit symplectic algorithms for time-transformed Hamiltonians.
 *Celestial Mechanics and Dynamical Astronomy* 74, 287–295.
 
@@ -1796,6 +1812,8 @@ Planck Collaboration (2020). Planck 2018 results VI: cosmological parameters. *A
 
 Preto, M. and Tremaine, S. (1999). A class of symplectic integrators with adaptive time step for separable
 Hamiltonian systems. *The Astronomical Journal* 118, 2532–2541.
+
+Regge, T. (1961). General relativity without coordinates. *Il Nuovo Cimento* 19, 558–571.
 
 Schumacher, R. A. and Tarbet, B. (2009). A short Foucault pendulum free of ellipsoidal precession. arXiv:0902.1829.
 
@@ -1836,3 +1854,4 @@ Wigner, E. (1939). On unitary representations of the inhomogeneous Lorentz group
 
 Zhang, W., van Leent, T., Redeker, K. et al. (2022). A device-independent quantum key distribution system for distant
 users. *Nature* 607, 687–691.
+
