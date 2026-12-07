@@ -1,9 +1,9 @@
-# One stage, two plays: a look and a pull
+# One stage, three plays: a look, a pull and a measurement
 
 *The thirty-third of a series of essays on what can be known from where one stands. Draft, 24 November 2026; brought up
 to FCL's twelfth run on 25 November, and to ORB's orbit (§13) the same day; on 25 November too, bodies, motion and light's delay (§14, GDI, MVM, LDL, ACC and COS,
 `plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`, `plans/cos-plan.md`), and one premise for light and gravity (§15, CLM, LGS, LNS, `plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`); on 26 November, a read laid over a pull and a rock let go (§16, CRC, `plans/crc-plan.md`, `runs/crc/`). It writes up these tests and three earlier ones: GRV (`plans/grv-plan.md`, `runs/grv/`), the twelve runs
-of FCL (`plans/fcl-plan.md`, `runs/fcl/`) and ORB runs 2–8 (`plans/orb-plan.md`, `runs/orb/`). On 30 November §19 gained the stage's order, the Cauchy, then the inverse square, then gravity (ISD, `plans/isd-plan.md`, `runs/isd/`, R1343, R1344), and a write's take in all directions (R1345, R1435). On 7 December §19 gained a third play on the same stage, a measurement (R1560, R1561). Every run but one had its predictions committed before it ran (the exception,
+of FCL (`plans/fcl-plan.md`, `runs/fcl/`) and ORB runs 2–8 (`plans/orb-plan.md`, `runs/orb/`). On 30 November §19 gained the stage's order, the Cauchy, then the inverse square, then gravity (ISD, `plans/isd-plan.md`, `runs/isd/`, R1343, R1344), and a write's take in all directions (R1345, R1435). On 7 December §19 gained a third play on the same stage, a measurement (R1560, R1561), and the title took it in (R1566; the file keeps its first name, so links hold); the same day, the stage was found one law on a line and a pair on a plane (PFL, `plans/pfl-plan.md`, `runs/pfl/`, R1564). Every run but one had its predictions committed before it ran (the exception,
 on measured data, is said in §11), and the kills are gathered in §17. Every number below is from those runs. It began as
 exploration and ends on one ruling (§18): a place with no facing is not a look (since R1318 a faceless read, R1418; since R1435 a take). The pull is never
 called a look, and nothing here is new physics. The mathematics is classical throughout and is named where it is used; the sorting is the series' own,
@@ -704,6 +704,10 @@ Far past the corner Born's weight falls as 1/s², a state nearly crossed with th
 copies, and the exchange s ↔ 1/s turns the pass into the block, the two outcomes, half each at the corner. That square
 is in a slope, a ratio of amplitudes, not in a distance, so a measurement has the stage's far side and not its height in
 space. Tom expects more, "all three to have the same shv and dhv framing"; beyond the stage that is untested.
+Only on a line is the stage one law (PFL, R1564). On a plane it is a pair, the same for each play: an even spread
+counted plainly lands as the 2D Cauchy, half within √3 of the foot, and counted through a face as Born's weight
+squared, half within the corner. An even spread of complex qubit states has the second form, the phase doing what a
+face does; no read meets these spreads (R1558).
 
 The heat and the paint come apart. Tom, 25 November: "classical does not distinguish the payload from the heat. We show
 that gravity is separate from the heat". The classical formula does have two factors, a weight over directions and the

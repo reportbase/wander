@@ -7689,6 +7689,24 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1566** (7 Dec 2026; Tom: "1 2 3", the third: "A new title for essay 33."): essay 33 is *One stage, three plays: a
+  look, a pull and a measurement*, the file keeping its first name so links hold; its header and §19 carry R1564's
+  scope; the README, `essays.html`, `look-pull.html` and the citations in essays 35, 38 and 39 follow. No new rule.
+- **R1565** (7 Dec 2026; Tom: "1 2 3", the second: "A test plan for item 2 on the Berry-phase data."): BWL
+  (`plans/bwl-plan.md`), a plan only. A measurement's two outcomes adding and subtracting as a read's halves and a
+  pull's facings are identities; what can meet data is the DHV's side, a loop held whole leaving a phase per turn of the
+  block weight at the tilt, v², R1564's faced share. Two experiments (Zhang et al. 2014, Berger et al. 2013) found and
+  hashed, no number read; rules and predictions B1–B4 fixed beforehand, Zhang's own reported deviation said beforehand
+  to be a possible kill. Not run. No new rule.
+- **R1564** (7 Dec 2026; Tom: "1 2 3", the first of Claude's three offers: "An exact run, predictions first as ISD was:
+  the plain and faced laws across dimensions, with the measurement's cases. Then one sentence scoping R1560, §8.1 and
+  QRC."): PFL (`plans/pfl-plan.md`, `runs/pfl/`), exact, nothing killed. The stage of R1560 is one law on a line, h²,
+  and a pair on a plane, the same pair under each play: counted plainly, the 2D Cauchy (half within √3, no exchange);
+  counted through a face, Born's weight squared (half within the corner, the exchange exact). Real amplitudes' even
+  spread takes the plain law, complex amplitudes' the faced one (QRC's law is FCL S4's): the phase does what a face does
+  (a reading). Only the plain line and the faced plane keep the exchange and the corner, where two outcomes are. In
+  *Reads and Writes in Physics* the abstract and §8.1. **For new writing: on a plane name the law, counted plainly or
+  through a face; the stage is one law only on a line.**
 - **R1563** (7 Dec 2026; Tom: "add it to inverse-square.md"): R1561 in `papers/inverse-square.md`, "From one vantage",
   after ISX and PRX: Born's weight is ISX's share, its far chart the inverse square's form in a ratio of amplitudes, its
   two outcomes complements, half each at the corner of that pair; for quanta the law in distance comes back only where

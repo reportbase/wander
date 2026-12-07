@@ -312,6 +312,51 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1566 (7 Dec; Tom: "1 2 3", the third of Claude's offers: "A new title for essay 33."): essay 33 retitled *One stage,
+  three plays: a look, a pull and a measurement* (was *One stage, two plays: a look and a pull*), since R1562 put a
+  measurement on its stage; the file keeps its name, `33-one-stage-two-plays.md`, so links hold. Its header says so and
+  names PFL; §19 gains R1564's scope (the stage one law only on a line, on a plane a pair, the same for each play; an
+  even spread of complex qubit states the faced form, the phase doing what a face does; no read meets these spreads,
+  R1558). The essays' README row, the card on `essays.html`, the link on `look-pull.html` and its "A third play" note
+  (with the scope) and the citations in essays 35, 38 and 39 follow. The dated records naming the old title (this file,
+  SPN, the discussion note) are left as written. No new rule.
+  R1565 (7 Dec; Tom: "1 2 3", the second: "A test plan for item 2 on the Berry-phase data."): BWL (`plans/bwl-plan.md`),
+  a plan only, nothing run and no number read. Item 2 was Claude's reading that a measurement's two outcomes carry the
+  other plays' signs at once: P(n) + P(−n) = 1, as a read's two halves add; P(n) − P(−n) = r·n, as a pull's opposite
+  facings subtract (FCL run 6, S1); three analysers fix a state as six facings fix a pull (S5); unpolarized light is
+  S2's shell. Those are Born's rule written out, identities, not testable. What can meet data is the DHV's side: a loop
+  of field directions held whole leaves a spin ½ the phase ±Θ/2 (Berry 1984), round a cone a full turn times v² per
+  state, Born's block weight at the tilt and R1564's faced share; the tilt Ω/Δ is unitless, so geometric (R231). Sources
+  found and hashed, text read, no number read: Zhang, Nusran, Slezak and Dutt 2014 (an NV centre, arXiv:1410.2791v2) and
+  Berger et al. 2013 (a transmon, arXiv:1302.3305v2); Wood et al. 2020 set aside; Leek's points (HOL run 2) reported,
+  not counted again. Rules fixed before any number: points counted where the paper calls the run adiabatic, the nominal
+  tilt with no fitted parameter, the phase from (⟨S_x⟩, ⟨S_y⟩) as a slope with its quarter turns, HOL's error rule,
+  Berger's multiple of A fixed from the figure or Berger not counted. B1 slope 1 and intercept 0 within 3σ per
+  experiment; B2 χ² p > 0.001; B3 a change of detuning, an amount, does not move the phase at a fixed solid angle; B4
+  the click share v², untested if unreported. Said beforehand: Zhang's own reported deviation may kill B1. To run when
+  Tom asks. No new rule.
+  R1564 (7 Dec; Tom: "1 2 3", to Claude's three offers after "what did you learn that needs more attention"; the first:
+  "An exact run, predictions first as ISD was: the plain and faced laws across dimensions, with the measurement's cases.
+  Then one sentence scoping R1560, §8.1 and QRC."): PFL (`plans/pfl-plan.md` + `runs/pfl/pfl.py`, output
+  `runs/pfl/pfl-run1.txt`), exact, predictions first, P1–P7 nothing killed. **The stage under the three plays (R1560) is
+  one law on a line and a pair on a plane, the same pair for each.** On a line, h² = 1/(1 + s²): a look's heat per
+  slope, a line mass's pull, Born's weight, an even rebit (QRC); only there is the weight a density's form. On n
+  directions an even spread counted plainly (every direction once) lands as c_n·h^(n+1), the multivariate Cauchy (t with
+  one degree of freedom); on the plane the 2D Cauchy, half within √3, no exchange: a look's heat on a screen, one mass's
+  pull over a plane, real states with three outcomes. Counted through a face (Lambert's cosine, h) it lands as
+  f_n·h^(n+2), t with two degrees at scale 1/√2, its share within s vⁿ, its one coordinate ½h³ at every n; on the plane
+  Born's weight squared, half within the corner, s ↔ 1/s exact: light through a face on a disc's axis (ISX), a pull
+  through a face (FCL S4), complex qubit states (QRC's law is S4's, constant and all). The phase does what a face does:
+  for amplitudes the degrees count the home amplitude's real parts; for a qubit an even Bloch sphere is an even height
+  (Archimedes), and an even height is the faced share v² (Nusselt). Of the twelve laws (n = 1 … 6) only the plain line
+  and the faced plane keep the exchange and the median at the corner, and those are where a two-outcome measurement's
+  even spread falls; three outcomes keep neither (√3 real, 1.5538 complex). Born's weight on the plane is still h², a
+  weight at one state with no finite total (π·ln(1 + R²) within R). Checked exactly; the sampled numbers reported, not
+  counted; "the same pair for all three" and "the phase does what a face does" a reading; a source naming QRC's law and
+  S4's as one not searched for. In *Reads and Writes in Physics*: the abstract, §8.1's QRC paragraph, "The plane's two
+  laws" at §8.1's end, a line after R1557's identity, the head line. **For new writing: on a plane name the law, counted
+  plainly (the 2D Cauchy) or through a face (Born's weight squared, the form complex amplitudes' even spread has too);
+  the stage is one law only on a line.**
   R1563 (7 Dec; Tom: "add it to inverse-square.md"): R1561 added to `papers/inverse-square.md`, "From one vantage",
   after ISX and PRX, as "The same share in a measurement": Born's weight, 1/(1 + s²) with s the ratio of the amplitudes
   in the analyser's basis, is ISX's curve; flat near, 1/s² far (off by exactly 1/(1 + s²), as the disc's), the two
