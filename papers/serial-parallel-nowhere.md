@@ -7689,6 +7689,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1550** (7 Dec 2026; Tom: "Update the essays and demos"): QRC (R1548) in essay 2's "In physics", a note on `one-
+  read.html` and its `demos.html` card; WVD (R1549, killed) kept out. No new claim.
 - **R1549** (7 Dec 2026; Tom: "1 then 2", the second test): WVD (`plans/wvd-plan.md` + `runs/wvd/`), predictions
   first: Iinuma et al. 2011's weak values (NJP, CC BY) read exactly from the arXiv source's vector Fig. 2, 27 points,
   tested as the far reading 1/s = 1/tan φ. W1, W3 not killed (read exactly; odd); W2 killed (A_w·tan φ median 1.155,
