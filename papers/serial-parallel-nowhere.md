@@ -7689,6 +7689,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1538** (7 Dec 2026; Tom: "Update the physics paper"): *Reads and Writes in Physics* brought to R1530–R1537: a
+  head line naming what came in since (the folded light, gravity and data sections, the Regge hinges §5.4, the Bell
+  shape §8.4); the three-column table's read total now "none: the sweep, no total" (R1524); four leftover "the sorting
+  ours" / "no new physics" sign-offs removed, [classical] tags kept; Code and data names RGH, RG3, the literature
+  note, the gravity record, ISX–ABR, BNT run 4, PHR, FRD; references Dehlinger and Mitchell 2002, Flamm 1916, Mazonka
+  2012, Regge 1961 added. No new claim.
 - **R1537** (7 Dec 2026; a review of *Reads and Writes* pasted by Tom, its offer of a cleanup pass taken): eight
   passages that still gave Ω and 1/Ω as limits a read meets, against R1524, reworded (§0 step 8, §1's words, §9's
   facings and the two ends, §9's chain, §11's owners of the constants, the numbers' cost): Ω names the sweep, and
