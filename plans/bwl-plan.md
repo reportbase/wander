@@ -99,4 +99,34 @@ against the authors' account before any reading is drawn.
 
 ## Runs
 
-(none yet; to be run when Tom asks)
+(below, as they come out; nothing above this line edited after a run)
+
+### Run 1 (7 December 2026; Tom: "run bwl"; `runs/bwl/bwl.py`, output `runs/bwl/bwl-run1.txt`)
+
+**Set-up, written after the figures were opened and before any number was read or compared.**
+- **Zhang's figures are vector drawings** (Mathematica's PDF): in `Fig3.pdf` (sha256
+  `e091820b62dc9c33e00959f1191d4cdf0e8caaedcb4ef601f65f96b966a1d125`) and `Fig4-V3.pdf` (sha256
+  `7e1670b020ec1d02aeb2fea93127a982972ab2544672aada8de571faf2f008d1`) each marker is a glyph, each error bar and tick a
+  line segment, each tick label text. The points are read from those coordinates (`pdfplumber` 0.11.10): an error bar's
+  midpoint is the point and its half-length the error, the x axis from its own major ticks and their labels (0 to 12.5
+  MHz), the zero from the drawn axis line. There is no raster, so HOL's template matching does not arise; the figure's
+  own error bars are used, as the error rule puts first. The ratio ⟨S_y⟩/⟨S_x⟩ needs no y scale, only the zero. One
+  ⟨S_x⟩ bar (N = 2, the second point) runs past the frame's top and has lost its top cap; its full length is in the file,
+  and each bar is checked against its marker glyph.
+- **Counted:** Fig. 3(a), the N = 2 and N = 3 Ω scans at Δ = 10 MHz, 50 values of Ω each with ⟨S_x⟩ and ⟨S_y⟩. The main
+  text verifies the adiabaticity parameter ≪ 0.1 for its evolution times, and the SI says "well within the adiabatic
+  regime" (T ≥ 800 ns, T_a ≥ 350 ns). The dashed lines, the authors' prediction from the stated parameters, are read
+  the same way as a check on the axes, not counted. Fig. 3(c), plotted against the solid angle corrected by Ω_eff,
+  and the red Ω_eff fits are reported, not counted.
+- **B3 untested.** Fig. 4(b) holds one N scan (one ⟨S_x⟩ and one ⟨S_y⟩ series, 100 points each) at one detuning
+  (Δ = 10 MHz by the SI's Fig. S7); no second detuning is drawn. The SI adds that its x and y channels were taken on
+  different days; no phase is read from it.
+- **Berger reported, not counted.** Fig. 2(a) is a raster (`fig2.pdf`, sha256
+  `1af6fe4979c5b7551752c716b8dfdd447eebcf5c77036dc0b9cc57e7b440b136`, holds one 1000 × 1488 PNG, sha256
+  `98a32a8620195f41e6c858bca64d3af0e62e03871d8b8d4af1f13c0ccf477f99`) with Gaussian fits to the four radial-noise
+  histograms and no mark of a predicted phase. The text says the noiseless phase "itself (not shown)" agrees with "the
+  prediction for a transmon-type qubit" (Berger et al. 2012), which is not the two-level one. The axis (0, π, 2π) does
+  not fix the multiple of A, so by the plan's rule Berger is reported, not counted; its four means are read from the
+  raster as illustration.
+- **B4 untested.** Neither paper reports the population of the carried state along the cone's axis.
+- So one experiment is counted, and B1 and B2 are tried on its 100 points.
