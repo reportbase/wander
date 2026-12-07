@@ -323,6 +323,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   measurement come by turning, a pull by both, a fading line by stacking in frequency; a spread whose widths add as
   squares is never the stage. Three cases met their routes on data before (§4.3, §6.4.4, §8.4); stacking on data is
   open. No run: the proof is in the text, not run. No new rule.
+  R1574 (7 Dec; Tom: "Switch to use cauchy in the toolbars in all applications, create an array of buttons.      The
+  array of buttons is the physics."): **the toolbar rings are on the Cauchy again**, R1266's line chart withdrawn for
+  them: `makeRing` in draw, games and 3d lays chip k of n at the turn (k − f)·π/n by its slope (`RING_CAUCHY`, tangent
+  addition from one tan(π/n), one arctangent for a drag), full size, a window of the chips with the rest turned to, and
+  holds the chips as an array (`buttons`), the play on the Cauchy's stage (R1560). Games merged (reportbase/games#402);
+  draw (reportbase/draw#158) and 3d (reportbase/3d#64) open for Tom. Probed at 390 px in headless Chromium in each; no
+  smoke test run. `ring.html` here still shows the line chart and was not changed.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any
