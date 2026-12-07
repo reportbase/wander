@@ -17,7 +17,7 @@ test that failed (§11; R1549); arctan replaced by slopes in quantum mechanics (
 one stage under a look, a pull and a measurement, the paint the play (abstract, §8.1; R1560); the inverse square's form
 as Born's weight's far side, in the slope (§8.1; R1561); the stage one law on a line and a pair on a plane,
 plain and faced, the phase as a face (abstract, §8.1; R1564); a Berry-phase test that failed at the tilt as stated
-(§5, §8.5, §11; R1567).*
+(§5, §8.5, §11; R1567), and on a loop measured apart from its phase passed only on wide errors (§5, §8.5, §11; R1568).*
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
@@ -611,7 +611,8 @@ directions and one or one and a half loops, follow twice the solid angle (the ec
 the loop that undoes itself leaves no turn but an offset of 0.2 rad. The strength of the field and the length of the
 sequence enter nowhere in the comparison. On a second qubit, an NV centre (Zhang et al. 2014), the phase ran a fifth
 above what the solid angle as stated gives: by the experimenters' own account their circuitry bent the field's path
-(§11, BWL).
+(§11, BWL). On a third, a phase qubit whose loop was tomographed apart from the phase (Zhang, Wang et al. 2017), the
+loop ran 6–9% inside the designed cone and the phase 4–8% above the designed solid angle (§8.5, §11, BWL).
 
 In a spectrum the leftover shows as Thomas's half (Thomas 1926). An electron's frame, carried round its orbit, comes home
 turned, and that precession halves the spin–orbit splitting a magnet alone would give. Hydrogen's 2P₃/₂–2P₁/₂ interval is
@@ -1510,9 +1511,11 @@ Round a cone, the leftover per full turn is a full turn times v² = s²/(1 + s²
 for the state carried on the cone, measured along the cone's axis, the Born weight of the opposite outcome. The tilt is
 a ratio the experimenters set, a drive's strength over its detuning, so no amount enters. Tested as such: on Leek et
 al.'s qubit (§5) it holds at 1%; on Zhang et al.'s NV centre the phase ran a fifth above it at the tilt as stated, the
-field's path not the stated one by the authors' own account (§11). That the loop's leftover and the click share are one
-number is untested: no paper read reports the carried state's clicks along the cone's axis. [data: BWL, HOL; the
-share a reading]
+field's path not the stated one by the authors' own account (§11). One paper read tomographs the carried state through
+the turn (Zhang, Wang et al. 2017), so its click share along the cone's axis is measured apart from the phase: there the
+loop's leftover and that share agree within the errors registered, half a tick of the figure's axis, but on the data's
+own scatter they part by 12–15%, the phase nearer the designed loop's share than the measured loop's, which ran 6–9%
+inside the design (§11). That they are one number is not shown. [data: BWL, HOL; the share a reading]
 
 ### 8.6 Faraday rotation [data]
 
@@ -1651,7 +1654,7 @@ Predictions are written before the runs, so some fail. The ones that teach most:
   45°, A_w·tan φ median 1.155). The paper's own prediction for its finite-strength measurement runs above the bare
   weak value by the same amount: the predictions were set against the wrong curve. The bare reading is the weak limit,
   which this experiment does not reach; the measurement's strength sets the numbers, and the reading cannot supply it.
-- **A loop's leftover at the tilt as stated** (BWL, R1567). The phase a spin keeps per full turn round a cone was
+- **A loop's leftover** (BWL, R1567, R1568). The phase a spin keeps per full turn round a cone was
   predicted to be a full turn times v², the share at the half-slope of the field's tilt (§8.5), the tilt the ratio of
   two frequencies the experimenters set. On Zhang et al.'s NV centre (2014), 100 points read exactly from the arXiv
   source's vector figure with its own error bars, the phase runs a fifth above it (slope 1.204 ± 0.003; χ² 16,148 on
@@ -1660,7 +1663,16 @@ Predictions are written before the runs, so some fail. The ones that teach most:
   brings the data onto the prediction. A fitted tilt is not a test: the run says only that the phase is not the share
   at the tilt as stated, and the reading cannot supply the loop the spin went round. Leek et al.'s qubit (§5) is the
   one experiment where the share holds as stated, at 1%; a transmon's (Berger et al. 2013) could not be counted, its
-  figure not fixing which multiple of the solid angle it plots.
+  figure not fixing which multiple of the solid angle it plots. A second run took a phase qubit whose loop was itself
+  tomographed through the turn (Zhang, Wang et al. 2017), read exactly from the arXiv source's vector figures, so the
+  phase could be set against the measured loop's share, the carried state's click share along the cone's axis. The loop
+  as run was 6% and 9% smaller in share than designed, a kill against the design. The phase came within 0.7 and 1.5
+  errors of the measured share, a pass only because the errors registered, half a tick of the figure's axis, are two to
+  five times the data's own scatter; on that scatter the phase sits 12–15% above the measured share (3.3 errors at one
+  tilt's point, 9 and 15 on the line through every pair) and 4–8% above the designed one. The measured loop's offset is
+  there from the turn's first third, not a drift that grows with decay, and the paper gives no error for its tomography.
+  So the loop's leftover and the click share are not shown to be one number: the registered test passes, and the data's
+  scatter parts them, the phase following the designed loop more closely than the measured one.
 - **Constructions carry systematics.** Least squares on bearing lines left a floor on the shape error that more reads did
   not remove (errors in the variables); maximum likelihood removed it.
 
@@ -2023,6 +2035,9 @@ solid-state spin qubit. arXiv:1410.2791.
 
 Zhang, W., van Leent, T., Redeker, K. et al. (2022). A device-independent quantum key distribution system for distant
 users. *Nature* 607, 687–691.
+
+Zhang, Z., Wang, T., Xiang, L., Yao, J., Wu, J. and Yin, Y. (2017). Measuring the Berry phase in a superconducting
+phase qubit by a shortcut to adiabaticity. *Physical Review A* 95, 042345. arXiv:1704.00894.
 
 Życzkowski, K. and Sommers, H.-J. (2001). Induced measures in the space of mixed quantum states. *Journal of Physics A*
 34, 7111–7125.
