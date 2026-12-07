@@ -312,6 +312,20 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1562 (7 Dec; Tom: "update the essays and demos"): R1560 and R1561 carried into the essays and the demos. Essay 33
+  (*One stage, two plays*): a header line; at the end of §1, a measurement a third play on the same stage; in §19 a
+  twelfth reading (was eleven): a measurement stands on the stage (Born's weight its heat at one slope, the arriving
+  state its paint, met only as ρ), the three plays very different (coloured light over one hemisphere at once, a mass
+  summed over every direction at a place, a state had only over many copies), no paint the Cauchy's, the inverse
+  square's form coming back as Born's weight's far side in a slope, and Tom's further expectation ("all three to have
+  the same shv and dhv framing") left untested. Essay 4's "In physics": a measurement reads near and far on the disc's
+  share. Essay 23 §4: a measurement's two outcomes beside the RC divider, with a header line. Essay 2's "In physics":
+  Born's weight read near and far; the arriving state the play on the stage a look and a pull share. Essay 17's "In
+  physics": the line's shape the stage's, its centre and width the play's amounts; unpolarized light even paint; the map
+  one stage under a look, a pull and a measurement. Pages: `look-pull.html` gains a note, "A third play"; the Bell note
+  on `one-read.html`, the "In physics" note on `cauchy-map.html` and the "One share and its exchange" note on
+  `thin.html` gain their sentences; the one-read, cauchy-map, look-pull and thin cards on `demos.html`, essay 33's card
+  on `essays.html` and its row in the essays' README follow. No new rule.
   R1561 (7 Dec; Tom: "does quatum also have the inverse square?", then "yes, add it"): **the inverse square's form in a
   measurement.** Born's weight, 1/(1 + s²) (QSL), is the curve an evenly bright disc gives along its axis (ISX, §6.1),
   so it reads in the same three parts: flat near, 1/s² far (the inverse square's form: a state nearly crossed with the

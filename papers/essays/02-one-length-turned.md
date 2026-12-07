@@ -654,23 +654,25 @@ direction at θ, its Bloch point at 2θ, the radius's end point, Born's rule tha
 share, a cosine in the doubled angle, and not a line in the angle: on a teaching lab's scans with polarizers turned by
 hand (Dehlinger and Mitchell 2002), the coincidences are a pure second harmonic, the line's third harmonic excluded at
 8σ (BNT run 4, R1535); quantum mechanics passing, no mechanism. Born's weight is the read's heat at one slope:
-1/(1 + |ζ|²), ζ = ψ₁/ψ₀ the slope between the analyser and the state, the same law whatever arrives. What is not Born's
-weight is that heat totalled from home, the arctangent (R1557), and nothing measured needs it: each place quantum
-mechanics turns a ratio of amplitudes into an angle (the state, a measurement, a gate, a mixing, a resonance's phase
-shift, a polarizer's setting) holds exactly in slopes and half-slopes with a count of quarter turns, every probability
-rational in the slopes; polarizers set by slope give a rational Bell violation, 82/29, and the bound 2√2 at the slope
-√2 − 1. The angle comes in with a time carried in as an amount, one tan (QSL, R1552). The state that arrives is the
-paint, met only as its density matrix, each click a write (R1558). A source that spreads its states evenly lays them
-over the slopes in the heat's own form only when the amplitudes are real; with complex amplitudes the relative phase
-adds a second direction, the law becomes 1/(π(1 + |ζ|²)²) and only the corner is kept (QRC, R1548). Either spread
-arrives as one paint, unpolarized light, which every analyser setting passes half of, and no read on single copies tells
-the two apart. And interference has the arc's two numbers as a bound: visibility at most 2hv, predictability |h² − v²|,
-V² + P² ≤ 1, full visibility only at the corner. One level up they are a pair of qubits' own: a pure state of two
-qubits, written in suitable local bases as h|00⟩ + v|11⟩, has one slope v/h; its entanglement (the concurrence) is 2hv,
-the heat counted per ratio at that slope; its largest Bell value is 2√(1 + (2hv)²), 2 at home and the horizon and 2√2 at
-the corner; and each qubit alone keeps |h² − v²|, the two on one circle, (2hv)² + (h² − v²)² = 1 (ENH, R1557). All
-textbook; what the sort adds is where each part sits (*Reads and Writes in Physics* (`../reads-and-writes-physics.md`),
-§4.2, §8.1, §8.2, §8.4).
+1/(1 + |ζ|²), ζ = ψ₁/ψ₀ the slope between the analyser and the state, the same law whatever arrives. Read near and far
+it is the lamp's share (essay 23): near, a state almost always passes; far, about once in |ζ|² copies, the inverse
+square's form in a slope, not a distance; and |ζ| ↔ 1/|ζ| turns the pass into the block, half each at the corner
+(R1561). What is not Born's weight is that heat totalled from home, the arctangent (R1557), and nothing measured needs
+it: each place quantum mechanics turns a ratio of amplitudes into an angle (the state, a measurement, a gate, a mixing,
+a resonance's phase shift, a polarizer's setting) holds exactly in slopes and half-slopes with a count of quarter turns,
+every probability rational in the slopes; polarizers set by slope give a rational Bell violation, 82/29, and the bound
+2√2 at the slope √2 − 1. The angle comes in with a time carried in as an amount, one tan (QSL, R1552). The state that
+arrives is the paint, the play on the stage a look and a pull share, met only as its density matrix, each click a write
+(R1558, R1560). A source that spreads its states evenly lays them over the slopes in the heat's own form only when the
+amplitudes are real; with complex amplitudes the relative phase adds a second direction, the law becomes
+1/(π(1 + |ζ|²)²) and only the corner is kept (QRC, R1548). Either spread arrives as one paint, unpolarized light, which
+every analyser setting passes half of, and no read on single copies tells the two apart. And interference has the arc's
+two numbers as a bound: visibility at most 2hv, predictability |h² − v²|, V² + P² ≤ 1, full visibility only at the
+corner. One level up they are a pair of qubits' own: a pure state of two qubits, written in suitable local bases as
+h|00⟩ + v|11⟩, has one slope v/h; its entanglement (the concurrence) is 2hv, the heat counted per ratio at that slope;
+its largest Bell value is 2√(1 + (2hv)²), 2 at home and the horizon and 2√2 at the corner; and each qubit alone keeps
+|h² − v²|, the two on one circle, (2hv)² + (h² − v²)² = 1 (ENH, R1557). All textbook; what the sort adds is where each
+part sits (*Reads and Writes in Physics* (`../reads-and-writes-physics.md`), §4.2, §8.1, §8.2, §8.4).
 
 **Four equations, one.** The circle h² + v² = 1, Euler's e^(iπ) = −1, the DHV's π/2 × 2/π = 1 and the Cauchy's
 total (2/π)·∫₀^∞ ds/(1 + s²) = 1 look alike because they are one equation read four ways. Divide the DHV's circle,
