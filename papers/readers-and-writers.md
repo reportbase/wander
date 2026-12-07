@@ -107,12 +107,11 @@ meets, and a read's writes are among what a take sums. The evidence below is sor
   take, not a read, R1435) and writes a step; every finite cycle keeps momentum and angular momentum exactly, its energy in a band and its orbit's
   precession shrinking as the step squared, Newton's closed ellipse the limit. One oscillator's cycle is an exact
   rational turn, cos φ = 1 − (ωh)²/2. Take-then-write and write-then-take are one cycle begun half a cycle apart, so no first
-  term is observable inside it. Classical as mathematics (Hamiltonian splitting; Ruth 1983); the sorting is ours. The
+  term is observable inside it. Sources: Hamiltonian splitting; Ruth 1983. The
   clean kick and drift is the separable case, a pull that depends only on places; a force that depends on velocity (a
   magnetic one) or relativistic gravity needs other splittings (Boris's for the first), so RWC shows the cycle for
   Newtonian gravity, not for every force (R1435). And RWC steps every body on one shared tick, using every place at
-  the same moment: that tick is the DHV's, as ENG and PEB found for the pool engine. Without it (RWC runs 3–4, R1464, R1466; classical,
-  Laplace 1805):
+  the same moment: that tick is the DHV's, as ENG and PEB found for the pool engine. Without it (RWC runs 3–4, R1464, R1466; Laplace 1805):
   - takes of the partner's place made late, at a finite speed c, break angular momentum secularly, at
     4π(μ/M)(v_rel/c) an orbit, and momentum for unequal masses; a take of place alone fails at first order;
   - aimed where the partner is carried (its place and velocity taken), the error falls to third order in the run. In
@@ -287,11 +286,12 @@ median of the heat, half each side, with no total needed to find it (G6).
 on without end. That end is the *horizon*, approached and never reached. Weighting each slope by its walk gives
 s·ds/(1 + s²), which never closes, so the heat has a median and no mean (§3; G7).
 
-**8. The total and the two ends.** The trace's whole walk, home to horizon, is Ω, the only place a constant enters,
+**8. The total and the two ends.** The trace's whole walk, home to horizon, summed by the DHV, is Ω, the only place a constant enters,
 and no rational step reaches it: of all rational half-slopes only 0 and 1 ever come back home (G8). Divided by it, the
 heat becomes the law (1/Ω)·1/(1 + s²), totalling 1. So the trace is Ω, the pivot 1/Ω, and they multiply to 1 (§9, "The
 two points: Ω and 1/Ω"). That the product is 1 is arithmetic; that Ω and 1/Ω sit at the two points, one walking and one
-pointing, is the paper's reading. Ω is a limit, a count of the walk never finished. Nothing performs the
+pointing, is the paper's reading. Written as a number, Ω is the DHV's total, π/2, which no read holds or tends to and
+no count reaches (R1524); the read has the sweep, not its total. Nothing performs the
 multiplication: the thumb is 1 in itself, and Ω and 1/Ω say how the sweep stands to it (R1389).
 
 **9. Turns compose.** One turn after another composes by s ⊕ a = (s + a)/(1 − sa), in fractions and exactly; the
@@ -577,7 +577,7 @@ total Ω and its joins into the semicircle, circle and sphere, and calculus's tw
 **A shape is a chain of pivots, with a unit circle at each** (Tom, R1387–R1390). The two points are one link, and a
 shape is many. The sweep from a pivot is the read: continuous, with a face, unmoved by scaling. It ends on the next
 pivot, and the stretch between the two is the write: it has a size, so scaling moves it, and in itself it is 1. Every
-link is told by a slope and its reciprocal, s and 1/s, with Ω only the limit; nothing multiplies the 1 by Ω and then by
+link is told by a slope and its reciprocal, s and 1/s, with Ω the sweep and, as a number, the DHV's total; nothing multiplies the 1 by Ω and then by
 1/Ω. The picked point then becomes the point taken, and the same law of directions is set down again there: each pivot
 is the next heat and the next corner. So the unit circle is at each pivot, not round the whole shape; the one-pivot
 round is the special case. A second construction, not a step of the chain, reads a shape from one pivot inside, with
@@ -868,7 +868,7 @@ nothing in it happened. *Which steps were taken* is a history: a tenth of a swee
 the history needs keeping. Euler's formula looks as though it accumulates because the classical reading tells it as a
 journey round a circle; the function holds no journey, only the rule, available everywhere at once. So the geometry can
 say what a thousand steps would do without remembering one of them, and memory enters only when someone asks where a
-particular sequence has got to. The laws are **classical**; that keeping is a separate act, done in writes, is a
+particular sequence has got to. That keeping is a separate act, done in writes, is a
 **reading**. "Law" here means a geometric law only, a relation among the directions of one read. Laws in general
 are many things (a physical law carries units and constants) and are not a third kind beside the read and the write;
 the sorting stays the read and the write. That the geometry's laws are of this kind may be why the geometry needs
@@ -1036,7 +1036,7 @@ forms of rotations and boosts are classical). So π or e is content in this pape
 products, the totals that normalize a density, the Trotter term), where a chart or a total is itself what the law states
 (the slope joined to the angle, the turn's measure dθ, pseudorapidity, the dial), in (θ/sin θ)(sin θ/θ) = 1, whose two
 measures need the arc, and in Kepler's whole turn a period. Everywhere else it is a name for a share or a slope. **A
-reading** of tests that could fail; the restatements are classical arithmetic, the sorting ours.
+reading** of tests that could fail.
 The rate is this paper's, not every list's. On 107 standard formulas listed by another fresh agent, the same rule finds
 18 notation (NTX, `plans/ntx-plan.md`), and a blind tag of all 189 laws as relating directions or carrying an amount with a
 unit shows why (DVA, `plans/dva-plan.md`): relating directions is close to necessary for notation (41 of the 48) but not
@@ -1052,7 +1052,7 @@ amounts stayed content wherever the judge was clear. The edge never settled: eac
 (angles given by an inverse function, stated values, ranges, turns added, supplements outside a function), the leak moved
 to the next, because one symbol was read as a direction by one agent and as an amount of turn by another. **A reading**:
 classical notation writes θ for both, a direction whose π is a name (a read's side) and an amount of turn whose π is
-counted (a count's side), and the law does not say which. The restatements are classical; every agent was an instance of
+counted (a count's side), and the law does not say which. Every agent was an instance of
 one model.
 **Counted toward, and where they cancel.** Run the other way, reads and counts build every step toward π and e and never the limit. One read of slope 1/m composed with itself is multiplying h + iv by m + i, whole numbers only, no angle; counting the clicks N(m) until the pair passes the horizon gives exactly the count the angle gives at every m tried (to 10⁵), and 2N/m lies above π by less than 2/m + 2/m² (0.86 at m = 2, 7·10⁻⁶ at 10⁵). It lands exactly on the horizon only at m = 1, two corner clicks, i·i = −1: a count of equal reads lands only where a read already stands (Niven). Along the scale, m fixed shares of 1/m give (1 + 1/m)ᵐ, below e by about e/(2m). π from above along the turn, e from below along the scale (BLD, `plans/bld-plan.md`, predictions first, nothing killed; once the integer count matched, the bounds followed by arithmetic). Where π and e meet in one equation, e carried along the turn by a rational fraction gives a root of unity, and along the scale e^π and e^a (a algebraic, nonzero) stay transcendental (Gelfond–Schneider, Lindemann–Weierstrass); Lindemann's proof that π is transcendental rests on e^(iπ) = −1 being plain. Those theorems hold the turn completed, the DHV's view; a read has the −1 as i·i with no π or e to cancel, so the cancellation is the DHV returning to a landmark a read already had. **A reading** of classical theorems; essay 25.
 
@@ -1075,7 +1075,7 @@ directions of one read. The one member that is not is the pair home and horizon,
 horizon, so that member is the DHV's, and it is the one the classical equation names, which is why it is the one
 that carries Ω. The circle, the quarter turn's two numbers and the Cauchy's total go the same way, each with a form
 rational in s about the exchange s ↔ 1/s and the corner (§9, "Four identities, one exchange"; parallax and the Gaussian
-beside them in "What is free, and what Ω costs"). Three limits on what is claimed. The algebra is **classical** and the
+beside them in "What is free, and what Ω costs"). Three limits on what is claimed. The
 two forms are equivalent; saying which form a read holds is a **reading**. The simpler form exists for relations among
 the directions of one read; positions, closures and totals are not done more simply by a read, they are not done
 ("Steps, never positions", next). And nothing here says the classical statement carries anything it should not: the
@@ -1245,8 +1245,8 @@ contents (an array that reallocates, a table that rehashes) has to rebuild that 
 - *Heat* and *paint* are pictures, for the read's density and for what it meets, and are not leaned on; *address* only as a computing metaphor or for a count of K
   places at the heat's quantiles (§5).
 - Facing V is the near reading s, facing away from V the far reading 1/s; their product 1 is no facing, one thumb
-  (§9, "Facing V and facing away from V"). Ω and 1/Ω (defined before §1; Ω = π/2) are limits at the horizon, the heat's
-  total and the mean share. With the picked point turned a quarter turn about the point taken, the trace is Ω and the pivot 1/Ω
+  (§9, "Facing V and facing away from V"). Ω names the sweep (defined before §1, R1524); written as numbers, Ω and 1/Ω are the
+  DHV's totals, π/2 the heat's total and 2/π the mean share, held by no read or count. With the picked point turned a quarter turn about the point taken, the trace is Ω and the pivot 1/Ω
   (§9, "The two points: Ω and 1/Ω"). Ω and the one-length circle are the dual hemispherical vantage's, from no
   standpoint, nothing to do with reads and writes.
 - The Cauchy has no near and no far; H lays them over the read as an overlay (§5).
@@ -1906,8 +1906,7 @@ gap across with nothing temporal in it. Read as a time, the ticks still to come,
 the steps go on alike. The ticks to come are not a count in this paper's sense, since a count describes writes made and none of them is made yet, though they rest on a count's premise; what kind they are is left open (§12, O9). τ in seconds
 is an amount. One stream cannot tell
 a thing coming nearer from a thing growing where it stands; a neighbour at the same depth, read at once, tells them apart,
-approach moving both readings and growth one. A speed in metres a second is an amount twice over. Sources: Lee;
-the sorting is ours.
+approach moving both readings and growth one. A speed in metres a second is an amount twice over. Sources: Lee.
 
 **Walking to the mountain.** Hold the thumb out at arm's length, H against the arm L, and walk toward a mountain whose
 breadth V\* and distance d are unknown. The thumb never changes; each read is the finger the mountain's edge touches,
@@ -2160,7 +2159,7 @@ the mean vector removed), so the Cauchy about a query is not a vocabulary's law.
 sense: trained on writing that has already happened and frozen at its cutoff, so its similarity is history consulted,
 not a look; and a compressed one, far smaller than its corpus, which is what lets it be held at all (R1050). Neither vantage is called better.
 **Checked** (SHD, `plans/shd-plan.md`, predictions before the data; the ranking's agreement worked out before it was
-run; the prediction that cosine beats Euclidean on both lists killed); the measures and the data classical, the sorting
+run; the prediction that cosine beats Euclidean on both lists killed); the sorting
 a reading. Essay 27.
 
 ## 8. In space
@@ -2275,9 +2274,8 @@ direction, two a distance (parallax, a first difference), three a curvature (a s
 circle through them, curvature² = 16·Area²/(a²b²c²) in fractions (Menger); in a line, none. On a surface three reads in
 a loop, each carried to the next, come back turned by the triangle's excess, area/R² (Girard), its half-slope a fraction
 (Van Oosterom–Strackee): the same leftover as the loops among standpoints after "Two boosts joined" below (TLP, MNY). The curvature comes in
-steps or thumbs, in a unit only with an amount carried in; added up over the whole it is 4π, the sphere again. The parts
-are classical (inversion, the Riemann sphere, central projection, Menger, Girard, Gauss–Bonnet); the sorting is the
-paper's. `thumb-sphere.html` draws the three surfaces; the runs are in the runs file, §8 (SCI).
+steps or thumbs, in a unit only with an amount carried in; added up over the whole it is 4π, the sphere again. Sources:
+inversion, the Riemann sphere, central projection, Menger, Girard, Gauss–Bonnet. `thumb-sphere.html` draws the three surfaces; the runs are in the runs file, §8 (SCI).
 
 **A sphere needs a mechanism; the Cauchy does not.** (R1516.) The pick's Cauchy is given whole, with no steps and no
 time. A sphere held whole is something else: eight facings, each a quarter turn from home to its horizon, joined edge
@@ -2308,8 +2306,7 @@ turn after turn be averaged and compared, and without the lock the record does n
 folded on its counted period and a stroboscope's flash locked to a spinning part are the same arrangement. Whatever is
 measured as a closed shape has a uniform repeated mechanism somewhere in the chain (one turn for a closed curve, turns
 about every axis for a closed surface), and the shape is read against it;
-take the mechanism away and there is one standpoint, one facing, directions and their paint. A reading; roundness
-measurement is classical.
+take the mechanism away and there is one standpoint, one facing, directions and their paint. A reading.
 
 **Gravity's shape: a spheroid, not a sphere.** (R1520.) A self-gravitating fluid shows the same count of turns. Its own
 pull at each place is a take over every direction, no axis preferred (§7), and alone, at rest and isolated, it settles
@@ -2397,7 +2394,7 @@ I + 2(G + G²)/(1 + g·g), G = [g]×: rational, with no angle, no root and no tr
   compose to a half turn exactly when g₁·g₂ = 1, where the denominator vanishes. Holding it needs the double cover (unit
   quaternions), the completed account.
 
-Classical in every part (Cayley 1846); the sorting is ours.
+Sources: Cayley 1846.
 
 **Three loops.** Undo each of two motions in turn and see what is left. These are compositions, joinings, so each loop
 is the DHV's account of motions, not a read.
@@ -2426,7 +2423,7 @@ No single boost has any; the turn belongs to the join, a map between the two loo
 loop's leftover, about the opposite axis: curvature −1 against +1. At the next order they part: the turn loop's
 correction is −ε²/12 at every angle, the boost loop's (1/3 + cos φ/4)·ε². The split does not derive the Lorentz group:
 it enters with the premise that a change of standpoint by motion keeps the angles between nearby stars, so that every such
-map of the sky is a Möbius map (Liouville). **Checked** (TWG, to 10⁻⁵⁸); classical (Thomas 1926, Wigner 1939).
+map of the sky is a Möbius map (Liouville). **Checked** (TWG, to 10⁻⁵⁸). Sources: Thomas 1926, Wigner 1939.
 
 **Gauss–Bonnet, from no standpoint and from one.** The theorem behind the two-turn loop's leftover is usually stated
 whole: the curvature added up over a region equals what its boundary falls short of being straight, so a spherical
@@ -2453,8 +2450,8 @@ every edge still off by S/3, the one-way one turns every frame α·S/3 a round f
 split into each one's own facing, which an exchange removes, and E − N + 1 loop leftovers, which none touches (the
 discrete Hodge decomposition of edge data); a mutual rule on any graph settles at the leftovers alone, at its Laplacian's
 rate, and a one-way ring circulates. **Checked** (TLP, MNY, exact at 50 digits; TLP's scaling check killed first by my
-code, a tangent right only on a unit sphere, then not). Classical (Girard, Gauss and Bonnet, holonomy, consensus on a
-graph); the sorting is ours.
+code, a tangent right only on a unit sphere, then not). Sources: Girard, Gauss and Bonnet, holonomy, consensus on a
+graph.
 
 ## 9. Which numbers belong to whom
 
@@ -2515,7 +2512,7 @@ ones that keep the pair, compose slopes or keep the order (Bresenham, atan2, rat
 CORDIC's direction) were exact where their DHV forms misrounded, drifted, lost the facing or overflowed, and the
 ones with no single vantage form are completions (CORDIC's gain, the DFT's roots of unity, the mean). **Checked** (draw's
 `tb_classical.md` and `tb_algebra.md`, figures quoted, not rerun here; ALG, `plans/alg-plan.md`, predictions first,
-15 of 16 and the 16th's successor not killed); the theorem classical, the sorting a reading. Essays 10, 28 and 29.
+15 of 16 and the 16th's successor not killed); the sorting a reading. Essays 10, 28 and 29.
 
 **The bridge sorts its own field, and the read's hemisphere.** The Tangent Bridge is this paper's sorting (§1, "Which
 mathematics goes with each") carried through a whole classical subject, by the method of its own appendix. Approximation
@@ -2563,7 +2560,7 @@ content poorly everywhere, because that content never settles toward home or the
 the same in ratio, wherever it looks, at the cost of what it holds; a size is the write's, held only in its units.
 **Checked** (FAB and DBR, `plans/fab-plan.md`, `plans/dbr-plan.md`, predictions first, kills by my bounds, code and one
 wrong mechanism recorded; Tao's theorem read from the abstract, the blog and part of the paper, not refereed); the
-mathematics classical (Chebyshev, barycentric interpolation, Boyd's map, Tao), the sorting a reading.
+sources Chebyshev, barycentric interpolation, Boyd's map, Tao; the sorting a reading.
 
 **What the read alone holds: what is rational in its slopes.** The bridge on the hemisphere in front (TBH) holds some
 content exactly and some never, and the line between them can be named (RAH). Take every monomial h^a v^b v₂^c up to
@@ -2609,7 +2606,7 @@ rebuilt as its own bridge never asks for N:* held at K terms with no angle at an
 floor a cut window pays. *Content with a size is the write's,* held at a fixed cost only in its own units. *On measured
 content the sorting held and once said no:* the tide's hours, Zipf's tail in ratios, and Zipf's head not ratio content.
 Every kill on the way was the tester's (tolerances, a halving count, a horizon without its address, one wrong
-mechanism), recorded with its prediction. The mathematics is classical throughout; what is the series' is the sorting,
+mechanism), recorded with its prediction. The sorting is
 here tested for the first time on measured lists.
 
 **Two 1's.** On the axes the three ways to measure a direction of the square agree: the largest component (the cube's),
@@ -2683,7 +2680,7 @@ kernel). This unity is the Cauchy's alone among familiar kernels: a double pole 
 freedom) gives (1 + t)·e^(−t), not a phasor; two simple poles beat; the hyperbolic secant's endless poles give a series
 that does not total term by term; the Gaussian and Laplace kernels have no point off the line at all. Here t is the
 transform's variable, dual to position on the line, not time. **Checked** (OPL, to 25 digits at z = 0.7 + 0.4i,
-t = 1.3); classical by uniqueness of the transform; that the one pole is the standpoint is our reading.
+t = 1.3), by uniqueness of the transform; that the one pole is the standpoint is our reading.
 
 **Pythagoras, from no standpoint and from one.** From no standpoint the theorem is a triangle held whole: legs a and b,
 hypotenuse c, three lengths in one unit, a² + b² = c². From one standpoint there is a look and a thumb. Divide by the leg
@@ -2715,8 +2712,7 @@ holds for all three: the boost's is the turn's at s ↦ is, the read's form of �
 ds/(1 + κs²), the turn's heat, the rapidity, plain ds; only the turn's has a total (π), so the Cauchy, the median at the
 corner and π belong to the one composition that closes. The boost has no corner of equal shares; its exchange s ↦ −s
 (the Doppler factor k ↦ 1/k) fixes rest, and composition fixes the light cone s = ±1, which no boost reaches. Both curves
-take the half-slope's one rational lattice, only the square keeps either, and no rational boost closes. **Exact**; the
-sorting ours. The three are the line's three Cayley–Klein geometries, elliptic, hyperbolic and parabolic (§2).
+take the half-slope's one rational lattice, only the square keeps either, and no rational boost closes. **Exact**. The three are the line's three Cayley–Klein geometries, elliptic, hyperbolic and parabolic (§2).
 
 **Four identities, one exchange.** Four equations state the completed joins: h² + v² = 1, e^(iπ) = −1, Ω · 1/Ω = 1
 and (1/Ω)·∫₀^∞ ds/(1 + s²) = 1. Each is the DHV's completion of something a read holds without Ω, rational in the
@@ -2751,11 +2747,11 @@ H in terms of V (Tom, R1043). Both stand on H over one quarter turn, never a hal
 away from V at the same time leaves no facing: near times far, s × (1/s) = 1 at every reading, the non-facing,
 discrete value of 1 thumb (Tom, R1033, R1042); the −1 is the landing points', which carry the turn. At the corner
 s = 1/s = 1, the one reading that is that value itself. The exchange swaps the two, and the heat below the corner equals
-the heat above it (§6). The DHV has no standpoint and faces neither way, and its number is the same 1. Ω and 1/Ω are
-limits at the horizon: the heat's total ∫₀^∞ ds/(1 + s²) = Ω, approached by a count, and the thumb's mean share 1/Ω,
-values held by no SHV or count (R1043).
+the heat above it (§6). The DHV has no standpoint and faces neither way, and its number is the same 1. As numbers,
+Ω and 1/Ω are the DHV's totals: the heat's total ∫₀^∞ ds/(1 + s²) = π/2 and the thumb's mean share 2/π, held by no
+SHV and reached by no count (R1043, R1524).
 
-**The two points: Ω and 1/Ω.** Where the two limits sit has a plain picture (Tom, R1110). Take a point and pick
+**The two points: Ω and 1/Ω.** Where the two ends sit has a plain picture (Tom, R1110). Take a point and pick
 another one thumb off (§0), and turn the picked point one quarter turn about the first. The sweep has one face, not two.
 The point taken is the pivot, the standpoint, and never moves; the point picked is the trace, which runs the quarter arc
 and faces the pivot. The trace is Ω: for a distance of one thumb it is the length traced. The pivot is 1/Ω. Ω walks the
@@ -2813,7 +2809,7 @@ once), more pivots each owning a piece star-shaped from it, the silhouettes boun
 Laurentini) and pockets no outside direction reaches only by ranging, a write; rough at every scale, held down to the
 finest level resolved and the rest arriving only as paint. A curve written along its own length (x(t), y(t), as draw's
 TVF writes it) takes any closed shape with no pivot, but it is the walk counted, write geometry; it and a pivot's f(θ) are
-one curve in two charts exactly where the shape is star-shaped. The tools are classical; what the sorting adds is where a
+one curve in two charts exactly where the shape is star-shaped. What the sorting adds is where a
 read runs out: at the first shape not star-shaped from it, set by the shape, not by distance or size. A reading (Claude's,
 R1331, case 3 the least tested; Tom: "Yes, add it and merge"). Tested in exact arithmetic (PTB, R1342): from one pivot the
 directions of every star-shaped perturbation read the same, to 3·10⁻⁵¹, the reaches alone carrying it; a second pivot's
@@ -3100,7 +3096,7 @@ shape.
 "Add it"). A shape rolling without slipping on a line turns about the corner touching the ground until the next corner
 lands, so the contacts are pivots and the roll is a chain made physical. Checked exactly (RLL stage 1, the
 star, the pentagram and draw's 100 library outlines; predictions first; run 1a killed by my code, one guessed clause by
-my guess, one shape missed by my hull code). All classical; an illustration of the sorting, not evidence. What follows
+my guess, one shape missed by my hull code). An illustration of the sorting, not evidence. What follows
 the first sentence of each point is Claude's reading, not ruled.
 
 - **In a roll the ground selects the next pivot**, the question left open above: the next corner of the outline's
@@ -3179,7 +3175,7 @@ outline is hidden or turns back from any one pivot, so the pivot has to be reset
 read at either end: parallax (R1414). The runs show it: one pivot saw 72% of the U and 38% of a spiral, the chain all of
 both (CHN); a U octagon was seen whole from two pivots and placed whole only from four (PTB). Claude's reading, not
 ruled: the regular case is the exception, and the irregularity is what moves the pivot, so sweeps give the star-shaped
-part and parallax the rest. Classical (the traverse, R1407); the sorting ours.
+part and parallax the rest. Sources: the traverse (R1407).
 
 **Completions, in one account** (R1386; Tom: "1 2", to Claude's offer of one account at the head of this stretch). The
 eleven runs behind it are the record, kept in the order they were run in `papers/reads-and-writes-runs.md`, §3, and two
@@ -3322,7 +3318,7 @@ corner; the heat's equal halves either side of the corner; the four facings; and
 arrives is changed, none was measured, no step is taken and no algorithm run to have them, and they take no time, since a
 read holds none (§3, "What a read is"). They are the read's forms of "Four identities, one exchange", rational in s.
 
-The numbers Ω and 1/Ω are not free. Ω is a limit, transcendental ("A limit makes the transcendental numbers", above): no finite count of steps gives its value, only
+The numbers Ω and 1/Ω are not free. As a number, Ω (π/2, the DHV's total, R1524) is a limit, transcendental ("A limit makes the transcendental numbers", above): no finite count of steps gives its value, only
 ever a fraction near it, each further digit at a further cost, the whole of it at an infinite one. It can be named
 exactly, as the total of the turn, and the name used; what cannot be had in finite time is the value. So the sweep
 only seems to hand over Ω at no cost. What it hands over free is that there is a whole, split in equal halves at the
@@ -3491,7 +3487,7 @@ y ↦ 4y(1 − y) (Ulam and von Neumann 1947). In the turn's own share it is the
 law in its chart: the Cauchy, the Cauchy, the arcsine, the uniform. In the tent map every step spreads nearby starts
 by exactly two, away from its one fold. In the other charts the stretch of a single step varies from place to place
 (the logistic map's is 4·|1 − 2y|, nothing at y = ½), and what the charts share is the average of its logarithm over
-the unchanged law, ln 2 a step, the Lyapunov rate, the same in every chart. All of this is classical; what the sorting into a read, a count and the classical statement adds is who
+the unchanged law, ln 2 a step, the Lyapunov rate, the same in every chart. What the sorting into a read, a count and the classical statement adds is who
 can follow the orbit (the CHS plan, Code and data, exact).
 
 | who | what it holds of the orbit |
@@ -3608,8 +3604,8 @@ and the tower is 15 metres tall and 60 away: the one amount. **Checked** (`runs/
   and needing two, still reading, two reads held together (a gap across, in thumbs); a thing in the world with a size, registered where others can meet it, is a write; a count, or an amount in a unit, is the observer's bookkeeping, and an amount needs a unit carried in.
 - **A Cauchy-type quantity is a direction where a turn that lays it can be named, apart from the law's shape.** A fat
   tail alone is no evidence of a turn: a mixture of amounts makes one too.
-- **The constants have owners.** π and e are the dual hemispherical vantage's; Ω, 1/Ω and the hemisphere's 2 and ½ are
-  limits the acts encounter; the Cauchy's normalizing constant, the logarithm's nats and the angle's degrees are measures
+- **The constants have owners.** π and e are the dual hemispherical vantage's; Ω names the sweep, and as numbers Ω, 1/Ω and the hemisphere's
+  2 and ½ are the DHV's totals, met by no read (R1524); the Cauchy's normalizing constant, the logarithm's nats and the angle's degrees are measures
   laid over the read's things; the read's own versions are
   finite: an order, a ratio, a corner, a composition by tangent addition.
 - **The acts move.** An observer reads while it stands and turns, places while it walks and counts, and has an amount
