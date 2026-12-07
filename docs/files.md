@@ -312,6 +312,14 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1546 (7 Dec; Tom: "Sometimes we suggest the sweep is a journey, that we walk the sweep. We do not, it's a heat
+  map."): **the sweep is not walked**: nothing travels it, no trace moving from home to the horizon, no step after
+  step; it is the heat map, given at every reading at once (R1540, R1541). Supersedes the walking wording of R1110 ("Ω
+  walks the arc, 1/Ω points to it") and R1112 ("the walk per pointing"): that walk was the DHV's drawing of the heat,
+  the arc the picked point would trace if the turn were made in time; for the read the same mathematics is the heat
+  per unit of slope, h²·ds = ds/(1 + s²). Real walks (strides counted, a step between pivots) are writes and stay
+  walks. *Reads and Writes* restated throughout and a paragraph "The sweep is not walked" after R1541's. **For new
+  writing: never say the sweep, the trace or Ω walks, travels or covers the arc; say the heat per unit of slope.**
   R1545 (7 Dec; Tom: "Update the essays and demos"): essay 16 §1 gains R1541's two cautions (synchronous in arrival,
   not in events; operational, not what the world computes, R1454); the demos already carried R1540–R1541 (R1543),
   nothing new for them. No new claim.

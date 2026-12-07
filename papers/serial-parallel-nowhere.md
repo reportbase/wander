@@ -7689,6 +7689,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1546** (7 Dec 2026; Tom: "Sometimes we suggest the sweep is a journey, that we walk the sweep. We do not, it's a
+  heat map."): **the sweep is not walked**: nothing travels it, no trace moving from home to the horizon, no step
+  after step; it is the heat map, given at every reading at once (R1540, R1541). Supersedes the walking wording of
+  R1110 ("Ω walks the arc, 1/Ω points to it") and R1112 ("the walk per pointing"): that walk was the DHV's drawing of
+  the heat, the arc the picked point would trace if the turn were made in time; for the read the same mathematics is
+  the heat per unit of slope, h²·ds = ds/(1 + s²). Real walks (strides counted, a step between pivots) are writes and
+  stay walks. *Reads and Writes* restated throughout and a paragraph "The sweep is not walked" after R1541's. **For
+  new writing: never say the sweep, the trace or Ω walks, travels or covers the arc; say the heat per unit of slope.**
 - **R1545** (7 Dec 2026; Tom: "Update the essays and demos"): essay 16 §1 gains R1541's two cautions (synchronous in
   arrival, not in events; operational, not what the world computes, R1454); the demos already carried R1540–R1541
   (R1543), nothing new for them. No new claim.
