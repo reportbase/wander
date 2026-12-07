@@ -312,6 +312,15 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1552 (7 Dec; Tom: "Does quantum use arctan", then "Let's re place arctan"): QSL (`plans/qsl-plan.md` + `runs/qsl/`),
+  predictions first (two set-up corrections recorded before the run). Each place quantum mechanics uses arctan held in
+  slopes and half-slopes with a quarter-turn count: a measurement's probability |1 + η̄ζ|²/((1 + |ζ|²)(1 + |η|²)), gates
+  by Rodrigues vectors (30-gate sequences, half turns kept projective), a phase's winding, a mixing's sin²2θ =
+  4V²/(Δ² + 4V²) and Rabi evolution, a resonance's phase shift, CHSH by polarizer slopes (82/29 at 0, 1 | ±2/5; 2√2
+  exactly in Q(√2)); all to 10⁻⁴⁰ or better against the angle forms, no trigonometric call. Run 1 killed Q3 by my code
+  (the weight read from the remainder, negative steps counted only up to whole turns); run 1b nothing killed. The angle
+  enters with a time carried in as an amount (one tan), where R1525 puts it. A rewriting checked to the last digit; not
+  in any paper yet.
   R1551 (7 Dec; Tom: "Update the physics paper"): WVD (R1549) entered in *Reads and Writes in Physics* §11, "Where the
   sort failed" (the form held, the numbers set by the measurement's strength); the head names QRC and WVD; Code and
   data names both plans; Iinuma et al. 2011 in the references. QRC was already in §8.1. No new claim.

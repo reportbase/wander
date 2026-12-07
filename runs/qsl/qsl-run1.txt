@@ -1,0 +1,8 @@
+Q1: not killed (2000 pairs; in [0,1]: True; P + P(opposite) = 1 exactly: True; worst against cos^2(Theta/2): 4.01e-51; slope path trig, roots: (0, 0))
+Q2: not killed (200 sequences of 30 gates; one composite gate gives the same ray exactly: True; stepwise Rodrigues = the composite: True; half turns met by Rodrigues: 6; worst Born weight against cos/sin: 7.35e-51; slope path trig, roots: (0, 0))
+Q3: KILLED (1000 single steps, worst 2.67e-51; 300 composed phases, worst 1.0, quarter-turn counts right: False; t = infinity gives weight 0 exactly: True; slope path trig, roots: (0, 0))
+Q4: not killed (500 mixings: sin^2 2theta worst 4.01e-51, slope path (0, 0); zeta worst (relative) 3.91e-50, trig and roots each [(0, 1)]; Rabi evolution, 8 Pythagorean mixings x 20, exact, worst 1.94e-50, slope path (0, 0))
+Q7: not killed (at rational tau the slope path took (0, 0); at the given time t = 0.37 the half-slope took trig, roots (1, 0))
+Q5: not killed (41 energies; worst 1.34e-51; quarter-turn steps at (E, by): [('0', 1)]; sin^2 delta at E0: 1; slope path (0, 0))
+Q6: not killed (S at 0, 1 | 2/5, -2/5: 82/29; at 0, 1 | sqrt2-1, 1-sqrt2: 0 + 2*sqrt2; convergents: [('2/5', '0.000841'), ('5/12', '2.48e-5'), ('12/29', '7.29e-7'), ('29/70', '2.15e-8')] (2sqrt2 - S); random 10^5: none at or above 2sqrt2: True, best 2.8266975; slope path (0, 0))
+killed: ['Q3']

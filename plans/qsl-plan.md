@@ -74,3 +74,43 @@ textbook; this is a rewriting checked to the last digit.
 ## Runs
 
 (below, as they come out; nothing above this line edited after the run)
+
+### Run 1 (7 December 2026; `python3 runs/qsl/qsl.py`, 10 s; output `runs/qsl/qsl-run1.txt`)
+
+Q3 killed by my code: the composed phase's weight was read from the remainder after the quarter turns, not from the
+whole (an odd count swaps cos² and sin²), and a negative step was normalized as three quarter turns forward, so the
+count was right only up to whole turns. Everything else as in run 1b, the same to the digit.
+
+### Run 1b (the two Q3 faults fixed: a negative step is n = −1; the weight is A² or B² by the count's parity; output `runs/qsl/qsl-out.txt`)
+
+Nothing killed.
+
+- **Q1, not killed.** 2,000 pairs (with ζ = 0 and ∞ among them): every P(ζ, η) an exact rational in [0, 1], P and the
+  opposite outcome's adding to 1 exactly, against cos²(Θ/2) from the Bloch angles worst 4·10⁻⁵¹. No trigonometric call,
+  no root.
+- **Q2, not killed.** 200 sequences of 30 gates on the six rational axes: the one composite gate (its quaternion, kept
+  as a projective pair) gives the same ray exactly; the stepwise Rodrigues vector equals it wherever it is finite; 6
+  sequences met a half turn on the way, where Rodrigues' g is infinite and the pair carried on. Born weights against the
+  cos/sin matrices worst 7·10⁻⁵¹. No trigonometric call, no root.
+- **Q3, not killed.** One phase step: the bright port's weight 1/(1 + t²) exactly, worst 3·10⁻⁵¹ against cos²(φ/2);
+  t = ∞ gives 0 exactly. 300 composed phases of 1 to 12 steps: every quarter-turn count right, worst 2·10⁻⁵⁰.
+- **Q4, not killed.** 500 mixings: sin²2θ = 4V²/(Δ² + 4V²) worst 4·10⁻⁵¹, no call; ζ with one root each and no trig,
+  worst 4·10⁻⁵⁰ (relative). Rabi evolution in eight Pythagorean mixings (ζ rational), 160 runs of up to 15 steps of a
+  rational half-slope: the transition probability exact, worst 2·10⁻⁵⁰ against sin²2θ·sin²(Ωt/2). No call.
+- **Q5, not killed.** 41 energies across E₀: sin²δ exact, worst 1·10⁻⁵¹; the quarter-turn count steps once, by one,
+  exactly at E = E₀, where sin²δ = 1. No call.
+- **Q6, not killed.** S = 82/29 at slopes 0, 1 | 2/5, −2/5; S = 2√2 exactly in Q(√2) at √2 − 1, 1 − √2. The
+  convergents 2/5, 5/12, 12/29, 29/70 give 2√2 − S = 8·10⁻⁴, 2·10⁻⁵, 7·10⁻⁷, 2·10⁻⁸, rising and always below. 10⁵ random
+  rational quadruples: none at or above 2√2 (best 2.82670). No call.
+- **Q7, as stated.** At a rational half-slope the slope path took no call; for a time carried in as an amount
+  (t = 0.37) the half-slope took one tan.
+
+What it shows: every place quantum mechanics uses arctan that was tried (the Bloch angle, a measurement's probability, a
+phase and its winding, a gate and the composition of gates, a mixing angle, a resonance's phase shift, a polarizer's
+setting and the CHSH value) holds exactly in slopes and half-slopes with a count of quarter turns: rational in,
+rational out, no trigonometric call, a root only where the energies already need one (the mixed state's ratio). Born's
+weight is the slope's, 1/(1 + s²), throughout. The angle enters with a measured amount carried in: a time (one tan a
+time), as the Regge action needed the deficit as an angle (RGH, RG3), where R1525 puts it. Every formula is textbook
+(Cayley, Rodrigues, stereographic projection, the two-level system, Breit–Wigner); this is a rewriting checked to the
+last digit, not a claim about nature. Not tried: many qubits (entangled states beyond the Bell pair), continuous
+variables, the phase of a path length.

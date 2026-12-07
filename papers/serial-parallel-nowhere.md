@@ -7689,6 +7689,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1552** (7 Dec 2026; Tom: "Does quantum use arctan", then "Let's re place arctan"): QSL (`plans/qsl-plan.md` +
+  `runs/qsl/`), predictions first, two set-up corrections recorded before the run. Every place tried where quantum
+  mechanics uses arctan (the Bloch angle, a measurement, a phase and its winding, gates and their composition, a mixing
+  angle and Rabi evolution, a resonance's phase shift, polarizer settings and CHSH) held exactly in slopes and
+  half-slopes with a quarter-turn count, no trigonometric call, against the angle forms to 10⁻⁴⁰ or better; Born's
+  weight the slope's, 1/(1 + s²). Run 1 killed Q3 by my code; run 1b nothing killed. The angle enters with a time
+  carried in as an amount (R1525). A rewriting, classical formulas; not in any paper yet.
 - **R1551** (7 Dec 2026; Tom: "Update the physics paper"): WVD (R1549) entered in *Reads and Writes in Physics* §11,
   "Where the sort failed" (the form held, the numbers set by the measurement's strength); the head names QRC and WVD;
   Code and data names both plans; Iinuma et al. 2011 in the references. QRC was already in §8.1. No new claim.
