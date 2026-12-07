@@ -312,6 +312,26 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
+  `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
+  and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any
+  figure was opened, took the same pair (Sjöqvist et al. 2000) to nuclear spins: Du et al. 2003 (lunes of 180°, 240° and
+  300°; arXiv:quant-ph/0305054), Ghosh and Kumar (lunes, the fringe's shift and visibility; arXiv:quant-ph/0509139) and
+  Du et al. 2007 (a purified mixture whose phase factors are set as a cone's, ±3° stated; arXiv:0710.5804), with two
+  tests added: B8, the pair on the loop each series' own pure point measures, and B9, the quarter turn at the hemisphere
+  that no purity moves; Klepp et al. 2005 and 2008 were set aside. The set-up was committed after the figures were
+  opened and before any number was read. All four figures are vector drawings, read through Ghostscript: 106 phases and
+  27 visibilities, every theory curve read back to the pair. The two experiments on lunes pass on half a tick, about
+  four times their phases' scatter (B6 χ² 3.2 on 36 and 1.2 on 18; B7 8.9 on 27; B8 1.1 on 33 and 0.9 on 15), and twelve
+  phases at the hemisphere stand at a quarter turn within 1.9° for r from 0.13 to 1. Du et al. 2007's phase against r
+  passes at ±3° (1.9 and 5.4 on 13; B8 5.0 on 24); against the tilt it fails (B6 386.9 on 52), and one point at the
+  quarter turn, 5.9 errors off, kills B9. Its two upper panels are titled each with the other's r, as their curves and
+  the four settings measured twice show (found in reading; counted as titled, the exchange reported); exchanged, two
+  points stay 6 errors off, where the phase moves fastest with the tilt. B8's form put to run 3's figure (reported, its
+  data seen) leaves each panel within its bars. The set-up's 10 vertices for Du et al. 2003's curves (there are 11) and
+  its cos 89° for Fig. 7(b)'s first point (the figure places it at cos 90°) are put right in the record. The physics
+  paper's §11 bullet "A loop's leftover" takes run 4; §5, §8.5 and the header follow, and Du et al. 2003, Ghosh and
+  Kumar 2005 and Du et al. 2007 are cited. No new rule.
   R1569 (7 Dec; Tom: "whats next", then "go"): BWL run 3 (`plans/bwl-plan.md`, "Run 3 plan" and "Run 3";
   `runs/bwl/bwl3.py`, output `runs/bwl/bwl-run3.txt`, points `runs/bwl/ericsson2005-fig3-points.json`). **B6 and B7
   killed; B6's line and B7's hemisphere part pass.** The plan, committed before any figure was opened, took
