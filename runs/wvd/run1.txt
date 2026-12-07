@@ -1,0 +1,31 @@
+W1: 27 markers; tick fits worst residual 0.014 deg, 0.010 in A_w
+  phi  -50.02  A_w   -0.485  A_w*tan(phi)   0.578
+  phi  -44.87  A_w   -0.713  A_w*tan(phi)   0.710
+  phi  -40.00  A_w   -1.199  A_w*tan(phi)   1.006
+  phi  -34.85  A_w   -1.199  A_w*tan(phi)   0.835
+  phi  -29.99  A_w   -1.912  A_w*tan(phi)   1.104
+  phi  -24.84  A_w   -2.383  A_w*tan(phi)   1.103
+  phi  -20.01  A_w   -2.854  A_w*tan(phi)   1.039
+  phi  -14.86  A_w   -4.538  A_w*tan(phi)   1.204
+  phi  -10.00  A_w   -7.135  A_w*tan(phi)   1.258
+  phi   -7.89  A_w   -8.334  A_w*tan(phi)   1.156
+  phi   -6.06  A_w  -11.674  A_w*tan(phi)   1.240
+  phi   -3.94  A_w  -15.955  A_w*tan(phi)   1.099
+  phi   -2.12  A_w  -19.294  A_w*tan(phi)   0.716
+  phi   -0.00  A_w    7.136  A_w*tan(phi)  -0.000
+  phi    2.12  A_w   20.950  A_w*tan(phi)   0.776
+  phi    3.93  A_w   14.300  A_w*tan(phi)   0.984
+  phi    6.08  A_w    9.990  A_w*tan(phi)   1.063
+  phi    7.89  A_w    8.334  A_w*tan(phi)   1.155
+  phi    9.99  A_w    6.907  A_w*tan(phi)   1.217
+  phi   15.15  A_w    4.767  A_w*tan(phi)   1.290
+  phi   20.01  A_w    3.568  A_w*tan(phi)   1.299
+  phi   25.16  A_w    3.083  A_w*tan(phi)   1.448
+  phi   30.00  A_w    1.912  A_w*tan(phi)   1.104
+  phi   35.16  A_w    1.912  A_w*tan(phi)   1.347
+  phi   40.00  A_w    1.427  A_w*tan(phi)   1.198
+  phi   45.15  A_w    1.199  A_w*tan(phi)   1.205
+  phi   50.01  A_w    0.485  A_w*tan(phi)   0.579
+W2: |phi| >= 4: 22 points, median A_w*tan(phi) 1.155, worst |.-1| 0.448 KILLED
+W3: 13 pairs, median |A(phi)+A(-phi)|/|A| 0.116 ok
+W4: 5 points with |phi| < 4, all below |1/tan phi|: False KILLED

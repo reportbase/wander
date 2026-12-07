@@ -7689,6 +7689,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1549** (7 Dec 2026; Tom: "1 then 2", the second test): WVD (`plans/wvd-plan.md` + `runs/wvd/`), predictions
+  first: Iinuma et al. 2011's weak values (NJP, CC BY) read exactly from the arXiv source's vector Fig. 2, 27 points,
+  tested as the far reading 1/s = 1/tan φ. W1, W3 not killed (read exactly; odd); W2 killed (A_w·tan φ median 1.155,
+  the data 15–30% above 1/tan φ), W4 killed by one point at −3.94°. Post hoc: the figure's own "theoretical
+  prediction" for the measured quantity (finite measurement strength) runs above the bare weak value by the same
+  amount, so my predictions were set against the wrong curve; the bare reading is the weak limit this experiment does
+  not reach. A search for deposited weak-value sweeps found none. Not in any paper.
 - **R1548** (7 Dec 2026; Tom: "Take a look at quantum physics, what does our framing suggest", then "1 then 2"): QRC
   (`plans/qrc-plan.md` + `runs/qrc/`), exact and sampled, predictions first: the read's heat (the Cauchy in the slope
   ζ = ψ₁/ψ₀) is exactly the uniform measure on pure states for real amplitudes (Born weights arcsine), not for complex
