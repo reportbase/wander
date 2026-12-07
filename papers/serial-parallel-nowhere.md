@@ -7689,6 +7689,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1554** (7 Dec 2026; Tom: "Update the essays and demos"): QSL (R1552) in essay 2's "In physics", the Bell note on
+  `one-read.html` and its `demos.html` card. No new claim; the corner/Tsirelson remark kept out (untested).
 - **R1553** (7 Dec 2026; Tom: "Update the physics paper"): QSL (R1552) in *Reads and Writes in Physics* §8.1, "Arctan
   replaced", after QRC; the head and Code and data name it; Breit and Wigner 1936 and Rodrigues 1840 in the references.
   No new claim.
