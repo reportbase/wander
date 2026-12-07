@@ -7689,6 +7689,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1537** (7 Dec 2026; a review of *Reads and Writes* pasted by Tom, its offer of a cleanup pass taken): eight
+  passages that still gave Ω and 1/Ω as limits a read meets, against R1524, reworded (§0 step 8, §1's words, §9's
+  facings and the two ends, §9's chain, §11's owners of the constants, the numbers' cost): Ω names the sweep, and
+  written as numbers Ω and 1/Ω are the DHV's totals, π/2 and 2/π, held by no read and reached by no count. Twenty-one
+  leftover "classical" / "the sorting is ours" sign-offs taken out (R1530), their citations kept as "Sources:". Not
+  taken: the review's "typos", which are in Tom's quoted words, kept verbatim.
 - **R1536** (7 Dec 2026; Tom: "Update the essays and demos"): R1533–R1535 in essays 2 (the Bell shape in its "In
   physics"), 13 §4 (Gauss–Bonnet on flat triangles as a count and a sign) and 33 (curvature's twin of GSH, Flamm's
   paraboloid), notes on `plane-sphere.html` and `one-read.html` and their `demos.html` cards; visible wording only, no

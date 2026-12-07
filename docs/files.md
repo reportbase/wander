@@ -312,6 +312,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1537 (7 Dec; a review of *Reads and Writes* pasted by Tom, its offer of a cleanup pass taken): eight passages that
+  still gave Ω and 1/Ω as limits a read meets, against R1524, reworded (§0 step 8, §1's words, §9's facings and the
+  two ends, §9's chain, §11's owners of the constants, the numbers' cost): Ω names the sweep, and written as numbers Ω
+  and 1/Ω are the DHV's totals, π/2 and 2/π, held by no read and reached by no count. Twenty-one leftover "classical"
+  / "the sorting is ours" sign-offs taken out (R1530), their citations kept as "Sources:". Not taken: the review's
+  "typos", which are in Tom's quoted words, kept verbatim.
   R1536 (7 Dec; Tom: "Update the essays and demos"): R1533–R1535 in essays 2 (the Bell shape in its "In physics"), 13
   §4 (Gauss–Bonnet on flat triangles as a count and a sign) and 33 (curvature's twin of GSH, Flamm's paraboloid),
   notes on `plane-sphere.html` and `one-read.html` and their `demos.html` cards; visible wording only, no new claim.
