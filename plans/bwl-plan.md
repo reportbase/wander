@@ -365,3 +365,219 @@ for its tomography. So on this experiment the loop's leftover and the click shar
 registered errors cannot part them, and the data's own scatter parts them by 12–15%, the phase following the designed
 loop more closely than the measured one. A test that could settle it needs a measured loop whose own errors are stated,
 or a phase read with errors near its scatter.
+
+### Run 3 plan: a loop set by a rotation stage (7 December 2026; written before any figure of run 3 was opened)
+
+**Why.** Run 2's last line: "A test that could settle it needs a measured loop whose own errors are stated, or a phase
+read with errors near its scatter." Asked "whats next", Claude offered the Pancharatnam–Berry phase of light, whose loop
+on the polarization sphere is set by the angles of wave plates, and Tom said "go". On such a loop the geometry is a
+stage's angle, read apart from the phase, and the phase is a fringe's shift.
+
+**Sources (found 7 Dec; text read, no figure opened).**
+- **Ericsson, Achilles, Barreiro, Branning, Peters and Kwiat 2005** (single photons from down-conversion, and a laser;
+  *Physical Review Letters* 94, 050401; arXiv:quant-ph/0412216v1, source sha256
+  `2e1186f69785f28c80053e60de2e47705946e07ce826702913dae56804896ff1`). A Mach–Zehnder interferometer with two half-wave
+  plates in one arm, the first at θ₁ on a motorized stage that sets it "to within 0.01°", the second fixed at θ₂ = 0
+  (the paper's footnote). A circular polarization goes from R to L and back along two great circles, a lune enclosing
+  Ω = 4θ₁, and R and L take opposite phases of Ω/2. The plates meet circular states square to their axes, and the paper
+  calls the evolution parallel transport, so no dynamical phase enters. The input is a mixture of R and L of purity r,
+  made by decohering quartz or by tracing out one photon of an entangled pair; r is measured from the H and V counts
+  before the last quarter-wave plate. The phase γ and the visibility v are fitted to fringes scanned by a piezo, each
+  setting against a reference taken before and after it. Fig. 3 has γ and v against θ₁ for each method ((a), (b) the
+  quartz; (c), (d) the entangled pairs; (e), (f) the laser), with bars from the fits, which the text says agree with the
+  standard error of four repeats, and theory curves from the measured r with bands for its uncertainty. The text names
+  r = 0.81 (quartz) and r = 0.04, 0.38 and 0.57 (entangled; the 0.04 series displayed flipped in sign), and the
+  visibilities at θ₁ = 0 that scale the curves (95% for (b), 98% for (d), 93% for the laser).
+- **Set aside.** Ortíz et al. 2014 (seven plates, single photons; arXiv:1510.03802v1, sha256
+  `762bed3a02cb1692d65de4cd522c1bdb31639686f849fd4d3da97365fde32a0d`): the loops are circles about a set axis, run as
+  open arcs (40° to 320°, no full turn), and the phase is computed from a fringe's extremes through the theory's own
+  formula (their Eqs. 10a, 10b), so it is not measured apart from the loop; by the authors' account the loops as run
+  were off the set ones by up to 7°. Loredo et al. 2009 (arXiv:1510.03799v1, sha256
+  `4e7ea2ad22857f264debdc95f05051568f7b486a3248001f3313ba062ec96c0a`): the total phase of open paths through the plates,
+  its dynamical part not removed. Ferrer-Garcia et al. 2023 (arXiv:2211.08519v1, sha256
+  `d1f8ee3a7b014a8dc787f0ec219b0135c52a70de44c42f3a579b35bc23cf9512`): a sequence of weak, postselected measurements
+  along directions on a cone, its subject a topological transition with the measurement's strength; no state is carried
+  round the loop. Found and not read: Kanseri and Gupta 2020 (arXiv:2007.08114), Kobayashi et al. 2011
+  (arXiv:0907.2289), Martin et al. 2012 (arXiv:1110.0416), and neutron polarimetry (Hasegawa et al. 2002, Klepp et al.
+  2005).
+
+**What the reading says here.** The lune's share of the sphere is σ = Ω/4π = θ₁/π, and each circular state's phase over
+a full turn is ±σ: the share, as in runs 1 and 2, on a loop set by a stage's angle. A mixture with click shares P₊ and
+P₋ along the R–L axis (P₊ + P₋ = 1, P₊ − P₋ = r) gives a fringe holding both states' phase factors, each weighted by its
+share (Sjöqvist et al. 2000): its in-phase part is the shares' sum times the pure loop's in-phase part, its quadrature
+their difference times the pure loop's quadrature. In slopes, the fringe's slope is r times the pure loop's slope T, and
+its visibility over v₀ (its value at θ₁ = 0) is √((1 + r²T²)/(1 + T²)); the writer's forms are γ = −arctan(r tan 2θ₁)
+and v = v₀√(cos² 2θ₁ + r² sin² 2θ₁). At the hemisphere, θ₁ = 45° and σ = 1/4, T has no end: the phase is a quarter turn
+for every r, and the visibility over v₀ is r, the shares' difference alone. So the reading's first part, the sum and the
+difference of a measurement's two outcomes (identities, not testable as such), shows in data through the fringe: the sum
+alone where the loop is empty, the difference alone at the hemisphere. The physics is Sjöqvist et al.'s, and the authors
+test it; what is new is only the reading.
+
+**Rules fixed before any figure is opened.**
+- **Counted.** Every series of Fig. 3 whose r the text or the figure states: the phases in (a), (c) and (e) and the
+  visibilities in (b), (d) and (f). A series with no stated r is reported, not counted. The insets (the paper's "typical
+  data") are not read.
+- **The loop.** σ = θ₁/π, θ₁ from the figure's own axis. No fitted parameter enters.
+- **The prediction.** The formula above, with r as stated and v₀ as the caption states. Its sign for each series is
+  taken from the theory curve the figure draws for it, read before any point is compared (the paper displays one series
+  flipped). Its error, where the figure draws a band for r's uncertainty, is half the band's width at that θ₁; where no
+  band can be read, none, and that said. The authors' curves are read back as a check of the axes and of r.
+- **The phase.** As plotted, relative to θ₁ = 0 by the paper's references before and after. A measured phase is taken on
+  the turn nearest its prediction (the difference in (−π, π]) for the χ² and for the line.
+- **Errors.** The figure's bars, combined in quadrature with the prediction's; a point drawn without a bar takes half
+  the smallest tick (HOL's rule).
+- **Reading the figure.** As runs 1 and 2 where the file is a vector drawing; otherwise HOL run 2's raster method. The
+  files and their hashes recorded.
+
+**Predictions.**
+- **B6 (the share on a loop set by a stage, at every purity).** Over every counted phase point, χ² of
+  (γ − predicted)/σ_c has p > 0.001, and one straight line of measured against predicted through them all has slope 1
+  and intercept 0 within 3 combined standard errors. Killed if either fails.
+- **B7 (both outcomes in one fringe).** Over every counted visibility point, χ² of (v − predicted)/σ_c has p > 0.001;
+  killed if not. And where a point is drawn within 0.5° of θ₁ = 45°, v/v₀ equals the measured r within 3 combined
+  errors: the shares' difference met twice, once in H and V counts and once as the fringe's visibility at the
+  hemisphere. Killed if it fails; untested, said plainly, if no point is drawn there.
+- **B4 and B5 untested.** The loop is a lune, not a cone: its share is linear in the stage's angle, and v², Born's block
+  weight at a tilt, has no part in it.
+
+Said beforehand: the text's own numbers. Against the same theory with the measured r, the authors give weighted reduced
+χ² of 0.98 and 1.14 for the phases (quartz, entangled pairs) and 1.36 and 0.94 for the visibilities, and say the r
+retrodicted from the fringes agrees with the r measured. So B6 and B7 are expected to pass on the photon series if the
+figure is read as drawn; the laser's series have no χ² in the text. A pass would repeat the authors' comparison under
+rules fixed beforehand and in the share's terms; it is not evidence beyond theirs. The plates' design wavelength is not
+stated: a plate not half-wave at 670 nm would bend the lune off its great circles, a way the loop as run could part from
+the loop as set (Ortíz et al. name the same for theirs).
+
+**Bridges named.** σ = θ₁/π is a stage's angle over a half turn and r a ratio of counts: unitless, geometric (R231). The
+phase is read through the piezo's calibration, a voltage turned into a path length (amounts), fitted from dynamical
+fringes, and its offset is removed by the references before and after each setting: the one named way an amount reaches
+the phase.
+
+What a pass would show: on an experiment whose loop is set by a stage to 0.01° and whose phase errors match its scatter
+(run 2 had neither), the phase each circular state takes is a full turn times the share the loop encloses, and a
+mixture's fringe holds the click shares' sum and difference at once, in its two quadratures. It would not test the
+cone's share (B4, B5), which stands where HOL and runs 1 and 2 left it. A kill would say the fringe is not the
+share-weighted pair as read here, and would be weighed against the authors' χ² before any reading is drawn.
+
+### Run 3 (7 December 2026; `runs/bwl/bwl3.py`, output `runs/bwl/bwl-run3.txt`)
+
+**Set-up, written after the figure was opened and before any number was read or compared.**
+- **Fig. 3 is a vector drawing**: `EricssonFig3.ps` in the arXiv source (sha256
+  `f30ed37e2c1c340cf403e98ce3d8776ff5c7b9fa43f28141ce3cc113529925b2`), dvips's composition of six gnuplot 4.0 panels,
+  turned into PDF by Ghostscript 10.02.1 and read with `pdfplumber` 0.11.10; it holds no raster. Every element is drawn
+  twice, once in its series' line type and once solid. Each open marker is gnuplot's own procedure, which ends with a
+  zero-length stroke at the data point, and that stroke is the point (the bold circles of (f) included). Each error bar
+  is a vertical line between two caps, centred on its point, and is read as half the line's length. Each theory band is
+  two curves of 100 points in its series' line type, the curves at r − δr and r + δr by the caption's account, with
+  dotted curves between them; its half-width at a point is half the distance between the two edges at that θ₁,
+  interpolated along them. The labels are text (Helvetica, the degree signs in Symbol), each tick a short line on its
+  frame.
+- **Series**, identified by marker and line type from the legends, which state r. (a) and (b): ∇ 1.00 ± 0.01,
+  ○ 0.81 ± 0.01, △ 0.61 ± 0.01, □ 0.42 ± 0.01, ◇ 0.23 ± 0.02, ⬠ 0.03 ± 0.01 (the legend is in (a)). (c) and (d):
+  △ 0.57 ± 0.03, □ 0.38 ± 0.02, ⬠ 0.04 ± 0.01. (e): ∇ 1.00 ± 0.01, ○ 0.80 ± 0.01, △ 0.61 ± 0.01, □ 0.38 ± 0.01,
+  ◇ 0.23 ± 0.01. (f): ∇ 1.00, ○ 0.89, a bold ○ 0.76, △ 0.58, □ 0.35, ◇ 0.06, ⬠ 0.02, with no ± stated and bands drawn.
+  The laser's phases (e) and visibilities (f) are different sets of purities. Every series states its r, so all are
+  counted: 14 phase series (seven markers each in (a) and (c), ten in (e)) and 16 visibility series (seven markers
+  each). The legends' own markers are set aside, and the insets of (a) and (c) are not read.
+- **Axes from their own ticks.** θ₁ from the ticks labelled 0° to 90° under (b) and (d), which (a) and (c) share, and 0°
+  to 45° under (f), which (e) shares; the phases from the ticks labelled 0° to 180° on (a)'s left and 0° to −180° on
+  (c)'s and (e)'s; the visibilities from those labelled 0 to 1. Each label's centre is matched to its nearest tick, and
+  every axis is checked against a straight line through its labelled ticks.
+- **v₀.** The caption gives 93% "for (e)"; (e) holds phases, so it is read as the laser's visibilities, (f). The curves
+  drawn at θ₁ = 0 are read back as a check of each v₀.
+- **The sign.** Each phase panel's curves run one way, (a)'s up to 180° and (c)'s and (e)'s down, and the prediction
+  takes its panel's sign, as the rule says; the r = 0.04 series, drawn flipped by the paper's account, is compared as
+  drawn.
+- **The hemisphere.** (b), (d) and (f) each have a marker on the 45° tick for every series, so B7's second part has 16
+  comparisons of v/v₀ with r. The prediction's error there, by the rule, is the band's half-width over v₀; the
+  legend's ± is reported beside it.
+
+**How it was read.** From the vectors, as the set-up says. The reader was built in steps (frames, insets, markers,
+legends, bars, bands, axes), each checked against the counts the set-up fixed, before the comparisons were written. Each
+inset was set aside as the bounding box of its hairline frame and its smaller lettering. Of the 246 markers outside them
+(225 points and 21 legend keys), 245 meet a zero-length stroke within 0.0009 pt of the point their outline gives; the
+246th is (f)'s legend key for r = 0.76, a half-filled circle with a bold outline (gnuplot's C3), which ends in no stroke
+of its own, while its seven data points carry the errorbar plot's. The legends read as the set-up records them, each
+row's key marker and key line giving its series a marker and a line type, and every series has 7 points (10 in (e)): 225
+in all. Every point has its bar in its own line type, the errorbar plot's solid copy of the same length and both caps.
+Where two series' points lie within one of gnuplot's units (0.023 pt: at θ₁ = 0 in (b), (e) and (f), at 15° in (d), at
+45° in (e)), each bar goes to its series by its line type, and a solid series' by giving back the solid copies the other
+series' bars account for. The axes from their labelled ticks: largest residual 0.018° on the phases, 8.6·10⁻⁵ on the
+visibilities, 0.005° on θ₁ in (e) and (f), whose last column stands at 44.985°, 0.02 pt short of the 45° tick. The bars
+run from 0.99° to 49° on the phases and from 0.005 to 0.040 on the visibilities. The signs from the curves: (a) up, (c)
+and (e) down, (c)'s r = 0.04 included. The points, bars and band widths read were drawn back over a render of the figure
+and checked by eye. **The first execution of the whole script stopped** at (a)'s θ₁ axis, before any comparison: its
+tick filter took the ticks of all three upper panels; it was confined to the panel, nothing else changed.
+
+**The authors' curves, read back** (the check). Each of the 60 edges fits the formula to 0.045° r.m.s. on the phases and
+1.7·10⁻⁴ on the visibilities, and every band's edges sit at r ± δr as its legend states, but for two series: the
+quartz's r = 0.23 ± 0.02 is drawn ± 0.01, in (a) and in (b), and (e)'s r = 0.38 ± 0.01 is drawn at 0.34 ± 0.01 (edges
+0.330 and 0.350). (f)'s bands, no ± stated, are ± 0.01. The visibility curves start at 0.9535, 0.9821 and 0.9330, the
+caption's 95%, 98% and 93% unrounded ("normalized to the average visibility when θ₁ = 0"). So the axes read true, and
+the theory curves are the formula as the prediction uses it, at the r each is drawn for.
+
+**Counted, by the figure's bars and bands.**
+- **B6, killed.** χ² of (γ − predicted)/σ_c over the 113 phase points is 194.4, p = 3.0·10⁻⁶. The line of measured
+  against predicted through them all passes: slope 1.0065 ± 0.0025 (+2.6 errors from 1), intercept −0.18° ± 0.15°
+  (−1.2), its own χ² 182.2 on 111. The largest departures: (e)'s r = 0.38 at 45°, −96.8° ± 1.0° against −89.9° (−6.95
+  errors); (e)'s r = 0.23 at 40°, −44.8° ± 1.0° against −52.5° ± 1.2° (+4.9); (c)'s r = 0.04 at 60° and 75°,
+  −190.0° ± 4.0° and −188.0° ± 2.5° against −176.0° ± 1.0° and −178.7° ± 0.3° (−3.4 and −3.7).
+- **B7, killed.** χ² of (v − predicted)/σ_c over the 112 visibility points is 167.2, p = 5.6·10⁻⁴. The largest
+  departures are (b)'s, spread over its settings: r = 1.00 at 75°, 0.976 ± 0.006 against 0.950 (+4.0), and r = 0.23 at
+  30° and 75° (+3.8 and −3.6). **The hemisphere part passes:** at θ₁ = 45°, σ = 1/4, v/v₀ equals the measured r for all
+  16 series within 3 combined errors, the largest 2.58 ((b)'s r = 0.03: 0.077 ± 0.018).
+
+**Reported, not counted** (the χ² by panel and by series, the line on its own scatter, the quarter turn and the sum were
+in the script before it ran; the comparisons under other choices, the largest departures by panel and the hemisphere's
+χ² were added after the counted results were seen).
+- **By panel, against the authors' χ².** χ² read here, per point, then the authors' weighted reduced χ²: (a) quartz
+  phases 49.5 on 42, 1.18 (p = 0.20; theirs 0.98); (c) entangled phases 39.5 on 21, 1.88 (p = 0.009; 1.14); (b) quartz
+  visibilities 130.0 on 42, 3.10 (p = 6·10⁻¹¹; 1.36); (d) entangled visibilities 22.5 on 21, 1.07 (p = 0.37; 0.94). With
+  the bars alone, 1.21, 1.95, 3.55 and 1.17. Larger in all four, the quartz visibilities by 2.3 times. The laser's, for
+  which the text gives none: (e) phases 105.4 on 50, 2.11 (p = 8·10⁻⁶); (f) visibilities 14.8 on 49, 0.30 (p = 1).
+- **By series.** The largest: (e)'s r = 0.38, 50.6 on 10, and r = 0.23, 31.9 on 10; (c)'s r = 0.04, 30.8 on 7; (b)'s
+  r = 0.23, 36.6 on 7, and every (b) series but r = 0.81 (11.4) at 17 or more on 7.
+- **By source.** The photons alone pass B6's χ² (89.0 on 63, p = 0.017) and fail B7's (152.5 on 63, p = 2·10⁻⁹); the
+  laser alone fails B6's (105.4 on 50) and passes B7's (14.8 on 49, p = 1).
+- **Other choices.** With v₀ as the curves draw it, B7's χ² is 165.4 (p = 7.8·10⁻⁴). With the legend's ± for the
+  prediction's error in place of the band, B6's is 194.5 (p = 3.0·10⁻⁶) and B7's 163.5 (p = 0.0011), on the passing side
+  of the line by a hair, so that B7 would pass whole; the difference is the quartz's r = 0.23 in (b), its band drawn at
+  half the legend's ±, and the rule takes the band as drawn. (e)'s r = 0.38 against 0.34, the r its curves are drawn
+  for, gives 67.7 on 10, worse than 50.6 against 0.38. Without the θ₁ = 0 points, each a reference set against itself,
+  B6's χ² is 175.9 on 99 (p = 3.2·10⁻⁶). The hemisphere's 16 comparisons have χ² 18.1 on 16.
+- **The line on its own scatter** (√(χ²/dof) = 1.28): slope 1.0065 ± 0.0032 (+2.0), intercept ± 0.19° (−0.9).
+- **The quarter turn at the hemisphere.** The 14 phases at θ₁ = 45° stand a quarter turn from zero within 3 errors for
+  every r from 0.03 to 1.00 but (e)'s 0.38 (−96.8° ± 1.0°); their χ² is 67.5 on 14, 48 of it that point's.
+- **The sum alone at σ = 1/2** (θ₁ = 90°, the photons' nine series): v/v₀ from 0.980 to 1.051, mean 1.005. At σ = 0 it
+  is no test: v₀ is the average of those very points.
+
+**The authors' account** (their text; not checked here). "Fig. 3's error bars arise from the fitting program's
+uncertainty estimate of the phase and visibility from the raw fringes. This error is consistent with the standard error
+obtained from repeating measurements four times to calculate the spread in the geometric phase and visibility." "For the
+geometric phases (visibilities), we obtain average values of 0.98 (1.36) and 1.14 (0.94) for the decoherer and entangled
+state preparations, respectively, indicating an excellent fit. Also, the values of r retrodicted from our fringe data
+agree with our direct measurements of r within uncertainty." Of the laser, the data "clearly fits the theoretical
+prediction". Each setting's phase is "the average of the two calculations", against the reference before it and the one
+after. The r = 0.04 series "is displayed flipped about the horizontal". How the reduced χ² was weighted or averaged is
+not stated, nor the diode laser's wavelength, nor the plates' design wavelength.
+
+**What run 3 says.** On the experiment chosen because its loop is set by a stage to 0.01° and its phases carry stated
+errors, both of which run 2 lacked, the registered test kills B6 and B7: read exactly from the figure's vectors, the
+phases (χ² 194 on 113) and the visibilities (167 on 112) scatter about the prediction more than their bars and the bands
+for r allow. The prediction is Sjöqvist et al.'s formula, which the reading restates in its own terms (the share θ₁/π, a
+fringe slope r times the pure loop's) and does not change, so the kill falls on that formula's comparison with these
+data at these errors, which the physics and the reading share; the reading offers no other prediction here. Weighed
+against the authors' χ², as the plan asked: their figure, read here, gives 1.07 to 3.10 per point for the four sets they
+scored (1.17 to 3.55 on the bars alone), against their 0.94 to 1.36, larger in each, the quartz visibilities most. The
+difference is not in the reading of the figure, whose axes and 60 theory curves read back to the formula; the authors do
+not say how theirs was weighted or averaged, so where their figures and these part is not known. The excess sits in a
+few places: the laser's phases where the phase moves most with the stage's setting (small r, at and just before the
+hemisphere), (c)'s r = 0.04 past it, and the quartz visibilities in every series but one. At the hemisphere the pair's
+phase is a quarter turn whatever r is, so (e)'s r = 0.38 at −96.8° ± 1.0° is met by no r: there the loop as run or the
+phase's reference moved, not the purity. What holds: one line through all 113 phases has slope 1.0065 ± 0.0025 and
+intercept −0.18° ± 0.15°, so on average the phases are the pair's, neither scaled nor offset, at every purity; and at
+the hemisphere the visibility over v₀ is the measured r for all 16 series within 3 errors, the click shares' difference
+met twice, once in H and V counts and once in the fringe. Point by point the share-weighted pair is not met within the
+stated errors; whether the errors stated are too small or the loop as run parted from the lune (a plate not half-wave at
+the light used would bend it, and neither the laser's wavelength nor the plates' design is stated; a reading, not
+tested), the figure cannot say. The cone's share (B4, B5) stands where HOL and runs 1 and 2 left it.
