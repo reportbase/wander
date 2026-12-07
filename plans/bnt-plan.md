@@ -256,3 +256,37 @@ So **Q1–Q3 of run 2 and R2–R4 here are killed by my set-up, and the shape te
 which one side's two settings stay a fixed rotation apart while the other side is swept, every file in one
 configuration, and a visibility that holds across the sweep. None of these five folders was taken for that. **Run 1's P2
 stands**: on the CHSH counts the linear share fails whatever the visibility, and that needs no map.
+
+### Run 4, predictions (7 December 2026; committed before any point of the figures below was read)
+
+Tom: "Yes", to digitising Dehlinger and Mitchell's scans after a search for public Bell data with one analyser stepped
+finely (the search: the only raw-count scan, Tarrago Velez et al. 2020, Zenodo 4084706, sets its angle with a
+retarder calibrated by arccos(2T − 1), which builds the cosine into the angle, so it cannot test the shape; the 2015
+loophole-free tests, Munich and the Big Bell Test are CHSH settings only; Vento et al. 2025 has eight 22.5° steps of E
+with no raw counts).
+
+**Data.** Dehlinger and Mitchell, Am. J. Phys. 70, 903 (2002), arXiv:quant-ph/0205171 (source tarball, the figures as
+EPS). Fig. 3: coincidences N(α, β) against β with α fixed at 0°, 45° (a) and 90°, 135° (b), polarizers turned by hand
+on rotation mounts, so the angle map is mechanical, no cosine in it; error bars ±1σ. Fig. 6: the Bell-test scans, α =
+0°, 90° (a) and 45°, 135° (b). Table I (15 s, τ = 25 ns, raw counts) at 16 setting pairs, for a check of the reading
+where a figure's point and a table entry share a setting. Points read from the EPS vectors where the markers are
+vectors, from the drawn axes otherwise; the method recorded with the run. The arXiv licence is the default; the numbers
+read are facts and are not redistributed beyond what the test needs.
+
+**What separates the shapes.** For a source of the form cos θ|HH⟩ + e^(iφ) sin θ|VV⟩ (their Eq. NModel, any θ, any
+mixing in φ, plus an offset), the coincidences at a fixed α are a + b·cos(2β − δ) for some a, b, δ: a pure second
+harmonic in β. The linear share (Bell's local model, the archived draft's rule) gives the triangle wave
+a + b·tri(2β − δ), whose Fourier series in 2β has the odd harmonics with amplitudes 1, 1/9, 1/25, …
+
+**Q1 (the cosine fits).** On each scan of Fig. 3 and Fig. 6 (up to eight scans), a + b·cos(2β − δ) fits with
+p(χ²) > 0.001, errors the figure's bars (√N where none are drawn). Killed if any scan fails.
+**Q2 (the triangle does not).** a + b·tri(2β − δ), same three parameters, fits worse on every scan, and the χ² summed
+over the scans exceeds the cosine's by at least 25. Killed otherwise.
+**Q3 (no third harmonic).** Adding c·cos(6β − 3δ) to the cosine (the triangle's first correction, in phase with the
+fundamental), c/b over all scans together lies within 3σ of 0 and more than 3σ below 1/9. Killed if c/b is consistent
+with 1/9 or inconsistent with 0.
+**Q0 (the reading).** Where a figure's point shares a setting with Table I, it agrees within 10% or 2σ; if they disagree
+the figures are a different run and Q0 is reported, not counted.
+
+What a pass shows: the shape is the read's share, cosine in the doubled angle (Born's weight, R1290), on angles no
+calibration has bent. Quantum mechanics passing again, no mechanism (R1290 stands).
