@@ -7689,6 +7689,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1536** (7 Dec 2026; Tom: "Update the essays and demos"): R1533–R1535 in essays 2 (the Bell shape in its "In
+  physics"), 13 §4 (Gauss–Bonnet on flat triangles as a count and a sign) and 33 (curvature's twin of GSH, Flamm's
+  paraboloid), notes on `plane-sphere.html` and `one-read.html` and their `demos.html` cards; visible wording only, no
+  new claim.
 - **R1535** (7 Dec 2026; Tom: "Yes, search for the Bell data", then "Yes" to digitising Dehlinger and Mitchell): a
   search for public Bell scans (Tarrago Velez et al. 2020 the only raw-count scan, its angle calibrated by arccos(2T −
   1), so the cosine built in; the loophole-free and Big Bell Test data CHSH settings only). BNT run 4

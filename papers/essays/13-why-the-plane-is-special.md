@@ -209,8 +209,12 @@ comes home. Taken in fractions it does not need π to answer (the HLX run above)
 over belongs to no one turn and no one frame along the way, and though it is unmoved when the whole world is scaled, it is
 the loop's size against the world's radius of curvature, which no direction gives; a read meets it, a size sets it, and
 the plane, with no such radius, leaves nothing. With observers in place of a carried direction, the thirtieth essay
-(section 11) has the same leftover kept by every exchange of turns (the TLP and MNY runs). The theorem is classical; what
-is ours is the sorting, not a result.
+(section 11) has the same leftover kept by every exchange of turns (the TLP and MNY runs). On a surface made of flat
+triangles the same holds at every corner (RGH, R1533): each triangle's corner is a half-slope, Area/(s(s − c)), an exact
+fraction when the sides and the area are whole; the corners round a vertex multiplied as 1 + i·t give the deficit as a
+pair and a count of quarter turns, and over a closed surface the product is a positive number after 2χ quarter turns,
+Gauss–Bonnet as a count and a sign with no π (a 13–14–15 disphenoid, a square double pyramid). In space the same
+holds on an edge, one root a hinge, the edge's own length (RG3, R1534).
 
 ---
 

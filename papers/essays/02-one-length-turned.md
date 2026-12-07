@@ -650,10 +650,13 @@ over those horizons gives 1 + 1/9 + 1/25 + … = ½·(π/2)², from which Basel'
 unit circle of (pc, mc²) in the one unit E, c the bridge: its shares are β and 1/γ, the moving clock's rate, and v/h is
 the celerity γβ. Home is E = mc², the horizon E = pc, light, and the corner pc = mc², β = 1/√2, where Newton's form and
 the massless form are each other's reciprocal, both 6.07% high. A qubit is section 6's ray and radius: its state a direction at θ,
-its Bloch point at 2θ, the radius's end point, Born's rule that point's foot h². And interference has the arc's two
+its Bloch point at 2θ, the radius's end point, Born's rule that point's foot h². Its shape is the read's share, a
+cosine in the doubled angle, and not a line in the angle: on a teaching lab's scans with polarizers turned by hand
+(Dehlinger and Mitchell 2002), the coincidences are a pure second harmonic, the line's third harmonic excluded at 8σ
+(BNT run 4, R1535); quantum mechanics passing, no mechanism. And interference has the arc's two
 numbers as a bound: visibility at most 2hv, predictability |h² − v²|, V² + P² ≤ 1, full visibility only at the corner.
 All textbook; what the sort adds is where each part sits (*Reads and Writes in Physics*
-(`../reads-and-writes-physics.md`), §4.2, §8.1, §8.2).
+(`../reads-and-writes-physics.md`), §4.2, §8.1, §8.2, §8.4).
 
 **Four equations, one.** The circle h² + v² = 1, Euler's e^(iπ) = −1, the DHV's π/2 × 2/π = 1 and the Cauchy's
 total (2/π)·∫₀^∞ ds/(1 + s²) = 1 look alike because they are one equation read four ways. Divide the DHV's circle,
