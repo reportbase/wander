@@ -1,0 +1,19 @@
+R1: Heronian hinges, spokes 5, isosceles 5-5-6 (apex) and 5-5-8 (apex)
+  apex half-slopes 3/4 4/3
+  two of each: W (n, A, B) = (2, Fraction(625, 144), Fraction(0, 1))  -> W = -625/144
+  mixes 44 worst |2 atan - classical| = 1.78e-15  trig calls on the exact path: 0
+  signs: 1x8: 1  6+8: 1  2+2 flat: 0  3+3: -1
+  t_eps (exact) for 6+6+8: 4/3  for 6+6+6+8: 7/24  for 3+3: infinite (eps = pi, A = 0)
+R2: scale (an identity)
+  every half-slope the same Fraction under k = 7/3, 10^6: True
+R3: the 13-14-15 corners at one vertex
+  half-slopes 1/2 4/7 2/3
+  W = (1, Fraction(65, 42), Fraction(0, 1))  (n=1, B=0: W = i*A, so A of W in the plain chart is 0)  eps/2 = (1, Fraction(65, 42), Fraction(0, 1)) -> eps/2 = 1.570796326794897  pi/2 = 1.570796326794897
+R4: Gauss-Bonnet with no pi
+  disphenoid 13-14-15: product of -conj(W) = (4, Fraction(17850625, 3111696), Fraction(0, 1))  -> quarter turns 4 , positive real: True
+  square double pyramid, faces 5-5-6: base half-slope 1/2  product = (4, Fraction(152587890625, 4294967296), Fraction(0, 1))  quarter turns 4
+  trig calls through R4: 0 (the to_angle comparisons use the saved originals)
+R5: Flamm's paraboloid, r_s = 1
+  N=64: rings 37 interior, deficits all negative True, |half-slope - acos| max 2.14e-50, density/K - 1: max 0.001388 median 0.001382, slopes outer half: deficit -1.001, density -3.0; cos/sin (mesh) 4992, roots 888
+  N=128: rings 75 interior, deficits all negative True, |half-slope - acos| max 2.67e-50, density/K - 1: max 0.0003672 median 0.000364, slopes outer half: deficit -1.0, density -3.0; cos/sin (mesh) 19712, roots 1800
+  N=256: rings 151 interior, deficits all negative True, |half-slope - acos| max 2.14e-50, density/K - 1: max 9.435e-5 median 9.332e-5, slopes outer half: deficit -1.0, density -3.0; cos/sin (mesh) 78336, roots 3624

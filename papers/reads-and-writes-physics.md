@@ -595,6 +595,16 @@ None of it is new physics: Gauss, Thomas, Wigner, Foucault and Berry hold every 
 piece falls. The turn comes from the loop alone; the loop is a joining of reads and the turn it leaves a map between looks; a rate of turning in degrees a day needs a
 clock, an amount carried in.
 
+**A Regge hinge, in half-slopes** (RGH). In two-dimensional Regge calculus a vertex's curvature is its deficit, 2π
+less its triangles' corners. Kept as half-slopes, each corner tan(θ/2) = Area/(s(s − c)) is an exact fraction for a
+Heronian triangle, the hinge composes W = ∏(1 + i·tᵢ), and tan(ε/2) = −B/A, with the pair and a count of quarter turns
+carrying the branch at ε = ±π, where −B/A has no value (the 13–14–15 corners: W = (65/42)·i). A closed surface's
+product of −W̄ over its vertices is a positive rational after 2χ quarter turns: Gauss–Bonnet as a count and a sign (a
+13–14–15 disphenoid, a square double pyramid). On Flamm's paraboloid, the Schwarzschild slice, every deficit is
+negative, equals the arccos form to 50 digits, and over its area converges to K = −r_s/(2r³) at second order, the
+deficit per vertex falling as 1/r. π enters with the angle, the total 4π, Regge's action and the mesh's cos and sin.
+[exact: RGH; nothing killed]
+
 ### 5.5 A black hole: three things in one number [exact, data]
 
 There is read geometry and write geometry. Read geometry is the observer's: directions from one standpoint, no size,
