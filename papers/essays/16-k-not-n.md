@@ -96,7 +96,9 @@ A read is also one frame, not a loop (R1541, R1542). Its heat map is a fixed lay
 at once, as a graphics pass writes every pixel of a frame in the same step: nothing in it comes first, so there is no
 order inside a read to race. In digital-logic terms it is combinational, not sequential: what it holds depends only on
 what arrives now, with no stored state and no clock, and its fineness is K whatever N. State and order begin where a
-write latches the frame.
+write latches the frame. Two cautions keep this honest. The frame is synchronous in what arrives, not in the world's
+events: what lands together left its sources at different times. And the frame, the latch and the bus describe how a
+standpoint works, as an operation; they claim nothing about what the world computes.
 
 ### The projection is the dereference
 
