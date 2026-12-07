@@ -13,7 +13,8 @@ the corpus, Ω_m = 1/π (§12.2), is a registered prediction whose derivation is
 (§5.4; R1533, R1534); the Bell correlation's shape on hand-turned scans (§8.4; R1535); the read as the
 heat map, synchronous and combinational (§2; R1539–R1542); real against complex amplitudes (§8.1; R1548); a weak-value
 test that failed (§11; R1549); arctan replaced by slopes in quantum mechanics (§8.1; R1552); entanglement as the heat per ratio
-(§8.4; R1555–R1557); heat and paint in quantum mechanics, only ρ met (§8.1, §8.4; R1558, R1559).*
+(§8.4; R1555–R1557); heat and paint in quantum mechanics, only ρ met (§8.1, §8.4; R1558, R1559);
+one stage under a look, a pull and a measurement, the paint the play (abstract, §8.1; R1560).*
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
@@ -84,14 +85,17 @@ paint met along them. A law's form often comes from the first half and its value
 
 Sorted this way, several familiar results come apart cleanly. A moving observer's sky is a Möbius map of directions
 (aberration, a read) carrying a payload weighting (Doppler, read from what arrives, its frequency an amount); the
-rotation left by two boosts joined, Thomas and Wigner's, is inferred from three stars' directions alone and belongs to the
-joining, never to one boost: a map between the looks, not an extent. A line's Lorentzian is the heat of a phase's turn, and its width and the decay time it
-answers to are one quantity read two ways. The quasar dipole's expected size is 2β from directions plus a payload term
-read from the catalogue, the payload carrying 60–70% of it. Interference's visibility is bounded by 2hv, the two paths'
-shares, at most 1 at their corner. A pull stands on the stage a look lays (the Cauchy through a plane) and is not a look (a take):
-its directions give places and ratios, its mass an amount, and a mass speeding up pulls toward a place seven times as
-far along its acceleration as the look points. Each case is checked on published data or in exact arithmetic, with its prediction
-written before its run, and the cases where the sort failed are kept.
+rotation left by two boosts joined, Thomas and Wigner's, is inferred from three stars' directions alone and belongs to
+the joining, never to one boost: a map between the looks, not an extent. A line's Lorentzian is the heat of a phase's
+turn, and its width and the decay time it answers to are one quantity read two ways. The quasar dipole's expected size
+is 2β from directions plus a payload term read from the catalogue, the payload carrying 60–70% of it. Interference's
+visibility is bounded by 2hv, the two paths' shares, at most 1 at their corner. A pull stands on the stage a look lays
+(the Cauchy through a plane) and is not a look (a take): its directions give places and ratios, its mass an amount, and
+a mass speeding up pulls toward a place seven times as far along its acceleration as the look points. A measurement
+stands on the same stage: Born's weight is the stage's heat at one slope. The stage is the same under a look, a pull and
+a measurement; the paint, coloured light for a look, mass for a pull, the arriving state for a measurement, is the play,
+and it differs for each. Each case is checked on published data or in exact arithmetic, with its prediction written
+before its run, and the cases where the sort failed are kept.
 
 Nothing here is new physics. Reading and writing describe the observer, not the world. What is offered is where each
 part of a known result lives: which parts a standpoint has, which parts need an amount carried in, and what crosses
@@ -1339,17 +1343,18 @@ reading is the sort's. Entanglement, Bell's theorem and measurement are not touc
 
 **Real and complex amplitudes** (QRC, R1548; heat and paint, R1558). The heat is the stage's: Born's weight over the
 slope ζ = ψ₁/ψ₀ between the analyser and the state, 1/(1 + |ζ|²), the same for real-valued and complex amplitudes. The
-paint is the world's: the state that arrives, met only as its density matrix ρ; each click is a write. An even spread of
-states is a source's build, the writer's account of how the states are drawn, and it lies over the sweep in the heat's
-own form only for real-valued amplitudes: a uniform rebit's ζ is the standard Cauchy, its Born weights the arcsine law,
-and the ratio of two amplitudes is Cauchy at every number of levels. With complex amplitudes the relative phase is a
-second direction: ζ's law is 1/(π(1 + |ζ|²)²), the Fubini–Study measure seen stereographically (not the 2D Cauchy), and
-the Born weights are uniform. Only the corner, the median at |ζ| = 1, is kept by both. No read meets either spread: both
-are one mixed state, ρ = I/2, unpolarized light, and no measurement on single copies tells them apart (Hughston, Jozsa
-and Wootters 1993). That is the Cauchy paint over directions: every analyser setting passes half, the heat's own average
-by the exchange s ↔ 1/s, so the paint is the same in every slot and the frame is the heat's layout alone. Over
-frequency, a decaying state's line is a Cauchy that is met and measured: the heat of the source's own phase turn (§4.3),
-arriving as paint. [exact; R4 killed by my standard-error measure, post hoc KS clean]
+paint is the world's, the play on the stage: the state that arrives, met only as its density matrix ρ; each click is a
+write. An even spread of states is a source's build, the writer's account of how the states are drawn, and it lies over
+the sweep in the heat's own form only for real-valued amplitudes: a uniform rebit's ζ is the standard Cauchy, its Born
+weights the arcsine law, and the ratio of two amplitudes is Cauchy at every number of levels. With complex amplitudes
+the relative phase is a second direction: ζ's law is 1/(π(1 + |ζ|²)²), the Fubini–Study measure seen stereographically
+(not the 2D Cauchy), and the Born weights are uniform. Only the corner, the median at |ζ| = 1, is kept by both. No read
+meets either spread: both are one mixed state, ρ = I/2, unpolarized light, and no measurement on single copies tells
+them apart (Hughston, Jozsa and Wootters 1993). That is even paint over directions, the play the same in every slot:
+every analyser setting passes half, the heat's own average by the exchange s ↔ 1/s, so the frame is the heat's layout
+alone. The Cauchy is never the paint; it is the stage, under every play (R1560). Over frequency, a decaying state's line
+has the stage's form, the heat of the phase's turn, and its centre and width are the play's amounts, met and measured
+(§4.3). [exact; R4 killed by my standard-error measure, post hoc KS clean]
 
 **Arctan replaced** (QSL, R1552). Every place quantum mechanics turns a ratio of amplitudes into an angle by arctan holds
 in slopes and half-slopes with a count of quarter turns, as the Regge hinges do (§5.4). A state is its ratio ζ, not its

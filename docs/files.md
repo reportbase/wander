@@ -312,6 +312,24 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1560 (7 Dec; Tom: "the cauchy is the stage, but the paint can be different things, for example in gravity,
+  observation and quantum.   i expect all three to have the same shv and dhv framing.", then "the play that takes place
+  on the stage is very different for each, but seems to me that the stage is the same for all.   so we have at least
+  that as a baseline.", then "right, its not the cauchy's paint, its the paint or colored light is the play."): **one
+  stage, many plays.** The Cauchy is the stage, the same for a look (observation), a pull (gravity) and a measurement
+  (quantum): the baseline, checked in each (a look's directions, 1/(1 + s²) per slope; a pull laid on a plane,
+  a/(2π(a² + ρ²)^(3/2)), FCL, CLM, ISD; Born's weight, 1/(1 + s²), QSL, and a pure pair's entanglement, 2hv, ENH). The
+  paint is the play: coloured light for a look, mass for a pull (the column of mass met, R1192), the arriving state, met
+  only as ρ, for a measurement; very different for each. R1446 had already split gravity's pull into the stage, the play
+  and the occupant; R1560 makes the stage the one baseline of the three. Claude's reading of "baseline": what the stage
+  alone fixes (the corner, the exchange s ↔ 1/s, no scale, π only in a total) can be written as a prediction for each
+  play before the play is known; the rest is the play's. Whether the three share the SHV and DHV framing beyond the
+  stage (Tom's first expectation) is left open, untested. No paint is the Cauchy's: R1558's "the Cauchy paint" for
+  unpolarized light is withdrawn (even paint, the play the same in every slot), and physics §8.1's sentence on a
+  decaying state's line (R1559) now gives the line's shape to the stage and its centre and width to the play, as §4.3
+  has them. In *Reads and Writes in Physics* the abstract and §8.1. **For new writing: the Cauchy is the stage, the same
+  baseline for observation, gravity and quantum; the paint (coloured light, mass, the arriving state) is the play,
+  different for each; never call a paint the Cauchy's.**
   R1559 (7 Dec; Tom: "Yes", to updating the essays and demos for R1557 and R1558): R1557 and R1558 in the "In physics"
   paragraphs of essays 2 (Born's weight the heat at one slope and the arctangent its total; the paint met only as ρ;
   QRC's even spreads a source's build, arriving as one paint, unpolarized light; ENH the duality bound one level up), 3

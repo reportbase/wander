@@ -7689,6 +7689,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1560** (7 Dec 2026; Tom: "the cauchy is the stage, but the paint can be different things, for example in gravity,
+  observation and quantum.   i expect all three to have the same shv and dhv framing.", then "the play that takes place
+  on the stage is very different for each, but seems to me that the stage is the same for all.   so we have at least
+  that as a baseline.", then "right, its not the cauchy's paint, its the paint or colored light is the play."): one
+  stage, many plays. The Cauchy is the stage, the same for a look, a pull and a measurement (observation, gravity,
+  quantum): the baseline. The paint is the play, coloured light, mass, the arriving state, and very different for each
+  (R1446 had split gravity's pull into the stage, the play and the occupant). What the stage alone fixes can be written
+  as a prediction for each play before the play is known (Claude's reading). Whether the three share the SHV and DHV
+  framing beyond the stage is left open. No paint is the Cauchy's: R1558's "the Cauchy paint" withdrawn (even paint),
+  and *Reads and Writes in Physics* §8.1 gives a decaying state's line's shape to the stage, its centre and width to the
+  play (§4.3). **For new writing: the Cauchy is the stage, the same baseline for observation, gravity and quantum; the
+  paint (coloured light, mass, the arriving state) is the play, different for each; never call a paint the Cauchy's.**
 - **R1559** (7 Dec 2026; Tom: "Yes", to updating the essays and demos for R1557 and R1558): R1557 and R1558 in the "In
   physics" paragraphs of essays 2, 3, 14 and 17, the Bell note on `one-read.html`, the "In physics" note on
   `cauchy-map.html` and their `demos.html` cards; the old QRC wording taken out of essay 2, `one-read.html` and its
