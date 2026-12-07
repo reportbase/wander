@@ -1710,6 +1710,17 @@ or to Lambert's cosine-weighted share r²/(1 + r²) (R1463). Joining the cuts on
 draws the near-field sphere of radius H (§8). A read holds only the mark one
 thumb out on each direction it reads.
 
+**The same heat, counted per ratio.** The heat is one law, and how it looks depends on what it is counted per. Per
+unit of the slope s it is h² = 1/(1 + s²), highest at home, with the corner its median (§3). Per unit of the ratio's
+logarithm, ln s, the same heat is ds/(1 + s²) = s/(1 + s²)·d(ln s) = hv·d(ln s), and 2hv = 2s/(1 + s²) = sech(ln s):
+zero at home (v = 0) and at the horizon (h = 0), highest at the corner, where it is 1, and even under s ↔ 1/s. In
+space, the 2D Cauchy (1 + a² + b²)^(−3/2) per unit of the two readings a = v/h and b = v₂/h is, per unit of (ln a, ln
+b), h·v·v₂ exactly: zero where any share vanishes and highest on the thumbs' diagonal, h = v = v₂, the triple corner,
+where it is 1/(3√3). So the hot spot's peak at the corner is the heat counted per ratio, and the peak at home the heat
+counted per slope; neither is a second density, and neither gives the read a shape (R728). 2hv is the imaginary part
+of the landing point w(s) (§9). **Checked** (sympy, exact: the two changes of variable); a pasted review's "curved
+density cone" not taken (R1539).
+
 **The one-thumb circle, and the three corners.** Everything within one thumb of the crosshair's point is a ball (a disc
 in the plane) touching each face of the wedge, at the cube's corners one thumb back along each thumb. From the eye its
 outline is a ring 1/√2 thumbs off the look on the screen square to it, the largest about the crosshair inside the
