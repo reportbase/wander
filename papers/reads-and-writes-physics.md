@@ -11,7 +11,8 @@ the corpus, Ω_m = 1/π (§12.2), is a registered prediction whose derivation is
 *Since R1530: Reads and Writes' classical physics moved here and folded into its sections (R1531, R1532: light §6.1 and
 §6.5, gravity §6.4, cases in data §4.4, §4.5, §5.2, §8.6); a Regge hinge in half-slopes, two and three dimensions
 (§5.4; R1533, R1534); the Bell correlation's shape on hand-turned scans (§8.4; R1535); the read as the
-heat map, synchronous and combinational (§2; R1539–R1542).*
+heat map, synchronous and combinational (§2; R1539–R1542); real against complex amplitudes (§8.1; R1548); a weak-value
+test that failed (§11; R1549).*
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
@@ -1546,6 +1547,12 @@ Predictions are written before the runs, so some fail. The ones that teach most:
 - **A black hole's size** (§5.5). The ring's diameter was predicted steady across 2017's days and against 2018's; my fits
   moved it by 7% between years, then by 13.7% and 25% across 2017's days as the emission model grew. The hole's own
   geometry and its gas did not come apart from these data.
+- **A weak value read as the far reading** (WVD, R1549). Iinuma et al.'s weak values (2011), read exactly from the
+  arXiv source's vector figure, against the bare weak value 1/tan φ, the exchange's far reading 1/s: the form held
+  (odd, diverging toward φ = 0 and capped there), the numbers did not (the points 15–30% above 1/tan φ between 10° and
+  45°, A_w·tan φ median 1.155). The paper's own prediction for its finite-strength measurement runs above the bare
+  weak value by the same amount: the predictions were set against the wrong curve. The bare reading is the weak limit,
+  which this experiment does not reach; the measurement's strength sets the numbers, and the reading cannot supply it.
 - **Constructions carry systematics.** Least squares on bearing lines left a floor on the shape error that more reads did
   not remove (errors in the variables); maximum likelihood removed it.
 
@@ -1646,6 +1653,7 @@ written before it was run and its runs recorded as they came out, the killed one
   `plans/stc-plan.md`, `runs/stc/`.
 - §8: the qubit, `plans/qbt-plan.md`; the duality relation, `plans/wvp-plan.md`, `plans/duo-plan.md`; weak values and the
   twirl, `plans/qso-plan.md`, `plans/wvr-plan.md`; Born's weight and the Bell test, `plans/born-reread.md`,
+  real against complex amplitudes, `plans/qrc-plan.md`, `runs/qrc/`; weak values, `plans/wvd-plan.md`, `runs/wvd/`;
   `plans/bnt-plan.md`, `runs/bnt/` (run 4, the shape: `runs/bnt/shape.py`, Dehlinger and Mitchell's points read from the
   arXiv source); a resonance's width, `plans/phr-plan.md`; Faraday rotation, `plans/frd-plan.md`.
 - §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`.
@@ -1776,6 +1784,10 @@ National Academy of Sciences* 15, 168.
 Ignatowski, W. von (1910). Einige allgemeine Bemerkungen zum Relativitätsprinzip. *Physikalische Zeitschrift* 11,
 972–976.
 
+Iinuma, M., Suzuki, Y., Taguchi, G., Kadoya, Y., Kitajima, M., Nagata, K., Teramoto, T. and Hofmann, H. F. (2011).
+Weak measurement of photon polarization by back-action-induced path interference. *New Journal of Physics* 13,
+033041. arXiv:1012.0896.
+
 Johnson, M. D. et al. (2020). Universal interferometric signatures of a black hole's photon ring. *Science
 Advances* 6, eaaz1310.
 
@@ -1873,4 +1885,3 @@ Wigner, E. (1939). On unitary representations of the inhomogeneous Lorentz group
 
 Zhang, W., van Leent, T., Redeker, K. et al. (2022). A device-independent quantum key distribution system for distant
 users. *Nature* 607, 687–691.
-
