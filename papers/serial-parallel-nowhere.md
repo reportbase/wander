@@ -7689,6 +7689,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1568** (7 Dec 2026; Tom, quoting run 1's last line: "A real test of the reading needs an experiment whose loop is
+  known independently of the phase it produces."): BWL run 2 (`plans/bwl-plan.md`, `runs/bwl/`). On Zhang, Wang et al.'s
+  phase qubit (2017), whose carried state is tomographed through the turn, the loop as run is 6% and 9% inside the
+  design (B4 killed), and the phase per state per turn, over a full turn, is within 0.67 and 1.52 combined errors of the
+  measured loop's share (B5 not killed); B1 and B2 pass at the designed solid angle. The errors registered, half a tick
+  of the figure's axis, are two to five times the data's scatter; on that scatter the phase sits 12–15% above the
+  measured share and 4–8% above the designed one. So the loop's leftover and the click share are not shown to be one
+  number. Recorded in the physics paper's §11, with pointers from §5, §8.5 and the header. No new rule.
 - **R1567** (7 Dec 2026; Tom: "run bwl"): BWL run 1 (`plans/bwl-plan.md`, `runs/bwl/`). On Zhang et al.'s NV centre, 100
   points read from the arXiv source's vector figure with its own error bars, the phase runs a fifth above a full turn
   times 2Nv² at the tilt as stated (slope 1.204 ± 0.003, χ² 16,148 on 100): B1 and B2 killed; B3 and B4 untested; Berger

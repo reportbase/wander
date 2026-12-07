@@ -312,6 +312,23 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1568 (7 Dec; Tom, quoting run 1's last line: "A real test of the reading needs an experiment whose loop is known
+  independently of the phase it produces."): BWL run 2 (`plans/bwl-plan.md`, "Run 2 plan" and "Run 2";
+  `runs/bwl/bwl2.py`, output `runs/bwl/bwl-run2.txt`, points `runs/bwl/zhang2017-fig1-fig2-points.json`). **B5 not
+  killed, B4 killed, B1 and B2 not killed.** The plan, committed before any figure was opened, took Zhang, Wang et al.
+  2017 (a phase qubit taken round cones by a shortcut to adiabaticity; arXiv:1704.00894), whose Fig. 2 tomographs the
+  carried state through one turn at θ₀ = π/6 and π/4, so the loop is measured apart from the phase; Jin et al. 2024 and
+  Wood et al. 2020 were set aside and Tomita and Chiao are still not reached. Both figures are vector drawings
+  (Illustrator EPS, through Ghostscript): 36 pairs (⟨X⟩, ⟨Y⟩) after the C₊₋ echo and 61 rings a series, the paper's
+  lines, its plotted phase and its solid angles 0.788 and 1.72 read back exactly. v²_m, the mean of (1 − h)/2 over the
+  turn, is 0.0628 ± 0.0007 and 0.1337 ± 0.0011, 6% and 9% under the designed 0.0670 and 0.1464 (B4). |γ|/8π at the
+  designed S is 0.072 ± 0.014 and 0.154 ± 0.013, +0.67 and +1.52 combined errors from v²_m (B5); the line through every
+  pair has slope 1.030 ± 0.026 against 2S (B1), χ² 6.9 on 36 (B2). Those errors are half a tick of the axis, two to five
+  times the data's scatter; on that scatter (reported, not counted) the phase sits 12–15% above the measured share
+  (3.3 errors at π/4's point, 9 and 15 on B1's line) and 4–8% above the designed one, following the design more closely
+  than the loop measured, whose offset is there from the turn's first third; the paper gives no error for its
+  tomography. The physics paper's §11 bullet becomes "A loop's leftover", with run 2; §5, §8.5 and the header follow,
+  and Zhang, Wang et al. 2017 is cited. No new rule.
   R1567 (7 Dec; Tom: "run bwl"): BWL run 1 (`plans/bwl-plan.md`, `runs/bwl/bwl.py`, output `runs/bwl/bwl-run1.txt`,
   points `runs/bwl/zhang2014-fig3a-points.json`). **B1 and B2 killed, B3 and B4 untested.** Zhang et al.'s Fig. 3(a)
   (arXiv:1410.2791v2) is a vector drawing: 100 points (N = 2 and 3, 50 values of Ω at Δ = 10 MHz) read from its

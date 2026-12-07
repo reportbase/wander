@@ -191,3 +191,177 @@ with the paper's own scatter). Berger et al. were not counted, B3 found one detu
 as a click share, is in neither paper: that the loop's leftover and the click share are one number is untested on data.
 What was killed is the plan's prediction at the tilt as stated; by the authors' account, not checked here, Berry's phase
 on the bent path agrees with their data.
+
+### Run 2 plan: a loop measured apart from its phase (7 December 2026; written before any figure of run 2 was opened)
+
+**Why.** Tom, quoting run 1's last line: "A real test of the reading needs an experiment whose loop is known
+independently of the phase it produces." Run 1 killed B1 and B2 at the tilt as stated, and the authors' account put the
+fault in the loop: the field did not go round the stated cone. A phase set against a stated tilt cannot tell a wrong
+loop from a wrong reading. The loop has to be known apart from the phase: set by geometry (a fibre's pitch, a crystal's
+axes turned by a motor) or measured along the way by a means other than the phase.
+
+**Sources (found 7 Dec; text read, no figure opened).**
+- **Zhang, Wang, Xiang, Yao, Wu and Yin 2017** (a superconducting phase qubit; *Physical Review A* 95, 042345;
+  arXiv:1704.00894v1, source sha256 `6b6a92512ae0b8c86fc080f047eb23b2b5c811f04e39dc46b260c0c806db2913`). A cone of
+  designed tilt tan θ₀ = Ω₀/Δ₀ is run in 20 to 60 ns with a counter-diabatic field added (the "shortcut to
+  adiabaticity", STA), which holds the state on the reference field's path without the slow run adiabaticity needs. The
+  phase is read after a spin echo by state tomography: γ = ∓2S with S = 2π(1 − cos θ₀), so |γ| is a full turn times 4v²
+  for the echo's two loops. Fig. 1(c) has ⟨x⟩ and ⟨y⟩ of the final state against S at T_rot = 30 ns (C₊₋); Fig. 1(e) the
+  phase the authors extract, with C₋₊ beside it. Fig. 2 has the loop itself: the state carried on the cone, tomographed
+  every 0.5 ns through one C₊ turn of 30 ns at θ₀ = π/6 and π/4, its radius, polar angle and azimuth against time in (b)
+  to (d). So the loop is measured apart from the phase, on the same drive, in a run of its own without the first π/2
+  pulse. The text gives its own numbers: γ = ∓kS with k = 2.04 ± 0.02 (C₊₋) and 2.06 ± 0.02 (C₋₊), and solid angles
+  integrated from the measured paths of 0.788 and 1.72, "roughly close" to the designed values.
+- **Set aside.** Jin et al. 2024 (a levitated nanodiamond spun at up to 20 MHz; arXiv:2309.05821v2, sha256
+  `5088993a827782c83f212a2852ef9d3387729527500ef8b1588af20794df2605`): the tilt between the NV axis and the rotation
+  axis is worked out from the same spectra that carry the shift, and drifts as the speed rises; the shift is the
+  spinning frame's, ∓ω_r cos θ by the paper's account. Wood et al. 2020 (a single NV in a diamond spun at 200,000 rpm;
+  arXiv:1908.08682v1, sha256 `afb5fe7ef74702508413d26be5e873542783f0870bb6f7e281e82efcbdd899b4`): the phase measured is
+  the drive's own in the spinning frame, over an open 120° of turn, not a closed loop's leftover. Tomita and Chiao 1986
+  (a coiled fibre, its cone set by the pitch over the length per turn, a ruler's ratio): still not reached as numbers
+  (HOL run 2); a 2026 catalogue review (arXiv:2602.00655, sha256
+  `4da1caf2e087f2db0ae981d2150450b7e295955f119a3045253efabeedd9e521`) cites it without its figure.
+
+**Rules fixed before any figure is opened.**
+- **The loop as measured.** From Fig. 2(c), the measured Bloch vector's polar angle through the C₊ turn (the writer's
+  form; only its cosine, the height h, enters). The share of its cap is v²_m, the mean over the turn's points of
+  (1 − h)/2: the turn is even in time, so this is the paper's own S_m = ∮(1 − h) dφ over 4π. The direction is counted,
+  not the raw population: the radius, which decay shrinks (Fig. 2(b)), is left out, and (1 − r·h)/2 is reported, not
+  counted. The φ-weighted mean, with φ from Fig. 2(d), is reported. Error: the standard error of the mean over the
+  turn's points, or the figure's bars combined where drawn, whichever is larger.
+- **The phase.** From the pair (⟨x⟩, ⟨y⟩) of Fig. 1(c), as in run 1: the slope with its quarter turns, unwrapped by
+  continuity in S from S = 0. Fig. 1(e)'s plotted phase is read as a check, and C₋₊ from it reported. At θ₀ = π/6 and
+  π/4 the phase is the point drawn at that S, or the straight line between its two neighbours if none is drawn within
+  half a step, its error the larger of theirs. Errors as run 1: the figure's bars where drawn, else half the smallest
+  tick; the scatter about the paper's own line reported beside.
+- **Counted points.** The STA runs at T_rot = 30 ns. The counter-diabatic field is the paper's means of holding the
+  state on the loop, and Fig. 2 is its check. No fitted parameter enters: the paper's r = 0.72 scales the pair's
+  amplitude, and the slope of the pair does not use it.
+- **Reading the figures.** As run 1 where the files are vector drawings (markers, bars, ticks and labels as drawn);
+  otherwise HOL run 2's raster method (the figure's own ticks, markers by template matching, an overlay checked by eye).
+  The files and their hashes recorded.
+
+**Predictions.**
+- **B5 (the loop measured; the one number met twice).** At θ₀ = π/6 and π/4, the phase per state per turn over a full
+  turn, |γ|/8π, equals v²_m from the measured loop within 3 combined standard errors. Killed if either fails. Both sides
+  are measured and no stated tilt enters. It is B4 met in full: v²_m is the carried state's click share along the cone's
+  axis, so the loop's leftover and the click share are set against each other.
+- **B4 (as written, against the design).** v²_m equals the designed v²(θ₀) within 3 errors, at each loop. A kill says
+  the loop as run is not the loop as designed, not that the reading fails.
+- **B1 and B2 again, on this experiment** (the designed tilt, run 1's rules). The phase from the pairs against a full
+  turn times 4v²(θ₀): slope 1 and intercept 0 within 3 combined standard errors; χ² of (φ − predicted)/σ, p > 0.001.
+
+Said beforehand: the text's own numbers put the measured loops' solid angles about 6.5% under the designed (0.788
+against 0.842, 1.72 against 1.840) and the phase's slope 2% over it. If both hold as read, B5's two sides are about 9%
+apart and the errors decide. Decay during the 30 ns turn (T₁ = 270 ns, and T₂ = 450 ns with an echo) acts on the
+measured direction as well as on the radius; a kill on B5 would be weighed against that before any reading is drawn.
+
+**Bridges named.** v²_m comes from the measured direction, a ratio of the state's own components, and the phase from the
+slope of the pair: no amount enters the comparison. Decay is an amount, a rate times a time, and it is the one named way
+an amount can reach the measured direction.
+
+What a pass on B5 would show: on one experiment, the phase a loop leaves per turn is the click share of the state it
+carries, both measured and the loop known apart from the phase, so one number is met twice. A kill would say they part
+on this experiment as read, and would be weighed against the decay's reach into the measured direction.
+
+### Run 2 (7 December 2026; `runs/bwl/bwl2.py`, output `runs/bwl/bwl-run2.txt`)
+
+**Set-up, written after the figures were opened and before any number was read or compared.**
+- **Both figures are vector drawings** (Adobe Illustrator 16 EPS, in the arXiv source): `fig1.eps` (sha256
+  `790e8487bc22dae0b962d00b1fc5555f31660ad006ed38074fe3c06872f79990`) and `fig2.eps` (sha256
+  `cb05b1e9dbaad33ba2f0e6b5782caf78a3a1ab0ffdaba55427b6609beabd4686`), turned into PDF by Ghostscript 10.02.1 (pdfwrite,
+  the EPS's own crop) and read with `pdfplumber` 0.11.10. In Fig. 1 each marker is a stroked circle 7.1 pt across (36
+  red ⟨X⟩ and 36 blue ⟨Y⟩ in (c), 60 black in (e)) and each tick a line segment, every tick one length; the labels of
+  (c)'s two axes and of (e)'s solid angle are drawn as outlines, (e)'s phase labels (2π, 0, −2π) are text. In Fig. 2
+  every mark is a filled outline (the strokes were outlined): each marker a ring, every ring's box the full marker of
+  its panel, 61 dark grey (θ₀ = π/6) and 61 blue (θ₀ = π/4) in each of (b), (c) and (d) and one more of each in (b)'s
+  legend; each tick a thin filled rectangle; the red lines filled bands; every tick label an outline (the axis titles
+  and "ideal" are the only text). A marker's point is the centre of its circle's or its ring's box. The rasters
+  (Fig. 1's two colour bars, a strip inside Fig. 2(a)) are not read.
+- **No error bars are drawn** in either figure. So by the rules the share's error is the standard error of the mean over
+  the turn's points, and each phase's error comes from half the smallest tick spacing on (c)'s axis, in each of ⟨X⟩ and
+  ⟨Y⟩, carried into the phase as run 1 carried a bar; the scatter about the paper's own lines is reported beside it.
+- **The phase at θ₀ = π/6 and π/4, as written.** The nearer of the two points either side of an S is always within half
+  the step between them, so the rule as written always takes the nearer point drawn and never the line between the two.
+  It is applied so; the line between the two, at the designed S, is reported beside it.
+- **Panels read.** Fig. 1(c), the pairs at T_rot = 30 ns (C₊₋; ⟨X⟩ red and ⟨Y⟩ blue on one axis, so the phase needs only
+  that axis's zero; each red marker paired with the blue one at its S), counted for the phase, for B5 and for B1 and B2.
+  Fig. 1(e), the authors' phase (C₋₊ above zero, C₊₋ below), read as the check, C₋₊ reported. Fig. 2(c), the polar angle
+  through the C₊ turn, counted for v²_m; (b), the radius, and (d), the azimuth, reported. Fig. 2(a)'s sphere, (b)'s
+  legend and Fig. 1's maps (b) and (d) are not read.
+- **Axes from their own ticks.** Fig. 1's S from the ticks labelled 0, π/2 and π under (c) and under (e); (c)'s ⟨X⟩, ⟨Y⟩
+  axis from the ticks labelled −1.0 to 1.0 on its right; (e)'s phase from the ticks labelled −2π, 0 and 2π. Fig. 2's
+  polar angle from the ticks labelled 0, π/6 and π/3 on (c)'s right. An outlined label is matched to its nearest tick
+  and given its value by its order along the axis, and every axis is checked against a straight line through its
+  labelled ticks. Fig. 2's time: the 61 markers of each series, in order along the axis, are the turn's points every
+  0.5 ns from 0 to 30 ns, checked against the ticks labelled 0 to 30 under (d).
+
+**How it was read.** From the vectors, as the set-up says. Fig. 1(c)'s S axis from its ticks labelled 0, π/2 and π
+(66.381 pt per sr, largest residual 10⁻⁵ sr); its ⟨X⟩, ⟨Y⟩ axis from five ticks labelled 1.0 to −1.0, every tick
+labelled and 0.5 apart, so each of ⟨X⟩ and ⟨Y⟩ carries 0.25 and each phase 0.31 to 0.39 rad. Each of the 36 red markers
+has a blue one at the same S. The scan's S runs from 0 to 3.431 sr; a point is drawn at π/4's designed S, 1.8403 sr, and
+none at π/6's, 0.8418. Fig. 2's polar angle from the ticks labelled 0, π/6 and π/3 on (c)'s right (an unlabelled tick
+between reads π/4), the radius from 0.80, 0.90 and 1.00, the azimuth from 0, π and 2π, the time from 0 to 30 under (d);
+the 61 rings of each series sit at 0, 0.5, …, 30 ns to within 0.17 ns; (b)'s legend rings were set aside, one of each
+colour above the legend's short red line. The checks: the paper's lines in (c), read back, have amplitude 0.7201 (the
+paper's r = 0.72) and phase 2.0007 S − 0.0023 rad; (e)'s red lines are ±2.0000 S; (e)'s C₊₋ points are the phase from
+(c)'s pairs at the same S to 10⁻⁴ rad (30 matched), so the authors' plotted phase is the arctangent of these pairs as
+read here; and the measured loops' solid angles, integrated over the measured azimuth, are 0.7878 and 1.7165 sr, the
+paper's 0.788 and 1.72. Markers and ticks were drawn back over a render of each figure and checked by eye. **The first
+execution stopped** at Fig. 2's time axis, before any number of Fig. 2 was read: the label 10 was cut in two by too
+small a gap between its glyphs; the gap was widened, nothing else changed.
+
+**Counted, by half a tick.**
+- **B5, not killed.** At θ₀ = π/6 the nearer point drawn is at S = 0.8750 (its neighbours 0.7772 and 0.8750 about the
+  designed 0.8418): |γ| = 1.810 ± 0.347 rad, so |γ|/8π = 0.0720 ± 0.0138, against v²_m = 0.06281 ± 0.00066, +0.67
+  combined errors. At π/4, at the designed S: |γ| = 3.871 ± 0.336 rad, 0.1540 ± 0.0134 against v²_m = 0.13367 ± 0.00110,
+  +1.52. The line between π/6's neighbours at the designed S (reported) gives 0.0703, +0.54.
+- **B4, killed.** v²_m = 0.06281 ± 0.00066 against the designed 0.06699 (−6.4 errors, ratio 0.938) and 0.13367 ± 0.00110
+  against 0.14645 (−11.6, ratio 0.913). The loops as run are smaller than designed.
+- **B1, not killed.** One line through all 36 pairs, |γ| against 2S: slope 1.030 ± 0.026 (+1.2 errors from 1), intercept
+  +0.038 ± 0.086 rad (+0.4); the line's own χ² 1.6 on 34.
+- **B2, not killed.** χ² 6.9 on 36, p = 1.
+- **The errors decide it.** Half a tick gives each phase 0.31 to 0.39 rad; the points scatter 0.15 rad (r.m.s.) about
+  the paper's own line and 0.22 of their errors about their own (√(χ²/dof)). B5, B1 and B2 pass on errors two to five
+  times the data's scatter.
+
+**Reported, not counted** (the comparisons on the scatter and by thirds were added after the counted results were seen).
+- **B5 on the points' own scatter** about the paper's line (0.1518 rad, 0.0060 in the share): +1.52 at π/6 and +3.31 at
+  π/4 against v²_m; against the designed v², +0.83 and +1.25. On B1's line through every pair, its errors scaled by its
+  own scatter, the share at the two designed S is 0.07049 ± 0.00052 and 0.15233 ± 0.00056: +9.2 and +15.1 errors against
+  v²_m, +6.7 and +10.6 against the designed v². With those errors B1's slope, 1.030 ± 0.006, is 5.4 from 1.
+- **The ratios.** |γ|/8π over v²_m, 1.147 and 1.152; over the designed v², 1.075 and 1.052; |γ| over the measured S_m,
+  2.30 and 2.26 (the echo gives 2). A free line through (e)'s C₊₋ points is 2.055 S + 0.053 (the paper:
+  k = 2.04 ± 0.02), through the origin 2.080; C₋₊'s, 2.106 S + 0.007 (k′ = 2.06 ± 0.02).
+- **The loop's other readings.** With the radius kept, the mean of (1 − r·h)/2 is 0.0689 and 0.1434 (the radius falls to
+  0.958 and 0.931 over the turn); weighted by the measured azimuth's steps, 0.0627 and 0.1333; the azimuth runs 6.287
+  and 6.437 rad over the turn (a full turn is 6.283).
+- **Over the turn.** The share by thirds (0 to 10, 10.5 to 20, 20.5 to 30 ns), each ± 0.001: 0.0611, 0.0599 and 0.0676
+  at π/6 (designed 0.0670); 0.1335, 0.1263 and 0.1412 at π/4 (designed 0.1464). It is 9% under the design in the first
+  third, before decay has had much time (10 ns against T₁ = 270 ns), deepest in the middle and nearest in the last: not
+  a drift that grows through the turn.
+
+**The authors' account** (their text; not checked here). The pairs "are consistent with the theoretical prediction of
+⟨x⟩ = r cos γ and ⟨y⟩ = r sin γ with γ = −2S", and "r = 0.72 is an adjusted fitting parameter due to dissipation"; the
+phase is "estimated using arctan[⟨y⟩/⟨x⟩]", and from Fig. 1(e) "the linear relation, γ = −kS (k = 2.04 ± 0.02), is
+extracted, in good agreement with the theoretical prediction of γ = −2S". Of Fig. 2: "the polar angles of both qubit
+vectors vary weakly with time (around the given value of θ0)", and "Our experiment confirms that the |s↑(t)⟩ state
+follows the same direction of B_rot,0(t2) and takes a circular path along the latitude of π/2 − θ0 in the northern
+hemisphere". The solid angles integrated from the measured paths, 0.788 and 1.72, "are roughly close to their
+theoretical values of S = 2π(1 − cos θ0) in an ideal adiabatic scenario, also consistent with the measurement of the
+Berry phase in Fig. 1". No error is given for the tomography.
+
+**What run 2 says.** On the one experiment found whose loop is measured apart from the phase it leaves, the registered
+test does not kill the reading: at both tilts the phase per state per turn, over a full turn, is within 0.7 and 1.5
+combined errors of the measured loop's share (B5), and the phase against the designed solid angle passes B1 and B2. The
+pass is weak: the errors that decide it are half a tick of the figure's axis, two to five times the data's own scatter.
+On that scatter (reported, not counted) the phase sits 12–15% above the measured loop's share at both tilts (3.3 errors
+at π/4's point; 9 and 15 on the line through every pair) and nearer the designed share (5–8% over it at the two points,
+4–5% on the line). The measured loops are 6% and 9% inside the design (B4, killed): the state tomographed through the
+turn did not go round the designed cone, while the echo's phase lies nearer the designed share. The offset in the
+measured loop is there from the first third of the turn and is not a drift that grows with it, so decay during the turn,
+the one named way an amount reaches the measured direction, does not account for it as read; the paper gives no error
+for its tomography. So on this experiment the loop's leftover and the click share are not shown to be one number: the
+registered errors cannot part them, and the data's own scatter parts them by 12–15%, the phase following the designed
+loop more closely than the measured one. A test that could settle it needs a measured loop whose own errors are stated,
+or a phase read with errors near its scatter.
