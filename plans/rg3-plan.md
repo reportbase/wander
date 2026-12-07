@@ -55,3 +55,37 @@ and the comparisons. A curved 3D geometry (a Schwarzschild spatial slice in tetr
 ## Runs
 
 (below, as they come out; nothing above this line edited after the run)
+
+### Run 1 (7 December 2026; `python3 runs/rg3/rg3.py`, 0.1 s)
+
+Q4 printed False and Q2 reported 11 trigonometric calls, both by my code, not the geometry: with D = 1 my number type
+folds √1 into the rational part, so Q4's check read the wrong component; and Q2's count included the comparison's own
+mpmath calls (arccos and the angle for the check). Neither prediction is decided by run 1 in its letter: Q4 killed by my
+code, Q2's count void. Everything else as in run 1b.
+
+### Run 1b (the checks fixed: Q4 compares (|e|·det)² with e·e·36V²; Q2 counts calls inside the hinge only)
+
+Nothing killed.
+
+- **Q1, not killed.** Eight tetrahedra round the edge (four α, four β): the product is the positive rational 1 after
+  exactly four quarter turns. Zero trigonometric calls, zero roots.
+- **Q2, not killed.** Three of each: the product after three quarter turns with B = 0, the −i direction, deficit exactly
+  90°. 42 mixes against 2π − Σ arccos (50 digits): worst 2.1·10⁻⁵⁰; zero trigonometric calls in the hinges. Five α and
+  four β: four quarter turns past a full one, deficit −0.927 (an excess, as predicted).
+- **Q3, not killed.** (a) Each tetrahedron in its own random rational frame (Cayley rotations, rational translations):
+  every argument identical to the axis frame, quarter turns and B/A exactly. (b) The tilted edge (1, 1, 2), D = 6: every
+  factor an exact pair in Q(√6), the product the positive rational 7900913664000000 after four quarter turns; zero
+  trigonometric calls, zero numeric roots.
+- **Q4, not killed.** From squared lengths alone (Gram determinant = 36V²): every 36V² a rational square, so one square
+  class (D), and the lengths route equals the coordinate route exactly, factor by factor.
+- **Q5, not killed.** Five regular tetrahedra: each factor 1/4 + i·(1/2)√2, the product (11/512)√2 + i·241/1024 after
+  three quarter turns (in the plain chart X > 0, Y < 0, an argument just short of a full turn), deficit 0.128388220476 =
+  2π − 5·arccos(1/3) to 50 digits. The mixed case (one regular tetrahedron with rational-coordinate ones) not built.
+- **Q6, not killed** (an identity): every factor × k⁴ under lengths × k.
+
+What it shows: a 3D Regge edge's deficit, its sign and its branch are held exactly by one complex factor a tetrahedron,
+(e·e)(a·b) − (e·a)(e·b) + i·|e|·det(e, a, b), and a count of quarter turns. With rational coordinates the only irrational
+is the hinge edge's own length, √(e·e), shared by every tetrahedron round it, so the hinge is exact in Q(√(e·e)); from
+lengths alone each tetrahedron brings √(36V²), rational exactly when the tetrahedron has rational coordinates, a new
+square class otherwise (the regular tetrahedron's √2). π enters with the deficit as an angle and Regge's action
+Σ|e|·ε_e. Not tried: a curved 3D geometry (a Schwarzschild slice in tetrahedra), the mixed square-class case.
