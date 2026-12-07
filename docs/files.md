@@ -312,6 +312,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1544 (7 Dec; Tom: "Update the physics paper"): R1539–R1542 in *Reads and Writes in Physics* §2, "The read is the
+  heat map, and synchronous" (the whole map, not one value; per slope and per ratio; one frame, no order, state or
+  clock; synchronous in arrival, not in events, which is why the look points to where a moving mass was, §6.4;
+  operational, not what the world computes), and the head's "Since R1530" line. No new claim.
   R1543 (7 Dec; Tom: "Update the essays and demos"): R1540–R1542 (the read is the heat map, synchronous,
   combinational) in essays 12 §3, 14 §6, 16 §1 and 17 §2, notes on `cauchy-map.html` and `array-sweeps.html` and their
   `demos.html` cards; visible wording only, no new claim.
