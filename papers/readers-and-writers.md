@@ -21,7 +21,7 @@ not found in print, each from one search at snippet depth and so unconfirmed: wh
 ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS), and the orbit as a wrapped-Cauchy stage times the payload
 r/a (ORB). What is ours is the sorting: read, write and the DHV, what each form needs, and the demos and engines built on
 it. "Checked" means the calculation is right under its stated assumptions and the code reproduces
-it; whether those assumptions fit a physical system is a further claim, made case by case (*Reads and Writes in Physics* §13.3). Each idea has one home; other sections point to it. Open questions are in §12. The run-by-run record behind the accounts in §7
+it; whether those assumptions fit a physical system is a further claim, made case by case (*Reads and Writes in Physics* §4–§9, §11). Each idea has one home; other sections point to it. Open questions are in §12. The run-by-run record behind the accounts in §7
 and §9 is kept apart, word for word, in `papers/reads-and-writes-runs.md` (R1418): this paper holds the definitions,
 the accounts and the open questions, and a new run's record goes there, its account here. Withdrawn wording is taken
 out of the body; the record of what was withdrawn is in SPN. The propositions and
@@ -448,7 +448,7 @@ and returns (steps 2–4). No circle is drawn, no angle is used, and no V or uni
   this work: a probability, or a ratio of two amounts, is unmoved by scaling and is still not a direction. The second
   test tells a direction from a ratio of payloads. It tests a candidate once its standpoint and its turn have been
   named, as D2 names them before anything arrives; it does not find a read in a bare number, and where no standpoint
-  and turn can be named it cannot be run and nothing is concluded (*Reads and Writes in Physics* §13.3). The direction it keeps is the direction of
+  and turn can be named it cannot be run and nothing is concluded (*Reads and Writes in Physics* §11). The direction it keeps is the direction of
   arrival at the standpoint: light bent on the way, by a lens or by refraction, changes which source paints a
   direction and moves no direction, and where that source lies is a further inference, the DHV's. And the test
   sorts quantities, not causes: one cause can move both, as a boost moves where a star appears and the colour of what
@@ -1497,7 +1497,7 @@ real Möbius maps of the reading (changes of standpoint and of chart), is the la
 keeps it: an amount entering, an edge, a square, a sum of amounts, breaks it. So the Cauchy here is not a law of what is
 measured; it is the law of the uniform turn, the heat over the read's directions. A Cauchy met elsewhere, a resonance's
 line, a ratio of two normal amounts, a stable sum, may have another origin; whether a turn lies behind it is a question
-to ask of each case (*Reads and Writes in Physics* §13.3). **Reading.**
+to ask of each case (*Reads and Writes in Physics* §4–§9). **Reading.**
 
 **The Cauchy's routes.** Every Cauchy is one measure: the Poisson kernel of the upper half-plane seen from a point
 z = m + iγ, p(x) = (1/π)·Im 1/(x − z), the harmonic measure of a line seen from a point off it. The circle and the point
@@ -2109,7 +2109,7 @@ one vantage").
 **Light, a pull, and the stage: moved** (R1531). The inverse square as one share and its exchange, the same share in
 collisions, loads, Fresnel and Brewster, and the whole account of gravity on the stage (its four homes, the take–write
 cycle, the two densities, the curve, the joins with no π, the measured ground) were physics, and are now in *Reads and
-Writes in Physics* §13.1 and §13.2, word for word. What the read keeps from them: the Cauchy is the stage, laid by
+Writes in Physics* §6.1 and §6.5 (light) and §6.4 (gravity), folded into those sections (R1532). What the read keeps from them: the Cauchy is the stage, laid by
 anything even over directions from a point; a pull is a take, not a look; its height in space is the inverse square;
 and its amount is paint the read meets, never part of the read.
 
@@ -2743,7 +2743,7 @@ first holds at every direction, so one read has it, in squares; the other three 
 does. They are also one chain: divide the DHV's circle by the thumb, 1 + s² = 1/h²; its reciprocal is the heat; the
 heat gathered to the horizon is (1/2i)·ln w with w reaching −1, the arc Ω; closed by 1/Ω it is 1. And squares are the
 read's where roots are the DHV's: w = (h + iv)² = (h² − v²) + 2i·hv is rational in s and h + iv is not, the doubling
-and the halving of §1; h² − v² and 2hv are the double slit's predictability and visibility (*Reads and Writes in Physics* §13.3), |w| = 1 their bound met.
+and the halving of §1; h² − v² and 2hv are the double slit's predictability and visibility (*Reads and Writes in Physics* §8.2), |w| = 1 their bound met.
 
 **Facing V and facing away from V.** The facing is neither walking nor reading: does one face V, or face away from V
 (Tom, R1032)? Facing V is the near reading s = v/h, V in terms of H; facing away from V is the far reading 1/s = h/v,
@@ -3618,16 +3618,16 @@ and the tower is 15 metres tall and 60 away: the one amount. **Checked** (`runs/
 **The Cauchy is repeatedly misunderstood.** Each case below and each test that put the Cauchy to data found the same
 thing: the law is read as a law of amounts, a heavy-tailed distribution of some quantity whose missing mean is a
 pathology, when it is the law of directions a turn lays, the amount carried by something else. The cases: LIGO's heavy
-tail was a t and one transient, the Cauchy in the direction [H1 : L1] (physics paper §13.3); canonical correlation's "shared variance"
+tail was a t and one transient, the Cauchy in the direction [H1 : L1] (physics paper §9); canonical correlation's "shared variance"
 is the square of a cosine of an angle between two planes of data (CCA); Fieller's "exclusive" interval for a ratio is an
 arc of directions through the slope chart's infinity (FLR); the half-space's Poisson kernel is held as part of gravity's
 formula, where it is the stage, the same for a look, and gravity's part the paint (GRV, FCL; §7); the wrapped Cauchy sits
 in Kepler's dE/dν, set by the eccentricity alone, unread as a stage beside the payload r/a (ORB; `papers/reads-and-writes-runs.md` §1, item 8); and the same
 reading misled our own earlier work, the turn's 2/π taken as the payload's (CAH). The classical numbers are right in every
-case; what is misunderstood is what the law is. The one case where no turn could be named (seed dispersal, physics paper §13.3) bounds
+case; what is misunderstood is what the law is. The one case where no turn could be named (seed dispersal, physics paper §11) bounds
 the claim, not the finding. Tested since on 30 cases not looked at before (CMU, predictions
 first, a blind classifier): 17 were a turn or a pole off the line (15 resonances and line shapes, read as a phase
-turning and fading, R362, since checked on measured lines: "A resonance's width", physics paper §13.3), 4 stable sums, 1 a mixture of amounts, and 7 the Cauchy chosen by a designer for its tail
+turning and fading, R362, since checked on measured lines: "A resonance's width", physics paper §4.4), 4 stable sums, 1 a mixture of amounts, and 7 the Cauchy chosen by a designer for its tail
 (sketches, hashing, annealing, proposals), where nothing produces it and the finding does not apply; in none of the 30
 did the standard account name the angle or phase the law belongs to. This is an assessment in an internal working document, stated as plainly as the evidence
 allows, and is to be modified as the evidence changes (Tom, 25 November: "This is an internal document so we didn't
@@ -3635,7 +3635,8 @@ need to be careful, just accurate, our assessments can can be modified later.").
 
 **The cases in data: moved** (R1531). LIGO, the quasar dipole, one photon at a time, Born's weight and a Bell test,
 Berry's phase, a resonance's width, Faraday rotation, an orbit's clock, and the seed dispersal where it failed are now in
-*Reads and Writes in Physics* §13.3, word for word.
+*Reads and Writes in Physics*: LIGO §9, the dipole §5.2, the photons §8.2, Born and Bell §8.4, Berry §8.5, the
+resonance §4.4, the orbit §4.5, Faraday §8.6, the seeds §11 (R1532).
 
 ## 12. Open questions
 
