@@ -365,3 +365,96 @@ for its tomography. So on this experiment the loop's leftover and the click shar
 registered errors cannot part them, and the data's own scatter parts them by 12–15%, the phase following the designed
 loop more closely than the measured one. A test that could settle it needs a measured loop whose own errors are stated,
 or a phase read with errors near its scatter.
+
+### Run 3 plan: a loop set by a rotation stage (7 December 2026; written before any figure of run 3 was opened)
+
+**Why.** Run 2's last line: "A test that could settle it needs a measured loop whose own errors are stated, or a phase
+read with errors near its scatter." Asked "whats next", Claude offered the Pancharatnam–Berry phase of light, whose loop
+on the polarization sphere is set by the angles of wave plates, and Tom said "go". On such a loop the geometry is a
+stage's angle, read apart from the phase, and the phase is a fringe's shift.
+
+**Sources (found 7 Dec; text read, no figure opened).**
+- **Ericsson, Achilles, Barreiro, Branning, Peters and Kwiat 2005** (single photons from down-conversion, and a laser;
+  *Physical Review Letters* 94, 050401; arXiv:quant-ph/0412216v1, source sha256
+  `2e1186f69785f28c80053e60de2e47705946e07ce826702913dae56804896ff1`). A Mach–Zehnder interferometer with two half-wave
+  plates in one arm, the first at θ₁ on a motorized stage that sets it "to within 0.01°", the second fixed at θ₂ = 0
+  (the paper's footnote). A circular polarization goes from R to L and back along two great circles, a lune enclosing
+  Ω = 4θ₁, and R and L take opposite phases of Ω/2. The plates meet circular states square to their axes, and the paper
+  calls the evolution parallel transport, so no dynamical phase enters. The input is a mixture of R and L of purity r,
+  made by decohering quartz or by tracing out one photon of an entangled pair; r is measured from the H and V counts
+  before the last quarter-wave plate. The phase γ and the visibility v are fitted to fringes scanned by a piezo, each
+  setting against a reference taken before and after it. Fig. 3 has γ and v against θ₁ for each method ((a), (b) the
+  quartz; (c), (d) the entangled pairs; (e), (f) the laser), with bars from the fits, which the text says agree with the
+  standard error of four repeats, and theory curves from the measured r with bands for its uncertainty. The text names
+  r = 0.81 (quartz) and r = 0.04, 0.38 and 0.57 (entangled; the 0.04 series displayed flipped in sign), and the
+  visibilities at θ₁ = 0 that scale the curves (95% for (b), 98% for (d), 93% for the laser).
+- **Set aside.** Ortíz et al. 2014 (seven plates, single photons; arXiv:1510.03802v1, sha256
+  `762bed3a02cb1692d65de4cd522c1bdb31639686f849fd4d3da97365fde32a0d`): the loops are circles about a set axis, run as
+  open arcs (40° to 320°, no full turn), and the phase is computed from a fringe's extremes through the theory's own
+  formula (their Eqs. 10a, 10b), so it is not measured apart from the loop; by the authors' account the loops as run
+  were off the set ones by up to 7°. Loredo et al. 2009 (arXiv:1510.03799v1, sha256
+  `4e7ea2ad22857f264debdc95f05051568f7b486a3248001f3313ba062ec96c0a`): the total phase of open paths through the plates,
+  its dynamical part not removed. Ferrer-Garcia et al. 2023 (arXiv:2211.08519v1, sha256
+  `d1f8ee3a7b014a8dc787f0ec219b0135c52a70de44c42f3a579b35bc23cf9512`): a sequence of weak, postselected measurements
+  along directions on a cone, its subject a topological transition with the measurement's strength; no state is carried
+  round the loop. Found and not read: Kanseri and Gupta 2020 (arXiv:2007.08114), Kobayashi et al. 2011
+  (arXiv:0907.2289), Martin et al. 2012 (arXiv:1110.0416), and neutron polarimetry (Hasegawa et al. 2002, Klepp et al.
+  2005).
+
+**What the reading says here.** The lune's share of the sphere is σ = Ω/4π = θ₁/π, and each circular state's phase over
+a full turn is ±σ: the share, as in runs 1 and 2, on a loop set by a stage's angle. A mixture with click shares P₊ and
+P₋ along the R–L axis (P₊ + P₋ = 1, P₊ − P₋ = r) gives a fringe holding both states' phase factors, each weighted by its
+share (Sjöqvist et al. 2000): its in-phase part is the shares' sum times the pure loop's in-phase part, its quadrature
+their difference times the pure loop's quadrature. In slopes, the fringe's slope is r times the pure loop's slope T, and
+its visibility over v₀ (its value at θ₁ = 0) is √((1 + r²T²)/(1 + T²)); the writer's forms are γ = −arctan(r tan 2θ₁)
+and v = v₀√(cos² 2θ₁ + r² sin² 2θ₁). At the hemisphere, θ₁ = 45° and σ = 1/4, T has no end: the phase is a quarter turn
+for every r, and the visibility over v₀ is r, the shares' difference alone. So the reading's first part, the sum and the
+difference of a measurement's two outcomes (identities, not testable as such), shows in data through the fringe: the sum
+alone where the loop is empty, the difference alone at the hemisphere. The physics is Sjöqvist et al.'s, and the authors
+test it; what is new is only the reading.
+
+**Rules fixed before any figure is opened.**
+- **Counted.** Every series of Fig. 3 whose r the text or the figure states: the phases in (a), (c) and (e) and the
+  visibilities in (b), (d) and (f). A series with no stated r is reported, not counted. The insets (the paper's "typical
+  data") are not read.
+- **The loop.** σ = θ₁/π, θ₁ from the figure's own axis. No fitted parameter enters.
+- **The prediction.** The formula above, with r as stated and v₀ as the caption states. Its sign for each series is
+  taken from the theory curve the figure draws for it, read before any point is compared (the paper displays one series
+  flipped). Its error, where the figure draws a band for r's uncertainty, is half the band's width at that θ₁; where no
+  band can be read, none, and that said. The authors' curves are read back as a check of the axes and of r.
+- **The phase.** As plotted, relative to θ₁ = 0 by the paper's references before and after. A measured phase is taken on
+  the turn nearest its prediction (the difference in (−π, π]) for the χ² and for the line.
+- **Errors.** The figure's bars, combined in quadrature with the prediction's; a point drawn without a bar takes half
+  the smallest tick (HOL's rule).
+- **Reading the figure.** As runs 1 and 2 where the file is a vector drawing; otherwise HOL run 2's raster method. The
+  files and their hashes recorded.
+
+**Predictions.**
+- **B6 (the share on a loop set by a stage, at every purity).** Over every counted phase point, χ² of
+  (γ − predicted)/σ_c has p > 0.001, and one straight line of measured against predicted through them all has slope 1
+  and intercept 0 within 3 combined standard errors. Killed if either fails.
+- **B7 (both outcomes in one fringe).** Over every counted visibility point, χ² of (v − predicted)/σ_c has p > 0.001;
+  killed if not. And where a point is drawn within 0.5° of θ₁ = 45°, v/v₀ equals the measured r within 3 combined
+  errors: the shares' difference met twice, once in H and V counts and once as the fringe's visibility at the
+  hemisphere. Killed if it fails; untested, said plainly, if no point is drawn there.
+- **B4 and B5 untested.** The loop is a lune, not a cone: its share is linear in the stage's angle, and v², Born's block
+  weight at a tilt, has no part in it.
+
+Said beforehand: the text's own numbers. Against the same theory with the measured r, the authors give weighted reduced
+χ² of 0.98 and 1.14 for the phases (quartz, entangled pairs) and 1.36 and 0.94 for the visibilities, and say the r
+retrodicted from the fringes agrees with the r measured. So B6 and B7 are expected to pass on the photon series if the
+figure is read as drawn; the laser's series have no χ² in the text. A pass would repeat the authors' comparison under
+rules fixed beforehand and in the share's terms; it is not evidence beyond theirs. The plates' design wavelength is not
+stated: a plate not half-wave at 670 nm would bend the lune off its great circles, a way the loop as run could part from
+the loop as set (Ortíz et al. name the same for theirs).
+
+**Bridges named.** σ = θ₁/π is a stage's angle over a half turn and r a ratio of counts: unitless, geometric (R231). The
+phase is read through the piezo's calibration, a voltage turned into a path length (amounts), fitted from dynamical
+fringes, and its offset is removed by the references before and after each setting: the one named way an amount reaches
+the phase.
+
+What a pass would show: on an experiment whose loop is set by a stage to 0.01° and whose phase errors match its scatter
+(run 2 had neither), the phase each circular state takes is a full turn times the share the loop encloses, and a
+mixture's fringe holds the click shares' sum and difference at once, in its two quadratures. It would not test the
+cone's share (B4, B5), which stands where HOL and runs 1 and 2 left it. A kill would say the fringe is not the
+share-weighted pair as read here, and would be weighed against the authors' χ² before any reading is drawn.
