@@ -13,7 +13,7 @@ the corpus, Ω_m = 1/π (§12.2), is a registered prediction whose derivation is
 (§5.4; R1533, R1534); the Bell correlation's shape on hand-turned scans (§8.4; R1535); the read as the
 heat map, synchronous and combinational (§2; R1539–R1542); real against complex amplitudes (§8.1; R1548); a weak-value
 test that failed (§11; R1549); arctan replaced by slopes in quantum mechanics (§8.1; R1552); entanglement as the heat per ratio
-(§8.4; R1555–R1557); heat and paint in quantum mechanics, only ρ met (§8.1, §8.4; R1558).*
+(§8.4; R1555–R1557); heat and paint in quantum mechanics, only ρ met (§8.1, §8.4; R1558, R1559).*
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
@@ -1348,8 +1348,8 @@ the Born weights are uniform. Only the corner, the median at |ζ| = 1, is kept b
 are one mixed state, ρ = I/2, unpolarized light, and no measurement on single copies tells them apart (Hughston, Jozsa
 and Wootters 1993). That is the Cauchy paint over directions: every analyser setting passes half, the heat's own average
 by the exchange s ↔ 1/s, so the paint is the same in every slot and the frame is the heat's layout alone. Over
-frequency, a decaying state's line is a Cauchy paint that is met and measured (§4.3). [exact; R4 killed by my
-standard-error measure, post hoc KS clean]
+frequency, a decaying state's line is a Cauchy that is met and measured: the heat of the source's own phase turn (§4.3),
+arriving as paint. [exact; R4 killed by my standard-error measure, post hoc KS clean]
 
 **Arctan replaced** (QSL, R1552). Every place quantum mechanics turns a ratio of amplitudes into an angle by arctan holds
 in slopes and half-slopes with a count of quarter turns, as the Regge hinges do (§5.4). A state is its ratio ζ, not its

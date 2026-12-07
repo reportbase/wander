@@ -454,10 +454,17 @@ apart, while the telescope reads the hole itself.
 **In physics.** *Reads and Writes in Physics* (`../reads-and-writes-physics.md`) adds cases where the split was made
 long ago without its name. A spectral line's Lorentzian is the heat of a phase's turn: the Cauchy in frequency from a
 standpoint whose height is the fading rate. Its width and the excited state's lifetime are that one height read two
-ways, and for the sodium D2 line, measured independently by spectroscopy and by decay in flight, their product is 1.0010
-± 0.0025. Berry's geometric phase belongs to the directions visited (half their solid angle), the dynamical phase is an
-amount. And the test that can fail has failed once, in the open: wind-dispersed seeds have fat tails but not the turn's
-shape, a mixture of amounts (§4.3, §8.4, §11).
+ways, and for the sodium D2 line, measured independently by spectroscopy and by decay in flight, their product is
+1.0010 ± 0.0025. Berry's geometric phase belongs to the directions visited (half their solid angle), the dynamical phase
+is an amount. Quantum mechanics makes the split with its density matrix. Born's weight over the slope between the
+analyser and the state is the heat, the same law whatever arrives, and the state that arrives is the paint, met only as
+its density matrix, each click a write. Change a source of one pure state, or turn it, and the law's shape over the
+analyser's turn stays, while where it peaks and how many clicks come move, as the second test sorts them. A source that
+spreads its states evenly, by real-valued amplitudes or by complex ones, sends one paint either way, unpolarized light,
+which every analyser setting passes half of: the same paint in every slot, so the frame is the heat's layout alone. How
+the source spread them is its own build, and no read on single copies meets it. And the test that can fail has failed
+once, in the open: wind-dispersed seeds have fat tails but not the turn's shape, a mixture of amounts (§4.3, §8.1, §8.4,
+§11).
 
 ---
 
