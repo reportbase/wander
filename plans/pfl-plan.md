@@ -94,3 +94,53 @@ identity.
 ## Runs
 
 (below this line, written after the run)
+
+### Run 1 (7 December 2026; `runs/pfl/pfl.py`, output `runs/pfl/pfl-run1.txt`; 22 seconds): nothing killed
+
+- **P1 not killed.** For n = 1 … 5 the ratios of real amplitudes have joint density c_n·h^(n+1), symbolically. The
+  hemisphere's area element in the screen's coordinates is h^(n+1): the Gram determinant is rational and equals
+  h^(2n+2) exactly at 20 rational points per n; 2/|S^n| = c_n; the total over the screen is half the sphere.
+- **P2 not killed.** For k = 1 … 4 the complex ratios have joint density (k!/π^k)·(1 + |ζ|²)^(−(k+1)) = f_{2k}·h^(2k+2),
+  symbolically. The total of h^(n+2) over the screen is the unit ball's volume for n = 1 … 8, so f_n is its reciprocal.
+  At k = 1 QRC's law and FCL S4's are one law, constant and all. Reported, not counted: 10⁶ cosine-weighted directions
+  against 10⁶ Haar qubits, two-sample KS 0.0011, medians 0.9995 and 1.0001.
+- **P3 not killed.** A state's Bloch height is (1 − s²)/(1 + s²) = h² − v². The sphere's area element in height and
+  azimuth is exactly dz·dφ (Archimedes). An even height gives s the density 2s·h⁴, the faced law's on the plane, and
+  the share within s is v².
+- **P4 not killed.** The plain law is the multivariate t with one degree of freedom, the faced law the one with two at
+  scale 1/√2, constants exact, n = 1 … 6. Integrating out one direction keeps each family (n = 2 … 6). The faced law's
+  one coordinate, computed from the n-dimensional law at every n ≤ 6, holds half within 1/√3 to 30 digits. Reported,
+  not counted: |Re ζ| of the sampled qubits has median 0.5772 (1/√3 = 0.5774).
+- **P5 not killed.** h² totals π over the line. Over the plane within R it totals π·ln(1 + R²), with no finite whole.
+  Of the twelve laws only the plain line has the weight's form.
+- **P6 not killed.** The exchange holds to 10⁻⁴⁰ in the plain line and the faced plane, and fails by 0.29 to 0.90 in
+  the other ten. Medians, n = 1 … 6: plain 1, √3, 2.2644, 2.7002, 3.0771, 3.4136 (ISD's D = 4 and 5 agree); faced
+  1/√3, 1, 1.3048, 1.5538, 1.7691, 1.9615, each 1/√(2^(2/n) − 1) and each share within s vⁿ, to 10⁻⁴⁰. Three outcomes:
+  real √3, complex 1/√(√2 − 1) = 1.5538.
+- **P7 not killed.** A point mass's vertical pull over a plane is (GM/d²)·h³, total 2πGM. A line of mass, Newton's law
+  integrated along it, gives (2Gλ/d)·h². A disc through a face on its axis takes 1/(1 + (d/a)²), ISX's. FCL S4 is the
+  faced law at n = 2.
+
+## Reading the run
+
+The reading holds as tested (Claude's, not ruled).
+- **On a line there is one law.** A look's heat per slope, a line mass's pull, Born's weight and an even rebit are h²,
+  the plain line. Only there is the weight a density's form (P5): R1557's "heat at one slope" is Born's weight on
+  the line.
+- **On a plane there are two.** Counted plainly, h³: the 2D Cauchy, half at √3, no exchange. It holds a look's heat on a
+  screen, one mass's pull over a plane, and real states with three outcomes. Through a face, h⁴: Born's weight squared,
+  half at the corner, the exchange exact. It holds light through a face on a disc's axis (ISX), a pull through a face
+  (FCL S4, that run's construct), and complex qubit states. Each play has both, so the stage on a plane is a pair, the
+  same pair for all three.
+- **The phase does what a face does.** A complex amplitude's second direction moves a measurement's even spread from
+  the plain law to the faced, as a face's cosine moves a look's or a pull's. In Student's terms the two laws are t with
+  one and two degrees of freedom; for amplitudes the degrees of freedom count the home amplitude's real parts. For one
+  qubit the half-slope says it in the corpus's terms: an even Bloch sphere is an even height (Archimedes), and an even
+  height is the faced share v² (Nusselt).
+- **The exchange and the corner live where two outcomes are.** Of the twelve laws only the plain line and the faced
+  plane keep s ↔ 1/s and the half at the corner, and those are where a two-outcome measurement's even spread falls,
+  real and complex. With three outcomes it keeps neither (median √3 real, 1.5538 complex).
+
+Checked: the identities and their constants, exactly; the sampled numbers are illustration. A reading: "the same pair
+for all three plays" and "the phase does what a face does". Not searched for: a source naming QRC's law and S4's as
+one. The pieces are classical (the multivariate t, Fubini–Study, Archimedes, Nusselt).

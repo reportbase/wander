@@ -1,0 +1,58 @@
+P1  real amplitudes with n + 1 outcomes against the plain law on n directions
+  n=1: ratios' law = c_n h^(n+1) True; Gram det = h^(2n+2) at 20 rational points True; c_n = 2/|S^n| True; hemisphere total True
+  n=2: ratios' law = c_n h^(n+1) True; Gram det = h^(2n+2) at 20 rational points True; c_n = 2/|S^n| True; hemisphere total True
+  n=3: ratios' law = c_n h^(n+1) True; Gram det = h^(2n+2) at 20 rational points True; c_n = 2/|S^n| True; hemisphere total True
+  n=4: ratios' law = c_n h^(n+1) True; Gram det = h^(2n+2) at 20 rational points True; c_n = 2/|S^n| True; hemisphere total True
+  n=5: ratios' law = c_n h^(n+1) True; Gram det = h^(2n+2) at 20 rational points True; c_n = 2/|S^n| True; hemisphere total True
+P2  complex amplitudes with k + 1 outcomes against the faced law on 2k directions
+  k=1: ratios' law = (k!/pi^k)(1 + |zeta|^2)^-(k+1) True; = f_2k h^(2k+2) True
+  k=2: ratios' law = (k!/pi^k)(1 + |zeta|^2)^-(k+1) True; = f_2k h^(2k+2) True
+  k=3: ratios' law = (k!/pi^k)(1 + |zeta|^2)^-(k+1) True; = f_2k h^(2k+2) True
+  k=4: ratios' law = (k!/pi^k)(1 + |zeta|^2)^-(k+1) True; = f_2k h^(2k+2) True
+  n=1: total of h^(n+2) over the screen = pi^(n/2)/Gamma(n/2+1) (so f_n = 1/that) True
+  n=2: total of h^(n+2) over the screen = pi^(n/2)/Gamma(n/2+1) (so f_n = 1/that) True
+  n=3: total of h^(n+2) over the screen = pi^(n/2)/Gamma(n/2+1) (so f_n = 1/that) True
+  n=4: total of h^(n+2) over the screen = pi^(n/2)/Gamma(n/2+1) (so f_n = 1/that) True
+  n=5: total of h^(n+2) over the screen = pi^(n/2)/Gamma(n/2+1) (so f_n = 1/that) True
+  n=6: total of h^(n+2) over the screen = pi^(n/2)/Gamma(n/2+1) (so f_n = 1/that) True
+  n=7: total of h^(n+2) over the screen = pi^(n/2)/Gamma(n/2+1) (so f_n = 1/that) True
+  n=8: total of h^(n+2) over the screen = pi^(n/2)/Gamma(n/2+1) (so f_n = 1/that) True
+  k=1: QRC's 1/(pi(1+|zeta|^2)^2) and FCL S4's 1/(pi(1+r^2)^2): True
+P3  the half-slope: an even Bloch sphere is the faced plane
+  Bloch height (1-s^2)/(1+s^2) = h^2 - v^2 True; Archimedes, area element dz dphi True; density of s from an even height = 2 s h^4 True; share within s = v^2 True
+P4  Student's t: plain with one degree of freedom, faced with two; marginals
+  n=1: plain = t_1 True; faced = t_2 at scale 1/sqrt2 True; plain marginal plain True; faced marginal faced True; faced one coordinate, share within 1/sqrt3 = 0.5 True
+  n=2: plain = t_1 True; faced = t_2 at scale 1/sqrt2 True; plain marginal plain True; faced marginal faced True; faced one coordinate, share within 1/sqrt3 = 0.5 True
+  n=3: plain = t_1 True; faced = t_2 at scale 1/sqrt2 True; plain marginal plain True; faced marginal faced True; faced one coordinate, share within 1/sqrt3 = 0.5 True
+  n=4: plain = t_1 True; faced = t_2 at scale 1/sqrt2 True; plain marginal plain True; faced marginal faced True; faced one coordinate, share within 1/sqrt3 = 0.5 True
+  n=5: plain = t_1 True; faced = t_2 at scale 1/sqrt2 True; plain marginal plain True; faced marginal faced True; faced one coordinate, share within 1/sqrt3 = 0.5 True
+  n=6: plain = t_1 True; faced = t_2 at scale 1/sqrt2 True; plain marginal plain True; faced marginal faced True; faced one coordinate, share within 1/sqrt3 = 0.5 True
+P5  Born's weight h^2 as a density
+  over the line: pi True; over the plane within R: pi*log(R**2 + 1) True, no finite whole: oo; laws with the weight's form h^2: [('plain', 1)]
+P6  where the exchange lives (shares within s and within 1/s; 20 rational s)
+  plain n=1: max |share(s) + share(1/s) - 1| = 2.3e-41; median 1.0
+  plain n=2: max |share(s) + share(1/s) - 1| = 0.414; median 1.73205080757
+  plain n=3: max |share(s) + share(1/s) - 1| = 0.637; median 2.26443741589
+  plain n=4: max |share(s) + share(1/s) - 1| = 0.768; median 2.70015913779
+  plain n=5: max |share(s) + share(1/s) - 1| = 0.849; median 3.07707232706
+  plain n=6: max |share(s) + share(1/s) - 1| = 0.9; median 3.41364610531
+  faced n=1: max |share(s) + share(1/s) - 1| = 0.414; median 0.57735026919; share - v^n 1.15e-41; median - 1/sqrt(2^(2/n) - 1) -4.42e-42
+  faced n=2: max |share(s) + share(1/s) - 1| = 0.0; median 1.0; share - v^n 1.43e-42; median - 1/sqrt(2^(2/n) - 1) 0.0
+  faced n=3: max |share(s) + share(1/s) - 1| = 0.293; median 1.3047660265; share - v^n 1.15e-41; median - 1/sqrt(2^(2/n) - 1) 8.63e-42
+  faced n=4: max |share(s) + share(1/s) - 1| = 0.5; median 1.55377397403; share - v^n 1.15e-41; median - 1/sqrt(2^(2/n) - 1) -1.91e-41
+  faced n=5: max |share(s) + share(1/s) - 1| = 0.646; median 1.76912773991; share - v^n 1.15e-41; median - 1/sqrt(2^(2/n) - 1) 3.07e-41
+  faced n=6: max |share(s) + share(1/s) - 1| = 0.75; median 1.9614591767; share - v^n 2.3e-41; median - 1/sqrt(2^(2/n) - 1) -3.32e-41
+  laws keeping the exchange: [('plain', 1), ('faced', 2)]
+  three outcomes: real (plain n=2) median 1.73205080756888 (sqrt3 1.73205080756888); complex (faced n=4) median 1.55377397403004 (1/sqrt(sqrt2 - 1) 1.55377397403004)
+P7  the other plays' members
+  point mass over a plane (GM/d^2) h^3 True, total 2 pi GM True; line mass True, (2 G lam/d) h^2 True; disc through a face = 1/(1 + (d/a)^2) True; FCL S4 is the faced law at n = 2 (P2's constant) True
+Reported, not counted: sampled cross-check (10^6 each, seeded)
+  faced directions vs Haar qubits, two-sample KS on s: 0.00107; medians 0.9995 1.0001; median |Re zeta| 0.5772 (1/sqrt3 = 0.5774)
+
+P1: not killed
+P2: not killed
+P3: not killed
+P4: not killed
+P5: not killed
+P6: not killed
+P7: not killed
