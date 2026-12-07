@@ -8,9 +8,19 @@ assistance (Claude).*
 
 **How this paper is kept.** It is a working paper, the source of truth that AI sessions iterate on, not a text for
 publication. So it is written as a specification. The definitions come first and are numbered (D1–D7); every later
-section is checked against them. Claims are marked: **classical** (standard mathematics or physics), **checked** (exact
-arithmetic or a measurement made here, listed under Code and data), or **reading** (ours: a way of dividing what is
-known, not a result). "Checked" means the calculation is right under its stated assumptions and the code reproduces
+section is checked against them. **The mathematics and physics are classical throughout unless marked otherwise**, and
+"classical" is not repeated passage by passage (R1530); sources are named where they help. Two marks remain: **checked**
+(exact arithmetic or a measurement made here, listed under Code and data) and **reading** (ours: a way of dividing what is
+known, not a result). Where a result was searched for and **not found in print**, it says so, since those are the
+informative cases.
+
+**What is new, and what is not.** No new physics is claimed; the one new physical claim in the corpus, Ω_m = 1/π (D6), is
+a registered prediction whose derivation is not accepted. The mathematics is classical, with a handful of small results
+not found in print, each from one search at snippet depth and so unconfirmed: where a row of masses parts from its smear
+(K ≈ 4.807·N, ACT), which flat sources pair near with far (the law of ln ρ symmetric about ln c, PRX), the linear term
+ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS), and the orbit as a wrapped-Cauchy stage times the payload
+r/a (ORB). What is ours is the sorting: read, write and the DHV, what each form needs, and the demos and engines built on
+it. "Checked" means the calculation is right under its stated assumptions and the code reproduces
 it; whether those assumptions fit a physical system is a further claim, made case by case (§11). Each idea has one home; other sections point to it. Open questions are in §12. The run-by-run record behind the accounts in §7
 and §9 is kept apart, word for word, in `papers/reads-and-writes-runs.md` (R1418): this paper holds the definitions,
 the accounts and the open questions, and a new run's record goes there, its account here. Withdrawn wording is taken
@@ -432,7 +442,7 @@ and returns (steps 2–4). No circle is drawn, no angle is used, and no V or uni
   in another unit is tested by that unit's scaling: a frequency in hertz moves when every time is scaled, and its ratio
   to a rest frequency does not. Nothing here makes times follow lengths; a test that scales both says so. This is the old line of dimensional
   analysis between the scale-variant and the scale-invariant (Bridgman 1922; Buckingham 1914), a sorting by invariance
-  under the scaling group, as Klein (1872) sorts geometries by their groups. **Classical**; the names are ours.
+  under the scaling group, as Klein (1872) sorts geometries by their groups. The names are a **reading**.
 - **D6. The second test.** Change what arrives, keeping the standpoint and the turn: repaint the world, move the light,
   replace a wall by a row of trees. The directions and their heat stay; the paint changes. The first test does not do
   this work: a probability, or a ratio of two amounts, is unmoved by scaling and is still not a direction. The second
@@ -785,8 +795,7 @@ The two points of §9 ("The two points: Ω and 1/Ω") picture the split (R1113):
 of pointing, 1/(1 + s²), is a derivative given in fractions; the trace's whole walk, Ω, is the integral, where the
 arctangent leaves them; so the pivot (1/Ω) is the derivative and the trace (Ω) the integral, the turn joining them the
 fundamental theorem. Read the other way, the picked point turned steadily is the Riccati equation ds/dw = 1 + s², its steps of
-pointing exact by tangent addition, its walk the clock. One turn, one parameter: s′ = t + s² has none. **Classical**
-(d arctan s/ds = 1/(1 + s²); tan solves s′ = 1 + s²); the placing at the two points **a reading**.
+pointing exact by tangent addition, its walk the clock. One turn, one parameter: s′ = t + s² has none. Sources: d arctan s/ds = 1/(1 + s²); tan solves s′ = 1 + s²; the placing at the two points **a reading**.
 In each, the steps are the read's and the clock is the completion. **Exact** (the three runs, nothing killed in their
 final runs); the sorting **a reading**. What it shows is that the single hemispherical vantage stands beside the dual
 hemispherical vantage across calculus (R1104, R1442: partners, not competitors): the same results, exactly, in fractions with no limit and no N, where the
@@ -840,8 +849,7 @@ e^(itx), the phasor e^(izt) of §5). The Cauchy is that averaging's kernel, the 
 Cauchy from height a after the Cauchy from height b the Cauchy from a + b; heights add as lengths, so n readings averaged
 divide the summed height by n and land where they began, where the heat kernel's widths add as squares. Laplace's
 equation is the calculus that needs no N: its mean value is exact, no count of strips and no limit, and it is the one
-place calculus builds in a read's own act, a value given as the average over a standpoint's directions. **Classical**
-(Cauchy's integral formula, Poisson, the stable laws); that harmonic functions are calculus's form of the stage being the
+place calculus builds in a read's own act, a value given as the average over a standpoint's directions. Sources: Cauchy's integral formula, Poisson, the stable laws; that harmonic functions are calculus's form of the stage being the
 same everywhere (R1107) is **a reading** (Tom, R1108). It is the cull again (§5, "K and N"): a law that N readings averaged leave unchanged holds
 no trace of N, the cull's K at every N seen from the statistics' side (R1109).
 
@@ -940,7 +948,7 @@ not cancel is a set of pure numbers, about two dozen in present physics: the fin
 proton's mass over the electron's, and the like. They are unmoved by any scaling, yet no law yet gives them; each is a
 level that does not collapse, a table entry carried in, as a thread's pitch is. The same leftovers are why the world does
 not scale as the engine does: atoms keep their size, so a table four times larger is not the same game. So the
-collapse holds down to those numbers and stops there. **Classical**; that the leftover constants are where the tower
+collapse holds down to those numbers and stops there. That the leftover constants are where the tower
 stops is a **reading**, and it says how laws can be written, not what the world does.
 
 Written with angles, the same tower is there but out of sight. A chain of ratios cancels its middles as a product
@@ -1223,8 +1231,7 @@ can be carried onto the DHV.
 they agree; a conflict needs something written where something else reads. In computing this is the condition for
 running operations together without a race (Bernstein 1966). Here it holds by construction: nothing writes to the
 geometry, and a change to the paint moves no direction and no heat (D6). A system whose addresses move with their
-contents (an array that reallocates, a table that rehashes) has to rebuild that separation by hand. **Classical**
-(Bernstein's conditions); the application is a design argument, not a proof.
+contents (an array that reallocates, a table that rehashes) has to rebuild that separation by hand. Sources: Bernstein's conditions; the application is a design argument, not a proof.
 
 **Words used throughout.** These carry over from the rulings and hold in every section.
 - When H comes up, name the thumb.
@@ -1270,7 +1277,7 @@ ln(H/metre), and scaling adds ln k to the last term only. So:
 
 Anyone who has pinched and twisted a map on a phone has done both slides: the phone takes the line between the fingers
 after over the same line before, k·e^(iα); the real part of its logarithm is the pinch, the imaginary part the twist.
-**Classical**; the reading of the parts is ours.
+**Reading.**
 
 **Each axis has a zero, and the two are not alike.** Up, the zero is home, s = 0 (the DHV's θ = 0), where the direction lies along h.
 Across, the zero is the thumb, d = H. Both are the read's: home is where it faces, the thumb what it holds out. The
@@ -1282,7 +1289,7 @@ the open axis to read it against, until a unit is carried in.
 **The two corners are the plane's two mirrors.** The horizontal line s = 1 (the DHV's θ = 45°) is fixed by the reading's reciprocal,
 s ↦ 1/s; the upright line d = H by the distance's, d ↦ H²/d. Turning moves the first, choosing the thumb moves the
 second, along different axes. On the DHV's plane every straight line of the world is one curve moved,
-u = ln(p/H) − ln cos(θ − φ₀), half a turn wide, and a logarithmic spiral is a straight line. **Classical.**
+u = ln(p/H) − ln cos(θ − φ₀), half a turn wide, and a logarithmic spiral is a straight line.
 
 **The thumb's lay is itself a turn.** The overlay's lay of distance (§5), the share g of the heat 1/(1 + x²) lying below x = d/H (the DHV's formula for it
 is (1/Ω)·arctan(d/H)), is on the plane
@@ -1305,7 +1312,7 @@ back, a period forced; e is the base that lets one unit serve both axes, so that
 at a rate of one, a convention (counting in thumbs serves as well). Both numbers are the DHV's; a read meets the
 closing and the openness and states neither. They meet at e^(iπ) = −1, where the square (h + iv)² = e^(2iθ) sends the
 far end of the sweep, the horizon a read holds as the finite pair [0 : 1]. Through that meeting Lindemann proved π (and so Ω)
-transcendental (1882). **Classical**; the assignment to direction and distance is a reading.
+transcendental (1882). The assignment to direction and distance is a **reading**.
 
 **The paper in one equation.** Write the sphere's equation, three lengths about a centre: x² + y² + z² = r². Kept as
 written it is the DHV's: lengths held, a radius, a closed surface, every sign; scale the world and every term moves
@@ -1320,7 +1327,7 @@ sphere has a shape, a size and a boundary that closes; dividing by the thumb tak
 along the rim, the look's horizon, and what is left is heat thinning outward with a tail that never completes. In the plane
 Euler's formula says the same: the DHV's point x + iy = r·e^(iθ), divided by the thumb, is the reading
 1 + is = sec θ·e^(iθ); divided once more by its mirror, (1 + is)/(1 − is) = e^(2iθ), every length is gone and the horizon
-lands at −1. What the equation leaves out is the paint (D6). **Classical**; the reading is the paper's.
+lands at −1. What the equation leaves out is the paint (D6). **Reading.**
 
 The same equation shows what a denominator does. In the plane, x² + y² = r² can be taken in terms of three things. In
 terms of a unit it is the circle as a size: 9 + 16 = 25. In terms of the pair's own size r it is the circle as shares,
@@ -1411,7 +1418,7 @@ settling, by (1/Ω)·ln 10 for every tenfold further the readings run. Given the
 at, a straight wall, a row of trees, a curved hill, an empty sky. So the Cauchy is not the inside of a circle's alone:
 it takes a v and an h, and it works on a straight line too, the lighthouse's shore (Tom, R1034). The wall's shape only decides where each direction
 meets it. The constant 1/Ω and the quartiles' values are the DHV's arithmetic; a read has the order of its
-readings, the corner and the directions. **Classical.**
+readings, the corner and the directions.
 
 **The Cauchy, by the two points.** The same law needs nothing but the two points of §9's "The two points: Ω and 1/Ω"
 (Tom, R1112). Turn the picked point a quarter turn about the pivot: the trace walks, the pivot points at it, and the reading is the pointing's slope s.
@@ -1422,7 +1429,7 @@ the Cauchy's coefficient is the pivot, its total the trace, and it totals 1 beca
 corner is the trace halfway along its walk, Ω/2 each side, which is why it is the median; the horizon is the trace
 arriving along v while the pointing's slope runs on without end, the walk finite and the pointing not, which is why
 there is no mean; the exchange s ↔ 1/s is the walk read from its other end; and the lighthouse is the pivot as a lamp,
-its pointing landing at x = d·s on a shore d away. **Classical** (ds/(1 + s²) is the turn's own measure, its total Ω);
+its pointing landing at x = d·s on a shore d away. Sources: ds/(1 + s²) is the turn's own measure, its total Ω;
 the reading by the two points is the paper's.
 
 **Why there is no mean.** A mean is a sum of amounts over their count. The Cauchy weighs directions, and a direction has
@@ -1435,7 +1442,7 @@ chosen, and choosing one is the DHV's step: unit vectors
 over the uniform quarter turn average (1/Ω)(1, 1), pointing at the corner, of length √2/Ω ≈ 0.900. And a world capped at
 a bound M has a Cauchy with a mean, (1/π)·ln(1 + M²) over the share below M, about 8.8 at M = 10⁶: set by the bound, an
 amount written in. The payload, where it is an amount, averages (§4). Practice already takes the median of a Cauchy and
-never its mean; this is the reason. **Classical**; the reason is a reading.
+never its mean; this is the reason. The reason is a **reading**.
 
 **The Cauchy from one length, from two axes, from a line in the world.** The family has a location m and a scale γ.
 Derived from what is held, it comes in three forms.
@@ -1464,8 +1471,7 @@ the ratio is no Cauchy at all.
 
 So V enters the Cauchy as its scale, and only there. The point m + iγ that indexes the family is the standpoint's place
 with respect to the line; the read's ignorance is turns and rescalings, never translations, so in its own chart it
-stands at i, foot 0 and height 1, and holds the standard Cauchy. Moving the standpoint is walking (§6). **Classical**;
-the sorting is a reading.
+stands at i, foot 0 and height 1, and holds the standard Cauchy. Moving the standpoint is walking (§6). The sorting is a **reading**.
 
 **The circle's equation, divided by its own length.** The DHV's circle holds amounts: x = H cos θ, y = V sin θ,
 (x/H)² + (y/V)² = 1, round only when V = H, then x² + y² = r². Divide the round circle by x²:
@@ -1491,7 +1497,7 @@ real Möbius maps of the reading (changes of standpoint and of chart), is the la
 keeps it: an amount entering, an edge, a square, a sum of amounts, breaks it. So the Cauchy here is not a law of what is
 measured; it is the law of the uniform turn, the heat over the read's directions. A Cauchy met elsewhere, a resonance's
 line, a ratio of two normal amounts, a stable sum, may have another origin; whether a turn lies behind it is a question
-to ask of each case (§11). **Classical**; the reading is ours.
+to ask of each case (§11). **Reading.**
 
 **The Cauchy's routes.** Every Cauchy is one measure: the Poisson kernel of the upper half-plane seen from a point
 z = m + iγ, p(x) = (1/π)·Im 1/(x − z), the harmonic measure of a line seen from a point off it. The circle and the point
@@ -1512,7 +1518,7 @@ In the plane these are one measure, since a turn about z preserves harmonic meas
 every dimension; on a curved one they part (inside a ball the straight turn and the walk land differently). One sample
 never tells the routes apart; only what γ tracks can (a distance for the turn and the walk, a rate for a pole, a sum for
 a sum), and the boundary's shape. So the turn does not own the Cauchy; it is the read's route to it. "Find the turn" is,
-more generally, "find the z". A fat tail with no z is not harmonic measure by any route. **Checked** (CRT); classical.
+more generally, "find the z". A fat tail with no z is not harmonic measure by any route. **Checked** (CRT).
 
 **How far apart two standpoints are.** The standpoints z = m + iγ form the hyperbolic plane, and the family
 carries it as its measure of distinguishability: the Fisher metric of C(m, γ) is (dm² + dγ²)/(2γ²), half the Poincaré
@@ -1523,7 +1529,7 @@ differ in position, a foot and a height over one line, it is an extent (D3): unm
 a gap in space. At one foot the distance is |ln r| for heights in the ratio r, the gap across of §2; standing higher on
 both sides only makes them harder to tell apart. The same distance between two standpoints at one position that differ
 by a boost is the rapidity (§4), and there it is no extent: no gap in space lies between them, and the number is the
-coordinate of a map (D7). The formula is one; what it is said of decides the kind. **Checked** (FRG); classical.
+coordinate of a map (D7). The formula is one; what it is said of decides the kind. **Checked** (FRG).
 
 **Where the heat comes from.** The read is a heat map: a continuous weight over its readings, with nothing counted in it.
 Every direction of the hemisphere counts alike, so counted per direction there is no heat; the heat is that count read
@@ -1539,7 +1545,7 @@ wide lens's natural vignetting, by which a photograph's corners darken, is this 
 (1 + r²)^(−1/2) for the aperture seen at a slant, so three of its four factors are the heat, there before any light
 arrives (0.35 of the middle one thumb off, against the photograph's 0.25). (In the DHV's angles, r = tan α: the heat
 cos³α, the vignetting cos⁴α, the half-peak at 37.5° and the half-share at 60°.)
-**Classical.**
+
 
 **The heat depends on what it is counted per.** Counted per direction there is no heat; per unit of s it falls as
 1/(1 + s²), per unit of a flat screen in space as (1 + r²)^(−3/2). The heat is not a grid seen from home: marks laid
@@ -1554,13 +1560,13 @@ agree in every dimension: the half-space's kernel, Γ(n/2)/π^(n/2)·d/|x|^n, is
 kernels, e^(−d|k|), the Poisson semigroup in the standpoint's height. This is Laplace's equation, a steady state; it is
 not the heat equation, whose kernel is the Gaussian, e^(−tk²). The Gaussian too keeps every frequency, damping the fine
 ones by k² where the Cauchy damps by |k|; the kernel that loses frequencies outright is the floor's box blur, whose
-transform has zeros. The "heat" here is a weight over readings, never diffusion in time. **Classical.**
+transform has zeros. The "heat" here is a weight over readings, never diffusion in time.
 
 **Heat maps combine without reconciling.** Two shapes combine only by working out their boundaries. A heat map has no
 boundary, so the heat adds. Two senses of combining stay apart: readings added give one Cauchy again, the standpoints
 added, z₁ + z₂ (a relay of standpoints); heat maps laid over each other add too, but their sum is a heat map, not one
 Cauchy: two peaks stay two. Averaging n readings gives back the same Cauchy, no narrower; the median gains, the mean
-nothing. **Classical.**
+nothing.
 
 **A read never sees a shape.** This is about what one read determines, not about what a visual system infers. A
 thing is, to one read, the directions it paints. Its shape is a radius along each direction from its own centre, and no
@@ -1613,8 +1619,8 @@ stable.
   turn totals exactly wherever that total is finite. The mean was never missing from the payload, only from the
   directions.
 
-A known measure can be divided out and an invertible blur undone; a floor that discards cannot. **Classical**; the
-sorting is a reading.
+A known measure can be divided out and an invertible blur undone; a floor that discards cannot. The
+sorting is a **reading**.
 
 **The lighthouse.** A lamp turns evenly and throws a flash along each direction. On a straight shore the landing x
 obeys (x − α)/β = tan θ, α the lamp's foot on the shore and β its distance. The angles are the lamp's directions, laid
@@ -1623,7 +1629,7 @@ to the shore cancels. The lamp's own corner, the flash halfway through the quart
 distance only if the shore is measured at the sea's own scale; read on a ruler whose unit is c times the lamp's distance, the landing
 that reads 1 is the flash at the dual hemispherical vantage's arctan c, not the halfway one. To read β from the landings, take half the spread between the quartiles, never the mean. In metres β is an
 amount: it needs the shore found and a ruler laid along it. The lamp is the read, the shore the line where V comes in as
-the scale. **Classical.**
+the scale.
 
 **Mercator's map.** A navigator wants a straight line on the chart to be a constant compass bearing. On a chart whose
 parallels are spaced so that a degree of latitude is drawn c times a degree of longitude there, a bearing ψ is drawn at
@@ -1632,7 +1638,7 @@ Mercator's chart (1569). It keeps every direction and pays in area, stretched by
 drawn about as large as Africa, which is some fourteen times its area. The equal-area chart draws c = cos² of the
 latitude and gives up the bearings. Each keeps what it was made to keep; only the globe keeps both. Mercator's map is
 also not the read: it is a chart of the whole field, every stretch where the reading halves alike, with no focus; the
-read is the turn, finest where it looks. Bearings are reads; areas in a unit are amounts. **Classical.**
+read is the turn, finest where it looks. Bearings are reads; areas in a unit are amounts.
 
 **A moving sky.** An observer moving through a field of stars at a fraction β of the speed of light sees each star change
 in two ways, and special relativity writes them as two formulas. Where the star is seen moves: aberration,
@@ -1657,7 +1663,7 @@ two steps. The inference is conditional on the
 premise: directions alone do not give the sky's rest frame, nor show that such a frame is the only one. Taken as the
 sky's median before a boost against after, the same coordinate is had by joining two looks at one position, with no gap
 in space: a map again, not an extent. The speed in metres a second needs c carried in, and D read as a line's shift needs the
-line's rest frequency: both amounts. **Classical**; the sorting is a reading.
+line's rest frequency: both amounts. The sorting is a **reading**.
 
 ## 5. Near and far
 
@@ -1689,7 +1695,7 @@ Why this law and not another: nothing in a read forces it. Scaling alone lays di
 unchanged by x ↔ 1/x puts its half at one thumb. The overlay borrows the turn's law: seen from the thing, the thumb held
 square at the eye stands at the slope H/d = 1/x, and distances laid evenly by that turn give this heat. It is a chart
 chosen for the overlay, not a derived invariant (R703).
-**Classical.**
+
 
 **The hot spot.** Put the two heats together and the read has two centres. The eye is where every direction starts, a
 point with no size. The hot spot is one thumb out along the look, where the thumbs cross: the corner twice over, in
@@ -1900,7 +1906,7 @@ gap across with nothing temporal in it. Read as a time, the ticks still to come,
 the steps go on alike. The ticks to come are not a count in this paper's sense, since a count describes writes made and none of them is made yet, though they rest on a count's premise; what kind they are is left open (§12, O9). τ in seconds
 is an amount. One stream cannot tell
 a thing coming nearer from a thing growing where it stands; a neighbour at the same depth, read at once, tells them apart,
-approach moving both readings and growth one. A speed in metres a second is an amount twice over. **Classical** (Lee);
+approach moving both readings and growth one. A speed in metres a second is an amount twice over. Sources: Lee;
 the sorting is ours.
 
 **Walking to the mountain.** Hold the thumb out at arm's length, H against the arm L, and walk toward a mountain whose
@@ -2006,7 +2012,7 @@ checked by loops, a count with no reads. **A reading**, on WLK's exact walk; it 
 
 More standpoints and longer baselines narrow the band; nothing closes it. The DHV with every amount exact is the
 limit of the passage, not a stage of it, as Ω is the limit of its approximants: V faced is knowable, and known as an exact amount
-only at the limit (§1, "Four things"). **Classical.**
+only at the limit (§1, "Four things").
 
 **The thing itself as H.** The thumb can be set to the very thing whose size is wanted. *As the unit*: the thing is drawn
 at one length, its V is 1 by choice, and everything else is placed in its units; its two ends become the baseline and the
@@ -2058,7 +2064,7 @@ who share nothing in view. **Reading.**
 **A survey.** Snellius (1617) and Roy (1784–85) wrote whole countries this way: thousands of directions read, each
 written down in degrees by the instrument, one base walked and counted. The directions are reads; with the base as the
 thumb, every side of every triangle is an extent; the base walked is the write and its count in a unit the one amount, and every side is then in
-the base's unit. A second base checks the first and adds no scale. **Classical.**
+the base's unit. A second base checks the first and adds no scale.
 
 **What the dual hemispherical vantage adds.** The DHV is the classical statement, the whole in amounts seen from no standpoint. An observer builds with reads and extents and never needs a unit, until one of these is wanted:
 1. the size, an amount;
@@ -2088,7 +2094,7 @@ Completeness is never a read. What recovers the thing is not reading harder but 
 the observer by k: the ball's directions at the top of the bounce and at its foot are the same fractions, and so is its
 height in its own breadths, read from its foot and its breadth. Under the same pull the scaled ball takes √k times the
 ticks, since P goes as √A. The pull is an amount in a unit, so the ticks of a bounce, counted, give the ball's size in that unit,
-A = gP²/8: Galileo's law of fall, where the unit gets in. **Classical**; **Checked** (`sky-city.html`, its balls
+A = gP²/8: Galileo's law of fall, where the unit gets in. **Checked** (`sky-city.html`, its balls
 placed from the tick alone, the slopes unchanged and the ticks doubled at k = 4).
 
 **A candle gives its distance the same way.** Scale the world with the paint fixed and no solid angle, flux or
@@ -2097,7 +2103,7 @@ a flux counted gives its distance, d = √(L/4πF). The inverse square is the sc
 law of fall is the scale test with g held fixed. Its 4π is the source's whole sphere, held from no standpoint, the
 dual hemispherical vantage's form; the single vantage at the receiver needs only its own front, the paint along each
 direction unchanged with distance and the source's share set by the slope, (Δ/d)², with no π. The two forms agree, as
-conservation says; what differs is where each stands. **Classical**, the sorting a reading (`inverse-square.md`, "From
+conservation says; what differs is where each stands. The sorting is a **reading** (`inverse-square.md`, "From
 one vantage").
 
 **Near and far, one share and its exchange.** On its axis a flat, evenly bright disc of radius a gives exactly its share
@@ -2650,7 +2656,7 @@ a direction. The uniform measure over the octant's area is uniform in azimuth an
 Lambert's equal-area map), and its law in the readings (v/h, v₂/h), the two tangent readings on a screen square to h, is
 the two-dimensional Cauchy, 1/(Ω(1 + a² + b²)^(3/2)). Every pair of parties is at its own corner, half its readings on
 each side; the near field in both readings is a third. The triple corner, h = v = v₂, sits at azimuth 45° and altitude
-35.26°, not at either sweep's 45°. **Classical.**
+35.26°, not at either sweep's 45°.
 
 **Two hands.** In space the window is held with both hands. One spreads its fingers from flat to upright, the altitude;
 the other round the horizontal, the azimuth. The thumbs cross at a right angle, and where they cross is the triple
@@ -2947,7 +2953,7 @@ no payload in it.
 rate is 1. Arc over chord, θ/sin θ, and chord over arc, sin θ/θ, are the DHV's ratios in angles; they need θ and
 π, so they are not the read's, and they do not meet at 1 at the corner (1.1107 and 0.9003). The read's two facings are
 the near reading s and the far reading 1/s, fractions with no angle, whose product is 1 at every reading and which meet
-at 1 at the corner, where v fills as fast as h empties (Tom, R1043). **Classical** (the ratios); the assignment is Tom's.
+at 1 at the corner, where v fills as fast as h empties (Tom, R1043). Sources: the ratios; the assignment is Tom's.
 
 **Tangent addition is the read's; tan and arctan the DHV's.** Evaluating tan or arctan converts between a direction
 and an angle, a share of the whole turn. A read composes directions by tangent addition, (a ⊕ b) = (a + b)/(1 − ab),
@@ -3094,7 +3100,7 @@ here tested for the first time on measured lists.
 **Two 1's.** On the axes the three ways to measure a direction of the square agree: the largest component (the cube's),
 the sum h + v (the diamond's) and the length √(h² + v²) (the circle's) all give 1. At the corner they part: 1, 2 and √2.
 A 1 needs a measure; the turn picks the round one, and √2 is the geometric mean of the other two (Hölder:
-‖x‖₂² ≤ ‖x‖₁‖x‖∞, with equality on the axes and the corner's diagonals). **Classical.**
+‖x‖₂² ≤ ‖x‖₁‖x‖∞, with equality on the axes and the corner's diagonals).
 
 **One length, counted, makes the rationals.** From H alone, counting thumbs, taking twice a thumb or half a thumb and
 ratios of thumbs to thumbs give rational multiples of H: extents. A pure read holds directions and their order; its
@@ -3105,7 +3111,7 @@ rational. The corner is 1, met whole.
 combines two independent lengths through their squares, which needs two axes held at once. Bisecting a direction is of
 this kind: the reading halfway to s is (√(1 + s²) − 1)/s. Halving a length is the read's; halving a turn is the
 DHV's. Square roots, nested as deep as one likes, are what two lengths and a straight edge and compass give, not every
-algebraic number (the cube root of 2 is beyond them; Wantzel 1837). **Classical.**
+algebraic number (the cube root of 2 is beyond them; Wantzel 1837).
 
 **A limit makes the transcendental numbers.** The algebraic numbers are closed under every finite operation, so a number
 that is not algebraic is reached as a value only through a limit, by one for whom that infinity is finished; as a
@@ -3128,7 +3134,7 @@ thumb, the other square to it, both missing their limit by the leading term −w
 count falls short of the angle, exactly by θ − n·arctan(θ/n), θ³/(3n²) to leading order, and stretches the length by
 (1 + θ²/n²)^(n/2), θ²/(2n) to leading order, which no reading sees. A thousand reads of π/1000 land at −1.005, on their way
 to e^(iπ) = −1. In space, alternating small steps about two thumbs leaves a turn of order 1/n,
-(θ₁θ₂/2)·sin(φ/2)/(φ/2) for a whole turn φ; in the plane none. **Classical** (Euler 1748; Trotter 1959); **checked**
+(θ₁θ₂/2)·sin(φ/2)/(φ/2) for a whole turn φ; in the plane none. Sources: Euler 1748; Trotter 1959; **checked**
 (ELM); the reading (each finite count a read, the limit the DHV's) is ours.
 
 **Read, write, read, write.** The product is also the two acts in turn. Each factor, as the pair [1 : θ/n], is one read, a slope and
@@ -3152,8 +3158,7 @@ kernel is the rate at which the arc turns per unit of reading. From home to the 
 ∫₀^∞ ds/(1 + s²) = Ω, and the half-Cauchy's 1/Ω is one over that gathered arc; over the whole line w goes once round
 and the total is π, the standard Cauchy's 1/π. The constant comes from the identity, the logarithm and the change of
 variable together, and enters in no single read, only in the completed total. Composing reads multiplies their w's,
-(1 + ia)(1 + ib) = (1 − ab) + i(a + b), tangent addition, closed among complex numbers with rational parts. **Classical**
-(Cayley 1846; Laguerre 1853; the residue theorem); where the constant enters is the reading.
+(1 + ia)(1 + ib) = (1 − ab) + i(a + b), tangent addition, closed among complex numbers with rational parts. Sources: Cayley 1846; Laguerre 1853; the residue theorem; where the constant enters is the reading.
 
 **One pole, the constant and the phasor.** Put the standpoint anywhere, z = m + iγ, γ > 0; its kernel
 (1/π)·γ/((s − m)² + γ²) has one pole above the line, at z. Weight it by e^(its), t ≥ 0, close the line through the upper
@@ -3177,8 +3182,7 @@ heat above it filling the whole, equal at the corner, s = 1. What a read does no
 fraction. The whole-number triangles are exactly the rational slopes whose root is rational too, s = 4/3 for 3, 4, 5,
 s = 12/5 for 5, 12, 13. In space the same theorem with a third leg is the sphere's equation divided by the thumb,
 1 + s² + s₂² = (r/x)² (§2, "The paper in one equation"). So the circle's h² + v² = 1 below is Pythagoras read in the
-read's shares, and the triangle's a² + b² = c² is the same theorem stated with its amounts. **Classical**; the sorting a
-reading. Essay 28 §3.
+read's shares, and the triangle's a² + b² = c² is the same theorem stated with its amounts. The sorting is a **reading**. Essay 28 §3.
 
 What comes out of it, checked exactly (PYT): composing two readings multiplies their sums of squares,
 1 + (s ⊕ a)² = (1 + s²)(1 + a²)/(1 − sa)², which is the Brahmagupta–Fibonacci identity with the composed slope as its
@@ -3744,7 +3748,7 @@ and no unit:
 - calculus's two halves, the pivot's rate and the trace's total, joined by the fundamental theorem (§1).
 
 What the turn gives is the stage, the same for every world (R1107); the paint that lands on it is the world's (R1119).
-**Classical** (d(arctan s)/ds = 1/(1 + s²) and the rest); that all of it is two points turned, one at Ω and one at 1/Ω,
+(d(arctan s)/ds = 1/(1 + s²) and the rest); that all of it is two points turned, one at Ω and one at 1/Ω,
 is the paper's reading.
 
 **The thumb, as a mean share times a length, and whole.** Said most simply: the true size is 1, the thumb in thumbs.
@@ -3772,7 +3776,7 @@ mountain's size (D4). One read is one share h; 1/Ω (2/π) is their average over
 here is counted in thumbs, an extent as a count; it is an amount only once the thumb has a unit. The mathematics is old: the mean
 projection of a segment over all directions is 1/Ω of its length (Cauchy 1841), a curve's length is Ω times its mean
 projection (Cauchy 1841; Crofton 1868), and Buffon's needle (1777) is the same 1/Ω met as a chance. It is the DHV's
-statement, in angles and π; the read's own 1 is near times far, s × 1/s (R1042, R1043). **Classical**.
+statement, in angles and π; the read's own 1 is near times far, s × 1/s (R1042, R1043).
 
 **The same 1 on the road.** §6's walk to the mountain has a 1 of this kind, and it is the square's row of the table, not
 the arc's. Take the reading as shares with the larger one full. Far off the thumb's share is full and the mountain's
@@ -3794,7 +3798,7 @@ for h and v, joined on the DHV: four of them, 4Ω. The relation is continuous an
 signs, discrete, the DHV's join (one array per facing, essay 10 §2), a second kind of thing and not a second dimension. In
 space the count is the same one step up: the wedge holds Ω of directions, the signs of h, v and v₂ give eight facings,
 and eight of them, 8Ω, are the sphere. The Ω is the turn's weighing; summed along the chord the same ways come to √2, along the
-square's edges to 2. **Classical**; the wording is a reading.
+square's edges to 2. The wording is a **reading**.
 
 **What is free, and what Ω costs.** Two things have to be kept apart here. The geometry is prior to any physics and
 free: the relation of the vertical to the horizontal, every slope from all of h to all of v; the exchange s ↔ 1/s and its
@@ -3849,7 +3853,7 @@ equal rational steps finer than the corner never land on −1; and (1 + iθ/n)�
 turn short by about θ³/(3n²) and the length over by about θ²/(2n). The corner is the one finite door to −1, and
 everything finer is an approach. So the values of e and Ω are the two parts of the identity no read or count reaches, and the two parts
 the fact does not depend on: Ω the price of saying how long the arc to −1 is, e the price of saying it as one smooth
-turn where a read has two corner steps. **Classical**; the assignment is a reading.
+turn where a read has two corner steps. The assignment is a **reading**.
 
 The read's form shows three things the classical statement does not. First, Euler's identity is one member of a
 family, and the extreme one. w(s) × w(1/s) = −1 holds at every slope, pairing each direction with its exchange. Put
@@ -3926,8 +3930,8 @@ else; the same split is why the square of ∫ e^(−x²) dx is π, a full turn 2
 Gaussian amounts of one spread, divided, give the standard Cauchy; of spreads in a ratio c, a Cauchy of scale c:
 dividing by the thumb integrates the length away, taking e with it and leaving Ω. So the Cauchy is a law of directions,
 a heat made a probability only when it is closed, on the DHV, and the Gaussian a law of amounts, which says nothing
-about facing: it is entirely a distribution of the DHV (R1036). **Classical**; the read's forms checked by hand; the
-assignment is a reading.
+about facing: it is entirely a distribution of the DHV (R1036). The read's forms checked by hand; the
+assignment is a **reading**.
 
 | who | what it holds of the Gaussian |
 |---|---|
@@ -4033,7 +4037,7 @@ enters only where a slope is turned into an angle, which is why the parsec carri
 none. This is no fifth identity of one look: parallax holds two looks together, and what never needed Ω is the extent in
 steps; the step in metres is still the one amount carried in.
 
-**Classical**; the assignment is a reading. Physics enters
+The assignment is a **reading**. Physics enters
 separately, with the first write: a stride taken, a mark made, a thumb given a unit. A walk's strides are writes; the
 count of them is a description. **A reading**, resting on this
 section's account of the transcendentals.
@@ -4163,7 +4167,7 @@ configuration with one side's settings a fixed rotation apart. **Checked** (BNT 
 1984). The geometric one is half the solid angle the loop of directions encloses: the same taken twice as slowly, in a
 field twice as strong, in an apparatus twice the size. The dynamical one is energy times time and moves with all three.
 Experiments have separated them by keeping the loop and changing the rest (Tomita and Chiao 1986; Bitter and Dubbers
-1987). Both tests sort it. The half is the doubled angle of the sphere of states: a spin state at angle θ has its point on it at 2θ. **Classical**; not run here.
+1987). Both tests sort it. The half is the doubled angle of the sphere of states: a spin state at angle θ has its point on it at 2θ. Not run here.
 
 **A resonance's width.** A driven resonator answers with two readings at each frequency: how strong (the amplitude) and
 how far behind the drive (the phase). Read as a turn, the line is the phase turning a half turn across it, a quarter turn

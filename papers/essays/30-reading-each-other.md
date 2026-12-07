@@ -4,7 +4,7 @@
 through MUT (`plans/mut-plan.md`, `runs/mut/`): seven predictions committed before any run, six not killed in run 1, the
 seventh killed by my code and not killed in run 2. It adds three checks I made while writing (`runs/mut/mut3-checks.py`),
 worked by hand first and then checked by a seeded simulation. They are checks, not committed tests, and are marked as
-such. All the mathematics is classical. The essay is an iteration, not a result: it asks how easily the idea is
+such. The essay is an iteration, not a result: it asks how easily the idea is
 handled, and finds that it is not handled easily.*
 
 Two people walk toward each other down a narrow corridor. Each steps aside to let the other pass, both to the same
@@ -343,8 +343,7 @@ kept. Essay 13 §4 has it for a direction carried round a loop.
 So the loop that §8 doubted does what curvature lets it. Where no size enters, the exchange of facings settles, as the
 pair's did. Where one does, the loop keeps a leftover that belongs to no thing: a mutual exchange stops short of agreeing,
 and a one-way exchange turns for ever. Among many, each thing's own facing is the part a rule can settle; the leftovers
-and the heat are not, and the heat grows with the number reading each other. All of it is classical; the sorting is ours
-(R1071): the turn on an edge is two reads, each facing its thing's own write, a loop's leftover the world's curvature,
+and the heat are not, and the heat grows with the number reading each other. The sorting (R1071): the turn on an edge is two reads, each facing its thing's own write, a loop's leftover the world's curvature,
 which a read meets and a size sets.
 
 ## 12. What it leaves
