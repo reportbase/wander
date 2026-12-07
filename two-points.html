@@ -10,17 +10,17 @@
     two-points.html: two points, turned (20 Nov 2026, SPN R1137; Tom: "1,2,3", the third a demo of Reads and Writes §0,
     "The geometry of two points turned"). A standalone page like facing.html, plain canvas.
 
-    In the single vantage's own words: the pivot (stays, points) and the trace (goes round, walks); the reading is the
-    pointing's slope s = v/h. The slider is the share of the trace's walk passed, so moving it evenly is the even sweep.
+    In the single vantage's own words: the pivot (stays, points) and the trace (marks the reach); the reading is the
+    pointing's slope s = v/h. The slider is the share of the heat below a reading, so moving it evenly is the even sweep.
     The picked point keeps its distance in a measure: round (h² + v² = 1, the default, the one a turn that returns keeps; Reads and
     Writes §0 step 3, R1134), sum (h + v = 1) or largest component (max(h, v) = 1). For each:
-      the trace's place (h, v) for the pointing s; its walk per pointing f(s) (round 1/(1 + s²), sum √2/(1 + s)²,
-      largest 1 then 1/s²); the total walk T (round Ω, sum √2, largest 2); the share passed W(s).
+      the trace's place (h, v) for the pointing s; its heat per unit of slope f(s) (round 1/(1 + s²), sum √2/(1 + s)²,
+      largest 1 then 1/s²); the total T (round Ω, sum √2, largest 2); the share passed W(s).
     Every measure is fair to the exchange s ↔ 1/s, so the corner s = 1 is the median and there is no mean in each; only
     the round one gives the Cauchy's shape, and only the round one's weight is left alone by composing turns,
     s ⊕ a = (s + a)/(1 − sa) (the check f(s ⊕ a)·d(s ⊕ a)/ds / f(s), 1 only for round).
     The joins (1, 2, 4 facings drawn, 8 in space as a count) are the DHV's.
-    Internally the round measure's share uses atan and its inverse tan: the DHV's formula for the share of the walk,
+    Internally the round measure's share uses atan and its inverse tan: the DHV's formula for the share of the heat,
     used here only to draw; nothing shown to the reader is an angle.
     Links: ?w=<0..1>&m=round|sum|max&f=1|2|4&play=1. Test hook: window.__twoPoints.
     -->
@@ -56,13 +56,13 @@
 <main>
     <h1>Two points, turned</h1>
     <p class="lede">An extent is two points. By itself it has no geometry. Turn one point about the other and the
-    geometry is all there: the one that stays is the pivot, which points; the one that goes round is the trace, which
-    walks. The reading is the slope of the pointing, s = v/h. Move the slider evenly and the trace walks evenly: that is
-    the sweep, and everything below comes from it.</p>
+    geometry is all there: the one that stays is the pivot, which points; the other is the trace, which
+    marks the reach. The reading is the slope of the pointing, s = v/h. Move the slider evenly through the heat: that is
+    the sweep, a heat map, not a walk (R1546), and everything below comes from it.</p>
     <div class="panel">
         <div class="row">
             <button id="play">play</button>
-            <label for="w" style="color:var(--dim)">walk passed</label>
+            <label for="w" style="color:var(--dim)">heat passed</label>
             <input id="w" type="range" min="0" max="0.999" step="0.001" value="0.3">
             <button id="corner">the corner</button>
         </div>
@@ -76,15 +76,15 @@
         </div>
         <div class="grid" style="margin-top:10px">
             <div><canvas id="bar" height="340"></canvas><p class="cap">The pivot (white) points at the trace (gold). The
-            trace's track is drawn only as far as it has walked; no circle is drawn first.</p></div>
-            <div><canvas id="heat" height="340"></canvas><p class="cap">The trace's walk for each step of pointing: the
-            heat on the slopes. Teal what the trace has walked so far; the corner s = 1 splits the walk in half.</p></div>
+            trace's track is drawn only as far as the slider's reading; no circle is drawn first.</p></div>
+            <div><canvas id="heat" height="340"></canvas><p class="cap">The heat for each step of slope. Teal the heat
+            below the slider's reading; the corner s = 1 splits the heat in half.</p></div>
         </div>
         <div class="grid" style="margin-top:12px">
             <div><canvas id="swap" height="170"></canvas><p class="cap">The exchange: s facing V, 1/s facing away. The
-            walk below the corner and above it.</p></div>
+            heat below the corner and above it.</p></div>
             <div><canvas id="comp" height="170"></canvas><p class="cap">Turns composed: s ⊕ a = (s + a)/(1 − sa).
-            Does the weight of the walk survive? Only in the round measure.</p></div>
+            Does the heat's weight survive? Only in the round measure.</p></div>
         </div>
         <div id="hud"></div>
     </div>
@@ -94,7 +94,7 @@
         <ol class="steps" id="steps"></ol>
     </div>
     <p class="note"><b>Which is the read and which the write.</b> Both ends are the read's: the pivot points (1/Ω), the
-    trace walks (Ω), each with a face. The write is the faceless 1 they leave together, the thumb itself: the trace and the
+    trace marks the reach (Ω), each with a face. The write is the faceless 1 they leave together, the thumb itself: the trace and the
     pivot are the read of the write's thumb. The point taken is the pivot, where the read stands (take a new one and that
     is parallax); the point picked is the trace, which sets the thumb (pick a new one and the stage is recentred). The legs
     h and v set every relation one facing holds; more facings close the shape (two, four, eight), and a third leg, not
@@ -103,7 +103,7 @@
     the last ended: traces are counted, never thumbs. Stopped partway, the next composes on, s ⊕ a; run to the horizon, the
     next facing is the DHV's join, four the circle. A trace short in length, its reach not the one thumb, is a perturbation:
     the shape, the thing's own, no direction moved. Switch the measure above to see the round keep its directions while
-    the walk changes (<i>Reads and Writes</i> §9).</p>
+    the heat changes (<i>Reads and Writes</i> §9).</p>
     <p class="note"><b>One thumb, one facing.</b> The pivot cannot see its own trace's shortfall: from one pivot every
     direction reads alike whatever the reach, so a perturbation is read only from a new pivot, with a new thumb. The same
     thumb gives only the round, the one shape that costs nothing past it. Yet the round is not a read: one facing is all a
@@ -160,9 +160,9 @@
     ><i>Reads and Writes in Physics</i></a>, §1.1.)</p>
     <p class="note"><b>Ω is the sweep, not π/2.</b> Ω names the sweep itself, from the thumb picked forward toward
     vertical. A read holds H alone, no V and no count of how far toward V it has gone, so no π and no limit enters it;
-    π/2, the sum of every h-to-v relation, is the DHV's, and where this page shows Ω as a number (the total walk, 1/Ω, 4Ω)
+    π/2, the sum of every h-to-v relation, is the DHV's, and where this page shows Ω as a number (the total heat, 1/Ω, 4Ω)
     it is that sum. Once V is known, by a write, π and limits are the right tools (SPN R1524, R1525).</p>
-    <p class="note">All of this is a consequence of two points turned, one at Ω (the trace, its whole walk) and one at
+    <p class="note">All of this is a consequence of two points turned, one at Ω (the trace, at the sweep's reach) and one at
     1/Ω (the pivot); Ω × 1/Ω = 1 is arithmetic, where each sits is the reading. The premise is that the picked point stays the same
     while it turns and the turn comes back: that is what picks the round measure (try the others: the corner and the
     missing mean survive, the Cauchy and composition do not). What the turn gives is the stage; the paint is the
@@ -209,7 +209,7 @@
         ['Two points.', 'An extent of length 1, the thumb. Alone it has no geometry; having a size, it is a write.', { w: 0 }],
         ['One turned about the other.', 'The pivot stays and the trace goes round. The sweep is the read, even by its own walk.', { w: 0.15 }],
         ['The reading.', 'The pointing’s slope s = v/h. The picked point keeps its distance: the round measure, h² + v² = 1, from a turn that returns.', { w: 0.3, m: 'round' }],
-        ['The walk per pointing.', 'ds/(1 + s²) = h²·ds: the Cauchy’s shape, before any constant.', { w: 0.4, m: 'round' }],
+        ['The heat per unit of slope.', 'ds/(1 + s²) = h²·ds: the Cauchy’s shape, before any constant.', { w: 0.4, m: 'round' }],
         ['The exchange and the corner.', 's facing V, 1/s facing away, product 1. The walk below s = 1 equals the walk above: the median.', { w: 0.5, m: 'round' }],
         ['The horizon and no mean.', 'The trace arrives; the pointing runs on. The mean of s never settles.', { w: 0.97, m: 'round' }],
         ['The total and the two ends.', 'The whole walk is Ω, the trace; 1/Ω the pivot; product 1, arithmetic.', { w: 0.999, m: 'round' }],
@@ -322,7 +322,7 @@
         const mean = meanTo(Math.min(r.s, 1e6), r.m);
         $('hud').textContent =
             `measure ${r.m}   walk passed ${(r.w * 100).toFixed(1)}%   s = ${isFinite(r.s) ? r.s.toFixed(4) : '∞'}   trace (h, v) = (${r.h.toFixed(4)}, ${r.v.toFixed(4)})\n` +
-            `walk per pointing ${r.walk.toFixed(4)}${r.m === 'round' ? ' = h² = ' + (r.h * r.h).toFixed(4) : ''}   total walk ${r.m === 'round' ? 'Ω = ' : ''}${r.total.toFixed(4)}\n` +
+            `heat per unit of slope ${r.walk.toFixed(4)}${r.m === 'round' ? ' = h² = ' + (r.h * r.h).toFixed(4) : ''}   total ${r.m === 'round' ? 'Ω = ' : ''}${r.total.toFixed(4)}\n` +
             `walk below the corner ${r.below.toFixed(4)} (the median at s = 1)   mean of s over the walk so far ${mean.toFixed(3)} (no limit as the walk nears the horizon)`;
         [...document.querySelectorAll('[data-m]')].forEach(b => b.classList.toggle('on', b.dataset.m === st.m));
         [...document.querySelectorAll('[data-f]')].forEach(b => b.classList.toggle('on', +b.dataset.f === st.f));

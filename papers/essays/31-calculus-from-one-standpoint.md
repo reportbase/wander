@@ -159,12 +159,13 @@ does. There, N comes back.
 
 The sorting has a picture (Tom, R1113: "Does the bar extend to calculus"). Take a point, pick another one thumb
 off, and turn the picked point a quarter turn about the first (essay 26 §7). The point taken, the pivot, points: its pointing is the slope s, and it travels nothing. The point picked, the trace,
-walks the arc. A step ds of pointing moves the trace by ds/(1 + s²), so the walk per unit of pointing is
+marks the sweep's reach. Each step ds of pointing carries heat ds/(1 + s²) (in the whole circle's drawing, the arc the
+trace would sweep out; the sweep itself is not walked, R1546), so the heat per unit of pointing is
 
   dw/ds = 1/(1 + s²) = h²,
 
-a fraction at every fractional s: the derivative of §2, given with no limit. The trace's whole walk over the quarter
-turn is Ω, which is the antiderivative's total of §3 and §4, the place where the integral leaves the fractions (the
+a fraction at every fractional s: the derivative of §2, given with no limit. The heat summed over the whole
+sweep, by the DHV, is π/2 (Ω as a number), which is the antiderivative's total of §3 and §4, the place where the integral leaves the fractions (the
 arctangent, the log part). So the two points are the two halves of calculus: **the pivot is the derivative, the rate 1/(1 + s²), a read (1/Ω as a number is the DHV's normalization, R1524);
 the trace is the integral, its total π/2 the completion, the DHV's once V is known (R1524, R1525)**. The turn joining them is the fundamental theorem: the walk the trace has
 made is the pointing's rate gathered along the way, and Ω × 1/Ω = 1 is that total measured by its own coefficient.
