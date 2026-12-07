@@ -130,3 +130,64 @@ against the authors' account before any reading is drawn.
   raster as illustration.
 - **B4 untested.** Neither paper reports the population of the carried state along the cone's axis.
 - So one experiment is counted, and B1 and B2 are tried on its 100 points.
+
+**How it was read.** From the vectors, as above. The x axes from their six labelled major ticks (19.1963 and 19.1332 pt
+per MHz, largest residual 9 × 10⁻⁴ MHz); every bar's centre within 0.22 pt of its marker glyph once the glyph's own
+offset (0.58 pt) is taken out; the one lost cap as noted. The check on the axes: the authors' dashed lines, read the
+same way, are the prediction at the stated Δ to within 0.03 (N = 2) and 0.07 (N = 3) of their amplitude, and the
+detuning that fits them best is 10.04 and 10.09 MHz, within 1% of the stated 10. The points were drawn back over a
+render of the figure and checked by eye. Ω runs from 0.25 to 12.5 MHz, so the tilt t from 0.025 to 1.25, v² from
+0.0002 to 0.19 and the predicted phase from 0 to 7.1 rad; the bars give 0.04 to 0.09 rad a point.
+
+**Counted, by the figure's own error bars.** 100 points, 50 for each N.
+- **B1, killed.** One line through all 100, measured phase against predicted: slope 1.2043 ± 0.0030, 68.5 errors from
+  1; intercept +0.083 ± 0.009 rad, 9.0 errors from 0; the line's own χ² 1442 on 98. Each N alone: slope 1.207 ± 0.005
+  (N = 2) and 1.197 ± 0.004 (N = 3).
+- **B2, killed.** χ² 16,148 on 100, p = 0 to the double's precision.
+- **B3 and B4 untested**, as the set-up says.
+- **Not the reading's error.** Where the prediction passes 1 rad (71 points) the measured phase is 1.14 to 1.53 times
+  it, median 1.26. The x axes fit their ticks to 0.001 MHz, and a 1% change of the detuning, all the dashes allow, moves
+  v² by 1–2%. With the errors widened by the line's own scatter (√(χ²/dof) = 3.84; reported, not counted) the slope is
+  still 17.9 errors from 1 and the intercept 2.3.
+
+**Reported, not counted.**
+- **One scale on Ω.** Fitted to the measured phases, Ω_eff/Ω = 1.192 (N = 2) and 1.194 (N = 3), leaving χ² 159 and
+  392 on 49. The authors' red fits, read back, are the prediction with Ω scaled by 1.219 and 1.245 and constants of
+  −0.09 and −0.16 rad, to a largest residual of 0.05 and 0.20 rad.
+- **Fig. 3(c),** the paper's own comparison, against the solid angle corrected by Ω_eff: through the origin, slopes
+  +2.947, +1.938, −2.010 and −3.060 for N = +3, +2, −2 and −3 (glyph centres; the drawn lines ±2, ±3), and N = 0 at
+  −0.021π. With the tilt fitted the share holds to within 3%; that is the reading assumed and the tilt solved for, not
+  a test.
+- **Berger et al. 2013**, the four radial-noise means read from the raster: 0.61, 1.43, 3.54 and 6.29 rad at A = π/16,
+  3π/16, 8π/16 and 15π/16; a line through them is 0.225 rad + 2.07·A, against the two-level echo's 2A. The paper
+  compares its noiseless phase with a transmon-type prediction (Berger et al. 2012), not computed here, and states a
+  discrepancy of 0.20 rad across all solid angles for the data of its Fig. 2(e, f).
+- **Leek et al. 2007**, HOL run 2's 192 points re-read in v²: slope 1.0133 ± 0.0026, intercept +0.038 ± 0.010, HOL's
+  own numbers, as an identity must give.
+
+**The authors' account** (their text; not checked here). The prediction "differs from the measured values in a
+systematic fashion that is at first puzzling"; the most significant deviation is "caused by single channel
+nonlinearities in our microwave circuitry, which distorts the experimental field path from the ideal geometric circuit"
+and changes the effective solid angle. "We verified that the deviations are not due to simple calibration errors in our
+Rabi frequency"; their simulations, "taking into account experimentally measured errors, and no other free parameters,
+show good agreement with the data and similar systematic deviation from the theory". The effective Rabi frequency "is
+not due to a calibration error in our microwave amplitude, but appears only in Berry phase experiments due to the
+distortion of the ideal Berry circuit". The SI calibrates the nonlinearity as an output a·i + b·i³ of the input i, with
+a = 1.17 and b = −0.17; this run did not simulate it. They add that "a similar deviation from theory can be seen" in
+Leek et al.'s data, "although it was not explicitly identified as due to these imperfections in that work".
+
+**What run 1 says.** At the tilt the experimenters state, the loop's leftover on Zhang et al.'s NV centre is not a full
+turn times 2Nv²: it runs a fifth above it, far outside the figure's own bars, and B1 and B2 are killed. That this might
+happen, and why, was said beforehand; the kill stands as a kill. By the authors' account the stated tilt is not the loop
+the spin went round: the circuitry bent the field's path, so its cap was not the stated one, a simulation of the
+measured faults with no free parameter gives the same deviation, and one fitted Ω_eff, 1.19 to 1.25 times the stated Ω
+as read here, brings the data onto the prediction. A fitted tilt is no test of the reading (the share is assumed and the
+tilt solved for). So the run cannot say whether the share holds on this experiment. It says that the phase is not the
+share at the tilt as stated, a ratio of two frequencies set at the source; with the authors' account, that the stated
+tilt is not what the spin was carried round; and that a test needs a loop whose tilt is known apart from the phase. Leek
+et al. (HOL run 2) stay the one experiment where it holds at the stated geometry, to about 1%; Zhang et al. say a
+similar deviation can be seen there, and HOL's read finds one of about 1%, in the same direction (slope 1.013 ± 0.003
+with the paper's own scatter). Berger et al. were not counted, B3 found one detuning, and B4, the one number met twice
+as a click share, is in neither paper: that the loop's leftover and the click share are one number is untested on data.
+What was killed is the plan's prediction at the tilt as stated; by the authors' account, not checked here, Berry's phase
+on the bent path agrees with their data.

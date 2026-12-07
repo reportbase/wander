@@ -16,7 +16,8 @@ test that failed (§11; R1549); arctan replaced by slopes in quantum mechanics (
 (§8.4; R1555–R1557); heat and paint in quantum mechanics, only ρ met (§8.1, §8.4; R1558, R1559);
 one stage under a look, a pull and a measurement, the paint the play (abstract, §8.1; R1560); the inverse square's form
 as Born's weight's far side, in the slope (§8.1; R1561); the stage one law on a line and a pair on a plane,
-plain and faced, the phase as a face (abstract, §8.1; R1564).*
+plain and faced, the phase as a face (abstract, §8.1; R1564); a Berry-phase test that failed at the tilt as stated
+(§5, §8.5, §11; R1567).*
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
@@ -608,7 +609,9 @@ al. 2007): a superconducting two-level system whose field direction is taken rou
 echo read against the cone's solid angle. Read from the paper's figure, 192 points over cones from 0.3 to 2.6 sr, both
 directions and one or one and a half loops, follow twice the solid angle (the echo's two loops) with slope 1.013 ± 0.003;
 the loop that undoes itself leaves no turn but an offset of 0.2 rad. The strength of the field and the length of the
-sequence enter nowhere in the comparison.
+sequence enter nowhere in the comparison. On a second qubit, an NV centre (Zhang et al. 2014), the phase ran a fifth
+above what the solid angle as stated gives: by the experimenters' own account their circuitry bent the field's path
+(§11, BWL).
 
 In a spectrum the leftover shows as Thomas's half (Thomas 1926). An electron's frame, carried round its orbit, comes home
 turned, and that precession halves the spin–orbit splitting a magnet alone would give. Hydrogen's 2P₃/₂–2P₁/₂ interval is
@@ -1502,6 +1505,15 @@ photons in a coiled fibre (Tomita and Chiao 1986) and neutrons in a turning fiel
 sort it: scaling, and changing what is carried, each move only the dynamical phase. The half is the doubled angle
 (the DHV's account): the state at θ has its point at 2θ, so a loop counted on the sphere of states is counted twice.
 
+Round a cone, the leftover per full turn is a full turn times v² = s²/(1 + s²), s the half-slope of the field's tilt
+(BWL, R1567). That v² is the share of an even spread of complex states inside the loop's cap (Archimedes; PFL) and,
+for the state carried on the cone, measured along the cone's axis, the Born weight of the opposite outcome. The tilt is
+a ratio the experimenters set, a drive's strength over its detuning, so no amount enters. Tested as such: on Leek et
+al.'s qubit (§5) it holds at 1%; on Zhang et al.'s NV centre the phase ran a fifth above it at the tilt as stated, the
+field's path not the stated one by the authors' own account (§11). That the loop's leftover and the click share are one
+number is untested: no paper read reports the carried state's clicks along the cone's axis. [data: BWL, HOL; the
+share a reading]
+
 ### 8.6 Faraday rotation [data]
 
 **Faraday rotation.** Polarized light through a magnetized plasma turns its plane by RM·λ², the rotation measure RM a
@@ -1639,6 +1651,16 @@ Predictions are written before the runs, so some fail. The ones that teach most:
   45°, A_w·tan φ median 1.155). The paper's own prediction for its finite-strength measurement runs above the bare
   weak value by the same amount: the predictions were set against the wrong curve. The bare reading is the weak limit,
   which this experiment does not reach; the measurement's strength sets the numbers, and the reading cannot supply it.
+- **A loop's leftover at the tilt as stated** (BWL, R1567). The phase a spin keeps per full turn round a cone was
+  predicted to be a full turn times v², the share at the half-slope of the field's tilt (§8.5), the tilt the ratio of
+  two frequencies the experimenters set. On Zhang et al.'s NV centre (2014), 100 points read exactly from the arXiv
+  source's vector figure with its own error bars, the phase runs a fifth above it (slope 1.204 ± 0.003; χ² 16,148 on
+  100): killed. The authors give the cause: their microwave circuitry bent the field's path from the stated loop; a
+  simulation of the measured faults with no free parameter shows the same deviation, and one fitted Rabi frequency
+  brings the data onto the prediction. A fitted tilt is not a test: the run says only that the phase is not the share
+  at the tilt as stated, and the reading cannot supply the loop the spin went round. Leek et al.'s qubit (§5) is the
+  one experiment where the share holds as stated, at 1%; a transmon's (Berger et al. 2013) could not be counted, its
+  figure not fixing which multiple of the solid angle it plots.
 - **Constructions carry systematics.** Least squares on bearing lines left a floor on the shape error that more reads did
   not remove (errors in the variables); maximum likelihood removed it.
 
@@ -1737,11 +1759,14 @@ written before it was run and its runs recorded as they came out, the killed one
 - §7: parallax as a sum of reads, `plans/pxs-plan.md`, `runs/pxs/`, after `plans/tri-plan.md`; parallax from the corner,
   `plans/pxc-plan.md`, `runs/pxc/`; the ladder, `plans/lth-plan.md`, `plans/ltr-plan.md`; many standpoints,
   `plans/stc-plan.md`, `runs/stc/`.
-- §8: the qubit, `plans/qbt-plan.md`; the duality relation, `plans/wvp-plan.md`, `plans/duo-plan.md`; weak values and the
-  twirl, `plans/qso-plan.md`, `plans/wvr-plan.md`; Born's weight and the Bell test, `plans/born-reread.md`,
-  real against complex amplitudes, `plans/qrc-plan.md`, `runs/qrc/`; arctan replaced by slopes, `plans/qsl-plan.md`, `runs/qsl/`; the corner of the Bell settings, `plans/tsr-plan.md`, `runs/tsr/`, `plans/tsh-plan.md`, `runs/tsh/`; entanglement as the heat per ratio, `plans/enh-plan.md`, `runs/enh/`; weak values, `plans/wvd-plan.md`, `runs/wvd/`;
+- §8: the qubit, `plans/qbt-plan.md`; the duality relation, `plans/wvp-plan.md`, `plans/duo-plan.md`; weak values and
+  the twirl, `plans/qso-plan.md`, `plans/wvr-plan.md`; Born's weight and the Bell test, `plans/born-reread.md`,
   `plans/bnt-plan.md`, `runs/bnt/` (run 4, the shape: `runs/bnt/shape.py`, Dehlinger and Mitchell's points read from the
-  arXiv source); a resonance's width, `plans/phr-plan.md`; Faraday rotation, `plans/frd-plan.md`.
+  arXiv source); real against complex amplitudes, `plans/qrc-plan.md`, `runs/qrc/`; arctan replaced by slopes,
+  `plans/qsl-plan.md`, `runs/qsl/`; the corner of the Bell settings, `plans/tsr-plan.md`, `runs/tsr/`,
+  `plans/tsh-plan.md`, `runs/tsh/`; entanglement as the heat per ratio, `plans/enh-plan.md`, `runs/enh/`; weak values,
+  `plans/wvd-plan.md`, `runs/wvd/`; the plane's two laws, `plans/pfl-plan.md`, `runs/pfl/`; Berry's phase as the share,
+  `plans/bwl-plan.md`, `runs/bwl/`; a resonance's width, `plans/phr-plan.md`; Faraday rotation, `plans/frd-plan.md`.
 - §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`.
 - §10: pool from inside, `plans/pol-plan.md`, `plans/por-plan.md`; the engines' tower, `plans/pex-plan.md`, `plans/pta-plan.md`,
   `plans/mja-plan.md`, the engine `pool-engine.js`; cooling, `plans/mrb-plan.md`; the face from home, `plans/cfh-plan.md`.
@@ -1771,6 +1796,9 @@ Pacific* 127, 994.
 
 Bartlett, S. D., Rudolph, T. and Spekkens, R. W. (2007). Reference frames, superselection rules, and quantum information.
 *Reviews of Modern Physics* 79, 555.
+
+Berger, S., Pechal, M., Abdumalikov, A. A., Eichler, C., Steffen, L., Fedorov, A., Wallraff, A. and Filipp, S.
+(2013). Exploring the effect of noise on the Berry phase. *Physical Review A* 87, 060303(R). arXiv:1302.3305.
 
 Berry, M. V. (1984). Quantal phase factors accompanying adiabatic changes. *Proceedings of the Royal Society of London
 A* 392, 45–57.
@@ -1989,6 +2017,9 @@ Wigner, E. (1939). On unitary representations of the inhomogeneous Lorentz group
 
 Wootters, W. K. (1998). Entanglement of formation of an arbitrary state of two qubits. *Physical Review Letters* 80,
 2245–2248.
+
+Zhang, K., Nusran, N. M., Slezak, B. R. and Dutt, M. V. G. (2014). Measurement of the Berry phase in a single
+solid-state spin qubit. arXiv:1410.2791.
 
 Zhang, W., van Leent, T., Redeker, K. et al. (2022). A device-independent quantum key distribution system for distant
 users. *Nature* 607, 687–691.
