@@ -12,7 +12,7 @@ the corpus, Ω_m = 1/π (§12.2), is a registered prediction whose derivation is
 §6.5, gravity §6.4, cases in data §4.4, §4.5, §5.2, §8.6); a Regge hinge in half-slopes, two and three dimensions
 (§5.4; R1533, R1534); the Bell correlation's shape on hand-turned scans (§8.4; R1535); the read as the
 heat map, synchronous and combinational (§2; R1539–R1542); real against complex amplitudes (§8.1; R1548); a weak-value
-test that failed (§11; R1549).*
+test that failed (§11; R1549); arctan replaced by slopes in quantum mechanics (§8.1; R1552).*
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
@@ -1344,6 +1344,20 @@ the relative phase is a second direction: ζ's law is 1/(π(1 + |ζ|²)²), the 
 framing's own case is real, one-plane optics, linear polarization, the setting of the Bell shape test (§8.4). [exact;
 R4 killed by my standard-error measure, post hoc KS clean]
 
+**Arctan replaced** (QSL, R1552). Every place quantum mechanics turns a ratio of amplitudes into an angle by arctan holds
+in slopes and half-slopes with a count of quarter turns, as the Regge hinges do (§5.4). A state is its ratio ζ, not its
+Bloch angle 2·arctan|ζ|; a measurement along the direction whose state is η has weight
+|1 + η̄ζ|²/((1 + |ζ|²)(1 + |η|²)), the writer's cos²(Θ/2); a phase is a pair and its winding a count; a gate is its
+Rodrigues vector, half-slope times a rational axis, and two gates compose to another rationally, a half turn kept as a
+projective pair rather than a pole; a two-level mixing gives sin²2θ = 4V²/(Δ² + 4V²) and its Rabi evolution, at
+rational half-slope steps, an exact transition probability; a resonance's phase shift is the pair (E₀ − E, Γ/2), the
+count stepping once at E₀ where sin²δ = 1; polarizers set by slope give CHSH = 82/29 at 0, 1 | ±2/5 and 2√2 exactly at
+√2 − 1. All against the angle forms to 10⁻⁴⁰ or better with no trigonometric call; a root only where the energies need
+one. Born's weight is the slope's throughout, 1/(1 + s²). The angle enters with a measured amount carried in: a time
+needs one tan, tan(Ωt/2), where R1525 puts π. Textbook formulas (Cayley, Rodrigues, stereographic projection,
+Breit–Wigner); a rewriting checked to the last digit, not a claim about nature. Not tried: many entangled qubits,
+continuous variables, a phase from a path length. [exact; run 1's Q3 killed by my code, run 1b clean]
+
 ### 8.2 The duality relation [exact, data]
 
 In the DHV's angle, sin 2θ = 2hv and cos 2θ = h² − v²; a read has 2hv and h² − v² themselves. With h and v two paths' amplitudes, the fringe visibility is at
@@ -1653,7 +1667,7 @@ written before it was run and its runs recorded as they came out, the killed one
   `plans/stc-plan.md`, `runs/stc/`.
 - §8: the qubit, `plans/qbt-plan.md`; the duality relation, `plans/wvp-plan.md`, `plans/duo-plan.md`; weak values and the
   twirl, `plans/qso-plan.md`, `plans/wvr-plan.md`; Born's weight and the Bell test, `plans/born-reread.md`,
-  real against complex amplitudes, `plans/qrc-plan.md`, `runs/qrc/`; weak values, `plans/wvd-plan.md`, `runs/wvd/`;
+  real against complex amplitudes, `plans/qrc-plan.md`, `runs/qrc/`; arctan replaced by slopes, `plans/qsl-plan.md`, `runs/qsl/`; weak values, `plans/wvd-plan.md`, `runs/wvd/`;
   `plans/bnt-plan.md`, `runs/bnt/` (run 4, the shape: `runs/bnt/shape.py`, Dehlinger and Mitchell's points read from the
   arXiv source); a resonance's width, `plans/phr-plan.md`; Faraday rotation, `plans/frd-plan.md`.
 - §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`.
@@ -1698,6 +1712,8 @@ Bondi, H. (1964). *Relativity and Common Sense*. Doubleday.
 
 Bramon, A., Garbarino, G. and Hiesmayr, B. C. (2004). Quantitative complementarity in two-path interferometry.
 *Physical Review A* 69, 022112.
+
+Breit, G. and Wigner, E. (1936). Capture of slow neutrons. *Physical Review* 49, 519–531.
 
 Bridgman, P. W. (1922). *Dimensional Analysis.* Yale University Press.
 
@@ -1845,6 +1861,9 @@ Preto, M. and Tremaine, S. (1999). A class of symplectic integrators with adapti
 Hamiltonian systems. *The Astronomical Journal* 118, 2532–2541.
 
 Regge, T. (1961). General relativity without coordinates. *Il Nuovo Cimento* 19, 558–571.
+
+Rodrigues, O. (1840). Des lois géométriques qui régissent les déplacements d'un système solide dans l'espace. *Journal de
+Mathématiques Pures et Appliquées* 5, 380–440.
 
 Schumacher, R. A. and Tarbet, B. (2009). A short Foucault pendulum free of ellipsoidal precession. arXiv:0902.1829.
 
