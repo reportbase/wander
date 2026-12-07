@@ -7689,6 +7689,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1571** (7 Dec 2026; Tom: "we have another example of the cauchy stage.    the toolbars and footerbars of draw.html
+  and games.html.", then "the play is the array?", then "yes, we took liberty with the UI, that has nothing to do with
+  cauchy."): one stage and its play, in a menu. In `ring.html` and the bars built from it on 27 November (`makeRing` in
+  reportbase/draw and reportbase/games, their toolbars and footers), the stage is the slots, each at its slope s = (i −
+  f)/H from the focus, with its room; the play is the array, whatever stands at each count from the focus (the bars'
+  tools, colours and weapons; `ring.html`'s numbers, words or emoji); the focus and H are the vantage, H the zoom
+  (R226). Another array or a repaint moves no slot (`ring.html`, to 10⁻⁹; R1266, "the array is the payload"). What the
+  bars take from the array besides (H from the widest button and, in games, from the count; draw's plain row when the
+  buttons fit; the culling) is the UI's liberty and nothing to do with the Cauchy. Claude's precisions: the slots are
+  laid by the line's heat, x = s/(1 + |s|) and 1/(1 + s)² per unit of slope, not the stage's, Born's weight 1/(1 + s²)
+  (R1557, R1564; R1266's "not equal heat"), so a slot at the thumb has a quarter of the focus's room, not a half. The
+  two share the corner at half the bar, the exchange, the horizon at the ends and no mean (OFS Theorem 6(e)). Laid side
+  by side, a slot's place is the heat totalled from the focus: the line's total is rational, the stage's is the
+  arctangent, π/2 a side (R806), so a bar with no trigonometry and its horizon at its ends lays the line. The bars were
+  built from `ring.html`, so they show the split and are no new evidence for it; the found case is the games ring before
+  27 November, equal turns laid by tan, the stage's heat given, not computed (R1265). No new rule.
 - **R1570** (7 Dec 2026; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, `runs/bwl/`). The same
   share-weighted pair (Sjöqvist et al. 2000) on a second kind of apparatus, nuclear spins turned by pulses, with two
   tests added: the pair on the loop each series' own pure point measures, and the quarter turn at the hemisphere, which

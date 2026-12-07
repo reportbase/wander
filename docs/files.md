@@ -2907,6 +2907,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   a plot of the count told apart against N (27 flat from 10² to 10¹⁵); the writer's layout, 2W/N px an item (all 100 told
   apart at N = 100, none past about 1,000, no width without end). Params add `slots=1&outlines=0&writer=0&mult=&append=1`;
   hook adds `writerCounts`, `history`.
+  R1571 (7 Dec; Tom: "we have another example of the cauchy stage.    the toolbars and footerbars of draw.html and
+  games.html.", then "the play is the array?", then "yes, we took liberty with the UI, that has nothing to do with
+  cauchy."): the slots are the stage, each at its slope from the focus with its room; the array is the play; the focus
+  and H the vantage, H the zoom. What draw's and games' bars take from the array besides (H from the widest button and,
+  in games, the count; draw's row when the buttons fit; the culling) is the UI's liberty, nothing to do with the Cauchy.
+  The slots are laid by the line's heat, 1/(1 + s)² per unit of slope, not the stage's, Born's weight 1/(1 + s²)
+  (R1266's "not equal heat"); the bars were built from this page, so they show the split and are no new evidence for it.
 - `separate.html`: **two lines apart** (27 Nov 2026, SPN R1280; SEP runs 2 and 4; Tom: "1 2 3 4"), a standalone page, plain
   canvas. Two Cauchy lines set by their hyperbolic distance d and width ratio r (SEP run 2's pairs, r within e^(±d)),
   turnable about i; the bound on the split from ∫ ∂f ∂f · w dx with counted noise (w = 1/f, the draws binned), even in
