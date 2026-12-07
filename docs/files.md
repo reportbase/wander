@@ -321,7 +321,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   10⁴ states in random frames to 2·10⁻¹⁵); one qubit's amplitudes spread evenly lie as the heat itself (densest at the
   corner), two qubits' Schmidt slopes spread evenly vanish at the corner and peak at s = √2 ± 1 (Lloyd–Pagels; 10⁶
   states, KS ≤ 0.0015). In *Reads and Writes in Physics* §8.4, "Entanglement is the heat per ratio"; head, Code and data
-  and five references (Gisin, Horodecki, Jakob and Bergou, Lloyd and Pagels, Wootters, Życzkowski and Sommers).
+  and six references (Gisin, Horodecki, Jakob and Bergou, Lloyd and Pagels, Wootters, Życzkowski and Sommers).
   **For new writing: Born's weight is the SHV's heat at one slope; never say the Cauchy is not Born's weight; what is not
   Born's weight is the heat totalled, the arctangent.**
   R1556 (7 Dec; Tom: "I didn't understand.  It's a heat map, with most density at the corner", then "Yes"): TSH
