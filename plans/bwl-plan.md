@@ -714,3 +714,58 @@ then hold on a second kind of apparatus, and run 3's misses would belong to its 
 test the cone's share (B4, B5). A kill of B6 with B8 passing would put a miss in the loop as run; a kill of B8 or B9
 would say that the pair, on the loop its own pure point measures, misses on a second kind of apparatus at the errors
 stated or read.
+
+### Run 4 (7 December 2026; `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`)
+
+**Set-up, written after the figures were opened and before any number was read or compared.**
+- **The four figures are vector drawings**, with no raster, each turned into PDF by Ghostscript 10.02.1 and read with
+  `pdfplumber` 0.11.10: Du et al. 2003's Fig. 3, `Fig1.ps` in the arXiv source (titled `figure3.eps` inside; sha256
+  `7d32a1ba63898191d4b937b958105cc47f79e331412cdc1a96d83fa42d45ab96`), drawn in CorelDRAW 9; Ghosh and Kumar's
+  `fig6.eps` (sha256 `ecf122cbad12c9022518b9a75d47d30b1eb8d16ba524fce20a130a0fff58ec76`) and `fig7.eps` (sha256
+  `98b9ada842826ba1e4e4b25bc3086bf57b279a1ac19d2b2e98d2a8d1e19dcd28`), each a page of three plots beside their spectra,
+  from the Bruker Display Library; and Du et al. 2007's `4.eps` (sha256
+  `166ede4d85fb9e2e460d7413145de7a9cc8f5c955df7ff29c722057f8887eb34`), from MATLAB.
+- **Du et al. 2003.** One panel, drawn turned a quarter: the phase runs across, its ticks every 10° (labelled −180 to
+  −90 every 30°), and r runs down, its ticks every 0.1 (labelled 0.0 to 1.0 every 0.2). The tick labels and the legend
+  are outlines, not text, so each axis is set from its ticks, the labels' values read from the picture, and checked
+  against a straight line through them. The legend: open circles Ω = 180, open squares 240, open diamonds 300 (degrees).
+  Each marker is a white-filled shape with a stroked outline, its centre the point: 12 points a series and one key each
+  in the legend. The theory curves are polylines whose 10 vertices stand at the points' own r, short of the two largest,
+  straight between, so they are read back at their vertices only. No bars are drawn: each phase takes half the smallest
+  tick, 5°.
+  - **r as set does not match the figure.** The text sets r = cos(nπ/12) for n = 0 to 11, from 1 through 0 to −0.97; the
+    figure's twelve points a series lie between r ≈ 0.13 and 1, none at or below 0, at places that look like cos(nπ/24),
+    half the text's angles. The text's values cannot be given to these points (six of them are 0 or less), so the rules'
+    fallback is taken: r as the figure places each point, the places compared with cos(nπ/24) and reported.
+  - **The branch.** The 240 and 300 curves run from near −Ω/2 at the largest r toward −180° as r falls, and the 180
+    curve stands at −90° for every r: the continuous branch through a half turn at r = 0, for 240 and 300 the caption's
+    principal arctangent moved by a half turn. The prediction takes the drawn branch.
+  - **B9 is tested on a whole series here**: Ω = 180 is the hemisphere, its 12 points with r from about 0.13 to 1.
+- **Ghosh and Kumar.** Only the three plots on the left of each page are read. Each point is a stroke of no length with
+  a round cap about 7.4 pt across, its place the point: six a panel in Fig. 6 and nine in Fig. 7. Each theory curve is
+  drawn in pieces (one of 100 points, and one of 12 or a short line before it) and is read back where the points stand.
+  The axes are text labels on ticks: Fig. 6's shifts every 10° with no ticks between, Fig. 7's visibilities every 0.1 in
+  (a) and 0.2 in (b) and (c), r every 0.2; each label is matched to its nearest tick and each axis checked against a
+  straight line through them. No bars: half a tick is 5° for the shifts, 0.05 for (a)'s visibilities and 0.1 for (b)'s
+  and (c)'s. r as the figure places it (not every α is stated), the places compared with cos α at whole tens of degrees
+  and, for Fig. 7(b)'s first, cos 89°, and reported. The shift curves fall from 0 at r = 0 (the principal branch); the
+  visibility curves are the formula as printed, v₀ = 1: (a)'s from 0.5 at r = 0, (b)'s the line v = r, (c)'s the line
+  v = 1. B7's second part has Fig. 7(b)'s nine points.
+- **Du et al. 2007.** Four panels; the red circles (Sjöqvist's phase), 13 a panel, are read, and the blue squares
+  (Uhlmann's) are not. Each circle is a stroked outline, its centre the point. The axes are text labels on ticks (θ_s in
+  degrees every 30°, the phases every 50° above and 10° below, r every 0.5), each axis checked against a straight line
+  through its labelled ticks. The settings are taken as set, θ_s = 7.5k° and r = k/12, the points' places compared with
+  them and reported. The red curves are polylines of 13 vertices at the points' settings, read back at the vertices
+  only. Errors ±3° as stated; no bars are drawn.
+  - **The curves' branch is not the plan's reading of the authors' formula.** The red curves fall from 0 at θ_s = 0 to a
+    half turn at π/2, and from 0 at r = 0 to the pure loop's phase at r = 1: the cone's own phase, ∓v² of a full turn,
+    with the system's sign kept, not the half turn moved that the plan read from the authors' formula with the system's
+    turn left out. By the rules the prediction takes the curves' branch, so the pair is laid on the cone's phase as
+    drawn, Ω/2 = π(1 − cos θ_s) in the writer's form. How a turn of the ancilla alone carries the system's sign the text
+    does not say.
+  - The points at θ_s = 0 and π/2, where the two phase factors are one, stay in B6's χ² as counted phases of Fig. 4 and
+    are also reported apart, as the plan says.
+- **Counts.** B6 over 36 phases (Du et al. 2003), 18 shifts (Ghosh and Kumar) and 52 phases (Du et al. 2007). B7 over
+  Ghosh and Kumar's 27 visibilities, its second part over 9. B8 anchored on each series' point at r = 1 (Du et al.
+  2003's three series, the three panels of Ghosh and Kumar's Fig. 6, the two lower panels of Du et al. 2007's Fig. 4),
+  over 33, 15 and 24 points. B9 over 14: Du et al. 2003's 12 at Ω = 180 and Du et al. 2007's two at θ_s = 60°.
