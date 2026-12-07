@@ -312,6 +312,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1536 (7 Dec; Tom: "Update the essays and demos"): R1533–R1535 in essays 2 (the Bell shape in its "In physics"), 13
+  §4 (Gauss–Bonnet on flat triangles as a count and a sign) and 33 (curvature's twin of GSH, Flamm's paraboloid),
+  notes on `plane-sphere.html` and `one-read.html` and their `demos.html` cards; visible wording only, no new claim.
   R1535 (7 Dec; Tom: "Yes, search for the Bell data", then "Yes" to digitising Dehlinger and Mitchell): a search for
   public Bell scans (Tarrago Velez et al. 2020 the only raw-count scan, its angle calibrated by arccos(2T − 1), so the
   cosine built in; the loophole-free and Big Bell Test data CHSH settings only). BNT run 4 (`runs/bnt/shape.py`),

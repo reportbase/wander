@@ -535,6 +535,14 @@ field integrated with no π giving the angle the pair names. The pieces are clas
 identity, one join coming home and one reaching the horizon, is ours. It says how to state the sum, not how gravity
 does it.
 
+Curvature has the same twin (RGH, RG3; R1533, R1534). In Regge's discrete geometry a vertex of flat triangles carries
+its curvature as a deficit, 2π less its corners; kept as half-slopes multiplied round the vertex, the deficit, its
+sign and its branch at ±π need no angle and no π. On Flamm's paraboloid, the slice of space round a Schwarzschild mass,
+every deficit comes out negative, agrees with the arccos form to fifty digits, and over its area converges to the
+slice's curvature −r_s/(2r³) at second order. In tetrahedra the deficit sits on an edge, and the hinge is exact with
+one root, the edge's own length. π returns with the deficit as an angle and with Regge's action, the part that makes
+it gravity rather than geometry.
+
 Three checks followed (R1302). On real ground, the Březno tunnel's profiles: the curve's area gives the tunnel's missing
 mass, 71 and 61 tonnes a metre against 75 to 97 from its size and the clay, roughly right; but a survey a hundred metres
 wide, its trend taken from its ends, keeps only about half the area, and how much depends on the depth, so on real ground
