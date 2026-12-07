@@ -605,6 +605,16 @@ negative, equals the arccos form to 50 digits, and over its area converges to K 
 deficit per vertex falling as 1/r. π enters with the angle, the total 4π, Regge's action and the mesh's cos and sin.
 [exact: RGH; nothing killed]
 
+In three dimensions (RG3) curvature sits on an edge, and each tetrahedron round it gives one factor (e·e)(a·b) −
+(e·a)(e·b) + i·|e|·det(e, a, b) whose argument is its dihedral angle; the product round the edge and a count of
+quarter turns hold the deficit, its sign and its branch. With rational coordinates the one irrational is the edge's
+own length, shared by every tetrahedron round it, so the hinge is exact in Q(√(e·e)) (a flat star round (1, 1, 2): a
+positive rational after four quarter turns; 42 curved mixes to 10⁻⁵⁰); from lengths alone each tetrahedron brings
+√(36V²), rational exactly when it has rational coordinates, a new root otherwise (five regular tetrahedra: the product
+in Q(√2), deficit 2π − 5·arccos(1/3)). [exact: RG3; nothing killed] Prior work: the dihedral as an atan2 pair and
+Mazonka's solid angle as the argument of one product (2012) are in print; their combination for Regge deficits and a
+π-free Gauss–Bonnet was not found at snippet depth (`plans/rgh-literature.md`).
+
 ### 5.5 A black hole: three things in one number [exact, data]
 
 There is read geometry and write geometry. Read geometry is the observer's: directions from one standpoint, no size,

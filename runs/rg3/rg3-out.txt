@@ -1,0 +1,16 @@
+Q1 flat edge, 4 alpha + 4 beta: product [4, 1, 0]  trig/float-root calls: 0
+   positive rational after four quarter turns: True
+Q2 curved edges
+   3+3: product [3, 1, 0]  quarter turns 3 (3 means pi*3/2 + arg; pure -i direction if B=0 at n=3)
+   mixes 42  worst |exact - arccos| = 2.14e-50  trig calls on the exact path: 0
+   e.g. 5a+4b: [(5, 4, 4, '-0.927295')]  3a+3b: [(3, 3, 3, '1.5708')]
+Q3 frames
+   (a) random rational frames: arguments identical: True  trig calls: 0
+   (b) tilted edge e=(1,1,2), D=6: product [4, 7900913664000000, 0]  trig calls: 0
+       positive rational after four quarter turns: True  factors in Q(sqrt6): True
+Q4 lengths only (Cayley-Menger)
+   every 36V^2 a rational square (one square class, D): True ; lengths route equals the coordinate route exactly: True
+Q5 five regular tetrahedra of edge 1
+   product [3, 0 + 11/512*sqrt(2), 241/1024]  quarter turns 3  signs A,B: 1 1
+   deficit 0.128388220476  classical 0.128388220476  |diff| 0.0
+Q6 scale x7/3: real part x k^4: True  imaginary x k^4: True
