@@ -312,6 +312,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1543 (7 Dec; Tom: "Update the essays and demos"): R1540–R1542 (the read is the heat map, synchronous,
+  combinational) in essays 12 §3, 14 §6, 16 §1 and 17 §2, notes on `cauchy-map.html` and `array-sweeps.html` and their
+  `demos.html` cards; visible wording only, no new claim.
   R1542 (7 Dec; a Gemini note pasted by Tom, no words of his own): two terms added to R1541's paragraph by R863: a
   read is combinational, not sequential (what it holds depends only on what arrives now, no stored state, no clock;
   R649, R652), its fineness K whatever N; state, order and time begin where a write latches the frame (R1316) or a

@@ -304,6 +304,12 @@ The arctangent conflates the sweep to make it look like an index (Tom's words): 
 and the steps are where the geometry is easiest to see. Whether that matters is a preference; that it is a difference is
 not (*Reads and Writes* §1, after "Collapsing the tower is such a law").
 
+What the arctangent hides is what a read is (R1540). A read is the heat map itself, the heat at every reading of the
+sweep at once: 1/(1 + s²) counted per slope, highest at home, and hv counted per ratio, highest at the corner, one
+heat in two charts. Arctan takes that map and hands back one number, the heat added up from home to one reading, as
+though the read were a point on a finished dial. As the read holds it, the map is unnormalized, with no total and no
+π; making it a probability takes the sum π/2, the dual vantage's.
+
 ## 7. It has been done
 
 This is not only a way of talking. The draw project's Tangent Bridge, the theorem behind its curve format, was proved in
