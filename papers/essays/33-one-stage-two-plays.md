@@ -3,7 +3,7 @@
 *The thirty-third of a series of essays on what can be known from where one stands. Draft, 24 November 2026; brought up
 to FCL's twelfth run on 25 November, and to ORB's orbit (§13) the same day; on 25 November too, bodies, motion and light's delay (§14, GDI, MVM, LDL, ACC and COS,
 `plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`, `plans/cos-plan.md`), and one premise for light and gravity (§15, CLM, LGS, LNS, `plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`); on 26 November, a read laid over a pull and a rock let go (§16, CRC, `plans/crc-plan.md`, `runs/crc/`). It writes up these tests and three earlier ones: GRV (`plans/grv-plan.md`, `runs/grv/`), the twelve runs
-of FCL (`plans/fcl-plan.md`, `runs/fcl/`) and ORB runs 2–8 (`plans/orb-plan.md`, `runs/orb/`). On 30 November §19 gained the stage's order, the Cauchy, then the inverse square, then gravity (ISD, `plans/isd-plan.md`, `runs/isd/`, R1343, R1344), and a write's take in all directions (R1345, R1435). On 7 December §19 gained a third play on the same stage, a measurement (R1560, R1561), and the title took it in (R1566; the file keeps its first name, so links hold); the same day, the stage was found one law on a line and a pair on a plane (PFL, `plans/pfl-plan.md`, `runs/pfl/`, R1564). Every run but one had its predictions committed before it ran (the exception,
+of FCL (`plans/fcl-plan.md`, `runs/fcl/`) and ORB runs 2–8 (`plans/orb-plan.md`, `runs/orb/`). On 30 November §19 gained the stage's order, the Cauchy, then the inverse square, then gravity (ISD, `plans/isd-plan.md`, `runs/isd/`, R1343, R1344), and a write's take in all directions (R1345, R1435). On 7 December §19 gained a third play on the same stage, a measurement (R1560, R1561), and the title took it in (R1566; the file keeps its first name, so links hold); the same day, the stage was found one law on a line and a pair on a plane (PFL, `plans/pfl-plan.md`, `runs/pfl/`, R1564), and why it is the Cauchy, by two routes that name no paint (R1573). Every run but one had its predictions committed before it ran (the exception,
 on measured data, is said in §11), and the kills are gathered in §17. Every number below is from those runs. It began as
 exploration and ends on one ruling (§18): a place with no facing is not a look (since R1318 a faceless read, R1418; since R1435 a take). The pull is never
 called a look, and nothing here is new physics. The mathematics is classical throughout and is named where it is used; the sorting is the series' own,
@@ -635,7 +635,7 @@ each joined to its opposite by subtracting.
 
 ## 19. What it changes
 
-For the series, twelve things, each a reading.
+For the series, thirteen things, each a reading.
 
 A read has a face, and a write has lost it (R1316; Tom, 29 November: "The natural world records it's reads as writes. A
 write has already been written. It's lost is face, writes are faceless, but writes organize into shv reads, which creates
@@ -708,6 +708,26 @@ Only on a line is the stage one law (PFL, R1564). On a plane it is a pair, the s
 counted plainly lands as the 2D Cauchy, half within √3 of the foot, and counted through a face as Born's weight
 squared, half within the corner. An even spread of complex qubit states has the second form, the phase doing what a
 face does; no read meets these spreads (R1558).
+
+Why the stage is the Cauchy can be proved, and the proof says what the stage can hold (R1573; Tom, 7 December: "i think
+thats what we should try to prove, that cauchy is a stage, and it can host different physics."). There are two routes,
+and neither names a paint. The first is turning. Turn a lighthouse's lamp evenly and the places its beam meets a
+straight shore are spread as the Cauchy, the one law on the shore that every turn of the lamp leaves as it was. The
+second is stacking. If a spread is set by a height alone, with no other length, the same on both sides of the foot, and
+the spread from two heights together is the one from each laid over the other, it is the Cauchy and nothing else, Lévy's
+stable law of index 1; had the squares of the widths stacked instead, the same steps would give the Gaussian. Each play
+comes in by a route, through its own physics. A look and a measurement come in by turning. A pull comes in by both: over
+a sheet its downward part counts the mass evenly over the directions, the weight the stage's and the mass the play, and
+above the masses the pull at one height is the pull at a lower one carried up, Newton's law having no length of its own.
+It is still not a look. A line fading in a spectrum comes in by stacking, in frequency: independent fadings add their
+rates, and the width is the rate. A spread whose widths add as squares, a gas's thermal velocities or an instrument's
+noise, is the Gaussian and never the stage; a measured line is the stage's shape with the blur of the atoms' velocities
+laid over it. One walk shows both: a random walker's spread after a set time is Gaussian, and where it first meets a
+line from a height is the Cauchy, because what adds there is the height. Three cases have kept to their routes on
+measured data, with the shape fixed beforehand: a line's width against its lifetime, a tunnel's depth from its dip's
+width, and Born's weight's shape on hand-turned polarizers. On all three the stage's account and the textbook's agree,
+which is a result of its own (below). Stacking itself has not been tried on data. The mathematics is in print, the
+stable laws Lévy's; reading it as a stage is the series'.
 
 The heat and the paint come apart. Tom, 25 November: "classical does not distinguish the payload from the heat. We show
 that gravity is separate from the heat". The classical formula does have two factors, a weight over directions and the
@@ -787,4 +807,8 @@ front. That is why it can show which way is down.
   findings in the read write papers and essays for later confirmations."
 - `plans/isd-plan.md`, `runs/isd/` (run 1, nothing killed). Tom, 30 November: "The basline might me cauchy actually";
   "So cauchy then inverse square law then gravity"; "A write has no face, so it reads in all directions."
+- R1573 (Tom, 7 December: "i think thats what we should try to prove, that cauchy is a stage, and it can host different
+  physics.", then "3"): P. Lévy, *Calcul des probabilités*, Gauthier-Villars, 1925, and W. Feller, *An Introduction to
+  Probability Theory and Its Applications*, vol. II, 2nd ed., Wiley, 1971, ch. VI §1 (the stable laws); *Reads and
+  Writes in Physics* §2, "Why the Cauchy: two routes", where the proof is given in full.
 - SPN rulings cited: R890, R967, R1173, R1174–R1178, R1180–R1183, R1197–R1202, R1318, R1319, R1343–R1345, R1435.

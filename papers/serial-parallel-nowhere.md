@@ -7689,6 +7689,31 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1573** (7 Dec 2026; Tom: "i think thats what we should try to prove, that cauchy is a stage, and it can host
+  different physics.", then "3", of Claude's three ways on: an exact run, a data plan, or writing it up): why the stage
+  is the Cauchy, written up in *Reads and Writes in Physics* (§2: "Why the Cauchy: two routes", "What the stage hosts,
+  and what is never the stage", "What data can do"; the abstract and the header; §12.2, "Stacking on measured data") and
+  in essay 33 §19, a thirteenth reading. Two routes, either forcing the Cauchy, neither naming a paint. Turning: the one
+  law on the line that every turn about the standpoint carries into itself, a turn moving the chart by a real Möbius map
+  (Knight 1976; McCullagh 1996). Stacking: a weight set by the standpoint's height alone, the same on both sides of the
+  foot, whose heights stack (the weight from a + b the weight from b laid over the weight from a) is the Cauchy, the
+  symmetric stable law of index 1 (Lévy 1925; Feller 1971, ch. VI §1); the proof is given in §2
+  (φ(at)·φ(bt) = φ((a + b)t), φ never zero, ln φ additive, φ = e^(−γ|t|)), and with the squares of the widths stacking
+  the same steps give the Gaussian. On a plane either route gives the 2D Cauchy counted plainly, through a face Born's
+  weight squared (R1564). The census: a look and a measurement by turning; a pull by both, the vertical take over a
+  sheet counting the mass evenly over the taker's directions, 2G∫σ(X + as)·ds/(1 + s²), and above the masses carried up
+  by Laplace's equation, Newton's law having no length of its own (a pull still not a look); a fading line by stacking
+  in frequency, independent fadings' rates adding and the width the rate. The sort: a spread whose widths add as squares
+  (a cloud diffusing for a set time, thermal velocities, an instrument's noise) is the Gaussian and never the stage; a
+  Voigt profile is the stage's Lorentzian with the Doppler Gaussian laid over it; a Brownian walker's spread at a set
+  time is Gaussian and its landing from a height the Cauchy. Data: where both apply the stage's account and the
+  textbook's agree (R950), the agreement a result (R1189); three cases met their routes before, the shape fixed
+  beforehand (Γτ = 1 on five transitions, §4.3; FCL run 11, §6.4.4; BNT run 4, §8.4); stacking itself has not been put
+  to measured data (§12.2). Claude's precisions, against what Claude said before the write-up: the pull meets turning
+  too, not stacking alone, its vertical take over a sheet being even over the taker's directions; and a Gaussian spread
+  is "never the stage", laid over one, not "paint", since an instrument's noise is laid over a reading without being
+  what arrives. No run; the proof is in the text and not run; the routes are in print, and reading them as what makes
+  the Cauchy a stage, the census by route and the sort are a reading. No new rule.
 - **R1572** (7 Dec 2026; Tom: "the dial is another example of the cauchy stage"): the calendar's dial
   (reportbase/calendar `dial.js`, written again in `dial-bridge.html`) is one stage and its play, and it lays the
   stage's own heat. A place is c = H·sinh ζ and the needle stands at gd ζ, so the needle turns 1/(1 + s²) per unit of

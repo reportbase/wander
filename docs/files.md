@@ -312,6 +312,17 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1573 (7 Dec; Tom: "i think thats what we should try to prove, that cauchy is a stage, and it can host different
+  physics.", then "3", of Claude's three ways on: an exact run, a data plan, or writing it up): **why the stage is the
+  Cauchy, by two routes that name no paint**, in *Reads and Writes in Physics* §2 ("Why the Cauchy: two routes", "What
+  the stage hosts, and what is never the stage", "What data can do"), the abstract, the header, §12.2 ("Stacking on
+  measured data") and the references (Knight 1976, McCullagh 1996, Lévy 1925, Feller 1971), and in essay 33 §19 (a
+  thirteenth reading; its header and Sources) and its `essays.html` card. Turning: the one law on a line that every turn
+  about the standpoint keeps. Stacking: a weight set by a height alone, even about the foot, whose heights stack, is the
+  symmetric stable law of index 1, the proof in four lines; with the squares stacking, the Gaussian. A look and a
+  measurement come by turning, a pull by both, a fading line by stacking in frequency; a spread whose widths add as
+  squares is never the stage. Three cases met their routes on data before (§4.3, §6.4.4, §8.4); stacking on data is
+  open. No run: the proof is in the text, not run. No new rule.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any
