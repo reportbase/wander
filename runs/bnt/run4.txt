@@ -1,0 +1,11 @@
+fig3 alpha=0     n=19  cos chi2   10.24 (p 0.854)   tri chi2    39.50 (p 0.000922)   c/b -0.0057 ± 0.0229
+fig3 alpha=45    n=19  cos chi2   21.21 (p 0.171)   tri chi2    47.89 (p 4.95e-05)   c/b -0.0322 ± 0.0303
+fig3 alpha=90    n=19  cos chi2   14.59 (p 0.555)   tri chi2    39.58 (p 0.000898)   c/b +0.0131 ± 0.0227
+fig3 alpha=135   n=19  cos chi2   12.73 (p 0.693)   tri chi2    26.48 (p 0.0476)   c/b +0.0389 ± 0.0323
+fig6 alpha=0     n= 4  cos chi2    1.99 (p 0.159)   tri chi2     1.99 (p 0.159)   c/b n/a
+fig6 alpha=90    n= 4  cos chi2    0.52 (p 0.473)   tri chi2     0.52 (p 0.473)   c/b n/a
+fig6 alpha=45    n= 4  cos chi2    4.20 (p 0.0404)   tri chi2     4.20 (p 0.0404)   c/b n/a
+fig6 alpha=135   n= 4  cos chi2    0.15 (p 0.696)   tri chi2     0.15 (p 0.696)   c/b n/a
+Q1 every cosine fit p > 0.001: True
+Q2 triangle worse on every scan: False; summed chi2 cos 65.62, tri 160.30, difference 94.68
+Q3 c/b over the Fig. 3 scans: +0.0028 ± 0.0130; from 0: 0.22 sigma; below 1/9 by 8.31 sigma
