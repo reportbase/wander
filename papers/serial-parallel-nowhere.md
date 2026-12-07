@@ -7689,6 +7689,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1563** (7 Dec 2026; Tom: "add it to inverse-square.md"): R1561 in `papers/inverse-square.md`, "From one vantage",
+  after ISX and PRX: Born's weight is ISX's share, its far chart the inverse square's form in a ratio of amplitudes, its
+  two outcomes complements, half each at the corner of that pair; for quanta the law in distance comes back only where
+  they cross space from a point, the law of flux met one click at a time. No new run, no new rule.
 - **R1562** (7 Dec 2026; Tom: "update the essays and demos"): R1560 and R1561 carried into essays 2, 4, 17, 23 and 33
   (essay 33 §19 a twelfth reading: a measurement the stage's third play, the plays very different, no paint the
   Cauchy's, the inverse square's form as Born's weight's far side in a slope, the SHV and DHV framing beyond the stage

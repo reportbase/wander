@@ -312,6 +312,15 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1563 (7 Dec; Tom: "add it to inverse-square.md"): R1561 added to `papers/inverse-square.md`, "From one vantage",
+  after ISX and PRX, as "The same share in a measurement": Born's weight, 1/(1 + s²) with s the ratio of the amplitudes
+  in the analyser's basis, is ISX's curve; flat near, 1/s² far (off by exactly 1/(1 + s²), as the disc's), the two
+  outcomes complements under s ↔ 1/s, half each at the corner of that pair (the amplitudes equal); the square in a ratio
+  of amplitudes, not a distance, so a measurement has the share's far chart and not the law in d; for quanta the law in
+  distance comes back only where they cross space from a point (a spherical wave's chance of a click per unit area,
+  1/r²; on a flat detector the 2D Cauchy), the law of flux met one click at a time, which as a reading gives out where
+  too few arrive (§1's scope). Marked exact by ISX and QSL, Born's rule and the spherical wave physics, the sorting a
+  reading. No new run, no new rule.
   R1562 (7 Dec; Tom: "update the essays and demos"): R1560 and R1561 carried into the essays and the demos. Essay 33
   (*One stage, two plays*): a header line; at the end of §1, a measurement a third play on the same stage; in §19 a
   twelfth reading (was eleven): a measurement stands on the stage (Born's weight its heat at one slope, the arriving

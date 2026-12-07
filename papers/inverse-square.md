@@ -214,6 +214,22 @@ ln ρ (post hoc), the best corner within 0.8% of the geometric mean. ISX's squar
 its own corner, 1.116 half-sides, the square misses by 1.2·10⁻⁴. P7 and P8 were killed by my bound (10⁻³), not by a
 pairing. [exact; each formula classical; the rule by the symmetry of the log-radii a reading, not searched for]
 
+**The same share in a measurement** (7 December; R1561, R1563). Born's weight has the disc's form. A state passes an
+analyser with chance 1/(1 + s²), s = |ψ₁/ψ₀| the ratio of its amplitudes in the analyser's basis, block over pass
+(*Reads and Writes in Physics* §8.1, QSL): ISX's curve, with s in the place of d/a. It reads in ISX's three parts. Near
+(s small) it is flat: the state almost always passes. Far (s large) it falls as 1/s², the inverse square's form, off
+from it by exactly 1/(1 + s²) as the disc's is: a state nearly crossed with the analyser passes about once in s² copies.
+And s ↔ 1/s makes the two complements, here the two outcomes: the block at s is the pass at 1/s, half each at the corner
+of that pair, the two amplitudes equal. The square is in a ratio of amplitudes, not in a distance. ISX's inverse square
+in d needs the size a carried in, and item 2's count gives a length only with an amount held fixed; a measurement has
+neither a size nor a distance, so it has the share's far chart and not the law in d: the stage's far side, not its
+height in space (R1343). For quanta the law in distance comes back only where they cross space, sent evenly from a
+point: an outgoing spherical wave falls as 1/r in amplitude, so the chance of a click per unit area falls as 1/r², the
+same total crossing every sphere about the source (§1's conservation in three dimensions), and on a flat detector d away
+the clicks land as the 2D Cauchy, its height at the foot falling as 1/d². That is the law of flux met one click at a
+time, and as a reading it gives out where too few arrive (§1, its scope). [exact (ISX, QSL); Born's rule and the
+spherical wave are physics, quoted; the sorting is a reading]
+
 ## 1. The law as physics holds it
 
 - **Derived from conservation and three dimensions** [physics]. A point source sends a fixed amount per second. With
