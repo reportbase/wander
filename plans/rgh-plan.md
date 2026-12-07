@@ -68,3 +68,37 @@ Three dimensions (dihedral half-slopes, a root each) not tried here.
 ## Runs
 
 (below, as they come out; nothing above this line edited after the run)
+
+### Run 1 (7 December 2026; `python3 runs/rgh/rgh.py`, 1.5 s; output `runs/rgh/rgh-out.txt`)
+
+Nothing killed.
+
+- **R1, not killed.** Apex half-slopes 3/4 (5–5–6) and 4/3 (5–5–8), exact. Two of each: W = −625/144 exactly, two
+  quarter turns, flat. 44 mixes of 1 to 8 triangles: 2·atan(t_ε), taken with its quarter-turn count, against
+  2π − Σ arccos, worst 1.8·10⁻¹⁵. Zero trigonometric calls and no roots on the exact path. Signs: fewer than flat
+  positive (one 5–5–8: +; 5–5–6 with 5–5–8: +), more negative. t_ε exact: 4/3 for 6+6+8, 7/24 for 6+6+6+8. Three of
+  each sits at ε = −π exactly, where −B/A is infinite (A = 0): found by the run, not planned, the branch of correction 1.
+- **R2, not killed** (an identity): every half-slope the same Fraction under k = 7/3 and 10⁶.
+- **R3, not killed.** The 13–14–15 corners' half-slopes are 1/2, 4/7, 2/3; W = (65/42)·i exactly, one quarter turn with
+  B = 0, so ε/2 = π/2 and ε = π, where −B/A has no value.
+- **R4, not killed.** The 13–14–15 disphenoid: the product of −W̄ over its four vertices is 17850625/3111696, a positive
+  rational, after exactly four quarter turns (χ = 2). The square double pyramid with 5–5–6 faces (apex corner half-slope
+  3/4, equator corners 1/2): 152587890625/4294967296, positive, four quarter turns. Gauss–Bonnet as a count and a sign,
+  no π.
+- **R5, not killed.** Flamm's paraboloid, rings from u = 1 to 6 (one vertex a ring checked, the others alike by the
+  ring's symmetry up to the stagger):
+
+  | N | interior rings | all deficits negative | half-slope against arccos | density/K − 1 (max) | slopes, outer half |
+  | --- | --- | --- | --- | --- | --- |
+  | 64 | 37 | yes | 2.1·10⁻⁵⁰ | 1.39·10⁻³ | deficit −1.001, density −3.0 |
+  | 128 | 75 | yes | 2.7·10⁻⁵⁰ | 3.67·10⁻⁴ | −1.0, −3.0 |
+  | 256 | 151 | yes | 2.1·10⁻⁵⁰ | 9.4·10⁻⁵ | −1.0, −3.0 |
+
+  The error falls 3.78× and 3.89× a doubling (second order). The mesh took 4,992 to 78,336 cos and sin (writing it); the
+  deficits took no trigonometric call and four square roots a corner (three lengths from squared lengths, one half-slope).
+
+What it shows: a two-dimensional Regge hinge's deficit, its sign, its branch at ±π and the closed surface's Gauss–Bonnet
+total are all held exactly by half-slopes and a count of quarter turns, with no angle and no π; on a smooth curved
+surface the half-slope deficit is the classical one to 50 digits and converges to the curvature at second order. π enters
+where the paste said: the deficit as an angle, the total 4π as a number, Regge's action and its variation, the mesh's
+cos and sin. Prior work for half-slope Regge calculus not searched. Three dimensions not tried.

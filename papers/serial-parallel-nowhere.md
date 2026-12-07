@@ -7689,6 +7689,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1533** (7 Dec 2026; a plan pasted by Tom, "a π-free Regge hinge (call it RGH)"): RGH (`plans/rgh-plan.md` +
+  `runs/rgh/rgh.py`, exact, 1.5 s, nothing killed). Claude's check of the paste first: −B/A holds only for |ε| < π
+  (the pair and a quarter-turn count carry the branch); the Schwarzschild slice is not root-free (one square root a
+  corner, the mesh's cos and sin); what falls as 1/r³ is the density, the deficit per vertex as 1/r; the scale test an
+  identity; "a read of the writes" not taken (R1486). Added: Gauss–Bonnet as a count and a sign. Results: Heronian
+  hinges exact (5–5–6 and 5–5–8, two of each W = −625/144), 44 mixes against arccos to 1.8·10⁻¹⁵, zero trig; 13–14–15
+  corners W = (65/42)·i, ε = π; two closed surfaces positive rationals after four quarter turns; Flamm's paraboloid
+  every deficit negative, the arccos form to 10⁻⁵⁰, density/K − 1 1.4·10⁻³ → 9.4·10⁻⁵ at second order. Physics paper
+  §5.4. Prior work not searched; 3D not tried.
 - **R1532** (7 Dec 2026; Tom: "Fold §13 into the physics paper's sections"): the physics paper's §13 folded in and
   removed. Light: the disc's share and which sources pair into §6.1, the same share elsewhere (RWX, BLS) and Brewster
   on an absorbing surface (ABR) a new §6.5. Gravity: §13.2 and the old §6.4 one account in §6.4, four subsections
