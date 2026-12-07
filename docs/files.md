@@ -312,6 +312,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1554 (7 Dec; Tom: "Update the essays and demos"): QSL (R1552) in essay 2's "In physics", the Bell note on
+  `one-read.html` and its `demos.html` card. No new claim; the corner/Tsirelson remark kept out (untested).
   R1553 (7 Dec; Tom: "Update the physics paper"): QSL (R1552) in *Reads and Writes in Physics* §8.1, "Arctan replaced",
   after QRC; the head and Code and data name it; Breit and Wigner 1936 and Rodrigues 1840 in the references. No new claim.
   R1552 (7 Dec; Tom: "Does quantum use arctan", then "Let's re place arctan"): QSL (`plans/qsl-plan.md` + `runs/qsl/`),

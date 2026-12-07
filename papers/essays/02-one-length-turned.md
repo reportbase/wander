@@ -655,7 +655,11 @@ cosine in the doubled angle, and not a line in the angle: on a teaching lab's sc
 (Dehlinger and Mitchell 2002), the coincidences are a pure second harmonic, the line's third harmonic excluded at 8σ
 (BNT run 4, R1535); quantum mechanics passing, no mechanism. And the read's heat, the Cauchy over the slope ψ₁/ψ₀, is exactly the uniform
 measure on pure states when the amplitudes are real; with complex amplitudes the relative phase adds a second direction,
-the law becomes 1/(π(1 + |ζ|²)²) and only the corner is kept (QRC, R1548). And interference has the arc's two
+the law becomes 1/(π(1 + |ζ|²)²) and only the corner is kept (QRC, R1548). Nothing measured there needs arctan: each place quantum mechanics turns a
+ratio of amplitudes into an angle (the state, a measurement, a gate, a mixing, a resonance's phase shift, a polarizer's
+setting) holds exactly in slopes and half-slopes with a count of quarter turns, every probability rational in the
+slopes; polarizers set by slope give a rational Bell violation, 82/29, and the bound 2√2 at the slope √2 − 1. The angle
+comes in with a time carried in as an amount, one tan (QSL, R1552). And interference has the arc's two
 numbers as a bound: visibility at most 2hv, predictability |h² − v²|, V² + P² ≤ 1, full visibility only at the corner.
 All textbook; what the sort adds is where each part sits (*Reads and Writes in Physics*
 (`../reads-and-writes-physics.md`), §4.2, §8.1, §8.2, §8.4).
