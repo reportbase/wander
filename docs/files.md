@@ -312,6 +312,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1539 (7 Dec; seven edits to *Reads and Writes* by Gemini, pasted by Tom with no words of his own): by R863 one
+  taken, as one paragraph after §5's "The hot spot", "The same heat, counted per ratio": per unit of ln s the read's
+  heat is hv (2hv = sech(ln s), highest at the corner), per unit of (ln a, ln b) in space h·v·v₂ (highest at the
+  triple corner), the peak at home being the heat per unit of slope; checked exactly. Not taken: its header recasting
+  Ω as a density "held whole at once" (the read is the sweep from the thumb forward, R1524; holding whole is the
+  DHV's); the "curved density cone" that "carves" a lobe (gives the read a shape, R728, R701); edits 2, 3, 6, 7,
+  already made in R1537 in nearly the same words.
   R1538 (7 Dec; Tom: "Update the physics paper"): *Reads and Writes in Physics* brought to R1530–R1537: a head line
   naming what came in since (the folded light, gravity and data sections, the Regge hinges §5.4, the Bell shape §8.4);
   the three-column table's read total now "none: the sweep, no total" (R1524); four leftover "the sorting ours" / "no

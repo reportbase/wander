@@ -7689,6 +7689,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1539** (7 Dec 2026; seven edits to *Reads and Writes* by Gemini, pasted by Tom with no words of his own): by R863
+  one taken, as one paragraph after §5's "The hot spot", "The same heat, counted per ratio": per unit of ln s the
+  read's heat is hv (2hv = sech(ln s), highest at the corner), per unit of (ln a, ln b) in space h·v·v₂ (highest at
+  the triple corner), the peak at home being the heat per unit of slope; checked exactly. Not taken: its header
+  recasting Ω as a density "held whole at once" (the read is the sweep from the thumb forward, R1524; holding whole is
+  the DHV's); the "curved density cone" that "carves" a lobe (gives the read a shape, R728, R701); edits 2, 3, 6, 7,
+  already made in R1537 in nearly the same words.
 - **R1538** (7 Dec 2026; Tom: "Update the physics paper"): *Reads and Writes in Physics* brought to R1530–R1537: a
   head line naming what came in since (the folded light, gravity and data sections, the Regge hinges §5.4, the Bell
   shape §8.4); the three-column table's read total now "none: the sweep, no total" (R1524); four leftover "the sorting
