@@ -581,3 +581,136 @@ met twice, once in H and V counts and once in the fringe. Point by point the sha
 stated errors; whether the errors stated are too small or the loop as run parted from the lune (a plate not half-wave at
 the light used would bend it, and neither the laser's wavelength nor the plates' design is stated; a reading, not
 tested), the figure cannot say. The cone's share (B4, B5) stands where HOL and runs 1 and 2 left it.
+
+### Run 4 plan: the same pair on nuclear spins (7 December 2026; written before any figure of run 4 was opened)
+
+**Why.** Run 3 killed B6 and B7 point by point and could not say why: "whether the errors stated are too small or the
+loop as run parted from the lune …, the figure cannot say." Asked "whats next", Claude offered the same prediction on
+another kind of apparatus, nuclear spins turned by radio-frequency pulses, and a test at the point run 3 says no purity
+can move, the quarter turn at the hemisphere; Tom said "go". Looked at after run 3's record, and not counted: with the
+loop taken from the laser's own pure point at the same setting (−92.43° ± 0.99° at 44.985°, where the loop as set gives
+−90°), the four mixed points of (e)'s last column stand 0.2 to 2.3 combined errors from the pair, among them the
+r = 0.38 point that run 3 found 7 errors off. So here the pair is put both on the loop as set (B6) and on the loop as
+each series' own pure point measures it (B8), which parts the two causes.
+
+**Sources (found 7 Dec; text read, no figure opened).**
+- **Du, Zou, Shi, Kwek, Pan, Oh, Ekert, Oi and Ericsson 2003** (NMR; *Physical Review Letters* 91, 100403;
+  arXiv:quant-ph/0305054v1, source sha256 `3dbe18ba9cc76cb1d0c397b144d05a7b70037e321a9065d7cb287cd3f78b018a`). In
+  ¹³C-labelled chloroform the ¹³C nucleus is the auxiliary qubit, the phase's reference, and the ¹H nucleus is carried
+  round a loop of two geodesics, ABC and CDA, whose planes are inclined to the x,y-plane at θ = Ω/4, made of selective
+  pulses and waits of 1/2J (J = 214.5 Hz); its eigenstates take e^{∓iΩ/2} and, the path following geodesics, no
+  dynamical phase. The purity is set by a selective pulse's angle and a field gradient, r = cos(nπ/12) for n = 0 to 11,
+  so r runs from 1 through 0 to −0.97. The phase γ is read by the spectrometer's phase-sensitive detector against the
+  auxiliary's initial phase. Fig. 3 plots γ against r for three solid angles, named only in the figure, with the curves
+  γ = −arctan(r tan(Ω/2)); no visibility is plotted and no error is given ("The small errors are due to inhomogeneity of
+  magnetic field and imperfect pulses").
+- **Ghosh and Kumar** (NMR; arXiv:quant-ph/0509139v1, September 2005, sha256
+  `cdc76b91bd60d2768a1ecd1ceec2e494a83694c2fb8535e30e41fe5629a9aec3`; no journal reference given there). In ¹³CHCl₃ the
+  ¹H nucleus is the interferometer's path and the ¹³C nucleus the carried spin; r = cos α, set by a pulse on the carbon
+  and a gradient; the loop is two transition-selective π pulses whose phases differ by π + φ, a lune of Ω = 2φ, with a
+  spin echo to remove the dynamical phase. Fig. 6 plots the fringe's shift, fitted as ν cos(χ − φ̃) to ten settings of
+  the phase shifter χ from −90° to 0°, against r for Ω = 60°, 90° and 120°, six values of r from 0 to 1 each; Fig. 7 the
+  visibility against r for Ω = 120°, 180° and 360°, nine values of r from 0 to 1 each (α = 89° in place of 90° at 180°),
+  recorded with χ set to the shift the formula predicts (0° at 360°, −90° at 180°). Not every α is stated, and no error
+  is given.
+- **Du, Shi, Zhu, Vedral, Peng and Suter 2007** (NMR; arXiv:0710.5804v1, sha256
+  `aa917d79f2489d59507f42aefb80f3bd1f180fc34f1b9d71e79b7b8cc37b5608`; no journal reference given). In ¹³C-labelled
+  alanine three nuclei are a probe, the system and an ancilla that purifies the system's mixture of shares p₁ and p₂
+  (r = p₂ − p₁, set by a rotation). The authors' account is a system turned once about a field tilted θ_s from z, a
+  cone, and the ancilla turned about z to cancel the dynamical phase (Sjöqvist's case); but the system's full turn is
+  taken as the unit operator, and "in the experiment, we only implemented a conditional rotation U_a on the ancilla", so
+  no loop is run: the phase factors are the ancilla's, a turn about z of a full turn times cos θ_s by the field the
+  authors give it, weighted by the shares, and the phase is read as the argument of the probe's ⟨σ₋⟩. Fig. 4 plots
+  Sjöqvist's phase (red circles) and Uhlmann's (blue squares) against r from 0 to 1 at θ_s = π/6 and π/4, and against
+  θ_s from 0 to π/2 at r = 1/3 and 2/3, 13 equidistant values each, with curves: "Variability in the experimental points
+  (estimated by repetition) was about ±3°", the deviations put to the fields' inhomogeneity, the pulses' calibration
+  "and unidentified systematic errors".
+- **Set aside.** Klepp et al. 2005 (neutron polarimetry; *Physics Letters A* 342, 48; arXiv:quant-ph/0505209v1, sha256
+  `dc94801bafc6f6dff52ba4ff66778f697ac90c40a27b57b5502c5748ad4b485b`): its mixtures are weighted sums of two measured
+  runs, the beam "at no time of the experiment in one of the mixed states", and the phase is computed from the
+  intensity's extremes through the mixed-state formula. Klepp et al. 2008 (arXiv:0809.0572v1, sha256
+  `16e93c2cb54c3a85bec4941e234aefe1687b633606f1212e6b977ada920eb670`): real mixtures, made by noise in a coil, their
+  purity measured, but the phase is again computed from the extremes through Larsson and Sjöqvist's formula, which takes
+  r as input; as with Ortíz et al. in run 3, the phase is not measured apart from the formula, and its nonadditivity
+  (Fig. 4) follows the same way. Uhlmann's phase in Du et al. 2007 turns the ancilla about an axis set by the shares and
+  is not the pair.
+
+**What the reading says here.** As in run 3: a mixture with click shares P₊ and P₋ along its axis (P₊ + P₋ = 1, P₊ −
+P₋ = r) gives a fringe holding both states' phase factors, each weighted by its share (Sjöqvist et al. 2000). Its slope
+is r times the pure loop's slope T, and its visibility over v₀ is √((1 + r²T²)/(1 + T²)). In Du et al. 2003 and Ghosh
+and Kumar the loop is a lune of share σ = Ω/4π, each state's phase over a full turn ±σ, and T is the slope of a full
+turn times σ (the writer's tan(Ω/2)). In Du et al. 2007 each state's phase over a full turn is ±(½ − v²), the ancilla's
+turn: by the writer's cone of share v² = (1 − cos θ_s)/2 it is the cone's ∓v² moved by a half turn, the system's full
+turn (a spinor's negative) being left out, and T is minus the cone's slope; the pair is laid on the turn as set. Where T
+has no end, each phase over a full turn ±¼ (σ = 1/4: Ω = 180°, run 3's hemisphere; v² = 1/4: θ_s = π/3), the phase is a
+quarter turn for every r, on r's side, and the visibility over v₀ is |r|, the shares' difference alone. Where the two
+phase factors are one (σ = 1/2: Ω = 360°; v² = 0 or ½: θ_s = 0 or π/2), the phase is the same for every r and the
+visibility is v₀, the shares' sum alone. The physics is Sjöqvist et al.'s, and the authors test it; what is new is only
+the reading.
+
+**Rules fixed before any figure is opened.**
+- **Counted.** Du et al. 2003's Fig. 3 (the phases), Ghosh and Kumar's Fig. 6 (the shifts) and Fig. 7 (the
+  visibilities), and the Sjöqvist phases (red circles) of Du et al. 2007's Fig. 4. Not read: Uhlmann's phases, the
+  spectra beside Ghosh and Kumar's plots, their Fig. 5, and any inset.
+- **The loop and the purity, as set.** Ω from the legends or captions; θ_s and r as the text sets them where it does (Du
+  et al. 2003's cos(nπ/12); Du et al. 2007's k/12 and kπ/24, k = 0 to 12), otherwise as the figure places them (Ghosh
+  and Kumar's r = cos α, not every α being stated). The points' places along the axis are read as a check, and any
+  beyond the axis's reading error from its value as set is reported. No fitted parameter enters.
+- **The prediction.** The pair, in the writer's form Φ = −arctan(r tan(Ω/2)), where for Du et al. 2007 Ω/2 stands for
+  the ancilla's turn, a half turn times cos θ_s; and v = v₀√(cos²(Ω/2) + r² sin²(Ω/2)), with v₀ as the curves are drawn
+  (1 if they follow the formula as printed). Its sign and branch for each series are taken from the curve the figure
+  draws for it, read before any point is compared; the curves are read back as a check of the axes. A measured phase is
+  taken on the turn nearest its prediction (the difference in (−π, π]).
+- **Errors.** A figure's bars where drawn. Where none are: Du et al. 2007's stated ±3° for each point, and for the
+  others half the smallest tick of the value's axis (HOL's rule), which may make a pass weak; the points' scatter about
+  the prediction is reported beside it. The values as set carry no error, nor do places read along an axis.
+- **Reading the figures.** As runs 1–3 where a file is a vector drawing; otherwise HOL run 2's raster method. The files
+  and their hashes recorded.
+
+**Predictions.**
+- **B6 (again, on each source).** On each of Du et al. 2003, Ghosh and Kumar (the shifts) and Du et al. 2007, χ² of the
+  differences over their errors has p > 0.001, and one straight line of measured against predicted through its phases
+  has slope 1 and intercept 0 within 3 standard errors. Killed on a source if either fails there.
+- **B7 (again).** Over Ghosh and Kumar's visibilities, χ² of the differences over their errors has p > 0.001; and at
+  Ω = 180° each v/v₀ equals r within 3 errors. Killed if either fails. The visibilities were recorded with the phase
+  shifter at the predicted shift, so at 180° a pass supports the quarter turn and v = r together, and a miss could be
+  either.
+- **B8 (the pair alone, on the loop its own pure point measures).** In each counted phase series with a point at r = 1,
+  that point's phase Φ₁ stands for the loop as run, and the others are predicted as the pair on it, Φ = arg(cos Φ₁ + i r
+  sin Φ₁) in the writer's form, with Φ₁'s error carried into each prediction. On each source, χ² over those points (the
+  pure points left out) has p > 0.001; killed on a source if not. A loop as run that differs from the loop as set moves
+  the pure point and the rest with it; a pair that fails moves them apart.
+- **B9 (the quarter turn no purity moves).** Wherever a counted phase series stands at a quarter turn as set (σ = 1/4:
+  Ω = 180°; θ_s = π/3), each phase with r ≠ 0 stands a quarter turn from zero, on the side the figure's curve draws for
+  its sign of r, within 3 combined errors. Killed if any fails; untested, said plainly, where no counted phase stands
+  there. From the text, Du et al. 2007's two series against θ_s each have a point there (k = 8), and Du et al. 2003 has
+  a series there if one of its three Ω is 180°.
+- **B4 and B5 untested.** The loops of Du et al. 2003 and Ghosh and Kumar are lunes, whose share is linear in a pulse's
+  angle or phase; Du et al. 2007 runs no loop; none measures a population along a cone's axis.
+- **Reported, not counted.** B8's form put to the whole of run 3's figure (its data were seen in run 3, and the laser's
+  last column was looked at this way before this plan); the phases where the two phase factors are one (Du et al. 2007
+  at θ_s = 0 and π/2, and Du et al. 2003 at Ω = 360° if drawn); the χ² by series; Klepp et al. 2005's eight phases.
+
+Said beforehand: the authors call the agreement "very good" (Du et al. 2003) and "excellent" (Du et al. 2007), and say
+the visibility and the shift "agree with the theoretically expected results" (Ghosh and Kumar), so B6 to B9 are expected
+to pass where the errors are half a tick, if the figures are read as drawn. Du et al. 2007 put their deviations to the
+fields' inhomogeneity, the pulses' calibration and "unidentified systematic errors", beside a repeat variability of ±3°,
+so there B6 and B8 may fail on the errors stated. A pass would repeat the authors' comparisons under rules fixed
+beforehand and in the share's terms; it is not evidence beyond theirs, and on half a tick it is weak: Du et al. 2007's
+±3° carries the weight. Klepp et al. 2005 gives its eight phases in the text, each within one of its errors (0.06 to
+0.08 rad) of its prediction; they were read with the text, before this plan.
+
+**Bridges named.** σ is a pulse's angle or phase over a turn, the ancilla's turn a pulse's angle over a turn, and r a
+pulse's angle (cos α, cos(nπ/12)) or a rotation's split of the shares: unitless, geometric (R231). The phases are angles
+read against a receiver's or a probe's reference by quadrature detection. Amounts reach the comparison through the free
+evolutions timed by the couplings J (in Hz, measured; Du et al. 2003's loop is built of 1/2J waits), an error in which
+bends the loop, and through the fields' inhomogeneity, which every source names: the named ways an amount reaches the
+phase.
+
+What a pass would show: on loops made of pulses (Du et al. 2003, Ghosh and Kumar) and on a turn of a purifying partner
+(Du et al. 2007), a mixture's fringe holds both states' phase factors weighted by their shares (B6, B8), the visibility
+at the hemisphere is the shares' difference (B7), and the quarter turn there is moved by no purity (B9); the pair would
+then hold on a second kind of apparatus, and run 3's misses would belong to its apparatus or its figure. It would not
+test the cone's share (B4, B5). A kill of B6 with B8 passing would put a miss in the loop as run; a kill of B8 or B9
+would say that the pair, on the loop its own pure point measures, misses on a second kind of apparatus at the errors
+stated or read.
