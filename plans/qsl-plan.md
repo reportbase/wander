@@ -56,6 +56,15 @@ Q7. **Where the angle stays.** Time evolution e^{−iEt/ħ} at an arbitrary t: i
     carried in as an amount needs the angle (one tan a time), as the Regge action needed the deficit as an angle (RGH,
     RG3). Counted in Q4's comparison: the slope path at rational τ has none; at a given t it has one.
 
+Corrected before the run (7 Dec, found while writing the script; nothing had been run; the lines above are as first
+committed):
+- Q4: the comparison is with the two-argument arctan, atan2(2V, Δ), not arctan(2V/Δ): for Δ < 0 the principal value
+  puts θ a quarter turn off, and tan(θ) becomes −1/ζ. This is the branch the slope form keeps by itself.
+- Q6: a random search of 10⁵ quadruples lands within 10⁻³ of the optimum only by luck (about one hit expected), so the
+  third clause is replaced: Bob's slopes ±b with b the convergents of √2 − 1 (2/5, 5/12, 12/29, 29/70) give
+  S = (2 + 4b − 2b²)/(1 + b²), rising to 2√2 and below it at every one (2√2 − S under 10⁻³ from 5/12 on); the random
+  search kept only for "none at or above 2√2".
+
 Kill: any of Q1–Q6 failing as stated, or Q7's count other than stated. What a pass shows: the places quantum mechanics
 uses arctan (the Bloch angle, a phase, a gate, a mixing angle, a phase shift, an analyser's angle) can each be held as a
 slope or half-slope with a quarter-turn count, exactly, with no trigonometric call; the angle enters with a measured
