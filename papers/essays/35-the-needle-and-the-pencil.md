@@ -375,7 +375,7 @@ not). RLY: `plans/rly-plan.md`, `runs/rly/` (run 1's Q1–Q3 killed by my quadra
 Classical: Chvátal (1975), the art gallery theorem; Laurentini (1994), the visual hull; Nyquist and Shannon on sampling.
 
 Earlier essays: 26, *A face* (§7, the bar's two ends); 30, *Reading each other* (the contact's sum); 31, *Calculus from one
-standpoint*; 33, *One stage, two plays* (a pull is not a look; it is a take).
+standpoint*; 33, *One stage, three plays* (a pull is not a look; it is a take).
 
 *Demos: `two-points.html` (the pivot and the trace, facings 1, 2 and 4); `levels.html` (a perturbed circle across the
 levels); `pool.html` (contact on h + v = 1); `one-read.html` (one turn, one read).*

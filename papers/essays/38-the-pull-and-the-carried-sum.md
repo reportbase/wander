@@ -169,8 +169,8 @@ writes on it.
 
 **Sources and demos.** *Reads and Writes* §7 (RWC, "Gravity as read, write, read, write, at the limit"; R1435's take;
 R1345), §1 "Why the read, deeper: the present and the past; the mean and the median" (R1438–R1443); essay 33 (*One stage,
-two plays*), essay 37 (*The mean and the median*). Newton, *A Treatise of the System of the World* (1728), the cannon on
-the mountain; *Principia* (1687), Laws I and II. Ruth, R. D. (1983), "A canonical integration technique", *IEEE
+three plays*), essay 37 (*The mean and the median*). Newton, *A Treatise of the System of the World* (1728), the cannon
+on the mountain; *Principia* (1687), Laws I and II. Ruth, R. D. (1983), "A canonical integration technique", *IEEE
 Transactions on Nuclear Science* 30, 2669–2671 (from memory, to check). Carlip, S. (2000), "Aberration and the speed of gravity", *Physics
 Letters A* 267, 81–87 (from memory, to check). Plans: `plans/rwc-plan.md`, `plans/mvm-plan.md`, `plans/grv-plan.md`,
 `plans/fcl-plan.md`. Demos: `look-pull.html` (a look and a pull), `gravity-ring.html`, `pool.html` (a cycle played from

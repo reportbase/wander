@@ -232,7 +232,7 @@ thing, made by summing the other two to their end. It is made in records, and it
 
 **Sources and demos.** *Reads and Writes*, the central hypothesis; §1 "Why the read, deeper" (R1239, R1438–R1443); §7's
 gravity homes (RWC, GSH, R1241, R1435); §8 "One pick, three surfaces, and where π enters" (R1508–R1514); §9 "What is free,
-and what π costs" (R807). Essays 33 (*One stage, two plays*), 36 (*What a count cannot finish*), 37 (*The mean and the
+and what π costs" (R807). Essays 33 (*One stage, three plays*), 36 (*What a count cannot finish*), 37 (*The mean and the
 median*), 38 (*The pull and the carried sum*). Hero of Alexandria, *Catoptrica*; Fermat's letters on refraction
 (1657–1662); Maupertuis, "Accord de différentes loix de la nature" (1744); Huygens, *Traité de la lumière* (1690);
 Euler (1744) and Lagrange (1788) on the calculus of variations; Plateau, *Statique expérimentale et théorique des
