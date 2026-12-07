@@ -7689,6 +7689,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1544** (7 Dec 2026; Tom: "Update the physics paper"): R1539–R1542 in *Reads and Writes in Physics* §2, "The read
+  is the heat map, and synchronous" (the whole map, not one value; per slope and per ratio; one frame, no order, state
+  or clock; synchronous in arrival, not in events, which is why the look points to where a moving mass was, §6.4;
+  operational, not what the world computes), and the head's "Since R1530" line. No new claim.
 - **R1543** (7 Dec 2026; Tom: "Update the essays and demos"): R1540–R1542 (the read is the heat map, synchronous,
   combinational) in essays 12 §3, 14 §6, 16 §1 and 17 §2, notes on `cauchy-map.html` and `array-sweeps.html` and their
   `demos.html` cards; visible wording only, no new claim.

@@ -10,7 +10,8 @@ the corpus, Ω_m = 1/π (§12.2), is a registered prediction whose derivation is
 
 *Since R1530: Reads and Writes' classical physics moved here and folded into its sections (R1531, R1532: light §6.1 and
 §6.5, gravity §6.4, cases in data §4.4, §4.5, §5.2, §8.6); a Regge hinge in half-slopes, two and three dimensions
-(§5.4; R1533, R1534); the Bell correlation's shape on hand-turned scans (§8.4; R1535).*
+(§5.4; R1533, R1534); the Bell correlation's shape on hand-turned scans (§8.4; R1535); the read as the
+heat map, synchronous and combinational (§2; R1539–R1542).*
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
@@ -257,6 +258,16 @@ read (R1524). With a second thumb crossed with the first, square to the look, th
 screen square to the look follow the two-dimensional Cauchy, 1/(2π(1 + r²)^(3/2)) per unit of screen, r thumbs off the
 look (the dual hemispherical vantage's cos³α, α the angle off the look, r = tan α). The Cauchy is best read as a *heat*: a continuous weight over the directions, hottest along the
 look, given whole before anything arrives.
+
+**The read is the heat map, and synchronous.** (R1539–R1542.) A read is the whole map, the heat at every reading at
+once, not one value on it; arctan, which turns the map into one number accumulated from home, is the DHV's. The same
+heat looks different by what it is counted per: per unit of v/h it is highest at home, per unit of ln(v/h) it is hv =
+½·sech(ln(v/h)), highest at the corner (in space h·v·v₂, highest on the thumbs' diagonal). In computing terms the read
+is one frame: the heat its fixed layout, the paint landing in every slot at once, with no order inside it, no stored
+state and no clock; state and order begin where a write latches it. For physics the one caution: the read is
+synchronous in arrival, not in the world's events. What lands together at a standpoint left its sources at different
+times, which is why a look points to where a moving mass was and its pull to where it is (§6.4, MVM). These describe
+how a standpoint works, not what the world computes.
 
 **The paint.** What arrives along each direction is the *payload*, the paint met there: a colour, a flux, a spectrum, a
 count. Changing it moves no direction and no heat. That is the second test of §1.2, and the reason reads never conflict:
