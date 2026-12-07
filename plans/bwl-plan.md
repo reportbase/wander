@@ -458,3 +458,36 @@ What a pass would show: on an experiment whose loop is set by a stage to 0.01° 
 mixture's fringe holds the click shares' sum and difference at once, in its two quadratures. It would not test the
 cone's share (B4, B5), which stands where HOL and runs 1 and 2 left it. A kill would say the fringe is not the
 share-weighted pair as read here, and would be weighed against the authors' χ² before any reading is drawn.
+
+### Run 3 (7 December 2026; `runs/bwl/bwl3.py`, output `runs/bwl/bwl-run3.txt`)
+
+**Set-up, written after the figure was opened and before any number was read or compared.**
+- **Fig. 3 is a vector drawing**: `EricssonFig3.ps` in the arXiv source (sha256
+  `f30ed37e2c1c340cf403e98ce3d8776ff5c7b9fa43f28141ce3cc113529925b2`), dvips's composition of six gnuplot 4.0 panels,
+  turned into PDF by Ghostscript 10.02.1 and read with `pdfplumber` 0.11.10; it holds no raster. Every element is drawn
+  twice, once in its series' line type and once solid. Each open marker is gnuplot's own procedure, which ends with a
+  zero-length stroke at the data point, and that stroke is the point (the bold circles of (f) included). Each error bar
+  is a vertical line between two caps, centred on its point, and is read as half the line's length. Each theory band is
+  two curves of 100 points in its series' line type, the curves at r − δr and r + δr by the caption's account, with
+  dotted curves between them; its half-width at a point is half the distance between the two edges at that θ₁,
+  interpolated along them. The labels are text (Helvetica, the degree signs in Symbol), each tick a short line on its
+  frame.
+- **Series**, identified by marker and line type from the legends, which state r. (a) and (b): ∇ 1.00 ± 0.01,
+  ○ 0.81 ± 0.01, △ 0.61 ± 0.01, □ 0.42 ± 0.01, ◇ 0.23 ± 0.02, ⬠ 0.03 ± 0.01 (the legend is in (a)). (c) and (d):
+  △ 0.57 ± 0.03, □ 0.38 ± 0.02, ⬠ 0.04 ± 0.01. (e): ∇ 1.00 ± 0.01, ○ 0.80 ± 0.01, △ 0.61 ± 0.01, □ 0.38 ± 0.01,
+  ◇ 0.23 ± 0.01. (f): ∇ 1.00, ○ 0.89, a bold ○ 0.76, △ 0.58, □ 0.35, ◇ 0.06, ⬠ 0.02, with no ± stated and bands drawn.
+  The laser's phases (e) and visibilities (f) are different sets of purities. Every series states its r, so all are
+  counted: 14 phase series (seven markers each in (a) and (c), ten in (e)) and 16 visibility series (seven markers
+  each). The legends' own markers are set aside, and the insets of (a) and (c) are not read.
+- **Axes from their own ticks.** θ₁ from the ticks labelled 0° to 90° under (b) and (d), which (a) and (c) share, and 0°
+  to 45° under (f), which (e) shares; the phases from the ticks labelled 0° to 180° on (a)'s left and 0° to −180° on
+  (c)'s and (e)'s; the visibilities from those labelled 0 to 1. Each label's centre is matched to its nearest tick, and
+  every axis is checked against a straight line through its labelled ticks.
+- **v₀.** The caption gives 93% "for (e)"; (e) holds phases, so it is read as the laser's visibilities, (f). The curves
+  drawn at θ₁ = 0 are read back as a check of each v₀.
+- **The sign.** Each phase panel's curves run one way, (a)'s up to 180° and (c)'s and (e)'s down, and the prediction
+  takes its panel's sign, as the rule says; the r = 0.04 series, drawn flipped by the paper's account, is compared as
+  drawn.
+- **The hemisphere.** (b), (d) and (f) each have a marker on the 45° tick for every series, so B7's second part has 16
+  comparisons of v/v₀ with r. The prediction's error there, by the rule, is the band's half-width over v₀; the
+  legend's ± is reported beside it.
