@@ -312,6 +312,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1555 (7 Dec; Tom: "Test the corner and Tsirelson remark"): TSR (`plans/tsr-plan.md` + `runs/tsr/`), predictions
+  first. Run 1 killed all four by my pairing (raw a·b where the correlation is a·T·b). Run 2 (a against O·b): T1, T3
+  not killed, the corner forced at every optimal setting for Φ⁺ (2,000 starts, worst 6·10⁻⁸) and for Werner states at
+  every p; T2, T4 killed: for unequal correlations the optimum is a family (post hoc, a turn ψ in Bob's top plane), no
+  slope forced, my t₂/t₁ only Horodecki's member. The remark holds where the two largest correlations are equal, and
+  only there. Not in any paper.
   R1554 (7 Dec; Tom: "Update the essays and demos"): QSL (R1552) in essay 2's "In physics", the Bell note on
   `one-read.html` and its `demos.html` card. No new claim; the corner/Tsirelson remark kept out (untested).
   R1553 (7 Dec; Tom: "Update the physics paper"): QSL (R1552) in *Reads and Writes in Physics* §8.1, "Arctan replaced",
