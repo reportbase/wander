@@ -1,0 +1,83 @@
+BWL run 1: Born's weight and the loop, on published Berry phases
+  Fig3.pdf: sha256 e091820b62dc9c33e00959f1191d4cdf0e8caaedcb4ef601f65f96b966a1d125 (as recorded)
+  Fig4-V3.pdf: sha256 7e1670b020ec1d02aeb2fea93127a982972ab2544672aada8de571faf2f008d1 (as recorded)
+  f2-000.png: sha256 98a32a8620195f41e6c858bca64d3af0e62e03871d8b8d4af1f13c0ccf477f99 (as recorded)
+  pdfplumber 0.11.10, numpy 2.5.3, scipy 1.18.1
+
+== Zhang et al. 2014, Fig. 3(a): reading the vector figure
+  N = 2: frame x 55.98..305.52, zero line at 96.616; 50 values of Omega, each with <S_x> and <S_y> and their bars
+    x axis from 6 labelled major ticks (0, 2.5, 5, 7.5, 10, 12.5 MHz): 19.1963 pt per MHz, largest residual 9.13e-04 MHz
+    bars against their glyphs: centre offset +0.577 pt, every bar within 0.219 pt of it; caps missing 1
+  N = 3: frame x 331.09..579.81, zero line at 96.402; 50 values of Omega, each with <S_x> and <S_y> and their bars
+    x axis from 6 labelled major ticks (0, 2.5, 5, 7.5, 10, 12.5 MHz): 19.1332 pt per MHz, largest residual 9.12e-04 MHz
+    bars against their glyphs: centre offset +0.579 pt, every bar within 0.205 pt of it; caps missing 0
+
+  Check (not counted): the dashed lines, the authors' prediction from their stated parameters, read back
+    N = 2: 739 + 729 points on the dashes (from Omega = -0.019 MHz), amplitude 64.460 pt; largest departure from cos and -sin of the prediction 0.0315 and 0.0297 of the amplitude; the detuning that fits them best 10.0417 MHz, departing then by at most 0.0139
+    N = 3: 1001 + 856 points on the dashes (from Omega = -0.019 MHz), amplitude 64.248 pt; largest departure from cos and -sin of the prediction 0.0690 and 0.0739 of the amplitude; the detuning that fits them best 10.0866 MHz, departing then by at most 0.0170
+
+== The phase from the pair, as a slope with its quarter turns, unwrapped in Omega
+  N    Omega(MHz)  v^2       predicted  measured   error    (meas-pred)/err
+  2       0.249   0.00016     0.0039    -0.0854   0.0502      -1.78
+  2       1.499   0.00553     0.1389     0.1022   0.0497      -0.74
+  2       2.750   0.01790     0.4499     0.5381   0.0533      +1.66
+  2       4.000   0.03576     0.8986     1.1490   0.0498      +5.03
+  2       5.249   0.05728     1.4396     2.0014   0.0533     +10.54
+  2       6.501   0.08079     2.0305     2.7597   0.0557     +13.10
+  2       7.750   0.10479     2.6336     3.4315   0.0631     +12.63
+  2       8.999   0.12833     3.2254     4.0363   0.0461     +17.60
+  2      10.251   0.15085     3.7913     4.5793   0.0451     +17.46
+  2      11.500   0.17191     4.3206     5.0932   0.0526     +14.68
+  3       0.250   0.00016     0.0059    -0.2088   0.0578      -3.72
+  3       1.499   0.00552     0.2082     0.1672   0.0564      -0.73
+  3       2.750   0.01790     0.6749     0.9095   0.0780      +3.01
+  3       4.000   0.03575     1.3479     1.9267   0.0624      +9.28
+  3       5.249   0.05729     2.1597     3.1639   0.0564     +17.82
+  3       6.500   0.08079     3.0456     4.3026   0.0531     +23.66
+  3       7.750   0.10479     3.9507     5.0694   0.0576     +19.44
+  3       8.999   0.12834     4.8383     5.9289   0.0596     +18.31
+  3      10.251   0.15086     5.6871     6.6468   0.0600     +15.99
+  3      11.500   0.17191     6.4810     7.5794   0.0725     +15.15
+  (every fifth point shown; all 100 in zhang2014-fig3a-points.json)
+
+== B1 (the counted experiment): a straight line of measured phase against predicted, weighted by the bars
+  all 100 points: slope 1.2043 +- 0.0030 (+68.5 errors from 1), intercept +0.0826 +- 0.0092 rad (+9.0 errors from 0); the line's chi2 1442.2 on 98
+  (errors scaled by the line's own scatter, sqrt(chi2/dof) = 3.84: slope +- 0.0114, +17.9; intercept +- 0.0353, +2.3; reported, not counted)
+  B1: killed
+    N = 2 alone (reported): slope 1.2066 +- 0.0049, intercept +0.0509 +- 0.0126, chi2 449.9 on 48
+    N = 3 alone (reported): slope 1.1965 +- 0.0039, intercept +0.1409 +- 0.0144, chi2 959.2 on 48
+
+== B2 (all counted points together): chi2 of (measured - predicted)/error, nothing fitted
+  chi2 16148.4 on 100, p = 0
+  B2: killed
+
+== B3: untested (Fig. 4(b) holds one N scan at one detuning; set-up, written before the run)
+== B4: untested (no counted paper reports the carried state's population along the cone's axis)
+
+== Reported, not counted
+  measured over predicted where the prediction passes 1 rad: median 1.262, range 1.142 to 1.528 (71 points)
+  N = 2: one scale on Omega fitted to the measured phases, Omega_eff/Omega = 1.1924; chi2 then 158.6 on 49
+  N = 3: one scale on Omega fitted to the measured phases, Omega_eff/Omega = 1.1942; chi2 then 392.3 on 49
+  N = 2: the authors' red fit read back: its phase is the prediction with Omega scaled by 1.2191 and a constant -0.0879 rad (largest residual 0.0484 rad)
+  N = 3: the authors' red fit read back: its phase is the prediction with Omega scaled by 1.2452 and a constant -0.1600 rad (largest residual 0.2033 rad)
+
+  Fig. 3(c), against the solid angle corrected by Omega_eff (the paper's own comparison)
+    250 markers; x from 5 labelled ticks, y from 5 (both in units of pi; glyph centres, not bars)
+    N = +3: 58 points, slope through the origin +2.947 (the drawn line +3)
+    N = +2: 45 points, slope through the origin +1.938 (the drawn line +2)
+    N =  0: 49 points, mean -0.0206 pi
+    N = -2: 51 points, slope through the origin -2.010 (the drawn line -2)
+    N = -3: 47 points, slope through the origin -3.060 (the drawn line -3)
+
+  Berger et al. 2013, Fig. 2(a), radial noise, means of the four histograms (raster; reported, not counted)
+    ticks 0, pi, 2 pi at columns [173, 318, 463]; a column is 0.02167 rad
+    A = pi/16   (0.1963 sr; two-level echo phase 2A = 0.3927): mean 0.612 rad, mean/A = 3.117
+    A = 3pi/16  (0.5890 sr; two-level echo phase 2A = 1.1781): mean 1.428 rad, mean/A = 2.424
+    A = 8pi/16  (1.5708 sr; two-level echo phase 2A = 3.1416): mean 3.541 rad, mean/A = 2.255
+    A = 15pi/16 (2.9452 sr; two-level echo phase 2A = 5.8905): mean 6.290 rad, mean/A = 2.136
+    a line through the four: mean = +0.225 rad + 2.070 A (the two-level echo: 0 + 2 A); the bars were read where the fits and each other leave them visible
+
+  Leek et al. 2007 (HOL run 2's 192 points), re-read in v^2 (an identity check, reported, not counted again)
+    192 points against 2n * 2 pi * 2 v^2 per state pair: slope 1.0133 +- 0.0026, intercept +0.038 +- 0.010 (HOL run 2: 1.013 +- 0.003, +0.04 +- 0.01)
+
+B1 killed; B2 killed; B3 untested; B4 untested.

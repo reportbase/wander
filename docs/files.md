@@ -312,6 +312,20 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1567 (7 Dec; Tom: "run bwl"): BWL run 1 (`plans/bwl-plan.md`, `runs/bwl/bwl.py`, output `runs/bwl/bwl-run1.txt`,
+  points `runs/bwl/zhang2014-fig3a-points.json`). **B1 and B2 killed, B3 and B4 untested.** Zhang et al.'s Fig. 3(a)
+  (arXiv:1410.2791v2) is a vector drawing: 100 points (N = 2 and 3, 50 values of Ω at Δ = 10 MHz) read from its
+  coordinates with their own error bars, the phase from (⟨S_x⟩, ⟨S_y⟩) as a slope with its quarter turns; the authors'
+  dashed prediction, read the same way, fits Δ within 1%. Against a full turn times 2Nv² at the stated tilt the phase
+  runs a fifth high: slope 1.2043 ± 0.0030, intercept +0.083 ± 0.009 rad, χ² 16,148 on 100. The authors' account (not
+  checked): single-channel nonlinearity in their microwave circuitry bent the field's path, a simulation with the
+  measured faults and no free parameter shows the same deviation, and one fitted Ω_eff (1.19 to 1.25 times Ω as read
+  here) brings the data onto the prediction, which is the share assumed and the tilt solved for, not a test. Fig. 4(b)
+  has one detuning (B3); neither paper reports the carried state's clicks along the cone's axis (B4); Berger et al.'s
+  raster does not fix its multiple of A, so its four means (a line 0.225 rad + 2.07·A) are reported, not counted. Leek
+  et al. (HOL run 2) stay the one experiment where the share holds as stated, at about 1%. The physics paper records it
+  in §11, beside WVD, with pointers from §5, §8.5 and the header; Code and data gains PFL and BWL, and BNT's entry goes
+  back beside Born's weight and the Bell test; Zhang et al. 2014 and Berger et al. 2013 are cited. No new rule.
   R1566 (7 Dec; Tom: "1 2 3", the third of Claude's offers: "A new title for essay 33."): essay 33 retitled *One stage,
   three plays: a look, a pull and a measurement* (was *One stage, two plays: a look and a pull*), since R1562 put a
   measurement on its stage; the file keeps its name, `33-one-stage-two-plays.md`, so links hold. Its header says so and

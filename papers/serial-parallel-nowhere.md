@@ -7689,6 +7689,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1567** (7 Dec 2026; Tom: "run bwl"): BWL run 1 (`plans/bwl-plan.md`, `runs/bwl/`). On Zhang et al.'s NV centre, 100
+  points read from the arXiv source's vector figure with its own error bars, the phase runs a fifth above a full turn
+  times 2Nv² at the tilt as stated (slope 1.204 ± 0.003, χ² 16,148 on 100): B1 and B2 killed; B3 and B4 untested; Berger
+  et al. reported, not counted. By the authors' account their circuitry bent the field's path, and a fitted tilt is no
+  test. Leek et al. (HOL run 2) stay the one experiment where the share holds as stated. Recorded in the physics paper's
+  §11, with pointers from §5 and §8.5. No new rule.
 - **R1566** (7 Dec 2026; Tom: "1 2 3", the third: "A new title for essay 33."): essay 33 is *One stage, three plays: a
   look, a pull and a measurement*, the file keeping its first name so links hold; its header and §19 carry R1564's
   scope; the README, `essays.html`, `look-pull.html` and the citations in essays 35, 38 and 39 follow. No new rule.
