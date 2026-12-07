@@ -7689,6 +7689,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1562** (7 Dec 2026; Tom: "update the essays and demos"): R1560 and R1561 carried into essays 2, 4, 17, 23 and 33
+  (essay 33 §19 a twelfth reading: a measurement the stage's third play, the plays very different, no paint the
+  Cauchy's, the inverse square's form as Born's weight's far side in a slope, the SHV and DHV framing beyond the stage
+  untested), into notes on `look-pull.html` ("A third play"), `one-read.html`, `cauchy-map.html` and `thin.html`, and
+  into the cards on `demos.html` and `essays.html` and the essays' README. No new rule.
 - **R1561** (7 Dec 2026; Tom: "does quatum also have the inverse square?", then "yes, add it"): Born's weight,
   1/(1 + s²), is the curve an evenly bright disc gives along its axis (ISX), so its far side falls as 1/s², the inverse
   square's form, its near side is flat, and the exchange s ↔ 1/s makes the two outcomes complements, half each at the

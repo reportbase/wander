@@ -342,15 +342,18 @@ met there. The map has a middle and no mean; near and far are a second map laid 
 places a computer counts on it are a counted sampling, useful and not the thing itself.
 
 **In physics.** A spectral line's Lorentzian is the Cauchy map in frequency: a phase turning at a steady rate and fading
-is a standpoint z = m + iγ, the line's centre the rate, its half-width the fading. A photograph's dark corners are the
-cos³ law of illumination and a lens's cos⁴. And seeds are this essay's caution met in data: wind-dispersed seed kernels
-have fat tails but not the turn's shape (median p 0.10 against the turn's ½), a mixture over wind speeds (*Reads and
-Writes in Physics* (`../reads-and-writes-physics.md`), §4.3, §6.1, §11). The heat's own form is 1/(1 + s²) with no
-constant; the 1/π or 2/π that makes a line's profile a probability is the DHV's total, which no read uses (§2; R1524).
-In quantum mechanics the heat is given and the paint met as this essay has them: Born's weight at the slope between an
-analyser and a state is the map at that slope, the same whatever arrives, and the state that arrives is met only as its
-density matrix. Unpolarized light is paint the same in every slot, every analyser setting passing half: it adds nothing
-of the world's, and a frame of it is the map's layout alone (§8.1, §8.4; R1557, R1558).
+is a standpoint z = m + iγ, the line's centre the rate, its half-width the fading: its shape the stage's, its centre and
+width the play's amounts (R1560). A photograph's dark corners are the cos³ law of illumination and a lens's cos⁴. And
+seeds are this essay's caution met in data: wind-dispersed seed kernels have fat tails but not the turn's shape (median
+p 0.10 against the turn's ½), a mixture over wind speeds (*Reads and Writes in Physics*
+(`../reads-and-writes-physics.md`), §4.3, §6.1, §11). The heat's own form is 1/(1 + s²) with no constant; the 1/π or 2/π
+that makes a line's profile a probability is the DHV's total, which no read uses (§2; R1524). In quantum mechanics the
+heat is given and the paint met as this essay has them: Born's weight at the slope between an analyser and a state is
+the map at that slope, the same whatever arrives, and the state that arrives is met only as its density matrix.
+Unpolarized light is even paint, the same in every slot, every analyser setting passing half: it adds nothing of the
+world's, and a frame of it is the map's layout alone (§8.1, §8.4; R1557, R1558). The map is one stage under a look, a
+pull and a measurement; the paint, coloured light, mass or the arriving state, is the play, different for each and never
+the map's (R1560).
 
 ## 11. What it changes
 

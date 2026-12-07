@@ -458,6 +458,14 @@ the logarithms of those radii are spread symmetrically, the corner their geometr
 at √(a² − b²); a square misses by 1.2·10⁻⁴ at its own corner; with the foot outside the source the near and far mirror
 instead, brightest at the corner (ISX, PRX, exact; `../inverse-square.md`, "From one vantage").
 
+A measurement reads near and far on the same share. Born's weight, the chance a state passes an analyser at the slope s
+between them, is 1/(1 + s²), the disc's curve: near, the state almost always passes; far, it passes about once in s²
+copies, the inverse square's form; and the exchange s ↔ 1/s turns the pass into the block, the two outcomes complements,
+half each at the corner. The square is in a slope, a ratio of amplitudes, not in a distance: no size is held and no
+distance read, so a measurement has the stage's far side and not its height in space. The stage is the same under a
+look, a pull and a measurement, and what lands on it, the paint, is the play, different for each (*Reads and Writes in
+Physics* (`../reads-and-writes-physics.md`), §8.1; R1560, R1561).
+
 The disc's corner is a crossover, near against far. The same share has a second kind of corner elsewhere, as MOT had
 found in motion: read through the level of a ratio, s = sinh(½ ln k), swapping the pair leaves the share unchanged and
 the corner is a best point. An elastic collision passes all its energy at equal masses, a load draws most power when

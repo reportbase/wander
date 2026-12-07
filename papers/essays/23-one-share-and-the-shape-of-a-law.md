@@ -3,7 +3,7 @@
 *The twenty-third of a series of essays on what can be known from where one stands. Draft, 14 November 2026. It gathers
 one day's work: the inverse square from one vantage (SPN R977, R979; ISX), the same share in other classical situations
 (R982; RWX), the tower's cancellation read as what a geometric law is (R985), and a sort of the laws *Reads and Writes*
-states, in which the prediction was killed (R986; LWS).*
+states, in which the prediction was killed (R986; LWS). On 7 December §4 gained a measurement's two outcomes (R1561).*
 
 Hold a reading lamp close over a page and the page is evenly bright under it; move it up the wall and the light falls
 off, a quarter for each doubling of the distance. Everyone has seen both. They are usually told as two facts, the near
@@ -101,6 +101,12 @@ impedances, conservation laws, boundary conditions, not from the share's formula
 *On the ratio itself: a crossover.* An RC divider driven at ω passes |H|² = 1/(1 + s²) across the capacitor and
 s²/(1 + s²) across the resistor, s = ωRC. The two are complements; s ↔ 1/s swaps them; at s = 1 each passes half; the
 phase's tangent is s. Low against high, near against far: the lamp's exchange, in a circuit.
+
+*In a measurement: the two outcomes.* A state at the slope s from an analyser passes with Born's weight 1/(1 + s²) and
+is blocked with s²/(1 + s²) (QSL, *Reads and Writes in Physics* §8.1). The two are complements; s ↔ 1/s swaps them; at
+s = 1 each is half; far off, the pass falls as 1/s², a state nearly crossed with the analyser passing about once in s²
+copies: the lamp's inverse square, in form. But the square is in a slope, a ratio of amplitudes, and no size is held, so
+it is the share's far end and never a 1/d² (R1561).
 
 *On the level of a ratio: a best point.* An elastic collision of m₁ onto m₂ at rest passes the share 4m₁m₂/(m₁ + m₂)²
 of the energy. A source of resistance R_s delivers to a load R_L the share 4R_sR_L/(R_s + R_L)² of the most it could.
