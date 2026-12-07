@@ -191,3 +191,75 @@ with the paper's own scatter). Berger et al. were not counted, B3 found one detu
 as a click share, is in neither paper: that the loop's leftover and the click share are one number is untested on data.
 What was killed is the plan's prediction at the tilt as stated; by the authors' account, not checked here, Berry's phase
 on the bent path agrees with their data.
+
+### Run 2 plan: a loop measured apart from its phase (7 December 2026; written before any figure of run 2 was opened)
+
+**Why.** Tom, quoting run 1's last line: "A real test of the reading needs an experiment whose loop is known
+independently of the phase it produces." Run 1 killed B1 and B2 at the tilt as stated, and the authors' account put the
+fault in the loop: the field did not go round the stated cone. A phase set against a stated tilt cannot tell a wrong
+loop from a wrong reading. The loop has to be known apart from the phase: set by geometry (a fibre's pitch, a crystal's
+axes turned by a motor) or measured along the way by a means other than the phase.
+
+**Sources (found 7 Dec; text read, no figure opened).**
+- **Zhang, Wang, Xiang, Yao, Wu and Yin 2017** (a superconducting phase qubit; *Physical Review A* 95, 042345;
+  arXiv:1704.00894v1, source sha256 `6b6a92512ae0b8c86fc080f047eb23b2b5c811f04e39dc46b260c0c806db2913`). A cone of
+  designed tilt tan θ₀ = Ω₀/Δ₀ is run in 20 to 60 ns with a counter-diabatic field added (the "shortcut to
+  adiabaticity", STA), which holds the state on the reference field's path without the slow run adiabaticity needs. The
+  phase is read after a spin echo by state tomography: γ = ∓2S with S = 2π(1 − cos θ₀), so |γ| is a full turn times 4v²
+  for the echo's two loops. Fig. 1(c) has ⟨x⟩ and ⟨y⟩ of the final state against S at T_rot = 30 ns (C₊₋); Fig. 1(e) the
+  phase the authors extract, with C₋₊ beside it. Fig. 2 has the loop itself: the state carried on the cone, tomographed
+  every 0.5 ns through one C₊ turn of 30 ns at θ₀ = π/6 and π/4, its radius, polar angle and azimuth against time in (b)
+  to (d). So the loop is measured apart from the phase, on the same drive, in a run of its own without the first π/2
+  pulse. The text gives its own numbers: γ = ∓kS with k = 2.04 ± 0.02 (C₊₋) and 2.06 ± 0.02 (C₋₊), and solid angles
+  integrated from the measured paths of 0.788 and 1.72, "roughly close" to the designed values.
+- **Set aside.** Jin et al. 2024 (a levitated nanodiamond spun at up to 20 MHz; arXiv:2309.05821v2, sha256
+  `5088993a827782c83f212a2852ef9d3387729527500ef8b1588af20794df2605`): the tilt between the NV axis and the rotation
+  axis is worked out from the same spectra that carry the shift, and drifts as the speed rises; the shift is the
+  spinning frame's, ∓ω_r cos θ by the paper's account. Wood et al. 2020 (a single NV in a diamond spun at 200,000 rpm;
+  arXiv:1908.08682v1, sha256 `afb5fe7ef74702508413d26be5e873542783f0870bb6f7e281e82efcbdd899b4`): the phase measured is
+  the drive's own in the spinning frame, over an open 120° of turn, not a closed loop's leftover. Tomita and Chiao 1986
+  (a coiled fibre, its cone set by the pitch over the length per turn, a ruler's ratio): still not reached as numbers
+  (HOL run 2); a 2026 catalogue review (arXiv:2602.00655, sha256
+  `4da1caf2e087f2db0ae981d2150450b7e295955f119a3045253efabeedd9e521`) cites it without its figure.
+
+**Rules fixed before any figure is opened.**
+- **The loop as measured.** From Fig. 2(c), the measured Bloch vector's polar angle through the C₊ turn (the writer's
+  form; only its cosine, the height h, enters). The share of its cap is v²_m, the mean over the turn's points of
+  (1 − h)/2: the turn is even in time, so this is the paper's own S_m = ∮(1 − h) dφ over 4π. The direction is counted,
+  not the raw population: the radius, which decay shrinks (Fig. 2(b)), is left out, and (1 − r·h)/2 is reported, not
+  counted. The φ-weighted mean, with φ from Fig. 2(d), is reported. Error: the standard error of the mean over the
+  turn's points, or the figure's bars combined where drawn, whichever is larger.
+- **The phase.** From the pair (⟨x⟩, ⟨y⟩) of Fig. 1(c), as in run 1: the slope with its quarter turns, unwrapped by
+  continuity in S from S = 0. Fig. 1(e)'s plotted phase is read as a check, and C₋₊ from it reported. At θ₀ = π/6 and
+  π/4 the phase is the point drawn at that S, or the straight line between its two neighbours if none is drawn within
+  half a step, its error the larger of theirs. Errors as run 1: the figure's bars where drawn, else half the smallest
+  tick; the scatter about the paper's own line reported beside.
+- **Counted points.** The STA runs at T_rot = 30 ns. The counter-diabatic field is the paper's means of holding the
+  state on the loop, and Fig. 2 is its check. No fitted parameter enters: the paper's r = 0.72 scales the pair's
+  amplitude, and the slope of the pair does not use it.
+- **Reading the figures.** As run 1 where the files are vector drawings (markers, bars, ticks and labels as drawn);
+  otherwise HOL run 2's raster method (the figure's own ticks, markers by template matching, an overlay checked by eye).
+  The files and their hashes recorded.
+
+**Predictions.**
+- **B5 (the loop measured; the one number met twice).** At θ₀ = π/6 and π/4, the phase per state per turn over a full
+  turn, |γ|/8π, equals v²_m from the measured loop within 3 combined standard errors. Killed if either fails. Both sides
+  are measured and no stated tilt enters. It is B4 met in full: v²_m is the carried state's click share along the cone's
+  axis, so the loop's leftover and the click share are set against each other.
+- **B4 (as written, against the design).** v²_m equals the designed v²(θ₀) within 3 errors, at each loop. A kill says
+  the loop as run is not the loop as designed, not that the reading fails.
+- **B1 and B2 again, on this experiment** (the designed tilt, run 1's rules). The phase from the pairs against a full
+  turn times 4v²(θ₀): slope 1 and intercept 0 within 3 combined standard errors; χ² of (φ − predicted)/σ, p > 0.001.
+
+Said beforehand: the text's own numbers put the measured loops' solid angles about 6.5% under the designed (0.788
+against 0.842, 1.72 against 1.840) and the phase's slope 2% over it. If both hold as read, B5's two sides are about 9%
+apart and the errors decide. Decay during the 30 ns turn (T₁ = 270 ns, and T₂ = 450 ns with an echo) acts on the
+measured direction as well as on the radius; a kill on B5 would be weighed against that before any reading is drawn.
+
+**Bridges named.** v²_m comes from the measured direction, a ratio of the state's own components, and the phase from the
+slope of the pair: no amount enters the comparison. Decay is an amount, a rate times a time, and it is the one named way
+an amount can reach the measured direction.
+
+What a pass on B5 would show: on one experiment, the phase a loop leaves per turn is the click share of the state it
+carries, both measured and the loop known apart from the phase, so one number is met twice. A kill would say they part
+on this experiment as read, and would be weighed against the decay's reach into the measured direction.
