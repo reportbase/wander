@@ -7689,6 +7689,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1551** (7 Dec 2026; Tom: "Update the physics paper"): WVD (R1549) entered in *Reads and Writes in Physics* §11,
+  "Where the sort failed" (the form held, the numbers set by the measurement's strength); the head names QRC and WVD;
+  Code and data names both plans; Iinuma et al. 2011 in the references. QRC was already in §8.1. No new claim.
 - **R1550** (7 Dec 2026; Tom: "Update the essays and demos"): QRC (R1548) in essay 2's "In physics", a note on `one-
   read.html` and its `demos.html` card; WVD (R1549, killed) kept out. No new claim.
 - **R1549** (7 Dec 2026; Tom: "1 then 2", the second test): WVD (`plans/wvd-plan.md` + `runs/wvd/`), predictions
