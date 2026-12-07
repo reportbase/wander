@@ -328,10 +328,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   quarter turn, 5.9 errors off, kills B9. Its two upper panels are titled each with the other's r, as their curves and
   the four settings measured twice show (found in reading; counted as titled, the exchange reported); exchanged, two
   points stay 6 errors off, where the phase moves fastest with the tilt. B8's form put to run 3's figure (reported, its
-  data seen) leaves each panel within its bars. The set-up's 10 vertices for Du et al. 2003's curves (there are 11) and
-  its cos 89° for Fig. 7(b)'s first point (the figure places it at cos 90°) are put right in the record. The physics
-  paper's §11 bullet "A loop's leftover" takes run 4; §5, §8.5 and the header follow, and Du et al. 2003, Ghosh and
-  Kumar 2005 and Du et al. 2007 are cited. No new rule.
+  data seen) brings its two phase panels with a pure series, (a) and (e), to χ² 36.0 on 35 and 39.5 on 40. The set-up's
+  10 vertices for Du et al. 2003's curves (there are 11) and its cos 89° for Fig. 7(b)'s first point (the figure places
+  it at cos 90°) are put right in the record. The physics paper's §11 bullet "A loop's leftover" takes run 4; §5, §8.5
+  and the header follow, and Du et al. 2003, Ghosh and Kumar 2005 and Du et al. 2007 are cited. No new rule.
   R1569 (7 Dec; Tom: "whats next", then "go"): BWL run 3 (`plans/bwl-plan.md`, "Run 3 plan" and "Run 3";
   `runs/bwl/bwl3.py`, output `runs/bwl/bwl-run3.txt`, points `runs/bwl/ericsson2005-fig3-points.json`). **B6 and B7
   killed; B6's line and B7's hemisphere part pass.** The plan, committed before any figure was opened, took

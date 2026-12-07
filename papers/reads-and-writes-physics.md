@@ -1708,18 +1708,19 @@ Predictions are written before the runs, so some fail. The ones that teach most:
   from the lune, the figure cannot say. A fourth run took the same pair to nuclear spins turned by radio-frequency
   pulses (Du et al. 2003; Ghosh and Kumar 2005; Du et al. 2007), read exactly from the arXiv sources' vector figures,
   with two tests added: the pair on the loop that each series' own pure point measures, which parts a loop as run from
-  the pair, and the quarter turn at the hemisphere, which no purity moves. On the first two experiments' lunes, the
-  phases (54) and the visibilities (27) pass on errors of half a tick of the figures' axes, about four times the phases'
-  scatter about the pair, on the loop as set and on each pure point; twelve phases at the hemisphere stand at a quarter
-  turn within 1.9° for every purity from 0.13 to 1, and the visibility there is the purity. The third sets its phase
-  factors as a cone's and states its errors, ±3°. There the phase against the purity at two tilts passes, on the loop as
-  set and on its pure point; the phase against the tilt at two purities fails (χ² 387 on 52), and one of its points,
-  −107.8° at the quarter turn, 5.9 errors from it, fails the hemisphere's test. Those two panels are titled each with
-  the other's purity, as their own curves and the four settings the figure measures twice both show; exchanged, the
-  misses come down to two points 6 errors off, where the phase moves fastest with the tilt, and a tilt 2° to 4° past the
-  setting would carry the pair to them. No pure point stands at those tilts, so whether the loop as run or the pair
-  misses there, the figure cannot say. Put to run 3's figure (its data seen before), the pair on each column's own pure
-  point leaves every panel within its bars.
+  the pair, and the quarter turn at the hemisphere, which no purity moves. On the first two experiments' lunes, on
+  errors of half a tick of the figures' axes, about four times the phases' scatter about the pair, the phases (54) pass
+  on the loop as set and on each series' pure point, and the visibilities (27) on the loop as set; twelve phases at the
+  hemisphere stand at a quarter turn within 1.9° for every purity from 0.13 to 1, and the visibility there is the purity
+  within those errors. The third sets its phase factors as a cone's and states its errors, ±3°. There the phase against
+  the purity at two tilts passes, on the loop as set and on its pure point; the phase against the tilt at two purities
+  fails (χ² 387 on 52), and one of its points, −107.8° at the quarter turn, 5.9 errors from it, fails the hemisphere's
+  test. Those two panels are titled each with the other's purity, as their own curves and the four settings the figure
+  measures twice both show; exchanged, the misses come down to two points 6 errors off, where the phase moves fastest
+  with the tilt, and a tilt 2° to 4° past the setting would carry the pair to them. No pure point stands at those tilts,
+  so whether the loop as run or the pair misses there, the figure cannot say. Put to run 3's figure (its data seen
+  before), the pair on each column's own pure point brings its two phase panels with a pure series to χ² 36.0 on 35 and
+  39.5 on 40, the second 92.6 on the loop as set.
 - **Constructions carry systematics.** Least squares on bearing lines left a floor on the shape error that more reads did
   not remove (errors in the variables); maximum likelihood removed it.
 

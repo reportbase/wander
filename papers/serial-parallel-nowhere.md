@@ -7693,15 +7693,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   share-weighted pair (Sjöqvist et al. 2000) on a second kind of apparatus, nuclear spins turned by pulses, with two
   tests added: the pair on the loop each series' own pure point measures, and the quarter turn at the hemisphere, which
   no purity moves. Read exactly from the arXiv sources' vector figures: on two experiments' lunes (Du et al. 2003; Ghosh
-  and Kumar), 54 phases and 27 visibilities pass on errors of half a tick, about four times the phases' scatter, on the
-  loop as set and on each pure point, and twelve phases at the hemisphere stand at a quarter turn within 1.9° for every
-  purity from 0.13 to 1. On Du et al. 2007's purified mixture, its errors stated as ±3°, the phase against the purity
-  passes; against the tilt it fails, B6 killed there (χ² 387 on 52) and B9 killed by one point, −107.8° at the quarter
-  turn. That figure's two upper panels are titled each with the other's purity, as their own curves and the four
-  settings it measures twice show; exchanged, two points stay 6 errors off, where the phase moves fastest with the tilt,
-  and no pure point stands there to say what the loop was as run. Put to run 3's figure (its data seen), the pair on
-  each column's own pure point leaves every panel within its bars. Recorded in the physics paper's §11, with pointers
-  from §5, §8.5 and the header. No new rule.
+  and Kumar), 54 phases and 27 visibilities pass on errors of half a tick, about four times the phases' scatter, the
+  phases on the loop as set and on each pure point, and twelve phases at the hemisphere stand at a quarter turn within
+  1.9° for every purity from 0.13 to 1. On Du et al. 2007's purified mixture, its errors stated as ±3°, the phase
+  against the purity passes; against the tilt it fails, B6 killed there (χ² 387 on 52) and B9 killed by one point,
+  −107.8° at the quarter turn. That figure's two upper panels are titled each with the other's purity, as their own
+  curves and the four settings it measures twice show; exchanged, two points stay 6 errors off, where the phase moves
+  fastest with the tilt, and no pure point stands there to say what the loop was as run. Put to run 3's figure (its data
+  seen), the pair on each column's own pure point brings its two phase panels with a pure series to χ² 36.0 on 35 and
+  39.5 on 40. Recorded in the physics paper's §11, with pointers from §5, §8.5 and the header. No new rule.
 - **R1569** (7 Dec 2026; Tom: "whats next", then "go"): BWL run 3 (`plans/bwl-plan.md`, `runs/bwl/`). On light whose
   loop is set by a half-wave plate on a rotation stage (Ericsson et al. 2005), a lune whose share of the sphere is the
   plate's angle over a half turn, mixtures of a purity measured apart from the phase give fringes the reading restates
