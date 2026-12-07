@@ -312,6 +312,15 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1531 (7 Dec; Tom: "We have a physics paper. We also put physics in the read write paper.", then "Yes but keep our
+  original physics in the read write paper like pool engine and the tangent bridge."): *Reads and Writes* §7's light
+  passages (one share and its exchange, the same share elsewhere, Brewster on an absorbing surface) and its whole
+  gravity account (the one account and the four homes), and §11's cases in data (LIGO to the seed dispersal), moved
+  word for word to *Reads and Writes in Physics* §13.1–§13.3, a short pointer left in each place saying what the read
+  keeps (the stage, the take not a look, the inverse square its height, the amount paint). Kept in *Reads and Writes*:
+  the series' own physics (the pool engine and its audits, the Tangent Bridge, the central hypothesis, the bounce and
+  the candle). §13 overlaps the physics paper's §5, §6.4, §8, §9 and waits to be folded in. **For new writing: physics
+  goes in the physics paper; *Reads and Writes* keeps the series' own physics and points to the rest.**
   SCI (`plans/sci-plan.md` + `runs/sci/sci.py`, SPN R1509; Tom: "Something like sphere = 1/cauchy"), exact, predictions
   first. The sphere is 1/conj of the line in one sweep, 1/q̄ in space (inversion in the thumb's ball). 2σ − 1 is Euler's
   landing point. The corner s = 1: a mirror on the sphere, r ↦ 1/r on the line. In one sweep the read's even turn is the
