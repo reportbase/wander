@@ -119,6 +119,7 @@ In brief (each in full in `docs/files.md`):
 Collected from the rulings (each tagged with the nearest ruling; the ruling and its words in `docs/files.md` and SPN).
 Where two conflict, the later ruling stands.
 
+- Physics goes in the physics paper; *Reads and Writes* keeps the series' own physics (the pool engine, the Tangent Bridge) and points to the rest. (R1531)
 - Do not stamp a result "classical" or "no new physics"; mark only what was checked, what is a reading, and what was searched for and not found. (R1530)
 - Say "the sphere held whole" for the DHV's, never "the sphere" bare. (R1511)
 - Say the sphere is inferred with π; never that the pick lies on a sphere we have (R1513)
