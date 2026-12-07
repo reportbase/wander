@@ -889,5 +889,6 @@ where the phase moves fastest with the tilt, and the pair would pass through the
 By the plan's words, B9's kill says the pair misses on a second kind of apparatus at the errors stated; it does so at
 one point, on the loop as set, where no pure point measures the loop as run, and B8's pass on Du et al. 2007 does not
 reach the points B6 fails on. Whether the loop as run or the pair misses there, the figure cannot say. Put to run 3's
-figure, B8's form (reported, its data seen) leaves each panel within its bars, (e)'s 92.6 on 40 falling to 39.5. The
-cone's share (B4, B5) is untested here, as the plan said.
+figure, B8's form (reported, its data seen) brings its two phase panels with a pure series, (a) and (e), to χ² 36.0 on
+35 and 39.5 on 40 ((e)'s 92.6 on the loop as set); (c) has no pure series and is not reached. The cone's share (B4, B5)
+is untested here, as the plan said.
