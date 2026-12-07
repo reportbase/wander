@@ -86,3 +86,10 @@ up. One qubit's amplitudes spread evenly lie over the sweep as the read's heat i
 qubits' Schmidt slopes spread evenly do not: the density vanishes at the corner and peaks at s = √2 ± 1, where
 2hv = |h² − v²|. All the identities are textbook (Gisin; Horodecki; Wootters; Lloyd and Pagels; Jakob and Bergou); the
 reading, one heat map for Born's weight, visibility, entanglement and the Bell maximum, is ours.
+
+**Note, R1558** (7 December 2026; Tom: "What is the pant", "What is the cauchy paint", then "Yes, record it and fix
+both sentences"). Not a run. E3's and E4's even spreads are a source's build, the writer's account of how the states are
+drawn: no read on single copies meets one beyond its mixed state, I/2 for one qubit and I/4 for two (Hughston, Jozsa and
+Wootters 1993). So "lie over the sweep as the read's heat itself" above is true of the real-valued spread's form only,
+and the two-qubit spread's zero at the corner is that build, not the heat. E1 and E2, the heat at each state's slope,
+stand as they are.

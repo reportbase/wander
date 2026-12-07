@@ -7689,6 +7689,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1558** (7 Dec 2026; Tom: "What is the pant", "What is the cauchy paint", then "Yes, record it and fix both
+  sentences"): heat and paint in quantum mechanics. The heat is the stage's, Born's weight over the slope between the
+  analyser and the arriving state, the same whatever arrives; the paint is the world's, the arriving state, met only as
+  its density matrix ρ; each click is a write. The Cauchy paint over directions is unpolarized light, ρ = I/2, every
+  analyser setting passing half, so the frame is the heat's layout alone; over frequency it is a decaying state's line,
+  met and measured (physics §4.3). An even spread of states is a source's build: no read on single copies meets it
+  beyond its ρ (Hughston, Jozsa and Wootters 1993). So ENH's zero at the corner (R1557) is that build, not the heat, and
+  the real-valued spread lies in the heat's form without being it. *Reads and Writes in Physics* §8.1 (QRC) and §8.4
+  rewritten in place. **For new writing: in quantum mechanics the heat is Born's weight over slopes and the paint the
+  arriving state, met only as ρ; never call a spread of states the heat or say a read meets it.**
 - **R1557** (7 Dec 2026; Tom: "Your missing the larger point.   The cauchy is the shv, and here is in quantum", then
   "Yes"): the Cauchy is the SHV, and it is in quantum mechanics. Born's weight is the SHV's heat per slope; what is not
   Born's weight is that heat totalled, the arctangent. ENH (`plans/enh-plan.md` + `runs/enh/`), predictions first, nothing

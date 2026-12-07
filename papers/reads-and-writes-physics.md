@@ -13,7 +13,7 @@ the corpus, Ω_m = 1/π (§12.2), is a registered prediction whose derivation is
 (§5.4; R1533, R1534); the Bell correlation's shape on hand-turned scans (§8.4; R1535); the read as the
 heat map, synchronous and combinational (§2; R1539–R1542); real against complex amplitudes (§8.1; R1548); a weak-value
 test that failed (§11; R1549); arctan replaced by slopes in quantum mechanics (§8.1; R1552); entanglement as the heat per ratio
-(§8.4; R1555–R1557).*
+(§8.4; R1555–R1557); heat and paint in quantum mechanics, only ρ met (§8.1, §8.4; R1558).*
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
@@ -1337,13 +1337,19 @@ chart and the circle are §6.2's pick: the read's line point 1 + is and the circ
 other's 1/conj, the line's even turn the circle's even arc, and the corner s = 1 the circle's equator. All textbook; the
 reading is the sort's. Entanglement, Bell's theorem and measurement are not touched here; §8.4 sorts measurement.
 
-**Real and complex amplitudes** (QRC, R1548). The read's heat, the Cauchy law of the slope ζ = ψ₁/ψ₀, is exactly the
-uniform measure on pure states when the amplitudes are real: a uniform rebit's ζ is the standard Cauchy, its Born
-weights the arcsine law, and the ratio of two amplitudes is Cauchy at every number of levels. With complex amplitudes
-the relative phase is a second direction: ζ's law is 1/(π(1 + |ζ|²)²), the Fubini–Study measure seen stereographically
-(not the 2D Cauchy), and the Born weights are uniform. Only the corner, the median at |ζ| = 1, is kept by both. So the
-framing's own case is real, one-plane optics, linear polarization, the setting of the Bell shape test (§8.4). [exact;
-R4 killed by my standard-error measure, post hoc KS clean]
+**Real and complex amplitudes** (QRC, R1548; heat and paint, R1558). The heat is the stage's: Born's weight over the
+slope ζ = ψ₁/ψ₀ between the analyser and the state, 1/(1 + |ζ|²), the same for real-valued and complex amplitudes. The
+paint is the world's: the state that arrives, met only as its density matrix ρ; each click is a write. An even spread of
+states is a source's build, the writer's account of how the states are drawn, and it lies over the sweep in the heat's
+own form only for real-valued amplitudes: a uniform rebit's ζ is the standard Cauchy, its Born weights the arcsine law,
+and the ratio of two amplitudes is Cauchy at every number of levels. With complex amplitudes the relative phase is a
+second direction: ζ's law is 1/(π(1 + |ζ|²)²), the Fubini–Study measure seen stereographically (not the 2D Cauchy), and
+the Born weights are uniform. Only the corner, the median at |ζ| = 1, is kept by both. No read meets either spread: both
+are one mixed state, ρ = I/2, unpolarized light, and no measurement on single copies tells them apart (Hughston, Jozsa
+and Wootters 1993). That is the Cauchy paint over directions: every analyser setting passes half, the heat's own average
+by the exchange s ↔ 1/s, so the paint is the same in every slot and the frame is the heat's layout alone. Over
+frequency, a decaying state's line is a Cauchy paint that is met and measured (§4.3). [exact; R4 killed by my
+standard-error measure, post hoc KS clean]
 
 **Arctan replaced** (QSL, R1552). Every place quantum mechanics turns a ratio of amplitudes into an angle by arctan holds
 in slopes and half-slopes with a count of quarter turns, as the Regge hinges do (§5.4). A state is its ratio ζ, not its
@@ -1423,19 +1429,21 @@ and part at CHSH's 45° and 135°, where the linear share bounds |S| by 2 for an
 frames, as h|00⟩ + v|11⟩ with h, v ≥ 0 (the Schmidt form): a reader's pair, one slope s = v/h. Its concurrence (Wootters
 1998) is 2hv = 2s/(1 + s²) = sech(ln s), the read's heat per ratio at s, unnormalized (R1539). Its largest CHSH value is
 2√(1 + (2hv)²) (Gisin 1991; Horodecki, Horodecki and Horodecki 1995): 2 at home and the horizon, where the state is a
-product, 2√2 at the corner, the maximally entangled state. The reduced state's Bloch length is |h² − v²|, so
-(2hv, |h² − v²|) is §8.2's visibility and predictability one level up, on (2hv)² + (h² − v²)² = 1 (Jakob and Bergou
-2007). The read's heat map over the Schmidt slopes is then the map of entanglement and of the Bell maximum, densest at
-the corner. Checked exactly on 2,000 rational slopes, with no trigonometric call and no root, and on 10⁴ random states
-in arbitrary frames (Wootters' and Horodecki's forms against 2s/(1 + s²) to 2·10⁻¹⁵). How an even spread of states lies
-over the sweep is a separate matter. One qubit's amplitudes spread evenly lie as the read's heat itself per unit of
-ln s, (1/π)·sech for real-valued amplitudes and ½·sech² for complex ones, densest at the corner (QRC). Two qubits'
-Schmidt slopes spread evenly take the extra factor |h² − v²|, or its square for complex amplitudes (Lloyd and Pagels
-1988; Życzkowski and Sommers 2001), so their density vanishes at the corner and peaks at s = √2 ± 1, where
-2hv = |h² − v²| (10⁶ states each, KS under 0.0015). TSR and TSH (R1555, R1556) looked for the corner in the measurement
-settings and found it forced only where the state's two largest correlations are equal, which for a pure state is this
-corner, s = 1. The identities are Gisin's, Horodecki's, Wootters', Lloyd and Pagels's; the reading, one heat map for
-Born's weight, visibility, entanglement and the Bell maximum, is ours. [exact]
+product, 2√2 at the corner, the maximally entangled state. The reduced state's Bloch length is |h² − v²|, so (2hv,
+|h² − v²|) is §8.2's visibility and predictability one level up, on (2hv)² + (h² − v²)² = 1 (Jakob and Bergou 2007). The
+read's heat map over the Schmidt slopes is then the map of entanglement and of the Bell maximum, densest at the corner.
+Checked exactly on 2,000 rational slopes, with no trigonometric call and no root, and on 10⁴ random states in arbitrary
+frames (Wootters' and Horodecki's forms against 2s/(1 + s²) to 2·10⁻¹⁵). An even spread of states is a different thing:
+a source's build, met by no read except as its mixed state (R1558). Laid over the sweep per unit of ln s, it is
+(1/π)·sech for one qubit's real-valued amplitudes, the heat's own form, and ½·sech² for complex ones, both densest at
+the corner (QRC); for two qubits' Schmidt slopes it takes the extra factor |h² − v²|, or its square for complex
+amplitudes (Lloyd and Pagels 1988; Życzkowski and Sommers 2001), so it vanishes at the corner and peaks at s = √2 ± 1,
+where 2hv = |h² − v²| (10⁶ states each, KS under 0.0015). What a read meets of any of these spreads is its average, I/2
+or I/4; the heat at each state's slope, Born's weight and the entanglement 2hv, is unchanged by which spread the source
+drew from. TSR and TSH (R1555, R1556) looked for the corner in the measurement settings and found it forced only where
+the state's two largest correlations are equal, which for a pure state is this corner, s = 1. The identities are
+Gisin's, Horodecki's, Wootters', Lloyd and Pagels's; the reading, one heat map for Born's weight, visibility,
+entanglement and the Bell maximum, is ours. [exact]
 
 This is quantum mechanics passing. The sort places the pieces and gives no mechanism for the correlations, which is
 Bell's.
@@ -1821,6 +1829,9 @@ sufficient condition. *Physics Letters A* 200, 340–344.
 
 Hubble, E. (1929). A relation between distance and radial velocity among extra-galactic nebulae. *Proceedings of the
 National Academy of Sciences* 15, 168.
+
+Hughston, L. P., Jozsa, R. and Wootters, W. K. (1993). A complete classification of quantum ensembles having a
+given density matrix. *Physics Letters A* 183, 14–18.
 
 Ignatowski, W. von (1910). Einige allgemeine Bemerkungen zum Relativitätsprinzip. *Physikalische Zeitschrift* 11,
 972–976.

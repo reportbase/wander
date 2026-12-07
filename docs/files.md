@@ -312,6 +312,22 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1558 (7 Dec; Tom: "What is the pant", "What is the cauchy paint", then "Yes, record it and fix both sentences"):
+  **heat and paint in quantum mechanics.** The heat is the stage's: Born's weight over the slope between the analyser
+  and the arriving state, 1/(1 + s²) per slope and hv per ratio, the same law whatever arrives. The paint is the
+  world's: the state that arrives, met only as its density matrix ρ; each click is a write, and counts over many copies
+  tend to the heat at the paint's slope (Born's rule, the bridge). The Cauchy paint over directions is unpolarized
+  light, ρ = I/2: every analyser setting passes half, the same paint in every slot, so the frame is the heat's layout
+  alone; over frequency it is a decaying state's line, met and measured (physics §4.3). An even spread of states is a
+  source's build, the writer's account of how the states are drawn: no read on single copies meets it beyond its ρ
+  (I/2 for one qubit, I/4 for two; Hughston, Jozsa and Wootters 1993). So R1557's "one qubit's amplitudes spread evenly
+  lie as the heat itself" holds of the real-valued spread's form only, and ENH's zero at the corner is that build, not
+  the heat. In *Reads and Writes in Physics* the two passages that mixed them rewritten in place: §8.1's QRC (its "So
+  the framing's own case is real, one-plane optics …" taken out, as resting on the mix) and §8.4's even spreads; the
+  head and the reference. A note under ENH's run. Essay 2, `one-read.html` and its `demos.html` card keep the old QRC
+  wording until the essays and demos are updated. **For new writing: in quantum mechanics the heat is Born's weight over
+  slopes and the paint the arriving state, met only as ρ; never call a spread of states the heat or say a read meets
+  it.**
   R1557 (7 Dec; Tom: "Your missing the larger point.   The cauchy is the shv, and here is in quantum", then "Yes"):
   **the Cauchy is the SHV, and it is in quantum mechanics.** Born's weight is the SHV's heat per slope, h² = 1/(1 + s²);
   what is not Born's weight is that heat totalled, the arctangent (physics §8.4's "The Cauchy is not Born's weight"
