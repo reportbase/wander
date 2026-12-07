@@ -263,3 +263,35 @@ an amount can reach the measured direction.
 What a pass on B5 would show: on one experiment, the phase a loop leaves per turn is the click share of the state it
 carries, both measured and the loop known apart from the phase, so one number is met twice. A kill would say they part
 on this experiment as read, and would be weighed against the decay's reach into the measured direction.
+
+### Run 2 (7 December 2026; `runs/bwl/bwl2.py`, output `runs/bwl/bwl-run2.txt`)
+
+**Set-up, written after the figures were opened and before any number was read or compared.**
+- **Both figures are vector drawings** (Adobe Illustrator 16 EPS, in the arXiv source): `fig1.eps` (sha256
+  `790e8487bc22dae0b962d00b1fc5555f31660ad006ed38074fe3c06872f79990`) and `fig2.eps` (sha256
+  `cb05b1e9dbaad33ba2f0e6b5782caf78a3a1ab0ffdaba55427b6609beabd4686`), turned into PDF by Ghostscript 10.02.1 (pdfwrite,
+  the EPS's own crop) and read with `pdfplumber` 0.11.10. In Fig. 1 each marker is a stroked circle 7.1 pt across (36
+  red ⟨X⟩ and 36 blue ⟨Y⟩ in (c), 60 black in (e)) and each tick a line segment, every tick one length; the labels of
+  (c)'s two axes and of (e)'s solid angle are drawn as outlines, (e)'s phase labels (2π, 0, −2π) are text. In Fig. 2
+  every mark is a filled outline (the strokes were outlined): each marker a ring, every ring's box the full marker of
+  its panel, 61 dark grey (θ₀ = π/6) and 61 blue (θ₀ = π/4) in each of (b), (c) and (d) and one more of each in (b)'s
+  legend; each tick a thin filled rectangle; the red lines filled bands; every tick label an outline (the axis titles
+  and "ideal" are the only text). A marker's point is the centre of its circle's or its ring's box. The rasters
+  (Fig. 1's two colour bars, a strip inside Fig. 2(a)) are not read.
+- **No error bars are drawn** in either figure. So by the rules the share's error is the standard error of the mean over
+  the turn's points, and each phase's error comes from half the smallest tick spacing on (c)'s axis, in each of ⟨X⟩ and
+  ⟨Y⟩, carried into the phase as run 1 carried a bar; the scatter about the paper's own lines is reported beside it.
+- **The phase at θ₀ = π/6 and π/4, as written.** The nearer of the two points either side of an S is always within half
+  the step between them, so the rule as written always takes the nearer point drawn and never the line between the two.
+  It is applied so; the line between the two, at the designed S, is reported beside it.
+- **Panels read.** Fig. 1(c), the pairs at T_rot = 30 ns (C₊₋; ⟨X⟩ red and ⟨Y⟩ blue on one axis, so the phase needs only
+  that axis's zero; each red marker paired with the blue one at its S), counted for the phase, for B5 and for B1 and B2.
+  Fig. 1(e), the authors' phase (C₋₊ above zero, C₊₋ below), read as the check, C₋₊ reported. Fig. 2(c), the polar angle
+  through the C₊ turn, counted for v²_m; (b), the radius, and (d), the azimuth, reported. Fig. 2(a)'s sphere, (b)'s
+  legend and Fig. 1's maps (b) and (d) are not read.
+- **Axes from their own ticks.** Fig. 1's S from the ticks labelled 0, π/2 and π under (c) and under (e); (c)'s ⟨X⟩, ⟨Y⟩
+  axis from the ticks labelled −1.0 to 1.0 on its right; (e)'s phase from the ticks labelled −2π, 0 and 2π. Fig. 2's
+  polar angle from the ticks labelled 0, π/6 and π/3 on (c)'s right. An outlined label is matched to its nearest tick
+  and given its value by its order along the axis, and every axis is checked against a straight line through its
+  labelled ticks. Fig. 2's time: the 61 markers of each series, in order along the axis, are the turn's points every
+  0.5 ns from 0 to 30 ns, checked against the ticks labelled 0 to 30 under (d).
