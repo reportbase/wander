@@ -7689,6 +7689,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1542** (7 Dec 2026; a Gemini note pasted by Tom, no words of his own): two terms added to R1541's paragraph by
+  R863: a read is combinational, not sequential (what it holds depends only on what arrives now, no stored state, no
+  clock; R649, R652), its fineness K whatever N; state, order and time begin where a write latches the frame (R1316)
+  or a count is kept. The rest of the note already in R1541, R659 and §6.
 - **R1541** (7 Dec 2026; Tom: "Think about in computer science terms the density map is syncronous, the paint arrives
   to the stage according to the heat map all at once.", then "Yes, record it and merge"): **a read is synchronous**: a
   frame, the heat map its fixed layout, the paint landing in every slot at once (one moment, one standpoint), densest
