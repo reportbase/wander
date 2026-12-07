@@ -176,7 +176,7 @@ Where two conflict, the later ruling stands.
 - For new writing: no eyes; say points taken and picked. (R1165)
 - For new writing: begin the geometry with "take any point; from it pick another". (R1156)
 - For new writing: say two points turned, not a bar. (R1153)
-- For new writing: describe a single vantage in its own terms (trace and pivot, walking and pointing, slopes), never in the DHV's (radius, centre, angle, circle). (R1032)
+- For new writing: describe a single vantage in its own terms (trace and pivot, pointing, slopes; never walking, R1546), never in the DHV's (radius, centre, angle, circle). (R1032)
 - For new writing: not "blueprint". (R1096)
 - For new writing: describe an extent as what it is (a distance in thumbs, had by reading or a count); never set it beside reads and writes, even to deny it. (R1038)
 - For new writing: never mention the inscribed or central sweep. (R889)

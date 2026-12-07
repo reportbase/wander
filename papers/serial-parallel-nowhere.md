@@ -7689,6 +7689,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1547** (7 Dec 2026; Tom: "Yes", to carrying R1546 into the essays and demos): the walking wording restated as
+  heat in essays 2, 14, 26 and 31, `two-points.html` (its visible text and readout labels; variables kept) and its
+  `demos.html` card; CLAUDE.md's R1032 rule no longer lists "walking and pointing". Real walks (the chain's walk back,
+  strides) kept. The physics paper had none. No new claim.
 - **R1546** (7 Dec 2026; Tom: "Sometimes we suggest the sweep is a journey, that we walk the sweep. We do not, it's a
   heat map."): **the sweep is not walked**: nothing travels it, no trace moving from home to the horizon, no step
   after step; it is the heat map, given at every reading at once (R1540, R1541). Supersedes the walking wording of

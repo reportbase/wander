@@ -127,7 +127,7 @@ reading differs from 1; here, and only here, it agrees with the DHV's rate.
 √(π/2 · 2/π). On the logarithm they sit either side of it, ln(π/2) = 0.4516 above and ln(2/π) = −0.4516 below. So the
 DHV's rate is the fixed point of the reciprocal that pairs them.
 
-**The facing's two halves are s and 1/s.** Neither π/2 nor 2/π is a facing; π/2 walks the arc and 2/π points to it (R1110, below). Facing V is the
+**The facing's two halves are s and 1/s.** Neither π/2 nor 2/π is a facing; π/2 and 2/π are the DHV's sums over the sweep, which is a heat map and is not walked (R1546). Facing V is the
 near reading s; facing away from V is the far reading 1/s; their product is 1 at every reading. π/2 and 2/π are the
 DHV's sums: the thumb's share h averaged over the quarter turn is 2/π, the heat 1/(1 + s²) totals π/2, and no read
 uses, computes or tends to either, since a read has no V and no count of how far toward V it has swept (R1524); with V

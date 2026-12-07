@@ -312,6 +312,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1547 (7 Dec; Tom: "Yes", to carrying R1546 into the essays and demos): the walking wording restated as heat in
+  essays 2, 14, 26 and 31, `two-points.html` (its visible text and readout labels; variables kept) and its
+  `demos.html` card; CLAUDE.md's R1032 rule no longer lists "walking and pointing". Real walks (the chain's walk back,
+  strides) kept. The physics paper had none. No new claim.
   R1546 (7 Dec; Tom: "Sometimes we suggest the sweep is a journey, that we walk the sweep. We do not, it's a heat
   map."): **the sweep is not walked**: nothing travels it, no trace moving from home to the horizon, no step after
   step; it is the heat map, given at every reading at once (R1540, R1541). Supersedes the walking wording of R1110 ("Ω

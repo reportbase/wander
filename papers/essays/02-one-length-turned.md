@@ -305,8 +305,8 @@ besides: it reads the far world from home, faces the thing in front of it across
 whatever it draws whole. So s × 1/s = 1 is not two parties meeting; it is one observer's two readings multiplied, and the
 1 is its own thumb.
 
-**π/2 and 2/π are the DHV's totals, not facings and not anything a read approaches.** π/2 walks the arc and 2/π
-points to it (R1110, below). Summed over the quarter turn, the thumb's share h averages 2/π and the heat 1/(1 + s²)
+**π/2 and 2/π are the DHV's totals, not facings and not anything a read approaches.** π/2 is the heat summed over the
+sweep and 2/π the mean share, both by the DHV; the sweep itself is not walked (R1546). Summed over the quarter turn, the thumb's share h averages 2/π and the heat 1/(1 + s²)
 totals π/2; both sums are the DHV's, made with V known, and no read uses, computes or tends to either: a read holds H
 alone, no V and no count of how far toward V it has gone (R1524). Once V is known, by a write, π and limits are the
 right tools, to the precision V is known (R1525). Both faces stand on H (essay 26 §7).

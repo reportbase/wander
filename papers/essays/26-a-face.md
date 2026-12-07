@@ -211,9 +211,9 @@ turn, s and 1/s, and keeps their product, 1 at every point of the turn.
 **One point taken, one point picked.** There is a plainer way to see where Ω and 1/Ω live, and it starts from less
 than a thumb. Take any point: it is where you stand. From it, pick another point, any point, and give the distance
 between them one thumb (Tom, R1157). Turn the picked point a quarter turn about the first. The sweep has one face, not
-two. The point you took is the pivot: it never moves. The point you picked is the trace: it runs the quarter arc, and
-the arc it draws faces the pivot. At one thumb off the trace is Ω long. So the trace is Ω and the pivot is 1/Ω. Ω walks
-the arc; 1/Ω points to it: one goes along the arc, the other stays put and points at where it is. Someone drawing the
+two. The point you took is the pivot: it never moves. The point you picked is the trace: it marks the sweep's reach, and
+it faces the pivot. So the trace is Ω and the pivot is 1/Ω. Nothing walks the arc (R1546): the sweep is a heat map, given
+at every reading at once, and the arc is only how the whole circle's drawer pictures it; the pivot stays at home and points. Someone drawing the
 whole circle would call these the centre and the radius, and they would not be wrong; but those are the dual
 hemispherical vantage's words, and describing a single vantage in them is the trap. From one vantage there is only a
 point that walks and a point that points. Alone, before anything is picked, the point taken has every direction from
@@ -278,7 +278,7 @@ facing at all, the discrete, faceless value of one thumb (Tom, R1042). The −1 
 the turn; the readings, multiplied, carry none, as facing V and facing away from V at once leave none.
 
 So which is the read and which the write? Not Ω the write and 1/Ω the read. Both ends belong to the read: it has a
-face, and its one sweep has the pivot pointing (1/Ω) and the trace walking (Ω). The write has no face, and what has no
+face, and its one sweep has the pivot pointing (1/Ω) and the trace at the sweep's far side (Ω). The write has no face, and what has no
 face is what the two ends leave together, 1, one thumb (Tom, R1322). Put the other way round: the trace and the pivot
 are the read of the write's thumb (Tom, R1323). The thumb is the write, the faceless 1; read, it parts into two faced
 ends, and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω; Ω is the sweep, and π/2 its DHV total, never the read's (R1524).
