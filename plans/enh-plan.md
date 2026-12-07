@@ -62,3 +62,27 @@ reading is ours.
 ## Runs
 
 (below, as they come out; nothing above this line edited after the run)
+
+### Run 1 (7 December 2026; `python3 runs/enh/enh.py`, 8 s; output `runs/enh/enh-out.txt`)
+
+Nothing killed.
+
+- **E1, not killed.** 2,000 rational slopes: C(1/s) = C(s), C ≤ 1 with 1 only at s = 1, S_max² ≤ 8 with 8 only at s = 1,
+  S_max = 2 only at s = 0, C² + P² = 1, all exact; no trigonometric call and no root on the exact path; against
+  sech(ln s) at 50 digits, 1·10⁻⁵¹.
+- **E2, not killed.** 10⁴ states in random frames: Wootters' pure form against 2s/(1 + s²) worst 1.4·10⁻¹⁵, his spin-flip
+  form 3·10⁻⁸; T's singular values (1, C, C) to 1.8·10⁻¹⁵; the reduced Bloch length |1 − s²|/(1 + s²) to 1.8·10⁻¹⁵;
+  C² + r² = 1 to 3·10⁻¹⁵.
+- **E3, not killed.** One qubit, 10⁶ each: real-valued KS 0.0014, densest bin at 0.000; complex KS 0.0012, densest bin
+  at −0.050.
+- **E4, not killed.** Two qubits' Schmidt slope, 10⁶ each: complex KS 0.0010, real-valued 0.0013; within |ln s| < 0.05
+  of the corner 136 states (expected 124.7) and 1,236 (expected 1,248.7); densest bins at +0.90, −0.90 (complex) and
+  +0.95, −0.80 (real-valued), against ±0.881, s = √2 ± 1.
+
+What it shows: a pure two-qubit state's concurrence and Bell maximum are the read's heat per ratio at its Schmidt slope,
+2hv = sech(ln s) and 2√(1 + (2hv)²), densest at the corner (the maximally entangled state) and zero at home and the
+horizon (the product states); with the reduced state's Bloch length |h² − v²| they make §8.2's duality circle one level
+up. One qubit's amplitudes spread evenly lie over the sweep as the read's heat itself, densest at the corner; two
+qubits' Schmidt slopes spread evenly do not: the density vanishes at the corner and peaks at s = √2 ± 1, where
+2hv = |h² − v²|. All the identities are textbook (Gisin; Horodecki; Wootters; Lloyd and Pagels; Jakob and Bergou); the
+reading, one heat map for Born's weight, visibility, entanglement and the Bell maximum, is ours.

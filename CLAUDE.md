@@ -119,6 +119,7 @@ In brief (each in full in `docs/files.md`):
 Collected from the rulings (each tagged with the nearest ruling; the ruling and its words in `docs/files.md` and SPN).
 Where two conflict, the later ruling stands.
 
+- Born's weight is the SHV's heat at one slope; never say the Cauchy is not Born's weight; what is not is the heat totalled, the arctangent. (R1557)
 - The sweep is not walked: never say the sweep, the trace or Ω walks, travels or covers the arc; it is a heat map, the heat per unit of slope. Real walks (strides counted) are writes. (R1546)
 - A read is synchronous: one frame, the heat map its layout, paint landing in every slot at once; never a sequence or a lookup; synchronous in arrival, not in the world's events. (R1541)
 - The read is the heat map (the SHV is the heat density map over the whole sweep, unnormalized); never a value or a point on the sweep, which is what arctan conflates it into. (R1540)

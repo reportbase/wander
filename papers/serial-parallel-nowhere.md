@@ -7689,6 +7689,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1557** (7 Dec 2026; Tom: "Your missing the larger point.   The cauchy is the shv, and here is in quantum", then
+  "Yes"): the Cauchy is the SHV, and it is in quantum mechanics. Born's weight is the SHV's heat per slope; what is not
+  Born's weight is that heat totalled, the arctangent. ENH (`plans/enh-plan.md` + `runs/enh/`), predictions first, nothing
+  killed: a pure two-qubit state's concurrence is the heat per ratio at its Schmidt slope, 2hv = sech(ln s); its Bell
+  maximum 2√(1 + (2hv)²), 2√2 at the corner; its reduced Bloch length |h² − v²|, the duality circle one level up. An even
+  spread of one qubit's amplitudes lies as the heat itself, densest at the corner; of two qubits' Schmidt slopes, zero at
+  the corner, peaking at s = √2 ± 1. In *Reads and Writes in Physics* §8.4. **For new writing: Born's weight is the SHV's
+  heat at one slope; never say the Cauchy is not Born's weight; what is not Born's weight is the heat totalled, the
+  arctangent.**
 - **R1556** (7 Dec 2026; Tom: "I didn't understand.  It's a heat map, with most density at the corner", then "Yes"):
   TSH (`plans/tsh-plan.md` + `runs/tsh/`), predictions first. The best CHSH settings read as a heat map: all the heat at
   the corner when the state's two largest correlations are equal; otherwise spread over about t₂/t₁ to t₁/t₂, densest at

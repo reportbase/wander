@@ -312,6 +312,18 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1557 (7 Dec; Tom: "Your missing the larger point.   The cauchy is the shv, and here is in quantum", then "Yes"):
+  **the Cauchy is the SHV, and it is in quantum mechanics.** Born's weight is the SHV's heat per slope, h² = 1/(1 + s²);
+  what is not Born's weight is that heat totalled, the arctangent (physics §8.4's "The Cauchy is not Born's weight"
+  rewritten in place). ENH (`plans/enh-plan.md` + `runs/enh/`), predictions first, nothing killed: a pure two-qubit
+  state's concurrence is the heat per ratio at its Schmidt slope, 2hv = sech(ln s), its Bell maximum 2√(1 + (2hv)²), its
+  reduced Bloch length |h² − v²| (the duality circle one level up), all exact (2,000 rational slopes, no trig, no root;
+  10⁴ states in random frames to 2·10⁻¹⁵); one qubit's amplitudes spread evenly lie as the heat itself (densest at the
+  corner), two qubits' Schmidt slopes spread evenly vanish at the corner and peak at s = √2 ± 1 (Lloyd–Pagels; 10⁶
+  states, KS ≤ 0.0015). In *Reads and Writes in Physics* §8.4, "Entanglement is the heat per ratio"; head, Code and data
+  and five references (Gisin, Horodecki, Jakob and Bergou, Lloyd and Pagels, Wootters, Życzkowski and Sommers).
+  **For new writing: Born's weight is the SHV's heat at one slope; never say the Cauchy is not Born's weight; what is not
+  Born's weight is the heat totalled, the arctangent.**
   R1556 (7 Dec; Tom: "I didn't understand.  It's a heat map, with most density at the corner", then "Yes"): TSH
   (`plans/tsh-plan.md` + `runs/tsh/`), predictions first: the heat of a state's best CHSH settings (the whole family,
   ψ uniform, and the optimizer's landings). H1, C not killed (equal correlations: all the heat at the corner; random
