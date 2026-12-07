@@ -12,7 +12,8 @@ the corpus, Ω_m = 1/π (§12.2), is a registered prediction whose derivation is
 §6.5, gravity §6.4, cases in data §4.4, §4.5, §5.2, §8.6); a Regge hinge in half-slopes, two and three dimensions
 (§5.4; R1533, R1534); the Bell correlation's shape on hand-turned scans (§8.4; R1535); the read as the
 heat map, synchronous and combinational (§2; R1539–R1542); real against complex amplitudes (§8.1; R1548); a weak-value
-test that failed (§11; R1549); arctan replaced by slopes in quantum mechanics (§8.1; R1552).*
+test that failed (§11; R1549); arctan replaced by slopes in quantum mechanics (§8.1; R1552); entanglement as the heat per ratio
+(§8.4; R1555–R1557).*
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
@@ -1397,9 +1398,10 @@ so the half angle is the read's own. Each click is a write, and a frequency is a
 share. That it does is Born's rule, the bridge (§8.1); it is not derived here. The Bloch sphere held whole is the DHV, and
 the state is fixed by counted writes over many copies, not read from one (no-cloning).
 
-The Cauchy is not Born's weight: it is the read's heat over the hemisphere, which needs π and sums to an arctangent. An
-earlier draft (kept in the archive) took it for one, which would make a singlet's correlation linear in the analysers'
-angle, E = −v·(1 − 2φ/π). The read's share gives E = −v·(1 − t²)/(1 + t²) = −v·cos φ. The two agree at 0°, 90° and 180°
+Born's weight is the Cauchy's heat at one slope, unnormalized: h² = 1/(1 + |ζ|²) is the SHV's heat per slope (R1557).
+What is not Born's weight is that heat totalled from home, the arctangent, which needs π (the conflation of R1540). An
+earlier draft (kept in the archive) took the total for the weight, which would make a singlet's correlation linear in
+the analysers' angle, E = −v·(1 − 2φ/π). The read's share gives E = −v·(1 − t²)/(1 + t²) = −v·cos φ. The two agree at 0°, 90° and 180°
 and part at CHSH's 45° and 135°, where the linear share bounds |S| by 2 for any v ≤ 1.
 - **Weihs et al. 1998**, counts as tabulated by Gill (2023), 14,573 coincidences: S = 2.728 ± 0.024. The linear
   share needs v = 1.365 ± 0.012, 30σ past 1, and is killed; the read's share at v = 0.965 gives 2.729.
@@ -1416,6 +1418,24 @@ and part at CHSH's 45° and 135°, where the linear share bounds |S| by 2 for an
   (p 0.17 to 0.85); the linear share's triangle fits worse on all four (Δχ² = 95), and its third harmonic, c/b = 1/9,
   is excluded at 8.3σ (measured +0.003 ± 0.013). Settings on the quarter-turn grid (CHSH's) cannot tell the shapes
   apart: there the cosine and the triangle agree. Q2 killed in its letter by my set-up for that reason.
+
+**Entanglement is the heat per ratio** (ENH, R1557). A pure state of two qubits can always be written, in some local
+frames, as h|00⟩ + v|11⟩ with h, v ≥ 0 (the Schmidt form): a reader's pair, one slope s = v/h. Its concurrence (Wootters
+1998) is 2hv = 2s/(1 + s²) = sech(ln s), the read's heat per ratio at s, unnormalized (R1539). Its largest CHSH value is
+2√(1 + (2hv)²) (Gisin 1991; Horodecki, Horodecki and Horodecki 1995): 2 at home and the horizon, where the state is a
+product, 2√2 at the corner, the maximally entangled state. The reduced state's Bloch length is |h² − v²|, so
+(2hv, |h² − v²|) is §8.2's visibility and predictability one level up, on (2hv)² + (h² − v²)² = 1 (Jakob and Bergou
+2007). The read's heat map over the Schmidt slopes is then the map of entanglement and of the Bell maximum, densest at
+the corner. Checked exactly on 2,000 rational slopes, with no trigonometric call and no root, and on 10⁴ random states
+in arbitrary frames (Wootters' and Horodecki's forms against 2s/(1 + s²) to 2·10⁻¹⁵). How an even spread of states lies
+over the sweep is a separate matter. One qubit's amplitudes spread evenly lie as the read's heat itself per unit of
+ln s, (1/π)·sech for real-valued amplitudes and ½·sech² for complex ones, densest at the corner (QRC). Two qubits'
+Schmidt slopes spread evenly take the extra factor |h² − v²|, or its square for complex amplitudes (Lloyd and Pagels
+1988; Życzkowski and Sommers 2001), so their density vanishes at the corner and peaks at s = √2 ± 1, where
+2hv = |h² − v²| (10⁶ states each, KS under 0.0015). TSR and TSH (R1555, R1556) looked for the corner in the measurement
+settings and found it forced only where the state's two largest correlations are equal, which for a pure state is this
+corner, s = 1. The identities are Gisin's, Horodecki's, Wootters', Lloyd and Pagels's; the reading, one heat map for
+Born's weight, visibility, entanglement and the Bell maximum, is ours. [exact]
 
 This is quantum mechanics passing. The sort places the pieces and gives no mechanism for the correlations, which is
 Bell's.
@@ -1667,7 +1687,7 @@ written before it was run and its runs recorded as they came out, the killed one
   `plans/stc-plan.md`, `runs/stc/`.
 - §8: the qubit, `plans/qbt-plan.md`; the duality relation, `plans/wvp-plan.md`, `plans/duo-plan.md`; weak values and the
   twirl, `plans/qso-plan.md`, `plans/wvr-plan.md`; Born's weight and the Bell test, `plans/born-reread.md`,
-  real against complex amplitudes, `plans/qrc-plan.md`, `runs/qrc/`; arctan replaced by slopes, `plans/qsl-plan.md`, `runs/qsl/`; weak values, `plans/wvd-plan.md`, `runs/wvd/`;
+  real against complex amplitudes, `plans/qrc-plan.md`, `runs/qrc/`; arctan replaced by slopes, `plans/qsl-plan.md`, `runs/qsl/`; the corner of the Bell settings, `plans/tsr-plan.md`, `runs/tsr/`, `plans/tsh-plan.md`, `runs/tsh/`; entanglement as the heat per ratio, `plans/enh-plan.md`, `runs/enh/`; weak values, `plans/wvd-plan.md`, `runs/wvd/`;
   `plans/bnt-plan.md`, `runs/bnt/` (run 4, the shape: `runs/bnt/shape.py`, Dehlinger and Mitchell's points read from the
   arXiv source); a resonance's width, `plans/phr-plan.md`; Faraday rotation, `plans/frd-plan.md`.
 - §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`.
@@ -1780,6 +1800,8 @@ arXiv:2209.00702.
 González-López, A., Kamran, N. and Olver, P. J. (1992). Lie algebras of vector fields in the real plane. *Proceedings of
 the London Mathematical Society* s3-64(2), 339–368.
 
+Gisin, N. (1991). Bell's inequality holds for all non-product states. *Physics Letters A* 154, 201–202.
+
 Greenberger, D. M. and Yasin, A. (1988). Simultaneous wave and particle knowledge in a neutron interferometer. *Physics
 Letters A* 128, 391–394.
 
@@ -1794,6 +1816,9 @@ Henderson, D. (1975). A simple equation of state for hard discs. *Molecular Phys
 
 Hofsäss, S., Padilla-Castillo, J. E., Wright, S. C., Kray, S., Thomas, R., Sartakov, B. G., Ohayon, B., Meijer, G. and Truppe, S. (2023). High-resolution isotope-shift spectroscopy of Cd I. arXiv:2210.11425.
 
+Horodecki, R., Horodecki, P. and Horodecki, M. (1995). Violating Bell inequality by mixed spin-½ states: necessary and
+sufficient condition. *Physics Letters A* 200, 340–344.
+
 Hubble, E. (1929). A relation between distance and radial velocity among extra-galactic nebulae. *Proceedings of the
 National Academy of Sciences* 15, 168.
 
@@ -1803,6 +1828,9 @@ Ignatowski, W. von (1910). Einige allgemeine Bemerkungen zum Relativitätsprinzi
 Iinuma, M., Suzuki, Y., Taguchi, G., Kadoya, Y., Kitajima, M., Nagata, K., Teramoto, T. and Hofmann, H. F. (2011).
 Weak measurement of photon polarization by back-action-induced path interference. *New Journal of Physics* 13,
 033041. arXiv:1012.0896.
+
+Jakob, M. and Bergou, J. A. (2007). Complementarity and entanglement in bipartite qudit systems. *Physical Review A*
+76, 052107.
 
 Johnson, M. D. et al. (2020). Universal interferometric signatures of a black hole's photon ring. *Science
 Advances* 6, eaaz1310.
@@ -1828,6 +1856,8 @@ Schoelkopf, R. J. and Wallraff, A. (2007). Observation of Berry's phase in a sol
 
 Liouville, J. (1850). Extension au cas des trois dimensions de la question du tracé géographique. Note VI in G. Monge,
 *Application de l'analyse à la géométrie*, 5th ed., Paris, 609–616.
+
+Lloyd, S. and Pagels, H. (1988). Complexity as thermodynamic depth. *Annals of Physics* 188, 186–213.
 
 Lu, M., Youn, S. H. and Lev, B. L. (2011). Spectroscopy of a narrow-line laser-cooling transition in atomic dysprosium. *Physical Review A* 83, 012510.
 
@@ -1902,5 +1932,11 @@ Modern Physics* 17, 157–181.
 Wigner, E. (1939). On unitary representations of the inhomogeneous Lorentz group. *Annals of Mathematics* 40(1),
 149–204.
 
+Wootters, W. K. (1998). Entanglement of formation of an arbitrary state of two qubits. *Physical Review Letters* 80,
+2245–2248.
+
 Zhang, W., van Leent, T., Redeker, K. et al. (2022). A device-independent quantum key distribution system for distant
 users. *Nature* 607, 687–691.
+
+Życzkowski, K. and Sommers, H.-J. (2001). Induced measures in the space of mixed quantum states. *Journal of Physics A*
+34, 7111–7125.
