@@ -312,6 +312,24 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1569 (7 Dec; Tom: "whats next", then "go"): BWL run 3 (`plans/bwl-plan.md`, "Run 3 plan" and "Run 3";
+  `runs/bwl/bwl3.py`, output `runs/bwl/bwl-run3.txt`, points `runs/bwl/ericsson2005-fig3-points.json`). **B6 and B7
+  killed; B6's line and B7's hemisphere part pass.** The plan, committed before any figure was opened, took
+  Ericsson et al. 2005 (single photons and a laser; arXiv:quant-ph/0412216): two half-wave plates, the first on a stage
+  set to 0.01°, carry a circular polarization round a lune of share θ₁/π, and a mixture of purity r, measured from H and
+  V counts, gives a fringe the reading restates as the click shares' pair (Sjöqvist et al. 2000); Ortíz et al. 2014,
+  Loredo et al. 2009 and Ferrer-Garcia et al. 2023 were set aside. The set-up was committed after the figure was opened
+  and before any number was read. Fig. 3 is gnuplot's vector drawing (the arXiv source's PostScript, through
+  Ghostscript): 225 points, each with its bar, and 30 theory bands, the axes and the 60 band edges read back to the
+  formula (the quartz's r = 0.23 drawn ± 0.01 against its legend's ± 0.02, and (e)'s r = 0.38 drawn at 0.34). The phases
+  give χ² 194.4 on 113 (p = 3·10⁻⁶), the visibilities 167.2 on 112 (p = 6·10⁻⁴); one line through every phase has slope
+  1.0065 ± 0.0025 and intercept −0.18° ± 0.15°, and at the hemisphere v/v₀ is the measured r for all 16 series within 3
+  errors. Per point (reported, not counted) the figure gives 1.07 to 3.10 against the authors' reduced χ² of 0.94 to
+  1.36, whose weighting is not stated; the misses sit in the laser's phases near the hemisphere (one point 7 errors from
+  the quarter turn no r can move), in (c)'s r = 0.04 past it and in the quartz visibilities. With the legend's ± in
+  place of the band (a choice added after the counted results were seen) B7's χ² would pass by a hair. The physics
+  paper's §11 bullet "A loop's leftover" takes run 3; §5, §8.5 and the header follow, and Ericsson et al. 2005 and
+  Sjöqvist et al. 2000 are cited. No new rule.
   R1568 (7 Dec; Tom, quoting run 1's last line: "A real test of the reading needs an experiment whose loop is known
   independently of the phase it produces."): BWL run 2 (`plans/bwl-plan.md`, "Run 2 plan" and "Run 2";
   `runs/bwl/bwl2.py`, output `runs/bwl/bwl-run2.txt`, points `runs/bwl/zhang2017-fig1-fig2-points.json`). **B5 not

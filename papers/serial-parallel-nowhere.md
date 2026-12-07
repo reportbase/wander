@@ -7689,6 +7689,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1569** (7 Dec 2026; Tom: "whats next", then "go"): BWL run 3 (`plans/bwl-plan.md`, `runs/bwl/`). On light whose
+  loop is set by a half-wave plate on a rotation stage (Ericsson et al. 2005), a lune whose share of the sphere is the
+  plate's angle over a half turn, mixtures of a purity measured apart from the phase give fringes the reading restates
+  as the click shares' pair (Sjöqvist et al. 2000). Read exactly from the arXiv source's vector figure, 225 points with
+  their bars and the theory bands: the phases give χ² 194 on 113 and the visibilities 167 on 112, so B6 and B7 are
+  killed on the errors the figure states; the authors' own reduced χ², 0.94 to 1.36, is smaller than the 1.07 to 3.10
+  per point the figure gives here, its weighting not stated. One line through every phase has slope 1.0065 ± 0.0025 and
+  intercept −0.18° ± 0.15°, and at the hemisphere the visibility over its value with the loop empty is the measured
+  purity for all 16 series within 3 errors: the click shares' difference met twice. Whether the stated errors are too
+  small or the loop as run parted from the lune, the figure cannot say. Recorded in the physics paper's §11, with
+  pointers from §5, §8.5 and the header. No new rule.
 - **R1568** (7 Dec 2026; Tom, quoting run 1's last line: "A real test of the reading needs an experiment whose loop is
   known independently of the phase it produces."): BWL run 2 (`plans/bwl-plan.md`, `runs/bwl/`). On Zhang, Wang et al.'s
   phase qubit (2017), whose carried state is tomographed through the turn, the loop as run is 6% and 9% inside the

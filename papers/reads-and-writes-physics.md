@@ -17,7 +17,8 @@ test that failed (§11; R1549); arctan replaced by slopes in quantum mechanics (
 one stage under a look, a pull and a measurement, the paint the play (abstract, §8.1; R1560); the inverse square's form
 as Born's weight's far side, in the slope (§8.1; R1561); the stage one law on a line and a pair on a plane,
 plain and faced, the phase as a face (abstract, §8.1; R1564); a Berry-phase test that failed at the tilt as stated
-(§5, §8.5, §11; R1567), and on a loop measured apart from its phase passed only on wide errors (§5, §8.5, §11; R1568).*
+(§5, §8.5, §11; R1567), on a loop measured apart from its phase passed only on wide errors (§5, §8.5, §11; R1568), and
+on light's loop set by a stage failed point by point, its mean and its hemisphere met (§5, §8.5, §11; R1569).*
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
@@ -612,7 +613,10 @@ the loop that undoes itself leaves no turn but an offset of 0.2 rad. The strengt
 sequence enter nowhere in the comparison. On a second qubit, an NV centre (Zhang et al. 2014), the phase ran a fifth
 above what the solid angle as stated gives: by the experimenters' own account their circuitry bent the field's path
 (§11, BWL). On a third, a phase qubit whose loop was tomographed apart from the phase (Zhang, Wang et al. 2017), the
-loop ran 6–9% inside the designed cone and the phase 4–8% above the designed solid angle (§8.5, §11, BWL).
+loop ran 6–9% inside the designed cone and the phase 4–8% above the designed solid angle (§8.5, §11, BWL). On light
+whose loop is set by a wave plate on a rotation stage (Ericsson et al. 2005), mixtures of measured purity keep phases
+that follow the prediction on average, one line through 113 points with slope 1.0065 ± 0.0025, but scatter about it
+beyond the errors the figure states (§8.5, §11, BWL).
 
 In a spectrum the leftover shows as Thomas's half (Thomas 1926). An electron's frame, carried round its orbit, comes home
 turned, and that precession halves the spin–orbit splitting a magnet alone would give. Hydrogen's 2P₃/₂–2P₁/₂ interval is
@@ -1515,7 +1519,14 @@ field's path not the stated one by the authors' own account (§11). One paper re
 the turn (Zhang, Wang et al. 2017), so its click share along the cone's axis is measured apart from the phase: there the
 loop's leftover and that share agree within the errors registered, half a tick of the figure's axis, but on the data's
 own scatter they part by 12–15%, the phase nearer the designed loop's share than the measured loop's, which ran 6–9%
-inside the design (§11). That they are one number is not shown. [data: BWL, HOL; the share a reading]
+inside the design (§11). That they are one number is not shown. On light, two half-wave plates carry a circular
+polarization round a lune whose share of the sphere is the first plate's angle over a half turn, set by a stage
+(Ericsson et al. 2005). A mixture of purity r, measured apart from H and V counts, gives a fringe holding both states'
+phases, each weighted by its click share (Sjöqvist et al. 2000; the reading restates this and changes nothing): its
+slope is r times the pure loop's, and at the hemisphere its visibility, over its value with the loop empty, is r, the
+shares' difference alone. There the difference is met twice, in the counts and in the fringe, for all 16 series within 3
+errors, and the phases follow the pair on average at every purity; but point by point the phases and the visibilities
+scatter beyond the figure's stated errors, a kill (§11). [data: BWL, HOL; the share a reading]
 
 ### 8.6 Faraday rotation [data]
 
@@ -1654,7 +1665,7 @@ Predictions are written before the runs, so some fail. The ones that teach most:
   45°, A_w·tan φ median 1.155). The paper's own prediction for its finite-strength measurement runs above the bare
   weak value by the same amount: the predictions were set against the wrong curve. The bare reading is the weak limit,
   which this experiment does not reach; the measurement's strength sets the numbers, and the reading cannot supply it.
-- **A loop's leftover** (BWL, R1567, R1568). The phase a spin keeps per full turn round a cone was
+- **A loop's leftover** (BWL, R1567–R1569). The phase a spin keeps per full turn round a cone was
   predicted to be a full turn times v², the share at the half-slope of the field's tilt (§8.5), the tilt the ratio of
   two frequencies the experimenters set. On Zhang et al.'s NV centre (2014), 100 points read exactly from the arXiv
   source's vector figure with its own error bars, the phase runs a fifth above it (slope 1.204 ± 0.003; χ² 16,148 on
@@ -1672,7 +1683,19 @@ Predictions are written before the runs, so some fail. The ones that teach most:
   tilt's point, 9 and 15 on the line through every pair) and 4–8% above the designed one. The measured loop's offset is
   there from the turn's first third, not a drift that grows with decay, and the paper gives no error for its tomography.
   So the loop's leftover and the click share are not shown to be one number: the registered test passes, and the data's
-  scatter parts them, the phase following the designed loop more closely than the measured one.
+  scatter parts them, the phase following the designed loop more closely than the measured one. A third run took light,
+  whose loop is set by a half-wave plate on a stage good to 0.01° and whose phases carry stated errors (Ericsson et al.
+  2005): circular polarizations carried round a lune, mixtures of a purity measured apart, and the fringe predicted as
+  the click shares' pair (Sjöqvist et al. 2000; §8.5). Read exactly from the arXiv source's vector figure, 225 points
+  with their bars and the theory bands for the purity, both predictions are killed: the phases give χ² 194 on 113 and
+  the visibilities 167 on 112. The authors' own reduced χ² for the photons, 0.94 to 1.36, is smaller than the 1.07 to
+  3.10 per point their figure gives here, and how theirs was weighted is not stated; the figure's axes and its 60 theory
+  curves read back to the formula. What holds: one line through all 113 phases has slope 1.0065 ± 0.0025 and
+  intercept −0.18° ± 0.15°, and at the hemisphere the visibility over its value with the loop empty is the measured
+  purity for all 16 series within 3 errors, the click shares' difference met twice. The misses sit where the phase moves
+  fastest with the stage (small purity near the hemisphere, where one laser point lies 7 errors from the quarter turn no
+  purity can move) and in the quartz visibilities. Whether the stated errors are too small or the loop as run parted
+  from the lune, the figure cannot say.
 - **Constructions carry systematics.** Least squares on bearing lines left a floor on the shape error that more reads did
   not remove (errors in the variables); maximum likelihood removed it.
 
@@ -1861,6 +1884,10 @@ Royal Astronomical Society* 206, 377.
 Englert, B.-G. (1996). Fringe visibility and which-way information: an inequality. *Physical Review Letters* 77,
 2154–2157.
 
+Ericsson, M., Achilles, D., Barreiro, J. T., Branning, D., Peters, N. A. and Kwiat, P. G. (2005). Measurement of
+geometric phase for mixed states using single photon interferometry. *Physical Review Letters* 94, 050401.
+arXiv:quant-ph/0412216.
+
 ESA (1997). *The Hipparcos and Tycho Catalogues*. ESA SP-1200.
 
 Etherington, I. M. H. (1933). On the definition of distance in general relativity. *Philosophical Magazine* 15,
@@ -1994,6 +2021,9 @@ Schumacher, R. A. and Tarbet, B. (2009). A short Foucault pendulum free of ellip
 
 Secrest, N. J. et al. (2021). A test of the cosmological principle with quasars. *Astrophysical Journal Letters* 908,
 L51.
+
+Sjöqvist, E., Pati, A. K., Ekert, A., Anandan, J. S., Ericsson, M., Oi, D. K. L. and Vedral, V. (2000). Geometric phases
+for mixed states in interferometry. *Physical Review Letters* 85, 2845–2849.
 
 Stray, B., Lamb, A., Kaushik, A., Vovrosh, J., Rodgers, A., Winch, J., Hayati, F., Boddice, D., Stabrawa, A., Niggebaum, A., Langlois, M., Lien, Y.-H., Lellouch, S., Roshanmanesh, S., Ridley, K., de Villiers, G., Brown, G., Cross, T., Tuckwell, G., Faramarzi, A., Metje, N., Bongs, K. and Holynski, M. (2022). Quantum sensing for gravity cartography. *Nature* 602, 590–594.
 

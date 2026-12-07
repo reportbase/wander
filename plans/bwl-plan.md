@@ -491,3 +491,93 @@ share-weighted pair as read here, and would be weighed against the authors' χ²
 - **The hemisphere.** (b), (d) and (f) each have a marker on the 45° tick for every series, so B7's second part has 16
   comparisons of v/v₀ with r. The prediction's error there, by the rule, is the band's half-width over v₀; the
   legend's ± is reported beside it.
+
+**How it was read.** From the vectors, as the set-up says. The reader was built in steps (frames, insets, markers,
+legends, bars, bands, axes), each checked against the counts the set-up fixed, before the comparisons were written. Each
+inset was set aside as the bounding box of its hairline frame and its smaller lettering. Of the 246 markers outside them
+(225 points and 21 legend keys), 245 meet a zero-length stroke within 0.0009 pt of the point their outline gives; the
+246th is (f)'s legend key for r = 0.76, a half-filled circle with a bold outline (gnuplot's C3), which ends in no stroke
+of its own, while its seven data points carry the errorbar plot's. The legends read as the set-up records them, each
+row's key marker and key line giving its series a marker and a line type, and every series has 7 points (10 in (e)): 225
+in all. Every point has its bar in its own line type, the errorbar plot's solid copy of the same length and both caps.
+Where two series' points lie within one of gnuplot's units (0.023 pt: at θ₁ = 0 in (b), (e) and (f), at 15° in (d), at
+45° in (e)), each bar goes to its series by its line type, and a solid series' by giving back the solid copies the other
+series' bars account for. The axes from their labelled ticks: largest residual 0.018° on the phases, 8.6·10⁻⁵ on the
+visibilities, 0.005° on θ₁ in (e) and (f), whose last column stands at 44.985°, 0.02 pt short of the 45° tick. The bars
+run from 0.99° to 49° on the phases and from 0.005 to 0.040 on the visibilities. The signs from the curves: (a) up, (c)
+and (e) down, (c)'s r = 0.04 included. The points, bars and band widths read were drawn back over a render of the figure
+and checked by eye. **The first execution of the whole script stopped** at (a)'s θ₁ axis, before any comparison: its
+tick filter took the ticks of all three upper panels; it was confined to the panel, nothing else changed.
+
+**The authors' curves, read back** (the check). Each of the 60 edges fits the formula to 0.045° r.m.s. on the phases and
+1.7·10⁻⁴ on the visibilities, and every band's edges sit at r ± δr as its legend states, but for two series: the
+quartz's r = 0.23 ± 0.02 is drawn ± 0.01, in (a) and in (b), and (e)'s r = 0.38 ± 0.01 is drawn at 0.34 ± 0.01 (edges
+0.330 and 0.350). (f)'s bands, no ± stated, are ± 0.01. The visibility curves start at 0.9535, 0.9821 and 0.9330, the
+caption's 95%, 98% and 93% unrounded ("normalized to the average visibility when θ₁ = 0"). So the axes read true, and
+the theory curves are the formula as the prediction uses it, at the r each is drawn for.
+
+**Counted, by the figure's bars and bands.**
+- **B6, killed.** χ² of (γ − predicted)/σ_c over the 113 phase points is 194.4, p = 3.0·10⁻⁶. The line of measured
+  against predicted through them all passes: slope 1.0065 ± 0.0025 (+2.6 errors from 1), intercept −0.18° ± 0.15°
+  (−1.2), its own χ² 182.2 on 111. The largest departures: (e)'s r = 0.38 at 45°, −96.8° ± 1.0° against −89.9° (−6.95
+  errors); (e)'s r = 0.23 at 40°, −44.8° ± 1.0° against −52.5° ± 1.2° (+4.9); (c)'s r = 0.04 at 60° and 75°,
+  −190.0° ± 4.0° and −188.0° ± 2.5° against −176.0° ± 1.0° and −178.7° ± 0.3° (−3.4 and −3.7).
+- **B7, killed.** χ² of (v − predicted)/σ_c over the 112 visibility points is 167.2, p = 5.6·10⁻⁴. The largest
+  departures are (b)'s, spread over its settings: r = 1.00 at 75°, 0.976 ± 0.006 against 0.950 (+4.0), and r = 0.23 at
+  30° and 75° (+3.8 and −3.6). **The hemisphere part passes:** at θ₁ = 45°, σ = 1/4, v/v₀ equals the measured r for all
+  16 series within 3 combined errors, the largest 2.58 ((b)'s r = 0.03: 0.077 ± 0.018).
+
+**Reported, not counted** (the χ² by panel and by series, the line on its own scatter, the quarter turn and the sum were
+in the script before it ran; the comparisons under other choices, the largest departures by panel and the hemisphere's
+χ² were added after the counted results were seen).
+- **By panel, against the authors' χ².** χ² read here, per point, then the authors' weighted reduced χ²: (a) quartz
+  phases 49.5 on 42, 1.18 (p = 0.20; theirs 0.98); (c) entangled phases 39.5 on 21, 1.88 (p = 0.009; 1.14); (b) quartz
+  visibilities 130.0 on 42, 3.10 (p = 6·10⁻¹¹; 1.36); (d) entangled visibilities 22.5 on 21, 1.07 (p = 0.37; 0.94). With
+  the bars alone, 1.21, 1.95, 3.55 and 1.17. Larger in all four, the quartz visibilities by 2.3 times. The laser's, for
+  which the text gives none: (e) phases 105.4 on 50, 2.11 (p = 8·10⁻⁶); (f) visibilities 14.8 on 49, 0.30 (p = 1).
+- **By series.** The largest: (e)'s r = 0.38, 50.6 on 10, and r = 0.23, 31.9 on 10; (c)'s r = 0.04, 30.8 on 7; (b)'s
+  r = 0.23, 36.6 on 7, and every (b) series but r = 0.81 (11.4) at 17 or more on 7.
+- **By source.** The photons alone pass B6's χ² (89.0 on 63, p = 0.017) and fail B7's (152.5 on 63, p = 2·10⁻⁹); the
+  laser alone fails B6's (105.4 on 50) and passes B7's (14.8 on 49, p = 1).
+- **Other choices.** With v₀ as the curves draw it, B7's χ² is 165.4 (p = 7.8·10⁻⁴). With the legend's ± for the
+  prediction's error in place of the band, B6's is 194.5 (p = 3.0·10⁻⁶) and B7's 163.5 (p = 0.0011), on the passing side
+  of the line by a hair, so that B7 would pass whole; the difference is the quartz's r = 0.23 in (b), its band drawn at
+  half the legend's ±, and the rule takes the band as drawn. (e)'s r = 0.38 against 0.34, the r its curves are drawn
+  for, gives 67.7 on 10, worse than 50.6 against 0.38. Without the θ₁ = 0 points, each a reference set against itself,
+  B6's χ² is 175.9 on 99 (p = 3.2·10⁻⁶). The hemisphere's 16 comparisons have χ² 18.1 on 16.
+- **The line on its own scatter** (√(χ²/dof) = 1.28): slope 1.0065 ± 0.0032 (+2.0), intercept ± 0.19° (−0.9).
+- **The quarter turn at the hemisphere.** The 14 phases at θ₁ = 45° stand a quarter turn from zero within 3 errors for
+  every r from 0.03 to 1.00 but (e)'s 0.38 (−96.8° ± 1.0°); their χ² is 67.5 on 14, 48 of it that point's.
+- **The sum alone at σ = 1/2** (θ₁ = 90°, the photons' nine series): v/v₀ from 0.980 to 1.051, mean 1.005. At σ = 0 it
+  is no test: v₀ is the average of those very points.
+
+**The authors' account** (their text; not checked here). "Fig. 3's error bars arise from the fitting program's
+uncertainty estimate of the phase and visibility from the raw fringes. This error is consistent with the standard error
+obtained from repeating measurements four times to calculate the spread in the geometric phase and visibility." "For the
+geometric phases (visibilities), we obtain average values of 0.98 (1.36) and 1.14 (0.94) for the decoherer and entangled
+state preparations, respectively, indicating an excellent fit. Also, the values of r retrodicted from our fringe data
+agree with our direct measurements of r within uncertainty." Of the laser, the data "clearly fits the theoretical
+prediction". Each setting's phase is "the average of the two calculations", against the reference before it and the one
+after. The r = 0.04 series "is displayed flipped about the horizontal". How the reduced χ² was weighted or averaged is
+not stated, nor the diode laser's wavelength, nor the plates' design wavelength.
+
+**What run 3 says.** On the experiment chosen because its loop is set by a stage to 0.01° and its phases carry stated
+errors, both of which run 2 lacked, the registered test kills B6 and B7: read exactly from the figure's vectors, the
+phases (χ² 194 on 113) and the visibilities (167 on 112) scatter about the prediction more than their bars and the bands
+for r allow. The prediction is Sjöqvist et al.'s formula, which the reading restates in its own terms (the share θ₁/π, a
+fringe slope r times the pure loop's) and does not change, so the kill falls on that formula's comparison with these
+data at these errors, which the physics and the reading share; the reading offers no other prediction here. Weighed
+against the authors' χ², as the plan asked: their figure, read here, gives 1.07 to 3.10 per point for the four sets they
+scored (1.17 to 3.55 on the bars alone), against their 0.94 to 1.36, larger in each, the quartz visibilities most. The
+difference is not in the reading of the figure, whose axes and 60 theory curves read back to the formula; the authors do
+not say how theirs was weighted or averaged, so where their figures and these part is not known. The excess sits in a
+few places: the laser's phases where the phase moves most with the stage's setting (small r, at and just before the
+hemisphere), (c)'s r = 0.04 past it, and the quartz visibilities in every series but one. At the hemisphere the pair's
+phase is a quarter turn whatever r is, so (e)'s r = 0.38 at −96.8° ± 1.0° is met by no r: there the loop as run or the
+phase's reference moved, not the purity. What holds: one line through all 113 phases has slope 1.0065 ± 0.0025 and
+intercept −0.18° ± 0.15°, so on average the phases are the pair's, neither scaled nor offset, at every purity; and at
+the hemisphere the visibility over v₀ is the measured r for all 16 series within 3 errors, the click shares' difference
+met twice, once in H and V counts and once in the fringe. Point by point the share-weighted pair is not met within the
+stated errors; whether the errors stated are too small or the loop as run parted from the lune (a plate not half-wave at
+the light used would bend it, and neither the laser's wavelength nor the plates' design is stated; a reading, not
+tested), the figure cannot say. The cone's share (B4, B5) stands where HOL and runs 1 and 2 left it.
