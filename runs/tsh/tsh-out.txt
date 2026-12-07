@@ -1,0 +1,7 @@
+H1: not killed (t1 = t2: every pair at ln s = 0, worst 4.4e-16; S = 2sqrt2 along the family: True)
+H2: KILLED (204 states; family S = Horodecki everywhere: True; worst |median ln s| 1.1e+00; densest bin off the corner at 204 states; sin2a=0.8000 t2/t1=0.8000: median ln s -1.23e-02, densest bin at -0.300; sin2a=0.6000 t2/t1=0.6000: median ln s -6.26e-02, densest bin at -0.650; sin2a=0.3846 t2/t1=0.3846: median ln s -2.00e-01, densest bin at -1.250; sin2a=0.9231 t2/t1=0.9231: median ln s -1.60e-03, densest bin at -0.100; random 0 t2/t1=0.8661: median ln s -5.15e-03, densest bin at +0.200; random 1 t2/t1=0.6566: median ln s -4.30e-02, densest bin at -0.550; random 2 t2/t1=0.7072: median ln s -2.94e-02, densest bin at -0.450; random 3 t2/t1=0.7563: median ln s -1.93e-02, densest bin at +0.400; random 4 t2/t1=0.8052: median ln s -1.16e-02, densest bin at +0.300; random 5 t2/t1=0.9355: median ln s -1.11e-03, densest bin at -0.050; random 6 t2/t1=0.6354: median ln s -4.98e-02, densest bin at -0.600; random 7 t2/t1=0.6547: median ln s -4.36e-02, densest bin at -0.550)
+H3: KILLED (sin2a=0.8000: 2000 landings, median ln s -0.012, quartiles -0.223 +0.223; sin2a=0.6000: 2000 landings, median ln s -0.063, quartiles -0.511 +0.511; sin2a=0.3846: 2000 landings, median ln s -0.200, quartiles -0.956 +0.956; sin2a=0.9231: 2000 landings, median ln s -0.002, quartiles -0.080 +0.080)
+C: not killed (10^5 random pairs: median ln s 0.5473 against ln sqrt3 = 0.5493)
+killed: ['H2', 'H3']
+
+[exited with code 0]

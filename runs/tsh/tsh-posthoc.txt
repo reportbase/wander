@@ -1,0 +1,5 @@
+m=0.9231: ln m=-0.0800; range -0.1117 +0.1149; quartiles -0.0800 +0.0800; median -0.0016; densest of 40 bins at -0.109; share within |ln s|<0.05: 0.291
+m=0.8: ln m=-0.2231; range -0.3059 +0.3319; quartiles -0.2231 +0.2231; median -0.0123; densest of 40 bins at -0.298; share within |ln s|<0.05: 0.102
+m=0.6: ln m=-0.5108; range -0.6859 +0.8497; quartiles -0.5108 +0.5107; median -0.0626; densest of 40 bins at -0.667; share within |ln s|<0.05: 0.045
+m=0.3846: ln m=-0.9556; range -1.2731 +2.6002; quartiles -0.9555 +0.9553; median -0.2002; densest of 40 bins at -1.225; share within |ln s|<0.05: 0.025
+m=0.1: ln m=-2.3026; range -3.1580 +8.7371; quartiles -2.3024 +0.5126; median -0.8097; densest of 40 bins at -3.009; share within |ln s|<0.05: 0.012

@@ -312,6 +312,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1556 (7 Dec; Tom: "I didn't understand.  It's a heat map, with most density at the corner", then "Yes"): TSH
+  (`plans/tsh-plan.md` + `runs/tsh/`), predictions first: the heat of a state's best CHSH settings (the whole family,
+  ψ uniform, and the optimizer's landings). H1, C not killed (equal correlations: all the heat at the corner; random
+  settings' median √3); H2, H3 killed: with unequal correlations the heat spreads over about m to 1/m (m = t₂/t₁),
+  densest at its ends, the median near the corner only while m is near 1. Post hoc: quartiles ±ln m to four digits for
+  m ≥ 0.38, unexplained. Not in any paper.
   R1555 (7 Dec; Tom: "Test the corner and Tsirelson remark"): TSR (`plans/tsr-plan.md` + `runs/tsr/`), predictions
   first. Run 1 killed all four by my pairing (raw a·b where the correlation is a·T·b). Run 2 (a against O·b): T1, T3
   not killed, the corner forced at every optimal setting for Φ⁺ (2,000 starts, worst 6·10⁻⁸) and for Werner states at
