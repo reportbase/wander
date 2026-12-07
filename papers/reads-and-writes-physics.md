@@ -19,7 +19,8 @@ as Born's weight's far side, in the slope (§8.1; R1561); the stage one law on a
 plain and faced, the phase as a face (abstract, §8.1; R1564); a Berry-phase test that failed at the tilt as stated
 (§5, §8.5, §11; R1567), on a loop measured apart from its phase passed only on wide errors (§5, §8.5, §11; R1568), and
 on light's loop set by a stage failed point by point, its mean and its hemisphere met (§5, §8.5, §11; R1569), and on
-nuclear spins passed where the purity was varied and failed where a cone's tilt was (§5, §8.5, §11; R1570).*
+nuclear spins passed where the purity was varied and failed where a cone's tilt was (§5, §8.5, §11; R1570); why the
+stage is the Cauchy, by two routes that name no paint, and what is never the stage (abstract, §2; R1573).*
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
@@ -99,11 +100,13 @@ visibility is bounded by 2hv, the two paths' shares, at most 1 at their corner. 
 a mass speeding up pulls toward a place seven times as far along its acceleration as the look points. A measurement
 stands on the same stage: Born's weight is the stage's heat at one slope. The stage is the same under a look, a pull and
 a measurement; the paint, coloured light for a look, mass for a pull, the arriving state for a measurement, is the play,
-and it differs for each. The shared stage is exact on a line. On a plane the stage is a pair, an even spread counted
-plainly (the 2D Cauchy) or through a face (Born's weight squared), and each play has both; an even spread of states
-falls on the first with real amplitudes and on the second with complex ones, the phase doing what a face does. Each case
-is checked on published data or in exact arithmetic, with its prediction written before its run, and the cases where the
-sort failed are kept.
+and it differs for each. Either of two properties forces that stage, and neither names a paint: it is the one law that
+every turn about a standpoint leaves as it was, and the one weight, even about the foot and set by a height alone, that
+stacks as the heights add; a spread whose widths add as squares is the Gaussian, and never the stage (§2). The shared
+stage is exact on a line. On a plane the stage is a pair, an even spread counted plainly (the 2D Cauchy) or through a
+face (Born's weight squared), and each play has both; an even spread of states falls on the first with real amplitudes
+and on the second with complex ones, the phase doing what a face does. Each case is checked on published data or in
+exact arithmetic, with its prediction written before its run, and the cases where the sort failed are kept.
 
 Nothing here is new physics. Reading and writing describe the observer, not the world. What is offered is where each
 part of a known result lives: which parts a standpoint has, which parts need an amount carried in, and what crosses
@@ -298,6 +301,53 @@ it [exact, to 10⁻³¹].
 **Relays and the exchange.** Two independent reads in sequence, the second taken from where the first landed, compose as
 one read whose points add: z₁ + z₂. A real Möbius map of the chart (a turn, a change of thumb, the reciprocal) carries
 the Cauchy family into itself and moves only its point. So sums of reads and reciprocals of reads stay reads.
+
+**Why the Cauchy: two routes** (R1573). Either of two properties forces the Cauchy, and neither names a paint, which is
+what makes it a stage: it is set by the standpoint, and whatever arrives is laid over it.
+
+- *Turning.* The one law on the line that every turn about the standpoint carries into itself is the Cauchy from that
+  standpoint: a turn moves the chart by a real Möbius map, and of the spreads over the turn only the even one is unmoved
+  by every turn (§6.4.1, "One stage, even from a point").
+- *Stacking.* Let the weight on the line be set by the standpoint's height alone, the weight from height a being the
+  weight from height 1 widened a times, with no other length; let it be the same on both sides of the foot; and let
+  heights stack, the weight from a + b being the weight from b laid over the weight from a (the relay above; CRC's
+  heights added, §6.4.2). Then it is the Cauchy. In transform the three say φ_a(t) = φ(at), φ real, and
+  φ(at)·φ(bt) = φ((a + b)t). So φ(t) = φ(t/2)² is never negative, and a zero at t would give zeros at t/2, t/4, …
+  closing in on 0, where φ is 1; so φ has none, and ln φ is continuous. It adds over heights, so ln φ(t) = −γ|t|, and
+  φ = e^(−γ|t|), the standpoint's phasor above at the foot: the symmetric stable law of index 1, and no other. Had the
+  squares of the widths stacked instead, the same steps would give the Gaussian.
+
+On a plane either route gives the 2D Cauchy counted plainly (stacking asks the weight to be the same in every direction
+about the foot); taken through a face, the same spread lands as Born's weight squared (§8.1, "The plane's two laws").
+
+**What the stage hosts, and what is never the stage** (R1573). Each case meets a route through its own physics, and a
+pull meets both:
+
+- *A look,* by turning: the even turn (above).
+- *A measurement,* by turning: Born's weight is the stage's heat at one slope (§8.1, §8.4).
+- *A pull,* by both. By turning: over a sheet, gravity's vertical take counts the sheet's mass evenly over the taker's
+  directions, so laid on a line it has the stage's form; where the mass varies along one line only, at height a over X
+  it is 2G∫σ(X + as)·ds/(1 + s²), the weight the stage's and the mass the play (§6.4.1). By stacking: above the masses
+  the take satisfies Laplace's equation, so the take at a + b is the take at a continued up by b (CRC), and Newton's law
+  has no length of its own. A pull is still not a look (§6.4).
+- *A fading line,* by stacking in frequency: independent fadings multiply, so their rates add, and the width is the
+  rate, the height of the line's standpoint (§4.3).
+
+A spread whose widths add as squares (a cloud diffusing for a set time, a gas's thermal velocities, an instrument's
+noise) is the Gaussian by the same steps, and it is never the stage: it is laid over one. A measured line's Voigt
+profile is the stage's Lorentzian with the Gaussian of the atoms' velocities laid over it. One walk shows both: a
+Brownian walker's spread at a set time is Gaussian, and its landing on a line from a height is the Cauchy (§4.3),
+because what adds there is the height.
+
+**What data can do** (R1573). Where both apply, the stage's account and the textbook's agree (R950), and the agreement
+is a result, each run one that could have failed (R1189). What data tests is that a case meets its route, with the shape
+fixed beforehand and its width, where it has one, given by an independent number. Three cases have: a line's width
+against its lifetime (Γτ = 1 on five transitions, §4.3), a tunnel's depth from its dip's width (to about 12%, §6.4.4)
+and Born's weight's shape on hand-turned polarizers (§8.4). Stacking itself, widths adding as lengths, has not been put
+to measured data here (§12.2). Sources: the Cauchy carried into itself by real Möbius maps, Knight (1976) and McCullagh
+(1996); the stable laws, Lévy (1925) and Feller (1971, ch. VI §1); upward continuation, Blakely (1995). Reading the two
+routes as what makes the Cauchy a stage, the census by route and the sort of what is never the stage are **a reading**.
+[the proof above, not run; data: §4.3, §6.4.4, §8.4]
 
 **Joining reads.** A read holds no time. Two standpoints held at once, a baseline apart, need nothing kept and
 nothing counted: the distance they give in the baseline's length, an extent, is a continuous ratio of their two
@@ -1774,6 +1824,11 @@ It changes no physics. It sorts, and the sort gives four working rules.
   frame and the simultaneity of distant events would fail that test and be measured; in a world without one they pass.
   Stated before any run, it could be put to real data where a convention is in question (a parallax zero-point; the
   epoch of a clock).
+- **Stacking on measured data** (§2, R1573). The stage's second route has a case's widths stack as lengths. Independent
+  fadings of one line, its natural width and a collisional one, should add in the Lorentzian's width, while the spreads
+  of the atoms' velocities add as squares in the Gaussian laid over it; and a pull measured at two heights should carry
+  from the lower to the upper by the stage's law at the difference of the heights, with nothing fitted. Neither has been
+  put to measured data here.
 - **The cycle without a shared tick, for later consideration** (RWC run 3, R1464; [exact], not counted as support; `plans/rwc-plan.md`, `runs/rwc/rwc3.mjs`).
   RWC's runs 1–2 keep momentum and angular momentum exactly, but they step every body on one tick and take each pull from
   the partner's present place, both the DHV's. Run 3 took them away one at a time on two bodies. Taken late (the
@@ -1931,6 +1986,8 @@ the central black hole. *Astrophysical Journal Letters* 875, L6. Data: github.co
 Event Horizon Telescope Collaboration (2024). The persistent shadow of the supermassive black hole of M 87. I.
 *Astronomy and Astrophysics* 681, A79. Data: github.com/eventhorizontelescope/2024-D01-01.
 
+Feller, W. (1971). *An Introduction to Probability Theory and Its Applications*, vol. II, 2nd ed. New York: Wiley.
+
 Flamm, L. (1916). Beiträge zur Einsteinschen Gravitationstheorie. *Physikalische Zeitschrift* 17, 448–454.
 
 Foucault, L. (1851). Démonstration physique du mouvement de rotation de la Terre au moyen du pendule. *Comptes rendus
@@ -1998,6 +2055,9 @@ transformations. *Bernoulli* 26(4), 3224–3248.
 Kelvin: Thomson, W. (1845). Extrait d'une lettre de M. William Thomson à M. Liouville. *Journal de mathématiques pures
 et appliquées* 10, 364–367. (Inversion in a sphere; the method of images.)
 
+Knight, F. B. (1976). A characterization of the Cauchy type. *Proceedings of the American Mathematical Society* 55,
+130–135.
+
 Laplace, P.-S. (1805). *Traité de mécanique céleste*, vol. 4. Paris: Courcier.
 
 Larin, I. et al. (PrimEx-II Collaboration) (2020). Precision measurement of the neutral pion lifetime. *Science* 368, 506–509.
@@ -2010,6 +2070,8 @@ Lee, D. N. (1976). A theory of visual control of braking based on information ab
 
 Leek, P. J., Fink, J. M., Blais, A., Bianchetti, R., Göppl, M., Gambetta, J. M., Schuster, D. I., Frunzio, L.,
 Schoelkopf, R. J. and Wallraff, A. (2007). Observation of Berry's phase in a solid-state qubit. *Science* 318, 1889–1892.
+
+Lévy, P. (1925). *Calcul des probabilités.* Paris: Gauthier-Villars.
 
 Liouville, J. (1850). Extension au cas des trois dimensions de la question du tracé géographique. Note VI in G. Monge,
 *Application de l'analyse à la géométrie*, 5th ed., Paris, 609–616.
@@ -2026,6 +2088,8 @@ Lutz, T. E. and Kelker, D. H. (1973). On the use of trigonometric parallaxes for
 
 Mazonka, O. (2012). Solid angle of conical surfaces, polyhedral cones, and intersecting spherical caps.
 arXiv:1205.1396.
+
+McCullagh, P. (1996). Möbius transformation and Cauchy parameter estimation. *The Annals of Statistics* 24, 787–808.
 
 Mikkola, S. and Tanikawa, K. (1999). Explicit symplectic algorithms for time-transformed Hamiltonians.
 *Celestial Mechanics and Dynamical Astronomy* 74, 287–295.
