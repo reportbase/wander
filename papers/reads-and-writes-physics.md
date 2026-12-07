@@ -4,6 +4,10 @@
 
 *Tom Brinkman. Draft, begun 8 November 2026. Written with AI assistance (Claude).*
 
+*What is new (R1530): nothing in physics. This paper restates known physics sorted by what a standpoint can read; its
+[classical] marks say so case by case, and "no new physics" is not repeated in the body. The one new physical claim in
+the corpus, Ω_m = 1/π (§12.2), is a registered prediction whose derivation is not accepted. What is ours is the sorting.*
+
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
 no mean). A read holds no history, so a write made from the present can depart from the average. This is the way into
@@ -722,7 +726,7 @@ inverse square, its height in three dimensions (ISD, §6.1); gravity, the invers
 geometry does not supply (CLM's equivalence), with light beside it carrying a luminosity (R1344). A pull is the
 faceless case, a take: a write takes in its place in all directions, sums them and keeps totals, so it keeps the inverse square and
 not the corner (R1345). And RWC's orbit is a synthesis in the sense of R1346: reads kept as writes build the ellipse,
-closed only in the limit (R1348). No new physics; ease of derivation persuades and is not evidence.
+closed only in the limit (R1348). Ease of derivation persuades and is not evidence.
 
 Gravity sorts by the same two tests, and its inverse square is light's in form (essay 33; *Reads and Writes* §7). The
 pull at a place is a fixed weight over directions times the matter met along each, its column. Through a plane that
@@ -794,7 +798,7 @@ ratio with no distance in it, which a face-on cube's is not (76% between half a 
 absorbing medium breaks on light's side. A thin lens bends light by the column along the line of sight with the pull's
 law one dimension down, 1/r, so only the column inside the impact radius bends it: what a look sees bent is a column's
 pull. Newton's own route (*Principia* I, Propositions 70, 71), the brightness theorem and the thin lens; the same results
-from one stage, with the inside of a shell the one shorter route, and no new physics. [exact: CLM, LGS, LNS]
+from one stage, with the inside of a shell the one shorter route. [exact: CLM, LGS, LNS]
 
 On data, twice. A railway tunnel's depth from the width of its gravity dip, no density (the Březno tunnel, two profiles
 read from a figure): 18.9 ± 2.3 m and 13.6 ± 1.8 m against 16.25 and 17.25 m, the classical depth rule to about 12%.

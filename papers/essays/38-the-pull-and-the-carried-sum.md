@@ -147,8 +147,8 @@ record of the pulls themselves, step by step, does not keep them.
 
 It does not say gravity is a read. The pull is a take, with no face and an amount (R1435).
 
-It does not claim any new physics. Newton's laws, the splitting, the conservation laws and the speed of gravity are all
-classical; the partnership is a way of sorting them, the series' own, and Claude's reading here, not a ruling.
+The partnership is a way of sorting Newton's laws, the splitting, the conservation laws and the speed of gravity, the
+series' own, and Claude's reading here, not a ruling.
 
 It does not say every force sorts this way. The clean split into a pull from present places and a carried velocity is the
 separable case. A force that depends on velocity (a magnetic one) or relativistic gravity needs other splittings (Boris's

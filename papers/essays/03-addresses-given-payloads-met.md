@@ -236,7 +236,7 @@ does.
 | averages several readings | stays the same Cauchy: nothing gained, nothing lost |
 
 Each operation moves only the law's one point, written m + iγ: the foot of the standpoint and its height above the line.
-These closure properties are classical. The reading is that the family is closed because it is the heat of a read's directions,
+The reading is that the family is closed because it is the heat of a read's directions,
 and that its one parameter is where the observer stands.
 
 The sum deserves a word, because it looks like amounts being added, and is not. Picture a standpoint at height γ₁ + γ₂
@@ -440,7 +440,7 @@ and Chiao, 1986), and neutrons in a turning field, where strength and time were 
 dynamical phase moves. Read in this series' terms, the half is the DHV's doubling of the angle (Euclid III.20): a
 spin's direction at θ has its point on the sphere of states at 2θ, so a loop counted on that sphere is counted twice.
 
-None of these is new physics. Each is classical. What the reading supplies is the sort.
+What the reading supplies is the sort.
 
 One case did not sort cleanly, and it is worth saying why. An image of a black hole carries three things: the
 observer's geometry (directions, the read's), the hole's own geometry (its spacetime, the thing's, as roundness is an

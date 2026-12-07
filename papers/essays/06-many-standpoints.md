@@ -100,7 +100,7 @@ paces, and no pace is both.
 The dual hemispherical vantage (DHV) has one picture for both. Put each reading s on Z = (1 + is)/(1 − is): far off Z is 1, at the corner i, at
 the foot −1, the DHV's e^(iπ) = −1. The steady stride reaches −1 in a finite count; the fixed share approaches it for
 ever; a turn of the look moves every reading and arrives nowhere. These are the three kinds of map the line of slopes
-has, and they are classical. What each thing that approaches does with them is its own affair; the readings they stand on
+has. What each thing that approaches does with them is its own affair; the readings they stand on
 are the same for all, and cost nothing (WLK, exact; `approach.html`).
 
 One more thing the walk shows, about where the infinite is. Parallax is the link: two looks and one counted stride. Chain

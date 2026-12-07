@@ -35,6 +35,14 @@ acts never race: a read adds nothing, and a write to the payload moves no direct
 Where the essays say **the dual hemispherical vantage** (the DHV, informally a blueprint) they mean classical geometry's view from no standpoint, both hemispheres at once.
 It exists only as drawn; a read is the single hemispherical vantage. It has no standpoint, so it is neither a read nor a write and not what they add up to; it is set beside them for comparison.
 
+**What is new, and what is not** (R1530). The mathematics and physics in these essays are classical unless an essay says
+otherwise; "classical" is not repeated essay by essay, and no essay claims new physics (the one new physical claim in the
+corpus, D6's Ω_m = 1/π, is a registered prediction whose derivation is not accepted). A few small results were searched
+for and not found in print, each in one snippet-depth search and so unconfirmed: ACT's parting constant K ≈ 4.807·N,
+PRX's pairing condition (ln ρ symmetric about ln c), GRS's linear term ln(1 + 1/√2)·k, and ORB's stage as a wrapped
+Cauchy times r/a. What is the series' own is the sorting: read, write and the DHV, what each form needs, and the demos
+and engines built on it.
+
 | # | essay | opens on | what it does |
 |---|---|---|---|
 | 1 | [Reading and writing](01-reading-and-writing.md) | mapping a room with no ruler | two questions, two acts, the read and the write; the circle without the V, what is old and what is new; the test, scale the world; what an amount in a unit costs, counted; the survey, the body as a base, towers of ratios, closing a loop; why reads never race (Bernstein's conditions built in); a thing's own geometry (the apple's shape, a black hole's spacetime) distinct from the geometry of reading and writing |

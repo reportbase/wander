@@ -7689,6 +7689,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1530** (7 Dec 2026; Tom: "How many times do we say this is classical math … And his many times do we say no new
+  physics.", "Is it true that we have no new physics or math?", then "Yes, do the pass and the CLAUDE.md split"):
+  **classical is the unmarked default**; *Reads and Writes*, the physics paper and the essays README say once, up
+  front, that the mathematics and physics are classical unless marked and that no new physics is claimed (D6 a
+  registered prediction, its derivation not accepted), and list the small results not found in print, each unconfirmed
+  (ACT's K ≈ 4.807·N, PRX's pairing, GRS's linear term, ORB's stage × r/a); the repeated per-passage verdicts
+  ("**Classical**", "the sorting is ours", "no new physics") taken out, sources kept as "Sources:", the marks left
+  "checked", "reading" and "not found in print". The same request split this file: the per-file entries and the dated
+  rulings moved verbatim to `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp
+  a result "classical" or "no new physics"; mark only what was checked, what is a reading, and what was searched for
+  and not found.**
 - **R1529** (6 Dec 2026; Tom: "Update the essays with the physics changes"): R1527's §1.3 and §2 in the "In physics"
   paragraphs of essays 6, 15 and 17; no new claim.
 - **R1528** (6 Dec 2026; Tom: "Update the demos with the physics changes"): R1527's §2 and §1.3 in the "In physics"
