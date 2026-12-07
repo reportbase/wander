@@ -119,6 +119,7 @@ In brief (each in full in `docs/files.md`):
 Collected from the rulings (each tagged with the nearest ruling; the ruling and its words in `docs/files.md` and SPN).
 Where two conflict, the later ruling stands.
 
+- A read is synchronous: one frame, the heat map its layout, paint landing in every slot at once; never a sequence or a lookup; synchronous in arrival, not in the world's events. (R1541)
 - The read is the heat map (the SHV is the heat density map over the whole sweep, unnormalized); never a value or a point on the sweep, which is what arctan conflates it into. (R1540)
 - Physics goes in the physics paper; *Reads and Writes* keeps the series' own physics (the pool engine, the Tangent Bridge) and points to the rest. (R1531)
 - Do not stamp a result "classical" or "no new physics"; mark only what was checked, what is a reading, and what was searched for and not found. (R1530)

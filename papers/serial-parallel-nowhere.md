@@ -7689,6 +7689,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1541** (7 Dec 2026; Tom: "Think about in computer science terms the density map is syncronous, the paint arrives
+  to the stage according to the heat map all at once.", then "Yes, record it and merge"): **a read is synchronous**: a
+  frame, the heat map its fixed layout, the paint landing in every slot at once (one moment, one standpoint), densest
+  where the heat is; arctan's model the opposite (one address computed, then gone to). No order within a read; order
+  only between reads, joined by writes (why reads never race, R659). "At once" is the read's, the map summed to a
+  total the DHV's (so a pasted "held whole at once" was half right). Synchronous in arrival, not in the world's events
+  (R1143). *Reads and Writes* after R1540's paragraph. **For new writing: a read is one frame, all slots at once;
+  never a sequence or a lookup.**
 - **R1540** (7 Dec 2026; Tom: "Let's consider changing the rulings about the sweep. Are you saying the sweep is not a
   destiny statement", then "It's the read. The shv is this heat density map. Its not one value on the sweep, as arctan
   conflates"): **the sweep is a density statement and the density is the read's: the SHV is the heat map itself**, the
