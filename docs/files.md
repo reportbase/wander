@@ -312,6 +312,14 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1534 (7 Dec; Tom: "1 2", to 3D hinges and a prior-work search after RGH): RG3 (`plans/rg3-plan.md` +
+  `runs/rg3/rg3.py`, exact, 0.1 s): a 3D Regge edge's deficit from one complex factor a tetrahedron, (e·e)(a·b) −
+  (e·a)(e·b) + i·|e|·det(e, a, b), and a count of quarter turns; with rational coordinates exact in Q(√(e·e)), the
+  edge's own root shared round it; from lengths each tetrahedron √(36V²), a new square class only when it has no
+  rational coordinates (the regular tetrahedron's √2). Run 1's Q4 killed by my code (√1 folded), Q2's trig count void
+  (the comparison's calls counted); run 1b nothing killed. The search (`plans/rgh-literature.md`, snippet depth):
+  Mazonka 2012's solid angle as one product, the atan2 dihedral pair, Wildberger's dihedral spreads in print; the
+  combination for Regge deficits and a π-free Gauss–Bonnet not found. Physics paper §5.4.
   R1533 (7 Dec; a plan pasted by Tom, "a π-free Regge hinge (call it RGH)"): RGH (`plans/rgh-plan.md` +
   `runs/rgh/rgh.py`, exact, 1.5 s, nothing killed). Claude's check of the paste first: −B/A holds only for |ε| < π
   (the pair and a quarter-turn count carry the branch); the Schwarzschild slice is not root-free (one square root a
