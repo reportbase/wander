@@ -312,6 +312,15 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1559 (7 Dec; Tom: "Yes", to updating the essays and demos for R1557 and R1558): R1557 and R1558 in the "In physics"
+  paragraphs of essays 2 (Born's weight the heat at one slope and the arctangent its total; the paint met only as ρ;
+  QRC's even spreads a source's build, arriving as one paint, unpolarized light; ENH the duality bound one level up), 3
+  (the split in quantum mechanics, as the second test sorts it), 14 (its 2k/(1 + k²) the heat per ratio, a pure pair's
+  entanglement) and 17 (heat given and paint met in quantum mechanics), in the Bell note on `one-read.html` and the "In
+  physics" note on `cauchy-map.html`, and on both pages' `demos.html` cards. The old QRC wording ("the uniform measure
+  on quantum states") is out of essay 2, `one-read.html` and its card. Physics §8.1's last sentence (R1558) called a
+  decaying state's line "a Cauchy paint" where §4.3 calls the Lorentzian the heat of the phase's turn; it now says both:
+  the heat of the source's own phase turn, arriving as paint. No new claim.
   R1558 (7 Dec; Tom: "What is the pant", "What is the cauchy paint", then "Yes, record it and fix both sentences"):
   **heat and paint in quantum mechanics.** The heat is the stage's: Born's weight over the slope between the analyser
   and the arriving state, 1/(1 + s²) per slope and hv per ratio, the same law whatever arrives. The paint is the

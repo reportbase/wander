@@ -7689,6 +7689,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1559** (7 Dec 2026; Tom: "Yes", to updating the essays and demos for R1557 and R1558): R1557 and R1558 in the "In
+  physics" paragraphs of essays 2, 3, 14 and 17, the Bell note on `one-read.html`, the "In physics" note on
+  `cauchy-map.html` and their `demos.html` cards; the old QRC wording taken out of essay 2, `one-read.html` and its
+  card. *Reads and Writes in Physics* §8.1's sentence on a decaying state's line now agrees with §4.3: the heat of the
+  source's own phase turn, arriving as paint. No new claim.
 - **R1558** (7 Dec 2026; Tom: "What is the pant", "What is the cauchy paint", then "Yes, record it and fix both
   sentences"): heat and paint in quantum mechanics. The heat is the stage's, Born's weight over the slope between the
   analyser and the arriving state, the same whatever arrives; the paint is the world's, the arriving state, met only as

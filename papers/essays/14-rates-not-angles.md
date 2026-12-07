@@ -574,7 +574,10 @@ sphere, which is why the DHV's numbers for the read's sweep there are 2 and ½.
 the clock's rate the rest share of its energy. γ and γβ are the parts of the Doppler factor k that k ↦ 1/k keeps and
 reverses, so 1/γ = 2k/(1 + k²), the form of a launch's range, longest at 45°. And Lee's τ̇, a rate of a rate, is
 scale-free: −½ under steady braking is stopping distance equal to distance (*Reads and Writes in Physics*
-(`../reads-and-writes-physics.md`), §4).
+(`../reads-and-writes-physics.md`), §4). The form 2k/(1 + k²) is the heat counted per ratio, and quantum mechanics has
+it too: at a pure pair of qubits' slope s it is their entanglement, 2s/(1 + s²), which sets their largest Bell value,
+while counted per slope the heat is Born's weight; what is not Born's weight is the arctangent, the heat totalled from
+home (§8.4; R1557).
 
 ---
 
