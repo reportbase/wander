@@ -7714,6 +7714,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   is "never the stage", laid over one, not "paint", since an instrument's noise is laid over a reading without being
   what arrives. No run; the proof is in the text and not run; the routes are in print, and reading them as what makes
   the Cauchy a stage, the census by route and the sort are a reading. No new rule.
+- **R1574** (7 Dec 2026; Tom: "why did you switch.   I told you to use cauchy", then "Switch to use cauchy in the toolbars
+  in all applications, create an array of buttons.      The array of buttons is the physics."): R1266 is withdrawn for
+  the toolbars. On 27 Nov Claude took the rings of draw, games and 3d off the Cauchy and laid them on the line chart
+  x = s/(1 + |s|); that was not what was asked. Every toolbar ring (`makeRing` in `draw.html`, `games.html`, `3d.html`)
+  turns on the Cauchy again: chip k of n at the turn (k − f)·π/n from the focus, laid by its slope, x = P·s, at full size;
+  one tan(π/n) a layout and tangent addition out to the horizon (`RING_CAUCHY.slopes`), a drag read back by one
+  arctangent. The ring holds its chips as an array (`buttons`). In R1560's terms the Cauchy is the stage and the array of
+  buttons is the play: another array changes what stands in the slots, never where the slots are. Games merged
+  (reportbase/games#402); draw (reportbase/draw#158) and 3d (reportbase/3d#64) wait for Tom. The shape browser and the
+  row of boards still lie on the line chart. **The toolbar ring is the Cauchy's turn; the array of buttons on it is the
+  play; never lay a ring on the line chart.**
 - **R1572** (7 Dec 2026; Tom: "the dial is another example of the cauchy stage"): the calendar's dial
   (reportbase/calendar `dial.js`, written again in `dial-bridge.html`) is one stage and its play, and it lays the
   stage's own heat. A place is c = H·sinh ζ and the needle stands at gd ζ, so the needle turns 1/(1 + s²) per unit of

@@ -119,6 +119,7 @@ In brief (each in full in `docs/files.md`):
 Collected from the rulings (each tagged with the nearest ruling; the ruling and its words in `docs/files.md` and SPN).
 Where two conflict, the later ruling stands.
 
+- The toolbar ring is the Cauchy's turn, the stage; the array of buttons on it is the play; never lay a ring on the line chart. (R1574)
 - On a plane, name the law: counted plainly the 2D Cauchy, through a face Born's weight squared (the form complex amplitudes' even spread has); the stage is one law only on a line. (R1564)
 - The Cauchy is the stage, the same baseline for observation, gravity and quantum; the paint (coloured light, mass, the arriving state) is the play, different for each; never call a paint the Cauchy's. (R1560)
 - In quantum mechanics the heat is Born's weight over slopes (the stage's), the paint the arriving state, met only as ρ (the world's); never call a spread of states the heat or say a read meets it. (R1558)
