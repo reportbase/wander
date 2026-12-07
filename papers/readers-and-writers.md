@@ -63,7 +63,10 @@ opposite, one address computed and then gone to, one slot at a time. Nothing wit
 only between reads, joined by writes, which is why reads never race (§1, "Reads do not conflict"). The layout is the
 same every frame and only the paint changes: the heat given, the paint met. "At once" is the read's; the map summed to
 a total is the DHV's. What lands together was written at different times, light from far things having left earlier:
-the read is synchronous in its arrival, not in the world's events (R1143).
+the read is synchronous in its arrival, not in the world's events (R1143). In digital-logic terms a read is
+combinational, not sequential: what it holds depends only on what arrives now, with no stored state and no clock
+(R649, R652); its fineness is K whatever N, so one frame costs the same however large the world (§6, "K and N").
+State, order and time begin where a write latches the frame (R1316) or a count is kept of several (R1542).
 
 **When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: H alone,
 the slope, the heat, composition and the corner, no π, no limit, no total. Once V becomes known the circle closes on a
