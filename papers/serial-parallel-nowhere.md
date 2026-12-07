@@ -7689,6 +7689,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1572** (7 Dec 2026; Tom: "the dial is another example of the cauchy stage"): the calendar's dial
+  (reportbase/calendar `dial.js`, written again in `dial-bridge.html`) is one stage and its play, and it lays the
+  stage's own heat. A place is c = H·sinh ζ and the needle stands at gd ζ, so the needle turns 1/(1 + s²) per unit of
+  place at s = c/H: Born's weight, R751's "the plane's heat" (exact; checked again by difference at s = ½, 1, 3 and 10).
+  Near home the needle stands in proportion to the place; it stands at the corner at one thumb (ζ = 0.881) and never at
+  the horizon. The stage is that turn over places; the play is what stands at each place (the calendar's days,
+  `dial-bridge.html`'s paint); home and H are the vantage. Claude's precisions: unlike the bars, whose slots are laid by
+  the line's heat (R1571), the dial lays the stage's; the needle's place is that heat totalled from home, the
+  arctangent, drawn with trigonometry, the writer's form (R1557, R1264), while the bridge behind the dial reads the
+  content with no trigonometric call (R1250). The gold needle is R1265's lighthouse: its rate is the tangent of its
+  turn. On the dome the heat per unit of floor is R751's cos³α, on a plane the 2D Cauchy counted plainly (R1564). The
+  dials are the series' own constructions and the heat is the arithmetic of the needle's law, so they show the stage and
+  are no new evidence for it. No new rule.
 - **R1571** (7 Dec 2026; Tom: "we have another example of the cauchy stage.    the toolbars and footerbars of draw.html
   and games.html.", then "the play is the array?", then "yes, we took liberty with the UI, that has nothing to do with
   cauchy."): one stage and its play, in a menu. In `ring.html` and the bars built from it on 27 November (`makeRing` in

@@ -2891,6 +2891,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   of the horizon, K, terms a read, sup error, Lebesgue constant, trig calls; reproduces DBR's numbers.
   `?z=<ζ>&K=12|24|48&win=ratio|records&paint=ratio|size`; hook `window.__dialBridge` (`set`, `state`, `rebuild`, `lattice`,
   `cheb`). Not in the flying page.
+  R1572 (7 Dec; Tom: "the dial is another example of the cauchy stage"): the needle turns 1/(1 + s²) per unit of place
+  at s = c/H, Born's weight, the stage's own heat (R751), not the line's as on the bars (R1571); the play is what stands
+  at each place, home and H the vantage. The needle's place is that heat totalled, the arctangent, drawn here with
+  trigonometry; the bridge behind it reads with none.
 - `ring.html`: **a ring of slopes** (27 Nov 2026, SPN R1266; Tom: "Do this in a demo.   Let's see if we can create a true
   shv version of the ring.  It should work with any array,  the array is the payload."), a standalone page, plain canvas. The
   games page's tool ring turned round: any array (numbers, words, emoji, colours, pasted; N from 8 to 10¹⁵ or without end) read
