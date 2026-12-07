@@ -1372,6 +1372,12 @@ and part at CHSH's 45° and 135°, where the linear share bounds |S| by 2 for an
 - **On the raw tags** (Weihs's Zenodo record): binomial scatter, no heavy tail. The correlation's shape, cosine against
   line, not made: the bias scans' settings sit half a period apart and the sine scans mix configurations (my set-up,
   twice); it needs one configuration with one side's settings a fixed rotation apart.
+- **The shape, made** (BNT run 4). Dehlinger and Mitchell's teaching-lab scans (2002), polarizers turned on rotation
+  mounts, so no cosine in the angle map; the raw counts read exactly from the arXiv source's vector figures. On four
+  scans of 19 settings (β from 0° to 180°, α = 0°, 45°, 90°, 135°) the coincidences are a pure second harmonic in β
+  (p 0.17 to 0.85); the linear share's triangle fits worse on all four (Δχ² = 95), and its third harmonic, c/b = 1/9,
+  is excluded at 8.3σ (measured +0.003 ± 0.013). Settings on the quarter-turn grid (CHSH's) cannot tell the shapes
+  apart: there the cosine and the triangle agree. Q2 killed in its letter by my set-up for that reason.
 
 This is quantum mechanics passing. The sort places the pieces and gives no mechanism for the correlations, which is
 Bell's.

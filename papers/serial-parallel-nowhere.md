@@ -7689,6 +7689,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1535** (7 Dec 2026; Tom: "Yes, search for the Bell data", then "Yes" to digitising Dehlinger and Mitchell): a
+  search for public Bell scans (Tarrago Velez et al. 2020 the only raw-count scan, its angle calibrated by arccos(2T −
+  1), so the cosine built in; the loophole-free and Big Bell Test data CHSH settings only). BNT run 4
+  (`runs/bnt/shape.py`), predictions first: Dehlinger and Mitchell 2002's Fig. 3 and Fig. 6 read exactly from the
+  arXiv source's vector EPS (integer counts, √N bars; Fig. 6 = Table I). Q0, Q1, Q3 not killed: a pure second harmonic
+  in β on four 19-point mechanical scans; the triangle Δχ² = 95; the third harmonic c/b = +0.003 ± 0.013, 8.3σ below
+  1/9. Q2 killed in its letter by my set-up (Fig. 6's settings 90° apart in 2β, where cosine and triangle agree).
+  Physics paper §8.4.
 - **R1534** (7 Dec 2026; Tom: "1 2", to 3D hinges and a prior-work search after RGH): RG3 (`plans/rg3-plan.md` +
   `runs/rg3/rg3.py`, exact, 0.1 s): a 3D Regge edge's deficit from one complex factor a tetrahedron, (e·e)(a·b) −
   (e·a)(e·b) + i·|e|·det(e, a, b), and a count of quarter turns; with rational coordinates exact in Q(√(e·e)), the

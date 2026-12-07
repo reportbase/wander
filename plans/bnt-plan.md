@@ -290,3 +290,29 @@ the figures are a different run and Q0 is reported, not counted.
 
 What a pass shows: the shape is the read's share, cosine in the doubled angle (Born's weight, R1290), on angles no
 calibration has bent. Quantum mechanics passing again, no mechanism (R1290 stands).
+
+### Run 4 (7 December 2026; `runs/bnt/shape.py`, output `runs/bnt/run4.txt`; points in `runs/bnt/dm-fig3.json`, `dm-fig6.json`)
+
+**The reading.** The arXiv source (quant-ph/0205171, e-print tarball) carries the figures as Adobe Illustrator EPS, the
+markers and error bars as vector paths. Marker centres and bar ends were read from the paths, the axes from the tick
+marks (Fig. 3: β = (x − 37.032)/1.0678°, 50 counts per 17.4405 units; Fig. 6 from its own ticks). Every point comes out
+an integer count to 0.024 and every bar √N to 0.008: the figures carry the raw counts exactly. Fig. 3: four scans of 19
+points, β = 0° to 180° in 10° steps, counts per 10 s, α = 0°, 45° (a) and 90°, 135° (b). Fig. 6: four scans of 4 points.
+
+- **Q0, not killed.** Fig. 6's sixteen points are Table I's sixteen coincidence counts exactly (α = 0°: 891, 869, 173,
+  261; α = 90°: 170, 259, 969, 846; and so on).
+- **Q1, not killed.** a + b·cos(2β − δ) fits every scan: Fig. 3 χ² 10.2, 21.2, 14.6, 12.7 on 16 degrees of freedom
+  (p 0.85, 0.17, 0.56, 0.69); Fig. 6 p 0.16, 0.47, 0.040, 0.70 on 1.
+- **Q2, killed in its letter by my set-up.** The triangle is worse on all four Fig. 3 scans (χ² 39.5, 47.9, 39.6, 26.5;
+  p 9·10⁻⁴, 5·10⁻⁵, 9·10⁻⁴, 0.048), and the summed χ² exceeds the cosine's by 94.7. But on Fig. 6 the two tie exactly:
+  its four settings are 45° apart in β, 90° apart in 2β, where cos and the triangle take the same values (1, 0, −1, 0),
+  so "worse on every scan" could not hold there. The same blindness at quarter turns that made tomography useless in
+  run 1's plan; I should have seen it for Fig. 6.
+- **Q3, not killed.** Adding c·cos(6β − 3δ), on the four Fig. 3 scans (Fig. 6 has as many parameters as points):
+  c/b = −0.006 ± 0.023, −0.032 ± 0.030, +0.013 ± 0.023, +0.039 ± 0.032, together +0.003 ± 0.013: 0.2σ from 0 and 8.3σ
+  below the triangle's 1/9.
+
+What it shows: on scans whose angles are turned mechanically, with no cosine in the angle map, the coincidences are a pure
+second harmonic in the polarizer's angle, and the linear share's shape is excluded: its third harmonic at 8σ, its fit at
+Δχ² = 95. The read's share (Born's weight as 1/(1 + t²), R1290), quantum mechanics passing on the shape as well as on
+S; no mechanism. Post hoc: the shape test needs settings off the quarter-turn grid, which every CHSH test lacks.
