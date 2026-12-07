@@ -653,7 +653,9 @@ the massless form are each other's reciprocal, both 6.07% high. A qubit is secti
 its Bloch point at 2θ, the radius's end point, Born's rule that point's foot h². Its shape is the read's share, a
 cosine in the doubled angle, and not a line in the angle: on a teaching lab's scans with polarizers turned by hand
 (Dehlinger and Mitchell 2002), the coincidences are a pure second harmonic, the line's third harmonic excluded at 8σ
-(BNT run 4, R1535); quantum mechanics passing, no mechanism. And interference has the arc's two
+(BNT run 4, R1535); quantum mechanics passing, no mechanism. And the read's heat, the Cauchy over the slope ψ₁/ψ₀, is exactly the uniform
+measure on pure states when the amplitudes are real; with complex amplitudes the relative phase adds a second direction,
+the law becomes 1/(π(1 + |ζ|²)²) and only the corner is kept (QRC, R1548). And interference has the arc's two
 numbers as a bound: visibility at most 2hv, predictability |h² − v²|, V² + P² ≤ 1, full visibility only at the corner.
 All textbook; what the sort adds is where each part sits (*Reads and Writes in Physics*
 (`../reads-and-writes-physics.md`), §4.2, §8.1, §8.2, §8.4).

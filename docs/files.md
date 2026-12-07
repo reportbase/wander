@@ -312,6 +312,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1550 (7 Dec; Tom: "Update the essays and demos"): QRC (R1548) in essay 2's "In physics", a note on `one-read.html`
+  and its `demos.html` card; WVD (R1549, killed) kept out. No new claim.
   R1549 (7 Dec; Tom: "1 then 2", the second test): WVD (`plans/wvd-plan.md` + `runs/wvd/`), predictions first: Iinuma
   et al. 2011's weak values (NJP, CC BY) read exactly from the arXiv source's vector Fig. 2, 27 points, tested as the
   far reading 1/s = 1/tan φ. W1, W3 not killed (read exactly; odd); W2 killed (A_w·tan φ median 1.155, the data 15–30%
