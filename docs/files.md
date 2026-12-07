@@ -312,6 +312,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1548 (7 Dec; Tom: "Take a look at quantum physics, what does our framing suggest", then "1 then 2"): QRC
+  (`plans/qrc-plan.md` + `runs/qrc/`), exact and sampled, predictions first: the read's heat (the Cauchy in the slope
+  ζ = ψ₁/ψ₀) is exactly the uniform measure on pure states for real amplitudes (Born weights arcsine), not for complex
+  ones (ζ's law 1/(π(1 + |ζ|²)²), Born weights uniform), the corner kept by both; at every d the real ratio Cauchy,
+  the complex P(|ζ|² ≤ x) = x/(1 + x). R1–R3 not killed; R4 killed in its letter by my standard-error estimate (d = 3
+  real Born weight, an infinite density at 0); post hoc KS all p ≥ 0.028. Physics paper §8.1.
   R1547 (7 Dec; Tom: "Yes", to carrying R1546 into the essays and demos): the walking wording restated as heat in
   essays 2, 14, 26 and 31, `two-points.html` (its visible text and readout labels; variables kept) and its
   `demos.html` card; CLAUDE.md's R1032 rule no longer lists "walking and pointing". Real walks (the chain's walk back,

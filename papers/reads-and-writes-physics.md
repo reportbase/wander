@@ -1335,6 +1335,14 @@ chart and the circle are §6.2's pick: the read's line point 1 + is and the circ
 other's 1/conj, the line's even turn the circle's even arc, and the corner s = 1 the circle's equator. All textbook; the
 reading is the sort's. Entanglement, Bell's theorem and measurement are not touched here; §8.4 sorts measurement.
 
+**Real and complex amplitudes** (QRC, R1548). The read's heat, the Cauchy law of the slope ζ = ψ₁/ψ₀, is exactly the
+uniform measure on pure states when the amplitudes are real: a uniform rebit's ζ is the standard Cauchy, its Born
+weights the arcsine law, and the ratio of two amplitudes is Cauchy at every number of levels. With complex amplitudes
+the relative phase is a second direction: ζ's law is 1/(π(1 + |ζ|²)²), the Fubini–Study measure seen stereographically
+(not the 2D Cauchy), and the Born weights are uniform. Only the corner, the median at |ζ| = 1, is kept by both. So the
+framing's own case is real, one-plane optics, linear polarization, the setting of the Bell shape test (§8.4). [exact;
+R4 killed by my standard-error measure, post hoc KS clean]
+
 ### 8.2 The duality relation [exact, data]
 
 In the DHV's angle, sin 2θ = 2hv and cos 2θ = h² − v²; a read has 2hv and h² − v² themselves. With h and v two paths' amplitudes, the fringe visibility is at

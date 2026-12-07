@@ -1,0 +1,6 @@
+d=2 real   : ratio KS p 0.104, Born weight KS p 0.495
+d=2 complex: ratio KS p 0.671, Born weight KS p 0.671
+d=3 real   : ratio KS p 0.303, Born weight KS p 0.028
+d=3 complex: ratio KS p 0.149, Born weight KS p 0.031
+d=5 real   : ratio KS p 0.819, Born weight KS p 0.683
+d=5 complex: ratio KS p 0.045, Born weight KS p 0.060

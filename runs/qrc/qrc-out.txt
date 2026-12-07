@@ -1,0 +1,12 @@
+R1 density of zeta (real): 1/(pi*(z**2 + 1))
+R1 density of p (real): 1/(pi*sqrt(x)*sqrt(1 - x))   arcsine 1/(pi sqrt(p(1-p))): True
+R2 P(|zeta|<=r) complex: r**2/(r**2 + 1)   density in the plane: 1/(pi*(r**4 + 2*r**2 + 1))   median r: [1]
+R2 2D Cauchy P(|zeta|<=r): 1 - 1/sqrt(r**2 + 1)   median r: [sqrt(3)]
+R2 laws differ: True
+R3/R4 d=2 real   : ratio quantiles worst 2.35 SE, Born weight worst 1.03 SE, median |zeta| 0.9987 ok
+R3/R4 d=2 complex: ratio quantiles worst 1.05 SE, Born weight worst 1.05 SE, median |zeta| 0.9998 ok
+R3/R4 d=3 real   : ratio quantiles worst 1.62 SE, Born weight worst 4.69 SE, median |zeta| 1.0040 FAIL
+R3/R4 d=3 complex: ratio quantiles worst 1.32 SE, Born weight worst 2.67 SE, median |zeta| 0.9997 ok
+R3/R4 d=5 real   : ratio quantiles worst 1.73 SE, Born weight worst 1.15 SE, median |zeta| 1.0009 ok
+R3/R4 d=5 complex: ratio quantiles worst 1.86 SE, Born weight worst 2.79 SE, median |zeta| 1.0014 ok
+R3/R4 all within 4 SE: False
