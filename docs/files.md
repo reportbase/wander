@@ -312,6 +312,14 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1540 (7 Dec; Tom: "Let's consider changing the rulings about the sweep. Are you saying the sweep is not a destiny
+  statement", then "It's the read. The shv is this heat density map. Its not one value on the sweep, as arctan
+  conflates"): **the sweep is a density statement and the density is the read's: the SHV is the heat map itself**, the
+  heat at every reading at once (1/(1 + s²) per slope, hv per ratio, R1539), from the picked thumb forward; **not one
+  value on the sweep**, which is what arctan conflates it into (R1459). Unnormalized as read (no total, no π, no V);
+  normalizing takes π/2, the DHV's (R1524). Not an array, not a shape (R728). *Reads and Writes* after R1524's
+  paragraph, "The read is the heat map". Sharpens R1524 (what Ω is, not only what it is not). **For new writing: say a
+  read is the heat map, never a value or a point on the sweep.**
   R1539 (7 Dec; seven edits to *Reads and Writes* by Gemini, pasted by Tom with no words of his own): by R863 one
   taken, as one paragraph after §5's "The hot spot", "The same heat, counted per ratio": per unit of ln s the read's
   heat is hv (2hv = sech(ln s), highest at the corner), per unit of (ln a, ln b) in space h·v·v₂ (highest at the

@@ -45,6 +45,16 @@ here (Ω = π/2 as one letter for the total, R910; Ω and 1/Ω as limits a read 
 helps and π where not, R916) is withdrawn. π is written where the DHV's own number is meant (facings joined, the turn
 completed) and where a classical statement is quoted by name.
 
+**The read is the heat map.** (R1540; Tom: "It's the read. The shv is this heat density map. Its not one value on the
+sweep, as arctan conflates.") The sweep is a density statement, and the density is the read's own. A read, the single
+hemispherical vantage, is the heat map itself: the heat at every reading of the sweep at once, 1/(1 + s²) per unit of
+slope and hv per unit of ratio (§5, "The same heat, counted per ratio"), from the picked thumb forward. It is not one
+value on the sweep. Arctan conflates the two: it takes the map and hands back one number, the heat accumulated from
+home to a single reading, as though the read were that point on a completed dial (§1, R1459). As the read holds it the
+map is unnormalized: relative from reading to reading, with no total, no π and no V. Normalizing it to a total of 1
+takes the sum π/2, the DHV's (R1524). The map has no length and no slots, so it is not an array, and it is a heat, not
+a shape (R728).
+
 **When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: H alone,
 the slope, the heat, composition and the corner, no π, no limit, no total. Once V becomes known the circle closes on a
 size, the whole has a sum, and the DHV's mathematics (π, e, limits, the totals Ω and 1/Ω stand for) is the right tool:
