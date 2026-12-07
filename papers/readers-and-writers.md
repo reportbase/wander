@@ -55,6 +55,16 @@ map is unnormalized: relative from reading to reading, with no total, no π and 
 takes the sum π/2, the DHV's (R1524). The map has no length and no slots, so it is not an array, and it is a heat, not
 a shape (R728).
 
+**A read is synchronous.** (R1541; Tom: "Think about in computer science terms the density map is syncronous, the
+paint arrives to the stage according to the heat map all at once.") In computer-science terms the read is a frame: the
+heat map is its fixed layout, and the paint lands in every slot of it at once, at one moment and one standpoint,
+densest where the heat is, as a graphics pass writes every pixel of a frame in the same step. Arctan's model is the
+opposite, one address computed and then gone to, one slot at a time. Nothing within a read comes first; order exists
+only between reads, joined by writes, which is why reads never race (§1, "Reads do not conflict"). The layout is the
+same every frame and only the paint changes: the heat given, the paint met. "At once" is the read's; the map summed to
+a total is the DHV's. What lands together was written at different times, light from far things having left earlier:
+the read is synchronous in its arrival, not in the world's events (R1143).
+
 **When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: H alone,
 the slope, the heat, composition and the corner, no π, no limit, no total. Once V becomes known the circle closes on a
 size, the whole has a sum, and the DHV's mathematics (π, e, limits, the totals Ω and 1/Ω stand for) is the right tool:
