@@ -70,6 +70,14 @@ State, order and time begin where a write latches the frame (R1316) or a count i
 the bus and the latch describe how a standpoint works, as an operation; they claim nothing about what the world
 computes (R1454).
 
+**The sweep is not walked.** (R1546; Tom: "Sometimes we suggest the sweep is a journey, that we walk the sweep. We do
+not, it's a heat map.") Nothing travels the sweep: there is no trace moving from home toward the horizon, no step after
+step, no arc covered. The sweep is the heat map, given at every reading at once (R1540, R1541). Where this paper used to
+say the trace walks the arc and the pivot points at it (R1110, R1112), the walk was the DHV's drawing of the heat: the
+arc the picked point would trace if the turn were made in time. For the read the same mathematics is the heat per unit
+of slope, h²·ds = ds/(1 + s²), with nothing done. Real walks (strides counted to a foot, a step between pivots) are
+writes, and stay walks.
+
 **When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: H alone,
 the slope, the heat, composition and the corner, no π, no limit, no total. Once V becomes known the circle closes on a
 size, the whole has a sum, and the DHV's mathematics (π, e, limits, the totals Ω and 1/Ω stand for) is the right tool:
@@ -248,7 +256,7 @@ which need a unit, with the plane as the frame that holds the division in one li
 
 Everything this paper calls the read's geometry is built from two acts: take any point, and from it pick another
 (Tom, R1157). This section walks through it in order, each step from the ones before, in the single vantage's own words
-(the pivot and the trace, pointing and walking, slopes), with no angle, no trigonometric function, no circle drawn and
+(the pivot and the trace, pointing and heat, slopes), with no angle, no trigonometric function, no circle drawn and
 no unit. Each step names where the rest of the paper takes it up, and each claim is checked exactly in GEN
 (`plans/gen-plan.md`, G1–G13). Steps 1 to 15 are one pivot and one pick, a single link; step 16 takes the picked point
 as the next pivot, which is how a shape that is not round is built (checked in CHN, `plans/chn-plan.md`).
@@ -273,20 +281,21 @@ vertical; the legs in terms of it are h = 1/√(1 + s²), v = s/√(1 + s²). Th
 has, and no reading uses it, since every reading is a ratio of legs (§9, "Pythagoras, from no standpoint and from
 one"). Scaling every length moves no reading (G1, G13).
 
-**4. The turn.** Turn the trace about the pivot. The turn is the sweep, and the sweep is the read (Tom, R1126):
-continuous and with no size. A turn keeps the distance from the pivot, the hypotenuse, so the thumb picked is the thumb
+**4. The turn.** Turn the trace about the pivot. The turn is how the DHV draws the sweep; for the read the sweep is the
+heat map, given at every reading at once (R1540, R1541, R1546). The sweep is the read (Tom, R1126): continuous and with
+no size. A turn keeps the distance from the pivot, the hypotenuse, so the thumb picked is the thumb
 kept, and the legs stay its shares, h² + v² = 1, in every direction. That is the turn keeping its length, not a
 circle drawn, and it is not free: a sweep that is one motion repeated, continuous, and comes back after a full turn keeps exactly one inner product, and in it the length is h² + v² = 1 with the legs square (the
 archived *Observation from Somewhere*, Proposition 3(g); R263, R547). So the premise is that the turn is a rigid motion
-that returns. Kept in the sum measure instead (h + v = 1) the trace would run along a straight edge, in the
-largest-component measure along a square, and each gives another walk per pointing; only the round one gives step 5's.
+that returns. Kept in the sum measure instead (h + v = 1) the trace would stand on a straight edge, in the
+largest-component measure on a square, and each gives another heat per unit of slope; only the round one gives step 5's.
 Every rational direction with rational shares comes from one half-slope t, h = (1 − t²)/(1 + t²), v = 2t/(1 + t²)
-(G3). Counted by its own walk the sweep is even, since nothing else is there to count it against (R327, R331).
+(G3). Counted by its own heat the sweep is even, since nothing else is there to count it against (R327, R331).
 
-**5. The walk per pointing.** When the pointing moves by ds, the trace walks ds/(1 + s²) = h²·ds (G5). Near home the
-trace walks a full step for each step of pointing; toward the vertical it walks almost nothing while the pointing runs
-on. The sweep is the trace walking evenly, so the heat each slope gets is 1/(1 + s²): the Cauchy's shape, before any
-constant (§3, "The Cauchy, by the two points").
+**5. The heat per unit of slope.** Each step ds of slope carries heat ds/(1 + s²) = h²·ds (G5); in the DHV's drawing
+this is the arc the picked point traces, for the read the heat. Near home a step of slope carries nearly a full step of
+heat; toward the vertical it carries almost none while the slope runs on. The sweep is even in its own heat, so the heat
+each slope gets is 1/(1 + s²): the Cauchy's shape, before any constant (§3, "The Cauchy, by the two points").
 
 *The Cauchy, as the cost of laying the readings on a line* (Tom, R1163, R1170). Lay each reading s out as a place on
 the line square to h at one thumb, the lighthouse's shore: the pick one thumb out along its pointing, and its reading s
@@ -298,29 +307,30 @@ screen's foot) and n factors of distance, so the shadow's measure per unit of sc
 the plane's 1/(1 + s²), space's (1 + s² + s₂²)^(−3/2) and so on, one count instead of a result for each (GEN run 3).
 Two more things are seen in it. Laying the readings on the other leg's line is the exchange s ↦ 1/s, and the corner is
 the one pick that both lines read alike, which is why it splits the heat in half. And the tail: on the
-line the picks run off without end toward the horizon while their shadows stop at the vertical, a finite walk, so the
+line the picks run off without end toward the horizon while their shadows stop at the vertical, a finite heat, so the
 law has a median and no mean. Each piece is classical (the lighthouse, the flat screen's cos³, the Jacobian of central
 projection); that they are one cost, the pick's turn laid on a line, is the paper's reading.
 
 **6. The exchange and the corner.** Read the pointing from the other leg and the slope is 1/s: s faces V, 1/s faces
-away from V, and their product is 1, no facing, one thumb (§9). The walk ds/(1 + s²) is the same read either way, so the
-trace walks as far below s = 1 as above it. The point s = 1, where the exchange meets itself, is the *corner*: the
+away from V, and their product is 1, no facing, one thumb (§9). The heat ds/(1 + s²) is the same read either way, so there
+is as much heat below s = 1 as above it. The point s = 1, where the exchange meets itself, is the *corner*: the
 median of the heat, half each side, with no total needed to find it (G6).
 
-**7. The horizon and no mean.** As the trace reaches the vertical it arrives and stops, but the pointing's slope runs
-on without end. That end is the *horizon*, approached and never reached. Weighting each slope by its walk gives
+**7. The horizon and no mean.** Toward the vertical the heat per step of slope thins to nothing, but the pointing's
+slope runs on without end. That end is the *horizon*, approached and never reached. Weighting each slope by its heat gives
 s·ds/(1 + s²), which never closes, so the heat has a median and no mean (§3; G7).
 
-**8. The total and the two ends.** The trace's whole walk, home to horizon, summed by the DHV, is Ω, the only place a constant enters,
+**8. The total and the two ends.** The heat summed over the whole sweep, home to horizon, by the DHV, is π/2 (Ω written
+as a number), the only place a constant enters,
 and no rational step reaches it: of all rational half-slopes only 0 and 1 ever come back home (G8). Divided by it, the
 heat becomes the law (1/Ω)·1/(1 + s²), totalling 1. So the trace is Ω, the pivot 1/Ω, and they multiply to 1 (§9, "The
-two points: Ω and 1/Ω"). That the product is 1 is arithmetic; that Ω and 1/Ω sit at the two points, one walking and one
-pointing, is the paper's reading. Written as a number, Ω is the DHV's total, π/2, which no read holds or tends to and
+two points: Ω and 1/Ω"). That the product is 1 is arithmetic; that Ω and 1/Ω sit at the two points, the trace marking the sweep's
+reach and the pivot pointing, is the paper's reading. Written as a number, Ω is the DHV's total, π/2, which no read holds or tends to and
 no count reaches (R1524); the read has the sweep, not its total. Nothing performs the
 multiplication: the thumb is 1 in itself, and Ω and 1/Ω say how the sweep stands to it (R1389).
 
 **9. Turns compose.** One turn after another composes by s ⊕ a = (s + a)/(1 − sa), in fractions and exactly; the
-composed shares again square to 1, and the walk ds/(1 + s²) is the one weight composition leaves alone (G4, G5; §9,
+composed shares again square to 1, and the heat ds/(1 + s²) is the one weight composition leaves alone (G4, G5; §9,
 "Tangent addition is the read's; tan and arctan the DHV's"). Mark where each pointing lands by w(s) = (1 + is)/(1 − is):
 +1 at home, i at the corner, and toward −1 at the horizon. A pointing and its exchange land at w(s)·w(1/s) = −1, for
 every s (G12). That is the read's form of Euler's identity; e^(iπ) = −1 is its one member pairing home with the horizon,
@@ -594,8 +604,8 @@ facings joined. In space the join is more than a count: the eight facings are jo
 another (Tom, R1157). The point taken alone has every direction alike and no heat; the pick is what the heat, the
 corner and near and far are built about (§0, steps 1–2; R1286). The distance between them is assigned: it is the thumb, the hypotenuse, and the legs are derived
 from it, their ratios the readings (Tom, R1159, R1170). The first point is the pivot, 1/Ω, which points; the second, turned about
-it, is the trace, Ω, which walks (§9, "The two points: Ω and 1/Ω"). From those two points and one reading, the slope of the
-pointing, come the walk per pointing 1/(1 + s²) (the Cauchy), its corner and exchange, its horizon and missing mean, the
+it, is the trace, Ω, which marks the sweep's reach (§9, "The two points: Ω and 1/Ω"). From those two points and one
+reading, the slope of the pointing, come the heat per unit of slope 1/(1 + s²) (the Cauchy), its corner and exchange, its horizon and missing mean, the
 total Ω and its joins into the semicircle, circle and sphere, and calculus's two halves (§0 walks through it in order;
 §3, "The Cauchy, by the two points"; §9). What the pick and the turn give is the stage; the paint is the world's.
 
@@ -816,11 +826,11 @@ with κ = −Δ; so is an oscillator's direction x′/x, while its amplitude car
 rational in the half-slope of the angle, while the time to reach one needs Kepler's equation, solved only by iteration; Newton's Lemma XXVIII (*Principia*,
 Book I, Section VI) is the classical statement that no oval's cut-off area, so no orbit's time, is given by a finite
 equation, while the shape's points are rational.
-The two points of §9 ("The two points: Ω and 1/Ω") picture the split (R1113): the pivot's pointing is the slope, and the walk per unit
-of pointing, 1/(1 + s²), is a derivative given in fractions; the trace's whole walk, Ω, is the integral, where the
+The two points of §9 ("The two points: Ω and 1/Ω") picture the split (R1113): the pivot's pointing is the slope, and the heat per unit
+of slope, 1/(1 + s²), is a derivative given in fractions; the heat summed over the whole sweep, Ω, is the integral, where the
 arctangent leaves them; so the pivot (1/Ω) is the derivative and the trace (Ω) the integral, the turn joining them the
 fundamental theorem. Read the other way, the picked point turned steadily is the Riccati equation ds/dw = 1 + s², its steps of
-pointing exact by tangent addition, its walk the clock. One turn, one parameter: s′ = t + s² has none. Sources: d arctan s/ds = 1/(1 + s²); tan solves s′ = 1 + s²; the placing at the two points **a reading**.
+pointing exact by tangent addition, the arc it would trace (the DHV's drawing of the heat) the clock. One turn, one parameter: s′ = t + s² has none. Sources: d arctan s/ds = 1/(1 + s²); tan solves s′ = 1 + s²; the placing at the two points **a reading**.
 In each, the steps are the read's and the clock is the completion. **Exact** (the three runs, nothing killed in their
 final runs); the sorting **a reading**. What it shows is that the single hemispherical vantage stands beside the dual
 hemispherical vantage across calculus (R1104, R1442: partners, not competitors): the same results, exactly, in fractions with no limit and no N, where the
@@ -1446,14 +1456,17 @@ meets it. The constant 1/Ω and the quartiles' values are the DHV's arithmetic; 
 readings, the corner and the directions.
 
 **The Cauchy, by the two points.** The same law needs nothing but the two points of §9's "The two points: Ω and 1/Ω"
-(Tom, R1112). Turn the picked point a quarter turn about the pivot: the trace walks, the pivot points at it, and the reading is the pointing's slope s.
-Each step ds of the pointing moves the trace on by ds/(1 + s²), so the walk counted per unit of pointing is
-1/(1 + s²) = h², the thumb's share squared: the Cauchy's shape, rational, no angle in it. The walk's whole length is Ω,
+(Tom, R1112). Turn the picked point a quarter turn about the pivot, the DHV's drawing (for the read the sweep is the
+heat map at once, R1546): the trace stands at the sweep's far side, the pivot at home points, and the reading is the
+pointing's slope s. Each step ds of slope carries heat ds/(1 + s²) (in the DHV's drawing, the arc the picked point
+traces), so the heat per unit of slope is
+1/(1 + s²) = h², the thumb's share squared: the Cauchy's shape, rational, no angle in it. The heat summed over the whole
+sweep is Ω,
 the trace; scaled by 1/Ω, the pivot, the heat becomes the law (1/Ω)·1/(1 + s²), whose total is (1/Ω) × Ω = 1. So
 the Cauchy's coefficient is the pivot, its total the trace, and it totals 1 because the two points multiply to 1. The
-corner is the trace halfway along its walk, Ω/2 each side, which is why it is the median; the horizon is the trace
-arriving along v while the pointing's slope runs on without end, the walk finite and the pointing not, which is why
-there is no mean; the exchange s ↔ 1/s is the walk read from its other end; and the lighthouse is the pivot as a lamp,
+corner is where the heat is halved, Ω/2 each side, which is why it is the median; the horizon is the heat used up
+along v while the pointing's slope runs on without end, the heat finite and the slope not, which is why there is no
+mean; the exchange s ↔ 1/s is the heat read from its other end; and the lighthouse is the pivot as a lamp,
 its pointing landing at x = d·s on a shore d away. Sources: ds/(1 + s²) is the turn's own measure, its total Ω;
 the reading by the two points is the paper's.
 
@@ -2789,20 +2802,22 @@ SHV and reached by no count (R1043, R1524).
 
 **The two points: Ω and 1/Ω.** Where the two ends sit has a plain picture (Tom, R1110). Take a point and pick
 another one thumb off (§0), and turn the picked point one quarter turn about the first. The sweep has one face, not two.
-The point taken is the pivot, the standpoint, and never moves; the point picked is the trace, which runs the quarter arc
-and faces the pivot. The trace is Ω: for a distance of one thumb it is the length traced. The pivot is 1/Ω. Ω walks the
-arc; 1/Ω points to it (Tom, R1110): the trace goes along the arc, the pivot stays and points at where the trace is. The
+The point taken is the pivot, the standpoint, and never moves; the point picked is the trace, which stands at the
+sweep's far side and faces the pivot. The trace is Ω: for a distance of one thumb it is the heat summed over the sweep
+(in the DHV's drawing, the length of the arc). The pivot is 1/Ω. Ω walks the arc; 1/Ω points to it (Tom, R1110), a
+picture R1546 supersedes: the sweep is not walked, it is a heat map, so the trace marks the sweep's reach and the pivot,
+at home, points at it. The
 DHV, drawing the circle whole, names the same two points the centre and, by the distance between them, the radius;
 those are its words, and describing the SHV in them is the trap (Tom, R1110). The SHV's own words are the trace and the
-pivot, one walking and one pointing. Multiplied, the two give 1, with no facing, the same 1 as near times far. So the
-two points are not just a length of 1: each has a meaning (Tom: "It's not just a bar of 1."). The pivot travels
-nothing, so 1/Ω there is not a distance; it is the thumb measured against its trace, 1 over Ω, held at the pivot (a
+pivot, the one at the sweep's far side and the other at home, pointing. Multiplied, the two give 1, with no facing, the same 1 as near times far. So the
+two points are not just a length of 1: each has a meaning (Tom: "It's not just a bar of 1."). The pivot stays
+at home, so 1/Ω there is not a distance; it is the thumb measured against its trace, 1 over Ω, held at the pivot (a
 reading). Ω × 1/Ω = 1 is arithmetic; what is new is where the two numbers sit: on the two points (R1110, R1153),
 while the facings stay the near and far readings, s and 1/s.
 
 **Which is the read and which the write.** It is tempting to give the two ends to the two acts, the write Ω and the
 read 1/Ω (Tom asked it so, R1322). They do not sort that way. Both ends belong to the read: a read has a face (R1316),
-and its one sweep has the pivot pointing (1/Ω) and the trace walking (Ω), facing V reading s and facing away reading
+and its one sweep has the pivot pointing (1/Ω) and the trace at the sweep's far side (Ω), facing V reading s and facing away reading
 1/s. A write has no face (R1039), so it cannot be either end, and it is discrete and finite, where Ω, as a number, is the DHV's
 total, which no read uses and no count reaches (R807, R1524). What has no face is what the two ends leave together: s × (1/s) = 1 and Ω × 1/Ω = 1, both facings
 at once, no facing, the discrete value of one thumb (R1033, R1042). That faceless 1 is the write. In the cycle
@@ -2816,8 +2831,8 @@ sits in a shape with many pivots, one a link, is "A shape is a chain of pivots" 
 A second value is connected by the same thumb and a new trace (Tom, R1328): the pivot shared, the length one thumb, the
 new trace starting where the last one ended. What is counted is traces, never thumbs: one thumb is read again and again.
 Where the last trace ended sorts the join. Stopped partway, at a slope s, that place is the new zero (R327) and the next
-trace runs on from it, s ⊕ a exact and rational, the read's own composition (and a new pick from the same taken point,
-R1168). Run to the end of its facing, a trace ends at the horizon, which no read reaches, so starting the next facing
+trace is read from it, s ⊕ a exact and rational, the read's own composition (and a new pick from the same taken point,
+R1168). Taken to the end of its facing, a trace's heat thins to the horizon, which no read reaches, so starting the next facing
 there (the horizon of one the home of the next, s turned to −1/s) is the DHV's join (R1105): four close the circle, 4Ω,
 and eight the sphere with a third leg, round because every trace is the one thumb's. A step that moves the pivot to the
 trace's end is not this join: nothing turns, lengths add, a count of thumbs (parallax, the walk, the contact's sum). A
@@ -3260,7 +3275,7 @@ run, are in `papers/reads-and-writes-runs.md`, §3.
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,
-its pivot 1/Ω pointing and its trace Ω walking; the join adds sweeps and changes nothing a sweep does. A read is one
+its pivot 1/Ω pointing and its trace Ω at the sweep's far side; the join adds sweeps and changes nothing a sweep does. A read is one
 sweep; the semicircle, circle and sphere are the DHV's joins of sweeps (R1105). Two precisions go with it. In space a
 facing is an octant swept by the two thumbs together, and its Ω is an area, 3Ω − 2Ω = Ω (Girard), so 8Ω = 4π is the same
 number in another measure. And in space the join is more than a count: turns in one plane compose in either order,
@@ -3281,14 +3296,15 @@ the rulings named (Claude's, R1324; Tom: "Yes, add it and merge").
 
 **Two points, turned, and all of it.** Strip it to what it is: an extent is two points (Tom, R1131). By itself an
 extent has no geometry; the sweep and the extent together create it (Tom, R1130). Turn two points about one of them and
-the one is the pivot, 1/Ω, pointing, the other the trace, Ω, walking. Everything in this section and §3 follows from
+the one is the pivot, 1/Ω, pointing, the other the trace, Ω, standing at the sweep's far side. Everything in this section and §3 follows from
 that turn and one reading, the pointing's slope s = v/h, with no angle, no trigonometric function, no circle drawn, no V
 and no unit:
 
 - the trace's place, h = 1/√(1 + s²), v = s/√(1 + s²), the one square root, because the trace stays one thumb out;
-- its walk per pointing, √(dh² + dv²) = ds/(1 + s²) = h²·ds, so the even sweep's heat on the slopes is the Cauchy's
+- its heat per unit of slope, ds/(1 + s²) = h²·ds (in the DHV's drawing, the arc the picked point traces,
+  √(dh² + dv²)), so the even sweep's heat on the slopes is the Cauchy's
   shape, before any constant;
-- the corner as the median, since s ↦ 1/s keeps ds/(1 + s²): as much walk below s = 1 as above;
+- the corner as the median, since s ↦ 1/s keeps ds/(1 + s²): as much heat below s = 1 as above;
 - the horizon and no mean, since s·ds/(1 + s²) does not close as the pointing runs on;
 - the total Ω, the only place a constant enters, the law (1/Ω)/(1 + s²) totalling 1 because the two ends multiply to 1;
 - the joins: two, four and eight sweeps the semicircle, circle and sphere, 2Ω, 4Ω, 8Ω;
@@ -3369,7 +3385,7 @@ has its value. The total itself, π/2 for one sweep and π for two joined, is th
 of a sum no one finishes. The DHV, whole, is therefore a limit, as the exact V is (§6, "Extents come by degrees"), and
 never a thing anyone has made; a read does not head for it.
 
-The equation Ω × 1/Ω = 1 is then worth a second look, since it names the read and the walk and neither a read nor
+The equation Ω × 1/Ω = 1 is then worth a second look, since it names the read and a count and neither a read nor
 a count has Ω's value. It does not need Ω. The two factors are reciprocals, and x × (1/x) = 1 for every x: Ω is in
 both and leaves the product. The proof above says the same, since the 1 is the whole gain, fixed first, and the chord
 and the square's edges split it with no Ω in them. A read, a count and, for comparison, the DHV each hold the equation in their own form:
