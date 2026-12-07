@@ -1,0 +1,152 @@
+BWL run 4: the same pair on nuclear spins (Du et al. 2003; Ghosh and Kumar; Du et al. 2007)
+  Fig1.ps: sha256 7d32a1ba63898191d4b937b958105cc47f79e331412cdc1a96d83fa42d45ab96 (as recorded)
+  fig6.eps: sha256 ecf122cbad12c9022518b9a75d47d30b1eb8d16ba524fce20a130a0fff58ec76 (as recorded)
+  fig7.eps: sha256 98b9ada842826ba1e4e4b25bc3086bf57b279a1ac19d2b2e98d2a8d1e19dcd28 (as recorded)
+  4.eps: sha256 166ede4d85fb9e2e460d7413145de7a9cc8f5c955df7ff29c722057f8887eb34 (as recorded)
+  Ghostscript 10.02.1, pdfplumber 0.11.10, numpy 2.5.3, scipy 1.18.1
+
+Du et al. 2003, Fig. 3 (Fig1.ps): the phase against r, lunes of 180, 240 and 300 degrees
+  frame 23.86 to 187.74 across, 30.08 to 251.84 down (pt)
+    phase from the top ticks (-180 to -90 degrees, every 10; the labelled every 30 are the long ones): 10 ticks, 1.6557 pt a unit, largest residual 0.033
+    r from the left ticks (0 to 1, every 0.1; the labelled every 0.2 are the long ones): 11 ticks, 203.4134 pt a unit, largest residual 0.00029
+  no bars: each phase takes half the smallest tick, 5 degrees
+  Omega = 180: open circles, 12 points and 1 legend key, each outline with its white fill
+  Omega = 240: open squares, 12 points and 1 legend key, each outline with its white fill
+  Omega = 300: open diamonds, 12 points and 1 legend key, each outline with its white fill
+  theory curves: 30 straight segments, three polylines of 11 vertices each
+  curve read back, Omega = 180: its 11 vertices from r = 0.1308 to 0.9916 fit atan2(-s r sin h, cos h) with s = +1 to 0.013 degrees r.m.s. (largest 0.013); s = -1 misses by 180.0. Each vertex stands within 0.0000 of a point's r
+  curve read back, Omega = 240: its 11 vertices from r = 0.1308 to 0.9916 fit atan2(-s r sin h, cos h) with s = +1 to 0.022 degrees r.m.s. (largest 0.037); s = -1 misses by 95.0. Each vertex stands within 0.0002 of a point's r
+  curve read back, Omega = 300: its 11 vertices from r = 0.1308 to 0.9916 fit atan2(-s r sin h, cos h) with s = +1 to 0.019 degrees r.m.s. (largest 0.037); s = -1 misses by 43.5. Each vertex stands within 0.0002 of a point's r
+  places of the points against cos(n pi/24), n = 0 to 11 (reported):
+    Omega = 180: n = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; largest |r - cos(n pi/24)| 0.0003; r from 0.1308 to 1.0001
+    Omega = 240: n = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; largest |r - cos(n pi/24)| 0.0002; r from 0.1306 to 0.9999
+    Omega = 300: n = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; largest |r - cos(n pi/24)| 0.0002; r from 0.1306 to 0.9999
+
+Ghosh and Kumar, Fig. 6 (fig6.eps): the fringe's shift against r, lunes of 60, 90 and 120 degrees
+  (a) Omega = 60 degrees: 6 points; label centres within 0.90 and 0.00 pt of their ticks
+    the shift from its labelled ticks: 4 ticks, 3.4695 pt a unit, largest residual 4.3e-14
+    r from its labelled ticks: 6 ticks, 138.2747 pt a unit, largest residual 7.8e-05
+  (b) Omega = 90 degrees: 6 points; label centres within 0.90 and 0.00 pt of their ticks
+    the shift from its labelled ticks: 6 ticks, 2.5238 pt a unit, largest residual 0.0062
+    r from its labelled ticks: 6 ticks, 138.2744 pt a unit, largest residual 7.8e-05
+  (c) Omega = 120 degrees: 6 points; label centres within 0.90 and 0.01 pt of their ticks
+    the shift from its labelled ticks: 7 ticks, 1.9833 pt a unit, largest residual 0.0061
+    r from its labelled ticks: 6 ticks, 138.2748 pt a unit, largest residual 7.8e-05
+
+Ghosh and Kumar, Fig. 7 (fig7.eps): the fringe's visibility against r, lunes of 120, 180 and 360 degrees
+  (a) Omega = 120 degrees: 9 points; label centres within 0.90 and 0.01 pt of their ticks
+    the visibility from its labelled ticks: 6 ticks, 247.6946 pt a unit, largest residual 5.9e-05
+    r from its labelled ticks: 6 ticks, 139.3377 pt a unit, largest residual 7.9e-05
+  (b) Omega = 180 degrees: 9 points; label centres within 0.94 and 0.00 pt of their ticks
+    the visibility from its labelled ticks: 6 ticks, 133.8710 pt a unit, largest residual 3e-06
+    r from its labelled ticks: 6 ticks, 139.3377 pt a unit, largest residual 7.6e-05
+  (c) Omega = 360 degrees: 9 points; label centres within 0.90 and 0.01 pt of their ticks
+    the visibility from its labelled ticks: 6 ticks, 127.4112 pt a unit, largest residual 0.00012
+    r from its labelled ticks: 6 ticks, 139.3377 pt a unit, largest residual 7.5e-05
+  no bars: half the smallest tick, Fig. 6(a) 5, Fig. 6(b) 5, Fig. 6(c) 5; Fig. 7(a) 0.05, Fig. 7(b) 0.1, Fig. 7(c) 0.1
+  places of the points against cos(alpha), alpha in whole tens of degrees (and 89 for Fig. 7(b)), reported:
+    Fig. 6(a): alpha = [0, 10, 30, 50, 70, 90], largest |r - cos(alpha)| 0.0001; the least r -0.0000
+    Fig. 6(b): alpha = [0, 10, 30, 50, 70, 90], largest |r - cos(alpha)| 0.0001; the least r -0.0000
+    Fig. 6(c): alpha = [0, 10, 30, 50, 70, 90], largest |r - cos(alpha)| 0.0001; the least r -0.0000
+    Fig. 7(a): alpha = [0, 20, 30, 40, 50, 60, 70, 80, 90], largest |r - cos(alpha)| 0.0008; the least r 0.0008
+    Fig. 7(b): alpha = [0, 20, 30, 40, 50, 60, 70, 80, 90], largest |r - cos(alpha)| 0.0008; the least r 0.0008 (cos 89 degrees is 0.0175)
+    Fig. 7(c): alpha = [0, 20, 30, 40, 50, 60, 70, 80, 90], largest |r - cos(alpha)| 0.0008; the least r 0.0008
+  curves read back at the points' r (the formula, v0 = 1 for the visibilities):
+    Fig. 6(a): s = +1, 0.003 degrees r.m.s. (largest 0.006); s = -1 misses by 44.9; the curve runs from r = -0.050 to 1.050
+    Fig. 6(b): s = +1, 0.004 degrees r.m.s. (largest 0.007); s = -1 misses by 68.9; the curve runs from r = -0.050 to 1.050
+    Fig. 6(c): s = +1, 0.005 degrees r.m.s. (largest 0.009); s = -1 misses by 95.1; the curve runs from r = -0.050 to 1.050
+    Fig. 7(a): 0.0001 r.m.s. (largest 0.0001) at the 9 points within it; the curve runs from r = -0.050 to 1.050, v there 0.5019 to 1.0378
+    Fig. 7(b): 0.0001 r.m.s. (largest 0.0001) at the 8 points within it; the curve runs from r = 0.010 to 1.000, v there 0.0099 to 1.0000
+    Fig. 7(c): 0.0000 r.m.s. (largest 0.0000) at the 9 points within it; the curve runs from r = -0.050 to 1.050, v there 1.0000 to 1.0000
+
+Du et al. 2007, Fig. 4 (4.eps): Sjoqvist's phase (red circles) on a cone, against theta_s and against r
+  r = 1/3: 13 red circles and one red polyline of 13 vertices; label centres within 0.85 and 0.06 pt of their ticks
+    the phase from its labelled ticks: 4 ticks, 0.6500 pt a unit, largest residual 8.5e-14
+    theta_s, degrees, from its labelled ticks: 4 ticks, 1.6778 pt a unit, largest residual 0.00023
+  r = 2/3: 13 red circles and one red polyline of 13 vertices; label centres within 0.85 and 0.06 pt of their ticks
+    the phase from its labelled ticks: 4 ticks, 0.6500 pt a unit, largest residual 8.5e-14
+    theta_s, degrees, from its labelled ticks: 4 ticks, 1.6786 pt a unit, largest residual 0.02
+  theta_s = pi/6: 13 red circles and one red polyline of 13 vertices; label centres within 0.85 and 0.03 pt of their ticks
+    the phase from its labelled ticks: 6 ticks, 2.0583 pt a unit, largest residual 0.00017
+    r from its labelled ticks: 3 ticks, 151.0002 pt a unit, largest residual 4.4e-07
+  theta_s = pi/4: 13 red circles and one red polyline of 13 vertices; label centres within 0.85 and 0.03 pt of their ticks
+    the phase from its labelled ticks: 6 ticks, 2.0583 pt a unit, largest residual 0.00017
+    r from its labelled ticks: 3 ticks, 151.0830 pt a unit, largest residual 0.00018
+  places of the points against the settings as set (theta_s = 7.5 k degrees; r = k/12), reported:
+    r = 1/3: largest |read - set| 0.0002 degrees
+    r = 2/3: largest |read - set| 0.0308 degrees
+    theta_s = pi/6: largest |read - set| 0.0000 in r
+    theta_s = pi/4: largest |read - set| 0.0004 in r
+  curves read back at their vertices:
+    r = 1/3: s = +1, 11.050 degrees r.m.s. (largest 19.204); s = -1 misses by 70.1; the half turn moved (the ancilla's turn alone) by 171.9
+      with the other upper panel's r (0.6667) in its place: 0.074 degrees r.m.s. (largest 0.127)
+    r = 2/3: s = +1, 11.068 degrees r.m.s. (largest 19.107); s = -1 misses by 70.1; the half turn moved (the ancilla's turn alone) by 171.9
+      with the other upper panel's r (0.3333) in its place: 0.055 degrees r.m.s. (largest 0.160)
+    theta_s = pi/6: s = +1, 0.013 degrees r.m.s. (largest 0.019); s = -1 misses by 29.0; the half turn moved (the ancilla's turn alone) by 180.0
+    theta_s = pi/4: s = +1, 0.010 degrees r.m.s. (largest 0.017); s = -1 misses by 69.4; the half turn moved (the ancilla's turn alone) by 180.0
+
+=== Counted
+B6, Du et al. 2003: not killed. chi2 3.2 on 36, p = 1.000; line slope 0.9971 +- 0.0276 (-0.10), intercept -1.13 +- 3.62 degrees (-0.31), its own chi2 2.4 on 34.
+    largest: Omega = 240 r = 0.793: -129.2 against -126.1 (-0.63); Omega = 240 r = 0.966: -123.8 against -120.9 (-0.58); Omega = 240 r = 0.707: -131.9 against -129.2 (-0.54)
+B6, Ghosh and Kumar (shifts): not killed. chi2 1.2 on 18, p = 1.000; line slope 0.9927 +- 0.0614 (-0.12), intercept +0.38 +- 2.23 degrees (+0.17), its own chi2 0.9 on 16.
+    largest: Omega = 60 r = -0.000: 3.0 against 0.0 (+0.60); Omega = 120 r = 0.985: -57.6 against -59.6 (+0.40); Omega = 120 r = 1.000: -58.0 against -60.0 (+0.40)
+B6, Du et al. 2007: KILLED. chi2 386.9 on 52, p = 1.0e-52; line slope 1.0002 +- 0.0078 (+0.03), intercept -0.74 +- 0.54 degrees (-1.37), its own chi2 383.7 on 50.
+    largest: r = 1/3 r = 0.333 theta_s = 52.5: -69.1 against -43.1 (-8.65); r = 2/3 r = 0.667 theta_s = 67.5: -141.2 against -120.1 (-7.02); r = 2/3 r = 0.667 theta_s = 60: -107.8 against -90.0 (-5.94)
+B7, Ghosh and Kumar (visibilities): not killed. chi2 8.9 on 27, p = 1.000; at Omega = 180, v/v0 against r: largest -1.24 errors (0.880 at r = 1.000, 0.816 at r = 0.940, 0.756 at r = 0.866, 0.680 at r = 0.766, 0.570 at r = 0.643, 0.456 at r = 0.501, 0.320 at r = 0.343, 0.186 at r = 0.174, 0.048 at r = 0.001)
+    by panel: a (Omega = 120): chi2 1.9 on 9; b (Omega = 180): chi2 5.9 on 9; c (Omega = 360): chi2 1.0 on 9
+B8, Du et al. 2003: not killed. chi2 1.1 on 33, p = 1.000; anchors Omega = 180 -90.2, Omega = 240 -122.6, Omega = 300 -150.9
+    largest: Omega = 240 r = 0.131: -164.8 against -168.5 +- 2.2 (+0.67); Omega = 240 r = 0.259: -154.7 against -158.0 +- 3.8 (+0.52); Omega = 240 r = 0.383: -146.8 against -149.2 +- 4.8 (+0.33)
+B8, Ghosh and Kumar (shifts): not killed. chi2 0.9 on 15, p = 1.000; anchors Omega = 60 -30.4, Omega = 90 -43.4, Omega = 120 -58.0
+    largest: Omega = 60 r = -0.000: 3.0 against 0.0 +- 0.0 (+0.60); Omega = 120 r = 0.643: -49.1 against -45.8 +- 5.6 (-0.44); Omega = 120 r = 0.342: -31.0 against -28.7 +- 4.7 (-0.33)
+B8, Du et al. 2007: not killed. chi2 5.0 on 24, p = 1.000; anchors theta_s = pi/6 -24.1, theta_s = pi/4 -52.7
+    largest: theta_s = pi/4 r = 0.167: -9.2 against -12.3 +- 1.3 (+0.95); theta_s = pi/4 r = 0.000: -2.7 against -0.0 +- 0.0 (-0.89); theta_s = pi/6 r = 0.083: -0.2 against -2.1 +- 0.3 (+0.66)
+B9 (the quarter turn no purity moves): KILLED. 14 phases; largest -5.94 errors; chi2 39.0 on 14
+    Du Omega = 180 r = 1.000: -90.2 (-0.05); Du Omega = 180 r = 0.992: -90.1 (-0.02); Du Omega = 180 r = 0.966: -90.2 (-0.03); Du Omega = 180 r = 0.924: -90.3 (-0.07); Du Omega = 180 r = 0.866: -91.3 (-0.27); Du Omega = 180 r = 0.793: -89.6 (+0.07); Du Omega = 180 r = 0.707: -90.8 (-0.15); Du Omega = 180 r = 0.609: -90.8 (-0.16); Du Omega = 180 r = 0.500: -88.1 (+0.39); Du Omega = 180 r = 0.383: -90.5 (-0.10); Du Omega = 180 r = 0.259: -89.4 (+0.12); Du Omega = 180 r = 0.131: -90.4 (-0.08); Du r = 1/3 r = 0.333: -95.5 (-1.84); Du r = 2/3 r = 0.667: -107.8 (-5.94)
+
+=== Reported, not counted
+chi2 by series (B6):
+  Du et al. 2003, Omega = 180: 0.3 on 12 (p = 1.000); r.m.s. difference 0.81 degrees
+  Du et al. 2003, Omega = 240: 2.5 on 12 (p = 0.998); r.m.s. difference 2.30 degrees
+  Du et al. 2003, Omega = 300: 0.3 on 12 (p = 1.000); r.m.s. difference 0.83 degrees
+  Ghosh and Kumar (shifts), Omega = 60: 0.5 on 6 (p = 0.998); r.m.s. difference 1.40 degrees
+  Ghosh and Kumar (shifts), Omega = 90: 0.3 on 6 (p = 1.000); r.m.s. difference 1.04 degrees
+  Ghosh and Kumar (shifts), Omega = 120: 0.4 on 6 (p = 0.999); r.m.s. difference 1.35 degrees
+  Du et al. 2007, r = 1/3: 200.9 on 13 (p = 8.8e-36); r.m.s. difference 11.79 degrees
+  Du et al. 2007, r = 2/3: 178.8 on 13 (p = 3.0e-31); r.m.s. difference 11.12 degrees
+  Du et al. 2007, theta_s = pi/6: 1.9 on 13 (p = 1.000); r.m.s. difference 1.14 degrees
+  Du et al. 2007, theta_s = pi/4: 5.4 on 13 (p = 0.966); r.m.s. difference 1.93 degrees
+each line on its own scatter (B6):
+  Du et al. 2003: scale 0.26; slope 0.9971 +- 0.0073 (-0.40), intercept -1.13 +- 0.95 (-1.18)
+  Ghosh and Kumar (shifts): scale 0.24; slope 0.9927 +- 0.0145 (-0.50), intercept +0.38 +- 0.53 (+0.72)
+  Du et al. 2007: scale 2.77; slope 1.0002 +- 0.0216 (+0.01), intercept -0.74 +- 1.49 (-0.49)
+the phases where the two phase factors are one (Du et al. 2007, theta_s = 0 and 90 degrees):
+  r = 1/3 theta_s = 0: -3.1 against -0.0 (-1.03)
+  r = 1/3 theta_s = 90: -180.0 against -180.0 (+0.00)
+  r = 2/3 theta_s = 0: 2.9 against -0.0 (+0.98)
+  r = 2/3 theta_s = 90: -180.0 against -180.0 (+0.00)
+  the upper panels' frames run from 10.00 to -180.00; 10.00 to -180.00 degrees (top to bottom)
+Du et al. 2007's upper panels with their r exchanged (each panel's points against the pair at the other title's r, the r its curve follows):
+  r = 1/3 as printed, at r = 0.6667: chi2 17.7 on 13 (p = 0.169); largest at theta_s = 52.5: -69.1 against -61.9 (-2.39)
+  r = 2/3 as printed, at r = 0.3333: chi2 80.1 on 13 (p = 1.1e-11); largest at theta_s = 52.5: -61.8 against -43.1 (-6.22)
+  B6 over the source so: chi2 105.0 on 52 (p = 1.9e-5); line slope 1.0088 +- 0.0078 (+1.13), intercept -0.36 +- 0.54 (-0.68)
+  the tilt at which the pair, at the r the curve follows, passes through each upper point more than 3 errors from it so (the pair inverted in the writer's form; a reading):
+    r = 2/3 as printed (r = 0.3333), theta_s = 52.5: -61.8 against -43.1; the pair passes through it at theta_s = 56.20 (+3.70)
+    r = 2/3 as printed (r = 0.3333), theta_s = 60: -107.8 against -90.0; the pair passes through it at theta_s = 62.22 (+2.22)
+  the settings Fig. 4 measures twice, once in an upper panel and once in a lower (degrees; the difference over the two points' combined +-3):
+    theta_s = 30, r = 0.3333: lower -8.4; upper as titled -15.1 (-1.59); upper exchanged -3.8 (+1.07); the pair -8.5
+    theta_s = 30, r = 0.6667: lower -16.0; upper as titled -3.8 (+2.86); upper exchanged -15.1 (+0.20); the pair -16.6
+    theta_s = 45, r = 0.3333: lower -23.6; upper as titled -38.5 (-3.51); upper exchanged -24.1 (-0.13); the pair -23.6
+    theta_s = 45, r = 0.6667: lower -39.5; upper as titled -24.1 (+3.63); upper exchanged -38.5 (+0.25); the pair -41.2
+Fig. 7(b)'s visibilities over its own pure point's (v at r = 1 standing for v0, as B8's anchor stands for the loop; a reading):
+  v0 read as 0.880 at r = 1.000; 0.927 at r = 0.940 (-0.013), 0.859 at r = 0.866 (-0.007), 0.772 at r = 0.766 (+0.006), 0.648 at r = 0.643 (+0.005), 0.518 at r = 0.501 (+0.018), 0.364 at r = 0.343 (+0.021), 0.211 at r = 0.174 (+0.037), 0.054 at r = 0.001 (+0.054)
+the visibility at Omega = 360 degrees (the shares' sum alone): 0.994, 0.978, 0.984, 0.964, 0.976, 0.976, 0.958, 0.950, 0.948; mean 0.970
+B8's form put to run 3's figure (Ericsson et al. 2005; the points file of run 3), the error the point's bar, the anchor's bar carried in and the legend's +- for r:
+  (a): chi2 36.0 on 35 (p = 0.420); without theta1 = 0, 34.2 on 30 (p = 0.273); largest r = 0.81 at 45.000: 87.91 against 92.48 +- 2.42 (-1.89). Run 3, the loop as set: chi2 42.3 on 35
+  (e): chi2 39.5 on 40 (p = 0.494); without theta1 = 0, 39.5 on 36 (p = 0.318); largest r = 0.23 at 39.994: -44.79 against -56.27 +- 3.41 (+3.36). Run 3, the loop as set: chi2 92.6 on 40
+    its last column: r = 0.80: -89.55 against -93.03 (+2.19); r = 0.61: -92.47 against -93.97 (+0.78); r = 0.38: -96.82 against -96.36 (-0.17); r = 0.23: -90.52 against -100.44 (+2.29)
+Klepp et al. 2005, the eight phases its text gives (rad; set aside, read with the text before the plan):
+  A, r0 = 0.976: 0.38 +- 0.08 against 0.37 (+0.13); B, r0 = 0.981: 0.16 +- 0.06 against 0.17 (-0.17); A, 0.8: 0.35 +- 0.06 against 0.31 (+0.67); A, 0.6: 0.21 +- 0.06 against 0.24 (-0.50); A, 0.3: 0.05 +- 0.07 against 0.12 (-1.00); B, 0.8: 0.12 +- 0.06 against 0.14 (-0.33); B, 0.6: 0.10 +- 0.07 against 0.10 (+0.00); B, 0.3: 0.02 +- 0.08 against 0.05 (-0.38); chi2 1.99 on 8 (p = 0.981)
+
+=== Verdicts: B6 Du et al. 2003: not killed, B6 Ghosh and Kumar (shifts): not killed, B6 Du et al. 2007: killed, B7: not killed, B8 Du et al. 2003: not killed, B8 Ghosh and Kumar (shifts): not killed, B8 Du et al. 2007: not killed, B9: killed
+
+points written to runs/bwl/bwl4-points.json

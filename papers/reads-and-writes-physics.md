@@ -18,7 +18,8 @@ one stage under a look, a pull and a measurement, the paint the play (abstract, 
 as Born's weight's far side, in the slope (§8.1; R1561); the stage one law on a line and a pair on a plane,
 plain and faced, the phase as a face (abstract, §8.1; R1564); a Berry-phase test that failed at the tilt as stated
 (§5, §8.5, §11; R1567), on a loop measured apart from its phase passed only on wide errors (§5, §8.5, §11; R1568), and
-on light's loop set by a stage failed point by point, its mean and its hemisphere met (§5, §8.5, §11; R1569).*
+on light's loop set by a stage failed point by point, its mean and its hemisphere met (§5, §8.5, §11; R1569), and on
+nuclear spins passed where the purity was varied and failed where a cone's tilt was (§5, §8.5, §11; R1570).*
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
@@ -616,7 +617,11 @@ above what the solid angle as stated gives: by the experimenters' own account th
 loop ran 6–9% inside the designed cone and the phase 4–8% above the designed solid angle (§8.5, §11, BWL). On light
 whose loop is set by a wave plate on a rotation stage (Ericsson et al. 2005), mixtures of measured purity keep phases
 that follow the prediction on average, one line through 113 points with slope 1.0065 ± 0.0025, but scatter about it
-beyond the errors the figure states (§8.5, §11, BWL).
+beyond the errors the figure states (§8.5, §11, BWL). On nuclear spins turned by pulses (Du et al. 2003; Ghosh and Kumar
+2005; Du et al. 2007), mixtures follow the prediction where the purity is varied at a fixed loop, in two experiments on
+wide errors and in the third on its stated ±3°, and on the lunes stand at a quarter turn at the hemisphere for every
+purity; where a cone's tilt is varied at a fixed purity they miss it beyond the errors stated, the quarter turn
+included, in a figure whose two panels are titled each with the other's purity (§8.5, §11, BWL).
 
 In a spectrum the leftover shows as Thomas's half (Thomas 1926). An electron's frame, carried round its orbit, comes home
 turned, and that precession halves the spin–orbit splitting a magnet alone would give. Hydrogen's 2P₃/₂–2P₁/₂ interval is
@@ -1526,7 +1531,12 @@ phases, each weighted by its click share (Sjöqvist et al. 2000; the reading res
 slope is r times the pure loop's, and at the hemisphere its visibility, over its value with the loop empty, is r, the
 shares' difference alone. There the difference is met twice, in the counts and in the fringe, for all 16 series within 3
 errors, and the phases follow the pair on average at every purity; but point by point the phases and the visibilities
-scatter beyond the figure's stated errors, a kill (§11). [data: BWL, HOL; the share a reading]
+scatter beyond the figure's stated errors, a kill (§11). On nuclear spins the same pair passes on the lunes of two
+experiments, on errors of half a tick of their figures' axes (Du et al. 2003; Ghosh and Kumar 2005), the phase at the
+hemisphere a quarter turn for every purity from 0.13 to 1 and the visibility there the purity; on a purified mixture
+whose phase factors are set as a cone's (Du et al. 2007), it passes within the stated ±3° where the purity varies and
+fails where the tilt varies, in a figure whose two panels are titled each with the other's purity; exchanged, it misses
+at the two points where the phase moves fastest with the tilt (§11). [data: BWL, HOL; the share a reading]
 
 ### 8.6 Faraday rotation [data]
 
@@ -1665,7 +1675,7 @@ Predictions are written before the runs, so some fail. The ones that teach most:
   45°, A_w·tan φ median 1.155). The paper's own prediction for its finite-strength measurement runs above the bare
   weak value by the same amount: the predictions were set against the wrong curve. The bare reading is the weak limit,
   which this experiment does not reach; the measurement's strength sets the numbers, and the reading cannot supply it.
-- **A loop's leftover** (BWL, R1567–R1569). The phase a spin keeps per full turn round a cone was
+- **A loop's leftover** (BWL, R1567–R1570). The phase a spin keeps per full turn round a cone was
   predicted to be a full turn times v², the share at the half-slope of the field's tilt (§8.5), the tilt the ratio of
   two frequencies the experimenters set. On Zhang et al.'s NV centre (2014), 100 points read exactly from the arXiv
   source's vector figure with its own error bars, the phase runs a fifth above it (slope 1.204 ± 0.003; χ² 16,148 on
@@ -1695,7 +1705,21 @@ Predictions are written before the runs, so some fail. The ones that teach most:
   purity for all 16 series within 3 errors, the click shares' difference met twice. The misses sit where the phase moves
   fastest with the stage (small purity near the hemisphere, where one laser point lies 7 errors from the quarter turn no
   purity can move) and in the quartz visibilities. Whether the stated errors are too small or the loop as run parted
-  from the lune, the figure cannot say.
+  from the lune, the figure cannot say. A fourth run took the same pair to nuclear spins turned by radio-frequency
+  pulses (Du et al. 2003; Ghosh and Kumar 2005; Du et al. 2007), read exactly from the arXiv sources' vector figures,
+  with two tests added: the pair on the loop that each series' own pure point measures, which parts a loop as run from
+  the pair, and the quarter turn at the hemisphere, which no purity moves. On the first two experiments' lunes, the
+  phases (54) and the visibilities (27) pass on errors of half a tick of the figures' axes, about four times the phases'
+  scatter about the pair, on the loop as set and on each pure point; twelve phases at the hemisphere stand at a quarter
+  turn within 1.9° for every purity from 0.13 to 1, and the visibility there is the purity. The third sets its phase
+  factors as a cone's and states its errors, ±3°. There the phase against the purity at two tilts passes, on the loop as
+  set and on its pure point; the phase against the tilt at two purities fails (χ² 387 on 52), and one of its points,
+  −107.8° at the quarter turn, 5.9 errors from it, fails the hemisphere's test. Those two panels are titled each with
+  the other's purity, as their own curves and the four settings the figure measures twice both show; exchanged, the
+  misses come down to two points 6 errors off, where the phase moves fastest with the tilt, and a tilt 2° to 4° past the
+  setting would carry the pair to them. No pure point stands at those tilts, so whether the loop as run or the pair
+  misses there, the figure cannot say. Put to run 3's figure (its data seen before), the pair on each column's own pure
+  point leaves every panel within its bars.
 - **Constructions carry systematics.** Least squares on bearing lines left a floor on the shape error that more reads did
   not remove (errors in the variables); maximum likelihood removed it.
 
@@ -1872,6 +1896,13 @@ laboratory. *American Journal of Physics* 70, 903–910. arXiv:quant-ph/0205171.
 
 Drescher, M. et al. (2002). Time-resolved atomic inner-shell spectroscopy. *Nature* 419, 803–807.
 
+Du, J., Zou, P., Shi, M., Kwek, L. C., Pan, J.-W., Oh, C. H., Ekert, A., Oi, D. K. L. and Ericsson, M. (2003). An
+experimental observation of geometric phases for mixed states using NMR interferometry. *Physical Review Letters*
+91, 100403. arXiv:quant-ph/0305054.
+
+Du, J., Shi, M., Zhu, J., Vedral, V., Peng, X. and Suter, D. (2007). Experimental demonstration of the unified
+framework for the mixed state geometric phase. arXiv:0710.5804.
+
 Einstein, A. (1915). Die Feldgleichungen der Gravitation. *Sitzungsberichte der Königlich Preußischen Akademie der
 Wissenschaften* 1915, 844–847.
 
@@ -1912,6 +1943,9 @@ Gaia Collaboration, Smart, R. L. et al. (2021). Gaia Early Data Release 3: the G
 
 Gauss, C. F. (1828). Disquisitiones generales circa superficies curvas. *Commentationes Societatis Regiae Scientiarum
 Gottingensis Recentiores* 6, 99–146.
+
+Ghosh, A. and Kumar, A. (2005). Experimental measurement of mixed state geometric phase by quantum interferometry
+using NMR. arXiv:quant-ph/0509139.
 
 Gill, R. D. (2023). Optimal statistical analyses of Bell experiments. *Entropy*;
 arXiv:2209.00702.

@@ -769,3 +769,125 @@ stated or read.
   Ghosh and Kumar's 27 visibilities, its second part over 9. B8 anchored on each series' point at r = 1 (Du et al.
   2003's three series, the three panels of Ghosh and Kumar's Fig. 6, the two lower panels of Du et al. 2007's Fig. 4),
   over 33, 15 and 24 points. B9 over 14: Du et al. 2003's 12 at Ω = 180 and Du et al. 2007's two at θ_s = 60°.
+
+**How it was read.** From the vectors, as the set-up says. The reader was built figure by figure (frames, markers,
+curves, ticks and labels, legends), each step checked against the counts the set-up fixed; the reader was run alone, its
+checks holding, before any comparison was run. Du et al. 2003: 36 points and three legend keys, each a stroked outline
+with its white fill, 12 a series; the axes from their ticks, the labels' values read from the picture, largest residual
+0.033° on the phase and 0.0003 on r. Ghosh and Kumar: 18 shifts and 27 visibilities, each a round-capped stroke of no
+length; each label within 0.94 pt of its tick, largest residual 0.006° on the shifts, 1.2·10⁻⁴ on the visibilities and
+8·10⁻⁵ on r. Du et al. 2007: 52 red circles, 13 a panel, and four red polylines of 13 vertices; largest residual 2·10⁻⁴°
+on the phases, 0.02° on θ_s and 2·10⁻⁴ on r. The places, reported: Du et al. 2003's twelve a series stand at cos(nπ/24),
+n = 0 to 11, within 0.0003; Ghosh and Kumar's at cos α within 0.0008, Fig. 6's at α = 0°, 10°, 30°, 50°, 70°, 90° and
+Fig. 7's at 0° and 20° to 90° by tens; Du et al. 2007's at their settings within 0.03° and 0.0004. Half a tick: 5° on Du
+et al. 2003's phases and Ghosh and Kumar's shifts, 0.05 on Fig. 7(a)'s visibilities and 0.1 on (b)'s and (c)'s.
+
+Three things found in reading, the first two not as the set-up says.
+- **Du et al. 2003's curves have 11 vertices**, at the points' r for n = 1 to 11 (0.131 to 0.992), short of the largest
+  only, not 10 short of the two largest: the last segment, 5.3 pt long, was missed when the drawing was looked over.
+  They are read back at their vertices, as the set-up says.
+- **Fig. 7(b)'s first point stands at r = 0.001**, where cos 90° stands to the reading and where (a)'s and (c)'s first
+  stand, not at cos 89° = 0.017, which the text says was applied there. r is taken as placed, as the set-up says; at
+  0.017 the point would stand 0.31 errors from its prediction, not 0.47.
+- **Du et al. 2007's two upper panels each draw the curve of the other title's r.** Read back at its own title's r, each
+  upper curve misses the pair by 11.05° and 11.07° r.m.s. (largest 19.2°); at the other title's, by 0.074° and 0.055°
+  (largest 0.16°). The picture agrees: the panel titled r = 1/3 has the gentler fall, which the pair draws for the
+  larger r. This was found when the curves were read back, before the comparisons were run; to see it, the upper panels'
+  vertices and points were printed beside the pair, so their 26 differences were seen before the counted run. The rules
+  take r as set, and the text sets r = 1/3 and 2/3 with the titles saying which panel holds which; neither the rules nor
+  the set-up was changed. The counted comparisons take r as titled, and the exchange is reported.
+
+**The first executions stopped** at Du et al. 2003's curves (the count of 10 asserted, 11 found; the count put right),
+at Du et al. 2007's tick labels (a window 25 pt left of each frame missed the longer labels; widened to 40, and a check
+added that each label meets a tick of its own), and, once the comparisons had printed, at writing the points file (a
+numpy truth value, written as a plain one). Nothing else changed.
+
+**The authors' curves, read back** (the check). Du et al. 2003's three fit the pair with s = +1 to 0.013°, 0.022° and
+0.019° r.m.s. (s = −1 misses by 180°, 95° and 43.5°), on the branch through a half turn at r = 0 that the set-up saw;
+Ghosh and Kumar's shifts to 0.003° to 0.005° with s = +1, and their visibilities to 10⁻⁴ with v₀ = 1 at the points
+within each curve's span ((b)'s starts at r = 0.01), (b)'s the line v = r and (c)'s v = 1; Du et al. 2007's lower two to
+0.013° and 0.010° with s = +1, on the cone's own branch, Ω/2 = π(1 − cos θ_s), as the set-up took it, and the upper two
+as above. So the axes read true, and every curve is the pair as the prediction uses it, Du et al. 2007's upper two at
+the other title's r.
+
+**Counted.**
+- **B6, Du et al. 2003: not killed.** χ² 3.2 on 36 (p = 1.000) at 5°; the line, slope 0.9971 ± 0.0276 (−0.10) and
+  intercept −1.13° ± 3.62° (−0.31). The largest difference 3.1° (Ω = 240°, r = 0.79: −129.2° against −126.1°).
+- **B6, Ghosh and Kumar: not killed.** χ² 1.2 on 18 (p = 1.000) at 5°; slope 0.9927 ± 0.0614 (−0.12), intercept
+  +0.38° ± 2.23° (+0.17). The largest 3.0° (Ω = 60°, r = 0: 3.0° against 0°).
+- **B6, Du et al. 2007: killed.** χ² 386.9 on 52 (p = 1·10⁻⁵²) at ±3°. The line passes: slope 1.0002 ± 0.0078 (+0.03),
+  intercept −0.74° ± 0.54° (−1.37). The lower panels, phase against r at θ_s = π/6 and π/4, give 1.9 and 5.4 on 13; the
+  upper, phase against θ_s at r as titled, 200.9 and 178.8 on 13, the largest 26.0° (titled r = 1/3, θ_s = 52.5°: −69.1°
+  against −43.1°, 8.65 errors).
+- **B7: not killed.** χ² 8.9 on 27 (p = 1.000) at 0.05 and 0.1; by panel 1.9, 5.9 and 1.0 on 9. At Ω = 180° v/v₀ equals
+  r within 3 errors at all nine points, the largest 1.24 errors (0.816 at r = 0.94); v at r = 1 is 0.880.
+- **B8: not killed on any source.** Du et al. 2003, anchors −90.2°, −122.6° and −150.9° (the loop as set gives −90°,
+  −120°, −150°): χ² 1.1 on 33. Ghosh and Kumar, anchors −30.4°, −43.4° and −58.0° (−30°, −45°, −60°): 0.9 on 15. Du et
+  al. 2007's lower panels, anchors −24.1° and −52.7° (−24.1°, −52.7°): 5.0 on 24. The largest departures 3.7°, 3.3° and
+  3.1°, each under one combined error. The upper panels have no point at r = 1, so B8 does not reach them.
+- **B9: killed.** 14 phases. Du et al. 2003's twelve at Ω = 180°, r from 0.13 to 1, stand within 1.9° of −90° (0.39
+  errors at most). Du et al. 2007's two at θ_s = 60°: −95.5° in the panel titled r = 1/3 (1.84 errors) and −107.8° in
+  the one titled 2/3 (5.94 errors), which kills it. χ² 39.0 on 14.
+
+**Reported, not counted** (the χ² by series, the line on its own scatter, the phases where the two phase factors are
+one, the visibility at 360°, B8's form on run 3's figure and Klepp et al.'s eight were in the script before it ran; the
+exchange and the settings measured twice were added after the upper panels' differences were seen and before the counted
+run; the frames' edges, the tilt and Fig. 7(b) over its own pure point after the counted results were seen).
+- **By series.** χ²: Du et al. 2003, 0.3, 2.5 and 0.3 on 12 (r.m.s. 0.81°, 2.30°, 0.83°); Ghosh and Kumar, 0.5, 0.3 and
+  0.4 on 6 (1.40°, 1.04°, 1.35°); Du et al. 2007 as above, r.m.s. 11.79° and 11.12° in the upper panels, 1.14° and 1.93°
+  in the lower.
+- **The line on its own scatter.** Du et al. 2003, scale 0.26: slope 0.9971 ± 0.0073 (−0.40), intercept −1.13° ± 0.95°
+  (−1.18). Ghosh and Kumar, scale 0.24: 0.9927 ± 0.0145 (−0.50), +0.38° ± 0.53° (+0.72). Du et al. 2007, scale 2.77:
+  1.0002 ± 0.0216 (+0.01), −0.74° ± 1.49° (−0.49). So half a tick is about four times the scatter of Du et al. 2003's
+  and Ghosh and Kumar's phases about the pair.
+- **The upper panels with their r exchanged.** Titled r = 1/3, at r = 2/3: χ² 17.7 on 13 (p = 0.17), the largest 2.39
+  errors. Titled 2/3, at 1/3: 80.1 on 13 (p = 1.1·10⁻¹¹), the largest at θ_s = 52.5° and 60°, −61.8° against −43.1° and
+  −107.8° against −90.0° (6.2 and 5.9 errors). B6 over the source so: χ² 105.0 on 52 (p = 1.9·10⁻⁵), killed still; slope
+  1.0088 ± 0.0078, intercept −0.36° ± 0.54°.
+- **The settings measured twice.** Fig. 4 measures θ_s = 30° and 45° at r = 1/3 and 2/3 once in an upper panel and once
+  in a lower. Below: −8.4°, −16.0°, −23.6° and −39.5°. Above, as titled: −15.1°, −3.8°, −38.5° and −24.1°, 1.6 to 3.6
+  combined errors from those below. Exchanged: −3.8°, −15.1°, −24.1° and −38.5°, within 0.13 to 1.07. The measured
+  points agree with the exchange and not with the titles.
+- **The tilt.** At the r its curve follows, the pair passes through the two upper points beyond 3 errors at θ_s = 56.2°
+  (set 52.5°) and 62.2° (set 60°): 3.7° and 2.2° past their settings, on the steep part of the curve, where the phase
+  moves fastest with the tilt (at the quarter turn, 1/r times as fast as the pure loop's). A reading: no pure point
+  stands at those tilts to measure the loop as run.
+- **Where the two phase factors are one** (Du et al. 2007, θ_s = 0 and π/2). At 0, −3.1° and +2.9°, about one error each
+  from 0. At π/2, −180.0° in both, on the frames' lower edge (each upper frame runs from +10° to −180°).
+- **The visibility at Ω = 360°** (the shares' sum alone): 0.948 to 0.994, mean 0.970, against 1.
+- **Fig. 7(b) over its own pure point.** With v at r = 1 (0.880) standing for v₀, as B8's anchor stands for the loop,
+  v/v₀ is the measured r within 0.021 from r = 0.94 down to 0.34, and 0.037 and 0.054 above it at r = 0.17 and 0.001.
+- **B8's form put to run 3's figure** (its points file; each column anchored on its own pure point, the anchor's bar
+  carried in and the legend's ± for r). (a): χ² 36.0 on 35 (p = 0.42), against 42.3 on the loop as set. (e): 39.5 on 40
+  (p = 0.49), against 92.6; the largest, r = 0.23 at 40°, 3.4 combined errors, and the r = 0.38 point at 44.985° that
+  run 3 found 7 errors from the quarter turn stands 0.17 combined errors from the pair on its column's pure point. Run
+  3's data were seen before this; it is no test.
+- **Klepp et al. 2005**, the eight phases its text gives: χ² 1.99 on 8 against its predictions, each within one of its
+  errors.
+
+**The authors' account** (their text; not checked here). Du et al. 2003: "The experimental data and the theoretical
+prediction are in a very good agreement. The small errors are due to inhomogeneity of magnetic field and imperfect
+pulses." Ghosh and Kumar: "The experimental data matches the expected behavior (solid line)", and the visibility and the
+shift "agree with the theoretically expected results". Du et al. 2007: "Clearly, the measured Sjöqvist and Uhlmann
+phases are in excellent agreement with the theoretical expectation"; "Variability in the experimental points (estimated
+by repetition) was about ±3°", the deviations put to the fields' inhomogeneity, the pulses' calibration "and
+unidentified systematic errors". Which r each upper panel holds the text does not say beyond the titles: "two values of
+r = 1/3 and 2/3 were chosen in the experiments".
+
+**What run 4 says.** On a second kind of apparatus, nuclear spins turned by pulses, the pair passes wherever the purity
+is varied at a fixed loop: Du et al. 2003's three lunes (36 phases) and Ghosh and Kumar's (18 shifts, 27 visibilities)
+on errors of half a tick, on the loop as set (B6, B7) and on the loop each series' pure point measures (B8); Du et al.
+2007's two cones, phase against r, at the stated ±3° on the loop as set and on its pure point (χ² 1.9 and 5.4 on 13, and
+5.0 on 24). At the hemisphere Du et al. 2003's twelve phases stand at a quarter turn within 1.9° for every r from 0.13
+to 1, and Ghosh and Kumar's visibility there is r within 1.24 errors at nine points: the shares' difference met in the
+fringe. Half a tick is about four times the phases' scatter about the pair, so these passes are weak, as the plan said.
+B6 is killed on Du et al. 2007, and B9 is killed, both by the upper panels, the phase against the tilt at a fixed r.
+Their titles name each other's r: their own curves and the four settings the figure measures twice both say so. With the
+titles exchanged (reported, not counted), B6 there still fails (χ² 105 on 52), on two points of the panel drawn for
+r = 1/3, 6 errors below the pair at 52.5° and 60°, the second the quarter turn no purity moves (−107.8°). They stand
+where the phase moves fastest with the tilt, and the pair would pass through them at tilts 2° to 4° past their settings.
+By the plan's words, B9's kill says the pair misses on a second kind of apparatus at the errors stated; it does so at
+one point, on the loop as set, where no pure point measures the loop as run, and B8's pass on Du et al. 2007 does not
+reach the points B6 fails on. Whether the loop as run or the pair misses there, the figure cannot say. Put to run 3's
+figure, B8's form (reported, its data seen) leaves each panel within its bars, (e)'s 92.6 on 40 falling to 39.5. The
+cone's share (B4, B5) is untested here, as the plan said.
