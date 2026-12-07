@@ -418,6 +418,37 @@ while not one landing moves, and the passage times have no mean to settle on (th
 proportion to the batch). Order and ratios are free; durations are amounts, and the only constant joining place to time
 is a speed.
 
+### 4.4 A resonance's width [data]
+
+**A resonance's width.** A driven resonator answers with two readings at each frequency: how strong (the amplitude) and
+how far behind the drive (the phase). Read as a turn, the line is the phase turning a half turn across it, a quarter turn
+within f₀ ± Γ/2, and the amplitude's peak is what that turn carries (R362). If the line is one pole, the width read from
+the amplitude alone and the width read from the phase alone are one width. On a vibrating wire's 217 channels (Lopez et al.
+2025) they agree within their errors on 96%, the phase turning 91.8° across the half-width; on Rieger, Günzler et al.'s
+superconducting resonators (2023), 94 lines at about 117 points a width, to 2.6% at the median, the turn 91.0°, though
+past their own errors of 0.4% on a quarter of them. On Carter et al.'s resonators (2016) they parted by a quarter, the
+turn 81°, unmoved over 50 dB of power, until the measuring cable's delay was read off the sweep away from the line (37.4
+ns on every recording) and taken out: then 0.2% and 0.1% on two resonators, 4.5% on the third (sampled at the selection's
+floor), and the turn 89.9°. The instrument adds a turn of its own, steady in frequency; it has to be read and removed
+before the line's turn is judged. **Checked** (PHR; runs 1–2 void by their own conditions, R1, R3, R5, R9 and R13 killed,
+each recorded).
+
+### 4.5 An orbit's clock [data]
+
+**An orbit's clock.** A star round an unseen mass is seen as places on the sky, directions with dates. Kepler's laws
+sort what each gives. On S2's 145 places about Sgr A* (Gillessen et al. 2017, 1992–2016), the mean anomaly read from
+place alone runs straight against the observer's dates, so the clock is in the looks and the period comes out in the
+observer's own years, 16.1 of them. Without the dates the places give the shape, e 0.869 to 0.880 against the paper's
+0.884, but only once the focus is given: an unseen focus freed, undated places leave it to wander, and the dates fix it.
+The looks give the size only as an angle (123 mas against 125.5). The velocities along the line of sight, 44 amounts in
+km/s, add what no look has: they choose which of two mirror orientations the star took (χ² 320 against 17,738), and,
+against the angle a year, give the distance (8.6 kpc) and with it the size in au and the mass (4.6·10⁶ suns), both within
+4% of the paper's. Every place doubled halves the distance and moves nothing else. The amounts leave the shape where the
+looks put it: a gap of 1–3% to the paper's orbit stays, and it is neither the frame nor the missing amount nor the
+light's travel time across the orbit (a few days, moving the fit by a tenth of the gap); the paper's joint fit of several
+stars is untested. **Checked** (KPL runs 2–6; V1, V2,
+V4, V5, W2, Y1, Y2, Z2 and Z3 killed, the first four by my estimator, each recorded).
+
 ## 5. The moving sky
 
 ### 5.1 Aberration and Doppler [exact]
@@ -461,7 +492,9 @@ speed nearly three times too large. With the payload's part divided out, four sl
 first test passed in a form that could have failed. Slices by colour give 2.3, 2.8 and 4.6 times it, which no motion of
 the observer can do (p = 2.6 × 10⁻⁴), and the direction lies 21–28° from the background's. So part of the dipole belongs
 to what arrives, or to a selection that depends on colour: the second test failed, and says where. The sort does not
-settle where the dipole comes from. It says which part could be the observer's.
+settle where the dipole comes from. It says which part could be the observer's. The residual of 2.7 times the microwave
+background's speed rests on the catalogue's selection, the flux cut and the spectral indices, and has not been reproduced
+independently: a decomposition, not yet an explanation of the discrepancy.
 
 ### 5.3 Two boosts joined [exact]
 
@@ -634,6 +667,24 @@ precision; it is not this paper's to test. What the sort says is where it lives.
   ratio at least, an extent, from two standpoints a baseline apart or a kind carried in (a standard candle), and as an
   amount in a unit. The count of sources brighter than a flux needs no
   distance at all: for any population spread evenly, N(> S) falls as S^(−3/2) at every S, unmoved by scaling.
+
+**Near and far, one share and its exchange.** On its axis a flat, evenly bright disc of radius a gives exactly its share
+of the front hemisphere, E/(πL) = 1/(1 + s²) with s = d/a: the heat of §2, met as light. Far off that share is the
+inverse square, close in it is flat, and the exchange s ↔ 1/s makes the two complements, E(s) + E(1/s) = πL, half each at
+the corner d = a: *Reads and Writes* §9's 1/(1 + s²) + s²/(1 + s²) = 1, with near and far its two sides. Scaled with its distance the disc
+moves no share; only with its size held fixed does the inverse square in d appear. Two discs facing each other read each
+other reciprocally: the ratio of the two reads leaves the sizes, their product the distance in their geometric mean.
+**Checked** (ISX, `plans/isx-plan.md`, exact at 50 digits, nothing killed).
+
+*Which sources pair.* A flat source is met from the foot of the axis only through its edge's slope ρ(φ)/d along each
+direction of the uniform turn about the axis. Near and far are complements, E(d) + E(c²/d) = πL at every d, exactly
+when the law of ln ρ over that turn is symmetric; the corner c is the geometric mean of the radii. The round disc is the
+plainest case, not the only one: shapes with ln ρ = ln c + ½cos nφ pair, and so does a disc seen off its axis with the
+foot inside, at the power of the foot √(a² − b²). With the foot outside the source the exchange mirrors instead,
+E(d) = E(c²/d), brightest at d = c (a disc beyond its rim at the tangent length; an annulus at √(r₁r₂)): §6.5's crossover
+and best point, met in one source. Where the law of ln ρ is skew the pairing fails by about 0.16 times its third central
+moment (the ellipse 1 : 2 by 8·10⁻⁴, the square by 1.2·10⁻⁴ at its own corner). **Checked** (PRX, `plans/prx-plan.md`,
+exact at 40 digits; two predictions killed by my bound, none by a pairing); the rule a reading.
 
 All checked to 10⁻⁵⁰ in exact arithmetic; one prediction (the cosine-weighted per-axis median) was killed by my
 arithmetic, recorded as such.
@@ -813,6 +864,43 @@ S2's orbit about Sgr A* (Gillessen et al. 2017): the places give the clock in th
 only as an angle; the radial velocities, amounts, give the distance and the mass (8.6 kpc, 4.6·10⁶ suns), within 4% of
 the paper's; a gap of 1–3% stays, not the frame, the amounts or the light's travel time. [data: FCL runs 11, 13–14, DEN, KPL]
 
+### 6.5 The same share elsewhere, and where it breaks [exact, data]
+
+**The same share elsewhere: a crossover and a best point.** The share 1/(1 + s²) turns up in other classical situations
+on two charts. Where the pair is read as a ratio itself, s ↔ 1/s turns the share into its complement and the corner is a
+crossover: an RC divider's low-pass and high-pass shares, 1/(1 + s²) and s²/(1 + s²) with s = ωRC, half each at s = 1,
+the phase's tangent s. Where the pair is read through its level, s = sinh(½ ln k), the exchange k ↔ 1/k is s ↔ −s and
+leaves the share unchanged, so the corner is a stationary best point: an elastic collision passing energy, a load drawing
+power from its source and light crossing between two indices at normal incidence all give exactly
+4k/(1 + k)² = sech²(½ ln k) (equal masses, the matched load, the same index), and a driven series RLC gives
+P/P_max = 1/(1 + s²) with s = 2Q·sinh(ln(ω/ω₀)), unchanged by ω ↔ ω₀²/ω. In each the share is a read, unmoved when the
+pair is scaled together. The exchange itself, not only the share, turns up three more times (BLS). On the crossover's
+side, a thin lens counted from its focal points in focal lengths puts object and image at s and 1/s (Newton's
+x·x′ = f²), life size at the corner u = v = 2f, where the separation is least; counted from the lens, f/u + f/v = 1 is the
+sum h + v = 1, the pool table's contact (§10). Brewster's p-reflection vanishes exactly when the incident and refracted
+slopes multiply to 1, at the rational slope tan θ_B = n: the refracted slope t₁/√(n² + (n² − 1)t₁²) needs a root in
+general, but at t₁ = n the radicand is n⁴. The s-wave's amplitude there, r_s = (1 − n²)/(1 + n²), is h² − v² of
+[1 : n], Re w(n), *Reads and Writes* §9's "whole content of the −1" (its power R_s the square). On the best point's side, the
+normal-incidence amplitude r₀ = (1 − n)/(1 + n) is −Γ(n) on the Smith chart, n ↦ 1/n flips its sign and leaves R₀ alone,
+and the transmittance 1 − R₀ is the 4k/(1 + k)² above. The chart is the Cayley map of w(s): a lossless line is tangent
+addition on the reactance, a quarter-wave line the exchange z ↦ 1/z, Γ ↦ −Γ, Z₀ the unit carried in. A pendulum and a
+Kepler orbit make the bounce's move instead: T·√(g/ℓ) depends on the amplitude alone and T·√(GM/a³) = 2π, so a counted
+period gives the length or the axis once g or GM is carried in. **Checked** (RWX, `plans/rwx-plan.md`, each case computed
+from its own physics, nothing killed; BLS, exact fractions, no angle, no π, its record in
+`papers/reads-and-writes-runs.md`, §7); the sorting a reading, and not blind (a case chosen by
+someone else could need a fourth kind).
+
+**On a real surface the exchange breaks, and the dip shows where** (ABR, `plans/abr-plan.md`, R1490, R1501, R1502). An
+absorbing material, n + ik, breaks t₁t₂ = 1 at first order in κ = k/n (coefficient (n² + 1)/n²): R_p no longer
+vanishes, its floor is that breaking squared, ((n² − 1)/(2n²))²κ², and the angle of least R_p moves only at second
+order, by (n² − 2)/(2n)·κ² in the slope [exact]. On a measured germanium wafer (variable-angle ellipsometry, 665–1530 nm)
+against independent bulk tables, the dip's place follows from n and κ alone to a fifth of a degree across a factor of ten
+in κ; its depth is two to three times the bare surface's, and one native oxide of 4.56 nm, the same at every wavelength,
+accounts for it. The place reads the material; the depth reads everything on the surface at once, here the loss and the
+film's d/λ added in quadrature, and names the loss only once the film is taken out: the lesson of a curve's width and
+height in gravity (R1315), met again in optics. Both κ and d/λ are ratios unmoved by scaling; what tells them apart is
+which feature depends on which. [data: ABR]
+
 ## 7. Distance
 
 ### 7.1 Parallax is a sum of reads [exact]
@@ -977,7 +1065,7 @@ and part at CHSH's 45° and 135°, where the linear share bounds |S| by 2 for an
 This is quantum mechanics passing. The sort places the pieces and gives no mechanism for the correlations, which is
 Bell's.
 
-### 8.4 Berry's phase [classical]
+### 8.5 Berry's phase [classical]
 
 A spin carried slowly round a closed loop of field directions comes back with two phases (Berry 1984). The geometric one
 is half the solid angle the loop of directions encloses: it depends on which directions were visited and nothing else,
@@ -986,6 +1074,17 @@ energy times time and moves with all three. Experiments have separated them by k
 photons in a coiled fibre (Tomita and Chiao 1986) and neutrons in a turning field (Bitter and Dubbers 1987). Both tests
 sort it: scaling, and changing what is carried, each move only the dynamical phase. The half is the doubled angle
 (the DHV's account): the state at θ has its point at 2θ, so a loop counted on the sphere of states is counted twice.
+
+### 8.6 Faraday rotation [data]
+
+**Faraday rotation.** Polarized light through a magnetized plasma turns its plane by RM·λ², the rotation measure RM a
+column of electrons times the field along the line. The usual fit takes both Stokes amounts, Q and U, and a model of the
+fractional polarization. The turn alone is the polarization angle χ = ½·atan2(U, Q), a direction, no amount; its slope
+against λ² is RM. On Anderson et al.'s broadband channels for 36 sources (2016; 1.3–10 GHz), where one rotation measure
+fits (15 of 25 analysed), the angle read alone gives it on 14, at a median 0.19σ from the full fit, and dividing Q and U
+by the total intensity moves the angle's RM by 10⁻¹⁴ while the full fit's moves. The one miss is the angle's own catch: a
+turn read between samples is fixed only to whole half turns, and one source (RM ≈ −711 rad m⁻²) slipped by π across the
+band's gap. **Checked** (FRD; F3 and F4 killed).
 
 ## 9. Two detectors, one direction [data]
 
@@ -1186,62 +1285,6 @@ paper.", then "Yes but keep our original physics in the read write paper like po
 Section numbers inside these passages (§1, §7, §9 and so on) are *Reads and Writes*'s. They overlap §5, §6.4, §8 and §9
 above and are kept whole here until folded in; where they differ, the later ruling stands. The pool engine, the Tangent
 Bridge and the rest of the series' own physics stay in Reads and Writes.*
-
-### 13.1 Light: one share, its exchange, and where it breaks [exact, data]
-
-**Near and far, one share and its exchange.** On its axis a flat, evenly bright disc of radius a gives exactly its share
-of the front hemisphere, E/(πL) = 1/(1 + s²) with s = d/a: the heat of §2, met as light. Far off that share is the
-inverse square, close in it is flat, and the exchange s ↔ 1/s makes the two complements, E(s) + E(1/s) = πL, half each at
-the corner d = a: §9's 1/(1 + s²) + s²/(1 + s²) = 1, with near and far its two sides. Scaled with its distance the disc
-moves no share; only with its size held fixed does the inverse square in d appear. Two discs facing each other read each
-other reciprocally: the ratio of the two reads leaves the sizes, their product the distance in their geometric mean.
-**Checked** (ISX, `plans/isx-plan.md`, exact at 50 digits, nothing killed); the formulas classical, the sorting a
-reading.
-
-*Which sources pair.* A flat source is met from the foot of the axis only through its edge's slope ρ(φ)/d along each
-direction of the uniform turn about the axis. Near and far are complements, E(d) + E(c²/d) = πL at every d, exactly
-when the law of ln ρ over that turn is symmetric; the corner c is the geometric mean of the radii. The round disc is the
-plainest case, not the only one: shapes with ln ρ = ln c + ½cos nφ pair, and so does a disc seen off its axis with the
-foot inside, at the power of the foot √(a² − b²). With the foot outside the source the exchange mirrors instead,
-E(d) = E(c²/d), brightest at d = c (a disc beyond its rim at the tangent length; an annulus at √(r₁r₂)): §7's crossover
-and best point, met in one source. Where the law of ln ρ is skew the pairing fails by about 0.16 times its third central
-moment (the ellipse 1 : 2 by 8·10⁻⁴, the square by 1.2·10⁻⁴ at its own corner). **Checked** (PRX, `plans/prx-plan.md`,
-exact at 40 digits; two predictions killed by my bound, none by a pairing); the formulas classical, the rule a reading.
-
-**The same share elsewhere: a crossover and a best point.** The share 1/(1 + s²) turns up in other classical situations
-on two charts. Where the pair is read as a ratio itself, s ↔ 1/s turns the share into its complement and the corner is a
-crossover: an RC divider's low-pass and high-pass shares, 1/(1 + s²) and s²/(1 + s²) with s = ωRC, half each at s = 1,
-the phase's tangent s. Where the pair is read through its level, s = sinh(½ ln k), the exchange k ↔ 1/k is s ↔ −s and
-leaves the share unchanged, so the corner is a stationary best point: an elastic collision passing energy, a load drawing
-power from its source and light crossing between two indices at normal incidence all give exactly
-4k/(1 + k)² = sech²(½ ln k) (equal masses, the matched load, the same index), and a driven series RLC gives
-P/P_max = 1/(1 + s²) with s = 2Q·sinh(ln(ω/ω₀)), unchanged by ω ↔ ω₀²/ω. In each the share is a read, unmoved when the
-pair is scaled together. The exchange itself, not only the share, turns up three more times (BLS). On the crossover's
-side, a thin lens counted from its focal points in focal lengths puts object and image at s and 1/s (Newton's
-x·x′ = f²), life size at the corner u = v = 2f, where the separation is least; counted from the lens, f/u + f/v = 1 is the
-sum h + v = 1, the pool table's contact (§1). Brewster's p-reflection vanishes exactly when the incident and refracted
-slopes multiply to 1, at the rational slope tan θ_B = n: the refracted slope t₁/√(n² + (n² − 1)t₁²) needs a root in
-general, but at t₁ = n the radicand is n⁴. The s-wave's amplitude there, r_s = (1 − n²)/(1 + n²), is h² − v² of
-[1 : n], Re w(n), §9's "whole content of the −1" (its power R_s the square). On the best point's side, the
-normal-incidence amplitude r₀ = (1 − n)/(1 + n) is −Γ(n) on the Smith chart, n ↦ 1/n flips its sign and leaves R₀ alone,
-and the transmittance 1 − R₀ is the 4k/(1 + k)² above. The chart is the Cayley map of w(s): a lossless line is tangent
-addition on the reactance, a quarter-wave line the exchange z ↦ 1/z, Γ ↦ −Γ, Z₀ the unit carried in. A pendulum and a
-Kepler orbit make the bounce's move instead: T·√(g/ℓ) depends on the amplitude alone and T·√(GM/a³) = 2π, so a counted
-period gives the length or the axis once g or GM is carried in. **Checked** (RWX, `plans/rwx-plan.md`, each case computed
-from its own physics, nothing killed; BLS, exact fractions, no angle, no π, its record in
-`papers/reads-and-writes-runs.md`, §7); the formulas classical, the sorting a reading, and not blind (a case chosen by
-someone else could need a fourth kind).
-
-**On a real surface the exchange breaks, and the dip shows where** (ABR, `plans/abr-plan.md`, R1490, R1501, R1502). An
-absorbing material, n + ik, breaks t₁t₂ = 1 at first order in κ = k/n (coefficient (n² + 1)/n²): R_p no longer
-vanishes, its floor is that breaking squared, ((n² − 1)/(2n²))²κ², and the angle of least R_p moves only at second
-order, by (n² − 2)/(2n)·κ² in the slope [exact]. On a measured germanium wafer (variable-angle ellipsometry, 665–1530 nm)
-against independent bulk tables, the dip's place follows from n and κ alone to a fifth of a degree across a factor of ten
-in κ; its depth is two to three times the bare surface's, and one native oxide of 4.56 nm, the same at every wavelength,
-accounts for it. The place reads the material; the depth reads everything on the surface at once, here the loss and the
-film's d/λ added in quadrature, and names the loss only once the film is taken out: the lesson of a curve's width and
-height in gravity (R1315), met again in optics. Both κ and d/λ are ratios unmoved by scaling; what tells them apart is
-which feature depends on which. [data; classical in substance]
 
 ### 13.2 Gravity on the stage [exact, data]
 
@@ -1682,103 +1725,6 @@ results from one stage, and a shorter route in one place, the inside of a shell 
 outside is no shorter than Gauss's law. Each part is in print (Newton's Propositions 70 and 71, the brightness theorem,
 the thin lens, the Einstein–Infeld–Hoffmann equation); setting them on one stage beside the read was not found in the
 searches made (`plans/fcl-literature.md`, CLM's). A second measured site for the depth rule (FCL runs 13–14, DEN) is in the runs file, §1; S2's orbit (KPL) in §11.
-
-### 13.3 Cases in data [data]
-
-**LIGO.** In open data from the two LIGO detectors (Abbott et al. 2023; 512 s, about two million whitened samples each),
-each detector's signal taken alone is an amount, and its heavy tail is one loud transient on a law of finite spread: block
-means shrink as n^(−½), which nothing Cauchy can do. The Cauchy is in the direction [H1 : L1] of the two read at one
-instant: its median at 1, its spread unmoved by averaging, its angle near uniform, and the small departure from uniform
-reproduced from each channel alone, by pairing samples 8 s apart, to 0.0001; a prediction written before the data were
-fetched, which could have failed. **Checked** (LGO).
-
-**The quasar dipole.** An observer moving through a sky of sources counts more ahead. With no limit on brightness the census
-is a count of directions, and its dipole is 2β, Ellis and Baldwin's 2, from the directions alone (1984). A real census is
-cut at a brightness, and the cut adds a term set by what arrives. On Secrest et al.'s quasars (2021), per slice the
-expected dipole is [2 + x(1 + α)]·β, α the spectral index, the 2 the directions' and x(1 + α) the payload's: 5.3 to 6.6
-times β, so the payload carries 60–70% of it. Taken as directions alone, the measured 0.018–0.023 would give a speed nearly
-three times too large; with the payload's part divided out, four slices by brightness give one β,
-3.3·10⁻³ ± 0.3·10⁻³, 2.7 times the speed from the microwave background, as one motion should. Slices by colour give 2.3,
-2.8 and 4.6 times it, which no motion can do, so part of the dipole belongs to what arrives. The sort says which part could
-be the read's, not where the dipole comes from. **Checked** (EBD), and provisional: the residual of 2.7 times the
-microwave background's speed rests on the catalogue's selection, the flux cut and the spectral indices, and has not been
-reproduced independently; it is a decomposition, not yet an explanation of the discrepancy.
-
-**One photon at a time.** In a double slit the fringes' visibility is at most 2hv, h and v the two paths' shares, and the
-which-path predictability |h² − v²| (Greenberger and Yasin 1988; Englert 1996): full visibility only at the corner. On
-Aspden, Padgett and Spalding's frames (2016) the slits' counts, 9,026 : 10,465 and 11,993 : 11,891, give 2hv 0.997 and
-1.000, and the measured contrast, 0.69 and 0.56, lies under that bound, short by the source. The bound is the shares',
-the geometry's; how far below it a pattern falls is what arrives. **Checked** (WVP).
-
-**Born's weight, and a Bell test.** A qubit's state is a ray, a direction with no length: a read. With ζ the ratio of
-its two amplitudes, the two outcomes of a measurement get 1/(1 + |ζ|²) and |ζ|²/(1 + |ζ|²): the read's share between its
-two ends (home and the horizon, swapped by the exchange, even at the corner). This is §9's first identity, rational in the
-slope with no angle and no π. Normalisation is the one-length circle, and the Bloch sphere held whole is the DHV. Each
-click is a write and a frequency a count, which tends to the share and is never it. That the count does tend there is
-Born's rule, the bridge; nothing here derives it. The Cauchy is not Born's weight: it is the read's heat over the
-hemisphere made a normalized density, whose total needs π. Read as a share, it would make two sides' outcomes correlate linearly in the angle
-between their analysers, where the read's share makes them correlate as (1 − t²)/(1 + t²), t the half-slope. The two agree
-at 0°, 90° and 180° and part at a Bell test's settings. On Weihs et al.'s 1998 counts (as tabulated by Gill 2023;
-14,573 coincidences), S = 2.728 ± 0.024: the linear share could reach it only with a visibility 30 standard deviations
-past its ceiling of 1, so it is killed, and the read's share reaches it. Predicting one visibility for every setting
-pair, and marginals read from coincidences, were killed by my set-up (the apparatus, and the detection loophole). This is
-quantum mechanics passing. The sort says where each piece sits and adds no mechanism for Bell's correlations.
-On the raw time tags (Weihs's Zenodo record) the counts scatter as counts do, binomial with no heavy tail. The shape of
-the correlation, cosine against the straight line, was tried twice and not made: once fitted against a modulator's bias
-whose map to an angle is not known, once as a locus free of the map (a scan's points lie on an ellipse for the cosine, a
-parallelogram for the line, whatever the map). Both failed by my set-up: these scans' settings sat half a period apart,
-and the sine scans mix configurations, some files with every correlation near zero. The shape needs a scan in one
-configuration with one side's settings a fixed rotation apart. **Checked** (BNT runs 1–3).
-
-**Berry's phase.** A spin carried slowly round a closed loop of field directions comes back with two phases (Berry
-1984). The geometric one is half the solid angle the loop of directions encloses: the same taken twice as slowly, in a
-field twice as strong, in an apparatus twice the size. The dynamical one is energy times time and moves with all three.
-Experiments have separated them by keeping the loop and changing the rest (Tomita and Chiao 1986; Bitter and Dubbers
-1987). Both tests sort it. The half is the doubled angle of the sphere of states: a spin state at angle θ has its point on it at 2θ. Not run here.
-
-**A resonance's width.** A driven resonator answers with two readings at each frequency: how strong (the amplitude) and
-how far behind the drive (the phase). Read as a turn, the line is the phase turning a half turn across it, a quarter turn
-within f₀ ± Γ/2, and the amplitude's peak is what that turn carries (R362). If the line is one pole, the width read from
-the amplitude alone and the width read from the phase alone are one width. On a vibrating wire's 217 channels (Lopez et al.
-2025) they agree within their errors on 96%, the phase turning 91.8° across the half-width; on Rieger, Günzler et al.'s
-superconducting resonators (2023), 94 lines at about 117 points a width, to 2.6% at the median, the turn 91.0°, though
-past their own errors of 0.4% on a quarter of them. On Carter et al.'s resonators (2016) they parted by a quarter, the
-turn 81°, unmoved over 50 dB of power, until the measuring cable's delay was read off the sweep away from the line (37.4
-ns on every recording) and taken out: then 0.2% and 0.1% on two resonators, 4.5% on the third (sampled at the selection's
-floor), and the turn 89.9°. The instrument adds a turn of its own, steady in frequency; it has to be read and removed
-before the line's turn is judged. **Checked** (PHR; runs 1–2 void by their own conditions, R1, R3, R5, R9 and R13 killed,
-each recorded).
-
-**Faraday rotation.** Polarized light through a magnetized plasma turns its plane by RM·λ², the rotation measure RM a
-column of electrons times the field along the line. The usual fit takes both Stokes amounts, Q and U, and a model of the
-fractional polarization. The turn alone is the polarization angle χ = ½·atan2(U, Q), a direction, no amount; its slope
-against λ² is RM. On Anderson et al.'s broadband channels for 36 sources (2016; 1.3–10 GHz), where one rotation measure
-fits (15 of 25 analysed), the angle read alone gives it on 14, at a median 0.19σ from the full fit, and dividing Q and U
-by the total intensity moves the angle's RM by 10⁻¹⁴ while the full fit's moves. The one miss is the angle's own catch: a
-turn read between samples is fixed only to whole half turns, and one source (RM ≈ −711 rad m⁻²) slipped by π across the
-band's gap. **Checked** (FRD; F3 and F4 killed).
-
-**An orbit's clock.** A star round an unseen mass is seen as places on the sky, directions with dates. Kepler's laws
-sort what each gives. On S2's 145 places about Sgr A* (Gillessen et al. 2017, 1992–2016), the mean anomaly read from
-place alone runs straight against the observer's dates, so the clock is in the looks and the period comes out in the
-observer's own years, 16.1 of them. Without the dates the places give the shape, e 0.869 to 0.880 against the paper's
-0.884, but only once the focus is given: an unseen focus freed, undated places leave it to wander, and the dates fix it.
-The looks give the size only as an angle (123 mas against 125.5). The velocities along the line of sight, 44 amounts in
-km/s, add what no look has: they choose which of two mirror orientations the star took (χ² 320 against 17,738), and,
-against the angle a year, give the distance (8.6 kpc) and with it the size in au and the mass (4.6·10⁶ suns), both within
-4% of the paper's. Every place doubled halves the distance and moves nothing else. The amounts leave the shape where the
-looks put it: a gap of 1–3% to the paper's orbit stays, and it is neither the frame nor the missing amount nor the
-light's travel time across the orbit (a few days, moving the fit by a tenth of the gap); the paper's joint fit of several
-stars is untested. **Checked** (KPL runs 2–6; V1, V2,
-V4, V5, W2, Y1, Y2, Z2 and Z3 killed, the first four by my estimator, each recorded).
-
-**And one where it failed.** Seeds falling from a plant also spread with a fat tail, and the turn can be named
-beforehand: a seed leaving its release point straight, every downward direction alike, lands as the hemisphere's Cauchy,
-Clark's 2Dt with shape p = ½ and a tail falling as r⁻³. On Bullock et al.'s compiled kernels (2017), the 35 that could be
-fitted of 38 picked as wind-dispersed say otherwise: median p 0.10, a tail falling about as r⁻², and no nearer the turn's
-than kernels carried by animals. The fat tail there is a mixture over wind speeds: amounts, not a turn. So the reading is
-not a rule that every Cauchy-like law is a turn's heat; it holds where the turn is there to be named, and a test written
-before the data can show where it is not. **Checked** (TCF; killed).
 
 ## Code and data
 
