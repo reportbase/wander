@@ -15,7 +15,8 @@ heat map, synchronous and combinational (§2; R1539–R1542); real against compl
 test that failed (§11; R1549); arctan replaced by slopes in quantum mechanics (§8.1; R1552); entanglement as the heat per ratio
 (§8.4; R1555–R1557); heat and paint in quantum mechanics, only ρ met (§8.1, §8.4; R1558, R1559);
 one stage under a look, a pull and a measurement, the paint the play (abstract, §8.1; R1560); the inverse square's form
-as Born's weight's far side, in the slope (§8.1; R1561).*
+as Born's weight's far side, in the slope (§8.1; R1561); the stage one law on a line and a pair on a plane,
+plain and faced, the phase as a face (abstract, §8.1; R1564).*
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
@@ -95,8 +96,11 @@ visibility is bounded by 2hv, the two paths' shares, at most 1 at their corner. 
 a mass speeding up pulls toward a place seven times as far along its acceleration as the look points. A measurement
 stands on the same stage: Born's weight is the stage's heat at one slope. The stage is the same under a look, a pull and
 a measurement; the paint, coloured light for a look, mass for a pull, the arriving state for a measurement, is the play,
-and it differs for each. Each case is checked on published data or in exact arithmetic, with its prediction written
-before its run, and the cases where the sort failed are kept.
+and it differs for each. The shared stage is exact on a line. On a plane the stage is a pair, an even spread counted
+plainly (the 2D Cauchy) or through a face (Born's weight squared), and each play has both; an even spread of states
+falls on the first with real amplitudes and on the second with complex ones, the phase doing what a face does. Each case
+is checked on published data or in exact arithmetic, with its prediction written before its run, and the cases where the
+sort failed are kept.
 
 Nothing here is new physics. Reading and writing describe the observer, not the world. What is offered is where each
 part of a known result lives: which parts a standpoint has, which parts need an amount carried in, and what crosses
@@ -1348,14 +1352,15 @@ paint is the world's, the play on the stage: the state that arrives, met only as
 write. An even spread of states is a source's build, the writer's account of how the states are drawn, and it lies over
 the sweep in the heat's own form only for real-valued amplitudes: a uniform rebit's ζ is the standard Cauchy, its Born
 weights the arcsine law, and the ratio of two amplitudes is Cauchy at every number of levels. With complex amplitudes
-the relative phase is a second direction: ζ's law is 1/(π(1 + |ζ|²)²), the Fubini–Study measure seen stereographically
-(not the 2D Cauchy), and the Born weights are uniform. Only the corner, the median at |ζ| = 1, is kept by both. No read
-meets either spread: both are one mixed state, ρ = I/2, unpolarized light, and no measurement on single copies tells
-them apart (Hughston, Jozsa and Wootters 1993). That is even paint over directions, the play the same in every slot:
-every analyser setting passes half, the heat's own average by the exchange s ↔ 1/s, so the frame is the heat's layout
-alone. The Cauchy is never the paint; it is the stage, under every play (R1560). Over frequency, a decaying state's line
-has the stage's form, the heat of the phase's turn, and its centre and width are the play's amounts, met and measured
-(§4.3). [exact; R4 killed by my standard-error measure, post hoc KS clean]
+the relative phase is a second direction: ζ's law is 1/(π(1 + |ζ|²)²), the Fubini–Study measure seen stereographically,
+and the Born weights are uniform. That is not the 2D Cauchy but the plane's other law, the law of an even sky taken
+through a face (FCL run 6), Born's weight squared (PFL; "The plane's two laws", below). Only the corner, the median at
+|ζ| = 1, is kept by both. No read meets either spread: both are one mixed state, ρ = I/2, unpolarized light, and no
+measurement on single copies tells them apart (Hughston, Jozsa and Wootters 1993). That is even paint over directions,
+the play the same in every slot: every analyser setting passes half, the heat's own average by the exchange s ↔ 1/s, so
+the frame is the heat's layout alone. The Cauchy is never the paint; it is the stage, under every play (R1560). Over
+frequency, a decaying state's line has the stage's form, the heat of the phase's turn, and its centre and width are the
+play's amounts, met and measured (§4.3). [exact; R4 killed by my standard-error measure, post hoc KS clean]
 
 **Arctan replaced** (QSL, R1552). Every place quantum mechanics turns a ratio of amplitudes into an angle by arctan holds
 in slopes and half-slopes with a count of quarter turns, as the Regge hinges do (§5.4). A state is its ratio ζ, not its
@@ -1384,6 +1389,23 @@ evenly from a point, an inverse square in distance comes back for light's reason
 source, and on a flat detector d away the clicks land as the 2D Cauchy, its height at the foot falling as 1/d². That
 premise is space's, three dimensions and conservation, not the measurement's. [exact: ISX, QSL; the spherical wave not
 checked here]
+
+**The plane's two laws** (PFL, R1564). On a line one law serves the three plays: a look's heat per slope, a line mass's
+pull and Born's weight are h² = 1/(1 + s²), and an even spread of real two-outcome states has that form too. Only on the
+line is the weight also a density's form. On a plane there are two laws. Counted plainly, every direction once, an even
+spread lands as h³, the 2D Cauchy: half within √3 of the foot, no exchange. A look's heat on a flat screen has this
+form, as do one mass's pull laid on a plane and an even spread of real three-outcome states. Counted through a face,
+every direction weighted by its part along the facing, h (Lambert's cosine), it lands as h⁴, Born's weight squared: half
+within the corner, s ↔ 1/s exact. Light taken through a face has this form, a disc's share on its axis its total within
+the disc (ISX), as do a pull taken through a face (FCL run 6) and an even spread of complex qubit states. So the stage
+under the three plays (R1560) is one law on a line and a pair on a plane, the same pair for each, and a complex
+amplitude's phase does for an even spread of states what a face does for a look or a pull. As Student's t the two are
+the laws with one and two degrees of freedom; for amplitudes the degrees count the home amplitude's real parts. Born's
+weight stays h² on the plane, a weight at one state with no finite total there (π·ln(1 + R²) within R). Of the plain and
+faced laws on one to six directions only the plain line and the faced plane keep the exchange and the half at the
+corner, and those are where a two-outcome measurement's even spread falls; with three outcomes it keeps neither (half
+within √3 real, within 1.5538 complex). No read meets any of these spreads (R1558). [exact: PFL, QRC, ISD, FCL; the sort
+a reading]
 
 ### 8.2 The duality relation [exact, data]
 
@@ -1425,10 +1447,12 @@ share. That it does is Born's rule, the bridge (§8.1); it is not derived here. 
 the state is fixed by counted writes over many copies, not read from one (no-cloning).
 
 Born's weight is the Cauchy's heat at one slope, unnormalized: h² = 1/(1 + |ζ|²) is the SHV's heat per slope (R1557).
-What is not Born's weight is that heat totalled from home, the arctangent, which needs π (the conflation of R1540). An
-earlier draft (kept in the archive) took the total for the weight, which would make a singlet's correlation linear in
-the analysers' angle, E = −v·(1 − 2φ/π). The read's share gives E = −v·(1 − t²)/(1 + t²) = −v·cos φ. The two agree at 0°, 90° and 180°
-and part at CHSH's 45° and 135°, where the linear share bounds |S| by 2 for any v ≤ 1.
+What is not Born's weight is that heat totalled from home, the arctangent, which needs π (the conflation of R1540). The
+identity is per slope, on a line: over the plane of complex ζ the weight has no finite total, and an even spread of
+states there has the form of its square (§8.1, PFL). An earlier draft (kept in the archive) took the total for the
+weight, which would make a singlet's correlation linear in the analysers' angle, E = −v·(1 − 2φ/π). The read's share
+gives E = −v·(1 − t²)/(1 + t²) = −v·cos φ. The two agree at 0°, 90° and 180° and part at CHSH's 45° and 135°, where the
+linear share bounds |S| by 2 for any v ≤ 1.
 - **Weihs et al. 1998**, counts as tabulated by Gill (2023), 14,573 coincidences: S = 2.728 ± 0.024. The linear
   share needs v = 1.365 ± 0.012, 30σ past 1, and is killed; the read's share at v = 0.965 gives 2.729.
 - **Killed by my set-up.** One visibility for all four setting pairs (one pair at 0.87), and marginals from coincidences,

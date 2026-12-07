@@ -1,0 +1,102 @@
+# BWL: Born's weight and the loop, on published Berry phases
+
+7 December 2026. Tom: "1 2 3", to Claude's three offers after "what did you learn that needs more attention"; this is
+the second: "A test plan for item 2 on the Berry-phase data." A plan only: nothing run, and no number read from the
+figures named below.
+
+## The reading under test (Claude's, not ruled)
+
+Item 2 of that answer: a measurement's two outcomes carry both other plays' signs at once. A qubit with Bloch vector r,
+measured along n, passes with P(n) = (1 + r·n)/2.
+- P(n) + P(−n) = 1, as a read's two halves add to all there is.
+- P(n) − P(−n) = r·n, as a pull's opposite facings subtract to its part along the facing (FCL run 6, S1).
+- Three analysers, six outcomes, fix the state, as six facings fix a pull (S5); unpolarized light, r = 0, every
+  analyser passing half, is S2's shell, every facing equal to its opposite.
+
+These are Born's rule written out: identities, a reading, not testable as such.
+
+What can meet data is the DHV's side. A loop of field directions, held whole, leaves a spin ½ a phase. Per full turn it
+is the share of the sphere the loop's cap encloses (Archimedes), which is the share of an even spread of states inside
+it (PFL, P3). Round a cone that share is v² = s²/(1 + s²), s the half-slope of the tilt: Born's block weight at the
+tilt, and the faced share of PFL. In the experiments the tilt is a ratio the experimenters set, t = Ω/Δ (the drive's
+Rabi frequency over its detuning), unitless and so geometric (R231); then h = 1/√(1 + t²) and v² = (1 − h)/2. So one
+number is met twice: as a click share at one slope, the SHV's, and as the loop's leftover, the DHV's.
+
+## Known beforehand
+
+- **HOL run 2** (9 Nov): Leek et al. 2007's qubit, 192 points read from its figure; the phase is twice the cone's solid
+  angle, slope 1.013 ± 0.003 with the paper's own scatter (reported), nothing killed by the plan's tick errors. One
+  experiment counted. Tomita and Chiao 1986 and Bitter and Dubbers 1987: abstracts only.
+- **Berry 1984**: round a loop enclosing the solid angle Θ an eigenstate's phase is ±Θ/2; round a cone Θ = 2π(1 − h)
+  = 4π·v². So each state's phase per loop is a full turn times v², and the two states' relative phase a full turn times
+  2v². The physics is established, and HOL found it at 1%. What is new here is only the reading (the phase per turn as
+  the block weight, the share) and two more experiments.
+- **PFL** (7 Dec): an even spread of complex qubit states has the share v² within half-slope s; the Bloch height is
+  h² − v² in the state's own s.
+
+## Sources (found 7 Dec; text read, no number read)
+
+- **Zhang, Nusran, Slezak and Dutt 2014** (an NV centre in diamond; arXiv:1410.2791v2, source sha256
+  `5025b6cf083965c816793e8e1b9e84422775ea33c4b58098cd3006fb020da0d9`). The effective field is (Ω cos Φ, Ω sin Φ, Δ). The
+  phase is read by spin-echo interferometry and state tomography as ⟨S_x⟩ = A·cos(2πN(1 − h)) and
+  ⟨S_y⟩ = −A·sin(2πN(1 − h)), with h = Δ/√(Ω² + Δ²). Fig. 3(a) has them against Ω at Δ = 10 MHz; Fig. 3(c)'s lines
+  have slope ±2, ±3 in Θ, for N = 2, 3 circuits. The text says the raw points deviate systematically from the nominal
+  prediction. Fig. 3(c) absorbs that in one fitted parameter, Ω_eff, which the authors put down to the path's
+  distortion in Berry-phase runs, not to calibration. Fig. 4(b) has N scans at a fixed solid angle near 0.8 rad with
+  different detunings.
+- **Berger, Pechal, Abdumalikov, Eichler, Steffen, Fedorov, Wallraff and Filipp 2013** (a transmon; arXiv:1302.3305v2,
+  source sha256 `af14766b7e867782bdb28be49988345a070cbfbceab12925cb7f21d6bdf54722`). The phase is read by a Ramsey
+  sequence with a spin echo (Leek's scheme) and state tomography, at Δ = −50 MHz, the solid angle set by the drive
+  amplitude. Fig. 2(a) has histograms of Berry phases over 600 noise realizations at A = π/16, 3π/16, 8π/16 and 15π/16.
+  For radial noise the mean equals the noiseless phase (the paper's own account). The text read does not fix which
+  multiple of A the plotted phase is.
+- **Wood et al. 2020** (an NV centre; arXiv:2005.05619v1, source sha256
+  `adad09adfbae3e37b086836f6e3ec1f2f22883fba1369811dc9fb19a1c6a66f0`): Aharonov–Anandan phases with a dynamic phase
+  alongside, frame-dependent by the paper's own account. Set aside, not counted.
+- **Leek et al. 2007**: HOL's points, re-read in v² as an identity check; reported, not counted again.
+
+The sources are not committed; their hashes are recorded so a run reads the same files.
+
+## Rules fixed before any number is read
+
+- **Counted points.** A point counts if the paper calls its run adiabatic (Zhang: the ramp "chosen to best maintain
+  adiabaticity"; Berger: 1/τ and the noise bandwidth small against B). For Berger only the radial-noise means count.
+- **The tilt** is the nominal drive the paper states (Ω/Δ), with no fitted parameter. Zhang's Ω_eff results are
+  reported, not counted.
+- **The phase** is read from the pair (⟨S_x⟩, ⟨S_y⟩), two differences of opposite outcomes: as the slope ⟨S_y⟩/⟨S_x⟩
+  with its count of quarter turns (QSL's way), unwrapped by continuity in Ω.
+- **Errors.** The figure's own error bars where drawn. Otherwise half the smallest tick, HOL's rule (which gave errors
+  ten times the scatter there), kept so the runs compare; the paper's own scatter reported beside it.
+- **Berger's multiple** of A is fixed from the figure's own theory marks or axis before the means are compared, as HOL
+  settled Leek's text against its caption by the red lines. If it cannot be fixed, Berger is reported, not counted.
+- **Reading the figures.** As HOL run 2: the raster's own ticks, markers found by template matching, an overlay checked
+  by eye, label areas dropped; the files and their hashes recorded.
+
+## Predictions
+
+- **B1 (each counted experiment).** The phase per run against its predicted multiple of a full turn times v²: for
+  Zhang, φ = 2πN·2v² (N circuits, the relative phase). A straight-line fit has slope 1 and intercept 0, each within 3
+  combined standard errors. Killed if either fails on an experiment with three counted points or more.
+- **B2 (all together).** χ² of (φ − predicted)/σ over every counted point, p > 0.001. Killed if not.
+- **B3 (no amount).** Zhang's Fig. 4(b): at a fixed solid angle, a change of detuning, an amount, does not move the
+  phase per circuit beyond 3 errors. Killed if it does.
+- **B4 (the one number met twice).** Where a counted paper reports the population, measured along the cone's axis, of
+  the state carried on the cone, it equals v² within its errors. Untested, said plainly, if no paper reports it; none of
+  the texts read says it does.
+- **Untested**, said plainly, if no experiment with three counted points can be read.
+
+Said beforehand: Zhang's own text reports a systematic deviation from the nominal prediction. B1 may be killed on Zhang
+for that reason; a kill would be recorded as killed, beside the authors' account of it.
+
+**Bridges named.** The tilt Ω/Δ is a ratio of two frequencies the experimenters set: unitless, geometric. No amount
+enters the comparison. The dynamical phase, energy times time, an amount, is cancelled by each experiment's echo.
+
+What a pass would show: on more experiments than one, the loop's leftover per full turn is the block weight at the
+tilt, the number a click share at that slope gives, so a measurement's DHV side (a loop held whole) and its SHV side
+(one slope) meet at one number, PFL's faced share. It would not test the two outcomes' sum and difference, which are
+identities. A kill on B1 or B2 would say the share does not hold on that experiment as read, and would be weighed
+against the authors' account before any reading is drawn.
+
+## Runs
+
+(none yet; to be run when Tom asks)
