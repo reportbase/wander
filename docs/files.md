@@ -312,6 +312,15 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in print". The same request split this file: the per-file entries and the dated rulings moved verbatim to
   `docs/files.md`, the smoke test's list to `docs/tests.md`. **For new writing: do not stamp a result "classical" or "no
   new physics"; mark only what was checked, what is a reading, and what was searched for and not found.**
+  R1532 (7 Dec; Tom: "Fold §13 into the physics paper's sections"): the physics paper's §13 folded in and removed.
+  Light: the disc's share and which sources pair into §6.1, the same share elsewhere (RWX, BLS) and Brewster on an
+  absorbing surface (ABR) a new §6.5. Gravity: §13.2 and the old §6.4 one account in §6.4, four subsections after the
+  four homes, each result said once (about 7,200 words); TCK's later result kept where the two disagreed (only the
+  present take passes, R1506), and some RWC, TCK, LDL, SEP and ACS details taken from these notes, to check against
+  the plans. Cases: a resonance's width §4.4, an orbit's clock §4.5, Faraday rotation §8.6, the dipole's caveat into
+  §5.2; LIGO, the photons, Born and Bell, Berry and the seeds already in §9, §8.2, §8.4, §8.5 (renumbered from a
+  second 8.4) and §11. *Reads and Writes* §7, as it was, kept whole in `papers/archive/rw/rw-gravity-record.md`; the
+  pointers in *Reads and Writes* name the new sections.
   R1531 (7 Dec; Tom: "We have a physics paper. We also put physics in the read write paper.", then "Yes but keep our
   original physics in the read write paper like pool engine and the tangent bridge."): *Reads and Writes* §7's light
   passages (one share and its exchange, the same share elsewhere, Brewster on an absorbing surface) and its whole

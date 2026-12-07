@@ -7689,6 +7689,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1482** (5 Dec 2026; Tom: "Why events again?", then "Yes"): crowds stay on the tick. Run 2's events cost 5 times the
   tick, for exactness no one can see in a scramble. `pool-engine.js` is unchanged from `main`; run 2 is kept as a diff in
   `runs/evc/`. R1481's rule stands, and the tick is such a shortcut.
+- **R1532** (7 Dec 2026; Tom: "Fold §13 into the physics paper's sections"): the physics paper's §13 folded in and
+  removed. Light: the disc's share and which sources pair into §6.1, the same share elsewhere (RWX, BLS) and Brewster
+  on an absorbing surface (ABR) a new §6.5. Gravity: §13.2 and the old §6.4 one account in §6.4, four subsections
+  after the four homes, each result said once (about 7,200 words); TCK's later result kept where the two disagreed
+  (only the present take passes, R1506), and some RWC, TCK, LDL, SEP and ACS details taken from these notes, to check
+  against the plans. Cases: a resonance's width §4.4, an orbit's clock §4.5, Faraday rotation §8.6, the dipole's
+  caveat into §5.2; LIGO, the photons, Born and Bell, Berry and the seeds already in §9, §8.2, §8.4, §8.5 (renumbered
+  from a second 8.4) and §11. *Reads and Writes* §7, as it was, kept whole in `papers/archive/rw/rw-gravity-
+  record.md`; the pointers in *Reads and Writes* name the new sections.
 - **R1531** (7 Dec 2026; Tom: "We have a physics paper. We also put physics in the read write paper.", then "Yes but
   keep our original physics in the read write paper like pool engine and the tangent bridge."): *Reads and Writes*
   §7's light passages (one share and its exchange, the same share elsewhere, Brewster on an absorbing surface) and its
