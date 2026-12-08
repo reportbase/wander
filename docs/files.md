@@ -394,6 +394,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the array examples."): **the trace is the sweep; a pick gives the whole density map centred on it.** "Trace" retired
   as a role in *Reads and Writes*, the essays and the pages (quoted rulings keep it); a bold paragraph, "Picking a point
   picks a sweep", after "Whole maps meeting whole maps".
+  R1591 (Tom: "Omega and 1/Omega emerges from the integration and derivative of that sweep. ... But the shv does not know
+  the vertical."; "Yes, record it"): **Ω is the sweep's total, 1/Ω the scaled law's height at home, and both need the
+  vertical, which the SHV does not know.** A bold paragraph in *Reads and Writes* after R1590's; its "the sweep is Ω"
+  lines now say Ω is the sweep's total, had once the vertical is known.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any
