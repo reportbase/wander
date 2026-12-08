@@ -446,6 +446,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   ("Following a gradient", after "Two rotations") and 21 §3 (a dated note). And into `two-points.html`: a step
   "Gradients." after "Calculus.", posed at w = 1/3, where s = 1/√3, the stage's steepest gradient per slope; text and a
   pose only, no new drawing (R958). Probed: the step lands at s = 0.57735, no page errors.
+  The physics test offered next was found already run: FCL runs 13 and 14 read a depth from a measured gradient (11 from the pull)
+  (`plans/fcl-plan.md`); the physics paper's §1.3 paragraph now points to them rather than starting a second test.
   R1594 (Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is in two files.** §6 to §12 moved word for word to
   `papers/reads-and-writes-part-2.md` (1,864 lines); `papers/readers-and-writers.md` keeps the opening rulings, Start
   here, the central hypothesis, the abstract, §0 to §5 and the closing sections (sources, code and data, references),
