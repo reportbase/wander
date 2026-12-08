@@ -461,6 +461,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   of two totals the sum share's, told apart by quartiles and by curvature per ln s, both flat at the corner. Accounts in
   the physics paper §9 ("Which fair weight") and SPN §14 item 3. The gradient per ln s was tested in bins chosen here;
   no instrument binned natively in ln s on a fair ratio was found.
+  ISO (8 Dec 2026, Tom: "Yes", to the next step after FWD): `plans/iso-plan.md`, `runs/iso/iso.py`, output `run1.txt`; SDSS
+  DR17 de Vaucouleurs shapes by SkyServer SQL (query in the plan, CSV cached outside the repo). Asks whether the turn's
+  weight follows isotropy or normality. Run 1: G0 (the premise, 2φ uniform) killed at KS 0.025, so the question is not
+  tested; G4 killed by the same departure; a post hoc note places it near 90–110° and in round galaxies. Account after
+  FWD's in the physics paper §9.
   R1594 (Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is in two files.** §6 to §12 moved word for word to
   `papers/reads-and-writes-part-2.md` (1,864 lines); `papers/readers-and-writers.md` keeps the opening rulings, Start
   here, the central hypothesis, the abstract, §0 to §5 and the closing sections (sources, code and data, references),

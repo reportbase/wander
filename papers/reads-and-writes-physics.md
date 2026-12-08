@@ -1707,6 +1707,16 @@ a split of two totals the sum share's. The choice stays a choice in the geometry
 normal-noise analysis predicts the same numbers (`plans/fwd-plan.md`, runs 1–2). Per ln s the bins are chosen here; no
 open instrument binned natively in ln s on a fair ratio was found.
 
+FWD cannot say whether the direction carries the turn because its two parts are normal or because the pair is
+isotropic: a normal pair is both. ISO (`plans/iso-plan.md`) put the question to a pair isotropic in expectation but not
+normal, the ellipticities of 200,000 SDSS DR17 galaxies, with a shuffle control that keeps the marginals and makes the
+parts independent. Its premise failed: the doubled position angle is not uniform (Kolmogorov distance 0.025 against a
+bound of 0.01), an excess near 90–110° east of north that is largest for the roundest galaxies, the mark of an
+instrumental elongation left in uncorrected shapes. So the question is not tested there; the quartiles of |s|
+(0.4128, 2.4185, within 0.33% of the turn's) are not counted, and the curvature per ln s (−0.35 against −½) was killed
+by the same departure. The shuffle left the turn by 15–17%. A pair isotropic by correction (PSF-corrected weak-lensing
+shapes) is the next place to ask.
+
 ## 10. Many bodies [simulation]
 
 Each simulation here is checked against a referee that computes the known physics directly.
