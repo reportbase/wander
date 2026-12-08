@@ -7755,6 +7755,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1589** (8 Dec 2026; Tom: "Update the demos with discrete things read"): R1587 on the pages: a note on `write.html`
+  ("Discrete things read; continuous reads write": the walker discrete, its read continuous, the stride the discrete
+  write the read leaves), a clause on `two-points.html` beside the read–write cycle's way of holding the whole, and the
+  `write.html` card in `demos.html`. Visible wording only.
 - **R1588** (8 Dec 2026; Tom: "Update the essays with discrete things read"): R1587 in the essays: essay 1 §1 a
   sentence after "no read can tell the two apart" (the two interlock and change places at every step); essay 26 §3 a
   paragraph after Tom's two sentences (the child discrete too, its read continuous, what it leaves discrete; the
