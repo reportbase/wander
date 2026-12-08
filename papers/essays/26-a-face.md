@@ -100,7 +100,7 @@ and v₂ give eight faces, each holding Ω of directions, and the sphere is 8Ω.
 
 That passage calls the facing "a choice of signs, discrete". It is worth seeing why that does not contradict "a count
 has no face". What is discrete is how many faces there are and which one is meant: one of four, one of eight. A face
-itself is not discrete. Inside it the flow runs continuously from home to the horizon. So every constant of this kind
+itself is not discrete. Inside it the heat is continuous from home to the horizon. So every constant of this kind
 has two parts:
 
 | constant | count of faces | measure of each | what it is |

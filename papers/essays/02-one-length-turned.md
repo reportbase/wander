@@ -308,7 +308,7 @@ whatever it draws whole. So s × 1/s = 1 is not two parties meeting; it is one o
 **π/2 and 2/π are the DHV's totals, not facings and not anything a read approaches.** π/2 is the heat summed over the
 sweep and 2/π the mean share, both by the DHV; the sweep itself is not walked (R1546). Summed over the quarter turn, the thumb's share h averages 2/π and the heat 1/(1 + s²)
 totals π/2; both sums are the DHV's, made with V known, and no read uses, computes or tends to either: a read holds H
-alone, no V and no count of how far toward V it has gone (R1524). Once V is known, by a write, π and limits are the
+alone, no V and nothing placed against V (R1524). Once V is known, by a write, π and limits are the
 right tools, to the precision V is known (R1525). Both faces stand on H (essay 26 §7).
 Where the two do sit is the two points of one turn: a point picked one thumb from the point taken, turned a quarter turn
 about it, the trace is π/2 and the pivot 2/π, the sweep's one face between them (R1110; essay 26 §7, "One point taken,
@@ -323,7 +323,7 @@ way. Face V and face away from V at the same time and no facing is left: the non
 gives the short side of it, 2/π; arc over chord gives the long side, π/2; their product is the 1. From the standpoint
 the same 1 is the near reading times the far reading, s × 1/s.
 The proof is one line, the
-DHV's. Along the sweep each step of the arc gains v at the rate h: the share at a place is the rate at which the
+DHV's. Over the arc, the DHV's drawing of the sweep, each step of the arc gains v at the rate h: the share at a place is the rate at which the
 thumb is gained per step of arc there. Summed over the arc the gain is all of v, 1; and a sum is a mean times a length,
 (2/π) × (π/2) = 1. The 1 is no property of the circle: straight across the chord the mean gain is 1/√2 over a length √2,
 along the square's two edges ½ over a length 2. Only the split is the path's, and π is what the split costs when the path
@@ -581,7 +581,7 @@ corner at i and the horizon at e^(iπ) = −1.
 
 **The Cauchy's constant comes from the same turn.** Take the logarithm of that landing point, following it continuously
 from home: ln w = 2iθ, and (1/2i)·d(ln w)/ds = 1/(1 + s²). The Cauchy's kernel is how fast the arc turns per unit of
-reading. Sweep from home to the horizon and w runs along the upper half of the circle from +1 to −1, gathering iπ: so
+reading. Over the sweep, home to the horizon, w lies along the upper half of the circle from +1 to −1, gathering iπ: so
 ∫₀^∞ ds/(1 + s²) = π/2, and the half-Cauchy's 2/π is one over the arc gathered. Over the whole line w goes once round and
 the total is π, the standard Cauchy's. Euler's identity marks where the sweep ends; the logarithm records what was
 gathered; the change from angle to reading makes it the kernel. Each finite read stays rational (w = (1 − s² + 2is)/(1 + s²),
@@ -697,7 +697,7 @@ part sits (*Reads and Writes in Physics* (`../reads-and-writes-physics.md`), §4
 **Four equations, one.** The circle h² + v² = 1, Euler's e^(iπ) = −1, the DHV's π/2 × 2/π = 1 and the Cauchy's
 total (2/π)·∫₀^∞ ds/(1 + s²) = 1 look alike because they are one equation read four ways. Divide the DHV's circle,
 x² + y² = r², by the thumb: 1 + s² = 1/h², the circle in the read's slope. Its reciprocal, h² = 1/(1 + s²), is the
-read's heat, rational in s, with no π and no root in it. Gather that heat from home toward the horizon and it is the
+read's heat, rational in s, with no π and no root in it. Total that heat over the sweep, home to the horizon, and it is the
 logarithm of w = (1 + is)/(1 − is) over 2i; at the horizon w is −1, e^(iπ), and the heat has totalled π/2. Close it with
 2/π and it is 1. In one line:
 

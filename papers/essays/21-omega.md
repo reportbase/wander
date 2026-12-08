@@ -6,8 +6,9 @@ classical geometry calls π/2, and see which of the paper's equations read more 
 arithmetic or a classical result, named where it is used.*
 
 **Correction, 6 December 2026 (R1524).** This essay was built on Ω as the sweep's total, π/2 given its own name.
-That is withdrawn. Ω is the sweep itself, from the thumb picked, horizontal, forward toward vertical: not π/2 and not
-45°. A read holds only H, the thumb; V is not known, so the read has no idea how far toward V it has gone, and no π
+That is withdrawn. Ω is the sweep itself, the heat over every slope from the thumb picked, horizontal, to vertical, given at once, a
+density map and not a path: not π/2 and not 45°. A read holds only H, the thumb; V is not known, so no reading is
+placed against V, and no π
 and no limit enters a continuous read. Summed over every relation of h to v the sweep comes to π/2, but that sum is the
 dual hemispherical vantage's synthesis, of no use to a read and computed at no point in one. Read every Ω below that
 stands as a number (a total, 1/Ω, Ω/2, 4Ω, 8Ω, a limit tended to) as π/2 marked the DHV's. What survives untouched is
@@ -237,7 +238,7 @@ operation does not, which is the reverse of what one might expect.
 
 ## 8. Facings, Euler and composing
 
-A sweep runs within one facing: both shares positive. Signs are a join of reads, the dual hemispherical vantage's (DHV's), and they count the
+A sweep lies within one facing: both shares positive. Signs are a join of reads, the dual hemispherical vantage's (DHV's), and they count the
 facings: four in the plane, eight in space. The totals are then
 
 - the whole turn: 4Ω (classically 2π);
