@@ -130,6 +130,10 @@ single vantage that holds no total still has the thumb's faceless 1 when the fac
 is not the fundamental theorem, which inverts operations, not numbers; the 1 is the thumb's, the heat at home being 1,
 R1593.)
 
+(*8 December, R1597.* A potential is Ω's kind of thing: a total from the far end, fixed only up to a constant, and it
+needs the vertical. Its gradient is a rate, and a single vantage has rates exactly; physics measures the gradient, a
+force or a field, and keeps the potential as bookkeeping.)
+
 Sweep from all-along to all-up by any path. The up share starts at 0 and ends at 1. Call the path's length, in thumbs,
 its Ω. Then the mean rate at which the up share fills, per unit of path, is 1/Ω, because a rate averaged over a length
 gives the rise, and the rise is 1. Three paths:

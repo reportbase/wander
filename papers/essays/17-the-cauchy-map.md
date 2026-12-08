@@ -243,6 +243,12 @@ with width 1 to one centred at −1 with width 2. A plain shift, s ↦ s + c, is
 moves only the centre, and on a line one thumb off it is the standpoint moved along the line, not turned: a new pivot,
 parallax. So the map slides when the standpoint moves, as above, and stays put when it turns.
 
+**Following a gradient.** A gradient is a rate a single vantage has exactly (Tom, R1597: "The first thing that comes to mind under this new framing is gradients."). The stage's
+gradient is every standpoint's, the same map's slope; what tells one standpoint's map from another's is the paint's
+gradient, and paint spread evenly has none. To find a source by its gradient is to step toward it, and a step is the
+second motion above: the standpoint moved, parallax, a write. So finding is a reading, a step, a reading; the turn
+alone, which leaves the map where it is, finds nothing.
+
 Special relativity does this to the sky. An observer moving at speed sees every star's direction crowd forward,
 aberration, a Möbius map of the directions; no law on the sky stays unchanged by a boost, and a sky even in its own frame becomes the spherical Cauchy, its heat
 proportional to D², D the Doppler factor (Kato and McCullagh 2020). The familiar D⁴ brightening ahead is that D² of heat,
