@@ -237,7 +237,7 @@ Each carries in an amount, and so gives an amount; a baseline left in its own le
 reading harder.
 
 A bridge is also where π becomes appropriate (*Reads and Writes*, R1524–R1525). A read holds the thumb H alone, no V
-and no count of how far toward V it has swept, so no π and no limit enters it: π/2, the sum of every h-to-v relation,
+and nothing placed against V (the sweep a density map, not a path, R1584), so no π and no limit enters it: π/2, the sum of every h-to-v relation,
 is the DHV's, used and computed nowhere in a read. Once a bridge makes V known, the circle closes on a size and the
 DHV's mathematics (π, e, limits, totals) is the right tool, the reads' account once V is written in. It is exact only
 for the exact V, itself a limit: a real bridge knows V to a tolerance (a measured speed, a baseline to its last digit,

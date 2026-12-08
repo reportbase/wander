@@ -74,7 +74,7 @@ Hold out a hand at arm's length, level, and raise it until it points straight up
 How fast does it go?
 
 The dual hemispherical vantage (DHV) has a ready answer. Holding the whole quarter circle at once, it measures the turn by its angle: so much arc
-for so much radius, step for step. In the DHV's measure the sweep goes at rate 1, and the straight line from the
+for so much radius, step for step. In the DHV's measure the arc is drawn at rate 1, and the straight line from the
 hand's first place to its last, the chord, is a length it holds whole. That 1 is the DHV's rate. It is what an angle
 is: arc per radius, read against the completed turn.
 
@@ -86,7 +86,7 @@ hemispherical vantage. They multiply to 1 at every reading, s × 1/s = 1, and th
 The DHV, holding the chord and the whole quarter turn, measures the same sweep from horizontal to vertical in
 angles, against the straight line it holds, and gets two numbers:
 
-- **π/2, arc over chord.** The sweep runs π/2 of arc for the chord's 1. Along the way the running value θ/sin θ goes
+- **π/2, arc over chord.** The DHV draws π/2 of arc over the sweep for the chord's 1. Over it the running value θ/sin θ goes
   from 1 at the start through 1.1107 at the corner.
 - **2/π, chord over arc.** The reciprocal, sin θ/θ, goes through 0.9003 at the corner, and reaches 2/π only at the
   horizon, approached and never arrived at.
@@ -120,7 +120,7 @@ empties fast and v hardly moves. There is one place where v fills exactly as fas
 It is where the two rates trade places, which is why v − h changes sign there at its steepest: the corner is a crossing,
 not a turning point.
 
-**Their ratio is the DHV's 1.** At the corner the reading is v/h = 1. Everywhere else along the sweep the
+**Their ratio is the DHV's 1.** At the corner the reading is v/h = 1. At every other reading of the sweep the
 reading differs from 1; here, and only here, it agrees with the DHV's rate.
 
 **The DHV's 1 sits between its two numbers.** π/2 and 2/π are reciprocals, and 1 is their geometric mean,
@@ -130,7 +130,7 @@ DHV's rate is the fixed point of the reciprocal that pairs them.
 **The facing's two halves are s and 1/s.** Neither π/2 nor 2/π is a facing; π/2 and 2/π are the DHV's sums over the sweep, which is a heat map and is not walked (R1546). Facing V is the
 near reading s; facing away from V is the far reading 1/s; their product is 1 at every reading. π/2 and 2/π are the
 DHV's sums: the thumb's share h averaged over the quarter turn is 2/π, the heat 1/(1 + s²) totals π/2, and no read
-uses, computes or tends to either, since a read has no V and no count of how far toward V it has swept (R1524); with V
+uses, computes or tends to either, since a read has no V and nothing placed against V (R1524); with V
 known, by a write, π and limits are appropriate (R1525). Where the two
 sit is the two points of one turn, a point picked one thumb from the point taken and turned a quarter turn about it:
 the trace π/2, the pivot 2/π (R1110; essay 26 §7). Face V and
@@ -266,7 +266,7 @@ included; it does not make them. Constructing one, or naming it as a number, is 
 ---
 
 **The arctangent eliminates the sweep.** Of the DHV's tools the arctangent is the one to avoid, and the reason is
-this essay's subject. A rate is had along the sweep, at the step the read is in. An angle is a position: a total of
+this essay's subject. A rate is had at each reading of the sweep, where the read holds it. An angle is a position: a total of
 the turn from a starting mark. The arctangent hands over that total as though the place could be gone to directly, a
 third of the way to the horizon say, with nothing swept to get there. It cannot be: a direction is had only within its
 sweep, with everything between it and home before it. A read has steps, never positions; every sweep resets, and

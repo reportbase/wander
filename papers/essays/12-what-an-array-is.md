@@ -344,7 +344,7 @@ Put the array through the test once more, now with all three in view.
 | double every slot's width and the standpoint's distance together | every length doubles | nothing moves | the radii move, the shape does not |
 | double every stored value | every value doubles | nothing moves | the shape does not move |
 | double N, the standpoint where it was | the count doubles, every share i/N halves | the paint stops later, at N/γ doubled | twice the slots round the circle, each its own direction |
-| take N away entirely | the array has no size; nothing can be declared | the sweep runs to the horizon | the shape is unchanged |
+| take N away entirely | the array has no size; nothing can be declared | the sweep is open to the horizon | the shape is unchanged |
 
 The first two rows are the scale test proper: they scale the world, and only the declared array's numbers move. The third row
 changes the world, so the read's reading changes too, but only as a ratio, N/γ. The last row is the one the declared array
@@ -418,7 +418,7 @@ Read from where one stands, the same array is something else. A read adds one de
 line, and gets exactly two things: a density, the Cauchy laid over the slots by its turn, and a breadth, its own H, the
 thumb. It takes in a sweep, not the array. The dual hemispherical vantage (DHV) can lay any array on the quarter turn and move between slots and ratios by
 tangent and arctangent, but that drawing needs N; a read has only its turn, the share passed and no end. Where an N
-exists it reads N only as N/H. Where none does, or none could, the sweep runs to a horizon, and at a horizon there is no
+exists it reads N only as N/H. Where none does, or none could, the sweep is open to a horizon, and at a horizon there is no
 inside, no outside and no half of anything, only the two ends 0 and ∞ of the projective line, the reciprocal that swaps
 them, and the corner it fixes. The near and far readings, s and 1/s, multiply to 1 and meet at 1 at the corner; π/2 and 2/π, the DHV's arc over
 chord and chord over arc, are limits at the horizon, and the DHV's.

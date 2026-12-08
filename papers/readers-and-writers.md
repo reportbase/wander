@@ -32,9 +32,9 @@ from this paper, this paper stands.
 needs one, and it is then simplified as far as that point allows: a thing with a place and one amount, at one moment,
 with whatever else it has in the world left out. Each such passage names what it left out. **Reading.**
 
-**Ω is the sweep, not a number.** (R1524.) Ω names the sweep itself: from the thumb picked, horizontal, forward
-toward vertical. It is not π/2 and not 45°. Only H, the thumb, is held; V is not known, so a read has no idea how far
-toward V it has gone, and nothing in it is counted against a whole. No π and no limit enters a continuous read. Summed
+**Ω is the sweep, not a number.** (R1524.) Ω names the sweep itself: the heat over every slope from the thumb picked,
+horizontal, to vertical, all given at once, a density map, not a path (R1584). It is not π/2 and not 45°. Only H, the
+thumb, is held; V is not known, so no reading is placed against V, and nothing in a read is counted against a whole. No π and no limit enters a continuous read. Summed
 over every relation of h to v, weighed by the turn's heat, the sweep happens to come to π/2; that sum is the dual
 hemispherical vantage's synthesis, of no use to a read and computed at no point in one. So the read's own forms carry no
 constant: the slope s, the heat 1/(1 + s²) before any normalizing, composition s ⊕ a, and the corner as the fixed point
@@ -471,8 +471,8 @@ and returns (steps 2–4). No circle is drawn, no angle is used, and no V or uni
   thumb at once, from one standpoint, *home*, at one moment, given whole (§3). A relation among the directions
   of one read, the separation of two of them, is of the read. The heat is the read's own measure on its directions,
   given with them and part of the read, not a further kind (§3). The paint met along a direction accompanies the read
-  and is no part of it (§4). One read holds no distance. Its sweep runs from h to v on the thumb H alone, with no V in
-  it, and stops at its horizon: a read closes nothing. Each read is orthogonal to every other, in the plain sense of
+  and is no part of it (§4). One read holds no distance. Its sweep is the heat over every relation of h to v on the thumb H
+  alone, with no V in it, open at its horizon: a read closes nothing. Each read is orthogonal to every other, in the plain sense of
   independent: it stands by itself and shares nothing with them. No inner product is meant, and two reads can still
   be related from outside, by an extent, an order or a map (D7). Three words are kept apart. A *reading* is one direction's slope. A *read* is the whole of them from one
   standpoint at one moment. *Reading*, the act, is anything continuous and unmoved by scaling had with nothing kept.
@@ -1147,12 +1147,12 @@ the directions of one read; positions, closures and totals are not done more sim
 ("Steps, never positions", next). And nothing here says the classical statement carries anything it should not: the
 DHV's form holds the join completed, which the read's form does not have.
 
-**Steps, never positions.** A sweep goes one way, from home toward the horizon, and where it stops is the next
-sweep's home: every sweep resets. A tenth of a sweep, then a fifth of a fresh one, then three tenths of another, is
-three steps, each from its own start. Nothing in any of them says how far the three have come together. A position,
+**Steps, never positions.** A read is one map, home to the horizon in one frame; nothing in it goes from one to the
+other (R1546, R1584). The next read is taken from its own thumb, its own home: every read starts afresh. A turn of a
+tenth between two reads, then a fifth, then three tenths, is three steps, each from its own start. Nothing in any of them says how far the three have come together. A position,
 "three fifths of the way round", is a total of steps from a starting mark that was kept, and a read keeps no mark.
-Going back is open: the observer faces the other way and sweeps, and that too is a forward sweep, in the
-opposite facing. What it cannot do by reading alone is go back exactly to where it was. For that the steps must
+Going back is open: the observer faces the other way and takes a read there, and that too starts from its own
+home, in the opposite facing. What it cannot do by reading alone is go back exactly to where it was. For that the steps must
 have been kept and totalled, or a mark left at the start: a write, with a count laid over it (D7). Without it the observer goes back
 some way and has no means of telling when it has arrived. This is why an angle, the turn's whole measure and
 the arctangent sit together on the DHV's side: each is a position, a total from a kept mark, where a read
@@ -3360,7 +3360,7 @@ What the turn gives is the stage, the same for every world (R1107); the paint th
 is the paper's reading.
 
 **The thumb, as a mean share times a length, and whole.** Said most simply: the true size is 1, the thumb in thumbs.
-The mean share over the turn, 1/Ω, times the arc's length, Ω, gives back the 1. The proof is one line, in the DHV's terms. Along the sweep, from all of h to all of v, each step dℓ of the arc
+The mean share over the turn, 1/Ω, times the arc's length, Ω, gives back the 1. The proof is one line, in the DHV's terms. Over the arc, the DHV's drawing of the sweep, from all of h to all of v, each element dℓ of the arc
 gains v at the rate dv/dℓ = h: the thumb's share h at a place is the rate at which the thumb is gained per step of arc
 there. Summed over the arc the gain is all of v,
 

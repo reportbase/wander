@@ -7755,6 +7755,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1584** (8 Dec 2026; Tom: "The sweep implies a walk, start at home and walk to the horizon.   It is not a walk, it is
+  a density map defined by the cauchy distribution."; then, asked whether to rename it, "Keep word, fix phrasing"):
+  **the sweep is the Cauchy's density map over the slopes, home to the horizon given at once; no wording may make it a
+  path.** Restates R1546 and R1540 for the word itself. The word stays; phrasings that set it moving are reworded:
+  "forward toward vertical" and "how far toward V it has gone (swept)" (now "no reading placed against V") in *Reads and
+  Writes*' Ω paragraph, the physics paper's §1.3, essays 2, 14 and 21 and `two-points.html`; "runs", "goes" and "along
+  the sweep" in *Reads and Writes* (§1's "the cluster", "Steps, never positions", the thumb as a mean share) and essays 1,
+  2, 12, 14, 21, 26; the DHV's integrals now "over the arc, the DHV's drawing of the sweep". "Steps, never positions"
+  keeps its point (a read keeps no mark), told as reads each from its own home, not a sweep that goes and resets. A walk
+  to a mountain, a real walk, is left. **For new writing: the sweep is a density map; never say it runs, goes, reaches or
+  is gone along, or that a read has gone some way toward V.**
 - **R1583** (8 Dec 2026; Tom: "Update the physics paper with the declarations"): R1577–R1580 in *Reads and Writes in
   Physics*: the head note (the DHV, which declares V = H; a "Since R1583" sentence), §1.3 a paragraph after the bridges
   (each vantage stands on a declaration, the DHV's V = H and the read's median; neither clean; a bridge replaces a

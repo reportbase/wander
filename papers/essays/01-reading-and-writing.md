@@ -695,12 +695,12 @@ keeps nothing. So physics enters with the first write, the first thing with a si
 geometry: the geometry is complete without it, and physics, when it comes, assigns amounts and moves no read. (The
 sorting is a reading, the series' own.)
 
-**Steps, never positions.** One more thing separates the two acts, and it is the plainest. A sweep goes one way, from
-home toward the horizon, and where it stops is the next sweep's home: every sweep resets. A tenth of a sweep, then a
-fifth of a fresh one, then three tenths of another, is three steps, each from its own start, and nothing in any of them
+**Steps, never positions.** One more thing separates the two acts, and it is the plainest. A read is one map, home to
+the horizon in one frame, and nothing in it goes from one to the other. The next read is taken from its own thumb, its
+own home: every read starts afresh. A turn of a tenth between two reads, then a fifth, then three tenths, is three steps, each from its own start, and nothing in any of them
 says how far the three have come together. A position, "three fifths of the way round", is a total of steps from a
-starting mark that was kept, and a read keeps no mark. The observer can go back: it faces the other way and sweeps, and
-that too is a forward sweep. What it cannot do by reading alone is go back exactly to where it was; for that the steps
+starting mark that was kept, and a read keeps no mark. The observer can go back: it faces the other way and takes a read
+there, and that too starts from its own home. What it cannot do by reading alone is go back exactly to where it was; for that the steps
 must have been kept, or a mark left at the start, and either is kept in things, which are writes. So there is no
 circle anywhere in reading. A circle is one fixed dial
 on which every sweep has its place; a read has a sweep, a reset and another sweep, and the dial appears only when

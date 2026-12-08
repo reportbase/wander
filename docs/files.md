@@ -372,6 +372,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `levels.html` and three `demos.html` cards; visible wording only.
   R1583 (Tom: "Update the physics paper with the declarations"): R1577–R1580 in *Reads and Writes in Physics*' head
   note, §1.3 (a bridge replaces a declaration with an amount) and §2 "The read"; no physics changed.
+  R1584 (Tom: "The sweep implies a walk ... It is not a walk, it is a density map defined by the cauchy distribution.";
+  "Keep word, fix phrasing"): **the sweep is a density map, never a path.** The word kept; walk-like phrasings reworded in
+  *Reads and Writes* (the Ω paragraph, §1, "Steps, never positions", the thumb as a mean share), the physics paper §1.3,
+  essays 1, 2, 12, 14, 21, 26 and `two-points.html`.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any
