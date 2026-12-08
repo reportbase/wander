@@ -186,8 +186,8 @@ series': the derivative and the integral placed at the two points, the pivot's 1
 reading; no new run.
 
 Underneath the picture there is less still: one point taken, and one picked from it (R1157); turned about the first,
-the two are the pivot, 1/Ω, and the sweep, Ω, centred on the pick (R1130, R1131). The derivative at one, the integral at the
-other, and the fundamental theorem between are consequences of that one pick and its turn.
+the two are the pivot, pointing, and the pick, the sweep's centre (R1130, R1131). The derivative at one, the integral at the
+other (1/Ω the scaled law's height at home, Ω the heat summed to the vertical, both had only once the vertical is known, R1591), and the fundamental theorem between are consequences of that one pick and its turn.
 
 ## 9. The sorting gathered
 

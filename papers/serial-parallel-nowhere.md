@@ -7764,7 +7764,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   now reads "the sweep is the density map, Ω its total, had once the vertical is known"), R1110 (the pivot's 1/Ω is the
   law's height at home) and R913 (a total the read does not have); names the condition on R1113's split. Carried into
   *Reads and Writes* (a bold paragraph after "Picking a point picks a sweep", and the "sweep is Ω" lines). Exact
-  arithmetic; no data.
+  arithmetic; no data. Carried into the essays the same day ("Update the essays with Omega as total": 02, 14, 26, 28, 31,
+  35; 21 corrected and retitled "Omega: the sweep's total, had with the vertical").
 - **R1590** (8 Dec 2026; Tom: "Should we call the trace the sweep.   Seems like we are not so much picking a point as
   pickimg our sweep, centerrd at the selected point."; then, to Claude's reading (the pick the sweep's centre, the point
   never itself called the sweep), "Yes.  A sweep is a sweep of densities.  Observation fills that sweep off densities

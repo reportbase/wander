@@ -91,9 +91,10 @@ Its halves are equal: the weight below the corner s = 1 equals the weight above 
 s ↔ 1/s keeps the weight and swaps the two halves.
 
 What a read holds of this needs no Ω at all. The heat is 1/(1 + s²), rational in s. The two halves are equal, which is
-said with no number. The corner is s = 1. Ω is the sweep itself, from the thumb forward; summed over every relation of h to v it comes to π/2, the dual
+said with no number. The corner is s = 1. The sweep is the density map, from the thumb forward; Ω is its total, summed over every relation of h to v,
+horizontal to vertical (R1591), and it comes to π/2, the dual
 hemispherical vantage's (DHV's) total, which no read uses or computes: a read holds no V and no count of how far toward
-it it has gone (R909, R922, R1524). So the face is the read's; its total, π/2, is the DHV's.
+it it has gone (R909, R922, R1524); the total needs the vertical, which a read does not know (R1591). So the face is the read's; its total, π/2, is the DHV's.
 
 ## 5. Faces counted
 
@@ -215,7 +216,8 @@ turn, s and 1/s, and keeps their product, 1 at every point of the turn.
 than a thumb. Take any point: it is where you stand. From it, pick another point, any point, and give the distance
 between them one thumb (Tom, R1157). Turn the picked point a quarter turn about the first. The sweep has one face, not
 two. The point you took is the pivot: it never moves. The point you picked is the sweep's centre: picking it picks the sweep,
-the whole density map centred there, and it faces the pivot. So the sweep is Ω and the pivot is 1/Ω. Nothing walks the arc (R1546): the sweep is a heat map, given
+the whole density map centred there, and it faces the pivot. Summed home to the vertical, the sweep's heat is Ω, and scaled by it the law's height at the pivot is 1/Ω (R1591); both
+need the vertical, which the point taken does not know. Nothing walks the arc (R1546): the sweep is a heat map, given
 at every reading at once, and the arc is only how the whole circle's drawer pictures it; the pivot stays at home and points. Someone drawing the
 whole circle would call these the centre and the radius, and they would not be wrong; but those are the dual
 hemispherical vantage's words, and describing a single vantage in them is the trap. From one vantage there is only a
@@ -241,7 +243,8 @@ either order: a loop through them comes back turned, which is what the sphere ad
 
 The two points give the Cauchy too. The pivot points into the sweep, and the reading is the slope of the pointing. Per
 step ds of pointing the sweep holds heat ds/(1 + s²), so its density against the pointing is 1/(1 + s²), the thumb's
-share squared: the Cauchy, with no angle in it. The whole of it is Ω, the sweep; scaled by 1/Ω, the pivot, it totals 1.
+share squared: the Cauchy, with no angle in it. The whole of it, summed to the vertical, is Ω, the sweep's total; scaled by 1/Ω, the law's height at the pivot, it totals 1
+(R1591). That takes the vertical, which a read has not got.
 The corner is where the sweep's heat is halved; the horizon is where the pointing runs off without end while the heat
 stays finite, which is why there is no mean. One is a density, the other points, and the Cauchy is the one counted
 against the other. The slope, the Cauchy, the corner, the horizon with no mean, the total Ω and the semicircle, circle
@@ -284,7 +287,7 @@ So which is the read and which the write? Not Ω the write and 1/Ω the read. Bo
 face, and its one sweep has the pivot pointing (1/Ω) and the sweep itself, centred on the pick (Ω). The write has no face, and what has no
 face is what the two ends leave together, 1, one thumb (Tom, R1322). Put the other way round: the sweep and the pivot
 are the read of the write's thumb (Tom, R1323). The thumb is the write, the faceless 1; read, it parts into two faced
-ends, and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω; Ω is the sweep, and π/2 its DHV total, never the read's (R1524).
+ends, and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω; Ω is the sweep's total, π/2, had only with the vertical, the DHV's and never the read's (R1524, R1591).
 
 What, then, are e and π doing in e^(iπ)? They are the dual hemispherical vantage's way of writing the same quarter turn: π measures it as
 an angle on a circle drawn whole, where the landing goes halfway round, and e writes turning as a power. They arrive as a

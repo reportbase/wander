@@ -1,9 +1,20 @@
-# Omega: the sweep, not its total
+# Omega: the sweep's total, had with the vertical
 
 *The twenty-first of a series of essays on what can be known from where one stands. Draft, 12 November 2026. A thought
 experiment, kept beside* Reads and Writes *and changing nothing in it: write Ω for the total of one sweep, the number
 classical geometry calls π/2, and see which of the paper's equations read more plainly. Every number in it is plain
 arithmetic or a classical result, named where it is used.*
+
+**Correction, 8 December 2026 (R1591).** Tom: "Omega and 1/Omega emerges from the integration and derivative of that
+sweep.   The sun of relation space between vertical and horizontal.   But the shv does not know the vertical." So Ω
+is the sweep's total after all, but a total had only with the vertical: the sweep is the density map, the heat
+1/(1 + s²) given at once; summed from home (s = 0, all horizontal) to the horizon (s → ∞, all vertical) it comes to
+Ω, π/2 as a number, the whole relation space between horizontal and vertical; and scaled by that total, the law's
+slope at home is 1/Ω. The integral needs the far end and the scaling needs the integral, and the single
+hemispherical vantage (SHV) has no V, so it holds neither number, only the heat map and its thumb. The essay's first
+reading, Ω the total, stands with that condition named; the note of 6 December below stands where it gives the total
+to the DHV and keeps it from the read, and where it says "Ω is the sweep itself", read "the sweep is the density map,
+Ω its total". The title changed with this note; it was "Omega: the sweep, not its total".
 
 **Correction, 6 December 2026 (R1524).** This essay was built on Ω as the sweep's total, π/2 given its own name.
 That is withdrawn. Ω is the sweep itself, the heat over every slope from the thumb picked, horizontal, to vertical, given at once, a

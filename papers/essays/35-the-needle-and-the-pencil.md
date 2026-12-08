@@ -57,7 +57,7 @@ which no count reaches and no read computes (R807, R1524), where a write is disc
 What has no face is what the two ends leave together: s × (1/s) = 1, Ω × 1/Ω = 1, both facings at once, no facing, the
 discrete value of one thumb (R1033, R1042). **That faceless 1 is the write.** In Tom's words (R1323): *the trace and the
 pivot are the read of the write's thumb.* The spread of the compass, set and kept, is the write. Read, it parts into a
-needle and a pencil, and their product hands back the spread it read. The thumb is never Ω; Ω is the sweep, and π/2 its DHV total, never the read's (R1524).
+needle and a pencil, and their product hands back the spread it read. The thumb is never Ω; Ω is the sweep's total, π/2, had only with the vertical, the DHV's and never the read's (R1524, R1591).
 
 ## 3. Same spread, a new arc
 
