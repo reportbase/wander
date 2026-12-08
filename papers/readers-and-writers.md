@@ -119,6 +119,14 @@ the sweep's heat summed the integral) with its condition named. Where this paper
 (R1524, R1590) it means: the sweep is the density map, Ω its total, had once the vertical is known; R913's "never
 call Ω a total" means a total the read does not have.
 
+**The identities hold whatever the total.** (R1592; Tom: "Think about it,  the sum of V to H relation space is  a total, shv does do consider totals, yet it uses the identities to cancel out the facing from the true discrete value of the thumb."; then, of the wording that keeps R1322, "Yes, record the
+first one".) The sum of the H-to-V relation space is a total, and a read holds no total. It needs none: the identities
+hold whatever the total is. Facing V reads s and facing away reads 1/s, and s × 1/s = 1 for every s; Ω × 1/Ω = 1 for
+any finite Ω, and the heat alone, falling off as 1/s², makes its sum finite, without its value or the vertical. In both
+the facing cancels and what is left is 1, the thumb with no facing, the true discrete value, the write (R1322, R1323).
+So a read has the thumb exactly without the total; the scaled law totals 1 for the same reason, (1/Ω)·Ω = 1 whatever Ω
+is. The total is the DHV's number (R1591); the cancellation is any single vantage's. Nothing performs it (R1322).
+
 **When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: H alone,
 the slope, the heat, composition and the corner, no π, no limit, no total. Once V becomes known the circle closes on a
 size, the whole has a sum, and the DHV's mathematics (π, e, limits, the totals Ω and 1/Ω stand for) is the right tool:
