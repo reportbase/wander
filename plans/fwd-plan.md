@@ -106,3 +106,24 @@ fault of the plan, not of the data; nothing was substituted in this run.
 
 The same script, predictions F1 to F6 unchanged, on one start in O3b chosen now by the same rule: **1258000000**. Not
 fetched or opened before this line was committed.
+
+### Run 2 (8 December; `python3 runs/fwd/fwd2.py`, output `runs/fwd/run2.txt`): every prediction holds
+
+**Segment 1258000000.** sha256: H1 `1de4aa92ace306652da8c9d2143f37fd0a8142df9a37e5722705858b09ebbe45`, L1
+`80c78cc647010480fea23b078f68b8b9cad945f477f783dfa481200c6fe435dc`. 2,080,768 samples, 1,040,384 pairs.
+
+| arm | quartiles | off its own | off the other two | median | height c₀ | c₁/c₀ | c₂/c₀ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| \|r\| | 0.41186, 2.41731 | 0.57%, 0.13% (turn) | sum 24%, 19%; line 18%, 21% | 0.99833 | 0.31638 | +0.0019 ± 0.0035 | −0.466 ± 0.009 |
+| P | 0.33212, 3.05012 | 0.36%, 1.67% (sum share) | turn 20%, 26%; line 34%, 53% | 1.00426 | 0.24718 | +0.0020 ± 0.0058 | −0.236 ± 0.016 |
+
+F1 to F6 not killed.
+
+**Where FWD stands.** On two segments of measured strain, not opened before the predictions, one instrument carries two
+fair weights at once, each where the kind of reading puts it: the direction of two amounts the turn's, the ratio of two
+totals (each two squares) the sum share's. Both have their median at the corner, both are flat there per ln s, and
+their quartiles, curvature and height per ln s tell them apart by margins of 17% to 50% against errors under 2%. The
+largest departures (the curvature −0.466 against −½, 7%, in run 2; P's upper quartile 1.7% high) lie inside the
+tolerances and in the direction LGO run 3's non-uniform angle allows. A normal-noise analysis predicts the same numbers;
+what is checked is that on these data the weight on the sweep follows the kind of reading. SPN §14 item 3 stays a
+choice in the geometry; on data the choice is made by what is read.
