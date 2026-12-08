@@ -448,6 +448,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   pose only, no new drawing (R958). Probed: the step lands at s = 0.57735, no page errors.
   The physics test offered next was found already run: FCL runs 13 and 14 read a depth from a measured gradient (11 from the pull)
   (`plans/fcl-plan.md`); the physics paper's §1.3 paragraph now points to them rather than starting a second test.
+  CLAUDE.md's standing rules grouped (8 Dec 2026, Tom: "1 2 3", the third, to Claude's offer to merge overlaps without
+  dropping a point): 85 lines became 60 under eight headings (the sweep, the read and Ω; the two vantages; the stage and
+  the paint; gravity; writes, counts and amounts; wording; where things go; the engine and crowds), duplicates of one
+  ruling joined (R1173, R1184, R1234, R1346 each had two lines) and near-repeats merged (R1546 with R1584, R1540 with
+  R1541, R1578 with R1580, R793 with R1577, R896 with R1175, R1176 and R1421); every R tag of the old list is in the new
+  one (checked by script). A new rule goes at the top of its group.
   R1594 (Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is in two files.** §6 to §12 moved word for word to
   `papers/reads-and-writes-part-2.md` (1,864 lines); `papers/readers-and-writers.md` keeps the opening rulings, Start
   here, the central hypothesis, the abstract, §0 to §5 and the closing sections (sources, code and data, references),
