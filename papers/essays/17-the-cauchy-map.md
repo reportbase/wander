@@ -233,6 +233,16 @@ in, is a real Möbius map of the reading, and the Cauchy is carried into another
 standpoint, its width the new height, together the point m + iγ (McCullagh 1996). The map does not break; it slides and
 stretches, and the new map is again a map of where some standpoint is looking.
 
+**Two rotations.** A turn is not one motion for both vantages (Tom, R1595: "Seems to me dhv and shv have different definitions of rotation.  In shv, rotation is shifting off the density map."). For the dual hemispherical vantage a
+rotation adds an angle, θ ↦ θ + a, a shift of the even measure along itself, and it needs V declared equal to H. For a
+single vantage there is no angle: a turn is tangent addition, s ↦ (s + a)/(1 − s·a), a real Möbius map, and it leaves
+the even map where it is. The map centred at home with width one thumb is the point i, and (i + a)/(1 − i·a) = i for
+every a: a turn does not show on the stage, and what it moves is the paint across the map. A pick's sweep away from
+home is carried as its point, centre and width together: a turn of a = 1 takes 1 + i to −1 + 2i, the map centred at 1
+with width 1 to one centred at −1 with width 2. A plain shift, s ↦ s + c, is the other motion. It keeps the width and
+moves only the centre, and on a line one thumb off it is the standpoint moved along the line, not turned: a new pivot,
+parallax. So the map slides when the standpoint moves, as above, and stays put when it turns.
+
 Special relativity does this to the sky. An observer moving at speed sees every star's direction crowd forward,
 aberration, a Möbius map of the directions; no law on the sky stays unchanged by a boost, and a sky even in its own frame becomes the spherical Cauchy, its heat
 proportional to D², D the Doppler factor (Kato and McCullagh 2020). The familiar D⁴ brightening ahead is that D² of heat,

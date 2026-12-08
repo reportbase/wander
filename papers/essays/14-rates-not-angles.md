@@ -218,6 +218,12 @@ A read never makes the crossing, and never needs to. What it does do is all on t
   *addition law*, and a read runs it on readings, never on angles. It needs no π.
 - **It orders and flips.** It tells which of two readings is nearer the horizon, and it reads 1/s for s.
 
+So the two vantages turn differently (R1595). The dual hemispherical vantage turns by adding an angle, θ + a, a shift
+along the even measure, which needs the angle and so V declared equal to H. A read turns by tangent addition on its
+readings, and its even heat map comes out of every such turn unmoved (the map at home, the point i, is carried to i):
+the turn moves the paint across the map, not the map. Sliding the map, s ↦ s + c, is not a turn at all but the pivot
+moved, parallax (essay 17 §6).
+
 *The Algebra of Discrete Observation*, a paper of this series' archive, put the pairing in four words: algebra kept,
 evaluation declined. A read runs the tangent's algebra; it never evaluates the tangent. π is not missing from the
 read's world. It is located, on the angle side, and a read does not go there. (That paper also gave its observer
