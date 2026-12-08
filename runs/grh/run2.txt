@@ -1,0 +1,25 @@
+prism check: plate 100 m gives 11.1918 mGal (2 pi G rho t = 11.1969)
+surface points 59303, flight points used 20743 on 48 lines
+model (2-200) at surface: mean 12.99 sd 30.52; at flight: mean 10.48 sd 21.60
+RTM at surface: mean -15.71 sd 29.05; at flight: mean 0.27 sd 21.35
+
+== stage 0 (run 1 again, this script): 20071 points compared; measured mean 10.66 sd 30.01
+N0 no continuation     mean diff   -5.20  RMS after mean  12.76 mGal  corr 0.9212
+Poisson at dz          mean diff   -5.27  RMS after mean   8.10 mGal  corr 0.9667
+Poisson at 0.5 dz      mean diff   -5.37  RMS after mean   9.17 mGal  corr 0.9523
+Poisson at 2 dz        mean diff   -5.06  RMS after mean   9.43 mGal  corr 0.9727
+Gaussian, same HWHM    mean diff   -5.44  RMS after mean  11.12 mGal  corr 0.9365
+
+== stage A (model 2-200): 20071 points compared; measured mean 10.66 sd 30.01
+N0 no continuation     mean diff   -5.27  RMS after mean  13.10 mGal  corr 0.9130
+Poisson at dz          mean diff   -5.31  RMS after mean   8.00 mGal  corr 0.9677
+Poisson at 0.5 dz      mean diff   -5.43  RMS after mean   9.36 mGal  corr 0.9501
+Poisson at 2 dz        mean diff   -5.06  RMS after mean   8.82 mGal  corr 0.9724
+Gaussian, same HWHM    mean diff   -5.53  RMS after mean  11.51 mGal  corr 0.9292
+
+== stage B (model 2-200 and RTM): 20071 points compared; measured mean 10.66 sd 30.01
+N0 no continuation     mean diff   +4.26  RMS after mean   6.15 mGal  corr 0.9890
+Poisson at dz          mean diff   +4.13  RMS after mean   4.58 mGal  corr 0.9944
+Poisson at 0.5 dz      mean diff   +4.17  RMS after mean   4.97 mGal  corr 0.9936
+Poisson at 2 dz        mean diff   +4.07  RMS after mean   4.87 mGal  corr 0.9918
+Gaussian, same HWHM    mean diff   +4.21  RMS after mean   5.66 mGal  corr 0.9914

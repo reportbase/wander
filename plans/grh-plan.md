@@ -139,3 +139,35 @@ Stages reported: **A**, the model alone (no RTM); **B**, the model and the RTM.
 - **U8.** On stage B the law still matters: no continuation of the residual (its nadir value, model and RTM restored at
   the flight) has an RMS ≥ 1.2 × Poisson's; the same-HWHM Gaussian and Poisson at 0.5 Δz and 2 Δz each do worse than
   Poisson at Δz. Killed if any of the four misses.
+
+### Run 2, results (8 December 2026)
+
+sha256: `Cnm_refB_v050317a_s2-2190zt_4` 318feb7f10f855fdb8dca31e06cff69791d1fc7be2211c1d478eb3cffbdcba05; `etopo.csv`
+(ERDDAP `etopo180`, 34–41° N, 111–101° W, 421 × 601 nodes) 55cf84b33083330e1f749431fc06ac9aff7458d80cc19d169d381af23dddbe0c.
+Script `runs/grh/grh2.py DATADIR`, output `runs/grh/run2.txt`. The prism check: a 100 m plate gives 11.1918 mGal
+against 2πGρt = 11.1969 (the first try gave −11.19, the formula's sign for z up; flipped before the run). The script
+first repeats run 1 (stage 0, the same numbers to the last digit). The model (2–200) at the surface: mean 12.99, sd
+30.52 mGal; at the flight 10.48, 21.60. The RTM at the surface: mean −15.71, sd 29.05; at the flight 0.27, 21.35.
+
+| stage | N0 | Poisson at Δz | at 0.5 Δz | at 2 Δz | Gaussian | Poisson's correlation |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 (run 1) | 12.76 | 8.10 | 9.17 | 9.43 | 11.12 | 0.9667 |
+| A (model) | 13.10 | 8.00 | 9.36 | 8.82 | 11.51 | 0.9677 |
+| B (model + RTM) | 6.15 | **4.58** | 4.97 | 4.87 | 5.66 | 0.9944 |
+
+(RMS after the mean, mGal; mean differences −5.3 in stages 0 and A, +4.1 in B, reported and not counted.)
+
+- **U5 KILLED**: correlation 0.9944 (≥ 0.98 holds), RMS 4.58 against the bound of 4.
+- **U6 not killed, barely**: the model alone takes run 1's 8.10 to 8.00. Above 100 km the surface data were already
+  carried well; the model adds little.
+- **U7 not killed**: the residual terrain takes 8.00 to 4.58. Run 1's miss was the terrain's pull: the surface points
+  stand on mountains whose own mass the plane law cannot carry, since its field is not harmonic between the points
+  and the flight.
+- **U8 not killed on all four**: on the residual the law still matters. No carrying 6.15 (ratio 1.34 ≥ 1.2), the
+  Gaussian 5.66, the law at 0.5 Δz 4.97 and at 2 Δz 4.87, each worse than Poisson at Δz.
+
+**What it says.** With the terrain's own pull taken out and put back, the surface pull carried up by the stage's law
+on a plane, at the measured difference of heights, matches the flight's to 4.6 mGal with correlation 0.994, nothing
+fitted; the published comparisons' 2–4 mGal are near but the 4 promised was not reached. In every stage the heights'
+own difference is the best scale and the heavy-tailed law beats the light-tailed one of the same width; what run 1
+lacked was not in the law but in what it was asked to carry.
