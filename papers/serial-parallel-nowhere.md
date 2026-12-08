@@ -7755,6 +7755,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1594** (8 Dec 2026; Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is split in two files**: §6 to §12 (across, the zero, in space,
+  which numbers belong to whom, the worked example, cases in data, the open questions) moved word for word to *Reads and
+  Writes, Part 2* (`papers/reads-and-writes-part-2.md`); Part 1 (`papers/readers-and-writers.md`) keeps the opening
+  rulings, Start here, the central hypothesis, the abstract, the definitions, §0 to §5 and the closing sections. Section
+  numbers are unchanged, so citations stand. No wording changed.
 - **R1593** (8 Dec 2026; Tom: "Isn't that what calculus is, the inverse of integration and derivatives"; then, to Claude's reading, "Yes, record it"): **calculus inverts operations, the
   identities invert numbers; both hold whatever passes through them**, so both give exact results without holding what
   cancels (R1592's root). Not the same inverse: Ω × 1/Ω = 1 is numbers reciprocal; 1/Ω is the derivative of the scaled

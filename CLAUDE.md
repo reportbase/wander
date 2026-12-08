@@ -137,6 +137,7 @@ Where two conflict, the later ruling stands.
 - The sweep is not walked: never say the sweep, the trace or Ω walks, travels or covers the arc; it is a heat map, the heat per unit of slope. Real walks (strides counted) are writes. (R1546)
 - A read is synchronous: one frame, the heat map its layout, paint landing in every slot at once; never a sequence or a lookup; synchronous in arrival, not in the world's events. (R1541)
 - The read is the heat map (the SHV is the heat density map over the whole sweep, unnormalized); never a value or a point on the sweep, which is what arctan conflates it into. (R1540)
+- *Reads and Writes* is two files: §0–§5 and the opening in `papers/readers-and-writers.md`, §6–§12 in `papers/reads-and-writes-part-2.md`; section numbers run on, so put a new account in the part holding its section. (R1594)
 - Physics goes in the physics paper; *Reads and Writes* keeps the series' own physics (the pool engine, the Tangent Bridge) and points to the rest. (R1531)
 - Do not stamp a result "classical" or "no new physics"; mark only what was checked, what is a reading, and what was searched for and not found. (R1530)
 - Say "the sphere held whole" for the DHV's, never "the sphere" bare. (R1511)
