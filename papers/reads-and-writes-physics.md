@@ -1724,7 +1724,7 @@ against −½, height 0.320 against 1/π. Made independent with the same margina
 5.8% from the turn's, eight and nineteen times the isotropic arm's departure; for independent normal parts the shuffle
 would change nothing. The prediction that e₁ itself is far from normal was killed (Kolmogorov distance 0.014 against a
 bound of 0.02), so the separation rests on the shuffle: on this pair the turn's weight goes with isotropy, and goes
-away when independence replaces it.
+away when independence replaces it. (Known beforehand, found by the search R1598 asks for: Arnold and Brockett 1992 show that any scale mixture of elliptically symmetric vectors has Cauchy component ratios, so this is a reproduction of their theorem on measured shapes.)
 The other four KiDS-450 patches (G12, G15, G23, GS; run 3, predictions unchanged and committed before the fetch) give
 the same on each: the angle uniform to 0.0009–0.0030, the quartiles of |s| within 0.6% of the turn's, curvature per
 ln s −0.50 to −0.53, and the shuffle 4.0–5.8% off, always toward the sum share's; e₁'s departure from normal again
@@ -1974,7 +1974,7 @@ it, what was checked, and what was killed.
 | test | the DHV's result, known beforehand | the SHV's route | checked on data | killed |
 | --- | --- | --- | --- | --- |
 | FWD (§9) | the ratio of two independent normals is Cauchy; of two χ²₂ totals, F(2, 2) | the even turn at a standpoint gives the turn's quartiles tan(π/8), tan(3π/8) and curvature −½ per ln s; a split of two totals gives the sum share's, 1/3, 3 and −¼ | LIGO, two segments: \|L1/H1\| quartiles within 0.6% of the turn's, curvature −0.486 and −0.466; P within 1.7% of the sum share's, −0.243 and −0.236 | none |
-| ISO (§9) | Maxwell's theorem: an isotropic pair with independent parts is normal, so the normal derivation covers that case | the turn needs only a pair even over the facings, normal or not | KiDS-450, five patches, about three million galaxies: quartiles within 0.6% of the turn's, curvature −0.50 to −0.53; the shuffle, keeping each part and making them independent, moves 4.0–5.8% toward the sum share | e₁ far from normal (it is within 0.014); SDSS's premise (its angles are not uniform) |
+| ISO (§9) | Maxwell's theorem: an isotropic pair with independent parts is normal; and any scale mixture of elliptically symmetric vectors has Cauchy component ratios (Arnold and Brockett 1992) | the turn needs only a pair even over the facings, normal or not | KiDS-450, five patches, about three million galaxies: quartiles within 0.6% of the turn's, curvature −0.50 to −0.53; the shuffle, keeping each part and making them independent, moves 4.0–5.8% toward the sum share | e₁ far from normal (it is within 0.014); SDSS's premise (its angles are not uniform) |
 | VGT (§12.2) | collisional broadening is Lorentzian and linear in pressure; the Voigt lays a Doppler Gaussian over it; Dicke narrowing | the stage is the one fair weight closed under adding scales, so independent fadings stack linearly in width | CO₂ (CRDS, five lines, three temperatures) and CO (FTS, six lines): Lorentzian widths linear through the origin (1.2%; 3.5% with a narrowing term); the Gaussian the thermal Doppler width to 0.4% at 0.2 mbar | the Doppler layer kept apart at 50–100 Torr; at 30 mbar of air with the layer held fixed |
 | GRH (§12.2) | upward continuation by Poisson's integral, a harmonic field's boundary value problem | the kernel Δz dA/(2π r³) is dΩ/2π: the even weight over the hemisphere of directions below the flight point, the stage laid on a plane at the heights' difference | NGS surface gravity to GRAV-D's flight (5.2–7.9 km): 8.1 mGal plain, 4.6 mGal with model and terrain removed and restored, correlation 0.994; Δz beats 0.5 Δz and 2 Δz, the Cauchy beats a Gaussian of the same half-width | the accuracy bounds, 6 and 4 mGal |
 
@@ -2043,6 +2043,9 @@ KAGRA and GEO. *Astrophysical Journal Supplement Series* 267, 29.
 
 Aharonov, Y., Albert, D. Z. and Vaidman, L. (1988). How the result of a measurement of a component of the spin of a
 spin-½ particle can turn out to be 100. *Physical Review Letters* 60, 1351.
+
+Arnold, B. C. and Brockett, P. L. (1992). On distributions whose component ratios are Cauchy. *The American
+Statistician* 46, 25–26.
 
 Andersen, T. and Sørensen, G. (1973). *Journal of Quantitative Spectroscopy and Radiative Transfer* 13, 369.
 
