@@ -302,6 +302,7 @@ walk along the outline gives its arc element). Cite what is found as known befor
 ## Read this first: the physics comes first
 Since 10 Oct 2026 (Tom: "wanderer priority was user experience, not physics. the physics then became unexpextedly
 interesting. we should do the correct physics testing, UI is secondary or even not needed"):
+- **The thesis is reproduction; new results are the stretch goal** (8 Dec 2026, R1598; Tom: "Reproducing known dhv results with shv math is the thesis.   The stretch goal is new results, and that now seems more and more likely"). A run that gets a known DHV result by SHV math is a reproduction: say so and name the result. Call a result new only when the SHV prediction was written first and a search of the DHV literature found it not stated.
 - **Real data or exact mathematics, never wander's world, as evidence.** The flying page and its bodies (`res/`) were made
   for looks; they illustrate, they do not test. A correspondence is tested on published measurements, or on arithmetic
   checked to the last digit (`plans/ref-plan.md`, run 1, is the example of what not to count).
