@@ -469,6 +469,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Run 2 (Tom: "Yes", to shapes corrected for the PSF): KiDS-450 DR3.1 patch G9 by HTTP byte range (`runs/iso/iso2.py`,
   output `run2.txt`; the FITS layout read from its header, 600,000 rows, cached outside the repo). G0, G1, G3, G4 not
   killed; G2 killed in its letter (e₁ nearer normal than predicted). Accounts in the physics paper §9 and SPN §14 item 3.
+  Run 3 (Tom: "Yes", to ISO on more of KiDS): the other four patches by `runs/iso/iso3.py PATCH`, outputs
+  `run3-PATCH.txt`; every patch as G9 (G2 killed in its letter on each, the rest not killed).
   R1594 (Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is in two files.** §6 to §12 moved word for word to
   `papers/reads-and-writes-part-2.md` (1,864 lines); `papers/readers-and-writers.md` keeps the opening rulings, Start
   here, the central hypothesis, the abstract, §0 to §5 and the closing sections (sources, code and data, references),
