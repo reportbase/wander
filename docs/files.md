@@ -552,6 +552,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   et al. (HOL run 2) stay the one experiment where the share holds as stated, at about 1%. The physics paper records it
   in §11, beside WVD, with pointers from §5, §8.5 and the header; Code and data gains PFL and BWL, and BNT's entry goes
   back beside Born's weight and the Bell test; Zhang et al. 2014 and Berger et al. 2013 are cited. No new rule.
+  8 Dec 2026 (Tom: "Yes", to reading the four December reproductions together): essay 33 §20, "Four measurements, one stage" (FWD, ISO, VGT, GRH told for a reader, with sources); the physics paper's §12.3, "Four reproductions, read together", a table of each test's DHV result, SHV route, check and kill (§1.5 points to it); CLAUDE.md's "Still open" line now says the reading makes the weight's choice on data (FWD, ISO). R1598.
   R1566 (7 Dec; Tom: "1 2 3", the third of Claude's offers: "A new title for essay 33."): essay 33 retitled *One stage,
   three plays: a look, a pull and a measurement* (was *One stage, two plays: a look and a pull*), since R1562 put a
   measurement on its stage; the file keeps its name, `33-one-stage-two-plays.md`, so links hold. Its header says so and

@@ -765,6 +765,50 @@ front. That is why it can show which way is down.
 
 ---
 
+## 20. Four measurements, one stage
+
+*Added 8 December 2026, after Tom: "Reproducing known dhv results with shv math is the thesis.   The stretch goal is new
+results" (R1598). Claude's account of four runs; the records are in the plans named and in* Reads and Writes in
+Physics *§9, §12.2 and §12.3.*
+
+If the Cauchy is a stage that hosts different physics, it should turn up in places that have nothing to do with each
+other, and it should do the same job each time. Four tests in one week looked for it on measured data, each with its
+prediction written down before the data were opened.
+
+**A direction from two detectors.** LIGO's two detectors each record a strain. Take one over the other and the ratio is
+a direction. The even turn from one standpoint says its quartiles sit at 0.414 and 2.414, with the median at 1, the
+corner. Two segments of data gave 0.414 and 2.414 to within 0.6%. The ratio of two *totals*, an energy over an energy,
+gave a different fair weight, one with quartiles at 1/3 and 3, as the turn's sum share says it should. Which law
+appears depends on what is divided by what.
+
+**The shapes of three million galaxies.** A galaxy's shape has two parts, and their ratio is again a direction. The
+usual derivation of the Cauchy asks for the two parts to be normal. The stage asks only that the pair be even over the
+facings. KiDS's weak-lensing shapes gave the turn's quartiles to 0.6% on all five of its patches. Then the parts were
+shuffled between galaxies: each part kept its own spread, but the pair lost its evenness. The quartiles moved 4 to 6%,
+always toward the sum share. The turn went with the pair being even, not with the parts being normal.
+
+**Widths that add.** A spectral line is widened by collisions, and the widening is the stage's shape. A Cauchy carried
+over a Cauchy is a Cauchy whose width is the sum of the two, so the line's own width and the collisions' should add as
+lengths, straight in pressure. On carbon dioxide and carbon monoxide, at pressures from a fraction of a millibar to an
+atmosphere, they did, through zero to about 1%. The other spread, from the molecules' thermal motion, is a different law,
+a Gaussian. At 0.2 millibars it sat on top as a separate layer at exactly its thermal width. By 30 millibars collisions
+had begun to narrow it, and by a few hundred it could not be told apart. That prediction, a separate layer at every
+pressure, was killed. The stage covers the collisions; the thermal spread joins it cleanly only when collisions are rare.
+
+**A pull carried up.** Gravity measured on the ground over Colorado, carried up to where an aircraft measured it, five
+to eight kilometres higher. The rule that carries it weights each patch of ground by the share of directions it fills
+below the aircraft, all directions counted evenly: the stage, laid on a plane, at the scale of the difference of the
+heights. With nothing fitted the carried pull matched the measured one to 8 mGal against a spread of 30, and to 4.6 mGal
+with a global model and the mountains' own mass taken out and put back. At half or twice the heights' difference it did
+worse; a light-tailed law of the same width did worse. The accuracy promised, 6 and then 4 mGal, was not reached.
+
+None of the four is new. Every number was in the literature before the run, got there by other routes: two normal
+parts, a collision model, Laplace's equation. That is the thesis: the same numbers, from directions counted evenly from
+one standpoint. What the four add together is that one law does three jobs on four instruments, the law of a direction,
+the shape whose widths add and the weight that carries a pull, and that two of these are one property, widths adding,
+seen twice. Whether the stage can also say something not already known is the stretch goal; three places to look are
+named in R1598.
+
 ## Sources
 
 - Tom, 23–24 November 2026: "there now seems to be two ways to read, with the SHV and the DHV."; "if you don't have a
@@ -817,3 +861,4 @@ front. That is why it can show which way is down.
   Probability Theory and Its Applications*, vol. II, 2nd ed., Wiley, 1971, ch. VI §1 (the stable laws); *Reads and
   Writes in Physics* §2, "Why the Cauchy: two routes", where the proof is given in full.
 - SPN rulings cited: R890, R967, R1173, R1174–R1178, R1180–R1183, R1197–R1202, R1318, R1319, R1343–R1345, R1435.
+- §20 (R1598): `plans/fwd-plan.md`, `plans/iso-plan.md`, `plans/vgt-plan.md`, `plans/grh-plan.md` and their `runs/`; LIGO open data (GWOSC); KiDS-450 lensfit shapes; Mondelain et al. 2022 (Zenodo 7685149); ESA SEOM-IAS CO spectra (Zenodo 1009122); NGS, Colorado 1 cm geoid experiment.
