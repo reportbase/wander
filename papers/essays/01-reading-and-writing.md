@@ -133,7 +133,8 @@ are not in the table. Each is a pure ratio that scaling does not move and that n
 hemispheres at once, completeness and a view from no standpoint are put into numbers (essay 15). So whether the
 universe itself is continuous or discrete depends on the way the whole is held: the page at the limit holds a
 continuum, a read–write cycle holds discrete writes read continuously, and no read can tell the two apart (R1334; essay
-26 §7). A sweep is synthesized into larger shapes in various ways (facings joined, new pivots, silhouettes, a count of
+26 §7). And the two interlock: a discrete thing is what reads, and what a continuous read leaves is discrete, so they
+change places at every step of the cycle (R1587). A sweep is synthesized into larger shapes in various ways (facings joined, new pivots, silhouettes, a count of
 steps), each adding one thing the sweep lacks; a read takes none of them (R1346; essay 35 §8). The read–write cycle is among them, perhaps the form of most: it adds
 keeping, and closes a shape only as a limit (R1348). Its cleanest example is a relay: reads turned from a height, each
 landing a faceless write the next reads from, any number of them one read with the heights added (R1356). An irregular

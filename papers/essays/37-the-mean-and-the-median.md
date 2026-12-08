@@ -125,6 +125,8 @@ accumulate into a record; a next read that meets those writes as paint and leave
 the series' central hypothesis is that it is not only how observing works but what happens in the world: reads and
 writes in turn (*Reads and Writes*, "The central hypothesis").
 
+**Discrete things read; continuous reads write.** A thing is its writes, discrete, with a size; what it does is read, and the read is continuous, one whole map with no scale. What the read leaves is a write, discrete again, which becomes part of a thing or its record and is met as paint by the next read. The discrete and the continuous change places at every step of the read–write cycle.
+
 The mean and the median are the cycle seen at its two ends. The median is what the cycle's present half can compute;
 the mean is what its kept half can carry. In the exact cases the series has run, the cycle does real work: a gravity
 simulation built as reads and writes keeps momentum and angular momentum exactly at every step, with Newton's ellipse
