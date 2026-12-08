@@ -311,7 +311,8 @@ totals π/2; both sums are the DHV's, made with V known, and no read uses, compu
 alone, no V and nothing placed against V (R1524). Once V is known, by a write, π and limits are the
 right tools, to the precision V is known (R1525). Both faces stand on H (essay 26 §7).
 Where the two do sit is the two points of one turn: a point picked one thumb from the point taken, turned a quarter turn
-about it, the sweep is π/2 and the pivot 2/π, the sweep's one face between them (R1110; essay 26 §7, "One point taken,
+about it, the pick is the sweep's centre and the pivot points, the sweep's one face between them; π/2, the sweep's total, and
+2/π, the scaled law's height at the pivot, are had only with the vertical (R1591) (R1110; essay 26 §7, "One point taken,
 one point picked"). The round of this essay is that pair once, one pivot with its facings joined; take the picked point
 as the next point taken and the pair repeats, a chain of pivots with a unit circle at each, which is how a shape that
 is not round is built (*Reads and Writes* §0, step 16; essay 35 §8).

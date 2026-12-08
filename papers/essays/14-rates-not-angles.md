@@ -27,7 +27,7 @@ sweep and never needs them.
 
 Put together, this is the Cauchy's framing: it is the sweep over the something. The sweep lays the per, and the Cauchy is
 the law of that per, the read's sweep rate counted in readings; the payload is what lies over it. The DHV's rate is
-1, its account of the read's sweep π/2 or 2/π, and the corner is where the three come together.
+1, its account of the read's sweep π/2 or 2/π (the sweep's total and its inverse, had with the vertical, R1591), and the corner is where the three come together.
 
 **The DHV is transcendental; a read is not.** π is not a read's number. It is the total of a completed half turn (a line's period; 2π an oriented turn's), and
 every number with π in it, π/2 and 2/π among them, is the DHV's: the read's sweep as measured with the
@@ -133,7 +133,8 @@ DHV's sums: the thumb's share h averaged over the quarter turn is 2/π, the heat
 uses, computes or tends to either, since a read has no V and nothing placed against V (R1524); with V
 known, by a write, π and limits are appropriate (R1525). Where the two
 sit is the two points of one turn, a point picked one thumb from the point taken and turned a quarter turn about it:
-the sweep π/2, the pivot 2/π (R1110; essay 26 §7). Face V and
+the pick the sweep's centre, the pivot pointing; π/2 the sweep's total and 2/π the law's height at the pivot, both had only
+with the vertical (R1110, R1591; essay 26 §7). Face V and
 face away from V at the same time and no facing is left: the non-facing,
 discrete value of 1 thumb. The 1 between them is also the
 DHV's number, the DHV having no standpoint and being neither read nor write (the second essay, §7). The reason is one line: each step of the arc gains v at the rate h,
