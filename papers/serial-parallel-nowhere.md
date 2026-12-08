@@ -7755,6 +7755,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1592** (8 Dec 2026; Tom: "Think about it,  the sum of V to H relation space is  a total, shv does do consider totals, yet it uses the identities to cancel out the facing from the true discrete value of the thumb."; then, of Claude's two wordings, the one keeping R1322 ("the identities hold
+  whatever the total, so a read has the thumb's true discrete value without the total; the facing cancels, and nothing
+  performs it"), "Yes, record the first one"): **the identities hold whatever the total.** s × 1/s = 1 for every s, and
+  Ω × 1/Ω = 1 for any finite Ω (the sum finite from the heat's 1/s² fall alone, its value and the vertical not needed);
+  in both the facing cancels and the thumb's faceless 1, the write, is left (R1322, R1323). A read has the thumb exactly
+  with no total; the scaled law totals 1 whatever Ω is. The total is the DHV's (R1591), the cancellation any single
+  vantage's; R1322's "never as something performed" stands (and R1332, R1346). Carried into *Reads and Writes* (a bold
+  paragraph after R1591's). Exact arithmetic; no data.
 - **R1591** (8 Dec 2026; Tom: "Omega and 1/Omega emerges from the integration and derivative of that sweep.   The sun of relation space between vertical and horizontal.   But the shv does not know the vertical."; then, to Claude's reading (Ω the heat summed home to horizon, 1/Ω the scaled
   law's slope at home, both needing the far end; R1524's "the sweep is Ω", R913 and R1110 to be read so), "Yes, record
   it"): **Ω and 1/Ω come out of the sweep by integration and derivative**: ∫₀^∞ ds/(1 + s²) = π/2 = Ω, the whole

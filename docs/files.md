@@ -401,6 +401,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Carried into the essays (Tom: "Update the essays with Omega as total"): 02, 14, 26, 28, 31, 35, and 21 with a correction
   note and a new title, "Omega: the sweep's total, had with the vertical" (it was "Omega: the sweep, not its total"),
   its README row and `essays.html` card to match.
+  R1592 (Tom: "... shv does do consider totals, yet it uses the identities to cancel out the facing from the true discrete
+  value of the thumb."; "Yes, record the first one"): **the identities hold whatever the total**, s × 1/s = 1 and
+  Ω × 1/Ω = 1, so a read has the thumb's faceless 1 without the total; nothing performs the cancellation (R1322). A bold
+  paragraph in *Reads and Writes* after R1591's.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any
