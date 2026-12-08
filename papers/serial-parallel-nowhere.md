@@ -7755,6 +7755,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1586** (8 Dec 2026; Tom: "Update the essays with whole maps"): R1585 in the essays. Essay 17 §6 gains "Whole maps
+  meeting whole maps" (standpoint change, composition and stability carry whole Cauchy maps to whole maps; the equation
+  the DHV's statement once V = H is declared; a way to think, not new physics; the linewidth test proposed, not run);
+  essay 33 §1 a paragraph (the stage and its play meet whole). Visible wording only.
 - **R1585** (8 Dec 2026; Tom: "From my perspective, this single insight changes how I look at the universe.   In see it
   now as density maps interacting, over the entire sweep, not as equation but the complete sweeps interacting."; then,
   to Claude's reply, "Yes, record it.   I literally used to think the sweet was a walk."): **whole maps meeting whole

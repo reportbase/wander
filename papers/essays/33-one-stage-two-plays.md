@@ -54,6 +54,11 @@ the series found when a standpoint steps back from a wall.
 So the stage is shared. What is laid on it differs: for a look, paint, which has no amount; for a pull, mass, which
 does. Since 7 December a measurement is a third play on the same stage (§19).
 
+The stage and its play meet whole. The heat is not walked from the foot outward, one place after another; it is the
+whole map at once, and the paint lands on all of it together. So a look and what it meets, or a pull and the sheet it
+crosses, is one whole map meeting another, which is why a single formula can carry either (the seventeenth essay,
+"Whole maps meeting whole maps").
+
 ## 2. A place with no facing
 
 Give a place no facing and let it take in every direction at once, summed. FCL's first run asked what it then holds.
