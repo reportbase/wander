@@ -350,6 +350,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   ends with one sentence pointing there; §1 is unchanged (R1531, R1485), and the toolbar sentence notes games' heading and
   tilt rings were taken out on 8 Dec (reportbase/games#405). Checked by exact arithmetic (quadrature to 10⁻¹⁰, shell
   theorem with a Monte Carlo); no run file, no plan: no prediction was at stake.
+  R1577 (8 Dec; Tom: "To create trigonometry, the DHV must assign a number to V, it assigns V to H to create the uniform
+  unit  circle."): **trigonometry begins where V is given a number.** *Reads and Writes*' opening gains a paragraph by
+  that name after R1525's: the read has no V, so no trigonometry; the DHV gives V the number H, which makes the unit
+  circle on which θ, sin, cos, tan, arctan and π are defined; a convention, not a write (R1175). §1's "A read uses no
+  trigonometry" and §2's circle's equation point to it. Emphasis only, no new mathematics.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any

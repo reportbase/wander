@@ -88,6 +88,18 @@ form is exact only for the exact V, itself a limit, and a real write uses it as 
 known. In writing: state a passage in slopes until a V has been carried in; past that, classical π is appropriate, and
 the passage names how V became known.
 
+**Trigonometry begins where V is given a number.** (R1577; Tom: "To create trigonometry, the DHV must assign a number to
+V, it assigns V to H to create the uniform unit circle.") A read holds H alone, so it has no V to give a number to, and no
+trigonometry. The DHV's first act is to give V one, and the number it gives is H: V = H. That assignment, and nothing the
+read holds, makes the unit circle, one length all round, on which a turn is uniform; the angle θ, sin, cos, tan and
+arctan, the period π and every total in π are defined on that circle and on no other footing (x = H cos θ, y = V sin θ is
+round only at V = H; with V ≠ H it is an ellipse and the functions read a stretched turn, §2, "The circle's equation,
+divided by its own length"). So trigonometry is not the read's, held back: it is the DHV's, built on one number the read
+does not have. The assignment is a convention, not a write and not a measurement (R1175): it sizes nothing and needs no
+count; a V measured afterwards (R1525) says only how far the drawn circle stands from the true breadth V\*, and
+redraws nothing. Wherever this paper sets a trigonometric form beside a read's, the
+form carries V = H inside it.
+
 ## Start here: the mean and the median
 
 **The way in** (R1440; Tom, of R1438–R1439: "This is an important clarifying insight. One that others will use as the on
@@ -1137,7 +1149,7 @@ which every sweep has its place and going back is going the other way round; a r
 sweep forward, a reset, and another sweep forward. The circle appears when someone keeps the steps and lays them end
 to end. That keeping is a write. The circle held whole, with no standpoint in it, is the DHV's.
 
-**A read uses no trigonometry.** A read is in v/h; angles are the DHV's. The claim is about named operations, not every construction: composing slopes, the exchange, the corner and the equal halves are rational in s; the shares h and v and the halving of a turn take a square root; a total or an angle takes a limit (§9's three grades). Sin, cos, tan and arctan are the DHV's: they are defined on the completed turn,
+**A read uses no trigonometry.** A read is in v/h; angles are the DHV's, made on the unit circle the DHV gets by giving V the number H (R1577). The claim is about named operations, not every construction: composing slopes, the exchange, the corner and the equal halves are rational in s; the shares h and v and the halving of a turn take a square root; a total or an angle takes a limit (§9's three grades). Sin, cos, tan and arctan are the DHV's: they are defined on the completed turn,
 whose period is π (§2), and evaluating one is a pass over that whole turn. A read holds the turn open, and works in the
 slope s = v/h: a direction is [h : v]; two turns compose by tangent addition, (s₁ + s₂)/(1 − s₁s₂); the reciprocal is
 s ↦ 1/s and the corner s = 1; the heat is 1/(1 + s²) per unit of reading, 1/(2π(1 + r²)^(3/2)) per unit of a screen
@@ -1519,7 +1531,7 @@ with respect to the line; the read's ignorance is turns and rescalings, never tr
 stands at i, foot 0 and height 1, and holds the standard Cauchy. Moving the standpoint is walking (§6). The sorting is a **reading**.
 
 **The circle's equation, divided by its own length.** The DHV's circle holds amounts: x = H cos θ, y = V sin θ,
-(x/H)² + (y/V)² = 1, round only when V = H, then x² + y² = r². Divide the round circle by x²:
+(x/H)² + (y/V)² = 1, round only when V = H, then x² + y² = r². The cosine and sine here exist only because the DHV has given V a number; giving it H makes the circle round and the turn on it uniform, the unit circle the functions are defined on (R1577). Divide the round circle by x²:
 
   1 + s² = (r/x)²,  s = y/x.
 
