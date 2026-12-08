@@ -454,6 +454,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   ruling joined (R1173, R1184, R1234, R1346 each had two lines) and near-repeats merged (R1546 with R1584, R1540 with
   R1541, R1578 with R1580, R793 with R1577, R896 with R1175, R1176 and R1421); every R tag of the old list is in the new
   one (checked by script). A new rule goes at the top of its group.
+  FWD (8 Dec 2026, Tom: "1 2 3", the first two: SPN §14's weight on the sweep, and the gradient per ln s): `plans/fwd-plan.md`,
+  `runs/fwd/fwd.py` and `fwd2.py`, outputs `run1.txt`, `run2.txt`; LIGO strain by LGO's segment rule, cached outside the
+  repo. Two segments (1245000000, 1258000000; 1255000000 fell in the O3a–O3b break, said as a fault of the plan, and
+  run 2's start was committed before its fetch). Every prediction holds: a direction carries the turn's weight, a ratio
+  of two totals the sum share's, told apart by quartiles and by curvature per ln s, both flat at the corner. Accounts in
+  the physics paper §9 ("Which fair weight") and SPN §14 item 3. The gradient per ln s was tested in bins chosen here;
+  no instrument binned natively in ln s on a fair ratio was found.
   R1594 (Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is in two files.** §6 to §12 moved word for word to
   `papers/reads-and-writes-part-2.md` (1,864 lines); `papers/readers-and-writers.md` keeps the opening rulings, Start
   here, the central hypothesis, the abstract, §0 to §5 and the closing sections (sources, code and data, references),

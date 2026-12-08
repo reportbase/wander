@@ -6145,6 +6145,13 @@ Example: v = 3h reads h/v = ⅓, facing back, under R167, and v/(4h) = ¾, facin
      each swept evenly along its own path, agree on both, with quartiles √2 ∓ 1, ½ and 2, ⅓ and 3, and tails 2/π, ½ and 1
      over s. Only the Cauchy's exact shape is the turn's, so the main result's core does not rest on this choice;
      `observation-from-somewhere.md` Theorem 6(e).)
+     (*8 December*, FWD, `plans/fwd-plan.md`; Tom: "1 2 3", to Claude's offer of a test on data: on measured LIGO strain
+     the fair weights are told apart by their quartiles of s and their curvature per ln s, and one instrument carries
+     two of them at once: the direction of two amounts the turn's (quartiles 0.4137, 2.4139 and 0.4119, 2.4173 against
+     0.4142, 2.4142), the ratio of two totals of two squares each the sum share's (0.3337, 3.0049 and 0.3321, 3.0501
+     against 1/3, 3); per ln s both flat at the corner, curvatures −0.49 and −0.47 against −½, −0.24 and −0.24 against
+     −¼. The weight stays a choice in the geometry; on data the kind of reading makes it. A normal-noise analysis
+     predicts the same; physics paper §9.)
   4. *The ratio between levels: open, and kept visible.* (*dissolved 10 October*, R189: logarithmic doublings, the logarithm fundamental). Binary branching is proved (Proposition D.1); the ratio 2 rests
      on the in-place lay, whose being forced is deferred (Appendix D; the central open question).
   5. *The geometry–physics boundary: audited by pattern on 9 October* (`plans/vh-rulings-review.md`,

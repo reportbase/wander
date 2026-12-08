@@ -1693,6 +1693,20 @@ over 512 s. Read with the sort, the predictions were written before the data wer
 A classical analysis would not predict otherwise. What the sort adds is where the Cauchy is (the direction, not either
 amount) and why averaging helps one and not the other.
 
+**Which fair weight (FWD).** Every weight fair to the facings puts the median at the corner and leaves no mean, so the
+corner and the ±1 quartiles above do not say which weight the direction carries (SPN §14, "Burdens of proof", item 3).
+The quartiles of |s| do: the turn's are tan(π/8) = 0.41421 and tan(3π/8) = 2.41421, the sum share ds/(1 + s)²'s are 1/3
+and 3, the line's 1/2 and 2. On two further segments (GPS 1245000000 and 1258000000, predictions committed before the
+fetch), the quartiles of |L1/H1| were 0.41366, 2.41393 and 0.41186, 2.41731: the turn's to within 0.6%, and 17% to 24%
+from the other two. From the same samples, the ratio of two totals, P = (H₁² + H₂²)/(L₁² + L₂²) over disjoint pairs, a
+split rather than a direction, carries the sum share instead: quartiles 0.33370, 3.00487 and 0.33212, 3.05012. Per
+ln s (R1597) both laws are flat at the corner (gradient under 0.013 of the height), and their curvature there tells
+them apart: −0.486 and −0.466 against the turn's −½, −0.243 and −0.236 against the sum share's −¼, with heights 1/π
+and ¼ to 0.6% and 1.2%. So on one instrument the weight follows what is read: a direction of two amounts the turn's,
+a split of two totals the sum share's. The choice stays a choice in the geometry; on data the reading makes it. A
+normal-noise analysis predicts the same numbers (`plans/fwd-plan.md`, runs 1–2). Per ln s the bins are chosen here; no
+open instrument binned natively in ln s on a fair ratio was found.
+
 ## 10. Many bodies [simulation]
 
 Each simulation here is checked against a referee that computes the known physics directly.

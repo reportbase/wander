@@ -1,0 +1,17 @@
+segment 1245000000: H1 sha256 9cd4d190c332edb337b0af605204b63cc12c35ea84a1cbc3926491cfb44e09a4
+segment 1245000000: L1 sha256 9bf16e378db8c3b1c9ab4e432885fb1b02cdc13672d28e5e322d323765034dcb
+  samples 2080768, pairs 1040384
+  |r| quartiles 0.41366 2.41393 (turn 0.41421 2.41421); median 1.00006
+  P quartiles 0.33370 3.00487 (sum share 0.33333 3.00000); median 0.99852
+  F1: off turn 0.0013 0.0001; off sum 0.2410 0.1954; off line 0.1727 0.2070
+  F2: off sum 0.0011 0.0016; off turn 0.1944 0.2447; off line 0.3326 0.5024
+  per ln|r|: c0 0.31834 c1/c0 +0.00420 (se 0.00348) c2/c0 -0.48595 (se 0.00938)
+  per ln P : c0 0.24972 c1/c0 -0.01340 (se 0.00577) c2/c0 -0.24324 (se 0.01558)
+  F1: not killed
+  F2: not killed
+  F3: not killed
+  F4: not killed
+  F5: not killed
+  F6: not killed
+  1255000000: not available (GetExceptionGroup)
+segment from 1255000000: none found in 40 tries (GPS 1255000000-1255020480: every fetch failed; O3a ended at GPS 1253977218, O3b began at 1256655618)

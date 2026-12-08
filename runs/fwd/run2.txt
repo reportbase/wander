@@ -1,0 +1,15 @@
+segment 1258000000: H1 sha256 1de4aa92ace306652da8c9d2143f37fd0a8142df9a37e5722705858b09ebbe45
+segment 1258000000: L1 sha256 80c78cc647010480fea23b078f68b8b9cad945f477f783dfa481200c6fe435dc
+  samples 2080768, pairs 1040384
+  |r| quartiles 0.41186 2.41731 (turn 0.41421 2.41421); median 0.99833
+  P quartiles 0.33212 3.05012 (sum share 0.33333 3.00000); median 1.00426
+  F1: off turn 0.0057 0.0013; off sum 0.2356 0.1942; off line 0.1763 0.2087
+  F2: off sum 0.0036 0.0167; off turn 0.1982 0.2634; off line 0.3358 0.5251
+  per ln|r|: c0 0.31638 c1/c0 +0.00187 (se 0.00350) c2/c0 -0.46587 (se 0.00944)
+  per ln P : c0 0.24718 c1/c0 +0.00195 (se 0.00581) c2/c0 -0.23596 (se 0.01571)
+  F1: not killed
+  F2: not killed
+  F3: not killed
+  F4: not killed
+  F5: not killed
+  F6: not killed
