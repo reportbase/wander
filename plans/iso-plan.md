@@ -104,3 +104,18 @@ the corner, s = 1, which is 2φ at 45°, between the axes where the excess is: t
 **What it says.** Not whether the turn comes from isotropy: this pair is not isotropic enough to ask. A next run needs a
 pair isotropic by construction or by correction: PSF-corrected shapes from a weak-lensing catalogue, or another
 physical system whose directions are even and whose sizes are not normal. Its plan is to be written before its data.
+
+### Run 2, planned 8 December before any row was fetched (Tom: "Yes", to a pair isotropic by correction)
+
+Data: KiDS-450 (KiDS DR3.1) shear catalogue, patch G9, `https://kids.strw.leidenuniv.nl/DR3/KiDS_DR3.1_G9_ugri_shear.fits`
+(545,100,480 bytes; a FITS binary table of 1,804,859 rows of 302 bytes and 63 columns, read from its header only, no
+values). Shapes from lensfit, corrected for the point-spread function. Rows 0 to 599,999 fetched by HTTP byte range
+(the header's length from the first 57,600 bytes, then the rows); sha256 of the fetched rows recorded, not committed.
+Kept: weight > 0 and fitclass = 0; e₁, e₂ as given (unweighted, no bias correction applied); rows with e₁ = 0 or
+e₂ = 0 exactly dropped and counted.
+
+Known beforehand: lensfit ellipticities are posterior means under a prior, bounded and peaked at small |e|, not normal;
+KiDS-450 reports small additive biases (of order 10⁻³) and some PSF leakage, which a uniform-angle test at the 10⁻²
+level should not see; I have not seen any value of this file. G0's bound of 0.01 is kept.
+
+Predictions G0 to G4 as above, unchanged, with s = e₂/e₁ and the shuffle by numpy seed 1.
