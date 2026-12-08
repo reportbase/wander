@@ -227,7 +227,8 @@ Multiply the two and you get 1, with no facing, the same one thumb that near tim
 a length of one thumb any more: each means something. (The pivot goes nowhere, so its 1/Ω is not a distance it travels;
 it is the thumb held against its own sweep, one over Ω. And Ω × 1/Ω = 1 is only arithmetic; what is new is where each
 number sits. Being only arithmetic is what it gives: it holds whatever Ω is, so the facing cancels to the thumb with no
-total held, R1592.)
+total held, R1592. It is not the fundamental theorem: the identities invert numbers and calculus inverts operations; the
+1 here is the thumb's, since the heat at home is 1, R1593; essay 31 §8.)
 
 The thumb is the distance from you to the pick, the sweep's centre (Tom, R1170): picking the second point sets it, and the turn keeps it.
 The legs are derived from it, shares of the thumb, and the reading s is their ratio, how tall against how far across.

@@ -171,6 +171,18 @@ the sweep is the integral, its total π/2 the completion, the DHV's once V is kn
 the pointing's rate gathered, and Ω × 1/Ω = 1 is that total measured by its own coefficient. The identity holds whatever the total is, so a single
 vantage, which holds no total, still has the faceless 1, the thumb (R1592).
 
+Two inverses meet here, and they are not the same one (Tom, R1593: "Isn't that what calculus is, the inverse of
+integration and derivatives"). Calculus inverts operations: the derivative of ∫₀ˢ f is f(s) for every f, which is the
+fundamental theorem. The identities invert numbers: x × 1/x = 1 for every x. Both hold whatever passes through them,
+and that is why each gives an exact result without holding what cancels. But Ω × 1/Ω = 1 is not the fundamental
+theorem. 1/Ω is the derivative of the scaled total at home, not of Ω, and the product of the total and that height is
+1 because the heat at home is 1 (1/(1 + s²) at s = 0, the thumb's share squared): any density of height 1 at home,
+scaled, gives the same 1. That 1 is the thumb's. The fundamental theorem says something else, and it says why the
+single vantage lacks the total: it moves a total to its two ends, Ω = arctan at the vertical minus arctan at home, so
+the total is had only at the far end, the vertical, which one standpoint does not know (R1591). What the standpoint
+has is the rate, 1/(1 + s²), exact in fractions at every reading, and the heat between two finite readings (the heat
+above s is the heat below 1/s), with no π.
+
 Read the other way round, the pivot's pointing changes per unit walked as ds/dw = 1 + s². That is §5's slope equation
 in its plainest case: a point turned steadily about another *is* the Riccati equation s′ = 1 + s². Its steps of pointing compose by
 tangent addition, exactly, in fractions (RIC: three steps of 1/3 give 13/9); what the steps stand for in walk, the clock
