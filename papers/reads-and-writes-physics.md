@@ -1936,8 +1936,14 @@ It changes no physics. It sorts, and the sort gives four working rules.
 - **Stacking on measured data** (§2, R1573). The stage's second route has a case's widths stack as lengths. Independent
   fadings of one line, its natural width and a collisional one, should add in the Lorentzian's width, while the spreads
   of the atoms' velocities add as squares in the Gaussian laid over it; and a pull measured at two heights should carry
-  from the lower to the upper by the stage's law at the difference of the heights, with nothing fitted. Neither has been
-  put to measured data here.
+  from the lower to the upper by the stage's law at the difference of the heights, with nothing fitted. The first has
+  now been put to measured data (VGT, `plans/vgt-plan.md`; predictions committed before the data): on five CO₂ lines
+  near 1.6 µm measured by cavity ring-down at five pressures and three temperatures (Mondelain et al. 2022, Zenodo
+  7685149), the Lorentzian width is a straight line in pressure through the origin (intercepts within 0.0002 cm⁻¹,
+  every point within 1.2%), as the stacking of independent fadings says. The Gaussian laid over it does not stay apart
+  at its thermal width: a free fit puts it 11–17% below the Doppler width at 50–100 Torr and at zero from 500 Torr, the
+  collisions narrowing it too (Dicke narrowing and speed dependence, which the data's own paper fits), so the
+  prediction of a separate Doppler layer was killed in its letter. The pull at two heights has not been put to data.
 - **The cycle without a shared tick, for later consideration** (RWC run 3, R1464; [exact], not counted as support; `plans/rwc-plan.md`, `runs/rwc/rwc3.mjs`).
   RWC's runs 1–2 keep momentum and angular momentum exactly, but they step every body on one tick and take each pull from
   the partner's present place, both the DHV's. Run 3 took them away one at a time on two bodies. Taken late (the
