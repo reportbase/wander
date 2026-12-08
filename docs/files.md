@@ -355,6 +355,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   that name after R1525's: the read has no V, so no trigonometry; the DHV gives V the number H, which makes the unit
   circle on which θ, sin, cos, tan, arctan and π are defined; a convention, not a write (R1175). §1's "A read uses no
   trigonometry" and §2's circle's equation point to it. Emphasis only, no new mathematics.
+  R1578 (8 Dec; Tom: "But reads do not know V. It only knows it's own thumb, and declares it to be the median, creating
+  proportional space in the near field and logarithmic space in the far field."): **the read's thumb, declared the
+  median, in V's place.** R1577's paragraph closes on it: the declaration lays the near field in proportion and the far
+  field in ratios (logarithmic given a value), with no V; the DHV assigns V, the read only its median.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any

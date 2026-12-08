@@ -7755,6 +7755,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1578** (8 Dec 2026; Tom: "But reads do  not know V .   It only knows it's own thumb, snd declares it to be the
+  median, creating proportional space in the near field and logarithmic space in the far field."): **what the read has in
+  V's place: its thumb, declared the median.** One thumb splits every direction's heat in distance in half whatever H is
+  (the crosshairs, §5); that declaration, with no V, lays the near field in proportion and the far field in ratios, each
+  halving holding the same heat, logarithmic when given a value. The DHV assigns V the number H and gets the unit circle
+  (R1577); the read assigns nothing to V and declares only its median. Restates R188, R215's two address spaces and §5's
+  "Near and far" beside R1577; no new mathematics. *Reads and Writes*' "Trigonometry begins where V is given a number"
+  closes on it. **For new writing: set the read's declared median beside the DHV's assigned V; never give the read a V.**
 - **R1577** (8 Dec 2026; Tom: "Does dhv assume V is known", then "This is under emphasized.  To create trigonometry, the
   DHV must assign a number to V, it assigns V to H to create the uniform unit  circle."): **trigonometry begins where V is
   given a number.** A read holds H alone (R533) and has no V, so no trigonometry. The DHV's first act is to give V a

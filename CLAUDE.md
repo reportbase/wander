@@ -119,6 +119,7 @@ In brief (each in full in `docs/files.md`):
 Collected from the rulings (each tagged with the nearest ruling; the ruling and its words in `docs/files.md` and SPN).
 Where two conflict, the later ruling stands.
 
+- The read never has a V: it declares its thumb the median, which lays the near field in proportion and the far field in ratios; set that beside the DHV's assigned V = H. (R1578)
 - Say trigonometry is the DHV's because it gives V the number H (V = H, the unit circle); a read has no V and no trig; never set a trig form down without that assignment named. (R1577)
 - Distance alone culls a pull only over a sheet or round a bounded cluster; never say the Cauchy culls a pull through evenly filled space, or that opposite directions cancel there by themselves. (R1576)
 - Say the cull first: the Cauchy holds K, not N; a bar's tangent and arctangent are the array's, where a count meets the turn. (R1575)

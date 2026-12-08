@@ -98,7 +98,13 @@ divided by its own length"). So trigonometry is not the read's, held back: it is
 does not have. The assignment is a convention, not a write and not a measurement (R1175): it sizes nothing and needs no
 count; a V measured afterwards (R1525) says only how far the drawn circle stands from the true breadth V\*, and
 redraws nothing. Wherever this paper sets a trigonometric form beside a read's, the
-form carries V = H inside it.
+form carries V = H inside it. What the read has in V's place is its own (R1578; Tom: "But reads do not know V. It only knows it's own thumb, and
+declares it to be the median, creating proportional space in the near field and logarithmic space in the far field."):
+it knows only its thumb, and the thumb is declared the median, one thumb splitting every direction's heat in distance
+in half whatever H is. That one declaration, with no V, lays both spaces: the near field in proportion, the first half
+of the thumb as much as the second, and the far field in ratios, each halving holding the same heat as the one before,
+logarithmic when given a value (§5, "Near and far"). The DHV assigns V a number and gets the unit circle; the read
+assigns nothing to V and declares only its median.
 
 ## Start here: the mean and the median
 
