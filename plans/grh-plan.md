@@ -103,3 +103,39 @@ two-dimensional Cauchy at the scale of the heights' difference, matches the pull
 carrying, better than a light-tailed law of the same width, and better at the measured difference of heights than at
 half or twice it, with nothing fitted. The accuracy predicted was not reached: 8 mGal where 6 was promised, with the
 largest omissions named above.
+
+## Run 2, planned 8 December 2026 before the model or the DEM is fetched: the omissions put back
+
+Tom: "Yes", to putting back what run 1 named as left out. The law is unchanged (Poisson's integral, the 2D Cauchy at the
+heights' difference, nothing fitted); what changes is what it is asked to carry. Remove–compute–restore, the method the
+published comparisons use: remove from the surface δg a global model's field and the residual terrain's pull, carry the
+rest up by the law, restore the model and the terrain at the flight point, compare.
+
+**Inputs added.**
+- The experiment's global model, `Cnm_refB_v050317a_s2-2190zt_4` (same NGS page, 132,073,480 bytes; columns n, m,
+  C̄nm, S̄nm, fully normalized; I read its first 600 bytes for the format). Constants taken as EGM2008's (GM
+  3.986004415e14 m³ s⁻², a 6378136.3 m); the GRS80 normal field's zonals (J2 to J8) are subtracted. **Degrees 2 to 200
+  only** (half-wavelength about 100 km): above that a combined model is built from the same terrestrial gravity, and
+  using it would carry the surface data up by the model's own series instead of by the law under test.
+- Topography: NOAA ETOPO1 (1′), from ERDDAP `etopo180`, 34–41° N, 111–101° W. I read three values to check the service.
+
+**Method added (fixed now).**
+1. Model disturbance δg_M = Σ_{n=2}^{200} (GM/r²)(n + 1)(a/r)^n Σ_m (ΔC̄nm cos mλ + S̄nm sin mλ) P̄nm(sin φ_c), at each
+   point's own geocentric r, φ_c, λ.
+2. Residual terrain (RTM, Forsberg 1984): a reference surface h_ref, the DEM's mean over a 1° box about each cell
+   (matching degree 200); residual mass between h_ref and the DEM at ρ = 2670 kg m⁻³, its vertical pull summed over a
+   1° radius on the 1′ cells, as exact prisms within 5 km and as vertical line masses beyond. At a surface point below
+   h_ref the harmonic correction 4πGρ(H − h_ref) is added. The prism code is checked first against the Bouguer plate
+   (2πGρ t = 0.1119 mGal m⁻¹).
+3. Surface residual δg_r = δg − δg_M − δg_RTM per point; then run 1's steps 3–6 on δg_r (grid, mean removed, Poisson
+   at each point's own Δz, the same running mean); at the flight point δg_M and δg_RTM are added back.
+
+Stages reported: **A**, the model alone (no RTM); **B**, the model and the RTM.
+
+**Predictions.**
+- **U5.** Stage B: RMS (after the mean) ≤ 4 mGal and correlation ≥ 0.98. Killed if either misses.
+- **U6.** Stage A's RMS is below run 1's 8.10. Killed otherwise.
+- **U7.** Stage B's RMS is below stage A's. Killed otherwise.
+- **U8.** On stage B the law still matters: no continuation of the residual (its nadir value, model and RTM restored at
+  the flight) has an RMS ≥ 1.2 × Poisson's; the same-HWHM Gaussian and Poisson at 0.5 Δz and 2 Δz each do worse than
+  Poisson at Δz. Killed if any of the four misses.
