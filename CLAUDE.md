@@ -119,6 +119,7 @@ In brief (each in full in `docs/files.md`):
 Collected from the rulings (each tagged with the nearest ruling; the ruling and its words in `docs/files.md` and SPN).
 Where two conflict, the later ruling stands.
 
+- A point is the geometric index: keep the array as the play laid on the density map and its index as an address, a slot in the layout; never take the point or the index for the read. (R1596)
 - The two vantages rotate differently: the DHV adds an angle (needs V = H); the SHV turns by tangent addition, which leaves the even map unmoved and moves the paint; never call a shift of the SHV's map a turn: it is parallax, the pivot moved. (R1595)
 - Calculus inverts operations, the identities invert numbers: never call Ω × 1/Ω = 1 the fundamental theorem; its 1 is the thumb's (heat 1 at home), and the theorem puts the total at the far end, the vertical. (R1593)
 - Say the identities hold whatever the total (s × 1/s = 1, Ω × 1/Ω = 1): a read has the thumb's faceless 1 without the total; never say a read computes or performs the cancellation. (R1592)
