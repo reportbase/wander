@@ -7755,6 +7755,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1591** (8 Dec 2026; Tom: "Omega and 1/Omega emerges from the integration and derivative of that sweep.   The sun of relation space between vertical and horizontal.   But the shv does not know the vertical."; then, to Claude's reading (Ω the heat summed home to horizon, 1/Ω the scaled
+  law's slope at home, both needing the far end; R1524's "the sweep is Ω", R913 and R1110 to be read so), "Yes, record
+  it"): **Ω and 1/Ω come out of the sweep by integration and derivative**: ∫₀^∞ ds/(1 + s²) = π/2 = Ω, the whole
+  relation space from horizontal to vertical; (d/ds)(arctan s / Ω) at s = 0 = 1/Ω. **The SHV does not know the vertical**
+  (R1578), so it holds neither as a number, only the unnormalized heat map (R1540) and its thumb; the total and its
+  inverse are the DHV's (V = H declared, R1577) or a completed shape's (R1580). Refines R1524 and R1590 ("the sweep is Ω"
+  now reads "the sweep is the density map, Ω its total, had once the vertical is known"), R1110 (the pivot's 1/Ω is the
+  law's height at home) and R913 (a total the read does not have); names the condition on R1113's split. Carried into
+  *Reads and Writes* (a bold paragraph after "Picking a point picks a sweep", and the "sweep is Ω" lines). Exact
+  arithmetic; no data.
 - **R1590** (8 Dec 2026; Tom: "Should we call the trace the sweep.   Seems like we are not so much picking a point as
   pickimg our sweep, centerrd at the selected point."; then, to Claude's reading (the pick the sweep's centre, the point
   never itself called the sweep), "Yes.  A sweep is a sweep of densities.  Observation fills that sweep off densities

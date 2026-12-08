@@ -106,6 +106,18 @@ array of buttons laid on the Cauchy's turn, R1574; the payload-free pages, where
 The densities are the stage; what fills them is the play (R1560). The older wording, the trace and the pivot, is
 the sweep and the pivot from here on; where a quoted ruling says "trace", it means the sweep.
 
+**Ω is the sweep's total, and the total needs the vertical.** (R1591; Tom: "Omega and 1/Omega emerges from the integration and derivative of that sweep.   The sun of relation space between vertical and horizontal.   But the shv does not know the vertical."; then "Yes, record it".) The
+sweep is the density map; Ω and 1/Ω come out of it by integration and derivative. Summed from home (s = 0, all
+horizontal) to the horizon (s → ∞, all vertical), the heat 1/(1 + s²) totals Ω, π/2 as a number: the whole relation
+space between horizontal and vertical. Scaled by that total, the law's slope at home is 1/Ω: (d/ds)(arctan s / Ω) at
+s = 0 is 1/Ω, the height of the law there. Each needs the other, the scaling the total and the total the far end. But
+the SHV does not know the vertical (it has no V, R1578), so it holds neither as a number: it holds the heat map,
+unnormalized (R1540), and its thumb. The total and its inverse are had where the vertical is known: by the DHV, which
+declares V = H (R1577), or in a completed shape held whole (R1580). This is R1113's split (the pivot the derivative,
+the sweep's heat summed the integral) with its condition named. Where this paper earlier said "the sweep is Ω"
+(R1524, R1590) it means: the sweep is the density map, Ω its total, had once the vertical is known; R913's "never
+call Ω a total" means a total the read does not have.
+
 **When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: H alone,
 the slope, the heat, composition and the corner, no π, no limit, no total. Once V becomes known the circle closes on a
 size, the whole has a sum, and the DHV's mathematics (π, e, limits, the totals Ω and 1/Ω stand for) is the right tool:
@@ -391,7 +403,7 @@ s·ds/(1 + s²), which never closes, so the heat has a median and no mean (§3; 
 **8. The total and the two ends.** The heat summed over the whole sweep, home to horizon, by the DHV, is π/2 (Ω written
 as a number), the only place a constant enters,
 and no rational step reaches it: of all rational half-slopes only 0 and 1 ever come back home (G8). Divided by it, the
-heat becomes the law (1/Ω)·1/(1 + s²), totalling 1. So the sweep is Ω, the pivot 1/Ω, and they multiply to 1 (§9, "The
+heat becomes the law (1/Ω)·1/(1 + s²), totalling 1. So Ω is the sweep's total and 1/Ω the law's height at the pivot (R1591), and they multiply to 1 (§9, "The
 two points: Ω and 1/Ω"). That the product is 1 is arithmetic; that Ω and 1/Ω sit at the two points, the pick the sweep's
 centre and the pivot pointing, is the paper's reading. Written as a number, Ω is the DHV's total, π/2, which no read holds or tends to and
 no count reaches (R1524); the read has the sweep, not its total. Nothing performs the
@@ -672,7 +684,7 @@ facings joined. In space the join is more than a count: the eight facings are jo
 another (Tom, R1157). The point taken alone has every direction alike and no heat; the pick is what the heat, the
 corner and near and far are built about (§0, steps 1–2; R1286). The distance between them is assigned: it is the thumb, the hypotenuse, and the legs are derived
 from it, their ratios the readings (Tom, R1159, R1170). The first point is the pivot, 1/Ω, which points; the second, turned about
-it, is the sweep's centre, and the sweep is Ω (§9, "The two points: Ω and 1/Ω"). From those two points and one
+it, is the sweep's centre, and Ω is the sweep's total, had once the vertical is known (R1591; §9, "The two points: Ω and 1/Ω"). From those two points and one
 reading, the slope of the pointing, come the heat per unit of slope 1/(1 + s²) (the Cauchy), its corner and exchange, its horizon and missing mean, the
 total Ω and its joins into the semicircle, circle and sphere, and calculus's two halves (§0 walks through it in order;
 §3, "The Cauchy, by the two points"; §9). What the pick and the turn give is the stage; the paint is the world's.
@@ -1348,8 +1360,8 @@ contents (an array that reallocates, a table that rehashes) has to rebuild that 
 - *Heat* and *paint* are pictures, for the read's density and for what it meets, and are not leaned on; *address* only as a computing metaphor or for a count of K
   places at the heat's quantiles (§5).
 - Facing V is the near reading s, facing away from V the far reading 1/s; their product 1 is no facing, one thumb
-  (§9, "Facing V and facing away from V"). Ω names the sweep (defined before §1, R1524); written as numbers, Ω and 1/Ω are the
-  DHV's totals, π/2 the heat's total and 2/π the mean share, held by no read or count. With the picked point turned a quarter turn about the point taken, the sweep is Ω and the pivot 1/Ω
+  (§9, "Facing V and facing away from V"). Ω names the sweep's total (defined before §1, R1524; R1591); written as numbers, Ω and 1/Ω are the
+  DHV's totals, π/2 the heat's total and 2/π the mean share, held by no read or count. With the picked point turned a quarter turn about the point taken, Ω is the sweep's total and 1/Ω the law's height at the pivot, both needing the vertical (R1591)
   (§9, "The two points: Ω and 1/Ω"). Ω and the one-length circle are the dual hemispherical vantage's, from no
   standpoint, nothing to do with reads and writes.
 - The Cauchy has no near and no far; H lays them over the read as an overlay (§5).
@@ -1530,7 +1542,7 @@ pointing's slope s. Each step ds of slope carries heat ds/(1 + s²) (in the DHV'
 traces), so the heat per unit of slope is
 1/(1 + s²) = h², the thumb's share squared: the Cauchy's shape, rational, no angle in it. The heat summed over the whole
 sweep is Ω,
-the sweep itself; scaled by 1/Ω, the pivot, the heat becomes the law (1/Ω)·1/(1 + s²), whose total is (1/Ω) × Ω = 1. So
+the sweep's total, had once the vertical is known (R1591); scaled by 1/Ω, the pivot, the heat becomes the law (1/Ω)·1/(1 + s²), whose total is (1/Ω) × Ω = 1. So
 the Cauchy's coefficient is the pivot, its total the sweep, and it totals 1 because the two points multiply to 1. The
 corner is where the heat is halved, Ω/2 each side, which is why it is the median; the horizon is the heat used up
 along v while the pointing's slope runs on without end, the heat finite and the slope not, which is why there is no
@@ -2885,7 +2897,7 @@ SHV and reached by no count (R1043, R1524).
 **The two points: Ω and 1/Ω.** Where the two ends sit has a plain picture (Tom, R1110). Take a point and pick
 another one thumb off (§0), and turn the picked point one quarter turn about the first. The sweep has one face, not two.
 The point taken is the pivot, the standpoint, and never moves; the point picked is the sweep's centre (R1590: what is
-picked is the sweep, the whole density map, centred there). The sweep is Ω: for a distance of one thumb it is the heat summed over the sweep
+picked is the sweep, the whole density map, centred there). Ω is the sweep's total (R1591): for a distance of one thumb it is the heat summed over the sweep, home to the vertical, which the SHV does not know
 (in the DHV's drawing, the length of the arc). The pivot is 1/Ω. Ω walks the arc; 1/Ω points to it (Tom, R1110), a
 picture R1546 supersedes: the sweep is not walked, it is a heat map, so the pick is the sweep's centre and the pivot,
 at home, points at it. The
@@ -3378,7 +3390,7 @@ the rulings named (Claude's, R1324; Tom: "Yes, add it and merge").
 
 **Two points, turned, and all of it.** Strip it to what it is: an extent is two points (Tom, R1131). By itself an
 extent has no geometry; the sweep and the extent together create it (Tom, R1130). Turn two points about one of them and
-the one is the pivot, 1/Ω, pointing, the other the sweep, Ω, centred on the pick. Everything in this section and §3 follows from
+the one is the pivot, pointing, the other the pick, the sweep's centre; Ω, the sweep's total, and 1/Ω follow once the vertical is known (R1591). Everything in this section and §3 follows from
 that turn and one reading, the pointing's slope s = v/h, with no angle, no trigonometric function, no circle drawn, no V
 and no unit:
 
