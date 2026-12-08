@@ -312,6 +312,13 @@ synchronous in arrival, not in the world's events. What lands together at a stan
 times, which is why a look points to where a moving mass was and its pull to where it is (§6.4, MVM). These describe
 how a standpoint works, not what the world computes.
 
+**A point is the geometric index** (*Reads and Writes*, R1596). An array is points with an index on each, and a point
+is an index drawn. In physics the array is the instrument's: a detector's pixels, a spectrometer's channels, a
+telescope's grid on the sky. Each is an address in the heat map's layout, the slot where a count meets the map, and
+the paint is what the count records there. The read is the map, given whole, not any one slot and not a pass through
+them; so a reading is never the pixel's index, and the grid is laid by the instrument, not by the read. A finite grid
+reaches the horizon only where the heat places its slots (K, not N; *Reads and Writes* R1575).
+
 **The paint.** What arrives along each direction is the *payload*, the paint met there: a colour, a flux, a spectrum, a
 count. Changing it moves no direction and no heat. That is the second test of §1.2, and the reason reads never conflict:
 a read adds nothing, and a change to the paint moves nothing a read holds.
