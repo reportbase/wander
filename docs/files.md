@@ -407,6 +407,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   paragraph in *Reads and Writes* after R1591's.
   Carried into the essays (Tom: "Update the essays with the identities"): 21 (two notes), 26 (two places; "the read
   handing back the write it read" reworded so nothing performs it), 31, 35.
+  And into the demos (Tom: "Update the demos with the identities"): `two-points.html` (a note and the last step),
+  `faces.html` (the lede) and their `demos.html` cards; visible wording only.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any
