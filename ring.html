@@ -36,7 +36,12 @@
   keeps the count told apart against N; (4) the writer's layout beside it, every item 2W/N pixels, which a large N leaves
   under a pixel and an array without end leaves with no width at all.
 
-  ?chart=line|half|turn&payload=numbers|words|emoji|colours|paste&N=<count>|inf&H=&f=&wrap=1&compare=0&slots=1&outlines=0
+  ON THE CAUCHY (8 Dec 2026; Tom: "Replace the remaining toolbars that are not cauchy"; R1574, "never lay a ring on the line chart"): the
+  page opens on chart=cauchy, the toolbars' law since 7 Dec: item d = i − f at the turn d·π/(4H), laid by its slope at slope/2 of the half
+  bar (the thumb at half the bar), the slopes by tangent addition from one tan(π/4H) a layout, an item past the bar's end off, none shrunk,
+  no strips. The line chart is beside it for comparison and stays in the menu, with the half-slope and the turn.
+
+  ?chart=cauchy|line|half|turn&payload=numbers|words|emoji|colours|paste&N=<count>|inf&H=&f=&wrap=1&compare=0&slots=1&outlines=0
   &writer=0&mult=<k>&append=1
   Hook window.__ring: xOf, sOf, layout, counts, writerCounts, history, set, state, mathCalls, payloadAt.
 -->
@@ -61,6 +66,7 @@
 <body>
 <div id="bar">
   <label>chart <select id="chart">
+    <option value="cauchy">the Cauchy, the toolbars' (one tan a layout)</option>
     <option value="line">share along h + v = 1 (fractions)</option>
     <option value="half">half-slope (one √)</option>
     <option value="turn">turn, (2/π)·atan (the dual vantage)</option>
@@ -74,7 +80,7 @@
     <option>1000000000</option><option>1000000000000000</option><option value="inf">without end</option>
   </select></label>
   <label><input type="checkbox" id="wrap"> wrap (a count mod N)</label>
-  <label><input type="checkbox" id="compare" checked> the turn beside it</label>
+  <label><input type="checkbox" id="compare" checked> another chart beside it</label>
   <button id="repaint" title="Change the contents; no item moves">repaint</button>
   <button id="mult" title="Multiply every number in the array by a million; no item moves">numbers ×10⁶</button>
   <label><input type="checkbox" id="slots"> addresses only</label>
@@ -86,6 +92,11 @@
 </div>
 <textarea id="paste" placeholder="One item a line (or separated by commas). The array is the payload."></textarea>
 <div id="about">
+  <p><b>On the Cauchy (8 Dec).</b> The bar opens on the toolbars' law: item d out from the focus stands at the turn d·π/4H and is
+  laid by its slope, so the turns are even and their slopes spread as the Cauchy does; the thumb (slope 1, the corner) falls at
+  half the bar, an item past the bar's end is off until turned to, and nothing shrinks. The slopes come by tangent addition from
+  one tangent a layout. The line chart, which the toolbars used from 27 November to 7 December, is beside it; the chart menu
+  has the rest. What follows describes the line chart.</p>
   <p><b>A ring of slopes.</b> Each item of the array is read by one slope, s = (distance from the focus, in items) ÷ H.
   The bar lays it at x = s/(1 + |s|): fractions only, no angle, no π, no square root.</p>
   <p>The H items either side of the focus take half the bar, in proportion: the near field. Past them the far field bunches
@@ -122,6 +133,10 @@
     line: { x: s => s / (1 + (s < 0 ? -s : s)),          s: x => x / (1 - (x < 0 ? -x : x)) },
     half: { x: s => s / (1 + Math.sqrt(1 + s * s)),      s: x => 2 * x / (1 - x * x) },
     turn: { x: s => Math.atan(s) * 2 / Math.PI,           s: x => Math.tan(x * Math.PI / 2) },
+    // the Cauchy (8 Dec): item d = i − f out stands at the turn d·π/(4H), laid by its slope, x = slope/2 of the half bar, so the thumb (d = H,
+    // slope 1, the corner) is at half the bar as on the line chart; past the bar's end (slope 2) an item is off, and past d = 2H it is round
+    // the back. layout() takes the slopes by tangent addition (cut); x and s here are for the corner, the drag and the hook.
+    cauchy: { cut: true, x: s => (s >= 2 ? Infinity : s <= -2 ? -Infinity : Math.tan(s * Math.PI / 4) / 2), s: x => Math.atan(2 * x) * 4 / Math.PI },
   };
 
   // ---- the payload ----
@@ -147,7 +162,7 @@
   }
 
   // ---- state ----
-  const S = { chart: 'line', N: 10000, H: 8, f: 0, wrap: false, compare: true, target: null };
+  const S = { chart: 'cauchy', N: 10000, H: 8, f: 0, wrap: false, compare: true, target: null };
   const q = new URLSearchParams(location.search);
   if (CH[q.get('chart')]) S.chart = q.get('chart');
   if (q.get('payload')) P.kind = q.get('payload');
@@ -175,6 +190,20 @@
   // the layout of one bar: chips while neighbours are at least MINPX apart, then a strip to each horizon
   function layout(chartName, widthHalf){
     const C = CH[chartName], H = S.H, f = S.f, chips = [], strips = [];
+    if (C.cut){                                                // the Cauchy: one tangent a layout, then tangent addition out from the focus
+      const t = Math.tan(Math.PI / (4 * H)), i0 = Math.round(f), u = Math.tan((i0 - f) * Math.PI / (4 * H)), edge = widthHalf + CHIP / 2;
+      const runs = [];
+      for (const dir of [1, -1]){ const xs = [[i0, u * widthHalf / 2]]; let sl = u;
+        for (let k = 0; k < 100000; k++){ const den = 1 - dir * sl * t; if (den <= 0) break; sl = (sl + dir * t) / den; const x = sl * widthHalf / 2;
+          if ((x < 0 ? -x : x) > edge) break; xs.push([i0 + dir * (k + 1), x]); }
+        runs.push(xs); }
+      const all = [...runs[1].slice(1).reverse(), ...runs[0]];
+      all.forEach(([i, x], k) => { const a = k > 0 ? x - all[k - 1][1] : Infinity, b = k + 1 < all.length ? all[k + 1][1] - x : Infinity;
+        const gap = Math.min(a, b); if (has(i) && x > -edge && x < edge) chips.push({ i, x, gap: isFinite(gap) ? gap : CHIP }); });
+      // (every chip one size, as the toolbars' are: the room at the focus, the smallest, sizes them all; the spacing widens outward, the chips do not)
+      const g0 = chips.reduce((m, c) => Math.min(m, c.gap), Infinity); for (const c of chips) c.gap = g0;
+      return { chips, strips, edgeL: -widthHalf, edgeR: widthHalf, corner: widthHalf / 2 };
+    }
     const X = i => C.x((i - f) / H) * widthHalf;
     const i0 = Math.round(f);
     let edgeR = widthHalf, edgeL = -widthHalf;
@@ -305,12 +334,13 @@
     cx.clearRect(0, 0, W, Hh); cx.fillStyle = '#0f1218'; cx.fillRect(0, 0, W, Hh);
     const top = document.getElementById('bar').getBoundingClientRect().bottom;
     const av = Hh - top, y1 = top + av * (S.compare || S.writer ? 0.26 : 0.45);
-    const name = { line: 'the share along h + v = 1: x = s/(1 + |s|), fractions only', half: 'the half-slope: x = s/(1 + √(1 + s²))', turn: 'the turn: x = (2/π)·atan s, the dual vantage' }[S.chart];
+    const name = { cauchy: 'the Cauchy: item d out at the turn d·π/4H, laid by its slope (x = slope/2); past the end, off (the toolbars\' way)', line: 'the share along h + v = 1: x = s/(1 + |s|), fractions only', half: 'the half-slope: x = s/(1 + √(1 + s²))', turn: 'the turn: x = (2/π)·atan s, the dual vantage' }[S.chart];
     lastL = drawBar(S.chart, y1, CHIP, name, false);
     const mainCalls = sumCount();
-    if (S.compare && S.chart !== 'turn') drawBar('turn', top + av * 0.5, 36, 'beside it, the turn (2/π)·atan s: an angle and π (the games ring\'s way, with no wrap)', true);
+    const beside = S.chart === 'cauchy' ? 'line' : 'cauchy';
+    if (S.compare) drawBar(beside, top + av * 0.5, 36, beside === 'line' ? 'beside it, the line chart x = s/(1 + |s|): what the toolbars used from 27 Nov to 7 Dec' : 'beside it, the Cauchy: the toolbars\' way since 7 Dec', true);
     lastCalls = mainCalls;
-    if (S.writer) drawWriter(top + av * (S.compare && S.chart !== 'turn' ? 0.72 : 0.56));
+    if (S.writer) drawWriter(top + av * (S.compare ? 0.72 : 0.56));
     note(); drawPlot();
     const c = counts(S.chart), i = Math.round(S.f);
     document.getElementById('read').textContent =
