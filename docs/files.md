@@ -376,6 +376,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   "Keep word, fix phrasing"): **the sweep is a density map, never a path.** The word kept; walk-like phrasings reworded in
   *Reads and Writes* (the Ω paragraph, §1, "Steps, never positions", the thumb as a mean share), the physics paper §1.3,
   essays 1, 2, 12, 14, 21, 26 and `two-points.html`.
+  R1585 (Tom: "... density maps interacting, over the entire sweep, not as equation but the complete sweeps
+  interacting."; "Yes, record it."): **whole maps meeting whole maps**, a reading, in *Reads and Writes*' opening after
+  "The sweep is not walked": standpoint change, composition and stability carry whole Cauchy maps to whole maps; the
+  equation the DHV's statement once V = H; a linewidth test proposed, not run.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any

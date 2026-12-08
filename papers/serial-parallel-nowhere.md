@@ -7755,6 +7755,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1585** (8 Dec 2026; Tom: "From my perspective, this single insight changes how I look at the universe.   In see it
+  now as density maps interacting, over the entire sweep, not as equation but the complete sweeps interacting."; then,
+  to Claude's reply, "Yes, record it.   I literally used to think the sweet was a walk."): **whole maps meeting whole
+  maps**, recorded as a reading. With the sweep a density map (R1584), the unit of a read is the whole map, and what
+  meets is whole maps: a read's map and paint (the read–write cycle), gravity's take at a place (R1240). Claude's
+  anchors, exact and known: a change of standpoint carries a Cauchy into a Cauchy (m + iγ); composition by tangent
+  addition carries map to map; the sum of Cauchy-spread quantities is Cauchy with widths adding (stability). An
+  equation is the DHV's statement of the meeting once V = H is declared (R1577, R1579). A way to think about the
+  universe, not new physics (R1184). Proposed test, not run: Lorentzian line widths from two Lorentzian causes add, a
+  Gaussian (Doppler) cause gives a Voigt; to be planned with predictions before any data. *Reads and Writes*' opening
+  gains "Whole maps meeting whole maps" after "The sweep is not walked".
 - **R1584** (8 Dec 2026; Tom: "The sweep implies a walk, start at home and walk to the horizon.   It is not a walk, it is
   a density map defined by the cauchy distribution."; then, asked whether to rename it, "Keep word, fix phrasing"):
   **the sweep is the Cauchy's density map over the slopes, home to the horizon given at once; no wording may make it a
