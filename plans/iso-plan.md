@@ -77,3 +77,30 @@ That the turn is forced in the geometry: the run checks which premise a measured
 that galaxies are isotropic (G0 is a premise checked, not a cosmological result).
 
 ## Runs
+
+### Run 1 (8 December; `python3 -I runs/iso/iso.py`, output `runs/iso/run1.txt`): G0 killed, so the question is not tested on this sample
+
+One call returned all 200,000 rows (CSV sha256 `98f2ea817044283806ed98bbd33c764f9cb3f2f1aa7431da2f74147a9a3265c5`, not
+committed); no row had e₁ or e₂ exactly 0.
+
+| | value | prediction | verdict |
+| --- | --- | --- | --- |
+| G0: 2φ against uniform, KS | 0.0251 | ≤ 0.01 | **KILLED** |
+| G1: quartiles of \|s\| | 0.41283, 2.41846 (0.33%, 0.18% off the turn's); median 0.99039 | within 2% | not killed |
+| G2: e₁ against a normal; \|e\| against Rayleigh | 0.0439; 0.1320 | ≥ 0.02; ≥ 0.05 | not killed |
+| G3: shuffled quartiles | 0.34994, 2.82710 (15.5%, 17.1% off the turn's) | > 1% and > 3× the isotropic arm's | not killed |
+| G4: per ln \|s\| | c₀ 0.31033, c₁/c₀ −0.028 ± 0.012, c₂/c₀ −0.348 ± 0.031 | ≤ 0.03; within 15% of −½; within 4% of 1/π | **KILLED** (curvature) |
+
+As the plan said, with G0 killed the sample is not an isotropic pair and G1 is not a test of the question; it is not
+counted. G3 shows the shuffle, independent parts with these non-normal marginals, leaves the turn by 15–17% (its
+quartiles nearer the sum share's than the turn's), but that half of the comparison needs G0 to mean anything.
+
+**Post hoc, not counted (looked at after the kill).** The position angles per 10° run from 0.89 to 1.18 of the mean, an
+excess near 90–110° east of north, and the roundest galaxies carry it most (q ≥ 0.8: highest bin 2.34 times the lowest;
+q < 0.5: 1.26). That is the signature of an instrumental elongation (the point-spread function or the scan direction)
+left in uncorrected model-fit shapes, which matters most where a galaxy is nearly round. The curvature kill of G4 sits at
+the corner, s = 1, which is 2φ at 45°, between the axes where the excess is: the same departure seen per ln s.
+
+**What it says.** Not whether the turn comes from isotropy: this pair is not isotropic enough to ask. A next run needs a
+pair isotropic by construction or by correction: PSF-corrected shapes from a weak-lensing catalogue, or another
+physical system whose directions are even and whose sizes are not normal. Its plan is to be written before its data.
