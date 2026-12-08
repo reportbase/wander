@@ -7725,6 +7725,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (reportbase/games#402); draw (reportbase/draw#158) and 3d (reportbase/3d#64) wait for Tom. The shape browser and the
   row of boards still lie on the line chart. **The toolbar ring is the Cauchy's turn; the array of buttons on it is the
   play; never lay a ring on the line chart.**
+- **R1575** (8 Dec 2026; Tom: "Cauchy is the ultimate kull.  Without cauchy,  we would have navigate infinity", then
+  "The tangent and arctan are needed because the array is discrete. Reality does not need to do that.", then "I think we
+  under emphasize this kull.  It's the k vs n."): the cull is the Cauchy's first work and is said first. The uniform
+  turn holds every slope, out to the horizon, in one half-turn, so a read holds K whatever N and turns to the horizon
+  where a count would travel to it; a count holds all N alike, 1/N each. *Reads and Writes*: a paragraph in the abstract,
+  "The cull: K, not N"; §5's "K and N" renamed "K and N: the Cauchy is the cull" and led by the claim, its toolbar
+  sentences moved from the line chart to the Cauchy (R1574), and where a bar's trigonometry sits: one tan(π/n) a layout
+  turns "one item of n" into a step in slope, tangent addition after it is fractions, one arctangent a drag reads a
+  pixel back to an item; both convert between an index and a slope, needed only because the array is numbered, and a
+  turn met by a line needs neither (the tangent the writer's name, R793). **Checked** on `ring.html` (8 Dec, 1200 px,
+  H 8): 23 held at every N from 100 to 10¹⁵ and without end, two tangent calls a frame; the line chart 27 told apart, 95
+  chips laid and 166 px of strips. Reading the cull as the stage's first work, and the trigonometry as the array's, is a
+  reading. The same day (Tom: "Replace the remaining toolbars that are not cauchy"): games' row of boards, heading and
+  tilt rings (reportbase/games#404) and `ring.html` (reportbase/wander#820) merged on the Cauchy; 3d's unused `RING_LINE`
+  (reportbase/3d#66) and draw's shape bar (reportbase/draw#160) open for Tom. **Say the cull first: the Cauchy holds K,
+  not N; a bar's tangent and arctangent are the array's, where a count meets the turn.**
 - **R1572** (7 Dec 2026; Tom: "the dial is another example of the cauchy stage"): the calendar's dial
   (reportbase/calendar `dial.js`, written again in `dial-bridge.html`) is one stage and its play, and it lays the
   stage's own heat. A place is c = H·sinh ζ and the needle stands at gd ζ, so the needle turns 1/(1 + s²) per unit of
