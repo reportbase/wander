@@ -330,6 +330,18 @@ tested on measured data or exact mathematics; pages and engine work only where t
   holds the chips as an array (`buttons`), the play on the Cauchy's stage (R1560). Games merged (reportbase/games#402);
   draw (reportbase/draw#158) and 3d (reportbase/3d#64) open for Tom. Probed at 390 px in headless Chromium in each; no
   smoke test run. `ring.html` here still shows the line chart and was not changed.
+  R1575 (8 Dec; Tom: "Cauchy is the ultimate kull.  Without cauchy,  we would have navigate infinity", "The tangent and
+  arctan are needed because the array is discrete. Reality does not need to do that.", "I think we under emphasize this
+  kull.  It's the k vs n."): **the cull, K not N, is the Cauchy's first work, said first.** *Reads and Writes* gains a
+  paragraph in the abstract ("The cull: K, not N") and §5's passage is renamed "K and N: the Cauchy is the cull" and
+  leads with it; its toolbar sentences, still the line chart's, now say the Cauchy's (R1574) and add where a bar's
+  trigonometry sits: one tan(π/n) a layout and one arctangent a drag, both converting between an index and a slope,
+  needed only because the array is numbered. Cross-references to "K and N" follow (the stale "§6" at the frame passage is
+  §5). Measured on `ring.html` at 1200 px, H 8: the Cauchy holds 23 at every N from 100 to 10¹⁵ and without end with two
+  tangent calls a frame; the line chart tells 27 apart but lays 95 chips and 166 px of strips. Same day, before it
+  (Tom: "Replace the remaining toolbars that are not cauchy"): games' row of boards and heading and tilt rings
+  (reportbase/games#404, merged), `ring.html` (reportbase/wander#820, merged), 3d's unused `RING_LINE`
+  (reportbase/3d#66) and draw's shape bar (reportbase/draw#160) put on the Cauchy.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any

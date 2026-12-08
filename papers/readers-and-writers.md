@@ -65,7 +65,7 @@ same every frame and only the paint changes: the heat given, the paint met. "At 
 a total is the DHV's. What lands together was written at different times, light from far things having left earlier:
 the read is synchronous in its arrival, not in the world's events (R1143). In digital-logic terms a read is
 combinational, not sequential: what it holds depends only on what arrives now, with no stored state and no clock
-(R649, R652); its fineness is K whatever N, so one frame costs the same however large the world (§6, "K and N").
+(R649, R652); its fineness is K whatever N, so one frame costs the same however large the world (§5, "K and N: the Cauchy is the cull").
 State, order and time begin where a write latches the frame (R1316) or a count is kept of several (R1542). The frame,
 the bus and the latch describe how a standpoint works, as an operation; they claim nothing about what the world
 computes (R1454).
@@ -240,6 +240,13 @@ v = h, its horizon never reached, no mean. It is best read as a *heat*, a contin
 along the look and given before anything arrives. What arrives along a direction is the *payload*, the paint. *The heat
 is given; the paint is met.* A second test sorts them: change what arrives, and the directions and their heat stay
 while the paint changes. Because the read adds nothing and a change to the paint moves no direction, reads never race.
+
+**The cull: K, not N.** N is how many things there are; K is how many a read holds. The Cauchy fixes K, and N
+may be anything: the uniform turn holds every slope, out to the horizon, in one half-turn, so a read never travels
+to infinity, it turns to it, and what it holds is the same for ten things as for a world without end. A count holds
+all N alike, 1/N each, and grows with what it counts; a read holds K, finest at the corner and coarser away from it,
+whatever N. This is the stage's first work, before any physics is laid on it (§5, "K and N: the Cauchy is the cull";
+R1575). **Checked** (a bar of tools holding the same 23 at every N from 100 to 10¹⁵ and without end, `ring.html`).
 
 The geometry has no memory, and its laws need none. A law, tangent addition or the exchange behind Euler's identity,
 says what any two directions give together; it holds for every pair at once, and nothing in it happened. Memory is
@@ -885,7 +892,7 @@ Cauchy from height a after the Cauchy from height b the Cauchy from a + b; heigh
 divide the summed height by n and land where they began, where the heat kernel's widths add as squares. Laplace's
 equation is the calculus that needs no N: its mean value is exact, no count of strips and no limit, and it is the one
 place calculus builds in a read's own act, a value given as the average over a standpoint's directions. Sources: Cauchy's integral formula, Poisson, the stable laws; that harmonic functions are calculus's form of the stage being the
-same everywhere (R1107) is **a reading** (Tom, R1108). It is the cull again (§5, "K and N"): a law that N readings averaged leave unchanged holds
+same everywhere (R1107) is **a reading** (Tom, R1108). It is the cull again (§5, "K and N: the Cauchy is the cull"): a law that N readings averaged leave unchanged holds
 no trace of N, the cull's K at every N seen from the statistics' side (R1109).
 
 The two forms of one result agree wherever both apply: they describe one geometry, and a disagreement would be the
@@ -1794,7 +1801,10 @@ optimal: the corner is where a reading's cells are finest relative to their plac
 parallax's corner, where a step of two thumbs places it with the least error (§6). Putting the thing looked at on the
 corner is what an observer should do; whether observers do is open (§12).
 
-**K and N.** N is how many items there are; K how many are held. To know N is to know the whole, its size in amounts
+**K and N: the Cauchy is the cull.** This is the Cauchy's first work, and the one most easily passed over (Tom, R1575:
+"Cauchy is the ultimate kull. Without cauchy, we would have navigate infinity"; "It's the k vs n"): the uniform turn
+holds every slope in one half-turn, so a read holds K whatever N, and turns to the horizon where a count would have to
+travel to it. N is how many items there are; K how many are held. To know N is to know the whole, its size in amounts
 and how much is in it: a count. A read never knows N; it knows K, read continuously as the turn is, a fineness with no
 last place. Laid out as K places at the heat's quantiles, K *addresses*, it is a count, and addresses here are always
 that; as a metaphor they serve where they connect the Cauchy to computing (a direction looked along is like an address
@@ -1804,12 +1814,20 @@ N and the view does not change; make N unbounded and it still does not (an infin
 the same view, apart by less than 10⁻⁷ at N = 2⁴⁰). So the Cauchy is a cull: an implementation holding K samples does
 O(K) work, whatever N. What the cull gives up is sameness: a count that holds N holds every item as 1/N of the whole, all
 alike, with no standpoint favoured; a read's K is spent finest at the corner and coarser each stretch away, and that
-unevenness is the vantage. **Checked** (`star-field.html`). The same fact runs in a bar of tools (R1264–R1266): the games page's bottom bar, and `ring.html` with any array as
-its payload, lay each item at its slope from a focus, s = (count from the focus)/H, at x = s/(1 + |s|) of the half bar,
-fractions only; one thumb falls at half the bar and the ends are the horizon. About 27 are told apart from a hundred
-items to 10¹⁵ or without end, a repaint moves no slot, and a writer's layout of 2W/N pixels an item tells none apart
-past about a thousand. Its first form, equal turns put on the bar by tan, was the dual vantage's and placed the same;
-the two forms agree, which is why they are so easily taken for each other (R1264). **Checked** (`ring.html`). The cull leaves K and compresses N at the horizon (Tom, R1109): nothing is
+unevenness is the vantage. **Checked** (`star-field.html`). The same fact runs in every bar of tools in the owner's pages (R1574, R1575): the toolbars and footers of draw, games
+and 3d, the games page's row of boards and its heading and tilt rings, and `ring.html` with any array as its payload.
+Item k stands at the turn (k − f)·π/n from the focus and is laid by its slope; an item past the bar's end is off,
+reached by turning, and nothing shrinks. At H = 8 on a 1200 px bar the same 23 are held at every N from 100 to 10¹⁵
+and without end, a repaint moves no slot, and a writer's layout of 2W/N pixels an item tells none apart past about a
+thousand. The line chart x = s/(1 + |s|), which the bars used from 27 November to 7 December (R1266, withdrawn for the
+bars by R1574), also tells about 27 apart at every N, but it keeps a place for every one of the N, the rest pressed
+into strips toward the horizon; the Cauchy keeps K and lays nothing past the bar's end. Such a bar's trigonometry sits
+only where a count meets the turn (Tom, R1575: "The tangent and arctan are needed because the array is discrete"): one
+tan(π/n) a layout turns "one item of n" into the step in slope, after which tangent addition, s' = (s + t)/(1 − s·t),
+is fractions; one arctangent on a drag reads a pixel, which is a slope, back to which item. Both convert between an
+index and a slope, and the index is the array's: what arrives is not numbered, and a turn met by a line needs neither
+(the tangent is the writer's name for where a direction meets the line, R793). **Checked** (`ring.html`, 8 Dec: two
+tangent calls a frame at every N). The cull leaves K and compresses N at the horizon (Tom, R1109): nothing is
 cut, every thing keeps its direction, and what lies past the last address (about 2K/π thumbs out, counted) shares it with
 everything beyond. What does the compressing is the heat, ds/(1 + s²), thinning toward the horizon, not a count; K is a
 fineness, counted as addresses only by a count (R706). The same fact in statistics: readings from one standpoint averaged
@@ -1876,7 +1894,7 @@ dial's) in under three. And what is held at any moment never depends on N: the s
 the heat 1/(1 + s²) gives the records near the needle their room and packs the rest toward the horizon, none cut. So
 not knowing N is what forces the sweep, and the sweep is enough: one thumb, a rate and a fixed K reach any record of an
 endless list, in time that grows with the logarithm of how far, holding the same handful at every distance (K, not N,
-§5 "K and N"). Knowing N is what lets a writer index instead (the count mode, the same dial with the length handed to
+§5, "K and N: the Cauchy is the cull"). Knowing N is what lets a writer index instead (the count mode, the same dial with the length handed to
 it). **Checked** (reportbase/calendar `dial.js`, read: the thumb mode's `H · sinh ζ`, `ZMAX = asinh(10¹⁵)`, the edge
 marks for k = −K … K, `heat() = cos²θ`).
 
@@ -2577,7 +2595,7 @@ circle. Two further results place the logarithm and K. In energy the rebuilding 
 with bounds ½ and 1 at every N, the ½ an exact rational eigenvalue once the turn's π is divided out; the (2/π)·ln N is the
 supremum norm's. And a rebuilding cut to the K places nearest each point is a different operator, not an approximation of
 the full one: its amplification grows with ln K, but its disagreement with the full rebuilding floors near 0.4 (of a
-200-unit figure) and never converges, while read as its own object it is exact at its own places (§5, "K and N": a read
+200-unit figure) and never converges, while read as its own object it is exact at its own places (§5, "K and N: the Cauchy is the cull": a read
 holds K and nothing of N). On the hemisphere in front (TBH), a bridge laid line by line through the look, each line one
 read of period π, holds the read's own shares h², v², hv and v·v₂ to 10⁻¹⁴ from 8 × 4 places, and smooth content to 10⁻¹²
 by N = 64, with no trigonometric call. The period π makes each line's two ends one point, so the horizon's opposite
