@@ -413,6 +413,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   inverts operations, the identities invert numbers**, both holding whatever passes through; the product's 1 is the
   thumb's (heat 1 at home), not the fundamental theorem's; the theorem puts the total at the far end, the vertical. A
   bold paragraph in *Reads and Writes* after R1592's.
+  R1594 (Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is in two files.** §6 to §12 moved word for word to
+  `papers/reads-and-writes-part-2.md` (1,864 lines); `papers/readers-and-writers.md` keeps the opening rulings, Start
+  here, the central hypothesis, the abstract, §0 to §5 and the closing sections (sources, code and data, references),
+  2,221 lines, with a pointer where §6 stood. Section numbers unchanged, so every "§6"–"§12" citation means Part 2; no
+  link pointed into a section by anchor, so none broke. A new ruling's account goes in the part that holds its section.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any
