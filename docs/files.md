@@ -435,6 +435,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   And into the demos (Tom: "Update the demos with points as indexes"): `array-sweeps.html`'s note "An iterator, not an
   index" became "An address, not the read" (its "a read sweeps forward ... has only the next step" was walk language,
   withdrawn by R1584), and its `demos.html` card line likewise; visible wording only.
+  And into the physics paper (Tom: "Update the physics paper with points as indexes"): a §2 paragraph after "The read
+  is the heat map, and synchronous": a detector's pixels, channels or sky grid are the array, each an address where a
+  count meets the map, never the read.
   R1594 (Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is in two files.** §6 to §12 moved word for word to
   `papers/reads-and-writes-part-2.md` (1,864 lines); `papers/readers-and-writers.md` keeps the opening rulings, Start
   here, the central hypothesis, the abstract, §0 to §5 and the closing sections (sources, code and data, references),
