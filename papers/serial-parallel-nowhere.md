@@ -7755,6 +7755,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1581** (8 Dec 2026; Tom: "Update the essays with the declarations"): R1577–R1580 in the essays. Essay 2 §9 gains
+  "Two declarations, and the one case with none" before its Euler subsection (the DHV declares V = H, which makes the unit
+  circle and trigonometry; the read declares its thumb the median, which lays the near and far fields; neither clean; a
+  completed shape held whole declares nothing, its size in a unit still needing one carried in). Essay 4 §4 gains "A
+  declaration, not a measurement" after the crosshairs; essay 14 §6 a paragraph after "trigonometry is the DHV's tool".
+  Visible wording only.
 - **R1580** (8 Dec 2026; Tom: "So shv and dhv have their declarations.  Neither is clean.   The only thing that is clean
   is when V and H is know, such as a held completed  shape."): **neither declaration is clean; only a completed shape
   held whole, V and H both known, declares nothing.** The DHV's V = H (R1579) stands in for the other's true V\*; the

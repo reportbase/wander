@@ -102,6 +102,13 @@ in proportion. The far field is read in ratios: a thing one thumb wide reads one
 eight, each stretch with as much of the heat as the one before, out toward the horizon. Counted across, as extents, the same stretches
 are two thumbs, four, eight.
 
+**A declaration, not a measurement.** The read knows no V, only its own thumb, and it declares the thumb the median: one
+thumb splits each direction's heat in distance in half, whatever H is. Everything in this section follows from that one
+declaration, the near field in proportion and the far field in ratios. It is the read's declaration, as V = H is the
+dual hemispherical vantage's, the one that makes the unit circle and trigonometry (the second essay, "Two declarations").
+Neither is clean: the median stands in for wherever the thing read actually lies. Only a completed shape held whole,
+its V and H both known, needs no declaration.
+
 For the crosshair to be the corner of every pair at once, the look has to run down the diagonal of three thumbs,
 horizontal, vertical and depth, the thing pointed at one thumb along each and √3 thumbs along the line of sight; round it a
 circle one thumb wide in space, 35° on the screen, runs from the corner out to home, the readings squeezing toward home as
