@@ -32,7 +32,8 @@ from this paper, this paper stands.
 needs one, and it is then simplified as far as that point allows: a thing with a place and one amount, at one moment,
 with whatever else it has in the world left out. Each such passage names what it left out. **Reading.**
 
-**Ω is the sweep, not a number.** (R1524.) Ω names the sweep itself: the heat over every slope from the thumb picked,
+**Ω is the sweep, not a number.** (R1524; refined by R1591: the sweep is the density map and Ω its total, horizontal to
+vertical, had only once the vertical is known, which the SHV does not know.) Ω names the sweep itself: the heat over every slope from the thumb picked,
 horizontal, to vertical, all given at once, a density map, not a path (R1584). It is not π/2 and not 45°. Only H, the
 thumb, is held; V is not known, so no reading is placed against V, and nothing in a read is counted against a whole. No π and no limit enters a continuous read. Summed
 over every relation of h to v, weighed by the turn's heat, the sweep happens to come to π/2; that sum is the dual
@@ -3750,7 +3751,7 @@ and the tower is 15 metres tall and 60 away: the one amount. **Checked** (`runs/
   and needing two, still reading, two reads held together (a gap across, in thumbs); a thing in the world with a size, registered where others can meet it, is a write; a count, or an amount in a unit, is the observer's bookkeeping, and an amount needs a unit carried in.
 - **A Cauchy-type quantity is a direction where a turn that lays it can be named, apart from the law's shape.** A fat
   tail alone is no evidence of a turn: a mixture of amounts makes one too.
-- **The constants have owners.** π and e are the dual hemispherical vantage's; Ω names the sweep, and as numbers Ω, 1/Ω and the hemisphere's
+- **The constants have owners.** π and e are the dual hemispherical vantage's; Ω names the sweep's total (R1591), and as numbers Ω, 1/Ω and the hemisphere's
   2 and ½ are the DHV's totals, met by no read (R1524); the Cauchy's normalizing constant, the logarithm's nats and the angle's degrees are measures
   laid over the read's things; the read's own versions are
   finite: an order, a ratio, a corner, a composition by tangent addition.
