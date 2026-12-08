@@ -242,6 +242,17 @@ they multiply.
 What breaks the family is an amount entering: an edge (the map cut off at a finite wall), a square, a sum of amounts. The
 map's tails go last: they are the horizon, and only an edge or a power takes them.
 
+**Whole maps meeting whole maps.** The map is not a path through the directions, home to the horizon; it is every
+direction's heat at once. So what meets is whole maps, not points moved one at a time, and the mathematics already works
+that way. A change of standpoint, above, carries one whole map into another. Composing two turns by tangent addition
+does the same. And two quantities each spread by a Cauchy add to one spread by a Cauchy whose widths add, γ₁ + γ₂: two
+whole maps make one whole map, told by two numbers, with nothing solved point by point. An equation is the dual
+hemispherical vantage's statement of the same meeting once V is declared equal to H; it is not replaced. This is a way
+to think about the universe, not new physics. Where it meets measurement is a spectral line: its shape is a Lorentzian,
+a Cauchy, and a line widened by two Lorentzian causes, its natural width and collisions in the gas, should combine as
+whole maps, the widths adding, while the Doppler spread, a Gaussian, does not and gives a Voigt profile. That is a test
+proposed, to be planned with its predictions first; it has not been run.
+
 ## 7. The second map, in distance
 
 The Cauchy map has a middle, the look, and no near or far. No length enters it. Near and far are a second map laid over

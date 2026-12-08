@@ -380,6 +380,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   interacting."; "Yes, record it."): **whole maps meeting whole maps**, a reading, in *Reads and Writes*' opening after
   "The sweep is not walked": standpoint change, composition and stability carry whole Cauchy maps to whole maps; the
   equation the DHV's statement once V = H; a linewidth test proposed, not run.
+  R1586 (Tom: "Update the essays with whole maps"): R1585 in essay 17 §6 ("Whole maps meeting whole maps") and essay
+  33 §1; visible wording only.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any
