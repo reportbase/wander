@@ -7755,6 +7755,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1590** (8 Dec 2026; Tom: "Should we call the trace the sweep.   Seems like we are not so much picking a point as
+  pickimg our sweep, centerrd at the selected point."; then, to Claude's reading (the pick the sweep's centre, the point
+  never itself called the sweep), "Yes.  A sweep is a sweep of densities.  Observation fills that sweep off densities
+  with light , but it could anything as proved by the array examples."): **the trace is the sweep; picking a point picks
+  a sweep, the whole density map, centred on the pick** (the pick the Cauchy's centre m, the thumb its width). The
+  picked point is the sweep's centre, never itself the sweep (R1540). **A sweep is a sweep of densities**: observation
+  fills them with light, but anything can fill them, as the arrays show (R1574, the payload-free pages); the densities
+  the stage, what fills them the play (R1560). Follows R1584 (no motion, so "trace" had no work left) and the trace's
+  standing as Ω (R1322, R1323) with Ω the sweep (R1524). Carried through: *Reads and Writes* (a bold paragraph after
+  "Whole maps meeting whole maps"; §0 step 2, "the trace and the pivot" now "the sweep and the pivot", "a new trace" a
+  new sweep, "traces counted" sweeps counted, "at the sweep's far side" now "centred on the pick"), the essays and the
+  pages; quoted rulings keep "trace", read as the sweep. No mathematics changed. **For new writing: say the sweep and
+  the pivot; a pick gives a sweep centred on it; never "the trace".**
 - **R1589** (8 Dec 2026; Tom: "Update the demos with discrete things read"): R1587 on the pages: a note on `write.html`
   ("Discrete things read; continuous reads write": the walker discrete, its read continuous, the stride the discrete
   write the read leaves), a clause on `two-points.html` beside the read–write cycle's way of holding the whole, and the

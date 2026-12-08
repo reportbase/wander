@@ -26,13 +26,13 @@ takes in reads, kept writes and counts, and tallied everything else the target a
 
 ## 1. What a count finishes
 
-*Reads and Writes* §9 lists the ways a sweep is made into larger shapes (R1346): facings joined, a new trace from the same
+*Reads and Writes* §9 lists the ways a sweep is made into larger shapes (R1346): facings joined, a new sweep from the same
 pivot, a new pivot, more pivots, silhouettes, a count of steps. Each adds one thing the sweep lacks. The question R1348
 left open was whether any of them needs more than reads and kept writes.
 
 WOS (`plans/wos-plan.md`) wrote each one out in exact fractions and tallied every angle, trigonometric call, π, square
 root and limit it used:
-- **A new trace** composes slopes: ½ ⊕ ⅓ = (½ + ⅓)/(1 − ⅙) = 1.
+- **A new sweep** composes slopes: ½ ⊕ ⅓ = (½ + ⅓)/(1 − ⅙) = 1.
 - **A new pivot** places a point from two slopes and one step between them.
 - **More pivots** place a U-shaped octagon whole and exactly from four. Each of its corners is hidden from some single
   pivot.
@@ -372,5 +372,5 @@ Earlier essays:
 *Demos:*
 - `three-kinds.html`: one rule for turns, boosts and strides;
 - `pinhole.html`: the heat on a flat screen;
-- `two-points.html`: the pivot and the trace;
+- `two-points.html`: the pivot and the sweep;
 - `simplify.html`: where one standpoint's form stops.

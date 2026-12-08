@@ -94,6 +94,18 @@ broadened by two Lorentzian causes (its natural width and collisions) should com
 while a Gaussian cause (the Doppler spread) does not and gives a Voigt profile. That is proposed as a test, planned
 with its predictions before any data is opened; it has not been run.
 
+**Picking a point picks a sweep.** (R1590; Tom: "Should we call the trace the sweep. Seems like we are not so much
+picking a point as pickimg our sweep, centerrd at the selected point."; then "Yes. A sweep is a sweep of densities.
+Observation fills that sweep off densities with light, but it could anything as proved by the array examples.") The
+trace is the sweep. What a read picks is not one point on a sweep but the sweep itself, the whole density map,
+centred on the pick: the pick sets the Cauchy's centre and the thumb its width (m + iγ, §2). "Take any point; from it
+pick another" stands (R1156); what the pick gives is a sweep. The picked point is the sweep's centre, never itself
+called the sweep, since a read is never one point on its map (R1540). And a sweep is a sweep of densities, with
+nothing yet in them: observation fills them with light, but anything can fill them, as the arrays show (the toolbar's
+array of buttons laid on the Cauchy's turn, R1574; the payload-free pages, where the same heat holds any payload).
+The densities are the stage; what fills them is the play (R1560). The older wording, the trace and the pivot, is
+the sweep and the pivot from here on; where a quoted ruling says "trace", it means the sweep.
+
 **When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: H alone,
 the slope, the heat, composition and the corner, no π, no limit, no total. Once V becomes known the circle closes on a
 size, the whole has a sum, and the DHV's mathematics (π, e, limits, the totals Ω and 1/Ω stand for) is the right tool:
@@ -310,7 +322,7 @@ which need a unit, with the plane as the frame that holds the division in one li
 
 Everything this paper calls the read's geometry is built from two acts: take any point, and from it pick another
 (Tom, R1157). This section walks through it in order, each step from the ones before, in the single vantage's own words
-(the pivot and the trace, pointing and heat, slopes), with no angle, no trigonometric function, no circle drawn and
+(the pivot and the sweep, pointing and heat, slopes), with no angle, no trigonometric function, no circle drawn and
 no unit. Each step names where the rest of the paper takes it up, and each claim is checked exactly in GEN
 (`plans/gen-plan.md`, G1–G13). Steps 1 to 15 are one pivot and one pick, a single link; step 16 takes the picked point
 as the next pivot, which is how a shape that is not round is built (checked in CHN, `plans/chn-plan.md`).
@@ -319,13 +331,15 @@ as the next pivot, which is how a shape that is not round is built (checked in C
 direction from it, and every one alike: no facing, no heat, no corner, nothing near or far, and no length. The heat
 builds out only from a point picked (step 5; R1286).
 
-**2. One point picked.** From the first point, pick another, any point: the *trace*. The pick breaks the lone pivot's
+**2. One point picked.** From the first point, pick another, any point. What is picked is not one point on a sweep but
+the *sweep* itself, the whole density map, centred on the pick (R1590; the older word for the picked point, the trace,
+is retired). The pick breaks the lone pivot's
 sameness: it is what the facing, the heat (step 5), the corner and the split into near and far (step 10) are built
 about. The distance between them is not
 measured but assigned: it is the thumb, H, held at arm's length, so whatever is picked is one thumb off (Tom, R1156).
 Having a length, the thumb is a write (Tom, R1126); it is the one given length, and what the rest of this section keeps
 (Tom, R1154). Picking sets the hypotenuse, not a leg (Tom, R1170): the thumb is the distance from the pivot to the
-trace. The pick gives the trace three numbers, h, v and depth, where a write would give x, y and z in a unit (Tom,
+pick. The pick gives the picked point three numbers, h, v and depth, where a write would give x, y and z in a unit (Tom,
 R1158).
 
 **3. The legs, derived, and the readings.** The thumb being the hypotenuse, the legs are its shares, derived from it
@@ -335,13 +349,13 @@ vertical; the legs in terms of it are h = 1/√(1 + s²), v = s/√(1 + s²). Th
 has, and no reading uses it, since every reading is a ratio of legs (§9, "Pythagoras, from no standpoint and from
 one"). Scaling every length moves no reading (G1, G13).
 
-**4. The turn.** Turn the trace about the pivot. The turn is how the DHV draws the sweep; for the read the sweep is the
+**4. The turn.** Turn the picked point about the pivot. The turn is how the DHV draws the sweep; for the read the sweep is the
 heat map, given at every reading at once (R1540, R1541, R1546). The sweep is the read (Tom, R1126): continuous and with
 no size. A turn keeps the distance from the pivot, the hypotenuse, so the thumb picked is the thumb
 kept, and the legs stay its shares, h² + v² = 1, in every direction. That is the turn keeping its length, not a
 circle drawn, and it is not free: a sweep that is one motion repeated, continuous, and comes back after a full turn keeps exactly one inner product, and in it the length is h² + v² = 1 with the legs square (the
 archived *Observation from Somewhere*, Proposition 3(g); R263, R547). So the premise is that the turn is a rigid motion
-that returns. Kept in the sum measure instead (h + v = 1) the trace would stand on a straight edge, in the
+that returns. Kept in the sum measure instead (h + v = 1) the picked point would stand on a straight edge, in the
 largest-component measure on a square, and each gives another heat per unit of slope; only the round one gives step 5's.
 Every rational direction with rational shares comes from one half-slope t, h = (1 − t²)/(1 + t²), v = 2t/(1 + t²)
 (G3). Counted by its own heat the sweep is even, since nothing else is there to count it against (R327, R331).
@@ -377,9 +391,9 @@ s·ds/(1 + s²), which never closes, so the heat has a median and no mean (§3; 
 **8. The total and the two ends.** The heat summed over the whole sweep, home to horizon, by the DHV, is π/2 (Ω written
 as a number), the only place a constant enters,
 and no rational step reaches it: of all rational half-slopes only 0 and 1 ever come back home (G8). Divided by it, the
-heat becomes the law (1/Ω)·1/(1 + s²), totalling 1. So the trace is Ω, the pivot 1/Ω, and they multiply to 1 (§9, "The
-two points: Ω and 1/Ω"). That the product is 1 is arithmetic; that Ω and 1/Ω sit at the two points, the trace marking the sweep's
-reach and the pivot pointing, is the paper's reading. Written as a number, Ω is the DHV's total, π/2, which no read holds or tends to and
+heat becomes the law (1/Ω)·1/(1 + s²), totalling 1. So the sweep is Ω, the pivot 1/Ω, and they multiply to 1 (§9, "The
+two points: Ω and 1/Ω"). That the product is 1 is arithmetic; that Ω and 1/Ω sit at the two points, the pick the sweep's
+centre and the pivot pointing, is the paper's reading. Written as a number, Ω is the DHV's total, π/2, which no read holds or tends to and
 no count reaches (R1524); the read has the sweep, not its total. Nothing performs the
 multiplication: the thumb is 1 in itself, and Ω and 1/Ω say how the sweep stands to it (R1389).
 
@@ -416,10 +430,10 @@ corner each leg is 1/√3 of the thumb. One thing changes from the plane: in one
 loop of turns comes back turned (§7, §8).
 
 **14. Calculus.** The pivot carries the rate, 1/(1 + s²), a fraction at every fractional s with no limit taken: the
-derivative. The rate needs no Ω; 1/Ω enters only as what makes the rate's total 1, and that is had only with the total. The trace carries the total, Ω: the integral, the completion. The turn between them is the fundamental
+derivative. The rate needs no Ω; 1/Ω enters only as what makes the rate's total 1, and that is had only with the total. The sweep carries the total, Ω: the integral, the completion. The turn between them is the fundamental
 theorem (§1, R1113).
 
-**15. Extents, and the first write.** A turn carries the trace through a chord; the pivot goes nowhere. Two looks, one
+**15. Extents, and the first write.** A turn carries the picked point through a chord; the pivot goes nowhere. Two looks, one
 kept, give a second extent, measured in thumbs: parallax (Tom, R1123, R1129; EYE), the smallest chain of step 16, a
 read, a link and a read (`papers/parallax.md` §5¾). A count of thumbs, or one amount
 carried in, turns that extent into a size. That is where the geometry hands over to physics, and physics hands back by
@@ -428,7 +442,7 @@ giving the next point to pick (Tom, R1127, R1128; §6, §7).
 **16. The next pivot: a chain.** Take the picked point as the next point taken, and pick again from it (Tom,
 R1387–R1390). Steps 1 to 15 then happen again there, whole: the same heat, corner, exchange and horizon, set down at a
 new place. It is the same stage (R1107), now about the new pivot; moving the pivot is the write, and with it comes
-parallax (R1426). A new pick from the same pivot moves no pivot: it recentres the stage (R1168), a new trace (R1328). Repeated, this is a chain of pivots, and a shape is such a chain.
+parallax (R1426). A new pick from the same pivot moves no pivot: it recentres the stage (R1168), a new sweep (R1328, R1590). Repeated, this is a chain of pivots, and a shape is such a chain.
 - *The sweep is the read, the link the write.* The sweep from a pivot is continuous, has a face, and is unmoved by
   scaling. It ends on the next pivot: what the read holds there is the direction to it; how long the next link is,
   against the last, is an extent, had once the link is walked (R1435). The stretch between the two pivots, step 2's thumb, has a size and no face; it is
@@ -467,7 +481,7 @@ equation" (§1): x² + y² + z² = r² divided by one coordinate is 1 + s² + s�
 the thumb.
 
 *Is the hypotenuse the radius?* "Radius" is the DHV's word for it (R1110): drawn from no standpoint, the hypotenuse is
-the radius of the sphere about the pivot through the picked point. In the single vantage it is the trace's distance from
+the radius of the sphere about the pivot through the picked point. In the single vantage it is the pick's distance from
 the pivot, one thumb for every pick, and a writer drawing them all sees a sphere of radius 1 (Tom, R1170: "the
 hypotenuse or radius").
 
@@ -658,7 +672,7 @@ facings joined. In space the join is more than a count: the eight facings are jo
 another (Tom, R1157). The point taken alone has every direction alike and no heat; the pick is what the heat, the
 corner and near and far are built about (§0, steps 1–2; R1286). The distance between them is assigned: it is the thumb, the hypotenuse, and the legs are derived
 from it, their ratios the readings (Tom, R1159, R1170). The first point is the pivot, 1/Ω, which points; the second, turned about
-it, is the trace, Ω, which marks the sweep's reach (§9, "The two points: Ω and 1/Ω"). From those two points and one
+it, is the sweep's centre, and the sweep is Ω (§9, "The two points: Ω and 1/Ω"). From those two points and one
 reading, the slope of the pointing, come the heat per unit of slope 1/(1 + s²) (the Cauchy), its corner and exchange, its horizon and missing mean, the
 total Ω and its joins into the semicircle, circle and sphere, and calculus's two halves (§0 walks through it in order;
 §3, "The Cauchy, by the two points"; §9). What the pick and the turn give is the stage; the paint is the world's.
@@ -882,7 +896,7 @@ Book I, Section VI) is the classical statement that no oval's cut-off area, so n
 equation, while the shape's points are rational.
 The two points of §9 ("The two points: Ω and 1/Ω") picture the split (R1113): the pivot's pointing is the slope, and the heat per unit
 of slope, 1/(1 + s²), is a derivative given in fractions; the heat summed over the whole sweep, Ω, is the integral, where the
-arctangent leaves them; so the pivot (1/Ω) is the derivative and the trace (Ω) the integral, the turn joining them the
+arctangent leaves them; so the pivot (1/Ω) is the derivative and the sweep (Ω) the integral, the turn joining them the
 fundamental theorem. Read the other way, the picked point turned steadily is the Riccati equation ds/dw = 1 + s², its steps of
 pointing exact by tangent addition, the arc it would trace (the DHV's drawing of the heat) the clock. One turn, one parameter: s′ = t + s² has none. Sources: d arctan s/ds = 1/(1 + s²); tan solves s′ = 1 + s²; the placing at the two points **a reading**.
 In each, the steps are the read's and the clock is the completion. **Exact** (the three runs, nothing killed in their
@@ -1069,14 +1083,14 @@ them; a stop makes a new home (§0; R327, R841), and a count of steps is a write
 arctangents the geometry looks like a table looked up; written in slopes composed by (s + a)/(1 − sa) it is the fan with
 its order in view. Tom (R1458): "actors sweep, they don't index. if your pivot is anchored, your sweep creates an irregular
 pologyon. if your sweep is not achored, your sweep has a new pivot." Whatever has a standpoint (and everything reads, R1065) engages the
-stage by sweeping, never by index: with its pivot anchored, focus after focus is a new trace from the same pivot, and the
+stage by sweeping, never by index: with its pivot anchored, focus after focus is a new sweep from the same pivot, and the
 path they draw is an irregular polygon, built forward and never closed by a read (§9, "A room swept from one place",
 R1413, R1427); with the pivot not anchored, the sweep has a new pivot, which is parallax (R1414, R1426). With the pivot stable there are two
 things going on (Tom, R1460: "with a stable pivot, you sweep between each trace. there are two things going on, the trace
-itself, and the sweep that connects each trace."): each trace, the fan from the pivot's home to a focus; and the sweep that
-connects one trace to the next, a turn counted from where the last ended, its slope composed with the last by (s + a)/(1 − sa)
-(R1328). Each trace starts a new zero (R327), so the connecting sweeps are relations between traces, never totals. The
-arctangent measures every direction as a total from one fixed home, so it runs the two together, and the connecting sweeps
+itself, and the sweep that connects each trace."): each sweep, the density map centred on a focus (R1590); and the turn that
+connects one sweep to the next, counted from where the last ended, its slope composed with the last by (s + a)/(1 − sa)
+(R1328). Each sweep starts a new zero (R327), so the connecting turns are relations between sweeps, never totals. The
+arctangent measures every direction as a total from one fixed home, so it runs the two together, and the connecting turns
 disappear into one number (Claude's reading of how the two points meet). The second objection: an angle's sine or arctangent is had only as a limit, a series or an iteration
 cut off at a chosen precision, π inside it, where a slope or a share is had in a fixed number of steps (finite arithmetic
 and, at most, a root; WOS, ARC); the pool engine ran its whole game with no trigonometric call (ENG, PEX). In Tom's words
@@ -1335,7 +1349,7 @@ contents (an array that reallocates, a table that rehashes) has to rebuild that 
   places at the heat's quantiles (§5).
 - Facing V is the near reading s, facing away from V the far reading 1/s; their product 1 is no facing, one thumb
   (§9, "Facing V and facing away from V"). Ω names the sweep (defined before §1, R1524); written as numbers, Ω and 1/Ω are the
-  DHV's totals, π/2 the heat's total and 2/π the mean share, held by no read or count. With the picked point turned a quarter turn about the point taken, the trace is Ω and the pivot 1/Ω
+  DHV's totals, π/2 the heat's total and 2/π the mean share, held by no read or count. With the picked point turned a quarter turn about the point taken, the sweep is Ω and the pivot 1/Ω
   (§9, "The two points: Ω and 1/Ω"). Ω and the one-length circle are the dual hemispherical vantage's, from no
   standpoint, nothing to do with reads and writes.
 - The Cauchy has no near and no far; H lays them over the read as an overlay (§5).
@@ -1511,13 +1525,13 @@ readings, the corner and the directions.
 
 **The Cauchy, by the two points.** The same law needs nothing but the two points of §9's "The two points: Ω and 1/Ω"
 (Tom, R1112). Turn the picked point a quarter turn about the pivot, the DHV's drawing (for the read the sweep is the
-heat map at once, R1546): the trace stands at the sweep's far side, the pivot at home points, and the reading is the
+heat map at once, R1546): the pick is the sweep's centre, the pivot at home points, and the reading is the
 pointing's slope s. Each step ds of slope carries heat ds/(1 + s²) (in the DHV's drawing, the arc the picked point
 traces), so the heat per unit of slope is
 1/(1 + s²) = h², the thumb's share squared: the Cauchy's shape, rational, no angle in it. The heat summed over the whole
 sweep is Ω,
-the trace; scaled by 1/Ω, the pivot, the heat becomes the law (1/Ω)·1/(1 + s²), whose total is (1/Ω) × Ω = 1. So
-the Cauchy's coefficient is the pivot, its total the trace, and it totals 1 because the two points multiply to 1. The
+the sweep itself; scaled by 1/Ω, the pivot, the heat becomes the law (1/Ω)·1/(1 + s²), whose total is (1/Ω) × Ω = 1. So
+the Cauchy's coefficient is the pivot, its total the sweep, and it totals 1 because the two points multiply to 1. The
 corner is where the heat is halved, Ω/2 each side, which is why it is the median; the horizon is the heat used up
 along v while the pointing's slope runs on without end, the heat finite and the slope not, which is why there is no
 mean; the exchange s ↔ 1/s is the heat read from its other end; and the lighthouse is the pivot as a lamp,
@@ -2443,7 +2457,7 @@ The sweep itself never changes: every quarter turn from home to its horizon is t
 same corner, whatever is being made (§1, "The stage is always the same"; a new pick only recentres it). What differs is
 how sweeps are organized: joined about one axis with one thumb, a circle; about every axis evenly, turns of one rigid
 kind, a sphere; about every axis with one singled out by spin, a spheroid; with the thumb or the pivot changing from
-sweep to sweep, an irregular shape (a perturbation, a new pivot, §9); from one pivot with new traces and no join, an
+sweep to sweep, an irregular shape (a perturbation, a new pivot, §9); from one pivot with new sweeps and no join, an
 open path (a room swept, §9). None of the shape lives in the sweep; all of it lives in the organization: which sweeps,
 about which axes, in what order, with what thumb, joined or not. That is §9's ways of synthesis seen from the shape's
 side, and it is why the Cauchy needs no mechanism (it is one sweep) and every closed shape does (it is many, organized).
@@ -2528,7 +2542,7 @@ is the DHV's account of motions, not a read.
   c = 2, 0.220 against ζ = 0.209), and repeated n times it is nζ. It closes only at c = 1.
 
 So a loop of a turn and a scaling comes home unchanged exactly when the scaling is in one length; the one-length circle is
-what a closed loop looks like on the DHV. **Checked** (BRL; the trace reading of ζ checked 10 Nov).
+what a closed loop looks like on the DHV. **Checked** (BRL; the sweep reading of ζ, then called the trace, checked 10 Nov).
 
 **Two boosts joined.** Along one axis two boosts share their fixed points, the stars straight ahead and behind, and each
 is a slide of the same pseudorapidity ξ, so their rapidities add and the velocity law, (β₁ + β₂)/(1 + β₁β₂), is the
@@ -2870,56 +2884,56 @@ SHV and reached by no count (R1043, R1524).
 
 **The two points: Ω and 1/Ω.** Where the two ends sit has a plain picture (Tom, R1110). Take a point and pick
 another one thumb off (§0), and turn the picked point one quarter turn about the first. The sweep has one face, not two.
-The point taken is the pivot, the standpoint, and never moves; the point picked is the trace, which stands at the
-sweep's far side and faces the pivot. The trace is Ω: for a distance of one thumb it is the heat summed over the sweep
+The point taken is the pivot, the standpoint, and never moves; the point picked is the sweep's centre (R1590: what is
+picked is the sweep, the whole density map, centred there). The sweep is Ω: for a distance of one thumb it is the heat summed over the sweep
 (in the DHV's drawing, the length of the arc). The pivot is 1/Ω. Ω walks the arc; 1/Ω points to it (Tom, R1110), a
-picture R1546 supersedes: the sweep is not walked, it is a heat map, so the trace marks the sweep's reach and the pivot,
+picture R1546 supersedes: the sweep is not walked, it is a heat map, so the pick is the sweep's centre and the pivot,
 at home, points at it. The
 DHV, drawing the circle whole, names the same two points the centre and, by the distance between them, the radius;
-those are its words, and describing the SHV in them is the trap (Tom, R1110). The SHV's own words are the trace and the
-pivot, the one at the sweep's far side and the other at home, pointing. Multiplied, the two give 1, with no facing, the same 1 as near times far. So the
+those are its words, and describing the SHV in them is the trap (Tom, R1110). The SHV's own words are the sweep and the
+pivot, the one the density map centred on the pick and the other at home, pointing. Multiplied, the two give 1, with no facing, the same 1 as near times far. So the
 two points are not just a length of 1: each has a meaning (Tom: "It's not just a bar of 1."). The pivot stays
-at home, so 1/Ω there is not a distance; it is the thumb measured against its trace, 1 over Ω, held at the pivot (a
+at home, so 1/Ω there is not a distance; it is the thumb measured against its sweep, 1 over Ω, held at the pivot (a
 reading). Ω × 1/Ω = 1 is arithmetic; what is new is where the two numbers sit: on the two points (R1110, R1153),
 while the facings stay the near and far readings, s and 1/s.
 
 **Which is the read and which the write.** It is tempting to give the two ends to the two acts, the write Ω and the
 read 1/Ω (Tom asked it so, R1322). They do not sort that way. Both ends belong to the read: a read has a face (R1316),
-and its one sweep has the pivot pointing (1/Ω) and the trace at the sweep's far side (Ω), facing V reading s and facing away reading
+and its one sweep has the pivot pointing (1/Ω) and the sweep (Ω), centred on the pick, facing V reading s and facing away reading
 1/s. A write has no face (R1039), so it cannot be either end, and it is discrete and finite, where Ω, as a number, is the DHV's
 total, which no read uses and no count reaches (R807, R1524). What has no face is what the two ends leave together: s × (1/s) = 1 and Ω × 1/Ω = 1, both facings
 at once, no facing, the discrete value of one thumb (R1033, R1042). That faceless 1 is the write. In the cycle
 (R1319): a read takes a face, its slope now, 1/Ω a pointing; the write records it as a faceless 1 and joins the pool;
-the next read takes a face again within the pool. Read as calculus (R1113), the pivot's rate is the read, the trace's
+the next read takes a face again within the pool. Read as calculus (R1113), the pivot's rate is the read, the sweep's
 total Ω (π/2) the DHV's sum, which no count of writes reaches and no read computes, and each counted 1 a write. A reading, put together from
 the rulings named (Claude's, R1322; Tom: "Yes, add your clarification"). In Tom's words (R1323): **the trace and the pivot are the
-read of the write's thumb.** The thumb is the bar, a write (R1126), the faceless 1; read, it parts into two faced ends,
+read of the write's thumb**; since R1590 the trace is the sweep. The thumb is the bar, a write (R1126), the faceless 1; read, it parts into two faced ends,
 and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω, which stays the read's limit. Where the thumb
 sits in a shape with many pivots, one a link, is "A shape is a chain of pivots" below (R1387).
-A second value is connected by the same thumb and a new trace (Tom, R1328): the pivot shared, the length one thumb, the
-new trace starting where the last one ended. What is counted is traces, never thumbs: one thumb is read again and again.
-Where the last trace ended sorts the join. Stopped partway, at a slope s, that place is the new zero (R327) and the next
-trace is read from it, s ⊕ a exact and rational, the read's own composition (and a new pick from the same taken point,
-R1168). Taken to the end of its facing, a trace's heat thins to the horizon, which no read reaches, so starting the next facing
+A second value is connected by the same thumb and a new sweep (Tom, R1328, where it was "trace"; R1590): the pivot
+shared, the length one thumb, the new sweep centred where the last one ended. What is counted is sweeps, never thumbs:
+one thumb is read again and again. Where the last sweep ended sorts the join. Stopped partway, at a slope s, that place
+is the new zero (R327) and the next sweep is read from it, s ⊕ a exact and rational, the read's own composition (and a new pick from the same taken point,
+R1168). Taken to the end of its facing, a sweep's heat thins to the horizon, which no read reaches, so starting the next facing
 there (the horizon of one the home of the next, s turned to −1/s) is the DHV's join (R1105): four close the circle, 4Ω,
-and eight the sphere with a third leg, round because every trace is the one thumb's. A step that moves the pivot to the
-trace's end is not this join: nothing turns, lengths add, a count of thumbs (parallax, the walk, the contact's sum). A
+and eight the sphere with a third leg, round because every sweep is the one thumb's. A step that moves the pivot to the
+pick is not this join: nothing turns, lengths add, a count of thumbs (parallax, the walk, the contact's sum). A
 reading (Claude's, R1328; Tom: "Same thumb new trace", "Yes, add it and merge").
-And a trace that does not complete is a perturbation (Tom, R1329), where it falls short in length, not in direction. A
-trace stopped short of the horizon, the same thumb, is still on the round, a shorter piece of the one arc, composed on by
-s ⊕ a: a partial sweep, nothing bent. A trace whose reach at a direction is not the one thumb, r(θ) = exp(f(θ)), ln r =
+And a sweep that does not complete is a perturbation (Tom, R1329, of the trace), where it falls short in length, not in direction. A
+sweep stopped short of the horizon, the same thumb, is still on the round, a shorter piece of the one arc, composed on by
+s ⊕ a: a partial sweep, nothing bent. A sweep whose reach at a direction is not the one thumb, r(θ) = exp(f(θ)), ln r =
 a₀ + f(θ), is the circle perturbed, the shape (SHG, R291): the radial map moves no direction, so the read's heat by
 direction stays the Cauchy at every strength and only the heat counted along the outline changes; the size, a₀, is in no
 ratio, the shape, f's modes n ≥ 1, read from ratios of reaches. The perturbation is write geometry, the thing's own
-(R1313): the thumb stays one thumb, and what the trace meets short of it or past it is the thing's. A third shortfall, joined
+(R1313): the thumb stays one thumb, and what the sweep meets short of it or past it is the thing's. A third shortfall, joined
 facings that do not come home, is not a shape but the sphere's leftover turn (holonomy, §8). A reading (Claude's, R1329;
 Tom: "If the trace does not complete, than it it is a pertibation", "Yes, add it and merge").
-But the pivot a trace starts from cannot read its shortfall (Tom, R1331: "a pertibation requires a new pivot and a new
+But the pivot a sweep starts from cannot read its shortfall (Tom, R1331: "a pertibation requires a new pivot and a new
 thumb"). From one pivot a read has directions only; the reach along a direction is an amount, so every direction reads
 alike whether the reach is one thumb or not (SHG's caveat: the modes come from ratios of reaches the payload or other
 standpoints supply). A perturbation is read from a new pivot, the same part met along two directions (parallax, the first
 look kept in a write, R1324), and the reach that crossing gives is a new thumb, H₂ against H₁, a ratio of thumbs. The same
-thumb and a new trace give only the round (R1328); whatever is not round takes the thumb itself changed, had only from
+thumb and a new sweep give only the round (R1328); whatever is not round takes the thumb itself changed, had only from
 elsewhere. Free from one pivot is the outline's edge as directions, the silhouette: the outer boundary with no reach. So a
 read describes a shape as much as is star-shaped from where it stands and no more, and even that only in directions;
 every bump is held by more than one standpoint. A highly irregular shape sorts three ways: rough but star-shaped, many
@@ -2939,8 +2953,8 @@ from outside give its convex hull and leave the fold open. Classical throughout;
 cut).
 
 **One thumb, one facing, and synthesis.** The round is the one shape that costs nothing past the thumb (R1332):
-one pivot, one thumb, traces joined end to start, four facings home at 4Ω, with no new pivot and no new thumb, since every
-trace is the same length and nothing has to be compared; every other shape costs a new pivot, a new thumb and a kept look
+one pivot, one thumb, sweeps joined end to start, four facings home at 4Ω, with no new pivot and no new thumb, since every
+sweep is the one thumb's and nothing has to be compared; every other shape costs a new pivot, a new thumb and a kept look
 (R1331), the more so the further from round. But past one facing is a synthesis, and a read does not synthesize (Tom). A
 read holds one facing, keeps nothing (R652, R1319), and composes only within it (s ⊕ a, short of the horizon, R1328); the
 joins of facings are the DHV's (R1105), and the DHV is a synthesis (R1239). A facing here is one quarter turn, home to
@@ -2985,7 +2999,7 @@ does not have, and reaches only some shapes:
 | Way | What it builds | What it adds |
 | --- | --- | --- |
 | facings joined | the semicircle, circle and sphere (2, 4, 8 facings; R805, R1114) | the signs, and the turn's total to close the round |
-| a new trace from the same pivot | a second value, s ⊕ a (R1328) | nothing past the sweep; stopped partway it stays a read |
+| a new sweep from the same pivot | a second value, s ⊕ a (R1328) | nothing past the sweep; stopped partway it stays a read |
 | a new pivot | a perturbation's shape, in the baseline (R1324, R1331; PTB) | a step between the pivots |
 | more pivots | a fold placed whole (PTB: four for the U octagon) | the pivots' places |
 | silhouettes from outside | the convex hull (PTB: 16.006 against the U's 13) | nothing, and the fold stays open |
@@ -3005,7 +3019,7 @@ keep places, silhouettes keep the edges of many reads together, a count keeps st
 signs. It never completes a count, being discrete in its writes (R1334), so it closes a shape only as a limit: RWC's
 orbits miss closing by the step squared. A synthesis needing a completion, the round closed with its total (π,
 e^(iπ) = −1), is had exactly only at the limit, on paper. So the targets sort in two, not the ways (WOS, below): those
-reached in finitely many steps (whatever new traces, new pivots, more pivots, polygon silhouettes and counts give), and
+reached in finitely many steps (whatever new sweeps, new pivots, more pivots, polygon silhouettes and counts give), and
 those needing the round's total. As R1346 requires, no
 statement is made about what takes the cycle; whether the world does is the central hypothesis's question (R1320). That
 the other ways are forms of the cycle is a sorting by hand, not a test: a check that could fail is to write each way out
@@ -3037,7 +3051,7 @@ and holds no time (D2; §6, "Motion, from reads"); a clock cannot live inside it
 
 The read's own clock is the *heat trail*. Each new pick from the same pivot is a new sweep, the heat recentred on it
 (R1167; "A room swept from one place", below), and the trail is what those sweeps make together: a synthesis of Cauchy
-reads, one of the ways a sweep is synthesized (R1346), counted by its traces, never its thumbs (R1328). Its count is the
+reads, one of the ways a sweep is synthesized (R1346), counted by its sweeps, never its thumbs (R1328). Its count is the
 discrete half; the heat it carries from one sweep to the next, the same Cauchy heat each time, is the continuous half.
 It is not a read, which synthesizes nothing (R1332), and it is not the DHV: it stays anchored to its pivot and never
 completes. Checked exactly (CLK, `plans/clk-plan.md`, H1–H3): a trail stepped by one rational slope a, the sweep kept as
@@ -3126,7 +3140,7 @@ each side (§5), depends on the pivot: only a circle read from its centre has on
 This keeps the paragraph above ("Which is the read and which the write"): the write is still the faceless 1, the thumb,
 and both ends are the read's accounts. What is new is where it sits. The thumb is each link of a chain, and the
 one-pivot round is the special shape in which every sweep turns alike and every thumb equals the last, so that one pivot
-can stand for all. It also joins three earlier rulings into one: the same thumb with a new trace (R1328), a
+can stand for all. It also joins three earlier rulings into one: the same thumb with a new sweep (R1328), a
 perturbation needing a new pivot and a new thumb (R1331), and the cycle among the ways of synthesis (R1348).
 
 *Tested* (CHN, R1388): the chain checked exactly, nothing killed; the run is in `papers/reads-and-writes-runs.md`, §2.
@@ -3237,11 +3251,11 @@ for it yet.
 *A room swept from one place* (R1413; Tom: "When you sweep the room you focus on various things in the room, that is
 each pivot, creating an irregular path or shape, closure is not needed", then "Yes, the pivot is where your standing,
 your tracing with the same pivot"). **The pivot is where the observer stands; sweeping a room is tracing with that same
-pivot.** Each thing focused on is where one trace stops and the next starts (R1328): the same thumb, a new trace, the
+pivot.** Each thing focused on is the centre of a new sweep (R1328, R1590): the same thumb, a new sweep, the
 stop a new zero (R327), the stage recentred on it (R1167). The foci make an irregular, open path, and nothing requires it
 to close. What follows is Claude's reading, not ruled.
 
-- **The path is a chain of traces, not of pivots.** Its legs compose by s ⊕ a, exact and rational, the read's own
+- **The path is a chain of sweeps, not of pivots.** Its legs compose by s ⊕ a, exact and rational, the read's own
   composition. It holds directions and the turns between them, no lengths: nothing has been walked, so the path is a shape
   in turns, not in places. A new pivot is a step, and with it parallax and a length (the chain of pivots above).
 - **Closure is not needed.** A read closes nothing (R837), and the rounds came from a count kept along the chain, never
@@ -3253,7 +3267,7 @@ to close. What follows is Claude's reading, not ruled.
   (§8, HOL), told here without eyes (R1426).
 
 **Parallax is the change of the pivot** (Tom, R1414: "Parallax is the change of the pivot"). The same pivot with a new
-trace is a sweep; a new pivot is parallax. As R1324 and R1392 have it, a new taken point is parallax, the smallest chain
+pick is a new sweep; a new pivot is parallax. As R1324 and R1392 have it, a new taken point is parallax, the smallest chain
 of pivots. Claude's reading, not ruled: a sweep gives turns only, nothing placed; moving the pivot is a step, a count of
 thumbs, a write, and the two reads held across that link place a thing, B/d = 1/s₁ + 1/s₂, a distance in links.
 
@@ -3289,7 +3303,7 @@ irregular is the paint and the path.
 
 *An irregular polygon is built by parallax too* (R1423; Tom: "The irregular polygons also use paralax of they reset the
 pivot"; "Add it"). One pivot describes, in directions, only what is star-shaped from it (R1331). A regular polygon has
-such a point, its centre, so traces from one pivot reach every corner; an irregular one often has none, and part of its
+such a point, its centre, so sweeps from one pivot reach every corner; an irregular one often has none, and part of its
 outline is hidden or turns back from any one pivot, so the pivot has to be reset, and each reset is a link counted with a
 read at either end: parallax (R1414). The runs show it: one pivot saw 72% of the U and 38% of a spiral, the chain all of
 both (CHN); a U octagon was seen whole from two pivots and placed whole only from four (PTB). Claude's reading, not
@@ -3300,7 +3314,7 @@ part and parallax the rest. Sources: the traverse (R1407).
 eleven runs behind it are the record, kept in the order they were run in `papers/reads-and-writes-runs.md`, §3, and two
 of their answers were overturned on the way. This is where they came out, and the place to start. It makes no new claim.
 
-1. **A finite target takes a finite cycle.** Every way of making a sweep into a larger shape (a new trace, a new pivot,
+1. **A finite target takes a finite cycle.** Every way of making a sweep into a larger shape (a new sweep, a new pivot,
    more pivots, a polygon's silhouettes, a count of steps, the join of four facings) comes out as reads and kept writes
    in exact fractions, with no angle, root or limit, whenever the target's total is a fraction (WOS). The sorting is
    by the target, not by the way.
@@ -3343,7 +3357,7 @@ run, are in `papers/reads-and-writes-runs.md`, §3.
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,
-its pivot 1/Ω pointing and its trace Ω at the sweep's far side; the join adds sweeps and changes nothing a sweep does. A read is one
+its pivot 1/Ω pointing and its sweep Ω centred on the pick; the join adds sweeps and changes nothing a sweep does. A read is one
 sweep; the semicircle, circle and sphere are the DHV's joins of sweeps (R1105). Two precisions go with it. In space a
 facing is an octant swept by the two thumbs together, and its Ω is an area, 3Ω − 2Ω = Ω (Girard), so 8Ω = 4π is the same
 number in another measure. And in space the join is more than a count: turns in one plane compose in either order,
@@ -3352,7 +3366,7 @@ what the sphere's join adds beyond eight sweeps.
 
 **The two points' roles, the legs and the facings.** The two points do opposite work (R1324). The taken point is the
 pivot: it stays put through a sweep, carries no distance, and is where the read stands; taking a new one is parallax,
-which places things and needs the earlier look kept in a write. The picked point is the trace: it sets the thumb, as the
+which places things and needs the earlier look kept in a write. The picked point is the sweep's centre (R1590): it sets the thumb, as the
 hypotenuse (R1170), and with it the corner and the focus; picking a new one recentres the same stage and gives new
 directions, no place (R1167, R1168). With the thumb the hypotenuse, its legs are the shares h and v, and they set the
 range of every v and h relation one facing holds, from all of h to all of v, h² + v² = 1 (Tom, R1324): one facing is
@@ -3364,11 +3378,11 @@ the rulings named (Claude's, R1324; Tom: "Yes, add it and merge").
 
 **Two points, turned, and all of it.** Strip it to what it is: an extent is two points (Tom, R1131). By itself an
 extent has no geometry; the sweep and the extent together create it (Tom, R1130). Turn two points about one of them and
-the one is the pivot, 1/Ω, pointing, the other the trace, Ω, standing at the sweep's far side. Everything in this section and §3 follows from
+the one is the pivot, 1/Ω, pointing, the other the sweep, Ω, centred on the pick. Everything in this section and §3 follows from
 that turn and one reading, the pointing's slope s = v/h, with no angle, no trigonometric function, no circle drawn, no V
 and no unit:
 
-- the trace's place, h = 1/√(1 + s²), v = s/√(1 + s²), the one square root, because the trace stays one thumb out;
+- the picked point's place, h = 1/√(1 + s²), v = s/√(1 + s²), the one square root, because it stays one thumb out;
 - its heat per unit of slope, ds/(1 + s²) = h²·ds (in the DHV's drawing, the arc the picked point traces,
   √(dh² + dv²)), so the even sweep's heat on the slopes is the Cauchy's
   shape, before any constant;
@@ -3376,7 +3390,7 @@ and no unit:
 - the horizon and no mean, since s·ds/(1 + s²) does not close as the pointing runs on;
 - the total Ω, the only place a constant enters, the law (1/Ω)/(1 + s²) totalling 1 because the two ends multiply to 1;
 - the joins: two, four and eight sweeps the semicircle, circle and sphere, 2Ω, 4Ω, 8Ω;
-- calculus's two halves, the pivot's rate and the trace's total, joined by the fundamental theorem (§1).
+- calculus's two halves, the pivot's rate and the sweep's total, joined by the fundamental theorem (§1).
 
 What the turn gives is the stage, the same for every world (R1107); the paint that lands on it is the world's (R1119).
 (d(arctan s)/ds = 1/(1 + s²) and the rest); that all of it is two points turned, one at Ω and one at 1/Ω,

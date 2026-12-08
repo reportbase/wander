@@ -214,36 +214,36 @@ turn, s and 1/s, and keeps their product, 1 at every point of the turn.
 **One point taken, one point picked.** There is a plainer way to see where Ω and 1/Ω live, and it starts from less
 than a thumb. Take any point: it is where you stand. From it, pick another point, any point, and give the distance
 between them one thumb (Tom, R1157). Turn the picked point a quarter turn about the first. The sweep has one face, not
-two. The point you took is the pivot: it never moves. The point you picked is the trace: it marks the sweep's reach, and
-it faces the pivot. So the trace is Ω and the pivot is 1/Ω. Nothing walks the arc (R1546): the sweep is a heat map, given
+two. The point you took is the pivot: it never moves. The point you picked is the sweep's centre: picking it picks the sweep,
+the whole density map centred there, and it faces the pivot. So the sweep is Ω and the pivot is 1/Ω. Nothing walks the arc (R1546): the sweep is a heat map, given
 at every reading at once, and the arc is only how the whole circle's drawer pictures it; the pivot stays at home and points. Someone drawing the
 whole circle would call these the centre and the radius, and they would not be wrong; but those are the dual
 hemispherical vantage's words, and describing a single vantage in them is the trap. From one vantage there is only a
-point that walks and a point that points. Alone, before anything is picked, the point taken has every direction from
+sweep and a point that points. Alone, before anything is picked, the point taken has every direction from
 it and every one alike: no heat, no corner, nothing near or far. The heat builds out only about the pick (R1286, R1496).
 Multiply the two and you get 1, with no facing, the same one thumb that near times far gave. The two points are not just
 a length of one thumb any more: each means something. (The pivot goes nowhere, so its 1/Ω is not a distance it travels;
-it is the thumb held against its own trace, one over Ω. And Ω × 1/Ω = 1 is only arithmetic; what is new is where each
+it is the thumb held against its own sweep, one over Ω. And Ω × 1/Ω = 1 is only arithmetic; what is new is where each
 number sits.)
 
-The thumb is the distance from you to the trace (Tom, R1170): picking the second point sets it, and the turn keeps it.
+The thumb is the distance from you to the pick, the sweep's centre (Tom, R1170): picking the second point sets it, and the turn keeps it.
 The legs are derived from it, shares of the thumb, and the reading s is their ratio, how tall against how far across.
 Laying the thumb along a leg instead would make the reading a leg and the arithmetic cleaner, but picking does not do
 that, and the turn would not keep it; so there is one way, the less clean one, and it is the one picking gives.
 
 So the turn is one sweep with two points, each with a job. Everything round is that sweep joined: two facings make the
 semicircle (2Ω, the writer's π), four the circle (4Ω), eight the sphere (8Ω, the writer's 4π). Every sweep in the join
-is still one sweep, one point walking and one pointing; joining adds sweeps and changes none of them. A read is one
+is still one sweep with one point pointing; joining adds sweeps and changes none of them. A read is one
 sweep, and the semicircle, circle and sphere are the dual hemispherical vantage's joins. In space two things change. A
 facing there is an octant, swept by two thumbs together, and its Ω is an area (three right angles less two, Girard's
 count), so the sphere's 8Ω is the same number in another measure. And turns in different planes do not compose in
 either order: a loop through them comes back turned, which is what the sphere adds beyond eight sweeps.
 
-The two points give the Cauchy too. The pivot points at the trace, and the reading is the slope of the pointing. Each
-small step of pointing moves the trace on by ds/(1 + s²), so the walk counted against the pointing is 1/(1 + s²), the
-thumb's share squared: the Cauchy, with no angle in it. Its whole walk is Ω, the trace; scaled by 1/Ω, the pivot, it
-totals 1. The corner is the trace halfway along its walk; the horizon is where the pointing runs off without end while
-the walk stays finite, which is why there is no mean. One walks, the other points, and the Cauchy is the one counted
+The two points give the Cauchy too. The pivot points into the sweep, and the reading is the slope of the pointing. Per
+step ds of pointing the sweep holds heat ds/(1 + s²), so its density against the pointing is 1/(1 + s²), the thumb's
+share squared: the Cauchy, with no angle in it. The whole of it is Ω, the sweep; scaled by 1/Ω, the pivot, it totals 1.
+The corner is where the sweep's heat is halved; the horizon is where the pointing runs off without end while the heat
+stays finite, which is why there is no mean. One is a density, the other points, and the Cauchy is the one counted
 against the other. The slope, the Cauchy, the corner, the horizon with no mean, the total Ω and the semicircle, circle
 and sphere joined from it: every one of them follows from one point taken and one point picked from it. It takes no
 angle, no circle and no unit. What the turn makes is the stage; what lands on it is the world's.
@@ -281,8 +281,8 @@ facing at all, the discrete, faceless value of one thumb (Tom, R1042). The −1 
 the turn; the readings, multiplied, carry none, as facing V and facing away from V at once leave none.
 
 So which is the read and which the write? Not Ω the write and 1/Ω the read. Both ends belong to the read: it has a
-face, and its one sweep has the pivot pointing (1/Ω) and the trace at the sweep's far side (Ω). The write has no face, and what has no
-face is what the two ends leave together, 1, one thumb (Tom, R1322). Put the other way round: the trace and the pivot
+face, and its one sweep has the pivot pointing (1/Ω) and the sweep itself, centred on the pick (Ω). The write has no face, and what has no
+face is what the two ends leave together, 1, one thumb (Tom, R1322). Put the other way round: the sweep and the pivot
 are the read of the write's thumb (Tom, R1323). The thumb is the write, the faceless 1; read, it parts into two faced
 ends, and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω; Ω is the sweep, and π/2 its DHV total, never the read's (R1524).
 
@@ -296,22 +296,22 @@ one thumb, Euler's identity needs no circle, no angle, no π and no e: a horizon
 just H and V, with one more degree of freedom.
 
 The two points do different work (R1324). The point taken is the pivot: it stays put, carries no distance, and is where
-the read stands; take a new one and that is parallax. The point picked is the trace: it sets the thumb as the
+the read stands; take a new one and that is parallax. The point picked is the sweep's centre: it sets the thumb as the
 hypotenuse, and with it the corner; pick a new one and the same stage is recentred. With the thumb the hypotenuse, its
 legs h and v set every relation one facing holds, from all of h to all of v. More facings close the shape, two the
 semicircle, four the circle, eight the sphere, but they do not add a dimension; the legs do. Four facings of h and v
 close the circle and stop there; the sphere takes a third leg, v₂, and eight facings of it.
 
-How is a second value joined to the first? By the same thumb and a new trace (Tom, R1328): the pivot shared, the length
-still one thumb, the new trace starting where the last one ended. So what is counted is traces, never thumbs. A trace
-stopped partway makes a new zero, and the next runs on from it, s ⊕ a, exactly. A trace run to the end of its facing
+How is a second value joined to the first? By the same thumb and a new sweep (Tom, R1328): the pivot shared, the length
+still one thumb, the new sweep centred where the last one stopped. So what is counted is sweeps, never thumbs. A sweep
+stopped partway makes a new zero, and the next is composed on it, s ⊕ a, exactly. A sweep open to the end of its facing
 meets the horizon, which no read reaches, so the next facing joined there is the dual hemispherical vantage's join, and
-four of them close the circle, round because every trace is the one thumb. And a trace that does not complete is a
+four of them close the circle, round because every sweep is the one thumb's. And a sweep that does not complete is a
 perturbation (Tom, R1329), where it falls short in length: its reach at a direction is not the one thumb, and that is
 the circle perturbed, a shape, r = exp(f(θ)). No direction moves; the shape is the thing's own, write geometry, and its
-size is in no ratio. A trace short only in direction is not a perturbation, just a shorter piece of the same arc.
+size is in no ratio. A sweep short only in direction is not a perturbation, just a shorter piece of the same arc.
 
-But the pivot a trace starts from cannot see its own shortfall (Tom, R1331): from one pivot a read has only directions,
+But the pivot a sweep is read from cannot see its own shortfall (Tom, R1331): from one pivot a read has only directions,
 and how far each reach gets is an amount, so every direction reads alike whether the reach is one thumb or not. A
 perturbation is read only from a new pivot, a second standpoint kept in a write, and the reach that crossing gives is a
 new thumb. The same thumb gives only the round. That makes the circle the one shape that costs nothing past the thumb
@@ -326,7 +326,7 @@ the limit's). Held by a read–write cycle, it is discrete in what is written an
 turns, never whole at once. No read settles it: past the corner a read cannot tell discrete writes from a continuum.
 
 A sweep is synthesized into larger shapes, and that can be done in various ways (Tom, R1346). Each way adds one thing
-the sweep does not have and reaches only some shapes: facings joined add the signs and give the round; a new trace gives a
+the sweep does not have and reaches only some shapes: facings joined add the signs and give the round; a new sweep gives a
 second value; a new pivot adds a step and gives a perturbation, in the baseline; more pivots give a fold; silhouettes
 give only the convex hull; a count of steps gives a size in strides. Nothing here says what does the synthesizing; a read
 takes none of these ways, since it keeps nothing and joins nothing. The read–write cycle is a way too (R1348): it adds
@@ -344,7 +344,7 @@ fractions, unmoved by place, facing and size, and rebuilt exactly from them (CHN
 A pivot is where a face stands (R1405): its read, faced at the next pivot, holds one hemisphere, while the shape, with no
 face, may turn the whole way round it (R1398). That whole turn is reached by a second face, read from the point one link
 behind, which takes it as its own half turn (CHN run 5, III.20); the chain is faces joined by writes. A room swept from
-where one stands is one pivot with many traces (R1413): each thing focused on a new trace and a new zero, the path open
+where one stands is one pivot with many sweeps (R1413): each thing focused on a new sweep and a new zero, the path open
 and irregular, with no closure needed. Parallax is the change of the pivot (Tom, R1414): the pivot's move is the write,
 its size the only scale, and the distance comes counted in moves (R1426). A shape's irregularity is what one face cannot
 see and a moved pivot reveals; the circle is the one shape needing no move, and the DHV holds any shape whole, as
@@ -356,7 +356,7 @@ The framing of this section is Tom's (SPN R1017, R1018, R1020–R1024, R1026, R1
 that give a facing "a half turn" (R233, R450, `facing.html`'s facing turning to 180°) predate it and are to be
 brought to it. Since R1043 the two facings are the near and far readings, s and 1/s, and since R1435 they are the two halves of one
 facing, a quarter turn; since R1110 Ω and 1/Ω sit at
-the two points, the trace and the pivot, and not on the facings; since R1153 and R1157 the two points are one taken and
+the two points, the pick (the sweep's centre) and the pivot, and not on the facings; since R1153 and R1157 the two points are one taken and
 one picked from it, not a bar, and since R1170 the pick sets the thumb as the hypotenuse (R1161's thumb on a leg withdrawn).
 
 ## 8. What needs a face, and what does not
