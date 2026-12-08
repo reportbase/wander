@@ -105,7 +105,12 @@ in half whatever H is. That one declaration, with no V, lays both spaces: the ne
 of the thumb as much as the second, and the far field in ratios, each halving holding the same heat as the one before,
 logarithmic when given a value (§5, "Near and far"). So there are two declarations, one each: the DHV declares V = H and
 gets the unit circle and trigonometry; the read declares nothing of V, only its thumb the median, and gets the near
-field in proportion and the far field in ratios.
+field in proportion and the far field in ratios. Neither declaration is clean (R1580; Tom: "So shv and dhv have their
+declarations. Neither is clean. The only thing that is clean is when V and H is know, such as a held completed
+shape."): each stands in for a breadth not known, the DHV's V = H for the other's true V\*, the read's median for
+wherever the thing read actually lies. The one case that declares nothing is a completed shape held whole, V and H both
+known (the apple held and turned, §1, "Four things"): its proportion V/H is its own, had and not declared, and the turn
+of it is known. Its amount in a unit still needs a unit carried in.
 
 ## Start here: the mean and the median
 
@@ -1263,7 +1268,7 @@ median and the absence of any mean are what a read with no breadth in it is.
   walking to the rim, where at contact the slope runs out to the horizon (§6, "Two ways to arrive"). So the
   other's V is **knowable**: the end exists and can be met. It is not known, since the far hemisphere stays turned away;
   each holds the other's front only.
-- *The human holds the apple and turns it.* The turn makes the Cauchy: a uniform turn, read as the slope v/h against the
+- *The human holds the apple and turns it.* (The one case of the four with no declaration in it, R1580.) The turn makes the Cauchy: a uniform turn, read as the slope v/h against the
   line of sight, is the Cauchy whatever the apple's shape, the shape only the paint. The hand holds the back as the eye
   holds the front, so both hemispheres are in reach and the turn is known; the apple is a thing with a size, held, and in the hand
   the apple's V is **known**: held whole. Its amount in a unit needs a unit carried in, and its exact amount is the limit of §6.

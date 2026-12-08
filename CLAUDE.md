@@ -119,6 +119,7 @@ In brief (each in full in `docs/files.md`):
 Collected from the rulings (each tagged with the nearest ruling; the ruling and its words in `docs/files.md` and SPN).
 Where two conflict, the later ruling stands.
 
+- Neither vantage is clean: name the declaration each rests on (the DHV's V = H, the read's median); only a completed shape held whole, V and H known, declares nothing. (R1580)
 - The read never has a V: it declares its thumb the median, which lays the near field in proportion and the far field in ratios; set that beside the DHV's assigned V = H. (R1578)
 - Say trigonometry is the DHV's because it declares V equal to H, which creates the unit circle; a read has no V and no trig; never set a trig form down without that declaration named. (R1577, R1579)
 - Distance alone culls a pull only over a sheet or round a bounded cluster; never say the Cauchy culls a pull through evenly filled space, or that opposite directions cancel there by themselves. (R1576)

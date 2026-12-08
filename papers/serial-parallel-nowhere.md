@@ -7755,6 +7755,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1580** (8 Dec 2026; Tom: "So shv and dhv have their declarations.  Neither is clean.   The only thing that is clean
+  is when V and H is know, such as a held completed  shape."): **neither declaration is clean; only a completed shape
+  held whole, V and H both known, declares nothing.** The DHV's V = H (R1579) stands in for the other's true V\*; the
+  read's median (R1578) for where the thing read lies. Held whole, the shape's V/H is its own, had and not declared, and
+  its turn known (the apple held and turned, "Four things"); its amount in a unit still needs a unit carried in.
+  *Reads and Writes*' "Trigonometry begins where V is declared equal to H" closes on it; "Four things"' third case
+  marked as the one with no declaration. **For new writing: name the declaration a vantage rests on; call only the
+  held completed shape free of one.**
 - **R1579** (8 Dec 2026; Tom: "Declaring V to equal H is what creates the unit circle and trigonometry."): **the DHV
   declares V = H; that declaration creates the unit circle and trigonometry.** R1577's "assigns a number" is worded as a
   declaration, parallel to the read's (R1578): two declarations, one each, the DHV's of V = H (the unit circle and
