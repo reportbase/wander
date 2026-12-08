@@ -270,7 +270,11 @@ field, a pressure difference, a rate. A potential is a total from a far boundary
 which no measurement of the gradient settles; physics carries it as bookkeeping, and sets the constant by a choice (zero
 at infinity, zero at the ground) that plays the part of the vertical. On the stage the gradient of the heat per unit of
 slope is −2s/(1 + s²)², zero at home and steepest at s = 1/√3; per unit of ln s it is zero at the corner, so a gradient
-is quoted with its chart. Following a gradient to find a source moves the pivot, a write between reads.
+is quoted with its chart. Following a gradient to find a source moves the pivot, a write between reads. The gradient
+has been read on measured data already: a buried tunnel's depth from a gradient's zero crossings, with no density and
+no G (FCL runs 13–14, Stray et al. 2022's tunnel, within one error of the plans' depth; §6, "A depth from a gradient's
+zero crossings"), beside the same rule on the pull itself (FCL run 11, Březno). It is the classical half-width rule
+moved to the gradient.
 
 ### 1.4 Standings
 
