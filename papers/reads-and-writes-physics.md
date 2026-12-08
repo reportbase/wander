@@ -1725,6 +1725,10 @@ against −½, height 0.320 against 1/π. Made independent with the same margina
 would change nothing. The prediction that e₁ itself is far from normal was killed (Kolmogorov distance 0.014 against a
 bound of 0.02), so the separation rests on the shuffle: on this pair the turn's weight goes with isotropy, and goes
 away when independence replaces it.
+The other four KiDS-450 patches (G12, G15, G23, GS; run 3, predictions unchanged and committed before the fetch) give
+the same on each: the angle uniform to 0.0009–0.0030, the quartiles of |s| within 0.6% of the turn's, curvature per
+ln s −0.50 to −0.53, and the shuffle 4.0–5.8% off, always toward the sum share's; e₁'s departure from normal again
+under the bound. Five patches, about three million galaxies, one survey.
 
 ## 10. Many bodies [simulation]
 

@@ -144,3 +144,35 @@ size, but under the bound), while the size |e| is far from the Rayleigh law (0.0
 premises rests on G3, not G2: the turn stays with isotropy when the shuffle breaks it, and leaves when independence
 replaces it. One patch, one survey; the marginals' departure from normal is modest, so the shuffle's margin is 5%, not
 FWD's 20%.
+
+### Run 3, planned 8 December before any row was fetched (Tom: "Yes", to ISO on more of KiDS)
+
+The same set-up and the same predictions G0 to G4, unchanged, on each of the other four KiDS-450 patches:
+`KiDS_DR3.1_{G12,G15,G23,GS}_ugri_shear.fits` from the same directory, the first 600,000 rows of each (or all rows if
+fewer), by byte range from each file's own header. Each patch is scored on its own; no pooling. Known beforehand: G2 was
+killed in run 2 (e₁ nearer normal than the bound), so it may be killed again; the separation of the premises rests on G3,
+and run 3 asks whether G0, G1, G3 and G4 hold on patches not yet read.
+
+### Run 3 (8 December; `python3 -I runs/iso/iso3.py PATCH`, outputs `runs/iso/run3-PATCH.txt`): every patch as G9
+
+The first 600,000 rows of each (all four files are longer); sha256 of the fetched rows: G12
+`1d134c0fda88918511d64bfba8a212ccd455cf2a9ec704f3e00551d025adcaa2`, G15
+`1be172ad2928aef9087bec9dc3a2e4b4fb5ff4424ba68314a9a513e9bd7b6ef7`, G23
+`8214498ef8dfec0aef0d91113a47c8419838aae2502e5c0d38481e8098fe8da5`, GS
+`a70ee76bab1a66f8ec4aa0310e98bce0e86a30b2fd7756ab2427d83f789db533`.
+
+| patch | kept | G0 KS | G1 quartiles (off turn) | G2 e₁; \|e\| | G3 shuffled (off turn) | G4 c₂/c₀; c₀ |
+| --- | --- | --- | --- | --- | --- | --- |
+| G12 | 598,990 | 0.00302 | 0.41409, 2.42459 (0.03%, 0.43%) | 0.0146; 0.0656 | 0.39644, 2.53292 (4.3%, 4.9%) | −0.528 ± 0.017; 0.3196 |
+| G15 | 599,054 | 0.00260 | 0.41574, 2.41727 (0.37%, 0.13%) | 0.0146; 0.0668 | 0.39633, 2.53449 (4.3%, 5.0%) | −0.523 ± 0.017; 0.3201 |
+| G23 | 598,739 | 0.00148 | 0.41647, 2.42230 (0.54%, 0.34%) | 0.0152; 0.0674 | 0.39770, 2.54528 (4.0%, 5.4%) | −0.503 ± 0.017; 0.3193 |
+| GS | 598,745 | 0.00089 | 0.41526, 2.40937 (0.25%, 0.20%) | 0.0145; 0.0665 | 0.39620, 2.52859 (4.4%, 4.7%) | −0.500 ± 0.017; 0.3202 |
+
+G0, G1, G3 and G4 not killed on all four; G2 killed on all four in its letter (e₁ 0.0145 to 0.0152 from a normal, under
+the bound of 0.02, as known beforehand from run 2). |c₁/c₀| ≤ 0.010 on all.
+
+**Where ISO stands.** On all five KiDS-450 patches, about three million galaxies read patch by patch, the corrected pair
+is isotropic, its direction carries the turn's weight (quartiles within 0.6%, curvature per ln s −0.50 to −0.53 against
+−½, height 0.319 to 0.320 against 1/π = 0.318), and the shuffle to independent parts with the same marginals moves the
+quartiles 4.0% to 5.8% off it, every time on the same side (toward the sum share's), eight times or more the isotropic
+arm's departure. The turn's weight goes with isotropy. One survey; G2's kill stands, so the separation rests on G3.

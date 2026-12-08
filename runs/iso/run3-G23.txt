@@ -1,0 +1,16 @@
+patch G23
+table: 3420743 rows of 302 bytes, data from byte 31680
+rows fetched 600000 sha256 8214498ef8dfec0aef0d91113a47c8419838aae2502e5c0d38481e8098fe8da5
+kept weight > 0 and fitclass = 0: 598739
+dropped (e1 or e2 exactly 0): 1038
+G0: KS of 2phi vs uniform 0.00148
+G1: |s| quartiles 0.41647 2.42230, median 1.00349; off turn 0.0054 0.0034
+G2: e1 vs normal KS 0.0152; |e| vs Rayleigh KS 0.0674
+G3: shuffled quartiles 0.39770 2.54528, median 1.00263; off turn 0.0399 0.0543
+G4: per ln|s| c0 0.31928 c1/c0 +0.00836 (se 0.00646) c2/c0 -0.50268 (se 0.01748)
+   (shuffled, not a prediction: c0 0.30851 c2/c0 -0.54808)
+G0: not killed
+G1: not killed
+G2: KILLED
+G3: not killed
+G4: not killed
