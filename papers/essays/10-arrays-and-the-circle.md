@@ -332,6 +332,13 @@ are exact, and checked.
 
 ## 8. What it comes to
 
+**A point is the geometric index.** (Tom, R1596: "Yes, points seem the geometric version of an index.") The series began from arrays because it began from points:
+an array is points with an index on each, and a point is an index drawn. That habit made the sweep a walk from home to
+the horizon, one index after the next, and a pick one point on it; both have since been withdrawn (R1584, R1590). The
+array stays, in another place. The heat map is the stage, given whole; the array is laid on it, its index an address,
+a slot in the layout, placed where the heat is; the payload is what fills the slots. What goes is taking the index,
+or the point, for the read. The map is the read; the slots are where a count meets it.
+
 **Reading and writing.** An array on a circle is the clearest small instance of the whole split. Its index is the
 address, laid before anything is stored, the Cauchy's quantiles. Its values are the payload, and storing them moves no
 place. The index is a count laid on the read's heat, which counts nothing: *the heat is given; the paint is

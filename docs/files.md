@@ -430,6 +430,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1596 (Tom: "... I used to think in terms of points or by extension indexes. That's why my base line is always
   arrays. ..."; "Yes, points seem the geometric version of an index."): **a point is the geometric index**; the array stays as the play and its
   index as an address, the density map the stage and the read. A bold paragraph in *Reads and Writes* after R1595's.
+  Carried into the essays (Tom: "Update the essays with points as indexes"): 10 §8 (a bold paragraph) and 16 §7 (a
+  paragraph before the code).
   R1594 (Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is in two files.** §6 to §12 moved word for word to
   `papers/reads-and-writes-part-2.md` (1,864 lines); `papers/readers-and-writers.md` keeps the opening rulings, Start
   here, the central hypothesis, the abstract, §0 to §5 and the closing sections (sources, code and data, references),

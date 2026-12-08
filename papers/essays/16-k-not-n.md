@@ -323,6 +323,12 @@ law is lost first near its centre and last at the horizon.
 
 Essay 12 took `int a[10]` apart. Here is the part of it a programmer can type.
 
+First, what an index is here (R1596; Tom: "Yes, points seem the geometric version of an index."). A point is an index drawn, and the series began from arrays because
+it began from points. The newer view keeps the array and changes what it is laid on: the density map is the stage,
+given whole, and the array's K places are addresses in its layout, placed by the heat, so that K of them reach the
+horizon. The index below is such an address. It is never the read, and the read indexes nothing (R1458); the code
+lays the addresses, and the paint fills them.
+
 **K places on the quarter turn.** The index of a direction (h, v), among K places, is its share of the turn times K:
 
 ```js
