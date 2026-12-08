@@ -389,6 +389,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   only.
   R1589 (Tom: "Update the demos with discrete things read"): R1587 on `write.html` (a note), `two-points.html` (a clause)
   and the `write.html` card; visible wording only.
+  R1590 (Tom: "Should we call the trace the sweep ... pickimg our sweep, centerrd at the selected point."; "Yes. A sweep
+  is a sweep of densities. Observation fills that sweep off densities with light, but it could anything as proved by
+  the array examples."): **the trace is the sweep; a pick gives the whole density map centred on it.** "Trace" retired
+  as a role in *Reads and Writes*, the essays and the pages (quoted rulings keep it); a bold paragraph, "Picking a point
+  picks a sweep", after "Whole maps meeting whole maps".
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any

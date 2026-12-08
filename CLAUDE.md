@@ -119,6 +119,7 @@ In brief (each in full in `docs/files.md`):
 Collected from the rulings (each tagged with the nearest ruling; the ruling and its words in `docs/files.md` and SPN).
 Where two conflict, the later ruling stands.
 
+- Say the sweep and the pivot, never "the trace": a pick gives the sweep, the whole density map centred on it; the picked point is its centre, never itself the sweep; the densities are filled with light or anything else. (R1590)
 - The sweep is the Cauchy's density map, home to the horizon at once: never say it runs, goes or reaches, or that a read has gone some way toward V. (R1584)
 - Neither vantage is clean: name the declaration each rests on (the DHV's V = H, the read's median); only a completed shape held whole, V and H known, declares nothing. (R1580)
 - The read never has a V: it declares its thumb the median, which lays the near field in proportion and the far field in ratios; set that beside the DHV's assigned V = H. (R1578)
@@ -187,7 +188,7 @@ Where two conflict, the later ruling stands.
 - For new writing: no eyes; say points taken and picked. (R1165)
 - For new writing: begin the geometry with "take any point; from it pick another". (R1156)
 - For new writing: say two points turned, not a bar. (R1153)
-- For new writing: describe a single vantage in its own terms (trace and pivot, pointing, slopes; never walking, R1546), never in the DHV's (radius, centre, angle, circle). (R1032)
+- For new writing: describe a single vantage in its own terms (sweep and pivot, R1590; pointing, slopes; never walking, R1546), never in the DHV's (radius, centre, angle, circle). (R1032)
 - For new writing: not "blueprint". (R1096)
 - For new writing: describe an extent as what it is (a distance in thumbs, had by reading or a count); never set it beside reads and writes, even to deny it. (R1038)
 - For new writing: never mention the inscribed or central sweep. (R889)

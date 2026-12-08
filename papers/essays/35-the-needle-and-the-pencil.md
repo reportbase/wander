@@ -19,15 +19,15 @@ there is more than one way to make one.
 ## 1. Two points, and what each does
 
 *Reads and Writes* §0 starts the geometry with two points: take any point, and from it pick another (R1157). The compass
-is that start in steel and graphite. The point taken is the **pivot**, the needle. The point picked is the **trace**, the
+is that start in steel and graphite. The point taken is the **pivot**, the needle. The point picked is the centre of the **sweep**, the
 pencil. The spread between them is the **thumb**, H, the one length the read holds (R1154, R1170: the thumb is the
 hypotenuse, the distance to what is picked). §0 ends by taking the picked point as the next point taken (its step 16):
 the needle lifted and set down where the pencil stood. That is §8's chain of needles, and it is how a compass draws
 anything that is not round.
 
 The two points do opposite work (R1324). The pivot stays put through a sweep, carries no distance, and is where the read
-stands. A new pivot is parallax: it places things, and it needs the earlier look kept in a write. The trace sets the
-thumb, and with it the corner and the focus. A new trace from the same pivot recentres the same stage (R1168) and gives
+stands. A new pivot is parallax: it places things, and it needs the earlier look kept in a write. The pick, the sweep's centre, sets the
+thumb, and with it the corner and the focus. A new sweep from the same pivot recentres the same stage (R1168) and gives
 new directions, but no place.
 
 In space the pick does more than set the thumb. The one sphere through the needle and the pencil, round about the line
@@ -364,7 +364,7 @@ The read–write cycle remains the series' central hypothesis, not a result.
 ## Sources
 
 *Reads and Writes* (`papers/readers-and-writers.md`) §9: "Which is the read and which the write" (R1322, R1323), the
-same thumb and a new trace (R1328), a trace short of its thumb (R1329), the needle that cannot read it (R1331), "One
+same thumb and a new sweep (R1328), a sweep short of its thumb (R1329), the needle that cannot read it (R1331), "One
 thumb, one facing, and synthesis" (R1332), "A sweep is synthesized into larger shapes, in various ways"
 (R1346), "Continuous or discrete, by the way the whole is held" (R1334; R1338's organizer taken out of the paper,
 R1418), "The two points' roles, the legs and the facings" (R1324); §1, "The sum for contact, the squares for the circle"
@@ -377,5 +377,5 @@ Classical: Chvátal (1975), the art gallery theorem; Laurentini (1994), the visu
 Earlier essays: 26, *A face* (§7, the bar's two ends); 30, *Reading each other* (the contact's sum); 31, *Calculus from one
 standpoint*; 33, *One stage, three plays* (a pull is not a look; it is a take).
 
-*Demos: `two-points.html` (the pivot and the trace, facings 1, 2 and 4); `levels.html` (a perturbed circle across the
+*Demos: `two-points.html` (the pivot and the sweep, facings 1, 2 and 4); `levels.html` (a perturbed circle across the
 levels); `pool.html` (contact on h + v = 1); `one-read.html` (one turn, one read).*
