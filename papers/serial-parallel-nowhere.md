@@ -7755,6 +7755,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1587** (8 Dec 2026; Tom: "Humans are  discreet are the result of many writes, yet we read continuously.   That is
+  probably the all discrete things work."; then "Leave it. My point is discreteness reads and continuous writes."; "I'm
+  just noticing that the two things interlock somehow."; "Are we able to make a concise statement about that"; "Record
+  the first one in the papers"): **discrete things read; continuous reads write.** A thing is its writes, discrete, with
+  a size (R1095, R1039); what it does is read, continuous, one whole map with no scale (R1540, R1584); what the read
+  leaves is a write, discrete again, part of a thing or its record, met as paint by the next read. The discrete and the
+  continuous change places at every step of the read–write cycle; K, a count read continuously, is where they touch
+  (R645). Restates R1039 and R1095 as one crossing; no new mathematics. The statement's "a thing" is one with a facing:
+  a thing with none takes and does not read (R1173, R1286, R1240 stand; Tom declined to widen it, "Leave it"). *Reads and
+  Writes*' "The central hypothesis" gains it as a bold paragraph after the hypothesis is stated.
 - **R1586** (8 Dec 2026; Tom: "Update the essays with whole maps"): R1585 in the essays. Essay 17 §6 gains "Whole maps
   meeting whole maps" (standpoint change, composition and stability carry whole Cauchy maps to whole maps; the equation
   the DHV's statement once V = H is declared; a way to think, not new physics; the linewidth test proposed, not run);
