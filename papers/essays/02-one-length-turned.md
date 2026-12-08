@@ -502,6 +502,26 @@ times so many metres or the area as so many square metres, or say how large anot
 are amounts, and an amount needs a unit carried in. A read has every part of circular mathematics except the parts that state a
 size.
 
+### Two declarations, and the one case with none
+
+Trigonometry begins with a declaration. A read holds the thumb and no V, so it has nothing to give a number to. The DHV's
+first act is to give V one, and the number it gives is H: it declares V equal to H. That declaration, and nothing a read
+holds, is what makes the unit circle, one length all round, with a turn on it even; the angle, sine, cosine, tangent,
+arctangent and π are all defined on that circle. With V declared anything else the curve is an ellipse, and the functions
+read a stretched turn. The declaration is a convention, not a measurement: it sizes nothing, and a V measured later says
+only how far the drawn circle stands from the other party's true breadth.
+
+A read makes a declaration of its own, and it is not about V. It knows only its thumb, and declares the thumb the median:
+one thumb splits every direction's heat in distance in half, whatever H is. That one declaration lays both of the read's
+spaces, the near field in proportion and the far field in ratios (the fourth essay). So there are two declarations, one
+each: the DHV's of V = H, which gives the unit circle and trigonometry, and the read's of its median, which gives the near
+and far fields.
+
+Neither is clean. Each stands in for something not known: the DHV's V = H for the other party's true breadth, the read's
+median for wherever the thing read actually lies. The one case that declares nothing is a completed shape held whole,
+an apple in the hand, turned, with V and H both known: its proportion is its own, had and not declared. Even then its
+size in metres needs a unit carried in.
+
 ### Euler's formula, the dual hemispherical vantage's notation for the read's turn
 
 One piece of classical notation holds all of this at once: Euler's formula, written in polar form. It is the DHV's

@@ -366,6 +366,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   and H is know, such as a held completed shape."): **neither declaration is clean.** The same paragraph closes on it:
   each declaration stands in for a breadth not known; only a completed shape held whole, V and H known, declares nothing
   ("Four things"' third case marked so); its amount in a unit still needs a unit carried in.
+  R1581 (Tom: "Update the essays with the declarations"): R1577–R1580 in essays 2 §9 ("Two declarations, and the one
+  case with none"), 4 §4 ("A declaration, not a measurement") and 14 §6; visible wording only.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any

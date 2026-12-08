@@ -325,6 +325,11 @@ turn", the whole turn being the thing a read declines. The π was the dual hemis
 read computed. Put generally: trigonometry is the DHV's tool, not a read's activity. The DHV counts the places
 read and holds both hemispheres of the turn, and with them describes a read that uses neither.
 
+The DHV's tool rests on a declaration. To have an angle at all it must give the other party's breadth a number, and it
+declares V equal to H; that declaration is what makes the unit circle the functions are defined on. A read declares
+nothing of V. Its one declaration is its thumb as the median, which lays its near and far fields (the second essay, "Two
+declarations, and the one case with none").
+
 Computer science learned the same lesson by accident. `atan2(v, h)` keeps the pair, so it returns the horizon and the quadrant
 without dividing; `atan(v / h)` divides first, loses which way the pair pointed, and has nothing left when both are zero. The safe call is the one that does not
 cross to the angle before it has to.
