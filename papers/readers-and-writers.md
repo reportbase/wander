@@ -78,6 +78,22 @@ arc the picked point would trace if the turn were made in time. For the read the
 of slope, h²·ds = ds/(1 + s²), with nothing done. Real walks (strides counted to a foot, a step between pivots) are
 writes, and stay walks.
 
+**Whole maps meeting whole maps.** (R1585; Tom: "From my perspective, this single insight changes how I look at the
+universe. In see it now as density maps interacting, over the entire sweep, not as equation but the complete sweeps
+interacting."; "I literally used to think the sweet was a walk.") A reading, not a result. If the sweep is a density
+map and not a path (R1584), the unit of a read is a whole map, every slope at once, and what meets in the world is
+whole maps, not points moved one at a time: a read's map meets paint left by writes (the read–write cycle), and
+gravity's take at a place has the stage's form laid on a plane (R1240). The mathematics already works map to map.
+A change of standpoint carries the whole Cauchy into another whole Cauchy, its centre and width m + iγ (§2, "The
+standpoint and its closure"); composing by tangent addition, s ⊕ a, carries a map to a map; and two quantities each
+spread by a Cauchy add to one spread by a Cauchy whose widths add, γ₁ + γ₂ (the Cauchy is stable): two whole maps make
+one whole map, told by two numbers, with no equation solved point by point. An equation is the DHV's statement of the
+same meeting once V = H is declared (R1577, R1579), not replaced by it. This is a way to think about the universe, not
+new physics (R1184). Where it meets measurement: a spectral line's shape is a Lorentzian, a Cauchy, and a line
+broadened by two Lorentzian causes (its natural width and collisions) should combine as whole maps, the widths adding,
+while a Gaussian cause (the Doppler spread) does not and gives a Voigt profile. That is proposed as a test, planned
+with its predictions before any data is opened; it has not been run.
+
 **When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: H alone,
 the slope, the heat, composition and the corner, no π, no limit, no total. Once V becomes known the circle closes on a
 size, the whole has a sum, and the DHV's mathematics (π, e, limits, the totals Ω and 1/Ω stand for) is the right tool:
