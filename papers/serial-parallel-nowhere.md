@@ -7755,6 +7755,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1593** (8 Dec 2026; Tom: "Isn't that what calculus is, the inverse of integration and derivatives"; then, to Claude's reading, "Yes, record it"): **calculus inverts operations, the
+  identities invert numbers; both hold whatever passes through them**, so both give exact results without holding what
+  cancels (R1592's root). Not the same inverse: Ω × 1/Ω = 1 is numbers reciprocal; 1/Ω is the derivative of the scaled
+  total at home, not of Ω; the product is 1 because the heat at home is 1 (the thumb's share squared), true of any
+  density of height 1 at home, so the thumb's 1, not the fundamental theorem's. Calculus is where R1113 put it (Ω the
+  integral, 1/Ω the derivative, the turn the fundamental theorem; essay 31), and the theorem says why the SHV lacks the
+  total: Ω = arctan at the vertical − arctan at home, had only at the far end (R1591). The read has the rate exactly and
+  the heat between finite readings (exchange), no π. Carried into *Reads and Writes* (a bold paragraph after R1592's).
+  Exact arithmetic; no data.
 - **R1592** (8 Dec 2026; Tom: "Think about it,  the sum of V to H relation space is  a total, shv does do consider totals, yet it uses the identities to cancel out the facing from the true discrete value of the thumb."; then, of Claude's two wordings, the one keeping R1322 ("the identities hold
   whatever the total, so a read has the thumb's true discrete value without the total; the facing cancels, and nothing
   performs it"), "Yes, record the first one"): **the identities hold whatever the total.** s × 1/s = 1 for every s, and
