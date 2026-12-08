@@ -206,3 +206,49 @@ narrowing term (the Rautian) the Lorentzian widths stack linearly in pressure th
 with the Doppler layer held fixed they do too except at the lowest air pressure, where what the narrowing removes is
 put into the Lorentzian. The stage's stacking holds once the narrowing is allowed for; the separate Doppler layer holds
 only below a few tens of millibars.
+
+## Run 3, planned 8 December 2026 before any fetch: the Doppler width goes as √T
+
+Run 2 found the Gaussian layer at its thermal width where collisions are few, at one temperature. Run 3 asks the
+known law itself: the Doppler half width is ν√(2kT ln 2/(mc²)) (Maxwell's velocity spread seen along the line of
+sight), so at two temperatures the widths stand in the ratio √(T₁/T₂), with no constant fitted. This is a
+reproduction (R1598): the result is Maxwell's and Doppler's, and the run asks only whether the stage's reading, the
+Gaussian a separate layer at low pressure, gives it back on measured lines at two temperatures.
+
+**Keep the case.** The widths are amounts (cm⁻¹); T is a thermometer's amount (K), m the molecule's mass (¹²CH₄,
+16.0313 u), ν the line's position. The bridge is the formula above, all of whose inputs are measured beforehand;
+nothing in it is a unit relation, and the ratio √(T₁/T₂) is a ratio of two amounts in one unit.
+
+**Data.** ESA SEOM-IAS, CH₄ 2.3 µm region, FTS spectra (Zenodo record 1009122,
+`ESA_SEOM_IAS_spectra_CH4_2micronRegion.zip`, 160 MB, CC-BY-SA-4.0), the same instrument as run 2 (Bruker IFS 125HR,
+whose 41.8 cm focal length the record's readme now confirms, so the 1 mm aperture's self-apodization is taken with
+f = 418 mm and no second run without it). Pure CH₄:
+- 295.9 K: `1_FTS_CH4_0mb2_14m6_295K9` (0.2 mbar, 14.6 m), and for D4 the files 0 to 4 (0.2–0.5 mbar, 14.6–168 m).
+- 198.2 K: `8_FTS_CH4_0mb2_14m6_198K2` (0.2 mbar, 14.6 m).
+Each file's own temperature and pressure are read from its info file. The data are not committed (sha256 with the run).
+
+**Lines, chosen by rule before the spectra are read.** From the dataset's own line list
+(`CH4_sigma_S_air_broadening_Tdep_May17_V3.hit`, Zenodo record 1009126; only its positions and intensities are used):
+¹²CH₄ lines between 4200 and 4330 cm⁻¹, taken strongest first, keeping a line only if no other line of the list within
+±0.03 cm⁻¹ (about five Doppler half widths) has more than 1% of its intensity at 296 K; the first eight kept. A line is
+the transmittance minimum within ±0.01 cm⁻¹ of its listed position. Doppler half widths near 4300 cm⁻¹: 0.00662 cm⁻¹ at
+295.9 K, 0.00541 at 198.2 K.
+
+**Model.** As run 2: transmittance = linear baseline × exp(−A · profile), convolved with the file's ILS; (b) the Voigt
+with Gaussian and Lorentzian both free, over ±0.08 cm⁻¹ (narrower than run 2's window, because CH₄'s lines are
+crowded; a neighbour inside the window is not modelled, which is why the rule keeps lines with none).
+
+**Predictions (from the account alone: where collisions are few the Gaussian is the thermal Doppler layer itself).**
+- **D1.** At 295.9 K, 0.2 mbar, (b)'s Gaussian is within 3% of the Doppler width on every line, its Lorentzian under
+  0.2 × Doppler. Killed if any line misses either.
+- **D2.** The same at 198.2 K, 0.2 mbar. Killed if any line misses either.
+- **D3.** Line by line, G(198.2 K)/G(295.9 K) = √(198.2/295.9) = 0.818 within 2%. Killed if any line misses.
+- **D4.** At 295.9 K across files 0–4 (0.2–0.5 mbar, path 14.6–168 m), each line's G/Doppler spreads by under 3%: the
+  width does not depend on how much is absorbed. A line whose fitted peak transmittance in a file is under 0.05 is left
+  out of that file (saturated), and the count left out is reported. Killed if any line's spread over its kept files
+  exceeds 3%.
+
+Known beforehand: the Doppler width formula (Maxwell's distribution, standard in every spectroscopy text); run 2's
+0.2–0.4% on CO at one temperature; the dataset's paper fits these spectra with beyond-Voigt profiles with the Doppler
+width held at its thermal value. Self-broadening of CH₄ near 0.08 cm⁻¹ atm⁻¹ puts the Lorentzian at 0.5 mbar near
+4 × 10⁻⁵ cm⁻¹, under 1% of Doppler.
