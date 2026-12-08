@@ -432,6 +432,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   index as an address, the density map the stage and the read. A bold paragraph in *Reads and Writes* after R1595's.
   Carried into the essays (Tom: "Update the essays with points as indexes"): 10 §8 (a bold paragraph) and 16 §7 (a
   paragraph before the code).
+  And into the demos (Tom: "Update the demos with points as indexes"): `array-sweeps.html`'s note "An iterator, not an
+  index" became "An address, not the read" (its "a read sweeps forward ... has only the next step" was walk language,
+  withdrawn by R1584), and its `demos.html` card line likewise; visible wording only.
   R1594 (Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is in two files.** §6 to §12 moved word for word to
   `papers/reads-and-writes-part-2.md` (1,864 lines); `papers/readers-and-writers.md` keeps the opening rulings, Start
   here, the central hypothesis, the abstract, §0 to §5 and the closing sections (sources, code and data, references),
