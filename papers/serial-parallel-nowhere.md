@@ -7741,6 +7741,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   tilt rings (reportbase/games#404) and `ring.html` (reportbase/wander#820) merged on the Cauchy; 3d's unused `RING_LINE`
   (reportbase/3d#66) and draw's shape bar (reportbase/draw#160) open for Tom. **Say the cull first: the Cauchy holds K,
   not N; a bar's tangent and arctangent are the array's, where a count meets the turn.**
+- **R1576** (8 Dec 2026; Tom, a brief pasted on the cull and gravity's take, then "yes, make both edits"): where distance
+  alone culls a pull. The weight over directions has the stage's form (R1240); whether the total is finite is the paint's.
+  Over a sheet the total is 2πGσ(1 − d/√(d² + R²)) within R, finite and tending to 2πGσ; round a bounded cluster it is
+  finite; in evenly filled space each shell gives the same 4πGρ·dr of magnitudes, so distance alone does not cull, and the
+  vector sum has no value until a way of summing is chosen (a ball centred c from the taker pulls (4π/3)Gρ·c; Seeliger
+  1895, Jeans's "swindle"). The brief's "finite because opposing directions cancel" is corrected to that, and its
+  Barnes–Hut "without losing accuracy" to an angular opening test (s/D < θ) with an error that shrinks with θ, an
+  engineering cull of the same shape, not why gravity takes as it does. Placed by R1531 and R1485: *Reads and Writes in
+  Physics* §6.4.1 (write geometry and the take–write cycle), after "A write's own heat: the pull"; *Reads and Writes* §5
+  gains one sentence pointing there and nothing on gravity in §1. **Checked** (exact, 8 Dec): the sheet's partial total
+  against a quadrature to 10⁻¹⁰; the offset ball by the shell theorem and a Monte Carlo within its noise. Same day, §5's
+  toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
+  a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
+  only over a sheet or round a bounded cluster.**
 - **R1572** (7 Dec 2026; Tom: "the dial is another example of the cauchy stage"): the calendar's dial
   (reportbase/calendar `dial.js`, written again in `dial-bridge.html`) is one stage and its play, and it lays the
   stage's own heat. A place is c = H·sinh ζ and the needle stands at gd ζ, so the needle turns 1/(1 + s²) per unit of

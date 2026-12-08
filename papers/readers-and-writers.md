@@ -1815,7 +1815,7 @@ the same view, apart by less than 10⁻⁷ at N = 2⁴⁰). So the Cauchy is a c
 O(K) work, whatever N. What the cull gives up is sameness: a count that holds N holds every item as 1/N of the whole, all
 alike, with no standpoint favoured; a read's K is spent finest at the corner and coarser each stretch away, and that
 unevenness is the vantage. **Checked** (`star-field.html`). The same fact runs in every bar of tools in the owner's pages (R1574, R1575): the toolbars and footers of draw, games
-and 3d, the games page's row of boards and its heading and tilt rings, and `ring.html` with any array as its payload.
+and 3d, the games page's row of boards (and its heading and tilt rings until they were taken out on 8 December), and `ring.html` with any array as its payload.
 Item k stands at the turn (k − f)·π/n from the focus and is laid by its slope; an item past the bar's end is off,
 reached by turning, and nothing shrinks. At H = 8 on a 1200 px bar the same 23 are held at every N from 100 to 10¹⁵
 and without end, a repaint moves no slot, and a writer's layout of 2W/N pixels an item tells none apart past about a
@@ -1832,7 +1832,10 @@ cut, every thing keeps its direction, and what lies past the last address (about
 everything beyond. What does the compressing is the heat, ds/(1 + s²), thinning toward the horizon, not a count; K is a
 fineness, counted as addresses only by a count (R706). The same fact in statistics: readings from one standpoint averaged
 are one reading (§1, "The Cauchy averages to itself"), so N leaves no mark in what is held, where a Gaussian's average
-narrows by √N. **A reading** (Tom, R1109).
+narrows by √N. **A reading** (Tom, R1109). A pull's weight over directions has the stage's form too (R1240), but a
+pull is not a read, and whether distance alone culls it is physics: over a sheet or round a bounded cluster its total is
+finite, and in evenly filled space it has no value until a way of summing is chosen (*Reads and Writes in Physics*
+§6.4.1, "Where distance alone culls a pull"; R1576).
 
 **A record the size of what it records.** A record has a second cost beside lagging (R1049): its size (Tom, R1050).
 A write is a thing with a size, so a complete record of the writes that have occurred takes at least as many things as

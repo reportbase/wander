@@ -119,6 +119,7 @@ In brief (each in full in `docs/files.md`):
 Collected from the rulings (each tagged with the nearest ruling; the ruling and its words in `docs/files.md` and SPN).
 Where two conflict, the later ruling stands.
 
+- Distance alone culls a pull only over a sheet or round a bounded cluster; never say the Cauchy culls a pull through evenly filled space, or that opposite directions cancel there by themselves. (R1576)
 - Say the cull first: the Cauchy holds K, not N; a bar's tangent and arctangent are the array's, where a count meets the turn. (R1575)
 - The toolbar ring is the Cauchy's turn, the stage; the array of buttons on it is the play; never lay a ring on the line chart. (R1574)
 - On a plane, name the law: counted plainly the 2D Cauchy, through a face Born's weight squared (the form complex amplitudes' even spread has); the stage is one law only on a line. (R1564)
