@@ -2936,6 +2936,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in games, the count; draw's row when the buttons fit; the culling) is the UI's liberty, nothing to do with the Cauchy.
   The slots are laid by the line's heat, 1/(1 + s)² per unit of slope, not the stage's, Born's weight 1/(1 + s²)
   (R1266's "not equal heat"); the bars were built from this page, so they show the split and are no new evidence for it.
+  *8 Dec 2026* (Tom: "Replace the remaining toolbars that are not cauchy"; R1574): the page opens on the Cauchy (`chart=cauchy`), the
+  toolbars' law since 7 Dec. Item d = i − f stands at the turn d·π/(4H) and is laid by its slope at slope/2 of the half bar, so the thumb
+  (slope 1, the corner) is at half the bar as on the line chart; the slopes come by tangent addition from one tan(π/4H) a layout (the page
+  counts 2 tangent calls a frame, the focus's own and the step), an item past the bar's end is off, none shrinks and there are no strips;
+  every chip is one size, the room at the focus. The line chart is drawn beside it ("what the toolbars used from 27 Nov to 7 Dec") and stays
+  in the menu with the half-slope and the turn. Measured at 1200 px, N 10,000, H 8: 23 chips, 29 px apart at the focus widening to 108 at
+  the ends, the corners at half the bar (291 of 582); a 160 px drag left the item under the finger at −39 px, as expected; no page errors.
 - `separate.html`: **two lines apart** (27 Nov 2026, SPN R1280; SEP runs 2 and 4; Tom: "1 2 3 4"), a standalone page, plain
   canvas. Two Cauchy lines set by their hyperbolic distance d and width ratio r (SEP run 2's pairs, r within e^(±d)),
   turnable about i; the bound on the split from ∫ ∂f ∂f · w dx with counted noise (w = 1/f, the draws binned), even in
