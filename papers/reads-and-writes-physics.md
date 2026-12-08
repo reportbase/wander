@@ -290,7 +290,7 @@ reported as failed, and a fix is a new prediction with its own run.
 §2 gives the geometry in brief. §3 is the dictionary: quantity by quantity, read or written, and the bridge. Then the
 cases: motion and time (§4), the moving sky, two boosts joined and a black hole (§5), light and the inverse square, and gravity on the same stage (§6), distance and
 parallax (§7), waves and the qubit (§8), two detectors read together (§9), and many bodies (§10). §11 reports where the
-sort failed and what each failure taught. §12 says what the sort changes and what is open.
+sort failed and what each failure taught. §12 says what the sort changes and what is open, and §12.3 reads four reproductions on measured data together.
 
 ## 2. The geometry, in brief
 
@@ -1962,6 +1962,36 @@ It changes no physics. It sorts, and the sort gives four working rules.
   pair, never ticking together: momentum and angular momentum stay exact, and the energy keeps a first-order band once the
   steps are fine, but every impulse is still taken with all bodies drifted to one moment, and unequal clocks broke the orbit
   at steps a shared tick survives.
+
+### 12.3 Four reproductions, read together [data]
+
+R1598 states the thesis: results known beforehand from the dual hemispherical vantage (DHV) got again by the single
+hemispherical vantage's (SHV's) math, from one standpoint, slopes and the even turn, with no V; new results are the
+stretch goal. Four tests run in the first week of December do this on measured data, each with its predictions
+committed before the data were opened and nothing fitted. For each: the result the DHV already has, the SHV's route to
+it, what was checked, and what was killed.
+
+| test | the DHV's result, known beforehand | the SHV's route | checked on data | killed |
+| --- | --- | --- | --- | --- |
+| FWD (§9) | the ratio of two independent normals is Cauchy; of two χ²₂ totals, F(2, 2) | the even turn at a standpoint gives the turn's quartiles tan(π/8), tan(3π/8) and curvature −½ per ln s; a split of two totals gives the sum share's, 1/3, 3 and −¼ | LIGO, two segments: \|L1/H1\| quartiles within 0.6% of the turn's, curvature −0.486 and −0.466; P within 1.7% of the sum share's, −0.243 and −0.236 | none |
+| ISO (§9) | Maxwell's theorem: an isotropic pair with independent parts is normal, so the normal derivation covers that case | the turn needs only a pair even over the facings, normal or not | KiDS-450, five patches, about three million galaxies: quartiles within 0.6% of the turn's, curvature −0.50 to −0.53; the shuffle, keeping each part and making them independent, moves 4.0–5.8% toward the sum share | e₁ far from normal (it is within 0.014); SDSS's premise (its angles are not uniform) |
+| VGT (§12.2) | collisional broadening is Lorentzian and linear in pressure; the Voigt lays a Doppler Gaussian over it; Dicke narrowing | the stage is the one fair weight closed under adding scales, so independent fadings stack linearly in width | CO₂ (CRDS, five lines, three temperatures) and CO (FTS, six lines): Lorentzian widths linear through the origin (1.2%; 3.5% with a narrowing term); the Gaussian the thermal Doppler width to 0.4% at 0.2 mbar | the Doppler layer kept apart at 50–100 Torr; at 30 mbar of air with the layer held fixed |
+| GRH (§12.2) | upward continuation by Poisson's integral, a harmonic field's boundary value problem | the kernel Δz dA/(2π r³) is dΩ/2π: the even weight over the hemisphere of directions below the flight point, the stage laid on a plane at the heights' difference | NGS surface gravity to GRAV-D's flight (5.2–7.9 km): 8.1 mGal plain, 4.6 mGal with model and terrain removed and restored, correlation 0.994; Δz beats 0.5 Δz and 2 Δz, the Cauchy beats a Gaussian of the same half-width | the accuracy bounds, 6 and 4 mGal |
+
+Read together. The stage's law turned up in three roles on four unrelated instruments: as the law of a direction taken
+from two parts (FWD, ISO), as the profile whose widths add (VGT), and as the kernel that carries a pull across a height
+(GRH). Two are one property seen twice: a Cauchy carried over a Cauchy is a Cauchy at the summed scale, so widths stack
+and two carries of Δz₁ and Δz₂ are one of Δz₁ + Δz₂. The SHV's route rests on directions counted evenly from one
+standpoint, with no normality for the turn (ISO's shuffle separates the two), no collision model for the linear
+stacking and no Laplace equation for the carrying; the DHV's route rests on those. Both give the same numbers. What the SHV adds is the reading that the four are one law in three
+roles, and a check (the heights' own difference is the best scale, the heavy tail beats a light one of the same
+width) that a fit of the kernel's shape would not give.
+
+What was killed was mostly the precision promised (normality within 0.02; 6 and 4 mGal), and once the physics: the
+Doppler Gaussian does not stay a separate layer once collisions are many. That is the clearest boundary found. The
+stage covers the collisional part cleanly; the thermal spread is a different law and joins the stage as a separate
+layer only below a few tens of millibars. None of the four is a new result: each number was in the DHV literature before
+the run. Three places where one might be found are named in R1598, each to be searched before it is called new.
 
 ## Code and data
 
