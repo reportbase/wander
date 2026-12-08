@@ -417,6 +417,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   21 (a clause each).
   And into the demos (Tom: "Update the demos with calculus inverts operations"): `two-points.html` (the Calculus step
   and the closing note) and its `demos.html` card; visible wording only. No other page names the fundamental theorem.
+  And into the physics paper (Tom: "Update the physics paper with calculus inverts operations"): a paragraph in §1.3
+  after the declarations (R1591–R1593 together: the rate a read has, the total at the far end, the thumb's 1), and a
+  sentence in §8.4 (Born's weight the rate, the arctangent its integral).
   R1594 (Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is in two files.** §6 to §12 moved word for word to
   `papers/reads-and-writes-part-2.md` (1,864 lines); `papers/readers-and-writers.md` keeps the opening rulings, Start
   here, the central hypothesis, the abstract, §0 to §5 and the closing sections (sources, code and data, references),
