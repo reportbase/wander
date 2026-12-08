@@ -265,6 +265,13 @@ thumb's, since the heat at home is 1, not the fundamental theorem's. In physics 
 local rate measured exactly and a total that needs its far boundary: a bridge that sets V supplies the far end, and
 with it the normalization (the 2/π, the 1/π) that a total's formula carries.
 
+The same split runs through gradients and potentials (R1597). What an instrument measures is a gradient: a force, a
+field, a pressure difference, a rate. A potential is a total from a far boundary and is fixed only up to a constant,
+which no measurement of the gradient settles; physics carries it as bookkeeping, and sets the constant by a choice (zero
+at infinity, zero at the ground) that plays the part of the vertical. On the stage the gradient of the heat per unit of
+slope is −2s/(1 + s²)², zero at home and steepest at s = 1/√3; per unit of ln s it is zero at the corner, so a gradient
+is quoted with its chart. Following a gradient to find a source moves the pivot, a write between reads.
+
 ### 1.4 Standings
 
 Every result is marked by how it is known. **[exact]**: arithmetic checked to its last digit, often with many digits

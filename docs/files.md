@@ -438,6 +438,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   And into the physics paper (Tom: "Update the physics paper with points as indexes"): a §2 paragraph after "The read
   is the heat map, and synchronous": a detector's pixels, channels or sky grid are the array, each an address where a
   count meets the map, never the read.
+  R1597 (Tom: "The first thing that comes to mind under this new framing is gradients."; "Yes, record it"): **gradients: the read has the rate, not the potential**; a
+  potential is a total from the far end, up to a constant; a gradient is the chart's (per s steepest at 1/√3, per ln s
+  flat at the corner); following one moves the pivot, a write. A bold paragraph in *Reads and Writes* after R1596's and
+  a §1.3 paragraph in the physics paper after the calculus one. Doc-only; the one number checked in floating point.
   R1594 (Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is in two files.** §6 to §12 moved word for word to
   `papers/reads-and-writes-part-2.md` (1,864 lines); `papers/readers-and-writers.md` keeps the opening rulings, Start
   here, the central hypothesis, the abstract, §0 to §5 and the closing sections (sources, code and data, references),
