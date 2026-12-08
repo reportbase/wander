@@ -76,6 +76,9 @@ gives the order they come in and the flow from one to the next. Without the face
 That is the whole claim, in Tom's sentences: discreteness has no face, and to flow continuously over discreteness you
 need a face. The stick clacks on separate pickets in one continuous run because the child faces down the fence.
 
+The child is discrete too, a thing made of many writes, and what it does with its face is read continuously; what
+the read leaves is discrete again. So: discrete things read; continuous reads write. A thing is its writes, discrete, with a size; what it does is read, and the read is continuous, one whole map with no scale. What the read leaves is a write, discrete again, which becomes part of a thing or its record and is met as paint by the next read. The discrete and the continuous change places at every step of the read–write cycle.
+
 ## 4. Ω, the measure of a face
 
 How much flow does one face hold? Weigh each slope by the heat composing leaves unchanged, ds/(1 + s²) (essay 21 §2),

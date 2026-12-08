@@ -7755,6 +7755,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1588** (8 Dec 2026; Tom: "Update the essays with discrete things read"): R1587 in the essays: essay 1 §1 a
+  sentence after "no read can tell the two apart" (the two interlock and change places at every step); essay 26 §3 a
+  paragraph after Tom's two sentences (the child discrete too, its read continuous, what it leaves discrete; the
+  statement); essay 37 §5 the statement as a bold paragraph after the cycle is named. Visible wording only.
 - **R1587** (8 Dec 2026; Tom: "Humans are  discreet are the result of many writes, yet we read continuously.   That is
   probably the all discrete things work."; then "Leave it. My point is discreteness reads and continuous writes."; "I'm
   just noticing that the two things interlock somehow."; "Are we able to make a concise statement about that"; "Record
