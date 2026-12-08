@@ -159,6 +159,18 @@ maps and agree only near home for a small turn. Checked exactly (the two images 
 draws: a turn of 0.7 left the centred map at median 0.0001, width 0.999; a = 1 took the sweep at 1 + i to median
 −0.9992, width 2.0001.
 
+**A point is the geometric index.** (R1596; Tom: "If I was to examine my own ideas,  prior to our recent insights, I used to think in terms of points or by extension indexes. That's why my base line is always arrays.  Points than seem comfortable, same basic idea."; then, to Claude's reading, "Yes, points seem the geometric version of an index.") Where the framing came
+from: an array is points with an index on each, and a point is the geometric form of an index. Thinking in points
+made the sweep a walk from home to the horizon, one index after the next (withdrawn, R1584), the pick one point on it
+(withdrawn, R1590), and a meeting of two things a matching point by point (replaced by whole maps meeting, R1585). What
+replaces it keeps the array and moves it. The density map is the stage, given whole; the array is the play laid on it
+(R1574); a read is one frame of slots, the heat map its layout, paint landing in every slot at once (R1541); and a
+finite array covers the whole sweep to the horizon because the density places its slots, K and not N (R1575). The
+index survives as an address, a slot in the layout; what goes is taking the address, or the point, for the read. The
+map is the read, and the slots are where a count meets it. This is why the series keeps coming back to arrays, and why
+the array examples could show the fill to be anything (R1590): the array was never the stage. Nothing is indexed by
+the read (R1458).
+
 **When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: H alone,
 the slope, the heat, composition and the corner, no π, no limit, no total. Once V becomes known the circle closes on a
 size, the whole has a sum, and the DHV's mathematics (π, e, limits, the totals Ω and 1/Ω stand for) is the right tool:

@@ -7760,6 +7760,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Writes, Part 2* (`papers/reads-and-writes-part-2.md`); Part 1 (`papers/readers-and-writers.md`) keeps the opening
   rulings, Start here, the central hypothesis, the abstract, the definitions, §0 to §5 and the closing sections. Section
   numbers are unchanged, so citations stand. No wording changed.
+- **R1596** (8 Dec 2026; Tom: "If I was to examine my own ideas,  prior to our recent insights, I used to think in terms of points or by extension indexes. That's why my base line is always arrays.  Points than seem comfortable, same basic idea."; then, to Claude's reading, "Yes, points seem the geometric version of an index."): **a point is the geometric index**, and
+  thinking in points and indexes is where the framing came from: the sweep as a walk (R1584), the trace as a point
+  (R1590), meetings point by point (R1585). The newer view keeps the array and moves it: the density map the stage,
+  the array the play laid on it (R1574), a read one frame of slots (R1541), K slots covering the sweep (R1575); the
+  index survives as an address, a slot in the layout, never the read (R1458). Carried into *Reads and Writes* (a bold
+  paragraph after R1595's). A note on the framing's history; no mathematics changed.
 - **R1595** (8 Dec 2026; Tom: "Seems to me dhv and shv have different definitions of rotation.  In shv, rotation is shifting off the density map."; then, to Claude's reading, "Your explanation is correct, record it and add it to the papers"): **the DHV and the SHV have different
   rotations.** The DHV's is a shift of angle, θ ↦ θ + a, needing V = H (R1577). The SHV's is tangent addition on slopes,
   s ↦ (s + a)/(1 − s·a), a real Möbius map, which leaves the even turn's density map unmoved (z = i fixed for every a,
