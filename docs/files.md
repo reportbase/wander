@@ -442,6 +442,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   potential is a total from the far end, up to a constant; a gradient is the chart's (per s steepest at 1/√3, per ln s
   flat at the corner); following one moves the pivot, a write. A bold paragraph in *Reads and Writes* after R1596's and
   a §1.3 paragraph in the physics paper after the calculus one. Doc-only; the one number checked in floating point.
+  Carried into the essays (Tom, to the next steps offered: "Yes"): 31 §8 (a paragraph after the two inverses), 17 §6
+  ("Following a gradient", after "Two rotations") and 21 §3 (a dated note). And into `two-points.html`: a step
+  "Gradients." after "Calculus.", posed at w = 1/3, where s = 1/√3, the stage's steepest gradient per slope; text and a
+  pose only, no new drawing (R958). Probed: the step lands at s = 0.57735, no page errors.
   R1594 (Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is in two files.** §6 to §12 moved word for word to
   `papers/reads-and-writes-part-2.md` (1,864 lines); `papers/readers-and-writers.md` keeps the opening rulings, Start
   here, the central hypothesis, the abstract, §0 to §5 and the closing sections (sources, code and data, references),

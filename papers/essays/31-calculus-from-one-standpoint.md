@@ -183,6 +183,15 @@ the total is had only at the far end, the vertical, which one standpoint does no
 has is the rate, 1/(1 + s²), exact in fractions at every reading, and the heat between two finite readings (the heat
 above s is the heat below 1/s), with no π.
 
+The same split gives the gradient (Tom, R1597: "The first thing that comes to mind under this new framing is gradients."). A gradient is a rate, so the standpoint has it
+exactly: the heat's gradient per unit of slope is −2s/(1 + s²)², zero at home and steepest at s = 1/√3, where it is
+−9/(8√3). A potential is the other kind of thing, a total from the far end, fixed only up to a constant, and like Ω it
+needs the vertical. This is the split physics already keeps: an instrument measures a force or a field, a gradient, and
+the potential is bookkeeping with a constant chosen (zero at infinity, zero at the ground) where the vertical would be.
+The gradient is the chart's: per unit of ln s the heat is ½ sech(ln s), whose gradient is zero at the corner, not at
+home. So a gradient is quoted with its chart. Within one reading it is part of the whole map, not a run of places one
+after another; following it to a source moves the pivot, which is a write between readings.
+
 Read the other way round, the pivot's pointing changes per unit walked as ds/dw = 1 + s². That is §5's slope equation
 in its plainest case: a point turned steadily about another *is* the Riccati equation s′ = 1 + s². Its steps of pointing compose by
 tangent addition, exactly, in fractions (RIC: three steps of 1/3 give 13/9); what the steps stand for in walk, the clock
