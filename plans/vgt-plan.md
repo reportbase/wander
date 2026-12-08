@@ -252,3 +252,42 @@ Known beforehand: the Doppler width formula (Maxwell's distribution, standard in
 0.2–0.4% on CO at one temperature; the dataset's paper fits these spectra with beyond-Voigt profiles with the Doppler
 width held at its thermal value. Self-broadening of CH₄ near 0.08 cm⁻¹ atm⁻¹ puts the Lorentzian at 0.5 mbar near
 4 × 10⁻⁵ cm⁻¹, under 1% of Doppler.
+
+### Run 3, results (8 December 2026; `python3 -I runs/vgt/vgt3.py SPECTRA_DIR LINELIST.hit`, output `runs/vgt/run3.txt`): D3 holds on every line; D1 and D2 killed, each by named lines; D4 not tested
+
+Data: `ESA_SEOM_IAS_spectra_CH4_2micronRegion.zip` sha256 76fb939d7ddaa0c0015ad0ce5e1124e4e26b11bab0da8a722a67a549e4de0cd9;
+`CH4_sigma_S_air_broadening_Tdep_May17_V3.hit` sha256 c998390845aa1fd140d4f4f8b5c5e0aa3f5f9275d082b8c8ec3bd41711c962ca.
+The rule gave 4315.6847, 4239.2507, 4244.8188, 4216.4729, 4254.4801, 4253.5181, 4219.1577, 4272.8263 cm⁻¹. File 0 is at
+294.14 K, not 295.9 (its own temperature was used, as the plan said). A few rows of the spectra carry Fortran's overflow
+mark in a column; they are read as missing and left out (not in the plan; no fitted window is changed by it).
+
+| line (cm⁻¹) | D1: G/Dop at 295.9 K, 0.17 mb (peak T) | D2: G/Dop at 198.2 K, 0.17 mb (peak T) | D3: G(198)/G(296), against 0.8183 |
+| --- | --- | --- | --- |
+| 4315.6847 | 0.976 (0.095) | **0.962** (0.001) | 0.8063 (−1.47%) |
+| 4239.2507 | 1.003 (0.106) | 1.003 (0.002) | 0.8183 (0.00%) |
+| 4244.8188 | 1.002 (0.110) | 1.003 (0.004) | 0.8187 (+0.05%) |
+| 4216.4729 | 1.002 (0.163) | 1.004 (0.010) | 0.8206 (+0.28%) |
+| 4254.4801 | 0.984 (0.185) | 0.981 (0.036) | 0.8156 (−0.33%) |
+| 4253.5181 | 0.997 (0.189) | 1.002 (0.040) | 0.8226 (+0.53%) |
+| 4219.1577 | **0.918** (0.224) | **0.926** (0.045) | 0.8246 (+0.77%) |
+| 4272.8263 | 0.999 (0.236) | 1.003 (0.017) | 0.8210 (+0.33%) |
+
+The Lorentzian is under 0.007 × Doppler everywhere.
+
+- **D3 not killed on all eight.** The width ratio between 198.2 K and 295.9 K is √(T₁/T₂) = 0.8183 to within 0.8% on
+  seven lines and 1.5% on the eighth; on the six clean lines (below) within 0.53%. The Doppler width goes as √T.
+- **D1 KILLED** by one line, 4219.1577 (0.918; χ² 7306). **D2 KILLED** by the same line (0.926) and by 4315.6847
+  (0.962; χ² 6718). The causes are in the plan, not the law: the isolation rule looked ±0.03 cm⁻¹ round a line but the
+  window fitted was ±0.08, and 4219.1577 has a neighbour at +0.044 with 47% of its intensity inside the window,
+  unmodelled; 4315.6847 at 198 K is saturated to a peak transmittance of 0.001 and has an 8.5% neighbour at −0.077. On
+  the other six lines G/Dop is 0.984–1.003 at 295.9 K and 0.981–1.004 at 198.2 K, inside the 3%, with χ² near 1–40
+  except 4254.4801 (χ² 400–2600; a 7.7% neighbour at +0.044, also inside the window). The kill stands; a fix would be a
+  new run with the rule matched to the window, and its own prediction.
+- **D4 not tested.** In files 0 and 2–4 every line is saturated (fitted peak transmittance under 0.05), so by the plan's
+  own rule each line keeps only file 1 and no spread can be read. The plan's choice of the strongest lines and its
+  saturation rule together left D4 nothing; it is not counted as held.
+
+**What it says.** Maxwell's and Doppler's law is given back on measured lines: where collisions are few the Gaussian
+layer is the thermal width at both temperatures, and from 296 K to 198 K it narrows as √T to half a percent on the clean
+lines, nothing fitted to the temperature. A reproduction (R1598), of a law known since the nineteenth century. Two
+lines missed the 3% because the plan's isolation rule did not match its fitting window.
