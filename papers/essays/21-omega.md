@@ -126,7 +126,9 @@ Wallis's product is usually quoted as "π/2". It was Ω all along.
 *Reads and Writes* has two constants, π/2 and 2/π, and their product, 1. In the new letter they are Ω and 1/Ω, and
 Ω × (1/Ω) = 1 says nothing at all: any number times its reciprocal is 1. So the content must be somewhere else, and it
 is here. (*8 December, R1592.* That it says nothing is also what it gives: it holds whatever the total is, so a
-single vantage that holds no total still has the thumb's faceless 1 when the facing cancels; nothing performs it.)
+single vantage that holds no total still has the thumb's faceless 1 when the facing cancels; nothing performs it. It
+is not the fundamental theorem, which inverts operations, not numbers; the 1 is the thumb's, the heat at home being 1,
+R1593.)
 
 Sweep from all-along to all-up by any path. The up share starts at 0 and ends at 1. Call the path's length, in thumbs,
 its Ω. Then the mean rate at which the up share fills, per unit of path, is 1/Ω, because a rate averaged over a length
