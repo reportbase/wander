@@ -7773,6 +7773,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Writes, Part 2* (`papers/reads-and-writes-part-2.md`); Part 1 (`papers/readers-and-writers.md`) keeps the opening
   rulings, Start here, the central hypothesis, the abstract, the definitions, §0 to §5 and the closing sections. Section
   numbers are unchanged, so citations stand. No wording changed.
+- **VGT run 1** (8 Dec 2026; Tom: "Yes", to the stacking test proposed in R1573 and R1585; no new rule; recorded here
+  beside them): on five measured CO₂ lines (LIPhy CRDS, Zenodo 7685149) the Lorentzian widths stack linearly in pressure
+  through the origin (within 0.0002 cm⁻¹, every point within 1.2%; V1, V5 not killed); the Doppler Gaussian does not stay
+  a separate layer at its thermal width (11–17% narrower at 50–100 Torr, gone from 500 Torr; V2, V3 killed), collisions
+  reaching into it. The stage's stacking is checked; "a Voigt is the stage's Lorentzian with the Doppler Gaussian laid
+  over it" holds only where collisions are few. `plans/vgt-plan.md`; physics paper §12.2.
 - **R1597** (8 Dec 2026; Tom: "The first thing that comes to mind under this new framing is gradients."; then, to Claude's reading, "Yes, record it"): **gradients: the read has
   the rate, not the potential.** A gradient is a rate, and a read has rates exactly (the heat 1/(1 + s²) and its
   gradient −2s/(1 + s²)², over the whole map at once, R1541); a potential is a total from the far end, fixed up to a

@@ -471,6 +471,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   killed; G2 killed in its letter (e₁ nearer normal than predicted). Accounts in the physics paper §9 and SPN §14 item 3.
   Run 3 (Tom: "Yes", to ISO on more of KiDS): the other four patches by `runs/iso/iso3.py PATCH`, outputs
   `run3-PATCH.txt`; every patch as G9 (G2 killed in its letter on each, the rest not killed).
+  VGT (8 Dec 2026, Tom: "Yes", to the Voigt stacking test): `plans/vgt-plan.md`, `runs/vgt/vgt.py`, output `run1.txt`;
+  LIPhy CW-CRDS CO₂ spectra (Zenodo 7685149, CC-BY-4.0), found by a search that read no values, fetched file by file
+  and not committed. V1, V4, V5 not killed (Lorentzian widths linear in pressure through the origin); V2, V3 killed (the
+  Gaussian narrowed by collisions). Accounts in the physics paper §12.2 and SPN beside R1597.
   R1594 (Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is in two files.** §6 to §12 moved word for word to
   `papers/reads-and-writes-part-2.md` (1,864 lines); `papers/readers-and-writers.md` keeps the opening rulings, Start
   here, the central hypothesis, the abstract, §0 to §5 and the closing sections (sources, code and data, references),
