@@ -7755,6 +7755,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1579** (8 Dec 2026; Tom: "Declaring V to equal H is what creates the unit circle and trigonometry."): **the DHV
+  declares V = H; that declaration creates the unit circle and trigonometry.** R1577's "assigns a number" is worded as a
+  declaration, parallel to the read's (R1578): two declarations, one each, the DHV's of V = H (the unit circle and
+  trigonometry), the read's of its thumb as the median (the near field in proportion, the far field in ratios). *Reads
+  and Writes*' paragraph retitled "Trigonometry begins where V is declared equal to H" and closed on the pair; §1's and
+  §2's pointers say "declaring". Wording only. **For new writing: say the DHV declares V equal to H.**
 - **R1578** (8 Dec 2026; Tom: "But reads do  not know V .   It only knows it's own thumb, snd declares it to be the
   median, creating proportional space in the near field and logarithmic space in the far field."): **what the read has in
   V's place: its thumb, declared the median.** One thumb splits every direction's heat in distance in half whatever H is

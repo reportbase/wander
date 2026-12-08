@@ -359,6 +359,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   proportional space in the near field and logarithmic space in the far field."): **the read's thumb, declared the
   median, in V's place.** R1577's paragraph closes on it: the declaration lays the near field in proportion and the far
   field in ratios (logarithmic given a value), with no V; the DHV assigns V, the read only its median.
+  R1579 (8 Dec; Tom: "Declaring V to equal H is what creates the unit circle and trigonometry."): **the DHV declares
+  V = H.** R1577's paragraph retitled "Trigonometry begins where V is declared equal to H" and closed on the two
+  declarations, the DHV's (V = H: the unit circle, trigonometry) and the read's (its thumb the median: the two spaces).
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any
