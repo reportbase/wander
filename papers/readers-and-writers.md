@@ -171,6 +171,19 @@ map is the read, and the slots are where a count meets it. This is why the serie
 the array examples could show the fill to be anything (R1590): the array was never the stage. Nothing is indexed by
 the read (R1458).
 
+**Gradients: the read has the rate, not the potential.** (R1597; Tom: "The first thing that comes to mind under this new framing is gradients."; then, to Claude's
+reading, "Yes, record it".) The first thing the framing makes simpler is the gradient. A gradient is a rate, and a read
+has rates exactly: on the stage the heat per unit of slope is 1/(1 + s²) at every slope, and its gradient,
+−2s/(1 + s²)², is had the same way, at once over the whole map (R1541). A potential is a total from the far end, fixed
+only up to a constant, and like Ω it needs the vertical (R1591, R1593); physics measures gradients (a force, a field)
+and carries potentials as bookkeeping with a constant left free. A gradient belongs to a chart (R1539): per unit of
+slope the stage's is zero at home and steepest at s = 1/√3, where it is −9/(8√3) ≈ −0.6495; per unit of ln s the heat
+is ½ sech(ln s), whose gradient is zero at the corner. Name the chart with the gradient. The stage's gradient is the
+same for every read; what tells one read from another is the paint's gradient, and paint spread evenly has none.
+Following a gradient moves the pivot, which is parallax (R1595), a write; so finding a thing by its gradient is
+read–write, a read, a step, a read. Within one read the gradient is a part of the whole map, not a sequence of
+places (R1541, R1584).
+
 **When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: H alone,
 the slope, the heat, composition and the corner, no π, no limit, no total. Once V becomes known the circle closes on a
 size, the whole has a sum, and the DHV's mathematics (π, e, limits, the totals Ω and 1/Ω stand for) is the right tool:

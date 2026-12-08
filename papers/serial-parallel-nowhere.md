@@ -7760,6 +7760,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Writes, Part 2* (`papers/reads-and-writes-part-2.md`); Part 1 (`papers/readers-and-writers.md`) keeps the opening
   rulings, Start here, the central hypothesis, the abstract, the definitions, §0 to §5 and the closing sections. Section
   numbers are unchanged, so citations stand. No wording changed.
+- **R1597** (8 Dec 2026; Tom: "The first thing that comes to mind under this new framing is gradients."; then, to Claude's reading, "Yes, record it"): **gradients: the read has
+  the rate, not the potential.** A gradient is a rate, and a read has rates exactly (the heat 1/(1 + s²) and its
+  gradient −2s/(1 + s²)², over the whole map at once, R1541); a potential is a total from the far end, fixed up to a
+  constant, needing the vertical as Ω does (R1591, R1593); physics measures gradients and keeps potentials as
+  bookkeeping. A gradient is the chart's (R1539): per s zero at home and steepest at s = 1/√3, value −9/(8√3) ≈
+  −0.6495 (checked in floating point); per ln s the heat ½ sech(ln s) has zero gradient at the corner. The stage's
+  gradient is every read's; the paint's carries what differs, and even paint has none. Following a gradient moves the
+  pivot, parallax (R1595), a write: finding by gradient is read–write. Caution kept: within one read the gradient is
+  part of the whole map, never a sequence (R1541, R1584). A bold paragraph in *Reads and Writes* after R1596's, and a
+  paragraph in the physics paper's §1.3 after the calculus paragraph.
 - **R1596** (8 Dec 2026; Tom: "If I was to examine my own ideas,  prior to our recent insights, I used to think in terms of points or by extension indexes. That's why my base line is always arrays.  Points than seem comfortable, same basic idea."; then, to Claude's reading, "Yes, points seem the geometric version of an index."): **a point is the geometric index**, and
   thinking in points and indexes is where the framing came from: the sweep as a walk (R1584), the trace as a point
   (R1590), meetings point by point (R1585). The newer view keeps the array and moves it: the density map the stage,
