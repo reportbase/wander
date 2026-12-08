@@ -226,7 +226,8 @@ it and every one alike: no heat, no corner, nothing near or far. The heat builds
 Multiply the two and you get 1, with no facing, the same one thumb that near times far gave. The two points are not just
 a length of one thumb any more: each means something. (The pivot goes nowhere, so its 1/Ω is not a distance it travels;
 it is the thumb held against its own sweep, one over Ω. And Ω × 1/Ω = 1 is only arithmetic; what is new is where each
-number sits.)
+number sits. Being only arithmetic is what it gives: it holds whatever Ω is, so the facing cancels to the thumb with no
+total held, R1592.)
 
 The thumb is the distance from you to the pick, the sweep's centre (Tom, R1170): picking the second point sets it, and the turn keeps it.
 The legs are derived from it, shares of the thumb, and the reading s is their ratio, how tall against how far across.
@@ -287,7 +288,8 @@ So which is the read and which the write? Not Ω the write and 1/Ω the read. Bo
 face, and its one sweep has the pivot pointing (1/Ω) and the sweep itself, centred on the pick (Ω). The write has no face, and what has no
 face is what the two ends leave together, 1, one thumb (Tom, R1322). Put the other way round: the sweep and the pivot
 are the read of the write's thumb (Tom, R1323). The thumb is the write, the faceless 1; read, it parts into two faced
-ends, and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω; Ω is the sweep's total, π/2, had only with the vertical, the DHV's and never the read's (R1524, R1591).
+ends, and s × 1/s = 1 and Ω × 1/Ω = 1, holding whatever s is and whatever the total is, leave the write it read: the
+read has the thumb's true discrete value though it holds no total, and nothing performs the cancellation (R1592). The thumb is never Ω; Ω is the sweep's total, π/2, had only with the vertical, the DHV's and never the read's (R1524, R1591).
 
 What, then, are e and π doing in e^(iπ)? They are the dual hemispherical vantage's way of writing the same quarter turn: π measures it as
 an angle on a circle drawn whole, where the landing goes halfway round, and e writes turning as a power. They arrive as a

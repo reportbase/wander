@@ -405,6 +405,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   value of the thumb."; "Yes, record the first one"): **the identities hold whatever the total**, s × 1/s = 1 and
   Ω × 1/Ω = 1, so a read has the thumb's faceless 1 without the total; nothing performs the cancellation (R1322). A bold
   paragraph in *Reads and Writes* after R1591's.
+  Carried into the essays (Tom: "Update the essays with the identities"): 21 (two notes), 26 (two places; "the read
+  handing back the write it read" reworded so nothing performs it), 31, 35.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any

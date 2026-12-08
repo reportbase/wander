@@ -168,7 +168,8 @@ a fraction at every fractional s: the derivative of §2, given with no limit. Th
 sweep, by the DHV, is π/2 (Ω as a number), which is the antiderivative's total of §3 and §4, the place where the integral leaves the fractions (the
 arctangent, the log part). So the two points are the two halves of calculus: **the pivot is the derivative, the rate 1/(1 + s²), a read (1/Ω as a number is the DHV's normalization, R1524);
 the sweep is the integral, its total π/2 the completion, the DHV's once V is known (R1524, R1525)**. The turn joining them is the fundamental theorem: the sweep's whole is
-the pointing's rate gathered, and Ω × 1/Ω = 1 is that total measured by its own coefficient.
+the pointing's rate gathered, and Ω × 1/Ω = 1 is that total measured by its own coefficient. The identity holds whatever the total is, so a single
+vantage, which holds no total, still has the faceless 1, the thumb (R1592).
 
 Read the other way round, the pivot's pointing changes per unit walked as ds/dw = 1 + s². That is §5's slope equation
 in its plainest case: a point turned steadily about another *is* the Riccati equation s′ = 1 + s². Its steps of pointing compose by

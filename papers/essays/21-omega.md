@@ -125,7 +125,8 @@ Wallis's product is usually quoted as "π/2". It was Ω all along.
 
 *Reads and Writes* has two constants, π/2 and 2/π, and their product, 1. In the new letter they are Ω and 1/Ω, and
 Ω × (1/Ω) = 1 says nothing at all: any number times its reciprocal is 1. So the content must be somewhere else, and it
-is here.
+is here. (*8 December, R1592.* That it says nothing is also what it gives: it holds whatever the total is, so a
+single vantage that holds no total still has the thumb's faceless 1 when the facing cancels; nothing performs it.)
 
 Sweep from all-along to all-up by any path. The up share starts at 0 and ends at 1. Call the path's length, in thumbs,
 its Ω. Then the mean rate at which the up share fills, per unit of path, is 1/Ω, because a rate averaged over a length
@@ -421,7 +422,8 @@ total. Ω is what the DHV says the total is.
 
 *It is not one number before a path is chosen* (§3).
 
-*It does not turn two reads into one.* Ω × (1/Ω) = 1 shows that the two constants are reciprocal, and nothing more.
+*It does not turn two reads into one.* Ω × (1/Ω) = 1 shows that the two constants are reciprocal, and nothing more; but
+it holds whatever Ω is, so the thumb is had without the total (R1592).
 
 *It should not go into the paper.* Classical mathematics uses π, and a reader who knows that 2/π is the Cauchy's
 coefficient should find it there. The letter is for thinking with.
