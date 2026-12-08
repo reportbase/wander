@@ -291,3 +291,37 @@ The Lorentzian is under 0.007 × Doppler everywhere.
 layer is the thermal width at both temperatures, and from 296 K to 198 K it narrows as √T to half a percent on the clean
 lines, nothing fitted to the temperature. A reproduction (R1598), of a law known since the nineteenth century. Two
 lines missed the 3% because the plan's isolation rule did not match its fitting window.
+
+## Run 4, planned 8 December 2026 before any line is chosen: run 3 with the rule matched to the window
+
+Run 3's √T held; its 3% predictions were killed by two lines, one with a neighbour inside the fitting window that the
+isolation rule did not look at, one saturated, and D4 had nothing to read, every strong line saturated in the long
+paths. Run 4 is a new run with its own predictions (run 3's kills stand). Same data, script and model as run 3; what
+changes is how lines are chosen, and the choice is made by rule from the line list alone, never from the spectra.
+
+**Isolation, matched to the window.** A ¹²CH₄ line in 4200–4330 cm⁻¹ is kept only if no other line of the list (any
+isotopologue) within ±0.08 cm⁻¹, the fitting window, has more than 1% of its intensity at 296 K.
+
+**Depth, predicted from the list.** For each file the peak optical depth is predicted as
+τ = S(T) · N · √(ln 2/π) / γ_D, with N = P·L/(kT) from the file's info (pressure, path, temperature), γ_D the thermal
+Doppler half width, and S(T) the list's 296 K intensity carried to T by the Boltzmann factor of the lower-state energy
+E″ and a partition function taken as Q ∝ T^1.5 (CH₄'s rotational sum; the vibrational part is under 1% at 296 K). The
+predicted peak transmittance is e^(−τ). Run 3's eight lines are not chosen or excluded by name; how many the new rules
+keep is reported.
+
+- **Set A (for E1–E3):** predicted peak transmittance between 0.1 and 0.8 in both file 1 (295.9 K) and file 8
+  (198.2 K); the eight strongest at 296 K.
+- **Set B (for E4):** predicted peak transmittance between 0.1 and 0.8 in file 4 (168 m); the eight strongest. In each
+  of files 0–4 a line of set B is fitted only where its predicted peak transmittance is between 0.1 and 0.95; a line
+  with fewer than two such files is reported and left out of E4.
+
+**Predictions (from the account alone: where collisions are few the Gaussian is the thermal Doppler layer itself, at
+any temperature and whatever the amount absorbed).**
+- **E1.** Set A at 295.9 K (file 1): (b)'s Gaussian within 3% of Doppler on every line, its Lorentzian under
+  0.2 × Doppler. Killed if any line misses either.
+- **E2.** The same at 198.2 K (file 8).
+- **E3.** Line by line, G(198.2 K)/G(295.9 K) = 0.8183 within 2%. Killed if any line misses.
+- **E4.** Set B: on every line, in every file it is fitted in, G/Doppler within 3% of 1, and its spread across those
+  files under 3%. Killed if any line misses either.
+
+Known beforehand: run 3 (√T to 0.53% on six clean lines; G/Dop 0.98–1.00 on them), and the Doppler width itself.
