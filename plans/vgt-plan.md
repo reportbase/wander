@@ -109,3 +109,52 @@ own paper fits), already 11–17% at 50–100 Torr and wholly at 500 Torr and ab
 than none at high pressure. The two causes are not independent here: the collisions that stack the Lorentzian also
 reach into the Gaussian. The stacking of the stage's widths is checked; the Voigt's picture of a separate Gaussian layer
 is killed in its letter at the 10–20% level, as the beyond-Voigt profiles in use already say.
+
+## Run 2, planned 8 December 2026 before any fetch: where the Doppler layer stands alone
+
+Run 1 drew a boundary: the Lorentzian widths stack linearly, but a Gaussian held at the thermal Doppler width is not a
+separate layer once collisions are many (narrowed 11–17% already at 50–100 Torr). Run 2 tests the boundary's other
+side: where collisions are few, the Gaussian should be the Doppler width itself, and the narrowing should come in as
+pressure rises.
+
+**Data.** ESA SEOM-IAS, CO 2-0 band, Fourier-transform spectra (Zenodo record 1009122,
+`ESA_SEOM_IAS_spectra_CO_2micronRegion.zip`, 13.7 MB, CC-BY-SA-4.0): pure CO at 0.2 mbar, and CO in air at about 30,
+101, 303 and 1001 mbar total, at 296 K, path 14.6 m. Each spectrum comes with its instrument line shape (`_ils.dat`) and
+an info file (MOPD, aperture, contaminants). Columns: wavenumber, transmittance, noise, 3900–4475 cm⁻¹. The CO set only;
+the data are not committed (sha256 recorded with the run).
+
+**Lines.** Six, from the band's constants (ν₀ = 4260.0627, B₀ = 1.92253, B₂ = 1.88753 cm⁻¹), with the thermal Doppler
+half widths at 296 K (¹²C¹⁶O, ν·√(2kT ln 2/(mc²))):
+
+| line | position (cm⁻¹) | Doppler HWHM (cm⁻¹) |
+| --- | --- | --- |
+| R(3) | 4274.743 | 0.00498 |
+| R(6) | 4285.018 | 0.00499 |
+| R(9) | 4294.663 | 0.00500 |
+| P(3) | 4248.318 | 0.00495 |
+| P(6) | 4235.942 | 0.00493 |
+| P(9) | 4222.937 | 0.00492 |
+
+A line is the transmittance minimum within ±0.1 cm⁻¹ of its position.
+
+**Model.** Transmittance = linear baseline × exp(−A · profile), convolved with the file's ILS (if the ILS cannot be read,
+a sinc at the stated MOPD, said so). Profiles: (a) Voigt, Gaussian held at Doppler; (b) Voigt, Gaussian free; (c)
+Rautian (Gaussian at Doppler, a free narrowing z). Fitted by least squares over ±0.15 cm⁻¹ (wider where the Lorentzian
+is wide: ±(0.15 + 10 Γ_L) once known from a first pass).
+
+**Predictions (from the account alone: the stage's widths add, the Doppler Gaussian a separate layer where collisions
+are few).**
+
+- **W1.** At 0.2 mbar pure CO, (b)'s Gaussian is within 5% of the Doppler width on every line, and its Lorentzian under
+  0.2 × Doppler. Killed if any line misses either.
+- **W2.** In air, (b)'s Gaussian / Doppler is within 10% of 1 at 30 mbar, and does not rise with pressure from 30 to 303
+  mbar. Killed if a line misses the 10% at 30 mbar, or rises by more than 3% from 30 to 303 mbar.
+- **W3.** (a)'s Lorentzian is linear in the total pressure of the air mixtures (30–1001 mbar): intercept within ±0.002
+  cm⁻¹, every point within 5% of the line, slope 0.04–0.08 cm⁻¹ atm⁻¹ (air broadening of CO). Killed if any line misses
+  any of the three.
+- **W4.** (c) keeps the Lorentzian linear within 5% of its line, and its narrowing z grows with pressure. Killed if a
+  line's (c) Lorentzian misses the 5% or z falls from 30 to 1001 mbar.
+
+Known beforehand: run 1's narrowing (from 50 Torr ≈ 67 mbar in pure CO2), and Dicke narrowing in CO, measured and
+fitted with beyond-Voigt profiles by this dataset's own paper; HITRAN's CO air broadening near 0.05–0.07 cm⁻¹ atm⁻¹ at
+low J. What is ours is only the reading: the boundary of the separate layer.
