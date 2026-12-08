@@ -143,6 +143,22 @@ had only by evaluating at the far end, the vertical, which the SHV does not know
 rate, 1/(1 + s²), exactly in fractions at every reading, and the heat between two finite readings (the heat above s is
 the heat below 1/s), with no π.
 
+**Two rotations: a shift of angle, and a turn that leaves the map.** (R1595; Tom: "Seems to me dhv and shv have different definitions of rotation.  In shv, rotation is shifting off the density map."; then, to Claude's reading,
+"Your explanation is correct, record it and add it to the papers".) A turn is not the same motion for the two vantages. **For the DHV a rotation is a shift of angle**: θ ↦ θ + a slides
+the even measure along itself, and it needs the angle, so V = H declared (R1577). **For the SHV, with no angle, a turn
+is tangent addition** on slopes, s ↦ (s + a)/(1 − s·a), and it leaves the even turn's density map where it is: the
+Cauchy centred at home with width one thumb (parameter m + iγ = i) is carried to (i + a)/(1 − i·a) = i, exactly, for
+every a. That is the rotation-invariance the series rests on, and the undetectable turn of R243: from inside, a turn
+does not show on the stage; what it moves is the paint across the map. A pick's sweep away from home, centre m and
+width γ, is carried as the point m + iγ by the same map (McCullagh 1992), centre and width together: a = 1 takes 1 + i
+to (2 + i)/(−i) = −1 + 2i, the sweep centred at 1 with width 1 to one centred at −1 with width 2. **A shift of the SHV's
+map, s ↦ s + c, is another motion**: it keeps the width and moves only the centre, and on a line one thumb off it is the
+pivot moved along the line, not turned: a new pivot, parallax, which the series calls the write (R1328, R1413). Both
+motions keep a Cauchy a Cauchy (the family is closed under the real Möbius maps and under shifts); they are different
+maps and agree only near home for a small turn. Checked exactly (the two images above) and by simulation, two million
+draws: a turn of 0.7 left the centred map at median 0.0001, width 0.999; a = 1 took the sweep at 1 + i to median
+−0.9992, width 2.0001.
+
 **When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: H alone,
 the slope, the heat, composition and the corner, no π, no limit, no total. Once V becomes known the circle closes on a
 size, the whole has a sum, and the DHV's mathematics (π, e, limits, the totals Ω and 1/Ω stand for) is the right tool:

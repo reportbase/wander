@@ -328,6 +328,15 @@ it [exact, to 10⁻³¹].
 one read whose points add: z₁ + z₂. A real Möbius map of the chart (a turn, a change of thumb, the reciprocal) carries
 the Cauchy family into itself and moves only its point. So sums of reads and reciprocals of reads stay reads.
 
+**Two rotations** (*Reads and Writes*, R1595). A turn is not the same motion for the two vantages. For the DHV a
+rotation adds an angle, θ ↦ θ + a, a shift of the even measure, and it needs V = H declared. For the SHV a turn is
+tangent addition on slopes, a real Möbius map, and it leaves the even turn's map unmoved: z = i goes to
+(i + a)/(1 − i·a) = i for every a, so a turn does not show on the stage and moves only the paint across it. A pick's
+sweep off home is moved as its point z, centre and width together (a = 1 takes 1 + i to −1 + 2i). A plain shift of the
+map, s ↦ s + c, is the other motion: the pivot moved along the line, a new pivot, parallax. In physics the distinction
+is that between turning an instrument, which leaves an isotropic background's statistics unchanged and moves only what
+is laid on it, and translating it, which is parallax and needs a baseline.
+
 **Why the Cauchy: two routes** (R1573). Either of two properties forces the Cauchy, and neither names a paint, which is
 what makes it a stage: it is set by the standpoint, and whatever arrives is laid over it.
 

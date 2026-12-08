@@ -420,6 +420,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   And into the physics paper (Tom: "Update the physics paper with calculus inverts operations"): a paragraph in §1.3
   after the declarations (R1591–R1593 together: the rate a read has, the total at the far end, the thumb's 1), and a
   sentence in §8.4 (Born's weight the rate, the arctangent its integral).
+  R1595 (Tom: "Seems to me dhv and shv have different definitions of rotation.  In shv, rotation is shifting off the density map."; "Your explanation is correct, record it and add it to the papers"): **two rotations**: the DHV's a shift of angle (needs V = H); the
+  SHV's tangent addition, which leaves the even map unmoved (z = i fixed) and moves the paint, a pick's sweep carried as
+  its point m + iγ; a shift of the SHV's map is parallax, the pivot moved. A bold paragraph in *Reads and Writes* after
+  R1593's, and a paragraph in the physics paper's §2 after "Relays and the exchange". Checked exactly and by a two-million
+  draw simulation (numbers in SPN R1595); no script kept.
   R1594 (Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is in two files.** §6 to §12 moved word for word to
   `papers/reads-and-writes-part-2.md` (1,864 lines); `papers/readers-and-writers.md` keeps the opening rulings, Start
   here, the central hypothesis, the abstract, §0 to §5 and the closing sections (sources, code and data, references),
