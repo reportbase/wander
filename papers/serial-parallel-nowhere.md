@@ -7755,6 +7755,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1577** (8 Dec 2026; Tom: "Does dhv assume V is known", then "This is under emphasized.  To create trigonometry, the
+  DHV must assign a number to V, it assigns V to H to create the uniform unit  circle."): **trigonometry begins where V is
+  given a number.** A read holds H alone (R533) and has no V, so no trigonometry. The DHV's first act is to give V a
+  number, H: V = H makes the unit circle, one length all round, a turn on it uniform; θ, sin, cos, tan, arctan, the period
+  π and every total in π are defined on that circle (x = H cos θ, y = V sin θ round only at V = H, an ellipse otherwise).
+  The assignment is a convention, not a write and not a measurement (R1175); a V measured afterwards (R1525) says how far
+  the drawn circle stands from V\*, and redraws nothing. Restates R533, R1525 and R793 with the emphasis Tom asked for;
+  no new mathematics. *Reads and Writes*' opening gains "Trigonometry begins where V is given a number", after R1525's
+  paragraph; §1's "A read uses no trigonometry" and §2's "The circle's equation, divided by its own length" point to it.
+  **For new writing: say trigonometry is the DHV's because it gives V the number H; never present a trigonometric form
+  without that assignment named.**
 - **R1572** (7 Dec 2026; Tom: "the dial is another example of the cauchy stage"): the calendar's dial
   (reportbase/calendar `dial.js`, written again in `dial-bridge.html`) is one stage and its play, and it lays the
   stage's own heat. A place is c = H·sinh ζ and the needle stands at gd ζ, so the needle turns 1/(1 + s²) per unit of
