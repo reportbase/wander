@@ -254,6 +254,17 @@ stood in for, the breadth V = H stood in for. Only a completed shape held whole,
 nothing; its size in a unit still needs a unit carried in. So a physics formula with an angle in it carries V = H inside
 it, and where a bridge has set V that declaration is replaced by the bridge's amount.
 
+Two inverses run through what follows, and they are kept apart (*Reads and Writes*, R1591–R1593). Calculus inverts
+operations: the derivative of ∫₀ˢ f is f(s) for every f, the fundamental theorem. The identities invert numbers:
+s × 1/s = 1 for every s, Ω × 1/Ω = 1 for any finite total. Both hold whatever passes through them, which is why each
+gives an exact result without holding what cancels. On the sweep the rate is the heat 1/(1 + s²), which a read has
+exactly at every slope; the total Ω is its integral from horizontal to vertical, and the fundamental theorem puts that
+total at the far end (arctan at the vertical minus arctan at home), the vertical a read does not know. So a read has the
+rate and not the total, and still has the thumb's faceless 1: Ω × 1/Ω = 1 holds whatever Ω is, and its 1 is the
+thumb's, since the heat at home is 1, not the fundamental theorem's. In physics the split is the familiar one between a
+local rate measured exactly and a total that needs its far boundary: a bridge that sets V supplies the far end, and
+with it the normalization (the 2/π, the 1/π) that a total's formula carries.
+
 ### 1.4 Standings
 
 Every result is marked by how it is known. **[exact]**: arithmetic checked to its last digit, often with many digits
@@ -1542,7 +1553,9 @@ share. That it does is Born's rule, the bridge (§8.1); it is not derived here. 
 the state is fixed by counted writes over many copies, not read from one (no-cloning).
 
 Born's weight is the Cauchy's heat at one slope, unnormalized: h² = 1/(1 + |ζ|²) is the SHV's heat per slope (R1557).
-What is not Born's weight is that heat totalled from home, the arctangent, which needs π (the conflation of R1540). The
+What is not Born's weight is that heat totalled from home, the arctangent, which needs π (the conflation of R1540). In
+calculus' terms (R1593) Born's weight is the rate, had exactly per slope, and the arctangent its integral, whose total
+the fundamental theorem puts at the far end; neither is the identities' cancellation, whose 1 is the thumb's. The
 identity is per slope, on a line: over the plane of complex ζ the weight has no finite total, and an even spread of
 states there has the form of its square (§8.1, PFL). An earlier draft (kept in the archive) took the total for the
 weight, which would make a singlet's correlation linear in the analysers' angle, E = −v·(1 − 2φ/π). The read's share
