@@ -7760,6 +7760,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Writes, Part 2* (`papers/reads-and-writes-part-2.md`); Part 1 (`papers/readers-and-writers.md`) keeps the opening
   rulings, Start here, the central hypothesis, the abstract, the definitions, §0 to §5 and the closing sections. Section
   numbers are unchanged, so citations stand. No wording changed.
+- **R1595** (8 Dec 2026; Tom: "Seems to me dhv and shv have different definitions of rotation.  In shv, rotation is shifting off the density map."; then, to Claude's reading, "Your explanation is correct, record it and add it to the papers"): **the DHV and the SHV have different
+  rotations.** The DHV's is a shift of angle, θ ↦ θ + a, needing V = H (R1577). The SHV's is tangent addition on slopes,
+  s ↦ (s + a)/(1 − s·a), a real Möbius map, which leaves the even turn's density map unmoved (z = i fixed for every a,
+  exactly; R243's undetectable turn) and moves the paint across it; a pick's sweep m + iγ is carried as a point, centre
+  and width together (a = 1: 1 + i ↦ −1 + 2i). A shift of the SHV's map, s ↦ s + c, keeps the width and moves the
+  centre: the pivot moved along the line, parallax, the write (R1328, R1413). Both keep a Cauchy a Cauchy; they agree
+  only near home for a small turn. Checked exactly and by simulation (2 × 10⁶ draws: a = 0.7 on the centred map, median
+  0.0001, width 0.999; a = 1 on 1 + i, median −0.9992, width 2.0001). Refines Tom's "shifting" (a shift is parallax, not
+  a turn). Carried into *Reads and Writes* (a bold paragraph after R1593's) and the physics paper (§2, after "Relays and
+  the exchange").
 - **R1593** (8 Dec 2026; Tom: "Isn't that what calculus is, the inverse of integration and derivatives"; then, to Claude's reading, "Yes, record it"): **calculus inverts operations, the
   identities invert numbers; both hold whatever passes through them**, so both give exact results without holding what
   cancels (R1592's root). Not the same inverse: Ω × 1/Ω = 1 is numbers reciprocal; 1/Ω is the derivative of the scaled
