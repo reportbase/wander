@@ -29,7 +29,8 @@ the central hypothesis of* Reads and Writes *(its "Start here"; essay 37).*
 
 *A first full draft (8 November 2026), from the outline in `plans/phy-outline.md`. Its geometry is* Reads and Writes*'s
 (`papers/readers-and-writers.md`), and where the two differ that paper stands. A read uses no trigonometry (*Reads
-and Writes* §1): where this paper writes an angle or a trigonometric function it speaks from the dual hemispherical vantage (DHV;
+and Writes* §1): where this paper writes an angle or a trigonometric function it speaks from the dual hemispherical vantage (DHV,
+which declares V = H and so has the unit circle the functions are defined on, R1577, R1579;
 informally, a blueprint: classical geometry's view from no standpoint, set beside the read for comparison); a read's own
 results are rational in the slope s = v/h. Since 10 November 2026 it follows that
 paper as rewritten on SPN R788: what scaling leaves unmoved is a read if one standpoint holds it and an extent if it needs
@@ -69,7 +70,10 @@ Since R1512 the thumb's sphere about the standpoint divided by x² is the read's
 measure for measure (§6.1, §6.2). Since R1513 the Cauchy comes with the pick and the sphere is inferred, with π (§6.2);
 since R1514 one read gives a direction, two a distance, three a curvature (§7.1). Since R1527 (R1524–R1525 carried in)
 no π and no limit enters a read, the 2/π that normalizes the heat and every total being the DHV's, and once V is known
-by a bridge (§1.3) π and limits are the right tools, to the bridge's precision (§1.3, §2).*
+by a bridge (§1.3) π and limits are the right tools, to the bridge's precision (§1.3, §2). Since R1583 (R1577–R1580
+carried in) each vantage rests on a declaration, the DHV's V = H (the unit circle, trigonometry) and the read's thumb
+declared the median (the near field in proportion, the far field in ratios); a bridge replaces a declaration with an
+amount, and only a completed shape held whole declares nothing (§1.3, §2).*
 
 ## Abstract
 
@@ -240,6 +244,16 @@ for the exact V, itself a limit: a real bridge knows V to a tolerance (a measure
 a kind to its scatter), and the classical formula holds to that precision. Physics' formulas with π in them stand
 where they are; this paper marks, where it matters, which bridge brought the V that lets π in.
 
+Before any bridge, each vantage stands on a declaration (*Reads and Writes*, R1577–R1580). The DHV declares V = H: that
+declaration, not a measurement, makes the unit circle, and with it the angle, the trigonometric functions and π. The
+read declares nothing of V; it knows only its thumb and declares the thumb the median, one thumb halving every
+direction's heat in distance whatever H is, which lays the near field in proportion and the far field in ratios.
+Neither declaration is clean: V = H stands in for the other party's true breadth V\*, the median for wherever the thing
+read lies. A bridge is what replaces a declaration with an amount, to the bridge's precision: the distance the median
+stood in for, the breadth V = H stood in for. Only a completed shape held whole, its V and H both known, declares
+nothing; its size in a unit still needs a unit carried in. So a physics formula with an angle in it carries V = H inside
+it, and where a bridge has set V that declaration is replaced by the bridge's amount.
+
 ### 1.4 Standings
 
 Every result is marked by how it is known. **[exact]**: arithmetic checked to its last digit, often with many digits
@@ -265,7 +279,8 @@ length, and nothing else to measure with. A reading is a direction met from home
 thumb between 0 and 1, charted as the ratio v/h. Neither share can pass 1, so every relation turns over at one point,
 v = h, the *corner*, the one reading the reciprocal x ↦ 1/x leaves where it is. At one end is *home*, v/h = 0; at the
 other the *horizon*, [0 : 1], reached by no reading. V, the other party's breadth, never enters a read: every reading is
-a ratio of the thumb's own shares.
+a ratio of the thumb's own shares. In V's place the read has its one declaration, the thumb as the median (R1578,
+§1.3).
 
 **The heat.** Turned uniformly, the thumb's readings follow the Cauchy law: on the quarter turn the density in v/h is
 (2/π)/(1 + (v/h)²), its median at the corner, its quartiles √2 − 1 and √2 + 1, and no mean, since the horizon carries a

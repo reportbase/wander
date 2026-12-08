@@ -7755,6 +7755,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1583** (8 Dec 2026; Tom: "Update the physics paper with the declarations"): R1577–R1580 in *Reads and Writes in
+  Physics*: the head note (the DHV, which declares V = H; a "Since R1583" sentence), §1.3 a paragraph after the bridges
+  (each vantage stands on a declaration, the DHV's V = H and the read's median; neither clean; a bridge replaces a
+  declaration with an amount, to its precision; a held completed shape declares nothing; a formula with an angle carries
+  V = H inside it) and §2 "The read" (in V's place, the thumb declared the median). No physics changed. The pasted claim
+  that the DHV declares the mean was not taken (R1049, R1439 stand: the mean is carried by a history).
 - **R1582** (8 Dec 2026; Tom: "Update the demos with the declarations"): R1577–R1580 on the pages: a note on
   `two-points.html` ("Two declarations"), and a sentence each on `faces.html` (drawing V and H at one length is the DHV's
   declaration), `mountain.html` (mountain equals thumb is the DHV's V = H; the read's own is its thumb as the median; the
