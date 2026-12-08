@@ -382,6 +382,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   equation the DHV's statement once V = H; a linewidth test proposed, not run.
   R1586 (Tom: "Update the essays with whole maps"): R1585 in essay 17 §6 ("Whole maps meeting whole maps") and essay
   33 §1; visible wording only.
+  R1587 (Tom: "Record the first one in the papers"): **discrete things read; continuous reads write**, a bold paragraph
+  in *Reads and Writes*' "The central hypothesis": the thing discrete, its read continuous, the read's write discrete
+  again; the two change places at every step of the cycle. A thing with no facing takes (R1173 stands).
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any

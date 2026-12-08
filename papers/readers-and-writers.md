@@ -163,6 +163,13 @@ characteristic ones, not formulas every system computes.
 **Stated** (R1320; Tom: "This is read write cycle is very elegant, so much so that it might be engine of reality. Just a
 hypothesis."; then "record it, add to the papers as the central hypothesis and include the historical context and
 similar theories and how they are similar and different."). *What happens in the world is reads and writes in turn.* A read focuses on one pick and takes in what is there. A write is what the read leaves: a change of state, with a size, that any later read can meet. The next read focuses on whatever writes have accumulated. Where nothing looks, what takes in is a *take* (R1435): a place's sum of every direction, as a pull. Continuous laws, where they hold, are this cycle at its limit (R807, R1239).
+**Discrete things read; continuous reads write.** (R1587; Tom: "Humans are discreet are the result of many writes, yet
+we read continuously."; "I'm just noticing that the two things interlock somehow."; then, of this statement, "Record the
+first one in the papers".) A thing is its writes, discrete, with a size; what it does is read, and the read is
+continuous, one whole map with no scale. What the read leaves is a write, discrete again, which becomes part of a thing
+or its record and is met as paint by the next read. The discrete and the continuous change places at every step of the
+read–write cycle.
+
 *Two cycles, one stage* (R1484; review 7). A take fails every test that defines a read (D2): it has no face, holds both
 hemispheres, is a sum and moves under scaling. So the hypothesis is two claims, kept apart:
 - a **take–write cycle** for dynamics with no face: each thing takes the sum at its place and writes its own change;
