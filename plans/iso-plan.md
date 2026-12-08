@@ -1,0 +1,106 @@
+# ISO: the turn from isotropy, not from normality
+
+*Plan, predictions and kills written 8 December 2026, before any galaxy row was fetched (Claude; Tom: "Yes" to the
+next step offered after FWD: whether a direction carries the turn's weight because its two parts are normal or because
+the pair is isotropic). Nothing above the "Runs" line is edited after the run.*
+
+## The question
+
+FWD (`plans/fwd-plan.md`) found on LIGO strain that the direction of two amounts carries the turn's weight (quartiles of
+|s| at tan(π/8) and tan(3π/8)) and the ratio of two totals the sum share's. A normal-noise analysis predicts that: two
+independent centred normals of equal scale have a Cauchy ratio. So FWD cannot say which premise gives the turn. The
+sweep's reading says the turn is the even turn: a pair whose direction is uniform carries the turn's weight whatever
+the law of its size. The normal reading needs the parts normal and independent. A pair that is isotropic but not normal
+separates them: its direction is uniform, so the reading predicts the turn; its parts are not normal and, by Maxwell's
+theorem, not independent, so the normal premise fails, and a control that makes them independent with the same
+marginals should leave the turn.
+
+## Known beforehand
+
+- Draw's HZT lab (SMP's census): a uniform turn gives the Cauchy whatever the figure. In exact form this is the claim;
+  the run asks whether a measured pair carries it.
+- Classical: if θ is uniform, tan θ is Cauchy whatever the radius (the size law drops out of the ratio); an isotropic
+  pair with independent components must be normal (Maxwell–Herschel). The ratio of two independent non-normal
+  symmetric variables is fair but in general not Cauchy. So a classical analysis predicts G1 and G3's direction too;
+  what is checked is that a measured pair behaves so.
+- Galaxy shapes: position angles on the sky are expected isotropic; survey pixel grids and scan directions can leave a
+  small preference near the axes. Ellipticity magnitudes are bounded (|e| < 1) and peaked, far from a Rayleigh law. I
+  have not seen the numbers of the sample below.
+- FWD's tolerances and the chart fit are reused.
+
+## Keep the case
+
+Axis ratio q and position angle φ are geometry (unitless). The pair is e = ((1 − q)/(1 + q))·(cos 2φ, sin 2φ), the
+ellipticity as a doubled-angle vector; its slope s = e₂/e₁ = tan 2φ is a unit relation's ratio. No amount and no unit.
+The bridge to the paint is none: only the direction and its size law are used.
+
+## Data and set-up
+
+SDSS DR17 (public, SkyServer SQL, `https://skyserver.sdss.org/dr17/SkyServerWS/SearchTools/SqlSearch`), the query fixed
+now:
+
+```sql
+SELECT TOP 200000 objID, deVAB_r, deVPhi_r FROM PhotoObj
+WHERE type = 3 AND clean = 1 AND ra BETWEEN 150 AND 200 AND dec BETWEEN 0 AND 30
+  AND r BETWEEN 15 AND 20 AND deVAB_r BETWEEN 0.05 AND 0.98
+```
+
+fetched in slices of ra if one call is refused (the slices fixed as 150–160, …, 190–200, each TOP 40000), and the rows
+used in the order returned. sha256 of the CSV recorded; not committed. Rows with e₁ = 0 or e₂ = 0 exactly are dropped
+and counted.
+
+- **The isotropic arm.** s = e₂/e₁ for each galaxy; |s|.
+- **The shuffle control.** e₂ paired with the e₁ of another galaxy by a fixed random permutation (numpy seed 1): the
+  same marginals, independent parts.
+
+## Predictions
+
+- **G0 (the pair is isotropic).** The doubled angle 2φ mod 2π is uniform: Kolmogorov distance ≤ 0.01. (Premise: if
+  killed, the sample is not an isotropic pair and G1 is not a test of the question; said so, not tested further.)
+- **G1 (the turn from isotropy).** The quartiles of |s| lie within 2% of 0.41421 and 2.41421, and each more than 12% from
+  the sum share's (1/3, 3) and the line's (1/2, 2).
+- **G2 (the parts are not normal).** e₁'s Kolmogorov distance from a normal of its own mean and standard deviation is
+  ≥ 0.02 (the sampling scale at 2·10⁵ rows is about 0.003), and the radius |e| is ≥ 0.05 from the Rayleigh law of the
+  same second moment.
+- **G3 (independence without isotropy loses the turn).** In the shuffle control at least one quartile of |s| is more
+  than 1% from the turn's and more than three times as far as the isotropic arm's same quartile.
+- **G4 (per ln s).** For the isotropic arm, fitted as FWD (bins 0.02 over |x| < 1, weighted quartic): |c₁/c₀| ≤ 0.03,
+  c₂/c₀ within 15% of −½, c₀ within 4% of 1/π.
+
+A kill of G1 or G4 with G0 and G2 standing would say the turn does not follow from isotropy on this pair. A kill of
+G3 would say this pair's marginals happen to give a near-Cauchy ratio anyway, and the control does not separate the
+premises here.
+
+## What would not be shown
+
+That the turn is forced in the geometry: the run checks which premise a measured pair needs for the turn's weight. Not
+that galaxies are isotropic (G0 is a premise checked, not a cosmological result).
+
+## Runs
+
+### Run 1 (8 December; `python3 -I runs/iso/iso.py`, output `runs/iso/run1.txt`): G0 killed, so the question is not tested on this sample
+
+One call returned all 200,000 rows (CSV sha256 `98f2ea817044283806ed98bbd33c764f9cb3f2f1aa7431da2f74147a9a3265c5`, not
+committed); no row had e₁ or e₂ exactly 0.
+
+| | value | prediction | verdict |
+| --- | --- | --- | --- |
+| G0: 2φ against uniform, KS | 0.0251 | ≤ 0.01 | **KILLED** |
+| G1: quartiles of \|s\| | 0.41283, 2.41846 (0.33%, 0.18% off the turn's); median 0.99039 | within 2% | not killed |
+| G2: e₁ against a normal; \|e\| against Rayleigh | 0.0439; 0.1320 | ≥ 0.02; ≥ 0.05 | not killed |
+| G3: shuffled quartiles | 0.34994, 2.82710 (15.5%, 17.1% off the turn's) | > 1% and > 3× the isotropic arm's | not killed |
+| G4: per ln \|s\| | c₀ 0.31033, c₁/c₀ −0.028 ± 0.012, c₂/c₀ −0.348 ± 0.031 | ≤ 0.03; within 15% of −½; within 4% of 1/π | **KILLED** (curvature) |
+
+As the plan said, with G0 killed the sample is not an isotropic pair and G1 is not a test of the question; it is not
+counted. G3 shows the shuffle, independent parts with these non-normal marginals, leaves the turn by 15–17% (its
+quartiles nearer the sum share's than the turn's), but that half of the comparison needs G0 to mean anything.
+
+**Post hoc, not counted (looked at after the kill).** The position angles per 10° run from 0.89 to 1.18 of the mean, an
+excess near 90–110° east of north, and the roundest galaxies carry it most (q ≥ 0.8: highest bin 2.34 times the lowest;
+q < 0.5: 1.26). That is the signature of an instrumental elongation (the point-spread function or the scan direction)
+left in uncorrected model-fit shapes, which matters most where a galaxy is nearly round. The curvature kill of G4 sits at
+the corner, s = 1, which is 2φ at 45°, between the axes where the excess is: the same departure seen per ln s.
+
+**What it says.** Not whether the turn comes from isotropy: this pair is not isotropic enough to ask. A next run needs a
+pair isotropic by construction or by correction: PSF-corrected shapes from a weak-lensing catalogue, or another
+physical system whose directions are even and whose sizes are not normal. Its plan is to be written before its data.

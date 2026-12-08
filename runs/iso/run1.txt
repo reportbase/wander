@@ -1,0 +1,14 @@
+one call; sha256 98f2ea817044283806ed98bbd33c764f9cb3f2f1aa7431da2f74147a9a3265c5
+rows 200000
+dropped (e1 or e2 exactly 0): 0
+G0: KS of 2phi vs uniform 0.02512
+G1: |s| quartiles 0.41283 2.41846, median 0.99039; off turn 0.0033 0.0018
+G2: e1 vs normal KS 0.0439; |e| vs Rayleigh KS 0.1320
+G3: shuffled quartiles 0.34994 2.82710, median 0.99253; off turn 0.1552 0.1710
+G4: per ln|s| c0 0.31033 c1/c0 -0.02849 (se 0.01155) c2/c0 -0.34823 (se 0.03108)
+   (shuffled, not a prediction: c0 0.26384 c2/c0 -0.28437)
+G0: KILLED
+G1: not killed
+G2: not killed
+G3: not killed
+G4: KILLED
