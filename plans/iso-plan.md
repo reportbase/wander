@@ -144,3 +144,11 @@ size, but under the bound), while the size |e| is far from the Rayleigh law (0.0
 premises rests on G3, not G2: the turn stays with isotropy when the shuffle breaks it, and leaves when independence
 replaces it. One patch, one survey; the marginals' departure from normal is modest, so the shuffle's margin is 5%, not
 FWD's 20%.
+
+### Run 3, planned 8 December before any row was fetched (Tom: "Yes", to ISO on more of KiDS)
+
+The same set-up and the same predictions G0 to G4, unchanged, on each of the other four KiDS-450 patches:
+`KiDS_DR3.1_{G12,G15,G23,GS}_ugri_shear.fits` from the same directory, the first 600,000 rows of each (or all rows if
+fewer), by byte range from each file's own header. Each patch is scored on its own; no pooling. Known beforehand: G2 was
+killed in run 2 (e₁ nearer normal than the bound), so it may be killed again; the separation of the premises rests on G3,
+and run 3 asks whether G0, G1, G3 and G4 hold on patches not yet read.
