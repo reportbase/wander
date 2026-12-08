@@ -1,0 +1,75 @@
+lines by the plan's rule: 4315.6847, 4239.2507, 4244.8188, 4216.4729, 4254.4801, 4253.5181, 4219.1577, 4272.8263
+
+== 0_FTS_CH4_0mb5_14m6_294K1.dat
+4315.6847  T 294.14 P 0.4981 mb  Dop 0.00662  G/Dop 0.9427  L/Dop 0.0000  chi2 4326.95  peak T 0.000
+4239.2507  T 294.14 P 0.4981 mb  Dop 0.00650  G/Dop 1.0179  L/Dop 0.0000  chi2 49.56  peak T 0.002
+4244.8188  T 294.14 P 0.4981 mb  Dop 0.00651  G/Dop 1.0167  L/Dop 0.0000  chi2 91.42  peak T 0.002
+4216.4729  T 294.14 P 0.4981 mb  Dop 0.00647  G/Dop 1.0118  L/Dop 0.0001  chi2 7.11  peak T 0.006
+4254.4801  T 294.14 P 0.4981 mb  Dop 0.00653  G/Dop 0.9681  L/Dop 0.0000  chi2 2693.20  peak T 0.005
+4253.5181  T 294.14 P 0.4981 mb  Dop 0.00652  G/Dop 1.0053  L/Dop 0.0000  chi2 30.94  peak T 0.008
+4219.1577  T 294.14 P 0.4981 mb  Dop 0.00647  G/Dop 0.8717  L/Dop 0.0000  chi2 23524.21  peak T 0.004
+4272.8263  T 294.14 P 0.4981 mb  Dop 0.00655  G/Dop 1.0092  L/Dop 0.0000  chi2 4.69  peak T 0.016
+
+== 1_FTS_CH4_0mb2_14m6_295K9.dat
+4315.6847  T 295.90 P 0.1729 mb  Dop 0.00664  G/Dop 0.9762  L/Dop 0.0000  chi2 762.11  peak T 0.095
+4239.2507  T 295.90 P 0.1729 mb  Dop 0.00652  G/Dop 1.0026  L/Dop 0.0000  chi2 7.45  peak T 0.106
+4244.8188  T 295.90 P 0.1729 mb  Dop 0.00653  G/Dop 1.0020  L/Dop 0.0000  chi2 20.26  peak T 0.110
+4216.4729  T 295.90 P 0.1729 mb  Dop 0.00649  G/Dop 1.0017  L/Dop 0.0000  chi2 1.48  peak T 0.163
+4254.4801  T 295.90 P 0.1729 mb  Dop 0.00655  G/Dop 0.9837  L/Dop 0.0000  chi2 415.67  peak T 0.185
+4253.5181  T 295.90 P 0.1729 mb  Dop 0.00654  G/Dop 0.9967  L/Dop 0.0000  chi2 4.04  peak T 0.189
+4219.1577  T 295.90 P 0.1729 mb  Dop 0.00649  G/Dop 0.9184  L/Dop 0.0000  chi2 7305.81  peak T 0.224
+4272.8263  T 295.90 P 0.1729 mb  Dop 0.00657  G/Dop 0.9994  L/Dop 0.0001  chi2 1.38  peak T 0.236
+
+== 2_FTS_CH4_0mb3_21m0_295K9.dat
+4315.6847  T 295.90 P 0.3004 mb  Dop 0.00664  G/Dop 0.9484  L/Dop 0.0000  chi2 7706.33  peak T 0.001
+4239.2507  T 295.90 P 0.3004 mb  Dop 0.00652  G/Dop 1.0103  L/Dop 0.0000  chi2 83.31  peak T 0.005
+4244.8188  T 295.90 P 0.3004 mb  Dop 0.00653  G/Dop 1.0099  L/Dop 0.0000  chi2 210.38  peak T 0.005
+4216.4729  T 295.90 P 0.3004 mb  Dop 0.00649  G/Dop 1.0085  L/Dop 0.0000  chi2 12.09  peak T 0.013
+4254.4801  T 295.90 P 0.3004 mb  Dop 0.00655  G/Dop 0.9702  L/Dop 0.0000  chi2 4544.25  peak T 0.013
+4253.5181  T 295.90 P 0.3004 mb  Dop 0.00654  G/Dop 1.0007  L/Dop 0.0000  chi2 45.71  peak T 0.017
+4219.1577  T 295.90 P 0.3004 mb  Dop 0.00649  G/Dop 0.8865  L/Dop 0.0000  chi2 46186.38  peak T 0.013
+4272.8263  T 295.90 P 0.3004 mb  Dop 0.00657  G/Dop 1.0048  L/Dop 0.0000  chi2 6.00  peak T 0.030
+
+== 3_FTS_CH4_0mb3_72m2_295K9.dat
+4315.6847  T 295.90 P 0.3037 mb  Dop 0.00664  G/Dop 1.2298  L/Dop 0.0000  chi2 49324.57  peak T 0.021
+4239.2507  T 295.90 P 0.3037 mb  Dop 0.00652  G/Dop 1.0299  L/Dop 0.0000  chi2 720.31  peak T 0.000
+4244.8188  T 295.90 P 0.3037 mb  Dop 0.00653  G/Dop 1.2240  L/Dop 0.0000  chi2 6847.10  peak T 0.001
+4216.4729  T 295.90 P 0.3037 mb  Dop 0.00649  G/Dop 1.0117  L/Dop 0.0000  chi2 183.27  peak T 0.000
+4254.4801  T 295.90 P 0.3037 mb  Dop 0.00655  G/Dop 0.8990  L/Dop 0.0000  chi2 26218.09  peak T 0.000
+4253.5181  T 295.90 P 0.3037 mb  Dop 0.00654  G/Dop 0.9931  L/Dop 0.0000  chi2 367.43  peak T 0.000
+4219.1577  T 295.90 P 0.3037 mb  Dop 0.00649  G/Dop 0.7963  L/Dop 0.0000  chi2 67193.14  peak T 0.000
+4272.8263  T 295.90 P 0.3037 mb  Dop 0.00657  G/Dop 1.0142  L/Dop 0.0000  chi2 461.54  peak T 0.000
+
+== 4_FTS_CH4_0mb4_168m2_295K9.dat
+4315.6847  T 295.90 P 0.4107 mb  Dop 0.00664  G/Dop 1.2477  L/Dop 0.0000  chi2 17805.28  peak T 0.001
+4239.2507  T 295.90 P 0.4107 mb  Dop 0.00652  G/Dop 1.4501  L/Dop 0.0000  chi2 3989.49  peak T 0.002
+4244.8188  T 295.90 P 0.4107 mb  Dop 0.00653  G/Dop 1.0901  L/Dop 0.0000  chi2 2291.90  peak T 0.000
+4216.4729  T 295.90 P 0.4107 mb  Dop 0.00649  G/Dop 1.2630  L/Dop 0.0000  chi2 2177.09  peak T 0.000
+4254.4801  T 295.90 P 0.4107 mb  Dop 0.00655  G/Dop 0.7805  L/Dop 0.0000  chi2 19951.34  peak T 0.000
+4253.5181  T 295.90 P 0.4107 mb  Dop 0.00654  G/Dop 1.0664  L/Dop 0.0000  chi2 1779.45  peak T 0.000
+4219.1577  T 295.90 P 0.4107 mb  Dop 0.00649  G/Dop 0.8090  L/Dop 0.0000  chi2 15392.39  peak T 0.000
+4272.8263  T 295.90 P 0.4107 mb  Dop 0.00657  G/Dop 0.9731  L/Dop 0.0063  chi2 49.30  peak T 0.000
+
+== 8_FTS_CH4_0mb2_14m6_198K2.dat
+4315.6847  T 198.15 P 0.1709 mb  Dop 0.00543  G/Dop 0.9618  L/Dop 0.0000  chi2 6717.53  peak T 0.001
+4239.2507  T 198.15 P 0.1709 mb  Dop 0.00534  G/Dop 1.0026  L/Dop 0.0000  chi2 43.30  peak T 0.002
+4244.8188  T 198.15 P 0.1709 mb  Dop 0.00534  G/Dop 1.0025  L/Dop 0.0040  chi2 21.78  peak T 0.004
+4216.4729  T 198.15 P 0.1709 mb  Dop 0.00531  G/Dop 1.0044  L/Dop 0.0000  chi2 4.96  peak T 0.010
+4254.4801  T 198.15 P 0.1709 mb  Dop 0.00536  G/Dop 0.9805  L/Dop 0.0000  chi2 2593.38  peak T 0.036
+4253.5181  T 198.15 P 0.1709 mb  Dop 0.00536  G/Dop 1.0019  L/Dop 0.0000  chi2 13.92  peak T 0.040
+4219.1577  T 198.15 P 0.1709 mb  Dop 0.00531  G/Dop 0.9255  L/Dop 0.0000  chi2 27421.91  peak T 0.045
+4272.8263  T 198.15 P 0.1709 mb  Dop 0.00538  G/Dop 1.0027  L/Dop 0.0000  chi2 5.43  peak T 0.017
+
+== verdicts
+4315.6847  D1 ok  D2 MISS  D3 ratio 0.8063 vs 0.8183 (-1.47%) ok  D4 kept 1/5 spread 0.00% ok
+4239.2507  D1 ok  D2 ok  D3 ratio 0.8183 vs 0.8183 (-0.00%) ok  D4 kept 1/5 spread 0.00% ok
+4244.8188  D1 ok  D2 ok  D3 ratio 0.8187 vs 0.8183 (+0.05%) ok  D4 kept 1/5 spread 0.00% ok
+4216.4729  D1 ok  D2 ok  D3 ratio 0.8206 vs 0.8183 (+0.28%) ok  D4 kept 1/5 spread 0.00% ok
+4254.4801  D1 ok  D2 ok  D3 ratio 0.8156 vs 0.8183 (-0.33%) ok  D4 kept 1/5 spread 0.00% ok
+4253.5181  D1 ok  D2 ok  D3 ratio 0.8226 vs 0.8183 (+0.53%) ok  D4 kept 1/5 spread 0.00% ok
+4219.1577  D1 MISS  D2 MISS  D3 ratio 0.8246 vs 0.8183 (+0.77%) ok  D4 kept 1/5 spread 0.00% ok
+4272.8263  D1 ok  D2 ok  D3 ratio 0.8210 vs 0.8183 (+0.33%) ok  D4 kept 1/5 spread 0.00% ok
+D1 KILLED
+D2 KILLED
+D3 not killed
+D4 not killed
