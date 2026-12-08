@@ -342,6 +342,14 @@ tested on measured data or exact mathematics; pages and engine work only where t
   (Tom: "Replace the remaining toolbars that are not cauchy"): games' row of boards and heading and tilt rings
   (reportbase/games#404, merged), `ring.html` (reportbase/wander#820, merged), 3d's unused `RING_LINE`
   (reportbase/3d#66) and draw's shape bar (reportbase/draw#160) put on the Cauchy.
+  R1576 (8 Dec; Tom: "yes, make both edits", of a brief on the cull and gravity): **where distance alone culls a pull.**
+  *Reads and Writes in Physics* §6.4.1 gains "Where distance alone culls a pull, and where it does not", after "A write's
+  own heat: the pull": over a sheet the total is finite (2πGσ, half within √3·d), round a bounded cluster finite, in evenly
+  filled space no value until a way of summing is chosen (Seeliger; the shell theorem gives (4π/3)Gρ·c for a ball centred c
+  away), and Barnes–Hut's opening test named as an engineering cull of the same shape. *Reads and Writes* §5's "K and N"
+  ends with one sentence pointing there; §1 is unchanged (R1531, R1485), and the toolbar sentence notes games' heading and
+  tilt rings were taken out on 8 Dec (reportbase/games#405). Checked by exact arithmetic (quadrature to 10⁻¹⁰, shell
+  theorem with a Monte Carlo); no run file, no plan: no prediction was at stake.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any

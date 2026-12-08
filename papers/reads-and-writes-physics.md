@@ -893,6 +893,23 @@ what is met along a direction. A thing with a border carries its own near and fa
 grows in proportion to the distance from the centre, outside it falls as 1/x² in the ball's radii, strongest at the
 surface, though not by the exact exchange (x against 1/x²). [exact: GRV, FCL]
 
+*Where distance alone culls a pull, and where it does not* (R1576). The weight over directions has the stage's form
+(R1240); whether the pull's total is finite is the paint's, the mass met along each direction. Three cases. Over a sheet
+d away the weight totals: the sheet within R of the foot gives 2πGσ·(1 − d/√(d² + R²)) of the pull, finite at every R and
+tending to 2πGσ, half of it within √3·d and the rest falling off as d/R. Around a bounded cluster the total is finite at
+every distance, its mass held by fewer directions as it recedes. In space filled evenly with density ρ, distance alone does
+not cull: a shell from r to r + dr holds 4πρr²dr of mass, and each piece pulls Gρ·dr per unit of solid angle, so every
+shell gives the same total of magnitudes, 4πGρ·dr, and the totals grow without bound with R. The vector sum then has no
+value until a way of summing is chosen: a uniform ball of any radius whose centre lies c from the taker pulls it
+(4π/3)Gρ·c toward that centre (Newton's shell theorem, the taker inside), so the same even space summed over balls centred
+at different places gives any answer, and zero only for the ball centred on the taker (Seeliger 1895; Newtonian cosmology
+sets the even background aside instead, Jeans's "swindle"). Opposite directions cancel only under that last choice. An
+N-body code culls by the same share: Barnes and Hut (1986) open a cell of size s at distance D only when s/D exceeds a set
+θ, and otherwise take its mass at its centre, an angular test whose error shrinks as θ does. That is an engineering cull
+of the same shape, not why gravity takes as it does (R1240). [exact, 8 Dec: the sheet's partial total against a
+quadrature at d = 1, R = 10, agreeing to 10⁻¹⁰; the offset ball by the shell theorem, and a Monte Carlo of 4×10⁵ points at
+R = 10, c = 2 and −3, within its noise of about ±1 on 8.4 and 12.6] [known: Seeliger; Barnes and Hut]
+
 The two heats are alike, not the same. A read takes one hemisphere, its fineness is no amount, and its slopes have no
 mean; a pull takes every direction, its strength is the write's amount, and it is a sum of amounts, as paint is. So a
 pull is not a look but a take (R1435; R1318 and R1418 had called it a faceless read). Given a facing for a moment, a
