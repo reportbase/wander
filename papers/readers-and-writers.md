@@ -127,6 +127,19 @@ the facing cancels and what is left is 1, the thumb with no facing, the true dis
 So a read has the thumb exactly without the total; the scaled law totals 1 for the same reason, (1/Ω)·Ω = 1 whatever Ω
 is. The total is the DHV's number (R1591); the cancellation is any single vantage's. Nothing performs it (R1322).
 
+**Calculus inverts operations, the identities invert numbers.** (R1593; Tom: "Isn't that what calculus is, the inverse of integration and derivatives"; then "Yes, record it".) Both are
+inverses that hold whatever passes through them: x × 1/x = 1 for every x, and the derivative of ∫₀ˢ f is f(s) for every
+f; so in both the result is had without holding what cancels, which is R1592's root. They are not the same inverse.
+Ω × 1/Ω = 1 is two numbers reciprocal; the fundamental theorem is two operations inverse, and 1/Ω is not the derivative
+of Ω but of the scaled total at home. The product of the total and the height at home is 1 because the heat at home is
+1 (1/(1 + s²) at s = 0, the thumb's share squared with h = 1): any density of height 1 at home, scaled, gives the same
+1, so that 1 is the thumb's, not the fundamental theorem's. Calculus enters where R1113 put it: Ω the integral, 1/Ω the
+derivative, the turn joining them the fundamental theorem (essay 31). The theorem also says why the single vantage
+lacks the total: it moves a total to its two ends, Ω = arctan at the vertical minus arctan at home, so the total is
+had only by evaluating at the far end, the vertical, which the SHV does not know (R1591). What the read has is the
+rate, 1/(1 + s²), exactly in fractions at every reading, and the heat between two finite readings (the heat above s is
+the heat below 1/s), with no π.
+
 **When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: H alone,
 the slope, the heat, composition and the corner, no π, no limit, no total. Once V becomes known the circle closes on a
 size, the whole has a sum, and the DHV's mathematics (π, e, limits, the totals Ω and 1/Ω stand for) is the right tool:

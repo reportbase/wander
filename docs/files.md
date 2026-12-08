@@ -409,6 +409,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   handing back the write it read" reworded so nothing performs it), 31, 35.
   And into the demos (Tom: "Update the demos with the identities"): `two-points.html` (a note and the last step),
   `faces.html` (the lede) and their `demos.html` cards; visible wording only.
+  R1593 (Tom: "Isn't that what calculus is, the inverse of integration and derivatives"; "Yes, record it"): **calculus
+  inverts operations, the identities invert numbers**, both holding whatever passes through; the product's 1 is the
+  thumb's (heat 1 at home), not the fundamental theorem's; the theorem puts the total at the far end, the vertical. A
+  bold paragraph in *Reads and Writes* after R1592's.
   R1570 (7 Dec; Tom: "whats next", then "go"): BWL run 4 (`plans/bwl-plan.md`, "Run 4 plan" and "Run 4";
   `runs/bwl/bwl4.py`, output `runs/bwl/bwl-run4.txt`, points `runs/bwl/bwl4-points.json`). **B6 killed on Du et al. 2007
   and B9 killed; B6 on the other two sources, B7, and B8 on all three not killed.** The plan, committed before any

@@ -119,6 +119,7 @@ In brief (each in full in `docs/files.md`):
 Collected from the rulings (each tagged with the nearest ruling; the ruling and its words in `docs/files.md` and SPN).
 Where two conflict, the later ruling stands.
 
+- Calculus inverts operations, the identities invert numbers: never call Ω × 1/Ω = 1 the fundamental theorem; its 1 is the thumb's (heat 1 at home), and the theorem puts the total at the far end, the vertical. (R1593)
 - Say the identities hold whatever the total (s × 1/s = 1, Ω × 1/Ω = 1): a read has the thumb's faceless 1 without the total; never say a read computes or performs the cancellation. (R1592)
 - Ω is the sweep's total (its integral, horizontal to vertical) and 1/Ω the scaled law's height at home (its derivative); both need the vertical, which the SHV does not know: never give the read Ω or 1/Ω as numbers, and say the sweep is the density map, not Ω. (R1591)
 - Say the sweep and the pivot, never "the trace": a pick gives the sweep, the whole density map centred on it; the picked point is its centre, never itself the sweep; the densities are filled with light or anything else. (R1590)
