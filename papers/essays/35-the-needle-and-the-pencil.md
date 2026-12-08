@@ -55,7 +55,9 @@ walking, reading 1/s away. A write has no face (R1039). It cannot be either end.
 which no count reaches and no read computes (R807, R1524), where a write is discrete and finite.
 
 What has no face is what the two ends leave together: s × (1/s) = 1, Ω × 1/Ω = 1, both facings at once, no facing, the
-discrete value of one thumb (R1033, R1042). **That faceless 1 is the write.** In Tom's words (R1323): *the trace and the
+discrete value of one thumb (R1033, R1042). Both identities hold whatever s is and whatever the total is, so the
+thumb's true value is had though no read holds π/2; the facing cancels and nothing performs it (R1592). **That
+faceless 1 is the write.** In Tom's words (R1323): *the trace and the
 pivot are the read of the write's thumb.* The spread of the compass, set and kept, is the write. Read, it parts into a
 needle and a pencil, and their product hands back the spread it read. The thumb is never Ω; Ω is the sweep's total, π/2, had only with the vertical, the DHV's and never the read's (R1524, R1591).
 
