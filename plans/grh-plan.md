@@ -62,3 +62,44 @@ Alternatives, the same steps with another kernel:
 - **U3.** The heavy-tailed law beats the light-tailed one: Poisson's RMS < NG's. Killed otherwise.
 - **U4.** The difference of the heights is the right scale: Poisson's RMS at Δz is lower than at 0.5 Δz and at 2 Δz.
   Killed if either is lower.
+
+## Run 1, results (8 December 2026)
+
+sha256: `Colorado_gravity_data.dat` d1013c51dc0d9454e9ed2afa936bed249c425a447ef46c0694f912fdb34d0b96;
+`GRAVD_ms05_median_debiased_1hz.txt` 08e60788a425d6937d3eb27e370ff61967ea4e58c285d644c82f99b15e904815;
+`Colorado_GPSBM_v2.2_08Feb18.txt` d0a1c04d8c66e81d10925239f6dac3935ccb8510232cdf3f78fb52311060dd15. Script
+`runs/grh/grh.py DATADIR` (56 s), output `runs/grh/run1.txt`.
+
+**What the plan did not say.** The surface file's fourth column is observed gravity (about 979,220 mGal), not the
+free-air anomaly the readme names; the surface disturbance is therefore g − γ at the ellipsoidal height H + N, the same
+formula as the airborne side (step 2's 0.3086 N is that formula's linearization, not needed). N from the nearest of the
+509 GPS-benchmark marks runs −27.0 to −13.2 m. The 1′ grid is 21.5% filled from data, the rest by the nearest filled
+cell. Airborne: 283,716 points on 56 lines at 5,209–7,906 m; 20,071 compared after every tenth point, the edges, and
+the 15-point running mean. (A dead line writing the series to /dev/null was removed from the script after the run; no
+output changes.)
+
+| prediction from the surface | mean difference (not counted) | RMS after the mean (mGal) | correlation |
+| --- | --- | --- | --- |
+| N0, no continuation | −5.20 | 12.76 | 0.9212 |
+| **Poisson at Δz** | −5.27 | **8.10** | 0.9667 |
+| Poisson at 0.5 Δz | −5.37 | 9.17 | 0.9523 |
+| Poisson at 2 Δz | −5.06 | 9.43 | 0.9727 |
+| Gaussian, same HWHM | −5.44 | 11.12 | 0.9365 |
+
+The measured airborne disturbance: mean 10.66, sd 30.01 mGal.
+
+- **U1 KILLED**: correlation 0.967 (≥ 0.95 holds), but RMS 8.10 mGal against the bound of 6. The surface field carried
+  up by Poisson's law with nothing fitted follows the flight's measured field, 30 mGal in spread, to 8 mGal; the
+  published comparisons' 2–4 mGal need what this run left out (a global model removed and restored, the terrain's
+  own pull, a spherical kernel, the 78% of cells with no measurement).
+- **U2 not killed, narrowly**: no continuation 12.76 against Poisson's 8.10, a ratio of 1.58 (bound 1.5).
+- **U3 not killed**: the light-tailed Gaussian of the same half-width does worse, 11.12 against 8.10.
+- **U4 not killed**: the law at the difference of the heights does better than at half (9.17) or twice (9.43) that
+  difference. (At twice the correlation is higher, 0.973, and the RMS worse: post hoc, not counted, the amplitude of the
+  carried field is right only at Δz.)
+
+**What it says.** A pull measured on the ground and carried to the aircraft by the stage's law on a plane, the
+two-dimensional Cauchy at the scale of the heights' difference, matches the pull the aircraft measured better than no
+carrying, better than a light-tailed law of the same width, and better at the measured difference of heights than at
+half or twice it, with nothing fitted. The accuracy predicted was not reached: 8 mGal where 6 was promised, with the
+largest omissions named above.
