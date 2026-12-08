@@ -1,0 +1,73 @@
+aperture focal length assumed (mm): none (no self-apodization)
+
+== 0_FTS_CO_0mb2_14m6_296K0.dat  total 0.20 mb, CO 0.2002 mb, MOPD 150.0 cm, T 295.99 K
+R3 nu 4274.743 Dop 0.00498 | (a) L 0.00012 chi2 2.567 worst 0.64% | (b) G/Dop 1.019 L 0.00003 L/Dop 0.005 chi2 1.956 | (c) L 0.00012 beta 0.00000 chi2 2.595
+R6 nu 4285.018 Dop 0.00499 | (a) L 0.00012 chi2 4.139 worst 0.61% | (b) G/Dop 1.020 L 0.00003 L/Dop 0.005 chi2 3.216 | (c) L 0.00012 beta 0.00000 chi2 4.174
+R9 nu 4294.663 Dop 0.00500 | (a) L 0.00012 chi2 4.088 worst 0.64% | (b) G/Dop 1.019 L 0.00002 L/Dop 0.005 chi2 3.264 | (c) L 0.00012 beta 0.00000 chi2 4.131
+P3 nu 4248.318 Dop 0.00495 | (a) L 0.00013 chi2 2.146 worst 0.64% | (b) G/Dop 1.019 L 0.00002 L/Dop 0.005 chi2 1.752 | (c) L 0.00013 beta 0.00000 chi2 2.172
+P6 nu 4235.942 Dop 0.00493 | (a) L 0.00011 chi2 2.993 worst 0.58% | (b) G/Dop 1.016 L 0.00003 L/Dop 0.006 chi2 2.482 | (c) L 0.00011 beta 0.00000 chi2 3.026
+P9 nu 4222.937 Dop 0.00492 | (a) L 0.00011 chi2 2.528 worst 0.56% | (b) G/Dop 1.018 L 0.00002 L/Dop 0.004 chi2 1.951 | (c) L 0.00011 beta 0.00000 chi2 2.555
+
+== 1_FTS_CO_air_0mb2_30mb1_14m6_296K0.dat  total 30.08 mb, CO 0.1832 mb, MOPD 150.0 cm, T 296.002 K
+R3 nu 4274.743 Dop 0.00498 | (a) L 0.00197 chi2 3.029 worst 0.88% | (b) G/Dop 0.954 L 0.00218 L/Dop 0.438 chi2 2.070 | (c) L 0.00205 beta 0.00040 chi2 1.690
+R6 nu 4285.018 Dop 0.00499 | (a) L 0.00178 chi2 4.878 worst 1.16% | (b) G/Dop 0.952 L 0.00198 L/Dop 0.397 chi2 3.198 | (c) L 0.00184 beta 0.00044 chi2 2.616
+R9 nu 4294.663 Dop 0.00500 | (a) L 0.00171 chi2 3.524 worst 0.85% | (b) G/Dop 0.966 L 0.00186 L/Dop 0.373 chi2 2.742 | (c) L 0.00177 beta 0.00034 chi2 2.165
+P3 nu 4248.318 Dop 0.00495 | (a) L 0.00206 chi2 2.035 worst 0.88% | (b) G/Dop 0.972 L 0.00220 L/Dop 0.444 chi2 1.836 | (c) L 0.00213 beta 0.00026 chi2 1.679
+P6 nu 4235.942 Dop 0.00493 | (a) L 0.00182 chi2 3.351 worst 0.92% | (b) G/Dop 0.951 L 0.00204 L/Dop 0.413 chi2 2.114 | (c) L 0.00190 beta 0.00040 chi2 1.777
+P9 nu 4222.937 Dop 0.00492 | (a) L 0.00172 chi2 3.414 worst 0.94% | (b) G/Dop 0.962 L 0.00189 L/Dop 0.385 chi2 2.685 | (c) L 0.00179 beta 0.00035 chi2 2.190
+
+== 2_FTS_CO_air_0mb2_100mb9_14m6_296K0.dat  total 100.94 mb, CO 0.1685 mb, MOPD 150.0 cm, T 296.00422 K
+R3 nu 4274.743 Dop 0.00498 | (a) L 0.00655 chi2 2.756 worst 1.11% | (b) G/Dop 0.854 L 0.00702 L/Dop 1.409 chi2 1.742 | (c) L 0.00676 beta 0.00193 chi2 1.680
+R6 nu 4285.018 Dop 0.00499 | (a) L 0.00587 chi2 4.151 worst 1.31% | (b) G/Dop 0.859 L 0.00632 L/Dop 1.267 chi2 2.247 | (c) L 0.00607 beta 0.00183 chi2 2.038
+R9 nu 4294.663 Dop 0.00500 | (a) L 0.00560 chi2 3.917 worst 1.32% | (b) G/Dop 0.864 L 0.00605 L/Dop 1.209 chi2 2.136 | (c) L 0.00579 beta 0.00172 chi2 1.907
+P3 nu 4248.318 Dop 0.00495 | (a) L 0.00681 chi2 1.890 worst 1.29% | (b) G/Dop 0.878 L 0.00721 L/Dop 1.458 chi2 1.526 | (c) L 0.00699 beta 0.00156 chi2 1.501
+P6 nu 4235.942 Dop 0.00493 | (a) L 0.00602 chi2 3.287 worst 1.37% | (b) G/Dop 0.862 L 0.00646 L/Dop 1.310 chi2 2.082 | (c) L 0.00621 beta 0.00172 chi2 2.007
+P9 nu 4222.937 Dop 0.00492 | (a) L 0.00570 chi2 2.891 worst 1.30% | (b) G/Dop 0.882 L 0.00610 L/Dop 1.240 chi2 1.965 | (c) L 0.00587 beta 0.00139 chi2 1.921
+
+== 3_FTS_CO_air_0mb6_302mb7_14m6_296K0.dat  total 302.70 mb, CO 0.6065 mb, MOPD 100.0 cm, T 296.02364 K
+R3 nu 4274.743 Dop 0.00498 | (a) L 0.02030 chi2 4.013 worst 1.13% | (b) G/Dop 0.000 L 0.02104 L/Dop 4.227 chi2 2.301 | (c) L 0.02088 beta 0.10000 chi2 2.341
+R6 nu 4285.018 Dop 0.00499 | (a) L 0.01824 chi2 5.314 worst 0.96% | (b) G/Dop 0.184 L 0.01893 L/Dop 3.794 chi2 2.713 | (c) L 0.01879 beta 0.10000 chi2 2.760
+R9 nu 4294.663 Dop 0.00500 | (a) L 0.01743 chi2 5.012 worst 0.90% | (b) G/Dop 0.366 L 0.01808 L/Dop 3.616 chi2 2.740 | (c) L 0.01802 beta 0.10000 chi2 2.831
+P3 nu 4248.318 Dop 0.00495 | (a) L 0.02130 chi2 2.657 worst 1.06% | (b) G/Dop 0.000 L 0.02206 L/Dop 4.458 chi2 1.832 | (c) L 0.02189 beta 0.10000 chi2 1.847
+P6 nu 4235.942 Dop 0.00493 | (a) L 0.01874 chi2 4.225 worst 0.87% | (b) G/Dop 0.000 L 0.01949 L/Dop 3.951 chi2 2.258 | (c) L 0.01933 beta 0.10000 chi2 2.287
+P9 nu 4222.937 Dop 0.00492 | (a) L 0.01771 chi2 4.360 worst 0.95% | (b) G/Dop 0.127 L 0.01848 L/Dop 3.757 chi2 2.243 | (c) L 0.01833 beta 0.10000 chi2 2.273
+
+== 4_FTS_CO_air_2mb0_1000mb6_14m6_296K0.dat  total 1000.60 mb, CO 2.0047 mb, MOPD 50.0 cm, T 296.00147 K
+R3 nu 4274.743 Dop 0.00498 | (a) L 0.06779 chi2 4.546 worst 0.58% | (b) G/Dop 0.000 L 0.06804 L/Dop 13.668 chi2 3.992 | (c) L 0.06792 beta 0.10000 chi2 4.053
+R6 nu 4285.018 Dop 0.00499 | (a) L 0.06099 chi2 3.756 worst 0.34% | (b) G/Dop 0.000 L 0.06123 L/Dop 12.271 chi2 3.037 | (c) L 0.06111 beta 0.10000 chi2 3.086
+R9 nu 4294.663 Dop 0.00500 | (a) L 0.05835 chi2 3.327 worst 0.32% | (b) G/Dop 0.000 L 0.05860 L/Dop 11.717 chi2 2.658 | (c) L 0.05847 beta 0.10000 chi2 2.677
+P3 nu 4248.318 Dop 0.00495 | (a) L 0.07125 chi2 2.430 worst 0.49% | (b) G/Dop 0.000 L 0.07150 L/Dop 14.453 chi2 2.095 | (c) L 0.07138 beta 0.10000 chi2 2.135
+P6 nu 4235.942 Dop 0.00493 | (a) L 0.06281 chi2 3.654 worst 0.48% | (b) G/Dop 0.000 L 0.06306 L/Dop 12.784 chi2 3.021 | (c) L 0.06294 beta 0.10000 chi2 3.063
+P9 nu 4222.937 Dop 0.00492 | (a) L 0.05932 chi2 3.220 worst 0.40% | (b) G/Dop 0.000 L 0.05957 L/Dop 12.115 chi2 2.525 | (c) L 0.05945 beta 0.10000 chi2 2.596
+
+== summary
+R3 (a) L = -0.00021 + 0.0688 P(atm), worst 6.81%
+R3 (c) L = +0.00006 + 0.0688 P(atm), worst 2.45%
+R3 W1 0.2 mb: G/Dop 1.019, L/Dop 0.005
+R3 W2 air G/Dop at 30,101,303,1001 mb: 0.954, 0.854, 0.000, 0.000
+R3 W4 beta at 30,101,303,1001 mb: 0.00040, 0.00193, 0.10000, 0.10000
+R6 (a) L = -0.00020 + 0.0619 P(atm), worst 7.81%
+R6 (c) L = +0.00005 + 0.0619 P(atm), worst 2.46%
+R6 W1 0.2 mb: G/Dop 1.020, L/Dop 0.005
+R6 W2 air G/Dop at 30,101,303,1001 mb: 0.952, 0.859, 0.184, 0.000
+R6 W4 beta at 30,101,303,1001 mb: 0.00044, 0.00183, 0.10000, 0.10000
+R9 (a) L = -0.00020 + 0.0593 P(atm), worst 8.92%
+R9 (c) L = +0.00006 + 0.0592 P(atm), worst 2.85%
+R9 W1 0.2 mb: G/Dop 1.019, L/Dop 0.005
+R9 W2 air G/Dop at 30,101,303,1001 mb: 0.966, 0.864, 0.366, 0.000
+R9 W4 beta at 30,101,303,1001 mb: 0.00034, 0.00172, 0.10000, 0.10000
+P3 (a) L = -0.00026 + 0.0724 P(atm), worst 8.43%
+P3 (c) L = -0.00001 + 0.0724 P(atm), worst 2.95%
+P3 W1 0.2 mb: G/Dop 1.019, L/Dop 0.005
+P3 W2 air G/Dop at 30,101,303,1001 mb: 0.972, 0.878, 0.000, 0.000
+P3 W4 beta at 30,101,303,1001 mb: 0.00026, 0.00156, 0.10000, 0.10000
+P6 (a) L = -0.00024 + 0.0638 P(atm), worst 8.83%
+P6 (c) L = +0.00003 + 0.0638 P(atm), worst 2.73%
+P6 W1 0.2 mb: G/Dop 1.016, L/Dop 0.006
+P6 W2 air G/Dop at 30,101,303,1001 mb: 0.951, 0.862, 0.000, 0.000
+P6 W4 beta at 30,101,303,1001 mb: 0.00040, 0.00172, 0.10000, 0.10000
+P9 (a) L = -0.00021 + 0.0603 P(atm), worst 8.12%
+P9 (c) L = +0.00005 + 0.0602 P(atm), worst 2.96%
+P9 W1 0.2 mb: G/Dop 1.018, L/Dop 0.004
+P9 W2 air G/Dop at 30,101,303,1001 mb: 0.962, 0.882, 0.127, 0.000
+P9 W4 beta at 30,101,303,1001 mb: 0.00035, 0.00139, 0.10000, 0.10000

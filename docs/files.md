@@ -475,6 +475,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   LIPhy CW-CRDS CO₂ spectra (Zenodo 7685149, CC-BY-4.0), found by a search that read no values, fetched file by file
   and not committed. V1, V4, V5 not killed (Lorentzian widths linear in pressure through the origin); V2, V3 killed (the
   Gaussian narrowed by collisions). Accounts in the physics paper §12.2 and SPN beside R1597.
+  VGT run 2 (8 Dec 2026, Tom: "Yes", to testing run 1's boundary): `runs/vgt/vgt2.py DATADIR [FOCAL_MM]`, outputs `run2.txt` (aperture focal length 418 mm, assumed: the files do not give it) and `run2-noaperture.txt`; ESA SEOM-IAS CO FTS spectra (Zenodo 1009122, CC-BY-SA-4.0, sha256 in the plan), not committed; the ILS files are modulation and phase against OPD, Fourier-transformed to a kernel. W1, W2, W4 not killed (the Doppler layer alone at 0.2 mbar), W3 killed (at 30 mbar). SPN beside run 1.
   R1594 (Tom: "Can you shorten the paper by creating a part 2?"): ***Reads and Writes* is in two files.** §6 to §12 moved word for word to
   `papers/reads-and-writes-part-2.md` (1,864 lines); `papers/readers-and-writers.md` keeps the opening rulings, Start
   here, the central hypothesis, the abstract, §0 to §5 and the closing sections (sources, code and data, references),
