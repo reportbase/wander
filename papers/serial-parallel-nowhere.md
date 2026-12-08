@@ -7755,6 +7755,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toolbar sentence notes games' heading and tilt rings were taken out (reportbase/games#405). **Never say the Cauchy culls
   a pull through evenly filled space, or that opposite directions cancel there by themselves; distance alone culls a pull
   only over a sheet or round a bounded cluster.**
+- **R1582** (8 Dec 2026; Tom: "Update the demos with the declarations"): R1577–R1580 on the pages: a note on
+  `two-points.html` ("Two declarations"), and a sentence each on `faces.html` (drawing V and H at one length is the DHV's
+  declaration), `mountain.html` (mountain equals thumb is the DHV's V = H; the read's own is its thumb as the median; the
+  walk of one thumb replaces a declaration with a known amount) and `levels.html` (both spaces from the thumb declared the
+  median, with no V); their three `demos.html` cards. Visible wording only.
 - **R1581** (8 Dec 2026; Tom: "Update the essays with the declarations"): R1577–R1580 in the essays. Essay 2 §9 gains
   "Two declarations, and the one case with none" before its Euler subsection (the DHV declares V = H, which makes the unit
   circle and trigonometry; the read declares its thumb the median, which lays the near and far fields; neither clean; a
