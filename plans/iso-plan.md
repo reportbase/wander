@@ -104,3 +104,43 @@ the corner, s = 1, which is 2φ at 45°, between the axes where the excess is: t
 **What it says.** Not whether the turn comes from isotropy: this pair is not isotropic enough to ask. A next run needs a
 pair isotropic by construction or by correction: PSF-corrected shapes from a weak-lensing catalogue, or another
 physical system whose directions are even and whose sizes are not normal. Its plan is to be written before its data.
+
+### Run 2, planned 8 December before any row was fetched (Tom: "Yes", to a pair isotropic by correction)
+
+Data: KiDS-450 (KiDS DR3.1) shear catalogue, patch G9, `https://kids.strw.leidenuniv.nl/DR3/KiDS_DR3.1_G9_ugri_shear.fits`
+(545,100,480 bytes; a FITS binary table of 1,804,859 rows of 302 bytes and 63 columns, read from its header only, no
+values). Shapes from lensfit, corrected for the point-spread function. Rows 0 to 599,999 fetched by HTTP byte range
+(the header's length from the first 57,600 bytes, then the rows); sha256 of the fetched rows recorded, not committed.
+Kept: weight > 0 and fitclass = 0; e₁, e₂ as given (unweighted, no bias correction applied); rows with e₁ = 0 or
+e₂ = 0 exactly dropped and counted.
+
+Known beforehand: lensfit ellipticities are posterior means under a prior, bounded and peaked at small |e|, not normal;
+KiDS-450 reports small additive biases (of order 10⁻³) and some PSF leakage, which a uniform-angle test at the 10⁻²
+level should not see; I have not seen any value of this file. G0's bound of 0.01 is kept.
+
+Predictions G0 to G4 as above, unchanged, with s = e₂/e₁ and the shuffle by numpy seed 1.
+
+### Run 2 (8 December; `python3 -I runs/iso/iso2.py`, output `runs/iso/run2.txt`): the premise holds; G2 killed in its letter
+
+Rows 0 to 599,999 of G9 (sha256 of the fetched bytes `91d89ea8ed066e7e82c436ce087f96c3369adda29ede7aa97226111687290020`,
+not committed); 598,791 kept by weight > 0 and fitclass = 0; 1,130 dropped with e₁ or e₂ exactly 0. The script's first
+try stopped on decoding the header block's trailing binary bytes as text; fixed to read them leniently (only the header
+cards are used), no value having been read.
+
+| | value | prediction | verdict |
+| --- | --- | --- | --- |
+| G0: 2φ against uniform, KS | 0.00312 | ≤ 0.01 | not killed |
+| G1: quartiles of \|s\| | 0.41667, 2.42182 (0.59%, 0.31% off the turn's); median 1.00188 | within 2% | not killed |
+| G2: e₁ against a normal; \|e\| against Rayleigh | 0.0139; 0.0650 | ≥ 0.02; ≥ 0.05 | **KILLED** (e₁) |
+| G3: shuffled quartiles | 0.39518, 2.55410 (4.59%, 5.79% off the turn's) | > 1% and > 3× the isotropic arm's | not killed |
+| G4: per ln \|s\| | c₀ 0.32011, c₁/c₀ −0.007 ± 0.006, c₂/c₀ −0.518 ± 0.017 | ≤ 0.03; within 15% of −½; within 4% of 1/π | not killed |
+
+**What it says.** The pair is isotropic (G0) and its direction carries the turn's weight at its quartiles, its height and
+its curvature per ln s (G1, G4). Its parts are not independent normals: made independent with the same marginals (the
+shuffle), the quartiles leave the turn by 4.6% and 5.8%, eight and nineteen times the isotropic arm's departure (G3); if
+the parts were independent normals the shuffle would change nothing. G2, the premise's other half as I wrote it, is
+killed: e₁ is nearer a normal than I predicted (KS 0.0139, still about eight times the sampling scale of 0.0018 at this
+size, but under the bound), while the size |e| is far from the Rayleigh law (0.065). So the separation of the two
+premises rests on G3, not G2: the turn stays with isotropy when the shuffle breaks it, and leaves when independence
+replaces it. One patch, one survey; the marginals' departure from normal is modest, so the shuffle's margin is 5%, not
+FWD's 20%.

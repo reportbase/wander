@@ -1,0 +1,15 @@
+table: 1804859 rows of 302 bytes, data from byte 31680
+rows fetched 600000 sha256 91d89ea8ed066e7e82c436ce087f96c3369adda29ede7aa97226111687290020
+kept weight > 0 and fitclass = 0: 598791
+dropped (e1 or e2 exactly 0): 1130
+G0: KS of 2phi vs uniform 0.00312
+G1: |s| quartiles 0.41667 2.42182, median 1.00188; off turn 0.0059 0.0031
+G2: e1 vs normal KS 0.0139; |e| vs Rayleigh KS 0.0650
+G3: shuffled quartiles 0.39518 2.55410, median 1.00484; off turn 0.0459 0.0579
+G4: per ln|s| c0 0.32011 c1/c0 -0.00703 (se 0.00644) c2/c0 -0.51836 (se 0.01743)
+   (shuffled, not a prediction: c0 0.30588 c2/c0 -0.53225)
+G0: not killed
+G1: not killed
+G2: KILLED
+G3: not killed
+G4: not killed

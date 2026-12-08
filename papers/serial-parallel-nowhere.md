@@ -6152,6 +6152,12 @@ Example: v = 3h reads h/v = ⅓, facing back, under R167, and v/(4h) = ¾, facin
      against 1/3, 3); per ln s both flat at the corner, curvatures −0.49 and −0.47 against −½, −0.24 and −0.24 against
      −¼. The weight stays a choice in the geometry; on data the kind of reading makes it. A normal-noise analysis
      predicts the same; physics paper §9.)
+     (*8 December*, ISO, `plans/iso-plan.md`: whether the turn comes from isotropy or from normal parts. SDSS's
+     uncorrected shapes failed the premise (the angle not uniform, KS 0.025). KiDS-450's corrected shapes met it
+     (0.0031): the direction carries the turn's weight (quartiles within 0.6%, curvature per ln s −0.52 against −½), and
+     a shuffle that keeps the marginals but makes the parts independent moves the quartiles 4.6–5.8% off it. The turn's
+     weight goes with the even turn, not with normal parts; G2, the parts' own departure from normal, was killed in its
+     letter, so this rests on the shuffle.)
   4. *The ratio between levels: open, and kept visible.* (*dissolved 10 October*, R189: logarithmic doublings, the logarithm fundamental). Binary branching is proved (Proposition D.1); the ratio 2 rests
      on the in-place lay, whose being forced is deferred (Appendix D; the central open question).
   5. *The geometry–physics boundary: audited by pattern on 9 October* (`plans/vh-rulings-review.md`,

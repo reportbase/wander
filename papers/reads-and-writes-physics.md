@@ -1717,6 +1717,15 @@ instrumental elongation left in uncorrected shapes. So the question is not teste
 by the same departure. The shuffle left the turn by 15–17%. A pair isotropic by correction (PSF-corrected weak-lensing
 shapes) is the next place to ask.
 
+That second run used KiDS-450's lensfit shapes, corrected for the point-spread function (patch G9, 598,791 galaxies,
+predictions unchanged and committed before the fetch). The doubled angle is uniform to 0.0031, so the premise holds. The
+direction carries the turn's weight: quartiles of |s| 0.4167 and 2.4218 (within 0.6%), curvature per ln s −0.518 ± 0.017
+against −½, height 0.320 against 1/π. Made independent with the same marginals by a shuffle, the quartiles move 4.6% and
+5.8% from the turn's, eight and nineteen times the isotropic arm's departure; for independent normal parts the shuffle
+would change nothing. The prediction that e₁ itself is far from normal was killed (Kolmogorov distance 0.014 against a
+bound of 0.02), so the separation rests on the shuffle: on this pair the turn's weight goes with isotropy, and goes
+away when independence replaces it.
+
 ## 10. Many bodies [simulation]
 
 Each simulation here is checked against a referee that computes the known physics directly.
