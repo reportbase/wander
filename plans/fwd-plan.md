@@ -82,3 +82,27 @@ normal-noise analysis predicts the same). Not an instrument's own log chart: the
 instrument binned natively in ln s on a fair ratio was found to test R1597's flat top in its own chart.
 
 ## Runs
+
+### Run 1 (8 December; `python3 runs/fwd/fwd.py`, output `runs/fwd/run1.txt`): one segment, every prediction holds; the second start had no data
+
+**Segment 1245000000** (the rule's first start). sha256 of the strain as fetched: H1
+`9cd4d190c332edb337b0af605204b63cc12c35ea84a1cbc3926491cfb44e09a4`, L1
+`9bf16e378db8c3b1c9ab4e432885fb1b02cdc13672d28e5e322d323765034dcb`. 2,080,768 samples, 1,040,384 pairs.
+
+| arm | quartiles | off its own | off the other two | median | per ln: height c₀ | c₁/c₀ | c₂/c₀ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| \|r\| (a direction) | 0.41366, 2.41393 | 0.13%, 0.01% (turn) | sum 24%, 20%; line 17%, 21% | 1.00006 | 0.31834 (1/π = 0.31831) | +0.0042 ± 0.0035 | −0.486 ± 0.009 (−½) |
+| P (a split of totals) | 0.33370, 3.00487 | 0.11%, 0.16% (sum share) | turn 19%, 24%; line 33%, 50% | 0.99852 | 0.24972 (¼) | −0.0134 ± 0.0058 | −0.243 ± 0.016 (−¼) |
+
+F1 to F6 not killed. The direction carries the turn's weight and the split the sum share's, each within 0.2% at its
+quartiles and each more than 17% from the other fair weights; per ln s both are flat at the corner (|c₁/c₀| ≤ 0.013) and
+their curvatures are the turn's −½ and the sum share's −¼ to within 3%; the heights are 1/π and ¼ to 0.1%.
+
+**Segment from 1255000000: none.** All 40 tries (GPS 1255000000 to 1255020480) failed to fetch. The start lies in the
+break between O3a (ended GPS 1253977218) and O3b (began 1256655618), which was not checked when the start was chosen. A
+fault of the plan, not of the data; nothing was substituted in this run.
+
+### Run 2, planned 8 December before any fetch: the second segment
+
+The same script, predictions F1 to F6 unchanged, on one start in O3b chosen now by the same rule: **1258000000**. Not
+fetched or opened before this line was committed.
