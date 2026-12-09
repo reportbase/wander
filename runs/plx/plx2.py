@@ -102,7 +102,7 @@ for lo, hi in BINS:
 
 print("\nall members:")
 tot = np.sqrt(SREF**2 + 0.011**2 + se_med**2)
-judge('P5', abs(med - REF) <= 2*tot, f"median {med:.4f} vs Brown {REF} : diff {med-REF:+.4f}, bound {2*tot:.4f}")
+judge('P5', abs(med - REF) <= 2*tot, f"median {med:.4f} vs Thompson {REF:.4f}: diff {med-REF:+.4f}, bound {2*tot:.4f}")
 # the identity: median on the line closed through infinity (a non-positive parallax past the vertical)
 key = np.where(p > 0, 1/np.where(p > 0, p, 1), np.inf)   # order 1/plx with plx<=0 beyond +inf, as on the projective line
 x = np.sort(p)[::-1]; n = len(x)

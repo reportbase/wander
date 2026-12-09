@@ -1448,7 +1448,13 @@ every parallax, negatives kept, is 0.4232 mas, 0.005 from Brown et al.'s HST par
 bin's median stays at the cluster's; dropping the non-positive parallaxes and inverting overshoots by 55–270%. Per-star
 distances with a Galactic prior (Bailer-Jones et al. 2021) sit at the prior's 4.6 kpc where f ≥ 1, and are already 6.6%
 off at f 0.1–0.2 (a kill of the 5% predicted). A reproduction of Lutz and Kelker, Bailer-Jones (2015) and Luri et al.
-(2018); the seam is in §13. [data]
+(2018); the seam is in §13. [data] Run 2 repeats it on 58,529 members of 47 Tucanae, twice as far, against a distance from
+two eclipsing binaries that uses no Gaia (Thompson et al. 2020, 4.55 kpc, ϖ = 0.2198 mas). Every finding holds again: the
+median of all is 0.2189 mas; the share ≤ 0 is the Gaussian's (28% at f 1–2, 39% past 2); the tail index is 1.00 and 0.98.
+The prior-based distances fall toward the prior's shorter length here (−39% at f 1–2, −55% past 2), its threshold read
+from run 1 and met. Run 1's faint offset reversed sign (−0.030 mas against +0.038). It is a field-dependent faint-star
+systematic of Gaia's, a few hundredths of a mas, not a fixed term, and it bounds "the median at every f" to about
+0.04 mas at f ≥ 2. [data]
 
 A standard candle gives distance as a bounce gives size (§4.1): an amount carried in (the luminosity L, as the pull g)
 lets a count (of light, as of ticks) give a length, d = √(L/4πF). The 4π is the source's whole sphere, the dual
@@ -2148,7 +2154,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | A rate against a total | a gradient, exactly | a potential, from the far end, needing the vertical | Q | R1597 |
 | How much of a size V is counted | addresses about 1 + ln(V/H): every unit to the corner, then levels in ratios; per unit falling as 1/s | a counted total of writes (R1607); the holographic bound's count goes as area, ordinary matter's as volume; which law, open | Q, open | R1608 |
 | An estimate when most of V lies far out | the median, at the corner whatever V (the exchange); the far field held at once in ratios | the mean, governed by the tails; with no finite first moment it never settles | Q | R1609, R1461 |
-| One cluster's distance from noisy parallaxes | the median parallax, negatives kept as slopes past the vertical; the same at every f, no declaration | the standard route (average the parallaxes, invert once) meets it; a per-star distance with a mean needs a declared prior, and where the parallax is weak the prior sets it (4.6 kpc against 2.4); dropping ϖ ≤ 0 and averaging overshoots | N for the cluster, Q per star | PLX |
+| One cluster's distance from noisy parallaxes | the median parallax, negatives kept as slopes past the vertical; the same at every f, no declaration | the standard route (average the parallaxes, invert once) meets it; a per-star distance with a mean needs a declared prior, and where the parallax is weak the prior sets it, in the prior's direction (4.6 kpc against 2.4; 2.0 against 4.55); dropping ϖ ≤ 0 and averaging overshoots | N for the cluster, Q per star | PLX |
 
 ### 13.3 What each seam rests on
 
@@ -2170,9 +2176,10 @@ far end, were killed on both routes alike: the failure was the fit's, not the va
 writes; an open sweep has neither. How many addresses a read gives a size V grows as its logarithm; which law a counted
 total follows (the holographic bound's area, ordinary matter's volume) is open and is not claimed to match. [reading]
 
-*Measured: one distance from noisy parallaxes* (PLX, §7.2). On Gaia's parallaxes of NGC 6397 the median, negatives kept,
-finds the cluster at every error level and meets an HST parallax measured without Gaia; the mean of the reciprocal never
-settles. A per-star distance with a mean needs a declared prior, and where the parallax is weak the prior sets the answer.
+*Measured: one distance from noisy parallaxes* (PLX, §7.2). On Gaia's parallaxes of NGC 6397 and 47 Tucanae the median, negatives kept,
+finds the cluster at every error level and meets a distance measured without Gaia (HST's parallax, two eclipsing binaries); the mean of the reciprocal never
+settles. A per-star distance with a mean needs a declared prior, and where the parallax is weak the prior sets the answer,
+longer in one cluster and shorter in the other.
 The DHV's standard route for a cluster stays with the parallax and meets the median: kind N for the cluster, Q for the
 per-star distance. [data]
 
@@ -2489,6 +2496,9 @@ experiments. *Physical Review A* 36, 4447.
 Terrell, J. (1959). Invisibility of the Lorentz contraction. *Physical Review* 116, 1041.
 
 Thomas, L. H. (1926). The motion of the spinning electron. *Nature* 117, 514.
+
+Thompson, I. B. et al. (2020). The Cluster AgeS Experiment (CASE). VIII. Age and distance of the globular cluster 47 Tuc
+from the analysis of two detached eclipsing binaries. *Monthly Notices of the Royal Astronomical Society* 492, 4254.
 
 Tomita, A. and Chiao, R. Y. (1986). Observation of Berry's topological phase by use of an optical fiber. *Physical
 Review Letters* 57, 937–940.
