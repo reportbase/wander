@@ -7,3 +7,10 @@ E3: b/d     1: half-slope 0.49999975, s*b/(d/2) 0.99999950 -> ok
 E3: b/d     2: half-slope 0.24999988, s*b/(d/2) 0.99999950 -> ok
 E3: b/d     5: half-slope 0.09999995, s*b/(d/2) 0.99999950 -> ok
 E3 corner: at b = d/2 the half-slope should be 1 (above).  killed: none
+
+E4: |chord(-1/s)| - chord(1/s) = 0
+E5: b/(GM/v^2)  0.5: half-slope 2.00000200, s*b*v^2/GM 1.00000100 -> ok
+E5: b/(GM/v^2)    1: half-slope 1.00000100, s*b*v^2/GM 1.00000100 -> ok
+E5: b/(GM/v^2)    2: half-slope 0.50000050, s*b*v^2/GM 1.00000100 -> ok
+E5: b/(GM/v^2)    5: half-slope 0.20000020, s*b*v^2/GM 1.00000100 -> ok
+E5 killed: none

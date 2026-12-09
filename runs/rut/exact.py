@@ -33,3 +33,20 @@ for bd in [0.1, 0.25, 0.5, 1, 2, 5]:
     if not ok: kills.append(bd)
     print(f"E3: b/d {bd:5}: half-slope {sh:.8f}, s*b/(d/2) {ratio:.8f} -> {'ok' if ok else 'KILL'}")
 print(f"E3 corner: at b = d/2 the half-slope should be 1 (above).  killed: {kills or 'none'}")
+
+# Run 2. E4: the chord for t = -1/s (attraction, the position turning through pi + delta) equals that for t = 1/s.
+e4 = sp.simplify(sp.Abs(chord(-1/s)) - chord(1/s))
+print(f"\nE4: |chord(-1/s)| - chord(1/s) = {e4}")
+# E5: attractive trajectories in pairs; units v = 1, GM = 1, so GM/v^2 = 1.
+def fa(t, y):
+    x, yy, vx, vy = y; r3 = (x*x + yy*yy)**1.5
+    return [vx, vy, -x/r3, -yy/r3]
+k5 = []
+for bb in [0.5, 1, 2, 5]:
+    sol = solve_ivp(fa, [0, 2*abs(x0)], [x0, bb, 1.0, 0.0], method='DOP853', rtol=1e-12, atol=1e-12)
+    vx, vy = sol.y[2, -1], sol.y[3, -1]; v2 = vx*vx + vy*vy
+    sh = abs(vy)/(v2 + vx)                 # half-slope from the pair: |v_in x v_out|/(v^2 + v_in . v_out), v_in = (1, 0)
+    ok = abs(sh*bb - 1) <= 1e-3
+    if not ok: k5.append(bb)
+    print(f"E5: b/(GM/v^2) {bb:4}: half-slope {sh:.8f}, s*b*v^2/GM {sh*bb:.8f} -> {'ok' if ok else 'KILL'}")
+print(f"E5 killed: {k5 or 'none'}")

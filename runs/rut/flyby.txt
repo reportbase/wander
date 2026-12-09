@@ -1,0 +1,12 @@
+Galileo   R mean 6371.0: b   11252.7 km, GM/v^2   4977.2 km, s_law 0.44232, tan(delta/2) 0.43959, off +0.619%  F1 KILL, F2 ok (before the corner)
+Galileo   R equatorial : b   11260.5 km, GM/v^2   4977.2 km, s_law 0.44201, tan(delta/2) 0.43959, off +0.550%  (reported)
+NEAR      R mean 6371.0: b   12841.8 km, GM/v^2   8492.4 km, s_law 0.66131, tan(delta/2) 0.66088, off +0.064%  F1 ok, F2 ok (before the corner)
+NEAR      R equatorial : b   12850.4 km, GM/v^2   8492.4 km, s_law 0.66087, tan(delta/2) 0.66088, off -0.002%  (reported)
+Cassini   R mean 6371.0: b    8963.7 km, GM/v^2   1555.1 km, s_law 0.17349, tan(delta/2) 0.17327, off +0.126%  F1 ok, F2 ok (before the corner)
+Cassini   R equatorial : b    8970.9 km, GM/v^2   1555.1 km, s_law 0.17335, tan(delta/2) 0.17327, off +0.045%  (reported)
+Rosetta   R mean 6371.0: b   22673.0 km, GM/v^2  26710.9 km, s_law 1.17809, tan(delta/2) 1.17908, off -0.083%  F1 ok, F2 ok (past the corner)
+Rosetta   R equatorial : b   22684.0 km, GM/v^2  26710.9 km, s_law 1.17752, tan(delta/2) 1.17908, off -0.132%  (reported)
+MESSENGER R mean 6371.0: b   22310.2 km, GM/v^2  24229.4 km, s_law 1.08602, tan(delta/2) 1.08559, off +0.040%  F1 ok, F2 ok (past the corner)
+MESSENGER R equatorial : b   22320.8 km, GM/v^2  24229.4 km, s_law 1.08551, tan(delta/2) 1.08559, off -0.007%  (reported)
+
+killed: ['F1 Galileo']

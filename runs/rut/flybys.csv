@@ -1,0 +1,8 @@
+# Turyshev and Toth (2010, Space Sci. Rev. 148, 169; arXiv:0907.4184), Table 1, "based on (Anderson et al. 2008)".
+# PDF sha256 1aa4145214d47bc44e98241b7f893e3b73b3832a2beacb49c537e64122895480. Transcribed from its text layer.
+craft,v_inf_km_s,altitude_km,deflection_deg
+Galileo,8.949,956.053,47.46
+NEAR,6.851,532.485,66.92
+Cassini,16.01,1171.505,19.66
+Rosetta,3.863,1954.303,99.396
+MESSENGER,4.056,2336.059,94.7

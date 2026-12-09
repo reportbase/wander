@@ -519,6 +519,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   from the page image, two series; `rut.py` → `rut.txt`). Rutherford's law in half-slopes: s·b = d/2 by one chord
   cancellation, the supplement the exchange, the corner at b = d/2, the count past s ∝ 1/s². R2 and R3 are not killed;
   R1 is killed by silver at 15° (×1.53, against ×1.5). Physics paper §6.6 and a §13.2 row; SPN after PLX run 2.
+  RUT run 2 (9 Dec 2026, Tom: "1 2"): a literature check (the derivation is Núñez-Yépez et al. 1998's hodograph triangle,
+  known) and Earth flybys (`flybys.csv` from Turyshev and Toth 2010's copy of Anderson et al. 2008's table; `flyby.py` →
+  `flyby.txt`; E4, E5 added to `exact.py`). s·b = GM/v∞²: four of five within 0.13%; F1 is killed by Galileo (0.62%); F2,
+  the corner, is not killed.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is
