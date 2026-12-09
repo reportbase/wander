@@ -2218,6 +2218,15 @@ structure: what a standpoint has without any declaration, and where a declaratio
 number rests on. Where the next seam might be of kind #, a prediction is written first and the literature searched
 before it is called new.
 
+*Why they agree, and why they part* (R1615; Tom: "Shv and dhv are very different, the fact that they largely accomplish
+the same thing is remarkable."). The two vantages are very different: one holds the whole from no standpoint with V
+declared, angles, π, totals and means; the other has one standpoint, one length, slopes and the median, and completes
+nothing. They agree because both describe one turn in two charts, the angle and the slope, with one even weight (the
+uniform angle normalized by π, the heat 1/(1 + s²) with no constant): every number a measurement can see is chart-free,
+and so is shared. They part exactly where a quantity depends on the chart or on a completed whole, which is kind Q. The
+agreement and the parting are one fact seen twice. What is remarkable is the breadth: on the measured cases above the
+DHV's V, π, total and mean were not needed for any of the shared numbers. [reading]
+
 ## Code and data
 
 The checks and measurements cited are in the repository that holds this paper (reportbase/wander), each with its plan

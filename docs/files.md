@@ -490,6 +490,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1606 (9 Dec 2026, Tom: "Just the tide has turned, we seem to now be looking for difference, not similarities", then "Yes,
   R1607 (9 Dec 2026, Tom: "The universe is its own memory, perhaps discreteness write become the memory and can be totaled if
   R1608 (9 Dec 2026, Tom: "Perhaps this is an organizing feature, as V becomes larger it's countability decreases.", then
+  R1615 (9 Dec 2026, Tom: "Shv and dhv are very different, the fact that they largely accomplish the same thing is remarkable.", then "Yes, record it"): the two vantages agree because both describe one turn
+  in two charts (angle, slope) with one even weight, so every chart-free number is shared; they part where a quantity depends
+  on the chart or a completed whole (§13's kind Q). A paragraph in the physics paper §13.4 and essay 40 §6; SPN after R1614;
+  CLAUDE.md, the two vantages.
   R1614 (9 Dec 2026, Tom: "Yes, record it"): R215 against a pasted four-test attack: all four already proved (OFS
   Propositions 3(a), 3(e), 5(d); R190, R1613); "an ellipse in another metric" answered by 3(g), the metric the turn's own,
   so x² + y²/c² is V = H in other units. A paragraph in *Reads and Writes* §1 after Mercator's map. SPN after R1613.

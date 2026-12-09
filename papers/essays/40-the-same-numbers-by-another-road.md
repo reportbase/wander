@@ -206,7 +206,10 @@ tangent addition, exchanged at the corner and weighted by the heat 1/(1 + s²), 
 have nothing else in common, on measured data, with π entering only where a total or a V is declared, and the declaration
 named. That is the thesis, and the physics supports it as a reproduction. Where the two vantages part, they part by what
 each needs, never by the numbers they give to the same question. That map of needs is what the SHV adds to the record so
-far. A new number, if one comes, is the stretch goal, and it will be called new only when a prediction written first
+far. The two vantages are very different, and that they largely accomplish the same thing is, in Tom's word,
+remarkable (R1615). It has a reason: both describe one turn in two charts, the angle and the slope, with one even weight,
+so every number a measurement can see is shared, and they part only where a number depends on the chart or on a whole
+completed. A new number, if one comes, is the stretch goal, and it will be called new only when a prediction written first
 meets a literature that does not have it.
 
 ---
