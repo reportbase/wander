@@ -490,7 +490,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1606 (9 Dec 2026, Tom: "Just the tide has turned, we seem to now be looking for difference, not similarities", then "Yes,
   R1607 (9 Dec 2026, Tom: "The universe is its own memory, perhaps discreteness write become the memory and can be totaled if
   R1608 (9 Dec 2026, Tom: "Perhaps this is an organizing feature, as V becomes larger it's countability decreases.", then
-  R1616 (9 Dec 2026, Tom: "No, we are definitely on the shv team.", then "Yes, record it"): the series is on the SHV team,
+  R1616 (9 Dec 2026, Tom: "No, we are definitely on the shv team.", then "Yes, record it"; and "Dhv already has enough people on
+  it's team.", the reason, recorded the same day): the series is on the SHV team,
   looking for persuasive arguments; agreement in number expected (R1615), the case made by what each road needs and where
   the SHV wins at the size measured, the method the referee; supersedes R1104's and R918's neutrality. CLAUDE.md (the two
   vantages, the wording group, the thesis line), the physics paper's abstract and §13, essay 40 §4; SPN after R1615.
