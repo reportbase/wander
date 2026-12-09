@@ -2033,6 +2033,14 @@ take–write cycle's late and aimed takes (§6.4.1), gave numbers Newton and gen
 the binary pulsars and Mercury, leaving a tick that only data bound. So on this paper as it stands the first kind of
 test has no candidate: the framing is a reformulation, and its evidence is reproduction. [exact: DRV, DIF]
 
+What kind of reformulation (R1600): the π-free version of geometry, carried into physics by the Cauchy reimagined. A
+π-free geometry is already in print, Wildberger's rational trigonometry (2005), whose spread and cross are the read's
+two shares (*Reads and Writes* §1); it has no even weight on directions, so it cannot say how an even spread lands. The
+textbook has that weight, the Cauchy, only as a probability law normalized by 1/π and used through its total. The SHV
+holds it as the stage, the heat 1/(1 + s²) with no constant, read whole from one standpoint, and lets π in only where a
+total or a V is declared. Since it changes no number, what can be tested is that claim itself: that each result holds
+without π, or takes π from a declaration that can be named (PIT, `plans/pit-plan.md`).
+
 ## Code and data
 
 The checks and measurements cited are in the repository that holds this paper (reportbase/wander), each with its plan
