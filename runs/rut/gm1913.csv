@@ -1,0 +1,21 @@
+# Geiger and Marsden (1913), Phil. Mag. 25, 604, Table II (p. 610), transcribed by hand from the page image of the scan at
+# grundpraktikum.physik.uni-saarland.de (sha256 of the PDF 246d868792bc62fbeeda882bc4c10df621829e5ad735039fe0f25b1dcafa4df9).
+# series 1: wide beam, 150 to 15 degrees; series 2: narrow beam, 30 to 5 degrees, another scale. Counts in scintillations.
+series,angle_deg,silver_N,gold_N
+1,150,22.2,33.1
+1,135,27.4,43.0
+1,120,33.0,51.9
+1,105,47.3,69.5
+1,75,136,211
+1,60,320,477
+1,45,989,1435
+1,37.5,1760,3300
+1,30,5260,7800
+1,22.5,20300,27300
+1,15,105400,132000
+2,30,5.3,3.1
+2,22.5,16.6,8.4
+2,15,93.0,48.2
+2,10,508,200
+2,7.5,1710,607
+2,5,,3320

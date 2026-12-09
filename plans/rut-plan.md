@@ -95,3 +95,37 @@ cancellation and the exchange. It does not show that scattering is a read or tha
 (the deflection, a turn of a particle's momentum by a pull), counted in the read's half-slopes.
 
 ## Runs
+
+### Run 1 (9 December 2026, `runs/rut/exact.py` → `exact.txt`; `runs/rut/rut.py` → `rut.txt`)
+
+**Exact.** E1: the chord identity holds symbolically, s = R/v, and s·b − d/2 = 0. E2: the per-solid-angle form in slopes,
+d²(1 + s²)²/(16 s⁴), minus (d/4)²/sin⁴(θ/2) simplifies to 0. E3: Coulomb trajectories integrated in pairs from
+x₀ = −10⁶ d give s·b/(d/2) = 0.9999995 at every b/d from 0.1 to 5 (the start's finite distance, d/(2|x₀|), is the whole
+difference), and the half-slope is 0.9999995 at b = d/2: the corner. Not killed.
+
+**Data.** Geiger and Marsden (1913), Table II (p. 610), from the scan at grundpraktikum.physik.uni-saarland.de (PDF sha256
+`246d868792bc62fbeeda882bc4c10df621829e5ad735039fe0f25b1dcafa4df9`). The text layer was too noisy to use, so the table was
+transcribed by hand from the page image into `runs/rut/gm1913.csv`. Check: the quotients computed here agree with the
+paper's columns IV and VI to their printed rounding. The table holds two series, which the plan did not foresee: 150° to
+15° with a wide beam, and 30° to 5° with a narrow beam on another scale (the paper changed the diaphragm). The plan's
+judged range, 15° to 150°, is the first series, with one scale per foil. The second series is reported, not judged.
+
+| | prediction | silver | gold | |
+|---|---|---|---|---|
+| R1 | every angle 15°–150° within ×1.5 of the median quotient | 0.930 to **1.533** (15°) | 0.895 to 1.285 | **killed** (silver, 15°) |
+| R2 | N(15°)/N(150°) within ×2 of the law's 2999 | 4748 (×1.58) | 3988 (×1.33) | not killed |
+| R3 | slope of ln quotient on ln s in [−0.3, 0.3] | −0.126 | −0.093 | not killed |
+
+R1 is killed by its letter. Silver's count at 15° is 1.533 times the median quotient, and 22.5° is 1.47. This is the
+systematic the paper states in its next paragraph ("The deviations are somewhat systematic, the ratio increasing with
+decreasing angle"), which it puts down to asymmetry in the apparatus. The second series shows the same rise for silver,
+0.88 to 1.16 from 30° to 7.5°; gold's second series stays within 0.92–1.16 down to 5°. Across a factor of about 5000 in
+count, the law in half-slopes holds to within about ±30% for gold and ±50% for silver. Fitted freely in the tail
+(s < 0.3), the power of s is −3.97 for gold and −4.20 for silver, against the law's −4.
+
+**Reading.** Rutherford's law, reached by one cancellation in half-slopes and the exchange, meets Geiger and Marsden's
+counts as well as the DHV formula does, because it is the same formula: a reproduction (R1598). The measured part is the
+simplification. The deflection's half-slope times the impact parameter is half the head-on distance; the corner (90°)
+sits at b = d/2; the count past s goes as 1/s², a ratio with no π. The DHV's orbit equation, its asymptotes and the
+cross-section's trig identities are not needed. The kill is the 1913 apparatus at small angles, the same as the paper's own
+remark; nothing is refitted.
