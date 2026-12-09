@@ -2068,6 +2068,17 @@ float chains it is 2 to 4 times more accurate than the angle route (the predicti
 pair the better). The measure and the median's behaviour are textbook; that the vantage closes without its total was
 searched for and not found. [exact and float: SHX]
 
+On the sphere the vantage closes the same way (SHS, `plans/shs-plan.md`). A direction is a held triple read as slopes
+(x/z, y/z); a turn is picked as its Gibbs vector g and held as the quaternion (1, g), acting by a matrix polynomial in
+its entries; turns compose rationally; every turn keeps the heat C(1 + s₁² + s₂²)^(−3/2) with its Jacobian; the share of
+a cap of slope r is 1 − 1/√(1 + r²), median √3, about any direction (Archimedes' hat-box); and two triangles of directions
+carry equal heat exactly when their Van Oosterom–Strackee pairs agree, an algebraic test. Only a share as a number of the
+hemisphere, E/(2π), needs π. Chains of float turns run on the held quaternion are about twice as accurate as angles and
+Rodrigues matrices and make no transcendental call; on integer turns they are exact while their integers fit. The line's
+coincidence of mean and median does not carry over: the hemisphere's mean polar angle is 1 radian, whose slope tan 1 =
+1.557 misses the median √3 by 10%; its mean cosine, ½, meets it. The median's spread on the sphere is algebraic, 4/√3,
+where the line's carried π. [exact and float: SHS]
+
 ## Code and data
 
 The checks and measurements cited are in the repository that holds this paper (reportbase/wander), each with its plan

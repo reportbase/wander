@@ -1,0 +1,11 @@
+       n  |med r - sqrt3|  |med |s1| - 1|  sd(med r) sqrt n  IQR of means  median of means
+     100        1.400e-01       9.573e-02            2.3435         5.025            6.260
+    1000        5.362e-02       3.381e-02            2.3289         4.310            8.305
+   10000        1.567e-02       1.157e-02            2.3470         4.061           10.649
+  100000        5.090e-03       3.482e-03            2.2860         6.656           13.530
+ 1000000        1.711e-03       1.194e-03            2.3210         4.932           14.994
+
+median radial slope: exponent -0.485; median |s1|: exponent -0.480 (predicted -0.5 +- 0.1)
+batch means of the radial slope: spread exponent 0.017 (threshold: above -0.1)
+sd(median r) sqrt n at 10^6: 2.3210; 1/(2 g(sqrt3)) = 4/sqrt3 = 2.3094 (algebraic: no pi on the sphere)
+N4: not killed

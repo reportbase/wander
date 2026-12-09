@@ -1,0 +1,22 @@
+reference check, the long double quaternion against mpmath 60 digits, N = 1000 (direction difference; float64 rounding of the reported long double included): 4.33e-17
+
+      N      bin  median |s|   held err  angle err angle/held
+   1000     home    0.000554   3.67e-12   7.13e-12       1.94
+   1000   corner       0.971   5.36e-15   8.90e-15       1.66
+   1000  horizon    1.92e+03   2.03e-12   3.89e-12       1.91
+        transcendental calls: held 0, angle 3000 (3N = 3000); square roots: angle 1000
+  10000     home    0.000641   1.30e-11   2.15e-11       1.65
+  10000   corner       0.923   1.60e-14   2.73e-14       1.70
+  10000  horizon    1.94e+03   8.46e-12   1.23e-11       1.45
+        transcendental calls: held 0, angle 30000 (3N = 30000); square roots: angle 10000
+ 100000     home    0.000435   5.36e-11   8.81e-11       1.64
+ 100000   corner       0.879   4.90e-14   8.98e-14       1.83
+ 100000  horizon    2.18e+03   2.58e-11   5.46e-11       2.12
+        transcendental calls: held 0, angle 300000 (3N = 300000); square roots: angle 100000
+1000000     home     0.00081   1.33e-10   2.41e-10       1.81
+1000000   corner        1.19   1.22e-13   2.36e-13       1.94
+1000000  horizon    1.71e+03   5.40e-11   1.07e-10       1.98
+        transcendental calls: held 0, angle 3000000 (3N = 3000000); square roots: angle 1000000
+
+Y2 the angle route worse in every bin, by a factor in (1, 10]: not killed
+Y2 both worse at home and at the horizon than at the corner: not killed
