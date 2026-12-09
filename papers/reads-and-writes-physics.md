@@ -1404,7 +1404,12 @@ factor of 5000 in count) the quotient by the law stays within 0.90–1.29 of its
 The silver count at 15° kills the ±50% predicted, the rise at small angles the paper itself notes; the free power of s in
 the tail is −3.97 and −4.20 against −4 [data: RUT]. The scattered law is not the stage (the beam is even in area, not in
 turn), and the hodograph is the DHV's circle; what the half-slopes take away is the orbit's solution and the trig. A
-reproduction; the seam is in §13.
+reproduction; the seam is in §13. The derivation is not new: Núñez-Yépez et al. (1998) draw the same hodograph and read
+tan(ξ/2) = R_h/v from one right triangle, the half-slope as a ratio of two legs. For an attractive pull the position
+turns through π + δ, the exchange with a sign, and the same line gives s·b = GM/v∞² [exact]. Four of five Earth flybys in
+Anderson et al.'s table (as reproduced by Turyshev and Toth 2010) meet it within 0.13%; Galileo's row misses by 0.62%
+(a kill of the 0.5% predicted, not chased); and the corner splits the flybys as it should, Rosetta and MESSENGER
+(deflected past 90°) with b below GM/v∞², the other three above it [data: RUT].
 
 ## 7. Distance
 
@@ -2168,7 +2173,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | The middle on the sphere | the median cap slope √3, algebraic; the mean cosine ½ meets it | the mean polar angle 1 radian, slope tan 1 = 1.557, 10% off | Q | SHS |
 | A share of the sweep or the hemisphere | its heat and the identities (s × 1/s = 1), whatever the total | the share as a number, E/(2π) or of π/2; needs the total declared | N | SHX, SHS, R1592, R1603 |
 | A turn | tangent addition on a held pair or quaternion; exact on integer turns | an angle added; a transcendental call a turn | N | SHX, SHS |
-| A deflection by an inverse-square pull | the half-slope s = (d/2)/b from one chord cancellation; the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
+| A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
 | A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
 | A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | N | VSK |
 | A flock's order | none: the read has the present step, not its history | v_a averaged over thousands of steps, a carried quantity; its exponent needs a fitted far end | Q | VSK, R1605 |
@@ -2268,6 +2273,9 @@ Arnold, B. C. and Brockett, P. L. (1992). On distributions whose component ratio
 Statistician* 46, 25–26.
 
 Andersen, T. and Sørensen, G. (1973). *Journal of Quantitative Spectroscopy and Radiative Transfer* 13, 369.
+
+Anderson, J. D., Campbell, J. K., Ekelund, J. E., Ellis, J. and Jordan, J. F. (2008). Anomalous orbital-energy changes
+observed during spacecraft flybys of Earth. *Physical Review Letters* 100, 091102.
 
 Aspden, R. S., Padgett, M. J. and Spalding, G. C. (2016). Video recording true single-photon double-slit interference.
 *American Journal of Physics* 84, 671. Data: University of Glasgow Enlighten, doi:10.5525/gla.researchdata.281.
@@ -2485,6 +2493,9 @@ McCullagh, P. (1996). Möbius transformation and Cauchy parameter estimation. *T
 Mikkola, S. and Tanikawa, K. (1999). Explicit symplectic algorithms for time-transformed Hamiltonians.
 *Celestial Mechanics and Dynamical Astronomy* 74, 287–295.
 
+Núñez-Yépez, H. N., Guillaumin-España, E. and Gonzalez-Villanueva, A. (1998). Newtonian approach for the
+Kepler-Coulomb problem from the point of view of velocity space. arXiv:physics/9809028.
+
 Oates, C. W., Vogel, K. R. and Hall, J. L. (1996). High precision linewidth measurement of laser-cooled atoms: resolution of the Na 3p ²P₃/₂
 lifetime discrepancy.
 *Physical Review Letters* 76, 2866.
@@ -2534,6 +2545,8 @@ Tomita, A. and Chiao, R. Y. (1986). Observation of Berry's topological phase by 
 Review Letters* 57, 937–940.
 
 Tully, R. B. et al. (2023). Cosmicflows-4. *Astrophysical Journal* 944, 94.
+
+Turyshev, S. G. and Toth, V. T. (2010). The puzzle of the flyby anomaly. *Space Science Reviews* 148, 169–174.
 
 Vasiliev, E. and Baumgardt, H. (2021). Gaia EDR3 view on galactic globular clusters. *Monthly Notices of the Royal
 Astronomical Society* 505, 5978–6002.

@@ -129,3 +129,78 @@ simplification. The deflection's half-slope times the impact parameter is half t
 sits at b = d/2; the count past s goes as 1/s², a ratio with no π. The DHV's orbit equation, its asymptotes and the
 cross-section's trig identities are not needed. The kill is the 1913 apparatus at small angles, the same as the paper's own
 remark; nothing is refitted.
+
+### Literature check (9 December 2026, after run 1; Tom: "1 2")
+
+Searched: the hodograph route to Rutherford's relation, and the 90° case. Found: Núñez-Yépez, Guillaumin-España and
+Gonzalez-Villanueva (1998, arXiv:physics/9809028, submitted to Rev. Mex. Fís.), "Newtonian approach for the Kepler-Coulomb
+problem from the point of view of velocity space", §4.5. They draw the hodograph from the incoming velocity, and one right
+triangle gives tan(ξ/2) = R_h/v. That is run 1's s = R/v, by a shorter route than the chord: the half-slope is the ratio of
+two legs, the hodograph's radius to the speed, read with no angle. They cite earlier velocity-space treatments (their
+ref. 4, "In velocity space the Kepler orbits are circular"). The 90° case, b = d/2, follows at once from the textbook
+b = (d/2)cot(θ/2) (e.g. HyperPhysics). The sources read do not state it as a point of its own, and it is not claimed as
+new. So run 1's derivation is a reproduction of a known hodograph derivation (R1598). Only the wording, "the supplement is
+the exchange", may be ours, and it changes no number. Not found: a statement that the count past the half-slope s goes as
+1/s² as the plain form of the law. It is one line from the known b(θ), and is not claimed either.
+
+### Run 2: plan (9 December 2026, written before any flyby table was opened)
+
+The same one line for an attractive inverse-square pull: a spacecraft's hyperbolic flyby of Earth. Under attraction the
+position turns through π + δ, not π − δ. The half-slope of (π + δ)/2 is −1/s, the exchange with a sign. The chord
+2R·|t|/√(1 + t²) is the same, so again **s·b = GM/v∞²**, with s = tan(δ/2), b the impact parameter and v∞ the
+hyperbolic excess speed. The corner: δ = 90° at b = GM/v∞².
+
+**Exact, added to `runs/rut/exact.py`:**
+- **E4.** Symbolically, the chord for t = −1/s equals the chord for t = 1/s.
+- **E5.** Attractive trajectories integrated in pairs (force −k r/|r|³), b/(GM/v∞²) in {0.5, 1, 2, 5}. Prediction:
+  s·b·v∞²/GM within 10⁻³ of 1, and the half-slope 1 at b = GM/v∞². **Killed if** any misses.
+
+**Data.** Anderson et al. (2008, Phys. Rev. Lett. 100, 091102), "Anomalous orbital-energy changes observed during
+spacecraft flybys of Earth", Table I: for each flyby, the periapsis altitude h, the excess speed v∞ and the deflection δ,
+from fits to tracking data. GM⊕ = 398600.4418 km³/s² (IERS). The impact parameter comes from the two conservation laws,
+not from any angle: b = r_p·√(1 + 2GM/(r_p v∞²)), with r_p = R⊕ + h and R⊕ = 6371.0 km. The paper's altitude reference
+(mean radius or equatorial, 6378.137 km) is not known now; it shifts r_p by under 0.1%.
+
+What this tests, said now: δ in the table comes from the fitted hyperbola, so agreement checks that the published elements
+obey the one-line law, to the table's rounding and the altitude convention. It is not a new measurement of gravity. The
+flyby anomaly (mm/s in v∞) is far below what this can see.
+
+**Predictions:**
+- **F1.** For every flyby in the table, s_law = GM/(b·v∞²) agrees with tan(δ/2) within 0.5%. **Killed if** any misses.
+- **F2.** The corner: every flyby with δ > 90° has b < GM/v∞², and every one with δ < 90° has b > GM/v∞². **Killed if**
+  any is on the wrong side. (If none lies past 90°, F2 is reported as untested.)
+
+A flyby whose table entry lacks h, v∞ or δ is reported, not judged.
+
+### Run 2 (9 December 2026, `runs/rut/exact.py` → `exact.txt`; `runs/rut/flyby.py` → `flyby.txt`)
+
+**Exact.** E4: |chord(−1/s)| − chord(1/s) = 0. E5: attractive trajectories in pairs give s·b·v∞²/GM = 1.000001 for every
+b, and the half-slope is 1.000001 at b = GM/v∞². Not killed.
+
+**Data, one change from the plan.** Anderson et al.'s PRL was not reachable. Its Table I is reproduced in Turyshev and Toth
+(2010, Space Sci. Rev. 148, 169; arXiv:0907.4184), Table 1, "based on (Anderson et al. 2008)" (PDF sha256
+`1aa4145214d47bc44e98241b7f893e3b73b3832a2beacb49c537e64122895480`), transcribed into `runs/rut/flybys.csv`. Five flybys
+have h, v∞ and δ.
+
+| flyby | δ | b (km) | GM/v∞² (km) | s_law against tan(δ/2), mean R⊕ | equatorial R⊕ (reported) | F1 | F2 |
+|---|---|---|---|---|---|---|---|
+| Galileo | 47.46° | 11,253 | 4,977 | **+0.62%** | +0.55% | **killed** | ok |
+| NEAR | 66.92° | 12,842 | 8,492 | +0.06% | −0.002% | ok | ok |
+| Cassini | 19.66° | 8,964 | 1,555 | +0.13% | +0.05% | ok | ok |
+| Rosetta | 99.40° | 22,673 | 26,711 | −0.08% | −0.13% | ok | ok, past the corner |
+| MESSENGER | 94.7° | 22,310 | 24,229 | +0.04% | −0.01% | ok | ok, past the corner |
+
+F1 is killed by Galileo: its published elements miss the one-line law by 0.62% (0.55% with the equatorial radius), where
+the other four agree within 0.13%. Matching the law would need δ = 47.73° rather than 47.46°, or a perigee about 65 km
+higher than the 956 km listed. Anderson and Nieto (2009) give "960 km", which does not close it. Whether the row is a
+transcription slip in the secondary table or a difference in Anderson et al.'s original cannot be told without the PRL, and
+is not chased. F2 is not killed: the two flybys deflected past 90° (Rosetta, MESSENGER) have b < GM/v∞², and the three
+before it have b > GM/v∞². The corner splits the flybys as the law says. That the equatorial radius brings three of the
+five within 0.05% suggests it is the table's altitude reference; this is a reading, not a prediction.
+
+**Reading.** For attraction the position turns through π + δ, the exchange with a sign, and the same chord gives
+s·b = GM/v∞². Four of five published Earth flybys meet it within 0.13%, and all five sit on the corner's correct side. It
+is a reproduction: the published δ comes from fitted hyperbolas, so this checks that the published elements obey the law,
+not gravity anew. With the literature check above, run 1's derivation is a known hodograph derivation (Núñez-Yépez et al.
+1998). What RUT adds is that one SHV line, s·b = d/2 or GM/v∞², with its corner, covers repulsion and attraction alike and
+meets both the 1913 counts and the flyby tables.
