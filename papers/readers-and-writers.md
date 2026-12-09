@@ -1841,6 +1841,14 @@ latitude and gives up the bearings. Each keeps what it was made to keep; only th
 also not the read: it is a chart of the whole field, every stretch where the reading halves alike, with no focus; the
 read is the turn, finest where it looks. Bearings are reads; areas in a unit are amounts.
 
+**Why not an ellipse in another metric** (R1614). Drawn at V = cH with c ≠ 1, the tip traces an ellipse, and in the
+metric x² + y²/c² its length is constant: it looks like a turn rescued. It is not a second geometry. The turn picks its
+own metric: a sweep that is uniform and periodic and carries all of h into all of v in a quarter of it keeps one inner
+product, unique up to a factor, and in it every attitude has one length (OFS Proposition 3(g)). The metric x² + y²/c² is
+that inner product with the second axis in other units, and in it V = H. Any c can be renamed 1; what cannot be had is
+the drawing at c ≠ 1 and the turn in the same metric. The read is untouched either way: it has no c, and its median is at
+slope 1 (OFS Proposition 3(a), 5(d)).
+
 **A moving sky.** An observer moving through a field of stars at a fraction β of the speed of light sees each star change
 in two ways, and special relativity writes them as two formulas. Where the star is seen moves: aberration,
 cos θ′ = (cos θ + β)/(1 + β cos θ), the same at every frequency. On the stereographic chart of the sky it is z ↦ z/k,
