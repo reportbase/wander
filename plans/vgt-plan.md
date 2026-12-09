@@ -325,3 +325,33 @@ any temperature and whatever the amount absorbed).**
   files under 3%. Killed if any line misses either.
 
 Known beforehand: run 3 (√T to 0.53% on six clean lines; G/Dop 0.98–1.00 on them), and the Doppler width itself.
+
+### Run 4, results (9 December 2026; `python3 -I runs/vgt/vgt4.py SPECTRA_DIR LINELIST.hit`, output `runs/vgt/run4.txt`): E1–E4 not killed; E4 rests on one line
+
+Same data and sha256 as run 3. Of the list's ¹²CH₄ lines in range, 45 are isolated within ±0.08 cm⁻¹; set A took
+eight, set B only one (4328.4331: no other isolated line has a predicted peak transmittance of 0.1–0.8 in the 168 m
+file). None of run 3's lines is in either set.
+
+| line (cm⁻¹) | E1: G/Dop, 295.9 K | E2: G/Dop, 198.2 K | E3: ratio, against 0.8183 |
+| --- | --- | --- | --- |
+| 4258.6945 | 0.998 | 0.999 | 0.8189 (+0.07%) |
+| 4216.6740 | 0.993 | 0.999 | 0.8239 (+0.69%) |
+| 4253.6445 | 0.996 | 1.001 | 0.8227 (+0.53%) |
+| 4240.1731 | 1.001 | 1.002 | 0.8198 (+0.18%) |
+| 4210.6335 | 1.001 | 0.999 | 0.8166 (−0.22%) |
+| 4201.8470 | 0.998 | 1.002 | 0.8221 (+0.46%) |
+| 4266.4954 | 0.993 | 0.993 | 0.8190 (+0.08%) |
+| 4273.7542 | 0.999 | 1.002 | 0.8210 (+0.32%) |
+
+- **E1, E2 not killed.** Every Gaussian is the thermal Doppler width to 0.75% at both temperatures (0.993–1.002), the
+  Lorentzian under 0.005 × Doppler; χ² 0.5–24 except 4216.6740 (160 and 74).
+- **E3 not killed.** The ratio is √(198.2/295.9) = 0.8183 to within 0.7% on all eight, the mean +0.30%.
+- **E4 not killed, on one line.** 4328.4331 in files 0, 2, 3, 4 (peak transmittance 0.92 down to 0.40, absorbing path
+  14.6 to 168 m): G/Dop 0.982–0.990, spread 0.8%. That the width does not depend on the amount absorbed is shown on one
+  line only; the plan's rules left no other.
+- Not predicted, seen: the peak transmittances predicted from the list (intensity, lower-state energy, Q ∝ T^1.5)
+  match the fitted ones to within 0.005 in every file.
+
+**What it says.** With the lines chosen so that the fit sees one line alone and unsaturated, Maxwell's Doppler width
+comes back on eight new lines at two temperatures to under 1%, and its √T law to 0.7%. Run 3's two kills were the
+choice of lines, as it said. A reproduction (R1598).

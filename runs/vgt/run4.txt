@@ -1,0 +1,44 @@
+isolated within +-0.08: 45 lines
+set A: 4258.6945, 4216.6740, 4253.6445, 4240.1731, 4210.6335, 4201.8470, 4266.4954, 4273.7542 | of run 3's lines: 0
+set B: 4328.4331 | of run 3's lines: 0
+
+== set A, 1_FTS_CH4_0mb2_14m6_295K9.dat
+4258.6945  T 295.90  Dop 0.00655  G/Dop 0.9981  L/Dop 0.0000  chi2 1.59  peak T 0.269 (predicted 0.266)
+4216.6740  T 295.90  Dop 0.00649  G/Dop 0.9926  L/Dop 0.0000  chi2 159.91  peak T 0.315 (predicted 0.310)
+4253.6445  T 295.90  Dop 0.00654  G/Dop 0.9959  L/Dop 0.0000  chi2 3.27  peak T 0.365 (predicted 0.363)
+4240.1731  T 295.90  Dop 0.00652  G/Dop 1.0005  L/Dop 0.0000  chi2 2.64  peak T 0.427 (predicted 0.423)
+4210.6335  T 295.90  Dop 0.00648  G/Dop 1.0010  L/Dop 0.0001  chi2 1.87  peak T 0.433 (predicted 0.429)
+4201.8470  T 295.90  Dop 0.00646  G/Dop 0.9977  L/Dop 0.0000  chi2 2.61  peak T 0.459 (predicted 0.457)
+4266.4954  T 295.90  Dop 0.00656  G/Dop 0.9925  L/Dop 0.0044  chi2 3.26  peak T 0.494 (predicted 0.490)
+4273.7542  T 295.90  Dop 0.00658  G/Dop 0.9990  L/Dop 0.0007  chi2 0.54  peak T 0.529 (predicted 0.527)
+
+== set A, 8_FTS_CH4_0mb2_14m6_198K2.dat
+4258.6945  T 198.15  Dop 0.00536  G/Dop 0.9988  L/Dop 0.0001  chi2 4.60  peak T 0.117 (predicted 0.116)
+4216.6740  T 198.15  Dop 0.00531  G/Dop 0.9994  L/Dop 0.0000  chi2 73.80  peak T 0.152 (predicted 0.149)
+4253.6445  T 198.15  Dop 0.00536  G/Dop 1.0012  L/Dop 0.0000  chi2 11.49  peak T 0.143 (predicted 0.140)
+4240.1731  T 198.15  Dop 0.00534  G/Dop 1.0024  L/Dop 0.0013  chi2 8.16  peak T 0.147 (predicted 0.144)
+4210.6335  T 198.15  Dop 0.00530  G/Dop 0.9988  L/Dop 0.0006  chi2 2.20  peak T 0.328 (predicted 0.324)
+4201.8470  T 198.15  Dop 0.00529  G/Dop 1.0022  L/Dop 0.0000  chi2 5.35  peak T 0.112 (predicted 0.109)
+4266.4954  T 198.15  Dop 0.00537  G/Dop 0.9933  L/Dop 0.0000  chi2 24.14  peak T 0.471 (predicted 0.469)
+4273.7542  T 198.15  Dop 0.00538  G/Dop 1.0022  L/Dop 0.0000  chi2 2.33  peak T 0.166 (predicted 0.163)
+
+== set A verdicts
+4258.6945  E1 ok  E2 ok  E3 0.8189 vs 0.8183 (+0.07%) ok
+4216.6740  E1 ok  E2 ok  E3 0.8239 vs 0.8183 (+0.69%) ok
+4253.6445  E1 ok  E2 ok  E3 0.8227 vs 0.8183 (+0.53%) ok
+4240.1731  E1 ok  E2 ok  E3 0.8198 vs 0.8183 (+0.18%) ok
+4210.6335  E1 ok  E2 ok  E3 0.8166 vs 0.8183 (-0.22%) ok
+4201.8470  E1 ok  E2 ok  E3 0.8221 vs 0.8183 (+0.46%) ok
+4266.4954  E1 ok  E2 ok  E3 0.8190 vs 0.8183 (+0.08%) ok
+4273.7542  E1 ok  E2 ok  E3 0.8210 vs 0.8183 (+0.32%) ok
+
+== set B
+  file 0: 4328.4331  T 294.14  Dop 0.00664  G/Dop 0.9824  L/Dop 0.0386  chi2 0.30  peak T 0.905 (predicted 0.905)
+  file 2: 4328.4331  T 295.90  Dop 0.00666  G/Dop 0.9885  L/Dop 0.0001  chi2 1.00  peak T 0.921 (predicted 0.920)
+  file 3: 4328.4331  T 295.90  Dop 0.00666  G/Dop 0.9843  L/Dop 0.0287  chi2 0.97  peak T 0.747 (predicted 0.746)
+  file 4: 4328.4331  T 295.90  Dop 0.00666  G/Dop 0.9903  L/Dop 0.0152  chi2 1.67  peak T 0.396 (predicted 0.394)
+4328.4331  E4 files [0, 2, 3, 4] G/Dop 0.9824-0.9903 spread 0.80% ok
+E1 not killed
+E2 not killed
+E3 not killed
+E4 not killed
