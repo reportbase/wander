@@ -121,6 +121,7 @@ Where two conflict, the later ruling stands. Grouped by topic on 8 Dec 2026 (Tom
 merged with every point and tag kept (R1424); a new rule goes at the top of its group.
 
 ### The sweep, the read and Ω
+- An irregular shape is not drawn by medians: the median is the stage's, at every pivot's corner whatever the figure; the shape is the chain of moves between pivots (writes), held whole only by the DHV, where a mean of it can be had. (R1610)
 - A far-field majority never outruns the read: the median stays at the corner whatever V (the exchange), the read holds the far field at once in ratios, and heavy tails make the carried mean fail, not the median; never call the read local. (R1609)
 - As V grows, less of it is counted and more read in ratios: the read's addresses grow as ln V, its count per unit falling as 1/s; keep three laws apart (the read's, log; the holographic bound's, area; ordinary matter's, volume, not decreasing per unit) and never claim the read's matches the holographic one. (R1608)
 - A total is declared (V = H, with π) or counted (finitely many discrete writes, no declaration; a count gives a size); an open sweep has neither (R1461), so never give the read a total; the world's state is the record of its writes, no separate ledger; never call the counted total the true one. (R1607)
