@@ -2025,6 +2025,14 @@ do not compose); a ratio of normals is Cauchy (C), equal, the polar proof with t
 the SHV's routes are not simpler to derive. That the framing is simpler to read, one law in three roles, is a reading
 and was not what was counted. [exact: DRV]
 
+For the first kind the corpus was then searched (DIF, `plans/dif-plan.md`; the classes and predictions committed first):
+the 49 tagged passages of this paper, classed by two agents who saw only the passages and the classes, every one
+that could differ read again against its plan. None gives a live number the textbook does not: 39 are the textbook's
+formula by construction, 7 a reading of the textbook's or the data's numbers, 2 mathematics only, and one, the
+take–write cycle's late and aimed takes (§6.4.1), gave numbers Newton and general relativity do not and was killed by
+the binary pulsars and Mercury, leaving a tick that only data bound. So on this paper as it stands the first kind of
+test has no candidate: the framing is a reformulation, and its evidence is reproduction. [exact: DRV, DIF]
+
 ## Code and data
 
 The checks and measurements cited are in the repository that holds this paper (reportbase/wander), each with its plan
