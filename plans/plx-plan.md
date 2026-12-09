@@ -135,3 +135,50 @@ and Luri et al. (2018), nothing new. The seam (R1606): the read's median needs n
 f; a per-star distance with a mean needs a declared prior, and there the prior, not the parallax, sets the answer, sooner
 than predicted. The DHV's own standard route (average the parallaxes, invert once) stays on the read's side and also
 finds it (0.4198).
+
+### Run 2: plan (9 December 2026, written before any Gaia value for 47 Tucanae was read)
+
+Tom: "Yes", to a second cluster. Run 1 left three things open: the faint bins' medians sat high, P6b's threshold was
+killed, and one cluster is one case. Run 2 is the same test on 47 Tucanae (NGC 104), a cluster about twice as far, so
+more of its stars lie at f ≥ 1, where the claim is hardest. Run 1's predictions and kill stand. What follows is new and is
+not edited after the run. Looked at before this was written: Thompson et al.'s abstract (for the reference distance),
+Baumgardt's online cluster table (for the centre and the proper motion only), and run 1's own data, binned by magnitude,
+for P7's number (`runs/plx/faint1.py`, `faint1.txt`).
+
+**Reference.** Thompson et al. (2020, MNRAS 492, 4254; arXiv:2001.01481), "The Cluster AgeS Experiment (CASE). VIII":
+47 Tuc's distance from two detached eclipsing binaries (E32 and V69) is 4.55 ± 0.03 kpc from the components' distance
+moduli, and 4.50 ± 0.07 kpc from a colour–surface-brightness calibration. Neither uses Gaia. Their erratum (MNRAS 494, 846)
+gives the modulus as 13.288, which is 4.54 kpc. Here ϖ_ref = 1/4.55 = **0.2198 mas** and σ_ref = **0.0035 mas**: the
+statistical 0.0014 and the two methods' spread (0.0024) in quadrature.
+
+**Data.** Gaia DR3 joined to Bailer-Jones et al.'s distances, the same columns and query as run 1. The centre is
+(6.023792°, −72.081306°) and the proper motion (5.253, −2.557) mas/yr (Vasiliev and Baumgardt 2021, from Baumgardt's
+table). The cone is 1.25°, with a proper-motion window of 3 mas/yr. The Small Magellanic Cloud lies about 2.5° away, its
+stars near ϖ ≈ 0.016 and pm (0.7, −1.2): faint ones can enter the window, so the field control counts more here.
+
+**Selection, fixed now, never on parallax:**
+- quality: as in run 1;
+- members: 5′ ≤ r ≤ 20′ (47 Tuc's centre is denser than NGC 6397's, so the inner cut is wider);
+- control: 60′ ≤ r ≤ 75′, outside the tidal radius (about 42′, Harris 2010);
+- zero point: as in run 1;
+- bins in f = σ_ϖ/0.2198: as in run 1; a bin with fewer than 200 members is reported and not judged.
+
+**Predictions.** P1–P5 and P6a as run 1 wrote them, with 0.2198 and 0.0035 in place of 0.418 and 0.022. In P2 the bands
+"roughly 10–16%" and "roughly 25–35%" are descriptions, not limits, as before. Then:
+
+- **P6b′. The prior's pull, its threshold read from run 1's curve.** Run 1's curve: +0.7% (f < 0.1), +6.6% (0.1–0.2),
+  +32% (0.2–0.5), +93% (f ≥ 1). The median of Bailer-Jones et al.'s r_med_geo over a bin is within 5% of 4.55 kpc in
+  [0, 0.1); more than 5% off (either way) in every judged bin with f ≥ 0.2; and more than 15% off in every judged bin
+  with f ≥ 1. **Killed if** any fails. A risk named now: the size of the pull depends on how far the prior's own length,
+  in this direction (b = −44.9°), sits from 4.55 kpc. If they are close, the pull is small, and a kill would show the
+  prior's placement here, not that the prior was not leant on.
+- **P7. Run 1's faint offset is Gaia's, not the cluster's.** In run 1, the members' median parallax at 19.5 ≤ G < 21 sat
+  **+0.0376 ± 0.0103 mas** above the median at G < 19 (`faint1.txt`). If this comes from Gaia (the zero point's
+  magnitude term, or the six-parameter solutions that dominate there), it repeats in another field at the same magnitudes.
+  Prediction: in 47 Tuc, the same difference, Δ₂ (median at 19.5 ≤ G < 21 minus the median at G < 19, members, corrected
+  ϖ), is positive and within 3·√(se₁² + se₂²) of +0.0376. **Killed if** Δ₂ ≤ 0 or it misses. Judged only if the
+  control's scaled count at 19.5 ≤ G < 21 is under 3% of the members there: field stars at ϖ near zero would pull Δ₂
+  down. Otherwise it is reported and not judged.
+
+If P7 holds, P5's faint bins may miss their 3 se + 0.015: the offset is about that size. Then the kill is recorded as
+P5's, and P7 names its cause. Neither is retuned.
