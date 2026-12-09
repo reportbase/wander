@@ -490,6 +490,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1606 (9 Dec 2026, Tom: "Just the tide has turned, we seem to now be looking for difference, not similarities", then "Yes,
   R1607 (9 Dec 2026, Tom: "The universe is its own memory, perhaps discreteness write become the memory and can be totaled if
   R1608 (9 Dec 2026, Tom: "Perhaps this is an organizing feature, as V becomes larger it's countability decreases.", then
+  R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
+  a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is
   not drawn by medians; the median is the stage's, at each pivot's corner whatever the figure (HZT, OFS Theorem 6(e),
   R1331); the shape is the chain of moves between pivots, writes (R1427, R1431, R1458, R1520); the DHV holds it whole in
