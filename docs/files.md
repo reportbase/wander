@@ -487,6 +487,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   SHS (9 Dec 2026, Tom: "the sphere"): `plans/shs-plan.md`, `runs/shs/` (`check.py` existence and the mean, `rounding.py` float chains of 3D turns, `integers.py` integer turns, `sampler.py` the π-free sampler; outputs beside each). Nothing killed; the sphere's mean angle and median part (known); the median's spread algebraic (fell out). SPN after R1603; physics paper §12.3.
   R1604 and PSV (9 Dec 2026, Tom: "Ok, let's move back to the pool engine.  That is shv in code."; "Yes, proceed"): `plans/psv-plan.md`, `runs/psv/` (`check.mjs ENGINE OUT` counts Math's calls on the reference shots, `compare.mjs`; `before.json`, `after.json`, `compare.txt`). `pool-engine.js` holds a shot's direction as a pair: `dirOf`, `strikeOf(...).u` (with `dir` and `turn` as getters), `simulate`/`simulateEvents`/`firstStop` take a pair or an angle, `first.cut` a getter and `first.slope` new; `play-trick.html` passes `st.u`. No trigonometric call on a shot given as a pair (13 before). games' verbatim copy and its callers (`st.dir` → `st.u`, `firstStop(…, [dx, dz])`) in a games PR. SPN after SHS; *Reads and Writes* §1's tower passage.
   R1605 (9 Dec 2026, Tom: "Yes, record it"): real-time against historical is R1049's present-tense against carried, following
+  R1606 (9 Dec 2026, Tom: "Just the tide has turned, we seem to now be looking for difference, not similarities", then "Yes,
+  record it"): with the numbers reproduced, the work maps where the vantages part, by what each needs (a total, π, a V, a
+  record), not which is right; a difference in a number is new only under R1598's test and is not hunted (R1599). The
+  physics paper's §12.4, "Where the vantages part", holds the seams table. SPN after R1605; CLAUDE.md's thesis line.
   from the declaration (R1580): what is carried needs V. Not a primary axis of its own. Averaging the read's steps does not
   make it Gaussian (Cauchy averaged is Cauchy); a shift of the map is parallax (R1595); no angle for the read (R1577). SPN
   after VSK; CLAUDE.md's R1049 line.

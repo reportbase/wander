@@ -2090,6 +2090,26 @@ coincidence of mean and median does not carry over: the hemisphere's mean polar 
 1.557 misses the median √3 by 10%; its mean cosine, ½, meets it. The median's spread on the sphere is algebraic, 4/√3,
 where the line's carried π. [exact and float: SHS]
 
+### 12.4 Where the vantages part [exact, data, simulation]
+
+With the numbers reproduced, the work maps where the two vantages part (R1606): by what each needs, never by which is
+right (R918, R1104). A row is a seam found by a run, the same question answered in both or a different question each.
+
+| Question | The read (SHV) | The carried view (DHV) | Where found |
+| --- | --- | --- | --- |
+| A direction's middle on the line | the median, slope 1, fixed by the exchange s ↔ 1/s; no total | the mean angle π/4, a sum normalized; needs π | SHX |
+| The middle on the sphere | the median cap slope √3, algebraic; the mean cosine ½ meets it | the mean polar angle 1 radian, slope tan 1 = 1.557, 10% off | SHS |
+| A share of the sweep or the hemisphere | its heat and the identities (s × 1/s = 1), whatever the total | the share as a number, E/(2π) or of π/2; needs the total declared | SHX, SHS, R1592, R1603 |
+| A turn | tangent addition on a held pair or quaternion; exact on integer turns | an angle added; a transcendental call a turn | SHX, SHS |
+| A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | PSV |
+| A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | VSK |
+| A flock's order | | v_a averaged over thousands of steps, a carried quantity; its exponent needs a fitted far end | VSK, R1605 |
+| A rate against a total | a gradient, exactly | a potential, from the far end, needing the vertical | R1597 |
+
+In every row so far the numbers agree where both answer the same question; they differ only where the two answer different
+questions (a median against a mean, a present step against a carried average). A difference in a number for the same
+question would be new only under R1598's test, and none has been found.
+
 ## Code and data
 
 The checks and measurements cited are in the repository that holds this paper (reportbase/wander), each with its plan
