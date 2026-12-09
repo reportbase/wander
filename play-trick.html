@@ -162,7 +162,7 @@
         $('see').disabled = $('undo').disabled = !!ch; $('next').hidden = !ch;
         if (typeof drawTip === 'function') drawTip();
     }
-    const shotNow = () => { const st = strikeOf(ang, tip.x, tip.y, power, chalk ? MU_TIP : 0, elev * D); return [st.dir, st.speed, st.w, st.vy]; };
+    const shotNow = () => { const st = strikeOf(ang, tip.x, tip.y, power, chalk ? MU_TIP : 0, elev * D); return [st.u, st.speed, st.w, st.vy]; };   // the white's direction held as a pair (PSV)
     function shoot(instant) {
         if (anim) return;
         const shot = shotNow(), s = simulate(balls, ...shot); if (!s) return;
@@ -298,9 +298,9 @@
                 g.strokeStyle = '#c9a36b'; g.lineWidth = 5 * px; g.lineCap = 'round';
                 g.beginPath(); g.moveTo(T[0] - u[0] * R_TIP, T[1] - u[1] * R_TIP); g.lineTo(T[0] - u[0] * (R_TIP + L), T[1] - u[1] * (R_TIP + L)); g.stroke(); g.lineCap = 'butt';
                 g.fillStyle = '#5b7fa8'; g.beginPath(); g.arc(T[0], T[1], R_TIP, 0, TAU); g.fill();   // the tip
-                const dirW = strikeOf(ang, tip.x, tip.y, power, chalk ? MU_TIP : 0, elev * D).dir;
+                const uW = strikeOf(ang, tip.x, tip.y, power, chalk ? MU_TIP : 0, elev * D).u;
                 if (pathsMode === 'off') {   // the aim alone: straight to the first ball or cushion the white would meet, and the ghost ball there
-                    const st = firstStop(balls, c, dirW), ex = c.x + Math.cos(dirW) * st.t, ez = c.z + Math.sin(dirW) * st.t;
+                    const st = firstStop(balls, c, uW), ex = c.x + uW[0] * st.t, ez = c.z + uW[1] * st.t;
                     g.strokeStyle = '#f2f0ea'; g.lineCap = 'round'; g.globalAlpha = 0.16; g.lineWidth = 2 * R; g.beginPath(); g.moveTo(c.x, c.z); g.lineTo(ex, ez); g.stroke();
                     g.globalAlpha = 0.6; g.lineWidth = px; g.setLineDash([4 * px, 4 * px]); g.beginPath(); g.moveTo(c.x, c.z); g.lineTo(ex, ez); g.stroke();
                     g.globalAlpha = 0.85; g.lineWidth = 1.5 * px; g.setLineDash([5 * px, 4 * px]); g.beginPath(); g.arc(ex, ez, R, 0, TAU); g.stroke();
@@ -478,7 +478,7 @@
         heard: () => ({ ...heard }), sound: on => { soundOn = !!on; soundLabel(); }, playing: () => !!anim,
         grip: mu => { muB = mu ?? null; dirty = true; },   // the balls' grip: a number, or null for the fit (CUE run 2)
         check: () => ch ? ch.goal(simulate(balls, ...shotNow()), ch) || null : undefined,   // what the shot set now would do to the challenge (null: solved)
-        trial: (deg, pw, fx = 0, fy = 0, elDeg = 0) => { const st = strikeOf(deg * D, fx, fy, pw, chalk ? MU_TIP : 0, elDeg * D); return ch.goal(simulate(balls, st.dir, st.speed, st.w, st.vy), ch) || null; },
+        trial: (deg, pw, fx = 0, fy = 0, elDeg = 0) => { const st = strikeOf(deg * D, fx, fy, pw, chalk ? MU_TIP : 0, elDeg * D); return ch.goal(simulate(balls, st.u, st.speed, st.w, st.vy), ch) || null; },
         solve: () => { if (!ch || !ch.sol) return false; const o = ch.sol; ang = o.a * D; power = o.p; elev = o.el || 0; setTip(...(o.tip || [0, 0])); syncControls(); dirty = true; return true; },
         // PEX: the top, the scale test, the new physics' parts
         top: () => ({ R, G, ratios: { ...RATIO } }),

@@ -193,6 +193,7 @@ merged with every point and tag kept (R1424); a new rule goes at the top of its 
 - Keep demo code to the papers' math, no extra timing or rules. (R958)
 
 ### The engine and crowds
+- The pool engine is SHV in code: hold a direction as a pair from the strike to rest, never an angle on a shot's path; an angle only where a writer writes one (a challenge's degrees, a player's aim), turned to a pair once; readouts (`dir`, `turn`, `cut`) worked out only when read. (R1604)
 - The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with `__trick.scaleTest(4, __trick.refShots())`. (R1449)
 - For crowds, name each shortcut no nature allows and keep one top. (R1481)
 

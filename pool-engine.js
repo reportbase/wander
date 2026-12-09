@@ -394,13 +394,19 @@ function advanceBall(b, m, dt, end) {
     if (end && m.ph === 'roll') { b.vx = 0; b.vz = 0; }
     if (m.ph === 'roll' || end) { b.wx = b.vz / b.r; b.wz = -b.vx / b.r; }
 }
+// ══ a direction, held (PSV, 9 Dec 2026; Tom: "Ok, let's move back to the pool engine.  That is shv in code."): a shot's aim
+//    may be given as a pair [x, z] of any length, the direction held as two numbers and divided once, with no angle and no
+//    trigonometric function, or as an angle (the writer's, as before), turned to a pair here by one cosine and one sine.
+//    A pair given is divided by its length with a square root, which IEEE 754 rounds correctly in every engine. ══
+const dirOf = a => { if (Array.isArray(a)) { const l = Math.sqrt(a[0] * a[0] + a[1] * a[1]); return l === 1 ? a : [a[0] / l, a[1] / l]; }
+    return [Math.cos(a), Math.sin(a)]; };
 // the quartic |P + Q·t + A·t²|² − ρ², lowest power first
 const quart = (P, Q, A, rho) => [P[0] * P[0] + P[1] * P[1] - rho * rho, 2 * (P[0] * Q[0] + P[1] * Q[1]), Q[0] * Q[0] + Q[1] * Q[1] + 2 * (P[0] * A[0] + P[1] * A[1]),
     2 * (Q[0] * A[0] + Q[1] * A[1]), A[0] * A[0] + A[1] * A[1]];
 function simulateEvents(B0, ang, power, w, vy) {
     const B = B0.map(b => ({ y: 0, vy: 0, wx: 0, wy: 0, wz: 0, ...b })), n = B.length, cue = B.find(b => b.cue && !b.sunk);
     if (!cue) return null;
-    cue.vx = power * Math.cos(ang); cue.vz = power * Math.sin(ang);
+    { const u = dirOf(ang); cue.vx = power * u[0]; cue.vz = power * u[1]; }
     [cue.wx, cue.wy, cue.wz] = w || [0, 0, 0]; cue.vy = vy || 0;
     const TU = Math.sqrt(R / G), TOL = 1e-12 * TU, h = FRAME / SUB, tEnd = 60 * 45 * FRAME;
     const frames = [], heights = [], contacts = [], sunk = [], cushions = []; let first = null, rails = 0, t = 0, nextF = 0, events = 0, airTicks = 0;
@@ -414,7 +420,8 @@ function simulateEvents(B0, ang, power, w, vy) {
         if (!first && (A.cue || Bb.cue)) {
             const c = A.cue ? A : Bb, o = A.cue ? Bb : A, n_ = ra.n, sp = Math.hypot(c.vx, c.vz) || 1;
             const sinPhi = Math.min(1, Math.abs((c.vx * n_[1] - c.vz * n_[0]) / sp));
-            first = { n: o.n, rails, overlap: 1 - sinPhi, cut: Math.asin(sinPhi) / D, ghost: [c.x - c.vx * ra.tau, c.z - c.vz * ra.tau] };
+            first = { n: o.n, rails, overlap: 1 - sinPhi, get cut() { return Math.asin(sinPhi) / D; },   // the cut in degrees, the writer's: read only when asked (PSV)
+                      slope: sinPhi / Math.sqrt(1 - sinPhi * sinPhi), ghost: [c.x - c.vx * ra.tau, c.z - c.vz * ra.tau] };   // the cut as a slope, across over along
         }
     };
     const fixLog = c0 => { for (let k = c0; k < contacts.length; k++) { const c = contacts[k]; if (!c.A) continue; c.va = [c.A.vx, c.A.vz]; c.vb = [c.Bb.vx, c.Bb.vz]; delete c.A; delete c.Bb; } };
@@ -506,7 +513,7 @@ function simulateEvents(B0, ang, power, w, vy) {
 }
 // ══ the aim alone: how far the white goes straight before it meets a ball (h + v = 1, the ghost ball) or a cushion ══
 function firstStop(balls, c, a) {   // (the balls passed in: games keeps a table a board)
-    const u = [Math.cos(a), Math.sin(a)]; let t = Infinity, ball = null;
+    const u = dirOf(a); let t = Infinity, ball = null;
     for (const b of balls) {
         if (b === c || b.sunk) continue;
         const wx = b.x - c.x, wz = b.z - c.z, along = wx * u[0] + wz * u[1], perp2 = wx * wx + wz * wz - along * along, rr = c.r + b.r;
@@ -521,7 +528,7 @@ function simulate(B0, ang, power, w, vy) {   // w: the white's spin from the str
     if (EVENTS && eventsFit(B0)) return simulateEvents(B0, ang, power, w, vy);
     const B = B0.map(b => ({ y: 0, vy: 0, wx: 0, wy: 0, wz: 0, ...b })), n = B.length, cue = B.find(b => b.cue && !b.sunk);
     if (!cue) return null;
-    cue.vx = power * Math.cos(ang); cue.vz = power * Math.sin(ang);
+    { const u = dirOf(ang); cue.vx = power * u[0]; cue.vz = power * u[1]; }
     [cue.wx, cue.wy, cue.wz] = w || [0, 0, 0]; cue.vy = vy || 0;
     const snap = () => { const f = new Float32Array(2 * n); B.forEach((b, k) => { f[2 * k] = b.sunk ? NaN : b.x; f[2 * k + 1] = b.sunk ? NaN : b.z; }); return f; };
     const snapY = () => { const f = new Float32Array(n); B.forEach((b, k) => { f[k] = b.y; }); return f; };
@@ -532,7 +539,8 @@ function simulate(B0, ang, power, w, vy) {   // w: the white's spin from the str
         if (!first && (A.cue || Bb.cue)) {   // the first ball the cue ball meets, read from the cue ball
             const c = A.cue ? A : Bb, o = A.cue ? Bb : A, n_ = ra.n, sp = Math.hypot(c.vx, c.vz) || 1;
             const sinPhi = Math.min(1, Math.abs((c.vx * n_[1] - c.vz * n_[0]) / sp));
-            first = { n: o.n, rails, overlap: 1 - sinPhi, cut: Math.asin(sinPhi) / D, ghost: [c.x - c.vx * ra.tau, c.z - c.vz * ra.tau] };
+            first = { n: o.n, rails, overlap: 1 - sinPhi, get cut() { return Math.asin(sinPhi) / D; },   // the cut in degrees, the writer's: read only when asked (PSV)
+                      slope: sinPhi / Math.sqrt(1 - sinPhi * sinPhi), ghost: [c.x - c.vx * ra.tau, c.z - c.vz * ra.tau] };   // the cut as a slope, across over along
         }
     };
     const onSink = (b, k) => sunk.push({ n: b.n, pocket: k, t }), cushions = [];
@@ -706,10 +714,14 @@ function respot(balls) {   // the white, if pocketed or off the table, back on t
 // white's face as seen along it. The downward part of the push presses the white into the slate, which throws it
 // back up at E_TABLE of it (a small press is taken up by the cloth); the white's spin turns about a tilted axis, and
 // the cloth's grip on it bends its path (massé).
+// (PSV) The aim `a` an angle or a pair [x, z]; the rise `el` an angle or a pair [run, rise]. It returns the white's direction
+// as a unit pair `u`, besides its speed: a shot that reads `u` passes no angle and calls no trigonometric function. `dir`
+// (the direction as an angle) and `turn` (how far the white leaves the cue's line, as an angle) are kept for the callers
+// that read them, worked out only when read.
 function strikeOf(a, fx, fy, pw, mu = MU_TIP, el = 0) {   // (the chalk and the cue's rise passed in: a page's or a game's own)
     const f2 = fx * fx + fy * fy; if (f2 > 0.9) { const k = Math.sqrt(0.9 / f2); fx *= k; fy *= k; }
-    const ce = Math.cos(el), se = Math.sin(el), ca = Math.sqrt(1 - fx * fx - fy * fy);
-    const c = [ce * Math.cos(a), -se, ce * Math.sin(a)], sv = [-Math.sin(a), 0, Math.cos(a)];
+    const [ce, se] = el === 0 ? [1, 0] : dirOf(el), ca = Math.sqrt(1 - fx * fx - fy * fy), [ax, az] = dirOf(a);
+    const c = [ce * ax, -se, ce * az], sv = [-az, 0, ax];
     const up = [sv[1] * c[2] - sv[2] * c[1], sv[2] * c[0] - sv[0] * c[2], sv[0] * c[1] - sv[1] * c[0]];   // up on the face, seen along the cue
     const n = [0, 1, 2].map(k => ca * c[k] - fx * sv[k] - fy * up[k]);          // from the tip to the white's middle
     const grip = Math.hypot(fx, fy) <= mu * ca + 1e-12;                          // tan φ ≤ mu
@@ -729,8 +741,10 @@ function strikeOf(a, fx, fy, pw, mu = MU_TIP, el = 0) {   // (the chalk and the 
         const b2 = 1 - fx * fx, sq = -2.5 * fx * Math.sqrt(b2) / (1 + RATIO.mEnd + 2.5 * b2), k = 1 / Math.sqrt(1 + sq * sq);
         [vx, vz] = [(vx + sq * sv[0] * Math.hypot(vx, vz)) * k, (vz + sq * sv[2] * Math.hypot(vx, vz)) * k];
     }
-    const dir = Math.atan2(vz, vx), vy0 = J[1] < 0 ? -J[1] * E_TABLE : J[1], vy = vy0 > BOUNCE ? vy0 : 0;
-    return { dir, speed: Math.hypot(vx, vz), w, vy, grip, turn: Math.atan2(Math.sin(dir - a), Math.cos(dir - a)) };
+    const vy0 = J[1] < 0 ? -J[1] * E_TABLE : J[1], vy = vy0 > BOUNCE ? vy0 : 0, speed = Math.hypot(vx, vz);
+    const u = speed > 0 ? [vx / speed, vz / speed] : [ax, az];
+    return { u, speed, w, vy, grip, get dir() { return Math.atan2(vz, vx); },
+             get turn() { return Math.atan2(ax * vz - az * vx, ax * vx + az * vz); } };
 }
 
 // ══ the textbook results, run on this engine (smoke test step 11) ══
@@ -739,7 +753,7 @@ function spinChecks() {
     const run = (B, until, max = 60 * 40 * SUB) => { for (let k = 0; k < max; k++) { own(B, h); pairs(B, null); if (until(B)) return k; } return -1; };
     const rolling = b => Math.hypot(...slipOf(b)) < 1e-9;
     // 1. struck 2/5 of its half-width above the middle (chalked), the white rolls at once: no slip
-    const s1 = strikeOf(0, 0, 0.4, 10, MU_TIP), w1 = ball(0, 0, 0); [w1.vx, w1.vz] = [s1.speed * Math.cos(s1.dir), s1.speed * Math.sin(s1.dir)]; [w1.wx, w1.wy, w1.wz] = s1.w;
+    const s1 = strikeOf([1, 0], 0, 0.4, 10, MU_TIP), w1 = ball(0, 0, 0); [w1.vx, w1.vz] = [s1.speed * s1.u[0], s1.speed * s1.u[1]]; [w1.wx, w1.wy, w1.wz] = s1.w;
     out.rollSlip = Math.hypot(...slipOf(w1));
     muB = 0;   // 2–4 are the textbook's, for balls without grip on each other
     // 2. a rolling white meets a ball full: it stops (all but (1 − e)/2), then its roll takes it on at 2/7 of the rest
@@ -751,14 +765,14 @@ function spinChecks() {
     { const W = ball(0, 0, 0), O = ball(1, 0.92, 0); W.vx = 10; const B = [W, O]; run(B, b => !b.some(x => x.vx || x.vz || !rolling(x)));
       out.stun = W.x - 0.02; }
     // 4. struck low (chalked), the white draws back after a full hit
-    { const s = strikeOf(0, 0, -0.45, 12, MU_TIP), W = ball(0, 0, 0), O = ball(1, 2, 0); W.vx = s.speed; W.wx = s.w[0]; W.wy = s.w[1]; W.wz = s.w[2];
+    { const s = strikeOf([1, 0], 0, -0.45, 12, MU_TIP), W = ball(0, 0, 0), O = ball(1, 2, 0); W.vx = s.speed; W.wx = s.w[0]; W.wy = s.w[1]; W.wz = s.w[2];
       const B = [W, O]; run(B, b => O.vx !== 0 && !b.some(x => (x.vx || x.vz || !rolling(x)) && !x.sunk)); out.draw = W.x; }
     muB = null;
     // 5. right English straight into a cushion: it comes back to the shooter's right
-    { const s = strikeOf(Math.PI / 2, 0.35, 0, 8, MU_TIP), W = ball(0, 4, 2); W.vx = s.speed * Math.cos(s.dir); W.vz = s.speed * Math.sin(s.dir); [W.wx, W.wy, W.wz] = s.w;
+    { const s = strikeOf([0, 1], 0.35, 0, 8, MU_TIP), W = ball(0, 4, 2); W.vx = s.speed * s.u[0]; W.vz = s.speed * s.u[1]; [W.wx, W.wy, W.wz] = s.w;
       const B = [W]; run(B, b => b[0].vz < 0 && b[0].z < 4); out.englishVx = W.vx; out.rightX = -1; }   // just off the rail   // aiming down the table (+z), the shooter's right is −x
     // 6. the strike: chalked inside the grip, the white stays on the cue's line; bare, it turns by sin φ = fx; a miscue turns part way
-    out.grip = strikeOf(0, 0.3, 0.2, 10, MU_TIP); out.bare = strikeOf(0, 0.5, 0, 10, 0); out.miscue = strikeOf(0, 0.7, 0, 10, MU_TIP);
+    out.grip = strikeOf([1, 0], 0.3, 0.2, 10, MU_TIP); out.bare = strikeOf([1, 0], 0.5, 0, 10, 0); out.miscue = strikeOf([1, 0], 0.7, 0, 10, MU_TIP);
     for (const k of ['grip', 'bare', 'miscue']) out[k] = { turn: out[k].turn / D, w: out[k].w, grip: out[k].grip };
     // 7. throw from a cut: a stun half-ball hit throws the struck ball a little toward the white's travel (cut less than 30°)
     { const W = ball(0, 0, 0), O = ball(1, 0.5 + 0.9 * Math.cos(30 * D), 0.9 * Math.sin(30 * D)); W.vx = 10; const B = [W, O];
@@ -767,19 +781,19 @@ function spinChecks() {
     { const W = ball(0, 0, 0), O = ball(1, 1.4, 0); W.vx = 10; W.wy = 12; const B = [W, O];
       run(B, b => b[1].vx !== 0); out.sideThrow = Math.atan2(O.vz, O.vx) / D; out.passed = O.wy; }   // shooting +x the shooter's left is −z
     // 9. massé: the cue raised 72°, struck right of the middle: the white's path bends
-    { const s = strikeOf(0, 0.35, 0, 22, MU_TIP, 72 * D), W = ball(0, -8, 0); W.vx = s.speed * Math.cos(s.dir); W.vz = s.speed * Math.sin(s.dir); [W.wx, W.wy, W.wz] = s.w;
+    { const s = strikeOf([1, 0], 0.35, 0, 22, MU_TIP, 72 * D), W = ball(0, -8, 0); W.vx = s.speed * s.u[0]; W.vz = s.speed * s.u[1]; [W.wx, W.wy, W.wz] = s.w;
       const d0 = Math.atan2(W.vz, W.vx); run([W], b => Math.hypot(b[0].vx, b[0].vz) < 0.3 * s.speed || Math.abs(b[0].z) > 4);
       out.masseBend = Math.atan2(Math.sin(Math.atan2(W.vz, W.vx) - d0), Math.cos(Math.atan2(W.vz, W.vx) - d0)) / D; }
     // 11. a rolling white meets a ball full: the struck ball leaves with a little backspin (the gear between them)
     { const W = ball(0, 0, 0), O = ball(1, 3, 0); W.vx = 10; W.wz = -10 / R; const B = [W, O]; run(B, b => b[1].vx !== 0); out.backspinPassed = O.wz; }
     // 12. jumped hard at the cushion, the white flies over it and off the table
-    { const s = strikeOf(0, 0, 0, 60, MU_TIP, 55 * D), sim = simulate([ball(0, 6, 0)], s.dir, s.speed, s.w, s.vy); out.offTable = sim.sunk.some(p => p.n === 0 && p.pocket < 0); }
+    { const s = strikeOf([1, 0], 0, 0, 60, MU_TIP, 55 * D), sim = simulate([ball(0, 6, 0)], s.u, s.speed, s.w, s.vy); out.offTable = sim.sunk.some(p => p.n === 0 && p.pocket < 0); }
     // 13. with the balls' grip, a rolling white follows a full hit by less than the textbook 2/7 (some of its roll goes into the other ball)
     { const W = ball(0, 0, 0), O = ball(1, 3, 0); W.vx = 10; W.wz = -10 / R; const B = [W, O]; let vc = null, before = 10;
       run(B, b => { if (vc == null && b[1].vx !== 0) vc = before; before = b[0].vx; return vc != null && rolling(b[0]) && b[0].vx > 0; });
       out.followGrip = W.vx / vc; }
     // 10. jump: the cue raised 50° at full power over a ball 3.2 ahead; the white clears it and lands beyond
-    { const s = strikeOf(0, 0, 0, 60, MU_TIP, 50 * D), sim = simulate([ball(0, -6, 0), ball(1, -2.8, 0)], s.dir, s.speed, s.w, s.vy);
+    { const s = strikeOf([1, 0], 0, 0, 60, MU_TIP, 50 * D), sim = simulate([ball(0, -6, 0), ball(1, -2.8, 0)], s.u, s.speed, s.w, s.vy);
       const land = sim.heights.findIndex((f, k) => k > 0 && f[0] === 0 && sim.frames[k][0] > -2.8 + 2 * R);   // down again past the ball
       out.jumpVy = s.vy; out.jumpLand = land; out.jumpPeak = Math.max(...sim.heights.map(f => f[0]));
       out.jumpCleared = land > 0 && !sim.contacts.some(c => (c.a === 0 || c.b === 0) && c.t < land / 60); }
@@ -792,10 +806,10 @@ function spinChecks() {
 function scaleTest(k, shots, opts = {}) {
     const r0 = R, g0 = G, sk = Math.sqrt(k), out = [];
     for (const sh of shots) {
-        const st = sh.st, a = simulate(sh.B.map(b => ({ ...b })), st.dir, st.speed, st.w, st.vy);
+        const st = sh.st, a = simulate(sh.B.map(b => ({ ...b })), st.u, st.speed, st.w, st.vy);
         const f0 = FRAME; setTop(r0 * k, g0); if (opts.keepTick) FRAME = f0;   // the control: the tick left in its old amount
         const B1 = sh.B.map(b => ({ ...b, x: b.x * k, z: b.z * k, r: b.r * k }));
-        const b1 = simulate(B1, st.dir, st.speed * sk, st.w.map(x => x / sk), st.vy * sk);
+        const b1 = simulate(B1, st.u, st.speed * sk, st.w.map(x => x / sk), st.vy * sk);
         setTop(r0, g0);
         let same = a.frames.length === b1.frames.length, worst = 0;
         for (let f = 0; f < Math.min(a.frames.length, b1.frames.length); f++) for (let i = 0; i < a.frames[f].length; i++) {
@@ -809,5 +823,7 @@ function scaleTest(k, shots, opts = {}) {
     }
     return out;
 }
-// the challenges' reference shots, struck: the shots the scale test and the checks play
-const refShots = () => CHALLENGES.map(c => { const B = c.B(), o = c.sol, st = strikeOf(o.a * D, ...(o.tip || [0, 0]), o.p, MU_TIP, (o.el || 0) * D); return { id: c.id, B, st }; });
+// the challenges' reference shots, struck: the shots the scale test and the checks play. A reference shot is written in
+// degrees (the writer's); turned to a pair here, once (PSV), and from there the shot holds no angle.
+const pairOfDeg = deg => [Math.cos(deg * D), Math.sin(deg * D)];
+const refShots = () => CHALLENGES.map(c => { const B = c.B(), o = c.sol, st = strikeOf(pairOfDeg(o.a), ...(o.tip || [0, 0]), o.p, MU_TIP, o.el ? pairOfDeg(o.el) : 0); return { id: c.id, B, st }; });
