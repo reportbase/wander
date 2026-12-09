@@ -778,6 +778,14 @@ held whole: every vertex a position in one frame, every pivot known at once, the
 positions are the chain completed and plotted, a synthesis of reads (R1428). The circle needs neither: one length
 turned, nothing ahead to find (R1427).
 
+**Irregular shapes are the read–write split's worked example** (Tom, R1610, R1611). The two halves come apart exactly
+here. The read gives the stage: from each pivot the median sits at that pivot's corner whatever the figure, and every
+star-shaped outline reads alike (R1331), so a read alone finds no shape. The write gives the shape: a moved pivot, its
+move the only scale, tells outlines apart, and the chain of moves is the outline (R1458). Neither stands alone: a read
+with no write finds no shape, and no write goes without a read (R1128). The shape is in how the sweeps are organized,
+never in one sweep (R1520), and only the DHV, holding the chain whole in one frame, has a mean of it (R1428). This is
+what the framing makes simple to state, checked exactly (PTB), not evidence from nature (R918).
+
 **The room, without a ruler.** Stand in a corner of a room, look at each thing, and note where it is: so far round, so
 far up. You have every thing's direction and nothing's distance; a room twice as large, seen from the same corner, gives
 the same notes. That is a read. Take one stride along the wall and look again. Each thing's two directions cross, and
