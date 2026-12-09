@@ -117,3 +117,23 @@ as R1617.
 
 **Note (not tested).** Tangent addition (a + b)/(1 − ab) composes turns and velocity addition (a + b)/(1 + ab) composes
 boosts: the 1 stands beside the product in both, its sign the one difference.
+
+### Part D: one weight in every chart, π paid once (plan, written 9 December 2026 before part D was run)
+
+Tom: "Yes, also lead with this idea in the read write paper.   The paper should endeavor to show how v and h are the
+foundation of both the shv and the dhv.  They just arrange the pieces differently." (R1619). Predictions, before any
+reduction:
+
+- **D1, the chain rule carries the one weight between charts.** From ds/(1 + s²): on the chord (h = 1/(1 + s)) the
+  weight is dh/(h² + v²); on the arc by half-slope (s = 2t/(1 − t²)) it is 2dt/(1 + t²); on the angle (s = tan θ, the
+  DHV's chart, V = H declared) it is dθ, flat. The first three densities are rational in their coordinates; the angle's
+  density is constant and its coordinate, θ = arctan s, is the one transcendental.
+- **D2, one total.** Horizontal to vertical, each chart totals π/2 (s from 0 to ∞, h from 1 to 0, t from 0 to 1, θ from 0
+  to π/2): the integral is the chart-free quantity, declared with the vertical.
+- **D3, Madhava–Leibniz.** The near field's total, s from 0 to 1, is π/4; the heat expanded, 1 − s² + s⁴ − …, gives
+  partial sums 1, 2/3, 13/15, … that alternate about π/4, each a rational.
+- **D4, Archimedes.** The quarter arc's length, ∫√(dh² + dv²) on h² + v² = 1 in the half-slope chart, is the weight
+  itself, 2dt/(1 + t²): the arc's length and the turn's weight are one integral.
+- **D5, Machin in integers.** Tangent addition, (a + b)/(1 − ab), in exact fractions: 1/5 added to itself four times,
+  then 1/239 taken away, is exactly 1, the corner, with no π, angle or transcendental.
+- Kill **KD**: any of D1–D5 fails in exact arithmetic.
