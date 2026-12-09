@@ -1799,6 +1799,17 @@ square root. In three dimensions whether two balls touch is still one sum on the
   face elsewhere, and unmoved when the world is scaled. One standpoint cannot read its own reach: from one pivot every
   direction reads alike whatever the distance along it, so the face, a perturbation of the round, is read only from a
   new standpoint (a look kept, a write) with a new thumb, or by ranging (*Reads and Writes* §9, R1331).
+- **A flock held as pairs.** The Vicsek model (Vicsek et al. 1995): each of N points moves at one speed and takes the
+  average heading of those within r, itself included, plus a uniform turn of at most η/2 either way. The paper averages
+  through angles, atan2 of the summed sines and cosines; that sum is the neighbours' pairs added, so each heading is held
+  as a pair, the sum divided once by its length, and the noise a turn (p, q) composed by tangent addition, (cp − sq,
+  cq + sp), drawn uniform in its sector by rejection against the bound pair (cos η/2, sin η/2), the writer's (η is given
+  as an angle), one cos and one sin a run. Uniform in the angle is the paper's declared law, kept; it is not the stage's.
+  The two routes agree to 3 × 10⁻¹⁶ in one step and in v_a against η (ρ = 0.4, N = 400 and 4000) and against ρ (L = 20,
+  η = 2) within the seeds' scatter, the pairs with no trigonometric call in 3.65 × 10⁹ particle-steps. Neither route,
+  through a straightest-line fit, gives the paper's exponents (β 0.16 to 0.20 against 0.45 ± 0.07; δ 0.07 to 0.09 against
+  0.35 ± 0.06); the published fit's choices are not in its text, and whether the transition is continuous is contested
+  at larger sizes (Grégoire and Chaté 2004). A reproduction of the model, not of its exponents (VSK). [simulation]
 
 ## 11. Where the sort failed
 
@@ -2250,6 +2261,8 @@ Gisin, N. (1991). Bell's inequality holds for all non-product states. *Physics L
 Greenberger, D. M. and Yasin, A. (1988). Simultaneous wave and particle knowledge in a neutron interferometer. *Physics
 Letters A* 128, 391–394.
 
+Grégoire, G. and Chaté, H. (2004). Onset of collective and cohesive motion. *Physical Review Letters* 92, 025702.
+
 Haff, P. K. (1983). Grain flow as a fluid-mechanical phenomenon. *Journal of Fluid Mechanics* 134, 401.
 
 Hagley, E. W. and Pipkin, F. M. (1994). Separated oscillatory field measurement of hydrogen 2S₁/₂–2P₃/₂ fine structure
@@ -2374,6 +2387,9 @@ Tully, R. B. et al. (2023). Cosmicflows-4. *Astrophysical Journal* 944, 94.
 
 Van Oosterom, A. and Strackee, J. (1983). The solid angle of a plane triangle. *IEEE Transactions on Biomedical
 Engineering* BME-30, 125–126.
+
+Vicsek, T., Czirók, A., Ben-Jacob, E., Cohen, I. and Shochet, O. (1995). Novel type of phase transition in a system of
+self-driven particles. *Physical Review Letters* 75, 1226.
 
 Volz, U., Majerus, M., Liebel, H., Schmitt, A. and Schmoranzer, H. (1996). Precision lifetime measurements on NaI
 3p ²P₁/₂ and 3p ²P₃/₂ by beam-gas-laser spectroscopy. *Physical Review Letters* 76, 2862.

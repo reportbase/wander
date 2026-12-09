@@ -1,0 +1,11 @@
+V2  the noise turn as a pair, read back as an angle here only
+  eta 0.1000  KS p 0.531  max|angle|/a 0.999999  acceptance 0.5003 (predicted 0.5002, off 0.02%)  |pair|-1 max 3.3e-16
+  eta 1.0000  KS p 0.411  max|angle|/a 1.000000  acceptance 0.5215 (predicted 0.5215, off 0.01%)  |pair|-1 max 3.3e-16
+  eta 2.9000  KS p 0.044  max|angle|/a 1.000000  acceptance 0.7305 (predicted 0.7303, off 0.03%)  |pair|-1 max 3.3e-16
+  eta 6.2832  KS p 0.014  max|angle|/a 0.999997  acceptance 0.7856 (predicted 0.7854, off 0.03%)  |pair|-1 max 3.3e-16
+  (acceptance: the share of 10^7 points in the box kept by the same test. The first version of this script
+   divided 10^6 by every point drawn, the batches' overshoot included, and printed 0.4545 = 1/2.2 at every eta;
+   that measured the batching, not the sampler, and is kept in checks-first-run.txt)
+  beyond V2: 80 further KS tests (4 eta x 20 seeds, 10^5 draws): 2 with p < 0.05, 0 with p < 0.01 (null: 4 and 0.8)
+V3  one step at eta = 0, N = 400, L = 10, same positions and headings
+  heading pairs: max |diff| 3.33e-16   positions: max |diff| 0.00e+00
