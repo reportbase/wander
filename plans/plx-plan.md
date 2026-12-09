@@ -135,3 +135,96 @@ and Luri et al. (2018), nothing new. The seam (R1606): the read's median needs n
 f; a per-star distance with a mean needs a declared prior, and there the prior, not the parallax, sets the answer, sooner
 than predicted. The DHV's own standard route (average the parallaxes, invert once) stays on the read's side and also
 finds it (0.4198).
+
+### Run 2: plan (9 December 2026, written before any Gaia value for 47 Tucanae was read)
+
+Tom: "Yes", to a second cluster. Run 1 left three things open: the faint bins' medians sat high, P6b's threshold was
+killed, and one cluster is one case. Run 2 is the same test on 47 Tucanae (NGC 104), a cluster about twice as far, so
+more of its stars lie at f ≥ 1, where the claim is hardest. Run 1's predictions and kill stand. What follows is new and is
+not edited after the run. Looked at before this was written: Thompson et al.'s abstract (for the reference distance),
+Baumgardt's online cluster table (for the centre and the proper motion only), and run 1's own data, binned by magnitude,
+for P7's number (`runs/plx/faint1.py`, `faint1.txt`).
+
+**Reference.** Thompson et al. (2020, MNRAS 492, 4254; arXiv:2001.01481), "The Cluster AgeS Experiment (CASE). VIII":
+47 Tuc's distance from two detached eclipsing binaries (E32 and V69) is 4.55 ± 0.03 kpc from the components' distance
+moduli, and 4.50 ± 0.07 kpc from a colour–surface-brightness calibration. Neither uses Gaia. Their erratum (MNRAS 494, 846)
+gives the modulus as 13.288, which is 4.54 kpc. Here ϖ_ref = 1/4.55 = **0.2198 mas** and σ_ref = **0.0035 mas**: the
+statistical 0.0014 and the two methods' spread (0.0024) in quadrature.
+
+**Data.** Gaia DR3 joined to Bailer-Jones et al.'s distances, the same columns and query as run 1. The centre is
+(6.023792°, −72.081306°) and the proper motion (5.253, −2.557) mas/yr (Vasiliev and Baumgardt 2021, from Baumgardt's
+table). The cone is 1.25°, with a proper-motion window of 3 mas/yr. The Small Magellanic Cloud lies about 2.5° away, its
+stars near ϖ ≈ 0.016 and pm (0.7, −1.2): faint ones can enter the window, so the field control counts more here.
+
+**Selection, fixed now, never on parallax:**
+- quality: as in run 1;
+- members: 5′ ≤ r ≤ 20′ (47 Tuc's centre is denser than NGC 6397's, so the inner cut is wider);
+- control: 60′ ≤ r ≤ 75′, outside the tidal radius (about 42′, Harris 2010);
+- zero point: as in run 1;
+- bins in f = σ_ϖ/0.2198: as in run 1; a bin with fewer than 200 members is reported and not judged.
+
+**Predictions.** P1–P5 and P6a as run 1 wrote them, with 0.2198 and 0.0035 in place of 0.418 and 0.022. In P2 the bands
+"roughly 10–16%" and "roughly 25–35%" are descriptions, not limits, as before. Then:
+
+- **P6b′. The prior's pull, its threshold read from run 1's curve.** Run 1's curve: +0.7% (f < 0.1), +6.6% (0.1–0.2),
+  +32% (0.2–0.5), +93% (f ≥ 1). The median of Bailer-Jones et al.'s r_med_geo over a bin is within 5% of 4.55 kpc in
+  [0, 0.1); more than 5% off (either way) in every judged bin with f ≥ 0.2; and more than 15% off in every judged bin
+  with f ≥ 1. **Killed if** any fails. A risk named now: the size of the pull depends on how far the prior's own length,
+  in this direction (b = −44.9°), sits from 4.55 kpc. If they are close, the pull is small, and a kill would show the
+  prior's placement here, not that the prior was not leant on.
+- **P7. Run 1's faint offset is Gaia's, not the cluster's.** In run 1, the members' median parallax at 19.5 ≤ G < 21 sat
+  **+0.0376 ± 0.0103 mas** above the median at G < 19 (`faint1.txt`). If this comes from Gaia (the zero point's
+  magnitude term, or the six-parameter solutions that dominate there), it repeats in another field at the same magnitudes.
+  Prediction: in 47 Tuc, the same difference, Δ₂ (median at 19.5 ≤ G < 21 minus the median at G < 19, members, corrected
+  ϖ), is positive and within 3·√(se₁² + se₂²) of +0.0376. **Killed if** Δ₂ ≤ 0 or it misses. Judged only if the
+  control's scaled count at 19.5 ≤ G < 21 is under 3% of the members there: field stars at ϖ near zero would pull Δ₂
+  down. Otherwise it is reported and not judged.
+
+If P7 holds, P5's faint bins may miss their 3 se + 0.015: the offset is about that size. Then the kill is recorded as
+P5's, and P7 names its cause. Neither is retuned.
+
+### Run 2 (9 December 2026, `runs/plx/plx2.py`, output `plx2.txt`)
+
+Data: `runs/plx/query2.adql` on the Gaia archive's TAP service. The archive returns at most 50,000 rows a query (the
+first try stopped at exactly that), so the query was fetched in eight parts by `MOD(g.random_index, 8)`. Some downloads
+were cut short and were fetched again; three parts fetched twice agreed row for row. The merged file, sorted by
+source_id: 114,760 rows, no duplicates, sha256 `0d524160df74a024fc36dd3eec2195f713bc86ea1950df760b94da2328140ca8`; not
+committed. `gaiadr3-zeropoint` 0.1.0 gave the zero point for 107,653 stars (median −0.0228 mas), the global −0.017 the
+rest. Members 58,529; control 523, scaled by area 0.1852. The field, the Small Magellanic Cloud included, is under 0.4% of
+every bin and 0.26% at 19.5 ≤ G < 21, so P7 is judged.
+
+| | prediction | result | |
+|---|---|---|---|
+| P1 | k in [1.0, 1.4], share of \|z\| > 3k ≤ 1.5%, every bin | k 1.064–1.160; 0.36–1.13% | not killed |
+| P2 | share ϖ ≤ 0 is the Gaussian's | 0, 0, 1.25 (1.22), 12.20 (11.34), 27.86 (26.25), 39.19 (37.61)% | not killed |
+| P3 | tail index of \|1/ϖ\| in [0.75, 1.25] for f ≥ 1; none ≤ 0 and max < 2 × median for f < 0.1 | 1.001 and 0.980; none, 1.39 | not killed |
+| P4 | IQR ratio 64/4: mean of 1/ϖ > 0.5, median of ϖ < 0.45 for f ≥ 1; mean < 0.45 for f < 0.1 | 1.104, 0.303; 1.012, 0.272; 0.296 | not killed |
+| P5 | the median within 2σ of 0.2198; each bin's within 3 se + 0.015 | 0.2189 (bound ±0.023); bins +0.0115 to −0.0386 | not killed |
+| P6a | dropping ϖ ≤ 0 and averaging 1/ϖ overshoots by > 30% for f ≥ 0.5 | +283%, +145%, +70% | not killed |
+| P6b′ | r_med_geo within 5% for f < 0.1; > 5% off for f ≥ 0.2; > 15% off for f ≥ 1 | −4.8%; −9.0%, −22.4%; −38.7%, −55.0% | not killed |
+| P7 | Δ₂ > 0 and within 3σ of run 1's +0.0376 | **−0.0299 ± 0.0044** | **killed** |
+
+The median of all 58,529 parallaxes, negatives kept, is 0.2189 mas (se 0.0011), 0.0009 from the eclipsing binaries'
+0.2198; 1/median(ϖ) and the median of 1/ϖ on the line closed through ∞ agree to every printed digit (4.568560595766 kpc).
+The inverse-variance mean (Luri et al.'s route, not judged) is 0.2265, pulled by the bright stars. Every claim of run 1
+holds on a cluster twice as far, with 43,362 members at f ≥ 0.5. The reciprocal's tail has index 1 (1.00, 0.98); the mean
+of 1/ϖ in groups of 64 is no steadier than in groups of 4 (1.10, 1.01); the median's ratio is 0.30 and 0.27. The prior's
+pull here runs the other way from run 1: toward a shorter distance, 2.0 kpc at f ≥ 2, the prior's length in this
+direction being shorter than 4.55 kpc. Its threshold, read from run 1's curve, held: under 5% for f < 0.1, past it from
+f ≥ 0.2, past 15% from f ≥ 1.
+
+P7 is killed, and by sign, not by size. In 47 Tuc the faint members' median sits 0.030 mas **below** the bright ones'
+(G 19.5–20: −0.027; 20–20.5: −0.023; 20.5–21: −0.090 ± 0.021). In NGC 6397 it sat 0.038 above. Run 1's offset was
+therefore not a field-independent magnitude term of Gaia's zero point. What remains is a faint-star systematic of a few
+hundredths of a mas whose sign changes with the field, the same size as the small-scale systematics Vasiliev and Baumgardt
+(2021) and Lindegren et al. (2021) describe. Crowding, background, or the zero point's colour and position terms could
+each give it; this run does not tell them apart, and nothing is chased here. In both clusters it moves the bins' medians
+by up to 0.04 mas from bright to faint. P5's tolerance (3 se + 0.015) held in both, the faintest bin here by 0.002 mas.
+So "the median holds at every f" is measured to about 0.04 mas at f ≥ 2, not better. The median of all members lands
+within 0.005 mas of the independent reference in both clusters, partly because the bright and faint offsets pull against
+each other.
+
+**Reading.** Run 2 reproduces run 1 on a second cluster with an independent distance: §7.2's exact statement holds again,
+nothing new (R1598). The seam is as in run 1, with one thing added: where the parallax is weak, a declared prior sets the
+answer *in the prior's direction*, shorter here and longer there. The read's median, needing no declaration, leans neither
+way beyond Gaia's own few-hundredths systematic.

@@ -510,6 +510,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   error model before data; `query.adql`, the Gaia TAP query, data not committed, sha256 in the plan; `plx.py` → `plx.txt`).
   The reciprocal's missing mean on Gaia DR3 parallaxes of NGC 6397: P1–P5, P6a not killed, P6b killed (the prior's pull
   starts by f 0.1–0.2). Needs `pip install gaiadr3-zeropoint`. Physics paper §7.2 and a §12.4 row; SPN after VGT run 4.
+  PLX run 2 (9 Dec 2026, Tom: "Yes"): 47 Tucanae against Thompson et al.'s eclipsing-binary distance (`query2.adql`, fetched
+  in eight parts by `MOD(random_index, 8)` because the archive returns at most 50,000 rows a query; `plx2.py` → `plx2.txt`;
+  `faint1.py` → `faint1.txt` binned run 1 by G for P7's number before the run). P1–P6a and P6b′ are not killed; P7 is killed
+  by sign: the faint offset is field-dependent, −0.030 here against +0.038.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is

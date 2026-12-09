@@ -1,0 +1,9 @@
+median G<19 0.4202 11614
+G[12,17) N 2517 6p-share 0.03 median 0.4184 off -0.0018 se 0.0016
+G[17,18) N 3683 6p-share 0.12 median 0.4217 off +0.0016 se 0.0025
+G[18,19) N 5408 6p-share 0.30 median 0.4227 off +0.0026 se 0.0037
+G[19,19.5) N 2833 6p-share 0.61 median 0.4233 off +0.0032 se 0.0083
+G[19.5,20) N 2836 6p-share 0.85 median 0.4440 off +0.0239 se 0.0116
+G[20,20.5) N 2682 6p-share 0.94 median 0.4781 off +0.0579 se 0.0188
+G[20.5,21) N 1014 6p-share 0.98 median 0.4570 off +0.0369 se 0.0482
+G[19.5,21) N 6532 off +0.0376 se 0.0103
