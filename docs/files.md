@@ -490,6 +490,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1606 (9 Dec 2026, Tom: "Just the tide has turned, we seem to now be looking for difference, not similarities", then "Yes,
   R1607 (9 Dec 2026, Tom: "The universe is its own memory, perhaps discreteness write become the memory and can be totaled if
   R1608 (9 Dec 2026, Tom: "Perhaps this is an organizing feature, as V becomes larger it's countability decreases.", then
+  R1612 (9 Dec 2026, Tom: "So the paper started out asking the question of where shv and dhv overlap, but now turns to the
+  more interesting question about where they don't.", then "Yes, proceed"): the physics paper's finding is where the
+  vantages part; the abstract and opening note say so, and §12.4 became §13 "Where the vantages part", seams sorted by
+  kind (N needs, Q questions, # number; # empty). Earlier notes' "§12.4" mean §13 now. SPN after R1611; CLAUDE.md's thesis line.
   PLX (9 Dec 2026, Tom: "Yes, proceed"): `plans/plx-plan.md`, `runs/plx/` (`presim.py`/`presim.txt` set two bands from the
   error model before data; `query.adql`, the Gaia TAP query, data not committed, sha256 in the plan; `plx.py` → `plx.txt`).
   The reciprocal's missing mean on Gaia DR3 parallaxes of NGC 6397: P1–P5, P6a not killed, P6b killed (the prior's pull

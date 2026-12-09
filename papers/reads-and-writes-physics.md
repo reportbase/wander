@@ -8,6 +8,11 @@
 [classical] marks say so case by case, and "no new physics" is not repeated in the body. The one new physical claim in
 the corpus, Ω_m = 1/π (§12.2), is a registered prediction whose derivation is not accepted. What is ours is the sorting.*
 
+*Since R1612 (9 December 2026; Tom: "So the paper started out asking the question of where shv and dhv overlap, but now
+turns to the more interesting question about where they don't.", then "Yes, proceed"): the reproductions are the baseline,
+and the finding is where the two vantages part, by what each needs (R1606). §13 collects it; every seam found so far is
+a difference in what is needed, or two different questions, never a different number for the same question.*
+
 *Since R1530: Reads and Writes' classical physics moved here and folded into its sections (R1531, R1532: light §6.1 and
 §6.5, gravity §6.4, cases in data §4.4, §4.5, §5.2, §8.6); a Regge hinge in half-slopes, two and three dimensions
 (§5.4; R1533, R1534); the Bell correlation's shape on hand-turned scans (§8.4; R1535); the read as the
@@ -111,6 +116,15 @@ stage is exact on a line. On a plane the stage is a pair, an even spread counted
 face (Born's weight squared), and each play has both; an even spread of states falls on the first with real amplitudes
 and on the second with complex ones, the phase doing what a face does. Each case is checked on published data or in
 exact arithmetic, with its prediction written before its run, and the cases where the sort failed are kept.
+
+The reproductions are the baseline, not the finding. With the numbers got again, the paper asks where the two vantages
+part: the single hemispherical vantage (the read, one standpoint, slopes, the median) and the dual one (the shape held
+whole, V declared equal to H, the mean). They part by what each needs: a total, π, a V, a record. A read's operations
+close without π; a shot and a flock run with no trigonometric call; a cluster's distance from noisy parallaxes is found
+by the median with no declaration, where a per-star distance with a mean needs a declared prior and, where the parallax
+is weak, follows it. In every seam found so far the numbers agree where both answer the same question; where they differ
+the two are answering different questions (a median against a mean, a present step against a carried average). §13
+collects the seams; none says which vantage is right.
 
 Nothing here is new physics. Reading and writing describe the observer, not the world. What is offered is where each
 part of a known result lives: which parts a standpoint has, which parts need an amount carried in, and what crosses
@@ -290,7 +304,8 @@ reported as failed, and a fix is a new prediction with its own run.
 §2 gives the geometry in brief. §3 is the dictionary: quantity by quantity, read or written, and the bridge. Then the
 cases: motion and time (§4), the moving sky, two boosts joined and a black hole (§5), light and the inverse square, and gravity on the same stage (§6), distance and
 parallax (§7), waves and the qubit (§8), two detectors read together (§9), and many bodies (§10). §11 reports where the
-sort failed and what each failure taught. §12 says what the sort changes and what is open, and §12.3 reads four reproductions on measured data together.
+sort failed and what each failure taught. §12 says what the sort changes and what is open, and §12.3 reads four reproductions on measured data together. §13,
+where the vantages part, is the paper's finding: the seams between the two vantages, sorted by kind.
 
 ## 2. The geometry, in brief
 
@@ -1433,7 +1448,7 @@ every parallax, negatives kept, is 0.4232 mas, 0.005 from Brown et al.'s HST par
 bin's median stays at the cluster's; dropping the non-positive parallaxes and inverting overshoots by 55–270%. Per-star
 distances with a Galactic prior (Bailer-Jones et al. 2021) sit at the prior's 4.6 kpc where f ≥ 1, and are already 6.6%
 off at f 0.1–0.2 (a kill of the 5% predicted). A reproduction of Lutz and Kelker, Bailer-Jones (2015) and Luri et al.
-(2018); the seam is §12.4's last row. [data]
+(2018); the seam is in §13. [data]
 
 A standard candle gives distance as a bounce gives size (§4.1): an amount carried in (the luminosity L, as the pull g)
 lets a count (of light, as of ticks) give a length, d = √(L/4πF). The 4π is the source's whole sphere, the dual
@@ -2100,28 +2115,75 @@ coincidence of mean and median does not carry over: the hemisphere's mean polar 
 1.557 misses the median √3 by 10%; its mean cosine, ½, meets it. The median's spread on the sphere is algebraic, 4/√3,
 where the line's carried π. [exact and float: SHS]
 
-### 12.4 Where the vantages part [exact, data, simulation]
+## 13. Where the vantages part [exact, data, simulation]
 
-With the numbers reproduced, the work maps where the two vantages part (R1606): by what each needs, never by which is
-right (R918, R1104). A row is a seam found by a run, the same question answered in both or a different question each.
+The paper began by asking where the single hemispherical vantage (SHV) and the dual one (DHV) overlap: known results got
+again by the read's math, from one standpoint, slopes and the even turn, with no V (R1598; §12.3). With the numbers
+reproduced, the more telling question is where they part (R1606, R1612). The answer is mapped by what each needs (a total,
+π, a V, a record), never by which is right (R918, R1104): each does its own part.
 
-| Question | The read (SHV) | The carried view (DHV) | Where found |
-| --- | --- | --- | --- |
-| A direction's middle on the line | the median, slope 1, fixed by the exchange s ↔ 1/s; no total | the mean angle π/4, a sum normalized; needs π | SHX |
-| The middle on the sphere | the median cap slope √3, algebraic; the mean cosine ½ meets it | the mean polar angle 1 radian, slope tan 1 = 1.557, 10% off | SHS |
-| A share of the sweep or the hemisphere | its heat and the identities (s × 1/s = 1), whatever the total | the share as a number, E/(2π) or of π/2; needs the total declared | SHX, SHS, R1592, R1603 |
-| A turn | tangent addition on a held pair or quaternion; exact on integer turns | an angle added; a transcendental call a turn | SHX, SHS |
-| A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | PSV |
-| A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | VSK |
-| A flock's order | | v_a averaged over thousands of steps, a carried quantity; its exponent needs a fitted far end | VSK, R1605 |
-| A rate against a total | a gradient, exactly | a potential, from the far end, needing the vertical | R1597 |
-| How much of a size V is counted | addresses about 1 + ln(V/H): every unit to the corner, then levels in ratios; per unit falling as 1/s | a counted total of writes (R1607); the holographic bound's count goes as area, ordinary matter's as volume; which law, open | R1608 |
-| An estimate when most of V lies far out | the median, at the corner whatever V (the exchange); the far field held at once in ratios | the mean, governed by the tails; with no finite first moment it never settles | R1609, R1461 |
-| One cluster's distance from noisy parallaxes | the median parallax, negatives kept as slopes past the vertical; the same at every f, no declaration | a per-star distance with a mean needs a declared prior; where the parallax is weak the prior sets it (4.6 kpc against 2.4); dropping ϖ ≤ 0 and averaging overshoots | PLX |
+### 13.1 Three kinds of seam
 
-In every row so far the numbers agree where both answer the same question; they differ only where the two answer different
-questions (a median against a mean, a present step against a carried average). A difference in a number for the same
-question would be new only under R1598's test, and none has been found.
+A seam is a question on which the two vantages, set side by side, do not do the same thing. It is one of three kinds.
+- **Needs (N).** The same number, reached by another structure: one route needs a declaration, a transcendental call or
+  a carried record that the other does not. Every reproduction that closes without π is of this kind.
+- **Questions (Q).** Each vantage answers a question of its own, and the numbers differ because the questions do: a
+  median against a mean, a present step against a carried average, a rate against a total. The difference is real and
+  instructive, and it is not a disagreement.
+- **Number (#).** The same question, a different number. This would be a new result, and counts as one only under R1598's
+  test: the SHV prediction written first and the DHV literature searched and found not to state it. None has been found;
+  four candidates were searched and found stated (R1598).
+
+### 13.2 The seams found
+
+| Question | The read (SHV) | The carried view (DHV) | Kind | Where found |
+| --- | --- | --- | --- | --- |
+| A direction's middle on the line | the median, slope 1, fixed by the exchange s ↔ 1/s; no total | the mean angle π/4, a sum normalized; needs π; its slope is 1 | Q, meeting | SHX |
+| The middle on the sphere | the median cap slope √3, algebraic; the mean cosine ½ meets it | the mean polar angle 1 radian, slope tan 1 = 1.557, 10% off | Q | SHS |
+| A share of the sweep or the hemisphere | its heat and the identities (s × 1/s = 1), whatever the total | the share as a number, E/(2π) or of π/2; needs the total declared | N | SHX, SHS, R1592, R1603 |
+| A turn | tangent addition on a held pair or quaternion; exact on integer turns | an angle added; a transcendental call a turn | N | SHX, SHS |
+| A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
+| A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | N | VSK |
+| A flock's order | none: the read has the present step, not its history | v_a averaged over thousands of steps, a carried quantity; its exponent needs a fitted far end | Q | VSK, R1605 |
+| A rate against a total | a gradient, exactly | a potential, from the far end, needing the vertical | Q | R1597 |
+| How much of a size V is counted | addresses about 1 + ln(V/H): every unit to the corner, then levels in ratios; per unit falling as 1/s | a counted total of writes (R1607); the holographic bound's count goes as area, ordinary matter's as volume; which law, open | Q, open | R1608 |
+| An estimate when most of V lies far out | the median, at the corner whatever V (the exchange); the far field held at once in ratios | the mean, governed by the tails; with no finite first moment it never settles | Q | R1609, R1461 |
+| One cluster's distance from noisy parallaxes | the median parallax, negatives kept as slopes past the vertical; the same at every f, no declaration | the standard route (average the parallaxes, invert once) meets it; a per-star distance with a mean needs a declared prior, and where the parallax is weak the prior sets it (4.6 kpc against 2.4); dropping ϖ ≤ 0 and averaging overshoots | N for the cluster, Q per star | PLX |
+
+### 13.3 What each seam rests on
+
+*Closing without π* (SHX, SHS; §12.3's last paragraphs). On the line and the sphere every operation of a read closes in
+rational or algebraic numbers; π enters only when a share is stated as a number of the whole, which needs the total
+declared (R1603). The DHV's angle and its mean need π from the start. Kind N for the operations, Q for the middles. [exact]
+
+*Engines with no trigonometric call* (PSV, VSK). A shot held as a pair from strike to rest, and a flock's step summed
+from its neighbours' pairs with the noise drawn as a pair, make no trigonometric call and agree with the angle routes to
+rounding (VSK's one step to 3.3·10⁻¹⁶; its order parameter within the seeds' scatter once sixteen seeds were run, V4b, after V4 at fewer was killed by its letter). What differs is what the routes
+need, not what they give. [simulation]
+
+*The present and the carried* (VSK, R1597, R1605, R1609). A flock's order, a potential and a mean are carried
+quantities: each needs a record or a far end, which a read, present-tense, does not hold. The read has the step, the
+gradient and the median exactly; the DHV's numbers here answer other questions. VSK's exponents, fitted to a carried
+far end, were killed on both routes alike: the failure was the fit's, not the vantage's. [simulation, exact]
+
+*Totals declared or counted* (R1607, R1608). A total is had by declaring it (V = H, with π) or by counting finitely many
+writes; an open sweep has neither. How many addresses a read gives a size V grows as its logarithm; which law a counted
+total follows (the holographic bound's area, ordinary matter's volume) is open and is not claimed to match. [reading]
+
+*Measured: one distance from noisy parallaxes* (PLX, §7.2). On Gaia's parallaxes of NGC 6397 the median, negatives kept,
+finds the cluster at every error level and meets an HST parallax measured without Gaia; the mean of the reciprocal never
+settles. A per-star distance with a mean needs a declared prior, and where the parallax is weak the prior sets the answer.
+The DHV's standard route for a cluster stays with the parallax and meets the median: kind N for the cluster, Q for the
+per-star distance. [data]
+
+### 13.4 What the seams do not show
+
+In every seam so far the numbers agree where both answer the same question, and differ only where the two answer
+different questions. No row says one vantage is more correct, and none is a new result: each kind-N row is a
+reproduction (R1598), each kind-Q row a difference in the question, and kind # is empty. What the seams do show is the
+structure: what a standpoint has without any declaration, and where a declaration (V, π, a prior, a record) is what a
+number rests on. Where the next seam might be of kind #, a prediction is written first and the literature searched
+before it is called new.
 
 ## Code and data
 
