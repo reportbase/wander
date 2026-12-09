@@ -4005,6 +4005,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   essays are kept off the site), and under it the pages the essay names as demos (the draw explainers for essays 3 and
   10). Linked from `demos.html`'s lede. Add a card when an essay is added. Both pages' "try" links are inline blocks, so
   a row of them wraps on a phone (it ran 1,400 px wide).
+  Essay 40 (9 Dec 2026, Tom: "Write a essay paper that consolidates the best ideas from the physics paper that help our
+  thesis"): `papers/essays/40-the-same-numbers-by-another-road.md`, opening on a road sign that says 12%, not 6.8°. It
+  gathers what the physics paper shows for R1598: the π-free road (RCP, SHX, SHS, PIT), the reproductions on measured data
+  (FWD, ISO, VGT, GRH, PLX, RUT; PSV and VSK with no trigonometric call), one stage and three plays (R1560, R1573), the
+  seams by kind (R1606, R1612; kind # empty), and what has not been shown (DIF, DRV, the precision mostly killed, RUT's
+  road already in print). Its README row, its `essays.html` card, and the smoke count raised to 40 (not run).
 - `explainers.html`: **the explainers' page**, beside `essays.html` (29 Oct 2026, Tom: "Create an accompying index page
   for explainers"), the same style: a card an explainer (draw's scrolling explainers, `gallery/explained.html?x=…` in
   reportbase/draw: reading and writing for essay 1, one length turned for essay 2, addresses for essay 3, near and far
