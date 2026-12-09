@@ -1142,6 +1142,15 @@ from shares. So R793's split (a read in slopes, the DHV in angles) is also a bui
 shows, in angles it must be dug out. That is a clear difference; whether it matters is a preference, as Ω against π is (R918).
 **A reading**, resting on PEX; not ruled.
 
+**The engine is SHV in code** (R1604). Its physics already held no angle: contact read at h + v = 1, the cushion and the
+cloth in shares, squirt a slope (ENG, PEX). Its shots did. The strike took the aim and the cue's rise as angles, turned
+them to vectors, did its physics on vectors, then turned the result back to an angle, which the simulation turned back
+to a vector: thirteen trigonometric calls a shot, none of them doing physics. Since PSV the aim and the white's leaving
+direction are held as pairs, divided once, and a shot given so calls none; an angle is kept only where a writer writes
+one (a challenge's degrees, the player's aim, the cut and the turn as readouts, worked out only when read). The 15
+reference shots solve as before on both integrators, the scale test stays bit for bit, and the shots moved by a few units
+in the last place (the break by 7 × 10⁻¹¹ of a table). (PSV, `plans/psv-plan.md`.)
+
 Two further objections to the angle form, Tom's, are not preference. The first and stronger, in Tom's words (R1459):
 "arctan conflates the sweep to make it look like an index." It takes the sweep from home to a direction, the ordered fan
 with everything between, and hands back one number, so the sweep looks like a slot gone to. That is what the arctangent
@@ -1171,7 +1180,7 @@ connects one sweep to the next, counted from where the last ended, its slope com
 arctangent measures every direction as a total from one fixed home, so it runs the two together, and the connecting turns
 disappear into one number (Claude's reading of how the two points meet). The second objection: an angle's sine or arctangent is had only as a limit, a series or an iteration
 cut off at a chosen precision, π inside it, where a slope or a share is had in a fixed number of steps (finite arithmetic
-and, at most, a root; WOS, ARC); the pool engine ran its whole game with no trigonometric call (ENG, PEX). In Tom's words
+and, at most, a root; WOS, ARC); the pool engine plays a shot from the strike to rest with no trigonometric call once its aim is given as a direction pair (ENG, PEX, PSV). In Tom's words
 the universe has no CPU, kept as his reading, since this paper says how a description is written, not what the world
 does; the integral argument does not rest on it. **A reading**; not ruled beyond Tom's "the fan".
 
@@ -2109,6 +2118,7 @@ The mountain walk's two corners and paces: `plans/breath-note.md` §5. The strid
 ## References
 
 - The pool engine audited (§1, "The engine, audited"): `plans/eng-plan.md`, `runs/eng/eng.mjs`, `runs/eng/eng2.mjs`.
+- The pool engine as SHV in code (shots held as pairs): `plans/psv-plan.md`, `runs/psv/`.
 - The engine on slopes and the bridge across its aims (§1): `plans/peb-plan.md`, `runs/peb/` (the event-driven copy `play-trick-event.html`).
 - A cannonball under drag (§1, "A flight, many writes"): `plans/cnb-plan.md`, `runs/cnb/cnb.py`, `runs/cnb/cnb2.py`.
 - Abbott, R. et al. (LIGO, Virgo and KAGRA Collaborations) (2023). Open data from the third observing run of LIGO, Virgo,

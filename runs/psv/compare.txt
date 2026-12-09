@@ -1,0 +1,35 @@
+shot        integrator  max |final moved|/LX   cut equal  |slope - tan(cut)|
+half        events        0.00e+0   true       0.0e+0
+bank        events       1.05e-16   false      1.4e-17
+kick        events        0.00e+0   true       1.1e-16
+jump        events        0.00e+0   true       0.0e+0
+masse       events       2.22e-16   false      1.1e-16
+thin        events       8.88e-16   false      1.4e-16
+stun        events        0.00e+0   true       0.0e+0
+draw        events        0.00e+0   true       0.0e+0
+follow      events        0.00e+0   true       0.0e+0
+tworail     events        0.00e+0   true       5.6e-17
+cannon      events        0.00e+0   true       0.0e+0
+combo       events        0.00e+0   true       5.6e-17
+throw       events       2.66e-15   false      1.1e-16
+row         events       7.55e-16   false      5.6e-17
+break       events       6.78e-11   false      0.0e+0
+half        tick          0.00e+0   true       0.0e+0
+bank        tick         1.78e-16   false      0.0e+0
+kick        tick          0.00e+0   true       0.0e+0
+jump        tick          0.00e+0   true       0.0e+0
+masse       tick         8.88e-16   false      1.1e-16
+thin        tick         3.02e-15   false      0.0e+0
+stun        tick          0.00e+0   true       0.0e+0
+draw        tick          0.00e+0   true       0.0e+0
+follow      tick          0.00e+0   true       0.0e+0
+tworail     tick          0.00e+0   true       0.0e+0
+cannon      tick          0.00e+0   true       5.6e-17
+combo       tick          0.00e+0   true       0.0e+0
+throw       tick         1.78e-16   false      2.2e-16
+row         tick         3.44e-16   false      5.6e-17
+break       tick         5.64e-15   false      1.1e-16
+
+Q4 non-break shots moved at most 1e-9 of a table length: not killed
+Q5 spinChecks unchanged to 1e-12 relative (worst 2.75e-16): not killed
+Q6 cut equal bit for bit, slope = tan(cut) to 1e-12: KILLED
