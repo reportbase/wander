@@ -1975,7 +1975,7 @@ it, what was checked, and what was killed.
 | --- | --- | --- | --- | --- |
 | FWD (§9) | the ratio of two independent normals is Cauchy; of two χ²₂ totals, F(2, 2) | the even turn at a standpoint gives the turn's quartiles tan(π/8), tan(3π/8) and curvature −½ per ln s; a split of two totals gives the sum share's, 1/3, 3 and −¼ | LIGO, two segments: \|L1/H1\| quartiles within 0.6% of the turn's, curvature −0.486 and −0.466; P within 1.7% of the sum share's, −0.243 and −0.236 | none |
 | ISO (§9) | Maxwell's theorem: an isotropic pair with independent parts is normal; and any scale mixture of elliptically symmetric vectors has Cauchy component ratios (Arnold and Brockett 1992) | the turn needs only a pair even over the facings, normal or not | KiDS-450, five patches, about three million galaxies: quartiles within 0.6% of the turn's, curvature −0.50 to −0.53; the shuffle, keeping each part and making them independent, moves 4.0–5.8% toward the sum share | e₁ far from normal (it is within 0.014); SDSS's premise (its angles are not uniform) |
-| VGT (§12.2) | collisional broadening is Lorentzian and linear in pressure; the Voigt lays a Doppler Gaussian over it; Dicke narrowing | the stage is the one fair weight closed under adding scales, so independent fadings stack linearly in width | CO₂ (CRDS, five lines, three temperatures) and CO (FTS, six lines): Lorentzian widths linear through the origin (1.2%; 3.5% with a narrowing term); the Gaussian the thermal Doppler width to 0.4% at 0.2 mbar | the Doppler layer kept apart at 50–100 Torr; at 30 mbar of air with the layer held fixed |
+| VGT (§12.2) | collisional broadening is Lorentzian and linear in pressure; the Voigt lays a Doppler Gaussian over it; Dicke narrowing | the stage is the one fair weight closed under adding scales, so independent fadings stack linearly in width | CO₂ (CRDS, five lines, three temperatures) and CO (FTS, six lines): Lorentzian widths linear through the origin (1.2%; 3.5% with a narrowing term); the Gaussian the thermal Doppler width to 0.4% at 0.2 mbar; CH₄ (FTS, 296 and 198 K): the width within 0.75% of thermal on eight lines and going as √T within 0.7% | the Doppler layer kept apart at 50–100 Torr; at 30 mbar of air with the layer held fixed |
 | GRH (§12.2) | upward continuation by Poisson's integral, a harmonic field's boundary value problem | the kernel Δz dA/(2π r³) is dΩ/2π: the even weight over the hemisphere of directions below the flight point, the stage laid on a plane at the heights' difference | NGS surface gravity to GRAV-D's flight (5.2–7.9 km): 8.1 mGal plain, 4.6 mGal with model and terrain removed and restored, correlation 0.994; Δz beats 0.5 Δz and 2 Δz, the Cauchy beats a Gaussian of the same half-width | the accuracy bounds, 6 and 4 mGal |
 
 Read together. The stage's law turned up in three roles on four unrelated instruments: as the law of a direction taken
@@ -1991,7 +1991,29 @@ What was killed was mostly the precision promised (normality within 0.02; 6 and 
 Doppler Gaussian does not stay a separate layer once collisions are many. That is the clearest boundary found. The
 stage covers the collisional part cleanly; the thermal spread is a different law and joins the stage as a separate
 layer only below a few tens of millibars. None of the four is a new result: each number was in the DHV literature before
-the run. Three places where one might be found are named in R1598, each to be searched before it is called new.
+the run. The places R1598 named where one might be found were searched and found stated (R1598's notes), and new
+results are not hunted here (R1599).
+
+**How much the four persuade (9 December 2026).** Plainly: they show the SHV's math is consistent with known physics in
+four unrelated fields, on published measurements, with every prediction written first and its kills kept. That breadth
+and that record are the strength. They do not yet show the SHV's math doing work the DHV's does not, for three reasons.
+- *Several agree by construction.* GRH's kernel is Poisson's kernel for the half-space; the geodesists' upward
+  continuation already is the stage laid on a plane, so the run checks the data against a formula both routes share.
+  ISO's turn without normality is Arnold and Brockett's theorem of 1992. FWD's quartiles follow from the ratio of
+  normals. Where the two routes are one formula, agreement shows consistency, not that the reading adds anything.
+- *VGT's later runs rest least on the SHV.* The Doppler width (runs 2–4) is Maxwell's formula and the fit a standard
+  Voigt; what is the SHV's is the reading, the widths stacking and the Gaussian a separate layer where collisions are
+  few, and that reading was tested only in run 1 and run 2, where it held below a few tens of millibars and was killed
+  above. Runs 3 and 4 confirm the instrument and the physics as the literature already has them.
+- *The precision promised mostly failed.* What held was the direction of each effect and the shape of each law; the
+  accuracies (6 and 4 mGal, the 30 mbar line, normality within 0.02, run 3's 3%) were killed more often than not.
+
+What would make the case to a reader not already inclined to it is one of two kinds of test, neither yet run: a place
+where the SHV's math and an obvious DHV alternative give different numbers and the data choose; or, by R918, a known
+result the SHV's route makes measurably simpler to derive or check (fewer assumptions, fewer parameters, one formula
+where the DHV needs several), which can be shown on paper. The two checks GRH has that a fit of the kernel's shape would
+not (the heights' own difference the best scale, the heavy tail beating a light one of the same width) are the nearest
+thing so far to the first kind, and both are already implied by Poisson's kernel.
 
 ## Code and data
 
