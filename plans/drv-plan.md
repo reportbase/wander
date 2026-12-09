@@ -64,3 +64,31 @@ into itself by real Möbius maps, with the complex parameter z = m + iγ; the Po
 `runs/drv/check.py` verifies each identity the derivations use, exactly where sympy can and otherwise numerically to
 1e-12: the Cauchy's characteristic function, the convolution of two Cauchy laws, the 2D kernel's semigroup (by its
 Hankel transform e^(−ck)), the 2D kernel as dΩ/2π, and the ratio of normals.
+
+## Results (9 December 2026; `runs/drv/derivations.md`, checks `python3 -I runs/drv/check.py`, output `check.txt`, all ten ok)
+
+| target | DHV premises, steps | SHV premises, steps (its shorter route) | verdict | prediction |
+| --- | --- | --- | --- | --- |
+| A widths add | 0, 4 (characteristic functions) | 0, 4 (the paper's relay); 5 by the reading | equal | R1 not killed |
+| B carrying composes | 1, 4 (transform across the plane) | 1, 7 (the even count, then the equivalent layer at each height, Green's theorem 2 of them) | longer | R2 not killed |
+| C ratio of normals | 0, 4 (polar coordinates) | 0, 4 (the even turn charted in slopes); 7 by the turns as Möbius maps | equal | R3 not killed |
+
+- **R1 not killed.** The SHV's relay is the characteristic-function route with z = m + iγ written for m and γ: the same
+  residues, product and uniqueness. Its reading route (the heat-weighted average of a holomorphic function is its value
+  at the standpoint) is a step longer and uses the same residue.
+- **R2 not killed.** The even count gives the kernel at one height in three steps with no transform, as many as the
+  DHV's three; composing, which is target B, needs the field above each higher plane to be a sheet's on it, and from
+  the physics that is Green's equivalent-layer theorem. Straight rays scale; they do not compose. The SHV's route is
+  the geodesists' equivalent-layer derivation, in print.
+- **R3 not killed.** The shorter SHV route is the polar proof with the arc charted by slope instead of by angle. The
+  turns-as-Möbius-maps form names the answer at once (every turn fixes z = i) but proving it the only invariant law
+  goes back through the circle, three steps more.
+
+What the count rests on, said plainly: the step granularity is mine; with it fixed in the plan, the only verdict that
+is not a tie is B, by three steps, all of them a lemma (Green's) the SHV's picture does not supply.
+
+**What it says.** On three known results that the four reproductions leaned on, the SHV's routes are not simpler by
+the plan's count: as short where they are the DHV's route in another chart, longer where the step the SHV's picture
+names is not the step that carries the proof. R918's second kind of test, on these three, comes out against the
+framing's being simpler to derive; it may still be simpler to read (one law in three roles, §12.3), which is a reading
+and is not what was counted. Nothing new fell out.

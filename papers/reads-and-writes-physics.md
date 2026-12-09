@@ -2015,6 +2015,16 @@ where the DHV needs several), which can be shown on paper. The two checks GRH ha
 not (the heights' own difference the best scale, the heavy tail beating a light one of the same width) are the nearest
 thing so far to the first kind, and both are already implied by Poisson's kernel.
 
+The second kind was then tried on three of the results above (DRV, `plans/drv-plan.md`; the targets, the counting rule
+and the predictions committed before the derivations were written; every identity checked exactly or to 10⁻¹², all
+ten ok). Counting premises and steps, with lemmas' own steps included: widths add (A), equal, the SHV's relay being the
+characteristic-function route with z = m + iγ; carrying up composes (B), longer, 7 steps against 4, because the even
+count from one standpoint gives the kernel at one height without a transform but composing needs the field above each
+higher plane to be a sheet's on it, which from the physics is Green's equivalent-layer theorem (straight rays scale, they
+do not compose); a ratio of normals is Cauchy (C), equal, the polar proof with the arc charted by slope. On these three
+the SHV's routes are not simpler to derive. That the framing is simpler to read, one law in three roles, is a reading
+and was not what was counted. [exact: DRV]
+
 ## Code and data
 
 The checks and measurements cited are in the repository that holds this paper (reportbase/wander), each with its plan
