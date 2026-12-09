@@ -71,3 +71,48 @@ required to be correctly rounded.
 
 Method: `runs/vsk/` (numpy 2.5.3, scipy 1.18.1 for the periodic neighbour search, `cKDTree` with `boxsize`). Steps,
 seeds and the averaging window are recorded with the outputs; v_a is the time average after the transient.
+
+## Results, run 1 (9 December 2026, after the predictions above were committed)
+
+`runs/vsk/`: `vicsek.py` (the two routes), `checks.py` (`checks.txt`; V2, V3), `sweep.py` (`sweep.jsonl`, 478 runs:
+N = 400 at 19 η × 5 seeds, 3000 steps of transient and 5000 averaged; N = 4000 at 24 η × 4 seeds, 5000 + 3000; L = 20,
+η = 2 at 16 densities × 3 seeds, 3000 + 3000; each on both routes), `analyse.py` (`analyse.txt`). The sweep was stopped by
+a restart of the session's machine at 167 runs and resumed from its file (`sweep.log`); no run was repeated or dropped.
+
+- **V1 not killed.** The pair route's steps made no trigonometric call in 239 runs (3.65 × 10⁹ particle-steps); each run
+  made one cos and one sin, the writer's bound. The angle route made 3 per particle-step, not the 5 predicted: the move by
+  the heading at t (eq. 1) reuses the sums' sin and cos, so only the atan2 is added. The prediction's count for the angle
+  route was wrong; its kill condition, on the pair route, was not met.
+- **V2 not killed.** KS p 0.531, 0.411, 0.044, 0.014 at η = 0.1, 1, 2.9, 2π (10⁶ draws each); acceptance within 0.03% of
+  a/(2 sin a) and a/(2(1 − cos a)); 80 further tests (20 seeds a value, 10⁵ draws) gave 2 below p = 0.05 and none below
+  0.01. The first version of the check printed 0.4545 = 1/2.2 as the acceptance at every η: it divided by every point drawn,
+  the batches' overshoot included, so it measured the batching (`checks-first-run.txt`); the check now counts the share of
+  10⁷ points in the box the same test keeps.
+- **V3 not killed.** One noise-free step from the same state: headings within 3.3 × 10⁻¹⁶, positions equal.
+- **V4 killed by its letter, at N = 4000.** Both bounds hold on both routes (v_a(0.5) = 0.981 and 0.983; v_a(5) = 0.0215
+  and 0.0214). At N = 400 no η parts by more than three standard errors (0 of 19). At N = 4000, 2 of 24 do (η = 2.375,
+  z = −3.21; η = 3.375, z = −3.39): more than one in twenty. With 4 seeds a point the standard error is itself poorly known
+  (a t with 3 degrees of freedom exceeds 3 about 6% of the time), so the condition as written was loose; it stands as
+  killed. Run 2 below asks of the two points with more seeds.
+- **V5 killed, on both routes.** The straightness procedure (in `analyse.py`, fixed before the numbers were read: η_c(L)
+  scanned over [2.5, 3.8], the points with (η_c − η)/η_c ≤ 0.5, least RMS residual) gives β = 0.157 ± 0.012 at
+  η_c(L) = 2.500 (angle) and 0.195 ± 0.019 at 2.735 (pair) for N = 4000; 0.130 for both at N = 400. Far below 0.45 ± 0.07,
+  and the angle route's η_c(L) sits on the scan's lower edge: the procedure found no interior straightest line. The curves
+  are smooth through the published η_c (v_a ≈ 0.45 at η = 2.9, N = 4000), rounded by the finite size; the paper's choice
+  of η_c(L) and fit window is not written in its text, and this procedure does not recover its exponent. The two routes
+  fail alike; the failure is the fit's, not the route's.
+- **V6 killed, on both routes.** The routes agree at every density (0 of 16 part by three standard errors), but δ comes
+  out 0.086 ± 0.007 (angle, ρ_c(L) = 1.19) and 0.069 ± 0.005 (pair, ρ_c(L) = 1.35), far below 0.35 ± 0.06. At L = 20 the
+  smallest densities hold 40 to 100 particles, and v_a stays near 0.3 there (clusters moving together in a small box), so
+  no density gives v_a near zero to fit from.
+- **V7 not killed.** No exact 0/0 on either route in any run.
+
+What this run shows: the Vicsek model held as pairs, with the noise a turn composed by tangent addition, is the same model
+(one step equal to 3 × 10⁻¹⁶; v_a against η and ρ the same within the seeds' scatter at 41 of 43 points), and it runs
+with no trigonometric call. That is a reproduction of the model, not of the paper's exponents: neither route, through
+this fit, gives β = 0.45 or δ = 0.35.
+
+## Run 2: the two points that parted (prediction written after run 1, before run 2)
+
+- **V4b.** N = 4000, ρ = 0.4, η = 2.375 and 3.375, 16 new seeds a route (500–515), 5000 + 3000 steps: the two routes' v_a
+  agree within three combined standard errors at both. Killed if either parts by more.
