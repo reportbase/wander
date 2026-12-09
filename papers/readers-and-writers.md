@@ -9,6 +9,80 @@ assistance (Claude).*
 *In two files since 8 December 2026 (SPN R1594): this one holds the opening, §0 to §5 and the references; §6 to §12 are
 in* Reads and Writes, Part 2 *(`papers/reads-and-writes-part-2.md`), numbered on.*
 
+## The foundation: h, v and 1
+
+(R1617, R1618, R1619; Tom: "v + h = 1 is a profound simplification that shv offers."; "Seems like v and h an 1 show up
+regularly in the same equation."; "As the the relation space between v to h is how pi is calculated, it all is the same
+ideas in deferent forms"; "Calculus also has a role here with integration and derivitives"; "Classical does not mean well
+known.   All the  pieces are trivial, but still rather obscur as package.  Putting it all together seeing all the pieces in
+action is quite remarkable"; "The paper should endeavor to show how v and h are the foundation of both the shv and the dhv.
+They just arrange the pieces differently.")
+
+**Three pieces.** Take any point; from it pick another. The pick is two unit relations, h and v, each from 0 to 1, and the
+1 they fill. Everything in this paper is built from these three, and so is classical geometry. The single hemispherical
+vantage (SHV) and the dual hemispherical vantage (DHV) are not two foundations. They are two arrangements of one
+foundation: the same h, v and 1, set out differently. The rest of this paper is the SHV's arrangement, held against the
+DHV's where the comparison helps.
+
+**Four ways to fill the 1.** Two parts set against one whole are set in one of four ways, and how the parts stand decides
+which:
+
+| Form | The parts stand | Laws in this form (FRM) |
+| --- | --- | --- |
+| the **chord**, h + v = 1 | end to end, along one line | two balls touching, the thin lens, resistors in parallel, a centre of mass, two outcomes, reflected and passed power, the energy a head-on collision keeps and passes |
+| the **arc**, h² + v² = 1 | square to each other, one thing's legs | a thumb's legs, Born's two-state amplitudes, Lorentz (β² + 1/γ² = 1), energy and momentum, Fresnel's amplitudes |
+| the **square**, max(h, v) = 1 | the larger part capped at the whole | the capped chart and the corner's flip; no law |
+| the **exchange**, x · 1/x = 1 | a ratio against its inverse | the lever, Snell, the deflection's supplement |
+
+Malus's law holds one thing in two forms: the amplitudes on the arc, their intensities on the chord. That is because the
+heat 1/(1 + s²) is h² on the arc. FRM's census of seventeen laws found each one where its parts put it, with the form
+named before the law was reduced. **Checked.**
+
+**One weight in every chart.** The turn's even weight on the relation space h to v, in one facing, can be written in any
+of these forms:
+
+| Chart (the coordinate of a direction) | The weight on it | Where π is paid |
+| --- | --- | --- |
+| the slope s = v/h | 1/(1 + s²) | once, at the total |
+| the chord h = 1/(1 + s), v = s/(1 + s) | 1/(h² + v²) = 1/(1 − 2hv) | once, at the total |
+| the arc by half-slope t, h = (1 − t²)/(1 + t²), v = 2t/(1 + t²) | 2/(1 + t²) | once, at the total |
+| the angle θ, with V = H declared (the DHV's) | 1, flat | at every point: θ = arctan s |
+
+Calculus does three jobs here:
+- **The derivative is the read's.** The weight per unit of coordinate is the heat: a rate, rational in every chart but
+  the angle's, with no π.
+- **The chain rule is the change of chart.** It carries ds/(1 + s²) to dh/(h² + v²) and to 2dt/(1 + t²). The four forms
+  are the same idea because they are charts of one weight.
+- **The integral is the declaration.** Summed from horizontal to vertical the weight is π/2 in every chart. This is the
+  one quantity no chart changes, and it needs the vertical, which a read does not hold (R1603). The arctangent is
+  transcendental only because it is an integral; its derivative, the heat, is rational. The fundamental theorem joins
+  the two only when both ends are held, so it is never the identities' 1 (R1593).
+
+**How the two vantages arrange the pieces.** The angle is the one chart that makes the weight flat, and it does so by
+making every coordinate transcendental. The rational charts keep every coordinate rational and let the weight bend; the
+bend is the heat. So the DHV pays π at every point, and the SHV pays it once, at a declared total, or never:
+
+| | SHV | DHV |
+| --- | --- | --- |
+| what fills the 1 | the chord or the slope: h + v = 1, s = v/h, no root and no V | the arc, with V = H declared: the unit circle |
+| a direction | a rational coordinate (s, h or t) | an angle, a transcendental of the slope |
+| the weight | bends: the heat, rational | flat |
+| a turn | tangent addition, (a + b)/(1 − ab), exact on rational slopes | an angle added |
+| the middle | the median, the corner s = 1, fixed by the exchange | the mean angle π/4, which needs the total |
+| π | once, where a total is declared | at every point |
+
+The classical routes to π are these same pieces, each in one chart. Archimedes took the arc's length, which is the weight
+in the half-slope chart. Madhava and Leibniz summed the heat over the near field (1 − 1/3 + 1/5 − … = π/4, each partial sum
+a rational). FRM sums the chord's weight. Machin used the exchange: tangent addition takes 1/5 to 5/12, 37/55 and 120/119,
+and less 1/239 it lands exactly on the corner, 28561/28561. That is in integers with no integral; π/4 enters only when the
+corner's share of the total is named. **Checked** (FRM part D).
+
+**What is claimed.** Every piece is classical and trivial: barycentric coordinates (Möbius 1827), the rational
+parametrization of the circle, the rotation-invariant weight, the chain rule, the Madhava–Leibniz series, Machin's formula.
+Classical does not mean well known. The package, the pieces put together on one relation space and seen working together,
+is obscure, and we have not found it stated. What this paper claims is the assembly, and the SHV's arrangement of it.
+**Reading.**
+
 **How this paper is kept.** It is a working paper, the source of truth that AI sessions iterate on, not a text for
 publication. So it is written as a specification. The definitions come first and are numbered (D1–D7); every later
 section is checked against them. **The mathematics and physics are classical throughout unless marked otherwise**, and
@@ -23,7 +97,7 @@ not found in print, each from one search at snippet depth and so unconfirmed: wh
 (K ≈ 4.807·N, ACT), which flat sources pair near with far (the law of ln ρ symmetric about ln c, PRX), the linear term
 ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS), and the orbit as a wrapped-Cauchy stage times the payload
 r/a (ORB). What is ours is the sorting: read, write and the DHV, what each form needs, and the demos and engines built on
-it. "Checked" means the calculation is right under its stated assumptions and the code reproduces
+it; first among them the assembly of h, v and 1 that both vantages arrange ("The foundation", above; R1619). "Checked" means the calculation is right under its stated assumptions and the code reproduces
 it; whether those assumptions fit a physical system is a further claim, made case by case (*Reads and Writes in Physics* §4–§9, §11). Each idea has one home; other sections point to it. Open questions are in §12. The run-by-run record behind the accounts in §7
 and §9 is kept apart, word for word, in `papers/reads-and-writes-runs.md` (R1418): this paper holds the definitions,
 the accounts and the open questions, and a new run's record goes there, its account here. Withdrawn wording is taken
@@ -356,6 +430,14 @@ completed account holds (π, e, a closed orbit) is neither. Where the cycle can 
 classical result (R1229).
 
 ## Abstract
+
+Both vantages are built from three pieces: two unit relations, h and v, and the 1 they fill. They fill it in four ways,
+the chord h + v = 1, the arc h² + v² = 1, the square max(h, v) = 1 and the exchange x · 1/x = 1, and how the parts stand
+decides which. One weight lies on the relation space h to v, and the chain rule carries it between the charts. The
+derivative (the heat) is rational in every chart but the angle's, and the integral (π/2) is the same in all. The DHV takes
+the angle, the one chart that flattens the weight by making every point transcendental, and so pays π at every point.
+The SHV keeps every point rational and pays π once, at a declared total. Each piece is classical; the assembly is not
+found stated, and it is what this paper offers ("The foundation"). What follows is the SHV's arrangement.
 
 A point seen from a standpoint can be written, in the dual hemispherical vantage's notation, ln(z/H) = ln(d/H) + iθ, with H the thumb held out
 at arm's length. Up is the direction; across is the distance, counted in thumbs. Against a unit outside the world the

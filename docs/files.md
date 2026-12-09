@@ -537,6 +537,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   h + v = 1 is dh/(h² + v²), 2 at the corner, median there, total π/2 only declared (R1617). Part F: seventeen laws sorted
   into chord, arc, square and exchange by how their parts stand, every one as predicted (R1618). Not killed. Physics paper §2
   and a §13.2 row; *Reads and Writes* §0 step 4 now says the chord loses nothing as a frame.
+  FRM part D (9 Dec 2026, R1619): `frm_d.py` → `frm_d.txt` (the first output, a sympy simplification fault, kept as
+  `frm_d_first.txt`). One weight in every chart by the chain rule, every total π/2, Madhava–Leibniz, the arc's length as
+  the weight, Machin in integers (28561/28561). Not killed. *Reads and Writes* opens with "The foundation: h, v and 1" (R1619,
+  Tom: "The paper should endeavor to show how v and h are the foundation of both the shv and the dhv.  They just arrange
+  the pieces differently."); essay 41 (`papers/essays/41-h-v-and-1.md`, card `e41`, the smoke test's count 41, not run).
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is

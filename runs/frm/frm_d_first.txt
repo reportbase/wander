@@ -1,0 +1,8 @@
+D1 chain rule: chord dh/(h^2+v^2) True ; half-slope 2dt/(1+t^2) True ; angle dtheta (flat) True
+   rational densities (slope, chord, half-slope): [True, True, True] ; angle coordinate theta = atan(s), transcendental
+D2 totals (slope, chord, half-slope, angle): [pi/2, pi/2, pi/2, pi/2] -> True
+D3 near-field total pi/4 ; partial sums ['1', '2/3', '13/15', '76/105', '263/315'] ... alternate about pi/4: True -> True
+D4 on the arc: True ; length element 2/sqrt(t**4 + 2*t**2 + 1) = the weight 2dt/(1+t^2): False
+D5 1/5 four times: ['1/5', '5/12', '37/55', '120/119'] ; less 1/239 -> 1 -> True
+   the last step in integers: (120*239 - 119)/(119*239 + 120) = 28561 / 28561
+KD killed: True

@@ -1,0 +1,131 @@
+# h, v and 1: one foundation, two arrangements
+
+*The forty-first of a series of essays on what can be known from where one stands. Draft, 9 December 2026 (Tom: "Classical
+does not mean well known.   All the  pieces are trivial, but still rather obscur as package.  Putting it all together seeing
+all the pieces in action is quite remarkable"; then "Yes", to an essay showing the package). It gathers R1617–R1619 and the
+run behind them, FRM (`plans/frm-plan.md`), and it is what* Reads and Writes *now opens with. It can be read alone. Every
+piece below is classical, and the essay names where each comes from. What is the series' own is the assembly.*
+
+A carpenter checking a corner for square measures three along one side, four along the other, and five across. A child
+sharing a cake with a sibling cuts it so the two pieces make one cake. A photographer lines up a polarizer, and the light
+that gets through and the light that is stopped add up to the light that arrived. In each case two parts are set against
+one whole. Written as shares of the whole, the parts are two numbers between 0 and 1, call them h and v, and the whole is
+1.
+
+This essay is about those three, h, v and 1. Its claim is that both of geometry's vantages are built from them: the view
+from one standpoint (the *single hemispherical vantage*, SHV) and the view from nowhere that holds the whole shape at once
+(the *dual hemispherical vantage*, DHV, classical geometry). Neither has a foundation the other lacks. They arrange the
+same pieces differently.
+
+---
+
+## 1. Four ways to fill the 1
+
+The cake is the simplest case. The two pieces lie side by side, and their shares add: **h + v = 1**. Call this the
+*chord*. It is the form for parts that stand end to end along one line. Two balls touching: each radius, as a share of the
+distance between centres, adds to 1. A thin lens: the focal length over each distance, 1/u + 1/w = 1/f, is f/u + f/w = 1.
+Two resistors in parallel: each one's share of the current. A head-on collision: the share of energy one ball keeps and the
+share it passes on.
+
+The carpenter's corner is different. The two sides stand square to each other, and it is their squares that add:
+**h² + v² = 1**. Call this the *arc*. It is the form for parts that are one thing's two legs. A thumb held out and turned:
+its reach across and its reach up. A quantum state of two outcomes: its two amplitudes. A moving clock: its speed as a
+share of light's, β, and its slowed rate, 1/γ, with β² + 1/γ² = 1. Energy and momentum, mc²/E and pc/E.
+
+The photographer's polarizer holds both at once. The amplitudes that pass and that are stopped are legs, so they sit on
+the arc. Their intensities are amplitudes squared, so they sit on the chord. One thing, two forms, and squaring takes you
+from one to the other.
+
+Two more forms complete the set. Cap the larger part at the whole, **max(h, v) = 1**: the *square*. And set a ratio
+against its inverse, **x · 1/x = 1**: the *exchange*. A lever balances when one arm's ratio to the other is the inverse of
+the masses' ratio. Snell's law is the same statement for light crossing into glass.
+
+FRM put this to a test. Seventeen textbook laws were listed. For each one, the form was named from how its parts stand,
+end to end or square or as a balance, and written down before the law was worked through. All seventeen came out where
+predicted: seven chords, seven arcs, three exchanges. The square turned up only as a chart, never as a law. Most of this
+is bookkeeping, and several rows hold by definition. What the census shows is that the form is never a matter of fit. How
+the parts stand decides it.
+
+## 2. One weight, many charts
+
+Take any point; from it pick another. The pick has a direction, and the directions from horizontal to vertical, within one
+facing, make one relation space: every way h and v can relate. Turned evenly, the pick spreads one weight over that space.
+The series calls it the heat.
+
+The heat can be written in any of the forms. In the slope s = v/h it is **1/(1 + s²)**. On the chord, where a direction is
+held as h = 1/(1 + s) and v = s/(1 + s), with no square root and no V, it is **1/(h² + v²)**: 1 at both ends and 2 at the
+corner, rational throughout. On the arc, written by its half-slope t, it is **2/(1 + t²)**. On the angle, the DHV's chart,
+it is **1**: flat.
+
+These are not four weights. Calculus shows they are one:
+- **The derivative is the heat.** Each density above is a rate, the weight per unit of its coordinate. In every chart but
+  the angle's it is a ratio of whole-number polynomials, with no π in it.
+- **The chain rule is the change of chart.** It carries ds/(1 + s²) to dh/(h² + v²), and to 2dt/(1 + t²). FRM checked each
+  carry exactly. That is why the forms keep turning out to be "the same idea": they are one weight seen in different
+  coordinates.
+- **The integral is the total.** Summed from horizontal to vertical, the weight comes to **π/2** in every chart. Nothing
+  the chain rule does can change it. But it needs the vertical, the far end, and one standpoint does not hold the far
+  end. π is that integral, declared.
+
+## 3. Where π is paid
+
+There is one more thing the charts show, and it is the clearest way to tell the two vantages apart.
+
+Only one chart makes the weight flat: the angle. It does it by making every coordinate transcendental. A direction's angle
+is θ = arctan s, and the arctangent is an integral. So in the angle chart every direction carries a piece of π, and the
+DHV pays π at every point.
+
+Every other chart keeps every coordinate rational: a slope, a share of a sum, a half-slope. In those charts the weight
+bends, and the bend is the heat, rational. π then appears once, when the total is declared, and not before. The SHV pays
+π once, or never.
+
+So the choice is a trade: **a flat weight or rational points, never both.** The DHV chose the flat weight. It had good
+reasons: astronomy needed a shared frame and shared totals, and an angle adds by plain addition. The SHV keeps the
+rational points. The road sign that says 12% and not 6.8° is the same trade, made by every road builder.
+
+The classical routes to π are the same pieces, each in one chart:
+- **Archimedes** measured the arc. Its length element, in the half-slope chart, is the weight itself.
+- **Madhava and Leibniz** summed the heat over the near field, slope 0 to 1: 1 − 1/3 + 1/5 − … = π/4. Each partial sum is
+  a fraction (1, 2/3, 13/15, 76/105, …), stepping above and below.
+- **Machin** used the exchange. Tangent addition, (a + b)/(1 − ab), takes 1/5 to 5/12, then 37/55, then 120/119. Take
+  1/239 away and the result is (120·239 − 119)/(119·239 + 120) = 28561/28561, which is exactly 1: the corner, reached in
+  whole numbers with no angle and no integral. π/4 enters only when the corner's share of the total is named.
+
+## 4. The pieces in action
+
+Put together, the package reads like this. Two unit relations and a 1, in four forms decided by how the parts stand. One
+weight on the relation space between them, its derivative rational and the read's, carried between forms by the chain
+rule. One total, π/2, the integral, the same in every chart and declared with the vertical. The DHV takes the angle and
+pays π at every point; the SHV keeps the points rational and pays π once.
+
+Under that package sit a lens, a collision, a moving clock, a quantum state, a polarizer, a pane of glass, a lever, a
+deflected α particle, and the four oldest ways of computing π. No one of these is new. A student meets each of them in a
+different course, in a different year, written in a different chart, and is rarely told they are one weight.
+
+That is the distinction Tom drew: classical does not mean well known. Every piece here is trivial, and every piece has
+been in print for a long time. Barycentric coordinates are Möbius's, from 1827. The rational circle is older than
+Diophantus. The chain rule, the series and the formula belong to Leibniz, Madhava and Machin. The package is something
+else: the pieces put together on one relation space and seen working at once. That we have not found stated. The search
+was not exhaustive, and the essay claims no more than that.
+
+## 5. What is and is not shown
+
+Checked, in exact arithmetic (FRM parts C, F and D):
+- the chord's weight, with its median at the corner and its total π/2 only when declared;
+- the seventeen laws in their forms;
+- the chain rule's carries between charts;
+- every chart's total;
+- the near-field series;
+- the arc's length as the weight;
+- Machin's 28561/28561.
+
+One check printed "killed" on its first run because a square root was not simplified. The record keeps that output beside
+the corrected check.
+
+Not shown: any new number, and any physics beyond the textbook laws the census starts from. The four forms are a reading,
+a way of sorting what is known. That the sorting is foundational for the SHV is Tom's assessment, and the essay records it
+as his.
+
+What the essay does argue, from the SHV's side (R1616), is that the arrangement matters. The same three pieces give
+classical geometry when set out one way and a geometry of one standpoint when set out the other. The second pays π once
+where the first pays it everywhere.
