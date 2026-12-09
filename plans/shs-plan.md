@@ -78,3 +78,54 @@ before (HOL, GSH, RGZ), and SCI run 3, where three rational points read in a loo
 tan(E/2) rational and equal to Van Oosterom–Strackee's. The weight on the plane and its uniqueness (RCP); the line's
 closure (SHX). To search before calling anything new: N3's parting of mean angle and median on the sphere, and a
 statement that the sphere's single vantage closes without its total.
+
+## Results (9 December 2026, after the predictions above were committed)
+
+Scripts and outputs in `runs/shs/`: `check.py` (Part 1, N1–N3; `check.txt`), `rounding.py` (Y2, Y4; `rounding.txt`),
+`integers.py` (Y3; `integers.txt`), `sampler.py` (N4; `sampler.txt`). Nothing killed.
+
+**Y1 not killed.** S1: M(q₁q₂) = M(q₁)M(q₂) as polynomials, M(w, g)ᵀM(w, g) = (w² + |g|²)²I, and the Gibbs vectors compose
+as (g₁ + g₂ + g₁ × g₂)/(1 − g₁·g₂). S2: the heat with its Jacobian kept at 200 rational turns and points. S3: the cap's
+share 1 − 1/√(1 + r²), its median r = √3. S4: on 500 rational triangles, the Van Oosterom–Strackee pair (N : D), held
+and not divided, is the same for a triangle and its image under a rational turn, and differs from a perturbed copy
+exactly when the excess differs; L'Huilier's formula (angles, the check only) agrees with 2·atan2(N, D). The equality is
+decided by expanding N₁D₂ − N₂D₁ and evaluating at 60 digits, since sympy does not always reduce nested roots to zero:
+a numerical decision on an algebraic quantity, not a symbolic proof. S5: a lune's share is φ/(2π), the one door. Every
+expression of S1–S4 scanned, no π and no transcendental.
+
+**Y2 not killed.** The angle route's median relative slope error is 1.45 to 2.12 times the held route's in every bin at
+every N (10³ to 10⁶); on the sphere the gap does not grow with N as the line's did (SHX X2, 2.1 to 4.2). Both larger at
+home and at the horizon (10⁻¹² to 10⁻¹⁰) than at the corner (10⁻¹⁵ to 10⁻¹³). The reference agreed with mpmath to the
+float64 rounding of its report (4.3 × 10⁻¹⁷ in direction), below every error measured.
+
+**Y3 not killed.** On 10 000 chains of integer turns, 239 189 turns measured inside the bound: the held route had no
+error; the angle route was exact at the last measured turn of none of the chains (prediction: at most 5%). The bound
+(every integer formed, products and partial sums, below 2⁵³) was taken from SHX's X3, as the plan says.
+
+**Y4 not killed.** The held route makes no transcendental call; the angle route 3N (and N square roots).
+
+**N1–N3 not killed.** The median radial slope √3; the median of |s₁| is 1 (the marginal is the line's heat); no mean,
+the partial integral growing as ln R; the DHV's mean polar angle is exactly 1 radian, tan 1 = 1.5574 against √3 = 1.7321
+(ratio 0.899): on the sphere the mean angle and the median part, while the mean of cos α, ½, lands on the median.
+
+**N4 not killed.** With no π in the draws: the median radial slope's distance from √3 falls with exponent −0.485, the
+median of |s₁|'s from 1 with −0.480; the spread of the batch means' exponent is +0.017, and their median grows from 6.3
+to 15.0 over four decades.
+
+**Fell out, not predicted.** The median radial slope's spread constant, sd × √n = 2.321 at 10⁶, against
+1/(2g(√3)) = 4/√3 = 2.309, where g(r) = r(1 + r²)^(−3/2) is the cap share's density: algebraic. On the line the same
+constant was π/2 (SHX M4), through the arctangent's share; on the sphere the cap's share has no π (the hat-box), so
+neither has the median's spread. Recorded where it fell (R1599).
+
+**Searched** (standard web search, snippet depth): N3's numbers, a mean polar angle of 1 radian (57.3°) against a median
+of 60° for directions uniform on the hemisphere, are stated (a Physics Forums discussion; textbook arithmetic): a
+reproduction. The other parts are named under "Known beforehand". Not found: a statement that the sphere's single
+vantage closes under its operations without π, the hemisphere's total the one door.
+
+**What SHS shows.** On the sphere the vantage closes as on the line: turns, their composition, the heat kept, caps and
+their median, and the comparison of triangles' areas, all rational or algebraic in held triples and quaternions, π only
+where a share becomes a number of the hemisphere (2π, its total). On the sphere the caps about any direction escape even
+that door (Archimedes). Floating point: the held quaternion is about twice as accurate as angles and Rodrigues matrices,
+with no transcendental call, and exact on integer turns while its integers fit. The mean and the median: the line's
+coincidence (π/4 on slope 1) does not carry to the sphere, where the mean angle, 1 radian, misses the median slope √3 by
+10%; the DHV's other mean, of the cosine, meets it.
