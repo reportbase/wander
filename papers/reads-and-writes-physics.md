@@ -1425,6 +1425,16 @@ at the band's edge 16% of the readings are at or below zero. Inverting them as i
 Kelker's bias (1973): a read taken for an extent. Of the misplaced boundaries in this paper, it is the one shown to cause a
 known difficulty.
 
+Measured (PLX, `plans/plx-plan.md`): on Gaia DR3's parallaxes of 21,009 members of the globular cluster NGC 6397, binned by
+f = σ_ϖ/ϖ from 0.05 to past 2, the errors are Gaussian (scale 1.06–1.13 times the catalogue's), the share at or below zero
+the Gaussian's (10% at f 0.5–1, 24% at 1–2, 34% past 2), the reciprocal's tail of index 1 (0.96, 1.01), and the mean of
+1/ϖ in groups of 64 no steadier than in groups of 4 while the median's spread falls as finite variance says. The median of
+every parallax, negatives kept, is 0.4232 mas, 0.005 from Brown et al.'s HST parallax (2018, 0.418 ± 0.022), and every
+bin's median stays at the cluster's; dropping the non-positive parallaxes and inverting overshoots by 55–270%. Per-star
+distances with a Galactic prior (Bailer-Jones et al. 2021) sit at the prior's 4.6 kpc where f ≥ 1, and are already 6.6%
+off at f 0.1–0.2 (a kill of the 5% predicted). A reproduction of Lutz and Kelker, Bailer-Jones (2015) and Luri et al.
+(2018); the seam is §12.4's last row. [data]
+
 A standard candle gives distance as a bounce gives size (§4.1): an amount carried in (the luminosity L, as the pull g)
 lets a count (of light, as of ticks) give a length, d = √(L/4πF). The 4π is the source's whole sphere, the dual
 hemispherical vantage's; the receiver's own form, paint unchanged and the share (Δ/d)², needs no π (`inverse-square.md`,
@@ -2107,6 +2117,7 @@ right (R918, R1104). A row is a seam found by a run, the same question answered 
 | A rate against a total | a gradient, exactly | a potential, from the far end, needing the vertical | R1597 |
 | How much of a size V is counted | addresses about 1 + ln(V/H): every unit to the corner, then levels in ratios; per unit falling as 1/s | a counted total of writes (R1607); the holographic bound's count goes as area, ordinary matter's as volume; which law, open | R1608 |
 | An estimate when most of V lies far out | the median, at the corner whatever V (the exchange); the far field held at once in ratios | the mean, governed by the tails; with no finite first moment it never settles | R1609, R1461 |
+| One cluster's distance from noisy parallaxes | the median parallax, negatives kept as slopes past the vertical; the same at every f, no declaration | a per-star distance with a mean needs a declared prior; where the parallax is weak the prior sets it (4.6 kpc against 2.4); dropping ϖ ≤ 0 and averaging overshoots | PLX |
 
 In every row so far the numbers agree where both answer the same question; they differ only where the two answer different
 questions (a median against a mean, a present step against a carried average). A difference in a number for the same
@@ -2176,6 +2187,10 @@ Atherton, H. W. et al. (1985). Direct measurement of the lifetime of the neutral
 Bailer-Jones, C. A. L. (2015). Estimating distances from parallaxes. *Publications of the Astronomical Society of the
 Pacific* 127, 994.
 
+Bailer-Jones, C. A. L., Rybizki, J., Fouesneau, M., Demleitner, M. and Andrae, R. (2021). Estimating distances from
+parallaxes. V. Geometric and photogeometric distances to 1.47 billion stars in Gaia Early Data Release 3. *Astronomical
+Journal* 161, 147.
+
 Bartlett, S. D., Rudolph, T. and Spekkens, R. W. (2007). Reference frames, superselection rules, and quantum information.
 *Reviews of Modern Physics* 79, 555.
 
@@ -2198,6 +2213,10 @@ Bramon, A., Garbarino, G. and Hiesmayr, B. C. (2004). Quantitative complementari
 Breit, G. and Wigner, E. (1936). Capture of slow neutrons. *Physical Review* 49, 519–531.
 
 Bridgman, P. W. (1922). *Dimensional Analysis.* Yale University Press.
+
+Brown, T. M., Casertano, S., Strader, J., Riess, A., VandenBerg, D. A., Soderblom, D. R., Kalirai, J. and Salinas, R.
+(2018). A high-precision trigonometric parallax to an ancient metal-poor globular cluster. *Astrophysical Journal
+Letters* 856, L6.
 
 Buckingham, E. (1914). On physically similar systems; illustrations of the use of dimensional equations. *Physical
 Review* 4, 345–376.
@@ -2342,6 +2361,10 @@ Schoelkopf, R. J. and Wallraff, A. (2007). Observation of Berry's phase in a sol
 
 Lévy, P. (1925). *Calcul des probabilités.* Paris: Gauthier-Villars.
 
+Lindegren, L. et al. (2021). Gaia Early Data Release 3: parallax bias versus magnitude, colour, and position.
+*Astronomy and Astrophysics* 649, A4.
+
+
 Liouville, J. (1850). Extension au cas des trois dimensions de la question du tracé géographique. Note VI in G. Monge,
 *Application de l'analyse à la géométrie*, 5th ed., Paris, 609–616.
 
@@ -2351,6 +2374,9 @@ Lu, M., Youn, S. H. and Lev, B. L. (2011). Spectroscopy of a narrow-line laser-c
 
 Lundeen, S. R. and Pipkin, F. M. (1981). Measurement of the Lamb shift in hydrogen, n = 2. *Physical Review Letters* 46,
 232–235.
+
+Luri, X. et al. (2018). Gaia Data Release 2: using Gaia parallaxes. *Astronomy and Astrophysics* 616, A9.
+
 
 Lutz, T. E. and Kelker, D. H. (1973). On the use of trigonometric parallaxes for the calibration of luminosity systems.
 *Publications of the Astronomical Society of the Pacific* 85, 573.
@@ -2406,6 +2432,10 @@ Tomita, A. and Chiao, R. Y. (1986). Observation of Berry's topological phase by 
 Review Letters* 57, 937–940.
 
 Tully, R. B. et al. (2023). Cosmicflows-4. *Astrophysical Journal* 944, 94.
+
+Vasiliev, E. and Baumgardt, H. (2021). Gaia EDR3 view on galactic globular clusters. *Monthly Notices of the Royal
+Astronomical Society* 505, 5978–6002.
+
 
 Van Oosterom, A. and Strackee, J. (1983). The solid angle of a plane triangle. *IEEE Transactions on Biomedical
 Engineering* BME-30, 125–126.

@@ -98,3 +98,40 @@ estimates distances better than the DHV's standard practice (averaging parallaxe
 read's side: Luri et al.'s own advice is to stay with the parallax.
 
 ## Runs
+
+### Run 1 (9 December 2026, `runs/plx/plx.py`, output `plx.txt`)
+
+Data: the query in `runs/plx/query.adql` on the Gaia archive's TAP service (sync, CSV), 9 December 2026: 37,209 rows,
+sha256 `af0298aa6aa86dec1ef3e8c1b6544b662f67afa494d63d8e61c738356a1b34bc`; not committed. `gaiadr3-zeropoint` 0.1.0 gave the
+zero point for 34,632 stars (median −0.0204 mas), the global −0.017 the other 2,577. Members 21,009; control 152, scaled
+by area 0.1403, the field under 0.25% of every bin.
+
+| | prediction | result | |
+|---|---|---|---|
+| P1 | k in [1.0, 1.4], share of \|z\| > 3k ≤ 1.5%, every bin | k 1.056–1.126; 0.33–0.82% | not killed |
+| P2 | share ϖ ≤ 0 is the Gaussian's | 0, 0, 1.03 (0.78), 9.96 (10.03), 23.83 (25.16), 34.46 (36.55)% | not killed |
+| P3 | tail index of \|1/ϖ\| in [0.75, 1.25] for f ≥ 1; none ≤ 0 and max < 2 × median for f < 0.1 | 0.955 and 1.010; none, 1.31 | not killed |
+| P4 | IQR ratio 64/4: mean of 1/ϖ > 0.5, median of ϖ < 0.45 for f ≥ 1; mean < 0.45 for f < 0.1 | 1.116, 0.307; 0.939, 0.349; 0.239 | not killed |
+| P5 | the median within 2σ of Brown's 0.418; each bin's within 3 se + 0.015 | 0.4232 (bound ±0.049); bins −0.0067 to +0.0368 | not killed |
+| P6a | dropping ϖ ≤ 0 and averaging 1/ϖ overshoots by > 30% for f ≥ 0.5 | +272%, +159%, +55% | not killed |
+| P6b | Bailer-Jones r_med_geo within 5% for f < 0.2; > 15% off for f ≥ 1 | +0.7%, **+6.6%**; +93%, +92% | **killed** (f 0.1–0.2) |
+
+The median of all 21,009 parallaxes, negatives kept, is 0.4232 mas (se 0.0022), 0.005 from Brown's HST parallax; the
+inverse-variance mean (Luri et al.'s route, not judged) 0.4198. 1/median(ϖ) and the median of 1/ϖ ordered on the line
+closed through ∞ agree to every printed digit (2.363190824921 kpc), as they must. Every bin's median stays at the cluster's
+parallax while f runs from 0.05 to past 2; the reciprocal's tail has index 1 (0.96, 1.01), and the mean of 1/ϖ in groups of
+64 is no steadier than in groups of 4 (ratio 1.1 and 0.94 where finite variance gives 0.25), while the median's ratio is
+0.31 and 0.35. Dropping the non-positive parallaxes and inverting overshoots by 55–270%.
+
+P6b is killed by its letter: the prior's pull starts earlier than predicted, 6.6% at f 0.1–0.2 and 32% at 0.2–0.5. Where
+predicted it is large (+93% at f ≥ 1: the per-star distances sit near 4.6 kpc, the prior's, not the cluster's 2.4). The
+kill is the threshold, not the direction. Two notes: the two faint bins' medians sit 0.034–0.037 mas above the whole's
+(inside P5's bound, at about 3 standard errors in [1, 2)); a magnitude term in the zero point at G ≳ 19.5 is a known
+possibility (Lindegren et al. 2021) and is not chased here. P2's faint bins come in 1.3–2.1 points under the Gaussian's
+share, within the tolerance, the same direction as the higher medians.
+
+**Reading.** §7.2's exact statement holds on measured parallaxes: a reproduction of Lutz and Kelker, Bailer-Jones (2015)
+and Luri et al. (2018), nothing new. The seam (R1606): the read's median needs no declaration and finds the cluster at every
+f; a per-star distance with a mean needs a declared prior, and there the prior, not the parallax, sets the answer, sooner
+than predicted. The DHV's own standard route (average the parallaxes, invert once) stays on the read's side and also
+finds it (0.4198).

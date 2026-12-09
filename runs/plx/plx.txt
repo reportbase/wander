@@ -1,0 +1,56 @@
+rows 37209; gaiadr3-zeropoint 0.1.0
+zero point: package 34632 stars, global 2577; median zp -0.0204
+members 21009, control 152 (area factor 0.1403)
+median parallax 0.4232 mas, se 0.0022; k (all) 1.110
+
+bin f [0,0.1): N 554, field estimate 1.0 (0.18%)
+  P1: k 1.088, share |z|>3k 0.54% -> ok
+  P2: share <=0 0.00%, predicted 0.00% (tol 2.00) -> ok
+  P3: non-positive 0, max/median of 1/plx 1.314 -> ok
+  P4: IQR ratio 64/4, mean of 1/plx 0.239 -> ok
+  P5: bin median 0.4198 (se 0.0017), off the all-member median by -0.0033 -> ok
+  P6b: Bailer-Jones r_med_geo median 2.409 kpc (+0.7%), 554 stars -> ok
+
+bin f [0.1,0.2): N 2381, field estimate 2.0 (0.08%)
+  P1: k 1.090, share |z|>3k 0.55% -> ok
+  P2: share <=0 0.00%, predicted 0.00% (tol 2.00) -> ok
+  P5: bin median 0.4164 (se 0.0018), off the all-member median by -0.0067 -> ok
+  P6b: Bailer-Jones r_med_geo median 2.550 kpc (+6.6%), 2381 stars -> KILL
+
+bin f [0.2,0.5): N 6682, field estimate 4.5 (0.07%)
+  P1: k 1.112, share |z|>3k 0.82% -> ok
+  P2: share <=0 1.03%, predicted 0.78% (tol 2.00) -> ok
+  P5: bin median 0.4233 (se 0.0024), off the all-member median by +0.0002 -> ok
+  Bailer-Jones r_med_geo median 3.153 kpc (+31.8%), not judged
+
+bin f [0.5,1): N 5604, field estimate 5.1 (0.09%)
+  P1: k 1.126, share |z|>3k 0.55% -> ok
+  P2: share <=0 9.96%, predicted 10.03% (tol 2.00) -> ok
+  P5: bin median 0.4243 (se 0.0055), off the all-member median by +0.0011 -> ok
+  P6a: mean of 1/plx over plx>0 8.892 kpc vs 2.392  (+271.7%) -> ok
+  Bailer-Jones r_med_geo median 4.275 kpc (+78.7%), not judged
+
+bin f [1,2): N 4256, field estimate 5.6 (0.13%)
+  P1: k 1.105, share |z|>3k 0.33% -> ok
+  P2: share <=0 23.83%, predicted 25.16% (tol 2.00) -> ok
+  P3: Hill index of |1/plx| 0.955 -> ok
+  P4: IQR ratio 64/4: mean of 1/plx 1.116, median of plx 0.307 -> ok
+  P5: bin median 0.4599 (se 0.0121), off the all-member median by +0.0368 -> ok
+  P6a: mean of 1/plx over plx>0 6.190 kpc vs 2.392  (+158.8%) -> ok
+  P6b: Bailer-Jones r_med_geo median 4.607 kpc (+92.6%), 4256 stars -> ok
+
+bin f [2,inf): N 1532, field estimate 3.2 (0.21%)
+  P1: k 1.056, share |z|>3k 0.52% -> ok
+  P2: share <=0 34.46%, predicted 36.55% (tol 3.69) -> ok
+  P3: Hill index of |1/plx| 1.010 -> ok
+  P4: IQR ratio 64/4: mean of 1/plx 0.939, median of plx 0.349 -> ok
+  P5: bin median 0.4570 (se 0.0363), off the all-member median by +0.0339 -> ok
+  P6a: mean of 1/plx over plx>0 3.701 kpc vs 2.392  (+54.7%) -> ok
+  P6b: Bailer-Jones r_med_geo median 4.588 kpc (+91.8%), 1532 stars -> ok
+
+all members:
+  P5: median 0.4232 vs Brown 0.418 : diff +0.0052, bound 0.0494 -> ok
+  identity: 1/median(plx) 2.363190824921; median(1/plx), projective order 2.363190824921
+  inverse-variance mean parallax (Luri et al.'s route), not judged: 0.4198 mas
+
+killed: ['P6b']
