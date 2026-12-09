@@ -490,6 +490,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1606 (9 Dec 2026, Tom: "Just the tide has turned, we seem to now be looking for difference, not similarities", then "Yes,
   R1607 (9 Dec 2026, Tom: "The universe is its own memory, perhaps discreteness write become the memory and can be totaled if
   R1608 (9 Dec 2026, Tom: "Perhaps this is an organizing feature, as V becomes larger it's countability decreases.", then
+  R1613 (9 Dec 2026, Tom: "Infering a V other than H.  What is the penalty to get that wrong.", then "Yes, record it"):
+  V = H declared in every case, V* what is inferred; a wrong V* costs one factor in amounts (symmetric in levels, least at
+  the median, one bridge corrects it), a wrong drawing (c ≠ 1) costs the geometry (R215); PLX's prior as the measured
+  case. A pasted gravity hypothesis not taken (R1173, R1560, GRH). SPN after R1612; CLAUDE.md, the two vantages.
   R1612 (9 Dec 2026, Tom: "So the paper started out asking the question of where shv and dhv overlap, but now turns to the
   more interesting question about where they don't.", then "Yes, proceed"): the physics paper's finding is where the
   vantages part; the abstract and opening note say so, and §12.4 became §13 "Where the vantages part", seams sorted by
