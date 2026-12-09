@@ -1,0 +1,25 @@
+S1 M(q1 q2) = M(q1) M(q2), as polynomials (no scale even needed)   ok
+S1 M(w, g) is the turn scaled by w^2 + |g|^2: M^T M = (w^2+|g|^2)^2 I ok
+S1 Gibbs vectors: g12 = (g1 + g2 + g1 x g2)/(1 - g1.g2)            ok
+S2 f(T(s)) |det DT| = f(s) at 200 rational turns and points        ok
+S3 share inside slope r of the look = 1 - 1/sqrt(1 + r^2)          ok
+S3/N1 the median cap: r = sqrt(3)                                  ok
+S4 a triangle and its image under a rational turn: equal held pairs (500) ok
+S4 perturbed copies: pairs differ exactly when the excess differs (500) ok
+S4 check only: 2 atan2(N, D) = L'Huilier's excess (500)            ok
+S5 a lune of dihedral phi: share phi/(2 pi) of the hemisphere      ok
+N2 int_0^R r . r (1+r^2)^(-3/2) dr is unbounded                    ok
+N2 it grows as ln R (difference from asinh(R) - 1 + ... bounded)   ok
+N3 DHV mean polar angle over the hemisphere = 1 radian             ok
+     tan(1) = 1.557408, sqrt(3) = 1.732051, ratio 0.8992
+N3 tan(1) != sqrt(3): the mean angle and the median part           ok
+N3 DHV mean of cos(alpha) = 1/2, whose slope sqrt(3) is the median ok
+
+  S1   pi-free
+  S2   pi-free
+  S3   pi-free
+  S4   pi-free
+  S5   NEEDS pi or a transcendental
+
+Y1: not killed
+ALL OK

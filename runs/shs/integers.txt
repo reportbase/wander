@@ -1,0 +1,5 @@
+chains 10000; turns measured 239189 (every integer formed below 2^53)
+held: turns with any error: 0
+angle: chains exact at their last measured turn: 0 of 10000 (0.00%)
+  their slopes (most common): []
+Y3: not killed
