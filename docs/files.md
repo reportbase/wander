@@ -490,6 +490,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1606 (9 Dec 2026, Tom: "Just the tide has turned, we seem to now be looking for difference, not similarities", then "Yes,
   R1607 (9 Dec 2026, Tom: "The universe is its own memory, perhaps discreteness write become the memory and can be totaled if
   R1608 (9 Dec 2026, Tom: "Perhaps this is an organizing feature, as V becomes larger it's countability decreases.", then
+  R1614 (9 Dec 2026, Tom: "Yes, record it"): R215 against a pasted four-test attack: all four already proved (OFS
+  Propositions 3(a), 3(e), 5(d); R190, R1613); "an ellipse in another metric" answered by 3(g), the metric the turn's own,
+  so x² + y²/c² is V = H in other units. A paragraph in *Reads and Writes* §1 after Mercator's map. SPN after R1613.
   R1613 (9 Dec 2026, Tom: "Infering a V other than H.  What is the penalty to get that wrong.", then "Yes, record it"):
   V = H declared in every case, V* what is inferred; a wrong V* costs one factor in amounts (symmetric in levels, least at
   the median, one bridge corrects it), a wrong drawing (c ≠ 1) costs the geometry (R215); PLX's prior as the measured
