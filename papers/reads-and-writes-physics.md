@@ -124,7 +124,8 @@ close without π; a shot and a flock run with no trigonometric call; a cluster's
 by the median with no declaration, where a per-star distance with a mean needs a declared prior and, where the parallax
 is weak, follows it. In every seam found so far the numbers agree where both answer the same question; where they differ
 the two are answering different questions (a median against a mean, a present step against a carried average). §13
-collects the seams; none says which vantage is right.
+collects the seams. The paper is on the SHV's side (R1616): agreement in number is the expected baseline, and the case
+for the SHV is made by what it needs less of, and where it wins, at the size measured.
 
 Nothing here is new physics. Reading and writing describe the observer, not the world. What is offered is where each
 part of a known result lives: which parts a standpoint has, which parts need an amount carried in, and what crosses
@@ -2151,7 +2152,8 @@ where the line's carried π. [exact and float: SHS]
 The paper began by asking where the single hemispherical vantage (SHV) and the dual one (DHV) overlap: known results got
 again by the read's math, from one standpoint, slopes and the even turn, with no V (R1598; §12.3). With the numbers
 reproduced, the more telling question is where they part (R1606, R1612). The answer is mapped by what each needs (a total,
-π, a V, a record), never by which is right (R918, R1104): each does its own part.
+π, a V, a record). The paper takes the SHV's side (R1616): the numbers are expected mostly to agree (R1615), so the
+argument for the SHV is in what it needs less of and where that shows as a measured win, stated at its size.
 
 ### 13.1 Three kinds of seam
 
