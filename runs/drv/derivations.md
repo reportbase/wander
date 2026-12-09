@@ -112,3 +112,5 @@ the proof (harmonicity at each height; uniqueness through the circle).
 
 The nearest the SHV's picture comes to a shorter step is B's kernel at one height: dΩ/2π from a sheet's pull, no
 transform, 3 steps against the DHV's 3 (equal), and already in print as the solid-angle form of a sheet's pull.
+
+**Note, 9 December 2026 (RCP).** The Möbius form above is not 7 steps: uniqueness by the small turn's generator, d/ds[(1 + s²) f] = 0, needs no circle, so the form is (1) as SHV 1, (2) the slope's law unmoved by every tangent addition, (3) f = C/(1 + s²), (4) the total fixes C = 1/π: 4 steps, π-free until the last (`runs/rcp/check.py`).
