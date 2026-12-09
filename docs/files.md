@@ -501,6 +501,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   more interesting question about where they don't.", then "Yes, proceed"): the physics paper's finding is where the
   vantages part; the abstract and opening note say so, and §12.4 became §13 "Where the vantages part", seams sorted by
   kind (N needs, Q questions, # number; # empty). Earlier notes' "§12.4" mean §13 now. SPN after R1611; CLAUDE.md's thesis line.
+  VSK run 3 and `swarm-engine.js` (9 Dec 2026, Tom: "Proceed"): the swarm engine, one classic script defining SWARM_ENGINE
+  (`boundOfSlope`, `boundOfTurn`, `noise`, `unit`, `turn`, `anyHeading`, `vicsekStep`), the source for games' Shepherd,
+  which carries it verbatim between `// >>> copied from wander, unchanged: swarm-engine` and `// <<< end of swarm-engine`
+  (games' `tests/swarm-sync.mjs`). Change it here first. Checked against `vicsek.py` (V8–V11 not killed):
+  `node runs/vsk/engine-check.mjs` after `runs/vsk/engine-ref.py`. No page loads it in wander.
   PLX (9 Dec 2026, Tom: "Yes, proceed"): `plans/plx-plan.md`, `runs/plx/` (`presim.py`/`presim.txt` set two bands from the
   error model before data; `query.adql`, the Gaia TAP query, data not committed, sha256 in the plan; `plx.py` → `plx.txt`).
   The reciprocal's missing mean on Gaia DR3 parallaxes of NGC 6397: P1–P5, P6a not killed, P6b killed (the prior's pull

@@ -124,3 +124,32 @@ this fit, gives β = 0.45 or δ = 0.35.
 is 0.03 to 0.09, so run 1's standard errors from 4 seeds (0.0059 for the angle route at 3.375) were luck of the draw.
 The pair route's steps again made no trigonometric call. Run 1's V4 stays killed as written; with 16 seeds the two
 points that parted do not.
+
+## Run 3: the engine in JavaScript (predictions written 9 December 2026, before `swarm-engine.js` was run)
+
+Tom: "Proceed", to moving the flock held as pairs into one file shared by wander and games (`swarm-engine.js`, as
+`pool-engine.js` is). The file states the model in JavaScript; this run checks it is VSK's model, against `vicsek.py`.
+`runs/vsk/engine-check.mjs` loads the file as the games page will (a classic script), `engine-ref.py` gives the Python side.
+- **V8. Same model, no noise.** N = 400, L = 10 (ρ = 4), v = 0.03, the bound (1, 0) (η = 0), from one seeded state written
+  by Python: after 200 steps of the engine and of `step_angle` with η = 0, every place (mod L) and heading agree within
+  1e-9. Killed if any differs by more.
+- **V9. The noise is uniform in its turn.** For a = 0.3, 1.0 (η = 2) and 2.5 (past π/2), 200,000 turns drawn by `noise`:
+  the turn (measured by the check with one arctangent each, not the engine) passes a KS test against the uniform on
+  [−a, a] with p > 0.001, and the share of box points kept is within 1% of a/(2 sin a) (a ≤ π/2) or a/(2(1 − cos a)).
+  Killed if any fails.
+- **V10. No trigonometric call.** With the bound from `boundOfSlope`, 100 `vicsekStep`s at N = 400 make no call to Math's
+  sin, cos, tan, asin, acos, atan, atan2, exp or log (one cosine and one sine for `boundOfTurn`, once, outside the steps).
+  Killed if any is called.
+- **V11. The same order.** N = 400, L = 10, η = 2: v_a averaged over steps 1000–2000, 8 seeds each, the engine (its own
+  seeded generator) against `vicsek.py`'s angle route; they agree within three combined standard errors. Killed if not.
+
+## Results, run 3 (9 December 2026)
+
+`runs/vsk/engine-check.mjs` with `engine-ref.py` (output `engine-check.txt`; 27 s). **V8–V11 not killed.**
+- V8: after 200 steps at η = 0 the engine and `step_angle` agree within 1.33 × 10⁻¹⁴ in every place and heading.
+- V9: KS p 0.226, 0.111, 0.205 at a = 0.3, 1, 2.5; the share kept 0.50799, 0.59438, 0.69342 against 0.50758, 0.59420,
+  0.69400 (within 0.1%).
+- V10: no call to Math's sin, cos, tan, asin, acos, atan, atan2, exp or log in 100 steps at N = 400.
+- V11: v_a 0.7893 (0.0026) against the angle route's 0.7857 (0.0039), z = 0.78.
+
+`swarm-engine.js` is VSK's model, held as pairs, in the language the games page uses.

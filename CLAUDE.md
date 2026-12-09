@@ -108,6 +108,7 @@ In brief (each in full in `docs/files.md`):
 - `play-marbles.html`: **a bowl of marbles**
 - `flight.html`: **the corner in flight**
 - `pool-engine.js`: **the pool engine, shared with the games page**
+- `swarm-engine.js`: **the swarm engine, shared with the games page** (Shepherd; VSK's flock held as pairs)
 - `demos.html`: **the list of pages**
 - `essays.html`: **the essays' own page**
 - `explainers.html`: **the explainers' page**
@@ -201,6 +202,7 @@ merged with every point and tag kept (R1424); a new rule goes at the top of its 
 ### The engine and crowds
 - The pool engine is SHV in code: hold a direction as a pair from the strike to rest, never an angle on a shot's path; an angle only where a writer writes one (a challenge's degrees, a player's aim), turned to a pair once; readouts (`dir`, `turn`, `cut`) worked out only when read. (R1604)
 - The engine must keep one top: a new constant is a ratio of its unit (`RATIO`), never an amount; check with `__trick.scaleTest(4, __trick.refShots())`. (R1449)
+- The swarm engine is VSK's model held as pairs: a heading a pair, the noise a turn drawn as a pair within a bound given as a slope (or a writer's angle turned to a pair once); change `swarm-engine.js` here, then copy it into games; check with `runs/vsk/engine-check.mjs`. (VSK run 3)
 - For crowds, name each shortcut no nature allows and keep one top. (R1481)
 
 ## Read this first: keep the case of h, v, H, V
