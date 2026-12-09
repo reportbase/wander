@@ -147,7 +147,7 @@ merged with every point and tag kept (R1424); a new rule goes at the top of its 
 - Say a pivot's read is an SHV; never call a pivot's whole turn the DHV; aim each pivot's read at the next pivot. (R1405, R1390)
 - The one-hemisphere limit is the read's, never the shape's; "the interior is the near field" takes the reach to the outline as the thumb, never one link's circle; the SHV's limit is the pivots ahead, not the hemisphere behind. (R1398, R1431)
 - Never say the SHV competes with or beats the DHV; say what part each does. Never say the SHV discards or erases history; say the next write departs from the average. (R1104, R1439)
-- Say the median is the read's because it is present-tense, the mean the DHV's because it is carried; no agency in "read". (R1049)
+- Say the median is the read's because it is present-tense, the mean the DHV's because it is carried; real-time against historical is that split, following from the declaration (R1580): what is carried needs V, so never make it a primary axis of its own, and never say averaging the read's steps makes it Gaussian; no agency in "read". (R1049, R1605)
 - Never call a thing's own heat the DHV, or write geometry the DHV. (R1240, R1314)
 - Say a take, never a faceless read; a facing is a quarter turn. (R1106)
 
