@@ -121,6 +121,7 @@ Where two conflict, the later ruling stands. Grouped by topic on 8 Dec 2026 (Tom
 merged with every point and tag kept (R1424); a new rule goes at the top of its group.
 
 ### The sweep, the read and Ω
+- A total is declared (V = H, with π) or counted (finitely many discrete writes, no declaration; a count gives a size); an open sweep has neither (R1461), so never give the read a total; the world's state is the record of its writes, no separate ledger; never call the counted total the true one. (R1607)
 - A gradient is a rate the read has exactly; a potential is a total from the far end, fixed up to a constant, needing the vertical; name a gradient's chart (per s steepest at 1/√3, per ln s flat at the corner); following one moves the pivot, a write. (R1597)
 - Calculus inverts operations, the identities invert numbers: never call Ω × 1/Ω = 1 the fundamental theorem; its 1 is the thumb's (heat 1 at home), and the theorem puts the total at the far end, the vertical. (R1593)
 - Say the identities hold whatever the total (s × 1/s = 1, Ω × 1/Ω = 1): a read has the thumb's faceless 1 without the total; never say a read computes or performs the cancellation, or write Ω × 1/Ω = 1 as something performed. (R1592, R1322)
