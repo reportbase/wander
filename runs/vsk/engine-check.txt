@@ -1,0 +1,8 @@
+V8: largest difference after 200 steps at eta 0: 1.33e-14 -> not killed
+V9: a 0.3: KS D 0.00233 p 0.226; kept 0.50799 vs 0.50758 -> not killed
+V9: a 1: KS D 0.00269 p 0.111; kept 0.59438 vs 0.59420 -> not killed
+V9: a 2.5: KS D 0.00239 p 0.205; kept 0.69342 vs 0.69400 -> not killed
+V10: calls in 100 steps at N 400: 0 -> not killed
+V11: v_a engine 0.7893 (0.0026), vicsek.py angle 0.7857 (0.0039), z 0.78 -> not killed
+
+killed: none

@@ -142,3 +142,14 @@ Tom: "Proceed", to moving the flock held as pairs into one file shared by wander
   Killed if any is called.
 - **V11. The same order.** N = 400, L = 10, η = 2: v_a averaged over steps 1000–2000, 8 seeds each, the engine (its own
   seeded generator) against `vicsek.py`'s angle route; they agree within three combined standard errors. Killed if not.
+
+## Results, run 3 (9 December 2026)
+
+`runs/vsk/engine-check.mjs` with `engine-ref.py` (output `engine-check.txt`; 27 s). **V8–V11 not killed.**
+- V8: after 200 steps at η = 0 the engine and `step_angle` agree within 1.33 × 10⁻¹⁴ in every place and heading.
+- V9: KS p 0.226, 0.111, 0.205 at a = 0.3, 1, 2.5; the share kept 0.50799, 0.59438, 0.69342 against 0.50758, 0.59420,
+  0.69400 (within 0.1%).
+- V10: no call to Math's sin, cos, tan, asin, acos, atan, atan2, exp or log in 100 steps at N = 400.
+- V11: v_a 0.7893 (0.0026) against the angle route's 0.7857 (0.0039), z = 0.78.
+
+`swarm-engine.js` is VSK's model, held as pairs, in the language the games page uses.
