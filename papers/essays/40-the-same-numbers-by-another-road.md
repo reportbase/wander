@@ -143,7 +143,8 @@ separate trick for each field. It has one stage, read from one standpoint, and t
 
 With the numbers reproduced, R1606 turned the question round: "we seem to now be looking for difference, not
 similarities." The physics paper's §13 maps where the two vantages part, by what each needs (a total, π, a V, a record),
-never by which is right (R918, R1104). Every seam found so far is one of two kinds, and the third is empty.
+and the series is on the SHV's side (R1616): with the numbers expected to agree, the argument is in what each road
+needs. Every seam found so far is one of two kinds, and the third is empty.
 
 **Needs (N): the same number by another structure.** The DHV states a share as a fraction of the whole and needs the
 whole declared; the read has the heat and the identities (s × 1/s = 1) whatever the total. The DHV adds angles and calls
