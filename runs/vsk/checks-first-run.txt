@@ -1,0 +1,8 @@
+V2  the noise turn as a pair, read back as an angle here only
+  eta 0.1000  KS p 0.531  max|angle|/a 0.999999  acceptance 0.4545 (predicted 0.5002, off 9.13%)  |pair|-1 max 3.3e-16
+  eta 1.0000  KS p 0.411  max|angle|/a 1.000000  acceptance 0.4545 (predicted 0.5215, off 12.83%)  |pair|-1 max 3.3e-16
+  eta 2.9000  KS p 0.044  max|angle|/a 1.000000  acceptance 0.4545 (predicted 0.7303, off 37.76%)  |pair|-1 max 3.3e-16
+  eta 6.2832  KS p 0.014  max|angle|/a 0.999997  acceptance 0.4545 (predicted 0.7854, off 42.13%)  |pair|-1 max 3.3e-16
+  (acceptance counts every point drawn in a batch, the batch overshoot included; see the note in the plan)
+V3  one step at eta = 0, N = 400, L = 10, same positions and headings
+  heading pairs: max |diff| 3.33e-16   positions: max |diff| 0.00e+00
