@@ -2105,6 +2105,7 @@ right (R918, R1104). A row is a seam found by a run, the same question answered 
 | A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | VSK |
 | A flock's order | | v_a averaged over thousands of steps, a carried quantity; its exponent needs a fitted far end | VSK, R1605 |
 | A rate against a total | a gradient, exactly | a potential, from the far end, needing the vertical | R1597 |
+| How much of a size V is counted | addresses about 1 + ln(V/H): every unit to the corner, then levels in ratios; per unit falling as 1/s | a counted total of writes (R1607); the holographic bound's count goes as area, ordinary matter's as volume; which law, open | R1608 |
 
 In every row so far the numbers agree where both answer the same question; they differ only where the two answer different
 questions (a median against a mean, a present step against a carried average). A difference in a number for the same

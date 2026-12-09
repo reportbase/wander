@@ -489,6 +489,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1605 (9 Dec 2026, Tom: "Yes, record it"): real-time against historical is R1049's present-tense against carried, following
   R1606 (9 Dec 2026, Tom: "Just the tide has turned, we seem to now be looking for difference, not similarities", then "Yes,
   R1607 (9 Dec 2026, Tom: "The universe is its own memory, perhaps discreteness write become the memory and can be totaled if
+  R1608 (9 Dec 2026, Tom: "Perhaps this is an organizing feature, as V becomes larger it's countability decreases.", then
+  "Yes, record it"): as V grows less of it is counted, more read in ratios; the read's addresses grow as ln V (count per
+  unit falling as 1/s), the holographic bound's count as area, ordinary matter's as volume; which law a counted total
+  follows is open. A row in the physics paper §12.4. SPN after R1607; CLAUDE.md, the first group.
   not infinite", then "Yes, record it"): the world's state is the record of its writes; a total is declared (V = H, π) or
   counted (finitely many discrete writes, no declaration); an open sweep has neither (R1461). Sharpens R1605. A Bekenstein
   bound reproduction is named, not planned. SPN after R1606; CLAUDE.md, the first group.
