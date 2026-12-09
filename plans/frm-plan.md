@@ -137,3 +137,22 @@ reduction:
 - **D5, Machin in integers.** Tangent addition, (a + b)/(1 − ab), in exact fractions: 1/5 added to itself four times,
   then 1/239 taken away, is exactly 1, the corner, with no π, angle or transcendental.
 - Kill **KD**: any of D1–D5 fails in exact arithmetic.
+
+### Run 2: part D (9 December 2026)
+
+`runs/frm/frm_d.py` → `runs/frm/frm_d.txt`. **Not killed.** D1: the chain rule carries ds/(1 + s²) to dh/(h² + v²) on
+the chord, 2dt/(1 + t²) on the arc by half-slope and dθ on the angle, the first three rational in their coordinates. D2:
+every chart totals π/2. D3: the near field totals π/4, the partial sums 1, 2/3, 13/15, 76/105, 263/315, … alternating
+about it, each a rational. D4: the quarter arc's length element in the half-slope chart is the weight, 2dt/(1 + t²). D5:
+1/5 by tangent addition gives 5/12, 37/55, 120/119; less 1/239 it is exactly 1, (120·239 − 119)/(119·239 + 120) =
+28561/28561.
+
+One fault in the check, not the prediction, kept on the record: the first run printed D4 False and "KD killed: True"
+(`frm_d_first.txt`), because sympy left the length element as 2/√(t⁴ + 2t² + 1) and did not factor the root to 1 + t².
+The check was changed to compare squares (both sides positive); the prediction and the arithmetic are unchanged.
+
+**What part D shows, plainly.** One weight, every chart; the chain rule moves it between them, and the integral, π/2,
+is the one thing no chart changes. The angle chart is the only one whose density is flat, and the only one whose
+coordinate is transcendental: π paid at every point. The slope, chord and half-slope charts keep every coordinate
+rational and the density rational: π paid once, at the declared total. Machin reaches the corner in integers with no
+integral at all. Each step is classical and trivial; the assembly is not found stated (R1619).

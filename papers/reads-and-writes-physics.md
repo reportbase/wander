@@ -377,6 +377,15 @@ drawing of the same turn, a square root a direction, V = H declared. The chord c
 well: one frame, two laws told apart by the weight, as FWD found on LIGO (§9). A reading; the identities are textbook,
 the chord's weight a change of variable, barycentric coordinates its classical name (Möbius 1827).
 
+**One weight, π paid once** (R1619; FRM part D) [exact]. The chain rule carries the turn's weight from chart to chart:
+1/(1 + s²) per unit slope, 1/(h² + v²) on the chord, 2/(1 + t²) on the arc by half-slope, and 1 on the angle. The
+integral from horizontal to vertical is π/2 in every chart, the one quantity no chart changes. The angle is the only chart
+with a flat weight and the only one with a transcendental coordinate, θ = arctan s: the DHV pays π at every point, and the
+rational charts pay it once, at the declared total. The classical routes to π are these charts: Archimedes the arc's
+length (the half-slope weight), Madhava–Leibniz the heat over the near field, and Machin the exchange, tangent addition
+landing in integers on the corner (1/5 four times less 1/239 is 28561/28561). The pieces are classical and trivial, and the
+package is obscure; *Reads and Writes* now leads with it ("The foundation: h, v and 1").
+
 **Two rotations** (*Reads and Writes*, R1595). A turn is not the same motion for the two vantages. For the DHV a
 rotation adds an angle, θ ↦ θ + a, a shift of the even measure, and it needs V = H declared. For the SHV a turn is
 tangent addition on slopes, a real Möbius map, and it leaves the even turn's map unmoved: z = i goes to
@@ -2191,6 +2200,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | A share of the sweep or the hemisphere | its heat and the identities (s × 1/s = 1), whatever the total | the share as a number, E/(2π) or of π/2; needs the total declared | N | SHX, SHS, R1592, R1603 |
 | A turn | tangent addition on a held pair or quaternion; exact on integer turns | an angle added; a transcendental call a turn | N | SHX, SHS |
 | A direction held as two shares | the chord h + v = 1, h = 1/(1 + s): no root, no V; the turn's weight on it dh/(h² + v²), rational, median at the corner | the arc h² + v² = 1, a square root a direction, V = H declared; the weight the even angle | N | FRM, R1617 |
+| Where π is paid | once, at a declared total: every coordinate (s, h, t) and the weight rational | at every point: the angle θ = arctan s, the weight flat | N | FRM part D, R1619 |
 | A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
 | A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
 | A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | N | VSK |
