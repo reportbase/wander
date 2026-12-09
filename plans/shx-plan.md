@@ -64,3 +64,58 @@ normality (Fisher; Rider 1960 on the median of Cauchy samples, from memory); exa
 homogeneous coordinates and quaternions in graphics for the same reason as X3; R1049 (the median the read's, the mean
 the DHV's). Searched before calling anything new: a statement that a single vantage, the projective line without its
 total, is closed under its operations without π.
+
+## Results (9 December 2026, after the predictions above were committed)
+
+Scripts and outputs in `runs/shx/`: `check.py` (Part 1, M1–M3; `check.txt`), `rounding.py` (X2, X4; `rounding.txt`),
+`integers.py` (X3; `integers.txt`, first run `integers-first-run.txt`), `integers_diag.py` (a diagnostic after X3;
+`integers_diag.txt`), `sampler.py` (M4; `sampler.txt`).
+
+**X1 not killed.** E1–E5 hold, each expression scanned for π and every transcendental function and none found; E6, the
+share as a number, is the only one with an arctangent and π. E4: the rational test and the arctangent agree on 4000
+pairs of rational arcs. E3: q = √2 − 1 and the eighth point from g_e(e) = q, with g_e carrying each eighth point to the
+next and the last to 1. E5: the order-three map keeps the weight and permutes the three regions; the check first asked
+for the order A → B → C, an order guessed in the script and not in this plan, and failed; the map runs A → C → B (the
+look's region goes to the second axis's), fixed and recorded in the script.
+
+**X2 killed.** The float64 pair and the angle route are not within a factor of 3: the angle route's median error is
+2.1 to 4.2 times the pair's in every bin, over 3 at N = 10⁴ (horizon, 3.01) and in all three bins at N = 10⁶ (3.38,
+4.24, 3.31), and the gap grows with N. The second half stands: both are worse at home and at the horizon (about 10⁻¹²
+to 10⁻¹¹) than at the corner (10⁻¹⁵ to 10⁻¹³), the (1 + s²)/s amplification. The reading: the pair is the more
+accurate route on general float chains by a factor of 2 to 4, not "the same"; the correction made before writing this
+plan (that the length-keeping pair's rounding is only a direction error like the angle's) was right about the form and
+wrong about the size, and the claim first made in chat (smaller error) was nearer. Where the angle route loses its extra
+factor (each step's atan rounding, the sum, the wrap by a rounded π) was not separated: unchecked. The reference, the
+pair in 80-bit long double, agrees with mpmath at 60 digits to 1.4 × 10⁻¹⁸ on chains of 10⁴.
+
+**X3 killed, both halves.** First run (`integers-first-run.txt`): the stop tested the integers after the powers of two
+were taken out, and the angle route was counted by turns, not by chains as written; both fixed to the plan's words. Then:
+the float64 pair erred on 20 turns (19 chains) of 597 866, and the diagnostic finds every first error where a product
+a·v or a·h had passed 2⁵³ while the pair's integers had not: the pair is exact while its products stay below 2⁵³, a bound
+the plan did not state. The angle route ended exactly on the exact slope on 8.7% of chains (prediction: at most 1%):
+it lands by rounding on short floats (3, ±½, 0, the most common), not by exact arithmetic; per turn 13.6%. Fractions
+and the integer pair agree on all 33 288 turns of 2000 chains.
+
+**X4 not killed.** The pair makes no transcendental call; the angle route makes N + 2 (1002, …, 1 000 002).
+
+**M1–M3 not killed.** The median is the corner by the exchange alone; ∫₀^X s·f(s) ds = (C/2) ln(1 + X²), unbounded for
+every C; the angle mean on the quarter turn is π/4 (the scan finds π), its slope 1.
+
+**M4 not killed.** With no π in the draws: the median's distance from 1 falls with fitted exponent −0.471 (−0.5 ± 0.1);
+the spread of the batch means has exponent +0.011 (threshold for "does not fall", set in the script before it ran:
+above −0.1), and their median grows by about 1.4 a decade (3.9 at 10², 9.5 at 10⁶), near (2/π) ln 10 = 1.47, the
+half-Cauchy's logarithmic drift. The median's spread constant, sd × √n = 1.62 at 10⁶, against π/2 = 1.571 from
+1/(2 f(1)): the total, recorded.
+
+**Searched** (standard web search, snippet depth): the invariant measure on the projective line under Möbius turns is
+the Cauchy, its constant a normalization (known); Cayley's rational parametrization of turns (known); Rider (1960, JASA
+55, 322) for the median's variance, π²/(4n) for the full Cauchy (known; the half-Cauchy's here gives π/(2√n)). Not
+found: a statement that a single vantage, the projective line without its total, closes under all its operations
+without π, with the total the one door.
+
+**What SHX shows.** The vantage exists as a structure of its own: turns, the corner, splits, comparison of arcs and the
+plane's shares and thirds all close in rational and algebraic numbers, with π only where the share becomes a number on
+the line (R1602). Rounding: on rational data the pair is exact while its products fit, and the angle route is not; on
+general float data the pair is better by a factor of 2 to 4 and makes no transcendental call. The mean and the median:
+the DHV's mean angle π/4 and the SHV's median slope 1 are the same point; the median is had with no π and settles as
+n^(−1/2), the mean in slopes does not exist and its batches drift as a logarithm.

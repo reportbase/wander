@@ -1,0 +1,11 @@
+       n  median |med-1|  sd(med)*sqrt(n)  IQR of means  median of means
+     100       9.462e-02           1.4522         2.512            3.897
+    1000       3.371e-02           1.5169         2.679            5.213
+   10000       1.061e-02           1.6034         3.884            7.054
+  100000       3.874e-03           1.5837         3.022            8.565
+ 1000000       1.231e-03           1.6195         2.685            9.492
+
+median: fitted exponent -0.471 (predicted -0.5 +- 0.1)
+batch means: fitted exponent of their spread 0.011 (a mean that settled would give -0.5)
+the median spread constant sd*sqrt(n) at n = 10^6: 1.6195; 1/(2 f(1)) = pi/2 = 1.5708 (a total: recorded, not a kill)
+M4: not killed

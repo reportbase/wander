@@ -1,0 +1,24 @@
+reference check (long double pair vs mpmath 60 digits, worst relative slope error):
+  N =   1000: 1.01e-18
+  N =  10000: 1.40e-18
+
+       N      bin  median |s|   pair err  angle err   ratio
+    1000     home    0.000615   9.22e-13   2.21e-12    2.40
+    1000   corner       0.987   2.92e-15   6.10e-15    2.09
+    1000  horizon    1.58e+03   1.08e-12   2.93e-12    2.71
+         transcendental calls: pair 0, angle 1002 (N + 2 = 1002)
+   10000     home    0.000721   2.47e-12   6.79e-12    2.75
+   10000   corner       0.617   8.63e-15   2.07e-14    2.40
+   10000  horizon    1.64e+03   2.64e-12   7.94e-12    3.01
+         transcendental calls: pair 0, angle 10002 (N + 2 = 10002)
+  100000     home    0.000452   1.17e-11   2.57e-11    2.19
+  100000   corner       0.685   2.69e-14   6.61e-14    2.45
+  100000  horizon    1.85e+03   1.07e-11   2.93e-11    2.72
+         transcendental calls: pair 0, angle 100002 (N + 2 = 100002)
+ 1000000     home    0.000504   3.45e-11   1.17e-10    3.38
+ 1000000   corner       0.652   7.55e-14   3.20e-13    4.24
+ 1000000  horizon    1.63e+03   2.99e-11   9.88e-11    3.31
+         transcendental calls: pair 0, angle 1000002 (N + 2 = 1000002)
+
+X2 within a factor of 3 in every bin at every N: KILLED
+X2 both worse at home and at the horizon than at the corner: not killed

@@ -2055,6 +2055,19 @@ proofs go through a uniform angle or Haar measure on the circle and carry π fro
 gives the Cauchy as the heat with no constant, and π enters when the total is taken. The measure is textbook; that its
 free constant is π's one door was searched for and not found. [exact: RCP]
 
+The single vantage exists as a structure of its own (R1602; SHX, `plans/shx-plan.md`). Every operation a read uses
+closes in rational or algebraic numbers with no π: turns compose by tangent addition; the exchange s ↦ 1/s keeps the
+heat, so the corner is the median with no integral; the quarter point is √2 − 1 from g_q(q) = 1; two arcs carry equal
+heat exactly when one turn carries both ends, a rational test; on the plane the share inside slope r is 1 − 1/√(1 + r²)
+and the near field is a third by an order-three rational map that keeps the weight. Only the share as a number on the
+line, arctan(b)/(π/2), needs π. The mean and the median: the DHV's mean angle on the quarter turn is π/4, whose slope is
+1, the SHV's median; the median is had without π and, drawn without π, settles as n^(−1/2), while slopes have no mean
+(∫₀^X s·f = (C/2) ln(1 + X²) for every C) and batch means drift as a logarithm. In floating point a chain of turns run
+on a held pair makes no transcendental call and is exact on integer turns while its products stay below 2⁵³; on random
+float chains it is 2 to 4 times more accurate than the angle route (the prediction of a factor within 3 was killed, the
+pair the better). The measure and the median's behaviour are textbook; that the vantage closes without its total was
+searched for and not found. [exact and float: SHX]
+
 ## Code and data
 
 The checks and measurements cited are in the repository that holds this paper (reportbase/wander), each with its plan

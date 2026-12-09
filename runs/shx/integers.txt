@@ -1,0 +1,7 @@
+chains 10000, turns measured 597866 (each while the integers stayed below 2^53)
+pair: turns with any error: 20
+angle: turns where tan(theta) equals the exact slope: 78961 of 582450 (13.557%)
+angle: chains exact at their last measured turn: 872 of 10000 (8.72%)
+  the slopes those chains ended on (most common): [(Fraction(3, 1), 188), (Fraction(-1, 2), 177), (Fraction(-3, 1), 176), (Fraction(1, 2), 166), (Fraction(0, 1), 165)]
+fractions vs the integer pair: 33288 of 33288 turns agree (a chain stops at the horizon, where s has no value)
+X3: KILLED
