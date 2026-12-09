@@ -141,6 +141,7 @@ merged with every point and tag kept (R1424); a new rule goes at the top of its 
 - Never mention the inscribed or central sweep. (R889)
 
 ### The two vantages
+- The SHV and the DHV are very different and largely accomplish the same thing: one turn in two charts (angle, slope) with one even weight, so every chart-free number is shared; they part where a quantity depends on the chart or a completed whole (a mean, a total, a record, a prior). Say so as a reading, never as a new result. (R1615)
 - V = H is declared in every case; what is inferred is V*: a wrong V* costs one factor in amounts (symmetric in levels, least at the median, one bridge corrects it); drawing V at other than H costs the geometry (no turn, no Cauchy at the corner); never call an inferred completion part of the observation. (R1613)
 - The metric is the turn's own (OFS Proposition 3(g)): an ellipse at c ≠ 1 made constant in x² + y²/c² is V = H in other units, never a second geometry; any c can be renamed 1, but the drawing at c ≠ 1 and the turn never share a metric. (R1614)
 - The two vantages rotate differently: the DHV adds an angle (needs V = H); the SHV turns by tangent addition, which leaves the even map unmoved and moves the paint; never call a shift of the SHV's map a turn: it is parallax, the pivot moved. (R1595)
