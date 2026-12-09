@@ -41,3 +41,34 @@ statement that the invariant weight is π-free up to its constant and that the c
 DRV counted the SHV's Möbius route for C at 7 steps, its uniqueness "going back through the circle". The small-turn
 argument does not go through the circle; a dated note is added to DRV (its verdict on C, equal, does not change: its
 shorter SHV route was already 4 steps).
+
+## Results (9 December 2026; `python3 -I runs/rcp/check.py`, output `runs/rcp/check.txt`, every step ok)
+
+- **Q1 not killed.** On the line, f(g_a(s))·g_a′(s) = f(s) for every a holds as an identity of rational functions; the
+  small turn's generator is 1 + s², and the smooth densities it leaves unmoved are C/(1 + s²) with C free. No
+  expression before the total holds π.
+- **Q2 not killed.** On the plane, with turns written by Cayley's rational parametrization (no angle), the 2D Cauchy
+  (1 + s₁² + s₂²)^(−3/2) is unmoved by each of the three one-parameter turns that generate every turn; the small turn
+  about the look forces a function of ρ = s₁² + s₂², and a tilt then forces 2(1 + ρ)G′ + 3G = 0, so
+  G = C(1 + ρ)^(−3/2), C free. No expression before the total holds π.
+- **Q3 not killed.** Every step before the total leaves C free; the total fixes it, C = 1/π on the line and 1/(2π) on
+  the plane, and it is the only step with π.
+
+What it rests on: a smooth density (a measure without one needs the longer Haar argument). Searched (two web
+searches, snippet depth): the invariant measure ds/(1 + s²), its uniqueness via Haar measure on the circle and the
+normalization 1/π are textbook, and Knight (1976), McCullagh (1996) and Kato and McCullagh characterize the Cauchy by
+Möbius invariance with the constant carried throughout; a statement that the invariant weight is proved with no π and
+no angle, stopping at a free constant that is the one place π enters, was not found at that depth.
+
+**What it says.** The Cauchy's shape, on the line and on the plane, is proved by rational algebra and one derivative,
+with no angle, no π and no total, and the proof stops at a free constant. The textbook's Cauchy is that weight with a
+total declared; its usual proofs (a uniform angle, then the tangent; Haar measure on the circle) carry π from their
+first step because they go through the angle. So Tom's reversal holds: the π-free proof is what gives the Cauchy
+reimagined, the heat with no constant, and π enters only when the total is taken. A reproduction of a textbook measure;
+the reading (the free constant as π's one door) was searched for and not found.
+
+**DRV corrected.** DRV counted the SHV's Möbius route for its target C at 7 steps, its uniqueness "going back through
+the circle". The small-turn argument does not: (1) the pair unmoved by turns; (2) so the slope's law is unmoved by every
+tangent addition; (3) the generator gives (1 + s²) f constant; (4) the total fixes the constant. 4 steps, equal to the
+polar proof, and π-free until the last. DRV's verdict on C (equal) stands; its remark that the Möbius form is longer is
+withdrawn (a dated note there).

@@ -2046,6 +2046,15 @@ convention, ħ or a rationalized 4π (7). The prediction that every total is the
 totals of laws laid over the stage, the Gaussian's √π in a walker's passage times and the faced law's π (Lambert's,
 Born's). [exact: PIT]
 
+The reimagined Cauchy has a proof of its own with no π (R1601; RCP, `plans/rcp-plan.md`). A turn acts on slopes by
+tangent addition, s ↦ (s + a)/(1 − a·s), a rational map; 1/(1 + s²) is unmoved by every such map, as an identity of
+rational functions, and the small turn's generator 1 + s² leaves unmoved only C/(1 + s²), C free. On the plane, with
+turns written by Cayley's rational parametrization, the same steps give C(1 + s₁² + s₂²)^(−3/2). Every step leaves C
+free; only the total fixes it, 1/π on the line and 1/(2π) on the plane, and that is the one step with π. The textbook's
+proofs go through a uniform angle or Haar measure on the circle and carry π from the first step. So the π-free proof
+gives the Cauchy as the heat with no constant, and π enters when the total is taken. The measure is textbook; that its
+free constant is π's one door was searched for and not found. [exact: RCP]
+
 ## Code and data
 
 The checks and measurements cited are in the repository that holds this paper (reportbase/wander), each with its plan

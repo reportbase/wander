@@ -1,0 +1,13 @@
+ok  line, existence: f(g_a(s)) g_a'(s) = f(s) for every a
+ok  line, uniqueness: generator s**2 + 1; invariant density C1/(s**2 + 1)
+    the constant, only from the total: C = 1/pi  (pi enters here: True)
+ok  plane, existence under the Cayley turn about axis 0
+ok  plane, existence under the Cayley turn about axis 1
+ok  plane, existence under the Cayley turn about axis 2
+    generators (small turns): [(-2*s1*s2, -2*s2**2 - 2), (2*s1**2 + 2, 2*s1*s2), (-2*s2, 2*s1)]
+    the turn about the normal gives 2*s1*Derivative(ff(s1, s2), s2) - 2*s2*Derivative(ff(s1, s2), s1) = 0: f unmoved along circles about the look, so f = G(s1^2 + s2^2)
+    a tilt gives -2*s2*(2*s1**2*Subs(Derivative(G(_xi_1), _xi_1), _xi_1, s1**2 + s2**2) + 2*s2**2*Subs(Derivative(G(_xi_1), _xi_1), _xi_1, s1**2 + s2**2) + 3*G(s1**2 + s2**2) + 2*Subs(Derivative(G(_xi_1), _xi_1), _xi_1, s1**2 + s2**2)) = 0
+ok  plane, uniqueness: the tilt's condition is -2 s2 [2(1 + rho) G' + 3G] = 0 (checked: difference 0); G = C1/(rho + 1)**(3/2)
+ok  plane, f2 satisfies div(f X) = 0 for all three small turns
+    the constant, only from the total over the plane: C = 1/(2*pi)  (pi enters here: True)
+ALL OK

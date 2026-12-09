@@ -92,3 +92,5 @@ the plan's count: as short where they are the DHV's route in another chart, long
 names is not the step that carries the proof. R918's second kind of test, on these three, comes out against the
 framing's being simpler to derive; it may still be simpler to read (one law in three roles, §12.3), which is a reading
 and is not what was counted. Nothing new fell out.
+
+**Note, 9 December 2026 (RCP).** The Möbius form of C's SHV route is 4 steps, not 7: the small turn's generator gives (1 + s²)·f constant directly, without going back through the circle, π-free until the total fixes the constant (`plans/rcp-plan.md`). C's verdict, equal, stands; the remark that the Möbius form is longer is withdrawn.
