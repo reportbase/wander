@@ -1,0 +1,32 @@
+E1 g_a o g_b = g_((a+b)/(1-ab))                            ok
+E1 the heat is kept by every turn                          ok
+E2 f(1/s)/s^2 = f(s)                                       ok
+E2 the exchange fixes the corner s = 1 and swaps [0,1] with [1,oo] ok
+E3 g_q(q) = 1 gives q = sqrt(2) - 1                        ok
+E3 eighth point e from g_e(e) = q                          ok
+E3 g_e carries each eighth point to the next, ending at 1  ok
+E3 check: q = tan(pi/8), e = tan(pi/16) (check only)       ok
+E4 rational test = arctangent check on 4000 pairs of arcs  ok
+E5 share inside slope r = 1 - 1/sqrt(1+r^2)                ok
+E5 (s1,s2) -> (s2/s1, 1/s1) keeps the weight               ok
+E5 the map has order three (it permutes the three axes)    ok
+   images: {'A': ['C'], 'B': ['A'], 'C': ['B']}
+E5 the map permutes the three regions (60 000 points)      ok
+E6 share of [0,b] = atan(b)/(pi/2)                         ok
+M1 median = corner (E2 alone; no integral)                 ok
+M2 int_0^X s f(s) ds = (C/2) ln(1+X^2)                     ok
+M2 it grows without bound for every C > 0                  ok
+M3 angle mean on the quarter turn = pi/4                   ok
+M3 its slope tan(pi/4) = 1, the corner                     ok
+
+  E1     pi-free
+  E2     pi-free
+  E3     pi-free
+  E4     pi-free
+  E5     pi-free
+  E6     NEEDS pi or a transcendental
+  M3 the mean NEEDS pi or a transcendental
+
+X1 (E1-E5 pi-free, E6 not): not killed
+M3: the mean needs pi: True
+ALL OK
