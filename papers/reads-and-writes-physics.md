@@ -362,6 +362,21 @@ it [exact, to 10⁻³¹].
 one read whose points add: z₁ + z₂. A real Möbius map of the chart (a turn, a change of thumb, the reciprocal) carries
 the Cauchy family into itself and moves only its point. So sums of reads and reciprocals of reads stay reads.
 
+**h, v and 1: four ways to fill the 1** (R1617, R1618; FRM) [exact]. Two parts set against one whole are set four ways,
+and which is fixed by how the parts stand. End to end on one line they add, the **chord** h + v = 1 (two balls touching,
+the thin lens, parallel resistors, a centre of mass, R + T, the energy a head-on collision keeps and passes). Square to each
+other, as one thing's legs, their squares add, the **arc** h² + v² = 1 (the thumb's legs, Born's two-state amplitudes,
+Lorentz's β² + 1/γ² = 1, energy–momentum, Fresnel's amplitudes). The larger capped is the **square**, max(h, v) = 1, the
+corner's chart and no law's. A ratio against its inverse is the **exchange**, x · 1/x = 1 (the lever, Snell, RUT's
+supplement). Malus holds one thing in two: amplitudes on the arc, intensities on the chord, since the heat 1/(1 + s²) is h²
+on the arc. FRM's census of seventeen rows found each where its parts put it, the form named first. The chord is the read's
+own frame: a direction held as shares of its sum, h = 1/(1 + s), v = s/(1 + s), needs no root and no V, and the turn's even
+weight sits on it as dh/(h² + v²) = dh/(1 − 2hv), rational, symmetric in h ↔ v, 1 at the ends and 2 at the corner, its
+median at the corner and its quartiles at 1/√2 and 1 − 1/√2; π/2 enters only as its declared total. The arc is the DHV's
+drawing of the same turn, a square root a direction, V = H declared. The chord carries the sum share's weight, dh, as
+well: one frame, two laws told apart by the weight, as FWD found on LIGO (§9). A reading; the identities are textbook,
+the chord's weight a change of variable, barycentric coordinates its classical name (Möbius 1827).
+
 **Two rotations** (*Reads and Writes*, R1595). A turn is not the same motion for the two vantages. For the DHV a
 rotation adds an angle, θ ↦ θ + a, a shift of the even measure, and it needs V = H declared. For the SHV a turn is
 tangent addition on slopes, a real Möbius map, and it leaves the even turn's map unmoved: z = i goes to
@@ -2175,6 +2190,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | The middle on the sphere | the median cap slope √3, algebraic; the mean cosine ½ meets it | the mean polar angle 1 radian, slope tan 1 = 1.557, 10% off | Q | SHS |
 | A share of the sweep or the hemisphere | its heat and the identities (s × 1/s = 1), whatever the total | the share as a number, E/(2π) or of π/2; needs the total declared | N | SHX, SHS, R1592, R1603 |
 | A turn | tangent addition on a held pair or quaternion; exact on integer turns | an angle added; a transcendental call a turn | N | SHX, SHS |
+| A direction held as two shares | the chord h + v = 1, h = 1/(1 + s): no root, no V; the turn's weight on it dh/(h² + v²), rational, median at the corner | the arc h² + v² = 1, a square root a direction, V = H declared; the weight the even angle | N | FRM, R1617 |
 | A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
 | A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
 | A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | N | VSK |
@@ -2503,6 +2519,8 @@ McCullagh, P. (1996). Möbius transformation and Cauchy parameter estimation. *T
 
 Mikkola, S. and Tanikawa, K. (1999). Explicit symplectic algorithms for time-transformed Hamiltonians.
 *Celestial Mechanics and Dynamical Astronomy* 74, 287–295.
+
+Möbius, A. F. (1827). *Der barycentrische Calcul*. Leipzig: J. A. Barth.
 
 Núñez-Yépez, H. N., Guillaumin-España, E. and Gonzalez-Villanueva, A. (1998). Newtonian approach for the
 Kepler-Coulomb problem from the point of view of velocity space. arXiv:physics/9809028.

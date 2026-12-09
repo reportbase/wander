@@ -1,0 +1,36 @@
+FRM, part C: the turn's weight on the chord h + v = 1
+C1 weight per unit h = 1/(h^2+v^2): True ; h^2+v^2 = 1-2hv on the chord: True
+C2 symmetric h<->v: True ; ends, corner = [1, 1, 2] ; one critical point at [1/2] -> True
+cumulative W(h) = atan(2*h - 1) + pi/4
+C3 total = pi/2 -> True
+C4 W(1/2) = total/2: True
+C5 quartiles at h = 1 - 1/sqrt2, 1/sqrt2: True ; slopes there -1 + sqrt(2) 1 + sqrt(2)
+C6 sum share dh: median 1/2, quartile 1/4: True
+integer slopes s = 0..4 on the chord, h and the weight: [(0, 1, 1), (1, 1/2, 2), (2, 1/3, 9/5), (3, 1/4, 8/5), (4, 1/5, 25/17)]
+KC killed: False
+
+FRM, part F: the census
+F1 two balls touching            predicted chord     found ['chord']  ok
+F2 thin lens                     predicted chord     found ['chord']  ok
+F3 resistors in parallel         predicted chord     found ['chord']  ok
+F4 centre of mass on a bar       predicted chord     found ['chord']  ok
+F5 two outcomes                  predicted chord     found ['chord']  ok
+F6 interface power R + T         predicted chord     found ['chord']  ok
+F7 head-on elastic collision     predicted chord     found ['chord']  ok
+F8 one thumb's legs              predicted arc       found ['arc']  ok
+F9 Born, two-state               predicted arc       found ['arc']  ok
+F10 Lorentz                      predicted arc       found ['arc']  ok
+F11 energy-momentum              predicted arc       found ['arc']  ok
+F12a Malus, amplitudes           predicted arc       found ['arc']  ok
+F12b Malus, intensities          predicted chord     found ['chord']  ok
+F13 Fresnel, amplitudes          predicted arc       found ['arc']  ok
+F14 lever balance                predicted exchange  found ['exchange']  ok
+F15 Snell                        predicted exchange  found ['exchange']  ok
+F16 RUT supplement               predicted exchange  found ['exchange']  ok
+F17 the capped chart             predicted square    found [square]; also identically []  ok
+P3 F7 = F13 squared, one algebra: True ; (h-v)^2 + 4hv = (h+v)^2: True
+P4 heat 1/(1+s^2) = h^2 on the arc: True
+KF1 killed: False ; KF2 killed: False
+
+note (not tested): tangent addition (a+b)/(1-ab) composes turns; velocity addition (a+b)/(1+ab) composes boosts;
+      the 1 stands beside the product in both, its sign the only difference.
