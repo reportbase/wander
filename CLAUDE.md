@@ -140,6 +140,7 @@ merged with every point and tag kept (R1424); a new rule goes at the top of its 
 - Never mention the inscribed or central sweep. (R889)
 
 ### The two vantages
+- V = H is declared in every case; what is inferred is V*: a wrong V* costs one factor in amounts (symmetric in levels, least at the median, one bridge corrects it); drawing V at other than H costs the geometry (no turn, no Cauchy at the corner); never call an inferred completion part of the observation. (R1613)
 - The two vantages rotate differently: the DHV adds an angle (needs V = H); the SHV turns by tangent addition, which leaves the even map unmoved and moves the paint; never call a shift of the SHV's map a turn: it is parallax, the pivot moved. (R1595)
 - Neither vantage is clean: name the declaration each rests on. The read never has a V: it declares its thumb the median, which lays the near field in proportion and the far field in ratios; set that beside the DHV's assigned V = H. Only a completed shape held whole, V and H known, declares nothing. (R1580, R1578)
 - Trigonometry is the DHV's because it declares V equal to H, which creates the unit circle; a read has no V and no trig: never give the reader an angle or a trigonometric function, state its results in s, and never set a trig form down without the declaration named, marked the writer's. (R1577, R1579, R793)
