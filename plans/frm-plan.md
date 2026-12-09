@@ -86,3 +86,34 @@ Composition laws carry the 1 beside the product: tangent addition (a + b)/(1 −
 ## Runs
 
 (Results below this line.)
+
+### Run 1 (9 December 2026)
+
+`runs/frm/frm.py` → `runs/frm/frm.txt` (sympy 1.14, exact).
+
+**Part C: not killed.** C1–C6 all hold exactly. The weight per unit h on the chord is 1/(h² + v²) = 1/(1 − 2hv); it is 1
+at both ends, 2 at the corner, its one critical point h = ½; the cumulative weight is arctan(2h − 1) + π/4, total π/2 (the
+arctangent and the π enter only with the total); the median is at h = ½; the quartiles at 1 − 1/√2 and 1/√2 (slopes
+√2 ∓ 1). At integer slopes the chord point and its weight are rational: s = 0, 1, 2, 3, 4 give h = 1, ½, ⅓, ¼, ⅕ and
+weight 1, 2, 9/5, 8/5, 25/17.
+
+**Part F: not killed.** All seventeen rows reduce to the predicted form and to no other: seven chords (contact, thin lens,
+parallel resistors, centre of mass, two outcomes, R + T, the head-on collision's energy), seven arcs (the thumb's legs,
+Born, Lorentz, energy–momentum, Malus's amplitudes, Fresnel's amplitudes, and with them Malus's intensities on the chord),
+three exchanges (the lever, Snell, RUT's supplement), and the capped chart the one square. P2 holds: no physics row is a
+square. P3 holds: the head-on collision's energy shares are Fresnel's normal-incidence amplitudes squared with the masses
+for the indices, and (h − v)² + 4hv = (h + v)². P4 holds: the heat 1/(1 + s²) is h² on the arc, so squaring the arc's legs
+puts them on the chord.
+
+**What this shows, plainly (R1203).** The census is mostly bookkeeping: several rows hold by definition (two outcomes, a
+normalized state, the thumb's legs) and none tests physics beyond the textbook law it starts from. What it shows is the
+sorting: in every row the form was named from how the parts stand before the reduction, and the reduction agreed. Two parts
+added along one line (lengths, conductances, powers, counts, energies) give the chord; one thing's components square to each
+other (legs, amplitudes, four-vectors) give the arc; a balance gives the exchange; the cap is a chart, not a law. Malus
+shows one thing in both: its amplitudes on the arc, their intensities on the chord. Nothing was searched in the
+literature for the sorting as a statement; each identity is textbook, and the chord's weight is a change of variable of the
+Cauchy (barycentric coordinates, Möbius 1827, are the chord's classical name). A reading, kept as R1618; the chord's weight
+as R1617.
+
+**Note (not tested).** Tangent addition (a + b)/(1 − ab) composes turns and velocity addition (a + b)/(1 + ab) composes
+boosts: the 1 stands beside the product in both, its sign the one difference.

@@ -532,6 +532,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   known) and Earth flybys (`flybys.csv` from Turyshev and Toth 2010's copy of Anderson et al. 2008's table; `flyby.py` →
   `flyby.txt`; E4, E5 added to `exact.py`). s·b = GM/v∞²: four of five within 0.13%; F1 is killed by Galileo (0.62%); F2,
   the corner, is not killed.
+  FRM (9 Dec 2026, Tom: "Yes.  I think the various was v and h and 1 appears together is interesting and possibly foundational
+  for shv."): `plans/frm-plan.md`, `runs/frm/` (`frm.py` → `frm.txt`, sympy, exact). Part C: the turn's weight on the chord
+  h + v = 1 is dh/(h² + v²), 2 at the corner, median there, total π/2 only declared (R1617). Part F: seventeen laws sorted
+  into chord, arc, square and exchange by how their parts stand, every one as predicted (R1618). Not killed. Physics paper §2
+  and a §13.2 row; *Reads and Writes* §0 step 4 now says the chord loses nothing as a frame.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is

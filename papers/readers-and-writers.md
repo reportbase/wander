@@ -434,7 +434,7 @@ kept, and the legs stay its shares, h² + v² = 1, in every direction. That is t
 circle drawn, and it is not free: a sweep that is one motion repeated, continuous, and comes back after a full turn keeps exactly one inner product, and in it the length is h² + v² = 1 with the legs square (the
 archived *Observation from Somewhere*, Proposition 3(g); R263, R547). So the premise is that the turn is a rigid motion
 that returns. Kept in the sum measure instead (h + v = 1) the picked point would stand on a straight edge, in the
-largest-component measure on a square, and each gives another heat per unit of slope; only the round one gives step 5's.
+largest-component measure on a square, and each, taken as the length the turn keeps, gives another heat per unit of slope; only the round one gives step 5's. As a frame to hold a direction the chord loses nothing: h = 1/(1 + s), v = s/(1 + s) needs no root, and the same turn's heat sits on it as dh/(h² + v²), rational, 2 at the corner and 1 at the ends, its median at the corner (FRM, R1617).
 Every rational direction with rational shares comes from one half-slope t, h = (1 − t²)/(1 + t²), v = 2t/(1 + t²)
 (G3). Counted by its own heat the sweep is even, since nothing else is there to count it against (R327, R331).
 
