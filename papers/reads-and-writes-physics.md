@@ -1386,6 +1386,26 @@ film's d/λ added in quadrature, and names the loss only once the film is taken 
 height in gravity (R1315), met again in optics. Both κ and d/λ are ratios unmoved by scaling; what tells them apart is
 which feature depends on which. [data: ABR]
 
+### 6.6 A deflection in half-slopes [exact, data]
+
+Rutherford's law is usually reached the long way. Solve the orbit equation for an inverse-square repulsion; read the
+hyperbola's asymptotes, b = (d/2)·cot(θ/2), where d is the head-on closest approach; then dσ = 2πb|db| and
+dΩ = 2π sinθ dθ, and half-angle identities give dσ/dΩ = (d/4)²/sin⁴(θ/2). In the deflection's half-slope s = tan(θ/2) the
+same law takes one cancellation and the exchange. Under the force the velocity runs on a circle of radius R = k/(mvb)
+(Hamilton's hodograph). While the particle is deflected by θ, its position turns through the supplement, whose half-slope
+is 1/s: the supplement is the exchange. The velocity's change is a chord of that circle, 2R/√(1 + s²) seen from the circle
+and 2v·s/√(1 + s²) seen from the two velocities, so the square roots cancel and **s·b = d/2**. The corner, a 90°
+deflection, sits at b = d/2, where the deflection and the position's turn are equal. A beam even in area then puts the
+count past s at N(>s) ∝ 1/s²; between two half-slopes the ratio (s₂/s₁)² needs no π, which enters only with the beam's
+area, a declared total. Per solid angle this is (d/4)²(1 + s²)²/s⁴, the same function as (d/4)²/sin⁴(θ/2). Checked
+symbolically, and on Coulomb trajectories integrated in pairs (s·b/(d/2) = 0.9999995 for b from 0.1d to 5d, the
+difference being the start's finite distance) [exact]. On Geiger and Marsden's 1913 counts (Table II, 150° to 15°, about a
+factor of 5000 in count) the quotient by the law stays within 0.90–1.29 of its median for gold and 0.93–1.53 for silver.
+The silver count at 15° kills the ±50% predicted, the rise at small angles the paper itself notes; the free power of s in
+the tail is −3.97 and −4.20 against −4 [data: RUT]. The scattered law is not the stage (the beam is even in area, not in
+turn), and the hodograph is the DHV's circle; what the half-slopes take away is the orbit's solution and the trig. A
+reproduction; the seam is in §13.
+
 ## 7. Distance
 
 ### 7.1 Parallax is a sum of reads [exact]
@@ -2148,6 +2168,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | The middle on the sphere | the median cap slope √3, algebraic; the mean cosine ½ meets it | the mean polar angle 1 radian, slope tan 1 = 1.557, 10% off | Q | SHS |
 | A share of the sweep or the hemisphere | its heat and the identities (s × 1/s = 1), whatever the total | the share as a number, E/(2π) or of π/2; needs the total declared | N | SHX, SHS, R1592, R1603 |
 | A turn | tangent addition on a held pair or quaternion; exact on integer turns | an angle added; a transcendental call a turn | N | SHX, SHS |
+| A deflection by an inverse-square pull | the half-slope s = (d/2)/b from one chord cancellation; the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
 | A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
 | A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | N | VSK |
 | A flock's order | none: the read has the present step, not its history | v_a averaged over thousands of steps, a carried quantity; its exponent needs a fitted far end | Q | VSK, R1605 |
@@ -2357,6 +2378,9 @@ Gaia Collaboration, Smart, R. L. et al. (2021). Gaia Early Data Release 3: the G
 Gauss, C. F. (1828). Disquisitiones generales circa superficies curvas. *Commentationes Societatis Regiae Scientiarum
 Gottingensis Recentiores* 6, 99–146.
 
+Geiger, H. and Marsden, E. (1913). The laws of deflexion of α particles through large angles. *Philosophical Magazine*
+Series 6, 25, 604–623.
+
 Ghosh, A. and Kumar, A. (2005). Experimental measurement of mixed state geometric phase by quantum interferometry
 using NMR. arXiv:quant-ph/0509139.
 
@@ -2377,6 +2401,9 @@ Haff, P. K. (1983). Grain flow as a fluid-mechanical phenomenon. *Journal of Flu
 
 Hagley, E. W. and Pipkin, F. M. (1994). Separated oscillatory field measurement of hydrogen 2S₁/₂–2P₃/₂ fine structure
 interval. *Physical Review Letters* 72, 1172–1175.
+
+Hamilton, W. R. (1847). The hodograph, or a new method of expressing in symbolical language the Newtonian law of
+attraction. *Proceedings of the Royal Irish Academy* 3, 344–353.
 
 Hammer, S. (1945). Estimating ore masses in gravity prospecting. *Geophysics* 10(1), 50–62.
 
@@ -2479,6 +2506,9 @@ Regge, T. (1961). General relativity without coordinates. *Il Nuovo Cimento* 19,
 
 Rodrigues, O. (1840). Des lois géométriques qui régissent les déplacements d'un système solide dans l'espace. *Journal de
 Mathématiques Pures et Appliquées* 5, 380–440.
+
+Rutherford, E. (1911). The scattering of α and β particles by matter and the structure of the atom. *Philosophical
+Magazine* Series 6, 21, 669–688.
 
 Schumacher, R. A. and Tarbet, B. (2009). A short Foucault pendulum free of ellipsoidal precession. arXiv:0902.1829.
 

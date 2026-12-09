@@ -1,0 +1,9 @@
+E1: chord(1/s) - 2R/sqrt(1+s^2) = 0; s = [R/v]; s*b - d/2 = 0
+E2: dsigma/dOmega in slopes minus (d/4)^2/sin^4(theta/2) = 0; slope form d**2*(s**2 + 1)**2/(16*s**4)
+E3: b/d   0.1: half-slope 4.99999750, s*b/(d/2) 0.99999950 -> ok
+E3: b/d  0.25: half-slope 1.99999900, s*b/(d/2) 0.99999950 -> ok
+E3: b/d   0.5: half-slope 0.99999950, s*b/(d/2) 0.99999950 -> ok
+E3: b/d     1: half-slope 0.49999975, s*b/(d/2) 0.99999950 -> ok
+E3: b/d     2: half-slope 0.24999988, s*b/(d/2) 0.99999950 -> ok
+E3: b/d     5: half-slope 0.09999995, s*b/(d/2) 0.99999950 -> ok
+E3 corner: at b = d/2 the half-slope should be 1 (above).  killed: none

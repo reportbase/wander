@@ -514,6 +514,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in eight parts by `MOD(random_index, 8)` because the archive returns at most 50,000 rows a query; `plx2.py` → `plx2.txt`;
   `faint1.py` → `faint1.txt` binned run 1 by G for P7's number before the run). P1–P6a and P6b′ are not killed; P7 is killed
   by sign: the faint offset is field-dependent, −0.030 here against +0.038.
+  RUT (9 Dec 2026, Tom: "Yes, proceed", to a messy DHV proof made short by the SHV): `plans/rut-plan.md`, `runs/rut/`
+  (`exact.py` → `exact.txt`, symbolic and trajectories in pairs; `gm1913.csv`, Geiger and Marsden's Table II transcribed
+  from the page image, two series; `rut.py` → `rut.txt`). Rutherford's law in half-slopes: s·b = d/2 by one chord
+  cancellation, the supplement the exchange, the corner at b = d/2, the count past s ∝ 1/s². R2 and R3 are not killed;
+  R1 is killed by silver at 15° (×1.53, against ×1.5). Physics paper §6.6 and a §13.2 row; SPN after PLX run 2.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is
