@@ -1800,6 +1800,18 @@ square root. In three dimensions whether two balls touch is still one sum on the
   direction reads alike whatever the distance along it, so the face, a perturbation of the round, is read only from a
   new standpoint (a look kept, a write) with a new thumb, or by ranging (*Reads and Writes* §9, R1331).
 
+- **A flock held as pairs.** The Vicsek model (Vicsek et al. 1995): each of N points moves at one speed and takes the
+  average heading of those within r, itself included, plus a uniform turn of at most η/2 either way. The paper averages
+  through angles, atan2 of the summed sines and cosines; that sum is the neighbours' pairs added, so each heading is held
+  as a pair, the sum divided once by its length, and the noise a turn (p, q) composed by tangent addition, (cp − sq,
+  cq + sp), drawn uniform in its sector by rejection against the bound pair (cos η/2, sin η/2), the writer's (η is given
+  as an angle), one cos and one sin a run. Uniform in the angle is the paper's declared law, kept; it is not the stage's.
+  The two routes agree to 3 × 10⁻¹⁶ in one step and in v_a against η (ρ = 0.4, N = 400 and 4000) and against ρ (L = 20,
+  η = 2) within the seeds' scatter, the pairs with no trigonometric call in 3.65 × 10⁹ particle-steps. Neither route,
+  through a straightest-line fit, gives the paper's exponents (β 0.16 to 0.20 against 0.45 ± 0.07; δ 0.07 to 0.09 against
+  0.35 ± 0.06); the published fit's choices are not in its text, and whether the transition is continuous is contested
+  at larger sizes (Grégoire and Chaté 2004). A reproduction of the model, not of its exponents (VSK). [simulation]
+
 ## 11. Where the sort failed
 
 Predictions are written before the runs, so some fail. The ones that teach most:

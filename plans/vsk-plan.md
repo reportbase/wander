@@ -116,3 +116,11 @@ this fit, gives β = 0.45 or δ = 0.35.
 
 - **V4b.** N = 4000, ρ = 0.4, η = 2.375 and 3.375, 16 new seeds a route (500–515), 5000 + 3000 steps: the two routes' v_a
   agree within three combined standard errors at both. Killed if either parts by more.
+
+## Results, run 2 (9 December 2026)
+
+`runs/vsk/run2.py` (`run2.jsonl`, `run2.txt`, `run2.log`). **V4b not killed.** η = 2.375: angle 0.6278 (0.0085), pair
+0.6393 (0.0121), z = −0.78; η = 3.375: angle 0.3048 (0.0214), pair 0.3259 (0.0136), z = −0.84. A seed's own spread there
+is 0.03 to 0.09, so run 1's standard errors from 4 seeds (0.0059 for the angle route at 3.375) were luck of the draw.
+The pair route's steps again made no trigonometric call. Run 1's V4 stays killed as written; with 16 seeds the two
+points that parted do not.

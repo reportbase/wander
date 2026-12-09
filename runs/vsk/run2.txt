@@ -1,0 +1,3 @@
+eta 2.375  angle 0.6278 (0.0085)  pair 0.6393 (0.0121)  z -0.78  sd of a seed: angle 0.0340, pair 0.0482
+eta 3.375  angle 0.3048 (0.0214)  pair 0.3259 (0.0136)  z -0.84  sd of a seed: angle 0.0855, pair 0.0544
+pair trig calls in steps: [(('cos', 1), ('sin', 1))]
