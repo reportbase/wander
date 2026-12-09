@@ -2039,7 +2039,12 @@ two shares (*Reads and Writes* §1); it has no even weight on directions, so it 
 textbook has that weight, the Cauchy, only as a probability law normalized by 1/π and used through its total. The SHV
 holds it as the stage, the heat 1/(1 + s²) with no constant, read whole from one standpoint, and lets π in only where a
 total or a V is declared. Since it changes no number, what can be tested is that claim itself: that each result holds
-without π, or takes π from a declaration that can be named (PIT, `plans/pit-plan.md`).
+without π, or takes π from a declaration that can be named (PIT, `plans/pit-plan.md`). On the 39 results that are the
+textbook's by construction, two agents traced every π: 10 results hold none, 10 only totals, and no π comes from the
+geometry or the heat itself; the rest take π from a declared V, nearly always a period in radians (14), or a
+convention, ħ or a rationalized 4π (7). The prediction that every total is the stage's own was killed: three π are
+totals of laws laid over the stage, the Gaussian's √π in a walker's passage times and the faced law's π (Lambert's,
+Born's). [exact: PIT]
 
 ## Code and data
 

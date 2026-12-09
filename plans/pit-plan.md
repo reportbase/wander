@@ -57,3 +57,41 @@ paper and its plan and record my reading beside it; the agents' classes are coun
 P1 not killed: R1600's claim holds on the paper's results: π enters physics here only as a total, a declared V or a
 convention, each named. P1 killed: each O is a place where the geometry or the heat itself carries π, and R1600's
 statement is to be narrowed there (for Tom).
+
+## Results (9 December 2026; `runs/pit/class-1.md` (U5–U27), `runs/pit/class-2.md` (U28–U48))
+
+| | U5–U27 (21) | U28–U48 (18) | all 39 |
+| --- | --- | --- | --- |
+| N, no π | 3 | 7 | 10 |
+| every π a total (T) | 8 | 2 | 10 |
+| any V | 5 | 9 | 14 |
+| any C | 5 | 2 | 7 |
+| any O | 1 (U9) | 0 | 1 |
+
+(A unit can hold V and C both; the rows other than N and all-T overlap.)
+
+**The O, read.** U9 (a Brownian walker from height h lands as the Cauchy of scale h; the passage times have no mean).
+The landing's 1/π is the even weight's total (T). The agent's O is the √π of the first-passage (Lévy) law
+h/√(4πDt³)·e^(−h²/4Dt), the Gaussian heat kernel's total over the line: not the even weight's, not an angle, not a
+convention. What the unit states, that the passage times have no mean, needs only the law's t^(−3/2) tail, not its
+constant; but the class is set by the π's source, and the Gaussian's total is none of T (the even weight's), V or C.
+It stays O.
+
+**Borderline, recorded.** The second agent classed two π as T that the letter of T would make O: U39's πL (the
+hemisphere's projected solid angle, the total of the faced law 1/(1 + s²)², Lambert's) and U41's 1/π in ζ's law
+1/(π(1 + |ζ|²)²) (the Fubini–Study measure, Born's weight's total). Like U9's, each is a total of a law laid on the
+stage (a face, a Gaussian), not of the stage itself. Counted as the agent classed them; by the letter O would be 3.
+
+- **P1 KILLED**, by U9, and by the letter by U39 and U41 too. π enters the paper's results only as a total, a declared V
+  or a convention, but "a total" has to include the totals of the laws laid over the stage (the Gaussian of a
+  diffusion; the faced law of Lambert and Born), not only the even weight's. R1600's "π enters only where a total or a
+  V is declared" holds if the total may be any law's; it does not hold if it means the stage's alone.
+- **P2 not killed.** 20 of the 39 units (13 needed) hold no π or only totals: the stage's own results need no V.
+- Not predicted, seen: V is the most common source (14 units), and it is nearly always a period in radians (Poisson
+  summation's 2π, Kepler's 4π², a phase 2πnd/λ, a rate per orbit) or an angle the result is stated in; C is ħ, the
+  rationalized 4π of Gauss's law, an angular wavenumber, and the parsec.
+
+**What it says.** No π in the paper's physics comes from the geometry or the heat itself: each is a total, a declared V
+(mostly a period in radians) or a convention. The prediction was killed on its wording, which allowed only the stage's
+own total: three π are totals of laws laid on the stage, the Gaussian's √π and the faced law's π. Whether R1600 is to
+say "a total of any law laid on the stage" is for Tom.
