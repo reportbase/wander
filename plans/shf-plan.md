@@ -36,8 +36,8 @@ of faces. No sum over the whole sphere is taken: a field is a sum over pivots' h
 - **Y2, faces summed until they cancel.** Spin faces at p with Σnᵢ = 0 give the weight N/2 in every direction, so the
   field of a mass read through them is (N/2)·M/D² along its direction, exactly, for any mass placed (a point, a ball);
   with Σnᵢ ≠ 0 a dipole term (Σnᵢ · e)/2 · M/D² remains. Lambert faces at the vertices of a regular solid leave a residue
-  in the field, nonzero for the tetrahedron, octahedron and icosahedron (RAD's spreads √3, 1.17557, 1.09545 as the
-  ratio of the largest to the smallest weight). Exact for spin; the Lambert residue numeric to 30 digits.
+  in the field, nonzero for the octahedron's 6, the icosahedron's 12 and the dodecahedron's 20 vertices (RAD's spreads √3,
+  1.17557, 1.09545 as the ratio of the largest to the smallest weight). Exact for spin; the Lambert residue numeric to 30 digits.
 - **Y3, the reader's own slope.** A reader crossing the field at speed β has spacetime direction k = (1, βu): its
   time–space slope is β, and light stands at the corner, β = 1. Its coupling to the field is h_μν k^μ k^ν, and for a
   static mass:
