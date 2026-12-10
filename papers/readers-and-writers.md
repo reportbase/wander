@@ -121,7 +121,7 @@ linearized general relativity, light bent twice the Newtonian angle, matching Ca
 0.9σ (TNS); and a moving mass bends light as the moving-lens formula has it (QFC). Every number is the classical one;
 none is new and none differs. The roads part in what each needs: no π in the field, the metric, the coupling or the bend,
 π entering only where a total over directions is declared; one hemisphere per face, never the sphere held whole; the
-bend closing algebraically. That is the SHV's case at the size measured (R1616), fewer declarations for the same numbers.
+bend closing algebraically. That is the SHV's case at the size measured (R1625), fewer declarations for the same numbers.
 Both roads stop at the same two places: the tensor is put in rather than derived from the faces, and the nonlinear part
 (Mercury's perihelion, strong fields) is out of reach of a sum. The account is in *Reads and Writes in Physics* §6.4.2
 and §13.4; the picture of reads all the way down, R1621, in "Two cycles, one stage" below. **Checked** (exact; Cassini
