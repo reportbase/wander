@@ -48,3 +48,23 @@ chord · u over directions is the Newtonian field); W̄ = ½ for balanced spin p
 ## Runs
 
 (Results below this line.)
+
+### Run 1 (10 December 2026)
+
+`runs/toy/toy.py` → `runs/toy/toy.txt` (numpy, seed 20261210, about 60 s; 4 × 10⁷ addresses per ball distance). T1–T3
+hold; **T4 killed (KT)**. A simulation: it shows the idea coherent, not that nature works this way.
+
+- **T1 holds.** The take pointed at the ball to 6 × 10⁻⁶ to 3.5 × 10⁻⁴ rad; its size against ½ · N · M/D²: 1.0079,
+  0.9770, 0.9976, 1.0233, 1.0558 at D = 10, 20, 40, 70, 100 (z +1.48, −2.99, −0.17, +0.97, +1.61; D = 20 inside three by
+  0.01); log-log slope −1.9785, inside −2 ± 0.03. No inverse square was put in: the reads see only the chord a ray cuts.
+- **T2 holds.** Inside the shell, at 0, 0.3 and 0.6 of its radius, the composite's take is zero within 0.1 standard
+  errors (each standard error about 1% of what 20,000 unbalanced reads would give). One smallest thing alone at the
+  centre reads (2π/3) n along its facing, for the spin face and for Lambert's, within 1.6 standard errors: the part feels
+  the shell in its face, the composite does not.
+- **T3 holds.** Random facings: spread 0.625 → 0.018 (spin) and 1.566 → 0.047 (Lambert) from N = 10 to 10,000, exponents
+  −0.515 and −0.507; balanced spin pairs 7 × 10⁻¹⁶; balanced Lambert pairs 1.001 → 0.034, exponent −0.493.
+- **T4 killed.** The take's relative standard error at fixed N·K grew as 0.0053, 0.0079, 0.0140, 0.0236, 0.0329 over
+  D = 10 to 100, log-log slope 0.80, outside 1.0 ± 0.1. The cost grows with distance, but more slowly than D over this
+  range. The D¹ law was the far limit, where the ball falls on a vanishing share of addresses; at D = 10 to 100 the ball
+  still covers enough of each focused face's addresses, and the chord's own spread adds a part that does not grow with D.
+  Whether the slope reaches 1 farther out was not tested.

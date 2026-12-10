@@ -190,6 +190,15 @@ its facing is 1/(1 + t²), and its facings summed are the unpolarized state, fac
 sphere through the half-angle, so even two opposite facings cancel it exactly, where a face cut off at its hemisphere
 needs every facing.
 
+**A toy world.** Tom asked for a toy to show the idea could work (TOY, `plans/toy-plan.md`; a simulation, so it shows the
+idea hangs together, not that nature is built this way). In it only the smallest things read: each has a face and reads
+through it at a few thousand addresses, drawn where its face looks, and all it sees is how far a ray runs through a
+ball. Nothing computes a pull. Twenty thousand of them in faced pairs, summed, give Newton's pull on a ball, pointed at
+it and falling as the inverse square (slope −1.98) at the size Newton gives. Inside a hollow shell their sum is zero,
+the shell theorem, though each one alone feels the shell along its face. The price came out too: a far ball falls between
+addresses, so the sum's noise grows with distance; I predicted it would grow as the distance itself and it grew more
+slowly (as its 0.8 power over the range run), a killed prediction.
+
 **What the check found.** The second step has been run in exact arithmetic (RAD, `plans/rad-plan.md`, predictions
 committed first; nothing killed). Lambert's cosine summed over every facing is π in every direction, to thirty digits off
 the axis. A disc summed that way takes (1 − cos α)/2 of the sky, the faceless take: its falloff kept (the inverse
