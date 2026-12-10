@@ -190,6 +190,14 @@ its facing is 1/(1 + t²), and its facings summed are the unpolarized state, fac
 sphere through the half-angle, so even two opposite facings cancel it exactly, where a face cut off at its hemisphere
 needs every facing.
 
+Tom put the point in a child's terms: "Facings are just the direction something is  faced, you can't face all directions
+at one.  A child knows that.  Thats why gravity is thought this be weird, it does not have a facing, but it actually
+does, it's just that the facings cancel each other out." And of the two ways of holding it: "Shv is all about the face,
+dhv regards it as secondary." The classical road starts from the whole sphere, where the faces have already been summed
+away, so a pull with no face looks like the natural case and a look like the special one. The single standpoint starts
+from the face and has to show how faces sum to nothing; having done it, it can say where the facelessness comes from,
+and it would notice if the sum did not quite come out even (R1623).
+
 **A toy world.** Tom asked for a toy to show the idea could work (TOY, `plans/toy-plan.md`; a simulation, so it shows the
 idea hangs together, not that nature is built this way). In it only the smallest things read: each has a face and reads
 through it at a few thousand addresses, drawn where its face looks, and all it sees is how far a ray runs through a

@@ -384,6 +384,18 @@ The take is the composite's. The smallest discrete thing has a facing and is an 
 through that face. The one smallest faced thing physics knows exactly, spin-½, has the weight 1/(1 + t²) along a
 direction at half-slope t from its facing, and its facings summed are the faceless unpolarized state (SML). For
 composites the two cycles stay apart as above; at the smallest scale the take is a read.
+
+*A facing is a direction faced* (R1623; Tom: "This treats totally makes facings click for me.  Facings are just the direction something is  faced, you can't face all directions at one.  A child knows that.  Thats why gravity is thought this be weird, it does not have a facing, but it actually does, it's just that the facings cancel each other out"; then "Shv is all about the face, dhv regards it as secondary"). A facing is the direction something faces,
+and nothing faces every direction at once. A pull is not without facings: its parts' facings cancel. How they cancel is
+exact: spin-½ faces cancel in any balanced set, a pair included; a sharper face, its weight to the power 2j, only on a
+spherical 2j-design, the tetrahedron for the square, the icosahedron for the fourth power, none of the regular solids for
+the sixth (QFC); a face cut off at its hemisphere never quite cancels in a finite set (RAD). Faceless is a sum that comes
+out even, not the absence of a face. The SHV takes the face as primary: a read is one standpoint facing one way, its
+hemisphere in slopes, and the rest is built from it. The DHV takes it as secondary: it holds the sphere whole, and a
+facing is a choice of coordinates on it, summed away before anything is said, which is why its totals carry π. So a pull
+is natural to the DHV, which starts from the cancelled state, and the SHV must earn it, going from the faces to their
+cancellation (SHF); both reach the same numbers (R1622), and only the SHV can say where the facelessness comes from or
+notice if the cancellation were not complete. **Reading.**
 **This is a hypothesis, the paper's central one, not a result and not a claim that anything is or is not real (R900).**
 
 **What already stands behind it.**
