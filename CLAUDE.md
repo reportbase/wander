@@ -172,6 +172,7 @@ merged with every point and tag kept (R1424); a new rule goes at the top of its 
 - Take examples that are cleanly Cauchy-based; do not use the heart. (R1346)
 
 ### Gravity
+- Each discrete thing consists of discrete things; a take's lack of facing is that composition, faces summed until they cancel. The smallest discrete thing has a facing, is an SHV, and its take is laid on the stage through that face; R1173 holds for composites. Still "a way to think about gravity". (R1621)
 - Start with write geometry alone, add the read, then the bookkeeping; say the read's density and gravity's density; never call gravity's take the DHV. (R1234)
 - Say "gravity's take, laid on a plane, has the stage's form", never that gravity "uses" the Cauchy; ease of derivation persuades, it is not evidence. (R1240)
 - Never call a pull or a place with no facing a read; say they share the stage. Do not build out the write for its own sake; never say gravity is a read. (R1173)

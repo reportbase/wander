@@ -1677,6 +1677,14 @@ corner, and those are where a two-outcome measurement's even spread falls; with 
 within √3 real, within 1.5538 complex). No read meets any of these spreads (R1558). [exact: PFL, QRC, ISD, FCL; the sort
 a reading]
 
+**The smallest faced thing, and the faceless state as its facings summed** (R1621; SML, exact). A spin-½ state has a
+facing n; its weight along u is (1 + n · u)/2 = cos²(θ/2) = 1/(1 + t²), with t = tan(θ/2), which is the stereographic
+radius about n: the heat on the chart's own coordinate. Averaged over every facing it is I/2, the unpolarized state, ½ in
+every direction; in the chart the sum is rational (radial total 1) and π enters only as the turn and the declared 4π. A
+balanced count of facings cancels it exactly (two opposite, 6, 12, 20), where a Lambert face, cut off at its hemisphere,
+keeps a residue on every finite count (RAD); random facings leave a polarization √(8/(3πN)). Reproductions (Pauli 1927;
+Bloch 1946); the reading, that a faceless state is faced things summed, is R1621's.
+
 ### 8.2 The duality relation [exact, data]
 
 In the DHV's angle, sin 2θ = 2hv and cos 2θ = h² − v²; a read has 2hv and h² − v² themselves. With h and v two paths' amplitudes, the fringe visibility is at
@@ -2414,6 +2422,8 @@ Blakely, R. J. (1995). *Potential Theory in Gravity and Magnetic Applications.* 
 Bjorken, J. D. (1983). Highly relativistic nucleus–nucleus collisions: the central rapidity region. *Physical Review
 D* 27, 140–151.
 
+Bloch, F. (1946). Nuclear induction. *Physical Review* 70, 460–474.
+
 Bondi, H. (1964). *Relativity and Common Sense*. Doubleday.
 
 Bramon, A., Garbarino, G. and Hiesmayr, B. C. (2004). Quantitative complementarity in two-path interferometry.
@@ -2628,6 +2638,8 @@ Kepler-Coulomb problem from the point of view of velocity space. arXiv:physics/9
 Oates, C. W., Vogel, K. R. and Hall, J. L. (1996). High precision linewidth measurement of laser-cooled atoms: resolution of the Na 3p ²P₃/₂
 lifetime discrepancy.
 *Physical Review Letters* 76, 2866.
+
+Pauli, W. (1927). Zur Quantenmechanik des magnetischen Elektrons. *Zeitschrift für Physik* 43, 601–623.
 
 Peebles, P. J. E. and Wilkinson, D. T. (1968). Comment on the anisotropy of the primeval fireball. *Physical Review* 174,
 2168.
