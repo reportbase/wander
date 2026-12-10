@@ -17,16 +17,16 @@ P1  N=3: slope of log(integral over x0) against log y as y->oo: -2.0000
 
 P2  95% equal-tailed credible interval for x0, coverage of the true x0 = 0 (y = 1), by prior;
     P4  mean |posterior median| and mean |sample mean| (true x0 = 0), and N * mean |median_S - median_G|
-    N= 2: G 0.9922 (+12.3 se, edge mass 3.6e-06)  S 0.9465 (-1.0 se, edge mass 2.4e-11)  H 0.6977 (-73.2 se, edge mass 1.4e-06)  
-           |median| G 4.991 S 4.991 H 4.991; |sample mean| median over samples 1.046, mean 5.0; N*|med_S - med_G| 0.000
-    N= 3: G 0.9975 (+13.8 se, edge mass 2.8e-11)  S 0.9475 (-0.7 se, edge mass 7.0e-10)  H 0.8030 (-42.7 se, edge mass 3.4e-04)  
-           |median| G 3.493 S 1.054 H 1.032; |sample mean| median over samples 0.994, mean 7.5; N*|med_S - med_G| 8.121
-    N= 5: G 0.9828 (+9.5 se, edge mass 1.4e-22)  S 0.9425 (-2.2 se, edge mass 2.1e-19)  H 0.8780 (-20.9 se, edge mass 7.9e-14)  
-           |median| G 0.740 S 0.678 H 0.671; |sample mean| median over samples 1.006, mean 6.1; N*|med_S - med_G| 0.819
-    N=10: G 0.9613 (+3.3 se, edge mass 1.5e-51)  S 0.9427 (-2.1 se, edge mass 5.2e-47)  H 0.9197 (-8.8 se, edge mass 1.3e-41)  
-           |median| G 0.456 S 0.450 H 0.449; |sample mean| median over samples 1.040, mean 5.1; N*|med_S - med_G| 0.407
-    N=30: G 0.9035 (-13.5 se, edge mass 2.1e-133)  S 0.8972 (-15.3 se, edge mass 2.0e-128)  H 0.8895 (-17.6 se, edge mass 1.6e-123)  
-           |median| G 0.719 S 0.718 H 0.718; |sample mean| median over samples 0.957, mean 10.0; N*|med_S - med_G| 0.192
+    N= 2: G 0.9978 (+13.9 se, edge mass 9.1e-06)  S 0.9495 (-0.1 se, edge mass 7.1e-11)  H 0.6810 (-78.1 se, edge mass 2.9e-06)  
+           |median| G 4.993 S 4.993 H 4.993; |sample mean| median over samples 1.046, mean 5.0; N*|med_S - med_G| 0.000
+    N= 3: G 0.9975 (+13.8 se, edge mass 1.3e-10)  S 0.9487 (-0.4 se, edge mass 9.4e-11)  H 0.8145 (-39.3 se, edge mass 7.4e-05)  
+           |median| G 3.514 S 1.034 H 1.008; |sample mean| median over samples 0.994, mean 7.5; N*|med_S - med_G| 8.185
+    N= 5: G 0.9832 (+9.6 se, edge mass 5.9e-21)  S 0.9457 (-1.2 se, edge mass 4.7e-22)  H 0.8818 (-19.8 se, edge mass 5.2e-16)  
+           |median| G 0.710 S 0.645 H 0.639; |sample mean| median over samples 1.006, mean 6.1; N*|med_S - med_G| 0.824
+    N=10: G 0.9700 (+5.8 se, edge mass 4.9e-48)  S 0.9523 (+0.7 se, edge mass 2.6e-52)  H 0.9305 (-5.7 se, edge mass 5.6e-47)  
+           |median| G 0.403 S 0.397 H 0.395; |sample mean| median over samples 1.040, mean 5.1; N*|med_S - med_G| 0.414
+    N=30: G 0.9557 (+1.7 se, edge mass 4.5e-157)  S 0.9487 (-0.4 se, edge mass 8.3e-160)  H 0.9410 (-2.6 se, edge mass 9.4e-155)  
+           |median| G 0.215 S 0.215 H 0.215; |sample mean| median over samples 0.957, mean 10.0; N*|med_S - med_G| 0.213
     (se = sqrt(0.95*0.05/4000) = 0.0034; edge mass: share of posterior weight in the y-grid end columns)
 
 P3  with y known the prior on y is a constant factor and cancels: the x0 posterior is the same under G, S and H

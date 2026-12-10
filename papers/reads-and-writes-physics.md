@@ -2618,7 +2618,10 @@ lighthouse. Read as their summaries give them.
   the layout and its median without completing the source (R1580, R1613). (3) He gives y, a distance, a uniform prior
   "as ... location parameters", where his own Gaussian section gives a scale σ a prior uniform in log σ; y is the
   Cauchy's scale, and the series' measure for it is dκ/κ (R243, Jaynes's group), so the series would take y as a scale,
-  uniform in log y. A difference in the prior, untested here. The "heated debate" is the Bayesian against the
+  uniform in log y. Tested (LHY run 1, `plans/lhy-plan.md`): of uniform y, dy/y and the hyperbolic dy/y², only dy/y
+  gives a proper posterior at two flashes (the other two need three), and its 95% intervals for x₀ cover 0.946 to 0.952
+  at N = 2 to 30 (within 1.2 se), where uniform y covers 0.998 at N = 3 and dy/y² 0.815; the right Haar prior's known
+  exact coverage (Hora and Buehler 1966), a reproduction, and a flaw in the worked example's prior. The "heated debate" is the Bayesian against the
   frequentist, not over the Cauchy as a stage. Comparable by Tom's test, and the nearest found: the stage's picture,
   used to teach estimation, nowhere taken as a vantage.
 - **Harmonic measure** (the Poisson kernel of the half-plane). The point where a Brownian motion started at x + iy first

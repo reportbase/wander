@@ -45,3 +45,42 @@ not in the Cauchy.
 ## Runs
 
 (Results below this line.)
+
+### Run 1 (10 December 2026): killed on P1 (H's threshold); P2–P4 hold
+
+`runs/lhy/lhy.py`, output `runs/lhy/lhy.txt`; numpy and sympy, rng seed 20261210, 4000 samples a size. Two faults in
+the check, neither in a prediction: sympy's general integral for N = 2 had not finished in 20 minutes, so the script
+uses the closed form, the convolution of two Cauchys, ∫ over x₀ of the likelihood = 2πy/(4y² + d²) (d the flashes'
+spacing), checked against quadrature at three (y, d) to 12 digits; and the first output (`runs/lhy/lhy_first.txt`)
+took the x₀ grid's scale from the farthest flash, so at N = 30 one wild flash made the grid coarser than the posterior
+and all three priors fell to about 0.90 together (the posterior median grew from N = 10 to 30, which gave it away). The
+scale is now half the interquartile range, the grid three times finer.
+
+- **P1: killed for H.** Exact. N = 1: none proper (as predicted). N = 2: S proper; G improper, the posterior going as 1/y
+  at large y (his open contours, as predicted); H **improper**, going as 1/y at y → 0 (2π/(d²y)), against the
+  prediction. N = 3: the x₀ integral goes as y² at 0 and y⁻² at ∞, so all three are proper. So only S is proper at
+  two flashes; G and H both need three. KL fires.
+- **P2: holds.** Coverage of the 95% equal-tailed interval for x₀ (se 0.0034):
+
+  | N | G (uniform y) | S (dy/y) | H (dy/y²) |
+  | --- | --- | --- | --- |
+  | 2 | (improper) | 0.9495 (−0.1 se) | (improper) |
+  | 3 | 0.9975 (+13.8) | 0.9487 (−0.4) | 0.8145 (−39.3) |
+  | 5 | 0.9832 (+9.6) | 0.9457 (−1.2) | 0.8818 (−19.8) |
+  | 10 | 0.9700 (+5.8) | 0.9523 (+0.7) | 0.9305 (−5.7) |
+  | 30 | 0.9557 (+1.7) | 0.9487 (−0.4) | 0.9410 (−2.6) |
+
+  S within 1.2 se at every N (the right Haar property, Hora and Buehler); G over and H under at N = 3, the departures
+  shrinking. At N = 2 G and H give numbers only because the grid truncates an improper posterior; they are not results.
+- **P3: holds** (exact): with y known the prior on y is a constant factor.
+- **P4: holds.** Mean |posterior median| at N = 30 is 0.215 under all three; N·|median_S − median_G| is 8.2, 0.82, 0.41,
+  0.21 at N = 3, 5, 10, 30, inside O(1/N) from N = 5 (at N = 3 G's median is pulled out by its wide y, 3.5 against
+  S's 1.0). The sample mean's typical size stays about 1 at every N and its average 5 to 10: Gull's point.
+
+What it means. Gull's uniform prior on the distance offshore fails at two flashes and over-covers after; the hyperbolic
+(Möbius-invariant, Jeffreys's joint) also fails at two flashes, which was not predicted, and under-covers after; the
+scale's log-uniform measure, the series' dκ/κ, is the one of the three proper at two flashes and calibrated at every N.
+A reproduction of known results (Jeffreys; Hora and Buehler 1966; the right Haar prior's exact coverage), applied to the
+stage's picture; it names a flaw in that worked example's prior, not in the Cauchy, and not a DHV flaw by itself (G is a
+choice Gull made, R1625). Exact mathematics plus a simulation of it; no measured data.
+
