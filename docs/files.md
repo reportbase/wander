@@ -587,7 +587,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   bend (4M/b)γ(1 − v_z); Nordström blind to light. Q1–Q4 hold. Physics §6.4.2, §13.2; essay 38 §7.
   R1622 (10 Dec 2026, Tom: "That's actually a great result,", then "Yes, record it"): the assessment of GEQ, TNS, SHF and
   QFC together, every gravitational number reproduced, none different, the parting in what each road needs. Physics §13.4
-  "Gravity, reproduced"; essay 38 §7, "What the four runs add up to".
+  "Gravity, reproduced"; essay 38 §7, "What the four runs add up to"; and (Tom: "Add a summary of this confirmation of the
+  thesis in the read write paper") *Reads and Writes*'s opening, "The thesis, met in gravity", after "What is new".
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is
