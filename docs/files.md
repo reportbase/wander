@@ -562,6 +562,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Essay 38 §7 (10 Dec 2026, Tom: "Write it in one of the essays that covers gravity."): "Reads all the way down", untested
   as a whole; a take as every facing's read at a place summed (Lambert's cosine summed over facings is π in every
   direction), a body's take summed over parts, the descent ending in a count or a declared density. Old §7–§8 now §8–§9.
+  RAD (10 Dec 2026, Tom: "Run the exact check of step 2"): `plans/rad-plan.md`, `runs/rad/` (`rad.py` → `rad.txt`, about
+  10 s; the first output, a wrap fault in the check, kept as `rad_first.txt`). Essay 38 §7's step 2 exact: S1–S6 hold; a
+  counted set of facings keeps a spread (√3, 1.176, 1.095 for 6, 12, 20). Essay 38 §7's last paragraph now reports it.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is
