@@ -1,0 +1,12 @@
+potentials: Sun at 1 AU 9.8706e-09, Earth at its surface 6.9613e-10
+R1 Model A: electron toward the Sun beta = 5.044e-03 eV (Heckel et al. 2008 state V_N = -5.04e-3 eV); eta~ = 2
+R1 Model A: nucleon toward the Earth 6.532e-01 eV
+R1 electron, Sun: measured |beta_sun| < 3.22e-22 eV (2 sigma); Model A 5.04e-03 eV: excluded by 19.2 orders
+R1 nuclear spin, Earth (199Hg, its spin one neutron's): limit 2.2e-21 eV; Model A 0.65 eV: excluded by 20.5 orders
+R1 electron, galactic centre: |eta~| < 2.4e-21 (2 sigma); Model A eta~ = 2: excluded by 20.9 orders
+R1 holds (both > 10 orders): True
+R2 MICROSCOPE masses from the published dimensions: PtRh 1641 g, TA6V 1244 g (the plan assumed 0.3-0.4 kg)
+R2 MICROSCOPE: |eta| < 6.99e-15 (2 sigma), 4.25e-15 (1 sigma); sqrt(1/N1 + 1/N2) = 4.845e-14; eps < 0.144 (2 sigma), 0.088 (1 sigma)
+R2 Eot-Wash: |eta| < 3.90e-13 (2 sigma); four 4.84 g bodies a material, sqrt(2/N) = 4.142e-13; eps < 0.94
+R2 holds (eps < 0.1 from each, 2 sigma): False
+KF killed: True | R1 holds | R2 killed

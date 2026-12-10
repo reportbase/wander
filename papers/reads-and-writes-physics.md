@@ -1304,6 +1304,16 @@ Kopeikin and Schäfer 1999), for motion along the ray √((1 − v)/(1 + v)), wh
 the rapidity. Nordström's scalar is blind to light for any motion of the source. Not derived: that the smallest things'
 faces are quadratic, or any tie from spin 1's face to the graviton's spin 2. [exact: QFC; the readings marked]
 
+*Is the cancellation complete?* (FRS). If the pull went through the spin face of electrons and nucleons, a spin would
+weigh more pointing toward a source than away from it, by its whole Newtonian energy: 5.04 × 10⁻³ eV for an electron
+toward the Sun, 0.65 eV for a nucleon toward the Earth's centre. The spin-polarized torsion pendulum (Heckel et al. 2008)
+measured the Sun term at (−0.62 ± 1.30) × 10⁻²² eV and an electron's gravitational mass toward and away from the galactic
+centre equal to 10⁻²¹; mercury's nuclear spins (Venema et al. 1992) bound theirs below 2.2 × 10⁻²¹ eV. The spin face
+carrying the pull is excluded by 19 to 21 orders of magnitude: if smallest things are faced (R1621), the pull is not laid
+through the spin face of known particles. A residue left per smallest thing with random body-fixed directions, ε/√N, is
+bounded by MICROSCOPE (Touboul et al. 2022) to ε < 0.14 and by the Eöt-Wash balance (Schlamminger et al. 2008) to
+ε < 0.94 (2σ); I predicted below 0.1 from each and that was killed. Exact cancellation stands. [measured: FRS]
+
 #### 6.4.3 One curve, the joins with no π, and the fine read
 
 *One curve: width, total, height* (R1300). Gravity's Cauchy on a plane above a mass has three readings. The width is
@@ -2328,6 +2338,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | Light's full bend from a tensor paint | each read carries T_μν; summed, the linearized metric, γ = 1, deflection 4M/b with no π; a scalar paint gives γ = 0 or −1 | linearized general relativity, Green's function 1/\|x − x′\|; Cassini γ − 1 = (2.1 ± 2.3) × 10⁻⁵ | reproduction | TNS |
 | The field from one hemisphere at a time | each face reads its hemisphere in slopes, measure (1 + \|s\|²)^{−3/2}; Newton from one hemisphere; a reader's coupling 1 + β² (tensor), 1 − β² (Nordström); π only at declared totals | the whole-sphere Green's function, 4π; the massive-particle bend (1 + β²)2M/(bβ²) | needs (no whole sphere); reading | SHF |
 | The quadratic face | spin-j faces 1/(1 + t²)^{2j}; faceless exactly on a 2j-design; light reads a moving mass as (u_s·k)², bend (4M/b)γ(1 − v_z), √(h/v) on the boost chord | coherent-state overlaps; spherical designs; the moving lens | reading | QFC |
+| Is the cancellation complete? | the spin face carrying a pull predicts a spin's weight changing by its whole Newtonian energy with its orientation | spin-polarized pendulum and Hg spins: excluded by 19–21 orders; a random residue per thing ε < 0.14 (MICROSCOPE) | data, a bound | FRS |
 | A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
 | A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
 | A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | N | VSK |
@@ -2630,6 +2641,8 @@ attraction. *Proceedings of the Royal Irish Academy* 3, 344–353.
 
 Hammer, S. (1945). Estimating ore masses in gravity prospecting. *Geophysics* 10(1), 50–62.
 
+Heckel, B. R., Adelberger, E. G., Cramer, C. E., Cook, T. S., Schlamminger, S. and Schmidt, U. (2008). Preferred-frame and CP-violation tests with polarized electrons. *Physical Review D* 78, 092006.
+
 Henderson, D. (1975). A simple equation of state for hard discs. *Molecular Physics* 30, 971.
 
 Hofsäss, S., Padilla-Castillo, J. E., Wright, S. C., Kray, S., Thomas, R., Sartakov, B. G., Ohayon, B., Meijer, G. and Truppe, S. (2023). High-resolution isotope-shift spectroscopy of Cd I. arXiv:2210.11425.
@@ -2756,6 +2769,8 @@ Magazine* Series 6, 21, 669–688.
 
 Schaub, H. and Junkins, J. L. (2009). *Analytical Mechanics of Space Systems*, 2nd ed. Reston: AIAA.
 
+Schlamminger, S., Choi, K.-Y., Wagner, T. A., Gundlach, J. H. and Adelberger, E. G. (2008). Test of the equivalence principle using a rotating torsion balance. *Physical Review Letters* 100, 041101.
+
 Schumacher, R. A. and Tarbet, B. (2009). A short Foucault pendulum free of ellipsoidal precession. arXiv:0902.1829.
 
 Secrest, N. J. et al. (2021). A test of the cosmological principle with quasars. *Astrophysical Journal Letters* 908,
@@ -2779,6 +2794,8 @@ from the analysis of two detached eclipsing binaries. *Monthly Notices of the Ro
 Tomita, A. and Chiao, R. Y. (1986). Observation of Berry's topological phase by use of an optical fiber. *Physical
 Review Letters* 57, 937–940.
 
+Touboul, P. et al. (MICROSCOPE Collaboration) (2022). MICROSCOPE mission: final results of the test of the equivalence principle. *Physical Review Letters* 129, 121102.
+
 Tully, R. B. et al. (2023). Cosmicflows-4. *Astrophysical Journal* 944, 94.
 
 Turyshev, S. G. and Toth, V. T. (2010). The puzzle of the flyby anomaly. *Space Science Reviews* 148, 169–174.
@@ -2791,6 +2808,8 @@ Astronomical Society* 505, 5978–6002.
 
 Van Oosterom, A. and Strackee, J. (1983). The solid angle of a plane triangle. *IEEE Transactions on Biomedical
 Engineering* BME-30, 125–126.
+
+Venema, B. J., Majumder, P. K., Lamoreaux, S. K., Heckel, B. R. and Fortson, E. N. (1992). Search for a coupling of the Earth's gravitational field to nuclear spins in atomic mercury. *Physical Review Letters* 68, 135–138.
 
 Vicsek, T., Czirók, A., Ben-Jacob, E., Cohen, I. and Shochet, O. (1995). Novel type of phase transition in a system of
 self-driven particles. *Physical Review Letters* 75, 1226.

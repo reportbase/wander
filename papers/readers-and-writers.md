@@ -384,7 +384,8 @@ amount. The take is the composite's. The smallest discrete thing has an orientat
 laid on the stage through that face. The one smallest oriented thing physics knows exactly, spin-½, has
 (1 + n·u)/2 = 1/(1 + t²) at half-slope t from its orientation n: Born's probability that a spin prepared along n is found
 along u when measured along u, a weight of that measurement, not a response of the spin to whatever arrives from u
-(whether a pull goes through it is FRS's question). Its orientations summed are the faceless unpolarized state (SML). For
+(whether a pull goes through it was FRS's question, and measurement answers no: a spin's weight does not change with
+its orientation toward the Sun, the Earth or the galactic centre, to 10⁻²¹ of what that would give). Its orientations summed are the faceless unpolarized state (SML). For
 composites the two cycles stay apart as above; at the smallest scale the take is a read.
 
 *Orientation is the direction faced* (R1623, R1624; Tom: "This treats totally makes facings click for me.  Facings are just the direction something is  faced, you can't face all directions at one.  A child knows that.  Thats why gravity is thought this be weird, it does not have a facing, but it actually does, it's just that the facings cancel each other out"; then "Shv is all about the face, dhv regards it as secondary"; the word settled by R1624, "Orientation, go ahead with all
