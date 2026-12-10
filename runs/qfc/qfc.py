@@ -65,9 +65,11 @@ say('Q2 (✓ faceless, ✗ residue, ! against the prediction); faceless constant
 ok['Q2'] = q2
 
 # ---- Q3, Q4
-M, b, v = sp.symbols('M b v', positive=True); tt = sp.symbols('tau', real=True)
+M, b, qq = sp.symbols('M b q', positive=True); tt = sp.symbols('tau', real=True)
 eta = sp.diag(-1, 1, 1, 1)
-gam = 1/sp.sqrt(1 - v**2)
+# speed held inside (-1, 1) by a rational chart: v = (1 - q^2)/(1 + q^2), gamma = (1 + q^2)/(2q), gamma (1 - v) = q
+v = (1 - qq**2)/(1 + qq**2)
+gam = (1 + qq**2)/(2*qq)
 k = sp.Matrix([1, 0, 0, 1])                 # light along z; ray (t, b, 0, t)
 x = sp.Matrix([b, 0, tt])
 def bend(vel, paint):
@@ -77,12 +79,17 @@ def bend(vel, paint):
     vhat = vel/vel.norm() if vel.norm() != 0 else sp.zeros(3, 1)
     rp = sp.sqrt(dx.dot(dx) + (g_**2 - 1)*(vhat.dot(dx))**2)
     if paint == 'tensor':
-        ul = eta*us; hbar = 4*M*ul*ul.T/rp
-        hkk = (k.T*hbar*k)[0]                   # null reader: h k k = hbar k k
+        ul = eta*us; pref = sp.simplify((k.T*(4*M*ul*ul.T)*k)[0])     # null reader: h k k = hbar k k = pref/r'
     else:                                        # Nordstrom: h = -(2M/r') eta
-        hkk = (k.T*(-2*M/rp*eta)*k)[0]
-    hkk = sp.simplify(hkk)
-    a = sp.simplify(-sp.Rational(1, 2)*sp.integrate(sp.diff(hkk, b), (tt, -sp.oo, sp.oo)))
+        pref = sp.simplify((k.T*(-2*M*eta)*k)[0])
+    hkk = pref/rp
+    # r'^2 = b^2 + c^2 tau^2 in every case; read c off and integrate in tau = b x / c
+    c2 = sp.simplify((rp**2 - b**2).subs(tt, 1))
+    assert sp.simplify(rp**2 - b**2 - c2*tt**2) == 0
+    X = sp.symbols('x', real=True)
+    inner = sp.integrate(sp.diff(1/sp.sqrt(b**2 + c2*tt**2), b), (tt, -sp.oo, sp.oo))
+    inner = sp.simplify(inner)
+    a = sp.simplify(sp.factor(-sp.Rational(1, 2)*pref*inner, deep=True))
     return hkk, a
 cases = [('at rest', [0, 0, 0], 4*M/b), ('along the ray', [0, 0, v], 4*M/b*gam*(1 - v)), ('across the ray (y)', [0, v, 0], 4*M/b*gam)]
 q3 = True
@@ -101,7 +108,7 @@ say('Q3 longitudinal factor gamma(1 - v) = sqrt((1 - v)/(1 + v)):', long_, '| = 
 ok['Q3'] = q3 and long_ and chord and rap
 q4 = True
 for name, vel, _ in cases:
-    hkk, a = bend(vel, 'nordstrom'); g1 = hkk == 0 and a == 0; q4 &= g1
+    hkk, a = bend(vel, 'nordstrom'); g1 = sp.simplify(hkk) == 0 and sp.simplify(a) == 0; q4 &= g1
     say(f'Q4 Nordstrom, mass {name}: h k k =', hkk, '| bend =', a, '| zero:', g1)
 ok['Q4'] = q4
 for kname in ('Q1', 'Q2', 'Q3', 'Q4'): say(kname, 'holds:', ok[kname])
