@@ -601,6 +601,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `runs/frs/` (`frs.py` → `frs.txt`, published limits, no data files). R1 holds (the spin face carrying a pull excluded by
   19–21 orders), R2 killed (ε < 0.144 from MICROSCOPE, < 0.94 from Eöt-Wash, against < 0.1). Physics §6.4.2, §13.2;
   *Reads and Writes*; essay 38 §7.
+  Facing searched (10 Dec 2026, Tom: "Yes, run the literature search"): four web searches, recorded under the aggregation
+  law in *Reads and Writes* and in SPN; the pieces found stated, the assembly (facelessness as exact cancellation, the
+  face primary) not found.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is
