@@ -38,3 +38,13 @@ h̄_μν = 4 ∫ T_μν/|x − x′| dV. So the question is what each paint give
 ## Runs
 
 (Results below this line.)
+
+**Run 1** (10 Dec 2026; `runs/tns/tns.py` → `tns.txt`, sympy, about 1 s). Not killed.
+- **X1 holds.** The distance-weighted read of a uniform ball, summed over directions, is M/D exactly outside; h̄_00 = 4M/r
+  trace-reversed gives h_00 = h_11 = h_22 = h_33 = 2M/r; γ = 1.
+- **X2 holds.** Deflection 4M/b, no π.
+- **X3 holds.** Mass into g_00 alone: 2M/b (γ = 0). Nordström: 0 (γ = −1).
+- **X4 holds.** Against Cassini: γ = 1 at −0.91σ; γ = 0 at −43 479σ; γ = −1 at −86 957σ. The one-way Shapiro integral is
+  M(1 + γ)(asinh(Z₁/b) + asinh(Z₂/b)), which tends to (1 + γ)M ln(4Z₁Z₂/b²); the plan's (1 + γ)·2M·ln(4r₁r₂/b²) is the
+  round trip, twice that, as radar measures it (the plan did not say which; recorded here).
+- **X5 stated.** A reproduction of linearized general relativity; the nonlinear part stays out of reach.

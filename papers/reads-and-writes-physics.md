@@ -1258,10 +1258,23 @@ exactly; a Gaussian: to 10⁻⁴⁰, inside the mass as well). Its flux through 
 and 0 for mass outside (a sphere, a cube with the mass at and off its centre), and its divergence is −4πρ, Poisson's
 equation; the 4π is the total over every facing, the whole sphere declared, and no single read holds it. The toy world of
 faced reads (TOY) gives the same flux through a sphere of sampled composites, −52.640 ± 0.077 against −4πM = −52.638.
-What the sum cannot give, because it is linear: the equality of inertial and gravitational mass (a premise), Einstein's
-nonlinear equations (gravity's own energy gravitating), light bent twice the Newtonian angle, the perihelion advance; and
-reads of arriving paint point at retarded places, where a moving mass's pull points at its present place (MVM). Newtonian
-gravity, all of it; general relativity, none of it. [exact: GEQ; simulation: TOY; the reading R1621's]
+What the sum of mass alone cannot give: light bent twice the Newtonian angle, which needs the paint to be the whole
+source and not its mass alone (below); and, because the sum is linear, Einstein's nonlinear equations (gravity's own energy
+gravitating), the perihelion advance and strong fields; the equality of inertial and gravitational mass stays a premise;
+and reads of arriving paint point at retarded places, where a moving mass's pull points at its present place (MVM).
+[exact: GEQ; simulation: TOY; the reading R1621's] (The first wording, 10 Dec 2026, put light's factor of 2 with the
+nonlinear and said "general relativity, none of it"; the factor is linear, and the next paragraph gives it.)
+
+*The tensor paint and light's full bend.* Let each read carry the whole source, energy and momentum T_μν, and sum it the
+same way: each component gives ∫ T_μν/|x − x′| dV, and four times that is linearized general relativity's trace-reversed
+field in harmonic gauge. For a static mass this is h_00 = h_ii = 2M/r, the Schwarzschild field's weak form in isotropic
+coordinates, PPN γ = 1; light grazing at b is bent 4M/b, rational in b with no π. Mass alone carried into g_00 gives γ = 0
+and 2M/b; mass alone as Nordström's conformally flat scalar gives γ = −1 and no bend. The Cassini link measured
+γ − 1 = (2.1 ± 2.3) × 10⁻⁵ (Bertotti, Iess and Tortora 2003): the tensor paint lies 0.9σ from it, the two scalar paints
+about 4 × 10⁴ and 9 × 10⁴ σ. The Shapiro delay from the same field is (1 + γ)M ln(4r₁r₂/b²) one way. A reproduction of
+linearized general relativity (Einstein 1916; Misner, Thorne and Wheeler 1973, ch. 18; Will 2014), with the sum of reads
+as its Green's function; what stays out of reach is the nonlinear part (PPN β, the perihelion, strong fields).
+[exact: TNS; measured: Cassini]
 
 #### 6.4.3 One curve, the joins with no π, and the fine read
 
@@ -2281,7 +2294,8 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | A boost | the slope β, the Doppler σ or the light-cone share, rational; boosts multiply σ; no total, so no π | the rapidity added, a logarithm a boost | N | HYP |
 | A drone's attitude, from the gyro | the Cayley step or MRPs: no root or trigonometric call a step, the shadow switch the exchange; agrees with the exponential 10³–10⁴ times below the gyro's error | the quaternion exponential: four calls a step (two roots, a sine, a cosine) | N | DRN |
 | Particles filling the polar direction | the detector's chord h = (1 − cos θ)/2 and η = −ln t, the log of the half-slope; the plateau is the boost's weight 1/(2hv), read in η without conversion; a p–Pb frame is the Doppler factor 104/41 | the polar angle θ and the rapidity, a logarithm; the frame shift 0.465 | N | RAP |
-| Gravity's equations from reads summed | faced reads summed give Newton's field, Gauss and Poisson exactly; no inverse square put in; π only in the 4π, the total over every facing | Newton by the inverse square, Gauss, Poisson; and general relativity, nonlinear, which a sum of reads cannot give | Q, limit | GEQ |
+| Gravity's equations from reads summed | faced reads summed give Newton's field, Gauss and Poisson exactly; no inverse square put in; π only in the 4π, the total over every facing | Newton by the inverse square, Gauss, Poisson; general relativity's nonlinear part (perihelion, strong field), which a linear sum cannot give | Q, limit | GEQ |
+| Light's full bend from a tensor paint | each read carries T_μν; summed, the linearized metric, γ = 1, deflection 4M/b with no π; a scalar paint gives γ = 0 or −1 | linearized general relativity, Green's function 1/|x − x′|; Cassini γ − 1 = (2.1 ± 2.3) × 10⁻⁵ | reproduction | TNS |
 | A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
 | A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
 | A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | N | VSK |
@@ -2428,6 +2442,8 @@ Berger, S., Pechal, M., Abdumalikov, A. A., Eichler, C., Steffen, L., Fedorov, A
 Berry, M. V. (1984). Quantal phase factors accompanying adiabatic changes. *Proceedings of the Royal Society of London
 A* 392, 45–57.
 
+Bertotti, B., Iess, L. and Tortora, P. (2003). A test of general relativity using radio links with the Cassini spacecraft. *Nature* 425, 374–376.
+
 Bitter, T. and Dubbers, D. (1987). Manifestation of Berry's topological phase in neutron spin rotation. *Physical Review
 Letters* 59, 251–254.
 
@@ -2492,6 +2508,8 @@ framework for the mixed state geometric phase. arXiv:0710.5804.
 
 Einstein, A. (1915). Die Feldgleichungen der Gravitation. *Sitzungsberichte der Königlich Preußischen Akademie der
 Wissenschaften* 1915, 844–847.
+
+Einstein, A. (1916). Die Grundlage der allgemeinen Relativitätstheorie. *Annalen der Physik* 49, 769–822.
 
 Einstein, A., Infeld, L. and Hoffmann, B. (1938). The gravitational equations and the problem of motion. *Annals of
 Mathematics* 39, 65–100.
@@ -2644,7 +2662,11 @@ McCullagh, P. (1996). Möbius transformation and Cauchy parameter estimation. *T
 Mikkola, S. and Tanikawa, K. (1999). Explicit symplectic algorithms for time-transformed Hamiltonians.
 *Celestial Mechanics and Dynamical Astronomy* 74, 287–295.
 
+Misner, C. W., Thorne, K. S. and Wheeler, J. A. (1973). *Gravitation*. Freeman, San Francisco.
+
 Möbius, A. F. (1827). *Der barycentrische Calcul*. Leipzig: J. A. Barth.
+
+Nordström, G. (1913). Zur Theorie der Gravitation vom Standpunkt des Relativitätsprinzips. *Annalen der Physik* 42, 533–554.
 
 Núñez-Yépez, H. N., Guillaumin-España, E. and Gonzalez-Villanueva, A. (1998). Newtonian approach for the
 Kepler-Coulomb problem from the point of view of velocity space. arXiv:physics/9809028.
@@ -2735,6 +2757,8 @@ Wiener, T. F. (1962). *Theoretical Analysis of Gimballess Inertial Reference Equ
 
 Wigner, E. (1939). On unitary representations of the inhomogeneous Lorentz group. *Annals of Mathematics* 40(1),
 149–204.
+
+Will, C. M. (2014). The confrontation between general relativity and experiment. *Living Reviews in Relativity* 17, 4.
 
 Wootters, W. K. (1998). Entanglement of formation of an arbitrary state of two qubits. *Physical Review Letters* 80,
 2245–2248.
