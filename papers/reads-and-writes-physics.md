@@ -1751,6 +1751,22 @@ balanced count of orientations cancels it exactly (two opposite, 6, 12, 20), whe
 keeps a residue on every finite count (RAD); random orientations leave a polarization √(8/(3πN)). Reproductions (Pauli 1927;
 Bloch 1946); the reading, that a faceless state is faced things summed, is R1621's.
 
+**The half-angle sweep is the stage; the spin is played on it** (R1626). In the chart about n the whole sphere is one
+sweep: t = 0 along n, heat 1; t = 1 at the equator, heat ½, the corner; t → ∞ at the opposite pole, the horizon. The
+hemisphere about n is the near field (t ≤ 1), the opposite hemisphere the far field; that is the half angle's layout,
+and R1624's two facings count the same hemisphere in the full angle. The slope is a ratio of two parts: writing the state
+α|n⟩ + β|−n⟩ for the measurement along u, t = |β/α|, with |α|² = 1/(1 + t²) and |β|² = t²/(1 + t²), two parts of one whole
+in the arc's form, the corner equal amplitudes. That the stereographic coordinate of the Bloch sphere is the amplitude
+ratio tan(θ/2)e^{iφ} is classical (Majorana 1932; Bloch 1946); the reading of it as pivot, corner and horizon is ours.
+The layout is the stage, the same for every spin; the spin is the play. Its orientation is where the play puts the pivot,
+never the pivot itself; precession and measurement are physics acting on the play, not on the stage. Born's weight is
+symmetric in n and u, so taking the state's orientation for the pivot rather than the measurement's axis is a choice,
+named. Where classical physics keeps geometry and physics apart, it does so here too (kinematics against dynamics;
+Gleason 1957 derives Born's weight from the state space's geometry in three or more dimensions); where it merges them is
+general relativity, whose geometry is the gravitational field: the stage made part of the play (R1625, a flaw named), where
+the SHV keeps one fixed stage and puts gravity in the paint and its aggregation (§6.4.2), with the same numbers (TNS, SHF,
+QFC). [reading; the identities exact]
+
 ### 8.2 The duality relation [exact, data]
 
 In the DHV's angle, sin 2θ = 2hv and cos 2θ = h² − v²; a read has 2hv and h² − v² themselves. With h and v two paths' amplitudes, the fringe visibility is at
@@ -2621,6 +2637,8 @@ using NMR. arXiv:quant-ph/0509139.
 Gill, R. D. (2023). Optimal statistical analyses of Bell experiments. *Entropy*;
 arXiv:2209.00702.
 
+Gleason, A. M. (1957). Measures on the closed subspaces of a Hilbert space. *Journal of Mathematics and Mechanics* 6, 885–893.
+
 González-López, A., Kamran, N. and Olver, P. J. (1992). Lie algebras of vector fields in the real plane. *Proceedings of
 the London Mathematical Society* s3-64(2), 339–368.
 
@@ -2714,6 +2732,8 @@ Luri, X. et al. (2018). Gaia Data Release 2: using Gaia parallaxes. *Astronomy a
 
 Lutz, T. E. and Kelker, D. H. (1973). On the use of trigonometric parallaxes for the calibration of luminosity systems.
 *Publications of the Astronomical Society of the Pacific* 85, 573.
+
+Majorana, E. (1932). Atomi orientati in campo magnetico variabile. *Il Nuovo Cimento* 9, 43–50.
 
 Marandi, S. R. and Modi, V. J. (1987). A preferred coordinate system and the associated orientation representation in attitude dynamics. *Acta Astronautica* 15, 833–843.
 
