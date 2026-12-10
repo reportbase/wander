@@ -125,3 +125,30 @@ approach to the singularity is the ground truth's own: the largest |pitch| of R_
 - **Q5.** Euler-RK4 makes at least 12 transcendental calls a step (four rate evaluations, each a sine and cosine of roll and
   a tangent or cosine of pitch); Cayley 0.
 - Kills: **L1**–**L5**, one for each.
+
+### Run 2 (10 December 2026)
+
+`runs/drn/gimbal.py` → `runs/drn/gimbal.txt` (34 s). Offsets 0, +60°, −60° on all 16 flights.
+
+- **Q1 holds.** With no offset, Euler-RK4 agrees with exp to 1.5 × 10⁻¹⁰ rad at worst.
+- **Q2 is killed.** Seven flight-offsets came within 1° of pitch ±90° (closest 89.92°, indoor_forward_7 at +60°; 89.84°,
+  outdoor_forward_1 at −60°). Their Euler-RK4 errors were 1.6 × 10⁻¹⁰ to 2.5 × 10⁻⁵ rad, not above 1 × 10⁻³. The far side of
+  Q2 holds: the fifteen flight-offsets more than 5° away stayed below 2.0 × 10⁻¹⁰. The corner is felt but not fatal: on
+  indoor_forward_7 the error rose from 1.5 × 10⁻¹⁰ (no offset) to 2.5 × 10⁻⁵ (+60°), about 170,000 times, and on
+  outdoor_45_1 at −60° (85.7°, between the two bands) to 2.7 × 10⁻⁵, yet RK4 at 500 Hz carried every flight through without
+  failing. The prediction took the singularity's 1/cos(pitch) for a blow-up at these step sizes; it is a growth.
+- **Q3 holds.** Cayley's error against exp is the same at every offset to 4 × 10⁻¹⁷ rad: it never sees the reference frame.
+- **Q4 is killed.** Five flights, not six, came within 1° under one of the offsets (indoor_forward_7, indoor_45_9,
+  indoor_45_14, outdoor_forward_1, outdoor_forward_3).
+- **Q5 holds.** Euler-RK4 makes 16 transcendental calls a step (a sine and cosine of roll, a tangent and cosine of pitch, four
+  times); Cayley none.
+
+**What run 2 shows, plainly.** The angle chart's corner is where its reference frame puts it, and flights that pass near it
+cost the Euler angles up to five orders of magnitude of their own accuracy, at sixteen transcendental calls a step. The
+rational charts have no such place: their results are unchanged by the reference frame to 4 × 10⁻¹⁷, and their one
+singular surface (the half turn) is met by the exchange, which run 1 saw fire 88 times with nothing jumping. What the run
+does not show is the textbook failure: at 500 Hz with RK4 the Euler integration got through every near pass, its worst error
+(2.7 × 10⁻⁵ rad) still below the single Cayley step's own third-order difference (8.9 × 10⁻⁵ on indoor_forward_7) and far
+below the gyro's error. Against the MRPs, which are RK4 too (1.4 × 10⁻¹¹ at worst in run 1, unchanged by any offset for the
+same reason as Cayley), the Euler angles near the corner are about a million times worse. Two predictions killed (Q2, Q4),
+kept as killed.
