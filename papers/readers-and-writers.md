@@ -77,6 +77,14 @@ a rational). FRM sums the chord's weight. Machin used the exchange: tangent addi
 and less 1/239 it lands exactly on the corner, 28561/28561. That is in integers with no integral; π/4 enters only when the
 corner's share of the total is named. **Checked** (FRM part D).
 
+**The sign beside the 1.** Turns compose by (a + b)/(1 − ab); boosts by (a + b)/(1 + ab). The same package holds for
+boosts: one weight, dβ/(1 − β²), rational in the slope; boosts multiply σ = (1 + β)/(1 − β), as turns multiply
+(1 + is)/(1 − is); on the chord, h = (1 − β)/2, the weight is 1/(2hv); the flat chart is the rapidity, whose coordinate is a
+logarithm, as the angle's is an arctangent. One thing differs: the boost's relation space has no far end, the light cone
+never reached, so its weight has no finite total and there is no π to declare. π is the turn's total, not the package's:
+with (1 − ab) the space closes, with (1 + ab) it stays open. On one chord the two weights' denominators are the two parts of
+(h + v)² = 1, h² + v² for the turn and 2hv for the boost, and both weights are 2 at the corner. **Checked** (HYP).
+
 **What is claimed.** Every piece is classical and trivial: barycentric coordinates (Möbius 1827), the rational
 parametrization of the circle, the rotation-invariant weight, the chain rule, the Madhava–Leibniz series, Machin's formula.
 Classical does not mean well known. The package, the pieces put together on one relation space and seen working together,
