@@ -1,0 +1,8 @@
+X1 the summed read of T_00 (weighted by distance) = M/D | = M/D: True
+X1 h_00 = 2*M/r , h_ii = [2*M/r, 2*M/r, 2*M/r] | gamma = 1 | holds: True
+X2 tensor paint: deflection = 4*M/b | = 4M/b, no pi: True
+X3 scalar paints: Newtonian limit (gamma 0) deflection = 2*M/b ; Nordstrom (gamma -1) = 0 | holds: True
+X4 Cassini: gamma = 1 at -0.91 sigma; gamma = 0 at -43479 sigma; gamma = -1 at -86957 sigma
+X4 Shapiro one way = M*(gamma + 1)*(asinh(Z1/b) + asinh(Z2/b)) | minus (1+gamma) M ln(4 Z1 Z2/b^2) ->  0 as Z1, Z2 -> oo: True | round trip twice that, (1+gamma) 2M ln(4 r1 r2/b^2)
+X4 holds: True
+KX killed: False

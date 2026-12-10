@@ -54,3 +54,8 @@ T(p) = ∫ P(u) u dΩ. Because a volume element seen from p is r² dr dΩ, T(p) 
   (4π · 4π/3 = 52.638; 16.755 is 4π · 4/3): the formula, which the script used, is the prediction; the slip is recorded
   here, the plan above the line unchanged.
 - **G5 stated.** The read-sum is linear; what it does not give is listed in the prediction.
+- **Correction to G5** (10 Dec 2026; Tom: "Yes, make the correction, and run the tensor test"). The prediction put light
+  bent twice the Newtonian angle among what a linear sum cannot give. That was wrong: linearized general relativity gives
+  4M/b. What blocks it here is the scalar paint (mass alone), not linearity; a tensor paint gives the full bend (TNS,
+  `plans/tns-plan.md`). The prediction above the line is unchanged; linearity still blocks the perihelion advance and
+  strong fields, and equal fall stays a premise.

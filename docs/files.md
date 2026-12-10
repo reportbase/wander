@@ -573,7 +573,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the shell theorem, the faces' residue); T4 killed (the cost grows as D^0.80, not D). Essay 38 §7.
   GEQ (10 Dec 2026, Tom: "Yes, run it", to gravity's equations from reads summed): `plans/geq-plan.md`, `runs/geq/`
   (`geq.py` → `geq.txt`, about 50 s). Newton's field, Gauss and Poisson from faced reads summed, exact; the toy's flux;
-  G1–G4 hold, G5 (no general relativity) stated. Physics paper §6.4.2 and §13.2; essay 38 §7.
+  G1–G4 hold, G5 stated; G5's claim that light's full bend lies beyond a linear sum was wrong and is corrected (the scalar
+  paint blocks it, not linearity). Physics paper §6.4.2 and §13.2; essay 38 §7.
+  TNS (10 Dec 2026, Tom: "Yes, make the correction, and run the tensor test"): `plans/tns-plan.md`, `runs/tns/` (`tns.py` →
+  `tns.txt`, sympy, about 1 s). Reads carrying the whole source T_μν, summed, give linearized general relativity: γ = 1,
+  light bent 4M/b; scalar paints γ = 0 and −1; Cassini at 0.9σ for the tensor. X1–X4 hold. Physics §6.4.2, §13.2; essay 38 §7.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is
