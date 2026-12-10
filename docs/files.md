@@ -511,6 +511,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   scale y given a location's uniform prior, where the series would take dκ/κ. Physics §13.4, SPN.
   LHY plan (10 Dec 2026, Tom: "test the prior on y"): `plans/lhy-plan.md`, Gull's uniform prior on y against dκ/κ and
   the hyperbolic 1/y²: propriety, coverage, the known-y case, the middles; kill KL.
+  LHY run 1 (10 Dec 2026): killed on P1, the hyperbolic improper at two flashes as Gull's is; only dκ/κ is proper
+  there and its intervals are calibrated at every N (0.946–0.952, N = 2–30); Gull's over-covers, the hyperbolic
+  under-covers. `runs/lhy/`; physics §13.4's lighthouse item, SPN.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or

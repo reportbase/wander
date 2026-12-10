@@ -1,0 +1,33 @@
+LHY run 1: the prior on the lighthouse distance y
+
+P1  N=1: integral over x0 of y/(y^2+(x-x0)^2) = pi (constant in y)
+    check N=2 closed form at y=0.3, d=1.0: quadrature 1.385996758937, closed 1.385996758937
+    check N=2 closed form at y=1.0, d=2.5: quadrature 0.612993688505, closed 0.612993688505
+    check N=2 closed form at y=4.0, d=0.7: quadrature 0.389715323751, closed 0.389715323751
+P1  N=2: integral over x0 of the likelihood = 2*pi*y/(d**2 + 4*y**2)
+P1  prior G, N=1: y*f(y) -> 0 at y->0, oo at y->oo; proper: False
+P1  prior G, N=2: y*f(y) -> 0 at y->0, pi/2 at y->oo; proper: False
+P1  prior S, N=1: y*f(y) -> pi at y->0, pi at y->oo; proper: False
+P1  prior S, N=2: y*f(y) -> 0 at y->0, 0 at y->oo; proper: True
+P1  prior H, N=1: y*f(y) -> oo at y->0, 0 at y->oo; proper: False
+P1  prior H, N=2: y*f(y) -> 2*pi/d**2 at y->0, 0 at y->oo; proper: False
+P1  N=3: slope of log(integral over x0) against log y as y->0: 2.0000
+P1  N=3: slope of log(integral over x0) against log y as y->oo: -2.0000
+    (integrable against prior y^-k iff slope - k > -1 at 0 and slope - k < -1 at infinity)
+
+P2  95% equal-tailed credible interval for x0, coverage of the true x0 = 0 (y = 1), by prior;
+    P4  mean |posterior median| and mean |sample mean| (true x0 = 0), and N * mean |median_S - median_G|
+    N= 2: G 0.9978 (+13.9 se, edge mass 9.1e-06)  S 0.9495 (-0.1 se, edge mass 7.1e-11)  H 0.6810 (-78.1 se, edge mass 2.9e-06)  
+           |median| G 4.993 S 4.993 H 4.993; |sample mean| median over samples 1.046, mean 5.0; N*|med_S - med_G| 0.000
+    N= 3: G 0.9975 (+13.8 se, edge mass 1.3e-10)  S 0.9487 (-0.4 se, edge mass 9.4e-11)  H 0.8145 (-39.3 se, edge mass 7.4e-05)  
+           |median| G 3.514 S 1.034 H 1.008; |sample mean| median over samples 0.994, mean 7.5; N*|med_S - med_G| 8.185
+    N= 5: G 0.9832 (+9.6 se, edge mass 5.9e-21)  S 0.9457 (-1.2 se, edge mass 4.7e-22)  H 0.8818 (-19.8 se, edge mass 5.2e-16)  
+           |median| G 0.710 S 0.645 H 0.639; |sample mean| median over samples 1.006, mean 6.1; N*|med_S - med_G| 0.824
+    N=10: G 0.9700 (+5.8 se, edge mass 4.9e-48)  S 0.9523 (+0.7 se, edge mass 2.6e-52)  H 0.9305 (-5.7 se, edge mass 5.6e-47)  
+           |median| G 0.403 S 0.397 H 0.395; |sample mean| median over samples 1.040, mean 5.1; N*|med_S - med_G| 0.414
+    N=30: G 0.9557 (+1.7 se, edge mass 4.5e-157)  S 0.9487 (-0.4 se, edge mass 8.3e-160)  H 0.9410 (-2.6 se, edge mass 9.4e-155)  
+           |median| G 0.215 S 0.215 H 0.215; |sample mean| median over samples 0.957, mean 10.0; N*|med_S - med_G| 0.213
+    (se = sqrt(0.95*0.05/4000) = 0.0034; edge mass: share of posterior weight in the y-grid end columns)
+
+P3  with y known the prior on y is a constant factor and cancels: the x0 posterior is the same under G, S and H
+    (exact; Gull's Case 1, his Figure 3, unchanged).
