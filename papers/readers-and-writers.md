@@ -153,6 +153,14 @@ the reproductions agree. Its flaws are in its default tools, what they cost and 
 The structural items cost steps and declarations, not correctness; VSK's killed exponents failed on both routes and are
 not counted. The full account, with the seams, is *Reads and Writes in Physics* §13.4.
 
+**Where the SHV is preferred** (R1627; Tom: "seems that the latest results already show that shv is preferred derivation path for some things,", then "Yes, record it"). Wherever directions are computed (pairs and
+tangent addition: fewer transcendental calls, better float accuracy, exact on integer turns; SHX, SHS, PSV, VSK, the
+engines), estimated from data (the median where the mean fails, the turn's weight on two-part directions; SHS, PLX, FWD),
+or given their even weight (the heat with no constant, π only at a declared total; RCP), the SHV is the preferred path;
+it is also the clearer, naming what it assumes. Everywhere else checked it ties, and nothing checked favours the DHV. It
+is not yet shown preferred in quantum mechanics or linear gravity (fewer declarations, not measured easier), and its
+method has not been used in nonlinear gravity: PRH and TWB used the whole-sphere Green's function. No number differs.
+
 **The paper is about the read.** The write is not its subject. A write is taken up only where a point about the read
 needs one, and it is then simplified as far as that point allows: a thing with a place and one amount, at one moment,
 with whatever else it has in the world left out. Each such passage names what it left out. **Reading.**
