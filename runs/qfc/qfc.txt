@@ -1,0 +1,24 @@
+Q1 j = 1/2: ((1 + cos)/2)^1 = 1/(1 + t^2)^1: True
+Q1 j = 1: ((1 + cos)/2)^2 = 1/(1 + t^2)^2: True
+Q1 j = 3/2: ((1 + cos)/2)^3 = 1/(1 + t^2)^3: True
+Q1 j = 2: ((1 + cos)/2)^4 = 1/(1 + t^2)^4: True
+Q1 j = 3: ((1 + cos)/2)^6 = 1/(1 + t^2)^6: True
+Q2 sizes: {'pair': 2, 'tetrahedron': 4, 'octahedron': 6, 'cube': 8, 'icosahedron': 12, 'dodecahedron': 20}
+Q2 j = 1/2 (degree 1): {'pair': '✓', 'tetrahedron': '✓', 'octahedron': '✓', 'cube': '✓', 'icosahedron': '✓', 'dodecahedron': '✓'}
+Q2 j = 1 (degree 2): {'pair': '✗', 'tetrahedron': '✓', 'octahedron': '✓', 'cube': '✓', 'icosahedron': '✓', 'dodecahedron': '✓'}
+Q2 j = 3/2 (degree 3): {'pair': '✗', 'tetrahedron': '✗', 'octahedron': '✓', 'cube': '✓', 'icosahedron': '✓', 'dodecahedron': '✓'}
+Q2 j = 2 (degree 4): {'pair': '✗', 'tetrahedron': '✗', 'octahedron': '✗', 'cube': '✗', 'icosahedron': '✓', 'dodecahedron': '✓'}
+Q2 j = 3 (degree 6): {'pair': '✗', 'tetrahedron': '✗', 'octahedron': '✗', 'cube': '✗', 'icosahedron': '✗', 'dodecahedron': '✗'}
+Q2 (✓ faceless, ✗ residue, ! against the prediction); faceless constant N/(2j + 1)
+Q3 tensor, mass at rest: (u_s.k)^2 = 1 | h k k = 4*M/sqrt(b**2 + tau**2) | bend = 4*M/b | = (4M/b) gamma (1 - v_z): True
+Q3 tensor, mass along the ray: (u_s.k)^2 = q**2 | h k k = 4*M*q**2/sqrt(b**2 + (-1 + (q**2 + 1)**2/(4*q**2))*(1 - q**2)**2*(-tau*(1 - q**2)/(q**2 + 1) + tau)**2/(q**2 - 1)**2 + (-tau*(1 - q**2)/(q**2 + 1) + tau)**2) | bend = 4*M*q/b | = (4M/b) gamma (1 - v_z): True
+Q3 tensor, mass across the ray (y): (u_s.k)^2 = (q**2 + 1)**2/(4*q**2) | h k k = M*(q**2 + 1)**2/(q**2*sqrt(b**2 + tau**2*(-1 + (q**2 + 1)**2/(4*q**2))*(1 - q**2)**4/((q**2 - 1)**2*(q**2 + 1)**2) + tau**2*(1 - q**2)**2/(q**2 + 1)**2 + tau**2)) | bend = 2*M*(q**2 + 1)/(b*q) | = (4M/b) gamma (1 - v_z): True
+Q3 longitudinal factor gamma(1 - v) = sqrt((1 - v)/(1 + v)): True | = sqrt(h/v) on the boost chord: True | = e^(-w), w = (1/2) ln(v/h): True
+Q4 Nordstrom, mass at rest: h k k = 0 | bend = 0 | zero: True
+Q4 Nordstrom, mass along the ray: h k k = 0 | bend = 0 | zero: True
+Q4 Nordstrom, mass across the ray (y): h k k = 0 | bend = 0 | zero: True
+Q1 holds: True
+Q2 holds: True
+Q3 holds: True
+Q4 holds: True
+KQ killed: False

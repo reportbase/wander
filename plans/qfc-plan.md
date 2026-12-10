@@ -54,3 +54,19 @@ script is written or run.*
 ## Runs
 
 (Results below this line.)
+
+**Run 1** (10 Dec 2026; `runs/qfc/qfc.py` → `qfc.txt`, sympy exact, about 10 min, nearly all of it Q2's icosahedron and
+dodecahedron in Q(√3, √5)). Not killed. Two faults in the checks on the way, the prediction unchanged: first, sympy could not
+decide zero in its general domain when reducing Q2's sums on the sphere (it threw; the reduction now substitutes
+u_z² = 1 − u_x² − u_y² and works over Q(√3, √5), where zero is decidable); then Q3 printed false because the speed v was
+declared only positive, so sympy left the moving cases' integrals unevaluated and could not simplify √((1 − v)/(1 + v))
+(kept as `qfc_first.txt`). Q3 now holds the speed in a rational chart, v = (1 − q²)/(1 + q²), γ = (1 + q²)/(2q),
+γ(1 − v) = q, and takes the coupling's coefficient apart from the rest-frame distance.
+- **Q1 holds.** ((1 + cos θ)/2)^{2j} = 1/(1 + t²)^{2j} for j = ½, 1, 3/2, 2, 3; no π.
+- **Q2 holds.** The table as predicted, every cell: j = ½ all six faceless; j = 1 all but the pair; j = 3/2 the octahedron,
+  cube, icosahedron, dodecahedron; j = 2 the icosahedron and dodecahedron only; j = 3 none. Faceless at N/(2j + 1).
+- **Q3 holds.** (u_s·k)² = 1, q², ((1 + q²)/(2q))² for the mass at rest, moving along the ray, across it; bends 4M/b,
+  (4M/b)q, (4M/b)(1 + q²)/(2q), each (4M/b)γ(1 − v_z). The longitudinal factor q = γ(1 − v) = √((1 − v)/(1 + v)) =
+  √(h/v) on the boost chord = e^{−w}.
+- **Q4 holds.** Nordström: h_μν k k = 0 and no bend in all three cases.
+- **Q5 stated.**

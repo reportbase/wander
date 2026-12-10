@@ -219,6 +219,14 @@ declared. A body crossing the field at speed β feels it in proportion to 1 + β
 the scalar one; light, at β = 1, is the corner, and Einstein's doubling is 1 + s² with s = 1 (SHF). That last is a
 reading of a known formula, not a new result, and the run leaves open why the paint is a tensor at all.
 
+**The quadratic face.** A face can be sharper than a spin's. The next one up, the square of it, needs more faces around it
+before they cancel: a pair cancels the plain face, but the square needs at least the four corners of a tetrahedron, the
+fourth power the twelve of an icosahedron, and the sixth power is not cancelled by any of the regular solids (QFC). So the
+sharper the smallest faces, the more of them a thing must hold before its take has no facing. And the square is already
+where Einstein's gravity is: light reads a moving mass by the mass's own motion dotted with light's direction, taken twice,
+so a mass running along the ray bends it less, by √((1 − v)/(1 + v)), the boost's own ratio. Whether the smallest things'
+faces are that square is not shown; the run only finds the square where the tensor puts it.
+
 **What the check found.** The second step has been run in exact arithmetic (RAD, `plans/rad-plan.md`, predictions
 committed first; nothing killed). Lambert's cosine summed over every facing is π in every direction, to thirty digits off
 the axis. A disc summed that way takes (1 − cos α)/2 of the sky, the faceless take: its falloff kept (the inverse

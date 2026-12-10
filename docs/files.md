@@ -582,6 +582,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `shf.txt`, about 55 s; `shf_first.txt` the first run's quadrature fault). GEQ and TNS done one hemisphere at a time in
   slopes: Newton from one hemisphere, couplings 1 + β², 1, 1 − β², π only at declared totals. Y1–Y5 hold. Physics §6.4.2,
   §13.2; essay 38 §7.
+  QFC (10 Dec 2026, Tom: "Proceed"): `plans/qfc-plan.md`, `runs/qfc/` (`qfc.py` → `qfc.txt`, about 10 min; `qfc_first.txt`
+  the first run's fault in Q3's check). Spin-j faces cancel exactly on 2j-designs; light reads a moving mass as (u_s·k)²,
+  bend (4M/b)γ(1 − v_z); Nordström blind to light. Q1–Q4 hold. Physics §6.4.2, §13.2; essay 38 §7.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is

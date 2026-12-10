@@ -1292,6 +1292,18 @@ the coupling or the bend; only at declared totals (a hemisphere's 2π, Gauss's 4
 derived: why the paint is a tensor; the coupling takes the reader's direction twice, and no face tried is quadratic.
 [exact: SHF; the reading marked]
 
+*The quadratic face* (QFC). The spin-j face is ((1 + n·u)/2)^{2j} = 1/(1 + t²)^{2j} in the stereographic slope, spin 1
+the quadratic one (Radcliffe 1971; Arecchi et al. 1972). A set of faces sums to the same weight in every direction, a
+faceless take, exactly when it is a spherical 2j-design (Delsarte, Goethals and Seidel 1977), checked over Q(√3, √5) on
+the pair, the tetrahedron, octahedron, cube, icosahedron and dodecahedron for j = ½ to 3: spin ½ is cancelled by any
+balanced set, spin 1 needs the tetrahedron, spin 2 the icosahedron, spin 3 none of them. The higher the face, the more
+faces a composite needs before it has no facing (a reading of R1621, marked). On the source's side the quadratic face is
+already there: for light, the tensor paint of a mass moving at 4-velocity u_s couples as 4M(u_s·k)²/r′, its 4-velocity
+dotted with light's direction twice, the Doppler factor squared; the bend is (4M/b)γ(1 − v_z) (Pyne and Birkinshaw 1993;
+Kopeikin and Schäfer 1999), for motion along the ray √((1 − v)/(1 + v)), which is √(h/v) on the boost chord, e^{−w} in
+the rapidity. Nordström's scalar is blind to light for any motion of the source. Not derived: that the smallest things'
+faces are quadratic, or any tie from spin 1's face to the graviton's spin 2. [exact: QFC; the readings marked]
+
 #### 6.4.3 One curve, the joins with no π, and the fine read
 
 *One curve: width, total, height* (R1300). Gravity's Cauchy on a plane above a mass has three readings. The width is
@@ -2313,6 +2325,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | Gravity's equations from reads summed | faced reads summed give Newton's field, Gauss and Poisson exactly; no inverse square put in; π only in the 4π, the total over every facing | Newton by the inverse square, Gauss, Poisson; general relativity's nonlinear part (perihelion, strong field), which a linear sum cannot give | Q, limit | GEQ |
 | Light's full bend from a tensor paint | each read carries T_μν; summed, the linearized metric, γ = 1, deflection 4M/b with no π; a scalar paint gives γ = 0 or −1 | linearized general relativity, Green's function 1/\|x − x′\|; Cassini γ − 1 = (2.1 ± 2.3) × 10⁻⁵ | reproduction | TNS |
 | The field from one hemisphere at a time | each face reads its hemisphere in slopes, measure (1 + \|s\|²)^{−3/2}; Newton from one hemisphere; a reader's coupling 1 + β² (tensor), 1 − β² (Nordström); π only at declared totals | the whole-sphere Green's function, 4π; the massive-particle bend (1 + β²)2M/(bβ²) | needs (no whole sphere); reading | SHF |
+| The quadratic face | spin-j faces 1/(1 + t²)^{2j}; faceless exactly on a 2j-design; light reads a moving mass as (u_s·k)², bend (4M/b)γ(1 − v_z), √(h/v) on the boost chord | coherent-state overlaps; spherical designs; the moving lens | reading | QFC |
 | A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
 | A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
 | A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | N | VSK |
@@ -2427,6 +2440,8 @@ Pb–Pb collisions at √s_NN = 5.02 TeV. *Physics Letters B* 772, 567–577. HE
 ALICE Collaboration (2023). System-size dependence of the charged-particle pseudorapidity density at √s_NN = 5.02 TeV
 for pp, p–Pb, and Pb–Pb collisions. *Physics Letters B* 845, 137730. HEPData ins2070408.
 
+Arecchi, F. T., Courtens, E., Gilmore, R. and Thomas, H. (1972). Atomic coherent states in quantum optics. *Physical Review A* 6, 2211–2237.
+
 Arnold, B. C. and Brockett, P. L. (1992). On distributions whose component ratios are Cauchy. *The American
 Statistician* 46, 25–26.
 
@@ -2511,6 +2526,8 @@ Dehlinger, D. and Mitchell, M. W. (2002). Entangled photons, nonlocality, and Be
 laboratory. *American Journal of Physics* 70, 903–910. arXiv:quant-ph/0205171.
 
 Delmerico, J., Cieslewski, T., Rebecq, H., Faessler, M. and Scaramuzza, D. (2019). Are we ready for autonomous drone racing? The UZH-FPV drone racing dataset. *IEEE International Conference on Robotics and Automation (ICRA)*, 6713–6719.
+
+Delsarte, P., Goethals, J. M. and Seidel, J. J. (1977). Spherical codes and designs. *Geometriae Dedicata* 6, 363–388.
 
 Dirac, P. A. M. (1949). Forms of relativistic dynamics. *Reviews of Modern Physics* 21, 392–399.
 
@@ -2634,6 +2651,8 @@ et appliquées* 10, 364–367. (Inversion in a sphere; the method of images.)
 Knight, F. B. (1976). A characterization of the Cauchy type. *Proceedings of the American Mathematical Society* 55,
 130–135.
 
+Kopeikin, S. M. and Schäfer, G. (1999). Lorentz covariant theory of light propagation in gravitational fields of arbitrary-moving bodies. *Physical Review D* 60, 124002.
+
 Laplace, P.-S. (1805). *Traité de mécanique céleste*, vol. 4. Paris: Courcier.
 
 Larin, I. et al. (PrimEx-II Collaboration) (2020). Precision measurement of the neutral pion lifetime. *Science* 368, 506–509.
@@ -2706,6 +2725,10 @@ Planck Collaboration (2020). Planck 2018 results VI: cosmological parameters. *A
 
 Preto, M. and Tremaine, S. (1999). A class of symplectic integrators with adaptive time step for separable
 Hamiltonian systems. *The Astronomical Journal* 118, 2532–2541.
+
+Pyne, T. and Birkinshaw, M. (1993). Beyond the thin lens approximation. *Astrophysical Journal* 415, 459–468.
+
+Radcliffe, J. M. (1971). Some properties of coherent spin states. *Journal of Physics A* 4, 313–323.
 
 Regge, T. (1961). General relativity without coordinates. *Il Nuovo Cimento* 19, 558–571.
 
