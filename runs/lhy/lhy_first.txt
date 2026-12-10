@@ -1,0 +1,40 @@
+LHY run 1: the prior on the lighthouse distance y
+
+P1  N=1: integral over x0 of y/(y^2+(x-x0)^2) = pi (constant in y)
+    check N=2 closed form at y=0.3, d=1.0: quadrature 1.385996758937, closed 1.385996758937
+    check N=2 closed form at y=1.0, d=2.5: quadrature 0.612993688505, closed 0.612993688505
+    check N=2 closed form at y=4.0, d=0.7: quadrature 0.389715323751, closed 0.389715323751
+P1  N=2: integral over x0 of the likelihood = 2*pi*y/(d**2 + 4*y**2)
+P1  prior G, N=1: y*f(y) -> 0 at y->0, oo at y->oo; proper: False
+P1  prior G, N=2: y*f(y) -> 0 at y->0, pi/2 at y->oo; proper: False
+P1  prior S, N=1: y*f(y) -> pi at y->0, pi at y->oo; proper: False
+P1  prior S, N=2: y*f(y) -> 0 at y->0, 0 at y->oo; proper: True
+P1  prior H, N=1: y*f(y) -> oo at y->0, 0 at y->oo; proper: False
+P1  prior H, N=2: y*f(y) -> 2*pi/d**2 at y->0, 0 at y->oo; proper: False
+/home/user/wander/runs/lhy/lhy.py:37: IntegrationWarning: The algorithm does not converge.  Roundoff error is detected
+  in the extrapolation table.  It is assumed that the requested tolerance
+  cannot be achieved, and that the returned result (if full_output = 1) is 
+  the best which can be obtained.
+  return quad(g, -np.pi / 2, np.pi / 2, points=pts, limit=400, epsabs=0, epsrel=1e-10)[0]
+P1  N=3: slope of log(integral over x0) against log y as y->0: 2.0000
+P1  N=3: slope of log(integral over x0) against log y as y->oo: -2.0000
+    (integrable against prior y^-k iff slope - k > -1 at 0 and slope - k < -1 at infinity)
+
+P2  95% equal-tailed credible interval for x0, coverage of the true x0 = 0 (y = 1), by prior;
+    P4  mean |posterior median| and mean |sample mean| (true x0 = 0), and N * mean |median_S - median_G|
+    N= 2: G 0.9922 (+12.3 se, edge mass 3.6e-06)  S 0.9465 (-1.0 se, edge mass 2.4e-11)  H 0.6977 (-73.2 se, edge mass 1.4e-06)  
+           |median| G 4.991 S 4.991 H 4.991; |sample mean| median over samples 1.046, mean 5.0; N*|med_S - med_G| 0.000
+    N= 3: G 0.9975 (+13.8 se, edge mass 2.8e-11)  S 0.9475 (-0.7 se, edge mass 7.0e-10)  H 0.8030 (-42.7 se, edge mass 3.4e-04)  
+           |median| G 3.493 S 1.054 H 1.032; |sample mean| median over samples 0.994, mean 7.5; N*|med_S - med_G| 8.121
+    N= 5: G 0.9828 (+9.5 se, edge mass 1.4e-22)  S 0.9425 (-2.2 se, edge mass 2.1e-19)  H 0.8780 (-20.9 se, edge mass 7.9e-14)  
+           |median| G 0.740 S 0.678 H 0.671; |sample mean| median over samples 1.006, mean 6.1; N*|med_S - med_G| 0.819
+    N=10: G 0.9613 (+3.3 se, edge mass 1.5e-51)  S 0.9427 (-2.1 se, edge mass 5.2e-47)  H 0.9197 (-8.8 se, edge mass 1.3e-41)  
+           |median| G 0.456 S 0.450 H 0.449; |sample mean| median over samples 1.040, mean 5.1; N*|med_S - med_G| 0.407
+    N=30: G 0.9035 (-13.5 se, edge mass 2.1e-133)  S 0.8972 (-15.3 se, edge mass 2.0e-128)  H 0.8895 (-17.6 se, edge mass 1.6e-123)  
+           |median| G 0.719 S 0.718 H 0.718; |sample mean| median over samples 0.957, mean 10.0; N*|med_S - med_G| 0.192
+    (se = sqrt(0.95*0.05/4000) = 0.0034; edge mass: share of posterior weight in the y-grid end columns)
+
+P3  with y known the prior on y is a constant factor and cancels: the x0 posterior is the same under G, S and H
+    (exact; Gull's Case 1, his Figure 3, unchanged).
+
+[exited with code 0]

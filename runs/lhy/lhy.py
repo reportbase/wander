@@ -43,13 +43,16 @@ say('')
 
 # ---------- P2, P4: coverage and middles ----------
 rng = np.random.default_rng(20261210)
-T = np.linspace(-np.pi / 2, np.pi / 2, 403)[1:-1]
+T = np.linspace(-np.pi / 2, np.pi / 2, 1203)[1:-1]
 U = np.linspace(-14, 14, 301)
 priors = {'G': 0, 'S': 1, 'H': 2}   # prior y^-k
 def analyse(x):
     m = np.median(x)
     q75, q25 = np.percentile(x, [75, 25])
-    s = max((q75 - q25) / 2, np.max(np.abs(x - m)) / 2, 1e-12)
+    # run 1's first output (lhy_first.txt) set s from the farthest flash too: with N = 30 one far flash made s
+    # hundreds of y and the x0 grid coarser than the posterior, so every prior's coverage fell together. s is now the
+    # half interquartile range alone (about y for the Cauchy), and the x0 grid finer.
+    s = max((q75 - q25) / 2, 1e-12)
     X0 = m + s * np.tan(T)[:, None]
     Y = s * np.exp(U)[None, :]
     ll = np.zeros((T.size, U.size))
