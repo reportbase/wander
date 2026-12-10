@@ -1251,12 +1251,12 @@ inverse problem in this form). Every layer passes on directions; the amount ente
 the matter (R1197).
 
 *Newton's equations from faced reads summed.* Let the smallest things read (R1621) and let a pull be their reads summed:
-each reads along a direction the mass the ray meets, ∫ρ dr, and its faces summed over facings weigh every direction
+each reads along a direction the mass the ray meets, ∫ρ dr, and its faces summed over orientations weigh every direction
 alike, so the sum is ∫ (∫ρ dr) u dΩ. A volume element seen from a point is r² dr dΩ, so this is ∫ ρ (x − p)/|x − p|³ dV,
 Newton's field: the r² of the volume cancels the 1/r² of the pull, and no inverse square is put in (a ball: (4π/3)a³/D²
 exactly; a Gaussian: to 10⁻⁴⁰, inside the mass as well). Its flux through any closed surface is 4π times the mass inside
 and 0 for mass outside (a sphere, a cube with the mass at and off its centre), and its divergence is −4πρ, Poisson's
-equation; the 4π is the total over every facing, the whole sphere declared, and no single read holds it. The toy world of
+equation; the 4π is the total over every orientation, the whole sphere declared, and no single read holds it. The toy world of
 faced reads (TOY) gives the same flux through a sphere of sampled composites, −52.640 ± 0.077 against −4πM = −52.638.
 What the sum of mass alone cannot give: light bent twice the Newtonian angle, which needs the paint to be the whole
 source and not its mass alone (below); and, because the sum is linear, Einstein's nonlinear equations (gravity's own energy
@@ -1297,7 +1297,7 @@ the quadratic one (Radcliffe 1971; Arecchi et al. 1972). A set of faces sums to 
 faceless take, exactly when it is a spherical 2j-design (Delsarte, Goethals and Seidel 1977), checked over Q(√3, √5) on
 the pair, the tetrahedron, octahedron, cube, icosahedron and dodecahedron for j = ½ to 3: spin ½ is cancelled by any
 balanced set, spin 1 needs the tetrahedron, spin 2 the icosahedron, spin 3 none of them. The higher the face, the more
-faces a composite needs before it has no facing (a reading of R1621, marked). On the source's side the quadratic face is
+faces a composite needs before its faces cancel (a reading of R1621, marked). On the source's side the quadratic face is
 already there: for light, the tensor paint of a mass moving at 4-velocity u_s couples as 4M(u_s·k)²/r′, its 4-velocity
 dotted with light's direction twice, the Doppler factor squared; the bend is (4M/b)γ(1 − v_z) (Pyne and Birkinshaw 1993;
 Kopeikin and Schäfer 1999), for motion along the ray √((1 − v)/(1 + v)), which is √(h/v) on the boost chord, e^{−w} in
@@ -1731,12 +1731,14 @@ corner, and those are where a two-outcome measurement's even spread falls; with 
 within √3 real, within 1.5538 complex). No read meets any of these spreads (R1558). [exact: PFL, QRC, ISD, FCL; the sort
 a reading]
 
-**The smallest faced thing, and the faceless state as its facings summed** (R1621; SML, exact). A spin-½ state has a
-facing n; its weight along u is (1 + n · u)/2 = cos²(θ/2) = 1/(1 + t²), with t = tan(θ/2), which is the stereographic
-radius about n: the heat on the chart's own coordinate. Averaged over every facing it is I/2, the unpolarized state, ½ in
+**The smallest faced thing, and the faceless state as its orientations summed** (R1621, R1624; SML, exact). A spin-½
+state has an orientation n; its weight along u, Born's probability of finding it along u when it is measured along u (a
+weight of that measurement, not a response to whatever arrives from u), is (1 + n · u)/2 = cos²(θ/2) = 1/(1 + t²), with
+t = tan(θ/2), which is the stereographic radius about n: the heat on the chart's own coordinate. Averaged over every
+orientation it is I/2, the unpolarized state, ½ in
 every direction; in the chart the sum is rational (radial total 1) and π enters only as the turn and the declared 4π. A
-balanced count of facings cancels it exactly (two opposite, 6, 12, 20), where a Lambert face, cut off at its hemisphere,
-keeps a residue on every finite count (RAD); random facings leave a polarization √(8/(3πN)). Reproductions (Pauli 1927;
+balanced count of orientations cancels it exactly (two opposite, 6, 12, 20), where a Lambert face, cut off at its hemisphere,
+keeps a residue on every finite count (RAD); random orientations leave a polarization √(8/(3πN)). Reproductions (Pauli 1927;
 Bloch 1946); the reading, that a faceless state is faced things summed, is R1621's.
 
 ### 8.2 The duality relation [exact, data]

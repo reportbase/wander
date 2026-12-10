@@ -378,24 +378,42 @@ What joins them is the stage and the pool, nothing more. Both lay what is even o
 meets, and a read's writes are among what a take sums. The evidence below is sorted by which cycle it bears on.
 
 *Where a take's lack of face comes from* (R1621; Tom: "Each discrete thing concists of discrete things.  That's were the no facing comes from..   but let's say when you get down to the    smallest discrete thing, it has a facing and is an shv and uses cautchy to focus the take."). Each discrete thing consists of discrete things. A
-composite's take is its parts' faced reads summed, and summed over every facing the faces cancel: Lambert's cosine over
-every facing is π in every direction (RAD), so what is left has no face, holds both hemispheres and carries an amount.
-The take is the composite's. The smallest discrete thing has a facing and is an SHV: its take is laid on the stage
-through that face. The one smallest faced thing physics knows exactly, spin-½, has the weight 1/(1 + t²) along a
-direction at half-slope t from its facing, and its facings summed are the faceless unpolarized state (SML). For
+composite's take is its parts' faced reads summed, and summed over every orientation the faces cancel: Lambert's cosine
+over every orientation is π in every direction (RAD), so what is left has no face, holds both hemispheres and carries an
+amount. The take is the composite's. The smallest discrete thing has an orientation and a face and is an SHV: its take is
+laid on the stage through that face. The one smallest oriented thing physics knows exactly, spin-½, has
+(1 + n·u)/2 = 1/(1 + t²) at half-slope t from its orientation n: Born's probability that a spin prepared along n is found
+along u when measured along u, a weight of that measurement, not a response of the spin to whatever arrives from u
+(whether a pull goes through it is FRS's question). Its orientations summed are the faceless unpolarized state (SML). For
 composites the two cycles stay apart as above; at the smallest scale the take is a read.
 
-*A facing is a direction faced* (R1623; Tom: "This treats totally makes facings click for me.  Facings are just the direction something is  faced, you can't face all directions at one.  A child knows that.  Thats why gravity is thought this be weird, it does not have a facing, but it actually does, it's just that the facings cancel each other out"; then "Shv is all about the face, dhv regards it as secondary"). A facing is the direction something faces,
-and nothing faces every direction at once. A pull is not without facings: its parts' facings cancel. How they cancel is
+*Orientation is the direction faced* (R1623, R1624; Tom: "This treats totally makes facings click for me.  Facings are just the direction something is  faced, you can't face all directions at one.  A child knows that.  Thats why gravity is thought this be weird, it does not have a facing, but it actually does, it's just that the facings cancel each other out"; then "Shv is all about the face, dhv regards it as secondary"; the word settled by R1624, "Orientation, go ahead with all
+of it"). Orientation is the direction something faces, and nothing faces every direction at once. A facing stays what it
+has been since R1106, the quarter turn of relations an orientation organizes, s and 1/s about its corner; the hemisphere
+about an orientation is two facings, and a read faces one at a time. A pull is not without orientations: its parts'
+orientations cancel. How they cancel is
 exact: spin-½ faces cancel in any balanced set, a pair included; a sharper face, its weight to the power 2j, only on a
 spherical 2j-design, the tetrahedron for the square, the icosahedron for the fourth power, none of the regular solids for
 the sixth (QFC); a face cut off at its hemisphere never quite cancels in a finite set (RAD). Faceless is a sum that comes
-out even, not the absence of a face. The SHV takes the face as primary: a read is one standpoint facing one way, its
-hemisphere in slopes, and the rest is built from it. The DHV takes it as secondary: it holds the sphere whole, and a
-facing is a choice of coordinates on it, summed away before anything is said, which is why its totals carry π. So a pull
+out even, not the absence of a face. The SHV takes the face as primary: a read is one standpoint with one orientation,
+the hemisphere about it in slopes, and the rest is built from it. The DHV takes it as secondary: it holds the sphere
+whole, and an orientation is a choice of coordinates on it, summed away before anything is said, which is why its totals
+carry π. So a pull
 is natural to the DHV, which starts from the cancelled state, and the SHV must earn it, going from the faces to their
 cancellation (SHF); both reach the same numbers (R1622), and only the SHV can say where the facelessness comes from or
 notice if the cancellation were not complete. **Reading.**
+
+*The aggregation law* (R1624). What is summed, and when the sum has no face, stated once. At a point p, each smallest
+thing i, of orientation nᵢ, reads along each direction u of the hemisphere about nᵢ the paint met along the ray,
+P(u) = ∫ paint dr (the mass, ∫ρ dr; or the whole source, ∫T_μν dr), weighted by its face w(nᵢ·u). The take at p is
+Σᵢ ∫ w(nᵢ·u) P(u) u dΩ, each hemisphere in its own slopes, where dΩ = ds₁ ds₂/(1 + |s|²)^{3/2}. A volume seen from p is
+r² dr dΩ, so ∫ P(u) u dΩ = ∫ ρ (x − p)/|x − p|³ dV: the inverse square comes from that change of variables, not put in
+(GEQ, SHF). The sum is faceless when W(u) = Σᵢ w(nᵢ·u) is the same for every u: for the spin face (1 + n·u)/2 when the
+orientations add to zero; for its power 2j when they form a spherical 2j-design; for Lambert's max(0, n·u) only over every
+orientation, declared (SML, QFC, RAD). Two things are put in, the face w and the paint: mass gives Newton, energy and
+momentum give linearized general relativity (TNS). The sum is arithmetic on contributions, not a write: nothing enters the
+world by it, and a composite's state is written only where it moves or registers (§7). **Checked** (exact) for the
+arithmetic; that physical pulls aggregate this way is the hypothesis below.
 **This is a hypothesis, the paper's central one, not a result and not a claim that anything is or is not real (R900).**
 
 **What already stands behind it.**

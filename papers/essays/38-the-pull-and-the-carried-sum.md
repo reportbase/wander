@@ -150,20 +150,20 @@ what gravity is, something like reads all the way down." It is not settled here 
 a whole. It is a way to think about gravity, set down so that it can be checked a piece at a time. Each step names what
 already stands behind it and what does not.
 
-**One facing.** Take any point and give it a facing. What arrives over its one hemisphere is laid on the stage: the
+**One orientation.** Take any point and give it an orientation. What arrives over its one hemisphere is laid on the stage: the
 even weight per direction, the paint the mass met along each direction. That is a read, and it has the read's corner.
 
-**Every facing at one place, summed.** Now take every facing at that same point and add their reads. Let a face weight
-its hemisphere as a flat receiver does, by Lambert's cosine (the physics paper §6.1). Added over every facing, the
+**Every orientation at one place, summed.** Now take every orientation at that same point and add their reads. Let a face weight
+its hemisphere as a flat receiver does, by Lambert's cosine (the physics paper §6.1). Added over every orientation, the
 cosines come to the same total in every direction, π, whichever direction it is: the faces cancel each other out, and
 with them the corner. What is left is a plain count over the whole sky, both hemispheres, with no face: exactly what a
 take is (§4; the physics paper §6.1, "a faceless take keeps the falloff and loses the corner"). So a take need not be a
 different kind of thing from a read. It can be every read at a place, summed. It is still not a read: it has no face,
 holds both hemispheres and carries an amount. And the summing has a price. Its constant, π, is a total over every
-facing, and a total is declared (R1607). The reads close without π; the sum of them does not.
+orientation, and a total is declared (R1607). The reads close without π; the sum of them does not.
 
 **Every part of a body, summed.** A body's pull on something outside it is the sum of its parts' pulls, each part's
-take of the others the sum of its own reads. So a body's take is reads summed over facings and then over parts: sums of
+take of the others the sum of its own reads. So a body's take is reads summed over orientations and then over parts: sums of
 sums. Nothing new appears at any level, because the pull adds (superposition) and the order of the sums does not
 matter. That is the whole of "all the way down" in arithmetic: the linearity of the pull lets the same step repeat at
 every scale. Newton's shell theorem is the first place it shows: a round body pulls from outside as if its mass sat at
@@ -186,9 +186,9 @@ counts.
 discrete things.  That's were the no facing comes from.." A composite sums its parts' faces until they cancel, so the take
 is the composite's. At the bottom the smallest thing has a face and reads, its take laid on the stage through that face
 (R1621). The one smallest faced thing known exactly, spin-½, does this: its weight along a direction at half-slope t from
-its facing is 1/(1 + t²), and its facings summed are the unpolarized state, faceless (SML). Its face reaches the whole
-sphere through the half-angle, so even two opposite facings cancel it exactly, where a face cut off at its hemisphere
-needs every facing.
+its orientation is 1/(1 + t²) (Born's probability of finding it along that direction when measured there), and its
+orientations summed are the unpolarized state, faceless (SML). Its face reaches the whole sphere through the half-angle,
+so even two opposite orientations cancel it exactly, where a face cut off at its hemisphere needs every orientation.
 
 Tom put the point in a child's terms: "Facings are just the direction something is  faced, you can't face all directions
 at one.  A child knows that.  Thats why gravity is thought this be weird, it does not have a facing, but it actually
@@ -196,7 +196,9 @@ does, it's just that the facings cancel each other out." And of the two ways of 
 dhv regards it as secondary." The classical road starts from the whole sphere, where the faces have already been summed
 away, so a pull with no face looks like the natural case and a look like the special one. The single standpoint starts
 from the face and has to show how faces sum to nothing; having done it, it can say where the facelessness comes from,
-and it would notice if the sum did not quite come out even (R1623).
+and it would notice if the sum did not quite come out even (R1623). Tom then gave the direction faced its own word,
+orientation ("Orientation, go ahead with all of it"), keeping "facing" for the quarter turn the earlier papers use it
+for (R1624); what cancels is the parts' orientations.
 
 **A toy world.** Tom asked for a toy to show the idea could work (TOY, `plans/toy-plan.md`; a simulation, so it shows the
 idea hangs together, not that nature is built this way). In it only the smallest things read: each has a face and reads
@@ -210,7 +212,7 @@ slowly (as its 0.8 power over the range run), a killed prediction.
 **Newton's equations, and where it stops.** Summing faced reads gives Newton's law exactly, because a sliver of volume
 seen from a point grows as the square of its distance while its pull falls as the same square: the two cancel, and the
 inverse square needs no putting in. From the same sum come Gauss's law (the flux through any closed surface is 4π times
-the mass inside) and Poisson's equation, and the 4π is the total over every facing, the one place π enters (GEQ). What
+the mass inside) and Poisson's equation, and the 4π is the total over every orientation, the one place π enters (GEQ). What
 does not come out of mass alone is light's bend in full: read as mass only, the sum bends a grazing ray by half of what
 the Sun is measured to do, or, in Nordström's scalar form, not at all. Let each read carry the whole source, energy and
 momentum, and the same sum gives Einstein's field to first order: the ray is bent by twice the Newtonian angle, and the
@@ -230,7 +232,7 @@ reading of a known formula, not a new result, and the run leaves open why the pa
 **The quadratic face.** A face can be sharper than a spin's. The next one up, the square of it, needs more faces around it
 before they cancel: a pair cancels the plain face, but the square needs at least the four corners of a tetrahedron, the
 fourth power the twelve of an icosahedron, and the sixth power is not cancelled by any of the regular solids (QFC). So the
-sharper the smallest faces, the more of them a thing must hold before its take has no facing. And the square is already
+sharper the smallest faces, the more of them a thing must hold before its faces cancel. And the square is already
 where Einstein's gravity is: light reads a moving mass by the mass's own motion dotted with light's direction, taken twice,
 so a mass running along the ray bends it less, by √((1 − v)/(1 + v)), the boost's own ratio. Whether the smallest things'
 faces are that square is not shown; the run only finds the square where the tensor puts it.
@@ -242,13 +244,13 @@ to get there; it does not get anything else. Where it stops, the classical road 
 Mercury's perihelion, and neither says why gravity's paint is a tensor.
 
 **What the check found.** The second step has been run in exact arithmetic (RAD, `plans/rad-plan.md`, predictions
-committed first; nothing killed). Lambert's cosine summed over every facing is π in every direction, to thirty digits off
+committed first; nothing killed). Lambert's cosine summed over every orientation is π in every direction, to thirty digits off
 the axis. A disc summed that way takes (1 − cos α)/2 of the sky, the faceless take: its falloff kept (the inverse
 square), its corner gone (no half at one distance, no pairing of near and far). In the half-slope chart the whole sum is
 rational until the last step, ½, and π enters only as the full turn round the axis: each read closes without π, and the
-total over every facing does not. One thing more came out of it. Summed over a counted set of facings instead of every
-facing, the faces do not cancel: six facings leave a spread of √3 between directions, twelve 1.18, twenty 1.10, falling
-and never gone, though each has the whole sphere's average. Only the whole sphere of facings, declared, makes the sum
+total over every orientation does not. One thing more came out of it. Summed over a counted set of orientations instead
+of every orientation, the faces do not cancel: six orientations leave a spread of √3 between directions, twelve 1.18, twenty 1.10, falling
+and never gone, though each has the whole sphere's average. Only the whole sphere of orientations, declared, makes the sum
 faceless. So if the descent ends in a count, the take keeps a trace of its faces. The third step is superposition, which
 classical gravity already has; the fourth, where the descent stops, is a question for measurement, and nothing here
 answers it.
