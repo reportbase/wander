@@ -503,7 +503,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the play puts the pivot; general relativity's geometry that is the field named as stage merged into play. Physics §8.1,
   *Reads and Writes*, CLAUDE.md, SPN.
   §13.4 of the physics paper revised (10 Dec 2026, Tom: "Yes, revise 13.4"): "What the seams show, and the DHV's flaws",
-  the flaws listed by kind with their runs; kind # still empty.
+  the flaws listed by kind with their runs; kind # still empty. The same six, in brief, in *Reads and Writes* after
+  "The thesis, met in gravity" (Tom: "Add the DHV's flaws to Reads and Writes").
   R1615 (9 Dec 2026, Tom: "Shv and dhv are very different, the fact that they largely accomplish the same thing is remarkable.", then "Yes, record it"): the two vantages agree because both describe one turn
   in two charts (angle, slope) with one even weight, so every chart-free number is shared; they part where a quantity depends
   on the chart or a completed whole (§13's kind Q). A paragraph in the physics paper §13.4 and essay 40 §6; SPN after R1614;
