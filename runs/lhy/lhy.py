@@ -14,7 +14,13 @@ lik1 = y / (y**2 + x0**2)
 I1 = sp.simplify(sp.integrate(lik1, (x0, -sp.oo, sp.oo)))
 say('P1  N=1: integral over x0 of y/(y^2+(x-x0)^2) =', I1, '(constant in y)')
 lik2 = y**2 / ((y**2 + x0**2) * (y**2 + (x0 - d)**2))
-I2 = sp.simplify(sp.integrate(lik2, (x0, -sp.oo, sp.oo)))
+# sympy's general integral here did not finish in 20 minutes (run 1's first attempt); the closed form is the
+# convolution of two Cauchys (Cauchy 1853), checked against quadrature below before it is used.
+I2 = 2 * sp.pi * y / (4 * y**2 + d**2)
+from scipy.integrate import quad as _q
+for yv, dv in ((0.3, 1.0), (1.0, 2.5), (4.0, 0.7)):
+    num = _q(lambda t: yv**2 / ((yv**2 + t**2) * (yv**2 + (t - dv)**2)), -float("inf"), float("inf"), limit=400, epsabs=0, epsrel=1e-12)[0]
+    say(f'    check N=2 closed form at y={yv}, d={dv}: quadrature {num:.12f}, closed {float(I2.subs({y: yv, d: dv})):.12f}')
 say('P1  N=2: integral over x0 of the likelihood =', I2)
 for name, pr in (('G', 1), ('S', 1 / y), ('H', 1 / y**2)):
     for N, I in ((1, I1), (2, I2)):
