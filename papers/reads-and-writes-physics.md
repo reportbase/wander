@@ -2542,6 +2542,49 @@ checked against the full texts. What was found:
   are in use in separate fields (Wildberger, attitude control, Penrose, Kato and McCullagh, egocentric frames, recursive
   filters), each justified by its own payoff, which is why no one names the vantage. Claim the assembly only (R1619).
 
+*Searched again, the same day: the debates* (Tom: "that was a large question with a large net.  it should have found
+meaningful debate on something."). The first search looked for the series' pieces in the series' words and found tools;
+seven searches for the debates under their own names found them live, each on a question the series answers one way.
+Read as their summaries give them, not checked against the full texts.
+- **Timeless mathematics against time passing** (Gisin 2021, *Synthese*; Del Santo and Gisin 2019). Real numbers carry
+  infinite information; Gisin argues for finite-information quantities and then intuitionist mathematics, "digits come
+  into existence one after the other, as time passes", and sets "classical Platonic time-less mathematics", which leads to
+  a deterministic world, against an intuitionist one, which leads to an indeterministic world. The series' nearest
+  debate: a read closes in rational operations with no transcendental (R1602), each read a discrete act whose pivots
+  arrive cycle by cycle (R1620), where π, a transcendental, enters only with a declared total. Gisin argues from
+  information and indeterminism, not from a standpoint or an even weight; the link is ours, a reading.
+- **What is declared** (Poincaré; Reichenbach's coordinative definitions; Malament on simultaneity). The axioms factual,
+  the definitions tying geometry to measurement conventional, chosen for simplicity; disputed since, and held less
+  appealing in relativity (Weatherall and Manchak). V = H (R1577, R1580, R1613) is a coordinative definition in this
+  sense: the series' "declaration" is the conventionalists' convention, and its claim that the SHV names its
+  declarations is a claim in that debate.
+- **Only ratios** (Barbour's best matching and shape dynamics). The only objective spatial information is a system's
+  dimensionless, scale-invariant shape; shape dynamics reproduces general relativity's foliations. H as a zoom with no
+  measured size (R226) and the read in ratios are this position; Barbour's holds for closed systems as a whole, the
+  universe's shape, where the series' holds from one standpoint.
+- **Where gravity's energy is** (the pseudotensor and quasi-local debate). No accepted local energy density for the
+  gravitational field; pseudotensors frame-dependent, held discredited by the equivalence principle (the field not
+  detectable at a point) or defended (Pitts: infinitely many conserved energies); quasi-local energy on a closed
+  2-surface, its seven definitions disagreeing. PRH put the Landau–Lifshitz pseudotensor in as paint: the series sits
+  inside this debate without having said so. The series' reading would be that a pull's energy is a total over a
+  surface, declared, not had at a point by any read (R1607); untested.
+- **The block or the growing past** (Ellis's evolving block universe; Smolin; their critics). The past exists, the future
+  does not, the present the boundary where possibility becomes record; against the block's all times equally real. The
+  series' world as the record of its writes (R1607) and its read–write cycles (R1620) are the evolving block's position.
+- **Facts relative to an observer** (Brukner's no-go theorem; Frauchiger and Renner; Rovelli's relational quantum
+  mechanics; its critics, Lawrence, Markiewicz and Żukowski). Whether measurement results can be jointly objective in one
+  observer-independent framework, or only relative to each observer. The SHV's reads, each from its standpoint, and the
+  DHV's sphere held whole, comparing them in one frame, are the two sides; the series has not tested this.
+- **Heavy tails and historical averages** (Mandelbrot 1963 against Fama; Klebanov's "No stable distributions in finance,
+  please!"). Whether returns have infinite variance, so historical averages mislead, or not. R1609 and R1461 (the
+  carried mean fails, the median holds) take Mandelbrot's side for data with no finite first moment.
+
+What the second search shows: the questions the series answers are debated, each in its own field, under its own names,
+none settled; the series takes a side in each (time passing, declarations named, ratios only, energy not at a point, the
+growing record, standpoint-relative reads, the median). No source was found taking these sides together, from one
+vantage, or tying them to where π enters. The debates are where the series' claims would be argued with, and should be
+cited where the series touches them.
+
 ## Code and data
 
 The checks and measurements cited are in the repository that holds this paper (reportbase/wander), each with its plan
