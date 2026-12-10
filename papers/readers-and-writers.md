@@ -127,6 +127,27 @@ Both roads stop at the same two places: the tensor is put in rather than derived
 and §13.4; the picture of reads all the way down, R1621, in "Two cycles, one stage" below. **Checked** (exact; Cassini
 measured).
 
+**The DHV's flaws** (R1625; Tom: "Withdraw r1616.  Dhv has many flaws, let's not pretend that it does not", then "Add
+the DHV's flaws to Reads and Writes"). No number the DHV gives for a question the read also answers has come out wrong:
+the reproductions agree. Its flaws are in its default tools, what they cost and what they declare.
+- *Its middle misses.* The mean is its default middle. On the sphere the mean polar angle, slope 1.557, is 10% off the
+  even split at √3 (SHS); with heavy tails the mean never settles while the median stays at the corner (R1609, R1461); on
+  Gaia's parallaxes of two clusters the mean of the reciprocal never settles, and a per-star distance needs a prior that,
+  where the parallax is weak, sets the answer (PLX). [exact, data]
+- *It is less accurate in floats.* Turns by angles are 2 to 4 times less accurate than tangent addition, which is exact
+  on integer turns (SHX, SHS). [simulation]
+- *It calls transcendentals a read does not:* 13 a pool shot (PSV), 3 a flock's particle-step (VSK), four a drone's
+  attitude step, each agreeing to rounding with the SHV's arithmetic. [simulation]
+- *It pays π at every point.* The angle flattens the weight by making every point transcendental (R1619); a share needs
+  the whole declared (R1592, R1603); a boost adds a logarithm where slopes multiply rationally (HYP). [exact]
+- *It declares without naming.* Trigonometry rests on V = H (R1577, R1580); gravity's Green's function holds the whole
+  sphere from no standpoint, 4π built in, where each face reads its own hemisphere (SHF). [exact]
+- *It merges stage and play.* General relativity's geometry is the gravitational field; spin-½'s half angle is given as
+  the particle's, not the stage's layout (R1626). The numbers agree. [reading]
+
+The structural items cost steps and declarations, not correctness; VSK's killed exponents failed on both routes and are
+not counted. The full account, with the seams, is *Reads and Writes in Physics* §13.4.
+
 **The paper is about the read.** The write is not its subject. A write is taken up only where a point about the read
 needs one, and it is then simplified as far as that point allows: a thing with a place and one amount, at one moment,
 with whatever else it has in the world left out. Each such passage names what it left out. **Reading.**
