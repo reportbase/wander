@@ -9,3 +9,7 @@ P4  tau^00 (outside, O(M^2)) = -7*M**2/(8*pi*r**4) = -7/(8*pi) * |grad U|^2
     g_00 = -2*M**2/r**2 + (1/r terms incl. renormalized mass) - 1
     beta = 1 | expected 1 : True
     check, Schwarzschild in harmonic coordinates: beta = 1
+P5  Mercury, beta = gamma = 1: 42.9806 arcsec/century | expected 42.98 +- 0.05: True
+    P2, beta = -1/4: 60.89 arcsec/century (factor 1.4167)
+    Will 2014: beta-1 = (-4.1 +- 7.8)e-5; beta = 1 at 0.53 sigma: within: True
+    beta = -1/4 at 16025 sigma; against Table 4 limit 8e-5: 15625 limits

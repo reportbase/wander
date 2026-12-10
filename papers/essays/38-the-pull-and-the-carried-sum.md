@@ -225,9 +225,12 @@ does not come out of mass alone is light's bend in full: read as mass only, the 
 the Sun is measured to do, or, in Nordström's scalar form, not at all. Let each read carry the whole source, energy and
 momentum, and the same sum gives Einstein's field to first order: the ray is bent by twice the Newtonian angle, and the
 Cassini spacecraft's radio link agrees to within one standard error, where the two scalar readings miss by tens of
-thousands (TNS). What a sum of reads still cannot give is the rest of Einstein: it adds, and his gravity does not, since
-its own energy gravitates; the perihelion of Mercury and the strong fields need that. (I first wrote that the sum gave none
-of general relativity; the factor of 2 is the part I had wrong.)
+thousands (TNS). Einstein's gravity does not simply add, since its own energy gravitates; a sum reaches that by summing
+again, the pull's energy read as paint in its turn. Read the way general relativity gives it, that second sum puts
+Mercury's perihelion where it is measured, 42.98″ a century; read as plain mass, it would put it at 61″, which the
+planetary ephemerides rule out (PRH). The source of the second sum is put in, not found by the reads, and the strong
+fields are still out of reach. (I first wrote that the sum gave none of general relativity; the factor of 2 is the part I
+had wrong.)
 
 **One hemisphere at a time.** Those sums still took every direction around a point at once, the sphere held whole. Done
 with each face reading only its own half, in its own slopes, the field comes out the same: a ball read through one half
@@ -248,8 +251,9 @@ faces are that square is not shown; the run only finds the square where the tens
 **What the four runs add up to.** Every number came out as Einstein and Newton have it, and none came out different. That
 is the result: a road from one standpoint, reading half the directions at a time, with no π except where a total is
 declared, reaches the whole of linear gravity, light's doubled bend and the Cassini measurement included. It needs less
-to get there; it does not get anything else. Where it stops, the classical road stops too: neither sums its way to
-Mercury's perihelion, and neither says why gravity's paint is a tensor.
+to get there; it does not get anything else. Summed again with the pull's own energy as paint, it reaches Mercury's
+perihelion too (PRH), with that paint put in from Einstein. Where it stops, the classical road stops too: neither says why
+gravity's paint is a tensor, or why its second-order paint is what it is.
 
 **What the check found.** The second step has been run in exact arithmetic (RAD, `plans/rad-plan.md`, predictions
 committed first; nothing killed). Lambert's cosine summed over every orientation is π in every direction, to thirty digits off

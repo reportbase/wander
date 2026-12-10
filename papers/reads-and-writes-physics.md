@@ -1273,8 +1273,22 @@ and 2M/b; mass alone as Nordström's conformally flat scalar gives γ = −1 and
 γ − 1 = (2.1 ± 2.3) × 10⁻⁵ (Bertotti, Iess and Tortora 2003): the tensor paint lies 0.9σ from it, the two scalar paints
 about 4 × 10⁴ and 9 × 10⁴ σ. The Shapiro delay from the same field is (1 + γ)M ln(4r₁r₂/b²) one way. A reproduction of
 linearized general relativity (Einstein 1916; Misner, Thorne and Wheeler 1973, ch. 18; Will 2014), with the sum of reads
-as its Green's function; what stays out of reach is the nonlinear part (PPN β, the perihelion, strong fields).
-[exact: TNS; measured: Cassini]
+as its Green's function. [exact: TNS; measured: Cassini]
+
+*A pull on a pull: Mercury's perihelion* (PRH). The second order is the pull's own energy read as paint in its turn.
+The sum of that paint, |∇U|² outside a mass of radius R, is 4πM²/(Rr) − 2πM²/r²: the 1/r part goes into the mass seen
+from afar, the 1/r² part reaches g_00's second order, PPN β. Read as mass, the Newtonian field energy −|∇U|²/(8π) gives
+β = −1/4 exactly, and Mercury 17/12 of its advance, 60.89″ a century; β = 1 would need four times that energy with the
+opposite sign. Read as general relativity gives it, the source of the relaxed field equations in harmonic gauge
+(Landau and Lifshitz 1975, §96; Poisson and Will 2014), worked out from TNS's first-order field, is τ^{00} =
+−(7/8π)|∇U|² and τ^{kk} = −(1/8π)|∇U|²; summed and converted to the metric, g_00 = −1 + 2M/r − 2M²/r², β = 1, as
+Schwarzschild's field has it. With γ = 1 the perihelion advances 6πM/(a(1 − e²)) an orbit, 42.98″ a century for
+Mercury's orbit (Standish's elements); the planetary ephemerides give β − 1 = (−4.1 ± 7.8) × 10⁻⁵ (Will 2014), β = 1 at
+0.5σ, β = −1/4 at 16,000σ. A reproduction of the first post-Newtonian order of the static field (Gupta 1954; Kraichnan
+1955; Deser 1970: linear gravity iterated with its own energy as source gives Einstein's). The 6π is the orbit's full
+turn, a declared total; the coefficient −7/(8π) and the conversion are put in from general relativity, as the tensor
+was. Not reached: the moving and many-body terms at the same order, radiation reaction, strong fields.
+[exact: PRH; measured: the ephemerides]
 
 *The same field from one hemisphere at a time.* GEQ and TNS sum each point's reads over the whole sphere, the sphere held
 whole. Done the SHV's way instead (SHF), each face reads its own hemisphere in its own slope chart, where the even measure
@@ -2354,6 +2368,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | Light's full bend from a tensor paint | each read carries T_μν; summed, the linearized metric, γ = 1, deflection 4M/b with no π; a scalar paint gives γ = 0 or −1 | linearized general relativity, Green's function 1/\|x − x′\|; Cassini γ − 1 = (2.1 ± 2.3) × 10⁻⁵ | reproduction | TNS |
 | The field from one hemisphere at a time | each face reads its hemisphere in slopes, measure (1 + \|s\|²)^{−3/2}; Newton from one hemisphere; a reader's coupling 1 + β² (tensor), 1 − β² (Nordström); π only at declared totals | the whole-sphere Green's function, 4π; the massive-particle bend (1 + β²)2M/(bβ²) | needs (no whole sphere); reading | SHF |
 | The quadratic face | spin-j faces 1/(1 + t²)^{2j}; faceless exactly on a 2j-design; light reads a moving mass as (u_s·k)², bend (4M/b)γ(1 − v_z), √(h/v) on the boost chord | coherent-state overlaps; spherical designs; the moving lens | reading | QFC |
+| A pull on a pull: Mercury's perihelion | the read sum of the field's own energy, iterated: with general relativity's source, β = 1 and 42.98″ a century; read as mass, β = −1/4 and 60.89″ | the relaxed Einstein equations; Schwarzschild in harmonic coordinates; β − 1 = (−4.1 ± 7.8) × 10⁻⁵ | N | PRH |
 | Is the cancellation complete? | the spin face carrying a pull predicts a spin's weight changing by its whole Newtonian energy with its orientation | spin-polarized pendulum and Hg spins: excluded by 19–21 orders; a random residue per thing ε < 0.14 (MICROSCOPE) | data, a bound | FRS |
 | A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
 | A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
@@ -2438,9 +2453,11 @@ needs: the SHV carried no π in the field, the metric, the coupling or the bend,
 directions is declared (the DHV's Green's function has its 4π built in); it read each face's own hemisphere, never the
 sphere held whole; and the bend closes algebraically, its total 2, the Shapiro delay needing one logarithm. That is the
 SHV's case at the size measured (R1625): fewer declarations for the same numbers, not a number the DHV gets wrong, which
-no measurement here could tell apart. Both roads stop at the same two places: the tensor is put in, not derived from the
-faces, and the nonlinear part (the perihelion, strong fields) is out of reach of a sum. [exact: GEQ, TNS, SHF, QFC;
-measured: Cassini; the assessment R1622's]
+no measurement here could tell apart. The first nonlinear order followed (PRH): the sum, iterated with the field's own
+energy as paint, gives β = 1 and Mercury's 42.98″ a century, within 0.5σ of the ephemerides; read as mass instead, that
+energy gives β = −1/4, excluded by 16,000σ. Both roads stop at the same places: the tensor and the second-order source are
+put in, not derived from the faces, and the moving and many-body terms, radiation and strong fields are not reached by
+these runs. [exact: GEQ, TNS, SHF, QFC, PRH; measured: Cassini, the ephemerides; the assessment R1622's]
 
 ## Code and data
 
@@ -2591,6 +2608,8 @@ Delmerico, J., Cieslewski, T., Rebecq, H., Faessler, M. and Scaramuzza, D. (2019
 
 Delsarte, P., Goethals, J. M. and Seidel, J. J. (1977). Spherical codes and designs. *Geometriae Dedicata* 6, 363–388.
 
+Deser, S. (1970). Self-interaction and gauge invariance. *General Relativity and Gravitation* 1, 9–18.
+
 Dirac, P. A. M. (1949). Forms of relativistic dynamics. *Reviews of Modern Physics* 21, 392–399.
 
 Drescher, M. et al. (2002). Time-resolved atomic inner-shell spectroscopy. *Nature* 419, 803–807.
@@ -2670,6 +2689,8 @@ Letters A* 128, 391–394.
 
 Grégoire, G. and Chaté, H. (2004). Onset of collective and cohesive motion. *Physical Review Letters* 92, 025702.
 
+Gupta, S. N. (1954). Gravitation and electromagnetism. *Physical Review* 96, 1683–1685.
+
 Haff, P. K. (1983). Grain flow as a fluid-mechanical phenomenon. *Journal of Fluid Mechanics* 134, 401.
 
 Hagley, E. W. and Pipkin, F. M. (1994). Separated oscillatory field measurement of hydrogen 2S₁/₂–2P₃/₂ fine structure
@@ -2718,6 +2739,10 @@ Knight, F. B. (1976). A characterization of the Cauchy type. *Proceedings of the
 130–135.
 
 Kopeikin, S. M. and Schäfer, G. (1999). Lorentz covariant theory of light propagation in gravitational fields of arbitrary-moving bodies. *Physical Review D* 60, 124002.
+
+Kraichnan, R. H. (1955). Special-relativistic derivation of generally covariant gravitation theory. *Physical Review* 98, 1118–1122.
+
+Landau, L. D. and Lifshitz, E. M. (1975). *The Classical Theory of Fields*, 4th ed. Pergamon, Oxford.
 
 Laplace, P.-S. (1805). *Traité de mécanique céleste*, vol. 4. Paris: Courcier.
 
@@ -2791,6 +2816,8 @@ Penrose, R. and Rindler, W. (1984). *Spinors and Space-Time*, Volume 1. Cambridg
 
 Planck Collaboration (2020). Planck 2018 results VI: cosmological parameters. *Astronomy and Astrophysics* 641, A6.
 
+Poisson, E. and Will, C. M. (2014). *Gravity: Newtonian, Post-Newtonian, Relativistic*. Cambridge University Press.
+
 Preto, M. and Tremaine, S. (1999). A class of symplectic integrators with adaptive time step for separable
 Hamiltonian systems. *The Astronomical Journal* 118, 2532–2541.
 
@@ -2819,6 +2846,8 @@ L51.
 
 Sjöqvist, E., Pati, A. K., Ekert, A., Anandan, J. S., Ericsson, M., Oi, D. K. L. and Vedral, V. (2000). Geometric phases
 for mixed states in interferometry. *Physical Review Letters* 85, 2845–2849.
+
+Standish, E. M. Keplerian elements for approximate positions of the major planets. JPL Solar System Dynamics, ssd.jpl.nasa.gov/planets/approx_pos.html (read 10 December 2026).
 
 Stray, B., Lamb, A., Kaushik, A., Vovrosh, J., Rodgers, A., Winch, J., Hayati, F., Boddice, D., Stabrawa, A., Niggebaum, A., Langlois, M., Lien, Y.-H., Lellouch, S., Roshanmanesh, S., Ridley, K., de Villiers, G., Brown, G., Cross, T., Tuckwell, G., Faramarzi, A., Metje, N., Bongs, K. and Holynski, M. (2022). Quantum sensing for gravity cartography. *Nature* 602, 590–594.
 

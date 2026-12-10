@@ -61,3 +61,29 @@ Mercury 17/12 of its advance.
 ## Runs
 
 (Results below this line.)
+
+**Run 1** (10 Dec 2026; Tom: "Yes, run it"; `runs/prh/prh.py` → `prh.txt`, sympy for P1–P4, a few seconds). **Not
+killed: P1–P5 hold.**
+- P1: S[|∇U|²] = 4πM²/(Rr) − 2πM²/r² for r > R, exactly.
+- P2: the Newtonian field energy as mass paint gives β = −1/4 exactly; the perihelion factor 17/12; Mercury 60.89″ a
+  century.
+- P3: β(k) = −k/4; β = 1 needs k = −4. The first output (`prh_first.txt`) printed this check false: k was declared
+  positive, so no k was found. A fault in the check, not the claim; k made real, the prediction unchanged.
+- P4: from the first-order field (h^{00} = 4U, TNS), the Landau–Lifshitz and harmonic-gauge terms give τ^{00} =
+  −(7/8π)|∇U|² and τ^{kk} = −(1/8π)|∇U|² outside the mass; summed, h^{00} = 4S[ρ + τ^{00}], converted through
+  −g = −det 𝔤: g_00 = −1 + 2M/r − 2M²/r² (the 1/r term renormalized), β = 1. Schwarzschild in harmonic coordinates,
+  −(r − M)/(r + M), gives the same β = 1.
+- P5: values read after the plan: JPL's approximate elements (Standish, Table 1, 1800–2050), a = 0.38709927 au,
+  e = 0.20563593; JPL's physical parameters, sidereal period 0.2408467 yr (taken as Julian years, 87.969 d; Claude's
+  conversion). With β = γ = 1: 42.9806″ a century. Will 2014 §4.2: "β−1=(−4.1±7.8)×10⁻⁵" (Mercury, Cassini γ
+  adopted); Table 4, β − 1 < 8 × 10⁻⁵ from the perihelion shift. β = 1 lies 0.53σ from it; β = −1/4 lies 16,025σ
+  away, 15,625 times the table's limit. Will's Eq. (65) adds the Sun's quadrupole, 3 × 10⁻⁴ J₂/10⁻⁷ of the 42.98″
+  a century; not part of β.
+
+What it shows: the read sum, iterated with the field's own energy as paint, gives Mercury's 42.98″ a century: a
+reproduction (R1598) of the first post-Newtonian order of the static field. The coefficient −7/(8π) and the conversion
+from the gothic metric are general relativity's, put in, as the tensor was in TNS; the sum supplies the Green's function
+at each step and nothing more. The simplest guess, the field's energy read as mass, fails by 15,000 widths of the bound:
+a pull's paint at second order is not its energy taken as mass. P6 (moving and many-body terms, radiation, strong fields)
+was not tested.
+

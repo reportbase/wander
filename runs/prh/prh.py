@@ -105,4 +105,26 @@ say('    beta =', b4, '| expected 1 :', b4 == 1)
 # cross-check: Schwarzschild in harmonic coordinates, g00 = -(r - M)/(r + M)
 bh = beta_of(sp.series(-(r - M)/(r + M), M, 0, 3).removeO())
 say('    check, Schwarzschild in harmonic coordinates: beta =', bh)
-open('runs/prh/prh_exact.txt', 'w').write('\n'.join(out) + '\n')
+
+
+# ---- P5: Mercury (SI). Values read after the plan:
+# JPL approximate positions (Standish), Table 1, 1800-2050: a = 0.38709927 au, e = 0.20563593.
+# JPL planetary physical parameters: sidereal orbital period 0.2408467 yr (Julian years, 365.25 d).
+# Will 2014, Living Rev. Rel. 17, 4, sec. 4.2: "beta-1=(-4.1+-7.8)x10^-5" (Mercury, Cassini gamma adopted);
+# Table 4: beta-1 perihelion shift limit 8x10^-5.
+from fractions import Fraction
+import math
+GM = 1.32712440018e20; c = 299792458.0; au = 149597870700.0
+a = 0.38709927*au; e = 0.20563593; P_days = 0.2408467*365.25
+p = a*(1 - e**2)
+dw_orbit = 6*math.pi*GM/(c**2*p)               # rad per orbit at beta = gamma = 1 (6 pi: the orbit's declared full turn)
+orbits = 36525.0/P_days
+arcsec = 180*3600/math.pi
+gr = dw_orbit*orbits*arcsec
+say('P5  Mercury, beta = gamma = 1: %.4f arcsec/century | expected 42.98 +- 0.05: %s' % (gr, abs(gr - 42.98) <= 0.05))
+for name, beta in (('P2, beta = -1/4', -0.25),):
+    say('    %s: %.2f arcsec/century (factor %.4f)' % (name, gr*(2 + 2 - beta)/3, (4 - beta)/3))
+m, s_ = -4.1e-5, 7.8e-5
+say('    Will 2014: beta-1 = (-4.1 +- 7.8)e-5; beta = 1 at %.2f sigma: within: %s' % ((0 - m)/s_, abs(0 - m) <= s_))
+say('    beta = -1/4 at %.0f sigma; against Table 4 limit 8e-5: %.0f limits' % (abs(-1.25 - m)/s_, 1.25/8e-5))
+open('runs/prh/prh.txt', 'w').write('\n'.join(out) + '\n')
