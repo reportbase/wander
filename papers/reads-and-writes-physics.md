@@ -2505,6 +2505,43 @@ measured to be easier to work; in nonlinear gravity (PRH, TWB) its method has no
 is still empty), so the preference is in cost, robustness and clarity at the sizes measured, never a claim that the DHV
 gets a number wrong.
 
+*Searched for, 10 December: who takes the π-free path, and why* (Tom: "so a physicist uses shv, but they dont identify
+it as shv.   what is going on here,?", then "yes, run the search.   look for how they might have gone with the Pi version
+or the non pi version.   how they connected it to the larger issue of localized versus global perspective.   or real
+time vs historical."). Eleven web searches; the sources' own words were read only as the search summaries give them, not
+checked against the full texts. What was found:
+- **Why they choose the form without π.** Each for a local payoff, none for π. Wildberger is the one who names it: length
+  and angle bring square roots and transcendental functions, which he replaces by quadrance and spread for exactness,
+  teaching and his finitism, keeping circular functions for circular motion only (Wildberger 2005; his UNSW pages); his
+  critics answer that the trouble with sine and cosine is unfamiliarity, not transcendence (Barker, Henle, in the reviews
+  the summaries cite). His chromogeometry carries the same laws into relativity's x² − y² (Wildberger 2008), with no
+  observer and no even weight on directions. Attitude work takes quaternions over Euler angles for no singularity at
+  90°, cheaper composition and interpolation, and converts back to angles only for a readout (arXiv 1708.08680), as the
+  pool engine does (R1604). Hestenes's rotors are chosen for being coordinate-free and composing simply, and are still
+  written with the half angle's cosine and sine: the angle kept as a geometric object, not removed.
+- **Local against global.** Physics has the local frame (the observer's tetrad, Cartan's moving frame, valid only near
+  the observer) and subordinates it: a measurement has meaning only as an invariant, independent of the frame. The
+  objectivity sought is Nagel's view from nowhere, a centreless conception (Nagel 1986). The closest account of the two
+  kinds of frame is cognitive science's, egocentric against allocentric: the allocentric frame is unchanged by the
+  observer's turning and so suits long-term memory, the egocentric one is the observer's own. That is the split this
+  series draws between the read and the record (R1605), found in the study of navigation, with no π and no weight on
+  directions. Penrose and Terrell take the observer's sky as the Riemann sphere, on which a boost acts as a Möbius map
+  (Penrose 1959): the nearest physics comes to a vantage of its own, chosen for its conformality, with no π-free
+  argument. Kato and McCullagh have the Cauchy family on the sphere closed under Möbius maps through the stereographic
+  projection (Kato and McCullagh 2020; McCullagh 1996), as statistics, with no observer.
+- **Real time against historical.** Recursive least squares and the Kalman filter give batch least squares' estimate
+  holding only the current estimate, no history, and the Kalman filter follows a changing state where the batch fit
+  lags. Against R1605 as computation: a running mean is the estimator that needs no history (O(1)); an exact sample
+  median of a stream needs the data kept, and robust streaming estimation under heavy tails is an open research topic
+  (median-of-means needs buffering or several passes; Tsai et al., arXiv 2108.11483). So R1605's "the median is the
+  read's because it is present-tense" holds for the stage's median, the corner, known without data, and not for a
+  sample median of arriving data, which is carried; the mean of a stream is cheap to carry but fails to settle under
+  heavy tails (R1461). Stated as found.
+- **The assembly.** Not found: no source ties the form without π, the single standpoint with its even weight on
+  directions and the present-tense read together as one vantage, or reads π as the mark of a declared total. The pieces
+  are in use in separate fields (Wildberger, attitude control, Penrose, Kato and McCullagh, egocentric frames, recursive
+  filters), each justified by its own payoff, which is why no one names the vantage. Claim the assembly only (R1619).
+
 ## Code and data
 
 The checks and measurements cited are in the repository that holds this paper (reportbase/wander), each with its plan
@@ -2853,6 +2890,8 @@ Misner, C. W., Thorne, K. S. and Wheeler, J. A. (1973). *Gravitation*. Freeman, 
 
 Möbius, A. F. (1827). *Der barycentrische Calcul*. Leipzig: J. A. Barth.
 
+Nagel, T. (1986). *The View from Nowhere*. Oxford University Press, New York.
+
 Nordström, G. (1913). Zur Theorie der Gravitation vom Standpunkt des Relativitätsprinzips. *Annalen der Physik* 42, 533–554.
 
 Núñez-Yépez, H. N., Guillaumin-España, E. and Gonzalez-Villanueva, A. (1998). Newtonian approach for the
@@ -2958,6 +2997,10 @@ Wiener, T. F. (1962). *Theoretical Analysis of Gimballess Inertial Reference Equ
 
 Wigner, E. (1939). On unitary representations of the inhomogeneous Lorentz group. *Annals of Mathematics* 40(1),
 149–204.
+
+Wildberger, N. J. (2005). *Divine Proportions: Rational Trigonometry to Universal Geometry*. Wild Egg Books, Sydney.
+
+Wildberger, N. J. (2008). Chromogeometry. arXiv:0806.3617.
 
 Will, C. M. (2014). The confrontation between general relativity and experiment. *Living Reviews in Relativity* 17, 4.
 

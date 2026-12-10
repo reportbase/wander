@@ -498,6 +498,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1625 (10 Dec 2026, Tom: "Withdraw r1616.  Dhv has many flaws, let's not pretend that it does not"): R1616 withdrawn,
   its restraint with it; the DHV's flaws named plainly where found, each checked and at its measured size. CLAUDE.md's
   line replaced; the papers' R1616 tags retagged R1625.
+  Searched for (10 Dec 2026, Tom: "yes, run the search."): who takes the π-free path and why, local against global,
+  real time against historical; each for a local payoff, the assembly not found; the sample median of a stream needs
+  history, so R1605's present-tense median is the stage's corner. Physics §13.4 (a "Searched for" paragraph), SPN.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or
