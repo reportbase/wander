@@ -512,6 +512,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   (`prh.py` → `prh.txt`, `prh_first.txt` the first output): P1–P5 hold; β = 1 and 42.98″ a century with general
   relativity's source, β = −1/4 with the field's energy as mass. Physics §6.4.2, §13.2, §13.4; *Reads and Writes*;
   essay 38 §7.
+  TWB plan (10 Dec 2026, Tom: "proceed"): `plans/twb-plan.md`, two moving bodies by the read sum: the momentum paint,
+  the motion and mutual pull, and the read on arrival (retardation) give the Einstein–Infeld–Hoffmann equations and the
+  binary periastron advance; dropping the momentum paint or the arrival predicted to fail; the double pulsar's ω̇;
+  predictions P1–P6, kill KT.
   R1615 (9 Dec 2026, Tom: "Shv and dhv are very different, the fact that they largely accomplish the same thing is remarkable.", then "Yes, record it"): the two vantages agree because both describe one turn
   in two charts (angle, slope) with one even weight, so every chart-free number is shared; they part where a quantity depends
   on the chart or a completed whole (§13's kind Q). A paragraph in the physics paper §13.4 and essay 40 §6; SPN after R1614;
