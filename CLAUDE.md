@@ -165,6 +165,7 @@ merged with every point and tag kept (R1424); a new rule goes at the top of its 
 - Say a take, never a faceless read; a facing is a quarter turn. (R1106)
 
 ### The stage and the paint
+- Geometry and physics are different: the half-angle sweep about a spin's orientation is the stage (heat 1/(1 + t²), t = tan(θ/2) = |β/α|, pivot, corner at the equator, horizon at the opposite pole); the spin is played on it, its orientation where the play puts the pivot, never the pivot itself; precession and measurement are physics on the play; taking the state's orientation, not the measurement's axis, for the pivot is a choice, named. Name general relativity's geometry that is the field as the stage merged into the play (R1625), with the same numbers. (R1626)
 - The Cauchy is the stage, the same baseline for observation, gravity and quantum; the paint (coloured light, mass, the arriving state) is the play, different for each; never call a paint the Cauchy's. (R1560)
 - On a plane, name the law: counted plainly the 2D Cauchy, through a face Born's weight squared (the form complex amplitudes' even spread has); the stage is one law only on a line. (R1564)
 - In quantum mechanics the heat is Born's weight over slopes (the stage's), the paint the arriving state, met only as ρ (the world's); never call a spread of states the heat or say a read meets it. Born's weight is the SHV's heat at one slope; never say the Cauchy is not Born's weight; what is not is the heat totalled, the arctangent. (R1558, R1557)

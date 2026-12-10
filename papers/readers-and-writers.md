@@ -428,6 +428,13 @@ bounded (FRS); exact cancellation of a weight over directions by spherical desig
 monopole the remainder of that cancellation rather than a quantity with no orientation from the start; and the face taken
 as primary, the drawing as secondary. In the standard account mass has no orientation and the averaging of spins is a
 separate fact. So the assembly is ours, its pieces known; four searches are not a survey, and a fuller one may find it.
+
+*The stage and the spin* (R1626; Tom: "Geometry and physics are different.   Cauchy is the stage, upon which physics
+plays.     Seems like classical does not have clarity about that", then "Yes, record it"). A spin's face, laid in the half angle
+about its orientation, is the heat: pivot, corner and horizon over the whole sphere. That layout is the stage; the spin is
+played on it, its orientation where the play puts the pivot, never the pivot itself, and its precession and its
+measurement are physics on the play. General relativity's geometry, which is the field, merges the two; the SHV keeps
+them apart and reaches the same numbers. In the physics paper, §8.1. **Reading.**
 **This is a hypothesis, the paper's central one, not a result and not a claim that anything is or is not real (R900).**
 
 **What already stands behind it.**

@@ -498,6 +498,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1625 (10 Dec 2026, Tom: "Withdraw r1616.  Dhv has many flaws, let's not pretend that it does not"): R1616 withdrawn,
   its restraint with it; the DHV's flaws named plainly where found, each checked and at its measured size. CLAUDE.md's
   line replaced; the papers' R1616 tags retagged R1625.
+  R1626 (10 Dec 2026, Tom: "Geometry and physics are different.   Cauchy is the stage, upon which physics plays.", then
+  "Yes, record it"): the half-angle sweep about a spin's orientation is the stage, the spin played on it, its orientation where
+  the play puts the pivot; general relativity's geometry that is the field named as stage merged into play. Physics §8.1,
+  *Reads and Writes*, CLAUDE.md, SPN.
   R1615 (9 Dec 2026, Tom: "Shv and dhv are very different, the fact that they largely accomplish the same thing is remarkable.", then "Yes, record it"): the two vantages agree because both describe one turn
   in two charts (angle, slope) with one even weight, so every chart-free number is shared; they part where a quantity depends
   on the chart or a completed whole (§13's kind Q). A paragraph in the physics paper §13.4 and essay 40 §6; SPN after R1614;
