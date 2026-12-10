@@ -1,0 +1,11 @@
+PRH run 1
+P1  S[|grad U|^2](r>R) = -2*pi*M**2/r**2 + 4*pi*M**2/(R*r) | expected 4 pi M^2/(R r) - 2 pi M^2/r^2 : True
+P3  mass paint rho + k*eps: beta(k) = -k/4 | expected -k/4 : True
+P2  k = 1 (Newtonian field energy as mass): beta = -1/4 | expected -1/4 : True
+    perihelion factor (2 + 2 gamma - beta)/3 with gamma = 1: 17/12 | expected 17/12 : True
+    k needed for beta = 1: [-4] | expected [-4] : True
+P4  tau^00 (outside, O(M^2)) = -7*M**2/(8*pi*r**4) = -7/(8*pi) * |grad U|^2
+    trace tau^kk (outside, O(M^2)) = -M**2/(8*pi*r**4) = -1/(8*pi) * |grad U|^2
+    g_00 = -2*M**2/r**2 + (1/r terms incl. renormalized mass) - 1
+    beta = 1 | expected 1 : True
+    check, Schwarzschild in harmonic coordinates: beta = 1
