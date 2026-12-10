@@ -2481,8 +2481,29 @@ energy gives β = −1/4, excluded by 16,000σ. The two-body problem at that ord
 of arrival summed, the Einstein–Infeld–Hoffmann equations exactly, and the double pulsar's periastron advance at 0.49σ
 from masses got without it; summed at the moment instead of on arrival, 17.8σ off. Both roads stop at the same places:
 the tensor and the second-order source are put in, not derived from the faces, and radiation and strong fields are not
-reached by these runs. [exact: GEQ, TNS, SHF, QFC, PRH, TWB; measured: Cassini, the ephemerides, the double pulsar; the
-assessment R1622's]
+reached by these runs. PRH and TWB used the whole-sphere Green's function: they show the framing's reach into nonlinear
+gravity, not the SHV's method there, which would read one hemisphere at a time in slopes (SHF). [exact: GEQ, TNS, SHF,
+QFC, PRH, TWB; measured: Cassini, the ephemerides, the double pulsar; the assessment R1622's]
+
+*Where the SHV is the preferred path* (R1627; Tom: "seems that the latest results already show that shv is preferred derivation path for some things,", then "Yes, record it"). The series' assessment, each part
+measured. The SHV is the preferred path wherever directions are computed, estimated from data, or given their even
+weight; it ties everywhere else checked; nothing checked favours the DHV.
+- **Computing with directions.** Pairs and tangent addition in place of angles: fewer transcendental calls and better
+  float accuracy, exact on integer turns (SHX, SHS, PSV, VSK, the drone); the pool and swarm engines are built on it
+  (R1604). Preferred in practice. [simulation, exact]
+- **Estimating from heavy-tailed or directional data.** The median at the corner holds where the carried mean fails
+  (SHS, PLX, R1609); a direction taken from two parts carries the turn's weight (FWD, on LIGO and KiDS). The right
+  estimator, not only an equivalent one. [exact, data]
+- **Deriving the even weight on directions.** Tangent addition and its small turn give the heat with no constant; π enters
+  only when a total is declared (RCP, R1601, R1602). A preferred derivation path in the strict sense: it shows where π
+  comes from, which the angle's route hides. [exact]
+- **Naming what is assumed.** Each declaration (V = H, a total, the vertical) is named where the DHV leaves it unsaid
+  (R1577, R1580). Preferred for clarity, not for a number. [reading]
+
+Where it is not yet preferred: in quantum mechanics and linear gravity it reproduces with fewer declarations, not
+measured to be easier to work; in nonlinear gravity (PRH, TWB) its method has not been used. No number differs (kind #
+is still empty), so the preference is in cost, robustness and clarity at the sizes measured, never a claim that the DHV
+gets a number wrong.
 
 ## Code and data
 

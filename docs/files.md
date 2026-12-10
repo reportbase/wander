@@ -498,6 +498,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1625 (10 Dec 2026, Tom: "Withdraw r1616.  Dhv has many flaws, let's not pretend that it does not"): R1616 withdrawn,
   its restraint with it; the DHV's flaws named plainly where found, each checked and at its measured size. CLAUDE.md's
   line replaced; the papers' R1616 tags retagged R1625.
+  R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
+  things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
+  and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or
+  nonlinear gravity (PRH and TWB used the whole-sphere Green's function). Physics §13.4, *Reads and Writes*, SPN, CLAUDE.md.
   R1626 (10 Dec 2026, Tom: "Geometry and physics are different.   Cauchy is the stage, upon which physics plays.", then
   "Yes, record it"): the half-angle sweep about a spin's orientation is the stage, the spin played on it, its orientation where
   the play puts the pivot; general relativity's geometry that is the field named as stage merged into play. Physics §8.1,
