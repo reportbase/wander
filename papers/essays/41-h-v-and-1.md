@@ -126,6 +126,6 @@ Not shown: any new number, and any physics beyond the textbook laws the census s
 a way of sorting what is known. That the sorting is foundational for the SHV is Tom's assessment, and the essay records it
 as his.
 
-What the essay does argue, from the SHV's side (R1616), is that the arrangement matters. The same three pieces give
+What the essay does argue, from the SHV's side (R1625), is that the arrangement matters. The same three pieces give
 classical geometry when set out one way and a geometry of one standpoint when set out the other. The second pays π once
 where the first pays it everywhere.

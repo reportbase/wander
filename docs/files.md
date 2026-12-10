@@ -495,6 +495,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   looking for persuasive arguments; agreement in number expected (R1615), the case made by what each road needs and where
   the SHV wins at the size measured, the method the referee; supersedes R1104's and R918's neutrality. CLAUDE.md (the two
   vantages, the wording group, the thesis line), the physics paper's abstract and §13, essay 40 §4; SPN after R1615.
+  R1625 (10 Dec 2026, Tom: "Withdraw r1616.  Dhv has many flaws, let's not pretend that it does not"): R1616 withdrawn,
+  its restraint with it; the DHV's flaws named plainly where found, each checked and at its measured size. CLAUDE.md's
+  line replaced; the papers' R1616 tags retagged R1625.
   R1615 (9 Dec 2026, Tom: "Shv and dhv are very different, the fact that they largely accomplish the same thing is remarkable.", then "Yes, record it"): the two vantages agree because both describe one turn
   in two charts (angle, slope) with one even weight, so every chart-free number is shared; they part where a quantity depends
   on the chart or a completed whole (§13's kind Q). A paragraph in the physics paper §13.4 and essay 40 §6; SPN after R1614;
