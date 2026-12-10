@@ -143,9 +143,53 @@ all. It kept both laws exactly, because two places are a place and a velocity wr
 body must keep little. What keeps the exact laws is a record equivalent to its present place and its carried sum. A
 record of the pulls themselves, step by step, does not keep them.
 
-## 7. What this does not say
+## 7. Reads all the way down
 
-It does not say gravity is a read. The pull is a take, with no face and an amount (R1435).
+Every part of a body is a body too, and so on down. Tom put the thought this way: "it is interesting, and probably is
+what gravity is, something like reads all the way down." It is not settled here and nothing below has been tested as
+a whole. It is a way to think about gravity, set down so that it can be checked a piece at a time. Each step names what
+already stands behind it and what does not.
+
+**One facing.** Take any point and give it a facing. What arrives over its one hemisphere is laid on the stage: the
+even weight per direction, the paint the mass met along each direction. That is a read, and it has the read's corner.
+
+**Every facing at one place, summed.** Now take every facing at that same point and add their reads. Let a face weight
+its hemisphere as a flat receiver does, by Lambert's cosine (the physics paper §6.1). Added over every facing, the
+cosines come to the same total in every direction, π, whichever direction it is: the faces cancel each other out, and
+with them the corner. What is left is a plain count over the whole sky, both hemispheres, with no face: exactly what a
+take is (§4; the physics paper §6.1, "a faceless take keeps the falloff and loses the corner"). So a take need not be a
+different kind of thing from a read. It can be every read at a place, summed. It is still not a read: it has no face,
+holds both hemispheres and carries an amount. And the summing has a price. Its constant, π, is a total over every
+facing, and a total is declared (R1607). The reads close without π; the sum of them does not.
+
+**Every part of a body, summed.** A body's pull on something outside it is the sum of its parts' pulls, each part's
+take of the others the sum of its own reads. So a body's take is reads summed over facings and then over parts: sums of
+sums. Nothing new appears at any level, because the pull adds (superposition) and the order of the sums does not
+matter. That is the whole of "all the way down" in arithmetic: the linearity of the pull lets the same step repeat at
+every scale. Newton's shell theorem is the first place it shows: a round body pulls from outside as if its mass sat at
+its centre, the sum of its parts' pulls collapsing to one.
+
+**Where it stops.** The descent can end in one of two ways, the two ways a total can be had (R1607). If there are
+finitely many smallest parts, the sum is a count: each smallest part reads with a thumb fixed by how it stands (its
+reach to its nearest neighbour), and the body's take is their finite sum, with no declaration. If instead the parts go on
+without end, the sum becomes an integral over a density, and a density needs a declared whole. Classical gravity takes
+the second road: mass as a continuous density, the field from Poisson's equation. Which road nature takes is physics, not
+geometry. At the smallest scale physics already says what arrives there is met only as a state (ρ), on the same stage
+(Born's weight is the heat at one slope; R1557, R1558). The descent's last step would be there.
+
+**What it does not make cheap.** A read's fineness is K whatever N: it holds a few addresses however much is out there
+(R1575). A sum over parts has no such cull. Distance culls a pull only over a sheet or round a bounded cluster, never
+through evenly filled space (R1576). So reads all the way down does not make gravity cheap to sum; every part still
+counts.
+
+**What would test it.** The second step is checkable in exact arithmetic now: summing a faced read over every facing
+should give the faceless take, with its falloff kept, its corner gone, and its constant π. The third is superposition,
+which classical gravity already has. The fourth, where the descent stops, is a question for measurement, and nothing
+here answers it.
+
+## 8. What this does not say
+
+It does not say gravity is a read. The pull is a take, with no face and an amount (R1435). Section 7's reads all the way down keeps that: a take there is every read at a place summed, which no longer has a face.
 
 The partnership is a way of sorting Newton's laws, the splitting, the conservation laws and the speed of gravity, the
 series' own, and Claude's reading here, not a ruling.
@@ -157,7 +201,7 @@ for the first), so the cycle is shown for Newtonian gravity, not for every force
 And it does not say gravity is the partnership in essay 37's exact terms. Gravity has no median in it. What survives is
 the deeper part: a present that keeps nothing, a past kept only as a sum, and an orbit made of the two.
 
-## 8. Where it leads
+## 9. Where it leads
 
 Essay 37 was offered as the way in to the series' central hypothesis, that what happens in the world is reads and writes
 in turn. Gravity was already the hypothesis's best exact case (RWC). Seen through the partnership it is also the clearest
