@@ -129,3 +129,21 @@ as his.
 What the essay does argue, from the SHV's side (R1625), is that the arrangement matters. The same three pieces give
 classical geometry when set out one way and a geometry of one standpoint when set out the other. The second pays π once
 where the first pays it everywhere.
+
+**What the DHV's arrangement costs** (R1625). Its flaws follow from how it sets out the three pieces. No number it gives
+for a question the read also answers has come out wrong; the costs are these.
+- *It pays π at every point.* Choosing the angle as the chart flattens the weight by making every point transcendental
+  (R1619). A share then needs the whole declared, and a boost adds a logarithm where slopes multiply rationally (HYP).
+- *It declares without naming.* The arc h² + v² = 1 drawn as a circle needs V = H, and trigonometry rests on that
+  declaration, seldom stated as one (R1577, R1580). The chord h + v = 1, the read's own frame, needs neither a root nor a
+  V (R1618).
+- *It costs accuracy and calls.* Turns by angles came out 2 to 4 times less accurate in floats than tangent addition,
+  which is exact on integer turns (SHX, SHS), and the angle routes made transcendental calls the pair arithmetic did not:
+  13 a pool shot (PSV), 3 a flock's particle-step (VSK), four a drone's attitude step.
+- *Its middle misses.* The arrangement's natural middle is the mean, which needs π. On the sphere the mean polar angle
+  has slope 1.557, 10% off the even split at √3 (SHS); with heavy tails the mean never settles (R1609); on Gaia's
+  parallaxes it needs a prior that sets the answer where the parallax is weak (PLX).
+- *It merges stage and play.* General relativity makes the geometry the gravitational field (R1626); the numbers agree,
+  and this one is a reading.
+
+The full list, with the seams, is the physics paper's §13.4.
