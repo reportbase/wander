@@ -227,6 +227,12 @@ where Einstein's gravity is: light reads a moving mass by the mass's own motion 
 so a mass running along the ray bends it less, by √((1 − v)/(1 + v)), the boost's own ratio. Whether the smallest things'
 faces are that square is not shown; the run only finds the square where the tensor puts it.
 
+**What the four runs add up to.** Every number came out as Einstein and Newton have it, and none came out different. That
+is the result: a road from one standpoint, reading half the directions at a time, with no π except where a total is
+declared, reaches the whole of linear gravity, light's doubled bend and the Cassini measurement included. It needs less
+to get there; it does not get anything else. Where it stops, the classical road stops too: neither sums its way to
+Mercury's perihelion, and neither says why gravity's paint is a tensor.
+
 **What the check found.** The second step has been run in exact arithmetic (RAD, `plans/rad-plan.md`, predictions
 committed first; nothing killed). Lambert's cosine summed over every facing is π in every direction, to thirty digits off
 the axis. A disc summed that way takes (1 − cos α)/2 of the sky, the faceless take: its falloff kept (the inverse

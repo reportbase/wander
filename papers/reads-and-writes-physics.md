@@ -2380,6 +2380,18 @@ and so is shared. They part exactly where a quantity depends on the chart or on 
 agreement and the parting are one fact seen twice. What is remarkable is the breadth: on the measured cases above the
 DHV's V, π, total and mean were not needed for any of the shared numbers. [reading]
 
+*Gravity, reproduced* (R1622; Tom: "That's actually a great result,", then "Yes, record it"). Across GEQ, TNS, SHF and
+QFC every gravitational number came out as the DHV has it: Newton's field, Gauss and Poisson; linearized general
+relativity, γ = 1, light bent 4M/b, the Shapiro delay, Cassini's γ − 1 = (2.1 ± 2.3) × 10⁻⁵ met at 0.9σ; the moving
+lens's (4M/b)γ(1 − v_z); the spherical designs. None is new and none differs. Where the roads part is in what each
+needs: the SHV carried no π in the field, the metric, the coupling or the bend, π entering only where a total over
+directions is declared (the DHV's Green's function has its 4π built in); it read each face's own hemisphere, never the
+sphere held whole; and the bend closes algebraically, its total 2, the Shapiro delay needing one logarithm. That is the
+SHV's case at the size measured (R1616): fewer declarations for the same numbers, not a number the DHV gets wrong, which
+no measurement here could tell apart. Both roads stop at the same two places: the tensor is put in, not derived from the
+faces, and the nonlinear part (the perihelion, strong fields) is out of reach of a sum. [exact: GEQ, TNS, SHF, QFC;
+measured: Cassini; the assessment R1622's]
+
 ## Code and data
 
 The checks and measurements cited are in the repository that holds this paper (reportbase/wander), each with its plan
