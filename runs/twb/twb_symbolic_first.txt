@@ -1,0 +1,20 @@
+TWB run 1: two moving bodies by the read sum (exact, sympy 1.14.0)
+
+P1  relative acceleration minus Kidder 1995 Eq. (2.2a) at 1PN, all three components exactly zero: True
+P1  dE/dt along that acceleration, eps^0 and eps^1 parts, exactly zero: True
+
+P2  periastron advance per orbit (the 2 pi a declared total, R1603): 6*pi*(m1 + m2)/p
+P2  equals 6 pi M / p, the eta terms cancelling: True
+
+Boost (centre of mass) check, full paint: G = sum m x (1 + alpha v^2 + beta m_other/r) with d2G/dt2 = 0, solutions: []
+
+P3  no momentum paint (g0j dropped): boost check solutions: [] (an empty list: no such G, the check fails)
+    its relative acceleration minus EIH, per eps, n part (x): -4*m1*m2*(R*vx**2 - R*vy**2 - R*vz**2 + 2*m1 + 2*m2)/(R**3*(m1 + m2))
+    and transverse part (y): -8*m1*m2*vx*vy/(R**2*(m1 + m2))
+    its periastron advance per orbit: 2*pi*(3*m1**2 - 2*m1*m2 + 3*m2**2)/(p*(m1 + m2)) ; ratio to 6 pi M/p: (3*m1**2 - 2*m1*m2 + 3*m2**2)/(3*(m1 + m2)**2)
+
+P4  summed at the moment (arrival term dropped): boost check solutions: [] (an empty list: no such G, the check fails)
+    its relative acceleration minus EIH, per eps, n part (x): m1*m2*(vy**2 + vz**2)/(2*R**2*(m1 + m2))
+    and transverse part (y): m1*m2*vx*vy/(R**2*(m1 + m2))
+    its periastron advance per orbit: pi*(2*m1 + 3*m2)*(3*m1 + 2*m2)/(p*(m1 + m2)) ; ratio to 6 pi M/p: (2*m1 + 3*m2)*(3*m1 + 2*m2)/(6*(m1 + m2)**2)
+

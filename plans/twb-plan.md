@@ -77,3 +77,39 @@ moment is a DHV's completed picture of a world at one time, which the double pul
 ## Runs
 
 (Results below this line.)
+
+**Run 1** (10 Dec 2026; Tom: "proceed"; `runs/twb/twb.py` → `twb_symbolic.txt`, sympy, about ten minutes;
+`twb_pulsar.py` → `twb_pulsar.txt`). **Not killed: P1–P5 hold.**
+- P1: each body's test-body Lagrangian in the other's field (U, U_j, ψ each the read sum of its paint, ψ with
+  ½∂²X/∂t²), Euler–Lagrange, self-terms dropped, Newtonian accelerations in the ε terms; set at x₂ = 0, x₁ = (R, 0, 0)
+  after differentiating (rotation and translation covariance, so no square root is left). The relative acceleration
+  minus Kidder 1995 Eq. (2.2a) is zero in all three components, exactly; dE/dt of the 1PN energy along it is zero at
+  orders ε⁰ and ε¹, exactly.
+- P2: by the Gauss perturbation equations over one Keplerian orbit, the periastron advances 6π(m₁ + m₂)/p, the η terms
+  cancelling, exactly.
+- The boost check (the centre-of-mass theorem: a G = Σ m_a x_a(1 + α v_a² + β m_other/r) with d²G/dt² = 0 at 1PN, the
+  form a Lorentz-invariant theory's boost generator takes): the full paint gives α = ½, β = −½, the energy-weighted
+  centroid. The first output (`twb_symbolic_first.txt`) found no G even for the full paint: it took d²G/dt² with the
+  accelerations held constant, dropping the jerk in the ε terms. A fault in the check, not the claim; corrected (the
+  Newtonian accelerations put in as functions of position before the second derivative), the predictions unchanged.
+  Checked only within that family of G.
+- P3: without the momentum paint (g_0j dropped) there is no such G; the acceleration differs from EIH by
+  −(4η M/r²)[(ṙ² − v_⊥² + 2M/r) n + 2ṙ v_⊥] (v_⊥ the transverse velocity), and the advance is 1 − 8η/3 of 6πM/p.
+- P4: summed at the moment (½∂²X/∂t² dropped) there is no such G; the acceleration differs by
+  (η M/r²)[(v_⊥²/2) n + ṙ v_⊥], and the advance is 1 + η/6 of 6πM/p.
+- P5: values read after the plan from Kramer et al. 2021, *Phys. Rev. X* 11, 041050, Table IV (arXiv:2112.06795v1, PDF
+  sha256 9d1b5b4d…c6a4, not committed): P_b = 0.1022515592973 d, e_T = 0.087777023, ω̇ = 16.899323(13)° yr⁻¹, Shapiro
+  range r = 6.162(21) μs; the mass ratio R = 1.0714(11), which that paper takes from Kramer et al. 2006. Masses with no
+  ω̇: m_B = r/T⊙ = 1.2510, m_A = 1.3404, M = 2.5914 ± 0.0089. The 1PN ω̇ = 16.918 ± 0.039° yr⁻¹, +0.49σ from the
+  measured. With the paper's own masses (M = 2.587053, from its solution, which uses ω̇) the 1PN value is 16.899370,
+  2.8 × 10⁻⁶ of ω̇ above the measured; the paper gives the 2PN part as 4.39 × 10⁻⁴° yr⁻¹ (2.6 × 10⁻⁵) and the
+  Lense–Thirring part of similar size and opposite sign, named, not computed. At η = 0.2497: P3's variant gives
+  5.65° yr⁻¹ (865σ off), P4's 17.62° yr⁻¹ (17.8σ off).
+
+What it shows: the read sum gives the Einstein–Infeld–Hoffmann two-body equations, their conserved energy, the centre of
+mass a uniformly moving vantage needs, and the binary periastron advance 6πM/(a(1 − e²)) a function of the total mass
+alone; the double pulsar's ω̇, predicted from masses got without it, agrees at 0.5σ. A reproduction (R1598). Three paints
+are summed: momentum, motion and mutual pull, and the delay of arrival. Each is needed: without the momentum read the
+advance at the double pulsar's η is a third of the measured; summed at the moment instead of on arrival, 4% too large,
+17.8σ off. The coefficients (the 1PN metric's) and the point-mass regularization are put in from general relativity, as in
+PRH. P6 (2PN, radiation reaction, spins, strong fields and finite bodies) was not tested.
