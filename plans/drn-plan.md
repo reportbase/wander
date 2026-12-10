@@ -98,3 +98,30 @@ shadow set, s ↔ 1/s at the half turn) fires on every flight with nothing jumpi
 some flight software already use these charts (Rodrigues 1840, Cayley 1846; MRPs, Wiener 1962, Marandi and Modi 1987;
 Schaub and Junkins). What the series adds is the reading: the drone's attitude is the package in three dimensions, the
 shadow switch is the exchange and its surface the corner.
+
+## Run 2: gimbal lock placed where the flights go (plan, written 10 December 2026 before run 2's script)
+
+Tom: "Proceed", to the open item of run 1: gimbal lock was not reached (pitch at most 65.2°). Known beforehand, from run 1:
+each flight's largest ground-truth pitch from its start (14°–65°; 11 of 16 reach 30°), and the IMU files, already read.
+
+**Idea.** An angle chart's singular set is the chart's, not the turn's: for Euler ZYX it is pitch ±90°, wherever the
+reference frame puts it. Turning the reference frame about its y axis by a fixed offset of +60° or −60° (a chart choice,
+the attitude read as R_off·R) puts the singularity 30° of pitch from the start, where these flights go. The rational charts
+integrate body rates and never see the reference frame, so the offset cannot touch them; the angle chart integrates its own
+three angles through 1/cos(pitch) and tan(pitch), and meets its corner.
+
+**Method.** For offsets 0, +60° and −60°: integrate the ZYX Euler kinematics (φ̇ = p + (q sin φ + r cos φ) tan θ,
+θ̇ = q cos φ − r sin φ, ψ̇ = (q sin φ + r cos φ)/cos θ) by RK4 from the angles of R_off, the rate held over each step,
+and compare with R_off·R_exp (run 1's quaternion exponential). Cayley is compared the same way, as R_off·R_cay. The closest
+approach to the singularity is the ground truth's own: the largest |pitch| of R_off·ΔR_gt over the flight.
+
+**Predictions.**
+- **Q1.** With no offset (pitch ≤ 65.2°), Euler-RK4 agrees with exp to below 1 × 10⁻⁶ rad on every flight.
+- **Q2.** With an offset, every flight whose ground truth comes within 1° of pitch ±90° shows an Euler-RK4 error against exp
+  above 1 × 10⁻³ rad; every flight that stays more than 5° away keeps it below 1 × 10⁻⁵ rad.
+- **Q3.** Cayley's error against exp is unchanged by the offset, the same to 1 × 10⁻¹² rad at 0, +60° and −60° on every
+  flight.
+- **Q4.** At least 6 of the 16 flights come within 1° of the singularity under one of the two offsets.
+- **Q5.** Euler-RK4 makes at least 12 transcendental calls a step (four rate evaluations, each a sine and cosine of roll and
+  a tangent or cosine of pitch); Cayley 0.
+- Kills: **L1**–**L5**, one for each.
