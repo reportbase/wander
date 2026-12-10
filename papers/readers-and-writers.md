@@ -337,10 +337,22 @@ hypothesis."; then "record it, add to the papers as the central hypothesis and i
 similar theories and how they are similar and different."). *What happens in the world is reads and writes in turn.* A read focuses on one pick and takes in what is there. A write is what the read leaves: a change of state, with a size, that any later read can meet. The next read focuses on whatever writes have accumulated. Where nothing looks, what takes in is a *take* (R1435): a place's sum of every direction, as a pull. Continuous laws, where they hold, are this cycle at its limit (R807, R1239).
 **Discrete things read; continuous reads write.** (R1587; Tom: "Humans are discreet are the result of many writes, yet
 we read continuously."; "I'm just noticing that the two things interlock somehow."; then, of this statement, "Record the
-first one in the papers".) A thing is its writes, discrete, with a size; what it does is read, and the read is
-continuous, one whole map with no scale. What the read leaves is a write, discrete again, which becomes part of a thing
+first one in the papers".) A thing is its writes, discrete, with a size; what it does is read, and the read's map is
+continuous, one whole map with no scale, while the act of reading is discrete, one thumb each (R1620). What the read leaves is a write, discrete again, which becomes part of a thing
 or its record and is met as paint by the next read. The discrete and the continuous change places at every step of the
 read–write cycle.
+
+**The universe paints; each thumb is a cycle.** (R1620; Tom: "If the read is continuous, when does it have time to write"; then "The paint is continuous, the read itself is discrete.    each thumb is a different act."; " the universe paints continuously, each new  thumb creates a new read write cycle."; and, of
+parallax from two points a fixed link apart, "The point is, this is just humans adaption, the universe paints and could care less".) The paint is continuous: the universe paints without pause and
+carries no thumb, no cycle, no pivot and no facing. The read is discrete: each thumb declared is one act, the paint then
+present laid on the sweep at once, with nothing inside the act to change and so no duration. Each new thumb creates a
+new read–write cycle; the writes of that cycle are in its thumb's units (a distance in thumbs, R1038), and time is
+counted in cycles, between the acts, where the writes are. So the read never has to find time to write: both belong to
+one cycle, which runs until the next thumb. A cycle may hold several pivots under one thumb: a link held between two
+pivots gives parallax with no write in the cycle (two points read at once, the link a size set beforehand and carried,
+R230), and a step taken between them is the write (§7.1 of the physics paper); a turn about one pivot moves the paint,
+not the pivot, and gives none (R1595). How a reader holds its pivots, a link carried or a step taken, is its adaptation,
+not the geometry's and not the universe's: the stage is laid by any two points taken, whoever takes them (R1560).
 
 *Two cycles, one stage* (R1484; review 7). A take fails every test that defines a read (D2): it has no face, holds both
 hemispheres, is a sum and moves under scaling. So the hypothesis is two claims, kept apart:

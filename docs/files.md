@@ -556,6 +556,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `rap.txt`, run as `python3 -I runs/rap/rap.py <data dir>`; the five HEPData tables as YAML, not committed, sha256 in
   `sha256.txt`). The rapidity plateau as the boost's weight on the detector's polar chord: E1–E4, M1, M2 hold; M3 (limiting
   fragmentation in the reachable window) killed. Physics paper §6.8 and a §13.2 row.
+  R1620 (10 Dec 2026, Tom: "Yes, record it"): a paragraph in *Reads and Writes*' central hypothesis, after R1587, "The
+  universe paints; each thumb is a cycle"; R1587's sentence there now says the read's map is continuous and the act
+  discrete. No run.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is
