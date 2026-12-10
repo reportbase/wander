@@ -43,3 +43,22 @@ classical integrals, not new.
 ## Runs
 
 (Results below this line.)
+
+### Run 1 (10 December 2026)
+
+`runs/rad/rad.py` → `runs/rad/rad.txt` (sympy 1.14 exact; mpmath at 40 digits for S1 off the axis; S6 by a grid of 400,000
+directions refined by Nelder–Mead, about 10 s). **Not killed:** S1–S6 hold. The first run printed a kill from a fault in
+S1's second route (the positive interval of cos(θ − δ) was not wrapped past −π, so at 2.5 rad it returned 1.880); kept as
+`runs/rad/rad_first.txt`, the check corrected to take the wrapped copy, the prediction unchanged.
+
+- **S1 holds.** On the axis the sum over facings is π exactly; at 0.3, 1.0, 1.4 and 2.5 rad off it, π to 30 digits.
+- **S2 holds.** Summed over facings a disc's share of the sky is T = 1/2 − s/(2√(1 + s²)), the faceless take.
+- **S3 holds.** s²T → ¼, s²E → 1: the falloff kept.
+- **S4 holds.** E(s) + E(1/s) = 1; T(s) + T(1/s) = (2√(1 + s²) − s − 1)/(2√(1 + s²)), 0.2929 at s = 1 and 0.3292 at s = 2,
+  not constant; T(1) = 1/2 − √2/4 = 0.1464, a root, not ½. The corner gone.
+- **S5 holds.** In the stereographic chart the integrand per dr dφ is 4r(1 − r²)/(1 + r²)³, rational; its radial total
+  is ½ exactly, rational, and π enters only as the full turn, 2π × ½.
+- **S6 holds.** Over u the finite sums range: 6 facings (octahedron) 1 to √3, ratio √3 to 4 × 10⁻¹⁶; 12 (icosahedron)
+  2.7528 to 3.2361, ratio 1.17557; 20 (dodecahedron) 4.7799 to 5.2361, ratio 1.09545. Falling, never 1. The mean over u is
+  N/4 for each (1.5, 3.0, 5.0 to the grid's sampling): a counted set of facings has the whole sphere's average and keeps
+  a spread, the residue of the faces. (The ratios agree with 2 sin 36° and √(6/5) to the printed digits; not claimed exact.)

@@ -182,10 +182,17 @@ geometry. At the smallest scale physics already says what arrives there is met o
 through evenly filled space (R1576). So reads all the way down does not make gravity cheap to sum; every part still
 counts.
 
-**What would test it.** The second step is checkable in exact arithmetic now: summing a faced read over every facing
-should give the faceless take, with its falloff kept, its corner gone, and its constant π. The third is superposition,
-which classical gravity already has. The fourth, where the descent stops, is a question for measurement, and nothing
-here answers it.
+**What the check found.** The second step has been run in exact arithmetic (RAD, `plans/rad-plan.md`, predictions
+committed first; nothing killed). Lambert's cosine summed over every facing is π in every direction, to thirty digits off
+the axis. A disc summed that way takes (1 − cos α)/2 of the sky, the faceless take: its falloff kept (the inverse
+square), its corner gone (no half at one distance, no pairing of near and far). In the half-slope chart the whole sum is
+rational until the last step, ½, and π enters only as the full turn round the axis: each read closes without π, and the
+total over every facing does not. One thing more came out of it. Summed over a counted set of facings instead of every
+facing, the faces do not cancel: six facings leave a spread of √3 between directions, twelve 1.18, twenty 1.10, falling
+and never gone, though each has the whole sphere's average. Only the whole sphere of facings, declared, makes the sum
+faceless. So if the descent ends in a count, the take keeps a trace of its faces. The third step is superposition, which
+classical gravity already has; the fourth, where the descent stops, is a question for measurement, and nothing here
+answers it.
 
 ## 8. What this does not say
 
