@@ -62,3 +62,39 @@ IMU's by a fixed rotation C, which is not estimated: the comparison uses the rot
 ## Runs
 
 (Results below this line.)
+
+### Run 1 (10 December 2026)
+
+`runs/drn/drn.py` → `runs/drn/drn.txt` (Python, float64; 12 s for all 16 flights). Data: the 32 files' sha256 in
+`runs/drn/sha256.txt`, fetched by `runs/drn/rz.py` (range requests into each archive). The integrators' conventions were
+checked first on a synthetic constant rate, no data (cay–exp 4.8 × 10⁻⁶ rad and mrp–exp 6.5 × 10⁻¹⁵ rad over 8 rad of turn).
+
+Sixteen flights, 9,648 to 42,848 gyro steps each (500 Hz), 17.6 to 85.7 s.
+
+- **P1 holds.** cay against exp: largest 8.9 × 10⁻⁵ rad (indoor_forward_7), smallest 1.8 × 10⁻⁶. mrp against exp:
+  largest 1.4 × 10⁻¹¹ rad; RK4 is exact to fourth order on a held rate, so the MRPs track the exponential far closer than
+  the single Cayley step does. cay-q against cay: below 2.4 × 10⁻¹⁴ rad everywhere (the same step in two forms).
+- **P2 holds, by three orders or more.** The gyro-only error against ground truth at the end, in the rotation angle from
+  the start, is 1.2 × 10⁻² to 1.8 × 10⁻¹ rad; its ratio to the cay–exp difference is 1,380 to 43,305 (predicted at least 10).
+  The chart cannot be seen next to the sensor. (The angle compared is a lower bound on the full error, chosen because the
+  ground truth's frame is not the IMU's and the angle needs no frame.)
+- **P3 holds.** The Cayley matrix, never renormalized, keeps RᵀR − I below 6.6 × 10⁻¹⁴ in every entry on every flight.
+- **P4 holds.** Every flight's rotation from its start passes a half turn (largest relative rotation 179.5°–180.0°), and the
+  MRP shadow switch fired in all 16 (1 to 17 times, 88 in all); the largest jump at a switch is 5.4 × 10⁻¹⁶ rad, float
+  rounding.
+- **P5 is killed.** Calls a step: cay 0, mrp 0, cay-q 0, as predicted; exp 4, not 3: two square roots (|ω| and the
+  renormalization), a sine and a cosine. The plan named the renormalization in the method and then counted its root out of
+  the total. The prediction stays killed as written; the count of the rational charts, the point of P5, was right.
+- **P6 is killed.** Ground truth's Euler ZYX pitch, relative to the start, reaches 65.2° (indoor_forward_7; 65.1° on
+  indoor_forward_6, 54.1° outdoor_forward_5); the plan predicted below 60°. It does not reach 90°, so gimbal lock is still
+  not met on these flights and remains untested; the plan's "report what each chart did there" has nothing to report.
+
+**What this shows, plainly (R1203).** On sixteen measured racing-drone flights, the rational charts (the Cayley step, the
+MRPs with their shadow switch, the Cayley quaternion pair) give the same attitude as the quaternion exponential to
+between 10⁻¹¹ and 10⁻⁴ rad, while the gyro itself is wrong by 10⁻² to 10⁻¹ rad: the chart is a thousand to forty thousand
+times below what the sensor can tell. They do it with no square root, sine or cosine a step, against four for the
+exponential; the Cayley matrix stays orthogonal to 10⁻¹³ without ever being renormalized; and the exchange (the MRP
+shadow set, s ↔ 1/s at the half turn) fires on every flight with nothing jumping. A reproduction (R1598): spacecraft and
+some flight software already use these charts (Rodrigues 1840, Cayley 1846; MRPs, Wiener 1962, Marandi and Modi 1987;
+Schaub and Junkins). What the series adds is the reading: the drone's attitude is the package in three dimensions, the
+shadow switch is the exchange and its surface the corner.

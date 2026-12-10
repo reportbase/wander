@@ -1,0 +1,25 @@
+sequence              steps    T s   cay-exp   mrp-exp  cayq-cay     orth  sw     jump |th_gt| |th_int|      err   err/ce  pitch max rot
+indoor_forward_3      24748   49.5  4.53e-05  3.25e-12  8.77e-15  2.8e-14   6  9.4e-17   0.887    1.009 1.22e-01   2696.5   48.3   180.0
+indoor_forward_5       9648   19.3  1.79e-06  1.78e-14  1.50e-15  1.6e-14   1  5.7e-17   0.741    0.728 1.24e-02   6948.5   16.3   179.9
+indoor_forward_6      15098   30.2  6.19e-05  5.27e-12  1.13e-14  2.8e-14   4  4.0e-16   2.769    2.877 1.08e-01   1746.1   65.1   179.5
+indoor_forward_7      33348   66.7  8.86e-05  1.41e-11  2.35e-14  2.4e-14  17  5.4e-16   1.391    1.568 1.77e-01   1999.6   65.2   179.9
+indoor_forward_9      14398   28.8  1.93e-06  1.05e-13  2.31e-15  2.2e-14   5  1.3e-16   3.050    3.094 4.44e-02  22943.4   30.8   179.9
+indoor_forward_10     14948   29.9  3.39e-06  1.56e-13  5.17e-15  2.7e-14  12  2.0e-16   0.558    0.511 4.74e-02  13951.6   32.4   180.0
+indoor_45_2           24698   49.4  1.48e-05  3.93e-13  3.39e-15  3.0e-14   5  3.4e-16   2.713    2.752 3.88e-02   2623.6   29.0   180.0
+indoor_45_4           21598   43.2  9.32e-06  1.22e-13  6.63e-15  2.0e-14   4  1.8e-16   0.618    0.677 5.89e-02   6317.9   27.4   180.0
+indoor_45_9           10698   21.4  1.74e-05  1.51e-12  5.11e-15  1.5e-14   3  4.9e-16   2.247    2.223 2.40e-02   1380.0   46.4   179.8
+indoor_45_12          20148   40.3  3.23e-06  1.75e-14  1.24e-14  2.8e-14   3  1.8e-16   2.521    2.661 1.40e-01  43305.0   13.9   180.0
+indoor_45_13          18698   37.4  1.18e-05  1.88e-13  3.36e-15  3.6e-14   4  1.1e-16   1.007    1.024 1.69e-02   1438.4   25.7   179.8
+indoor_45_14          18498   37.0  3.46e-05  1.78e-12  1.41e-14  2.5e-14   5  3.8e-16   1.211    1.266 5.54e-02   1601.4   46.2   179.8
+outdoor_forward_1     21298   42.6  2.90e-06  5.36e-14  1.37e-14  2.6e-14   3  1.3e-16   2.891    3.010 1.19e-01  41077.4   42.8   179.9
+outdoor_forward_3     42848   85.7  8.43e-06  6.77e-13  1.27e-14  6.6e-14  11  4.4e-16   1.640    1.717 7.75e-02   9191.9   44.8   180.0
+outdoor_forward_5      8798   17.6  3.03e-06  3.12e-14  1.44e-14  2.3e-14   1  4.8e-16   1.100    1.084 1.55e-02   5128.2   54.1   180.0
+outdoor_45_1           9998   20.0  2.34e-06  2.41e-13  6.40e-15  2.0e-14   4  1.1e-16   1.635    1.657 2.23e-02   9504.0   46.7   179.7
+calls on the first step, per integrator: {'exp': {'sqrt': 2, 'cos': 1, 'sin': 1}, 'cay': {}, 'mrp': {}, 'cayq': {}}
+P1 cay and mrp within 1e-3 rad of exp on every sequence: True
+P2 gyro-only error >= 10x the cay-exp difference on every sequence: True
+P3 Cayley never renormalized, orthogonality < 1e-12: True
+P4 shadow switch fired in 16 of 16 (predicted >= 12); largest jump at a switch 5.4e-16 (predicted < 1e-9): True
+P5 calls a step: exp 4 {'sqrt': 2, 'cos': 1, 'sin': 1}, cay 0, mrp 0, cay-q 0 (predicted 3, 0, 0, 0): False
+P6 ground-truth pitch below 60 deg on every sequence: False (largest 65.2)
+kills: {'K1': False, 'K2': False, 'K3': False, 'K4': False, 'K5': True, 'K6': True}

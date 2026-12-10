@@ -1446,6 +1446,23 @@ Anderson et al.'s table (as reproduced by Turyshev and Toth 2010) meet it within
 (a kill of the 0.5% predicted, not chased); and the corner splits the flybys as it should, Rosetta and MESSENGER
 (deflected past 90°) with b below GM/v∞², the other three above it [data: RUT].
 
+### 6.7 A drone's attitude in rational charts [data]
+
+A drone holds its orientation by integrating its gyro. The angle chart's step (the quaternion exponential) calls a sine, a
+cosine and two square roots each step. The rational charts call none: the Cayley step, R ← R·(I − A)⁻¹(I + A) =
+R·(I + 2(A + A²)/(1 + |a|²)), the 3D tangent addition, exactly orthogonal; and the modified Rodrigues parameters, σ = axis ·
+tan(θ/4), with polynomial kinematics and a shadow switch, σ → −σ/|σ|², when |σ| passes 1: the exchange, its surface the half
+turn (the corner). DRN integrated the gyro of sixteen UZH-FPV racing-drone flights (Delmerico et al. 2019; 9,648 to 42,848
+steps at 500 Hz) all four ways, predictions committed first. The rational charts agree with the exponential to 1.4 × 10⁻¹¹
+rad (MRPs, RK4) and 8.9 × 10⁻⁵ rad (one Cayley step) at worst, while the gyro alone is off the ground truth by 1.2 × 10⁻² to
+1.8 × 10⁻¹ rad: the chart is 1,380 to 43,305 times below the sensor. The Cayley matrix, never renormalized, stays orthogonal
+to 6.6 × 10⁻¹⁴; every flight passes a half turn from its start, and the shadow switch fired 88 times with no jump above
+float rounding. Two predictions were killed: the exponential's count (4 calls a step, not 3; the renormalization's root
+miscounted) and the pitch bound (65.2°, not under 60°; gimbal lock at 90° was not reached, so it is untested). A
+reproduction: these charts are spacecraft practice (Rodrigues 1840, Cayley 1846; Wiener 1962; Marandi and Modi 1987;
+Schaub and Junkins 2009). The reading is the series': the attitude is the package in three dimensions (§2, "h, v and 1"),
+the shadow switch the exchange.
+
 ## 7. Distance
 
 ### 7.1 Parallax is a sum of reads [exact]
@@ -2212,6 +2229,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | A direction held as two shares | the chord h + v = 1, h = 1/(1 + s): no root, no V; the turn's weight on it dh/(h² + v²), rational, median at the corner | the arc h² + v² = 1, a square root a direction, V = H declared; the weight the even angle | N | FRM, R1617 |
 | Where π is paid | once, at a declared total: every coordinate (s, h, t) and the weight rational | at every point: the angle θ = arctan s, the weight flat | N | FRM part D, R1619 |
 | A boost | the slope β, the Doppler σ or the light-cone share, rational; boosts multiply σ; no total, so no π | the rapidity added, a logarithm a boost | N | HYP |
+| A drone's attitude, from the gyro | the Cayley step or MRPs: no root or trigonometric call a step, the shadow switch the exchange; agrees with the exponential 10³–10⁴ times below the gyro's error | the quaternion exponential: four calls a step (two roots, a sine, a cosine) | N | DRN |
 | A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
 | A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
 | A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | N | VSK |
@@ -2372,6 +2390,8 @@ Bullock, J. M., Mallada González, L., Tamme, R., Götzenberger, L., White, S. M
 
 Carlip, S. (2000). Aberration and the speed of gravity. *Physics Letters A* 267, 81–87.
 
+Cayley, A. (1846). Sur quelques propriétés des déterminants gauches. *Journal für die reine und angewandte Mathematik* 32, 119–123.
+
 Clark, J. S., Silman, M., Kern, R., Macklin, E. and HilleRisLambers, J. (1999). Seed dispersal near and far: patterns
 across temperate and tropical forests. *Ecology* 80(5), 1475–1494.
 
@@ -2381,6 +2401,8 @@ Darwin, C. G. (1920). The dynamical motions of charged particles. *Philosophical
 
 Dehlinger, D. and Mitchell, M. W. (2002). Entangled photons, nonlocality, and Bell inequalities in the undergraduate
 laboratory. *American Journal of Physics* 70, 903–910. arXiv:quant-ph/0205171.
+
+Delmerico, J., Cieslewski, T., Rebecq, H., Faessler, M. and Scaramuzza, D. (2019). Are we ready for autonomous drone racing? The UZH-FPV drone racing dataset. *IEEE International Conference on Robotics and Automation (ICRA)*, 6713–6719.
 
 Dirac, P. A. M. (1949). Forms of relativistic dynamics. *Reviews of Modern Physics* 21, 392–399.
 
@@ -2535,6 +2557,8 @@ Luri, X. et al. (2018). Gaia Data Release 2: using Gaia parallaxes. *Astronomy a
 Lutz, T. E. and Kelker, D. H. (1973). On the use of trigonometric parallaxes for the calibration of luminosity systems.
 *Publications of the Astronomical Society of the Pacific* 85, 573.
 
+Marandi, S. R. and Modi, V. J. (1987). A preferred coordinate system and the associated orientation representation in attitude dynamics. *Acta Astronautica* 15, 833–843.
+
 Mazonka, O. (2012). Solid angle of conical surfaces, polyhedral cones, and intersecting spherical caps.
 arXiv:1205.1396.
 
@@ -2574,6 +2598,8 @@ Mathématiques Pures et Appliquées* 5, 380–440.
 
 Rutherford, E. (1911). The scattering of α and β particles by matter and the structure of the atom. *Philosophical
 Magazine* Series 6, 21, 669–688.
+
+Schaub, H. and Junkins, J. L. (2009). *Analytical Mechanics of Space Systems*, 2nd ed. Reston: AIAA.
 
 Schumacher, R. A. and Tarbet, B. (2009). A short Foucault pendulum free of ellipsoidal precession. arXiv:0902.1829.
 
@@ -2625,6 +2651,8 @@ Weisskopf, V. and Wigner, E. (1930). Berechnung der natürlichen Linienbreite au
 
 Wheeler, J. A. and Feynman, R. P. (1945). Interaction with the absorber as the mechanism of radiation. *Reviews of
 Modern Physics* 17, 157–181.
+
+Wiener, T. F. (1962). *Theoretical Analysis of Gimballess Inertial Reference Equipment Using Delta-Modulated Instruments*. Sc.D. thesis, Massachusetts Institute of Technology.
 
 Wigner, E. (1939). On unitary representations of the inhomogeneous Lorentz group. *Annals of Mathematics* 40(1),
 149–204.
