@@ -2545,12 +2545,15 @@ checked against the full texts. What was found:
 *Searched again, the same day: the debates* (Tom: "that was a large question with a large net.  it should have found
 meaningful debate on something."). The first search looked for the series' pieces in the series' words and found tools;
 seven searches for the debates under their own names found them live, each on a question the series answers one way.
-Read as their summaries give them, not checked against the full texts.
+Read as their summaries give them, not checked against the full texts. None names the Cauchy except the last
+(Mandelbrot's stable laws, of which the Cauchy is index 1): the rest share a theme with the series, not its law, and are
+not comparable to it (Tom: "no, if it does not mention cauchy, or whatever word they use for cauchy, it's not comparable", then "yes, do both"); they are kept as related themes, where a claim of the
+series' would be argued with.
 - **Timeless mathematics against time passing** (Gisin 2021, *Synthese*; Del Santo and Gisin 2019). Real numbers carry
   infinite information; Gisin argues for finite-information quantities and then intuitionist mathematics, "digits come
   into existence one after the other, as time passes", and sets "classical Platonic time-less mathematics", which leads to
-  a deterministic world, against an intuitionist one, which leads to an indeterministic world. The series' nearest
-  debate: a read closes in rational operations with no transcendental (R1602), each read a discrete act whose pivots
+  a deterministic world, against an intuitionist one, which leads to an indeterministic world. A related theme, no
+  Cauchy: a read closes in rational operations with no transcendental (R1602), each read a discrete act whose pivots
   arrive cycle by cycle (R1620), where π, a transcendental, enters only with a declared total. Gisin argues from
   information and indeterminism, not from a standpoint or an even weight; the link is ours, a reading.
 - **What is declared** (Poincaré; Reichenbach's coordinative definitions; Malament on simultaneity). The axioms factual,
@@ -2579,11 +2582,42 @@ Read as their summaries give them, not checked against the full texts.
   please!"). Whether returns have infinite variance, so historical averages mislead, or not. R1609 and R1461 (the
   carried mean fails, the median holds) take Mandelbrot's side for data with no finite first moment.
 
-What the second search shows: the questions the series answers are debated, each in its own field, under its own names,
-none settled; the series takes a side in each (time passing, declarations named, ratios only, energy not at a point, the
-growing record, standpoint-relative reads, the median). No source was found taking these sides together, from one
-vantage, or tying them to where π enters. The debates are where the series' claims would be argued with, and should be
-cited where the series touches them.
+What the second search shows: the themes the series takes up are debated, each in its own field, none settled, and
+the series takes a side in each (time passing, declarations named, ratios only, energy not at a point, the growing record,
+standpoint-relative reads, the median). Without the Cauchy none is the series' question; only Mandelbrot against Fama is.
+
+*Searched a third time: the Cauchy under its own names* (Tom: "no, if it does not mention cauchy, or whatever word they use for cauchy, it's not comparable", then "yes, do both"). Six searches under
+the names the law goes by: the Cauchy, the Lorentzian, the Breit–Wigner, the Poisson kernel, the wrapped Cauchy, the
+lighthouse. Read as their summaries give them.
+- **Cauchy against Bienaymé, 1853** (the *Comptes rendus*; Pulskamp's translations; Stigler 1974). Bienaymé read a
+  paper to the Academy on 4 July 1853 holding least squares superior to Cauchy's interpolation; Cauchy answered that
+  least squares rests on the normal law of errors and is no longer appropriate when another law holds, and gave the law
+  now named for him as the case; Bienaymé replied in August, defending Laplace. Poisson had noted in 1824 that the mean
+  of a sample from it is distributed as one observation. The one debate found that is the series' question: whether the
+  carried mean is the estimator, with the Cauchy as the case against. The series' R1609 and R1461 are Cauchy's side,
+  argued 173 years ago; it was argued as estimation, with no standpoint and nothing of π.
+- **The lighthouse** (Gull 1988; Sivia's *Data Analysis*). A lighthouse off a straight shore flashes at angles uniform in
+  its turn; the flashes land along the shore Cauchy, location under the lighthouse, scale its distance offshore; the
+  sample mean fails, the median and the posterior hold. The nearest picture in the literature to the series' stage: one
+  pivot, a uniform turn, the slopes Cauchy, the median the right middle. It is a teaching example of Bayesian estimation,
+  its distance offshore given a prior, not taken as a vantage; the uniform angle is its declaration, π in its
+  normalization, not read as declared.
+- **Harmonic measure** (the Poisson kernel of the half-plane). The point where a Brownian motion started at x + iy first
+  leaves the half-plane is Cauchy, centred at x with scale y: the boundary weighed from one point. Seen from that point
+  the kernel is the angle the boundary subtends, per unit length; the summaries found do not say so, and it is not
+  checked here.
+- **Line shapes and resonances.** The Lorentzian of spectroscopy and the Breit–Wigner of particle physics are the Cauchy,
+  from an exponential decay and a propagator; a review for particle physicists warns that sample means are unreliable
+  for it and the interquartile range safer. No source treats the shape as more than what a resonance gives.
+- **Directional statistics.** The von Mises is the standard for directions, for tractability; the wrapped Cauchy one of
+  the wrapped family, and a special case of the projected Cauchy (Tsagris and Alzeley); a mixture of two wrapped normals
+  can pass for a wrapped Cauchy. No debate found over which is the natural law of an even turn.
+
+What the third search shows: the Cauchy is debated as an estimation problem (Cauchy and Bienaymé, Poisson, Mandelbrot
+and Fama, the lighthouse) and used as a shape (line shapes, harmonic measure, directional data), and in each the mean
+fails and the median holds. No source found takes it as the stage, the even weight seen from one standpoint on which
+physics is played, or reads its π as the mark of a declared total; no one argues it is fundamental. The series' claim
+for the Cauchy stands where these searches found nothing.
 
 ## Code and data
 
@@ -2681,6 +2715,9 @@ A* 392, 45–57.
 
 Bertotti, B., Iess, L. and Tortora, P. (2003). A test of general relativity using radio links with the Cassini spacecraft. *Nature* 425, 374–376.
 
+Bienaymé, I.-J. (1853). Remarques sur les différences qui distinguent l'interpolation de M. Cauchy de la méthode des
+moindres carrés, et qui assurent la supériorité de cette méthode. *Comptes rendus de l'Académie des sciences* 37, 5–13.
+
 Bitter, T. and Dubbers, D. (1987). Manifestation of Berry's topological phase in neutron spin rotation. *Physical Review
 Letters* 59, 251–254.
 
@@ -2717,6 +2754,9 @@ CMS and TOTEM Collaborations (2014). Measurement of pseudorapidity distributions
 collisions at √s = 8 TeV by the CMS and TOTEM experiments. *European Physical Journal C* 74, 3053. HEPData ins1294140.
 
 Carlip, S. (2000). Aberration and the speed of gravity. *Physics Letters A* 267, 81–87.
+
+Cauchy, A.-L. (1853). Sur les résultats moyens d'observations de même nature, et sur les résultats les plus probables.
+*Comptes rendus de l'Académie des sciences* 37, 198–206.
 
 Cayley, A. (1846). Sur quelques propriétés des déterminants gauches. *Journal für die reine und angewandte Mathematik* 32, 119–123.
 
@@ -2817,6 +2857,9 @@ Greenberger, D. M. and Yasin, A. (1988). Simultaneous wave and particle knowledg
 Letters A* 128, 391–394.
 
 Grégoire, G. and Chaté, H. (2004). Onset of collective and cohesive motion. *Physical Review Letters* 92, 025702.
+
+Gull, S. F. (1988). Bayesian inductive inference and maximum entropy. In *Maximum-Entropy and Bayesian Methods in
+Science and Engineering*, vol. 1, ed. G. J. Erickson and C. R. Smith, Kluwer, Dordrecht, 53–74.
 
 Gupta, S. N. (1954). Gravitation and electromagnetism. *Physical Review* 96, 1683–1685.
 
@@ -2984,10 +3027,15 @@ Schumacher, R. A. and Tarbet, B. (2009). A short Foucault pendulum free of ellip
 Secrest, N. J. et al. (2021). A test of the cosmological principle with quasars. *Astrophysical Journal Letters* 908,
 L51.
 
+Sivia, D. S. and Skilling, J. (2006). *Data Analysis: A Bayesian Tutorial*, 2nd ed. Oxford University Press.
+
 Sjöqvist, E., Pati, A. K., Ekert, A., Anandan, J. S., Ericsson, M., Oi, D. K. L. and Vedral, V. (2000). Geometric phases
 for mixed states in interferometry. *Physical Review Letters* 85, 2845–2849.
 
 Standish, E. M. Keplerian elements for approximate positions of the major planets. JPL Solar System Dynamics, ssd.jpl.nasa.gov/planets/approx_pos.html (read 10 December 2026).
+
+Stigler, S. M. (1974). Cauchy and the witch of Agnesi: an historical note on the Cauchy distribution. *Biometrika* 61,
+375–380.
 
 Stray, B., Lamb, A., Kaushik, A., Vovrosh, J., Rodgers, A., Winch, J., Hayati, F., Boddice, D., Stabrawa, A., Niggebaum, A., Langlois, M., Lien, Y.-H., Lellouch, S., Roshanmanesh, S., Ridley, K., de Villiers, G., Brown, G., Cross, T., Tuckwell, G., Faramarzi, A., Metje, N., Bongs, K. and Holynski, M. (2022). Quantum sensing for gravity cartography. *Nature* 602, 590–594.
 

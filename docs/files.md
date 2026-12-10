@@ -504,6 +504,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Searched again (Tom: "it should have found meaningful debate on something."): seven live debates the series takes a side
   in (Gisin's finite information and intuitionism; Reichenbach's coordinative definitions; Barbour's shape; gravitational
   energy's localization; Ellis's evolving block; observer-relative facts; Mandelbrot against Fama). Physics §13.4, SPN.
+  Those without the Cauchy then marked not comparable (Tom: "if it does not mention cauchy ... it's not comparable"), and a
+  third search under the Cauchy's names: Cauchy against Bienaymé, 1853, the series' question; the lighthouse, the nearest
+  picture of the stage; none takes the Cauchy as the stage. Physics §13.4, SPN.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or
