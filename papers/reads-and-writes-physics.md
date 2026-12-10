@@ -2391,14 +2391,35 @@ longer in one cluster and shorter in the other.
 The DHV's standard route for a cluster stays with the parallax and meets the median: kind N for the cluster, Q for the
 per-star distance. [data]
 
-### 13.4 What the seams do not show
+### 13.4 What the seams show, and the DHV's flaws
 
-In every seam so far the numbers agree where both answer the same question, and differ only where the two answer
-different questions. No row says one vantage is more correct, and none is a new result: each kind-N row is a
-reproduction (R1598), each kind-Q row a difference in the question, and kind # is empty. What the seams do show is the
-structure: what a standpoint has without any declaration, and where a declaration (V, π, a prior, a record) is what a
-number rests on. Where the next seam might be of kind #, a prediction is written first and the literature searched
-before it is called new.
+No seam so far is of kind #: where both vantages answer the same question the numbers agree, and none is a new result
+(R1598). Each kind-N row is a reproduction and each kind-Q row a difference in the question. What the seams also show,
+stated plainly (R1625; Tom: "Withdraw r1616.  Dhv has many flaws, let's not pretend that it does not", then "Yes, revise
+13.4"), is where the DHV's default tools do worse or cost more. None of these is a wrong number for the same question.
+
+- **Its middle misses.** The DHV's default middle is the mean. On the sphere the mean polar angle is 1 radian, slope
+  1.557, 10% off the even split at slope √3 (SHS). With no finite first moment the mean never settles; the median stays
+  at the corner whatever V (R1609, R1461). On Gaia's parallaxes of two clusters the mean of the reciprocal never settles,
+  and a per-star distance needs a declared prior that, where the parallax is weak, sets the answer: too long in one
+  cluster and too short in the other (PLX, §7.2). [exact, data]
+- **It is less accurate in floats.** Turns by angles are 2 to 4 times less accurate than tangent addition, which is exact
+  on integer turns (SHX, SHS). [simulation]
+- **It makes transcendental calls a read does not:** 13 a shot (PSV), 3 a particle-step (VSK), four a step for a drone's
+  attitude, each agreeing to rounding with the SHV's arithmetic. [simulation]
+- **It pays π at every point.** The angle flattens the weight by making every point transcendental; the rational charts
+  pay π once, at a declared total (R1619). A share needs the whole declared, E/(2π) or of π/2, where a read has the heat
+  and the identities whatever the total (R1592, R1603). Each boost adds a logarithm, where slopes and Doppler factors
+  multiply rationally (HYP). [exact]
+- **It declares without naming.** Trigonometry and the unit circle rest on V = H, a declaration seldom stated as one
+  (R1577, R1580); in gravity the whole sphere is held from no standpoint, its Green's function with 4π built in, where
+  each face reads its own hemisphere (SHF, R1622). [exact]
+- **It merges stage and play.** General relativity makes the geometry the gravitational field; spin-½'s half angle is
+  given as the particle's property rather than the stage's layout (R1626; §8.1). The numbers agree. [reading]
+
+Not counted against it: VSK's fitted exponents were killed on both routes alike, the fit's failure, not the vantage's.
+The structural items cost the DHV steps and declarations, not correctness. Where the next seam might be of kind #, a
+prediction is written first and the literature searched before it is called new.
 
 *Why they agree, and why they part* (R1615; Tom: "Shv and dhv are very different, the fact that they largely accomplish
 the same thing is remarkable."). The two vantages are very different: one holds the whole from no standpoint with V
