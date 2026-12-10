@@ -1471,6 +1471,27 @@ The Cayley step's result was the same at every offset to 4 × 10⁻¹⁷ rad: a 
 reference frame to place a corner in, and its one singular surface, the half turn, is met by the exchange. Against the
 MRPs (RK4, 10⁻¹¹), the Euler angles near their corner are about a million times worse.
 
+### 6.8 The rapidity plateau on the detector's chord [exact, data]
+
+A particle leaving a collision at polar angle θ from the beam is held by the detector's polar chord, h = (1 − cos θ)/2,
+v = (1 + cos θ)/2, h + v = 1; for a massless particle cos θ is its velocity along the beam, so this is the boost's chord
+(§2, "Boosts"). The experiments' pseudorapidity is η = ½ ln(v/h) = −ln t, t = tan(θ/2) the half-angle slope: the
+logarithm of a slope, the read's address chart for ratios, and dη/dh = −1/(2hv), the boost's weight. Three laws could
+fill that chord, each rational on it: evenly on the sphere (flat in h; sech² η per unit η), evenly in the turn (sech η),
+evenly under boosts (flat in η, 1/(2hv) per unit h). RAP read five HEPData tables, predictions committed first. On pp at
+5.02, 8 and 13 TeV over |η| ≤ 2 the boost's law fits with a log residual of 0.028 to 0.047, the turn's 0.43 to 0.45, the
+sphere's 0.84 to 0.86; the density at |η| ≈ 1.8 is 1.07 to 1.14 times that at η = 0, not 0.32 or 0.10. The plateau stops
+where the beams' energy runs out, not where the weight does: CMS and TOTEM's forward density (5.3 < |η| < 6.4, 8 TeV) is
+0.59 of the central, ALICE's at 4 < η < 5 (5.02 TeV) 0.84. Between a proton beam and a lead beam of one magnetic
+rigidity the nucleon–nucleon frame is the Doppler factor 208/82 = 104/41, rational; its rapidity is the 0.465 the
+experiments quote. One prediction was killed: limiting fragmentation, read as the density against the beam's own
+Doppler factor (η − y_beam, a division in σ), was predicted to agree between central Pb–Pb at 2.76 and 5.02 TeV within
+12% over the reachable window (η − y_beam from −4.5 to −3.6); it agreed at −4.46 (1.02) and drifted to 1.15 at −3.71.
+That window is far from the beams; the data at 5.02 stop at η = 5. A reproduction (Feynman 1969; Bjorken 1983; Benecke et al.
+1969; the data of ALICE 2013, 2017, 2023, CMS 2015, CMS and TOTEM 2014). The reading is the series': the detector's polar
+direction is filled evenly under boosts, neither on the sphere nor in the turn; the experiments already bin it in the
+log of a half-slope; the weight has no total, so no π, and the count of particles is a write of the beams' energy.
+
 ## 7. Distance
 
 ### 7.1 Parallax is a sum of reads [exact]
@@ -2238,6 +2259,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | Where π is paid | once, at a declared total: every coordinate (s, h, t) and the weight rational | at every point: the angle θ = arctan s, the weight flat | N | FRM part D, R1619 |
 | A boost | the slope β, the Doppler σ or the light-cone share, rational; boosts multiply σ; no total, so no π | the rapidity added, a logarithm a boost | N | HYP |
 | A drone's attitude, from the gyro | the Cayley step or MRPs: no root or trigonometric call a step, the shadow switch the exchange; agrees with the exponential 10³–10⁴ times below the gyro's error | the quaternion exponential: four calls a step (two roots, a sine, a cosine) | N | DRN |
+| Particles filling the polar direction | the detector's chord h = (1 − cos θ)/2 and η = −ln t, the log of the half-slope; the plateau is the boost's weight 1/(2hv), read in η without conversion; a p–Pb frame is the Doppler factor 104/41 | the polar angle θ and the rapidity, a logarithm; the frame shift 0.465 | N | RAP |
 | A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
 | A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
 | A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | N | VSK |
@@ -2343,6 +2365,15 @@ KAGRA and GEO. *Astrophysical Journal Supplement Series* 267, 29.
 Aharonov, Y., Albert, D. Z. and Vaidman, L. (1988). How the result of a measurement of a component of the spin of a
 spin-½ particle can turn out to be 100. *Physical Review Letters* 60, 1351.
 
+ALICE Collaboration (2013). Centrality dependence of the pseudorapidity density distribution for charged particles in
+Pb–Pb collisions at √s_NN = 2.76 TeV. *Physics Letters B* 726, 610–622. HEPData ins1225979.
+
+ALICE Collaboration (2017). Centrality dependence of the pseudorapidity density distribution for charged particles in
+Pb–Pb collisions at √s_NN = 5.02 TeV. *Physics Letters B* 772, 567–577. HEPData ins1507090.
+
+ALICE Collaboration (2023). System-size dependence of the charged-particle pseudorapidity density at √s_NN = 5.02 TeV
+for pp, p–Pb, and Pb–Pb collisions. *Physics Letters B* 845, 137730. HEPData ins2070408.
+
 Arnold, B. C. and Brockett, P. L. (1992). On distributions whose component ratios are Cauchy. *The American
 Statistician* 46, 25–26.
 
@@ -2366,6 +2397,9 @@ Journal* 161, 147.
 Bartlett, S. D., Rudolph, T. and Spekkens, R. W. (2007). Reference frames, superselection rules, and quantum information.
 *Reviews of Modern Physics* 79, 555.
 
+Benecke, J., Chou, T. T., Yang, C. N. and Yen, E. (1969). Hypothesis of limiting fragmentation in high-energy
+collisions. *Physical Review* 188, 2159–2169.
+
 Berger, S., Pechal, M., Abdumalikov, A. A., Eichler, C., Steffen, L., Fedorov, A., Wallraff, A. and Filipp, S.
 (2013). Exploring the effect of noise on the Berry phase. *Physical Review A* 87, 060303(R). arXiv:1302.3305.
 
@@ -2376,6 +2410,9 @@ Bitter, T. and Dubbers, D. (1987). Manifestation of Berry's topological phase in
 Letters* 59, 251–254.
 
 Blakely, R. J. (1995). *Potential Theory in Gravity and Magnetic Applications.* Cambridge University Press.
+
+Bjorken, J. D. (1983). Highly relativistic nucleus–nucleus collisions: the central rapidity region. *Physical Review
+D* 27, 140–151.
 
 Bondi, H. (1964). *Relativity and Common Sense*. Doubleday.
 
@@ -2395,6 +2432,12 @@ Review* 4, 345–376.
 
 Bullock, J. M., Mallada González, L., Tamme, R., Götzenberger, L., White, S. M., Pärtel, M. and Hooftman, D. A. P.
 (2017). A synthesis of empirical plant dispersal kernels. *Journal of Ecology* 105(1), 6–19.
+
+CMS Collaboration (2015). Pseudorapidity distribution of charged hadrons in proton–proton collisions at √s = 13 TeV.
+*Physics Letters B* 751, 143–163. HEPData ins1384119.
+
+CMS and TOTEM Collaborations (2014). Measurement of pseudorapidity distributions of charged particles in proton–proton
+collisions at √s = 8 TeV by the CMS and TOTEM experiments. *European Physical Journal C* 74, 3053. HEPData ins1294140.
 
 Carlip, S. (2000). Aberration and the speed of gravity. *Physics Letters A* 267, 81–87.
 
@@ -2451,6 +2494,8 @@ Event Horizon Telescope Collaboration (2024). The persistent shadow of the super
 *Astronomy and Astrophysics* 681, A79. Data: github.com/eventhorizontelescope/2024-D01-01.
 
 Feller, W. (1971). *An Introduction to Probability Theory and Its Applications*, vol. II, 2nd ed. New York: Wiley.
+
+Feynman, R. P. (1969). Very high-energy collisions of hadrons. *Physical Review Letters* 23, 1415–1417.
 
 Flamm, L. (1916). Beiträge zur Einsteinschen Gravitationstheorie. *Physikalische Zeitschrift* 17, 448–454.
 

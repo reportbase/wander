@@ -552,6 +552,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   DRN run 2 (10 Dec 2026, Tom: "Proceed"): `gimbal.py` → `gimbal.txt` (34 s; imports `drn.py`), Euler ZYX by RK4 against
   Cayley with the reference frame turned 0, ±60°. Q1, Q3, Q5 hold; Q2 (no blow-up near the corner, a growth of up to 10⁵)
   and Q4 (five near flights, not six) killed.
+  RAP (10 Dec 2026, Tom: "Proceed", to the boost weight on collider data): `plans/rap-plan.md`, `runs/rap/` (`rap.py` →
+  `rap.txt`, run as `python3 -I runs/rap/rap.py <data dir>`; the five HEPData tables as YAML, not committed, sha256 in
+  `sha256.txt`). The rapidity plateau as the boost's weight on the detector's polar chord: E1–E4, M1, M2 hold; M3 (limiting
+  fragmentation in the reachable window) killed. Physics paper §6.8 and a §13.2 row.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is

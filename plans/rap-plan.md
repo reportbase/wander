@@ -89,3 +89,22 @@ direction is filled: neither evenly on the sphere nor evenly in the turn, but ev
 ## Runs
 
 (Results below this line.)
+
+### Run 1 (10 December 2026)
+
+`runs/rap/rap.py` → `runs/rap/rap.txt` (sympy 1.14 for E; the five HEPData YAML tables for M, sha256 in
+`runs/rap/sha256.txt`, run as `python3 -I runs/rap/rap.py <data dir>`, under a second). E1–E4, M1 and M2 hold; **M3 killed (K3)**.
+
+- **E1–E4 hold.** η = ½ ln(v/h) = artanh(cos θ) = −ln tan(θ/2); dη/dh = −1/(2hv); the three laws' columns as written;
+  the p–Pb frame σ = 104/41, rapidity 0.465409.
+- **M1 holds** on all three pp sets (|η| ≤ 2): RMS log residual, boost / turn / sphere: CMS 13 TeV 0.047 / 0.454 / 0.863;
+  ALICE 5.02 TeV 0.028 / 0.433 / 0.841; CMS–TOTEM 8 TeV 0.032 / 0.437 / 0.846. R (1.6 ≤ |η| ≤ 2 over |η| ≤ 0.4): 1.136,
+  1.069, 1.085. The residual left in the boost's law is the shallow dip at η = 0 (the masses, η ≠ y), as written.
+- **M2 holds.** CMS–TOTEM 8 TeV forward (5.3–6.4) over central (|η| ≤ 0.5): 3.184/5.419 = 0.588, inside the written
+  expectation 0.5–0.75. ALICE 5.02 pp, 4.0–5.0 over |η| ≤ 0.5: 4.691/5.576 = 0.841.
+- **M3 killed.** The mid ratio held: 1936/1621 = 1.194 (window [1.1, 1.35]). The overlap window did not: at η − y_beam =
+  −4.46, −4.21, −3.96, −3.71 the ratio 5.02/2.76 was 1.025, 1.062, 1.105, 1.154, the last past 1.12. The ratio moves toward
+  1 away from the beam, not toward it; the window the 5.02 data reach (η ≤ 5, η − y_beam ≤ −3.59) is the falling shoulder,
+  not the fragmentation region near the beam, and the prediction placed limiting fragmentation there. Not corrected for
+  the participants (about 1%) or for ALICE's systematic errors (about 4–5% a bin), which the window did not allow for
+  either. A test of limiting fragmentation needs data nearer the beams (η − y_beam > −2); none at both energies was used.
