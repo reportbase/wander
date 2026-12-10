@@ -113,6 +113,20 @@ out of the body; the record of what was withdrawn is in SPN. The propositions an
 proofs this paper draws on are in *Observation from Somewhere*, archived (`papers/archive/ofs/`); where its wording differs
 from this paper, this paper stands.
 
+**The thesis, met in gravity** (R1622). The thesis is reproduction: known results of the dual hemispherical vantage got
+again by the read's own math (R1598). In gravity it is met across the linear regime. Smallest things with a face, each
+reading its own hemisphere in its own slopes and summed until their faces cancel, give Newton's field, Gauss and Poisson
+with no inverse square put in (GEQ, SHF); carrying energy and momentum rather than mass alone, the same sum gives
+linearized general relativity, light bent twice the Newtonian angle, matching Cassini's γ − 1 = (2.1 ± 2.3) × 10⁻⁵ at
+0.9σ (TNS); and a moving mass bends light as the moving-lens formula has it (QFC). Every number is the classical one;
+none is new and none differs. The roads part in what each needs: no π in the field, the metric, the coupling or the bend,
+π entering only where a total over directions is declared; one hemisphere per face, never the sphere held whole; the
+bend closing algebraically. That is the SHV's case at the size measured (R1616), fewer declarations for the same numbers.
+Both roads stop at the same two places: the tensor is put in rather than derived from the faces, and the nonlinear part
+(Mercury's perihelion, strong fields) is out of reach of a sum. The account is in *Reads and Writes in Physics* §6.4.2
+and §13.4; the picture of reads all the way down, R1621, in "Two cycles, one stage" below. **Checked** (exact; Cassini
+measured).
+
 **The paper is about the read.** The write is not its subject. A write is taken up only where a point about the read
 needs one, and it is then simplified as far as that point allows: a thing with a place and one amount, at one moment,
 with whatever else it has in the world left out. Each such passage names what it left out. **Reading.**
