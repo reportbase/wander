@@ -38,3 +38,19 @@ T(p) = ∫ P(u) u dΩ. Because a volume element seen from p is r² dr dΩ, T(p) 
 ## Runs
 
 (Results below this line.)
+
+### Run 1 (10 December 2026)
+
+`runs/geq/geq.py` → `runs/geq/geq.txt` (sympy 1.14, mpmath at 30–40 digits, numpy for G4 with seed 20261211; about 50 s).
+**Not killed:** G1–G4 hold; G5 stated.
+
+- **G1 holds.** The ball: ∫ chord(u) u dΩ = 4πa³/(3D²), exactly. The Gaussian: read-sum and Newton's field agree to
+  4.6 × 10⁻⁴¹ at z = 0.5 (inside the bulk of the mass) and to 0 at the working precision at z = 1.5.
+- **G2 holds.** A cube face seen from the centre takes 2π/3 (sympy left the last integral unclosed; equal to 2π/3 at 50
+  digits), six faces 4π; the sphere 4π; the unit cube with the mass off centre 4π to 28 digits, with it outside 4 × 10⁻³¹.
+- **G3 holds.** ∇ · T = −4π e^(−r²) = −4πρ, exactly: Poisson's equation, its 4π the total over every facing.
+- **G4 holds.** In the toy the flux through a sphere of 100 composites was −52.640 ± 0.077 against −4πM = −52.638 (ratio
+  1.0000, z −0.02); with the ball outside, −0.015 ± 0.044 (z −0.33). The plan's "−4πM = −16.755" was my arithmetic slip
+  (4π · 4π/3 = 52.638; 16.755 is 4π · 4/3): the formula, which the script used, is the prediction; the slip is recorded
+  here, the plan above the line unchanged.
+- **G5 stated.** The read-sum is linear; what it does not give is listed in the prediction.

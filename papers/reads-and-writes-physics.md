@@ -1250,6 +1250,19 @@ matter at 2 reads as a plane at 2 over matter at 1, and no reader can count the 
 inverse problem in this form). Every layer passes on directions; the amount enters once, where the last fingers meet
 the matter (R1197).
 
+*Newton's equations from faced reads summed.* Let the smallest things read (R1621) and let a pull be their reads summed:
+each reads along a direction the mass the ray meets, ∫ρ dr, and its faces summed over facings weigh every direction
+alike, so the sum is ∫ (∫ρ dr) u dΩ. A volume element seen from a point is r² dr dΩ, so this is ∫ ρ (x − p)/|x − p|³ dV,
+Newton's field: the r² of the volume cancels the 1/r² of the pull, and no inverse square is put in (a ball: (4π/3)a³/D²
+exactly; a Gaussian: to 10⁻⁴⁰, inside the mass as well). Its flux through any closed surface is 4π times the mass inside
+and 0 for mass outside (a sphere, a cube with the mass at and off its centre), and its divergence is −4πρ, Poisson's
+equation; the 4π is the total over every facing, the whole sphere declared, and no single read holds it. The toy world of
+faced reads (TOY) gives the same flux through a sphere of sampled composites, −52.640 ± 0.077 against −4πM = −52.638.
+What the sum cannot give, because it is linear: the equality of inertial and gravitational mass (a premise), Einstein's
+nonlinear equations (gravity's own energy gravitating), light bent twice the Newtonian angle, the perihelion advance; and
+reads of arriving paint point at retarded places, where a moving mass's pull points at its present place (MVM). Newtonian
+gravity, all of it; general relativity, none of it. [exact: GEQ; simulation: TOY; the reading R1621's]
+
 #### 6.4.3 One curve, the joins with no π, and the fine read
 
 *One curve: width, total, height* (R1300). Gravity's Cauchy on a plane above a mass has three readings. The width is
@@ -2268,6 +2281,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | A boost | the slope β, the Doppler σ or the light-cone share, rational; boosts multiply σ; no total, so no π | the rapidity added, a logarithm a boost | N | HYP |
 | A drone's attitude, from the gyro | the Cayley step or MRPs: no root or trigonometric call a step, the shadow switch the exchange; agrees with the exponential 10³–10⁴ times below the gyro's error | the quaternion exponential: four calls a step (two roots, a sine, a cosine) | N | DRN |
 | Particles filling the polar direction | the detector's chord h = (1 − cos θ)/2 and η = −ln t, the log of the half-slope; the plateau is the boost's weight 1/(2hv), read in η without conversion; a p–Pb frame is the Doppler factor 104/41 | the polar angle θ and the rapidity, a logarithm; the frame shift 0.465 | N | RAP |
+| Gravity's equations from reads summed | faced reads summed give Newton's field, Gauss and Poisson exactly; no inverse square put in; π only in the 4π, the total over every facing | Newton by the inverse square, Gauss, Poisson; and general relativity, nonlinear, which a sum of reads cannot give | Q, limit | GEQ |
 | A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
 | A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
 | A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | N | VSK |

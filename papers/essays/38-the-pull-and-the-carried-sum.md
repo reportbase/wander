@@ -199,6 +199,13 @@ the shell theorem, though each one alone feels the shell along its face. The pri
 addresses, so the sum's noise grows with distance; I predicted it would grow as the distance itself and it grew more
 slowly (as its 0.8 power over the range run), a killed prediction.
 
+**Newton's equations, and where it stops.** Summing faced reads gives Newton's law exactly, because a sliver of volume
+seen from a point grows as the square of its distance while its pull falls as the same square: the two cancel, and the
+inverse square needs no putting in. From the same sum come Gauss's law (the flux through any closed surface is 4π times
+the mass inside) and Poisson's equation, and the 4π is the total over every facing, the one place π enters (GEQ). What
+does not come out is general relativity: a sum of reads adds, and Einstein's gravity does not, since its own energy
+gravitates. Newtonian gravity, all of it; general relativity, none of it.
+
 **What the check found.** The second step has been run in exact arithmetic (RAD, `plans/rad-plan.md`, predictions
 committed first; nothing killed). Lambert's cosine summed over every facing is π in every direction, to thirty digits off
 the axis. A disc summed that way takes (1 − cos α)/2 of the sky, the faceless take: its falloff kept (the inverse

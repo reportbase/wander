@@ -571,6 +571,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   TOY (10 Dec 2026, Tom: "Yes", to a toy of reads all the way down): `plans/toy-plan.md`, `runs/toy/` (`toy.py` →
   `toy.txt`, about 60 s). A simulation: smallest faced things reading a ball and a shell, summed. T1–T3 hold (Newton's pull,
   the shell theorem, the faces' residue); T4 killed (the cost grows as D^0.80, not D). Essay 38 §7.
+  GEQ (10 Dec 2026, Tom: "Yes, run it", to gravity's equations from reads summed): `plans/geq-plan.md`, `runs/geq/`
+  (`geq.py` → `geq.txt`, about 50 s). Newton's field, Gauss and Poisson from faced reads summed, exact; the toy's flux;
+  G1–G4 hold, G5 (no general relativity) stated. Physics paper §6.4.2 and §13.2; essay 38 §7.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is

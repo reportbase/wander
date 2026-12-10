@@ -1,0 +1,13 @@
+G1a ball: integral of chord(u) u dOmega = 4*pi*a**3/(3*D**2) | = (4pi/3) a^3/D^2: True
+G1b Gaussian at z = 0.5: read-sum -1.80655689306706550897688291028, Newton -1.80655689306706550897688291028, |diff| 4.59e-41
+G1b Gaussian at z = 1.5: read-sum -1.94943379834170177368875997241, Newton -1.94943379834170177368875997241, |diff| 0.0
+G1 holds: True
+G2 cube face from its centre: flux = 2*Integral(1/((Y**2 + 1)*sqrt(Y**2 + 2)), (Y, -1, 1)) = 2.0943951023931954923 | = 2pi/3: True | six faces: 12.566370614359172954
+G2 sphere about the mass: flux = total solid angle = 4*pi
+G2 unit cube, mass off centre inside: 12.56637061435917295385057353 (4pi = 12.56637061435917295385057353); outside: 3.94e-31
+G2 holds: True
+G3 div T = -4*pi*exp(-r**2) | = -4 pi rho: True
+G4 toy, ball inside: flux -52.6398 +/- 0.0771, target -52.6379, ratio 1.0000, z -0.02; ok True
+G4 toy, ball outside: flux -0.0147 +/- 0.0441, target 0.0000, z -0.33; ok True
+G4 holds: True
+KG killed: False
