@@ -417,11 +417,12 @@ world by it, and a composite's state is written only where it moves or registers
 arithmetic; that physical pulls aggregate this way is the hypothesis below.
 
 *Searched for, 10 December* (Tom: "Yes, run the literature search"; four web searches). **Found stated:** that mass, a
-monopole, adds coherently over a body's parts while spin, a dipole, averages to zero in an unpolarized one (the
-spin–mass literature reviewed by Mashhoon, arXiv gr-qc/0003022; the Earth's net electron spin computed zero, arXiv
+monopole, adds coherently over a body's parts while spin, a dipole, averages to zero in an unpolarized one (Wen, Xiao and Yan 2026, *Symmetry* 18, 1010, §1: "the masses of
+its constituent particles generally add coherently because mass is a monopole quantity. By contrast, spin, being dipolar,
+usually averages to zero because the body is typically unpolarized"; the Earth's net electron spin computed zero, arXiv
 2411.08050); that the constituents' anomalous gravitomagnetic moments of a composite sum to zero, consistent with the
 equivalence principle (Teryaev, arXiv hep-ph/9904376; Brodsky, Hwang, Ma and Schmidt, arXiv hep-th/0003082); couplings of
-the pull to a spin's orientation proposed (Leitner and Okubo 1964, *Physical Review* 136, B1542, and those after) and
+the pull to a spin's orientation proposed (Leitner and Okubo 1964, *Physical Review* 136, B1542, and those after; reviewed by Mashhoon, arXiv gr-qc/0003022) and
 bounded (FRS); exact cancellation of a weight over directions by spherical designs (Delsarte, Goethals and Seidel 1977).
 **Not found stated:** the pull's lack of an orientation as the exact sum of faced smallest parts' orientations, its
 monopole the remainder of that cancellation rather than a quantity with no orientation from the start; and the face taken
