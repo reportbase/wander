@@ -166,6 +166,26 @@ disagreements. They come from the questions being different.
 the SHV's prediction was written first and the DHV literature was searched and found not to state it. None has been
 found.
 
+**The DHV's flaws.** No number the DHV gives for a question the read also answers has come out wrong. Its flaws are in
+its default tools: what they cost, what they declare, and where they answer worse (R1625).
+- *Its middle misses.* The mean is its default middle. On the sphere the mean polar angle has slope 1.557, 10% off the
+  even split at √3 (SHS). Where most of a size lies far out the mean never settles (R1609). On Gaia's parallaxes of two
+  clusters the mean of the reciprocal never settles, and a per-star distance needs a prior that sets the answer where
+  the parallax is weak (PLX).
+- *It is less accurate in floats.* Turns by angles came out 2 to 4 times less accurate than tangent addition, which is
+  exact on integer turns (SHX, SHS).
+- *It calls transcendentals a read does not:* 13 a pool shot (PSV), 3 a flock's particle-step (VSK), four a drone's
+  attitude step, each giving the same answer to rounding.
+- *It pays π at every point.* The angle makes every point transcendental to flatten the weight (R1619); a share needs the
+  whole declared; a boost adds a logarithm where slopes multiply rationally (HYP).
+- *It declares without naming.* Trigonometry rests on V = H (R1577); gravity's Green's function holds the whole sphere
+  from no standpoint, with 4π built in, where each face reads its own hemisphere (SHF).
+- *It merges stage and play.* General relativity makes the geometry the gravitational field, and spin-½'s half angle is
+  given as the particle's rather than the stage's layout (R1626). The numbers agree; this one is a reading.
+
+The structural flaws cost steps and declarations, not correctness. VSK's fitted exponents failed on both roads and are
+not counted against either. The full list, with the seams, is the physics paper's §13.4.
+
 This is the finding the physics paper now carries (R1612). The reproductions are the baseline. What they show beyond
 the baseline is the structure: what a standpoint has with no declaration at all, and where a number rests on a
 declaration (V, π, a prior, a record) that can be named.
