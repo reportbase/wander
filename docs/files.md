@@ -568,6 +568,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1621 and SML (10 Dec 2026, Tom: "Yes, record it, and run it"): the take's facelessness is composition; the smallest thing
   is faced. `plans/sml-plan.md`, `runs/sml/` (`sml.py` → `sml.txt`, about 4 s; the first output, a sympy simplification,
   kept as `sml_first.txt`). P1–P6 hold on spin-½. *Reads and Writes* "Two cycles, one stage", essay 38 §7, physics §8.1.
+  TOY (10 Dec 2026, Tom: "Yes", to a toy of reads all the way down): `plans/toy-plan.md`, `runs/toy/` (`toy.py` →
+  `toy.txt`, about 60 s). A simulation: smallest faced things reading a ball and a shell, summed. T1–T3 hold (Newton's pull,
+  the shell theorem, the faces' residue); T4 killed (the cost grows as D^0.80, not D). Essay 38 §7.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is

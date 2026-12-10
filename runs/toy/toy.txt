@@ -1,0 +1,26 @@
+== T1: Newton from directions alone (balanced spin pairs, N = 20000, K = 2000)
+D =   10: |take| = 4.22181e+02, predicted 1/2 N M/D^2 = 4.18879e+02, ratio 1.00788, z = +1.48; angle off 6.30e-06 rad; relative s.e. 0.0053; ok True
+D =   20: |take| = 1.02314e+02, predicted 1/2 N M/D^2 = 1.04720e+02, ratio 0.97702, z = -2.99; angle off 1.50e-04 rad; relative s.e. 0.0079; ok True
+D =   40: |take| = 2.61177e+01, predicted 1/2 N M/D^2 = 2.61799e+01, ratio 0.99762, z = -0.17; angle off 3.49e-04 rad; relative s.e. 0.0140; ok True
+D =   70: |take| = 8.74776e+00, predicted 1/2 N M/D^2 = 8.54855e+00, ratio 1.02330, z = +0.97; angle off 1.46e-04 rad; relative s.e. 0.0236; ok True
+D =  100: |take| = 4.42241e+00, predicted 1/2 N M/D^2 = 4.18879e+00, ratio 1.05577, z = +1.61; angle off 2.31e-04 rad; relative s.e. 0.0329; ok True
+log-log slope -1.9785 (predicted -2 +/- 0.03) | T1 holds: True
+
+== T2: the shell theorem from faced reads
+centre at 0.0: take [3.87 6.89 2.94], s.e. [170.99 172.17 171.88], z [0.02 0.04 0.02]; ok True
+centre at 0.3: take [ -0.13   3.06 -18.16], s.e. [178.4  177.42 175.74], z [-0.    0.02 -0.1 ]; ok True
+centre at 0.6: take [12.23 12.55 11.66], s.e. [204.62 206.41 185.66], z [0.06 0.06 0.06]; ok True
+one smallest thing at the centre, spin face (K = 2000000): read [ 0.6329 -1.0551  1.696 ], predicted (2pi/3) n = [ 0.6347 -1.0578  1.6925], z [-0.79  1.13  1.55]; ok True
+one smallest thing at the centre, lambert face (K = 2000000): read [ 0.6357 -1.0585  1.6922], predicted (2pi/3) n = [ 0.6347 -1.0578  1.6925], z [ 1.64 -0.58 -0.69]; ok True
+T2 holds: True
+
+== T3: the faces' residue (spread of |take| over 2000 source directions)
+spin, random facings: spreads 0.6251, 0.2113, 0.0629, 0.0180; exponent -0.5149; ok True
+lambert, random facings: spreads 1.5661, 0.4908, 0.1535, 0.0471; exponent -0.5071; ok True
+spin, balanced pairs: largest spread 7.1e-16; ok True
+lambert, balanced pairs: spreads 1.0007, 0.3277, 0.1019, 0.0335; exponent -0.4932; ok True
+T3 holds: True
+
+== T4: the cost of the cull
+relative s.e. 0.0053, 0.0079, 0.0140, 0.0236, 0.0329 at D = [10, 20, 40, 70, 100]; log-log slope 0.8045 (predicted 1.0 +/- 0.1) | T4 holds: False
+KT killed: True
