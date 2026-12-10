@@ -41,3 +41,20 @@ off at its hemisphere (Lambert's) only on the whole sphere. All reproductions; t
 ## Runs
 
 (Results below this line.)
+
+### Run 1 (10 December 2026)
+
+`runs/sml/sml.py` → `runs/sml/sml.txt` (sympy 1.14 exact; numpy for P5's golden-ratio sets and P6's 8,000 trials, seed 2026;
+about 4 s). **Not killed:** P1–P6 hold. The first run printed P2 False and the kill because sympy left sin θ/(1 + cos θ) −
+tan(θ/2) unreduced (zero after a tan rewrite, and zero in the t chart); kept as `runs/sml/sml_first.txt`, the check
+corrected, the prediction unchanged.
+
+- **P1 holds.** The probability along u is (1 + n · u)/2 = cos²(θ/2), for a general facing; in t = tan(θ/2) it is 1/(1 + t²).
+- **P2 holds.** The stereographic radius about the facing is tan(θ/2) = t; the spinor is (1, t)/√(1 + t²).
+- **P3 holds.** Averaged over every facing, |n⟩⟨n| = I/2: ½ in every direction.
+- **P4 holds.** Per dr dφ the summed weight is 4r/(1 + r²)³, rational; its radial total is 1 exactly; π enters only as the
+  turn, 2π, and the declared 4π (½).
+- **P5 holds.** Two opposite facings and the octahedron's six give I/2 exactly; the icosahedron's 12 and the dodecahedron's
+  20 to 10⁻¹⁶. A balanced count cancels the spin's face exactly, where RAD's Lambert face needed the whole sphere.
+- **P6 holds.** Mean polarization × √N: 0.9181, 0.9169, 0.9107, 0.9204 at N = 10, 100, 1,000, 10,000 against √(8/(3π)) =
+  0.9213 (within 1.2%); fitted exponent −0.5000.

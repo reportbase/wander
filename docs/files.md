@@ -565,6 +565,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   RAD (10 Dec 2026, Tom: "Run the exact check of step 2"): `plans/rad-plan.md`, `runs/rad/` (`rad.py` → `rad.txt`, about
   10 s; the first output, a wrap fault in the check, kept as `rad_first.txt`). Essay 38 §7's step 2 exact: S1–S6 hold; a
   counted set of facings keeps a spread (√3, 1.176, 1.095 for 6, 12, 20). Essay 38 §7's last paragraph now reports it.
+  R1621 and SML (10 Dec 2026, Tom: "Yes, record it, and run it"): the take's facelessness is composition; the smallest thing
+  is faced. `plans/sml-plan.md`, `runs/sml/` (`sml.py` → `sml.txt`, about 4 s; the first output, a sympy simplification,
+  kept as `sml_first.txt`). P1–P6 hold on spin-½. *Reads and Writes* "Two cycles, one stage", essay 38 §7, physics §8.1.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is

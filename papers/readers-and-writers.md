@@ -362,6 +362,14 @@ hemispheres, is a sum and moves under scaling. So the hypothesis is two claims, 
 What joins them is the stage and the pool, nothing more. Both lay what is even over directions from a point (§7,
 "Cauchy, then the inverse square, then gravity"). Both act on the one pool of writes: a take's writes are what a read
 meets, and a read's writes are among what a take sums. The evidence below is sorted by which cycle it bears on.
+
+*Where a take's lack of face comes from* (R1621; Tom: "Each discrete thing concists of discrete things.  That's were the no facing comes from..   but let's say when you get down to the    smallest discrete thing, it has a facing and is an shv and uses cautchy to focus the take."). Each discrete thing consists of discrete things. A
+composite's take is its parts' faced reads summed, and summed over every facing the faces cancel: Lambert's cosine over
+every facing is π in every direction (RAD), so what is left has no face, holds both hemispheres and carries an amount.
+The take is the composite's. The smallest discrete thing has a facing and is an SHV: its take is laid on the stage
+through that face. The one smallest faced thing physics knows exactly, spin-½, has the weight 1/(1 + t²) along a
+direction at half-slope t from its facing, and its facings summed are the faceless unpolarized state (SML). For
+composites the two cycles stay apart as above; at the smallest scale the take is a read.
 **This is a hypothesis, the paper's central one, not a result and not a claim that anything is or is not real (R900).**
 
 **What already stands behind it.**

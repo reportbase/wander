@@ -1,0 +1,11 @@
+P1 prob = (1 + cos th)/2 = cos^2(th/2): True | in t = tan(th/2): 1/(t**2 + 1) True | general facing (1 + n.u)/2: True | holds: True
+P2 stereographic r = tan(th/2): True | spinor = (1, t)/sqrt(1+t^2): True | holds: True
+P3 average over facings = [[1/2, 0], [0, 1/2]] | = I/2: True
+P4 integrand = 4*r/(r**2 + 1)**3 | radial total = 1 | times 2pi = 2*pi | over the declared 4pi = 1/2 | holds: True
+P5 two opposite, octahedron 6: exactly I/2: True | icosahedron 12: max dev 1.1e-16; dodecahedron 20: 8.8e-18 | holds: True
+P6 N = 10: mean polarization 0.29031, times sqrt N 0.9181 (predicted 0.9213, off -0.35%)
+P6 N = 100: mean polarization 0.09169, times sqrt N 0.9169 (predicted 0.9213, off -0.48%)
+P6 N = 1000: mean polarization 0.02880, times sqrt N 0.9107 (predicted 0.9213, off -1.15%)
+P6 N = 10000: mean polarization 0.00920, times sqrt N 0.9204 (predicted 0.9213, off -0.10%)
+P6 fitted exponent -0.5000 | holds: True
+KS killed: False

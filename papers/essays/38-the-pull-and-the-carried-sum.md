@@ -182,6 +182,14 @@ geometry. At the smallest scale physics already says what arrives there is met o
 through evenly filled space (R1576). So reads all the way down does not make gravity cheap to sum; every part still
 counts.
 
+**Where the facelessness comes from.** Tom turned the descent the other way up: "Each discrete thing concists of
+discrete things.  That's were the no facing comes from.." A composite sums its parts' faces until they cancel, so the take
+is the composite's. At the bottom the smallest thing has a face and reads, its take laid on the stage through that face
+(R1621). The one smallest faced thing known exactly, spin-½, does this: its weight along a direction at half-slope t from
+its facing is 1/(1 + t²), and its facings summed are the unpolarized state, faceless (SML). Its face reaches the whole
+sphere through the half-angle, so even two opposite facings cancel it exactly, where a face cut off at its hemisphere
+needs every facing.
+
 **What the check found.** The second step has been run in exact arithmetic (RAD, `plans/rad-plan.md`, predictions
 committed first; nothing killed). Lambert's cosine summed over every facing is π in every direction, to thirty digits off
 the axis. A disc summed that way takes (1 − cos α)/2 of the sky, the faceless take: its falloff kept (the inverse
