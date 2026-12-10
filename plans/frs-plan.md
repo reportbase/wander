@@ -61,3 +61,33 @@ numbers are the papers' published limits.
 ## Runs
 
 (Results below this line.)
+
+**Run 1** (10 Dec 2026; Tom: "Orientation, go ahead with all of it"; `runs/frs/frs.py` → `frs.txt`, plain arithmetic on
+published values, under a second). **Killed: R1 holds, R2 killed.** The plan named no confidence level; the run uses 2σ
+(|mean| + 2σ) throughout and reports 1σ where it changes a verdict.
+
+Sources read (after the plan was committed):
+- Heckel et al. 2008, arXiv:0808.2673 (the *Physical Review D* 78, 092006 paper), read on ar5iv: Sec. VII.C, "We find
+  that βsun=(−0.62±1.30)×10−22 eV", with V_N = −5.04 × 10⁻³ eV "the Newtonian potential energy of a laboratory electron
+  in the field of the sun" and η̃ ≡ ([m_g]_t − [m_g]_a)/(½([m_g]_t + [m_g]_a)) = 2β_sun/V_N; Eq. (53), toward the galactic
+  centre, η̃ = (+0.2 ± 1.1) × 10⁻²¹; abstract, "≈10²³ polarized electrons".
+- Venema et al. 1992, *Physical Review Letters* 68, 135, abstract (OSTI 5084860): "the spin-dependent component of
+  gravitational energy is less than 2.2×10⁻²¹ eV".
+- Touboul et al. 2022, *Physical Review Letters* 129, 121102 (arXiv:2209.15487): η(Ti, Pt) = [−1.5 ± 2.3 (stat)
+  ± 1.5 (syst)] × 10⁻¹⁵. The test masses' dimensions as published (SUEP inner PtRh10: radii 30.801 and 39.390 mm, length
+  43.330 mm; outer TA6V: 60.802, 69.401, 79.831 mm), masses from those with nominal densities (19.99, 4.43 g/cm³).
+- Schlamminger et al. 2008, *Physical Review Letters* 100, 041101 (arXiv:0712.0607): η(Be, Ti) = (0.3 ± 1.8) × 10⁻¹³; four
+  Be and four Ti bodies of 4.84 g (the ar5iv text garbled the figure; worth a check against the PDF).
+
+Results:
+- **R1 holds.** The paper's own V_N, 5.04 × 10⁻³ eV, is the plan's number. Model A puts β_sun at that size (η̃ = 2); the
+  measured |β_sun| < 3.2 × 10⁻²² eV excludes it by 19.2 orders. A nuclear spin toward the Earth: Model A 0.65 eV, the
+  limit 2.2 × 10⁻²¹ eV, 20.5 orders. The galactic centre: η̃ < 2.4 × 10⁻²¹ against Model A's 2, 20.9 orders. The spin face
+  of electrons and nucleons does not carry the pull.
+- **R2 killed.** MICROSCOPE's masses are 1641 g (PtRh) and 1244 g (TA6V), not the plan's 0.3–0.4 kg, which weakens the
+  bound: ε < 0.144 at 2σ (0.088 at 1σ). The Eöt-Wash bodies are small: ε < 0.94 at 2σ (0.51 at 1σ). Neither is below 0.1
+  at 2σ; the Eöt-Wash one is not at 1σ either. The prediction stays killed. What the run does show: a residue of order one
+  per smallest thing (ε ≈ 1) is excluded by MICROSCOPE, about sevenfold at 2σ; ε of a tenth is not reached. Model B's
+  projection onto the source direction is taken as 1 (a random body-fixed direction would lower the effective residue by
+  about √3), so the bounds are rough to that factor.
+- **R3 stands.** Exact cancellation, with the pull not carried by the spin face, is what is left.

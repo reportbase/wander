@@ -200,6 +200,14 @@ and it would notice if the sum did not quite come out even (R1623). Tom then gav
 orientation ("Orientation, go ahead with all of it"), keeping "facing" for the quarter turn the earlier papers use it
 for (R1624); what cancels is the parts' orientations.
 
+**Whether the faces are the spins.** The obvious candidate for a smallest faced thing is a spinning particle, and that
+candidate can be tested: if the pull went through a spin's face, an electron spinning toward the Sun would weigh twice
+its share and one spinning away nothing. A torsion pendulum holding about 10²³ lined-up electrons has looked for any
+difference at all, and found none to about one part in 10²¹; mercury's nuclear spins say the same of the Earth's pull
+(FRS). So if the smallest things are faced, their face in a pull is not the spin. I also guessed how small a leftover per
+thing the equivalence-principle satellite MICROSCOPE would allow, and guessed too small: its bound is about a seventh of
+one per thing, not a tenth.
+
 **A toy world.** Tom asked for a toy to show the idea could work (TOY, `plans/toy-plan.md`; a simulation, so it shows the
 idea hangs together, not that nature is built this way). In it only the smallest things read: each has a face and reads
 through it at a few thousand addresses, drawn where its face looks, and all it sees is how far a ray runs through a

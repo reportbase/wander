@@ -597,6 +597,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   ways): orientation for the direction faced, a facing still the quarter turn; *Reads and Writes* "The aggregation law"
   added, the spin weight called Born's probability for its measurement, a sum not a write. R1621's and R1623's wording
   corrected in *Reads and Writes*, essay 38 §7, physics §6.4.2 and §8.1, CLAUDE.md.
+  FRS (10 Dec 2026, Tom: "Yes, write the residue test plan", then "go ahead with all of it"): `plans/frs-plan.md`,
+  `runs/frs/` (`frs.py` → `frs.txt`, published limits, no data files). R1 holds (the spin face carrying a pull excluded by
+  19–21 orders), R2 killed (ε < 0.144 from MICROSCOPE, < 0.94 from Eöt-Wash, against < 0.1). Physics §6.4.2, §13.2;
+  *Reads and Writes*; essay 38 §7.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is
