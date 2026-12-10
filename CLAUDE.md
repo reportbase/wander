@@ -122,6 +122,7 @@ Where two conflict, the later ruling stands. Grouped by topic on 8 Dec 2026 (Tom
 merged with every point and tag kept (R1424); a new rule goes at the top of its group.
 
 ### The sweep, the read and Ω
+- The universe paints continuously; each new thumb creates a new read–write cycle: the read is a discrete act (one thumb, no duration), its map continuous; time is counted in cycles, between acts, where the writes are; how a reader holds its pivots (a link carried, a step taken) is its adaptation, not the geometry's or the universe's. (R1620, refining R1587)
 - h, v and 1 are the foundation of both vantages, which arrange the pieces differently: one weight on the relation space, its derivative (the heat) rational in every chart but the angle's and the read's, the chain rule the change of chart, its integral π/2 the same in all, declared; the angle flattens the weight by making every point transcendental (π paid at every point, the DHV), the rational charts pay π once, at a declared total (the SHV). *Reads and Writes* leads with this. (R1619)
 - An irregular shape is not drawn by medians: the median is the stage's, at every pivot's corner whatever the figure; the shape is the chain of moves between pivots (writes), held whole only by the DHV, where a mean of it can be had. (R1610)
 - A far-field majority never outruns the read: the median stays at the corner whatever V (the exchange), the read holds the far field at once in ratios, and heavy tails make the carried mean fail, not the median; never call the read local. (R1609)
