@@ -386,6 +386,16 @@ length (the half-slope weight), Madhava–Leibniz the heat over the near field, 
 landing in integers on the corner (1/5 four times less 1/239 is 28561/28561). The pieces are classical and trivial, and the
 package is obscure; *Reads and Writes* now leads with it ("The foundation: h, v and 1").
 
+**Boosts: the same package with no total** (HYP) [exact]. Velocity addition, (a + b)/(1 + ab), is tangent addition with the
+sign beside the 1 flipped. Its weight, dβ/(1 − β²), is unmoved by every boost and rational; boosts multiply the Doppler
+chart σ = (1 + β)/(1 − β) (Bondi's k²), with weight dσ/(2σ); on the chord h = (1 − β)/2, the light-cone share, the weight is
+1/(2hv); the hyperbola γ² − (γβ)² = 1 is rational by half-slope, its length element the weight; rational velocities compose
+exactly (½ ⊕ ½ = 4/5, σ 3 · 3 = 9). The flat chart is the rapidity, artanh β = ½ ln σ, a logarithm where the turn's is an
+arctangent. The total differs: the light cone is never reached, the weight has no finite total, and no π appears. π is the
+turn's total, set by the closing sign; the boost's space stays open. On one chord, h² + v² (the turn's denominator) and 2hv
+(the boost's) are the two parts of (h + v)² = 1, both weights 2 at the corner. Every piece is classical (Varićak 1910, Robb
+1911, Bondi 1964, Dirac 1949); the side-by-side is not found stated.
+
 **Two rotations** (*Reads and Writes*, R1595). A turn is not the same motion for the two vantages. For the DHV a
 rotation adds an angle, θ ↦ θ + a, a shift of the even measure, and it needs V = H declared. For the SHV a turn is
 tangent addition on slopes, a real Möbius map, and it leaves the even turn's map unmoved: z = i goes to
@@ -2201,6 +2211,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | A turn | tangent addition on a held pair or quaternion; exact on integer turns | an angle added; a transcendental call a turn | N | SHX, SHS |
 | A direction held as two shares | the chord h + v = 1, h = 1/(1 + s): no root, no V; the turn's weight on it dh/(h² + v²), rational, median at the corner | the arc h² + v² = 1, a square root a direction, V = H declared; the weight the even angle | N | FRM, R1617 |
 | Where π is paid | once, at a declared total: every coordinate (s, h, t) and the weight rational | at every point: the angle θ = arctan s, the weight flat | N | FRM part D, R1619 |
+| A boost | the slope β, the Doppler σ or the light-cone share, rational; boosts multiply σ; no total, so no π | the rapidity added, a logarithm a boost | N | HYP |
 | A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
 | A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
 | A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | N | VSK |
@@ -2370,6 +2381,8 @@ Darwin, C. G. (1920). The dynamical motions of charged particles. *Philosophical
 
 Dehlinger, D. and Mitchell, M. W. (2002). Entangled photons, nonlocality, and Bell inequalities in the undergraduate
 laboratory. *American Journal of Physics* 70, 903–910. arXiv:quant-ph/0205171.
+
+Dirac, P. A. M. (1949). Forms of relativistic dynamics. *Reviews of Modern Physics* 21, 392–399.
 
 Drescher, M. et al. (2002). Time-resolved atomic inner-shell spectroscopy. *Nature* 419, 803–807.
 
@@ -2554,6 +2567,8 @@ Hamiltonian systems. *The Astronomical Journal* 118, 2532–2541.
 
 Regge, T. (1961). General relativity without coordinates. *Il Nuovo Cimento* 19, 558–571.
 
+Robb, A. A. (1911). *Optical Geometry of Motion: A New View of the Theory of Relativity*. Cambridge: W. Heffer.
+
 Rodrigues, O. (1840). Des lois géométriques qui régissent les déplacements d'un système solide dans l'espace. *Journal de
 Mathématiques Pures et Appliquées* 5, 380–440.
 
@@ -2586,6 +2601,8 @@ Review Letters* 57, 937–940.
 Tully, R. B. et al. (2023). Cosmicflows-4. *Astrophysical Journal* 944, 94.
 
 Turyshev, S. G. and Toth, V. T. (2010). The puzzle of the flyby anomaly. *Space Science Reviews* 148, 169–174.
+
+Varićak, V. (1910). Anwendung der Lobatschefskijschen Geometrie in der Relativtheorie. *Physikalische Zeitschrift* 11, 93–96.
 
 Vasiliev, E. and Baumgardt, H. (2021). Gaia EDR3 view on galactic globular clusters. *Monthly Notices of the Royal
 Astronomical Society* 505, 5978–6002.

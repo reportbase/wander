@@ -542,6 +542,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the weight, Machin in integers (28561/28561). Not killed. *Reads and Writes* opens with "The foundation: h, v and 1" (R1619,
   Tom: "The paper should endeavor to show how v and h are the foundation of both the shv and the dhv.  They just arrange
   the pieces differently."); essay 41 (`papers/essays/41-h-v-and-1.md`, card `e41`, the smoke test's count 41, not run).
+  HYP (10 Dec 2026, Tom: "Yes", to the package on the hyperbola): `plans/hyp-plan.md`, `runs/hyp/` (`hyp.py` → `hyp.txt`;
+  the first output, a sympy domain fault, kept as `hyp_first.txt`). Boosts carry the package whole, weight dβ/(1 − β²),
+  Doppler σ multiplying, chord weight 1/(2hv), rapidity the flat chart; no finite total, so no π. Not killed.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is

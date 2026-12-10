@@ -51,3 +51,34 @@ space has no far end to sum to. The sign beside the 1 decides whether there is a
 ## Runs
 
 (Results below this line.)
+
+### Run 1 (10 December 2026)
+
+`runs/hyp/hyp.py` → `runs/hyp/hyp.txt` (sympy 1.14, exact; fractions for B7). **Not killed:** B1–B7 all hold.
+
+- B1: a small boost moves β by (1 − β²)ε, a small turn moves s by (1 + s²)ε; dβ/(1 − β²) is unmoved by every boost.
+- B2: σ(β ⊕ β′) = σ(β)σ(β′); the weight per unit σ is 1/(2σ); the turn's w(s) = (1 + is)/(1 − is) multiplies the same
+  way, and σ(is) = w(s).
+- B3: on the chord h = (1 − β)/2 the weight is 1/(2hv), symmetric, 2 at the corner (rest), unbounded at both ends.
+- B4: (h² + v²) + 2hv = 1; the turn's and the boost's weights are both 2 at the corner, the turn's a maximum (second
+  derivative −16) and the boost's a minimum (+16).
+- B5: the turn's total is π/2; the boost's from rest is artanh β = ½ ln σ, the rapidity, unbounded as β → 1.
+- B6: γ = (1 + t²)/(1 − t²), γβ = 2t/(1 − t²) lie on γ² − (γβ)² = 1; the weight is 2dt/(1 − t²); dγ² − d(γβ)² is
+  −(2dt/(1 − t²))², the timelike length element squared.
+- B7: ½ ⊕ ½ = 4/5 (σ 9), three halves 13/14 (σ 27), ⅓ ⊕ ⅕ = ½ (σ 3); β ⊕ (−β) = 0 for 80 rationals; σ multiplies on
+  825 rational pairs.
+
+One fault in the checks, not the predictions, kept on the record: the first run printed B3 False and "KB killed: True"
+(`hyp_first.txt`), because sympy was told only h > 0 and kept |h − 1| where 1 − h was meant; the same run printed the
+boost's partial total with a branch term iπ/2 that cancels, from integrating with β only positive. The checks were
+changed to work on 0 < h < 1 and −1 < β < 1; the predictions and the arithmetic are unchanged.
+
+**What this shows, plainly (R1203).** The package carries over to boosts whole: one weight, unmoved by the group;
+rational in the slope, the Doppler chart, the chord and the half-slope; carried by the chain rule; a flat chart (the
+rapidity) whose coordinate is transcendental, a logarithm where the turn's is an arctangent. The one difference is the
+total. The turn's relation space has a far end and its weight sums to π/2; the boost's has none (the light cone is never
+reached) and its weight has no finite total, so there is nothing to declare and π does not appear. So π is the turn's
+total, not the package's. The sign beside the 1 decides it: with (1 − ab) the relation space closes and has a total;
+with (1 + ab) it is open. On one chord the two weights are the two parts of (h + v)² = 1, h² + v² and 2hv, and they meet
+at the corner at 2. Every piece is classical (rapidity, Bondi's k-calculus, light-cone shares); the side-by-side on one
+chord is not found stated, in the sense of R1619. A reading, with its arithmetic checked.
