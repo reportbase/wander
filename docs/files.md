@@ -545,6 +545,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   HYP (10 Dec 2026, Tom: "Yes", to the package on the hyperbola): `plans/hyp-plan.md`, `runs/hyp/` (`hyp.py` → `hyp.txt`;
   the first output, a sympy domain fault, kept as `hyp_first.txt`). Boosts carry the package whole, weight dβ/(1 − β²),
   Doppler σ multiplying, chord weight 1/(2hv), rapidity the flat chart; no finite total, so no π. Not killed.
+  DRN (10 Dec 2026, Tom: "What about drones?", then "Yes"): `plans/drn-plan.md`, `runs/drn/` (`rz.py` takes `imu.txt` and
+  `groundtruth.txt` out of each UZH-FPV archive by range requests, no images; `sha256.txt`; `drn.py` → `drn.txt`, run as
+  `python3 -I runs/drn/drn.py <data dir>`, about 12 s). Rational attitude charts on sixteen racing flights: P1–P4 hold, P5 and
+  P6 killed (a miscount and a pitch bound). Physics paper §6.7 and a §13.2 row.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is
