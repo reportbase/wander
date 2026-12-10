@@ -578,6 +578,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   TNS (10 Dec 2026, Tom: "Yes, make the correction, and run the tensor test"): `plans/tns-plan.md`, `runs/tns/` (`tns.py` →
   `tns.txt`, sympy, about 1 s). Reads carrying the whole source T_μν, summed, give linearized general relativity: γ = 1,
   light bent 4M/b; scalar paints γ = 0 and −1; Cassini at 0.9σ for the tensor. X1–X4 hold. Physics §6.4.2, §13.2; essay 38 §7.
+  SHF (10 Dec 2026, Tom: "Do they account for the shv?", then "Yes", "Yes"): `plans/shf-plan.md`, `runs/shf/` (`shf.py` →
+  `shf.txt`, about 55 s; `shf_first.txt` the first run's quadrature fault). GEQ and TNS done one hemisphere at a time in
+  slopes: Newton from one hemisphere, couplings 1 + β², 1, 1 − β², π only at declared totals. Y1–Y5 hold. Physics §6.4.2,
+  §13.2; essay 38 §7.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is

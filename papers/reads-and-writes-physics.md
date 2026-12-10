@@ -1276,6 +1276,22 @@ linearized general relativity (Einstein 1916; Misner, Thorne and Wheeler 1973, c
 as its Green's function; what stays out of reach is the nonlinear part (PPN β, the perihelion, strong fields).
 [exact: TNS; measured: Cassini]
 
+*The same field from one hemisphere at a time.* GEQ and TNS sum each point's reads over the whole sphere, the sphere held
+whole. Done the SHV's way instead (SHF), each face reads its own hemisphere in its own slope chart, where the even measure
+is (1 + |s|²)^{−3/2} with no constant (OFS Proposition 5(e)) and its radial total is 1; π enters only when the angle is
+totalled, 2π, declared. A ball read through one hemisphere gives Newton's M/D² (exactly on the pole, to 10⁻¹³ tilted),
+with no π in terms of M; a ball on the boundary is read half by each of two opposite pivots, each giving half the pull
+and opposite sideways parts that cancel, so the whole-sphere sum is two SHVs added. Spin faces whose directions add to
+zero weigh N/2 in every direction exactly; Lambert faces keep RAD's residue. A reader crossing at speed β, its time–space
+slope, couples to the tensor paint as (2M/r)(1 + β²), to mass in g_00 alone as 2M/r, to Nordström's scalar as
+(2M/r)(1 − β²), and is bent by that factor times 2M/(bβ²): at the corner, β = 1, light, 4M/b, 2M/b and 0. A known formula
+(Will 2014); the reading is ours, marked as one: the tensor's factor is the arc's 1 + s², Nordström's the boost's
+1 − s², and light's doubling is 1 + s² at s = 1. Along the ray, in slopes s = z/b, the bend's integrand is
+(1 + s²)^{−3/2}/b, its antiderivative s/√(1 + s²) algebraic and its total 2. π's ledger: none in the field, the metric,
+the coupling or the bend; only at declared totals (a hemisphere's 2π, Gauss's 4π, a ball's mass from its density). Not
+derived: why the paint is a tensor; the coupling takes the reader's direction twice, and no face tried is quadratic.
+[exact: SHF; the reading marked]
+
 #### 6.4.3 One curve, the joins with no π, and the fine read
 
 *One curve: width, total, height* (R1300). Gravity's Cauchy on a plane above a mass has three readings. The width is
@@ -2295,7 +2311,8 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | A drone's attitude, from the gyro | the Cayley step or MRPs: no root or trigonometric call a step, the shadow switch the exchange; agrees with the exponential 10³–10⁴ times below the gyro's error | the quaternion exponential: four calls a step (two roots, a sine, a cosine) | N | DRN |
 | Particles filling the polar direction | the detector's chord h = (1 − cos θ)/2 and η = −ln t, the log of the half-slope; the plateau is the boost's weight 1/(2hv), read in η without conversion; a p–Pb frame is the Doppler factor 104/41 | the polar angle θ and the rapidity, a logarithm; the frame shift 0.465 | N | RAP |
 | Gravity's equations from reads summed | faced reads summed give Newton's field, Gauss and Poisson exactly; no inverse square put in; π only in the 4π, the total over every facing | Newton by the inverse square, Gauss, Poisson; general relativity's nonlinear part (perihelion, strong field), which a linear sum cannot give | Q, limit | GEQ |
-| Light's full bend from a tensor paint | each read carries T_μν; summed, the linearized metric, γ = 1, deflection 4M/b with no π; a scalar paint gives γ = 0 or −1 | linearized general relativity, Green's function 1/|x − x′|; Cassini γ − 1 = (2.1 ± 2.3) × 10⁻⁵ | reproduction | TNS |
+| Light's full bend from a tensor paint | each read carries T_μν; summed, the linearized metric, γ = 1, deflection 4M/b with no π; a scalar paint gives γ = 0 or −1 | linearized general relativity, Green's function 1/\|x − x′\|; Cassini γ − 1 = (2.1 ± 2.3) × 10⁻⁵ | reproduction | TNS |
+| The field from one hemisphere at a time | each face reads its hemisphere in slopes, measure (1 + \|s\|²)^{−3/2}; Newton from one hemisphere; a reader's coupling 1 + β² (tensor), 1 − β² (Nordström); π only at declared totals | the whole-sphere Green's function, 4π; the massive-particle bend (1 + β²)2M/(bβ²) | needs (no whole sphere); reading | SHF |
 | A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
 | A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
 | A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | N | VSK |

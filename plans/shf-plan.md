@@ -64,3 +64,26 @@ of faces. No sum over the whole sphere is taken: a field is a sum over pivots' h
 ## Runs
 
 (Results below this line.)
+
+**Run 1** (10 Dec 2026; `runs/shf/shf.py` → `shf.txt`, sympy exact, scipy quadrature for Y1's off-pole balls and Y2's
+Lambert extremes, about 55 s). Not killed. The first run printed a kill from a fault in the check: Y1's off-pole balls
+were integrated by `dblquad` over a fixed ±60 window in slopes, which missed the tilted ball's small image (it returned 0)
+and under-counted the ball on the equator. Kept as `shf_first.txt`. The check now integrates in polar slopes,
+ρ = q/(1 − q), with the ball's edges found by root-finding; the prediction is unchanged.
+- **Y1 holds.** The Jacobian is (1 + |s|²)^{−3/2} exactly; its radial total is 1, with no π, and 2π comes in only with the
+  angle's total, declared. A uniform ball on the pole read through one hemisphere in slopes gives M/D² exactly (sympy),
+  no π in terms of M. Where the plan said a point mass off the pole, the script used balls, which test more (a point
+  mass is one direction and trivial): a ball tilted off the pole, wholly in one hemisphere, gives Newton to 1.3 × 10⁻¹³;
+  a ball on the equator, half in each, gives the two hemispheres' sum to 8 × 10⁻¹⁷. Each hemisphere alone gives exactly
+  half the pull along the line, M/(2D²), with a sideways part ±0.00715 that the other hemisphere cancels.
+- **Y2 holds.** Spin faces at the tetrahedron's 4, octahedron's 6, icosahedron's 12 and dodecahedron's 20 vertices
+  weigh N/2 in every direction (2, 3, 6, 10), exactly; three faces along +x, +y, +z leave the dipole term, weight
+  3/2 + (u_x + u_y + u_z)/2. Lambert faces leave RAD's residue: spreads 1.732051, 1.175571, 1.095445.
+- **Y3 holds.** Couplings (2M/r)(1 + β²), 2M/r, (2M/r)(1 − β²); bends (1 + β²)2M/(bβ²), 2M/(bβ²), (1 − β²)2M/(bβ²),
+  at β = 1 4M/b, 2M/b, 0. For a null reader h̄_μν k k = h_μν k k.
+- **Y4 holds.** The bend's integrand in slopes is −(1/b)(1 + s²)^{−3/2}; its antiderivative s/√(1 + s²), algebraic; its
+  total 2. The Shapiro antiderivative is asinh s.
+- **Y5 holds.** No π in the field M/r², h_μν, the coupling, the bend, the ray's total, the slope measure, its radial total
+  or the ball's field in M. π at the declared totals only: the hemisphere's flux 2πM, the sphere's 4πM (Gauss), and the
+  ball's mass from its density, (4π/3)a³ρ₀.
+- **Y6 stated.** The tensor is put in by k^μ k^ν; no face tried is quadratic.

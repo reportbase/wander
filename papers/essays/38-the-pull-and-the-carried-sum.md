@@ -211,6 +211,14 @@ thousands (TNS). What a sum of reads still cannot give is the rest of Einstein: 
 its own energy gravitates; the perihelion of Mercury and the strong fields need that. (I first wrote that the sum gave none
 of general relativity; the factor of 2 is the part I had wrong.)
 
+**One hemisphere at a time.** Those sums still took every direction around a point at once, the sphere held whole. Done
+with each face reading only its own half, in its own slopes, the field comes out the same: a ball read through one half
+pulls by Newton's law, and a ball straddling the boundary is read half by each of two opposite faces, their sideways
+parts cancelling. π never appears in the pull, the field or the bend, only where a total over every direction is
+declared. A body crossing the field at speed β feels it in proportion to 1 + β² under Einstein's field and 1 − β² under
+the scalar one; light, at β = 1, is the corner, and Einstein's doubling is 1 + s² with s = 1 (SHF). That last is a
+reading of a known formula, not a new result, and the run leaves open why the paint is a tensor at all.
+
 **What the check found.** The second step has been run in exact arithmetic (RAD, `plans/rad-plan.md`, predictions
 committed first; nothing killed). Lambert's cosine summed over every facing is π in every direction, to thirty digits off
 the axis. A disc summed that way takes (1 − cos α)/2 of the sky, the faceless take: its falloff kept (the inverse
