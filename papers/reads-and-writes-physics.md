@@ -2596,12 +2596,31 @@ lighthouse. Read as their summaries give them.
   of a sample from it is distributed as one observation. The one debate found that is the series' question: whether the
   carried mean is the estimator, with the Cauchy as the case against. The series' R1609 and R1461 are Cauchy's side,
   argued 173 years ago; it was argued as estimation, with no standpoint and nothing of π.
-- **The lighthouse** (Gull 1988; Sivia's *Data Analysis*). A lighthouse off a straight shore flashes at angles uniform in
-  its turn; the flashes land along the shore Cauchy, location under the lighthouse, scale its distance offshore; the
-  sample mean fails, the median and the posterior hold. The nearest picture in the literature to the series' stage: one
-  pivot, a uniform turn, the slopes Cauchy, the median the right middle. It is a teaching example of Bayesian estimation,
-  its distance offshore given a prior, not taken as a vantage; the uniform angle is its declaration, π in its
-  normalization, not read as declared.
+- **The lighthouse** (Gull 1988, pp. 59–61, read in full, Tom: "read the lighthouse problem in full"; the scan on
+  Gull's page at bayes.wustl.edu, `why.pdf`, sha256 8cacdb36…2cad, not committed; restated in Sivia's *Data Analysis*
+  §2.4). Gull's words: "Cauchy distribution – the lighthouse problem (Taken from a Cambridge Part 1A examples sheet). A
+  lighthouse is somewhere off a piece of straight coastline at position x₀ along the coast and a distance y out to sea.
+  It emits a series of short, highly collimated flashes at random intervals and hence at random azimuths." Detectors on
+  the coast record "only the fact that a flash has occurred, but not the azimuth from which it came." With y tan θ =
+  x − x₀ and "pr(θ) dθ = dθ / π", the likelihood is the Cauchy y/(π(y² + (x − x₀)²)); with "a uniform prior probability
+  for the position (x₀, y) as they are location parameters", the posterior is the product of the likelihoods. His
+  findings: the wings are wide, "many more 'bad' data points than ... in a Gaussian", so with one distance known the
+  posterior can be bimodal when the first points are discordant; "the bulk of 'good' data eventually overwhelm the bad";
+  and "the sample mean Σx/N is not a good statistic for this problem, and does not approach the value of x₀ any more
+  closely as N increases", pointing to Jaynes (1976). He calls the example "even more straightforward" than the Poisson
+  one, "but ... still the cause of heated debate with non-Bayesians in my department".
+  Against the series. The picture is the stage's: one pivot (the lighthouse), an even turn, the slopes laid on a line
+  Cauchy, centred under the pivot (the median, x₀) with scale its distance (y), the mean failing; the coast records
+  where a flash lands, not its azimuth, as a read has slopes, not angles. What Gull does differently: (1) the even turn
+  is assumed in the angle, dθ/π, half a turn the declared total, π in the normalization unnamed; the series has the
+  heat 1/(1 + s²) with no constant and π only at that total (R1601, R1603). (2) The estimate is of the writer's
+  quantities, where the lighthouse is, by a prior and a posterior, the DHV's completion of the source; the series reads
+  the layout and its median without completing the source (R1580, R1613). (3) He gives y, a distance, a uniform prior
+  "as ... location parameters", where his own Gaussian section gives a scale σ a prior uniform in log σ; y is the
+  Cauchy's scale, and the series' measure for it is dκ/κ (R243, Jaynes's group), so the series would take y as a scale,
+  uniform in log y. A difference in the prior, untested here. The "heated debate" is the Bayesian against the
+  frequentist, not over the Cauchy as a stage. Comparable by Tom's test, and the nearest found: the stage's picture,
+  used to teach estimation, nowhere taken as a vantage.
 - **Harmonic measure** (the Poisson kernel of the half-plane). The point where a Brownian motion started at x + iy first
   leaves the half-plane is Cauchy, centred at x with scale y: the boundary weighed from one point. Seen from that point
   the kernel is the angle the boundary subtends, per unit length; the summaries found do not say so, and it is not
@@ -2897,6 +2916,9 @@ Weak measurement of photon polarization by back-action-induced path interference
 
 Jakob, M. and Bergou, J. A. (2007). Complementarity and entanglement in bipartite qudit systems. *Physical Review A*
 76, 052107.
+
+Jaynes, E. T. (1976). Confidence intervals vs Bayesian intervals. In *Foundations of Probability Theory, Statistical
+Inference, and Statistical Theories of Science*, vol. II, ed. W. L. Harper and C. A. Hooker, Reidel, Dordrecht, 175–257.
 
 Johnson, M. D. et al. (2020). Universal interferometric signatures of a black hole's photon ring. *Science
 Advances* 6, eaaz1310.
