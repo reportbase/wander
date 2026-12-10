@@ -1,0 +1,8 @@
+P5  double pulsar J0737-3039A/B, masses from the Shapiro range r and the mass ratio R (no wdot used):
+    mB = r/T_sun = 1.2510, mA = R mB = 1.3404, M = 2.5914 +- 0.0089 M_sun
+    predicted wdot (1PN) = 16.9183 +- 0.0389 deg/yr; measured 16.899323 (1.3e-05)
+    difference +0.0190 deg/yr = +0.49 sigma of the prediction
+    with the paper's masses (M = 2.587053): 1PN wdot = 16.899370 deg/yr; minus measured +0.000047 = +2.77e-06 of wdot (the paper's 2PN part 4.39e-04 deg/yr = 2.6e-05)
+    eta = 0.24970
+    P3, no momentum paint: factor 0.33413, wdot = 5.6528 +- 0.0130 deg/yr, -865.2 sigma of the prediction from the measured
+    P4, summed at the moment: factor 1.04162, wdot = 17.6224 +- 0.0405 deg/yr, +17.8 sigma of the prediction from the measured

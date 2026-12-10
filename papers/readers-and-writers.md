@@ -124,8 +124,11 @@ none is new and none differs. The roads part in what each needs: no π in the fi
 bend closing algebraically. That is the SHV's case at the size measured (R1625), fewer declarations for the same numbers.
 The first nonlinear order followed (PRH): the sum, iterated with the field's own energy as paint, gives Mercury's
 perihelion, 42.98″ a century, β = 1 within 0.5σ of the ephemerides; the field's energy read as plain mass gives β = −1/4,
-excluded. Both roads stop at the same places: the tensor and the second-order source are put in rather than derived from
-the faces, and the moving and many-body terms, radiation and strong fields are not reached. The account is in *Reads and Writes in Physics* §6.4.2
+excluded. Two moving bodies followed (TWB): with their momentum, their motion and the delay of arrival summed, the
+Einstein–Infeld–Hoffmann equations come out exactly and the double pulsar's periastron advance at 0.49σ from masses got
+without it; the sum taken at the moment instead of on arrival misses by 17.8σ. Both roads stop at the same places: the
+tensor and the second-order source are put in rather than derived from the faces, and radiation and strong fields are not
+reached. The account is in *Reads and Writes in Physics* §6.4.2
 and §13.4; the picture of reads all the way down, R1621, in "Two cycles, one stage" below. **Checked** (exact; Cassini
 measured).
 

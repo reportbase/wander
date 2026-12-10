@@ -1287,8 +1287,29 @@ Mercury's orbit (Standish's elements); the planetary ephemerides give β − 1 =
 0.5σ, β = −1/4 at 16,000σ. A reproduction of the first post-Newtonian order of the static field (Gupta 1954; Kraichnan
 1955; Deser 1970: linear gravity iterated with its own energy as source gives Einstein's). The 6π is the orbit's full
 turn, a declared total; the coefficient −7/(8π) and the conversion are put in from general relativity, as the tensor
-was. Not reached: the moving and many-body terms at the same order, radiation reaction, strong fields.
+was. The moving bodies at the same order followed (TWB, next); not reached: radiation reaction, strong fields.
 [exact: PRH; measured: the ephemerides]
+
+*Two moving bodies: the Einstein–Infeld–Hoffmann equations and the double pulsar* (TWB). Moving bodies add three paints,
+each summed as the first was: their momentum ρv^j (the vector potential, g_0j); their motion and their place in each
+other's pull, ρ(3v²/2 − U); and the delay of arrival. A read sums what arrives, and what arrives left earlier: the sum
+on arrival, expanded once in the delay, adds ½∂²X/∂t² of the superpotential X = ∫ρ|x − x′| dV. Each body moving in the
+other's field so summed, its own infinite self-terms dropped (the point-mass regularization), the relative acceleration
+is the Einstein–Infeld–Hoffmann one (Einstein, Infeld and Hoffmann 1938; Damour and Deruelle 1985; Kidder 1995, Eq.
+(2.2a)), a = −(M/r²)n + (M/r²){n[(4 + 2η)M/r − (1 + 3η)v² + (3/2)ηṙ²] + (4 − 2η)ṙv}, exactly, with its first
+post-Newtonian energy conserved and the centre of mass Σ m_a x_a(1 + v_a²/2 − m_other/(2r)) unaccelerated. The periastron
+advances 6πM/(a(1 − e²)) an orbit, the η terms cancelling: the total mass alone. Each paint is needed. Without the
+momentum read there is no centre of mass of that form, so the pair's motion depends on the vantage's uniform motion, and
+the advance is 1 − 8η/3 of it; summed at the moment instead of on arrival, again no centre of mass, and 1 + η/6. The
+double pulsar J0737−3039A/B (Kramer et al. 2021, Table IV; the mass ratio from Kramer et al. 2006): masses from the
+Shapiro range and the mass ratio alone, with no use of ω̇, give ω̇ = 16.918 ± 0.039° yr⁻¹ against the measured
+16.899323(13), 0.49σ; the variants give 5.65 (865σ off) and 17.62 (17.8σ off). A reproduction of the first
+post-Newtonian two-body problem. The 6π is the orbit's full turn, declared; the coefficients and the regularization are
+put in from general relativity, as in PRH. The arrival term is retardation, which general relativity has, read as the
+SHV reads it: the sum is of what arrives, not of a world held at one moment, and the double pulsar rejects the sum at the
+moment by 17.8σ. A reading, not a new number. Not reached: the second
+post-Newtonian order, radiation reaction (the double pulsar's Ṗ_b), spins, strong fields and finite bodies.
+[exact: TWB; measured: the double pulsar]
 
 *The same field from one hemisphere at a time.* GEQ and TNS sum each point's reads over the whole sphere, the sphere held
 whole. Done the SHV's way instead (SHF), each face reads its own hemisphere in its own slope chart, where the even measure
@@ -2368,6 +2389,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | Light's full bend from a tensor paint | each read carries T_μν; summed, the linearized metric, γ = 1, deflection 4M/b with no π; a scalar paint gives γ = 0 or −1 | linearized general relativity, Green's function 1/\|x − x′\|; Cassini γ − 1 = (2.1 ± 2.3) × 10⁻⁵ | reproduction | TNS |
 | The field from one hemisphere at a time | each face reads its hemisphere in slopes, measure (1 + \|s\|²)^{−3/2}; Newton from one hemisphere; a reader's coupling 1 + β² (tensor), 1 − β² (Nordström); π only at declared totals | the whole-sphere Green's function, 4π; the massive-particle bend (1 + β²)2M/(bβ²) | needs (no whole sphere); reading | SHF |
 | The quadratic face | spin-j faces 1/(1 + t²)^{2j}; faceless exactly on a 2j-design; light reads a moving mass as (u_s·k)², bend (4M/b)γ(1 − v_z), √(h/v) on the boost chord | coherent-state overlaps; spherical designs; the moving lens | reading | QFC |
+| Two moving bodies | three paints summed (momentum, motion and mutual pull, the delay of arrival): the EIH equations exactly, the advance 6πM/(a(1 − e²)); without the momentum read 1 − 8η/3 of it, summed at the moment 1 + η/6; the double pulsar's ω̇ 16.918 ± 0.039° yr⁻¹ from masses got without it | the 1PN two-body equations (Kidder 1995); J0737−3039 ω̇ = 16.899323(13)° yr⁻¹ | N | TWB |
 | A pull on a pull: Mercury's perihelion | the read sum of the field's own energy, iterated: with general relativity's source, β = 1 and 42.98″ a century; read as mass, β = −1/4 and 60.89″ | the relaxed Einstein equations; Schwarzschild in harmonic coordinates; β − 1 = (−4.1 ± 7.8) × 10⁻⁵ | N | PRH |
 | Is the cancellation complete? | the spin face carrying a pull predicts a spin's weight changing by its whole Newtonian energy with its orientation | spin-polarized pendulum and Hg spins: excluded by 19–21 orders; a random residue per thing ε < 0.14 (MICROSCOPE) | data, a bound | FRS |
 | A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
@@ -2455,9 +2477,12 @@ sphere held whole; and the bend closes algebraically, its total 2, the Shapiro d
 SHV's case at the size measured (R1625): fewer declarations for the same numbers, not a number the DHV gets wrong, which
 no measurement here could tell apart. The first nonlinear order followed (PRH): the sum, iterated with the field's own
 energy as paint, gives β = 1 and Mercury's 42.98″ a century, within 0.5σ of the ephemerides; read as mass instead, that
-energy gives β = −1/4, excluded by 16,000σ. Both roads stop at the same places: the tensor and the second-order source are
-put in, not derived from the faces, and the moving and many-body terms, radiation and strong fields are not reached by
-these runs. [exact: GEQ, TNS, SHF, QFC, PRH; measured: Cassini, the ephemerides; the assessment R1622's]
+energy gives β = −1/4, excluded by 16,000σ. The two-body problem at that order followed (TWB): with the bodies' momentum, motion and the delay
+of arrival summed, the Einstein–Infeld–Hoffmann equations exactly, and the double pulsar's periastron advance at 0.49σ
+from masses got without it; summed at the moment instead of on arrival, 17.8σ off. Both roads stop at the same places:
+the tensor and the second-order source are put in, not derived from the faces, and radiation and strong fields are not
+reached by these runs. [exact: GEQ, TNS, SHF, QFC, PRH, TWB; measured: Cassini, the ephemerides, the double pulsar; the
+assessment R1622's]
 
 ## Code and data
 
@@ -2599,6 +2624,9 @@ across temperate and tropical forests. *Ecology* 80(5), 1475–1494.
 
 Curry, J. J., Den Hartog, E. A. and Lawler, J. E. (1997). Radiative lifetimes of Dy I and Dy II. *Journal of the Optical Society of America B* 14, 2788.
 
+Damour, T. and Deruelle, N. (1985). General relativistic celestial mechanics of binary systems. I. The post-Newtonian
+motion. *Annales de l'Institut Henri Poincaré, Physique théorique* 43, 107–132.
+
 Darwin, C. G. (1920). The dynamical motions of charged particles. *Philosophical Magazine* 39, 537–551.
 
 Dehlinger, D. and Mitchell, M. W. (2002). Entangled photons, nonlocality, and Bell inequalities in the undergraduate
@@ -2735,12 +2763,21 @@ transformations. *Bernoulli* 26(4), 3224–3248.
 Kelvin: Thomson, W. (1845). Extrait d'une lettre de M. William Thomson à M. Liouville. *Journal de mathématiques pures
 et appliquées* 10, 364–367. (Inversion in a sphere; the method of images.)
 
+Kidder, L. E. (1995). Coalescing binary systems of compact objects to (post)^{5/2}-Newtonian order. V. Spin effects.
+*Physical Review D* 52, 821–847.
+
 Knight, F. B. (1976). A characterization of the Cauchy type. *Proceedings of the American Mathematical Society* 55,
 130–135.
 
 Kopeikin, S. M. and Schäfer, G. (1999). Lorentz covariant theory of light propagation in gravitational fields of arbitrary-moving bodies. *Physical Review D* 60, 124002.
 
 Kraichnan, R. H. (1955). Special-relativistic derivation of generally covariant gravitation theory. *Physical Review* 98, 1118–1122.
+
+Kramer, M., Stairs, I. H., Manchester, R. N. et al. (2006). Tests of general relativity from timing the double pulsar.
+*Science* 314, 97–102.
+
+Kramer, M., Stairs, I. H., Manchester, R. N. et al. (2021). Strong-field gravity tests with the double pulsar.
+*Physical Review X* 11, 041050. arXiv:2112.06795.
 
 Landau, L. D. and Lifshitz, E. M. (1975). *The Classical Theory of Fields*, 4th ed. Pergamon, Oxford.
 
