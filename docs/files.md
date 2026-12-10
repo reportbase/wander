@@ -549,6 +549,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `groundtruth.txt` out of each UZH-FPV archive by range requests, no images; `sha256.txt`; `drn.py` → `drn.txt`, run as
   `python3 -I runs/drn/drn.py <data dir>`, about 12 s). Rational attitude charts on sixteen racing flights: P1–P4 hold, P5 and
   P6 killed (a miscount and a pitch bound). Physics paper §6.7 and a §13.2 row.
+  DRN run 2 (10 Dec 2026, Tom: "Proceed"): `gimbal.py` → `gimbal.txt` (34 s; imports `drn.py`), Euler ZYX by RK4 against
+  Cayley with the reference frame turned 0, ±60°. Q1, Q3, Q5 hold; Q2 (no blow-up near the corner, a growth of up to 10⁵)
+  and Q4 (five near flights, not six) killed.
   R1611 (9 Dec 2026, Tom: "So irregular shapes are an example of the read write hypothesis", then "Yes, add it"):
   a paragraph in *Reads and Writes* §9 naming irregular shapes the read–write split's worked example; no new claim.
   R1610 (9 Dec 2026, Tom: "Are irregular shapes drawn based on medians?", then "Yes, record it"): an irregular shape is

@@ -1463,6 +1463,14 @@ reproduction: these charts are spacecraft practice (Rodrigues 1840, Cayley 1846;
 Schaub and Junkins 2009). The reading is the series': the attitude is the package in three dimensions (§2, "h, v and 1"),
 the shadow switch the exchange.
 
+Gimbal lock is the angle chart's corner, placed by its reference frame. DRN run 2 turned the frame by ±60° so that five
+flights passed within 1° of Euler pitch ±90° (closest 89.92°). There the Euler angles, integrated by RK4 at sixteen
+transcendental calls a step, lost up to five orders of their own accuracy (1.5 × 10⁻¹⁰ to 2.5 × 10⁻⁵ rad on one flight), but
+did not fail at 500 Hz; the prediction of errors above 10⁻³ rad was killed, as was the count of near flights (five, not six).
+The Cayley step's result was the same at every offset to 4 × 10⁻¹⁷ rad: a rational chart integrating body rates has no
+reference frame to place a corner in, and its one singular surface, the half turn, is met by the exchange. Against the
+MRPs (RK4, 10⁻¹¹), the Euler angles near their corner are about a million times worse.
+
 ## 7. Distance
 
 ### 7.1 Parallax is a sum of reads [exact]
