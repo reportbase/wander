@@ -563,6 +563,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   cancel)" after "The aggregation law" (exact, approximate, failure; `runs/qfc/cancel.py` and `cancel.txt`: Legendre
   coefficients of the spin and Lambert faces, spreads on the five solids) and two paragraphs in "The central premise"
   (H the reference the pair sets, not a measured separation; how the carried H becomes V = H). SPN entry, no rule.
+  Three plans (11 Dec 2026, Tom: "what other physics engi!nes could we rewrite like pool", "what about explosions", "how
+  about destruction", then "yes"): `plans/bor-plan.md` (the Boris pusher as pairs, B1–B6), `plans/tay-plan.md` (Taylor's
+  Trinity yield in levels, T1–T4), `plans/cas-plan.md` (Dohnanyi's cascade on the asteroid belt, median against mean,
+  K1–K5). Predictions only; no runs yet.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or
