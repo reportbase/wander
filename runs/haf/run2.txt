@@ -1,0 +1,11 @@
+set-up as run 1: omega0 2.3669/s; seeds 101-116
+e=0.9: seed slopes -0.09494 to -0.09156, standard error of their mean 0.29%
+H6 e=0.9: d ln T / dc -0.09333 against -0.09436: -1.09% KILLED
+   (plain (1 - e^2)/2: -1.75%)
+H7 e=0.9: a2 over [2 tau, 4 tau] -0.0334 (standard error 0.0064) against -0.0269 holds
+   (reading) contacts 119699, with no moment of contact inside the tick 0 (0.000%)
+e=0.95: seed slopes -0.04894 to -0.04684, standard error of their mean 0.30%
+H6 e=0.95: d ln T / dc -0.04817 against -0.04852: -0.73% holds
+   (plain (1 - e^2)/2: -1.19%)
+H7 e=0.95: a2 over [2 tau, 4 tau] -0.0133 (standard error 0.0051) against -0.0186 holds
+   (reading) contacts 232603, with no moment of contact inside the tick 0 (0.000%)
