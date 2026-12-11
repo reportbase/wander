@@ -1,0 +1,37 @@
+T1: frames to 15 ms: 21; slope of ln R on ln t = 0.4260 (prediction 0.40 +/- 0.02)
+    all 25 frames: slope 0.4058
+T2: R x 1: slope 0.426002906427
+T2: R x 0.333333: slope 0.426002906427
+T2: R x 1000: slope 0.426002906427
+T3: rho = 1.25 kg/m^3, S(1.4) = 1.033: per-frame E over frames to 15 ms: median 18.12 kt, mean 17.26 kt
+    against 21 kt: -13.7%; against Taylor's 16.8 kt (his ton 4.25e9 J: 17.84 kt): +7.8%
+    against 24.8 kt (Selby et al. 2021): -26.9%
+T4: early frames, median vs mean: -4.75%
+    all frames: median 17.36 kt, mean 16.83 kt, mean/median -3.04%
+    per frame (t ms, R m, E kt):
+        0.10   11.1    4.28
+        0.24   19.9   13.76
+        0.38   25.4   18.60
+        0.52   28.8   18.61
+        0.66   31.9   19.26
+        0.80   34.2   18.57
+        0.94   36.3   18.12
+        1.08   38.9   19.40
+        1.22   41.0   19.77
+        1.36   42.8   19.72
+        1.50   44.4   19.48
+        1.65   46.0   19.21
+        1.79   46.9   17.99
+        1.93   48.7   18.68
+        3.26   59.0   17.09
+        3.53   61.1   17.36
+        3.80   62.9   17.32
+        4.07   64.3   16.85
+        4.34   65.6   16.38
+        4.61   67.3   16.50
+       15.00  106.5   15.47
+       25.00  130.0   15.09
+       34.00  145.0   14.08
+       53.00  175.0   14.84
+       62.00  185.0   14.32
+after the run: slope over frames 0.24-15 ms: 0.3956

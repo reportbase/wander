@@ -2056,6 +2056,19 @@ square root. In three dimensions whether two balls touch is still one sum on the
   arXiv 2108.02426). Not found in two searches: the step as slopes composed by tangent addition; the assembly only is
   claimed (R1619). A reproduction (R1598), not a claim that the SHV is preferred in plasma physics (R1627). [exact:
   BOR run 1]
+- **A blast in levels** (TAY, `plans/tay-plan.md`, `runs/tay/`; Tom: "what about explosions"). Taylor's 1950 table of
+  the Trinity fireball (25 frames from Mack's photographs) gives the Sedov–Taylor exponent from ratios alone, the same
+  in metres, pixels or slopes R/d: 0.426 over the frames to 15 ms (my 0.40 ± 0.02 killed by the first frame; 0.396
+  without it, after the run). The yield needs two amounts carried in, the length scale and the air's density, and a
+  wrong length by k costs k⁵ (R1613's one factor, to the fifth). With them, the median per-frame energy is 18.1 kt,
+  Taylor's 16.8 within 8%, the accepted 21 kt within 14%, the 2021 reassessment's 24.8 within 27%. A reproduction of
+  Taylor 1950. [data: TAY run 1]
+- **Rubble's heavy tail** (CAS, `plans/cas-plan.md`, `runs/cas/`; Tom: "how about destruction"). On 127,487 main-belt
+  diameters (JPL SBDB), bodies of 10–100 km fall as N(> D) ∝ D^(−1.58), not Dohnanyi's −2.5 (my range [−3, −2] killed),
+  but the mass law is heavy all the same, b = 0.53 < 1: the mean D³ of the 6,940 bodies above 10 km is 118 times the
+  median, Ceres alone 40% of the sum, and the median's bootstrap spread 1.7% against the mean's 42% (my > 50% for the
+  mean killed). R1605's split on measured rubble: the carried mean is the largest bodies', the median the belt's. The
+  cascade's slope is not reproduced. [data: CAS run 1]
 - **Cooling counted in contacts.** Five hundred smooth inelastic spheres, contact found where h + v = 1. Per contact per
   sphere the temperature falls by (1 − e²)/3 of itself to 0.8% wherever the gas stays even (Haff 1983). Density,
   diameter and pair correlation leave the count; the clock needs them all, and near the clustering instability goes

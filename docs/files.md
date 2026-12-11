@@ -570,6 +570,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   BOR run 1 (11 Dec 2026, "proceed"): `runs/bor/bor.py`, `run1.txt` (`run1_first.txt` kept: two checks corrected, B4's
   line fit and B5's float differences). B1 killed as written (the turn is by −t, the Lorentz sense), B2–B6 hold. Physics
   §10 bullet; SPN.
+  TAY and CAS run 1 (11 Dec 2026): `runs/tay/` (Taylor's Table 1 typed, checked against the scan; T1 killed, T2–T3
+  hold, T4 by its kill) and `runs/cas/` (SBDB main belt, not committed; K2 and K4 killed, K3, K5 hold). Physics §10
+  bullets; SPN.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or
