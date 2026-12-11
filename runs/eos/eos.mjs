@@ -35,8 +35,13 @@ function run(eta, seed){
   const T = () => B.reduce((s, b) => s + b.vx * b.vx + b.vz * b.vz, 0) / (2 * N);
   const T0 = T(), half = room / 4, inC = (x, z) => Math.abs(x) < half && Math.abs(z) < half, sig = 2 * R;
   let on = false, wall = 0, vir = 0, C = 0, carried = 0, cnt = 0, frames = 0, Tsum = 0;
-  const onRail = b => { if (!on) return; wall += 2 * (Math.abs(b.x) >= Math.abs(b.z) ? Math.abs(b.vx) : Math.abs(b.vz)); };
-  const log = (A, Bb, ia, ib, ra) => { if (!on) return; C++; if (ra.hvC === undefined) carried++;
+  // the walls' push read on the middle half of each wall only (corrected after run1_first.txt: the contact theorem is a flat wall's,
+  // and the corners, where two walls meet, hold more centres at contact; a fault of the check, not of the engine)
+  const onRail = b => { if (!on) return; const xw = Math.abs(b.x) >= Math.abs(b.z), along = xw ? b.z : b.x;
+    if (Math.abs(along) < room / 4) wall += 2 * (xw ? Math.abs(b.vx) : Math.abs(b.vz)); };
+  // carried over: a contact met with no moment of touching inside the tick (respond's overlap path, which reports h + v, not 1).
+  // (corrected after run1_second.txt, which tested hvC === undefined: respond sets hvC on that path too, so it counted nothing)
+  const log = (A, Bb, ia, ib, ra) => { if (!on) return; C++; if (ra.hit && Math.abs(ra.hvC - 1) > 1e-9) carried++;
     const px = A.x - A.vx * ra.tau + ra.n[0] * A.r, pz = A.z - A.vz * ra.tau + ra.n[1] * A.r;
     if (inC(px, pz)) vir += sig * Math.hypot(ra.du[0], ra.du[1]) * A.r; };
   const s1 = Math.round(SETTLE / h), s2 = Math.round(MEAS / h);
@@ -44,7 +49,7 @@ function run(eta, seed){
     if (on) { frames++; Tsum += T(); cnt += B.reduce((s, b) => s + (inC(b.x, b.z) ? 1 : 0), 0); } }
   if (B.some(b => b.sunk || Math.abs(b.x) > LX / 2 || Math.abs(b.z) > LX / 2)) throw new Error('a disc left the box');
   const t = s2 * h, Tm = Tsum / frames, Ac = (2 * half) ** 2, nc = cnt / frames / Ac;
-  return { N, gap: gap / R, dT: T() / T0 - 1, pw: wall / (4 * room * t), pc: nc * Tm + vir / (2 * t * Ac), nc, Tm, C, carried, sig };
+  return { N, gap: gap / R, dT: T() / T0 - 1, pw: wall / (4 * (room / 2) * t), pc: nc * Tm + vir / (2 * t * Ac), nc, Tm, C, carried, sig };
 }
 const verdict = { E1: true, E2: true, E3: true, E4: true };
 for (const eta of [0.10, 0.30, 0.50, 0.60, 0.66]) {
