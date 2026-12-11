@@ -1,0 +1,13 @@
+B1: slope after one step against sigma (+) (t (+) t), B along z, E = 0, 1000 rational cases
+  cases 963: equal to sigma (+) (t (+) t): 13; equal to sigma (+) (-t (+) -t): 963
+B2: |v+|^2 = |v-|^2 exactly, 3D, B in a random rational direction, 1000 cases
+  equal: 1000 of 1000
+B3: phase lag per gyration, float
+  t=0.05: lag over N=63 steps 5.242139e-03; N*(2t - 2 atan t) 5.242139e-03; 2pi(1-atan(t)/t) 5.228148e-03; (2pi/3)t^2 5.235988e-03; ratio 0.99850
+  t=0.02: lag over N=157 steps 8.371324e-04; N*(2t - 2 atan t) 8.371324e-04; 2pi(1-atan(t)/t) 8.375570e-04; (2pi/3)t^2 8.377580e-04; ratio 0.99976
+  t=0.01: lag over N=314 steps 2.093208e-04; N*(2t - 2 atan t) 2.093208e-04; 2pi(1-atan(t)/t) 2.094269e-04; (2pi/3)t^2 2.094395e-04; ratio 0.99994
+  t=0.005: lag over N=628 steps 5.233255e-05; N*(2t - 2 atan t) 5.233255e-05; 2pi(1-atan(t)/t) 5.235909e-05; (2pi/3)t^2 5.235988e-05; ratio 0.99999
+B4: E x B drift, float, t = 0.1 (q/m = 1, B = 1 along z, E = 0.3 along x, dt = 0.2)
+  drift v_y -0.300000001864; E x B / B^2 = -0.300000000000; relative error 6.21e-09
+B5: Jacobian determinant of the full step in (x, v), 2D with E, finite differences
+  det J = 0.999999999977894

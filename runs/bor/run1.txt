@@ -1,0 +1,17 @@
+B1: slope after one step against sigma (+) (t (+) t), B along z, E = 0, 1000 rational cases
+  cases 963: equal to sigma (+) (t (+) t): 13; equal to sigma (+) (-t (+) -t): 963
+B2: |v+|^2 = |v-|^2 exactly, 3D, B in a random rational direction, 1000 cases
+  equal: 1000 of 1000
+B3: phase lag per gyration, float
+  t=0.05: lag over N=63 steps 5.242139e-03; N*(2t - 2 atan t) 5.242139e-03; 2pi(1-atan(t)/t) 5.228148e-03; (2pi/3)t^2 5.235988e-03; ratio 0.99850
+  t=0.02: lag over N=157 steps 8.371324e-04; N*(2t - 2 atan t) 8.371324e-04; 2pi(1-atan(t)/t) 8.375570e-04; (2pi/3)t^2 8.377580e-04; ratio 0.99976
+  t=0.01: lag over N=314 steps 2.093208e-04; N*(2t - 2 atan t) 2.093208e-04; 2pi(1-atan(t)/t) 2.094269e-04; (2pi/3)t^2 2.094395e-04; ratio 0.99994
+  t=0.005: lag over N=628 steps 5.233255e-05; N*(2t - 2 atan t) 5.233255e-05; 2pi(1-atan(t)/t) 5.235909e-05; (2pi/3)t^2 5.235988e-05; ratio 0.99999
+B4 (corrected check; run1_first.txt fitted a line through a gyrating path, whose leftover oscillation set the
+    6e-9, not averaged over whole gyrations as B4 asks): the drift E x B / B^2 is the step's fixed point, exactly,
+    in fractions, for 1000 random rational (q/m, B, E, dt), E perpendicular to B along z
+  fixed point exact: 1000 of 1000
+B5 (corrected check; run1_first.txt's central differences in float carry about 1e-11 of their own error): the
+    step is affine in (x, v) for fixed fields, so its matrix is had exactly in fractions; its determinant, 3D, B and E
+    in random rational directions, 200 cases
+  det = 1 exactly: 200 of 200

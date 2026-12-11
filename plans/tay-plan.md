@@ -49,3 +49,26 @@ A reproduction of Taylor 1950 with the split named: the exponent, the scale-free
 yield needs two amounts carried in, and a wrong one costs one factor, its fifth power. No new physics claimed.
 
 ## Runs
+
+### Run 1, 11 December 2026 (Tom: "proceed")
+
+Data: Taylor 1950 II, Table 1, 25 rows, from a course file (phys.uconn.edu, `trinity-test.data`, citing the paper)
+checked row by row against a scan of the paper (homepage.physics.uiowa.edu, `Taylor50b.pdf`): every row agrees. Typed as
+`runs/tay/taylor1950-table1.tsv`, sha256 `6ac9a6e3d8aaf999c353f2bac56d246cf9ece749cb73ec9a1c6d833a979e621a`; a published
+table quoted for scholarship. From the scan: Taylor's K(1.4) = 0.856 (S = K^(−1/5) = 1.032), E = 7.14·10²⁰ erg, 16,800
+tons at his 4.25·10⁹ J a ton (23,700 tons on his second estimate). Accepted yield: 21 kt (DOE); 24.8 ± 2 kt (Selby et
+al. 2021, *Nuclear Technology* 207, arXiv 2103.06258). Script `runs/tay/tay.py`, output `runs/tay/run1.txt`.
+
+- **T1: killed.** The slope of ln R on ln t over the 21 frames to 15 ms is 0.4260, outside 0.40 ± 0.02 (all 25 frames:
+  0.4058). After the run, not a prediction: the first frame (0.10 ms, 11.1 m) carries it; without it the slope is
+  0.3956. Taylor drew the 2/5 line and fitted only its height, so his table never claimed a fitted slope.
+- **T2: holds (exact).** The slope is 0.426002906427 with R in metres, thirds of a metre or kilometres alike; only the
+  energy moves, as k⁵.
+- **T3: holds.** With ρ = 1.25 kg/m³ and S = 1.033 the median per-frame energy to 15 ms is 18.12 kt: −13.7% against
+  21 kt, −26.9% against 24.8 kt, +7.8% against Taylor's 16.8 (+6.2% in his tons).
+- **T4: holds as its kill reads; its second clause fails.** Median and mean over the early frames differ by 4.75%
+  (under 5%). The late frames were predicted to pull the mean more than the median; they pulled the median more
+  (median 18.12 → 17.36 kt, mean 17.26 → 16.83). The early mean is pulled down by the first frame's 4.28 kt.
+
+So: Taylor's yield reproduced from his table, the exponent the read's in ratios and the yield needing two amounts; the
+slope prediction killed by the first frame.

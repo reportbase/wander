@@ -1,0 +1,9 @@
+bodies with a diameter: 127487; largest [939.4  522.77 513.   407.12]
+K1: fit range D 10.0-100.0 km (declared)
+K2: cumulative slope d ln N(>D)/d ln D over 6754 bodies = -1.578 (prediction in [-3.0, -2.0]; Dohnanyi -2.5)
+    sub-range 10-30 km: -1.876
+    sub-range 30-100 km: -1.291
+K3: b = -slope/3 = 0.526 (prediction < 1)
+K4: bodies >= 10 km: 6940; bootstrap sd/mean of the mean mass 0.416 (prediction > 0.5); of the median mass 0.0171 (prediction < 0.1)
+K5: share of summed D^3: largest 0.401 (prediction > 0.25), largest four 0.568 (prediction > 0.45)
+    sample mean mass (D^3) of bodies >= 10 km 295852.5, median 2505.8, mean/median 118.1
