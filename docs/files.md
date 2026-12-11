@@ -559,6 +559,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the essays and the pages (`demos.html`, `essays.html`, `gravity-ring.html`, `look-pull.html`); R1106, R1173, R1435 and
   R1484 noted as superseded in SPN. **For new writing: never "take"; name the play (a pull, the arriving state) and say
   its payload, not the read, has no face.** Older entries below keep the word as the record.
+  The v59 review's A and B (11 Dec 2026, Tom: "yes, do A and B"): *Reads and Writes* gains "Proposition (when faces
+  cancel)" after "The aggregation law" (exact, approximate, failure; `runs/qfc/cancel.py` and `cancel.txt`: Legendre
+  coefficients of the spin and Lambert faces, spreads on the five solids) and two paragraphs in "The central premise"
+  (H the reference the pair sets, not a measured separation; how the carried H becomes V = H). SPN entry, no rule.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or

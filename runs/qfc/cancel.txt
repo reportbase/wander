@@ -1,0 +1,36 @@
+spin face ((1+x)/2)^m: Legendre coefficients c_0..c_8
+ m=1 (spin j=1/2): [1/2, 1/2, 0, 0, 0, 0, 0, 0, 0]  nonzero l: [0, 1]
+ m=2 (spin j=1): [1/3, 1/2, 1/6, 0, 0, 0, 0, 0, 0]  nonzero l: [0, 1, 2]
+ m=3 (spin j=3/2): [1/4, 9/20, 1/4, 1/20, 0, 0, 0, 0, 0]  nonzero l: [0, 1, 2, 3]
+ m=4 (spin j=2): [1/5, 2/5, 2/7, 1/10, 1/70, 0, 0, 0, 0]  nonzero l: [0, 1, 2, 3, 4]
+ m=5 (spin j=5/2): [1/6, 5/14, 25/84, 5/36, 1/28, 1/252, 0, 0, 0]  nonzero l: [0, 1, 2, 3, 4, 5]
+ m=6 (spin j=3): [1/7, 9/28, 25/84, 1/6, 9/154, 1/84, 1/924, 0, 0]  nonzero l: [0, 1, 2, 3, 4, 5, 6]
+Lambert max(0,x): c_0..c_12 (integral over x in [0,1])
+  [1/4, 1/2, 5/16, 0, -3/32, 0, 13/256, 0, -17/512, 0, 49/2048, 0, -75/4096]
+  nonzero l: [0, 1, 2, 4, 6, 8, 10, 12]
+Lambert faces max(0, n.u), spread of W over 200,000 directions:
+  tetrahedron  N= 4 t=2: mean 1.0002 (N/4 = 1.0000), (max - min)/mean = 0.3375
+  octahedron   N= 6 t=3: mean 1.4994 (N/4 = 1.5000), (max - min)/mean = 0.4875
+  cube         N= 8 t=3: mean 2.0004 (N/4 = 2.0000), (max - min)/mean = 0.3375
+  icosahedron  N=12 t=5: mean 3.0001 (N/4 = 3.0000), (max - min)/mean = 0.1609
+  dodecahedron N=20 t=5: mean 5.0001 (N/4 = 5.0000), (max - min)/mean = 0.0911
+  spin face m=1 on tetrahedron : (max - min)/mean = 4.44e-16
+  spin face m=2 on tetrahedron : (max - min)/mean = 8.33e-16
+  spin face m=4 on tetrahedron : (max - min)/mean = 5.56e-01
+  spin face m=6 on tetrahedron : (max - min)/mean = 1.30e+00
+  spin face m=1 on octahedron  : (max - min)/mean = 2.96e-16
+  spin face m=2 on octahedron  : (max - min)/mean = 8.88e-16
+  spin face m=4 on octahedron  : (max - min)/mean = 6.94e-02
+  spin face m=6 on octahedron  : (max - min)/mean = 3.97e-01
+  spin face m=1 on cube        : (max - min)/mean = 4.44e-16
+  spin face m=2 on cube        : (max - min)/mean = 6.66e-16
+  spin face m=4 on cube        : (max - min)/mean = 4.63e-02
+  spin face m=6 on cube        : (max - min)/mean = 2.67e-01
+  spin face m=1 on icosahedron : (max - min)/mean = 5.92e-16
+  spin face m=2 on icosahedron : (max - min)/mean = 8.88e-16
+  spin face m=4 on icosahedron : (max - min)/mean = 1.67e-15
+  spin face m=6 on icosahedron : (max - min)/mean = 5.19e-03
+  spin face m=1 on dodecahedron: (max - min)/mean = 8.88e-16
+  spin face m=2 on dodecahedron: (max - min)/mean = 7.99e-16
+  spin face m=4 on dodecahedron: (max - min)/mean = 1.11e-15
+  spin face m=6 on dodecahedron: (max - min)/mean = 2.88e-03
