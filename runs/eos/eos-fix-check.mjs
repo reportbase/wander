@@ -1,5 +1,5 @@
 // EOS, the engine's fix checked (11 Dec 2026): run 1's densest filling, both seeds, on pool-engine.js as it now is; prints any tick whose energy jumps. (Its carried count is run 1's first, faulty test: read E1 only.)
-// node runs/eos/eos.mjs
+// node runs/eos/eos-fix-check.mjs
 import fs from 'fs'; import vm from 'vm';
 const SRC = fs.readFileSync(new URL('../../pool-engine.js', import.meta.url), 'utf8');
 function engine(){
