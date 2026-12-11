@@ -138,7 +138,11 @@ const ballOf = (n, x, z) => ({ n, x, z, y: 0, vx: 0, vz: 0, vy: 0, wx: 0, wy: 0,
 // what arrives at a from b: b's direction and v = r_b/d
 function image(a, b) { const dx = b.x - a.x, dz = b.z - a.z, d = Math.hypot(dx, dz); return { n: [dx / d, dz / d], v: b.r / d, fix: !!b.fixed, rail: b.rail || null }; }
 // what a does with it, in its own size: the other's motion converted by v/h, the mass ratio (h/v)³ (one material)
-function respond(a, ia, ib, ub, e, tick) {
+// want (11 Dec 2026, EOS run 1's E1): the path the pair's first ball took, { exact, tau }. Each ball finds the moment of contact
+// in its own frame, and where it lies at the tick's edge (τ = tick) the two roundings can fall either side: one ball met
+// exactly, the other as an overlap, pushed along two lines, and the pair lost energy and momentum (one contact in 2.7 million at
+// area fraction 0.64). The second ball takes the first's path only where its own disagrees, so every other contact is unchanged.
+function respond(a, ia, ib, ub, e, tick, want) {
     const v = ia.v, h = ib.v, n = ia.n, ua = [a.vx / a.r, a.vz / a.r];
     const over = (h + v - 1) / (2 * h), ubA = [ub[0] * v / h, ub[1] * v / h];
     const w = [ubA[0] - ua[0], ubA[1] - ua[1]], vr = w[0] * n[0] + w[1] * n[1];
@@ -151,6 +155,7 @@ function respond(a, ia, ib, ub, e, tick) {
     const p = [n[0] / h, n[1] / h], c = 1 + v / h, ww = w[0] * w[0] + w[1] * w[1], pw = p[0] * w[0] + p[1] * w[1];
     let tau = ww > 0 ? (pw + Math.sqrt(Math.max(0, pw * pw - ww * (p[0] * p[0] + p[1] * p[1] - c * c)))) / ww : NaN;
     let m = n, step;
+    if (want && want.exact !== (tau >= 0 && tau <= (tick || 0))) tau = want.exact ? want.tau : NaN;
     if (tau >= 0 && tau <= (tick || 0)) {   // the line of centres then; respond along it; since then it has moved with the new motion
         const pc = [p[0] - w[0] * tau, p[1] - w[1] * tau], l = Math.hypot(...pc); m = [pc[0] / l, pc[1] / l];
     } else tau = NaN;                        // overlapping from before this tick (a ball set down too close): the old push
@@ -159,7 +164,7 @@ function respond(a, ia, ib, ub, e, tick) {
     const cOf = (fx, r_) => fx ? 0 : r_ ? (r_[0] * m[0] + r_[1] * m[1]) ** 2 : 1, ca = cOf(a.fixed, rl), cb = cOf(ia.fix, ia.rail), den = ca + (h / v) ** 3 * cb;
     const k = ca && den > 0 ? (1 + e) * (w[0] * m[0] + w[1] * m[1]) / den : 0, du = pr([k * m[0], k * m[1]]);
     step = a.fixed ? [0, 0] : isNaN(tau) ? pr([-over * n[0], -over * n[1]]) : [du[0] * tau, du[1] * tau];
-    return { step, du, hit: true, n: m, tau: isNaN(tau) ? 0 : tau, hvC: isNaN(tau) ? h + v : c / Math.hypot(p[0] - w[0] * tau, p[1] - w[1] * tau) };
+    return { step, du, hit: true, exact: !isNaN(tau), n: m, tau: isNaN(tau) ? 0 : tau, hvC: isNaN(tau) ? h + v : c / Math.hypot(p[0] - w[0] * tau, p[1] - w[1] * tau) };
 }
 /* MANY BALLS, ONE CELL AT A TIME (Nov 29: "The pool engine is very realistic.   I wonder if we could create a scaled up version of that for more
    complicated situations"): every pair of balls was asked whether it touched, n(n − 1)/2 questions a substep, 11,000 of them for 150 balls. Above
@@ -194,7 +199,7 @@ function meet(A, Bb, log, touch) {   // touch: the event integrator (EVT) calls 
         const ia = image(A, Bb), ib = image(Bb, A);
         if (!touch && !(ib.v + ia.v > 1)) return;       // contact is h + v = 1
         const uA = [A.vx / A.r, A.vz / A.r], uB = [Bb.vx / Bb.r, Bb.vz / Bb.r];
-        const ra = respond(A, ia, ib, uB, E_BALL, FRAME / SUB), rb = respond(Bb, ib, ia, uA, E_BALL, FRAME / SUB);
+        const ra = respond(A, ia, ib, uB, E_BALL, FRAME / SUB), rb = respond(Bb, ib, ia, uA, E_BALL, FRAME / SUB, ra.hit ? ra : null);
         // the grip between them (throw, spin passed on): where they touch, their surfaces slide across each other at
         // s, along the horizontal t = ŷ × n, from the motions across the line of centres and both side spins (each tells
         // the other its side spin with its motion). Friction pulls against s, up to the grip (gripOf, at their sliding speed) times the push, and stops the
