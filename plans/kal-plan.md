@@ -84,3 +84,41 @@ assembly answers the series' question and would claim nothing new (R1598).
 ## Runs
 
 (Results below this line.)
+
+### Run 1 (11 December 2026): killed on P1 (the band); P1 under the even turn, P2, P3, P4 hold
+
+`runs/kal/kal.py`, output `runs/kal/kal.txt`; numpy, scipy, mpmath (30 digits). Each cell's information and error in
+closed form: under T1 the antiderivative of F is (2/π) Im Li₂(i e^{u − ln c}), checked against direct quadrature on
+four cells to 16 digits before the run; under T2 piecewise polynomials. For K = 512 the split scan took every 8th n and
+K/2 ± 8; a check after it (below) scanned K/2 ± 48 one by one.
+
+- **P1: holds under T1, killed under T2.** Under the even turn the best n is K/2 by both criteria at every K, both
+  criteria monotone away from it; all in the near field holds 2.403677, 3.477098, 4.494342, 5.498590 bits at K = 8, 32,
+  128, 512, equal to 1 + ½ log₂(K − 1) to six places, and its error 0.4637, 0.4014, 0.3832, 0.3777 falls to the
+  predicted floor ½ E[|u − ln(1 + √2)| : u > 0] = 0.375476 and not below. Under the band T2 the best n is K/2 at K = 8
+  and 32 but not always beyond: at L = 2, K = 128 n = 61 (and its mirror 67) holds 6.635958 bits against K/2's 6.624183
+  and errs 0.010895 against 0.011085; at L = 5, K = 512 n = 219 (and 293) holds 7.968338 against 7.965721; at L = 2,
+  K = 512 E is least at n = 253 (0.002767 against 0.002773). The curves are symmetric (n and K − n agree to all digits)
+  but bumpy: the band's hard edges at ±L fall between the slots, so as n moves a slot crosses an edge and a cell empties
+  or fills, and a mirror pair off the centre wins. The symmetry argument gave mirror pairs, not a centred best; it holds
+  only where the score is smooth in n, as under the heat. The losses are small (at most 0.012 bits, 1.7% in error), but
+  KK fires as written.
+- **P2: holds.** The target's equal-mass slots hold exactly log₂ K bits and put below the corner 1, 7, 28, 114 (c = e;
+  predicted 1.795, 7.181, 28.725, 114.902) and 0, 2, 10, 43 (c = e²; predicted 0.685, 2.740, 10.962, 43.846): the
+  floor of the prediction, within one slot. The best split by I has n = 2, 7, 29, 115 and 1, 3, 11, 44. The half split at
+  H = 1 falls short of log₂ K by 0.340, 0.346, 0.3466, 0.3466 (c = e) and 1.187, 1.248, 1.2514, 1.2516 (c = e²), settling
+  to an amount set by c.
+- **P3: holds.** C holds log₂ K bits exactly (off 0.0). Its error in levels 0.2739, 0.0901, 0.0279, 0.00834; the best
+  (Lloyd for absolute error, from the √-density compander) 0.2439, 0.0663, 0.01697, 0.00427, K·E_best settling at 2.18
+  (a 1/K law); the compander within 0.05% of the best; E_C/E_best 1.12, 1.36, 1.65, 1.96, rising about 0.27 for each
+  factor 4 in K (as ln K). The best-for-error slots hold 2.88, 4.80, 6.77, 8.76 bits, less than C's.
+- **P4: holds.** Under the band, levels at L* = L hold exactly log₂ K and err L/(2K); C falls short of log₂ K by
+  0.05–0.38 bits at L = 2, 0.60–1.03 at L = 5, 1.11–3.19 at L = 10, and errs more in every case (at L = 10, K = 512,
+  0.468 against 0.0098).
+
+What it means. For the stage's own target the answer to Tom's question is as predicted: half near and half far; any
+other split is the half split at a moved corner (the zoom, or an object's own extent); the Cauchy's spacing holds the
+most information, and the least error in levels wants slots spread farther out. The kill is the band's: with hard edges
+nothing makes the centre best, and a slightly lopsided split wins by little. All pieces are known (maximum entropy,
+Bennett and Panter–Dite, the series' corner and zoom); a reproduction of them on Tom's question, nothing new claimed.
+
