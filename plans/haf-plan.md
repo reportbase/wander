@@ -92,3 +92,30 @@ hard one, not a safe one.
   the snapshots and the seeds, a₂ is negative and within 0.015 of −0.027 (e = 0.9) and −0.019 (e = 0.95).
 - Reading: the share of logged contacts with no moment of contact found inside the tick (an overlap carried over and
   pushed apart), where a contact might be counted that a collision law would not count.
+
+### Run 2 (11 December 2026; `runs/haf/haf2.mjs`, `runs/haf/run2.txt`)
+
+- **H6: holds at e = 0.95 and is killed at e = 0.9.** Pooled over sixteen seeds: −0.04817 against −0.04852 (−0.73%) at
+  e = 0.95, and −0.09333 against −0.09436 (−1.09%) at e = 0.9. The standard errors of the seeds' mean slopes are 0.30% and
+  0.29%, so both shortfalls are real (2.4 and 3.7 standard errors). Against the plain (1 − e²)/2 they are −1.19% and −1.75%.
+- **H7 holds.** a₂ over [2τ, 4τ] was −0.0334 ± 0.0064 at e = 0.9 (theory −0.027) and −0.0133 ± 0.0051 at e = 0.95 (theory
+  −0.019). The sign and size are van Noije and Ernst's.
+- Reading: of 119,699 and 232,603 contacts logged, none was an overlap carried over. Every contact was found at its own
+  moment inside the tick (h + v = 1 exactly), so nothing was counted that a collision law would not count.
+- Checked after the run, not part of a verdict (`runs/haf/haf2-read.mjs`, `run2-read.txt`): the slope by thirds of c,
+  against the corrected value, was −0.60%, −1.75%, −0.76% at e = 0.9 and −0.30%, −0.79%, −1.27% at e = 0.95. The first third
+  is nearest in both, but the thirds are noisy and not monotonic at e = 0.9. That is consistent with velocity correlations
+  building up as the gas cools (each contact losing less, as MRB found near the shear instability), but it does not show
+  them.
+
+### What HAF shows
+
+The engine's contact keeps physics honest. Elastic, it loses nothing over 18,000 contacts (3.6e−15), and every contact is
+met at its exact moment within the fixed tick. Inelastic, the gas cools as Haff's law says. By the clock it is within 5% at
+4τ (the exponent −1.94 and −1.95 against −2), the clock running slow by Enskog's contact rate (−2.5%) plus the per-contact
+shortfall. Per contact it is within 0.7–1.1% of (1 − e²)/2 with a₂'s correction, and a₂ itself is reproduced. That
+reproduces Haff 1983 in two dimensions on the engine every table game uses, a fixed-tick integrator rather than MRB's
+event-driven one. A small shortfall per contact (0.7% at e = 0.95, 1.1% at e = 0.9, growing as e falls) remains beyond
+molecular chaos with a₂. The cause was not found: correlations between colliding discs are the known candidate and the
+reading leans that way without showing it. Run 2's bound was chosen after run 1, so its one pass (e = 0.95) is weak
+evidence on its own.

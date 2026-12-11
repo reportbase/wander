@@ -2077,6 +2077,13 @@ square root. In three dimensions whether two balls touch is still one sum on the
   sphere the temperature falls by (1 − e²)/3 of itself to 0.8% wherever the gas stays even (Haff 1983). Density,
   diameter and pair correlation leave the count; the clock needs them all, and near the clustering instability goes
   wrong about twice as far as the count does. The count is unmoved by scaling (contacts counted, no unit), the clock an amount.
+  The pool engine's own fixed tick (HAF; 443 smooth discs, no cloth, square walls that take nothing) does the same in two
+  dimensions. Elastic, it loses nothing over 18,000 contacts (3.6e−15), each met at its exact moment within the tick.
+  Inelastic, it cools as Haff's law, by the clock within 5% at four times τ (exponent −1.94 and −1.95 against −2), slow by
+  Enskog's contact rate (−2.5%) and the count's shortfall. Per contact per disc it falls by (1 − e²)/2 with a₂'s correction
+  less 0.7% (e = 0.95) and 1.1% (e = 0.9), the shortfall real at sixteen seeds and growing as e falls, its cause not found.
+  a₂ itself came out −0.033 and −0.013 against −0.027 and −0.019. [simulation: HAF runs 1–2; Haff 1983 reproduced in 2D,
+  per contact killed at e = 0.9 by 1.09% against a 1% bound]
 - **Holding a world by distance.** A hard-disc gas held as a window of discs round the standpoint and, beyond it, totals in
   cells growing with distance, against a referee computing every disc (Enskog's contact rate to 0.1%, Henderson's
   equation of state, Henderson 1975): the view's density, warmth and contacts within 0.3%, for the work of the window,
