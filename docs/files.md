@@ -514,6 +514,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   LHY run 1 (10 Dec 2026): killed on P1, the hyperbolic improper at two flashes as Gull's is; only dκ/κ is proper
   there and its intervals are calibrated at every N (0.946–0.952, N = 2–30); Gull's over-covers, the hyperbolic
   under-covers. `runs/lhy/`; physics §13.4's lighthouse item, SPN.
+  KAL plan (11 Dec 2026, Tom: "then there problem of where to allocate K, all in the near field or split between near
+  and far field or some other split", then "yes, write the plan"): `plans/kal-plan.md`, K slots split near and far and
+  spaced within each, under the even turn and a band of levels, by information and by error in levels; kill KK.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or
