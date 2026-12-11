@@ -1,0 +1,23 @@
+K1 g=1: pieces 15, ln r mean -0.589 sd 0.374 skew -0.7525 excess kurtosis -0.8459
+K1 g=2: pieces 57, ln r mean -1.247 sd 0.599 skew -0.5975 excess kurtosis -0.2043
+K1 g=3: pieces 193, ln r mean -1.909 sd 0.794 skew -0.5035 excess kurtosis -0.1504
+K1 g=4: pieces 680, ln r mean -2.581 sd 0.960 skew -0.4460 excess kurtosis -0.2727
+K1 g=5: pieces 2349, ln r mean -3.217 sd 1.086 skew -0.4210 excess kurtosis -0.2603
+K1 g=6: pieces 8273, ln r mean -3.857 sd 1.208 skew -0.4153 excess kurtosis -0.1675
+K1 g=7: pieces 28943, ln r mean -4.484 sd 1.301 skew -0.4017 excess kurtosis -0.0810
+K1 g=8: pieces 101502, ln r mean -5.121 sd 1.396 skew -0.3869 excess kurtosis -0.0340
+K1 |skew(8)/skew(2)|: 0.648 holds
+K2 local slope at the small end -0.153, at the large end -1.402, change 1.249 holds
+  draw 0.53 seed 11: 12 charges, 49.8 s, 582 pieces, 0 breakable left, 100.0% between floor and breakable
+  draw 0.53 seed 12: 13 charges, 56.9 s, 581 pieces, 0 breakable left, 100.0% between floor and breakable
+  draw 0.53 seed 13: 15 charges, 64.5 s, 596 pieces, 0 breakable left, 100.0% between floor and breakable
+  draw 0.53 seed 14: 12 charges, 50.4 s, 583 pieces, 0 breakable left, 100.0% between floor and breakable
+draw 0.53: 2342 pieces, 0 of 0.44 R or more, share between floor and breakable 100.0%, cumulative slope over 0.44–1 R NaN
+  draw 1 seed 11: 9 charges, 37.2 s, 608 pieces, 0 breakable left, 100.0% between floor and breakable
+  draw 1 seed 12: 9 charges, 38.4 s, 574 pieces, 0 breakable left, 100.0% between floor and breakable
+  draw 1 seed 13: 10 charges, 42.8 s, 607 pieces, 0 breakable left, 100.0% between floor and breakable
+  draw 1 seed 14: 14 charges, 60.7 s, 612 pieces, 0 breakable left, 100.0% between floor and breakable
+draw 1: 2401 pieces, 0 of 0.44 R or more, share between floor and breakable 100.0%, cumulative slope over 0.44–1 R NaN
+K3 share between floor and breakable (draw 0.53): 100.0% holds
+K4 slope difference, draw 0.53 against 1: NaN KILLED
+K5 uniform draw's slope from −1.59: NaN KILLED
