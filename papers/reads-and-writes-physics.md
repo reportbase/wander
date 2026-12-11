@@ -2098,6 +2098,11 @@ square root. In three dimensions whether two balls touch is still one sum on the
   at 0.64) and brings the pressure within 0.9%. The fixed tick's limit in a dense fluid is a disc's second contact in a
   tick, met late and pushed apart in place, momentum and energy kept, a little pressure lost. [simulation: EOS runs 1–2;
   the equation of state reproduced; E1, E3 and E4 killed in run 1, one an edge in the engine at τ = tick]
+  Met at their moments instead (EVD: the engine's own `meet` and `han` placed by an event scheduler, 21 million contacts),
+  nothing is lost (5e−14), none is met late, and the pressure is about 0.8% ± 0.3% under the thermodynamic limit, the same
+  as at half the tick. The tick's own loss is removed, and what remains is the set-up's (a walled box 49 diameters wide, two
+  thousand discs), not the contact's. [simulation: EVD run 1; V2 killed at two of three fillings by 1.2% and 1.6% against
+  0.75%]
 - **Holding a world by distance.** A hard-disc gas held as a window of discs round the standpoint and, beyond it, totals in
   cells growing with distance, against a referee computing every disc (Enskog's contact rate to 0.1%, Henderson's
   equation of state, Henderson 1975): the view's density, warmth and contacts within 0.3%, for the work of the window,
