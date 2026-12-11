@@ -38,6 +38,11 @@ const RATIO = {
     pock: 0.85 / TOP0.R, sideOff: 0.2 / TOP0.R,
     // games' crowded tables (Nov 29): the grid's cell past the widest pair's reach, of the widest ball
     cellPad: 0.05 / TOP0.R,
+    // breaking and blasting (11 Dec 2026, DEM, plans/dem-plan.md): a breakable ball splits when one contact changes its speed by more
+    // than `breakV` of √(GR); a piece under `minFrag` of R is dust and leaves the table; the pieces fly apart at `splitV` of the speed
+    // change; a charge's ring has the reach `blastA` R at one time unit √(R/G) for a charge of size 1, the gas behind it moving at
+    // `blastFlow` of the ring's speed (2/(γ + 1), γ = 1.4), no ball pushed faster than `blastMax` √(GR); the ring stops past `blastEnd` R
+    breakV: 2.2, minFrag: 0.22, splitV: 0.35, blastA: 4, blastFlow: 0.833, blastMax: 7, blastEnd: 14,
 };
 let R, G, R_TIP, LX, LZ, FRAME, SUB, MU, MU_S, MU_SP, E_BALL, E_TABLE, MU_TIP, CUSH_H, EPS, BOUNCE, HEAD, E_RAIL, MU_RAIL, POCK;
 let ABS_SLIP = false;   // X1b: the slip threshold left an absolute amount (10⁻¹² units a second), for the scale test only
@@ -219,6 +224,9 @@ function meet(A, Bb, log, touch) {   // touch: the event integrator (EVT) calls 
             A.wx += ft.ua[0]; A.wz += ft.ua[2]; Bb.wx += ft.ub[0]; Bb.wz += ft.ub[2];
             A.x += ft.ax * ra.tau; A.z += ft.az * ra.tau; Bb.x += ft.bx * rb.tau; Bb.z += ft.bz * rb.tau;   // moved with it since contact
         }
+        // a breakable ball (DEM) keeps the largest change one contact made to its speed, for `breakUp` to read between ticks
+        if (A.brk && ra.hit) A.jolt = Math.max(A.jolt || 0, Math.hypot(ra.du[0], ra.du[1]) * A.r);
+        if (Bb.brk && rb.hit) Bb.jolt = Math.max(Bb.jolt || 0, Math.hypot(rb.du[0], rb.du[1]) * Bb.r);
     }
 }
 // ══ a contact with a ball off the cloth (a jump): the pair reads h + v = (r_a + r_b)/d with d through the air, height
@@ -343,6 +351,64 @@ function own(B, h, onSink, onRail) {
             b.x += b.vx * tau; b.z += b.vz * tau;
         }
     }
+}
+
+/* ══ BREAKING AND BLASTING (11 Dec 2026, DEM, plans/dem-plan.md; Tom: "yes, build demolition", for the games page's Demolition).
+   Two additions, each read from the pair, with no angle and no trigonometric call, and each a ratio of the top (RATIO), so a
+   table scaled by k breaks and blasts the same.
+   The split rule: a ball marked `brk` keeps the largest speed change a contact gave it (`jolt`, set in meet). `breakUp(B, rnd)`,
+   called between ticks, splits each one jolted past RATIO.breakV·√(GR) into pieces whose volumes add to its own (Σr³ = r³),
+   the shares drawn heavy-tailed (u^(1/b), b = 0.53, the belt's exponent, CAS run 1: a few big pieces and many small), a piece
+   under RATIO.minFrag·R dust that leaves the table (its share of the mass with it). Each piece leaves along an even direction,
+   drawn as a pair (a point of the square inside the unit circle, scaled to length 1: no angle), at RATIO.splitV of the jolt,
+   less the mass-weighted mean of those kicks, so the pieces carry the ball's own momentum and no more. A piece is `brk` too if
+   it is still larger than two dust grains, so rubble breaks again.
+   The blast ring: `charge(x, z, e)` makes a charge of size e (a pure number); `blastStep(B, c, h)` grows its ring by
+   Sedov–Taylor, ρ = RATIO.blastA·R·e^(1/5)·(t/√(R/G))^(2/5) (TAY run 1: R ∝ t^(2/5) found in Taylor's own frames to −4.75%
+   in the constant), and a ball the ring reaches for the first time is pushed out along its pair from the charge at the gas's
+   speed behind the front, RATIO.blastFlow·dρ/dt (dρ/dt = (2/5)·ρ/t), times R/r (a push on its face, its mass as r³), capped at
+   RATIO.blastMax·√(GR), and jolted by it. The ring ends past RATIO.blastEnd·R. ══ */
+const DUST_B = 0.53;
+function evenPair(rnd) { for (;;) { const x = 2 * rnd() - 1, z = 2 * rnd() - 1, q = x * x + z * z; if (q > 1e-6 && q <= 1) { const l = Math.sqrt(q); return [x / l, z / l]; } } }
+function breakUp(B, rnd, onBreak) {
+    const lim = RATIO.breakV * Math.sqrt(G * R), dust = RATIO.minFrag * R, made = [];
+    for (const b of B) {
+        if (!b.brk || b.sunk || !(b.jolt > lim)) { b.jolt = 0; continue; }
+        const k = 2 + Math.floor(rnd() * 4), w = []; let sw = 0;
+        for (let i = 0; i < k; i++) { const x = Math.pow(1 - rnd(), 1 / DUST_B) + 1e-3; w.push(x); sw += x; }
+        const P = [];
+        for (let i = 0; i < k; i++) { const r = b.r * Math.cbrt(w[i] / sw); if (r >= dust) P.push({ r, m: b.m * (r / b.r) ** 3, u: evenPair(rnd) }); }
+        const vx0 = b.vx, vz0 = b.vz; b.sunk = true; b.broke = true; b.vx = b.vz = b.vy = b.wx = b.wy = b.wz = 0;
+        if (!P.length) { onBreak && onBreak(b, []); continue; }
+        const kick = RATIO.splitV * b.jolt; let M = 0, mx = 0, mz = 0;
+        for (const p of P) { M += p.m; mx += p.m * p.u[0] * kick; mz += p.m * p.u[1] * kick; }
+        mx /= M; mz /= M;
+        const pieces = P.map(p => {
+            const q = { ...ballOf(b.n, b.x + p.u[0] * (b.r - p.r), b.z + p.u[1] * (b.r - p.r)), r: p.r, m: p.m, col: b.col, brk: p.r >= 2 * dust, jolt: 0, piece: true, from: b.from || b };
+            q.vx = vx0 + p.u[0] * kick - mx; q.vz = vz0 + p.u[1] * kick - mz; return q;
+        });
+        made.push(...pieces); onBreak && onBreak(b, pieces);
+    }
+    for (const q of made) B.push(q);
+    return made;
+}
+const charge = (x, z, e = 1) => ({ x, z, e, t: 0, rho: 0, done: false, hit: new Set() });
+function blastStep(B, c, h) {
+    if (c.done) return c;
+    const T = Math.sqrt(R / G); c.t += h;
+    c.rho = RATIO.blastA * R * Math.pow(c.e, 0.2) * Math.pow(c.t / T, 0.4);
+    const front = 0.4 * c.rho / c.t, cap = RATIO.blastMax * Math.sqrt(G * R);
+    for (const b of B) {
+        if (b.sunk || b.fixed || c.hit.has(b) || (b.from && c.hit.has(b.from))) continue;   // a piece of a ball the ring has passed is behind it
+        const dx = b.x - c.x, dz = b.z - c.z, d = Math.sqrt(dx * dx + dz * dz);
+        if (d > c.rho + b.r) continue;
+        c.hit.add(b);
+        const v = Math.min(cap, RATIO.blastFlow * front * R / b.r), u = d > 0 ? [dx / d, dz / d] : [1, 0];
+        b.vx += v * u[0]; b.vz += v * u[1];
+        if (b.brk) b.jolt = Math.max(b.jolt || 0, v);
+    }
+    if (c.rho > RATIO.blastEnd * R) c.done = true;
+    return c;
 }
 
 /* ══ EVENTS: the same physics placed at its moments (4 Dec 2026, EVT, plans/evt-plan.md; Tom: "proceed", after PEB found the

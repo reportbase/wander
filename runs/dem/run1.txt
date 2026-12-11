@@ -1,0 +1,6 @@
+M2 momentum, worst over 1000 breaks, of m_b·√(GR): 1.13e-15 holds
+M3 volume (pieces + dust), worst relative: 6.58e-16 ; pieces under the floor: 0 of 3506 holds
+M4 ring ratio at 32t: 4.000000000000000  size 32 over 1: 2.000000000000000 holds
+M5 scaled scene: balls and pieces 140 and 140 ; worst place difference of a table length: 0.00e+0 holds
+M6 trigonometric calls in the two scenes (breaks, ring, tick): 0 holds
+M7 reading: cumulative slope of the pieces' radii (of the parent), 0.25 to 0.8, over 2644 pieces: -1.419 (−3b = −1.59 for a cascade)
