@@ -2210,6 +2210,14 @@ pull is not a read, and whether distance alone culls it is physics: over a sheet
 finite, and in evenly filled space it has no value until a way of summing is chosen (*Reads and Writes in Physics*
 §6.4.1, "Where distance alone culls a pull"; R1576).
 
+**K is the capacity to read** (Tom, R1628: "k is the capacity to read.    physical objects only know there own extent or
+capacity to read.  the light house knows it's own shadow."; "I think analysis of k relative to cauchy is what makes our
+thesis operational and different than those without."). A physical object holds its own extent and its K, never N and
+never its place among others: the lighthouse holds its shadow, half within its distance y of its foot and half beyond.
+Set against the Cauchy, K turns the framing into decisions with measured answers, the next paragraph's; those who use the
+Cauchy as a source to code (quantizers) or use the corner and the logarithm without it (tapered numbers, foveated
+sampling) were searched and do not set it down so (physics §13.4, "K against the Cauchy").
+
 **Where the K go** (KAL run 1, 11 December; Tom: "then there problem of where to allocate K, all in the near field or
 split between near and far field or some other split"; `plans/kal-plan.md`). Of a read's K slots, for a target evenly
 turned (the heat), half go home to the corner and half the corner to the horizon: every other split holds less and

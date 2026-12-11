@@ -520,6 +520,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   KAL run 1 (11 Dec 2026, Tom: "yes, run it"): killed on P1 under the band (hard edges, a mirror pair off half wins
   by little); under the even turn half and half, another split a moved corner, the Cauchy's slots the most bits but not
   the least error in levels; a band wants levels. `runs/kal/`; *Reads and Writes* §5, "Where the K go"; SPN.
+  R1628 (11 Dec 2026, Tom: "k is the capacity to read", "the light house knows it's own shadow", "I think analysis of k
+  relative to cauchy is what makes our thesis operational and different than those without.", then "yes, do both"): K is
+  the capacity to read; an object knows only its own extent and K; K against the Cauchy makes the thesis operational,
+  "different" claimed only as far as searched. The fourth search (physics §13.4, "K against the Cauchy"): Cauchy-source
+  quantizers (comparable, K a rate on a source), posits and Schwartz's log(z + a) (the corner and the logarithm, no
+  Cauchy named). *Reads and Writes* §5, SPN, a CLAUDE.md line.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or
