@@ -3,7 +3,7 @@
 # the near field deep and the far field bright, the cull in the data:
 #   the whole sky to G < 7; within 12 deg, 7 <= G < 11; within 3 deg, 11 <= G < 14; within 0.75 deg, 14 <= G < 17.
 # Columns: ra, dec (deg, ICRS, epoch 2016.0), G (mag), BP - RP (mag, blank where Gaia has none).
-# Gaia data: ESA/Gaia/DPAC, licence CC BY-SA 3.0 IGO. Run: python3 -I fetch.py  (writes stars.tsv beside it)
+# Gaia data: ESA/Gaia/DPAC, licence CC BY-SA 3.0 IGO. Run: python3 -I fetch.py  (writes res/sky-stars.tsv, which the site serves; runs/ is kept off it)
 import urllib.parse, urllib.request, hashlib, os, time
 T = 'https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY='
 F0 = (56.871, 24.105)
@@ -31,5 +31,5 @@ for cond, r in layers:
     print(cond, r, len(lines))
 here = os.path.dirname(os.path.abspath(__file__))
 body = '# Gaia DR3 (ESA/Gaia/DPAC, CC BY-SA 3.0 IGO): ra dec G bp_rp; layers about Alcyone, see fetch.py\n' + '\n'.join(rows) + '\n'
-open(os.path.join(here, 'stars.tsv'), 'w').write(body)
+open(os.path.join(here, '..', '..', 'res', 'sky-stars.tsv'), 'w').write(body)
 print('stars', len(rows), 'bytes', len(body.encode()), 'sha256', hashlib.sha256(body.encode()).hexdigest())
