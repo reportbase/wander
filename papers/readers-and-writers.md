@@ -129,7 +129,7 @@ Einstein–Infeld–Hoffmann equations come out exactly and the double pulsar's 
 without it; the sum taken at the moment instead of on arrival misses by 17.8σ. Both roads stop at the same places: the
 tensor and the second-order source are put in rather than derived from the faces, and radiation and strong fields are not
 reached. The account is in *Reads and Writes in Physics* §6.4.2
-and §13.4; the picture of reads all the way down, R1621, in "Two cycles, one stage" below. **Checked** (exact; Cassini
+and §13.4; the picture of reads all the way down, R1621, in "One cycle, one stage, many plays" below. **Checked** (exact; Cassini
 measured).
 
 **The DHV's flaws** (R1625; Tom: "Withdraw r1616.  Dhv has many flaws, let's not pretend that it does not", then "Add
@@ -217,7 +217,7 @@ universe. In see it now as density maps interacting, over the entire sweep, not 
 interacting."; "I literally used to think the sweet was a walk.") A reading, not a result. If the sweep is a density
 map and not a path (R1584), the unit of a read is a whole map, every slope at once, and what meets in the world is
 whole maps, not points moved one at a time: a read's map meets paint left by writes (the read–write cycle), and
-gravity's take at a place has the stage's form laid on a plane (R1240). The mathematics already works map to map.
+a pull read at a place, laid on a plane, has the stage's form (R1240, R1632). The mathematics already works map to map.
 A change of standpoint carries the whole Cauchy into another whole Cauchy, its centre and width m + iγ (§2, "The
 standpoint and its closure"); composing by tangent addition, s ⊕ a, carries a map to a map; and two quantities each
 spread by a Cauchy add to one spread by a Cauchy whose widths add, γ₁ + γ₂ (the Cauchy is stable): two whole maps make
@@ -396,7 +396,7 @@ paint's median, the median direction of what arrives, is computed, by holding th
 of writes is always a record of what has happened (R1049), and the least it can carry forward is a running mean, a sum and
 a count; an exact median of a history needs more, information about how the whole past is spread (Munro and Paterson). The
 two axes interlock: the present alone does not force a median (amounts held at one moment can be averaged with no history,
-as gravity's take at a place is, §7); the present facing an open horizon does. A compressed history of writes carries its
+as a pull's payload at a place is, §7); the present facing an open horizon does. A compressed history of writes carries its
 mean exactly, in two numbers and whatever the order the writes came in, and that mean narrows as writes accumulate only
 for amounts with a finite first moment; for slopes running to a horizon it never settles. A median it carries only
 approximately: a tracker of five numbers (P², Jain and Chlamtac 1985) narrows as the count grows only while the stream
@@ -434,25 +434,22 @@ R230), and a step taken between them is the write (§7.1 of the physics paper); 
 not the pivot, and gives none (R1595). How a reader holds its pivots, a link carried or a step taken, is its adaptation,
 not the geometry's and not the universe's: the stage is laid by any two points taken, whoever takes them (R1560).
 
-*Two cycles, one stage* (R1484; review 7). A take fails every test that defines a read (D2): it has no face, holds both
-hemispheres, is a sum and moves under scaling. So the hypothesis is two claims, kept apart:
-- a **take–write cycle** for dynamics with no face: each thing takes the sum at its place and writes its own change;
-- a **read–write cycle** for faced observation: a read focuses on a pick, a write records it.
+*One cycle, one stage, many plays* (R1484; review 7; since R1632 one cycle). The read is the stage to various plays (R1632; Tom: "why call it take, its just a read of a payload", then "yes.   read is the stage to various plays,"). What R1484 set apart as a take, failing every test that defines a read (D2: no face, both hemispheres, a sum, moved by scaling), fails them in its payload, not in its read: a pull is its parts' faced reads with their payloads summed, and the faces cancel in the sum (R1621, R1624). So the hypothesis is one **read–write cycle**, played two ways, kept apart where the plays differ:
+- dynamics with no single face: each thing reads at its place, its payload the sum of what arrives, and writes its own change;
+- faced observation: a read focuses on a pick, a write records it.
 
 What joins them is the stage and the pool, nothing more. Both lay what is even over directions from a point (§7,
-"Cauchy, then the inverse square, then gravity"). Both act on the one pool of writes: a take's writes are what a read
-meets, and a read's writes are among what a take sums. The evidence below is sorted by which cycle it bears on.
+"Cauchy, then the inverse square, then gravity"). Both act on the one pool of writes: what a pull's read writes is what a look meets, and a look's writes are among what a pull's payload sums. The evidence below is sorted by which play it bears on.
 
-*Where a take's lack of face comes from* (R1621; Tom: "Each discrete thing concists of discrete things.  That's were the no facing comes from..   but let's say when you get down to the    smallest discrete thing, it has a facing and is an shv and uses cautchy to focus the take."). Each discrete thing consists of discrete things. A
-composite's take is its parts' faced reads summed, and summed over every orientation the faces cancel: Lambert's cosine
+*Where a pull's lack of face comes from* (R1621; Tom: "Each discrete thing concists of discrete things.  That's were the no facing comes from..   but let's say when you get down to the    smallest discrete thing, it has a facing and is an shv and uses cautchy to focus the take."). Each discrete thing consists of discrete things. A
+composite's pull is its parts' faced reads, their payloads summed, and summed over every orientation the faces cancel: Lambert's cosine
 over every orientation is π in every direction (RAD), so what is left has no face, holds both hemispheres and carries an
-amount. The take is the composite's. The smallest discrete thing has an orientation and a face and is an SHV: its take is
-laid on the stage through that face. The one smallest oriented thing physics knows exactly, spin-½, has
+amount. The sum is the composite's payload; every read in it stays faced (R1632). The smallest discrete thing has an orientation and a face and is an SHV: its read is laid on the stage through that face. The one smallest oriented thing physics knows exactly, spin-½, has
 (1 + n·u)/2 = 1/(1 + t²) at half-slope t from its orientation n: Born's probability that a spin prepared along n is found
 along u when measured along u, a weight of that measurement, not a response of the spin to whatever arrives from u
 (whether a pull goes through it was FRS's question, and measurement answers no: a spin's weight does not change with
 its orientation toward the Sun, the Earth or the galactic centre, to 10⁻²¹ of what that would give). Its orientations summed are the faceless unpolarized state (SML). For
-composites the two cycles stay apart as above; at the smallest scale the take is a read.
+composites the two plays stay apart as above; at every scale it is a read (R1632).
 
 *Orientation is the direction faced* (R1623, R1624; Tom: "This treats totally makes facings click for me.  Facings are just the direction something is  faced, you can't face all directions at one.  A child knows that.  Thats why gravity is thought this be weird, it does not have a facing, but it actually does, it's just that the facings cancel each other out"; then "Shv is all about the face, dhv regards it as secondary"; the word settled by R1624, "Orientation, go ahead with all
 of it"). Orientation is the direction something faces, and nothing faces every direction at once. A facing stays what it
@@ -472,7 +469,7 @@ notice if the cancellation were not complete. **Reading.**
 
 *The aggregation law* (R1624). What is summed, and when the sum has no face, stated once. At a point p, each smallest
 thing i, of orientation nᵢ, reads along each direction u of the hemisphere about nᵢ the paint met along the ray,
-P(u) = ∫ paint dr (the mass, ∫ρ dr; or the whole source, ∫T_μν dr), weighted by its face w(nᵢ·u). The take at p is
+P(u) = ∫ paint dr (the mass, ∫ρ dr; or the whole source, ∫T_μν dr), weighted by its face w(nᵢ·u). The pull at p, its payload summed, is
 Σᵢ ∫ w(nᵢ·u) P(u) u dΩ, each hemisphere in its own slopes, where dΩ = ds₁ ds₂/(1 + |s|²)^{3/2}. A volume seen from p is
 r² dr dΩ, so ∫ P(u) u dΩ = ∫ ρ (x − p)/|x − p|³ dV: the inverse square comes from that change of variables, not put in
 (GEQ, SHF). The sum is faceless when W(u) = Σᵢ w(nᵢ·u) is the same for every u: for the spin face (1 + n·u)/2 when the
@@ -506,17 +503,16 @@ them apart and reaches the same numbers. In the physics paper, §8.1. **Reading.
 **What already stands behind it.**
 - *Built, for the read–write cycle:* the pool engine played from inside each ball (POL, ENG): each ball reads the others' directions and writes
   its own contact at h + v = 1, and the game is the referee's to rounding (§1, "The engine, audited").
-- *Exact, for the take–write cycle (RWC has no read in it):* gravity as the cycle (RWC, §7): each body takes the pull at its place from the others' current writes (a
-  take, not a read, R1435) and writes a step; every finite cycle keeps momentum and angular momentum exactly, its energy in a band and its orbit's
+- *Exact, for the read–write cycle played by a pull (RWC):* gravity as the cycle (RWC, §7): each body reads the pull at its place from the others' current writes (a read of a summed payload, R1632; R1435's take) and writes a step; every finite cycle keeps momentum and angular momentum exactly, its energy in a band and its orbit's
   precession shrinking as the step squared, Newton's closed ellipse the limit. One oscillator's cycle is an exact
-  rational turn, cos φ = 1 − (ωh)²/2. Take-then-write and write-then-take are one cycle begun half a cycle apart, so no first
+  rational turn, cos φ = 1 − (ωh)²/2. Read-then-write and write-then-read are one cycle begun half a cycle apart, so no first
   term is observable inside it. Sources: Hamiltonian splitting; Ruth 1983. The
   clean kick and drift is the separable case, a pull that depends only on places; a force that depends on velocity (a
   magnetic one) or relativistic gravity needs other splittings (Boris's for the first), so RWC shows the cycle for
   Newtonian gravity, not for every force (R1435). And RWC steps every body on one shared tick, using every place at
   the same moment: that tick is the DHV's, as ENG and PEB found for the pool engine. Without it (RWC runs 3–4, R1464, R1466; Laplace 1805):
-  - takes of the partner's place made late, at a finite speed c, break angular momentum secularly, at
-    4π(μ/M)(v_rel/c) an orbit, and momentum for unequal masses; a take of place alone fails at first order;
+  - reads of the partner's place made late, at a finite speed c, break angular momentum secularly, at
+    4π(μ/M)(v_rel/c) an orbit, and momentum for unequal masses; a read of place alone fails at first order;
   - aimed where the partner is carried (its place and velocity taken), the error falls to third order in the run. In
     general relativity nothing aims. The aberration is almost exactly cancelled by velocity-dependent terms of the
     interaction itself, and the leftover is radiation reaction (Carlip 2000). Surviving a finite speed needs velocity
@@ -525,23 +521,19 @@ them apart and reaches the same numbers. In the physics paper, §8.1. **Reading.
     kick is one equal and opposite impulse. A pair's two bodies still share that pair's tick, so this is no global N-body
     clock, not independent clocks for each body. With T₈ the figure-eight orbit's period, its energy ran away at steps of T₈/500 and T₈/1000 and stayed in a
     first-order band from T₈/2000. The time each impulse is taken in is still common.
-- *Expected, untested:* that natural processes sort the same way, their continuous dynamics a take (a read where there is a
-  face, R1435) and their discrete results writes (R1062).
+- *Expected, untested:* that natural processes sort the same way, their continuous dynamics a read (R1632) and their discrete results writes (R1062).
 
 **What it would take to fail.** The hypothesis predicts no new physics (R1229). Its one handle on data is a bound: if the
 world steps, a finite tick leaves its own leftover (in RWC a precession per orbit in the step squared); that limits a
-tick and finds none. It fails as an account wherever a write is found with no read or take behind it, or a look with no
-focus (a look's focus is the direction picked: R1319). A take's focus is its place (R1345), so that clause cannot fail
-for a take; the handle is the first clause and the tick's bound. A stochastic event, a nucleus decaying, is the case the
-first clause has to meet: what read or take sets when it happens is not given here (R1435).
-**The handle, with numbers** (TCK, `plans/tck-plan.md`, R1503). A finite take–write tick turns the periapsis back by
+tick and finds none. It fails as an account wherever a write is found with no read behind it, or a look with no
+focus (a look's focus is the direction picked: R1319). A pull's read is focused on its place (R1345), so that clause cannot fail for a pull; the handle is the first clause and the tick's bound. A stochastic event, a nucleus decaying, is the case the
+first clause has to meet: what read sets when it happens is not given here (R1435).
+**The handle, with numbers** (TCK, `plans/tck-plan.md`, R1503). A finite read–write tick turns the periapsis back by
 C(e)·(2πh/P)² an orbit, C(e) a fixed number at each eccentricity (−1.81 at Mercury's, −3.95 at e = ½). Mercury's
 perihelion, which the INPOP10a ephemeris allows to move only 0.6 mas a century beyond what is modelled, puts the tick
 under 3·10⁻⁷ of the orbit (2.4 s); the double pulsar, whose periastron advance agrees with GR to 2.6·10⁻⁵, puts it under
-0.05 s. Late takes are bounded too: a take from where the partner was drives Earth's orbit out by a kilometre a year,
-thousands of times what the ephemerides allow (Laplace's argument, restated), while a take aimed at where the partner is
-carried passes by four orders or more. So the cycle, if the world takes it, has a tick far below these, and aims its
-takes ahead. Bounds, classical, and no tick found.
+0.05 s. Late reads are bounded too: a read from where the partner was drives Earth's orbit out by a kilometre a year,
+thousands of times what the ephemerides allow (Laplace's argument, restated), while a read aimed at where the partner is carried passes by four orders or more. So the cycle, if the world takes it, has a tick far below these, and aims its reads ahead. Bounds, classical, and no tick found.
 Open: whether the cycle has a first read (R1317); what sets a tick, if there is one; whether the limit is ever reached
 or the continuum is only the account.
 
@@ -579,7 +571,7 @@ of the following is cited from memory and is to be checked against its source.
 - *Causal sets* (Bombelli, Lee, Meyer and Sorkin 1987; Rideout and Sorkin 2000, sequential growth): spacetime as discrete
   elements born one at a time, each above some earlier ones, "order plus number equals geometry". Similar: a pool of
   discrete events growing one at a time, order before metric. Different: no read and no focus; a new element is placed by
-  a random growth law, not by a standpoint's take of the pool.
+  a random growth law, not by a standpoint's read of the pool.
 - *Gibson* (1979): the ambient optic array, the light at a point carrying the layout around it (§3). Similar: the read's
   side, the hemisphere painted. Different: it is about perception, and says nothing of writes.
 
@@ -834,9 +826,7 @@ and returns (steps 2–4). No circle is drawn, no angle is used, and no V or uni
   standpoint at one moment. *Reading*, the act, is anything continuous and unmoved by scaling had with nothing kept.
   Two looks held together at once, with nothing kept
   between them, are still reading (D3), though they are two reads and not one; closing a circle, with its π and 2π, is a join of several (D7), and a join is not a read. The read defined here is the faced read, the look: one
-  hemisphere, a facing, no amount. A place with no facing takes in every direction summed: a *take* (R1435): a pull, or any write at its place, every direction, an amount, a sum. A take is not
-  a read: it holds both hemispheres, carries an amount, is a sum and moves under scaling, failing every test that
-  defines a read here. "A read" in this paper always means the look.
+  hemisphere, a facing, no amount. A place whose parts face every way is read through each part's face, the payloads summed: a pull, or any write at its place (R1435 named it a *take*; R1632 retired the word: the read is the stage to various plays). Both hemispheres, the amount, the sum and the move under scaling are the payload's, never the read's. "A read" here means the faced read; where the play is a pull, it is named.
 - **D3. A distance in thumbs**, called a parallax extent, or *extent*, in this paper, is a gap across: d/H, or one
   distance against another, d₁/d₂. Scaling the world
   leaves it unchanged, as it leaves a read; but no single look holds it. Two looks held together give it, as a
@@ -849,7 +839,7 @@ and returns (steps 2–4). No circle is drawn, no angle is used, and no V or uni
   a thing, and what it gives is an extent. V\*/H, a party's true breadth in thumbs, is an extent. An extent is a relation
   between standpoints and named things in space; not every number had from two reads is one (§12, O9).
 - **D4. A write** is discrete and moved by scaling: a bounded thing with a size. A stone, a stride, a mark on a wall
-  and a metre bar are writes. A write has scale: it is registered in the world, discrete and moved by scaling, where other reads and takes can meet it. Most writes are things with mass, and so with a pull (§7, "A write's own heat"), but that is typical, not required (R1484, relaxing R1175): a stride, a dent or a notch is a write without being a body of its own. A thought, a count held or a mark kept for oneself is the observer's own bookkeeping and no write (R1174, R1175). The test is the world's: what does not affect the world in some way is not a write. So an amount put down in a unit, "3 metres", is not a write but bookkeeping about one; the write is the thing measured, and the unit's bearer, a metre bar or an agreed notch that others can meet, is another. The exact amount, a real number with no last digit, is the number line's, the DHV's
+  and a metre bar are writes. A write has scale: it is registered in the world, discrete and moved by scaling, where other reads can meet it. Most writes are things with mass, and so with a pull (§7, "A write's own heat"), but that is typical, not required (R1484, relaxing R1175): a stride, a dent or a notch is a write without being a body of its own. A thought, a count held or a mark kept for oneself is the observer's own bookkeeping and no write (R1174, R1175). The test is the world's: what does not affect the world in some way is not a write. So an amount put down in a unit, "3 metres", is not a write but bookkeeping about one; the write is the thing measured, and the unit's bearer, a metre bar or an agreed notch that others can meet, is another. The exact amount, a real number with no last digit, is the number line's, the DHV's
   (§6, "Extents come by degrees"). For the geometry the unit ties the across axis's zero to such a bearer, and one tie serves
   every extent hung from the same thumb (§7). What arrives has its writes too, the sources themselves; a frequency in hertz or a brightness in watts is bookkeeping about them.
   A write is the writer's own: a stone's size is the stone's, a stride counted the walker's (§1, "Whose writes"). Scaling the world in a write's own dimension moves it (D5). A change of units is a different operation from scaling
@@ -952,7 +942,7 @@ stated in "Start here".
 in the plane is the place where their unit directions balance, Σ(x − xᵢ)/‖x − xᵢ‖ = 0.
 - Every distance from it cancels: a point pushed any distance along its ray from the median moves nothing (G1), while
   the centroid follows it (G2).
-- It is still not a read. It sums unit directions over both hemispheres with no face: a take with no falloff, one of a
+- It is still not a read. It sums unit directions over both hemispheres with no face: a payload summed with no falloff, one of a
   family with the centroid (pull ∝ r) and gravity's balance point (pull ∝ 1/r²).
 - It is a place in the frame, carried by scaling the world (G5), and its invariance holds only along its own rays
   (G3).
@@ -1054,13 +1044,10 @@ is read is discrete.
 *Whose writes.* A write belongs to whoever made it. The painting, everything there is to read, never stops being painted,
 so every read meets it as it is now; that is why reads are always current, while each read's continuity, its heat, is the
 geometry's. What an observer sets down about the painting (a count, a measured amount, a record kept) is the observer's
-write, not the painting's. And the painting takes in and writes too: each thing in it takes in its surroundings at its own
-place (a take, R1435; a read only where it has a face) and from that writes its own state (§7, "A single vantage and the DHV, side by side": each thing
-carries its own state). A stone's size is the stone's write. There is no write without a read or a take first (R1317, R1435, reversing R1088's "a write needs no
-read"): the stone's state is what its take of its surroundings wrote. Things without life take in too, but differently: they turn no look, aim at nothing and keep
-nothing (a take, R1435). How is open; one reading, untested, is the inverse square's form, each source's share of the thing's sky times
-that source's amount (§1, "A flight, many writes"). So it goes on without end: a read or a take meets the writes of
-another, which were written from that one's read or take of yet another's writes. No one holds the whole; each holds its own
+write, not the painting's. And the painting takes in and writes too: each thing in it reads its surroundings at its own place (R1632; R1435's take) and from that writes its own state (§7, "A single vantage and the DHV, side by side": each thing
+carries its own state). A stone's size is the stone's write. There is no write without a read first (R1317, R1435, R1632, reversing R1088's "a write needs no
+read"): the stone's state is what its read of its surroundings wrote. Things without life read too, but differently: they turn no look, aim at nothing and keep nothing (R1632). How is open; one reading, untested, is the inverse square's form, each source's share of the thing's sky times
+that source's amount (§1, "A flight, many writes"). So it goes on without end: a read meets the writes of another, which were written from that one's read of yet another's writes. No one holds the whole; each holds its own
 writes and reads the rest. That a thing reads means only that what reaches it from its own standpoint arrives as
 directions and slopes with no scale; it says nothing of awareness. It is shown where it has been built (pool played from
 inside each ball, POL: each ball reads the others' directions and writes its own contact at h + v = 1 in its own size,
@@ -1149,7 +1136,7 @@ the apex at half the range, seen from the cannon at slope s/2; the landing at �
 long. With air a write reaches the shape, but only as a ratio of writes, β = v₀²/(g·L), L the drag length: any (v₀, g, L)
 with one β fly one shape to 10⁻¹¹, the best slope falling below the corner and the flat shot of each pair carrying
 farther. A real flight, though, is written by many things at once and all along it (gravity, air, wind changing with
-height, spin, the ball's surface), each adding a ratio, and its path is what all of them wrote. The ball takes in too (a take, R1435), not as the person who
+height, spin, the ball's surface), each adding a ratio, and its path is what all of them wrote. The ball reads too (R1632), not as the person who
 shoots it reads: it has no look to turn, aims at nothing and keeps nothing. What reaches it may be read as each source's
 share of its sky times that source's amount, the inverse square's form (a uniform sphere's pull is (4/3)·G·ρ·R times its
 cosine-weighted share π·(R/d)², exactly, as an evenly glowing sphere's light is its brightness times the same share); how
@@ -1587,7 +1574,7 @@ every reading, no facing, one thumb, and meet at 1 at the corner (Tom, R1042, R1
 read. Two looks held together are joined with no write. Neither a read
 nor a write holds both hemispheres. What holds both at once is the **dual hemispherical vantage** (DHV): the drawn shape, with both signs of every axis, the turn completed, the
 facings joined. It exists only as drawn: no standpoint holds both hemispheres, so the DHV is drawn, never stood at. Reads and writes are what is done from a standpoint, so the DHV has nothing to do
-with reads and writes: it is not a third act beside them, not a read of a larger kind, and not what they add up to. (Gravity's take also holds both hemispheres, but it is not the DHV: it has no vantage and is no synthesis, a sum gathered at a place in the world: §7, "A read, gravity's take and the DHV", R1240.)
+with reads and writes: it is not a third act beside them, not a read of a larger kind, and not what they add up to. (A pull's payload also spans both hemispheres, but it is not the DHV: it is read at a place, a sum gathered there, no synthesis: §7, "A read, a pull's payload and the DHV", R1240, R1632.)
 It is classical geometry, with its eye above the figure seeing every side at once. This paper is about reads and
 writes; the DHV is brought in as the point of comparison, the familiar statement a read's or a write's form is
 set beside (e^(iπ) = −1 beside w(s)·w(1/s) = −1), and no result here is a result about it. The two hold one relation

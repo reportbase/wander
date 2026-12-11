@@ -250,10 +250,9 @@ conservation says; what differs is where each stands. The sorting is a **reading
 one vantage").
 
 **Light, a pull, and the stage: moved** (R1531). The inverse square as one share and its exchange, the same share in
-collisions, loads, Fresnel and Brewster, and the whole account of gravity on the stage (its four homes, the take–write
-cycle, the two densities, the curve, the joins with no π, the measured ground) were physics, and are now in *Reads and
+collisions, loads, Fresnel and Brewster, and the whole account of gravity on the stage (its four homes, the read–write cycle played by a pull, the two densities, the curve, the joins with no π, the measured ground) were physics, and are now in *Reads and
 Writes in Physics* §6.1 and §6.5 (light) and §6.4 (gravity), folded into those sections (R1532). What the read keeps from them: the Cauchy is the stage, laid by
-anything even over directions from a point; a pull is a take, not a look; its height in space is the inverse square;
+anything even over directions from a point; a pull is a read of a summed payload, not a look (R1632); its height in space is the inverse square;
 and its amount is paint the read meets, never part of the read.
 
 **A single vantage and the DHV, side by side.** A read is a single hemispherical vantage; the DHV is the dual,
@@ -453,7 +452,7 @@ about every axis for a closed surface), and the shape is read against it;
 take the mechanism away and there is one standpoint, one facing, directions and their paint. A reading.
 
 **Gravity's shape: a spheroid, not a sphere.** (R1520.) A self-gravitating fluid shows the same count of turns. Its own
-pull at each place is a take over every direction, no axis preferred (§7), and alone, at rest and isolated, it settles
+pull at each place is a read whose payload is summed over every direction, no axis preferred (§7), and alone, at rest and isolated, it settles
 into a sphere, the every-axis case. Spin adds one turn repeated about one axis, and one axis gives circles: with
 gravity it makes a spheroid, every section square to the axis a circle (the turn's record), the meridian flattened as
 the spin pushes the equator out and the poles not (Newton, *Principia*, 1687; a slow spin a Maclaurin spheroid, a fast
@@ -474,7 +473,7 @@ sweep to sweep, an irregular shape (a perturbation, a new pivot, §9); from one 
 open path (a room swept, §9). None of the shape lives in the sweep; all of it lives in the organization: which sweeps,
 about which axes, in what order, with what thumb, joined or not. That is §9's ways of synthesis seen from the shape's
 side, and it is why the Cauchy needs no mechanism (it is one sweep) and every closed shape does (it is many, organized).
-Gravity sorts the same way: its take at every place is the same stage, and what it and the spin decide is how those
+Gravity sorts the same way: the read at every place is the same stage, and what it and the spin decide is how those
 identical sweeps fit into a body. A reading.
 
 **Writes laid uniformly, and whether a sphere can be written.** (R1522.) Each sweep has the same structure and its own
@@ -1025,7 +1024,7 @@ and name the way. R1332's core stands: a read does not synthesize. A reading (Cl
 **The read–write cycle among the ways** (R1348; Tom: "The question than is the read write cycle another possible
 synthesis. Is it among the set of possible ways it could be done?", "Yes, add it and merge"). The read–write cycle is
 among the ways a sweep is synthesized into larger shapes: it adds keeping, a read recorded as a write and read again
-(R1316, R1317, R1319). It reaches shapes: RWC's kick (a take, R1435) and drift (a write), taken in turn, trace an orbit, each
+(R1316, R1317, R1319). It reaches shapes: RWC's kick (a read of the pull, R1632) and drift (a write), taken in turn, trace an orbit, each
 finite cycle keeping momentum exactly and the closed ellipse its limit. The ways in the table that add a step, a place,
 an edge or a count are forms of it, differing in what each write keeps: a new pivot keeps a step (R1324), more pivots
 keep places, silhouettes keep the edges of many reads together, a count keeps steps counted, facings joined keep the
@@ -1083,7 +1082,7 @@ The other clocks do the same job as other syntheses, each checked where it can b
   orbit sets, the ellipse keeps its shape to rounding (the pericentre turns 1.2·10⁻¹⁴ rad in 1000 orbits), while a fixed
   tick turns it 1.4·10⁻³ rad an orbit and a tick set naively from the place drifts in energy (10.9 times as far by 1000
   orbits as by 100). The time the orbit's clock keeps drifts from the seconds' by 0.11 in 6283: the clock that keeps the
-  shape is not the one that counts seconds. That orbit stepping is RWC's take–write cycle (§7).
+  shape is not the one that counts seconds. That orbit stepping is RWC's read–write cycle, played by a pull (§7).
 - *A law subdivided* (J1–J2). A Cauchy transition cut into n chained steps keeps its endpoint exactly and its jumps: the
   median largest step stays near 2γ/(π·ln 2) = 0.918γ at every n, where a Gaussian's falls as √(2 ln n/n). The law
   holds the whole; the count of steps does not wear it away.

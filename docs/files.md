@@ -552,6 +552,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   it"): a reading, no rule. Born's rule, superposition, no value before measurement, collapse, contextuality and the
   ray's free factor set against the rulings as the stage met by a vantage expecting a held whole; Bell's correlations
   stand. Physics §13.2's table (a row) and §13.3; SPN. The classifying test of a fixed paradox list is not yet written.
+  R1632 (11 Dec 2026, Tom: "why call it take, its just a read of a payload", then "yes.   read is the stage to various
+  plays,"): "take" retired; a pull is a read of a payload whose faces cancel, one read–write cycle played two ways.
+  Reworded through *Reads and Writes* (D2; "Two cycles, one stage" is now "One cycle, one stage, many plays"), part 2, the
+  physics paper (§6.4.1 now "Write geometry and the read–write cycle"; the table "A read, a pull's payload and the DHV"),
+  the essays and the pages (`demos.html`, `essays.html`, `gravity-ring.html`, `look-pull.html`); R1106, R1173, R1435 and
+  R1484 noted as superseded in SPN. **For new writing: never "take"; name the play (a pull, the arriving state) and say
+  its payload, not the read, has no face.** Older entries below keep the word as the record.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or
