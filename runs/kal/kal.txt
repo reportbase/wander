@@ -1,0 +1,54 @@
+KAL run 1: where a read puts its K slots
+
+P1  the split n near, K - n far (even in the turn within each field); best n by I and by E
+    T1(c=1)      K=  8: best n by I 4 (3.000000 bits), by E 4 (E 0.273900); n=K-1: I 2.403677, E 0.463720; n=1: I 2.403677, E 0.463720
+        predicted all-near I = 1 + log2(K-1)/2 = 2.403677; monotone away from K/2 (I, E): True, True
+    T1(c=1)      K= 32: best n by I 16 (5.000000 bits), by E 16 (E 0.090128); n=K-1: I 3.477098, E 0.401401; n=1: I 3.477098, E 0.401401
+        predicted all-near I = 1 + log2(K-1)/2 = 3.477098; monotone away from K/2 (I, E): True, True
+    T1(c=1)      K=128: best n by I 64 (7.000000 bits), by E 64 (E 0.027947); n=K-1: I 4.494342, E 0.383192; n=1: I 4.494342, E 0.383192
+        predicted all-near I = 1 + log2(K-1)/2 = 4.494342; monotone away from K/2 (I, E): True, True
+    T1(c=1)      K=512: best n by I 256 (9.000000 bits), by E 256 (E 0.008341); n=K-1: I 5.498590, E 0.377734; n=1: I 5.498590, E 0.377734  [n scanned: every 8th and K/2 +- 8]
+        predicted all-near I = 1 + log2(K-1)/2 = 5.498590; monotone away from K/2 (I, E): True, True
+    T2(L=2)      K=  8: best n by I 4 (2.947725 bits), by E 4 (E 0.134697); n=K-1: I 2.256439, E 0.296033; n=1: I 2.256439, E 0.296033
+    T2(L=2)      K= 32: best n by I 16 (4.706335 bits), by E 16 (E 0.041393); n=K-1: I 3.301720, E 0.261047; n=1: I 3.301720, E 0.261047
+    T2(L=2)      K=128: best n by I 61 (6.635958 bits), by E 61 (E 0.010895); n=K-1: I 4.308000, E 0.252779; n=1: I 4.308000, E 0.252779
+    T2(L=2)      K=512: best n by I 256 (8.620538 bits), by E 253 (E 0.002767); n=K-1: I 5.307928, E 0.250695; n=1: I 5.307928, E 0.250695  [n scanned: every 8th and K/2 +- 8]
+    T2(L=5)      K=  8: best n by I 4 (2.403967 bits), by E 4 (E 0.619412); n=K-1: I 2.029256, E 0.847392; n=1: I 2.029256, E 0.847392
+    T2(L=5)      K= 32: best n by I 16 (4.126096 bits), by E 16 (E 0.246051); n=K-1: I 3.025162, E 0.693278; n=1: I 3.025162, E 0.693278
+    T2(L=5)      K=128: best n by I 64 (6.090841 bits), by E 64 (E 0.066826); n=K-1: I 3.977153, E 0.646641; n=1: I 3.977153, E 0.646641
+    T2(L=5)      K=512: best n by I 217 (7.968222 bits), by E 256 (E 0.021479); n=K-1: I 4.980433, E 0.630427; n=1: I 4.980433, E 0.630427  [n scanned: every 8th and K/2 +- 8]
+    T2(L=10)     K=  8: best n by I 4 (1.886048 bits), by E 4 (E 1.780983); n=K-1: I 1.646080, E 2.025788; n=1: I 1.646080, E 2.025788
+    T2(L=10)     K= 32: best n by I 16 (2.961281 bits), by E 16 (E 1.244688); n=K-1: I 2.278436, E 1.762222; n=1: I 2.278436, E 1.762222
+    T2(L=10)     K=128: best n by I 64 (4.270456 bits), by E 64 (E 0.808314); n=K-1: I 3.001143, E 1.564089; n=1: I 3.001143, E 1.564089
+    T2(L=10)     K=512: best n by I 256 (5.806630 bits), by E 256 (E 0.468219); n=K-1: I 3.826302, E 1.417277; n=1: I 3.826302, E 1.417277  [n scanned: every 8th and K/2 +- 8]
+    the all-near floor (1/2) E[|u - ln(1+sqrt2)| : u > 0] = 0.375476
+
+P2  a target at scale c, read with H = 1: n* below the corner and the information lost
+    c=2.7183 K=  8: equal-mass slots below the corner 1 (predicted 1.795); best split n by I 2 (2.886900); I of those slots 3.000000000 (log2 K 3); C at H=1 2.659716, short 0.340284
+    c=2.7183 K= 32: equal-mass slots below the corner 7 (predicted 7.181); best split n by I 7 (4.885429); I of those slots 5.000000000 (log2 K 5); C at H=1 4.653822, short 0.346178
+    c=2.7183 K=128: equal-mass slots below the corner 28 (predicted 28.725); best split n by I 29 (6.885271); I of those slots 7.000000000 (log2 K 7); C at H=1 6.653448, short 0.346552
+    c=2.7183 K=512: equal-mass slots below the corner 114 (predicted 114.902); best split n by I 115 (8.885273); I of those slots 9.000000000 (log2 K 9); C at H=1 8.653424, short 0.346576
+    c=7.3891 K=  8: equal-mass slots below the corner 0 (predicted 0.685); best split n by I 1 (2.337415); I of those slots 3.000000000 (log2 K 3); C at H=1 1.813285, short 1.186715
+    c=7.3891 K= 32: equal-mass slots below the corner 2 (predicted 2.740); best split n by I 3 (4.327634); I of those slots 5.000000000 (log2 K 5); C at H=1 3.752154, short 1.247846
+    c=7.3891 K=128: equal-mass slots below the corner 10 (predicted 10.962); best split n by I 11 (6.326740); I of those slots 7.000000000 (log2 K 7); C at H=1 5.748611, short 1.251389
+    c=7.3891 K=512: equal-mass slots below the corner 43 (predicted 43.846); best split n by I 44 (8.326643); I of those slots 9.000000000 (log2 K 9); C at H=1 7.748388, short 1.251612
+
+P3  under T1: information and error in levels of C, the sqrt-density compander and the best (Lloyd)
+    K=  8: C I 3.000000000 (log2 K 3, off 0.0e+00); E_C 0.273900, K*E_C/ln K 1.0537; best E 0.243947, K*E_best 1.9516, its I 2.880241; compander E 0.248431; E_C/E_best 1.1228
+    K= 32: C I 5.000000000 (log2 K 5, off 0.0e+00); E_C 0.090128, K*E_C/ln K 0.8322; best E 0.066332, K*E_best 2.1226, its I 4.800208; compander E 0.066766; E_C/E_best 1.3587
+    K=128: C I 7.000000000 (log2 K 7, off 0.0e+00); E_C 0.027947, K*E_C/ln K 0.7373; best E 0.016965, K*E_best 2.1715, its I 6.770860; compander E 0.016995; E_C/E_best 1.6473
+    K=512: C I 9.000000000 (log2 K 9, off 0.0e+00); E_C 0.008341, K*E_C/ln K 0.6845; best E 0.004266, K*E_best 2.1842, its I 8.761626; compander E 0.004268; E_C/E_best 1.9551
+
+P4  under T2: C against levels (L* best for each criterion)
+    L= 2 K=  8: levels I 3.000000 (L* 2.0000), E 0.125000 (L* 2.0000); C I 2.947725 (short of log2 K by 0.0523), E 0.134697
+    L= 2 K= 32: levels I 5.000000 (L* 2.0000), E 0.031250 (L* 2.0000); C I 4.706335 (short of log2 K by 0.2937), E 0.041393
+    L= 2 K=128: levels I 7.000000 (L* 2.0000), E 0.007812 (L* 2.0000); C I 6.624183 (short of log2 K by 0.3758), E 0.011085
+    L= 2 K=512: levels I 9.000000 (L* 2.0000), E 0.001953 (L* 2.0000); C I 8.620538 (short of log2 K by 0.3795), E 0.002773
+    L= 5 K=  8: levels I 3.000000 (L* 5.0000), E 0.312500 (L* 5.0000); C I 2.403967 (short of log2 K by 0.5960), E 0.619412
+    L= 5 K= 32: levels I 5.000000 (L* 5.0000), E 0.078125 (L* 5.0000); C I 4.126096 (short of log2 K by 0.8739), E 0.246051
+    L= 5 K=128: levels I 7.000000 (L* 5.0000), E 0.019531 (L* 5.0000); C I 6.090841 (short of log2 K by 0.9092), E 0.066826
+    L= 5 K=512: levels I 9.000000 (L* 5.0000), E 0.004883 (L* 5.0000); C I 7.965721 (short of log2 K by 1.0343), E 0.021479
+    L=10 K=  8: levels I 3.000000 (L* 10.0000), E 0.625000 (L* 10.0000); C I 1.886048 (short of log2 K by 1.1140), E 1.780983
+    L=10 K= 32: levels I 5.000000 (L* 10.0000), E 0.156250 (L* 10.0000); C I 2.961281 (short of log2 K by 2.0387), E 1.244688
+    L=10 K=128: levels I 7.000000 (L* 10.0000), E 0.039062 (L* 10.0000); C I 4.270456 (short of log2 K by 2.7295), E 0.808314
+    L=10 K=512: levels I 9.000000 (L* 10.0000), E 0.009766 (L* 10.0000); C I 5.806630 (short of log2 K by 3.1934), E 0.468219

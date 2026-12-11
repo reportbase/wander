@@ -517,6 +517,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   KAL plan (11 Dec 2026, Tom: "then there problem of where to allocate K, all in the near field or split between near
   and far field or some other split", then "yes, write the plan"): `plans/kal-plan.md`, K slots split near and far and
   spaced within each, under the even turn and a band of levels, by information and by error in levels; kill KK.
+  KAL run 1 (11 Dec 2026, Tom: "yes, run it"): killed on P1 under the band (hard edges, a mirror pair off half wins
+  by little); under the even turn half and half, another split a moved corner, the Cauchy's slots the most bits but not
+  the least error in levels; a band wants levels. `runs/kal/`; *Reads and Writes* §5, "Where the K go"; SPN.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or

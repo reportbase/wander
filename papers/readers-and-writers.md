@@ -2210,6 +2210,18 @@ pull is not a read, and whether distance alone culls it is physics: over a sheet
 finite, and in evenly filled space it has no value until a way of summing is chosen (*Reads and Writes in Physics*
 §6.4.1, "Where distance alone culls a pull"; R1576).
 
+**Where the K go** (KAL run 1, 11 December; Tom: "then there problem of where to allocate K, all in the near field or
+split between near and far field or some other split"; `plans/kal-plan.md`). Of a read's K slots, for a target evenly
+turned (the heat), half go home to the corner and half the corner to the horizon: every other split holds less and
+errs more, and all in the near field holds 1 + ½ log₂(K − 1) bits against log₂ K, with an error in levels that never
+falls below 0.375. A target at another scale c wants another count below the corner, K·(2/π)·arctan(1/c), and that is
+the half split with its corner moved to c: another split is the zoom, H, or for a physical object its own extent.
+Within each half the spacing is the read's purpose: the Cauchy's slots, even in the turn, hold exactly log₂ K bits, the
+most any K slots can (the cull); for the smallest mean error in levels they are not best, the best spreading farther
+out (point density as the square root of the heat's), and the Cauchy's error falls as (ln K)/K against 1/K, twice the
+best's at K = 512. Over a writer's band of levels, every level alike, equal levels (doublings) win both. **Checked**,
+exact integrals; killed on one prediction: over the band, a split a little off half is best (by at most 0.012 bits),
+because the band's hard edges fall between the Cauchy's slots, so the mirror pair wins, not the centre.
 **A record the size of what it records.** A record has a second cost beside lagging (R1049): its size (Tom, R1050).
 A write is a thing with a size, so a complete record of the writes that have occurred takes at least as many things as
 there were writes, N and everything changed since, where a read holds K whatever N. Carried through, the record is in the
