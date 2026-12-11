@@ -539,6 +539,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Every prediction holds: pooled, the 2D Cauchy's shares within 0.42% (the even sky's within 0.05%); one focus's
   near-square share spreads 54 times the even sky's; the near disc holds 0.366 at |b| < 10°, 0.180 beyond 60°
   (factor 2.0), the stage's share near 35°. A reproduction; physics §9 and its table, SPN.
+  Searched a fifth time (11 Dec 2026, Tom: "has any said this so cleanly.   the pieces, sure, but together as a
+  mechanism", then "yes, run the search"): the thumb as the synthesis bridge, one declaration starting a read, joining
+  the pivots and named V = H when held; the pieces found (Weyl's carried gauge of length, Helmholtz's free mobility,
+  coordinative definitions, monocular SLAM's carried scale, Sedgwick's eye height), the assembly not. Physics §13.4, SPN.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or

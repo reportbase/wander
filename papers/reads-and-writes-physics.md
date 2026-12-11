@@ -2682,6 +2682,48 @@ reader's capacity, the Cauchy as the stage it is laid on, N left to the writer, 
 the decision a read makes. Where these meet, posits and Schwartz's map, a direct comparison could be run: their value
 or receptor density in levels against the heat's sech u.
 
+*Searched a fifth time, 11 December: the thumb as the synthesis bridge* (Tom: "the question is how does a shape form,
+who  synthesized it.", "it's the synthesis bridge how do multiple shv reads combine into shapes that can be held by the
+dhv", "right, but for the dhv to hold a shape, it must assume v = h.  and for the shv to do anything, it must assign his
+thumb to h.    you see the connection?", "has any said this so cleanly.   the pieces, sure, but together as a mechanism",
+then "yes, run the search"). The reading searched for, not yet ruled: one declaration does three jobs. A read assigns
+its thumb to H, and that starts it (the median at the thumb, the corner, the cull); the thumb carried from pivot to pivot
+lets the pivots' sweeps set into one figure; and V = H, by which the DHV holds a figure, is the same declaration made for
+the other party and every pivot at once. The figure is then exact in thumbs, off from amounts by one factor, V*/H
+(R1613). Six searches, read as their summaries give them.
+- **Weyl's gauge of length (1918).** The nearest mechanism. In a purely infinitesimal geometry a unit of length must be
+  chosen at each point before any length is had; only ratios at a point carry content; a length connection carries the
+  unit to the neighbouring point, and lengths at distant points compare only along a path, path-independently only when
+  the length curvature vanishes; physics must not depend on the local choice, as a gauge system is as necessary as a
+  coordinate system. The local unit, its being chosen, its transport and the comparison along a chain are all there. Not
+  there: a reader, the unit as the median of what is read, the Cauchy, a corner, and the holding of a figure as the
+  same declaration. Weyl's purpose was a unified field; the scale gauge was set aside after 1929 for the phase.
+- **Free mobility (Helmholtz; the Helmholtz–Lie problem).** A geometry with figures that can be compared needs a rigid
+  body carried anywhere unchanged, read as a fact, a convention or a precondition of measurement: the thumb carried,
+  as the condition of holding a figure. No reader, no median, no Cauchy.
+- **Coordinative definitions (Reichenbach; Poincaré).** The unit of length is fixed by convention, which is what makes
+  an empirical choice of geometry possible; the unit is any observer's choice, made common for comparison. The
+  declaration without its mechanism: nothing on what the choice does for one reader or how views join.
+- **Monocular mapping (SLAM).** From directions alone a map is had only up to a similarity: seven freedoms, the rigid
+  six and one scale (Sim(3)); the scale is unobservable, must be carried from keyframe to keyframe, and drifts, so a
+  loop can come home at another scale (Strasdat, Montiel and Davison 2010; Engel, Schöps and Cremers 2014); it is fixed
+  by anchoring one distance. The carrying and the single factor, in engineering: the join of many views up to one
+  factor, its error, its fix. No unit tied to the reader's median, no Cauchy.
+- **Eye height as the unit (Sedgwick's horizon ratio; body-scaled perception).** The observer's own height is the
+  unit in which the ground's objects are sized: an object's height over eye height is read from where the horizon cuts
+  it, at any distance (Sedgwick 1973), and body-scaled work takes eye height, arm and hand as the units of perceived
+  space. The thumb as the reader's unit, in perception. No carrying between standpoints into one figure, no Cauchy.
+- **A unit at the median of a Cauchy.** Statistics has the median as the robust estimate of a Cauchy's location and
+  median-based scale estimates equivariant to units; no source ties an observer's unit to the median of what it reads.
+
+What the fifth search shows: each piece is stated, several well known. The local unit chosen and carried is Weyl's;
+the carried rigid unit as the condition of figures is Helmholtz's; the unit as convention is Poincaré's and
+Reichenbach's; the join of views up to one carried factor is monocular mapping's; the observer's own body as the unit is
+Sedgwick's. Not found: the assembly, one declaration that starts a read (the thumb at the median, the corner of the
+Cauchy), joins the reads into a figure when carried, and is what V = H names when the figure is held; nor the factor
+V*/H as that declaration's only cost. Claimed as the assembly only (R1619), and as far as searched: six searches,
+summaries read, no paper read in full.
+
 ## Code and data
 
 The checks and measurements cited are in the repository that holds this paper (reportbase/wander), each with its plan
@@ -2870,6 +2912,8 @@ Mathematics* 39, 65–100.
 Ellis, G. F. R. and Baldwin, J. E. (1984). On the expected anisotropy of radio source counts. *Monthly Notices of the
 Royal Astronomical Society* 206, 377.
 
+Engel, J., Schöps, T. and Cremers, D. (2014). LSD-SLAM: large-scale direct monocular SLAM. *Computer Vision – ECCV 2014*, 834–849.
+
 Englert, B.-G. (1996). Fringe visibility and which-way information: an inequality. *Physical Review Letters* 77,
 2154–2157.
 
@@ -2946,6 +2990,8 @@ attraction. *Proceedings of the Royal Irish Academy* 3, 344–353.
 Hammer, S. (1945). Estimating ore masses in gravity prospecting. *Geophysics* 10(1), 50–62.
 
 Heckel, B. R., Adelberger, E. G., Cramer, C. E., Cook, T. S., Schlamminger, S. and Schmidt, U. (2008). Preferred-frame and CP-violation tests with polarized electrons. *Physical Review D* 78, 092006.
+
+Helmholtz, H. von (1868). Über die Thatsachen, die der Geometrie zum Grunde liegen. *Nachrichten von der Königlichen Gesellschaft der Wissenschaften zu Göttingen* 9, 193–221.
 
 Henderson, D. (1975). A simple equation of state for hard discs. *Molecular Physics* 30, 971.
 
@@ -3111,6 +3157,8 @@ perception. *Biological Cybernetics* 25, 181–194.
 Secrest, N. J. et al. (2021). A test of the cosmological principle with quasars. *Astrophysical Journal Letters* 908,
 L51.
 
+Sedgwick, H. A. (1973). *The Visible Horizon: A Potential Source of Visual Information for the Perception of Size and Distance.* Doctoral dissertation, Cornell University.
+
 Sivia, D. S. and Skilling, J. (2006). *Data Analysis: A Bayesian Tutorial*, 2nd ed. Oxford University Press.
 
 Sjöqvist, E., Pati, A. K., Ekert, A., Anandan, J. S., Ericsson, M., Oi, D. K. L. and Vedral, V. (2000). Geometric phases
@@ -3120,6 +3168,8 @@ Standish, E. M. Keplerian elements for approximate positions of the major planet
 
 Stigler, S. M. (1974). Cauchy and the witch of Agnesi: an historical note on the Cauchy distribution. *Biometrika* 61,
 375–380.
+
+Strasdat, H., Montiel, J. M. M. and Davison, A. J. (2010). Scale drift-aware large scale monocular SLAM. *Robotics: Science and Systems VI*.
 
 Stray, B., Lamb, A., Kaushik, A., Vovrosh, J., Rodgers, A., Winch, J., Hayati, F., Boddice, D., Stabrawa, A., Niggebaum, A., Langlois, M., Lien, Y.-H., Lellouch, S., Roshanmanesh, S., Ridley, K., de Villiers, G., Brown, G., Cross, T., Tuckwell, G., Faramarzi, A., Metje, N., Bongs, K. and Holynski, M. (2022). Quantum sensing for gravity cartography. *Nature* 602, 590–594.
 
@@ -3164,6 +3214,8 @@ Einstein locality conditions. *Physical Review Letters* 81, 5039–5043.
 
 Weisskopf, V. and Wigner, E. (1930). Berechnung der natürlichen Linienbreite auf Grund der Diracschen Lichttheorie.
 *Zeitschrift für Physik* 63, 54–73.
+
+Weyl, H. (1918). Gravitation und Elektrizität. *Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften*, 465–480.
 
 Wheeler, J. A. and Feynman, R. P. (1945). Interaction with the absorber as the mechanism of radiation. *Reviews of
 Modern Physics* 17, 157–181.
