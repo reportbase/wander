@@ -112,3 +112,40 @@ eight new seeds (21–28) at four substeps, measured 40 s, to read its noise.
 - **E6 (the shortfall, by the tick).** At each of the three, |Z_wall/Z_KR − 1| at eight substeps is under 0.6 of the same
   at four. Kill if it is not, at any of them.
 - **E7 (the dilute point).** At η = 0.10, Z_wall within 1% of Henderson, with the seeds' standard error reported.
+
+### Run 2 (11 December 2026; `runs/eos/eos2.mjs`, `runs/eos/run2.txt`)
+
+| η | substeps | ρ_c | Z wall − KR | seeds' standard error | carried over |
+| --- | --- | --- | --- | --- | --- |
+| 0.50 | 4 | 0.6224 | −1.38% | 0.74% | 3.99% |
+| 0.50 | 8 | 0.6199 | −0.23% | 0.44% | 2.03% |
+| 0.60 | 4 | 0.7415 | −1.27% | 1.15% | 6.82% |
+| 0.60 | 8 | 0.7423 | −0.70% | 0.24% | 3.50% |
+| 0.66 | 4 | 0.8150 | −2.45% | 0.35% | 9.31% |
+| 0.66 | 8 | 0.8138 | −0.86% | 0.40% | 4.86% |
+| 0.10 | 4 (8 seeds, 40 s) | 0.1271 | −0.43% (Henderson) | 0.76% | 0.33% |
+
+- **E5 holds.** The share carried over at eight substeps is 0.509, 0.513 and 0.522 of the share at four: it goes as the
+  tick.
+- **E6 holds.** |d| at eight substeps is 0.170, 0.546 and 0.353 of that at four. At η = 0.60 the four-substep seeds scatter
+  (standard error 1.15%), so that ratio is loose.
+- **E7 holds.** −0.43% ± 0.76% at η = 0.10: run 1's −1.07% there was noise, as read.
+- Energy held to 1e−13 at every filling on these seeds. Run 1's 2.7e−8 was a single contact at τ = tick.
+
+### What EOS shows
+
+The pool engine carries the hard-disc fluid's equation of state from area fraction 0.1 to 0.64, against Kolafa and
+Rottner's molecular dynamics, with energy held to 1e−13. That is a reproduction. At the page's tick, Z is low by up to 2.5%
+at the densest fluid. The shortfall goes with the tick: halving the tick halves the contacts met after their moment (4% to
+2% at η 0.50, 9% to 5% at 0.66) and brings Z to within 0.2–0.9%. The fixed tick's limit is now measured. It meets a disc's
+second contact in a tick late when that disc has already been struck, about 0.1 to 0.35 of contacts per disc per tick,
+and pushes the overlap apart in place. It keeps momentum and energy, and loses a little of the pressure. That is enough
+for the games, whose tables are far from 0.6. A dense physics test on the engine should halve the tick or use the event
+integrator (`useEvents`), and name which.
+
+Two things found in the engine, recorded and not changed here:
+- `respond`'s boundary at τ = tick is decided by each disc's own rounding. One contact in about 2.7 million at η 0.66 was
+  met as exact by one disc and as an overlap by the other, pushed along two lines, and lost 2.8e−5 of the pair's energy
+  (E1, run 1). Computing τ once for the pair, or letting both sides take the same path, would close it.
+- The overlap path's `hvC` reports h + v, not nothing. Any reading of "carried" contacts must test hvC against 1 (HAF's
+  and EOS's first test did not).
