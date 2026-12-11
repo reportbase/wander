@@ -14,7 +14,7 @@
 <script>
 // THE SKY AROUND A STAR (11 Dec 2026; Tom: "do the sky around a star", after "browsing by flashlight").
 //
-// Gaia DR3 stars (res/sky-stars.tsv, fetched by runs/sky/fetch.py; ESA/Gaia/DPAC, CC BY-SA 3.0 IGO), browsed as the
+// Gaia DR3 stars (res/sky-stars.bin, fetched by runs/sky/fetch.py; ESA/Gaia/DPAC, CC BY-SA 3.0 IGO), browsed as the
 // flashlight reads them. From the focus, a star's place is its pair of slopes on the tangent plane, astronomy's standard
 // coordinates ξ = (v·e)/(v·f), η = (v·n)/(v·f), s = |(ξ, η)|, and v·f/|v| is c = 1/√(1 + s²) itself. The screen is laid
 // equal-area in the 2D Cauchy, as the browsing page lays its tiles: ρ² = 2R²(1 − c'), c' = 1/√(1 + (s/H)²), the horizon
@@ -22,7 +22,7 @@
 // zoom (a slope; the wheel or a pinch). A drag keeps the star under the finger under it: the focus turned by the rotation
 // that carries one direction onto the other, built from the pair (no angle). The catalogue gives places as angles, the
 // writer's; each is turned to a direction once, when the file is read. The file is layered about Alcyone (the whole sky
-// to G 7, then deeper over smaller cones, to G 17 within 0.75°), so the near field is deep only there: the cull in the data.
+// to G 9, then deeper over smaller cones, to G 17 within 0.75°), so the near field is deep only there: the cull in the data.
 const cv = document.getElementById('c'), cx = cv.getContext('2d');
 let W = 0, Hs = 0, R = 1, dpr = 1, H = 0.05;
 let stars = null;                                     // Float32Array: x, y, z, G, bp_rp per star
@@ -110,16 +110,14 @@ cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
 cv.addEventListener('wheel', ev => { ev.preventDefault(); H = Math.max(0.0005, Math.min(2, H * Math.pow(1.0015, ev.deltaY))); draw(); }, { passive: false });
 window.addEventListener('resize', size);
 size();
-fetch('res/sky-stars.tsv').then(r => r.text()).then(t => {
-  const lines = t.split('\n').filter(l => l && l[0] !== '#'), a = new Float32Array(5 * lines.length);
-  lines.forEach((l, i) => {
-    const [ra, de, g, c] = l.split('\t'), v = unit(+ra, +de);
-    a.set([v[0], v[1], v[2], +g, c === '' || c === undefined ? NaN : +c], 5 * i);
-  });
-  // faint first, so a bright star is drawn over the faint ones it shares a pixel with
-  const idx = [...Array(lines.length).keys()].sort((p, q) => a[5 * q + 3] - a[5 * p + 3]);
-  stars = new Float32Array(a.length); idx.forEach((j, i) => stars.set(a.subarray(5 * j, 5 * j + 5), 5 * i));
-  draw();
+fetch('res/sky-stars.bin').then(r => r.arrayBuffer()).then(buf => {
+  // 10 bytes a star, faintest first (runs/sky/fetch.py): int32 ra and dec ×1e5, uint8 G ×10, int8 BP − RP ×20 (−128 none)
+  const dv = new DataView(buf), m = Math.floor(buf.byteLength / 10), a = new Float32Array(5 * m);
+  for (let i = 0; i < m; i++) {
+    const o = 10 * i, v = unit(dv.getInt32(o, true) / 1e5, dv.getInt32(o + 4, true) / 1e5), c = dv.getInt8(o + 9);
+    a[5 * i] = v[0]; a[5 * i + 1] = v[1]; a[5 * i + 2] = v[2]; a[5 * i + 3] = dv.getUint8(o + 8) / 10; a[5 * i + 4] = c === -128 ? NaN : c / 20;
+  }
+  stars = a; draw();
 });
 </script>
 </body>
