@@ -14,7 +14,7 @@
 <script>
 // THE SKY AROUND A STAR (11 Dec 2026; Tom: "do the sky around a star", after "browsing by flashlight").
 //
-// Gaia DR3 stars (runs/sky/stars.tsv, fetched by runs/sky/fetch.py; ESA/Gaia/DPAC, CC BY-SA 3.0 IGO), browsed as the
+// Gaia DR3 stars (res/sky-stars.tsv, fetched by runs/sky/fetch.py; ESA/Gaia/DPAC, CC BY-SA 3.0 IGO), browsed as the
 // flashlight reads them. From the focus, a star's place is its pair of slopes on the tangent plane, astronomy's standard
 // coordinates ξ = (v·e)/(v·f), η = (v·n)/(v·f), s = |(ξ, η)|, and v·f/|v| is c = 1/√(1 + s²) itself. The screen is laid
 // equal-area in the 2D Cauchy, as the browsing page lays its tiles: ρ² = 2R²(1 − c'), c' = 1/√(1 + (s/H)²), the horizon
@@ -110,7 +110,7 @@ cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
 cv.addEventListener('wheel', ev => { ev.preventDefault(); H = Math.max(0.0005, Math.min(2, H * Math.pow(1.0015, ev.deltaY))); draw(); }, { passive: false });
 window.addEventListener('resize', size);
 size();
-fetch('runs/sky/stars.tsv').then(r => r.text()).then(t => {
+fetch('res/sky-stars.tsv').then(r => r.text()).then(t => {
   const lines = t.split('\n').filter(l => l && l[0] !== '#'), a = new Float32Array(5 * lines.length);
   lines.forEach((l, i) => {
     const [ra, de, g, c] = l.split('\t'), v = unit(+ra, +de);
