@@ -1,0 +1,14 @@
+60 R: N 107, phi 0.09993, tau 8.897 s, 64 seeds, contacts 113056 (45 s)
+   pooled slope -0.09342 against -0.09436: d = -1.00% (standard error of the seeds' mean 0.32%)
+   (reading) <g_n^2>/4T at contacts 0.98404; the slope over (1 - e^2)/2: 0.98339
+   flow share at 4 tau 0.0885, shuffled 0.0831, ratio 1.065
+120 R: N 443, phi 0.09995, tau 8.895 s, 16 seeds, contacts 119594 (51 s)
+   pooled slope -0.09272 against -0.09436: d = -1.74% (standard error of the seeds' mean 0.25%)
+   (reading) <g_n^2>/4T at contacts 0.97527; the slope over (1 - e^2)/2: 0.97602
+   flow share at 4 tau 0.0925, shuffled 0.0814, ratio 1.137
+240 R: N 1803, phi 0.10000, tau 8.890 s, 4 seeds, contacts 121591 (56 s)
+   pooled slope -0.09281 against -0.09436: d = -1.64% (standard error of the seeds' mean 0.25%)
+   (reading) <g_n^2>/4T at contacts 0.97841; the slope over (1 - e^2)/2: 0.97697
+   flow share at 4 tau 0.1055, shuffled 0.0793, ratio 1.330
+H8: d(60 R) - d(240 R) = 0.65 points holds
+H9: flow ratio 240 R 1.330 (>= 1.5), 60 R 1.065 (< 1.2) KILLED

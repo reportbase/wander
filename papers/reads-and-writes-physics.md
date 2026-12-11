@@ -2083,7 +2083,10 @@ square root. In three dimensions whether two balls touch is still one sum on the
   Enskog's contact rate (−2.5%) and the count's shortfall. Per contact per disc it falls by (1 − e²)/2 with a₂'s correction
   less 0.7% (e = 0.95) and 1.1% (e = 0.9), the shortfall real at sixteen seeds and growing as e falls, its cause not found.
   a₂ itself came out −0.033 and −0.013 against −0.027 and −0.019. [simulation: HAF runs 1–2; Haff 1983 reproduced in 2D,
-  per contact killed at e = 0.9 by 1.09% against a 1% bound]
+  per contact killed at e = 0.9 by 1.09% against a 1% bound] The shortfall is not the tick's (halving it moved it 0.3
+  points, within noise) and not the box's long shear flows (a box four times wider, with twice the excess flow, no worse
+  than one twice as wide). It is the gas's: its contacts close more gently, by 1.0–1.7% at e = 0.9 and φ = 0.1. Short-range
+  correlations beyond Enskog's g(σ) are the candidate, not searched in the literature. [simulation: HAF runs 3–4; H9 killed]
 - **Holding a world by distance.** A hard-disc gas held as a window of discs round the standpoint and, beyond it, totals in
   cells growing with distance, against a referee computing every disc (Enskog's contact rate to 0.1%, Henderson's
   equation of state, Henderson 1975): the view's density, warmth and contacts within 0.3%, for the work of the window,

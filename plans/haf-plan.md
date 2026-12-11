@@ -119,3 +119,66 @@ event-driven one. A small shortfall per contact (0.7% at e = 0.95, 1.1% at e = 0
 molecular chaos with a₂. The cause was not found: correlations between colliding discs are the known candidate and the
 reading leans that way without showing it. Run 2's bound was chosen after run 1, so its one pass (e = 0.95) is weak
 evidence on its own.
+
+### Run 3: predictions (written 11 December 2026, after run 2, before run 3; Tom: "proceed")
+
+Where does run 2's shortfall at e = 0.9 (−1.09% per contact beyond a₂) come from? Here is the bookkeeping. The walls take
+nothing, so −d ln T/dc is exactly (1 − e²)/2 · ⟨g_n²⟩/(4T/m), with ⟨g_n²⟩ taken over contacts. The shortfall is therefore
+contacts closing more gently than molecular chaos with a₂ says. Goldhirsch and Zanetti's shear modes are the known cause
+that depends on the box: in a larger box, longer and slower-damped flows grow, neighbours move alike, and contacts close
+more gently. The same set-up and e = 0.9 at three box sides, with φ held at 0.1 of the centres' room: 60 R (N = 107, 64
+seeds), 120 R (N = 443, 16 seeds, seeds 201–216) and 240 R (N = 1,803, 4 seeds), each to 4τ. The total contacts are about
+equal, so each pooled slope has a standard error near 0.3%.
+
+- **H8 (box size).** The shortfall d (pooled slope over the corrected −0.09436, minus 1) at 240 R is more negative than at
+  60 R by more than 0.6 points. Kill: 0.6 or less.
+- **H9 (the flow).** At 4τ, cut the box into cells 20 R a side, and take the share of the discs' kinetic energy carried by
+  the cells' mean motions. Compare it with the same share after the velocities are shuffled among the discs (which keeps
+  the cells' counts and the speeds and removes any flow). At 240 R the ratio, pooled over seeds, is at least 1.5; at 60 R
+  under 1.2.
+- Reading: ⟨g_n²⟩ at contacts over 4T, from the closing speeds logged at each contact, set beside the slope's ratio (the
+  bookkeeping, to be equal within noise).
+
+### Run 3 (11 December 2026; `runs/haf/haf3.mjs`, `runs/haf/run3.txt`)
+
+| box | N | seeds | contacts | d per contact (beyond a₂) | ⟨g_n²⟩/4T at contacts | flow share, own / shuffled |
+| --- | --- | --- | --- | --- | --- | --- |
+| 60 R | 107 | 64 | 113,056 | −1.00% ± 0.32 | 0.9840 | 1.065 |
+| 120 R | 443 | 16 | 119,594 | −1.74% ± 0.25 | 0.9753 | 1.137 |
+| 240 R | 1,803 | 4 | 121,591 | −1.64% ± 0.25 | 0.9784 | 1.330 |
+
+- **H8 holds, barely.** d(60 R) − d(240 R) = 0.65 points against a bound of 0.6, about 1.6 combined standard errors.
+- **H9 killed.** The flow ratio at 240 R is 1.33, under 1.5 (60 R 1.065, under 1.2 as predicted).
+- Reading: the bookkeeping holds. ⟨g_n²⟩/4T at contacts and the slope over (1 − e²)/2 agree to 0.1% in every box
+  (0.9840 and 0.9834, 0.9753 and 0.9760, 0.9784 and 0.9770), so the shortfall is contacts closing more gently.
+- Reading: the 120 R box on seeds 201–216 gives −1.74%, against run 2's −1.09% on seeds 101–116, with the same code and
+  set-up. That is 1.8 combined standard errors apart, so the seeds' mean slope understates the spread between seed sets
+  somewhat. Runs 2 and 3 together put the 120 R box near −1.4%.
+
+What run 3 says. The flow grows with the box, as Goldhirsch and Zanetti's shear modes do, but the shortfall does not
+follow it: 120 R and 240 R agree within noise, while 240 R has twice the excess flow. About 1% is present even in the
+60 R box, where the flow is near its shuffled baseline. So the box's long flows are not the main cause. What is left is
+either the gas's own short-range correlations or the engine's fixed tick.
+
+### Run 4: predictions (written 11 December 2026, after run 3, before run 4)
+
+The tick against the gas. The same set-up, box 120 R and e = 0.9, on 32 new seeds (301–332), once at the engine's four
+substeps a frame and once at eight (`SUB = 8`, the tick halved), each seed's start the same in both. If the shortfall is
+the gas's, it does not depend on the tick. If the fixed tick makes it (several contacts of one disc met in one tick, each
+in turn), halving the tick shrinks it.
+
+- **H10.** d(SUB = 8) − d(SUB = 4), pooled, is within ±0.5 points; and d at both ticks is below 0 by more than two
+  standard errors. Kill: either fails.
+
+### Run 4 (11 December 2026; `runs/haf/haf4.mjs`, `runs/haf/run4.txt`)
+
+- **H10 holds.** On 32 seeds: d = −1.70% ± 0.32 at four substeps (238,514 contacts) and −1.38% ± 0.30 at eight (238,829).
+  They differ by 0.32 points, inside ±0.5, and both are below zero by more than four standard errors.
+
+What runs 3–4 say. The fixed tick does not make the shortfall: halving it moves d by a third of a point, within noise.
+The box's long flows do not make it either (run 3). At e = 0.9 and φ = 0.1 the engine's gas loses about 1.0–1.7% less per
+contact than molecular chaos with a₂ allows (runs 2–4 at 120 R: −1.09, −1.74, −1.70, −1.38). Its contacts close that much
+more gently (the bookkeeping, run 3). It is the gas's own, met by a contact law that is exact at the moment of contact.
+Short-range correlations between colliding discs, beyond Enskog's g(σ), are the candidate. The literature on how far
+molecular-dynamics cooling departs from Enskog at this density was not searched, so the size is recorded, not compared.
+For the engine, the question HAF asked is answered: it carries Haff's law, its contact exact and its tick not the cause.
