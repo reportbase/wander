@@ -2641,6 +2641,35 @@ fails and the median holds. No source found takes it as the stage, the even weig
 physics is played, or reads its π as the mark of a declared total; no one argues it is fundamental. The series' claim
 for the Cauchy stands where these searches found nothing.
 
+*Searched a fourth time, 11 December: K against the Cauchy* (Tom: "I think analysis of k relative to cauchy is what
+makes our thesis operational and different than those without.", then "yes, do both"; R1628). Who allocates a fixed
+number of slots, K, against the Cauchy? Three fields allocate K, each under its own words; four searches, read as their
+summaries give them.
+- **Quantizing a Cauchy source.** Comparable by Tom's test: it names the Cauchy. Quantizers are designed for Cauchy
+  sources by a Lloyd–Max-style alternation, with two to four points and several scales (arXiv:2411.08549, *A framework
+  for robust lossy compression of heavy-tailed sources*, 2024), under a "strength" of the error in place of the mean
+  square, which a Cauchy source does not have; at high rate their best non-uniform quantizer is the uniform one, and the
+  Cauchy needs more points than a Gaussian for the same quality. A "Cauchy quantizer" for α-stable sources is proposed by
+  Reveliotis, Tsakalides and Angelopoulos (2015). The Cauchy there is a source, a law of the data with N samples to
+  code, and K is a rate; nothing in them is a standpoint, a corner or a zoom, and the error is in the values, not in
+  levels. KAL's P3 (√-density cells for error in levels) is the same high-resolution theory under a different measure
+  of error, not a conflict.
+- **Tapered numbers (posits).** Not comparable by Tom's test: the sources found do not name the Cauchy. The shape is
+  close: precision "tapered", most bits near 1 and fewer toward the extremes; one infinity, the real line wrapped onto a
+  circle, the projective reals (Gustafson; Cook 2018). That is the series' corner at 1 and the turn closed into a ring,
+  with K the word size; no source asks how a format's values sit against the even turn.
+- **Foveated sampling.** Not comparable by Tom's test. Schwartz's map of the visual field to the cortex, w = log(z + a),
+  lays the field in proportion within a of the centre and logarithmically beyond, the magnification M₀/(1 + E/E₂) halving
+  at E₂: the series' near field in proportion and far field in ratios, with a corner. A pure logarithm "cannot reach zero
+  eccentricity", so the fovea is treated apart; log-polar sensors in robotics spend a fixed budget the same way. No
+  source found names the Cauchy for it.
+
+What the fourth search shows: K is allocated against a law in coding (the Cauchy named, as a source), against a
+standpoint in vision and number formats (the corner and the logarithm, the Cauchy not named). Not found: K as a
+reader's capacity, the Cauchy as the stage it is laid on, N left to the writer, and the split and its corner (KAL) as
+the decision a read makes. Where these meet, posits and Schwartz's map, a direct comparison could be run: their value
+or receptor density in levels against the heat's sech u.
+
 ## Code and data
 
 The checks and measurements cited are in the repository that holds this paper (reportbase/wander), each with its plan
@@ -2686,6 +2715,8 @@ it is `papers/physics.md`.
 
 ## References
 
+*A framework for robust lossy compression of heavy-tailed sources* (2024). arXiv:2411.08549.
+
 Abbott, R. et al. (LIGO, Virgo and KAGRA Collaborations) (2023). Open data from the third observing run of LIGO, Virgo,
 KAGRA and GEO. *Astrophysical Journal Supplement Series* 267, 29.
 
@@ -2728,6 +2759,8 @@ Bartlett, S. D., Rudolph, T. and Spekkens, R. W. (2007). Reference frames, super
 
 Benecke, J., Chou, T. T., Yang, C. N. and Yen, E. (1969). Hypothesis of limiting fragmentation in high-energy
 collisions. *Physical Review* 188, 2159–2169.
+
+Bennett, W. R. (1948). Spectra of quantized signals. *Bell System Technical Journal* 27, 446–472.
 
 Berger, S., Pechal, M., Abdumalikov, A. A., Eichler, C., Steffen, L., Fedorov, A., Wallraff, A. and Filipp, S.
 (2013). Exploring the effect of noise on the Berry phase. *Physical Review A* 87, 060303(R). arXiv:1302.3305.
@@ -2784,6 +2817,8 @@ Cayley, A. (1846). Sur quelques propriétés des déterminants gauches. *Journal
 
 Clark, J. S., Silman, M., Kern, R., Macklin, E. and HilleRisLambers, J. (1999). Seed dispersal near and far: patterns
 across temperate and tropical forests. *Ecology* 80(5), 1475–1494.
+
+Cook, J. D. (2018). Anatomy of a posit number. Blog post, johndcook.com, 11 April 2018.
 
 Curry, J. J., Den Hartog, E. A. and Lawler, J. E. (1997). Radiative lifetimes of Dy I and Dy II. *Journal of the Optical Society of America B* 14, 2788.
 
@@ -2884,6 +2919,9 @@ Gull, S. F. (1988). Bayesian inductive inference and maximum entropy. In *Maximu
 Science and Engineering*, vol. 1, ed. G. J. Erickson and C. R. Smith, Kluwer, Dordrecht, 53–74.
 
 Gupta, S. N. (1954). Gravitation and electromagnetism. *Physical Review* 96, 1683–1685.
+
+Gustafson, J. L. and Yonemoto, I. T. (2017). Beating floating point at its own game: posit arithmetic.
+*Supercomputing Frontiers and Innovations* 4(2), 71–86.
 
 Haff, P. K. (1983). Grain flow as a fluid-mechanical phenomenon. *Journal of Fluid Mechanics* 134, 401.
 
@@ -3012,6 +3050,9 @@ Oates, C. W., Vogel, K. R. and Hall, J. L. (1996). High precision linewidth meas
 lifetime discrepancy.
 *Physical Review Letters* 76, 2866.
 
+Panter, P. F. and Dite, W. (1951). Quantization distortion in pulse-count modulation with nonuniform spacing of levels.
+*Proceedings of the IRE* 39, 44–48.
+
 Pauli, W. (1927). Zur Quantenmechanik des magnetischen Elektrons. *Zeitschrift für Physik* 43, 601–623.
 
 Peebles, P. J. E. and Wilkinson, D. T. (1968). Comment on the anisotropy of the primeval fireball. *Physical Review* 174,
@@ -3035,6 +3076,9 @@ Radcliffe, J. M. (1971). Some properties of coherent spin states. *Journal of Ph
 
 Regge, T. (1961). General relativity without coordinates. *Il Nuovo Cimento* 19, 558–571.
 
+Reveliotis, A., Tsakalides, P. and Angelopoulos, A. (2015). Scalar quantization of alpha stable distributed random
+variables. (Read as its abstract gives it.)
+
 Robb, A. A. (1911). *Optical Geometry of Motion: A New View of the Theory of Relativity*. Cambridge: W. Heffer.
 
 Rodrigues, O. (1840). Des lois géométriques qui régissent les déplacements d'un système solide dans l'espace. *Journal de
@@ -3048,6 +3092,9 @@ Schaub, H. and Junkins, J. L. (2009). *Analytical Mechanics of Space Systems*, 2
 Schlamminger, S., Choi, K.-Y., Wagner, T. A., Gundlach, J. H. and Adelberger, E. G. (2008). Test of the equivalence principle using a rotating torsion balance. *Physical Review Letters* 100, 041101.
 
 Schumacher, R. A. and Tarbet, B. (2009). A short Foucault pendulum free of ellipsoidal precession. arXiv:0902.1829.
+
+Schwartz, E. L. (1977). Spatial mapping in the primate sensory projection: analytic structure and relevance to
+perception. *Biological Cybernetics* 25, 181–194.
 
 Secrest, N. J. et al. (2021). A test of the cosmological principle with quasars. *Astrophysical Journal Letters* 908,
 L51.
