@@ -3300,6 +3300,22 @@ tested on measured data or exact mathematics; pages and engine work only where t
   rim. Checked once in headless Chromium at 400 × 700: no errors, 18 ms a frame, a tile grabbed at one place was under
   the finger at another after the drag. Games' field of boards (10,000², wrapped, `docs/field.md` in games) is the
   writer's counted round; this is the reader's.
+- `sky-browse.html`: **the sky around a star** (11 Dec 2026; Tom: "this is very good.    what are other 2d data sets",
+  then "do the sky around a star"). Gaia DR3 stars about Alcyone (η Tau, RA 56.871°, Dec 24.105°) browsed as
+  `flashlight-browse.html` browses tiles. Each star is turned once, when the file is read, from the catalogue's angles
+  (the writer's) to a direction; from the focus f its place is its pair of slopes, the standard coordinates
+  ξ = (v·e)/(v·f), η = (v·n)/(v·f), s = |(ξ, η)|, laid equal-area in the 2D Cauchy, ρ² = 2R²(1 − c), c = 1/√(1 + (s/H)²),
+  the horizon (a quarter turn from the focus) at the screen's corners; the half behind is not drawn. H is a slope (default
+  0.05, the wheel or a pinch). A drag turns the focus by the rotation carrying one direction onto the other, built from the
+  pair (Rodrigues with k = a × b, c = a·b, no angle), three passes a move. East is left, north up. Dots sized and lit by G,
+  coloured by BP − RP. The data: `runs/sky/stars.tsv`, written by `runs/sky/fetch.py` from the ESA Gaia archive's TAP
+  service (`gea.esac.esa.int`, Gaia DR3 `gaiadr3.gaia_source`; ESA/Gaia/DPAC, CC BY-SA 3.0 IGO), four layers about
+  Alcyone: the whole sky G < 7 (21,329), 7 ≤ G < 11 within 12° (8,857), 11 ≤ G < 14 within 3° (6,195), 14 ≤ G < 17
+  within 0.75° (2,186); 38,567 stars, 1,118,485 bytes, sha256
+  809b3ddd1f46e9936e8ffbaab9df57d7b775eb2ecc9f7b082afbfcc16adb2cbc. The archive sends no CORS header, so a page cannot ask
+  it live; the layers keep the file near a megabyte, and they show on the screen as rings of density: the cull is the
+  data's, deep only near the one star. Checked once in headless Chromium at 400 × 700: no errors, about 15 ms a frame, a
+  star grabbed at (−60, 40) px stood at (90.0, −80.0) after a drag to (90, −80).
 - `ring.html`: **a ring of slopes** (27 Nov 2026, SPN R1266; Tom: "Do this in a demo.   Let's see if we can create a true
   shv version of the ring.  It should work with any array,  the array is the payload."), a standalone page, plain canvas. The
   games page's tool ring turned round: any array (numbers, words, emoji, colours, pasted; N from 8 to 10¹⁵ or without end) read
