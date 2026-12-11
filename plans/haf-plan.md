@@ -138,3 +138,34 @@ equal, so each pooled slope has a standard error near 0.3%.
   under 1.2.
 - Reading: ⟨g_n²⟩ at contacts over 4T, from the closing speeds logged at each contact, set beside the slope's ratio (the
   bookkeeping, to be equal within noise).
+
+### Run 3 (11 December 2026; `runs/haf/haf3.mjs`, `runs/haf/run3.txt`)
+
+| box | N | seeds | contacts | d per contact (beyond a₂) | ⟨g_n²⟩/4T at contacts | flow share, own / shuffled |
+| --- | --- | --- | --- | --- | --- | --- |
+| 60 R | 107 | 64 | 113,056 | −1.00% ± 0.32 | 0.9840 | 1.065 |
+| 120 R | 443 | 16 | 119,594 | −1.74% ± 0.25 | 0.9753 | 1.137 |
+| 240 R | 1,803 | 4 | 121,591 | −1.64% ± 0.25 | 0.9784 | 1.330 |
+
+- **H8 holds, barely.** d(60 R) − d(240 R) = 0.65 points against a bound of 0.6, about 1.6 combined standard errors.
+- **H9 killed.** The flow ratio at 240 R is 1.33, under 1.5 (60 R 1.065, under 1.2 as predicted).
+- Reading: the bookkeeping holds. ⟨g_n²⟩/4T at contacts and the slope over (1 − e²)/2 agree to 0.1% in every box
+  (0.9840 and 0.9834, 0.9753 and 0.9760, 0.9784 and 0.9770), so the shortfall is contacts closing more gently.
+- Reading: the 120 R box on seeds 201–216 gives −1.74%, against run 2's −1.09% on seeds 101–116, with the same code and
+  set-up. That is 1.8 combined standard errors apart, so the seeds' mean slope understates the spread between seed sets
+  somewhat. Runs 2 and 3 together put the 120 R box near −1.4%.
+
+What run 3 says. The flow grows with the box, as Goldhirsch and Zanetti's shear modes do, but the shortfall does not
+follow it: 120 R and 240 R agree within noise, while 240 R has twice the excess flow. About 1% is present even in the
+60 R box, where the flow is near its shuffled baseline. So the box's long flows are not the main cause. What is left is
+either the gas's own short-range correlations or the engine's fixed tick.
+
+### Run 4: predictions (written 11 December 2026, after run 3, before run 4)
+
+The tick against the gas. The same set-up, box 120 R and e = 0.9, on 32 new seeds (301–332), once at the engine's four
+substeps a frame and once at eight (`SUB = 8`, the tick halved), each seed's start the same in both. If the shortfall is
+the gas's, it does not depend on the tick. If the fixed tick makes it (several contacts of one disc met in one tick, each
+in turn), halving the tick shrinks it.
+
+- **H10.** d(SUB = 8) − d(SUB = 4), pooled, is within ±0.5 points; and d at both ticks is below 0 by more than two
+  standard errors. Kill: either fails.
