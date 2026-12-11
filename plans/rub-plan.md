@@ -48,3 +48,13 @@ the game's rubble shows nothing about the belt; DEM's draw at b = 0.53 is a choi
 the cascade sets its own tail in the engine, and that tail, not the belt's, is what the run measures.
 
 ## Runs
+
+### Run 2: predictions (written 11 December 2026 after run 1's fault was found, before run 2 ran)
+
+Run 1's scenes stop only when nothing breakable stands, so at the end no piece is 0.44 R or more: K3 held by construction
+and K4 and K5 had no pieces to measure (see run 1). The questions, asked where pieces exist:
+
+- **K6 (the floor band).** At the end, the cumulative slope of the rubble over 0.22–0.44 R differs between the draws 0.53
+  and 1 by more than 0.3 (pooled over the four seeds of run 1). *Kill:* 0.3 or less.
+- **K7 (before the floor).** Three seconds after the first charge alone, the cumulative slope over 0.44–1 R differs between
+  the draws by more than 0.3; and the uniform draw's is not within 0.15 of the belt's −1.59. *Kill:* either fails.
