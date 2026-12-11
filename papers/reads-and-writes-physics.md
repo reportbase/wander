@@ -2686,7 +2686,7 @@ or receptor density in levels against the heat's sech u.
 who  synthesized it.", "it's the synthesis bridge how do multiple shv reads combine into shapes that can be held by the
 dhv", "right, but for the dhv to hold a shape, it must assume v = h.  and for the shv to do anything, it must assign his
 thumb to h.    you see the connection?", "has any said this so cleanly.   the pieces, sure, but together as a mechanism",
-then "yes, run the search"). The reading searched for, not yet ruled: one declaration does three jobs. A read assigns
+then "yes, run the search"). The reading searched for, ruled the same day as the central premise of the papers (R1631): one declaration does three jobs. A read assigns
 its thumb to H, and that starts it (the median at the thumb, the corner, the cull); the thumb carried from pivot to pivot
 lets the pivots' sweeps set into one figure; and V = H, by which the DHV holds a figure, is the same declaration made for
 the other party and every pivot at once. The figure is then exact in thumbs, off from amounts by one factor, V*/H

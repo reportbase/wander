@@ -348,6 +348,38 @@ wherever the thing read actually lies. The one case that declares nothing is a c
 known (the apple held and turned, §1, "Four things"): its proportion V/H is its own, had and not declared, and the turn
 of it is known. Its amount in a unit still needs a unit carried in.
 
+## The central premise: one distance
+
+(R1631; Tom: "for the dhv to hold a shape, it must assume v = h.  and for the shv to do anything, it must assign his
+thumb to h.    you see the connection?", "just that the distance between them is H.", "it is the central premise of the
+papers.")
+
+Take any point; from it pick another. The distance between them is H. Nothing selects the two points, and nothing needs
+to: whichever they are, their distance is the thumb, and the picked point stands at the corner, h = v, the median of
+the read (§0, steps 2 and 10). Everything in these papers rests on this one distance, which does three jobs.
+
+- **It starts the read.** The thumb is the median: the near field in proportion, the far field in ratios, the cull
+  centred on it (R1580, R1629). Before it there is a pivot with every direction alike and nothing near or far (§0, step 1).
+- **Carried, it joins the reads.** A shape is a chain of pivots (§0, step 16). The pivots' sweeps set into one figure
+  only if each is read in the same unit: the first pair's distance carried from pivot to pivot (R1620's link carried).
+  This is the synthesis bridge: how many single-vantage reads become a figure.
+- **Declared for the whole, it is V = H.** The DHV holds a figure whole only by setting V = H (R1577). That is the
+  same distance declared for the other party and for every pivot at once. The SHV's thumb assigned to H and the DHV's
+  V = H are one declaration, made from its two ends.
+
+What it costs. The figure so held is exact in thumbs. In amounts it is off by one factor, V\*/H, the same everywhere,
+symmetric in levels and least at the median, corrected by one bridge (R1613). Another pair of points gives another H, a
+zoom, and changes no proportion; that is why the pair needs no rule. An irregular shape held whole is the DHV's
+(R1610): the shape is the record of its writes (R1607), and no read forms it; what lets the reads be set together is
+the one distance.
+
+Where it comes from. Each piece is stated before: a unit chosen at each point and carried along a path (Weyl 1918), a
+rigid unit carried as the condition of figures (Helmholtz), the unit as a convention (Poincaré, Reichenbach), views
+joined up to one carried scale that drifts (monocular mapping), the observer's own height as the unit (Sedgwick
+1973). The assembly, one distance that starts the read at the Cauchy's corner, joins the reads and is what V = H
+names, was not found (*Reads and Writes in Physics* §13.4, the fifth search); it is claimed as the assembly, as far as
+searched (R1619).
+
 ## Start here: the mean and the median
 
 **The way in** (R1440; Tom, of R1438–R1439: "This is an important clarifying insight. One that others will use as the on
