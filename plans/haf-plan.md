@@ -119,3 +119,22 @@ event-driven one. A small shortfall per contact (0.7% at e = 0.95, 1.1% at e = 0
 molecular chaos with a₂. The cause was not found: correlations between colliding discs are the known candidate and the
 reading leans that way without showing it. Run 2's bound was chosen after run 1, so its one pass (e = 0.95) is weak
 evidence on its own.
+
+### Run 3: predictions (written 11 December 2026, after run 2, before run 3; Tom: "proceed")
+
+Where does run 2's shortfall at e = 0.9 (−1.09% per contact beyond a₂) come from? Here is the bookkeeping. The walls take
+nothing, so −d ln T/dc is exactly (1 − e²)/2 · ⟨g_n²⟩/(4T/m), with ⟨g_n²⟩ taken over contacts. The shortfall is therefore
+contacts closing more gently than molecular chaos with a₂ says. Goldhirsch and Zanetti's shear modes are the known cause
+that depends on the box: in a larger box, longer and slower-damped flows grow, neighbours move alike, and contacts close
+more gently. The same set-up and e = 0.9 at three box sides, with φ held at 0.1 of the centres' room: 60 R (N = 107, 64
+seeds), 120 R (N = 443, 16 seeds, seeds 201–216) and 240 R (N = 1,803, 4 seeds), each to 4τ. The total contacts are about
+equal, so each pooled slope has a standard error near 0.3%.
+
+- **H8 (box size).** The shortfall d (pooled slope over the corrected −0.09436, minus 1) at 240 R is more negative than at
+  60 R by more than 0.6 points. Kill: 0.6 or less.
+- **H9 (the flow).** At 4τ, cut the box into cells 20 R a side, and take the share of the discs' kinetic energy carried by
+  the cells' mean motions. Compare it with the same share after the velocities are shuffled among the discs (which keeps
+  the cells' counts and the speeds and removes any flow). At 240 R the ratio, pooled over seeds, is at least 1.5; at 60 R
+  under 1.2.
+- Reading: ⟨g_n²⟩ at contacts over 4T, from the closing speeds logged at each contact, set beside the slope's ratio (the
+  bookkeeping, to be equal within noise).
