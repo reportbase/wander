@@ -2237,6 +2237,14 @@ levels and its size. K sets its reach, from about H·π/(2K) to about H·2K/π, 
 8.80 at K = 128, about 0.4K² end to end, finest at the corner. Doubling K adds about ln 2 of reach each side; doubling
 H moves the whole cull out a level. Of a read's two numbers only H carries a unit (the zoom, R226), and for a physical
 object H is its own extent (R1628): the lighthouse's cull is centred on its distance y. N gives it no size.
+
+**A discrete capacity holds infinity** (Tom, R1630: "the cauchy let's a discrete read  capacity  read infinity."). The
+last of the K slots' edges is the horizon itself, s = ∞: infinity is a place in the layout, the end of the half turn,
+reached in K equal steps of the turn, and the infinite stretch costs one slot, holding 1/K of the heat as every slot does.
+Any K slots on [0, ∞) have an open last one; the Cauchy's own is that every slot, the infinite one with them, is used
+alike (exactly log₂ K bits, KAL), that both home and the horizon are reached by finitely many even slots (equal levels
+reach neither), and that the slot at infinity mirrors the slot at home. Infinity is held, not resolved: past the last
+edge things keep their direction and share their distance (R1109), which is the writer's to count.
 **A record the size of what it records.** A record has a second cost beside lagging (R1049): its size (Tom, R1050).
 A write is a thing with a size, so a complete record of the writes that have occurred takes at least as many things as
 there were writes, N and everything changed since, where a read holds K whatever N. Carried through, the record is in the

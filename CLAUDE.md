@@ -122,6 +122,7 @@ Where two conflict, the later ruling stands. Grouped by topic on 8 Dec 2026 (Tom
 merged with every point and tag kept (R1424); a new rule goes at the top of its group.
 
 ### The sweep, the read and Ω
+- The Cauchy lets a discrete capacity K hold the whole sweep, home to infinity: infinity is the last slot's far edge, a place reached in K equal steps of the turn, costing one slot of 1/K the heat; say what is the Cauchy's own (every slot used alike, both ends reached by finitely many even slots, the ends mirrored), and never that it resolves infinity: past the last edge distance is the writer's to count. (R1630, refining R1575)
 - The size of the cull is H, its reach set by K (edges H·tan(jπ/2K), about H·π/(2K) to H·2K/π, centred on H in levels); for a physical object H is its own extent; N gives the cull no size. (R1629)
 - K is the capacity to read (R1575's K): a physical object knows only its own extent and its K, never N or its place among others (the lighthouse knows its own shadow); K against the Cauchy makes the thesis operational: say where a read's K goes and what each allocation wins or costs, at the size measured (KAL), and claim it different only as far as searched. (R1628)
 - The universe paints continuously; each new thumb creates a new read–write cycle: the read is a discrete act (one thumb, no duration), its map continuous; time is counted in cycles, between acts, where the writes are; how a reader holds its pivots (a link carried, a step taken) is its adaptation, not the geometry's or the universe's. (R1620, refining R1587)
