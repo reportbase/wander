@@ -37,3 +37,20 @@ code against exact rules, not evidence about the world: a toy (the games' rubble
   set by hand, so agreement is by construction.
 
 ## Runs
+
+### Run 1 (11 December 2026)
+
+`runs/dem/dem.mjs` → `runs/dem/run1.txt`; M1 by `runs/psv/check.mjs` on the engine before and after (records compared
+whole: shots on both integrators, scale test, spin checks).
+
+- **M1 holds.** The fifteen reference shots on both integrators, the scale test (15 of 15 bit for bit) and the spin checks are
+  identical before and after.
+- **M2 holds.** Momentum over 1000 breaks: worst 1.13e−15 of m_b·√(GR).
+- **M3 holds.** Volume, pieces and dust: worst 6.6e−16 relative; no piece of 3506 under the floor. (Checked on the shares
+  redrawn as `breakUp` draws them, since the dust is not returned.)
+- **M4 holds.** The reach at 32t over t is 4.000000000000000; charge 32 over charge 1, 2.000000000000000.
+- **M5 holds, better than predicted.** 24 breakable balls and a charge, 200 frames: 140 balls and pieces at both tops, every
+  place the same to the bit (the prediction allowed 1e−9 of the table).
+- **M6 holds.** No trigonometric call.
+- **M7 (reading).** Ranked radii, 0.25 to 0.8 of the parent: cumulative slope −1.42 over 2644 pieces, against −1.59 for a
+  cascade; set by the draw, not a finding.
