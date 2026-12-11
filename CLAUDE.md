@@ -52,7 +52,7 @@ In brief (each in full in `docs/files.md`):
 - `ring.html`: **a ring of slopes**
 - `flashlight.html`: **the flashlight** (the 2D Cauchy, a beam moved with a finger)
 - `flashlight-browse.html`: **browsing by flashlight** (an endless 2D array read K of N, equal-area in the 2D Cauchy)
-- `sky-browse.html`: **the sky around a star** (Gaia DR3 about Alcyone, browsed by flashlight; data `res/sky-stars.tsv`, fetched by `runs/sky/fetch.py`)
+- `sky-browse.html`: **the sky around a star** (Gaia DR3 about Alcyone, browsed by flashlight; data `res/sky-stars.bin`, fetched by `runs/sky/fetch.py`)
 - `separate.html`: **two lines apart**
 - `simplify.html`: **one standpoint, simpler**
 - `gravity-ring.html`: **fingers browsing gravity**

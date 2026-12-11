@@ -3308,16 +3308,19 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the horizon (a quarter turn from the focus) at the screen's corners; the half behind is not drawn. H is a slope (default
   0.05, the wheel or a pinch). A drag turns the focus by the rotation carrying one direction onto the other, built from the
   pair (Rodrigues with k = a × b, c = a·b, no angle), three passes a move. East is left, north up. Dots sized and lit by G,
-  coloured by BP − RP. The data: `res/sky-stars.tsv`, written by `runs/sky/fetch.py` from the ESA Gaia archive's TAP
+  coloured by BP − RP. The data: `res/sky-stars.bin`, written by `runs/sky/fetch.py` from the ESA Gaia archive's TAP
   service (`gea.esac.esa.int`, Gaia DR3 `gaiadr3.gaia_source`; ESA/Gaia/DPAC, CC BY-SA 3.0 IGO), four layers about
-  Alcyone: the whole sky G < 7 (21,329), 7 ≤ G < 11 within 12° (8,857), 11 ≤ G < 14 within 3° (6,195), 14 ≤ G < 17
-  within 0.75° (2,186); 38,567 stars, 1,118,485 bytes, sha256
-  809b3ddd1f46e9936e8ffbaab9df57d7b775eb2ecc9f7b082afbfcc16adb2cbc. The archive sends no CORS header, so a page cannot ask
-  it live; the layers keep the file near a megabyte, and they show on the screen as rings of density: the cull is the
-  data's, deep only near the one star. Checked once in headless Chromium at 400 × 700: no errors, about 15 ms a frame, a
-  star grabbed at (−60, 40) px stood at (90.0, −80.0) after a drag to (90, −80).
+  Alcyone: the whole sky G < 9 (177,426, fetched in strips of 10° of dec, since the sync service stops at 50,000 rows),
+  9 ≤ G < 11 within 12° (7,503), 11 ≤ G < 14 within 3° (6,195), 14 ≤ G < 17 within 0.75° (2,186); 193,310 stars, 10 bytes
+  each (int32 ra and dec ×1e5, uint8 G ×10, int8 BP − RP ×20, −128 for none; faintest first), 1,933,100 bytes, sha256
+  d7f6e8f88b02ad4486b77d17abe70f5467d2abf23a66d8a57418f1527b47bd5a. It was the whole sky to G < 7 (38,567 stars in a
+  1.1 MB `.tsv`) until Tom, the same day, "it runs out of stars when I pan", then "yes, do magnitude 9": every part of
+  the sky now holds about four stars a square degree or more. The archive sends no CORS header, so a page cannot ask
+  it live. The layers show on the screen as rings of density about Alcyone: the cull is the
+  data's, deep only near the one star. Checked once in headless Chromium at 400 × 700: no errors, about 15 ms a frame (29 ms with
+  the G < 9 sky), a star grabbed at (−60, 40) px stood at (90.0, −80.0) after a drag to (90, −80).
   The data first sat in `runs/sky/`, which `_config.yml` keeps off the site: the published page was black (Tom, the same
-  day: "it's just black screen"). Moved to `res/sky-stars.tsv`, which is served; the checks had served the folder whole.
+  day: "it's just black screen"). Moved to `res/`, which is served; the checks had served the folder whole.
 - `ring.html`: **a ring of slopes** (27 Nov 2026, SPN R1266; Tom: "Do this in a demo.   Let's see if we can create a true
   shv version of the ring.  It should work with any array,  the array is the payload."), a standalone page, plain canvas. The
   games page's tool ring turned round: any array (numbers, words, emoji, colours, pasted; N from 8 to 10¹⁵ or without end) read
