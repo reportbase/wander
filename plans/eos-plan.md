@@ -149,3 +149,12 @@ Two things found in the engine, recorded and not changed here:
   (E1, run 1). Computing τ once for the pair, or letting both sides take the same path, would close it.
 - The overlap path's `hvC` reports h + v, not nothing. Any reading of "carried" contacts must test hvC against 1 (HAF's
   and EOS's first test did not).
+
+### The engine's edge closed (11 December 2026; Tom: "yes, do the engine fix")
+
+`respond` now takes the pair's first ball's path (`want`: exact or overlap, and its τ), and the second ball uses it only
+where its own rounding would have taken the other path. Every other contact is computed as before. The checks:
+- the reference shots on both integrators (`runs/psv/check.mjs`) give records identical to the engine before the change;
+- `scaleTest(4, refShots())` is bit for bit on both;
+- run 1's densest filling, both seeds (`runs/eos/eos-fix-check.mjs`): |T(end)/T(start) − 1| is 8.8e−14, where it was 2.7e−8,
+  with no tick's energy jumping.
