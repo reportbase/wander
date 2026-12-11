@@ -358,6 +358,11 @@ Take any point; from it pick another. The distance between them is H. Nothing se
 to: whichever they are, their distance is the thumb, and the picked point stands at the corner, h = v, the median of
 the read (§0, steps 2 and 10). Everything in these papers rests on this one distance, which does three jobs.
 
+H is the reference the pair sets, not a separation measured in the world: it is chosen (R226), any value, and it
+claims nothing about how far apart any two things are. What H is in amounts is V\*'s question, answered only by a
+bridge (R1613). Another pair sets another H, a zoom. What the premise asserts is the role: whatever the pair, its one
+distance is the unit every reading in the figure is made in.
+
 - **It starts the read.** The thumb is the median: the near field in proportion, the far field in ratios, the cull
   centred on it (R1580, R1629). Before it there is a pivot with every direction alike and nothing near or far (§0, step 1).
 - **Carried, it joins the reads.** A shape is a chain of pivots (§0, step 16). The pivots' sweeps set into one figure
@@ -366,6 +371,14 @@ the read (§0, steps 2 and 10). Everything in these papers rests on this one dis
 - **Declared for the whole, it is V = H.** The DHV holds a figure whole only by setting V = H (R1577). That is the
   same distance declared for the other party and for every pivot at once. The SHV's thumb assigned to H and the DHV's
   V = H are one declaration, made from its two ends.
+
+How the carried H becomes V = H. A read with H alone has the Cauchy at its corner only if the other party is drawn at
+the same length: with V drawn at cH, c ≠ 1, the sweep is no turn and "even" splits three ways, only one with its median
+at the corner (R215; *Observation from Somewhere*, Propositions 3(e) and 5(d), proved both ways from the known Cauchy).
+So each pivot's read already declares V = H for its own pair. Carrying H to the next pivot keeps that declaration one
+length for every pair; held for all of them at once, it is the DHV's V = H. What this needs, and nothing more: one
+length carried unchanged (a rigid unit, R1620's link), and the turn at each pivot. What it does not give: V\*, which
+stays off by one factor (R1613).
 
 What it costs. The figure so held is exact in thumbs. In amounts it is off by one factor, V\*/H, the same everywhere,
 symmetric in levels and least at the median, corrected by one bridge (R1613). Another pair of points gives another H, a
@@ -478,6 +491,33 @@ orientation, declared (SML, QFC, RAD). Two things are put in, the face w and the
 momentum give linearized general relativity (TNS). The sum is arithmetic on contributions, not a write: nothing enters the
 world by it, and a composite's state is written only where it moves or registers (§7). **Checked** (exact) for the
 arithmetic; that physical pulls aggregate this way is the hypothesis below.
+
+**Proposition (when faces cancel).** Let N faces of one kind stand at orientations n₁, …, n_N, and let
+W(u) = Σᵢ w(nᵢ·u). Write the face in Legendre terms, w(x) = Σ_ℓ c_ℓ P_ℓ(x). By the addition theorem,
+W(u) = N c₀ + Σ_{ℓ ≥ 1} c_ℓ Σᵢ P_ℓ(nᵢ·u), so W is the same in every direction exactly when Σᵢ Y_ℓ(nᵢ) = 0 for every
+spherical harmonic Y_ℓ of each degree ℓ ≥ 1 at which c_ℓ ≠ 0 (Funk–Hecke). Three cases follow.
+- **Exact.** A face of finite degree has finitely many such ℓ. The spin face ((1 + x)/2)^{2j} has c_ℓ > 0 for every
+  ℓ from 0 to 2j and none past it, so it cancels exactly when the orientations form a spherical 2j-design (Delsarte,
+  Goethals and Seidel 1977): spin ½ (2j = 1) on any set whose orientations add to zero, spin 1 on the tetrahedron or
+  any 2-design, spin 2 on the icosahedron or dodecahedron (5-designs), spin 3 on none of the regular solids. The
+  spread of W over directions is zero to rounding in each of those cases and from 1.30 (spin 3 on the tetrahedron)
+  down to 0.0029 (spin 3 on the dodecahedron) where the design falls short.
+- **Approximate.** A face cut off at its hemisphere, Lambert's max(0, x), has c_ℓ ≠ 0 at ℓ = 1 and at every even ℓ
+  (c₂ = 5/16, c₄ = −3/32, c₆ = 13/256, …, falling as ℓ^{−3/2}), so no finite set cancels it: as even ℓ grows,
+  Σᵢ,ₖ P_ℓ(nᵢ·nₖ) tends to N plus the number of ordered pairs that are opposed, never zero, and that sum is a
+  positive multiple of Σ_m |Σᵢ Y_ℓm(nᵢ)|², so some harmonic survives. Cancellation is
+  then the limit over every orientation, declared (RAD's π in every direction), and a finite set leaves a face whose
+  size falls with the design's strength: the spread of W is 0.34 on the tetrahedron, 0.16 on the icosahedron, 0.091
+  on the dodecahedron.
+- **Failure.** Orientations that miss a degree the face needs leave that degree's harmonic in W: a net face. For the
+  spin-½ face the leftover is the dipole, W(u) = N/2 + (Σᵢ nᵢ)·u/2: a polarized set keeps the face of its mean
+  orientation.
+
+So faceless is a sum come out even under a stated condition on the orientations, set by the face's degree, never by
+the count alone. Each piece is classical (the addition theorem; Funk and Hecke; Delsarte, Goethals and Seidel); the
+statement of the three cases for the faces used here is assembled, not found as such. **Checked** (exact Legendre
+coefficients, sympy; the spreads over 200,000 directions in float64: `runs/qfc/cancel.py`, `runs/qfc/cancel.txt`,
+with QFC and RAD).
 
 *Searched for, 10 December* (Tom: "Yes, run the literature search"; four web searches). **Found stated:** that mass, a
 monopole, adds coherently over a body's parts while spin, a dipole, averages to zero in an unpolarized one (Wen, Xiao and Yan 2026, *Symmetry* 18, 1010, §1: "the masses of
