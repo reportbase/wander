@@ -51,6 +51,7 @@ In brief (each in full in `docs/files.md`):
 - `dial-bridge.html`: **a bridge behind the dial**
 - `ring.html`: **a ring of slopes**
 - `flashlight.html`: **the flashlight** (the 2D Cauchy, a beam moved with a finger)
+- `flashlight-browse.html`: **browsing by flashlight** (an endless 2D array read K of N, equal-area in the 2D Cauchy)
 - `separate.html`: **two lines apart**
 - `simplify.html`: **one standpoint, simpler**
 - `gravity-ring.html`: **fingers browsing gravity**
