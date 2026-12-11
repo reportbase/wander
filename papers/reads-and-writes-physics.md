@@ -2086,7 +2086,11 @@ square root. In three dimensions whether two balls touch is still one sum on the
   per contact killed at e = 0.9 by 1.09% against a 1% bound] The shortfall is not the tick's (halving it moved it 0.3
   points, within noise) and not the box's long shear flows (a box four times wider, with twice the excess flow, no worse
   than one twice as wide). It is the gas's: its contacts close more gently, by 1.0–1.7% at e = 0.9 and φ = 0.1. Short-range
-  correlations beyond Enskog's g(σ) are the candidate, not searched in the literature. [simulation: HAF runs 3–4; H9 killed]
+  correlations beyond Enskog's g(σ) are the known cause: Nakanishi (2003; 2D discs, area fraction 0.196) found per
+  collision at e = 0.9 a rate of 0.093 against 0.095, about 2% less, and Kawahara and Nakanishi (2004; 3D, a₂ included) a
+  rate "slightly but distinctively smaller" than independent collisions allow, put to velocity correlations. The engine's
+  2.0–2.4% against the plain (1 − e²)/2 agrees in sign, size and cause. [simulation: HAF runs 3–4; H9 killed; the failure
+  of molecular chaos reproduced, its density dependence not checked]
 - **Holding a world by distance.** A hard-disc gas held as a window of discs round the standpoint and, beyond it, totals in
   cells growing with distance, against a referee computing every disc (Enskog's contact rate to 0.1%, Henderson's
   equation of state, Henderson 1975): the view's density, warmth and contacts within 0.3%, for the work of the window,
@@ -3027,6 +3031,10 @@ Gustafson, J. L. and Yonemoto, I. T. (2017). Beating floating point at its own g
 *Supercomputing Frontiers and Innovations* 4(2), 71–86.
 
 Haff, P. K. (1983). Grain flow as a fluid-mechanical phenomenon. *Journal of Fluid Mechanics* 134, 401.
+
+Kawahara, R. and Nakanishi, H. (2004). Effects of velocity correlation on early stage of free cooling process of inelastic hard sphere system. *Journal of the Physical Society of Japan* 73, 68.
+
+Nakanishi, H. (2003). Velocity distribution of inelastic granular gas in homogeneous cooling state. *Physical Review E* 67, 010301(R).
 
 Hagley, E. W. and Pipkin, F. M. (1994). Separated oscillatory field measurement of hydrogen 2S₁/₂–2P₃/₂ fine structure
 interval. *Physical Review Letters* 72, 1172–1175.

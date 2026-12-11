@@ -182,3 +182,23 @@ more gently (the bookkeeping, run 3). It is the gas's own, met by a contact law 
 Short-range correlations between colliding discs, beyond Enskog's g(σ), are the candidate. The literature on how far
 molecular-dynamics cooling departs from Enskog at this density was not searched, so the size is recorded, not compared.
 For the engine, the question HAF asked is answered: it carries Haff's law, its contact exact and its tick not the cause.
+
+### Searched (11 December 2026, after run 4; Tom: "yes, do the search then the equation of state")
+
+The departure from molecular chaos in a cooling gas has been measured before, and the shortfall here is that departure.
+
+- Nakanishi 2003 (Phys. Rev. E 67, 010301(R); arXiv cond-mat/0208477): 2D hard discs, event-driven, N = 250,000, area
+  fraction 0.196. Per collision (τ = 2N_coll/N, our c), at e = 0.9 the fitted rate was 0.093 against (1 − e²)/2 = 0.095,
+  about 2.1% less loss, from a fit to the early region with no a₂ correction. The cause given is velocity correlations:
+  shuffling velocities between pairs restores the stationary form.
+- Kawahara and Nakanishi 2004 (J. Phys. Soc. Jpn. 73, 68; arXiv cond-mat/0309130): 3D hard spheres, volume fraction 0.209,
+  e = 0.8–0.95, N up to 10⁶. The per-collision decay rate is "slightly but distinctively smaller than that expected from
+  the independent collision assumption". The comparison includes a₂ (their eqs. 21–22, the same factor as H6), and the
+  deviation is "much larger" than a non-Gaussian distribution allows. They put it to velocity correlations, even early in
+  the homogeneous state, growing with density. Their percentage was not read: the full text was reached only in part.
+
+Against the plain (1 − e²)/2, the engine's gas at e = 0.9 and area fraction 0.1 loses per contact 1.75% (run 2), 2.40%
+(run 3, 120 R), 2.36% and 2.04% (run 4) less. Nakanishi's 2D value is 2.1% at twice the density. The sign, the size and the
+cause agree. That makes HAF's shortfall a reproduction of the known failure of molecular chaos in the homogeneous cooling
+state, not a fault of the engine and not a new result. What is not checked: the density dependence. Nakanishi's is one
+fit at one density, and the engine's at 0.1 is about as large, where Kawahara and Nakanishi say it grows with density.
