@@ -548,6 +548,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   pair; that one distance starts the read, carried joins the reads into a figure, and declared for the whole is V = H;
   exact in thumbs, off from amounts by V*/H, another pair a zoom. *Reads and Writes*, "The central premise: one
   distance", after "The foundation"; physics §13.4's fifth search; SPN; a CLAUDE.md line at the top of "The two vantages".
+  What quantum mechanics calls weird (11 Dec 2026, Tom: "quantum calls the read'sv cauchy weird", then "yes, record
+  it"): a reading, no rule. Born's rule, superposition, no value before measurement, collapse, contextuality and the
+  ray's free factor set against the rulings as the stage met by a vantage expecting a held whole; Bell's correlations
+  stand. Physics §13.2's table (a row) and §13.3; SPN. The classifying test of a fixed paradox list is not yet written.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or
