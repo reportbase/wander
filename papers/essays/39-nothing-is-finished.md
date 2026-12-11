@@ -27,17 +27,13 @@ This essay is about that gap: between a world that only ever acts where it is, a
 
 ## 1. What the world does at each place
 
-The series has a name for what happens at a place with no facing: a **take** (R1435). A take adds up everything arriving
-there, from every direction, with no point picked and nothing kept. Gravity at a place is one: the pull of each mass,
-weighted by its direction, summed, no memory (essay 33, essay 38). After a take, a **write**: the thing puts down its new
-state, a step on, a dent, a mark. Then the next take finds it there.
+What happens at a place with no single facing is a **read** whose payload is summed (R1632; R1435 had called it a take): everything arriving there, from every direction, its faces cancelling, nothing kept. Gravity at a place is one: the pull of each mass, weighted by its direction, summed, no memory (essay 33, essay 38). After a read, a **write**: the thing puts down its new state, a step on, a dent, a mark. Then the next read finds it there.
 
-That is the whole mechanism in the series' central hypothesis (*Reads and Writes*, before its abstract): takes and
-writes, and reads and writes, in turn, each at its own place. It is a hypothesis, not a result. But the cases worked so
+That is the whole mechanism in the series' central hypothesis (*Reads and Writes*, before its abstract): reads and writes in turn, each at its own place, the read the stage to various plays (R1632). It is a hypothesis, not a result. But the cases worked so
 far all have its shape:
 
-- **A planet.** Each moment it takes the pull of the Sun from where the Sun is now, and writes itself a step on along its
-  velocity. Its velocity is the running sum of the pulls it has taken (essay 38). Stepped this way the orbit keeps its
+- **A planet.** Each moment it reads the pull of the Sun from where the Sun is now, and writes itself a step on along its
+  velocity. Its velocity is the running sum of the pulls it has read (essay 38). Stepped this way the orbit keeps its
   momentum and angular momentum exactly at every step, and Newton's ellipse is what the steps tend to (RWC).
 - **The pull itself.** At a place, gravity adds every direction with no π in it (GSH: each triangle seen from a mass a
   pair of whole numbers, joined by multiplying). The 4πG of Gauss's law appears only when someone adds the pull over a
@@ -53,7 +49,7 @@ own state (R950), and the only complete record of the world is the world itself 
 And yet the planet comes back. After one year it is where it was, and the ellipse is closed. That looks like knowledge
 of the whole: as if the planet had the ellipse in view and kept to it.
 
-It had nothing of the kind. Each take is from the present, each write a step on. That the steps, added up, come back to
+It had nothing of the kind. Each read is from the present, each write a step on. That the steps, added up, come back to
 the start is a property of the inverse square and of nothing the planet does. Other laws of pull give orbits that do not
 close (a pull as 1/r³, or the slow turn of Mercury's ellipse under relativity). The planet is doing the same thing in
 every case: taking and writing. What closes or does not close is our sum of its steps.
@@ -76,8 +72,7 @@ path of least time is exactly the path that obeys Snell's law at every surface i
 exactly the path that obeys Newton's law (the Euler–Lagrange equation) at every moment. Huygens had already given light a
 local mechanism: each point of a wavefront is a small source, and the next front is where their wavelets add.
 
-So the principle of least action is two descriptions of one thing. One is local: at each place, take what is there and
-step on. The other is global: of all the paths, this one. The global one reads as foresight. The local one is the
+So the principle of least action is two descriptions of one thing. One is local: at each place, read what is there and step on. The other is global: of all the paths, this one. The global one reads as foresight. The local one is the
 mechanism. Both give the same path, because the global one is what the local one adds up to.
 
 That is the shape of this whole essay in miniature. The world runs the local version. We can state the global version,
@@ -148,7 +143,7 @@ and the two turns must be true turns of space, or the circles will not knit into
 same: a bearing ball is lapped between grooved plates, spinning about an axis that keeps changing, until it has been
 turned about every axis evenly. One axis repeated makes a circle, or on a lathe a cylinder; every axis makes a ball.
 
-Gravity sorts shapes the same way (R1520). A fluid body's own pull at each place takes in every direction alike, no
+Gravity sorts shapes the same way (R1520). A fluid body's own pull at each place is read in every direction alike, no
 axis preferred, so a fluid left alone, still and far from anything, settles into a sphere. But almost nothing is left
 alone. Spin it, and one axis comes in: every slice square to the axis stays a circle, the record of that one turn,
 while the equator bulges and the poles do not. Newton worked out that the Earth must be flattened so; the expedition
@@ -190,8 +185,7 @@ write and by no read.
 
 Tom put it this way: "we marvel that any thing at all is completed."
 
-The marvel is real, but it is worth being exact about where it is. It is not that the world reaches its completions. The
-world reaches nothing; it takes and writes, here and now, and goes on. The marvel is that local steps, with nothing to
+The marvel is real, but it is worth being exact about where it is. It is not that the world reaches its completions. The world reaches nothing; it reads and writes, here and now, and goes on. The marvel is that local steps, with nothing to
 guide them but what is at hand, add up to shapes that close: an orbit that returns, a bubble that is round, light that
 keeps to the quickest path. Under some laws they do not close. Under the ones we find, they do.
 
@@ -212,7 +206,7 @@ It does not say that only humans make such wholes. Who or what does the inferrin
 about where the whole lives, in records that close things, not about which creatures keep such records. A bee keeps a
 running sum of its flight, which is a record; whether any such record ever closes into a whole is not taken up here.
 
-It does not say the world is discrete, or that it runs a program. A take and a write are the series' words for what the
+It does not say the world is discrete, or that it runs a program. A read and a write are the series' words for what the
 cases show; whether the world is a cycle of them is the central hypothesis, untested in general.
 
 It does not make a claim about cause or purpose. Maupertuis read least action as design; this essay reads it as a sum.
@@ -225,7 +219,7 @@ memory, as the context the reading sits in, not as evidence for it.
 
 Essay 37 sorted the mean from the median: what a history can carry, against what one moment can compute. Essay 38 found
 gravity as a partnership of a present pull and a carried sum. This essay goes one step further back. The world has the
-present take and the carried state, and that is all it has. The whole, the closed shape, the total with its π, is a third
+present read and the carried state, and that is all it has. The whole, the closed shape, the total with its π, is a third
 thing, made by summing the other two to their end. It is made in records, and it is correct, and it is ours.
 
 ---
