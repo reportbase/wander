@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Browsing by flashlight</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; touch-action: none; cursor: grab; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+// BROWSING BY FLASHLIGHT (11 Dec 2026; Tom: "what can we browse in 2d.  it should wrap around vertically and horizontal.
+// games does someone like this", then "wrap is not required, just the illusion browsing k of n").
+//
+// An array of N × N tiles (N unbounded unless ?N= is given), browsed as the flashlight reads it. The light stands at
+// height H (in tiles) over the array; the array's tile (x, y) from the focus is at slope s = |(x, y)|/H. The flashlight
+// shines evenly over its hemisphere, so the screen is laid even in that light: equal-area, a tile's share of the screen
+// its share of the 2D Cauchy, (1 + s²)^(−3/2). Screen radius ρ from the centre: ρ² = 2R²(1 − c), c = 1/√(1 + s²);
+// the horizon (s = ∞) at ρ = R√2, the screen's corner. No angle, no π: one square root a pixel each way.
+// Each screen pixel is one slot: the read holds K pixels whatever N, and N never shows. The tile under the finger
+// stays under it as it moves (the pivot moved, R1595); the wheel or a pinch sets H (the zoom, R226).
+const cv = document.getElementById('c'), cx = cv.getContext('2d');
+const Q = new URLSearchParams(location.search);
+const N = Q.has('N') && isFinite(+Q.get('N')) ? Math.max(1, Math.floor(+Q.get('N'))) : Infinity;
+let W = 0, Hs = 0, R = 1, H = +Q.get('H') || 3, img = null, focus = { x: 0.5, y: 0.5 };
+if (N < Infinity) focus = { x: N / 2, y: N / 2 };
+function size() {
+  W = window.innerWidth; Hs = window.innerHeight;
+  cv.width = W; cv.height = Hs;                // one slot a CSS pixel
+  R = Math.hypot(W, Hs) / 2 / Math.SQRT2;      // the horizon at the screen's corners
+  img = cx.createImageData(W, Hs);
+  draw();
+}
+// screen offset (px from centre) to the array offset in tiles, and back
+function toArray(dx, dy) {
+  const rho2 = dx * dx + dy * dy, c = 1 - rho2 / (2 * R * R);
+  if (c <= 0) return null;                     // past the horizon
+  if (rho2 === 0) return { x: 0, y: 0 };
+  const s = Math.sqrt(1 - c * c) / c, k = H * s / Math.sqrt(rho2);
+  return { x: dx * k, y: dy * k, c };
+}
+function toScreen(ax, ay) {
+  const s2 = (ax * ax + ay * ay) / (H * H), c = 1 / Math.sqrt(1 + s2), rho2 = 2 * R * R * (1 - c);
+  const a = Math.hypot(ax, ay); if (a === 0) return { x: 0, y: 0, c: 1 };
+  const k = Math.sqrt(rho2) / a; return { x: ax * k, y: ay * k, c };
+}
+function hue(i, j) {                           // a colour fixed by the tile's index alone
+  let h = (Math.imul(i | 0, 73856093) ^ Math.imul(j | 0, 19349663)) >>> 0;
+  h = Math.imul(h ^ (h >>> 15), 2246822519) >>> 0; h ^= h >>> 13;
+  return [96 + (h & 127), 96 + ((h >>> 8) & 127), 96 + ((h >>> 16) & 127)];
+}
+function draw() {
+  const d = img.data, cxs = W / 2, cys = Hs / 2;
+  for (let py = 0; py < Hs; py++) for (let px = 0; px < W; px++) {
+    const o = 4 * (py * W + px), a = toArray(px + 0.5 - cxs, py + 0.5 - cys);
+    let r = 0, g = 0, b = 0;
+    if (a) {
+      const X = focus.x + a.x, Y = focus.y + a.y, i = Math.floor(X), j = Math.floor(Y);
+      if (i >= 0 && j >= 0 && i < N && j < N || N === Infinity) {
+        const fx = X - i, fy = Y - j;
+        // a dark seam between tiles, a tenth of a tile wide, kept only where it is wider than a pixel
+        const k = toArray(px + 1.5 - cxs, py + 0.5 - cys), per = k ? Math.hypot(k.x - a.x, k.y - a.y) : 1;
+        const seam = per < 0.08 && (fx < 0.05 || fx > 0.95 || fy < 0.05 || fy > 0.95);
+        if (!seam) { const h = hue(i, j); const l = a.c === undefined ? 1 : 0.25 + 0.75 * a.c; r = h[0] * l; g = h[1] * l; b = h[2] * l; }
+      }
+    }
+    d[o] = r; d[o + 1] = g; d[o + 2] = b; d[o + 3] = 255;
+  }
+  cx.putImageData(img, 0, 0);
+  // the index on tiles large enough to carry it
+  cx.font = '12px system-ui, sans-serif'; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.fillStyle = 'rgba(0,0,0,0.75)';
+  const i0 = Math.floor(focus.x), j0 = Math.floor(focus.y), m = Math.ceil(3 * H);
+  for (let j = j0 - m; j <= j0 + m; j++) for (let i = i0 - m; i <= i0 + m; i++) {
+    if (N < Infinity && (i < 0 || j < 0 || i >= N || j >= N)) continue;
+    const p = toScreen(i + 0.5 - focus.x, j + 0.5 - focus.y), q = toScreen(i + 1.5 - focus.x, j + 0.5 - focus.y);
+    if (Math.hypot(q.x - p.x, q.y - p.y) < 46) continue;
+    cx.fillText(`${i}, ${j}`, cxs + p.x, cys + p.y);
+  }
+}
+let grab = null, pts = new Map(), pinch = null;
+function local(e) { const b = cv.getBoundingClientRect(); return { x: e.clientX - b.left - W / 2, y: e.clientY - b.top - Hs / 2 }; }
+cv.addEventListener('pointerdown', e => {
+  cv.setPointerCapture(e.pointerId); pts.set(e.pointerId, local(e));
+  if (pts.size === 1) { const p = local(e), a = toArray(p.x, p.y); grab = a ? { x: focus.x + a.x, y: focus.y + a.y } : null; }
+  else if (pts.size === 2) { const [a, b] = [...pts.values()]; pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), H }; grab = null; }
+});
+cv.addEventListener('pointermove', e => {
+  if (!pts.has(e.pointerId)) return; pts.set(e.pointerId, local(e));
+  if (pinch && pts.size === 2) { const [a, b] = [...pts.values()]; H = Math.max(0.5, Math.min(200, pinch.H * Math.hypot(a.x - b.x, a.y - b.y) / pinch.d)); draw(); return; }
+  if (!grab) return; const p = local(e), a = toArray(p.x, p.y); if (!a) return;
+  focus = { x: grab.x - a.x, y: grab.y - a.y }; draw();
+});
+const up = e => { pts.delete(e.pointerId); if (pts.size < 2) pinch = null; if (pts.size === 0) grab = null; };
+cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+cv.addEventListener('wheel', e => { e.preventDefault(); H = Math.max(0.5, Math.min(200, H * Math.pow(1.0015, -e.deltaY))); draw(); }, { passive: false });
+window.addEventListener('resize', size);
+size();
+</script>
+</body>
+</html>

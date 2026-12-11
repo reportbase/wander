@@ -3290,6 +3290,16 @@ tested on measured data or exact mathematics; pages and engine work only where t
   vertical and a horizontal array laid at the dial's edges is used evenly (the 2D Cauchy's marginals are the 1D), their
   K×K grid is not (it holds 2 log₂ K less about 0.32 bits), and the near square holds 1/3 against crossed dials' 1/4. A
   card in `demos.html`.
+- `flashlight-browse.html`: **browsing by flashlight** (11 Dec 2026; Tom: "what can we browse in 2d.  it should wrap
+  around vertically and horizontal. games does someone like this", then "wrap is not required, just the illusion browsing
+  k of n"). An array of N × N tiles (N unbounded both ways unless `?N=`), each coloured by its index alone and labelled
+  where large enough; the light at height H tiles (`?H=`, default 3) over the focus; the screen laid equal-area in the 2D
+  Cauchy, ρ² = 2R²(1 − c), c = 1/√(1 + s²), the horizon s = ∞ at ρ = R√2, the screen's corner; one square root a pixel
+  each way, no angle. Every pixel is a slot (K), computed back to its tile (the read holds K whatever N; no wrap); a drag
+  keeps the grabbed tile under the finger (the pivot moved), the wheel or a pinch sets H; brightness c, dimming to the
+  rim. Checked once in headless Chromium at 400 × 700: no errors, 18 ms a frame, a tile grabbed at one place was under
+  the finger at another after the drag. Games' field of boards (10,000², wrapped, `docs/field.md` in games) is the
+  writer's counted round; this is the reader's.
 - `ring.html`: **a ring of slopes** (27 Nov 2026, SPN R1266; Tom: "Do this in a demo.   Let's see if we can create a true
   shv version of the ring.  It should work with any array,  the array is the payload."), a standalone page, plain canvas. The
   games page's tool ring turned round: any array (numbers, words, emoji, colours, pasted; N from 8 to 10¹⁵ or without end) read
