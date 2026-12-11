@@ -2091,6 +2091,13 @@ square root. In three dimensions whether two balls touch is still one sum on the
   rate "slightly but distinctively smaller" than independent collisions allow, put to velocity correlations. The engine's
   2.0–2.4% against the plain (1 − e²)/2 agrees in sign, size and cause. [simulation: HAF runs 3–4; H9 killed; the failure
   of molecular chaos reproduced, its density dependence not checked]
+- **The hard-disc equation of state on the engine's tick.** Elastic discs from area fraction 0.1 to 0.64, pressure read
+  on the walls' middle halves (the contact theorem) and by the virial at the centre, the two agreeing within 0.6%, against
+  Kolafa and Rottner's (2006) molecular dynamics and Henderson (1975): within 0.6% to area fraction 0.3, and low by up to
+  2.5% at the densest at the page's tick. Halving the tick halves the share of contacts met after their moment (9% to 5%
+  at 0.64) and brings the pressure within 0.9%. The fixed tick's limit in a dense fluid is a disc's second contact in a
+  tick, met late and pushed apart in place, momentum and energy kept, a little pressure lost. [simulation: EOS runs 1–2;
+  the equation of state reproduced; E1, E3 and E4 killed in run 1, one an edge in the engine at τ = tick]
 - **Holding a world by distance.** A hard-disc gas held as a window of discs round the standpoint and, beyond it, totals in
   cells growing with distance, against a referee computing every disc (Enskog's contact rate to 0.1%, Henderson's
   equation of state, Henderson 1975): the view's density, warmth and contacts within 0.3%, for the work of the window,
@@ -3031,6 +3038,8 @@ Gustafson, J. L. and Yonemoto, I. T. (2017). Beating floating point at its own g
 *Supercomputing Frontiers and Innovations* 4(2), 71–86.
 
 Haff, P. K. (1983). Grain flow as a fluid-mechanical phenomenon. *Journal of Fluid Mechanics* 134, 401.
+
+Kolafa, J. and Rottner, M. (2006). Simulation-based equation of state of the hard disk fluid and prediction of higher-order virial coefficients. *Molecular Physics* (doi:10.1080/00268970600967963).
 
 Kawahara, R. and Nakanishi, H. (2004). Effects of velocity correlation on early stage of free cooling process of inelastic hard sphere system. *Journal of the Physical Society of Japan* 73, 68.
 

@@ -1,0 +1,29 @@
+eta 0.10: N 306, start gap 3.444 R, centre density rho 0.1268 (area fraction 0.0996) (3 s)
+   E1 max |T(end)/T(start) - 1| 3.77e-15
+   E2 wall pressure 2.9338, centre virial 2.9734: 1.35%
+   E3 Z (wall) 1.2218, Z (centre virial) 1.2382, Henderson 1.2350: -1.07%
+   E4 contacts 13937, carried over 35 (0.2511%), contacts per disc per tick 0.009
+eta 0.30: N 917, start gap 1.161 R, centre density rho 0.3715 (area fraction 0.2918) (12 s)
+   E1 max |T(end)/T(start) - 1| 1.60e-14
+   E2 wall pressure 15.3335, centre virial 15.3289: -0.03%
+   E3 Z (wall) 2.0270, Z (centre virial) 2.0264, Henderson 2.0151: 0.59%
+   E4 contacts 187765, carried over 2687 (1.4310%), contacts per disc per tick 0.043
+eta 0.50: N 1529, start gap 0.450 R, centre density rho 0.6221 (area fraction 0.4886) (27 s)
+   E1 max |T(end)/T(start) - 1| 3.84e-14
+   E2 wall pressure 48.6094, centre virial 48.3438: -0.55%
+   E3 Z (wall) 3.8892, Z (centre virial) 3.8680, Kolafa-Rottner 3.9279: -0.98%
+   E4 contacts 872763, carried over 35151 (4.0276%), contacts per disc per tick 0.119
+eta 0.60: N 1834, start gap 0.279 R, centre density rho 0.7432 (area fraction 0.5837) (39 s)
+   E1 max |T(end)/T(start) - 1| 6.17e-14
+   E2 wall pressure 86.5186, centre virial 86.5023: -0.02%
+   E3 Z (wall) 5.8626, Z (centre virial) 5.8615, Kolafa-Rottner 5.9617: -1.66%
+   E4 contacts 1764299, carried over 120211 (6.8135%), contacts per disc per tick 0.200
+eta 0.66: N 2018, start gap 0.178 R, centre density rho 0.8116 (area fraction 0.6374) (45 s)
+   E1 max |T(end)/T(start) - 1| 2.68e-8
+   E2 wall pressure 123.0208, centre virial 123.2115: 0.15%
+   E3 Z (wall) 7.7930, Z (centre virial) 7.8051, Kolafa-Rottner 7.8549: -0.79%
+   E4 contacts 2685177, carried over 250771 (9.3391%), contacts per disc per tick 0.277
+E1 KILLED
+E2 holds
+E3 KILLED
+E4 KILLED

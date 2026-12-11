@@ -4263,6 +4263,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   box's long flows (60, 120, 240 R); it is the gas's own. Each seed takes seconds; `runs/haf/haf3.mjs` and `haf4.mjs` show
   how to set the box, the tick and the closing speeds read at each contact (the `log` hook's `ra.n`).
   The shortfall is the known failure of molecular chaos in the cooling state (Nakanishi 2003, Kawahara and Nakanishi 2004), searched the same day.
+  EOS (11 Dec 2026, `plans/eos-plan.md`, `runs/eos/`; Tom: "yes, do the search then the equation of state"): the hard-disc
+  equation of state, area fraction 0.1 to 0.64, against Kolafa and Rottner 2006: within 0.6% to 0.3, low by up to 2.5% denser
+  at the page's tick, within 0.9% at half the tick (`RATIO.sub = 8`). The tick meets a struck disc's second contact late
+  (0.3% to 9% of contacts, halving with the tick), pushing the overlap apart in place. Read a carried contact as a hit whose
+  `hvC` is not 1 (`respond` reports h + v there). An edge found and not changed: at τ = tick the two discs of a pair may take
+  different paths by rounding (one contact in 2.7 million at 0.66, 2.8e−5 of the pair's energy). Measure a wall's push away
+  from the corners.
 - `demos.html`: **the list of pages** (7 Oct 2026): the world, the lab and the demos (sweep, dial, sphere, facing, one sweep and three paths, two readers, the pinhole and writing step by step, the room and walking it, the room in ratios, sampling a boosted sky, the payload doesn't matter (in 2D and 3D), an infinite star field, in 2D and 3D, browsing the stars with the dial, one blueprint and three vantages (in 2D and 3D), the writer's box, the stained-glass box, the central reader, one's own height, recovering a body, one moon, the face from home, the floor's depth, one turn and one read, planes of directions, why the plane is special, arrays on the sweeps, online decisions at the corner and a dynamic array, the focus is the corner, the crosshair is the corner, friend or foe, sweeping from zero, the writer and two readers, Theorem 6 at a glance, what is H and the chain from H, levels, walk, the mountain and the thumb, H is a zoom, parallax from the corner, the sphere in the cube, the wedge, browsing the wedge, pool, the infinite table) and the three on the physics correspondence, the gameplay sketches (marbles among them), each
   with a description and a few direct links. No script. Add a card when a page is added. The flying page's "demos" button opens it.
 - `essays.html`: **the essays' own page** (29 Oct 2026, Tom: "lets create an index page just for the essays in
