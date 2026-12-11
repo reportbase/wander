@@ -529,6 +529,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1629 (11 Dec 2026, Tom: "what is the size of the kull? H", then "Yes, record it"): the cull's size is H, its reach
   set by K (about H·π/(2K) to H·2K/π, 2 ln cot(π/2K) levels, 8.80 at K = 128; Claude's "9.3" in chat corrected); for an
   object, its own extent. *Reads and Writes* §5, SPN, a CLAUDE.md line.
+  R1630 (11 Dec 2026, Tom: "the cauchy let's a discrete read  capacity  read infinity.", then "proceed."; refining
+  R1575): K slots hold the whole sweep to infinity, the infinite stretch one slot of 1/K the heat; what is the Cauchy's
+  own (even use, both ends finitely, mirror ends) and what it does not do (resolve infinity). *Reads and Writes* §5,
+  SPN, a CLAUDE.md line.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or
