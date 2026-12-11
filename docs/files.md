@@ -3306,6 +3306,16 @@ tested on measured data or exact mathematics; pages and engine work only where t
   rim. Checked once in headless Chromium at 400 × 700: no errors, 18 ms a frame, a tile grabbed at one place was under
   the finger at another after the drag. Games' field of boards (10,000², wrapped, `docs/field.md` in games) is the
   writer's counted round; this is the reader's.
+- `pool-cycle.html`: **the read–write cycle, on the pool table** (11 Dec 2026; Tom: "take a  at the pool engine, is the
+  a way to show the read write cycle", then "yes, build it"; R1620). Loads `pool-engine.js` unchanged and only listens: it
+  wraps the global `meet` (the engine calls it by name) to count the pairs asked and to note each write (the change in
+  each ball's motion), then replays one of the challenges' reference shots (the break first; `?shot=` an id, `?mode=tick`).
+  A cycle is a ball–ball contact (`image` the read, h + v = 1; `respond` the write) or a cushion met (the ball and its own
+  mirror image); under the table a strip is the clock, a mark a cycle, the gaps the balls on their curves; the latest cycle
+  is said (the pair, h + v, each ball's change of speed as a share of the strike). The page names the event finder (the
+  quartic over every pair) as the writer's. Measured once in headless Chromium at 420 × 800: no errors; the break, by
+  events, 84 cycles (78 between balls, 6 at cushions) in 4.5 s of clock, 78 pairs read, one a contact, every write matched
+  to its contact; by the fixed tick 130,560 pairs asked and 37 cycles (32 and 5): the tick lumps the rack's close contacts.
 - `sky-browse.html`: **the sky around a star** (11 Dec 2026; Tom: "this is very good.    what are other 2d data sets",
   then "do the sky around a star"). Gaia DR3 stars about Alcyone (η Tau, RA 56.871°, Dec 24.105°) browsed as
   `flashlight-browse.html` browses tiles. Each star is turned once, when the file is read, from the catalogue's angles

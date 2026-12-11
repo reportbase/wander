@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The read–write cycle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap">
+<style>
+  :root { --bg: #0e0e13; --line: #2a2a36; --dim: #8a8a9a; --bright: #ecebf2; --gold: #e3c33b; --blue: #6fa8ff }
+  html, body { margin: 0; background: var(--bg); color: var(--bright); font: 13px/1.45 'DM Mono', ui-monospace, monospace }
+  main { max-width: 900px; margin: 0 auto; padding: 12px 16px 24px }
+  h1 { font-size: 15px; font-weight: 500; margin: 4px 0 6px }
+  p { color: var(--dim); margin: 4px 0 8px }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 }
+  button, select { font: inherit; color: var(--bright); background: #1d1d27; border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px }
+  canvas { display: block; width: 100%; touch-action: none }
+  #now { min-height: 4.4em; white-space: pre-wrap; margin: 8px 0 }
+  .gold { color: var(--gold) } .blue { color: var(--blue) }
+  #count { color: var(--dim) }
+</style>
+</head>
+<body>
+<main>
+<h1>The read–write cycle, on the pool table</h1>
+<p>Each contact is one cycle. The <span class="gold">read</span>: the two balls read each other, v = r/d each way, and
+touch when h + v = 1. The <span class="gold">write</span>: the change in motion that follows, an amount. Between cycles
+nothing is read; the balls roll on their curves. The strip below is the clock: a mark is a cycle, the gaps are only paint.</p>
+<div class="bar">
+  <select id="shot"></select>
+  <select id="mode"><option value="ev">events: one read a cycle</option><option value="tick">fixed tick: every pair, every substep</option></select>
+  <button id="play">replay</button>
+</div>
+<canvas id="table"></canvas>
+<canvas id="strip"></canvas>
+<div id="now"></div>
+<div id="count"></div>
+<p>Named, as the engine names it: the step that finds when the next contact will come, solving every pair's motion at
+once, is the writer's (it knows every place). The read is only at the contact, from inside the pair.</p>
+</main>
+<script src="pool-engine.js"></script>
+<script>
+// THE READ–WRITE CYCLE ON THE POOL TABLE (11 Dec 2026; Tom: "take a  at the pool engine, is the a way to show the read
+// write cycle", then "yes, build it"). R1620: the read is a discrete act (one thumb, no duration), time is counted in
+// cycles, between acts, where the writes are. The pool engine (pool-engine.js, unchanged) already runs so: `image` is the
+// read (a ball's take of the other, its direction and v = r_b/d, told h), `respond` in `meet` the write (the change in
+// motion), and the event integrator (EVT, on by default) carries the balls on their curves from one h + v = 1 to the next.
+// This page only listens: it wraps `meet` to count the pairs asked and to note each write, then replays the shot.
+const $ = id => document.getElementById(id);
+const meet0 = meet;
+let asked = 0, writes = [];
+meet = function (A, Bb, log, touch) {          // the engine calls the global name, so the wrap sees every question
+  asked++;
+  const va = [A.vx, A.vz], vb = [Bb.vx, Bb.vz];
+  meet0(A, Bb, log, touch);
+  const da = Math.hypot(A.vx - va[0], A.vz - va[1]), db = Math.hypot(Bb.vx - vb[0], Bb.vz - vb[1]);
+  if (da > 0 || db > 0) writes.push({ a: A.n, b: Bb.n, da, db });
+};
+const SHOTS = CHALLENGES.filter(c => c.id !== 'jump');
+SHOTS.sort((p, q) => (q.id === 'break') - (p.id === 'break'));
+SHOTS.forEach(c => { const o = document.createElement('option'); o.value = c.id; o.textContent = c.name; $('shot').appendChild(o); });
+const q = new URLSearchParams(location.search);
+if (q.get('shot')) $('shot').value = q.get('shot');
+if (q.get('mode') === 'tick') $('mode').value = 'tick';
+
+let run = null, t0 = 0;
+function compute() {
+  const c = SHOTS.find(c => c.id === $('shot').value), o = c.sol;
+  const st = strikeOf(pairOfDeg(o.a), ...(o.tip || [0, 0]), o.p, MU_TIP, o.el ? pairOfDeg(o.el) : 0);
+  useEvents($('mode').value === 'ev');
+  asked = 0; writes = [];
+  const B = c.B(), s = simulate(B, st.u, st.speed, st.w, st.vy);
+  useEvents(true);
+  // a cycle: a ball–ball contact (read then write) or a cushion met (the ball reads its own mirror image)
+  const cyc = s.contacts.map((k, i) => ({ t: k.t, kind: 'ball', a: k.a, b: k.b, hv: k.hvC, w: writes.filter(w => w.da > 0 || w.db > 0)[i] }))
+    .concat(s.cushions.map(k => ({ t: k.t, kind: 'rail', a: k.n })))
+    .sort((p, q) => p.t - q.t);
+  run = { B, s, cyc, speed: st.speed, asked, T: (s.frames.length - 1) * FRAME, ev: $('mode').value === 'ev', events: s.events };
+  t0 = performance.now();
+}
+const tc = $('table'), sc = $('strip'), tg = tc.getContext('2d'), sg = sc.getContext('2d');
+let W = 0, dpr = 1;
+function size() {
+  dpr = window.devicePixelRatio || 1; W = tc.clientWidth;
+  const th = W * (LZ + 1.6) / (LX + 1.6);
+  tc.width = W * dpr; tc.height = th * dpr; tc.style.height = th + 'px';
+  sc.width = W * dpr; sc.height = 64 * dpr; sc.style.height = '64px';
+}
+function frame() {
+  if (!run) return requestAnimationFrame(frame);
+  const tNow = Math.min(run.T, (performance.now() - t0) / 1000), f = Math.min(run.s.frames.length - 1, Math.floor(tNow / FRAME));
+  // the table
+  const k = W / (LX + 1.6);
+  tg.setTransform(dpr * k, 0, 0, dpr * k, dpr * W / 2, dpr * W * (LZ + 1.6) / (LX + 1.6) / 2);
+  tg.fillStyle = '#2a1a12'; tg.fillRect(-LX / 2 - 0.8, -LZ / 2 - 0.8, LX + 1.6, LZ + 1.6);
+  tg.fillStyle = '#16513f'; tg.fillRect(-LX / 2, -LZ / 2, LX, LZ);
+  tg.fillStyle = '#050505'; for (const p of POCKETS) { tg.beginPath(); tg.arc(p[0], p[1], 0.62, 0, TAU); tg.fill(); }
+  const fr = run.s.frames[f];
+  run.B.forEach((b, i) => {
+    const x = fr[2 * i], z = fr[2 * i + 1]; if (Number.isNaN(x)) return;
+    tg.fillStyle = b.col; tg.beginPath(); tg.arc(x, z, b.r, 0, TAU); tg.fill();
+    if (b.stripe) { tg.fillStyle = '#f2f0ea'; tg.beginPath(); tg.arc(x, z, b.r * 0.55, 0, TAU); tg.fill(); }
+  });
+  // the cycles just past flash where they happened
+  for (const c of run.cyc) {
+    const age = tNow - c.t; if (age < 0 || age > 0.25) continue;
+    const i = run.B.findIndex(b => b.n === c.a), x = run.s.frames[Math.min(f, run.s.frames.length - 1)][2 * i], z = run.s.frames[f][2 * i + 1];
+    if (Number.isNaN(x)) continue;
+    tg.strokeStyle = c.kind === 'ball' ? `rgba(227,195,59,${1 - age / 0.25})` : `rgba(111,168,255,${1 - age / 0.25})`;
+    tg.lineWidth = 0.12; tg.beginPath(); tg.arc(x, z, R * (1.4 + 3 * age), 0, TAU); tg.stroke();
+  }
+  // the strip: the clock, each cycle a mark
+  const sw = W, sh = 64, x0 = 8, x1 = sw - 8, X = t => x0 + (x1 - x0) * t / run.T;
+  sg.setTransform(dpr, 0, 0, dpr, 0, 0); sg.clearRect(0, 0, sw, sh);
+  sg.fillStyle = '#15151d'; sg.fillRect(x0, 8, x1 - x0, sh - 22);
+  for (const c of run.cyc) {
+    const x = X(c.t), past = c.t <= tNow;
+    sg.fillStyle = c.kind === 'ball' ? (past ? '#e3c33b' : '#5a4f1c') : (past ? '#6fa8ff' : '#2a3f63');
+    sg.fillRect(x - 0.75, c.kind === 'ball' ? 10 : 30, 1.5, 18);
+  }
+  sg.fillStyle = '#ecebf2'; sg.fillRect(X(tNow) - 1, 6, 2, sh - 18);
+  sg.fillStyle = '#8a8a9a'; sg.font = "11px 'DM Mono', monospace";
+  sg.fillText('0 s', x0, sh - 2); const e = run.T.toFixed(1) + ' s'; sg.fillText(e, x1 - sg.measureText(e).width, sh - 2);
+  // the latest cycle, said
+  const done = run.cyc.filter(c => c.t <= tNow), last = done[done.length - 1], nm = n => n === 0 ? 'the white' : 'the ' + n;
+  if (!last) $('now').textContent = 'no cycle yet: the white rolls on its curve, nothing read.';
+  else if (last.kind === 'ball') {
+    const w = last.w;
+    $('now').innerHTML = `cycle ${done.length} of ${run.cyc.length}, at ${last.t.toFixed(3)} s\n` +
+      `<span class="gold">read</span>:  ${nm(last.a)} and ${nm(last.b)}, h + v = ${last.hv.toFixed(6)}\n` +
+      `<span class="gold">write</span>: speed changed by ${w ? (w.da / run.speed).toFixed(3) : '?'} and ${w ? (w.db / run.speed).toFixed(3) : '?'} of the strike`;
+  } else $('now').innerHTML = `cycle ${done.length} of ${run.cyc.length}, at ${last.t.toFixed(3)} s\n` +
+      `<span class="blue">read</span>:  ${nm(last.a)} and its own mirror image in the cushion, h = v\n` +
+      `<span class="blue">write</span>: the cushion's rebound`;
+  const balls = run.cyc.filter(c => c.kind === 'ball').length;
+  $('count').textContent = `${run.cyc.length} cycles (${balls} between balls, ${run.cyc.length - balls} at cushions) in ${run.T.toFixed(1)} s of clock · ` +
+    (run.ev ? `${run.asked.toLocaleString()} pairs read, each at its moment of contact` :
+      `${run.asked.toLocaleString()} pairs asked, every pair every substep; the tick finds fewer cycles, lumping contacts that come close together`);
+  requestAnimationFrame(frame);
+}
+$('play').onclick = () => { t0 = performance.now(); };
+$('shot').onchange = $('mode').onchange = () => compute();
+window.addEventListener('resize', size);
+size(); compute(); requestAnimationFrame(frame);
+window.__cycle = () => run;
+</script>
+</body>
+</html>

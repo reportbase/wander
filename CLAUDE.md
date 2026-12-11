@@ -106,6 +106,7 @@ In brief (each in full in `docs/files.md`):
 - `ground.html`: **one's own height**
 - `pool.html`: **pool from inside**
 - `pool-infinite.html`: **the infinite table**
+- `pool-cycle.html`: **the read–write cycle, on the pool table** (the engine's contacts as cycles, R1620)
 - `thin.html`, `ladder.html`, `sky.html`: **the physics correspondence**
 - `play-points.html`, `play-resolve.html`, `play-ladder.html`, `play-sky.html`: **gameplay sketches**
 - `play-marbles.html`: **a bowl of marbles**
