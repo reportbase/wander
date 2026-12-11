@@ -1,0 +1,4 @@
+draw 0.53: at the end 2342 pieces, slope over 0.22–0.44 R -4.372; after the first charge 998 pieces (175 of 0.44 R or more), slope over 0.44–1 R -3.502
+draw 1: at the end 2401 pieces, slope over 0.22–0.44 R -4.775; after the first charge 1170 pieces (175 of 0.44 R or more), slope over 0.44–1 R -3.650
+K6 floor-band slope difference: 0.403 holds
+K7 first-charge slope difference: 0.148 ; uniform draw from −1.59: 2.060 KILLED

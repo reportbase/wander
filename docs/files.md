@@ -4243,6 +4243,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   (M1); momentum to 1.1e−15, volume to 6.6e−16 (M2, M3); the ring ×4 at 32t and ×2 at charge 32 exactly (M4); a 24-ball blast scene
   at R ×4 the same to the bit over 200 frames (M5); no trigonometric call (M6); ranked radii's slope −1.42 (M7, a reading, set by
   the draw). Big crowds go through the tick (`own`, `pairs`): the events integrator knows neither.
+  RUB (11 Dec 2026, `plans/rub-plan.md`, `runs/rub/`; Tom: "yes, do the rubble run"): does the cascade make the belt's tail?
+  Run 1: pure splitting with the engine's draw reproduces Kolmogorov 1941's log-normal (skew of ln r −0.60 at g = 2 to −0.39 at
+  g = 8, ratio 0.648; the local slope curving from −0.15 to −1.40); the table scenes ran until nothing breakable stood, so K3
+  held by construction and K4, K5 had nothing to measure (a fault of the plan, recorded). Run 2: the draw changes the floor band's
+  slope by 0.40 (K6 holds) but the tail above breaking after one charge only by 0.15 (K7 killed; 0.12 without the unbroken
+  blocks), at about −2.9 to −3.6 against the belt's −1.59. The rubble's tail is the threshold's and the floor's, the draw a
+  choice mostly washed out; the game's rubble says nothing about the belt.
 - `demos.html`: **the list of pages** (7 Oct 2026): the world, the lab and the demos (sweep, dial, sphere, facing, one sweep and three paths, two readers, the pinhole and writing step by step, the room and walking it, the room in ratios, sampling a boosted sky, the payload doesn't matter (in 2D and 3D), an infinite star field, in 2D and 3D, browsing the stars with the dial, one blueprint and three vantages (in 2D and 3D), the writer's box, the stained-glass box, the central reader, one's own height, recovering a body, one moon, the face from home, the floor's depth, one turn and one read, planes of directions, why the plane is special, arrays on the sweeps, online decisions at the corner and a dynamic array, the focus is the corner, the crosshair is the corner, friend or foe, sweeping from zero, the writer and two readers, Theorem 6 at a glance, what is H and the chain from H, levels, walk, the mountain and the thumb, H is a zoom, parallax from the corner, the sphere in the cube, the wedge, browsing the wedge, pool, the infinite table) and the three on the physics correspondence, the gameplay sketches (marbles among them), each
   with a description and a few direct links. No script. Add a card when a page is added. The flying page's "demos" button opens it.
 - `essays.html`: **the essays' own page** (29 Oct 2026, Tom: "lets create an index page just for the essays in

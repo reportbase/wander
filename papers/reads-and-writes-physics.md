@@ -2069,6 +2069,10 @@ square root. In three dimensions whether two balls touch is still one sum on the
   median, Ceres alone 40% of the sum, and the median's bootstrap spread 1.7% against the mean's 42% (my > 50% for the
   mean killed). R1605's split on measured rubble: the carried mean is the largest bodies', the median the belt's. The
   cascade's slope is not reproduced. [data: CAS run 1]
+  The pool engine's split rule (DEM) draws each break at b = 0.53 by hand; splitting alone on it gives Kolmogorov's (1941)
+  log-normal, not a power law, and with physics the tail above breaking is set by the threshold (about −2.9 over 0.44–1 R
+  after one charge, changed by 0.12–0.15 when the draw is made uniform), so the engine's rubble is no evidence about the belt.
+  [exact: RUB runs 1–2, Kolmogorov reproduced; the rest a reading of a toy]
 - **Cooling counted in contacts.** Five hundred smooth inelastic spheres, contact found where h + v = 1. Per contact per
   sphere the temperature falls by (1 − e²)/3 of itself to 0.8% wherever the gas stays even (Haff 1983). Density,
   diameter and pair correlation leave the count; the clock needs them all, and near the clustering instability goes
