@@ -543,6 +543,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   mechanism", then "yes, run the search"): the thumb as the synthesis bridge, one declaration starting a read, joining
   the pivots and named V = H when held; the pieces found (Weyl's carried gauge of length, Helmholtz's free mobility,
   coordinative definitions, monocular SLAM's carried scale, Sedgwick's eye height), the assembly not. Physics §13.4, SPN.
+  R1631 (11 Dec 2026, Tom: "just that the distance between them is H.", then "yes record it.   it is the central
+  premise of the papers."): the distance between the point taken and the point picked is H, nothing selecting the
+  pair; that one distance starts the read, carried joins the reads into a figure, and declared for the whole is V = H;
+  exact in thumbs, off from amounts by V*/H, another pair a zoom. *Reads and Writes*, "The central premise: one
+  distance", after "The foundation"; physics §13.4's fifth search; SPN; a CLAUDE.md line at the top of "The two vantages".
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or
