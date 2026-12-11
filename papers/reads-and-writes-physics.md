@@ -2412,6 +2412,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | How much of a size V is counted | addresses about 1 + ln(V/H): every unit to the corner, then levels in ratios; per unit falling as 1/s | a counted total of writes (R1607); the holographic bound's count goes as area, ordinary matter's as volume; which law, open | Q, open | R1608 |
 | An estimate when most of V lies far out | the median, at the corner whatever V (the exchange); the far field held at once in ratios | the mean, governed by the tails; with no finite first moment it never settles | Q | R1609, R1461 |
 | One cluster's distance from noisy parallaxes | the median parallax, negatives kept as slopes past the vertical; the same at every f, no declaration | the standard route (average the parallaxes, invert once) meets it; a per-star distance with a mean needs a declared prior, and where the parallax is weak the prior sets it, in the prior's direction (4.6 kpc against 2.4; 2.0 against 4.55); dropping ϖ ≤ 0 and averaging overshoots | N for the cluster, Q per star | PLX |
+| What quantum mechanics calls weird | the stage read: Born's weight the heat at one slope, a state the whole sweep about its pick, no value without a total, the outcome the cycle's write, the pivot a choice, the ray's one free factor the carried thumb (R1631) | a held whole expected: a point with a value, a carried mean, a total; the stage met in that frame looks strange; Bell's correlations stand in both | reading | R1557, R1590, R1605, R1620, R1626, R1631; TSR, BNT |
 
 ### 13.3 What each seam rests on
 
@@ -2439,6 +2440,25 @@ settles. A per-star distance with a mean needs a declared prior, and where the p
 longer in one cluster and shorter in the other.
 The DHV's standard route for a cluster stays with the parallax and meets the median: kind N for the cluster, Q for the
 per-star distance. [data]
+
+*What quantum mechanics calls weird* (Tom: "let's point this mechanism at quantum", "quantum calls the read'sv cauchy
+weird", then "yes, record it"). A reading, not a result. Held against the rulings, much of what quantum mechanics calls
+weird is the read's Cauchy met by a vantage that expects a held whole. Born's rule, probability as amplitude squared, is
+the stage's heat at one slope, 1/(1 + t²) with t = |β/α| (R1557, R1626), the even turn's weight and no added rule.
+Superposition, a state "in two places", is the pick giving the whole sweep, the density map about it, never a point
+(R1590); asking which point reads a sweep as a value (R1540). No definite value before measurement is the read having a
+median and no mean (R1605): a value is had by carrying a total, which needs a V. Collapse is the read–write cycle's
+write: the read one discrete act, the outcome what is written after it (R1620). Contextuality is the pivot a choice
+(R1626): another axis, another stage. And the state's freedom, a ray fixed only up to one complex factor, is R1631's
+figure exact up to one factor: normalizing declares a total, the global phase is the unit's free choice, every
+measurable quantity a ratio; the factor carried along a path is Weyl's gauge become a phase (1929), and where the
+carrying depends on the path it is measured (Aharonov–Bohm; Berry's phase, BWL); with no frame carried, the join fails
+and the relational part is lost (Bartlett, Rudolph and Spekkens 2007). Where the reading stops: entanglement's
+correlations break every local hidden-variable model, and no framing moves those numbers; TSR and BNT reproduced them
+on the stage, which makes them plainer to state, not less so. R1615 holds (no chart-free number changes) and R1627
+holds (the SHV is not called preferred in quantum mechanics until measured there). Not yet checked: a fixed list of the
+textbook paradoxes, each classed before looking as a demand for a value or total the read lacks, a stage feature with no
+added rule, or a number no framing touches. [reading]
 
 ### 13.4 What the seams show, and the DHV's flaws
 
