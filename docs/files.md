@@ -526,6 +526,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   "different" claimed only as far as searched. The fourth search (physics §13.4, "K against the Cauchy"): Cauchy-source
   quantizers (comparable, K a rate on a source), posits and Schwartz's log(z + a) (the corner and the logarithm, no
   Cauchy named). *Reads and Writes* §5, SPN, a CLAUDE.md line.
+  R1629 (11 Dec 2026, Tom: "what is the size of the kull? H", then "Yes, record it"): the cull's size is H, its reach
+  set by K (about H·π/(2K) to H·2K/π, 2 ln cot(π/2K) levels, 8.80 at K = 128; Claude's "9.3" in chat corrected); for an
+  object, its own extent. *Reads and Writes* §5, SPN, a CLAUDE.md line.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or

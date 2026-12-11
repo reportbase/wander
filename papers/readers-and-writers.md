@@ -2230,6 +2230,13 @@ out (point density as the square root of the heat's), and the Cauchy's error fal
 best's at K = 512. Over a writer's band of levels, every level alike, equal levels (doublings) win both. **Checked**,
 exact integrals; killed on one prediction: over the band, a split a little off half is best (by at most 0.012 bits),
 because the band's hard edges fall between the Cauchy's slots, so the mirror pair wins, not the centre.
+
+**The size of the cull is H** (Tom, R1629: "what is the size of the kull? H"). The cull's K slots have their edges at
+H·tan(jπ/2K): H is the one length in it, and the edges pair as mirrors whose product is H², so H is its centre in
+levels and its size. K sets its reach, from about H·π/(2K) to about H·2K/π, the last address: 2 ln cot(π/2K) levels,
+8.80 at K = 128, about 0.4K² end to end, finest at the corner. Doubling K adds about ln 2 of reach each side; doubling
+H moves the whole cull out a level. Of a read's two numbers only H carries a unit (the zoom, R226), and for a physical
+object H is its own extent (R1628): the lighthouse's cull is centred on its distance y. N gives it no size.
 **A record the size of what it records.** A record has a second cost beside lagging (R1049): its size (Tom, R1050).
 A write is a thing with a size, so a complete record of the writes that have occurred takes at least as many things as
 there were writes, N and everything changed since, where a read holds K whatever N. Carried through, the record is in the
