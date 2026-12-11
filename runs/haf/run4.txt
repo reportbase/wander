@@ -1,0 +1,3 @@
+SUB 4: contacts 238514, pooled slope -0.09276 against -0.09436: d = -1.70% (standard error 0.32%) (100 s)
+SUB 8: contacts 238829, pooled slope -0.09306 against -0.09436: d = -1.38% (standard error 0.30%) (194 s)
+H10: d(SUB 8) - d(SUB 4) = 0.32 points; both below zero by two standard errors: true holds

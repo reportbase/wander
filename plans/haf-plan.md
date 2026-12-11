@@ -169,3 +169,16 @@ in turn), halving the tick shrinks it.
 
 - **H10.** d(SUB = 8) − d(SUB = 4), pooled, is within ±0.5 points; and d at both ticks is below 0 by more than two
   standard errors. Kill: either fails.
+
+### Run 4 (11 December 2026; `runs/haf/haf4.mjs`, `runs/haf/run4.txt`)
+
+- **H10 holds.** On 32 seeds: d = −1.70% ± 0.32 at four substeps (238,514 contacts) and −1.38% ± 0.30 at eight (238,829).
+  They differ by 0.32 points, inside ±0.5, and both are below zero by more than four standard errors.
+
+What runs 3–4 say. The fixed tick does not make the shortfall: halving it moves d by a third of a point, within noise.
+The box's long flows do not make it either (run 3). At e = 0.9 and φ = 0.1 the engine's gas loses about 1.0–1.7% less per
+contact than molecular chaos with a₂ allows (runs 2–4 at 120 R: −1.09, −1.74, −1.70, −1.38). Its contacts close that much
+more gently (the bookkeeping, run 3). It is the gas's own, met by a contact law that is exact at the moment of contact.
+Short-range correlations between colliding discs, beyond Enskog's g(σ), are the candidate. The literature on how far
+molecular-dynamics cooling departs from Enskog at this density was not searched, so the size is recorded, not compared.
+For the engine, the question HAF asked is answered: it carries Haff's law, its contact exact and its tick not the cause.
