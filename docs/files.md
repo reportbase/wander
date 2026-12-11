@@ -533,6 +533,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1575): K slots hold the whole sweep to infinity, the infinite stretch one slot of 1/K the heat; what is the Cauchy's
   own (even use, both ends finitely, mirror ends) and what it does not do (resolve infinity). *Reads and Writes* §5,
   SPN, a CLAUDE.md line.
+  GSC plan and run 1 (11 Dec 2026, Tom: "1", to "the sky as a test of the 2D Cauchy"): `plans/gsc-plan.md`,
+  `runs/gsc/`. Gaia DR3 from `res/sky-stars.bin` (G < 8.95 read, 168,766 stars, not the plan's 177,426: G stored ×10
+  and the cut taken below 90; said in the plan, not rerun) read as slopes from 4,000 even foci with even frame turns.
+  Every prediction holds: pooled, the 2D Cauchy's shares within 0.42% (the even sky's within 0.05%); one focus's
+  near-square share spreads 54 times the even sky's; the near disc holds 0.366 at |b| < 10°, 0.180 beyond 60°
+  (factor 2.0), the stage's share near 35°. A reproduction; physics §9 and its table, SPN.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or

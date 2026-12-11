@@ -1,0 +1,40 @@
+sky-stars.bin sha256 d7f6e8f88b02ad4486b77d17abe70f5467d2abf23a66d8a57418f1527b47bd5a
+stars with G < 9: 168766
+
+== the even sky (C0): stars ahead per focus 84378.3 (min 83920, max 84804); at the focus 0
+pooled Q 0.333313  (1/3: -0.006%)
+pooled D 0.292889  (0.292893: -0.001%)
+|xi| quantile 0.414412 against 0.414214 (+0.048%)
+|xi| quantile 0.999849 against 1.000000 (-0.015%)
+|xi| quantile 2.413233 against 2.414214 (-0.041%)
+pairs in the quartile sample 6750350
+per-focus sd of Q 0.001330; mean binomial sd 0.001623; ratio 0.819
+
+== Gaia, G < 9 (C1): stars ahead per focus 84415.6 (min 79437, max 89349); at the focus 0
+pooled Q 0.334103  (1/3: +0.231%)
+pooled D 0.293612  (0.292893: +0.245%)
+|xi| quantile 0.412980 against 0.414214 (-0.298%)
+|xi| quantile 0.996076 against 1.000000 (-0.392%)
+|xi| quantile 2.404173 against 2.414214 (-0.416%)
+pairs in the quartile sample 6753346
+per-focus sd of Q 0.071790; mean binomial sd 0.001602; ratio 44.823
+
+== C2: sd of Q, Gaia over even sky: 53.99
+
+== C3, C4: foci at |b| < 10: 690; at |b| > 60: 530
+D at |b| < 10: mean 0.366008, se 0.000853, from 0.292893 by +85.7 se
+D at |b| > 60: mean 0.180016, se 0.000447, from 0.292893 by -252.8 se
+Q at |b| < 10: mean 0.406600, se 0.000863, from 0.333333 by +84.9 se
+Q at |b| > 60: mean 0.211545, se 0.000542, from 0.333333 by -224.6 se
+C4: mean D at |b| < 10 over mean D at |b| > 60: 2.033
+
+by |b| band (not predicted): band, foci, mean D, mean Q
+ 0-10   690  0.3660  0.4066
+10-20   676  0.3530  0.3942
+20-30   665  0.3318  0.3745
+30-40   537  0.2936  0.3377
+40-50   508  0.2481  0.2918
+50-60   394  0.2109  0.2491
+60-70   305  0.1865  0.2196
+70-80   167  0.1728  0.2026
+80-90    58  0.1666  0.1951
