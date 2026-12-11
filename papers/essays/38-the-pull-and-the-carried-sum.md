@@ -3,7 +3,7 @@
 *The thirty-eighth of a series of essays on what can be known from where one stands. Draft, 4 December 2026. It follows
 essay 37 (the mean and the median) into gravity, after Tom's remark "Gravity may be this partnership" (SPN R1444), using
 the read–write cycle of RWC (`plans/rwc-plan.md`), MVM's moving mass (`plans/mvm-plan.md`), GRV and FCL on the pull, and
-R1435's *take*. Nothing here is new physics: Newton's laws, symplectic integration and the speed of gravity are
+R1435's *take* (retired by R1632: a pull is a read of a payload). Nothing here is new physics: Newton's laws, symplectic integration and the speed of gravity are
 classical, and the sorting is the series'. The whole essay is Claude's reading, not ruled.*
 
 Newton drew it as a cannon on a mountain. Fire the ball gently and it falls near the foot. Fire it harder and it lands
@@ -13,21 +13,21 @@ the Earth from where it is now. The orbit is nothing but those two, taken togeth
 
 Essay 37 found a partnership between two vantages: what one moment can compute, and what a history can carry. The
 present read and the kept record. This essay asks whether gravity is that partnership, and finds that its shape is, with
-one change of word and one change of statistic.
+one change of play and one change of statistic.
 
 ---
 
 ## 1. Two halves of every moment
 
-Split the cannonball's motion the way RWC split it, into a take and a write, and repeat.
+Split the cannonball's motion the way RWC split it, into a read and a write, and repeat.
 
-- **The take.** At its place, the ball takes in the pull of everything else, from where everything else is *now*: each
+- **The read.** At its place, the ball reads the pull of everything else, from where everything else is *now*: each
   source's amount over its distance squared, along the line to it. Nothing in the pull remembers. Put the Earth where it
   is, and the pull is fixed, whatever the Earth or the ball did before.
 - **The write.** The ball puts itself down a step on, along its velocity.
 
 What the ball carries from one moment to the next is its velocity and its place. And here is the whole point: the
-velocity is the running sum of every pull it has taken (its starting velocity plus each pull times its step), and the
+velocity is the running sum of every pull it has read (its starting velocity plus each pull times its step), and the
 place is the running sum of its velocities. The ball does not keep its history. It keeps the sum of its history, in a
 fixed handful of numbers, however long it has been falling.
 
@@ -42,7 +42,7 @@ carried. The second: a force changes that, and the force is the present's.
 
 Essay 37's other phrase fits as well. The carried velocity is the record, and the record does not decide where the ball
 goes next. The present pull does. A ball with a great deal of velocity carried keeps going a long way before the pulls
-bend it; a ball with little falls almost at once. Either way the record is used, not obeyed: each new take adds its bit,
+bend it; a ball with little falls almost at once. Either way the record is used, not obeyed: each new read adds its bit,
 and the sum departs from what it would have been without it.
 
 Nothing erases the record. A pull does not wipe the velocity; it adds to it. The record changes only by being added to,
@@ -57,26 +57,22 @@ RWC made this cycle exact on the computer (Hamiltonian splitting, the way a symp
   at every step size, not approximately. The reason is the partnership itself: every pull is taken from the present
   places, so each pair's pulls are equal and opposite, and the carried sums trade them without loss.
 - **The orbit is the cycle's limit.** With a finite step, the energy wobbles in a band and the orbit's long axis creeps
-  round a little each turn, both shrinking as the step squared. Newton's closed ellipse is what the take-and-carry
-  alternation becomes as the step goes to nothing.
-- **There is no first term.** Take then carry, and carry then take, are one cycle seen a step apart; nothing inside the
+  round a little each turn, both shrinking as the step squared. Newton's closed ellipse is what the read-and-carry alternation becomes as the step goes to nothing.
+- **There is no first term.** Read then carry, and carry then read, are one cycle seen a step apart; nothing inside the
   motion says which came first.
 
 For a single oscillator the cycle is a turn in exact fractions: each step turns its state by an angle whose cosine is
 1 − (ωh)²/2, rational whenever (ωh)² is. The limit's smooth turn is the completed account of it (R807).
 
-## 4. Where the picture changes: a take, and a sum
+## 4. Where the picture changes: a summed payload, and a sum
 
 Two things in gravity are not as they were in essay 37, and they matter.
 
-**The present half is a take, not a read.** A read has a face: it looks out one way, holds one hemisphere, and is unmoved
-by scaling the world. A pull has no face. It sums every direction at the place, both hemispheres at once, and carries an
-amount (the sources' masses), so scaling the world moves it (R1183, R1435). It shares the read's tense, now and nothing
-kept, but not its geometry.
+**The present half is a read whose payload is a sum.** A look has a face: it looks out one way, holds one hemisphere, and is unmoved by scaling the world. A pull's payload has none. It sums every direction at the place, both hemispheres at once, and carries an amount (the sources' masses), so scaling the world moves it (R1183, R1435). R1435 called this a take; R1632 retired the word (Tom: "why call it take, its just a read of a payload", then "yes.   read is the stage to various plays,"): the read is the stage, now and nothing kept, the same for a look and a pull; what differs is the play laid on it, here a sum whose faces cancel.
 
 **The present half is a sum, not a median.** Essay 37's present half was the median, a statistic one moment can hold
 without any past. The pull is not an order statistic; it is a sum over amounts, the first moment of what is around
-(GRV, R1187). So in gravity both halves are sums: the take sums the present, the velocity sums the past. What divides
+(GRV, R1187). So in gravity both halves are sums: the present read's payload sums the present, the velocity sums the past. What divides
 them is not the statistic but the tense. The present sum needs no record because everything it adds is there now. The
 past sum needs a record because what it adds is gone.
 
@@ -84,9 +80,7 @@ That is a sharper statement of the partnership than essay 37 could give, because
 What the partnership is, underneath, is **a sum over now and a sum over then**, and gravity is the plainest case where
 both are sums and the only difference is when.
 
-Nor is the carried velocity the DHV, the view held whole from no standpoint. Gravity's take holds both hemispheres but
-has no vantage (R1240), and the velocity is a body's own record, held at its place. The partnership here is a take and a
-carried sum, two parts of one body's motion, not two vantages.
+Nor is the carried velocity the DHV, the view held whole from no standpoint. A pull's payload spans both hemispheres but is no vantage (R1240), and the velocity is a body's own record, held at its place. The partnership here is a present read and a carried sum, two parts of one body's motion, not two vantages.
 
 **Two apples.** Let go of a light apple and a heavy one together and they fall together (Galileo's result, checked
 since by Newton's pendulums and Eötvös's balance). Seen as the partnership, this has a plain reason. The pull at a place
@@ -97,7 +91,7 @@ resistance alike and cancels. Its record is mass-free too, since what it carries
 mass. Classical writes the stage and the play as one field and then adds that the test body does not matter. The number
 comes out right; fused, it does not say which part answers which question: the inverse square is the stage's (which is
 why light dims the same way), how much pull is the play's, and the apple's mass drops out because the apple is neither.
-So gravity's take has both marks of a stage: an even weight per direction, and an independence from whoever stands in
+So a pull, read at a place, has both marks of a stage: an even weight per direction, and an independence from whoever stands in
 it. That is strong support for reading the Cauchy as the stage, of the kind the series accepts: the same results, each
 part in its place. It is not a test that could have failed, since classical physics already has both facts and equal
 fall is a premise here, not a conclusion (SPN R1446; Claude's reading, not ruled).
@@ -118,7 +112,7 @@ carries its source's steady motion. In both, what arrives from the past is used 
 
 ## 6. A test that could fail
 
-The claim can be put as a test. In the take-and-carry cycle, everything a body needs at the next step should be the
+The claim can be put as a test. In the read-and-carry cycle, everything a body needs at the next step should be the
 present positions of all bodies plus its own running sums (velocity and place): nothing else from the past.
 
 That is true by construction of the simple cycle (leapfrog keeps only x and v), so on its own it is not much of a test.
@@ -126,8 +120,7 @@ What makes it one is the contrast with integrators that do keep more of the past
 Adams–Bashforth uses the pulls of several earlier steps, not just their sum. The prediction is that such a method, which
 keeps a richer record than the partnership allows, gives up part of what the partnership keeps. Not momentum: every
 linear method keeps a linear invariant, and the pulls of each step sum to zero, so momentum survives any such record.
-But angular momentum, a quadratic invariant, is not kept exactly at a finite step the way the take-and-carry cycle keeps
-it, and the energy drifts instead of staying in a band. That is classical knowledge about integrators (symplectic against multistep), but read this way it
+But angular momentum, a quadratic invariant, is not kept exactly at a finite step the way the read-and-carry cycle keeps it, and the energy drifts instead of staying in a band. That is classical knowledge about integrators (symplectic against multistep), but read this way it
 says that keeping only the sum is not just economical; it is what keeps the exact laws.
 
 It has been run (MST, `plans/mst-plan.md`, predictions committed first), on two bodies and on three, for a thousand
@@ -156,14 +149,10 @@ even weight per direction, the paint the mass met along each direction. That is 
 **Every orientation at one place, summed.** Now take every orientation at that same point and add their reads. Let a face weight
 its hemisphere as a flat receiver does, by Lambert's cosine (the physics paper §6.1). Added over every orientation, the
 cosines come to the same total in every direction, π, whichever direction it is: the faces cancel each other out, and
-with them the corner. What is left is a plain count over the whole sky, both hemispheres, with no face: exactly what a
-take is (§4; the physics paper §6.1, "a faceless take keeps the falloff and loses the corner"). So a take need not be a
-different kind of thing from a read. It can be every read at a place, summed. It is still not a read: it has no face,
-holds both hemispheres and carries an amount. And the summing has a price. Its constant, π, is a total over every
+with them the corner. What is left is a plain count over the whole sky, both hemispheres, with no face: exactly what R1435 called a take (§4; the physics paper §6.1, "a payload summed with no face keeps the falloff and loses the corner"). So it is not a different kind of thing from a read: it is every read at a place, its payloads summed (R1632). The sum has no face, holds both hemispheres and carries an amount; each read in it keeps its face. And the summing has a price. Its constant, π, is a total over every
 orientation, and a total is declared (R1607). The reads close without π; the sum of them does not.
 
-**Every part of a body, summed.** A body's pull on something outside it is the sum of its parts' pulls, each part's
-take of the others the sum of its own reads. So a body's take is reads summed over orientations and then over parts: sums of
+**Every part of a body, summed.** A body's pull on something outside it is the sum of its parts' pulls, each part's pull from the others the sum of its own reads. So a body's pull is reads summed over orientations and then over parts: sums of
 sums. Nothing new appears at any level, because the pull adds (superposition) and the order of the sums does not
 matter. That is the whole of "all the way down" in arithmetic: the linearity of the pull lets the same step repeat at
 every scale. Newton's shell theorem is the first place it shows: a round body pulls from outside as if its mass sat at
@@ -171,7 +160,7 @@ its centre, the sum of its parts' pulls collapsing to one.
 
 **Where it stops.** The descent can end in one of two ways, the two ways a total can be had (R1607). If there are
 finitely many smallest parts, the sum is a count: each smallest part reads with a thumb fixed by how it stands (its
-reach to its nearest neighbour), and the body's take is their finite sum, with no declaration. If instead the parts go on
+reach to its nearest neighbour), and the body's pull is their finite sum, with no declaration. If instead the parts go on
 without end, the sum becomes an integral over a density, and a density needs a declared whole. Classical gravity takes
 the second road: mass as a continuous density, the field from Poisson's equation. Which road nature takes is physics, not
 geometry. At the smallest scale physics already says what arrives there is met only as a state (ρ), on the same stage
@@ -183,8 +172,7 @@ through evenly filled space (R1576). So reads all the way down does not make gra
 counts.
 
 **Where the facelessness comes from.** Tom turned the descent the other way up: "Each discrete thing concists of
-discrete things.  That's were the no facing comes from.." A composite sums its parts' faces until they cancel, so the take
-is the composite's. At the bottom the smallest thing has a face and reads, its take laid on the stage through that face
+discrete things.  That's were the no facing comes from.." A composite sums its parts' faces until they cancel, so the facelessness is the composite's payload. At the bottom the smallest thing has a face and reads, its read laid on the stage through that face
 (R1621). The one smallest faced thing known exactly, spin-½, does this: its weight along a direction at half-slope t from
 its orientation is 1/(1 + t²) (Born's probability of finding it along that direction when measured there), and its
 orientations summed are the unpolarized state, faceless (SML). Its face reaches the whole sphere through the half-angle,
@@ -257,19 +245,19 @@ gravity's paint is a tensor, or why its second-order paint is what it is.
 
 **What the check found.** The second step has been run in exact arithmetic (RAD, `plans/rad-plan.md`, predictions
 committed first; nothing killed). Lambert's cosine summed over every orientation is π in every direction, to thirty digits off
-the axis. A disc summed that way takes (1 − cos α)/2 of the sky, the faceless take: its falloff kept (the inverse
+the axis. A disc summed that way takes (1 − cos α)/2 of the sky, the payload summed with no face: its falloff kept (the inverse
 square), its corner gone (no half at one distance, no pairing of near and far). In the half-slope chart the whole sum is
 rational until the last step, ½, and π enters only as the full turn round the axis: each read closes without π, and the
 total over every orientation does not. One thing more came out of it. Summed over a counted set of orientations instead
 of every orientation, the faces do not cancel: six orientations leave a spread of √3 between directions, twelve 1.18, twenty 1.10, falling
 and never gone, though each has the whole sphere's average. Only the whole sphere of orientations, declared, makes the sum
-faceless. So if the descent ends in a count, the take keeps a trace of its faces. The third step is superposition, which
+faceless. So if the descent ends in a count, the sum keeps a trace of its faces. The third step is superposition, which
 classical gravity already has; the fourth, where the descent stops, is a question for measurement, and nothing here
 answers it.
 
 ## 8. What this does not say
 
-It does not say gravity is a read. The pull is a take, with no face and an amount (R1435). Section 7's reads all the way down keeps that: a take there is every read at a place summed, which no longer has a face.
+It does not say gravity is a read. Gravity is a play on the read: a pull is a read of a payload whose faces cancel, a sum with an amount (R1435's take, retired by R1632). Section 7's reads all the way down keeps that: every read at a place summed, each read faced, the sum no longer.
 
 The partnership is a way of sorting Newton's laws, the splitting, the conservation laws and the speed of gravity, the
 series' own, and Claude's reading here, not a ruling.
@@ -285,14 +273,12 @@ the deeper part: a present that keeps nothing, a past kept only as a sum, and an
 
 Essay 37 was offered as the way in to the series' central hypothesis, that what happens in the world is reads and writes
 in turn. Gravity was already the hypothesis's best exact case (RWC). Seen through the partnership it is also the clearest
-picture of it: a body takes what is there now, writes itself a step on, carries only the sum of what it took, and takes
-again. Newton's cannonball falls round the Earth that way, a present pull and a carried sum, for as long as nothing else
+picture of it: a body reads what is there now, writes itself a step on, carries only the sum of what it read, and reads again. Newton's cannonball falls round the Earth that way, a present pull and a carried sum, for as long as nothing else
 writes on it.
 
 ---
 
-**Sources and demos.** *Reads and Writes* §7 (RWC, "Gravity as read, write, read, write, at the limit"; R1435's take;
-R1345), §1 "Why the read, deeper: the present and the past; the mean and the median" (R1438–R1443); essay 33 (*One stage,
+**Sources and demos.** *Reads and Writes* §7 (RWC, "Gravity as read, write, read, write, at the limit"; R1435's take, retired by R1632; R1345), §1 "Why the read, deeper: the present and the past; the mean and the median" (R1438–R1443); essay 33 (*One stage,
 three plays*), essay 37 (*The mean and the median*). Newton, *A Treatise of the System of the World* (1728), the cannon
 on the mountain; *Principia* (1687), Laws I and II. Ruth, R. D. (1983), "A canonical integration technique", *IEEE
 Transactions on Nuclear Science* 30, 2669–2671 (from memory, to check). Carlip, S. (2000), "Aberration and the speed of gravity", *Physics

@@ -8,17 +8,17 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Serif+Display&display=swap">
     <!--
     look-pull.html: a look and a pull on one stage (24 November 2026, SPN R1182; essay 33; FCL runs 1-8; Tom: "merge,
-    1, 2, 3", the second a demo for the thread). Exploration, no ruling: the pull is never called a read here (R1173).
+    1, 2, 3", the second a demo for the thread). Exploration, no ruling: the pull is never called a look here (R1173; since R1632 a read of a payload whose faces cancel, the word take retired).
     Panel 1, the facing. Masses about a place (a seeded scatter, a shell with the place off its centre, or one mass).
-    A facing n is turned by the slider. The faced take F(n) = sum of m (n.u)/d^2 over the masses in front (n.u > 0),
-    a definition made for FCL run 6. Opposite takes subtract to the pull along n: F(n) - F(-n) = n.g. A look's two
+    A facing n is turned by the slider. The faced pull F(n) = sum of m (n.u)/d^2 over the masses in front (n.u > 0),
+    a definition made for FCL run 6. Opposite faced pulls subtract to the pull along n: F(n) - F(-n) = n.g. A look's two
     halves add: the masses in front and behind count to all of them. Six facings give the whole pull:
     g = sum of n F(n) over +-x, +-y, +-z. Inside a shell every facing equals its opposite.
     Panel 2, the sheet. A place one height above a plane. The share within r heights of the foot: a look's directions
     1 - 1/sqrt(1 + r^2) (half at sqrt 3); a flat sheet's pull straight down, the same (its lean sqrt(1 + r^2) per
-    direction cancelled by the facing's cosine, FCL run 7); an even sky's faced take r^2/(1 + r^2) (half at 1).
+    direction cancelled by the facing's cosine, FCL run 7); an even sky's faced pull r^2/(1 + r^2) (half at 1).
     Links: ?scene=scatter|shell|one&phi=<degrees>&off=<0..0.9>&r=<heights>&seed=. Hook: window.__lookPull
-    (masses, take, pull, six, counts, shares, set, state).
+    (masses, take, pull, six, counts, shares, set, state; take is the faced pull's function, its name kept for the hook).
     -->
     <style>
     :root { color-scheme: dark; --ground: #0c0c11; --panel: #14141b; --line: rgba(255,255,255,0.09); --ink: #c8c8d0;
@@ -50,12 +50,12 @@
 <main>
     <h1>A look and a pull</h1>
     <p class="lede">One place, and matter about it. A look from the place faces one way and keeps its directions apart.
-    A pull at the place has no facing: every direction is taken in at once, each with its amount. Give the pull a facing
+    A pull at the place has no single facing: every direction is read at once, each with its amount, the payload summed. Give the pull a facing
     for a moment and the two can be set side by side. A look's two halves add to everything there is. A pull's two halves
     subtract, and what is left is the pull along the facing.</p>
 
     <div class="panel">
-        <canvas id="cv" width="1800" height="900" aria-label="masses about a place, a facing turned, the takes in front and behind"></canvas>
+        <canvas id="cv" width="1800" height="900" aria-label="masses about a place, a facing turned, the faced pulls in front and behind"></canvas>
         <div class="row">
             <label for="scene">matter</label>
             <select id="scene"><option value="scatter">a scatter</option><option value="shell">a shell</option><option value="one">one mass</option></select>
@@ -76,14 +76,13 @@
         <div class="out" id="sheet"></div>
     </div>
 
-    <p class="note">The faced take is a definition made for the runs, not a thing in nature: a pull has no facing, and a place with no facing is not a look (a take, R1435; R1318 called it a faceless read). Nothing here
+    <p class="note">The faced pull is a definition made for the runs, not a thing in nature: a pull's faces cancel, and a place with no single facing is not a look (a read of a summed payload, R1632; R1435 called it a take, R1318 a faceless read). Nothing here
     calls the pull a look, and none of it is new physics. The numbers are Newton's pulls, added. The essay is
     <a href="https://github.com/reportbase/wander/blob/main/papers/essays/33-one-stage-two-plays.md">One stage, three plays</a>;
     the runs are in <code>plans/fcl-plan.md</code>. All pages: <a href="demos.html">the demos</a>.</p>
-    <p class="note"><b>In physics.</b> A pull is not a look but a take: it has no facing, it takes in both
-    hemispheres at its place, summed, and it carries an amount, the mass met along each direction, which a look never does.
+    <p class="note"><b>In physics.</b> A pull is not a look but a read of a payload (R1632): its faces cancel, its payload spans both hemispheres at its place, summed, and it carries an amount, the mass met along each direction, which a look never does.
     No new physics. (<a href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes-physics.md"><i>Reads and Writes in Physics</i></a>, §6.4.)</p>
-    <p class="note"><b>A cosine with no amount.</b> A look holds its own version of the faced take: count the directions
+    <p class="note"><b>A cosine with no amount.</b> A look holds its own version of the faced pull: count the directions
     something covers, each weighted by its cosine to the facing, and its two halves subtract too, along the facing; scaling
     the world or remapping every density leaves it alone (the projected solid angle). A pull is that same count with each
     direction weighed by the matter along it. For one ball the count is π(R/d)² and the pull is it times the density times
@@ -112,16 +111,14 @@
       in it landing together as paint.</p>
     <p class="note"><b>Where and how much.</b> On a measured curve the width reads where the mass is, unmoved by its
       neighbours; the height reads how much, of everything in view, so the mass read is the whole site's until the other
-      bodies are taken out (DEN). <b>Take, write, in turn.</b> In time a pull is a take: each body takes the pull of the
-      others' writes at its own place, then writes its move. Stepped so, every step keeps momentum and angular momentum
-      exactly and Newton's motion is the limit (RWC, symplectic splitting, classical). A pull is a take, never a look.
+      bodies are taken out (DEN). <b>Read, write, in turn.</b> In time a pull is a read: each body reads the pull of the others' writes at its own place, then writes its move. Stepped so, every step keeps momentum and angular momentum
+      exactly and Newton's motion is the limit (RWC, symplectic splitting, classical). A pull is a read of a payload, never a look.
       The cycle is a way of synthesis too: from reads kept as writes it builds the orbit, closed only in the limit.</p>
     <p class="note"><b>One stage, then the inverse square, then gravity.</b> The stage is the Cauchy, from one length turned.
       Spread evenly from a point and laid on a flat surface, directions land as the Cauchy of that dimension, its height
       falling as 1/d^(D−1): the inverse square only in three dimensions (ISD, exact, two to five). Gravity is the inverse
-      square carrying a mass, a premise the geometry does not supply. <b>A write takes in all directions.</b> With no face,
-      the pull here takes every direction at its place and sums it: it keeps the inverse square (plain solid angle,
-      (1 − cos α)/2, falling as (a/d)²/4) and loses the corner, which needs a face's cosine. The falloff is every read's and every take's,
+      square carrying a mass, a premise the geometry does not supply. <b>A write is read in all directions.</b> Its faces cancelled, the pull here is read in every direction at its place and its payload summed: it keeps the inverse square (plain solid angle,
+      (1 − cos α)/2, falling as (a/d)²/4) and loses the corner, which needs a face's cosine. The falloff is every read's,
       the corner a face's (<i>Reads and Writes</i> §7; no new physics).</p>
     <p class="note"><b>A third play.</b> A measurement stands on the same stage. Born's weight, the chance a state
       passes an analyser, is 1/(1 + s²), s the slope between them: the stage's heat at one slope. Its paint is the state
@@ -231,7 +228,7 @@
         $('sheet').textContent = 'a look\'s directions within it          ' + f4(sh.look) + '   (half at √3)\n' +
             'a flat sheet\'s pull straight down      ' + f4(sh.sheetDown) + '   (the same law: the sheet leans by √(1 + r²) = ' + Math.sqrt(1 + r * r).toFixed(3) +
             ' per direction,\n                                               and the facing takes 1/' + Math.sqrt(1 + r * r).toFixed(3) + ' of it back)\n' +
-            'an even sky\'s take, faced straight down ' + f4(sh.evenSky) + '   (half at 1: the facing\'s share is not cancelled)';
+            'an even sky\'s faced pull, straight down ' + f4(sh.evenSky) + '   (half at 1: the facing\'s share is not cancelled)';
     }
     function sync() { $('scene').value = S.scene; $('phi').value = ((S.phi % 360) + 360) % 360; $('off').value = Math.round(S.off * 100); $('r').value = Math.round(Math.min(6, S.r) * 100); }
     $('scene').onchange = e => { S.scene = e.target.value; draw(); };

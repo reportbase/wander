@@ -171,7 +171,7 @@ merged with every point and tag kept (R1424); a new rule goes at the top of its 
 - Say what part each vantage does, and where the SHV wins, at the size measured (R918, R1625). Never say the SHV discards or erases history; say the next write departs from the average. (R1104, R1439)
 - Say the median is the read's because it is present-tense, the mean the DHV's because it is carried; real-time against historical is that split, following from the declaration (R1580): what is carried needs V, so never make it a primary axis of its own, and never say averaging the read's steps makes it Gaussian; no agency in "read". (R1049, R1605)
 - Never call a thing's own heat the DHV, or write geometry the DHV. (R1240, R1314)
-- Say a take, never a faceless read; a facing is a quarter turn. (R1106)
+- A facing is a quarter turn; never say a faceless read: a read is always faced, and where faces cancel it is the payload that does. (R1106, R1632)
 
 ### The stage and the paint
 - Geometry and physics are different: the half-angle sweep about a spin's orientation is the stage (heat 1/(1 + t²), t = tan(θ/2) = |β/α|, pivot, corner at the equator, horizon at the opposite pole); the spin is played on it, its orientation where the play puts the pivot, never the pivot itself; precession and measurement are physics on the play; taking the state's orientation, not the measurement's axis, for the pivot is a choice, named. Name general relativity's geometry that is the field as the stage merged into the play (R1625), with the same numbers. (R1626)
@@ -183,10 +183,11 @@ merged with every point and tag kept (R1424); a new rule goes at the top of its 
 - Take examples that are cleanly Cauchy-based; do not use the heart. (R1346)
 
 ### Gravity
-- Each discrete thing consists of discrete things; a take's lack of a single orientation is that composition, faces summed until they cancel. The smallest discrete thing has an orientation and a face, is an SHV, and its take is laid on the stage through that face; R1173 holds for composites. Still "a way to think about gravity". (R1621)
-- Start with write geometry alone, add the read, then the bookkeeping; say the read's density and gravity's density; never call gravity's take the DHV. (R1234)
-- Say "gravity's take, laid on a plane, has the stage's form", never that gravity "uses" the Cauchy; ease of derivation persuades, it is not evidence. (R1240)
-- Never call a pull or a place with no facing a read; say they share the stage. Do not build out the write for its own sake; never say gravity is a read. (R1173)
+- The read is the stage to various plays: never say "take"; a pull is a read of a payload whose faces cancel (both hemispheres, the amount, the sum and the move under scaling are the payload's, never the read's), and there is one read–write cycle, played as dynamics with no single face or as faced observation; never say gravity is a read. (R1632, superseding R1106's "say a take" and R1173's "never call a pull a read")
+- Each discrete thing consists of discrete things; a pull's lack of a single orientation is that composition, faces summed until they cancel. The smallest discrete thing has an orientation and a face, is an SHV, and its read is laid on the stage through that face. Still "a way to think about gravity". (R1621, R1632)
+- Start with write geometry alone, add the read, then the bookkeeping; say the read's density and gravity's density; never call a pull's payload the DHV. (R1234, R1632)
+- Say "a pull read at a place, laid on a plane, has the stage's form", never that gravity "uses" the Cauchy; ease of derivation persuades, it is not evidence. (R1240)
+- Do not build out the write for its own sake; never say gravity is a read: a pull is a read of a payload, gravity a play on it. (R1173, R1632)
 - "A way to think about gravity", never "new physics"; never present FCL as an insight about gravity. (R1184)
 - Name which role a part of a pull plays; never treat equal fall as derived by the framing; say "not a look" of a pull. (R1229, R1235)
 - New gravity passages go in one of the four homes; quote no ruling inline, tag it. (R1485)
@@ -194,7 +195,7 @@ merged with every point and tag kept (R1424); a new rule goes at the top of its 
 ### Writes, counts and amounts
 - Use "write" only for a thing with a size or an amount in a unit; otherwise reword. A number in a unit is an amount, never a write, in every section; a count "gives" a size in a unit, never "writes" it; never call a convention, a frame, a count or a number a write. (R896, R1421, R1176, R1175)
 - Define on the two axes; heat and paint are pictures, not to be leaned on; say "a count" for a number of things; say "described by" where a formula is given for a read. (R882)
-- Never say a write needs no read; say take–write or read–write, never require a write to have mass. (R1128, R1463)
+- Never say a write needs no read; say read–write, never require a write to have mass. (R1128, R1463)
 - Describe an extent as what it is (a distance in thumbs, had by reading or a count); never set it beside reads and writes, even to deny it. (R1038)
 - Don't place a field in the number line's box or call it a write. (R1465)
 - Say "finite first moment", never "bounded", for when a mean settles. (R1461)

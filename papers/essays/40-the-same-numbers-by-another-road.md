@@ -197,7 +197,7 @@ declaration (V, π, a prior, a record) that can be named.
 The thesis is better served by saying plainly what the physics does not yet show.
 
 **It is a reformulation that changes no number.** A search of the physics paper's 49 tagged passages (DIF) found none
-that gives a live number the textbook does not. The one that did, the take–write cycle's late and aimed takes, was killed
+that gives a live number the textbook does not. The one that did, the read–write cycle's late and aimed reads, was killed
 by the binary pulsars and Mercury. So far the evidence is reproduction, and kind # is empty.
 
 **It is not always simpler to derive.** Run DRV counted premises and steps on three results. Widths adding was equal on

@@ -3,9 +3,9 @@
 *The thirty-third of a series of essays on what can be known from where one stands. Draft, 24 November 2026; brought up
 to FCL's twelfth run on 25 November, and to ORB's orbit (§13) the same day; on 25 November too, bodies, motion and light's delay (§14, GDI, MVM, LDL, ACC and COS,
 `plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`, `plans/cos-plan.md`), and one premise for light and gravity (§15, CLM, LGS, LNS, `plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`); on 26 November, a read laid over a pull and a rock let go (§16, CRC, `plans/crc-plan.md`, `runs/crc/`). It writes up these tests and three earlier ones: GRV (`plans/grv-plan.md`, `runs/grv/`), the twelve runs
-of FCL (`plans/fcl-plan.md`, `runs/fcl/`) and ORB runs 2–8 (`plans/orb-plan.md`, `runs/orb/`). On 30 November §19 gained the stage's order, the Cauchy, then the inverse square, then gravity (ISD, `plans/isd-plan.md`, `runs/isd/`, R1343, R1344), and a write's take in all directions (R1345, R1435). On 7 December §19 gained a third play on the same stage, a measurement (R1560, R1561), and the title took it in (R1566; the file keeps its first name, so links hold); the same day, the stage was found one law on a line and a pair on a plane (PFL, `plans/pfl-plan.md`, `runs/pfl/`, R1564), and why it is the Cauchy, by two routes that name no paint (R1573). Every run but one had its predictions committed before it ran (the exception,
+of FCL (`plans/fcl-plan.md`, `runs/fcl/`) and ORB runs 2–8 (`plans/orb-plan.md`, `runs/orb/`). On 30 November §19 gained the stage's order, the Cauchy, then the inverse square, then gravity (ISD, `plans/isd-plan.md`, `runs/isd/`, R1343, R1344), and a write read in all directions, its payload a sum (R1345, R1435, R1632). On 7 December §19 gained a third play on the same stage, a measurement (R1560, R1561), and the title took it in (R1566; the file keeps its first name, so links hold); the same day, the stage was found one law on a line and a pair on a plane (PFL, `plans/pfl-plan.md`, `runs/pfl/`, R1564), and why it is the Cauchy, by two routes that name no paint (R1573). Every run but one had its predictions committed before it ran (the exception,
 on measured data, is said in §11), and the kills are gathered in §17. Every number below is from those runs. It began as
-exploration and ends on one ruling (§18): a place with no facing is not a look (since R1318 a faceless read, R1418; since R1435 a take). The pull is never
+exploration and ends on one ruling (§18): a place with no facing is not a look (since R1318 a faceless read, R1418; since R1435 a take; since R1632 a read of a payload whose faces cancel, the word take retired). The pull is never
 called a look, and nothing here is new physics. The mathematics is classical throughout and is named where it is used; the sorting is the series' own,
 and is marked as a reading.*
 
@@ -22,7 +22,7 @@ directions apart, and of each direction it has only the first thing on that line
 
 The series has been about the second of these: a look from one standpoint facing one way, the single hemispherical
 vantage (SHV). This essay puts the first beside it. The question came from Tom on 24 November: "if you don't have a
-facing, you get all facings at once". What does a place with no facing take in, and how does it compare with a look?
+facing, you get all facings at once". What does a place with no facing read, and how does it compare with a look?
 
 The short answer, from thirteen runs: the two stand on one stage. The weight a look lays over directions, the Cauchy, is
 the same weight a mass lays over a plane. A pull differs from a look in two ways only. It carries an amount, where a
@@ -61,7 +61,7 @@ crosses, is one whole map meeting another, which is why a single formula can car
 
 ## 2. A place with no facing
 
-Give a place no facing and let it take in every direction at once, summed. FCL's first run asked what it then holds.
+Give a place no facing and let it read every direction at once, its payload summed. FCL's first run asked what it then holds.
 
 It holds three numbers, however much there is around it: the direction and the size of the one pull that is left. A
 scene of one mass and a scene of a thousand leave the same kind of thing. Inside a uniform shell it holds nothing at
@@ -75,8 +75,8 @@ A far body arrives in order: first its whole mass at its centre of mass, then fi
 distance. The run found the first two falling as the distance to the power −2 and −3 (measured slopes −1.9994 and
 −2.992).
 
-And placing things takes more places, as it does for looks. Two takes that share a frame place one mass exactly and
-give its amount as well. A scene of n masses needs the takes from at least 4n/3 places. That is parallax again, with
+And placing things takes more places, as it does for looks. Two pulls read in one frame place one mass exactly and
+give its amount as well. A scene of n masses needs the pulls read at 4n/3 places or more. That is parallax again, with
 one difference: a look's parallax gives where, and a pull's gives where and how much.
 
 ## 3. The corners
@@ -97,17 +97,17 @@ the ball's radius stands where the thumb stands for a look. The radius is the bo
 ## 4. A facing given back
 
 The sixth run asked Tom's question directly. Give the place a facing after all, and let it keep only what arrives from
-in front, and only the part of it along the facing. Call that a faced take. It is what would cross a small window
+in front, and only the part of it along the facing. Call that a faced pull. It is what would cross a small window
 square to the facing. The definition was made for the run; nothing here says that any thing in the world takes a pull
 this way.
 
 Three things came out, all exact.
 
-A facing and its opposite subtract. The pull along any line is the front take less the back take. For a look, the two
+A facing and its opposite subtract. The pull along any line is the front pull less the back pull. For a look, the two
 hemispheres are joined by adding: together they make the whole sky. For a pull they are joined by subtracting: whatever
 is alike in front and behind goes.
 
-"No facing" is all facings at once, each keeping its direction. Average the faced takes over every facing, each one
+"No facing" is all facings at once, each keeping its direction. Average the faced pulls over every facing, each one
 carried along its own facing, and the result is one sixth of the faceless pull. So Tom's sentence holds in an exact
 form. Average them without their directions and what is left is only an amount, a quarter of the sky's total. Six
 facings, three square pairs, are already enough to rebuild the pull.
@@ -118,7 +118,7 @@ the wall. The pull is nothing because every facing equals its opposite. Newton's
 opposite cones.
 
 And with a facing the look's exchange comes back whole. Take a sky that is alike in every direction. The share of its
-faced take that lands within r thumbs of the foot is r²/(1 + r²). Half lands within one thumb, and the shares at r and
+faced pull that lands within r thumbs of the foot is r²/(1 + r²). Half lands within one thumb, and the shares at r and
 1/r add to the whole, exactly. The look's own half on that screen is at √3 thumbs, and a single mass's pull, in §3, had
 no such pairing round the foot at all. The extra power is the facing's own: a pull counts only its part along the
 facing.
@@ -145,7 +145,7 @@ the total. It is also why a sheet's pull has no height in it: every direction gi
 not change as the place rises.
 
 Turn the facing along the sheet and there is no limit. The lean is no longer cancelled. From a disc of sheet ten
-heights across the sideways take is 4.0; from a hundred, 8.6; from a thousand, 13.2. It grows by the same step, 2·ln 10
+heights across the sideways pull is 4.0; from a hundred, 8.6; from a thousand, 13.2. It grows by the same step, 2·ln 10
 in the sheet's units, for each tenfold, and never settles. The opposite facing grows the same, and their difference,
 the pull, is nothing. One facing of an endless even world has no total. Two opposite facings have a difference.
 
@@ -461,7 +461,7 @@ average lies on the masses read from a + d to fifteen digits, and raising the re
 (Tom, 27 November: "Gravity has its own cautchy. So fingers browsing fingers browsing gravity array").
 
 It stops in two places, and both were predicted. The median of the painted pulls is 59% off: the reading is the heat's
-average, a sum, so a read passed through a take comes out a sum, and the order a read keeps is lost on the way. And the
+average, a sum, so a read passed through a summed payload comes out a sum, and the order a read keeps is lost on the way. And the
 plane must have nothing on the reader's side of it: matter between the plane and the reader puts the reading 82% off,
 matter above the reader 96%. Afterwards, not predicted: what lies on a layer's own side is read as its mirror in the
 plane. Classical throughout: the Poisson kernel's semigroup, geophysics' upward continuation, Kelvin's images.
@@ -500,7 +500,7 @@ limit put in the hyperbolic distance, and the split between draws and a spectrum
 Then two corrections of the words used so far. Tom, the same evening: "gravity uses both hemispheres, but its not a dhv,
 gravity has no vantage." And: "the cauchy is just a word we use for lack of a better one. its just a density. gravity has
 a density as well, but for different reasons." So there are three, not two. A read holds one hemisphere from a
-standpoint. Gravity's take holds both and has no facing, but it is no synthesis: it happens at one place, now, and
+standpoint. Gravity's payload spans both and comes out with no facing, but it is no synthesis: it happens at one place, now, and
 gathers only what is there. The dual hemispherical vantage holds both and is a synthesis, drawn and completed, stood at
 by no one. And "the Cauchy" names a density. The read has one over its directions, from a standpoint turning evenly.
 Gravity has one over a plane, from the inverse square, each direction counting its whole column. The two have the same
@@ -511,7 +511,7 @@ from there. So the first cauchy is shv by definitionb because we have a vantage 
 as well, but we can't pick a point on it, so it has no vantage". And, asked whether that made a thing's heat the dual
 vantage: "dhv is not actually physically possible. It's a synthesis. So the read heat map and the write heat map are the
 same but decided derived differently". A read's heat is built out about the look from a point taken and another picked; a
-write's heat, a mass's take or the ripple a row of writes leaves, is built from the thing itself, with no point picked and
+write's heat, a mass's pull or the ripple a row of writes leaves, is built from the thing itself, with no point picked and
 so no facing, and it is still not the synthesis. One heat map, two derivations. And the read is not aimed at one thing
 (Tom: "the read is not for a specific objective, but for their complete visual horizon"): its heat covers the whole
 hemisphere in front, and the many things in view land in it together as paint, each with its own heat and no vantage.
@@ -627,14 +627,11 @@ is general relativity's and was not tested.
 It does not say that the pull is a look. The series keeps that word for a standpoint facing one way, taking the first
 thing on each line, with no amount. A pull has none of those three. What the runs show is narrower: the weight over
 directions is shared. (Since 29 November a pull is counted a read, but never a look: a read whose face is its place
-rather than a direction, R1318, R1319; §19. Since R1435 it is named a take, not a read.)
+rather than a direction, R1318, R1319; §19. Since R1435 it was named a take, not a read; since R1632 a read again, of a payload whose faces cancel, the word take retired: the read is the stage to various plays.)
 
-It does not say that anything in the world takes a pull with a facing. The faced take is a definition, made to test
-one sentence.
+It does not say that anything in the world takes a pull with a facing. The faced pull is a definition, made to test one sentence.
 
-The question it started from, whether a place with no facing is a second way to read, is settled by a ruling made after
-the runs (24 November): it is not a read, narrowed since (R1318, R1418) to not a look, a faceless read, and since R1435 named for what it is, a take. A look is one facing, continuous, unmoved by scaling, and carries no amount. A
-pull has no facing, is a sum, moves with scaling, and carries an amount. What the two share is the stage. The sixth run
+The question it started from, whether a place with no facing is a second way to read, was first settled by a ruling made after the runs (24 November): it is not a read; narrowed since (R1318, R1418) to not a look, a faceless read; since R1435 named a take; and since R1632 (Tom: "why call it take, its just a read of a payload", then "yes.   read is the stage to various plays,") a read of a payload, the word retired: not a second way to read, the one read with another play. A look is one facing, continuous, unmoved by scaling, and carries no amount. A pull's payload has no facing, is a sum, moves with scaling, and carries an amount. What the two share is the stage. The sixth run
 gives the exact sense in which no facing is all facings at once: each facing taken with its direction attached, and
 each joined to its opposite by subtracting.
 
@@ -648,7 +645,7 @@ more writes."). A plumb line read the pull at its place and hung, and the hangin
 and no one can tell from it which way the reading faced. Writes are what later reads stand on and take in, and those
 reads write again. Read, write, read: the faced and the faceless in turn. And never a write first (R1317; Tom: "You can't write, without
 first having read."): every write was a read once. Whether the cycle has a first read is open. Tom's next step, "gravity is just this read write read write at the limit",
-was checked exactly (RWC): each body takes its pull, moves a step, takes again (a take, R1435). Every finite cycle keeps momentum and
+was checked exactly (RWC): each body reads its pull, moves a step, reads again (R1632; R1435's take). Every finite cycle keeps momentum and
 angular momentum exactly; only its energy and its orbit's closing are short, by the step squared, and the closed ellipse
 is the limit (R1318). The cycle is also a way of synthesis, building a shape (the orbit) from reads kept as writes, and
 closing it only in the limit (R1348). Read-then-write and write-then-read are one cycle seen a read apart, so from inside it no first
@@ -689,13 +686,12 @@ like a baseline. Gravity, like light, is the inverse square carrying an amount, 
 step is given, not derived: the geometry places gravity and does not explain it. Ease of derivation persuades; it is not
 evidence.
 
-And a write takes in every direction at its place (R1345, R1435; Tom, 30 November: "A write has no face, so it reads in all directions."). A
-write has no face, so it takes in every direction at its place and adds them up, keeping only totals. That is a sum,
+And a write is read in every direction at its place (R1345, R1435, R1632; Tom, 30 November: "A write has no face, so it reads in all directions."). A
+write has no face, so it is read in every direction at its place and its payload adds them up, keeping only totals. That is a sum,
 not a synthesis, and not the dual vantage. What it keeps and what it loses can be said exactly. Counted by plain solid
 angle, a disc of angular radius α takes (1 − cos α)/2 of the sky, which far off still falls as (a/d)²/4: the inverse
 square survives with no face. What is lost is the corner. The exchange and the half at one thumb need a face's cosine
-weight, so the falloff belongs to every read and every take, and the corner only to a read, which faces. The plumb line is that again: it
-takes in its place in all directions and shows only the sum, down.
+weight, so the falloff belongs to every read, and the corner only to a face. The plumb line is that again: it reads its place in all directions and shows only the sum, down.
 
 The stage holds a third play too (R1560, R1561; Tom, 7 December: "the play that takes place on the stage is very
 different for each, but seems to me that the stage is the same for all."; "right, its not the cauchy's paint, its the

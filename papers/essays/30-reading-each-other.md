@@ -15,8 +15,7 @@ Everyone has done this. It is two readers reading each other. Each reads where t
 next step from that read. Then each reads the other's write and writes again. Nothing in the rule says when to stop.
 
 The series has said that everything reads and writes. Each thing reads from its own standpoint, writes its own state,
-and what it reads is the writes of others (R1065). Not every thing reads as an observer does, but there is no write without a read or a take first (R1317, R1435),
-and things without life take in differently, with no look, no aim and nothing kept: a take (R1088, R1435). Tom took the next step: "every reader / writer is reading and
+and what it reads is the writes of others (R1065). Not every thing reads as an observer does, but there is no write without a read first (R1317, R1435, R1632), and things without life read differently, with no look, no aim and nothing kept (R1088; R1435's take, retired by R1632). Tom took the next step: "every reader / writer is reading and
 writing each other based on their geometric heat". Then he named the worry: "this quickly creates infinite computation
 complexity. but observers don't walk infinity, they are rational. geometric laws collapse infinite complexity into a
 inevitable single conclusion." And then the doubt that this essay follows: "i doubt it is so easily handled."
@@ -276,7 +275,7 @@ integrator. Where and which way is read, how much is an amount about the writes,
 A cannonball is the other kind of case. In a vacuum its arc is all read, set by the launch slope alone, with gravity
 writing only how far and how long; with air, the drag reaches the shape only as one ratio of amounts (CNB). But a real
 flight is written by many things at once, all the way along it: the pull, the air, a wind that changes with height, the
-ball's spin, and the arc is what they wrote. The ball takes in too, but differently from the gunner, a take: it turns no look,
+ball's spin, and the arc is what they wrote. The ball reads too, but differently from the gunner (R1632): it turns no look,
 aims at nothing and keeps nothing, and what reaches it may be read as each source's share of its sky times that source's
 amount, the inverse square's form. The gunner reads from the cannon, and one read of the arc cannot sort which did what. Pool is clean
 because so little is written between contacts; a flight is written the whole way.
