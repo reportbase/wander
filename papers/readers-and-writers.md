@@ -427,7 +427,7 @@ characteristic ones, not formulas every system computes.
 
 **Stated** (R1320; Tom: "This is read write cycle is very elegant, so much so that it might be engine of reality. Just a
 hypothesis."; then "record it, add to the papers as the central hypothesis and include the historical context and
-similar theories and how they are similar and different."). *What happens in the world is reads and writes in turn.* A read focuses on one pick and takes in what is there. A write is what the read leaves: a change of state, with a size, that any later read can meet. The next read focuses on whatever writes have accumulated. Where nothing looks, what takes in is a *take* (R1435): a place's sum of every direction, as a pull. Continuous laws, where they hold, are this cycle at its limit (R807, R1239).
+similar theories and how they are similar and different."). *What happens in the world is reads and writes in turn.* A read focuses on one pick and takes in what is there. A write is what the read leaves: a change of state, with a size, that any later read can meet. The next read focuses on whatever writes have accumulated. Where the faces of what arrives cancel, the read is of a payload summed over every direction, as a pull (R1632; R1435 called it a *take*, a word retired). Continuous laws, where they hold, are this cycle at its limit (R807, R1239).
 **Discrete things read; continuous reads write.** (R1587; Tom: "Humans are discreet are the result of many writes, yet
 we read continuously."; "I'm just noticing that the two things interlock somehow."; then, of this statement, "Record the
 first one in the papers".) A thing is its writes, discrete, with a size; what it does is read, and the read's map is
@@ -619,6 +619,53 @@ What the series adds to these is not the cycle, which they have in many forms, b
 scaling the world leaves alone and a write what it moves; a read has a face and a focus, a write has neither; what only a
 completed account holds (π, e, a closed orbit) is neither. Where the cycle can be computed it has been, and it gives the
 classical result (R1229).
+
+## What kind of claim each is
+
+*(The v59 review's C, 11 December 2026: keep construction, reading and hypothesis apart; R1530, R1598, R1619.)* Every
+claim in this paper is one of six kinds, and the tags in the text are these. A passage that mixes them says which part is
+which. Nothing is stamped "classical" or "no new physics"; only what was checked, what is a reading, and what was searched
+for and not found are marked (R1530).
+
+- **Construction** [exact]: a definition, or what follows from definitions by proof or arithmetic checked to the last digit.
+  It cannot be wrong about the world, because it says nothing about the world; it can only be wrong as mathematics.
+- **Reproduction** [exact, data or simulation]: a result already known in the DHV's terms, got again by the SHV's arithmetic,
+  with the result and its source named (R1598). This is the thesis's work. It shows the reformulation reaches the result; it
+  is not evidence that the world prefers it.
+- **Checked** [data] or [simulation]: a prediction written before the run (in `plans/`), met or killed on measured data or in
+  code. A killed prediction stays killed (the runs file keeps it); a toy is never evidence about the world.
+- **Reading**: an interpretation laid on a construction (which role a quantity plays, what a picture stands for, which vantage
+  a tool belongs to). No number depends on it; another reading of the same construction gives the same numbers. Readings are
+  this paper's choices, offered for what they make simpler to build or check (R918).
+- **Hypothesis**: a claim about the world that could fail, with what would fail it stated. The central hypothesis (the
+  read–write cycle) is one; so is the bound a finite tick must meet.
+- **Searched**: an assembly of known pieces not found stated, as far as searched (the search named). Claimed as an assembly
+  only, never as a discovery (R1619), and new only under R1598's test.
+
+| Claim | Kind | Where shown |
+| --- | --- | --- |
+| Four ways two parts fill one whole (chord, arc, square, exchange); which applies is set by how the parts stand | Construction; the choice by how they stand a reading | "The foundation" |
+| One weight on the relation space, carried between charts by the chain rule; the heat rational in every chart but the angle's; its total π/2 in all | Construction | "The foundation"; RCP, SHX |
+| These pieces put together as the two vantages | Searched (the assembly not found stated) | "The foundation" |
+| The uniform turn read in the slope is the Cauchy: median at the corner, no mean | Construction (classical; OFS Proposition 3) | §1, §3 |
+| The sweep is a turn only with V = H drawn | Construction (OFS 3(e), 5(d)) | §1; R215 |
+| The distance between the point taken and the point picked is H, chosen, not measured | Construction (a definition, R226) | "The central premise" |
+| That one distance starts the read, joins reads into a figure and is the DHV's V = H | Reading; its assembly Searched (R1631) | "The central premise" |
+| Heat given, paint met; a change of paint moves no direction | The test Construction; the names a Reading | Abstract, §4 |
+| The read holds K, not N (the cull), K's slots reaching the horizon | Construction (slot edges; KAL) | §5 |
+| The DHV is the mean, the SHV the median | Reading, on Constructions (the Cauchy's mean does not settle; a running mean is two numbers, a median needs more) and Checked (MMT runs 1–2) | "Start here" |
+| Every operation of a read closes without π or a transcendental | Construction, Checked in floats [simulation] | SHX, PSV, VSK |
+| A pull is a read of a payload whose faces cancel | Reading (R1632) | D2; "One cycle, one stage, many plays"; §7 |
+| When faces cancel (Funk–Hecke: exact, approximate, failure) | Construction | "Proposition (when faces cancel)"; `runs/qfc/cancel.py` |
+| Born's weight is the stage's heat at one slope of the half-angle sweep | Construction (an identity); calling it the stage a Reading (R1626) | "One cycle, one stage, many plays"; physics §8.1 |
+| A direction from two parts carries the turn's weight (LIGO, KiDS) | Checked [data] (FWD, ISO) | physics §9, §12.3 |
+| Gravity's numbers by the sum of faces (Newton, Mercury's perihelion, Einstein–Infeld–Hoffmann) | Reproduction [exact; Cassini, ephemerides, double pulsar] | "The foundation"; physics §6.4 |
+| The engines (pool, swarm, Boris step, Sedov–Taylor in levels) | Reproduction [simulation, data]; the Boris step as tangent addition Searched | physics §10 |
+| The read–write cycle is what happens in the world | Hypothesis; its handle the tick's bound, Checked (TCK: Mercury, the double pulsar) | "The central hypothesis" |
+| Where the SHV is preferred, at the size measured | Checked [simulation, data], each at its size (R1627); elsewhere ties | "Where the SHV is preferred" |
+
+A passage written before this key that carries no tag is to be read by this table; where it seems to claim more than its row
+allows, the row stands.
 
 ## Abstract
 

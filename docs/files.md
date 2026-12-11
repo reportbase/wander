@@ -573,6 +573,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   TAY and CAS run 1 (11 Dec 2026): `runs/tay/` (Taylor's Table 1 typed, checked against the scan; T1 killed, T2–T3
   hold, T4 by its kill) and `runs/cas/` (SBDB main belt, not committed; K2 and K4 killed, K3, K5 hold). Physics §10
   bullets; SPN.
+  The v59 review's C (11 Dec 2026, Tom: "yes, do C"): "What kind of claim each is", before the Abstract: six kinds
+  (construction [exact], reproduction, checked [data or simulation], reading, hypothesis, searched), the text's tags defined by
+  them, and a table of the main claims with kind and where shown (the row stands where an untagged passage claims more). A new
+  claim in the paper takes a tag of these kinds; a main one gets a row. The central hypothesis's last "take" replaced (R1632).
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or
