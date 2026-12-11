@@ -4273,6 +4273,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Closed the same day (Tom: "yes, do the engine fix"): `respond(…, want)` takes the pair's first ball's path where the second's
   own rounding would differ (`meet` passes `ra`; `respond` returns `exact`); every other contact as before, the reference shots'
   records identical, `scaleTest` bit for bit, the densest filling's energy held to 8.8e−14.
+  EVD (11 Dec 2026, `plans/evd-plan.md`, `runs/evd/`; Tom: "yes"): the dense fluid with every contact met at its moment. The
+  engine's `simulateEvents` cannot run it (over `CROWD_N` balls to the tick, every pair each event, and with no cloth it stops
+  at once since no ball will rest), so `runs/evd/evd.mjs` holds an event scheduler (own times, a heap checked by counts, cells)
+  that calls the engine's `meet(A, B, log, true)` and `han`. Energy 5e−14, nothing late in 21 million contacts, Z within about
+  0.8% ± 0.3% of the thermodynamic limit, as at half the tick: the remainder is the set-up's. Use that scheduler for a crowd
+  on exact events.
 - `demos.html`: **the list of pages** (7 Oct 2026): the world, the lab and the demos (sweep, dial, sphere, facing, one sweep and three paths, two readers, the pinhole and writing step by step, the room and walking it, the room in ratios, sampling a boosted sky, the payload doesn't matter (in 2D and 3D), an infinite star field, in 2D and 3D, browsing the stars with the dial, one blueprint and three vantages (in 2D and 3D), the writer's box, the stained-glass box, the central reader, one's own height, recovering a body, one moon, the face from home, the floor's depth, one turn and one read, planes of directions, why the plane is special, arrays on the sweeps, online decisions at the corner and a dynamic array, the focus is the corner, the crosshair is the corner, friend or foe, sweeping from zero, the writer and two readers, Theorem 6 at a glance, what is H and the chain from H, levels, walk, the mountain and the thumb, H is a zoom, parallax from the corner, the sphere in the cube, the wedge, browsing the wedge, pool, the infinite table) and the three on the physics correspondence, the gameplay sketches (marbles among them), each
   with a description and a few direct links. No script. Add a card when a page is added. The flying page's "demos" button opens it.
 - `essays.html`: **the essays' own page** (29 Oct 2026, Tom: "lets create an index page just for the essays in
