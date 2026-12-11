@@ -2043,6 +2043,19 @@ square root. In three dimensions whether two balls touch is still one sum on the
   collapses (*Reads and Writes* §1, R1450–R1451). Nothing here is more correct than the usual engines; what the tower
   gives is how simply a complicated engine is built and checked. Written with angles the same tower is there as a
   telescoping sum through transcendental functions, its cancellation unseen (R1453–R1454). [simulation]
+- **The Boris step is tangent addition** (BOR, `plans/bor-plan.md`, `runs/bor/`; Tom: "what other physics engi!nes
+  could we rewrite like pool"). Boris's 1970 pusher, the standard integrator for a charged particle in a magnetic field,
+  turns the velocity by the half-slope t = (q/m)BΔt/2 with no trigonometric call. Read as pairs, one step carries the
+  velocity's slope σ to σ ⊕ (−t) ⊕ (−t), the turn by −t taken twice, a ⊕ b = (a + b)/(1 − ab), in 963 of 963 random
+  rational cases, exact (the sign is the Lorentz force's sense, v × B; my prediction wrote +t and was killed as written,
+  the −t form found, not predicted). The speed is kept exactly (1000 of 1000, 3D), the drift E × B/B² is the step's
+  exact fixed point (1000 of 1000), the step's matrix has determinant 1 exactly (200 of 200), and each gyration lags
+  2π(1 − arctan t/t), (2π/3)t² to 0.15% at t = 0.05. So a standard method of plasma physics is the read's turn in
+  code, written in 1970. Found stated: the half angle, the rotation by 2 arctan t with its cosine and sine had from t
+  without trigonometry, and the step as the first term of a tan(θ/2) series (Zenitani and Umeda 2018; Zenitani 2025;
+  arXiv 2108.02426). Not found in two searches: the step as slopes composed by tangent addition; the assembly only is
+  claimed (R1619). A reproduction (R1598), not a claim that the SHV is preferred in plasma physics (R1627). [exact:
+  BOR run 1]
 - **Cooling counted in contacts.** Five hundred smooth inelastic spheres, contact found where h + v = 1. Per contact per
   sphere the temperature falls by (1 − e²)/3 of itself to 0.8% wherever the gas stays even (Haff 1983). Density,
   diameter and pair correlation leave the count; the clock needs them all, and near the clustering instability goes

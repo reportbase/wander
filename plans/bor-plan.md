@@ -50,3 +50,27 @@ If B1–B2 hold, a standard method of plasma physics is the read's turn in code,
 Boris step, with the SHV's reading named. It is not a claim that the SHV is preferred in plasma physics (R1627).
 
 ## Runs
+
+### Run 1, 11 December 2026 (Tom: "proceed")
+
+`runs/bor/bor.py`, output `runs/bor/run1.txt`; the first output, with two faulty checks, kept as `run1_first.txt`.
+
+- **B1: killed as written.** The slope after one step equals σ ⊕ (t ⊕ t) in 13 of 963 cases (coincidences) and
+  σ ⊕ (−t ⊕ −t) in 963 of 963. The prediction wrote the turn's sense wrongly: Boris's v × t turns a positive charge
+  clockwise about B, the Lorentz force's sense, so the half-slope enters as −t. The −t form is found, not predicted;
+  the claim that the step is tangent addition by its half-slope taken twice stands with that sign.
+- **B2: holds.** |v⁺|² = |v⁻|² exactly in 1000 of 1000 cases, 3D.
+- **B3: holds.** Phase lag per gyration 2π(1 − arctan t/t) against (2π/3)t²: ratio 0.99850 (t = 0.05), 0.99976,
+  0.99994, 0.99999 (t = 0.005); within 2%.
+- **B4: holds (check corrected).** The first check fitted a line through a gyrating path and read 6.2·10⁻⁹, the
+  leftover gyration's, not a drift averaged over whole gyrations as B4 asks. Corrected, prediction unchanged: the drift
+  E × B/B² is the step's exact fixed point in fractions, 1000 of 1000 random rational fields and steps.
+- **B5: holds (check corrected).** The first check's central differences in float read det 1 − 2.2·10⁻¹¹, their own
+  error. Corrected: the step is affine for fixed fields, its matrix had exactly in fractions; det = 1 exactly, 200 of
+  200 (3D, random rational B, E, Δt).
+- **B6: holds.** Found: the half angle α = arctan t (Zenitani and Umeda 2018, arXiv 1809.04378; Zenitani 2025, arXiv
+  2505.02270, its tan τ/τ = 1 + τ²/3 + …), the rotation by 2 arctan T with its cosine and sine computed from T, no
+  trigonometry (JACoW WEP5134), the Boris step as the first term of a tan(θ/2) series (arXiv 2108.02426). Not found
+  (two searches): the step stated as slopes composed by tangent addition.
+
+So: a reproduction of the Boris step by the read's arithmetic, exact, with the sign corrected after the run.

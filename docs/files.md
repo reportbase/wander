@@ -567,6 +567,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   about destruction", then "yes"): `plans/bor-plan.md` (the Boris pusher as pairs, B1–B6), `plans/tay-plan.md` (Taylor's
   Trinity yield in levels, T1–T4), `plans/cas-plan.md` (Dohnanyi's cascade on the asteroid belt, median against mean,
   K1–K5). Predictions only; no runs yet.
+  BOR run 1 (11 Dec 2026, "proceed"): `runs/bor/bor.py`, `run1.txt` (`run1_first.txt` kept: two checks corrected, B4's
+  line fit and B5's float differences). B1 killed as written (the turn is by −t, the Lorentz sense), B2–B6 hold. Physics
+  §10 bullet; SPN.
   R1627 (10 Dec 2026, Tom: "seems that the latest results already show that shv is preferred derivation path for some
   things,", then "Yes, record it"): where the SHV is the preferred path, computing, estimating and weighting directions,
   and naming what is assumed; ties elsewhere, nothing favours the DHV; not yet preferred in quantum mechanics, linear or
