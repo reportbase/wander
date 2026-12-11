@@ -58,3 +58,37 @@ Kill: any of H1–H5 outside its bound. A fault in a check (not in the engine) i
 `run1_first.txt`; the predictions stay as written.
 
 ## Runs
+
+### Run 1 (11 December 2026; `runs/haf/haf.mjs`, `runs/haf/run1.txt`)
+
+Each seed took 1 to 6 seconds.
+
+- **H1 holds.** With e = 1, the worst |T(end)/T₀ − 1| over four seeds was 3.6e−15 (4,456 to 4,677 contacts each). The
+  contact and the square, frictionless walls lose nothing to rounding.
+- **H2 holds.** 2.3067 contacts per disc per second against Enskog's 2.3669 (Henderson's g), −2.54%.
+- **H3 killed.** Per contact, pooled: −0.09343 against −0.09500 at e = 0.9 (−1.65%); −0.04812 against −0.04875 at e = 0.95
+  (−1.30%). Seed slopes −0.0918 to −0.0948 and −0.0473 to −0.0487.
+- **H4 holds.** √(T₀/T) at τ, 2τ, 4τ: 1.973, 2.899, 4.777 (−1.4%, −3.4%, −4.5%) at e = 0.9; 1.961, 2.903, 4.809 (−1.9%,
+  −3.2%, −3.8%) at e = 0.95.
+- **H5 holds.** −1.935 and −1.950.
+- Reading, not a verdict: τ fitted through the origin is 5.1% and 5.0% longer than predicted. That is about the sum of the
+  contact rate's −2.5% (H2), the per-contact shortfall (H3) and a₂'s −0.5% on the rate.
+
+What H3's kill says. The plan named a₂'s correction to the per-contact slope ((1 + 3a₂/16)/(1 − a₂/16), MRB's form: 0.9933
+at e = 0.9, 0.9954 at e = 0.95) but left it out of H3's number. The plan also set a 1% bound without estimating the noise:
+the four seeds' spread puts the pooled slope's standard error at 0.72% and 0.70%. Against the corrected values (−0.09436,
+−0.04852), run 1 is 0.99% and 0.82% low, about 1.2 standard errors from each. Both faults are the plan's. The kill stands
+as written.
+
+### Run 2: predictions (written 11 December 2026, after run 1, before run 2)
+
+The same set-up, run length and code, on sixteen new seeds per e (101–116), so a pooled slope's standard error is about
+0.36%. The bound is chosen after seeing run 1. Run 1 already sits 0.8–1.0% below the corrected value, so this bound is a
+hard one, not a safe one.
+
+- **H6 (per contact, a₂ included).** The pooled slope of ln T against c is −(1 − e²)/2 · (1 + 3a₂/16)/(1 − a₂/16), with a₂
+  from van Noije and Ernst: −0.09436 at e = 0.9 and −0.04852 at e = 0.95, each within 1%.
+- **H7 (a₂ itself).** In 2D a Gaussian has ⟨v⁴⟩ = 2⟨v²⟩², so a₂ = ⟨v⁴⟩/(2⟨v²⟩²) − 1. Read over [2τ, 4τ], averaged over
+  the snapshots and the seeds, a₂ is negative and within 0.015 of −0.027 (e = 0.9) and −0.019 (e = 0.95).
+- Reading: the share of logged contacts with no moment of contact found inside the tick (an overlap carried over and
+  pushed apart), where a contact might be counted that a collision law would not count.
