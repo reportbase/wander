@@ -50,6 +50,7 @@ In brief (each in full in `docs/files.md`):
 - `two-points.html`: **two points, turned**
 - `dial-bridge.html`: **a bridge behind the dial**
 - `ring.html`: **a ring of slopes**
+- `flashlight.html`: **the flashlight** (the 2D Cauchy, a beam moved with a finger)
 - `separate.html`: **two lines apart**
 - `simplify.html`: **one standpoint, simpler**
 - `gravity-ring.html`: **fingers browsing gravity**

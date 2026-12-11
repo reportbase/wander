@@ -3280,6 +3280,16 @@ tested on measured data or exact mathematics; pages and engine work only where t
   at s = c/H, Born's weight, the stage's own heat (R751), not the line's as on the bars (R1571); the play is what stands
   at each place, home and H the vantage. The needle's place is that heat totalled, the arctangent, drawn here with
   trigonometry; the bridge behind it reads with none.
+- `flashlight.html`: **the flashlight** (11 Dec 2026; Tom: "the dial and the application tool bars use 1d cauchy.   2d
+  cauchy is more like a flash light.    with a vertical and horizontal array", then "do it in wander as a flashlight.   just
+  show black screen and a flash light beam that you can move on two dimensions with your finger"). A black screen and one
+  beam: a radial ramp whose stops are (1 + s²)^(−3/2), s the distance from the foot over H (0.12 of the screen's shorter
+  side), the 2D Cauchy of a light shining evenly over its hemisphere; a finger (or the mouse) moves the foot, the pivot
+  moved (R1595). No controls, no words. Checked once in headless Chromium: no errors; the pixel at the foot 254 of 255,
+  at s = 1 89 (predicted 255·2^(−3/2) = 90), far off 0. Alongside, in chat the same day and not yet ruled: each of a
+  vertical and a horizontal array laid at the dial's edges is used evenly (the 2D Cauchy's marginals are the 1D), their
+  K×K grid is not (it holds 2 log₂ K less about 0.32 bits), and the near square holds 1/3 against crossed dials' 1/4. A
+  card in `demos.html`.
 - `ring.html`: **a ring of slopes** (27 Nov 2026, SPN R1266; Tom: "Do this in a demo.   Let's see if we can create a true
   shv version of the ring.  It should work with any array,  the array is the payload."), a standalone page, plain canvas. The
   games page's tool ring turned round: any array (numbers, words, emoji, colours, pasted; N from 8 to 10¹⁵ or without end) read

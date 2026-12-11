@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The flashlight</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; touch-action: none; cursor: crosshair; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+// THE FLASHLIGHT (11 Dec 2026; Tom: "the dial and the application tool bars use 1d cauchy.   2d cauchy is more like a
+// flash light.    with a vertical and horizontal array", then "do it in wander as a flashlight.   just show black screen
+// and a flash light beam that you can move on two dimensions with your finger").
+//
+// A point at height H above the wall shines evenly over its hemisphere. Where its light lands is the 2D Cauchy: at slope
+// s from the foot (s² = (dx² + dy²)/H², a distance over H, no angle), the light per unit of wall is (1 + s²)^(−3/2),
+// 1 at the foot. Seen along either axis alone it is the dial's 1D Cauchy; the square out to ±H holds a third of the light
+// (a cube's face from its centre). A finger moves the foot: the pivot moved, parallax (R1595), not a turn.
+// The page draws that one law and nothing else (R958): a radial ramp whose stops are (1 + s²)^(−3/2) at even steps of s.
+const cv = document.getElementById('c'), cx = cv.getContext('2d');
+let W = 0, Hp = 0, dpr = 1, H = 1, foot = null;
+function size() {
+  dpr = window.devicePixelRatio || 1;
+  W = window.innerWidth; Hp = window.innerHeight;
+  cv.width = Math.round(W * dpr); cv.height = Math.round(Hp * dpr);
+  H = 0.12 * Math.min(W, Hp);                  // the light's height above the wall, in CSS pixels
+  if (!foot) foot = { x: W / 2, y: Hp / 2 };
+  draw();
+}
+function draw() {
+  cx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  cx.fillStyle = '#000'; cx.fillRect(0, 0, W, Hp);
+  const R = Math.hypot(W, Hp) + H;              // far enough to reach every corner from any foot
+  const g = cx.createRadialGradient(foot.x, foot.y, 0, foot.x, foot.y, R);
+  const n = 96;
+  for (let k = 0; k <= n; k++) {
+    const r = R * k / n, s2 = (r * r) / (H * H);
+    const w = 1 / ((1 + s2) * Math.sqrt(1 + s2));  // (1 + s²)^(−3/2)
+    g.addColorStop(k / n, `rgba(255,248,225,${w.toFixed(5)})`);
+  }
+  cx.fillStyle = g; cx.fillRect(0, 0, W, Hp);
+}
+function at(e) { const b = cv.getBoundingClientRect(); foot = { x: e.clientX - b.left, y: e.clientY - b.top }; draw(); }
+let down = false;
+cv.addEventListener('pointerdown', e => { down = true; cv.setPointerCapture(e.pointerId); at(e); });
+cv.addEventListener('pointermove', e => { if (down || e.pointerType === 'mouse') at(e); });
+cv.addEventListener('pointerup', () => { down = false; });
+cv.addEventListener('pointercancel', () => { down = false; });
+window.addEventListener('resize', size);
+size();
+</script>
+</body>
+</html>
