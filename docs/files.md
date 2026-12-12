@@ -475,6 +475,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   G5's bands before any data was read). The third system after FWD and ISO: a radio source's polarization, s = U/Q =
   tan 2ψ, on NVSS (VizieR VIII/65). Plan only: CDS answered "page unavailable" when it was written, so not even the
   columns are read; no run yet.
+  Run 1 (12 Dec 2026, Tom: "yes"): `runs/pqu/pqu.py PATH/nvss.dat.gz`, output `run1.txt`; the catalogue from CDS's Harvard
+  mirror (CDS itself still down), sha256 in the plan. G0, G2, G3 not killed; G1 killed (quartiles 1.5–2.5% off, an
+  excess on the feeds' axes); G4 not killed on the whole, killed at P/σ ≥ 3; G5 killed (the 0.1° angles cut the tail, so
+  a mean exists). Post hoc `posthoc.py`, output `posthoc1.txt`. A NaN fault (U/Q at P = 0) was fixed before the verdicts,
+  recorded in the plan. Accounts in the physics paper §9 and SPN §14 item 3.
   VGT (8 Dec 2026, Tom: "Yes", to the Voigt stacking test): `plans/vgt-plan.md`, `runs/vgt/vgt.py`, output `run1.txt`;
   LIPhy CW-CRDS CO₂ spectra (Zenodo 7685149, CC-BY-4.0), found by a search that read no values, fetched file by file
   and not committed. V1, V4, V5 not killed (Lorentzian widths linear in pressure through the origin); V2, V3 killed (the

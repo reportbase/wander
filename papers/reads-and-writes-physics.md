@@ -1997,6 +1997,20 @@ the same on each: the angle uniform to 0.0009–0.0030, the quartiles of |s| wit
 ln s −0.50 to −0.53, and the shuffle 4.0–5.8% off, always toward the sum share's; e₁'s departure from normal again
 under the bound. Five patches, about three million galaxies, one survey.
 
+A third system, the electromagnetic field's own pair (PQU, `plans/pqu-plan.md`, predictions and a simulation of G5's
+bands committed before the fetch): the polarization of 1,032,689 NVSS radio sources, s = U/Q = tan 2ψ. The doubled angle
+is uniform to 0.0039, within the premise's bound; P is far from Rayleigh (Kolmogorov distance 0.81), and the shuffle
+moves the quartiles of |s| 21–22% off the turn's, toward the sum share's, a sharper separation than KiDS gave. Per ln s
+the curvature is −0.56 against −½ and the height within 3% of 1/π. But the quartiles themselves (0.4040, 2.3789, median
+0.9793) miss the turn by 1.5–2.5%, and by up to 7% among the strong detections, against a bound of 2%: killed. Post hoc,
+the angles lean toward the feeds' axes (the share with |U| < |Q| is 0.5056, eleven sampling deviations over ½), the
+instrument's leakage, a departure G0's bound let through. The read's no-mean was not shown either: the catalogue gives
+ψ to 0.1°, so no |s| exceeds tan 89.8° = 286.5, and a cut tail has a mean; uniform angles rounded the same way give the
+blocks' means the same shrinking (0.144 against 0.136 measured). A measured slope always has a resolution, and past
+1/δ the far field is cut, so where a mean settles on data it is the resolution's (physics), not the direction's. So the
+isotropic pair carries the turn's curvature and the shuffle separates the premises, while the quartiles are held off by
+an instrumental axis: a partial reproduction, kept as killed in G1, G4 at high signal and G5.
+
 The same question in two dimensions, on the sky itself (GSC, `plans/gsc-plan.md`, predictions committed before any
 count). From a focus, each star ahead is a pair of slopes on the tangent plane; were the stars even on the sphere, the
 pairs would be the 2D Cauchy, the flashlight, its near square holding 1/3, its disc s < 1 holding 1 − 1/√2 and either

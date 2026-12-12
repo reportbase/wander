@@ -1,0 +1,55 @@
+file: nvss.dat.gz sha256 360e2c7e3d734ce82cd21f03f44709bcf90fcede2e4427d5370e22e3429fe5d3
+rows in the file: 1773484 | with polFlux, polPA and e_polFlux given: 1035004
+of those, polFlux < 0: 0 | polFlux = 0: 298 | e_polFlux <= 0: 0
+dropped (2psi exactly at 0, +-90 or 180 deg): 2315
+N = 1032689 | P/sigma_P < 3: 918984 | >= 3: 113705 | sigma_P not positive (in the whole only): 0
+
+== the whole: N = 1032689
+G0: KS of 2psi vs uniform 0.00388
+G1: |s| quartiles 0.40403 2.37891, median 0.97927; off turn 0.0246 0.0146, median off 1 0.0207; nearest other (lower, upper) 0.1919 0.1895
+G2: P vs Rayleigh of its own second moment KS 0.8065
+   (shuffle pairs dropped, Q or the paired U exactly 0: 596)
+G3: shuffled quartiles 0.32803 2.94583, median 0.98533; off turn 0.2081 0.2202
+G4: per ln|s| c0 0.30885 (1/pi 0.31831) c1/c0 -0.01813 (se 0.00502) c2/c0 -0.56141 (se 0.01364)
+G5: n_L 10000, n_S 100; means' IQR ratio (large/small) 0.136; medians' shrink (small/large) 6.468
+   (not a prediction: running mean of s at N/4, N/2, N: +0.038 +0.050 +0.027; running median +0.0105 +0.0105 +0.0070)
+G0: not killed
+G1: KILLED
+G2: not killed
+G3: not killed
+G4: not killed
+G5: KILLED
+
+== P/sigma_P < 3: N = 918984
+G0: KS of 2psi vs uniform 0.00394
+G1: |s| quartiles 0.40809 2.37891, median 0.97927; off turn 0.0148 0.0146, median off 1 0.0207; nearest other (lower, upper) 0.1838 0.1895
+G2: P vs Rayleigh of its own second moment KS 0.4535
+   (shuffle pairs dropped, Q or the paired U exactly 0: 596)
+G3: shuffled quartiles 0.37842 2.55944, median 0.98496; off turn 0.0864 0.0602
+G4: per ln|s| c0 0.31108 (1/pi 0.31831) c1/c0 -0.01973 (se 0.00530) c2/c0 -0.57475 (se 0.01439)
+G5: n_L 9189, n_S 91; means' IQR ratio (large/small) 0.133; medians' shrink (small/large) 8.747
+   (not a prediction: running mean of s at N/4, N/2, N: +0.035 +0.046 +0.022; running median +0.0105 +0.0105 +0.0070)
+G0: not killed
+G1: KILLED
+G2: not killed
+G3: not killed
+G4: not killed
+G5: KILLED
+
+== P/sigma_P >= 3: N = 113705
+G0: KS of 2psi vs uniform 0.00675
+G1: |s| quartiles 0.38386 2.50018, median 0.98613; off turn 0.0733 0.0356, median off 1 0.0139; nearest other (lower, upper) 0.1516 0.1666
+G2: P vs Rayleigh of its own second moment KS 0.6962
+   (shuffle pairs dropped, Q or the paired U exactly 0: 0)
+G3: shuffled quartiles 0.35806 2.68976, median 0.98906; off turn 0.1356 0.1141
+G4: per ln|s| c0 0.29039 (1/pi 0.31831) c1/c0 -0.00327 (se 0.01579) c2/c0 -0.44478 (se 0.04292)
+G5: n_L 1137, n_S 11; means' IQR ratio (large/small) 0.266; medians' shrink (small/large) 9.297
+   (not a prediction: running mean of s at N/4, N/2, N: +0.070 +0.116 +0.067; running median +0.0140 +0.0105 +0.0105)
+G0: not killed
+G1: KILLED
+G2: not killed
+G3: not killed
+G4: KILLED
+G5: KILLED
+
+G0 over the whole and both bins: not killed

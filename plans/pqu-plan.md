@@ -99,3 +99,57 @@ normality. Every prediction is a known result (R1598): a reproduction on a third
 read's median against the carried mean (kind Q) on measured data.
 
 ## Runs
+
+### Run 1 (12 December 2026; Tom: "yes", to running PQU once the archive answered)
+
+**Data.** CDS itself still answered "page unavailable"; its Harvard mirror served the catalogue. `nvss.dat.gz` from
+`https://vizier.cfa.harvard.edu/ftp/cats/VIII/65/` (77,687,389 bytes, sha256
+`360e2c7e3d734ce82cd21f03f44709bcf90fcede2e4427d5370e22e3429fe5d3`; its `ReadMe`, sha256
+`7235bb67b68e98321ff2551eb912f2eff67db3a18a48266da6cd438f3f76b429`), kept outside the repository. **Columns**, from the
+ReadMe: `polFlux` (bytes 136–141, mJy), `polPA` (143–147, degrees, [−90, 90], "the position angle (N through East) of
+the 'E' vector of the linear polarization if the source was detected (1 sigma) in linear polarization"), `e_polFlux`
+(149–153). So the polarization angle is there, apart from the shape's `PA`, and given only where P/σ_P ≥ 1: a selection
+on the radius, as the plan allows. It is given to 0.1°.
+
+**Script** `runs/pqu/pqu.py`, output `run1.txt`. Of 1,773,484 rows, 1,035,004 carry all three; 298 have polFlux = 0
+(none negative); 2,315 dropped at 2ψ exactly 0, ±90° or 180°; N = 1,032,689 (918,984 below P/σ_P = 3, 113,705 at or
+above). **A fault in the first execution, fixed before the verdicts below:** the arm was computed as U/Q from P·cos 2ψ
+and P·sin 2ψ, which is 0/0 on the 298 rows with P = 0, and the NaNs killed G1 and G5 on the whole and the low bin. The
+plan defines the arm as tan 2ψ (P cancels), so the script now takes s = tan 2ψ; the shuffle drops the 596 pairs where Q
+or the paired U is exactly 0, counted. Nothing above the "Runs" line was changed.
+
+| | the whole | P/σ_P < 3 | P/σ_P ≥ 3 |
+| --- | --- | --- | --- |
+| G0: KS of 2ψ | 0.00388 not killed | 0.00394 not killed | 0.00675 not killed |
+| G1: \|s\| quartiles, median | 0.40403, 2.37891, 0.97927 (2.5%, 1.5%, 2.1% off) **killed** | 0.40809, 2.37891, 0.97927 (1.5%, 1.5%, 2.1%) **killed** | 0.38386, 2.50018, 0.98613 (7.3%, 3.6%, 1.4%) **killed** |
+| G2: P vs Rayleigh, KS | 0.807 not killed | 0.454 not killed | 0.696 not killed |
+| G3: shuffle quartiles | 0.32803, 2.94583 (20.8%, 22.0% off) not killed | 0.37842, 2.55944 (8.6%, 6.0%) not killed | 0.35806, 2.68976 (13.6%, 11.4%) not killed |
+| G4: c₀, c₁/c₀, c₂/c₀ | 0.30885, −0.018, −0.561 not killed | 0.31108, −0.020, −0.575 not killed | 0.29039, −0.003, −0.445 **killed** (c₀ 8.8% under 1/π) |
+| G5: means' IQR ratio, medians' shrink | 0.136, 6.47 **killed** | 0.133, 8.75 **killed** | 0.266, 9.30 **killed** |
+
+In every sample each quartile of |s| stays 15–19% from the sum share's and the line's, so G1 dies on its 2% closeness
+to the turn, not on its separation. The shuffle leaves the turn by more than on KiDS (G3: 21–22% on the whole, toward the
+sum share's), as predicted.
+
+**Post hoc** (`runs/pqu/posthoc.py`, output `posthoc1.txt`; written after `run1.txt` was read, not predictions):
+- *Where G1 fails.* The share of |s| < 1 (2ψ within 45° of the Q axis) is 0.5056 on the whole, eleven sampling SDs over
+  ½; folded mod 90°, ψ is 2–3% over even near 0° and 2% under near 45–60°. At P/σ_P ≥ 3 the pattern repeats every 45°
+  (9% over at 0° and 90°, 5% over near 37–52°, 6–7% under between): an excess along the feeds' axes, the instrumental
+  leakage named under "Known beforehand". G0's bound of 0.01 let through a departure that moves the quartiles of |s| by
+  2%; the premise as written was too loose for G1's 2%, not met in its intent.
+- *Why G5 fails.* polPA is given to 0.1°, so the largest |s| in the catalogue is tan 89.8° = 286.5: the rounding cuts the
+  slope's tail, and a cut tail has a finite mean. Uniform ψ rounded to 0.1° with the same drops (40 trials) gives the
+  means' IQR ratio 0.144 [0.115, 0.189] at N = 1,032,689 (measured 0.136) and 0.357 [0.257, 0.421] at N = 113,705
+  (measured 0.266), and the medians' shrink 8.75 [6.86, 11.23] and 9.50 [8.22, 12.71] (measured 6.47 on the whole, under
+  the simulated range, and 9.30). So the means settle here because of the catalogue's resolution, not because the
+  direction has a mean; the presim drew unrounded Cauchy slopes, since the plan was written before the resolution could
+  be read. A measured slope always has a resolution, so this is the resolution limit (physics, set by amounts), not the
+  read's geometry: with the tail cut at |s| = 1/δ the mean exists, and it settles only for blocks large enough to reach
+  the cut.
+
+**Reading.** The premise holds to G0's bound, the size is far from Rayleigh, the shuffle separates the premises more
+sharply than on KiDS, and per ln s the whole and the low bin carry the turn's curvature (−0.56, −0.57 against −½, 12–15%
+off) and height (within 3%). But the quartiles miss the turn by 1.5–2.5% on the whole and 3.6–7.3% among the strong
+detections, an instrumental preference for the feeds' axes, and the read's no-mean is not shown on this catalogue
+because its 0.1° rounding gives the slope a mean. A run 2 would need a catalogue whose angles are corrected for leakage
+and given finer than 0.1°, or a G0 bound matched to G1's 2% (a KS of order 0.001 at this size), with its own plan.
