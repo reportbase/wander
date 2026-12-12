@@ -139,3 +139,23 @@ and the centre square's density in the first and second halves of the measured t
   measured time by over 0.3%.
 
 Kill: any outside its bound.
+
+### Run 3: results (12 December 2026; `runs/evd/evd3.mjs`, `runs/evd/run3.txt`; the engine's `flyEvents`)
+
+| settling | ρ in the centre | Z (wall) against Kolafa–Rottner | centre virial | bands [3,10) [10,17) [17,24.75) centre | [10,17) against the centre | centre, second half against first |
+| --- | --- | --- | --- | --- | --- | --- |
+| 5 s | 0.7576 | −2.64% ± 0.25 | −2.06% ± 0.23 | 0.7526 0.7515 0.7538 0.7576 | −0.80% ± 0.09 | −0.64% ± 0.07 |
+| 40 s | 0.7518 | +0.49% ± 0.24 | +0.31% ± 0.22 | 0.7564 0.7525 0.7524 0.7518 | +0.10% ± 0.10 | +0.01% ± 0.05 |
+
+Energy held to 1e−13; no contact late.
+
+- **X1 holds.** Settled 40 s, the 200 R box is +0.49% ± 0.24 from the thermodynamic limit (run 2's 5 s: −2.0%).
+- **X2 holds.** Settled, the density is flat to 0.10% ± 0.10 from 10 diameters in to the centre, and still in time.
+- **X3 killed.** Unsettled, the band and the centre differ by 0.80% ± 0.09, not over 1%.
+- **X4 holds.** Unsettled, the centre's density is still falling, 0.64% ± 0.07 between the halves of the measured time.
+
+Reading. Run 2's large-box shortfall was the start not relaxed: the lattice lays ⌈√N⌉² places for N discs, about 1.1%
+denser than the box's mean away from one wall's empty strip, and in a box 98 diameters wide that excess has not spread in 5
+s (the centre still dense and thinning, the walls' push below the centre's density). Settled 40 s the box is flat and the
+equation of state is reproduced, by the wall and by the centre's virial, within 0.5%. The 100 R box relaxes the same
+excess within 5 s (run 2's A and B agree). With runs 2 and 3 no remainder is left against Kolafa and Rottner at η 0.60.

@@ -2102,9 +2102,10 @@ square root. In three dimensions whether two balls touch is still one sum on the
   nothing is lost (5e−14) and none is met late. On new seeds, with the reference read by cubic interpolation in Kolafa and
   Rottner's table, the pressure at η 0.60 is within 0.10% ± 0.43 of the thermodynamic limit (0.29% ± 0.19 settled four times
   as long): run 1's apparent remainder of 0.8% was the interpolation and the seeds' spread. The equation of state is
-  reproduced on exact events within the noise. A box twice as wide (7,487 discs) settled as briefly is 2.0% ± 0.3 low, its
-  centre 2% denser; that is open, an unrelaxed start its candidate. [simulation: EVD runs 1–2; V2 killed at two of three
-  fillings in run 1; W1 killed, W2 killed the other way, W3 held in run 2]
+  reproduced on exact events within the noise. A box twice as wide (7,487 discs) settled as briefly is 2–2.6% low, its
+  centre denser and still thinning: the lattice start's 1.1% excess has not spread across 98 diameters. Settled 40 s it is
+  +0.49% ± 0.24 and flat across to 0.1%. [simulation: EVD runs 1–3; V2 killed at two of three fillings in run 1; W1 killed,
+  W2 killed the other way, W3 held in run 2; X1, X2, X4 held, X3 killed by its bound in run 3]
   The scheduler is now the engine's own (`flyEvents`, FLY), checked bit for bit against the run's and by the scale test.
 - **Holding a world by distance.** A hard-disc gas held as a window of discs round the standpoint and, beyond it, totals in
   cells growing with distance, against a referee computing every disc (Enskog's contact rate to 0.1%, Henderson's
