@@ -327,7 +327,7 @@ the DHV's cube.
 
 **One thumb, two thumbs, three.** In the plane a read holds one thumb square to the line of sight, one reading, v
 against h. In space it holds two thumbs crossed at a right angle, both square to the line of sight: one reads up, v
-against h, the other across, v₂ against h. Both are the one H, so what is written as V = V₂ = H is the two thumbs
+against h, the other across, v₂ against h. Both are the one thumb, the gap from the pivot to the point picked (R1633), so what a writer writes as V = V₂ = H is the two thumbs
 being the same size, and the right angle between them is a quarter turn, unmoved by scaling. Counted from a standpoint,
 the dimension is the number of thumbs square to the look. Held with the look along h, the middle of the cross reads
 (0, 0), home for both pairs, as the middle of a camera's screen is, and the triple corner lies 54.74° off the look. To put
@@ -380,7 +380,7 @@ its arc when V is known, a right angle with no arc when it is not.
 The cone is the DHV's name for what one read holds; a read has only a vantage.
 
 **Setting H sets the near-field sphere, the DHV's.** Choosing the thumb is, in the DHV's account, choosing the near
-field as a ball of radius H about the standpoint, every facing joined. A read has the same choice as a mark on every
+field as a ball of radius H about the standpoint, every facing joined. A read chooses nothing: it has a pivot and a picked point (R1633), and the gap between them is a mark on every
 direction it reads, nearer than one thumb or past it: no surface, no facings joined. Inversion in the sphere at H carries
 the far field point for point onto the near field, infinity to the eye, which is why each holds half of every direction's
 distance heat. Its filling is the read's heat: along each ray the half-Cauchy in distance, H/(Ω(H² + d²)); across
@@ -757,8 +757,8 @@ the sum h + v (the diamond's) and the length √(h² + v²) (the circle's) all g
 A 1 needs a measure; the turn picks the round one, and √2 is the geometric mean of the other two (Hölder:
 ‖x‖₂² ≤ ‖x‖₁‖x‖∞, with equality on the axes and the corner's diagonals).
 
-**One length, counted, makes the rationals.** From H alone, counting thumbs, taking twice a thumb or half a thumb and
-ratios of thumbs to thumbs give rational multiples of H: extents. A pure read holds directions and their order; its
+**One length, counted, makes the rationals.** From one thumb alone, counting thumbs, taking twice a thumb or half a thumb and
+ratios of thumbs to thumbs give rational multiples of the thumb: extents. A pure read holds directions and their order; its
 operations (the reciprocal, tangent addition, the order) take directions to directions and keep a rational direction
 rational. The corner is 1, met whole.
 

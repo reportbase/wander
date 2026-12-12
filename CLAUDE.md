@@ -126,6 +126,7 @@ Where two conflict, the later ruling stands. Grouped by topic on 8 Dec 2026 (Tom
 merged with every point and tag kept (R1424); a new rule goes at the top of its group.
 
 ### The sweep, the read and Ω
+- The read has a pivot and a picked point, nothing more: their gap is the thumb, which sets up the relation space between h and v; never say a read picks, chooses, sets or holds H (a picked H implies a missing V), and give it no V; H is the thumb named as a length, the writer's. The relation space integrated (on the chord, ∫₀¹ dh/(h² + v²)) is 1.5707963…, both ends reached, no π and no vertical declared; π/2 is only its name in the angle's chart. (R1633, refining R1603, R1631; superseding R533's and R226's reader side)
 - The Cauchy lets a discrete capacity K hold the whole sweep, home to infinity: infinity is the last slot's far edge, a place reached in K equal steps of the turn, costing one slot of 1/K the heat; say what is the Cauchy's own (every slot used alike, both ends reached by finitely many even slots, the ends mirrored), and never that it resolves infinity: past the last edge distance is the writer's to count. (R1630, refining R1575)
 - The size of the cull is H, its reach set by K (edges H·tan(jπ/2K), about H·π/(2K) to H·2K/π, centred on H in levels); for a physical object H is its own extent; N gives the cull no size. (R1629)
 - K is the capacity to read (R1575's K): a physical object knows only its own extent and its K, never N or its place among others (the lighthouse knows its own shadow); K against the Cauchy makes the thesis operational: say where a read's K goes and what each allocation wins or costs, at the size measured (KAL), and claim it different only as far as searched. (R1628)
@@ -234,7 +235,7 @@ kick off the system"; "how many relations are included in the systems definition
 the geometry is a measured size. H is the one value the reader chooses to start the system, any value, its size setting
 only the zoom (small H fine near, large H fine far). Since 27 Oct (SPN R533) the reader holds H alone and has no V: V is
 the other party's breadth as a writer holds it (both hemispheres), and V = H is the writer's name for the circle the
-reader's one length traces; **V*** is a party's true breadth, an amount never read. The geometry is a shape and one H, the shape set by how many unit relations the
+reader's one length traces; **V*** is a party's true breadth, an amount never read. Since 12 Dec (SPN R1633; Tom: "the read has a pivot and a selected point, that's it.") the read has no H either: a pivot and a picked point, the thumb their gap; H is the thumb's name as a length, a writer's, and "the reader chooses H" below is the record. The geometry is a shape and one H, the shape set by how many unit relations the
 system includes (two the circle, three the sphere, n + 1 the sphere in n + 1 dimensions). Never read v as V or v/h as V/H ((v·V)/(h·H) = (v/h)·(V/H)); the only bridge is a fill
 level times its breadth, where that breadth is known. Before verifying, editing or summarising any paper, plan or lab,
 check each symbol's case and domain, and name the bridge for any conclusion that crosses from geometry to physics. Text

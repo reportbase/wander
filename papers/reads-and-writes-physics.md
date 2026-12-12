@@ -85,8 +85,8 @@ amount, and only a completed shape held whole declares nothing (§1.3, §2).*
 Physics is written. Its laws are stated in amounts, a mass in kilograms, a distance in metres, a time in seconds, and
 every amount needs a unit carried in from outside. But a great deal of what physics knows was read before it was
 written: taken from one standpoint as directions, ratios and orders, with no amount in it, and only afterwards given a
-size by something carried in. A *read* is taken from a standpoint, turning there, with one length H (a thumb held out at
-arm's length); every reading is a direction [h : v], a ratio, and no amount survives into it. An *extent* is a distance
+size by something carried in. A *read* is taken from a standpoint, turning there, with a pivot and a picked point and nothing more, the
+gap between them the thumb (no H picked, no V; *Reads and Writes*, R1633); every reading is a direction [h : v], a ratio, and no amount survives into it. An *extent* is a distance
 in thumbs or steps, a ratio of distances with no unit in it: two looks held together have it by reading, as a ratio
 of their slopes, and counted out in steps it is a count, a description laid over the steps. A *write* is discrete and
 moved by scaling: a bounded thing with a size, a stride, a mark, a metre bar; an amount put down in a unit carried
@@ -251,9 +251,10 @@ cases in this paper are few and named each time:
 Each carries in an amount, and so gives an amount; a baseline left in its own length makes only extents. None is found by
 reading harder.
 
-A bridge is also where π becomes appropriate (*Reads and Writes*, R1524–R1525). A read holds the thumb H alone, no V
-and nothing placed against V (the sweep a density map, not a path, R1584), so no π and no limit enters it: π/2, the sum of every h-to-v relation,
-is the DHV's, used and computed nowhere in a read. Once a bridge makes V known, the circle closes on a size and the
+A bridge is also where π becomes appropriate (*Reads and Writes*, R1524–R1525). A read has a pivot and a picked point, the thumb their gap, no H and no V
+and nothing placed against V (the sweep a density map, not a path, R1584), so no π and no limit enters it. The sum of every h-to-v relation, integrated
+over the relation space the thumb sets up (∫₀¹ dh/(h² + v²) on the chord), is 1.5707963…, with no π and no vertical declared (R1633);
+π/2 is its name in the angle's chart, the DHV's, and no read writes it. Once a bridge makes V known, the circle closes on a size and the
 DHV's mathematics (π, e, limits, totals) is the right tool, the reads' account once V is written in. It is exact only
 for the exact V, itself a limit: a real bridge knows V to a tolerance (a measured speed, a baseline to its last digit,
 a kind to its scatter), and the classical formula holds to that precision. Physics' formulas with π in them stand
@@ -312,8 +313,8 @@ where the vantages part, is the paper's finding: the seams between the two vanta
 
 What follows is *Reads and Writes*'s, stated only as far as this paper needs it.
 
-**The read.** A read is taken from one standpoint, *home*. A read holds one length, H, a thumb held out at arm's
-length, and nothing else to measure with. A reading is a direction met from home, [h : v], h and v each a share of the
+**The read.** A read is taken from one standpoint, *home*. A read has a pivot and a picked point, nothing more (R1633): the gap between
+them is the thumb, the read's one 1; it picks no H (a picked H would imply a missing V) and holds no V. A reading is a direction met from home, [h : v], h and v each a share of the
 thumb between 0 and 1, charted as the ratio v/h. Neither share can pass 1, so every relation turns over at one point,
 v = h, the *corner*, the one reading the reciprocal x ↦ 1/x leaves where it is. At one end is *home*, v/h = 0; at the
 other the *horizon*, [0 : 1], reached by no reading. V, the other party's breadth, never enters a read: every reading is
@@ -2762,8 +2763,8 @@ or receptor density in levels against the heat's sech u.
 who  synthesized it.", "it's the synthesis bridge how do multiple shv reads combine into shapes that can be held by the
 dhv", "right, but for the dhv to hold a shape, it must assume v = h.  and for the shv to do anything, it must assign his
 thumb to h.    you see the connection?", "has any said this so cleanly.   the pieces, sure, but together as a mechanism",
-then "yes, run the search"). The reading searched for, ruled the same day as the central premise of the papers (R1631): one declaration does three jobs. A read assigns
-its thumb to H, and that starts it (the median at the thumb, the corner, the cull); the thumb carried from pivot to pivot
+then "yes, run the search"). The reading searched for, ruled the same day as the central premise of the papers (R1631): one declaration does three jobs. A read's thumb, the gap from its pivot to the point picked (written H only by a writer, R1633),
+starts it (the median at the thumb, the corner, the cull); the thumb carried from pivot to pivot
 lets the pivots' sweeps set into one figure; and V = H, by which the DHV holds a figure, is the same declaration made for
 the other party and every pivot at once. The figure is then exact in thumbs, off from amounts by one factor, V*/H
 (R1613). Six searches, read as their summaries give them.

@@ -560,6 +560,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the essays and the pages (`demos.html`, `essays.html`, `gravity-ring.html`, `look-pull.html`); R1106, R1173, R1435 and
   R1484 noted as superseded in SPN. **For new writing: never "take"; name the play (a pull, the arriving state) and say
   its payload, not the read, has no face.** Older entries below keep the word as the record.
+  R1633 (12 Dec 2026, Tom: "the read has a pivot and a selected point, that's it.", and "you can integrate  the v an h
+  relation space"): the read picks no H (a picked H implies a missing V) and has no V; the thumb, the gap from pivot to
+  picked point, sets up the h–v relation space, whose integral on the chord, ∫₀¹ dh/(h² + v²), is 1.5707963…, no π;
+  π/2 only its name in the angle's chart. Reworded where the paper bodies had the read hold or choose H (*Reads and
+  Writes* six places, part 2 three, physics four). **For new writing: a read has a pivot and a picked point; write H
+  only as the thumb's name as a length, a writer's, and the total as the relation space's integral, never π/2 as the
+  read's.** `v-and-h.md`, `number-line.md`, `mapping.md` and older entries keep "the reader's H" as the record.
   The v59 review's A and B (11 Dec 2026, Tom: "yes, do A and B"): *Reads and Writes* gains "Proposition (when faces
   cancel)" after "The aggregation law" (exact, approximate, failure; `runs/qfc/cancel.py` and `cancel.txt`: Legendre
   coefficients of the spin and Lambert faces, spreads on the five solids) and two paragraphs in "The central premise"

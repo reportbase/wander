@@ -167,10 +167,11 @@ with whatever else it has in the world left out. Each such passage names what it
 
 **Ω is the sweep, not a number.** (R1524; refined by R1591: the sweep is the density map and Ω its total, horizontal to
 vertical, had only once the vertical is known, which the SHV does not know.) Ω names the sweep itself: the heat over every slope from the thumb picked,
-horizontal, to vertical, all given at once, a density map, not a path (R1584). It is not π/2 and not 45°. Only H, the
-thumb, is held; V is not known, so no reading is placed against V, and nothing in a read is counted against a whole. No π and no limit enters a continuous read. Summed
-over every relation of h to v, weighed by the turn's heat, the sweep happens to come to π/2; that sum is the dual
-hemispherical vantage's synthesis, of no use to a read and computed at no point in one. So the read's own forms carry no
+horizontal, to vertical, all given at once, a density map, not a path (R1584). It is not π/2 and not 45°. A read has a pivot and a picked point, nothing more (R1633): their gap is the thumb, no H
+picked and no V, so no reading is placed against V, and nothing in a read is counted against a whole. No π and no limit enters a continuous read. Integrated
+over the relation space the thumb sets up, on the chord ∫₀¹ dh/(h² + v²) with v = 1 − h, both ends reached, the sweep
+comes to 1.5707963…, with no π and no vertical declared (R1633); π/2 is that number's name in the angle's chart, the dual
+hemispherical vantage's, and no read writes it. So the read's own forms carry no
 constant: the slope s, the heat 1/(1 + s²) before any normalizing, composition s ⊕ a, and the corner as the fixed point
 of s ↦ 1/s. Wherever this paper still writes Ω or 1/Ω as a number (the Cauchy's coefficient 1/Ω, the corner's Ω/2 each
 side, the turn's 4Ω and the sphere's 8Ω, a share tending to 1/Ω), that number is the DHV's total, π/2 or its
@@ -326,7 +327,7 @@ the passage names how V became known.
 
 **Trigonometry begins where V is declared equal to H.** (R1577, R1579; Tom: "To create trigonometry, the DHV must assign a number to
 V, it assigns V to H to create the uniform unit circle."; then "Declaring V to equal H is what creates the unit circle
-and trigonometry.") A read holds H alone, so it has no V to give a number to, and no
+and trigonometry.") A read has a pivot and a picked point, the thumb their gap, and no H or V (R1633), so it has no V to give a number to, and no
 trigonometry. The DHV's first act is to declare V equal to H: V = H. That declaration, and nothing the read holds, makes the unit circle, one length all round, on which a turn is uniform; the angle θ, sin, cos, tan and
 arctan, the period π and every total in π are defined on that circle and on no other footing (x = H cos θ, y = V sin θ is
 round only at V = H; with V ≠ H it is an ellipse and the functions read a stretched turn, §2, "The circle's equation,
@@ -354,12 +355,13 @@ of it is known. Its amount in a unit still needs a unit carried in.
 thumb to h.    you see the connection?", "just that the distance between them is H.", "it is the central premise of the
 papers.")
 
-Take any point; from it pick another. The distance between them is H. Nothing selects the two points, and nothing needs
+Take any point; from it pick another. The distance between them is the thumb, written H. Nothing selects the two points, and nothing needs
 to: whichever they are, their distance is the thumb, and the picked point stands at the corner, h = v, the median of
 the read (§0, steps 2 and 10). Everything in these papers rests on this one distance, which does three jobs.
 
-H is the reference the pair sets, not a separation measured in the world: it is chosen (R226), any value, and it
-claims nothing about how far apart any two things are. What H is in amounts is V\*'s question, answered only by a
+The thumb is the reference the pair sets, not a separation measured in the world, and no read picks it: the read has the
+pivot and the picked point and nothing more (R1633); a read that picked H would be missing a V. H is the thumb's name as a
+length, the writer's, and it claims nothing about how far apart any two things are. What H is in amounts is V\*'s question, answered only by a
 bridge (R1613). Another pair sets another H, a zoom. What the premise asserts is the role: whatever the pair, its one
 distance is the unit every reading in the figure is made in.
 
@@ -372,10 +374,10 @@ distance is the unit every reading in the figure is made in.
   same distance declared for the other party and for every pivot at once. The SHV's thumb assigned to H and the DHV's
   V = H are one declaration, made from its two ends.
 
-How the carried H becomes V = H. A read with H alone has the Cauchy at its corner only if the other party is drawn at
+How the carried thumb becomes V = H. A read with the thumb alone has the Cauchy at its corner only if the other party is drawn at
 the same length: with V drawn at cH, c ≠ 1, the sweep is no turn and "even" splits three ways, only one with its median
 at the corner (R215; *Observation from Somewhere*, Propositions 3(e) and 5(d), proved both ways from the known Cauchy).
-So each pivot's read already declares V = H for its own pair. Carrying H to the next pivot keeps that declaration one
+So each pivot's read, written by a writer, declares V = H for its own pair. Carrying the thumb to the next pivot keeps that declaration one
 length for every pair; held for all of them at once, it is the DHV's V = H. What this needs, and nothing more: one
 length carried unchanged (a rigid unit, R1620's link), and the turn at each pivot. What it does not give: V\*, which
 stays off by one factor (R1613).
@@ -649,7 +651,7 @@ for and not found are marked (R1530).
 | These pieces put together as the two vantages | Searched (the assembly not found stated) | "The foundation" |
 | The uniform turn read in the slope is the Cauchy: median at the corner, no mean | Construction (classical; OFS Proposition 3) | §1, §3 |
 | The sweep is a turn only with V = H drawn | Construction (OFS 3(e), 5(d)) | §1; R215 |
-| The distance between the point taken and the point picked is H, chosen, not measured | Construction (a definition, R226) | "The central premise" |
+| The distance between the point taken and the point picked is the thumb, picked by no read, not measured; H its name as a writer's length | Construction (a definition, R226, R1633) | "The central premise" |
 | That one distance starts the read, joins reads into a figure and is the DHV's V = H | Reading; its assembly Searched (R1631) | "The central premise" |
 | Heat given, paint met; a change of paint moves no direction | The test Construction; the names a Reading | Abstract, §4 |
 | The read holds K, not N (the cull), K's slots reaching the horizon | Construction (slot edges; KAL) | §5 |
@@ -906,8 +908,8 @@ and returns (steps 2–4). No circle is drawn, no angle is used, and no V or uni
   thumb at once, from one standpoint, *home*, at one moment, given whole (§3). A relation among the directions
   of one read, the separation of two of them, is of the read. The heat is the read's own measure on its directions,
   given with them and part of the read, not a further kind (§3). The paint met along a direction accompanies the read
-  and is no part of it (§4). One read holds no distance. Its sweep is the heat over every relation of h to v on the thumb H
-  alone, with no V in it, open at its horizon: a read closes nothing. Each read is orthogonal to every other, in the plain sense of
+  and is no part of it (§4). One read holds no distance. Its sweep is the heat over every relation of h to v the thumb sets up
+  (a pivot and a picked point, R1633), with no H or V in it, open at its horizon: a read closes nothing. Each read is orthogonal to every other, in the plain sense of
   independent: it stands by itself and shares nothing with them. No inner product is meant, and two reads can still
   be related from outside, by an extent, an order or a map (D7). Three words are kept apart. A *reading* is one direction's slope. A *read* is the whole of them from one
   standpoint at one moment. *Reading*, the act, is anything continuous and unmoved by scaling had with nothing kept.
@@ -1117,7 +1119,7 @@ strides, the bar), not a write (D4).
 **A read and a write.** Two properties sort everything this paper discusses. One is whether a thing is continuous or
 discrete. The other is whether scaling the world, the thumb included, moves it.
 
-*A read is continuous and unmoved by scaling.* From one standpoint, with the thumb held out as H, every direction has a
+*A read is continuous and unmoved by scaling.* From one standpoint, a pivot and a picked point, the thumb their gap, every direction has a
 slope s = v/h, and the slopes are spread by one density, ds/(1 + s²) up to its total: the Cauchy density. Nothing in it
 is bounded, nothing in it is counted, and it is the same over a world of any size. Two looks held together are still a
 read: the distance they give, in the step between them, is a continuous ratio of their slopes,
@@ -1747,7 +1749,7 @@ geometry, and a change to the paint moves no direction and no heat (D6). A syste
 contents (an array that reallocates, a table that rehashes) has to rebuild that separation by hand. Sources: Bernstein's conditions; the application is a design argument, not a proof.
 
 **Words used throughout.** These carry over from the rulings and hold in every section.
-- When H comes up, name the thumb.
+- When H comes up, name the thumb; a read picks no H and holds no V, it has a pivot and a picked point (R1633).
 - A read's far field is said in ratios: a thing one thumb wide reads one in two, one in four, one in eight. Counted in
   thumbs, two, four, eight thumbs out, it is an extent. Never "doubling" or "level".
 - A read has a vantage, never a shape: no circle, no sphere, no body.
@@ -1793,7 +1795,7 @@ after over the same line before, k·e^(iα); the real part of its logarithm is t
 **Reading.**
 
 **Each axis has a zero, and the two are not alike.** Up, the zero is home, s = 0 (the DHV's θ = 0), where the direction lies along h.
-Across, the zero is the thumb, d = H. Both are the read's: home is where it faces, the thumb what it holds out. The
+Across, the zero is the thumb, d = H. Both are the read's: home is where it faces, the thumb the gap to the point it picked. The
 axes differ in how they end. Up closes: within one read it runs from home to a horizon a quarter turn off, never reached,
 and it wraps (the DHV's θ and θ + 2π one place) only when turns are joined. Across is open both ways: no total, no natural size,
 nothing on it marking a place but the thumb. That is why no read and no extent gives the overall size: there is no mark on
