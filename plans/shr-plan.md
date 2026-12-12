@@ -50,3 +50,28 @@ transcendental while its share is irrational. Recorded from the theorems; checke
 (its minimal polynomial found) and nonzero.
 
 ## Runs
+
+### Results (12 December 2026; `runs/shr/check.py`, `runs/shr/check.txt`)
+
+- **S1 holds.** For q = 2, 4, 8, 16, 32, 64 and 3, 5, 6, 7, 12 the cut slopes come from the integer polynomial
+  Re (1 + i·t)^q (degree up to 64) and tangent addition alone; t₁ is algebraic of degree 1 to 32 (its minimal polynomial
+  found), every consecutive pair of pieces passes the rational test for equal heat, and the q-th turn reaches the vertical
+  (its denominator vanishes exactly). The equal-heat test between consecutive cuts follows from how the cuts are made (each
+  the next turn by t₁); the substantive check is that q turns by t₁ reach the vertical, so the q pieces fill the quarter
+  turn. No polynomial used holds π or a transcendental function.
+- **S2 holds.** Every cut equals tan(kπ/(2q)) to 1.5 × 10⁻⁵⁹ (π used only in this check).
+- **S3 holds.** With the normalization a free Ω, every share k/q is free of Ω (an algebraic triviality, recorded as the
+  form R1592 says: the identity holds whatever the total).
+- **S4 holds.** t_(q−k)·t_k = 1 exactly in every cut set: the inversion carries each share k/q to 1 − k/q.
+- **S5 holds.** Of 2,203 rational slopes m/n (0 < m, n ≤ 60), only b = 1 has (1 + i·b)/(1 − i·b) a root of unity: at every
+  other rational slope the share is irrational.
+- **S6** recorded from Hermite–Lindemann: every cut slope is algebraic and nonzero, so its total is transcendental.
+
+Reading. Three number systems, one turn: the rate (the heat) is rational at every slope; the total of any piece from home
+is transcendental at every algebraic slope but home; the share is rational exactly at the algebraic slopes the turns
+reach (tan of rational multiples of the quarter turn) and irrational at every rational slope but the corner. The corner is
+the one slope where both the slope and the share are rational (1 and ½); everywhere else a rational slope gives an
+irrational share and a rational share sits at an irrational slope. π belongs to the totals and cancels from every share;
+inversion pairs the shares k/q and 1 − k/q. Each piece is classical (de Moivre, Niven 1956, Hermite–Lindemann 1882,
+the inversion invariance); the assembly, read as the vantage having its shares exactly without its total, extends SHX's
+E2–E4 from the halves, quarters and eighths to every rational share. A reading, not a new result.

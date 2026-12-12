@@ -1,0 +1,18 @@
+q  2: Re(1+it)^q of degree 2, t1 of degree 1 (minimal polynomial), 1 cuts; equal heat by the rational test and the q-th turn vertical: True; t_(q-k) t_k = 1: True
+q  4: Re(1+it)^q of degree 4, t1 of degree 2 (minimal polynomial), 3 cuts; equal heat by the rational test and the q-th turn vertical: True; t_(q-k) t_k = 1: True
+q  8: Re(1+it)^q of degree 8, t1 of degree 4 (minimal polynomial), 7 cuts; equal heat by the rational test and the q-th turn vertical: True; t_(q-k) t_k = 1: True
+q 16: Re(1+it)^q of degree 16, t1 of degree 8 (minimal polynomial), 15 cuts; equal heat by the rational test and the q-th turn vertical: True; t_(q-k) t_k = 1: True
+q 32: Re(1+it)^q of degree 32, t1 of degree 16 (minimal polynomial), 31 cuts; equal heat by the rational test and the q-th turn vertical: True; t_(q-k) t_k = 1: True
+q 64: Re(1+it)^q of degree 64, t1 of degree 32 (minimal polynomial), 63 cuts; equal heat by the rational test and the q-th turn vertical: True; t_(q-k) t_k = 1: True
+q  3: Re(1+it)^q of degree 2, t1 of degree 2 (minimal polynomial), 2 cuts; equal heat by the rational test and the q-th turn vertical: True; t_(q-k) t_k = 1: True
+q  5: Re(1+it)^q of degree 4, t1 of degree 4 (minimal polynomial), 4 cuts; equal heat by the rational test and the q-th turn vertical: True; t_(q-k) t_k = 1: True
+q  6: Re(1+it)^q of degree 6, t1 of degree 2 (minimal polynomial), 5 cuts; equal heat by the rational test and the q-th turn vertical: True; t_(q-k) t_k = 1: True
+q  7: Re(1+it)^q of degree 6, t1 of degree 6 (minimal polynomial), 6 cuts; equal heat by the rational test and the q-th turn vertical: True; t_(q-k) t_k = 1: True
+q 12: Re(1+it)^q of degree 12, t1 of degree 4 (minimal polynomial), 11 cuts; equal heat by the rational test and the q-th turn vertical: True; t_(q-k) t_k = 1: True
+S1 equal heat in every cut set, exactly: holds
+S2 every cut equals tan(k pi/2q): worst 1.49e-59: holds
+S3 the free Omega cancels from every share: holds
+S4 inversion, t_(q-k) = 1/t_k in every cut set: holds
+pi or a transcendental in any polynomial used: False
+S5 rational slopes checked: 2203; a root of unity (a rational share) at b other than 1: none: holds
+S6 every cut slope algebraic and nonzero (its minimal polynomial found above), so its total arctan t_k = k pi/2q is transcendental while its share k/q is rational (Hermite-Lindemann); recorded from the theorem

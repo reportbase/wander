@@ -2400,6 +2400,15 @@ float chains it is 2 to 4 times more accurate than the angle route (the predicti
 pair the better). The measure and the median's behaviour are textbook; that the vantage closes without its total was
 searched for and not found. [exact and float: SHX]
 
+The shares are had without the total, every one (SHR, `plans/shr-plan.md`). The slopes that cut the quarter turn into q
+equal pieces come from the integer polynomial Re (1 + i·t)^q and tangent addition, with no π: checked exactly for q up to
+64 (cut slopes algebraic of degree up to 32), q turns by the first cut reaching the vertical, and each cut t_(q−k) = 1/t_k,
+so inversion carries the share k/q to 1 − k/q. So the rate (the heat) is rational at every slope, the total of a piece
+transcendental at every algebraic slope but home (Hermite–Lindemann), and the share rational exactly at the slopes the
+turns reach; at every rational slope but the corner the share is irrational (Niven; checked on 2,203 slopes). The corner
+is the one slope where slope and share are both rational. π belongs to the totals and cancels from every share (R1592).
+The pieces are classical; the assembly is a reading. [exact: SHR]
+
 On the sphere the vantage closes the same way (SHS, `plans/shs-plan.md`). A direction is a held triple read as slopes
 (x/z, y/z); a turn is picked as its Gibbs vector g and held as the quaternion (1, g), acting by a matrix polynomial in
 its entries; turns compose rationally; every turn keeps the heat C(1 + s₁² + s₂²)^(−3/2) with its Jacobian; the share of
