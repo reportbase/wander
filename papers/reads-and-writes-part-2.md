@@ -311,7 +311,7 @@ a reading. Essay 27.
 (azimuth), the horizon coordinates of astronomy. Its directions fill one octant, the *wedge*: [h : v : v₂], two numbers
 a direction. The uniform measure over the octant's area is uniform in azimuth and in height (Archimedes' hat-box;
 Lambert's equal-area map), and its law in the readings (v/h, v₂/h), the two tangent readings on a screen square to h, is
-the two-dimensional Cauchy, 1/(Ω(1 + a² + b²)^(3/2)). Every pair of parties is at its own corner, half its readings on
+the two-dimensional Cauchy, 1/(Ω(1 + a² + b²)^(3/2)) over the octant (over the whole screen 1/(2π(1 + r²)^(3/2)), below). Every pair of parties is at its own corner, half its readings on
 each side; the near field in both readings is a third. The triple corner, h = v = v₂, sits at azimuth 45° and altitude
 35.26°, not at either sweep's 45°.
 
