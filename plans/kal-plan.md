@@ -208,3 +208,43 @@ grouped estimation, Bennett); the run is a reproduction on R1628's question: whe
 ### Run 2
 
 (Results below this line.)
+
+### Run 2 (12 December 2026; Tom: "yes"): nothing killed
+
+`runs/kal/kal2.py`, output `runs/kal/kal2.txt`; numpy (seed 2), scipy.
+
+- **A1: holds.** Lambert's rings √(j/(K − j)) hold shares 1/K to 1.2·10⁻¹⁶ by quadrature, mirrored to 2.2·10⁻¹⁶; the
+  plain count's edges are off the mirror by at least 2.0 (|r_j r_{K−j} − 1|, 0 < j < K/2) and its median edge is √3 to
+  12 digits.
+- **A2: holds.** The Cauchy slots' shares under Lambert's face match sin(π/2K)·sin((2j + 1)π/2K) to 1.5·10⁻¹⁶; the
+  deficit is 0.181830, 0.206307, 0.208595, 0.208785 bits at K = 8, 32, 128, 512, toward log₂(π/e) = 0.208801.
+- **A3: holds.** Under Lambert's face, K·E for the Cauchy slots 1.12270, 1.20459, 1.22633, 1.23185 and for Lloyd's best
+  1.10224, 1.19677, 1.22417, 1.23130, both rising to π²/8 = 1.23370 (within 0.2% at K = 512); the Cauchy slots above
+  the best by 1.86%, 0.65%, 0.18%, 0.045%, the gap falling about fourfold for each factor 4 in K; Lambert's own rings
+  err 1.08, 1.29, 1.55, 1.83 times the Cauchy slots'. The plain count's Lloyd best at K = 512: K·E 1.71545 against
+  B(½, ¼)²/16 = 1.71880 (0.2%).
+- **B2, B3: hold.** I_K and the rank score's V_K by quadrature match the closed forms to 10⁻⁹ at every K (shares
+  81.05695%, 94.96412%, 98.72148%, 99.67914%, 99.91971%).
+- **B4: holds.** T·Var(ln ĉ) against prediction: rational 1.879 (2), grouped 2.365, 2.001, 1.915, 1.889, 1.883 (2.467,
+  2.106, 2.026, 2.006, 2.002), rank 2.365, 2.013, 1.944, 1.922, 1.919 (2.467, 2.117, 2.050, 2.034, 2.031): all
+  within the 10% band, every one 4–6% low together. The streams share their readings across rules, so one sampling
+  fluctuation (about 3% a variance, here about two of them) moves all eleven alike; the ordering rational < grouped <
+  rank at each K shows, as the closed forms put it. Mean ln ĉ +0.0004 (no bias).
+- **B5: holds.** The median running mean 5.206, 6.657, 8.164 at n = 10³, 10⁴, 10⁵: rises 1.451 and 1.507 per decade
+  against (2/π) ln 10 = 1.466; it does not settle.
+
+*The search R1598 asks for* (one extended search, 12 December): no statement of the K-slot Fisher share
+sinc²(π/2K) for equal-heat cells, of the rank score's (π²/12)(K² − 1)tan²(π/2K), or of the deficit log₂(π/e) was found;
+the nearest is Farias et al., quantized estimation of a Cauchy scale (arXiv:1310.6945), with analytic expressions for
+the scale problem and a point-density approximation for its cells, and Zheng and Gastwirth (Statistica Sinica 10, 2000)
+on where the Fisher information lies in an ordered sample. The closed forms are elementary sums; they are not claimed
+new.
+
+What it means. A read's K is cheap: K equal-heat Cauchy slots, carried across cycles by an instrument, keep sinc²(π/2K)
+of what the unsliced read holds, under 1.3% lost from K = 8, and the best score per slot is the unsliced rational score
+−cos 2θ at the slot's middle turn; one bit, near or far of the corner, keeps 81%. The carried mean of the same
+readings rises by (2/π) ln 10 a decade and never settles. On a plane, the stage's slots are the least-error read of a
+flat face (Lambert's), within 0.05% of the best at K = 512, while that face's own equal-flux rings, π-free and
+mirrored, carry the most bits; the two roles run 1 found on the line (information to the Cauchy's slots, error to
+wider ones) are taken on the plane by the face's rings and the Cauchy's slots. A reproduction on R1628's question,
+classical in its pieces.

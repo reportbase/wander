@@ -2116,6 +2116,14 @@ out (point density as the square root of the heat's), and the Cauchy's error fal
 best's at K = 512. Over a writer's band of ln r, every value in it alike, equal steps of ln r (equal ratios) win both. **Checked**,
 exact integrals; killed on one prediction: over the band, a split a little off half is best (by at most 0.012 bits),
 because the band's hard edges fall between the Cauchy's slots, so the mirror pair wins, not the centre.
+KAL run 2 (12 December; `plans/kal-plan.md`, nothing killed) asked what K costs across cycles and on a plane. An
+instrument that learns each cycle only which of K Cauchy slots a reading fell in, and carries its estimate of the
+target's extent to the next cycle (a link carried, a write, R1639), keeps sinc²(π/2K) of what the unsliced read holds:
+81% with one bit (near or far of the corner), 98.7% at K = 8, 99.9% at K = 32; the best score per slot is the unsliced
+read's rational score −cos 2θ at the slot's middle, and the carried mean of the same readings rises by (2/π) ln 10 a
+decade and never settles. On a plane read through a flat face (Lambert's), the face's own equal-flux rings, √(j/(K − j))
+with no π, carry the most bits, and the Cauchy's slots err least in ln r, within 0.05% of the best at K = 512. **Checked**,
+closed forms against quadrature and simulation; classical pieces, the closed forms not found stated in one search.
 
 **The size of the cull is H** (Tom, R1629: "what is the size of the kull? H"). The cull's K slots have their edges at
 H·tan(jπ/2K): H is the one length in it, and the edges pair as mirrors whose product is H², so H is its centre on a logarithmic scale and its size. K sets its reach, from about H·π/(2K) to about H·2K/π, the last address: a span of 2 ln cot(π/2K) in natural logarithm, 8.80 at K = 128 (12.7 in base 2), about 0.4K² end to end, finest at the corner. Doubling K adds about ln 2 of reach each side; doubling

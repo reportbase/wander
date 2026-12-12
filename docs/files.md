@@ -534,7 +534,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `plans/kal-plan.md` after run 1. Part A, K slots on a plane read through a face: Lambert's rings √(j/(K − j)), π-free
   and mirrored; the Cauchy slots under Lambert's face short of log₂ K by log₂(π/e) in the limit, and its least-error cells
   in levels (K·E → π²/8). Part B, K slots across cycles: the K-slot read keeps sinc²(π/2K) of the Fisher information,
-  the linear rank score (π²/12)(K² − 1)tan²(π/2K), one bit 81%; the carried mean never settles. Kill KK2. Not run.
+  the linear rank score (π²/12)(K² − 1)tan²(π/2K), one bit 81%; the carried mean never settles. Kill KK2.
+  KAL run 2 (12 Dec 2026, Tom: "yes"): `runs/kal/kal2.py`, output `kal2.txt`; nothing killed. B4's eleven variances all
+  4–6% low together (shared readings across rules, one fluctuation). *Reads and Writes* §5, "Where the K go"; SPN.
   R1628 (11 Dec 2026, Tom: "k is the capacity to read", "the light house knows it's own shadow", "I think analysis of k
   relative to cauchy is what makes our thesis operational and different than those without.", then "yes, do both"): K is
   the capacity to read; an object knows only its own extent and K; K against the Cauchy makes the thesis operational,
