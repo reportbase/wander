@@ -87,7 +87,7 @@ different geometric representation". Claude's reading, from SPN; unruled.*
   the inverse of the sweep, the shortcut that makes sweeps act like indexes. Synthesis transforms; it does not only
   accumulate.
 - *A full turn gives the whole shape, not its size.* Turning through 360° with memory collects all four facings, the
-  circle's geometry, but the reader still holds only H: scaled about the reader, every reading is unchanged (SPN
+  circle's geometry, but the reader still has only the thumb (a pivot and a picked point, R1633): scaled about the reader, every reading is unchanged (SPN
   Proposition 8.1). What comes back is the completed shape up to a scale. Turning in one place gives directions, not
   distances; placing things needs a second standpoint, with the reader's own travel as the one length (`flight.html`).
 - *Three gaps memory cannot close by itself.* The scale (only a bridge gives it: travel, a known constant, a known kind,
@@ -326,7 +326,7 @@ of Tom's, written with Claude in an earlier session, added 11 October). It gathe
 uniformly. This section maps that diagnosis onto the three vantages; the paper itself is the source for each entry.*
 
 **The diagnosis, in the vantages' terms.** "A denominator paradox is what you get when measurements made against
-different private rulers are compared as if they shared one ruler." Each private ruler is a situated reader's own H; the
+different private rulers are compared as if they shared one ruler." Each private ruler is a situated reader's own thumb (R1633); the
 one ruler the measurements are silently put on is the completed view's single unit, the number line. So the denominator
 family is the vantage conflation in its plainest form: two situated readings written into the completed view without
 the bridge that would license it.
@@ -428,7 +428,7 @@ Named because a vantage reading looks possible. Each needs its vantages shown in
 - 11 October, second: "From situated to completed: what memory and synthesis do", after a comment Tom shared: synthesis
   transforms (sweep to index), recovers the shape up to a scale, and leaves three gaps (scale, step, motion).
 - 11 October, third: the denominator family (§F), from `papers/denominator-paradox.md`, an older paper of Tom's: eleven
-  paradoxes under one diagnosis, the private ruler as the reader's own H and the shared number line as the completed
+  paradoxes under one diagnosis, the private ruler as the reader's own thumb (R1633) and the shared number line as the completed
   view's unit; the exchange already worked in `pool.html`. Simpson's paradox and the twin paradox moved up from the
   candidates.
 - 11 October, thirteenth: the telescope as the working example of construction, and what each kind of combination

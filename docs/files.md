@@ -54,7 +54,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   "two", (1 + s)·max(1, 1/s), least at one pixel across (GRN's "corner", s = 1, is the resolution limit). `?s=` sets the dial; test hook `window.__dial`.
 - `sphere.html`: **the sphere** (7 Oct 2026), a standalone page like `dial.html`: `number-line.md` §8 on one screen.
   Three unit relations and a scale k; the address on the octant (k changes nothing there); six chambers and the triple corner;
-  the unit cube's faces; near and far for a reader holding H; a body with relief in three bands shown by its size in
+  the unit cube's faces; near and far for a reader with its thumb (R1633); a body with relief in three bands shown by its size in
   pixels (as `bandW`). `?v=&h=&f=&k=&P=&map=chambers|faces|reader|whole`; test hook `window.__sphere`.
 - `facing.html`: **the facing** (9 Oct 2026, after SPN §1, "The line, the arc and the facing"; Tom: "a line does not account
   for a second degree of freedom"), a standalone page like `dial.html`. One sweep from A to B in unit relations: the facing
@@ -287,7 +287,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   their `demos.html` cards; visible wording only.
   R1524 (Tom: "Omega is not correct, it is simply the sweep for horizontal to vertical, not PI/2 or 45 degrees.. … No pi
   no limits are ever involved in continuous reads."): **Ω is the sweep itself, from the picked thumb forward, not π/2 or
-  45°; a read holds H alone, no V, no count of how far toward V; no π and no limit in a read; π/2, the sum of every h-to-v
+  45°; a read has the thumb alone (a pivot and a picked point; H its writer's name, R1633), no V, no count of how far toward V; no π and no limit in a read; π/2, the sum of every h-to-v
   relation, the DHV's.** Supersedes R910–R916 and R913's "limits a read encounters"; Ω used as a number in the papers is
   π/2 marked the DHV's. *Reads and Writes*' opening and limit passages, essays 21 (head correction, retitled), 22, 26, 35,
   39, README row 21, `essays.html`. **For new writing: never call Ω π/2, a total or a limit a read tends to; never say a
@@ -566,7 +566,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   π/2 only its name in the angle's chart. Reworded where the paper bodies had the read hold or choose H (*Reads and
   Writes* six places, part 2 three, physics four). **For new writing: a read has a pivot and a picked point; write H
   only as the thumb's name as a length, a writer's, and the total as the relation space's integral, never π/2 as the
-  read's.** `v-and-h.md`, `number-line.md`, `mapping.md` and older entries keep "the reader's H" as the record.
+  read's.** `v-and-h.md`, `number-line.md`, `mapping.md`, the other record papers and the older entries here were cleaned of the reader's H too, the same day (Tom: "clean the record files of the reader's H too").
   The v59 review's A and B (11 Dec 2026, Tom: "yes, do A and B"): *Reads and Writes* gains "Proposition (when faces
   cancel)" after "The aggregation law" (exact, approximate, failure; `runs/qfc/cancel.py` and `cancel.txt`: Legendre
   coefficients of the spin and Lambert faces, spreads on the five solids) and two paragraphs in "The central premise"
@@ -2637,7 +2637,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   **For new writing: begin the geometry with "take any point; from it pick another".**
   R1156 (21 Nov; Tom: "A single point creates the complete reader geometry. From that point, pick another point in 3d
   space, any point, assign the distance of your thumb to this point."): one point, you; any other point picked and given
-  the thumb's distance. Claude's reading, not ruled: the assignment is choosing H, the point picked the corner and focus;
+  the thumb's distance. Claude's reading, not ruled: the assignment is the thumb (H its writer's name; the read chooses no H, R1633), the point picked the corner and focus;
   without it, directions and heat but no near or far. Bar-steps step 16.
   R1155 (21 Nov; Tom: "but what if one of those points is you, the pivot point."): one of the two points is you, the
   pivot; Claude's reading, not ruled: the pivot the standpoint, the trace one thumb off, its circle the near field's edge
@@ -4407,7 +4407,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   physical theory's completeness (R364).
   **The reader within the writer's sphere** (22 Oct, SPN R443; Tom: "so have a readers sphere and a writers sphere. the
   reader exists within the writers sphere.", then "yes"): OFS §3.7 closes its sphere paragraph with it: every reader
-  stands inside the writer's sphere, its standpoint a place there and its H given a size there (both writings); from
+  stands inside the writer's sphere, its standpoint a place there and its thumb given a size there (R1633) (both writings); from
   inside the writer's sphere is never seen (its radius arrives along no direction); two readers meet only as two points
   within it. What is inside is the standpoint, not the radius (H a chosen value, not a size).
   **The wedges reach the writer's sphere** (22 Oct, SPN R444; Tom: "the writer is a sphere by definition. the readers are
@@ -5190,7 +5190,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   converse), "More parties" after it (SPN R225: n other parties, every pair at its corner, the near field in all
   readings 1/(n + 1)), and "A sphere in a cube" after Proposition 8 (any size; the extent must be known for amounts). §10's step 3
   (SPN R223) shows π/2 · 2/π = 1 on the thumb: the two vantages joined return only what the reader put in, H in H.
-  Since R226, H is the value the reader chooses to start the system, not a measured size ((P1), §2, §8); V is the drawn
+  Since R226, H names the thumb that starts the system (since R1633 the reader chooses no H: the point picked sets the thumb), not a measured size ((P1), §2, §8); V is the drawn
   whole and V* the true breadth throughout; "What the geometry needs: a shape and one H" follows Proposition 3. §8 has
   "What a larger H gives and takes" (R229: nΔ/H inside the corner, the lays parting past it, the best H the corner of
   what is read), then "A fixed count, aimed by H" (R408; Tom: "the readers K, their total address space to observe, is
@@ -5425,7 +5425,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   an amount from outside (8(b)): movement (H walked as a baseline gives V*/H, OFS §10 step 6) or interaction (a shared
   unit, a known kind, a constant measured beforehand).
   RWT (SPN R298; `plans/rwt-plan.md` + `runs/rwt/`, exact, nothing killed) counts the steps by the Jacobian's nullity: one
-  standpoint writes nothing; one known move writes in the reader's own H; one exchanged number for another reader; one
+  standpoint writes nothing; one known move writes in the reader's own thumb (R1633); one exchanged number for another reader; one
   agreed notch for a public unit.
   Situation 1 is common to readers and writers (SPN R299): the circle V = H is the reader's drawing and the writer's
   equation, one circle held two ways; situation 2 writing alone, 3 and 4 reading alone; taking the reader's circle for
@@ -5504,8 +5504,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Exact in `runs/ofs/tower.py`. Then "Closing a loop, and what is left to the reader" (17 Oct, R321; Tom: "my intuition is
   that reader doesn't have to do much, the heavy lifing is done simply by geometry and being situated."): a tree of
   readings cannot find its own error, a second route can (closure error 10/9); the reader computes nothing (the
-  projection divides, composition and closure are the geometry's); it contributes three acts of position: choosing H
-  (and V = H), holding, and taking standpoints. Then (R322; Tom: "the objects in the rooms relative positions are given by
+  projection divides, composition and closure are the geometry's); it contributes three acts of position: picking the point that sets the thumb
+  (H its writer's name, R1633; and V = H), holding, and taking standpoints. Then (R322; Tom: "the objects in the rooms relative positions are given by
   the inscribed sweep and the pertubations these objects by the central scan"; "if the reader wants to move the
   furniture or hang a picture on the wall he switches to be a writer and must move and engage with the rooms geometry
   physically") "Inside a room: the two sweeps" (layout from the inscribed, shapes from the central, sizes from holding
@@ -6161,7 +6161,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `onl-plan.md` (25 Oct; SPN R488; Tom: "its interesing to frame a dynamic array as a situated observer.", then "yes"):
   online decisions read as the reader's geometry, the offline optimum the writer, a dynamic array a writer of its past and
   situated about its future. Claims: a sunk-against-committed worst case reciprocal-symmetric in one ratio, so the corner
-  (ski rental, the cow path's 2); an unknown scale gives the levels; a chosen H, absolute inside the corner and relative
+  (ski rental, the cow path's 2); an unknown scale gives the levels; the thumb (H its writer's name, R1633), absolute inside the corner and relative
   past it (the additive α and ratio c). Predictions O1–O7 (exact, `runs/onl/`) and a search S1–S4 written first. Run 1
   (SPN R489): O1–O5, O7 not killed, O6 killed by its array clause (copying alone has no corner; both sides must be
   priced); the search found Gal's theorem (claim 2 classical), online bidding's 2 + r + 1/r unnamed, the unit's necessity
@@ -6281,10 +6281,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   A seventh capability (R531; Tom: "the number line keeps the far field proportional. which is useful when there is no
   agreement about what the near fields extent actually is."): a far field kept in proportion, common to readers whose
   corners (H) differ, since the number line has no corner (Proposition 14).
-  **The reader holds only H; OFS archived again, a new OFS** (27 Oct, SPN R533; Tom: "The reader has no concept of V,
+  **The reader has only its one length (the thumb, R1633); OFS archived again, a new OFS** (27 Oct, SPN R533; Tom: "The reader has no concept of V,
   let alone c. It only holds H. V is only known if you hold both hemispheres. So the reader creates circles without V,
   only H."; "now is the time to rewrite the OFS paper with this new insight througout. Archive the current paper"):
-  the reader's one length H, turned uniformly, traces the circle because the length is fixed, and the turn's readings
+  the reader's one length (the thumb; H its writer's name, R1633), turned uniformly, traces the circle because the length is fixed, and the turn's readings
   are the Cauchy, the measure of the addresses the one-length turn makes. V and c (V = cH) are a writer's; V = H is the
   writer's name for the reader's circle, never something the reader draws, sets or chooses ("V = H is still a choice"
   is a writer's objection). Proposition 3(e), (f), 5(d), (f), (g) concern drawings with two axes (a page, a shore, a
@@ -6430,7 +6430,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   create an essay"): essay 12, `papers/essays/12-what-an-array-is.md`. The array as known is the writer's (`sizeof` held,
   index an amount, scale-variant); holding and turning an apple is writing (the hand holds the back, the turn known), its
   rim an edge, halves and inside/outside writer's words; the reader adds its standpoint z = m + iγ, getting a density (the
-  Cauchy over the slots) and a breadth (its own H), reading a sweep, N only as N/γ where an N exists; a horizon where no N
+  Cauchy over the slots) and a breadth (its own thumb, H its writer's name, R1633), reading a sweep, N only as N/γ where an N exists; a horizon where no N
   could be, no inside, outside or halves, only the projective line's two ends 0 and ∞ (the dilations' fixed points), the
   reciprocal swapping them, the corner its fixed point; unknown length and unknown fineness read alike. OFS §4 "Why the
   corner sits at 45°": π/2 (θ/sin θ, the central sweep) attained at a point, 2/π (sin θ/θ, the inscribed) a limit at the
@@ -6485,7 +6485,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   **The situations dropped: readers and writers** (28 Oct, SPN R578; Tom: "its just one reader, with two ways of
   converting the payload into useful information, the central and inscribed way."; "lets drop it completely.     there
   are readers and writers."): OFS §3.1 is "Readers and writers", two questions and two vantages (the writer holds V, the
-  circle or a shape; the reader holds H, a standpoint, the addresses and their paint, one read with two sweeps, two
+  circle or a shape; the reader has the thumb (R1633), a standpoint, the addresses and their paint, one read with two sweeps, two
   charts of one place). No numbered situations remain in OFS or the essays; entries above that cite situations 0–4
   describe the text before. SPN keeps its numbers as the record; the demos' wording waits.
   **The Cauchy is the inscribed chart's; the central chart is not the Gaussian** (28 Oct, SPN R579; Tom: "cauchy is of

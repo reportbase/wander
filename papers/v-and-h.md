@@ -9,7 +9,7 @@ were checked against the current paper (Part One rewritten Sep 1), which uses **
 Where the papers disagree, the item says so.*
 
 ⚠ **Oct 9: keep the case** (Tom: "we conflate H with h and V with v."; "geometry is v and h. physics is V and H."). From
-here on **H** is the reader's breadth (its unit) and **V** the other's: amounts, physics. **h** and **v** are how much of
+here on **H** is the thumb's length (a writer's name; the read has only the thumb, a pivot and a picked point, R1633) and **V** the other's: amounts, physics. **h** and **v** are how much of
 each, unit relations from 0 to 1: geometry, with no scale. The corner is h = v, and every reader finds it. A situated reader
 sets V = H as a placeholder. Items below written before Oct 9 often use h for H or v for V; read them so, and see §8n
 and *Serial, Parallel and Nowhere* §1 ("What a sweep is", "H and h kept apart", "The corner is found"). This matches the
@@ -42,7 +42,7 @@ its horizon, so readers divide.
 5. **The relation is not symmetric.** h is the reader and v the writer; the only sentence the pair can build is the
    writer in terms of the reader, "what you write is a third of what I can read". Reader and writer are roles, not
    kinds (*The Relation Space* §2, §16).
-    ⚠ **Oct 9** (the case pass, `plans/papers-case-pass.md`): the reader is H and the writer V; h and v are how full each is (§8n).
+    ⚠ **Oct 9** (the case pass, `plans/papers-case-pass.md`): the reader's thumb is H (a writer's name, R1633) and the writer V; h and v are how full each is (§8n).
 6. **Neither part leaves a bounded range; their relation does.** v and h each stay within [0, 1] for the whole run, and
    0 and 1 are each part's own extremes (its own empty and full), not a shared unit. Only v/h runs off (*The Relation
    Space* §16, §18).
@@ -2431,7 +2431,7 @@ Neither half helps alone; together they cut the error by a factor of four, as in
      - 03:46: "Lets promote this as the central hypothesis."
      - 03:56: "i mean, h by definition is the reader. we could say, assuming h is the reader, than the following happens."
 
-     So h is not something to find or test (it is the known side by definition, R146). The consequences can fail, and those are listed at the top of SPN: the octave is 2h, every reader builds the complete geometry from its own H, nested octaves are the same object, no reader can read its own H.
+     So h is not something to find or test (it is the known side by definition, R146). The consequences can fail, and those are listed at the top of SPN: the octave is 2h, every reader builds the complete geometry from its own thumb (H only a writer's name for it, R1633), nested octaves are the same object, no reader can read its thumb's length.
 380. **Readers do not live in octaves; reality is what the addresses meet; it is all free** (Oct 5, 04:02: "each reader will create their own geometry from this. they don't live in octaves. each reader will have the complete geometry show by this demo, so they will live in their own octive 0, and build outward from that. reality is the rings that are placed on the fingers of the addresses that are created by this geomtery. the crazy thing is that its all free, reader does not have to calcuate any of it.").
      - A dweller that one reader sees in its octave k is, to itself, in its own octave 0, with its own corner.
      - The geometry creates the addresses, and the world's magnitudes sit on them (the rings on the fingers, a metaphor only).
@@ -2488,7 +2488,7 @@ Neither half helps alone; together they cut the error by a factor of four, as in
      - The same holder with the ratio between rungs at √2, φ, 2, 3 and 4, at equal leaves. 2 was best in 7 of 32 views (√2 in 13, φ in 9). The ratio matters: the worst was at least 1.5× the best in 29 views.
      - DEP-G held the base share fixed (every ratio 14 nodes and a base of 96 to 128 leaves), since a smaller ratio had also meant a larger base. √2's lead on the harbour stayed (its median 0.21 of 2's); on the valley 2 became best (9 of 16 views).
      - So the best ratio follows the scene, not the reader: √2 for a village on a slope with its content in many octaves near the reader, 2 for a long valley floor. 3 and 4 were worst on both.
-     - What it does not test: whether a reader's H settles at 2 when taken from its parent's record. The 2 of R183 comes from the corner sitting at the middle of the octave under the swap; this bench fixes that and varies only the ratio between nested octaves.
+     - What it does not test: whether a reader's thumb (H, a writer's name, R1633) settles at 2 when taken from its parent's record. The 2 of R183 comes from the corner sitting at the middle of the octave under the swap; this bench fixes that and varies only the ratio between nested octaves.
 391. **On a part's height, depth does not pay where detail is even** (DEP-D D4 and D6, killed; D5, held). A part's height axis held at 48 leaves: one flattened sweep (the studio's `'flat'` kernel, a sweep with its corner at the middle), or a sweep of 16 plus four nested sweeps of 8 entered by content.
      - On all seven patterns the nested holder was worse than one sweep (1.04× to 5.8×): a pattern's detail is spread evenly up a wall, so there is nowhere deeper to go. Item 388's "a shape is held as deep as it has detail", read the other way.
      - On a smooth profile with a steep middle (tanh), the base of 16 left 10⁻⁶ where one sweep of 48 is at roundoff.
@@ -2498,7 +2498,7 @@ Neither half helps alone; together they cut the error by a factor of four, as in
 
 392. **H and V are breadths; h and v are unit relations** (Tom: "the set of h and v is all the ways H and V can be represented
     relative to each other. H and V are the breadth and they can't be changed, they are invariant."; "h and v. represent how
-    much of H and how much of V. 0-empty 1-full."). H is the reader's, V the other's; each fixed in one observation; H
+    much of H and how much of V. 0-empty 1-full."). H the thumb's length (a writer's name; the read has only the thumb, R1633), V the other's; each fixed in one observation; H
     always known, V known or not. The sweep is every way h and v can relate, from all of H to all of V.
 393. **Geometry is v and h; physics is V and H** (Tom). The relation has no scale, and v needs no V. Amounts, sizes,
     distances (now d) and steps are physics. The bridge between them is a unit relation times its breadth, v·V, which needs V.
