@@ -6,7 +6,7 @@
 
 ## Abstract
 
-A reader that stands somewhere, holds one length of its own and does not know the size of what it reads holds two
+A reader that stands somewhere, has only a thumb (a pivot and a picked point, their gap one length) and does not know the size of what it reads holds two
 different things: where a reading can be put, its *address*, and what is met there, its *payload*. We construct the
 addresses from that restriction and the uniform measure on the reader's turn. Any relation between two parties is a pair of unit relations h and v in [0, 1],
 and every relation turns over at one point, v = h, the corner. The reader's one length, turned uniformly, traces a
@@ -24,7 +24,7 @@ number-count dipole and single-photon interference) show where the address law l
 
 ## 1. Introduction
 
-A reader that stands somewhere has its own scale, a value it chooses to start from rather than a size it has measured,
+A reader that stands somewhere has its own scale, the thumb, set by the point it picks rather than a size it has measured,
 and it does not know the size of what it reads. This paper asks what geometry such a reader needs. Its thesis is that a
 situated observer does not possess a coordinate system for the world; it constructs an addressing scheme from the
 relations available at its standpoint, and uses those addresses to meet the world's magnitudes.
@@ -142,8 +142,8 @@ longer version, with the full account of the reader, further applications and cl
 
 **Unit relations.** A *unit relation* is a number from 0 to 1 relating a part to its whole, such as the fraction of a
 day gone. A relation between two parties requires two, one for each; draw one horizontally and one vertically and call
-them h and v. Breadths are written in uppercase. The reader holds one, H, the value it chooses to start from, its own
-length; it is not a measured size, and which value it chooses sets only the scale at which things are laid (§9). For the
+them h and v. Breadths are written in uppercase. The reader has only its thumb, a pivot and a picked point, and H is the thumb's
+length in a writer's notation; it is not a measured size, and its value sets only the scale at which things are laid (§9). For the
 reader, h and v are both shares of that one length. A *writer*, who holds the whole object, also holds a breadth V for
 the other party and writes v against it; the reader has no V. The other party's true size, an amount the reader does
 not have, is written V*.
@@ -233,7 +233,7 @@ v. On the whole projective line the exchange has a second fixed point, −1, off
 points are harmonic conjugates with respect to every pair the exchange swaps, home and the horizon among them (Coxeter
 1987): once the exchange is given, the corner is fixed by projective structure alone, with no measure. Home and the
 horizon do not fix it by themselves, since the maps x ↦ λx keep both and move 1; the exchange does, and swapping h with
-v asks only that both be shares of one length, the reader's H.
+v asks only that both be shares of one length, the thumb (written H).
 
 **Proposition 2.** (a) Let a reader hold x in two registers: x itself where x ≤ a, and 1/x where x > a. Both registers
 stay within [0, 1] if and only if a = 1. (b) Let f : (0, ∞) → [0, 1] be strictly increasing with f(1/x) = 1 − f(x).
@@ -282,7 +282,7 @@ relations are (h, v) = (cos ωt, sin ωt). The one factor left free is that leng
 
 *Proof.* (a) By (P1) the reader's only length is H, and by (P0) its v is a share of it; a reading v/h is a ratio of two
 shares of one length. A unit relation lies in [0, 1] however large V is, so no reading involves c. (b) The corner is
-one H from home measured in H. A reader with unit λH reading a world scaled by λ receives exactly the same readings, so
+one H from home measured in H. A reader whose thumb is λH long reading a world scaled by λ receives exactly the same readings, so
 nothing in the readings fixes H. (c) With one length the relation is a bar of length 1 in H, so h² + v² = 1 when length
 is Euclidean, and the Euclidean norm is, up to scale, the only norm preserved by every turn. (d) A turn keeps the bar's
 length; on the page all of h is the bar at length H and all of v the bar at length cH, so a turn carries one to the
@@ -406,7 +406,7 @@ only by the increasing maps that fix 1; it belongs to the exchange, not to order
 (b) and (c) hold for any finite set of readings; part (e) drops both the circle and the uniform turn.
 
 (a) *Nothing that arrives changes the Cauchy.* Suppose whatever arrives along each direction lies at some reach ℓ > 0,
-which may differ from direction to direction and is unknown to the reader. In the reader's unit its components are ℓ·h
+which may differ from direction to direction and is unknown to the reader. In thumbs its components are ℓ·h
 and ℓ·v, and the reading is (ℓ·v)/(ℓ·h) = v/h. The readings of Proposition 4 and their law are therefore the same
 whatever arrives, and are fixed before anything does. What does not cancel is the ratio of amounts,
 (v·V*)/(h·H) = (V*/H)·(v/h).
@@ -623,7 +623,7 @@ to say which it means.
 **What the two sweeps return.** A writer holds a line of true breadth 1 as 1. Measured by the writer through the
 central sweep it is an arc, a half turn about the centre, π/2; through the inscribed sweep, its projection over the turn,
 2/π. Both numbers have π in them and are the writer's; from one place the reader has its readings and their corner. Their product, not their
-difference (π/2 − 2/π ≈ 0.934), gives the 1 back, and what it gives back is the reader's own H measured in H, not the
+difference (π/2 − 2/π ≈ 0.934), gives the 1 back, and what it gives back is the reader's own thumb measured in H, not the
 true breadth of anything read. Out to 45° the same two readings are θ/sin θ = 1.1107 and sin θ/θ = 0.9003, with product
 1 again. Both rates are exact only on the circle; on the ellipse of a stretched drawing the inscribed angle theorem
 fails, and the radius no longer turns twice the address's angle.
@@ -697,7 +697,7 @@ Together the tests sort a fact four ways: readings of the addresses (the corner,
 of what arrives (a colour, a ratio of intensities), and writings of either (a range in metres, a flux in a unit). Neither
 test needs the paper's vocabulary to be run.
 
-**Ratios suffice.** Everything a reader does from where it stands is done in ratios to its own H: every reading is a
+**Ratios suffice.** Everything a reader does from where it stands is done in ratios to its own thumb: every reading is a
 ratio with no unit (Proposition 6(a)); the addresses, their law and the corner are given before anything arrives
 (Theorem 5); order and the median survive every change of payload; more standpoints bring back the figure up to its size
 (Proposition 7). A blueprint, the writer's statement in amounts, adds what no reading supplies: the size, parts made
@@ -764,7 +764,7 @@ reader knows only its thumb.
    on both sides of the corner: a rigid shift of log₂ 20 ≈ 4.32 levels, the pattern of readings untouched.
 6. *Constructing the truth.* Walk one H toward the range: its half-angle grows from 45° to 48.0°, the reading from s = 1
    to s′ = 10/9. Then d = H·s′/(s′ − s) = 10 miles and V* = 2·s·d = 20 miles. The walk is where an amount enters, the
-   reader's own H walked once as a baseline (Proposition 7); the 20 is constructed from two standpoints and observed
+   reader's own thumb walked once as a baseline (Proposition 7); the 20 is constructed from two standpoints and observed
    from neither.
 
 The same for every reader, and exact: the directions, the corner at the range's ends, the range's share of the Cauchy,
@@ -850,7 +850,7 @@ the corner (Greenberger and Yasin 1988; Englert 1996). What we claim is not the 
 structure, set by what a reader knows of two breadths, and in particular that the Cauchy distribution is a situated
 reader's addresses, not its payload.
 
-**What the geometry gives free.** Once the reader holds H, some structures follow with no further choice: a zoom, the
+**What the geometry gives free.** Once the reader has its thumb (written H), some structures follow with no further choice: a zoom, the
 value of H; a split between near and far, the corner; readings no change of the world's size can move; and, given a
 uniform sweep, addresses for any number of things with no table and no count. Others are free given one premise more:
 precision far off (the logarithmic lay, given (S)), and a level of detail, given a fixed count of addresses. This is a

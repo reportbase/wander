@@ -1443,7 +1443,7 @@ Set a circle beside a figure and call it the **address circle**, because it hold
 angles are addresses, and what they address here is a *level of detail*. The relation on it is the
 register's step against the figure's swing — the logarithm of the figure's largest reach over its
 smallest. At an angle ψ from home the reading is tan ψ, and that reading is the **rung span**, the
-swing counted in steps. In the paper's two components, H = cos ψ is the reader's unit and V = sin ψ
+swing counted in steps. In the paper's two components, H = cos ψ is the reader's side (its thumb, in a writer's name; R1633) and V = sin ψ
 is the figure. At home H is whole and V is empty: the step swallows the whole swing, every reach
 rounds to rung zero, and the figure is the reader's own unit laid all the way round — §11's census
 circle, what a reader says when there is nothing else it can say. At the horizon V is whole and H is

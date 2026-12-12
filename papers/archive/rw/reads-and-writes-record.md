@@ -10,8 +10,8 @@ reference; where its wording differs from this paper, this paper stands.
 
 ## Abstract
 
-Observation comes in two acts. A *read* is taken from a standpoint, turning there. It needs one length, H (a thumb held
-out at arm's length), and what reaches the standpoint along each direction; every reading is a ratio, a direction [h :
+Observation comes in two acts. A *read* is taken from a standpoint, turning there. It needs one thumb, a pivot and a picked point (a thumb held
+out at arm's length; H is a writer's name for its length, R1633), and what reaches the standpoint along each direction; every reading is a ratio, a direction [h :
 v], and no amount survives into it. A *write* holds the whole: both sides of every axis, the extents in amounts, the
 completed turn, the unit. Two tests tell them apart. Scale the world, every length multiplied by one factor: a reading
 is unchanged, a writing changes. Change what arrives, keeping the standpoint and the turn: the directions stay, the
@@ -54,7 +54,7 @@ Put read and write side by side and anyone who has programmed thinks first of a 
 the reason is the split the paper turns on ("Reads do not conflict", below).
 
 **What a read is.** A read is the set of all sweeps of the thumb in one moment, from one standpoint, *home*. A sweep is
-the one length the reader holds, H, turned from all of it lying along h to all of it standing along v; the read is every
+the reader's one thumb (written H), turned from all of it lying along h to all of it standing along v; the read is every
 such sweep at once, given whole, not performed one after another. H can be any value, since every reading is a ratio and
 H only sets the zoom; V, the other party's breadth, is not in it. A reading is one direction met in the sweep, [h : v],
 charted as v/h, h and v each a share of the thumb between 0 and 1; it needs no division by the reader, since the
@@ -90,7 +90,7 @@ paint recorded is the write. So the two distinctions this paper keeps are one. P
 Every physical thing writes on it, a stone's mass, a planet's path, a cell dividing; physics is that writing, and a life
 is a writer that copies its own marks forward. A read adds nothing to the paper. Its directions and their heat are the
 geometry laid over it, there whether the paper is blank or full, and the light that arrives along them is the paper's
-writing met there. A reader's body is written too, its thumb a mark like any other; but the thumb held out as H is not a
+writing met there. A reader's body is written too, its thumb a mark like any other; but the thumb held out, written H, is not a
 mark, it is the read's own length, which is why no read carries a scale.
 
 There are two geometries here, not one. *Physical geometry* has V: lengths and extents, the writer's cube with a number
@@ -218,7 +218,7 @@ writer (checked exactly; see Code and data).
 
 **The thumbs pointed.** The reader has no circle. It points its crossed thumbs at the mountain, and that pointing
 generates its own geometry: the corner where the thumbs cross, the fingers spread from it, near and far read as ratios
-of the thumb. What the reader holds is H, its thumb; never V, the mountain. A writer watching would say that a length
+of the thumb. What the reader has is its thumb (a writer writes its length H); never V, the mountain. A writer watching would say that a length
 held fixed and turned about one end traces a circle, and would call that circle V = H, the writer's way of saying that
 the two axes of its drawing are drawn at one length: the thumb equal to the mountain. We call it the *one-length
 circle*. It is the writer's, held whole, with a circumference and an area. The reader does not draw it, set it or choose
@@ -430,7 +430,7 @@ two amounts, and so it writes.
 Five pictures carry most of what the earlier sections say. Each shows what the reader has, what the writer adds, and where
 V enters.
 
-**The hand.** Hold up a hand, thumb out. The thumb is H: the one length the reader holds, its size chosen, setting only
+**The hand.** Hold up a hand, thumb out. The thumb is the reader's one length (a writer writes it H), its size set by the point picked, setting only
 the zoom. The fingers, spread from flat to upright, are the directions. The reader does nothing to lay them; wherever
 the hand is held, the geometry gives the same fingers spread the same way, evenly by turn, and read as v/h they follow
 the Cauchy, half below the corner. The light that falls along each finger is the payload, the world's writing met on the
@@ -551,7 +551,7 @@ mean of the other two (Hölder: ‖x‖₂² ≤ ‖x‖₁‖x‖∞, with equa
 
 ## 5. Which numbers belong to whom
 
-**One length, counted, makes the rationals.** From H alone, counting thumbs, taking twice a thumb or half a thumb and
+**One length, counted, makes the rationals.** From one thumb alone (written H), counting thumbs, taking twice a thumb or half a thumb and
 taking ratios of thumbs to thumbs give rational multiples of H and nothing else. Counting is not a pure read: it is done
 in parallax, where a step is counted, and in writing. A pure read holds directions and their order; its operations on
 them, the reciprocal, tangent addition and the order, take directions to directions, and keep a rational direction
@@ -734,7 +734,7 @@ needs to know how much world there is. A world made only where the view reaches,
 where a thing spans π/(8K) or more, gives the same read, and the reader's work is set by its K whatever the world's N.
 
 **H is a zoom.** The reader's fineness is finite, its resolution K ("K and N", below), which comes before H. H, the
-thumb it holds up, decides how K is split. Half of it lies inside H at every H; a small H makes the near ones fine and
+length of the thumb it holds up in a writer's name, decides how K is split. Half of it lies inside H at every H; a small H makes the near ones fine and
 puts more of the world past the held edge; a large H does the reverse. No H holds everything. The best H for a thing is
 the one that puts it at the corner, where the reader's relative grain is finest. That is why the corner follows the
 focus: what is looked at is drawn one thumb wide.
@@ -787,7 +787,7 @@ in none of the terms.
 
 **K and N.** Two letters sort the acts here. N is how many items there are; K is how many are held. To know N is to
 know the whole: its extent, V, and how much is in it. That is writing, and only a writer has it. A reader never knows V,
-so it never knows N; what it knows is K, its own resolution, fixed before H is chosen.
+so it never knows N; what it knows is K, its own resolution, fixed before a point is picked to set the thumb (H).
 
 K has a foot in each act. It is read continuously, as the turn is, a fineness with no last place: the reader's way of
 holding it. Laid out as K places at the heat's quantiles, K *addresses*, it is a count, the writer's way of saying how
@@ -903,11 +903,11 @@ off the look on a screen one thumb away, home at 1/√2, one thumb off at 1, and
 never lands on it. The point has no size and draws no shape: it is a vantage, the place the read is from, and the read is
 there with no world at all. Turning and scaling the world change none of it; the buildings are what paints it.
 
-**One thumb, two thumbs, three.** In the plane the reader holds one thumb at arm's length: H, square to the line of
+**One thumb, two thumbs, three.** In the plane the reader holds one thumb at arm's length (a writer writes its length H), square to the line of
 sight, and one reading, v against h. In space it holds two thumbs crossed at a right angle, both square to the line of
 sight: one reads up, v against h, the other across, v₂ against h. The pair (v/h, v₂/h) is a direction of the wedge; each
 thumb alone reads the one-dimensional Cauchy with its own corner, and the two together the two-dimensional Cauchy above.
-Two thumbs add no second length: both are the reader's own H, so no breadth for either party enters, and what a writer
+Two thumbs add no second length: both are the reader's own thumb, so no breadth for either party enters, and what a writer
 would write as V = V₂ = H is the two thumbs being the same size. The right angle between them is no amount either: it is
 the quarter turn that takes one thumb onto the other, unchanged when the world is scaled. So the dimension, counted from
 a standpoint, is the number of transverse facings, a thumb for each direction square to the look: one in the plane, two
@@ -952,9 +952,9 @@ wedge's cone is the part of it where no pair of thumbs reads below zero.
 **Setting H sets the near-field sphere, the writer's.** Every way H, V and V₂ can stand to one another, with all eight
 facings, is the sphere; set H, and a writer who names the others at it (V = V₂ = H) has fixed that sphere's size. So
 choosing the thumb is choosing the near field as a sphere: the ball of radius H about the standpoint, every facing joined,
-nearer than one thumb inside it and farther past it. That is the writer's account. The reader has the same choice as a
+nearer than one thumb inside it and farther past it. That is the writer's account. The reader has the same thumb, set by the point it picks, as a
 split on every direction it reads, nearer than one thumb or past it, one read at a time: no surface, no V, no facings
-joined. One choice of H; two accounts of what it set. One facing of it is the wedge with its cap at H: an octant of
+joined. One thumb (written H); two accounts of what it set. One facing of it is the wedge with its cap at H: an octant of
 the ball, three flat faces through the eye and the cap one thumb out. The far field is everything else, so near and far
 together are the writer's whole; inversion in the sphere at H carries the far field point for point onto the near field,
 infinity to the eye, which is why each holds half of every direction's heat. Its filling is the reader's heat, not an
@@ -1155,7 +1155,7 @@ stay unknown. Past it the mountain is more than the thumb, and the two sides mir
 d_c²/d read as reciprocals. Laid in order, the reads climb toward the horizon, [0 : 1], h falling to 0, and halvings
 never reach it. That is a limit, and a limit is a sequence completed, the writer's (§5). No read meets it: each read,
 wherever it is taken, has the whole sweep of the thumb, its corner and its horizon, and nothing in it says how near the
-end is. The walk arrives because the walk is a count of strides and ends; arrival is contact, a write in one's own H,
+end is. The walk arrives because the walk is a count of strides and ends; arrival is contact, a write in one's own thumbs,
 and what the reader then has is one more read, the mountain's foot straight down. So the τ̇ of the walk is the writer's
 too, from reads joined: a steady pace makes it −1, past Lee's −½, arriving at speed; easing so that it holds at −½ stops
 at the foot. Counting from the corner plants a flag there: the corner is a read and free, the flag at it a write. The
@@ -1270,7 +1270,7 @@ Hold up a thumb, one mile wide in the writer's units, and look at a mountain ran
 fingers spread evenly over the half turn, eighteen land on the range. Scale the world by a thousand and nothing in the
 view moves: still 45°, still eighteen fingers.
 
-**Mountain equals thumb.** With no V, the reader drawing the range at its own H reads it one thumb wide at half a thumb
+**Mountain equals thumb.** With no V, the reader drawing the range at its own thumb reads it one thumb wide at half a thumb
 away. This is the writer's circle, V = H: the thumb taken to equal the mountain. Every amount is then off by V*/H = 20,
 the range twenty thumbs wide and not one, the same on both sides of the corner.
 

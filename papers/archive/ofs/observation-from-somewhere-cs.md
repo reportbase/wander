@@ -28,7 +28,7 @@ shape. In the vocabulary of
 computing, order statistics are index statistics and sums are value statistics, and this is a theorem rather than a
 convention.
 
-Around that result the geometry gives, from one chosen value H and nothing else: a split of every reading into a near
+Around that result the geometry gives, from one thumb (a pivot and a picked point, its length written H) and nothing else: a split of every reading into a near
 register and a far register at one point, v = h, which needs no division to find; a layout that is proportional inside
 that point and, if no scale is preferred, logarithmic past it, the layout floating-point numbers already use; a fixed
 count of addresses, K, that covers a world of any size N with no table built for N; and H as a zoom, which decides
@@ -89,7 +89,7 @@ off its pane is: two panes on one line show only the nearer, and to learn the di
 panes slide across one another. Much of what follows is the mathematics of the fingers alone, and the main result is
 that the Cauchy distribution is entirely fingers.
 
-Your thumb is your own breadth, H: the one measure you hold up, chosen because it is to hand, and the only length you
+Your thumb is the gap from where you stand to a point you pick, its length written H (a writer's name, R1633): the one measure you hold up, set by the point picked, and the only length you
 have. The mountain you look at has a true breadth of its own, V*, which you may not know. Not knowing it, you set
 nothing, having no second length: the mountain arrives as directions on the circle your thumb traces, read in thumbs. A
 writer looking at your drawing would say you had drawn the mountain at your thumb, V = H.
@@ -112,7 +112,7 @@ offers instead, a baseline against which existing designs can be read.
 - **The corner.** Every relation between two parties turns over at one point, v = h, the only point the exchange of
   the two parties leaves fixed. Two registers, v/h below it and h/v above it, both stay within [0, 1] only if the
   switch is there. Sameness, order and the corner need no division (§3).
-- **One length.** The reader holds one length, H, and turns it; the orbit is a circle because the length is fixed, and
+- **One length.** The reader has only the thumb (written H) and turns it; the orbit is a circle because the length is fixed, and
   the uniform turn's readings are the half-Cauchy on one quadrant, its median at the corner (the standard Cauchy
   signed over two). No breadth is given to the other party: V belongs to a writer,
   and V = H is the writer's name for the one-length circle. Working back from the Cauchy, on one quadrant its median at the
@@ -145,8 +145,8 @@ Everything is built from the *unit relation*: a number from 0 to 1 relating a pa
 day gone or the share of a road behind. A relation needs two of them, one for each party. Draw one horizontally and one
 vertically and call them h and v. They have no units, and neither knows the other's whole.
 
-The wholes are the *breadths*, written in uppercase. The reader holds one, H, the value it chooses to start from, and
-no other; a writer, who holds both hemispheres, also holds a breadth for the other party, V, and writes v against it,
+The wholes are the *breadths*, written in uppercase. The reader has none: it has only the thumb, a pivot and a picked point, whose length a writer names H, and
+no other length; a writer, who holds both hemispheres, holds the thumb's length, H, and a breadth for the other party, V, and writes v against it,
 while the reader has no V; V* is the other party's true size, an amount the reader does not have. The amounts are h·H and v·V*, so
 
   (v·V*)/(h·H) = (v/h)·(V*/H).
@@ -302,7 +302,7 @@ We assume three things.
 **Proposition 3 (the one-length circle), in part.** Under (P0) and (P1):
 (a) the reader holds no breadth for the other party, so it has no c; a writer can write the reader's drawing with two
 axes as V = cH, and no unit relation and no single reading depends on c;
-(b) the corner lies at distance 1 from home, in H, whatever H was chosen, and a reader with unit λH in a world
+(b) the corner lies at distance 1 from home, in H, whatever H is, and a reader whose thumb is λH long in a world
 scaled by λ receives exactly the same readings;
 (e) on a page with two axes, V = cH, the attitudes are turns of one rigid bar only if c = 1: with c ≠ 1 nothing turns
 all of h into all of v, and there is no circle. So the one-length circle, written with two axes, is V = H.
@@ -330,11 +330,11 @@ if and only if c = 1.
 V = cH, a uniform direction θ′ has tan θ′ = c·(v/h), so P(v/h ≤ r) = (2/π)·arctan(cr): a half-Cauchy of scale 1/c,
 the law of (b) exactly when c = 1. ∎
 
-So the order is: hold H, turn it, obtain the circle, and with the uniform measure obtain the Cauchy. The Cauchy is not a
+So the order is: pick a point, so a thumb (of length H), turn it, obtain the circle, and with the uniform measure obtain the Cauchy. The Cauchy is not a
 law laid on a circle that already held a V; it is the measure of the addresses the one-length turn makes. Within this
 construction (two unit relations, a rigid bar's linear periodic turn) working back from the Cauchy (the half-Cauchy on one quadrant) arrives at
 a turn of one length, and on a page with two axes at c = 1 and nowhere else. "V = H is still a choice" is a writer's
-objection: only one who holds both axes sees c as a number to set, and the reader holds one. It is not a claim about
+objection: only one who holds both axes sees c as a number to set, and the reader has only the thumb. It is not a claim about
 the world either: where the true V* differs from H, every amount taken from the one-length circle is off by V*/H (§10).
 The addresses are exact; the amounts are not.
 
@@ -492,7 +492,7 @@ meet.
 
 **Not knowing the size makes the corner and the horizon.** Knowing an array's size, the writer has its end at an
 amount, V*; its ruler is the number line, on which the point where the two parties are equal is computed.
-Not knowing it, the reader must draw the other party at its own H, and v = h becomes its split of near from far and the
+Not knowing it, the reader must draw the other party at its own thumb, and v = h becomes its split of near from far and the
 median of its readings. With no size, the array's far end is no amount, only a direction, [0 : 1], where the chart v/h
 runs out: the horizon. Both are the reader's because the size is missing.
 
@@ -843,7 +843,7 @@ with H, and is largest when H = √(d(d + Δ)), the corner of the object's own t
 at arctan(x/H), are furthest apart, at arcsin((r − 1)/(r + 1)), when H is their geometric mean.
 
 **A fixed count, aimed by H.** Call the reader's whole count of addresses K: its fixed capacity, the same whatever it
-looks at. K comes before H; choosing H does not change K, it splits it. Lay the K addresses of the uniform turn of the
+looks at. K comes before H; the thumb's length H does not change K, it splits it. Lay the K addresses of the uniform turn of the
 reader's one length along distance. Their boundaries fall at
 
   d_k = H·tan(kπ/2K),  k = 1, …, K − 1,
@@ -870,7 +870,7 @@ in-place lay the far boundaries are the near ones reflected about H, so the K ad
 direction's K addresses and a distance's K together make a polar grid of K × K cells; every thing falls in exactly one,
 whatever N.
 
-**The corner follows the focus.** H is the reader's choice, and on the turn's addresses a cell's width relative to its
+**The corner follows the focus.** The thumb is set by the point the reader picks (H its length), and on the turn's addresses a cell's width relative to its
 distance is (π/2K)(s + 1/s), least at s = 1: the finest relative grain is at the corner, so the corner goes on what is
 looked at: the corner is the addresses' median, their finest relative grain and the reciprocal's fixed point, the
 roles a focus wants. It is also where the expected travel to the next look is least, on any ruler, whenever the
@@ -913,7 +913,7 @@ distance, with the corner as its seam.
 **Ratios suffice.** Everything a reader does from where it stands is done in ratios: every reading is a ratio with no
 unit in it (Proposition 8 below), the index and its law are given before any value arrives (§5), near and far are laid
 by count (§8), order statistics survive every change of value (§5), more standpoints bring back the figure up to its
-size, one step taken places everything in the reader's own H, and two readers that see one thing in common are aligned
+size, one step taken places everything in the reader's own thumbs, and two readers that see one thing in common are aligned
 by it (Proposition 7 below). A system that builds, places, compares, orders and checks from where it stands needs
 nothing more.
 
@@ -951,7 +951,7 @@ that scaling would not change cannot contain the world's size, however carefully
 property test: run the system on the world and on the world scaled by k, and see which outputs move.
 
 **What standpoints add.** From one standpoint a reader has the frame, every direction at no particular size. A second
-standpoint, the step between the two a baseline in the reader's own H, brings back the figure in H wherever the parallax
+standpoint, the step between the two a baseline in the reader's own thumbs, brings back the figure in H wherever the parallax
 stays above the reader's resolution; past that distance a point is only a ray. One amount carried in, the length of the
 step in an agreed unit, writes it all in that unit. Each step adds what the one before could not: the frame from one
 standpoint, the size in H from two, the unit from one amount more.
@@ -1054,7 +1054,7 @@ because its push is the hyperbolic angle.
 
 ## 12. What the geometry gives free
 
-Once the reader chooses H, its one length, some structures follow with no further choice:
+Once the reader picks a point, which sets the thumb (H its length), some structures follow with no further choice:
 - a zoom, the value of H (§9);
 - a split between near and far, the corner v = h (§3);
 - readings no change of the world's size can move (Theorem 6(a), §10);
