@@ -9,6 +9,139 @@ assistance (Claude).*
 *In two files since 8 December 2026 (SPN R1594): this one holds the opening, §0 to §5 and the references; §6 to §12 are
 in* Reads and Writes, Part 2 *(`papers/reads-and-writes-part-2.md`), numbered on.*
 
+## Abstract
+
+Both vantages are built from three pieces: two unit relations, h and v, and the 1 they fill. They fill it in four ways,
+the chord h + v = 1, the arc h² + v² = 1, the square max(h, v) = 1 and the exchange x · 1/x = 1, and how the parts stand
+decides which. One weight lies on the relation space h to v, and the chain rule carries it between the charts. The
+derivative (the heat) is rational in every chart but the angle's, and the integral is the same in all: the relation
+space integrated, on the chord ∫₀¹ dh/(h² + v²), is 1.5707963…, with no π, the vertical reached at h = 0 and nothing
+declared, and π/2 is that
+number's name in the angle's chart (R1633). The DHV takes the angle, the one chart that flattens the weight by making every point transcendental, and so pays π at every point.
+The SHV keeps every point rational and has the total as that number; π enters only where the total is named in the angle's chart (R1619, R1633). Each piece is classical; the assembly is not
+found stated, and it is what this paper offers ("The foundation"). What follows is the SHV's arrangement.
+
+A point seen from a standpoint can be written, in the dual hemispherical vantage's notation, ln(z/H) = ln(d/H) + iθ, with H the thumb held out
+at arm's length. Up is the direction; across is the distance, counted in thumbs. Against a unit outside the world the
+across part has one more term, ln(d/metre) = ln(d/H) + ln(H/metre). Scaling the world, every length multiplied by one
+factor (the observer's own thumb and stride with it), leaves the direction and the distance in thumbs where they were
+and moves only that last term, the thumb in metres, by the same amount for every point. Two properties sort
+what an observer has: whether it is continuous or discrete, and whether that scaling moves it. A **read** is continuous
+and unmoved by scaling: the direction, [h : v], from one standpoint, its slopes spread by one density. Two looks held
+together are still reading: the distance they give in thumbs is a continuous ratio of their slopes (parallax). A **write** is discrete and moved by scaling: a bounded thing with a size, registered in the world (most have a mass; that is not required, R1484) where other reads can meet it: a
+stone, a stride, a mark on a tree, a metre bar. What an observer calls it, "3 metres", is the observer's own bookkeeping and no write; nothing that leaves the world as it was is one. The
+write is the discrete, scale-variant companion of the read. The two mixed cases are tools of description: a count,
+discrete and unmoved by scaling, and the number line in a unit, continuous and moved by it. Read and write are acts,
+the verbs for the continuous and the discrete: there is no reader and no writer here. Every read is a *single hemispherical vantage*, one standpoint and one hemisphere; the drawn shape, informally the *blueprint*,
+is the *dual hemispherical vantage* (DHV), both hemispheres at once, which no standpoint holds and which exists only as drawn, so it is neither a read nor a write. It is classical geometry, the view
+from no standpoint, and it is in this paper only as a point of comparison: the paper is about reads and writes.
+
+The read's directions are laid by the uniform turn, whose law in the reading v/h is the Cauchy: its median at the corner
+v = h, its horizon never reached, no mean. It is best read as a *heat*, a continuous weight over the readings, hottest
+along the look and given before anything arrives. What arrives along a direction is the *payload*, the paint. *The heat
+is given; the paint is met.* A second test sorts them: change what arrives, and the directions and their heat stay
+while the paint changes. Because the read adds nothing and a change to the paint moves no direction, reads never race.
+
+**One stage, many plays.** The stage has one geometry, the same whatever is played: the relation space between h and v
+that the thumb sets up, its Cauchy weight, one face, no scale. That sameness is its point, for each play has a geometry
+of its own and is understood in its own terms: an array as K discrete slots, a black hole as its curved metric and its
+event horizon (the play's, never the stage's horizon), the pool table as a rectangle with cushions, pockets and
+contacts, a spin as its state. The SHV keeps stage and play apart, so they cannot be conflated and no play is reshaped
+to another's geometry. The DHV's one sphere, with its scale by definition, must carry every play, and where a play's
+geometry differs it makes that geometry the geometry: general relativity's curvature as space itself, a discrete array
+laid on a continuum ("One cycle, one stage, many plays"; R1636, R1634).
+
+**The cull: K, not N.** N is how many things there are; K is how many a read holds. The Cauchy fixes K, and N
+may be anything: the uniform turn holds every slope, out to the horizon, in one half-turn, so a read never travels
+to infinity, it turns to it, and what it holds is the same for ten things as for a world without end. A count holds
+all N alike, 1/N each, and grows with what it counts; a read holds K, finest at the corner and coarser away from it,
+whatever N. This is the stage's first work, before any physics is laid on it (§5, "K and N: the Cauchy is the cull";
+R1575). **Checked** (a bar of tools holding the same 23 at every N from 100 to 10¹⁵ and without end, `ring.html`).
+
+The geometry has no memory, and its laws need none. A law, tangent addition or the exchange behind Euler's identity,
+says what any two directions give together; it holds for every pair at once, and nothing in it happened. Memory is
+needed only for which steps were taken, never for what steps do. So two things stand apart: the geometry, complete
+with no memory and no unit; and writes, things with a size, where physics enters. A count kept of the steps taken is a
+description laid over those writes. The DHV's completed equations each have a read's form that is rational in
+the slope and needs no limit: for e^(iπ) = −1 it is w(s)·w(1/s) = −1 with w(s) = (1 + is)/(1 − is), a direction and its
+reciprocal, and at the corner i·i = −1 (§1, "The same relation, held two ways").
+
+None of the mathematics is new. What is offered is a division of it: which parts one standpoint has, which need two, and
+which need a unit, with the plane as the frame that holds the division in one line.
+
+## What kind of claim each is
+
+*(The v59 review's C, 11 December 2026: keep construction, reading and hypothesis apart; R1530, R1598, R1619.)* Every
+claim in this paper is one of six kinds, and the tags in the text are these. A passage that mixes them says which part is
+which. Nothing is stamped "classical" or "no new physics"; only what was checked, what is a reading, and what was searched
+for and not found are marked (R1530).
+
+- **Construction** [exact]: a definition, or what follows from definitions by proof or arithmetic checked to the last digit.
+  It cannot be wrong about the world, because it says nothing about the world; it can only be wrong as mathematics.
+- **Reproduction** [exact, data or simulation]: a result already known in the DHV's terms, got again by the SHV's arithmetic,
+  with the result and its source named (R1598). This is the thesis's work. It shows the reformulation reaches the result; it
+  is not evidence that the world prefers it.
+- **Checked** [data] or [simulation]: a prediction written before the run (in `plans/`), met or killed on measured data or in
+  code. A killed prediction stays killed (the runs file keeps it); a toy is never evidence about the world.
+- **Reading**: an interpretation laid on a construction (which role a quantity plays, what a picture stands for, which vantage
+  a tool belongs to). No number depends on it; another reading of the same construction gives the same numbers. Readings are
+  this paper's choices, offered for what they make simpler to build or check (R918).
+- **Hypothesis**: a claim about the world that could fail, with what would fail it stated. The central hypothesis (the
+  read–write cycle) is one; so is the bound a finite tick must meet.
+- **Searched**: an assembly of known pieces not found stated, as far as searched (the search named). Claimed as an assembly
+  only, never as a discovery (R1619), and new only under R1598's test.
+
+| Claim | Kind | Where shown |
+| --- | --- | --- |
+| Four ways two parts fill one whole (chord, arc, square, exchange); which applies is set by how the parts stand | Construction; the choice by how they stand a reading | "The foundation" |
+| One weight on the relation space, carried between charts by the chain rule; the heat rational in every chart but the angle's; its total π/2 in all | Construction | "The foundation"; RCP, SHX |
+| These pieces put together as the two vantages | Searched (the assembly not found stated) | "The foundation" |
+| The uniform turn read in the slope is the Cauchy: median at the corner, no mean | Construction (classical; OFS Proposition 3) | §1, §3 |
+| The sweep is a turn only with V = H drawn | Construction (OFS 3(e), 5(d)) | §1; R215 |
+| The distance between the point taken and the point picked is the thumb, picked by no read, not measured; H its name as a writer's length | Construction (a definition, R226, R1633) | "The central premise" |
+| That one distance starts the read, joins reads into a figure and is the DHV's V = H | Reading; its assembly Searched (R1631) | "The central premise" |
+| Heat given, paint met; a change of paint moves no direction | The test Construction; the names a Reading | Abstract, §4 |
+| The read holds K, not N (the cull), K's slots reaching the horizon | Construction (slot edges; KAL) | §5 |
+| The DHV is the mean, the SHV the median | Reading, on Constructions (the Cauchy's mean does not settle; a running mean is two numbers, a median needs more) and Checked (MMT runs 1–2) | "Start here" |
+| Every operation of a read closes without π or a transcendental | Construction, Checked in floats [simulation] | SHX, PSV, VSK |
+| A pull is a read of a payload whose faces cancel | Reading (R1632) | D2; "One cycle, one stage, many plays"; §7 |
+| When faces cancel (Funk–Hecke: exact, approximate, failure) | Construction | "Proposition (when faces cancel)"; `runs/qfc/cancel.py` |
+| Born's weight is the stage's heat at one slope of the half-angle sweep | Construction (an identity); calling it the stage a Reading (R1626) | "One cycle, one stage, many plays"; physics §8.1 |
+| A direction from two parts carries the turn's weight (LIGO, KiDS) | Checked [data] (FWD, ISO) | physics §9, §12.3 |
+| Gravity's numbers by the sum of faces (Newton, Mercury's perihelion, Einstein–Infeld–Hoffmann) | Reproduction [exact; Cassini, ephemerides, double pulsar] | "The foundation"; physics §6.4 |
+| The engines (pool, swarm, Boris step, Sedov–Taylor in levels) | Reproduction [simulation, data]; the Boris step as tangent addition Searched | physics §10 |
+| The read–write cycle is what happens in the world | Hypothesis; its handle the tick's bound, Checked (TCK: Mercury, the double pulsar) | "The central hypothesis" |
+| Where the SHV is preferred, at the size measured | Checked [simulation, data], each at its size (R1627); elsewhere ties | "Where the SHV is preferred" |
+
+A passage written before this key that carries no tag is to be read by this table; where it seems to claim more than its row
+allows, the row stands.
+
+**How this paper is kept.** It is a working paper, the source of truth that AI sessions iterate on, not a text for
+publication. So it is written as a specification. The definitions come first and are numbered (D1–D7); every later
+section is checked against them. **The mathematics and physics are classical throughout unless marked otherwise**, and
+"classical" is not repeated passage by passage (R1530); sources are named where they help. Two marks remain: **checked**
+(exact arithmetic or a measurement made here, listed under Code and data) and **reading** (ours: a way of dividing what is
+known, not a result). Where a result was searched for and **not found in print**, it says so, since those are the
+informative cases.
+
+**What is new, and what is not.** No new physics is claimed; the one new physical claim in the corpus, Ω_m = 1/π (D6), is
+a registered prediction whose derivation is not accepted. The mathematics is classical, with a handful of small results
+not found in print, each from one search at snippet depth and so unconfirmed: where a row of masses parts from its smear
+(K ≈ 4.807·N, ACT), which flat sources pair near with far (the law of ln ρ symmetric about ln c, PRX), the linear term
+ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS), and the orbit as a wrapped-Cauchy stage times the payload
+r/a (ORB). What is ours is the sorting: read, write and the DHV, what each form needs, and the demos and engines built on
+it; first among them the assembly of h, v and 1 that both vantages arrange ("The foundation", above; R1619). "Checked" means the calculation is right under its stated assumptions and the code reproduces
+it; whether those assumptions fit a physical system is a further claim, made case by case (*Reads and Writes in Physics* §4–§9, §11). Each idea has one home; other sections point to it. Open questions are in §12. The run-by-run record behind the accounts in §7
+and §9 is kept apart, word for word, in `papers/reads-and-writes-runs.md` (R1418): this paper holds the definitions,
+the accounts and the open questions, and a new run's record goes there, its account here. Withdrawn wording is taken
+out of the body; the record of what was withdrawn is in SPN. The propositions and
+proofs this paper draws on are in *Observation from Somewhere*, archived (`papers/archive/ofs/`); where its wording differs
+from this paper, this paper stands.
+
+**The paper is about the read.** The write is not its subject. A write is taken up only where a point about the read
+needs one, and it is then simplified as far as that point allows: a thing with a place and one amount, at one moment,
+with whatever else it has in the world left out. Each such passage names what it left out. **Reading.**
+
 ## The foundation: h, v and 1
 
 (R1617, R1618, R1619; Tom: "v + h = 1 is a profound simplification that shv offers."; "Seems like v and h an 1 show up
@@ -93,232 +226,53 @@ Classical does not mean well known. The package, the pieces put together on one 
 is obscure, and we have not found it stated. What this paper claims is the assembly, and the SHV's arrangement of it.
 **Reading.**
 
-**How this paper is kept.** It is a working paper, the source of truth that AI sessions iterate on, not a text for
-publication. So it is written as a specification. The definitions come first and are numbered (D1–D7); every later
-section is checked against them. **The mathematics and physics are classical throughout unless marked otherwise**, and
-"classical" is not repeated passage by passage (R1530); sources are named where they help. Two marks remain: **checked**
-(exact arithmetic or a measurement made here, listed under Code and data) and **reading** (ours: a way of dividing what is
-known, not a result). Where a result was searched for and **not found in print**, it says so, since those are the
-informative cases.
+## The central premise: one distance
 
-**What is new, and what is not.** No new physics is claimed; the one new physical claim in the corpus, Ω_m = 1/π (D6), is
-a registered prediction whose derivation is not accepted. The mathematics is classical, with a handful of small results
-not found in print, each from one search at snippet depth and so unconfirmed: where a row of masses parts from its smear
-(K ≈ 4.807·N, ACT), which flat sources pair near with far (the law of ln ρ symmetric about ln c, PRX), the linear term
-ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS), and the orbit as a wrapped-Cauchy stage times the payload
-r/a (ORB). What is ours is the sorting: read, write and the DHV, what each form needs, and the demos and engines built on
-it; first among them the assembly of h, v and 1 that both vantages arrange ("The foundation", above; R1619). "Checked" means the calculation is right under its stated assumptions and the code reproduces
-it; whether those assumptions fit a physical system is a further claim, made case by case (*Reads and Writes in Physics* §4–§9, §11). Each idea has one home; other sections point to it. Open questions are in §12. The run-by-run record behind the accounts in §7
-and §9 is kept apart, word for word, in `papers/reads-and-writes-runs.md` (R1418): this paper holds the definitions,
-the accounts and the open questions, and a new run's record goes there, its account here. Withdrawn wording is taken
-out of the body; the record of what was withdrawn is in SPN. The propositions and
-proofs this paper draws on are in *Observation from Somewhere*, archived (`papers/archive/ofs/`); where its wording differs
-from this paper, this paper stands.
+(R1631; Tom: "for the dhv to hold a shape, it must assume v = h.  and for the shv to do anything, it must assign his
+thumb to h.    you see the connection?", "just that the distance between them is H.", "it is the central premise of the
+papers.")
 
-**The thesis, met in gravity** (R1622). The thesis is reproduction: known results of the dual hemispherical vantage got
-again by the read's own math (R1598). In gravity it is met across the linear regime. Smallest things with a face, each
-reading its own hemisphere in its own slopes and summed until their faces cancel, give Newton's field, Gauss and Poisson
-with no inverse square put in (GEQ, SHF); carrying energy and momentum rather than mass alone, the same sum gives
-linearized general relativity, light bent twice the Newtonian angle, matching Cassini's γ − 1 = (2.1 ± 2.3) × 10⁻⁵ at
-0.9σ (TNS); and a moving mass bends light as the moving-lens formula has it (QFC). Every number is the classical one;
-none is new and none differs. The roads part in what each needs: no π in the field, the metric, the coupling or the bend,
-π entering only where a total over directions is declared; one hemisphere per face, never the sphere held whole; the
-bend closing algebraically. That is the SHV's case at the size measured (R1625), fewer declarations for the same numbers.
-The first nonlinear order followed (PRH): the sum, iterated with the field's own energy as paint, gives Mercury's
-perihelion, 42.98″ a century, β = 1 within 0.5σ of the ephemerides; the field's energy read as plain mass gives β = −1/4,
-excluded. Two moving bodies followed (TWB): with their momentum, their motion and the delay of arrival summed, the
-Einstein–Infeld–Hoffmann equations come out exactly and the double pulsar's periastron advance at 0.49σ from masses got
-without it; the sum taken at the moment instead of on arrival misses by 17.8σ. Both roads stop at the same places: the
-tensor and the second-order source are put in rather than derived from the faces, and radiation and strong fields are not
-reached. The account is in *Reads and Writes in Physics* §6.4.2
-and §13.4; the picture of reads all the way down, R1621, in "One cycle, one stage, many plays" below. **Checked** (exact; Cassini
-measured).
+Take any point; from it pick another. The distance between them is the thumb, written H. Nothing selects the two points, and nothing needs
+to: whichever they are, their distance is the thumb, and the picked point stands at the corner, h = v, the median of
+the read (§0, steps 2 and 10). Everything in these papers rests on this one distance, which does three jobs.
 
-**The DHV's flaws** (R1625; Tom: "Withdraw r1616.  Dhv has many flaws, let's not pretend that it does not", then "Add
-the DHV's flaws to Reads and Writes"). No number the DHV gives for a question the read also answers has come out wrong:
-the reproductions agree. Its flaws are in its default tools, what they cost and what they declare.
-- *Its middle misses.* The mean is its default middle. On the sphere the mean polar angle, slope 1.557, is 10% off the
-  even split at √3 (SHS); with heavy tails the mean never settles while the median stays at the corner (R1609, R1461); on
-  Gaia's parallaxes of two clusters the mean of the reciprocal never settles, and a per-star distance needs a prior that,
-  where the parallax is weak, sets the answer (PLX). [exact, data]
-- *It is less accurate in floats.* Turns by angles are 2 to 4 times less accurate than tangent addition, which is exact
-  on integer turns (SHX, SHS). [simulation]
-- *It calls transcendentals a read does not:* 13 a pool shot (PSV), 3 a flock's particle-step (VSK), four a drone's
-  attitude step, each agreeing to rounding with the SHV's arithmetic. [simulation]
-- *It pays π at every point.* The angle flattens the weight by making every point transcendental (R1619); a share needs
-  the whole declared (R1592, R1603); a boost adds a logarithm where slopes multiply rationally (HYP). [exact]
-- *It declares without naming.* Trigonometry rests on V = H (R1577, R1580); gravity's Green's function holds the whole
-  sphere from no standpoint, 4π built in, where each face reads its own hemisphere (SHF). [exact]
-- *It merges stage and play.* General relativity's geometry is the gravitational field; spin-½'s half angle is given as
-  the particle's, not the stage's layout (R1626). The numbers agree. [reading]
+The thumb is the reference the pair sets, not a separation measured in the world, and no read picks it: the read has the
+pivot and the picked point and nothing more (R1633); a read that picked H would be missing a V. H is the thumb's name as a
+length, the writer's, and it claims nothing about how far apart any two things are. What H is in amounts is V\*'s question, answered only by a
+bridge (R1613). Another pair sets another H, a zoom. What the premise asserts is the role: whatever the pair, its one
+distance is the unit every reading in the figure is made in.
 
-The structural items cost steps and declarations, not correctness; VSK's killed exponents failed on both routes and are
-not counted. The full account, with the seams, is *Reads and Writes in Physics* §13.4.
+- **It starts the read.** The thumb is the median: the near field in proportion, the far field in ratios, the cull
+  centred on it (R1580, R1629). Before it there is a pivot with every direction alike and nothing near or far (§0, step 1).
+- **Carried, it joins the reads.** A shape is a chain of pivots (§0, step 16). The pivots' sweeps set into one figure
+  only if each is read in the same unit: the first pair's distance carried from pivot to pivot (R1620's link carried).
+  This is the synthesis bridge: how many single-vantage reads become a figure.
+- **Declared for the whole, it is V = H.** The DHV holds a figure whole only by setting V = H (R1577). That is the
+  same distance declared for the other party and for every pivot at once. The SHV's thumb assigned to H and the DHV's
+  V = H are one declaration, made from its two ends.
 
-**Where the SHV is preferred** (R1627; Tom: "seems that the latest results already show that shv is preferred derivation path for some things,", then "Yes, record it"). Wherever directions are computed (pairs and
-tangent addition: fewer transcendental calls, better float accuracy, exact on integer turns; SHX, SHS, PSV, VSK, the
-engines), estimated from data (the median where the mean fails, the turn's weight on two-part directions; SHS, PLX, FWD),
-or given their even weight (the heat with no constant, π only at a declared total; RCP), the SHV is the preferred path;
-it is also the clearer, naming what it assumes. Everywhere else checked it ties, and nothing checked favours the DHV. It
-is not yet shown preferred in quantum mechanics or linear gravity (fewer declarations, not measured easier), and its
-method has not been used in nonlinear gravity: PRH and TWB used the whole-sphere Green's function. No number differs.
+How the carried thumb becomes V = H. A read with the thumb alone has the Cauchy at its corner only if the other party is drawn at
+the same length: with V drawn at cH, c ≠ 1, the sweep is no turn and "even" splits three ways, only one with its median
+at the corner (R215; *Observation from Somewhere*, Propositions 3(e) and 5(d), proved both ways from the known Cauchy).
+So each pivot's read, written by a writer, declares V = H for its own pair. Carrying the thumb to the next pivot keeps that declaration one
+length for every pair; held for all of them at once, it is the DHV's V = H. What this needs, and nothing more: one
+length carried unchanged (a rigid unit, R1620's link), and the turn at each pivot. What it does not give: V\*, which
+stays off by one factor (R1613).
 
-**The paper is about the read.** The write is not its subject. A write is taken up only where a point about the read
-needs one, and it is then simplified as far as that point allows: a thing with a place and one amount, at one moment,
-with whatever else it has in the world left out. Each such passage names what it left out. **Reading.**
+What it costs. The figure so held is exact in thumbs. In amounts it is off by one factor, V\*/H, the same everywhere,
+symmetric in levels and least at the median, corrected by one bridge (R1613). Another pair of points gives another H, a
+zoom, and changes no proportion; that is why the pair needs no rule. An irregular shape held whole is the DHV's
+(R1610): the shape is the record of its writes (R1607), and no read forms it; what lets the reads be set together is
+the one distance.
 
-**Ω is the sweep, not a number.** (R1524; refined by R1591: the sweep is the density map and Ω its total, horizontal to
-vertical, had only once the vertical is known, which the SHV does not know.) Ω names the sweep itself: the heat over every slope from the thumb picked,
-horizontal, to vertical, all given at once, a density map, not a path (R1584). It is not π/2 and not 45°. A read has a pivot and a picked point, nothing more (R1633): their gap is the thumb, no H
-picked and no V, so no reading is placed against V, and nothing in a read is counted against a whole. No π and no limit enters a continuous read. Integrated
-over the relation space the thumb sets up, on the chord ∫₀¹ dh/(h² + v²) with v = 1 − h, both ends reached, the sweep
-comes to 1.5707963…, with no π, the vertical reached at h = 0 and nothing declared (R1633); π/2 is that number's name in the angle's chart, the dual
-hemispherical vantage's, and no read writes it. So the read's own forms carry no
-constant: the slope s, the heat 1/(1 + s²) before any normalizing, composition s ⊕ a, and the corner as the fixed point
-of s ↦ 1/s. Wherever this paper still writes Ω or 1/Ω as a number (the Cauchy's coefficient 1/Ω, the corner's Ω/2 each
-side, the turn's 4Ω and the sphere's 8Ω, a share tending to 1/Ω), that number is the DHV's total, π/2 or its
-reciprocal, a normalization made from outside the read, and should be read as π/2 marked the DHV's. The earlier wording
-here (Ω = π/2 as one letter for the total, R910; Ω and 1/Ω as limits a read and a write encounter, R913; Ω where it
-helps and π where not, R916) is withdrawn. π is written where the DHV's own number is meant (facings joined, the turn
-completed) and where a classical statement is quoted by name.
+Where it comes from. Each piece is stated before: a unit chosen at each point and carried along a path (Weyl 1918), a
+rigid unit carried as the condition of figures (Helmholtz), the unit as a convention (Poincaré, Reichenbach), views
+joined up to one carried scale that drifts (monocular mapping), the observer's own height as the unit (Sedgwick
+1973). The assembly, one distance that starts the read at the Cauchy's corner, joins the reads and is what V = H
+names, was not found (*Reads and Writes in Physics* §13.4, the fifth search); it is claimed as the assembly, as far as
+searched (R1619).
 
-**The read is the heat map.** (R1540; Tom: "It's the read. The shv is this heat density map. Its not one value on the
-sweep, as arctan conflates.") The sweep is a density statement, and the density is the read's own. A read, the single
-hemispherical vantage, is the heat map itself: the heat at every reading of the sweep at once, 1/(1 + s²) per unit of
-slope and hv per unit of ratio (§5, "The same heat, counted per ratio"), from the picked thumb forward. It is not one
-value on the sweep. Arctan conflates the two: it takes the map and hands back one number, the heat accumulated from
-home to a single reading, as though the read were that point on a completed dial (§1, R1459). As the read holds it the
-map is unnormalized: relative from reading to reading, with no total, no π and no V. Normalizing it to a total of 1
-takes the sum π/2, the DHV's (R1524). The map has no length and no slots, so it is not an array, and it is a heat, not
-a shape (R728).
-
-**A read is synchronous.** (R1541; Tom: "Think about in computer science terms the density map is syncronous, the
-paint arrives to the stage according to the heat map all at once.") In computer-science terms the read is a frame: the
-heat map is its fixed layout, and the paint lands in every slot of it at once, at one moment and one standpoint,
-densest where the heat is, as a graphics pass writes every pixel of a frame in the same step. Arctan's model is the
-opposite, one address computed and then gone to, one slot at a time. Nothing within a read comes first; order exists
-only between reads, joined by writes, which is why reads never race (§1, "Reads do not conflict"). The layout is the
-same every frame and only the paint changes: the heat given, the paint met. "At once" is the read's; the map summed to
-a total is the DHV's. What lands together was written at different times, light from far things having left earlier:
-the read is synchronous in its arrival, not in the world's events (R1143). In digital-logic terms a read is
-combinational, not sequential: what it holds depends only on what arrives now, with no stored state and no clock
-(R649, R652); its fineness is K whatever N, so one frame costs the same however large the world (§5, "K and N: the Cauchy is the cull").
-State, order and time begin where a write latches the frame (R1316) or a count is kept of several (R1542). The frame,
-the bus and the latch describe how a standpoint works, as an operation; they claim nothing about what the world
-computes (R1454).
-
-**The sweep is not walked.** (R1546; Tom: "Sometimes we suggest the sweep is a journey, that we walk the sweep. We do
-not, it's a heat map.") Nothing travels the sweep: there is no trace moving from home toward the horizon, no step after
-step, no arc covered. The sweep is the heat map, given at every reading at once (R1540, R1541). Where this paper used to
-say the trace walks the arc and the pivot points at it (R1110, R1112), the walk was the DHV's drawing of the heat: the
-arc the picked point would trace if the turn were made in time. For the read the same mathematics is the heat per unit
-of slope, h²·ds = ds/(1 + s²), with nothing done. Real walks (strides counted to a foot, a step between pivots) are
-writes, and stay walks.
-
-**Whole maps meeting whole maps.** (R1585; Tom: "From my perspective, this single insight changes how I look at the
-universe. In see it now as density maps interacting, over the entire sweep, not as equation but the complete sweeps
-interacting."; "I literally used to think the sweet was a walk.") A reading, not a result. If the sweep is a density
-map and not a path (R1584), the unit of a read is a whole map, every slope at once, and what meets in the world is
-whole maps, not points moved one at a time: a read's map meets paint left by writes (the read–write cycle), and
-a pull read at a place, laid on a plane, has the stage's form (R1240, R1632). The mathematics already works map to map.
-A change of standpoint carries the whole Cauchy into another whole Cauchy, its centre and width m + iγ (§2, "The
-standpoint and its closure"); composing by tangent addition, s ⊕ a, carries a map to a map; and two quantities each
-spread by a Cauchy add to one spread by a Cauchy whose widths add, γ₁ + γ₂ (the Cauchy is stable): two whole maps make
-one whole map, told by two numbers, with no equation solved point by point. An equation is the DHV's statement of the
-same meeting once V = H is declared (R1577, R1579), not replaced by it. This is a way to think about the universe, not
-new physics (R1184). Where it meets measurement: a spectral line's shape is a Lorentzian, a Cauchy, and a line
-broadened by two Lorentzian causes (its natural width and collisions) should combine as whole maps, the widths adding,
-while a Gaussian cause (the Doppler spread) does not and gives a Voigt profile. That is proposed as a test, planned
-with its predictions before any data is opened; it has not been run.
-
-**Picking a point picks a sweep.** (R1590; Tom: "Should we call the trace the sweep. Seems like we are not so much
-picking a point as pickimg our sweep, centerrd at the selected point."; then "Yes. A sweep is a sweep of densities.
-Observation fills that sweep off densities with light, but it could anything as proved by the array examples.") The
-trace is the sweep. What a read picks is not one point on a sweep but the sweep itself, the whole density map,
-centred on the pick: the pick sets the Cauchy's centre and the thumb its width (m + iγ, §2). "Take any point; from it
-pick another" stands (R1156); what the pick gives is a sweep. The picked point is the sweep's centre, never itself
-called the sweep, since a read is never one point on its map (R1540). And a sweep is a sweep of densities, with
-nothing yet in them: observation fills them with light, but anything can fill them, as the arrays show (the toolbar's
-array of buttons laid on the Cauchy's turn, R1574; the payload-free pages, where the same heat holds any payload).
-The densities are the stage; what fills them is the play (R1560). The older wording, the trace and the pivot, is
-the sweep and the pivot from here on; where a quoted ruling says "trace", it means the sweep.
-
-**Ω is the sweep's total.** (R1591, refined by R1633; Tom: "Omega and 1/Omega emerges from the integration and derivative of that sweep.   The sun of relation space between vertical and horizontal.   But the shv does not know the vertical."; then "Yes, record it".) The
-sweep is the density map; Ω and 1/Ω come out of it by integration and derivative. Summed from home (s = 0, all
-horizontal) to the horizon (s → ∞, all vertical), the heat 1/(1 + s²) totals Ω, π/2 as a number: the whole relation
-space between horizontal and vertical. Scaled by that total, the law's slope at home is 1/Ω: (d/ds)(arctan s / Ω) at
-s = 0 is 1/Ω, the height of the law there. Each needs the other, the scaling the total and the total the far end. In the
-slope the far end is s → ∞, which the SHV does not know as a place (it has no V, R1578). On the chord it is h = 0, an
-ordinary end of [0, 1]: the vertical reached, nothing declared, and the relation space integrated there is 1.5707963…
-with no π (R1633). So the read has the total as that integral, and the heat map, unnormalized (R1540), and its thumb;
-what it never has is the total as π/2, the name the angle's chart gives it, which the DHV has by declaring V = H (R1577),
-or a completed shape held whole (R1580). This is R1113's split (the pivot the derivative,
-the sweep's heat summed the integral) with its condition named. Where this paper earlier said "the sweep is Ω"
-(R1524, R1590) it means: the sweep is the density map, Ω its total, had by integrating the relation space to its
-ends (on the chord, h = 0 to 1; R1633); R913's "never call Ω a total" means a total as π/2, the angle's name, which the
-read does not have.
-
-**The identities hold whatever the total.** (R1592; Tom: "Think about it,  the sum of V to H relation space is  a total, shv does do consider totals, yet it uses the identities to cancel out the facing from the true discrete value of the thumb."; then, of the wording that keeps R1322, "Yes, record the
-first one".) The sum of the H-to-V relation space is a total, and a read holds no total. It needs none: the identities
-hold whatever the total is. Facing V reads s and facing away reads 1/s, and s × 1/s = 1 for every s; Ω × 1/Ω = 1 for
-any finite Ω, and the heat alone, falling off as 1/s², makes its sum finite, without its value or the vertical. In both
-the facing cancels and what is left is 1, the thumb with no facing, the true discrete value, the write (R1322, R1323).
-So a read has the thumb exactly without the total; the scaled law totals 1 for the same reason, (1/Ω)·Ω = 1 whatever Ω
-is. The total is the DHV's number (R1591); the cancellation is any single vantage's. Nothing performs it (R1322).
-
-**Calculus inverts operations, the identities invert numbers.** (R1593; Tom: "Isn't that what calculus is, the inverse of integration and derivatives"; then "Yes, record it".) Both are
-inverses that hold whatever passes through them: x × 1/x = 1 for every x, and the derivative of ∫₀ˢ f is f(s) for every
-f; so in both the result is had without holding what cancels, which is R1592's root. They are not the same inverse.
-Ω × 1/Ω = 1 is two numbers reciprocal; the fundamental theorem is two operations inverse, and 1/Ω is not the derivative
-of Ω but of the scaled total at home. The product of the total and the height at home is 1 because the heat at home is
-1 (1/(1 + s²) at s = 0, the thumb's share squared with h = 1): any density of height 1 at home, scaled, gives the same
-1, so that 1 is the thumb's, not the fundamental theorem's. Calculus enters where R1113 put it: Ω the integral, 1/Ω the
-derivative, the turn joining them the fundamental theorem (essay 31). The theorem also says why the single vantage
-lacks the total: it moves a total to its two ends, Ω = arctan at the vertical minus arctan at home, so the total is
-had only by evaluating at the far end, the vertical, which the SHV does not know (R1591). What the read has is the
-rate, 1/(1 + s²), exactly in fractions at every reading, and the heat between two finite readings (the heat above s is
-the heat below 1/s), with no π.
-
-**Two rotations: a shift of angle, and a turn that leaves the map.** (R1595; Tom: "Seems to me dhv and shv have different definitions of rotation.  In shv, rotation is shifting off the density map."; then, to Claude's reading,
-"Your explanation is correct, record it and add it to the papers".) A turn is not the same motion for the two vantages. **For the DHV a rotation is a shift of angle**: θ ↦ θ + a slides
-the even measure along itself, and it needs the angle, so V = H declared (R1577). **For the SHV, with no angle, a turn
-is tangent addition** on slopes, s ↦ (s + a)/(1 − s·a), and it leaves the even turn's density map where it is: the
-Cauchy centred at home with width one thumb (parameter m + iγ = i) is carried to (i + a)/(1 − i·a) = i, exactly, for
-every a. That is the rotation-invariance the series rests on, and the undetectable turn of R243: from inside, a turn
-does not show on the stage; what it moves is the paint across the map. A pick's sweep away from home, centre m and
-width γ, is carried as the point m + iγ by the same map (McCullagh 1992), centre and width together: a = 1 takes 1 + i
-to (2 + i)/(−i) = −1 + 2i, the sweep centred at 1 with width 1 to one centred at −1 with width 2. **A shift of the SHV's
-map, s ↦ s + c, is another motion**: it keeps the width and moves only the centre, and on a line one thumb off it is the
-pivot moved along the line, not turned: a new pivot, parallax, which the series calls the write (R1328, R1413). Both
-motions keep a Cauchy a Cauchy (the family is closed under the real Möbius maps and under shifts); they are different
-maps and agree only near home for a small turn. Checked exactly (the two images above) and by simulation, two million
-draws: a turn of 0.7 left the centred map at median 0.0001, width 0.999; a = 1 took the sweep at 1 + i to median
-−0.9992, width 2.0001.
-
-**A point is the geometric index.** (R1596; Tom: "If I was to examine my own ideas,  prior to our recent insights, I used to think in terms of points or by extension indexes. That's why my base line is always arrays.  Points than seem comfortable, same basic idea."; then, to Claude's reading, "Yes, points seem the geometric version of an index.") Where the framing came
-from: an array is points with an index on each, and a point is the geometric form of an index. Thinking in points
-made the sweep a walk from home to the horizon, one index after the next (withdrawn, R1584), the pick one point on it
-(withdrawn, R1590), and a meeting of two things a matching point by point (replaced by whole maps meeting, R1585). What
-replaces it keeps the array and moves it. The density map is the stage, given whole; the array is the play laid on it
-(R1574); a read is one frame of slots, the heat map its layout, paint landing in every slot at once (R1541); and a
-finite array covers the whole sweep to the horizon because the density places its slots, K and not N (R1575). The
-index survives as an address, a slot in the layout; what goes is taking the address, or the point, for the read. The
-map is the read, and the slots are where a count meets it. This is why the series keeps coming back to arrays, and why
-the array examples could show the fill to be anything (R1590): the array was never the stage. Nothing is indexed by
-the read (R1458).
-
-**Gradients: the read has the rate, not the potential.** (R1597; Tom: "The first thing that comes to mind under this new framing is gradients."; then, to Claude's
-reading, "Yes, record it".) The first thing the framing makes simpler is the gradient. A gradient is a rate, and a read
-has rates exactly: on the stage the heat per unit of slope is 1/(1 + s²) at every slope, and its gradient,
-−2s/(1 + s²)², is had the same way, at once over the whole map (R1541). A potential is a total from the far end of distance, fixed
-only up to a constant, and that far end, unlike the vertical on the chord, is no end of a finite span (R1593, R1633); physics measures gradients (a force, a field)
-and carries potentials as bookkeeping with a constant left free. A gradient belongs to a chart (R1539): per unit of
-slope the stage's is zero at home and steepest at s = 1/√3, where it is −9/(8√3) ≈ −0.6495; per unit of ln s the heat
-is ½ sech(ln s), whose gradient is zero at the corner. Name the chart with the gradient. The stage's gradient is the
-same for every read; what tells one read from another is the paint's gradient, and paint spread evenly has none.
-Following a gradient moves the pivot, which is parallax (R1595), a write; so finding a thing by its gradient is
-read–write, a read, a step, a read. Within one read the gradient is a part of the whole map, not a sequence of
-places (R1541, R1584).
+## The two vantages’ declarations
 
 **When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: H alone,
 the slope, the heat, composition and the corner, no π, no limit, no total. Once V becomes known the circle closes on a
@@ -376,52 +330,6 @@ built into the figure, where the SHV builds it from reads. The scale so had is d
 true breadth by V\*/H, corrected only by a bridge (R1613); the SHV's, earned from reads, is in thumbs, and an amount
 still needs a unit carried in.
 
-## The central premise: one distance
-
-(R1631; Tom: "for the dhv to hold a shape, it must assume v = h.  and for the shv to do anything, it must assign his
-thumb to h.    you see the connection?", "just that the distance between them is H.", "it is the central premise of the
-papers.")
-
-Take any point; from it pick another. The distance between them is the thumb, written H. Nothing selects the two points, and nothing needs
-to: whichever they are, their distance is the thumb, and the picked point stands at the corner, h = v, the median of
-the read (§0, steps 2 and 10). Everything in these papers rests on this one distance, which does three jobs.
-
-The thumb is the reference the pair sets, not a separation measured in the world, and no read picks it: the read has the
-pivot and the picked point and nothing more (R1633); a read that picked H would be missing a V. H is the thumb's name as a
-length, the writer's, and it claims nothing about how far apart any two things are. What H is in amounts is V\*'s question, answered only by a
-bridge (R1613). Another pair sets another H, a zoom. What the premise asserts is the role: whatever the pair, its one
-distance is the unit every reading in the figure is made in.
-
-- **It starts the read.** The thumb is the median: the near field in proportion, the far field in ratios, the cull
-  centred on it (R1580, R1629). Before it there is a pivot with every direction alike and nothing near or far (§0, step 1).
-- **Carried, it joins the reads.** A shape is a chain of pivots (§0, step 16). The pivots' sweeps set into one figure
-  only if each is read in the same unit: the first pair's distance carried from pivot to pivot (R1620's link carried).
-  This is the synthesis bridge: how many single-vantage reads become a figure.
-- **Declared for the whole, it is V = H.** The DHV holds a figure whole only by setting V = H (R1577). That is the
-  same distance declared for the other party and for every pivot at once. The SHV's thumb assigned to H and the DHV's
-  V = H are one declaration, made from its two ends.
-
-How the carried thumb becomes V = H. A read with the thumb alone has the Cauchy at its corner only if the other party is drawn at
-the same length: with V drawn at cH, c ≠ 1, the sweep is no turn and "even" splits three ways, only one with its median
-at the corner (R215; *Observation from Somewhere*, Propositions 3(e) and 5(d), proved both ways from the known Cauchy).
-So each pivot's read, written by a writer, declares V = H for its own pair. Carrying the thumb to the next pivot keeps that declaration one
-length for every pair; held for all of them at once, it is the DHV's V = H. What this needs, and nothing more: one
-length carried unchanged (a rigid unit, R1620's link), and the turn at each pivot. What it does not give: V\*, which
-stays off by one factor (R1613).
-
-What it costs. The figure so held is exact in thumbs. In amounts it is off by one factor, V\*/H, the same everywhere,
-symmetric in levels and least at the median, corrected by one bridge (R1613). Another pair of points gives another H, a
-zoom, and changes no proportion; that is why the pair needs no rule. An irregular shape held whole is the DHV's
-(R1610): the shape is the record of its writes (R1607), and no read forms it; what lets the reads be set together is
-the one distance.
-
-Where it comes from. Each piece is stated before: a unit chosen at each point and carried along a path (Weyl 1918), a
-rigid unit carried as the condition of figures (Helmholtz), the unit as a convention (Poincaré, Reichenbach), views
-joined up to one carried scale that drifts (monocular mapping), the observer's own height as the unit (Sedgwick
-1973). The assembly, one distance that starts the read at the Cauchy's corner, joins the reads and is what V = H
-names, was not found (*Reads and Writes in Physics* §13.4, the fifth search); it is claimed as the assembly, as far as
-searched (R1619).
-
 ## Start here: the mean and the median
 
 **The way in** (R1440; Tom, of R1438–R1439: "This is an important clarifying insight. One that others will use as the on
@@ -451,324 +359,6 @@ accumulate into a record, and the next read meets them as paint. Worked out in �
 the past" and "DHV is the mean; SHV is the median"; told as an essay in essay 37; tested in `plans/mmt-plan.md` (MMT runs 1–2).
 The lighthouse is a picture of the two statistics, not evidence for the hypothesis; the principles are the two vantages'
 characteristic ones, not formulas every system computes.
-
-## The central hypothesis: the read–write cycle
-
-**Stated** (R1320; Tom: "This is read write cycle is very elegant, so much so that it might be engine of reality. Just a
-hypothesis."; then "record it, add to the papers as the central hypothesis and include the historical context and
-similar theories and how they are similar and different."). *What happens in the world is reads and writes in turn.* A read focuses on one pick and takes in what is there. A write is what the read leaves: a change of state, with a size, that any later read can meet. The next read focuses on whatever writes have accumulated. Where the faces of what arrives cancel, the read is of a payload summed over every direction, as a pull (R1632; R1435 called it a *take*, a word retired). Continuous laws, where they hold, are this cycle at its limit (R807, R1239).
-**Discrete things read; continuous reads write.** (R1587; Tom: "Humans are discreet are the result of many writes, yet
-we read continuously."; "I'm just noticing that the two things interlock somehow."; then, of this statement, "Record the
-first one in the papers".) A thing is its writes, discrete, with a size; what it does is read, and the read's map is
-continuous, one whole map with no scale, while the act of reading is discrete, one thumb each (R1620). What the read leaves is a write, discrete again, which becomes part of a thing
-or its record and is met as paint by the next read. The discrete and the continuous change places at every step of the
-read–write cycle.
-
-**The universe paints; each thumb is a cycle.** (R1620; Tom: "If the read is continuous, when does it have time to write"; then "The paint is continuous, the read itself is discrete.    each thumb is a different act."; " the universe paints continuously, each new  thumb creates a new read write cycle."; and, of
-parallax from two points a fixed link apart, "The point is, this is just humans adaption, the universe paints and could care less".) The paint is continuous: the universe paints without pause and
-carries no thumb, no cycle, no pivot and no facing. The read is discrete: each thumb declared is one act, the paint then
-present laid on the sweep at once, with nothing inside the act to change and so no duration. Each new thumb creates a
-new read–write cycle; the writes of that cycle are in its thumb's units (a distance in thumbs, R1038), and time is
-counted in cycles, between the acts, where the writes are. So the read never has to find time to write: both belong to
-one cycle, which runs until the next thumb. A cycle may hold several pivots under one thumb: a link held between two
-pivots gives parallax with no write in the cycle (two points read at once, the link a size set beforehand and carried,
-R230), and a step taken between them is the write (§7.1 of the physics paper); a turn about one pivot moves the paint,
-not the pivot, and gives none (R1595). How a reader holds its pivots, a link carried or a step taken, is its adaptation,
-not the geometry's and not the universe's: the stage is laid by any two points taken, whoever takes them (R1560).
-
-*One cycle, one stage, many plays* (R1484; review 7; since R1632 one cycle). The read is the stage to various plays (R1632; Tom: "why call it take, its just a read of a payload", then "yes.   read is the stage to various plays,"). What R1484 set apart as a take, failing every test that defines a read (D2: no face, both hemispheres, a sum, moved by scaling), fails them in its payload, not in its read: a pull is its parts' faced reads with their payloads summed, and the faces cancel in the sum (R1621, R1624). So the hypothesis is one **read–write cycle**, played two ways, kept apart where the plays differ:
-- dynamics with no single face: each thing reads at its place, its payload the sum of what arrives, and writes its own change;
-- faced observation: a read focuses on a pick, a write records it.
-
-What joins them is the stage and the pool, nothing more. Both lay what is even over directions from a point (§7,
-"Cauchy, then the inverse square, then gravity"). Both act on the one pool of writes: what a pull's read writes is what a look meets, and a look's writes are among what a pull's payload sums. The evidence below is sorted by which play it bears on.
-
-*The stage's geometry and the plays'* (R1636; Tom: "the stage has a geometry,  the play has a geometry.  the shv keeps
-them separate so they can't be conflated.   but it's more than that, different plays have different geometry, black
-holes or arrays for example.", then "the point of that shage is the same regardless.  each play can then be understood
-in it's own terms."). The stage has one geometry, the same whatever is played: the relation space between h and v that
-the thumb sets up, its Cauchy weight, one face, no scale, the corner at the median (R1560, R1633). That sameness is its
-point. Each play has a geometry of its own and is understood in its own terms: an array as K discrete slots at even
-steps of the turn, a count with order and neighbours (R1575, R1629); a black hole as its curved metric, its event
-horizon at a radius and its bent light paths (the event horizon the play's, never the stage's horizon, the vertical
-slope); the pool table as a rectangle with cushions, pockets and contacts; a spin as its state, met as ρ (R1557,
-R1626). The SHV keeps stage and play apart so they cannot be conflated, and no play is reshaped to fit another's
-geometry. The DHV's one sphere, with its scale by definition (R1635), must carry every play, and where a play's
-geometry differs it makes that geometry the geometry: general relativity's curvature as space itself (R1626), a
-discrete array laid on a continuum to be placed at all. That is R1634's merge, once per play. A reading.
-
-*Where a pull's lack of face comes from* (R1621; Tom: "Each discrete thing concists of discrete things.  That's were the no facing comes from..   but let's say when you get down to the    smallest discrete thing, it has a facing and is an shv and uses cautchy to focus the take."). Each discrete thing consists of discrete things. A
-composite's pull is its parts' faced reads, their payloads summed, and summed over every orientation the faces cancel: Lambert's cosine
-over every orientation is π in every direction (RAD), so what is left has no face, holds both hemispheres and carries an
-amount. The sum is the composite's payload; every read in it stays faced (R1632). The smallest discrete thing has an orientation and a face and is an SHV: its read is laid on the stage through that face. The one smallest oriented thing physics knows exactly, spin-½, has
-(1 + n·u)/2 = 1/(1 + t²) at half-slope t from its orientation n: Born's probability that a spin prepared along n is found
-along u when measured along u, a weight of that measurement, not a response of the spin to whatever arrives from u
-(whether a pull goes through it was FRS's question, and measurement answers no: a spin's weight does not change with
-its orientation toward the Sun, the Earth or the galactic centre, to 10⁻²¹ of what that would give). Its orientations summed are the faceless unpolarized state (SML). For
-composites the two plays stay apart as above; at every scale it is a read (R1632).
-
-*Orientation is the direction faced* (R1623, R1624; Tom: "This treats totally makes facings click for me.  Facings are just the direction something is  faced, you can't face all directions at one.  A child knows that.  Thats why gravity is thought this be weird, it does not have a facing, but it actually does, it's just that the facings cancel each other out"; then "Shv is all about the face, dhv regards it as secondary"; the word settled by R1624, "Orientation, go ahead with all
-of it"). Orientation is the direction something faces, and nothing faces every direction at once. A facing stays what it
-has been since R1106, the quarter turn of relations an orientation organizes, s and 1/s about its corner; the hemisphere
-about an orientation is two facings, and a read faces one at a time. A pull is not without orientations: its parts'
-orientations cancel. How they cancel is
-exact: spin-½ faces cancel in any balanced set, a pair included; a sharper face, its weight to the power 2j, only on a
-spherical 2j-design, the tetrahedron for the square, the icosahedron for the fourth power, none of the regular solids for
-the sixth (QFC); a face cut off at its hemisphere never quite cancels in a finite set (RAD). Faceless is a sum that comes
-out even, not the absence of a face. The SHV takes the face as primary: a read is one standpoint with one orientation,
-the hemisphere about it in slopes, and the rest is built from it. The DHV takes it as secondary: it holds the sphere
-whole, and an orientation is a choice of coordinates on it, summed away before anything is said, which is why its totals
-carry π. So a pull
-is natural to the DHV, which starts from the cancelled state, and the SHV must earn it, going from the faces to their
-cancellation (SHF); both reach the same numbers (R1622), and only the SHV can say where the facelessness comes from or
-notice if the cancellation were not complete. **Reading.**
-
-*The aggregation law* (R1624). What is summed, and when the sum has no face, stated once. At a point p, each smallest
-thing i, of orientation nᵢ, reads along each direction u of the hemisphere about nᵢ the paint met along the ray,
-P(u) = ∫ paint dr (the mass, ∫ρ dr; or the whole source, ∫T_μν dr), weighted by its face w(nᵢ·u). The pull at p, its payload summed, is
-Σᵢ ∫ w(nᵢ·u) P(u) u dΩ, each hemisphere in its own slopes, where dΩ = ds₁ ds₂/(1 + |s|²)^{3/2}. A volume seen from p is
-r² dr dΩ, so ∫ P(u) u dΩ = ∫ ρ (x − p)/|x − p|³ dV: the inverse square comes from that change of variables, not put in
-(GEQ, SHF). The sum is faceless when W(u) = Σᵢ w(nᵢ·u) is the same for every u: for the spin face (1 + n·u)/2 when the
-orientations add to zero; for its power 2j when they form a spherical 2j-design; for Lambert's max(0, n·u) only over every
-orientation, declared (SML, QFC, RAD). Two things are put in, the face w and the paint: mass gives Newton, energy and
-momentum give linearized general relativity (TNS). The sum is arithmetic on contributions, not a write: nothing enters the
-world by it, and a composite's state is written only where it moves or registers (§7). **Checked** (exact) for the
-arithmetic; that physical pulls aggregate this way is the hypothesis below.
-
-**Proposition (when faces cancel).** Let N faces of one kind stand at orientations n₁, …, n_N, and let
-W(u) = Σᵢ w(nᵢ·u). Write the face in Legendre terms, w(x) = Σ_ℓ c_ℓ P_ℓ(x). By the addition theorem,
-W(u) = N c₀ + Σ_{ℓ ≥ 1} c_ℓ Σᵢ P_ℓ(nᵢ·u), so W is the same in every direction exactly when Σᵢ Y_ℓ(nᵢ) = 0 for every
-spherical harmonic Y_ℓ of each degree ℓ ≥ 1 at which c_ℓ ≠ 0 (Funk–Hecke). Three cases follow.
-- **Exact.** A face of finite degree has finitely many such ℓ. The spin face ((1 + x)/2)^{2j} has c_ℓ > 0 for every
-  ℓ from 0 to 2j and none past it, so it cancels exactly when the orientations form a spherical 2j-design (Delsarte,
-  Goethals and Seidel 1977): spin ½ (2j = 1) on any set whose orientations add to zero, spin 1 on the tetrahedron or
-  any 2-design, spin 2 on the icosahedron or dodecahedron (5-designs), spin 3 on none of the regular solids. The
-  spread of W over directions is zero to rounding in each of those cases and from 1.30 (spin 3 on the tetrahedron)
-  down to 0.0029 (spin 3 on the dodecahedron) where the design falls short.
-- **Approximate.** A face cut off at its hemisphere, Lambert's max(0, x), has c_ℓ ≠ 0 at ℓ = 1 and at every even ℓ
-  (c₂ = 5/16, c₄ = −3/32, c₆ = 13/256, …, falling as ℓ^{−3/2}), so no finite set cancels it: as even ℓ grows,
-  Σᵢ,ₖ P_ℓ(nᵢ·nₖ) tends to N plus the number of ordered pairs that are opposed, never zero, and that sum is a
-  positive multiple of Σ_m |Σᵢ Y_ℓm(nᵢ)|², so some harmonic survives. Cancellation is
-  then the limit over every orientation, declared (RAD's π in every direction), and a finite set leaves a face whose
-  size falls with the design's strength: the spread of W is 0.34 on the tetrahedron, 0.16 on the icosahedron, 0.091
-  on the dodecahedron.
-- **Failure.** Orientations that miss a degree the face needs leave that degree's harmonic in W: a net face. For the
-  spin-½ face the leftover is the dipole, W(u) = N/2 + (Σᵢ nᵢ)·u/2: a polarized set keeps the face of its mean
-  orientation.
-
-So faceless is a sum come out even under a stated condition on the orientations, set by the face's degree, never by
-the count alone. Each piece is classical (the addition theorem; Funk and Hecke; Delsarte, Goethals and Seidel); the
-statement of the three cases for the faces used here is assembled, not found as such. **Checked** (exact Legendre
-coefficients, sympy; the spreads over 200,000 directions in float64: `runs/qfc/cancel.py`, `runs/qfc/cancel.txt`,
-with QFC and RAD).
-
-*Searched for, 10 December* (Tom: "Yes, run the literature search"; four web searches). **Found stated:** that mass, a
-monopole, adds coherently over a body's parts while spin, a dipole, averages to zero in an unpolarized one (Wen, Xiao and Yan 2026, *Symmetry* 18, 1010, §1: "the masses of
-its constituent particles generally add coherently because mass is a monopole quantity. By contrast, spin, being dipolar,
-usually averages to zero because the body is typically unpolarized"; the Earth's net electron spin computed zero, arXiv
-2411.08050); that the constituents' anomalous gravitomagnetic moments of a composite sum to zero, consistent with the
-equivalence principle (Teryaev, arXiv hep-ph/9904376; Brodsky, Hwang, Ma and Schmidt, arXiv hep-th/0003082); couplings of
-the pull to a spin's orientation proposed (Leitner and Okubo 1964, *Physical Review* 136, B1542, and those after; reviewed by Mashhoon, arXiv gr-qc/0003022) and
-bounded (FRS); exact cancellation of a weight over directions by spherical designs (Delsarte, Goethals and Seidel 1977).
-**Not found stated:** the pull's lack of an orientation as the exact sum of faced smallest parts' orientations, its
-monopole the remainder of that cancellation rather than a quantity with no orientation from the start; and the face taken
-as primary, the drawing as secondary. In the standard account mass has no orientation and the averaging of spins is a
-separate fact. So the assembly is ours, its pieces known; four searches are not a survey, and a fuller one may find it.
-
-*The stage and the spin* (R1626; Tom: "Geometry and physics are different.   Cauchy is the stage, upon which physics
-plays.     Seems like classical does not have clarity about that", then "Yes, record it"). A spin's face, laid in the half angle
-about its orientation, is the heat: pivot, corner and horizon over the whole sphere. That layout is the stage; the spin is
-played on it, its orientation where the play puts the pivot, never the pivot itself, and its precession and its
-measurement are physics on the play. General relativity's geometry, which is the field, merges the two; the SHV keeps
-them apart and reaches the same numbers. In the physics paper, §8.1. **Reading.**
-**This is a hypothesis, the paper's central one, not a result and not a claim that anything is or is not real (R900).**
-
-**What already stands behind it.**
-- *Built, for the read–write cycle:* the pool engine played from inside each ball (POL, ENG): each ball reads the others' directions and writes
-  its own contact at h + v = 1, and the game is the referee's to rounding (§1, "The engine, audited").
-- *Exact, for the read–write cycle played by a pull (RWC):* gravity as the cycle (RWC, §7): each body reads the pull at its place from the others' current writes (a read of a summed payload, R1632; R1435's take) and writes a step; every finite cycle keeps momentum and angular momentum exactly, its energy in a band and its orbit's
-  precession shrinking as the step squared, Newton's closed ellipse the limit. One oscillator's cycle is an exact
-  rational turn, cos φ = 1 − (ωh)²/2. Read-then-write and write-then-read are one cycle begun half a cycle apart, so no first
-  term is observable inside it. Sources: Hamiltonian splitting; Ruth 1983. The
-  clean kick and drift is the separable case, a pull that depends only on places; a force that depends on velocity (a
-  magnetic one) or relativistic gravity needs other splittings (Boris's for the first), so RWC shows the cycle for
-  Newtonian gravity, not for every force (R1435). And RWC steps every body on one shared tick, using every place at
-  the same moment: that tick is the DHV's, as ENG and PEB found for the pool engine. Without it (RWC runs 3–4, R1464, R1466; Laplace 1805):
-  - reads of the partner's place made late, at a finite speed c, break angular momentum secularly, at
-    4π(μ/M)(v_rel/c) an orbit, and momentum for unequal masses; a read of place alone fails at first order;
-  - aimed where the partner is carried (its place and velocity taken), the error falls to third order in the run. In
-    general relativity nothing aims. The aberration is almost exactly cancelled by velocity-dependent terms of the
-    interaction itself, and the leftover is radiation reaction (Carlip 2000). Surviving a finite speed needs velocity
-    taken too, or momentum kept in a field;
-  - with no global clock but a clock per pair, three bodies keep momentum and angular momentum exactly, since each pair's
-    kick is one equal and opposite impulse. A pair's two bodies still share that pair's tick, so this is no global N-body
-    clock, not independent clocks for each body. With T₈ the figure-eight orbit's period, its energy ran away at steps of T₈/500 and T₈/1000 and stayed in a
-    first-order band from T₈/2000. The time each impulse is taken in is still common.
-- *Expected, untested:* that natural processes sort the same way, their continuous dynamics a read (R1632) and their discrete results writes (R1062).
-
-**What it would take to fail.** The hypothesis predicts no new physics (R1229). Its one handle on data is a bound: if the
-world steps, a finite tick leaves its own leftover (in RWC a precession per orbit in the step squared); that limits a
-tick and finds none. It fails as an account wherever a write is found with no read behind it, or a look with no
-focus (a look's focus is the direction picked: R1319). A pull's read is focused on its place (R1345), so that clause cannot fail for a pull; the handle is the first clause and the tick's bound. A stochastic event, a nucleus decaying, is the case the
-first clause has to meet: what read sets when it happens is not given here (R1435).
-**The handle, with numbers** (TCK, `plans/tck-plan.md`, R1503). A finite read–write tick turns the periapsis back by
-C(e)·(2πh/P)² an orbit, C(e) a fixed number at each eccentricity (−1.81 at Mercury's, −3.95 at e = ½). Mercury's
-perihelion, which the INPOP10a ephemeris allows to move only 0.6 mas a century beyond what is modelled, puts the tick
-under 3·10⁻⁷ of the orbit (2.4 s); the double pulsar, whose periastron advance agrees with GR to 2.6·10⁻⁵, puts it under
-0.05 s. Late reads are bounded too: a read from where the partner was drives Earth's orbit out by a kilometre a year,
-thousands of times what the ephemerides allow (Laplace's argument, restated), while a read aimed at where the partner is carried passes by four orders or more. So the cycle, if the world takes it, has a tick far below these, and aims its reads ahead. Bounds, classical, and no tick found.
-Open: whether the cycle has a first read (R1317); what sets a tick, if there is one; whether the limit is ever reached
-or the continuum is only the account.
-
-**Historical context, and how it differs.** The picture is old; what is offered here is the sorting done exactly. Each
-of the following is cited from memory and is to be checked against its source.
-- *Heraclitus* (fragments, c. 500 BC): all is flux, the world an ever-living fire kindled and quenched in measures.
-  Similar: process before things. Different: no read, no standpoint, nothing kept as a write.
-- *Leibniz, Monadology* (1714): the world made of monads, each a perspective on the whole, mirroring it from its point of
-  view. Similar: every standpoint has its own view, and there is nothing over and above the views. Different: monads are
-  windowless, read nothing from one another and write nothing to one another; their agreement is pre-established. Here
-  every read meets the writes of others, and agreement is what the pool of writes gives.
-- *Whitehead, Process and Reality* (1929): the nearest. Actual occasions each take up ("prehend") the settled occasions
-  before them from their own standpoint, become themselves ("concrescence") and perish into data for later occasions
-  ("objective immortality"): "the many become one, and are increased by one". Similar: almost point for point, the focused
-  read, the write that loses its subjectivity and becomes a datum, the pool, the cycle. Different: Whitehead's occasions
-  feel, with a subjective form, and his scheme needs eternal objects and God's primordial nature to supply possibility;
-  here a read is the geometry of a standpoint and nothing more (no awareness, R1065), its stage the uniform turn with its
-  Cauchy heat, and the scale test sorts read from write. Whitehead gives no arithmetic; here the cycle is checked where it
-  can be (RWC).
-- *Peirce* (1890s): habits forming out of chance, laws as the world's acquired regularities. Similar: laws as what
-  repeated acts leave. Different: here a law is the limit of the cycle, not a habit grown.
-- *Zuse, Rechnender Raum* (1969); *Fredkin*; *Wolfram, A New Kind of Science* (2002): the world as a cellular automaton,
-  each cell updated from its neighbours' states. Similar: local rules on stored states, the next state written from what is
-  read. Different: one global tick and a grid held whole from no standpoint (the DHV's), and a cell reads its
-  neighbourhood with no facing and no focus; here every read has a standpoint and a pick, and nothing is held whole.
-  Wolfram's later hypergraph rewriting (2020) and its causal invariance sit close to RWC's finding that the order of read
-  and write is not observable from inside.
-- *Wheeler, "it from bit" and the participatory universe* (1983–1990): "no elementary phenomenon is a phenomenon until it
-  is a registered phenomenon". Similar: an act of registration makes a fact that others can then meet. Different: Wheeler's
-  acts are yes–no answers to quantum questions, bits; here a read is continuous with no unit and a write is a thing with a
-  size, and nothing quantum is claimed.
-- *Rovelli, relational quantum mechanics* (1996): facts are relative to systems, every system an observer of others.
-  Similar: every read is relative to its standpoint, and every thing reads. Different: it concerns quantum states and the
-  facts they settle; here the claim is geometric.
-- *Causal sets* (Bombelli, Lee, Meyer and Sorkin 1987; Rideout and Sorkin 2000, sequential growth): spacetime as discrete
-  elements born one at a time, each above some earlier ones, "order plus number equals geometry". Similar: a pool of
-  discrete events growing one at a time, order before metric. Different: no read and no focus; a new element is placed by
-  a random growth law, not by a standpoint's read of the pool.
-- *Gibson* (1979): the ambient optic array, the light at a point carrying the layout around it (§3). Similar: the read's
-  side, the hemisphere painted. Different: it is about perception, and says nothing of writes.
-
-What the series adds to these is not the cycle, which they have in many forms, but its sorting by a test: a read is what
-scaling the world leaves alone and a write what it moves; a read has a face and a focus, a write has neither; what only a
-completed account holds (π, e, a closed orbit) is neither. Where the cycle can be computed it has been, and it gives the
-classical result (R1229).
-
-## What kind of claim each is
-
-*(The v59 review's C, 11 December 2026: keep construction, reading and hypothesis apart; R1530, R1598, R1619.)* Every
-claim in this paper is one of six kinds, and the tags in the text are these. A passage that mixes them says which part is
-which. Nothing is stamped "classical" or "no new physics"; only what was checked, what is a reading, and what was searched
-for and not found are marked (R1530).
-
-- **Construction** [exact]: a definition, or what follows from definitions by proof or arithmetic checked to the last digit.
-  It cannot be wrong about the world, because it says nothing about the world; it can only be wrong as mathematics.
-- **Reproduction** [exact, data or simulation]: a result already known in the DHV's terms, got again by the SHV's arithmetic,
-  with the result and its source named (R1598). This is the thesis's work. It shows the reformulation reaches the result; it
-  is not evidence that the world prefers it.
-- **Checked** [data] or [simulation]: a prediction written before the run (in `plans/`), met or killed on measured data or in
-  code. A killed prediction stays killed (the runs file keeps it); a toy is never evidence about the world.
-- **Reading**: an interpretation laid on a construction (which role a quantity plays, what a picture stands for, which vantage
-  a tool belongs to). No number depends on it; another reading of the same construction gives the same numbers. Readings are
-  this paper's choices, offered for what they make simpler to build or check (R918).
-- **Hypothesis**: a claim about the world that could fail, with what would fail it stated. The central hypothesis (the
-  read–write cycle) is one; so is the bound a finite tick must meet.
-- **Searched**: an assembly of known pieces not found stated, as far as searched (the search named). Claimed as an assembly
-  only, never as a discovery (R1619), and new only under R1598's test.
-
-| Claim | Kind | Where shown |
-| --- | --- | --- |
-| Four ways two parts fill one whole (chord, arc, square, exchange); which applies is set by how the parts stand | Construction; the choice by how they stand a reading | "The foundation" |
-| One weight on the relation space, carried between charts by the chain rule; the heat rational in every chart but the angle's; its total π/2 in all | Construction | "The foundation"; RCP, SHX |
-| These pieces put together as the two vantages | Searched (the assembly not found stated) | "The foundation" |
-| The uniform turn read in the slope is the Cauchy: median at the corner, no mean | Construction (classical; OFS Proposition 3) | §1, §3 |
-| The sweep is a turn only with V = H drawn | Construction (OFS 3(e), 5(d)) | §1; R215 |
-| The distance between the point taken and the point picked is the thumb, picked by no read, not measured; H its name as a writer's length | Construction (a definition, R226, R1633) | "The central premise" |
-| That one distance starts the read, joins reads into a figure and is the DHV's V = H | Reading; its assembly Searched (R1631) | "The central premise" |
-| Heat given, paint met; a change of paint moves no direction | The test Construction; the names a Reading | Abstract, §4 |
-| The read holds K, not N (the cull), K's slots reaching the horizon | Construction (slot edges; KAL) | §5 |
-| The DHV is the mean, the SHV the median | Reading, on Constructions (the Cauchy's mean does not settle; a running mean is two numbers, a median needs more) and Checked (MMT runs 1–2) | "Start here" |
-| Every operation of a read closes without π or a transcendental | Construction, Checked in floats [simulation] | SHX, PSV, VSK |
-| A pull is a read of a payload whose faces cancel | Reading (R1632) | D2; "One cycle, one stage, many plays"; §7 |
-| When faces cancel (Funk–Hecke: exact, approximate, failure) | Construction | "Proposition (when faces cancel)"; `runs/qfc/cancel.py` |
-| Born's weight is the stage's heat at one slope of the half-angle sweep | Construction (an identity); calling it the stage a Reading (R1626) | "One cycle, one stage, many plays"; physics §8.1 |
-| A direction from two parts carries the turn's weight (LIGO, KiDS) | Checked [data] (FWD, ISO) | physics §9, §12.3 |
-| Gravity's numbers by the sum of faces (Newton, Mercury's perihelion, Einstein–Infeld–Hoffmann) | Reproduction [exact; Cassini, ephemerides, double pulsar] | "The foundation"; physics §6.4 |
-| The engines (pool, swarm, Boris step, Sedov–Taylor in levels) | Reproduction [simulation, data]; the Boris step as tangent addition Searched | physics §10 |
-| The read–write cycle is what happens in the world | Hypothesis; its handle the tick's bound, Checked (TCK: Mercury, the double pulsar) | "The central hypothesis" |
-| Where the SHV is preferred, at the size measured | Checked [simulation, data], each at its size (R1627); elsewhere ties | "Where the SHV is preferred" |
-
-A passage written before this key that carries no tag is to be read by this table; where it seems to claim more than its row
-allows, the row stands.
-
-## Abstract
-
-Both vantages are built from three pieces: two unit relations, h and v, and the 1 they fill. They fill it in four ways,
-the chord h + v = 1, the arc h² + v² = 1, the square max(h, v) = 1 and the exchange x · 1/x = 1, and how the parts stand
-decides which. One weight lies on the relation space h to v, and the chain rule carries it between the charts. The
-derivative (the heat) is rational in every chart but the angle's, and the integral is the same in all: the relation
-space integrated, on the chord ∫₀¹ dh/(h² + v²), is 1.5707963…, with no π, the vertical reached at h = 0 and nothing
-declared, and π/2 is that
-number's name in the angle's chart (R1633). The DHV takes the angle, the one chart that flattens the weight by making every point transcendental, and so pays π at every point.
-The SHV keeps every point rational and has the total as that number; π enters only where the total is named in the angle's chart (R1619, R1633). Each piece is classical; the assembly is not
-found stated, and it is what this paper offers ("The foundation"). What follows is the SHV's arrangement.
-
-A point seen from a standpoint can be written, in the dual hemispherical vantage's notation, ln(z/H) = ln(d/H) + iθ, with H the thumb held out
-at arm's length. Up is the direction; across is the distance, counted in thumbs. Against a unit outside the world the
-across part has one more term, ln(d/metre) = ln(d/H) + ln(H/metre). Scaling the world, every length multiplied by one
-factor (the observer's own thumb and stride with it), leaves the direction and the distance in thumbs where they were
-and moves only that last term, the thumb in metres, by the same amount for every point. Two properties sort
-what an observer has: whether it is continuous or discrete, and whether that scaling moves it. A **read** is continuous
-and unmoved by scaling: the direction, [h : v], from one standpoint, its slopes spread by one density. Two looks held
-together are still reading: the distance they give in thumbs is a continuous ratio of their slopes (parallax). A **write** is discrete and moved by scaling: a bounded thing with a size, registered in the world (most have a mass; that is not required, R1484) where other reads can meet it: a
-stone, a stride, a mark on a tree, a metre bar. What an observer calls it, "3 metres", is the observer's own bookkeeping and no write; nothing that leaves the world as it was is one. The
-write is the discrete, scale-variant companion of the read. The two mixed cases are tools of description: a count,
-discrete and unmoved by scaling, and the number line in a unit, continuous and moved by it. Read and write are acts,
-the verbs for the continuous and the discrete: there is no reader and no writer here. Every read is a *single hemispherical vantage*, one standpoint and one hemisphere; the drawn shape, informally the *blueprint*,
-is the *dual hemispherical vantage* (DHV), both hemispheres at once, which no standpoint holds and which exists only as drawn, so it is neither a read nor a write. It is classical geometry, the view
-from no standpoint, and it is in this paper only as a point of comparison: the paper is about reads and writes.
-
-The read's directions are laid by the uniform turn, whose law in the reading v/h is the Cauchy: its median at the corner
-v = h, its horizon never reached, no mean. It is best read as a *heat*, a continuous weight over the readings, hottest
-along the look and given before anything arrives. What arrives along a direction is the *payload*, the paint. *The heat
-is given; the paint is met.* A second test sorts them: change what arrives, and the directions and their heat stay
-while the paint changes. Because the read adds nothing and a change to the paint moves no direction, reads never race.
-
-**One stage, many plays.** The stage has one geometry, the same whatever is played: the relation space between h and v
-that the thumb sets up, its Cauchy weight, one face, no scale. That sameness is its point, for each play has a geometry
-of its own and is understood in its own terms: an array as K discrete slots, a black hole as its curved metric and its
-event horizon (the play's, never the stage's horizon), the pool table as a rectangle with cushions, pockets and
-contacts, a spin as its state. The SHV keeps stage and play apart, so they cannot be conflated and no play is reshaped
-to another's geometry. The DHV's one sphere, with its scale by definition, must carry every play, and where a play's
-geometry differs it makes that geometry the geometry: general relativity's curvature as space itself, a discrete array
-laid on a continuum ("One cycle, one stage, many plays"; R1636, R1634).
-
-**The cull: K, not N.** N is how many things there are; K is how many a read holds. The Cauchy fixes K, and N
-may be anything: the uniform turn holds every slope, out to the horizon, in one half-turn, so a read never travels
-to infinity, it turns to it, and what it holds is the same for ten things as for a world without end. A count holds
-all N alike, 1/N each, and grows with what it counts; a read holds K, finest at the corner and coarser away from it,
-whatever N. This is the stage's first work, before any physics is laid on it (§5, "K and N: the Cauchy is the cull";
-R1575). **Checked** (a bar of tools holding the same 23 at every N from 100 to 10¹⁵ and without end, `ring.html`).
-
-The geometry has no memory, and its laws need none. A law, tangent addition or the exchange behind Euler's identity,
-says what any two directions give together; it holds for every pair at once, and nothing in it happened. Memory is
-needed only for which steps were taken, never for what steps do. So two things stand apart: the geometry, complete
-with no memory and no unit; and writes, things with a size, where physics enters. A count kept of the steps taken is a
-description laid over those writes. The DHV's completed equations each have a read's form that is rational in
-the slope and needs no limit: for e^(iπ) = −1 it is w(s)·w(1/s) = −1 with w(s) = (1 + is)/(1 − is), a direction and its
-reciprocal, and at the corner i·i = −1 (§1, "The same relation, held two ways").
-
-None of the mathematics is new. What is offered is a division of it: which parts one standpoint has, which need two, and
-which need a unit, with the plane as the frame that holds the division in one line.
 
 ## 0. The geometry of one point taken and one point picked
 
@@ -1956,6 +1546,22 @@ physics and keeps its own rules wherever physics has another geometry. So the ta
 hole's spacetime and its gas, and the subrings would part one write from another, not a write from the read. The hole is its writes; a ring model fitted to the data is a representation of
 it, one that cannot yet tell the two apart, while the telescope reads the hole itself. Read geometry belongs to the standpoint, not to what is observed: it is the same for every object read from that standpoint, and a thing's own geometry decides what is met within it, never the geometry of the read; what changes it is the observer's own state (a boost), not the thing. It is least visible where an observation is aimed: at the focus the lay is uniform to first order, the finest relative grain (§5), so the observer's read geometry enters there only at second order and grows off the look (on the equal-area screen about the look, radial scale cos(α/2): 0.9% off at 15°, 3.4% at 30°, 7.6% at 45°); over a small field it is negligible, as at M87*, where the whole ring spans 42 μas. Negligible is not absent. **Reading** (the EHO numbers **checked**).
 
+**Two rotations: a shift of angle, and a turn that leaves the map.** (R1595; Tom: "Seems to me dhv and shv have different definitions of rotation.  In shv, rotation is shifting off the density map."; then, to Claude's reading,
+"Your explanation is correct, record it and add it to the papers".) A turn is not the same motion for the two vantages. **For the DHV a rotation is a shift of angle**: θ ↦ θ + a slides
+the even measure along itself, and it needs the angle, so V = H declared (R1577). **For the SHV, with no angle, a turn
+is tangent addition** on slopes, s ↦ (s + a)/(1 − s·a), and it leaves the even turn's density map where it is: the
+Cauchy centred at home with width one thumb (parameter m + iγ = i) is carried to (i + a)/(1 − i·a) = i, exactly, for
+every a. That is the rotation-invariance the series rests on, and the undetectable turn of R243: from inside, a turn
+does not show on the stage; what it moves is the paint across the map. A pick's sweep away from home, centre m and
+width γ, is carried as the point m + iγ by the same map (McCullagh 1992), centre and width together: a = 1 takes 1 + i
+to (2 + i)/(−i) = −1 + 2i, the sweep centred at 1 with width 1 to one centred at −1 with width 2. **A shift of the SHV's
+map, s ↦ s + c, is another motion**: it keeps the width and moves only the centre, and on a line one thumb off it is the
+pivot moved along the line, not turned: a new pivot, parallax, which the series calls the write (R1328, R1413). Both
+motions keep a Cauchy a Cauchy (the family is closed under the real Möbius maps and under shifts); they are different
+maps and agree only near home for a small turn. Checked exactly (the two images above) and by simulation, two million
+draws: a turn of 0.7 left the centred map at median 0.0001, width 0.999; a = 1 took the sweep at 1 + i to median
+−0.9992, width 2.0001.
+
 ## 3. Up: the read
 
 **What a read is.** A read is every sweep of the thumb at once, from one standpoint, at one moment. A sweep is the one
@@ -2148,6 +1754,145 @@ read's side is whole; the shape was never the read's to lack.
 
 **Passive.** A read sends nothing. It is not a radar. A ranging instrument carries in the signal's speed and a
 clock, two amounts, so its ranges are amounts.
+
+### The sweep, its map and its total
+
+**Ω is the sweep, not a number.** (R1524; refined by R1591: the sweep is the density map and Ω its total, horizontal to
+vertical, had only once the vertical is known, which the SHV does not know.) Ω names the sweep itself: the heat over every slope from the thumb picked,
+horizontal, to vertical, all given at once, a density map, not a path (R1584). It is not π/2 and not 45°. A read has a pivot and a picked point, nothing more (R1633): their gap is the thumb, no H
+picked and no V, so no reading is placed against V, and nothing in a read is counted against a whole. No π and no limit enters a continuous read. Integrated
+over the relation space the thumb sets up, on the chord ∫₀¹ dh/(h² + v²) with v = 1 − h, both ends reached, the sweep
+comes to 1.5707963…, with no π, the vertical reached at h = 0 and nothing declared (R1633); π/2 is that number's name in the angle's chart, the dual
+hemispherical vantage's, and no read writes it. So the read's own forms carry no
+constant: the slope s, the heat 1/(1 + s²) before any normalizing, composition s ⊕ a, and the corner as the fixed point
+of s ↦ 1/s. Wherever this paper still writes Ω or 1/Ω as a number (the Cauchy's coefficient 1/Ω, the corner's Ω/2 each
+side, the turn's 4Ω and the sphere's 8Ω, a share tending to 1/Ω), that number is the DHV's total, π/2 or its
+reciprocal, a normalization made from outside the read, and should be read as π/2 marked the DHV's. The earlier wording
+here (Ω = π/2 as one letter for the total, R910; Ω and 1/Ω as limits a read and a write encounter, R913; Ω where it
+helps and π where not, R916) is withdrawn. π is written where the DHV's own number is meant (facings joined, the turn
+completed) and where a classical statement is quoted by name.
+
+**Ω is the sweep's total.** (R1591, refined by R1633; Tom: "Omega and 1/Omega emerges from the integration and derivative of that sweep.   The sun of relation space between vertical and horizontal.   But the shv does not know the vertical."; then "Yes, record it".) The
+sweep is the density map; Ω and 1/Ω come out of it by integration and derivative. Summed from home (s = 0, all
+horizontal) to the horizon (s → ∞, all vertical), the heat 1/(1 + s²) totals Ω, π/2 as a number: the whole relation
+space between horizontal and vertical. Scaled by that total, the law's slope at home is 1/Ω: (d/ds)(arctan s / Ω) at
+s = 0 is 1/Ω, the height of the law there. Each needs the other, the scaling the total and the total the far end. In the
+slope the far end is s → ∞, which the SHV does not know as a place (it has no V, R1578). On the chord it is h = 0, an
+ordinary end of [0, 1]: the vertical reached, nothing declared, and the relation space integrated there is 1.5707963…
+with no π (R1633). So the read has the total as that integral, and the heat map, unnormalized (R1540), and its thumb;
+what it never has is the total as π/2, the name the angle's chart gives it, which the DHV has by declaring V = H (R1577),
+or a completed shape held whole (R1580). This is R1113's split (the pivot the derivative,
+the sweep's heat summed the integral) with its condition named. Where this paper earlier said "the sweep is Ω"
+(R1524, R1590) it means: the sweep is the density map, Ω its total, had by integrating the relation space to its
+ends (on the chord, h = 0 to 1; R1633); R913's "never call Ω a total" means a total as π/2, the angle's name, which the
+read does not have.
+
+**The read is the heat map.** (R1540; Tom: "It's the read. The shv is this heat density map. Its not one value on the
+sweep, as arctan conflates.") The sweep is a density statement, and the density is the read's own. A read, the single
+hemispherical vantage, is the heat map itself: the heat at every reading of the sweep at once, 1/(1 + s²) per unit of
+slope and hv per unit of ratio (§5, "The same heat, counted per ratio"), from the picked thumb forward. It is not one
+value on the sweep. Arctan conflates the two: it takes the map and hands back one number, the heat accumulated from
+home to a single reading, as though the read were that point on a completed dial (§1, R1459). As the read holds it the
+map is unnormalized: relative from reading to reading, with no total, no π and no V. Normalizing it to a total of 1
+takes the sum π/2, the DHV's (R1524). The map has no length and no slots, so it is not an array, and it is a heat, not
+a shape (R728).
+
+**A read is synchronous.** (R1541; Tom: "Think about in computer science terms the density map is syncronous, the
+paint arrives to the stage according to the heat map all at once.") In computer-science terms the read is a frame: the
+heat map is its fixed layout, and the paint lands in every slot of it at once, at one moment and one standpoint,
+densest where the heat is, as a graphics pass writes every pixel of a frame in the same step. Arctan's model is the
+opposite, one address computed and then gone to, one slot at a time. Nothing within a read comes first; order exists
+only between reads, joined by writes, which is why reads never race (§1, "Reads do not conflict"). The layout is the
+same every frame and only the paint changes: the heat given, the paint met. "At once" is the read's; the map summed to
+a total is the DHV's. What lands together was written at different times, light from far things having left earlier:
+the read is synchronous in its arrival, not in the world's events (R1143). In digital-logic terms a read is
+combinational, not sequential: what it holds depends only on what arrives now, with no stored state and no clock
+(R649, R652); its fineness is K whatever N, so one frame costs the same however large the world (§5, "K and N: the Cauchy is the cull").
+State, order and time begin where a write latches the frame (R1316) or a count is kept of several (R1542). The frame,
+the bus and the latch describe how a standpoint works, as an operation; they claim nothing about what the world
+computes (R1454).
+
+**The sweep is not walked.** (R1546; Tom: "Sometimes we suggest the sweep is a journey, that we walk the sweep. We do
+not, it's a heat map.") Nothing travels the sweep: there is no trace moving from home toward the horizon, no step after
+step, no arc covered. The sweep is the heat map, given at every reading at once (R1540, R1541). Where this paper used to
+say the trace walks the arc and the pivot points at it (R1110, R1112), the walk was the DHV's drawing of the heat: the
+arc the picked point would trace if the turn were made in time. For the read the same mathematics is the heat per unit
+of slope, h²·ds = ds/(1 + s²), with nothing done. Real walks (strides counted to a foot, a step between pivots) are
+writes, and stay walks.
+
+**Whole maps meeting whole maps.** (R1585; Tom: "From my perspective, this single insight changes how I look at the
+universe. In see it now as density maps interacting, over the entire sweep, not as equation but the complete sweeps
+interacting."; "I literally used to think the sweet was a walk.") A reading, not a result. If the sweep is a density
+map and not a path (R1584), the unit of a read is a whole map, every slope at once, and what meets in the world is
+whole maps, not points moved one at a time: a read's map meets paint left by writes (the read–write cycle), and
+a pull read at a place, laid on a plane, has the stage's form (R1240, R1632). The mathematics already works map to map.
+A change of standpoint carries the whole Cauchy into another whole Cauchy, its centre and width m + iγ (§2, "The
+standpoint and its closure"); composing by tangent addition, s ⊕ a, carries a map to a map; and two quantities each
+spread by a Cauchy add to one spread by a Cauchy whose widths add, γ₁ + γ₂ (the Cauchy is stable): two whole maps make
+one whole map, told by two numbers, with no equation solved point by point. An equation is the DHV's statement of the
+same meeting once V = H is declared (R1577, R1579), not replaced by it. This is a way to think about the universe, not
+new physics (R1184). Where it meets measurement: a spectral line's shape is a Lorentzian, a Cauchy, and a line
+broadened by two Lorentzian causes (its natural width and collisions) should combine as whole maps, the widths adding,
+while a Gaussian cause (the Doppler spread) does not and gives a Voigt profile. That is proposed as a test, planned
+with its predictions before any data is opened; it has not been run.
+
+**Picking a point picks a sweep.** (R1590; Tom: "Should we call the trace the sweep. Seems like we are not so much
+picking a point as pickimg our sweep, centerrd at the selected point."; then "Yes. A sweep is a sweep of densities.
+Observation fills that sweep off densities with light, but it could anything as proved by the array examples.") The
+trace is the sweep. What a read picks is not one point on a sweep but the sweep itself, the whole density map,
+centred on the pick: the pick sets the Cauchy's centre and the thumb its width (m + iγ, §2). "Take any point; from it
+pick another" stands (R1156); what the pick gives is a sweep. The picked point is the sweep's centre, never itself
+called the sweep, since a read is never one point on its map (R1540). And a sweep is a sweep of densities, with
+nothing yet in them: observation fills them with light, but anything can fill them, as the arrays show (the toolbar's
+array of buttons laid on the Cauchy's turn, R1574; the payload-free pages, where the same heat holds any payload).
+The densities are the stage; what fills them is the play (R1560). The older wording, the trace and the pivot, is
+the sweep and the pivot from here on; where a quoted ruling says "trace", it means the sweep.
+
+**The identities hold whatever the total.** (R1592; Tom: "Think about it,  the sum of V to H relation space is  a total, shv does do consider totals, yet it uses the identities to cancel out the facing from the true discrete value of the thumb."; then, of the wording that keeps R1322, "Yes, record the
+first one".) The sum of the H-to-V relation space is a total, and a read holds no total. It needs none: the identities
+hold whatever the total is. Facing V reads s and facing away reads 1/s, and s × 1/s = 1 for every s; Ω × 1/Ω = 1 for
+any finite Ω, and the heat alone, falling off as 1/s², makes its sum finite, without its value or the vertical. In both
+the facing cancels and what is left is 1, the thumb with no facing, the true discrete value, the write (R1322, R1323).
+So a read has the thumb exactly without the total; the scaled law totals 1 for the same reason, (1/Ω)·Ω = 1 whatever Ω
+is. The total is the DHV's number (R1591); the cancellation is any single vantage's. Nothing performs it (R1322).
+
+**Calculus inverts operations, the identities invert numbers.** (R1593; Tom: "Isn't that what calculus is, the inverse of integration and derivatives"; then "Yes, record it".) Both are
+inverses that hold whatever passes through them: x × 1/x = 1 for every x, and the derivative of ∫₀ˢ f is f(s) for every
+f; so in both the result is had without holding what cancels, which is R1592's root. They are not the same inverse.
+Ω × 1/Ω = 1 is two numbers reciprocal; the fundamental theorem is two operations inverse, and 1/Ω is not the derivative
+of Ω but of the scaled total at home. The product of the total and the height at home is 1 because the heat at home is
+1 (1/(1 + s²) at s = 0, the thumb's share squared with h = 1): any density of height 1 at home, scaled, gives the same
+1, so that 1 is the thumb's, not the fundamental theorem's. Calculus enters where R1113 put it: Ω the integral, 1/Ω the
+derivative, the turn joining them the fundamental theorem (essay 31). The theorem also says why the single vantage
+lacks the total: it moves a total to its two ends, Ω = arctan at the vertical minus arctan at home, so the total is
+had only by evaluating at the far end, the vertical, which the SHV does not know (R1591). What the read has is the
+rate, 1/(1 + s²), exactly in fractions at every reading, and the heat between two finite readings (the heat above s is
+the heat below 1/s), with no π.
+
+**A point is the geometric index.** (R1596; Tom: "If I was to examine my own ideas,  prior to our recent insights, I used to think in terms of points or by extension indexes. That's why my base line is always arrays.  Points than seem comfortable, same basic idea."; then, to Claude's reading, "Yes, points seem the geometric version of an index.") Where the framing came
+from: an array is points with an index on each, and a point is the geometric form of an index. Thinking in points
+made the sweep a walk from home to the horizon, one index after the next (withdrawn, R1584), the pick one point on it
+(withdrawn, R1590), and a meeting of two things a matching point by point (replaced by whole maps meeting, R1585). What
+replaces it keeps the array and moves it. The density map is the stage, given whole; the array is the play laid on it
+(R1574); a read is one frame of slots, the heat map its layout, paint landing in every slot at once (R1541); and a
+finite array covers the whole sweep to the horizon because the density places its slots, K and not N (R1575). The
+index survives as an address, a slot in the layout; what goes is taking the address, or the point, for the read. The
+map is the read, and the slots are where a count meets it. This is why the series keeps coming back to arrays, and why
+the array examples could show the fill to be anything (R1590): the array was never the stage. Nothing is indexed by
+the read (R1458).
+
+**Gradients: the read has the rate, not the potential.** (R1597; Tom: "The first thing that comes to mind under this new framing is gradients."; then, to Claude's
+reading, "Yes, record it".) The first thing the framing makes simpler is the gradient. A gradient is a rate, and a read
+has rates exactly: on the stage the heat per unit of slope is 1/(1 + s²) at every slope, and its gradient,
+−2s/(1 + s²)², is had the same way, at once over the whole map (R1541). A potential is a total from the far end of distance, fixed
+only up to a constant, and that far end, unlike the vertical on the chord, is no end of a finite span (R1593, R1633); physics measures gradients (a force, a field)
+and carries potentials as bookkeeping with a constant left free. A gradient belongs to a chart (R1539): per unit of
+slope the stage's is zero at home and steepest at s = 1/√3, where it is −9/(8√3) ≈ −0.6495; per unit of ln s the heat
+is ½ sech(ln s), whose gradient is zero at the corner. Name the chart with the gradient. The stage's gradient is the
+same for every read; what tells one read from another is the paint's gradient, and paint spread evenly has none.
+Following a gradient moves the pivot, which is parallax (R1595), a write; so finding a thing by its gradient is
+read–write, a read, a step, a read. Within one read the gradient is a part of the whole map, not a sequence of
+places (R1541, R1584).
 
 ## 4. The paint
 
@@ -2505,6 +2250,267 @@ against nineteen. The radii drawn are extents about the centre; the overall size
 data, the open questions) are in *Reads and Writes, Part 2* (`papers/reads-and-writes-part-2.md`), moved there word for
 word on 8 December 2026 (SPN R1594) to shorten this file. The section numbers are unchanged, so a citation of §6 to §12
 means Part 2; the definitions (D1–D7), §0 to §5 and the references stay here.
+
+## The central hypothesis: the read–write cycle
+
+**Stated** (R1320; Tom: "This is read write cycle is very elegant, so much so that it might be engine of reality. Just a
+hypothesis."; then "record it, add to the papers as the central hypothesis and include the historical context and
+similar theories and how they are similar and different."). *What happens in the world is reads and writes in turn.* A read focuses on one pick and takes in what is there. A write is what the read leaves: a change of state, with a size, that any later read can meet. The next read focuses on whatever writes have accumulated. Where the faces of what arrives cancel, the read is of a payload summed over every direction, as a pull (R1632; R1435 called it a *take*, a word retired). Continuous laws, where they hold, are this cycle at its limit (R807, R1239).
+**Discrete things read; continuous reads write.** (R1587; Tom: "Humans are discreet are the result of many writes, yet
+we read continuously."; "I'm just noticing that the two things interlock somehow."; then, of this statement, "Record the
+first one in the papers".) A thing is its writes, discrete, with a size; what it does is read, and the read's map is
+continuous, one whole map with no scale, while the act of reading is discrete, one thumb each (R1620). What the read leaves is a write, discrete again, which becomes part of a thing
+or its record and is met as paint by the next read. The discrete and the continuous change places at every step of the
+read–write cycle.
+
+**The universe paints; each thumb is a cycle.** (R1620; Tom: "If the read is continuous, when does it have time to write"; then "The paint is continuous, the read itself is discrete.    each thumb is a different act."; " the universe paints continuously, each new  thumb creates a new read write cycle."; and, of
+parallax from two points a fixed link apart, "The point is, this is just humans adaption, the universe paints and could care less".) The paint is continuous: the universe paints without pause and
+carries no thumb, no cycle, no pivot and no facing. The read is discrete: each thumb declared is one act, the paint then
+present laid on the sweep at once, with nothing inside the act to change and so no duration. Each new thumb creates a
+new read–write cycle; the writes of that cycle are in its thumb's units (a distance in thumbs, R1038), and time is
+counted in cycles, between the acts, where the writes are. So the read never has to find time to write: both belong to
+one cycle, which runs until the next thumb. A cycle may hold several pivots under one thumb: a link held between two
+pivots gives parallax with no write in the cycle (two points read at once, the link a size set beforehand and carried,
+R230), and a step taken between them is the write (§7.1 of the physics paper); a turn about one pivot moves the paint,
+not the pivot, and gives none (R1595). How a reader holds its pivots, a link carried or a step taken, is its adaptation,
+not the geometry's and not the universe's: the stage is laid by any two points taken, whoever takes them (R1560).
+
+*One cycle, one stage, many plays* (R1484; review 7; since R1632 one cycle). The read is the stage to various plays (R1632; Tom: "why call it take, its just a read of a payload", then "yes.   read is the stage to various plays,"). What R1484 set apart as a take, failing every test that defines a read (D2: no face, both hemispheres, a sum, moved by scaling), fails them in its payload, not in its read: a pull is its parts' faced reads with their payloads summed, and the faces cancel in the sum (R1621, R1624). So the hypothesis is one **read–write cycle**, played two ways, kept apart where the plays differ:
+- dynamics with no single face: each thing reads at its place, its payload the sum of what arrives, and writes its own change;
+- faced observation: a read focuses on a pick, a write records it.
+
+What joins them is the stage and the pool, nothing more. Both lay what is even over directions from a point (§7,
+"Cauchy, then the inverse square, then gravity"). Both act on the one pool of writes: what a pull's read writes is what a look meets, and a look's writes are among what a pull's payload sums. The evidence below is sorted by which play it bears on.
+
+*The stage's geometry and the plays'* (R1636; Tom: "the stage has a geometry,  the play has a geometry.  the shv keeps
+them separate so they can't be conflated.   but it's more than that, different plays have different geometry, black
+holes or arrays for example.", then "the point of that shage is the same regardless.  each play can then be understood
+in it's own terms."). The stage has one geometry, the same whatever is played: the relation space between h and v that
+the thumb sets up, its Cauchy weight, one face, no scale, the corner at the median (R1560, R1633). That sameness is its
+point. Each play has a geometry of its own and is understood in its own terms: an array as K discrete slots at even
+steps of the turn, a count with order and neighbours (R1575, R1629); a black hole as its curved metric, its event
+horizon at a radius and its bent light paths (the event horizon the play's, never the stage's horizon, the vertical
+slope); the pool table as a rectangle with cushions, pockets and contacts; a spin as its state, met as ρ (R1557,
+R1626). The SHV keeps stage and play apart so they cannot be conflated, and no play is reshaped to fit another's
+geometry. The DHV's one sphere, with its scale by definition (R1635), must carry every play, and where a play's
+geometry differs it makes that geometry the geometry: general relativity's curvature as space itself (R1626), a
+discrete array laid on a continuum to be placed at all. That is R1634's merge, once per play. A reading.
+
+*Where a pull's lack of face comes from* (R1621; Tom: "Each discrete thing concists of discrete things.  That's were the no facing comes from..   but let's say when you get down to the    smallest discrete thing, it has a facing and is an shv and uses cautchy to focus the take."). Each discrete thing consists of discrete things. A
+composite's pull is its parts' faced reads, their payloads summed, and summed over every orientation the faces cancel: Lambert's cosine
+over every orientation is π in every direction (RAD), so what is left has no face, holds both hemispheres and carries an
+amount. The sum is the composite's payload; every read in it stays faced (R1632). The smallest discrete thing has an orientation and a face and is an SHV: its read is laid on the stage through that face. The one smallest oriented thing physics knows exactly, spin-½, has
+(1 + n·u)/2 = 1/(1 + t²) at half-slope t from its orientation n: Born's probability that a spin prepared along n is found
+along u when measured along u, a weight of that measurement, not a response of the spin to whatever arrives from u
+(whether a pull goes through it was FRS's question, and measurement answers no: a spin's weight does not change with
+its orientation toward the Sun, the Earth or the galactic centre, to 10⁻²¹ of what that would give). Its orientations summed are the faceless unpolarized state (SML). For
+composites the two plays stay apart as above; at every scale it is a read (R1632).
+
+*Orientation is the direction faced* (R1623, R1624; Tom: "This treats totally makes facings click for me.  Facings are just the direction something is  faced, you can't face all directions at one.  A child knows that.  Thats why gravity is thought this be weird, it does not have a facing, but it actually does, it's just that the facings cancel each other out"; then "Shv is all about the face, dhv regards it as secondary"; the word settled by R1624, "Orientation, go ahead with all
+of it"). Orientation is the direction something faces, and nothing faces every direction at once. A facing stays what it
+has been since R1106, the quarter turn of relations an orientation organizes, s and 1/s about its corner; the hemisphere
+about an orientation is two facings, and a read faces one at a time. A pull is not without orientations: its parts'
+orientations cancel. How they cancel is
+exact: spin-½ faces cancel in any balanced set, a pair included; a sharper face, its weight to the power 2j, only on a
+spherical 2j-design, the tetrahedron for the square, the icosahedron for the fourth power, none of the regular solids for
+the sixth (QFC); a face cut off at its hemisphere never quite cancels in a finite set (RAD). Faceless is a sum that comes
+out even, not the absence of a face. The SHV takes the face as primary: a read is one standpoint with one orientation,
+the hemisphere about it in slopes, and the rest is built from it. The DHV takes it as secondary: it holds the sphere
+whole, and an orientation is a choice of coordinates on it, summed away before anything is said, which is why its totals
+carry π. So a pull
+is natural to the DHV, which starts from the cancelled state, and the SHV must earn it, going from the faces to their
+cancellation (SHF); both reach the same numbers (R1622), and only the SHV can say where the facelessness comes from or
+notice if the cancellation were not complete. **Reading.**
+
+*The aggregation law* (R1624). What is summed, and when the sum has no face, stated once. At a point p, each smallest
+thing i, of orientation nᵢ, reads along each direction u of the hemisphere about nᵢ the paint met along the ray,
+P(u) = ∫ paint dr (the mass, ∫ρ dr; or the whole source, ∫T_μν dr), weighted by its face w(nᵢ·u). The pull at p, its payload summed, is
+Σᵢ ∫ w(nᵢ·u) P(u) u dΩ, each hemisphere in its own slopes, where dΩ = ds₁ ds₂/(1 + |s|²)^{3/2}. A volume seen from p is
+r² dr dΩ, so ∫ P(u) u dΩ = ∫ ρ (x − p)/|x − p|³ dV: the inverse square comes from that change of variables, not put in
+(GEQ, SHF). The sum is faceless when W(u) = Σᵢ w(nᵢ·u) is the same for every u: for the spin face (1 + n·u)/2 when the
+orientations add to zero; for its power 2j when they form a spherical 2j-design; for Lambert's max(0, n·u) only over every
+orientation, declared (SML, QFC, RAD). Two things are put in, the face w and the paint: mass gives Newton, energy and
+momentum give linearized general relativity (TNS). The sum is arithmetic on contributions, not a write: nothing enters the
+world by it, and a composite's state is written only where it moves or registers (§7). **Checked** (exact) for the
+arithmetic; that physical pulls aggregate this way is the hypothesis below.
+
+**Proposition (when faces cancel).** Let N faces of one kind stand at orientations n₁, …, n_N, and let
+W(u) = Σᵢ w(nᵢ·u). Write the face in Legendre terms, w(x) = Σ_ℓ c_ℓ P_ℓ(x). By the addition theorem,
+W(u) = N c₀ + Σ_{ℓ ≥ 1} c_ℓ Σᵢ P_ℓ(nᵢ·u), so W is the same in every direction exactly when Σᵢ Y_ℓ(nᵢ) = 0 for every
+spherical harmonic Y_ℓ of each degree ℓ ≥ 1 at which c_ℓ ≠ 0 (Funk–Hecke). Three cases follow.
+- **Exact.** A face of finite degree has finitely many such ℓ. The spin face ((1 + x)/2)^{2j} has c_ℓ > 0 for every
+  ℓ from 0 to 2j and none past it, so it cancels exactly when the orientations form a spherical 2j-design (Delsarte,
+  Goethals and Seidel 1977): spin ½ (2j = 1) on any set whose orientations add to zero, spin 1 on the tetrahedron or
+  any 2-design, spin 2 on the icosahedron or dodecahedron (5-designs), spin 3 on none of the regular solids. The
+  spread of W over directions is zero to rounding in each of those cases and from 1.30 (spin 3 on the tetrahedron)
+  down to 0.0029 (spin 3 on the dodecahedron) where the design falls short.
+- **Approximate.** A face cut off at its hemisphere, Lambert's max(0, x), has c_ℓ ≠ 0 at ℓ = 1 and at every even ℓ
+  (c₂ = 5/16, c₄ = −3/32, c₆ = 13/256, …, falling as ℓ^{−3/2}), so no finite set cancels it: as even ℓ grows,
+  Σᵢ,ₖ P_ℓ(nᵢ·nₖ) tends to N plus the number of ordered pairs that are opposed, never zero, and that sum is a
+  positive multiple of Σ_m |Σᵢ Y_ℓm(nᵢ)|², so some harmonic survives. Cancellation is
+  then the limit over every orientation, declared (RAD's π in every direction), and a finite set leaves a face whose
+  size falls with the design's strength: the spread of W is 0.34 on the tetrahedron, 0.16 on the icosahedron, 0.091
+  on the dodecahedron.
+- **Failure.** Orientations that miss a degree the face needs leave that degree's harmonic in W: a net face. For the
+  spin-½ face the leftover is the dipole, W(u) = N/2 + (Σᵢ nᵢ)·u/2: a polarized set keeps the face of its mean
+  orientation.
+
+So faceless is a sum come out even under a stated condition on the orientations, set by the face's degree, never by
+the count alone. Each piece is classical (the addition theorem; Funk and Hecke; Delsarte, Goethals and Seidel); the
+statement of the three cases for the faces used here is assembled, not found as such. **Checked** (exact Legendre
+coefficients, sympy; the spreads over 200,000 directions in float64: `runs/qfc/cancel.py`, `runs/qfc/cancel.txt`,
+with QFC and RAD).
+
+*Searched for, 10 December* (Tom: "Yes, run the literature search"; four web searches). **Found stated:** that mass, a
+monopole, adds coherently over a body's parts while spin, a dipole, averages to zero in an unpolarized one (Wen, Xiao and Yan 2026, *Symmetry* 18, 1010, §1: "the masses of
+its constituent particles generally add coherently because mass is a monopole quantity. By contrast, spin, being dipolar,
+usually averages to zero because the body is typically unpolarized"; the Earth's net electron spin computed zero, arXiv
+2411.08050); that the constituents' anomalous gravitomagnetic moments of a composite sum to zero, consistent with the
+equivalence principle (Teryaev, arXiv hep-ph/9904376; Brodsky, Hwang, Ma and Schmidt, arXiv hep-th/0003082); couplings of
+the pull to a spin's orientation proposed (Leitner and Okubo 1964, *Physical Review* 136, B1542, and those after; reviewed by Mashhoon, arXiv gr-qc/0003022) and
+bounded (FRS); exact cancellation of a weight over directions by spherical designs (Delsarte, Goethals and Seidel 1977).
+**Not found stated:** the pull's lack of an orientation as the exact sum of faced smallest parts' orientations, its
+monopole the remainder of that cancellation rather than a quantity with no orientation from the start; and the face taken
+as primary, the drawing as secondary. In the standard account mass has no orientation and the averaging of spins is a
+separate fact. So the assembly is ours, its pieces known; four searches are not a survey, and a fuller one may find it.
+
+*The stage and the spin* (R1626; Tom: "Geometry and physics are different.   Cauchy is the stage, upon which physics
+plays.     Seems like classical does not have clarity about that", then "Yes, record it"). A spin's face, laid in the half angle
+about its orientation, is the heat: pivot, corner and horizon over the whole sphere. That layout is the stage; the spin is
+played on it, its orientation where the play puts the pivot, never the pivot itself, and its precession and its
+measurement are physics on the play. General relativity's geometry, which is the field, merges the two; the SHV keeps
+them apart and reaches the same numbers. In the physics paper, §8.1. **Reading.**
+**This is a hypothesis, the paper's central one, not a result and not a claim that anything is or is not real (R900).**
+
+**What already stands behind it.**
+- *Built, for the read–write cycle:* the pool engine played from inside each ball (POL, ENG): each ball reads the others' directions and writes
+  its own contact at h + v = 1, and the game is the referee's to rounding (§1, "The engine, audited").
+- *Exact, for the read–write cycle played by a pull (RWC):* gravity as the cycle (RWC, §7): each body reads the pull at its place from the others' current writes (a read of a summed payload, R1632; R1435's take) and writes a step; every finite cycle keeps momentum and angular momentum exactly, its energy in a band and its orbit's
+  precession shrinking as the step squared, Newton's closed ellipse the limit. One oscillator's cycle is an exact
+  rational turn, cos φ = 1 − (ωh)²/2. Read-then-write and write-then-read are one cycle begun half a cycle apart, so no first
+  term is observable inside it. Sources: Hamiltonian splitting; Ruth 1983. The
+  clean kick and drift is the separable case, a pull that depends only on places; a force that depends on velocity (a
+  magnetic one) or relativistic gravity needs other splittings (Boris's for the first), so RWC shows the cycle for
+  Newtonian gravity, not for every force (R1435). And RWC steps every body on one shared tick, using every place at
+  the same moment: that tick is the DHV's, as ENG and PEB found for the pool engine. Without it (RWC runs 3–4, R1464, R1466; Laplace 1805):
+  - reads of the partner's place made late, at a finite speed c, break angular momentum secularly, at
+    4π(μ/M)(v_rel/c) an orbit, and momentum for unequal masses; a read of place alone fails at first order;
+  - aimed where the partner is carried (its place and velocity taken), the error falls to third order in the run. In
+    general relativity nothing aims. The aberration is almost exactly cancelled by velocity-dependent terms of the
+    interaction itself, and the leftover is radiation reaction (Carlip 2000). Surviving a finite speed needs velocity
+    taken too, or momentum kept in a field;
+  - with no global clock but a clock per pair, three bodies keep momentum and angular momentum exactly, since each pair's
+    kick is one equal and opposite impulse. A pair's two bodies still share that pair's tick, so this is no global N-body
+    clock, not independent clocks for each body. With T₈ the figure-eight orbit's period, its energy ran away at steps of T₈/500 and T₈/1000 and stayed in a
+    first-order band from T₈/2000. The time each impulse is taken in is still common.
+- *Expected, untested:* that natural processes sort the same way, their continuous dynamics a read (R1632) and their discrete results writes (R1062).
+
+**What it would take to fail.** The hypothesis predicts no new physics (R1229). Its one handle on data is a bound: if the
+world steps, a finite tick leaves its own leftover (in RWC a precession per orbit in the step squared); that limits a
+tick and finds none. It fails as an account wherever a write is found with no read behind it, or a look with no
+focus (a look's focus is the direction picked: R1319). A pull's read is focused on its place (R1345), so that clause cannot fail for a pull; the handle is the first clause and the tick's bound. A stochastic event, a nucleus decaying, is the case the
+first clause has to meet: what read sets when it happens is not given here (R1435).
+**The handle, with numbers** (TCK, `plans/tck-plan.md`, R1503). A finite read–write tick turns the periapsis back by
+C(e)·(2πh/P)² an orbit, C(e) a fixed number at each eccentricity (−1.81 at Mercury's, −3.95 at e = ½). Mercury's
+perihelion, which the INPOP10a ephemeris allows to move only 0.6 mas a century beyond what is modelled, puts the tick
+under 3·10⁻⁷ of the orbit (2.4 s); the double pulsar, whose periastron advance agrees with GR to 2.6·10⁻⁵, puts it under
+0.05 s. Late reads are bounded too: a read from where the partner was drives Earth's orbit out by a kilometre a year,
+thousands of times what the ephemerides allow (Laplace's argument, restated), while a read aimed at where the partner is carried passes by four orders or more. So the cycle, if the world takes it, has a tick far below these, and aims its reads ahead. Bounds, classical, and no tick found.
+Open: whether the cycle has a first read (R1317); what sets a tick, if there is one; whether the limit is ever reached
+or the continuum is only the account.
+
+**Historical context, and how it differs.** The picture is old; what is offered here is the sorting done exactly. Each
+of the following is cited from memory and is to be checked against its source.
+- *Heraclitus* (fragments, c. 500 BC): all is flux, the world an ever-living fire kindled and quenched in measures.
+  Similar: process before things. Different: no read, no standpoint, nothing kept as a write.
+- *Leibniz, Monadology* (1714): the world made of monads, each a perspective on the whole, mirroring it from its point of
+  view. Similar: every standpoint has its own view, and there is nothing over and above the views. Different: monads are
+  windowless, read nothing from one another and write nothing to one another; their agreement is pre-established. Here
+  every read meets the writes of others, and agreement is what the pool of writes gives.
+- *Whitehead, Process and Reality* (1929): the nearest. Actual occasions each take up ("prehend") the settled occasions
+  before them from their own standpoint, become themselves ("concrescence") and perish into data for later occasions
+  ("objective immortality"): "the many become one, and are increased by one". Similar: almost point for point, the focused
+  read, the write that loses its subjectivity and becomes a datum, the pool, the cycle. Different: Whitehead's occasions
+  feel, with a subjective form, and his scheme needs eternal objects and God's primordial nature to supply possibility;
+  here a read is the geometry of a standpoint and nothing more (no awareness, R1065), its stage the uniform turn with its
+  Cauchy heat, and the scale test sorts read from write. Whitehead gives no arithmetic; here the cycle is checked where it
+  can be (RWC).
+- *Peirce* (1890s): habits forming out of chance, laws as the world's acquired regularities. Similar: laws as what
+  repeated acts leave. Different: here a law is the limit of the cycle, not a habit grown.
+- *Zuse, Rechnender Raum* (1969); *Fredkin*; *Wolfram, A New Kind of Science* (2002): the world as a cellular automaton,
+  each cell updated from its neighbours' states. Similar: local rules on stored states, the next state written from what is
+  read. Different: one global tick and a grid held whole from no standpoint (the DHV's), and a cell reads its
+  neighbourhood with no facing and no focus; here every read has a standpoint and a pick, and nothing is held whole.
+  Wolfram's later hypergraph rewriting (2020) and its causal invariance sit close to RWC's finding that the order of read
+  and write is not observable from inside.
+- *Wheeler, "it from bit" and the participatory universe* (1983–1990): "no elementary phenomenon is a phenomenon until it
+  is a registered phenomenon". Similar: an act of registration makes a fact that others can then meet. Different: Wheeler's
+  acts are yes–no answers to quantum questions, bits; here a read is continuous with no unit and a write is a thing with a
+  size, and nothing quantum is claimed.
+- *Rovelli, relational quantum mechanics* (1996): facts are relative to systems, every system an observer of others.
+  Similar: every read is relative to its standpoint, and every thing reads. Different: it concerns quantum states and the
+  facts they settle; here the claim is geometric.
+- *Causal sets* (Bombelli, Lee, Meyer and Sorkin 1987; Rideout and Sorkin 2000, sequential growth): spacetime as discrete
+  elements born one at a time, each above some earlier ones, "order plus number equals geometry". Similar: a pool of
+  discrete events growing one at a time, order before metric. Different: no read and no focus; a new element is placed by
+  a random growth law, not by a standpoint's read of the pool.
+- *Gibson* (1979): the ambient optic array, the light at a point carrying the layout around it (§3). Similar: the read's
+  side, the hemisphere painted. Different: it is about perception, and says nothing of writes.
+
+What the series adds to these is not the cycle, which they have in many forms, but its sorting by a test: a read is what
+scaling the world leaves alone and a write what it moves; a read has a face and a focus, a write has neither; what only a
+completed account holds (π, e, a closed orbit) is neither. Where the cycle can be computed it has been, and it gives the
+classical result (R1229).
+
+## The thesis met, the DHV’s flaws, where the SHV is preferred
+
+**The thesis, met in gravity** (R1622). The thesis is reproduction: known results of the dual hemispherical vantage got
+again by the read's own math (R1598). In gravity it is met across the linear regime. Smallest things with a face, each
+reading its own hemisphere in its own slopes and summed until their faces cancel, give Newton's field, Gauss and Poisson
+with no inverse square put in (GEQ, SHF); carrying energy and momentum rather than mass alone, the same sum gives
+linearized general relativity, light bent twice the Newtonian angle, matching Cassini's γ − 1 = (2.1 ± 2.3) × 10⁻⁵ at
+0.9σ (TNS); and a moving mass bends light as the moving-lens formula has it (QFC). Every number is the classical one;
+none is new and none differs. The roads part in what each needs: no π in the field, the metric, the coupling or the bend,
+π entering only where a total over directions is declared; one hemisphere per face, never the sphere held whole; the
+bend closing algebraically. That is the SHV's case at the size measured (R1625), fewer declarations for the same numbers.
+The first nonlinear order followed (PRH): the sum, iterated with the field's own energy as paint, gives Mercury's
+perihelion, 42.98″ a century, β = 1 within 0.5σ of the ephemerides; the field's energy read as plain mass gives β = −1/4,
+excluded. Two moving bodies followed (TWB): with their momentum, their motion and the delay of arrival summed, the
+Einstein–Infeld–Hoffmann equations come out exactly and the double pulsar's periastron advance at 0.49σ from masses got
+without it; the sum taken at the moment instead of on arrival misses by 17.8σ. Both roads stop at the same places: the
+tensor and the second-order source are put in rather than derived from the faces, and radiation and strong fields are not
+reached. The account is in *Reads and Writes in Physics* §6.4.2
+and §13.4; the picture of reads all the way down, R1621, in "One cycle, one stage, many plays" below. **Checked** (exact; Cassini
+measured).
+
+**The DHV's flaws** (R1625; Tom: "Withdraw r1616.  Dhv has many flaws, let's not pretend that it does not", then "Add
+the DHV's flaws to Reads and Writes"). No number the DHV gives for a question the read also answers has come out wrong:
+the reproductions agree. Its flaws are in its default tools, what they cost and what they declare.
+- *Its middle misses.* The mean is its default middle. On the sphere the mean polar angle, slope 1.557, is 10% off the
+  even split at √3 (SHS); with heavy tails the mean never settles while the median stays at the corner (R1609, R1461); on
+  Gaia's parallaxes of two clusters the mean of the reciprocal never settles, and a per-star distance needs a prior that,
+  where the parallax is weak, sets the answer (PLX). [exact, data]
+- *It is less accurate in floats.* Turns by angles are 2 to 4 times less accurate than tangent addition, which is exact
+  on integer turns (SHX, SHS). [simulation]
+- *It calls transcendentals a read does not:* 13 a pool shot (PSV), 3 a flock's particle-step (VSK), four a drone's
+  attitude step, each agreeing to rounding with the SHV's arithmetic. [simulation]
+- *It pays π at every point.* The angle flattens the weight by making every point transcendental (R1619); a share needs
+  the whole declared (R1592, R1603); a boost adds a logarithm where slopes multiply rationally (HYP). [exact]
+- *It declares without naming.* Trigonometry rests on V = H (R1577, R1580); gravity's Green's function holds the whole
+  sphere from no standpoint, 4π built in, where each face reads its own hemisphere (SHF). [exact]
+- *It merges stage and play.* General relativity's geometry is the gravitational field; spin-½'s half angle is given as
+  the particle's, not the stage's layout (R1626). The numbers agree. [reading]
+
+The structural items cost steps and declarations, not correctness; VSK's killed exponents failed on both routes and are
+not counted. The full account, with the seams, is *Reads and Writes in Physics* §13.4.
+
+**Where the SHV is preferred** (R1627; Tom: "seems that the latest results already show that shv is preferred derivation path for some things,", then "Yes, record it"). Wherever directions are computed (pairs and
+tangent addition: fewer transcendental calls, better float accuracy, exact on integer turns; SHX, SHS, PSV, VSK, the
+engines), estimated from data (the median where the mean fails, the turn's weight on two-part directions; SHS, PLX, FWD),
+or given their even weight (the heat with no constant, π only at a declared total; RCP), the SHV is the preferred path;
+it is also the clearer, naming what it assumes. Everywhere else checked it ties, and nothing checked favours the DHV. It
+is not yet shown preferred in quantum mechanics or linear gravity (fewer declarations, not measured easier), and its
+method has not been used in nonlinear gravity: PRH and TWB used the whole-sphere Green's function. No number differs.
 
 ## Where the ideas come from
 
