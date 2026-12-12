@@ -2547,6 +2547,9 @@ stated plainly (R1625; Tom: "Withdraw r1616.  Dhv has many flaws, let's not pret
   given a scale (the unit circle, π, totals), things are given a continuum (the angle laid over every point), and the
   two hemispheres are joined into the sphere held whole. The SHV keeps them apart and joins them only by a bridge that
   names what it carries in (R1634). Merging stage and play is one case of it. [reading]
+  Its case for itself, in geometry (R1635): one read has no scale, and the SHV builds scale from several reads
+  (parallax, a carried link); the DHV has scale by definition, the radius V = H of one figure held whole, so one figure
+  does what the SHV needs several reads for. The scale is defined, not read, off by V\*/H until a bridge. [reading]
 
 Not counted against it: VSK's fitted exponents were killed on both routes alike, the fit's failure, not the vantage's.
 The structural items cost the DHV steps and declarations, not correctness. Where the next seam might be of kind #, a

@@ -360,6 +360,17 @@ lack (the angle laid over every point), and joins the two hemispheres into the s
 one-hemispheric, things stay discrete and scaled, and a bridge joins them only where an amount is wanted, naming
 what it carries in (R1613). General relativity's geometry made the field is one case (R1626).
 
+**Scale: from several reads, or by definition.** (R1635; Tom: "shv requires multiple reads to inject scale.   dhv has
+scale by definition.") The case the DHV makes for itself, in geometry alone. In the SHV there are two geometries, the
+read's and the write's, and they are hard to reconcile. One read has no scale: a pivot, a picked point and the relation
+space between them. Scale enters only with several reads, a second standpoint (parallax) or a link carried from pivot
+to pivot, whose directions cross at a distance in thumbs. The DHV has scale by definition: a read given two faces is
+the sphere held whole, and V = H gives it a radius, so one figure from one standpoint already has a size and every
+point a distance as well as a direction. That is how it reconciles the read's geometry with the write's: the scale is
+built into the figure, where the SHV builds it from reads. The scale so had is defined, not read: off from the other's
+true breadth by V\*/H, corrected only by a bridge (R1613); the SHV's, earned from reads, is in thumbs, and an amount
+still needs a unit carried in.
+
 ## The central premise: one distance
 
 (R1631; Tom: "for the dhv to hold a shape, it must assume v = h.  and for the shv to do anything, it must assign his
