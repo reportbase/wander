@@ -120,3 +120,22 @@ Reading. In the 100 R box the hard-disc equation of state is reproduced on exact
 the same filling. W3 tested the settling only in the small box: a lattice start in four times the discs, its density across
 the box set by the walls, may take longer than 5 s to relax (a profile's relaxation grows with the box). That is a
 candidate, not shown; the next run gives the large box the long settling and reads the density across it.
+
+### Run 3: predictions (written 12 December 2026, after run 2, before run 3; Tom: "yes, settle the 200 R box longer")
+
+Run 2's 200 R box was 2.0% ± 0.3 low, its centre 2% denser than the 100 R box's at the same filling. The candidate: the
+start is not relaxed in 5 s. The lattice start lays ⌈√N⌉ rows (87 for 7,487 discs, 7,569 places), so its last row lacks
+82 discs, a thin strip along one wall, and density evens out across a box by collective diffusion, slower as the box
+grows (as its width squared: the 200 R box four times the 100 R box's 5 s). Run 3 plays the 200 R box at η = 0.60 on
+eight new seeds (41–48), now by the engine's own `flyEvents` (FLY, checked bit for bit against run 1's scheduler), in two
+arms: 5 s settling (run 2's C again) and 40 s; 20 s measured in each. It reads, beside Z, the density in bands by a
+centre's distance from the nearest wall line, in diameters: [3, 10), [10, 17), [17, 24.75) and the centre square (24.75 on),
+and the centre square's density in the first and second halves of the measured time.
+
+- **X1 (settled, the pressure).** With 40 s settling, Z by the wall is within 0.6% of Kolafa and Rottner (cubic).
+- **X2 (settled, flat).** With 40 s settling, the band [10, 17) and the centre square differ in density by under 0.5%.
+- **X3 (unsettled, not flat).** With 5 s settling, they differ by over 1%.
+- **X4 (unsettled, still moving).** With 5 s settling, the centre square's density changes between the halves of the
+  measured time by over 0.3%.
+
+Kill: any outside its bound.
