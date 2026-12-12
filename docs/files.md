@@ -567,6 +567,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Writes* six places, part 2 three, physics four). **For new writing: a read has a pivot and a picked point; write H
   only as the thumb's name as a length, a writer's, and the total as the relation space's integral, never π/2 as the
   read's.** `v-and-h.md`, `number-line.md`, `mapping.md`, the other record papers and the older entries here were cleaned of the reader's H too, the same day (Tom: "clean the record files of the reader's H too").
+  R1634 (12 Dec 2026, Tom: "the dhv tries to reconcile the fact that things have discretenes and have  scale with two
+  hemisphere, and observation which  is continuous, but has no scale, and he's one hemisphere", then "Yes, record it."):
+  the DHV reconciles two opposites in one sphere by V = H, things (discrete, scaled, both hemispheres) and observation
+  (continuous, scale-free, one hemisphere); the SHV keeps them apart, joined only by a named bridge. *Reads and Writes*
+  gains "What V = H reconciles" after the declarations; physics §13's list of the DHV's flaws gains "It reconciles two
+  opposites in one sphere". **For new writing: name the DHV's reconciliation as a merge, the numbers agreeing.**
   The v59 review's A and B (11 Dec 2026, Tom: "yes, do A and B"): *Reads and Writes* gains "Proposition (when faces
   cancel)" after "The aggregation law" (exact, approximate, failure; `runs/qfc/cancel.py` and `cancel.txt`: Legendre
   coefficients of the spin and Lambert faces, spreads on the five solids) and two paragraphs in "The central premise"

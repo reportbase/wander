@@ -349,6 +349,17 @@ wherever the thing read actually lies. The one case that declares nothing is a c
 known (the apple held and turned, §1, "Four things"): its proportion V/H is its own, had and not declared, and the turn
 of it is known. Its amount in a unit still needs a unit carried in.
 
+**What V = H reconciles.** (R1634; Tom: "the dhv tries to reconcile the fact that things have discretenes and have  scale
+with two hemisphere, and observation which  is continuous, but has no scale, and he's one hemisphere".) Two opposites
+meet in a figure. Things are discrete (each made of discrete things, R1621), have scale (amounts, V\*) and are held
+from both hemispheres. Observation is continuous (the read's map, the heat over every relation of h to v, R1620), has
+no scale (unmoved by scaling) and has one hemisphere, one facing at a time. The DHV reconciles them in one sphere by
+its declaration: V = H gives the read a scale it lacks (the unit circle, π, totals) and gives things a continuum they
+lack (the angle laid over every point), and joins the two hemispheres into the sphere held whole. The numbers agree
+(R1615); the cost is the merge (R1625). The SHV does not reconcile them: the read stays continuous, scale-free and
+one-hemispheric, things stay discrete and scaled, and a bridge joins them only where an amount is wanted, naming
+what it carries in (R1613). General relativity's geometry made the field is one case (R1626).
+
 ## The central premise: one distance
 
 (R1631; Tom: "for the dhv to hold a shape, it must assume v = h.  and for the shv to do anything, it must assign his

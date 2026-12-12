@@ -2542,6 +2542,11 @@ stated plainly (R1625; Tom: "Withdraw r1616.  Dhv has many flaws, let's not pret
   each face reads its own hemisphere (SHF, R1622). [exact]
 - **It merges stage and play.** General relativity makes the geometry the gravitational field; spin-½'s half angle is
   given as the particle's property rather than the stage's layout (R1626; §8.1). The numbers agree. [reading]
+- **It reconciles two opposites in one sphere.** Things are discrete, have scale and are held from both hemispheres;
+  observation is continuous, has no scale and has one hemisphere. The DHV holds both by declaring V = H: the read is
+  given a scale (the unit circle, π, totals), things are given a continuum (the angle laid over every point), and the
+  two hemispheres are joined into the sphere held whole. The SHV keeps them apart and joins them only by a bridge that
+  names what it carries in (R1634). Merging stage and play is one case of it. [reading]
 
 Not counted against it: VSK's fitted exponents were killed on both routes alike, the fit's failure, not the vantage's.
 The structural items cost the DHV steps and declarations, not correctness. Where the next seam might be of kind #, a
