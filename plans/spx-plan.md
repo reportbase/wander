@@ -94,3 +94,48 @@ Its practice with a cluster prior, or Luri et al.'s advice to stay with the para
 ## Runs
 
 (Results below this line.)
+
+### Run 1 (12 December 2026; Tom: "yes"): nothing killed
+
+`runs/spx/spx.py`, output `runs/spx/spx.txt`; `gaiadr3-zeropoint` 0.1.0. Data fetched again from the Gaia archive's TAP
+service the same day, by PLX's queries: NGC 6397, 37,209 rows (PLX's count), sorted file sha256
+`45f3a57e67381f5a94617cb23d3ae1e51db3c866731fabef237fe369f6a6f46e`, raw response
+`7eb7b18a19085273222841503d6996d5c7432d5021efac48b64a01850280aff1`, neither PLX's recorded `af0298aa…` (the same row
+count; PLX's hash was of a file whose order or form is not recorded, so the difference is taken as formatting); 47 Tuc,
+eight parts, 114,760 rows, sorted file sha256 `0d524160df74a024fc36dd3eec2195f713bc86ea1950df760b94da2328140ca8`, PLX's
+exactly. Members 21,009 and 58,529, PLX's; every member has a Bailer-Jones distance.
+
+| bin f | NGC 6397: N | read covers | reaches ∞ (pred.) | BJ covers | 47 Tuc: N | read covers | reaches ∞ (pred.) | BJ covers |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [0, 0.1) | 554 | 67.3% | 0 (0) | 62.6% | 844 | 55.9% | 0 (0) | 49.8% |
+| [0.1, 0.2) | 2,381 | 69.1% | 0.04% (0) | 59.2% | 970 | 66.2% | 0 (0) | 60.4% |
+| [0.2, 0.5) | 6,682 | 67.4% | 6.4% (6.4%) | 50.6% | 13,353 | 66.9% | 8.0% (7.8%) | 64.9% |
+| [0.5, 1) | 5,604 | 67.0% | 36.9% (37.9%) | 45.3% | 17,576 | 65.6% | 39.8% (38.7%) | 61.6% |
+| [1, 2) | 4,256 | 67.5% | 59.9% (62.7%) | 46.6% | 16,271 | 66.5% | 64.4% (62.9%) | 46.5% |
+| [2, ∞) | 1,532 | 69.3% | 73.3% (74.4%) | 52.4% | 9,515 | 67.7% | 75.8% (74.8%) | 25.2% |
+
+- **S1: not killed.** The read's coverage at f ≥ 0.2 is 67.0–69.3% (NGC 6397) and 65.6–67.7% (47 Tuc), spreads of 2.4
+  and 2.1 points.
+- **S2: not killed.** The share reaching ∞ is the error model's in every bin, within 2.8 points (NGC 6397 [1, 2): 59.9%
+  against 62.7%, tolerance 3).
+- **S3: not killed.** Bailer-Jones et al.'s coverage at f ≥ 1 is 46.6% and 52.4% (NGC 6397), 46.5% and 25.2% (47 Tuc),
+  all more than 15 points under 68%; at f < 0.1 it is 4.7 and 6.2 points under the read's.
+- **S4: not killed.** At f ≥ 1, 93.7% and 94.7% of their misses lie beyond d_ref in NGC 6397, 98.4% and 99.4% short of
+  it in 47 Tuc: the prior's side.
+
+Reported: where the read's interval is finite it is wider in ln d than Bailer-Jones et al.'s (1.49 against 1.12 at
+f 1–2 in NGC 6397; 1.49 against 0.86 in 47 Tuc), and past f = 1 most of the read's intervals have no upper bound; the
+carried interval is narrower because the prior supplies what the parallax does not, and its coverage falls with it. In
+NGC 6397 the carried coverage falls from f 0.2 (50.6%, 45.3% at 0.5–1), before the threshold the plan set; in 47 Tuc it
+holds to f 1 (64.9%, 61.6%), the prior's length there sitting nearer the cluster at moderate f. For the 2,169 and 10,573
+members with ϖ ≤ 0, where the read gives no positive distance, Bailer-Jones et al.'s medians are 5.6 kpc (16–84%:
+4.7–6.7) and 3.8 kpc (2.5–5.9): finite numbers from the prior alone. The read's coverage at f < 0.1 in 47 Tuc (55.9%,
+not judged) is low where the per-star error (about 0.01–0.02 mas) is the size of the reference's error and Gaia's
+small-scale systematics (PLX).
+
+**Reading.** Star by star, the read's interval holds the cluster's independent distance at its nominal rate at every f
+in both clusters (65.6–69.3% against 68.3% for k = 1.1), and says "no upper bound" exactly as often as the error model
+says it must; it declares nothing. The carried interval, finite by a declared prior, holds the truth at its nominal rate
+only where the parallax dominates, and as the parallax weakens it narrows below the read's and misses, nearly always
+toward the prior: 25% coverage past f = 2 in 47 Tuc. That is Bailer-Jones et al.'s own caveat (not for cluster members)
+measured as coverage: a reproduction (R1598), kind Q, the seam being what each needs.

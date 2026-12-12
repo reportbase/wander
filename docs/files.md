@@ -719,7 +719,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   SPX plan (12 Dec 2026, Tom: "yes", to the single-star Gaia distances): `plans/spx-plan.md`. PLX's two clusters, queries
   and selection, star by star: the read's interval ϖ ± 1.1σ through the exchange (reaching ∞ where the parallax gives no
   upper bound) against Bailer-Jones et al.'s [r_lo_geo, r_hi_geo], scored by coverage of the cluster's independent
-  distance. Predictions S1–S4, kill KS. Not run.
+  distance. Predictions S1–S4, kill KS.
+  SPX run 1 (12 Dec 2026, Tom: "yes"): `runs/spx/spx.py` → `spx.txt`; PLX's queries fetched again (47 Tuc's sha256
+  PLX's exactly; NGC 6397's rows the same, hash not, recorded). Nothing killed: the read's coverage 65.6–69.3% at every
+  judged f, Bailer-Jones et al.'s 25–52% at f ≥ 1, missing toward the prior. Physics §7.2, §13.2, §13.3; SPN.
   RUT (9 Dec 2026, Tom: "Yes, proceed", to a messy DHV proof made short by the SHV): `plans/rut-plan.md`, `runs/rut/`
   (`exact.py` → `exact.txt`, symbolic and trajectories in pairs; `gm1913.csv`, Geiger and Marsden's Table II transcribed
   from the page image, two series; `rut.py` → `rut.txt`). Rutherford's law in half-slopes: s·b = d/2 by one chord

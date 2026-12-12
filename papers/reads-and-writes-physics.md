@@ -1665,6 +1665,15 @@ The prior-based distances fall toward the prior's shorter length here (−39% at
 from run 1 and met. Run 1's faint offset reversed sign (−0.030 mas against +0.038). It is a field-dependent faint-star
 systematic of Gaia's, a few hundredths of a mas, not a fixed term, and it bounds "the median at every f" to about
 0.04 mas at f ≥ 2. [data]
+Star by star (SPX, `plans/spx-plan.md`, predictions committed before the intervals were computed), the same members ask
+what one parallax supports. The read's interval, ϖ ± 1.1σ_ϖ carried through the exchange onto the line closed through ∞,
+holds the cluster's independent distance for 65.6–69.3% of members in every bin from f = 0.2 to past 2, in both clusters
+(nominal 68.3%), and reaches ∞, "no upper bound", for exactly the share the error model says (6–8% at f 0.2–0.5, 60–64%
+at 1–2, 73–76% past 2). Bailer-Jones et al.'s 16–84% interval, finite by its declared prior, holds the truth for 46.6% and
+52.4% of members at f ≥ 1 in NGC 6397, and 46.5% and 25.2% in 47 Tuc; 94–99% of its misses fall on the prior's side
+(too far in one cluster, too near in the other). Where the read's interval is finite it is the wider; the prior's
+narrowness is what its coverage pays for. Their own caveat (not for cluster members), measured as coverage: a
+reproduction. [data]
 
 A standard candle gives distance as a bounce gives size (§4.1): an amount carried in (the luminosity L, as the pull g)
 lets a count (of light, as of ticks) give a length, d = √(L/4πF). The 4π is the source's whole sphere, the dual
@@ -2499,6 +2508,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | How much of a size V is counted | addresses about 1 + ln(V/H): every unit to the corner, then levels in ratios; per unit falling as 1/s | a counted total of writes (R1607); the holographic bound's count goes as area, ordinary matter's as volume; which law, open | Q, open | R1608 |
 | An estimate when most of V lies far out | the median, at the corner whatever V (the exchange); the far field held at once in ratios | the mean, governed by the tails; with no finite first moment it never settles | Q | R1609, R1461 |
 | One cluster's distance from noisy parallaxes | the median parallax, negatives kept as slopes past the vertical; the same at every f, no declaration | the standard route (average the parallaxes, invert once) meets it; a per-star distance with a mean needs a declared prior, and where the parallax is weak the prior sets it, in the prior's direction (4.6 kpc against 2.4; 2.0 against 4.55); dropping ϖ ≤ 0 and averaging overshoots | N for the cluster, Q per star | PLX |
+| One star's distance from its own parallax | the interval ϖ ± kσ through the exchange, reaching ∞ where the parallax gives no upper bound; it holds the truth at its nominal rate at every f (65.6–69.3% against 68.3%), declaring nothing | a finite interval from a declared prior; at its nominal rate only where the parallax dominates, 25–52% at f ≥ 1, missing toward the prior | Q | SPX |
 | What quantum mechanics calls weird | the stage read: Born's weight the heat at one slope, a state the whole sweep about its pick, no value without a total, the outcome the cycle's write, the pivot a choice, the ray's one free factor the carried thumb (R1631) | a held whole expected: a point with a value, a carried mean, a total; the stage met in that frame looks strange; Bell's correlations stand in both | reading | R1557, R1590, R1605, R1620, R1626, R1631; TSR, BNT |
 
 ### 13.3 What each seam rests on
@@ -2527,7 +2537,9 @@ finds the cluster at every error level and meets a distance measured without Gai
 settles. A per-star distance with a mean needs a declared prior, and where the parallax is weak the prior sets the answer,
 longer in one cluster and shorter in the other.
 The DHV's standard route for a cluster stays with the parallax and meets the median: kind N for the cluster, Q for the
-per-star distance. [data]
+per-star distance. Star by star (SPX) the read's interval, reaching ∞ where it must, holds the truth at its nominal rate
+at every f in both clusters; the prior's finite interval holds it for 25–52% of members at f ≥ 1, missing toward the
+prior. [data]
 
 *What quantum mechanics calls weird* (Tom: "let's point this mechanism at quantum", "quantum calls the read'sv cauchy
 weird", then "yes, record it"). A reading, not a result. Held against the rulings, much of what quantum mechanics calls
