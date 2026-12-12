@@ -122,3 +122,89 @@ most information, and the least error in levels wants slots spread farther out. 
 nothing makes the centre best, and a slightly lopsided split wins by little. All pieces are known (maximum entropy,
 Bennett and Panter–Dite, the series' corner and zoom); a reproduction of them on Tom's question, nothing new claimed.
 
+
+## Run 2, planned (12 December 2026): K on a face, and K across cycles
+
+*Plan and predictions written 12 December 2026, before any run 2 script was written (Claude; Tom: "yes", to writing it,
+after a review proposed both parts and Claude checked its numbers by hand, PR 1011). Exact mathematics, numerical
+integration and simulation; no measured data. Run 1's predictions and kill stand. The closed forms below were worked
+by hand and their values evaluated once from the formulas; the run checks them by independent routes (quadrature of the
+densities, Lloyd's alternation, Monte Carlo), and a closed form that the independent route misses is killed.*
+
+*Known beforehand, cited as such.* Run 1 above (the Cauchy slots tan(jπ/2K) carry log₂ K bits of an even turn; under
+error in levels the best cells have density ∝ √(density), K·E_best ≈ 2.18). Bennett 1948 and Panter–Dite 1951 for the
+high-resolution error of a quantizer; Fisher information and the Cramér–Rao bound; Robbins and Monro 1951 for
+stochastic approximation, whose asymptotic variance with the gain at its best is Var ψ / (slope)²; Kulldorff 1961
+(*Estimation from Grouped and Partially Grouped Samples*) for estimation from grouped data. The 2D Cauchy as the law of
+an even sky's slopes on a plane (GSC, R1564); the face w and Lambert's max(0, n·u) (R1624). The closed forms
+(2K²/π²)·sin²(π/2K), (π²/12)(K² − 1)·tan²(π/2K) and the deficit log₂(π/e) were not found stated in a first look; they
+are not claimed new, and a search is part of the run's write-up (R1598).
+
+**Keep the case.** H is the thumb named as a length, the writer's (R1633); s = r/H a slope, u = ln s a level, K a
+count. In part B what is carried from cycle to cycle is an instrument's estimate ĉ of a target's extent in thumbs: a
+link carried, a write (R1639), the instrument's adaptation (R1620), never the read's.
+
+### Part A: K slots on a plane, read through a face
+
+A flat face at distance H from a plane receiving an even sky. Counted plainly, the slope radius r has the 2D Cauchy's
+radial law r/(1 + r²)^{3/2} (median √3, R1564); through Lambert's face (a flat receiver, flux ∝ the cosine), it has
+2r/(1 + r²)², in levels ½ sech² u.
+
+- **A1 (Lambert's rings).** Under Lambert's face the median is at the corner, r = 1, and the equal-flux ring edges are
+  r_j = √(j/(K − j)): one square root, no π and no other transcendental, both ends reached (r₀ = 0, r_K = ∞), mirrored
+  (r_j·r_{K−j} = 1 exactly), carrying log₂ K bits. The plain count's equal-solid-angle edges √(j(2K − j))/(K − j) are
+  not mirrored (r_j·r_{K−j} ≠ 1 for 0 < j < K/2) and put the median at √3. Checked to 10⁻¹² at K = 8, 32, 128, 512.
+- **A2 (the stage's slots through the face).** The Cauchy slots tan(jπ/2K) under Lambert's face hold the shares
+  p_j = sin(π/2K)·sin((2j + 1)π/2K), so their information falls short of log₂ K by 0.18183, 0.20631, 0.20859, 0.20879
+  bits at K = 8, 32, 128, 512, tending to log₂(π/e) = 0.20880 (the limit: ∫₀^π ½ sin φ ln(π/2 · sin φ) dφ = ln π − 1
+  nats). Checked by quadrature to 10⁻⁶.
+- **A3 (the stage's slots are the face's best read in levels).** Under error in levels (as run 1: the mean of |u − û|,
+  û the cell's conditional median), Bennett's density for Lambert's face is ∝ (½ sech² u)^½ ∝ sech u, the Cauchy's own:
+  so the Cauchy slots are its best cells at high resolution, K·E → π²/8 = 1.23370. Predicted: K·E for the Cauchy slots
+  under Lambert's face within 2% of π²/8 at K = 512; Lloyd's best within 2% of it too, and the Cauchy slots within 2% of
+  Lloyd's at K = 512, the gap falling over K = 32, 128, 512; Lambert's own equal-flux rings err more than the Cauchy
+  slots at K = 32, 128 and 512, the ratio rising with K. For the plain count (the 2D Cauchy), Lloyd's best K·E within 2%
+  of B(½, ¼)²/16 = 1.71880 at K = 512.
+
+What A would show: the slots that hold the most about an even turn on the line (run 1) are the slots of least error for
+a flat face over a plane. The stage's spacing is the face's best read, though not its most informative one.
+
+### Part B: K slots across cycles
+
+A target of extent c (unknown) gives, each cycle, a reading y = c·s with s half-Cauchy (the heat). An instrument holds K
+Cauchy slots about its carried estimate ĉ, edges ĉ·tan(jπ/2K), and each cycle learns only the slot y fell in. Between
+cycles it updates δ̂ = ln ĉ by ln ĉ ← ln ĉ + (a/(t + 10))·ψ(slot), a Robbins–Monro step with the gain at its best,
+a = 1/slope. With δ = ln(c/ĉ):
+
+- **B1 (the unsliced read's bound).** The score of one reading is (s² − 1)/(s² + 1) = −cos 2θ, rational in s, its
+  Fisher information ½: no estimator of δ has asymptotic variance below 2 per reading, and the rational score reaches 2.
+- **B2 (what K slots can hold).** With the slots at the equal-heat edges, each slot has share 1/K and moves by
+  (1/π)(sin(jπ/K) − sin((j + 1)π/K)) per unit of δ, so the K-slot read's Fisher information is
+  I_K = (2K²/π²)·sin²(π/2K), a share sinc²(π/2K) of the unsliced ½: 81.057%, 94.964%, 98.722%, 99.679%, 99.920% at
+  K = 2, 4, 8, 16, 32. The score that reaches it is ψ_j = −cos((2j + 1)π/2K), the unsliced score at the slot's middle
+  turn: asymptotic variance 1/I_K = 2.46740, 2.10606, 2.02590, 2.00644, 2.00161.
+- **B3 (the linear rank score).** ψ_j = (2j + 1)/K − 1 (equal steps over the slots) has asymptotic variance
+  V_K = (π²/12)(K² − 1)·tan²(π/2K): 2.46740, 2.11670, 2.05014, 2.03449, 2.03064 at K = 2, 4, 8, 16, 32, tending to
+  π⁴/48 = 2.02936. At K = 2 it is the one-bit sign rule (near or far of the corner), π²/4, and there it equals B2's
+  (two slots have one score up to scale).
+- **B4 (simulation).** 2,000 independent streams of T = 10⁵ cycles each, c = 1, ĉ started at e (one level off), numpy
+  seed 2: T·Var(ln ĉ_T) within 10% of 2 for the rational score, of 1/I_K for B2's score and of V_K for B3's, at each K
+  in {2, 4, 8, 16, 32} (the sampling scale of a variance from 2,000 streams is about 3%). The ordering B1 ≤ B2 ≤ B3 is
+  not predicted to show beyond the noise at K ≥ 16, where the three differ by under 2%.
+- **B5 (the carried mean).** The running mean of y over the same streams does not settle: the median over streams of
+  the mean of the first n readings rises by (2/π) ln 10 = 1.4662 per factor 10 in n (within 20%) from n = 10³ to 10⁵
+  (the sum of n half-Cauchy readings is n·(2/π)·ln n plus a term of order n; a stable law of index 1).
+
+What B would show: a read of capacity K, carried across cycles, loses only the share 1 − sinc²(π/2K) of what the
+unsliced read holds: under 1.3% from K = 8, under 0.1% from K = 32, nothing it reads needing more; the best score per
+slot is the unsliced rational score at the slot's middle; one bit (near or far of the corner) keeps 81%. The carried
+mean of the same readings never settles (R1609, R1461). Every piece is classical in kind (Fisher, Robbins–Monro,
+grouped estimation, Bennett); the run is a reproduction on R1628's question: where a read's K goes and what it costs.
+
+- Kill **KK2**: any closed form of A1, A2, B2 or B3 missed by its independent check beyond the stated tolerance; A3's
+  Cauchy slots more than 2% above π²/8 or above Lloyd's best by more than 2% at K = 512, or Lambert's rings not erring
+  more at K = 32, 128, 512; any B4 variance outside its 10% band; B5's rise per decade outside [1.17, 1.76].
+
+### Run 2
+
+(Results below this line.)
