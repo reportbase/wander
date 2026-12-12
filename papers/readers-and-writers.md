@@ -16,10 +16,10 @@ vantage (DHV, the drawn whole, both hemispheres), are built from three pieces: t
 the chord h + v = 1, the arc h² + v² = 1, the square max(h, v) = 1 and the exchange x · 1/x = 1, and how the parts stand
 decides which. One weight lies on the relation space h to v, and the chain rule carries it between the charts. The
 derivative (the heat) is rational in every chart but the angle's, and the integral is the same in all: the relation
-space integrated, on the chord ∫₀¹ dh/(h² + v²), is 1.5707963…, with no π, the vertical reached at h = 0 and nothing
-declared, and π/2 is that
-number's name in the angle's chart (R1633). The DHV takes the angle, the one chart that flattens the weight by making every point transcendental, and so pays π at every point.
-The SHV keeps every point rational and has the total as that number; π enters only where the total is named in the angle's chart (R1619, R1633). Each piece is classical; the assembly is not
+space integrated, on the chord ∫₀¹ dh/(h² + v²), is a proper integral, the vertical reached at h = 0 and no ∞
+declared: a completion, the one chart-free number (1.5707963…), and π/2 is that
+number's name in the angle's chart (R1633, R1639). The DHV takes the angle, the one chart that flattens the weight by making every point transcendental, and so pays π at every point.
+The SHV keeps every point rational, on a compact chord with a rational, root-free integrand; π enters once, at the total, a completion named π/2 in the angle's chart (R1619, R1633, R1639). Each piece is classical; the assembly is not
 found stated, and it is what this paper offers ("The foundation"). What follows is the SHV's arrangement.
 
 A point seen from a standpoint can be written, in the dual hemispherical vantage's notation, ln(z/H) = ln(d/H) + iθ, with H the thumb held out
@@ -93,7 +93,7 @@ for and not found are marked (R1530).
 | Claim | Kind | Where shown |
 | --- | --- | --- |
 | Four ways two parts fill one whole (chord, arc, square, exchange); which applies is set by how the parts stand | Construction; the choice by how they stand a reading | "The foundation" |
-| One weight on the relation space, carried between charts by the chain rule; the heat rational in every chart but the angle's; its total the same in all, 1.5707963… on the chord, π/2 its name in the angle's chart (R1633) | Construction | "The foundation"; RCP, SHX |
+| One weight on the relation space, carried between charts by the chain rule; the heat rational in every chart but the angle's; its total the same in all, a proper integral on the chord (both ends reached, no ∞ declared), a completion named π/2 in the angle's chart (R1633, R1639) | Construction | "The foundation"; RCP, SHX |
 | These pieces put together as the two vantages | Searched (the assembly not found stated) | "The foundation" |
 | The uniform turn read in the slope is the Cauchy: median at the corner, no mean | Construction (classical; OFS Proposition 3) | §1, §3 |
 | The sweep is a turn only with V = H drawn | Construction (OFS 3(e), 5(d)) | §1; R215 |
@@ -175,9 +175,9 @@ of these forms:
 
 | Chart (the coordinate of a direction) | The weight on it | Where π enters |
 | --- | --- | --- |
-| the slope s = v/h | 1/(1 + s²) | nowhere: the total is 1.5707963…, π only its name in the angle's chart |
-| the chord h = 1/(1 + s), v = s/(1 + s) | 1/(h² + v²) = 1/(1 − 2hv) | nowhere: the total is 1.5707963…, π only its name in the angle's chart |
-| the arc by half-slope t, h = (1 − t²)/(1 + t²), v = 2t/(1 + t²) | 2/(1 + t²) | nowhere: the total is 1.5707963…, π only its name in the angle's chart |
+| the slope s = v/h | 1/(1 + s²) | once, at the total: a completion, the same number in every chart, named π/2 in the angle's chart (R1639) |
+| the chord h = 1/(1 + s), v = s/(1 + s) | 1/(h² + v²) = 1/(1 − 2hv) | once, at the total: a completion, the same number in every chart, named π/2 in the angle's chart (R1639) |
+| the arc by half-slope t, h = (1 − t²)/(1 + t²), v = 2t/(1 + t²) | 2/(1 + t²) | once, at the total: a completion, the same number in every chart, named π/2 in the angle's chart (R1639) |
 | the angle θ, with V = H declared (the DHV's) | 1, flat | at every point: θ = arctan s |
 
 Calculus does three jobs here:
@@ -185,17 +185,18 @@ Calculus does three jobs here:
   the angle's, with no π.
 - **The chain rule is the change of chart.** It carries ds/(1 + s²) to dh/(h² + v²) and to 2dt/(1 + t²). The four forms
   are the same idea because they are charts of one weight.
-- **The integral is the same in every chart.** Summed from horizontal to vertical the weight is 1.5707963… in every chart,
-  the one quantity no chart changes. On the chord both ends are ordinary points of [0, 1]: the vertical is h = 0, reached
-  by a finite integral, ∫₀¹ dh/(h² + v²), with nothing declared; π/2 is the number's name in the angle's chart, where the
-  vertical sits at s = ∞ and must be declared (R1633, refining R1603). The arctangent is
+- **The integral is the same in every chart.** Summed from horizontal to vertical the weight is one number in every chart
+  (1.5707963…), the one quantity no chart changes. On the chord both ends are ordinary points of [0, 1]: the vertical is h = 0, reached
+  by a proper integral, ∫₀¹ dh/(h² + v²), with no ∞ declared; π/2 is the number's name in the angle's chart, where the
+  vertical sits at s = ∞ and must be declared (R1633, refining R1603). Writing it 1.5707963… renames it and does not remove π:
+  evaluating it needs the arctangent or a limit, so the total is a completion (R1639). The arctangent is
   transcendental only because it is an integral; its derivative, the heat, is rational. The fundamental theorem joins
   the two only when both ends are held, so it is never the identities' 1 (R1593).
 
 **How the two vantages arrange the pieces.** The angle is the one chart that makes the weight flat, and it does so by
 making every coordinate transcendental. The rational charts keep every coordinate rational and let the weight bend; the
-bend is the heat. So the DHV pays π at every point, and the SHV has the total as 1.5707963…, π entering only where the total is named
-in the angle's chart (R1633):
+bend is the heat. So the DHV pays π at every point, and the SHV pays it once, at the total, a completion named π/2
+in the angle's chart (R1633, R1639):
 
 | | SHV | DHV |
 | --- | --- | --- |
@@ -204,7 +205,7 @@ in the angle's chart (R1633):
 | the weight | bends: the heat, rational | flat |
 | a turn | tangent addition, (a + b)/(1 − ab), exact on rational slopes | an angle added |
 | the middle | the median, the corner s = 1, fixed by the exchange | the mean angle π/4, which needs the total |
-| π | only where the total is named in the angle's chart; the total had as 1.5707963… | at every point |
+| π | once, at the total: a completion, the same number in every chart, named π/2 in the angle's chart (R1639) | at every point |
 
 The classical routes to π are these same pieces, each in one chart. Archimedes took the arc's length, which is the weight
 in the half-slope chart. Madhava and Leibniz summed the heat over the near field (1 − 1/3 + 1/5 − … = π/4, each partial sum
@@ -379,7 +380,9 @@ sameness: it is what the facing, the heat (step 5), the corner and the split int
 about. The distance between them is not
 measured but assigned: it is the thumb, the gap from the pivot to the point picked (H its length, a writer's name; R1633),
 so whatever is picked is one thumb off (Tom, R1156).
-Having a length, the thumb is a write (Tom, R1126); it is the one given length, and what the rest of this section keeps
+The thumb has a length but is not a write: it is the reference gap, not a separation measured in the world, and one
+read's thumb scales with the world; a link carried between pivots (step 16), with a size that scaling moves, is a write
+(R1126, refined by R1639). The thumb is the one given length, and what the rest of this section keeps
 (Tom, R1154). Picking sets the hypotenuse, not a leg (Tom, R1170): the thumb is the distance from the pivot to the
 pick. The pick gives the picked point three numbers, h, v and depth, where a write would give x, y and z in a unit (Tom,
 R1158).
@@ -430,9 +433,10 @@ median of the heat, half each side, with no total needed to find it (G6).
 slope runs on without end. That end is the *horizon*, in the slope's chart s = ∞, approached and never reached (on the chord it is h = 0, an end, step 8). Weighting each slope by its heat gives
 s·ds/(1 + s²), which never closes, so the heat has a median and no mean (§3; G7).
 
-**8. The total and the two ends.** The heat summed over the whole sweep, home to horizon, is 1.5707963…: on the chord,
-∫₀¹ dh/(h² + v²), both ends reached and nothing declared, with no π (R1633); π/2 is that number's name in the angle's
-chart, the DHV's (Ω written as a number). Dividing by it is the only place a constant enters, and no rational step of
+**8. The total and the two ends.** The heat summed over the whole sweep, home to horizon, is on the chord a proper integral,
+∫₀¹ dh/(h² + v²), both ends reached and no ∞ declared (R1633); evaluating it needs the arctangent or a limit, so it is a
+completion, the one chart-free number (1.5707963…), and π/2 is its name in the angle's
+chart, the DHV's (Ω written as a number; R1639). Dividing by it is the only place a constant enters, and no rational step of
 the turn reaches the horizon: of all rational half-slopes only 0 and 1 ever come back home (G8). Divided by it, the
 heat becomes the law (1/Ω)·1/(1 + s²), totalling 1. So Ω is the sweep's total and 1/Ω the law's height at the pivot (R1591), and they multiply to 1 (§9, "The
 two points: Ω and 1/Ω"). That the product is 1 is arithmetic; that Ω and 1/Ω sit at the two points, the pick the sweep's
@@ -1392,7 +1396,7 @@ counts and corners").
   places at the heat's quantiles (§5).
 - Facing V is the near reading s, facing away from V the far reading 1/s; their product 1 is no facing, one thumb
   (§9, "Facing V and facing away from V"). Ω names the sweep's total (§3, "The sweep, its map and its total", R1591); named π/2 and 2/π, Ω and 1/Ω are the
-  DHV's numbers, the heat's total and the mean share, held by no read under those names (on the chord the total is had as 1.5707963…, R1633). With the picked point turned a quarter turn about the point taken (the DHV's drawing, R1637), Ω is the sweep's total and 1/Ω the law's height at the pivot, both needing the vertical (R1591)
+  DHV's numbers, the heat's total and the mean share, held by no read under those names (on the chord the total is a proper integral, both ends reached and no ∞ declared, a completion named π/2 in the angle's chart; R1633, R1639). With the picked point turned a quarter turn about the point taken (the DHV's drawing, R1637), Ω is the sweep's total and 1/Ω the law's height at the pivot, both needing the vertical (R1591)
   (§9, "The two points: Ω and 1/Ω"). Ω and the one-length circle are the dual hemispherical vantage's, from no
   standpoint, nothing to do with reads and writes.
 - The Cauchy has no near and no far; the thumb lays them over the read as an overlay (§5).
@@ -1738,14 +1742,15 @@ sweep is the heat over every slope from the thumb, horizontal, to vertical, all 
 a path (R1584); Ω and 1/Ω come out of it by integration and derivative. The sweep is not π/2 and not 45°. A read has a
 pivot and a picked point, nothing more (R1633): their gap is the thumb, no H picked and no V, so no reading is placed
 against V, and nothing in a read is counted against a whole; no π and no limit enters a continuous read. Summed from
-home (s = 0, all horizontal) to the horizon (s → ∞, all vertical), the heat 1/(1 + s²) totals Ω, 1.5707963… as a number: the
+home (s = 0, all horizontal) to the horizon (s → ∞, all vertical), the heat 1/(1 + s²) totals Ω, the one chart-free number (1.5707963…): the
 whole relation space between horizontal and vertical. Scaled by that total, the law's slope at home is 1/Ω:
 (d/ds)(arctan s / Ω) at s = 0 is 1/Ω, the height of the law there. Each needs the other, the scaling the total and the
 total the far end. In the slope the far end is s → ∞, which the SHV does not know as a place (it has no V, R1578). On
 the chord, ∫₀¹ dh/(h² + v²) with v = 1 − h, it is h = 0, an ordinary end of [0, 1]: both ends reached, the vertical
-reached and nothing declared, and the relation space integrated comes to 1.5707963… with no π (R1633). So the read has
-the total as that integral, and the heat map, unnormalized (R1540), and its thumb; what it never has is the total as
-π/2, the name the angle's chart, the dual hemispherical vantage's, gives it, which the DHV has by declaring V = H
+reached and no ∞ declared: a compact coordinate and a rational, root-free integrand (R1633). The total is still a
+completion: writing it 1.5707963… renames it and does not remove π, since evaluating it needs the arctangent or a limit
+(R1639). So the read has the heat map, unnormalized (R1540), and its thumb; what it never has is the total, as a number
+or as π/2, the name the angle's chart, the dual hemispherical vantage's, gives it, which the DHV has by declaring V = H
 (R1577), or a completed shape held whole (R1580); no read writes it. This is R1113's split (the pivot the derivative,
 the sweep's heat summed the integral) with its condition named. So the read's own forms carry no constant: the slope s,
 the heat 1/(1 + s²) before any normalizing, composition s ⊕ a, and the corner as the fixed point of s ↦ 1/s. Wherever
@@ -1762,7 +1767,7 @@ meant (facings joined, the turn completed) and where a classical statement is qu
 first one".) The sum of the H-to-V relation space is a total, and a read declares none. It needs none: the identities
 hold whatever the total is. Facing V reads s and facing away reads 1/s, and s × 1/s = 1 for every s; Ω × 1/Ω = 1 for
 any finite Ω, and the heat alone, falling off as 1/s², makes its sum finite, without its value or the vertical. In both
-the facing cancels and what is left is 1, the thumb with no facing, the true discrete value, the write (R1322, R1323).
+the facing cancels and what is left is 1, the thumb with no facing, the true discrete value (R1322, R1323), which is not a write (R1639).
 So a read has the thumb exactly without the total; the scaled law totals 1 for the same reason, (1/Ω)·Ω = 1 whatever Ω
 is. The total is the DHV's number (R1591); the cancellation is any single vantage's. Nothing performs it (R1322).
 
@@ -1775,7 +1780,7 @@ of Ω but of the scaled total at home. The product of the total and the height a
 1, so that 1 is the thumb's, not the fundamental theorem's. Calculus enters where R1113 put it: Ω the integral, 1/Ω the
 derivative, the turn joining them the fundamental theorem (essay 31). The theorem also says why the single vantage
 lacks the total as π/2: it moves a total to its two ends, Ω = arctan at the vertical minus arctan at home, so the total is
-had only by evaluating at the far end, the vertical, which in the slope chart the SHV does not know as a place (R1591); on the chord it is h = 0, reached, and the total is 1.5707963… with no π (R1633). What the read has is the
+had only by evaluating at the far end, the vertical, which in the slope chart the SHV does not know as a place (R1591); on the chord it is h = 0, reached, no ∞ declared, and the total is a proper integral, still a completion, named π/2 in the angle's chart (R1633, R1639). What the read has is the
 rate, 1/(1 + s²), exactly in fractions at every reading, and the heat between two finite readings (the heat above s is
 the heat below 1/s), with no π.
 
@@ -1786,7 +1791,7 @@ slope and hv per unit of ratio (§5, "The same heat, counted per ratio"), from t
 value on the sweep. Arctan conflates the two: it takes the map and hands back one number, the heat accumulated from
 home to a single reading, as though the read were that point on a completed dial (§1, R1459). As the read holds it the
 map is unnormalized: relative from reading to reading, with no total declared, no π and no V. Normalizing it to a total of 1
-divides by its total, 1.5707963…, which the DHV names π/2 (R1524, R1633). The map has no length and no slots, so it is not an array, and it is a heat, not
+divides by its total, a completion (1.5707963…), which the DHV names π/2 (R1524, R1633, R1639). The map has no length and no slots, so it is not an array, and it is a heat, not
 a shape (R728).
 
 **A read is synchronous.** (R1541; Tom: "Think about in computer science terms the density map is syncronous, the
