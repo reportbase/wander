@@ -18,7 +18,7 @@ The short version is this. The places of an array laid evenly round the circle a
 places, the kernel that fills in between them is the Cauchy's own curve. And everything the kernel does with more
 places is that curve raised to a power.
 
-*Demo: `array-sweeps.html` (K places on the quarter turn, an index alone, the values on it, a constant array, an array
+*Demo: `array-sweeps.html` (K places on the sweep, an index alone, the values on it, a constant array, an array
 of known length).*
 
 ---
@@ -65,7 +65,7 @@ and the places stand.
 A circle has four facings, the four quadrants, and it can be stored as four arrays on one lattice instead of one array
 round the whole.
 - Each array has its places at θ_k = (k + ½)·(π/2)/N, read as tan θ_k: the N evenly spaced quantiles of the
-  half-Cauchy, the law of one quarter turn.
+  half-Cauchy, the law of one sweep, home to horizon.
 - Within an array, its middle is the corner, and reading it backwards is the reciprocal: tan θ_k · tan θ_(N−1−k) = 1.
 - A closed curve stored as 4N samples over the full turn is these four arrays laid end to end. A sphere is eight arrays,
   one per octant, each two-dimensional, uniform in azimuth and in height, the fifth essay's wedge (described from the dual
@@ -102,7 +102,7 @@ With nothing related there is no array: a length H, the thumb, but no index and 
 The DHV's arrays are the circle and the shape, with the length known. The read's are the payload on the index and the index
 itself, with the length missing. That one number is a count of the whole.
 
-**Laid on the quarter turn.** Take K = 8 places on the quarter turn. A direction's share of the turn is g = (2/π)·arctan(v/h),
+**Laid on the sweep.** Take K = 8 places on the sweep, home to horizon. A direction's share of the turn is g = (2/π)·arctan(v/h),
 so its index is k = ⌊8g⌋, with the horizon kept in the last place. No length enters. The places' boundaries are tan(kπ/16):
 0, 0.199, 0.414, 0.668, 1, 1.497, 2.414, 5.027 and the horizon.
 

@@ -585,6 +585,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the relation space from h to v held whole; "quarter turn" is the DHV's name for a facing (rotation needs V = H), kept
   only where a writer or the DHV speaks. Refines R1106. *Reads and Writes* §0 step 12, §1's facings and orientation marked;
   PR 998 had already turned the read's "half-turn" and "quarter turn off" into the heat map. Devices keep their turns.
+  The same day (Tom: "sweep the other papers for the quarter turn") the live papers were swept: *Reads and Writes* parts 1
+  and 2 (18 rewordings), the physics paper and `v-and-h.md` (7; item 70 kept as the record with a dated note), and the
+  essays (about 70 lines in 19 files: "K places on the sweep", essay 26's "one heat map, never two"). Left: devices,
+  turns of space, Euler's −1, a spin's half-angle, measured angles, the DHV's joins and anything already marked;
+  `papers/archive/` and SPN, the record, not swept.
   The consolidation of *Reads and Writes*' opening (12 Dec 2026, Tom: "make a consolidation plan", then "yes, proceed",
   "yes", "yes", "yes"; `plans/rw-consolidation-plan.md`, PRs 991–994): the Abstract and "What kind of claim each is" now
   open the paper, then the front matter, the foundation, the central premise, "The two vantages' declarations" (a new

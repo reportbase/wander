@@ -71,7 +71,7 @@ the play (RWC). Since R1433 (R1431 carried in) §1.1 adds that from a standpoint
 limit the stations ahead, not the hemisphere behind, and the rolled frame of a room swept is said as holonomy, the
 classical laws of eye movement taken out (R1426). Since R1435 a pull, or any place with no facing that sums every
 direction, was a take, not a read (the name "faceless read" withdrawn); since R1632 the read is the stage to various plays and a pull a read of a payload whose faces cancel; there is no write without a read, and
-a facing is a quarter turn whose two halves are s and 1/s. Since R1500 (R1498 carried in) a clock is a synthesis that
+a facing is every way the vertical and the horizontal relate (the DHV's quarter turn, R1637), its two halves s and 1/s. Since R1500 (R1498 carried in) a clock is a synthesis that
 bridges the continuous and the discrete, the read's own the heat trail of sweeps, the coordinate time the completed one
 (§4.1); Bondi's two clocks read a corner and a mean (§5.1); an orbit's own clock keeps its shape and parts from seconds
 (§6.4). Since R1510 (R1508–R1510 carried in) one pick from a pivot sets a sphere and a flat screen at once, each the
@@ -184,7 +184,7 @@ never one link's circle (R1399). In exact arithmetic a polygon of n corners is
 checks are identities). For physics this is triangulation's familiar count: angles fix a figure, one base fixes its
 size (§7). A shape is not held to one hemisphere (R1398): a read has one hemisphere in front of it, but the next pivot
 may lie anywhere round the last, and coming home does not say how many times round (a count kept along the chain). Each
-pivot is where an SHV stands (R1405); the whole turn round it is the shape's, and it is read as a half turn from the
+pivot is where an SHV stands (R1405); the whole turn round it is the shape's, and the writer measures it as a half turn from the
 point one link behind on the incoming line (CHN run 5, Euclid III.20; checked on 100 library outlines). Surveying does
 exactly this, classically: a traverse station is oriented by a backsight to the previous station and the turn to the
 foresight is read from it, and the angular closure condition (the turns summing to a whole number of rounds) is checked
@@ -332,7 +332,7 @@ other the *horizon*, [0 : 1], reached by no reading. V, the other party's breadt
 a ratio of the thumb's own shares. In V's place the read has its one declaration, the thumb as the median (R1578,
 §1.3).
 
-**The heat.** Turned uniformly, the thumb's readings follow the Cauchy law: on the quarter turn the density in v/h is
+**The heat.** Turned uniformly, the thumb's readings follow the Cauchy law: on the relation space from h to v, normalized over the DHV's quarter turn, the density in v/h is
 (2/π)/(1 + (v/h)²), its median at the corner, its quartiles √2 − 1 and √2 + 1, and no mean, since the horizon carries a
 tail no average can settle. The read's own form is 1/(1 + (v/h)²) with no constant: the corner as the exchange's
 fixed point and the equal halves need none, and the 2/π that makes it a probability is the DHV's total, used by no
@@ -1620,7 +1620,7 @@ turned by twice the read's error angle. Checked at three γ and seven targets to
 depth's relative error is the Cauchy of scale 2γ·cosh(ln k), k = d/(B/2), least at the corner.
 
 Two things leave the family, each visibly. The extent across the line of sight is a ratio of two sums, and its density
-over each standpoint is infinite; two standpoints each turning only a quarter turn give a depth whose tail falls as
+over each standpoint is infinite; two standpoints each holding only one facing's heat map (slopes 0 to ∞) give a depth whose tail falls as
 1/d³, with a mean. And two standpoints' scales add, so a second standpoint never averages a read's spread down: more
 standpoints improve the figure, never the scale.
 
@@ -2416,7 +2416,7 @@ float chains it is 2 to 4 times more accurate than the angle route (the predicti
 pair the better). The measure and the median's behaviour are textbook; that the vantage closes without its total was
 searched for and not found. [exact and float: SHX]
 
-The shares are had without the total, every one (SHR, `plans/shr-plan.md`). The slopes that cut the quarter turn into q
+The shares are had without the total, every one (SHR, `plans/shr-plan.md`). The slopes that cut the heat map, home to horizon, into q
 equal pieces come from the integer polynomial Re (1 + i·t)^q and tangent addition, with no π: checked exactly for q up to
 64 (cut slopes algebraic of degree up to 32), q turns by the first cut reaching the vertical, and each cut t_(q−k) = 1/t_k,
 so inversion carries the share k/q to 1 − k/q. So the rate (the heat) is rational at every slope, the total of a piece

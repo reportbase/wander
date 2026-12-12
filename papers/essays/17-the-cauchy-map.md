@@ -307,7 +307,7 @@ A heat map has a hottest point. The Cauchy map has a middle, too: half its weigh
 hemisphere, half inside the corner s = 1 in the plane. These are medians, and they are the same however the readings are
 written down, because a median commutes with every increasing change of chart.
 
-What the map does not have is a centre of mass along the reading. Average the readings v/h over a quarter turn and the
+What the map does not have is a centre of mass along the reading. Average the readings v/h over the sweep and the
 average climbs without end, (2/π)·ln 10 for every tenfold further the readings run. This is usually told as a defect of
 the Cauchy. Read as a map of directions it is what such a map should do: a direction has no length to add (essay 3). The
 average belongs to the chart that took a direction for an amount; the map never had one.

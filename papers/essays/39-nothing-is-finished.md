@@ -115,7 +115,7 @@ something the planet keeps. We are finishing a job the planet never starts.
 
 The same holds for the plainest completion there is, the sphere itself (R1516). From one standpoint, a point picked
 gives the Cauchy whole: where the heat is greatest, where the corner falls, the share within any reading, with no step
-taken and nothing turned through. A sphere is not given that way. It is eight facings, each a quarter turn from home to
+taken and nothing turned through. A sphere is not given that way. It is eight facings, each a sweep from home to
 its horizon, joined edge to edge, and the join comes out round only if every facing uses the same thumb, turns by the
 same step repeated, and meets its neighbours with the signs held. In space there is a further condition: turns about
 different axes do not commute, so all eight must be turns of one rigid kind, or the pieces leave a gap when they are
@@ -152,8 +152,8 @@ one part in fifteen. A neighbour's tides stretch a body toward it, and a body to
 its stiffness, an asteroid, never rounds at all. The shape found is the record of several mechanisms at once; the
 sphere is what is left when all but one are imagined away.
 
-Under all of these is one plain fact (R1521). The sweep itself never changes. Every quarter turn from where one stands
-to the horizon is the same sweep, with the same heat and the same corner, whatever is being made. What changes is how
+Under all of these is one plain fact (R1521). The sweep itself never changes. Every sweep from where one stands
+to the horizon is the same, with the same heat and the same corner, whatever is being made. What changes is how
 sweeps are put together: about one axis, a circle; about every axis evenly, a sphere; about every axis with one picked
 out by spin, a spheroid; with the reach or the standpoint shifting from one sweep to the next, an irregular shape; never
 joined at all, an open path, like a look round a room. None of the shape is in the sweep. All of it is in the

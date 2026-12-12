@@ -166,7 +166,7 @@ what survives every such change, and nothing more.
 stretching and shifting, commute with the mean on every set of readings. Any other changes the answer. The mean belongs
 to amounts, which can be added. It does not survive a change of what the numbers stand for.
 
-**The Cauchy is the heat of directions.** Over a quarter turn its median is v/h = 1, the corner. Its quartiles are √2 − 1 and
+**The Cauchy is the heat of directions.** Over the sweep, home to horizon, its median is v/h = 1, the corner. Its quartiles are √2 − 1 and
 √2 + 1, about 0.414 and 2.414, a reciprocal pair, mirror images across the corner. It has no mean: the running average
 grows without bound.
 

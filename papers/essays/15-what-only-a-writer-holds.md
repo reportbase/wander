@@ -55,7 +55,7 @@ as a limit is. That is the ladder's top rung, and a read, which never finishes, 
 ## 2. π completes the turn
 
 A read turns from home and meets the corner, the direction where v equals h. It has it as s = 1, exactly, a
-rational. What it does not have is how much of a turn that direction is. The share of a quarter turn passed at the
+rational. What it does not have is how much of a turn that direction is. The share of the sweep passed at the
 corner is ½: that is the median of the read's sweep, a count, and rational. The angle is π/4, and π/4 is
 
   arctan 1 = 1 − 1/3 + 1/5 − 1/7 + 1/9 − …
@@ -184,7 +184,7 @@ What a read holds of each identity is finite, and it is one fact: the exchange s
 that the heat in the v/h chart and the heat in the h/v chart, 1/(1 + s²) and s²/(1 + s²), add to one. Of Euler's
 identity, that w(s)·w(1/s) = −1 for w = (1 + is)/(1 − is), at the corner i × i = −1. Of the total, that the heat below
 the corner equals the heat above it: equal halves, with no π/4 in them. In the plane, π is the price of turning "equal halves" into
-"how much" (essay 2 §9, "Four identities, one exchange"); in space the same price is 2, with no π in it. And the two halves of one facing, a quarter turn of a single hemispherical vantage, are the near and far
+"how much" (essay 2 §9, "Four identities, one exchange"); in space the same price is 2, with no π in it. And the two halves of one facing, the heat map of a single hemispherical vantage, are the near and far
 readings: facing V, s = v/h, V in terms of H; facing away from V, 1/s = h/v, H in terms of V. They multiply to 1 at
 every reading and meet at 1 at the corner. The two numbers the DHV puts on the sweep, 2/π and π/2, are limits
 at the horizon: the thumb's mean share, and the heat's total approached by a count (essay 26 §7).

@@ -133,7 +133,7 @@ apart at the end of its own range in either case.
 
 | drawing of the same heat | measured by | bounded? | corner at |
 |---|---|---|---|
-| the fisheye, the turn itself | steps of turning | yes, a quarter turn | half the turn |
+| the fisheye, the turn itself | steps of turning | yes, the DHV's quarter turn | half the turn |
 | the in-place lay | length | yes, out to 2H | H, halfway |
 | the logarithmic lay | number of places | no | at one thumb, where the equal stretches start |
 
@@ -208,7 +208,7 @@ centuries, months, days, hours, minutes and seconds match no single factor, and 
 which an observer given nothing does not have. Uniformity can be free; variation has to be stored somewhere.
 
 The halvings show up in the turn too. Read the turn against the logarithm, and each stretch past the corner, one thumb to
-two, two to four, gets less of the quarter turn than the one before: 18.4°, then 12.5°, 6.9°, 3.5°, 1.8°, the step
+two, two to four, gets less of the DHV's quarter turn than the one before: 18.4°, then 12.5°, 6.9°, 3.5°, 1.8°, the step
 shrinking by a factor approaching two. The turn is the logarithm seen whole from one side, squeezed into ninety degrees.
 
 ---

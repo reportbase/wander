@@ -573,6 +573,7 @@ its horizon, so readers divide.
 70. **Half or whole.** The ratio v/h repeats every half turn, so a reader holding one ratio covers a half turn. Both
     components, read against the arrival's own size, keep the sign of h, the side, and cover the whole circle. "What
     neither holds is a tally of how many horizons it has crossed. So neither knows when it has closed" (§6, Sep 22).
+    ⚠ **Dec 12 (R1637):** a read covers no half turn or quarter turn: one read is the heat map, the relation space from h to v; the half turn is the DHV's measure of it.
 71. **The centring is the circle, not a metaphor** (Tom, Sep 18): g erects the frame (the places), the magnitudes are
     the stones, dividing strikes the frame. "A freedom is a centring with g still free. A figure is a centring with g
     spent" (§0, §5b).
@@ -2736,7 +2737,7 @@ to keep is Tom's to rule.*
 |---|---|---|
 | the source | one push, two parts | v and h; V and H (older papers); writer and reader (*The Relation Space* since Sep 1: H reads, V is written); relatee and relator (its earlier drafts) |
 | the pair held without its size | v² + h² = 1 | the hold; the census; the unit circle (demoted, §1.2) |
-| the passage from home to horizon | the bar of 1 turning | the sweep; the passage; the asymmetric relation space, [0, ∞) or the share chart [0, 1); the quarter turn (its drawing, the symmetric space); the atom (retired) |
+| the passage from home to horizon | the bar of 1 turning | the sweep; the passage; the asymmetric relation space, [0, ∞) or the share chart [0, 1); the quarter turn (the DHV's drawing, the symmetric space; not a read's, R1637); the atom (retired) |
 | the reader's number | s = v/h | the reading; the address; the ratio; r (*The Unit Rule*); celerity (SR). ⚠ *The Relation Space* uses s for the share v/(v + h) |
 | the same, from the other seat | h/v | the swap; the other facing |
 | the angle | θ = arctan(v/h) | the turn; the angle register; the blue (the dial); times 2/π, the share; ⚠ Oct 1: the shortcut, not the sweep (R148) |
