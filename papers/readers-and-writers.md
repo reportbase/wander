@@ -27,8 +27,7 @@ at arm's length. Up is the direction; across is the distance, counted in thumbs.
 across part has one more term, ln(d/metre) = ln(d/H) + ln(H/metre). Scaling the world, every length multiplied by one
 factor (the observer's own thumb and stride with it), leaves the direction and the distance in thumbs where they were
 and moves only that last term, the thumb in metres, by the same amount for every point. Two properties sort
-what an observer has: whether it is continuous or discrete, and whether that scaling moves it. A **read** is continuous
-and unmoved by scaling: the direction, [h : v], from one standpoint, its slopes spread by one density. Two looks held
+what an observer has: whether it is continuous or discrete, and whether that scaling moves it. A **read** is continuous and unmoved by scaling: the full heat map over the directions [h : v] from one standpoint, its slopes spread by one density. Two looks held
 together are still reading: the distance they give in thumbs is a continuous ratio of their slopes (parallax). A **write** is discrete and moved by scaling: a bounded thing with a size, registered in the world (most have a mass; that is not required, R1484) where other reads can meet it: a
 stone, a stride, a mark on a tree, a metre bar. What an observer calls it, "3 metres", is the observer's own bookkeeping and no write; nothing that leaves the world as it was is one. The
 write is the discrete, scale-variant companion of the read. The two mixed cases are tools of description: a count,
@@ -53,8 +52,7 @@ geometry differs it makes that geometry the geometry: general relativity's curva
 laid on a continuum ("One cycle, one stage, many plays"; R1636, R1634).
 
 **The cull: K, not N.** N is how many things there are; K is how many a read holds. The Cauchy fixes K, and N
-may be anything: the uniform turn holds every slope, out to the horizon, in one half-turn, so a read never travels
-to infinity, it turns to it, and what it holds is the same for ten things as for a world without end. A count holds
+may be anything: a read's Cauchy heat map holds every slope, out to the horizon, at once, so a read never travels to infinity, and what it holds is the same for ten things as for a world without end. A count holds
 all N alike, 1/N each, and grows with what it counts; a read holds K, finest at the corner and coarser away from it,
 whatever N. This is the stage's first work, before any physics is laid on it (§5, "K and N: the Cauchy is the cull";
 R1575). **Checked** (a bar of tools holding the same 23 at every N from 100 to 10¹⁵ and without end, `ring.html`).
@@ -110,7 +108,7 @@ for and not found are marked (R1530).
 | Born's weight is the stage's heat at one slope of the half-angle sweep | Construction (an identity); calling it the stage a Reading (R1626) | "One cycle, one stage, many plays"; physics §8.1 |
 | A direction from two parts carries the turn's weight (LIGO, KiDS) | Checked [data] (FWD, ISO) | physics §9, §12.3 |
 | Gravity's numbers by the sum of faces (Newton, Mercury's perihelion, Einstein–Infeld–Hoffmann) | Reproduction [exact; Cassini, ephemerides, double pulsar] | "The thesis, met in gravity"; physics §6.4, §13.4 |
-| The engines (pool, swarm, Boris step, Sedov–Taylor in levels) | Reproduction [simulation, data]; the Boris step as tangent addition Searched | physics §10 |
+| The engines (pool, swarm, Boris step, Sedov–Taylor on a logarithmic scale) | Reproduction [simulation, data]; the Boris step as tangent addition Searched | physics §10 |
 | The read–write cycle is what happens in the world | Hypothesis; its handle the tick's bound, Checked (TCK: Mercury, the double pulsar) | "The central hypothesis" |
 | Where the SHV is preferred, at the size measured | Checked [simulation, data], each at its size (R1627); elsewhere ties | "Where the SHV is preferred" |
 
@@ -262,7 +260,7 @@ length carried unchanged (a rigid unit, R1620's link), and the turn at each pivo
 stays off by one factor (R1613).
 
 What it costs. The figure so held is exact in thumbs. In amounts it is off by one factor, V\*/H, the same everywhere,
-symmetric in levels and least at the median, corrected by one bridge (R1613). Another pair of points gives another H, a
+symmetric on a logarithmic scale and least at the median, corrected by one bridge (R1613). Another pair of points gives another H, a
 zoom, and changes no proportion; that is why the pair needs no rule. An irregular shape held whole is the DHV's
 (R1610): the shape is the record of its writes (R1607), and no read forms it; what lets the reads be set together is
 the one distance.
@@ -548,9 +546,9 @@ and returns (steps 2–4). No circle is drawn, no angle is used, and no V or uni
 - **D1. One point, two parts.** A point seen from a standpoint is, in the DHV's notation, ln(z/H) = ln(d/H) + iθ, H
   the thumb held out at arm's length: up the direction θ, across the distance in thumbs. In space the point is d·u, u a
   direction, and the across part ln(d/H) is unchanged (§2). θ is the DHV's coordinate on the direction, the one in
-  which turns add; a read holds the direction itself, [h : v], or its slope s = v/h, and uses no trigonometry (§1,
+  which turns add; a read holds the directions themselves, [h : v], or their slopes s = v/h, in its heat map, and uses no trigonometry (§1,
   "A read uses no trigonometry").
-- **D2. A read** is the direction: [h : v] in the plane, [h : v : v₂] in space, up on the plane. It is every sweep of the
+- **D2. A read** is the full heat map over the directions: [h : v] in the plane, [h : v : v₂] in space, up on the plane. It is every sweep of the
   thumb at once, from one standpoint, *home*, at one moment, given whole (§3). A relation among the directions
   of one read, the separation of two of them, is of the read. The heat is the read's own measure on its directions,
   given with them and part of the read, not a further kind (§3). The paint met along a direction accompanies the read
@@ -619,8 +617,7 @@ and returns (steps 2–4). No circle is drawn, no angle is used, and no V or uni
   A quantity's kind is what it is, not how it was had: an extent is a scale-invariant gap across, usually had by parallax,
   and a distance in thumbs handed over by another observer is still an extent. The kind attaches to the variable, not to
   its law: a Cauchy law on a direction's slope and a Cauchy law on the quotient of two amounts are two variables with
-  one law, and the law alone does not say which is which. And a read is a direction, not a pairing of a direction with
-  a source: which thing paints a direction is part of what arrives. Likewise an extent is a gap to a named thing, not to
+  one law, and the law alone does not say which is which. And a read is the heat map over directions, not a pairing of a direction with a source: which thing paints a direction is part of what arrives. Likewise an extent is a gap to a named thing, not to
   whatever is met along a direction. What is classified, throughout, is a variable: a quantity said of something named,
   this direction, that gap, this light's frequency. A relation between two variables is another variable and is put to
   the same tests; it does not inherit the kind of what it relates. A representation of a variable, its number in a
@@ -1422,7 +1419,7 @@ after over the same line before, k·e^(iα); the real part of its logarithm is t
 
 **Each axis has a zero, and the two are not alike.** Up, the zero is home, s = 0 (the DHV's θ = 0), where the direction lies along h.
 Across, the zero is the thumb, d = H. Both are the read's: home is where it faces, the thumb the gap between the pivot and the picked point. The
-axes differ in how they end. Up closes: within one read it runs from home to a horizon a quarter turn off, never reached by a finite slope (on the chord it is h = 0, an end, R1633),
+axes differ in how they end. Up closes: within one read it runs from home to the horizon, one heat map, never reached by a finite slope (on the chord it is h = 0, an end, R1633),
 and it wraps (the DHV's θ and θ + 2π one place) only when turns are joined. Across is open both ways: no total, no natural size,
 nothing on it marking a place but the thumb. That is why no read and no extent gives the overall size: there is no mark on
 the open axis to read it against, until a unit is carried in.
@@ -2054,8 +2051,7 @@ parallax's corner, where a step of two thumbs places it with the least error (§
 corner is what an observer should do; whether observers do is open (§12).
 
 **K and N: the Cauchy is the cull.** This is the Cauchy's first work, and the one most easily passed over (Tom, R1575:
-"Cauchy is the ultimate kull. Without cauchy, we would have navigate infinity"; "It's the k vs n"): the uniform turn
-holds every slope in one half-turn, so a read holds K whatever N, and holds the horizon at once, where a count would have to
+"Cauchy is the ultimate kull. Without cauchy, we would have navigate infinity"; "It's the k vs n"): a read's Cauchy heat map holds every slope at once, so a read holds K whatever N, and holds the horizon at once, where a count would have to
 travel to it. N is how many items there are; K how many are held. To know N is to know the whole, its size in amounts
 and how much is in it: a count. A read never knows N; it knows K, read continuously as the turn is, a fineness with no
 last place. Laid out as K places at the heat's quantiles, K *addresses*, it is a count, and addresses here are always
@@ -2101,29 +2097,25 @@ sampling) were searched and do not set it down so (physics §13.4, "K against th
 **Where the K go** (KAL run 1, 11 December; Tom: "then there problem of where to allocate K, all in the near field or
 split between near and far field or some other split"; `plans/kal-plan.md`). Of a read's K slots, for a target evenly
 turned (the heat), half go home to the corner and half the corner to the horizon: every other split holds less and
-errs more, and all in the near field holds 1 + ½ log₂(K − 1) bits against log₂ K, with an error in levels that never
-falls below 0.375. A target at another scale c wants another count below the corner, K·(2/π)·arctan(1/c), and that is
+errs more, and all in the near field holds 1 + ½ log₂(K − 1) bits against log₂ K, with an error in ln r that never falls below 0.375. A target at another scale c wants another count below the corner, K·(2/π)·arctan(1/c), and that is
 the half split with its corner moved to c: another split is the zoom, H, or for a physical object its own extent.
 Within each half the spacing is the read's purpose: the Cauchy's slots, even in the turn, hold exactly log₂ K bits, the
-most any K slots can (the cull); for the smallest mean error in levels they are not best, the best spreading farther
+most any K slots can (the cull); for the smallest mean error in ln r they are not best, the best spreading farther
 out (point density as the square root of the heat's), and the Cauchy's error falls as (ln K)/K against 1/K, twice the
-best's at K = 512. Over a writer's band of levels, every level alike, equal levels (doublings) win both. **Checked**,
+best's at K = 512. Over a writer's band of ln r, every value in it alike, equal steps of ln r (equal ratios) win both. **Checked**,
 exact integrals; killed on one prediction: over the band, a split a little off half is best (by at most 0.012 bits),
 because the band's hard edges fall between the Cauchy's slots, so the mirror pair wins, not the centre.
 
 **The size of the cull is H** (Tom, R1629: "what is the size of the kull? H"). The cull's K slots have their edges at
-H·tan(jπ/2K): H is the one length in it, and the edges pair as mirrors whose product is H², so H is its centre in
-levels and its size. K sets its reach, from about H·π/(2K) to about H·2K/π, the last address: 2 ln cot(π/2K) levels,
-8.80 at K = 128, about 0.4K² end to end, finest at the corner. Doubling K adds about ln 2 of reach each side; doubling
-H moves the whole cull out a level. Of the cull's two numbers only H, the thumb's length as a writer names it (R1633), carries a unit (the zoom,
+H·tan(jπ/2K): H is the one length in it, and the edges pair as mirrors whose product is H², so H is its centre on a logarithmic scale and its size. K sets its reach, from about H·π/(2K) to about H·2K/π, the last address: a span of 2 ln cot(π/2K) in natural logarithm, 8.80 at K = 128 (12.7 in base 2), about 0.4K² end to end, finest at the corner. Doubling K adds about ln 2 of reach each side; doubling
+H moves the whole cull out by ln 2. Of the cull's two numbers only H, the thumb's length as a writer names it (R1633), carries a unit (the zoom,
 R226), and for a physical object H is its own extent (R1628): the lighthouse's cull is centred on its distance y. N gives it no size.
 
 **A discrete capacity holds infinity** (Tom, R1630: "the cauchy let's a discrete read  capacity  read infinity."). The
-last of the K slots' edges is the horizon itself, s = ∞: infinity is a place in the layout, the end of the half turn,
+last of the K slots' edges is the horizon itself, s = ∞: infinity is a place in the layout, the far end of the heat map,
 reached in K equal steps of the turn, and the infinite stretch costs one slot, holding 1/K of the heat as every slot does.
 Any K slots on [0, ∞) have an open last one; the Cauchy's own is that every slot, the infinite one with them, is used
-alike (exactly log₂ K bits, KAL), that both home and the horizon are reached by finitely many even slots (equal levels
-reach neither), and that the slot at infinity mirrors the slot at home. Infinity is held, not resolved: past the last
+alike (exactly log₂ K bits, KAL), that both home and the horizon are reached by finitely many even slots (equal steps of ln r reach neither), and that the slot at infinity mirrors the slot at home. Infinity is held, not resolved: past the last
 edge things keep their direction and share their distance (R1109), which is the writer's to count.
 
 **Something to read, and K of it.** A read says nothing about N except that there is something to read, and it only ever

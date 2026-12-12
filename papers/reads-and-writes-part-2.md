@@ -154,7 +154,7 @@ checked by loops, a count with no reads. **A reading**, on WLK's exact walk; it 
   a thing at its distance, not to the observer.
 
 More standpoints and longer baselines narrow the band; nothing closes it. The DHV with every amount exact is the
-limit of the passage, not a stage of it, as Ω is the limit of its approximants: V faced is knowable, and known as an exact amount
+limit of the passage, not a stage of it: V faced is knowable, and known as an exact amount
 only at the limit (§1, "Four things").
 
 **The thing itself as H.** The thumb can be set to the very thing whose size is wanted. *As the unit*: the thing is drawn
@@ -1390,7 +1390,7 @@ the rulings named (Claude's, R1324; Tom: "Yes, add it and merge").
 
 **Two points, turned, and all of it.** Strip it to what it is: an extent is two points (Tom, R1131). By itself an
 extent has no geometry; the sweep and the extent together create it (Tom, R1130). Turn two points about one of them and
-the one is the pivot, pointing, the other the pick, the sweep's centre; Ω, the sweep's total, and 1/Ω follow once the vertical is known (R1591). Everything in this section and §3 follows from
+the one is the pivot, pointing, the other the pick, the sweep's centre; Ω, the sweep's total (on the chord 1.5707963…, the vertical reached at h = 0; π/2 its name in the angle's chart), and 1/Ω, the law's height at home, follow from it (R1591, R1633). Everything in this section and §3 follows from
 that turn and one reading, the pointing's slope s = v/h, with no angle, no trigonometric function, no circle drawn, no V
 and no unit:
 
