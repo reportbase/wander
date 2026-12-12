@@ -1360,7 +1360,7 @@ median and the absence of any mean are what a read with no breadth in it is.
 
 The human is all of these at the same time, not by turns: it reads the universe, faces the apple and is faced by it, and
 what it holds in the hand or draws it holds as a representation. The apple has the facings and never the DHV. So s × 1/s = 1 is
-not two parties meeting but one observer's two facings, faced one at a time, and the 1 is its own thumb, which it has without the total.
+not two parties meeting but one observer facing V and facing away (R1435), and the 1 is its own thumb, which it has without the total.
 
 Only a write holds V whole; parallax narrows the band toward it and never closes it (§6, "Extents come by degrees"). Euler's identity is the hinge: the
 turn's end, endless in the read's chart (s → ∞), is one named point, −1, on the landing points, and a named point is what
@@ -1391,8 +1391,8 @@ counts and corners").
 - *Heat* and *paint* are pictures, for the read's density and for what it meets, and are not leaned on; *address* only as a computing metaphor or for a count of K
   places at the heat's quantiles (§5).
 - Facing V is the near reading s, facing away from V the far reading 1/s; their product 1 is no facing, one thumb
-  (§9, "Facing V and facing away from V"). Ω names the sweep's total (defined before §1, R1524; R1591); written as numbers, Ω and 1/Ω are the
-  DHV's totals, π/2 the heat's total and 2/π the mean share, held by no read or count. With the picked point turned a quarter turn about the point taken (the DHV's drawing, R1637), Ω is the sweep's total and 1/Ω the law's height at the pivot, both needing the vertical (R1591)
+  (§9, "Facing V and facing away from V"). Ω names the sweep's total (defined before §1, R1591); named π/2 and 2/π, Ω and 1/Ω are the
+  DHV's numbers, the heat's total and the mean share, held by no read under those names (on the chord the total is had as 1.5707963…, R1633). With the picked point turned a quarter turn about the point taken (the DHV's drawing, R1637), Ω is the sweep's total and 1/Ω the law's height at the pivot, both needing the vertical (R1591)
   (§9, "The two points: Ω and 1/Ω"). Ω and the one-length circle are the dual hemispherical vantage's, from no
   standpoint, nothing to do with reads and writes.
 - The Cauchy has no near and no far; the thumb lays them over the read as an overlay (§5).
