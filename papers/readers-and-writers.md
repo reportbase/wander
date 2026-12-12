@@ -107,7 +107,7 @@ for and not found are marked (R1530).
 | When faces cancel (Funk–Hecke: exact, approximate, failure) | Construction | "Proposition (when faces cancel)"; `runs/qfc/cancel.py` |
 | Born's weight is the stage's heat at one slope of the half-angle sweep | Construction (an identity); calling it the stage a Reading (R1626) | "One cycle, one stage, many plays"; physics §8.1 |
 | A direction from two parts carries the turn's weight (LIGO, KiDS) | Checked [data] (FWD, ISO) | physics §9, §12.3 |
-| Gravity's numbers by the sum of faces (Newton, Mercury's perihelion, Einstein–Infeld–Hoffmann) | Reproduction [exact; Cassini, ephemerides, double pulsar] | "The thesis, met in gravity"; physics §6.4, §13.4 |
+| Gravity's numbers: by the sum of faces in the linear regime (Newton, linearized GR, the moving lens); by the whole-sphere Green's function at first nonlinear order (Mercury's perihelion, Einstein–Infeld–Hoffmann) | Reproduction [exact; Cassini, ephemerides, double pulsar] | "The thesis, met in gravity"; physics §6.4, §13.4 |
 | The engines (pool, swarm, Boris step, Sedov–Taylor on a logarithmic scale) | Reproduction [simulation, data]; the Boris step as tangent addition Searched | physics §10 |
 | The read–write cycle is what happens in the world | Hypothesis; its handle the tick's bound, Checked (TCK: Mercury, the double pulsar) | "The central hypothesis" |
 | Where the SHV is preferred, at the size measured | Checked [simulation, data], each at its size (R1627); elsewhere ties | "Where the SHV is preferred" |
@@ -441,7 +441,7 @@ the turn reaches the horizon: of all rational half-slopes only 0 and 1 ever come
 heat becomes the law (1/Ω)·1/(1 + s²), totalling 1. So Ω is the sweep's total and 1/Ω the law's height at the pivot (R1591), and they multiply to 1 (§9, "The
 two points: Ω and 1/Ω"). That the product is 1 is arithmetic; that Ω and 1/Ω sit at the two points, the pick the sweep's
 centre and the pivot pointing, is the paper's reading. Written as π/2, Ω is the DHV's total, which no read holds or tends to and no count
-reaches (R1524, R1633); the read has the sweep, and its total as that integral, never as π/2. Nothing performs the
+reaches (R1524, R1633); the read has the sweep; what it never has is the total, as a number or as π/2 (R1639). Nothing performs the
 multiplication: the thumb is 1 in itself, and Ω and 1/Ω say how the sweep stands to it (R1389).
 
 **9. Turns compose.** One turn after another composes by s ⊕ a = (s + a)/(1 − sa), in fractions and exactly; the
@@ -525,7 +525,7 @@ what picking does, since the leg's length changes with the direction picked and 
 one derivation, the less clean one, and it is the logically correct one: the thumb is the distance assigned to the pick
 and kept by the turn, and the legs are derived. The fractions the leg gave are not lost: they are the readings, ratios
 of the legs, and the line they are laid on (step 5). Dividing by a leg is the same division as "The paper in one
-equation" (§1): x² + y² + z² = r² divided by one coordinate is 1 + s² + s₂² = (r/x)², done to the readings, never to
+equation" (§2): x² + y² + z² = r² divided by one coordinate is 1 + s² + s₂² = (r/x)², done to the readings, never to
 the thumb.
 
 *Is the hypotenuse the radius?* "Radius" is the DHV's word for it (R1110): drawn from no standpoint, the hypotenuse is
@@ -1143,7 +1143,7 @@ Two further objections to the angle form, Tom's, are not preference. The first a
 "arctan conflates the sweep to make it look like an index." It takes the sweep from home to a direction, the ordered fan
 with everything between, and hands back one number, so the sweep looks like a slot gone to. That is what the arctangent
 is: an integral. θ = arctan s = ∫₀ˢ du/(1 + u²) is the accumulated measure of the sweep from home to s (the Cauchy's heat, §3), read
-against its completed total ∫₀^∞ du/(1 + u²) , named π/2 in the angle's chart, the DHV's (R1524, R1633). A slope s = v/h is a local relation, had at the standpoint with nothing
+against its completed total ∫₀^∞ du/(1 + u²), named π/2 in the angle's chart, the DHV's (R1524, R1633). A slope s = v/h is a local relation, had at the standpoint with nothing
 summed; an angle is a total over the fan from home, which is why it reads as an index, as though the turn were a dial
 already completed whose slots can be gone to from outside, as an index goes to a slot of an array whose length is known
 (without N there is no index, §6). What arrives at a standpoint is the pair [h : v], unintegrated, and its own composition
@@ -1396,7 +1396,7 @@ counts and corners").
   places at the heat's quantiles (§5).
 - Facing V is the near reading s, facing away from V the far reading 1/s; their product 1 is no facing, one thumb
   (§9, "Facing V and facing away from V"). Ω names the sweep's total (§3, "The sweep, its map and its total", R1591); named π/2 and 2/π, Ω and 1/Ω are the
-  DHV's numbers, the heat's total and the mean share, held by no read under those names (on the chord the total is a proper integral, both ends reached and no ∞ declared, a completion named π/2 in the angle's chart; R1633, R1639). With the picked point turned a quarter turn about the point taken (the DHV's drawing, R1637), Ω is the sweep's total and 1/Ω the law's height at the pivot, both needing the vertical (R1591)
+  DHV's numbers, the heat's total and the mean share, held by no read (on the chord the total is a proper integral, both ends reached and no ∞ declared, a completion named π/2 in the angle's chart; R1633, R1639). With the picked point turned a quarter turn about the point taken (the DHV's drawing, R1637), Ω is the sweep's total and 1/Ω the law's height at the pivot, both needing the vertical (R1591)
   (§9, "The two points: Ω and 1/Ω"). Ω and the one-length circle are the dual hemispherical vantage's, from no
   standpoint, nothing to do with reads and writes.
 - The Cauchy has no near and no far; the thumb lays them over the read as an overlay (§5).
@@ -2416,7 +2416,7 @@ of the following is cited from memory and is to be checked against its source.
   elements born one at a time, each above some earlier ones, "order plus number equals geometry". Similar: a pool of
   discrete events growing one at a time, order before metric. Different: no read and no focus; a new element is placed by
   a random growth law, not by a standpoint's read of the pool.
-- *Gibson* (1979): the ambient optic array, the light at a point carrying the layout around it (§3). Similar: the read's
+- *Gibson* (1979): the ambient optic array, the light at a point carrying the layout around it (§4, "The hand"). Similar: the read's
   side, the hemisphere painted. Different: it is about perception, and says nothing of writes.
 
 What the series adds to these is not the cycle, which they have in many forms, but its sorting by a test: a read is what
@@ -2434,7 +2434,7 @@ cancel, give Newton's field, Gauss and Poisson with no inverse square put in (GE
 and light bent twice the Newtonian angle, matching Cassini (TNS); and the moving lens (QFC). At the first nonlinear
 order, worked with the whole-sphere Green's function rather than the faces' sum, come Mercury's perihelion, β = 1 (PRH),
 and the Einstein–Infeld–Hoffmann equations with the double pulsar's periastron advance (TWB). Every number is the
-classical one; none is new and none differs. The roads part in what each needs: no π in the field, the metric, the
+classical one; none is new and none differs. In the linear regime the roads part in what each needs: no π in the field, the metric, the
 coupling or the bend, π entering only where a total over directions is declared; one hemisphere per face, never the
 sphere held whole; the bend closing algebraically. That is the SHV's case at the size measured (R1625). Both roads stop
 where the tensor and the second-order source are put in rather than derived, short of radiation and strong fields. The
