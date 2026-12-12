@@ -577,6 +577,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   record it."): the DHV's case for itself, in geometry: one read has no scale, the SHV builds it from several reads; the
   DHV has it by definition, V = H the radius of one figure held whole; defined, not read, off by V*/H. *Reads and
   Writes* gains "Scale: from several reads, or by definition"; physics §13 a paragraph under the reconciliation's bullet.
+  R1636 (12 Dec 2026, Tom: "the point of that shage is the same regardless.  each play can then be understood in it's
+  own terms.", then "Yes, record it."): the stage has one geometry, the same under every play; each play has its own
+  (array, black hole, pool table, spin), understood in its own terms; the DHV's sphere makes each play's geometry the
+  geometry. *Reads and Writes* gains "The stage's geometry and the plays'"; physics §13 extends "It merges stage and play".
   The v59 review's A and B (11 Dec 2026, Tom: "yes, do A and B"): *Reads and Writes* gains "Proposition (when faces
   cancel)" after "The aggregation law" (exact, approximate, failure; `runs/qfc/cancel.py` and `cancel.txt`: Legendre
   coefficients of the spin and Lambert faces, spreads on the five solids) and two paragraphs in "The central premise"

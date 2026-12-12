@@ -478,6 +478,20 @@ not the geometry's and not the universe's: the stage is laid by any two points t
 What joins them is the stage and the pool, nothing more. Both lay what is even over directions from a point (§7,
 "Cauchy, then the inverse square, then gravity"). Both act on the one pool of writes: what a pull's read writes is what a look meets, and a look's writes are among what a pull's payload sums. The evidence below is sorted by which play it bears on.
 
+*The stage's geometry and the plays'* (R1636; Tom: "the stage has a geometry,  the play has a geometry.  the shv keeps
+them separate so they can't be conflated.   but it's more than that, different plays have different geometry, black
+holes or arrays for example.", then "the point of that shage is the same regardless.  each play can then be understood
+in it's own terms."). The stage has one geometry, the same whatever is played: the relation space between h and v that
+the thumb sets up, its Cauchy weight, one face, no scale, the corner at the median (R1560, R1633). That sameness is its
+point. Each play has a geometry of its own and is understood in its own terms: an array as K discrete slots at even
+steps of the turn, a count with order and neighbours (R1575, R1629); a black hole as its curved metric, its event
+horizon at a radius and its bent light paths (the event horizon the play's, never the stage's horizon, the vertical
+slope); the pool table as a rectangle with cushions, pockets and contacts; a spin as its state, met as ρ (R1557,
+R1626). The SHV keeps stage and play apart so they cannot be conflated, and no play is reshaped to fit another's
+geometry. The DHV's one sphere, with its scale by definition (R1635), must carry every play, and where a play's
+geometry differs it makes that geometry the geometry: general relativity's curvature as space itself (R1626), a
+discrete array laid on a continuum to be placed at all. That is R1634's merge, once per play. A reading.
+
 *Where a pull's lack of face comes from* (R1621; Tom: "Each discrete thing concists of discrete things.  That's were the no facing comes from..   but let's say when you get down to the    smallest discrete thing, it has a facing and is an shv and uses cautchy to focus the take."). Each discrete thing consists of discrete things. A
 composite's pull is its parts' faced reads, their payloads summed, and summed over every orientation the faces cancel: Lambert's cosine
 over every orientation is π in every direction (RAD), so what is left has no face, holds both hemispheres and carries an
