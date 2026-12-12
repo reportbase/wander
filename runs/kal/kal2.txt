@@ -1,0 +1,42 @@
+== Part A: K slots on a plane, read through a face
+A1 K=8: Lambert rings' shares off 1/K by 2.8e-17; r_j r_(K-j) - 1 at most 1.1e-16; plain count's edges: |r_j r_(K-j) - 1| at least 2.0876 for 0<j<K/2, median edge 1.732050807569 (sqrt3 1.732050807569)
+A1 K=32: Lambert rings' shares off 1/K by 6.9e-17; r_j r_(K-j) - 1 at most 1.1e-16; plain count's edges: |r_j r_(K-j) - 1| at least 2.0052 for 0<j<K/2, median edge 1.732050807569 (sqrt3 1.732050807569)
+A1 K=128: Lambert rings' shares off 1/K by 7.6e-17; r_j r_(K-j) - 1 at most 2.2e-16; plain count's edges: |r_j r_(K-j) - 1| at least 2.0003 for 0<j<K/2, median edge 1.732050807569 (sqrt3 1.732050807569)
+A1 K=512: Lambert rings' shares off 1/K by 1.2e-16; r_j r_(K-j) - 1 at most 2.2e-16; plain count's edges: |r_j r_(K-j) - 1| at least 2.0000 for 0<j<K/2, median edge 1.732050807569 (sqrt3 1.732050807569)
+A2 K=8: shares by quadrature vs closed form, max diff 8.3e-17; deficit 0.181830 bits (closed form 0.181830)
+A2 K=32: shares by quadrature vs closed form, max diff 1.3e-16; deficit 0.206307 bits (closed form 0.206307)
+A2 K=128: shares by quadrature vs closed form, max diff 1.5e-16; deficit 0.208595 bits (closed form 0.208595)
+A2 K=512: shares by quadrature vs closed form, max diff 1.5e-16; deficit 0.208785 bits (closed form 0.208785)
+   limit log2(pi/e) = 0.208801
+A3 Lambert K=8: K*E Cauchy slots 1.12270, Lloyd best 1.10224 (118 iterations), Lambert's rings 1.20844; pi^2/8 1.23370; Cauchy/best - 1 = 0.01857; rings/Cauchy 1.0764
+A3 Lambert K=32: K*E Cauchy slots 1.20459, Lloyd best 1.19677 (1176 iterations), Lambert's rings 1.55494; pi^2/8 1.23370; Cauchy/best - 1 = 0.00654; rings/Cauchy 1.2908
+A3 Lambert K=128: K*E Cauchy slots 1.22633, Lloyd best 1.22417 (11037 iterations), Lambert's rings 1.90151; pi^2/8 1.23370; Cauchy/best - 1 = 0.00177; rings/Cauchy 1.5506
+A3 Lambert K=512: K*E Cauchy slots 1.23185, Lloyd best 1.23130 (75067 iterations), Lambert's rings 2.24808; pi^2/8 1.23370; Cauchy/best - 1 = 0.00045; rings/Cauchy 1.8250
+   gap Cauchy/best - 1 over K=32,128,512: 0.00654 0.00177 0.00045; rings/Cauchy 1.2908 1.5506 1.8250
+A3 plain count K=512: Lloyd best K*E 1.71545 (16694 iterations) against B(1/2,1/4)^2/16 = 1.71880
+
+== Part B: K slots across cycles
+B2/B3 K=2: I_K quadrature 0.405284735 closed 0.405284735 (share 81.05695%); rank V quadrature 2.467401100 closed 2.467401100
+B2/B3 K=4: I_K quadrature 0.474820602 closed 0.474820602 (share 94.96412%); rank V quadrature 2.116695506 closed 2.116695506
+B2/B3 K=8: I_K quadrature 0.493607415 closed 0.493607415 (share 98.72148%); rank V quadrature 2.050135761 closed 2.050135761
+B2/B3 K=16: I_K quadrature 0.498395682 closed 0.498395682 (share 99.67914%); rank V quadrature 2.034488929 closed 2.034488929
+B2/B3 K=32: I_K quadrature 0.499598534 closed 0.499598534 (share 99.91971%); rank V quadrature 2.030635458 closed 2.030635458
+B4 rational K=None: T*Var(ln c-hat) 1.8787 predicted 2.0000 (-0.061); mean ln c-hat +0.00036
+B4 grouped  K=2: T*Var(ln c-hat) 2.3649 predicted 2.4674 (-0.042); mean ln c-hat +0.00037
+B4 grouped  K=4: T*Var(ln c-hat) 2.0009 predicted 2.1061 (-0.050); mean ln c-hat +0.00038
+B4 grouped  K=8: T*Var(ln c-hat) 1.9153 predicted 2.0259 (-0.055); mean ln c-hat +0.00035
+B4 grouped  K=16: T*Var(ln c-hat) 1.8885 predicted 2.0064 (-0.059); mean ln c-hat +0.00036
+B4 grouped  K=32: T*Var(ln c-hat) 1.8829 predicted 2.0016 (-0.059); mean ln c-hat +0.00035
+B4 rank     K=2: T*Var(ln c-hat) 2.3649 predicted 2.4674 (-0.042); mean ln c-hat +0.00037
+B4 rank     K=4: T*Var(ln c-hat) 2.0133 predicted 2.1167 (-0.049); mean ln c-hat +0.00038
+B4 rank     K=8: T*Var(ln c-hat) 1.9442 predicted 2.0501 (-0.052); mean ln c-hat +0.00035
+B4 rank     K=16: T*Var(ln c-hat) 1.9216 predicted 2.0345 (-0.056); mean ln c-hat +0.00036
+B4 rank     K=32: T*Var(ln c-hat) 1.9188 predicted 2.0306 (-0.055); mean ln c-hat +0.00035
+B5: median running mean at n = 1e3, 1e4, 1e5: 5.2064 6.6574 8.1641; rise per decade 1.4510 1.5067 (predicted (2/pi) ln 10 = 1.4659)
+
+A1: not killed
+A2: not killed
+A3: not killed
+B2,B3 closed forms: not killed
+B4: not killed
+B5: not killed
