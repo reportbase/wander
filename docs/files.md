@@ -611,6 +611,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   chord's total is a proper integral, both ends reached and no ∞ declared, but its value is the one chart-free number the
   angle's chart names π/2; "1.5707963…, with no π" and "the read has the total" were taken out of both parts, the physics
   paper and CLAUDE.md. The thumb, the reference gap, is no write; a link carried between pivots is (refining R1126).
+  The essays were swept the same day (Tom: "sweep the essays"): essay 41's total now a completion, π paid once at it;
+  essay 26's thumb no write; essay 21 given a dated correction note. Few needed it: the essays never took R1633's "no π".
   The consolidation of *Reads and Writes*' opening (12 Dec 2026, Tom: "make a consolidation plan", then "yes, proceed",
   "yes", "yes", "yes"; `plans/rw-consolidation-plan.md`, PRs 991–994): the Abstract and "What kind of claim each is" now
   open the paper, then the front matter, the foundation, the central premise, "The two vantages' declarations" (a new
