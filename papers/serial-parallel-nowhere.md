@@ -7944,6 +7944,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   vantage's; R1322's "never as something performed" stands (and R1332, R1346). Carried into *Reads and Writes* (a bold
   paragraph after R1591's). Exact arithmetic; no data.
 - **R1591** (8 Dec 2026; Tom: "Omega and 1/Omega emerges from the integration and derivative of that sweep.   The sun of relation space between vertical and horizontal.   But the shv does not know the vertical."; then, to Claude's reading (Ω the heat summed home to horizon, 1/Ω the scaled
+  *(12 Dec 2026: "the total needs the vertical, which the SHV does not know" refined by R1633: on the chord the vertical is h = 0, an ordinary end of [0, 1], reached by a finite integral with nothing declared, and the relation space integrated is 1.5707963…; what the read lacks is the vertical as s = ∞ declared and the total's name π/2. Carried into *Reads and Writes* ("The foundation", "Ω is the sweep's total", the gradient paragraph) at Tom's "yes", after an outside review flagged the passages as left behind.)*
   law's slope at home, both needing the far end; R1524's "the sweep is Ω", R913 and R1110 to be read so), "Yes, record
   it"): **Ω and 1/Ω come out of the sweep by integration and derivative**: ∫₀^∞ ds/(1 + s²) = π/2 = Ω, the whole
   relation space from horizontal to vertical; (d/ds)(arctan s / Ω) at s = 0 = 1/Ω. **The SHV does not know the vertical**

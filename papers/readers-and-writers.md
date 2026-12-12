@@ -53,8 +53,10 @@ Calculus does three jobs here:
   the angle's, with no π.
 - **The chain rule is the change of chart.** It carries ds/(1 + s²) to dh/(h² + v²) and to 2dt/(1 + t²). The four forms
   are the same idea because they are charts of one weight.
-- **The integral is the declaration.** Summed from horizontal to vertical the weight is π/2 in every chart. This is the
-  one quantity no chart changes, and it needs the vertical, which a read does not hold (R1603). The arctangent is
+- **The integral is the same in every chart.** Summed from horizontal to vertical the weight is 1.5707963… in every chart,
+  the one quantity no chart changes. On the chord both ends are ordinary points of [0, 1]: the vertical is h = 0, reached
+  by a finite integral, ∫₀¹ dh/(h² + v²), with nothing declared; π/2 is the number's name in the angle's chart, where the
+  vertical sits at s = ∞ and must be declared (R1633, refining R1603). The arctangent is
   transcendental only because it is an integral; its derivative, the heat, is rational. The fundamental theorem joins
   the two only when both ends are held, so it is never the identities' 1 (R1593).
 
@@ -170,7 +172,7 @@ vertical, had only once the vertical is known, which the SHV does not know.) Ω 
 horizontal, to vertical, all given at once, a density map, not a path (R1584). It is not π/2 and not 45°. A read has a pivot and a picked point, nothing more (R1633): their gap is the thumb, no H
 picked and no V, so no reading is placed against V, and nothing in a read is counted against a whole. No π and no limit enters a continuous read. Integrated
 over the relation space the thumb sets up, on the chord ∫₀¹ dh/(h² + v²) with v = 1 − h, both ends reached, the sweep
-comes to 1.5707963…, with no π and no vertical declared (R1633); π/2 is that number's name in the angle's chart, the dual
+comes to 1.5707963…, with no π, the vertical reached at h = 0 and nothing declared (R1633); π/2 is that number's name in the angle's chart, the dual
 hemispherical vantage's, and no read writes it. So the read's own forms carry no
 constant: the slope s, the heat 1/(1 + s²) before any normalizing, composition s ⊕ a, and the corner as the fixed point
 of s ↦ 1/s. Wherever this paper still writes Ω or 1/Ω as a number (the Cauchy's coefficient 1/Ω, the corner's Ω/2 each
@@ -241,17 +243,20 @@ array of buttons laid on the Cauchy's turn, R1574; the payload-free pages, where
 The densities are the stage; what fills them is the play (R1560). The older wording, the trace and the pivot, is
 the sweep and the pivot from here on; where a quoted ruling says "trace", it means the sweep.
 
-**Ω is the sweep's total, and the total needs the vertical.** (R1591; Tom: "Omega and 1/Omega emerges from the integration and derivative of that sweep.   The sun of relation space between vertical and horizontal.   But the shv does not know the vertical."; then "Yes, record it".) The
+**Ω is the sweep's total.** (R1591, refined by R1633; Tom: "Omega and 1/Omega emerges from the integration and derivative of that sweep.   The sun of relation space between vertical and horizontal.   But the shv does not know the vertical."; then "Yes, record it".) The
 sweep is the density map; Ω and 1/Ω come out of it by integration and derivative. Summed from home (s = 0, all
 horizontal) to the horizon (s → ∞, all vertical), the heat 1/(1 + s²) totals Ω, π/2 as a number: the whole relation
 space between horizontal and vertical. Scaled by that total, the law's slope at home is 1/Ω: (d/ds)(arctan s / Ω) at
-s = 0 is 1/Ω, the height of the law there. Each needs the other, the scaling the total and the total the far end. But
-the SHV does not know the vertical (it has no V, R1578), so it holds neither as a number: it holds the heat map,
-unnormalized (R1540), and its thumb. The total and its inverse are had where the vertical is known: by the DHV, which
-declares V = H (R1577), or in a completed shape held whole (R1580). This is R1113's split (the pivot the derivative,
+s = 0 is 1/Ω, the height of the law there. Each needs the other, the scaling the total and the total the far end. In the
+slope the far end is s → ∞, which the SHV does not know as a place (it has no V, R1578). On the chord it is h = 0, an
+ordinary end of [0, 1]: the vertical reached, nothing declared, and the relation space integrated there is 1.5707963…
+with no π (R1633). So the read has the total as that integral, and the heat map, unnormalized (R1540), and its thumb;
+what it never has is the total as π/2, the name the angle's chart gives it, which the DHV has by declaring V = H (R1577),
+or a completed shape held whole (R1580). This is R1113's split (the pivot the derivative,
 the sweep's heat summed the integral) with its condition named. Where this paper earlier said "the sweep is Ω"
-(R1524, R1590) it means: the sweep is the density map, Ω its total, had once the vertical is known; R913's "never
-call Ω a total" means a total the read does not have.
+(R1524, R1590) it means: the sweep is the density map, Ω its total, had by integrating the relation space to its
+ends (on the chord, h = 0 to 1; R1633); R913's "never call Ω a total" means a total as π/2, the angle's name, which the
+read does not have.
 
 **The identities hold whatever the total.** (R1592; Tom: "Think about it,  the sum of V to H relation space is  a total, shv does do consider totals, yet it uses the identities to cancel out the facing from the true discrete value of the thumb."; then, of the wording that keeps R1322, "Yes, record the
 first one".) The sum of the H-to-V relation space is a total, and a read holds no total. It needs none: the identities
@@ -305,8 +310,8 @@ the read (R1458).
 **Gradients: the read has the rate, not the potential.** (R1597; Tom: "The first thing that comes to mind under this new framing is gradients."; then, to Claude's
 reading, "Yes, record it".) The first thing the framing makes simpler is the gradient. A gradient is a rate, and a read
 has rates exactly: on the stage the heat per unit of slope is 1/(1 + s²) at every slope, and its gradient,
-−2s/(1 + s²)², is had the same way, at once over the whole map (R1541). A potential is a total from the far end, fixed
-only up to a constant, and like Ω it needs the vertical (R1591, R1593); physics measures gradients (a force, a field)
+−2s/(1 + s²)², is had the same way, at once over the whole map (R1541). A potential is a total from the far end of distance, fixed
+only up to a constant, and that far end, unlike the vertical on the chord, is no end of a finite span (R1593, R1633); physics measures gradients (a force, a field)
 and carries potentials as bookkeeping with a constant left free. A gradient belongs to a chart (R1539): per unit of
 slope the stage's is zero at home and steepest at s = 1/√3, where it is −9/(8√3) ≈ −0.6495; per unit of ln s the heat
 is ½ sech(ln s), whose gradient is zero at the corner. Name the chart with the gradient. The stage's gradient is the
@@ -711,7 +716,8 @@ Both vantages are built from three pieces: two unit relations, h and v, and the 
 the chord h + v = 1, the arc h² + v² = 1, the square max(h, v) = 1 and the exchange x · 1/x = 1, and how the parts stand
 decides which. One weight lies on the relation space h to v, and the chain rule carries it between the charts. The
 derivative (the heat) is rational in every chart but the angle's, and the integral is the same in all: the relation
-space integrated, on the chord ∫₀¹ dh/(h² + v²), is 1.5707963…, with no π and no vertical declared, and π/2 is that
+space integrated, on the chord ∫₀¹ dh/(h² + v²), is 1.5707963…, with no π, the vertical reached at h = 0 and nothing
+declared, and π/2 is that
 number's name in the angle's chart (R1633). The DHV takes the angle, the one chart that flattens the weight by making every point transcendental, and so pays π at every point.
 The SHV keeps every point rational and has the total as that number; π enters only where the total is named in the angle's chart (R1619, R1633). Each piece is classical; the assembly is not
 found stated, and it is what this paper offers ("The foundation"). What follows is the SHV's arrangement.
@@ -782,7 +788,8 @@ the *sweep* itself, the whole density map, centred on the pick (R1590; the older
 is retired). The pick breaks the lone pivot's
 sameness: it is what the facing, the heat (step 5), the corner and the split into near and far (step 10) are built
 about. The distance between them is not
-measured but assigned: it is the thumb, H, held at arm's length, so whatever is picked is one thumb off (Tom, R1156).
+measured but assigned: it is the thumb, the gap from the pivot to the point picked (H its length, a writer's name; R1633),
+so whatever is picked is one thumb off (Tom, R1156).
 Having a length, the thumb is a write (Tom, R1126); it is the one given length, and what the rest of this section keeps
 (Tom, R1154). Picking sets the hypotenuse, not a leg (Tom, R1170): the thumb is the distance from the pivot to the
 pick. The pick gives the picked point three numbers, h, v and depth, where a write would give x, y and z in a unit (Tom,
@@ -2389,8 +2396,8 @@ because the band's hard edges fall between the Cauchy's slots, so the mirror pai
 H·tan(jπ/2K): H is the one length in it, and the edges pair as mirrors whose product is H², so H is its centre in
 levels and its size. K sets its reach, from about H·π/(2K) to about H·2K/π, the last address: 2 ln cot(π/2K) levels,
 8.80 at K = 128, about 0.4K² end to end, finest at the corner. Doubling K adds about ln 2 of reach each side; doubling
-H moves the whole cull out a level. Of a read's two numbers only H carries a unit (the zoom, R226), and for a physical
-object H is its own extent (R1628): the lighthouse's cull is centred on its distance y. N gives it no size.
+H moves the whole cull out a level. Of the cull's two numbers only H, the thumb's length as a writer names it (R1633), carries a unit (the zoom,
+R226), and for a physical object H is its own extent (R1628): the lighthouse's cull is centred on its distance y. N gives it no size.
 
 **A discrete capacity holds infinity** (Tom, R1630: "the cauchy let's a discrete read  capacity  read infinity."). The
 last of the K slots' edges is the horizon itself, s = ∞: infinity is a place in the layout, the end of the half turn,
