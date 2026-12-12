@@ -16,6 +16,11 @@ reading, Ω the total, stands with that condition named; the note of 6 December 
 to the DHV and keeps it from the read, and where it says "Ω is the sweep itself", read "the sweep is the density map,
 Ω its total". The title changed with this note; it was "Omega: the sweep, not its total".
 
+**Correction, 12 December 2026 (R1633, R1639).** On the chord h + v = 1 the vertical is an end, h = 0, so the integral
+∫₀¹ dh/(h² + v²) is proper, with nothing at infinity to declare; its value is still a completion (the arctangent or a
+limit), the one chart-free number the angle's chart names π/2, and no read has it as a number. Where the notes say the
+total is had only with the vertical, read: on the chord the vertical is reached, and the total is a completion.
+
 **Correction, 6 December 2026 (R1524).** This essay was built on Ω as the sweep's total, π/2 given its own name.
 That is withdrawn. Ω is the sweep itself, the heat over every slope from the thumb picked, horizontal, to vertical, given at once, a
 density map and not a path: not π/2 and not 45°. A read has only the thumb (no H held, R1633); V is not known, so no reading is

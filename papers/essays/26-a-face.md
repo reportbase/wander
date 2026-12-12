@@ -288,9 +288,9 @@ the turn; the readings, multiplied, carry none, as facing V and facing away from
 So which is the read and which the write? Not Ω the write and 1/Ω the read. Both ends belong to the read: it has a
 face, and its one sweep has the pivot pointing (1/Ω) and the sweep itself, centred on the pick (Ω). The write has no face, and what has no
 face is what the two ends leave together, 1, one thumb (Tom, R1322). Put the other way round: the sweep and the pivot
-are the read of the write's thumb (Tom, R1323). The thumb is the write, the faceless 1; read, it parts into two faced
-ends, and s × 1/s = 1 and Ω × 1/Ω = 1, holding whatever s is and whatever the total is, leave the write it read: the
-read has the thumb's true discrete value though it holds no total, and nothing performs the cancellation (R1592). The thumb is never Ω; Ω is the sweep's total, π/2, had only with the vertical, the DHV's and never the read's (R1524, R1591).
+are the read of the write's thumb (Tom, R1323). The thumb is the faceless 1, the reference gap, not itself a write (R1639: a link carried between pivots is a write); read, it parts into two faced
+ends, and s × 1/s = 1 and Ω × 1/Ω = 1, holding whatever s is and whatever the total is, leave the 1 it read: the
+read has the thumb's true discrete value though it holds no total, and nothing performs the cancellation (R1592). The thumb is never Ω; Ω is the sweep's total, a completion with the vertical (on the chord a proper integral, h = 0 reached), named π/2 in the angle's chart, the DHV's and never the read's (R1591, R1639).
 
 What, then, are e and π doing in e^(iπ)? They are the dual hemispherical vantage's way of writing the same sweep, as its quarter turn: π measures it as
 an angle on a circle drawn whole, where the landing goes halfway round, and e writes turning as a power. They arrive as a

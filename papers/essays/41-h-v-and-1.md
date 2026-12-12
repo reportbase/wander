@@ -64,8 +64,10 @@ These are not four weights. Calculus shows they are one:
   carry exactly. That is why the forms keep turning out to be "the same idea": they are one weight seen in different
   coordinates.
 - **The integral is the total.** Summed from horizontal to vertical, the weight comes to **π/2** in every chart. Nothing
-  the chain rule does can change it. But it needs the vertical, the far end, and one standpoint does not hold the far
-  end. π is that integral, declared.
+  the chain rule does can change it. On the chord the far end, the vertical, is an end, h = 0, and the integral is proper,
+  nothing at infinity to declare (R1633); but evaluating it needs the arctangent or a limit, so the total is a completion,
+  the same number in every chart, which the angle's chart names π/2. Writing it 1.5707963… renames it; π is that
+  integral, completed (R1639).
 
 ## 3. Where π is paid
 
@@ -76,7 +78,7 @@ is θ = arctan s, and the arctangent is an integral. So in the angle chart every
 DHV pays π at every point.
 
 Every other chart keeps every coordinate rational: a slope, a share of a sum, a half-slope. In those charts the weight
-bends, and the bend is the heat, rational. π then appears once, when the total is declared, and not before. The SHV pays
+bends, and the bend is the heat, rational. π then appears once, at the total, a completion, and not before (R1639). The SHV pays
 π once, or never.
 
 So the choice is a trade: **a flat weight or rational points, never both.** The DHV chose the flat weight. It had good
@@ -95,7 +97,7 @@ The classical routes to π are the same pieces, each in one chart:
 
 Put together, the package reads like this. Two unit relations and a 1, in four forms decided by how the parts stand. One
 weight on the relation space between them, its derivative rational and the read's, carried between forms by the chain
-rule. One total, π/2, the integral, the same in every chart and declared with the vertical. The DHV takes the angle and
+rule. One total, π/2, the integral, the same in every chart, a completion with the vertical. The DHV takes the angle and
 pays π at every point; the SHV keeps the points rational and pays π once.
 
 Under that package sit a lens, a collision, a moving clock, a quantum state, a polarizer, a pane of glass, a lever, a
@@ -111,7 +113,7 @@ was not exhaustive, and the essay claims no more than that.
 ## 5. What is and is not shown
 
 Checked, in exact arithmetic (FRM parts C, F and D):
-- the chord's weight, with its median at the corner and its total π/2 only when declared;
+- the chord's weight, with its median at the corner and its total π/2 only when completed;
 - the seventeen laws in their forms;
 - the chain rule's carries between charts;
 - every chart's total;
