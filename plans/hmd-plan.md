@@ -77,3 +77,47 @@ H₀: both estimators assume no shared systematic, which Chen and Ratra's subgro
 ## Runs
 
 (Results below this line.)
+
+### Run 1 (12 December 2026; Tom: "yes", to running HMD on Huchra's list)
+
+`runs/hmd/hmd.py` → `runs/hmd/hmd.txt`. The list fetched 12 December 2026: sha256
+`072d2180bf11ef182023898ee1a503ca145908fc9c38d58790c741b4d73a3643`, 72,534 bytes (not committed).
+
+**A fault in the first execution, fixed before the verdicts.** The script as first run did not follow the parsing rule
+above in two ways: its date pattern refused a year written with a bare trailing point ("1958."), and it required at
+least one error field, though the rule keeps a line with no error for the median. It took 549 lines (median 68, range
+67–69; M3 killed by the floor, which moved the weighted mean +0.67). Both were brought to the rule as written, and the
+verdicts below are the rule's. The first execution's numbers are kept here as the record, not as verdicts.
+
+**As the rule reads the list:** 583 data lines (26 with no error); 71 numeric-first lines not taken, every one printed
+(dated entries with no H₀, prose, "47 or 70", "60 to 70").
+
+- **M1: KILLED** (by the count). 583 data lines, 30 more than Chen and Ratra's 553, beyond the 5 allowed. The median is
+  68 and the binomial 95% range 66 to 69 (probability 0.9533), inside [66, 70] with 68 in it: the median and its range
+  are reproduced; the count is not. Chen and Ratra report all but three of their 553 with error bars; this list has 26
+  without, so the difference is at least partly lines without errors that their selection did not take (their rule
+  beyond "central values" was not stated in what was read). Mean of all 74.99.
+- **M2: not killed.** 557 with an error; |N_σ| > 2 for 25.0% (Gaussian 4.6%), > 3 for 13.8% (0.27%); median quoted σ 8.
+  χ²/dof about the weighted mean 106.08, which is the next item's doing.
+- **M3: not killed, by one line that is not an H₀.** The weighted mean is 19.74 ± 0.03, 1482 formal errors from the
+  median, and the floor at σ = 8 moves it +47.31 to 67.05. The rule takes the line "18.493 +0.033 −0.033 2002. Alves,
+  D. et al. … Hipparcos Red Clump", a distance modulus to the LMC that falls inside the rule's 10–1000; with σ = 0.033
+  it carries nearly all the weight. The verdict stands as the rule gives it. That one stray line, with an error quoted
+  as tight as any, is enough to take the weighted mean from 66 to 20, and leaves the median at 68: the plan's point, made
+  by accident rather than by the list's real spread.
+- **M4: not killed.** Primary types A 117, S 96, O 85, L 75, Z 51; dropping each moves the median −1, +1, 0, +1, +1.
+  None beyond 1 (Chen and Ratra had two cases of 2 to 4; this list's grouping by the first character of the type
+  differs from theirs).
+
+**Post hoc (not a verdict):** `runs/hmd/posthoc.py` → `posthoc.txt`, the same script with the distance-modulus line left
+out. 582 lines; median 68, range 66–69; |N_σ| > 2 24.8%, > 3 13.7%, χ²/dof 7.32; the weighted mean 66.37 ± 0.20, 8.1
+formal errors below the median, and the floor moves it +0.80, under the 2 the plan asked. On the list's real spread M3's
+second clause would fail: the weighted mean sits about 1.6 km s⁻¹ Mpc⁻¹ below the median, many formal errors off, but a
+floor on the small σ's moves it less than 1. The plan's floor size was a guess; it is not changed here.
+
+**What it shows.** A partial reproduction (R1598). The median of Huchra's final list is 68 with a 95% range of 66–69,
+Chen and Ratra's h = 0.68 (0.67–0.69) within one unit at the lower end, declaring nothing about the quoted errors; the
+quoted errors do not describe the scatter (a quarter of entries beyond 2σ, an eighth beyond 3σ); the median holds to
+within 1 when any large type group is dropped. The count differs from theirs by 30, and M1 is killed by its letter. The
+weighted mean, which declares every σ, lies 8 formal errors below the median on the list's real entries, and one stray
+entry with a tight quoted error moves it to 20 while the median does not move. Kind Q.

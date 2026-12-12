@@ -1674,6 +1674,14 @@ at 1–2, 73–76% past 2). Bailer-Jones et al.'s 16–84% interval, finite by i
 (too far in one cluster, too near in the other). Where the read's interval is finite it is the wider; the prior's
 narrowness is what its coverage pays for. Their own caveat (not for cluster members), measured as coverage: a
 reproduction. [data]
+Many published values of one quantity are the opposite case (HMD, `plans/hmd-plan.md`): the late J. Huchra's final list
+of H₀ estimates, each with its authors' quoted error. The median, which declares nothing of those errors (Gott et al.
+2001's median statistics), is 68 km s⁻¹ Mpc⁻¹ with a binomial 95% range of 66–69, Chen and Ratra's (2011) h = 0.68
+(0.67–0.69), and moves by at most 1 when any large method group is dropped. The quoted errors do not describe the
+scatter: 25% of entries lie beyond 2σ of the median and 14% beyond 3σ. The inverse-variance mean, which declares each σ,
+is 66.4, eight of its own formal errors below the median, and one stray entry in the list (a distance modulus, 18.49 ±
+0.03) takes it to 20 while the median does not move. The rule fixed beforehand counted 583 values, not their 553, which
+kills the run's first prediction by its letter. A partial reproduction. [data]
 
 A standard candle gives distance as a bounce gives size (§4.1): an amount carried in (the luminosity L, as the pull g)
 lets a count (of light, as of ticks) give a length, d = √(L/4πF). The 4π is the source's whole sphere, the dual
@@ -2509,6 +2517,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | An estimate when most of V lies far out | the median, at the corner whatever V (the exchange); the far field held at once in ratios | the mean, governed by the tails; with no finite first moment it never settles | Q | R1609, R1461 |
 | One cluster's distance from noisy parallaxes | the median parallax, negatives kept as slopes past the vertical; the same at every f, no declaration | the standard route (average the parallaxes, invert once) meets it; a per-star distance with a mean needs a declared prior, and where the parallax is weak the prior sets it, in the prior's direction (4.6 kpc against 2.4; 2.0 against 4.55); dropping ϖ ≤ 0 and averaging overshoots | N for the cluster, Q per star | PLX |
 | One star's distance from its own parallax | the interval ϖ ± kσ through the exchange, reaching ∞ where the parallax gives no upper bound; it holds the truth at its nominal rate at every f (65.6–69.3% against 68.3%), declaring nothing | a finite interval from a declared prior; at its nominal rate only where the parallax dominates, 25–52% at f ≥ 1, missing toward the prior | Q | SPX |
+| One quantity from many published values (H₀) | the median, 68 (95% range 66–69) on Huchra's 583 values, declaring nothing of the quoted errors; within 1 when any large method group is dropped | the inverse-variance mean, declaring every σ: 66.4, eight formal errors below the median, with a quarter of entries beyond 2σ; one stray entry quoted at σ 0.03 takes it to 20 | Q | HMD |
 | What quantum mechanics calls weird | the stage read: Born's weight the heat at one slope, a state the whole sweep about its pick, no value without a total, the outcome the cycle's write, the pivot a choice, the ray's one free factor the carried thumb (R1631) | a held whole expected: a point with a value, a carried mean, a total; the stage met in that frame looks strange; Bell's correlations stand in both | reading | R1557, R1590, R1605, R1620, R1626, R1631; TSR, BNT |
 
 ### 13.3 What each seam rests on
