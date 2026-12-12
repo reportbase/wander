@@ -2541,7 +2541,10 @@ stated plainly (R1625; Tom: "Withdraw r1616.  Dhv has many flaws, let's not pret
   (R1577, R1580); in gravity the whole sphere is held from no standpoint, its Green's function with 4π built in, where
   each face reads its own hemisphere (SHF, R1622). [exact]
 - **It merges stage and play.** General relativity makes the geometry the gravitational field; spin-½'s half angle is
-  given as the particle's property rather than the stage's layout (R1626; §8.1). The numbers agree. [reading]
+  given as the particle's property rather than the stage's layout (R1626; §8.1). The numbers agree. More generally the
+  stage has one geometry, the same whatever is played, and each play has its own (an array's slots, a black hole's
+  metric and event horizon, the table's rectangle, a spin's state), understood in its own terms; the DHV's one sphere
+  makes each play's geometry the geometry (R1636). [reading]
 - **It reconciles two opposites in one sphere.** Things are discrete, have scale and are held from both hemispheres;
   observation is continuous, has no scale and has one hemisphere. The DHV holds both by declaring V = H: the read is
   given a scale (the unit circle, π, totals), things are given a continuum (the angle laid over every point), and the
