@@ -91,7 +91,7 @@ antiderivative is that law for a sum.
 
 The catch is that the antiderivative does not always stay among the fractions. The derivative of a quotient of
 polynomials is a quotient of polynomials; its antiderivative, in general, is not. ∫ds/s is ln s, and ∫ds/(1 + s²) is the
-arctangent, whose total over the quarter turn is π/2. CLC drew 200 rational functions with a squarefree denominator:
+arctangent, whose total from home to horizon is π/2. CLC drew 200 rational functions with a squarefree denominator:
 none had a rational antiderivative, 0 of 200, while all 200 derivatives were rational. Hermite's reduction (1872), done
 in fractions, splits off the antiderivative's rational part exactly, and in 100 of 100 cases with repeated factors it
 left a log part that was not zero. (Run 1 said 82; I had passed improper fractions to the reduction, which expects the
@@ -158,7 +158,7 @@ does. There, N comes back.
 ## 8. The pivot and the sweep
 
 The sorting has a picture (Tom, R1113: "Does the bar extend to calculus"). Take a point, pick another one thumb
-off, and turn the picked point a quarter turn about the first (essay 26 §7). The point taken, the pivot, points: its pointing is the slope s, and it travels nothing. The point picked is the sweep's centre,
+off, and turn the picked point about the first, home to horizon (essay 26 §7). The point taken, the pivot, points: its pointing is the slope s, and it travels nothing. The point picked is the sweep's centre,
 and picking it picks the sweep. Each step ds of pointing carries heat ds/(1 + s²) (in the whole circle's drawing, the arc the
 picked point would trace; the sweep itself is not walked, R1546), so the heat per unit of pointing is
 
@@ -224,11 +224,11 @@ other (1/Ω the scaled law's height at home, Ω the heat summed to the vertical,
 The left column is the read's arithmetic: fractions, composition and one rule in three kinds. The right column is where
 a count is held or carried to a limit.
 
-The two columns hold one relation space with different facings (R1105, R1106). A facing is the quarter turn, one slope from
-all of h to all of v, with the same heat, corner and exchange in every facing. The left column stays within one facing,
+The two columns hold one relation space with different facings (R1105, R1106). A facing is the relation space from
+all of h to all of v (the DHV's quarter turn), with the same heat, corner and exchange in every facing. The left column stays within one facing,
 and so stays in fractions. The right column is a total over facings joined: the clock time a step stands for is its
 share of Ω, one facing's total; an oscillator's period is four facings, 2π/ω; Kepler's period is the whole turn, and his
-time to a point a part of it. One hemisphere is two facings, two quarter turns side by side, each with two halves, facing V and facing away from V
+time to a point a part of it. One hemisphere is two facings, two heat maps side by side, each with two halves, facing V and facing away from V
 (the near reading s and the far reading 1/s), meeting at its corner; a read holds one hemisphere, and the dual vantage holds both, four facings.
 The Cauchy is the relation, not the paint, so it is the same law in one facing, two or four; only the total changes. And it is
 the same for every shape (R1107): the curve differentiated, the orbit, the oscillator's path change the paint, never the

@@ -29,7 +29,7 @@ direction kept as a pair (§4), the corner as a register (§5), index statistics
 (§7), what the floor throws away (§8), two layouts of addresses (§9), the cull (§10), what the dual hemispherical vantage adds (§11), what
 comes free (§12), and what a machine can and cannot hold (§13).
 
-*Demos: `array-sweeps.html` (K places on the quarter turn, an array of known length beside them); `star-field.html` and
+*Demos: `array-sweeps.html` (K places on the sweep, an array of known length beside them); `star-field.html` and
 `star-field-3d.html` (N doubled, the read's view unmoved); `star-dial.html` and `wedge-browse.html` (2⁵³ − 1 items held
 at a fixed count); `depth.html` (the floor's remainder as the half-plane); `zoom.html` (H as a zoom); `fpv.html` (depth laid
 by the turn, against log depth and the standard buffer).*
@@ -329,7 +329,7 @@ given whole, and the array's K places are addresses in its layout, placed by the
 horizon. The index below is such an address. It is never the read, and the read indexes nothing (R1458); the code
 lays the addresses, and the paint fills them.
 
-**K places on the quarter turn.** The index of a direction (h, v), among K places, is its share of the turn times K:
+**K places on the sweep.** The index of a direction (h, v), among K places, is its share of the turn times K:
 
 ```js
 const turnIndex = (v, h, K) => Math.min(K - 1, Math.floor(K * (2 / Math.PI) * Math.atan2(v, h)));

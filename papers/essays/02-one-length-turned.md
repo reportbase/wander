@@ -76,7 +76,7 @@ round the arm has gone. That is what "one motion, repeated" means.
 
 ## 3. The corner
 
-On a quarter turn there is one direction that is different from all the others: 45°, where forward and up are equal and
+From straight ahead to straight up (in the DHV's drawing, a quarter turn) there is one direction that is different from all the others: 45°, where forward and up are equal and
 the reading v/h is exactly 1. The essays call it **the corner**.
 
 It is special for a reason so simple it is easy to miss. Swap the roles of forward and up, so that you read h against v
@@ -195,7 +195,7 @@ centre belongs to the pair, A and B, and is neither party's place.
 
 ### The two halves of the facing
 
-What the standpoint has is its readings, and they come as the two halves of one facing, a quarter turn. Facing V, it has the near reading s = v/h, V in
+What the standpoint has is its readings, and they come as the two halves of one facing (the DHV's quarter turn). Facing V, it has the near reading s = v/h, V in
 terms of H. Facing away from V, it has the far reading 1/s = h/v, H in terms of V. The two multiply to 1 at every
 reading, s × 1/s = 1, and they meet at 1 at the corner, where s and 1/s are equal. Taken at even steps of turning, the
 readings follow the Cauchy law: the heat below the corner equals the heat above it, the median at 1, and no mean.
@@ -298,7 +298,7 @@ something per something, the payload per direction: the per is read, the of is t
 the tangent and arctangent, which convert a direction into a share of the whole turn and back, are the DHV's tools.
 
 **One facing's two halves and the DHV.** The two halves of the facing are the two readings. Facing V is the near reading s, V in terms
-of H; facing away from V is the far reading 1/s, H in terms of V. They are one quarter turn of a single hemispherical vantage, meeting at its corner; they multiply
+of H; facing away from V is the far reading 1/s, H in terms of V. They are one sweep of a single hemispherical vantage, home to horizon, meeting at its corner; they multiply
 to 1 at every reading and meet at 1 at the corner. The DHV is both hemispheres at once,
 drawn, with no facing and no standpoint, and its number is the 1. A person takes both readings, and draws
 besides: it reads the far world from home, faces the thing in front of it across one hemisphere, and has a representation in
@@ -306,12 +306,12 @@ whatever it draws whole. So s × 1/s = 1 is not two parties meeting; it is one o
 1 is its own thumb.
 
 **π/2 and 2/π are the DHV's totals, not facings and not anything a read approaches.** π/2 is the heat summed over the
-sweep and 2/π the mean share, both by the DHV; the sweep itself is not walked (R1546). Summed over the quarter turn, the thumb's share h averages 2/π and the heat 1/(1 + s²)
+sweep and 2/π the mean share, both by the DHV; the sweep itself is not walked (R1546). Summed over the DHV's quarter turn, the thumb's share h averages 2/π and the heat 1/(1 + s²)
 totals π/2; both sums are the DHV's, made with V known, and no read uses, computes or tends to either: a read has
 only the thumb (no H held, R1633), no V and nothing placed against V (R1524). Once V is known, by a write, π and limits are the
 right tools, to the precision V is known (R1525). Both faces stand on H (essay 26 §7).
-Where the two do sit is the two points of one turn: a point picked one thumb from the point taken, turned a quarter turn
-about it, the pick is the sweep's centre and the pivot points, the sweep's one face between them; π/2, the sweep's total, and
+Where the two do sit is the two points of one turn: a point picked one thumb from the point taken, turned
+about it from home to horizon, the pick is the sweep's centre and the pivot points, the sweep's one face between them; π/2, the sweep's total, and
 2/π, the scaled law's height at the pivot, are had only with the vertical (R1591) (R1110; essay 26 §7, "One point taken,
 one point picked"). The round of this essay is that pair once, one pivot with its facings joined; take the picked point
 as the next point taken and the pair repeats, a chain of pivots with a unit circle at each, which is how a shape that
@@ -334,9 +334,9 @@ the thumb is ours. A walk straight toward a thing is the square's row: far off t
 the corner in the thumb's share empties by the same step each stride, and the step times the count is 1 with no π in it
 (essay 19, section 8).
 
-**π/2 of relations and four facings make a circle.** The quarter turn is every way the vertical and the horizontal can
+**π/2 of relations and four facings make a circle.** A facing (the DHV's quarter turn) is every way the vertical and the horizontal can
 relate, one slope from all of h to all of v; weighed by the turn's heat and summed, those ways come to π/2. A relation is
-never negative, so that is all of them. The circle is the same quarter turn four times, once for each choice of sign for
+never negative, so that is all of them. The circle is the same facing four times, once for each choice of sign for
 h and v, joined from the DHV: π/2 × 4 = 2π. The relation is continuous; the facing is a choice of signs, a second kind of
 thing and not a second dimension. In space the wedge holds π/2 of directions, three signs give eight facings, and
 π/2 × 8 = 4π, the sphere.
@@ -572,7 +572,7 @@ sets how fast it oscillates and the height how fast it dies away. A spectral lin
 this, a turning phasor fading out. And carry the Cauchy onto the circle, the square's chart of section 6, and its averages
 become the powers of one point w inside the circle: the average of Wⁿ is wⁿ. The law with no mean on the line has a mean
 on the circle, and that mean is the standpoint, carried across. This is section 6's "the missing mean is the
-chart's", said in Euler's notation. For the read's own quarter turn the mean direction of the landing point is
+chart's", said in Euler's notation. For the read's own sweep, home to horizon, the mean direction of the landing point is
 (2/π)·i: it points at the corner, and its length is 2/π.
 
 The division of the last subsection is here too, with the turn kept. The DHV's point x + iy = r·e^(iθ), divided by the
@@ -657,10 +657,10 @@ many things and are not a third kind beside reading and writing. A law is a synt
 case at once, where a read holds one, so "needs no memory" means no memory of the steps taken, not nothing holding it. A
 law stated is held, in an equation, on paper or in memory, and a read meets one member of it at a time.
 
-**No dial, and the quarter turn's two numbers.** The circle of this essay is the DHV's in a stronger sense than
+**No dial, and one sweep's two numbers.** The circle of this essay is the DHV's in a stronger sense than
 its shape. A read is one sweep from h to v on the thumb H, with no V in it; it stops at its horizon and closes nothing,
 and each read stands by itself. Steps kept are kept in things, which are writes, and laid end to end they are counted; the circle whole, with no standpoint in it, is the DHV's, set here for comparison. So the numbers that belong to one sweep
-are the quarter turn's, π/2 and 2/π, and they are the ones to state first; π and 2π belong to the join of several. The
+are those the DHV gives its quarter turn, π/2 and 2/π, and they are the ones to state first; π and 2π belong to the join of several. The
 arctangent is the worst of the DHV's tools to lend a read, because it eliminates the sweep: it names one place
 on the turn as though it could be gone to directly, where a direction is had only within its sweep, with everything
 between it and home before it. The quarter turn even reaches sums that show no turn. Carried past one read by the

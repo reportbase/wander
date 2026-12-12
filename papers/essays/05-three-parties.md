@@ -2,11 +2,11 @@
 
 *The fifth of a series of essays on what can be known from where one stands. Draft, 28 October 2026.*
 
-So far a read has taken in one other thing: across and up, h and v, a quarter turn from one to the other.
+So far a read has taken in one other thing: across and up, h and v, the relation space from one to the other.
 The world has more than one other thing in it. This essay adds a second, v₂, and asks what changes.
 
 Less than one might fear. The dual hemispherical vantage's (DHV's) circle becomes a sphere, the read's one thumb becomes two crossed thumbs, the
-quarter turn becomes a wedge in the DHV's description and a heat map out to the horizon in the look, and the Cauchy becomes its
+relation space from h to v becomes a wedge in the DHV's description and a heat map out to the horizon in the look, and the Cauchy becomes its
 two-dimensional cousin. Every pair of parties keeps its own corner, exactly as before. One thing is new: a third party
 brings a third kind of share, and the observer turns out to be "near in everything" for exactly a third of the directions it
 can look in. With n other parties it is 1/(n + 1).
@@ -173,7 +173,7 @@ That is Johann Lambert's equal-area map of 1772. Swept that way, every pair keep
 third.
 
 Put another way: the even sweep is not two sweeps, one per thumb. It is the three thumbs swept together, every pair
-through its quarter turn from its home to its horizon, which down the thumbs' diagonal is the wedge, one part of the
+through its sweep from its home to its horizon, which down the thumbs' diagonal is the wedge, one part of the
 hemisphere a read takes in (section 10).
 The two angle sweeps reach the same directions; what they get wrong is the weight. Swept one after the other, round and
 then up, the directions pile toward the up thumb, where a turn round it shrinks to nothing; swept up and then round, they
@@ -302,7 +302,7 @@ three faces, at the cube's corners one thumb back from the crosshair along each 
 It never changes size on the screen: H follows whatever is pointed at, so the pointed thing is always √3 thumbs out. The
 corner is the circle's centre. Home is on the circle, at the three points where the ball touches a face: there one reading
 is zero, and the opposite reading of that pair is the horizon. In the plane the same construction, one thumb round the
-corner point, touches both axes, and its outline runs from home to the horizon: the whole quarter turn. So the circle does
+corner point, touches both axes, and its outline runs from home to the horizon: the whole sweep. So the circle does
 not mark where things start to squeeze. It runs from the corner out to home.
 
 Inside it, the directions hold the world with no distortion at the corner: the three pair levels, ln(n·eᵢ/n·eⱼ), all vanish
@@ -316,9 +316,9 @@ wedge, where a reading would go below zero; between them the wedge runs on in th
 Where, then, are the corners? Each pair of thumbs has its own, everywhere the two read alike: a plane through the eye, a
 straight line on the screen through the crosshair. The three lines cross only there, 120° apart, the medians of the
 triangle the wedge makes seen from home. Along each line the pair reads one all the way, and the third thumb, against
-them, runs a whole quarter turn: from home, at the circle's touch point 35.26° off the look, through its corner at the
+them, runs its whole sweep: from home, at the circle's touch point 35.26° off the look, through its corner at the
 crosshair, to the horizon at that thumb's own direction, 54.74° off on the other side. 35.26° and 54.74° make 90°. So the
-view down the diagonal is three of the plane's quarter turns laid across one another, each with its corner under the
+view down the diagonal is three of the plane's sweeps laid across one another, each with its corner under the
 crosshair, its home on the one-thumb circle and its horizon out at a thumb. That is what makes the crosshair the corner of
 all three, and why the near-field side of each line is the shorter. In depth, the corner is the thing pointed at, one
 thumb along each thumb.

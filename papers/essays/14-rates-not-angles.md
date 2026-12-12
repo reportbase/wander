@@ -17,7 +17,7 @@ The DHV, informally a blueprint, is classical geometry's view from no standpoint
 comparison, and is not something a read or a write makes.
 
 Three things follow. A rate is always a rate *of* something *per* something: the per is the sweep's, a direction, and the
-of is what arrives there, the payload. A hand swept from horizontal to vertical is one facing, a quarter turn, in two halves: facing V, the near reading s = v/h; facing
+of is what arrives there, the payload. A hand swept from horizontal to vertical is one facing (in the DHV's drawing, a quarter turn), in two halves: facing V, the near reading s = v/h; facing
 away from V, the far reading 1/s. They multiply to 1 at every reading and meet at 1 at the corner. Measured from the
 DHV, in angles, against the straight line it holds, the same sweep comes out at π/2 (arc over chord) or 2/π
 (chord over arc), and never at 1, the DHV's own rate,
@@ -79,8 +79,8 @@ hand's first place to its last, the chord, is a length it holds whole. That 1 is
 is: arc per radius, read against the completed turn.
 
 A read has no such measure. It has its readings, from its standpoint, in the two halves of one facing. Facing V it has the near
-reading s = v/h, V in terms of H. Facing away from V it has the far reading 1/s = h/v, H in terms of V. Together they are one quarter turn of a single
-hemispherical vantage. They multiply to 1 at every reading, s × 1/s = 1, and they meet at 1 at the corner, where s and
+reading s = v/h, V in terms of H. Facing away from V it has the far reading 1/s = h/v, H in terms of V. Together they are the heat map of a single
+hemispherical vantage, home to horizon. They multiply to 1 at every reading, s × 1/s = 1, and they meet at 1 at the corner, where s and
 1/s are equal.
 
 The DHV, holding the chord and the whole quarter turn, measures the same sweep from horizontal to vertical in
@@ -129,10 +129,10 @@ DHV's rate is the fixed point of the reciprocal that pairs them.
 
 **The facing's two halves are s and 1/s.** Neither π/2 nor 2/π is a facing; π/2 and 2/π are the DHV's sums over the sweep, which is a heat map and is not walked (R1546). Facing V is the
 near reading s; facing away from V is the far reading 1/s; their product is 1 at every reading. π/2 and 2/π are the
-DHV's sums: the thumb's share h averaged over the quarter turn is 2/π, the heat 1/(1 + s²) totals π/2, and no read
+DHV's sums: the thumb's share h averaged over the DHV's quarter turn is 2/π, the heat 1/(1 + s²) totals π/2, and no read
 uses, computes or tends to either, since a read has no V and nothing placed against V (R1524); with V
 known, by a write, π and limits are appropriate (R1525). Where the two
-sit is the two points of one turn, a point picked one thumb from the point taken and turned a quarter turn about it:
+sit is the two points of one turn, a point picked one thumb from the point taken and turned about it from home to horizon:
 the pick the sweep's centre, the pivot pointing; π/2 the sweep's total and 2/π the law's height at the pivot, both had only
 with the vertical (R1110, R1591; essay 26 §7). Face V and
 face away from V at the same time and no facing is left: the non-facing,
@@ -602,7 +602,7 @@ product*: π/2 · 2/π = 1, the DHV's two measures of one sweep multiplied. The 
 zero, before any sweeping; that is the start, not a sixth thing.
 
 **The DHV has angles; a read has sweeps.** An angle is a share of the whole turn, measured at rate 1, arc per radius,
-against a turn held complete. A sweep is what one length does from its standpoint. It is one facing, a quarter turn, in two halves, the near reading s facing V and the far
+against a turn held complete. A sweep is what one length does from its standpoint. It is one facing, the heat map from home to horizon, in two halves, the near reading s facing V and the far
 reading 1/s facing away from V, within a single hemispherical vantage; they multiply to 1 at every reading and meet at 1
 at the corner. Measured from the DHV, in angles, the sweep comes at π/2, arc over chord, or 2/π, chord over arc.
 Never 1. The 1 is the DHV's, and the DHV, held from no standpoint, is apart

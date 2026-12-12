@@ -190,10 +190,10 @@ falls a little short, at d·(1 − γ²)/(1 + γ²) (the DHV's d·cos(2·atan γ
 
 Two things leave the family, and each can be seen in a line. The place across the line of sight is a ratio of two sums,
 a Cauchy only for small errors: its density right over each standpoint is infinite, because it multiplies a read's
-density at zero by the sum's missing mean, and a Cauchy's density is never infinite. And if each standpoint turns only a
-quarter turn, its reads are half-Cauchys, which do not add to one: their sum's density falls to nothing at zero, where a
-half-Cauchy's never does, so the depth's far tail thins as 1/d³ instead of 1/d², and that depth has a mean. Turned over
-the whole half turn, two standpoints' crossings are a standard Cauchy in half-baselines: half meet ahead, at a median
+density at zero by the sum's missing mean, and a Cauchy's density is never infinite. And if each standpoint reads only one
+facing's heat map, home to horizon, its reads are half-Cauchys, which do not add to one: their sum's density falls to nothing at zero, where a
+half-Cauchy's never does, so the depth's far tail thins as 1/d³ instead of 1/d², and that depth has a mean. Read over
+both facings in front (the DHV's half turn), two standpoints' crossings are a standard Cauchy in half-baselines: half meet ahead, at a median
 depth of one half-baseline, the corner.
 
 Repeating the reads shows the order again. Averaging the reciprocal depths gains nothing, since a sum of Cauchys is a

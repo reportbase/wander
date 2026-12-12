@@ -98,7 +98,7 @@ it it has gone (R909, R922, R1524); the total needs the vertical, which a read d
 
 ## 5. Faces counted
 
-The corpus already says the circle is the quarter turn four times: once for each choice of sign for h and v, joined by
+The corpus already says the circle is one facing four times (the DHV's quarter turn): once for each choice of sign for h and v, joined by
 the dual hemispherical vantage (DHV), 4Ω (*Reads and Writes* §9, "Ω of relations and four facings make a circle"). In space the signs of h, v
 and v₂ give eight faces, each holding Ω of directions, and the sphere is 8Ω.
 
@@ -138,15 +138,15 @@ Put two points on the page, H and V, and stand on H.
 
 Everything this section needs is already there. The Ω sweep is every way H can stand relative to V: not some of the
 relations, all of them, every one there is. A face on H can take that sweep in only two ways, because it can start in
-only two directions. It can start facing V, or it can start facing away from V. Either way it turns one quarter turn
-and stops. Never a half turn.
+only two directions. It can start facing V, or it can start facing away from V. Either way it holds one heat map, home to horizon,
+and no more. Never two.
 
 - **Facing V**, each relation reads as V in terms of H: the near reading s, how tall V stands in thumbs.
 - **Facing away from V**, the same relation reads as H in terms of V: the far reading 1/s.
 
 Opposite facings, opposite readings, and no angle in either: each is a fraction. That is all "continuous" turns out to
-mean here, the distance a facing sweeps, and there are only two ways to have it: the two halves of one facing, a quarter
-turn, meeting at its corner.
+mean here, the distance a facing sweeps, and there are only two ways to have it: the two halves of one facing, one heat
+map, meeting at its corner.
 
 **On the face of it, absurd.** Now look at what has just been said. The Ω sweep is every possible relation of H to V.
 Each one of them ought to have a single value, whatever it is. Each has two. A relation reads s or it reads 1/s, and
@@ -161,16 +161,16 @@ thumb? It does not matter. A child's thumb or a parent's, anyone's thumb will do
 from one vantage, facing one direction, with one thumb.
 
 **How one thumb does it.** H stands for horizontal and V for vertical. To make a relation out of one thumb, the known
-thumb, held horizontal, is assigned to the unknown, held vertical: H to V. The sweep is the rotation of that horizontal
-thumb up to the vertical one. That is the quarter turn, ninety degrees from one thumb to the other, and it is all it
-takes: the quarter turn of the two thumbs creates the complete geometry.
+thumb, held horizontal, is assigned to the unknown, held vertical: H to V. The sweep is every relation of that horizontal
+thumb to the vertical one. That is the heat map from one thumb to the other (the DHV draws it as a quarter turn, ninety degrees), and it is all it
+takes: the relation space between the two thumbs creates the complete geometry.
 
 **Near and far.** Think of the horizontal thumb as any value between 0 and 1, and of the vertical thumb the same way,
 any value between 0 and 1. But remember that V is not actually known, so V really stands for any value between 0 and
 infinity. Assigning V to H therefore makes two spaces at once. Where V is within the thumb, it is the near field, a
 proportional space with H the denominator: V in terms of H. Where V runs on past the thumb toward infinity, the unknown
 far field is made too, and it is what holds the infinity: there V is the denominator and H the numerator, H in terms of
-V. One quarter turn of two thumbs, and the near field and the far field come with it.
+V. One heat map between two thumbs, and the near field and the far field come with it.
 
 **Continuous and discrete, in thumbs.** Inside the thumb, in the near field, any fraction of a thumb will do: a third
 of a thumb, 0.7 of a thumb, any value at all between nothing and one. That is the continuous, the distance a facing
@@ -183,7 +183,7 @@ houses, then the hill in trees: each thing in terms of the one before. Multiply 
 down, as scaffolding does (essay 20), so the hill comes out in thumbs and the house and the tree are gone from the
 answer. However tall the tower, it ends on the thumb it started from.
 
-**No circle, no trigonometry.** The quarter turn of a thumb draws no circle; nobody has to hold a circle for it to
+**No circle, no trigonometry.** The sweep of a thumb draws no circle; nobody has to hold a circle for it to
 happen. A circle is something drawn whole on paper, and the read never needs one. No angle, no sine, no cosine, no π:
 what the thumb has at each point of its turn is a slope, the vertical over the horizontal, a fraction. Turns combine as
 fractions too. Just your thumb.
@@ -196,8 +196,8 @@ it never asks how much there is. Double the world, or make it endless, and the r
 there is something there.
 
 **So, to recap.** Two points, H and V, and you stand on H. H is your thumb, held horizontal, anyone's thumb. V is never
-known, only in terms of H, anywhere from nothing to infinity. One move: the thumb turns a quarter turn to the vertical,
-never a half. That one sweep makes the near field and the far field, the continuous inside the thumb and the counted
+known, only in terms of H, anywhere from nothing to infinity. One relation space: the thumb against the vertical, home to horizon,
+one heat map and never two. That one sweep makes the near field and the far field, the continuous inside the thumb and the counted
 beyond it, every tower of ratios ending on the thumb, with no circle, no angle and no π, the same at any size and for
 any amount. And every relation of H to V has two values, s or 1/s, chosen only by the way you happened to face. A complete geometry, from one vantage, facing one direction, with one thumb, of a V you will never
 know.
@@ -209,12 +209,12 @@ the two halves multiply back to the very thing the geometry was made with, the o
 Face V and face away from V at the same time, and there is no facing left: what remains is the non-facing, discrete
 value of 1 thumb. At the corner the two halves meet and read the same, s = 1/s = 1: there the one reading is that value
 itself.
-The absurdity was in taking either half alone. The demo `faces.html` runs both readings along the thumb's quarter
-turn, s and 1/s, and keeps their product, 1 at every point of the turn.
+The absurdity was in taking either half alone. The demo `faces.html` runs both readings along the thumb's
+sweep, s and 1/s, and keeps their product, 1 at every point of the turn.
 
 **One point taken, one point picked.** There is a plainer way to see where Ω and 1/Ω live, and it starts from less
 than a thumb. Take any point: it is where you stand. From it, pick another point, any point, and give the distance
-between them one thumb (Tom, R1157). Turn the picked point a quarter turn about the first. The sweep has one face, not
+between them one thumb (Tom, R1157). Turn the picked point about the first, home to horizon. The sweep has one face, not
 two. The point you took is the pivot: it never moves. The point you picked is the sweep's centre: picking it picks the sweep,
 the whole density map centred there, and it faces the pivot. Summed home to the vertical, the sweep's heat is Ω, and scaled by it the law's height at the pivot is 1/Ω (R1591); both
 need the vertical, which the point taken does not know. Nothing walks the arc (R1546): the sweep is a heat map, given
@@ -260,8 +260,8 @@ is not round is such a chain, each pivot with its own unit circle (below, and es
 **Euler's identity, in thumbs.** Everyone knows e^(iπ) = −1. Here it is from one vantage, with one thumb, and
 nothing else.
 
-Hold the thumb horizontal. Call where it lands +1. Now raise the vertical against it: at every moment of the quarter
-turn there is one reading, s, how tall the vertical stands in thumbs. Mark where each reading lands with one rule,
+Hold the thumb horizontal. Call where it lands +1. Now raise the vertical against it: at every point of the heat
+map, home to horizon, there is one reading, s, how tall the vertical stands in thumbs. Mark where each reading lands with one rule,
 (1 + is)/(1 − is), which is only the reading and its fractions:
 
 | the thumb | s | where it lands |
@@ -272,13 +272,13 @@ turn there is one reading, s, how tall the vertical stands in thumbs. Mark where
 | three thumbs up, in the far field | 3 | −4/5 + 3/5·i |
 | vertical, the horizon | without end | −1 |
 
-So the thumb turns one quarter, horizontal to vertical, never a half, and its landing goes from +1 to −1. That is
-Euler's identity. The −1 is not a half turn of anything; it is where one quarter turn of one thumb ends.
+So the thumb's readings, horizontal to vertical, are one sweep, never two, and their landing goes from +1 to −1. That is
+Euler's identity. The −1 is not a half turn of anything; it is where the one sweep of one thumb ends.
 
 Now the near and far fields. In the near field the reading is s, V in terms of H. In the far field it is 1/s, H in
 terms of V. Take any reading and its far-field partner and multiply where they land: always −1, exactly, in fractions
 (a third of a thumb and three thumbs: (4/5 + 3/5·i)(−4/5 + 3/5·i) = −1). At the corner the two are the same reading,
-s = 1, and the product is i · i = −1. So the near field and the far field, multiplied, make the whole quarter turn, and
+s = 1, and the product is i · i = −1. So the near field and the far field, multiplied, make the whole sweep, home to horizon, and
 the −1 of Euler's identity is the one pair of them with nothing in between: the horizontal thumb and the vertical.
 
 Multiply the readings themselves, not where they land, and the near field times the far field is s × 1/s = 1: no
@@ -292,7 +292,7 @@ are the read of the write's thumb (Tom, R1323). The thumb is the write, the face
 ends, and s × 1/s = 1 and Ω × 1/Ω = 1, holding whatever s is and whatever the total is, leave the write it read: the
 read has the thumb's true discrete value though it holds no total, and nothing performs the cancellation (R1592). The thumb is never Ω; Ω is the sweep's total, π/2, had only with the vertical, the DHV's and never the read's (R1524, R1591).
 
-What, then, are e and π doing in e^(iπ)? They are the dual hemispherical vantage's way of writing the same quarter turn: π measures it as
+What, then, are e and π doing in e^(iπ)? They are the dual hemispherical vantage's way of writing the same sweep, as its quarter turn: π measures it as
 an angle on a circle drawn whole, where the landing goes halfway round, and e writes turning as a power. They arrive as a
 pair and cancel, and what is left is the −1 the thumb already had (discussion note item 20). From one vantage, with
 one thumb, Euler's identity needs no circle, no angle, no π and no e: a horizontal thumb, raised to vertical, lands on
@@ -349,7 +349,7 @@ the whole shape; the interior is the near field and the exterior the far. In exa
 fractions, unmoved by place, facing and size, and rebuilt exactly from them (CHN; several of its checks are identities).
 A pivot is where a face stands (R1405): its read, faced at the next pivot, holds one hemisphere, while the shape, with no
 face, may turn the whole way round it (R1398). That whole turn is reached by a second face, read from the point one link
-behind, which takes it as its own half turn (CHN run 5, III.20); the chain is faces joined by writes. A room swept from
+behind, which holds it in its own heat map (in the DHV's drawing, a half turn; CHN run 5, III.20); the chain is faces joined by writes. A room swept from
 where one stands is one pivot with many sweeps (R1413): each thing focused on a new sweep and a new zero, the path open
 and irregular, with no closure needed. Parallax is the change of the pivot (Tom, R1414): the pivot's move is the write,
 its size the only scale, and the distance comes counted in moves (R1426). A shape's irregularity is what one face cannot
@@ -361,7 +361,7 @@ from (R1431).
 The framing of this section is Tom's (SPN R1017, R1018, R1020–R1024, R1026, R1027, R1028, R1029, R1030, R1031, R1110, R1112, R1114), the wording mine. Older wordings in the series
 that give a facing "a half turn" (R233, R450, `facing.html`'s facing turning to 180°) predate it and are to be
 brought to it. Since R1043 the two facings are the near and far readings, s and 1/s, and since R1435 they are the two halves of one
-facing, a quarter turn; since R1110 Ω and 1/Ω sit at
+facing (since R1637 the DHV's quarter turn; a read has only the heat map); since R1110 Ω and 1/Ω sit at
 the two points, the pick (the sweep's centre) and the pivot, and not on the facings; since R1153 and R1157 the two points are one taken and
 one picked from it, not a bar, and since R1170 the pick sets the thumb as the hypotenuse (R1161's thumb on a leg withdrawn).
 

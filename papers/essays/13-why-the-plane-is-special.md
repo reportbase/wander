@@ -14,7 +14,7 @@ this essay. Turning in the plane is a kind of multiplication that does not care 
 together a great deal of what the earlier essays found. In space it fails, and when it fails several things that were
 one thing in the plane come apart.
 
-The read of these essays is taken mostly in the plane: one other party, across and up, a quarter turn from one to the
+The read of these essays is taken mostly in the plane: one other party, across and up, the relation space from one to the
 other. The fifth essay added a second party and found that most of what mattered survived. This essay asks the sharper
 question. Of everything a read has in the plane, what is a fact about reads, and what is a fact about the plane?
 
@@ -159,7 +159,7 @@ dimensions.
 
 For a read with two other parties this has a plain meaning. The fifth essay's two sweeps, altitude (from H up to V, the
 thumb up to the mountain) and azimuth (round from H to V₂), are each the turn of a plane. Each on its own still composes by
-adding angles, still has its corner at 45°, still lays a half-Cauchy over its quarter turn. What fails is putting them
+adding angles, still has its corner at 45°, still lays a half-Cauchy over its sweep, home to horizon. What fails is putting them
 together: a sweep in altitude then a sweep in azimuth is not the same motion as the two in the other order, and the wedge's
 demo makes the point by its own design. `wedge.html` step 7 places the wedge first and sweeps second ("position, then
 sweep"), because the other order would give another wedge. `euler.html`'s "in space" sets the two side by side: on the

@@ -22,7 +22,7 @@ This essay takes the array apart in that order: the array as declared, an apple 
 horizon, the two numbers at the end of the sweep, an array laid on the quarter turn (and who can lay it), and then the array again, read
 twice.
 
-*Demos: `array-sweeps.html` (K places on the quarter turn, the index alone, the values on it, an array of known length);
+*Demos: `array-sweeps.html` (K places on the sweep, the index alone, the values on it, an array of known length);
 `star-field.html` (N doubled, the read's view unmoved).*
 
 ---
@@ -123,7 +123,7 @@ farther along: the share of the turn that lands on slots near i is
 
   γ / (π(γ² + (i − m)²)),
 
-the Cauchy. Half the quarter turn lands within γ of the foot; that is the corner. The other half covers everything
+the Cauchy. Half the sweep lands within γ of the foot; that is the corner. The other half covers everything
 past it, thinning as 1/i².
 
 **A breadth.** γ, the read's own length, its H, the thumb held up. It sets where the corner falls on the array.
@@ -173,7 +173,7 @@ N. There are no halves of anything: "half" would be half of a whole a read canno
 "away", because those put a side on the standpoint. What remains is only the reading's own structure, and the mathematics
 for it is standard:
 
-- **The readings are the projective line.** A reading is a direction [h : v]. The quarter turn is the closed arc from
+- **The readings are the projective line.** A reading is a direction [h : v]. The sweep is the closed arc from
   home, [1 : 0], to [0 : 1].
 - **Two ends.** The dilations x ↦ kx move every reading v/h and fix exactly two, 0 and ∞. When no scale is given, these
   two fixed points are what is left: the end where the size would be unbounded and the end where it would vanish.
@@ -254,7 +254,7 @@ only one part touch N.
 - *The world* is the declared array, given as a generator rather than an array, so that nothing across the boundary can
   ask its length. It may have no end.
 - *The read* has an array of its own: K slots, one per equal step of its turn, fixed before anything arrives. K is
-  the read's own count, the one it does hold; laying its own K on its own quarter turn is the construction above done
+  the read's own count, the one it does hold; laying its own K on its own sweep, home to horizon, is the construction above done
   honestly. Each slot keeps the first paint that reaches it, since a direction is painted by the first thing on its line.
   The read is handed a slot number and a paint, never a position.
 - *The geometry* sits between them. It takes each element's position and the thumb's length H (a writer's name, R1633) and works out which slot its
@@ -303,7 +303,7 @@ slot; that is why this section gives it to the DHV and why it should be used wit
 
 Back to `int a[10]`. Read from a standpoint, it splits in two: the index and the values.
 
-**The index as directions.** Give the read a fineness K, equal steps of turn over its quarter turn; counted
+**The index as directions.** Give the read a fineness K, equal steps of turn over its sweep; counted
 out, they are K places, and they land at
 
   i = m + γ·tan((k + ½)·π/2K),  k = 0, 1, …, K − 1.

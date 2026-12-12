@@ -378,4 +378,4 @@ pan × tilt numbers.
 TBH: `plans/tbh-plan.md`, `runs/tbh/` (runs 1–2). *Reads and Writes* §9, "The bridge sorts its own field, and the
 read's hemisphere" (R1247).
 
-*Demos: `dial-bridge.html` (a bridge behind the dial); `array-sweeps.html` (K places on the quarter turn, the index alone and the values on it).*
+*Demos: `dial-bridge.html` (a bridge behind the dial); `array-sweeps.html` (K places on the sweep, the index alone and the values on it).*
