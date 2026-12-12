@@ -616,6 +616,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   next pivot" and R1329 stand: part 1's §0 step 16 says the same.
   Recorded as R1638 the same day (Tom: "yes"): part 1 holds the core ideas and stands where part 2 conflicts; a new
   core idea goes in part 1 first, and part 2 points to it.
+  v40 review fixes in part 1 (12 Dec 2026; Tom passed on a second review agreeing with Claude's audit of the first, in
+  its words "green-light the three-edit PR to Part 1"): §1 names the two axes R1620 implies (the read's map continuous within a frame,
+  the act discrete across cycles; "Reading is continuous" now "The read's map is continuous"); §3's spectral-line stub,
+  still "not run", now points to VGT (physics §12.2); and the aggregation law (R1624) says the spin face reads its full
+  half-angle sweep (R1626), Lambert's face the hemisphere. The review's claim that the face-sum carries PRH without the
+  whole-sphere Green's function was not taken: a cancelled face set (W = 1) is that integral identically.
   R1639 (12 Dec 2026, Tom: "yes", after the v37 review, PR 1005 having taken its gravity split and stale pointers): the
   chord's total is a proper integral, both ends reached and no ∞ declared, but its value is the one chart-free number the
   angle's chart names π/2; "1.5707963…, with no π" and "the read has the total" were taken out of both parts, the physics
