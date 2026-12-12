@@ -716,6 +716,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in eight parts by `MOD(random_index, 8)` because the archive returns at most 50,000 rows a query; `plx2.py` → `plx2.txt`;
   `faint1.py` → `faint1.txt` binned run 1 by G for P7's number before the run). P1–P6a and P6b′ are not killed; P7 is killed
   by sign: the faint offset is field-dependent, −0.030 here against +0.038.
+  SPX plan (12 Dec 2026, Tom: "yes", to the single-star Gaia distances): `plans/spx-plan.md`. PLX's two clusters, queries
+  and selection, star by star: the read's interval ϖ ± 1.1σ through the exchange (reaching ∞ where the parallax gives no
+  upper bound) against Bailer-Jones et al.'s [r_lo_geo, r_hi_geo], scored by coverage of the cluster's independent
+  distance. Predictions S1–S4, kill KS. Not run.
   RUT (9 Dec 2026, Tom: "Yes, proceed", to a messy DHV proof made short by the SHV): `plans/rut-plan.md`, `runs/rut/`
   (`exact.py` → `exact.txt`, symbolic and trajectories in pairs; `gm1913.csv`, Geiger and Marsden's Table II transcribed
   from the page image, two series; `rut.py` → `rut.txt`). Rutherford's law in half-slopes: s·b = d/2 by one chord
