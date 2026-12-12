@@ -30,7 +30,7 @@ comparison.
 
 The series has been climbing a ladder of numbers by what it takes to make them (essay 14, the sixth section).
 
-**One length, finite steps: the rationals.** A read has one length, H, the thumb. Thumbs can be counted, H doubled or halved,
+**One length, finite steps: the rationals.** A read has one length, the thumb (H its length, a writer's name; R1633). Thumbs can be counted, H doubled or halved,
 and any length so made taken over any other. Everything made that way is a ratio of whole numbers, a rational.
 Its readings compose by tangent addition, (a + b)/(1 − ab), which takes rationals to rationals; they turn over (s to 1/s)
 and stay rational; their order is kept. The corner, s = 1, is rational. Finite steps from one length

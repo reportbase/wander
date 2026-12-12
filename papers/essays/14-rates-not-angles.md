@@ -31,7 +31,7 @@ the law of that per, the read's sweep rate counted in readings; the payload is w
 
 **The DHV is transcendental; a read is not.** π is not a read's number. It is the total of a completed half turn (a line's period; 2π an oriented turn's), and
 every number with π in it, π/2 and 2/π among them, is the DHV's: the read's sweep as measured with the
-whole turn held. A read holds one length, H, the thumb, and has every far thing as a ratio of it, one in two, one in four.
+whole turn held. A read has one length, the thumb (written H), and has every far thing as a ratio of it, one in two, one in four.
 Counting thumbs, two thumbs, four, half a thumb, is a count, and a count is a description laid over things with a size, steps walked
 or thumbs laid end to end, each a write; it is not in a read. What one length counted makes is rational. On its readings a read composes by tangent addition, turns
 them over and orders them, and that keeps a rational reading rational. An irrational number needs two variables
@@ -236,7 +236,7 @@ degree on a protractor, lay an array of N slots evenly over the quarter turn and
 
 **One variable, two, and the whole turn.** The numbers sort into a ladder by what it takes to make them.
 
-- *One variable makes rationals.* From H alone, the thumb, adding, counting, taking the length twice or half and taking
+- *One variable makes rationals.* From the thumb alone (its length written H; R1633), adding, counting, taking the length twice or half and taking
   ratios of H to itself give rational multiples of H and nothing else: 1, 2, ½, ¾, the counts of thumbs 2ᵏ. A read's
   operations on its readings stay rational as well: the reciprocal, tangent addition (rational readings compose to a
   rational reading), the Cauchy's shape 1/(1 + s²), the corner at 1. This is the read.
@@ -481,7 +481,7 @@ numbers are the Cauchy's, and have no π in them.
 
 **The DHV's cube, and its sphere of the read.** The picture settles into two shapes, both the DHV's. The DHV's
 own is a cube: one number line on each axis, every point three amounts, every edge run at the DHV's rate, 1, nothing
-round (the first essay's box). The sphere is how the DHV draws the read: its one length H, the thumb, turned every way
+round (the first essay's box). The sphere is how the DHV draws the read: its thumb (H, the length the DHV names), turned every way
 from its standpoint, every direction with its heat, no distance on it, the sweeps measured at π/2 and 2/π on a circle and at
 2 and ½ over a hemisphere. A read itself holds no sphere, nor a circle: it has a vantage, not a shape. The crossed thumbs are pointed at the mountain
 and the read is taken with the Cauchy: its readings on one open line from home to a horizon, in space the two ratios v/h and v₂/h,

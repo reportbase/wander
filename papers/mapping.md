@@ -59,7 +59,7 @@ goes into OFS only once it has been worked out here or in a plan.*
 - **Unit relations:** h, v, v₂ are unit relations, 0 to 1. An address is a direction [h : v : v₂], read as two ratios:
   - v₂/h = tan ψ, the azimuth (left–right);
   - v/√(h² + v₂²) = tan a, the altitude (up–down).
-- **The step is H.** It is the reader's own start, walked once and never measured, so every map in this paper is in H
+- **The step is H.** H names the reader's own thumb, its start (a writer's name; the read has only the thumb, R1633), walked once and never measured, so every map in this paper is in H
   until an amount is carried in.
 - **Amounts:** the stride, a door's height, the eye's height, a signal's speed and g are amounts, carried in from outside.
 - **Ratios:** k = d/(B/2) is a ratio of two amounts, the pair's reading. Its corner is the pair's, not the reader's
@@ -144,7 +144,7 @@ where they agree and where they part, not a contest. A gap either way is informa
 
 - **The map.** A second standpoint one step to the side, the step unmeasured (H), and each corner's two rays cross. Every
   place, distance and size then comes out in steps, and ratios between things in no unit at all. **[exact]**
-  (`room-ratios.html` steps 2–3; `room-walk.html`; RWT: one known move writes in the reader's own H.)
+  (`room-ratios.html` steps 2–3; `room-walk.html`; RWT: one known move writes in the reader's own thumb, R1633.)
 - **More standpoints sharpen the shape, never the scale.**
   - With 16 to 4,096 standpoints the shape error falls as N^(−0.49) under maximum likelihood.
   - The scale stays at the one outside length's error, and the landmarks' errors are 99% correlated (STC).
@@ -422,7 +422,7 @@ the alterntaives is engineered, not that is bad, but its not pure geometry. for 
 then "geometry is the foundation, fighting geometry never wins, but if you don' even know the geomeotry, you can't
 assess your engineerred solutions."
 
-**What is free.** Once the reader chooses H and draws V = H, the following come with no further choice. Each is a
+**What is free.** Once the reader's thumb is set by the point picked (H its writer's name, R1633) and V = H is drawn, the following come with no further choice. Each is a
 consequence of the drawing, not a part added to it:
 - the zoom: H's value (OFS §8);
 - the split between near and far: the corner v = h (OFS §4);

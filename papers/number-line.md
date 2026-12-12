@@ -128,7 +128,7 @@ geometry is compile time, the readings are runtime, and the ruler is agreed on a
 What this paper borrows from *Serial, Parallel and Nowhere* (SPN), in brief. Section numbers point to SPN for the full
 account; nothing below is new. R-numbers are Tom's rulings, listed with their dates in SPN's Appendix A.
 
-**The two breadths and the reading.** A reader relates two parties: **H**, the breadth it holds as its unit, and **V**,
+**The two breadths and the reading.** A reader relates two parties: **H**, the thumb's length taken as unit (a writer's name; the read has only the thumb, a pivot and a picked point, R1633), and **V**,
 the other's breadth. **h** and **v** are how much of each, unit relations from 0 to 1, and its reading is the relation
 **s = v/h**. The relation has no scale, which is why a reading carries no units. (*Corrected 9 October*: this paragraph
 read "h, the one it holds as its unit, and v, the one it reads", which is the conflation SPN now warns against: SPN's
@@ -300,7 +300,7 @@ and both are a situated reader's unreached ends (SPN, "By the corner", the three
 | | the number line | in SPN |
 |---|---|---|
 | in without end: 1, ½, ¼, … → 0 | less than the unit | the front side, the near field; home, approached |
-| 1 | the unit, H | where a reader holding this unit has its corner; the line itself marks none |
+| 1 | the unit, H | where a reader whose thumb this is has its corner; the line itself marks none |
 | out without end: 1, 2, 4, … → ∞ | greater than the unit | the back side, the far field; the horizon, approached |
 
 ⚠ *Read 9 October* (the case pass; SPN §1, "Every pair has its own sweep; name the pair"): the corner at 1 here, and
@@ -329,7 +329,7 @@ side of the line is those inward levels.
 communicate. they agree on what the ruler represents, and build out from there."). Each situated reader has its own
 unit and its own corner, so readings made by different readers do not line up: s = v/h means something different where
 H differs (*corrected 9 October*: was "h"; the fill reading v/h is scale-free, and it is the amounts behind it, in
-each reader's H, that differ). To share a reading they need something neither of them owns. The ruler is that: an agreement on what one
+each reader's thumb (H its writer's name, R1633), that differ). To share a reading they need something neither of them owns. The ruler is that: an agreement on what one
 notch stands for, built out from there.
 - **No corner, because it must be neutral.** A built-in corner would be one reader's unit and would favour that reader.
   A uniform stick favours none. (*12 October*: made exact in `observation-from-somewhere.md` §9, Proposition 14, after
@@ -338,7 +338,7 @@ notch stands for, built out from there.
 - **Depth everywhere, because it cannot know who will read it.** It must serve whatever detail any reader needs. That is
   the price of being shared, and it changes how §4's comparison should be read: the ordinary line's spending on empty
   levels is not a flaw: it is what neutrality takes.
-- **It puts back the scale division took out.** A reader divides by its own H and keeps only the relation. To tell
+- **It puts back the scale division took out.** A reader divides by its own thumb (H its writer's name, R1633) and keeps only the relation. To tell
   another, it must put a scale back: an amount x in agreed units, x = r_A·H_A = r_B·H_B, read off the common ruler (*corrected 9
   October*: was "v in agreed units, s_A·h_A = s_B·h_B"; r = x/H is an amount ratio, a count of units, not the fill
   ratio v/h). This is SPN's "how
@@ -933,7 +933,7 @@ reader's v = h, which every reader finds; "cannot know its corner" below means c
 - **Past it** structure comes in every look, about s grains at once: parallel (run 4). The average grows smoothly
   through the corner; what changes there is certainty.
 - **The cost below and the yield past are each other's flip:** looks 1/s, grains s.
-- **A reader that can slide its H** reaches its corner in about one look per doubling, about log₂(1/s) looks instead of
+- **A reader that can slide its thumb** (pick another point; H its writer's name, R1633) reaches its corner in about one look per doubling, about log₂(1/s) looks instead of
   1/s (run 4). On the number line that is the window moved by levels, the last row of the table above: the logarithm is
   the cost of moving the corner.
 - **A reader given the shape** can read below its grain (runs 1 and 2). That knowledge is situation 2's, borrowed, and it
@@ -1047,14 +1047,14 @@ and magnitude" (R106, R107; R107 withdrawn by R125); this one takes it as a seco
 v₂ are alike, or differ as the flat and upright hand do. The text below and §8's figures keep the letter f; read it as
 v₂ (and `sphere.html` keeps `?f=`).
 
-**h, v, v₂, then the sweep** (Tom, 8 October: "so really we have h,v,v2. and then sweep over them", and "yes"; Claude's wording, unruled). The situated reader holds H and reads v and v₂ against it:
+**h, v, v₂, then the sweep** (Tom, 8 October: "so really we have h,v,v2. and then sweep over them", and "yes"; Claude's wording, unruled). The situated reader has the thumb (a pivot and a picked point, R1633) and reads v and v₂ against it:
 two relations, v/h and v₂/h, each swept on its own by the in-place sweep (§3.5: g′ = s/2 before the corner, 1 − 1/(2s)
 past it; *renamed 9 October* from f, which here is v₂). Its address is a pair (g′₁, g′₂) in the **unit square** [0, 1] × [0, 1], not the octant: home at (0, 0), the
 corner of each direction at ½, the triple corner v = h = v₂ at the centre (½, ½), the far walls the edges g′ = 1. The third
 relation, v/v₂, is their quotient and is not swept. (`sphere.html` shows this square as the unit cube's face seen from h.)
 One H, one grain (*corrected 9 October*: was "One h means one grain"; the grain is an amount), so one level of detail serves both directions: each level halves a cell both ways, into four, a
 quadtree, as mipmaps halve an image in both directions. The square is not symmetric under rotation, as the octant is;
-that is right for a situated reader, whose H is special and whose two directions are its own axes (the flat hand and the
+that is right for a situated reader, whose thumb is special and whose two directions are its own axes (the flat hand and the
 upright hand). The octant, all three held alike, stays the unsituated picture. Open: whether v and v₂ always share one level of detail.
 (*13 October*, SPN R220: the octant is not only the unsituated picture. One octant, the wedge, is what the situated reader
 makes at each observation, by sweeping with V = V₂ = H, and its even measure is the two-dimensional Cauchy ("The situated
@@ -1114,7 +1114,7 @@ the same bar held whole, all four facings and no standpoint, is the circle h² +
 and read as v/h, it is the Cauchy. The even turn is the circle's uniformity, not a weight added for the Cauchy, so one
 choice, uniformity, stands behind both (SPN Proposition 1.2, (7)).
 *A candidate single principle, 11 October* (a reading, unruled; SPN Proposition 1.2): a situated reader gives equal
-addresses to whatever its readings cannot tell apart. On the number line: inside the unit, the reader holds H and no
+addresses to whatever its readings cannot tell apart. On the number line: inside the unit, the reader has the thumb (R1633) and no
 position is preferred, so the line is proportional; past it, the unit is unknown and no scale is preferred, so each
 doubling gets the same room, the logarithm; the two spacings agree at the unit. The two infinities of §1 are then the
 two invariances on either side of what the reader holds.
@@ -1149,7 +1149,7 @@ unsituated readers sphere, he would have to know the size if the universe. the s
 V = V2 = H. and create the sweep wedge using the cauchy"; SPN R220. Tested exactly in WDG, `plans/wdg-plan.md`, run 1,
 P1–P4, not killed).
 - **Two spheres.** A sphere that places every place by its direction and its distance in levels needs every distance:
-  the size of the universe, which only the unsituated reader holds. The situated reader holds H and its readings,
+  the size of the universe, which only the unsituated reader holds. The situated reader has the thumb (R1633) and its readings,
   v/h and v₂/h.
 - **The wedge needs V = V₂ = H.** Drawn at one length, the three unit relations lie on one sphere and one facing of each
   is the octant, area π/2. Drawn at V = c₁H and V₂ = c₂H and swept evenly by direction, v/h has its median at 1/c₁, v₂/h
@@ -1242,7 +1242,7 @@ breadths: with four, the set measures 2π²/16 = π²/8.
   place, for n breadths.
 - In the plane the two arms are "h largest" and "v largest". On the cube there are three faces, one per breadth.
 
-**Near and far, with two corners.** A situated reader holding H has two corners, v/h = 1 and f/h = 1.
+**Near and far, with two corners.** A situated reader with its thumb (a pivot and a picked point, R1633) has two corners, v/h = 1 and f/h = 1.
 - Its near field is the h face: both below 1.
 - Its far field comes in three parts: v exceeds h; f exceeds h; both do.
 - So it can be near in one direction and far in another at once. The plane has nothing like this: there a reading is
@@ -1258,7 +1258,7 @@ depth entered only where it is above the reader's grain, and a situated reader r
 it can see (§4).
 
 **The demo.** `sphere.html` puts this section on one screen: breadths and a scale k, the address that k does not move,
-the octant coloured by chamber, by face, as a held whole or for a reader holding H, the octant laid flat as seen from the
+the octant coloured by chamber, by face, as a held whole or for a reader with its thumb, the octant laid flat as seen from the
 corner, and a body whose relief bands show by its size in the reader's pixels.
 
 **To test, not yet planned.** GRN in two directions: one reader, one grain, a system of three points, to see whether the

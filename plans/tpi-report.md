@@ -315,8 +315,8 @@ The Cauchy is the meeting of the two. Because the sweep is the lamp's, the textb
 
 OFS's own case is the mirror image. Put the reader at the lamp, sweeping, and let it read each landing by its angle.
 Its readings are tan θ, with no β anywhere. β enters only when it lays those readings out as distances along the shore:
-amount = reading × breadth, the one bridge. If it lays them at a chosen H in place of β, the median of |x − α|/H falls
-at β/H, not at 1. It is off by the lamp's true distance in units of its H, the size the geometry never reads.
+amount = reading × breadth, the one bridge. If it lays them at H, the thumb's length, in place of β, the median of |x − α|/H falls
+at β/H, not at 1. It is off by the lamp's true distance in thumbs (H), the size the geometry never reads.
 
 So the answer to "where is the removal of the scale" is that it happens in two places:
 - **at the lamp**, in the ratio of a flash's two legs, which carry the same path length;

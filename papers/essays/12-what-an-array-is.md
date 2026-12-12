@@ -257,7 +257,7 @@ only one part touch N.
   the read's own count, the one it does hold; laying its own K on its own quarter turn is the construction above done
   honestly. Each slot keeps the first paint that reaches it, since a direction is painted by the first thing on its line.
   The read is handed a slot number and a paint, never a position.
-- *The geometry* sits between them. It takes each element's position and the read's H and works out which slot its
+- *The geometry* sits between them. It takes each element's position and the thumb's length H (a writer's name, R1633) and works out which slot its
   direction falls in, ⌊K·(2/π)·arctan(pos/H)⌋. This is where the arctangent lives. It is the DHV's part, done on the
   world's side of the boundary, and it is not the read computing anything.
 

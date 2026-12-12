@@ -52,7 +52,7 @@ n1, _ = nullity(lambda u: readings_from(unpack(u), 0, 0), pack(tg))
 ok['T1'] = e1 <= TOL and n1 == K
 print(f"T1 one standpoint: readings unchanged by λ (worst {mp.nstr(e1, 3)}); nullity {n1} (predicted {K})")
 
-# T2: one move of length H (=1 in the reader's breadth), toward target 0 or sideways
+# T2: one move of length H (=1 thumb; H the thumb's length in a writer's notation, R1633), toward target 0 or sideways
 def two_views(u, psi, known=True, gauge=True):
     t = unpack(u); lD = u[3 * K]; lH = mpf(0) if gauge else u[3 * K + 1]
     D = exp(lD)

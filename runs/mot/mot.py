@@ -102,7 +102,7 @@ print(f"P5 closest approach from omega*tau against the course: worst {worst:.1e}
       f" miss at most {worst0:.1e}; at omega*tau = {om*tau:.15f} the pass is {abs(om*tau)/np.sqrt(1 + (om*tau)**2):.15f}"
       f" of d (1/sqrt 2 = {1/np.sqrt(2):.15f}) ->", verdict(worst <= 1e-9 and worst0 <= 1e-9))
 
-# P6: the reader's breadth as a baseline
+# P6: the reader's thumb (H, a writer's name; R1633) as a baseline
 B = 1.0; eps = 1e-3
 gam = lambda d: 2*np.arctan(B/(2*d)); dist = lambda g: (B/2)/np.tan(g/2)
 ex = max(abs(dist(gam(d))/d - 1) for d in np.logspace(-2, 4, 601))

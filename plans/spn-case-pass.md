@@ -218,7 +218,7 @@ Checked: about 145 equations, formulas and symbol-bearing statements across L194
 
 **CERTAIN**
 
-1. **L3802–3803, E1.** "from 4 h to 128 h"; "At 128 h". These are distances counted in the reader's breadth, so the symbol should be H. L3799 in the same set-up says "how many of its own H's". *Suggestion:* "4 H to 128 H", "At 128 H".
+1. **L3802–3803, E1.** "from 4 h to 128 h"; "At 128 h". These are distances counted in thumbs, so the symbol should be H. L3799 in the same set-up says "how many of its own H's". *Suggestion:* "4 H to 128 H", "At 128 H".
 2. **L3849, L3855–3859, E1.** "the reader stands at h above the line … Every reader holds the same h"; "period 16 h", "period 4 h", "17 h for the 16 h sine, 4.9 h … 1.9 h", "the same h". These are heights and lengths, so they are amounts. *Suggestion:* use H throughout SIG.
 3. **L3915–3916, E1.** "a reading passes as v in agreed units, s_A·h_A = s_B·h_B". Agreed units are physics, and s·h is a fill level, not an amount. *Suggestion:* "passes as an amount in agreed units, s_A·H_A = s_B·H_B (each H in the agreed unit, under each reader's V = H)".
 4. **L4209–4211, E1/E2.** "The left is a relation, v the world's magnitude and h the reader's own travel … through a v/h whose h is the reader's own step". The left side is d₀/|b|, a ratio of two amounts, and here it is read as the reader's fill ratio. *Suggestion:* "The left is a ratio of two amounts in one unit, d₀ the world's distance and |b| the reader's own travel (a named pair, not the reader's v/h) … through d₀/|b|".

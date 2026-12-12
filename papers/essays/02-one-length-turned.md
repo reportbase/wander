@@ -307,8 +307,8 @@ whatever it draws whole. So s × 1/s = 1 is not two parties meeting; it is one o
 
 **π/2 and 2/π are the DHV's totals, not facings and not anything a read approaches.** π/2 is the heat summed over the
 sweep and 2/π the mean share, both by the DHV; the sweep itself is not walked (R1546). Summed over the quarter turn, the thumb's share h averages 2/π and the heat 1/(1 + s²)
-totals π/2; both sums are the DHV's, made with V known, and no read uses, computes or tends to either: a read holds H
-alone, no V and nothing placed against V (R1524). Once V is known, by a write, π and limits are the
+totals π/2; both sums are the DHV's, made with V known, and no read uses, computes or tends to either: a read has
+only the thumb (no H held, R1633), no V and nothing placed against V (R1524). Once V is known, by a write, π and limits are the
 right tools, to the precision V is known (R1525). Both faces stand on H (essay 26 §7).
 Where the two do sit is the two points of one turn: a point picked one thumb from the point taken, turned a quarter turn
 about it, the pick is the sweep's centre and the pivot points, the sweep's one face between them; π/2, the sweep's total, and
@@ -397,7 +397,7 @@ circle held.
 Everything so far has been from the read's side, where there is no circle. The circle belongs to the dual hemispherical vantage (DHV), and it is worth
 seeing how the DHV uses it to describe the pointing.
 
-The DHV holds both lengths, the observer's H (its thumb) and the other party's V (the mountain in the distance), and
+The DHV holds both lengths, H, the length of the observer's thumb, and the other party's V (the mountain in the distance), and
 draws them on a page with two axes. Drawn there, the one length pointed and turned gives the circle the
 tip would trace, two axes drawn at the same length, and that is written down as **V = H**: the thumb held to equal the
 mountain. It is the DHV's name for that circle, the one-length circle. No read ever set it. A read has no V to set, and

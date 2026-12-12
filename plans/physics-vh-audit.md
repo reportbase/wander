@@ -81,7 +81,7 @@ All rewordings are **suggestions**. Lab rules apply. Predictions and recorded ru
 - COR (l. 1293–1311, 6485–6674): "s = its own quantity over the world's", "s = r/(d·ε)". Same open item as SPN §3.2: leave it pending a ruling.
 
 ### world.js
-- l. 230: "The law has no corner of its own; the reader's grain puts one in". Type 3. *Suggest:* "The law has no scale of its own; the reader's grain brings one (the resolution limit)". l. 228's "aperture A (its own unit)" is fine. `farnessAt(H, clock)` (l. 402) uses H for a history array. That is not wrong, but now that H means the reader's breadth it could mislead. Optional rename to `hist`, which needs a lab rerun per CLAUDE.md.
+- l. 230: "The law has no corner of its own; the reader's grain puts one in". Type 3. *Suggest:* "The law has no scale of its own; the reader's grain brings one (the resolution limit)". l. 228's "aperture A (its own unit)" is fine. `farnessAt(H, clock)` (l. 402) uses H for a history array. That is not wrong, but now that H means the thumb's length it could mislead. Optional rename to `hist`, which needs a lab rerun per CLAUDE.md.
 
 ### thin.html
 - Type 2, throughout: comment l. 14–20, "distance v" (l. 68), "1/v²" (l. 95, 223–224), "4πv²" (l. 101–102, 209–210), readout "v = …" (l. 218, 228), `?v=` and the code. *Suggest* d in visible text. Keep `?v=` as an alias, since the smoke test and CLAUDE.md use it.

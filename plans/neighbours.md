@@ -60,8 +60,8 @@ eye is engineering more than fundemental geometry."). Moved here from SPN. Where
 - one fixation is read at once and saccades go in turn, as situations 3 and 4;
 - depth needs a second view or motion, as SPN's second reader off the plane (§8.1).
 Where it does not: vision states everything in degrees of visual angle (x/d already taken as an angle, a fixed unit, the
-reader's own H absent) and in polar coordinates round the fovea; it has no flip; its switch point (about 0.75° for cortex, 1–3° in
-acuity fits) is fitted, not shown to be a reader's H; and it is not alike in every direction (horizontal beats vertical,
+reader's own thumb absent) and in polar coordinates round the fovea; it has no flip; its switch point (about 0.75° for cortex, 1–3° in
+acuity fits) is fitted, not shown to be a reader's thumb; and it is not alike in every direction (horizontal beats vertical,
 lower beats upper: Himmelberg, Winawer and Carrasco, eLife 2021).
 
 ### 3. Number lines as proportion judgment: Barth and Paladino (2011)

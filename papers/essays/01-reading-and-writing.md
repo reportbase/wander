@@ -575,7 +575,7 @@ the amounts for a theory, a law or a reconstruction. The count here is per obser
 handed, and it says the answer is almost nothing.
 
 *Demo: writing, step by step: the free numbers computed on the page as each step is taken: extents in the
-observer's own H, then one agreed notch, the amount in a unit.*
+observer's own thumbs, then one agreed notch, the amount in a unit.*
 
 ---
 

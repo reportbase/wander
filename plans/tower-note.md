@@ -26,7 +26,7 @@ Moving runs both. What it does to them is not the same:
 - **The upper floors stand.** The links (a size over a size, a distance over a distance) come out the same from any
   standpoint that sees what they relate. Once read they stay read, whether or not the reader ever stands there again.
 - **Steps add floors.** Two standpoints turn address ratios into a place (parallax), so each step trades old addresses
-  for a new link: a distance in legs. The first leg is the reader's H.
+  for a new link: a distance in legs. The first leg is the reader's thumb (H, a writer's name for its length; R1633).
 - **Loops check floors.** A misread link moves everything above it. A second route back to an old ratio shows the error
   (OFS's "Closing a loop"), and draw's cycle sheet (`cyc`) shows how: ratios on a graph with no common unit split into the
   part one ground explains and the obstruction round each cycle, from the readings alone.
@@ -334,7 +334,7 @@ Touch does three things, and only some are writing.
    to its rate; the grip opening in proportion to the thing seen, Jeannerod, check). No amount enters; the hand stops at
    contact, h + v = 1. So guided reaching is a reading. *Blind* (in the dark, or reaching past what is seen): the hand
    meeting a thing gives its direction and that it lies at one's reach: a range, ruled by the arm. One known move writes
-   in the reader's own H (RWT); ranging carries an amount in. So blind touch writes, but the amount carried in is one's
+   in the reader's own thumbs (RWT); ranging carries an amount in. So blind touch writes, but the amount carried in is one's
    own body: the thing placed "at one arm", no public unit. Metres need the arm's length carried in from outside, as
    counting strides does on `room-walk.html`. With reach as H, whatever is touched at full reach sits at d/H = 1, the
    corner: reach is the body's own split of near from far (within it things are in proportion to the arm; beyond it,

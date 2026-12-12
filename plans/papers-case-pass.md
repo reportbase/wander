@@ -155,7 +155,7 @@ Items 323, 324 and 326 already carry ⚠ Oct 9 notes and are skipped. For record
     - **E4/E1.** These are signed direction components, not fill levels (see near-far-classification: components are not fair).
     - Note.
 19. **2129, 2167, 2173, 2183 (items 270c, 285, 288, 293):** "h from base to top", "its own **H** runs along its axis, so how h grows", "0.1 in h".
-    - **E1.** h and H here are a body's surface height coordinate, which clashes with the fill level and with the reader's breadth.
+    - **E1.** h and H here are a body's surface height coordinate, which clashes with the fill level and with H, the thumb's length.
     - One note on the convention.
 20. **2212 (item 303):** "the corner at g·B/2" on the breadth ruler.
     - **E2/E3.** The corner is placed as an amount. Superseded later in the same item.

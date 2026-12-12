@@ -228,7 +228,7 @@ the paper claim less, never more. What changed in `papers/observation-from-somew
     the sources' (the lighthouse, payload, the abstract); §6's sentence "If directions are spread evenly" did not say
     which. §6's last paragraph now reads "If what arrives is spread evenly in direction, as a lighthouse's flashes are
     (§7.8)", and adds that the lay and the even turn are different measures on the same reading, the lay placing
-    amounts past the reader's breadth, the even turn stepping through attitudes, the reader's when the sweeping is its
+    amounts past the reader's thumb, the even turn stepping through attitudes, the reader's when the sweeping is its
     own and the world's when it is the sources'. §2's second bullet says the same.
 11. **Taken.** §11.1: inside the corner "one more transformation applies: a shift within H, which no reading prefers";
     "Their spacings, 1 and c/x, agree at x = 1 only for c = 1, the smooth join, which is chosen". §2's near-field sentence
