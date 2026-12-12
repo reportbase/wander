@@ -123,7 +123,7 @@ section is checked against them. **The mathematics and physics are classical thr
 known, not a result). Where a result was searched for and **not found in print**, it says so, since those are the
 informative cases.
 
-**What is new, and what is not.** No new physics is claimed; the one new physical claim in the corpus, Ω_m = 1/π (D6), is
+**What is new, and what is not.** No new physics is claimed; the one new physical claim in the corpus, Ω_m = 1/π (*Reads and Writes in Physics* §12.2), is
 a registered prediction whose derivation is not accepted. The mathematics is classical, with a handful of small results
 not found in print, each from one search at snippet depth and so unconfirmed: where a row of masses parts from its smear
 (K ≈ 4.807·N, ACT), which flat sources pair near with far (the law of ln ρ symmetric about ln c, PRX), the linear term
@@ -427,7 +427,7 @@ is as much heat below s = 1 as above it. The point s = 1, where the exchange mee
 median of the heat, half each side, with no total needed to find it (G6).
 
 **7. The horizon and no mean.** Toward the vertical the heat per step of slope thins to nothing, but the pointing's
-slope runs on without end. That end is the *horizon*, approached and never reached. Weighting each slope by its heat gives
+slope runs on without end. That end is the *horizon*, in the slope's chart s = ∞, approached and never reached (on the chord it is h = 0, an end, step 8). Weighting each slope by its heat gives
 s·ds/(1 + s²), which never closes, so the heat has a median and no mean (§3; G7).
 
 **8. The total and the two ends.** The heat summed over the whole sweep, home to horizon, is 1.5707963…: on the chord,
@@ -622,7 +622,7 @@ and returns (steps 2–4). No circle is drawn, no angle is used, and no V or uni
   this direction, that gap, this light's frequency. A relation between two variables is another variable and is put to
   the same tests; it does not inherit the kind of what it relates. A representation of a variable, its number in a
   coordinate, a count, a mark kept, has the variable's kind: an angle in degrees and a pixel's index are reads in the
-  DHV's coordinate and count. A count is neither a read nor a write: a write is to the world, where every read meets it and all share it, and a count is the counter's own.  A count is discrete, and no scaling of the world
+  DHV's coordinate and count. A count is neither a read nor a write: a write is to the world, where every read meets it and all share it, and a count is the counter's own. A count is discrete, and no scaling of the world
   moves it: a count of steps taken, an extent put on paper in thumbs. The steps are writes, things with a size; the
   count is a description laid over them. Kept by the counter alone it stays the counter's own; put where others can
   meet it, as marks or pebbles, it is kept in writes. Physics enters with the first write, a thing with a size, not only with the unit. The
@@ -1011,7 +1011,7 @@ Gaussian's average narrows by √n, the law of large numbers the Cauchy does not
 equal average to themselves under any law. Calculus has the same property in one place, the mean value property of
 harmonic and holomorphic functions: a harmonic function's value at a point is its average over any circle round it, and a
 function bounded and holomorphic in the upper half-plane, averaged over the Cauchy from z, gives its value at z (with
-e^(itx), the phasor e^(izt) of §5). The Cauchy is that averaging's kernel, the Poisson kernel, its density
+e^(itx), the phasor e^(izt) of §9, "One pole, the constant and the phasor"). The Cauchy is that averaging's kernel, the Poisson kernel, its density
 (1/π)·Im 1/(x − z) the imaginary part of the kernel in Cauchy's integral formula. Stepping back composes the same way, the
 Cauchy from height a after the Cauchy from height b the Cauchy from a + b; heights add as lengths, so n readings averaged
 divide the summed height by n and land where they began, where the heat kernel's widths add as squares. Laplace's
@@ -1266,7 +1266,7 @@ to end. That keeping is a write. The circle held whole, with no standpoint in it
 whose period is π (§2), and evaluating one is a pass over that whole turn. A read holds the turn open, and works in the
 slope s = v/h: a direction is [h : v]; two turns compose by tangent addition, (s₁ + s₂)/(1 − s₁s₂); the reciprocal is
 s ↦ 1/s and the corner s = 1; the heat is 1/(1 + s²) per unit of reading, 1/(2π(1 + r²)^(3/2)) per unit of a screen
-square to the look; a turn of twice the angle is (1 + is)/(1 − is). In the plane all of it is rational in s. The one step
+square to the look (the 2π its total over the screen, named); a turn of twice the angle is (1 + is)/(1 − is). In the plane all of it is rational in s. The one step
 that is not, √(1 + s²) = 1/h, is the circle entering, its measure h² + v² = 1: with it a turn can be halved,
 t = s/(1 + √(1 + s²)) = v/(1 + h); without it it cannot (from the corner, rational steps reach only the quarter turns, and
 the next place, √2 − 1, needs the root). So doubling a turn is the read's and halving one the DHV's, as halving a
@@ -1391,7 +1391,7 @@ counts and corners").
 - *Heat* and *paint* are pictures, for the read's density and for what it meets, and are not leaned on; *address* only as a computing metaphor or for a count of K
   places at the heat's quantiles (§5).
 - Facing V is the near reading s, facing away from V the far reading 1/s; their product 1 is no facing, one thumb
-  (§9, "Facing V and facing away from V"). Ω names the sweep's total (defined before §1, R1591); named π/2 and 2/π, Ω and 1/Ω are the
+  (§9, "Facing V and facing away from V"). Ω names the sweep's total (§3, "The sweep, its map and its total", R1591); named π/2 and 2/π, Ω and 1/Ω are the
   DHV's numbers, the heat's total and the mean share, held by no read under those names (on the chord the total is had as 1.5707963…, R1633). With the picked point turned a quarter turn about the point taken (the DHV's drawing, R1637), Ω is the sweep's total and 1/Ω the law's height at the pivot, both needing the vertical (R1591)
   (§9, "The two points: Ω and 1/Ω"). Ω and the one-length circle are the dual hemispherical vantage's, from no
   standpoint, nothing to do with reads and writes.
@@ -1511,7 +1511,7 @@ side as the apple's shape. The apple in the hand has the apple's geometry: its r
 dimple, its size; that is what makes it an apple, and it is the apple's, not the hand's (its writes are its own, §1
 "Whose writes"). A black hole has the hole's geometry: its spacetime, curved by its mass (Einstein), its horizon at
 2GM/c² and its photon ring; that is what makes it a black hole. Read geometry is the same for both and for
-anything: the directions from one standpoint, their slopes, the corner, the heat . It does not change with what is read, and what is read does not change it; a thing's own geometry decides only
+anything: the directions from one standpoint, their slopes, the corner, the heat. It does not change with what is read, and what is read does not change it; a thing's own geometry decides only
 which of the thing lands in which direction, as turning the apple in the hand does, and light bent by the hole does
 the same at a distance. So a measured number may carry three things: the observer's geometry, the thing's own
 geometry, and what the thing sends (the apple's colour, the hole's glowing gas). On the Event Horizon Telescope's own
@@ -2426,8 +2426,9 @@ Held in full, with the seams, in *Reads and Writes in Physics* §13.4 (R1531); h
 **The thesis, met in gravity** (R1622). Reproduction (R1598) is met across the linear regime and the first nonlinear
 order. Smallest things with a face, each reading its own hemisphere in its own slopes and summed until their faces
 cancel, give Newton's field, Gauss and Poisson with no inverse square put in (GEQ, SHF); linearized general relativity
-and light bent twice the Newtonian angle, matching Cassini (TNS); the moving lens (QFC); Mercury's perihelion, β = 1
-(PRH); and the Einstein–Infeld–Hoffmann equations with the double pulsar's periastron advance (TWB). Every number is the
+and light bent twice the Newtonian angle, matching Cassini (TNS); and the moving lens (QFC). At the first nonlinear
+order, worked with the whole-sphere Green's function rather than the faces' sum, come Mercury's perihelion, β = 1 (PRH),
+and the Einstein–Infeld–Hoffmann equations with the double pulsar's periastron advance (TWB). Every number is the
 classical one; none is new and none differs. The roads part in what each needs: no π in the field, the metric, the
 coupling or the bend, π entering only where a total over directions is declared; one hemisphere per face, never the
 sphere held whole; the bend closing algebraically. That is the SHV's case at the size measured (R1625). Both roads stop
