@@ -13,6 +13,12 @@ turns to the more interesting question about where they don't.", then "Yes, proc
 and the finding is where the two vantages part, by what each needs (R1606). §13 collects it; every seam found so far is
 a difference in what is needed, or two different questions, never a different number for the same question.*
 
+*Since R1633–R1636 (12 December 2026; Tom: "update physics paper"): the read has a pivot and a picked point, nothing more,
+and the relation space the thumb sets up integrates to 1.5707963… with no π (π/2 its name in the angle's chart; the
+abstract, §1.3, §2, §6.4's table, §13); the DHV reconciles discrete, scaled things with continuous, scale-free observation
+by V = H, its scale by definition where the SHV builds scale from several reads (the abstract, §13); the stage has one
+geometry and each play its own (the abstract, §13).*
+
 *Since R1530: Reads and Writes' classical physics moved here and folded into its sections (R1531, R1532: light §6.1 and
 §6.5, gravity §6.4, cases in data §4.4, §4.5, §5.2, §8.6); a Regge hinge in half-slopes, two and three dimensions
 (§5.4; R1533, R1534); the Bell correlation's shape on hand-turned scans (§8.4; R1535); the read as the
@@ -109,7 +115,9 @@ visibility is bounded by 2hv, the two paths' shares, at most 1 at their corner. 
 a mass speeding up pulls toward a place seven times as far along its acceleration as the look points. A measurement
 stands on the same stage: Born's weight is the stage's heat at one slope. The stage is the same under a look, a pull and
 a measurement; the paint, coloured light for a look, mass for a pull, the arriving state for a measurement, is the play,
-and it differs for each. Either of two properties forces that stage, and neither names a paint: it is the one law that
+and it differs for each. That sameness is the stage's point: it has one geometry, and each play has its own, understood
+in its own terms (an array's discrete slots, a black hole's metric and event horizon, a table's cushions, a spin's
+state), where the DHV's one sphere makes each play's geometry the geometry (R1636). Either of two properties forces that stage, and neither names a paint: it is the one law that
 every turn about a standpoint leaves as it was, and the one weight, even about the foot and set by a height alone, that
 stacks as the heights add; a spread whose widths add as squares is the Gaussian, and never the stage (§2). The shared
 stage is exact on a line. On a plane the stage is a pair, an even spread counted plainly (the 2D Cauchy) or through a
@@ -120,7 +128,10 @@ exact arithmetic, with its prediction written before its run, and the cases wher
 The reproductions are the baseline, not the finding. With the numbers got again, the paper asks where the two vantages
 part: the single hemispherical vantage (the read, one standpoint, slopes, the median) and the dual one (the shape held
 whole, V declared equal to H, the mean). They part by what each needs: a total, π, a V, a record. A read's operations
-close without π; a shot and a flock run with no trigonometric call; a cluster's distance from noisy parallaxes is found
+close without π, and so does the total: the relation space the thumb sets up, integrated on the chord, is 1.5707963…, with
+no π and no vertical declared, π/2 only its name in the angle's chart (R1633). One read has no scale; the SHV builds scale
+from several reads (parallax, a carried link), where the DHV has it by definition, V = H the radius of one sphere held
+whole, and so reconciles discrete, scaled things with continuous, scale-free observation in one figure (R1634, R1635); a shot and a flock run with no trigonometric call; a cluster's distance from noisy parallaxes is found
 by the median with no declaration, where a per-star distance with a mean needs a declared prior and, where the parallax
 is weak, follows it. In every seam found so far the numbers agree where both answer the same question; where they differ
 the two are answering different questions (a median against a mean, a present step against a carried average). §13
@@ -373,16 +384,20 @@ supplement). Malus holds one thing in two: amplitudes on the arc, intensities on
 on the arc. FRM's census of seventeen rows found each where its parts put it, the form named first. The chord is the read's
 own frame: a direction held as shares of its sum, h = 1/(1 + s), v = s/(1 + s), needs no root and no V, and the turn's even
 weight sits on it as dh/(h² + v²) = dh/(1 − 2hv), rational, symmetric in h ↔ v, 1 at the ends and 2 at the corner, its
-median at the corner and its quartiles at 1/√2 and 1 − 1/√2; π/2 enters only as its declared total. The arc is the DHV's
+median at the corner and its quartiles at 1/√2 and 1 − 1/√2; its total, ∫₀¹ dh/(h² + v²), is 1.5707963…, both ends reached,
+no π, π/2 only its name in the angle's chart (R1633). The arc is the DHV's
 drawing of the same turn, a square root a direction, V = H declared. The chord carries the sum share's weight, dh, as
 well: one frame, two laws told apart by the weight, as FWD found on LIGO (§9). A reading; the identities are textbook,
 the chord's weight a change of variable, barycentric coordinates its classical name (Möbius 1827).
 
-**One weight, π paid once** (R1619; FRM part D) [exact]. The chain rule carries the turn's weight from chart to chart:
+**One weight, one total, π only in the angle's chart** (R1619, R1633; FRM part D) [exact]. The chain rule carries the turn's weight from chart to chart:
 1/(1 + s²) per unit slope, 1/(h² + v²) on the chord, 2/(1 + t²) on the arc by half-slope, and 1 on the angle. The
-integral from horizontal to vertical is π/2 in every chart, the one quantity no chart changes. The angle is the only chart
-with a flat weight and the only one with a transcendental coordinate, θ = arctan s: the DHV pays π at every point, and the
-rational charts pay it once, at the declared total. The classical routes to π are these charts: Archimedes the arc's
+integral from horizontal to vertical is the same in every chart, the one quantity no chart changes: 1.5707963…, had in
+rational terms with no vertical declared (the chord's ∫₀¹ dh/(h² + v²); or, by the exchange and tangent addition, twice the
+rational series for the turns of slopes 1/2 and 1/3, Euler's split, exact in fractions to sixteen digits at forty terms),
+and named π/2 only in the angle's chart (R1633). The angle is the only chart with a flat weight and the only one with a
+transcendental coordinate, θ = arctan s: the DHV pays π at every point; the rational charts have the total as that
+number, π entering only where it is named. The classical routes to π are these charts: Archimedes the arc's
 length (the half-slope weight), Madhava–Leibniz the heat over the near field, and Machin the exchange, tangent addition
 landing in integers on the corner (1/5 four times less 1/239 is 28561/28561). The pieces are classical and trivial, and the
 package is obscure; *Reads and Writes* now leads with it ("The foundation: h, v and 1").
@@ -1178,7 +1193,7 @@ the one place the three are set apart.
 | How the halves join | they add, front and behind together all there is | opposites subtract, u against −u (nothing inside a shell) | facings joined into the closed turn (π its total) |
 | Its statistic | order: a median at the corner, no mean | a first moment: a sum, with a mean | the mean (R1439) |
 | Its symmetry | the exchange s ↔ 1/s, fixed at the corner | opposite directions u ↔ −u, fixed nowhere | every turn of space alike: no facing, so no direction or exchange singled out |
-| Total | none: the sweep from the picked thumb (Ω), no total; the π/2 a sum makes is the DHV's (R1524) | every facing's, the whole sphere | the whole, completed (π and e its completions, R909) |
+| Total | the relation space integrated, 1.5707963…, had with no π and no vertical (R1633); π/2 its name in the angle's chart, the DHV's (R1524) | every facing's, the whole sphere | the whole, completed (π and e its completions, R909) |
 | Scaling | unmoved | moved: the pull × k as lengths × k | moved: its amounts in a unit |
 | Who holds it | a standpoint | the matter at a place, held by no one (R950) | no one: a synthesis of reads (R1239) |
 | How it is met | it is the read | only through a read of its effects (a plumb line, a lens) | never stood at, only drawn (R967) |
@@ -2488,7 +2503,8 @@ gradient and the median exactly; the DHV's numbers here answer other questions. 
 far end, were killed on both routes alike: the failure was the fit's, not the vantage's. [simulation, exact]
 
 *Totals declared or counted* (R1607, R1608). A total is had by declaring it (V = H, with π) or by counting finitely many
-writes; an open sweep has neither. How many addresses a read gives a size V grows as its logarithm; which law a counted
+writes; an open sweep has neither. Its relation space, integrated, is the third way: 1.5707963…, had in rational terms
+from the horizontal with no vertical reached and nothing declared (R1633). How many addresses a read gives a size V grows as its logarithm; which law a counted
 total follows (the holographic bound's area, ordinary matter's volume) is open and is not claimed to match. [reading]
 
 *Measured: one distance from noisy parallaxes* (PLX, §7.2). On Gaia's parallaxes of NGC 6397 and 47 Tucanae the median, negatives kept,
@@ -2534,7 +2550,7 @@ stated plainly (R1625; Tom: "Withdraw r1616.  Dhv has many flaws, let's not pret
 - **It makes transcendental calls a read does not:** 13 a shot (PSV), 3 a particle-step (VSK), four a step for a drone's
   attitude, each agreeing to rounding with the SHV's arithmetic. [simulation]
 - **It pays π at every point.** The angle flattens the weight by making every point transcendental; the rational charts
-  pay π once, at a declared total (R1619). A share needs the whole declared, E/(2π) or of π/2, where a read has the heat
+  have the total as a rational sequence, 1.5707963…, π only where it is named in the angle's chart (R1619, R1633). A share needs the whole declared, E/(2π) or of π/2, where a read has the heat
   and the identities whatever the total (R1592, R1603). Each boost adds a logarithm, where slopes and Doppler factors
   multiply rationally (HYP). [exact]
 - **It declares without naming.** Trigonometry and the unit circle rest on V = H, a declaration seldom stated as one
