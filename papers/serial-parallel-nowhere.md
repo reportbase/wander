@@ -6158,6 +6158,11 @@ Example: v = 3h reads h/v = ⅓, facing back, under R167, and v/(4h) = ¾, facin
      a shuffle that keeps the marginals but makes the parts independent moves the quartiles 4.6–5.8% off it. The turn's
      weight goes with the even turn, not with normal parts; G2, the parts' own departure from normal, was killed in its
      letter, so this rests on the shuffle.)
+     (*12 December*, PQU, `plans/pqu-plan.md`: the same question on NVSS's radio polarization, s = U/Q = tan 2ψ,
+     1,032,689 sources. The premise held to its bound (0.0039), P far from Rayleigh, the shuffle 21–22% off the turn,
+     curvature per ln s −0.56; but the quartiles of |s| missed the turn by 1.5–2.5% (killed), the angles leaning toward
+     the feeds' axes, and the blocks' means settled because the catalogue's 0.1° angles cut the slope's tail at 286.5
+     (G5 killed; post hoc, rounding alone reproduces it). Physics paper §9.)
   4. *The ratio between levels: open, and kept visible.* (*dissolved 10 October*, R189: logarithmic doublings, the logarithm fundamental). Binary branching is proved (Proposition D.1); the ratio 2 rests
      on the in-place lay, whose being forced is deferred (Appendix D; the central open question).
   5. *The geometry–physics boundary: audited by pattern on 9 October* (`plans/vh-rulings-review.md`,

@@ -1,0 +1,9 @@
+(a) whole: share |s| < 1 = 0.5056 (turn 0.5; sampling sd 0.0005)
+    psi mod 90 deg in 7.5-deg bins, ratio to even: 1.018 1.018 1.002 0.993 0.997 0.997 0.977 0.985 0.984 0.995 1.009 1.026
+(a) P/sigma<3: share |s| < 1 = 0.5057 (turn 0.5; sampling sd 0.0005)
+    psi mod 90 deg in 7.5-deg bins, ratio to even: 1.010 1.019 1.008 0.999 0.997 0.991 0.969 0.986 0.989 1.002 1.011 1.019
+(a) P/sigma>=3: share |s| < 1 = 0.5045 (turn 0.5; sampling sd 0.0015)
+    psi mod 90 deg in 7.5-deg bins, ratio to even: 1.090 1.011 0.952 0.941 0.993 1.050 1.041 0.979 0.941 0.932 0.990 1.079
+    largest |s| in the catalogue: 286.5 (psi 44.9 deg -> tan 89.8 deg = 286.5)
+(b) uniform psi rounded to 0.1 deg, N 1032689, 40 trials: means' IQR ratio median 0.144 [0.115, 0.189]; medians' shrink median 8.749 [6.859, 11.226]
+(b) uniform psi rounded to 0.1 deg, N 113705, 40 trials: means' IQR ratio median 0.357 [0.257, 0.421]; medians' shrink median 9.502 [8.217, 12.709]
