@@ -2103,6 +2103,7 @@ square root. In three dimensions whether two balls touch is still one sum on the
   as at half the tick. The tick's own loss is removed, and what remains is the set-up's (a walled box 49 diameters wide, two
   thousand discs), not the contact's. [simulation: EVD run 1; V2 killed at two of three fillings by 1.2% and 1.6% against
   0.75%]
+  The scheduler is now the engine's own (`flyEvents`, FLY), checked bit for bit against the run's and by the scale test.
 - **Holding a world by distance.** A hard-disc gas held as a window of discs round the standpoint and, beyond it, totals in
   cells growing with distance, against a referee computing every disc (Enskog's contact rate to 0.1%, Henderson's
   equation of state, Henderson 1975): the view's density, warmth and contacts within 0.3%, for the work of the window,

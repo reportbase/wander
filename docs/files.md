@@ -4279,6 +4279,15 @@ tested on measured data or exact mathematics; pages and engine work only where t
   that calls the engine's `meet(A, B, log, true)` and `han`. Energy 5e−14, nothing late in 21 million contacts, Z within about
   0.8% ± 0.3% of the thermodynamic limit, as at half the tick: the remainder is the set-up's. Use that scheduler for a crowd
   on exact events.
+  FLY (12 Dec 2026, `runs/fly/`; Tom: "let's continue to improve the shv game engine"): that scheduler is now the engine's,
+  `flyEvents(B, tEnd, opts)` (A CROWD ON EVENTS, with its `EventHeap`): a crowd on a table with no cloth, no slope and no pockets
+  (it throws otherwise), each ball flying straight between events, every contact the engine's `meet(A, B, log, true)` and every
+  rail its `han`, so restitution, the balls' grip and spin passed on are the shots'; balls of mixed sizes (cells the widest pair
+  across, each centre's own reach to the rails). `opts`: `log` (meet's, the time added last), `wall(b, axis, t)`, `from`, `every`,
+  `sample(t, at)`, `cap`. `runs/fly/check.mjs` plays EVD's set-up both ways (η 0.60 and 0.30, two seeds each) and finds places,
+  speeds, wall push, virial and counts identical bit for bit, and plays 72 balls of mixed sizes at e 0.9 with the grip on at the
+  top and at the top ×4, the same crowd bit for bit. Nothing else in the engine changes: the reference shots' records (PSV's
+  check) identical, `scaleTest` bit for bit. Use `flyEvents` for a frictionless crowd on exact events.
 - `demos.html`: **the list of pages** (7 Oct 2026): the world, the lab and the demos (sweep, dial, sphere, facing, one sweep and three paths, two readers, the pinhole and writing step by step, the room and walking it, the room in ratios, sampling a boosted sky, the payload doesn't matter (in 2D and 3D), an infinite star field, in 2D and 3D, browsing the stars with the dial, one blueprint and three vantages (in 2D and 3D), the writer's box, the stained-glass box, the central reader, one's own height, recovering a body, one moon, the face from home, the floor's depth, one turn and one read, planes of directions, why the plane is special, arrays on the sweeps, online decisions at the corner and a dynamic array, the focus is the corner, the crosshair is the corner, friend or foe, sweeping from zero, the writer and two readers, Theorem 6 at a glance, what is H and the chain from H, levels, walk, the mountain and the thumb, H is a zoom, parallax from the corner, the sphere in the cube, the wedge, browsing the wedge, pool, the infinite table) and the three on the physics correspondence, the gameplay sketches (marbles among them), each
   with a description and a few direct links. No script. Add a card when a page is added. The flying page's "demos" button opens it.
 - `essays.html`: **the essays' own page** (29 Oct 2026, Tom: "lets create an index page just for the essays in
