@@ -130,7 +130,7 @@ not found in print, each from one search at snippet depth and so unconfirmed: wh
 (K ≈ 4.807·N, ACT), which flat sources pair near with far (the law of ln ρ symmetric about ln c, PRX), the linear term
 ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS), and the orbit as a wrapped-Cauchy stage times the payload
 r/a (ORB). What is ours is the sorting: read, write and the DHV, what each form needs, and the demos and engines built on
-it; first among them the assembly of h, v and 1 that both vantages arrange ("The foundation", above; R1619). "Checked" means the calculation is right under its stated assumptions and the code reproduces
+it; first among them the assembly of h, v and 1 that both vantages arrange ("The foundation", below; R1619). "Checked" means the calculation is right under its stated assumptions and the code reproduces
 it; whether those assumptions fit a physical system is a further claim, made case by case (*Reads and Writes in Physics* §4–§9, §11). Each idea has one home; other sections point to it. Open questions are in §12. The run-by-run record behind the accounts in §7
 and §9 is kept apart, word for word, in `papers/reads-and-writes-runs.md` (R1418): this paper holds the definitions,
 the accounts and the open questions, and a new run's record goes there, its account here. Withdrawn wording is taken
@@ -572,7 +572,7 @@ and returns (steps 2–4). No circle is drawn, no angle is used, and no V or uni
   a thing, and what it gives is an extent. V\*/H, a party's true breadth in thumbs, is an extent. An extent is a relation
   between standpoints and named things in space; not every number had from two reads is one (§12, O9).
 - **D4. A write** is discrete and moved by scaling: a bounded thing with a size. A stone, a stride, a mark on a wall
-  and a metre bar are writes. A write has scale: it is registered in the world, discrete and moved by scaling, where other reads can meet it. Most writes are things with mass, and so with a pull (§7, "A write's own heat"), but that is typical, not required (R1484, relaxing R1175): a stride, a dent or a notch is a write without being a body of its own. A thought, a count held or a mark kept for oneself is the observer's own bookkeeping and no write (R1174, R1175). The test is the world's: what does not affect the world in some way is not a write. So an amount put down in a unit, "3 metres", is not a write but bookkeeping about one; the write is the thing measured, and the unit's bearer, a metre bar or an agreed notch that others can meet, is another. The exact amount, a real number with no last digit, is the number line's, the DHV's
+  and a metre bar are writes. A write has scale: it is registered in the world, discrete and moved by scaling, where other reads can meet it. Most writes are things with mass, and so with a pull (*Reads and Writes in Physics* §6.4.1, "A write's own heat"), but that is typical, not required (R1484, relaxing R1175): a stride, a dent or a notch is a write without being a body of its own. A thought, a count held or a mark kept for oneself is the observer's own bookkeeping and no write (R1174, R1175). The test is the world's: what does not affect the world in some way is not a write. So an amount put down in a unit, "3 metres", is not a write but bookkeeping about one; the write is the thing measured, and the unit's bearer, a metre bar or an agreed notch that others can meet, is another. The exact amount, a real number with no last digit, is the number line's, the DHV's
   (§6, "Extents come by degrees"). For the geometry the unit ties the across axis's zero to such a bearer, and one tie serves
   every extent hung from the same thumb (§7). What arrives has its writes too, the sources themselves; a frequency in hertz or a brightness in watts is bookkeeping about them.
   A write is the writer's own: a stone's size is the stone's, a stride counted the walker's (§1, "Whose writes"). Scaling the world in a write's own dimension moves it (D5). A change of units is a different operation from scaling
@@ -689,7 +689,7 @@ sorting is ours.
 **The stage is always the same.** The Cauchy relation space is the same for every shape. Whatever is met, a wall, a
 row of trees, a moon, a room or nothing at all, and at whatever size or distance, the read's directions are laid by one
 uniform turn with one heat, its corner at s = 1 and its exchange s ↔ 1/s; the shape changes only the paint and where it
-lands (Theorem 6, §3). The read is the stage and the write the play (R1041), and the stage never changes: it is the
+lands (Theorem 6, §3). The read is the stage and the write the play (R1041), the play met as the paint the writes send (R1560, R1632), and the stage never changes: it is the
 ultimate invariant, unmoved by scaling the world, by the paint, by the shape and by which way the look is turned.
 
 **One relation space, different facings.** The single and the dual hemispherical vantage hold the same relation space;
@@ -908,7 +908,7 @@ for the continuous and writing the verb for the discrete, and the scale test fol
 definition. And discreteness has no face (essay 26): a write is discrete, so it has scale and size and faces nothing;
 a read is continuous, so it has no scale and no size, and it is a face. That is exactly what reads and writes are
 (Tom, R1039). The read is the stage, the write is the play (Tom, R1041): the stage has no scale and no size, and what is
-played on it is discrete, sized things. Writing is reaching out into the world to touch it, and all sorts of temporary
+played on it is discrete, sized things, met as the paint they send (R1560, R1632). Writing is reaching out into the world to touch it, and all sorts of temporary
 writes are needed to manage that touch (Tom, R1048): the last look kept, the reach counted, the start marked, each over
 once the touch has given its number (§6, "Touch, the walk to the foot"). The two mixed boxes hold no act. A count and the number line are nouns, descriptions laid over what was
 read or written. The friction between continuous and discrete shows wherever one is made to hold the other: a count
@@ -1307,7 +1307,7 @@ every reading, no facing, one thumb, and meet at 1 at the corner (Tom, R1042, R1
 read. Two looks held together are joined with no write. Neither a read
 nor a write holds both hemispheres. What holds both at once is the **dual hemispherical vantage** (DHV): the drawn shape, with both signs of every axis, the turn completed, the
 facings joined. It exists only as drawn: no standpoint holds both hemispheres, so the DHV is drawn, never stood at. Reads and writes are what is done from a standpoint, so the DHV has nothing to do
-with reads and writes: it is not a third act beside them, not a read of a larger kind, and not what they add up to. (A pull's payload also spans both hemispheres, but it is not the DHV: it is read at a place, a sum gathered there, no synthesis: §7, "A read, a pull's payload and the DHV", R1240, R1632.)
+with reads and writes: it is not a third act beside them, not a read of a larger kind, and not what they add up to. (A pull's payload also spans both hemispheres, but it is not the DHV: it is read at a place, a sum gathered there, no synthesis: *Reads and Writes in Physics* §6.4.2, "A read, a pull's payload and the DHV", R1240, R1632.)
 It is classical geometry, with its eye above the figure seeing every side at once. This paper is about reads and
 writes; the DHV is brought in as the point of comparison, the familiar statement a read's or a write's form is
 set beside (e^(iπ) = −1 beside w(s)·w(1/s) = −1), and no result here is a result about it. The two hold one relation
@@ -2275,7 +2275,7 @@ not the geometry's and not the universe's: the stage is laid by any two points t
 - dynamics with no single face: each thing reads at its place, its payload the sum of what arrives, and writes its own change;
 - faced observation: a read focuses on a pick, a write records it.
 
-What joins them is the stage and the pool, nothing more. Both lay what is even over directions from a point (§7,
+What joins them is the stage and the pool, nothing more. Both lay what is even over directions from a point (*Reads and Writes in Physics* §6.4.1,
 "Cauchy, then the inverse square, then gravity"). Both act on the one pool of writes: what a pull's read writes is what a look meets, and a look's writes are among what a pull's payload sums. The evidence below is sorted by which play it bears on.
 
 *The stage's geometry and the plays'* (R1636; Tom: "the stage has a geometry,  the play has a geometry.  the shv keeps

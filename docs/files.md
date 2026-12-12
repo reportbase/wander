@@ -581,6 +581,16 @@ tested on measured data or exact mathematics; pages and engine work only where t
   own terms.", then "Yes, record it."): the stage has one geometry, the same under every play; each play has its own
   (array, black hole, pool table, spin), understood in its own terms; the DHV's sphere makes each play's geometry the
   geometry. *Reads and Writes* gains "The stage's geometry and the plays'"; physics §13 extends "It merges stage and play".
+  The consolidation of *Reads and Writes*' opening (12 Dec 2026, Tom: "make a consolidation plan", then "yes, proceed",
+  "yes", "yes", "yes"; `plans/rw-consolidation-plan.md`, PRs 991–994): the Abstract and "What kind of claim each is" now
+  open the paper, then the front matter, the foundation, the central premise, "The two vantages' declarations" (a new
+  heading over R1525, R1577/R1579, R1580, R1634, R1635) and Start here; the sweep's ruling blocks went into §3 under
+  "The sweep, its map and its total" (R1595 to §2); the central hypothesis follows §5, unnumbered; the three assessments
+  (R1622, R1625, R1627) follow it, cut to pointers to physics §13.4. 712 lines before the Abstract became none, 362
+  before §0. Merged: R1524 into R1591 ("Ω is the sweep's total; the sweep is its density map"); the stage and the spin
+  beside the stage's geometry. Corrected: the foundation's π rows (R1633); the R1041 lines meet the play as the paint
+  (R1560, R1632); stale pointers (the foundation "below"; the gravity subparts cited as §7 now physics §6.4.1–§6.4.2;
+  part 2's "A circle that cycles" is §5). Pass 1 checked every paragraph kept once; each merge kept tags and quotes.
   The v59 review's A and B (11 Dec 2026, Tom: "yes, do A and B"): *Reads and Writes* gains "Proposition (when faces
   cancel)" after "The aggregation law" (exact, approximate, failure; `runs/qfc/cancel.py` and `cancel.txt`: Legendre
   coefficients of the spin and Lambert faces, spreads on the five solids) and two paragraphs in "The central premise"

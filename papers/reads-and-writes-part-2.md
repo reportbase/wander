@@ -444,7 +444,7 @@ meet (a loop of two reads, BRL). A sphere is made the same way: a bearing ball l
 an axis that keeps changing, every axis in turn, the turns' own even measure (whose half-slopes are the 3D Cauchy, CLK);
 one axis repeated gives a circle or, on a lathe, a cylinder. What the probe reads is the part's departure from that circle, its shape, write geometry laid
 against the facing (a perturbation, §9). Synchronous means the sampling is locked to the turn, the same N samples from
-the same mark each time round, a cycle with its count known (§6, "A circle that cycles is N known"); that is what lets
+the same mark each time round, a cycle with its count known (§5, "A circle that cycles is N known"); that is what lets
 turn after turn be averaged and compared, and without the lock the record does not close. An asteroid's light curve
 folded on its counted period and a stroboscope's flash locked to a spinning part are the same arrangement. Whatever is
 measured as a closed shape has a uniform repeated mechanism somewhere in the chain (one turn for a closed curve, turns
