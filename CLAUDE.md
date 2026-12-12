@@ -229,13 +229,13 @@ merged with every point and tag kept (R1424); a new rule goes at the top of its 
 Since 9 Oct 2026 (Tom): lowercase **h, v** are **unit relations**, 0 to 1 (h relates to H, v to V): the geometry,
 scale-free. A relation requires two unit relations; a circle has two, a sphere three (Tom, 11 Oct, SPN R204: "I don't
 like the term fill levels"). The papers, the pages and this file were converted on 11 Oct; the plans and the archive keep "fill level".
-Uppercase **H, V** are breadths, written with the amounts (H the reader's, V the other's); with the distance **d**, a size **Δ** and the
+Uppercase **H, V** are breadths, written with the amounts (H the thumb's length, a writer's name for it, V the other's); with the distance **d**, a size **Δ** and the
 reader's step **ε**, the physics. Since 13 Oct (SPN R226; Tom: "Even H is not a real breadth, Its the value needed to
 kick off the system"; "how many relations are included in the systems definition, determine its shape"): no breadth in
-the geometry is a measured size. H is the one value the reader chooses to start the system, any value, its size setting
-only the zoom (small H fine near, large H fine far). Since 27 Oct (SPN R533) the reader holds H alone and has no V: V is
+the geometry is a measured size. H is the thumb, set by the point picked, any value, its size setting
+only the zoom (small H fine near, large H fine far). Since 27 Oct (SPN R533) the reader has no V: V is
 the other party's breadth as a writer holds it (both hemispheres), and V = H is the writer's name for the circle the
-reader's one length traces; **V*** is a party's true breadth, an amount never read. Since 12 Dec (SPN R1633; Tom: "the read has a pivot and a selected point, that's it.") the read has no H either: a pivot and a picked point, the thumb their gap; H is the thumb's name as a length, a writer's, and "the reader chooses H" below is the record. The geometry is a shape and one H, the shape set by how many unit relations the
+reader's thumb traces; **V*** is a party's true breadth, an amount never read. Since 12 Dec (SPN R1633; Tom: "the read has a pivot and a selected point, that's it.") the read has no H either: a pivot and a picked point, the thumb their gap; H is the thumb's name as a length, a writer's (the lines below were cleaned of the reader's H the same day). The geometry is a shape and one H, the shape set by how many unit relations the
 system includes (two the circle, three the sphere, n + 1 the sphere in n + 1 dimensions). Never read v as V or v/h as V/H ((v·V)/(h·H) = (v/h)·(V/H)); the only bridge is a fill
 level times its breadth, where that breadth is known. Before verifying, editing or summarising any paper, plan or lab,
 check each symbol's case and domain, and name the bridge for any conclusion that crosses from geometry to physics. Text
@@ -247,8 +247,8 @@ Where things stand (SPN §1 opens with "The settled view, 9 October"; read it be
   empties against a full v. Any two parties have a sweep: name the pair before saying "the corner".
 - The corner h = v is found by every reader (geometry). It is at 45° because the facing (the second degree of freedom a
   straight line lacks) is square to the line there; facing = 2θ (`facing.html`).
-- (*27 October*, R533, supersedes the reader's side of what follows: the reader holds only H; its circle is that one
-  length turned; V and c belong to a writer or a two-axis drawing, and V = H names the reader's circle.)
+- (*27 October*, R533, supersedes the reader's side of what follows: the reader has only the thumb (R1633: a pivot and a picked point); its circle is the thumb
+  turned; V and c belong to a writer or a two-axis drawing, and V = H names the reader's circle.)
   V = H is a calibration a situated reader must set to read amounts, not part of the geometry; under it amounts equal fill
   levels numerically, which is why the conflation is easy. (*10 October*, R188: Tom restores 8 October's reading, V = H
   creates the unit circle, and that is why the levels are plain doublings; R189: "v needs no V" stands, v and h on [0, 1]
@@ -266,7 +266,7 @@ Where things stand (SPN §1 opens with "The settled view, 9 October"; read it be
   R180 are superseded; the superseded passages stay in SPN as the record with dated notes.
 - The ratio 2 between levels: dissolved (10 October, R189; Tom: "its just logrithimic doublings. this paper does. not need
   to prove the logrithm, it is fundemental"); Appendix D and the open question are kept as the record.
-- Proposition 1.2 (11 October, R190; refined 12 October, R212, R215): from the two-party relation and one chosen H, the
+- Proposition 1.2 (11 October, R190; refined 12 October, R212, R215): from the two-party relation and one thumb (written H), the
   other party must be assigned a breadth, and the turn requires it drawn at H: V = H is required (R215, superseding
   R212's "not forced"; with c ≠ 1 no turn, no circle, and "even" splits three ways, only one a Cauchy at the corner; OFS
   Proposition 3(e), 5(d), "Working back from the Cauchy"). No unit relation and no single reading depends on c. What
@@ -292,7 +292,7 @@ Where things stand (SPN §1 opens with "The settled view, 9 October"; read it be
 - One unsituated view and many situated ones (14 October, R236, R237): the sum h + v + v₂ + … = 1 needs no standpoint;
   every other drawing is built from a standpoint's sweeps, the altitude (H to V) and the azimuth (V₂), as horizon
   coordinates; the outer and inner hemispheres are two situated views among many. The truth is the sum (R238): the true
-  breadths as shares are a point of it; the reader sets H (the zoom) and draws V = V₂ = H, the sum's centre, the triple
+  breadths as shares are a point of it; the thumb (the zoom, written H) set by the point picked, V = V₂ = H is drawn, the sum's centre, the triple
   corner, and the entire geometry follows; the truth lies off the centre by V*/H and V₂*/H. The situations follow the
   relations (R239): one entry per other party, the five the one-party case. The reader's space is the wedge, not a sphere (R240): a
   relation is never negative, so a sphere's other octants are only facings; seen from home it is the sum's triangle.
@@ -308,7 +308,7 @@ Where things stand (SPN §1 opens with "The settled view, 9 October"; read it be
   estimate's median and, through amounts, motivates (S). Situated means no translations (Jaynes's straw-thrower keeps them): from home the
   measure is log-polar. What is ours: the group (chosen, not derived), the corner and near field, and the measure read as
   addresses, not belief. Further anchors go beside Jaynes.
-- Not even H is a measured size (13 October, R226): it is the value the reader chooses to start the system, any value,
+- Not even H is a measured size (13 October, R226): it is the thumb, the gap to the point picked (R1633: no read chooses it), any value,
   its size only the zoom. The geometry needs a shape and one H; the shape is set by how many unit relations the system
   includes. V is the drawn whole (at H), V* the true breadth. A unit is a relation measured beforehand (R230): its
   value matters to a lone reader only because its addresses are finite (a zoom), and between readers it is agreed.
