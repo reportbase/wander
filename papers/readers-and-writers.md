@@ -357,8 +357,7 @@ present is not bound to the past: a read writes nothing and never carried the hi
 so a write made from the present read can depart from the average, and the record changes only if a write changes it. The
 record is a resource, not a command. So the two are partners, not competitors (R1442). Read the other way round, this is
 the cycle stated after §5 as the paper's central hypothesis: a read holds the present, leaves a write, writes
-accumulate into a record, and the next read meets them as paint. Worked out in §1, "Why the read, deeper: the present and
-the past" ; told as an essay in essay 37; tested in `plans/mmt-plan.md` (MMT runs 1–2).
+accumulate into a record, and the next read meets them as paint. Worked out in §1, "Why the read, deeper: the present and the past"; told as an essay in essay 37; tested in `plans/mmt-plan.md` (MMT runs 1–2).
 The lighthouse is a picture of the two statistics, not evidence for the hypothesis; the principles are the two vantages'
 characteristic ones, not formulas every system computes.
 
@@ -575,7 +574,7 @@ and returns (steps 2–4). No circle is drawn, no angle is used, and no V or uni
   a thing, and what it gives is an extent. V\*/H, a party's true breadth in thumbs, is an extent. An extent is a relation
   between standpoints and named things in space; not every number had from two reads is one (§12, O9).
 - **D4. A write** is discrete and moved by scaling: a bounded thing with a size. A stone, a stride, a mark on a wall
-  and a metre bar are writes. A write has scale: it is registered in the world, discrete and moved by scaling, where other reads can meet it. Most writes are things with mass, and so with a pull (*Reads and Writes in Physics* §6.4.1, "A write's own heat"), but that is typical, not required (R1484, relaxing R1175): a stride, a dent or a notch is a write without being a body of its own. A thought, a count held or a mark kept for oneself is the observer's own bookkeeping and no write (R1174, R1175). The test is the world's: what does not affect the world in some way is not a write. So an amount put down in a unit, "3 metres", is not a write but bookkeeping about one; the write is the thing measured, and the unit's bearer, a metre bar or an agreed notch that others can meet, is another. The exact amount, a real number with no last digit, is the number line's, the DHV's
+  and a metre bar are writes. A write has scale: it is registered in the world, where other reads can meet it. Most writes are things with mass, and so with a pull (*Reads and Writes in Physics* §6.4.1, "A write's own heat"), but that is typical, not required (R1484, relaxing R1175): a stride, a dent or a notch is a write without being a body of its own. A thought, a count held or a mark kept for oneself is the observer's own bookkeeping and no write (R1174, R1175). The test is the world's: what does not affect the world in some way is not a write. So an amount put down in a unit, "3 metres", is not a write but bookkeeping about one; the write is the thing measured, and the unit's bearer, a metre bar or an agreed notch that others can meet, is another. The exact amount, a real number with no last digit, is the number line's, the DHV's
   (§6, "Extents come by degrees"). For the geometry the unit ties the across axis's zero to such a bearer, and one tie serves
   every extent hung from the same thumb (§7). What arrives has its writes too, the sources themselves; a frequency in hertz or a brightness in watts is bookkeeping about them.
   A write is the writer's own: a stone's size is the stone's, a stride counted the walker's (§1, "Whose writes"). Scaling the world in a write's own dimension moves it (D5). A change of units is a different operation from scaling
@@ -626,7 +625,7 @@ and returns (steps 2–4). No circle is drawn, no angle is used, and no V or uni
   this direction, that gap, this light's frequency. A relation between two variables is another variable and is put to
   the same tests; it does not inherit the kind of what it relates. A representation of a variable, its number in a
   coordinate, a count, a mark kept, has the variable's kind: an angle in degrees and a pixel's index are reads in the
-  DHV's coordinate and count. A count is neither a read nor a write: a write is to the world, where every read meets it and all share it, and a count is the counter's own. A mark that is the counter's alone is no write either; a mark others can meet, a tree notched or a flag planted, is one (R1174). A count is discrete, and no scaling of the world
+  DHV's coordinate and count. A count is neither a read nor a write: a write is to the world, where every read meets it and all share it, and a count is the counter's own.  A count is discrete, and no scaling of the world
   moves it: a count of steps taken, an extent put on paper in thumbs. The steps are writes, things with a size; the
   count is a description laid over them. Kept by the counter alone it stays the counter's own; put where others can
   meet it, as marks or pebbles, it is kept in writes. Physics enters with the first write, a thing with a size, not only with the unit. The
@@ -650,12 +649,7 @@ why of shv, not just the what"; "'DHV is the mean; SHV is the median' may be the
 makes shv and dhv partners not competitive"). Under simplification and correctness sits one asymmetry. A read is
 present: it holds the whole hemisphere of directions at one moment and needs nothing from the past. The DHV is
 historical: any DHV held is a record of writes already made (R1049). **The mean requires a history to synthesize; the
-median can characterize a present read.** Two medians are meant, kept apart. The stage's median, the corner s = 1, is
-not computed from anything: the exchange s ↔ 1/s fixes it, the same at every look (OFS Theorem 6; §3, "The uniform turn"). The paint's median,
-the median direction of what arrives, moves off the corner and is an order statistic, but over directions held together
-in one read, so it too needs no stored past and no unit. A record carries amounts; a running mean's sufficient summary
-is a sum and a count, while an exact median over a history can be kept up only with information about the past's whole
-spread, which grows with the history (Munro and Paterson 1980, one-pass selection). A mean needs no history as such
+median can characterize a present read.** Two medians are kept apart, the stage's, fixed by the exchange (OFS Theorem 6; §3, "The uniform turn"), and the paint's, an order statistic over directions held in one read; neither needs a stored past or a unit. A record carries a running mean as a sum and a count, an exact median only with the past's whole spread (Munro and Paterson 1980); both as in "Start here". A mean needs no history as such
 (simultaneous amounts can be averaged); the claim is the DHV's mean, synthesized across accumulated writes, against the
 SHV's median, had inside one read, which synthesizes nothing (R1332) and whose own law has no mean. The present is not
 bound to the past, and that comes out as independence, not erasure: a read writes nothing (R652, R653) and never carried
@@ -666,12 +660,7 @@ the other cannot, and the read–write cycle needs both (R1104's "competes" with
 R1229). *Read* and *write* stay geometric and operational words: nothing responds, chooses or is aware (R1065, R1346);
 "select" is the read's pick (R1319), and the response is the write. These are the two vantages' characteristic
 principles, not formulas every system computes; the aim is explanatory compression, not universal uniformity, and many
-signals acting together are a reason to investigate, not evidence for any distribution. Its test (MMT, `plans/mmt-plan.md`): from a
-process's structure (acting on what is present, or on an accumulated record), predict beforehand whether it behaves
-median-like or mean-like, then compare. Run 1 held the present-facing-a-horizon half (a running mean on a Cauchy ratio
-never narrows, the median does; an averaging gain control never settles under a heavy-tailed amplitude, a log detector
-does) and killed the claim that a compressed record carries only a mean; run 2 sorted what a fixed memory does carry, as
-stated in "Start here".
+signals acting together are a reason to investigate, not evidence for any distribution. Its test (MMT, `plans/mmt-plan.md`) predicts from a process's structure (acting on what is present, or on an accumulated record) whether it behaves median-like or mean-like: run 1 held the present-facing-a-horizon half, an averaging gain control never settling under a heavy-tailed amplitude where a log detector does, and killed the claim that a compressed record carries only a mean; run 2, what a fixed memory does carry, is in "Start here".
 
 *Not every median is the read's* (R1486; GMD, `plans/gmd-plan.md`, exact at 60 digits). The geometric median of points
 in the plane is the place where their unit directions balance, Σ(x − xᵢ)/‖x − xᵢ‖ = 0.
@@ -769,10 +758,72 @@ slope s = v/h, and the slopes are spread by one density, ds/(1 + s²) up to its 
 is bounded, nothing in it is counted, and it is the same over a world of any size. Two looks held together are still reading, though two reads: the distance they give, in the step between them, is a continuous ratio of their slopes,
 1/(d/B) = 1/s₁ + 1/s₂ (§6), with no count in it.
 
-*A write is discrete and moved by scaling.* It is a bounded thing with a size: a stone, a stride, a mark on a wall, a
-metre bar. An amount put down in a unit, so many metres, is not a write but bookkeeping about writes (the thing measured,
-the unit's bearer): a number of units that scaling the world changes (D4). A write is over once it is made, and it is used only by being read (§7). Reading is continuous, and what
+*A write is discrete and moved by scaling* (D4): a bounded thing with a size; an amount put down in a unit is bookkeeping about writes, a number of units that scaling the world changes. A write is over once it is made, and it is used only by being read (§7). Reading is continuous, and what
 is read is discrete.
+
+| | unmoved by scaling | moved by scaling |
+|---|---|---|
+| **continuous** | reading: a read, and what reads held together give, an extent or a map | the number line in a unit |
+| **discrete** | a count or an order, descriptions kept in writes | a write |
+
+The top-left box is reading, not only a read: an extent (D3) and a map (D7) are had from reads held together, continuous and unmoved by scaling, and neither is a read (§4). The bottom-left box holds two different descriptions: an order, which read came first, is discrete and unmoved like a count, but is kept with no step repeated, so it is not a count (D7; O4). The other two boxes mix the properties, and both are tools of description. A count is discrete and unmoved by scaling:
+the strides to the mountain are writes, and "514" is an account laid over them; what is kept of it is kept as things,
+marks or pebbles, each a write. The number line in a unit is continuous and moved by scaling: a length as an exact real
+number, the circle held whole at a size. That box is the DHV, classical geometry, which this paper sets beside a read's
+form for comparison; it is nowhere in the physical world. The DHV is not one box: its amounts in a unit sit
+here, and its completed ratios, π, e and the one-length circle, which scaling does not move, sit outside the table
+(below, "Two verbs, two nouns"). The same holds of this paper's own terms: the slope, the
+density's formula and this table are descriptions, and a read is described by them. When something will not sit on the
+diagonal, the first thing to ask is whether it is a description. Heat and paint, used below, are pictures of the density
+and of what is met along a direction, and the definition does not rest on them. **A reading**, offered as a way to sort;
+it claims nothing about what the world is made of. The two tests (D5, D6) keep their work. The table sorts
+geometric observables: directions, extents, orders, maps, bounded sizes and counts. A continuous physical field, a mass
+density, a temperature, the electromagnetic field, the metric, is continuous and moved by scaling and is in the world, so it
+is not the number line's box, a description; it is outside the table, and nothing is claimed here about whether it is
+fundamentally continuous or a limit of writes (Tom, R1465).
+
+*Two verbs, two nouns.* Among acts the two properties are one, for writes with an extent. A discrete thing with a boundary has a size, so
+scaling moves it (a dimensionless discrete state, a spin's sign, a winding number, a count of electrons, is not moved by
+scaling though it is in the world; it belongs to a thing with a size, and how it sorts is open, R1435); a direction has no boundary and no size, and scaling has nothing of it to move. So reading is the verb
+for the continuous and writing the verb for the discrete, and the scale test follows from that; it is not a second
+definition. And discreteness has no face (essay 26): a write is discrete, so it has scale and size and faces nothing;
+a read is continuous, so it has no scale and no size, and it is a face. That is exactly what reads and writes are
+(Tom, R1039). The read is the stage, the write is the play (Tom, R1041): the stage has no scale and no size, and what is
+played on it is discrete, sized things, met as the paint they send (R1560, R1632). Writing is reaching out into the world to touch it, and all sorts of temporary
+writes are needed to manage that touch (Tom, R1048): the last look kept, the reach counted, the start marked, each over
+once the touch has given its number (§6, "Touch, the walk to the foot"). The two mixed boxes hold no act. A count and the number line are nouns, descriptions laid over what was
+read or written. The friction between continuous and discrete shows wherever one is made to hold the other: a count
+holding a read (a slope no fraction lands on, the ringing at a sharp edge, §6), a read holding a count (K, §5), and
+parallax, where a walk is cut into strides before the reads at its two ends give a size. π and e belong to neither box
+of the table's right column. Each is a pure ratio that scaling does not move, and a count reaches neither. They are how
+the DHV's three concepts are synthesized: both hemispheres at once, completeness, and no standpoint. π is the turn
+completed, e the scale completed (§9, "What is free, and what Ω costs"). **A reading.**
+
+Two independent questions sort the geometric quantities, those about directions and distances from standpoints: does
+scaling the world move it (D5), and does one standpoint hold it (Proposition 8 of the archived paper: no read holds a
+distance). The table is for those. A ratio of two payloads at one standpoint, one colour channel over another, is unmoved
+by scaling and needs no second standpoint, yet it is not a direction of the geometry: it is a direction in the payload's
+own space (§4), and D6, not this table, sorts it.
+
+| | moved by scaling? | held by one standpoint? | kind |
+|---|---|---|---|
+| a direction [h : v] (up) | no | yes | read |
+| a gap across: d/H, d₁/d₂, V\*/H | no | no: two looks held together | reading (two reads held together) |
+| the across zero tied to a unit: a distance in metres | yes | no | an amount: bookkeeping about writes (the thing, and the unit's bearer) |
+
+Read and write are so the named outcomes of two tests that cross, and the crossing has a fourth box, the
+payload's:
+
+| | the geometry: stays when what arrives changes (D6) | the payload: changes with what arrives (D6) |
+|---|---|---|
+| unmoved by scaling (D5) | reading: a read (one standpoint), with its heat; two reads held together, giving a gap in thumbs, an order or a map | a ratio of payloads: one colour channel over another, a probability of what arrives, a frequency over a rest frequency |
+| moved by its own dimension's scaling (D4) | a write's size, kept as an amount: a distance in metres | a source's amount: a frequency in hertz, a brightness in watts |
+
+A write, and the amounts kept about it, are found in both columns; reading is the geometry's alone; a ratio of payloads is the payload's
+counterpart of a read, unmoved by scaling and not a direction of the geometry. Being unmoved by scaling therefore never
+shows that a quantity is a read. One thing can supply several variables of different kinds: a pixel's value in the
+sensor's unit is an amount kept about the payload, its ratio to its neighbour a ratio of payloads, the pixel's position in the grid a
+count of directions, a description.
 
 *Whose writes.* A write belongs to whoever made it. The painting, everything there is to read, never stops being painted,
 so every read meets it as it is now; that is why reads are always current, while each read's continuity, its heat, is the
@@ -880,44 +931,6 @@ case because between contacts little is written and at a contact one pair's read
 **Checked** for one write added at a time (CNB runs 1–2, exact; C7 killed by my set-up, C7′ not); the many-writes point
 is a reading.
 
-| | unmoved by scaling | moved by scaling |
-|---|---|---|
-| **continuous** | reading: a read, and what reads held together give, an extent or a map | the number line in a unit |
-| **discrete** | a count or an order, descriptions kept in writes | a write |
-
-The top-left box is reading, not only a read: an extent (D3) and a map (D7) are had from reads held together, continuous and unmoved by scaling, and neither is a read (§4). The bottom-left box holds two different descriptions: an order, which read came first, is discrete and unmoved like a count, but is kept with no step repeated, so it is not a count (D7; O4). The other two boxes mix the properties, and both are tools of description. A count is discrete and unmoved by scaling:
-the strides to the mountain are writes, and "514" is an account laid over them; what is kept of it is kept as things,
-marks or pebbles, each a write. The number line in a unit is continuous and moved by scaling: a length as an exact real
-number, the circle held whole at a size. That box is the DHV, classical geometry, which this paper sets beside a read's
-form for comparison; it is nowhere in the physical world. The DHV is not one box: its amounts in a unit sit
-here, and its completed ratios, π, e and the one-length circle, which scaling does not move, sit outside the table
-(below, "Two verbs, two nouns"). The same holds of this paper's own terms: the slope, the
-density's formula and this table are descriptions, and a read is described by them. When something will not sit on the
-diagonal, the first thing to ask is whether it is a description. Heat and paint, used below, are pictures of the density
-and of what is met along a direction, and the definition does not rest on them. **A reading**, offered as a way to sort;
-it claims nothing about what the world is made of. The two tests (D5, D6) keep their work. The table sorts
-geometric observables: directions, extents, orders, maps, bounded sizes and counts. A continuous physical field, a mass
-density, a temperature, the electromagnetic field, the metric, is continuous and moved by scaling and is in the world, so it
-is not the number line's box, a description; it is outside the table, and nothing is claimed here about whether it is
-fundamentally continuous or a limit of writes (Tom, R1465).
-
-*Two verbs, two nouns.* Among acts the two properties are one, for writes with an extent. A discrete thing with a boundary has a size, so
-scaling moves it (a dimensionless discrete state, a spin's sign, a winding number, a count of electrons, is not moved by
-scaling though it is in the world; it belongs to a thing with a size, and how it sorts is open, R1435); a direction has no boundary and no size, and scaling has nothing of it to move. So reading is the verb
-for the continuous and writing the verb for the discrete, and the scale test follows from that; it is not a second
-definition. And discreteness has no face (essay 26): a write is discrete, so it has scale and size and faces nothing;
-a read is continuous, so it has no scale and no size, and it is a face. That is exactly what reads and writes are
-(Tom, R1039). The read is the stage, the write is the play (Tom, R1041): the stage has no scale and no size, and what is
-played on it is discrete, sized things, met as the paint they send (R1560, R1632). Writing is reaching out into the world to touch it, and all sorts of temporary
-writes are needed to manage that touch (Tom, R1048): the last look kept, the reach counted, the start marked, each over
-once the touch has given its number (§6, "Touch, the walk to the foot"). The two mixed boxes hold no act. A count and the number line are nouns, descriptions laid over what was
-read or written. The friction between continuous and discrete shows wherever one is made to hold the other: a count
-holding a read (a slope no fraction lands on, the ringing at a sharp edge, §6), a read holding a count (K, §5), and
-parallax, where a walk is cut into strides before the reads at its two ends give a size. π and e belong to neither box
-of the table's right column. Each is a pure ratio that scaling does not move, and a count reaches neither. They are how
-the DHV's three concepts are synthesized: both hemispheres at once, completeness, and no standpoint. π is the turn
-completed, e the scale completed (§9, "What is free, and what Ω costs"). **A reading.**
-
 *Which mathematics goes with each.* That things change continuously and leave discrete results is old. What this paper
 adds is the sorting of the mathematics: which tools a read needs, which a write needs, and which only the dual
 hemispherical vantage (DHV) needs, each placed by a test that could have failed (Tom, R1062).
@@ -986,6 +999,13 @@ R1229); what changes is what each form needs. Rows where nothing reduces are kep
 one-standpoint form drops is always a total over both hemispheres or a chart laid from no standpoint, and what it keeps
 is rational in the slopes.
 
+The two forms of one result agree wherever both apply: they describe one geometry, and a disagreement would be the
+discovery (R950). What the sorting tells is what each form needs to reach the result, not a different result. A mean is
+a write's tool, which is why a read has none (§3); π appears only where something is completed. Tom's expectation, not yet
+tested: non-human natural processes sort the same way, the ongoing continuous dynamics a read (its relations unmoved by
+scaling) and the discrete results writes (each with a size an amount from outside fixes): a tree's growth and its ring,
+a membrane's potential and its spike, a stream from a tap and the drop that pinches off. **A reading**, the tests named.
+
 **The Cauchy averages to itself, and where calculus does the same.** Readings from standpoints z₁ = m₁ + iγ₁ and
 z₂ = m₂ + iγ₂, independent, average to a reading from (z₁ + z₂)/2; from one standpoint, the average of any number of
 readings is the same Cauchy as one. What is averaged is the standpoint, a point m + iγ, not an amount, which is how a law
@@ -1003,19 +1023,11 @@ place calculus builds in a read's own act, a value given as the average over a s
 same everywhere (R1107) is **a reading** (Tom, R1108). It is the cull again (§5, "K and N: the Cauchy is the cull"): a law that N readings averaged leave unchanged holds
 no trace of N, the cull's K at every N seen from the statistics' side (R1109).
 
-The two forms of one result agree wherever both apply: they describe one geometry, and a disagreement would be the
-discovery (R950). What the sorting tells is what each form needs to reach the result, not a different result. A mean is
-a write's tool, which is why a read has none (§3); π appears only where something is completed. Tom's expectation, not yet
-tested: non-human natural processes sort the same way, the ongoing continuous dynamics a read (its relations unmoved by
-scaling) and the discrete results writes (each with a size an amount from outside fixes): a tree's growth and its ring,
-a membrane's potential and its spike, a stream from a tap and the drop that pinches off. **A reading**, the tests named.
-
 **A law needs no memory.** The geometry keeps nothing, and yet it holds functions that describe the composing of any
 number of steps: tangent addition, w(s) × w(1/s) = −1, Euler's formula. There is no conflict, because two things that
 sound alike are different. *What steps do* is a law: any slope joined to any other gives a definite third, any slope
 times its exchange gives −1. It holds for every pair at once. It is the whole table, given and not performed, and
-nothing in it happened. *Which steps were taken* is a history: a tenth of a sweep, then a fifth, then three tenths. Only
-the history needs keeping. Euler's formula looks as though it accumulates because the classical reading tells it as a
+nothing in it happened. *Which steps were taken* is a history, and only the history needs keeping ("Steps, never positions", below). Euler's formula looks as though it accumulates because the classical reading tells it as a
 journey round a circle; the function holds no journey, only the rule, available everywhere at once. So the geometry can
 say what a thousand steps would do without remembering one of them, and memory enters only when someone asks where a
 particular sequence has got to. That keeping is a separate act, done in writes, is a
@@ -1072,6 +1084,12 @@ law either. The law gives the expression; one write fills its empty place. This 
 limit and reaches none: it covers every finite chain at once, and a limiting value such as π is the DHV's at the
 limit, never had by shortening. **A reading**, resting on WLK and ONE.
 
+| | memory | unit |
+|---|---|---|
+| the geometry: reads, and the laws relating them | none | none |
+| a count: which steps were taken, a description kept in writes | yes | none |
+| a write: a thing with a size, an amount in a unit; physics | yes | yes |
+
 **Collapsing the tower is such a law, and it is found, not everywhere.** A system's constants can be stated the way a
 law's chain is: each in terms of the one above it, so the middles cancel (a/b · b/c = a/c) and one amount is left at
 the top. Where that holds, the system is reasoned about in ratios and built with one amount carried in. The trick-shot
@@ -1101,6 +1119,15 @@ not scale as the engine does: atoms keep their size, so a table four times large
 collapse holds down to those numbers and stops there. That the leftover constants are where the tower
 stops is a **reading**, and it says how laws can be written, not what the world does.
 
+**The engine is SHV in code** (R1604). Its physics already held no angle: contact read at h + v = 1, the cushion and the
+cloth in shares, squirt a slope (ENG, PEX). Its shots did. The strike took the aim and the cue's rise as angles, turned
+them to vectors, did its physics on vectors, then turned the result back to an angle, which the simulation turned back
+to a vector: thirteen trigonometric calls a shot, none of them doing physics. Since PSV the aim and the white's leaving
+direction are held as pairs, divided once, and a shot given so calls none; an angle is kept only where a writer writes
+one (a challenge's degrees, the player's aim, the cut and the turn as readouts, worked out only when read). The 15
+reference shots solve as before on both integrators, the scale test stays bit for bit, and the shots moved by a few units
+in the last place (the break by 7 × 10⁻¹¹ of a table). (PSV, `plans/psv-plan.md`.)
+
 Written with angles, the same tower is there but out of sight. A chain of ratios cancels its middles as a product
 (a/b · b/c = a/c); the same chain in angles is a sum (θ₁ + θ₂ + …), each term reached through a transcendental function and
 read back through another, so the cancellation happens as a telescoping sum on Euler's plane (an angle the logarithm of a
@@ -1110,15 +1137,6 @@ contact's height over the ball's radius, s = h/R − 1, and √(1 − s²), one 
 from shares. So R793's split (a read in slopes, the DHV in angles) is also a builder's: in slopes and shares a system's tower
 shows, in angles it must be dug out. That is a clear difference; whether it matters is a preference, as Ω against π is (R918).
 **A reading**, resting on PEX; not ruled.
-
-**The engine is SHV in code** (R1604). Its physics already held no angle: contact read at h + v = 1, the cushion and the
-cloth in shares, squirt a slope (ENG, PEX). Its shots did. The strike took the aim and the cue's rise as angles, turned
-them to vectors, did its physics on vectors, then turned the result back to an angle, which the simulation turned back
-to a vector: thirteen trigonometric calls a shot, none of them doing physics. Since PSV the aim and the white's leaving
-direction are held as pairs, divided once, and a shot given so calls none; an angle is kept only where a writer writes
-one (a challenge's degrees, the player's aim, the cut and the turn as readouts, worked out only when read). The 15
-reference shots solve as before on both integrators, the scale test stays bit for bit, and the shots moved by a few units
-in the last place (the break by 7 × 10⁻¹¹ of a table). (PSV, `plans/psv-plan.md`.)
 
 Two further objections to the angle form, Tom's, are not preference. The first and stronger, in Tom's words (R1459):
 "arctan conflates the sweep to make it look like an index." It takes the sweep from home to a direction, the ordered fan
@@ -1216,16 +1234,9 @@ one model.
 
 **Counted toward, and where they cancel.** Run the other way, reads and counts build every step toward π and e and never the limit. One read of slope 1/m composed with itself is multiplying h + iv by m + i, whole numbers only, no angle; counting the clicks N(m) until the pair passes the horizon gives exactly the count the angle gives at every m tried (to 10⁵), and 2N/m lies above π by less than 2/m + 2/m² (0.86 at m = 2, 7·10⁻⁶ at 10⁵). It lands exactly on the horizon only at m = 1, two corner clicks, i·i = −1: a count of equal reads lands only where a read already stands (Niven). Along the scale, m fixed shares of 1/m give (1 + 1/m)ᵐ, below e by about e/(2m). π from above along the turn, e from below along the scale (BLD, `plans/bld-plan.md`, predictions first, nothing killed; once the integer count matched, the bounds followed by arithmetic). Where π and e meet in one equation, e carried along the turn by a rational fraction gives a root of unity, and along the scale e^π and e^a (a algebraic, nonzero) stay transcendental (Gelfond–Schneider, Lindemann–Weierstrass); Lindemann's proof that π is transcendental rests on e^(iπ) = −1 being plain. Those theorems hold the turn completed, the DHV's view; a read has the −1 as i·i with no π or e to cancel, so the cancellation is the DHV returning to a landmark a read already had. **A reading** of classical theorems; essay 25.
 
-| | memory | unit |
-|---|---|---|
-| the geometry: reads, and the laws relating them | none | none |
-| a count: which steps were taken, a description kept in writes | yes | none |
-| a write: a thing with a size, an amount in a unit; physics | yes | yes |
-
 **The same relation, held two ways.** The central example of this paper is Euler's identity. The DHV states it as
 e^(iπ) = −1: an exponential, the number e, and a half turn measured as π, each of them a limit (marked the DHV's, §9).
-The relation it states is already present in a form that uses none of the three. Write a direction of slope s = v/h as
-w(s) = (1 + is)/(1 − is). Then for every slope
+The relation it states is already present in a form that uses none of the three. With w(s) = (1 + is)/(1 − is) for a direction of slope s = v/h (§0, step 9), for every slope
 
   w(s)·w(1/s) = −1,
 
@@ -1254,7 +1265,7 @@ which every sweep has its place and going back is going the other way round; a r
 sweep forward, a reset, and another sweep forward. The circle appears when someone keeps the steps and lays them end
 to end. That keeping is a write. The circle held whole, with no standpoint in it, is the DHV's.
 
-**A read uses no trigonometry.** A read is in v/h; angles are the DHV's, made on the unit circle the DHV gets by declaring V equal to H (R1577, R1579). The claim is about named operations, not every construction: composing slopes, the exchange, the corner and the equal halves are rational in s; the shares h and v and the halving of a turn take a square root; a total or an angle takes a limit (§9's three grades). Sin, cos, tan and arctan are the DHV's: they are defined on the completed turn,
+**A read uses no trigonometry.** A read is in v/h; angles are the DHV's, made on the unit circle V = H declares (R1577, R1579; "Trigonometry begins where V is declared equal to H", above). The claim is about named operations, not every construction: composing slopes, the exchange, the corner and the equal halves are rational in s; the shares h and v and the halving of a turn take a square root; a total or an angle takes a limit (§9's three grades). Sin, cos, tan and arctan are the DHV's: they are defined on the completed turn,
 whose period is π (§2), and evaluating one is a pass over that whole turn. A read holds the turn open, and works in the
 slope s = v/h: a direction is [h : v]; two turns compose by tangent addition, (s₁ + s₂)/(1 − s₁s₂); the reciprocal is
 s ↦ 1/s and the corner s = 1; the heat is 1/(1 + s²) per unit of reading, 1/(2π(1 + r²)^(3/2)) per unit of a screen
@@ -1272,32 +1283,6 @@ moves every result. This is draw's *Tangent Bridge* (its classical presentation,
 spread of two lines is v²/(h² + v²) and his cross h²/(h² + v²), the read's two shares, and he too does geometry with no
 angle and no transcendental function. His program is the DHV's in its standpoint (every line at once, no vantage, no
 heat, no horizon); what is used here from the same quantities is a single open hemisphere read from one place.
-
-Two independent questions sort the geometric quantities, those about directions and distances from standpoints: does
-scaling the world move it (D5), and does one standpoint hold it (Proposition 8 of the archived paper: no read holds a
-distance). The table is for those. A ratio of two payloads at one standpoint, one colour channel over another, is unmoved
-by scaling and needs no second standpoint, yet it is not a direction of the geometry: it is a direction in the payload's
-own space (§4), and D6, not this table, sorts it.
-
-| | moved by scaling? | held by one standpoint? | kind |
-|---|---|---|---|
-| a direction [h : v] (up) | no | yes | read |
-| a gap across: d/H, d₁/d₂, V\*/H | no | no: two looks held together | reading (two reads held together) |
-| the across zero tied to a unit: a distance in metres | yes | no | an amount: bookkeeping about writes (the thing, and the unit's bearer) |
-
-Read and write are so the named outcomes of two tests that cross, and the crossing has a fourth box, the
-payload's:
-
-| | the geometry: stays when what arrives changes (D6) | the payload: changes with what arrives (D6) |
-|---|---|---|
-| unmoved by scaling (D5) | reading: a read (one standpoint), with its heat; two reads held together, giving a gap in thumbs, an order or a map | a ratio of payloads: one colour channel over another, a probability of what arrives, a frequency over a rest frequency |
-| moved by its own dimension's scaling (D4) | a write's size, kept as an amount: a distance in metres | a source's amount: a frequency in hertz, a brightness in watts |
-
-A write, and the amounts kept about it, are found in both columns; reading is the geometry's alone; a ratio of payloads is the payload's
-counterpart of a read, unmoved by scaling and not a direction of the geometry. Being unmoved by scaling therefore never
-shows that a quantity is a read. One thing can supply several variables of different kinds: a pixel's value in the
-sensor's unit is an amount kept about the payload, its ratio to its neighbour a ratio of payloads, the pixel's position in the grid a
-count of directions, a description.
 
 **Reads, writes and the dual hemispherical vantage.** There are reads and writes; there is no reader and no writer. Both are acts, and
 one observer does both: it reads while it stands and turns, and writes while it strides, leaves a mark or agrees a unit. A
@@ -1380,8 +1365,7 @@ The human is all of these at the same time, not by turns: it reads the universe,
 what it holds in the hand or draws it holds as a representation. The apple has the facings and never the DHV. So s × 1/s = 1 is
 not two parties meeting but one observer's two facings, faced one at a time, and the 1 is its own thumb, which it has without the total.
 
-Faced, V is knowable, not known. Toward the universe the far reading runs on to the horizon without end; a bounded
-thing puts its rim inside the look, one direction that a walk carries to −1 at contact. Only a write holds V whole; parallax narrows the band toward it and never closes it (§6, "Extents come by degrees"). Euler's identity is the hinge: the
+Only a write holds V whole; parallax narrows the band toward it and never closes it (§6, "Extents come by degrees"). Euler's identity is the hinge: the
 turn's end, endless in the read's chart (s → ∞), is one named point, −1, on the landing points, and a named point is what
 can be carried onto the DHV.
 
@@ -1391,13 +1375,20 @@ running operations together without a race (Bernstein 1966). Here it holds by co
 geometry, and a change to the paint moves no direction and no heat (D6). A system whose addresses move with their
 contents (an array that reallocates, a table that rehashes) has to rebuild that separation by hand. Sources: Bernstein's conditions; the application is a design argument, not a proof.
 
+**Continuous and discrete.** A read is continuous: a turn passes through every direction between two, and nothing in it
+is counted. A count, of strides, of units on a ruler, of digits, is discrete, with a next and, if finite, a last. A write is
+discrete too, a bounded thing; a count is a description laid over writes, and unlike them is unmoved by scaling. The DHV's continuous things, the real line, the circle held whole, Ω and e, are
+counts carried to their limit and held as finished, so there are two continuities: the read's, never counted, and the
+DHV's, a count completed. These are the acts idealized: a sensor that samples has already counted, and no real
+instrument is a pure read; what the paper offers real instruments is the two tests, quantity by quantity (§6, "Turns,
+counts and corners").
+
 **Words used throughout.** These carry over from the rulings and hold in every section.
 - When H comes up, name the thumb; a read picks no H and holds no V, it has a pivot and a picked point (R1633).
 - A read's far field is said in ratios: a thing one thumb wide reads one in two, one in four, one in eight. Counted in
   thumbs, two, four, eight thumbs out, it is an extent. Never "doubling" or "level".
 - A read has a vantage, never a shape: no circle, no sphere, no body.
-- There is no reader and no writer, only reads and writes; a read is the single hemispherical vantage, and what holds both hemispheres at once is the dual hemispherical vantage, which exists only as drawn. Where
-  someone has to stand, walk or count, say "the observer".
+- Only reads and writes; where someone has to stand, walk or count, say "the observer" (§1, "Reads, writes and the dual hemispherical vantage").
 - A read is continuous and unmoved by scaling; a write is discrete and moved by it; a count and the number line in a
   unit are descriptions. Definitions are stated on those two axes.
 - *Heat* and *paint* are pictures, for the read's density and for what it meets, and are not leaned on; *address* only as a computing metaphor or for a count of K
@@ -1408,14 +1399,6 @@ contents (an array that reallocates, a table that rehashes) has to rebuild that 
   (§9, "The two points: Ω and 1/Ω"). Ω and the one-length circle are the dual hemispherical vantage's, from no
   standpoint, nothing to do with reads and writes.
 - The Cauchy has no near and no far; the thumb lays them over the read as an overlay (§5).
-
-**Continuous and discrete.** A read is continuous: a turn passes through every direction between two, and nothing in it
-is counted. A count, of strides, of units on a ruler, of digits, is discrete, with a next and, if finite, a last. A write is
-discrete too, a bounded thing; a count is a description laid over writes, and unlike them is unmoved by scaling. The DHV's continuous things, the real line, the circle held whole, Ω and e, are
-counts carried to their limit and held as finished, so there are two continuities: the read's, never counted, and the
-DHV's, a count completed. These are the acts idealized: a sensor that samples has already counted, and no real
-instrument is a pure read; what the paper offers real instruments is the two tests, quantity by quantity (§6, "Turns,
-counts and corners").
 
 ## 2. The plane
 
@@ -1490,8 +1473,7 @@ lands at −1. What the equation leaves out is the paint (D6). **Reading.**
 The same equation shows what a denominator does. In the plane, x² + y² = r² can be taken in terms of three things. In
 terms of a unit it is the circle as a size: 9 + 16 = 25. In terms of the pair's own size r it is the circle as shares,
 h² + v² = 1: 0.36 + 0.64 = 1, and it closes exactly because both shares were read against one denominator; the equation
-is the receipt of that. In terms of the thumb x it is 1 + s² = (r/x)², one slope, and its right side turned over is the
-heat h² = 1/(1 + s²). So the circle and the Cauchy are one equation in terms of two different things from inside it. In
+is the receipt of that. In terms of the thumb x it is one slope, 1 + s² = (r/x)², the heat's equation (§3, "The circle's equation, divided by its own length"). So the circle and the Cauchy are one equation in terms of two different things from inside it. In
 each the denominator's size is in no result: (3, 4), (21, 28) and (0.03, 0.04) give the same shares and the same slope.
 They differ in cost: the slope needs only the two lengths against each other; the shares need r, a square root (§9).
 
@@ -1532,8 +1514,7 @@ side as the apple's shape. The apple in the hand has the apple's geometry: its r
 dimple, its size; that is what makes it an apple, and it is the apple's, not the hand's (its writes are its own, §1
 "Whose writes"). A black hole has the hole's geometry: its spacetime, curved by its mass (Einstein), its horizon at
 2GM/c² and its photon ring; that is what makes it a black hole. Read geometry is the same for both and for
-anything: the directions from one standpoint, their slopes, the corner, the heat (the counted step that joins two looks
-is a write, the observer's own). It does not change with what is read, and what is read does not change it; a thing's own geometry decides only
+anything: the directions from one standpoint, their slopes, the corner, the heat . It does not change with what is read, and what is read does not change it; a thing's own geometry decides only
 which of the thing lands in which direction, as turning the apple in the hand does, and light bent by the hole does
 the same at a distance. So a measured number may carry three things: the observer's geometry, the thing's own
 geometry, and what the thing sends (the apple's colour, the hole's glowing gas). On the Event Horizon Telescope's own
@@ -1545,22 +1526,6 @@ Curved spacetime is the hole's own write geometry, not a rival to read geometry;
 physics and keeps its own rules wherever physics has another geometry. So the tangle at M87* was between two writes, the
 hole's spacetime and its gas, and the subrings would part one write from another, not a write from the read. The hole is its writes; a ring model fitted to the data is a representation of
 it, one that cannot yet tell the two apart, while the telescope reads the hole itself. Read geometry belongs to the standpoint, not to what is observed: it is the same for every object read from that standpoint, and a thing's own geometry decides what is met within it, never the geometry of the read; what changes it is the observer's own state (a boost), not the thing. It is least visible where an observation is aimed: at the focus the lay is uniform to first order, the finest relative grain (§5), so the observer's read geometry enters there only at second order and grows off the look (on the equal-area screen about the look, radial scale cos(α/2): 0.9% off at 15°, 3.4% at 30°, 7.6% at 45°); over a small field it is negligible, as at M87*, where the whole ring spans 42 μas. Negligible is not absent. **Reading** (the EHO numbers **checked**).
-
-**Two rotations: a shift of angle, and a turn that leaves the map.** (R1595; Tom: "Seems to me dhv and shv have different definitions of rotation.  In shv, rotation is shifting off the density map."; then, to Claude's reading,
-"Your explanation is correct, record it and add it to the papers".) A turn is not the same motion for the two vantages. **For the DHV a rotation is a shift of angle**: θ ↦ θ + a slides
-the even measure along itself, and it needs the angle, so V = H declared (R1577). **For the SHV, with no angle, a turn
-is tangent addition** on slopes, s ↦ (s + a)/(1 − s·a), and it leaves the even turn's density map where it is: the
-Cauchy centred at home with width one thumb (parameter m + iγ = i) is carried to (i + a)/(1 − i·a) = i, exactly, for
-every a. That is the rotation-invariance the series rests on, and the undetectable turn of R243: from inside, a turn
-does not show on the stage; what it moves is the paint across the map. A pick's sweep away from home, centre m and
-width γ, is carried as the point m + iγ by the same map (McCullagh 1992), centre and width together: a = 1 takes 1 + i
-to (2 + i)/(−i) = −1 + 2i, the sweep centred at 1 with width 1 to one centred at −1 with width 2. **A shift of the SHV's
-map, s ↦ s + c, is another motion**: it keeps the width and moves only the centre, and on a line one thumb off it is the
-pivot moved along the line, not turned: a new pivot, parallax, which the series calls the write (R1328, R1413). Both
-motions keep a Cauchy a Cauchy (the family is closed under the real Möbius maps and under shifts); they are different
-maps and agree only near home for a small turn. Checked exactly (the two images above) and by simulation, two million
-draws: a turn of 0.7 left the centred map at median 0.0001, width 0.999; a = 1 took the sweep at 1 + i to median
-−0.9992, width 2.0001.
 
 ## 3. Up: the read
 
@@ -1676,6 +1641,22 @@ measured; it is the law of the uniform turn, the heat over the read's directions
 line, a ratio of two normal amounts, a stable sum, may have another origin; whether a turn lies behind it is a question
 to ask of each case (*Reads and Writes in Physics* §4–§9). **Reading.**
 
+**Two rotations: a shift of angle, and a turn that leaves the map.** (R1595; Tom: "Seems to me dhv and shv have different definitions of rotation.  In shv, rotation is shifting off the density map."; then, to Claude's reading,
+"Your explanation is correct, record it and add it to the papers".) A turn is not the same motion for the two vantages. **For the DHV a rotation is a shift of angle**: θ ↦ θ + a slides
+the even measure along itself, and it needs the angle, so V = H declared (R1577). **For the SHV, with no angle, a turn
+is tangent addition** on slopes, s ↦ (s + a)/(1 − s·a), and it leaves the even turn's density map where it is: the
+Cauchy centred at home with width one thumb (parameter m + iγ = i) is carried to (i + a)/(1 − i·a) = i, exactly, for
+every a. That is the rotation-invariance the series rests on, and the undetectable turn of R243: from inside, a turn
+does not show on the stage; what it moves is the paint across the map. A pick's sweep away from home, centre m and
+width γ, is carried as the point m + iγ by the same map (McCullagh 1992), centre and width together: a = 1 takes 1 + i
+to (2 + i)/(−i) = −1 + 2i, the sweep centred at 1 with width 1 to one centred at −1 with width 2. **A shift of the SHV's
+map, s ↦ s + c, is another motion**: it keeps the width and moves only the centre, and on a line one thumb off it is the
+pivot moved along the line, not turned: a new pivot, parallax, which the series calls the write (R1328, R1413). Both
+motions keep a Cauchy a Cauchy (the family is closed under the real Möbius maps and under shifts); they are different
+maps and agree only near home for a small turn. Checked exactly (the two images above) and by simulation, two million
+draws: a turn of 0.7 left the centred map at median 0.0001, width 0.999; a = 1 took the sweep at 1 + i to median
+−0.9992, width 2.0001.
+
 **The Cauchy's routes.** Every Cauchy is one measure: the Poisson kernel of the upper half-plane seen from a point
 z = m + iγ, p(x) = (1/π)·Im 1/(x − z), the harmonic measure of a line seen from a point off it. The circle and the point
 off the line are one construction in two coordinates: centre the line at the foot and scale it by the height,
@@ -1709,8 +1690,7 @@ by a boost is the rapidity (§4), and there it is no extent: no gap in space lie
 coordinate of a map (D7). The formula is one; what it is said of decides the kind. **Checked** (FRG).
 
 **Where the heat comes from.** The read is a heat map: a continuous weight over its readings, with nothing counted in it.
-Every direction of the hemisphere counts alike, so counted per direction there is no heat; the heat is that count read
-per unit of a reading. In the plane, with one thumb, the heat per unit of reading s is 1/(1 + s²) = h², the
+Counted per direction there is no heat ("The heat depends on what it is counted per", below). In the plane, with one thumb, the heat per unit of reading s is 1/(1 + s²) = h², the
 half-Cauchy (in the DHV's angle, dθ = ds/(1 + s²) = cos²θ·ds). In space, a small patch dA of a screen one thumb out,
 square to the look, r thumbs off it, subtends dA/(1 + r²)^(3/2) of the directions (the DHV's cos³α·dA, r = tan α: one
 cosine for the patch's tilt, two for its distance squared), so the heat per unit of screen is 1/(2π(1 + r²)^(3/2)), the
@@ -1722,7 +1702,6 @@ wide lens's natural vignetting, by which a photograph's corners darken, is this 
 (1 + r²)^(−1/2) for the aperture seen at a slant, so three of its four factors are the heat, there before any light
 arrives (0.35 of the middle one thumb off, against the photograph's 0.25). (In the DHV's angles, r = tan α: the heat
 cos³α, the vignetting cos⁴α, the half-peak at 37.5° and the half-share at 60°.)
-
 
 **The heat depends on what it is counted per.** Counted per direction there is no heat; per unit of s it falls as
 1/(1 + s²), per unit of a flat screen in space as (1 + r²)^(−3/2). The heat is not a grid seen from home: marks laid
@@ -1782,6 +1761,27 @@ does not have. The earlier wording here (Ω = π/2 as one letter for the total, 
 write encounter, R913; Ω where it helps and π where not, R916) is withdrawn. π is written where the DHV's own number is
 meant (facings joined, the turn completed) and where a classical statement is quoted by name.
 
+**The identities hold whatever the total.** (R1592; Tom: "Think about it,  the sum of V to H relation space is  a total, shv does do consider totals, yet it uses the identities to cancel out the facing from the true discrete value of the thumb."; then, of the wording that keeps R1322, "Yes, record the
+first one".) The sum of the H-to-V relation space is a total, and a read declares none. It needs none: the identities
+hold whatever the total is. Facing V reads s and facing away reads 1/s, and s × 1/s = 1 for every s; Ω × 1/Ω = 1 for
+any finite Ω, and the heat alone, falling off as 1/s², makes its sum finite, without its value or the vertical. In both
+the facing cancels and what is left is 1, the thumb with no facing, the true discrete value, the write (R1322, R1323).
+So a read has the thumb exactly without the total; the scaled law totals 1 for the same reason, (1/Ω)·Ω = 1 whatever Ω
+is. The total is the DHV's number (R1591); the cancellation is any single vantage's. Nothing performs it (R1322).
+
+**Calculus inverts operations, the identities invert numbers.** (R1593; Tom: "Isn't that what calculus is, the inverse of integration and derivatives"; then "Yes, record it".) Both are
+inverses that hold whatever passes through them: x × 1/x = 1 for every x, and the derivative of ∫₀ˢ f is f(s) for every
+f; so in both the result is had without holding what cancels, which is R1592's root. They are not the same inverse.
+Ω × 1/Ω = 1 is two numbers reciprocal; the fundamental theorem is two operations inverse, and 1/Ω is not the derivative
+of Ω but of the scaled total at home. The product of the total and the height at home is 1 because the heat at home is
+1 (1/(1 + s²) at s = 0, the thumb's share squared with h = 1): any density of height 1 at home, scaled, gives the same
+1, so that 1 is the thumb's, not the fundamental theorem's. Calculus enters where R1113 put it: Ω the integral, 1/Ω the
+derivative, the turn joining them the fundamental theorem (essay 31). The theorem also says why the single vantage
+lacks the total as π/2: it moves a total to its two ends, Ω = arctan at the vertical minus arctan at home, so the total is
+had only by evaluating at the far end, the vertical, which in the slope chart the SHV does not know as a place (R1591); on the chord it is h = 0, reached, and the total is 1.5707963… with no π (R1633). What the read has is the
+rate, 1/(1 + s²), exactly in fractions at every reading, and the heat between two finite readings (the heat above s is
+the heat below 1/s), with no π.
+
 **The read is the heat map.** (R1540; Tom: "It's the read. The shv is this heat density map. Its not one value on the
 sweep, as arctan conflates.") The sweep is a density statement, and the density is the read's own. A read, the single
 hemispherical vantage, is the heat map itself: the heat at every reading of the sweep at once, 1/(1 + s²) per unit of
@@ -1807,6 +1807,18 @@ State, order and time begin where a write latches the frame (R1316) or a count i
 the bus and the latch describe how a standpoint works, as an operation; they claim nothing about what the world
 computes (R1454).
 
+**Picking a point picks a sweep.** (R1590; Tom: "Should we call the trace the sweep. Seems like we are not so much
+picking a point as pickimg our sweep, centerrd at the selected point."; then "Yes. A sweep is a sweep of densities.
+Observation fills that sweep off densities with light, but it could anything as proved by the array examples.") The
+trace is the sweep. What a read picks is not one point on a sweep but the sweep itself, the whole density map,
+centred on the pick: the pick sets the Cauchy's centre and the thumb its width (m + iγ, "The standpoint and its closure", above). "Take any point; from it
+pick another" stands (R1156); what the pick gives is a sweep. The picked point is the sweep's centre, never itself
+called the sweep, since a read is never one point on its map (R1540). And a sweep is a sweep of densities, with
+nothing yet in them: observation fills them with light, but anything can fill them, as the arrays show (the toolbar's
+array of buttons laid on the Cauchy's turn, R1574; the payload-free pages, where the same heat holds any payload).
+The densities are the stage; what fills them is the play (R1560). The older wording, the trace and the pivot, is
+the sweep and the pivot from here on; where a quoted ruling says "trace", it means the sweep.
+
 **The sweep is not walked.** (R1546; Tom: "Sometimes we suggest the sweep is a journey, that we walk the sweep. We do
 not, it's a heat map.") Nothing travels the sweep: there is no trace moving from home toward the horizon, no step after
 step, no arc covered. The sweep is the heat map, given at every reading at once (R1540, R1541). Where this paper used to
@@ -1814,6 +1826,18 @@ say the trace walks the arc and the pivot points at it (R1110, R1112), the walk 
 arc the picked point would trace if the turn were made in time. For the read the same mathematics is the heat per unit
 of slope, h²·ds = ds/(1 + s²), with nothing done. Real walks (strides counted to a foot, a step between pivots) are
 writes, and stay walks.
+
+**A point is the geometric index.** (R1596; Tom: "If I was to examine my own ideas,  prior to our recent insights, I used to think in terms of points or by extension indexes. That's why my base line is always arrays.  Points than seem comfortable, same basic idea."; then, to Claude's reading, "Yes, points seem the geometric version of an index.") Where the framing came
+from: an array is points with an index on each, and a point is the geometric form of an index. Thinking in points
+made the sweep a walk from home to the horizon, one index after the next (withdrawn, R1584), the pick one point on it
+(withdrawn, R1590), and a meeting of two things a matching point by point (replaced by whole maps meeting, R1585). What
+replaces it keeps the array and moves it. The density map is the stage, given whole; the array is the play laid on it
+(R1574); a read is one frame of slots, the heat map its layout, paint landing in every slot at once (R1541); and a
+finite array covers the whole sweep to the horizon because the density places its slots, K and not N (R1575). The
+index survives as an address, a slot in the layout; what goes is taking the address, or the point, for the read. The
+map is the read, and the slots are where a count meets it. This is why the series keeps coming back to arrays, and why
+the array examples could show the fill to be anything (R1590): the array was never the stage. Nothing is indexed by
+the read (R1458).
 
 **Whole maps meeting whole maps.** (R1585; Tom: "From my perspective, this single insight changes how I look at the
 universe. In see it now as density maps interacting, over the entire sweep, not as equation but the complete sweeps
@@ -1829,51 +1853,6 @@ new physics (R1184). Where it meets measurement: a spectral line's shape is a Lo
 broadened by two Lorentzian causes (its natural width and collisions) should combine as whole maps, the widths adding,
 while a Gaussian cause (the Doppler spread) does not and gives a Voigt profile. That is proposed as a test, planned
 with its predictions before any data is opened; it has not been run.
-
-**Picking a point picks a sweep.** (R1590; Tom: "Should we call the trace the sweep. Seems like we are not so much
-picking a point as pickimg our sweep, centerrd at the selected point."; then "Yes. A sweep is a sweep of densities.
-Observation fills that sweep off densities with light, but it could anything as proved by the array examples.") The
-trace is the sweep. What a read picks is not one point on a sweep but the sweep itself, the whole density map,
-centred on the pick: the pick sets the Cauchy's centre and the thumb its width (m + iγ, "The standpoint and its closure", above). "Take any point; from it
-pick another" stands (R1156); what the pick gives is a sweep. The picked point is the sweep's centre, never itself
-called the sweep, since a read is never one point on its map (R1540). And a sweep is a sweep of densities, with
-nothing yet in them: observation fills them with light, but anything can fill them, as the arrays show (the toolbar's
-array of buttons laid on the Cauchy's turn, R1574; the payload-free pages, where the same heat holds any payload).
-The densities are the stage; what fills them is the play (R1560). The older wording, the trace and the pivot, is
-the sweep and the pivot from here on; where a quoted ruling says "trace", it means the sweep.
-
-**The identities hold whatever the total.** (R1592; Tom: "Think about it,  the sum of V to H relation space is  a total, shv does do consider totals, yet it uses the identities to cancel out the facing from the true discrete value of the thumb."; then, of the wording that keeps R1322, "Yes, record the
-first one".) The sum of the H-to-V relation space is a total, and a read declares none. It needs none: the identities
-hold whatever the total is. Facing V reads s and facing away reads 1/s, and s × 1/s = 1 for every s; Ω × 1/Ω = 1 for
-any finite Ω, and the heat alone, falling off as 1/s², makes its sum finite, without its value or the vertical. In both
-the facing cancels and what is left is 1, the thumb with no facing, the true discrete value, the write (R1322, R1323).
-So a read has the thumb exactly without the total; the scaled law totals 1 for the same reason, (1/Ω)·Ω = 1 whatever Ω
-is. The total is the DHV's number (R1591); the cancellation is any single vantage's. Nothing performs it (R1322).
-
-**Calculus inverts operations, the identities invert numbers.** (R1593; Tom: "Isn't that what calculus is, the inverse of integration and derivatives"; then "Yes, record it".) Both are
-inverses that hold whatever passes through them: x × 1/x = 1 for every x, and the derivative of ∫₀ˢ f is f(s) for every
-f; so in both the result is had without holding what cancels, which is R1592's root. They are not the same inverse.
-Ω × 1/Ω = 1 is two numbers reciprocal; the fundamental theorem is two operations inverse, and 1/Ω is not the derivative
-of Ω but of the scaled total at home. The product of the total and the height at home is 1 because the heat at home is
-1 (1/(1 + s²) at s = 0, the thumb's share squared with h = 1): any density of height 1 at home, scaled, gives the same
-1, so that 1 is the thumb's, not the fundamental theorem's. Calculus enters where R1113 put it: Ω the integral, 1/Ω the
-derivative, the turn joining them the fundamental theorem (essay 31). The theorem also says why the single vantage
-lacks the total as π/2: it moves a total to its two ends, Ω = arctan at the vertical minus arctan at home, so the total is
-had only by evaluating at the far end, the vertical, which in the slope chart the SHV does not know as a place (R1591); on the chord it is h = 0, reached, and the total is 1.5707963… with no π (R1633). What the read has is the
-rate, 1/(1 + s²), exactly in fractions at every reading, and the heat between two finite readings (the heat above s is
-the heat below 1/s), with no π.
-
-**A point is the geometric index.** (R1596; Tom: "If I was to examine my own ideas,  prior to our recent insights, I used to think in terms of points or by extension indexes. That's why my base line is always arrays.  Points than seem comfortable, same basic idea."; then, to Claude's reading, "Yes, points seem the geometric version of an index.") Where the framing came
-from: an array is points with an index on each, and a point is the geometric form of an index. Thinking in points
-made the sweep a walk from home to the horizon, one index after the next (withdrawn, R1584), the pick one point on it
-(withdrawn, R1590), and a meeting of two things a matching point by point (replaced by whole maps meeting, R1585). What
-replaces it keeps the array and moves it. The density map is the stage, given whole; the array is the play laid on it
-(R1574); a read is one frame of slots, the heat map its layout, paint landing in every slot at once (R1541); and a
-finite array covers the whole sweep to the horizon because the density places its slots, K and not N (R1575). The
-index survives as an address, a slot in the layout; what goes is taking the address, or the point, for the read. The
-map is the read, and the slots are where a count meets it. This is why the series keeps coming back to arrays, and why
-the array examples could show the fill to be anything (R1590): the array was never the stage. Nothing is indexed by
-the read (R1458).
 
 **Gradients: the read has the rate, not the potential.** (R1597; Tom: "The first thing that comes to mind under this new framing is gradients."; then, to Claude's
 reading, "Yes, record it".) The first thing the framing makes simpler is the gradient. A gradient is a rate, and a read
@@ -1932,6 +1911,16 @@ stable.
 A known measure can be divided out and an invertible blur undone; a floor that discards cannot. The
 sorting is a **reading**.
 
+**Drawing a shape: circles, a height, a step toward the detail.** A closed outline about a centre can be written as
+circles on circles, its Fourier series: the turns of one standpoint at the centre, evenly. Seen from a height γ, the
+outline is smoothed by the circle's own Cauchy, the wrapped Cauchy, shrinking circle k by e^(−γ|k|) and moving none: the
+broad form stays, the fine circles fade first, the height setting how much detail is kept. Or each term can be the circle seen from a
+standpoint stepped toward where the detail is: the Takenaka–Malmquist terms, chosen one at a time to take the most of what
+is left (adaptive Fourier decomposition; Qian and Wang 2011). On an outline with one dent, the best 85 circles draw it to
+a part in a thousand; eleven such terms do, every one standing at the dent. On a broad outline the even circles win, ten
+against nineteen. The radii drawn are extents about the centre; the overall size a₀ is in none of the terms. **Checked**
+(EPI).
+
 **The lighthouse.** A lamp turns evenly and throws a flash along each direction. On a straight shore the landing x
 obeys (x − α)/β = tan θ, α the lamp's foot on the shore and β its distance. The angles are the lamp's directions, laid
 evenly whatever shore there is; the landings follow a Cauchy because the shore is straight; within each flash the path
@@ -1973,11 +1962,7 @@ source is counted whatever its brightness and the sky is assumed uniform in its 
 not itself a read. The read is the sky's directions as they arrive; the premise is about where the sources lie, which
 is part of what arrives; the inference compares the two, and what it yields is the coordinate of a map between the
 observer's standpoint and the sky's assumed rest frame (D7; §12, O4). That it was had from one look does not change
-the kind of thing it is, and the paint that served as evidence is not the map. This is a statement of classification,
-not of measurability: the rapidity can be observed and measured as well as any quantity in physics; what is said is
-only that a quantity does not become a read because a read lets it be inferred. Nor is the boost a fiction fitted
-afterwards: it is a physical change of standpoint, and seeing a pattern and naming the change responsible for it are
-two steps. The inference is conditional on the
+the kind of thing it is, and the paint that served as evidence is not the map. That is classification, not measurability, and the boost is a physical change of standpoint, not a fiction (§12, O4, R827). The inference is conditional on the
 premise: directions alone do not give the sky's rest frame, nor show that such a frame is the only one. Taken as the
 sky's median before a boost against after, the same coordinate is had by joining two looks at one position, with no gap
 in space: a map again, not an extent. The speed in metres a second needs c carried in, and D read as a line's shift needs the
@@ -2005,8 +1990,7 @@ stretch; past it the stretches are plain. Move the crosshairs and the split goes
 whole total: a half at x = 1, whatever the thumb (the DHV's formula for the share is (1/Ω)·arctan x). Per
 unit of plain distance it is greatest at the eye, 1/(Ω(1 + x²)); per unit of ln(d/H), by ratio, it is
 (1/Ω)·x/(1 + x²) = (1/2Ω)·sech(ln(d/H)), hottest at one thumb and cooling alike both ways: 0.8 of the peak at one in 2 and
-at two thumbs, 0.47 at one in 4 and four, 0.25 at one in 8 and eight, never zero. Counted as K places, the heat's quantiles sit
-at d/H = tan(kΩ/K), the first K/2 inside one thumb. Past it the share left beyond x thumbs is, by the exchange, the share below 1/x (the DHV's (1/Ω)·arctan(1/x)),
+at two thumbs, 0.47 at one in 4 and four, 0.25 at one in 8 and eight, never zero. Counted as K places, half sit inside one thumb ("The size of the cull is H", below). Past it the share left beyond x thumbs is, by the exchange, the share below 1/x (the DHV's (1/Ω)·arctan(1/x)),
 0.295 past two thumbs, 0.156 past four, 0.079 past eight: a heavy tail, so no mean of distances. The split is a mark at
 one thumb on every direction, each one's median, not a body. Take the overlay away and the Cauchy is unchanged.
 Why this law and not another: nothing in a read forces it. Scaling alone lays distances evenly in ln x, and any law
@@ -2014,16 +1998,13 @@ unchanged by x ↔ 1/x puts its half at one thumb. The overlay borrows the turn'
 square at the eye stands at the slope H/d = 1/x, and distances laid evenly by that turn give this heat. It is a chart
 chosen for the overlay, not a derived invariant (R703).
 
-
 **The hot spot.** Put the two heats together and the read has two centres. The eye is where every direction starts, a
 point with no size. The hot spot is one thumb out along the look, where the thumbs cross: the corner twice over, in
 direction the triple corner [1 : 1 : 1], in distance d/H = 1, the point fixed when every distance ratio is turned over,
 and the median as well as the peak. The two corners meet there only because the thumbs are pointed at a thing and that thing's distance is the thumb; pointed elsewhere, the heat moves and no direction does. From the hot spot the heat thins
 every way: across the look as (1 + r²)^(−3/2), along it as sech(ln(d/H)). The near field runs from the eye to the hot spot,
 distance in proportion; the far field from the hot spot to the horizon, in ratios; each holds half the heat along every direction (the
-distance overlay's split, sech(ln(d/H))). Across the look the split is not a half: the unweighted share of directions within
-one thumb of the look is 1 − 1/√2 (0.293), half lies within √3, and the half at one thumb belongs to each leg-ratio sweep
-or to Lambert's cosine-weighted share r²/(1 + r²) (R1463). Joining the cuts on every direction, the DHV
+distance overlay's split, sech(ln(d/H))). Across the look the split is not a half (§1, D2's hemisphere: 0.293 within one thumb; R1463). Joining the cuts on every direction, the DHV
 draws the near-field sphere of radius H (§8). A read holds only the mark one
 thumb out on each direction it reads.
 
@@ -2085,7 +2066,16 @@ N and the view does not change; make N unbounded and it still does not (an infin
 the same view, apart by less than 10⁻⁷ at N = 2⁴⁰). So the Cauchy is a cull: an implementation holding K samples does
 O(K) work, whatever N. What the cull gives up is sameness: a count that holds N holds every item as 1/N of the whole, all
 alike, with no standpoint favoured; a read's K is spent finest at the corner and coarser each stretch away, and that
-unevenness is the vantage. **Checked** (`star-field.html`). The same fact runs in every bar of tools in the owner's pages (R1574, R1575): the toolbars and footers of draw, games
+unevenness is the vantage. **Checked** (`star-field.html`). The cull leaves K and compresses N at the horizon (Tom, R1109): nothing is
+cut, every thing keeps its direction, and what lies past the last address (about 2K/π thumbs out, counted) shares it with
+everything beyond. What does the compressing is the heat, ds/(1 + s²), thinning toward the horizon, not a count; K is a
+fineness, counted as addresses only by a count (R706). The same fact in statistics: readings from one standpoint averaged
+are one reading (§1, "The Cauchy averages to itself"), so N leaves no mark in what is held, where a Gaussian's average
+narrows by √N. **A reading** (Tom, R1109). A pull's weight over directions has the stage's form too (R1240), a pull being a read of a payload whose faces cancel (R1632); whether distance alone culls it is physics: over a sheet or round a bounded cluster its total is
+finite, and in evenly filled space it has no value until a way of summing is chosen (*Reads and Writes in Physics*
+§6.4.1, "Where distance alone culls a pull"; R1576).
+
+The same fact runs in every bar of tools in the owner's pages (R1574, R1575): the toolbars and footers of draw, games
 and 3d, the games page's row of boards (and its heading and tilt rings until they were taken out on 8 December), and `ring.html` with any array as its payload.
 Item k stands at the turn (k − f)·π/n from the focus and is laid by its slope; an item past the bar's end is off,
 reached by turning, and nothing shrinks. At H = 8 on a 1200 px bar the same 23 are held at every N from 100 to 10¹⁵
@@ -2098,15 +2088,7 @@ tan(π/n) a layout turns "one item of n" into the step in slope, after which tan
 is fractions; one arctangent on a drag reads a pixel, which is a slope, back to which item. Both convert between an
 index and a slope, and the index is the array's: what arrives is not numbered, and a turn met by a line needs neither
 (the tangent is the writer's name for where a direction meets the line, R793). **Checked** (`ring.html`, 8 Dec: two
-tangent calls a frame at every N). The cull leaves K and compresses N at the horizon (Tom, R1109): nothing is
-cut, every thing keeps its direction, and what lies past the last address (about 2K/π thumbs out, counted) shares it with
-everything beyond. What does the compressing is the heat, ds/(1 + s²), thinning toward the horizon, not a count; K is a
-fineness, counted as addresses only by a count (R706). The same fact in statistics: readings from one standpoint averaged
-are one reading (§1, "The Cauchy averages to itself"), so N leaves no mark in what is held, where a Gaussian's average
-narrows by √N. **A reading** (Tom, R1109). A pull's weight over directions has the stage's form too (R1240), but a
-pull is a read of a payload whose faces cancel (R1632), and whether distance alone culls it is physics: over a sheet or round a bounded cluster its total is
-finite, and in evenly filled space it has no value until a way of summing is chosen (*Reads and Writes in Physics*
-§6.4.1, "Where distance alone culls a pull"; R1576).
+tangent calls a frame at every N).
 
 **K is the capacity to read** (Tom, R1628: "k is the capacity to read.    physical objects only know there own extent or
 capacity to read.  the light house knows it's own shadow."; "I think analysis of k relative to cauchy is what makes our
@@ -2143,21 +2125,6 @@ Any K slots on [0, ∞) have an open last one; the Cauchy's own is that every sl
 alike (exactly log₂ K bits, KAL), that both home and the horizon are reached by finitely many even slots (equal levels
 reach neither), and that the slot at infinity mirrors the slot at home. Infinity is held, not resolved: past the last
 edge things keep their direction and share their distance (R1109), which is the writer's to count.
-
-**A record the size of what it records.** A record has a second cost beside lagging (R1049): its size (Tom, R1050).
-A write is a thing with a size, so a complete record of the writes that have occurred takes at least as many things as
-there were writes, N and everything changed since, where a read holds K whatever N. Carried through, the record is in the
-world too, of the same kind of thing, so a complete record would have to record itself; no finite record inside the world
-can. The only complete record of the world is the world, the things themselves each carrying its own state (R950): a
-record pushed to completeness becomes the universe it records, Carroll's map of a mile to the mile (*Sylvie and Bruno
-Concluded*, 1893) and Borges's map the size of the empire ("Del rigor en la ciencia", 1946). A law shrinks the record
-where there is one: a law in time leaves only the rule and a seed (things on loops placed from the tick alone, TWK runs
-15–16), and a geometric law is what the geometry has in place of memory (§1). Where there is none the record grows with
-the history: interaction spreads the state to keep (TWK run 17), and in chaos the digits needed to hold the start grow at
-the rule's rate (§9, CXB). So the record is largest where the world is least lawful. Lagging and growing are two costs of
-one thing, holding the whole from no standpoint; a read pays neither, holding K, now, and keeping nothing. **Reading**,
-on the cell counts of `thumbs-walk.html` (a stored representation about 10⁵² cells at 10²⁶ units, the read some 29,000 at
-every distance).
 
 **Something to read, and K of it.** A read says nothing about N except that there is something to read, and it only ever
 holds K of it. It does not need the world to come counted: N is a count, and a count is a description laid over things
@@ -2203,8 +2170,7 @@ dial's) in under three. And what is held at any moment never depends on N: the s
 ½, ¼ … 2^(−K) (eleven at K = 5), half inside the corner and half past it, at every place on a list of ten or without end;
 the heat 1/(1 + s²) gives the records near the needle their room and packs the rest toward the horizon, none cut. So
 not knowing N is what forces the sweep, and the sweep is enough: one thumb, a rate and a fixed K reach any record of an
-endless list, in time that grows with the logarithm of how far, holding the same handful at every distance (K, not N,
-§5, "K and N: the Cauchy is the cull"). Knowing N is what lets a writer index instead (the count mode, the same dial with the length handed to
+endless list, in time that grows with the logarithm of how far, holding the same handful at every distance (K, not N: "K and N: the Cauchy is the cull", above). Knowing N is what lets a writer index instead (the count mode, the same dial with the length handed to
 it). **Checked** (reportbase/calendar `dial.js`, read: the thumb mode's `H · sinh ζ`, `ZMAX = asinh(10¹⁵)`, the edge
 marks for k = −K … K, `heat() = cos²θ`).
 
@@ -2218,6 +2184,21 @@ it was and only the paint changes. N can be counted again, but each count is a n
 So knowing N is a static list, indexed, right as of the count; not knowing it is a list that may be growing, swept, right
 now.
 
+**A record the size of what it records.** A record has a second cost beside lagging (R1049): its size (Tom, R1050).
+A write is a thing with a size, so a complete record of the writes that have occurred takes at least as many things as
+there were writes, N and everything changed since, where a read holds K whatever N. Carried through, the record is in the
+world too, of the same kind of thing, so a complete record would have to record itself; no finite record inside the world
+can. The only complete record of the world is the world, the things themselves each carrying its own state (R950): a
+record pushed to completeness becomes the universe it records, Carroll's map of a mile to the mile (*Sylvie and Bruno
+Concluded*, 1893) and Borges's map the size of the empire ("Del rigor en la ciencia", 1946). A law shrinks the record
+where there is one: a law in time leaves only the rule and a seed (things on loops placed from the tick alone, TWK runs
+15–16), and a geometric law is what the geometry has in place of memory (§1). Where there is none the record grows with
+the history: interaction spreads the state to keep (TWK run 17), and in chaos the digits needed to hold the start grow at
+the rule's rate (§9, CXB). So the record is largest where the world is least lawful. Lagging and growing are two costs of
+one thing, holding the whole from no standpoint; a read pays neither, holding K, now, and keeping nothing. **Reading**,
+on the cell counts of `thumbs-walk.html` (a stored representation about 10⁵² cells at 10²⁶ units, the read some 29,000 at
+every distance).
+
 *A circle that cycles is N known* (R1289; Tom: "It's theb same for circles, if you know where the circle cycles, you
 know it's N items."; then "Yes, add it and merge"). To come back to the start is to know how many steps make the round:
 N items on a ring, or the turn's total, 2π, held whole. So a cycle is a known count, and a snapshot like any count. A read
@@ -2228,16 +2209,6 @@ known N, and wander's `ring.html` keeps the two apart (its `wrap=1` the count mo
 composed slopes come home only when handed the total (PYT: rational half-slopes close only at 0 and 1; BLD: exactly on the
 horizon only at m = 1, Niven). A ring that gains members moves where it closes, and everything laid round it with it. A
 known cycle is a closed list, indexed mod N; an unknown one is a sweep, with no return and no wrap.
-
-**Drawing a shape: circles, a height, a step toward the detail.** A closed outline about a centre can be written as
-circles on circles, its Fourier series: the turns of one standpoint at the centre, evenly. Seen from a height γ, the
-outline is smoothed by the circle's own Cauchy, the wrapped Cauchy, shrinking circle k by e^(−γ|k|) and moving none: the
-broad form stays, the fine circles fade first, the height setting how much detail is kept. Or each term can be the circle seen from a
-standpoint stepped toward where the detail is: the Takenaka–Malmquist terms, chosen one at a time to take the most of what
-is left (adaptive Fourier decomposition; Qian and Wang 2011). On an outline with one dent, the best 85 circles draw it to
-a part in a thousand; eleven such terms do, every one standing at the dent. On a broad outline the even circles win, ten
-against nineteen. The radii drawn are extents about the centre; the overall size a₀ is in none of the terms. **Checked**
-(EPI).
 
 **Part 2.** Sections 6 to 12 (across, the zero, in space, which numbers belong to whom, a worked example, cases in
 data, the open questions) are in *Reads and Writes, Part 2* (`papers/reads-and-writes-part-2.md`), moved there word for
