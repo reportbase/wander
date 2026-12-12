@@ -121,3 +121,54 @@ quoted errors do not describe the scatter (a quarter of entries beyond 2σ, an e
 within 1 when any large type group is dropped. The count differs from theirs by 30, and M1 is killed by its letter. The
 weighted mean, which declares every σ, lies 8 formal errors below the median on the list's real entries, and one stray
 entry with a tight quoted error moves it to 20 while the median does not move. Kind Q.
+
+## Run 2, planned (12 December 2026): the shape of the quoted errors' failure
+
+*Written 12 December 2026, before any fit (Tom: "do hmd run 2"). Run 1 already showed two numbers of this shape, so
+they are not predictions: on the values with an error, |N_σ| about the median exceeds 2 for 25.0% and 3 for 13.8%. Before
+writing, Claude worked out by hand what those two shares imply for a Cauchy: a Cauchy of width 0.83 gives 25% beyond 2
+but 17.1% beyond 3, more than the 13.8% seen, so the tail at 3 is already lighter than the turn's. E3 below rests on
+that, and is marked so. Nothing above this heading is changed.*
+
+**The question.** Run 1 showed the quoted errors do not describe the scatter. What shape do the error-scaled deviations
+take? The read's weight on a direction from two parts is the turn's, the Cauchy (FWD, ISO), but only for an isotropic
+pair; a deviation over its quoted σ is not one (σ is positive and is not a zero-centred part), so the framing does not
+claim the Cauchy here. It claims the median: where the tails are heavy the median holds and the mean fails (R1609).
+This run measures how heavy.
+
+**Known beforehand.**
+- Chen, Gott and Ratra (2003, PASP 115, 1269; arXiv:astro-ph/0308099), abstract: Huchra's list to 2003.239, 461
+  values, centre 71: the error distribution is non-Gaussian, a Gaussian fits very poorly even with its width free; it
+  is well described by a widened Student's t with n = 2 or a widened double exponential; 95.4% of |N_σ| lie within 7.0;
+  unchanged with centre 67.
+- Bailey (2017, R. Soc. Open Sci. 4, 160600; arXiv:1612.00778), abstract: about 41,000 measurements of 3,200 quantities;
+  error-scaled differences follow Student's t, often almost Cauchy; the newest data have the heaviest tails.
+- Run 1's shares above, and Claude's Cauchy arithmetic from them.
+
+**Data and rule.** Run 1's file (sha256 `072d2180…3643`) and run 1's parsing rule unchanged, with one line left out by
+name: "18.493 +0.033 −0.033 2002. Alves …", a distance modulus to the LMC, not an H₀ (found in run 1). N_σ =
+(H₀,i − 68)/σ_i over the remaining values with an error (556 by run 1's post hoc). Four laws fitted by maximum likelihood
+to N_σ, each centred at 0 with a free width w: Gaussian; Laplace (double exponential); Cauchy; Student's t with ν also
+free (ν from 0.5 to 50). The 95% interval on ν from the profile likelihood (Δ ln L = 1.92).
+
+**Predictions.**
+- **E1 (the Gaussian fails).** The Gaussian's ln L is below Student's t's by more than 50.
+- **E2 (Chen, Gott and Ratra reproduced on the final list).** ν̂ lies in [1.3, 3.0], and the Laplace beats the Gaussian
+  by more than 50 in ln L.
+- **E3 (lighter than the turn; from run 1's shares, see above).** The Cauchy's ln L is below Student's t's by more than
+  2, and ν = 1 lies outside the 95% interval.
+- **E4 (their tail limit).** The 95.4th percentile of |N_σ| lies between 5 and 9 (theirs 7.0 about 71 on 461 values).
+- **E5 (newest heaviest, Bailey).** Split at the median date into earlier and later halves: the later half's ν̂ is at
+  most the earlier half's.
+
+**Kill KH2:** E1 with the Gaussian within 50; E2 with ν̂ outside [1.3, 3.0] or the Laplace within 50; E3 with the
+Cauchy within 2 of t or ν = 1 inside the interval; E4 outside [5, 9]; E5 with the later half's ν̂ above the earlier's.
+
+**What it would show.** Not killed: on the final list, the error-scaled scatter of H₀ is Student's t with about two
+degrees of freedom, as Chen, Gott and Ratra found on its 2003 state: heavy enough that the mean's declaration of every σ
+fails and the median holds (R1609), lighter than the turn's own Cauchy. A reproduction (R1598), kind Q. It says nothing
+of why the errors are underquoted, and nothing of the turn's weight, which needs an isotropic pair.
+
+### Run 2
+
+(Results below this line.)
