@@ -1392,7 +1392,7 @@ counts and corners").
   places at the heat's quantiles (§5).
 - Facing V is the near reading s, facing away from V the far reading 1/s; their product 1 is no facing, one thumb
   (§9, "Facing V and facing away from V"). Ω names the sweep's total (defined before §1, R1524; R1591); written as numbers, Ω and 1/Ω are the
-  DHV's totals, π/2 the heat's total and 2/π the mean share, held by no read or count. With the picked point turned a quarter turn about the point taken, Ω is the sweep's total and 1/Ω the law's height at the pivot, both needing the vertical (R1591)
+  DHV's totals, π/2 the heat's total and 2/π the mean share, held by no read or count. With the picked point turned a quarter turn about the point taken (the DHV's drawing, R1637), Ω is the sweep's total and 1/Ω the law's height at the pivot, both needing the vertical (R1591)
   (§9, "The two points: Ω and 1/Ω"). Ω and the one-length circle are the dual hemispherical vantage's, from no
   standpoint, nothing to do with reads and writes.
 - The Cauchy has no near and no far; the thumb lays them over the read as an overlay (§5).
@@ -1544,7 +1544,7 @@ does not draw it. Circles and spheres are a line's whole turn held at once, the 
 the turn from it; walking round a shape, it gets extents, and with a unit it has amounts (§6, §7).
 
 **The uniform turn.** A turn measured by itself is uniform: equal turns, equal shares. In the reading s = v/h the
-uniform turn over a quarter turn has the law
+uniform turn over the sweep from home to horizon (in the DHV's drawing, a quarter turn) has the law
 
   (1/Ω) · 1/(1 + s²),  s ≥ 0,
 
@@ -2022,7 +2022,7 @@ outline is a ring 1/√2 thumbs off the look on the screen square to it, the lar
 wedge, holding 73% of its directions; in the plane the same construction runs from home to horizon. Whatever is pointed at becomes the corner, so
 the circle goes with the look. Home is on it, at the three points it touches. Each pair of thumbs has its own corner, a
 line through the crosshair, the three crossing there a third of the way round the look from one another; along each,
-the third thumb runs a quarter turn from home on the ring (1/√2 thumbs off the look) through the corner to the horizon at
+the third thumb's relation space lies from home on the ring (1/√2 thumbs off the look) through the corner to the horizon at
 that thumb's direction (√2 thumbs off). Inside
 the circle there is no distortion at the corner, every pair's ln(v/h) zero there; moving out each direction's
 grain holds more, in proportion, as one over twice the reading toward home: compression, not blur, hexagonal near the

@@ -28,7 +28,7 @@ points: D = B/conj(w_a + w_b), at every γ, not only for small errors; rays that
 negative depths. At the pair's corner, the circle on the step, the depth's point stays at the true distance d, turned by
 twice the read's error: D = d·(1 + iγ)/(1 − iγ) (the DHV's d·e^(2i·atan γ)). Two things leave the family. The extent across the line of sight,
 −1 + 2·cot a/(cot a + cot b) in half-steps, has a density over each standpoint that is infinite, where a Cauchy's never
-is. And when each standpoint reads only a quarter turn, the sum of two half-Cauchys has density (1/Ω²)·s near zero, so
+is. And when each standpoint reads only its heat map from home to horizon, the sum of two half-Cauchys has density (1/Ω²)·s near zero, so
 the depth's tail falls as 1/d³, not 1/d², and that depth has a mean. Repeating the reads, the mean of the reciprocal
 depths gains nothing, while their median narrows. The step is the one length in it, and in thumbs or strides the depth
 is an extent. **Checked** (PXS).
@@ -70,8 +70,8 @@ the metre carried in.
 **The mountain's own corner.** The walk has a second corner, with no thumb in it. Stand on the mountain's centreline and
 read each edge against the line to its middle: half the breadth over the distance, s = (V\*/2)/d. Squared and divided by
 its own length it is Z = (1 + is)/(1 − is), rational in the read: no angle, no Ω and no e are needed to have it. Far off
-s ≈ 0 and Z ≈ 1: that end of the walk is home. Where the half-breadth equals the distance, s = 1 and Z = i: the edges a
-quarter turn apart, the mountain's own corner. At the foot s grows without end and Z goes to −1: the horizon. So walking to
+s ≈ 0 and Z ≈ 1: that end of the walk is home. Where the half-breadth equals the distance, s = 1 and Z = i: the mountain's
+own corner (the edges a quarter turn apart in the DHV's drawing). At the foot s grows without end and Z goes to −1: the horizon. So walking to
 a mountain is walking from home toward the horizon, and the two corners are far apart: the thumb's at d_c = V\*·L/H
 (thirty breadths off for a thumb of 2 cm at 60 cm), the mountain's own at half a breadth, sixty times nearer.
 
@@ -349,7 +349,7 @@ looks, because it is wherever it looks.
 **The read's heat covers the hemisphere.** One read's heat covers the hemisphere in front, nothing smaller. Projected
 from the eye onto a screen square to the look, directions spread evenly over the hemisphere land as the two-dimensional
 Cauchy, 1/(2π(1 + r²)^(3/2)) per unit of screen at r thumbs off the look: the look its peak, rings of equal area its rings
-of equal share, and the rim, 90° off, its long tail, never landing. Each pair of thumbs' quarter turn, from its home to its
+of equal share, and the rim, 90° off, its long tail, never landing. Each pair of thumbs' relation space, from its home to its
 horizon, is a part of it, the wedge's triangle, 35.26° off at a home and 54.74° at a thumb. The sphere, behind as well as
 in front, is the head turned all the way round, other facings joined, the DHV's. What a read holds is this whole
 hemisphere; what a flat screen shows of it is the middle only. A screen whose half-width is a slope of 1.2, on a 16:9
@@ -375,7 +375,7 @@ its arc when V is known, a right angle with no arc when it is not.
 |---|---|---|
 | the sphere | H and V, every sign: all relations, closed | the DHV's, with amounts |
 | the Cauchy plane (the full round of the look) | V dropped: opposite points one, the horizon at infinity | the relations without V |
-| the cone of one read (the quarter turn) | V dropped and no relation negative: every pair from home (0) to its horizon (∞) | the read |
+| the cone of one read (the heat map, home to horizon) | V dropped and no relation negative: every pair from home (0) to its horizon (∞) | the read |
 
 The cone is the DHV's name for what one read holds; a read has only a vantage.
 
@@ -465,7 +465,7 @@ figures of equilibrium are classical (Maclaurin 1742, Jacobi 1834; the flattenin
 expedition of 1736–37, all from memory).
 
 **One sweep; the shape is how sweeps are organized.** (R1521.) The four paragraphs above are cases of one principle.
-The sweep itself never changes: every quarter turn from home to its horizon is the same, with the same heat and the
+The sweep itself never changes: every heat map from home to its horizon is the same, with the same heat and the
 same corner, whatever is being made (§1, "The stage is always the same"; a new pick only recentres it). What differs is
 how sweeps are organized: joined about one axis with one thumb, a circle; about every axis evenly, turns of one rigid
 kind, a sphere; about every axis with one singled out by spin, a spheroid; with the thumb or the pivot changing from
@@ -501,7 +501,7 @@ dots are nearer than one thumb and 1,291 farther, but laid as the read lays dist
 each field has half the room. The hot core is small: inside 37.5° lies about a fifth of the directions in front. The box has a last dot,
 so along the look the dots stop short of the horizon: the box closes, the heat runs on.
 
-**The shape is swept, not each thumb.** Within the quarter turn the even read does not come from sweeping each thumb
+**The shape is swept, not each thumb.** Within the relation space from home to horizon the even read does not come from sweeping each thumb
 through its own angle. Sweep them that way, evenly and one after the other, and the directions pile toward the thumb the
 first sweep turns about: v falls below h for 0.343 of the readings, not a half, and the near field is 0.233, not a third;
 in the other order the pile goes to another thumb. Swept together, the three thumbs fill the wedge evenly by area: every
@@ -886,7 +886,7 @@ and the halving of §1; h² − v² and 2hv are the double slit's predictability
 
 **Facing V and facing away from V.** The facing is neither walking nor reading: does one face V, or face away from V
 (Tom, R1032)? Facing V is the near reading s = v/h, V in terms of H; facing away from V is the far reading 1/s = h/v,
-H in terms of V (Tom, R1043). Both stand on H over one quarter turn, never a half (essay 26 §7). Facing V and facing
+H in terms of V (Tom, R1043). Both stand on H over one relation space from h to v, home to horizon (the DHV's quarter turn), never a half turn (essay 26 §7). Facing V and facing
 away from V at the same time leaves no facing: near times far, s × (1/s) = 1 at every reading, the non-facing,
 discrete value of 1 thumb (Tom, R1033, R1042); the −1 is the landing points', which carry the turn. At the corner
 s = 1/s = 1, the one reading that is that value itself. The exchange swaps the two, and the heat below the corner equals
@@ -895,7 +895,7 @@ the heat above it (§6). The DHV has no standpoint and faces neither way, and it
 SHV and reached by no count (R1043, R1524).
 
 **The two points: Ω and 1/Ω.** Where the two ends sit has a plain picture (Tom, R1110). Take a point and pick
-another one thumb off (§0), and turn the picked point one quarter turn about the first. The sweep has one face, not two.
+another one thumb off (§0), and turn the picked point one quarter turn about the first, the DHV's drawing (R1637). The sweep has one face, not two.
 The point taken is the pivot, the standpoint, and never moves; the point picked is the sweep's centre (R1590: what is
 picked is the sweep, the whole density map, centred there). Ω is the sweep's total (R1591): for a distance of one thumb it is the heat summed over the sweep, home to the vertical, which the SHV does not know
 (in the DHV's drawing, the length of the arc). The pivot is 1/Ω. Ω walks the arc; 1/Ω points to it (Tom, R1110), a
@@ -969,9 +969,9 @@ one pivot, one thumb, sweeps joined end to start, four facings home at 4Ω, with
 sweep is the one thumb's and nothing has to be compared; every other shape costs a new pivot, a new thumb and a kept look
 (R1331), the more so the further from round. But past one facing is a synthesis, and a read does not synthesize (Tom). A
 read holds one facing, keeps nothing (R652, R1319), and composes only within it (s ⊕ a, short of the horizon, R1328); the
-joins of facings are the DHV's (R1105), and the DHV is a synthesis (R1239). A facing here is one quarter turn, home to
-horizon, carrying both readings, s toward V and 1/s away, which meet at the corner; R1106's "two facings" of a hemisphere
-named those two halves, s and 1/s, of one quarter turn; the read holds the whole hemisphere in front, the sweep from
+joins of facings are the DHV's (R1105), and the DHV is a synthesis (R1239). A facing here is one heat map, home to
+horizon (the DHV's quarter turn), carrying both readings, s toward V and 1/s away, which meet at the corner; R1106's "two facings" of a hemisphere
+named those two halves, s and 1/s, of one heat map; the read holds the whole hemisphere in front, the sweep from
 the look to the horizon held in every direction round the look, in the plane and in space (R700, R1463; §1, "One relation
 space, different facings"); its quadrants and octants are the thumbs' signs carving it, the DHV's. So the synthesis is made some other way (Tom): a count held
 privately (the observer's bookkeeping, R1174–R1176), a record in the world (the circle drawn on paper, which holds every
@@ -1201,7 +1201,7 @@ guessed clauses by my guesses). What follows the first sentence of each point is
 - **t is a slope read from one link behind.** From the point one next-link length behind the pivot, on the line it
   came in on, the slope to the next pivot is t (to 10⁻¹² at 64,054 pivots): Euclid's inscribed angle (III.20). With
   equal links that point is the previous pivot itself (34 shapes of the library). So a pivot's whole turn is a read's
-  half turn taken from a point on the pivot's own circle; its line is the incoming link, kept, the write.
+  hemisphere (the DHV's half turn) taken from a point on the pivot's own circle; its line is the incoming link, kept, the write.
   How far back along that line the point stands is the next link's length, not yet walked; only with equal links is it
   the previous pivot. So read this way the whole turn needs one length ahead, the DHV's account of the step; from the
   pivot alone the turn past square stays unread until the next pivot is reached (R1435, a review's point).
@@ -1213,7 +1213,7 @@ guessed clauses by my guesses). What follows the first sentence of each point is
 *A pivot is where an SHV stands* (R1405; Tom: "So a pivot is the shv"; "Add it"). Each pivot's read, faced at the next
 pivot, holds one hemisphere: it is a single hemispherical vantage. What follows is Claude's reading, not ruled. The
 whole turn round the pivot is the shape's, write geometry with no face, and no one read at the pivot holds it; it is
-reached by a second SHV, read from the point one link behind, which takes the pivot's whole turn as its own half turn,
+reached by a second SHV, read from the point one link behind, which takes the pivot's whole turn as its own hemisphere,
 placed there by the incoming link kept. So a chain of pivots is SHVs joined by writes, and no standpoint in it holds
 both hemispheres. At a pivot read geometry is write geometry with a face (R1313): the face takes half of the shape's
 faceless turn. The pivot's whole turn is not the DHV, which is a synthesis of reads (R1314); a shape's own turn is
@@ -1448,7 +1448,7 @@ share empties by exactly 1 as the other fills by 1. One caution: each of these s
 the difference of its ends whatever the steps, so the 1 itself cannot fail; what the check could have failed on is which
 path the walk is, that its steps there are even, and that its split is not the turn's. **Checked** (ONE, exact).
 
-**Ω of relations and four facings make a circle.** The quarter turn is every way the vertical and the horizontal can
+**Ω of relations and four facings make a circle.** A facing (the DHV's quarter turn) is every way the vertical and the horizontal can
 relate, one slope s from all of h to all of v; weighed by the turn's heat and summed, those ways come to Ω. A relation
 is never negative, so that is all of them. The circle is the same quarter turn four times, once for each choice of sign
 for h and v, joined on the DHV: four of them, 4Ω. The relation is continuous and the read's; the facing is a choice of
@@ -1538,7 +1538,7 @@ stands as it is. Ω comes in at one place only, the constant 1/Ω that makes the
 | a count | shares by count: of K equal turns, k below a slope, k/K; fractions near 1/Ω for the constant |
 | the DHV | the total closed to 1, the constant 1/Ω named |
 
-A share is a turn over a turn: the share of the heat below a slope is the part of the quarter turn below it, and counted
+A share is a turn over a turn: the share of the heat below a slope is the part of the relation space below it, and counted
 in turns it needs no Ω to be defined. Ω enters when the turn is laid out as a length per unit of slope. The corner is
 again the one exact door. The only rational slopes whose share is a rational number are 0, 1 and the horizon, with
 shares 0, ½ and 1 (Niven 1956); the quartiles are exact as well, but at √2 − 1 and √2 + 1, by one square root, the
@@ -1714,7 +1714,7 @@ where it is. A read meets these numbers and does not make them.
 Hold up a thumb, one mile wide in an agreed unit, and look at a mountain range twenty miles wide, ten miles off.
 
 **From the standpoint.** The range's ends sit at ±45°: the pair (half-width, distance) is at its corner. Of thirty-six
-fingers spread evenly over the half turn, eighteen land on the range. Scale the world by a thousand and nothing in the
+fingers spread evenly over the two facings in front (the DHV's half turn), eighteen land on the range. Scale the world by a thousand and nothing in the
 view moves: still 45°, still eighteen fingers.
 
 **Mountain equals thumb.** With no V, drawing the range at its own H reads it one thumb wide at half a thumb away: the
