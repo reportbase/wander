@@ -4277,7 +4277,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   engine's `simulateEvents` cannot run it (over `CROWD_N` balls to the tick, every pair each event, and with no cloth it stops
   at once since no ball will rest), so `runs/evd/evd.mjs` holds an event scheduler (own times, a heap checked by counts, cells)
   that calls the engine's `meet(A, B, log, true)` and `han`. Energy 5e−14, nothing late in 21 million contacts, Z within about
-  0.8% ± 0.3% of the thermodynamic limit, as at half the tick: the remainder is the set-up's. Use that scheduler for a crowd
+  0.8% ± 0.3% of the thermodynamic limit, as at half the tick. Run 2 (12 Dec): on new seeds with cubic interpolation the 100 R
+  box is within 0.1–0.3% (run 1's remainder the interpolation and the seeds); a 200 R box settled 5 s is 2% low, open. Use that scheduler for a crowd
   on exact events.
   FLY (12 Dec 2026, `runs/fly/`; Tom: "let's continue to improve the shv game engine"): that scheduler is now the engine's,
   `flyEvents(B, tEnd, opts)` (A CROWD ON EVENTS, with its `EventHeap`): a crowd on a table with no cloth, no slope and no pockets

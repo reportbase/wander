@@ -1,0 +1,6 @@
+A: box 100 R, settle 5 s, N 1834, rho_c 0.7415, Z wall 5.9125 against 5.9187: -0.10% (standard error 0.43%); centre virial -0.13% (standard error 0.30%); max |dT| 3.8e-14, late 0 (168 s)
+B: box 100 R, settle 20 s, N 1834, rho_c 0.7416, Z wall 5.9035 against 5.9208: -0.29% (standard error 0.19%); centre virial -0.26% (standard error 0.23%); max |dT| 5.8e-14, late 0 (305 s)
+C: box 200 R, settle 5 s, N 7487, rho_c 0.7564, Z wall 6.1420 against 6.2678: -2.01% (standard error 0.33%); centre virial -1.62% (standard error 0.27%); max |dT| 4.3e-14, late 0 (1192 s)
+W1 KILLED
+W2: |C| / |A| = 19.123 KILLED
+W3: B - A = -0.19 points holds
