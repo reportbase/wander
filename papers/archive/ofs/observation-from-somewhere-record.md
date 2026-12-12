@@ -8,12 +8,12 @@
 
 What geometry does a reader need when it does not know the complete object? A writer, who states a thing in amounts,
 needs its true breadth, and gets it by walking the whole object or by carrying in an amount measured beforehand. A
-reader that stands somewhere needs neither. It has its own breadth, a value it chooses to start from, but not the
+reader that stands somewhere needs neither. It has only its thumb, the gap from where it turns to a point it picks (H is a writer's name for its length; R1633), but not the
 breadth of what it reads. This paper works out the geometry that this one restriction leaves. We build on Jaynes's
 principle of transformation groups: what a reader cannot tell apart, it addresses alike. Taking its ignorance to be of
 its own attitude, of the other's size and of which unit relation a reading was divided by, and the sweep to be the
 turning of a rigid bar, the principle selects the uniform turn for that stated ignorance (the turn measured by itself, needing no clock and no
-calculation by the reader), the corner and the drawing at the reader's own breadth, and, through amounts, motivates the
+calculation by the reader), the corner and the drawing at the reader's own thumb, and, through amounts, motivates the
 logarithm past the corner; being situated, at home, removes the translations that Jaynes's chord keeps. We begin with
 the readers themselves. What a reader knows of two breadths sets one of five situations (with more parties, one entry
 per party), and these give three vantages, a writer's and two readers', all standing on one baseline, the circle of
@@ -36,7 +36,7 @@ distance of its foot only when shore and sea are drawn at one length, and Mercat
 only because it stretches north–south as much as east–west, giving up only size, a zoom. The drawing is not a claim
 about the mountain. Its true size is a separate number, which one observation does not give; the reader's best estimate
 of it is the median of what it knows, and correcting the estimate moves every amount by the same number of levels and
-redraws nothing. Nor is the reader's own breadth a measurement: H is the value it chooses to start from, every value
+redraws nothing. Nor is the reader's thumb a measurement: it is set by the point picked (H its writer's name), every size
 gives the same circle, and its size sets only the zoom, fine near for a small H and fine far for a large one. The
 geometry needs that value and a shape, and the shape is set by how many unit relations the system includes: two give the
 circle, three the sphere. Inside the corner the reader can lay out its readings in proportion; past it, if no scale is
@@ -70,7 +70,7 @@ A writer states a thing in amounts. A blueprint shows every line at its true len
 nor away from anyone, and the equation h² + v² = 1 holds all its points at once. To make either, the writer needs the
 true breadths, and gets them by walking the complete object, or by carrying in an amount someone measured beforehand. A
 reader needs neither. An eye, an instrument or a person counting stands somewhere. It has its own scale, its own
-breadth, a value it chooses to start from rather than a size it has measured, and it does not know the breadth of what
+thumb, set by the point it picks rather than a size it has measured, and it does not know the breadth of what
 it reads.
 
 This paper asks what geometry such a reader needs when it does not know the complete object. Our thesis is this:
@@ -87,7 +87,7 @@ found there.
 
 **What is new, and what is not.** That coordinates depend on the observer is old: a coordinate system is a choice, and a
 change of coordinates changes every coordinate. What is new here is where this reader's scheme comes from: it is built
-from the relations available at its standpoint, its own breadth and what it can relate to it, before any payload
+from the relations available at its standpoint, its own thumb and what it can relate to it, before any payload
 arrives. Three things then have to be kept apart:
 - the *object*, whatever exists independently of any reading of it;
 - the *address*, the place in the reader's scheme at which something can be met;
@@ -107,7 +107,7 @@ answer to Bertrand's chord drawn at random in a circle, posed so that turning, r
 nothing. We apply the method to a reader that stands somewhere, with a group we choose as its ignorance: turns of its
 bar, rescalings of the other party's size, and the exchange of the two unit relations. Given that the sweep is the
 turning of a rigid bar, the measures these leave unchanged give much of this paper's geometry: the uniform turn and its
-Cauchy, the corner, and the drawing at the reader's own breadth; carried to amounts, the same indifference to scale
+Cauchy, the corner, and the drawing at the reader's own thumb; carried to amounts, the same indifference to scale
 motivates the logarithm past the corner (§2). What is ours is the choice of group, the near field, and the reading of
 the measure as the reader's addresses rather than its belief.
 
@@ -118,7 +118,7 @@ change the rings, and swapping the rings for others does not change the fingers.
 mathematics of the fingers alone, and the main result is that one well-known distribution, the Cauchy, is entirely
 fingers.
 
-Your thumb is your own breadth, H: the one measure you hold up, chosen because it is to hand, not because it measures
+Your thumb is your own measure, the gap from where you stand to a point you pick (H is a writer's name for its length): the one measure you hold up, there because it is to hand, not because it measures
 anything. The mountain you look at has a breadth of its own, V*, which you may not know. If you know the mountain's
 size, you hold the writer's vantage, and the corner is where your thumb equals the mountain, a point you can compute. If
 you do not know it, your thumb is the only measure you have, so you set the mountain equal to your thumb, V = H, and
@@ -148,10 +148,10 @@ ratios the reader lacks. The three read the same thing differently: a line of tr
 to the payload reader and 2/π to the address reader (a mean over its directions, taken by whoever adds them; §3.4). That is why the vantages are named so: the names follow the sweep.
 The writer knows the line as 1; each reader holds one hemisphere and reads it as π/2 or 2/π; the two hemispheres
 together, as the writer holds them, give back the 1, as the product of the two readings, π/2 · 2/π = 1, not their
-difference. What they give back is the baseline, the reader's own H measured in H (§10, step 3), not the other party's
+difference. What they give back is the baseline, the reader's own thumb measured in thumbs (§10, step 3), not the other party's
 true breadth. The limits are the same for every line, so they carry no size: from one standpoint the two reads give the
 writer's whole, at no particular size. Its true size needs parallax: a second standpoint, the walk between the two a
-baseline in the reader's own H, places at V*/H what both standpoints see and can match, while its parallax stays above
+baseline in the reader's own thumbs, places at V*/H what both standpoints see and can match, while its parallax stays above
 the reader's resolution (Proposition 11; §10, step 6); hidden faces and unmatched points stay unplaced. One amount
 carried in writes it in a shared unit. Each step adds what the one before could not: the frame from one standpoint, the size in H from
 two, the unit from one amount more. The true breadth is had only with both hemispheres in hand, which no single
@@ -172,7 +172,7 @@ writer's vantage as if a single observation held it. Section 3 sets out the read
 - What a reader knows of the two breadths sets its situation, one of five, and the situations give three vantages, a
   writer's (dual-hemispherical) and two readers' (hemispherical: the payload reader and the address reader), all on the
   baseline of situation 1, each with its own geometry and its own reading of a line of true breadth 1. A situated reader
-  can divide only by its own breadth, and what it lacks is a single number (§3).
+  can divide only by its own thumb, and what it lacks is a single number (§3).
 - Every sweep between two parties turns over at one point, the corner v = h, the only point left fixed when the two
   parties are exchanged. Near and far are one geometry, read from either side of it (§4).
 - A reader that holds one breadth must assign the other party a breadth in its own unit. For the sweep to be a turn,
@@ -234,8 +234,8 @@ relativity's sky (§7.8), in its terms; it makes no new claim about physics, per
 whole, none of it, all of it, or anything in between, such as the fraction of a day gone or the part of a road
 behind. A relation requires two unit relations, one for each party. Draw one horizontally and one
 vertically and call them h and v. They have no units, and neither knows the other's whole. The wholes they relate to are
-the *breadths* H and V, written in uppercase with the amounts. Neither is a measured size. The reader's breadth H is
-the one value it chooses to start the system, its thumb in the picture of §1: any value will do, and which one it chooses sets
+the *breadths* H and V, written in uppercase with the amounts. Neither is a measured size. H is a writer's name for the
+length of the reader's thumb (§1), the gap from its pivot to the point it picks; the read has the thumb, not H: any length will do, and the one the picked point gives sets
 only the zoom (§8). The other's breadth V is the length at which the reader draws the other party's whole, the
 mountain it looks at; the other party's true size, an amount the reader does not have, is written V*. h is the
 reader's side of a relation. A circle has two unit relations, h and v; a sphere has three, h, v and v₂. How many a
@@ -285,7 +285,7 @@ sweeps of §3.4 are two such drawings, not the only ones.
 The sum also shows where a reader stands. The triangle holds every way the breadths can share a whole. A system's true
 breadths, taken as shares of their whole, would be one point of it, and no common unit moves that point; but finding it
 needs the true breadths, which are amounts, and normalizing the unit relations by their sum does not supply them. A
-situated reader does not have that point. It chooses H, which sets only
+situated reader does not have that point. It has its thumb (written H), which sets only
 its zoom (§8), and draws every other party at it, V = V₂ = H: equal shares, the triangle's centre (⅓, ⅓, ⅓), which is
 the triple corner, where every pair is at its corner. The rest of the geometry follows from that drawing. The true point
 lies off the centre by the two ratios the reader lacks, V*/H and V₂*/H (§3.8); amounts brought from outside move the
@@ -353,7 +353,7 @@ the two unit relations the reading was divided by. We take its ignorance of thes
    relation and no reading changes;
 3. the *exchange* of the two unit relations, v ↔ h, which sends a reading to its reciprocal and θ to 90° − θ
    (Proposition 1): nothing in a reading says which of the two it was divided by. It acts on readings and on drawings,
-   not on κ: the reader holds H and not V*, and the two breadths cannot be swapped without changing what it knows. That
+   not on κ: the reader has its thumb (written H) and not V*, and the two breadths cannot be swapped without changing what it knows. That
    the other is as likely to be larger as smaller, κ and 1/κ alike, is a separate premise, used only for the estimate of
    the size (Proposition 13(c)).
 
@@ -390,7 +390,7 @@ unimodular and the measures unchanged by composing on the left and on the right 
   to scale motivates premise (S) of §6, which gives the logarithmic lay past the corner (Proposition 4): the bridge is
   the amount, and (S) stays a premise (§11.2, question 1). The lay and the uniform turn are different measures on the
   same reading: the uniform turn is how a sweep steps through attitudes, the lay how the reader places far readings,
-  taken as amounts at V = H, past its own breadth.
+  taken as amounts at V = H, past its own thumb.
 - *The exchange's fixed point*: v = h, θ = 45°, the corner (Proposition 1).
 
 **Sweeping from zero.** The reader reaches its directions only in order. A sweep starts at zero, the direction the
@@ -427,7 +427,7 @@ realistic state of knowledge, but the invariant measure of the parameter space, 
 is known (1968). Norton (2008) goes further: complete ignorance is not a probability distribution at all, and
 indifference and the invariance of ignorance look paradoxical only when it is taken to be one. Here the measure is not
 built on: it is the reader's addresses, laid before anything arrives, and its main consequence is that the Cauchy
-belongs to the addresses and not to the payload (§7). The third is the near field: within its own breadth the reader
+belongs to the addresses and not to the payload (§7). The third is the near field: within its own thumb the reader
 holds a length, and no position within it is preferred, so equal differences within H get equal room, which is
 proportion (an indifference within the near field, not a translation of home, which stays where it is); the proportional
 and logarithmic lays meet at the exchange's fixed point, where their spacings agree once the logarithm's constant is
@@ -493,7 +493,7 @@ reader lands in one situation and no reader lands in two: the five are exhaustiv
 like a sixth reduce to these.
 - *V known only within bounds, or as a distribution,* is situation 3 or 4 with its one missing number known that way
   (§3.8). Its best estimate is then the corner of the bounds, or the median (Proposition 13).
-- *H unknown* leaves no reader at all: H is the reader's own breadth and is always held. Situation 0 is H with no h.
+- *H unknown* leaves no reader at all: H names the reader's thumb, and a read always has its thumb. Situation 0 is H with no h.
 - *A reader that reads in patches* holds each patch at once and takes the patches in order; that is its holding, and
   each look is 3 or 4 by what it receives, amounts or directions.
 - *A system that changes kind* moves its reader from one situation to another over time (§3.5); at any one look the
@@ -508,7 +508,7 @@ like a sixth reduce to these.
 - *A reading of an area, or of any other power of the relation,* (v/h)^p with p > 0, keeps the order, the corner, the
   reciprocal and the median, and only rescales the levels by p.
 
-**Thumb and mountain.** Call the reader's breadth H its thumb and the other's breadth V the mountain. If the reader
+**Thumb and mountain.** Call the reader's measure its thumb (a writer writes its length H) and the other's breadth V the mountain. If the reader
 knows the mountain's size, it holds the unsituated view: thumb and mountain are both in hand, and the corner, where the
 thumb equals the mountain (v·V = h·H), is computed. If it does not know the mountain's size, it is situated, and the
 only measure it has to give the mountain is its thumb: it sets V = H, mountain equals thumb (§5), and reads the mountain
@@ -583,7 +583,7 @@ With n other parties a situation is n entries, one per party, and the rule is th
 
 ### 3.2 Which division a reader can make
 
-A reader turns a pair of breadths into a reading by dividing, and there are two ways to divide: by its own breadth, or
+A reader turns a pair of breadths into a reading by dividing, and there are two ways to divide: by its own thumb, or
 by the whole, taken as a sum or as a length. Which one a reader can make is its situation.
 
 | divide both by | (H, V*) lands at | which lies on | needs |
@@ -592,7 +592,7 @@ by the whole, taken as a sum or as a length. Which one a reader can make is its 
 | the sum, H + V* | (H, V*)/(H + V*) | the chord h + v = 1: bounded | H and V* |
 | the whole, √(H² + V*²) | (cos θ, sin θ) | the quarter circle: bounded | H and V*, and Euclidean length |
 
-A situated reader has H, which it chose, and not V*, so it cannot form the whole; it can only divide by H, measuring everything in
+A situated reader has its thumb (written H), set by the point it picked, and not V*, so it cannot form the whole; it can only divide by H, measuring everything in
 thumbs. Every system it reads lands
 on one unbounded line, at its ratio, with the scale gone and a horizon at the far end. An unsituated view holds both
 breadths and can divide by the whole. Divided by their sum, every system lands on the chord h + v = 1, which needs
@@ -862,7 +862,7 @@ motion between is the sweep, and the hand treats the two alike because they shar
 the situated reader's V = H (§5) is its own hand. Spread the fingers between flat and upright: each finger is an
 address, one ray of the relation. Put a ring on each finger: the ring is what that address holds, the payload. Replace the rings with others, and the sweep from flat to upright is the same sweep,
 each finger the same address.
-- *The thumb is H.* The hand's own measure is its thumb, the reader's breadth, the value it starts from; the mountain it looks at is V. Setting
+- *The thumb is H.* The hand's own measure is its thumb, the gap to the point picked, whose length a writer writes H; the mountain it looks at is V. Setting
   V = H is reading the mountain in thumbs.
 - *The geometry is the hand, not the rings.* Dividing v by h keeps the finger and drops the ring.
 - *The fingers are free; the light draws on them.* The fingers are the geometry of the uniform turn, the Cauchy, and they
@@ -888,7 +888,7 @@ each finger the same address.
   to meet. The sphere is every way a hand could face, its eight octants joined by the writer; no hand holds it.
 
 The same picture without the hand. Every direction the address reader could face, from the point where it stands, makes
-a sphere round that point: the directions themselves, drawn at H (its radius is H, a value chosen, not an amount), the
+a sphere round that point: the directions themselves, drawn at H (its radius is H, the thumb's length in a writer's name, not an amount), the
 same in every world. What arrives along each direction paints that point. The paint is the payload; no distance is on
 these directions, and of two things on one line the nearer paints the point. The address reader need send nothing. It
 receives what the world puts there, and it never holds the sphere whole: it holds an octant or a patch at once, or turns
@@ -959,7 +959,7 @@ alike, f(1/x) = 1 − f(x). Then f(1) = ½, and f maps the near side below ½ an
 (b) At x = 1 the condition reads f(1) = 1 − f(1); the rest follows from monotonicity. ∎
 
 Part (b) assumes the reading is *reciprocal-symmetric* (log-symmetric, as Jones 2008b has it): it treats the two sides
-alike, although the reader's knowledge does not, since it knows H and not V. Without that symmetry a bounded reading
+alike, although the reader's knowledge does not, since it has its thumb (written H) and not V. Without that symmetry a bounded reading
 such as x/(2 + x) has its middle at x = 2. Reciprocal-symmetric readings include the line's share v/(v + h) = x/(1 + x)
 and the arc's v²/(h² + v²) = x²/(1 + x²).
 
@@ -1137,8 +1137,8 @@ We assume three things.
 - **(P0)** A relation requires two unit relations, one for each party, each relating it to an assigned breadth: h to
   H, v to V. Assigned is not known: v lies in [0, 1] however large the party truly is, but it must relate to
   something.
-- **(P1)** A situated reader chooses exactly one breadth, H, the value it starts from, and holds no whole of the system.
-  H is not a measured size, and any H will do.
+- **(P1)** A situated reader has exactly one thumb, the gap from its pivot to a point it picks (H, a writer's name for its
+  length), and holds no whole of the system. H is not a measured size, and any H will do.
 - **(P2)** A level carries no measure: nothing on it but its two ends, their order and the reciprocal between them.
 
 **Proposition 3 (the reader's circle).** Under (P0) and (P1):
@@ -1146,7 +1146,7 @@ We assume three things.
 (a) the reader must assign V in its own unit, V = cH for some c > 0, and no unit relation and no single reading
 depends on c;
 
-(b) with V = H, the corner lies at distance 1 from home, whatever H was chosen;
+(b) with V = H, the corner lies at distance 1 from home, whatever length the thumb has;
 
 (c) if the attitudes of the relation are turns of one rigid bar, the relation traces the unit circle h² + v² = 1;
 
@@ -1202,7 +1202,7 @@ one bar, (c). The H starts it: some H is needed, but by (b) every H gives the sa
 value sets only the zoom, which things fall in the near field and are read finely (§8). No party's true size enters
 the geometry.
 
-**What V = H means.** Setting V = H is a rule of representation: the reader uses its own breadth as the unit for the
+**What V = H means.** Setting V = H is a rule of representation: the reader uses its own thumb as the unit for the
 other party. It sets the mountain equal to its thumb because its thumb is the only measure it has. It is not a claim
 that the mountain is the size of a thumb. Where it is not, every amount the reader reads is off by V*/H, the
 number of thumbs the mountain really is (§9). The rule constructs a relation calibrated in one unit and discovers nothing about the world.
@@ -1255,7 +1255,7 @@ triple corner is h = v = v₂ = 1, the point (⅓, ⅓, ⅓) of the simp
 Neither choice can be declined. Without a breadth for the other party there is no relation (part (a)). An H that
 favours no value is one taken to its ends, 0 or ∞. There the reader's lay becomes one of the rulers of Proposition 14
 that favour no amount. It has no corner, and a reader with finitely many addresses loses what it reads: all of it
-falls into the first address, or past the levels held (§9). So some H must be chosen; which one sets only the zoom.
+falls into the first address, or past the levels held (§9). So some thumb must be had, set by a picked point; which length sets only the zoom.
 The estimate of the true size is not left open either: with nothing known either way, it is H itself (Proposition
 13(c)).
 
@@ -1463,7 +1463,7 @@ things arrive at them is up to the world. If what arrives is spread uniformly in
 are (§7.1, §7.8), the far share h/v has density proportional to 1/(1 + (h/v)²), so the arrivals thin toward the corner
 by 1.6 to 1 across the first doubling past it, 1.18 across the second and 1.05 across the third. That unevenness belongs
 to the payload, not to the addresses. The two measures are different things on the same reading: the lay places far
-readings, taken as amounts at V = H, past the reader's own breadth, and a uniform turn is how a sweep steps through
+readings, taken as amounts at V = H, past the reader's own thumb, and a uniform turn is how a sweep steps through
 attitudes. When the uniform turn is the reader's own sweeping, its law is the law of the reader's sweep, the addresses
 of §7; when it is the sources' spread, it is the world's.
 
@@ -1614,7 +1614,7 @@ from the known law to what it needs, each step is forced by the one before.
 4. With V = H the sweep is one rigid bar turning, and it traces the unit circle (Proposition 3(c), (e)).
 
 So V = H is not a convenience laid over the Cauchy. It is what the Cauchy requires, and, forward through Proposition 3
-and parts (a) to (c), it is also enough. Every link of the chain, from the reader's one breadth to the Cauchy and back,
+and parts (a) to (c), it is also enough. Every link of the chain, from the reader's one thumb to the Cauchy and back,
 passes through V = H.
 
 **Proposition 5, continued: two familiar pictures.** The best-known pictures of a turn laid out on a straight line
@@ -2248,9 +2248,9 @@ expands in the reading q_i/r: 1/|r − r_i| = Σ_l (q_i^l / r^(l+1)) P_l(cos γ_
 
 This is level of detail by distance, with the corner as its seam.
 
-**H is a zoom, not an escape.** H is not a measured size: it is the value the reader chooses to start the system
-(P1), and nothing in the geometry fixes it. Any H gives the same circle and corner, so a reader could choose a very large H and hold
-everything it will ever look at in the near field, at true scale, with no logarithm. The cost is the level of detail.
+**H is a zoom, not an escape.** H is not a measured size: it is the length of the thumb the picked point sets
+(P1), and nothing in the geometry fixes it. Any H gives the same circle and corner, so a point picked very far, a very large H, would put
+everything the reader will ever look at in the near field, at true scale, with no logarithm. The cost is the level of detail.
 With finitely many addresses spread uniformly over a very large H, everything at the reader's own scale falls within the
 first address and becomes a point. A small H holds the small at true scale and the large logarithmically; a large H
 holds the large and loses the small. There is always something smaller than any H's first address, as there is always
@@ -2392,7 +2392,7 @@ together; one wedge of the sphere lands on the three faces that meet at one corn
 §2, scaled by e. Every point inside the cube but its centre is t times its surface point for exactly one t in (0, 1], a
 unit relation: the cube's interior is held in proportion. So the pair (u, t) addresses every point of the cube, and it
 is the same pair at every extent. The point itself, in amounts, is e times it. A reader that holds the addresses and not
-e has the cube up to scale, as Proposition 8(a) says it must; it draws the cube at its own breadth, which is V = H
+e has the cube up to scale, as Proposition 8(a) says it must; it draws the cube at its own thumb, which is V = H
 again, right as addresses and off as amounts by the true e/H. Each face is the plane of the readings against one
 denominator, so a sphere swept uniformly lays the Cauchy of Proposition 5(e) on it: a face's middle quarter by area
 takes 38% of the face's directions, and its centre is 3^(3/2) ≈ 5.2 times as dense as its corners.
@@ -2484,7 +2484,7 @@ between log V₋ and log V₊. (b) E|X − m| is least when m is a median of X. 
 since medians commute with increasing maps, as order does (Theorem 6(b)). (c) The bounds are then H/R and H·R, whose
 geometric mean is H, and log(V*/H) has median 0. ∎
 
-So for a reader whose knowledge is symmetric in levels about its own breadth, the best estimate of the true size is its
+So for a reader whose knowledge is symmetric in levels about its own thumb, the best estimate of the true size is its
 own breadth, the same as the drawing; otherwise it is the median of what the reader knows. The drawing V = H is
 required; the estimate is chosen, and this is how to choose it. The result rests on measuring error by order or in
 levels, the same premise of no preferred scale as (S). Levels are what the reader's ignorance of the size leaves: an
@@ -2493,7 +2493,7 @@ function of |ln(κ/ĉ)|, the error in levels, and with absolute loss in levels t
 (§11.1). As a distribution, dκ/κ restricted to the bounds has its median at √(V₋·V₊)/H, the same estimate (§2).
 
 **Designating and sizing.** Two acts are easily run together, and only one of them is a guess.
-- *Designating* the other party, as (P0) requires, and drawing it at the reader's own breadth, V = H, as the turn
+- *Designating* the other party, as (P0) requires, and drawing it at the reader's own thumb, V = H, as the turn
   requires (Proposition 3(e)), gives the reader its geometry: the unit relations, the corner, the circle, the sweep, and
   the Cauchy of §7. It asserts nothing about the world, since a unit relation lies in [0, 1] however large the other
   breadth is, and it costs nothing. A reader that will not designate a second party has no relation and nothing to
@@ -2518,8 +2518,8 @@ the levels keep their widths. The structure was never wrong, only where it sat, 
 into place.
 
 **What a unit is, and why a reader needs one.** Proposition 8(a) says more than that the scale is hidden. A reader
-whose world and own breadth are scaled together receives the same readings, so no reading contains a unit and none
-needs one. A reader alone has a unit anyway: its own breadth. It reads the mountain in thumbs, and since it compares
+whose world and own thumb are scaled together receives the same readings, so no reading contains a unit and none
+needs one. A reader alone has a unit anyway: its own thumb. It reads the mountain in thumbs, and since it compares
 its readings only with each other, the thumb serves. Nothing it does would change if its thumb were twice as long and
 the world with it.
 
@@ -2530,19 +2530,19 @@ value would be idle; with finitely many, the reader needs a value suited to what
 reads are amounts. So even a reader alone needs its unit for something, and the unit's value is where the scale of the
 world first reaches it: not in its readings, which no unit changes, but in how it lays them.
 
-A unit is needed again when amounts pass between readers. Two readers, each counting in its own breadth, give one amount x as
+A unit is needed again when amounts pass between readers. Two readers, each counting in its own thumbs, give one amount x as
 x/H_A and x/H_B, and the factor between them, H_A/H_B, is read by neither alone. A shared fact supplies exactly that
 factor and nothing more (Proposition 7), and one amount supplied from outside fixes every amount the readings link to it
 (Proposition 8(b)). That is what a unit is: a relation measured beforehand, between something both readers can read
 and a notch agreed to count as 1, or between two kinds of amount, as five ounces to a foot. It carries in the one ratio
 no reading supplies. Any such thing
 serves: a body, a stick, one reader's thumb made public. A reader then sends an amount as a count of the agreed unit,
-x = r_A·H_A, and the other takes it back into its own breadth, r_B = x/H_B. The round trip is one factor,
+x = r_A·H_A, and the other takes it back into its own thumbs, r_B = x/H_B. The round trip is one factor,
 r_B = r_A·(H_A/H_B), and where the two breadths are equal the reading passes unchanged. The foot, the cubit and the
 metre each began as one body or one object made into a public notch.
 
 **Two ways to represent a thing.** A thing can be given in terms of something else in view: a reading, the ratio of
-two amounts read at once, or an amount in the reader's own H. Such a representation carries no unit, and it is
+two amounts read at once, or an amount in the reader's own thumbs. Such a representation carries no unit, and it is
 geometric: no change of unit touches it (Proposition 8(a)). Or it can be given in terms of a unit agreed beforehand, as
 a count of a notch both readers can read. That is still a ratio, but its second term is not in the reading; it was
 measured beforehand and carried in, and that is where physics enters. Of the unitless values, the geometry fixes some:
@@ -2551,7 +2551,7 @@ a dimensionless constant of physics: geometric in kind, but found, not derived. 
 division, since only unitless groups of amounts enter a law (Buckingham 1914).
 
 So three numbers are easily confused, and the geometry needs none of them:
-- the reader's own breadth H, which it chooses for itself and which only moves what sits at its corner, and so what
+- the reader's own thumb, written H, set by the point picked and not chosen, which only moves what sits at its corner, and so what
   it reads finely (a zoom, §8);
 - its estimate of the other party's true breadth, ĉH, the one arbitrary number in sizing (above), best set at the median
   of what it knows (Proposition 13); the drawing itself, V = H, is required for the turn and the Cauchy at the corner
@@ -2579,11 +2579,11 @@ at once, the one each sweep faces, which is situations 1 and 2 and which no stan
 (Proposition 8). An observer writes by carrying in what it did not read, a shared unit or an amount from outside, and
 the writer's vantage is where that writing is done: the whole walked or carried in, not one place anyone stands. Reading
 is free: the geometry supplies every ratio. Writing must discover the breadths, and every breadth it finds is an amount
-from outside the readings (Proposition 8(b)), found by movement or by interaction. Movement takes the reader's own H as
-a baseline: walked once, it gives the other's true size in the reader's own breadth, V*/H (§10, step 6). Interaction
+from outside the readings (Proposition 8(b)), found by movement or by interaction. Movement takes the reader's own thumb as
+a baseline: walked once, it gives the other's true size in the reader's own thumbs, V*/H (§10, step 6). Interaction
 takes in what another has measured: a shared unit, a known kind, a constant measured beforehand, and writes in a breadth
 both can read. Counted, the steps are one each: from one standpoint nothing is written, each thing's size and distance
-free together; one displacement of known length writes every breadth in the reader's own H, and a second adds nothing to
+free together; one displacement of known length writes every breadth in the reader's own thumbs, and a second adds nothing to
 the scale; one number exchanged writes them for another reader; one notch agreed writes them in a public unit. An
 observer is both a reader and a writer: as a reader it needs the unit relations h and v, as a writer the breadths H and
 V, and the value of its own H matters only where its readings meet amounts (the zoom, §8). The one bridge between them
@@ -2798,7 +2798,7 @@ its no-parallax point so that frames taken in different directions join without 
 not a pure turn: the eye sits a distance r in front of the axis it turns about, so a turn through Δ carries it along a
 chord B = 2r·sin(Δ/2), about 14 cm for r = 10 cm and a quarter turn. That chord is a baseline, and by Proposition 11(b)
 it places things out to about B/ε. The parallax comes from the translation inside the turn, not from the turn: in the
-reader's own H the chord sizes things against itself, and to write them in a shared unit the offset r must be known, an
+reader's own thumbs the chord sizes things against itself, and to write them in a shared unit the offset r must be known, an
 amount carried in, here the reader's own build. Two eyes give a baseline with no motion at all. Every route to parallax
 moves the point seen from; a turn alone gives directions.
 
@@ -2973,7 +2973,7 @@ turn. The exchange of the unit relations gives the corner, and, acting on the la
 invariance stated as a rule. The rescalings of the other's size give dκ/κ, and, carried to amounts, motivate premise (S)
 and so the logarithm past the corner (Proposition 4); (S) is still assumed (§11.2, question 1).
 
-Inside the corner the reader holds H as a length, and one more indifference applies: no position within H is preferred,
+Inside the corner the reader has its thumb as a length (written H), and one more indifference applies: no position within H is preferred,
 so equal differences within H get equal room, which is proportion. It is an indifference within the near field, not a
 translation of home, which stays where it is. The two address spaces are then the same principle applied on either side
 of what the reader knows, to different transformations. Their spacings, 1 and k/x, agree at x = 1 only for k = 1, the
@@ -3205,7 +3205,7 @@ too wide to hold in proportion, and why the Cauchy has a median but no mean.
 ### 11.4 What the geometry gives free
 
 The last section left aside whether this is a better way to compute anything. What the geometry does offer engineering
-is narrower and, we think, more useful: a baseline. Once the reader chooses H and draws V = H, some structures follow
+is narrower and, we think, more useful: a baseline. Once the thumb is set by the point picked (H its writer's name) and V = H is drawn, some structures follow
 with no further choice:
 - a zoom, the value of H (§8);
 - a split between near and far, the corner v = h, at 45° only with V = H drawn (§4);
@@ -3250,7 +3250,7 @@ it one that can be asked.
 |---|---|---|
 | h, v, v₂ | unit relations, from 0 to 1 | h relates to H, v to V, v₂ to V₂; a relation requires two, a circle has two, a sphere three; how many a system includes sets its shape |
 | K | the reader's capacity | its whole count of addresses, fixed and prior to H; H splits it, half inside the corner and half past it; the address reader's split is the corner, the payload reader's the zoom; the reader interacts with K, the writer with N (§8) |
-| H | the starting value | the reader's breadth, its thumb: the one value it chooses to start the system, not a measured size; its value sets the zoom (§8) |
+| H | the starting value | the thumb's length, a writer's name (the read has only the thumb, a pivot and a picked point, R1633): not a measured size; its value sets the zoom (§8) |
 | V, V₂ | drawn | the other parties' wholes as the reader draws them, at H (§5) |
 | V* | an amount | a party's true breadth: never read; estimated (§9) or supplied from outside |
 | v/h, h/v | geometry | the reading before and past the corner |
