@@ -172,3 +172,28 @@ of why the errors are underquoted, and nothing of the turn's weight, which needs
 ### Run 2
 
 (Results below this line.)
+
+### Run 2 (12 December 2026; Tom: "do hmd run 2"): E5 killed, E1–E4 not
+
+`runs/hmd/hmd2.py` → `runs/hmd/hmd2.txt`, the same file (sha256 checked), 582 data lines, 556 values of N_σ.
+
+| Law (width free) | ln L | width |
+| --- | --- | --- |
+| Gaussian | −1346.23 | 2.725 |
+| Laplace | −1230.15 | 1.681 |
+| Cauchy | −1241.94 | 0.991 |
+| Student's t, ν free | −1214.68 | 1.287, ν = 2.104 (95%: 1.70–2.64) |
+
+- **E1 not killed.** t over the Gaussian by 131.5.
+- **E2 not killed.** ν̂ = 2.10, Chen, Gott and Ratra's n = 2 on the final list; the Laplace over the Gaussian by 116.1.
+- **E3 not killed.** t over the Cauchy by 27.3; ν = 1 outside the interval. The tail is heavy, but lighter than the
+  turn's.
+- **E4 not killed.** 95.4% of |N_σ| within 6.31 (theirs 7.0, about 71 on 461 values).
+- **E5 KILLED.** Split at 1997.99: the earlier 278 have ν̂ 2.13 and width 1.71, the later 278 ν̂ 2.83 and width 1.04.
+  On this list the later half is both narrower and lighter-tailed, against Bailey's "newest heaviest" across his fields.
+
+**What it shows.** A reproduction (R1598): the final list's error-scaled scatter of H₀ is Student's t with about two
+degrees of freedom (1.7–2.6), as Chen, Gott and Ratra found on its 2003 state, and the Gaussian fails by 131 in ln L.
+That is heavy enough for the mean that declares every σ to fail and the median to hold (R1609, run 1), and lighter than
+the turn's Cauchy, which the framing did not claim here (no isotropic pair). Bailey's trend across fields does not hold
+within this one list: its later values scatter less, relative to their quoted errors, and with lighter tails. Kind Q.

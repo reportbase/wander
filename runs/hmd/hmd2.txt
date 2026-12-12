@@ -1,0 +1,18 @@
+sha256 072d2180bf11ef182023898ee1a503ca145908fc9c38d58790c741b4d73a3643
+data lines 582 | median 68.0
+N_sigma values 556
+  gauss    lnL   -1346.23  w 2.7246
+  laplace  lnL   -1230.15  w 1.6809
+  cauchy   lnL   -1241.94  w 0.9908
+  t        lnL   -1214.68  nu 2.1037  w 1.2869
+  nu 95% interval (profile, dlnL 1.92): 1.703 to 2.638
+E1: t over Gaussian 131.5
+E2: nu 2.104; Laplace over Gaussian 116.1
+E3: t over Cauchy 27.26; nu = 1 outside [1.703, 2.638]
+E4: 95.4th percentile of |N_sigma| 6.31
+E5: median date 1997.990; earlier 278 nu 2.128 (w 1.706); later 278 nu 2.825 (w 1.040)
+E1: not killed
+E2: not killed
+E3: not killed
+E4: not killed
+E5: KILLED
