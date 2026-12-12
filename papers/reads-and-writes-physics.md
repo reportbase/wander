@@ -129,7 +129,7 @@ The reproductions are the baseline, not the finding. With the numbers got again,
 part: the single hemispherical vantage (the read, one standpoint, slopes, the median) and the dual one (the shape held
 whole, V declared equal to H, the mean). They part by what each needs: a total, π, a V, a record. A read's operations
 close without π, and so does the total: the relation space the thumb sets up, integrated on the chord, is 1.5707963…, with
-no π and no vertical declared, π/2 only its name in the angle's chart (R1633). One read has no scale; the SHV builds scale
+no π, the vertical reached at h = 0 and nothing declared, π/2 only its name in the angle's chart (R1633). One read has no scale; the SHV builds scale
 from several reads (parallax, a carried link), where the DHV has it by definition, V = H the radius of one sphere held
 whole, and so reconciles discrete, scaled things with continuous, scale-free observation in one figure (R1634, R1635); a shot and a flock run with no trigonometric call; a cluster's distance from noisy parallaxes is found
 by the median with no declaration, where a per-star distance with a mean needs a declared prior and, where the parallax
@@ -393,7 +393,7 @@ the chord's weight a change of variable, barycentric coordinates its classical n
 **One weight, one total, π only in the angle's chart** (R1619, R1633; FRM part D) [exact]. The chain rule carries the turn's weight from chart to chart:
 1/(1 + s²) per unit slope, 1/(h² + v²) on the chord, 2/(1 + t²) on the arc by half-slope, and 1 on the angle. The
 integral from horizontal to vertical is the same in every chart, the one quantity no chart changes: 1.5707963…, had in
-rational terms with no vertical declared (the chord's ∫₀¹ dh/(h² + v²); or, by the exchange and tangent addition, twice the
+rational terms, the vertical reached at h = 0 and nothing declared (the chord's ∫₀¹ dh/(h² + v²); or, by the exchange and tangent addition, twice the
 rational series for the turns of slopes 1/2 and 1/3, Euler's split, exact in fractions to sixteen digits at forty terms),
 and named π/2 only in the angle's chart (R1633). The angle is the only chart with a flat weight and the only one with a
 transcendental coordinate, θ = arctan s: the DHV pays π at every point; the rational charts have the total as that
