@@ -1,0 +1,65 @@
+gaiadr3-zeropoint 0.1.0; k fixed at 1.1
+
+== NGC 6397: rows 37209, members 21009; d_ref 2.392 kpc; prior side long; members with no Bailer-Jones distance 0
+ bin f [0,0.1): N 554 (with Bailer-Jones 554)
+  read coverage 67.33%; reaches inf 0.00% (predicted 0.00%); Bailer-Jones coverage 62.64%; median width in ln d: read 0.152 (finite ones, 100.0% of the bin), BJ 0.136; members with plx <= 0: 0
+  S2: reaches inf 0.00% vs 0.00% (tol 3.00) -> ok
+  S3: BJ coverage 62.64% within 15 of the read's 67.33% -> ok
+ bin f [0.1,0.2): N 2381 (with Bailer-Jones 2381)
+  read coverage 69.09%; reaches inf 0.04% (predicted 0.00%); Bailer-Jones coverage 59.18%; median width in ln d: read 0.333 (finite ones, 100.0% of the bin), BJ 0.323; members with plx <= 0: 0
+  S2: reaches inf 0.04% vs 0.00% (tol 3.00) -> ok
+ bin f [0.2,0.5): N 6682 (with Bailer-Jones 6682)
+  read coverage 67.40%; reaches inf 6.38% (predicted 6.38%); Bailer-Jones coverage 50.57%; median width in ln d: read 0.701 (finite ones, 93.6% of the bin), BJ 0.735; members with plx <= 0: 69
+  S1: read coverage 67.40% in [62, 74] -> ok
+  S2: reaches inf 6.38% vs 6.38% (tol 3.00) -> ok
+ bin f [0.5,1): N 5604 (with Bailer-Jones 5604)
+  read coverage 66.97%; reaches inf 36.88% (predicted 37.92%); Bailer-Jones coverage 45.27%; median width in ln d: read 1.208 (finite ones, 63.1% of the bin), BJ 0.992; members with plx <= 0: 558
+  S1: read coverage 66.97% in [62, 74] -> ok
+  S2: reaches inf 36.88% vs 37.92% (tol 3.00) -> ok
+ bin f [1,2): N 4256 (with Bailer-Jones 4256)
+  read coverage 67.53%; reaches inf 59.94% (predicted 62.71%); Bailer-Jones coverage 46.64%; median width in ln d: read 1.494 (finite ones, 40.1% of the bin), BJ 1.118; members with plx <= 0: 1014
+  S1: read coverage 67.53% in [62, 74] -> ok
+  S2: reaches inf 59.94% vs 62.71% (tol 3.00) -> ok
+  S3: BJ coverage 46.64%, |minus 68| > 15 -> ok
+  S4: of 2271 BJ misses, 93.7% on the prior's side -> ok
+ bin f [2,inf): N 1532 (with Bailer-Jones 1532)
+  read coverage 69.32%; reaches inf 73.30% (predicted 74.35%); Bailer-Jones coverage 52.42%; median width in ln d: read 1.650 (finite ones, 26.7% of the bin), BJ 1.192; members with plx <= 0: 528
+  S1: read coverage 69.32% in [62, 74] -> ok
+  S2: reaches inf 73.30% vs 74.35% (tol 3.35) -> ok
+  S3: BJ coverage 52.42%, |minus 68| > 15 -> ok
+  S4: of 729 BJ misses, 94.7% on the prior's side -> ok
+  S1: spread of read coverage over judged bins f >= 0.2: 2.35 points -> ok
+ members with plx <= 0: 2169; their BJ r_med_geo median 5.645 kpc, 16-84% of those medians 4.696-6.723 kpc
+
+== 47 Tuc: rows 114760, members 58529; d_ref 4.550 kpc; prior side short; members with no Bailer-Jones distance 0
+ bin f [0,0.1): N 844 (with Bailer-Jones 844)
+  read coverage 55.92%; reaches inf 0.00% (predicted 0.00%); Bailer-Jones coverage 49.76%; median width in ln d: read 0.139 (finite ones, 100.0% of the bin), BJ 0.128; members with plx <= 0: 0
+  S2: reaches inf 0.00% vs 0.00% (tol 3.00) -> ok
+  S3: BJ coverage 49.76% within 15 of the read's 55.92% -> ok
+ bin f [0.1,0.2): N 970 (with Bailer-Jones 970)
+  read coverage 66.19%; reaches inf 0.00% (predicted 0.00%); Bailer-Jones coverage 60.41%; median width in ln d: read 0.323 (finite ones, 100.0% of the bin), BJ 0.277; members with plx <= 0: 0
+  S2: reaches inf 0.00% vs 0.00% (tol 3.00) -> ok
+ bin f [0.2,0.5): N 13353 (with Bailer-Jones 13353)
+  read coverage 66.94%; reaches inf 7.98% (predicted 7.80%); Bailer-Jones coverage 64.92%; median width in ln d: read 0.750 (finite ones, 92.0% of the bin), BJ 0.544; members with plx <= 0: 167
+  S1: read coverage 66.94% in [62, 74] -> ok
+  S2: reaches inf 7.98% vs 7.80% (tol 3.00) -> ok
+ bin f [0.5,1): N 17576 (with Bailer-Jones 17576)
+  read coverage 65.59%; reaches inf 39.83% (predicted 38.69%); Bailer-Jones coverage 61.62%; median width in ln d: read 1.217 (finite ones, 60.2% of the bin), BJ 0.729; members with plx <= 0: 2144
+  S1: read coverage 65.59% in [62, 74] -> ok
+  S2: reaches inf 39.83% vs 38.69% (tol 3.00) -> ok
+ bin f [1,2): N 16271 (with Bailer-Jones 16271)
+  read coverage 66.47%; reaches inf 64.43% (predicted 62.91%); Bailer-Jones coverage 46.47%; median width in ln d: read 1.485 (finite ones, 35.6% of the bin), BJ 0.864; members with plx <= 0: 4533
+  S1: read coverage 66.47% in [62, 74] -> ok
+  S2: reaches inf 64.43% vs 62.91% (tol 3.00) -> ok
+  S3: BJ coverage 46.47%, |minus 68| > 15 -> ok
+  S4: of 8710 BJ misses, 98.4% on the prior's side -> ok
+ bin f [2,inf): N 9515 (with Bailer-Jones 9515)
+  read coverage 67.72%; reaches inf 75.78% (predicted 74.78%); Bailer-Jones coverage 25.24%; median width in ln d: read 1.654 (finite ones, 24.2% of the bin), BJ 0.993; members with plx <= 0: 3729
+  S1: read coverage 67.72% in [62, 74] -> ok
+  S2: reaches inf 75.78% vs 74.78% (tol 3.00) -> ok
+  S3: BJ coverage 25.24%, |minus 68| > 15 -> ok
+  S4: of 7113 BJ misses, 99.4% on the prior's side -> ok
+  S1: spread of read coverage over judged bins f >= 0.2: 2.14 points -> ok
+ members with plx <= 0: 10573; their BJ r_med_geo median 3.794 kpc, 16-84% of those medians 2.525-5.855 kpc
+
+kills: none
