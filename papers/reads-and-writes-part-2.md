@@ -10,7 +10,7 @@ changed. The section numbers are the paper's, so §6 to §12 cited anywhere mean
 
 **Parallax is the passage from a read to an extent.** One standpoint gives directions and a frame, and no size: every
 ghost of the room, twice as far and twice as large, gives the same readings. A second standpoint adds the step between
-the two. Two standpoints held at once, as two eyes are, need nothing kept and nothing counted; one standpoint moved
+the two. Two standpoints held at once need nothing kept and nothing counted; one standpoint moved
 needs the earlier look kept, in a write, and the step taken, a write. Each point, matched in both looks, is two rays crossing, and its distance comes out of the crossing, in the step's
 length. More standpoints give every extent seen. This is how an observer reconstructs the shape of the dual hemispherical vantage's cube,
 in its own stride; the cube in metres needs the stride counted in metres, an amount (§7).
@@ -75,7 +75,7 @@ own corner (the edges a quarter turn apart in the DHV's drawing). At the foot s 
 a mountain is walking from home toward the horizon, and the two corners are far apart: the thumb's at d_c = V\*·L/H
 (thirty breadths off for a thumb of 2 cm at 60 cm), the mountain's own at half a breadth, sixty times nearer.
 
-Laid in order, the reads take in the turn at two paces. Counted in ratios, every halving of the distance, the span grows
+Laid in order, the reads take in the turn at two paces. Counted in ratios, every halving of the distance, the span (in the DHV's degrees, R1577) grows
 most about the mountain's corner and alike either side: from eight half-breadths off to an eighth of one, 14°, 28°, 53°,
 90°, 127°, 152°, 166°, the gains 14°, 25°, 37°, 37°, 25°, 14°. Per unit of x = ln(V\*/2d) the turn taken in is sech x, the
 distance heat of §5 with the half-breadth as the thumb. Counted in distance walked, ℓ, with dℓ = −dd, it is
@@ -138,14 +138,14 @@ left come to zero, the walk's −1, reached by a count and approached by a ratio
 read; what makes it a touch is the write: the reach aimed, the hand's place kept, the distance counted. Those are
 temporary writes, the parallax's working parts. Each is needed while the touch is managed and none is in what it gives,
 one number, how far in, as the middle denominators of a tower are in none of its ends ("A tower of extents"). Touch
-guided by looking is parallax; touch with the eyes shut is not, since there are no reads to join, only moves counted and
+guided by reads is parallax; touch with none is not, since there are no reads to join, only moves counted and
 checked by loops, a count with no reads. **A reading**, on WLK's exact walk; it claims nothing about how anything touches.
 
 **Extents come by degrees.** The crossing from reads to extents, and from extents to amounts, is not a switch thrown.
 - *In what.* Two standpoints a step apart give every extent in that step. If the step was one thumb, extents are in thumbs
-  and V is placed as V\*/H. Only a step counted in an agreed unit gives an amount, the one rung scaling the world
+  and a thing's breadth is placed as V\*/H. Only a step counted in an agreed unit gives an amount, the one rung scaling the world
   moves.
-- *How well.* The extent's error per unit of angular error is least when the thing sits at the pair's corner, half the
+- *How well.* The extent's error per unit of error in direction is least when the thing sits at the pair's corner, half the
   baseline equal to the distance. With k = d/(B/2) and ε the smallest step in direction a read tells apart, the
   fractional error in the distance, and so in V\*/H, is ε·cosh(ln k) = ε·(k + 1/k)/2: ε at the corner, about ε·d/B far
   off, the same at k and 1/k. It reaches 1, and the thing is a direction alone, near d = B/ε. In the worked example (§10)
@@ -157,7 +157,7 @@ More standpoints and longer baselines narrow the band; nothing closes it. The DH
 limit of the passage, not a stage of it: V faced is knowable, and known as an exact amount
 only at the limit (§1, "Four things").
 
-**The thing itself as H.** The thumb can be set to the very thing whose size is wanted. *As the unit*: the thing is drawn
+**The thing itself as H.** The thumb can be the very thing whose size is wanted (R1633). *As the unit*: the thing is drawn
 at one length, its V is 1 by choice, and everything else is placed in its units; its two ends become the baseline and the
 standpoint is the point placed, at 1/(2t) of its breadth from its middle, t the slope of half the turn between its ends (the DHV's tan(α/2)), from
 one look.
@@ -179,8 +179,8 @@ against. A figure read from inside is the same tower closed into a loop: radii 2
 1/3, which are its shape and multiply to 1; the circle is the figure whose ratios are all 1 (§2, the payload by its
 ratios).
 
-**Turns, counts and corners.** A read's turns are continuous: between two directions it passes through every one between,
-so a read never turns sharply. A corner, a change of direction at one place, is met only by walking a line and stopping
+**Turns, counts and corners.** A read's map is continuous: between two directions it holds every one between, at once (R1541),
+so nothing in a read turns sharply. A corner, a change of direction at one place, is met only by walking a line and stopping
 there, a count.
 - *A count made to hold a turn rings.* A finite count of even waves, asked to hold a sharp change, overshoots on both
   sides by about 9% of a jump however many waves are used, the ripples only crowding nearer (Wilbraham 1848, Gibbs 1899).
@@ -259,14 +259,14 @@ and its amount is paint the read meets, never part of the read.
 drawn from no standpoint. Where the DHV is what is wanted, the list above says so: what acts out of view with no law
 in time, whose state has to be stepped whether anyone looks; more than one standpoint, which must agree on something that
 belongs to neither; a plan, a save, an edit. A program needs the world anyway: a machine is a counting thing, so the world
-has to be held or made before any view of it exists, and the read decides only which part is looked at and how finely.
+has to be held or made before any view of it exists, and the read bears only on which part is looked at and how finely.
 For a program the single vantage is an option, not a requirement; its interest is as the account of observing, since no
-observer in nature has the view from no standpoint. A world can also be made as needed: each thing from its cell when a
-read reaches it, by a rule. Without end there is no whole to hold, so the dual vantage cannot be formed at all, and
+observer in nature has the view from no standpoint. A world can also be made as needed: each thing from its cell when it
+is first read, by a rule. Without end there is no whole to hold, so the dual vantage cannot be formed at all, and
 nothing compares with the read. The rule answers for any one place from no standpoint, a lookup and not a view; showing the
 whole at once would mean making all of it. The work then falls three ways: a read from each standpoint, holding K things
 whatever N is; the rule, for everything nobody has touched; and writes, only where something has been changed, the one
-part that grows. **Checked** (`thumbs-walk.html`, `sky-city.html`: the read set beside a representation made about the eye, 0
+part that grows. **Checked** (`thumbs-walk.html`, `sky-city.html`: the read set beside a representation made about the standpoint, 0
 missing and 0 extra; a stored representation's cells out to 10²⁶ units about 10⁵², against some 29,000 cells scanned at every
 distance; cars on loops placed from the tick alone, cars in traffic held). **Reading.**
 
@@ -325,10 +325,10 @@ add no second length. The picture is not about hands: it shows that the read's t
 three axes of amounts, but one thumb crossed with itself and turned from where it is held. The Cartesian frame is
 the DHV's cube.
 
-**One thumb, two thumbs, three.** In the plane a read holds one thumb square to the line of sight, one reading, v
-against h. In space it holds two thumbs crossed at a right angle, both square to the line of sight: one reads up, v
+**One thumb, two thumbs, three.** In the plane a read has one thumb square to the line of sight, one reading, v
+against h. In space it has two thumbs crossed at a right angle, both square to the line of sight: one reads up, v
 against h, the other across, v₂ against h. Both are the one thumb, the gap from the pivot to the point picked (R1633), so what a writer writes as V = V₂ = H is the two thumbs
-being the same size, and the right angle between them is a quarter turn, unmoved by scaling. Counted from a standpoint,
+being the same size, and the right angle between them is unmoved by scaling (R1637). Counted from a standpoint,
 the dimension is the number of thumbs square to the look. Held with the look along h, the middle of the cross reads
 (0, 0), home for both pairs, as the middle of a camera's screen is, and the triple corner lies 54.74° off the look. To put
 the corner under the crosshairs the look turns onto the diagonal, and then every party is a thumb at the same angle to
@@ -360,11 +360,11 @@ outside, its rim round and its squeeze toward the rim a ball's foreshortening, a
 have. **Checked** (`sky-city.html`: every direction with cos α > 0 kept by the rule, many held things off the screen).
 
 **The sphere without V, and the cone of one read.** H, V and V₂ held as amounts combine into the DHV's sphere (an
-ellipsoid unless written equal); H, H and H, one thumb crossed with itself, into the read's Cauchy. With V unknown only
+ellipsoid unless written equal); the one thumb crossed with itself (a writer's H, H and H), into the read's Cauchy (R1633). With V unknown only
 the ratios (v/h, v₂/h) are kept, and two things go: the sign (a point and its opposite give the same ratios, so the sphere
 folds onto the projective plane) and the closing (the great circle square to the look lands at infinity, the horizon).
-The sphere's even measure lands on the screen as the two-dimensional Cauchy, each reading twice. Likewise a single read
-with V known is the wedge with its cap, an octant of the ball; with V unknown the cap goes and what is left is the cone,
+The sphere's even measure lands on the screen as the two-dimensional Cauchy, each reading twice. Likewise a single read,
+drawn with V known, is the wedge with its cap, an octant of the ball; with V unknown the cap goes and what is left is the cone,
 three flat faces meeting at the eye, open. A cone is the one kind of shape that scaling about its apex carries onto
 itself, which is why the read is unmoved by scaling; the cap was where the scale lived. Cut by a screen one thumb out, the
 cone shows the quadrant with 1/(Ω(1 + s² + s₂²)^(3/2)) square to h, or the triangle with the corner at its middle down
@@ -477,7 +477,7 @@ Gravity sorts the same way: the read at every place is the same stage, and what 
 identical sweeps fit into a body. A reading.
 
 **Writes laid uniformly, and whether a sphere can be written.** (R1522.) Each sweep has the same structure and its own
-thumb, picked afresh, so a read is uniform with nothing carried: each sweep starts from its own thumb, and "even" is said of it only from outside (R1524). A write has no
+thumb, to a point picked afresh, so a read is uniform with nothing carried: each sweep starts from its own thumb, and "even" is said of it only from outside (R1591). A write has no
 face (D4), so "uniform over directions" says nothing of writes; uniform writes are one step laid again and again from a
 kept mark, one stride carried, a unit brought in, the write's counterpart of one thumb and a premise, not given. On a
 plane such writes go on without end (a lattice, a tiling). On a sphere, marks all exactly alike form one orbit of a
@@ -494,12 +494,12 @@ sphere; the sphere exact neither's. The groups and Euler's and Descartes's count
 as the write's form of π is Claude's, not ruled.
 
 **A cube of dots, read from one of them.** Lay a box of dots one unit apart, the DHV's, 12 a side, stand at one dot and
-look at another, and colour every dot by the read's heat, cos³α × sech(ln(d/H)), the thumb set on the dot looked at
-(`heat-cube.html`). The cube never changes, only its colours, and only when the look does. Choosing what to look at is
-choosing the thumb. The two fields are equal in room, not in count: from a corner of the box looking at its middle, 436
+pick another, and colour every dot by the read's heat, cos³α × sech(ln(d/H)), the thumb the gap to the dot picked
+(`heat-cube.html`). The cube never changes, only its colours, and only when the look does. Another dot picked is
+another thumb (R1633). The two fields are equal in room, not in count: from a corner of the box looking at its middle, 436
 dots are nearer than one thumb and 1,291 farther, but laid as the read lays distance (the share passed, the DHV's (1/Ω)·arctan(d/H)),
 each field has half the room. The hot core is small: inside 37.5° lies about a fifth of the directions in front. The box has a last dot,
-so along the look the dots stop short of the horizon: the box closes, the heat runs on.
+so along the look the dots stop short of the horizon: the box closes, the heat map is open to the horizon.
 
 **The shape is swept, not each thumb.** Within the relation space from home to horizon the even read does not come from sweeping each thumb
 through its own angle. Sweep them that way, evenly and one after the other, and the directions pile toward the thumb the
@@ -515,7 +515,7 @@ elliptical Cauchy, its standpoint five numbers in space against the plane's m + 
 Y, Z, three number lines, every point three amounts. It reaches the read's directions only with H and the angles:
 X = H·cos a·cos ψ, and so on. Every direction about a point at radius H is a sphere, drawn whole. Placed together,
 the corner of the read's wedge points at the vertex of the DHV's cube. The hemisphere's 2 and ½, like Ω and 1/Ω,
-are limits, their values held by no read.
+are declared with the whole, their values held by no read (R1603).
 
 **What survives in space, and what does not.** In the plane one law plays three parts: the image of the uniform turn under
 a Möbius map, harmonic measure, and the powers of the standpoint. On the sphere they part into
@@ -554,7 +554,7 @@ is the DHV's account of motions, not a read.
   c = 2, 0.220 against ζ = 0.209), and repeated n times it is nζ. It closes only at c = 1.
 
 So a loop of a turn and a scaling comes home unchanged exactly when the scaling is in one length; the one-length circle is
-what a closed loop looks like on the DHV. **Checked** (BRL; the sweep reading of ζ, then called the trace, checked 10 Nov).
+what a closed loop looks like on the DHV. **Checked** (BRL; the sweep reading of ζ checked 10 Nov).
 
 **Two boosts joined.** Along one axis two boosts share their fixed points, the stars straight ahead and behind, and each
 is a slide of the same pseudorapidity ξ, so their rapidities add and the velocity law, (β₁ + β₂)/(1 + β₁β₂), is the
@@ -585,7 +585,7 @@ the loop's size against the world's radius of curvature, which no direction give
 the plane, having no such radius, leaves nothing.
 
 With standpoints round the loop the same leftover sorts what an exchange of facings can do. In the plane three
-standpoints' turns multiply to exactly 1, their own readings of the angle each sees multiply to exactly −1 (the angle
+standpoints' turns multiply to exactly 1, their own readings of the turn between their two neighbours multiply to exactly −1 (the angle
 sum, read in three private frames), and an exchange of turns (each turning toward both neighbours, or toward the next
 only) brings the frames to agree; six mutual bearings carry 5 numbers in the plane and 11 in space. On the sphere the
 turns round a triangle add to its excess, with its sign set by the order, and the rules part: the mutual one stops with
@@ -615,8 +615,8 @@ and an angle, a share of the whole turn. A read composes directions by tangent a
 ratios to ratios; turns a reading over, s to 1/s; and orders readings. That is enough. Trigonometry as a whole is the
 DHV's tool: it counts the places read and closes the turn, both of its signs held at once. The arctangent does one
 thing more, and worse: it eliminates the sweep. It names a single place on the turn, a third of the way to the horizon
-say, as though that place could be gone to directly. It cannot. A direction is had only within its sweep, with every
-direction between it and home had before it; the sweep starts at home and there is no other way in. So the arctangent
+say, as though that place could be had apart from its sweep. It cannot. A direction is had only within its sweep, the
+whole density map from home to the horizon at once (R1584); there is no other way in. So the arctangent
 is kept for the DHV's formulas and avoided elsewhere.
 
 **Run as code.** A first-person view can be run this way. Turning, projecting, picking and walking call no trigonometric
@@ -681,7 +681,7 @@ thumb against 29% of the heat; moved onto the heat's even measure the bridge pay
 places with the native kernel; with the coordinate changed, a cusp at the look and hv converging as N^(−0.52)). So the read
 alone holds ratios and shares exactly and does best where it looks; a sign at the rim takes both hemispheres.
 **Checked** (draw's `tb_algebra.md` Appendix A and §16, `tb_spectral.md` §19, figures quoted; TBH, `plans/tbh-plan.md`,
-predictions first, run 1's P1 killed by my code, P4 and P7 in their letters, run 2 not); the theorems classical (the
+predictions first, run 1's P1 killed by my code, P4 and P7 in their letters, run 2 not); the theorems' sources named (the
 double Fourier sphere of Merilees 1973 and Orszag 1974 among them), the sorting a reading. Essay 34.
 
 **The open floor, and the bridge behind a dial.** The one step the bridge's appendix left open, a floor on the
@@ -716,7 +716,7 @@ class: rational in the read's slopes, even on the sphere (a quantity a direction
 read alone. The square root that this section places as where the DHV comes in, the halving's one root, two lengths
 combined, is also the line between what one hemisphere holds and what needs the other. **Checked** (RAH,
 `plans/rah-plan.md`, predictions first, R2 killed by my bound when the fastest converged faster than I allowed, the rate
-N^(−a) found after the run); the parity and the projective plane classical (with signs kept, oriented projective
+N^(−a) found after the run); for the parity and the projective plane, the sources (with signs kept, oriented projective
 geometry, Stolfi 1991; §2), the sorting a reading. `dial-bridge.html`
 shows the dial's window.
 
@@ -803,7 +803,7 @@ over the kept looks, not a write itself. Euler's identity is that alternation ca
 completed, e the scale completed, i the corner, where a step along the thumb becomes a step square to it, and −1 the
 opposite facing; twice over, e^(2iπ) = 1, the cycle is home. No cycle anyone makes is the identity. At every finite n
 the product is near −1 and off it, as above; the identity is what the cycle is a cycle toward, and it is the DHV's.
-The form with no limit in it is two corner steps, i × i = −1 (below). **A reading** of the classical product (ELM).
+The form with no limit in it is two corner steps, i × i = −1 (below). **A reading** of Euler's product (ELM).
 
 **The Cauchy's constant, from the same turn.** The quotient that took the length away, w = (1 + is)/(1 − is), does more,
 in three exact steps. For every real s, |w| = 1: w = (1 − s² + 2is)/(1 + s²), both parts rational for rational s. With
@@ -877,63 +877,65 @@ one, as its DHV form is: its content is which facing each factor belongs to (abo
 sweep").
 
 So a read holds one fact four ways, the exchange and its corner, and the DHV's four equations are what that fact
-becomes once the horizon is reached and the total stated: Ω is the price of turning "equal halves" into "how much". The
-first holds at every direction, so one read has it, in squares; the other three need the horizon reached, which no read
-does. They are also one chain: divide the DHV's circle by the thumb, 1 + s² = 1/h²; its reciprocal is the heat; the
+becomes once the horizon is declared and the total named: Ω is the price of turning "equal halves" into "how much". The
+first holds at every direction, so one read has it, in squares; the other three need the horizon declared, s = ∞ in the
+slope's chart, which no read does (on the chord the vertical is h = 0, an end reached, and the total is had as
+1.5707963… with nothing declared, R1633). They are also one chain: divide the DHV's circle by the thumb, 1 + s² = 1/h²; its reciprocal is the heat; the
 heat gathered to the horizon is (1/2i)·ln w with w reaching −1, the arc Ω; closed by 1/Ω it is 1. And squares are the
 read's where roots are the DHV's: w = (h + iv)² = (h² − v²) + 2i·hv is rational in s and h + iv is not, the doubling
 and the halving of §1; h² − v² and 2hv are the double slit's predictability and visibility (*Reads and Writes in Physics* §8.2), |w| = 1 their bound met.
 
 **Facing V and facing away from V.** The facing is neither walking nor reading: does one face V, or face away from V
 (Tom, R1032)? Facing V is the near reading s = v/h, V in terms of H; facing away from V is the far reading 1/s = h/v,
-H in terms of V (Tom, R1043). Both stand on H over one relation space from h to v, home to horizon (the DHV's quarter turn), never a half turn (essay 26 §7). Facing V and facing
+H in terms of V (Tom, R1043). Both stand on the thumb over one relation space from h to v, home to horizon (the DHV's quarter turn), never a half turn (essay 26 §7). Facing V and facing
 away from V at the same time leaves no facing: near times far, s × (1/s) = 1 at every reading, the non-facing,
 discrete value of 1 thumb (Tom, R1033, R1042); the −1 is the landing points', which carry the turn. At the corner
 s = 1/s = 1, the one reading that is that value itself. The exchange swaps the two, and the heat below the corner equals
-the heat above it (§6). The DHV has no standpoint and faces neither way, and its number is the same 1. As numbers,
-Ω and 1/Ω are the DHV's totals: the heat's total ∫₀^∞ ds/(1 + s²) = π/2 and the thumb's mean share 2/π, held by no
-SHV and reached by no count (R1043, R1524).
+the heat above it (§6). The DHV has no standpoint and faces neither way, and its number is the same 1. Named with
+π, Ω and 1/Ω are the DHV's totals: the heat's total ∫₀^∞ ds/(1 + s²) = π/2 and the thumb's mean share 2/π, given
+to no read as numbers and reached by no count; on the chord the total is had as 1.5707963…, π/2 only its name in the
+angle's chart (R1043, R1591, R1633).
 
 **The two points: Ω and 1/Ω.** Where the two ends sit has a plain picture (Tom, R1110). Take a point and pick
 another one thumb off (§0), and turn the picked point one quarter turn about the first, the DHV's drawing (R1637). The sweep has one face, not two.
 The point taken is the pivot, the standpoint, and never moves; the point picked is the sweep's centre (R1590: what is
 picked is the sweep, the whole density map, centred there). Ω is the sweep's total (R1591): for a distance of one thumb it is the heat summed over the sweep, home to the vertical, which the SHV does not know
-(in the DHV's drawing, the length of the arc). The pivot is 1/Ω. Ω walks the arc; 1/Ω points to it (Tom, R1110), a
-picture R1546 supersedes: the sweep is not walked, it is a heat map, so the pick is the sweep's centre and the pivot,
-at home, points at it. The
+(in the DHV's drawing, the length of the arc). The pivot is 1/Ω. The sweep is not walked, it is a heat map (R1546):
+the pick is the sweep's centre and the pivot, at home, points at it. The
 DHV, drawing the circle whole, names the same two points the centre and, by the distance between them, the radius;
 those are its words, and describing the SHV in them is the trap (Tom, R1110). The SHV's own words are the sweep and the
 pivot, the one the density map centred on the pick and the other at home, pointing. Multiplied, the two give 1, with no facing, the same 1 as near times far. So the
 two points are not just a length of 1: each has a meaning (Tom: "It's not just a bar of 1."). The pivot stays
-at home, so 1/Ω there is not a distance; it is the thumb measured against its sweep, 1 over Ω, held at the pivot (a
-reading). Ω × 1/Ω = 1 is arithmetic; what is new is where the two numbers sit: on the two points (R1110, R1153),
+at home, so 1/Ω there is not a distance; it is the thumb measured against its sweep, 1 over Ω, the law's height at the
+pivot (R1591; a reading). Ω × 1/Ω = 1 is arithmetic; what is new is where the two numbers sit: on the two points (R1110, R1153),
 while the facings stay the near and far readings, s and 1/s.
 
 **Which is the read and which the write.** It is tempting to give the two ends to the two acts, the write Ω and the
 read 1/Ω (Tom asked it so, R1322). They do not sort that way. Both ends belong to the read: a read has a face (R1316),
 and its one sweep has the pivot pointing (1/Ω) and the sweep (Ω), centred on the pick, facing V reading s and facing away reading
 1/s. A write has no face (R1039), so it cannot be either end, and it is discrete and finite, where Ω, as a number, is the DHV's
-total, which no read uses and no count reaches (R807, R1524). What has no face is what the two ends leave together: s × (1/s) = 1 and Ω × 1/Ω = 1, both facings
+total, which no read uses and no count reaches (R807, R1591). What has no face is what the two ends leave together: s × (1/s) = 1 and Ω × 1/Ω = 1, both facings
 at once, no facing, the discrete value of one thumb (R1033, R1042). That faceless 1 is the write. In the cycle
 (R1319): a read takes a face, its slope now, 1/Ω a pointing; the write records it as a faceless 1 and joins the pool;
 the next read takes a face again within the pool. Read as calculus (R1113), the pivot's rate is the read, the sweep's
 total Ω (π/2) the DHV's sum, which no count of writes reaches and no read computes, and each counted 1 a write. A reading, put together from
 the rulings named (Claude's, R1322; Tom: "Yes, add your clarification"). In Tom's words (R1323): **the trace and the pivot are the
-read of the write's thumb**; since R1590 the trace is the sweep. The thumb is the bar, a write (R1126), the faceless 1; read, it parts into two faced ends,
-and Ω × 1/Ω = 1 is the read handing back the write it read. The thumb is never Ω, which stays the read's limit. Where the thumb
+read of the write's thumb**; since R1590 the trace is the sweep. The thumb, the two points' gap, is a write (R1126), the faceless 1; read, it parts into two faced ends,
+and Ω × 1/Ω = 1 holds whatever the total, its 1 the thumb's, the write that was read; no read performs it (R1592,
+R1593). The thumb is never Ω, the sweep's total, which is no read's (R1591). Where the thumb
 sits in a shape with many pivots, one a link, is "A shape is a chain of pivots" below (R1387).
 A second value is connected by the same thumb and a new sweep (Tom, R1328, where it was "trace"; R1590): the pivot
-shared, the length one thumb, the new sweep centred where the last one ended. What is counted is sweeps, never thumbs:
-one thumb is read again and again. Where the last sweep ended sorts the join. Stopped partway, at a slope s, that place
+shared, the length one thumb, the new sweep centred on a place of the last. What is counted is sweeps, never thumbs:
+one thumb is read again and again. Where the new pick stands on the last sweep sorts the join. Short of the horizon, at a slope s, that place
 is the new zero (R327) and the next sweep is read from it, s ⊕ a exact and rational, the read's own composition (and a new pick from the same taken point,
-R1168). Taken to the end of its facing, a sweep's heat thins to the horizon, which no read reaches, so starting the next facing
+R1168). At the end of its facing, a sweep's heat thins to the horizon, s = ∞ in the slope's chart, which is declared, not read (R1633), so starting the next facing
 there (the horizon of one the home of the next, s turned to −1/s) is the DHV's join (R1105): four close the circle, 4Ω,
 and eight the sphere with a third leg, round because every sweep is the one thumb's. A step that moves the pivot to the
 pick is not this join: nothing turns, lengths add, a count of thumbs (parallax, the walk, the contact's sum). A
 reading (Claude's, R1328; Tom: "Same thumb new trace", "Yes, add it and merge").
 And a sweep that does not complete is a perturbation (Tom, R1329, of the trace), where it falls short in length, not in direction. A
-sweep stopped short of the horizon, the same thumb, is still on the round, a shorter piece of the one arc, composed on by
-s ⊕ a: a partial sweep, nothing bent. A sweep whose reach at a direction is not the one thumb, r(θ) = exp(f(θ)), ln r =
+new pick short of the horizon, the same thumb, is still on the round, a new sweep composed on by s ⊕ a (R1584): nothing
+bent. A sweep whose reach at a direction is not the one thumb, r(θ) = exp(f(θ)), ln r =
 a₀ + f(θ), is the circle perturbed, the shape (SHG, R291): the radial map moves no direction, so the read's heat by
 direction stays the Cauchy at every strength and only the heat counted along the outline changes; the size, a₀, is in no
 ratio, the shape, f's modes n ≥ 1, read from ratios of reaches. The perturbation is write geometry, the thing's own
@@ -961,7 +963,7 @@ directions of every star-shaped perturbation read the same, to 3·10⁻⁵¹, th
 crossing places every point and every mode at r/b, b the baseline between the pivots (the new thumb), the first pivot's
 thumb entering nothing; K directions hold the modes below K/2 and fold the rest in; a U-shaped octagon is seen at most 70%
 from any one pivot inside it, whole from two, and placed whole (every point seen by two) only from four, while silhouettes
-from outside give its convex hull and leave the fold open. Classical throughout; run 1 lost one clause to my code (atan2's
+from outside give its convex hull and leave the fold open. The pieces' sources: Laurentini's visual hull, and sampling's folding; run 1 lost one clause to my code (atan2's
 cut).
 
 **One thumb, one facing, and synthesis.** The round is the one shape that costs nothing past the thumb (R1332):
@@ -1052,13 +1054,13 @@ the limit, each finite round leaving a precession of the order of the step squar
 the share of n-th landings within one round's height of the start is (2/π)·atan(1/n), falling to 0, where two turns of
 the exchange s ↦ −1/s return every slope. Run 1's three kills were my set-up (a nested quadrature short of my bound,
 tolerances of one to three standard errors); run 2, the same claims done right, killed nothing. The mathematics is
-classical (Lévy; McCullagh 1996); the reading as the cycle is Claude's.
+Lévy's and McCullagh's (1996); the reading as the cycle is Claude's.
 
 **The clock: the bridge between the continuous and the discrete** (R1497, R1498; Tom: "the clock can be many different
 things, but the clock must do one thing, bridge the continuous and discrete"; "the clock is cautchy heat trail connecting
 the sweeps or thumbs"; "The trail is a synthesis of multiple cauchy reads"). A clock has one job: to hold something
 continuous and a count of it together. It can be many things: a drawn dial, a geometric law, an equation, a system's
-own cycle. A read is none of them. One sweep, from the point taken to the point picked a thumb away, is a single read
+own cycle. A read is none of them. One sweep, a pivot and a point picked a thumb away (R1633), is a single read
 and holds no time (D2; §6, "Motion, from reads"); a clock cannot live inside it.
 
 The read's own clock is the *heat trail*. Each new pick from the same pivot is a new sweep, the heat recentred on it
@@ -1096,7 +1098,7 @@ itself exactly by every turn (G1), so the share within one thumb runs ½ on the 
 for turns of space (G2); a loop of least turns among picks comes back turned by its solid angle, exactly 6/17 in
 fractions (G4); and, unlike the plane's, the scaled family does not compose into itself (G3, shown by the turns'
 characters). Three of run 1's predictions were killed by my bounds or my test (H4, L3, G3), none against the substance.
-Classical throughout (Bondi 1964; Mikkola and Tanikawa 1999; Preto and Tremaine 1999; Lévy; Haar; Rodrigues 1840; Van
+Sources (Bondi 1964; Mikkola and Tanikawa 1999; Preto and Tremaine 1999; Lévy; Haar; Rodrigues 1840; Van
 Oosterom and Strackee 1983); the sorting, a clock as a synthesis and the heat trail as the read's, is Claude's reading
 of Tom's ruling.
 
@@ -1114,7 +1116,7 @@ Tom's statement, in order:
    multiple it again by 2/pi. That would be stupid."). Ω × 1/Ω = 1 is a check that two accounts are of one link, not
    something performed.
 5. **Every link is told by s and 1/s** (Tom). The two accounts are the link told from its two ends. No link in a
-   finite chain has Ω or 1/Ω as a value; π/2 and 2/π are the DHV's totals, never met by a read (R1043, R1524).
+   finite chain has Ω or 1/Ω as a value; π/2 and 2/π are the DHV's totals, never met by a read (R1043, R1591).
 6. **Each pivot is the next Cauchy heat** (Tom). The heat is not one map over the shape. It is the same law set down
    again at every pivot (R1107), centred there and scaled by that link's thumb. The shape decides only where the next
    pivot falls on it.
@@ -1125,8 +1127,8 @@ Tom's statement, in order:
 9. **Each pivot is the next corner** (R1390; Tom: "That must mean then that each pivot is the next corner. In
    observation, it is the thumb, in irregular shapes, it some other criteria."). The thumb is the link, so the next
    pivot is exactly one thumb out, d/H = 1: the corner in distance, by construction. It is the corner in direction too
-   when the read is aimed at it, as a pick is (§0). What chooses the next pivot differs. In observation it is picked: the
-   thumb is given to whatever is looked at. In a shape it is given by the shape, by some criterion of its own. Which
+   when the read is aimed at it, as a pick is (§0). What sets the next pivot differs. In observation it is the point picked: the
+   thumb is given to whatever is pointed at. In a shape it is given by the shape, by some criterion of its own. Which
    criterion is open; candidates, untested, are a vertex, the place where this pivot's unit circle stops fitting the
    outline, and the last point this pivot can see.
 *Two constructions, not one* (R1484; review 7). Points 1–9 are a walk along the outline: the pivots are on it, and the
@@ -1220,7 +1222,7 @@ faceless turn. The pivot's whole turn is not the DHV, which is a synthesis of re
 write geometry (R1286).
 
 *Classical neighbours of the chain* (R1409; a ChatGPT comparison pasted by Tom, taken where Claude agrees, R863; Tom:
-"Add it"). The chain's mathematics is classical throughout. The ratio at a pivot, z = a_(k+1)/a_k (its direction the read, its length ratio an extent, R1435), is the next link
+"Add it"). Each piece of the chain's mathematics has a source, named here (R1619). The ratio at a pivot, z = a_(k+1)/a_k (its direction the read, its length ratio an extent, R1435), is the next link
 written in the frame of the link just walked: the transition of a discrete moving frame (Cartan's method in discrete
 form, the discrete Frenet frame of discrete differential geometry), as turtle geometry and the Whewell–Cesàro equation
 already name above. That a simple closed outline turns exactly once, and a crossing one any number of times, is Hopf's
@@ -1232,7 +1234,7 @@ central hypothesis, and the observer-centred one Gibson, named beside the reader
 of a standpoint, never perception. Active inference (sensing, acting, sensing) is not taken: it models an agent that
 predicts and acts, and a read predicts nothing, while a write is a thing in the world, not an action chosen. What is
 ours is the sorting (the sweep the read, the link the write, the next pivot where a new SHV stands), not the
-mathematics, and it claims no new physics (R1229). Put together, Claude's reading of the nearest classical placement:
+mathematics (R1229, R1530). Put together, Claude's reading of the nearest classical placement:
 Cayley–Klein geometry on the line, oriented, at one standpoint (§2), chained pivot by pivot as a discrete moving frame,
 and sorted by what can be had without knowing N. Left open, as R1390 left it: what selects the next pivot in a given
 shape.
@@ -1262,7 +1264,7 @@ for it yet.
 
 *A room swept from one place* (R1413; Tom: "When you sweep the room you focus on various things in the room, that is
 each pivot, creating an irregular path or shape, closure is not needed", then "Yes, the pivot is where your standing,
-your tracing with the same pivot"). **The pivot is where the observer stands; sweeping a room is tracing with that same
+your tracing with the same pivot"). **The pivot is where the observer stands; sweeping a room is sweep after sweep from that same
 pivot.** Each thing focused on is the centre of a new sweep (R1328, R1590): the same thumb, a new sweep, the
 stop a new zero (R327), the stage recentred on it (R1167). The foci make an irregular, open path, and nothing requires it
 to close. What follows is Claude's reading, not ruled.
@@ -1355,12 +1357,12 @@ of their answers were overturned on the way. This is where they came out, and th
    their areas, do not follow it, and spun into surfaces two of the three rules built from amounts give elementary
    areas (TPS). The degree under the root held throughout; the read/write line did not.
 9. **One of these has met measurement.** The large swing's ratio, the elliptic completion on one length, fits an
-   encoder's recording of a real pendulum from 135° down to 2° to within the timing noise, with one free scale and no
+   encoder's recording of a pendulum from 135° down to 2° to within the timing noise, with one free scale and no
    length or pull; the series cut short misses measurably (PDM). The rest is exact arithmetic.
 
 What is bounded and not proved: every "related to nothing elementary" is an integer-relation search at 300 or 400
 digits with coefficients up to 10¹², and the rational-point searches stop at height 1,000. That these values are not
-elementary is classical (Liouville, Abel, Schneider), as is the genus as the thing that decides. The sorting into
+elementary is proved in the literature (Liouville, Abel, Schneider), as is the genus as the thing that decides. The sorting into
 reads, kept writes and completions is Claude's reading.
 
 The eleven runs behind this account (WOS, CPL, ARC, SEC, PND, PDM, DEG, RPT, RGZ, TPG, TPS), in the order they were
@@ -1369,7 +1371,7 @@ run, are in `papers/reads-and-writes-runs.md`, §3.
 **One sweep, and the joins of 2, 4 and 8.** The picked point's turn is one sweep, its two points each with a purpose
 (Tom, R1114). The semicircle, the circle and the sphere are not other things beside it: they are that sweep joined in 2,
 4 and 8 facings, 2Ω = π, 4Ω = 2π, 8Ω = 4π (§9's four and eight facings, R805). Each sweep in the join is still one sweep,
-its pivot 1/Ω pointing and its sweep Ω centred on the pick; the join adds sweeps and changes nothing a sweep does. A read is one
+its pivot pointing and its sweep, the density map whose total is Ω, centred on the pick (R1591); the join adds sweeps and changes nothing a sweep does. A read is one
 sweep; the semicircle, circle and sphere are the DHV's joins of sweeps (R1105). Two precisions go with it. In space a
 facing is an octant swept by the two thumbs together, and its Ω is an area, 3Ω − 2Ω = Ω (Girard), so 8Ω = 4π is the same
 number in another measure. And in space the join is more than a count: turns in one plane compose in either order,
@@ -1378,7 +1380,7 @@ what the sphere's join adds beyond eight sweeps.
 
 **The two points' roles, the legs and the facings.** The two points do opposite work (R1324). The taken point is the
 pivot: it stays put through a sweep, carries no distance, and is where the read stands; taking a new one is parallax,
-which places things and needs the earlier look kept in a write. The picked point is the sweep's centre (R1590): it sets the thumb, as the
+which places things and needs the earlier look kept in a write. The picked point is the sweep's centre (R1590): its gap from the pivot is the thumb (R1633), as the
 hypotenuse (R1170), and with it the corner and the focus; picking a new one recentres the same stage and gives new
 directions, no place (R1167, R1168). With the thumb the hypotenuse, its legs are the shares h and v, and they set the
 range of every v and h relation one facing holds, from all of h to all of v, h² + v² = 1 (Tom, R1324): one facing is
@@ -1405,8 +1407,8 @@ and no unit:
 - calculus's two halves, the pivot's rate and the sweep's total, joined by the fundamental theorem (§1).
 
 What the turn gives is the stage, the same for every world (R1107); the paint that lands on it is the world's (R1119).
-(d(arctan s)/ds = 1/(1 + s²) and the rest); that all of it is two points turned, one at Ω and one at 1/Ω,
-is the paper's reading.
+Each piece is found stated (d(arctan s)/ds = 1/(1 + s²) and the rest); that all of it is two points turned, the pivot and the
+pick, is the paper's reading.
 
 **The thumb, as a mean share times a length, and whole.** Said most simply: the true size is 1, the thumb in thumbs.
 The mean share over the turn, 1/Ω, times the arc's length, Ω, gives back the 1. The proof is one line, in the DHV's terms. Over the arc, the DHV's drawing of the sweep, from all of h to all of v, each element dℓ of the arc
@@ -1429,7 +1431,7 @@ The arc is the one path on which the gain per step is the share itself, h, the s
 Ω is what the split costs when the path is the turn. In space the split has no Ω in it: one thumb seen from every
 direction of space averages ½, and the correction is 2 (the wedge's numbers, §8). So "Ω is the price", above, is the
 plane's price. Three cautions keep the statement exact. The 1 is the thumb, H in H, not V*: nothing here gives the
-mountain's size (D4). One read is one share h; 1/Ω (2/π) is their average over the turn, a sum the DHV makes, which no read holds, tends to or computes (R1524). And the walk
+mountain's size (D4). One read is one share h; 1/Ω (2/π) is their average over the turn, a sum the DHV makes, which no read holds, tends to or computes (R1591). And the walk
 here is counted in thumbs, an extent as a count; it is an amount only once the thumb has a unit. The mathematics is old: the mean
 projection of a segment over all directions is 1/Ω of its length (Cauchy 1841), a curve's length is Ω times its mean
 projection (Cauchy 1841; Crofton 1868), and Buffon's needle (1777) is the same 1/Ω met as a chance. It is the DHV's
@@ -1459,23 +1461,23 @@ square's edges to 2. The wording is a **reading**.
 
 **What is free, and what Ω costs.** Two things have to be kept apart here. The geometry is prior to any physics and
 free: the relation of the vertical to the horizontal, every slope from all of h to all of v; the exchange s ↔ 1/s and its
-corner; the heat's equal halves either side of the corner; the four facings; and the 1, the thumb in thumbs, which near and far, s and
-1/s, give back at every reading. None of these moves when the world is scaled or when what
+corner; the heat's equal halves either side of the corner; the four facings; and the 1, the thumb in thumbs, which near times far, s ×
+1/s, is at every reading, whatever the total (R1592). None of these moves when the world is scaled or when what
 arrives is changed, none was measured, no step is taken and no algorithm run to have them, and they take no time, since a
 read holds none (§3, "What a read is"). They are the read's forms of "Four identities, one exchange", rational in s.
 
-The numbers Ω and 1/Ω are not free. As a number, Ω (π/2, the DHV's total, R1524) is a limit, transcendental ("A limit makes the transcendental numbers", above): no finite count of steps gives its value, only
+The numbers Ω and 1/Ω are not free. As a number, Ω (the sweep's total, R1591; on the chord 1.5707963…, π/2 its name in the angle's chart, R1633) is transcendental, the limit of a series ("A limit makes the transcendental numbers", above), never of a read: no finite count of steps gives its value, only
 ever a fraction near it, each further digit at a further cost, the whole of it at an infinite one. It can be named
 exactly, as the total of the turn, and the name used; what cannot be had in finite time is the value. So the sweep
 only seems to hand over Ω at no cost. What it hands over free is that there is a whole, split in equal halves at the
-corner, and that the two facings, s and 1/s, multiply to 1; how much the whole is, Ω, is the DHV's
-completed sum. That is the exact sense of "Ω is the price", above: the price is an
+corner, and that near and far, s and 1/s, multiply to 1; how much the whole is, Ω, is a
+completed sum, named π/2 by the DHV. That is the exact sense of "Ω is the price", above: the price is an
 infinity, paid only at the limit, and a read never pays it because a read never needs the value.
 
-So there are a read and a count, both the standpoint's own, and the classical statement set beside them for comparison. A read has slopes, the corner and equal halves; it uses no total and tends to no limit, since it holds no count of how far toward V it has swept (R1524). A count
+So there are a read and a count, both the standpoint's own, and the classical statement set beside them for comparison. A read has slopes, the corner and equal halves; it uses no total and tends to no limit, since it is the whole density map at once, never a sweep gone some way toward the vertical (R1591, R1584). A count
 is of a walk actually made, and any such walk is finite, so a count holds fractions: 11/7, 355/226, a series
 stopped at some term, each nearer π/2 and none of them π/2. A count uses the total's name and its approximants, and never
-has its value. The total itself, π/2 for one sweep and π for two joined, is the DHV's: every facing at once, the total
+has its value. The total named π/2 for one sweep and π for two joined is the DHV's: every facing at once, the total
 of a sum no one finishes. The DHV, whole, is therefore a limit, as the exact V is (§6, "Extents come by degrees"), and
 never a thing anyone has made; a read does not head for it.
 
@@ -1494,8 +1496,8 @@ A better fraction changes both factors and leaves the 1 untouched, so the 1 is e
 never waited on the limit. Ω's value is the one part of the equation no read or count reaches, and the one part the equation does
 not depend on: it is the price of saying how the turn splits the 1, and no one pays it to have the 1.
 
-Euler's identity goes the same way: the −1 never needed e or π. The corner is the quarter turn, exactly and with no root
-in it: w(1) = (1 + i)/(1 − i) = i. Two corners composed are the half turn, i × i = −1, a finite and rational statement.
+Euler's identity goes the same way: the −1 never needed e or π. The corner is the quarter turn in the DHV's names, exactly and with no root
+in it: w(1) = (1 + i)/(1 − i) = i. Two corners composed are its half turn, i × i = −1, a finite and rational statement.
 e^(iπ) = −1 is that fact with the arc given a length, π, and the composing written as an exponential, base e:
 
 | who | what it holds of e^(iπ) = −1 |
@@ -1515,7 +1517,7 @@ turn where a read has two corner steps. The assignment is a **reading**.
 The read's form shows three things the classical statement does not. First, Euler's identity is one member of a
 family, and the extreme one. w(s) × w(1/s) = −1 holds at every slope, pairing each direction with its exchange. Put
 s = 0: home lands at +1 and its exchange, the horizon, at −1. So e^(iπ) = −1 says that home and the horizon are an
-exchanged pair, and it is the only pair of the family that needs the horizon, which no read reaches; every pair
+exchanged pair, and it is the only pair of the family that needs the horizon as s = ∞, which must be declared (R1633); every pair
 between is finite and exact, and the classical statement does not mention them. Every pair between has a standpoint: it
 is two directions of one read. The identity is the one member with none, the family completed, and so the one member
 that carries π and e, which are how completeness from no standpoint is put into numbers. Second, the corner's member is
@@ -1598,8 +1600,8 @@ assignment is a **reading**.
 
 The count's tier is de Moivre's (1733): tossing and counting is what counting does, and the Gaussian is
 what the counts tend to. Ω arrives in that limit through Wallis's product (1656),
-Ω = (2·2)/(1·3) × (4·4)/(3·5) × (6·6)/(5·7) × …, every partial product a fraction: π/2, the DHV's total,
-approached by counting and held by no read (R1524). And what is exact flips once more. For the Cauchy the exact facts were the median and the equal halves, and
+Ω = (2·2)/(1·3) × (4·4)/(3·5) × (6·6)/(5·7) × …, every partial product a fraction: π/2, the total's name in the angle's chart,
+approached by counting and held by no read (R1591, R1633). And what is exact flips once more. For the Cauchy the exact facts were the median and the equal halves, and
 there was no mean; for the Gaussian the exact facts a count holds are the mean and the variance, which are
 sums. The Cauchy is kept by order and the Gaussian by sums, a law of directions and a law of amounts. This is no fifth
 read's identity: a read holds nothing of one Gaussian amount, only the direction of a pair, which is the Cauchy it
@@ -1613,7 +1615,7 @@ direction is uniform. So nothing is written anywhere along the family, and ν is
 a count of parties. Second, no finite ν has an e. The density's shape is (1 + t²/ν)^(−(ν+1)/2), rational
 in t or the square root of a rational, and e arrives only as Bernoulli's limit (1 + x/n)ⁿ, the gap from e^(−t²/2)
 falling as 1/ν. The Gaussian is then the DHV's in a second sense: one party's share among endlessly many, a
-classical limit (Maxwell; Borel 1914). Third, the π comes and goes with the parity of ν: the height at t = 0 is 1/π,
+limit stated by Maxwell and by Borel (1914). Third, the π comes and goes with the parity of ν: the height at t = 0 is 1/π,
 2/(π√3), 8/(3π√5) for ν = 1, 3, 5 and 1/(2√2), 3/8 for ν = 2, 4, with no π at all. The turn's constant belongs to the
 plane's pair; among more parties the constant is a ratio of two spheres' measures, and it holds π only when the
 count of parties, ν + 1, is even.
@@ -1659,7 +1661,7 @@ and again, leaves as it was.
 
 The quarter turn also reaches counts that show no turn at all. The sum of 1/n² over the odd numbers is exactly half
 the square of the quarter turn, 1 + 1/9 + 1/25 + … = ½·Ω², and the next ones are Ω⁴/6 and Ω⁶/15. The
-reason is the slope. One read runs from home to its horizon, a quarter turn in the DHV's measure, and stops. The
+reason is the slope. One read is home to its horizon at once, a quarter turn in the DHV's measure, and no further (R1584). The
 DHV, joining facings, carries the slope on, and it meets a horizon at every odd multiple of the quarter turn. Euler's
 expansion (1748) writes the slope as the sum of those horizons' pulls: at a turn x, the slope is the sum over the odd
 numbers m of 2x/((m·Ω)² − x²). Close to home the slope is the turn itself, so the pulls must total 1 there, and that
@@ -1706,28 +1708,28 @@ m + iγ, half its Cauchy in the cell (DYH). Each was reached from its own questi
 and nothing else. A demonstrated unity for the Cauchy and its Poisson kernel, not a principle for kernels in general.
 
 **Met, not made.** None of this keeps irrational or transcendental numbers out of the read's world. A direction whose
-reading is tan 1 is a direction like any other, painted, passed, ordered; the decimal 1.5574… is the DHV's account of
+slope the DHV writes tan 1 is a direction like any other, painted, passed, ordered; the decimal 1.5574… is the DHV's account of
 where it is. A read meets these numbers and does not make them.
 
 ## 10. A worked example: the mountain and the thumb
 
 Hold up a thumb, one mile wide in an agreed unit, and look at a mountain range twenty miles wide, ten miles off.
 
-**From the standpoint.** The range's ends sit at ±45°: the pair (half-width, distance) is at its corner. Of thirty-six
+**From the standpoint.** The range's ends sit at slope ±1 (±45° in the DHV's angle): the pair (half-width, distance) is at its corner. Of thirty-six
 fingers spread evenly over the two facings in front (the DHV's half turn), eighteen land on the range. Scale the world by a thousand and nothing in the
-view moves: still 45°, still eighteen fingers.
+view moves: still slope 1, still eighteen fingers.
 
 **Mountain equals thumb.** With no V, drawing the range at its own H reads it one thumb wide at half a thumb away: the
 dual hemispherical vantage's circle, V = H. Every amount is then off by V\*/H = 20, the same on both sides of the corner.
 
-**The two facings, read.** The range's ends at the corner read s = 1 and 1/s = 1: near times far is 1, the thumb
-given back, H in H. The mountain never enters.
+**The two facings, read.** The range's ends at the corner read s = 1 and 1/s = 1: near times far is 1, the thumb's
+faceless 1, H in H (R1592). The mountain never enters.
 
-**Walk one thumb.** Step one thumb toward the range and read again. The half-angle's reading goes from s = 1 to
+**Walk one thumb.** Step one thumb toward the range and read again. The half-width's slope goes from s = 1 to
 s′ = 10/9. The distance is d = H·s′/(s′ − s) = 10 thumbs and the range V = 2·s·d = 20 thumbs: extents, exactly. Count the
 thumb in miles and they are 10 miles and 20 miles: amounts.
 
-**The mountain as H** (§6, "The thing itself as H"). As the unit, its ends 90° across put the standpoint half a range-width
+**The mountain as H** (§6, "The thing itself as H"). As the unit, its ends at slopes ±1 (90° across in the DHV's angle) put the standpoint half a range-width
 from its middle, from one look; as the focus, a baseline of twenty miles puts it at parallax's corner, where one thumb
 walked has about ten times the least error.
 
@@ -1751,10 +1753,10 @@ and the tower is 15 metres tall and 60 away: the one amount. **Checked** (`runs/
 - **A Cauchy-type quantity is a direction where a turn that lays it can be named, apart from the law's shape.** A fat
   tail alone is no evidence of a turn: a mixture of amounts makes one too.
 - **The constants have owners.** π and e are the dual hemispherical vantage's; Ω names the sweep's total (R1591), and as numbers Ω, 1/Ω and the hemisphere's
-  2 and ½ are the DHV's totals, met by no read (R1524); the Cauchy's normalizing constant, the logarithm's nats and the angle's degrees are measures
+  2 and ½ are totals met by no read, π/2 and 2/π their names in the angle's chart (R1633); the Cauchy's normalizing constant, the logarithm's nats and the angle's degrees are measures
   laid over the read's things; the read's own versions are
   finite: an order, a ratio, a corner, a composition by tangent addition.
-- **The acts move.** An observer reads while it stands and turns, places while it walks and counts, and has an amount
+- **The acts move.** An observer reads where it stands, a read for each way it faces (R1620), places while it walks and counts, and has an amount
   when it agrees a unit.
 
 **The Cauchy is repeatedly misunderstood.** Each case below and each test that put the Cauchy to data found the same
@@ -1765,7 +1767,7 @@ is the square of a cosine of an angle between two planes of data (CCA); Fieller'
 arc of directions through the slope chart's infinity (FLR); the half-space's Poisson kernel is held as part of gravity's
 formula, where it is the stage, the same for a look, and gravity's part the paint (GRV, FCL; §7); the wrapped Cauchy sits
 in Kepler's dE/dν, set by the eccentricity alone, unread as a stage beside the payload r/a (ORB; `papers/reads-and-writes-runs.md` §1, item 8); and the same
-reading misled our own earlier work, the turn's 2/π taken as the payload's (CAH). The classical numbers are right in every
+reading misled our own earlier work, the turn's 2/π taken as the payload's (CAH). The standard numbers are right in every
 case; what is misunderstood is what the law is. The one case where no turn could be named (seed dispersal, physics paper §11) bounds
 the claim, not the finding. Tested since on 30 cases not looked at before (CMU, predictions
 first, a blind classifier): 17 were a turn or a pole off the line (15 resonances and line shapes, read as a phase
@@ -1782,7 +1784,7 @@ resonance §4.4, the orbit §4.5, Faraday §8.6, the seeds §11 (R1532).
 
 ## 12. Open questions
 
-- **O1–O3. Closed:** D3's word is "extent" (§1, D3); the thumb is the across axis's chosen zero (R792); a completed
+- **O1–O3. Closed:** D3's word is "extent" (§1, D3); the thumb is the across axis's zero (R792); a completed
   join is the dual hemispherical vantage's, neither a kind beside D1–D7 nor their sum (§1, "Reads, writes and the dual
   hemispherical vantage"; §9, "Four identities, one exchange"). What an angle needs comes in two stages (R796): the
   shares h² + v² = 1 need the one-length circle, the angle θ needs that and π; neither needs V* or a unit. Their closures are kept word for word in

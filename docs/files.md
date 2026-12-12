@@ -590,6 +590,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   essays (about 70 lines in 19 files: "K places on the sweep", essay 26's "one heat map, never two"). Left: devices,
   turns of space, Euler's −1, a spin's half-angle, measured angles, the DHV's joins and anything already marked;
   `papers/archive/` and SPN, the record, not swept.
+  Part 2 of *Reads and Writes* was then brought to the rulings since R1591 (12 Dec 2026, Tom: "proceed"): about 75
+  rewordings over §6–§12, four reviewers a range. Ω is no longer the read's limit (R1603); Ω × 1/Ω = 1 holds whatever the
+  total, performed by no read (R1592); R1524's tags are R1591's; the total is 1.5707963… on the chord, π/2 its name in the
+  angle's chart (R1633); the read has a pivot and a picked point, no H; "classical" stamps became named sources (R1530,
+  R1619); the withdrawn "Ω walks the arc" and "then called the trace" were taken out (R1235). Paragraphs and Tom's quotes
+  unchanged in count. Left for Tom: "Every total takes π" (§8), "the price is an infinity" for the SHV (§9), Tom's own
+  "The sweep ends at the next pivot" and R1329's "a sweep that does not complete", and §10's thumbs held up and looked along.
   The consolidation of *Reads and Writes*' opening (12 Dec 2026, Tom: "make a consolidation plan", then "yes, proceed",
   "yes", "yes", "yes"; `plans/rw-consolidation-plan.md`, PRs 991–994): the Abstract and "What kind of claim each is" now
   open the paper, then the front matter, the foundation, the central premise, "The two vantages' declarations" (a new
