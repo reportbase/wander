@@ -14,7 +14,8 @@ and the finding is where the two vantages part, by what each needs (R1606). §13
 a difference in what is needed, or two different questions, never a different number for the same question.*
 
 *Since R1633–R1636 (12 December 2026; Tom: "update physics paper"): the read has a pivot and a picked point, nothing more,
-and the relation space the thumb sets up integrates to 1.5707963… with no π (π/2 its name in the angle's chart; the
+and the relation space the thumb sets up has its total as a proper integral on the chord (both ends reached, no ∞ declared), a
+completion, the one chart-free number, named π/2 in the angle's chart (R1639; the
 abstract, §1.3, §2, §6.4's table, §13); the DHV reconciles discrete, scaled things with continuous, scale-free observation
 by V = H, its scale by definition where the SHV builds scale from several reads (the abstract, §13); the stage has one
 geometry and each play its own (the abstract, §13).*
@@ -128,8 +129,8 @@ exact arithmetic, with its prediction written before its run, and the cases wher
 The reproductions are the baseline, not the finding. With the numbers got again, the paper asks where the two vantages
 part: the single hemispherical vantage (the read, one standpoint, slopes, the median) and the dual one (the shape held
 whole, V declared equal to H, the mean). They part by what each needs: a total, π, a V, a record. A read's operations
-close without π, and so does the total: the relation space the thumb sets up, integrated on the chord, is 1.5707963…, with
-no π, the vertical reached at h = 0 and nothing declared, π/2 only its name in the angle's chart (R1633). One read has no scale; the SHV builds scale
+close without π; the total does not: the relation space the thumb sets up, integrated on the chord, is a proper integral,
+the vertical reached at h = 0 and no ∞ declared, but evaluating it is a completion, the one chart-free number, named π/2 in the angle's chart (R1633, R1639). One read has no scale; the SHV builds scale
 from several reads (parallax, a carried link), where the DHV has it by definition, V = H the radius of one sphere held
 whole, and so reconciles discrete, scaled things with continuous, scale-free observation in one figure (R1634, R1635); a shot and a flock run with no trigonometric call; a cluster's distance from noisy parallaxes is found
 by the median with no declaration, where a per-star distance with a mean needs a declared prior and, where the parallax
@@ -264,8 +265,8 @@ reading harder.
 
 A bridge is also where π becomes appropriate (*Reads and Writes*, R1524–R1525). A read has a pivot and a picked point, the thumb their gap, no H and no V
 and nothing placed against V (the sweep a density map, not a path, R1584), so no π and no limit enters it. The sum of every h-to-v relation, integrated
-over the relation space the thumb sets up (∫₀¹ dh/(h² + v²) on the chord), is 1.5707963…, with no π and no vertical declared (R1633);
-π/2 is its name in the angle's chart, the DHV's, and no read writes it. Once a bridge makes V known, the circle closes on a size and the
+over the relation space the thumb sets up (∫₀¹ dh/(h² + v²) on the chord), is a proper integral, no ∞ declared, its integrand rational and
+root-free, but its value is a completion, the one chart-free number (R1633, R1639); π/2 is its name in the angle's chart, the DHV's, and no read writes it. Once a bridge makes V known, the circle closes on a size and the
 DHV's mathematics (π, e, limits, totals) is the right tool, the reads' account once V is written in. It is exact only
 for the exact V, itself a limit: a real bridge knows V to a tolerance (a measured speed, a baseline to its last digit,
 a kind to its scatter), and the classical formula holds to that precision. Physics' formulas with π in them stand
@@ -384,20 +385,20 @@ supplement). Malus holds one thing in two: amplitudes on the arc, intensities on
 on the arc. FRM's census of seventeen rows found each where its parts put it, the form named first. The chord is the read's
 own frame: a direction held as shares of its sum, h = 1/(1 + s), v = s/(1 + s), needs no root and no V, and the turn's even
 weight sits on it as dh/(h² + v²) = dh/(1 − 2hv), rational, symmetric in h ↔ v, 1 at the ends and 2 at the corner, its
-median at the corner and its quartiles at 1/√2 and 1 − 1/√2; its total, ∫₀¹ dh/(h² + v²), is 1.5707963…, both ends reached,
-no π, π/2 only its name in the angle's chart (R1633). The arc is the DHV's
+median at the corner and its quartiles at 1/√2 and 1 − 1/√2; its total, ∫₀¹ dh/(h² + v²), a proper integral (both ends reached,
+no ∞ declared), is a completion, the one chart-free number, named π/2 in the angle's chart (R1633, R1639). The arc is the DHV's
 drawing of the same turn, a square root a direction, V = H declared. The chord carries the sum share's weight, dh, as
 well: one frame, two laws told apart by the weight, as FWD found on LIGO (§9). A reading; the identities are textbook,
 the chord's weight a change of variable, barycentric coordinates its classical name (Möbius 1827).
 
-**One weight, one total, π only in the angle's chart** (R1619, R1633; FRM part D) [exact]. The chain rule carries the turn's weight from chart to chart:
+**One weight, one total, π at every point only in the angle's chart** (R1619, R1633, R1639; FRM part D) [exact]. The chain rule carries the turn's weight from chart to chart:
 1/(1 + s²) per unit slope, 1/(h² + v²) on the chord, 2/(1 + t²) on the arc by half-slope, and 1 on the angle. The
-integral from horizontal to vertical is the same in every chart, the one quantity no chart changes: 1.5707963…, had in
-rational terms, the vertical reached at h = 0 and nothing declared (the chord's ∫₀¹ dh/(h² + v²); or, by the exchange and tangent addition, twice the
-rational series for the turns of slopes 1/2 and 1/3, Euler's split, exact in fractions to sixteen digits at forty terms),
-and named π/2 only in the angle's chart (R1633). The angle is the only chart with a flat weight and the only one with a
-transcendental coordinate, θ = arctan s: the DHV pays π at every point; the rational charts have the total as that
-number, π entering only where it is named. The classical routes to π are these charts: Archimedes the arc's
+integral from horizontal to vertical is the same in every chart, the one quantity no chart changes: 1.5707963…, a
+completion (the chord's ∫₀¹ dh/(h² + v²), a proper integral, the vertical reached at h = 0 and no ∞ declared; or, by the exchange and tangent addition, twice the
+rational series for the turns of slopes 1/2 and 1/3, Euler's split, exact in fractions to sixteen digits at forty terms, a limit),
+named π/2 in the angle's chart; writing it as a decimal renames it and does not remove π (R1633, R1639). The angle is the only chart with a flat weight and the only one with a
+transcendental coordinate, θ = arctan s: the DHV pays π at every point; the rational charts pay π
+once, at the total, a completion. The classical routes to π are these charts: Archimedes the arc's
 length (the half-slope weight), Madhava–Leibniz the heat over the near field, and Machin the exchange, tangent addition
 landing in integers on the corner (1/5 four times less 1/239 is 28561/28561). The pieces are classical and trivial, and the
 package is obscure; *Reads and Writes* now leads with it ("The foundation: h, v and 1").
@@ -1193,7 +1194,7 @@ the one place the three are set apart.
 | How the halves join | they add, front and behind together all there is | opposites subtract, u against −u (nothing inside a shell) | facings joined into the closed turn (π its total) |
 | Its statistic | order: a median at the corner, no mean | a first moment: a sum, with a mean | the mean (R1439) |
 | Its symmetry | the exchange s ↔ 1/s, fixed at the corner | opposite directions u ↔ −u, fixed nowhere | every turn of space alike: no facing, so no direction or exchange singled out |
-| Total | the relation space integrated, 1.5707963…, had with no π and no vertical (R1633); π/2 its name in the angle's chart, the DHV's (R1524) | every facing's, the whole sphere | the whole, completed (π and e its completions, R909) |
+| Total | once, at the total: the relation space integrated, a proper integral on the chord (no ∞ declared), a completion, the same number in every chart, named π/2 in the angle's chart, the DHV's (R1524, R1639) | every facing's, the whole sphere | the whole, completed (π and e its completions, R909) |
 | Scaling | unmoved | moved: the pull × k as lengths × k | moved: its amounts in a unit |
 | Who holds it | a standpoint | the matter at a place, held by no one (R950) | no one: a synthesis of reads (R1239) |
 | How it is met | it is the read | only through a read of its effects (a plumb line, a lens) | never stood at, only drawn (R967) |
@@ -2503,8 +2504,8 @@ gradient and the median exactly; the DHV's numbers here answer other questions. 
 far end, were killed on both routes alike: the failure was the fit's, not the vantage's. [simulation, exact]
 
 *Totals declared or counted* (R1607, R1608). A total is had by declaring it (V = H, with π) or by counting finitely many
-writes; an open sweep has neither. Its relation space, integrated, is the third way: 1.5707963…, had in rational terms
-from the horizontal with no vertical reached and nothing declared (R1633). How many addresses a read gives a size V grows as its logarithm; which law a counted
+writes; an open sweep has neither. Its relation space, integrated on the chord, is a proper integral, both ends reached and no ∞
+declared, but its value is a completion, the one chart-free number, named π/2 in the angle's chart (R1633, R1639). How many addresses a read gives a size V grows as its logarithm; which law a counted
 total follows (the holographic bound's area, ordinary matter's volume) is open and is not claimed to match. [reading]
 
 *Measured: one distance from noisy parallaxes* (PLX, §7.2). On Gaia's parallaxes of NGC 6397 and 47 Tucanae the median, negatives kept,
@@ -2550,7 +2551,7 @@ stated plainly (R1625; Tom: "Withdraw r1616.  Dhv has many flaws, let's not pret
 - **It makes transcendental calls a read does not:** 13 a shot (PSV), 3 a particle-step (VSK), four a step for a drone's
   attitude, each agreeing to rounding with the SHV's arithmetic. [simulation]
 - **It pays π at every point.** The angle flattens the weight by making every point transcendental; the rational charts
-  have the total as a rational sequence, 1.5707963…, π only where it is named in the angle's chart (R1619, R1633). A share needs the whole declared, E/(2π) or of π/2, where a read has the heat
+  pay π once, at the total, a completion, the same number in every chart, named π/2 in the angle's chart (R1619, R1633, R1639). A share needs the whole declared, E/(2π) or of π/2, where a read has the heat
   and the identities whatever the total (R1592, R1603). Each boost adds a logarithm, where slopes and Doppler factors
   multiply rationally (HYP). [exact]
 - **It declares without naming.** Trigonometry and the unit circle rest on V = H, a declaration seldom stated as one
@@ -2587,8 +2588,8 @@ DHV's V, π, total and mean were not needed for any of the shared numbers. [read
 QFC every gravitational number came out as the DHV has it: Newton's field, Gauss and Poisson; linearized general
 relativity, γ = 1, light bent 4M/b, the Shapiro delay, Cassini's γ − 1 = (2.1 ± 2.3) × 10⁻⁵ met at 0.9σ; the moving
 lens's (4M/b)γ(1 − v_z); the spherical designs. None is new and none differs. Where the roads part is in what each
-needs: the SHV carried no π in the field, the metric, the coupling or the bend, π entering only where a total over
-directions is declared (the DHV's Green's function has its 4π built in); it read each face's own hemisphere, never the
+needs: the SHV carried no π in the field, the metric, the coupling or the bend, π entering only at a total over
+directions, declared or completed (R1639) (the DHV's Green's function has its 4π built in); it read each face's own hemisphere, never the
 sphere held whole; and the bend closes algebraically, its total 2, the Shapiro delay needing one logarithm. That is the
 SHV's case at the size measured (R1625): fewer declarations for the same numbers, not a number the DHV gets wrong, which
 no measurement here could tell apart. The first nonlinear order followed (PRH): the sum, iterated with the field's own
