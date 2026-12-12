@@ -1,0 +1,6 @@
+η 0.6 seed 11: N 1834, contacts 88401; places, speeds, wall, virial, counts identical
+η 0.6 seed 12: N 1834, contacts 88258; places, speeds, wall, virial, counts identical
+η 0.3 seed 11: N 917, contacts 8973; places, speeds, wall, virial, counts identical
+η 0.3 seed 12: N 917, contacts 9497; places, speeds, wall, virial, counts identical
+1. the engine plays EVD's scheduler bit for bit: yes
+2. 72 balls of mixed sizes, e 0.9, the balls' grip and spin on: 3269 events, 823 contacts; deepest overlap at the end 0.0e+0; the top ×4 the same crowd bit for bit: yes (events 3269)
