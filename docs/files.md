@@ -573,6 +573,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   (continuous, scale-free, one hemisphere); the SHV keeps them apart, joined only by a named bridge. *Reads and Writes*
   gains "What V = H reconciles" after the declarations; physics §13's list of the DHV's flaws gains "It reconciles two
   opposites in one sphere". **For new writing: name the DHV's reconciliation as a merge, the numbers agreeing.**
+  R1635 (12 Dec 2026, Tom: "shv requires multiple reads to inject scale.   dhv has scale by definition.", then "Yes,
+  record it."): the DHV's case for itself, in geometry: one read has no scale, the SHV builds it from several reads; the
+  DHV has it by definition, V = H the radius of one figure held whole; defined, not read, off by V*/H. *Reads and
+  Writes* gains "Scale: from several reads, or by definition"; physics §13 a paragraph under the reconciliation's bullet.
   The v59 review's A and B (11 Dec 2026, Tom: "yes, do A and B"): *Reads and Writes* gains "Proposition (when faces
   cancel)" after "The aggregation law" (exact, approximate, failure; `runs/qfc/cancel.py` and `cancel.txt`: Legendre
   coefficients of the spin and Lambert faces, spreads on the five solids) and two paragraphs in "The central premise"
