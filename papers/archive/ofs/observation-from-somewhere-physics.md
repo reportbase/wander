@@ -11,7 +11,7 @@ world. Each result says which of the three it is. Appendix A names the run behin
 
 ## Abstract
 
-OFS works out the geometry of a reader that stands somewhere and holds one length of its own, H, but not the size of
+OFS works out the geometry of a reader that stands somewhere and has only a thumb (a pivot and a picked point; its length written H, R1633), but not the size of
 what it reads. Two of its results matter most for physics. First, everything a reader receives at one standpoint is a
 ratio, so scaling the whole world by one factor changes no reading; an amount needs one amount carried in from outside
 (OFS Proposition 8). Second, what arrives along a direction cancels from the direction's reading, so the reader's
@@ -46,7 +46,7 @@ assigns to the blueprint, not to the reader.
 
 OFS is a geometry paper and keeps physics out on purpose (its one exception is special relativity's sky, OFS §11). It
 asks what geometry a reader needs when it does not know the complete object. A *writer* states things in amounts, every
-length at once to one scale, and needs the true sizes to do it. A *reader* stands somewhere, holds one length of its own,
+length at once to one scale, and needs the true sizes to do it. A *reader* stands somewhere, has only a thumb (one length, a pivot to a picked point),
 and reads ratios. The corpus that produced OFS also ran a long series of tests on physics: first inside a simulated
 world, from 3 October 2026, then in exact arithmetic and on published data, from 10 October. This paper collects them.
 
@@ -107,12 +107,12 @@ v = h, the *corner*, the only reading fixed by the reciprocal x ↦ 1/x (OFS Pro
 geometry and carry no unit; uppercase H, V and the distance d are amounts. A conclusion crosses from one to the other only
 across a named bridge: an amount supplied from outside.
 
-**The one-length circle.** The reader holds one length, H, and nothing else to measure with. Turned uniformly, that one
+**The one-length circle.** The reader has only the thumb, of length H in a writer's notation, and nothing else to measure with. Turned uniformly, that one
 length traces a circle, and the readings of the turn follow the Cauchy distribution: on the quarter turn, median at the
 corner, quartiles √2 − 1 and √2 + 1, no mean (OFS Proposition 5).
 
 **Address and payload.** The directions from the standpoint are the *addresses*; whatever arrives along them is the
-*payload*. If what arrives along each direction lies at some unknown reach ℓ, its components in the reader's unit are ℓh
+*payload*. If what arrives along each direction lies at some unknown reach ℓ, its components in thumbs are ℓh
 and ℓv, and the reading is ℓv/ℓh = v/h. So the payload cancels from every single reading (OFS Theorem 6(a)); order
 statistics survive every change of payload, and of the means only an affine change commutes with them all (6(b), (c)).
 Fingers order; colours add.
@@ -705,7 +705,7 @@ computed from the step where π enters matches its source. Sorted:
 So 2/π is not one thing, and a single 2/π does not fingerprint the uniform turn. OFS's reader, counting by its inscribed
 sweep, holds shares and medians, not means, so most of these 2/π belong to the payload's side: a mean taken over the turn. The even turn shows
 instead in every projection's mean being 2/π at every offset. OFS's π/2 · 2/π = 1, a writer's measure of the two sweeps
-over one line whose product returns the reader's own H, is one more: a ratio of two sums over the turn, the writer's
+over one line whose product returns the reader's own thumb, is one more: a ratio of two sums over the turn, the writer's
 (OFS §4, "Rates, not angles").
 
 ## 12. What failed, and what it taught
