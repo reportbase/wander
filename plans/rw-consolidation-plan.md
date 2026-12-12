@@ -84,3 +84,13 @@ resolving (pass 3). Not checked: whether the new order reads better. That is Tom
 3. The DHV's flaws, the thesis in gravity and where the SHV is preferred reduced to pointers into the physics paper?
    (Recommended: yes; they are physics and are held in full there.)
 4. Start the work with pass 1 alone, and review before the merges of pass 2? (Recommended: yes.)
+
+## Done
+
+12 December 2026, Tom answered yes to all four. Pass 1 (PR 991): move only, 255 paragraphs kept once each, R-tags and
+quotes unchanged. Pass 2 (PRs 992, 993): R1524 merged into R1591; the three assessments cut to pointers to physics §13.4,
+every dropped number checked there; the stage and the spin set beside R1636; the foundation's π rows brought to R1633.
+h, v and 1 and the thumb turned out to be said in full once each, so nothing to merge. Pass 3 (PR 994): "The
+foundation" now "below"; the gravity subparts cited as §7 point to physics §6.4.1–§6.4.2; part 2's "A circle that
+cycles" is §5; R1041's two lines meet the play as the paint (R1560, R1632, Tom's "yes"). Before §0: 362 lines, the
+Abstract at line 12. Not checked: whether the order reads better.
