@@ -597,6 +597,14 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1619); the withdrawn "Ω walks the arc" and "then called the trace" were taken out (R1235). Paragraphs and Tom's quotes
   unchanged in count. Left for Tom: "Every total takes π" (§8), "the price is an infinity" for the SHV (§9), Tom's own
   "The sweep ends at the next pivot" and R1329's "a sweep that does not complete", and §10's thumbs held up and looked along.
+  Then part 2 was made to defer to part 1 (12 Dec 2026, Tom: "part 2 has not been updated recently.    all the core ideas
+  should have already been explained in part 1.     if conflicts, defer to part 1."): four reviewers read part 1 and a
+  range of part 2 each, about 40 edits. The SHV has the total on the chord as 1.5707963…, π/2 only its name (so "Every
+  total takes π" and "the price is an infinity" were brought to part 1's Abstract and foundation); s and 1/s are facing V
+  and facing away, halves of one facing (R1435); trig rests on V = H; the DHV's scale by definition (R1635); a pull a read
+  of a summed payload (R1632); the SHV's turn by tangent addition, the paint moving (R1595). Part 1's own "one observer's
+  two facings" and its glossary's "held by no read or count" were brought to R1435 and R1633 too. "The sweep ends at the
+  next pivot" and R1329 stand: part 1's §0 step 16 says the same.
   The consolidation of *Reads and Writes*' opening (12 Dec 2026, Tom: "make a consolidation plan", then "yes, proceed",
   "yes", "yes", "yes"; `plans/rw-consolidation-plan.md`, PRs 991–994): the Abstract and "What kind of claim each is" now
   open the paper, then the front matter, the foundation, the central premise, "The two vantages' declarations" (a new
