@@ -11,7 +11,8 @@ in* Reads and Writes, Part 2 *(`papers/reads-and-writes-part-2.md`), numbered on
 
 ## Abstract
 
-Both vantages are built from three pieces: two unit relations, h and v, and the 1 they fill. They fill it in four ways,
+Both vantages, the single hemispherical vantage (SHV, one standpoint and one hemisphere) and the dual hemispherical
+vantage (DHV, the drawn whole, both hemispheres), are built from three pieces: two unit relations, h and v, and the 1 they fill. They fill it in four ways,
 the chord h + v = 1, the arc h² + v² = 1, the square max(h, v) = 1 and the exchange x · 1/x = 1, and how the parts stand
 decides which. One weight lies on the relation space h to v, and the chain rule carries it between the charts. The
 derivative (the heat) is rational in every chart but the angle's, and the integral is the same in all: the relation
@@ -94,7 +95,7 @@ for and not found are marked (R1530).
 | Claim | Kind | Where shown |
 | --- | --- | --- |
 | Four ways two parts fill one whole (chord, arc, square, exchange); which applies is set by how the parts stand | Construction; the choice by how they stand a reading | "The foundation" |
-| One weight on the relation space, carried between charts by the chain rule; the heat rational in every chart but the angle's; its total π/2 in all | Construction | "The foundation"; RCP, SHX |
+| One weight on the relation space, carried between charts by the chain rule; the heat rational in every chart but the angle's; its total the same in all, 1.5707963… on the chord, π/2 its name in the angle's chart (R1633) | Construction | "The foundation"; RCP, SHX |
 | These pieces put together as the two vantages | Searched (the assembly not found stated) | "The foundation" |
 | The uniform turn read in the slope is the Cauchy: median at the corner, no mean | Construction (classical; OFS Proposition 3) | §1, §3 |
 | The sweep is a turn only with V = H drawn | Construction (OFS 3(e), 5(d)) | §1; R215 |
@@ -104,11 +105,11 @@ for and not found are marked (R1530).
 | The read holds K, not N (the cull), K's slots reaching the horizon | Construction (slot edges; KAL) | §5 |
 | The DHV is the mean, the SHV the median | Reading, on Constructions (the Cauchy's mean does not settle; a running mean is two numbers, a median needs more) and Checked (MMT runs 1–2) | "Start here" |
 | Every operation of a read closes without π or a transcendental | Construction, Checked in floats [simulation] | SHX, PSV, VSK |
-| A pull is a read of a payload whose faces cancel | Reading (R1632) | D2; "One cycle, one stage, many plays"; §7 |
+| A pull is a read of a payload whose faces cancel | Reading (R1632) | D2; "One cycle, one stage, many plays"; physics §6.4.2 |
 | When faces cancel (Funk–Hecke: exact, approximate, failure) | Construction | "Proposition (when faces cancel)"; `runs/qfc/cancel.py` |
 | Born's weight is the stage's heat at one slope of the half-angle sweep | Construction (an identity); calling it the stage a Reading (R1626) | "One cycle, one stage, many plays"; physics §8.1 |
 | A direction from two parts carries the turn's weight (LIGO, KiDS) | Checked [data] (FWD, ISO) | physics §9, §12.3 |
-| Gravity's numbers by the sum of faces (Newton, Mercury's perihelion, Einstein–Infeld–Hoffmann) | Reproduction [exact; Cassini, ephemerides, double pulsar] | "The foundation"; physics §6.4 |
+| Gravity's numbers by the sum of faces (Newton, Mercury's perihelion, Einstein–Infeld–Hoffmann) | Reproduction [exact; Cassini, ephemerides, double pulsar] | "The thesis, met in gravity"; physics §6.4, §13.4 |
 | The engines (pool, swarm, Boris step, Sedov–Taylor in levels) | Reproduction [simulation, data]; the Boris step as tangent addition Searched | physics §10 |
 | The read–write cycle is what happens in the world | Hypothesis; its handle the tick's bound, Checked (TCK: Mercury, the double pulsar) | "The central hypothesis" |
 | Where the SHV is preferred, at the size measured | Checked [simulation, data], each at its size (R1627); elsewhere ties | "Where the SHV is preferred" |
@@ -117,9 +118,9 @@ A passage written before this key that carries no tag is to be read by this tabl
 allows, the row stands.
 
 **How this paper is kept.** It is a working paper, the source of truth that AI sessions iterate on, not a text for
-publication. So it is written as a specification. The definitions come first and are numbered (D1–D7); every later
+publication. So it is written as a specification. The definitions are numbered (D1–D7, §1); every later
 section is checked against them. **The mathematics and physics are classical throughout unless marked otherwise**, and
-"classical" is not repeated passage by passage (R1530); sources are named where they help. Two marks remain: **checked**
+"classical" is not repeated passage by passage (R1530); sources are named where they help. The marks are the key's above; the two most used are **checked**
 (exact arithmetic or a measurement made here, listed under Code and data) and **reading** (ours: a way of dividing what is
 known, not a result). Where a result was searched for and **not found in print**, it says so, since those are the
 informative cases.
@@ -275,7 +276,7 @@ searched (R1619).
 
 ## The two vantages’ declarations
 
-**When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: H alone,
+**When V is known, π and limits are appropriate.** (R1525.) The boundary is V. With V unknown there is a read: the thumb alone,
 the slope, the heat, composition and the corner, no π, no limit, no total. Once V becomes known the circle closes on a
 size, the whole has a sum, and the DHV's mathematics (π, e, limits, the totals Ω and 1/Ω stand for) is the right tool:
 the reads' account once V is written in, correct as a synthesis (R1239), not a rival to the read. Two precisions. V
@@ -298,7 +299,7 @@ redraws nothing. Wherever this paper sets a trigonometric form beside a read's, 
 form carries V = H inside it. What the read has in V's place is its own (R1578; Tom: "But reads do not know V. It only knows it's own thumb, and
 declares it to be the median, creating proportional space in the near field and logarithmic space in the far field."):
 it knows only its thumb, and the thumb is declared the median, one thumb splitting every direction's heat in distance
-in half whatever H is. That one declaration, with no V, lays both spaces: the near field in proportion, the first half
+in half whatever its length. That one declaration, with no V, lays both spaces: the near field in proportion, the first half
 of the thumb as much as the second, and the far field in ratios, each halving holding the same heat as the one before,
 logarithmic when given a value (§5, "Near and far"). So there are two declarations, one each: the DHV declares V = H and
 gets the unit circle and trigonometry; the read declares nothing of V, only its thumb the median, and gets the near
@@ -347,7 +348,7 @@ paint's median, the median direction of what arrives, is computed, by holding th
 of writes is always a record of what has happened (R1049), and the least it can carry forward is a running mean, a sum and
 a count; an exact median of a history needs more, information about how the whole past is spread (Munro and Paterson). The
 two axes interlock: the present alone does not force a median (amounts held at one moment can be averaged with no history,
-as a pull's payload at a place is, §7); the present facing an open horizon does. A compressed history of writes carries its
+as a pull's payload at a place is, *Reads and Writes in Physics* §6.4.2); the present facing an open horizon does. A compressed history of writes carries its
 mean exactly, in two numbers and whatever the order the writes came in, and that mean narrows as writes accumulate only
 for amounts with a finite first moment; for slopes running to a horizon it never settles. A median it carries only
 approximately: a tracker of five numbers (P², Jain and Chlamtac 1985) narrows as the count grows only while the stream
@@ -355,7 +356,7 @@ holds still, and a reservoir of K values holds it in any order but only to a flo
 present is not bound to the past: a read writes nothing and never carried the history,
 so a write made from the present read can depart from the average, and the record changes only if a write changes it. The
 record is a resource, not a command. So the two are partners, not competitors (R1442). Read the other way round, this is
-the cycle the next section states as the paper's central hypothesis: a read holds the present, leaves a write, writes
+the cycle stated after §5 as the paper's central hypothesis: a read holds the present, leaves a write, writes
 accumulate into a record, and the next read meets them as paint. Worked out in §1, "Why the read, deeper: the present and
 the past" and "DHV is the mean; SHV is the median"; told as an essay in essay 37; tested in `plans/mmt-plan.md` (MMT runs 1–2).
 The lighthouse is a picture of the two statistics, not evidence for the hypothesis; the principles are the two vantages'
@@ -432,13 +433,14 @@ median of the heat, half each side, with no total needed to find it (G6).
 slope runs on without end. That end is the *horizon*, approached and never reached. Weighting each slope by its heat gives
 s·ds/(1 + s²), which never closes, so the heat has a median and no mean (§3; G7).
 
-**8. The total and the two ends.** The heat summed over the whole sweep, home to horizon, by the DHV, is π/2 (Ω written
-as a number), the only place a constant enters,
-and no rational step reaches it: of all rational half-slopes only 0 and 1 ever come back home (G8). Divided by it, the
+**8. The total and the two ends.** The heat summed over the whole sweep, home to horizon, is 1.5707963…: on the chord,
+∫₀¹ dh/(h² + v²), both ends reached and nothing declared, with no π (R1633); π/2 is that number's name in the angle's
+chart, the DHV's (Ω written as a number). Dividing by it is the only place a constant enters, and no rational step of
+the turn reaches the horizon: of all rational half-slopes only 0 and 1 ever come back home (G8). Divided by it, the
 heat becomes the law (1/Ω)·1/(1 + s²), totalling 1. So Ω is the sweep's total and 1/Ω the law's height at the pivot (R1591), and they multiply to 1 (§9, "The
 two points: Ω and 1/Ω"). That the product is 1 is arithmetic; that Ω and 1/Ω sit at the two points, the pick the sweep's
-centre and the pivot pointing, is the paper's reading. Written as a number, Ω is the DHV's total, π/2, which no read holds or tends to and
-no count reaches (R1524); the read has the sweep, not its total. Nothing performs the
+centre and the pivot pointing, is the paper's reading. Written as π/2, Ω is the DHV's total, which no read holds or tends to and no count
+reaches (R1524, R1633); the read has the sweep, and its total as that integral, never as π/2. Nothing performs the
 multiplication: the thumb is 1 in itself, and Ω and 1/Ω say how the sweep stands to it (R1389).
 
 **9. Turns compose.** One turn after another composes by s ⊕ a = (s + a)/(1 − sa), in fractions and exactly; the
@@ -491,8 +493,9 @@ parallax (R1426). A new pick from the same pivot moves no pivot: it recentres th
   scaling. It ends on the next pivot: what the read holds there is the direction to it; how long the next link is,
   against the last, is an extent, had once the link is walked (R1435). The stretch between the two pivots, step 2's thumb, has a size and no face; it is
   the write, one for each link, and each is 1 in itself.
-- *s and 1/s for every link, Ω the limit.* A link read from its near end is s, from its far end 1/s. Ω and 1/Ω are
-  where those run to; they are never multiplied through the 1.
+- *s and 1/s for every link.* A link read from its near end is s, from its far end 1/s. Ω and 1/Ω are the sweep's
+  total and the law's height at home (R1591), not limits a link's readings run to (R1603); they are never multiplied
+  through the 1.
 - *Each pivot is the next heat and the next corner.* The picked point is one thumb off, the corner (step 10), so the
   next pivot is the corner of the last. In observation it is picked; in a given shape it falls by some other rule, and
   which rule is open.
