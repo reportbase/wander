@@ -406,7 +406,7 @@ equation" carrying the measure as well as the equation.
 
 What the pick gives and what takes π. With the pick come the Cauchy's heat about the look, its ratios, the corner
 splitting it in half by the exchange, and its shares round the look (1 − 1/√(1 + r²), half within √3): none with π.
-Every total takes π: the sphere's area 4πH² and its closing, and equally the 1/(2π) that makes the heat a probability.
+Every total named takes π: the sphere's area 4πH² and its closing, and equally the 1/(2π) that makes the heat a probability (had in a rational chart, a total is a number with no π in it, π only its name in the angle's chart: part 1, "The foundation: h, v and 1", R1619, R1633).
 So the sphere is not had. It is the thumb inferred on every direction, and π is that inference, the turn completed. **The
 Cauchy is the single vantage's, given by the pick; the sphere held whole, closed and even, is the dual vantage's,
 inferred with π.** Of the near sphere one read reaches every point (each direction in front lands on it once); what it
@@ -1466,13 +1466,13 @@ corner; the heat's equal halves either side of the corner; the four facings; and
 arrives is changed, none was measured, no step is taken and no algorithm run to have them, and they take no time, since a
 read holds none (§3, "What a read is"). They are the read's forms of "Four identities, one exchange", rational in s.
 
-The numbers Ω and 1/Ω are not free. As a number, Ω (the sweep's total, R1591; on the chord 1.5707963…, π/2 its name in the angle's chart, R1633) is transcendental, the limit of a series ("A limit makes the transcendental numbers", above), never of a read: no finite count of steps gives its value, only
-ever a fraction near it, each further digit at a further cost, the whole of it at an infinite one. It can be named
-exactly, as the total of the turn, and the name used; what cannot be had in finite time is the value. So the sweep
-only seems to hand over Ω at no cost. What it hands over free is that there is a whole, split in equal halves at the
-corner, and that near and far, s and 1/s, multiply to 1; how much the whole is, Ω, is a
-completed sum, named π/2 by the DHV. That is the exact sense of "Ω is the price", above: the price is an
-infinity, paid only at the limit, and a read never pays it because a read never needs the value.
+The numbers Ω and 1/Ω are not free. As a number, Ω (the sweep's total, R1591; on the chord 1.5707963…, π/2 its name in the angle's chart, R1633) is transcendental, the limit of a series ("A limit makes the transcendental numbers", above), never of a read: no finite count of steps gives all its digits, only
+ever a fraction near it, each further digit at a further cost. On the chord the SHV has it as that number, 1.5707963…,
+both ends reached and nothing declared (part 1, "The foundation: h, v and 1"; R1633); naming it π/2 is the angle's
+chart's, and the name is where π enters. What a read has free is that there is a whole, split in equal halves at the
+corner, and that near and far, s and 1/s, multiply to 1; how much the whole is, Ω, is a completed sum. That is the
+exact sense of "Ω is the price", above: a read never pays it because a read never needs the value, and the SHV,
+totalling on the chord, has it without π.
 
 So there are a read and a count, both the standpoint's own, and the classical statement set beside them for comparison. A read has slopes, the corner and equal halves; it uses no total and tends to no limit, since it is the whole density map at once, never a sweep gone some way toward the vertical (R1591, R1584). A count
 is of a walk actually made, and any such walk is finite, so a count holds fractions: 11/7, 355/226, a series
