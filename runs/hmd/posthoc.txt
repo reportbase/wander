@@ -1,0 +1,96 @@
+sha256 072d2180bf11ef182023898ee1a503ca145908fc9c38d58790c741b4d73a3643 bytes 72534
+post hoc: the line 18.493 (Alves et al. 2002, a distance modulus, not an H0) left out; lines 813 -> 812
+data lines 582 | numeric-first lines not taken 71
+  kept:  50   +2   -2  1996.00  AS  Tammann, G. \& Sandage, A. 1996in IAU Symp 168, {\it Examining the Black Body and 
+  kept:  77  +22   -2  1996.02  AV  VandenBergh, S. 1996, in IAU Symp 168, {\it Examining the Black Body and Diffuse B
+  kept:  56   +5   -5  1996.05  OS  Sandage, A. 1996, AJ 111, 1.  Spiral Luminosity Functions
+  kept: ...
+  kept:  77            2007.559 O   An, D., Terndrup, D. \&  Pinsonneault, M. 2007, ApJ submitted. Astroph07073144.  R
+  kept:  54            2007.968 O   Arp, H. 2007,   Astroph 0712.3180.
+  kept:  63            2010.379 S   Gupta, S. \& Saini, T. D. 2010, ArXiv1005.2868. SN data direction dependence
+  not taken:                1924.    O   Silberstein 1924,     1.09x10**4  from Globular Cluster Velocities
+  not taken:                1924.    O   Lundmark 1924, MNRAS 84, 747  Square Law
+  not taken:                1925.    O   Lundmark 1925, MNRAS 85, 865  Square Law
+  not taken:                1925.    O   Stromberg, G. 1925, ApJ 61, 353. Essentially zero from Globular Cl
+  not taken: 70 +/- 10 km/s/Mpc overlaps almost all current estimates and is probably
+  not taken:    1. The zero point of the Cepheid period-luminosity relation as determined from 
+  not taken:    2. The effect of varying chemical composition (metallicity/abundance) on that
+  not taken:    3. The effects of crowding (confusion) on the determination of Cepheid 
+  not taken:    4. Reddening  (extinction), usually internal reddening in the galaxy measured.
+  not taken:                1929.35      Tolman, R. C 1929. ApJ 69, 245. De Sitter Line Element
+  not taken:                1931.        Lemaitre, G. 1931, MNRAS 91, 490; MNRAS 91, 483.
+  not taken:                1974.        Sandage \& Tammann, 1974a, ApJ 190, 525  HII region size calibration
+  not taken:                1974.        Sandage \& Tammann, 1974b, ApJ 191, 603  Brightest Stars
+  not taken:                1977.        vandenBergh, 1975, CNRS Colloq 263, 13  Review, Local Group scale
+  not taken:                1975.957     Sandage, A. \& Tammann, G. 1975c, ApJ 202, 563 Southern Groups
+  not taken:                1978.540     deVaucouleurs, G. 1978a, ApJ 223, 351    I. Review of Indicators
+  not taken:                1978.586     deVaucouleurs, G. 1978b, ApJ  223, 730  II. Nearby Gals from Primary Indicators
+  not taken:                1978.624     deVaucouleurs, G. 1978c, ApJ 224, 14    III. Secondary Indicators
+  not taken:                1978.708     deVaucouleurs, G. 1978d, ApJ 224, 710   IV. Groups and Field Galaxy Distances
+  not taken:                1979.040     deVaucouleurs, G. 1978d, ApJ 227, 380    V. Tertiary Indicators
+  not taken:                1979.086     deVaucouleurs, G. 1978d, ApJ 227, 729   VI. 458 Spirals
+  not taken:                1980.336 H   Aaronson, Mould and Huchra 1980, ApJ 237, 655    I. Spiral IRTF Calibration)
+  not taken:                1980.957 B   Bottinelli \etal 1980, ApJL 242 L153  (B TF)
+  not taken:                1981.000 A   Hodge, P. 1981, Ann Rev A\&Ap 357   Review, no Value
+  not taken:                1989.253 P   Jacoby, G. 1989, ApJ 339, 39  PN Theory
+  not taken:                1990.169 R   Willick 1990, ApJ 351, L5.  Perseus Pisces,  7550+/- 245 km/s/d_coma
+  not taken:                1992.527 O   Livio, M. 1992, ApJ 393, 516   Novae
+  not taken:                1995.9       Trimble, V. 1995, PASP 107, 1133
+  not taken:                1995.        Nakamura & Suto 1995, ApJL 447, L65
+  not taken:                1996.9   A   Trimble, V. 1996, PASP 108, 1073
+  not taken:                1997.        Trimble, V. 1997, Space Science reviews 79, 793
+  not taken:                1997.5   Z   Roettiger, Stone, J. & Mushotzky, R. 1997, ApJ 482, 588.  Underestimate of H0 by S
+  not taken:                1998.140     Yoshikawa, Itoh and Suto  1998, PASJ 50, 203. S-Z bias 20% low, Astroph9802250
+  not taken:                1998.        Shi and Turner 1998, ApJ 493, 519  (Local vs Global expectations)
+  not taken:                1988.5       Falco, E. \etal 1988, in Impact of VLBI (97+/-20)(T/1 yr)^-1.(sig_v/390)^2 km/s/Mp
+  not taken:                1995.    AS  Sandage, A. in The Deep Universe, Saas Fee Lectures (Berlin: Springer). Review of 
+  not taken:                1998.8       Zehavi. I. \etal ApJ 503, 483. Local Hubble Bubble, $/sim$ 6% high locally
+  not taken:                1998.        Feast, M. 1998, MNRAS 293, L27.  Cepheids
+  not taken:                1999.23  Z   Sulkanen, M. 1999, Astroph 9903379.  SZ bias analysis based on simulations.
+  not taken:                1999.439 L   Barkana, R. reassessment of errors on H from 0957 astro-ph/9808096
+  not taken:                1999.13      Tipler, F. 1999, ApJ 511,546.  How Far to Hubble Flow? z=3!
+  not taken:  47 or 70      2000.520 C   Lahav, O. \etal 2000, MNRAS 315, L45. H0 from CMB observations
+  not taken:  60 to 70      2001.045 LC  Koopmans, L. et al, CLASS Lenses Ast0101352.
+  not taken:                2001.626 L   Chartas, G. et al. 2001, ApJ in press. Ast0108277. 0957 models
+  not taken:                2001.        Feast, M. 2002, in  "Variable Stars 2001". to appear in Odessa Astronomical Public
+  not taken:                2002.    L   Wucknitz, O. 2002, MNRAS in press. astroph0202376
+  not taken:                2002.    L   Courbin, et al. ApJ in press. PKS 1830-211, astroph/0202026 
+  not taken:                2002.    Z   Dox, D. \& Pen, U.-L. 2002, ApJ in press. astro-ph/0110311.
+  not taken:                2003.250 Z   Lin, W., Norman, M. \& Bryan, G. 2003, astroph0303355. T corrections to SZ  15% la
+  not taken:                2003.600 A   Chen, G., Gott, J. R., \& Ratra, B. 2003, astroph0308099.  Non-gaussianity
+  not taken:                2007.395 ZC  Kawahara, H., Kitayama, T., Sasaki, S. \& Suto, S. 2007, ApJ submitted. astroph 07
+  not taken:                2007.8   O   Ichikawa, K. \& Takahashi, T. 2008,   astroph0710.3995.
+  not taken:                2007.93  O   MacLeod, C. \& Hogan, J. astroph0712.0618.  BH Binaries.
+  not taken:                2007.97  C   Kanbur, S., Ngeow, C. \& Nanthakumar, A. 2008, Mem. S.A. It. 79, 3.  Astroph0712.3
+  not taken:                2007.7   O   Greenhill, L. 2007, IAU Symp 242, Chapman \& Baan, eds. Astroph0708.0423. Masers i
+  not taken:                2007.903 O   Deokkeun, A., Terndrup, D. \& Pinsonneault, M. ApJ 671, 1640. Astroph 0707.3144.  
+  not taken:                2007.930 O   MacLeod, C. \& Hogan, C. 2008, Phys. Rev. D 77, 043512. Astroph 0712.1316. Black H
+  not taken:                1916.        Paddock, G. 1916, PASP 28, 109 
+  not taken:                1918.        Wirtz, C. 1918, Astr. Nach. 206, 109
+  not taken:                1922.        Wirtz, C. 1922, Astr. Nach. 215, 349
+  not taken:                1924.        Silberstein, L. 1924, Nature 113, 350
+  not taken:                1924.        Wirtz, C. 1924, Astr. Nach. 222, 21 
+  not taken:                1925.    O   Wirtz 1925, Scientia 38, 303
+  not taken:                1926.        Wirtz, C. 1926, Astr. Nach. 228, 41 
+  not taken:                1929         Robertson, H. 1929. PNAS 15, 822.
+  not taken:                1946.        Mineur, H. 1946, Ann. d Ap. 7, 160
+  not taken: 1982. Smith, Robert The Expanding Universe, Astronomy's Great Debate 1900-1931,
+  not taken: 1985. Rowan-Robinson, M. The Cosmological Distance Ladder (San Francisco:
+  not taken: 1988. van den Bergh, S. \& Protchet, C. eds, The Extragalactic Distance
+  not taken: 1997. Livio, M., Donahue, M. \& Panagia, N. eds, The Extragalactic Distance
+  not taken: 1999. Webb, S. Measuring the Universe (Berlin: Springer, Praxis). 
+
+M1: N 582; median 68; binomial 95% range 66 to 69 (probability 0.9578); mean of all 75.09
+M2: with an error 556 (without 26); share |N_sigma|>2 24.8% (Gaussian 4.6), >3 13.7% (0.27); weighted mean chi2/dof 7.32; median quoted sigma 8
+M3: weighted mean 66.37 +- 0.20 (formal), 8.1 formal errors from the median 68; with sigma floored at 8: 67.17 (moved +0.80); median of the values with an error 68
+M4: primary types and counts: A:116, S:96, O:85, L:75, Z:51, B:24, H:22, T:19, C:18, F:18, G:16, D:11, R:9, 2:8, P:8, N:3, I:1, M:1, r:1
+   drop A (116): median 67 (shift -1)
+   drop L (75): median 69 (shift +1)
+   drop O (85): median 68 (shift +0)
+   drop S (96): median 69 (shift +1)
+   drop Z (51): median 69 (shift +1)
+
+M1: KILLED
+M2: not killed
+M3: KILLED
+M4: not killed

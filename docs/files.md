@@ -725,7 +725,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   judged f, Bailer-Jones et al.'s 25–52% at f ≥ 1, missing toward the prior. Physics §7.2, §13.2, §13.3; SPN.
   HMD plan (12 Dec 2026, Tom: "yes"): `plans/hmd-plan.md`. Huchra's final list of published H₀ values (CfA), median
   statistics after Gott et al. 2001 and Chen and Ratra 2011 (h = 0.68, 0.67–0.69), and what the weighted mean's declared
-  errors cost there (heavy N_σ tails, χ²/dof, a floor on σ). Predictions M1–M4, kill KH. Not run.
+  errors cost there (heavy N_σ tails, χ²/dof, a floor on σ). Predictions M1–M4, kill KH.
+  HMD run 1 (12 Dec 2026, Tom: "yes"): `runs/hmd/hmd.py` → `hmd.txt` (the list's sha256 in the plan; not committed),
+  `posthoc.py` → `posthoc.txt` (without the one line that is a distance modulus). The first execution broke the parsing
+  rule (years like "1958.", lines with no error) and was fixed to it before the verdicts. M1 killed by the count (583
+  against 553; median 68 and range 66–69 reproduced), M2 and M4 not killed, M3 not killed only through the stray line
+  (post hoc the σ floor moves the mean 0.8). Physics §7.2, §13.2; SPN.
   RUT (9 Dec 2026, Tom: "Yes, proceed", to a messy DHV proof made short by the SHV): `plans/rut-plan.md`, `runs/rut/`
   (`exact.py` → `exact.txt`, symbolic and trajectories in pairs; `gm1913.csv`, Geiger and Marsden's Table II transcribed
   from the page image, two series; `rut.py` → `rut.txt`). Rutherford's law in half-slopes: s·b = d/2 by one chord
