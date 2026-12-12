@@ -142,7 +142,7 @@ reader's drawing; what sets them apart is what each adds to it. The kinds are va
 read and then write, taking one vantage at a time, but no standpoint gives the writer's. The two readers are not the
 only situated views: every drawing other than the sum of the unit relations is built from a standpoint (§2). The sum is
 where the truth would lie: a system's true breadths, as shares of their whole, would be one point of it, found only with
-the breadths themselves, amounts the reader does not read. A reader's drawing, every party at its own H, is the sum's
+the breadths themselves, amounts the reader does not read. A reader's drawing, every party at its own thumb, is the sum's
 centre, where every pair is at its corner; the geometry follows from there, and the truth lies off the centre by the
 ratios the reader lacks. The three read the same thing differently: a line of true breadth 1 reads 1 to the writer, π/2
 to the payload reader and 2/π to the address reader (a mean over its directions, taken by whoever adds them; §3.4). That is why the vantages are named so: the names follow the sweep.
@@ -183,7 +183,7 @@ writer's vantage as if a single observation held it. Section 3 sets out the read
   flashes on a shore, and Mercator's chart, which draws every compass course true only because it stretches north–south
   as much as east–west. Both leave the size free (§7.1). What the paper shows is that a reader should draw V = H, since
   only that drawing gives it these; whether readers do is an empirical question it leaves open (§11.2). The other
-  party's true size is a separate estimate (§9). H itself is not a measured size but the value the reader starts from;
+  party's true size is a separate estimate (§9). H itself is not a measured size but a writer's name for the reader's thumb, set by the point picked;
   any value gives the same geometry, and its size sets only the zoom (§8).
 - How many unit relations the system includes sets its shape: two the circle, three the sphere, n + 1 the sphere in
   n + 1 dimensions (§5). With two other parties the same holds once per party. Drawn at V = V₂ = H, the relation lies on
@@ -443,7 +443,7 @@ what arrives.
 
 **The relations first.** A system is a set of unit relations, h, v, v₂ and so on, each between 0 and 1, each with its
 breadth, H, V, V₂. A breadth may be known, which is the unsituated view, or not, which is the situated view. A situated
-reader starts the geometry by choosing H and drawing every other party at it, V = V₂ = H. That gives the set of every
+reader starts the geometry with its thumb (written H) and every other party drawn at it, V = V₂ = H. That gives the set of every
 [h, v, v₂]: every way the relations can stand to one another, the unit cube of relations, whose directions are the wedge
 and whose sum h + v + v₂ = 1 holds every point the truth could be (§2). The reader stands where the parties' rays meet
 square: with the parties at the triangle's corners, (1, 0, 0), (0, 1, 0) and (0, 0, 1), the only points from which every
@@ -518,7 +518,7 @@ one thumb is the best estimate when nothing says bigger or smaller (Proposition 
 exactly, but the amounts there are the estimate's. The mountain's true size, V*/H thumbs, is the one number the situated
 reader lacks (§3.8).
 
-- **0, nothing.** The reader has its breadth H, as it always does, but no h: nothing is related to it, so there is
+- **0, nothing.** The reader has its thumb (written H), as it always does, but no h: nothing is related to it, so there is
   nothing to read and no home to lay from.
 - **1, the circle.** Both breadths known and equal, held whole as an equation, h² + v² = 1, by the writer. The corner is
   computed, at 45°, and there is no horizon.
@@ -910,7 +910,7 @@ everything at once (the glass box of technical drawing; a blueprint is one face)
 one on each line, and D − 1 to the reader, a direction [h : v : v₂] whose parts are ratios of one another; the number
 between them is the size along the ray, the one number of §3.8. The two share the axes' squareness, an angle and so a
 reading; only the amounts along them are the writer's. The writer joins the reader's eight octants into the box, and
-every reader stands inside it: its standpoint is a place there and its H is given a size there, both writings. From
+every reader stands inside it: its standpoint is a place there and its thumb is given a size there, both writings. From
 inside, the box is never seen, since its extent arrives along no direction, and two readers meet only as two points
 within it. The reader's wedge opens from its standpoint and reaches the box's faces in the far field: its horizon is
 the box seen from inside, reached along every direction and never measured, so the box's size, an amount to the
@@ -1971,7 +1971,7 @@ addresses follow the uniform turn is Proposition 5's, not the array's.
 - *Not knowing the size makes the corner and the horizon.*
   - Knowing an array's size, the writer has its end at an amount, the other party's whole V*. Its ruler is the number
     line, and the point where the two parties are equal is computed and marks nothing (§10, the writer's map; §9).
-  - Not knowing it, the reader must draw the other party at its own H, and v = h becomes its split of near from far and
+  - Not knowing it, the reader must draw the other party at its own thumb, and v = h becomes its split of near from far and
     the median of its readings, the corner (Propositions 3(e), 5(d)).
   - With no size, the array's far end is no amount, only a direction, [0 : 1], where the chart v/h runs out: the horizon
     (§4).
@@ -2287,7 +2287,7 @@ the quantiles of the Cauchy with its scale at H.
 - The world's own count enters nowhere. Doubling or thinning what arrives moves no address (Theorem 6(a)), so a world of
   N things, of 2N, or of infinitely many is held at the same K addresses, each holding its share.
 
-So a reader can turn its K addresses on any world and, by its choice of H, place its finest ones anywhere along
+So a reader can turn its K addresses on any world and, by the point it picks (the thumb a writer writes H), place its finest ones anywhere along
 distance; it never holds more than K at a time. The count is the level of detail, and H is the zoom. (Elsewhere in this
 section n counts the addresses across the near field on a lay, a different measure; on the turn's own addresses it is
 K/2.)
@@ -2485,7 +2485,7 @@ since medians commute with increasing maps, as order does (Theorem 6(b)). (c) Th
 geometric mean is H, and log(V*/H) has median 0. ∎
 
 So for a reader whose knowledge is symmetric in levels about its own thumb, the best estimate of the true size is its
-own breadth, the same as the drawing; otherwise it is the median of what the reader knows. The drawing V = H is
+own thumb, the same as the drawing; otherwise it is the median of what the reader knows. The drawing V = H is
 required; the estimate is chosen, and this is how to choose it. The result rests on measuring error by order or in
 levels, the same premise of no preferred scale as (S). Levels are what the reader's ignorance of the size leaves: an
 error unchanged when the size κ = V*/H and the estimate are rescaled together, and alike for larger and smaller, is a
@@ -2834,7 +2834,7 @@ This is classical: it is the form Luce (1959) found for any law that carries a r
 and the functional equations behind it were later treated in general by Aczél, Roberts and Rosenbaum (1986).
 Neither kind of ruler has a corner, since no amount is laid differently from any other. The reader's own lay is
 neither. Proportional up to its corner and logarithmic past it (§6), it favours one amount, the one at its joint, and
-that amount is its own: its breadth H, under V = H.
+that amount is its own: its thumb's length H, under V = H.
 
 Taken to its ends, the reader's lay becomes the rulers that favour none. On any stretch [a, b] of amounts, once H lies
 past b the lay there is x/H, the number line, and once H lies below a it is 1 + ln(x/H), the logarithm; the in-place

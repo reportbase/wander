@@ -1047,9 +1047,9 @@ only one a reader has without buying anything.
 the distribution's, used for statistics and citations. *Fisheye* is the visual one: it names
 what the same freedom looks like rather than what it measures as.
 
-**Deriving it from V and H, with nothing else** (`fisheye.mjs`). A reader holds H and takes V, so
+**Deriving it from V and H, with nothing else** (`fisheye.mjs`). A reader has its thumb (a writer writes its length H; R1633) and takes V, so
 its address is s = V/H. Now lay the readings out at equal steps of **the reader's own movement**
-— which is the facing, not the address. With H held, a facing of u puts the arrival at V = H·tan
+— which is the facing, not the address. With the thumb held, a facing of u puts the arrival at V = H·tan
 u:
 
 > **s = V/H = tan u** — the address, as a function of the reader's own step.
@@ -3146,7 +3146,7 @@ entropy ln 2, R = 1, both maximal at s = 1 and nowhere else, and they are differ
 reading is about, not how good the reading is.
 
 ⚠ **But it is a calibration, not a measurement.** The climb moves the reader's *own hold* until
-V/H = 1 — it has chosen a hold equal to what it is reading, which always succeeds whatever the world
+V/H = 1 — its hold has been brought equal to what it is reading, which always succeeds whatever the world
 is doing. **It tells the reader nothing about the world, only that it has finished adjusting
 itself.** The median, by contrast, finds the corner of an arriving stream, which is a fact about the
 world. Two jobs, not two methods for one.

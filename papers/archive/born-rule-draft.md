@@ -17,7 +17,7 @@ The derivation proceeds in two steps. First, pure geometry forces a unique map a
 
 ## 2. Geometry of the Situated Reader
 
-A situated reader has a unit relation \((h,v)\) with \(h^2+v^2=1\) and a known breadth \(H\). The corner is the fixed point of the flip \(v=h\). The reader’s addresses are the directions of equal steps of turn on the circle. The three vantages of the present paper—completed, parallel, and serial—correspond to the three ways the reader may hold the relation between its own breadth and the world. Only the serial vantage, in which the reader turns before the object is held, produces the Cauchy addresses.
+A situated reader has a unit relation \((h,v)\) with \(h^2+v^2=1\) and a thumb, whose length a writer writes \(H\) (R1633). The corner is the fixed point of the flip \(v=h\). The reader’s addresses are the directions of equal steps of turn on the circle. The three vantages of the present paper—completed, parallel, and serial—correspond to the three ways the reader may hold the relation between its own thumb and the world. Only the serial vantage, in which the reader turns before the object is held, produces the Cauchy addresses.
 
 The unique admissible map from angular positions \(\theta\in(-\pi/2,+\pi/2)\) on the arc to coordinates \(x\in\mathbb{R}\) on the chord is
 \[
