@@ -99,3 +99,24 @@ is within 0.001%, where run 1's linear one was 0.09–0.15% high.
 - **W3 (not the settling).** B and A differ by under 0.5 points.
 
 Kill: any outside its bound.
+
+### Run 2: results (12 December 2026; `runs/evd/evd2.mjs`, `runs/evd/run2.txt`)
+
+| arm | box | settling | N | ρ in the centre | Z (wall) against Kolafa–Rottner | centre virial |
+| --- | --- | --- | --- | --- | --- | --- |
+| A | 100 R | 5 s | 1,834 | 0.7415 | −0.10% ± 0.43 | −0.13% ± 0.30 |
+| B | 100 R | 20 s | 1,834 | 0.7416 | −0.29% ± 0.19 | −0.26% ± 0.23 |
+| C | 200 R | 5 s | 7,487 | 0.7564 | −2.01% ± 0.33 | −1.62% ± 0.27 |
+
+Energy held to 6e−14 in every run; no contact late.
+
+- **W1 killed.** On new seeds and with the reference read by cubic interpolation, run 1's set-up is 0.10% ± 0.43 low, not
+  over 0.4%. Run 1's remainder does not repeat: at this filling it was the interpolation (0.1%) and the seeds' spread.
+- **W2 killed, the other way.** The box twice as wide is 2.0% low, nineteen times A's gap, not half of it.
+- **W3 holds.** Four times the settling moves the 100 R box by −0.19 points.
+
+Reading. In the 100 R box the hard-disc equation of state is reproduced on exact events within the noise (0.1–0.3%). The
+200 R box is low by 2%, by the wall and by the centre's own virial alike, and its centre is 2% denser than the small box's at
+the same filling. W3 tested the settling only in the small box: a lattice start in four times the discs, its density across
+the box set by the walls, may take longer than 5 s to relax (a profile's relaxation grows with the box). That is a
+candidate, not shown; the next run gives the large box the long settling and reads the density across it.

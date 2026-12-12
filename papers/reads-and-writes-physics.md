@@ -2099,10 +2099,12 @@ square root. In three dimensions whether two balls touch is still one sum on the
   tick, met late and pushed apart in place, momentum and energy kept, a little pressure lost. [simulation: EOS runs 1–2;
   the equation of state reproduced; E1, E3 and E4 killed in run 1, one an edge in the engine at τ = tick]
   Met at their moments instead (EVD: the engine's own `meet` and `han` placed by an event scheduler, 21 million contacts),
-  nothing is lost (5e−14), none is met late, and the pressure is about 0.8% ± 0.3% under the thermodynamic limit, the same
-  as at half the tick. The tick's own loss is removed, and what remains is the set-up's (a walled box 49 diameters wide, two
-  thousand discs), not the contact's. [simulation: EVD run 1; V2 killed at two of three fillings by 1.2% and 1.6% against
-  0.75%]
+  nothing is lost (5e−14) and none is met late. On new seeds, with the reference read by cubic interpolation in Kolafa and
+  Rottner's table, the pressure at η 0.60 is within 0.10% ± 0.43 of the thermodynamic limit (0.29% ± 0.19 settled four times
+  as long): run 1's apparent remainder of 0.8% was the interpolation and the seeds' spread. The equation of state is
+  reproduced on exact events within the noise. A box twice as wide (7,487 discs) settled as briefly is 2.0% ± 0.3 low, its
+  centre 2% denser; that is open, an unrelaxed start its candidate. [simulation: EVD runs 1–2; V2 killed at two of three
+  fillings in run 1; W1 killed, W2 killed the other way, W3 held in run 2]
   The scheduler is now the engine's own (`flyEvents`, FLY), checked bit for bit against the run's and by the scale test.
 - **Holding a world by distance.** A hard-disc gas held as a window of discs round the standpoint and, beyond it, totals in
   cells growing with distance, against a referee computing every disc (Enskog's contact rate to 0.1%, Henderson's
