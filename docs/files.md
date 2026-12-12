@@ -731,6 +731,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   rule (years like "1958.", lines with no error) and was fixed to it before the verdicts. M1 killed by the count (583
   against 553; median 68 and range 66–69 reproduced), M2 and M4 not killed, M3 not killed only through the stray line
   (post hoc the σ floor moves the mean 0.8). Physics §7.2, §13.2; SPN.
+  HMD run 2 (12 Dec 2026, Tom: "do hmd run 2"): plan appended to `plans/hmd-plan.md` (E1–E5, kill KH2), then
+  `runs/hmd/hmd2.py` → `hmd2.txt`: four laws fitted to N_σ by maximum likelihood. Student's t ν = 2.1 (1.7–2.6), the
+  Gaussian worse by 131 in ln L, the Cauchy by 27; E1–E4 not killed; E5 (Bailey's newest heaviest) killed, the later
+  half lighter-tailed and narrower. Physics §7.2; SPN.
   RUT (9 Dec 2026, Tom: "Yes, proceed", to a messy DHV proof made short by the SHV): `plans/rut-plan.md`, `runs/rut/`
   (`exact.py` → `exact.txt`, symbolic and trajectories in pairs; `gm1913.csv`, Geiger and Marsden's Table II transcribed
   from the page image, two series; `rut.py` → `rut.txt`). Rutherford's law in half-slopes: s·b = d/2 by one chord

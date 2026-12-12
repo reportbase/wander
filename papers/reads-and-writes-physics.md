@@ -1681,7 +1681,11 @@ of H₀ estimates, each with its authors' quoted error. The median, which declar
 scatter: 25% of entries lie beyond 2σ of the median and 14% beyond 3σ. The inverse-variance mean, which declares each σ,
 is 66.4, eight of its own formal errors below the median, and one stray entry in the list (a distance modulus, 18.49 ±
 0.03) takes it to 20 while the median does not move. The rule fixed beforehand counted 583 values, not their 553, which
-kills the run's first prediction by its letter. A partial reproduction. [data]
+kills the run's first prediction by its letter. A partial reproduction. Run 2 fits the shape: the error-scaled
+deviations follow Student's t with ν = 2.1 (95%: 1.7–2.6), Chen, Gott and Ratra's (2003) n = 2 on the final list, the
+Gaussian worse by 131 in ln L and the Cauchy by 27: heavy enough for the median to hold and the mean to fail (R1609),
+lighter than the turn's own weight, which a deviation over its quoted σ (no isotropic pair) gives no reason to expect.
+Bailey's (2017) "newest heaviest" fails within this list: its later half scatters less, with lighter tails. [data]
 
 A standard candle gives distance as a bounce gives size (§4.1): an amount carried in (the luminosity L, as the pull g)
 lets a count (of light, as of ticks) give a length, d = √(L/4πF). The 4π is the source's whole sphere, the dual
