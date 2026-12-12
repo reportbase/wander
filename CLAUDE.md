@@ -217,6 +217,7 @@ merged with every point and tag kept (R1424); a new rule goes at the top of its 
 - In the internal working documents (Reads and Writes, SPN, the plans), state assessments accurately and plainly, unhedged; they change with the evidence. (R1203)
 
 ### Where things go
+- Part 1 of *Reads and Writes* holds the core ideas and stands where part 2 conflicts: bring part 2 to part 1 (reword, or cut a restatement to a pointer, keeping what part 2 adds); a new core idea goes in part 1 first. (R1638)
 - *Reads and Writes* is two files: §0–§5 and the opening in `papers/readers-and-writers.md`, §6–§12 in `papers/reads-and-writes-part-2.md`; section numbers run on, so put a new account in the part holding its section. (R1594)
 - Physics goes in the physics paper; *Reads and Writes* keeps the series' own physics (the pool engine, the Tangent Bridge) and points to the rest. (R1531)
 - A run's record goes into the runs file, its account into the paper; take withdrawn wording out of the paper's body rather than patching it in the next paragraph. (R1235)
