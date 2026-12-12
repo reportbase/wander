@@ -710,9 +710,10 @@ allows, the row stands.
 Both vantages are built from three pieces: two unit relations, h and v, and the 1 they fill. They fill it in four ways,
 the chord h + v = 1, the arc h² + v² = 1, the square max(h, v) = 1 and the exchange x · 1/x = 1, and how the parts stand
 decides which. One weight lies on the relation space h to v, and the chain rule carries it between the charts. The
-derivative (the heat) is rational in every chart but the angle's, and the integral (π/2) is the same in all. The DHV takes
-the angle, the one chart that flattens the weight by making every point transcendental, and so pays π at every point.
-The SHV keeps every point rational and pays π once, at a declared total. Each piece is classical; the assembly is not
+derivative (the heat) is rational in every chart but the angle's, and the integral is the same in all: the relation
+space integrated, on the chord ∫₀¹ dh/(h² + v²), is 1.5707963…, with no π and no vertical declared, and π/2 is that
+number's name in the angle's chart (R1633). The DHV takes the angle, the one chart that flattens the weight by making every point transcendental, and so pays π at every point.
+The SHV keeps every point rational and has the total as that number; π enters only where the total is named in the angle's chart (R1619, R1633). Each piece is classical; the assembly is not
 found stated, and it is what this paper offers ("The foundation"). What follows is the SHV's arrangement.
 
 A point seen from a standpoint can be written, in the dual hemispherical vantage's notation, ln(z/H) = ln(d/H) + iθ, with H the thumb held out
