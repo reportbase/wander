@@ -174,11 +174,11 @@ named before the law was reduced. **Checked.**
 **One weight in every chart.** The turn's even weight on the relation space h to v, in one facing, can be written in any
 of these forms:
 
-| Chart (the coordinate of a direction) | The weight on it | Where π is paid |
+| Chart (the coordinate of a direction) | The weight on it | Where π enters |
 | --- | --- | --- |
-| the slope s = v/h | 1/(1 + s²) | once, at the total |
-| the chord h = 1/(1 + s), v = s/(1 + s) | 1/(h² + v²) = 1/(1 − 2hv) | once, at the total |
-| the arc by half-slope t, h = (1 − t²)/(1 + t²), v = 2t/(1 + t²) | 2/(1 + t²) | once, at the total |
+| the slope s = v/h | 1/(1 + s²) | nowhere: the total is 1.5707963…, π only its name in the angle's chart |
+| the chord h = 1/(1 + s), v = s/(1 + s) | 1/(h² + v²) = 1/(1 − 2hv) | nowhere: the total is 1.5707963…, π only its name in the angle's chart |
+| the arc by half-slope t, h = (1 − t²)/(1 + t²), v = 2t/(1 + t²) | 2/(1 + t²) | nowhere: the total is 1.5707963…, π only its name in the angle's chart |
 | the angle θ, with V = H declared (the DHV's) | 1, flat | at every point: θ = arctan s |
 
 Calculus does three jobs here:
@@ -195,7 +195,8 @@ Calculus does three jobs here:
 
 **How the two vantages arrange the pieces.** The angle is the one chart that makes the weight flat, and it does so by
 making every coordinate transcendental. The rational charts keep every coordinate rational and let the weight bend; the
-bend is the heat. So the DHV pays π at every point, and the SHV pays it once, at a declared total, or never:
+bend is the heat. So the DHV pays π at every point, and the SHV has the total as 1.5707963…, π entering only where the total is named
+in the angle's chart (R1633):
 
 | | SHV | DHV |
 | --- | --- | --- |
@@ -204,7 +205,7 @@ bend is the heat. So the DHV pays π at every point, and the SHV pays it once, a
 | the weight | bends: the heat, rational | flat |
 | a turn | tangent addition, (a + b)/(1 − ab), exact on rational slopes | an angle added |
 | the middle | the median, the corner s = 1, fixed by the exchange | the mean angle π/4, which needs the total |
-| π | once, where a total is declared | at every point |
+| π | only where the total is named in the angle's chart; the total had as 1.5707963… | at every point |
 
 The classical routes to π are these same pieces, each in one chart. Archimedes took the arc's length, which is the weight
 in the half-slope chart. Madhava and Leibniz summed the heat over the near field (1 − 1/3 + 1/5 − … = π/4, each partial sum
@@ -2291,6 +2292,12 @@ geometry. The DHV's one sphere, with its scale by definition (R1635), must carry
 geometry differs it makes that geometry the geometry: general relativity's curvature as space itself (R1626), a
 discrete array laid on a continuum to be placed at all. That is R1634's merge, once per play. A reading.
 
+*The stage and the spin* (R1626; Tom: "Geometry and physics are different.   Cauchy is the stage, upon which physics
+plays.     Seems like classical does not have clarity about that", then "Yes, record it"). A spin's face, laid in the half angle
+about its orientation, is the heat: pivot, corner and horizon over the whole sphere. That layout is the stage; the spin is
+played on it, its orientation where the play puts the pivot, never the pivot itself, and its precession and its
+measurement are physics on the play. Kept apart, the SHV reaches the same numbers. In the physics paper, §8.1. **Reading.**
+
 *Where a pull's lack of face comes from* (R1621; Tom: "Each discrete thing concists of discrete things.  That's were the no facing comes from..   but let's say when you get down to the    smallest discrete thing, it has a facing and is an shv and uses cautchy to focus the take."). Each discrete thing consists of discrete things. A
 composite's pull is its parts' faced reads, their payloads summed, and summed over every orientation the faces cancel: Lambert's cosine
 over every orientation is π in every direction (RAD), so what is left has no face, holds both hemispheres and carries an
@@ -2369,12 +2376,6 @@ monopole the remainder of that cancellation rather than a quantity with no orien
 as primary, the drawing as secondary. In the standard account mass has no orientation and the averaging of spins is a
 separate fact. So the assembly is ours, its pieces known; four searches are not a survey, and a fuller one may find it.
 
-*The stage and the spin* (R1626; Tom: "Geometry and physics are different.   Cauchy is the stage, upon which physics
-plays.     Seems like classical does not have clarity about that", then "Yes, record it"). A spin's face, laid in the half angle
-about its orientation, is the heat: pivot, corner and horizon over the whole sphere. That layout is the stage; the spin is
-played on it, its orientation where the play puts the pivot, never the pivot itself, and its precession and its
-measurement are physics on the play. General relativity's geometry, which is the field, merges the two; the SHV keeps
-them apart and reaches the same numbers. In the physics paper, §8.1. **Reading.**
 **This is a hypothesis, the paper's central one, not a result and not a claim that anything is or is not real (R900).**
 
 **What already stands behind it.**
