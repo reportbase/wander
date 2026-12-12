@@ -605,6 +605,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   of a summed payload (R1632); the SHV's turn by tangent addition, the paint moving (R1595). Part 1's own "one observer's
   two facings" and its glossary's "held by no read or count" were brought to R1435 and R1633 too. "The sweep ends at the
   next pivot" and R1329 stand: part 1's §0 step 16 says the same.
+  Recorded as R1638 the same day (Tom: "yes"): part 1 holds the core ideas and stands where part 2 conflicts; a new
+  core idea goes in part 1 first, and part 2 points to it.
   The consolidation of *Reads and Writes*' opening (12 Dec 2026, Tom: "make a consolidation plan", then "yes, proceed",
   "yes", "yes", "yes"; `plans/rw-consolidation-plan.md`, PRs 991–994): the Abstract and "What kind of claim each is" now
   open the paper, then the front matter, the foundation, the central premise, "The two vantages' declarations" (a new
