@@ -736,6 +736,15 @@ along the look and given before anything arrives. What arrives along a direction
 is given; the paint is met.* A second test sorts them: change what arrives, and the directions and their heat stay
 while the paint changes. Because the read adds nothing and a change to the paint moves no direction, reads never race.
 
+**One stage, many plays.** The stage has one geometry, the same whatever is played: the relation space between h and v
+that the thumb sets up, its Cauchy weight, one face, no scale. That sameness is its point, for each play has a geometry
+of its own and is understood in its own terms: an array as K discrete slots, a black hole as its curved metric and its
+event horizon (the play's, never the stage's horizon), the pool table as a rectangle with cushions, pockets and
+contacts, a spin as its state. The SHV keeps stage and play apart, so they cannot be conflated and no play is reshaped
+to another's geometry. The DHV's one sphere, with its scale by definition, must carry every play, and where a play's
+geometry differs it makes that geometry the geometry: general relativity's curvature as space itself, a discrete array
+laid on a continuum ("One cycle, one stage, many plays"; R1636, R1634).
+
 **The cull: K, not N.** N is how many things there are; K is how many a read holds. The Cauchy fixes K, and N
 may be anything: the uniform turn holds every slope, out to the horizon, in one half-turn, so a read never travels
 to infinity, it turns to it, and what it holds is the same for ten things as for a world without end. A count holds
