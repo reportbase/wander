@@ -607,6 +607,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   next pivot" and R1329 stand: part 1's §0 step 16 says the same.
   Recorded as R1638 the same day (Tom: "yes"): part 1 holds the core ideas and stands where part 2 conflicts; a new
   core idea goes in part 1 first, and part 2 points to it.
+  R1639 (12 Dec 2026, Tom: "yes", after the v37 review, PR 1005 having taken its gravity split and stale pointers): the
+  chord's total is a proper integral, both ends reached and no ∞ declared, but its value is the one chart-free number the
+  angle's chart names π/2; "1.5707963…, with no π" and "the read has the total" were taken out of both parts, the physics
+  paper and CLAUDE.md. The thumb, the reference gap, is no write; a link carried between pivots is (refining R1126).
   The consolidation of *Reads and Writes*' opening (12 Dec 2026, Tom: "make a consolidation plan", then "yes, proceed",
   "yes", "yes", "yes"; `plans/rw-consolidation-plan.md`, PRs 991–994): the Abstract and "What kind of claim each is" now
   open the paper, then the front matter, the foundation, the central premise, "The two vantages' declarations" (a new

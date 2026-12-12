@@ -406,7 +406,7 @@ equation" carrying the measure as well as the equation.
 
 What the pick gives and what takes π. With the pick come the Cauchy's heat about the look, its ratios, the corner
 splitting it in half by the exchange, and its shares round the look (1 − 1/√(1 + r²), half within √3): none with π.
-Every total named takes π: the sphere's area 4πH² and its closing, and equally the 1/(2π) that makes the heat a probability (had in a rational chart, a total is a number with no π in it, π only its name in the angle's chart: part 1, "The foundation: h, v and 1", R1619, R1633).
+Every total named takes π: the sphere's area 4πH² and its closing, and equally the 1/(2π) that makes the heat a probability (in a rational chart π enters once, at the total, a completion, the same number in every chart, named π/2 in the angle's chart: part 1, "The foundation: h, v and 1", R1619, R1633, R1639).
 So the sphere is not had. It is the thumb inferred on every direction, and π is that inference, the turn completed. **The
 Cauchy is the single vantage's, given by the pick; the sphere held whole, closed and even, is the dual vantage's,
 inferred with π.** Of the near sphere one read reaches every point (each direction in front lands on it once); what it
@@ -515,8 +515,8 @@ elliptical Cauchy, its standpoint five numbers in space against the plane's m + 
 Y, Z, three number lines, every point three amounts. It reaches the read's directions only with H and the angles:
 X = H·cos a·cos ψ, and so on. Every direction about a point at radius H is a sphere, drawn whole. Placed together,
 the corner of the read's wedge points at the vertex of the DHV's cube. The hemisphere's 2 and ½, like Ω and 1/Ω
-written as π/2 and 2/π, are declared with the whole; a read has the total only as the relation space integrated
-on the chord, 1.5707963…, never as π/2 (R1603, R1633; part 1, §3, "Ω is the sweep's total; the sweep is its density map").
+written as π/2 and 2/π, are declared with the whole; a read never has the total: on the chord it is a proper
+integral (both ends reached, no ∞ declared), still a completion, the one chart-free number, named π/2 in the angle's chart (R1603, R1633, R1639; part 1, §3, "Ω is the sweep's total; the sweep is its density map").
 
 **What survives in space, and what does not.** In the plane one law plays three parts: the image of the uniform turn under
 a Möbius map, harmonic measure, and the powers of the standpoint. On the sphere they part into
@@ -880,8 +880,8 @@ sweep").
 So a read holds one fact four ways, the exchange and its corner, and the DHV's four equations are what that fact
 becomes once the horizon is declared and the total named: Ω is the price of turning "equal halves" into "how much". The
 first holds at every direction, so one read has it, in squares; the other three, in the DHV's forms, need the horizon declared, s = ∞ in the
-slope's chart, which no read does (Ω × 1/Ω = 1 itself holds whatever the total, part 1, §3, "The identities hold whatever the total"; on the chord the vertical is h = 0, an end reached, and the total is had as
-1.5707963… with nothing declared, R1633). They are also one chain: divide the DHV's circle by the thumb, 1 + s² = 1/h²; its reciprocal is the heat; the
+slope's chart, which no read does (Ω × 1/Ω = 1 itself holds whatever the total, part 1, §3, "The identities hold whatever the total"; on the chord the vertical is h = 0, an end reached, and the total is a proper
+integral with no ∞ declared, still a completion, named π/2 in the angle's chart, R1633, R1639). They are also one chain: divide the DHV's circle by the thumb, 1 + s² = 1/h²; its reciprocal is the heat; the
 heat gathered to the horizon is (1/2i)·ln w with w reaching −1, the arc Ω; closed by 1/Ω it is 1. And squares are the
 read's where roots are the DHV's: w = (h + iv)² = (h² − v²) + 2i·hv is rational in s and h + iv is not, the doubling
 and the halving of §1; h² − v² and 2hv are the double slit's predictability and visibility (*Reads and Writes in Physics* §8.2), |w| = 1 their bound met.
@@ -894,13 +894,13 @@ discrete value of 1 thumb (Tom, R1033, R1042); the −1 is the landing points', 
 s = 1/s = 1, the one reading that is that value itself. The exchange swaps the two, and the heat below the corner equals
 the heat above it (§6). The DHV has no standpoint and faces neither way, and its number is the same 1. Named with
 π, Ω and 1/Ω are the DHV's numbers: the heat's total ∫₀^∞ ds/(1 + s²) = π/2 and the scaled law's height at home (the thumb's mean share) 2/π, given
-to no read as numbers and reached by no count; on the chord the total is had as 1.5707963…, π/2 only its name in the
-angle's chart (R1043, R1591, R1633).
+to no read as numbers and reached by no count; on the chord the total is a proper integral, no ∞ declared, but still a completion, the one
+chart-free number, named π/2 in the angle's chart (R1043, R1591, R1633, R1639).
 
 **The two points: Ω and 1/Ω.** Where the two ends sit has a plain picture (Tom, R1110). Take a point and pick
 another one thumb off (§0), and turn the picked point one quarter turn about the first, the DHV's drawing (R1637). The sweep has one face, not two.
 The point taken is the pivot, the standpoint, and never moves; the point picked is the sweep's centre (R1590: what is
-picked is the sweep, the whole density map, centred there). Ω is the sweep's total (R1591): for a distance of one thumb it is the heat summed over the sweep, home to the vertical, which the SHV does not know as a place in the slope's chart (on the chord it is h = 0, reached, and the total is had as 1.5707963…, R1633)
+picked is the sweep, the whole density map, centred there). Ω is the sweep's total (R1591): for a distance of one thumb it is the heat summed over the sweep, home to the vertical, which the SHV does not know as a place in the slope's chart (on the chord it is h = 0, reached, and the total a proper integral with no ∞ declared, still a completion, R1633, R1639)
 (in the DHV's drawing, the length of the arc). The pivot is 1/Ω. The sweep is not walked, it is a heat map (R1546):
 the pick is the sweep's centre and the pivot, at home, points at it. The
 DHV, drawing the circle whole, names the same two points the centre and, by the distance between them, the radius;
@@ -916,13 +916,13 @@ read 1/Ω (Tom asked it so, R1322). They do not sort that way. Both ends belong 
 and its one sweep has the pivot pointing (1/Ω) and the sweep (Ω), centred on the pick, facing V reading s and facing away reading
 1/s. A write has no face (R1039), so it cannot be either end, and it is discrete and finite, where Ω named π/2 is the DHV's
 total, which no read uses and no count reaches (R807, R1591). What has no face is what the two ends leave together: s × (1/s) = 1 and Ω × 1/Ω = 1, both facings
-at once, no facing, the discrete value of one thumb (R1033, R1042). That faceless 1 is the write. In the cycle
+at once, no facing, the discrete value of one thumb (R1033, R1042). That faceless 1 is what a write records, the thumb's 1 carried as a link (the thumb itself, the reference gap, is no write, R1639). In the cycle
 (R1319): a read takes a face, its slope now, 1/Ω a pointing; the write records it as a faceless 1 and joins the pool;
 the next read takes a face again within the pool. Read as calculus (R1113), the pivot's rate is the read, the sweep's
 total Ω the integral, named π/2 only as the DHV's sum, which no count of writes reaches and no read computes, and each counted 1 a write. A reading, put together from
 the rulings named (Claude's, R1322; Tom: "Yes, add your clarification"). In Tom's words (R1323): **the trace and the pivot are the
-read of the write's thumb**; since R1590 the trace is the sweep. The thumb, the two points' gap, is a write (R1126), the faceless 1; read, it parts into two faced ends,
-and Ω × 1/Ω = 1 holds whatever the total, its 1 the thumb's, the write that was read; no read performs it (R1592,
+read of the write's thumb**; since R1590 the trace is the sweep. The thumb, the two points' gap, is the faceless 1 as a reference gap, not a write (R1126, refined by R1639: one read's thumb scales with the world; a link carried between pivots, with a size that scaling moves, is a write); read, it parts into two faced ends,
+and Ω × 1/Ω = 1 holds whatever the total, its 1 the thumb's; no read performs it (R1592,
 R1593). The thumb is never Ω, the sweep's total, which as π/2 is no read's (R1591, R1633). Where the thumb
 sits in a shape with many pivots, one a link, is "A shape is a chain of pivots" below (R1387).
 A second value is connected by the same thumb and a new sweep (Tom, R1328, where it was "trace"; R1590): the pivot
@@ -1117,7 +1117,7 @@ Tom's statement, in order:
    multiple it again by 2/pi. That would be stupid."). Ω × 1/Ω = 1 is a check that two accounts are of one link, not
    something performed.
 5. **Every link is told by s and 1/s** (Tom). The two accounts are the link told from its two ends. No link in a
-   finite chain has Ω or 1/Ω as a value; π/2 and 2/π are the DHV's names for the total and the height at home, never a read's (R1043, R1591; on the chord the total is had as 1.5707963…, R1633).
+   finite chain has Ω or 1/Ω as a value; π/2 and 2/π are the DHV's names for the total and the height at home, never a read's (R1043, R1591; on the chord the total is a proper integral with no ∞ declared, still a completion, R1633, R1639).
 6. **Each pivot is the next Cauchy heat** (Tom). The heat is not one map over the shape. It is the same law set down
    again at every pivot (R1107), centred there and scaled by that link's thumb. The shape decides only where the next
    pivot falls on it.
@@ -1393,7 +1393,7 @@ the rulings named (Claude's, R1324; Tom: "Yes, add it and merge").
 
 **Two points, turned, and all of it.** Strip it to what it is: an extent is two points (Tom, R1131). By itself an
 extent has no geometry; the sweep and the extent together create it (Tom, R1130). Turn two points about one of them and
-the one is the pivot, pointing, the other the pick, the sweep's centre; Ω, the sweep's total (on the chord 1.5707963…, the vertical reached at h = 0; π/2 its name in the angle's chart), and 1/Ω, the law's height at home, follow from it (R1591, R1633). Everything in this section and §3 follows from
+the one is the pivot, pointing, the other the pick, the sweep's centre; Ω, the sweep's total (on the chord a proper integral, the vertical reached at h = 0, no ∞ declared; a completion, the same number in every chart, named π/2 in the angle's chart), and 1/Ω, the law's height at home, follow from it (R1591, R1633, R1639). Everything in this section and §3 follows from
 that turn and one reading, the pointing's slope s = v/h, with no angle, no trigonometric function, no circle drawn, no V
 and no unit:
 
@@ -1467,13 +1467,14 @@ corner; the heat's equal halves either side of the corner; the four facings; and
 arrives is changed, none was measured, no step is taken and no algorithm run to have them, and they take no time, since a
 read holds none (§3, "What a read is"). They are the read's forms of "Four identities, one exchange", rational in s.
 
-The numbers Ω and 1/Ω are not free. As a number, Ω (the sweep's total, R1591; on the chord 1.5707963…, π/2 its name in the angle's chart, R1633) is transcendental, the limit of a series ("A limit makes the transcendental numbers", above), never of a read: no finite count of steps gives all its digits, only
-ever a fraction near it, each further digit at a further cost. On the chord the SHV has it as that number, 1.5707963…,
-both ends reached and nothing declared (part 1, "The foundation: h, v and 1"; R1633); naming it π/2 is the angle's
-chart's, and the name is where π enters. What a read has free is that there is a whole, split in equal halves at the
+The numbers Ω and 1/Ω are not free. As a number, Ω (the sweep's total, R1591; on the chord a proper integral, 1.5707963…, named π/2 in the angle's chart, R1633, R1639) is transcendental, the limit of a series ("A limit makes the transcendental numbers", above), never of a read: no finite count of steps gives all its digits, only
+ever a fraction near it, each further digit at a further cost. On the chord its integral is proper,
+both ends reached and no ∞ declared, the integrand 1/(h² + v²) rational and root-free (part 1, "The foundation: h, v and 1"; R1633, R1639);
+but evaluating it needs the arctangent or a limit, so the total is still a completion, the one chart-free number, which the
+angle's chart names π/2; writing it 1.5707963… renames it and does not remove π. What a read has free is that there is a whole, split in equal halves at the
 corner, and that near and far, s and 1/s, multiply to 1; how much the whole is, Ω, is a completed sum. That is the
-exact sense of "Ω is the price", above: a read never pays it because a read never needs the value, and the SHV,
-totalling on the chord, has it without π.
+exact sense of "Ω is the price", above: a read never pays it because a read never needs the value; the SHV,
+totalling on the chord, pays π once, at the total, where the DHV's angle pays it at every point (R1619, R1639).
 
 So there are a read and a count, both the standpoint's own, and the classical statement set beside them for comparison. A read has slopes, the corner and equal halves; it uses no total and tends to no limit, since it is the whole density map at once, never a sweep gone some way toward the vertical (R1591, R1584). A count
 is of a walk actually made, and any such walk is finite, so a count holds fractions: 11/7, 355/226, a series
@@ -1483,7 +1484,7 @@ of a sum no one finishes. The DHV, whole, is therefore a limit, as the exact V i
 never a thing anyone has made; a read does not head for it.
 
 The equation Ω × 1/Ω = 1 is then worth a second look, since it names the read and a count and neither a read nor
-a count has Ω's value as π/2 (on the chord the total is had as 1.5707963…, part 1, §3, "Ω is the sweep's total; the
+a count has Ω's value as π/2 (on the chord the total is a proper integral with no ∞ declared, still a completion, R1639; part 1, §3, "Ω is the sweep's total; the
 sweep is its density map"). It does not need Ω. The two factors are reciprocals, and x × (1/x) = 1 for every x: Ω is in
 both and leaves the product. The proof above says the same, since the 1 is the whole gain, fixed first, and the chord
 and the square's edges split it with no Ω in them. A read, a count and, for comparison, the DHV each hold the equation in their own form:
@@ -1756,7 +1757,7 @@ and the tower is 15 metres tall and 60 away: the one amount. **Checked** (`runs/
   tail alone is no evidence of a turn: a mixture of amounts makes one too.
 - **The constants have owners.** π and e are the dual hemispherical vantage's; Ω names the sweep's total (R1591), and as numbers Ω, 1/Ω and the hemisphere's
   2 and ½ are totals no read has under the names π/2 and 2/π, which are the angle's chart's (R1633; on the chord the total
-  is had as 1.5707963…, nothing declared); the Cauchy's normalizing constant, the logarithm's nats and the angle's degrees are measures
+  is a proper integral with no ∞ declared, still a completion, R1639); the Cauchy's normalizing constant, the logarithm's nats and the angle's degrees are measures
   laid over the read's things; the read's own versions are
   finite: an order, a ratio, a corner, a composition by tangent addition.
 - **The acts move.** An observer reads where it stands, a read for each way it faces (R1620), places while it walks and counts, and has an amount
