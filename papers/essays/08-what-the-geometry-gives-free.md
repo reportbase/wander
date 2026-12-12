@@ -133,7 +133,7 @@ logarithm of the list because its push is the hyperbolic angle.
 The dial used most of what the geometry gives. It is worth listing it plainly, because "free" is a strong word and has to
 be earned.
 
-Once the observer chooses H, its one length, the thumb it holds up, these follow with no further choice:
+Once a point is picked from the pivot, the thumb is set (H its length, a writer's name; the read has only the thumb, R1633), and these follow with no further choice:
 - **a zoom**, the value of H, the thumb's size. Small H is fine near and coarse far; large H the reverse. Nothing else
   changes.
 - **a split between near and far**, the corner v = h, at 45°, where the crossed thumbs cross.

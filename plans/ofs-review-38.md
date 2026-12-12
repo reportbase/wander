@@ -8,8 +8,8 @@ recommendations". OFS first, then the submission and the CS companion (R421).
 
 Made (in OFS, the submission and, where the passage exists, the CS companion):
 - 2.1 The corner is fixed by the exchange, not by home and the horizon alone (x ↦ λx keeps both and moves 1); swapping h
-  with v asks only that both be shares of the reader's one length H. The referee's "the unit the reader lacks" is wrong:
-  the reader holds H, it lacks V*. OFS §4's heading is now "The corner, fixed by the exchange".
+  with v asks only that both be shares of the reader's one length, the thumb (H its writer's name; R1633). The referee's "the unit the reader lacks" is wrong:
+  the reader has the thumb, it lacks V*. OFS §4's heading is now "The corner, fixed by the exchange".
 - 2.2 An address statistic is one that commutes with every strictly increasing map; "which side of the corner" is kept
   only by increasing maps fixing 1, the exchange's, and left the list.
 - 2.3 "Once a Cauchy" and averaging scoped to the signed reading; the half-Cauchy is carried off its arc by a turn and its

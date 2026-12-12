@@ -515,7 +515,7 @@ within 4%. The readings take no more digits there, since the depth is in both te
 eye's own position takes about six more digits, because a position in a unit is an amount. Culling by size on screen is
 ordinary level of detail. The share law, and a world with no N anywhere, are the reads-and-writes part.
 
-**H is a zoom, not an escape.** An observer could choose a very large H, a big thumb, and hold everything in proportion, with
+**H is a zoom, not an escape.** A point picked far off gives a very large H, a big thumb, and holds everything in proportion, with
 no logarithm. The cost is detail: with K addresses spread over a very large H, everything at the observer's own scale falls
 inside the first. With n addresses across the near field, a thing covering d to d + Δ spans nΔ/H of them inside the corner,
 one halving of detail fewer each time H, the thumb, is made twice as big; past the corner, on the logarithmic lay, n·ln(1 +
@@ -583,7 +583,7 @@ along, though no line of its code named one (essay 17 §2).
 **Ratios suffice.** Everything done from a standpoint is done in ratios. Every reading is a ratio with no
 unit in it; the index and its law are given before any value; near and far are laid by count; order statistics survive
 every change of value; more standpoints bring back the figure up to its size; one step taken places everything in the
-observer's own H. A system that builds, places, compares, orders and checks from where it stands needs nothing more.
+observer's own thumbs. A system that builds, places, compares, orders and checks from where it stands needs nothing more.
 
 **Scale cannot be read.** Multiply every amount in a scene by λ and every ratio is unchanged, so no collection of
 readings, from any number of standpoints, fixes the scale. Supply one amount L₀ from outside and every amount the

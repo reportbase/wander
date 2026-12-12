@@ -26,7 +26,7 @@
       radius along it arrives, an amount in a unit no reading fixes: walking round a thing is its central sweep, the
       radii over their geometric mean its shape, its size unread (amounts along given directions received).
     The readout says what is read, held and written. Places: the walk's legs are walked in known directions and unknown
-    lengths; the first leg is the reader's H (chosen), and from two standpoints on every thing is triangulated in H, later
+    lengths; the first leg is the reader's thumb (H its length, a writer's name; R1633), and from two standpoints on every thing is triangulated in H, later
     legs' lengths found from the things (the figure is the room's, similar, its size unread). Holding: a thing's two
     edges read at once at its distance give its breadth across the line of sight in H (the distance cancelling from the
     angle, not from the place). Writing: "count my steps" counts the first leg in strides of 0.7 m, an amount carried in,
@@ -193,7 +193,7 @@
     // the reader's own frame: the first zero at 0, each later zero the turns composed (angles add; ratios by
     // tangent addition, (s + t)/(1 − st)). Nothing outside the readings is used.
     function headings(R) { const H = [0]; for (let i = 1; i < R.length; i++) H.push(wrap(H[i - 1] + R[i - 1].turn)); return H; }
-    // legs: walked along each new zero (known in the reader's frame); lengths unknown, the first one the reader's H
+    // legs: walked along each new zero (known in the reader's frame); lengths unknown, the first one the reader's thumb (H, a writer's name)
     function legs() {
         const out = [];
         for (let i = 1; i < st.walk.length; i++) { const a = at(st.walk[i - 1]), b = at(st.walk[i]);
@@ -213,7 +213,7 @@
         for (let i = m - 1; i >= 0; i--) { let s = A[i][m]; for (let k = i + 1; k < m; k++) s -= A[i][k] * x[k]; x[i] = s / A[i][i]; }
         return x;
     }
-    // the figure from directions alone: standpoints Q_i = Σ L_k u_k (L_1 = 1, the reader's H), things T_j, every bearing
+    // the figure from directions alone: standpoints Q_i = Σ L_k u_k (L_1 = 1, the reader's thumb, H), things T_j, every bearing
     // b from Q_i to T_j giving cross(b, T_j − Q_i) = 0, linear in the unknowns; least squares (exact readings: exact)
     function reconstruct() {
         const n = st.walk.length, R = readings(), Hd = headings(R);

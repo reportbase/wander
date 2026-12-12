@@ -54,7 +54,8 @@ Total about 14,000 words with the appendix; the cut to 12,000 comes from §5 and
 
 - No ruling numbers, file paths, standings or revision history (R202); no failed tests (R206–R208).
 - Nothing against the number line or the writer (R478); no claim about other work's results or their impact (R364).
-- The reader holds H alone; V and c are a writer's or a two-axis drawing's (R533).
+- The reader has only the thumb, a pivot and a picked point (R1633: it holds no H either); V and c are a writer's or a
+  two-axis drawing's (R533).
 - Every interpretive step marked as ours, as OFS marks it now (reviews 26, 33, 34).
 - Where drafting finds OFS unclear or wrong, OFS is fixed first and the change carried out (R421).
 

@@ -52,7 +52,7 @@ Gemini's thread is one idea, built in stages and then grafted into seven places:
   this: shorthand must never suggest H by itself gives the law. The §5 graft ("Because the reader holds one length H and
   the sweep returns …, the exponential neither grows nor shrinks") runs the two together.
 - **The notation.** Gemini writes Cauchy's equation as H(x + y) = H(x)H(y) and its constant as c = i. In OFS H is the
-  reader's length and c the stretch of a two-axis drawing (V = cH, Proposition 5(d)); both clashes would be serious.
+  thumb's length (a writer's name; R1633) and c the stretch of a two-axis drawing (V = cH, Proposition 5(d)); both clashes would be serious.
 - **"Cauchy's name appears twice for one reason."** False. The distribution is named for Cauchy's 1853 exchange with
   Bienaymé about it (Poisson had met it in 1824), not for his functional equation (1821). The two uses of the *equation* in OFS are real and can be
   named; the *distribution* sharing his name is a coincidence of history.

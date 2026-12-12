@@ -2,8 +2,8 @@
 
 *The seventh of a series of essays on what can be known from where one stands. Draft, 28 October 2026.*
 
-The first six essays built the geometry from the inside out. A read holds one length, H, the thumb held out at arm's
-length, pointed at the mountain and turned. Drawn whole, that is the circle; the read holds none, its readings are
+The first six essays built the geometry from the inside out. A read has one length, the thumb held out at arm's
+length (H its length in a writer's notation, R1633), pointed at the mountain and turned. Drawn whole, that is the circle; the read holds none, its readings are
 the Cauchy, and the corner sits at their median. Ratios are free and amounts cost something carried in.
 
 This essay goes the other way. It looks at places where people met the geometry long before anyone named it: a lamp on a

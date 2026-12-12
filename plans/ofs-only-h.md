@@ -1,5 +1,9 @@
 # OFS: the reader holds only H
 
+*12 Dec 2026 (R1633): the reader holds no H either. The read has a pivot and a picked point, the thumb their gap;
+H is the thumb named as a length, a writer's. This plan is kept as the record of R533; where it gives the reader H,
+read the thumb.*
+
 27 Oct 2026. Tom: "this is a small but very important change to the logical chain. The reader has no concept of V, let
 alone c. It only holds H. V is only known if you hold both hemispheres. So the reader creates circles without V, only
 H." After a pasted passage arguing that "V = H is still a choice" is a writer's objection. An outline for Tom to approve

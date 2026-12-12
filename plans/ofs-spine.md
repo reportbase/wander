@@ -28,7 +28,7 @@ Each with where OFS proves it. These are the "works just fine" half.
 | The layout of near and far, and level of detail | §6 (Prop 4), §8 |
 | Order, the median, every increasing change of payload survived | Theorem 6(b), (c), (e) |
 | Shape up to size, from more standpoints | Prop 11; "Inside a room" |
-| Places and distances in the reader's own H (one step) | Prop 11; §10 step 6; "A survey" |
+| Places and distances in the reader's own thumbs (one step) | Prop 11; §10 step 6; "A survey" |
 | A hierarchy of any depth, in ratios | "Units within units", "A worked example of the tower" |
 | Errors found without an amount | "Closing a loop" |
 | Two readers aligned by one thing seen in common | Prop 7 (a shared fact buys one factor) |

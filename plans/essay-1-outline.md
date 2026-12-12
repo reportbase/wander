@@ -110,7 +110,7 @@ and V is kept throughout. The five situations carry the essay.
 ### 6. What writing costs: a count
 - **Point:** moving from 3 and 4 to 2 costs amounts carried in, and they can be counted.
   - One standpoint writes nothing new.
-  - One known step writes everything in the reader's own H.
+  - One known step writes everything in the reader's own thumbs.
   - One exchanged number lets a second reader agree.
   - One agreed notch writes in a public unit.
 - RWT's nullity on the page: 4, 1, 0, 0, 1, 0, 1, 0 (`write.html`).

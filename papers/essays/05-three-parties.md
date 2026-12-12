@@ -61,8 +61,8 @@ The triangle shows something about a read very clearly. It holds every way three
 system's true breadths, taken as shares of their total, would be one point of it, and no common unit moves that point.
 Finding it needs the true breadths, which are amounts, and a read does not have them.
 
-What a read has is its one length, H, the thumb. With a third party it holds two thumbs crossed at a right angle across
-the line of sight, one reading up, v against h, the other across, v₂ against h, and both are the same H: no second length.
+What a read has is its thumb, the gap from its pivot to the point picked (H its length, a writer's name; R1633). With a third party it holds two thumbs crossed at a right angle across
+the line of sight, one reading up, v against h, the other across, v₂ against h, and both are the same thumb: no second length.
 So it gives every party that same length; the DHV would write V = V₂ = H, the thumb held to equal both mountains in the
 distance. On the triangle that is equal shares, the centre (⅓, ⅓, ⅓). That centre is the *triple corner*, where every pair
 of parties is at its own corner at once, where the two thumbs both read 1. The whole of the read's geometry follows from

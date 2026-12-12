@@ -69,10 +69,10 @@ an amount enters and the family is left (OFS §7.2, "What breaks it").
 | H52 | none | none | none | Price changes (α ≈ 1.7) | No Cauchy variable carries the conclusion; it stays with amounts. If the α = 1 member applied, the turn would be the Brownian landing. |
 | H53 | A leg's heading θ | A uniform heading, ended by a straight edge | iy, y the distance to the edge | ℓ_min, the edges' layout | The μ = 2 tail is the edges' height read through the turn (ℓ = y/cos θ), not necessarily the walker's optimum. D: the tail's scale follows the distance to edges. |
 | H54 | The landing h·tan θ | A uniform launch angle from the release height | ih, h the release height | Seed number, the release heights | The kernel's scale is the release height. D: it follows the height; the mixture reading says it does not. |
-| H55 | δ = μ/σ, the direction [μ : σ] | Uniform on that direction | i (the reference scale, the reader's H) | none | Jeffreys's prior is uniform on the direction [μ : σ], drawn at a reference scale, which is a choice of H. |
-| H56 | σ/A, the direction [σ : A] | Uniform over the quarter turn | iA | σ, an amount | The half-Cauchy prior is uniform in direction with its corner at σ = A. A is the reader's H, and inference on σ is laid around it. |
+| H55 | δ = μ/σ, the direction [μ : σ] | Uniform on that direction | i (the reference scale, the thumb's length H) | none | Jeffreys's prior is uniform on the direction [μ : σ], drawn at a reference scale, which is a choice of H. |
+| H56 | σ/A, the direction [σ : A] | Uniform over the quarter turn | iA | σ, an amount | The half-Cauchy prior is uniform in direction with its corner at σ = A. A is the thumb's length H, and inference on σ is laid around it. |
 | H57 | tan((0.5 − p)π) | Each uniform p is a uniform turn; the weighted sum is a relay | i·Σwᵢ | The weights | The combination test is a relay of standpoints; its validity under dependence is the family's closure. |
-| H58 | The residual's direction [x : c] | none needed by the source | ic | The residuals (amounts) | The Cauchy loss is −2 ln cos φ of the residual's direction, with c the reader's H; its robustness comes from bounding by direction. |
+| H58 | The residual's direction [x : c] | none needed by the source | ic | The residuals (amounts) | The Cauchy loss is −2 ln cos φ of the residual's direction, with c the thumb's length H; its robustness comes from bounding by direction. |
 
 ## What the reframing shows
 

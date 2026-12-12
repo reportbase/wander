@@ -492,7 +492,7 @@ I would not regard that distinction as a defeat. It is the difference between ha
 
 ## Changes made in response (11 October)
 
-- §3(a): V = H stated as a rule of representation, the reader's breadth used as the unit for the other, not a claim
+- §3(a): V = H stated as a rule of representation, the thumb's length used as the unit for the other, not a claim
   that the other's breadth equals H (stress test 1).
 - §3(c): the Euclidean norm named as an assumption; the circle follows if the sweep is a turn of a rigid bar, since only
   the Euclidean norm is unchanged by every turn; "canonical, not forced" (stress test 2). New reviewer question 2.

@@ -70,6 +70,6 @@ public unit 1 notch more.
 ## What it shows
 
 Counted exactly: reading takes no move, and from one standpoint each target's size and distance stay free together.
-Writing one breadth in the reader's own H takes exactly one displacement of known length, and a second adds nothing to
+Writing one breadth in the reader's own thumbs takes exactly one displacement of known length, and a second adds nothing to
 the scale. Writing for another reader takes one number exchanged. Writing in a public unit takes one agreed notch more.
 Each step is one amount carried in from outside the readings, as Proposition 8(b) says; this plan counts them.

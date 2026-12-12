@@ -18,7 +18,7 @@ to the DHV and keeps it from the read, and where it says "Ω is the sweep itself
 
 **Correction, 6 December 2026 (R1524).** This essay was built on Ω as the sweep's total, π/2 given its own name.
 That is withdrawn. Ω is the sweep itself, the heat over every slope from the thumb picked, horizontal, to vertical, given at once, a
-density map and not a path: not π/2 and not 45°. A read holds only H, the thumb; V is not known, so no reading is
+density map and not a path: not π/2 and not 45°. A read has only the thumb (no H held, R1633); V is not known, so no reading is
 placed against V, and no π
 and no limit enters a continuous read. Summed over every relation of h to v the sweep comes to π/2, but that sum is the
 dual hemispherical vantage's synthesis, of no use to a read and computed at no point in one. Read every Ω below that

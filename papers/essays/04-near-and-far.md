@@ -8,7 +8,7 @@ practical question. An observer has only so many places to put things. How shoul
 
 The answer has two parts, split at the corner. Near, in proportion. Far, by thumbs: two, then four, then eight. Between
 them there is one point and no seam. The essay also asks where the corner should go, and answers that an observer should put
-it on whatever it is looking at. That is what H, the observer's one length, is for (its thumb, held out at arm's length): not
+it on whatever it is looking at. That is what the observer's thumb is for (held out at arm's length; H is its length, a writer's name): not
 a measurement, but a zoom.
 
 ---
@@ -33,7 +33,7 @@ either side of it.
 
 ## 2. Inside the corner: proportion
 
-A read has one length, H: the thumb, held out at arm's length. Anything within that length can be laid out at its true
+A read has one length, the thumb, held out at arm's length (written H, a writer's name for it). Anything within that length can be laid out at its true
 scale against it: a thing half a thumb away goes halfway out; a thing a quarter of a thumb away goes a quarter of the way.
 This is the **near field**, one thumb laid evenly, in proportion. Inside it, the thumb is a ruler.
 
@@ -50,10 +50,10 @@ proportion beyond its own length would need room without limit.
 So how should an observer lay out the things beyond H? Suppose it places a far thing, x times H away (x thumbs), at some
 position on its layout, and that the position grows with x. What rule should the growth follow?
 
-There is one natural condition. The observer's choice of H is free; nothing in its readings fixes it. An observer that chose H
-twice as large, a thumb twice the size, would see every far amount as half as many thumbs away. If the layout gave a
+There is one natural condition. The thumb's size is free: it is set by the point picked, and H, its length, is a writer's name (R1633); nothing in the
+readings fixes it. A thumb twice the size, H twice as large, would see every far amount as half as many thumbs away. If the layout gave a
 stretch of distances more or less room depending on where that stretch happened to fall, then the room would depend on the
-arbitrary choice of H. So the layout should give a stretch from x to λx the same room wherever it falls: room that depends
+arbitrary size of H. So the layout should give a stretch from x to λx the same room wherever it falls: room that depends
 on the ratio λ alone, not on x.
 
 That one condition decides the layout. Only one rule gives every stretch of the same ratio the same room: the logarithm.
@@ -323,8 +323,8 @@ halve an image again and again. Web map tiles add one digit to their key each ti
 
 ## 11. H is a zoom, not an escape
 
-H, the thumb, is not a measured size. It is the value the observer starts from, a thumb of any size, and nothing in the
-geometry fixes it. Every H gives the same geometry and the same corner. So an observer could choose an enormous H and hold
+H, the thumb, is not a measured size. It is the thumb's length, set by the point picked, a thumb of any size, and nothing in the
+geometry fixes it. Every H gives the same geometry and the same corner. So a point picked far off makes an enormous H, and the read holds
 everything it will ever look at inside the near field, in proportion, with no logarithm at all.
 
 The cost is detail. With a fixed number of places spread across an enormous H, everything at the observer's own scale falls

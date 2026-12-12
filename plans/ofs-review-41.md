@@ -170,7 +170,7 @@ Verified correct (no action): Proposition 4(b) quartiles √2 ∓ 1; 4(c) scale 
 - P is the landing point (§7) and predictability (§6).
 - s is the reading (§7, Proposition 4(d)) and the walk reading (§10).
 - m is Jaynes's m(x) and the Cauchy median in m + iγ.
-- H is the reader's length and also "Hanford (H1)".
+- H is the thumb's length and also "Hanford (H1)".
 - c is the drawing ratio throughout, and also "scaling one channel by c" in LIGO, where it is a different object.
 
 *Fix:* a notation table, and renaming visibility, the spectral index and the Bertrand distance.
