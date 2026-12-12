@@ -1757,35 +1757,30 @@ clock, two amounts, so its ranges are amounts.
 
 ### The sweep, its map and its total
 
-**Ω is the sweep, not a number.** (R1524; refined by R1591: the sweep is the density map and Ω its total, horizontal to
-vertical, had only once the vertical is known, which the SHV does not know.) Ω names the sweep itself: the heat over every slope from the thumb picked,
-horizontal, to vertical, all given at once, a density map, not a path (R1584). It is not π/2 and not 45°. A read has a pivot and a picked point, nothing more (R1633): their gap is the thumb, no H
-picked and no V, so no reading is placed against V, and nothing in a read is counted against a whole. No π and no limit enters a continuous read. Integrated
-over the relation space the thumb sets up, on the chord ∫₀¹ dh/(h² + v²) with v = 1 − h, both ends reached, the sweep
-comes to 1.5707963…, with no π, the vertical reached at h = 0 and nothing declared (R1633); π/2 is that number's name in the angle's chart, the dual
-hemispherical vantage's, and no read writes it. So the read's own forms carry no
-constant: the slope s, the heat 1/(1 + s²) before any normalizing, composition s ⊕ a, and the corner as the fixed point
-of s ↦ 1/s. Wherever this paper still writes Ω or 1/Ω as a number (the Cauchy's coefficient 1/Ω, the corner's Ω/2 each
-side, the turn's 4Ω and the sphere's 8Ω, a share tending to 1/Ω), that number is the DHV's total, π/2 or its
-reciprocal, a normalization made from outside the read, and should be read as π/2 marked the DHV's. The earlier wording
-here (Ω = π/2 as one letter for the total, R910; Ω and 1/Ω as limits a read and a write encounter, R913; Ω where it
-helps and π where not, R916) is withdrawn. π is written where the DHV's own number is meant (facings joined, the turn
-completed) and where a classical statement is quoted by name.
-
-**Ω is the sweep's total.** (R1591, refined by R1633; Tom: "Omega and 1/Omega emerges from the integration and derivative of that sweep.   The sun of relation space between vertical and horizontal.   But the shv does not know the vertical."; then "Yes, record it".) The
-sweep is the density map; Ω and 1/Ω come out of it by integration and derivative. Summed from home (s = 0, all
-horizontal) to the horizon (s → ∞, all vertical), the heat 1/(1 + s²) totals Ω, π/2 as a number: the whole relation
-space between horizontal and vertical. Scaled by that total, the law's slope at home is 1/Ω: (d/ds)(arctan s / Ω) at
-s = 0 is 1/Ω, the height of the law there. Each needs the other, the scaling the total and the total the far end. In the
-slope the far end is s → ∞, which the SHV does not know as a place (it has no V, R1578). On the chord it is h = 0, an
-ordinary end of [0, 1]: the vertical reached, nothing declared, and the relation space integrated there is 1.5707963…
-with no π (R1633). So the read has the total as that integral, and the heat map, unnormalized (R1540), and its thumb;
-what it never has is the total as π/2, the name the angle's chart gives it, which the DHV has by declaring V = H (R1577),
-or a completed shape held whole (R1580). This is R1113's split (the pivot the derivative,
-the sweep's heat summed the integral) with its condition named. Where this paper earlier said "the sweep is Ω"
-(R1524, R1590) it means: the sweep is the density map, Ω its total, had by integrating the relation space to its
-ends (on the chord, h = 0 to 1; R1633); R913's "never call Ω a total" means a total as π/2, the angle's name, which the
-read does not have.
+**Ω is the sweep's total; the sweep is its density map.** (R1524, refined by R1591 and R1633; Tom: "Omega and 1/Omega emerges from the integration and derivative of that sweep.   The sun of relation space between vertical and horizontal.   But the shv does not know the vertical."; then "Yes, record it".) The
+sweep is the heat over every slope from the thumb picked, horizontal, to vertical, all given at once, a density map, not
+a path (R1584); Ω and 1/Ω come out of it by integration and derivative. The sweep is not π/2 and not 45°. A read has a
+pivot and a picked point, nothing more (R1633): their gap is the thumb, no H picked and no V, so no reading is placed
+against V, and nothing in a read is counted against a whole; no π and no limit enters a continuous read. Summed from
+home (s = 0, all horizontal) to the horizon (s → ∞, all vertical), the heat 1/(1 + s²) totals Ω, π/2 as a number: the
+whole relation space between horizontal and vertical. Scaled by that total, the law's slope at home is 1/Ω:
+(d/ds)(arctan s / Ω) at s = 0 is 1/Ω, the height of the law there. Each needs the other, the scaling the total and the
+total the far end. In the slope the far end is s → ∞, which the SHV does not know as a place (it has no V, R1578). On
+the chord, ∫₀¹ dh/(h² + v²) with v = 1 − h, it is h = 0, an ordinary end of [0, 1]: both ends reached, the vertical
+reached and nothing declared, and the relation space integrated comes to 1.5707963… with no π (R1633). So the read has
+the total as that integral, and the heat map, unnormalized (R1540), and its thumb; what it never has is the total as
+π/2, the name the angle's chart, the dual hemispherical vantage's, gives it, which the DHV has by declaring V = H
+(R1577), or a completed shape held whole (R1580); no read writes it. This is R1113's split (the pivot the derivative,
+the sweep's heat summed the integral) with its condition named. So the read's own forms carry no constant: the slope s,
+the heat 1/(1 + s²) before any normalizing, composition s ⊕ a, and the corner as the fixed point of s ↦ 1/s. Wherever
+this paper still writes Ω or 1/Ω as a number (the Cauchy's coefficient 1/Ω, the corner's Ω/2 each side, the turn's 4Ω
+and the sphere's 8Ω, a share tending to 1/Ω), that number is the DHV's total, π/2 or its reciprocal, a normalization
+made from outside the read, and should be read as π/2 marked the DHV's. Where this paper earlier said "the sweep is Ω"
+(R1524, R1590) it means: the sweep is the density map, Ω its total, had by integrating the relation space to its ends
+(on the chord, h = 0 to 1; R1633); R913's "never call Ω a total" means a total as π/2, the angle's name, which the read
+does not have. The earlier wording here (Ω = π/2 as one letter for the total, R910; Ω and 1/Ω as limits a read and a
+write encounter, R913; Ω where it helps and π where not, R916) is withdrawn. π is written where the DHV's own number is
+meant (facings joined, the turn completed) and where a classical statement is quoted by name.
 
 **The read is the heat map.** (R1540; Tom: "It's the read. The shv is this heat density map. Its not one value on the
 sweep, as arctan conflates.") The sweep is a density statement, and the density is the read's own. A read, the single
@@ -2464,52 +2459,32 @@ classical result (R1229).
 
 ## The thesis met, the DHV’s flaws, where the SHV is preferred
 
-**The thesis, met in gravity** (R1622). The thesis is reproduction: known results of the dual hemispherical vantage got
-again by the read's own math (R1598). In gravity it is met across the linear regime. Smallest things with a face, each
-reading its own hemisphere in its own slopes and summed until their faces cancel, give Newton's field, Gauss and Poisson
-with no inverse square put in (GEQ, SHF); carrying energy and momentum rather than mass alone, the same sum gives
-linearized general relativity, light bent twice the Newtonian angle, matching Cassini's γ − 1 = (2.1 ± 2.3) × 10⁻⁵ at
-0.9σ (TNS); and a moving mass bends light as the moving-lens formula has it (QFC). Every number is the classical one;
-none is new and none differs. The roads part in what each needs: no π in the field, the metric, the coupling or the bend,
-π entering only where a total over directions is declared; one hemisphere per face, never the sphere held whole; the
-bend closing algebraically. That is the SHV's case at the size measured (R1625), fewer declarations for the same numbers.
-The first nonlinear order followed (PRH): the sum, iterated with the field's own energy as paint, gives Mercury's
-perihelion, 42.98″ a century, β = 1 within 0.5σ of the ephemerides; the field's energy read as plain mass gives β = −1/4,
-excluded. Two moving bodies followed (TWB): with their momentum, their motion and the delay of arrival summed, the
-Einstein–Infeld–Hoffmann equations come out exactly and the double pulsar's periastron advance at 0.49σ from masses got
-without it; the sum taken at the moment instead of on arrival misses by 17.8σ. Both roads stop at the same places: the
-tensor and the second-order source are put in rather than derived from the faces, and radiation and strong fields are not
-reached. The account is in *Reads and Writes in Physics* §6.4.2
-and §13.4; the picture of reads all the way down, R1621, in "One cycle, one stage, many plays" below. **Checked** (exact; Cassini
-measured).
+Held in full, with the seams, in *Reads and Writes in Physics* §13.4 (R1531); here in brief.
+
+**The thesis, met in gravity** (R1622). Reproduction (R1598) is met across the linear regime and the first nonlinear
+order. Smallest things with a face, each reading its own hemisphere in its own slopes and summed until their faces
+cancel, give Newton's field, Gauss and Poisson with no inverse square put in (GEQ, SHF); linearized general relativity
+and light bent twice the Newtonian angle, matching Cassini (TNS); the moving lens (QFC); Mercury's perihelion, β = 1
+(PRH); and the Einstein–Infeld–Hoffmann equations with the double pulsar's periastron advance (TWB). Every number is the
+classical one; none is new and none differs. The roads part in what each needs: no π in the field, the metric, the
+coupling or the bend, π entering only where a total over directions is declared; one hemisphere per face, never the
+sphere held whole; the bend closing algebraically. That is the SHV's case at the size measured (R1625). Both roads stop
+where the tensor and the second-order source are put in rather than derived, short of radiation and strong fields. The
+account is in *Reads and Writes in Physics* §6.4.2 and §13.4; the picture of reads all the way down, R1621, in "One
+cycle, one stage, many plays" above. **Checked** (exact; Cassini measured).
 
 **The DHV's flaws** (R1625; Tom: "Withdraw r1616.  Dhv has many flaws, let's not pretend that it does not", then "Add
-the DHV's flaws to Reads and Writes"). No number the DHV gives for a question the read also answers has come out wrong:
-the reproductions agree. Its flaws are in its default tools, what they cost and what they declare.
-- *Its middle misses.* The mean is its default middle. On the sphere the mean polar angle, slope 1.557, is 10% off the
-  even split at √3 (SHS); with heavy tails the mean never settles while the median stays at the corner (R1609, R1461); on
-  Gaia's parallaxes of two clusters the mean of the reciprocal never settles, and a per-star distance needs a prior that,
-  where the parallax is weak, sets the answer (PLX). [exact, data]
-- *It is less accurate in floats.* Turns by angles are 2 to 4 times less accurate than tangent addition, which is exact
-  on integer turns (SHX, SHS). [simulation]
-- *It calls transcendentals a read does not:* 13 a pool shot (PSV), 3 a flock's particle-step (VSK), four a drone's
-  attitude step, each agreeing to rounding with the SHV's arithmetic. [simulation]
-- *It pays π at every point.* The angle flattens the weight by making every point transcendental (R1619); a share needs
-  the whole declared (R1592, R1603); a boost adds a logarithm where slopes multiply rationally (HYP). [exact]
-- *It declares without naming.* Trigonometry rests on V = H (R1577, R1580); gravity's Green's function holds the whole
-  sphere from no standpoint, 4π built in, where each face reads its own hemisphere (SHF). [exact]
-- *It merges stage and play.* General relativity's geometry is the gravitational field; spin-½'s half angle is given as
-  the particle's, not the stage's layout (R1626). The numbers agree. [reading]
+the DHV's flaws to Reads and Writes"). No number the DHV gives for a question the read also answers has come out wrong.
+Its flaws are in its default tools, what they cost and what they declare: its middle, the mean, misses (SHS, PLX; R1609,
+R1461); its turns by angles are less accurate in floats (SHX, SHS); it calls transcendentals a read does not (PSV, VSK);
+it pays π at every point (R1619, R1592, R1603, HYP); it declares without naming (R1577, R1580, SHF); it merges stage and
+play (R1626). They cost steps and declarations, not correctness; VSK's killed exponents failed on both routes and are
+not counted.
 
-The structural items cost steps and declarations, not correctness; VSK's killed exponents failed on both routes and are
-not counted. The full account, with the seams, is *Reads and Writes in Physics* §13.4.
-
-**Where the SHV is preferred** (R1627; Tom: "seems that the latest results already show that shv is preferred derivation path for some things,", then "Yes, record it"). Wherever directions are computed (pairs and
-tangent addition: fewer transcendental calls, better float accuracy, exact on integer turns; SHX, SHS, PSV, VSK, the
-engines), estimated from data (the median where the mean fails, the turn's weight on two-part directions; SHS, PLX, FWD),
-or given their even weight (the heat with no constant, π only at a declared total; RCP), the SHV is the preferred path;
-it is also the clearer, naming what it assumes. Everywhere else checked it ties, and nothing checked favours the DHV. It
-is not yet shown preferred in quantum mechanics or linear gravity (fewer declarations, not measured easier), and its
+**Where the SHV is preferred** (R1627; Tom: "seems that the latest results already show that shv is preferred derivation path for some things,", then "Yes, record it"). Wherever
+directions are computed (SHX, SHS, PSV, VSK, the engines), estimated from data (SHS, PLX, FWD) or given their even
+weight (RCP), the SHV is the preferred path, and the clearer, naming what it assumes. Everywhere else checked it ties,
+and nothing checked favours the DHV. It is not yet shown preferred in quantum mechanics or linear gravity, and its
 method has not been used in nonlinear gravity: PRH and TWB used the whole-sphere Green's function. No number differs.
 
 ## Where the ideas come from
