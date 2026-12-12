@@ -27,7 +27,7 @@ at arm's length. Up is the direction; across is the distance, counted in thumbs.
 across part has one more term, ln(d/metre) = ln(d/H) + ln(H/metre). Scaling the world, every length multiplied by one
 factor (the observer's own thumb and stride with it), leaves the direction and the distance in thumbs where they were
 and moves only that last term, the thumb in metres, by the same amount for every point. Two properties sort
-what an observer has: whether it is continuous or discrete, and whether that scaling moves it. A **read** is continuous and unmoved by scaling: the full heat map over the directions [h : v] from one standpoint, its slopes spread by one density. Two looks held
+what an observer has: whether it is continuous or discrete, and whether that scaling moves it. A **read** is continuous and unmoved by scaling: the full heat map over the directions [h : v] from one standpoint, its slopes spread by one density. Continuous is the map, within one frame; as an act each read is one thumb, discrete in time, one read–write cycle (R1620). Two looks held
 together are still reading: the distance they give in thumbs is a continuous ratio of their slopes (parallax). A **write** is discrete and moved by scaling: a bounded thing with a size, registered in the world (most have a mass; that is not required, R1484) where other reads can meet it: a
 stone, a stride, a mark on a tree, a metre bar. What an observer calls it, "3 metres", is the observer's own bookkeeping and no write; nothing that leaves the world as it was is one. The
 write is the discrete, scale-variant companion of the read. The two mixed cases are tools of description: a count,
@@ -757,10 +757,13 @@ discrete. The other is whether scaling the world, the thumb included, moves it.
 *A read is continuous and unmoved by scaling.* From one standpoint, a pivot and a picked point, the thumb their gap, every direction has a
 slope s = v/h, and the slopes are spread by one density, ds/(1 + s²) up to its total: the Cauchy density. Nothing in it
 is bounded, nothing in it is counted, and it is the same over a world of any size. Two looks held together are still reading, though two reads: the distance they give, in the step between them, is a continuous ratio of their slopes,
-1/(d/B) = 1/s₁ + 1/s₂ (§6), with no count in it.
+1/(d/B) = 1/s₁ + 1/s₂ (§6), with no count in it. Two axes are kept apart here. Within one frame the read's map is
+continuous, every slope at once, and what it meets are writes, discrete things with a size. Across frames the act is
+discrete: each thumb is one act with no duration inside it, the universe's paint arriving without pause, and time is
+counted in cycles, between the acts, where the writes are (R1620). The table below sorts within a frame.
 
-*A write is discrete and moved by scaling* (D4): a bounded thing with a size; an amount put down in a unit is bookkeeping about writes, a number of units that scaling the world changes. A write is over once it is made, and it is used only by being read (§7). Reading is continuous, and what
-is read is discrete.
+*A write is discrete and moved by scaling* (D4): a bounded thing with a size; an amount put down in a unit is bookkeeping about writes, a number of units that scaling the world changes. A write is over once it is made, and it is used only by being read (§7). The read's map is continuous,
+and what is read is discrete.
 
 | | unmoved by scaling | moved by scaling |
 |---|---|---|
@@ -1853,8 +1856,11 @@ one whole map, told by two numbers, with no equation solved point by point. An e
 same meeting once V = H is declared (R1577, R1579), not replaced by it. This is a way to think about the universe, not
 new physics (R1184). Where it meets measurement: a spectral line's shape is a Lorentzian, a Cauchy, and a line
 broadened by two Lorentzian causes (its natural width and collisions) should combine as whole maps, the widths adding,
-while a Gaussian cause (the Doppler spread) does not and gives a Voigt profile. That is proposed as a test, planned
-with its predictions before any data is opened; it has not been run.
+while a Gaussian cause (the Doppler spread) does not and gives a Voigt profile. That was tested in VGT (physics paper
+§12.2; predictions committed before the data): on CO₂ and CO spectra the Lorentzian widths stack linearly in pressure
+through the origin (within 1.2% on CO₂, 3.5% on CO with a narrowing term), and the Gaussian laid over them is the thermal
+Doppler width only at low pressure, collisions narrowing it as pressure rises (Dicke narrowing; that prediction killed
+in its letter).
 
 **Gradients: the read has the rate, not the potential.** (R1597; Tom: "The first thing that comes to mind under this new framing is gradients."; then, to Claude's
 reading, "Yes, record it".) The first thing the framing makes simpler is the gradient. A gradient is a rate, and a read
@@ -2291,7 +2297,8 @@ cancellation (SHF); both reach the same numbers (R1622), and only the SHV can sa
 notice if the cancellation were not complete. **Reading.**
 
 *The aggregation law* (R1624). What is summed, and when the sum has no face, stated once. At a point p, each smallest
-thing i, of orientation nᵢ, reads along each direction u of the hemisphere about nᵢ the paint met along the ray,
+thing i, of orientation nᵢ, reads along each direction u its face reaches (for Lambert's face the hemisphere about nᵢ;
+for the spin face the full half-angle sweep about nᵢ, its horizon at −nᵢ, R1626) the paint met along the ray,
 P(u) = ∫ paint dr (the mass, ∫ρ dr; or the whole source, ∫T_μν dr), weighted by its face w(nᵢ·u). The pull at p, its payload summed, is
 Σᵢ ∫ w(nᵢ·u) P(u) u dΩ, each hemisphere in its own slopes, where dΩ = ds₁ ds₂/(1 + |s|²)^{3/2}. A volume seen from p is
 r² dr dΩ, so ∫ P(u) u dΩ = ∫ ρ (x − p)/|x − p|³ dV: the inverse square comes from that change of variables, not put in
