@@ -530,6 +530,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   KAL run 1 (11 Dec 2026, Tom: "yes, run it"): killed on P1 under the band (hard edges, a mirror pair off half wins
   by little); under the even turn half and half, another split a moved corner, the Cauchy's slots the most bits but not
   the least error in levels; a band wants levels. `runs/kal/`; *Reads and Writes* §5, "Where the K go"; SPN.
+  KAL run 2 plan (12 Dec 2026, Tom: "yes", after a review proposed it and Claude checked its numbers): appended to
+  `plans/kal-plan.md` after run 1. Part A, K slots on a plane read through a face: Lambert's rings √(j/(K − j)), π-free
+  and mirrored; the Cauchy slots under Lambert's face short of log₂ K by log₂(π/e) in the limit, and its least-error cells
+  in levels (K·E → π²/8). Part B, K slots across cycles: the K-slot read keeps sinc²(π/2K) of the Fisher information,
+  the linear rank score (π²/12)(K² − 1)tan²(π/2K), one bit 81%; the carried mean never settles. Kill KK2. Not run.
   R1628 (11 Dec 2026, Tom: "k is the capacity to read", "the light house knows it's own shadow", "I think analysis of k
   relative to cauchy is what makes our thesis operational and different than those without.", then "yes, do both"): K is
   the capacity to read; an object knows only its own extent and K; K against the Cauchy makes the thesis operational,
