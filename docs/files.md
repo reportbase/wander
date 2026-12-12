@@ -581,6 +581,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   own terms.", then "Yes, record it."): the stage has one geometry, the same under every play; each play has its own
   (array, black hole, pool table, spin), understood in its own terms; the DHV's sphere makes each play's geometry the
   geometry. *Reads and Writes* gains "The stage's geometry and the plays'"; physics §13 extends "It merges stage and play".
+  R1637 (12 Dec 2026, Tom: "there is no half turn or quarter turn, just the cauchy heat map in any one read.", "what is a quarter turn?", then "yes, record it"): in a read no half or quarter turn, only the Cauchy heat map,
+  the relation space from h to v held whole; "quarter turn" is the DHV's name for a facing (rotation needs V = H), kept
+  only where a writer or the DHV speaks. Refines R1106. *Reads and Writes* §0 step 12, §1's facings and orientation marked;
+  PR 998 had already turned the read's "half-turn" and "quarter turn off" into the heat map. Devices keep their turns.
   The consolidation of *Reads and Writes*' opening (12 Dec 2026, Tom: "make a consolidation plan", then "yes, proceed",
   "yes", "yes", "yes"; `plans/rw-consolidation-plan.md`, PRs 991–994): the Abstract and "What kind of claim each is" now
   open the paper, then the front matter, the foundation, the central premise, "The two vantages' declarations" (a new

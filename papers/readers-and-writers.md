@@ -459,7 +459,7 @@ sphere (8Ω). Each sweep in a join is still one sweep; joining adds sweeps and c
 signs that tell the facings apart, are the DHV's (§9, "One sweep, and the joins of 2, 4 and 8").
 
 **12. The single and the dual vantage.** The same turn gives both vantages (Tom, R1133). Turned from one pivot, it gives
-one hemisphere, two facings (two quarter turns, each holding s and 1/s about its corner); a read faces one of them at a time. That is the *single
+one hemisphere, two facings (in the DHV's drawing two quarter turns, each holding s and 1/s about its corner); a read faces one of them at a time. That is the *single
 hemispherical vantage* (SHV), one standpoint and one hemisphere. Its facings joined, both hemispheres at once, four
 facings in the plane and eight in space, give the *dual hemispherical vantage* (DHV). No pivot holds the DHV: it is the
 turn's facings put together as drawn, from no standpoint (R967). So SHV and DHV are one relation space with different
@@ -681,9 +681,9 @@ lands (OFS Theorem 6; §3, "The uniform turn"). The read is the stage and the wr
 ultimate invariant, unmoved by scaling the world, by the paint, by the shape and by which way the look is turned.
 
 **One relation space, different facings.** The single and the dual hemispherical vantage hold the same relation space;
-they differ only in how many facings they hold. A facing is the quarter turn, every way the vertical and the horizontal
-relate, one slope s from all of h to all of v, with its heat ds/(1 + s²), its corner s = 1 and its exchange s ↔ 1/s; it
-is the same in every facing, and only the signs tell facings apart. One hemisphere is two facings, two quarter turns side by side;
+they differ only in how many facings they hold. A facing is every way the vertical and the horizontal
+relate (the DHV's name for it, the quarter turn; in a read it is one heat map, R1637), one slope s from all of h to all of v, with its heat ds/(1 + s²), its corner s = 1 and its exchange s ↔ 1/s; it
+is the same in every facing, and only the signs tell facings apart. One hemisphere is two facings side by side (two quarter turns, the DHV's drawing);
 each holds every slope, its near half s < 1 and its far half s > 1 (the reading s and its exchange 1/s) meeting at its
 corner, so s and 1/s are the two halves of one facing, not two facings (R1435, after R1114). A read holds the whole
 hemisphere in front, in the plane and in space (R1463): the facing is the one sweep from the look out to the horizon,
@@ -2271,7 +2271,7 @@ composites the two plays stay apart as above; at every scale it is a read (R1632
 
 *Orientation is the direction faced* (R1623, R1624; Tom: "This treats totally makes facings click for me.  Facings are just the direction something is  faced, you can't face all directions at one.  A child knows that.  Thats why gravity is thought this be weird, it does not have a facing, but it actually does, it's just that the facings cancel each other out"; then "Shv is all about the face, dhv regards it as secondary"; the word settled by R1624, "Orientation, go ahead with all
 of it"). Orientation is the direction something faces, and nothing faces every direction at once. A facing stays what it
-has been since R1106, the quarter turn of relations an orientation organizes, s and 1/s about its corner; the hemisphere
+has been since R1106, the relations an orientation organizes (the DHV's quarter turn; in a read one heat map, R1637), s and 1/s about its corner; the hemisphere
 about an orientation is two facings, and a read faces one at a time. A pull is not without orientations: its parts'
 orientations cancel. How they cancel is
 exact: spin-½ faces cancel in any balanced set, a pair included; a sharper face, its weight to the power 2j, only on a
