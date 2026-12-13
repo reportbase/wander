@@ -90,3 +90,53 @@ reader, and the classification is not evidence.
 ## Runs
 
 (Results below this line.)
+
+### Run 1 (13 December 2026; Tom: "yes, run QCL"): C4 killed, C1–C3 not
+
+The sixteen articles fetched through the MediaWiki API (`runs/qcl/articles.txt` names each revision), each cut to its lead
+and first section. Claude's classes (`runs/qcl/claude-classes.md`) were written to file before the blind classifier's
+report was read; the blind classifier (`runs/qcl/blind-classes.md`) was a fresh agent given the list, bins and rule but
+not this file.
+
+| # | entry | guess | Claude | blind |
+| --- | --- | --- | --- | --- |
+| 1 | Aharonov–Bohm | b | b | b |
+| 2 | Bell's theorem | c | c | c |
+| 3 | Double slit | a | a | a |
+| 4 | EPR | a | a | a |
+| 5 | Extinction | c | c | c |
+| 6 | Hardy | c | **a** | c |
+| 7 | Klein | c | c | c |
+| 8 | Mott | a | a | a |
+| 9 | Quantum Zeno | a | **b** | **c** |
+| 10 | Schrödinger's cat | a | a | a |
+| 11 | Uncertainty | a | **c** | c |
+| 12 | Wigner's friend | a | a | **c** |
+| 13 | Quantum Cheshire cat | a | a | a |
+| 14 | Hartman | c | c | c |
+| 15 | Scharnhorst | c | c | c |
+| 16 | Interaction-free | a | **b** | **a** |
+
+- **C1 not killed** on Claude's classes: 10 of 16 in (a) or (b) (7 a, 3 b). On the blind classes it is 7, which would
+  have killed it.
+- **C2 not killed.** Bell's theorem in (c) in both; Claude's (c) count 6, the blind 9.
+- **C3 not killed,** at its threshold: Claude's classes agree with the name-only guesses on 12 of 16 (off on 6, 9, 11, 16).
+- **C4 KILLED.** The blind classifier agrees with Claude's class on 12 of 16 (the threshold), but its (a)+(b) count is 7
+  against Claude's 10, a difference of 3, beyond the 2 allowed.
+
+The four disagreements: Hardy (Claude (a), the article's paradox is the inferred paths; blind (c), its 1/16 is Bell's
+kind of number); quantum Zeno (Claude (b), Born's weight flat at the pivot, each write re-setting it; blind (c), the
+suppression needs short-time dynamics no ruling supplies); Wigner's friend (Claude (a); blind (c), the rulings do not
+settle whether the friend's write is a write for Wigner, so a new rule would be needed); interaction-free measurement
+(both (a) or (b), Claude (b), blind (a); this one does not move the count). Every disagreement that moves the count goes
+from Claude's (a) or (b) to the blind (c).
+
+**What it shows.** On a list the corpus did not choose, the two classifiers agree that six entries are a demand a read
+cannot meet (double slit, EPR, Mott, Schrödinger's cat, the quantum Cheshire cat, and interaction-free measurement in
+(a) or (b)), that Aharonov–Bohm is the stage, and that Bell, extinction, Klein, uncertainty, Hartman and Scharnhorst are
+numbers no framing touches: seven of sixteen in (a) or (b) by agreement, six in (c), three in dispute. The bins are not
+sharp enough for the classification to count as evidence at the strength the plan asked: a second reader, applying the
+same rule, puts three of Claude's ten into (c), and C4 is killed by its letter. The supportable statement is narrower
+than §13.3's "much": about seven of sixteen textbook quantum paradoxes dissolve under the rulings as they stand, about
+six are numbers both vantages share, and the rest turn on whether a ruling covers them (the pivot beyond spin, the
+friend's write). A reading, tested and partly failed.
