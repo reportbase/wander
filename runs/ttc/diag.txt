@@ -1,0 +1,109 @@
+TTC run 1 diagnosis, 2026-12-13T13:27:18.002Z; pool-engine.js sha256 a0c18a2b025fbb37026fba81b3ae245f2c4550e07d655e7cea0f3b3f1ef1f1df; table.js sha256 01c8fca8a5df24f62ffe702cac8e94a39bccddfe48ba277c7deb01f056e689e7; boards 0–99, levels 1–5, cap 60 s
+level 1 (16 balls, 6 holes): first contact within 1e-12 on 100/100 (max 1.78e-15); identical outcome 99/100; parted past 1e-3: median never s (never on 95); clear mean SHV 7.188 s, referee 7.043 s (2.06%); cleared 100 vs 100; KS D 0.010, p 1.000
+level 2 (22 balls, 8 holes): first contact within 1e-12 on 100/100 (max 8.88e-16); identical outcome 96/100; parted past 1e-3: median never s (never on 88); clear mean SHV 8.957 s, referee 8.954 s (0.03%); cleared 100 vs 99; KS D 0.030, p 1.000
+level 3 (30 balls, 10 holes): first contact within 1e-12 on 100/100 (max 1.78e-15); identical outcome 86/100; parted past 1e-3: median never s (never on 66); clear mean SHV 9.371 s, referee 9.317 s (0.58%); cleared 100 vs 100; KS D 0.030, p 1.000
+level 4 (38 balls, 12 holes): first contact within 1e-12 on 100/100 (max 1.78e-15); identical outcome 63/100; parted past 1e-3: median 10.48 s (never on 39); clear mean SHV 10.680 s, referee 10.388 s (2.81%); cleared 100 vs 99; KS D 0.050, p 0.999
+level 5 (48 balls, 14 holes): first contact within 1e-12 on 100/100 (max 1.78e-15); identical outcome 48/100; parted past 1e-3: median 8.60 s (never on 18); clear mean SHV 11.546 s, referee 11.603 s (-0.49%); cleared 98 vs 96; KS D 0.080, p 0.894
+contacts on the cloth: 1289890 (big–small 501740, big–big 683915, small–small 104235; with a fixed ball 47086); exact 475544, overlap 814346; want used 22
+T1: outside 1e-12 1068, exact/overlap disagreements 75 (want excluded); max relative 2.07e+0; want cases: outside 1e-9 11, class disagreements 11, max 6.57e-1
+T2: big–small 501718 compared, outside 712; with a fixed ball 47086, outside 507
+contact found by d < r_a + r_b but not by h + v > 1 (the SHV's gate): 0; largest difference in a ball's move at a contact 1.27e-2
+class disagreements and want cases, each: want, SHV first ball exact, second exact, referee exact; τ/tick by the referee, by A's frame, by B's; gap/(r_a + r_b); closing speed; fixed; big balls
+class false false true 1 1 1 0.00130534 -0.279817 false 2
+want false false true 1 1 1 0.00661047 -1.20061 false 1
+class true true false 1 1 1 0.000312161 -0.0670822 false 2
+want false false true 1 1 1 0.000669477 -0.117828 false 1
+want false false true 1 1 1 0.000135712 -0.0198818 false 1
+class false false true 1 1 1 0.000581812 -0.101756 false 1
+want false false false 1 1 1 0.0000324411 -0.000968586 false 1
+want true true true 1 1 1 0.000247757 -0.0355477 false 1
+class false false true 1 1 1 0.00702426 -1.51437 false 2
+want false false false 1 1 1 0.001246 -0.228745 false 1
+class true true false 1 1 1 0.000698709 -0.128282 false 1
+class false false true 1 1 1 0.00627425 -1.35091 false 2
+class false false true 1 1 1 0.00290137 -0.626695 false 2
+class true true false 1 1 1 0.000578642 -0.124965 false 2
+want false false true 1 1 1 0.0000304877 -0.00555861 false 1
+class false false true 1 1 1 0.00172783 -0.316982 false 1
+class true true false 1 1 1 0.00064797 -0.0979724 false 0
+class true true false 1 1 1 0.000160058 -0.0241987 false 0
+class false false true 1 1 1 0.000339766 -0.0733144 false 2
+class true true false 1 1 1 0.000120385 -0.0260033 false 2
+class true true false 1 1 1 0.00434412 -0.936787 false 2
+class true true false 1 1 1 0.00013527 -0.0288514 false 2
+class true true false 1 1 1 0.00000915707 -0.00190006 false 2
+class false false true 1 1 1 0.000304737 -0.065575 false 2
+class false false true 1 1 1 0.000283211 -0.0611677 false 2
+class true true false 1 1 1 0.000391995 -0.0846706 false 2
+want false false true 1 1 1 0.000213641 -0.0392244 false 1
+want false false true 1 1 1 0.00027896 -0.0511058 false 1
+class true true false 1 1 1 0.000109276 -0.0233317 false 2
+want true true true 1 1 1 0.0341051 -6.25799 false 1
+class true true false 1 1 1 0.00105193 -0.158534 false 0
+class true true false 1 1 1 0.000141638 -0.0286989 false 2
+want true true true 1 1 1 0.0000382619 -0.00702378 false 1
+want false false true 1 1 1 0.017222 -3.16009 false 1
+class false false true 1 1 1 0.000180955 -0.0332131 false 1
+class true true false 1 1 1 0.00512604 -0.772667 false 0
+class false false true 1 1 1 0.00123102 -0.225989 false 1
+class false false true 1 1 1 0.0000650148 -0.0119354 false 1
+class false false true 1 1 1 0.0000410875 -0.00753782 false 1
+want false false false 1 1 1 0.000450813 -0.0827662 false 1
+class true true false 1 1 1 0.00238849 -0.504233 false 2
+class true true false 1 1 1 0.000104476 -0.011095 false 2
+want false false false 1 1 1 0.0083232 -1.52813 false 1
+class false false true 1 1 1 0.000107938 -0.0180564 false 1
+class false false true 1 1 1 0.000629137 -0.11515 false 1
+class true true false 1 1 1 0.00124445 -0.268753 false 2
+class false false true 1 1 1 0.00153269 -0.331056 false 2
+class true true false 1 1 1 0.00471186 -1.01763 false 2
+class false false true 1 1 1 0.000052926 -0.00906406 false 1
+class false false true 1 1 1 0.0000105006 -0.0019273 false 1
+class true true false 1 1 1 0.0000330276 -0.00712634 false 2
+class true true false 1 1 1 0.0000326016 -0.00682656 false 2
+class false false true 1 1 1 0.00000664581 -0.000706842 false 1
+want true true true 1 1 1 0.0000142411 -0.00160479 false 1
+want true true true 1 1 1 0.000148256 -0.0267107 false 1
+class true true false 1 1 1 0.00274417 -0.592691 false 2
+class false false true 1 1 1 0.0000540374 -0.00935188 false 1
+class false false true 1 1 1 0.00338266 -0.67607 false 2
+class false false true 1 1 1 0.0000377314 -0.00687875 false 1
+class false false true 1 1 1 0.000262923 -0.0567463 false 2
+want true true true 1 1 1 0.0000523866 -0.00961251 false 1
+class false false true 1 1 1 0.000131904 -0.0284887 false 2
+class false false true 1 1 1 0.0000670367 -0.0143582 false 2
+class true true false 1 1 1 0.0000363958 -0.00772163 false 2
+class true true false 1 1 1 0.000251993 -0.0544302 false 2
+class true true false 1 1 1 0.0000478701 -0.0103396 false 2
+class true true false 1 1 1 0.0000149911 -0.00323601 false 2
+class false false true 1 1 1 0.000453993 -0.0686207 false 0
+class false false true 1 1 1 0.0000669671 -0.0144641 false 2
+class true true false 1 1 1 0.0000576891 -0.0124604 false 2
+class true true false 1 1 1 0.0000079125 -0.00169995 false 2
+class true true false 1 1 1 0.0000964322 -0.0208294 false 2
+class true true false 1 1 1 0.0000490228 -0.0105879 false 2
+class true true false 1 1 1 0.000304928 -0.0658012 false 2
+class true true false 1 1 1 0.000150994 -0.0325786 false 2
+class true true false 1 1 1 0.000307108 -0.0464347 false 0
+class true true false 1 1 1 0.000182952 -0.0395175 false 2
+class true true false 1 1 1 0.00000176678 -0.000378188 false 2
+class true true false 1 1 1 0.000145338 -0.0313917 false 2
+class false false true 1 1 1 0.0000408952 -0.00883329 false 2
+class false false true 1 1 1 0.0000929492 -0.020024 false 2
+class false false true 1 1 1 0.000180003 -0.027211 false 0
+class false false true 1 1 1 0.0000880449 -0.0161467 false 1
+class true true false 1 1 1 0.00092242 -0.199109 false 2
+want true true true 1 1 1 0.0000152934 -0.00266475 false 1
+want false false true 1 1 1 0.000291876 -0.0393381 false 1
+class true true false 1 1 1 0.000643014 -0.138673 false 2
+class false false true 1 1 1 0.00077856 -0.142603 false 1
+class false false true 1 1 1 0.0000266188 -0.00570994 false 2
+want true true false 1 1 1 0.00101302 -0.185981 false 1
+class true true false 1 1 1 0.000647492 -0.118878 false 1
+class true true false 1 1 1 0.00515946 -1.11443 false 2
+class false false true 1 1 1 0.000199739 -0.043142 false 2
+class false false true 1 1 1 0.000406498 -0.0746322 false 1
+want false false true 1 1 1 0.0000186489 -0.00174908 false 1
+want false false true 1 1 1 0.0000197047 -0.00189444 false 1
+class false false true 1 1 1 0.001699 -0.310164 false 1
+97 listed; with some τ within 1e-9 of the tick's edge: 97

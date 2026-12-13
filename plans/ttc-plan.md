@@ -115,3 +115,51 @@ engine are not what this plan says they are.
 ## Runs
 
 (Results below this line.)
+
+### Run 1 (13 December 2026; Tom: "yes", to starting the run; `runs/ttc/ttc.mjs`, `runs/ttc/table.js`, `runs/ttc/run1.txt`)
+
+The engine as on wander's main (sha256 a0c18a2b…f1df), the table from games at 960cc4f (`table.js`, sha256 01c8fca8…89e7),
+boards 0–99 at levels 1–5, 60 s at most. A trial on boards 0–2 ran first to check the script; its output is not the record.
+**Kill KT: killed, by T1 and T2.** T3–T6 not killed.
+
+| Level | Balls, holes | First contact within 1e-12 | Identical outcome | Parted past 1e-3 (median) | Clear mean SHV, referee | Cleared | KS p | ms a tick SHV / referee |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 16, 6 | 100/100 | 99/100 | never on 95 | 7.188 s, 7.043 s (+2.06%) | 100, 100 | 1.000 | 1.067 |
+| 2 | 22, 8 | 100/100 | 96/100 | never on 88 | 8.957 s, 8.954 s (+0.03%) | 100, 99 | 1.000 | 0.961 |
+| 3 | 30, 10 | 100/100 | 86/100 | never on 66 | 9.371 s, 9.317 s (+0.58%) | 100, 100 | 1.000 | 1.026 |
+| 4 | 38, 12 | 100/100 | 63/100 | 10.48 s (never on 39) | 10.680 s, 10.388 s (+2.81%) | 100, 99 | 0.999 | 1.005 |
+| 5 | 48, 14 | 100/100 | 48/100 | 8.60 s (never on 18) | 11.546 s, 11.603 s (−0.49%) | 98, 96 | 0.894 | 0.982 |
+
+- **T1, killed.** 1,289,890 contacts on the cloth (exact 475,544, overlap 814,346; the SHV's `want` used 22 times). 1,068
+  fall outside the bound, and 75 are classed differently (one engine exact, the other an overlap); of the 22 `want` cases 11
+  are outside 1e-9 and classed differently. The two engines' gates never disagreed: no pair touched by d < r_a + r_b and
+  not by h + v > 1. A diagnosis written after the run (`runs/ttc/diag.mjs`, `diag.txt`, the same games again) lists every
+  contact classed differently and every `want` case, 97 in all, with each engine's moment of contact: in all 97 some τ lies
+  within 1e-9 of the tick's edge (τ = tick). The SHV's pair is never split (`want` keeps its two balls on one path, as EOS's
+  fix meant); what differs is which side of the edge the referee's one sum and the SHV's sums in its own radii round to.
+  39 the SHV met exactly and the referee as an overlap, 36 the other way, and of the `want` cases 11 classed apart. On those
+  the two pushes are the exact one and the overlap's, and a ball's move differs by up to 1.27e-2 (a big ball's radius is
+  0.45). The rest, classed alike: DIAG2.
+- **T2, killed** on its subsets: big–small 501,718 compared (more than the 1,000 asked), 712 outside; with a fixed ball
+  47,086, 507 outside. Two sizes and fixed balls add no cause of their own: the misses are T1's two kinds.
+- **T3, not killed.** Every board's two runs within 1e-12 through its first contact (largest 1.78e-15); identical outcomes
+  99 and 96 of 100 at levels 1–2, 63 and 48 at levels 4–5, above the 80 and 40 asked. Where they part, they part late: at
+  level 5 the median board is past 1e-3 at 8.6 s, and 18 boards never part.
+- **T4, not killed.** The means within 2.81% at every level, KS p ≥ 0.894, the cleared shares within 2 points.
+- **T5, not killed** by its kill (the time a tick within 0.8–1.5: 0.961–1.067). The count is not what was written: the SHV's
+  square roots and hypots in `image` and `respond` come to 7.02 a push against the referee's 2.66 in `respondDHV`, 2.64
+  times, not about twice (on boards 0–9 at each level, each engine's own games; the SHV reads v = r/d for each ball, two
+  hypots, and each respond takes its own root, its own line of centres and a reading of h + v at contact).
+- **T6, not killed.** The steel small ball's change of motion, SHV over referee, 1.48920327624721 at 0° and 30° (off 0 and
+  4.4e-16), the big ball's 0.510796723752792 (off ≤ 3.3e-16), the directions the same to 1.1e-16.
+
+**What it shows.** Contact by contact the SHV's push from inside and the DHV's push in one frame are the same push: where
+they part it is the arithmetic of two places the bound did not allow for, not the push. A grazing contact makes the moment of
+contact ill-conditioned, and the tick's edge is a knife edge that each engine's rounding settles its own way. The second is
+EOS's seam again, now between the two engines rather than between the SHV's two balls: `want` mends the pair, and nothing
+mends a rule with an edge, in either vantage; a DHV contact worked out once has the same edge, only one rounding of it. The
+plan's prediction was too tight for both, and stays killed; a run with a bound that allows them would be a new run with its
+own prediction. Game by game, the two play the same boards until rounding grows, and the same play after (T3, T4), and the
+SHV costs the same a tick (T5). T6 is the one thing the SHV contact needs that the DHV's has by declaration: a mass that does
+not follow from a size must be carried in. A reproduction (R1598), as POL run 1 was on a simpler table; no new result, and
+nothing here says the SHV is preferred for game physics (R1627).

@@ -1,0 +1,4 @@
+TTC run 1 diagnosis 2, 2026-12-13T13:30:54.437Z; pool-engine.js sha256 a0c18a2b025fbb37026fba81b3ae245f2c4550e07d655e7cea0f3b3f1ef1f1df; table.js sha256 01c8fca8a5df24f62ffe702cac8e94a39bccddfe48ba277c7deb01f056e689e7; boards 0–2, levels 1–5, cap 60 s
+contacts 10133; outside 1e-12 32, of them class disagreements 0 (as run1.txt: false)
+classed alike: 10133; outside 1e-12 32; max relative 6.67e-12, max absolute 5.61e-14 (outside the bound 5.61e-14)
+their closing speed over the relative speed: median 8.64e-3, largest 1.40e-2; over all contacts classed alike the same is not kept
