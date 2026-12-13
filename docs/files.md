@@ -960,3 +960,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   The v42 review in SPN's body (13 Dec 2026; Tom: "apply to spn"): a dated note under the core insight's item 7, beside
   the v41 note, that what the faces are is open (the face-sum, as tested, a decomposition; FRS excluding spin-½'s face;
   no other carrier named or tested; a plan of its own). SPN's records of the retired "take" stay, as its record.
+  13 Dec 2026, the BTL plan (Tom: "Yes—merge the one-sentence bit/write fix … and write the `BTL` plan before running
+  anything."): `plans/btl-plan.md`, written before any run, asks whether a closed 1-bit loop (each cycle's bit, above
+  or below the median, stepping ln H) tracks a stream's scale as well as the log-domain filter on LIGO and KiDS slopes
+  (BIT run 1's data): a stationary track (n = 1000 cycles, V* log-uniform over ten decades) and a jumping track (±1,
+  ±5, ±10 decades), predictions L1–L8 from the half-Cauchy's log density 1/(π cosh y), kill KBT if the tie at equal τ
+  (L6) or the recovery table (L7) fails. Nothing run yet; the script goes in `runs/btl/`. The same day *Reads and
+  Writes*' R1645 paragraph gained the order read, write, bit (SPN, "The BTL plan").
