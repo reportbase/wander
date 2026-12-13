@@ -1,0 +1,62 @@
+OCT run 1: the chord in three dimensions (plans/oct-plan.md)
+
+A1, the simplex weight: radial projection of sum h_i = 1 onto the unit sphere
+  d = 2: det(x, dx/dh) = -1, so dOmega = dh / (sum h^2)^(2/2): rational, root-free
+  d = 3: det(x, dx/dh) = 1, so dOmega = dh / (sum h^2)^(3/2): a square root
+  d = 4: det(x, dx/dh) = -1, so dOmega = dh / (sum h^2)^(4/2): rational, root-free
+  d = 5: det(x, dx/dh) = 1, so dOmega = dh / (sum h^2)^(5/2): a square root
+  d = 6: det(x, dx/dh) = -1, so dOmega = dh / (sum h^2)^(6/2): rational, root-free
+  d = 2: total 1.570796326794897 against 1.570796326794897, off 0.0 (1e-12 allowed)
+  d = 3: total 1.570796326794897 against 1.570796326794897, off 0.0 (1e-12 allowed)
+  d = 4: total 1.233700552 against 1.233700550, off 1.7e-09 (1e-5 allowed; 8 scrambles of 2^20 Sobol points, se 1.9e-09)
+  d = 5: total 0.822466944 against 0.822467033, off 8.9e-08 (1e-5 allowed; 8 scrambles of 2^20 Sobol points, se 1.3e-07)
+  d = 6: total 0.484471010 against 0.484473073, off 2.1e-06 (1e-5 allowed; 8 scrambles of 2^20 Sobol points, se 8.0e-07)
+  O1: holds
+
+A2, payload 1 (the total, pi/2) = 1.5707963267948966: tensor Gauss-Legendre, n nodes a dimension
+  spherical  within 4 ulps first at n = 7; rate a node 0.0018 over 4 points; error at n = 40 1.3e-15; log-log slope n = 10..40 72.48; a node: 1 transcendental calls, 0 square roots
+  half-slope within 4 ulps first at n = 13; rate a node 0.0490 over 9 points; error at n = 40 3.1e-15; log-log slope n = 10..40 120.01; a node: 0 transcendental calls, 0 square roots
+  Archimedes within 4 ulps first at n = 12; rate a node 0.0507 over 8 points; error at n = 40 0.0e+00; log-log slope n = 10..40 -83.20; a node: 0 transcendental calls, 0 square roots
+  simplex    within 4 ulps first at n = 23; rate a node 0.1783 over 15 points; error at n = 40 4.2e-15; log-log slope n = 10..40 -27.49; a node: 0 transcendental calls, 1 square roots
+
+A3, payload z2 = 0.52359877559829887: tensor Gauss-Legendre, n nodes a dimension
+  spherical  within 4 ulps first at n = 10; rate a node 0.0093 over 5 points; error at n = 40 2.0e-15; log-log slope n = 10..40 187.36; a node: 2 transcendental calls, 0 square roots
+  half-slope within 4 ulps first at n = 15; rate a node 0.0709 over 8 points; error at n = 40 1.9e-15; log-log slope n = 10..40 54.21; a node: 0 transcendental calls, 0 square roots
+  Archimedes within 4 ulps first at n = 12; rate a node 0.0489 over 9 points; error at n = 40 6.7e-16; log-log slope n = 10..40 -0.31; a node: 0 transcendental calls, 0 square roots
+  simplex    within 4 ulps first at n = 23; rate a node 0.2027 over 14 points; error at n = 40 8.9e-16; log-log slope n = 10..40 -29.93; a node: 0 transcendental calls, 1 square roots
+
+A3, payload x = 0.78539816339744831: tensor Gauss-Legendre, n nodes a dimension
+  spherical  within 4 ulps first at n = 7; rate a node 0.0018 over 4 points; error at n = 40 6.7e-16; log-log slope n = 10..40 148.57; a node: 2 transcendental calls, 0 square roots
+  half-slope within 4 ulps first at n = 14; rate a node 0.0663 over 9 points; error at n = 40 1.0e-15; log-log slope n = 10..40 146.61; a node: 0 transcendental calls, 0 square roots
+  Archimedes within 4 ulps first at n = None; rate a node 0.8578 over 36 points; error at n = 40 2.2e-06; log-log slope n = 10..40 -2.93; a node: 0 transcendental calls, 1 square roots
+  simplex    within 4 ulps first at n = 26; rate a node 0.1906 over 16 points; error at n = 40 4.0e-15; log-log slope n = 10..40 -12.95; a node: 0 transcendental calls, 0 square roots
+
+A3, payload xyz = 0.125: tensor Gauss-Legendre, n nodes a dimension
+  spherical  within 4 ulps first at n = 9; rate a node 0.0059 over 5 points; error at n = 40 9.2e-16; log-log slope n = 10..40 172.56; a node: 4 transcendental calls, 0 square roots
+  half-slope within 4 ulps first at n = 16; rate a node 0.0771 over 10 points; error at n = 40 9.0e-16; log-log slope n = 10..40 -5.34; a node: 0 transcendental calls, 0 square roots
+  Archimedes within 4 ulps first at n = 14; rate a node 0.0637 over 10 points; error at n = 40 8.9e-16; log-log slope n = 10..40 -2.21; a node: 0 transcendental calls, 0 square roots
+  simplex    within 4 ulps first at n = 26; rate a node 0.2069 over 15 points; error at n = 40 9.4e-16; log-log slope n = 10..40 -15.87; a node: 0 transcendental calls, 0 square roots
+
+O2 bands (spherical <= 8; root-free <= 14 at 0.035-0.06; simplex 18-28 at 0.15-0.21): holds
+O2 order (spherical, then the root-free charts, then the chord): holds
+O3: all in band  holds
+O4: differs: simplex x (0, 0), simplex xyz (0, 0)  KILLED
+A5, the separation (sympy): radial factor 1, axial factor 1, the line's total pi/2  O5: holds
+Lambert's screen (the face's law, R1564; reported): quarter-plane total pi/4 within 4 ulps first at n = 23, no root, no call
+
+Part B: the Fermi GBM bursts' directions in slots
+  4441 bursts, GRB080714086 .. GRB261211338; sha256 of the sorted name,ra,dec text dcbeb33c0e61f08881813da3741a19c1989fc3297742efdde564c55d444828f7
+  dipole |sum n|/N = 0.0118 (isotropic expectation about 0.0138)
+  E K_oct =  4 (K =  32): deficit -0.0000 bits, exact 0.0000, off -0.0000; isotropic sampling sd 0.0012  in band
+  E K_oct = 16 (K = 128): deficit +0.0004 bits, exact 0.0000, off +0.0004; isotropic sampling sd 0.0024  in band
+  C K_oct =  4 (K =  32): deficit -0.0000 bits, exact 0.0000, off -0.0000; isotropic sampling sd 0.0012  in band
+  C K_oct = 16 (K = 128): deficit +0.0267 bits, exact 0.0237, off +0.0030; isotropic sampling sd 0.0050  in band
+  S K_oct =  4 (K =  32): deficit +0.0354 bits, exact 0.0364, off -0.0010; isotropic sampling sd 0.0053  in band
+  S K_oct =  9 (K =  72): deficit +0.0586 bits, exact 0.0511, off +0.0075; isotropic sampling sd 0.0063  in band
+  S K_oct = 16 (K = 128): deficit +0.0671 bits, exact 0.0640, off +0.0031; isotropic sampling sd 0.0071  in band
+  order at K_oct = 16, S > C > E: 0.0671 > 0.0267 > 0.0004: True
+  O6: holds
+
+Verdicts: O1 holds, O2 holds, O2order holds, O3 holds, O4 KILLED, O5 holds, O6 holds
+Kill KOA (O1, O5 or O2's order failing): not killed
+Kill KOB (O6 failing): not killed

@@ -604,3 +604,22 @@ decades, still (blocks of 1,000) and jumping (±1, ±5, ±10 decades, 36 jumps).
     filter one ln. Not killed. The 1-bit counter reached 464 and 466 steps against the script's band of 463.9 (452.1 plus 3σ
     of wander; the plan gave no number). Killed at that band; the excess is the expected largest wander over 111,000 cycles.
 
+## 12. From §3: the chord in three dimensions (OCT)
+
+`plans/oct-plan.md`, `runs/oct/oct.py`, `runs/oct/run1.txt`, `runs/oct/predict.py`; SPN "OCT run 1". Predictions first.
+Part A exact: the simplex weight in d dimensions, the octant's total and three payloads by four routes (spherical, the
+half-slope chart, Archimedes' axial share, the simplex chord), the calls a node, the separation. Part B: 4,441 Fermi GBM
+burst directions in equal solid-angle, chord-azimuth and simplex slots.
+
+- Run 1 (13 Dec 2026, Tom: "run oct"): kills KOA and KOB not killed; O4 killed.
+  - O1, the parity: det(x, ∂x/∂h) = ±1 for d = 2 … 6, the weight (Σhᵢ²)^(−d/2); totals within 2.1·10⁻⁶. Not killed.
+  - O2, the total: within 4 ulps at n = 7 (spherical), 13 (half-slope, 0.049 a node), 12 (Archimedes, 0.051), 23
+    (simplex, 0.178), as predicted in band and order. Not killed.
+  - O3, the payloads z², x, xyz: all in band; Archimedes' x algebraic (2.2·10⁻⁶ at n = 40, slope −2.93). Not killed.
+  - O4, the calls: the half-slope chart none; Archimedes a root for x only; spherical one to four calls; the simplex a
+    root for the total and z² but none for x and xyz. Killed. Cause, found after: a payload of odd degree k times
+    |x|⁻³ is over |x|^(3+k), an even power.
+  - O5, the separation: both factors exactly 1 (sympy); the octant's total is the line's. Not killed.
+  - O6, the slots: equal solid angle 0.0000 and 0.0004 (exact 0); chord azimuth 0.0000 and 0.0267 (0, 0.0237); simplex
+    0.0354, 0.0586, 0.0671 (0.0364, 0.0511, 0.0640); all within 0.01, order S > C > E. Not killed.
+

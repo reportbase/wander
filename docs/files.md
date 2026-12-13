@@ -980,3 +980,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   limit 0.0798 bits), theory with no data. Part A exact (the simplex weight's parity in d, the octant's total and
   three payloads by four routes, the calls, the separation to the line's total); Part B the Fermi GBM bursts'
   directions in slots (HEASARC `fermigbrst`). Kills KOA, KOB. SPN "The OCT plan". Nothing run.
+  13 Dec 2026, OCT run 1 (Tom: "run oct"): `runs/oct/oct.py` (BIT's `lay` taken from `runs/bit/bit.py` by name; the
+  GBM table cached in OCT_CACHE, its sorted text's sha256 in the run), `run1.txt`. KOA and KOB not killed; O4 killed
+  (odd payloads rational on the simplex). Spherical 7 nodes a dimension, half-slope 13, Archimedes 12, simplex 23; GBM
+  slots within 0.01 bits of exact. The record is in the plan, the runs file §12 and SPN "OCT run 1"; the account in
+  *Reads and Writes* §1's paragraph on the hemisphere's unweighted directions.
