@@ -72,8 +72,7 @@ what one pivot cannot see and a moved pivot reveals, the DHV holding any shape w
 plotted traverse does; and the read–write cycle collapses to one read on the stage (the relay) and does not close in
 the play (RWC). Since R1433 (R1431 carried in) §1.1 adds that from a standpoint the shape is drawn forward, its
 limit the stations ahead, not the hemisphere behind, and the rolled frame of a room swept is said as holonomy, the
-classical laws of eye movement taken out (R1426). Since R1435 a pull, or any place with no facing that sums every
-direction, was a take, not a read (the name "faceless read" withdrawn); since R1632 the read is the stage to various plays and a pull a read of a payload whose faces cancel; there is no write without a read, and
+classical laws of eye movement taken out (R1426). Since R1632 the read is the stage to various plays and a pull a read of a payload whose faces cancel; there is no write without a read, and
 a facing is every way the vertical and the horizontal relate (the DHV's quarter turn, R1637), its two halves s and 1/s. Since R1500 (R1498 carried in) a clock is a synthesis that
 bridges the continuous and the discrete, the read's own the heat trail of sweeps, the coordinate time the completed one
 (§4.1); Bondi's two clocks read a corner and a mean (§5.1); an orbit's own clock keeps its shape and parts from seconds
@@ -1041,7 +1040,7 @@ quadrature at d = 1, R = 10, agreeing to 10⁻¹⁰; the offset ball by the shel
 R = 10, c = 2 and −3, within its noise of about ±1 on 8.4 and 12.6] [known: Seeliger; Barnes and Hut]
 
 The two heats are alike, not the same. A read takes one hemisphere, its fineness is no amount, and its slopes have no
-mean; a pull takes every direction, its strength is the write's amount, and it is a sum of amounts, as paint is. So a pull is not a look: it is a read whose payload is a sum of amounts (R1632; R1435's take; R1318 and R1418 had called it a faceless read). Given a facing for a moment, a
+mean; a pull takes every direction, its strength is the write's amount, and it is a sum of amounts, as paint is. So a pull is not a look: it is a read whose payload is a sum of amounts (R1632). Given a facing for a moment, a
 pull's two halves subtract to the pull along that facing, where a read's two halves add to all there is (FCL run 6).
 
 *One stage, even from a point* (R1184, R1343). The Cauchy is the law of anything spread evenly over directions from
@@ -1148,8 +1147,7 @@ clock per pair and the time common, momentum and angular momentum stay exact and
 unequal steps (run 4). On measured orbits (TCK) the cycle's periapsis regresses C(e)·(2πh/P)² an orbit, C(e) =
 (π/8)(1/G⁴ − 5/G⁶), G² = 1 − e²: Mercury puts any tick under 3.1·10⁻⁷ of its orbit (2.4 s), the double pulsar under
 0.051 s. Reads from the retarded place are excluded; on the binary pulsars the aimed read fails too (π(4μ/M)(v/c)³ an
-orbit in the period, 1.2·10⁸ times the double pulsar's allowance), so only the present read, Newton's, passes (R1506;
-the earlier wording, that the data require late reads aimed where the partner is carried, is withdrawn). The nearest
+orbit in the period, 1.2·10⁸ times the double pulsar's allowance), so only the present read, Newton's, passes (R1506). The nearest
 precedent is Whitehead's process philosophy. [exact: RWC runs 3–4; data: TCK]
 
 #### 6.4.2 Read geometry reading gravity, and the two densities
