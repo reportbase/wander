@@ -68,7 +68,9 @@ except how big it is drawn, and that it leaves to the observer.
 That length is a reference, not a measurement. H is a writer's name for the gap between the point taken and the point
 picked, as a length. It becomes a unit only when it is carried as a link, a relation measured beforehand, or declared for
 the whole as V = H, and a size in amounts only through a bridge (a speed, a baseline, a kind). None of these is the thing's
-true size, V\* (R1631, R1633; the v40 review).
+true size, V\* (R1631, R1633; the v40 review). The same holds at the other end: the V of V = H is the other party drawn at
+the thumb's length so the sweep is a turn, not a claim about how big it is; V\* is that, and a wrong V\* costs one factor
+that a bridge corrects (R215, R1613; the v41 review).
 
 This matters for what follows. The circle is not assumed and then turned. The turn is assumed, a plain repeated motion that
 comes back, and the circle is what it traces, drawn whole from the dual hemispherical vantage (DHV); a read holds the pointing, not the curve. The only

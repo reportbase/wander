@@ -254,7 +254,9 @@ A reading crosses into an amount only by a bridge, something carried in that the
 is not one: the gap between the pivot and the picked point is a reference, not a measurement; H is a writer's name for
 it as a length; it becomes a unit only when carried as a link (a relation measured beforehand, R230) or declared for the
 whole as V = H; and it becomes a size in amounts only through a bridge below. None of these is the thing's true size,
-V\* (R1613, R1631, R1633). The bridges of the cases in this paper are few and named each time:
+V\* (R1613, R1631, R1633). Likewise the V of V = H is a drawing, the other party drawn at the thumb's length so that the
+sweep is a turn (R215), not its breadth; V\* is that breadth, never read, a wrong V\* costing one factor that one bridge
+corrects (the v41 review). The bridges of the cases in this paper are few and named each time:
 
 - **a speed**, of light or sound, turning a direction's change into a time, or a delay into a range (ranging
   is writing: it carries in the signal's speed and a clock);
@@ -401,13 +403,13 @@ share one pair of numbers: h and v name the parts in the chart chosen, the chord
 1/√(1 + s²), the square's 1/max(1, s), so one direction has a different h in each; what is the same across charts is the
 relation space, its weight and its total, and a formula in h and v is carried between charts only by the chain rule.
 
-**One weight, one total, π at every point only in the angle's chart** (R1619, R1633, R1639; FRM part D) [exact]. The chain rule carries the turn's weight from chart to chart:
+**One weight, one total, a transcendental at every point only in the angle's chart** (R1619, R1633, R1639; FRM part D) [exact]. The chain rule carries the turn's weight from chart to chart:
 1/(1 + s²) per unit slope, 1/(h² + v²) on the chord, 2/(1 + t²) on the arc by half-slope, and 1 on the angle. The
 integral from horizontal to vertical is the same in every chart, the one quantity no chart changes: 1.5707963…, a
 completion (the chord's ∫₀¹ dh/(h² + v²), a proper integral, the vertical reached at h = 0 and no ∞ declared; or, by the exchange and tangent addition, twice the
 rational series for the turns of slopes 1/2 and 1/3, Euler's split, exact in fractions to sixteen digits at forty terms, a limit),
 named π/2 in the angle's chart; writing it as a decimal renames it and does not remove π (R1633, R1639). The angle is the only chart with a flat weight and the only one with a
-transcendental coordinate, θ = arctan s, an inverse-trigonometric function of the slope at every point and transcendental at every nonzero rational slope (Lindemann–Weierstrass; home, s = 0, the one exception): that is the sense in which the DHV pays π at every point; the rational charts pay π
+transcendental coordinate, θ = arctan s, an inverse-trigonometric function of the slope at every point and transcendental at every nonzero rational slope (Lindemann–Weierstrass; home, s = 0, the one exception), and a rational multiple of π only at s = 0 and 1 (Niven): the DHV pays a transcendental at every point, π itself only at a named total; the rational charts pay π
 once, at the total, a completion. The classical routes to π are these charts: Archimedes the arc's
 length (the half-slope weight), Madhava–Leibniz the heat over the near field, and Machin the exchange, tangent addition
 landing in integers on the corner (1/5 four times less 1/239 is 28561/28561). The pieces are classical and trivial, and the
@@ -1844,7 +1846,7 @@ QFC). [reading; the identities exact]
 
 **The qubit is a sweep with named ends; a measurement meets it as a bit** (R1643, R1626). The sweep is the read's unit, whole and not divisible (§2); the bit is the write's. On the spin's stage the play names the sweep's two ends, the poles along u, and a measurement records one of them: there, and only where a play names the ends, the sweep is met as a bit, the outcome the cycle's write (R1620). The stage is not cut down by it: the next read is a whole sweep again, about whatever pivot the play then puts. That is physics on the play, not the stage's (R1560). The factor of two between the sweep and Jeffreys's prior is this section's half angle. Over a probability p and its complement, the sweep's weight dp/(p² + (1 − p)²) is even in the angle of (p, 1 − p): in log-odds L = ln(p/(1 − p)) it is the hyperbolic secant 1/(π cosh L). Jeffreys's arcsine prior, which is Wootters's statistical distance made a measure (Wootters 1981), is even in the angle of the amplitudes (√p, √(1 − p)): 1/(2π cosh(L/2)), the same law at twice the scale. With p = |α|² = cos²(θ/2), the amplitudes' angle is θ/2, so Jeffreys's is the even turn in the polar angle θ itself, and the area on the Bloch sphere gives Bayes–Laplace's uniform p. The stage over amplitudes (t = |β/α|, this section) gives the half-angle sweep; the stage over the parts themselves gives the full one; Jeffreys pays a root where the sweep is rational in p. [reading; the changes of variable checked; the assembly searched for and not found, SPN R1643]
 
-**A bit implies its relation space; the superposition principle read as the cycle** (R1645). Picking a bit implies a relation space over it: its two values are two parties, and naming both gives every way they share the 1, the sweep, centred on the value picked. On the spin's stage this is the superposition principle, two distinguishable states implying every superposition between them, the whole Bloch sphere, read as the cycle's turn: a measurement leaves a bit (the write), the bit implies its sweep (the next read's relation space, with the half-angle Cauchy and the corner at the equator), and the state moves continuously over it until the next measurement leaves a bit again. So nothing carries the discrete outcome over to the continuous state: the outcome picked implies the continuum, and the continuum's read leaves an outcome (R1587 at its smallest). Classically the same shape is the interval of chances [0, 1] two outcomes imply, and a clocked latch. The numbers are unchanged; the superposition principle, Born's weight and the evolution between measurements are classical; what is ours is the reading of the implied space as the sweep and of the implication as how a write becomes the next read. [reading]
+**A bit implies its relation space; the superposition principle read as the cycle** (R1645). Picking a bit implies a relation space over it: its two values are two parties, and naming both gives every way they share the 1, the sweep, centred on the value picked. What the bit implies is the space, not its weight: the half-angle Cauchy on it comes from the even turn, a premise (§2), and two outcomes imply the interval of chances but no prior on it (Bayes–Laplace, Jeffreys's arcsine and the sweep are three weights on it, the paragraph above). On the spin's stage this is the superposition principle, two distinguishable states implying every superposition between them, the whole Bloch sphere, read as the cycle's turn: a measurement leaves a bit (the write), the bit implies its sweep (the next read's relation space, with the half-angle Cauchy and the corner at the equator), and the state moves continuously over it until the next measurement leaves a bit again. So nothing carries the discrete outcome over to the continuous state: the outcome picked implies the continuum, and the continuum's read leaves an outcome (R1587 at its smallest). Classically the same shape is the interval of chances [0, 1] two outcomes imply, and a clocked latch. The numbers are unchanged; the superposition principle, Born's weight and the evolution between measurements are classical; what is ours is the reading of the implied space as the sweep and of the implication as how a write becomes the next read. [reading]
 
 ### 8.2 The duality relation [exact, data]
 
@@ -2661,7 +2663,7 @@ stated plainly (R1625; Tom: "Withdraw r1616.  Dhv has many flaws, let's not pret
   on integer turns (SHX, SHS). [simulation]
 - **It makes transcendental calls a read does not:** 13 a shot (PSV), 3 a particle-step (VSK), four a step for a drone's
   attitude, each agreeing to rounding with the SHV's arithmetic. [simulation]
-- **It pays π at every point.** The angle flattens the weight by making its coordinate an inverse-trigonometric function of the slope at every point, so that every nonzero rational slope's angle is transcendental (Lindemann–Weierstrass; home, s = 0, the one exception); the rational charts
+- **It pays a transcendental at every point.** The angle flattens the weight by making its coordinate an inverse-trigonometric function of the slope at every point, so that every nonzero rational slope's angle is transcendental (Lindemann–Weierstrass; home, s = 0, the one exception); the rational charts
   pay π once, at the total, a completion, the same number in every chart, named π/2 in the angle's chart (R1619, R1633, R1639). A share needs the whole declared, E/(2π) or of π/2, where a read has the heat
   and the identities whatever the total (R1592, R1603). Each boost adds a logarithm, where slopes and Doppler factors
   multiply rationally (HYP). [exact]
@@ -2738,6 +2740,8 @@ Where it is not yet preferred: in quantum mechanics and linear gravity it reprod
 measured to be easier to work; in nonlinear gravity (PRH, TWB) its method has not been used. No number differs (kind #
 is still empty), so the preference is in cost, robustness and clarity at the sizes measured, never a claim that the DHV
 gets a number wrong.
+
+*Where the DHV is the route used* (the v41 review). "Nothing checked favours the DHV" means no number checked came out better by its route; it does not mean the DHV is never the route taken. It is, wherever a figure must be held whole: nonlinear gravity (PRH and TWB worked with the whole-sphere Green's function, both hemispheres summed); a share of a declared whole (E/(2π), a fraction of π/2); a carried average (VSK's order parameter, a mean over thousands of steps); and mass, which needs both hemispheres and a scale (R1640, R1641). Those are where a run can most usefully test the SHV against it, rather than where the two already tie.
 
 *Searched for, 10 December: who takes the π-free path, and why* (Tom: "so a physicist uses shv, but they dont identify
 it as shv.   what is going on here,?", then "yes, run the search.   look for how they might have gone with the Pi version
