@@ -315,7 +315,7 @@ moved to the gradient.
 Every result is marked by how it is known. **[exact]**: arithmetic checked to its last digit, often with many digits
 to spare. **[data]**: published measurements, the source, licence and checksum recorded in the result's plan, the
 prediction written before the data were opened. **[simulation]**: a simulation of our own, checked against a full
-referee that computes the known physics directly. **[classical]**: a known result restated, not rerun. Results from
+referee that computes the known physics directly. **[classical]**: a known result restated, not rerun. **[open]**: a question the paper names and has not tested. Results from
 Wander's world, the flying page and its bodies, are illustrations and are not used here. A prediction that failed is
 reported as failed, and a fix is a new prediction with its own run.
 
@@ -1281,8 +1281,7 @@ What the sum of mass alone cannot give: light bent twice the Newtonian angle, wh
 source and not its mass alone (below); and, because the sum is linear, Einstein's nonlinear equations (gravity's own energy
 gravitating), the perihelion advance and strong fields; the equality of inertial and gravitational mass stays a premise;
 and reads of arriving paint point at retarded places, where a moving mass's pull points at its present place (MVM).
-[exact: GEQ; simulation: TOY; the reading R1621's] (The first wording, 10 Dec 2026, put light's factor of 2 with the
-nonlinear and said "general relativity, none of it"; the factor is linear, and the next paragraph gives it.)
+[exact: GEQ; simulation: TOY; the reading R1621's]
 
 *The tensor paint and light's full bend.* Let each read carry the whole source, energy and momentum T_μν, and sum it the
 same way: each component gives ∫ T_μν/|x − x′| dV, and four times that is linearized general relativity's trace-reversed
@@ -1826,7 +1825,9 @@ orientation it is I/2, the unpolarized state, ½ in
 every direction; in the chart the sum is rational (radial total 1) and π enters only as the turn and the declared 4π. A
 balanced count of orientations cancels it exactly (two opposite, 6, 12, 20), where a Lambert face, cut off at its hemisphere,
 keeps a residue on every finite count (RAD); random orientations leave a polarization √(8/(3πN)). Reproductions (Pauli 1927;
-Bloch 1946); the reading, that a faceless state is faced things summed, is R1621's.
+Bloch 1946); the reading, that a faceless state is faced things summed, is R1621's. Whether such a face carries a pull is another
+matter: FRS excludes it to 10⁻²¹, and what, if anything, supplies the faces a pull's sum cancels is open (§6.4.2, "What
+the faces are").
 
 **The half-angle sweep is the stage; the spin is played on it** (R1626). In the chart about n the whole sphere is one
 sweep: t = 0 along n, heat 1; t = 1 at the equator, heat ½, the corner; t → ∞ at the opposite pole, the horizon. The
@@ -1892,8 +1893,8 @@ What is not Born's weight is that heat totalled from home, the arctangent, which
 calculus' terms (R1593) Born's weight is the rate, had exactly per slope, and the arctangent its integral, whose total
 the fundamental theorem puts at the far end; neither is the identities' cancellation, whose 1 is the thumb's. The
 identity is per slope, on a line: over the plane of complex ζ the weight has no finite total, and an even spread of
-states there has the form of its square (§8.1, PFL). An earlier draft (kept in the archive) took the total for the
-weight, which would make a singlet's correlation linear in the analysers' angle, E = −v·(1 − 2φ/π). The read's share
+states there has the form of its square (§8.1, PFL). Taking the total for the
+weight would make a singlet's correlation linear in the analysers' angle, E = −v·(1 − 2φ/π). The read's share
 gives E = −v·(1 − t²)/(1 + t²) = −v·cos φ. The two agree at 0°, 90° and 180° and part at CHSH's 45° and 135°, where the
 linear share bounds |S| by 2 for any v ≤ 1.
 - **Weihs et al. 1998**, counts as tabulated by Gill (2023), 14,573 coincidences: S = 2.728 ± 0.024. The linear
