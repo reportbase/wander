@@ -832,3 +832,5 @@ tested on measured data or exact mathematics; pages and engine work only where t
   SWD in *Reads and Writes* (13 Dec 2026, Tom: "did you add the error comparison of pi/2 to read write"): part 1 §3, "The
   sweep, its map and its total", gains "The total by the chord, against the round trip" (the account), and the run record
   its §9 (the predictions, the numbers, the two kills and their causes).
+  SWD in the physics paper (13 Dec 2026, Tom: "add the SWD comparison to the physics paper"): §13.2 gains a row, "The
+  total itself, evaluated" (kind N), after "Where π is paid", and §13.3 "The total by two routes".
