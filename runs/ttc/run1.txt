@@ -1,0 +1,18 @@
+TTC run 1, 2026-12-13T13:09:39.155Z; pool-engine.js sha256 a0c18a2b025fbb37026fba81b3ae245f2c4550e07d655e7cea0f3b3f1ef1f1df; table.js sha256 01c8fca8a5df24f62ffe702cac8e94a39bccddfe48ba277c7deb01f056e689e7; boards 0–99, levels 1–5, cap 60 s
+level 1 (16 balls, 6 holes): first contact within 1e-12 on 100/100 (max 1.78e-15); identical outcome 99/100; parted past 1e-3: median never s (never on 95); clear mean SHV 7.188 s, referee 7.043 s (2.06%); cleared 100 vs 100; KS D 0.010, p 1.000
+level 2 (22 balls, 8 holes): first contact within 1e-12 on 100/100 (max 8.88e-16); identical outcome 96/100; parted past 1e-3: median never s (never on 88); clear mean SHV 8.957 s, referee 8.954 s (0.03%); cleared 100 vs 99; KS D 0.030, p 1.000
+level 3 (30 balls, 10 holes): first contact within 1e-12 on 100/100 (max 1.78e-15); identical outcome 86/100; parted past 1e-3: median never s (never on 66); clear mean SHV 9.371 s, referee 9.317 s (0.58%); cleared 100 vs 100; KS D 0.030, p 1.000
+level 4 (38 balls, 12 holes): first contact within 1e-12 on 100/100 (max 1.78e-15); identical outcome 63/100; parted past 1e-3: median 10.48 s (never on 39); clear mean SHV 10.680 s, referee 10.388 s (2.81%); cleared 100 vs 99; KS D 0.050, p 0.999
+level 5 (48 balls, 14 holes): first contact within 1e-12 on 100/100 (max 1.78e-15); identical outcome 48/100; parted past 1e-3: median 8.60 s (never on 18); clear mean SHV 11.546 s, referee 11.603 s (-0.49%); cleared 98 vs 96; KS D 0.080, p 0.894
+contacts on the cloth: 1289890 (big–small 501740, big–big 683915, small–small 104235; with a fixed ball 47086); exact 475544, overlap 814346; want used 22
+T1: outside 1e-12 1068, exact/overlap disagreements 75 (want excluded); max relative 2.07e+0; want cases: outside 1e-9 11, class disagreements 11, max 6.57e-1
+T2: big–small 501718 compared, outside 712; with a fixed ball 47086, outside 507
+contact found by d < r_a + r_b but not by h + v > 1 (the SHV's gate): 0; largest difference in a ball's move at a contact 1.27e-2
+T5 level 1: ms a tick SHV 0.1002, referee 0.0939, ratio 1.067 (timings 0.1002 0.1007 0.1021 0.0985 0.0997 | 0.0939 0.0946 0.0908 0.0959 0.0923)
+T5 level 2: ms a tick SHV 0.1535, referee 0.1597, ratio 0.961 (timings 0.1536 0.1521 0.1535 0.1486 0.1553 | 0.1563 0.1770 0.1591 0.1597 0.1608)
+T5 level 3: ms a tick SHV 0.2599, referee 0.2533, ratio 1.026 (timings 0.2599 0.2432 0.2667 0.2495 0.2635 | 0.2565 0.2495 0.2533 0.2495 0.2969)
+T5 level 4: ms a tick SHV 0.4379, referee 0.4357, ratio 1.005 (timings 0.4210 0.4331 0.4740 0.4516 0.4379 | 0.4506 0.4357 0.4247 0.4185 0.4360)
+T5 level 5: ms a tick SHV 0.3951, referee 0.4022, ratio 0.982 (timings 0.4619 0.4236 0.3620 0.3826 0.3951 | 0.4306 0.4022 0.3844 0.4300 0.3521)
+T5 roots: SHV 163458 square roots and hypots in image and respond over 23295 pushes (7.017 a push, the gate's misses included); referee 95371 in respondDHV over 35853 (2.660); ratio 2.638
+T6 0°: exact true/true; small ball SHV/referee 1.48920327624721 (predicted 1.48920327624721, off 0.00e+0); big ball 0.510796723752792 (predicted 0.510796723752792, off 3.33e-16); direction |sin| 0.00e+0
+T6 30°: exact true/true; small ball SHV/referee 1.48920327624721 (predicted 1.48920327624721, off 4.44e-16); big ball 0.510796723752792 (predicted 0.510796723752792, off 1.11e-16); direction |sin| 1.05e-16
