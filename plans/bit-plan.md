@@ -97,4 +97,47 @@ data. Killed by B5: the π-free lay is less exact than claimed, and R1644's coun
 
 ## Runs
 
-*None yet.*
+### Run 1 (13 December 2026; `python3 runs/bit/bit.py`, output `runs/bit/run1.txt`): KB killed by B5, on KiDS only, by 553 exact ties at the corner; B1–B4 hold
+
+Data as planned, both hashes matched (LIGO H1 `1de4aa92…`, L1 `80c78cc6…`, 2,080,768 slopes; KiDS G9 rows `91d89ea8…`,
+598,791 kept, 1,130 dropped for an exact 0, 597,661 slopes). Deficits in bits (log₂ K minus the entropy of the counts):
+
+| K | LIGO Cauchy | LIGO chord (exact) | LIGO doubling (exact) | KiDS Cauchy | KiDS chord | KiDS doubling |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2 | 0.00000 | 0.00000 (0) | 0.00000 (0) | 0.00001 | 0.00000 | 0.00000 |
+| 4 | 0.00001 | 0.02282 (0.02368) | 0.02446 (0.02368) | 0.00001 | 0.02374 | 0.02334 |
+| 8 | 0.00001 | 0.02822 (0.02917) | 0.12084 (0.12285) | 0.00002 | 0.02927 | 0.12354 |
+| 16 | 0.00001 | 0.02961 (0.03057) | 0.82189 (0.82537) | 0.00006 | 0.03067 | 0.82164 |
+| 32 | 0.00002 | 0.02993 (0.03092) | 1.80182 (1.80556) | 0.00011 | 0.03106 | 1.80162 |
+| 64 | 0.00003 | 0.03003 (0.03101) | 2.80174 (2.80548) | 0.00026 | 0.03123 | 2.80162 |
+
+Miller's sampling floor at K = 64: 2.2·10⁻⁵ bits (LIGO), 7.6·10⁻⁵ (KiDS). The Cauchy's slot shares × K ran 0.983–1.017
+(LIGO) and 0.972–1.091 (KiDS) at K = 64.
+
+- **B1 not killed.** At K = 2, the corner alone, every deficit is under 10⁻⁵ bits on both: one bit, to the fifth place.
+- **B2 not killed.** The Cauchy's slots, fixed from K alone, are within 3·10⁻⁵ bits of log₂ K on LIGO at every K (near
+  the sampling floor) and within 2.6·10⁻⁴ on KiDS (largest at K = 64, the far tail's slots 9% over a share).
+- **B3 not killed.** The chord's cost is its exact value to within 0.001 bits on both (LIGO 0.00086–0.00099 under, KiDS
+  0.00006–0.00022 over): about 0.03 bits a read at every K from 8 up.
+- **B4 not killed.** The doublings' cost is its exact value to within 0.004 bits on both: 2.80 bits lost at K = 64.
+- **B5 killed, on KiDS only.** The lay itself held: 1 to 5 half-angle steps, one square root each, no transcendental call,
+  every edge within 12 ulps of numpy's tan(jπ/2K) (16 allowed). The entropies with the laid edges matched B2's exactly on
+  LIGO (0 at every K) but differed on KiDS by 8·10⁻⁸ to 2.8·10⁻⁵ bits, over the 10⁻¹² predicted.
+
+**Why B5 failed (diagnosed after the run).** KiDS's ellipticities are stored as float32, and 553 galaxies have |e₁| = |e₂|
+exactly, so their slope is exactly 1, the corner. The laid edge at the corner is exactly 1.0; numpy's tan(π/4) is
+0.9999999999999999, one ulp low. With counts taken as s ≤ edge, the 553 fall below the laid corner and above numpy's: every
+one of the points that moved, at every K, is one of the 553 (checked: 553 at K = 4, 16 and 64). The prediction assumed no
+data point sits within a few ulps of an edge, which holds for LIGO's continuous float64 ratios and fails for quantized
+shapes at the one edge both are given exactly by a symmetry. In this one place the π-free lay is the more exact of the two:
+the corner is 1, and the reference built from π misses it. KB stays killed; a test of B5 that allows for ties at exact
+edges is a new run with its own prediction.
+
+**Fall-outs.**
+- The corner is the first bit on measured data: at K = 2 the split at s = 1 holds half the counts to 0.1% on LIGO and
+  0.3% on KiDS.
+- The chord, the read's own frame, rational with no root and no π, keeps all but about 0.03 bits of the read's capacity
+  at every K measured, as the exact arithmetic said (its limit 0.0310378); the doublings lose about a bit for each doubling
+  of K past 16. Where a read's K goes, in bits (R1628): on the Cauchy's slots, all of it; on the chord's, all but 0.03; on
+  the doublings', a fraction that falls as K grows.
+- The departures FWD and ISO measured as quartile offsets are, in bits, 3·10⁻⁵ (LIGO) and 2.6·10⁻⁴ (KiDS) a read.
