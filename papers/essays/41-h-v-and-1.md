@@ -148,4 +148,9 @@ for a question the read also answers has come out wrong; the costs are these.
 - *It merges stage and play.* General relativity makes the geometry the gravitational field (R1626); the numbers agree,
   and this one is a reading.
 
+**What its arrangement gives** (R1641). Holding both hemispheres as one sphere is also what lets mass have a geometry.
+Mass is a sum of faces that cancel, front and back, which one hemisphere cannot hold; the DHV's sphere gives that sum a
+centre, a size and a place. The SHV is the read's vantage and the DHV mass's (R1642), and the read stays the baseline
+(R1640).
+
 The full list, with the seams, is the physics paper's §13.4.

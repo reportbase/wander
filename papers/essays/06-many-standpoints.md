@@ -111,6 +111,12 @@ began without end: start thirty corners out and you gather all of it but about a
 less than a millionth. The infinite in Euler's identity is the horizon behind you, not a vanishing step. A step has to
 shrink only when slopes are added as if they were angles, which is the DHV's sum and the DHV's limit.
 
+Parallax is the middle of three levels (R1640; Tom: "the shv read is the baseline.   interesting things can learned from
+synthesing reads, such as parallax.   but you can also bypass the read enterly and measure the writes directly, but that
+has mass, and has two hemispheres."). One look is the baseline, with no scale. Looks joined by a counted stride give
+scale in strides, still with no mass. A tape held against the thing, or a ball struck against it, skips the looks and
+measures the writes directly: that has mass and both hemispheres, and its geometry is the DHV's (R1641).
+
 And the look and the count multiply. The reading times the strides left is the same at every place, the corner's
 distance in strides; with the thumb over the arm it is the thing's size in strides. Counted in corners it is 1: a
 reading times its reciprocal, where the reciprocal is something walked. A fixed share has the reading and no count, so

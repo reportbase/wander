@@ -80,7 +80,7 @@ That is a sharper statement of the partnership than essay 37 could give, because
 What the partnership is, underneath, is **a sum over now and a sum over then**, and gravity is the plainest case where
 both are sums and the only difference is when.
 
-Nor is the carried velocity the DHV, the view held whole from no standpoint. A pull's payload spans both hemispheres but is no vantage (R1240), and the velocity is a body's own record, held at its place. The partnership here is a present read and a carried sum, two parts of one body's motion, not two vantages.
+Nor is the carried velocity the DHV, the view held whole from no standpoint. A pull's payload spans both hemispheres but is no vantage (R1240), and the velocity is a body's own record, held at its place. The partnership here is a present read and a carried sum, two parts of one body's motion, not two vantages. Where the DHV does come in is the payload's geometry (R1641; Tom: "but look at what the dhv, it gives mass the geometry, by accounting for both hemispheres."). The sum spans both hemispheres, which no read holds; the DHV's one sphere holds both and gives the summed mass a centre, a size and a place. It is the vantage of mass as the SHV is the read's (R1642), a vantage on the payload and never the payload.
 
 **Two apples.** Let go of a light apple and a heavy one together and they fall together (Galileo's result, checked
 since by Newton's pendulums and Eötvös's balance). Seen as the partnership, this has a plain reason. The pull at a place

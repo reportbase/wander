@@ -826,3 +826,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   7 (the construction of 6 is reads synthesized; the holding of 5 is writes measured directly, with mass and two
   hemispheres, the DHV giving that mass a geometry), and one under R890 (the DHV no read and no write, but not unrelated to
   writes). The R-entries themselves were written with the rulings.
+  R1640–R1642 applied to the essays (13 Dec 2026, Tom: "apply the rulings to the essays"): essay 40 §4 gains "What the
+  DHV gives" after its flaws (tied to the needs seam, the DHV has the mass the pool engine's read must carry in); essay 41
+  "What its arrangement gives"; essay 38 §4 a sentence on the payload's geometry; essay 06 parallax as the middle level.
