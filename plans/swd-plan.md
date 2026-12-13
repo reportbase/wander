@@ -82,4 +82,28 @@ circle, a hemisphere). A reproduction under R1598: the number is known; what is 
 
 ## Runs
 
-Not run.
+### Run 1 (13 December 2026, Tom: "yes, run SWD")
+
+`runs/swd/swd.py`, output `run1.txt`. Kill **KW killed**, by W4 and W5. W1, W2, W3 not killed.
+
+| | Prediction | Found | Verdict |
+| --- | --- | --- | --- |
+| W1 | chord geometric at (1 + √2)^(−2) a node, under 1e-15 by n = 22 | rate 0.1719 against 0.1716 (0.2%); err·(1 + √2)^(2n) constant to a factor 1.0 over n = 4 … 18; under 1e-15 at n = 20 | not killed |
+| W2 | hemisphere algebraic, above 1e-3 at n = 40 | 1.37e-2 at n = 40; log-log R² 0.9998, slope −0.96 (about 1/n), semilog 0.92 | not killed |
+| W3 | all within 4 ulps at their best | D (n = 30), D½, `math.pi/2`, `2·atan(1)`, `atan2(1, 0)` all the float64 nearest π/2, 0 ulps | not killed |
+| W4 | exact Simpson at m⁻⁴ | m⁻⁶·¹ (7.0e-19 at m = 1024; the denominator 1,644 digits) | **killed** |
+| W5 | D½ = D within 2 ulps for n ≥ 22 | 3 ulps at n = 22 | **killed** |
+
+Why W4 and W5 fell (worked out after the run, not predicted): on the chord f(h) = 1/(h² + (1 − h)²) has f‴ = 0 at both
+ends (f′ = ±2, f‴ = 0, f⁽⁵⁾ = ∓960), so Simpson's h⁴ term, which goes with f‴(1) − f‴(0), vanishes and the h⁶ term leads
+(Euler–Maclaurin): the exact rationals converge faster than predicted. W5's threshold assumed D converged by n = 22; it is
+2 ulps off there, and the corner split is far faster than D: on [½, 1] the poles sit at ρ = 4.61 (about 1/21 a node,
+observed), so D½ reaches rounding by n = 12. Both are recorded as killed; both fell on the side of the chord.
+
+What it shows: integrated directly on the chord, the sweep reaches its total to float64 rounding in twenty rational
+evaluations (twelve split at the corner), with no root and no transcendental call, at exactly the rate its poles at ±i set.
+The round trip, the hemisphere's arc halved by the same rule, is wrong in the second digit at forty nodes and gains about one
+digit for each tenfold of nodes, its integrand blowing up at the ends where the chord's is smooth. In exact rationals the
+chord gives the total's rational approximants with no π, no root and no float, at m⁻⁶. All routes end on the same float64,
+π/2's nearest: the result does not change, only the route (Tom). A completion on every route (R1639); the substitution and
+the quadrature theory are classical, and the faster Simpson and corner rates fell out of the run.
