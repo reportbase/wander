@@ -813,3 +813,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   (ρ = 4.61, rounding by n = 12) that D, still 2 ulps off at n = 22, was 3 ulps from it. W1 (the chord at 0.1719 a node
   against (1 + √2)^(−2) = 0.1716, under 1e-15 at n = 20, no root or transcendental call), W2 (the hemisphere 1.4e-2 off at
   n = 40, about 1/n) and W3 (every route the float64 nearest π/2) not killed.
+  R1640–R1642 applied to *Reads and Writes* (13 Dec 2026, Tom: "apply the rulings to reads and writes"): part 1 gains
+  "Three levels, and what the DHV gives mass", after "Scale: from several reads, or by definition" (the read the baseline,
+  reads synthesized, writes measured directly with mass and two hemispheres; the DHV gives mass a geometry; the SHV the
+  read's vantage, the DHV mass's); §1's "the DHV has nothing to do with reads and writes" now reads "is neither", with a
+  pointer; part 2 §7, "What the dual hemispherical vantage adds", points to it.

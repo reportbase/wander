@@ -220,7 +220,8 @@ the base's unit. A second base checks the first and adds no scale.
    whose thumbs differ can share it).
 
 Each is a capability, not a condition. The DHV has them; an observer comes to them only by a count and a unit carried in (the join, 4, by declaring V = H, a convention and no count), and never by a read. Nothing here is against the write or the number line: they
-hold what no standpoint holds.
+hold what no standpoint holds. Writes measured directly, bypassing the read, have mass and two hemispheres, and the DHV is what gives that mass a
+geometry, the vantage of mass as the SHV is the read's (part 1, "Three levels, and what the DHV gives mass"; R1640–R1642).
 
 **Write once, then read again.** A write is over once made: the stride counted, the number put down, the plan
 drawn. To be used it must be read: someone stands somewhere and looks at it, at marks on a page in their directions and
