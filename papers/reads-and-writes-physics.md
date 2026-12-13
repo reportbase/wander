@@ -2472,6 +2472,30 @@ coincidence of mean and median does not carry over: the hemisphere's mean polar 
 1.557 misses the median √3 by 10%; its mean cosine, ½, meets it. The median's spread on the sphere is algebraic, 4/√3,
 where the line's carried π. [exact and float: SHS]
 
+A collision is the textbook's impulse by the read's arithmetic too (TTC, `plans/ttc-plan.md`; 13 December 2026). The pool
+engine works each ball's push from what reaches it alone: the other's direction and v = r/d, the other's motion carried by
+v/h, the mass ratio taken as (h/v)³, all in the ball's own radii, with no frame for the table. The textbook (DHV) referee
+works one impulse J = (1 + e)·(Δu·n)·m_a m_b/(m_a + m_b) in the table's frame and shares it. Both played the games page's
+tilt table, the engine at its most crowded: up to 48 balls in two sizes, balls fixed in holes, a slope. The comparison
+ran 100 boards at each of five levels, collision by collision and game by game, with predictions written first.
+- *Run 1* compared 1.29 million collisions and killed its bound of 1e-12 relative. The 1,068 misses were of two kinds,
+  neither in the push. In 993 grazing collisions the moment of contact loses digits, by at most 2.1e-13 in speed. In 97
+  the moment of contact fell on the tick's edge, so one engine met the collision exactly and the other as an overlap. That
+  is EOS's seam, found now between the two engines: the SHV keeps its own pair together, but the referee's one sum can
+  round the other way.
+- *Run 2* wrote a bound from the rounding before the run, (1e-12 + 64ε/g²) relative, where g is the closing share along
+  the line of centres, and allowed the classing to part only within 1e-9 of the tick's edge. On fresh boards it held on
+  all 2.04 million collisions, the largest error a third of its bound; the 95 classed apart were all on the edge.
+- *Game by game,* the two played the same boards until rounding grew: identical outcomes on 48 to 99 of each level's 100.
+  They played the same game after, the mean times to clear within 4% (KS p ≥ 0.89), and they cost the same per tick
+  (0.96 to 1.07).
+- *The one need on the read's side.* (h/v)³ is the mass ratio only for balls of one material. A small ball given a big
+  ball's mass parts from the textbook by exactly 2/1.343 until its mass is carried in, an amount the read does not hold
+  and the DHV has by declaration (§13.2).
+
+It is POL run 1 again, on the engine as it now is and on the most varied table it plays, and a reproduction. Nothing in it
+says the SHV is the better engine for a game (R1627). [simulation: TTC]
+
 ## 13. Where the vantages part [exact, data, simulation]
 
 The paper began by asking where the single hemispherical vantage (SHV) and the dual one (DHV) overlap: known results got
