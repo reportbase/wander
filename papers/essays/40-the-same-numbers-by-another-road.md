@@ -3,9 +3,10 @@
 *The fortieth of a series of essays on what can be known from where one stands. Draft, 9 December 2026 (Tom: "Write a
 essay paper that consolidates the best ideas from the physics paper that help our thesis"). It gathers the parts of*
 Reads and Writes in Physics *that bear on the thesis (R1598): its §12.3 and §13, the runs behind them (FWD, ISO, VGT, GRH,
-RCP, SHX, SHS, PIT, PSV, VSK, PLX, RUT), and the rulings R1598–R1606 and R1612. It can be read alone. Nothing here is new
+RCP, SHX, SHS, PIT, PSV, VSK, TTC, PLX, RUT), and the rulings R1598–R1606 and R1612. It can be read alone. Nothing here is new
 mathematics or new physics: every number below was in the literature before its run, and the essay says which. What is
-the series' own is the road.*
+the series' own is the road. Revised 13 December 2026 (Tom: "add TTC to the physics paper's essay"): the collision
+engine against a textbook referee, in §2 and §4.*
 
 A sign at the top of a steep road says **12%**. It does not say 6.8°. The road builder and the driver both work in the
 slope, rise over run, a ratio of two lengths that needs no angle and no circle. A surveyor who wants the angle can get
@@ -109,6 +110,19 @@ step summed from its neighbours' pairs, run with no trigonometric call. The angl
 particle-step. Both pair routes agree with the angle routes to rounding: the flock's one step to 3·10⁻¹⁶, its order
 within the seeds' scatter.
 
+**A collision from inside** (TTC). The pool engine works each ball's push from what reaches that ball alone: the
+other's direction and v = r/d, its motion scaled by v/h, the mass ratio taken as (h/v)³, all in the ball's own radii.
+The textbook works one impulse in the table's frame, with positions and masses as amounts, and shares it between the
+pair. Both were set on a crowded tilt table (up to 48 balls in two sizes, balls fixed in holes, a slope) and compared
+on 3.3 million collisions over two runs. They agree to rounding everywhere except in two places the arithmetic
+predicts. A grazing collision loses digits in proportion to 1/g², where g is how much of the pair's relative speed
+lies along the line of centres. A collision whose moment of contact falls on the tick's edge can be classed exact by
+one engine and an overlap by the other: 97 in 1.29 million in the first run. The first run's bound allowed for
+neither and was killed. The second run's bound, written from the rounding before the run on boards neither engine had
+played, held on all two million collisions, and the 95 classed apart all lay on the edge. Game by game, the two play
+the same boards until rounding grows, and the same game after: the mean times to clear agreed within 4%. The cost per
+tick is the same. It is the textbook impulse got by SHV arithmetic, as POL found on a simpler table.
+
 Read together, these say the thing the thesis needs said: **the SHV gets the DHV's numbers**, in particle physics,
 astronomy, spectroscopy, geodesy and dynamics, on published measurements, with every prediction written first and every
 kill kept. In three of them (FWD and ISO, VGT, GRH) the same law turned up in three roles on four unrelated instruments:
@@ -151,7 +165,9 @@ whole declared; the read has the heat and the identities (s × 1/s = 1) whatever
 a transcendental function for each turn; the read adds slopes. The DHV solves the orbit to get Rutherford's deflection;
 the read takes one cancellation. A cluster's distance by the standard route (average the parallaxes, invert once) meets
 the read's median, which needs no declaration. In each case the same number arrives, and one road needed something the
-other did not.
+other did not. Once it is the read that needs more. The pool engine's (h/v)³ is the mass ratio only for balls of one
+material, so a small ball given a big ball's mass must have that mass carried in, as an amount the read does not hold.
+Without it the push parts from the textbook's by exactly 2/1.343 (TTC). The DHV has the mass by declaration.
 
 **Questions (Q): each answers its own.** The read's middle of the turn is the median, slope 1, fixed by the exchange; the
 DHV's is the mean angle π/4, whose slope is also 1 on the line, though on the sphere the two part by 10%. A flock's order
@@ -238,7 +254,7 @@ meets a literature that does not have it.
 **Sources and demos.** *Reads and Writes in Physics* (`../reads-and-writes-physics.md`): the abstract; §2 (why the stage
 is the Cauchy, R1573); §6.4 (a pull on the stage); §6.6 (RUT); §7.2 (PLX); §8.1 and §8.4 (Born's weight, R1557, R1558,
 R1564); §12.3 (FWD, ISO, VGT, GRH; DRV, DIF, PIT, RCP, SHX, SHS); §13 (the seams, R1606, R1612). The rulings R1598–R1606,
-R1609 and R1612 in SPN (`../serial-parallel-nowhere.md`). The plans and runs named, in `../../plans/` and `../../runs/`.
+R1609 and R1612 in SPN (`../serial-parallel-nowhere.md`). The plans and runs named, in `../../plans/` and `../../runs/` (TTC: `plans/ttc-plan.md`, `runs/ttc/`).
 Arnold, B. C. and Brockett, P. L. (1992), *The American Statistician* 46, 25–26. Rutherford, E. (1911), *Phil. Mag.* 21, 669;
 Geiger, H. and Marsden, E. (1913), *Phil. Mag.* 25, 604. Núñez-Yépez, H. N. et al. (1998), arXiv:physics/9809028.
 Wildberger, N. J. (2005), *Divine Proportions*. Essays 2 and 17 (the Cauchy and its heat), 25 (π counted toward),
