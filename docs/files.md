@@ -818,3 +818,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   reads synthesized, writes measured directly with mass and two hemispheres; the DHV gives mass a geometry; the SHV the
   read's vantage, the DHV mass's); §1's "the DHV has nothing to do with reads and writes" now reads "is neither", with a
   pointer; part 2 §7, "What the dual hemispherical vantage adds", points to it.
+  R1640–R1642 applied to the physics paper (13 Dec 2026, Tom: "apply the rulings to the physics paper"): the Abstract's
+  vantages paragraph, §6.4.2 after the table of the three densities (the DHV gives the payload's sum a geometry, a
+  vantage on it, never it), §7.1 (parallax the second level) and §13.4 (a bullet, "It gives mass a geometry", after
+  R1635's).
