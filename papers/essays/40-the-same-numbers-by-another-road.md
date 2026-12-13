@@ -207,8 +207,10 @@ its default tools: what they cost, what they declare, and where they answer wors
 The structural flaws cost steps and declarations, not correctness. VSK's fitted exponents failed on both roads and are
 not counted against either. The full list, with the seams, is the physics paper's §13.4.
 
-**Where the DHV is the road taken.** No number checked came out better by the DHV's road, but it is still the road
-taken wherever a figure must be held whole: nonlinear gravity (Mercury's perihelion and the double pulsar, worked with
+**Where the DHV is the road taken.** One number checked has come out better by the DHV's road: after a jump in scale, a
+filter that reads the error's size in logarithms recovers faster than a loop reading one bit a look, as fast at one
+decade and nearly four times as fast at ten, though the two tie at rest (BTL). It is also the road taken wherever a
+figure must be held whole: nonlinear gravity (Mercury's perihelion and the double pulsar, worked with
 the whole-sphere Green's function), a share of a declared whole, an average carried over thousands of steps, and mass.
 Those are where a test of the SHV against it would teach the most, rather than where the two already tie.
 

@@ -297,6 +297,24 @@ The pier, then, in one sentence:
 
 That rule for the rate was fitted on tides and has not been tested on anything else.
 
+**Ten decades, one bit a look** (BTL run 1, 13 December 2026; Tom: "run the btl plan"). The side bit of §6 was then run
+as a loop on measured directions: two million ratios of LIGO's two detectors and six hundred thousand galaxy shapes
+from KiDS, each slope multiplied by a scale the run knew and the hold did not, anywhere from 10⁻⁵ to 10⁵. Each look the
+hold asks one question, above or below, and steps up or down by a fixed ratio; what it keeps is a count of steps, moved
+by one multiplication, with no logarithm and no square root. Set against a filter that reads every arrival as a 64-bit
+number, takes its logarithm and averages, with the two tuned to respond equally fast, the hold's error at rest was the
+filter's to 1%: 1.013 of it on LIGO, 0.993 on KiDS. That tie was predicted from the turn's weight alone, under which the
+median and the mean of the logarithm are equally good estimates (8/π² of the best possible, each). A third rule, the
+turn's own score (x² − H²)/(x² + H²), also free of logarithms, was 10% tighter than both, as predicted. Holds that
+averaged the amounts themselves never settled.
+
+After a jump in the scale the filter wins. It reads how far off it is and closes the gap in proportion; the hold can only
+step, so it closes at one step a look. At one decade the two took about the same time (78 looks against 77 on LIGO; 92
+against 68 on KiDS), and at ten decades the filter took 133 looks and the hold 491. The plan had predicted the hold
+faster for small jumps, from its full step alone; near its target the hold's steps start to cancel, and it was never
+faster. That prediction was killed and stays recorded so. One bit a look buys a hold that keeps a scale as well as a
+float does; what it costs is the slew.
+
 ---
 
 ## 10. Every rule's corner marks what it believes
