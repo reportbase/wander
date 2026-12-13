@@ -764,3 +764,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   play after (means within 2.8%, KS p ≥ 0.89), the same cost a tick (0.96–1.07; square roots 2.64 times, not twice), and the
   steel ball's ratios 2/1.343 and 0.686/1.343 to 4e-16, the mass carried in where it does not follow the size. A
   reproduction. Physics §13.2's row "A contact between two balls"; SPN.
+  TTC run 2 plan (13 Dec 2026, Tom: "write the plan for TTC run 2 with a looser bound"): in `plans/ttc-plan.md` below run 1.
+  A bound written from the arithmetic, (1e-12 + 64ε/g²) relative with g the closing share along the line of centres, and the
+  classing allowed apart only within 1e-9 of the tick's edge; fresh boards 100–199. Predictions R1–R6, kill KR. Not run.

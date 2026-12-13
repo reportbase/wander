@@ -166,3 +166,67 @@ own prediction. Game by game, the two play the same boards until rounding grows,
 SHV costs the same a tick (T5). T6 is the one thing the SHV contact needs that the DHV's has by declaration: a mass that does
 not follow from a size must be carried in. A reproduction (R1598), as POL run 1 was on a simpler table; no new result, and
 nothing here says the SHV is preferred for game physics (R1627).
+
+### Run 2: predictions (written 13 December 2026, after run 1, before run 2; Tom: "write the plan for TTC run 2 with a looser bound")
+
+Run 1's T1 and T2 stay killed. Their bound, 1e-12 relative on every collision, allowed for neither of the two things the
+diagnoses found: a grazing collision, where the moment of contact is ill-conditioned, and the tick's edge, where each
+engine's rounding settles the exact-or-overlap question its own way. Run 2 asks whether a bound that allows for exactly
+those two, and nothing else, holds on boards neither engine has played. The bound is written from the arithmetic, not from
+run 1's errors. It is informed by run 1, and so it is tested only on fresh boards.
+
+**Set-up.** As run 1, with the engine and `table.js` unchanged (their sha256 checked against run 1's) and the referee unchanged.
+The boards are 100–199 at each of levels 1–5, none of them played in run 1. Each collision on the cloth is logged in the
+SHV's games and compared with the referee's push on the same state, as in run 1. For each collision the log also records:
+- g = |Δu·n| / |Δu|, the closing speed along the line of centres as a share of the pair's whole relative speed;
+- each engine's moment of contact τ, as a share of the tick.
+
+**The bound, from the arithmetic.** The line of centres at contact comes from a root that loses digits as the collision
+grazes. An error of order ε in the positions and speeds turns the line by about ε/g. The push is the closing speed along that
+line, of order g|Δu|, so its relative error grows as 1/g². The bound is therefore:
+
+  |Δ_SHV − Δ_DHV| ≤ (1e-12 + 64·ε·g⁻²)·|Δ_DHV| + 1e-15,  ε = 2⁻⁵² ≈ 2.22e-16.
+
+The 64 is a round margin (2⁶) for the handful of operations each engine does. It was not fitted to run 1, whose records do
+not keep g for its worst collision. Where g is not small the bound is run 1's 1e-12.
+
+**The edge, from the rule.** A collision is exact when its moment of contact lies within the tick (0 ≤ τ ≤ tick). A
+collision either engine finds within 1e-9 of the tick's edge (|τ/tick − 1| ≤ 1e-9, the window run 1's diagnosis used) is an
+edge case. On an edge case the two engines may class the collision apart, and then the bound does not apply. Edge cases are
+counted and reported, not excused silently.
+
+- **R1 (the push, wherever the classing agrees).** Every collision both engines class alike lies within the bound above. That
+  includes the 22-or-so cases where the SHV's second ball takes its first ball's path (`want`), when they are classed alike.
+- **R2 (classing apart only on the edge).** Every collision the two engines class differently, `want` cases included, is an
+  edge case.
+- **R3 (how often).** Edge cases classed apart number between 20 and 200 per million collisions over the whole run. Run 1 had
+  86 classed apart (75, plus 11 `want` cases) in 1,289,890, which is 67 per million. The window allows for a fresh sample's
+  spread and for the share of exact collisions changing with the boards.
+- **R4 (two sizes, fixed balls).** R1 and R2 hold on the big–small collisions alone (at least 100,000 logged) and on the
+  collisions with a fixed ball (at least 10,000).
+- **R5 (the SHV's own pair).** The SHV never classes its two balls of one collision differently: `want` keeps them together on
+  every collision, edge or not. This is EOS's fix, checked on a new table.
+- **R6 (the games, again, on fresh boards).** T3's and T4's thresholds hold on boards 100–199, unchanged:
+  - first collision within 1e-12 on every board;
+  - identical outcomes on at least 80 of 100 boards at levels 1–2, and at least 40 at levels 4–5;
+  - clear-time means within 5%, KS p > 0.01, and cleared shares within 5 points.
+
+**Kill KR:** any one of the following.
+- R1: any collision classed alike outside the bound.
+- R2: any collision classed apart that is not an edge case.
+- R3: the count outside 20–200 per million.
+- R4: R1 or R2 failing on either subset, or fewer collisions logged than asked.
+- R5: one SHV pair split.
+- R6: any of T3's or T4's thresholds missed.
+
+**What it would and would not show.**
+- **Not killed:** on fresh boards, the only places the two engines' collisions differ are where the arithmetic says they
+  must: in proportion to 1/g² as a collision grazes, and in the classing on the tick's edge. The push is then the same push
+  everywhere else. That is still a reproduction (R1598), and a statement about two codes' rounding, not about the vantages.
+- **Killed in R1:** something besides grazing separates the pushes, to be found before anything is read from it.
+- **Killed in R2:** the classing parts away from the edge, which would mean the two exact-contact rules are not the same
+  rule.
+- **Killed in R3 alone:** the edge is commoner or rarer than run 1 suggested; the cases stand as counted.
+- **Killed in R6:** run 1's game-level agreement does not carry to new boards, and T4 would need rerunning at a larger size.
+
+Not planned: closing the edge in either engine. That would change the engine, and would be a plan of its own if Tom asks.
