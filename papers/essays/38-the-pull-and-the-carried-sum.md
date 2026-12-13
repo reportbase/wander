@@ -3,7 +3,7 @@
 *The thirty-eighth of a series of essays on what can be known from where one stands. Draft, 4 December 2026. It follows
 essay 37 (the mean and the median) into gravity, after Tom's remark "Gravity may be this partnership" (SPN R1444), using
 the read–write cycle of RWC (`plans/rwc-plan.md`), MVM's moving mass (`plans/mvm-plan.md`), GRV and FCL on the pull, and
-R1435's *take* (retired by R1632: a pull is a read of a payload). Nothing here is new physics: Newton's laws, symplectic integration and the speed of gravity are
+R1632 (a pull is a read of a payload). Nothing here is new physics: Newton's laws, symplectic integration and the speed of gravity are
 classical, and the sorting is the series'. The whole essay is Claude's reading, not ruled.*
 
 Newton drew it as a cannon on a mountain. Fire the ball gently and it falls near the foot. Fire it harder and it lands
@@ -257,7 +257,7 @@ answers it.
 
 ## 8. What this does not say
 
-It does not say gravity is a read. Gravity is a play on the read: a pull is a read of a payload whose faces cancel, a sum with an amount (R1435's take, retired by R1632). Section 7's reads all the way down keeps that: every read at a place summed, each read faced, the sum no longer.
+It does not say gravity is a read. Gravity is a play on the read: a pull is a read of a payload whose faces cancel, a sum with an amount (R1632). Section 7's reads all the way down keeps that: every read at a place summed, each read faced, the sum no longer.
 
 The partnership is a way of sorting Newton's laws, the splitting, the conservation laws and the speed of gravity, the
 series' own, and Claude's reading here, not a ruling.
@@ -278,7 +278,7 @@ writes on it.
 
 ---
 
-**Sources and demos.** *Reads and Writes* §7 (RWC, "Gravity as read, write, read, write, at the limit"; R1435's take, retired by R1632; R1345), §1 "Why the read, deeper: the present and the past; the mean and the median" (R1438–R1443); essay 33 (*One stage,
+**Sources and demos.** *Reads and Writes* §7 (RWC, "Gravity as read, write, read, write, at the limit"; R1632; R1345), §1 "Why the read, deeper: the present and the past; the mean and the median" (R1438–R1443); essay 33 (*One stage,
 three plays*), essay 37 (*The mean and the median*). Newton, *A Treatise of the System of the World* (1728), the cannon
 on the mountain; *Principia* (1687), Laws I and II. Ruth, R. D. (1983), "A canonical integration technique", *IEEE
 Transactions on Nuclear Science* 30, 2669–2671 (from memory, to check). Carlip, S. (2000), "Aberration and the speed of gravity", *Physics

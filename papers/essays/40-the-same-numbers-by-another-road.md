@@ -207,6 +207,11 @@ its default tools: what they cost, what they declare, and where they answer wors
 The structural flaws cost steps and declarations, not correctness. VSK's fitted exponents failed on both roads and are
 not counted against either. The full list, with the seams, is the physics paper's §13.4.
 
+**Where the DHV is the road taken.** No number checked came out better by the DHV's road, but it is still the road
+taken wherever a figure must be held whole: nonlinear gravity (Mercury's perihelion and the double pulsar, worked with
+the whole-sphere Green's function), a share of a declared whole, an average carried over thousands of steps, and mass.
+Those are where a test of the SHV against it would teach the most, rather than where the two already tie.
+
 **What the DHV gives.** Its flaws are not the whole of it (R1640–R1642; Tom: "but look at what the dhv, it gives mass the
 geometry, by accounting for both hemispheres."). There are three levels. The read is the baseline: one hemisphere, no
 scale. Reads synthesized, parallax the plainest, give scale in thumbs and still no mass. The read can also be skipped

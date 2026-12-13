@@ -5,7 +5,7 @@ to FCL's twelfth run on 25 November, and to ORB's orbit (§13) the same day; on 
 `plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`, `plans/cos-plan.md`), and one premise for light and gravity (§15, CLM, LGS, LNS, `plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`); on 26 November, a read laid over a pull and a rock let go (§16, CRC, `plans/crc-plan.md`, `runs/crc/`). It writes up these tests and three earlier ones: GRV (`plans/grv-plan.md`, `runs/grv/`), the twelve runs
 of FCL (`plans/fcl-plan.md`, `runs/fcl/`) and ORB runs 2–8 (`plans/orb-plan.md`, `runs/orb/`). On 30 November §19 gained the stage's order, the Cauchy, then the inverse square, then gravity (ISD, `plans/isd-plan.md`, `runs/isd/`, R1343, R1344), and a write read in all directions, its payload a sum (R1345, R1435, R1632). On 7 December §19 gained a third play on the same stage, a measurement (R1560, R1561), and the title took it in (R1566; the file keeps its first name, so links hold); the same day, the stage was found one law on a line and a pair on a plane (PFL, `plans/pfl-plan.md`, `runs/pfl/`, R1564), and why it is the Cauchy, by two routes that name no paint (R1573). Every run but one had its predictions committed before it ran (the exception,
 on measured data, is said in §11), and the kills are gathered in §17. Every number below is from those runs. It began as
-exploration and ends on one ruling (§18): a place with no facing is not a look (since R1318 a faceless read, R1418; since R1435 a take; since R1632 a read of a payload whose faces cancel, the word take retired). The pull is never
+exploration and ends on one ruling (§18): a place with no facing is not a look (a read of a payload whose faces cancel, R1632). The pull is never
 called a look, and nothing here is new physics. The mathematics is classical throughout and is named where it is used; the sorting is the series' own,
 and is marked as a reading.*
 
@@ -626,12 +626,11 @@ is general relativity's and was not tested.
 
 It does not say that the pull is a look. The series keeps that word for a standpoint facing one way, taking the first
 thing on each line, with no amount. A pull has none of those three. What the runs show is narrower: the weight over
-directions is shared. (Since 29 November a pull is counted a read, but never a look: a read whose face is its place
-rather than a direction, R1318, R1319; §19. Since R1435 it was named a take, not a read; since R1632 a read again, of a payload whose faces cancel, the word take retired: the read is the stage to various plays.)
+directions is shared. (A pull is a read, but never a look: a read of a payload whose faces cancel, R1318, R1319, R1632; §19. The read is the stage to various plays.)
 
 It does not say that anything in the world takes a pull with a facing. The faced pull is a definition, made to test one sentence.
 
-The question it started from, whether a place with no facing is a second way to read, was first settled by a ruling made after the runs (24 November): it is not a read; narrowed since (R1318, R1418) to not a look, a faceless read; since R1435 named a take; and since R1632 (Tom: "why call it take, its just a read of a payload", then "yes.   read is the stage to various plays,") a read of a payload, the word retired: not a second way to read, the one read with another play. A look is one facing, continuous, unmoved by scaling, and carries no amount. A pull's payload has no facing, is a sum, moves with scaling, and carries an amount. What the two share is the stage. The sixth run
+The question it started from, whether a place with no facing is a second way to read, was settled by rulings made after the runs (R1318, R1418, R1632; Tom: "why call it take, its just a read of a payload", then "yes.   read is the stage to various plays,"): a read of a payload, not a second way to read, the one read with another play. A look is one facing, continuous, unmoved by scaling, and carries no amount. A pull's payload has no facing, is a sum, moves with scaling, and carries an amount. What the two share is the stage. The sixth run
 gives the exact sense in which no facing is all facings at once: each facing taken with its direction attached, and
 each joined to its opposite by subtracting.
 
@@ -711,7 +710,7 @@ squared, half within the corner. An even spread of complex qubit states has the 
 face does; no read meets these spreads (R1558).
 
 On the stage the sweep is one unit, whole and not divided (R1643); a measurement's play names its two ends, the analyser's pass and block, and the outcome records one of them. There, and only where a play names the ends, the sweep is met as a bit. The next read is a whole sweep again; the bit is the play's, not the stage's.
- And the bit implies its sweep again (R1645): the outcome's two named states imply every superposition between them, the state moves continuously over that sweep, and the next measurement leaves a bit; measurement and evolution are the cycle's write and read.
+ And the bit implies its sweep again (R1645): the outcome's two named states imply every superposition between them (the space, not its weight: the half-angle Cauchy on it is the even turn's, a premise), the state moves continuously over that sweep, and the next measurement leaves a bit; measurement and evolution are the cycle's write and read.
 
 Why the stage is the Cauchy can be proved, and the proof says what the stage can hold (R1573; Tom, 7 December: "i think
 thats what we should try to prove, that cauchy is a stage, and it can host different physics."). There are two routes,

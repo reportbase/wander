@@ -334,7 +334,7 @@ are exact, and checked.
 
 **A point is the geometric index.** (Tom, R1596: "Yes, points seem the geometric version of an index.") The series began from arrays because it began from points:
 an array is points with an index on each, and a point is an index drawn. That habit made the sweep a walk from home to
-the horizon, one index after the next, and a pick one point on it; both have since been withdrawn (R1584, R1590). The
+the horizon, one index after the next, and a pick one point on it; neither is so (R1584, R1590). The
 array stays, in another place. The heat map is the stage, given whole; the array is laid on it, its index an address,
 a slot in the layout, placed where the heat is; the payload is what fills the slots. What goes is taking the index,
 or the point, for the read. The map is the read; the slots are where a count meets it.
