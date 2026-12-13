@@ -556,3 +556,22 @@ rationals (Python `fractions`), Gauss–Legendre nodes by Newton at 50 digits.
   - W5, the corner split D½ = 2∫_½¹: 3.0 ulps from D at n = 22 (predicted ≤ 2). Killed. Cause, found after: D was itself
     still 2 ulps off at n = 22, while on [½, 1] the poles map to x = −1 ± 2i, ρ = 4.61, ρ⁻² = 0.047 a node, and D½ had
     reached rounding by n = 12.
+
+## 10. From the central hypothesis: a read's K in bits (BIT)
+
+`plans/bit-plan.md`, `runs/bit/bit.py`, `runs/bit/run1.txt`; SPN "BIT run 1", R1644. Predictions first. The entropy of
+measured directions in K = 2 … 64 slots laid three ways (the Cauchy's, tan(jπ/2K); the chord's, j/(K − j); the doublings,
+2^(j − K/2)), against log₂ K. Data as FWD run 2 (LIGO, segment 1258000000, |L/H|, 2,080,768) and ISO run 2 (KiDS-450 G9,
+|e₂/e₁|, 597,661), both hashes matched.
+
+- Run 1 (13 Dec 2026, Tom: "yes"): kill KB killed, by B5 on KiDS only; B1–B4 not killed.
+  - B1, the corner one bit: at K = 2 every deficit under 10⁻⁵ bits on both. Not killed.
+  - B2, the Cauchy's slots within 0.005 bits of log₂ K: at most 3·10⁻⁵ (LIGO, near Miller's floor 2.2·10⁻⁵) and
+    2.6·10⁻⁴ (KiDS, at K = 64). Not killed.
+  - B3, the chord's exact cost within 0.005: within 0.001 on both (0.0300 and 0.0312 at K = 64; exact 0.0310). Not killed.
+  - B4, the doublings' exact cost within 0.01: within 0.004 on both (2.80 at K = 64). Not killed.
+  - B5, the slots laid with no π: the lay held (a square root a half-angle step, no transcendental call, within 12 ulps of
+    numpy's tan), and LIGO's entropies matched exactly; on KiDS they differed by up to 2.8·10⁻⁵ bits against 10⁻¹². Killed.
+    Cause, found after: 553 KiDS slopes are exactly 1 (float32 shapes with |e₁| = |e₂|); the laid corner is exactly 1.0,
+    numpy's tan(π/4) 0.9999999999999999, so those 553, and only they, counted on opposite sides.
+
