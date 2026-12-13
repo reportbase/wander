@@ -784,3 +784,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   levelling. No reference shot reaches the new line (the fifteen played the same, bit for bit) and `scaleTest(4,
   refShots())` stays bit for bit. Measured on `runs/ttc/table.js`; earlier runs' records (TTC, POL, EOS) are as they were run.
   Copied to games verbatim.
+  The cloth on a slope (13 Dec 2026, Tom: "fix the cloth so a ball rolls on a slope"): `cloth` reads the slip again after the
+  slope's pull. Read before it, the grip left the pull's share as slip every tick, so a ball once sliding never rolled and the
+  drag never acted (games' pool golf, Dec 12, had found it: 6,600 sliding ticks to 1 rolling on a putt). A stunned ball on a
+  slope of 0.002 ran 405 downhill and 267 up before, 2.43 and 1.68 after (1.98 level; MU against 5/7·G·σ gives 2.43 and 1.67).
+  With no slope nothing is read again: the fifteen reference shots the same, `scaleTest(4, refShots())` bit for bit. On the
+  tilt table the steady hand's mean clear on 20 boards a level is 6.3, 7.7, 8.5, 8.5, 9.4 s (6.9, 8.8, 10.0, 9.4, 11.1 before),
+  and the held heap and its levelling are as quiet as after the cushion's fix. Copied to games verbatim.
