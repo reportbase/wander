@@ -57,6 +57,11 @@ held as h = 1/(1 + s) and v = s/(1 + s), with no square root and no V, it is **1
 corner, rational throughout. On the arc, written by its half-slope t, it is **2/(1 + t²)**. On the angle, the DHV's chart,
 it is **1**: flat.
 
+The forms do not share one pair of numbers. h and v name the parts in the chart chosen: one direction, of slope s, has
+h = 1/(1 + s) on the chord and h = 1/√(1 + s²) on the arc. What is the same in every chart is the relation space, its
+weight and its total; a formula in h and v holds in the chart it was written in, and the chain rule carries it to another
+(the v40 review).
+
 These are not four weights. Calculus shows they are one:
 - **The derivative is the heat.** Each density above is a rate, the weight per unit of its coordinate. In every chart but
   the angle's it is a ratio of whole-number polynomials, with no π in it.

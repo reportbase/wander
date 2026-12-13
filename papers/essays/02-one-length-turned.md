@@ -65,6 +65,11 @@ round its sides at an even pace and comes back. The turn's own ruler is the roun
 The single overall factor left free is the arm's own length, H, the thumb. The turn fixes everything about the geometry
 except how big it is drawn, and that it leaves to the observer.
 
+That length is a reference, not a measurement. H is a writer's name for the gap between the point taken and the point
+picked, as a length. It becomes a unit only when it is carried as a link, a relation measured beforehand, or declared for
+the whole as V = H, and a size in amounts only through a bridge (a speed, a baseline, a kind). None of these is the thing's
+true size, V\* (R1631, R1633; the v40 review).
+
 This matters for what follows. The circle is not assumed and then turned. The turn is assumed, a plain repeated motion that
 comes back, and the circle is what it traces, drawn whole from the dual hemispherical vantage (DHV); a read holds the pointing, not the curve. The only
 thing still taken on trust is that the motion is linear: each step mixes forward and upward reach the same way, however far
