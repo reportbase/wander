@@ -771,3 +771,5 @@ tested on measured data or exact mathematics; pages and engine work only where t
   collisions, none classed alike outside (1e-12 + 64ε/g²) (the largest a third of it, at g 0.89), 95 classed apart and every
   one within 1e-9 of the tick's edge (46.7 per million), no SHV pair split, T3/T4's thresholds again (identical outcomes 99,
   97, 88, 76, 54). Run 1's diagnosis held as a prediction; SPN.
+  Essay 40 carries TTC (13 Dec 2026, Tom: "add TTC to the physics paper's essay"): §2's "A collision from inside", and in
+  §4 the one need on the read's side, the mass carried in; its card in `essays.html` too.
