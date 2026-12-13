@@ -740,6 +740,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   and ρ, r = (u/v − ρ)/√(1 − ρ²), against the turn's quartiles of |r| (0.41421, 2.41421, median 1). A pair isotropic by
   correction, as ISO asked; it needs only the errors' ratio and correlation, not their size. Predictions Q1–Q5 (the turn,
   not another fair weight, ρ matters, every G bin, every ecliptic band), kill KQ. Not run.
+  QCL plan (13 Dec 2026, Tom: "yes, write the classification plan"): `plans/qcl-plan.md`. The open item of physics
+  §13.3's "What quantum mechanics calls weird": Wikipedia's "List of paradoxes", quantum mechanics section (revision
+  1389515444, sixteen entries, fixed before any was read), each classed (a) a demand the read cannot meet, (b) a feature
+  of the stage, (c) a number no framing touches, by a rule fixed first; guesses from the names written first; a blind
+  second classifier. Predictions C1–C4, kill KC. A test of a reading by classification, not a measurement. Not run.
   RUT (9 Dec 2026, Tom: "Yes, proceed", to a messy DHV proof made short by the SHV): `plans/rut-plan.md`, `runs/rut/`
   (`exact.py` → `exact.txt`, symbolic and trajectories in pairs; `gm1913.csv`, Geiger and Marsden's Table II transcribed
   from the page image, two series; `rut.py` → `rut.txt`). Rutherford's law in half-slopes: s·b = d/2 by one chord
