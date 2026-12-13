@@ -880,3 +880,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   doublings (2^(j − K/2)), against log₂ K. Predictions B1–B5 (the corner one bit; the Cauchy's slots within 0.005 bits of
   log₂ K; the chord's cost the exact 0.024–0.031 bits, tending to 0.0310378; the doublings' 0.02–2.81; the Cauchy's
   edges laid from the corner by half-angle steps with no π), kill KB. Not run.
+  BIT run 1 (13 Dec 2026, Tom: "yes"): `runs/bit/bit.py`, `run1.txt`. KB killed by B5 on KiDS only; B1–B4 hold. The
+  Cauchy's slots reached log₂ K within 3·10⁻⁵ bits (LIGO) and 2.6·10⁻⁴ (KiDS) at K = 2 … 64; the chord's cost its exact
+  0.024–0.031 bits within 0.001; the doublings' their exact 0.02–2.81 within 0.004; the corner one bit at K = 2. B5's lay
+  held (a square root a half-angle step, no transcendental call, within 12 ulps of numpy) but 553 KiDS slopes are exactly
+  1 (float32 shapes with |e₁| = |e₂|), and the laid corner, exactly 1.0, and numpy's tan(π/4), one ulp low, put them on
+  opposite sides: entropies off by up to 2.8·10⁻⁵ bits against 10⁻¹² predicted. The π-free edge was the exact one.

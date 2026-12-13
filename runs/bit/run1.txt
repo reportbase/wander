@@ -1,0 +1,44 @@
+BIT run 1: the entropy of measured directions in K slots laid three ways, against log2 K
+
+exact deficits under the turn (log2 K minus the entropy of the K shares):
+  K =  2: Cauchy 0.0000, chord 0.0000, doubling 0.0000
+  K =  4: Cauchy 0.0000, chord 0.0237, doubling 0.0237
+  K =  8: Cauchy 0.0000, chord 0.0292, doubling 0.1228
+  K = 16: Cauchy 0.0000, chord 0.0306, doubling 0.8254
+  K = 32: Cauchy 0.0000, chord 0.0309, doubling 1.8056
+  K = 64: Cauchy 0.0000, chord 0.0310, doubling 2.8055
+
+B5 lay K =  2: 0 half-angle steps, 0 square roots, 0 transcendental calls; worst 1 ulps from numpy's tan(j pi/2K)
+B5 lay K =  4: 1 half-angle steps, 1 square roots, 0 transcendental calls; worst 1 ulps from numpy's tan(j pi/2K)
+B5 lay K =  8: 2 half-angle steps, 2 square roots, 0 transcendental calls; worst 2 ulps from numpy's tan(j pi/2K)
+B5 lay K = 16: 3 half-angle steps, 3 square roots, 0 transcendental calls; worst 11 ulps from numpy's tan(j pi/2K)
+B5 lay K = 32: 4 half-angle steps, 4 square roots, 0 transcendental calls; worst 12 ulps from numpy's tan(j pi/2K)
+B5 lay K = 64: 5 half-angle steps, 5 square roots, 0 transcendental calls; worst 12 ulps from numpy's tan(j pi/2K)
+
+LIGO 1258000000: H1 sha256 1de4aa92ace306652da8c9d2143f37fd0a8142df9a37e5722705858b09ebbe45
+LIGO 1258000000: L1 sha256 80c78cc647010480fea23b078f68b8b9cad945f477f783dfa481200c6fe435dc
+LIGO: 2080768 slopes |L/H| (whitened as FWD, IQR-scaled)
+LIGO: N = 2080768; Miller's floor at K = 64: 2.18e-05 bits
+  K =  2: deficits Cauchy 0.00000, chord 0.00000 (exact 0.00000, off +0.00000), doubling 0.00000 (exact 0.00000, off +0.00000); Cauchy slot shares x K 0.9989-1.0011; laid edges' entropy off 0.0e+00
+  K =  4: deficits Cauchy 0.00001, chord 0.02282 (exact 0.02368, off -0.00086), doubling 0.02446 (exact 0.02368, off +0.00079); Cauchy slot shares x K 0.9966-1.0051; laid edges' entropy off 0.0e+00
+  K =  8: deficits Cauchy 0.00001, chord 0.02822 (exact 0.02917, off -0.00095), doubling 0.12084 (exact 0.12285, off -0.00201); Cauchy slot shares x K 0.9945-1.0070; laid edges' entropy off 0.0e+00
+  K = 16: deficits Cauchy 0.00001, chord 0.02961 (exact 0.03057, off -0.00096), doubling 0.82189 (exact 0.82537, off -0.00349); Cauchy slot shares x K 0.9924-1.0077; laid edges' entropy off 0.0e+00
+  K = 32: deficits Cauchy 0.00002, chord 0.02993 (exact 0.03092, off -0.00099), doubling 1.80182 (exact 1.80556, off -0.00374); Cauchy slot shares x K 0.9912-1.0105; laid edges' entropy off 0.0e+00
+  K = 64: deficits Cauchy 0.00003, chord 0.03003 (exact 0.03101, off -0.00098), doubling 2.80174 (exact 2.80548, off -0.00374); Cauchy slot shares x K 0.9827-1.0170; laid edges' entropy off 0.0e+00
+
+KiDS G9: rows 0-599999 sha256 91d89ea8ed066e7e82c436ce087f96c3369adda29ede7aa97226111687290020
+KiDS: kept 598791 (weight > 0, fitclass = 0), 1130 dropped for an exact 0; 597661 slopes |e2/e1|
+KiDS: N = 597661; Miller's floor at K = 64: 7.60e-05 bits
+  K =  2: deficits Cauchy 0.00001, chord 0.00000 (exact 0.00000, off +0.00000), doubling 0.00000 (exact 0.00000, off +0.00000); Cauchy slot shares x K 0.9971-1.0029; laid edges' entropy off 5.2e-06
+  K =  4: deficits Cauchy 0.00001, chord 0.02374 (exact 0.02368, off +0.00006), doubling 0.02334 (exact 0.02368, off -0.00034); Cauchy slot shares x K 0.9950-1.0030; laid edges' entropy off 8.0e-08
+  K =  8: deficits Cauchy 0.00002, chord 0.02927 (exact 0.02917, off +0.00010), doubling 0.12354 (exact 0.12285, off +0.00069); Cauchy slot shares x K 0.9918-1.0075; laid edges' entropy off 5.0e-06
+  K = 16: deficits Cauchy 0.00006, chord 0.03067 (exact 0.03057, off +0.00011), doubling 0.82164 (exact 0.82537, off -0.00373); Cauchy slot shares x K 0.9872-1.0209; laid edges' entropy off 2.4e-06
+  K = 32: deficits Cauchy 0.00011, chord 0.03106 (exact 0.03092, off +0.00014), doubling 1.80162 (exact 1.80556, off -0.00394); Cauchy slot shares x K 0.9851-1.0430; laid edges' entropy off 1.9e-06
+  K = 64: deficits Cauchy 0.00026, chord 0.03123 (exact 0.03101, off +0.00022), doubling 2.80162 (exact 2.80548, off -0.00386); Cauchy slot shares x K 0.9723-1.0913; laid edges' entropy off 2.8e-05
+
+B1: not killed
+B2: not killed
+B3: not killed
+B4: not killed
+B5: KILLED
+KB: KILLED
