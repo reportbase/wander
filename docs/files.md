@@ -842,3 +842,19 @@ tested on measured data or exact mathematics; pages and engine work only where t
   was already in the R-list.
   SWD in CLAUDE.md (13 Dec 2026, Tom: "add the SWD comparison to CLAUDE.md"): a line at the top of "The sweep, the read
   and Ω": two routes, one number.
+  SWD, the comparison in one place (13 Dec 2026, Tom: "add the SWD comparison to docs/files.md"; Tom, of the idea:
+  "it works, but it might be better to integrate the sweep directly, without the round trip into a full hemisphere", and
+  "right, the result does not change just the route to it"). One total, one rule (Gauss–Legendre at n points; Simpson in
+  exact fractions at m panels), two routes:
+  - the chord, ∫₀¹ dh/(h² + (1 − h)²): each point a rational evaluation, no root and no transcendental call; the error
+    falls by (1 + √2)⁻² ≈ 0.172 a point (0.1719 measured; the poles at h = (1 ± i)/2), float64 rounding at n = 20;
+  - the chord split at the corner, 2∫_½¹: the poles at ρ = 4.61, about 1/21 a point, rounding at n = 12;
+  - the round trip, ∫₋₁¹ dx/√(1 − x²) halved: the integrand singular at both ends of the hemisphere, 1.37·10⁻² off at
+    n = 40 (about 0.9%), falling as about 1/n (log-log R² 0.9998, slope −0.96);
+  - exact Simpson on the chord: rational approximants with no π, root or float, error as m⁻⁶ (7.0·10⁻¹⁹ at m = 1024, a
+    1,644-digit denominator), faster than m⁻⁴ because f‴ = 0 at both ends of the chord;
+  - the library (π/2 as a constant, 2·atan(1), atan2(1, 0)): the same float64, 1.5707963267948966, as the chord's.
+  Every route ends on π/2's nearest float64, a completion on every route (R1639); only the cost differs. Where it is told:
+  `plans/swd-plan.md` (Runs), `runs/swd/`, SPN ("SWD run 1"; the note under "Where the two numbers come from"),
+  *Reads and Writes* part 1 §3 and the run record §9, the physics paper §13.2–13.3 (kind N), essays 21, 40 and 41, and
+  CLAUDE.md ("The sweep, the read and Ω").
