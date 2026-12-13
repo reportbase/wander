@@ -139,7 +139,10 @@ boards 0–99 at levels 1–5, 60 s at most. A trial on boards 0–2 ran first t
   fix meant); what differs is which side of the edge the referee's one sum and the SHV's sums in its own radii round to.
   39 the SHV met exactly and the referee as an overlap, 36 the other way, and of the `want` cases 11 classed apart. On those
   the two pushes are the exact one and the overlap's, and a ball's move differs by up to 1.27e-2 (a big ball's radius is
-  0.45). The rest, classed alike: DIAG2.
+  0.45). The rest, classed alike (`runs/ttc/diag2.mjs`, `diag2.txt`, the
+  SHV's games again, the same 1,068 and 75 found): 993 of 1,289,793 outside the bound, all grazing (the closing speed along
+  the line of centres at most 1.65e-2 of the pair's whole relative speed, median 7.2e-3), where the moment of contact is a
+  small difference of large terms; the largest error 3.3e-10 relative and 2.1e-13 in absolute speed (speeds of order 1).
 - **T2, killed** on its subsets: big–small 501,718 compared (more than the 1,000 asked), 712 outside; with a fixed ball
   47,086, 507 outside. Two sizes and fixed balls add no cause of their own: the misses are T1's two kinds.
 - **T3, not killed.** Every board's two runs within 1e-12 through its first contact (largest 1.78e-15); identical outcomes
