@@ -950,3 +950,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   question beside FRS, in *Reads and Writes*' "Where a pull's lack of face comes from" and the physics paper's §6.4.2
   ([open]): the face-sum is, as tested, a decomposition, FRS excludes spin-½'s face, no other carrier is named or
   tested, and whether anything physical supplies the faces is for a plan of its own.
+  The v42 review in the physics paper (13 Dec 2026; Tom: "apply to physics paper"): §1.4 defines [open] beside the other
+  standings; §8.1's smallest faced thing (SML) points to §6.4.2's "What the faces are"; and two notes of superseded
+  wording left the body (GEQ's "first wording" of light's factor of 2, and §8's "earlier draft" that took the total for
+  the weight, reworded with its point kept), both listed in SPN's "The v42 review".
