@@ -802,3 +802,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   (Box2D's own rational and polynomial approximations), lengths are ratios of one declared unit and time is not, and mass
   is density × area. A blind reading of the 16 sites agreed on all 16. The reading "engines use the SHV's directions" holds
   for contacts and bodies, not joints, which hold the writer's angles and compare them every step.
+  SWD plan (13 Dec 2026, Tom: "it might be better to integrate the sweep directly, without the round trip into a full
+  hemisphere", then "write the plan for integrating the sweep directly"): `plans/swd-plan.md`. The sweep's total by
+  Gauss–Legendre on the chord, ∫₀¹ dh/(h² + v²) (the Cauchy on slopes −1 to 1), against the round trip, the hemisphere's arc
+  ∫₋₁¹ dx/√(1 − x²) halved, by the same rule; the library's routes; exact rationals by Simpson. Predictions W1–W5 (the chord
+  geometric at (1 + √2)^(−2n), the hemisphere algebraic, agreement to rounding, Simpson's m⁻⁴, the corner split exact), kill
+  KW. Not run.
