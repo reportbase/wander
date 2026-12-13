@@ -942,3 +942,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   and CLAUDE.md (a line keeping the thumb's standings and V's apart; in "Where things go", beside R1235's line, that
   withdrawn wording and review tags go to SPN in the papers and essays alike). The v40 and v41 accounts were first
   written here as top-level entries and folded into these two continuation paragraphs the same day.
+
+  The v42 review (13 Dec 2026; a review of the v41 → v42 changes pasted by Tom, then "yes"; no new ruling; SPN's R-list
+  "The v42 review"): the last four retired-word echoes left *Reads and Writes* (two "R1435's take", *One cycle, one
+  stage, many plays*'s "What R1484 set apart as a take", reworded with its point kept, and "The trace is the sweep.");
+  the claims table's row points to both "Where the SHV is preferred" and "Where the DHV is the route used"; and an open
+  question beside FRS, in *Reads and Writes*' "Where a pull's lack of face comes from" and the physics paper's §6.4.2
+  ([open]): the face-sum is, as tested, a decomposition, FRS excludes spin-½'s face, no other carrier is named or
+  tested, and whether anything physical supplies the faces is for a plan of its own.

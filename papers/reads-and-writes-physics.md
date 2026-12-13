@@ -1368,6 +1368,8 @@ through the spin face of known particles. A residue left per smallest thing with
 bounded by MICROSCOPE (Touboul et al. 2022) to ε < 0.14 and by the Eöt-Wash balance (Schlamminger et al. 2008) to
 ε < 0.94 (2σ); I predicted below 0.1 from each and that was killed. Exact cancellation stands. [measured: FRS]
 
+*What the faces are* [open]. What the faces are is open. As tested, the face-sum is a decomposition: a set of faces that cancels (W constant) gives the whole-sphere Green's function identically, so SHF and TNS show the sum consistent with gravity, not that gravity is made of faced reads. FRS excludes spin-½'s face as the carrier; no other physical carrier has been named or tested. Whether anything physical supplies the faces, or the face-sum is only a way to compute, is a question for a plan of its own, and until then this stays a way to think about gravity (R1184).
+
 #### 6.4.3 One curve, the joins with no π, and the fine read
 
 *One curve: width, total, height* (R1300). Gravity's Cauchy on a plane above a mass has three readings. The width is
