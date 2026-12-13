@@ -644,7 +644,7 @@ more writes."). A plumb line read the pull at its place and hung, and the hangin
 and no one can tell from it which way the reading faced. Writes are what later reads stand on and take in, and those
 reads write again. Read, write, read: the faced and the faceless in turn. And never a write first (R1317; Tom: "You can't write, without
 first having read."): every write was a read once. Whether the cycle has a first read is open. Tom's next step, "gravity is just this read write read write at the limit",
-was checked exactly (RWC): each body reads its pull, moves a step, reads again (R1632; R1435's take). Every finite cycle keeps momentum and
+was checked exactly (RWC): each body reads its pull, moves a step, reads again (R1632). Every finite cycle keeps momentum and
 angular momentum exactly; only its energy and its orbit's closing are short, by the step squared, and the closed ellipse
 is the limit (R1318). The cycle is also a way of synthesis, building a shape (the orbit) from reads kept as writes, and
 closing it only in the limit (R1348). Read-then-write and write-then-read are one cycle seen a read apart, so from inside it no first
