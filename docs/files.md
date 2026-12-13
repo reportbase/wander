@@ -795,3 +795,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   angles"): `plans/bxd-plan.md`. A census of Box2D v3.1.0's `src/` and `include/box2d/`: transcendental calls (inner or edge,
   by a rule fixed first, with a blind second reading), angles and pairs held, length and time tolerances as ratios of a
   declared unit or amounts, and where mass comes from. Predictions B1–B7, kill KB. Not run.
+  BXD run 1 (13 Dec 2026, Tom: "yes, run BXD"): `runs/bxd/` (`count.py`, `run1-raw.txt` its listing, `run1.txt` the
+  tallies). Box2D v3.1.0 at d5935a7a, by a shallow clone of the tag (the archive was refused), not committed. KB killed, by B3
+  (the trig-type sites 7 of 16 at the edge; all 9 inner ones in joints) and B4 (pairs 46 to angles 34). B1, B2, B5–B7 not
+  killed: the body's rotation is a pair stepped with no trig, the contacts hold no angle, no sin or cos is called anywhere
+  (Box2D's own rational and polynomial approximations), lengths are ratios of one declared unit and time is not, and mass
+  is density × area. A blind reading of the 16 sites agreed on all 16. The reading "engines use the SHV's directions" holds
+  for contacts and bodies, not joints, which hold the writer's angles and compare them every step.

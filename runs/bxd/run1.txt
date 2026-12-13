@@ -1,0 +1,43 @@
+BXD run 1, 13 Dec 2026 (plans/bxd-plan.md)
+Source: Box2D v3.1.0 (github.com/erincatto/box2d, MIT licence, Copyright (c) 2022 Erin Catto), tag v3.1.0 = commit
+d5935a7a1853eb0f4aca92b369f37929d02c7e11, fetched by a shallow git clone of the tag (the archive download was refused by
+this session's proxy); sha256 of `git archive --format=tar HEAD src include` = c788dad62db7f110d629203c2cb575694fed2a21dd005940301124bf30029e9f.
+Not committed. Script: count.py (its listing: run1-raw.txt). The by-definition tallies below were made by hand from that
+listing and the files it names, by the plan's classes; where the script's pattern and the definition differ both are given.
+
+T (transcendental calls). In the library, no sin, cos, tan, asin, acos, atan or atan2 is called. The library's own
+  b2Atan2 (a minimax polynomial) and b2ComputeCosSin (Bhaskara I's rational approximation, "for determinism") are each
+  defined once and called inside three inline helpers: b2MakeRot (angle to pair), b2Rot_GetAngle and b2RelativeAngle
+  (pair to angle). Those helpers are called from 16 places, classed by the plan's rule:
+    inner 9, all in joints: motor_joint.c 140 (prepare), 211 (solve); prismatic_joint.c 311 (prepare), 556 (solve);
+      revolute_joint.c 232 (prepare), 306 (spring), 335 (limit); weld_joint.c 147 (prepare), 232 (solve)
+    edge 7: body.c 832 (b2Body_SetTargetTransform); revolute_joint.c 67 (b2RevoluteJoint_GetAngle); 492, 494, 512,
+      515, 521 (b2DrawRevoluteJoint, the debug draw)
+  Blind second reading (a fresh agent, the rule and the 16 sites only): the same class on 16 of 16. (Its own summary line
+  said 10 and 6; its list gives 9 and 7.)
+T0: sqrt in pair normalisation and lengths; listed in run1-raw.txt, not part of a prediction.
+
+A (angles held), by definition: fields 15 (joint.h 9; types.h's joint definitions 5; the motor joint's angular offset 1),
+  parameters 9, returns 10: 34. Rates (radians a second) are not counted as angles. Script's pattern: 22 (+4 returns).
+P (pairs held), by definition: fields 14 (b2Rot 6, b2Transform's rotation 8), parameters 24, returns 8: 46. Script: 47.
+  P/A = 1.35 by definition (2.1 by the script's pattern).
+
+L (length constants, defined, not their local copies): B2_HUGE, B2_LINEAR_SLOP, B2_SPECULATIVE_DISTANCE (4 slops),
+  B2_AABB_MARGIN: 4, all multiples of b2_lengthUnitsPerMeter. L-ratio 4 of 4.
+S (time and speed constants): B2_TIME_TO_SLEEP = 0.5 (seconds): 1, an amount. (B2_MAX_ROTATION = 0.25·π a step is an
+  angle, A.) Outside the classes' "#define or const", for the record: the world's defaults give speeds as multiples of
+  b2_lengthUnitsPerMeter (a second), and contactHertz 30, jointHertz 60 in seconds: length has a declared unit, time none.
+M: circle mass = density·π·r², capsule = circle + box, polygon = density·area (geometry.c 225, 247, 383): M-size for every
+  shape with area; segments and chains have none. M-given only through b2Body_SetMassData, on a body.
+
+B1 not killed: the rotation is a pair (b2Rot), stepped by b2IntegrateRotation (q + h·ω·q⊥, normalised; one sqrt) and
+   composed by b2MulRot (solver.c 190, 581); no T call.
+B2 not killed: contact_solver.c, manifold.c, contact.c and distance.c have no T call and no angle field or parameter;
+   the time-of-impact sweep interpolates the pair itself (distance.c, nlerp), and manifold.c's one angular tolerance is
+   on a sine (sinTol = 0.01).
+B3 killed: edge 7 of 16 (44%), below 80%. Its second clause holds: every inner site is in a joint.
+B4 killed: P/A = 1.35 (2.1 by the script's pattern), below 3.
+B5 not killed: 4 of 4.
+B6 not killed: 1 of 1 an amount.
+B7 not killed.
+KB killed, by B3 and B4.

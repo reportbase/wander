@@ -1,0 +1,313 @@
+== T: 7
+    src/math_functions.c  b2Atan2  61  b2Atan2
+    src/math_functions.c  b2ComputeCosSin  107  b2ComputeCosSin
+    include/box2d/math_functions.h  b2ClampFloat  138  b2Atan2
+    include/box2d/math_functions.h  b2ClampFloat  142  b2ComputeCosSin
+    include/box2d/math_functions.h  b2MakeRot  357  b2ComputeCosSin
+    include/box2d/math_functions.h  b2Rot_GetAngle  412  b2Atan2
+    include/box2d/math_functions.h  b2RelativeAngle  462  b2Atan2
+== T0: 21
+    src/geometry.c  b2RayCastCircle  543  sqrtf
+    src/manifold.c  b2CollideCapsules  333  sqrtf
+    src/manifold.c  b2CollideCapsules  512  sqrtf
+    src/manifold.c  b2CollidePolygons  849  sqrtf
+    src/manifold.c  b2CollidePolygons  959  sqrtf
+    src/manifold.c  b2CollidePolygons  982  sqrtf
+    src/manifold.c  b2CollidePolygons  1005  sqrtf
+    src/manifold.c  b2CollidePolygons  1028  sqrtf
+    src/math_functions.c  b2ComputeCosSin  144  sqrtf
+    src/shape.c  b2ComputeShapeExtent  734  sqrtf
+    src/shape.c  b2ComputeShapeExtent  763  sqrtf
+    src/shape.c  b2ComputeShapeExtent  772  sqrtf
+    src/shape.c  b2ComputeShapeExtent  781  sqrtf
+    src/world.c  b2DefaultFrictionCallback  92  sqrtf
+    include/box2d/math_functions.h  b2Length  268  sqrtf
+    include/box2d/math_functions.h  b2Distance  276  sqrtf
+    include/box2d/math_functions.h  b2Normalize  283  sqrtf
+    include/box2d/math_functions.h  b2GetLengthAndNormalize  305  sqrtf
+    include/box2d/math_functions.h  b2NormalizeRot  319  sqrtf
+    include/box2d/math_functions.h  b2IntegrateRotation  335  sqrtf
+    include/box2d/math_functions.h  b2NLerp  383  sqrtf
+== A: 22
+    src/joint.h  None  107  deltaAngle
+    src/joint.h  None  142  referenceAngle
+    src/joint.h  None  152  deltaAngle
+    src/joint.h  None  172  referenceAngle
+    src/joint.h  None  173  lowerAngle
+    src/joint.h  None  174  upperAngle
+    src/joint.h  None  181  deltaAngle
+    src/joint.h  None  192  referenceAngle
+    src/joint.h  None  208  deltaAngle
+    include/box2d/box2d.h  None  1064  b2RevoluteJoint_GetAngle
+    include/box2d/box2d.h  None  1121  b2WeldJoint_GetReferenceAngle
+    include/box2d/box2d.h  None  1124  angleInRadians
+    include/box2d/math_functions.h  None  328  deltaAngle
+    include/box2d/math_functions.h  None  410  b2Rot_GetAngle
+    include/box2d/math_functions.h  None  456  b2RelativeAngle
+    include/box2d/math_functions.h  None  466  b2UnwindAngle
+    include/box2d/math_functions.h  None  481  b2UnwindLargeAngle
+    include/box2d/types.h  None  724  referenceAngle
+    include/box2d/types.h  None  795  referenceAngle
+    include/box2d/types.h  None  810  lowerAngle
+    include/box2d/types.h  None  813  upperAngle
+    include/box2d/types.h  None  863  referenceAngle
+== P: 47
+    src/body.h  None  112  deltaRotation
+    src/body.h  None  130  rotation0
+    include/box2d/box2d.h  None  250  b2Body_GetRotation
+    include/box2d/box2d.h  None  258  rotation
+    include/box2d/collision.h  None  188  rotation
+    include/box2d/collision.h  None  192  rotation
+    include/box2d/collision.h  None  214  rotation
+    include/box2d/collision.h  None  222  rotation
+    include/box2d/collision.h  None  435  rotation
+    include/box2d/collision.h  None  445  q1
+    include/box2d/collision.h  None  446  q2
+    include/box2d/math_functions.h  None  47  q
+    include/box2d/math_functions.h  None  82  b2Rot_identity
+    include/box2d/math_functions.h  None  317  b2NormalizeRot
+    include/box2d/math_functions.h  None  317  q
+    include/box2d/math_functions.h  None  321  qn
+    include/box2d/math_functions.h  None  328  b2IntegrateRotation
+    include/box2d/math_functions.h  None  328  q1
+    include/box2d/math_functions.h  None  334  q2
+    include/box2d/math_functions.h  None  337  qn
+    include/box2d/math_functions.h  None  355  b2MakeRot
+    include/box2d/math_functions.h  None  362  b2ComputeRotationBetweenUnitVectors
+    include/box2d/math_functions.h  None  365  q
+    include/box2d/math_functions.h  None  375  b2NLerp
+    include/box2d/math_functions.h  None  375  q1
+    include/box2d/math_functions.h  None  375  q2
+    include/box2d/math_functions.h  None  378  q
+    include/box2d/math_functions.h  None  385  qn
+    include/box2d/math_functions.h  None  393  q1
+    include/box2d/math_functions.h  None  393  q2
+    include/box2d/math_functions.h  None  410  q
+    include/box2d/math_functions.h  None  416  q
+    include/box2d/math_functions.h  None  423  q
+    include/box2d/math_functions.h  None  430  b2MulRot
+    include/box2d/math_functions.h  None  430  q
+    include/box2d/math_functions.h  None  430  r
+    include/box2d/math_functions.h  None  436  qr
+    include/box2d/math_functions.h  None  443  b2InvMulRot
+    include/box2d/math_functions.h  None  443  q
+    include/box2d/math_functions.h  None  443  r
+    include/box2d/math_functions.h  None  449  qr
+    include/box2d/math_functions.h  None  456  b
+    include/box2d/math_functions.h  None  456  a
+    include/box2d/math_functions.h  None  497  q
+    include/box2d/math_functions.h  None  503  q
+    include/box2d/math_functions.h  None  657  q
+    include/box2d/types.h  None  188  rotation
+== RET: 4
+    src/revolute_joint.c  None  59  b2RevoluteJoint_GetAngle
+    src/weld_joint.c  None  13  b2WeldJoint_GetReferenceAngle
+    include/box2d/box2d.h  None  1061  b2RevoluteJoint_GetAngle
+    include/box2d/box2d.h  None  1119  b2WeldJoint_GetReferenceAngle
+== CONST: 71
+    src/body.c  b2Body_SetTransform  702  margin = B2_AABB_MARGIN
+    src/body.c  b2Body_SetTransform  703  speculativeDistance = B2_SPECULATIVE_DISTANCE
+    src/constants.h  None  10  B2_HUGE = ( 100000.0f * b2_lengthUnitsPerMeter )
+    src/constants.h  None  13  B2_MAX_WORKERS = 64
+    src/constants.h  None  17  B2_GRAPH_COLOR_COUNT = 12
+    src/constants.h  None  23  B2_LINEAR_SLOP = ( 0.005f * b2_lengthUnitsPerMeter )
+    src/constants.h  None  27  B2_MAX_WORLDS = 128
+    src/constants.h  None  33  B2_MAX_ROTATION = ( 0.25f * B2_PI )
+    src/constants.h  None  38  B2_SPECULATIVE_DISTANCE = ( 4.0f * B2_LINEAR_SLOP )
+    src/constants.h  None  44  B2_AABB_MARGIN = ( 0.05f * b2_lengthUnitsPerMeter )
+    src/constants.h  None  47  B2_TIME_TO_SLEEP = 0.5f
+    src/constraint_graph.c  None  26  B2_FORCE_OVERFLOW = 0
+    src/constraint_graph.h  None  22  B2_OVERFLOW_INDEX = (B2_GRAPH_COLOR_COUNT - 1)
+    src/core.c  b2SetAllocator  90  B2_ALIGNMENT = 32
+    src/core.h  None  10  B2_NULL_INDEX = ( -1 )
+    src/core.h  None  16  B2_DEBUG = 0
+    src/core.h  None  18  B2_DEBUG = 1
+    src/core.h  None  22  B2_VALIDATE = 1
+    src/core.h  None  24  B2_VALIDATE = 0
+    src/core.h  None  62  B2_SIMD_WIDTH = 4
+    src/core.h  None  67  B2_SIMD_WIDTH = 8
+    src/core.h  None  70  B2_SIMD_WIDTH = 4
+    src/core.h  None  74  B2_SIMD_WIDTH = 4
+    src/core.h  None  78  B2_SIMD_WIDTH = 4
+    src/core.h  None  81  B2_SIMD_WIDTH = 4
+    src/core.h  None  116  B2_SECRET_COOKIE = 1152023
+    src/core.h  None  120  B2_SNOOP_TABLE_COUNTERS = B2_DEBUG
+    src/core.h  None  121  B2_SNOOP_PAIR_COUNTERS = B2_DEBUG
+    src/core.h  None  122  B2_SNOOP_TOI_COUNTERS = B2_DEBUG
+    src/core.h  None  124  B2_SNOOP_TABLE_COUNTERS = 0
+    src/core.h  None  125  B2_SNOOP_PAIR_COUNTERS = 0
+    src/core.h  None  126  B2_SNOOP_TOI_COUNTERS = 0
+    src/distance.c  b2ShapeCastMerged  781  linearSlop = B2_LINEAR_SLOP
+    src/distance.c  b2ShapeCastMerged  782  sigma = b2MaxFloat( linearSlop, radius - linearSlop )
+    src/dynamic_tree.c  None  14  B2_TREE_STACK_SIZE = 1024
+    src/dynamic_tree.c  b2DynamicTree_ShapeCast  1421  B2_TREE_HEURISTIC = 0
+    src/dynamic_tree.c  b2PartitionMid  1536  B2_BIN_COUNT = 64
+    src/geometry.c  b2ComputePolygonCentroid  31  inv3 = 1.0f / 3.0f
+    src/geometry.c  b2ComputePolygonMass  355  inv3 = 1.0f / 3.0f
+    src/hull.c  b2ComputeHull  106  linearSlop = B2_LINEAR_SLOP
+    src/hull.c  b2ComputeHull  107  tolSqr = 16.0f * linearSlop * linearSlop
+    src/hull.c  b2ValidateHull  306  linearSlop = B2_LINEAR_SLOP
+    src/island.c  b2MergeAwakeIslands  600  B2_CONTACT_REMOVE_THRESHOLD = 1
+    src/manifold.c  b2CollidePolygonAndCircle  144  speculativeDistance = B2_SPECULATIVE_DISTANCE
+    src/manifold.c  b2ClassifyNormal  1281  sinTol = 0.01f
+    src/manifold.c  b2CollideChainSegmentAndPolygon  1337  convexTol = 0.01f
+    src/shape.c  b2UpdateShapeAABBs  39  speculativeDistance = B2_SPECULATIVE_DISTANCE
+    src/shape.c  b2UpdateShapeAABBs  40  aabbMargin = B2_AABB_MARGIN
+    src/solver.c  b2ContinuousQueryCallback  296  allowedFraction = 0.25f
+    src/solver.c  b2SolveContinuous  449  speculativeDistance = B2_SPECULATIVE_DISTANCE
+    src/solver.c  b2SolveContinuous  450  aabbMargin = B2_AABB_MARGIN
+    src/solver.c  b2FinalizeBodiesTask  564  speculativeDistance = B2_SPECULATIVE_DISTANCE
+    src/solver.c  b2FinalizeBodiesTask  565  aabbMargin = B2_AABB_MARGIN
+    src/solver.c  b2BulletBodyTask  1174  B2_SIMD_SHIFT = 3
+    src/solver.c  b2BulletBodyTask  1176  B2_SIMD_SHIFT = 2
+    src/solver.c  b2BulletBodyTask  1178  B2_SIMD_SHIFT = 0
+    src/world.c  b2DrawWithBounds  971  k_impulseScale = 1.0f
+    src/world.c  b2DrawWithBounds  972  k_axisScale = 0.3f
+    src/world.c  b2DrawWithBounds  1063  linearSlop = B2_LINEAR_SLOP
+    src/world.c  b2World_Draw  1362  k_impulseScale = 1.0f
+    src/world.c  b2World_Draw  1363  k_axisScale = 0.3f
+    src/world.c  b2World_Draw  1364  linearSlop = B2_LINEAR_SLOP
+    include/box2d/base.h  None  27  B2_API = extern "" BOX2D_EXPORT
+    include/box2d/base.h  None  32  B2_API = BOX2D_EXPORT
+    include/box2d/base.h  None  36  B2_ZERO_INIT = {0}
+    include/box2d/base.h  None  98  B2_BREAKPOINT = assert( 0 )
+    include/box2d/base.h  None  128  B2_HASH_INIT = 5381
+    include/box2d/collision.h  None  24  B2_MAX_POLYGON_VERTICES = 8
+    include/box2d/math_functions.h  None  79  B2_PI = 3.14159265359f
+    include/box2d/types.h  None  14  B2_DEFAULT_CATEGORY_BITS = 1
+    include/box2d/types.h  None  15  B2_DEFAULT_MASK_BITS = UINT64_MAX
+== M: 134
+    src/body.c  b2CreateBody  303  body->mass = 0.0f;
+    src/body.c  b2CreateBody  304  body->inertia = 0.0f;
+    src/body.c  b2UpdateBodyMassData  526  body->mass = 0.0f;
+    src/body.c  b2UpdateBodyMassData  527  body->inertia = 0.0f;
+    src/body.c  b2UpdateBodyMassData  567  if ( s->density == 0.0f )
+    src/body.c  b2UpdateBodyMassData  572  b2MassData massData = b2ComputeShapeMass( s );
+    src/body.c  b2UpdateBodyMassData  572  b2MassData massData = b2ComputeShapeMass( s );
+    src/body.c  b2UpdateBodyMassData  573  body->mass += massData.mass;
+    src/body.c  b2UpdateBodyMassData  573  body->mass += massData.mass;
+    src/body.c  b2UpdateBodyMassData  573  body->mass += massData.mass;
+    src/body.c  b2UpdateBodyMassData  574  localCenter = b2MulAdd( localCenter, massData.mass, massData.center );
+    src/body.c  b2UpdateBodyMassData  574  localCenter = b2MulAdd( localCenter, massData.mass, massData.center );
+    src/body.c  b2UpdateBodyMassData  574  localCenter = b2MulAdd( localCenter, massData.mass, massData.center );
+    src/body.c  b2UpdateBodyMassData  575  body->inertia += massData.rotationalInertia;
+    src/body.c  b2UpdateBodyMassData  575  body->inertia += massData.rotationalInertia;
+    src/body.c  b2UpdateBodyMassData  579  if ( body->mass > 0.0f )
+    src/body.c  b2UpdateBodyMassData  581  bodySim->invMass = 1.0f / body->mass;
+    src/body.c  b2UpdateBodyMassData  585  if ( body->inertia > 0.0f && body->fixedRotation == false )
+    src/body.c  b2UpdateBodyMassData  588  body->inertia -= body->mass * b2Dot( localCenter, localCenter );
+    src/body.c  b2UpdateBodyMassData  588  body->inertia -= body->mass * b2Dot( localCenter, localCenter );
+    src/body.c  b2UpdateBodyMassData  589  B2_ASSERT( body->inertia > 0.0f );
+    src/body.c  b2UpdateBodyMassData  590  bodySim->invInertia = 1.0f / body->inertia;
+    src/body.c  b2UpdateBodyMassData  594  body->inertia = 0.0f;
+    src/body.c  b2Body_GetMass  1318  return body->mass;
+    src/body.c  b2Body_GetRotationalInertia  1325  return body->inertia;
+    src/body.c  b2Body_SetMassData  1344  void b2Body_SetMassData( b2BodyId bodyId, b2MassData massData )
+    src/body.c  b2Body_SetMassData  1344  void b2Body_SetMassData( b2BodyId bodyId, b2MassData massData )
+    src/body.c  b2Body_SetMassData  1346  B2_ASSERT( b2IsValidFloat( massData.mass ) && massData.mass >= 0.0f );
+    src/body.c  b2Body_SetMassData  1346  B2_ASSERT( b2IsValidFloat( massData.mass ) && massData.mass >= 0.0f );
+    src/body.c  b2Body_SetMassData  1346  B2_ASSERT( b2IsValidFloat( massData.mass ) && massData.mass >= 0.0f );
+    src/body.c  b2Body_SetMassData  1346  B2_ASSERT( b2IsValidFloat( massData.mass ) && massData.mass >= 0.0f );
+    src/body.c  b2Body_SetMassData  1347  B2_ASSERT( b2IsValidFloat( massData.rotationalInertia ) && massData.rotationalInertia >= 0.0f );
+    src/body.c  b2Body_SetMassData  1347  B2_ASSERT( b2IsValidFloat( massData.rotationalInertia ) && massData.rotationalInertia >= 0.0f );
+    src/body.c  b2Body_SetMassData  1348  B2_ASSERT( b2IsValidVec2( massData.center ) );
+    src/body.c  b2Body_SetMassData  1359  body->mass = massData.mass;
+    src/body.c  b2Body_SetMassData  1359  body->mass = massData.mass;
+    src/body.c  b2Body_SetMassData  1359  body->mass = massData.mass;
+    src/body.c  b2Body_SetMassData  1360  body->inertia = massData.rotationalInertia;
+    src/body.c  b2Body_SetMassData  1360  body->inertia = massData.rotationalInertia;
+    src/body.c  b2Body_SetMassData  1361  bodySim->localCenter = massData.center;
+    src/body.c  b2Body_SetMassData  1363  b2Vec2 center = b2TransformPoint( bodySim->transform, massData.center );
+    src/body.c  b2Body_SetMassData  1367  bodySim->invMass = body->mass > 0.0f ? 1.0f / body->mass : 0.0f;
+    src/body.c  b2Body_SetMassData  1367  bodySim->invMass = body->mass > 0.0f ? 1.0f / body->mass : 0.0f;
+    src/body.c  b2Body_SetMassData  1368  bodySim->invInertia = body->inertia > 0.0f ? 1.0f / body->inertia : 0.0f;
+    src/body.c  b2Body_SetMassData  1368  bodySim->invInertia = body->inertia > 0.0f ? 1.0f / body->inertia : 0.0f;
+    src/body.c  b2Body_GetMassData  1376  b2MassData massData = { body->mass, bodySim->localCenter, body->inertia };
+    src/body.c  b2Body_GetMassData  1376  b2MassData massData = { body->mass, bodySim->localCenter, body->inertia };
+    src/body.c  b2Body_GetMassData  1376  b2MassData massData = { body->mass, bodySim->localCenter, body->inertia };
+    src/body.c  b2Body_GetMassData  1377  return massData;
+    src/body.c  b2Body_ApplyMassFromShapes  1380  void b2Body_ApplyMassFromShapes( b2BodyId bodyId )
+    src/body.h  None  52  float inertia;
+    src/geometry.c  b2ComputeCircleMass  220  b2MassData b2ComputeCircleMass( const b2Circle* shape, float density )
+    src/geometry.c  b2ComputeCircleMass  220  b2MassData b2ComputeCircleMass( const b2Circle* shape, float density )
+    src/geometry.c  b2ComputeCircleMass  224  b2MassData massData;
+    src/geometry.c  b2ComputeCircleMass  225  massData.mass = density * B2_PI * rr;
+    src/geometry.c  b2ComputeCircleMass  225  massData.mass = density * B2_PI * rr;
+    src/geometry.c  b2ComputeCircleMass  225  massData.mass = density * B2_PI * rr;
+    src/geometry.c  b2ComputeCircleMass  226  massData.center = shape->center;
+    src/geometry.c  b2ComputeCircleMass  229  massData.rotationalInertia = massData.mass * ( 0.5f * rr + b2Dot( shape->center, shape->center ) );
+    src/geometry.c  b2ComputeCircleMass  229  massData.rotationalInertia = massData.mass * ( 0.5f * rr + b2Dot( shape->center, shape->center ) );
+    src/geometry.c  b2ComputeCircleMass  229  massData.rotationalInertia = massData.mass * ( 0.5f * rr + b2Dot( shape->center, shape->center ) );
+    src/geometry.c  b2ComputeCircleMass  231  return massData;
+    src/geometry.c  b2ComputeCapsuleMass  234  b2MassData b2ComputeCapsuleMass( const b2Capsule* shape, float density )
+    src/geometry.c  b2ComputeCapsuleMass  234  b2MassData b2ComputeCapsuleMass( const b2Capsule* shape, float density )
+    src/geometry.c  b2ComputeCapsuleMass  243  float circleMass = density * ( B2_PI * radius * radius );
+    src/geometry.c  b2ComputeCapsuleMass  244  float boxMass = density * ( 2.0f * radius * length );
+    src/geometry.c  b2ComputeCapsuleMass  246  b2MassData massData;
+    src/geometry.c  b2ComputeCapsuleMass  247  massData.mass = circleMass + boxMass;
+    src/geometry.c  b2ComputeCapsuleMass  247  massData.mass = circleMass + boxMass;
+    src/geometry.c  b2ComputeCapsuleMass  248  massData.center.x = 0.5f * ( p1.x + p2.x );
+    src/geometry.c  b2ComputeCapsuleMass  249  massData.center.y = 0.5f * ( p1.y + p2.y );
+    src/geometry.c  b2ComputeCapsuleMass  268  massData.rotationalInertia = circleInertia + boxInertia;
+    src/geometry.c  b2ComputeCapsuleMass  271  massData.rotationalInertia += massData.mass * b2Dot( massData.center, massData.center );
+    src/geometry.c  b2ComputeCapsuleMass  271  massData.rotationalInertia += massData.mass * b2Dot( massData.center, massData.center );
+    src/geometry.c  b2ComputeCapsuleMass  271  massData.rotationalInertia += massData.mass * b2Dot( massData.center, massData.center );
+    src/geometry.c  b2ComputeCapsuleMass  271  massData.rotationalInertia += massData.mass * b2Dot( massData.center, massData.center );
+    src/geometry.c  b2ComputeCapsuleMass  271  massData.rotationalInertia += massData.mass * b2Dot( massData.center, massData.center );
+    src/geometry.c  b2ComputeCapsuleMass  273  return massData;
+    src/geometry.c  b2ComputePolygonMass  276  b2MassData b2ComputePolygonMass( const b2Polygon* shape, float density )
+    src/geometry.c  b2ComputePolygonMass  276  b2MassData b2ComputePolygonMass( const b2Polygon* shape, float density )
+    src/geometry.c  b2ComputePolygonMass  309  return b2ComputeCircleMass( &circle, density );
+    src/geometry.c  b2ComputePolygonMass  309  return b2ComputeCircleMass( &circle, density );
+    src/geometry.c  b2ComputePolygonMass  318  return b2ComputeCapsuleMass( &capsule, density );
+    src/geometry.c  b2ComputePolygonMass  318  return b2ComputeCapsuleMass( &capsule, density );
+    src/geometry.c  b2ComputePolygonMass  380  b2MassData massData;
+    src/geometry.c  b2ComputePolygonMass  383  massData.mass = density * area;
+    src/geometry.c  b2ComputePolygonMass  383  massData.mass = density * area;
+    src/geometry.c  b2ComputePolygonMass  383  massData.mass = density * area;
+    src/geometry.c  b2ComputePolygonMass  390  massData.center = b2Add( r, center );
+    src/geometry.c  b2ComputePolygonMass  393  massData.rotationalInertia = density * rotationalInertia;
+    src/geometry.c  b2ComputePolygonMass  393  massData.rotationalInertia = density * rotationalInertia;
+    src/geometry.c  b2ComputePolygonMass  396  massData.rotationalInertia += massData.mass * ( b2Dot( massData.center, massData.center ) - b2Dot( center, center ) );
+    src/geometry.c  b2ComputePolygonMass  396  massData.rotationalInertia += massData.mass * ( b2Dot( massData.center, massData.center ) - b2Dot( center, center ) );
+    src/geometry.c  b2ComputePolygonMass  396  massData.rotationalInertia += massData.mass * ( b2Dot( massData.center, massData.center ) - b2Dot( center, center ) );
+    src/geometry.c  b2ComputePolygonMass  396  massData.rotationalInertia += massData.mass * ( b2Dot( massData.center, massData.center ) - b2Dot( center, center ) );
+    src/geometry.c  b2ComputePolygonMass  396  massData.rotationalInertia += massData.mass * ( b2Dot( massData.center, massData.center ) - b2Dot( center, center ) );
+    src/geometry.c  b2ComputePolygonMass  398  return massData;
+    src/shape.c  b2CreateShapeInternal  105  shape->density = def->density;
+    src/shape.c  b2CreateShapeInternal  105  shape->density = def->density;
+    src/shape.c  b2CreateShape  166  B2_ASSERT( b2IsValidFloat( def->density ) && def->density >= 0.0f );
+    src/shape.c  b2CreateShape  166  B2_ASSERT( b2IsValidFloat( def->density ) && def->density >= 0.0f );
+    src/shape.c  b2ComputeShapeMass  707  b2MassData b2ComputeShapeMass( const b2Shape* shape )
+    src/shape.c  b2ComputeShapeMass  712  return b2ComputeCapsuleMass( &shape->capsule, shape->density );
+    src/shape.c  b2ComputeShapeMass  712  return b2ComputeCapsuleMass( &shape->capsule, shape->density );
+    src/shape.c  b2ComputeShapeMass  714  return b2ComputeCircleMass( &shape->circle, shape->density );
+    src/shape.c  b2ComputeShapeMass  714  return b2ComputeCircleMass( &shape->circle, shape->density );
+    src/shape.c  b2ComputeShapeMass  716  return b2ComputePolygonMass( &shape->polygon, shape->density );
+    src/shape.c  b2ComputeShapeMass  716  return b2ComputePolygonMass( &shape->polygon, shape->density );
+    src/shape.c  b2Shape_SetDensity  1055  void b2Shape_SetDensity( b2ShapeId shapeId, float density, bool updateBodyMass )
+    src/shape.c  b2Shape_SetDensity  1057  B2_ASSERT( b2IsValidFloat( density ) && density >= 0.0f );
+    src/shape.c  b2Shape_SetDensity  1057  B2_ASSERT( b2IsValidFloat( density ) && density >= 0.0f );
+    src/shape.c  b2Shape_SetDensity  1066  if ( density == shape->density )
+    src/shape.c  b2Shape_SetDensity  1066  if ( density == shape->density )
+    src/shape.c  b2Shape_SetDensity  1072  shape->density = density;
+    src/shape.c  b2Shape_SetDensity  1072  shape->density = density;
+    src/shape.c  b2Shape_GetDensity  1085  return shape->density;
+    src/shape.c  b2Shape_GetMassData  1688  return b2ComputeShapeMass( shape );
+    src/shape.h  None  21  float density;
+    src/shape.h  None  89  b2MassData b2ComputeShapeMass( const b2Shape* shape );
+    src/types.c  b2DefaultShapeDef  59  def.density = 1.0f;
+    src/world.c  DrawQueryCallback  905  else if ( body->type == b2_dynamicBody && body->mass == 0.0f )
+    src/world.c  b2DrawWithBounds  1034  snprintf( buffer, 32, "", body->mass );
+    src/world.c  b2World_Draw  1207  else if ( body->type == b2_dynamicBody && body->mass == 0.0f )
+    include/box2d/box2d.h  b2World_CollideMover  363  B2_API void b2Body_SetMassData( b2BodyId bodyId, b2MassData massData );
+    include/box2d/box2d.h  b2World_CollideMover  363  B2_API void b2Body_SetMassData( b2BodyId bodyId, b2MassData massData );
+    include/box2d/box2d.h  b2World_CollideMover  374  B2_API void b2Body_ApplyMassFromShapes( b2BodyId bodyId );
+    include/box2d/box2d.h  b2World_CollideMover  537  B2_API void b2Shape_SetDensity( b2ShapeId shapeId, float density, bool updateBodyMass );
+    include/box2d/collision.h  None  228  B2_API b2MassData b2ComputeCircleMass( const b2Circle* shape, float density );
+    include/box2d/collision.h  None  228  B2_API b2MassData b2ComputeCircleMass( const b2Circle* shape, float density );
+    include/box2d/collision.h  None  231  B2_API b2MassData b2ComputeCapsuleMass( const b2Capsule* shape, float density );
+    include/box2d/collision.h  None  231  B2_API b2MassData b2ComputeCapsuleMass( const b2Capsule* shape, float density );
+    include/box2d/collision.h  None  234  B2_API b2MassData b2ComputePolygonMass( const b2Polygon* shape, float density );
+    include/box2d/collision.h  None  234  B2_API b2MassData b2ComputePolygonMass( const b2Polygon* shape, float density );
+    include/box2d/types.h  None  378  float density;
