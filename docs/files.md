@@ -870,3 +870,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   triangle converged at 0.176 a point (hand estimate 0.19), under 10⁻¹⁴ at 20 points a side, one square root a point and no
   transcendental call; the round trip through the hemisphere was 9.7·10⁻³ off at 40 a side, slope −0.94; the tetrahedron,
   its weight rational again, reached π²/8 to 0 ulps at 24 a side with no root and no call, 0.178 a point.
+  R1644 and the BIT plan (13 Dec 2026, Tom: "tying the sweep to the bit seems to be an important insight.", then "yes"):
+  R1644 in SPN and CLAUDE.md ("The sweep, the read and Ω"): one read–write cycle stated operationally, the sweep in, a
+  write left whose record is 1 bit (two named ends) to log₂ K bits (which of K slots), the corner the first bit, the
+  count needing no total; the assembly only (a deeper web search found the quantile quantizer's maximum entropy, one-bit
+  median estimation and uniform angle quantization, not the even turn's fixed slots as a reader's capacity).
+  `plans/bit-plan.md`: the entropy of measured directions (LIGO strain ratios, FWD run 2's segment; KiDS-450 G9 shapes,
+  ISO run 2's rows) in K = 2 … 64 slots laid three ways, the Cauchy's (tan(jπ/2K)), the chord's (j/(K − j)) and the
+  doublings (2^(j − K/2)), against log₂ K. Predictions B1–B5 (the corner one bit; the Cauchy's slots within 0.005 bits of
+  log₂ K; the chord's cost the exact 0.024–0.031 bits, tending to 0.0310378; the doublings' 0.02–2.81; the Cauchy's
+  edges laid from the corner by half-angle steps with no π), kill KB. Not run.
