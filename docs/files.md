@@ -837,3 +837,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   SWD in the essays (13 Dec 2026, Tom: "add the SWD comparison to the essays"): essay 41 §3 gains "The route, not the
   number"; essay 21 §2 a dated note beside Gregory–Leibniz and Wallis (a third route, on the chord); essay 40 §4 a
   sentence in the needs seam.
+  SWD in SPN's body (13 Dec 2026, Tom: "add the SWD comparison to SPN"): a dated note in "The core insight", under "Where
+  the two numbers come from", whose π/2 is the round trip (the half-turn's arc on its chord); the run's entry, "SWD run 1",
+  was already in the R-list.

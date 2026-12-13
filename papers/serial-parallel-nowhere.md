@@ -38,6 +38,14 @@ R193]. Stand a half-turn on the line as its chord: a chord of 1 has radius ½, s
 and read as arc over chord, the hemisphere turned away gives π/2. Sweep a bar of 1 through a quarter turn and average
 its shadow on the line: the mean of the shadow over the turn is (2/π)·∫₀^{π/2} cos θ dθ = 2/π, and read as the
 average facing, the hemisphere turned toward gives 2/π. Their product is 1. (An outside evaluation asked for this; `plans/ofs-review-2.md`.)
+*(13 December 2026, SWD: the π/2 here is reached by the round trip, the half-turn's arc on its chord. The same number is
+reached directly on the chord, ∫₀¹ dh/(h² + (1 − h)²), the vertical an end (h = 0) and every point of a quadrature a
+fraction, no root and no transcendental call. With one rule (Gauss–Legendre) the chord reaches float64 rounding at 20
+points (12 split at the corner), its error falling by (1 + √2)⁻² a point; the hemisphere's arc halved, ∫₋₁¹ dx/√(1 − x²)/2,
+whose integrand blows up at both ends, is still 0.014 off at 40 points, falling as about 1/n; exact Simpson on the chord
+gives rational approximants with no π, root or float, at m⁻⁶. The number does not change, only the route (Tom: "right,
+the result does not change just the route to it"), and the total is a completion on every route, R1639. The run is the
+R-list's "SWD run 1"; `plans/swd-plan.md`.)*
 
 *The arc is the head's turn, not the walk* (Tom, 13 October: "this is a source of much confusion. the arc is drawn by
 the rotation of the head, not the walk. the outside reader turns his head the farthest to return back to the forward
