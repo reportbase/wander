@@ -767,3 +767,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   TTC run 2 plan (13 Dec 2026, Tom: "write the plan for TTC run 2 with a looser bound"): in `plans/ttc-plan.md` below run 1.
   A bound written from the arithmetic, (1e-12 + 64ε/g²) relative with g the closing share along the line of centres, and the
   classing allowed apart only within 1e-9 of the tick's edge; fresh boards 100–199. Predictions R1–R6, kill KR. Not run.
+  TTC run 2 (13 Dec 2026, Tom: "yes"): `runs/ttc/ttc2.mjs`, `run2.txt`. Kill KR not killed: on boards 100–199, 2,035,142
+  collisions, none classed alike outside (1e-12 + 64ε/g²) (the largest a third of it, at g 0.89), 95 classed apart and every
+  one within 1e-9 of the tick's edge (46.7 per million), no SHV pair split, T3/T4's thresholds again (identical outcomes 99,
+  97, 88, 76, 54). Run 1's diagnosis held as a prediction; SPN.

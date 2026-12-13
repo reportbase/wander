@@ -1,0 +1,14 @@
+TTC run 2, 2026-12-13T14:02:09.308Z; pool-engine.js sha256 a0c18a2b025fbb37026fba81b3ae245f2c4550e07d655e7cea0f3b3f1ef1f1df (run 1's: true); table.js sha256 01c8fca8a5df24f62ffe702cac8e94a39bccddfe48ba277c7deb01f056e689e7 (run 1's: true); boards 100–199, levels 1–5, cap 60 s
+level 1 (16 balls, 6 holes): first contact within 1e-12 on 100/100 (max 1.78e-15); identical outcome 99/100; parted past 1e-3: median never s (never on 95); clear mean SHV 7.066 s, referee 7.052 s (0.20%); cleared 100 vs 100; KS D 0.010, p 1.000
+level 2 (22 balls, 8 holes): first contact within 1e-12 on 100/100 (max 1.78e-15); identical outcome 97/100; parted past 1e-3: median never s (never on 84); clear mean SHV 8.560 s, referee 8.559 s (0.00%); cleared 100 vs 100; KS D 0.010, p 1.000
+level 3 (30 balls, 10 holes): first contact within 1e-12 on 100/100 (max 1.78e-15); identical outcome 88/100; parted past 1e-3: median never s (never on 58); clear mean SHV 9.295 s, referee 9.310 s (-0.16%); cleared 99 vs 99; KS D 0.030, p 1.000
+level 4 (38 balls, 12 holes): first contact within 1e-12 on 100/100 (max 1.78e-15); identical outcome 76/100; parted past 1e-3: median 11.15 s (never on 43); clear mean SHV 10.122 s, referee 10.004 s (1.17%); cleared 99 vs 98; KS D 0.030, p 1.000
+level 5 (48 balls, 14 holes): first contact within 1e-12 on 100/100 (max 1.78e-15); identical outcome 54/100; parted past 1e-3: median 9.52 s (never on 22); clear mean SHV 11.928 s, referee 12.393 s (-3.75%); cleared 98 vs 99; KS D 0.060, p 0.992
+collisions on the cloth: 2035142; exact 700385, overlap 1334757; want used 49; edge cases 2806; g below 1e-3, 1e-2, 1e-1, 0.5, above: 954, 8797, 81810, 409431, 1534150
+R1: 2035142 collisions (classed alike 2035047, outside the bound 0, largest error 0.3308 of the bound at g 0.888; classed apart 95, off the edge 0) -> holds
+R2: classed apart off the edge 0 -> holds
+R3: classed apart 95, 46.7 per million -> holds
+R4: big–small 932625 collisions (classed alike 932577, outside the bound 0, largest error 0.3308 of the bound at g 0.888; classed apart 48, off the edge 0); with a fixed ball 44498 collisions (classed alike 44498, outside the bound 0, largest error 0.0220 of the bound at g 0.00757; classed apart 0, off the edge 0) -> holds
+R5: SHV pairs split 0 -> holds
+R6: first collision true, identical shares true, means true, KS true, cleared true -> holds
+gate: found by d < r_a + r_b but not by h + v > 1: 0
