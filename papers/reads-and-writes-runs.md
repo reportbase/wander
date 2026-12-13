@@ -613,12 +613,16 @@ burst directions in equal solid-angle, chord-azimuth and simplex slots.
 
 - Run 1 (13 Dec 2026, Tom: "run oct"): kills KOA and KOB not killed; O4 killed.
   - O1, the parity: det(x, ∂x/∂h) = ±1 for d = 2 … 6, the weight (Σhᵢ²)^(−d/2); totals within 2.1·10⁻⁶. Not killed.
+    The weight is classical, the solid angle of a hyperplane element, p·dA/r^d, with p = 1/√d and dA = √d·dh on the
+    simplex (Tom's reading, after the run); the parity in d and in the payload's degree is the assembly.
   - O2, the total: within 4 ulps at n = 7 (spherical), 13 (half-slope, 0.049 a node), 12 (Archimedes, 0.051), 23
     (simplex, 0.178), as predicted in band and order. Not killed.
   - O3, the payloads z², x, xyz: all in band; Archimedes' x algebraic (2.2·10⁻⁶ at n = 40, slope −2.93). Not killed.
   - O4, the calls: the half-slope chart none; Archimedes a root for x only; spherical one to four calls; the simplex a
     root for the total and z² but none for x and xyz. Killed. Cause, found after: a payload of odd degree k times
-    |x|⁻³ is over |x|^(3+k), an even power.
+    |x|⁻³ is over |x|^(3+k), an even power. So the directional element u·dΩ = h dh/|h|⁴ and the face flux
+    (n·h) dh/|h|⁴, the odd-degree objects of pull and flux integrals, are root-free on the simplex; the root falls on
+    totals and even payloads.
   - O5, the separation: both factors exactly 1 (sympy); the octant's total is the line's. Not killed.
   - O6, the slots: equal solid angle 0.0000 and 0.0004 (exact 0); chord azimuth 0.0000 and 0.0267 (0, 0.0237); simplex
     0.0354, 0.0586, 0.0671 (0.0364, 0.0511, 0.0640); all within 0.01, order S > C > E. Not killed.
