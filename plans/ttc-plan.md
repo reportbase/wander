@@ -230,3 +230,38 @@ counted and reported, not excused silently.
 - **Killed in R6:** run 1's game-level agreement does not carry to new boards, and T4 would need rerunning at a larger size.
 
 Not planned: closing the edge in either engine. That would change the engine, and would be a plan of its own if Tom asks.
+
+### Run 2 (13 December 2026; Tom: "yes", to starting it; `runs/ttc/ttc2.mjs`, `runs/ttc/run2.txt`)
+
+The engine and `table.js` were run 1's (sha256 checked), boards 100–199 at levels 1–5. A trial on boards 100–101 ran first
+to check the script, so two of the hundred fresh boards were seen before the run; its output is not the record.
+**Kill KR: not killed.** R1–R6 all hold.
+
+| Level | Identical outcome | Parted past 1e-3 (median) | Clear mean SHV, referee | Cleared | KS p |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 99/100 | never on 95 | 7.066 s, 7.052 s (+0.20%) | 100, 100 | 1.000 |
+| 2 | 97/100 | never on 84 | 8.560 s, 8.559 s (+0.00%) | 100, 100 | 1.000 |
+| 3 | 88/100 | never on 58 | 9.295 s, 9.310 s (−0.16%) | 99, 99 | 1.000 |
+| 4 | 76/100 | 11.15 s (never on 43) | 10.122 s, 10.004 s (+1.17%) | 99, 98 | 1.000 |
+| 5 | 54/100 | 9.52 s (never on 22) | 11.928 s, 12.393 s (−3.75%) | 98, 99 | 0.992 |
+
+- **R1 holds.** 2,035,142 collisions on the cloth (exact 700,385, overlap 1,334,757; `want` used 49). Of the 2,035,047
+  classed alike, none is outside the bound. The largest error is 0.33 of its bound, at g = 0.888, a collision that is not
+  grazing, where the bound is run 1's 1e-12. By g: 954 collisions below 1e-3, 8,797 from 1e-3 to 1e-2, 81,810 from 1e-2 to
+  0.1, 409,431 from 0.1 to 0.5, and 1,534,150 above 0.5.
+- **R2 holds.** 95 collisions classed apart, every one an edge case. 2,806 collisions were edge cases in all, so most edge
+  cases round the same way in both engines.
+- **R3 holds.** 95 in 2,035,142 is 46.7 per million, inside 20–200 (run 1: 67).
+- **R4 holds.** Big–small: 932,625 collisions, none outside the bound, 48 classed apart, all on the edge. With a fixed ball:
+  44,498, none outside, none classed apart; the largest error 0.022 of its bound, at g = 0.0076.
+- **R5 holds.** No SHV pair split.
+- **R6 holds.** Every board within 1.8e-15 through its first collision. Identical outcomes 99, 97, 88, 76 and 54. Means
+  within 3.75%, KS p ≥ 0.992, the cleared shares within 1 board.
+
+**What run 2 shows.** On boards neither engine had played, the bound written from the arithmetic held on every one of two
+million collisions. Its largest use was a third of it, on a collision that does not graze, so the 64·ε/g² term was never
+needed beyond its margin. The classing parted only on the tick's edge, at a rate like run 1's. The two engines' collisions
+therefore differ only where the arithmetic says they must: in proportion to 1/g² as a collision grazes, and in the classing
+on the tick's edge. The push is the same push everywhere else, with two sizes and fixed balls included. That is run 1's
+diagnosis tested as a prediction and held. It is a reproduction (R1598) and a statement about two codes' rounding, not about
+the vantages.
