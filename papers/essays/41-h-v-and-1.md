@@ -59,8 +59,7 @@ it is **1**: flat.
 
 The forms do not share one pair of numbers. h and v name the parts in the chart chosen: one direction, of slope s, has
 h = 1/(1 + s) on the chord and h = 1/√(1 + s²) on the arc. What is the same in every chart is the relation space, its
-weight and its total; a formula in h and v holds in the chart it was written in, and the chain rule carries it to another
-(the v40 review).
+weight and its total; a formula in h and v holds in the chart it was written in, and the chain rule carries it to another.
 
 These are not four weights. Calculus shows they are one:
 - **The derivative is the heat.** Each density above is a rate, the weight per unit of its coordinate. In every chart but
