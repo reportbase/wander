@@ -2312,6 +2312,9 @@ Predictions are written before the runs, so some fail. The ones that teach most:
   step shrinks as the turn's distribution function, and integrating that gives every recovery measured within 17%. The
   tie at equal response, the run's other half, held on both data sets. In the same run the rational score at gain 2/n
   failed by its first step, where the rational update is exactly H₁ = x₁²/H₀, a jump a bounded score cannot undo.
+- **The chord's root in space** (OCT). The simplex's square root was predicted at every node; payloads of odd degree in
+  the direction's components need none, since they bring their own powers of |x| and the total power comes out even.
+  The rest of the run held: the chord pays a root in odd dimensions, and the half-slope chart is space's root-free one.
 - **Constructions carry systematics.** Least squares on bearing lines left a floor on the shape error that more reads did
   not remove (errors in the variables); maximum likelihood removed it.
 
@@ -2520,6 +2523,19 @@ coincidence of mean and median does not carry over: the hemisphere's mean polar 
 1.557 misses the median √3 by 10%; its mean cosine, ½, meets it. The median's spread on the sphere is algebraic, 4/√3,
 where the line's carried π. [exact and float: SHS]
 
+The line's chord does not carry over to space as it stands (OCT, `plans/oct-plan.md`, `runs/oct/`). Projected along its
+rays, the simplex Σhᵢ = 1 in d dimensions carries the even weight (Σhᵢ²)^(−d/2) (det(x, ∂x/∂h) = ±1, checked for d = 2
+… 6): rational in even dimensions, a square root in odd ones, physical space among them, dh dv/(h² + v² + v₂²)^(3/2) on
+h + v + v₂ = 1. The root-free chart of space is the half-slope's, 4 dt₁ dt₂/(1 + t²)², the hemisphere the unit disk and
+the equator its median (the half-angle sweep); laid by radius and the azimuth's half-slope, the octant's total separates
+as ∫₀¹ 4r dr/(1 + r²)², exactly 1, times the line's total, and Archimedes' axial share, uniform, separates it the same
+way. So π is paid once in space as on the line, at the line's total. To float64 rounding the octant's total took 7 nodes
+a dimension in spherical coordinates (a transcendental call a node), 13 on the half-slope chart and 12 on Archimedes'
+share (none), 23 on the simplex (a root a node, the line's chord rate, 0.178 a node). On 4,441 Fermi GBM burst
+directions, equal solid-angle slots laid with no transcendental call (Archimedes' bands and BIT's lay) carried log₂ K
+to 4·10⁻⁴ bits, and the simplex's slots cost their exact 0.036 to 0.064 bits within 0.008, against the line's chord
+0.031. [exact and data: OCT]
+
 A collision is the textbook's impulse by the read's arithmetic too (TTC, `plans/ttc-plan.md`; 13 December 2026). The pool
 engine works each ball's push from what reaches it alone: the other's direction and v = r/d, the other's motion carried by
 v/h, the mass ratio taken as (h/v)³, all in the ball's own radii, with no frame for the table. The textbook (DHV) referee
@@ -2575,6 +2591,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | A direction held as two shares | the chord h + v = 1, h = 1/(1 + s): no root, no V; the turn's weight on it dh/(h² + v²), rational, median at the corner | the arc h² + v² = 1, a square root a direction, V = H declared; the weight the even angle | N | FRM, R1617 |
 | Where π is paid | once, at a declared total: every coordinate (s, h, t) and the weight rational | in the coordinate at every point: the angle θ = arctan s, transcendental at every nonzero rational slope, the weight flat | N | FRM part D, R1619 |
 | The total itself, evaluated | on the chord, ∫₀¹ dh/(h² + v²), each node a rational evaluation: float64's rounding at n = 20 Gauss–Legendre nodes (12 split at the corner), the error falling by (1 + √2)⁻² a node; in exact rationals Simpson at m⁻⁶, no π, root or float; still a completion (R1639) | the round trip, the hemisphere's arc ∫₋₁¹ dx/√(1 − x²) halved, singular at both ends: 1.4·10⁻² off at n = 40, about 1/n; or π/2 taken as a library constant | N | SWD |
+| The total in space, evaluated | the half-slope chart, 4 dt₁ dt₂/(1 + t²)², or Archimedes' uniform share: no root, no transcendental call; the octant's total a rational 1 times the line's; rounding at 12 to 13 nodes a dimension; the chord h + v + v₂ = 1 pays a root (odd dimensions) and takes 23 | spherical coordinates, sin θ dθ dφ: rounding at 7 nodes a dimension, a transcendental call a node, π in the limits | N; fewer nodes on the DHV's route | OCT |
 | A read's capacity, in bits | K slots of equal heat carry log₂ K by their equality, a ratio, no total; the Cauchy's slots fixed by K reach it on data (within 3·10⁻⁵ to 2.6·10⁻⁴ bits); the chord's rational slots cost 0.031 at most; for K = 2ⁿ the edges laid from the corner by half-angle steps, no π | the entropy of a normalized density, the total declared to normalize; equal-angle slots laid by jπ/2K, π at every edge | N | BIT, R1644 |
 | A scale held across a stream | one bit a cycle, the pivot stepped, the state a counter: no float read, no transcendental call; ties the log filter at equal response (1.013, 0.993); the turn's rational score 0.90 of it, no logarithm; after a jump slew-limited, linear in decades | the log-domain Kalman filter: a float and one logarithm a cycle; after a jump it reads the error's size and recovers logarithmically, as fast at one decade and nearly four times as fast at ten | N; after a jump the DHV's route faster | BTL |
 | A boost | the slope β, the Doppler σ or the light-cone share, rational; boosts multiply σ; no total, so no π | the rapidity added, a logarithm a boost | N | HYP |
@@ -2622,6 +2639,8 @@ chord's ends. Every route, the library's constants included, ends on the same fl
 not change, the route does, and the chord's needs no root, no transcendental call and no second hemisphere. The total is
 a completion on every route (R1639). Both kills (W4, W5) fell on the chord's side, faster than predicted; the
 substitution and the quadrature theory are classical. Kind N. [exact]
+
+*The total in space* (OCT, `plans/oct-plan.md`, `runs/oct/`). The same question one dimension up, where SWD's win does not carry over whole. The chord's simplex in space pays a square root ((Σhᵢ²)^(−d/2), root-free only in even dimensions) and converges at the line's chord rate, 23 nodes a dimension; the half-slope chart and Archimedes' share are root-free and call-free and reach rounding at 13 and 12, the octant's total on both a rational 1 times the line's; but the sphere's own coordinates, whose integrand sin θ is entire, reach it at 7 with a transcendental call a node. In space the read's route wins on calls and the DHV's on nodes. A payload of odd degree in the direction's components comes out rational even on the simplex (over |x|^(3+k)), which the plan did not foresee (O4, killed). On measured sky directions, slots of equal solid angle laid with no transcendental call carry log₂ K. A reproduction; kind N. [exact, data]
 
 *A read's capacity, in bits* (BIT, `plans/bit-plan.md`, `runs/bit/`; R1644). A read of capacity K leaves a write recorded in 1 to log₂ K bits; K slots of equal heat carry log₂ K by their equality to one another, so the count needs no total, where an entropy of a normalized density needs the total declared. On §9's two data sets (LIGO |L/H|, KiDS |e₂/e₁|) the Cauchy's slots, tan(jπ/2K), fixed from K alone, came within 3·10⁻⁵ and 2.6·10⁻⁴ bits of log₂ K for K = 2 to 64; the chord's slots, j/(K − j), rational with no root and no π, cost a bounded 0.03 bits (exact limit 0.0310378, met within 0.001); slots doubling in slope lost 2.80 bits at K = 64. For K a power of two the Cauchy's edges lay from the corner by half-angle steps, one square root each and no transcendental call, within 12 ulps of tan(jπ/2K); the predicted 10⁻¹²-bit match of counts was killed on KiDS by 553 slopes exactly 1, where the π-free corner is exactly 1.0 and the edge built from π one ulp low. A reproduction (equiprobable slots carry the most bits: the quantile quantizer); kind N, what each needs. [data]
 
@@ -3008,6 +3027,7 @@ written before it was run and its runs recorded as they came out, the killed one
   `plans/tsh-plan.md`, `runs/tsh/`; entanglement as the heat per ratio, `plans/enh-plan.md`, `runs/enh/`; weak values,
   `plans/wvd-plan.md`, `runs/wvd/`; the plane's two laws, `plans/pfl-plan.md`, `runs/pfl/`; Berry's phase as the share,
   `plans/bwl-plan.md`, `runs/bwl/`; a resonance's width, `plans/phr-plan.md`; Faraday rotation, `plans/frd-plan.md`.
+- §12.3 and §13: the chord in space, `plans/oct-plan.md`, `runs/oct/`.
 - §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`; a read in bits, `plans/bit-plan.md`, `runs/bit/`; one bit a cycle in a loop,
   `plans/btl-plan.md`, `runs/btl/`.
 - §10: pool from inside, `plans/pol-plan.md`, `plans/por-plan.md`; the engines' tower, `plans/pex-plan.md`, `plans/pta-plan.md`,
