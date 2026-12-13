@@ -1,0 +1,19 @@
+tau = 30.8425 (run 1's); recovery threshold sigma = 0.2; jumps 1, 5, 10 decades
+log filter: steady RMS 0.2; recovery tau ln(D/sigma): 75.36, 125.0, 146.4
+rational score (full score, K -> inf): steady RMS 0.18006 (ratio 0.9003)
+score table K =  2: steady RMS 0.2 (over log filter 1.0); outer step 0.05093 a cycle; recovery 87.0, 270.5, 496.6; Fisher share 2*I_K = 0.81057 against sinc^2(pi/2K) = 0.81057
+      table q_j (ln-steps per unit gain): -0.6366, 0.6366; gain 0.08
+score table K =  4: steady RMS 0.18478 (over log filter 0.9239); outer step 0.06148 a cycle; recovery 82.14, 234.7, 422.0; Fisher share 2*I_K = 0.94964 against sinc^2(pi/2K) = 0.94964
+      table q_j (ln-steps per unit gain): -0.9003, -0.3729, 0.3729, 0.9003; gain 0.068284
+score table K =  8: steady RMS 0.18123 (over log filter 0.9061); outer step 0.06401 a cycle; recovery 81.86, 228.8, 408.6; Fisher share 2*I_K = 0.98721 against sinc^2(pi/2K) = 0.98721
+      table q_j (ln-steps per unit gain): -0.9745, -0.8261, -0.552, -0.1938, 0.1938, 0.552, 0.8261, 0.9745; gain 0.065685
+score table K = 16: steady RMS 0.18035 (over log filter 0.9018); outer step 0.06464 a cycle; recovery 81.85, 227.5, 405.6; Fisher share 2*I_K = 0.99679 against sinc^2(pi/2K) = 0.99679
+      table q_j (ln-steps per unit gain): -0.9936, -0.9554, -0.8805, -0.7718, -0.6334, -0.4706, -0.2898, -0.09786, 0.09786, 0.2898, 0.4706, 0.6334, 0.7718, 0.8805, 0.9554, 0.9936; gain 0.065054
+log   table K =  2: steady RMS 0.2 (over log filter 1.0); outer step 0.05093 a cycle; recovery 87.0, 270.5, 496.6
+      table q_j (ln-steps per unit gain): -1.166, 1.166; gain 0.04367
+log   table K =  4: steady RMS 0.18779 (over log filter 0.9389); outer step 0.06609 a cycle; recovery 80.28, 222.4, 396.6
+      table q_j (ln-steps per unit gain): -1.917, -0.4153, 0.4153, 1.917; gain 0.034475
+log   table K =  8: steady RMS 0.19139 (over log filter 0.957); outer step 0.08627 a cycle; recovery 76.85, 186.9, 320.3
+      table q_j (ln-steps per unit gain): -2.624, -1.211, -0.6316, -0.1989, 0.1989, 0.6316, 1.211, 2.624; gain 0.032882
+log   table K = 16: steady RMS 0.1951 (over log filter 0.9755); outer step 0.108 a cycle; recovery 75.73, 165.3, 271.9
+      table q_j (ln-steps per unit gain): -3.32, -1.927, -1.391, -1.031, -0.7504, -0.5128, -0.2994, -0.09849, 0.09849, 0.2994, 0.5128, 0.7504, 1.031, 1.391, 1.927, 3.32; gain 0.032532
