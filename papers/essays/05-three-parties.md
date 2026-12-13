@@ -72,6 +72,18 @@ The truth lies off the centre by two ratios that no reading carries: how many of
 second party really is, and how many the third is. Amounts brought in from outside move the observer's amounts toward the
 true point. They do not redraw anything.
 
+**The triangle and the even weight** (OCT run 1, 13 December 2026; Tom: "run oct"). Lay the octant's directions on the
+triangle by sending each along its ray until it meets h + v + v₂ = 1, and ask what even weight the triangle then
+carries. It is dh dv/(h² + v² + v₂²)^(3/2): heaviest at the centre, 3√3 = 5.2 times its weight at a corner, and with a
+square root in it. On the line the same construction gives dh/(h² + v²), with no root; in four dimensions the root goes
+again. The sum is root-free in every even number of dimensions and pays a root in every odd one, ours among them. Space
+has a chart with no root all the same: the half-slope chart, which lays the front hemisphere on a disk with weight
+4 dt₁ dt₂/(1 + t²)², or the up share v, which is even on the sphere already (section 4's even-in-height sweep,
+Archimedes'). On either of them the octant's total comes apart into a rational 1 and the line's total: π is paid once,
+at the line's. Cut into equal pieces of the triangle, measured directions (4,441 gamma-ray bursts) lose what the
+triangle's uneven weight predicts, 0.035 to 0.067 bits a read; cut into equal pieces of solid angle, laid with no
+transcendental call, they lose nothing.
+
 *Demo: the sphere in the cube, step 7 (the triangle, the read's drawing at the centre and a true point beside it).*
 
 ---

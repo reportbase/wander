@@ -285,6 +285,14 @@ next, come back turned by the triangle's excess, its half-slope a fraction (Van 
 missing leftover seen in section 4. Curvature is local and needs no π; added up over the whole it is 4π, and that total is
 the sphere inferred. (*Reads and Writes* §8, "One pick, three surfaces, and where π enters".)
 
+**The chord in space** (OCT run 1). One more thing the plane does that space does not: on the line the chord, h + v = 1,
+carries the even weight with no root, dh/(h² + v²). Its counterpart in space, the triangle h + v + v₂ = 1, carries it as
+dh dv/(h² + v² + v₂²)^(3/2), with a root, and so does the sum in every odd number of dimensions; in every even number the
+root goes. What survives in space is the half-slope chart, 4 dt₁ dt₂/(1 + t²)², rational, the hemisphere a disk and its
+rim the median, on which the octant's total is a rational 1 times the line's. Computed to the last digit a float holds,
+that total took 12 to 13 points a side on the root-free charts, 23 on the triangle, and 7 in the sphere's own angles,
+which call a sine at every point: in space the read's road saves calls and the angles save points.
+
 ---
 
 ## 6. Which law a statement means

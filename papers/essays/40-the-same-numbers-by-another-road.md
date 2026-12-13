@@ -172,7 +172,9 @@ Even the total itself has two roads (SWD): integrated on the chord, each step a 
 computer holds in twenty points; by the round trip through the hemisphere, halved, it is still 0.014 (about 0.9%) off at
 forty. The
 same number, a completion on both (R1639); the chord's road needs no root, no transcendental call and no second
-hemisphere.
+hemisphere. In space the chord itself pays a root, and the root-free road is the half-slope chart, reaching the octant's
+total in 12 to 13 points a side against the sphere's angles' 7, with no call where the angles call a sine at every point
+(OCT): the same number, the read's road cheaper in calls, the DHV's in points.
 
 **Questions (Q): each answers its own.** The read's middle of the turn is the median, slope 1, fixed by the exchange; the
 DHV's is the mean angle π/4, whose slope is also 1 on the line, though on the sphere the two part by 10%. A flock's order
