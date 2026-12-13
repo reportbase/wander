@@ -1205,7 +1205,7 @@ Cauchy" is only the name for a density: the read's over its directions, from an 
 from the inverse square. Both are a/(2π(a² + ρ²)^(3/2)) on a plane, for different reasons resting on one premise,
 evenness from a point (R1184), and the shared form is why they compose (CRC); "the same for a look and a pull" (R1195,
 R1234) means that. Observing gravity is a read of its payload: a plumb line or a bent ray shows the look the whole
-sphere's columns summed at a place, reaching one hemisphere as directions. The third column is still the payload's geometry's home (R1640–R1642; Tom: "but
+sphere's columns summed at a place, reaching one hemisphere as directions. The third column is where the second gets its geometry (R1640–R1642; Tom: "but
 look at what the dhv, it gives mass the geometry, by accounting for both hemispheres."): gravity's column is a sum over
 both hemispheres held by no one, which a read never meets as a thing; the DHV holds both hemispheres as one sphere and
 gives that sum a centre, a size and a place, mass with a geometry, general relativity the furthest case (R1626). It
