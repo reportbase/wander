@@ -773,3 +773,5 @@ tested on measured data or exact mathematics; pages and engine work only where t
   97, 88, 76, 54). Run 1's diagnosis held as a prediction; SPN.
   Essay 40 carries TTC (13 Dec 2026, Tom: "add TTC to the physics paper's essay"): §2's "A collision from inside", and in
   §4 the one need on the read's side, the mass carried in; its card in `essays.html` too.
+  `ttc.html` (13 Dec 2026, Tom: "make it a page", then "add the TTC page to the demos list"): TTC's runs 1 and 2 as a page, the
+  record's numbers typed in from `runs/ttc/`; linked from essay 40's card and `demos.html`. A record, not a test: it plays nothing.
