@@ -791,3 +791,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   With no slope nothing is read again: the fifteen reference shots the same, `scaleTest(4, refShots())` bit for bit. On the
   tilt table the steady hand's mean clear on 20 boards a level is 6.3, 7.7, 8.5, 8.5, 9.4 s (6.9, 8.8, 10.0, 9.4, 11.1 before),
   and the held heap and its levelling are as quiet as after the cushion's fix. Copied to games verbatim.
+  BXD plan (13 Dec 2026, Tom: "so physics engineens use shv just not completely?", then "write the plan for counting Box2D's
+  angles"): `plans/bxd-plan.md`. A census of Box2D v3.1.0's `src/` and `include/box2d/`: transcendental calls (inner or edge,
+  by a rule fixed first, with a blind second reading), angles and pairs held, length and time tolerances as ratios of a
+  declared unit or amounts, and where mass comes from. Predictions B1–B7, kill KB. Not run.
