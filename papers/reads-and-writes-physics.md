@@ -2569,9 +2569,13 @@ carrying depends on the path it is measured (Aharonov–Bohm; Berry's phase, BWL
 and the relational part is lost (Bartlett, Rudolph and Spekkens 2007). Where the reading stops: entanglement's
 correlations break every local hidden-variable model, and no framing moves those numbers; TSR and BNT reproduced them
 on the stage, which makes them plainer to state, not less so. R1615 holds (no chart-free number changes) and R1627
-holds (the SHV is not called preferred in quantum mechanics until measured there). Not yet checked: a fixed list of the
-textbook paradoxes, each classed before looking as a demand for a value or total the read lacks, a stage feature with no
-added rule, or a number no framing touches. [reading]
+holds (the SHV is not called preferred in quantum mechanics until measured there). Checked on a fixed list (QCL,
+`plans/qcl-plan.md`): Wikipedia's sixteen quantum paradoxes, bins and rule fixed first, classed by Claude and by a blind
+second classifier. Both put seven in a demand the read cannot meet or the stage (the double slit, EPR, Mott, Schrödinger's
+cat, the quantum Cheshire cat, interaction-free measurement; Aharonov–Bohm) and six in numbers no framing touches (Bell,
+extinction, Klein, uncertainty, Hartman, Scharnhorst); they part on Hardy, quantum Zeno and Wigner's friend, each of
+which Claude put in the first two bins and the blind classifier among the numbers. The test's agreement condition was
+killed, so "much" is narrowed: about seven of sixteen dissolve under the rulings as they stand. [reading, tested]
 
 ### 13.4 What the seams show, and the DHV's flaws
 
