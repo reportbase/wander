@@ -822,3 +822,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   vantages paragraph, §6.4.2 after the table of the three densities (the DHV gives the payload's sum a geometry, a
   vantage on it, never it), §7.1 (parallax the second level) and §13.4 (a bullet, "It gives mass a geometry", after
   R1635's).
+  R1640–R1642 applied to SPN (13 Dec 2026, Tom: "apply the rulings to SPN"): a dated note in "The core insight", under item
+  7 (the construction of 6 is reads synthesized; the holding of 5 is writes measured directly, with mass and two
+  hemispheres, the DHV giving that mass a geometry), and one under R890 (the DHV no read and no write, but not unrelated to
+  writes). The R-entries themselves were written with the rulings.
