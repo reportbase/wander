@@ -2051,6 +2051,14 @@ Galactic disc: foci within 10° of the plane hold 0.366 of their stars in the ne
 a factor 2.0, the stage's share met near 35° of latitude. A reproduction (the even sky's law; the latitude gradient of
 star counts, Bahcall and Soneira 1980): the stage is the average over foci, the paint is what one focus has.
 
+What the same two data sets give a read in bits (BIT, `plans/bit-plan.md`, predictions committed before the script;
+R1644). Laid in K slots that each hold 1/K of the turn's heat, edges tan(jπ/2K), fixed by K before any value is seen,
+LIGO's strain ratios and KiDS's shapes carry log₂ K bits a read to within 3·10⁻⁵ and 2.6·10⁻⁴ bits for K = 2 to 64; at
+K = 2, the corner alone, one bit to the fifth place. The same K on the chord's even slots, h = j/K, costs 0.030 and 0.031
+bits at K = 64 (the exact 0.0310, a bound for every K), and on slots doubling in slope 2.80 bits. A reproduction: equal
+slots carry the most bits (the quantile quantizer); what it adds is where a read's K goes on measured directions (R1628),
+§13.3. [data]
+
 ## 10. Many bodies [simulation]
 
 Each simulation here is checked against a referee that computes the known physics directly.
@@ -2535,6 +2543,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | A direction held as two shares | the chord h + v = 1, h = 1/(1 + s): no root, no V; the turn's weight on it dh/(h² + v²), rational, median at the corner | the arc h² + v² = 1, a square root a direction, V = H declared; the weight the even angle | N | FRM, R1617 |
 | Where π is paid | once, at a declared total: every coordinate (s, h, t) and the weight rational | at every point: the angle θ = arctan s, the weight flat | N | FRM part D, R1619 |
 | The total itself, evaluated | on the chord, ∫₀¹ dh/(h² + v²), each node a rational evaluation: float64's rounding at n = 20 Gauss–Legendre nodes (12 split at the corner), the error falling by (1 + √2)⁻² a node; in exact rationals Simpson at m⁻⁶, no π, root or float; still a completion (R1639) | the round trip, the hemisphere's arc ∫₋₁¹ dx/√(1 − x²) halved, singular at both ends: 1.4·10⁻² off at n = 40, about 1/n; or π/2 taken as a library constant | N | SWD |
+| A read's capacity, in bits | K slots of equal heat carry log₂ K by their equality, a ratio, no total; the Cauchy's slots fixed by K reach it on data (within 3·10⁻⁵ to 2.6·10⁻⁴ bits); the chord's rational slots cost 0.031 at most; for K = 2ⁿ the edges laid from the corner by half-angle steps, no π | the entropy of a normalized density, the total declared to normalize; equal-angle slots laid by jπ/2K, π at every edge | N | BIT, R1644 |
 | A boost | the slope β, the Doppler σ or the light-cone share, rational; boosts multiply σ; no total, so no π | the rapidity added, a logarithm a boost | N | HYP |
 | A drone's attitude, from the gyro | the Cayley step or MRPs: no root or trigonometric call a step, the shadow switch the exchange; agrees with the exponential 10³–10⁴ times below the gyro's error | the quaternion exponential: four calls a step (two roots, a sine, a cosine) | N | DRN |
 | Particles filling the polar direction | the detector's chord h = (1 − cos θ)/2 and η = −ln t, the log of the half-slope; the plateau is the boost's weight 1/(2hv), read in η without conversion; a p–Pb frame is the Doppler factor 104/41 | the polar angle θ and the rapidity, a logarithm; the frame shift 0.465 | N | RAP |
@@ -2580,6 +2589,9 @@ chord's ends. Every route, the library's constants included, ends on the same fl
 not change, the route does, and the chord's needs no root, no transcendental call and no second hemisphere. The total is
 a completion on every route (R1639). Both kills (W4, W5) fell on the chord's side, faster than predicted; the
 substitution and the quadrature theory are classical. Kind N. [exact]
+
+*A read's capacity, in bits* (BIT, `plans/bit-plan.md`, `runs/bit/`; R1644). A read of capacity K leaves a write recorded in 1 to log₂ K bits; K slots of equal heat carry log₂ K by their equality to one another, so the count needs no total, where an entropy of a normalized density needs the total declared. On §9's two data sets (LIGO |L/H|, KiDS |e₂/e₁|) the Cauchy's slots, tan(jπ/2K), fixed from K alone, came within 3·10⁻⁵ and 2.6·10⁻⁴ bits of log₂ K for K = 2 to 64; the chord's slots, j/(K − j), rational with no root and no π, cost a bounded 0.03 bits (exact limit 0.0310378, met within 0.001); slots doubling in slope lost 2.80 bits at K = 64. For K a power of two the Cauchy's edges lay from the corner by half-angle steps, one square root each and no transcendental call, within 12 ulps of tan(jπ/2K); the predicted 10⁻¹²-bit match of counts was killed on KiDS by 553 slopes exactly 1, where the π-free corner is exactly 1.0 and the edge built from π one ulp low. A reproduction (equiprobable slots carry the most bits: the quantile quantizer); kind N, what each needs. [data]
+
 
 *The present and the carried* (VSK, R1597, R1605, R1609). A flock's order, a potential and a mean are carried
 quantities: each needs a record or a far end, which a read, present-tense, does not hold. The read has the step, the
