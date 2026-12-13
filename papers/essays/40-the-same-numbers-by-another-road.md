@@ -169,7 +169,8 @@ other did not. Once it is the read that needs more. The pool engine's (h/v)³ is
 material, so a small ball given a big ball's mass must have that mass carried in, as an amount the read does not hold.
 Without it the push parts from the textbook's by exactly 2/1.343 (TTC). The DHV has the mass by declaration.
 Even the total itself has two roads (SWD): integrated on the chord, each step a fraction, it reaches the last digit a
-computer holds in twenty points; by the round trip through the hemisphere, halved, it is still 1.4% off at forty. The
+computer holds in twenty points; by the round trip through the hemisphere, halved, it is still 0.014 (about 0.9%) off at
+forty. The
 same number, a completion on both (R1639); the chord's road needs no root, no transcendental call and no second
 hemisphere.
 
