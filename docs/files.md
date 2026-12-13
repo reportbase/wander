@@ -988,3 +988,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   13 Dec 2026, OCT run 1 read again (Tom: "yes"): the simplex weight recorded as classical (the hyperplane solid-angle
   element p·dA/r^d) in the plan's dated note, the runs file §12 and the physics paper §12.3 and §13.3, with O4's cause
   read as physics (u·dΩ and the face flux root-free on the simplex). SPN "OCT run 1, read again".
+  13 Dec 2026, the BTL run 2 plan (Tom: "yes"): `plans/btl2-plan.md`, K = 4, 8, 16 slot readers with a score table and
+  a log table, run 1's two fixes, a fresh seed; `runs/btl2/predict.py` and `predict.txt` hold the predictions (steady
+  RMS, outer steps, mean-drift recoveries; 2I_K = sinc²(π/2K) exactly). Kill KB2. SPN "The BTL run 2 plan". Nothing
+  run.
