@@ -197,7 +197,7 @@ its default tools: what they cost, what they declare, and where they answer wors
   exact on integer turns (SHX, SHS).
 - *It calls transcendentals a read does not:* 13 a pool shot (PSV), 3 a flock's particle-step (VSK), four a drone's
   attitude step, each giving the same answer to rounding.
-- *It pays π at every point.* The angle flattens the weight by making its coordinate an inverse-trigonometric function of the slope, transcendental at every nonzero rational slope (Lindemann–Weierstrass; home, s = 0, the one exception; R1619); a share needs the
+- *It pays a transcendental at every point.* The angle flattens the weight by making its coordinate an inverse-trigonometric function of the slope, transcendental at every nonzero rational slope (Lindemann–Weierstrass; home, s = 0, the one exception; R1619); a share needs the
   whole declared; a boost adds a logarithm where slopes multiply rationally (HYP).
 - *It declares without naming.* Trigonometry rests on V = H (R1577); gravity's Green's function holds the whole sphere
   from no standpoint, with 4π built in, where each face reads its own hemisphere (SHF).

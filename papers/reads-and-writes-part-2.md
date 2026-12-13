@@ -1475,7 +1475,7 @@ but evaluating it needs the arctangent or a limit, so the total is still a compl
 angle's chart names π/2; writing it 1.5707963… renames it and does not remove π. What a read has free is that there is a whole, split in equal halves at the
 corner, and that near and far, s and 1/s, multiply to 1; how much the whole is, Ω, is a completed sum. That is the
 exact sense of "Ω is the price", above: a read never pays it because a read never needs the value; the SHV,
-totalling on the chord, pays π once, at the total, where the DHV's angle pays it in the coordinate at every point, an inverse-trigonometric function of the slope (R1619, R1639).
+totalling on the chord, pays π once, at the total, where the DHV's angle pays a transcendental in the coordinate at every point, an inverse-trigonometric function of the slope, a rational multiple of π only at s = 0 and 1 (Niven) (R1619, R1639).
 
 So there are a read and a count, both the standpoint's own, and the classical statement set beside them for comparison. A read has slopes, the corner and equal halves; it uses no total and tends to no limit, since it is the whole density map at once, never a sweep gone some way toward the vertical (R1591, R1584). A count
 is of a walk actually made, and any such walk is finite, so a count holds fractions: 11/7, 355/226, a series
