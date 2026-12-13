@@ -126,6 +126,11 @@ and the whole of it is Wallis's product:
 
 Wallis's product is usually quoted as "π/2". It was Ω all along.
 
+*13 December 2026 (SWD).* A third route stays on the chord, ∫₀¹ dh/(h² + v²) with v = 1 − h, the vertical an end. Each
+point of a quadrature there is a fraction, and the total comes to the last digit a computer holds in twenty points of
+Gauss–Legendre, twelve split at the corner. The round trip, the hemisphere's arc ∫₋₁¹ dx/√(1 − x²) halved, is still 1.4%
+off at forty points. The same number by every route, and a completion by every route (R1639); only the cost differs.
+
 ## 3. Ω times its reciprocal
 
 *Reads and Writes* has two constants, π/2 and 2/π, and their product, 1. In the new letter they are Ω and 1/Ω, and

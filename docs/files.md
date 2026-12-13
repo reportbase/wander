@@ -834,3 +834,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   its §9 (the predictions, the numbers, the two kills and their causes).
   SWD in the physics paper (13 Dec 2026, Tom: "add the SWD comparison to the physics paper"): §13.2 gains a row, "The
   total itself, evaluated" (kind N), after "Where π is paid", and §13.3 "The total by two routes".
+  SWD in the essays (13 Dec 2026, Tom: "add the SWD comparison to the essays"): essay 41 §3 gains "The route, not the
+  number"; essay 21 §2 a dated note beside Gregory–Leibniz and Wallis (a third route, on the chord); essay 40 §4 a
+  sentence in the needs seam.

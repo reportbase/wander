@@ -93,6 +93,18 @@ The classical routes to π are the same pieces, each in one chart:
   1/239 away and the result is (120·239 − 119)/(119·239 + 120) = 28561/28561, which is exactly 1: the corner, reached in
   whole numbers with no angle and no integral. π/4 enters only when the corner's share of the total is named.
 
+**The route, not the number** (SWD; Tom: "good example is pi/2.   integrates a full hemisphere that divided it by 2.   it
+works, but it might be better to integrate the sweep directly, without the round trip into a full hemisphere", then
+"right, the result does not change just the route to it"). The total can be reached two ways. The usual one goes round
+by the hemisphere: integrate the arc across it, ∫₋₁¹ dx/√(1 − x²), and halve. The direct one stays on the chord:
+∫₀¹ dh/(h² + v²), with v = 1 − h. Put the same rule (Gauss–Legendre) to both and they part sharply. On the chord every
+step is a fraction, with no root and no transcendental call, and the error shrinks about sixfold with each point
+added: twenty points reach the last digit a computer holds, twelve if the chord is split at the corner. The round trip's
+integrand blows up at both ends of the hemisphere, and at forty points it is still wrong in the second digit, improving
+only as one over the number of points. Done in exact fractions, Simpson's rule on the chord closes in faster than the
+textbook says, because the chord's integrand flattens at both its ends. Every route ends on the same number. The
+arrangement changes the cost of the road, not where it ends, and the total is a completion either way (R1639).
+
 ## 4. The pieces in action
 
 Put together, the package reads like this. Two unit relations and a 1, in four forms decided by how the parts stand. One
