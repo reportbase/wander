@@ -99,4 +99,31 @@ new run with its own predictions.
 
 ## Runs
 
-Not run.
+### Run 1 (13 December 2026, Tom: "yes, run BXD")
+
+`runs/bxd/count.py`, `run1-raw.txt` (the script's listing), `run1.txt` (the tallies and verdicts). Box2D v3.1.0, commit
+d5935a7a, by a shallow clone of the tag rather than the archive (the archive was refused by the session's proxy); sha256 of
+the counted `src` and `include` in `run1.txt`. Kill **KB killed**, by B3 and B4. B1, B2, B5, B6, B7 not killed.
+
+| | Prediction | Found | Verdict |
+| --- | --- | --- | --- |
+| B1 | rotation a pair, stepped with no T | `b2Rot`, stepped by adding h·ω·q⊥ and normalising | not killed |
+| B2 | contacts hold no angle | no T, no angle in the contact solver, manifolds, narrow phase; the TOI sweep interpolates the pair | not killed |
+| B3 | ≥ 80% of T sites edge, inner only in joints | 7 of 16 edge (44%); all 9 inner in joints | **killed** (first clause) |
+| B4 | pairs ≥ 3 × angles | 46 against 34 (1.35); 2.1 by the script's pattern | **killed** |
+| B5 | ≥ 80% of length constants ratios | 4 of 4 multiples of `b2_lengthUnitsPerMeter` | not killed |
+| B6 | ≥ half of time constants amounts | 1 of 1 (sleep time 0.5 s); no time unit declared anywhere | not killed |
+| B7 | mass from size | density × area for every shape (a circle's with π); given only on a body | not killed |
+
+The blind second reading of the 16 sites agreed on all 16.
+
+What it shows, as the plan's third case has it: the pair is not the whole of the engine's practice. It is the whole of it
+where bodies move and contacts are solved (B1, B2): no angle there, and no trigonometric call anywhere in the library, the
+two conversions being Box2D's own rational and polynomial approximations. But angles are held, and compared every step,
+in the joints: a revolute joint's limits, springs and reference angle, a weld's and a prismatic's angular error, each
+taken from the pair by `b2RelativeAngle` on every solve. That is where a writer states an angle (a hinge's range in
+radians), and Box2D keeps it as an angle rather than turning it into a pair once, as the pool engine does (R1604). So
+Claude's reading, "engines hold directions as pairs and keep the DHV's standpoint", is too strong as stated: true of the
+contacts and the bodies, not of the joints. The rest held: lengths scale by one declared unit and time does not; mass is
+made from size with the material declared as a density, the SHV's (h/v)³ with the density carried in, and a circle's
+mass carries π, the DHV's total of the disc. A census of one engine's code; nothing about physics.
