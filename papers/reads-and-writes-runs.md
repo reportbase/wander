@@ -575,3 +575,32 @@ measured directions in K = 2 … 64 slots laid three ways (the Cauchy's, tan(jπ
     Cause, found after: 553 KiDS slopes are exactly 1 (float32 shapes with |e₁| = |e₂|); the laid corner is exactly 1.0,
     numpy's tan(π/4) 0.9999999999999999, so those 553, and only they, counted on opposite sides.
 
+## 11. From the central hypothesis: one bit a cycle, closed into a loop (BTL)
+
+`plans/btl-plan.md`, `runs/btl/btl.py`, `runs/btl/run1.txt`, `runs/btl/approach.py`; SPN "BTL run 1", R1644, R1645.
+Predictions first. A reader of capacity K = 2 reads one bit a cycle (the arriving amount above or below its thumb) and
+moves its pivot one step, H·α or H/α, its state a counter; against the log mean, the constant-gain log filter and the
+turn's rational score, on BIT run 1's slopes (LIGO 2,080,768, KiDS 597,661) with the scale V\* injected across ten
+decades, still (blocks of 1,000) and jumping (±1, ±5, ±10 decades, 36 jumps).
+
+- Run 1 (13 Dec 2026, Tom: "run the btl plan"): kill KBT killed, by L7 on both streams; L6 not killed.
+  - L1, amounts fail: the mean of x 1.93 and 1.75, the linear filter 1.67 and 1.61, never within σ. Not killed.
+  - L2, the log mean 0.0497: 0.0491 and 0.0528. Not killed.
+  - L3, the sign rule ties the log mean: 1.024 (LIGO); 0.898 on KiDS, the sign rule better, 0.002 past the band. Killed on
+    KiDS. Cause, found after: about 3% sampling error in each RMS over 597 blocks, and KiDS's 553 exact ties at s = 1
+    putting mass at the median.
+  - L4, the rational score at gain 2/n: 2.605 and 1.106 of the log mean against 0.85–0.95. Killed. Cause, found after: at
+    n = 1 the rational update is exactly H₁ = x₁²/H₀, a jump of 2Y₁ a bounded score at gain 2/n cannot undo (16 LIGO
+    blocks, 3 KiDS); started at 2/(n + 10), not planned, 0.905 and 0.849.
+  - L5, the fixed-step wander √(πδ/4): within 2% at δ = 0.01 and 0.05 on both. Not killed.
+  - L6, the tie at equal τ (σ = 0.2): 1-bit over log 1.013 and 0.993, rational over log 0.909 and 0.901 (0.900
+    predicted). Not killed.
+  - L7, the recoveries: the log filter within 20% at every size; the 1-bit loop at five and ten decades; the 1-bit loop at
+    one decade (78, 92 against 41) and the rational score at one and five decades outside. Killed. Cause, found after: the
+    plan took each loop at full step to the target; with the mean drift near it, δ·(2/π)·gd(e) and η·E[tanh(Y − e)],
+    the integrals give 87, 271, 497 (1-bit), 82, 227, 405 (rational), 75, 125, 146 (log), within 17% of every recovery
+    measured. The 1-bit loop is never the faster at σ = 0.2.
+  - L8, the counts: per cycle the 1-bit loop and the rational score no transcendental call and no square root, the log
+    filter one ln. Not killed. The 1-bit counter reached 464 and 466 steps against the script's band of 463.9 (452.1 plus 3σ
+    of wander; the plan gave no number). Killed at that band; the excess is the expected largest wander over 111,000 cycles.
+

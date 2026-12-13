@@ -1,0 +1,75 @@
+BTL run 1: one bit a cycle, closed into a loop (plans/btl-plan.md)
+Track 2 matched at sigma = 0.2: delta = 0.05093, tau = 30.843, g = 0.03242, eta = 0.06485; jumps (decades) [1, -1, 5, -5, 10, -10] x 6, 3000 cycles apart
+predicted: A2 0.0497; A5 0.0886 (0.01), 0.1982 (0.05); recoveries {'1-bit': {1: 41, 5: 222, 10: 448}, 'log': {1: 75, 5: 125, 10: 146}, 'rational': {1: 32, 5: 174, 10: 352}}
+
+LIGO 1258000000: H1 sha256 1de4aa92ace306652da8c9d2143f37fd0a8142df9a37e5722705858b09ebbe45
+LIGO 1258000000: L1 sha256 80c78cc647010480fea23b078f68b8b9cad945f477f783dfa481200c6fe435dc
+LIGO: 2080768 slopes |L/H| (whitened as FWD, IQR-scaled)
+LIGO: 2080768 slopes, median m = 0.99833; f(0) of ln s against 1/pi: 0.9981 (1 = the turn)
+  Track 1 (2080 blocks of 1000, shuffled): RMS of e at n = 1000
+    A1 mean of x       1.9288   L1 (> 1)                    holds
+    A2 mean of ln x    0.0491   L2 (0.0497 +-10%): ratio 0.989  holds
+    A3 sign rule       0.0503   L3 A3/A2 = 1.024 (1 +-10%)       holds
+    A4 rational score  0.1280   L4 A4/A2 = 2.605 (0.85-0.95, 0.900) KILLED
+    A5 1-bit d=0.01    0.0894   L5 (0.0886 +-10%): ratio 1.009  holds   (counter vs float: 3.6e-15)
+    A5 1-bit d=0.05    0.2013   L5 (0.1982 +-10%): ratio 1.016  holds   (counter vs float: 1.8e-15)
+  Track 2 (shuffled): steady RMS (cycles 1000-3000 after each jump); median recovery to |e| < 0.2 at 1, 5, 10 decades
+    1-bit     steady 0.2064   recovery   77.5  262.0  491.0   (predicted 41, 222, 448)
+    log       steady 0.2037   recovery   76.5  118.0  132.5   (predicted 75, 125, 146)
+    rational  steady 0.1851   recovery   74.0  212.5  401.5   (predicted 32, 174, 352)
+    linear    steady 1.6730   recovery 3001.0 3001.0 3001.0
+    1-bit counter k over the run: -16 to 464 (ten decades = 452.1 steps)
+    L6: 1-bit/log 1.013, 1-bit 0.2064, log 0.2037, rational/log 0.909  holds
+    L1: linear steady 1.6730 (> 0.6)  holds
+    L7: recoveries within 20%: outside: 1-bit 1 dec 78 vs 41; rational 1 dec 74 vs 32; rational 5 dec 212 vs 174  KILLED
+    L8 k range: |k| <= 464 (452 plus three sigma of wander)  KILLED
+  Track 2 (time order): steady RMS (cycles 1000-3000 after each jump); median recovery to |e| < 0.2 at 1, 5, 10 decades
+    1-bit     steady 0.2126   recovery   93.5  264.0  488.0   (predicted 41, 222, 448)
+    log       steady 0.2090   recovery   68.0  133.0  132.5   (predicted 75, 125, 146)
+    rational  steady 0.1898   recovery   78.5  214.0  401.5   (predicted 32, 174, 352)
+    linear    steady 1.5845   recovery 1512.5 3001.0 3001.0
+    1-bit counter k over the run: -16 to 465 (ten decades = 452.1 steps)
+  Counts per cycle (transcendental calls, square roots), 20,000 cycles, scalar: 1-bit 0.00, 0.00, log 1.00, 0.00, rational 0.00, 0.00
+    L8 counts  holds
+
+KiDS G9: rows 0-599999 sha256 91d89ea8ed066e7e82c436ce087f96c3369adda29ede7aa97226111687290020
+KiDS: kept 598791 (weight > 0, fitclass = 0), 1130 dropped for an exact 0; 597661 slopes |e2/e1|
+KiDS: 597661 slopes, median m = 1.00188; f(0) of ln s against 1/pi: 1.1717 (1 = the turn)
+  Track 1 (597 blocks of 1000, shuffled): RMS of e at n = 1000
+    A1 mean of x       1.7499   L1 (> 1)                    holds
+    A2 mean of ln x    0.0528   L2 (0.0497 +-10%): ratio 1.064  holds
+    A3 sign rule       0.0474   L3 A3/A2 = 0.898 (1 +-10%)       KILLED
+    A4 rational score  0.0584   L4 A4/A2 = 1.106 (0.85-0.95, 0.900) KILLED
+    A5 1-bit d=0.01    0.0875   L5 (0.0886 +-10%): ratio 0.987  holds   (counter vs float: 3.6e-15)
+    A5 1-bit d=0.05    0.1993   L5 (0.1982 +-10%): ratio 1.006  holds   (counter vs float: 1.8e-15)
+  Track 2 (shuffled): steady RMS (cycles 1000-3000 after each jump); median recovery to |e| < 0.2 at 1, 5, 10 decades
+    1-bit     steady 0.2041   recovery   92.0  263.0  489.0   (predicted 41, 222, 448)
+    log       steady 0.2056   recovery   68.0  114.5  131.5   (predicted 75, 125, 146)
+    rational  steady 0.1853   recovery   96.0  228.0  385.5   (predicted 32, 174, 352)
+    linear    steady 1.6134   recovery 3001.0 3001.0 3001.0
+    1-bit counter k over the run: -16 to 466 (ten decades = 452.1 steps)
+    L6: 1-bit/log 0.993, 1-bit 0.2041, log 0.2056, rational/log 0.901  holds
+    L1: linear steady 1.6134 (> 0.6)  holds
+    L7: recoveries within 20%: outside: 1-bit 1 dec 92 vs 41; rational 1 dec 96 vs 32; rational 5 dec 228 vs 174  KILLED
+    L8 k range: |k| <= 464 (452 plus three sigma of wander)  KILLED
+  Track 2 (time order): steady RMS (cycles 1000-3000 after each jump); median recovery to |e| < 0.2 at 1, 5, 10 decades
+    1-bit     steady 0.2047   recovery   81.5  259.0  496.0   (predicted 41, 222, 448)
+    log       steady 0.2035   recovery   74.0  121.5  136.0   (predicted 75, 125, 146)
+    rational  steady 0.1840   recovery   74.5  225.0  396.0   (predicted 32, 174, 352)
+    linear    steady 1.5836   recovery 3001.0 3001.0 3001.0
+    1-bit counter k over the run: -15 to 468 (ten decades = 452.1 steps)
+  Counts per cycle (transcendental calls, square roots), 20,000 cycles, scalar: 1-bit 0.00, 0.00, log 1.00, 0.00, rational 0.00, 0.00
+    L8 counts  holds
+
+Verdicts:
+  L1a: LIGO holds, KiDS holds
+  L2: LIGO holds, KiDS holds
+  L3: LIGO holds, KiDS KILLED
+  L4: LIGO KILLED, KiDS KILLED
+  L5: LIGO0.01 holds, LIGO0.05 holds, KiDS0.01 holds, KiDS0.05 holds
+  L6: LIGO holds, KiDS holds
+  L1b: LIGO holds, KiDS holds
+  L7: LIGO KILLED, KiDS KILLED
+  L8k: LIGO KILLED, KiDS KILLED
+  L8c: LIGO holds, KiDS holds
+Kill KBT (L6 or L7 failing on either stream): KILLED
