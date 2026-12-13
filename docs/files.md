@@ -886,3 +886,18 @@ tested on measured data or exact mathematics; pages and engine work only where t
   held (a square root a half-angle step, no transcendental call, within 12 ulps of numpy) but 553 KiDS slopes are exactly
   1 (float32 shapes with |e₁| = |e₂|), and the laid corner, exactly 1.0, and numpy's tan(π/4), one ulp low, put them on
   opposite sides: entropies off by up to 2.8·10⁻⁵ bits against 10⁻¹² predicted. The π-free edge was the exact one.
+  R1643 and where R1643, R1644 and BIT went (13 Dec 2026, Tom: "the sweep is the bit, the smallest thing.", "what I'm
+  driving at is the idea that sweep is one synchronous and complete, its its not iterated or indexed, like the arctangent
+  implies.    That the sweep is the bit of observation and can't be sub-divided.", then "yes", and "apply to …" for each
+  file): R1643 in SPN and CLAUDE.md, the sweep the unit of observation, given whole, not iterated or indexed, and
+  indivisible (no part of it is a sweep: a piece loses home or the horizon and the exchange that fixes the corner); its
+  ends a bit's 0 and 1, the bit a write's unit; in log-odds its weight the hyperbolic secant, Jeffreys's arcsine at twice
+  the scale (the half angle of the Bloch sphere); the assembly only. Applied to *Reads and Writes* (§3 "The sweep is the
+  unit of observation"; the central hypothesis, "The sweep and the bit: the cycle at its smallest" and "One cycle,
+  operationally: the sweep in, bits left"; the claims table; `reads-and-writes-runs.md` §10, BIT), the physics paper (§2
+  "The sweep, one unit"; §8.1 "The qubit is a sweep with named ends; a measurement meets it as a bit", with the factor of
+  two as the half angle; §9's closing paragraph and §13.2–13.3 "A read's capacity, in bits", kind N; references Jeffreys
+  1946, Wootters 1981), the essays (01 "The sweep and the bit" and "One cycle in bits"; 16 §10 "What K holds, in bits";
+  21 §2 a note; 33 §19; 41 §2 "One sweep, not divided" and a paragraph in bits), SPN's body (notes under "Where the two
+  numbers come from" and the core insight's item 7) and CLAUDE.md (the R1643 line; the R1644 line with BIT's numbers and
+  the lesson of B5's kill, exact ties at edges a symmetry fixes).
