@@ -111,7 +111,7 @@ for and not found are marked (R1530).
 | The engines (pool, swarm, Boris step, Sedov–Taylor on a logarithmic scale) | Reproduction [simulation, data]; the Boris step as tangent addition Searched | physics §10 |
 | The read–write cycle is what happens in the world | Hypothesis; its handle the tick's bound, Checked (TCK: Mercury, the double pulsar) | "The central hypothesis" |
 | One cycle operationally: a read of capacity K leaves a write recorded in 1 to log₂ K bits; the Cauchy's slots use it all | Reading (R1644); the capacity Checked [data] (BIT run 1: LIGO, KiDS), a reproduction; the π-free lay of the slots killed in its letter (B5) | "One cycle, operationally"; runs §10 |
-| Where the SHV is preferred, at the size measured | Checked [simulation, data], each at its size (R1627); elsewhere ties | "Where the SHV is preferred" |
+| Where the SHV is preferred, at the size measured, and where the DHV is the route used | Checked [simulation, data], each at its size (R1627); elsewhere ties; the DHV the route used where a figure is held whole (nonlinear gravity, a share of a declared whole, a carried average, mass) | "Where the SHV is preferred", "Where the DHV is the route used" |
 
 A passage written before this key that carries no tag is to be read by this table; where it seems to claim more than its row
 allows, the row stands.
@@ -866,7 +866,7 @@ count of directions, a description.
 *Whose writes.* A write belongs to whoever made it. The painting, everything there is to read, never stops being painted,
 so every read meets it as it is now; that is why reads are always current, while each read's continuity, its heat, is the
 geometry's. What an observer sets down about the painting (a count, a measured amount, a record kept) is the observer's
-write, not the painting's. And the painting reads and writes too: each thing in it reads its surroundings at its own place (R1632; R1435's take) and from that writes its own state (§7, "A single vantage and the DHV, side by side": each thing
+write, not the painting's. And the painting reads and writes too: each thing in it reads its surroundings at its own place (R1632) and from that writes its own state (§7, "A single vantage and the DHV, side by side": each thing
 carries its own state). A stone's size is the stone's write. There is no write without a read first (R1317, R1435, R1632, reversing R1088's "a write needs no
 read"): the stone's state is what its read of its surroundings wrote. Things without life read too, but differently: they turn no look, aim at nothing and keep nothing (R1632). How is open; one reading, untested, is the inverse square's form, each source's share of the thing's sky times
 that source's amount (below, "A flight, many writes"). So it goes on without end: a read meets the writes of another, which were written from that one's read of yet another's writes. No one holds the whole; each holds its own
@@ -1865,8 +1865,7 @@ computes (R1454).
 
 **Picking a point picks a sweep.** (R1590; Tom: "Should we call the trace the sweep. Seems like we are not so much
 picking a point as pickimg our sweep, centerrd at the selected point."; then "Yes. A sweep is a sweep of densities.
-Observation fills that sweep off densities with light, but it could anything as proved by the array examples.") The
-trace is the sweep. What a read picks is not one point on a sweep but the sweep itself, the whole density map,
+Observation fills that sweep off densities with light, but it could anything as proved by the array examples.") What a read picks is not one point on a sweep but the sweep itself, the whole density map,
 centred on the pick: the pick sets the Cauchy's centre and the thumb its width (m + iγ, "The standpoint and its closure", above). "Take any point; from it
 pick another" stands (R1156); what the pick gives is a sweep. The picked point is the sweep's centre, never itself
 called the sweep, since a read is never one point on its map (R1540). And a sweep is a sweep of densities, with
@@ -2305,7 +2304,7 @@ R230), and a step taken between them is the write (§7.1 of the physics paper); 
 not the pivot, and gives none (R1595). How a reader holds its pivots, a link carried or a step taken, is its adaptation,
 not the geometry's and not the universe's: the stage is laid by any two points taken, whoever takes them (R1560).
 
-*One cycle, one stage, many plays* (R1484; review 7; since R1632 one cycle). The read is the stage to various plays (R1632; Tom: "why call it take, its just a read of a payload", then "yes.   read is the stage to various plays,"). What R1484 set apart as a take, failing every test that defines a read (D2: no face, both hemispheres, a sum, moved by scaling), fails them in its payload, not in its read: a pull is its parts' faced reads with their payloads summed, and the faces cancel in the sum (R1621, R1624). So the hypothesis is one **read–write cycle**, played two ways, kept apart where the plays differ:
+*One cycle, one stage, many plays* (R1484; review 7; since R1632 one cycle). The read is the stage to various plays (R1632; Tom: "why call it take, its just a read of a payload", then "yes.   read is the stage to various plays,"). A pull fails every test that defines a read (D2: no face, both hemispheres, a sum, moved by scaling) in its payload, not in its read: a pull is its parts' faced reads with their payloads summed, and the faces cancel in the sum (R1621, R1624). So the hypothesis is one **read–write cycle**, played two ways, kept apart where the plays differ:
 - dynamics with no single face: each thing reads at its place, its payload the sum of what arrives, and writes its own change;
 - faced observation: a read focuses on a pick, a write records it.
 
@@ -2339,7 +2338,7 @@ amount. The sum is the composite's payload; every read in it stays faced (R1632)
 (1 + n·u)/2 = 1/(1 + t²) at half-slope t from its orientation n: Born's probability that a spin prepared along n is found
 along u when measured along u, a weight of that measurement, not a response of the spin to whatever arrives from u
 (whether a pull goes through it was FRS's question, and measurement answers no: a spin's weight does not change with
-its orientation toward the Sun, the Earth or the galactic centre, to 10⁻²¹ of what that would give). Its orientations summed are the faceless unpolarized state (SML). For
+its orientation toward the Sun, the Earth or the galactic centre, to 10⁻²¹ of what that would give). Its orientations summed are the faceless unpolarized state (SML). What the faces are is open. As tested, the face-sum is a decomposition: a set of faces that cancels (W constant) gives the whole-sphere Green's function identically, so SHF and TNS show the sum consistent with gravity, not that gravity is made of faced reads. FRS excludes spin-½'s face as the carrier; no other physical carrier has been named or tested. Whether anything physical supplies the faces, or the face-sum is only a way to compute, is a question for a plan of its own, and until then this stays a way to think about gravity (R1184). For
 composites the two plays stay apart as above; at every scale it is a read (R1632).
 
 *Orientation is the direction faced* (R1623, R1624; Tom: "This treats totally makes facings click for me.  Facings are just the direction something is  faced, you can't face all directions at one.  A child knows that.  Thats why gravity is thought this be weird, it does not have a facing, but it actually does, it's just that the facings cancel each other out"; then "Shv is all about the face, dhv regards it as secondary"; the word settled by R1624, "Orientation, go ahead with all
@@ -2416,7 +2415,7 @@ separate fact. So the assembly is ours, its pieces known; four searches are not 
 **What already stands behind it.**
 - *Built, for the read–write cycle:* the pool engine played from inside each ball (POL, ENG): each ball reads the others' directions and writes
   its own contact at h + v = 1, and the game is the referee's to rounding (§1, "The engine, audited").
-- *Exact, for the read–write cycle played by a pull (RWC):* gravity as the cycle (RWC, §7): each body reads the pull at its place from the others' current writes (a read of a summed payload, R1632; R1435's take) and writes a step; every finite cycle keeps momentum and angular momentum exactly, its energy in a band and its orbit's
+- *Exact, for the read–write cycle played by a pull (RWC):* gravity as the cycle (RWC, §7): each body reads the pull at its place from the others' current writes (a read of a summed payload, R1632) and writes a step; every finite cycle keeps momentum and angular momentum exactly, its energy in a band and its orbit's
   precession shrinking as the step squared, Newton's closed ellipse the limit. One oscillator's cycle is an exact
   rational turn, cos φ = 1 − (ωh)²/2. Read-then-write and write-then-read are one cycle begun half a cycle apart, so no first
   term is observable inside it. Sources: Hamiltonian splitting; Ruth 1983. The
