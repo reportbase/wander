@@ -46,6 +46,15 @@ whose integrand blows up at both ends, is still 0.014 off at 40 points, falling 
 gives rational approximants with no π, root or float, at m⁻⁶. The number does not change, only the route (Tom: "right,
 the result does not change just the route to it"), and the total is a completion on every route, R1639. The run is the
 R-list's "SWD run 1"; `plans/swd-plan.md`.)*
+*(13 December 2026, R1643, R1644: "swept from home" in the table's third row is the record's wording; the sweep is
+not traversed. It is given whole and at once, not iterated or indexed as the arctangent written in s implies, and it
+cannot be divided: no part of it is a sweep, since a piece loses home or the horizon and with them the exchange that
+fixes the corner. It is the unit of observation, smallest as a unit and not as a size, a density map over every value
+between 0 and 1. Its ends are a bit's 0 and 1, the corner the first bit; a read held in K slots leaves a write recorded
+in one bit (two named ends) to log₂ K bits (which slot), the count resting on the slots' equality, no total. Measured on
+LIGO and KiDS (BIT run 1): the Cauchy's slots, fixed by K alone, carry log₂ K to within 3·10⁻⁵ and 2.6·10⁻⁴ bits for
+K = 2 to 64; the chord's, rational with no root and no π, all but 0.03. In log-odds the sweep's weight is the
+hyperbolic secant, Jeffreys's arcsine at twice the scale. A reproduction, the assembly ours; `plans/bit-plan.md`.)*
 
 *The arc is the head's turn, not the walk* (Tom, 13 October: "this is a source of much confusion. the arc is drawn by
 the rotation of the head, not the walk. the outside reader turns his head the farthest to return back to the forward
@@ -226,6 +235,10 @@ record of what was first written.
    payload's faces summed until they cancel, which one hemisphere cannot hold, given a centre, a size and a place.
    The SHV is the read's vantage, the DHV mass's, each a vantage, never the thing it holds; the mass stays the
    payload's, R1632.)*
+   *(13 Dec 2026, R1643, R1644: the read the baseline has a unit, the sweep, whole and not divisible, and the write
+   it leaves a unit of record, the bit, at most log₂ K a cycle for a read of K slots. Neither way of 7 divides a sweep:
+   the construction joins whole sweeps, each its own thumb; the holding measures writes. The bit is the write's count,
+   never a write, R896.)*
 
 **So:** each vantage's reading is right from where it stands. Many paradoxes of mathematics and science come from
 reading one vantage's geometry as another's, most often the completed view used as if one observation held it
