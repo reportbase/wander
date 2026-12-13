@@ -342,6 +342,8 @@ screen square to the look follow the two-dimensional Cauchy, 1/(2π(1 + r²)^(3/
 look (the dual hemispherical vantage's cos³α, α the angle off the look, r = tan α). The Cauchy is best read as a *heat*: a continuous weight over the directions, hottest along the
 look, given whole before anything arrives.
 
+**The sweep, one unit** (R1643). The sweep is given whole and at once, not iterated, indexed or totalled as it goes (which is what the arctangent, written as a function of s, implies), and it cannot be divided: no part of it is a sweep, since a piece loses home or the horizon and with them the exchange that fixes the corner. What is laid on it in parts is an address or a slot, the play. So it is observation's unit, smallest as a unit and not as a size: a density map over every value between 0 and 1, whose own symmetry fixes the corner, the near field's border. Its ends are a bit's 0 and 1; the bit is the write's unit, the sweep the read's (*Reads and Writes*, §3 and the central hypothesis). [reading]
+
 **The read is the heat map, and synchronous.** (R1539–R1542.) A read is the whole map, the heat at every reading at
 once, not one value on it; arctan, which turns the map into one number accumulated from home, is the DHV's. The same
 heat looks different by what it is counted per: per unit of v/h it is highest at home, per unit of ln(v/h) it is hv =
@@ -1832,6 +1834,8 @@ general relativity, whose geometry is the gravitational field: the stage made pa
 the SHV keeps one fixed stage and puts gravity in the paint and its aggregation (§6.4.2), with the same numbers (TNS, SHF,
 QFC). [reading; the identities exact]
 
+**The qubit is a sweep with named ends; a measurement meets it as a bit** (R1643, R1626). The sweep is the read's unit, whole and not divisible (§2); the bit is the write's. On the spin's stage the play names the sweep's two ends, the poles along u, and a measurement records one of them: there, and only where a play names the ends, the sweep is met as a bit, the outcome the cycle's write (R1620). The stage is not cut down by it: the next read is a whole sweep again, about whatever pivot the play then puts. That is physics on the play, not the stage's (R1560). The factor of two between the sweep and Jeffreys's prior is this section's half angle. Over a probability p and its complement, the sweep's weight dp/(p² + (1 − p)²) is even in the angle of (p, 1 − p): in log-odds L = ln(p/(1 − p)) it is the hyperbolic secant 1/(π cosh L). Jeffreys's arcsine prior, which is Wootters's statistical distance made a measure (Wootters 1981), is even in the angle of the amplitudes (√p, √(1 − p)): 1/(2π cosh(L/2)), the same law at twice the scale. With p = |α|² = cos²(θ/2), the amplitudes' angle is θ/2, so Jeffreys's is the even turn in the polar angle θ itself, and the area on the Bloch sphere gives Bayes–Laplace's uniform p. The stage over amplitudes (t = |β/α|, this section) gives the half-angle sweep; the stage over the parts themselves gives the full one; Jeffreys pays a root where the sweep is rational in p. [reading; the changes of variable checked; the assembly searched for and not found, SPN R1643]
+
 ### 8.2 The duality relation [exact, data]
 
 In the DHV's angle, sin 2θ = 2hv and cos 2θ = h² − v²; a read has 2hv and h² − v² themselves. With h and v two paths' amplitudes, the fringe visibility is at
@@ -2603,7 +2607,7 @@ the stage's heat at one slope, 1/(1 + t²) with t = |β/α| (R1557, R1626), the 
 Superposition, a state "in two places", is the pick giving the whole sweep, the density map about it, never a point
 (R1590); asking which point reads a sweep as a value (R1540). No definite value before measurement is the read having a
 median and no mean (R1605): a value is had by carrying a total, which needs a V. Collapse is the read–write cycle's
-write: the read one discrete act, the outcome what is written after it (R1620). Contextuality is the pivot a choice
+write: the read one discrete act, the outcome what is written after it (R1620). Where the play names the sweep's ends, the outcome is a bit: the write's unit, met on the read's, the sweep (R1643; §8.1). Contextuality is the pivot a choice
 (R1626): another axis, another stage. And the state's freedom, a ray fixed only up to one complex factor, is R1631's
 figure exact up to one factor: normalizing declares a total, the global phase is the unit's free choice, every
 measurable quantity a ratio; the factor carried along a path is Weyl's gauge become a phase (1929), and where the
@@ -3177,6 +3181,8 @@ Gustafson, J. L. and Yonemoto, I. T. (2017). Beating floating point at its own g
 
 Haff, P. K. (1983). Grain flow as a fluid-mechanical phenomenon. *Journal of Fluid Mechanics* 134, 401.
 
+Jeffreys, H. (1946). An invariant form for the prior probability in estimation problems. *Proceedings of the Royal Society A* 186, 453–461.
+
 Kolafa, J. and Rottner, M. (2006). Simulation-based equation of state of the hard disk fluid and prediction of higher-order virial coefficients. *Molecular Physics* (doi:10.1080/00268970600967963).
 
 Kawahara, R. and Nakanishi, H. (2004). Effects of velocity correlation on early stage of free cooling process of inelastic hard sphere system. *Journal of the Physical Society of Japan* 73, 68.
@@ -3432,6 +3438,8 @@ Wildberger, N. J. (2005). *Divine Proportions: Rational Trigonometry to Universa
 Wildberger, N. J. (2008). Chromogeometry. arXiv:0806.3617.
 
 Will, C. M. (2014). The confrontation between general relativity and experiment. *Living Reviews in Relativity* 17, 4.
+
+Wootters, W. K. (1981). Statistical distance and Hilbert space. *Physical Review D* 23, 357–362.
 
 Wootters, W. K. (1998). Entanglement of formation of an arbitrary state of two qubits. *Physical Review Letters* 80,
 2245–2248.
