@@ -101,4 +101,20 @@ K measured. A reproduction; nothing new claimed.
 
 ## Runs
 
-*(none yet)*
+- **Run 1** (13 Dec 2026, Tom: "run btl2"; `runs/btl2/btl2.py`, output `runs/btl2/run1.txt`). Kill KB2 **not killed**;
+  M1–M6 all hold on both streams.
+  - M1: A4′/A2 0.899 (LIGO), 0.879 (KiDS); no block with |e| > 0.3 (worst 0.180, 0.124). Run 1's L4 fault was the
+    first step at η = 2, as diagnosed.
+  - M2: every steady RMS within 3.5% of the table (0.997 to 1.012 LIGO, 1.017 to 1.035 KiDS).
+  - M3: score table 0.1850 > 0.1828 > 0.1815 (LIGO), 0.1878 > 0.1848 > 0.1841 (KiDS); K = 16 over the rational score
+    0.999, 1.000.
+  - M4: every recovery within 20%. At 5 and 10 decades within 4–16% (LIGO's log filter at ten decades 0.867, KiDS's at
+    five 0.836); at one decade every reader came early, 0.81–0.97 of the table (KiDS's score K = 8 at 0.806, the
+    nearest the band's edge). The integrated mean drift is a mean path; the first hit of |e| < 0.2 comes earlier when the
+    remaining distance is a few σ, since the wander reaches the band before the mean does.
+  - M5: the log table's ten-decade recovery 478 > 383 > 310 > 259 (LIGO), 478 > 390 > 324 > 269 (KiDS); the log filter
+    127, 151.
+  - M6: no transcendental call and no square root a cycle for every K-slot reader; the four lays 6 square roots in all
+    and no call, edges off tan(jπ/2K) by at most 2·10⁻¹⁴. The K/2 counts give the hold to 4·10⁻¹² in ln.
+  - LIGO in time order (no prediction): steady RMS 4–6% above the table for every reader alike (the stream's slow drift),
+    recoveries within 14%.

@@ -992,3 +992,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   a log table, run 1's two fixes, a fresh seed; `runs/btl2/predict.py` and `predict.txt` hold the predictions (steady
   RMS, outer steps, mean-drift recoveries; 2I_K = sinc²(π/2K) exactly). Kill KB2. SPN "The BTL run 2 plan". Nothing
   run.
+  BTL run 2 (13 Dec 2026, Tom: "run btl2"): `runs/btl2/btl2.py` (BIT's loaders and lay taken by name; the tables by
+  mpmath at layout; the K-slot reader one division, a bisection and one multiplication a cycle, K/2 signed counts),
+  output `runs/btl2/run1.txt`, recorded under the plan's Runs, the runs file §13 and SPN "BTL run 2". Kill KB2 not
+  killed, M1–M6 hold on both streams: rest within 3.5%, recovery within 20% (one decade early, 0.81–0.97), score K =
+  16 at the rational score's RMS, the log table's ten decades 259 cycles at K = 16 against the log filter's 127 and
+  151; no call and no root a cycle.

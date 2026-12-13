@@ -627,3 +627,21 @@ burst directions in equal solid-angle, chord-azimuth and simplex slots.
   - O6, the slots: equal solid angle 0.0000 and 0.0004 (exact 0); chord azimuth 0.0000 and 0.0267 (0, 0.0237); simplex
     0.0354, 0.0586, 0.0671 (0.0364, 0.0511, 0.0640); all within 0.01, order S > C > E. Not killed.
 
+## 13. From the central hypothesis: K slots a cycle, closed into a loop (BTL run 2)
+
+`plans/btl2-plan.md`, `runs/btl2/btl2.py`, `runs/btl2/run1.txt`, `runs/btl2/predict.py`; SPN "BTL run 2". Predictions
+first. A reader of K Cauchy slots (K = 4, 8, 16) closing R1645's cycle, its write one of K ratios from a table fixed
+beforehand (the score table, each slot's mean score; the log table, each slot's mean log-ratio), all at τ = 30.843 on
+BIT's LIGO and KiDS slopes; and run 1's two fixes.
+
+- Run 1 (13 Dec 2026, Tom: "run btl2"): kill KB2 not killed; M1–M6 hold on both streams.
+  - M1, the L4 fix: the rational score with gain 2/(n + 10) at 0.899 and 0.879 of the log mean, no block off by 0.3.
+  - M2, rest: every reader within 3.5% of its predicted steady RMS.
+  - M3, efficiency: the score table falls with K (0.1850, 0.1828, 0.1815 on LIGO), K = 16 at 0.999 and 1.000 of the
+    rational score: KAL's share sinc²(π/2K) is the loop's efficiency.
+  - M4, recovery, the L7 fix: every median recovery within 20% of the integrated mean drift; at one decade all came
+    early (0.81–0.97), the first hit of the band arriving before the mean path does.
+  - M5, slew: the log table's ten-decade recovery 478, 383, 310, 259 cycles (K = 2, 4, 8, 16, LIGO), every K-slot
+    reader slower than the log filter's 127 (KiDS 151).
+  - M6, the counts: no transcendental call and no square root a cycle; the lays 6 square roots in all.
+
