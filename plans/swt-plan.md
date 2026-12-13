@@ -89,4 +89,37 @@ number is known, the route is measured. No amount enters; there is no bridge to 
 
 ## Runs
 
-Not run.
+### Run 1 (13 December 2026, Tom: "yes, run it")
+
+`runs/swt/run1.txt`. **KT killed**, by T4 and T5, and by the instrument, not the integrands: the counter that wrapped the
+transcendental functions was switched on before the Gauss–Legendre nodes were made, and mpmath's node routine calls
+`math` functions itself (4 to 130 counted at each n, rising with n, the same in D3, whose integrand has no call at all).
+T1, T2 and T3 not killed, with the numbers of run 1b below (the integrands and nodes were the same). The killed run stays
+recorded as killed.
+
+### Run 1b (the same day)
+
+`runs/swt/swt.py` (the nodes made before the counter starts; nothing else changed), `runs/swt/run1b.txt`. The same
+predictions, unedited. **KT not killed.**
+
+| | Prediction | Found | Verdict |
+| --- | --- | --- | --- |
+| T1 | triangle geometric, 0.14–0.24 a point, under 10⁻¹⁴ by n = 30 | 0.1757 a point over n = 4 … 18; semilog R² 0.990 against log-log 0.935; under 10⁻¹⁴ at n = 20 (400 points), rounding (0 ulps) from n = 22 | not killed |
+| T2 | round trip algebraic, above 10⁻³ at n = 40, slope −1.2 to −0.8 | 9.68·10⁻³ at n = 40 (1,600 points); log-log R² 0.9993, slope −0.943; semilog 0.883 | not killed |
+| T3 | the same numbers within 8 ulps | D2(30) 1 ulp from `math.pi/2`; D3(24) 0 ulps from `math.pi**2/8` | not killed |
+| T4 | triangle: n² roots, no transcendental call | exactly n² square roots and 0 calls at every n | not killed |
+| T5 | tetrahedron: no root or call, geometric, under 10⁻¹² by n = 24 | 0 and 0 at every n; 0.1782 a point, semilog R² 0.986 against 0.949; under 10⁻¹² at n = 18, 0 ulps at n = 24 | not killed |
+
+The rate: the hand estimate put the triangle at about 0.19 a point, from the u-direction's branch points at w = ½
+(ρ ≈ 2.30); the run gave 0.176, nearer the w-direction's 0.172 (SWD's ρ = 1 + √2). The prediction's band held; why the
+slower singularity did not govern was not worked out here. D3's errors alternate between neighbouring even n (6.5·10⁻⁵ at
+n = 6, 1.3·10⁻⁵ at n = 8), and its fitted rate, 0.178, is the triangle's within 2%.
+
+What it shows: SWD's finding is not the line's alone. Integrated directly on the simplex, the sweep's total converges
+geometrically at nearly the line's rate in two and three dimensions; the round trip through the hemisphere, which in two
+dimensions is the 1D round trip again, crawls as about 1/n and is still wrong in the third digit at 1,600 points. On the
+triangle the direct route costs one square root a point; on the line and the tetrahedron it costs none, because the
+weight's exponent (d + 1)/2 is whole for odd d. The tetrahedron's total, π²/8, came out to the last float64 digit in
+13,824 rational evaluations with no root and no transcendental call. Every route ends on the library's number: the result
+does not change, only the route (Tom, SWD), a completion on every route (R1639). The element, the totals and the quadrature
+theory are classical; what is measured is the routes' cost.

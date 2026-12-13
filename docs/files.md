@@ -864,3 +864,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   round trip exactly), and the tetrahedron, where the weight (·)⁻² is rational again (total π²/8). Predictions T1–T5
   (the triangle geometric at about 0.19 a point by a hand estimate of its singularities, the round trip algebraic, the same
   numbers, the root count, the tetrahedron rational and geometric), kill KT. Not run.
+  SWT runs 1 and 1b (13 Dec 2026, Tom: "yes, run it"): `runs/swt/swt.py`, `run1.txt`, `run1b.txt`. Run 1: KT killed by T4
+  and T5, by the instrument (the counter was on while mpmath made the nodes, and mpmath calls `math` itself; D3, with no call
+  in its integrand, counted up to 50). Run 1b, the nodes made before counting, the same predictions: KT not killed. The
+  triangle converged at 0.176 a point (hand estimate 0.19), under 10⁻¹⁴ at 20 points a side, one square root a point and no
+  transcendental call; the round trip through the hemisphere was 9.7·10⁻³ off at 40 a side, slope −0.94; the tetrahedron,
+  its weight rational again, reached π²/8 to 0 ulps at 24 a side with no root and no call, 0.178 a point.
