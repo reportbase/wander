@@ -300,9 +300,15 @@ function han(b, n) {
 const slipOf = b => [b.vx + b.r * b.wz, b.vz - b.r * b.wx];
 const pulled = b => !b.sunk && (SLOPE[0] || SLOPE[1]) && 5 / 7 * G * Math.hypot(SLOPE[0], SLOPE[1]) > MU;
 function cloth(b, h) {
-    const [ux, uz] = slipOf(b), us = Math.hypot(ux, uz);
+    let [ux, uz] = slipOf(b), us = Math.hypot(ux, uz);
     if (us > (ABS_SLIP ? 1e-12 : EPS)) {
         b.vx += G * SLOPE[0] * h; b.vz += G * SLOPE[1] * h;   // the slope pulls on the centre (PEX 4); the slip's grip shares it out
+        // the slip read again after the pull (13 Dec 2026, Tom: "fix the cloth so a ball rolls on a slope"): read before it, the
+        // grip took away the slip the ball had and left the pull's own share, G·σ·h, as slip, so a ball that had once slid slid on
+        // every tick after and the rolling drag never acted (a stunned ball on a slope of 0.002, which the drag holds, ran 405
+        // downhill and 267 up). Read after, the slip is gone in the tick it can be and the ball rolls: 2.43 down, 1.68 up, 1.98
+        // level, as MU against 5/7·G·σ gives. With no slope the slip is the one read above, so a level table is as it was.
+        if (SLOPE[0] || SLOPE[1]) { [ux, uz] = slipOf(b); us = Math.hypot(ux, uz); }
         if (us <= 3.5 * MU_S * h) {   // the slip is gone within this tick: the impulse −(2/7)·u, exactly
             b.vx -= 2 / 7 * ux; b.vz -= 2 / 7 * uz; b.wx += 5 / 7 * uz / b.r; b.wz -= 5 / 7 * ux / b.r;
         } else {                       // sliding: the cloth pulls against the slip (torque about the centre from the foot)
