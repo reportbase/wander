@@ -957,3 +957,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   The v42 review in the essays (13 Dec 2026; Tom: "apply to the essays"): essay 38 gains "What the faces are is open"
   after its FRS paragraph; the take's last echoes left essays 22, 30, 33, 35, 38 (two) and 39 and the essays' README,
   listed in SPN's "The v42 review"; essay 34's "earlier draft" (the Tangent Bridge's own erratum) stays.
+  The v42 review in SPN's body (13 Dec 2026; Tom: "apply to spn"): a dated note under the core insight's item 7, beside
+  the v41 note, that what the faces are is open (the face-sum, as tested, a decomposition; FRS excluding spin-½'s face;
+  no other carrier named or tested; a plan of its own). SPN's records of the retired "take" stay, as its record.
