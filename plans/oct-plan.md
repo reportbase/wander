@@ -119,4 +119,57 @@ of it beyond the corpus.
 
 ## Runs
 
-*(none yet)*
+### Run 1 (13 December 2026; `python3 runs/oct/oct.py`, output `runs/oct/run1.txt`): KOA and KOB not killed; O4 killed, on the simplex, by odd payloads coming out rational
+
+Part B's data: 4,441 Fermi GBM bursts (GRB080714086 to GRB261211338), sha256 of the sorted name,ra,dec text
+`dcbeb33c…44828f7`; dipole |Σn|/N = 0.0118 (isotropic about 0.0138).
+
+**Part A.** First n (nodes a dimension) within 4 ulps of the exact value, the fitted rate a node, and per node the
+transcendental calls and square roots:
+
+| payload | spherical | half-slope | Archimedes | simplex |
+| --- | --- | --- | --- | --- |
+| 1 (π/2) | 7, 0.0018; 1, 0 | 13, 0.049; 0, 0 | 12, 0.051; 0, 0 | 23, 0.178; 0, 1 |
+| z² (π/6) | 10, 0.0093; 2, 0 | 15, 0.071; 0, 0 | 12, 0.049; 0, 0 | 23, 0.203; 0, 1 |
+| x (π/4) | 7, 0.0018; 2, 0 | 14, 0.066; 0, 0 | none by 40 (2.2·10⁻⁶ at 40, slope −2.93); 0, 1 | 26, 0.191; 0, 0 |
+| xyz (1/8) | 9, 0.0059; 4, 0 | 16, 0.077; 0, 0 | 14, 0.064; 0, 0 | 26, 0.207; 0, 0 |
+
+- **O1 not killed.** det(x, ∂x/∂h) = ±1 for d = 2 … 6, so the weight is (Σhᵢ²)^(−d/2), root-free in even d. Totals:
+  d = 2, 3 exact to the last digit; d = 4, 5, 6 off 1.7·10⁻⁹, 8.9·10⁻⁸, 2.1·10⁻⁶ (10⁻⁵ allowed).
+- **O2 not killed,** bands and order: spherical 7; half-slope 13 and Archimedes 12 at 0.049 and 0.051 a node (ρ⁻² =
+  0.047 predicted); the simplex 23 at 0.178 (2.365⁻² = 0.179 predicted).
+- **O3 not killed.** Every payload in its band; Archimedes' x algebraic, 2.2·10⁻⁶ at n = 40, slope −2.93.
+- **O4 killed,** on the simplex only: x and xyz need no square root there. The half-slope chart, Archimedes and the
+  spherical route counted as predicted.
+- **O5 not killed.** ∫₀¹ 4r dr/(1 + r²)² = 1 and ∫₀¹ dz = 1 in sympy; the line's ∫₀¹ 2 dq/(1 + q²) = π/2.
+- Lambert's screen (reported): π/4 within 4 ulps at n = 23, no root, no call.
+- **Kill KOA: not killed.**
+
+**Part B** (Miller-corrected deficits in bits; the sampling sd from 200 isotropic skies of the same count):
+
+| tiling | K_oct | measured | exact | off | sd |
+| --- | --- | --- | --- | --- | --- |
+| E, bands × BIT's laid Cauchy azimuth | 4 | −0.0000 | 0 | −0.0000 | 0.0012 |
+| E | 16 | 0.0004 | 0 | +0.0004 | 0.0024 |
+| C, bands × chord azimuth | 4 | −0.0000 | 0 | −0.0000 | 0.0012 |
+| C | 16 | 0.0267 | 0.0237 | +0.0030 | 0.0050 |
+| S, simplex triangles | 4 | 0.0354 | 0.0364 | −0.0010 | 0.0053 |
+| S | 9 | 0.0586 | 0.0511 | +0.0075 | 0.0063 |
+| S | 16 | 0.0671 | 0.0640 | +0.0031 | 0.0071 |
+
+- **O6 not killed.** All within 0.01 bits; at K_oct = 16, S 0.0671 > C 0.0267 > E 0.0004.
+- **Kill KOB: not killed.**
+
+**Why O4 fell (worked out after the run).** On the simplex the direction is x/|x|, so a payload of degree k in the
+direction's components times the weight |x|⁻³ is a polynomial over |x|^(3+k): rational when k is odd (x: h/|x|⁴; xyz:
+hvv₂/|x|⁶), a root when k is even (the total, z²). The plan counted the root as the weight's and forgot that the payload
+brings its own powers of |x|. In odd dimensions the chord's root is paid by even payloads only.
+
+What it shows: the chord h + v + v₂ = 1 carries the even weight with a root, as every odd dimension's simplex does, and
+converges at the line's chord rate; in space the root-free chart is the half-slope's (and Archimedes' share where a
+payload is even in the azimuth), and on both the octant's total is exactly the line's, the radial or axial factor a
+rational 1: π is paid once, at the line's total. The sphere's own coordinates converge fastest in nodes (7 against 12
+to 13), with a transcendental call a node: in space the SHV route wins on calls, the DHV's on nodes. On 4,441 measured
+burst directions, equal solid-angle slots laid with no transcendental call carry log₂ K to 4·10⁻⁴ bits, and the
+simplex's slots cost their exact 0.035 to 0.067, against the line's chord 0.031. A reproduction; the parity of the
+simplex weight is to be searched outside the corpus before anything more is said of it.
