@@ -1,0 +1,115 @@
+# TTC: the tilt table played by the SHV engine and by a DHV referee
+
+*Plan, predictions and kills written 13 December 2026, before any script (Claude; Tom: "this seems very realistic.  how would
+the dhv version work compared to this shv version", then "yes, write the plan for the tilt table comparison", to Claude's
+offer to play the same tilt-table boards through the SHV engine and a plain DHV reference engine, comparing paths, which holes
+fill and when, and what each costs). Nothing above the "Runs" line is edited after the run. The tilt table is a game in
+the games repository; here it is only the test bed, reproduced in a script, and no game is added to wander.*
+
+## The question
+
+The pool engine (`pool-engine.js`) is the SHV in code (R1604): at a contact each ball holds only what arrives from the other,
+its direction and v = r_b/d, and responds in its own radii, the other's motion converted by v/h and the mass ratio taken as
+(h/v)³ (`image`, `respond`). The DHV way is the textbook's: one frame for the table, positions, radii and masses as amounts in
+a shared unit, the line of centres from the difference of positions, and one impulse J = (1 + e)·m_a m_b/(m_a + m_b)·(Δu·n)
+worked out once and shared between the two. The tilt table (games, `games.html`, as of games' main at 960cc4f, 13 Dec 2026)
+puts the engine where it is most crowded and most varied: up to 48 balls on a tilted cloth, two sizes (a small ball 0.7 of
+a ball across), holes that take one small ball each and then hold it fixed, big balls riding over the holes' mouths. The
+question is the one R1606 asks: with the numbers expected the same, where, if anywhere, do the two vantages part on this
+table, and what does each need and cost.
+
+## Known beforehand
+
+- POL run 1 (`plans/pol-plan.md`, 10 Oct 2026): the same comparison on a level table with a simpler model (16 balls, one
+  heavy ball of radius 0.6 and mass (0.6/0.45)³, restitution and a plain slowing, no grip, spin, slope or holes): over 4.36
+  million pair-substeps contact as h + v = 1 and as d < r_a + r_b never disagreed, and the two tables stayed within 1e-14
+  for 8 s in all 20 breaks. This run is POL run 1 again on the engine as it now is, in the game where it is most loaded.
+- EOS run 1 and the fix after it (`plans/eos-plan.md`, 11 Dec 2026): the one seam found so far. Each ball of a pair finds
+  the moment of contact in its own frame; where it falls on the tick's edge the two could round either side, and the pair
+  lost energy and momentum (one contact in 2.7 million at area fraction 0.64). Since the fix the second ball takes the first
+  ball's path where its own disagrees (`want`). A DHV contact, worked out once, cannot have that seam.
+- The engine is not purely one vantage. The normal push is the SHV's (`respond`); the grip between balls (`meet`, after
+  `respond`) and a contact off the cloth (`inAir`) are written with masses and the shared frame, J = (1 + e)·v_r/(1/m_a +
+  1/m_b). The referee below replaces only the normal push; the grip, the cloth, the slope, the cushions and the holes are
+  shared code, so a difference can come only from the push.
+- (h/v)³ is the mass ratio only for balls of one material, m ∝ r³. The tilt table's balls are (small m = 0.7³ = 0.343,
+  big m = 1), as avalanche's are (r = R/2, m = 1/8). A ball whose mass does not follow its size is where the SHV contact
+  needs something the read does not hold: its mass carried in, a write (R1607, R1625).
+- R1615 (the vantages share every chart-free number), R1598 (a reproduction is the thesis; a new result only if predicted
+  first and found unstated), R1606 (map where they part by what each needs), R1604 (the engine holds directions as pairs).
+
+## Set-up
+
+- **The SHV engine:** `pool-engine.js` as on wander's main when the run starts (its sha256 recorded), loaded into a fresh
+  context as HAF and EOS do, at the page's top (R = 0.45, G = 154).
+- **The DHV referee:** the same text with one function changed: in `meet`, the two `respond` calls replaced by
+  `respondDHV(A, B)`, worked out once in the table's frame: n = (p_B − p_A)/d; if closing, the moment of contact τ from
+  |Δp − Δu·τ| = r_a + r_b within the tick (the same exact-contact rule as POL run 9, in world units), the impulse
+  J = (1 + e)·(Δu·n)·m_a m_b/(m_a + m_b) along the line of centres then, each ball moved on with its new motion since τ; an
+  overlap carried from before the tick pushed apart along n by the same share as the engine's; a fixed ball taking no push
+  and giving the whole rebound, as the engine's `cOf` does. It hands the grip block the same `du` and `n` the engine's
+  `respond` would. Nothing else differs.
+- **The table:** the tilt table reproduced in `runs/ttc/table.mjs` from `games.html` at 960cc4f, named function by function:
+  `ttLayout` (holes 6, 8, 10, 12, 14 by level, radii 0.46, 0.42, 0.38, 0.35, 0.32), `rackTiltMake` (16, 22, 30, 38, 48 balls,
+  every other one small, `TT_SMALL` 0.7, m 0.343), `ttFrame` (open holes as the engine's plain holes; a small ball that drops
+  sits fixed in its hole; a big ball over an open hole held at 0.3 of its radius, where the engine asks no drop), and the
+  steady hand `ttBot`/`ttBotNow` (looks again every 0.35 s, tilt at most 0.06). Boards 0–99 at each level 1–5, seeded as
+  the game seeds them; 60 s at most each; 60 frames a second, the engine's substeps.
+- **Two ways of comparing:**
+  - *Contact by contact:* during every SHV run, each ball–ball contact on the cloth is logged with the pair's state just
+    before it; the referee's `respondDHV` is applied to a copy of that state, and the two balls' changes of motion are
+    compared. This isolates the push from chaos.
+  - *Game by game:* each board played start to end by each engine, the steady hand reading its own engine's state, so where
+    the paths part the hand's choices part with them.
+
+## Predictions
+
+- **T1 (one contact, two vantages, the same push).** Over all logged contacts on the cloth, the SHV's and the referee's
+  change of each ball's motion agree within 1e-12 relative (|Δ_SHV − Δ_DHV| ≤ 1e-12·|Δ_DHV| + 1e-15), and they agree on which
+  contacts are exact and which are overlaps, except contacts where the SHV's second ball took the first's path (`want`
+  used), which are counted and compared to 1e-9.
+- **T2 (two sizes change nothing).** T1's bound holds on the big–small contacts taken alone (there are at least 1,000 of
+  them), and on contacts with a ball fixed in a hole.
+- **T3 (the same game until chaos).** Game by game, the two engines' positions agree within 1e-12 through each board's first
+  contact. *Measured, not predicted:* the time each board's two runs first differ by more than 1e-3 in any ball's position.
+  Predicted: the whole outcome (which ball fills which hole, in order, and the clear time to one frame) is identical on at
+  least 80% of boards at levels 1 and 2, and at least 40% at levels 4 and 5, where 38 and 48 balls crowd the cloth.
+- **T4 (where paths part, the play does not).** At each level, the 100 clear times by the two engines are alike: their means
+  within 5% of each other and a two-sample Kolmogorov–Smirnov test with p > 0.01; the share of boards cleared within 60 s
+  within 5 points.
+- **T5 (what each costs).** The SHV works each push out twice, once per ball, the referee once; but the push is a small part
+  of a tick (the cloth and the slope touch every ball every substep). Predicted: the whole run's time per tick, SHV over
+  referee, between 0.8 and 1.5 at every level (median of five timings each), and the SHV's square roots per contact about
+  twice the referee's (counted, not timed).
+- **T6 (the seam by construction: a mass not from a size).** One extra set of contacts, not from the game: a small ball
+  given the big ball's mass (m = 1 at r = 0.7 R, a "steel" ball), struck head-on and at 30° by a big ball at 5 units a second,
+  e = 0.96. The referee uses the masses given; the SHV's push takes (h/v)³ from the sizes and so treats the steel ball as
+  0.343. Predicted from the two formulas before running: the small ball's change of motion, SHV over referee, is
+  (1 + 1/1)/(1 + 1/0.343) = 2/3.9155 = 0.51079 exactly (to 1e-12), at both angles, and the struck ball's direction the same.
+  This is not a fault of either engine but the place the SHV needs a carried amount (the mass) to agree, named.
+
+**Kill KT:** T1 with any contact outside the bound, or a disagreement on exact or overlap outside the counted `want` cases;
+T2 likewise on its subsets, or fewer than 1,000 big–small contacts logged; T3 with any board apart by more than 1e-12 at its
+first contact, or the identical-outcome shares below 80% (levels 1, 2) or 40% (levels 4, 5); T4 with any level's means more
+than 5% apart, p ≤ 0.01, or the cleared shares more than 5 points apart; T5 with any level's ratio outside 0.8–1.5; T6 with
+the ratio off 0.51079 by more than 1e-12 or the directions apart.
+
+## What it would and would not show
+
+Not killed: on the most crowded table the engine plays, with two sizes, fixed balls and a slope, the SHV's push from inside
+and the DHV's push in one frame give the same numbers contact by contact, the same games until rounding grows, and the same
+play where it does; the SHV pays about one push twice for not holding the frame, at a cost the tick hides. That is a
+reproduction (R1598), the textbook's impulse got by SHV arithmetic, as POL run 1 found on a simpler table, and T6 names the
+one thing the SHV contact needs that the DHV's has by declaration: a mass that does not follow from a size must be carried
+in. None of it is a new result, and none of it says the SHV is preferred for game physics (R1627).
+
+Killed in T1 or T2: the push differs somewhere the rulings say it should not, which is a fault to find in the engine or in
+the referee before anything is read from it. Killed in T3's shares only: the table is more chaotic than predicted; the
+divergence times stand as measured, and T4 is then the test that matters. Killed in T4: the vantages part in the game's
+outcome, which would be a difference in a number and new only under R1598's test, so the first step would be to find which
+contact starts it. Killed in T5: the cost is not what was predicted, recorded either way. Killed in T6: the formulas or the
+engine are not what this plan says they are.
+
+## Runs
+
+(Results below this line.)
