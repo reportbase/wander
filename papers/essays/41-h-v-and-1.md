@@ -73,6 +73,8 @@ These are not four weights. Calculus shows they are one:
 
 In bits (R1644, BIT run 1): K slots of the weight, equal shares of it, carry log₂ K bits a read by their equality alone, no total needed, and the corner is the first bit, h = v. Laid evenly on the chord, h = j/K, the plainest arrangement of the three pieces, a fraction a slot, they keep all but 0.031 bits, whatever K; on measured directions (LIGO, KiDS) the equal-share slots came within a few ten-thousandths of a bit of log₂ K and the chord's cost its exact 0.03. The arc's arrangement lays the same equal slots by jπ/2K, π at every edge.
 
+And the other way (R1645): a bit picked, 0 or 1, is h and v at their ends, and naming both ends gives back every way h and v share the 1. Two parts against one whole is already a bit's two values with the whole sweep between them, so the bit implies its relation space; the convex hull of {0, 1} and barycentric coordinates on a segment are the classical names for that, and the chord is the same thing in the series' terms.
+
 ## 3. Where π is paid
 
 There is one more thing the charts show, and it is the clearest way to tell the two vantages apart.
