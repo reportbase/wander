@@ -36,7 +36,9 @@ stage is the Cauchy, by two routes that name no paint, and what is never the sta
 
 *Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a count);
 the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at the corner,
-no mean). A read holds no history, so a write made from the present can depart from the average. This is the way into
+no mean). A read holds no history, so a write made from the present can depart from the average. This is a
+correspondence between the two vantages and the two statistics, not a law of statistics: a present set of amounts can be
+averaged (a pull's payload at a place, §6.4.2), and the median of a history needs more than its mean. This is the way into
 the central hypothesis of* Reads and Writes *(its "Start here"; essay 37).*
 
 *A first full draft (8 November 2026), from the outline in `plans/phy-outline.md`. Its geometry is* Reads and Writes*'s
@@ -248,8 +250,11 @@ what arrives.
 
 ### 1.3 What crosses: the bridges
 
-A reading crosses into an amount only by a bridge, something carried in that the read did not give. The bridges of the
-cases in this paper are few and named each time:
+A reading crosses into an amount only by a bridge, something carried in that the read did not give. The thumb itself
+is not one: the gap between the pivot and the picked point is a reference, not a measurement; H is a writer's name for
+it as a length; it becomes a unit only when carried as a link (a relation measured beforehand, R230) or declared for the
+whole as V = H; and it becomes a size in amounts only through a bridge below. None of these is the thing's true size,
+V\* (R1613, R1631, R1633). The bridges of the cases in this paper are few and named each time:
 
 - **a speed**, of light or sound, turning a direction's change into a time, or a delay into a range (ranging
   is writing: it carries in the signal's speed and a clock);
@@ -391,7 +396,10 @@ median at the corner and its quartiles at 1/√2 and 1 − 1/√2; its total, �
 no ∞ declared), is a completion, the one chart-free number, named π/2 in the angle's chart (R1633, R1639). The arc is the DHV's
 drawing of the same turn, a square root a direction, V = H declared. The chord carries the sum share's weight, dh, as
 well: one frame, two laws told apart by the weight, as FWD found on LIGO (§9). A reading; the identities are textbook,
-the chord's weight a change of variable, barycentric coordinates its classical name (Möbius 1827).
+the chord's weight a change of variable, barycentric coordinates its classical name (Möbius 1827). The four forms do not
+share one pair of numbers: h and v name the parts in the chart chosen, the chord's h = 1/(1 + s), the arc's
+1/√(1 + s²), the square's 1/max(1, s), so one direction has a different h in each; what is the same across charts is the
+relation space, its weight and its total, and a formula in h and v is carried between charts only by the chain rule.
 
 **One weight, one total, π at every point only in the angle's chart** (R1619, R1633, R1639; FRM part D) [exact]. The chain rule carries the turn's weight from chart to chart:
 1/(1 + s²) per unit slope, 1/(h² + v²) on the chord, 2/(1 + t²) on the arc by half-slope, and 1 on the angle. The
