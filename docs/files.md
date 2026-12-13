@@ -901,3 +901,15 @@ tested on measured data or exact mathematics; pages and engine work only where t
   21 §2 a note; 33 §19; 41 §2 "One sweep, not divided" and a paragraph in bits), SPN's body (notes under "Where the two
   numbers come from" and the core insight's item 7) and CLAUDE.md (the R1643 line; the R1644 line with BIT's numbers and
   the lesson of B5's kill, exact ties at edges a symmetry fixes).
+  R1645 (13 Dec 2026, Tom: "the full cycle is explained by the bit, which can be 0 or 1, which can be swept again
+  continuosly.   seems like  0 and 1 are how the reads and writes cycle.", then "picking a bit implies a relation space
+  over that bit", then "yes"): the cycle alternates between a bit and the sweep over it, each implying the other. A write
+  leaves a bit and, by moving the pivot, sets the next sweep's 0 and 1 (never collapsing the old sweep); a bit picked
+  names two parties and so implies its relation space, the sweep centred on the pick, which is the next read; the read
+  leaves a bit in turn; nothing carries the discrete over to the continuous (R1587 at its smallest). Classical pieces
+  named (the superposition principle, the interval of chances, the convex hull of {0, 1}, measurement and evolution, a
+  clocked latch); the reading only. In SPN (the R-list; a note under the core insight's item 7) and CLAUDE.md ("The sweep,
+  the read and Ω"); applied to *Reads and Writes* (the central hypothesis, "A bit and the sweep over it: each implies the
+  other", and a pointer from "Discrete things read; continuous reads write"), the physics paper (§8.1 "A bit implies its
+  relation space; the superposition principle read as the cycle"; a clause in §13.3's "weird" paragraph) and the essays
+  (01 "A bit and the sweep over it"; 33 §19; 41 §2).
