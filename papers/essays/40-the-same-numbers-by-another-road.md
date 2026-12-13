@@ -202,6 +202,16 @@ its default tools: what they cost, what they declare, and where they answer wors
 The structural flaws cost steps and declarations, not correctness. VSK's fitted exponents failed on both roads and are
 not counted against either. The full list, with the seams, is the physics paper's §13.4.
 
+**What the DHV gives.** Its flaws are not the whole of it (R1640–R1642; Tom: "but look at what the dhv, it gives mass the
+geometry, by accounting for both hemispheres."). There are three levels. The read is the baseline: one hemisphere, no
+scale. Reads synthesized, parallax the plainest, give scale in thumbs and still no mass. The read can also be skipped
+altogether and the writes measured directly, a contact or a collision, and that has mass and two hemispheres. Mass is a
+sum of faces that cancel, front and back, and no one hemisphere holds it, so a read never meets mass as a thing. The
+DHV's one sphere holds both hemispheres as a whole and gives that sum a centre, a size and a place: mass with a
+geometry, general relativity the furthest case. That is why, in the needs above, the DHV has the mass the pool engine's
+read must have carried in. So the SHV is the read's vantage and the DHV mass's. Each is a vantage, not the thing it
+holds; the mass stays the payload's (R1632), and V = H stays a declaration, named.
+
 This is the finding the physics paper now carries (R1612). The reproductions are the baseline. What they show beyond
 the baseline is the structure: what a standpoint has with no declaration at all, and where a number rests on a
 declaration (V, π, a prior, a record) that can be named.
