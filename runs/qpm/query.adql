@@ -1,0 +1,4 @@
+SELECT g.source_id, g.pmra, g.pmdec, g.pmra_error, g.pmdec_error, g.pmra_pmdec_corr,
+       g.phot_g_mean_mag, g.ruwe, g.astrometric_params_solved, g.ra, g.dec, g.ecl_lat
+FROM gaiadr3.agn_cross_id AS a JOIN gaiadr3.gaia_source AS g ON a.source_id = g.source_id
+WHERE g.pmra IS NOT NULL AND g.ruwe < 1.4 AND MOD(g.random_index, 50) = SLICE
