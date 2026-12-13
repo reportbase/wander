@@ -2072,6 +2072,19 @@ bits at K = 64 (the exact 0.0310, a bound for every K), and on slots doubling in
 slots carry the most bits (the quantile quantizer); what it adds is where a read's K goes on measured directions (R1628),
 §13.3. [data]
 
+The same slopes, read one bit a cycle and closed into a loop (BTL, `plans/btl-plan.md`, predictions committed before the
+script; R1644, R1645). A reader of capacity two asks of each arriving amount only whether it lies above or below its
+thumb, and writes one step of its pivot, H·α or H/α; its state is a count of steps, moved by one multiplication, with no
+transcendental call and no square root. With the scale injected anywhere across ten decades (x = V\*·s, V\* known to the
+run and never to the loop), it held the scale to the same error as the log-domain Kalman filter at equal response time,
+1.013 (LIGO) and 0.993 (KiDS) of it, both near the 0.200 matched; the turn's rational score, r = (x² − H²)/(x² + H²),
+held without a logarithm, was 0.909 and 0.901 of it (√8/π = 0.900 predicted); a fixed step's wander was √(πδ/4) within
+2%; filters on amounts never settled. After a jump the log filter, which reads the error's size, recovered as fast at one
+decade and nearly four times as fast at ten (133 cycles against 491): the price of one bit is the slew, at every jump
+size. The plan's recovery times were killed (§11). A reproduction (the up-and-down method, Dixon and Mood 1948;
+Robbins–Monro's sign rule; the constant-gain filter): under the turn's weight the median and the mean of ln s are equally
+efficient, 8/π² each, and that is why one bit ties the float; §13.3. [data]
+
 ## 10. Many bodies [simulation]
 
 Each simulation here is checked against a referee that computes the known physics directly.
@@ -2293,6 +2306,12 @@ Predictions are written before the runs, so some fail. The ones that teach most:
   so whether the loop as run or the pair misses there, the figure cannot say. Put to run 3's figure (its data seen
   before), the pair on each column's own pure point brings its two phase panels with a pure series to χ² 36.0 on 35 and
   39.5 on 40, the second 92.6 on the loop as set.
+- **One bit after a jump** (BTL). The 1-bit loop was predicted faster than the log filter after jumps under two decades,
+  slower past them, with recovery times from its full step alone. It is never faster at the matched error: 78 and 92
+  cycles at one decade against the filter's 77 and 68. The full step holds only far from the target; near it the mean
+  step shrinks as the turn's distribution function, and integrating that gives every recovery measured within 17%. The
+  tie at equal response, the run's other half, held on both data sets. In the same run the rational score at gain 2/n
+  failed by its first step, where the rational update is exactly H₁ = x₁²/H₀, a jump a bounded score cannot undo.
 - **Constructions carry systematics.** Least squares on bearing lines left a floor on the shape error that more reads did
   not remove (errors in the variables); maximum likelihood removed it.
 
@@ -2557,6 +2576,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | Where π is paid | once, at a declared total: every coordinate (s, h, t) and the weight rational | in the coordinate at every point: the angle θ = arctan s, transcendental at every nonzero rational slope, the weight flat | N | FRM part D, R1619 |
 | The total itself, evaluated | on the chord, ∫₀¹ dh/(h² + v²), each node a rational evaluation: float64's rounding at n = 20 Gauss–Legendre nodes (12 split at the corner), the error falling by (1 + √2)⁻² a node; in exact rationals Simpson at m⁻⁶, no π, root or float; still a completion (R1639) | the round trip, the hemisphere's arc ∫₋₁¹ dx/√(1 − x²) halved, singular at both ends: 1.4·10⁻² off at n = 40, about 1/n; or π/2 taken as a library constant | N | SWD |
 | A read's capacity, in bits | K slots of equal heat carry log₂ K by their equality, a ratio, no total; the Cauchy's slots fixed by K reach it on data (within 3·10⁻⁵ to 2.6·10⁻⁴ bits); the chord's rational slots cost 0.031 at most; for K = 2ⁿ the edges laid from the corner by half-angle steps, no π | the entropy of a normalized density, the total declared to normalize; equal-angle slots laid by jπ/2K, π at every edge | N | BIT, R1644 |
+| A scale held across a stream | one bit a cycle, the pivot stepped, the state a counter: no float read, no transcendental call; ties the log filter at equal response (1.013, 0.993); the turn's rational score 0.90 of it, no logarithm; after a jump slew-limited, linear in decades | the log-domain Kalman filter: a float and one logarithm a cycle; after a jump it reads the error's size and recovers logarithmically, as fast at one decade and nearly four times as fast at ten | N; after a jump the DHV's route faster | BTL |
 | A boost | the slope β, the Doppler σ or the light-cone share, rational; boosts multiply σ; no total, so no π | the rapidity added, a logarithm a boost | N | HYP |
 | A drone's attitude, from the gyro | the Cayley step or MRPs: no root or trigonometric call a step, the shadow switch the exchange; agrees with the exponential 10³–10⁴ times below the gyro's error | the quaternion exponential: four calls a step (two roots, a sine, a cosine) | N | DRN |
 | Particles filling the polar direction | the detector's chord h = (1 − cos θ)/2 and η = −ln t, the log of the half-slope; the plateau is the boost's weight 1/(2hv), read in η without conversion; a p–Pb frame is the Doppler factor 104/41 | the polar angle θ and the rapidity, a logarithm; the frame shift 0.465 | N | RAP |
@@ -2604,6 +2624,8 @@ a completion on every route (R1639). Both kills (W4, W5) fell on the chord's sid
 substitution and the quadrature theory are classical. Kind N. [exact]
 
 *A read's capacity, in bits* (BIT, `plans/bit-plan.md`, `runs/bit/`; R1644). A read of capacity K leaves a write recorded in 1 to log₂ K bits; K slots of equal heat carry log₂ K by their equality to one another, so the count needs no total, where an entropy of a normalized density needs the total declared. On §9's two data sets (LIGO |L/H|, KiDS |e₂/e₁|) the Cauchy's slots, tan(jπ/2K), fixed from K alone, came within 3·10⁻⁵ and 2.6·10⁻⁴ bits of log₂ K for K = 2 to 64; the chord's slots, j/(K − j), rational with no root and no π, cost a bounded 0.03 bits (exact limit 0.0310378, met within 0.001); slots doubling in slope lost 2.80 bits at K = 64. For K a power of two the Cauchy's edges lay from the corner by half-angle steps, one square root each and no transcendental call, within 12 ulps of tan(jπ/2K); the predicted 10⁻¹²-bit match of counts was killed on KiDS by 553 slopes exactly 1, where the π-free corner is exactly 1.0 and the edge built from π one ulp low. A reproduction (equiprobable slots carry the most bits: the quantile quantizer); kind N, what each needs. [data]
+
+*A scale held one bit a cycle* (BTL, `plans/btl-plan.md`, `runs/btl/`; R1644, R1645). The cycle closed into a loop: a read of K = 2, its write one step of the pivot, its state a counter. On the same two data sets, with the scale injected across ten decades, it held the scale to the log-domain filter's error at equal response (1.013 and 0.993 of it), with no float read and no transcendental call; the turn's own score, held rational, was 0.909 and 0.901 of the filter, its π²/8 (√8/π in RMS). The tie is the turn's weight: under it the median and the mean of ln s have the same efficiency, 8/π². Kind N for the steady error, what each needs: one bit and a counter against a float and a logarithm. After a jump the DHV's filter is the faster route, reading the error's size (as fast at one decade, nearly four times at ten); the 1-bit loop's slew is linear in decades. The plan's claim that the 1-bit loop wins small jumps was killed (KBT). A reproduction of known estimators. [data]
 
 
 *The present and the carried* (VSK, R1597, R1605, R1609). A flock's order, a potential and a mean are carried
@@ -2724,7 +2746,8 @@ QFC, PRH, TWB; measured: Cassini, the ephemerides, the double pulsar; the assess
 
 *Where the SHV is the preferred path* (R1627; Tom: "seems that the latest results already show that shv is preferred derivation path for some things,", then "Yes, record it"). The series' assessment, each part
 measured. The SHV is the preferred path wherever directions are computed, estimated from data, or given their even
-weight; it ties everywhere else checked; nothing checked favours the DHV.
+weight; it ties everywhere else checked, but for one number: after a jump in scale the DHV's log-domain filter
+recovers faster than a one-bit loop or the turn's rational score (BTL), the first number checked that favours the DHV.
 - **Computing with directions.** Pairs and tangent addition in place of angles: fewer transcendental calls and better
   float accuracy, exact on integer turns (SHX, SHS, PSV, VSK, the drone); the pool and swarm engines are built on it
   (R1604). Preferred in practice. [simulation, exact]
@@ -2742,7 +2765,7 @@ measured to be easier to work; in nonlinear gravity (PRH, TWB) its method has no
 is still empty), so the preference is in cost, robustness and clarity at the sizes measured, never a claim that the DHV
 gets a number wrong.
 
-*Where the DHV is the route used.* "Nothing checked favours the DHV" means no number checked came out better by its route; it does not mean the DHV is never the route taken. It is, wherever a figure must be held whole: nonlinear gravity (PRH and TWB worked with the whole-sphere Green's function, both hemispheres summed); a share of a declared whole (E/(2π), a fraction of π/2); a carried average (VSK's order parameter, a mean over thousands of steps); and mass, which needs both hemispheres and a scale (R1640, R1641). Those are where a run can most usefully test the SHV against it, rather than where the two already tie.
+*Where the DHV is the route used.* One number checked came out better by its route, recovery after a jump in scale (BTL); otherwise none has, which does not mean the DHV is never the route taken. It is, wherever a figure must be held whole: nonlinear gravity (PRH and TWB worked with the whole-sphere Green's function, both hemispheres summed); a share of a declared whole (E/(2π), a fraction of π/2); a carried average (VSK's order parameter, a mean over thousands of steps); and mass, which needs both hemispheres and a scale (R1640, R1641). It is also the faster route where a read of fewer bits pays in slew: after a jump in scale the log-domain filter, reading the error's size, recovers as fast as a one-bit loop at one decade and nearly four times as fast at ten, and faster than the turn's rational score, while at rest the one-bit loop ties it and the rational score is 10% tighter (BTL). Those are where a run can most usefully test the SHV against it, rather than where the two already tie.
 
 *Searched for, 10 December: who takes the π-free path, and why* (Tom: "so a physicist uses shv, but they dont identify
 it as shv.   what is going on here,?", then "yes, run the search.   look for how they might have gone with the Pi version
@@ -2985,7 +3008,8 @@ written before it was run and its runs recorded as they came out, the killed one
   `plans/tsh-plan.md`, `runs/tsh/`; entanglement as the heat per ratio, `plans/enh-plan.md`, `runs/enh/`; weak values,
   `plans/wvd-plan.md`, `runs/wvd/`; the plane's two laws, `plans/pfl-plan.md`, `runs/pfl/`; Berry's phase as the share,
   `plans/bwl-plan.md`, `runs/bwl/`; a resonance's width, `plans/phr-plan.md`; Faraday rotation, `plans/frd-plan.md`.
-- §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`.
+- §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`; a read in bits, `plans/bit-plan.md`, `runs/bit/`; one bit a cycle in a loop,
+  `plans/btl-plan.md`, `runs/btl/`.
 - §10: pool from inside, `plans/pol-plan.md`, `plans/por-plan.md`; the engines' tower, `plans/pex-plan.md`, `plans/pta-plan.md`,
   `plans/mja-plan.md`, the engine `pool-engine.js`; cooling, `plans/mrb-plan.md`; the face from home, `plans/cfh-plan.md`.
 - §11: seeds, `plans/tcf-plan.md`, `runs/tcf/`; relief, `plans/ref-plan.md`.
