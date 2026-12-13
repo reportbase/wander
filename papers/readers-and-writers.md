@@ -331,6 +331,24 @@ built into the figure, where the SHV builds it from reads. The scale so had is d
 true breadth by V\*/H, corrected only by a bridge (R1613); the SHV's, earned from reads, is in thumbs, and an amount
 still needs a unit carried in.
 
+**Three levels, and what the DHV gives mass.** (R1640; Tom: "the shv read is the baseline.   interesting things can
+learned from synthesing reads, such as parallax.   but you can also bypass the read enterly and measure the writes
+directly, but that has mass, and has two hemispheres."; R1641: "but look at what the dhv, it gives mass the geometry, by
+accounting for both hemispheres."; R1642: "so the shv is the read, the dhv is the mass", recorded as the vantages.) The
+read is the baseline: a pivot and a picked point, one hemisphere, no scale. Synthesizing reads is where more is learned,
+parallax the example, and it brings scale in thumbs, still with no mass (the paragraph above). The read can also be
+bypassed entirely and the writes measured directly, a contact or a collision, an amount in a unit (R896): that has mass
+and two hemispheres. It is the measurement that needs the mass, a probe or a contact; a write need not have one
+(R1463). The levels are not a ladder: the third is reached without the first two, and bypassing the read costs mass
+and the second hemisphere. The pool engine's contact, its mass ratio (h/v)³, is at this level (§1, "The engine,
+audited"). The two hemispheres are also what lets mass have a geometry (R1641): mass is a payload whose faces are summed
+until they cancel (R1621, R1632), a sum over every face, front and back, which one hemisphere cannot hold, so a read
+never meets mass as a thing. The DHV's one sphere holds both hemispheres as one whole, and the sum gets a centre, a
+size and a place: a geometry. General relativity carries this furthest, geometry and mass one object (R1626). That is
+the DHV's contribution, and it stands beside its flaws (R1625): V = H is still a declaration, named. So the SHV is the
+read's vantage and the DHV mass's (R1642): each a vantage, never the thing it holds; the mass stays the payload's,
+never the DHV (R1632, R1240). **Reading.**
+
 ## Start here: the mean and the median
 
 **The way in** (R1440; Tom, of R1438–R1439: "This is an important clarifying insight. One that others will use as the on
@@ -1295,8 +1313,8 @@ reading s = v/h (v in terms of h), or away from V, the far reading 1/s = h/v (h 
 every reading, no facing, one thumb, and meet at 1 at the corner (Tom, R1042, R1043). A write is a bounded thing with a size, a stride taken, a mark made, a unit carried in (D4); it is how a read is carried to a later
 read. Two looks held together are joined with no write. Neither a read
 nor a write holds both hemispheres. What holds both at once is the **dual hemispherical vantage** (DHV): the drawn shape, with both signs of every axis, the turn completed, the
-facings joined. It exists only as drawn: no standpoint holds both hemispheres, so the DHV is drawn, never stood at. Reads and writes are what is done from a standpoint, so the DHV has nothing to do
-with reads and writes: it is not a third act beside them, not a read of a larger kind, and not what they add up to. (A pull's payload also spans both hemispheres, but it is not the DHV: it is read at a place, a sum gathered there, no synthesis: *Reads and Writes in Physics* §6.4.2, "A read, a pull's payload and the DHV", R1240, R1632.)
+facings joined. It exists only as drawn: no standpoint holds both hemispheres, so the DHV is drawn, never stood at. Reads and writes are what is done from a standpoint, so the DHV is neither
+(it is the vantage that gives writes measured directly, with their mass and two hemispheres, a geometry: "Three levels, and what the DHV gives mass", R1640, R1641): it is not a third act beside them, not a read of a larger kind, and not what they add up to. (A pull's payload also spans both hemispheres, but it is not the DHV: it is read at a place, a sum gathered there, no synthesis: *Reads and Writes in Physics* §6.4.2, "A read, a pull's payload and the DHV", R1240, R1632.)
 It is classical geometry, held from above the figure, every side at once. This paper is about reads and
 writes; the DHV is brought in as the point of comparison, the familiar statement a read's or a write's form is
 set beside (e^(iπ) = −1 beside w(s)·w(1/s) = −1), and no result here is a result about it. The two hold one relation
