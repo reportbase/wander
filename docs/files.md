@@ -808,3 +808,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   ∫₋₁¹ dx/√(1 − x²) halved, by the same rule; the library's routes; exact rationals by Simpson. Predictions W1–W5 (the chord
   geometric at (1 + √2)^(−2n), the hemisphere algebraic, agreement to rounding, Simpson's m⁻⁴, the corner split exact), kill
   KW. Not run.
+  SWD run 1 (13 Dec 2026, Tom: "yes, run SWD"): `runs/swd/swd.py`, `run1.txt`. KW killed by W4 and W5, both on the chord's
+  side: exact Simpson ran at m⁻⁶, not m⁻⁴ (f‴ = 0 at both ends of the chord), and the corner split converged so much faster
+  (ρ = 4.61, rounding by n = 12) that D, still 2 ulps off at n = 22, was 3 ulps from it. W1 (the chord at 0.1719 a node
+  against (1 + √2)^(−2) = 0.1716, under 1e-15 at n = 20, no root or transcendental call), W2 (the hemisphere 1.4e-2 off at
+  n = 40, about 1/n) and W3 (every route the float64 nearest π/2) not killed.
