@@ -85,14 +85,16 @@ table, and what does each need and cost.
   given the big ball's mass (m = 1 at r = 0.7 R, a "steel" ball), struck head-on and at 30° by a big ball at 5 units a second,
   e = 0.96. The referee uses the masses given; the SHV's push takes (h/v)³ from the sizes and so treats the steel ball as
   0.343. Predicted from the two formulas before running: the small ball's change of motion, SHV over referee, is
-  (1 + 1/1)/(1 + 1/0.343) = 2/3.9155 = 0.51079 exactly (to 1e-12), at both angles, and the struck ball's direction the same.
+  (1 + 1)/(1 + 0.343) = 2/1.343 = 1.48920 exactly (to 1e-12), and the striking big ball's, 2·0.343/1.343 = 0.51080, at both
+  angles, the struck ball's direction the same. (Corrected 13 Dec 2026 before any run: the first draft gave 0.51079 to the
+  small ball, which is the big ball's ratio, misrounded.)
   This is not a fault of either engine but the place the SHV needs a carried amount (the mass) to agree, named.
 
 **Kill KT:** T1 with any contact outside the bound, or a disagreement on exact or overlap outside the counted `want` cases;
 T2 likewise on its subsets, or fewer than 1,000 big–small contacts logged; T3 with any board apart by more than 1e-12 at its
 first contact, or the identical-outcome shares below 80% (levels 1, 2) or 40% (levels 4, 5); T4 with any level's means more
 than 5% apart, p ≤ 0.01, or the cleared shares more than 5 points apart; T5 with any level's ratio outside 0.8–1.5; T6 with
-the ratio off 0.51079 by more than 1e-12 or the directions apart.
+either ratio off 1.48920 or 0.51080 (exactly 2/1.343 and 0.686/1.343) by more than 1e-12 or the directions apart.
 
 ## What it would and would not show
 
