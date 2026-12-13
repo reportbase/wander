@@ -349,8 +349,16 @@ function own(B, h, onSink, onRail) {
             const n = hit.n, vn = b.vx * n[0] + b.vz * n[1];
             if (!(vn > 0)) {   // touching but not closing (set down too close): out to touching
                 b.x -= n[0] * hit.gap; b.z -= n[1] * hit.gap; continue; }
+            // in deeper than this tick could take it (gap > vn·h): it did not touch within the tick but was put there, by the pushes
+            // between balls (a heap held in a corner by a slope). Out to touching, then Han's impulse. (13 Dec 2026, Tom, of the
+            // tilt table: "when I stop tilting the board, and balls are resting in the corner, I still see minor motion": the exact
+            // branch stepped such a ball back only v·h, so a slow one stayed in the cushion, deeper each tick as the heap pressed,
+            // until it stopped closing and the line above took it out in one tick, up to half a ball, into its neighbour, and the
+            // heap burst. The same rule as a pair's: contact within the tick is exact, from before it the old push. No reference
+            // shot reaches this line; the scale test stays bit for bit.)
+            if (hit.gap > vn * h) { b.x -= n[0] * hit.gap; b.z -= n[1] * hit.gap; han(b, n); if (onRail) onRail(b); continue; }
             // exact contact (POL run 9): it touched gap/vn ago; back to that moment, Han's impulse, on with the new motion
-            const tau = Math.min(h, hit.gap / vn);
+            const tau = hit.gap / vn;
             b.x -= b.vx * tau; b.z -= b.vz * tau;
             han(b, n); if (onRail) onRail(b);
             b.x += b.vx * tau; b.z += b.vz * tau;
