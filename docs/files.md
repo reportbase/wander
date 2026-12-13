@@ -858,3 +858,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `plans/swd-plan.md` (Runs), `runs/swd/`, SPN ("SWD run 1"; the note under "Where the two numbers come from"),
   *Reads and Writes* part 1 §3 and the run record §9, the physics paper §13.2–13.3 (kind N), essays 21, 40 and 41, and
   CLAUDE.md ("The sweep, the read and Ω").
+  SWT plan (13 Dec 2026, Tom: "whats next", then "yes" to SWD in two dimensions): `plans/swt-plan.md`. The sweep's total on
+  the triangle h + v + v₂ = 1 (the octant, π/2 again; the weight dh dv/(h² + v² + v₂²)^{3/2}, one root a point) by tensor
+  Gauss–Legendre after the Duffy map, against the round trip, the hemisphere over its quarter disc (which maps to SWD's 1D
+  round trip exactly), and the tetrahedron, where the weight (·)⁻² is rational again (total π²/8). Predictions T1–T5
+  (the triangle geometric at about 0.19 a point by a hand estimate of its singularities, the round trip algebraic, the same
+  numbers, the root count, the tetrahedron rational and geometric), kill KT. Not run.
