@@ -399,7 +399,7 @@ integral from horizontal to vertical is the same in every chart, the one quantit
 completion (the chord's ∫₀¹ dh/(h² + v²), a proper integral, the vertical reached at h = 0 and no ∞ declared; or, by the exchange and tangent addition, twice the
 rational series for the turns of slopes 1/2 and 1/3, Euler's split, exact in fractions to sixteen digits at forty terms, a limit),
 named π/2 in the angle's chart; writing it as a decimal renames it and does not remove π (R1633, R1639). The angle is the only chart with a flat weight and the only one with a
-transcendental coordinate, θ = arctan s: the DHV pays π at every point; the rational charts pay π
+transcendental coordinate, θ = arctan s, an inverse-trigonometric function of the slope at every point and transcendental at every nonzero rational slope (Lindemann–Weierstrass; home, s = 0, the one exception): that is the sense in which the DHV pays π at every point; the rational charts pay π
 once, at the total, a completion. The classical routes to π are these charts: Archimedes the arc's
 length (the half-slope weight), Madhava–Leibniz the heat over the near field, and Machin the exchange, tangent addition
 landing in integers on the corner (1/5 four times less 1/239 is 28561/28561). The pieces are classical and trivial, and the
@@ -2543,7 +2543,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | A share of the sweep or the hemisphere | its heat and the identities (s × 1/s = 1), whatever the total | the share as a number, E/(2π) or of π/2; needs the total declared | N | SHX, SHS, R1592, R1603 |
 | A turn | tangent addition on a held pair or quaternion; exact on integer turns | an angle added; a transcendental call a turn | N | SHX, SHS |
 | A direction held as two shares | the chord h + v = 1, h = 1/(1 + s): no root, no V; the turn's weight on it dh/(h² + v²), rational, median at the corner | the arc h² + v² = 1, a square root a direction, V = H declared; the weight the even angle | N | FRM, R1617 |
-| Where π is paid | once, at a declared total: every coordinate (s, h, t) and the weight rational | at every point: the angle θ = arctan s, the weight flat | N | FRM part D, R1619 |
+| Where π is paid | once, at a declared total: every coordinate (s, h, t) and the weight rational | in the coordinate at every point: the angle θ = arctan s, transcendental at every nonzero rational slope, the weight flat | N | FRM part D, R1619 |
 | The total itself, evaluated | on the chord, ∫₀¹ dh/(h² + v²), each node a rational evaluation: float64's rounding at n = 20 Gauss–Legendre nodes (12 split at the corner), the error falling by (1 + √2)⁻² a node; in exact rationals Simpson at m⁻⁶, no π, root or float; still a completion (R1639) | the round trip, the hemisphere's arc ∫₋₁¹ dx/√(1 − x²) halved, singular at both ends: 1.4·10⁻² off at n = 40, about 1/n; or π/2 taken as a library constant | N | SWD |
 | A read's capacity, in bits | K slots of equal heat carry log₂ K by their equality, a ratio, no total; the Cauchy's slots fixed by K reach it on data (within 3·10⁻⁵ to 2.6·10⁻⁴ bits); the chord's rational slots cost 0.031 at most; for K = 2ⁿ the edges laid from the corner by half-angle steps, no π | the entropy of a normalized density, the total declared to normalize; equal-angle slots laid by jπ/2K, π at every edge | N | BIT, R1644 |
 | A boost | the slope β, the Doppler σ or the light-cone share, rational; boosts multiply σ; no total, so no π | the rapidity added, a logarithm a boost | N | HYP |
@@ -2653,7 +2653,7 @@ stated plainly (R1625; Tom: "Withdraw r1616.  Dhv has many flaws, let's not pret
   on integer turns (SHX, SHS). [simulation]
 - **It makes transcendental calls a read does not:** 13 a shot (PSV), 3 a particle-step (VSK), four a step for a drone's
   attitude, each agreeing to rounding with the SHV's arithmetic. [simulation]
-- **It pays π at every point.** The angle flattens the weight by making every point transcendental; the rational charts
+- **It pays π at every point.** The angle flattens the weight by making its coordinate an inverse-trigonometric function of the slope at every point, so that every nonzero rational slope's angle is transcendental (Lindemann–Weierstrass; home, s = 0, the one exception); the rational charts
   pay π once, at the total, a completion, the same number in every chart, named π/2 in the angle's chart (R1619, R1633, R1639). A share needs the whole declared, E/(2π) or of π/2, where a read has the heat
   and the identities whatever the total (R1592, R1603). Each boost adds a logarithm, where slopes and Doppler factors
   multiply rationally (HYP). [exact]

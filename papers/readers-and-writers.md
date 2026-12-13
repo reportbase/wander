@@ -18,7 +18,7 @@ decides which. One weight lies on the relation space h to v, and the chain rule 
 derivative (the heat) is rational in every chart but the angle's, and the integral is the same in all: the relation
 space integrated, on the chord ∫₀¹ dh/(h² + v²), is a proper integral, the vertical reached at h = 0 and no ∞
 declared: a completion, the one chart-free number (1.5707963…), and π/2 is that
-number's name in the angle's chart (R1633, R1639). The DHV takes the angle, the one chart that flattens the weight by making every point transcendental, and so pays π at every point.
+number's name in the angle's chart (R1633, R1639). The DHV takes the angle, the one chart that flattens the weight, and pays for it in the coordinate: the angle is an inverse-trigonometric function of the slope at every point, and every nonzero rational slope's angle is transcendental (Lindemann–Weierstrass; home, s = 0, the one exception). That is what "π at every point" means here.
 The SHV keeps every point rational, on a compact chord with a rational, root-free integrand; π enters once, at the total, a completion named π/2 in the angle's chart (R1619, R1633, R1639). Each piece is classical; the assembly is not
 found stated, and it is what this paper offers ("The foundation"). What follows is the SHV's arrangement.
 
@@ -171,6 +171,12 @@ Malus's law holds one thing in two forms: the amplitudes on the arc, their inten
 heat 1/(1 + s²) is h² on the arc. FRM's census of seventeen laws found each one where its parts put it, with the form
 named before the law was reduced. **Checked.**
 
+**h and v name the parts in the chart chosen** (the v40 review). The four forms do not share one pair of numbers: on the
+chord h = 1/(1 + s), on the arc h = 1/√(1 + s²) (and by half-slope (1 − t²)/(1 + t²)), on the square h = 1/max(1, s). The
+same direction has a different h in each. What stays the same across the charts is the relation space, its one weight
+and its total; a formula in h and v holds in the chart it was written in, and is carried to another only by the change
+of chart (the chain rule, below).
+
 **One weight in every chart.** The turn's even weight on the relation space h to v, in one facing, can be written in any
 of these forms:
 
@@ -179,7 +185,7 @@ of these forms:
 | the slope s = v/h | 1/(1 + s²) | once, at the total: a completion, the same number in every chart, named π/2 in the angle's chart (R1639) |
 | the chord h = 1/(1 + s), v = s/(1 + s) | 1/(h² + v²) = 1/(1 − 2hv) | once, at the total: a completion, the same number in every chart, named π/2 in the angle's chart (R1639) |
 | the arc by half-slope t, h = (1 − t²)/(1 + t²), v = 2t/(1 + t²) | 2/(1 + t²) | once, at the total: a completion, the same number in every chart, named π/2 in the angle's chart (R1639) |
-| the angle θ, with V = H declared (the DHV's) | 1, flat | at every point: θ = arctan s |
+| the angle θ, with V = H declared (the DHV's) | 1, flat | in the coordinate, at every point: θ = arctan s, transcendental at every nonzero rational slope |
 
 Calculus does three jobs here:
 - **The derivative is the read's.** The weight per unit of coordinate is the heat: a rate, rational in every chart but
@@ -195,8 +201,10 @@ Calculus does three jobs here:
   the two only when both ends are held, so it is never the identities' 1 (R1593).
 
 **How the two vantages arrange the pieces.** The angle is the one chart that makes the weight flat, and it does so by
-making every coordinate transcendental. The rational charts keep every coordinate rational and let the weight bend; the
-bend is the heat. So the DHV pays π at every point, and the SHV pays it once, at the total, a completion named π/2
+making the coordinate an inverse-trigonometric function of the slope: every nonzero rational slope's angle is
+transcendental (Lindemann–Weierstrass: a nonzero algebraic angle has a transcendental tangent), home, s = 0, the one
+exception. The rational charts keep every coordinate rational and let the weight bend; the
+bend is the heat. So the DHV pays π in the coordinate at every point, and the SHV pays it once, at the total, a completion named π/2
 in the angle's chart (R1633, R1639):
 
 | | SHV | DHV |
@@ -206,7 +214,7 @@ in the angle's chart (R1633, R1639):
 | the weight | bends: the heat, rational | flat |
 | a turn | tangent addition, (a + b)/(1 − ab), exact on rational slopes | an angle added |
 | the middle | the median, the corner s = 1, fixed by the exchange | the mean angle π/4, which needs the total |
-| π | once, at the total: a completion, the same number in every chart, named π/2 in the angle's chart (R1639) | at every point |
+| π | once, at the total: a completion, the same number in every chart, named π/2 in the angle's chart (R1639) | in the coordinate at every point (θ = arctan s; transcendental at every nonzero rational slope) |
 
 The classical routes to π are these same pieces, each in one chart. Archimedes took the arc's length, which is the weight
 in the half-slope chart. Madhava and Leibniz summed the heat over the near field (1 − 1/3 + 1/5 − … = π/4, each partial sum
@@ -252,6 +260,11 @@ distance is the unit every reading in the figure is made in.
 - **Declared for the whole, it is V = H.** The DHV holds a figure whole only by setting V = H (R1577). That is the
   same distance declared for the other party and for every pivot at once. The SHV's thumb assigned to H and the DHV's
   V = H are one declaration, made from its two ends.
+
+**Reference, unit, size** (the v40 review). The three jobs give one distance three standings, and only one of them is a
+measured size. The gap between the pivot and the picked point is a reference, not a measurement; H is a writer's name for
+it as a length; it becomes a unit only when carried as a link (a relation measured beforehand, R230) or declared for the
+whole as V = H; it becomes a size in amounts only through a bridge. None of these is the object's true size, V\*.
 
 How the carried thumb becomes V = H. A read with the thumb alone has the Cauchy at its corner only if the other party is drawn at
 the same length: with V drawn at cH, c ≠ 1, the sweep is no turn and "even" splits three ways, only one with its median
@@ -360,7 +373,9 @@ the other half beyond it, the split at the corner, where the beam meets the shor
 no unit and nothing remembered. A running average of where the beams land never settles: one beam near the horizon lands
 as far out as it likes, and the average of N landings is spread no narrower than a single landing (the Cauchy, §3). The
 paper's two vantages are those two kinds of number. **The DHV is the mean; the SHV is the median: the mean is what a
-history can carry, the median what an open vantage facing a horizon holds.** Two medians are kept apart. The stage's
+history can carry, the median what an open vantage facing a horizon holds.** This is a correspondence between the two
+vantages and the two statistics, not a law of statistics (the v40 review): a present set of amounts can be averaged, and
+the median of a history needs more than its mean, as what follows says. Two medians are kept apart. The stage's
 median, the corner, is not computed: the exchange of a slope with its reciprocal gives it, the same in every scene. The
 paint's median, the median direction of what arrives, is computed, by holding the hemisphere's payload at once. A record
 of writes is always a record of what has happened (R1049), and the least it can carry forward is a running mean, a sum and
@@ -2503,7 +2518,7 @@ cycle, one stage, many plays" above. **Checked** (exact; Cassini measured).
 the DHV's flaws to Reads and Writes"). No number the DHV gives for a question the read also answers has come out wrong.
 Its flaws are in its default tools, what they cost and what they declare: its middle, the mean, misses (SHS, PLX; R1609,
 R1461); its turns by angles are less accurate in floats (SHX, SHS); it calls transcendentals a read does not (PSV, VSK);
-it pays π at every point (R1619, R1592, R1603, HYP); it declares without naming (R1577, R1580, SHF); it merges stage and
+its coordinate is an inverse-trigonometric function of the slope at every point, transcendental at every nonzero rational slope (R1619, R1592, R1603, HYP); it declares without naming (R1577, R1580, SHF); it merges stage and
 play (R1626). They cost steps and declarations, not correctness; VSK's killed exponents failed on both routes and are
 not counted.
 

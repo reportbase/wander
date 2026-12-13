@@ -79,9 +79,10 @@ And the other way (R1645): a bit picked, 0 or 1, is h and v at their ends, and n
 
 There is one more thing the charts show, and it is the clearest way to tell the two vantages apart.
 
-Only one chart makes the weight flat: the angle. It does it by making every coordinate transcendental. A direction's angle
-is θ = arctan s, and the arctangent is an integral. So in the angle chart every direction carries a piece of π, and the
-DHV pays π at every point.
+Only one chart makes the weight flat: the angle. It does it by making the coordinate an inverse-trigonometric function of the slope. A direction's angle
+is θ = arctan s, and the arctangent is an integral. Every nonzero rational slope then has a transcendental angle
+(Lindemann–Weierstrass: a nonzero algebraic angle has a transcendental tangent); home, s = 0, is the one exception. That is
+the sense in which the DHV pays π at every point: in the coordinate, not in every formula.
 
 Every other chart keeps every coordinate rational: a slope, a share of a sum, a half-slope. In those charts the weight
 bends, and the bend is the heat, rational. π then appears once, at the total, a completion, and not before (R1639). The SHV pays
@@ -152,8 +153,8 @@ where the first pays it everywhere.
 
 **What the DHV's arrangement costs** (R1625). Its flaws follow from how it sets out the three pieces. No number it gives
 for a question the read also answers has come out wrong; the costs are these.
-- *It pays π at every point.* Choosing the angle as the chart flattens the weight by making every point transcendental
-  (R1619). A share then needs the whole declared, and a boost adds a logarithm where slopes multiply rationally (HYP).
+- *It pays π at every point.* Choosing the angle as the chart flattens the weight by making the coordinate an inverse-trigonometric function of the slope, transcendental at every nonzero rational slope
+  (Lindemann–Weierstrass; home, s = 0, the one exception; R1619). A share then needs the whole declared, and a boost adds a logarithm where slopes multiply rationally (HYP).
 - *It declares without naming.* The arc h² + v² = 1 drawn as a circle needs V = H, and trigonometry rests on that
   declaration, seldom stated as one (R1577, R1580). The chord h + v = 1, the read's own frame, needs neither a root nor a
   V (R1618).
