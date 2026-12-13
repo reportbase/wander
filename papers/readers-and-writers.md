@@ -171,7 +171,7 @@ Malus's law holds one thing in two forms: the amplitudes on the arc, their inten
 heat 1/(1 + s²) is h² on the arc. FRM's census of seventeen laws found each one where its parts put it, with the form
 named before the law was reduced. **Checked.**
 
-**h and v name the parts in the chart chosen** (the v40 review). The four forms do not share one pair of numbers: on the
+**h and v name the parts in the chart chosen.** The four forms do not share one pair of numbers: on the
 chord h = 1/(1 + s), on the arc h = 1/√(1 + s²) (and by half-slope (1 − t²)/(1 + t²)), on the square h = 1/max(1, s). The
 same direction has a different h in each. What stays the same across the charts is the relation space, its one weight
 and its total; a formula in h and v holds in the chart it was written in, and is carried to another only by the change
@@ -261,11 +261,11 @@ distance is the unit every reading in the figure is made in.
   same distance declared for the other party and for every pivot at once. The SHV's thumb assigned to H and the DHV's
   V = H are one declaration, made from its two ends.
 
-**Reference, unit, size** (the v40 review). The three jobs give one distance three standings, and only one of them is a
+**Reference, unit, size.** The three jobs give one distance three standings, and only one of them is a
 measured size. The gap between the pivot and the picked point is a reference, not a measurement; H is a writer's name for
 it as a length; it becomes a unit only when carried as a link (a relation measured beforehand, R230) or declared for the
 whole as V = H; it becomes a size in amounts only through a bridge. None of these is the object's true size, V\*.
-The other end has the same fence (the v41 review). The V of V = H is a drawing, not a breadth: the other party drawn at the thumb's length so that the sweep is a turn (R215), saying nothing of how big the other is; the read itself has no V (R1633). V\* is the other party's true breadth, an amount never read; a wrong V\* costs one factor in amounts, the same on both sides of the corner, and one bridge corrects it (R1613). Never read the drawn V as V\*.
+The other end has the same fence. The V of V = H is a drawing, not a breadth: the other party drawn at the thumb's length so that the sweep is a turn (R215), saying nothing of how big the other is; the read itself has no V (R1633). V\* is the other party's true breadth, an amount never read; a wrong V\* costs one factor in amounts, the same on both sides of the corner, and one bridge corrects it (R1613). Never read the drawn V as V\*.
 
 How the carried thumb becomes V = H. A read with the thumb alone has the Cauchy at its corner only if the other party is drawn at
 the same length: with V drawn at cH, c ≠ 1, the sweep is no turn and "even" splits three ways, only one with its median
@@ -375,7 +375,7 @@ no unit and nothing remembered. A running average of where the beams land never 
 as far out as it likes, and the average of N landings is spread no narrower than a single landing (the Cauchy, §3). The
 paper's two vantages are those two kinds of number. **The DHV is the mean; the SHV is the median: the mean is what a
 history can carry, the median what an open vantage facing a horizon holds.** This is a correspondence between the two
-vantages and the two statistics, not a law of statistics (the v40 review): a present set of amounts can be averaged, and
+vantages and the two statistics, not a law of statistics: a present set of amounts can be averaged, and
 the median of a history needs more than its mean, as what follows says. Two medians are kept apart. The stage's
 median, the corner, is not computed: the exchange of a slope with its reciprocal gives it, the same in every scene. The
 paint's median, the median direction of what arrives, is computed, by holding the hemisphere's payload at once. A record
@@ -409,8 +409,7 @@ direction from it, and every one alike: no facing, no heat, no corner, nothing n
 builds out only from a point picked (step 5; R1286).
 
 **2. One point picked.** From the first point, pick another, any point. What is picked is not one point on a sweep but
-the *sweep* itself, the whole density map, centred on the pick (R1590; the older word for the picked point, the trace,
-is retired). The pick breaks the lone pivot's
+the *sweep* itself, the whole density map, centred on the pick (R1590). The pick breaks the lone pivot's
 sameness: it is what the facing, the heat (step 5), the corner and the split into near and far (step 10) are built
 about. The distance between them is not
 measured but assigned: it is the thumb, the gap from the pivot to the point picked (H its length, a writer's name; R1633),
@@ -555,7 +554,7 @@ link shows as a gap when the chain closes without saying which link; on a curve 
 reached. Several of these checks are identities, true by how the chain is built (§9, "A shape is a chain of pivots").
 
 **One derivation, and why it is this one.** Picking sets the hypotenuse (Tom, R1170). Laying the thumb along a leg
-instead (R1161, withdrawn) made every reading a leg and left the root in the hypotenuse: cleaner arithmetic, but not
+instead would make every reading a leg and leave the root in the hypotenuse: cleaner arithmetic, but not
 what picking does, since the leg's length changes with the direction picked and the turn does not keep it. So there is
 one derivation, the less clean one, and it is the logically correct one: the thumb is the distance assigned to the pick
 and kept by the turn, and the legs are derived. The fractions the leg gave are not lost: they are the readings, ratios
@@ -598,7 +597,7 @@ and returns (steps 2–4). No circle is drawn, no angle is used, and no V or uni
   standpoint at one moment. *Reading*, the act, is anything continuous and unmoved by scaling had with nothing kept.
   Two looks held together at once, with nothing kept
   between them, are still reading (D3), though they are two reads and not one; closing a circle, with its π and 2π, is a join of several (D7), and a join is not a read. The read defined here is the faced read, the look: one
-  hemisphere, a facing, no amount. A place whose parts face every way is read through each part's face, the payloads summed: a pull, or any write at its place (R1435 named it a *take*; R1632 retired the word: the read is the stage to various plays). Both hemispheres, the amount, the sum and the move under scaling are the payload's, never the read's. "A read" here means the faced read; where the play is a pull, it is named.
+  hemisphere, a facing, no amount. A place whose parts face every way is read through each part's face, the payloads summed: a pull, or any write at its place (R1632: the read is the stage to various plays). Both hemispheres, the amount, the sum and the move under scaling are the payload's, never the read's. "A read" here means the faced read; where the play is a pull, it is named.
 - **D3. A distance in thumbs**, called a parallax extent, or *extent*, in this paper, is a gap across: d/H, or one
   distance against another, d₁/d₂. Scaling the world
   leaves it unchanged, as it leaves a read; but no single look holds it. Two looks held together give it, as a
@@ -692,7 +691,7 @@ bound to the past, and that comes out as independence, not erasure: a read write
 the history (the past reaches it only as paint, R1143), so **the DHV carries the average of history; the SHV holds none
 of it, so a write made from the present read can depart from that average, and the record changes only if a write
 changes it.** The record is a resource, not a command. So the two are **partners, not competitors**: each does a part
-the other cannot, and the read–write cycle needs both (R1104's "competes" withdrawn; it meant only the same results,
+the other cannot, and the read–write cycle needs both (R1104,
 R1229). *Read* and *write* stay geometric and operational words: nothing responds, chooses or is aware (R1065, R1346);
 "select" is the read's pick (R1319), and the response is the write. These are the two vantages' characteristic
 principles, not formulas every system computes; the aim is explanatory compression, not universal uniformity, and many
@@ -1799,8 +1798,7 @@ and the sphere's 8Ω, a share tending to 1/Ω), that number is the DHV's total, 
 made from outside the read, and should be read as π/2 marked the DHV's. Where this paper earlier said "the sweep is Ω"
 (R1524, R1590) it means: the sweep is the density map, Ω its total, had by integrating the relation space to its ends
 (on the chord, h = 0 to 1; R1633); R913's "never call Ω a total" means a total as π/2, the angle's name, which the read
-does not have. The earlier wording here (Ω = π/2 as one letter for the total, R910; Ω and 1/Ω as limits a read and a
-write encounter, R913; Ω where it helps and π where not, R916) is withdrawn. π is written where the DHV's own number is
+does not have. π is written where the DHV's own number is
 meant (facings joined, the turn completed) and where a classical statement is quoted by name.
 
 **The total by the chord, against the round trip** (SWD; Tom: "good example is pi/2.   integrates a full hemisphere that
@@ -1874,21 +1872,19 @@ pick another" stands (R1156); what the pick gives is a sweep. The picked point i
 called the sweep, since a read is never one point on its map (R1540). And a sweep is a sweep of densities, with
 nothing yet in them: observation fills them with light, but anything can fill them, as the arrays show (the toolbar's
 array of buttons laid on the Cauchy's turn, R1574; the payload-free pages, where the same heat holds any payload).
-The densities are the stage; what fills them is the play (R1560). The older wording, the trace and the pivot, is
-the sweep and the pivot from here on; where a quoted ruling says "trace", it means the sweep.
+The densities are the stage; what fills them is the play (R1560). Where a quoted ruling says "trace", it means the sweep.
 
 **The sweep is not walked.** (R1546; Tom: "Sometimes we suggest the sweep is a journey, that we walk the sweep. We do
-not, it's a heat map.") Nothing travels the sweep: there is no trace moving from home toward the horizon, no step after
-step, no arc covered. The sweep is the heat map, given at every reading at once (R1540, R1541). Where this paper used to
-say the trace walks the arc and the pivot points at it (R1110, R1112), the walk was the DHV's drawing of the heat: the
-arc the picked point would trace if the turn were made in time. For the read the same mathematics is the heat per unit
+not, it's a heat map.") Nothing travels the sweep: nothing moves from home toward the horizon, no step after
+step, no arc covered. The sweep is the heat map, given at every reading at once (R1540, R1541). A walk along the arc is the DHV's drawing of the heat: the
+arc the picked point would trace if the turn were made in time (R1110, R1112). For the read the same mathematics is the heat per unit
 of slope, h²·ds = ds/(1 + s²), with nothing done. Real walks (strides counted to a foot, a step between pivots) are
 writes, and stay walks.
 
 **A point is the geometric index.** (R1596; Tom: "If I was to examine my own ideas,  prior to our recent insights, I used to think in terms of points or by extension indexes. That's why my base line is always arrays.  Points than seem comfortable, same basic idea."; then, to Claude's reading, "Yes, points seem the geometric version of an index.") Where the framing came
 from: an array is points with an index on each, and a point is the geometric form of an index. Thinking in points
-made the sweep a walk from home to the horizon, one index after the next (withdrawn, R1584), the pick one point on it
-(withdrawn, R1590), and a meeting of two things a matching point by point (replaced by whole maps meeting, R1585). What
+made the sweep a walk from home to the horizon, one index after the next (against R1584), the pick one point on it
+(against R1590), and a meeting of two things a matching point by point (whole maps meet, R1585). What
 replaces it keeps the array and moves it. The density map is the stage, given whole; the array is the play laid on it
 (R1574); a read is one frame of slots, the heat map its layout, paint landing in every slot at once (R1541); and a
 finite array covers the whole sweep to the horizon because the density places its slots, K and not N (R1575). The
@@ -2140,8 +2136,7 @@ and 3d, the games page's row of boards (and its heading and tilt rings until the
 Item k stands at the turn (k − f)·π/n from the focus and is laid by its slope; an item past the bar's end is off,
 reached by turning, and nothing shrinks. At H = 8 on a 1200 px bar the same 23 are held at every N from 100 to 10¹⁵
 and without end, a repaint moves no slot, and a writer's layout of 2W/N pixels an item tells none apart past about a
-thousand. The line chart x = s/(1 + |s|), which the bars used from 27 November to 7 December (R1266, withdrawn for the
-bars by R1574), also tells about 27 apart at every N, but it keeps a place for every one of the N, the rest pressed
+thousand. The line chart x = s/(1 + |s|) (R1266) also tells about 27 apart at every N, but it keeps a place for every one of the N, the rest pressed
 into strips toward the horizon; the Cauchy keeps K and lays nothing past the bar's end. Such a bar's trigonometry sits
 only where a count meets the turn (Tom, R1575: "The tangent and arctan are needed because the array is discrete"): one
 tan(π/n) a layout turns "one item of n" into the step in slope, after which tangent addition, s' = (s + t)/(1 − s·t),
@@ -2283,7 +2278,7 @@ means Part 2; the definitions (D1–D7), §0 to §5, the central hypothesis and 
 
 **Stated** (R1320; Tom: "This is read write cycle is very elegant, so much so that it might be engine of reality. Just a
 hypothesis."; then "record it, add to the papers as the central hypothesis and include the historical context and
-similar theories and how they are similar and different."). *What happens in the world is reads and writes in turn.* A read focuses on one pick and takes in what is there. A write is what the read leaves: a change of state, with a size, that any later read can meet. The next read focuses on whatever writes have accumulated. Where the faces of what arrives cancel, the read is of a payload summed over every direction, as a pull (R1632; R1435 called it a *take*, a word retired). Continuous laws, where they hold, are this cycle at its limit (R807, R1239).
+similar theories and how they are similar and different."). *What happens in the world is reads and writes in turn.* A read focuses on one pick and takes in what is there. A write is what the read leaves: a change of state, with a size, that any later read can meet. The next read focuses on whatever writes have accumulated. Where the faces of what arrives cancel, the read is of a payload summed over every direction, as a pull (R1632). Continuous laws, where they hold, are this cycle at its limit (R807, R1239).
 
 **Discrete things read; continuous reads write.** (R1587; Tom: "Humans are discreet are the result of many writes, yet
 we read continuously."; "I'm just noticing that the two things interlock somehow."; then, of this statement, "Record the
@@ -2529,7 +2524,7 @@ weight (RCP), the SHV is the preferred path, and the clearer, naming what it ass
 and nothing checked favours the DHV. It is not yet shown preferred in quantum mechanics or linear gravity, and its
 method has not been used in nonlinear gravity: PRH and TWB used the whole-sphere Green's function. No number differs.
 
-**Where the DHV is the route used** (the v41 review). "Nothing checked favours the DHV" means no number checked came out better by its route; it does not mean the DHV is never the route taken. It is, wherever a figure must be held whole: nonlinear gravity (PRH and TWB worked with the whole-sphere Green's function, both hemispheres summed); a share of a declared whole (E/(2π), a fraction of π/2); a carried average (VSK's order parameter, a mean over thousands of steps); and mass, which needs both hemispheres and a scale (R1640, R1641). Those are where a run can most usefully test the SHV against it, rather than where the two already tie.
+**Where the DHV is the route used.** "Nothing checked favours the DHV" means no number checked came out better by its route; it does not mean the DHV is never the route taken. It is, wherever a figure must be held whole: nonlinear gravity (PRH and TWB worked with the whole-sphere Green's function, both hemispheres summed); a share of a declared whole (E/(2π), a fraction of π/2); a carried average (VSK's order parameter, a mean over thousands of steps); and mass, which needs both hemispheres and a scale (R1640, R1641). Those are where a run can most usefully test the SHV against it, rather than where the two already tie.
 
 ## Where the ideas come from
 

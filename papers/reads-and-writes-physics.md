@@ -256,7 +256,7 @@ it as a length; it becomes a unit only when carried as a link (a relation measur
 whole as V = H; and it becomes a size in amounts only through a bridge below. None of these is the thing's true size,
 V\* (R1613, R1631, R1633). Likewise the V of V = H is a drawing, the other party drawn at the thumb's length so that the
 sweep is a turn (R215), not its breadth; V\* is that breadth, never read, a wrong V\* costing one factor that one bridge
-corrects (the v41 review). The bridges of the cases in this paper are few and named each time:
+corrects. The bridges of the cases in this paper are few and named each time:
 
 - **a speed**, of light or sound, turning a direction's change into a time, or a delay into a range (ranging
   is writing: it carries in the signal's speed and a clock);
@@ -2741,7 +2741,7 @@ measured to be easier to work; in nonlinear gravity (PRH, TWB) its method has no
 is still empty), so the preference is in cost, robustness and clarity at the sizes measured, never a claim that the DHV
 gets a number wrong.
 
-*Where the DHV is the route used* (the v41 review). "Nothing checked favours the DHV" means no number checked came out better by its route; it does not mean the DHV is never the route taken. It is, wherever a figure must be held whole: nonlinear gravity (PRH and TWB worked with the whole-sphere Green's function, both hemispheres summed); a share of a declared whole (E/(2π), a fraction of π/2); a carried average (VSK's order parameter, a mean over thousands of steps); and mass, which needs both hemispheres and a scale (R1640, R1641). Those are where a run can most usefully test the SHV against it, rather than where the two already tie.
+*Where the DHV is the route used.* "Nothing checked favours the DHV" means no number checked came out better by its route; it does not mean the DHV is never the route taken. It is, wherever a figure must be held whole: nonlinear gravity (PRH and TWB worked with the whole-sphere Green's function, both hemispheres summed); a share of a declared whole (E/(2π), a fraction of π/2); a carried average (VSK's order parameter, a mean over thousands of steps); and mass, which needs both hemispheres and a scale (R1640, R1641). Those are where a run can most usefully test the SHV against it, rather than where the two already tie.
 
 *Searched for, 10 December: who takes the π-free path, and why* (Tom: "so a physicist uses shv, but they dont identify
 it as shv.   what is going on here,?", then "yes, run the search.   look for how they might have gone with the Pi version
