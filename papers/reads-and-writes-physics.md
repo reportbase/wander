@@ -132,7 +132,7 @@ whole, V declared equal to H, the mean). They part by what each needs: a total, 
 close without π; the total does not: the relation space the thumb sets up, integrated on the chord, is a proper integral,
 the vertical reached at h = 0 and no ∞ declared, but evaluating it is a completion, the one chart-free number, named π/2 in the angle's chart (R1633, R1639). One read has no scale; the SHV builds scale
 from several reads (parallax, a carried link), where the DHV has it by definition, V = H the radius of one sphere held
-whole, and so reconciles discrete, scaled things with continuous, scale-free observation in one figure (R1634, R1635); a shot and a flock run with no trigonometric call; a cluster's distance from noisy parallaxes is found
+whole, and so reconciles discrete, scaled things with continuous, scale-free observation in one figure (R1634, R1635). The read is the baseline; reads synthesized (parallax) give scale in thumbs and no mass; writes measured directly bypass the read and have mass and two hemispheres, and the DHV, by holding both, gives mass a geometry: the SHV is the read's vantage, the DHV mass's (R1640–R1642); a shot and a flock run with no trigonometric call; a cluster's distance from noisy parallaxes is found
 by the median with no declaration, where a per-star distance with a mean needs a declared prior and, where the parallax
 is weak, follows it. In every seam found so far the numbers agree where both answer the same question; where they differ
 the two are answering different questions (a median against a mean, a present step against a carried average). §13
@@ -1205,7 +1205,11 @@ Cauchy" is only the name for a density: the read's over its directions, from an 
 from the inverse square. Both are a/(2π(a² + ρ²)^(3/2)) on a plane, for different reasons resting on one premise,
 evenness from a point (R1184), and the shared form is why they compose (CRC); "the same for a look and a pull" (R1195,
 R1234) means that. Observing gravity is a read of its payload: a plumb line or a bent ray shows the look the whole
-sphere's columns summed at a place, reaching one hemisphere as directions.
+sphere's columns summed at a place, reaching one hemisphere as directions. The third column is still the payload's geometry's home (R1640–R1642; Tom: "but
+look at what the dhv, it gives mass the geometry, by accounting for both hemispheres."): gravity's column is a sum over
+both hemispheres held by no one, which a read never meets as a thing; the DHV holds both hemispheres as one sphere and
+gives that sum a centre, a size and a place, mass with a geometry, general relativity the furthest case (R1626). It
+stays a vantage on the payload, never the payload (R1632): the SHV is the read's vantage, the DHV mass's. [reading]
 
 *A rock dropped from the hand* (R1241). What is observed is gravity's effects, never its summed payload itself. Let go at arm's length
 L, the rock is a direction going down, s = y/L = (g/2L)·t², a parabola in the slope counted in ticks, all fractions,
@@ -1607,7 +1611,7 @@ link, the step B, the one thing here with a size and so the one thing scaling mo
 standpoint, the same law set down again. With each read taken as a slope off the link, s₁ and s₂, the two held together
 give B/d = 1/s₁ + 1/s₂, the distance in links, with no angle and no π. Metres come last, when the link is given a
 length (§1.3's bridge). The circle on the link, s₁·s₂ = 1, is the link's own corner: inside it the link is a ruler,
-outside it a fraction of the distance (the annual parallax). The rest of this section is the same fact in the DHV's
+outside it a fraction of the distance (the annual parallax). Parallax is the second of three levels (R1640): the read the baseline, reads synthesized, writes measured directly; it brings scale in links, in thumbs, with no mass, where a write measured directly (a contact, a collision) has mass and two hemispheres. The rest of this section is the same fact in the DHV's
 cotangents, with the reads' errors.
 
 Two standpoints a step B apart each read a point: cot a from one end and cot b from the other. Then cot a + cot b is B
@@ -2638,6 +2642,12 @@ stated plainly (R1625; Tom: "Withdraw r1616.  Dhv has many flaws, let's not pret
   Its case for itself, in geometry (R1635): one read has no scale, and the SHV builds scale from several reads
   (parallax, a carried link); the DHV has scale by definition, the radius V = H of one figure held whole, so one figure
   does what the SHV needs several reads for. The scale is defined, not read, off by V\*/H until a bridge. [reading]
+- **It gives mass a geometry** (R1640, R1641, R1642). The read is the baseline and reads synthesized give scale in thumbs
+  with no mass; writes measured directly bypass the read, and that has mass and two hemispheres (the measurement needs the
+  mass; a write need not have one, R1463). Mass is a payload's faces summed until they cancel (R1621, R1632), a sum no
+  one hemisphere holds; the DHV holds both as one sphere and gives it a centre, a size and a place. This is its
+  contribution, beside its flaws: V = H is still a declaration, named. The SHV is the read's vantage, the DHV mass's, each
+  a vantage, never the thing it holds. [reading]
 
 Not counted against it: VSK's fitted exponents were killed on both routes alike, the fit's failure, not the vantage's.
 The structural items cost the DHV steps and declarations, not correctness. Where the next seam might be of kind #, a
