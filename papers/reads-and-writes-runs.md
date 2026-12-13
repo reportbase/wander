@@ -538,3 +538,21 @@ share elsewhere".*
 - Run 3 (R1514): three rational points on a circle of radius 7/2, curvature² = 4/49 exactly; collinear 0; three rational
   points of the unit sphere read in a loop come back turned by the excess, tan(E/2) = 1/6 and 1770794/1929881, equal to
   Van Oosterom–Strackee's. Two vacuous "ok" lines in a first draft taken out before the record.
+
+## 9. From §3: the sweep's total by two routes (SWD)
+
+`plans/swd-plan.md`, `runs/swd/swd.py`, `runs/swd/run1.txt`; SPN "SWD run 1". Predictions first; float64 and exact
+rationals (Python `fractions`), Gauss–Legendre nodes by Newton at 50 digits.
+
+- Run 1 (13 Dec 2026, Tom: "yes, run SWD"): kill KW killed, by W4 and W5; W1–W3 not killed.
+  - W1, the chord D = ∫₀¹ dh/(h² + (1 − h)²): error rate 0.1719 a node against (1 + √2)⁻² = 0.1716; under 10⁻¹⁵ at
+    n = 20 (predicted by n = 22). Not killed.
+  - W2, the round trip H = ½∫₋₁¹ dx/√(1 − x²): 1.369·10⁻² at n = 40; log-log fit R² 0.99981, slope −0.960, against
+    semilog 0.92182: algebraic, about 1/n. Not killed.
+  - W3: D (n = 30), D½, `math.pi/2`, `2·atan(1)`, `atan2(1, 0)` all 1.5707963267948966, 0 ulps apart. Not killed.
+  - W4, exact Simpson on the chord: exponent −6.109 over m = 8 … 1024, outside the predicted −4.4 to −3.6. Killed. Cause,
+    found after: f′ = ±2, f‴ = 0, f⁽⁵⁾ = ∓960 at h = 0 and 1, so the h⁴ Euler–Maclaurin term vanishes and h⁶ leads.
+    m = 1024 gives 7.0·10⁻¹⁹, its denominator 1,644 digits.
+  - W5, the corner split D½ = 2∫_½¹: 3.0 ulps from D at n = 22 (predicted ≤ 2). Killed. Cause, found after: D was itself
+    still 2 ulps off at n = 22, while on [½, 1] the poles map to x = −1 ± 2i, ρ = 4.61, ρ⁻² = 0.047 a node, and D½ had
+    reached rounding by n = 12.

@@ -1784,6 +1784,22 @@ does not have. The earlier wording here (Ω = π/2 as one letter for the total, 
 write encounter, R913; Ω where it helps and π where not, R916) is withdrawn. π is written where the DHV's own number is
 meant (facings joined, the turn completed) and where a classical statement is quoted by name.
 
+**The total by the chord, against the round trip** (SWD; Tom: "good example is pi/2.   integrates a full hemisphere that
+divided it by 2.   it works, but it might be better to integrate the sweep directly, without the round trip into a full
+hemisphere", then "right, the result does not change just the route to it"). The same rule (Gauss–Legendre, n nodes) was
+put to the two routes to the one total. On the chord, ∫₀¹ dh/(h² + (1 − h)²), each node a rational evaluation with no
+root and no transcendental call: the error falls by (1 + √2)⁻² ≈ 0.172 a node (0.1719 measured), the rate the
+integrand's poles at h = (1 ± i)/2 set, and reaches float64 rounding at n = 20; split at the corner, h = ½, the poles
+stand farther off and it reaches rounding at n = 12. By the round trip, the hemisphere's arc ∫₋₁¹ dx/√(1 − x²) halved,
+whose integrand blows up at both ends, the error is still 1.4·10⁻² at n = 40 and falls only as about 1/n. In exact
+rationals, Simpson's rule on the chord gives the total's rational approximants with no π, no root and no float, its
+error falling as m⁻⁶ (7·10⁻¹⁹ at m = 1024), faster than the usual m⁻⁴ because the integrand's third derivative vanishes
+at both ends of the chord. Every route, the library's included (π/2 as a constant, 2·arctan 1, atan2(1, 0)), ends on the
+same float64, π/2's nearest. So the result does not change, only the route, and the chord's route is the cheaper by far;
+the total is a completion on every route (R1639). The kill was met, both kills on the chord's side (it did better than
+predicted); the substitution and the quadrature theory are classical, the two faster rates fell out of the run. The record
+is in the run record, §9. **Checked** (exact; float64).
+
 **The identities hold whatever the total.** (R1592; Tom: "Think about it,  the sum of V to H relation space is  a total, shv does do consider totals, yet it uses the identities to cancel out the facing from the true discrete value of the thumb."; then, of the wording that keeps R1322, "Yes, record the
 first one".) The sum of the H-to-V relation space is a total, and a read declares none. It needs none: the identities
 hold whatever the total is. Facing V reads s and facing away reads 1/s, and s × 1/s = 1 for every s; Ω × 1/Ω = 1 for
