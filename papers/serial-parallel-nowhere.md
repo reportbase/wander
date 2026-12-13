@@ -239,6 +239,11 @@ record of what was first written.
    it leaves a unit of record, the bit, at most log₂ K a cycle for a read of K slots. Neither way of 7 divides a sweep:
    the construction joins whole sweeps, each its own thumb; the holding measures writes. The bit is the write's count,
    never a write, R896.)*
+   *(13 Dec 2026, R1645: the two units imply each other. A bit picked names two parties, 0 and 1, and so implies its
+   relation space, the sweep centred on the value picked; that sweep is the next read, which leaves a bit in turn, and
+   the write, by moving the pivot, sets the next sweep's 0 and 1. Nothing carries the discrete over to the continuous:
+   the pick implies it. The classical shape is the superposition principle, the interval of chances two outcomes imply,
+   the convex hull of {0, 1}; the reading, that this implication is how a write becomes the next read, is ours.)*
 
 **So:** each vantage's reading is right from where it stands. Many paradoxes of mathematics and science come from
 reading one vantage's geometry as another's, most often the completed view used as if one observation held it
