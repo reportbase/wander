@@ -1,0 +1,95 @@
+BTL run 2: K slots a cycle, closed into a loop (plans/btl2-plan.md)
+tau = 30.8425 for every reader; jumps (decades) [1, -1, 5, -5, 10, -10] x 6, 3000 cycles apart; seed 20261214
+the lays, K = 2, 4, 8, 16: 6 square roots, 0 transcendental calls in all (layout only)
+  1-bit      outer step 0.05093 a cycle; edges off tan(j pi/2K) by at most 1.1e-16
+  score K=4  outer step 0.06148 a cycle; edges off tan(j pi/2K) by at most 1.1e-16
+  score K=8  outer step 0.06401 a cycle; edges off tan(j pi/2K) by at most 8.9e-16
+  score K=16 outer step 0.06464 a cycle; edges off tan(j pi/2K) by at most 2.0e-14
+  log K=4    outer step 0.06609 a cycle; edges off tan(j pi/2K) by at most 1.1e-16
+  log K=8    outer step 0.08627 a cycle; edges off tan(j pi/2K) by at most 8.9e-16
+  log K=16   outer step 0.10800 a cycle; edges off tan(j pi/2K) by at most 2.0e-14
+
+LIGO 1258000000: H1 sha256 1de4aa92ace306652da8c9d2143f37fd0a8142df9a37e5722705858b09ebbe45
+LIGO 1258000000: L1 sha256 80c78cc647010480fea23b078f68b8b9cad945f477f783dfa481200c6fe435dc
+LIGO: 2080768 slopes |L/H| (whitened as FWD, IQR-scaled)
+LIGO: 2080768 slopes, median m = 0.99833
+  Track 1 (2080 blocks of 1000): A2 log mean 0.0498; A4' rational score, eta = 2/(n + 10), 0.0448; A4'/A2 = 0.899 (0.85-0.95, 0.900 predicted); blocks with |e| > 0.3: 0 (worst 0.180)
+    M1  holds
+  Track 2 (shuffled): steady RMS (cycles 1000-3000 after each jump), median recovery to |e| < 0.2 at 1, 5, 10 decades
+    1-bit      steady 0.1997 (0.999 of 0.2000)   recovery   84.5  265.0  478.0  (predicted 87, 270, 497; ratios 0.971, 0.980, 0.963)
+    score K=4  steady 0.1850 (1.001 of 0.1848)   recovery   69.5  226.5  413.5  (predicted 82, 235, 422; ratios 0.846, 0.965, 0.980)
+    score K=8  steady 0.1828 (1.008 of 0.1812)   recovery   71.0  221.0  400.0  (predicted 82, 229, 409; ratios 0.867, 0.966, 0.979)
+    score K=16 steady 0.1815 (1.007 of 0.1804)   recovery   71.0  221.0  400.0  (predicted 82, 228, 406; ratios 0.867, 0.971, 0.986)
+    log K=4    steady 0.1871 (0.997 of 0.1878)   recovery   71.0  213.0  383.0  (predicted 80, 222, 397; ratios 0.884, 0.958, 0.966)
+    log K=8    steady 0.1929 (1.008 of 0.1914)   recovery   68.5  172.5  310.0  (predicted 77, 187, 320; ratios 0.891, 0.923, 0.968)
+    log K=16   steady 0.1974 (1.012 of 0.1951)   recovery   69.0  154.5  259.0  (predicted 76, 165, 272; ratios 0.911, 0.935, 0.953)
+    rational   steady 0.1817 (1.009 of 0.1801)   recovery   71.0  221.5  400.0  (predicted 82, 227, 405; ratios 0.866, 0.976, 0.988)
+    log filter steady 0.2023 (1.011 of 0.2000)   recovery   71.0  118.0  127.0  (predicted 75, 125, 146; ratios 0.942, 0.944, 0.867)
+    1-bit      counts at the end [-2]; counts to the hold against the float: 2.1e-13
+    score K=4  counts at the end [-117, 279]; counts to the hold against the float: 3.5e-13
+    score K=8  counts at the end [-155, 50, 159, 110]; counts to the hold against the float: 3.4e-14
+    score K=16 counts at the end [-202, 41, -57, 102, 56, 105, 219, -160]; counts to the hold against the float: 4.3e-13
+    log K=4    counts at the end [-50, 228]; counts to the hold against the float: 3.8e-12
+    log K=8    counts at the end [-135, 170, 155, 248]; counts to the hold against the float: 2.1e-12
+    log K=16   counts at the end [-148, 72, -18, 243, 10, 173, 96, 20]; counts to the hold against the float: 7.1e-13
+    M2 (rest within 10%): all  holds
+    M3 (score falls with K; K=16 within 3% of rational): 0.1850 > 0.1828 > 0.1815; K=16/rational 0.999  holds
+    M4 (recovery within 20%): all  holds
+    M5 (log table's 10-decade recovery falls with K, all K-slot above the filter's 127): 478 > 383 > 310 > 259; fastest K-slot 259  holds
+  Track 2 (time order): steady RMS (cycles 1000-3000 after each jump), median recovery to |e| < 0.2 at 1, 5, 10 decades; reported, no prediction
+    1-bit      steady 0.2126 (1.063 of 0.2000)   recovery   93.5  264.0  488.0  (predicted 87, 270, 497; ratios 1.075, 0.976, 0.983)
+    score K=4  steady 0.1948 (1.054 of 0.1848)   recovery   75.0  224.5  423.5  (predicted 82, 235, 422; ratios 0.913, 0.957, 1.004)
+    score K=8  steady 0.1906 (1.052 of 0.1812)   recovery   80.0  221.5  408.5  (predicted 82, 229, 409; ratios 0.977, 0.968, 1.000)
+    score K=16 steady 0.1902 (1.055 of 0.1804)   recovery   78.5  214.5  401.5  (predicted 82, 228, 406; ratios 0.959, 0.943, 0.990)
+    log K=4    steady 0.1976 (1.052 of 0.1878)   recovery   77.5  210.5  390.5  (predicted 80, 222, 397; ratios 0.965, 0.946, 0.985)
+    log K=8    steady 0.2001 (1.046 of 0.1914)   recovery   72.5  175.5  305.0  (predicted 77, 187, 320; ratios 0.943, 0.939, 0.952)
+    log K=16   steady 0.2034 (1.043 of 0.1951)   recovery   66.5  163.0  266.5  (predicted 76, 165, 272; ratios 0.878, 0.986, 0.980)
+    rational   steady 0.1898 (1.054 of 0.1801)   recovery   78.5  214.0  401.5  (predicted 82, 227, 405; ratios 0.957, 0.943, 0.991)
+    log filter steady 0.2090 (1.045 of 0.2000)   recovery   68.0  133.0  132.5  (predicted 75, 125, 146; ratios 0.902, 1.064, 0.905)
+    1-bit      counts at the end [6]; counts to the hold against the float: 2.3e-13
+    score K=4  counts at the end [153, -361]; counts to the hold against the float: 3.9e-13
+    score K=8  counts at the end [-139, 292, -141, -130]; counts to the hold against the float: 1.2e-14
+    score K=16 counts at the end [-40, -57, 78, 231, -165, 6, -168, 7]; counts to the hold against the float: 3.9e-13
+    log K=4    counts at the end [94, -422]; counts to the hold against the float: 3.8e-12
+    log K=8    counts at the end [-45, 229, -222, -66]; counts to the hold against the float: 2.2e-12
+    log K=16   counts at the end [-71, 25, 112, 79, 85, -155, -126, 81]; counts to the hold against the float: 7.4e-13
+  Counts a cycle (transcendental calls, square roots), 20,000 cycles, scalar: 1-bit 0.00, 0.00; score K=4 0.00, 0.00; score K=8 0.00, 0.00; score K=16 0.00, 0.00; log K=4 0.00, 0.00; log K=8 0.00, 0.00; log K=16 0.00, 0.00
+    M6  holds
+
+KiDS G9: rows 0-599999 sha256 91d89ea8ed066e7e82c436ce087f96c3369adda29ede7aa97226111687290020
+KiDS: kept 598791 (weight > 0, fitclass = 0), 1130 dropped for an exact 0; 597661 slopes |e2/e1|
+KiDS: 597661 slopes, median m = 1.00188
+  Track 1 (597 blocks of 1000): A2 log mean 0.0499; A4' rational score, eta = 2/(n + 10), 0.0439; A4'/A2 = 0.879 (0.85-0.95, 0.900 predicted); blocks with |e| > 0.3: 0 (worst 0.124)
+    M1  holds
+  Track 2 (shuffled): steady RMS (cycles 1000-3000 after each jump), median recovery to |e| < 0.2 at 1, 5, 10 decades
+    1-bit      steady 0.2048 (1.024 of 0.2000)   recovery   73.5  260.0  478.0  (predicted 87, 270, 497; ratios 0.845, 0.961, 0.963)
+    score K=4  steady 0.1878 (1.017 of 0.1848)   recovery   69.5  224.0  409.5  (predicted 82, 235, 422; ratios 0.846, 0.954, 0.970)
+    score K=8  steady 0.1848 (1.020 of 0.1812)   recovery   66.0  219.0  399.5  (predicted 82, 229, 409; ratios 0.806, 0.957, 0.978)
+    score K=16 steady 0.1841 (1.021 of 0.1804)   recovery   66.5  218.5  397.0  (predicted 82, 228, 406; ratios 0.812, 0.960, 0.979)
+    log K=4    steady 0.1914 (1.019 of 0.1878)   recovery   69.5  205.0  390.5  (predicted 80, 222, 397; ratios 0.866, 0.922, 0.985)
+    log K=8    steady 0.1968 (1.028 of 0.1914)   recovery   66.0  174.5  324.0  (predicted 77, 187, 320; ratios 0.859, 0.934, 1.012)
+    log K=16   steady 0.2016 (1.033 of 0.1951)   recovery   65.0  157.5  269.0  (predicted 76, 165, 272; ratios 0.858, 0.953, 0.989)
+    rational   steady 0.1841 (1.022 of 0.1801)   recovery   68.0  218.5  394.5  (predicted 82, 227, 405; ratios 0.829, 0.963, 0.974)
+    log filter steady 0.2069 (1.035 of 0.2000)   recovery   66.5  104.5  151.0  (predicted 75, 125, 146; ratios 0.882, 0.836, 1.031)
+    1-bit      counts at the end [4]; counts to the hold against the float: 2.4e-13
+    score K=4  counts at the end [-80, 200]; counts to the hold against the float: 3.9e-13
+    score K=8  counts at the end [-50, 8, 57, 65]; counts to the hold against the float: 4.9e-14
+    score K=16 counts at the end [-18, -12, -64, 86, 34, 39, -146, 245]; counts to the hold against the float: 4.0e-13
+    log K=4    counts at the end [-58, 284]; counts to the hold against the float: 3.8e-12
+    log K=8    counts at the end [-19, -83, 176, 220]; counts to the hold against the float: 2.1e-12
+    log K=16   counts at the end [-4, -5, -64, -34, 265, -141, 26, 155]; counts to the hold against the float: 7.1e-13
+    M2 (rest within 10%): all  holds
+    M3 (score falls with K; K=16 within 3% of rational): 0.1878 > 0.1848 > 0.1841; K=16/rational 1.000  holds
+    M4 (recovery within 20%): all  holds
+    M5 (log table's 10-decade recovery falls with K, all K-slot above the filter's 151): 478 > 390 > 324 > 269; fastest K-slot 269  holds
+  Counts a cycle (transcendental calls, square roots), 20,000 cycles, scalar: 1-bit 0.00, 0.00; score K=4 0.00, 0.00; score K=8 0.00, 0.00; score K=16 0.00, 0.00; log K=4 0.00, 0.00; log K=8 0.00, 0.00; log K=16 0.00, 0.00
+    M6  holds
+
+Verdicts:
+  M1: LIGO holds, KiDS holds
+  M2: LIGO holds, KiDS holds
+  M3: LIGO holds, KiDS holds
+  M4: LIGO holds, KiDS holds
+  M5: LIGO holds, KiDS holds
+  M6: LIGO holds, KiDS holds
+Kill KB2 (M2 or M4 failing on either stream): not killed
