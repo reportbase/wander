@@ -116,7 +116,7 @@ joins every other write, faceless, in one pool; the next read focuses within tha
 write without a read before it (R1317, R1435, R1632): a stone's size, a stride, a mark are each some read recorded. So reading and
 writing run as a cycle, read, write, read, and *Reads and Writes* takes that cycle as its central hypothesis, that it
 may be the engine of reality: a hypothesis, stated with what stands behind it and what would make it fail, never a
-result. Gravity is the cycle's one worked case: a read (each body reading the pull of the others' writes at its own place, its payload summed; R1435's take, retired by R1632) and a write (each moving by what it read), stepped in turn, keep momentum and angular momentum exactly at every
+result. Gravity is the cycle's one worked case: a read (each body reading the pull of the others' writes at its own place, its payload summed; R1632) and a write (each moving by what it read), stepped in turn, keep momentum and angular momentum exactly at every
 step, and Newton's motion is their limit as the step shrinks (RWC, exact; essay 33 §19).
 
 Among acts the two properties are one. A thing that is discrete has a boundary, so it has a size, so scaling moves it;

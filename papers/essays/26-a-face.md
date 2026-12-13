@@ -363,7 +363,7 @@ that give a facing "a half turn" (R233, R450, `facing.html`'s facing turning to 
 brought to it. Since R1043 the two facings are the near and far readings, s and 1/s, and since R1435 they are the two halves of one
 facing (since R1637 the DHV's quarter turn; a read has only the heat map); since R1110 Ω and 1/Ω sit at
 the two points, the pick (the sweep's centre) and the pivot, and not on the facings; since R1153 and R1157 the two points are one taken and
-one picked from it, not a bar, and since R1170 the pick sets the thumb as the hypotenuse (R1161's thumb on a leg withdrawn).
+one picked from it, not a bar, and since R1170 the pick sets the thumb as the hypotenuse.
 
 ## 8. What needs a face, and what does not
 
