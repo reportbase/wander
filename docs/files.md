@@ -775,3 +775,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   §4 the one need on the read's side, the mass carried in; its card in `essays.html` too.
   `ttc.html` (13 Dec 2026, Tom: "make it a page", then "add the TTC page to the demos list"): TTC's runs 1 and 2 as a page, the
   record's numbers typed in from `runs/ttc/`; linked from essay 40's card and `demos.html`. A record, not a test: it plays nothing.
+  The cushion's overlap (13 Dec 2026, Tom, of games' tilt table: "when I stop tilting the board, and balls are resting in the
+  corner, I still see minor motion"): in `pool-engine.js`'s `own`, a ball found in a cushion deeper than this tick could take
+  it (gap > vn·h) is put out to touching before Han's impulse. The exact branch had stepped it back only v·h, so under a held
+  slope the heap's pushes drove a corner ball into the cushion tick by tick until it stopped closing and was taken out in one
+  tick, up to half a ball, into its neighbour: bursts of 0.1 to 1.4 a frame in a heap of 43 held 30 s. With the change, the
+  largest move a frame from 10 to 30 s is 2e-4 to 2e-2 on five boards held tilted, and the heap is still within two seconds of
+  levelling. No reference shot reaches the new line (the fifteen played the same, bit for bit) and `scaleTest(4,
+  refShots())` stays bit for bit. Measured on `runs/ttc/table.js`; earlier runs' records (TTC, POL, EOS) are as they were run.
+  Copied to games verbatim.
