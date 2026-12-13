@@ -19,7 +19,9 @@ tested. But the picture holds the whole idea in small, and the idea is this:
 
 The series calls the two vantages they belong to the *dual hemispherical vantage* (DHV), the account held whole from no
 standpoint, and the *single hemispherical vantage* (SHV), one standpoint at one moment. So, in short:
-**the DHV is the mean; the SHV is the median.** The rest of the essay says why each statistic belongs where it does,
+**the DHV is the mean; the SHV is the median.** That is a correspondence between the two vantages and the two statistics,
+not a law of statistics: amounts held at one moment can be averaged with no history, and the median of a history needs
+more than its mean (the v40 review). The rest of the essay says why each statistic belongs where it does,
 what follows from it, and where it leads.
 
 ---
