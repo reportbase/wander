@@ -2530,6 +2530,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | A turn | tangent addition on a held pair or quaternion; exact on integer turns | an angle added; a transcendental call a turn | N | SHX, SHS |
 | A direction held as two shares | the chord h + v = 1, h = 1/(1 + s): no root, no V; the turn's weight on it dh/(h² + v²), rational, median at the corner | the arc h² + v² = 1, a square root a direction, V = H declared; the weight the even angle | N | FRM, R1617 |
 | Where π is paid | once, at a declared total: every coordinate (s, h, t) and the weight rational | at every point: the angle θ = arctan s, the weight flat | N | FRM part D, R1619 |
+| The total itself, evaluated | on the chord, ∫₀¹ dh/(h² + v²), each node a rational evaluation: float64's rounding at n = 20 Gauss–Legendre nodes (12 split at the corner), the error falling by (1 + √2)⁻² a node; in exact rationals Simpson at m⁻⁶, no π, root or float; still a completion (R1639) | the round trip, the hemisphere's arc ∫₋₁¹ dx/√(1 − x²) halved, singular at both ends: 1.4·10⁻² off at n = 40, about 1/n; or π/2 taken as a library constant | N | SWD |
 | A boost | the slope β, the Doppler σ or the light-cone share, rational; boosts multiply σ; no total, so no π | the rapidity added, a logarithm a boost | N | HYP |
 | A drone's attitude, from the gyro | the Cayley step or MRPs: no root or trigonometric call a step, the shadow switch the exchange; agrees with the exponential 10³–10⁴ times below the gyro's error | the quaternion exponential: four calls a step (two roots, a sine, a cosine) | N | DRN |
 | Particles filling the polar direction | the detector's chord h = (1 − cos θ)/2 and η = −ln t, the log of the half-slope; the plateau is the boost's weight 1/(2hv), read in η without conversion; a p–Pb frame is the Doppler factor 104/41 | the polar angle θ and the rapidity, a logarithm; the frame shift 0.465 | N | RAP |
@@ -2563,6 +2564,18 @@ declared (R1603). The DHV's angle and its mean need π from the start. Kind N fo
 from its neighbours' pairs with the noise drawn as a pair, make no trigonometric call and agree with the angle routes to
 rounding (VSK's one step to 3.3·10⁻¹⁶; its order parameter within the seeds' scatter once sixteen seeds were run, V4b, after V4 at fewer was killed by its letter). What differs is what the routes
 need, not what they give. [simulation]
+
+*The total by two routes* (SWD, `plans/swd-plan.md`, `runs/swd/`; Tom: "it might be better to integrate the sweep
+directly, without the round trip into a full hemisphere", then "right, the result does not change just the route to
+it"). One rule, Gauss–Legendre, put to the two routes to the one total. The chord's integrand 1/(h² + (1 − h)²) is
+rational and smooth on [0, 1], its poles at h = (1 ± i)/2, so the error falls by (1 + √2)⁻² ≈ 0.172 a node (0.1719
+measured) and reaches float64 rounding at n = 20, at n = 12 split at the corner. The round trip's integrand
+1/√(1 − x²) blows up at both ends of the hemisphere, and the error is still 1.4·10⁻² at n = 40, falling as about 1/n.
+Exact Simpson on the chord converges as m⁻⁶ (7·10⁻¹⁹ at m = 1024), the integrand's third derivative vanishing at the
+chord's ends. Every route, the library's constants included, ends on the same float64, π/2's nearest: the number does
+not change, the route does, and the chord's needs no root, no transcendental call and no second hemisphere. The total is
+a completion on every route (R1639). Both kills (W4, W5) fell on the chord's side, faster than predicted; the
+substitution and the quadrature theory are classical. Kind N. [exact]
 
 *The present and the carried* (VSK, R1597, R1605, R1609). A flock's order, a potential and a mean are carried
 quantities: each needs a record or a far end, which a read, present-tense, does not hold. The read has the step, the
