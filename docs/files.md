@@ -749,6 +749,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   before the blind report, `blind-classes.md` the fresh agent's). C1–C3 not killed, C4 killed: agreement 12 of 16, but
   the (a)+(b) counts 10 against 7. Seven of sixteen dissolve by both, six are numbers by both, three disputed (Hardy,
   Zeno, Wigner's friend). Physics §13.3's "Not yet checked" replaced by the result; SPN.
+  TTC plan (13 Dec 2026, Tom: "yes, write the plan for the tilt table comparison"): `plans/ttc-plan.md`. The games
+  page's tilt table (two sizes of ball, only the small ones fit a hole) played by the SHV engine, `pool-engine.js` as it
+  is, and by a DHV referee, the same text with `meet`'s two `respond` calls replaced by one impulse in the world frame
+  (normal from the centres, J = (1 + e)(Δu·n)m_a m_b/(m_a + m_b)); the table rebuilt in `runs/ttc/table.mjs` from games at
+  960cc4f, boards 0–99 at levels 1–5. Predictions T1–T6 (contact by contact to 1e-12, big–small and fixed contacts, game
+  by game until chaos parts them, the clear-time distributions, the cost, and a steel small ball where the engine's
+  (h/v)³ one-material mass parts from the referee by a known ratio), kill KT. Not run.
   RUT (9 Dec 2026, Tom: "Yes, proceed", to a messy DHV proof made short by the SHV): `plans/rut-plan.md`, `runs/rut/`
   (`exact.py` → `exact.txt`, symbolic and trajectories in pairs; `gm1913.csv`, Geiger and Marsden's Table II transcribed
   from the page image, two series; `rut.py` → `rut.txt`). Rutherford's law in half-slopes: s·b = d/2 by one chord
