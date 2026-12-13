@@ -27,7 +27,7 @@ This essay is about that gap: between a world that only ever acts where it is, a
 
 ## 1. What the world does at each place
 
-What happens at a place with no single facing is a **read** whose payload is summed (R1632; R1435 had called it a take): everything arriving there, from every direction, its faces cancelling, nothing kept. Gravity at a place is one: the pull of each mass, weighted by its direction, summed, no memory (essay 33, essay 38). After a read, a **write**: the thing puts down its new state, a step on, a dent, a mark. Then the next read finds it there.
+What happens at a place with no single facing is a **read** whose payload is summed (R1632): everything arriving there, from every direction, its faces cancelling, nothing kept. Gravity at a place is one: the pull of each mass, weighted by its direction, summed, no memory (essay 33, essay 38). After a read, a **write**: the thing puts down its new state, a step on, a dent, a mark. Then the next read finds it there.
 
 That is the whole mechanism in the series' central hypothesis (*Reads and Writes*, before its abstract): reads and writes in turn, each at its own place, the read the stage to various plays (R1632). It is a hypothesis, not a result. But the cases worked so
 far all have its shape:

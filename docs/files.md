@@ -954,3 +954,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   standings; §8.1's smallest faced thing (SML) points to §6.4.2's "What the faces are"; and two notes of superseded
   wording left the body (GEQ's "first wording" of light's factor of 2, and §8's "earlier draft" that took the total for
   the weight, reworded with its point kept), both listed in SPN's "The v42 review".
+  The v42 review in the essays (13 Dec 2026; Tom: "apply to the essays"): essay 38 gains "What the faces are is open"
+  after its FRS paragraph; the take's last echoes left essays 22, 30, 33, 35, 38 (two) and 39 and the essays' README,
+  listed in SPN's "The v42 review"; essay 34's "earlier draft" (the Tangent Bridge's own erratum) stays.

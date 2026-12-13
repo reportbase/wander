@@ -68,7 +68,7 @@ For a single oscillator the cycle is a turn in exact fractions: each step turns 
 
 Two things in gravity are not as they were in essay 37, and they matter.
 
-**The present half is a read whose payload is a sum.** A look has a face: it looks out one way, holds one hemisphere, and is unmoved by scaling the world. A pull's payload has none. It sums every direction at the place, both hemispheres at once, and carries an amount (the sources' masses), so scaling the world moves it (R1183, R1435). R1435 called this a take; R1632 retired the word (Tom: "why call it take, its just a read of a payload", then "yes.   read is the stage to various plays,"): the read is the stage, now and nothing kept, the same for a look and a pull; what differs is the play laid on it, here a sum whose faces cancel.
+**The present half is a read whose payload is a sum.** A look has a face: it looks out one way, holds one hemisphere, and is unmoved by scaling the world. A pull's payload has none. It sums every direction at the place, both hemispheres at once, and carries an amount (the sources' masses), so scaling the world moves it (R1183, R1435). It is a read of a payload (R1632; Tom: "why call it take, its just a read of a payload", then "yes.   read is the stage to various plays,"): the read is the stage, now and nothing kept, the same for a look and a pull; what differs is the play laid on it, here a sum whose faces cancel.
 
 **The present half is a sum, not a median.** Essay 37's present half was the median, a statistic one moment can hold
 without any past. The pull is not an order statistic; it is a sum over amounts, the first moment of what is around
@@ -149,7 +149,7 @@ even weight per direction, the paint the mass met along each direction. That is 
 **Every orientation at one place, summed.** Now take every orientation at that same point and add their reads. Let a face weight
 its hemisphere as a flat receiver does, by Lambert's cosine (the physics paper §6.1). Added over every orientation, the
 cosines come to the same total in every direction, π, whichever direction it is: the faces cancel each other out, and
-with them the corner. What is left is a plain count over the whole sky, both hemispheres, with no face: exactly what R1435 called a take (§4; the physics paper §6.1, "a payload summed with no face keeps the falloff and loses the corner"). So it is not a different kind of thing from a read: it is every read at a place, its payloads summed (R1632). The sum has no face, holds both hemispheres and carries an amount; each read in it keeps its face. And the summing has a price. Its constant, π, is a total over every
+with them the corner. What is left is a plain count over the whole sky, both hemispheres, with no face: exactly a read of a summed payload (§4; the physics paper §6.1, "a payload summed with no face keeps the falloff and loses the corner"). So it is not a different kind of thing from a read: it is every read at a place, its payloads summed (R1632). The sum has no face, holds both hemispheres and carries an amount; each read in it keeps its face. And the summing has a price. Its constant, π, is a total over every
 orientation, and a total is declared (R1607). The reads close without π; the sum of them does not.
 
 **Every part of a body, summed.** A body's pull on something outside it is the sum of its parts' pulls, each part's pull from the others the sum of its own reads. So a body's pull is reads summed over orientations and then over parts: sums of
@@ -195,6 +195,12 @@ difference at all, and found none to about one part in 10²¹; mercury's nuclear
 (FRS). So if the smallest things are faced, their face in a pull is not the spin. I also guessed how small a leftover per
 thing the equivalence-principle satellite MICROSCOPE would allow, and guessed too small: its bound is about a seventh of
 one per thing, not a tenth.
+
+**What the faces are is open.** The face-sum, as tested, is a way of computing: a set of faces that cancels gives the
+same pull as the whole-sphere sum, exactly, so the runs show the idea is consistent with gravity, not that gravity is
+made of faced reads. The spin is ruled out as the face, and nothing else has been named or tested. Whether anything
+physical supplies the faces, or the face-sum is only a way to compute, would need a plan of its own; until then this
+stays a way to think about gravity (R1184).
 
 **A toy world.** Tom asked for a toy to show the idea could work (TOY, `plans/toy-plan.md`; a simulation, so it shows the
 idea hangs together, not that nature is built this way). In it only the smallest things read: each has a face and reads
