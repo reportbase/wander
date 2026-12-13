@@ -122,4 +122,79 @@ search.
 
 ## Runs
 
-*(none yet)*
+### Run 1 (13 December 2026; `python3 runs/btl/btl.py`, output `runs/btl/run1.txt`): KBT killed by L7 on both streams; L6, the tie at equal τ, holds on both
+
+Data as planned, both hashes matched (BIT run 1's loaders, taken from `runs/bit/bit.py` by name). Medians m: LIGO
+0.99833, KiDS 1.00188. Jumps as 36 (each of ±1, ±5, ±10 decades six times up and six times down, `[+1, −1, +5, −5, +10,
+−10] × 6`: the plan's "each size six times, 36 jumps" read so that the count is 36), 3,000 cycles apart, 111,000 cycles.
+
+Track 1 (RMS of e at n = 1000; 2,080 LIGO blocks, 597 KiDS):
+
+| tracker | predicted | LIGO | KiDS |
+| --- | --- | --- | --- |
+| A1 mean of x | > 1 | 1.929 | 1.750 |
+| A2 mean of ln x | 0.0497 | 0.0491 | 0.0528 |
+| A3 sign rule, δ_n = π/(2n) | A3/A2 ≈ 1 | 0.0503 (1.024) | 0.0474 (0.898) |
+| A4 rational score, η_n = 2/n | A4/A2 0.85–0.95 | 0.1280 (2.605) | 0.0584 (1.106) |
+| A5 1-bit, δ = 0.01 | 0.0886 | 0.0894 | 0.0875 |
+| A5 1-bit, δ = 0.05 | 0.198 | 0.2013 | 0.1993 |
+
+Track 2, shuffled (steady RMS over cycles 1,000–3,000 after each jump; median recovery to |e| < 0.2, cycles, at 1, 5, 10
+decades):
+
+| tracker | LIGO steady | LIGO recovery | KiDS steady | KiDS recovery | predicted recovery |
+| --- | --- | --- | --- | --- | --- |
+| 1-bit loop | 0.2064 | 78, 262, 491 | 0.2041 | 92, 263, 489 | 41, 222, 448 |
+| log filter | 0.2037 | 77, 118, 133 | 0.2056 | 68, 115, 132 | 75, 125, 146 |
+| rational score | 0.1851 | 74, 213, 402 | 0.1853 | 96, 228, 386 | 32, 174, 352 |
+| linear filter | 1.673 | none in 3,000 | 1.613 | none in 3,000 | |
+
+In time order (reported, no prediction) the steady RMS was within 3% of the shuffled on both streams and the recoveries
+within 20 cycles but one (LIGO 1-bit at one decade, 94).
+
+- **L1 not killed.** A1 1.93 and 1.75; the linear filter's steady RMS 1.67 and 1.61, and it never came within σ of any
+  target in 3,000 cycles.
+- **L2 not killed.** A2 0.989 and 1.064 of (π/2)/√1000.
+- **L3 not killed on LIGO (1.024); killed on KiDS (0.898,** 0.002 past the band). The sign rule beat the log mean.
+- **L4 killed on both** (2.605 and 1.106).
+- **L5 not killed.** All four within 2% of √(πδ/4). The counter and the multiplied float agreed to 4·10⁻¹⁵ in ln H.
+- **L6 not killed, on both.** 1-bit over log 1.013 (LIGO) and 0.993 (KiDS), both near 0.200; rational over log 0.909 and
+  0.901 (predicted 0.900).
+- **L7 killed, on both.** Within 20%: the log filter at every size, the 1-bit loop at five and ten decades (+18%, +10%
+  LIGO; +18%, +9% KiDS). Outside: the 1-bit loop at one decade (78 and 92 against 41), the rational score at one decade
+  (74, 96 against 32) and five (213, 228 against 174). The split's form held: the 1-bit loop's ten-decade recovery is
+  1.87 times its five-decade one on both (predicted about 2), the log filter's 1.12 and 1.15 (predicted 1.17). Its
+  claim that the 1-bit loop is the faster at one decade failed: 78 against 77 (LIGO), 92 against 68 (KiDS).
+- **L8 counts not killed:** per cycle, the 1-bit loop 0 transcendental calls and 0 square roots, the rational score 0
+  and 0, the log filter 1 (ln x) and 0. **L8's k range killed** at the band the script set (|k| ≤ 463.9, 452.1 plus 3σ/δ of
+  wander; the plan said "plus the wander" with no number): k reached 464 (LIGO) and 466 (KiDS).
+- **Kill KBT: killed,** by L7 on both streams. The tie at equal τ (L6) held.
+
+**Why, diagnosed after the run.**
+- *L7: the approach.* The plan's recoveries took each loop at its full step all the way down (Δ − σ)/δ. Near the target
+  the mean step is smaller: the 1-bit loop's mean drift is δ·(2/π)·gd(e) (gd the Gudermannian, the turn's CDF at e), the
+  rational score's η·E[tanh(Y − e)], both ≈ e/2 per unit gain near 0. Integrated from Δ to σ (`runs/btl/approach.py`,
+  `approach.txt`): the 1-bit loop 87, 271, 497; the rational score 82, 227, 405; the log filter 75, 125, 146. These are
+  within 17% of every recovery measured, the log filter's crossing a little early from the noise at large jumps. So at
+  σ = 0.2 the 1-bit loop is never the faster: the crossing near two decades does not exist, and the log filter is as fast
+  at one decade and nearly four times as fast at ten. The price of one bit is the slew at every size, not only past two
+  decades.
+- *L4: the start.* At n = 1, η = 2, and the rational form is then exactly (1 + r)/(1 − r) = x²/H²: H₁ = x₁²/H₀, a jump
+  of 2Y₁ in ln H, which a bounded score at gain 2/n cannot undo in 1,000 cycles (16 of LIGO's 2,080 blocks ended with
+  |e| > 0.3, 3 of KiDS's 597; LIGO's largest first jump 16.6 in ln H). The other blocks give 0.0511 and 0.0525. A gain
+  started at 2/(n + 10), not planned and not a verdict, gave 0.905 (LIGO) and 0.849 (KiDS) of A2. A fix is a new run with
+  its own prediction.
+- *L3 on KiDS: the median's mass and the sampling.* With 597 blocks each RMS carries about 3% sampling error (1/√(2B));
+  A2 came out 6% high and A3 5% low. KiDS's ln s density at the median is 1.03/π without its 553 exact ties at s = 1
+  (BIT run 1's), 1.17/π with them at a bin of 0.01; that mass at the median is what a sign rule reads and a log mean does
+  not.
+- *L8 k: the band.* The excess is 12 to 16 steps, 0.6 to 0.8 in ln H, 3 to 4σ of the wander: the expected largest
+  excursion over 111,000 cycles at τ ≈ 31 (about 3,600 stretches, √(2 ln 3600)σ ≈ 4σ). The plan's words hold; the script's
+  number was too tight.
+
+What stands: on measured slopes, across ten decades, a loop reading one bit a cycle, its state a counter moved by one
+multiplication and no transcendental call, held the scale to the same RMS as the log-domain filter at equal τ, as the
+turn's weight predicts (8/π² each); the turn's rational score, also with no transcendental call, held it 10% tighter,
+the π²/8 predicted; amounts failed. After a jump the log filter, reading the error's size, is as fast at one
+decade and faster at five and ten, logarithmically against the 1-bit loop's linear. A reproduction of known estimators (the up-and-down method,
+Robbins–Monro, the constant-gain Kalman filter in the log domain) read as the cycle; nothing new claimed.

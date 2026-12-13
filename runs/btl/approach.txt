@@ -1,0 +1,3 @@
+ 1 decades: 1-bit 87.0, rational score 81.8, log filter 75.4 cycles
+ 5 decades: 1-bit 270.5, rational score 227.1, log filter 125.0 cycles
+10 decades: 1-bit 496.6, rational score 404.7, log filter 146.4 cycles

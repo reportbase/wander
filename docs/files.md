@@ -967,3 +967,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   ±5, ±10 decades), predictions L1–L8 from the half-Cauchy's log density 1/(π cosh y), kill KBT if the tie at equal τ
   (L6) or the recovery table (L7) fails. Nothing run yet; the script goes in `runs/btl/`. The same day *Reads and
   Writes*' R1645 paragraph gained the order read, write, bit (SPN, "The BTL plan").
+  13 Dec 2026, BTL run 1 (Tom: "run the btl plan"): `runs/btl/btl.py` (BIT run 1's loaders taken from
+  `runs/bit/bit.py` by name, through `ast`), `run1.txt`, and `approach.py` / `approach.txt` (the recovery times from
+  the mean drift, after the verdicts). KBT killed by L7 on both streams; L6 holds on both (1-bit over the log filter
+  1.013, 0.993; the rational score 0.909, 0.901 of it). L1, L2, L5 and L8's counts hold; L3 killed on KiDS (0.898), L4
+  on both (the rational update's first step at η = 2 is H₁ = x₁²/H₀), L8's k band at 463.9 (reached 464, 466). The
+  record is in the plan, the runs file §11 and SPN "BTL run 1"; the account in *Reads and Writes* after the R1645
+  paragraph.
