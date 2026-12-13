@@ -735,6 +735,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `runs/hmd/hmd2.py` → `hmd2.txt`: four laws fitted to N_σ by maximum likelihood. Student's t ν = 2.1 (1.7–2.6), the
   Gaussian worse by 131 in ln L, the Cauchy by 27; E1–E4 not killed; E5 (Bailey's newest heaviest) killed, the later
   half lighter-tailed and narrower. Physics §7.2; SPN.
+  QPM plan (13 Dec 2026, Tom: "yes, write the QPM plan"): `plans/qpm-plan.md`. Gaia-CRF3's quasars (Gaia DR3
+  `agn_cross_id`), whose true proper motion is about zero: the slope of the two components whitened by their published σ's
+  and ρ, r = (u/v − ρ)/√(1 − ρ²), against the turn's quartiles of |r| (0.41421, 2.41421, median 1). A pair isotropic by
+  correction, as ISO asked; it needs only the errors' ratio and correlation, not their size. Predictions Q1–Q5 (the turn,
+  not another fair weight, ρ matters, every G bin, every ecliptic band), kill KQ. Not run.
   RUT (9 Dec 2026, Tom: "Yes, proceed", to a messy DHV proof made short by the SHV): `plans/rut-plan.md`, `runs/rut/`
   (`exact.py` → `exact.txt`, symbolic and trajectories in pairs; `gm1913.csv`, Geiger and Marsden's Table II transcribed
   from the page image, two series; `rut.py` → `rut.txt`). Rutherford's law in half-slopes: s·b = d/2 by one chord
