@@ -840,3 +840,5 @@ tested on measured data or exact mathematics; pages and engine work only where t
   SWD in SPN's body (13 Dec 2026, Tom: "add the SWD comparison to SPN"): a dated note in "The core insight", under "Where
   the two numbers come from", whose π/2 is the round trip (the half-turn's arc on its chord); the run's entry, "SWD run 1",
   was already in the R-list.
+  SWD in CLAUDE.md (13 Dec 2026, Tom: "add the SWD comparison to CLAUDE.md"): a line at the top of "The sweep, the read
+  and Ω": two routes, one number.
