@@ -69,6 +69,8 @@ These are not four weights. Calculus shows they are one:
   the same number in every chart, which the angle's chart names π/2. Writing it 1.5707963… renames it; π is that
   integral, completed (R1639).
 
+**One sweep, not divided** (R1643; Tom: "what I'm driving at is the idea that sweep is one synchronous and complete, its its not iterated or indexed, like the arctangent implies.    That the sweep is the bit of observation and can't be sub-divided."). The weight is not laid down a slope at a time. The whole of it, every way h and v can share the 1, is one thing given at once, and it cannot be cut into smaller ones of its kind: a piece of it loses one end or the other, home where h is all of the 1 or the horizon where v is, and with them the exchange of h and v that fixes the corner. So the sweep is observation's smallest unit, smallest as a unit and not as a size, since it holds every value between 0 and 1. Its two ends are a bit's 0 and 1, and the bit is what a write leaves; the sweep is what a read is. The pieces are classical once more. Written in odds, p/(1 − p), the weight is the Cauchy's; in log-odds it is the hyperbolic secant, 1/(π cosh L). Jeffreys's prior for an unknown chance, the arcsine (1946), is the same law at twice the scale: it is even in the angle of the square roots, (√p, √(1 − p)), where the sweep is even in the angle of (p, 1 − p) itself, so Jeffreys's pays a root and the sweep's is a fraction. A short search found the pieces named and this weight not used as the measure between a bit's 0 and 1; the assembly is the claim.
+
 ## 3. Where π is paid
 
 There is one more thing the charts show, and it is the clearest way to tell the two vantages apart.

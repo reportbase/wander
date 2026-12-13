@@ -108,6 +108,8 @@ dμ = ds/(1 + s²).
 The check is one line of algebra. With s′ = s ⊕ a, ds′/(1 + s′²) = ds/(1 + s²). This is the density the series calls
 the heat, and it was reached here with no circle and no angle: it is the operation's own measure.
 
+*Note, 13 December 2026 (R1643).* The measure is given whole, every slope at once, never laid down slope by slope. Its integral, the arctangent, written as a function of s reads like a running total from home, an order through the slopes, and that is what it must not be taken for: the sweep is one unit, not iterated and not indexed, and no part of it is a sweep. The total, Ω, comes only when the whole is completed (R1639).
+
 Its total over one sweep, from home (s = 0) to the horizon, is a number. Call it Ω:
 
 Ω = ∫₀^∞ ds/(1 + s²).
