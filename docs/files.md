@@ -974,3 +974,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   on both (the rational update's first step at η = 2 is H₁ = x₁²/H₀), L8's k band at 463.9 (reached 464, 466). The
   record is in the plan, the runs file §11 and SPN "BTL run 1"; the account in *Reads and Writes* after the R1645
   paragraph.
+  13 Dec 2026, the OCT plan (Tom: "yes"): `plans/oct-plan.md`, whether the chord survives into three dimensions,
+  written before any script of the test; `runs/oct/predict.py` and `predict.txt` hold the predictions' own arithmetic
+  (the Bernstein places of each chart's singularities, the simplex's exact slot deficits under the even weight, its
+  limit 0.0798 bits), theory with no data. Part A exact (the simplex weight's parity in d, the octant's total and
+  three payloads by four routes, the calls, the separation to the line's total); Part B the Fermi GBM bursts'
+  directions in slots (HEASARC `fermigbrst`). Kills KOA, KOB. SPN "The OCT plan". Nothing run.

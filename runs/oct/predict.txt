@@ -1,0 +1,12 @@
+simplex u-slices worst rho 2.36483039353199863780901806039
+simplex w-slices worst rho (u small -> poles of 2D chord) 2.41438773212470317140136055382
+half-slope q on [0,1]: rho 4.61158178930871498088129111469
+simplex total 1.57079632679489661923132169164 1.57079632679489661923132169164
+simplex limit deficit bits 0.0797586180001304689156535129935
+half-slope disk (equal t-area) limit deficit bits 0.114609918222073185280150637996
+simplex m 2 K_oct 4 sum 1.0 deficit 0.036373 max/min 1.622
+simplex m 3 K_oct 9 sum 1.0 deficit 0.0510987 max/min 1.851
+simplex m 4 K_oct 16 sum 1.0 deficit 0.0639913 max/min 2.948
+chord azimuth K 2 deficit 0.0
+chord azimuth K 3 deficit 0.0183035
+chord azimuth K 4 deficit 0.0236755
