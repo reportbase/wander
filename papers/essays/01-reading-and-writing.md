@@ -706,6 +706,8 @@ circle anywhere in reading. A circle is one fixed dial
 on which every sweep has its place; a read has a sweep, a reset and another sweep, and the dial appears only when
 someone keeps the steps and lays them end to end.
 
+**The sweep and the bit** (R1643, 13 December 2026; Tom: "what I'm driving at is the idea that sweep is one synchronous and complete, its its not iterated or indexed, like the arctangent implies.    That the sweep is the bit of observation and can't be sub-divided."). The read's smallest unit is the sweep: one map, home to the horizon, given whole, and not to be cut, since any piece of it loses an end and with it the corner. The write's smallest unit is the bit, one mark, what a write leaves for the next read to meet. That is the cycle at its smallest: a whole, read in one act, and a mark, left between acts. The sweep does not turn into the bit. A write does not shrink the sweep or choose one of its ends; it closes the cycle, and the next thumb gives a whole sweep again. Only where a play names the two ends, as a spin names its two poles, does a measurement record one end, and there the sweep is met as a bit; that is the play's physics, not the stage's. And the bit is a count, not itself a write: the write is the change, with its size, and the bit the fewest marks that can record it.
+
 **In physics.** Physics already runs both tests. Scaling the world is dimensional analysis (Bridgman's and
 Buckingham's): a ratio unmoved by it is a read, and anything that moves had an amount carried in. Changing what arrives
 splits one formula into its directions and its paint: aberration from Doppler, the quasar dipole's 2 from its x(1 + α).

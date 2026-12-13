@@ -710,6 +710,8 @@ counted plainly lands as the 2D Cauchy, half within √3 of the foot, and counte
 squared, half within the corner. An even spread of complex qubit states has the second form, the phase doing what a
 face does; no read meets these spreads (R1558).
 
+On the stage the sweep is one unit, whole and not divided (R1643); a measurement's play names its two ends, the analyser's pass and block, and the outcome records one of them. There, and only where a play names the ends, the sweep is met as a bit. The next read is a whole sweep again; the bit is the play's, not the stage's.
+
 Why the stage is the Cauchy can be proved, and the proof says what the stage can hold (R1573; Tom, 7 December: "i think
 thats what we should try to prove, that cauchy is a stage, and it can host different physics."). There are two routes,
 and neither names a paint. The first is turning. Turn a lighthouse's lamp evenly and the places its beam meets a
