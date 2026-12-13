@@ -173,3 +173,10 @@ to 13), with a transcendental call a node: in space the SHV route wins on calls,
 burst directions, equal solid-angle slots laid with no transcendental call carry log₂ K to 4·10⁻⁴ bits, and the
 simplex's slots cost their exact 0.035 to 0.067, against the line's chord 0.031. A reproduction; the parity of the
 simplex weight is to be searched outside the corpus before anything more is said of it.
+
+*Note after run 1 (13 December 2026; Tom's reading, then "yes").* The weight is classical: the solid angle of a
+hyperplane element at perpendicular distance p is p·dA/r^d, and on the simplex p = 1/√d, dA = √d·dh, so the √d cancels in
+every dimension. No search is needed for the weight; the parity in d and in the payload's degree is the assembly. O4's
+cause reads better than the prediction it killed: the directional element u·dΩ = h dh/|h|⁴ and the face flux
+(n·h) dh/|h|⁴, the odd-degree objects of pull and flux integrals, are root-free on the simplex; the root falls on totals
+and even payloads.

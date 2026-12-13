@@ -985,3 +985,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   (odd payloads rational on the simplex). Spherical 7 nodes a dimension, half-slope 13, Archimedes 12, simplex 23; GBM
   slots within 0.01 bits of exact. The record is in the plan, the runs file §12 and SPN "OCT run 1"; the account in
   *Reads and Writes* §1's paragraph on the hemisphere's unweighted directions.
+  13 Dec 2026, OCT run 1 read again (Tom: "yes"): the simplex weight recorded as classical (the hyperplane solid-angle
+  element p·dA/r^d) in the plan's dated note, the runs file §12 and the physics paper §12.3 and §13.3, with O4's cause
+  read as physics (u·dΩ and the face flux root-free on the simplex). SPN "OCT run 1, read again".
