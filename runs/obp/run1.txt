@@ -1,0 +1,79 @@
+OBP run 1: the read-write cycle, one bit a pass
+numpy 2.5.3, sympy 1.14.0, mpmath 1.3.0
+
+== Part L: one bit a pass ==
+L1a: T'(s) - 2(1 + T(s)^2)/(1 + s^2) on bit 0: 0; on bit 1: 0
+L1b: int ln(1 + s^2) dmu = 1.386294361119890618834464242916353136151; minus 2 ln 2 = 0.0
+     int ln T' dmu = 0.929695398341610214985385 (below the corner) + -0.2365482177816649055681529 (above) = 0.6931471805599453094172321214581765680755; minus ln 2 = 1.3364e-51
+L1c: 10^4 rational slopes, three passes in fractions: product of T' = 8(1 + (T^3 s)^2)/(1 + s^2) fails on 0
+  L1: held
+L2: 1000 orbits of 10000 passes; time mean of ln T' against the telescoped form: max |diff| = 8.504e-14
+    mean over all 10000000 points = 0.693149858, ln 2 = 0.693147181, diff = +2.677e-06; sigma = 1.6473, 4 sigma/sqrt(N) = 2.084e-03
+    orbit means: min 0.692193, max 0.694395
+  L2: held
+L3 LIGO: N = 2080768 (0 at s = 1 exactly, bit 1); mean ln T' = 0.691557; ln 2 + mean ln(1 + T^2) - mean ln(1 + s^2) = 0.691557 (relative diff 0.00e+00); mean - ln 2 = -0.00159 nats (-0.229%)
+L3 KiDS: N = 597661 (553 at s = 1 exactly, bit 1); mean ln T' = 0.693256; ln 2 + mean ln(1 + T^2) - mean ln(1 + s^2) = 0.693256 (relative diff 3.20e-16); mean - ln 2 = +0.00011 nats (+0.016%)
+  L3: held
+log-normal sigma = asinh(1)/Phi^-1(3/4) = 1.306726
+L4 Bayes-Laplace: n = 0: mean ln T' - ln 2 = -0.120246; change in mean ln(1 + s^2) = -0.120246; diff 1.11e-16
+    n =  1: mean ln T' - ln 2 = -0.046521, 4 sigma/sqrt(N) = 0.006404
+    n =  2: mean ln T' - ln 2 = -0.012941, 4 sigma/sqrt(N) = 0.006538
+    n =  3: mean ln T' - ln 2 = -0.002480, 4 sigma/sqrt(N) = 0.006577
+    n =  4: mean ln T' - ln 2 = -0.001421, 4 sigma/sqrt(N) = 0.006583
+    n =  5: mean ln T' - ln 2 = -0.001752, 4 sigma/sqrt(N) = 0.006579
+    n =  6: mean ln T' - ln 2 = -0.000288, 4 sigma/sqrt(N) = 0.006576 (in bound)
+    n =  7: mean ln T' - ln 2 = +0.001492, 4 sigma/sqrt(N) = 0.006604 (in bound)
+    n =  8: mean ln T' - ln 2 = +0.002764, 4 sigma/sqrt(N) = 0.006603 (in bound)
+    n =  9: mean ln T' - ln 2 = -0.001057, 4 sigma/sqrt(N) = 0.006584 (in bound)
+    n = 10: mean ln T' - ln 2 = -0.003724, 4 sigma/sqrt(N) = 0.006574 (in bound)
+L4 log-normal: n = 0: mean ln T' - ln 2 = -0.008054; change in mean ln(1 + s^2) = -0.008054; diff 1.11e-16
+    n =  1: mean ln T' - ln 2 = +0.055754, 4 sigma/sqrt(N) = 0.006757
+    n =  2: mean ln T' - ln 2 = +0.045787, 4 sigma/sqrt(N) = 0.006744
+    n =  3: mean ln T' - ln 2 = +0.019443, 4 sigma/sqrt(N) = 0.006656
+    n =  4: mean ln T' - ln 2 = +0.004469, 4 sigma/sqrt(N) = 0.006597
+    n =  5: mean ln T' - ln 2 = +0.004460, 4 sigma/sqrt(N) = 0.006606
+    n =  6: mean ln T' - ln 2 = +0.000815, 4 sigma/sqrt(N) = 0.006596 (in bound)
+    n =  7: mean ln T' - ln 2 = -0.001127, 4 sigma/sqrt(N) = 0.006572 (in bound)
+    n =  8: mean ln T' - ln 2 = -0.001491, 4 sigma/sqrt(N) = 0.006574 (in bound)
+    n =  9: mean ln T' - ln 2 = +0.000088, 4 sigma/sqrt(N) = 0.006574 (in bound)
+    n = 10: mean ln T' - ln 2 = +0.002603, 4 sigma/sqrt(N) = 0.006595 (in bound)
+  L4: held
+Kill KRL: not killed
+[20 s]
+
+== Part V: the rivals lean, and the cycle drives them to the Cauchy ==
+edges at depth 16 (65535): mpmath against tan(j pi/2^17) max relative 1.84e-37; float64 6.85e-16
+V1 Cauchy: max |D_m|, m = 1..16: 8.28e-42 bits
+V1 Bayes-Laplace: D_1 = 0.0; D_2..D_16 = 0.0213399, 0.0292943, 0.0315199, 0.0320934, 0.0322379, 0.032274, 0.0322831, 0.0322854, 0.0322859, 0.0322861, 0.0322861, 0.0322861, 0.0322861, 0.0322861, 0.0322861
+    KL(nu||mu) = 0.022379032084351483958 nats (below the corner 0.0111895160422, above 0.0111895160422) = 0.032286118608 bits; D_16 short of it by 1.426e-7% (bound 1.0%); strictly increasing from m = 2: True
+V1 Jeffreys: D_1 = -8.28e-42; D_2..D_16 = 0.155841, 0.275836, 0.358351, 0.414435, 0.452934, 0.47966, 0.498361, 0.51151, 0.52078, 0.527325, 0.531949, 0.535218, 0.537529, 0.539163, 0.540318
+    KL(nu||mu) = 0.37645281291919543163 nats (below the corner 0.18822640646, above 0.18822640646) = 0.543106606327 bits; D_16 short of it by 0.5135% (bound 5.0%); strictly increasing from m = 2: True
+V1 log-normal: D_1 = 0.0; D_2..D_16 = 9.22442e-82, 0.00682575, 0.0210096, 0.0324275, 0.0380481, 0.0400564, 0.040643, 0.0407979, 0.0408375, 0.0408475, 0.04085, 0.0408506, 0.0408508, 0.0408508, 0.0408508
+    KL(nu||mu) = 0.028315640528908350845 nats (below the corner 0.0141578202645, above 0.0141578202645) = 0.0408508341707 bits; D_16 short of it by 8.085e-6% (bound 1.0%); strictly increasing from m = 2: True
+  V1: held
+V2 Bayes-Laplace: D_10 after n passes, n = 0..12: 3.229e-02, 3.973e-03, 3.333e-04, 2.297e-05, 1.475e-06, 9.285e-08, 5.813e-09, 3.635e-10, 2.272e-11, 1.420e-12, 8.876e-14, 5.547e-15, 3.467e-16
+    strictly decreasing: True; D(6) = 5.813e-09
+V2 Jeffreys: D_10 after n passes, n = 0..12: 5.208e-01, 2.919e-01, 1.626e-01, 9.050e-02, 5.019e-02, 2.764e-02, 1.508e-02, 8.136e-03, 4.342e-03, 2.292e-03, 1.198e-03, 6.200e-04, 3.185e-04
+    strictly decreasing: True; D(10)/D(0) = 0.0023
+V2 log-normal: D_10 after n passes, n = 0..12: 4.084e-02, 1.813e-02, 5.811e-03, 9.084e-04, 6.437e-05, 1.833e-06, 1.321e-08, 2.547e-11, 6.257e-12, 1.041e-13, 5.129e-16, 7.973e-19, 2.010e-22
+    strictly decreasing: True; D(6) = 1.321e-08
+  V2: held
+Kill KRV: not killed
+[29 s]
+
+== Part E: what one pass forgets ==
+E1: with y = (t - 1/t)/2 (every y >= 0 once, t >= 1): a0 = (t - 1)/(t + 1), a1 = t; h(a0)/T'(a0) - h(y)/2 = 0; h(a1)/T'(a1) - h(y)/2 = 0
+    the plan's root forms at 200 random y, 40 digits: max |diff| = 3.44e-41
+  E1: held
+E2 Bayes-Laplace: pushed law's total 1.0; H(b1|T(s)) directly = 0.9716866476959210150458309 bits; through the identity = 0.9716866476959210150458309; diff 0.0; KL before 0.0223790320844, after 0.00275371176258 nats; short of a bit by 0.0283134
+E2 Jeffreys: pushed law's total 0.9999999999999999999999319; H(b1|T(s)) directly = 0.764413482986934085385721 bits; through the identity = 0.7644134829869340853878413; diff 2.12e-21; KL before 0.376452812919, after 0.213156682874 nats; short of a bit by 0.235587
+E2 log-normal: pushed law's total 1.0; H(b1|T(s)) directly = 0.9772790965200345342698902 bits; through the identity = 0.9772790965200345342698902; diff 0.0; KL before 0.0283156405289, after 0.012566710342 nats; short of a bit by 0.0227209
+  E2: held
+E3 LIGO: N = 2080768; H_7 = 6.999950, H_6(T#) = 5.999975; H(b1 | digits 2..7) = 0.999974 bits (short of a bit by 2.56e-05)
+E3 KiDS without the ties: N = 597108; H_7 = 6.999711, H_6(T#) = 5.999825; H(b1 | digits 2..7) = 0.999886 bits (short of a bit by 1.14e-04)
+E3 KiDS with the ties (reported): N = 597661; H_7 = 6.999586, H_6(T#) = 5.999720; H(b1 | digits 2..7) = 0.999865 bits (short of a bit by 1.35e-04)
+  E3: held
+Kill KRE: not killed
+
+Verdicts: L1 held, L2 held, L3 held, L4 held, V1 held, V2 held, E1 held, E2 held, E3 held
+[31 s]

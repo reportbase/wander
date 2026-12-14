@@ -363,6 +363,8 @@ interesting. we should do the correct physics testing, UI is secondary or even n
   checked to the last digit (`plans/ref-plan.md`, run 1, is the example of what not to count).
 - **Prediction first, from the theory alone**, with the bridge from unit relations to amounts named (see "keep the case").
 - **No page needed.** A test is a plan, a script and an entry in the papers; a demo only where it helps to see.
+- **A new code is checked free first** (14 Dec 2026, OBP): `plans/<code>-plan.md` and `runs/<code>/` must not exist,
+  and the code must not be in SPN, before a plan is written under it (RWC was reused and overwrote a plan; SPN "OBP, renamed from RWC").
 - **Data.** Until 14 Oct 2026 the cloud environment's network access was the default, Trusted, which reaches GitHub, PyPI
   and npm but not the astronomy archives (VizieR, CDS, ESA), arXiv, Wikipedia or the CDNs (jsDelivr, unpkg, cdnjs). On
   14 Oct Tom set it to Full (at claude.ai/code: the cloud button above the message box, the environment's gear, Network

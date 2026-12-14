@@ -5,9 +5,9 @@ turn out attention to the read write hypothesis and how the read and write diffe
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
 R1643–R1649 and R1652, the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
-`plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone. Every piece below is
-classical, and the essay names where each comes from. What is the series' own is the hinge that joins them into a cycle,
-and that is a reading, searched for and not found stated.*
+`plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
+Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
+joins them into a cycle, and that is a reading, searched for and not found stated.*
 
 A baker kneads dough. The slab is stretched to twice its length, folded back on itself, stretched again, folded again.
 A raisin somewhere in it lands, after each fold, either in the half that stayed put or in the half that was turned over.
@@ -76,9 +76,9 @@ continuum, digit by digit, as the baker's list of halves is the raisin's place (
 
 The cycle can also be run backwards, but only with the record. Without the kept bits the map is two-to-one, and the
 past is lost; with them each step is undone exactly, in fractions: 1 + double(a)² is a rational square, so the inverse
-needs no root, and four thousand slopes, half LIGO's and half KiDS's, were read eight bits deep and written back to the digit (CNS run 1). The arrow from
-read to write is the record's: the read keeps nothing, the write keeps the bit, and it is the bit that lets the past be
-recovered.
+needs no root, and four thousand slopes, half LIGO's and half KiDS's, were read eight bits deep and written back to the
+digit (CNS run 1). The arrow from read to write is the record's: the read keeps nothing, the write keeps the bit, and it
+is the bit that lets the past be recovered.
 
 ## 4. Why only the Cauchy makes the cycle repeat
 
@@ -92,7 +92,10 @@ Cauchy unchanged by adding a slope to 5·10⁻³⁸, its rivals moved 0.13 to 0.
 leaning). That the Cauchy is the one smooth law the doubling keeps is classical (Chin, Jung and Markowsky 2019; its
 identity checked in CBU run 2); the series' use of it is to say what it means for the cycle: it is the condition for a
 read–write cycle to repeat with the same geometry. Other priors on a ratio, the uniform of Bayes and Laplace, Jeffreys's,
-the posit's Pareto, are each turned by the handover into something else; under them the cycle drifts (CBU run 3).
+the posit's Pareto, are each turned by the handover into something else (CBU run 3). The cycle does not leave them
+there: each pass carries them nearer the Cauchy, and the bits they leave lean by exactly their relative entropy to it,
+spent pass by pass (OBP run 1, below). Under the Cauchy every pass is already one fair bit; under any other law the
+first passes are spent arriving at it.
 
 The weight stays a premise (R1645, R1646). The pick implies the relation space, two ends and the continuum between them;
 it does not imply the Cauchy's weight on it, which is the even turn's. What the series shows is that, given that weight,
@@ -103,9 +106,9 @@ the cycle closes; not that the cycle forces it.
 Every move above is classical. What each piece has, and what it lacks for the cycle, is this.
 
 - **Von Neumann's two processes** (1932). Process 2 carries a state forward, continuous and reversible; process 1 is a
-  measurement, which leaves one outcome. The nearest classical pair to the read and the write, and the series names it so (R1647:
-  superposition and measurement). It keeps them as two postulates, and the outcome of process 1 hands the next process 2
-  a state, not a frame: nothing in it says the old median becomes the next end.
+  measurement, which leaves one outcome. The nearest classical pair to the read and the write, and the series names it
+  so (R1647: superposition and measurement). It keeps them as two postulates, and the outcome of process 1 hands the
+  next process 2 a state, not a frame: nothing in it says the old median becomes the next end.
 - **The doubling map as the Bernoulli shift.** The map that doubles and folds, the baker's, shifts a binary word one
   digit a step and yields one bit per step, its Kolmogorov–Sinai entropy ln 2; Shaw (1981) tied that rate to the
   Lyapunov exponent, and it was argued over at the time (Z. Naturforsch. 1986). It has the cycle and the bit stream. It
@@ -120,7 +123,7 @@ Every move above is classical. What each piece has, and what it lacks for the cy
   the measurement's outcome the next frame's end, and they carry no Cauchy stage.
 - **Landauer** (1961). Letting a bit go costs at least kT ln 2. In the cycle the place for it is where a kept bit is let
   go, the two-to-one step of §3 run without the record [reading]; not the read, which keeps nothing to erase, and not the
-  write, which keeps.
+  write, which keeps. What that step forgets is one whole bit only under the Cauchy (OBP run 1, §7).
 - **Wheeler's "it from bit"** (1989). Physics from yes-or-no answers. It has the bit as the root and no mechanism: no
   read, no handover, no law that makes the answers fair.
 - **Barandes's indivisible stochastic processes** (arXiv:2309.03085, 2507.21192). The nearest current programme: quantum
@@ -155,9 +158,16 @@ reading offers is a way to see why the read and the write are two and how they m
   the cycle's.
 - **The words.** The read is a continuum read, never "read continuously"; the bit is the record, never a continuous bit
   (R1644); the read is one act and leaves a write, it does not run or take time (R1620).
-- **What is still to be run.** That the cycle under the Cauchy gives exactly one bit per pass (a Lyapunov exponent ln 2
-  in the slope chart, the Kolmogorov–Sinai entropy one bit), that the rivals' cycles lean by measured amounts, and where
-  Landauer's cost falls, are predictions for a plan (RWC) not yet written. They are not results here.
+- **What has since been run** (OBP run 1, 14 December 2026, `plans/obp-plan.md`; predictions written first, none
+  killed). One bit a pass: on both branches T′(s) = 2(1 + T(s)²)/(1 + s²), a rational identity, so the stretch along
+  any orbit telescopes to ln 2 a pass (exact in fractions; 10⁷ orbit points within 3·10⁻⁶; LIGO 0.229% under, KiDS
+  0.016% over). The rivals lean by exactly their relative entropy to the Cauchy (Bayes–Laplace 0.0323 bits,
+  Jeffreys 0.543, a log-normal matched in quartiles 0.0409), and each pass spends it (Bayes–Laplace about sixteenfold a
+  pass; Jeffreys, singular at the fixed points, about half). What a pass forgets, H(b₁ | T(s)), is
+  1 − [KL before − KL after]/ln 2: one bit under the Cauchy exactly, 0.972, 0.764 and 0.977 bits under the rivals,
+  within 3·10⁻⁵ (LIGO) and 1.1·10⁻⁴ (KiDS) of a bit on the data. Every identity is classical (the exponent of the
+  angle doubling, the chain rule of relative entropy); the coboundary on slopes is a short derivation. Landauer's
+  kT ln 2 for each forgotten bit stays a reading; no heat was measured.
 
 ---
 

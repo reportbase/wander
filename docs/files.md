@@ -1255,12 +1255,19 @@ tested on measured data or exact mathematics; pages and engine work only where t
   1/s), its record the read's binary word, run back only with the bits kept (CNS); only the Cauchy makes the cycle
   repeat (CBU); the classical pieces kept apart, each with what it lacks; the search (ten searches) found every piece
   and not the hinge; fences: a Haar-random qubit's tan(θ/2) has density 2t/(1 + t²)², not the Cauchy; the weight a
-  premise; one bit a pass, the rivals' lean and Landauer's place predictions for RWC, not written. README row
+  premise; one bit a pass, the rivals' lean and Landauer's place predictions for OBP, not written. README row
   ("forty-two essays"), `essays.html` card, smoke count 42 (not run). SPN "Essay 42 and the cycle search".
-  `plans/rwc-plan.md` (14 Dec 2026, Tom: "write the RWC plan"): RWC's plan, before any script: the read–write cycle's
+  `plans/obp-plan.md` (14 Dec 2026, Tom: "write the RWC plan"): OBP's plan, before any script: the read–write cycle's
   bookkeeping on slopes. L, one bit a pass: the rational coboundary T′(s) = 2(1 + T(s)²)/(1 + s²) on both branches
   telescopes the stretch, ln 2 under the Cauchy; checked exactly, along fair orbits, on LIGO and KiDS (within 0.01
   nats) and for the rivals after six passes. V, the rivals lean (Bayes–Laplace, Jeffreys, the log-normal matched in
   quartiles): the depth-m lean D_m rises to KL(ν‖μ)/ln 2, and the passes drive it down. E, what a pass forgets: H(b₁ |
   T(s)) = 1 − [KL(ν‖μ) − KL(T#ν‖μ)]/ln 2, one bit only under the Cauchy; Landauer's kT ln 2 a reading, no
-  thermodynamics tested. Kills KRL, KRV, KRE. No probe made. SPN "The RWC plan".
+  thermodynamics tested. Kills KRL, KRV, KRE. No probe made. SPN "The OBP plan".
+  `runs/obp/` (14 Dec 2026, Tom: "run rwc"): `obp.py` (run 1; SymPy, mpmath and numpy, forty seconds; LIGO and KiDS
+  through `runs/bit/bit.py`'s loaders), `run1.txt`. KRL, KRV and KRE not killed: the coboundary closes, the stretch is
+  ln 2 a pass (10⁷ orbit points within 3·10⁻⁶, LIGO −0.229%, KiDS +0.016%); the rivals lean by their relative entropy
+  to the Cauchy (Bayes–Laplace 0.0323, Jeffreys 0.543, log-normal 0.0409 bits) and each pass spends it; a pass forgets
+  0.972, 0.764, 0.977 bits under them, one under the Cauchy, within the estimator's bias of one on the data. The
+  log-normal's D₂ is zero by its quartile matching, its lean starting at m = 3. Runs §31, SPN "OBP run 1"; essay 42's
+  §4, Landauer item and §7 fence, and its README row, carry it.
