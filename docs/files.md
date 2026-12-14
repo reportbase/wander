@@ -1015,3 +1015,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `predict.txt`: δ₀ for the filter's steady RMS, the gears at rest, steady RMS, 99th percentile, first hit, settle and
   peak overshoot at 1, 5, 10 decades). Seed 20261215. Predictions N1–N7, kill KB3. SPN "The BTL run 3 plan". Nothing
   run on data.
+  BTL run 3 (14 Dec 2026, Tom: "rum btl3"): `runs/btl3/btl3.py` (BIT's loaders, and predict.py's readers and scores,
+  taken by name), output `runs/btl3/run1.txt`, recorded under the plan's Runs, the runs file §14 and SPN "BTL run 3".
+  Kill KB3 not killed: the gearshift at the filter's steady error, five and ten decades in 0.20–0.26 of its time,
+  overshoot 1.3–6.2 in ln. N5 killed on KiDS (one decade faster); N7 killed by its check (the layout's one exp counted
+  in the run). The papers' R1627 passages not yet updated.

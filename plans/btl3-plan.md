@@ -111,4 +111,21 @@ stands as runs 1 and 2 left it.
 
 ## Runs
 
-*(none yet)*
+- **Run 1** (14 Dec 2026, Tom: "rum btl3"; `runs/btl3/btl3.py`, output `runs/btl3/run1.txt`). Kill KB3 **not killed**:
+  N1 and N3 hold on both streams. N2, N4 and N6 hold; N5 killed on KiDS; N7 killed by the script's check on both.
+  - N1: steady RMS 0.980 and 0.989 of 0.200 (LIGO, m = 3 and 4), 0.998 and 0.991 (KiDS); the filter 0.2031, 0.2026.
+  - N2: 99th percentile 1.019 and 0.997 of the filter's (LIGO), 1.016 and 0.969 (KiDS).
+  - N3: first hit at five and ten decades 0.20 to 0.26 of the filter's; settle 0.27 to 0.37. LIGO ten decades: 29 and 29
+    cycles against 142 (settle 37, 33 against 102); KiDS 32.5 and 28.5 against 127.
+  - N4: first hit ten over five decades 1.04 and 1.21 (LIGO), 1.18 and 1.14 (KiDS); one bit 1.95, 1.78.
+  - N5: one decade 0.79 and 0.97 of the filter's (LIGO), holds; 0.38 and 0.62 (KiDS: 23 and 37 cycles against 60),
+    killed, the gearshift faster at one decade than the band allowed. The calibration's spread at one decade was the
+    widest (m = 3: 50 ± 15); the cause was not examined further.
+  - N6: overshoot at ten decades 6.23 and 1.33 in ln (LIGO), 6.06 and 2.23 (KiDS), the filter 0.51, 0.52; gear 0 at rest
+    0.862 and 0.940 (LIGO), 0.865 and 0.942 (KiDS). Top gear reached 8 (m = 3) and 7 (m = 4).
+  - N7: the script counted 1 transcendental call and no square root in each 20,000-cycle run and marked it killed. The one
+    call is α₀ = exp(δ₀) in the table, which the plan places at layout and which the script laid inside the counted run;
+    the count is 1 at 1,000, 20,000 and 40,000 cycles alike (a diagnostic after the run), so none a cycle. Recorded as
+    killed by the check as written; the lattice count gives the hold to 4·10⁻¹³ in ln.
+  - LIGO in time order (no prediction): steady RMS 0.212 and 0.210 against the filter's 0.209, all 4–6% above the
+    shuffle; ten decades 32 and 28.5 cycles against 132.5.
