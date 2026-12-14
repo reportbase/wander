@@ -1225,3 +1225,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   14 Dec 2026, R1651 (Tom: "showing that read and write geometry can generate the same results is the result."): PSL's
   account reworded in the physics paper, runs §28 and CLAUDE.md: the angle a ray and both pivots are the ball's write
   geometry met on the one stage, not costs of the read; two routes, one answer.
+  `plans/gwr-plan.md` (14 Dec 2026, Tom: "yes, write the plan for the radiation run"): GWR's plan, before any script:
+  the quadrupole formula's power and the binary pulsars' decay by the read route (two pivots' hemispheres in slopes,
+  the orbit in the half-slope of the true anomaly) against the write route (the sphere held whole, the angle);
+  predicts each pivot reads exactly half at any tilt, the 32/5 and Peters–Mathews's f(e) exactly, ⟨P⟩ free of π and
+  Ṗ_b in P_b keeping π^{8/3} from the orbit's turn, and both pulsars' GR values and measured ratios. Kill KGW. SPN
+  "The GWR plan".
