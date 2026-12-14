@@ -1020,3 +1020,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Kill KB3 not killed: the gearshift at the filter's steady error, five and ten decades in 0.20–0.26 of its time,
   overshoot 1.3–6.2 in ln. N5 killed on KiDS (one decade faster); N7 killed by its check (the layout's one exp counted
   in the run). The papers' R1627 passages not yet updated.
+  BTL run 3, applied (14 Dec 2026, Tom: "yes"): the physics paper (§9, §13.2's row, §13.3, the SHV-preferred and DHV-
+  route paragraphs, Code and data), *Reads and Writes* (after the BTL paragraph; its R1627 and DHV-route paragraphs;
+  the claim table's row) and CLAUDE.md's R1627 line: one number favours the DHV (OCT's nodes); recovery after a jump
+  turned (the filter beats every memoryless read, loses to one bit with a gear in the write). SPN "BTL run 3,
+  applied".
