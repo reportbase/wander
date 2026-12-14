@@ -1137,3 +1137,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `plans/cbu5-plan.md` (14 Dec 2026, Tom's "yes"): CBU run 5's plan, before any script: A the arithmetic under no law
   (KC5A), I the law it leaves unchanged (KC5I), C the rivals' byte capacity, D a byte on BIT's data (KC5D), M mixed
   radices. SPN "The CBU run 5 plan".
+  `runs/cbu5/` (14 Dec 2026, Tom: "run cbu5"): `cbu5.py` (Parts A, I, C, D, M; BIT's loaders by name; the 50-digit
+  reference floor(2304·φ) once for every K dividing 2304, a few minutes) and `run1.txt`; `diag1.py` and `diag1.txt`,
+  I1's wrap branch after the verdict. KC5A and KC5D not killed, KC5I killed in the script's letter (the plan's Runs).
+  Runs §21, SPN "CBU run 5".
