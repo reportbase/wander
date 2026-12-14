@@ -802,7 +802,9 @@ worse; a light-tailed law of the same width did worse. The accuracy promised, 6 
 
 None of the four is new. Every number was in the literature before the run, got there by other routes: two normal
 parts, a collision model, Laplace's equation. That is the thesis: the same numbers, from directions counted evenly from
-one standpoint. What the four add together is that one law does three jobs on four instruments, the law of a direction,
+one standpoint. The agreement is expected, since the physics and its premises are shared; it says the read's
+mathematics carries the computation, not something new about the universe, and what differs is the conception (R1652).
+What the four add together is that one law does three jobs on four instruments, the law of a direction,
 the shape whose widths add and the weight that carries a pull, and that two of these are one property, widths adding,
 seen twice. Whether the stage can also say something not already known is the stretch goal; three places to look are
 named in R1598.

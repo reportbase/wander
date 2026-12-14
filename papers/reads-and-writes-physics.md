@@ -138,7 +138,9 @@ by the median with no declaration, where a per-star distance with a mean needs a
 is weak, follows it. In every seam found so far the numbers agree where both answer the same question; where they differ
 the two are answering different questions (a median against a mean, a present step against a carried average). §13
 collects the seams. The paper is on the SHV's side (R1625): agreement in number is the expected baseline, and the case
-for the SHV is made by what it needs less of, and where it wins, at the size measured.
+for the SHV is made by what it needs less of, and where it wins, at the size measured. The two share the physics and its
+premises; they differ in the mathematics that carries it and offer different fundamental conceptions, so their agreement
+is a statement about the mathematics, not about the universe, and never an independent confirmation (R1652).
 
 Nothing here is new physics. Reading and writing describe the observer, not the world. What is offered is where each
 part of a known result lives: which parts a standpoint has, which parts need an amount carried in, and what crosses
@@ -2819,7 +2821,9 @@ nothing. They agree because both describe one turn in two charts, the angle and 
 uniform angle normalized by π, the heat 1/(1 + s²) with no constant): every number a measurement can see is chart-free,
 and so is shared. They part exactly where a quantity depends on the chart or on a completed whole, which is kind Q. The
 agreement and the parting are one fact seen twice. What is remarkable is the breadth: on the measured cases above the
-DHV's V, π, total and mean were not needed for any of the shared numbers. [reading]
+DHV's V, π, total and mean were not needed for any of the shared numbers. The agreement is expected and is a statement
+about the mathematics, not the universe: the premises are shared and put in, and what the two offer differently is the
+conception, the sphere held whole against one hemisphere at a time in slopes, not the number (R1652). [reading]
 
 *Gravity, reproduced* (R1622; Tom: "That's actually a great result,", then "Yes, record it"). Across GEQ, TNS, SHF and
 QFC every gravitational number came out as the DHV has it: Newton's field, Gauss and Poisson; linearized general
