@@ -946,3 +946,26 @@ check); SPN "TWP run 1". Predictions first.
   - Two routes, one answer (R1651); the routes part in how the potentials are had, not in the dynamics. The metric, the
     paints and the point-mass regularization are general relativity's, put in.
 
+## 31. The read–write cycle, one bit a pass (OBP run 1)
+
+`plans/obp-plan.md`, `runs/obp/obp.py`, `runs/obp/run1.txt`; SPN "OBP run 1". Predictions first.
+
+- Run 1 (14 Dec 2026, Tom: "run rwc"): KRL, KRV and KRE not killed; L1–L4, V1, V2 and E1–E3 hold.
+  - One bit a pass. On both branches of the handover, T′(s) = 2(1 + T(s)²)/(1 + s²), a rational identity, so the
+    stretch telescopes to ln 2 a pass under the Cauchy:
+    - exact in fractions, and ln 2 at 40 digits;
+    - 10⁷ orbit points within 3·10⁻⁶;
+    - LIGO 0.229% under, KiDS 0.016% over;
+    - two rival laws within the Monte Carlo's bound by the sixth pass.
+  - The rivals' lean. Bayes–Laplace, Jeffreys and a log-normal matched in quartiles lean by exactly their relative
+    entropy to the Cauchy: 0.0323, 0.543 and 0.0409 bits, reached by the 16-bit word within 0.51% at worst. Each pass
+    spends it: about sixteenfold a pass for Bayes–Laplace, faster than any power for the log-normal, and about half a
+    pass for Jeffreys, singular at the fixed points. The Cauchy leans by nothing at every depth (8·10⁻⁴² bits).
+  - What a pass forgets. H(b₁ | T(s)) = 1 − [KL before − KL after]/ln 2, checked two ways to 2·10⁻²¹:
+    - one bit under the Cauchy exactly (the two preimages each carry half the heat);
+    - 0.972, 0.764 and 0.977 bits under the rivals;
+    - on the data, short of a bit by 2.6·10⁻⁵ (LIGO) and 1.1·10⁻⁴ (KiDS, ties aside), about the estimator's bias.
+  - Every identity is classical (the angle doubling's exponent, Birkhoff, the chain rule of relative entropy). The
+    coboundary on slopes is a short derivation. The weight stays a premise; the drive moves it again (R1649).
+    Landauer's kT ln 2 a forgotten bit is a reading, no heat measured.
+
