@@ -1056,3 +1056,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   nothing run on data. R1627's passages in CLAUDE.md, *Reads and Writes*, the physics paper and essay 40 now name run
   4's match as the write's only, the filter reading a float to the bit. SPN "The BTL run 5 plan, and R1627 read by the
   cycle".
+  BTL run 5 (14 Dec 2026, Tom: "run btl 5"): `runs/btl5/btl5.py` (BIT's loaders by name; predict.py imported; steps
+  laid before the counts), output `runs/btl5/run1.txt`, recorded under the plan's Runs, the runs file §16 and SPN "BTL
+  run 5". Kill KB5 killed by Q2 on KiDS (a first hit faster than its band; overshoot 0.601 above, band 0.6); Q2 holds
+  on LIGO; Q4 killed on KiDS. The slot reader recovers at the geared filter's pace with no transcendental call;
+  overshoot equal on LIGO, unresolved on KiDS. The papers' R1627 passages not yet updated.
