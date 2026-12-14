@@ -1,0 +1,12 @@
+BTL run 3 calibration: the gearshift on synthetic half-Cauchy draws (the turn's weight alone)
+P = 2, cap G = 8; matched to the log filter's steady RMS 0.2 (tau = 30.8425); seed 20261215
+m = 3: delta0 = 0.02865 (one bit's 0.05093); stationary check RMS 0.1999; gears 0,1,2,3: 0.8647, 0.1197, 0.0143, 0.0012 (coin-flip geometric 0.8571, 0.1224, 0.0175, 0.00250); max gear 5; 99th pct |e| 0.5443
+m = 4: delta0 = 0.03636 (one bit's 0.05093); stationary check RMS 0.1992; gears 0,1,2,3: 0.9408, 0.0568, 0.0024, 0.0000 (coin-flip geometric 0.9333, 0.0622, 0.0041, 0.00028); max gear 4; 99th pct |e| 0.5091
+one bit: stationary RMS 0.2018, 99th pct |e| 0.5093; log filter: RMS 0.2012, 99th pct |e| 0.5243
+
+the jump schedule (run 1's: [1, -1, 5, -5, 10, -10] x 6, 3000 apart), 40 synthetic replicates; mean over replicates (spread: the replicates' standard deviation)
+reader      steady RMS      99th |e|        first hit 1, 5, 10 dec        settle 1, 5, 10 dec          peak overshoot 1, 5, 10 dec
+one bit     0.2021±0.0031  0.5148±0.0115  80.2±5.5 263.6±7.2 488.3±6.0  43.0±3.7 226.8±4.9 451.7±3.5  0.52±0.03 0.50±0.03 0.47±0.04
+gear m=3    0.1996±0.0041  0.5404±0.0156  49.8±15.0 30.9±7.2 32.8±4.8  24.3±6.3 24.5±2.7 29.5±3.3  0.55±0.05 2.53±0.68 6.06±0.27
+gear m=4    0.1995±0.0036  0.5288±0.0142  59.5±10.4 26.2±4.8 30.0±2.4  28.6±5.9 27.4±2.6 32.8±2.5  0.53±0.05 1.39±0.65 2.75±1.43
+log filter  0.2012±0.0026  0.5235±0.0097  65.7±6.2 115.7±6.9 136.1±5.2  30.8±3.6 80.2±4.1 100.5±3.6  0.51±0.03 0.52±0.04 0.52±0.04
