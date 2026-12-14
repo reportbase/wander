@@ -1195,3 +1195,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   rings; run 4, the layout chosen whole by dynamic programming, largest reach 1.022 √Ω against HEALPix's 1.031, KHG6'
   killed by its own bound of 1.0. Each about 20 s; run 2's data and seeds through `hpx2.py`. Runs §25, SPN "HPX runs 3
   and 4".
+  `plans/exp-plan.md` (14 Dec 2026, Tom: "1 2", the second): EXP's plan, before any script: GBM's sky exposure built
+  from the orbit (565 km, 25.6°, Earth's limb, GBM's own SAA polygon from astro-gdt-fermi), since no GBM exposure map
+  is published, against the bursts' declination bands of CBU run 7. Kills KEXM, KEXD. SPN "The EXP plan".
+  `runs/exp/` (14 Dec 2026, Tom: "1 2"): `exp.py` (run 1; needs astro-gdt-fermi for the SAA polygon, astropy, scipy;
+  fetches the bursts from HEASARC, not committed; about a minute), `run1.txt`. KEXM not killed (poles 1.33 the
+  equator, south 0.93 the north, SAA 13 % of time); KEXD killed by D2 (the bursts' quadrupole +3.1σ from even, −3.0σ
+  from the model: half the excess Earth blocking predicts). Runs §26, SPN "EXP run 1".
