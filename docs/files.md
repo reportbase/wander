@@ -1271,3 +1271,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   0.972, 0.764, 0.977 bits under them, one under the Cauchy, within the estimator's bias of one on the data. The
   log-normal's D₂ is zero by its quartile matching, its lean starting at m = 3. Runs §31, SPN "OBP run 1"; essay 42's
   §4, Landauer item and §7 fence, and its README row, carry it.
+  OBP in *Reads and Writes* (14 Dec 2026, Tom: "proceed", after "what was learned"): `papers/readers-and-writers.md`,
+  the central hypothesis gains "One bit a pass, and what a pass forgets" before "The cycle closed into a loop,
+  measured" (the stretch, the lean, the forgetting, each with its numbers; the relative entropy never rising, the
+  Cauchy the law the cycle goes to; Landauer a reading); "What already stands behind it" an OBP line; the historical
+  context a bullet, "The doubling as information" (the Bernoulli shift, Shaw, Boole and Letac, Landauer, Barandes);
+  "What kind of claim each is" a row. SPN "OBP in Reads and Writes".
