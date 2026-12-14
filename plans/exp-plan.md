@@ -79,3 +79,32 @@ here), nor test anything of the read beyond its premise. A fit would be a reprod
 sky); a failure would name an effect left out or a sky not even at this size, and either would be recorded as found.
 
 ## Runs
+
+### Run 1 (14 December 2026; Tom: "1 2"; `python3 runs/exp/exp.py`, output `runs/exp/run1.txt`, about a minute): KEXM not killed; KEXD killed, by D2
+
+- **Done differently from the plan, named.** The SAA's share of time used all 10⁷ sampled instants. The blocking
+  over the 400 bands of sin δ (64 right ascensions each) used the first 4·10⁵ of them, since the full set would take
+  hours. The sampling error at 4·10⁵ × 64 is below 10⁻³ in T. The bursts' list was the same as CBU run 7's (sha256
+  checked).
+- **M1, M2: held. KEXM not killed.**
+  - T is 0.748 at the north pole, 0.542 at the equator and 0.696 at the south pole (shares of all time). Pole to
+    equator is 1.332 (band 1.10 to 1.35, near its top); south to north 0.930; time in GBM's SAA 0.130.
+  - The 8 band shares are 0.1487, 0.1276, 0.1183, 0.1153 (north, pole to equator) and 0.1381, 0.1218, 0.1157, 0.1145
+    (south).
+- **D1: held.** On the 8 bands, against the main model, χ² 12.13 on 7 df (p = 0.096), below the even sky's 13.79
+  (p = 0.055). The solid Earth's limb gives 12.72 and no SAA 12.79.
+- **D2: KILLED. KEXD killed.**
+  - ⟨sin δ⟩ = +0.0093 against the model's +0.0142 (−0.54σ). That is the north–south lean, which the SAA accounts for.
+  - ⟨sin²δ − 1/3⟩ = +0.0138: +3.08σ above the even sky's 0, but −3.05σ below the model's +0.0279.
+  - The bursts lie between the two, about halfway: the pole-ward excess is real (the same size as the GBM quadrupole of
+    about 3σ that Mondal, Pandey and Mondal found in 2025) and in the direction exposure gives. But Earth blocking
+    alone, with the limb at 66.7° or 68.9°, with or without the SAA (−3.0 to −3.3σ), predicts twice as much.
+- **Not refitted.** A model at half the strength would fit, but no such model was written before the run. Candidates
+  are left for a run of their own, each to be predicted first:
+  - the detectors' response falling toward the Earth's limb;
+  - GBM's own Earth-occultation radius;
+  - bursts localized by other instruments;
+  - trigger effects.
+- **For the premise.** The even weight on arriving directions is neither confirmed nor refuted by this run. The bursts'
+  bands depart from the even sky at 3σ in the quadrupole, in the direction the instrument's watch gives, and an
+  instrument model from geometry alone overshoots by as much.

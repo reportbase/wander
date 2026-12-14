@@ -866,3 +866,15 @@ Predictions first.
   dynamic programming: largest 1.022, median 0.750, against HEALPix's 1.031 and 0.758 (KHG6' killed by its own bound
   of 1.0, which HEALPix does not meet). The shape seam closes: it was the equal-bearing layout's.
 
+## 26. GBM's sky exposure from the orbit, against the bursts' declination bands (EXP run 1)
+
+`plans/exp-plan.md`, `runs/exp/exp.py`, `runs/exp/run1.txt`; SPN "EXP run 1". Predictions first.
+
+- Run 1 (14 Dec 2026, Tom: "1 2"): KEXM not killed; KEXD killed by D2.
+  - The model, from geometry alone (Earth's limb, the 25.6° orbit, GBM's SAA): poles 1.33 the equator, the south pole
+    0.93 the north, 13 % of time in the SAA.
+  - The 4,441 bursts' 8 declination bands fit it (χ² 12.1, p = 0.096) better than an even sky (13.8, p = 0.055).
+  - The quadrupole ⟨sin²δ − 1/3⟩ = +0.0138 sits between the two: +3.1σ from the even sky, −3.0σ from the model. The
+    excess toward the poles is real and is exposure's way, at about half what Earth blocking alone predicts; not
+    refitted.
+
