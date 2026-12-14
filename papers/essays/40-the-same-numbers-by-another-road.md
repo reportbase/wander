@@ -214,7 +214,7 @@ calls. One is the octant's points above (OCT). The other comes after a jump in s
 size in logarithms recovers faster than any loop whose step keeps no memory, though the two tie at rest (BTL runs 1 and
 2). Give the one-bit loop a step that remembers, growing while the answers run one way, and it recovers in a fifth of
 the filter's time (run 3). Give the filter the same memory and it settles faster still and overshoots a fifth to a
-tenth as far, paying a logarithm a look for it (run 4). Recovery goes to memory in the step, on either road. It is also the road taken wherever a
+tenth as far (run 4), though it still reads a full number and its logarithm where the loop reads one bit. Recovery goes to memory in the step, on either road. It is also the road taken wherever a
 figure must be held whole: nonlinear gravity (Mercury's perihelion and the double pulsar, worked with
 the whole-sphere Green's function), a share of a declared whole, an average carried over thousands of steps, and mass.
 Those are where a test of the SHV against it would teach the most, rather than where the two already tie.
