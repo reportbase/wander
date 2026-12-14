@@ -1210,3 +1210,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `run1.txt`. KBXE not killed (the 1,637 bursts fit the published exposure, χ² 0.71 on 7 df; moments within 0.4σ; the
   even sky's quadrupole 3.5σ off); KBXM killed (the geometric model gives 1.198 against the measured 1.227, not an
   overshoot). Runs §27, SPN "BXP run 1".
+  `plans/psl-plan.md` (14 Dec 2026, Tom: "yes, write the plan for nonlinear gravity"): PSL's plan, before any script:
+  PRH's first nonlinear order and Mercury's perihelion by the SHV's own method, two pivots' hemispheres in gnomonic
+  slopes in place of the whole-sphere Green's function; predicts the ray's read carries an angle at second order, the
+  paint fills both hemispheres (one sufficed at first order), the sum reproduces PRH's operator and β = 1, π
+  cancelling between the source's 1/(8π) and the azimuth's 2π, and the advance 3M/p of a turn with no π. Kill KPS. SPN
+  "The PSL plan".
