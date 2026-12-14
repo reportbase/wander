@@ -334,6 +334,11 @@ lack (the angle laid over every point), and joins the two hemispheres into the s
 (R1615); the cost is the merge (R1625). The SHV does not reconcile them: the read stays continuous, scale-free and
 one-hemispheric, things stay discrete and scaled, and a bridge joins them only where an amount is wanted, naming
 what it carries in (R1613). General relativity's geometry made the field is one case (R1626).
+That the numbers agree is expected, not a finding: the two vantages share the physics and its premises and differ in the
+mathematics that carries it, the DHV the sphere held whole, angles, the mean and π built in, the SHV slopes, one hemisphere
+at a time, rational integrands, the median and π paid at declared totals. They offer different fundamental conceptions.
+Their agreement is a statement about the mathematics, that the read's carries the same computation to the same number,
+not about the universe, and not an independent confirmation, since the premises are shared and put in (R1652).
 
 **Scale: from several reads, or by definition.** (R1635; Tom: "shv requires multiple reads to inject scale.   dhv has
 scale by definition.") The case the DHV makes for itself, in geometry alone. In the SHV there are two geometries, the
