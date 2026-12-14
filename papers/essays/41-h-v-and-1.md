@@ -80,6 +80,8 @@ In bits (R1644, BIT run 1): K slots of the weight, equal shares of it, carry log
 And the other way (R1645): a bit picked, 0 or 1, is h and v at their ends, and naming both ends gives back every way h and v share the 1. Two parts against one whole is already a bit's two values with the whole sweep between them, so the bit implies its relation space; the convex hull of {0, 1} and barycentric coordinates on a segment are the classical names for that, and the chord is the same thing in the series' terms. The bit implies the space, not its weight: the heat on it comes
 from the even turn, a premise, and Bayes–Laplace, Jeffreys and the sweep are three weights on the same chord.
 
+And as a picture (R1646, CBU run 1): the bit's two values are two points, and the chord between them is the read's arrangement, h + v = 1, its middle the corner, the weight dh/(h² + v²) on it. The half circle on the same two points, a right angle at every point of it (Thales), is the arc's arrangement, h² + v² = 1, with the two legs drawn at one length, V = H; an even pace along it gives the same weight on the ratio of the legs, π paid at the total. Which weight the chord carries is still a premise, but CBU states it without an angle: a cut at the corner carrying each half back onto the whole by one smooth rational map, with the exchange of the ends, leaves of all the Cauchys only the standard one.
+
 ## 3. Where π is paid
 
 There is one more thing the charts show, and it is the clearest way to tell the two vantages apart.
