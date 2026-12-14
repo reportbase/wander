@@ -132,3 +132,46 @@ as the write's inverse. Nothing here tests physics beyond A's use of a measured 
 measured, lumpy, heavy-tailed law (T90) is driven to the stage by the read's sum.
 
 ## Runs
+
+### Run 1 (14 December 2026; Tom: "do what you need to do to establish the cauchy as a number system that could be used in the read-write cycle."; `python3 runs/cns/cns.py`, output `runs/cns/run1.txt`): KCNS and KCNR not killed; KCNA killed, by A3 on the seconds thumb alone
+
+- **S1 to S3: held. KCNS not killed.** 10,192 triples and 10,064 pairs of exact rationals: no failure of closure,
+  commutativity, associativity, identity or inverse; k(a ⊕ b) = ka ⊕ kb and 2a = a ⊕ a, 3a = a ⊕ a ⊕ a for k = 2, 3;
+  every byte of a sum the bytes' sum plus a carry of 0 (4,974) or 1 (5,090); every doubling the 9-bit digits shifted.
+- **R1: held.** SymPy: on both branches 1 + double(a)² is the stated square and the kept bit undoes the doubling.
+- **R2: held.** 2,000 LIGO and 2,000 KiDS slopes, eight bits read and eight written back in fractions: every slope
+  recovered exactly, every kept byte equal to its digits₈, all 32,000 roots met rational (the residuals reach 15,872
+  bits in numerator or denominator).
+- **R3: held.** Of 1,000,005 rationals y, 3,177 have 1 + y² a rational square, and for every one both branches' a
+  (y = 3/4: 2 and 1/3; 5/12: 3/2 and 1/5; 20/21: 7/3 and 2/5) double back to y; the other 996,828 are left by no
+  rational. **KCNR not killed.**
+- **A1: held for both thumbs.** The chains' |ĉ_k(n)| within 0.0037 of |c_k|ⁿ at every k ≤ 4, n ≤ 8 (tolerance 0.0089).
+- **A2: held for both thumbs.** Every KS distance under its Erdős–Turán bound (a loose bound: 0.09 at the median's
+  floor, against KS 0.002).
+- **A3: held for the median, killed for seconds.** GBM T90, 4,440 bursts (sha256 of the sorted (name, t90) list
+  `0582685e2bcbf966b6052ac5c814fae932d55d70c82c4cbc6d248b0501a5e5fb`), skewness 4.94. Median thumb: |c₁| = 0.135,
+  n* = 4; there KS(share, uniform) 0.0018, the writer's sum KS(normal) 0.128 and skewness 2.406 against 2.468. Seconds
+  thumb: |c₁| = 0.742 (the slopes, median 18.7, lie mostly toward the horizon), so no n ≤ 8 has max |c_k|ⁿ < 10⁻³;
+  at n = 8 the read's sum is at KS 0.055 and the writer's at 0.100, the read's coefficients falling as 0.742ⁿ and the
+  writer's skewness as 1/√n (1.748 against 1.745), but the stated bar was not reached.
+- **KCNA: killed,** by A3 on the seconds thumb. The plan let n stop at eight without asking how far a thumb 18.7 times
+  off the median puts the slopes from the corner. What it shows: the attraction holds at every thumb, and its pace is
+  set by the thumb; the median puts the paint at the corner and the stage is reached in three to four terms.
+
+### Run 2, predicted before it runs (14 December 2026): the seconds thumb taken to n = 32
+
+A3 again for the seconds thumb only, the same draws' law, M = 2·10⁵, n = 1 to 32, every other condition as written.
+Prediction from |c₁| = 0.7417 alone: n* = ⌈ln 10⁻³/ln 0.7417⌉ = 24 (provided no |c_k|, k ≤ 64, exceeds |c₁|, as run 1
+found); at n* KS(share, uniform) < 0.005, the writer's sum KS(normal) > 0.03 and its skewness within 10% of
+4.9356/√24 = 1.007. **Kill KCNA2:** n* ≠ 24, or any of the three conditions fails at n*, or A1 (k ≤ 4) or A2 fails at
+any n ≤ 32.
+
+### Run 2 (14 December 2026; `python3 runs/cns/cns2.py`, output `runs/cns/run2.txt`): KCNA2 not killed
+
+- **n\* = 24, as predicted** from |c₁| = 0.7417 alone (no |c_k|, k ≤ 64, above it).
+- **At n\* = 24:** KS(share, uniform) 0.0017 < 0.005; the writer's sum KS(normal) 0.0628 > 0.03; its skewness 1.0064
+  against 4.9356/√24 = 1.0075.
+- **A1 and A2 held at every n ≤ 32** (A1's largest deviation 0.0049, tolerance 0.0089).
+- **KCNA2: not killed.** The read's sum reaches the Cauchy at whatever thumb, in a number of terms fixed in advance by
+  the law's first Fourier coefficient: four at the median, twenty-four at a thumb 18.7 times off it. At n = 32 the
+  writer's sum is still 0.056 from the normal. KCNA stays killed as recorded; this is its fix.

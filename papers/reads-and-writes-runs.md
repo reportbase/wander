@@ -825,3 +825,21 @@ Predictions first.
     bit cycle; every cell exactly 1/(K_r·K_a) of its face (SymPy), no root and no call to read.
   - 4,441 Fermi GBM bursts: every word exact against a 50-digit reference; the 64 cells χ² p = 0.19; the rings p =
     0.055, a pole-ward excess of a few per cent on both faces, untested as exposure.
+
+## 24. The Cauchy as a number system for the read–write cycle (CNS runs 1 and 2)
+
+`plans/cns-plan.md`, `runs/cns/cns.py`, `runs/cns/cns2.py`, `run1.txt`, `run2.txt`; SPN "CNS runs 1 and 2"; R1649, R1650.
+Predictions first.
+
+- Run 1 (14 Dec 2026, Tom: "do what you need to do to establish the cauchy as a number system that could be used in the read-write cycle."): KCNS and KCNR not killed; KCNA killed by A3 on one thumb.
+  - The type: tangent addition on one facing a commutative group, whole multiples distributing, the digits carrying 0
+    or 1, the doubling the shift; exact on 10⁴ cases each.
+  - The cycle backwards: on what a doubling leaves, 1 + y² is a rational square, so the kept bit undoes it; 4,000 LIGO
+    and KiDS slopes read eight bits and written back exactly, 32,000 roots all rational; of 10⁶ random rationals the
+    3,177 with a rational root are exactly those a doubling leaves.
+  - The attractor: tangent sums of Fermi GBM T90 durations (4,440) fall to the Cauchy as |c_k|ⁿ at both thumbs; at the
+    median in four terms (KS 0.0018, the writer's sum still 0.128 from the normal); at seconds not within eight, the
+    killed bar.
+- Run 2: the seconds thumb taken to 32 terms, n\* = 24 predicted from |c₁| = 0.742 and found; KS 0.0017 there, the
+  writer's sum 0.063 from the normal. KCNA2 not killed.
+

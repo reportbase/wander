@@ -1,0 +1,57 @@
+CNS run 1
+
+Part S: the type, exactly
+S1: 10192 triples (10^4 random, numerators and denominators to 10^6, and the specials 0, 1, the exchanges): failures {'closure': 0, 'commutative': 0, 'associative': 0, 'identity': 0, 'inverse': 0}
+S2: 10064 pairs: failures {'2(a+b)': 0, '3(a+b)': 0, '2a = a+a': 0, '3a = a+a+a': 0}
+S3: 10064 pairs: failures {'carry not 0 or 1': 0, 'shift': 0}; carries 0 and 1: [4974, 5090]
+KCNS: not killed
+
+Part R: the cycle runs backwards, exactly
+R1 bit 0: 1 + y^2 = ((1 + a^2)/(1 - a^2))^2: True
+R1 bit 1: 1 + y^2 = ((a^2 + 1)/(2a))^2: True
+R1 bit 0: undo(double(a), 0) = a: True
+R1 bit 1: undo(double(a), 1) = a: True
+R1 the corner a = 1: double 0, undo(0, 1) = 1: True
+LIGO 1258000000: H1 sha256 1de4aa92ace306652da8c9d2143f37fd0a8142df9a37e5722705858b09ebbe45
+LIGO 1258000000: L1 sha256 80c78cc647010480fea23b078f68b8b9cad945f477f783dfa481200c6fe435dc
+LIGO: 2080768 slopes |L/H| (whitened as FWD, IQR-scaled)
+R2 LIGO: 2000 slopes (every 1040th of 2080768), 8 bits read and 8 written back in fractions: {'not recovered': 0, 'bits differ': 0}; the residual's largest numerator or denominator 15872 bits
+KiDS G9: rows 0-599999 sha256 91d89ea8ed066e7e82c436ce087f96c3369adda29ede7aa97226111687290020
+KiDS: kept 598791 (weight > 0, fitclass = 0), 1130 dropped for an exact 0; 597661 slopes |e2/e1|
+R2 KiDS: 2000 slopes (every 298th of 597661), 8 bits read and 8 written back in fractions: {'not recovered': 0, 'bits differ': 0}; the residual's largest numerator or denominator 15616 bits
+R2 roots met: {'rational': 32000, 'irrational': 0}
+R3: 1000005 rationals y: {'square, a found and doubled back': 3177, 'square, a fails': 0, 'not square': 996828}; e.g. (y, the bit-1 a, the bit-0 a) [('0', '1', '0'), ('3/4', '2', '1/3'), ('5/12', '3/2', '1/5'), ('20/21', '7/3', '2/5')]
+KCNR: not killed
+
+Part A: the read's sum tends to the Cauchy, as the writer's tends to the Gaussian
+  fetched 4441 rows; finite, positive T90 to GRB261213999: 4440; sha256 of the sorted (name, t90) list 0582685e2bcbf966b6052ac5c814fae932d55d70c82c4cbc6d248b0501a5e5fb
+  T90 median 18.688 s, range 0.008 to 984.08 s, 1937 distinct, skewness 4.9356
+  thumb: seconds
+    |c_k|, k = 1 to 8: 0.7417 0.6740 0.6151 0.5690 0.5147 0.4874 0.4394 0.4182; max over k <= 64: 0.7417 (at k = 1)
+    n* (first n <= 8 with max |c_k|^n < 1e-3): None
+    n = 1: |c_k-hat| 0.7430 0.6744 0.6161 0.5691 vs |c_k|^n 0.7417 0.6740 0.6151 0.5690 (max dev 0.0014, tol 0.0089); KS(share, uniform) 0.6377, Erdős–Turán 2.2324; writer's sum KS(normal) 0.2598, skew 4.9451 vs g1/sqrt(n) 4.9356
+    n = 2: |c_k-hat| 0.5535 0.4543 0.3794 0.3231 vs |c_k|^n 0.5501 0.4543 0.3784 0.3238 (max dev 0.0034, tol 0.0089); KS(share, uniform) 0.4383, Erdős–Turán 1.5780; writer's sum KS(normal) 0.1807, skew 3.4824 vs g1/sqrt(n) 3.4900
+    n = 3: |c_k-hat| 0.4091 0.3036 0.2311 0.1836 vs |c_k|^n 0.4080 0.3062 0.2328 0.1842 (max dev 0.0027, tol 0.0089); KS(share, uniform) 0.3043, Erdős–Turán 1.0518; writer's sum KS(normal) 0.1401, skew 2.8676 vs g1/sqrt(n) 2.8496
+    n = 4: |c_k-hat| 0.3053 0.2055 0.1416 0.1039 vs |c_k|^n 0.3026 0.2064 0.1432 0.1048 (max dev 0.0028, tol 0.0089); KS(share, uniform) 0.2157, Erdős–Turán 0.7362; writer's sum KS(normal) 0.1263, skew 2.4636 vs g1/sqrt(n) 2.4678
+    n = 5: |c_k-hat| 0.2265 0.1370 0.0879 0.0607 vs |c_k|^n 0.2244 0.1391 0.0881 0.0597 (max dev 0.0022, tol 0.0089); KS(share, uniform) 0.1520, Erdős–Turán 0.5347; writer's sum KS(normal) 0.1185, skew 2.2054 vs g1/sqrt(n) 2.2073
+    n = 6: |c_k-hat| 0.1665 0.0948 0.0554 0.0358 vs |c_k|^n 0.1664 0.0938 0.0542 0.0339 (max dev 0.0018, tol 0.0089); KS(share, uniform) 0.1080, Erdős–Turán 0.4010; writer's sum KS(normal) 0.1108, skew 2.0196 vs g1/sqrt(n) 2.0150
+    n = 7: |c_k-hat| 0.1254 0.0634 0.0338 0.0213 vs |c_k|^n 0.1234 0.0632 0.0333 0.0193 (max dev 0.0020, tol 0.0089); KS(share, uniform) 0.0778, Erdős–Turán 0.3101; writer's sum KS(normal) 0.1058, skew 1.8731 vs g1/sqrt(n) 1.8655
+    n = 8: |c_k-hat| 0.0939 0.0463 0.0222 0.0129 vs |c_k|^n 0.0915 0.0426 0.0205 0.0110 (max dev 0.0037, tol 0.0089); KS(share, uniform) 0.0550, Erdős–Turán 0.2472; writer's sum KS(normal) 0.1000, skew 1.7480 vs g1/sqrt(n) 1.7450
+    A3: no n <= 8 qualifies: killed for this thumb
+    A1 True; A2 True; A3 False
+  thumb: median
+    |c_k|, k = 1 to 8: 0.1350 0.0391 0.0796 0.1090 0.1182 0.1098 0.0884 0.0951; max over k <= 64: 0.1350 (at k = 1)
+    n* (first n <= 8 with max |c_k|^n < 1e-3): 4
+    n = 1: |c_k-hat| 0.1319 0.0398 0.0792 0.1123 vs |c_k|^n 0.1350 0.0391 0.0796 0.1090 (max dev 0.0032, tol 0.0089); KS(share, uniform) 0.1033, Erdős–Turán 0.5114; writer's sum KS(normal) 0.2583, skew 4.8030 vs g1/sqrt(n) 4.9356
+    n = 2: |c_k-hat| 0.0197 0.0012 0.0053 0.0134 vs |c_k|^n 0.0182 0.0015 0.0063 0.0119 (max dev 0.0016, tol 0.0089); KS(share, uniform) 0.0085, Erdős–Turán 0.1360; writer's sum KS(normal) 0.1808, skew 3.3908 vs g1/sqrt(n) 3.4900
+    n = 3: |c_k-hat| 0.0020 0.0009 0.0016 0.0022 vs |c_k|^n 0.0025 0.0001 0.0005 0.0013 (max dev 0.0011, tol 0.0089); KS(share, uniform) 0.0022, Erdős–Turán 0.0973; writer's sum KS(normal) 0.1396, skew 2.7725 vs g1/sqrt(n) 2.8496
+    n = 4: |c_k-hat| 0.0032 0.0029 0.0019 0.0035 vs |c_k|^n 0.0003 0.0000 0.0000 0.0001 (max dev 0.0033, tol 0.0089); KS(share, uniform) 0.0018, Erdős–Turán 0.0929; writer's sum KS(normal) 0.1283, skew 2.4060 vs g1/sqrt(n) 2.4678
+    A3 at n* = 4: KS(share) 0.0018 < 0.005, KS(normal) 0.1283 > 0.03, skew within 10%: True
+    n = 5: |c_k-hat| 0.0037 0.0013 0.0036 0.0018 vs |c_k|^n 0.0000 0.0000 0.0000 0.0000 (max dev 0.0037, tol 0.0089); KS(share, uniform) 0.0028, Erdős–Turán 0.0924; writer's sum KS(normal) 0.1197, skew 2.1775 vs g1/sqrt(n) 2.2073
+    n = 6: |c_k-hat| 0.0034 0.0017 0.0029 0.0002 vs |c_k|^n 0.0000 0.0000 0.0000 0.0000 (max dev 0.0034, tol 0.0089); KS(share, uniform) 0.0028, Erdős–Turán 0.0923; writer's sum KS(normal) 0.1126, skew 1.9981 vs g1/sqrt(n) 2.0150
+    n = 7: |c_k-hat| 0.0015 0.0008 0.0036 0.0005 vs |c_k|^n 0.0000 0.0000 0.0000 0.0000 (max dev 0.0036, tol 0.0089); KS(share, uniform) 0.0016, Erdős–Turán 0.0923; writer's sum KS(normal) 0.1066, skew 1.8543 vs g1/sqrt(n) 1.8655
+    n = 8: |c_k-hat| 0.0026 0.0020 0.0023 0.0009 vs |c_k|^n 0.0000 0.0000 0.0000 0.0000 (max dev 0.0026, tol 0.0089); KS(share, uniform) 0.0026, Erdős–Turán 0.0923; writer's sum KS(normal) 0.1010, skew 1.7303 vs g1/sqrt(n) 1.7450
+    A1 True; A2 True; A3 True
+KCNA: KILLED
+
+Verdicts: KCNS not killed; KCNR not killed; KCNA killed
