@@ -1094,3 +1094,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   in the share chart for the rivals' moments to n = 2²², BIT's loaders by ast; a few minutes), output
   `runs/cbu2/run1.txt`, recorded under the plan and runs §18, Part D from a delegated search. KC2C not killed (the tie
   named, BIT matched exactly); KC2A killed by quadrature tolerances; C6′ share at 62 killed. SPN "CBU run 2".
+  CBU run 2 in the papers (14 Dec 2026, Tom: "apply cbu2 to the papers"): part 1's "A bit's geometry", the physics
+  paper §9 and §13.3, CLAUDE.md's R1646 line: uniqueness classical (Chin, Jung and Markowsky 2019), the tie named and
+  BIT matched, depth 38–40 bits, the prior art searched; five references added to both papers. SPN "CBU run 2, applied
+  to the papers".

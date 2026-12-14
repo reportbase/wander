@@ -2078,13 +2078,13 @@ R1646). Each bit is the corner's: below it the slope is carried onto the whole l
 of 2,680,429 slopes lands in the 50-digit arctangent's slot at K = 2 to 64, off KiDS's 553 slopes exactly 1, with no
 transcendental call, no square root and no edge laid, where BIT's half-angle edges took a root apiece. Those ties, which
 the reader sends up and BIT's count sends down, moved KiDS's deficits by up to 2.8·10⁻⁵ bits and killed the prediction
-of a match to 10⁻¹² (KCC): a convention at the corner. A float reads about 38 bits deep before one index in 10⁵ goes
-wrong, the error doubling a bit, ln 2 (one index in four wrong at 55 bits, against a predicted nine in ten: killed).
+of a match to 10⁻¹² (KCC): a convention at the corner. Named before run 2 (a value on an edge goes up), the reader matched BIT run 1 exactly on both, every index, count and deficit (KC2C not killed). A float reads 38 to 40 bits deep before one index in 10⁵ goes
+wrong, the error doubling a bit, ln 2 (one in four wrong at 55 bits, nine in ten first at 60, 98% at 62).
 Exactly, the odd degree-2 rational maps carrying each side of the corner onto the whole are ks/(1 − s²), each keeping
 the Cauchy of scale √(k − 1) and no other; the exchange s ↔ 1/s leaves k = 2 and the standard Cauchy. Bayes–Laplace,
 Jeffreys's arcsine and the posit's Pareto keep the exchange but fail smoothness or the single map; at k = 1, Boole's own
 x − 1/x, the measure ds/s² is infinite and the scale falls as n^(−1/2) (0.46 to 0.50 from n = 10 to 50, the shape a
-Cauchy's to KS 0.002). Uniqueness over all densities is cited (Letac 1977, Aaronson 1978), not checked; the premise
+Cauchy's to KS 0.002). Uniqueness over all densities is classical: the doubling squares the Cayley variable w = (1 + is)/(1 − is), so an invariant law's moments satisfy m_n = m_{2n} and all vanish (Chin, Jung and Markowsky 2019, Lemma 6; Umeno 1998); CBU run 2 checked the identity exactly and the moments' fall at the predicted rates (2^(−2j) for Bayes–Laplace and the posit, 2^(−j/2) for Jeffreys), its quadrature cross-checks short of their tolerance on two of five laws (KC2A, killed); the premise
 stays one, its map tangent addition's algebra, π at the total. A reproduction (Boole 1857, Letac; the doubling's ln 2,
 CHS), §13.3. [exact, data, simulation]
 
@@ -2710,7 +2710,7 @@ substitution and the quadrature theory are classical. Kind N. [exact]
 
 *A read's capacity, in bits* (BIT, `plans/bit-plan.md`, `runs/bit/`; R1644). A read of capacity K leaves a write recorded in 1 to log₂ K bits; K slots of equal heat carry log₂ K by their equality to one another, so the count needs no total, where an entropy of a normalized density needs the total declared. On §9's two data sets (LIGO |L/H|, KiDS |e₂/e₁|) the Cauchy's slots, tan(jπ/2K), fixed from K alone, came within 3·10⁻⁵ and 2.6·10⁻⁴ bits of log₂ K for K = 2 to 64; the chord's slots, j/(K − j), rational with no root and no π, cost a bounded 0.03 bits (exact limit 0.0310378, met within 0.001); slots doubling in slope lost 2.80 bits at K = 64. For K a power of two the Cauchy's edges lay from the corner by half-angle steps, one square root each and no transcendental call, within 12 ulps of tan(jπ/2K); the predicted 10⁻¹²-bit match of counts was killed on KiDS by 553 slopes exactly 1, where the π-free corner is exactly 1.0 and the edge built from π one ulp low. A reproduction (equiprobable slots carry the most bits: the quantile quantizer); kind N, what each needs. [data]
 
-*A read's slots, bit by bit* (CBU, `plans/cbu-plan.md`, `runs/cbu/`; R1646). The doubling at the corner reads K = 2ᵐ slots in m rational steps, so BIT's count needs neither edges nor roots; on the same data every index off the corner's ties matched the arctangent's, and the ties are a convention. The weight's premise, restated as a smooth rational one-bit cycle with the exchange, picks C(0, 1) in the Cauchy family; that is a premise renamed, not removed. What the DHV's route pays here is an arctangent and π a slope; what the read pays is depth, about 38 bits in a float over 10⁵ samples.
+*A read's slots, bit by bit* (CBU, `plans/cbu-plan.md`, `runs/cbu/`; R1646). The doubling at the corner reads K = 2ᵐ slots in m rational steps, so BIT's count needs neither edges nor roots; on the same data every index off the corner's ties matched the arctangent's, and with the tie named (run 2) every index, count and deficit matched BIT exactly. The weight's premise, restated as a smooth rational one-bit cycle with the exchange, picks C(0, 1) in the Cauchy family; that is a premise renamed, not removed. What the DHV's route pays here is an arctangent and π a slope; what the read pays is depth, 38 to 40 bits in a float over 10⁵ samples. Uniqueness of the doubling's law is classical (Chin, Jung and Markowsky 2019); the posit's Pareto, seen in passing, is Bayes–Laplace carried by the corner's Möbius map (s + 1)/(1 − s), matched at six points.
 
 *A scale held one bit a cycle* (BTL, `plans/btl-plan.md`, `runs/btl/`; R1644, R1645). The cycle closed into a loop: a read of K = 2, its write one step of the pivot, its state a counter. On the same two data sets, with the scale injected across ten decades, it held the scale to the log-domain filter's error at equal response (1.013 and 0.993 of it), with no float read and no transcendental call; the turn's own score, held rational, was 0.909 and 0.901 of the filter, its π²/8 (√8/π in RMS). The tie is the turn's weight: under it the median and the mean of ln s have the same efficiency, 8/π². Kind N for the steady error, what each needs: one bit and a counter against a float and a logarithm. After a jump the DHV's filter is the faster route, reading the error's size (as fast at one decade, nearly four times at ten); the 1-bit loop's slew is linear in decades. The plan's claim that the 1-bit loop wins small jumps was killed (KBT). With K slots a cycle (BTL run 2, every prediction held) the score table reaches the rational score's error at K = 16 and the log table cuts the ten-decade recovery to 259 cycles, still twice the filter's: K buys efficiency or slew, and no finite read without memory in its write matched the filter after a jump. With a gear of a few bits in the write (BTL run 3, KB3 not killed) one bit a cycle held the filter's steady error and crossed ten decades in 29 cycles against its 142, overshooting more: memory in the write buys the slew. Given the same gear (BTL run 4, KB4 killed by one cell), the filter settled faster still and overshot a fifth to a tenth as far, and K = 64 and 128 bought little slew: memory in the write buys slew on either route. Matched in both (BTL run 5), a gear and 128 Cauchy slots recovered at the geared filter's pace with no transcendental call a cycle, the overshoot equal on LIGO and unresolved on KiDS: the filter's lead was its read's capacity. A reproduction of known estimators. [data]
 
@@ -3110,6 +3110,9 @@ it is `papers/physics.md`.
 
 *A framework for robust lossy compression of heavy-tailed sources* (2024). arXiv:2411.08549.
 
+Aaronson, J. (1978). Ergodic theory for inner functions of the upper half plane. *Annales de l'Institut Henri Poincaré B*
+14(3), 233–253.
+
 Abbott, R. et al. (LIGO, Virgo and KAGRA Collaborations) (2023). Open data from the third observing run of LIGO, Virgo,
 KAGRA and GEO. *Astrophysical Journal Supplement Series* 267, 29.
 
@@ -3194,6 +3197,8 @@ Review* 4, 345–376.
 
 Bullock, J. M., Mallada González, L., Tamme, R., Götzenberger, L., White, S. M., Pärtel, M. and Hooftman, D. A. P.
 (2017). A synthesis of empirical plant dispersal kernels. *Journal of Ecology* 105(1), 6–19.
+
+Chin, W., Jung, P. and Markowsky, G. (2019). A note on invariance of the Cauchy and related distributions. arXiv:1908.04006.
 
 CMS Collaboration (2015). Pseudorapidity distribution of charged hadrons in proton–proton collisions at √s = 13 TeV.
 *Physics Letters B* 751, 143–163. HEPData ins1384119.
@@ -3325,6 +3330,10 @@ Jeffreys, H. (1946). An invariant form for the prior probability in estimation p
 Kolafa, J. and Rottner, M. (2006). Simulation-based equation of state of the hard disk fluid and prediction of higher-order virial coefficients. *Molecular Physics* (doi:10.1080/00268970600967963).
 
 Kawahara, R. and Nakanishi, H. (2004). Effects of velocity correlation on early stage of free cooling process of inelastic hard sphere system. *Journal of the Physical Society of Japan* 73, 68.
+
+Letac, G. (1977). Which functions preserve Cauchy laws? *Proceedings of the American Mathematical Society* 67(2), 277–286.
+
+Lindstrom, P. (2019). Universal coding of the reals using bisection. *CoNGA '19*, ACM, DOI 10.1145/3316279.3316286.
 
 Nakanishi, H. (2003). Velocity distribution of inelastic granular gas in homogeneous cooling state. *Physical Review E* 67, 010301(R).
 
@@ -3538,6 +3547,8 @@ Touboul, P. et al. (MICROSCOPE Collaboration) (2022). MICROSCOPE mission: final 
 Tully, R. B. et al. (2023). Cosmicflows-4. *Astrophysical Journal* 944, 94.
 
 Turyshev, S. G. and Toth, V. T. (2010). The puzzle of the flyby anomaly. *Space Science Reviews* 148, 169–174.
+
+Umeno, K. (1998). Exactly solvable chaos and addition theorems of elliptic functions. arXiv:chao-dyn/9704007, v3.
 
 Varićak, V. (1910). Anwendung der Lobatschefskijschen Geometrie in der Relativtheorie. *Physikalische Zeitschrift* 11, 93–96.
 
