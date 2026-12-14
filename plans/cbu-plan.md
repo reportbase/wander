@@ -237,4 +237,47 @@ C6 shows what a sequential read costs: depth capped by precision, at ln 2 a bit.
 
 ## Runs
 
-(none yet)
+### Run 1 (14 December 2026; Tom: "run cbu"; `python3 runs/cbu/cbu.py`, output `runs/cbu/run1.txt`): KCA and KCB not killed; KCC killed by C5's deficit clause on KiDS, through the 553 exact ties at s = 1 alone; C4's k = 2 against k = 5 and C6's last clause killed
+
+- **Part A (KCA not killed).** C1: the odd degree-2 maps with poles at ±1 are ks/(1 − s²), with zeros at ±1 (s − 1/s)/k,
+  symbolically. C2(a): by RootSum, exact, L_{T_k} fixes C(0, γ) only at γ = √(k − 1) and L_{B_k} only at 1/√(k − 1),
+  for k = 3/2, 2, 5/2, 5, γ left free; T_k(i√(k − 1)) = i√(k − 1). C2(b): s ↦ 1/s keeps C(0, γ) only at γ = 1. C2(c):
+  −1/T_1(−1/u) = u − 1/u; Boole keeps du, T_1 keeps ds/s², exactly. C2(d): at k = 4/5, T′(0) = 4/5, T′ = 3/2 at ±1/√5.
+  C3: each rival keeps A2; the cusp, the piecewise doubling, the infinities, the odd failure and the kink as predicted;
+  |L_{T_2} f − f| at y = 1/3 and 3 is 0.061 (Bayes–Laplace), 0.107 (Jeffreys), 0.019 (Pareto), the Cauchy's 3·10⁻⁵².
+  The chord's bisection is the midpoint in h and reciprocally closed, symbolically and at 50 rational pairs exactly; the
+  Cauchy's to 9·10⁻⁵¹. What was checked is the Cauchy family and the rivals; uniqueness among all densities stays the
+  cited proof (exactness), not a check.
+- **Part B (KCB not killed).**
+  - k = 0.8: median |s₅₀| 5.6·10⁻⁶, 4.2·10⁻⁶, 5.6·10⁻⁶ (Uniform, Bayes–Laplace, Pareto). Held.
+  - k = 1: γ̂ at n = 10, 20, 50 about 0.21, 0.15, 0.098; γ̂₅₀/γ̂₁₀ = 0.463, 0.500, 0.467 (band 0.3–0.75, √(1/5) = 0.447).
+    Held. KS against C(0, γ̂₅₀) was 0.0016 to 0.0024: a Cauchy of falling scale fits the shape, so the specification's
+    "KS stays above 0.05" would have been killed. The change made before the run was the right one.
+  - k = 2: KS against C(0, 1) at n = 20 0.0044, 0.0055, 0.0015; γ̂₅₀ 1.01, 1.01, 0.996. Held. k = 5: KS against C(0, 2)
+    at n = 20 0.0025, 0.0024, 0.0029; γ̂₅₀ 2.00, 2.02, 2.00. Held.
+  - k = 2 no slower than k = 5: killed. First n with KS < 0.01: 3, 3, 3 at k = 2; 6, 2, 5 at k = 5. From the
+    Bayes–Laplace start k = 5 got there first: one step of T_5 carries that start near C(0, 2) already. The
+    superattracting fixed point does not order a threshold this coarse, start by start.
+- **Part C, C5 (KCC killed).**
+  - Every index equals the 50-digit reference outside the 10⁻¹² band: 0 of 2,080,768 (LIGO) and 0 of 597,661 (KiDS)
+    at each K = 2 to 64. The reader counted 0 transcendental calls and 0 square roots, no table; vectorized equals scalar.
+  - LIGO: no sample in the band; counts equal B5's at every K, deficits equal to the printed digit (off 0). Held.
+  - KiDS: the band holds exactly the 553 ties at s = 1. The reader sends them to the upper slot. BIT's
+    `counts_entropy` (edges searched into the samples, side "right") counts a sample equal to B5's laid edge 1 in the
+    lower slot, and the 50-digit reference's ⌊K·(2/π)·arctan 1⌋ rounded low as well. The plan's "as numpy's
+    searchsorted(side='right') put BIT's ties" had the convention backwards. Counts differ by the 553 moved (1106 in
+    the sum), as allowed, but the deficits differ by 8·10⁻⁸ to 2.8·10⁻⁵ bits against the 10⁻¹² predicted. Killed in its
+    letter, by the ties alone. A tie at the corner is a convention, which no reader resolves (R1644).
+- **C6: killed in its last clause.** No wrong index through m = 38; the first at m = 39 (band 31–41). Held. The share
+  wrong grew 1.89 to 2.04 a bit, geometric mean 1.97. Held: ln 2 a bit. At m = 55 only 24.7% wrong, against at least 90%
+  predicted. The share runs about 2^(m − 57), not c·2^(m − 53) with c of order one: a bit goes wrong when the orbit's
+  error crosses the corner, a smaller chance than CHS C6′'s "apart". Saturation lies near m = 57.
+- **Reading.**
+  - Under A1–A3 + A4c the Cauchy family's one A2-symmetric member is C(0, 1) at k = 2.
+  - Boole's k = 1 keeps a Cauchy's shape while its scale falls as n^(−1/2).
+  - The iterative reader reproduces every one of BIT run 1's slot assignments on LIGO and KiDS off the corner's ties,
+    with no root, no call and no table, where B5's laid edges paid a square root at each half-angle step.
+
+  The kill stands as recorded. A fix (the tie convention named, or the deficit compared off the band) is a new run with
+  its own prediction. A reproduction under R1598: Boole, Letac, the doubling's ln 2. Part D's prior art is not yet
+  opened.

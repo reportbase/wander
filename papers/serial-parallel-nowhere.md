@@ -7989,6 +7989,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   since a small Cauchy has the infinite measure's shape; C6's first disagreement moved to m = 31–41 (none through 30)
   from CHS C6′'s 52–59 for one orbit, less log₂ 10⁵. Kills KCA, KCB, KCC. A reproduction under R1598, the assembly only.
   Nothing run.
+- **CBU run 1** (14 Dec 2026; Tom: "run cbu"; no new ruling): `runs/cbu/cbu.py`, `runs/cbu/run1.txt`, recorded under the
+  plan. KCA and KCB not killed; KCC killed by C5's deficit clause on KiDS, by the 553 exact ties at s = 1 alone: the
+  reader sends a tie up, BIT's `counts_entropy` (side "right" on the edges) and the 50-digit reference down, the plan
+  having the convention backwards; every other index of 2,680,429 slopes at K = 2 to 64 equals the reference, with 0
+  calls, 0 roots, no table. Part A exact by RootSum: L_{T_k} fixes C(0, γ) only at γ² = k − 1; A2 leaves γ = 1, k = 2;
+  Boole at k = 1; rivals and closure as predicted. Part B: k = 1's scale ratio 0.46–0.50, its shape Cauchy to KS 0.002
+  (the specification's KS > 0.05 kill would have died); k = 2 against k = 5 killed from the Bayes–Laplace start (n = 3
+  against 2). C6: first wrong index at m = 39 (held), 1.97 a bit (held), 25% wrong at m = 55 against ≥ 90% (killed): the
+  share runs about 2^(m − 57). Papers not yet touched; Part D unopened.
 
 - **HAF** (11 Dec 2026; Tom: "yes, do the Haff run", after "the pool engine does seem general purpose"; no new rule): Haff's law on the pool engine's own tick, 443 smooth discs on a pocketless square table, cloth and grip 0, walls met square and elastic, all in a copy of the engine. Run 1: elastic, nothing lost over 18,000 contacts (3.6e−15, H1); Enskog's contact rate −2.5% (H2); by the clock √(T₀/T) at τ, 2τ, 4τ within 5% and the exponent −1.94, −1.95 (H4, H5); per contact killed (H3: −1.65%, −1.30% against (1 − e²)/2 within 1%, the plan having left out a₂ and the noise). Run 2, sixteen new seeds, a₂ included: −0.73% at e = 0.95 holds, −1.09% at e = 0.9 killed (standard errors 0.3%); a₂ reproduced (H7); no contact carried over a tick. Reproduces Haff 1983 in 2D on the fixed tick every table game uses; a shortfall per contact of 0.7–1.1% beyond molecular chaos with a₂ is left, cause not found (correlations the candidate). Physics §10, "Cooling counted in contacts". Runs 3–4 (Tom: "proceed"): the box at 60, 120, 240 R (H8 holds barely, 0.65 points; H9 killed, the flow ratio 1.33 under 1.5) and the tick halved (H10 holds, 0.32 points): the shortfall, 1.0–1.7% at e = 0.9, is neither the tick's nor the box's long flows; the gas's own, its contacts closing more gently (⟨g_n²⟩/4T matching the slope to 0.1%). Searched (Tom: "yes, do the search then the equation of state"): Nakanishi 2003 (2D, φ 0.196, e = 0.9: per collision 0.093 against 0.095) and Kawahara and Nakanishi 2004 (3D, a₂ included: "slightly but distinctively smaller"), both put to velocity correlations; the engine's 2.0–2.4% from the plain law agrees in sign, size and cause, a reproduction of the known failure of molecular chaos in the homogeneous cooling state, its density dependence not checked.
 
