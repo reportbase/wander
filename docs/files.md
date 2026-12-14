@@ -1147,3 +1147,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `plans/cbu6-plan.md` (14 Dec 2026, Tom: "plan cbu6"): CBU run 6's plan, before any script: S the number system's
   structure (KC6S), Q what needs a root (KC6Q), I′ the invariance again with KC5I's fix (KC6I), F a float chain's
   depth. SPN "The CBU run 6 plan".
+  `runs/cbu6/` (14 Dec 2026, Tom: "run cbu6"): `cbu6.py` (Parts S, Q, I′, F; Part F needs python-flint, the share at
+  170 bits in arb, about 8 minutes) and `run1.txt`. KC6S, KC6Q, KC6I not killed; F3 killed (the plan's Runs). Runs
+  §22, SPN "CBU run 6".
