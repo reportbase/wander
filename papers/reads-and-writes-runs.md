@@ -898,7 +898,9 @@ check); SPN "PSL run 1". Predictions first.
     function: near plus far is PRH's 4πM²/(RD) − 2πM²/D² to 10⁻³⁰ at D/R = 2, 3, 10, and with the pivot tilted.
   - β = 1, g_00 free of π (the azimuth's 2π and the source's 8π meet only as their ratio); the advance 3M/p of a turn,
     Mercury's 42.980577″ a century with no π in the arithmetic.
-  - The costs: each ray's read at second order needs one arctangent (first order's bend was algebraic), and the far
-    pivot reads (π/4 − 1/2)M²/D², so both pivots are needed where at first order one held the pull. Not predicted:
-    each pivot's share, totalled over its polar slopes, is a completion naming π/4, cancelling in the sum.
+  - The stage is the same as at first order; the ball brings its own geometry (R1651): each ray's read meets the angle
+    it subtends at the ball's centre (one arctangent; first order's bend was algebraic), and the ball's paint
+    surrounds the reader, so the far pivot reads (π/4 − 1/2)M²/D² and both pivots are needed where at first order one
+    held the pull. Not predicted: each pivot's share, totalled over its polar slopes, is a completion naming π/4,
+    cancelling in the sum. Two routes, one answer: that agreement is the result.
   - The source, −7/(8π)|∇U|², stays general relativity's, put in.

@@ -1222,3 +1222,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   killed: two pivots' reads in slopes give PRH's operator to 10⁻³⁰, β = 1 with g_00 free of π, Mercury's 42.98″ a
   century as 3M/p of a turn; each ray's read needs an arctangent, the far pivot reads (π/4 − 1/2)M²/D², each share
   naming π/4 and cancelling. Runs §28, SPN "PSL run 1".
+  14 Dec 2026, R1651 (Tom: "showing that read and write geometry can generate the same results is the result."): PSL's
+  account reworded in the physics paper, runs §28 and CLAUDE.md: the angle a ray and both pivots are the ball's write
+  geometry met on the one stage, not costs of the read; two routes, one answer.
