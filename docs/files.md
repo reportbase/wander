@@ -1087,3 +1087,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   slots without a table", essay 41 the chord and the Thales arc. SPN "CBU run 1, applied to the essays".
   The essays' README and CBU (14 Dec 2026, Tom: "update the essays readme"): the rows of essays 1, 16 and 41 name
   their CBU passages.
+  The CBU run 2 plan (14 Dec 2026, Tom: "plan cbu 2"): `plans/cbu2-plan.md`: uniqueness checked through the Cayley
+  variable (the doubling squares it; moments m_n = m_{2n}; Riemann–Lebesgue), the corner's tie named (half-open
+  slots), the ceiling read to m = 62, the prior art opened. Kills KC2A, KC2C. SPN "The CBU run 2 plan".
