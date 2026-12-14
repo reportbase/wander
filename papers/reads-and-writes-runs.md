@@ -645,3 +645,23 @@ BIT's LIGO and KiDS slopes; and run 1's two fixes.
     reader slower than the log filter's 127 (KiDS 151).
   - M6, the counts: no transcendental call and no square root a cycle; the lays 6 square roots in all.
 
+## 14. From the central hypothesis: one bit a cycle with a gear in the write (BTL run 3)
+
+`plans/btl3-plan.md`, `runs/btl3/btl3.py`, `runs/btl3/run1.txt`, `runs/btl3/predict.py`; SPN "BTL run 3". Predictions
+first, calibrated on synthetic draws of the turn's weight. The 1-bit loop given a gear in its write: up one after m like
+bits counted without overlap, down one on a flip, steps α₀^(±2^g) on run 1's lattice (P = 2, m = 3 and 4, cap 8), matched
+to the constant-gain log filter's steady RMS 0.200; on BIT's LIGO and KiDS slopes, run 1's schedule.
+
+- Run 1 (14 Dec 2026, Tom: "rum btl3"): kill KB3 not killed; N1–N4 and N6 hold, N5 killed on KiDS, N7 killed by the
+  script's check.
+  - N1, rest: 0.980 to 0.998 of 0.200.
+  - N2, tails: the 99th percentile within 3.1% of the filter's.
+  - N3, the jump: at five and ten decades the first hit 0.20 to 0.26 of the filter's, the settle 0.27 to 0.37 (LIGO ten
+    decades 29 cycles against 142).
+  - N4, scaling: ten over five decades 1.04 to 1.21 (one bit 1.78 to 1.95).
+  - N5, one decade: LIGO 0.79 and 0.97 of the filter's; KiDS 0.38 and 0.62, faster than the band. Killed on KiDS.
+  - N6, the price: overshoot at ten decades 6.1 to 6.2 in ln (m = 3) and 1.3 to 2.2 (m = 4), the filter's 0.5; gear 0 at
+    rest within 0.004 of prediction.
+  - N7, the counts: one exp in each counted run, the table's α₀ laid inside the run, the same at every length; none a
+    cycle, no square root. Killed by the check as written.
+
