@@ -1071,3 +1071,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   run 1's LIGO and KiDS slots read bit by bit with no table, root or call, and the precision ceiling (seed 20261220).
   Two predictions changed from the specification before the run (k = 1 by the falling scale; C6's band from CHS C6′).
   Kills KCA, KCB, KCC. SPN "The CBU plan". Nothing run.
+  CBU run 1 (14 Dec 2026, Tom: "run cbu"): `runs/cbu/cbu.py` (Part A SymPy and mpmath, Part B numpy, Part C BIT's
+  loaders, `lay`, `counts_entropy` and `instrument` taken by ast; the 50-digit reference takes a few minutes), output
+  `runs/cbu/run1.txt`, recorded under the plan and in the runs file §17. KCA, KCB not killed; KCC killed by the KiDS
+  ties at s = 1 alone (the reader sends a tie up, BIT's count down); C4's k = 2 against k = 5 and C6's saturation
+  clause killed. SPN "CBU run 1".

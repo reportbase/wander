@@ -701,3 +701,25 @@ schedule.
   - Q3, the cap: one bit with a capped gear overshot 1.29 and 0.88, the gearshift 1.21 and 2.97.
   - Q4, what K buys: the settle at ten decades 0.56 and 0.61 of K = 2's; the overshoot lower on LIGO, higher on KiDS.
   - Q6: no call and no root a cycle.
+
+## 17. From the central hypothesis: the Cauchy as the bit's own cycle (CBU run 1)
+
+`plans/cbu-plan.md`, `runs/cbu/cbu.py`, `runs/cbu/run1.txt`; SPN "CBU run 1". Predictions first, from Tom's
+specification, two changed before the run. Axioms for a one-bit interface on ℝP¹ (a declared total; s ↦ −s and 1/s;
+smooth and positive; one odd degree-2 rational map carrying each side of the corner onto the whole). Then BIT run 1's
+slots read bit by bit by the doubling, s ↦ 2s/(1 − s²) below the corner and ½(s − 1/s) above it.
+
+- Run 1 (14 Dec 2026, Tom: "run cbu"): KCA and KCB not killed. KCC killed by C5's deficit clause on KiDS, through the
+  553 exact ties at s = 1 alone. C4's ordering of k = 2 against k = 5 and C6's last clause killed.
+  - Exact: the maps are T_k = ks/(1 − s²), each keeping C(0, √(k − 1)) and no other Cauchy; s ↦ 1/s leaves k = 2 and
+    C(0, 1). k = 1 is Boole's map, keeping ds/s² (infinite), and k = 4/5 collapses to home. The rivals keep the symmetry
+    but fail smoothness or the single rational map. Both bisections are reciprocally closed on every interval.
+  - Synthetic: k = 1's scale fell 0.46 to 0.50 from n = 10 to 50 (√(1/5) = 0.45), its shape a Cauchy's to KS 0.002.
+    k = 2 and 5 within KS 0.006 of C(0, 1) and C(0, 2) by n = 20.
+  - Data: every index off the corner's ties equals the 50-digit arctan reference: 0 of 2,080,768 LIGO and 597,661
+    KiDS slopes, K = 2 to 64. No transcendental call, no square root, no table, where BIT's laid edges paid a root a
+    half-angle step. The ties go up in the reader and down in BIT's count, so KiDS's deficits differ by up to
+    2.8·10⁻⁵ bits.
+  - Depth: the first wrong index among 10⁵ at m = 39, the share doubling a bit (1.97), 25% wrong at m = 55, about
+    2^(m − 57).
+

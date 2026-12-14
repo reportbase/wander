@@ -1,0 +1,72 @@
+CBU run 1
+
+Part A: exact
+C1: odd, poles at +-1 -> numerator a1*s (T_k = ks/(1 - s^2)): True; odd, zeros at +-1 -> denominator b1*s (B_k): True; T_k' = k*(s**2 + 1)/((s - 1)**2*(s + 1)**2), B_k' = (s**2 + 1)/(k*s**2), positive for k > 0 (each branch monotone onto R): True
+C2(a): T_3/2: fixed C(0, gamma) only at gamma = [sqrt(2)/2] (want sqrt(2)/2) True; B_3/2: fixed C(0, gamma) only at gamma = [sqrt(2)] (want sqrt(2)) True; T_2: fixed C(0, gamma) only at gamma = [1] (want 1) True; B_2: fixed C(0, gamma) only at gamma = [1] (want 1) True; T_5/2: fixed C(0, gamma) only at gamma = [sqrt(6)/2] (want sqrt(6)/2) True; B_5/2: fixed C(0, gamma) only at gamma = [sqrt(6)/3] (want sqrt(6)/3) True; T_5: fixed C(0, gamma) only at gamma = [2] (want 2) True; B_5: fixed C(0, gamma) only at gamma = [1/2] (want 1/2) True
+C2(a): T_k(i sqrt(k - 1)) = i sqrt(k - 1): True
+C2(b): C(0, gamma) kept by s -> 1/s only at gamma = [1]; with C2(a) k = 2: True
+C2(c): -1/T_1(-1/u) = u - 1/u: True; Boole keeps du: 1; T_1 keeps ds/s^2: y**(-2) (infinite total; gamma^2 = k - 1 = 0: no normalizable Cauchy): True
+C2(d): k = 4/5: fixed points [0, -sqrt(5)/5, sqrt(5)/5]; T' at 0 = 4/5; at +-sqrt(1 - k) = [3/2, 3/2] (= (2 - k)/k = 3/2): True
+C3: A2 kept: BL, Jeffreys, Pareto: True; BL cusp f'(0+) = -1 = -f'(0-): True; BL doubling 2s/(1 - s), (s - 1)/2: True; Jeffreys infinite at 0 and inf (1/s chart): True; Jeffreys doubling not odd; s < 0 into [-1, 0): True; Pareto continuous at 1, f' 0 -> -1/2: True; no rival fixed by L_T2: True
+C3: |L_T2 f - f| for the rivals Bayes-Laplace 0.0606, Jeffreys 0.107, Pareto 0.0191; the Cauchy 3.34e-52
+C3: chord bisection is the midpoint in h: True; reciprocally closed, symbolic True, 50 rational pairs exactly True; the Cauchy's bisection, worst |m(1/b,1/a) m(a,b) - 1| over 50 pairs 9.35e-51
+
+Part B: collapse and mixing, N = 1e5 a start, 50 steps (seed 20261219)
+  k = 0.8, Uniform: median|s| at 10, 20, 50: 0.0424, 0.00453, 5.6e-06; dropped 0
+  k = 0.8, Bayes-Laplace: median|s| at 10, 20, 50: 0.0319, 0.00341, 4.22e-06; dropped 0
+  k = 0.8, Pareto: median|s| at 10, 20, 50: 0.0423, 0.00452, 5.6e-06; dropped 0
+  k = 1, Uniform: median|s| at 10, 20, 50: 0.212, 0.152, 0.0984; dropped 0; gamma50/gamma10 = 0.463; KS vs C(0, gamma50) at 50: 0.0024
+  k = 1, Bayes-Laplace: median|s| at 10, 20, 50: 0.19, 0.144, 0.0952; dropped 0; gamma50/gamma10 = 0.500; KS vs C(0, gamma50) at 50: 0.0016
+  k = 1, Pareto: median|s| at 10, 20, 50: 0.211, 0.152, 0.0987; dropped 0; gamma50/gamma10 = 0.467; KS vs C(0, gamma50) at 50: 0.0016
+  k = 2, Uniform: median|s| at 10, 20, 50: 0.994, 0.998, 1.01; dropped 0; KS vs C(0, 1) at 20: 0.0044, at 50: 0.0026; first n with KS < 0.01: 3
+  k = 2, Bayes-Laplace: median|s| at 10, 20, 50: 1.01, 0.995, 1.01; dropped 0; KS vs C(0, 1) at 20: 0.0055, at 50: 0.0029; first n with KS < 0.01: 3
+  k = 2, Pareto: median|s| at 10, 20, 50: 1, 0.997, 0.996; dropped 0; KS vs C(0, 1) at 20: 0.0015, at 50: 0.0021; first n with KS < 0.01: 3
+  k = 5, Uniform: median|s| at 10, 20, 50: 2, 2, 2; dropped 0; KS vs C(0, 2) at 20: 0.0025, at 50: 0.0036; first n with KS < 0.01: 6
+  k = 5, Bayes-Laplace: median|s| at 10, 20, 50: 1.99, 2.01, 2.02; dropped 0; KS vs C(0, 2) at 20: 0.0024, at 50: 0.0030; first n with KS < 0.01: 2
+  k = 5, Pareto: median|s| at 10, 20, 50: 1.98, 1.98, 2; dropped 0; KS vs C(0, 2) at 20: 0.0029, at 50: 0.0026; first n with KS < 0.01: 5
+C4: k = 0.8 collapse True; k = 1 scale falls in band True; k = 2 True; k = 5 True; k = 2 no slower than k = 5 False
+
+Part C: the iterative reader on BIT run 1's data
+LIGO 1258000000: H1 sha256 1de4aa92ace306652da8c9d2143f37fd0a8142df9a37e5722705858b09ebbe45
+LIGO 1258000000: L1 sha256 80c78cc647010480fea23b078f68b8b9cad945f477f783dfa481200c6fe435dc
+LIGO: 2080768 slopes |L/H| (whitened as FWD, IQR-scaled)
+LIGO: N = 2080768; in the 1e-12 band 0 (exact ties at s = 1: 0); reference at 50 digits ...
+  K =  2: off the reference outside the band 0, inside 0; counts vs B5's laid edges differ by 0; deficit 0.000001 (B5 0.000001, off 0.0e+00) True
+  K =  4: off the reference outside the band 0, inside 0; counts vs B5's laid edges differ by 0; deficit 0.000009 (B5 0.000009, off 0.0e+00) True
+  K =  8: off the reference outside the band 0, inside 0; counts vs B5's laid edges differ by 0; deficit 0.000011 (B5 0.000011, off 0.0e+00) True
+  K = 16: off the reference outside the band 0, inside 0; counts vs B5's laid edges differ by 0; deficit 0.000014 (B5 0.000014, off 0.0e+00) True
+  K = 32: off the reference outside the band 0, inside 0; counts vs B5's laid edges differ by 0; deficit 0.000017 (B5 0.000017, off 0.0e+00) True
+  K = 64: off the reference outside the band 0, inside 0; counts vs B5's laid edges differ by 0; deficit 0.000031 (B5 0.000031, off 0.0e+00) True
+  reader under instrument: 0 transcendental calls, 0 square roots, no table; vectorized = scalar on 2000 samples: True
+KiDS G9: rows 0-599999 sha256 91d89ea8ed066e7e82c436ce087f96c3369adda29ede7aa97226111687290020
+KiDS: kept 598791 (weight > 0, fitclass = 0), 1130 dropped for an exact 0; 597661 slopes |e2/e1|
+KiDS: N = 597661; in the 1e-12 band 553 (exact ties at s = 1: 553); reference at 50 digits ...
+  K =  2: off the reference outside the band 0, inside 553; counts vs B5's laid edges differ by 1106; deficit 0.000006 (B5 0.000001, off 5.2e-06) False
+  K =  4: off the reference outside the band 0, inside 553; counts vs B5's laid edges differ by 1106; deficit 0.000007 (B5 0.000007, off 8.0e-08) False
+  K =  8: off the reference outside the band 0, inside 553; counts vs B5's laid edges differ by 1106; deficit 0.000019 (B5 0.000024, off 5.0e-06) False
+  K = 16: off the reference outside the band 0, inside 553; counts vs B5's laid edges differ by 1106; deficit 0.000057 (B5 0.000059, off 2.4e-06) False
+  K = 32: off the reference outside the band 0, inside 553; counts vs B5's laid edges differ by 1106; deficit 0.000111 (B5 0.000112, off 1.9e-06) False
+  K = 64: off the reference outside the band 0, inside 553; counts vs B5's laid edges differ by 1106; deficit 0.000258 (B5 0.000231, off 2.8e-05) False
+  reader under instrument: 0 transcendental calls, 0 square roots, no table; vectorized = scalar on 2000 samples: True
+
+C6: the precision ceiling, 1e5 C(0, 1) draws on s > 0, read to m = 55 (seed 20261220)
+  wrong indices by depth: m=28: 0, m=29: 0, m=30: 0, m=31: 0, m=32: 0, m=33: 0, m=34: 0, m=35: 0, m=36: 0, m=37: 0, m=38: 0, m=39: 1, m=40: 2, m=41: 4, m=42: 6, m=43: 11, m=44: 15, m=45: 31, m=46: 57, m=47: 109, m=48: 206, m=49: 399, m=50: 793, m=51: 1620, m=52: 3216, m=53: 6380, m=54: 12519, m=55: 24663
+  first wrong at m = 39; growth a bit (share 1e-3 to 0.3): ['1.89', '1.94', '1.99', '2.04', '1.99', '1.98', '1.96', '1.97'], geometric mean 1.97; share wrong at m = 55: 0.247
+
+C1: held
+C2a: held
+C2b: held
+C2c: held
+C2d: held
+C3 rivals: held
+C3 closure: held
+C4 k=0.8: held
+C4 k=1: held
+C4 k=2: held
+C4 k=5: held
+C4 k2<=k5: KILLED
+C5: KILLED
+C6: KILLED
+KCA: not killed
+KCB: not killed
+KCC: KILLED
