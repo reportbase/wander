@@ -1,0 +1,14 @@
+HPX run 1
+healpy 1.20.1, numpy 2.5.3
+
+Data
+  4441 bursts to GRB261213999; sha256 e1212f14640e2724a0267637ca426fd91d0c2cb4ebc6d136a93827a4d93e7546 (the same as CBU run 7)
+
+Part H: the referees and the code
+  H1 48 cells, sim: vec2pix off healpy 0, ang2pix off healpy 0
+  H1 48 cells, bursts: vec2pix off healpy 0, ang2pix off healpy 0
+  H1 3072 cells, sim: vec2pix off healpy 0, ang2pix off healpy 0
+  H1 3072 cells, bursts: vec2pix off healpy 0, ang2pix off healpy 0
+H1: the counting reproduction of HEALPix agrees with healpy everywhere: True
+  H2 48 cells, 10^6 simulated: the word off its referee 937512 (+ 0 undecided), HEALPix off its referee 0 (+ 0 undecided)  [15 s]
+(stopped by hand here: H2 failed for the word, a fault in the script's bearing, so KHPH is killed and the later parts would test the faulty word)
