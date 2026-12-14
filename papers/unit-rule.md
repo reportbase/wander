@@ -318,7 +318,8 @@ anchored at the first look and the record still sums exactly. What it gives up i
 memory, so the hold depends on the path, and the overshoot is that memory showing.
 
 [§11] warns that the advantage halves each time the race is made fairer, and the 4–5× was not raced at a matched bill:
-the filter carried one value and no gear. Two fairer races are left open (§10, item 5).
+the filter carried one value and no gear. BTL run 4 ran the two fairer races (§10, item 5): the advantage shrank as [§11]
+says, to one cell and the gearshift's cost.
 
 ## 7. The corner as a landmark
 
@@ -546,6 +547,12 @@ To these, OFS's frame adds a fourth:
    instead" holds for the median and the worst look and fails for slew. A test would race the gear against the unit
    rule given the gear's bits as levels, and against the filter given a gear of its own, scoring overshoot and closure
    beside recovery, and across gaps as in [§14a], where a gear left high may carry as the trend rule did.
+   *Answered by BTL run 4 (14 December 2026, `plans/btl4-plan.md`; kill KB4 killed by one cell). Levels did not buy slew:
+   K = 128 crossed ten decades in 200.5 cycles on LIGO, the gear in 28, the filter in 139.5. The filter given the gear
+   settled faster than the gearshift in every case and overshot a fifth to a tenth as far; its first arrival at five
+   decades on LIGO was 1.8 times the gearshift's, the kill. As [§11] found, the advantage shrank when the race was made
+   fair: the gearshift keeps its cost, one bit and no transcendental call a look, against a float and a logarithm. Across
+   gaps the held gear carried nothing: the gearshift lost only the frames dropped.*
 
 What the paper is, in one sentence:
 
