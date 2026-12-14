@@ -1216,3 +1216,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   paint fills both hemispheres (one sufficed at first order), the sum reproduces PRH's operator and β = 1, π
   cancelling between the source's 1/(8π) and the azimuth's 2π, and the advance 3M/p of a turn with no π. Kill KPS. SPN
   "The PSL plan".
+  `runs/psl/` (14 Dec 2026, Tom: "yes"): `psl.py` (run 1; sympy and mpmath at 80 digits, about two minutes),
+  `run1.txt`; `run1_first.txt` and `run1_second.txt` are two faults in the check, kept (sympy's indefinite integral
+  with c symbolic drops the arctangent; the written-out read cancels on the pivot's own line past 80 digits). KPS not
+  killed: two pivots' reads in slopes give PRH's operator to 10⁻³⁰, β = 1 with g_00 free of π, Mercury's 42.98″ a
+  century as 3M/p of a turn; each ray's read needs an arctangent, the far pivot reads (π/4 − 1/2)M²/D², each share
+  naming π/4 and cancelling. Runs §28, SPN "PSL run 1".
