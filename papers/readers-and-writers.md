@@ -111,7 +111,7 @@ for and not found are marked (R1530).
 | The engines (pool, swarm, Boris step, Sedov–Taylor on a logarithmic scale) | Reproduction [simulation, data]; the Boris step as tangent addition Searched | physics §10 |
 | The read–write cycle is what happens in the world | Hypothesis; its handle the tick's bound, Checked (TCK: Mercury, the double pulsar) | "The central hypothesis" |
 | One cycle operationally: a read of capacity K leaves a write recorded in 1 to log₂ K bits; the Cauchy's slots use it all | Reading (R1644); the capacity Checked [data] (BIT run 1: LIGO, KiDS), a reproduction; the π-free lay of the slots killed in its letter (B5) | "One cycle, operationally"; runs §10 |
-| Where the SHV is preferred, at the size measured, and where the DHV is the route used | Checked [simulation, data], each at its size (R1627); elsewhere ties; the DHV the route used where a figure is held whole (nonlinear gravity, a share of a declared whole, a carried average, mass) | "Where the SHV is preferred", "Where the DHV is the route used" |
+| Where the SHV is preferred, at the size measured, and where the DHV is the route used | Checked [simulation, data], each at its size (R1627); elsewhere ties but for two numbers by the DHV's route (recovery after a jump, BTL; nodes for a smooth total in space, OCT); the DHV the route used where a figure is held whole (nonlinear gravity, a share of a declared whole, a carried average, mass) | "Where the SHV is preferred", "Where the DHV is the route used" |
 
 A passage written before this key that carries no tag is to be read by this table; where it seems to claim more than its row
 allows, the row stands.
@@ -1865,7 +1865,7 @@ computes (R1454).
 
 **Picking a point picks a sweep.** (R1590; Tom: "Should we call the trace the sweep. Seems like we are not so much
 picking a point as pickimg our sweep, centerrd at the selected point."; then "Yes. A sweep is a sweep of densities.
-Observation fills that sweep off densities with light, but it could anything as proved by the array examples.") What a read picks is not one point on a sweep but the sweep itself, the whole density map,
+Observation fills that sweep off densities with light, but it could anything as proved by the array examples.") What a pick gives is not one point on a sweep but the sweep itself, the whole density map,
 centred on the pick: the pick sets the Cauchy's centre and the thumb its width (m + iγ, "The standpoint and its closure", above). "Take any point; from it
 pick another" stands (R1156); what the pick gives is a sweep. The picked point is the sweep's centre, never itself
 called the sweep, since a read is never one point on its map (R1540). And a sweep is a sweep of densities, with
@@ -2522,11 +2522,11 @@ not counted.
 **Where the SHV is preferred** (R1627; Tom: "seems that the latest results already show that shv is preferred derivation path for some things,", then "Yes, record it"). Wherever
 directions are computed (SHX, SHS, PSV, VSK, the engines), estimated from data (SHS, PLX, FWD) or given their even
 weight (RCP), the SHV is the preferred path, and the clearer, naming what it assumes. Everywhere else checked it ties,
-but for one number, which favours the DHV: after a jump in scale the log-domain filter recovers faster than any finite
-read of the cycle checked (BTL, K = 2 to 16). It is not yet shown preferred in quantum mechanics or linear gravity, and its
-method has not been used in nonlinear gravity: PRH and TWB used the whole-sphere Green's function. No number differs.
+but for two numbers, which favour the DHV: after a jump in scale the log-domain filter recovers faster than any finite
+read of the cycle checked, 1.3 to 2 times as fast as the best of them at five and ten decades, alike at one (BTL, K = 2 to 16); and the octant's smooth total and payloads reach float64 in 7 nodes a dimension in spherical coordinates against 12 and 13 in the root-free charts, paying one to four transcendental calls a node for the fewer nodes (OCT). It is not yet shown preferred in quantum mechanics or linear gravity, and its
+method has not been used in nonlinear gravity: PRH and TWB used the whole-sphere Green's function. No physical number differs: the two that favour the DHV are costs, a recovery time and a count of nodes, not results.
 
-**Where the DHV is the route used.** One number checked came out better by its route, recovery after a jump in scale (BTL); otherwise none has, which does not mean the DHV is never the route taken. It is, wherever a figure must be held whole: nonlinear gravity (PRH and TWB worked with the whole-sphere Green's function, both hemispheres summed); a share of a declared whole (E/(2π), a fraction of π/2); a carried average (VSK's order parameter, a mean over thousands of steps); and mass, which needs both hemispheres and a scale (R1640, R1641); and after a jump in scale, where the filter reads the error unbounded and a read of K slots is capped by its outer step (BTL). Those are where a run can most usefully test the SHV against it, rather than where the two already tie.
+**Where the DHV is the route used.** Two numbers checked came out better by its route, recovery after a jump in scale (BTL) and the node count of a smooth integral in space (OCT); otherwise none has, which does not mean the DHV is never the route taken. It is, wherever a figure must be held whole: nonlinear gravity (PRH and TWB worked with the whole-sphere Green's function, both hemispheres summed); a share of a declared whole (E/(2π), a fraction of π/2); a carried average (VSK's order parameter, a mean over thousands of steps); and mass, which needs both hemispheres and a scale (R1640, R1641); and after a jump in scale, where the filter reads the error unbounded and a read of K slots is capped by its outer step (BTL). Those are where a run can most usefully test the SHV against it, rather than where the two already tie.
 
 ## Where the ideas come from
 

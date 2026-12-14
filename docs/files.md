@@ -1004,3 +1004,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   paragraphs, and Code and data. *Reads and Writes* takes it after BTL run 1's paragraph, and its R1627 paragraphs now
   name the one number favouring the DHV in place of "nothing checked favours the DHV"; CLAUDE.md's R1627 line the
   same. SPN "BTL run 2, applied".
+  R1627, two numbers (14 Dec 2026, Tom, on BTL run 2): *Reads and Writes* (R1627 paragraph, DHV-route paragraph, claim
+  table row), the physics paper (SHV-preferred paragraph, "Computing with directions", DHV-route paragraph) and
+  CLAUDE.md's R1627 line name two numbers favouring the DHV, BTL's recovery after a jump and OCT's node count; "No
+  number differs" now "no physical number differs"; "What a read picks" (against R1633) now "What a pick gives". SPN
+  "R1627, two numbers".
