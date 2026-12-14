@@ -1167,3 +1167,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   seems to be our framing."): the Cauchy's facts are classical and current, the Gaussian's counterpart; ours is the
   reading as part of the read–write cycle (the stage, K against N, the median the read's). A standing rule in
   CLAUDE.md's Wording. SPN R1650.
+  `plans/cns-plan.md` (14 Dec 2026, Tom: "do what you need to do to establish the cauchy as a number system that could
+  be used in the read-write cycle."): CNS's plan, before any script: S the type, R the cycle run backwards in
+  fractions, A the Cauchy as the read's sum's attractor against the Gaussian on GBM T90; the useful classical parts
+  tabled. SPN "The CNS plan".
