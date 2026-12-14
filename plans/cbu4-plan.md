@@ -134,3 +134,54 @@ It would not show:
 - anything about nature (TCK).
 
 ## Runs
+
+### Run 1 (14 December 2026; Tom: "run cbu4"; `python3 runs/cbu4/cbu4.py`, output `runs/cbu4/run1.txt`): KC4J, KC4R and KC4K not killed; J3 killed on one KiDS prefix by the corner's ties; R2 killed for Bayes–Laplace and Pareto, the lean halving a depth, not quartering
+
+- **J1: held.** At every m from 1 to 6, on both data sets, the deficit equals the unfairness plus the total correlation,
+  within 3·10⁻¹⁶.
+- **J2: held.** P(b₂ = 1 given b₁):
+  - LIGO: 0.49800 and 0.50115 (standard error 0.00049).
+  - KiDS: 0.50106 and 0.49992 (0.00092).
+
+  All within 0.003 of ½, against the rivals' leans of 0.086 and 0.228.
+- **KC4J: not killed.** On measured slopes the next read does not lean on the last write.
+- **J3: killed, on one KiDS prefix.**
+  - LIGO's worst of 62 prefixes: 0.0055, at 00000 (n = 65,341). Held.
+  - KiDS's worst: 0.0232, at 10000 (n = 19,480), against 0.01.
+  - A diagnostic after the verdict (`runs/cbu4/diag1.py`, changing nothing): all 553 of KiDS's slopes exactly 1.0 lie
+    in that prefix. The named tie sends them to b₁ = 1 and then every later bit 0. Without them, 0.0092 (n = 18,927,
+    standard error 0.0036).
+  - The kill is the corner's tie again: a property of KiDS's float32 values, not of the cycle.
+- **J4: held, and the split is scored.** At m = 6 most of each deficit is the bits leaning on each other, not unfair
+  bits:
+
+  | Data | Deficit | Unfairness | Total correlation |
+  | --- | --- | --- | --- |
+  | LIGO | 3.05·10⁻⁵ | 3.5·10⁻⁶ | 2.71·10⁻⁵ |
+  | KiDS | 2.58·10⁻⁴ | 9.6·10⁻⁶ | 2.49·10⁻⁴ |
+
+  The marginals are fair to 10⁻⁵ and what departs is in the joint cells, as BIT's slot counts already held.
+- **R1: held.** The table to 2·10⁻³¹: Bayes–Laplace √2 − 1 and 2 − √2, Pareto the reverse, Jeffreys 0.27189 and
+  0.72811. The Cauchy's lean is 0 to 2·10⁻²⁹ through j = 10.
+- **R3: held.** λ_j(BL) = λ_j(PA) to 7·10⁻³¹ at every j from 1 to 10.
+- **KC4R: not killed.**
+- **R2: killed for Bayes–Laplace and Pareto.** The slope of log₂ λ_j over j = 2 to 8 was −0.992, against −2 ± 0.4:
+  the lean halves a depth (0.0858, 0.0471, 0.0243, …, 1.9·10⁻⁴ at j = 10). Jeffreys: −0.463, held.
+  - The plan carried the moment rates of the *pushed* law L^j f over to the lean. The lean is a sum of absolute
+    imbalances, prefix by prefix. Each prefix's conditional law differs from the Cauchy's at first order in the cell's
+    width, by the density's slope in the share chart, so the lean falls as the width, 2^(−j).
+  - The pushed law averages the prefixes, and their imbalances cancel in its moments, which fall faster.
+  - So the next read's lean on the last write fades as 2^(−j) under a smooth rival. The cancellation that makes L^j f
+    tend to the Cauchy fast is not in any single cycle.
+- **P1: held,** exactly (to 10⁻¹²) at λ = 10, 100, 1000. P(n₁ = n₂) = 0.0898, 0.0282, 0.0089.
+- **P2: held.** P(b₂ = 1 given b₁ = 0) = 0.923 at λ = 10, and 1.000000 at 100 and 1000.
+- **P3: held.** The deficit at K = 64 is 0.93, 2.43 and 4.02 bits at λ = 10, 100, 1000. The stage is unchanged and
+  the play's uneven fill shows in the bits.
+- **K1: held.**
+  - w(T₃) = w³ and w(−1/T₃) = −w³, symbolically, with T₃′ = 3(1 + s²)²/(3s² − 1)².
+  - The whole-line transfer keeps C(0, 1) exactly (RootSum).
+  - The half-line three-branch transfer keeps 2/(π(1 + s²)) at six points, to 10⁻⁵¹.
+- **K2: held.** On LIGO and KiDS at K = 3, 9, 27, 81, every index equals the 50-digit reference. No slope lay within
+  10⁻¹⁴ of an edge. 0 transcendental calls, 0 square roots.
+- **K3: held.** Deficits at K = 81: LIGO 3.97·10⁻⁵, KiDS 2.78·10⁻⁴.
+- **KC4K: not killed.** Three values a cycle, one rational map per slot, no table, no root, no call.

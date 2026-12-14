@@ -1126,3 +1126,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   then "yes"): home and the horizon unlike in the slope chart, swapped by the exchange; a read of capacity K meets
   infinity at its last slot's far edge, every cycle; fences on "rotation", K against log₂ K, reached not resolved. In
   *Reads and Writes* part 1 after "One pair, two uses", CLAUDE.md (top of "The sweep, the read and Ω"), SPN R1648.
+  `runs/cbu4/` (14 Dec 2026, Tom: "run cbu4"): `cbu4.py` (Parts J, R, P, K; BIT's loaders by name; the 50-digit
+  reference for K a few minutes) and `run1.txt`; `diag1.py`, J3's KiDS prefix with and without the ties. KC4J, KC4R,
+  KC4K not killed; J3 and R2 killed (the plan's Runs). Runs §20, SPN "CBU run 4".
