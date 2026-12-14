@@ -843,3 +843,21 @@ Predictions first.
 - Run 2: the seconds thumb taken to 32 terms, n\* = 24 predicted from |c₁| = 0.742 and found; KS 0.0017 there, the
   writer's sum 0.063 from the normal. KCNA2 not killed.
 
+## 25. The plane word against HEALPix, head to head (HPX runs 1 and 2)
+
+`plans/hpx-plan.md`, `runs/hpx/hpx.py`, `runs/hpx/hpx2.py`, `run1.txt`, `run2.txt`; SPN "HPX runs 1 and 2"; R1606, R1627.
+Predictions first.
+
+- Run 1 (14 Dec 2026, Tom: "1 than 2"): KHPH killed by a fault in the script (the bearing read one bit too many);
+  stopped there.
+- Run 2, the bearing as the plan says: KHPH and KHPC not killed; KHPD, KHPF and KHPS killed.
+  - Both grids exact against their 170-bit referees on 10⁶ directions at 48 and 3072 cells, and both equal-area.
+  - Calls a point: from a vector the word 0, HEALPix 2.34; from the catalog's angles HEALPix 1.33 to 1.35, the word 4
+    to make the vector.
+  - Float64 depth at the edges: the word 50 bits at both resolutions, HEALPix 46 (F2 killed: the word 4 bits deeper than
+    the ±3 predicted).
+  - Shape: the largest reach of a cell 4.34 √Ω for the word at 3072 cells (wedges at the faces' poles), 1.03 for
+    HEALPix (S1 killed: over 1.0 by 0.03).
+  - Bursts: three cells off their referee, two bursts whose catalogued positions lie on an edge (RA 270.0° and 112.5°,
+    about 10⁻¹⁶ rad off); the plan set such bursts apart and the script did not (D1 killed, recorded).
+

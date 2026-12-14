@@ -1184,3 +1184,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   word against HEALPix on the GBM bursts and on points placed at cells' edges, at 48 and 3072 cells, each grid judged
   against its own 170-bit referee; calls a point from a vector and from the catalog's angles, float64 depth at the
   edges, the cells' shape. Kills KHPH, KHPD, KHPC, KHPF, KHPS. SPN "The HPX plan".
+  `runs/hpx/` (14 Dec 2026, Tom: "1 than 2"): `hpx.py` (run 1, KHPH killed by a fault in the bearing's bit count,
+  stopped there), `hpx2.py` (run 2, the fix; needs healpy, python-flint, sympy, astropy, scipy; fetches the GBM bursts
+  from HEASARC, not committed; about a minute), `run1.txt`, `run2.txt`. KHPH, KHPC not killed; KHPD (two catalogued
+  positions on an edge, the plan's carve-out left out of the script), KHPF (the word 4 bits deeper than predicted) and
+  KHPS (HEALPix 1.03 over 1.0) killed. Applied the same day: part 1, the physics paper's §13.2 row, CLAUDE.md's R1627
+  line. Runs §25, SPN "HPX runs 1 and 2".
