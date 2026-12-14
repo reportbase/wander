@@ -1081,3 +1081,5 @@ tested on measured data or exact mathematics; pages and engine work only where t
   frame, the Thales arc the DHV's drawing, and CBU run 1 as the weight's premise restated without an angle, still a
   premise. Code and data names CBU; CLAUDE.md gains the R1646 line. SPN R1646 and "CBU run 1, applied: a bit's
   geometry".
+  CBU in the physics paper (14 Dec 2026, Tom: "apply cbu to the physics paper."): §9 a paragraph after BIT's, §13.2 a
+  row ("A read's slots, bit by bit"), §13.3 a paragraph, Code and data. SPN "CBU run 1, applied to the physics paper".
