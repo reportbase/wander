@@ -1,0 +1,41 @@
+PSL run 1
+L0  first order, mass paint through the near pivot: polar part = 3*D*Integral(q*sqrt(-D**2*q**2 + R**2*q**2 + R**2)/(q**2 + 1)**(5/2), (q, 0, R/sqrt(D**2 - R**2)))/(2*pi*R**3) ; with the azimuth 3*D*Integral(q*sqrt(-D**2*q**2 + R**2*q**2 + R**2)/(q**2 + 1)**(5/2), (q, 0, R/sqrt(D**2 - R**2)))/R**3 | expected 1/D: False ; far pivot: no ray meets the ball, read 0
+L1  antiderivative of r/(r^2 + 2 c r + 1)^2 (D = 1): (c*r + 1)/(2*(c**2 + 2*c*r*(c**2 - 1) + r**2*(c**2 - 1) - 1))
+    carries an arctangent (the angle the ray subtends at the centre): False
+    G(oo) = 0
+L2  far pivot, polar part exact (sympy): oo
+Traceback (most recent call last):
+  File "/home/user/wander/runs/psl/psl.py", line 86, in <module>
+    far = hemi(Dv, Rv, 'far', ray_out); near = hemi(Dv, Rv, 'near', ray_out)
+  File "/home/user/wander/runs/psl/psl.py", line 72, in hemi
+    return mp.quad(f, pts)
+           ~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/calculus/quadrature.py", line 746, in quad
+    v, err = rule.summation(f, points[0], prec, epsilon, m, verbose)
+             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/calculus/quadrature.py", line 233, in summation
+    result = self.sum_next(f, nodes, degree, prec, results, verbose)
+  File "/usr/local/lib/python3.13/site-packages/mpmath/calculus/quadrature.py", line 308, in sum_next
+    S += self.ctx.fdot((w,f(x)) for (x,w) in nodes)
+         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/ctx_mp_python.py", line 938, in fdot
+    for a, b in A:
+                ^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/calculus/quadrature.py", line 308, in <genexpr>
+    S += self.ctx.fdot((w,f(x)) for (x,w) in nodes)
+                          ~^^^
+  File "/home/user/wander/runs/psl/psl.py", line 70, in <lambda>
+    f = lambda qq: ray(Dv, sg/mp.sqrt(1 + qq**2), Rv)*qq/(1 + qq**2)**mp.mpf(1.5)
+                   ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/wander/runs/psl/psl.py", line 57, in ray_out
+    return Ginf(Dv, cv) - Gf(0, Dv, cv)
+                          ~~^^^^^^^^^^^
+  File "<lambdifygenerated-1>", line 2, in _lambdifygenerated
+    return (D + c*r)/(2*D**3*c**2 - 2*D**3 + r**2*(2*D*c**2 - 2*D) + r*(4*D**2*c**3 - 4*D**2*c))
+           ~~~~~~~~~^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  File "<string>", line 7, in __div__
+  File "/usr/local/lib/python3.13/site-packages/mpmath/libmp/libmpf.py", line 960, in mpf_div
+    raise ZeroDivisionError
+ZeroDivisionError
+
+[exited with code 0]

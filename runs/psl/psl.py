@@ -31,52 +31,82 @@ pol0 = sp.simplify(sp.integrate(sp.simplify(A_mass*w), (q, 0, qedge)))
 L0 = sp.simplify(TWO_PI*pol0)
 L0v = sp.simplify(L0.subs(TWO_PI, 2*sp.pi))
 say('L0  first order, mass paint through the near pivot: polar part =', pol0, '; with the azimuth', L0v,
-    '| expected 1/D:', sp.simplify(L0v - 1/D) == 0, '; far pivot: no ray meets the ball, read 0')
+    '| expected 1/D (sympy):', sp.simplify(L0v - 1/D) == 0, '; far pivot: no ray meets the ball, read 0')
+mp.mp.dps = 50
+f0 = sp.lambdify((q, D, R), A_mass*w, 'mpmath')
+for Dv in (2, 3, 10):
+    v = 2*mp.pi*mp.quad(lambda qq: f0(qq, Dv, 1), [0, 1/mp.sqrt(Dv**2 - 1)])
+    say('    L0 at D/R = %d: %s; 1/D = %s; |diff| = %s' % (Dv, mp.nstr(v, 30), mp.nstr(mp.mpf(1)/Dv, 30), mp.nstr(abs(v - mp.mpf(1)/Dv), 3)))
 
 # --------------------------------------------------------------- L1: the ray's read of the outside paint carries an angle
-Gr = sp.integrate(r/(r**2 + 2*c*r + 1)**2, r)
-say('L1  antiderivative of r/(r^2 + 2 c r + 1)^2 (D = 1):', sp.simplify(Gr))
-has_atan = Gr.has(sp.atan)
+# The first output (run1_first.txt) took sympy's indefinite integral with c symbolic, which drops the arctangent term
+# (its derivative is off by -c/(2(1-c^2)Q)); the antiderivative is written out here and checked by differentiation.
+# D = 1, Q = r^2 + 2 c r + 1, s2 = 1 - c^2 (> 0 off the centre's line):
+#   ∫ r/Q^2 dr = -1/(2Q) - c [ (r + c)/(2 s2 Q) + atan((r + c)/sqrt(s2)) / (2 s2^(3/2)) ]
+s2s = sp.symbols('s2', positive=True)
+Qs = r**2 + 2*c*r + 1
+Gh = -1/(2*Qs) - c*((r + c)/(2*(1 - c**2)*Qs) + sp.atan((r + c)/sp.sqrt(1 - c**2))/(2*(1 - c**2)**sp.Rational(3, 2)))
+chk = sp.simplify(sp.diff(Gh, r) - r/Qs**2)
+say('L1  antiderivative of r/(r^2 + 2 c r + 1)^2 (D = 1), written out:', Gh)
+say('    its derivative minus the integrand:', chk, '; the arctangent\'s coefficient -c/(2(1-c^2)^(3/2)), zero only at c = 0')
+has_atan = Gh.has(sp.atan) and chk == 0
 say('    carries an arctangent (the angle the ray subtends at the centre):', has_atan)
+cq = sp.Rational(1, 3)
+dq = sp.integrate(r/(r**2 + 2*cq*r + 1)**2, (r, 0, sp.oo))
+say('    at c = 1/3 (a far ray), sympy\'s definite read:', dq)
+say('    sympy\'s indefinite integral with c symbolic (the first output\'s):', sp.simplify(sp.integrate(r/Qs**2, r)), '(no arctangent: wrong)')
 
-# ray reads in closed form, for mpmath: G(r; D, c) = ∫ r/(r^2 + 2 D c r + D^2)^2 dr, Hin(r) = ∫ (r^2 + 2 D c r + D^2) r dr / R^6
-Gs = sp.integrate(r/(r**2 + 2*D*c*r + D**2)**2, r)
+def Gm(rv, cv, s2):
+    """∫ r/(r^2 + 2cr + 1)^2 dr at r = rv (D = 1); s2 = 1 - c^2 passed exactly."""
+    Q = rv**2 + 2*cv*rv + 1
+    return -1/(2*Q) - cv*((rv + cv)/(2*s2*Q) + mp.atan((rv + cv)/mp.sqrt(s2))/(2*s2**mp.mpf(1.5)))
+def Gm_inf(cv, s2):
+    return -cv*(mp.pi/2)/(2*s2**mp.mpf(1.5))
 Hs = sp.integrate((r**2 + 2*D*c*r + D**2)*r, r)/R**6
-Gf = sp.lambdify((r, D, c), Gs, 'mpmath')
-Ginf = sp.lambdify((D, c), sp.limit(Gs, r, sp.oo), 'mpmath')
 Hf = sp.lambdify((r, D, c, R), Hs, 'mpmath')
-say('    G(oo) =', sp.simplify(sp.limit(Gs, r, sp.oo)))
 
-def ray_out(Dv, cv, Rv):
-    """Outside paint read along the ray of cosine cv to the outward line (mass 1)."""
-    s2 = 1 - cv**2
-    if cv < 0 and Dv*mp.sqrt(s2) < Rv:        # meets the ball: skip [r1, r2]
+def ray_out(Dv, cv, Rv, s2):
+    # The second output (run1_second.txt) evaluated this at the working precision alone: on the pivot's own line
+    # (q -> 0, s2 -> 0) the written-out read cancels as 1/s2^(3/2), and tanh-sinh's nodes reach q of 1e-100 and below,
+    # where 80 digits leave garbage that the weight q does not suppress. The precision now grows with -log10(s2).
+    # The direction (cv, s2) must be computed inside the raised precision too: the callers pass functions of q.
+    s2v = s2() ; extra = int(2*max(0, -mp.log10(s2v))) + 20 if s2v > 0 else 0
+    with mp.extradps(extra):
+        return +_ray_out(Dv, cv(), Rv, s2())
+def _ray_out(Dv, cv, Rv, s2):
+    """Outside paint M^2/r'^4 (M = 1) read along a ray of cosine cv to the outward line: ∫ r dr/(r^2+2Dcr+D^2)^2,
+    = (1/D^2) ∫ t dt/(t^2+2ct+1)^2 with r = D t."""
+    if cv < 0 and Dv**2*s2 < Rv**2:           # meets the ball: skip [r1, r2]
         h = mp.sqrt(Rv**2 - Dv**2*s2)
-        a, b = -Dv*cv - h, -Dv*cv + h
-        return (Gf(a, Dv, cv) - Gf(0, Dv, cv)) + (Ginf(Dv, cv) - Gf(b, Dv, cv))
-    return Ginf(Dv, cv) - Gf(0, Dv, cv)
-def ray_in(Dv, cv, Rv):
-    s2 = 1 - cv**2
-    if cv < 0 and Dv*mp.sqrt(s2) < Rv:
+        a, b = (-Dv*cv - h)/Dv, (-Dv*cv + h)/Dv
+        return ((Gm(a, cv, s2) - Gm(0, cv, s2)) + (Gm_inf(cv, s2) - Gm(b, cv, s2)))/Dv**2
+    return (Gm_inf(cv, s2) - Gm(0, cv, s2))/Dv**2
+def ray_in(Dv, cv, Rv, s2):
+    cv, s2 = cv(), s2()
+    if cv < 0 and Dv**2*s2 < Rv**2:
         h = mp.sqrt(Rv**2 - Dv**2*s2)
         a, b = -Dv*cv - h, -Dv*cv + h
         return Hf(b, Dv, cv, Rv) - Hf(a, Dv, cv, Rv)
     return mp.mpf(0)
 
-mp.mp.dps = 60
+mp.mp.dps = 80
 def hemi(Dv, Rv, side, ray):
     """Polar part of a hemisphere's read, untilted pivot: ∫ A(q) q/(1+q^2)^(3/2) dq, q from 0 to oo."""
     sg = 1 if side == 'far' else -1
-    f = lambda qq: ray(Dv, sg/mp.sqrt(1 + qq**2), Rv)*qq/(1 + qq**2)**mp.mpf(1.5)
+    f = lambda qq: ray(Dv, lambda: sg/mp.sqrt(1 + qq**2), Rv, lambda: qq**2/(1 + qq**2))*qq/(1 + qq**2)**mp.mpf(1.5)
     pts = [0, Rv/mp.sqrt(Dv**2 - Rv**2), mp.inf] if side == 'near' else [0, 1, mp.inf]
     return mp.quad(f, pts)
 
 # far coefficient, exact attempt: D = 1, c = 1/sqrt(1+q^2)
-Ffar = sp.simplify((sp.limit(Gs, r, sp.oo) - Gs.subs(r, 0)).subs({D: 1, c: cosq}))
+Ffar = sp.simplify((sp.limit(Gh, r, sp.oo) - Gh.subs(r, 0)).subs(c, cosq))
+import signal
+def _alarm(*a): raise TimeoutError
+signal.signal(signal.SIGALRM, _alarm); signal.alarm(180)
 try:
     pf_exact = sp.simplify(sp.integrate(sp.simplify(Ffar*w), (q, 0, sp.oo)))
 except Exception as e:
-    pf_exact = None
+    pf_exact = 'not closed (%s)' % type(e).__name__
+signal.alarm(0)
 say('L2  far pivot, polar part exact (sympy):', pf_exact)
 
 # --------------------------------------------------------------- L2, L3: both hemispheres, outside paint and inside paint
@@ -101,7 +131,7 @@ say('L3  holds to 1e-30 at D/R = 2, 3, 10:', L3ok, ' (%.0f s)' % (time.time() - 
 
 # --------------------------------------------------------------- L4: the pivot tilted by slope 1/2, D/R = 2
 # Frame: x_hat = (0, 0, 1) is the outward line, the centre at -D z. Near pivot n = normalize((1/2, 0, -1)), far = -n.
-mp.mp.dps = 45
+mp.mp.dps = 80
 Dv, Rv = mp.mpf(2), mp.mpf(1)
 def tilted(sign, ray, Nphi):
     n = mp.matrix([mp.mpf(1)/2, 0, -1]); n = n/mp.norm(n); n = sign*n
@@ -113,7 +143,7 @@ def tilted(sign, ray, Nphi):
         ph = 2*mp.pi*k/Nphi
         a = e1[2]*mp.cos(ph) + e2[2]*mp.sin(ph); b = n[2]   # c(q) = (a q + b)/sqrt(1+q^2)
         cf = lambda qq: (a*qq + b)/mp.sqrt(1 + qq**2)
-        f = lambda qq: ray(Dv, cf(qq), Rv)*qq/(1 + qq**2)**mp.mpf(1.5)
+        f = lambda qq: ray(Dv, lambda: cf(qq), Rv, lambda: 1 - cf(qq)**2)*qq/(1 + qq**2)**mp.mpf(1.5)
         # breakpoints where c crosses the ball's edge: (a q + b)^2 = cedge^2 (1 + q^2), with a q + b < 0
         A2 = a**2 - cedge**2; B2 = 2*a*b; C2 = b**2 - cedge**2
         pts = [mp.mpf(0)]
