@@ -209,3 +209,29 @@ q against rational edges, a quadrant and m_j bits of bearing by the bit cycle (m
   with near-square cells, read with no call from a vector and as deep as before. It stays a reproduction: igloo grids
   with ring-varying azimuth counts are Crittenden and Turok's (1998), and HEALPix's own polar caps grow their counts ring
   by ring.
+
+### Run 3 (14 December 2026; `python3 runs/hpx/hpx3.py`, output `runs/hpx/run3.txt`, 17 s): KHG1, KHG3, KHG5 not killed; KHG6 killed by the layout's last two rings
+
+- **Layout.** The greedy rule gave 27 rings a face, with bearings 4, 8, 16, 16, 32 ×4, 64 ×12, 128 ×4, 64, 16, 4. The
+  last three were forced: with 84 cells left the rule could not place another 128, and its last two rings took 16 and 4.
+  The rational edges run from 767/146689 to 147071/1 at the face's equator side (printed in full in the output).
+- **G1 held.** 1 − (1 + q_j)^(−½) = c_j exactly at every edge; counts over the 4·10⁶ directions 1176 to 1455, χ² 2951.3
+  on 3071 df, p = 0.938.
+- **G2, G3, G4 held.** The word was 0 off its referee on 10⁶ directions (0 undecided) and on the bursts, 0 off with 6
+  set apart within 10⁻¹⁰ of an edge (GRB081223419, GRB090305052, GRB210518545, GRB210625891, GRB230222404,
+  GRB260403105). It took 0 calls a point from a vector.
+- **G5 held.** Depth 49 bits (first mismatch at 2⁻⁵⁰, one point; 1,349 undecided).
+- **G6 KILLED. KHG6 killed.** The median reach was 0.752 √Ω (HEALPix 0.758). Rings 0 to 24 all reached at most 0.855.
+  Ring 25 (16 bearings) reached 3.16 and ring 26 (4 bearings, a thin ring a quarter-turn long at the face's edge) 12.65.
+  The fault is the greedy rule's end, not the root-free route: every well-placed ring was as square as HEALPix's.
+
+### Run 4's prediction (written before it runs): the layout chosen whole
+
+`runs/hpx/hpx4.py` is run 3's script with one change, the layout. Each ring's score |ln(w/b)| depends only on the cells
+used before it and its own count, so the whole layout is chosen by dynamic programming over the cells used (multiples of
+4, up to 1536): counts 4·2^m (m = 0 to 7), summing to 1536 exactly, minimising the largest score over the rings. Ties
+are broken toward fewer rings. Everything else is run 3's: the same seeds, data, referee, measures and bands.
+- **G1 to G5** as run 3 predicted (depth at least 47 bits).
+- **G6'.** The largest reach is at most 1.0 √Ω (every ring as square as run 3's well-placed ones, which reached 0.855 at
+  most) and the median is within 0.1 of HEALPix's 0.758.
+- **Kills.** KHG1, KHG3 and KHG5 as in run 3; KHG6' if G6' fails.
