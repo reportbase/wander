@@ -1141,3 +1141,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   reference floor(2304·φ) once for every K dividing 2304, a few minutes) and `run1.txt`; `diag1.py` and `diag1.txt`,
   I1's wrap branch after the verdict. KC5A and KC5D not killed, KC5I killed in the script's letter (the plan's Runs).
   Runs §21, SPN "CBU run 5".
+  CBU run 5 applied (14 Dec 2026, Tom: "apply cbu5 to the papers etc."): Part 1 ("Bytes on the Cauchy" after "The
+  pair's two ends, and infinity"; Code and data), the physics paper (§9, a §13.2 row, §13.3, Code and data), essays 1
+  and 16 and the README, CLAUDE.md's R1649 line. SPN "CBU run 5, applied".
