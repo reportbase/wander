@@ -2675,6 +2675,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 | Two moving bodies | three paints summed (momentum, motion and mutual pull, the delay of arrival): the EIH equations exactly, the advance 6πM/(a(1 − e²)); without the momentum read 1 − 8η/3 of it, summed at the moment 1 + η/6; the double pulsar's ω̇ 16.918 ± 0.039° yr⁻¹ from masses got without it | the 1PN two-body equations (Kidder 1995); J0737−3039 ω̇ = 16.899323(13)° yr⁻¹ | N | TWB |
 | A pull on a pull: Mercury's perihelion | the read sum of the field's own energy, iterated: with general relativity's source, β = 1 and 42.98″ a century; read as mass, β = −1/4 and 60.89″ | the relaxed Einstein equations; Schwarzschild in harmonic coordinates; β − 1 = (−4.1 ± 7.8) × 10⁻⁵ | N | PRH |
 | The pull on a pull, one hemisphere at a time | two pivots' reads in gnomonic slopes: β = 1, g_00 free of π (the azimuth's 2π and the source's 8π met only as their ratio), the advance 3M/p of a turn, 42.98″ a century with no π in the arithmetic; the stage the same as at first order; the ball's own geometry met on it: an arctangent a ray (the angle subtended at its centre), and its paint surrounding the reader, so both pivots read it, the far one (π/4 − 1/2)M²/D², each share a completion naming π/4 that cancels in the sum; two routes, one answer (R1651) | the whole-sphere Green's function, its 4π built in, both hemispheres summed at once; the advance 6πM/p radians | N | PSL |
+| Gravitational radiation and a binary's decay | the quadrupole flux read by two pivots in slopes, each exactly half at any tilt (the pattern even): (1/5)⟨Q⃛²⟩, the circular 32/5 and the shape 1 + 6c² + c⁴ with no π (the plane's 2π against the flux's 8π); the orbit in the half-slope t = tan(φ/2), the conic rational: f(e) exactly, the one π its total cancelled by Kepler's 2π; B1913+16 0.9983 (−1.0σ), the double pulsar 0.99998 (−0.4σ) | the sphere held whole, ∫n_in_j dΩ = 4π/3 δ_ij and the fourth moment; the true anomaly φ averaged as an angle; the same values (Weisberg and Huang 2016; Kramer et al. 2021) | N | GWR |
 | Is the cancellation complete? | the spin face carrying a pull predicts a spin's weight changing by its whole Newtonian energy with its orientation | spin-polarized pendulum and Hg spins: excluded by 19–21 orders; a random residue per thing ε < 0.14 (MICROSCOPE) | data, a bound | FRS |
 | A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
 | A contact between two balls | each ball's own push, in its own radii, the other's motion by v/h and the mass ratio (h/v)³ from the sizes; the same push as the DHV's to rounding over 1.29 million contacts on the tilt table; a mass not following its size must be carried in | one impulse in the table's frame, masses as amounts; at the tick's edge its one rounding and the SHV's can class a contact differently (97 of 1.29 million; on fresh boards 95 of 2.04 million, every one on the edge, and every other contact within a bound from the rounding) | N | TTC, POL, EOS |
@@ -2832,15 +2833,20 @@ energy as paint, gives β = 1 and Mercury's 42.98″ a century, within 0.5σ of 
 energy gives β = −1/4, excluded by 16,000σ. The two-body problem at that order followed (TWB): with the bodies' momentum, motion and the delay
 of arrival summed, the Einstein–Infeld–Hoffmann equations exactly, and the double pulsar's periastron advance at 0.49σ
 from masses got without it; summed at the moment instead of on arrival, 17.8σ off. Both roads stop at the same places:
-the tensor and the second-order source are put in, not derived from the faces, and radiation and strong fields are not
-reached by these runs. PRH and TWB used the whole-sphere Green's function: they show the framing's reach into nonlinear
+the tensor and the second-order source are put in, not derived from the faces, and strong fields are not
+reached by these runs; radiation was reached later, by both routes (GWR). PRH and TWB used the whole-sphere Green's function: they show the framing's reach into nonlinear
 gravity, not the SHV's method there, which would read one hemisphere at a time in slopes (SHF). PSL then did so for PRH's static field:
 two pivots' reads in slopes give β = 1 and the 42.98″, g_00 free of π and the advance 3M/p of a turn: the read geometry
 and the write geometry, two routes, reach one answer, and that agreement is the result (R1651). The stage is the same as
 at first order; the ball brings its own geometry, the angle a ray subtends at its centre (an arctangent a ray, π/4 in
 each pivot's share totalled, cancelling in the sum), and its paint surrounds the reader, so both pivots read it (PSL run
-1). [exact: GEQ, TNS, SHF,
-QFC, PRH, TWB; measured: Cassini, the ephemerides, the double pulsar; the assessment R1622's]
+1). Radiation followed (GWR): the quadrupole flux read by two pivots in slopes, each exactly half at any tilt, totals
+(1/5)⟨Q⃛²⟩ and the circular 32/5 with no π (the plane's 2π against the flux's 8π); the orbit followed in the half-slope
+t = tan(φ/2), where the conic is rational, gives Peters and Mathews's f(e), its one π cancelled by Kepler's period; and
+the binary pulsars' decay, B1913+16 at 0.9983 (−1.0σ) and the double pulsar at 0.99998 (−0.4σ) of the read route's
+value. Two routes, one answer (R1651); the flux and the source are general relativity's, put in, and the π^{8/3} left
+in Ṗ_b written in the measured period is the orbit's own turn. [exact: GEQ, TNS, SHF,
+QFC, PRH, TWB, PSL, GWR; measured: Cassini, the ephemerides, the double pulsar, B1913+16; the assessment R1622's]
 
 *Where the SHV is the preferred path* (R1627; Tom: "seems that the latest results already show that shv is preferred derivation path for some things,", then "Yes, record it"). The series' assessment, each part
 measured. The SHV is the preferred path wherever directions are computed, estimated from data, or given their even

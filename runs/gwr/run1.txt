@@ -1,0 +1,19 @@
+GWR run 1
+W1  pivot along z: one pivot reads 4*PLANE*(a**2 + a*d + b**2 + c**2 + d**2 + e**2)/(5*EIGHT_PI) ; with PLANE = 2 pi, EIGHT_PI = 8 pi: a**2/5 + a*d/5 + b**2/5 + c**2/5 + d**2/5 + e**2/5
+    half of (1/5) Q.Q: True ; opposite pivot the same: True ; sum = (1/5) Q.Q: True ; has pi: False
+W1  pivot tilted by slope 1/2: one pivot reads 4*PLANE*(a**2 + a*d + b**2 + c**2 + d**2 + e**2)/(5*EIGHT_PI) ; with PLANE = 2 pi, EIGHT_PI = 8 pi: a**2/5 + a*d/5 + b**2/5 + c**2/5 + d**2/5 + e**2/5
+    half of (1/5) Q.Q: True ; opposite pivot the same: True ; sum = (1/5) Q.Q: True ; has pi: False
+W2  circular binary: <Q.Q TT> along the polar slope, in c = 1/sqrt(1+q^2): 4*a**4*mu**2*omega**6*(cq**4 + 6*cq**2 + 1)
+    shape relative to the orbital plane: cq**4 + 6*cq**2 + 1 | expected 1 + 6c^2 + c^4: True
+    two pivots' reads: 128*PLANE*a**4*mu**2*omega**6/(5*EIGHT_PI) = 32*M**3*mu**2/(5*a**5) | expected (32/5) mu^2 M^3/a^5: True
+W3  integrand in t is rational in t: True
+    its total over t (one orbit): 2*pi*M**(5/2)*mu**2*(37*e**4 + 292*e**2 + 96)/(15*p**(7/2)) ; names pi: True
+    <P> over the orbit = M**3*mu**2*(37*e**4 + 292*e**2 + 96)/(15*p**5*sqrt(-1/(e**6 - 3*e**4 + 3*e**2 - 1)))
+    <P>/((32/5) mu^2 M^3/a^5 f(e)) with u = 1 - e^2: 1 ; at e = 1/10, 1/2, 617/1000, 9/10: [1, 1, 1, 1]
+    equals (32/5) mu^2 M^3/a^5 f(e) (Peters-Mathews): True ; has pi: False
+W4  <P> in a, M, mu, e has pi: False
+    Pdot_b in P_b: -4*2**(2/3)*pi**(8/3)*M**(5/3)*eta*(37*e**4 + 292*e**2 + 96)/(5*P_b**(5/3)*(1 - e**2)**(7/2)) | equals -(192 pi/5) eta (2 pi M/P_b)^(5/3) f(e): True ; has pi: True ; power of pi: pi**(8/3)
+W5  B1913+16: read route -2.4021019e-12; paper GR -2.40263e-12; rel diff 0.00022 (tol 1e-3): True
+    measured/read route = 0.998292, -1.03 sigma (within 2: True)
+    double pulsar: read route -1.2478104e-12; paper GR (quadrupole, eq. 45) -1.24781e-12; rel diff 3.03e-7 (tol 1e-4): True
+    measured/read route = 0.99997726, -0.359 sigma (within 2: True); against eq. 47 with 3.5PN the paper has 0.999963(63)

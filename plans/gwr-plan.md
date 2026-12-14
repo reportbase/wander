@@ -65,3 +65,28 @@ data. The physics stays put in; the routes differ in geometry, not in the formul
 ## Runs
 
 (Results below this line.)
+
+**Run 1** (14 Dec 2026; Tom: "yes"; `runs/gwr/gwr.py` → `run1.txt`, sympy exact for W1–W4, mpmath for W5, under two
+minutes). **Not killed: W1–W5 hold.** The first output (`run1_first.txt`) printed W3 false: sympy wrote (1 − e²)^{3/2}
+as √(−1/(e⁶ − 3e⁴ + 3e² − 1)) and did not close avgP − target to zero; the ratio with u = 1 − e² is 1, and exactly 1
+at e = 1/10, 1/2, 617/1000, 9/10. A fault in the check; the prediction unchanged.
+- **W1 holds.** One pivot's read, along z and tilted by slope 1/2, is (2·PLANE/(5·EIGHT_PI))Q⃛_ijQ⃛_ij,
+  exactly (1/10)Q⃛_ijQ⃛_ij with the plane's 2π and the flux's 8π; the opposite pivot reads the same; the sum (1/5)Q⃛_ijQ⃛_ij,
+  no π.
+- **W2 holds.** ⟨Q⃛ᵀᵀ·Q⃛ᵀᵀ⟩ = 4μ²a⁴ω⁶(1 + 6c² + c⁴); the two pivots total (128·PLANE/(5·EIGHT_PI))μ²a⁴ω⁶ =
+  (32/5)μ²M³/a⁵.
+- **W3 holds.** The integrand rational in t; its total 2πM^{5/2}μ²(96 + 292e² + 37e⁴)/(15p^{7/2}), naming π once;
+  divided by Kepler's period, (32/5)μ²M³/a⁵ · f(e), no π.
+- **W4 holds.** ⟨P⟩ in a, M, μ, e: no π. Ṗ_b in P_b equals −(192π/5)η(2πM/P_b)^{5/3}f(e), its π^{8/3} the orbit's turn.
+- **W5 holds.** Values read in the run: Weisberg and Huang 2016 (sha256 matching TCK's), e = 0.6171340, P_b =
+  0.322997448918 d, masses 1.438 and 1.390, Ṗ_b,GR = −2.40263(5) × 10⁻¹², intrinsic −2.398(4) × 10⁻¹²; Kramer et al.
+  2021 (arXiv:2112.06795, sha256 9d1b5b4d…c6a4), P_b = 0.1022515592973 d, e_T = 0.087777023, m_A = 1.338185, m_B =
+  1.248868, the quadrupole value −1.247810 × 10⁻¹² (their eq. 45; with 3.5PN −1.247827, eq. 47), ṖbGW = −1.247782(79)
+  × 10⁻¹² (eq. 44). The read route: B1913+16 −2.4021019 × 10⁻¹², 2.2 × 10⁻⁴ from theirs, measured/read 0.998292
+  (−1.03σ); the double pulsar −1.2478104 × 10⁻¹², 3.0 × 10⁻⁷ from theirs, measured/read 0.99997726 (−0.36σ).
+- **W6 stated.** The flux and the source are put in; no higher order, spin, merger or strong field.
+
+What it shows: gravitational radiation, which no earlier gravity run reached, comes out by the read route: the flux
+read by two pivots in slopes (each exactly half), the orbit in the half-slope chart, and both binary pulsars' decay as
+measured. Two routes, one answer (R1651), on measured data. The π^{8/3} in Ṗ_b is the play's, the orbit's turn.
+
