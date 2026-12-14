@@ -2849,7 +2849,10 @@ value. Two routes, one answer (R1651); the flux and the source are general relat
 in Ṗ_b written in the measured period is the orbit's own turn. The two-body terms followed by the same route (TWP):
 TWB's paints read by two pivots, each body a ball, a ray's reads polynomials; the delay of arrival a length along each
 ray, its middle term the mass's rate, nonzero in each hemisphere and cancelling only in the two; the EIH equations
-exactly and the double pulsar at +0.49σ, two routes and one answer. [exact: GEQ, TNS, SHF,
+exactly and the double pulsar at +0.49σ, two routes and one answer. In all three the routes share the
+physics and its premises (general relativity's source, put in) and so are expected to share the result; what differs is
+the mathematics that carries it and the conception behind it, the sphere held whole against one hemisphere at a time in
+slopes. The agreement says the read's mathematics carries the computation, not something new about the universe (R1652). [exact: GEQ, TNS, SHF,
 QFC, PRH, TWB, PSL, GWR, TWP; measured: Cassini, the ephemerides, the double pulsar, B1913+16; the assessment R1622's]
 
 *Where the SHV is the preferred path* (R1627; Tom: "seems that the latest results already show that shv is preferred derivation path for some things,", then "Yes, record it"). The series' assessment, each part
