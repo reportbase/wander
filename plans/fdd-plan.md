@@ -144,3 +144,31 @@ reading's kind sets its lean (least at d = 3 among these). The weight stays a pr
 one law with nothing to lean on (OBP) is what makes the control the floor.
 
 ## Runs
+
+### Run 1 (14 December 2026; Tom: "run fdd"; `python3 runs/fdd/fdd.py`, output `runs/fdd/run1.txt`)
+
+KFC and KFD not killed. **KFL and KFE killed, on the second segment alone** (1258000000); on 1245000000 F0–F4 all hold.
+
+- **F0 (control) held** on both: |D̂_m| ≤ 9·10⁻⁶, Ĥ₁ 0.999999 and 0.999997.
+- **F2 held** on both: at m = 8 d = 3 leans least (0.01636, 0.01531), then d = 2 (0.03256, 0.03525), d = 4 (0.07187,
+  0.06873), d = 1 (0.49918, 0.50300).
+- **F3 held** on both: D̂₆(n) within 15% where the model is ≥ 3·10⁻³, under 10⁻³ where it is < 3·10⁻⁴, non-increasing.
+- **F1**: 1245000000 held at every m and d (worst gaps where the model is ≥ 3·10⁻³: d = 1 0.3%, d = 2 1.1%, d = 3
+  3.7%, d = 4 6.7% at m = 2; d = 3 and 4 lean under the model at every depth, by 2 to 7%). **1258000000 failed**: d =
+  3's D̂₃ 0.00349 against 0.00464 (−25%), d = 4's D̂₂ 0.01760 against 0.02134 (−17.5%). Its d = 2 leans 9% over the
+  model at every depth (0.03525 against 0.03228), its d = 4 7.5% under, d = 3 8.4% under; within 15% from m = 3 on for
+  d = 4 and m = 4 on for d = 3. The under-lean of d ≥ 3 is on both segments, about three times larger on the second.
+- **F4**: 1245000000 held (differences −0.00029, −0.00017, +0.00054, +0.00233). **1258000000 failed** at d = 4:
+  Ĥ₁ 0.94941 against 0.94358 (+0.00583, over the 0.005 bound); d = 1, 2 and 3 held (−0.00187, −0.00244, +0.00123).
+  Short of a bit by more than 0.01 for d = 1, 2 and 4 on both.
+- **Reported.** KiDS d = 0 leans 1.8·10⁻⁴ bits at m = 8 ties aside (3.7·10⁻⁴ with them), Ĥ₁ 0.99996; d = 1 matches
+  Jeffreys to 0.3% at m = 8 (0.49991 against 0.49836), Ĥ₁ 0.76843 against 0.76663; d = 2 (consecutive catalogue pairs)
+  leans 0.04032 against Bayes–Laplace's 0.03228 (+25%), Ĥ₁ 0.96692, so KiDS's pairs of totals are not F(2, 2), as ISO
+  said isotropy fixes only d = 0 and 1. The model's d = 6 and 8: D₈ 0.21718 and 0.34882, Ĥ₁ 0.80012 and 0.65909.
+- **What it says.** On 1245000000 the cycle's three quantities follow from how the reading was taken, d squares to a
+  total, at every depth and pass checked. On 1258000000 the order and the spending hold but the sizes are off by up to
+  a quarter at the shallowest depths, the d = 2 lean over and d ≥ 3 under: that segment's whitened strain is not the
+  equal-scale normal F(d, d) assumes, the risk the plan named (FWD's P 1.67% off). What in it departs was not examined.
+  A fix is a new run with its own prediction.
+- The KiDS loader reads BIT's cache directly (rows sha256 91d89ea8…, as ISO run 2) rather than importing
+  `runs/bit/bit.py`, whose top level runs BIT run 1 and rewrites its output.

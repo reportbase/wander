@@ -969,3 +969,19 @@ check); SPN "TWP run 1". Predictions first.
     coboundary on slopes is a short derivation. The weight stays a premise; the drive moves it again (R1649).
     Landauer's kT ln 2 a forgotten bit is a reading, no heat measured.
 
+## 32. The cycle on readings that are not Cauchy (FDD run 1)
+
+`plans/fdd-plan.md`, `runs/fdd/fdd.py`, `runs/fdd/run1.txt`; SPN "FDD run 1". Predictions first, from F(d, d) alone.
+
+- Run 1 (14 Dec 2026, Tom: "run fdd"): KFC and KFD not killed; KFL and KFE killed on the second LIGO segment alone.
+  - The readings. A ratio of totals of d squared whitened strain samples, H over L: d = 0 the Cauchy's |L/H| (the
+    control), d = 1 Jeffreys, d = 2 Bayes–Laplace, d = 3 and 4 beyond.
+  - 1245000000: every prediction holds. The lean at each depth, the rate each pass spends it, and what a pass forgets
+    follow the law the reading's kind gives, to 6.7% at worst where the lean is above 3·10⁻³ (d = 4 at depth 2; d ≥ 3 lean a little under at every depth); d = 3 leans least
+    (0.0164 bits), as predicted.
+  - 1258000000: the control, the order and the spending hold; the sizes miss by up to 25% at depths 2 and 3, and
+    d = 4's forgotten bit by 0.0058 against a 0.005 bound. Its d = 2 leans 9% over, its d = 3 and 4 about 8% under:
+    the segment is not the equal-scale normal noise F(d, d) needs. Not examined further.
+  - KiDS, reported: d = 0 near the floor (1.8·10⁻⁴ bits), d = 1 Jeffreys to 0.3%, d = 2 25% over Bayes–Laplace
+    (catalogue pairs are not F(2, 2); isotropy fixes only d = 0 and 1, ISO).
+  - F(d, d) is classical; the cycle's bookkeeping on it is OBP's. The weight stays a premise.

@@ -1284,3 +1284,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   forgetting tabled from the formula first (d = 3 leans least, 0.0167 bits; d = 2 and 4 share D₂ exactly); KiDS
   reported, its d = 2 not predicted (ISO: isotropy fixes only d = 0 and 1). Kills KFC, KFL, KFD, KFE. Handle checked
   free. SPN "The FDD plan".
+
+  14 Dec 2026 (Tom: "run fdd"): FDD run 1, `runs/fdd/fdd.py` and `runs/fdd/run1.txt`, about 50 s with the LIGO segment
+  1245000000 fetched to `/tmp/bit-cache`. KFL and KFE killed on 1258000000 alone; everything held on 1245000000;
+  record in the plan's Runs, runs §32, SPN "FDD run 1". `fdd.py` reads KiDS from BIT's cache itself: `runs/bit/bit.py`
+  has no `__main__` guard, so importing it runs BIT run 1 and rewrites `runs/bit/run1.txt`.
