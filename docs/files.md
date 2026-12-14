@@ -1163,3 +1163,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   CBU run 7 applied (14 Dec 2026, Tom: "apply cbu7 to the papers etc."): Part 1 ("A word on the plane"; Code and
   data), the physics paper (§9, the §13.2 arithmetic row, §13.3, Code and data), essays 1 and 16 and the README,
   CLAUDE.md's R1649 line. SPN "CBU run 7, applied".
+  R1650, the Cauchy's literature and our framing (14 Dec 2026, Tom: "Eplaining it as part of the read-write cycle
+  seems to be our framing."): the Cauchy's facts are classical and current, the Gaussian's counterpart; ours is the
+  reading as part of the read–write cycle (the stage, K against N, the median the read's). A standing rule in
+  CLAUDE.md's Wording. SPN R1650.
