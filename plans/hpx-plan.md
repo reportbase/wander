@@ -1,3 +1,138 @@
+# HPX: the plane word against HEALPix, head to head on the sky
+
+*Plan, predictions and kills written 14 December 2026, before any script of the run (Claude; Tom: "1 than 2", the second
+being the head-to-head offered after CNS: CBU run 7's sky word against HEALPix on the GBM bursts and on points placed at
+cells' edges, counting disagreements, float64 depth and calls per point). No probe of either grid was made before this
+plan; healpy 1.20.1 was installed and its version printed, nothing else. Nothing above the "Runs" line is edited after a
+run.*
+
+## The question
+
+CBU run 7 built a word for a direction on the plane with no root and no call: the face by the sign of z, the ring by
+q = ξ² + η² (ξ = x/|z|, η = y/|z|) against the rational edges (2K_r·j − j²)/(K_r − j)², the bearing by the quadrant and
+then the bit cycle on η/ξ. Its cells are exactly equal-area. Equal-area grids on the sphere are classical and in daily
+use: HEALPix (Górski et al. 2005), the standard of cosmology and of gamma-ray and gravitational-wave sky maps, built
+from z = cos θ and the azimuth φ; and the "igloo" grids (Crittenden and Turok 1998), rings equal in z each cut into
+equal azimuths, of which the plane word is one, laid about each face's pole and computed without the angle. So the word
+reproduces a known kind of grid (R1598). What is not known is where the two routes part when both are run on the same
+directions. This run maps that (R1606, R1627): which is exact against its own referee, how many float64 bits each keeps
+at its cells' edges, how many calls each needs a point, and what shape its cells have. The SHV's word is expected to win
+on calls from a direction held as a vector and to lose on calls from the catalog's angles and on the cells' shape; the
+run measures each at its size.
+
+## Two resolutions, equal counts
+
+- **48 cells.** HEALPix N_side = 2 (12·N_side² = 48); the word with K_r = 3 rings and K_a = 8 bearings a face
+  (2·3·8 = 48; edges q = 5/4 and 8; one bit of bearing within the quadrant, no doubling).
+- **3072 cells.** HEALPix N_side = 16; the word with K_r = 12, K_a = 128 (2·12·128 = 3072; the quadrant, then five bits of
+  bearing within it, 4·2⁵ = 128: the first bit by η/ξ ≥ 1, the other four after one doubling each).
+
+HEALPix in its RING ordering, as healpy's `vec2pix(nside, x, y, z)` and `ang2pix(nside, θ, φ)` give it.
+
+## The referees (the writer's, named)
+
+Each grid is judged against its own exact cell, worked out at 170 bits in python-flint's arb from the float64 input:
+- the word's: face by the sign of z; ring ⌊K_r(1 − |z|/|v|)⌋; bearing ⌊K_a·φ/2π⌋ with φ = atan2(y, x) taken to
+  [0, 2π) (as CBU run 7's `ref_cell`, generalised to K_r and K_a);
+- HEALPix's: Górski et al.'s ring-scheme formulas (their §4 and the library's `ang2pix_ring`) evaluated in arb from
+  z = z/|v| and φ = atan2(y, x).
+
+A referee whose ball straddles an integer (the point within the ball's width of an edge) is reported as undecided and
+left out of the count. The two grids are different partitions, so a cell of one is never compared with a cell of the
+other: "disagreement" here is each grid against its own referee.
+
+## Keep the case
+
+Everything here is a direction: a unit relation's ratios (ξ, η, the slope η/ξ, q), no breadth. The GBM catalog gives
+RA and Dec, a writer's angles in degrees; they are turned to a vector once, counted, as in CBU run 7. HEALPix takes the
+angles or the vector; θ, φ and z = cos θ are the DHV's coordinates, π entering in φ's share φ/(π/2). No conclusion here
+crosses to amounts.
+
+## Data
+
+- **Fermi GBM bursts** from HEASARC's TAP service (`fermigbrst`, name, ra, dec), frozen to names up to GRB261213999 as
+  in CBU run 7; the sha256 of the sorted (name, ra, dec) list checked against run 7's
+  (e1212f14640e2724a0267637ca426fd91d0c2cb4ebc6d136a93827a4d93e7546; if the archive has changed, the new hash recorded
+  and the run goes on). Not committed.
+- **Simulation**, seeded (20261214): 10⁶ uniform directions for the referees, 4·10⁶ for the cells' shape and fill.
+- **Edge points**, seeded: for each grid and resolution, 4,000 edge crossings found by bisection in arb (a random
+  direction and a nearby one in another cell, the great-circle segment between them bisected to 2⁻¹⁰⁰ against the
+  referee), then points at angular offsets δ = 2⁻ᵏ, k = 20 to 60, on both sides, each rounded to a float64 vector.
+
+## Part H: the referees and the code
+
+- **H1.** A numpy reproduction of HEALPix's `vec2pix` and `ang2pix` in RING order (Górski's formulas, with the library's
+  pole refinement from sin θ where |z| > 0.99), written to count its calls, agrees with healpy on all 10⁶ simulated
+  directions and the 4,441 bursts at both resolutions, 0 disagreements.
+- **H2.** Each grid's float64 cell (healpy for HEALPix; the word for the SHV) agrees with its referee on the 10⁶ simulated
+  directions at both resolutions, 0 off, with those undecided or within 10⁻¹⁰ rad of an edge reported.
+- **H3.** The word's cells are equal-area exactly: E1 of CBU run 7 (1 − (1 + q_j)^(−½) = j/K_r at the rational edges)
+  checked in SymPy at K_r = 3 and 12, and the bit cycle's bins equal angles (H2's agreement with the atan2 referee).
+  HEALPix's by its construction (Górski et al., cited, not re-derived). Both checked by a χ² of the 4·10⁶ simulated
+  directions over the cells: p > 0.001 for each grid at each resolution.
+- **Kill KHPH:** any of H1 to H3 fails. (This kills the run's code, not a prediction about the routes.)
+
+## Part D: the bursts
+
+- **D1.** Each grid's cell for every burst agrees with its referee, 0 off at both resolutions (bursts within 10⁻¹⁰ rad
+  of an edge reported; run 7 found 4 at its 64 cells).
+- **D2.** At 48 cells both grids' counts are consistent with an even sky at p > 0.01 (χ² on 47 df), as run 7's 64 were
+  (p = 0.19); GBM's exposure is uneven, so this is reported as a prediction and is not a kill.
+- **Kill KHPD:** D1 fails for either grid.
+
+## Part C: calls per point
+
+Calls are counted by wrapping numpy's sqrt, the trigonometric and inverse trigonometric functions, exp, log and hypot,
+as in CBU run 7, on the counting reproduction of H1 for HEALPix and on the word.
+- **C1, from a vector** (the direction held as a pair or a triple, not normalised): the word 0 calls a point. HEALPix's
+  `vec2pix`: one root for |v|, one atan2 for φ, one root in the polar caps (|z| > 2/3, a third of the sphere) and one
+  more for sin θ near the poles (|z| > 0.99, 1%): predicted 2.30 to 2.40 a point on the bursts and on the simulation.
+- **C2, from the catalog's angles** (RA, Dec): HEALPix's `ang2pix` needs z = cos θ (one call), the cap's root and the
+  pole's sin θ: predicted 1.30 to 1.40 a point. The word needs the vector first: 4 calls a point (cos and sin of each
+  angle, as in run 7), then none.
+- So from vectors the SHV needs fewer calls, from the catalog's angles HEALPix does; the cost moves to whoever converts.
+- **Kill KHPC:** the word's count from vectors not 0, or either HEALPix count outside its predicted band.
+
+## Part F: float64 depth at the edges
+
+For each grid, resolution and offset δ = 2⁻ᵏ, the number of edge points whose float64 cell differs from the referee's
+(the referee decided). The depth is k_f − 1, where 2^(−k_f) is the largest offset with any mismatch (a grid that never
+errs at k ≤ 60 has depth ≥ 60). HEALPix's errors come from |v|, atan2 and the products near its edges, a few ulps; the
+word's from the divisions and q's sum, a few ulps, and in the bearing from the doublings, each about doubling the error
+in the angle (CBU run 6: half a bit lost a doubling in the share, here up to a bit near the edge).
+- **F1.** Every grid's depth is at least 46 bits at both resolutions (mismatches only within 2⁻⁴⁶ rad ≈ 1.4·10⁻¹⁴ of an
+  edge, thousands of times finer than any catalog position).
+- **F2.** At 48 cells, where the word does no doubling, the word's depth is within 3 bits of HEALPix's.
+- **F3.** At 3072 cells the word loses at most 6 bits to its own 48-cell depth (four doublings), and is within 6 bits of
+  HEALPix's 3072-cell depth.
+- **Kill KHPF:** any of F1 to F3 fails.
+
+## Part S: the cells' shape
+
+From the 4·10⁶ simulated directions, for each cell: its mean direction and the largest angle from it to a member; the
+ratio r = that angle / √Ω, Ω = 4π/N the cell's solid angle. A square cell has r ≈ 0.71, a long wedge more. HEALPix was
+designed for cells of nearly one shape; the word's bearings are equal at every ring, so near each face's pole its cells
+are wedges from the pole outward (at K_r = 12, K_a = 128 the first ring reaches θ = arccos(11/12) ≈ 23.6° with wedges
+2.8° wide, r ≈ 4).
+- **S1.** HEALPix's largest r is at most 1.0 at both resolutions.
+- **S2.** The word's largest r is at most 1.3 at 48 cells and at least 3 at 3072 cells.
+- **Kill KHPS:** S1 or S2 fails.
+- This is the cost of an igloo with equal bearings in every ring. An igloo whose rings carry different numbers of
+  bearings (powers of two, chosen to keep cells square) is also root-free: any rational cumulative share c gives a
+  rational edge q = 1/(1 − c)² − 1. It is noted for a later run, not built here.
+
+## What it would and would not show
+
+It would set two equal-area grids side by side on the same 4,441 bursts and the same edges: both exact against their
+referees, both deep in float64 far past any catalog's precision, the word with no call from a vector and four from the
+catalog's angles, HEALPix two or three from a vector and one or two from angles, and HEALPix's cells near-square where
+the word's equal bearings make wedges near the poles. It would place the seam by kind (R1612): a need (the word needs
+no angle, HEALPix needs z and φ), a number of calls, and a shape, the DHV's win. It is a reproduction: the word is an
+igloo grid (Crittenden and Turok 1998) by the hat-box theorem (Archimedes), and HEALPix is Górski et al.'s. It shows
+nothing of physics beyond the bursts' positions as directions; and it does not test HEALPix's other aims (nested
+hierarchy, fast spherical harmonics), which the word's rings, equal in z and in azimuth, could share but are not run.
+
+## Runs
 
 ### Run 1 (14 December 2026; Tom: "1 than 2"; `python3 runs/hpx/hpx.py`, output `runs/hpx/run1.txt`): KHPH killed, by H2, a fault in the script; stopped by hand there
 
