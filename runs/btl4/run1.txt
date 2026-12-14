@@ -1,0 +1,83 @@
+BTL run 4: the fairer race (plans/btl4-plan.md)
+readers as frozen: gear delta0 {3: 0.02865, 4: 0.03636}; log tables K = 16, 64, 128 at tau 30.8425; log filter tau 30.8425; geared filter gamma0 {3: 0.021136, 4: 0.026005}; jumps [1, -1, 5, -5, 10, -10] x 6, 3000 apart; seed 20261216, masks 20261217
+
+LIGO 1258000000: H1 sha256 1de4aa92ace306652da8c9d2143f37fd0a8142df9a37e5722705858b09ebbe45
+LIGO 1258000000: L1 sha256 80c78cc647010480fea23b078f68b8b9cad945f477f783dfa481200c6fe435dc
+LIGO: 2080768 slopes |L/H| (whitened as FWD, IQR-scaled)
+LIGO: 2080768 slopes, median m = 0.99833
+  masks: half drops 0.4994 of frames, bursts 0.1712
+  shuffled:
+    reader              steady RMS  99th |e|   first hit 1, 5, 10 dec    settle 1, 5, 10 dec     peak overshoot 1, 5, 10
+    gear m=3            0.2063     0.5531      46.5   25.5   34.0      21.5   23.5   27.5     0.48  2.65  6.16
+    gear m=4            0.2042     0.5354      54.0   27.5   28.0      32.0   25.0   32.5     0.47  1.89  1.09
+    log K=16            0.2024     0.5205      61.5  158.5  269.0      31.5  122.0  229.0     0.48  0.49  0.51
+    log K=64            0.2076     0.5365      63.5  143.0  218.5      31.0  102.0  177.5     0.49  0.53  0.52
+    log K=128           0.2076     0.5359      63.5  132.5  200.5      31.0   93.5  160.0     0.46  0.53  0.52
+    log filter          0.2079     0.5376      63.0  117.5  139.5      30.5   79.5  104.0     0.46  0.57  0.50
+    gfilter m=3         0.2066     0.5485      41.5   34.5   19.0      17.0   21.0   14.5     0.49  0.67  0.91
+    gfilter m=4         0.2060     0.5388      46.0   49.5   19.0      20.0   23.5   17.0     0.46  0.59  0.63
+    gear m=4 half       0.2050     0.5222     118.0   57.0   61.5      72.5   59.5   67.0     0.47  1.82  1.63
+    log filter half     0.2105     0.5306     120.0  207.5  264.5      72.5  162.5  226.0     0.47  0.38  0.38
+    gfilter m=4 half    0.2053     0.5195      94.5   55.0   44.5      47.0   36.5   51.0     0.41  0.42  0.46
+    log K=128 half      0.2097     0.5365     117.5  250.0  392.0      74.0  185.0  334.5     0.46  0.37  0.35
+    gear m=4 bursts     0.2098     0.5454      52.5   32.0   28.0      59.5   28.0   31.0     0.47  1.97  0.83
+    log filter bursts   0.2174     0.5546      79.5  138.0  140.5      38.5   97.5  104.0     0.43  0.57  0.50
+    gfilter m=4 bursts  0.2169     0.5619      51.0   60.0   19.0      20.5   38.0   17.0     0.44  0.58  0.64
+    log K=128 bursts    0.2172     0.5556      79.5  148.0  200.5      38.5  106.0  161.0     0.43  0.53  0.51
+    P1 (steady within 10% of 0.200): log K=64 1.038, log K=128 1.038, gfilter m=3 1.033, gfilter m=4 1.030  holds
+    P2 (K slots' first hit at 5, 10 dec over 3x gear m=4's and over the filter's): log K=64 5.20, 7.80x gear, 1.22, 1.57x filter; log K=128 4.82, 7.16x gear, 1.13, 1.44x filter  holds
+    P3 (geared filter's hit and settle at 5, 10 dec under half the filter's, at most 1.5x the gear's): m=3 filter 0.29, 0.14, 0.26, 0.14 gear 1.35, 0.56, 0.89, 0.53; m=4 filter 0.42, 0.14, 0.30, 0.16 gear 1.80, 0.68, 0.94, 0.52  KILLED
+    P4 (overshoot at 10 dec: gfilter m=3 < 1.2 and under half gear m=3's, m=4 < 1.0): 0.91 (gear 6.16), 0.63 (gear m=4 1.09)  holds
+    P5 (99th within 10% of the filter's 0.5376): log K=64 0.998, log K=128 0.997, gfilter m=3 1.020, gfilter m=4 1.002  holds
+    P6 (half dropped: first hit 5, 10 dec 1.4-2.8x unbroken; steady within 10%): gear m=4 2.07, 2.20, 1.025; log filter 1.77, 1.90, 1.052; gfilter m=4 1.11, 2.34, 1.027; log K=128 1.89, 1.96, 1.048  KILLED
+    P7 (bursts: steady within 10%; gear m=4 and gfilter m=4 at 10 dec under half the filter's 140.5): gear m=4 1.049, log filter 1.087, gfilter m=4 1.084, log K=128 1.086; 28.0, 19.0  holds
+  time order (reported, no prediction):
+    reader              steady RMS  99th |e|   first hit 1, 5, 10 dec    settle 1, 5, 10 dec     peak overshoot 1, 5, 10
+    gear m=3            0.2120     0.5730      37.5   29.0   32.0      23.0   29.5   30.0     0.68  2.65  6.13
+    gear m=4            0.2102     0.5454      55.5   24.5   28.5      26.0   27.0   36.5     0.59  2.19  2.27
+    log K=16            0.2034     0.5204      66.5  163.0  266.5      38.0  127.0  228.5     0.50  0.47  0.51
+    log K=64            0.2080     0.5330      74.5  147.5  204.0      36.5  108.5  170.5     0.51  0.48  0.54
+    log K=128           0.2085     0.5321      68.5  147.0  186.5      38.0   98.5  152.5     0.51  0.48  0.54
+    log filter          0.2090     0.5330      68.0  133.0  132.5      37.5   76.0   92.5     0.50  0.48  0.55
+    gfilter m=3         0.2094     0.5628      28.0   25.5   20.5      16.5   14.5   16.0     0.58  0.75  0.70
+    gfilter m=4         0.2099     0.5456      44.0   20.5   26.5      19.0   16.5   22.0     0.58  0.56  0.64
+
+KiDS G9: rows 0-599999 sha256 91d89ea8ed066e7e82c436ce087f96c3369adda29ede7aa97226111687290020
+KiDS: kept 598791 (weight > 0, fitclass = 0), 1130 dropped for an exact 0; 597661 slopes |e2/e1|
+KiDS: 597661 slopes, median m = 1.00188
+  masks: half drops 0.4994 of frames, bursts 0.1910
+  shuffled:
+    reader              steady RMS  99th |e|   first hit 1, 5, 10 dec    settle 1, 5, 10 dec     peak overshoot 1, 5, 10
+    gear m=3            0.2047     0.5549      66.5   27.0   46.5      32.0   23.0   29.0     0.53  2.84  6.09
+    gear m=4            0.2032     0.5454      69.5   27.5   29.0      35.0   24.5   31.0     0.53  0.82  1.69
+    log K=16            0.1967     0.5085      71.5  158.5  262.0      32.5  121.5  225.0     0.53  0.55  0.46
+    log K=64            0.1999     0.5133      69.5  132.0  214.5      32.0   99.5  174.0     0.51  0.54  0.51
+    log K=128           0.2001     0.5118      69.5  129.0  191.0      33.0   93.0  157.5     0.51  0.55  0.51
+    log filter          0.2003     0.5127      71.0  115.0  134.0      33.5   77.5   99.0     0.52  0.54  0.52
+    gfilter m=3         0.1984     0.5199      43.5   18.0   18.5      18.0   16.0   14.5     0.50  0.58  0.67
+    gfilter m=4         0.1983     0.5133      53.5   20.0   39.0      21.5   16.5   16.5     0.48  0.64  0.57
+    gear m=4 half       0.2073     0.5554      94.0   58.0   62.0      50.0   72.5   65.5     0.45  1.84  4.43
+    log filter half     0.2076     0.5389     136.0  233.0  273.0      82.5  179.5  218.5     0.40  0.43  0.46
+    gfilter m=4 half    0.2066     0.5333      72.5   87.0   47.5      42.0   42.0   43.0     0.49  0.45  0.65
+    log K=128 half      0.2071     0.5359     138.0  256.0  374.5      83.5  203.5  332.5     0.39  0.43  0.44
+    gear m=4 bursts     0.2039     0.5354      90.0   31.5   29.0      42.5   25.0   31.0     0.47  1.38  2.01
+    log filter bursts   0.2017     0.5108      86.5  140.5  140.0      39.5   92.0  103.5     0.50  0.54  0.51
+    gfilter m=4 bursts  0.1999     0.5075      83.0   22.0   46.5      32.0   17.0   16.5     0.48  0.64  0.54
+    log K=128 bursts    0.2011     0.5094      85.0  149.0  211.5      39.5  112.5  160.5     0.49  0.55  0.49
+    P1 (steady within 10% of 0.200): log K=64 0.999, log K=128 1.001, gfilter m=3 0.992, gfilter m=4 0.991  holds
+    P2 (K slots' first hit at 5, 10 dec over 3x gear m=4's and over the filter's): log K=64 4.80, 7.40x gear, 1.15, 1.60x filter; log K=128 4.69, 6.59x gear, 1.12, 1.43x filter  holds
+    P3 (geared filter's hit and settle at 5, 10 dec under half the filter's, at most 1.5x the gear's): m=3 filter 0.16, 0.14, 0.21, 0.15 gear 0.67, 0.40, 0.70, 0.50; m=4 filter 0.17, 0.29, 0.21, 0.17 gear 0.73, 1.34, 0.67, 0.53  holds
+    P4 (overshoot at 10 dec: gfilter m=3 < 1.2 and under half gear m=3's, m=4 < 1.0): 0.67 (gear 6.09), 0.57 (gear m=4 1.69)  holds
+    P5 (99th within 10% of the filter's 0.5127): log K=64 1.001, log K=128 0.998, gfilter m=3 1.014, gfilter m=4 1.001  holds
+    P6 (half dropped: first hit 5, 10 dec 1.4-2.8x unbroken; steady within 10%): gear m=4 2.11, 2.14, 1.037; log filter 2.03, 2.04, 1.038; gfilter m=4 4.35, 1.22, 1.033; log K=128 1.98, 1.96, 1.035  KILLED
+    P7 (bursts: steady within 10%; gear m=4 and gfilter m=4 at 10 dec under half the filter's 140.0): gear m=4 1.019, log filter 1.008, gfilter m=4 0.999, log K=128 1.005; 29.0, 46.5  holds
+
+Verdicts:
+  P1: LIGO holds, KiDS holds
+  P2: LIGO holds, KiDS holds
+  P3: LIGO KILLED, KiDS holds
+  P4: LIGO holds, KiDS holds
+  P5: LIGO holds, KiDS holds
+  P6: LIGO KILLED, KiDS KILLED
+  P7: LIGO holds, KiDS holds
+Kill KB4 (P2 or P3 failing on either stream): KILLED

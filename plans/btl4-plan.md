@@ -119,3 +119,32 @@ If KB4 is killed by P2, levels do buy slew on the measured slopes. If it is kill
 carry to them, and run 3's lead stands.
 
 ## Runs
+
+- **Run 1** (14 Dec 2026, Tom: "run btl 4"; `runs/btl4/btl4.py`, output `runs/btl4/run1.txt`). Kill KB4 **killed**, by
+  P3 on LIGO alone: one ratio of sixteen outside its band. P2 holds on both streams; P1, P4, P5 and P7 hold; P6 killed on
+  both.
+  - P1: steady RMS 1.030 to 1.038 of 0.200 (LIGO, where every reader sits 3–4% high, the filter 1.040), 0.991 to 1.001
+    (KiDS).
+  - P2: at five and ten decades log K = 64 and K = 128 first hit 4.7 to 7.8 times gear m = 4's and 1.12 to 1.60 times the
+    filter's. LIGO ten decades: K = 128 200.5 cycles, K = 64 218.5, K = 16 269, the filter 139.5, gear m = 4 28. Levels
+    do not buy back slew.
+  - P3: every geared filter's first hit and settle at five and ten decades under half the plain filter's (0.14 to 0.42),
+    and its settle 0.50 to 0.94 of the gearshift's at the same m on both streams. Its first hit at five decades on LIGO
+    was 49.5 cycles at m = 4 against the gearshift's 27.5 (1.80, the band 1.5) and 34.5 at m = 3 against 25.5 (1.35); on
+    KiDS 0.40 to 1.34. Killed on LIGO by the m = 4 first hit at five decades. The calibration had shown that cell's
+    spread the widest of the geared filter's (31 ± 11).
+  - P4: overshoot at ten decades 0.91 and 0.63 in ln (LIGO, m = 3 and 4), 0.67 and 0.57 (KiDS), against the gearshift's
+    6.16 and 1.09, 6.09 and 1.69.
+  - P5: 99th percentile 0.997 to 1.020 of the filter's.
+  - P6: gear m = 4, the log filter and K = 128 under half the frames dropped at 1.77 to 2.20 times their unbroken first
+    hits, steady within 5.2%. The geared filter's ratios fell outside: 1.11 and 2.34 (LIGO), 4.35 and 1.22 (KiDS), its
+    first hit at five decades again the unsteady cell (KiDS 87 cycles under gaps against 20 unbroken). Killed on both.
+  - P7: under bursts steady within 8.7%; at ten decades gear m = 4 28 and 29 cycles, the geared filter 19 and 46.5,
+    against the filter's 140.5 and 140.
+  - LIGO in time order (no prediction): steady RMS 0.203 to 0.212; ten decades gear m = 4 28.5, geared filter m = 4 26.5,
+    K = 128 186.5, the filter 132.5; overshoot at ten decades gear m = 4 2.27, geared filter 0.64.
+  - The reading, beside the kill: levels do not buy slew (P2); the filter given the gearshift's gear crosses five and ten
+    decades in under half the plain filter's time, settles faster than the gearshift in every case, and overshoots a
+    fifth to a tenth as far. Its first arrival in the band at five decades is the least steady of its numbers and was
+    slower than the gearshift's on LIGO. Run 3's lead survives the fairer race only in that one cell and in cost (one bit
+    and no transcendental call a cycle, against a float and one ln).

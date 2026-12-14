@@ -1036,3 +1036,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   bursts of 200), calibrated before any data in `runs/btl4/predict.py` (readers of runs 2 and 3 taken by name;
   `slots_run`, `gear_gap`, `gfilt_run`, `logf_gap`, `masks`; output `predict.txt`). Seed 20261216. Predictions P1–P7,
   kill KB4. SPN "The BTL run 4 plan". Nothing run on data.
+  BTL run 4 (14 Dec 2026, Tom: "run btl 4"): `runs/btl4/btl4.py` (BIT's loaders taken by name; predict.py imported,
+  its readers, masks and scores), output `runs/btl4/run1.txt`, recorded under the plan's Runs, the runs file §15 and
+  SPN "BTL run 4". Kill KB4 killed by P3 on LIGO (the geared filter's five-decade first hit 1.80 times the
+  gearshift's); P2 holds (levels do not buy slew); P6 killed on both streams; the geared filter settles faster than
+  the gearshift and overshoots a fifth to a tenth as far. The papers' R1627 passages not yet updated.
