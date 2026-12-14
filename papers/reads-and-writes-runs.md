@@ -723,3 +723,21 @@ slots read bit by bit by the doubling, s ↦ 2s/(1 − s²) below the corner and
   - Depth: the first wrong index among 10⁵ at m = 39, the share doubling a bit (1.97), 25% wrong at m = 55, about
     2^(m − 57).
 
+## 18. From the central hypothesis: the bit's cycle, uniqueness and the tie (CBU run 2)
+
+`plans/cbu2-plan.md`, `runs/cbu2/cbu2.py`, `runs/cbu2/run1.txt`; SPN "CBU run 2". Predictions first.
+
+- Run 1 (14 Dec 2026, Tom: "run cbu2"): KC2C not killed; KC2A killed by two quadrature tolerances, with every identity
+  exact; C6′'s last clause killed.
+  - The doubling squares the Cayley variable, w(T₂) = w² exactly, so an invariant law's moments satisfy m_n = m_{2n}.
+    Five starts' m₂ fell as predicted: doubly exponentially for two Cauchy mixtures, as 2^(−2j) for Bayes–Laplace and
+    the posit, as 2^(−j/2) for Jeffreys, all below 10⁻³ by j = 18.
+  - The quadrature checks fell short on Jeffreys (24 digits against 30) and on one mixture (18 against 25).
+  - The argument is classical: Chin, Jung and Markowsky 2019, Lemma 6.
+  - The posit's Pareto is Bayes–Laplace carried by the corner's Möbius map (seen at six points).
+  - With the tie named (a value on an edge goes up), the table-free reader matches BIT run 1 exactly on LIGO and KiDS,
+    every index, count and deficit: run 1's kill was the tie alone.
+  - Depth: first wrong index among 10⁵ at m = 41; 90% wrong first at m = 60; 98% at 62.
+  - Prior art: Aaronson 1978 and Lindstrom 2019 read in full; Letac 1977 second-hand. The assembly not found in seven
+    searches.
+
