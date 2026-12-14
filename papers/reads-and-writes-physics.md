@@ -2779,12 +2779,13 @@ QFC, PRH, TWB; measured: Cassini, the ephemerides, the double pulsar; the assess
 
 *Where the SHV is the preferred path* (R1627; Tom: "seems that the latest results already show that shv is preferred derivation path for some things,", then "Yes, record it"). The series' assessment, each part
 measured. The SHV is the preferred path wherever directions are computed, estimated from data, or given their even
-weight; it ties everywhere else checked, but for one number: after a jump in scale the DHV's log-domain filter
-recovers faster than a one-bit loop, a read of up to 16 slots or the turn's rational score (BTL, runs 1 and 2), the first
-number checked that favours the DHV.
+weight; it ties everywhere else checked, but for two numbers that favour the DHV: after a jump in scale its log-domain
+filter recovers faster than a one-bit loop, a read of up to 16 slots or the turn's rational score, 1.3 to 2 times as fast as the
+best of them at five and ten decades, alike at one (BTL, runs 1 and 2); and the octant's smooth total and payloads reach float64 in 7 nodes a dimension in spherical coordinates against 12 and 13 in the root-free charts, paying one to four transcendental calls a node for the fewer nodes (OCT).
 - **Computing with directions.** Pairs and tangent addition in place of angles: fewer transcendental calls and better
   float accuracy, exact on integer turns (SHX, SHS, PSV, VSK, the drone); the pool and swarm engines are built on it
-  (R1604). Preferred in practice. [simulation, exact]
+  (R1604). Preferred in practice. For a smooth total over the octant the angle's chart needs fewer nodes, 7 a dimension
+  against 13 in the half-slope chart, which needs no call (OCT): calls against nodes, a trade. [simulation, exact]
 - **Estimating from heavy-tailed or directional data.** The median at the corner holds where the carried mean fails
   (SHS, PLX, R1609); a direction taken from two parts carries the turn's weight (FWD, on LIGO and KiDS). The right
   estimator, not only an equivalent one. [exact, data]
@@ -2799,7 +2800,7 @@ measured to be easier to work; in nonlinear gravity (PRH, TWB) its method has no
 is still empty), so the preference is in cost, robustness and clarity at the sizes measured, never a claim that the DHV
 gets a number wrong.
 
-*Where the DHV is the route used.* One number checked came out better by its route, recovery after a jump in scale (BTL); otherwise none has, which does not mean the DHV is never the route taken. It is, wherever a figure must be held whole: nonlinear gravity (PRH and TWB worked with the whole-sphere Green's function, both hemispheres summed); a share of a declared whole (E/(2π), a fraction of π/2); a carried average (VSK's order parameter, a mean over thousands of steps); and mass, which needs both hemispheres and a scale (R1640, R1641). It is also the faster route where a read of fewer bits pays in slew: after a jump in scale the log-domain filter, reading the error's size, recovers as fast as a one-bit loop at one decade and nearly four times as fast at ten, faster than the turn's rational score, and twice as fast as a read of 16 slots spending them on slew (BTL run 2), while at rest the one-bit loop ties it and the rational score is 10% tighter (BTL). Those are where a run can most usefully test the SHV against it, rather than where the two already tie.
+*Where the DHV is the route used.* Two numbers checked came out better by its route, recovery after a jump in scale (BTL) and the node count of a smooth integral in space (OCT); otherwise none has, which does not mean the DHV is never the route taken. It is, wherever a figure must be held whole: nonlinear gravity (PRH and TWB worked with the whole-sphere Green's function, both hemispheres summed); a share of a declared whole (E/(2π), a fraction of π/2); a carried average (VSK's order parameter, a mean over thousands of steps); and mass, which needs both hemispheres and a scale (R1640, R1641). It is also the faster route where a read of fewer bits pays in slew: after a jump in scale the log-domain filter, reading the error's size, recovers as fast as a one-bit loop at one decade and nearly four times as fast at ten, faster than the turn's rational score, and twice as fast as a read of 16 slots spending them on slew (BTL run 2), while at rest the one-bit loop ties it and the rational score is 10% tighter (BTL). Those are where a run can most usefully test the SHV against it, rather than where the two already tie.
 
 *Searched for, 10 December: who takes the π-free path, and why* (Tom: "so a physicist uses shv, but they dont identify
 it as shv.   what is going on here,?", then "yes, run the search.   look for how they might have gone with the Pi version
