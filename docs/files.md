@@ -998,3 +998,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   killed, M1–M6 hold on both streams: rest within 3.5%, recovery within 20% (one decade early, 0.81–0.97), score K =
   16 at the rational score's RMS, the log table's ten decades 259 cycles at K = 16 against the log filter's 127 and
   151; no call and no root a cycle.
+  BTL run 2, applied (14 Dec 2026, Tom: "proceed with paper updates"): the physics paper takes the run in §9 (a
+  paragraph after BTL run 1's), §11 (the one-decade recoveries early, under "One bit after a jump"), §13.2's row (K
+  buys efficiency or slew; the DHV faster after a jump at every K measured), §13.3, the SHV-preferred and DHV-route
+  paragraphs, and Code and data. *Reads and Writes* takes it after BTL run 1's paragraph, and its R1627 paragraphs now
+  name the one number favouring the DHV in place of "nothing checked favours the DHV"; CLAUDE.md's R1627 line the
+  same. SPN "BTL run 2, applied".
