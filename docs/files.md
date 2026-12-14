@@ -1177,3 +1177,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   S's exact digits the slow step), `cns2.py` (run 2: A3 on the seconds thumb to n = 32, a minute), `run1.txt`,
   `run2.txt`. KCNS, KCNR not killed; KCNA killed, KCNA2 not killed. Applied the same day: part 1, the physics paper,
   essays 1 and 16 and the README, CLAUDE.md's R1649 line. Runs §24, SPN "CNS runs 1 and 2".
+  The number system consolidated (14 Dec 2026, Tom: "1 than 2"): part 1's four passages on the read's arithmetic made
+  one, "The Cauchy as a number system"; the physics paper's §9 paragraphs, essays 1 and 16 and the README the same.
+  SPN "The number system consolidated".
