@@ -319,7 +319,8 @@ memory, so the hold depends on the path, and the overshoot is that memory showin
 
 [§11] warns that the advantage halves each time the race is made fairer, and the 4–5× was not raced at a matched bill:
 the filter carried one value and no gear. BTL run 4 ran the two fairer races (§10, item 5): the advantage shrank as [§11]
-says, to one cell and the gearshift's cost.
+says, to one cell and the gearshift's cost; BTL run 5 matched the read as well, and the slot reader with a gear
+recovered at the geared filter's pace.
 
 ## 7. The corner as a landmark
 
@@ -553,6 +554,11 @@ To these, OFS's frame adds a fourth:
    decades on LIGO was 1.8 times the gearshift's, the kill. As [§11] found, the advantage shrank when the race was made
    fair: the gearshift keeps its cost, one bit and no transcendental call a look, against a float and a logarithm. Across
    gaps the held gear carried nothing: the gearshift lost only the frames dropped.*
+   *Read by the read–write cycle, which this paper predates, run 4 had matched the write and not the read: the filter
+   read a float and its logarithm to the gearshift's one bit. BTL run 5 (`plans/btl5-plan.md`) matched both, a gear
+   and 128 Cauchy slots read with no transcendental call, and recovered at the geared filter's pace, as far past the
+   target on LIGO and unresolved on KiDS (killed there by its bands). Recovery after a jump goes to memory in the
+   write and capacity in the read, whichever rule holds.*
 
 What the paper is, in one sentence:
 

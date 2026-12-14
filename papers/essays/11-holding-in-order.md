@@ -327,6 +327,11 @@ far. Its first arrival after a five-decade jump on the LIGO data was the one num
 killed the plan's prediction. What the one-bit hold keeps is its cost: one question and no logarithm a look, against a
 full number and a logarithm. The advantage shrank as §7's did when the race was made fair. Through dropped looks, with
 everything held, the hold lost only the looks it missed.
+But the filter had also been reading more each look: a full number and its logarithm, where the hold asked one question.
+A last run matched that too, giving the hold the same memory and 128 answers a look, still with no logarithm. It then
+recovered at the filter's pace on both sets of data, and overshot as little on LIGO's; on the galaxies' it overshot
+more, within a spread so wide that twelve jumps could not settle it, and the plan's prediction was killed there by a
+hair. Recovery after a jump goes to memory in the step and to how much each look takes in, whoever does the holding.
 
 ---
 

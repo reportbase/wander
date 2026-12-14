@@ -1061,3 +1061,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   run 5". Kill KB5 killed by Q2 on KiDS (a first hit faster than its band; overshoot 0.601 above, band 0.6); Q2 holds
   on LIGO; Q4 killed on KiDS. The slot reader recovers at the geared filter's pace with no transcendental call;
   overshoot equal on LIGO, unresolved on KiDS. The papers' R1627 passages not yet updated.
+  BTL run 5, applied (14 Dec 2026, Tom: "yes"): CLAUDE.md's R1627 line, *Reads and Writes*, the physics paper (§9,
+  §13.2's row, §13.3, the SHV-preferred and DHV-route paragraphs, Code and data), essays 1, 11 and 40 and *The Unit
+  Rule* (§6, §10 item 5): one number favours the DHV (OCT's nodes); recovery after a jump goes to memory in the write
+  and capacity in the read on either route. SPN "BTL run 5, applied".
