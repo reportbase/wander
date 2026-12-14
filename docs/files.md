@@ -1076,3 +1076,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `runs/cbu/run1.txt`, recorded under the plan and in the runs file §17. KCA, KCB not killed; KCC killed by the KiDS
   ties at s = 1 alone (the reader sends a tie up, BIT's count down); C4's k = 2 against k = 5 and C6's saturation
   clause killed. SPN "CBU run 1".
+  A bit's geometry (14 Dec 2026, Tom: "Yes—green-light Claude to write this into Part 1 of Reads and Writes and log it
+  in `SPN`."; R1646): *Reads and Writes* part 1, after R1645's paragraph: a bit as two poles, the chord the read's
+  frame, the Thales arc the DHV's drawing, and CBU run 1 as the weight's premise restated without an angle, still a
+  premise. Code and data names CBU; CLAUDE.md gains the R1646 line. SPN R1646 and "CBU run 1, applied: a bit's
+  geometry".
