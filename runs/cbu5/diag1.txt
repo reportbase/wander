@@ -1,0 +1,4 @@
+ds/dy, factored: (c**2 + 1)/(-c + y)**2
+what run 5 left for the wrap branch: 2*(c**2 - 2*c*y + y**2 - Abs(c**2 - 2*c*y + y**2))*Abs(1/(c**2 - 2*c*y + y**2))/(pi*(y**2 + 1))
+the same push with ds/dy as factored (no Abs): 0
+50 digits, 20 points with y < c: worst |push - half-Cauchy| = 1.34e-51

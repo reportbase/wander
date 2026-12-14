@@ -1,0 +1,70 @@
+CBU run 5
+
+Part A: the arithmetic, under no law
+A1 w(a (+) b) = w(a) w(b), no wrap: True
+A1 w(-1/t) = -w(t), the wrap: True
+A1 w(2s/((1-s)(1+s))) = w(s)^2: True
+A1 w((s - 1/s)/2) = -w(s)^2: True
+A1 w(T3) = w(s)^3: True
+A1 w(-1/T3) = -w(s)^3: True
+  A2 random rationals: 10000 pairs, 3 checks each: off the reference 0, within 1e-40 of an edge 0
+  A3 Bayes-Laplace: 10000 pairs, 3 checks each: off the reference 0, within 1e-40 of an edge 1
+  A3 Pareto: 10000 pairs, 3 checks each: off the reference 0, within 1e-40 of an edge 0
+  A3 Jeffreys: 10000 pairs, 3 checks each: off the reference 0, within 1e-40 of an edge 4
+
+Part I: the law the arithmetic leaves unchanged
+I1: the half-Cauchy pushed by s -> s (+) c, branch y >= c: True; branch y < c (the wrap): False
+I2 Bayes-Laplace: total variation from its push at c = tan(pi/8), 1, tan(3pi/8): 0.132909, 0.171571, 0.132909
+I2 Pareto: total variation from its push at c = tan(pi/8), 1, tan(3pi/8): 0.132909, 0.171571, 0.132909
+I2 Jeffreys: total variation from its push at c = tan(pi/8), 1, tan(3pi/8): 0.406667, 0.456224, 0.406667
+I2 Cauchy: total variation from its push at c = tan(pi/8), 1, tan(3pi/8): 5.66713e-38, 5.29185e-38, 6.67648e-38
+I2: Bayes-Laplace pushed by s -> s (+) 1 (the corner's turn) against Pareto, worst at seven points 9.9e-32: True
+
+Part C: a rival's exact byte capacity (edges tan(j pi / 512), 50 digits)
+  Cauchy: H = 8.0 bits; deficit 0.0 = unfairness 0.0 + total correlation 0.0
+  Bayes-Laplace: H = 7.967716899 bits; deficit 0.0322831 = unfairness 1.34e-51 + total correlation 0.0322831
+  Pareto: H = 7.967716899 bits; deficit 0.0322831 = unfairness 0.0 + total correlation 0.0322831
+  Jeffreys: H = 7.50163922 bits; deficit 0.498361 = unfairness 0.0 + total correlation 0.498361
+C1: Bayes-Laplace within 7.968 +- 0.002: True; Pareto equal to 1e-40 (off 1.1e-50): True
+C2: Jeffreys below Bayes-Laplace and within 7.0 to 7.9: True
+C3: every rival's unfairness below 1e-40 and the chain rule to 1e-40: True
+
+LIGO 1258000000: H1 sha256 1de4aa92ace306652da8c9d2143f37fd0a8142df9a37e5722705858b09ebbe45
+LIGO 1258000000: L1 sha256 80c78cc647010480fea23b078f68b8b9cad945f477f783dfa481200c6fe435dc
+LIGO: 2080768 slopes |L/H| (whitened as FWD, IQR-scaled)
+KiDS G9: rows 0-599999 sha256 91d89ea8ed066e7e82c436ce087f96c3369adda29ede7aa97226111687290020
+KiDS: kept 598791 (weight > 0, fitclass = 0), 1130 dropped for an exact 0; 597661 slopes |e2/e1|
+
+Part D: a byte on data (the 8-cycle reader, the tie named); Part M: mixed radices
+D1 LIGO: 2080768 slopes; bytes off the reference 0 (+ 0 within 1e-14 of an edge; 0 slopes that near a K = 256 edge); 0 exactly 1.0, in slot []; 0 transcendental calls, 0 square roots: True
+D2 LIGO: deficit 1.021e-04 (at most 0.00015; sampling bias 8.84e-05): True
+D3 LIGO: unfairness 4.940e-06, total correlation 9.717e-05; total correlation larger: True
+M LIGO K = 6 (2.3 and 3.2): off the reference 0 (+ 0 near an edge), other order off 0; 0 calls, 0 roots; deficit 1.207e-05 (band 1.02e-04): M1 True, M2 True, M3 True
+M LIGO K = 12 (2.2.3 and 3.2.2): off the reference 0 (+ 0 near an edge), other order off 0; 0 calls, 0 roots; deficit 1.226e-05 (band 1.04e-04): M1 True, M2 True, M3 True
+M LIGO K = 24 (2.2.2.3 and 3.2.2.2): off the reference 0 (+ 0 near an edge), other order off 0; 0 calls, 0 roots; deficit 1.691e-05 (band 1.08e-04): M1 True, M2 True, M3 True
+M LIGO K = 72 (2.2.2.3.3 and 3.3.2.2.2): off the reference 0 (+ 0 near an edge), other order off 0; 0 calls, 0 roots; deficit 3.283e-05 (band 1.25e-04): M1 True, M2 True, M3 True
+D1 KiDS: 597661 slopes; bytes off the reference 0 (+ 0 within 1e-14 of an edge; 0 slopes that near a K = 256 edge); 553 exactly 1.0, in slot [128]; 0 transcendental calls, 0 square roots: True
+D2 KiDS: deficit 6.744e-04 (at most 0.0007; sampling bias 3.08e-04): True
+D3 KiDS: unfairness 1.196e-05, total correlation 6.624e-04; total correlation larger: True
+M KiDS K = 6 (2.3 and 3.2): off the reference 0 (+ 0 near an edge), other order off 0; 0 calls, 0 roots; deficit 1.401e-05 (band 4.06e-04): M1 True, M2 True, M3 True
+M KiDS K = 12 (2.2.3 and 3.2.2): off the reference 0 (+ 0 near an edge), other order off 0; 0 calls, 0 roots; deficit 3.180e-05 (band 4.13e-04): M1 True, M2 True, M3 True
+M KiDS K = 24 (2.2.2.3 and 3.2.2.2): off the reference 0 (+ 0 near an edge), other order off 0; 0 calls, 0 roots; deficit 9.158e-05 (band 4.28e-04): M1 True, M2 True, M3 True
+M KiDS K = 72 (2.2.2.3.3 and 3.3.2.2.2): off the reference 0 (+ 0 near an edge), other order off 0; 0 calls, 0 roots; deficit 2.671e-04 (band 4.86e-04): M1 True, M2 True, M3 True
+
+A1: held
+A2: held
+A3: held
+I1: KILLED
+I2: held
+C1: held
+C2: held
+C3: held
+D1: held
+D2: held
+D3: held
+M1: held
+M2: held
+M3: held
+KC5A: not killed
+KC5I: KILLED
+KC5D: not killed

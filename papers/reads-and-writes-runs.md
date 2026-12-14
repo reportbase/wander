@@ -778,3 +778,21 @@ slots read bit by bit by the doubling, s ↦ 2s/(1 − s²) below the corner and
     λ = 100, 2.4 bits of deficit at K = 64. The stage is unchanged and the fill is the play's.
   - Three values a cycle: slot by 3s² < 1 and s² ≥ 3, the triple-angle map, w ↦ ±w³. It reads LIGO and KiDS at
     K = 3 to 81 with every index exact, no root and no call.
+
+## 21. From the central hypothesis: bytes on the Cauchy, and the arithmetic it leaves unchanged (CBU run 5)
+
+`plans/cbu5-plan.md`, `runs/cbu5/cbu5.py`, `runs/cbu5/run1.txt`, `runs/cbu5/diag1.py`; SPN "CBU run 5"; R1649.
+Predictions first.
+
+- Run 1 (14 Dec 2026, Tom: "run cbu5"): KC5A and KC5D not killed. KC5I killed in the script's letter: SymPy left I1's
+  wrap branch as (q − |q|)·|1/q| with q = (c − y)² expanded; the diagnostic shows it 0, and at 50 digits the push is
+  the half-Cauchy to 10⁻⁵¹.
+  - The arithmetic is exact under no law: on 10⁴ rational pairs, and on 10⁴ drawn from each rival, the byte of
+    a ⊕ b, 2 ⊗ a and 3 ⊗ a equals the share's, computed in fractions; symbolically w(a ⊕ b) = ±w(a)w(b).
+  - Adding a fixed slope leaves the half-Cauchy unchanged (5·10⁻³⁸ in total variation at 30 digits) and moves each
+    rival by 0.13 to 0.46; at c = 1 it carries Bayes–Laplace onto Pareto exactly.
+  - A rival's byte: Bayes–Laplace and Pareto 7.96772 bits, Jeffreys 7.50164, each bit fair, the whole deficit the bits
+    leaning on each other.
+  - LIGO and KiDS read by eight rational cycles: every byte exact against a 50-digit reference, no root or call;
+    deficits 1.0·10⁻⁴ and 6.7·10⁻⁴ bits, sampling biases 0.9·10⁻⁴ and 3.1·10⁻⁴, mostly total correlation. Mixed
+    radices (K = 6 to 72, either order) exact.
