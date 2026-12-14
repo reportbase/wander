@@ -69,7 +69,7 @@ The exact leans of C (bits; D_1, D_2, D_4, D_6 | D_6(1), D_6(2) | H_1):
 **The estimator's spread, measured first.** The catalogues are small (N = 4,441 and 1,637), so `model.py` drew 400
 seeded skies of N directions from each reference and read them exactly as the data will be read (tie-named float64
 cycle, depth 12, plug-in entropy with Miller–Madow). The drawn means and standard deviations are the bands below. At
-GBM's N, C's D_6 has sd 0.0078; at BATSE's, 0.0136. The deep depths carry the estimator's bias at these sizes: A's drawn
+GBM's N, C's D_6 has sd 0.0083; at BATSE's, 0.0136. The deep depths carry the estimator's bias at these sizes: A's drawn
 D_8 is +0.0037 at BATSE's N where the law's is 0. So only m = 1 to 6 are tested, against the drawn means, not the exact
 leans. FDC's L3 set a bound below the sampling noise; these bands are the noise, measured.
 
@@ -84,14 +84,14 @@ and said.
 - **G1, the predicted lean (C, BATSE, against the 4B exposure).** Every check within the band: D̂_6 near 0.1697
   (sd 0.0136), Ĥ_1 near 0.865 (sd 0.014), so a pass forgets about 0.13 bits short of a whole one.
 - **G2, the predicted lean (C, GBM, against EXP's shape at the measured quadrupole).** Every check within the band: D̂_6
-  near 0.1839 (sd 0.0078), Ĥ_1 near 0.853 (sd 0.0082).
+  near 0.1839 (sd 0.0083), Ĥ_1 near 0.853 (sd 0.0087).
 - **G3, the small lean (B, both).** Every check within the band of its sky (GBM at the measured quadrupole; BATSE's
   exposure).
 - **Reported, not predicted:**
   - C and B against the even sky and against EXP's full model;
   - D̂_7 and D̂_8;
   - whether BATSE's C sits nearer its exposure's lean (0.1695) than the even sky's (0.2086). The gap is 2.9 sd, so
-    noise alone would misplace it about one time in fifteen;
+    noise alone would misplace it about one time in fourteen;
   - each reading's quartiles.
 
 **Kills.**
