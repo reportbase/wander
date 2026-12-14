@@ -1202,3 +1202,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   fetches the bursts from HEASARC, not committed; about a minute), `run1.txt`. KEXM not killed (poles 1.33 the
   equator, south 0.93 the north, SAA 13 % of time); KEXD killed by D2 (the bursts' quadrupole +3.1σ from even, −3.0σ
   from the model: half the excess Earth blocking predicts). Runs §26, SPN "EXP run 1".
+  `plans/bxp-plan.md` (14 Dec 2026, Tom: "run the BATSE exposure test"): BXP's plan, before any script: the 1,637 4B
+  bursts against BATSE's published T(δ) (the 4B table, `4br_grossc.exposure`), and EXP's geometric model at BATSE's
+  orbit against the measured curve. Kills KBXE, KBXM. SPN "The BXP plan".
