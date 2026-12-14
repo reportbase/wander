@@ -1065,3 +1065,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   §13.2's row, §13.3, the SHV-preferred and DHV-route paragraphs, Code and data), essays 1, 11 and 40 and *The Unit
   Rule* (§6, §10 item 5): one number favours the DHV (OCT's nodes); recovery after a jump goes to memory in the write
   and capacity in the read on either route. SPN "BTL run 5, applied".
+  The CBU plan (14 Dec 2026, from Tom's specification): `plans/cbu-plan.md`, Cauchy–bit uniqueness and the root-free
+  iterative BIT reader. Part A exact (the family T_k = ks/(1 − s²), invariant C(0, √(k − 1)), A2 forcing k = 2; Boole
+  at k = 1; the rivals; reciprocal closure), Part B synthetic (the transition across k = 1, seed 20261219), Part C BIT
+  run 1's LIGO and KiDS slots read bit by bit with no table, root or call, and the precision ceiling (seed 20261220).
+  Two predictions changed from the specification before the run (k = 1 by the falling scale; C6's band from CHS C6′).
+  Kills KCA, KCB, KCC. SPN "The CBU plan". Nothing run.
