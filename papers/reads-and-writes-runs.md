@@ -813,3 +813,15 @@ Predictions first.
     KC5I fixed in a new run); C(0, 1) kept by tan(k·arctan s) for k = 2 to 5.
   - Float: a chain of n tangent additions errs by 0.156·2⁻⁵³·√n in the share (slope 0.506); after 10⁴ additions every
     one of 10⁴ chains is right to 37 bits, the median to 49.
+
+## 23. From the central hypothesis: a word on the plane, equal-area with no root (CBU run 7)
+
+`plans/cbu7-plan.md`, `runs/cbu7/cbu7.py`, `runs/cbu7/run1.txt`; SPN "CBU run 7"; R1649, R1564. Predictions first.
+
+- Run 1 (14 Dec 2026, Tom: "run cbu7"): KC7E, KC7N and KC7D not killed; every scored prediction held.
+  - Two slopes read separately are two fair bytes that lean: mutual information 0.0817 bits at the first bit (the
+    near square a third, not a quarter), 0.286 at four bits each.
+  - The plane's word: rings by q = ξ² + η² against rational edges (2K·j − j²)/(K − j)², bearings by η/ξ through the
+    bit cycle; every cell exactly 1/(K_r·K_a) of its face (SymPy), no root and no call to read.
+  - 4,441 Fermi GBM bursts: every word exact against a 50-digit reference; the 64 cells χ² p = 0.19; the rings p =
+    0.055, a pole-ward excess of a few per cent on both faces, untested as exposure.

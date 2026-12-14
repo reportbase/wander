@@ -1,0 +1,35 @@
+CBU run 7
+
+Part E: the word, exactly
+E1: 1 - (1 + q_j)^(-1/2) = j/K_r exactly at the rational edges q_j = (2Kj - j^2)/(K - j)^2, K_r = 2..16: True
+E2: each (ring, bearing) cell's 2D Cauchy mass per face = 1/(K_r K_a), K_r = 4, K_a = 8 and 16: True
+E3 (a simulation, a check of the code): 10^6 uniform directions, words off the reference 0 (+ 0 within 1e-10 of an edge); 64 cells chi^2 = 61.6 on 63 df, p = 0.527: True
+
+Part N: the naive word's lean (two bytes of |xi| and |eta|), 50 digits
+  m = 1: total 1.0; marginal cells each 1/2 to 1e-40: True; mutual information 0.08170416595 bits; cells ['0.33333333', '0.16666667', '0.16666667', '0.33333333']
+  m = 2: total 1.0; marginal cells each 1/4 to 1e-40: True; mutual information 0.1849011573 bits
+  m = 3: total 1.0; marginal cells each 1/8 to 1e-40: True; mutual information 0.2500937648 bits
+  m = 4: total 1.0; marginal cells each 1/16 to 1e-40: True; mutual information 0.2857808172 bits
+N1: m = 1 mutual information against (2/3) log2(4/3) + (1/3) log2(2/3) = 0.0817041659455: off 0.0: True
+N2: mutual information rising with m and below 0.5 at m = 4, marginals fair: True
+
+Part D: the Fermi GBM bursts
+  fetched 4441 rows; frozen to names <= GRB261213999: 4441 bursts; sha256 of the sorted (name, ra, dec) list e1212f14640e2724a0267637ca426fd91d0c2cb4ebc6d136a93827a4d93e7546
+D1: words off the 50-digit reference 0 (+ 4 within 1e-10 of an edge, reported); the writer's turn to vectors 17764 calls (4 a burst); the word after it 0 calls or roots: True
+D2: 64 cells, counts 49 to 90 (expected 69.4); chi^2 = 72.6 on 63 df, p = 0.1906: True
+D3 north: 2242 bursts; the near square's share 0.3559 (1/3 +- 0.03): True
+D3 south: 2199 bursts; the near square's share 0.3561 (1/3 +- 0.03): True
+D4: the 8 (face, ring) counts [595, 593, 544, 510, 591, 535, 530, 543] (expected 555.1); chi^2 = 13.8 on 7 df, p = 0.0551: True
+
+E1: held
+E2: held
+E3: held
+N1: held
+N2: held
+D1: held
+D2: held
+D3: held
+D4: held
+KC7E: not killed
+KC7N: not killed
+KC7D: not killed

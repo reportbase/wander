@@ -115,3 +115,37 @@ It would not show:
 - anything about nature (TCK).
 
 ## Runs
+
+### Run 1 (14 December 2026; Tom: "run cbu7"; `python3 runs/cbu7/cbu7.py`, output `runs/cbu7/run1.txt`): KC7E, KC7N and KC7D not killed; every scored prediction held
+
+- **E1: held.** 1 − (1 + q_j)^(−1/2) = j/K_r exactly at q_j = (2K·j − j²)/(K − j)², K_r = 2 to 16: the ring edges are
+  rational.
+- **E2: held.** Every (ring, bearing) cell holds exactly 1/(K_r·K_a) of its face, K_r = 4 with K_a = 8 and 16, SymPy.
+- **E3: held** (a simulation, a check of the code). 10⁶ uniform directions: every word equals the 170-bit reference
+  cell, none within 10⁻¹⁰ of an edge; the 64 cells χ² = 61.6 on 63 df, p = 0.53.
+- **KC7E: not killed.**
+- **N1: held.** At m = 1 the naive word's cells are 1/3, 1/6, 1/6, 1/3 and its mutual information 0.0817041659 bits,
+  equal to the closed form to the 50-digit floor.
+- **N2: held.** The two bytes' mutual information grows, 0.0817, 0.1849, 0.2501, 0.2858 bits at m = 1 to 4, each
+  slope's own cells fair to 10⁻⁴⁰. Two slopes read separately are two fair bytes that share more than a quarter of a
+  bit.
+- **KC7N: not killed.**
+- **D1: held.** 4,441 Fermi GBM bursts (all of the catalogue on 14 December; sha256 of the sorted (name, ra, dec) list
+  `e1212f14640e2724a0267637ca426fd91d0c2cb4ebc6d136a93827a4d93e7546`): every word equals the 50-digit reference, 4
+  bursts within 10⁻¹⁰ of an edge reported and set aside (the catalogue's positions are given to four decimals of a
+  degree, so some sit on round bearings); 17,764 calls in the writer's turn of RA and Dec to vectors, 0 calls or roots in
+  the word.
+- **KC7D: not killed.**
+- **D2: held.** The 64 cells hold 49 to 90 bursts against 69.4; χ² = 72.6 on 63 df, p = 0.19.
+- **D3: held, at the edge of its band.** The near square holds 0.3559 of the north face and 0.3561 of the south, against
+  1/3 ± 0.03: about 2.2 standard errors high on each face.
+- **D4: held, narrowly.** The (face, ring) counts are 595, 593, 544, 510 north and 591, 535, 530, 543 south (ring 0 at
+  the pole), against 555.1; χ² = 13.8 on 7 df, p = 0.055. Both faces have more bursts near the poles than near the
+  equator, which also lifts D3's near square; whether this is GBM's exposure (the catalogue's own account) was not
+  tested here.
+
+What it shows: two slopes are not two bytes, and the plane has a word of its own, (face, ring by q against rational
+edges, bearing by η/ξ through the bit cycle), equal-area on the sphere with independent parts, read with no root, no
+call and no table of irrational edges; measured burst directions land in it exactly, and fill its cells evenly within
+χ², with a pole-ward excess of a few per cent at p = 0.055 in the rings.
+
