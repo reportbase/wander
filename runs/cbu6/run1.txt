@@ -1,0 +1,49 @@
+CBU run 6
+
+Part S: the structure
+S1: 10^4 random rational triples, exact: failures {'zero': 0, 'inverse': 0, 'commute': 0, 'assoc': 0}: True
+S2: 1 (+) 1 = 0: True; 1 (+) a = the corner's turn (a + 1)/(1 - a), wrapped, on 10^4 rationals: True
+S3: K = 1..32, the K edges closed under (+) (every sum an edge, at 50 digits) and K (x) e = 0 for each: True
+S4: rational edges tan(j pi / 2K) >= 0 (linear factors of Im((1 + ix)^2K) over Q), K = 1..32: K=1: [0]; K=2: [0, 1]; K=3: [0]; K=4: [0, 1]; K=5: [0]; K=6: [0, 1]; K=7: [0]; K=8: [0, 1] ...; only home and the corner: True
+
+Part Q: what the read cannot do without a root
+Q1: discriminant in s of (1 - s^2) y - 2s = 4*(y**2 + 1); 1 + y^2 squarefree over Q, so not a square in Q(y): True
+Q2 k = 2: Im((1 + is)^k) - y Re((1 + is)^k) = s**2*y + 2*s - y: irreducible over Q, degree 2 in s: True
+Q2 k = 3: Im((1 + is)^k) - y Re((1 + is)^k) = -s**3 + 3*s**2*y + 3*s - y: irreducible over Q, degree 3 in s: True
+Q2 k = 4: Im((1 + is)^k) - y Re((1 + is)^k) = -s**4*y - 4*s**3 + 6*s**2*y + 4*s - y: irreducible over Q, degree 4 in s: True
+Q2 k = 5: Im((1 + is)^k) - y Re((1 + is)^k) = s**5 - 5*s**4*y - 10*s**3 + 10*s**2*y + 5*s - y: irreducible over Q, degree 5 in s: True
+Q3 (illustration only): the halving branch a -> slope of share phi(a)/2 at a = 1e-30: 5.0e-31, at a = 1e30: 1.0; home and the horizon are one point of the circle, so the branch jumps by 1 there
+
+Part I': the invariance, again
+I1': ds/dy in factored form checked against the derivative; the push equals the half-Cauchy: branch y >= c True, the wrap y < c True
+I3 k = 2: the whole-line transfer of tan(k arctan s) (k preimages, RootSum) keeps C(0, 1): True
+I3 k = 3: the whole-line transfer of tan(k arctan s) (k preimages, RootSum) keeps C(0, 1): True
+I3 k = 4: the whole-line transfer of tan(k arctan s) (k preimages, RootSum) keeps C(0, 1): True
+I3 k = 5: the whole-line transfer of tan(k arctan s) (k preimages, RootSum) keeps C(0, 1): True
+
+Part F: a chain of tangent additions in float64 (10^4 chains, seed 20261215; the share at 170 bits in arb)
+  n =    10: E|delta| = 5.178e-17 = 0.147 x 2^-53 sqrt(n); max 3.18e-16; first wrong digit (1 chain in 10^4) at m = 40; median first wrong 54
+  n =    30: E|delta| = 9.310e-17 = 0.153 x 2^-53 sqrt(n); max 6.00e-16; first wrong digit (1 chain in 10^4) at m = 43; median first wrong 53
+  n =   100: E|delta| = 1.721e-16 = 0.155 x 2^-53 sqrt(n); max 9.21e-16; first wrong digit (1 chain in 10^4) at m = 41; median first wrong 52
+  n =   300: E|delta| = 3.031e-16 = 0.158 x 2^-53 sqrt(n); max 1.49e-15; first wrong digit (1 chain in 10^4) at m = 40; median first wrong 51
+  n =  1000: E|delta| = 5.499e-16 = 0.157 x 2^-53 sqrt(n); max 3.06e-15; first wrong digit (1 chain in 10^4) at m = 37; median first wrong 50
+  n =  3000: E|delta| = 9.414e-16 = 0.155 x 2^-53 sqrt(n); max 4.62e-15; first wrong digit (1 chain in 10^4) at m = 37; median first wrong 50
+  n = 10000: E|delta| = 1.728e-15 = 0.156 x 2^-53 sqrt(n); max 8.46e-15; first wrong digit (1 chain in 10^4) at m = 38; median first wrong 49
+F1: slope of log2 E|delta| on log2 n, n = 10..10^4: 0.506 (0.5 +- 0.1): True
+F2: E|delta| / (2^-53 sqrt n) within 0.05..1 at every n: True
+F3: depth at n = 100, 1000, 10000: 41 (predicted 36.7 +- 2), 37 (predicted 35.0 +- 2), 38 (predicted 33.4 +- 2): False
+
+S1: held
+S2: held
+S3: held
+S4: held
+Q1: held
+Q2: held
+I1': held
+I3: held
+F1: held
+F2: held
+F3: KILLED
+KC6S: not killed
+KC6Q: not killed
+KC6I: not killed

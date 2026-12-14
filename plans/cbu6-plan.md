@@ -112,3 +112,47 @@ It would not show:
 - anything about nature (TCK).
 
 ## Runs
+
+### Run 1 (14 December 2026; Tom: "run cbu6"; `python3 runs/cbu6/cbu6.py`, output `runs/cbu6/run1.txt`): KC6S, KC6Q and KC6I not killed; F3 killed, the chains reading 2 to 5 bits deeper than predicted
+
+The first launch stopped with a SymPy error at S4, after S1 to S3 had printed (the symbols x, s, y were not declared
+real, so `im()` stayed symbolic); they were declared real and the whole script was run again from the start. No
+prediction or tolerance was touched, and S1 to S3 printed the same.
+
+- **S1: held.** 10⁴ random rational triples in fractions: a ⊕ 0 = a, a ⊕ 1/a = 0, commutativity and associativity, 0
+  failures. The exchange is the minus sign; home is zero.
+- **S2: held.** 1 ⊕ 1 = 0; 1 ⊕ a is the corner's turn (a + 1)/(1 − a), wrapped, on 10⁴ rationals.
+- **S3: held.** For K = 1 to 32 the K edges tan(jπ/2K) are closed under ⊕ at 50 digits, and K ⊗ e = 0 for each: the K
+  slots are the cyclic group Z/K.
+- **S4: held.** For K = 1 to 32 the only rational edges are 0 at every K and 1 at every even K: home and the corner
+  (Niven, reproduced to K = 32).
+- **KC6S: not killed.**
+- **Q1: held.** The discriminant of the doubling in s is 4(1 + y²), squarefree over Q: halving needs √(1 + y²).
+- **Q2: held.** Im((1 + is)ᵏ) − y·Re((1 + is)ᵏ) is irreducible over Q for k = 2, 3, 4, 5, of degree k in s: no rational
+  inverse branch; dividing by k needs a root of degree k and a k-way choice.
+- **Q3 (illustration).** The halving branch is 5·10⁻³¹ at a = 10⁻³⁰ and 1.0 at a = 10³⁰: it jumps by 1 where home and
+  the horizon meet.
+- **KC6Q: not killed.**
+- **I1′: held.** With ds/dy kept factored, both branches of the push equal the half-Cauchy symbolically. KC5I stays
+  killed as recorded; this is its fix.
+- **I3: held.** The whole-line transfer of tan(k·arctan s) keeps C(0, 1) exactly for k = 2, 3, 4, 5 (RootSum).
+- **KC6I: not killed.**
+- **F1: held.** E|δ_n| grows as n^0.506 over n = 10 to 10⁴.
+- **F2: held.** E|δ_n|/(2⁻⁵³·√n) is 0.147 to 0.158 at every n: each addition's share error a sixth of a unit, the
+  roundings independent.
+- **F3: killed.** The first wrong digit in 1 chain of 10⁴ came at m = 41, 37, 38 for n = 10², 10³, 10⁴, against
+  36.7, 35.0, 33.4 ± 2. Two causes, read from the printed numbers, no diagnostic run:
+  - the prediction took the constant from the reader's depth (40 bits at n = 1); the measured per-step constant, 0.156,
+    puts the depth about 2.7 bits deeper (the share wrong at m is about 2^m·E|δ|, which is 10⁻⁴ at m ≈ 39 for n = 10²
+    and 35.7 for n = 10⁴);
+  - a depth set by one chain in 10⁴ is a single event and noisy by 1 to 2 bits (it is 40, 43, 41, 40 for n = 10, 30,
+    100, 300, not monotone).
+  The median first wrong digit, a steadier statistic, fell from 54 to 49 over n = 10 to 10⁴, 5 bits against
+  ½·log₂ 1000 = 5.0.
+
+What it shows: the read's number system, without a root, is the circle group with whole-number multiples (home zero,
+the exchange negation, the corner the one rational element of order 2, the K slots Z/K, Niven's rational edges only home
+and the corner); halving and division by k cost a root of degree k and a k-way choice, a write of log₂ k bits, and a
+product of two numbers is beyond any continuous map; every addition and every multiplication k = 2 to 5 keeps the
+Cauchy, symbolically; and a chain of n float64 additions loses half a bit per doubling of n, about a sixth of a unit a
+step, so 10⁴ additions still leave 37 or more bits right in every chain and 49 in the median.

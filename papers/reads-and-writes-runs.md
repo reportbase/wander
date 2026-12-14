@@ -796,3 +796,20 @@ Predictions first.
   - LIGO and KiDS read by eight rational cycles: every byte exact against a 50-digit reference, no root or call;
     deficits 1.0·10⁻⁴ and 6.7·10⁻⁴ bits, sampling biases 0.9·10⁻⁴ and 3.1·10⁻⁴, mostly total correlation. Mixed
     radices (K = 6 to 72, either order) exact.
+
+## 22. From the central hypothesis: the number system's shape, and what needs a root (CBU run 6)
+
+`plans/cbu6-plan.md`, `runs/cbu6/cbu6.py`, `runs/cbu6/run1.txt`; SPN "CBU run 6"; R1649. Predictions first.
+
+- Run 1 (14 Dec 2026, Tom: "run cbu6"): KC6S, KC6Q and KC6I not killed; F3 killed (the chains read 2 to 5 bits deeper
+  than predicted).
+  - Structure, exact: home is zero, the exchange s ↔ 1/s is negation, the corner the element of order 2; the K slot
+    edges are the cyclic group Z/K (K = 1 to 32, 50 digits); the only rational edges are home and the corner (Niven,
+    to K = 32).
+  - Limits, exact: halving needs √(1 + y²) (squarefree over Q); dividing by k = 2 to 5 needs a root of degree k (the
+    k-fold equation irreducible over Q(y)) and a k-way choice; a product of two numbers is beyond any continuous map
+    (the degree theorem, quoted).
+  - Invariance, exact: the half-Cauchy pushed by s ↦ s ⊕ c, both branches, with the derivative factored (run 5's
+    KC5I fixed in a new run); C(0, 1) kept by tan(k·arctan s) for k = 2 to 5.
+  - Float: a chain of n tangent additions errs by 0.156·2⁻⁵³·√n in the share (slope 0.506); after 10⁴ additions every
+    one of 10⁴ chains is right to 37 bits, the median to 49.
