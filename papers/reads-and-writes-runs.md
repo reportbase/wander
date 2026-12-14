@@ -878,3 +878,13 @@ Predictions first.
     excess toward the poles is real and is exposure's way, at about half what Earth blocking alone predicts; not
     refitted.
 
+## 27. BATSE's bursts against BATSE's published sky exposure (BXP run 1)
+
+`plans/bxp-plan.md`, `runs/bxp/bxp.py`, `runs/bxp/run1.txt`; SPN "BXP run 1". Predictions first.
+
+- Run 1 (14 Dec 2026, Tom: "run the BATSE exposure test"): KBXE not killed; KBXM killed.
+  - The 1,637 4B bursts against the team's measured T(δ): the 8 declination bands χ² 0.71 on 7 df (p = 0.998), both
+    moments within 0.4σ. Against an even sky: χ² 14.8 (p = 0.039), the quadrupole +3.5σ. The lean is the exposure's.
+  - EXP's geometric model at BATSE's orbit gives a pole-to-equator ratio of 1.198 against the measured 1.227: not the
+    predicted overshoot. EXP's GBM shortfall is GBM's, still open.
+

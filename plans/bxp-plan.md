@@ -54,3 +54,20 @@ reproduction (BATSE's own isotropy tests). B3 holding would say EXP's GBM failur
 would leave GBM's question to an instrument model better than geometry. Neither tests the read beyond its premise.
 
 ## Runs
+
+### Run 1 (14 December 2026; Tom: "run the BATSE exposure test"; `python3 runs/bxp/bxp.py`, output `runs/bxp/run1.txt`, under a minute): KBXE not killed; KBXM killed
+
+- **A correction to the declaration above.** The table footer's ⟨sin δ⟩ = 0.018 and ⟨sin²δ⟩ − 1/3 = 0.024 are the
+  exposure's expected moments, not the bursts' (the run's own computation from T gives +0.0178 and +0.0242). The bursts'
+  moments, +0.0234 and +0.0256, were first seen in this run. The exposure table's sha256 matched the plan.
+- **B1, B2: held. KBXE not killed.**
+  - The 1,637 bursts' 8 counts were 247, 212, 194, 187 (north, pole to equator) and 218, 201, 183, 195 (south).
+  - Against the published exposure (expected 242.0, 210.4, 195.5, 190.7, 219.9, 198.9, 190.5, 189.1): χ² 0.71 on 7 df,
+    p = 0.998. Against the even sky: χ² 14.79, p = 0.039.
+  - Moments against the exposure: +0.38σ and +0.18σ. Against the even sky: +1.64σ and +3.47σ.
+  - The quadrupole is the exposure's. A fit as close as χ² 0.71 on 7 df happens about 2 times in 1,000 by chance; the
+    exposure was measured from the instrument's time, not from the bursts, so this is not explained here, only noted.
+- **B3: KILLED. KBXM killed.** EXP's geometric model at BATSE's orbit (inclination 28.5°, limb 71.57°, no SAA) gives a
+  pole-to-equator ratio of 1.198, below the measured 1.227, not above it as predicted. Geometry alone does not overshoot
+  in general. EXP's GBM shortfall (the bursts' lean half the model's) is therefore not explained by the method. What is
+  left is GBM itself: its response, its occultation radius, or its sky; the question stays open on GBM.

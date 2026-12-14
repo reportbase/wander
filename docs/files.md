@@ -1205,3 +1205,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `plans/bxp-plan.md` (14 Dec 2026, Tom: "run the BATSE exposure test"): BXP's plan, before any script: the 1,637 4B
   bursts against BATSE's published T(δ) (the 4B table, `4br_grossc.exposure`), and EXP's geometric model at BATSE's
   orbit against the measured curve. Kills KBXE, KBXM. SPN "The BXP plan".
+  `runs/bxp/` (14 Dec 2026, Tom: "run the BATSE exposure test"): `bxp.py` (run 1; needs astropy, scipy; fetches the
+  exposure table from the BATSE team's site and the 4B bursts from HEASARC, neither committed; under a minute),
+  `run1.txt`. KBXE not killed (the 1,637 bursts fit the published exposure, χ² 0.71 on 7 df; moments within 0.4σ; the
+  even sky's quadrupole 3.5σ off); KBXM killed (the geometric model gives 1.198 against the measured 1.227, not an
+  overshoot). Runs §27, SPN "BXP run 1".
