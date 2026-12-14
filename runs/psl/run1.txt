@@ -9,25 +9,25 @@ L1  antiderivative of r/(r^2 + 2 c r + 1)^2 (D = 1), written out: -c*((c + r)/((
     at c = 1/3 (a far ray), sympy's definite read: -9*sqrt(2)*pi/128 + 9*sqrt(2)*atan(sqrt(2)/4)/64 + 9/16
     sympy's indefinite integral with c symbolic (the first output's): (c*r + 1)/(2*(c**2 + 2*c*r*(c**2 - 1) + r**2*(c**2 - 1) - 1)) (no arctangent: wrong)
 L2  far pivot, polar part exact (sympy): -1/2 + pi/4
-L3  D/R = 2.0: far polar 0.071456600178080769915 (x D^2 = 0.285826400712323079659184058358), near polar 0.67765635985757949441
-    two hemispheres x 2 pi = 4.70681554391386932615130260865; PRH 4pi/(RD) - 2pi/D^2 = 4.71238898038468985769396507492; |diff| = 0.00557
+L3  D/R = 2.0: far polar 0.071349540849362077404 (x D^2 = 0.28539816339744830961566084582), near polar 0.6786504591506379226
+    two hemispheres x 2 pi = 4.71238898038468985769396507492; PRH 4pi/(RD) - 2pi/D^2 = 4.71238898038468985769396507492; |diff| = 0.0
     inside paint, near pivot x 2 pi = 1.25663706143591729538505735331; 4pi/(5RD) = 1.25663706143591729538505735331; |diff| = 2.11e-81
-L3  D/R = 3.0: far polar 0.03175848896803589774 (x D^2 = 0.285826400712323079659184058358), near polar 0.52444831029222186067
-    two hemispheres x 2 pi = 3.49475038886543723619920702817; PRH 4pi/(RD) - 2pi/D^2 = 3.49065850398865915384738153698; |diff| = 0.00409
+L3  D/R = 3.0: far polar 0.031710907044160923291 (x D^2 = 0.28539816339744830961566084582), near polar 0.52384464851139463226
+    two hemispheres x 2 pi = 3.49065850398865915384738153698; PRH 4pi/(RD) - 2pi/D^2 = 3.49065850398865915384738153698; |diff| = 0.0
     inside paint, near pivot x 2 pi = 0.837758040957278196923371568875; 4pi/(5RD) = 0.837758040957278196923371568875; |diff| = 0.0
-L3  D/R = 10.0: far polar 0.0028582640071232307966 (x D^2 = 0.285826400712323079659184058358), near polar 0.18709661011010523908
-    two hemispheres x 2 pi = 1.19352167408051784413761805906; PRH 4pi/(RD) - 2pi/D^2 = 1.19380520836412143061580448565; |diff| = 0.000284
+L3  D/R = 10.0: far polar 0.0028539816339744830962 (x D^2 = 0.28539816339744830961566084582), near polar 0.1871460183660255169
+    two hemispheres x 2 pi = 1.19380520836412143061580448565; PRH 4pi/(RD) - 2pi/D^2 = 1.19380520836412143061580448565; |diff| = 0.0
     inside paint, near pivot x 2 pi = 0.251327412287183459077011470662; 4pi/(5RD) = 0.251327412287183459077011470662; |diff| = 0.0
-L2  far coefficient (polar part x D^2, the same at every D/R): 0.285826400712323079659184058358 ; positive: True ; spread over D/R: 0.0
-    identify(far polar x D^2): None ; with the azimuth, c_far = 2 pi x that = 1.795900241359693264267737
-L3  holds to 1e-30 at D/R = 2, 3, 10: False  (78 s)
+L2  far coefficient (polar part x D^2, the same at every D/R): 0.28539816339744830961566084582 ; positive: True ; spread over D/R: 5.27e-82
+    identify(far polar x D^2): ((-1/2) + (1/4)*pi) ; with the azimuth, c_far = 2 pi x that = 1.793209546954886070954602
+L3  holds to 1e-30 at D/R = 2, 3, 10: True  (74 s)
 L4  tilted pivot, D/R = 2, 64 azimuths: near 4.190262717388659197713981, far 0.522126262996030627378198, sum 4.7123889803846898250921791731567
 L4  tilted pivot, D/R = 2, 128 azimuths: near 4.190262717388659230315767, far 0.522126262996030627378198, sum 4.7123889803846898576939650749189
-    against PRH: |diff| = 3.29e-31; untilted split near 4.257840483573946010084368, far 0.4489750603399233160669343
-L4  holds to 1e-25: True  (106 s)
+    against PRH: |diff| = 3.29e-31; untilted split near 4.264086593645968339955315, far 0.4483023867387215177386505
+L4  holds to 1e-25: True  (113 s)
 L5  g_00 coefficient of 1/r^2 with the ledger kept (ratio = azimuth 2pi / source 8pi): M**2*(16*ratio - 6)
     with 2pi/8pi = 1/4: coefficient -2*M**2 ; beta = 1 | expected 1: True
     g_00 has pi: False (the 2 pi and 8 pi enter only as their ratio)
 L6  share of a turn per orbit 3M/p = 7.987446e-08; Mercury 42.980577 arcsec/century; PRH 42.980577; relative diff 1.7e-16
 L6  holds (1e-10): True
-done in 106 s
+done in 113 s

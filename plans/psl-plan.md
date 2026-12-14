@@ -71,3 +71,38 @@ so no single read holds it (L2). It would not be a new number.
 ## Runs
 
 (Results below this line.)
+
+**Run 1** (14 Dec 2026; Tom: "yes"; `runs/psl/psl.py` → `run1.txt`, sympy and mpmath at 80 digits, about two minutes).
+**Not killed: L0–L6 hold.** Two outputs before it were faults in the check, not the claim, kept as the record:
+`run1_first.txt` took sympy's indefinite integral of r/(r² + 2cr + 1)² with c symbolic, which drops the arctangent (its
+derivative is off by −c/(2(1 − c²)Q)), so L1 printed "no arctangent" and the far read divided by zero; the antiderivative
+is now written out and checked by differentiation. `run1_second.txt` evaluated the written-out read at the working
+precision on the pivot's own line, where it cancels as 1/(1 − c²)^{3/2} and tanh-sinh's nodes reach q of 10⁻¹⁰⁰: L3 missed
+PRH by 10⁻³ while the tilted pivot (L4) met it to 10⁻³⁰; the precision now grows with −log₁₀(1 − c²). Predictions
+unchanged.
+- **L0 holds**, to 10⁻⁵⁰ at D/R = 2, 3, 10 (mpmath); sympy did not close the polar integral in q, so not exactly. The
+  ball's mass read through the pivot facing it gives M/D; the far pivot meets nothing.
+- **L1 holds.** The ray's read of M²/r′⁴ is −1/(2Q) − c[(r + c)/(2(1 − c²)Q) + arctan((r + c)/√(1 − c²))/(2(1 − c²)^{3/2})]
+  (D = 1), its derivative the integrand exactly: one arctangent a ray, zero only for the ray square to the centre's line.
+- **L2 holds.** The far pivot's polar part is (π/4 − 1/2)M²/D² exactly (sympy), 0.2854, the same at every D/R to 10⁻⁸¹:
+  positive, so the second order's paint is read by both pivots, where the first order's was read by one (L0). The near
+  pivot's is then 2M²/(RD) − (π/4 + 1/2)M²/D². Not predicted: each hemisphere's share, totalled over its polar slopes,
+  is a completion naming π/4 (L1's angle totalled, R1639), and the two cancel; the plan had π named at the azimuth's
+  declared total only.
+- **L3 holds** to 10⁻³⁰ at D/R = 2, 3, 10: near plus far is 4πM²/(RD) − 2πM²/D² (PRH); the inside paint M²r′²/R⁶ read
+  through the near pivot is 4πM²/(5RD), a pure 1/D term.
+- **L4 holds.** The pivot tilted by slope 1/2 at D/R = 2 (128 azimuths, the trapezoid in the azimuth): the sum 4.71238898038468985769396507 against
+  PRH's 3π/2, |diff| 3 × 10⁻³¹; the split moves, the far share 0.4483 untilted against 0.5221 tilted.
+- **L5 holds.** With the azimuth's 2π and the source's 8π kept as symbols, the 1/r² coefficient of g_00 is
+  M²(16·(2π/8π) − 6) = −2M²: β = 1, and g_00 holds no π, the two entering only as their ratio.
+- **L6 holds.** 3M/p = 7.987446 × 10⁻⁸ of a turn an orbit; with 1,296,000″ a turn, Mercury 42.980577″ a century, PRH's
+  value to 1.7 × 10⁻¹⁶ relative, no π in the arithmetic.
+- **L7 stated.** The source −7/(8π)|∇U|² and the conversion are general relativity's, put in; TWB's terms, radiation and
+  strong fields were not reached.
+
+What it shows: the static field's first nonlinear order, β = 1 and Mercury's 42.98″ a century, come out of two pivots'
+reads in slopes: a reproduction (R1598) of PRH by the SHV's method. It costs two things the whole-sphere Green's function
+does not show: at second order each ray's read needs an angle (L1), and the paint surrounds the reader, so no single pivot
+holds it (L2; at first order one did, L0). The angle does not stay in the ray: each pivot's share, totalled over its
+polar slopes, is a completion naming π/4, cancelling between the two (L2), so π is named at a hemisphere's polar total as
+well as at the azimuth's declared one; the sum and g_00 are free of it. The source stays put in.

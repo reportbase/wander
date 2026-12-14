@@ -888,3 +888,17 @@ Predictions first.
   - EXP's geometric model at BATSE's orbit gives a pole-to-equator ratio of 1.198 against the measured 1.227: not the
     predicted overshoot. EXP's GBM shortfall is GBM's, still open.
 
+## 28. The perihelion in slopes, one hemisphere at a time (PSL run 1)
+
+`plans/psl-plan.md`, `runs/psl/psl.py`, `runs/psl/run1.txt` (and `run1_first.txt`, `run1_second.txt`, faults in the
+check); SPN "PSL run 1". Predictions first.
+
+- Run 1 (14 Dec 2026, Tom: "yes"): KPS not killed; L0–L6 hold.
+  - PRH's static field at second order, read by two pivots in gnomonic slopes instead of the whole-sphere Green's
+    function: near plus far is PRH's 4πM²/(RD) − 2πM²/D² to 10⁻³⁰ at D/R = 2, 3, 10, and with the pivot tilted.
+  - β = 1, g_00 free of π (the azimuth's 2π and the source's 8π meet only as their ratio); the advance 3M/p of a turn,
+    Mercury's 42.980577″ a century with no π in the arithmetic.
+  - The costs: each ray's read at second order needs one arctangent (first order's bend was algebraic), and the far
+    pivot reads (π/4 − 1/2)M²/D², so both pivots are needed where at first order one held the pull. Not predicted:
+    each pivot's share, totalled over its polar slopes, is a completion naming π/4, cancelling in the sum.
+  - The source, −7/(8π)|∇U|², stays general relativity's, put in.
