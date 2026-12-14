@@ -1160,3 +1160,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   fetches the Fermi GBM catalogue from HEASARC's TAP service, frozen to names up to GRB261213999, the data not
   committed, its sha256 in the plan's Runs; a few minutes) and `run1.txt`. KC7E, KC7N, KC7D not killed. Runs §23, SPN
   "CBU run 7".
+  CBU run 7 applied (14 Dec 2026, Tom: "apply cbu7 to the papers etc."): Part 1 ("A word on the plane"; Code and
+  data), the physics paper (§9, the §13.2 arithmetic row, §13.3, Code and data), essays 1 and 16 and the README,
+  CLAUDE.md's R1649 line. SPN "CBU run 7, applied".
