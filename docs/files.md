@@ -1122,3 +1122,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `plans/cbu4-plan.md` (14 Dec 2026, Tom's "yes"): CBU run 4's plan, before any script: J the cycle's bits on BIT's
   data against the rivals' exact leans (KC4J), R the leans deeper (KC4R), P a split of two Poisson totals (scored), K
   the three-slot rational reader (KC4K). SPN "The CBU run 4 plan".
+  R1648, the pair's two ends and infinity (14 Dec 2026, Tom: "the pair interfaces with infinity, K bits at a time.",
+  then "yes"): home and the horizon unlike in the slope chart, swapped by the exchange; a read of capacity K meets
+  infinity at its last slot's far edge, every cycle; fences on "rotation", K against log₂ K, reached not resolved. In
+  *Reads and Writes* part 1 after "One pair, two uses", CLAUDE.md (top of "The sweep, the read and Ω"), SPN R1648.
