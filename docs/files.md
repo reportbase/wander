@@ -1277,3 +1277,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Cauchy the law the cycle goes to; Landauer a reading); "What already stands behind it" an OBP line; the historical
   context a bullet, "The doubling as information" (the Bernoulli shift, Shaw, Boole and Letac, Landauer, Barandes);
   "What kind of claim each is" a row. SPN "OBP in Reads and Writes".
+  `plans/fdd-plan.md` (14 Dec 2026, Tom: "yes, write the plan for non-Cauchy data"): FDD's plan, before any script:
+  OBP's lean, drive and forgetting on measured readings that are not Cauchy. LIGO's whitened strain (FWD's two
+  segments) read five ways, s = |L/H| (the control) and ratios of totals of d squares, d = 1 to 4, whose law for
+  equal-scale normals is F(d, d) (Jeffreys, Bayes–Laplace, F(3, 3), F(4, 4)); the model's leans, pushed leans and
+  forgetting tabled from the formula first (d = 3 leans least, 0.0167 bits; d = 2 and 4 share D₂ exactly); KiDS
+  reported, its d = 2 not predicted (ISO: isotropy fixes only d = 0 and 1). Kills KFC, KFL, KFD, KFE. Handle checked
+  free. SPN "The FDD plan".
