@@ -904,3 +904,23 @@ check); SPN "PSL run 1". Predictions first.
     held the pull. Not predicted: each pivot's share, totalled over its polar slopes, is a completion naming π/4,
     cancelling in the sum. Two routes, one answer: that agreement is the result.
   - The source, −7/(8π)|∇U|², stays general relativity's, put in.
+
+## 29. Gravitational radiation by the read route, the binary pulsars' decay (GWR run 1)
+
+`plans/gwr-plan.md`, `runs/gwr/gwr.py`, `runs/gwr/run1.txt` (and `run1_first.txt`, a fault in the check); SPN "GWR run 1".
+Predictions first.
+
+- Run 1 (14 Dec 2026, Tom: "yes"): KGW not killed; W1–W5 hold.
+  - The quadrupole flux of any traceless Q⃛, read by a pivot in its gnomonic slopes, is exactly half of (1/5)⟨Q⃛²⟩,
+    along z and tilted alike: the pattern is even, so opposite pivots read the same. The two total (1/5)⟨Q⃛²⟩ with no
+    π, the plane's 2π meeting the flux's 8π.
+  - A circular binary's pattern is 4μ²a⁴ω⁶(1 + 6c² + c⁴) in c = 1/√(1 + q²); the two pivots' reads total
+    (32/5)μ²M³/a⁵.
+  - The orbit in the half-slope of the true anomaly: the power's integrand is rational in t, its total names π once,
+    and Kepler's period cancels it: Peters and Mathews's f(e) exactly. Ṗ_b written in the measured period keeps
+    π^{8/3}, the orbit's own turn.
+  - B1913+16 (Weisberg and Huang 2016): the read route's Ṗ_b −2.40210 × 10⁻¹² against their −2.40263 (2.2 × 10⁻⁴,
+    their masses to four figures); measured 0.99829 of it, −1.0σ. The double pulsar (Kramer et al. 2021): −1.2478104 ×
+    10⁻¹² against their quadrupole value −1.247810 (3 × 10⁻⁷); measured 0.999977 of it, −0.4σ.
+  - Two routes, one answer (R1651). The flux's 1/(8π) and the source are general relativity's, put in.
+
