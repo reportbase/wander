@@ -1,0 +1,59 @@
+HPX run 4
+
+  the layout chosen whole: largest ring score |ln(w/b)| = 0.9351
+Layout: 24 rings a face, bearings [8, 8, 16, 32, 32, 32, 32, 32, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 128, 128, 128, 128, 128]
+  cumulative shares c_j = ['1/192', '1/96', '1/48', '1/24', '1/16', '1/12', '5/48', '1/8', '1/6', '5/24', '1/4', '7/24', '1/3', '3/8', '5/12', '11/24', '1/2', '13/24', '7/12', '2/3', '3/4', '5/6', '11/12', '1']
+  edges q_j = ['383/36481', '191/9025', '95/2209', '47/529', '31/225', '23/121', '455/1849', '15/49', '11/25', '215/361', '7/9', '287/289', '5/4', '39/25', '95/49', '407/169', '3', '455/121', '119/25', '8', '15', '35', '143']
+
+G1: equal area, exactly
+  1 - (1 + q_j)^(-1/2) = c_j at every edge: True; every ring's share ['1/192', '1/192', '1/96', '1/48', '1/48', '1/48', '1/48', '1/48', '1/24', '1/24', '1/24', '1/24', '1/24', '1/24', '1/24', '1/24', '1/24', '1/24', '1/24', '1/12', '1/12', '1/12', '1/12', '1/12'] over its n_j bearings, 1/1536 a cell a face
+  4*10^6 simulated: counts 1190 to 1433, chi^2 = 2959.0 on 3071 df, p = 0.9249: True
+G1: True
+G2: the word against its referee, 10^6 simulated
+G2: off 0 (+ 0 undecided): True  [9 s]
+G3: the bursts
+G3: off 0 (+ 0 undecided; set apart within 1e-10 of an edge: 8 ['GRB081119184', 'GRB081223419', 'GRB090305052', 'GRB180123820', 'GRB210518545', 'GRB210625891', 'GRB230222404', 'GRB260403105']): True
+G4: calls
+G4: calls a point from a vector, bursts 0.0, simulated 0.0: True
+G5: float64 depth at the edges
+  4000 edges (6922 tries), 328000 points, 1317 undecided; mismatches by k: 50:1, 51:5, 52:24, 53:128, 54:644, 55:1369, 56:1790, 57:1977, 58:2016, 59:2039, 60:2049; depth 49 bits  [15 s]
+G5: depth at least 47: True
+G6: the cells' shape
+  reach / sqrt(Omega): median 0.750, largest 1.022 (cell 1539, ring 0 of 24)
+    ring 0: 8 bearings, reach median 1.003, largest 1.022
+    ring 1: 8 bearings, reach median 0.872, largest 0.881
+    ring 2: 16 bearings, reach median 0.719, largest 0.750
+    ring 3: 32 bearings, reach median 0.761, largest 0.785
+    ring 4: 32 bearings, reach median 0.702, largest 0.725
+    ring 5: 32 bearings, reach median 0.721, largest 0.753
+    ring 6: 32 bearings, reach median 0.755, largest 0.783
+    ring 7: 32 bearings, reach median 0.800, largest 0.828
+    ring 8: 64 bearings, reach median 0.737, largest 0.765
+    ring 9: 64 bearings, reach median 0.707, largest 0.731
+    ring 10: 64 bearings, reach median 0.699, largest 0.729
+    ring 11: 64 bearings, reach median 0.700, largest 0.732
+    ring 12: 64 bearings, reach median 0.708, largest 0.739
+    ring 13: 64 bearings, reach median 0.718, largest 0.736
+    ring 14: 64 bearings, reach median 0.727, largest 0.754
+    ring 15: 64 bearings, reach median 0.741, largest 0.764
+    ring 16: 64 bearings, reach median 0.752, largest 0.775
+    ring 17: 64 bearings, reach median 0.764, largest 0.783
+    ring 18: 64 bearings, reach median 0.773, largest 0.804
+    ring 19: 128 bearings, reach median 0.781, largest 0.808
+    ring 20: 128 bearings, reach median 0.767, largest 0.790
+    ring 21: 128 bearings, reach median 0.757, largest 0.776
+    ring 22: 128 bearings, reach median 0.753, largest 0.773
+    ring 23: 128 bearings, reach median 0.750, largest 0.776
+G6: largest at most 1.0 and median within 0.1 of HEALPix's 0.758: False
+
+G1: held
+G2: held
+G3: held
+G4: held
+G5: held
+G6: KILLED
+KHG1: not killed
+KHG3: not killed
+KHG5: not killed
+KHG6': KILLED
+(16 s)

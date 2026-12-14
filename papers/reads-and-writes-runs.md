@@ -860,4 +860,9 @@ Predictions first.
     HEALPix (S1 killed: over 1.0 by 0.03).
   - Bursts: three cells off their referee, two bursts whose catalogued positions lie on an edge (RA 270.0° and 112.5°,
     about 10⁻¹⁶ rad off); the plan set such bursts apart and the script did not (D1 killed, recorded).
+- Runs 3 and 4: rings carrying different numbers of bearings (4·2^m), each ring n_j cells' worth of the face, so every
+  edge q = 1/(1 − c)² − 1 stays rational. Exact equal area, 0 off the referee, 0 calls from a vector, depth 49 bits.
+  Run 3's greedy layout ended in two thin rings (largest reach 12.6 √Ω; KHG6 killed); run 4 chose the layout whole by
+  dynamic programming: largest 1.022, median 0.750, against HEALPix's 1.031 and 0.758 (KHG6' killed by its own bound
+  of 1.0, which HEALPix does not meet). The shape seam closes: it was the equal-bearing layout's.
 

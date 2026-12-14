@@ -235,3 +235,17 @@ are broken toward fewer rings. Everything else is run 3's: the same seeds, data,
 - **G6'.** The largest reach is at most 1.0 √Ω (every ring as square as run 3's well-placed ones, which reached 0.855 at
   most) and the median is within 0.1 of HEALPix's 0.758.
 - **Kills.** KHG1, KHG3 and KHG5 as in run 3; KHG6' if G6' fails.
+
+### Run 4 (14 December 2026; `python3 runs/hpx/hpx4.py`, output `runs/hpx/run4.txt`, about 20 s): KHG1, KHG3, KHG5 not killed; KHG6' killed by 0.022
+
+- **Layout.** 24 rings a face, bearings 8, 8, 16, 32 ×5, 64 ×11, 128 ×5; largest ring score |ln(w/b)| 0.935 (the
+  polar ring, where a wedge's width is not the ring's); edges from 383/36481 up, all rational.
+- **G1 to G5 held.** Exact equal area (χ² 2959.0 on 3071 df, p = 0.925). 0 off the referee on 10⁶ directions and on the
+  bursts (8 set apart within 10⁻¹⁰ of an edge). 0 calls a point from a vector. Depth 49 bits.
+- **G6' KILLED. KHG6' killed.** Largest reach 1.022 √Ω, in ring 0 (8 polar wedges, median 1.003; ring 1 0.881, every
+  other ring at most 0.78); median 0.750. The bound of 1.0 was tighter than HEALPix meets: in run 2 HEALPix's largest
+  at 3072 cells was 1.031, its median 0.758. On shape, the whole-chosen layout is level with HEALPix (largest 1.022
+  against 1.031, median 0.750 against 0.758).
+- **Not run again.** A fifth run to clear 1.0 would chase the bound. The seam is recorded as closed: the shape lost in
+  run 2 was the equal-bearing layout's, not the root-free route's. HEALPix keeps what this run did not test (its nested
+  hierarchy, its use for spherical harmonics).
