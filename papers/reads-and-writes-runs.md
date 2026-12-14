@@ -924,3 +924,25 @@ Predictions first.
     10⁻¹² against their quadrupole value −1.247810 (3 × 10⁻⁷); measured 0.999977 of it, −0.4σ.
   - Two routes, one answer (R1651). The flux's 1/(8π) and the source are general relativity's, put in.
 
+## 30. The two-body terms by pivots' reads in slopes (TWP run 1)
+
+`plans/twp-plan.md`, `runs/twp/twp.py`, `runs/twp/run1.txt` (and `run1_first.txt`, `run1_second.txt`, faults in the
+check); SPN "TWP run 1". Predictions first.
+
+- Run 1 (14 Dec 2026, Tom: "yes, then proceed"): KTP not killed; P0–P6 hold.
+  - TWB's paints (momentum, kinetic, the delay of arrival) read from a field point by two pivots in gnomonic slopes,
+    each body a uniform ball. A ray's reads of a ball with weights r, r², r³ are polynomials in the chord's ends, no
+    arctangent (the outside paint of PSL carried one).
+  - The pivot facing the ball: the polar-slope weight is exactly −dc, so its reads are exact, m/D, m and
+    m(D + b²/(5D)), no π once the plane's 2π meets the ball's own 4π/3. The far pivot reads nothing.
+  - The pivot turned 71.6° so the border plane cuts the ball (D/b = 2): each hemisphere reads a share, the shares sum
+    to the totals to 10⁻⁴⁰. The retarded read along a ray, expanded in the ray's own delay, gives the reads r, r², r³
+    with 1, −∂_t, ½∂²_t: the delay is a length along the ray, the play's. Its middle term is the mass's rate: each
+    hemisphere's mass share moves as the ball moves (±0.44998 at unit speed along the pivot's line), and only the two
+    together cancel (to 10⁻²⁸). The mass's constancy is a total, had from both pivots.
+  - The point limit gives TWB's potentials, U = m/D, U_j = m vʲ/D, X = mD; the ball's own m b²/(5D) in X is
+    (b/a)² ≈ 2·10⁻¹⁰ for the double pulsar, effaced. With them TWB's Lagrangian step gives Kidder's EIH acceleration
+    exactly and the advance 3M/p of a turn; the double pulsar's ω̇ 16.918 ± 0.039° yr⁻¹, +0.49σ.
+  - Two routes, one answer (R1651); the routes part in how the potentials are had, not in the dynamics. The metric, the
+    paints and the point-mass regularization are general relativity's, put in.
+

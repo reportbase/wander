@@ -46,7 +46,14 @@ for k in (1, 2, 3):
     hh = sp.symbols('hh', positive=True)
     # substitute h: h^2 = b^2 - D^2 + D^2 c^2, h dh = D^2 c dc; c from ce (h = 0) to 1 (h = b)
     integrand = (want0[k]/rho).subs(c, sp.sqrt(hh**2 - b**2 + D**2)/D)*hh/(D**2*sp.sqrt(hh**2 - b**2 + D**2)/D)
-    pol = sp.simplify(sp.integrate(sp.expand(sp.simplify(integrand)), (hh, 0, b)))
+    # The first output (run1_first.txt) left sympy's polar_lift(D^2 - b^2) standing in S_2, so D/sqrt(b^2 + D^2 - b^2)
+    # was never reduced to 1 and P1 printed False; the wrapper is removed before simplifying (D > b, the
+    # field point outside the ball, so D^2 - b^2 > 0 and polar_lift of it is the number itself).
+    # The second output (run1_second.txt) removed the wrapper and still left sqrt(D^2 - b^2) sqrt(1/(D^2 - b^2)) unreduced:
+    # sympy does not know D > b. The integral is now taken with D = b + g, g > 0, and D put back after.
+    g = sp.symbols('g', positive=True)
+    pol = sp.integrate(sp.expand(sp.simplify(integrand.subs(D, b + g))), (hh, 0, b))
+    pol = sp.factor(sp.simplify(pol.replace(sp.polar_lift, lambda x: x)).subs(g, D - b))
     S[k] = sp.simplify(TWO_PI*rho_ball*pol)
     val = sp.simplify(S[k].subs(TWO_PI, 2*sp.pi))
     ok = sp.simplify(val - wantS[k]) == 0
@@ -58,7 +65,7 @@ for k in (1, 2, 3):
     direct = sp.integrate((want0[k]/rho).subs({D: 3, b: 1}), (c, sp.sqrt(sp.Rational(8, 9)), 1))
     sub = (S[k]/(TWO_PI*rho_ball)).subs({D: 3, b: 1})
     say('    S_%d at D = 3, b = 1 by the c-integral directly: %s; by the substitution: %s; equal: %s'
-        % (k, sp.nsimplify(sp.simplify(direct)), sp.simplify(sub), sp.simplify(direct - sub) == 0))
+        % (k, sp.nsimplify(sp.simplify(direct)), sp.simplify(sp.unpolarify(sub)), sp.simplify(sp.unpolarify(direct - sub)) == 0))
 say('P1  far pivot: no ray of its hemisphere meets the ball (c < 0 there), read 0. P1 holds:', p1)
 say('')
 
