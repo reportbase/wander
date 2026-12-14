@@ -1098,3 +1098,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   paper §9 and §13.3, CLAUDE.md's R1646 line: uniqueness classical (Chin, Jung and Markowsky 2019), the tie named and
   BIT matched, depth 38–40 bits, the prior art searched; five references added to both papers. SPN "CBU run 2, applied
   to the papers".
+  CBU run 2 in the essays (14 Dec 2026, Tom: "apply cbu2 to the essays"): essays 1, 16 and 41 (uniqueness classical,
+  the tie named, depth, Lindstrom, the posit's Pareto as Bayes–Laplace turned). SPN "CBU run 2, applied to the
+  essays".
