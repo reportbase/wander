@@ -1107,3 +1107,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   quadrature fixed (KC3A), F the corner's turn carrying Bayes–Laplace to Pareto (KC3F), G the float ceiling as the
   first steps' rounding carried (KC3G), H against the float64 arctangent reader, D′ Letac verbatim. Seeds: G 20261222.
   SPN "The CBU run 3 plan".
+  `runs/cbu3/` (14 Dec 2026, Tom: "run cbu3"): `cbu3.py` (Parts E′, F, G, H; G's referee holds the share chart as
+  integers scaled by 2^200 so the decomposition is exact, about 80 s; E′ several minutes) and `run1.txt`; `diag1.py`,
+  `diag2.py` the diagnostics after the verdict. KC3G not killed, KC3A and KC3F killed (see the plan's Runs). Runs §19,
+  SPN "CBU run 3".

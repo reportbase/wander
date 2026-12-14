@@ -741,3 +741,21 @@ slots read bit by bit by the doubling, s ↦ 2s/(1 − s²) below the corner and
   - Prior art: Aaronson 1978 and Lindstrom 2019 read in full; Letac 1977 second-hand. The assembly not found in seven
     searches.
 
+## 19. From the central hypothesis: the corner's turn and the reader's depth (CBU run 3)
+
+`plans/cbu3-plan.md`, `runs/cbu3/cbu3.py`, `runs/cbu3/run1.txt`; SPN "CBU run 3". Predictions first.
+
+- Run 1 (14 Dec 2026, Tom: "run cbu3"): KC3G not killed. KC3A killed again on Jeffreys and by an estimate clause the
+  working precision could not meet. KC3F killed in the script's letter by SymPy's form of one moment, every identity
+  holding. H1 and H3 killed.
+  - The turn by the corner (tangent addition with slope 1) carries Bayes–Laplace to the posit's Pareto and back,
+    exactly. It keeps the Cauchy, and multiplies m_n by iⁿ. m₂(BL) = π − 3 and m₂(PA) = 3 − π. Of the rivals, two are
+    one law a corner apart.
+  - The float64 reader's depth is its first steps' rounding, carried exactly by the doubling. The share wrong at m is
+    E[min(1, 2^m·|Δ|)], within 0.01 at every m from 40 to 70. Ten steps fix the first wrong bit for 99.5% of samples.
+    The share right halves each bit (a 2^(−m) tail, 9 of 10⁵ right at 70), not a double exponential: run 2's last kill
+    explained.
+  - Against the obvious float64 arctangent reader: 3.3 bits deeper by head constant (ratio 9.9), 4 by the half-wrong
+    depth (57 against 53), with no transcendental call. That is R1602's float gain at a measured size, obvious route
+    against obvious route.
+  - Jeffreys's quadrature stays at 10⁻²⁶, not cancellation (two diagnostics), cause open. Letac 1977 not opened.
