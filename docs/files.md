@@ -1150,3 +1150,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `runs/cbu6/` (14 Dec 2026, Tom: "run cbu6"): `cbu6.py` (Parts S, Q, I′, F; Part F needs python-flint, the share at
   170 bits in arb, about 8 minutes) and `run1.txt`. KC6S, KC6Q, KC6I not killed; F3 killed (the plan's Runs). Runs
   §22, SPN "CBU run 6".
+  CBU run 6 applied (14 Dec 2026, Tom: "apply cbu6 to the papers etc."): Part 1 ("What the number system is, and what
+  needs a root"; Code and data), the physics paper (§9, the §13.2 arithmetic row, §13.3, Code and data), essays 1 and
+  16 and the README, CLAUDE.md's R1649 line. SPN "CBU run 6, applied".
