@@ -67,3 +67,24 @@ double pulsar. The physics stays put in.
 ## Runs
 
 (Results below this line.)
+
+**Run 1** (14 Dec 2026; Tom: "yes, then proceed"; `runs/twp/twp.py` → `run1.txt`, sympy exact for P0–P2, P4, P5,
+mpmath at 40 digits for P3, under three minutes). **Not killed: P0–P6 hold.** Two outputs before it were faults in the
+check, kept: `run1_first.txt` printed P1 false because sympy left polar_lift(D² − b²) in S₂, never reducing
+D/√(b² + D² − b²) to 1 (the direct c-integral at D = 3, b = 1 gave the expected 2/3); `run1_second.txt` removed the
+wrapper and still left √(D² − b²)·√(1/(D² − b²)), sympy not knowing D > b. The integral is now taken with D = b + g,
+g > 0. The prediction unchanged.
+- **P0 holds.** A ray's reads of the ball, A₁, A₂, A₃, are the plan's polynomials in the chord's ends; no arctangent.
+- **P1 holds.** The polar-slope weight is exactly −dc. The pivot facing the ball reads, per unit ρ, 2b³/(3D), 2b³/3 and
+  2b³(5D² + b²)/(15D); times TWO_PI and ρ, with TWO_PI = 2π: m/D, m and m(D + b²/(5D)), no π. The far pivot reads 0.
+- **P2 holds.** U_j = m vʲ/D, the kinetic paint (3/2)m v²/D, S₂ = m constant.
+- **P3 holds.** At D/b = 2, the pivot 71.6° off the centre's line (the border plane cutting the ball): near and far
+  shares of S₁ 0.45260 and 0.04740 (sum 1/2), of S₂ 0.91110 and 0.08890 (sum 1), of S₃ 1.92831 and 0.17169 (sum 2.1),
+  each sum to 10⁻⁴⁰. The mass shares move as the ball moves along the pivot's line at unit speed, at +0.4499804 and
+  −0.4499804, cancelling to 1.3·10⁻²⁸: the arrival's middle term is zero only from both pivots.
+- **P4 holds.** The point limit gives U = m/D and X = mD; the ball's own term m b²/(5D), (b/a)² = 1.9·10⁻¹⁰ for the
+  double pulsar (b = 12 km assumed, a = 8.79·10⁸ m).
+- **P5 holds.** The read's potentials in TWB's Lagrangian: the relative acceleration minus Kidder's Eq. (2.2a) exactly
+  zero; the advance 6π(m₁ + m₂)/p, a share 3M/p of a turn.
+- **P6 holds.** The double pulsar, M = 2.5914 ± 0.0089 from the Shapiro range and mass ratio: 3M/p = 1.315634·10⁻⁵ of
+  a turn an orbit, ω̇ = 16.9183 ± 0.0389° yr⁻¹ against the measured 16.899323, +0.49σ (TWB's number).

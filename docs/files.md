@@ -1237,3 +1237,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   exactly half the quadrupole flux at any tilt, (1/5)⟨Q⃛²⟩ and the circular 32/5 with no π; the orbit in the
   half-slope gives Peters–Mathews's f(e); B1913+16 at 0.9983 (−1.0σ) and the double pulsar at 0.99998 (−0.4σ) of the
   read route's Ṗ_b. Runs §29, SPN "GWR run 1".
+  `plans/twp-plan.md` (14 Dec 2026, Tom: "yes, then proceed"): TWP's plan, before any script: TWB's two-body paints
+  (momentum, kinetic, the delay of arrival) read by two pivots in gnomonic slopes, each body a uniform ball; predicts
+  a ray's reads polynomials, the facing pivot's exact m/D, m, m(D + b²/(5D)), a tilted pivot's shares summing with the
+  mass share's rate cancelling only over both, Kidder's EIH and the double pulsar. Kill KTP. SPN "The TWP plan".
+  `runs/twp/` (14 Dec 2026, Tom: "yes, then proceed"): `twp.py` (run 1; sympy and mpmath, under three minutes; TWB's
+  double-pulsar values), `run1.txt`; `run1_first.txt` and `run1_second.txt` faults in the check (sympy's polar_lift in
+  S₂, then D > b unknown). KTP not killed: the facing pivot reads m/D, m, m(D + b²/(5D)) exactly; tilted, the shares
+  sum to 10⁻⁴⁰ and the mass share's rate, ±0.44998 in each hemisphere, cancels only in the two; TWB's Lagrangian with
+  the read potentials gives Kidder's EIH exactly and the double pulsar at +0.49σ. Runs §30, SPN "TWP run 1".
