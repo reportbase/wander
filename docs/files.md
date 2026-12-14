@@ -1049,3 +1049,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   The essays and BTL (14 Dec 2026, Tom: "update the essays"): essay 11 gains "Memory in the write" (BTL runs 2 to 4),
   essay 1's "The cycle as a loop" two sentences, essay 40's "Where the DHV is the road taken" two numbers (OCT;
   recovery after a jump, memory in the step on either road), the README's row for essay 11. SPN "The essays and BTL".
+  The BTL run 5 plan, and R1627 read by the cycle (14 Dec 2026, Tom: "the unit rule was written long before read-write
+  cycle hypotheissi.", then "yes"): `plans/btl5-plan.md`, the geared slot reader (K Cauchy slots read, Q_j times a
+  geared gain, steps laid once; `qtable`, `gslot_make`, `gslot_run` in `runs/btl5/predict.py`, run 4's readers
+  imported; output `predict.txt`, seed 20261218), K = 2 to 128 against the geared filter, predictions Q1–Q6, kill KB5;
+  nothing run on data. R1627's passages in CLAUDE.md, *Reads and Writes*, the physics paper and essay 40 now name run
+  4's match as the write's only, the filter reading a float to the bit. SPN "The BTL run 5 plan, and R1627 read by the
+  cycle".
