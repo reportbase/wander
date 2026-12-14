@@ -95,7 +95,8 @@ read–write cycle to repeat with the same geometry. Other priors on a ratio, th
 the posit's Pareto, are each turned by the handover into something else (CBU run 3). The cycle does not leave them
 there: each pass carries them nearer the Cauchy, and the bits they leave lean by exactly their relative entropy to it,
 spent pass by pass (OBP run 1, below). Under the Cauchy every pass is already one fair bit; under any other law the
-first passes are spent arriving at it.
+first passes are spent arriving at it. On measured readings the lean is the readings' own: how they were
+taken, d squared samples to a total, sets the law, and the law sets the lean (FDD and FDC runs 1, below).
 
 The weight stays a premise (R1645, R1646). The pick implies the relation space, two ends and the continuum between them;
 it does not imply the Cauchy's weight on it, which is the even turn's. What the series shows is that, given that weight,
@@ -168,11 +169,20 @@ reading offers is a way to see why the read and the write are two and how they m
   within 3·10⁻⁵ (LIGO) and 1.1·10⁻⁴ (KiDS) of a bit on the data. Every identity is classical (the exponent of the
   angle doubling, the chain rule of relative entropy); the coboundary on slopes is a short derivation. Landauer's
   kT ln 2 for each forgotten bit stays a reading; no heat was measured.
+- **And on readings that are not Cauchy** (FDD and FDC runs 1, 14 December 2026, `plans/fdd-plan.md`,
+  `plans/fdc-plan.md`; predictions written first). Whitened LIGO strain read as a ratio of totals of d squared samples
+  has, for normal noise, the law F(d, d), and from it alone the lean at each depth, its spending and what a pass forgets
+  were predicted. On one segment all held (to 6.7% at worst), d = 3 leaning least as predicted; on the other the order
+  held and the sizes missed by 7 to 10%, two kills. The misses were then traced: the first segment's small one to H1's
+  loudness changing in stretches, the second's to the noise's own law (it survives shuffling within 16 ms and whole;
+  kurtosis 3.24), not to any dependence. The cycle's quantities follow the law the readings have. F(d, d), Imhof's
+  formula and permutation tests are classical; the bookkeeping on them is OBP's.
 
 ---
 
 **Sources and demos.** The rulings: R1643–R1649, R1652 (`../serial-parallel-nowhere.md`). The runs: CBU runs 1, 2, 3
-and 5; CNS run 1; BIT run 1 (`../reads-and-writes-runs.md`). Classical: J. von Neumann, *Mathematische Grundlagen der
+and 5; CNS run 1; BIT run 1; OBP, FDD and FDC runs 1 (`../reads-and-writes-runs.md`).
+Classical: J. von Neumann, *Mathematische Grundlagen der
 Quantenmechanik* (1932); R. Shaw, "Strange attractors, chaotic behavior, and information flow", *Z. Naturforsch.* 36a
 (1981), and its critique, *Z. Naturforsch.* 41a (1986), doi:10.1515/zna-1986-0607; G. Boole (1857), on the map
 x − 1/x; G. Letac, "Which functions preserve Cauchy laws?", *Proc. AMS* 67 (1977); PTEP 2016, 021A01; arXiv:1908.04006;
