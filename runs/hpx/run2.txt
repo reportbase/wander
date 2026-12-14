@@ -1,0 +1,76 @@
+HPX run 2
+healpy 1.20.1, numpy 2.5.3
+
+Data
+  4441 bursts to GRB261213999; sha256 e1212f14640e2724a0267637ca426fd91d0c2cb4ebc6d136a93827a4d93e7546 (the same as CBU run 7)
+
+Part H: the referees and the code
+  H1 48 cells, sim: vec2pix off healpy 0, ang2pix off healpy 0
+  H1 48 cells, bursts: vec2pix off healpy 0, ang2pix off healpy 0
+  H1 3072 cells, sim: vec2pix off healpy 0, ang2pix off healpy 0
+  H1 3072 cells, bursts: vec2pix off healpy 0, ang2pix off healpy 0
+H1: the counting reproduction of HEALPix agrees with healpy everywhere: True
+  H2 48 cells, 10^6 simulated: the word off its referee 0 (+ 0 undecided), HEALPix off its referee 0 (+ 0 undecided)  [17 s]
+  H2 3072 cells, 10^6 simulated: the word off its referee 0 (+ 0 undecided), HEALPix off its referee 0 (+ 0 undecided)  [29 s]
+H2: each grid's float64 cell agrees with its referee: True
+  H3a: 1 - (1 + q_j)^(-1/2) = j/K_r exactly at the rational edges, K_r = 3 and 12: True
+  H3b 48 cells, word: 4*10^6 simulated, counts 82717 to 84047, chi^2 = 68.3 on 47 df, p = 0.0228
+  H3b 48 cells, HEALPix: 4*10^6 simulated, counts 82685 to 84231, chi^2 = 48.9 on 47 df, p = 0.3982
+  H3b 3072 cells, word: 4*10^6 simulated, counts 1181 to 1433, chi^2 = 3045.5 on 3071 df, p = 0.6245
+  H3b 3072 cells, HEALPix: 4*10^6 simulated, counts 1166 to 1428, chi^2 = 3135.7 on 3071 df, p = 0.2038
+H3: both grids equal-area: True
+
+Part D: the bursts
+  D1 48 cells: the word off its referee 0 (+ 0 undecided), HEALPix off its referee 1 (+ 0 undecided)
+  D2 word: 48 cells, counts 69 to 114 (expected 92.5), chi^2 = 46.9 on 47 df, p = 0.4754
+  D2 HEALPix: 48 cells, counts 69 to 118 (expected 92.5), chi^2 = 45.0 on 47 df, p = 0.5555
+  D1 3072 cells: the word off its referee 1 (+ 0 undecided), HEALPix off its referee 1 (+ 0 undecided)
+D1: every burst's cell agrees with its referee in both grids: False
+D2 (reported, not a kill): both grids' 48 counts even at p > 0.01: True
+
+Part C: calls per point
+  C1 48 cells, bursts, from a vector: the word 0.0000 calls a point, HEALPix vec2pix 2.3652
+  C2 48 cells, bursts, from angles: HEALPix ang2pix 1.3537 calls a point; the word's turn to a vector 4.0000, then 0
+  C1 48 cells, sim, from a vector: the word 0.0000 calls a point, HEALPix vec2pix 2.3419
+  C2 48 cells, sim, from angles: HEALPix ang2pix 1.3321 calls a point; the word's turn to a vector 4.0000, then 0
+  C1 3072 cells, bursts, from a vector: the word 0.0000 calls a point, HEALPix vec2pix 2.3652
+  C2 3072 cells, bursts, from angles: HEALPix ang2pix 1.3537 calls a point; the word's turn to a vector 4.0000, then 0
+  C1 3072 cells, sim, from a vector: the word 0.0000 calls a point, HEALPix vec2pix 2.3419
+  C2 3072 cells, sim, from angles: HEALPix ang2pix 1.3321 calls a point; the word's turn to a vector 4.0000, then 0
+C1: from a vector the word 0, HEALPix 2.30 to 2.40: True
+C2: from angles HEALPix 1.30 to 1.40, the word 4: True
+
+Part F: float64 depth at the edges
+  F 48 cells, word: 4000 edges (6829 tries), 328000 points, 9723 undecided; mismatches by k (offset 2^-k): 51:3, 52:10, 53:42, 54:168, 55:285, 56:302, 57:262, 58:263, 59:260, 60:260; depth 50 bits  [37 s]
+  F 48 cells, HEALPix: 4000 edges (7295 tries), 328000 points, 0 undecided; mismatches by k (offset 2^-k): 47:1, 48:6, 49:33, 50:154, 51:655, 52:1731, 53:2718, 54:3344, 55:3615, 56:3663, 57:3707, 58:3675, 59:3686, 60:3687; depth 46 bits  [44 s]
+  F 3072 cells, word: 4000 edges (6085 tries), 328000 points, 1138 undecided; mismatches by k (offset 2^-k): 51:4, 52:19, 53:111, 54:550, 55:1173, 56:1664, 57:1955, 58:2126, 59:2200, 60:2222; depth 50 bits  [50 s]
+  F 3072 cells, HEALPix: 4000 edges (7001 tries), 328000 points, 0 undecided; mismatches by k (offset 2^-k): 47:3, 48:12, 49:39, 50:182, 51:750, 52:1773, 53:2699, 54:3293, 55:3577, 56:3653, 57:3655, 58:3633, 59:3632, 60:3640; depth 46 bits  [58 s]
+F1: every depth at least 46 bits: True
+F2: at 48 cells the word within 3 bits of HEALPix: False
+F3: at 3072 cells the word loses at most 6 bits to its 48-cell depth and is within 6 of HEALPix: True
+
+Part S: the cells' shape
+  S 48 cells, word: reach / sqrt(Omega) median 0.833, largest 1.061
+  S 48 cells, HEALPix: reach / sqrt(Omega) median 0.818, largest 0.901
+  S 3072 cells, word: reach / sqrt(Omega) median 0.820, largest 4.336
+  S 3072 cells, HEALPix: reach / sqrt(Omega) median 0.758, largest 1.031
+S1: HEALPix's largest at most 1.0 at both: False
+S2: the word's largest at most 1.3 at 48 cells and at least 3 at 3072: True
+
+H1: held
+H2: held
+H3: held
+D1: KILLED
+C1: held
+C2: held
+F1: held
+F2: KILLED
+F3: held
+S1: KILLED
+S2: held
+KHPH: not killed
+KHPD: KILLED
+KHPC: not killed
+KHPF: KILLED
+KHPS: KILLED
+(59 s)
