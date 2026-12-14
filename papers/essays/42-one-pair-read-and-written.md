@@ -1,0 +1,173 @@
+# One pair, read and written: the cycle the bit makes
+
+*The forty-second of a series of essays on what can be known from where one stands. Draft, 14 December 2026 (Tom: "let's
+turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
+cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
+finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
+R1643–R1649 and R1652, the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+`plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone. Every piece below is
+classical, and the essay names where each comes from. What is the series' own is the hinge that joins them into a cycle,
+and that is a reading, searched for and not found stated.*
+
+A baker kneads dough. The slab is stretched to twice its length, folded back on itself, stretched again, folded again.
+A raisin somewhere in it lands, after each fold, either in the half that stayed put or in the half that was turned over.
+Write down which, fold by fold, and the list of halves is a string of 0s and 1s; read the string back and the raisin's
+first place is recovered to one part in two, four, eight, as many as there were folds. Two things make this work. Each
+fold takes the whole slab, not some part of it, and leaves one answer, which half. And after the fold the slab is a slab
+again, the same shape, evenly spread, ready for the next.
+
+This essay is about those two things. Its claim is that the series' read and write are the baker's two moves: the read
+holds the whole pair and its relation space at once and keeps nothing; the write keeps one end and moves on. They
+handle the same pair, the bit, in opposite ways, and the way the one hands over to the other is a cycle. Each piece of
+that is classical, mathematics a century old or more. The cycle, the read's continuum and the write's choice joined so
+that each makes the next, is what the series adds.
+
+---
+
+## 1. How the read holds the bit
+
+A bit is two ends, 0 and 1, and the space between them (R1633, R1647). Take any point; from it pick another. Their gap is
+the thumb, and it sets up the relation space between two parties, h and v, from all of the one to all of the other. In
+slopes s = v/h the space runs from home, s = 0, through the corner, s = 1, to the horizon, s = ∞.
+
+The read holds that whole space at once, as one act (R1644). It does not pass along it or take time over it; it is given
+whole, the Cauchy heat 1/(1 + s²) laid over every value between the two ends (R1643). Its symmetry is the exchange,
+s ↔ 1/s, which swaps home and the horizon and fixes the corner, so the corner is the read's median, its equal share, the
+first thing any reader finds (R1630, R1648). What the read does not have is as important. It has no record: nothing is
+kept, no end preferred. It has no scale: one read has a ratio, never a size (R1635). It has no total as a number: the
+heat's total, the one chart-free number the angle's chart names π/2, is a completion the read never makes (R1639).
+
+So the read uses the pair as a *frame*. Both ends are present, as the bounds of a continuum, and neither is chosen. In
+the series' gloss, bits are read as a continuum and written as a choice (R1647).
+
+## 2. How the write uses it
+
+The write does the opposite. It keeps one end. Its record is one bit, which of two named ends, or up to log₂ K bits,
+which of the K equal slots a reader of capacity K lays on the space (R1644). The bit counts the write; it is not the
+write itself, which is the change a thing undergoes, with a size.
+
+Keeping an end breaks the exchange. The read was even between home and the horizon; the record is not. And keeping an
+end moves the pivot: the next read is taken from where the write left things (R1645). A write does not undo or collapse
+the read before it. It fixes the ends of the next one.
+
+That is the difference in one line. The read holds the pair as two bounds of a continuum, symmetric and unkept; the
+write holds it as a choice, one end kept and the symmetry spent. One pair, two uses (R1647).
+
+## 3. The handover
+
+Here is the hinge. When the write keeps an end, the read's corner, its median, the point it found and could not choose,
+becomes the *other end* of the next read. The next relation space runs from the end kept to the old corner, and the
+next read's corner falls in the middle of that.
+
+On slopes this is exact, and it is a map every mathematician knows. Keep the near half (bit 0, s below the corner) and
+the next read's space is laid by
+
+  s ↦ 2s / (1 − s²),
+
+which keeps home where it was and sends the old corner to the horizon. Keep the far half (bit 1, s above the corner) and
+it is
+
+  s ↦ ½(s − 1/s),
+
+which keeps the horizon and sends the old corner home. Each branch is the slope of a doubled turn, and together they
+are the doubling map, written on slopes; the second is half of Boole's map s − 1/s. Run the cycle and each pass peels
+off one binary digit of where the first picked point lay: the record of the writes is the binary word of the read's
+continuum, digit by digit, as the baker's list of halves is the raisin's place (CBU run 1, CNS run 1).
+
+The cycle can also be run backwards, but only with the record. Without the kept bits the map is two-to-one, and the
+past is lost; with them each step is undone exactly, in fractions: 1 + double(a)² is a rational square, so the inverse
+needs no root, and four thousand slopes, half LIGO's and half KiDS's, were read eight bits deep and written back to the digit (CNS run 1). The arrow from
+read to write is the record's: the read keeps nothing, the write keeps the bit, and it is the bit that lets the past be
+recovered.
+
+## 4. Why only the Cauchy makes the cycle repeat
+
+The baker's second condition was that the slab comes out even after each fold. The cycle needs the same: the next
+read must be like the last, or the bits it leaves are not fair and not independent, and the record leans.
+
+Under the Cauchy, and only under it, the handover leaves the geometry the same. The half-Cauchy on slopes is unchanged
+by both branches, so every pass of the cycle meets the same heat it met before, the bits come out fair and independent,
+and the arithmetic built from them is exact under every law but leaves only this one unmoved (CBU runs 1 and 5: the
+Cauchy unchanged by adding a slope to 5·10⁻³⁸, its rivals moved 0.13 to 0.46; rivals' bytes 7.50 to 7.97 bits, all
+leaning). That the Cauchy is the one smooth law the doubling keeps is classical (Chin, Jung and Markowsky 2019; its
+identity checked in CBU run 2); the series' use of it is to say what it means for the cycle: it is the condition for a
+read–write cycle to repeat with the same geometry. Other priors on a ratio, the uniform of Bayes and Laplace, Jeffreys's,
+the posit's Pareto, are each turned by the handover into something else; under them the cycle drifts (CBU run 3).
+
+The weight stays a premise (R1645, R1646). The pick implies the relation space, two ends and the continuum between them;
+it does not imply the Cauchy's weight on it, which is the even turn's. What the series shows is that, given that weight,
+the cycle closes; not that the cycle forces it.
+
+## 5. The classical pieces, kept apart
+
+Every move above is classical. What each piece has, and what it lacks for the cycle, is this.
+
+- **Von Neumann's two processes** (1932). Process 2 carries a state forward, continuous and reversible; process 1 is a
+  measurement, which leaves one outcome. The nearest classical pair to the read and the write, and the series names it so (R1647:
+  superposition and measurement). It keeps them as two postulates, and the outcome of process 1 hands the next process 2
+  a state, not a frame: nothing in it says the old median becomes the next end.
+- **The doubling map as the Bernoulli shift.** The map that doubles and folds, the baker's, shifts a binary word one
+  digit a step and yields one bit per step, its Kolmogorov–Sinai entropy ln 2; Shaw (1981) tied that rate to the
+  Lyapunov exponent, and it was argued over at the time (Z. Naturforsch. 1986). It has the cycle and the bit stream. It
+  has no read and no write: one map, applied, with no account of what holds the pair whole and what keeps an end.
+- **Boole's map and the Cauchy.** Boole's s − 1/s leaves Lebesgue measure on the line unchanged, and the Cauchy is the
+  invariant law of its relatives (Letac 1977; generalized Boole maps with exact Lyapunov exponents, PTEP 2016, 021A01;
+  a criterion for maps fixing i, arXiv:1908.04006). It has the stage, kept by the map. It has no bit and no cycle of two
+  uses.
+- **Quantum shifts with measurement.** The Bernoulli shift has quantum versions (arXiv:1110.5122), measurement and
+  feedback have been run on it (arXiv:2309.04520, 2405.14936), and the quantum baker's map tends to the classical shift
+  with measurement as a coarse-graining (arXiv:quant-ph/9908040). These join the shift and measurement. They do not make
+  the measurement's outcome the next frame's end, and they carry no Cauchy stage.
+- **Landauer** (1961). Letting a bit go costs at least kT ln 2. In the cycle the place for it is where a kept bit is let
+  go, the two-to-one step of §3 run without the record [reading]; not the read, which keeps nothing to erase, and not the
+  write, which keeps.
+- **Wheeler's "it from bit"** (1989). Physics from yes-or-no answers. It has the bit as the root and no mechanism: no
+  read, no handover, no law that makes the answers fair.
+- **Barandes's indivisible stochastic processes** (arXiv:2309.03085, 2507.21192). The nearest current programme: quantum
+  theory as a non-Markovian stochastic process, the measurement postulate dissolved into it. It has a single process
+  where the series has two uses of one pair, and it has no geometry of the pair and no Cauchy.
+- **Whitehead's process** (*Process and Reality*, 1929). An occasion takes in its world, completes itself, and becomes a
+  datum for the next: a read–write cycle in philosophy, its completion the next one's given. It has the cycle's shape. It
+  has no bit and no geometry, and its commentators find a strain exactly at the hinge, where the completed occasion
+  "loses its subjectivity" as it passes on.
+
+## 6. What the search found and did not find
+
+The search was made before this essay, ten searches across the mathematics, the quantum literature and the philosophy.
+Every piece of §§1–4 was found, each in its own field: the doubling map and its bit a step, the Cauchy kept by Boole's
+maps, the two processes, the cost of erasure, the cycle of occasions. Not found stated, as far as searched:
+
+- process 1 and process 2, or their counterparts, as two uses of one pair, a frame and a choice;
+- the handover, the old median become the next end, as the step of the cycle;
+- the Cauchy as the condition for such a cycle to repeat with the same geometry;
+- a cycle whose record is the digit stream of the read's continuum.
+
+That is the claim and its limit: the pieces are known; the assembly is the series' reading, new only as far as searched
+(R1598, R1650). It changes no number. The SHV and the DHV share the physics and are expected to (R1652); what this
+reading offers is a way to see why the read and the write are two and how they make one cycle.
+
+## 7. Fences
+
+- **A random qubit's ratio is not Cauchy.** For a state drawn evenly over the sphere, t = tan(θ/2) = |β/α| has the
+  density 2t/(1 + t²)², the plane's form (R1564). The stage's 1/(1 + t²) is the one-dimensional cut about an orientation
+  (R1626), the heat at a slope; it is not the spread of random states, and nothing here says it is.
+- **The weight is a premise** (§4). The cycle closes under the Cauchy; that it must be the Cauchy is the even turn's, not
+  the cycle's.
+- **The words.** The read is a continuum read, never "read continuously"; the bit is the record, never a continuous bit
+  (R1644); the read is one act and leaves a write, it does not run or take time (R1620).
+- **What is still to be run.** That the cycle under the Cauchy gives exactly one bit per pass (a Lyapunov exponent ln 2
+  in the slope chart, the Kolmogorov–Sinai entropy one bit), that the rivals' cycles lean by measured amounts, and where
+  Landauer's cost falls, are predictions for a plan (RWC) not yet written. They are not results here.
+
+---
+
+**Sources and demos.** The rulings: R1643–R1649, R1652 (`../serial-parallel-nowhere.md`). The runs: CBU runs 1, 2, 3
+and 5; CNS run 1; BIT run 1 (`../reads-and-writes-runs.md`). Classical: J. von Neumann, *Mathematische Grundlagen der
+Quantenmechanik* (1932); R. Shaw, "Strange attractors, chaotic behavior, and information flow", *Z. Naturforsch.* 36a
+(1981), and its critique, *Z. Naturforsch.* 41a (1986), doi:10.1515/zna-1986-0607; G. Boole (1857), on the map
+x − 1/x; G. Letac, "Which functions preserve Cauchy laws?", *Proc. AMS* 67 (1977); PTEP 2016, 021A01; arXiv:1908.04006;
+H. Chin, P. Jung and G. Markowsky (2019), on the Cauchy as the law the doubling keeps; R. Landauer, *IBM J. Res. Dev.* 5
+(1961); J. A. Wheeler, "Information, physics, quantum: the search for links" (1989); J. A. Barandes, arXiv:2309.03085
+and arXiv:2507.21192; A. N. Whitehead, *Process and Reality* (1929); the quantum shifts, arXiv:1110.5122,
+arXiv:2309.04520, arXiv:2405.14936, arXiv:quant-ph/9908040; lecture notes on the Bernoulli shift's entropy (Bristol,
+Caltech). Demos: `one-read.html` (one turn, one read), `writer-readers.html`, `sweep-zero.html`.
