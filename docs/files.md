@@ -1144,3 +1144,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   CBU run 5 applied (14 Dec 2026, Tom: "apply cbu5 to the papers etc."): Part 1 ("Bytes on the Cauchy" after "The
   pair's two ends, and infinity"; Code and data), the physics paper (§9, a §13.2 row, §13.3, Code and data), essays 1
   and 16 and the README, CLAUDE.md's R1649 line. SPN "CBU run 5, applied".
+  `plans/cbu6-plan.md` (14 Dec 2026, Tom: "plan cbu6"): CBU run 6's plan, before any script: S the number system's
+  structure (KC6S), Q what needs a root (KC6Q), I′ the invariance again with KC5I's fix (KC6I), F a float chain's
+  depth. SPN "The CBU run 6 plan".
