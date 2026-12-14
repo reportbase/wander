@@ -1246,3 +1246,14 @@ tested on measured data or exact mathematics; pages and engine work only where t
   S₂, then D > b unknown). KTP not killed: the facing pivot reads m/D, m, m(D + b²/(5D)) exactly; tilted, the shares
   sum to 10⁻⁴⁰ and the mass share's rate, ±0.44998 in each hemisphere, cancels only in the two; TWB's Lagrangian with
   the read potentials gives Kidder's EIH exactly and the double pulsar at +0.49σ. Runs §30, SPN "TWP run 1".
+  `papers/essays/42-one-pair-read-and-written.md` (14 Dec 2026, Tom: "let's turn out attention to the read write
+  hypothesis and how the read and write differ in how they manage the bit, and the cycle that that creates."; "much of
+  this is also been explored classically.   however, we have some new ideas that may finally explain how that are
+  connected into a cycle."; "do the search first"; "this deserves a new essay."): essay 42, *One pair, read and
+  written: the cycle the bit makes* (a baker kneading dough): the read holds the bit as a frame, the write as a
+  choice; the handover, the read's corner become the next end, is the doubling map on slopes, 2s/(1 − s²) and ½(s −
+  1/s), its record the read's binary word, run back only with the bits kept (CNS); only the Cauchy makes the cycle
+  repeat (CBU); the classical pieces kept apart, each with what it lacks; the search (ten searches) found every piece
+  and not the hinge; fences: a Haar-random qubit's tan(θ/2) has density 2t/(1 + t²)², not the Cauchy; the weight a
+  premise; one bit a pass, the rivals' lean and Landauer's place predictions for RWC, not written. README row
+  ("forty-two essays"), `essays.html` card, smoke count 42 (not run). SPN "Essay 42 and the cycle search".
