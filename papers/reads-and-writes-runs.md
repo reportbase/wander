@@ -985,3 +985,18 @@ check); SPN "TWP run 1". Predictions first.
   - KiDS, reported: d = 0 near the floor (1.8·10⁻⁴ bits), d = 1 Jeffreys to 0.3%, d = 2 25% over Bayes–Laplace
     (catalogue pairs are not F(2, 2); isotropy fixes only d = 0 and 1, ISO).
   - F(d, d) is classical; the cycle's bookkeeping on it is OBP's. The weight stays a premise.
+
+## 33. Why the second LIGO segment departs (FDC run 1)
+
+`plans/fdc-plan.md`, `runs/fdc/model.py`, `runs/fdc/fdc.py`, `runs/fdc/run1.txt`; SPN "FDC run 1". Predictions first.
+
+- Run 1 (14 Dec 2026, Tom: "run fdc"): KLS and KLC killed; L2 held.
+  - The question, from FDD run 1: segment 1258000000's ratios of totals depart from F(d, d) by 7 to 10%.
+  - The moments, before the run: correlation between samples is too small to move the leans past 2% at m ≥ 4, and
+    slow changes of loudness, which explain 1245000000's small under-lean, are absent on 1258000000.
+  - The test: each channel shuffled within 16 ms windows, predicted to close the gap. It did not (S64 +7.8%, −7.6%,
+    −6.8% for d = 2, 3, 4 at m = 8). The full shuffle, reported, leaves the same gap, so the cause is in a single
+    sample's law: the whitened strain's marginal is not normal there (H1's kurtosis 3.24).
+  - L3's bound on d = 1 was set below the re-pairing's sampling noise (changes up to 1.3·10⁻³ bits); the kill stands.
+  - The cycle's quantities follow F(d, d) where the noise is the equal-scale normal; where it is not, they follow the
+    law the noise has. Every tool is classical (Imhof, Satterthwaite, scale mixtures, permutation).
