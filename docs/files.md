@@ -1103,3 +1103,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   essays".
   The essays' README and CBU run 2 (14 Dec 2026, Tom: "update the essays readme"): rows 1, 16 and 41 updated. SPN "The
   essays' README and CBU run 2".
+  `plans/cbu3-plan.md` (14 Dec 2026, Tom: "plan cbu 3"): CBU run 3's plan, written before any script: E′ the
+  quadrature fixed (KC3A), F the corner's turn carrying Bayes–Laplace to Pareto (KC3F), G the float ceiling as the
+  first steps' rounding carried (KC3G), H against the float64 arctangent reader, D′ Letac verbatim. Seeds: G 20261222.
+  SPN "The CBU run 3 plan".
