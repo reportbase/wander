@@ -1171,3 +1171,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   be used in the read-write cycle."): CNS's plan, before any script: S the type, R the cycle run backwards in
   fractions, A the Cauchy as the read's sum's attractor against the Gaussian on GBM T90; the useful classical parts
   tabled. SPN "The CNS plan".
+  `runs/cns/` (14 Dec 2026, Tom: "do what you need to do to establish the cauchy as a number system that could be used
+  in the read-write cycle."): `cns.py` (run 1: Parts S, R, A; needs SymPy, scipy, astropy and BIT run 1's caches for
+  LIGO and KiDS; fetches GBM T90 from HEASARC's TAP service, not committed, sha256 in the plan; about 20 minutes, Part
+  S's exact digits the slow step), `cns2.py` (run 2: A3 on the seconds thumb to n = 32, a minute), `run1.txt`,
+  `run2.txt`. KCNS, KCNR not killed; KCNA killed, KCNA2 not killed. Applied the same day: part 1, the physics paper,
+  essays 1 and 16 and the README, CLAUDE.md's R1649 line. Runs §24, SPN "CNS runs 1 and 2".

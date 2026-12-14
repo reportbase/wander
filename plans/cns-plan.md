@@ -165,3 +165,13 @@ Prediction from |c₁| = 0.7417 alone: n* = ⌈ln 10⁻³/ln 0.7417⌉ = 24 (pro
 found); at n* KS(share, uniform) < 0.005, the writer's sum KS(normal) > 0.03 and its skewness within 10% of
 4.9356/√24 = 1.007. **Kill KCNA2:** n* ≠ 24, or any of the three conditions fails at n*, or A1 (k ≤ 4) or A2 fails at
 any n ≤ 32.
+
+### Run 2 (14 December 2026; `python3 runs/cns/cns2.py`, output `runs/cns/run2.txt`): KCNA2 not killed
+
+- **n\* = 24, as predicted** from |c₁| = 0.7417 alone (no |c_k|, k ≤ 64, above it).
+- **At n\* = 24:** KS(share, uniform) 0.0017 < 0.005; the writer's sum KS(normal) 0.0628 > 0.03; its skewness 1.0064
+  against 4.9356/√24 = 1.0075.
+- **A1 and A2 held at every n ≤ 32** (A1's largest deviation 0.0049, tolerance 0.0089).
+- **KCNA2: not killed.** The read's sum reaches the Cauchy at whatever thumb, in a number of terms fixed in advance by
+  the law's first Fourier coefficient: four at the median, twenty-four at a thumb 18.7 times off it. At n = 32 the
+  writer's sum is still 0.056 from the normal. KCNA stays killed as recorded; this is its fix.
