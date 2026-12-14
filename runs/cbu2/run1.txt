@@ -1,0 +1,53 @@
+CBU run 2
+
+Part E: uniqueness in the Cayley variable
+E1: w(T2(s)) = w(s)^2: True; w(B2(s)) = -w(s)^2: True
+E1: m_n(L g) against m_2n(g), n = 2, 4, 6, five starts: worst |difference| 2.16e-24
+E2(a) mix 1/2 C(0,2)+1/2 C(0,1/2): numeric against exact: j=0 n=2 off 3.9e-62; j=0 n=4 off 4.4e-62; j=1 n=2 off 2.7e-62; j=1 n=4 off 2.9e-62; j=2 n=2 off 3.5e-62; j=2 n=4 off 3.5e-62; j=3 n=2 off 3.6e-62; j=3 n=4 off 3.6e-62
+  m2(L^j g), j = 0..7, exact: 0.111, 0.0123, 0.000152, 2.32e-8, 5.4e-16, 2.91e-31, 8.48e-62, 7.19e-123; m_128 computed directly 3.94e-62
+E2(a) mix 1/3 C(0,3)+C(0,1)+C(0,1/3): numeric against exact: j=0 n=2 off 2.3e-18; j=0 n=4 off 1.2e-18; j=1 n=2 off 1.2e-18; j=1 n=4 off 2.9e-19; j=2 n=2 off 2.9e-19; j=2 n=4 off 2.8e-21; j=3 n=2 off 2.8e-21; j=3 n=4 off 9.5e-26
+  m2(L^j g), j = 0..7, exact: 0.167, 0.0417, 0.0026, 1.02e-5, 1.55e-10, 3.61e-20, 1.96e-39, 5.76e-78; m_128 computed directly 1.96e-39
+E2(b) Bayes-Laplace: m2(L^j g) = m_(2^(j+1))(g), j = 0..13: 0.142, 0.0501, 0.0146, 0.00383, 0.000972, 0.000244, 6.1e-05, 1.53e-05, 3.81e-06, 9.54e-07, 2.38e-07, 5.96e-08, 1.49e-08, 3.73e-09; slope of log2|m| over j = 4..12: -1.999 (predicted -2.0) True; below 1e-3 first at j = 4
+E2(b) Pareto: m2(L^j g) = m_(2^(j+1))(g), j = 0..13: -0.142, 0.0501, 0.0146, 0.00383, 0.000972, 0.000244, 6.1e-05, 1.53e-05, 3.81e-06, 9.54e-07, 2.38e-07, 5.96e-08, 1.49e-08, 3.73e-09; slope of log2|m| over j = 4..12: -1.999 (predicted -2.0) True; below 1e-3 first at j = 4
+E2(b) Jeffreys: m2(L^j g) = m_(2^(j+1))(g), j = 0..18: 0.414, 0.293, 0.205, 0.143, 0.1, 0.0708, 0.05, 0.0353, 0.0249, 0.0176, 0.0125, 0.00882, 0.00623, 0.00441, 0.00312, 0.0022, 0.00156, 0.0011, 0.000779; slope of log2|m| over j = 4..12: -0.501 (predicted -0.5) True; below 1e-3 first at j = 18
+E2(c): m2 at j = 0: mix 1/2 C(0,2)+1/2 C(0,1/2) 0.1111, mix 1/3 C(0,3)+C(0,1)+C(0,1/3) 0.1667, Bayes-Laplace 0.1416, Pareto -0.1416, Jeffreys 0.4142: all above 1e-3 True
+
+Part C': the corner's tie named (half-open slots, a value on an edge goes up)
+LIGO 1258000000: H1 sha256 1de4aa92ace306652da8c9d2143f37fd0a8142df9a37e5722705858b09ebbe45
+LIGO 1258000000: L1 sha256 80c78cc647010480fea23b078f68b8b9cad945f477f783dfa481200c6fe435dc
+LIGO: 2080768 slopes |L/H| (whitened as FWD, IQR-scaled)
+LIGO: N = 2080768; exact ties at 1.0: 0; other slopes within 1e-12 of an edge: 0; reference at 50 digits ...
+  K =  2: off the tie-named reference 0; counts off B5's (side left) 0; deficit 0.000001, off 0.0e+00 True
+  K =  4: off the tie-named reference 0; counts off B5's (side left) 0; deficit 0.000009, off 0.0e+00 True
+  K =  8: off the tie-named reference 0; counts off B5's (side left) 0; deficit 0.000011, off 0.0e+00 True
+  K = 16: off the tie-named reference 0; counts off B5's (side left) 0; deficit 0.000014, off 0.0e+00 True
+  K = 32: off the tie-named reference 0; counts off B5's (side left) 0; deficit 0.000017, off 0.0e+00 True
+  K = 64: off the tie-named reference 0; counts off B5's (side left) 0; deficit 0.000031, off 0.0e+00 True
+  reader: 0 transcendental calls, 0 square roots
+KiDS G9: rows 0-599999 sha256 91d89ea8ed066e7e82c436ce087f96c3369adda29ede7aa97226111687290020
+KiDS: kept 598791 (weight > 0, fitclass = 0), 1130 dropped for an exact 0; 597661 slopes |e2/e1|
+KiDS: N = 597661; exact ties at 1.0: 553; other slopes within 1e-12 of an edge: 0; reference at 50 digits ...
+  K =  2: off the tie-named reference 0; counts off B5's (side left) 0; deficit 0.000006, off 0.0e+00 True
+  K =  4: off the tie-named reference 0; counts off B5's (side left) 0; deficit 0.000007, off 0.0e+00 True
+  K =  8: off the tie-named reference 0; counts off B5's (side left) 0; deficit 0.000019, off 0.0e+00 True
+  K = 16: off the tie-named reference 0; counts off B5's (side left) 0; deficit 0.000057, off 0.0e+00 True
+  K = 32: off the tie-named reference 0; counts off B5's (side left) 0; deficit 0.000111, off 0.0e+00 True
+  K = 64: off the tie-named reference 0; counts off B5's (side left) 0; deficit 0.000258, off 0.0e+00 True
+  reader: 0 transcendental calls, 0 square roots
+
+C6': 1e5 fresh C(0, 1) draws on s > 0, read to m = 62 (seed 20261221)
+  wrong by depth: m=30: 0, m=31: 0, m=32: 0, m=33: 0, m=34: 0, m=35: 0, m=36: 0, m=37: 0, m=38: 0, m=39: 0, m=40: 0, m=41: 1, m=42: 2, m=43: 7, m=44: 10, m=45: 18, m=46: 44, m=47: 93, m=48: 187, m=49: 385, m=50: 769, m=51: 1485, m=52: 3069, m=53: 6127, m=54: 12284, m=55: 24500, m=56: 44408, m=57: 65178, m=58: 79815, m=59: 88782, m=60: 93770, m=61: 96585, m=62: 98192
+  first wrong m = 41; growth ['2.06', '2.00', '1.93', '2.07', '2.00', '2.00', '1.99'], geometric mean 2.01; share at 55 0.245; first >= 0.9 at m = 60; share at 62 0.9819
+
+E1: KILLED
+E2a: KILLED
+E2b: held
+E2c: held
+C5': held
+C6' first 35-43: held
+C6' growth 1.8-2.2: held
+C6' share55 0.15-0.40: held
+C6' 0.9 at 57-60: held
+C6' share62 >= 0.99: KILLED
+KC2A: KILLED
+KC2C: not killed

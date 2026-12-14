@@ -1090,3 +1090,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   The CBU run 2 plan (14 Dec 2026, Tom: "plan cbu 2"): `plans/cbu2-plan.md`: uniqueness checked through the Cayley
   variable (the doubling squares it; moments m_n = m_{2n}; Riemann–Lebesgue), the corner's tie named (half-open
   slots), the ceiling read to m = 62, the prior art opened. Kills KC2A, KC2C. SPN "The CBU run 2 plan".
+  CBU run 2 (14 Dec 2026, Tom: "run cbu2"): `runs/cbu2/cbu2.py` (mpmath for E1 and the mixtures, numpy Gauss–Legendre
+  in the share chart for the rivals' moments to n = 2²², BIT's loaders by ast; a few minutes), output
+  `runs/cbu2/run1.txt`, recorded under the plan and runs §18, Part D from a delegated search. KC2C not killed (the tie
+  named, BIT matched exactly); KC2A killed by quadrature tolerances; C6′ share at 62 killed. SPN "CBU run 2".

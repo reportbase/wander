@@ -155,4 +155,77 @@ D4 bounds the "assembly ours".
 
 ## Runs
 
-(none yet)
+### Run 1 (14 December 2026; Tom: "run cbu2"; `python3 runs/cbu2/cbu2.py`, output `runs/cbu2/run1.txt`): KC2C not killed; KC2A killed by two quadrature tolerances, E1 on Jeffreys and E2(a) on the second mixture, with every identity exact; C6′'s last clause killed
+
+- **E1: killed in its letter, on one start.**
+  - The identities hold exactly: w(T₂) = w² and w(B₂) = −w².
+  - m_n(L g) against m_{2n}(g) at n = 2, 4, 6, per start: 4·10⁻⁴⁸ and 5·10⁻⁴⁸ for the two mixtures, 6·10⁻⁴⁸ for
+    Bayes–Laplace and Pareto, 2.2·10⁻²⁴ for Jeffreys, against 10⁻³⁰ predicted. The per-start figures come from a
+    diagnostic rerun after the verdict, which changes nothing. Jeffreys's |θ|^(−1/2) at the split points held the
+    45-digit quadrature to 24 digits.
+- **E2(a): killed in its letter.**
+  - First mixture: numeric moments against the Poisson formula within 4·10⁻⁶² for j = 0 to 3.
+  - Second mixture (with C(0, ⅓), poles 0.35 from the real axis in the share chart): off by 2·10⁻¹⁸ to 10⁻²⁵ at the
+    plan's four pieces a period, against 10⁻²⁵. The same moments in E1's setting (45 digits, eight pieces) agreed to
+    5·10⁻⁴⁸.
+  - The doubly exponential decay held exactly: m₂(L^j g) at j = 6 is 8.5·10⁻⁶² and 2.0·10⁻³⁹. m₁₂₈ computed directly
+    matched it.
+- **E2(b): held.**
+  - Slopes of log₂|m₂(L^j g)| over j = 4 to 12: −1.999 (Bayes–Laplace), −1.999 (Pareto), −0.501 (Jeffreys), against
+    −2, −2, −½.
+  - Every start fell below 10⁻³: Bayes–Laplace and Pareto at j = 4, Jeffreys at j = 18.
+  - Seen in passing: Pareto's moments are Bayes–Laplace's with the sign of m₂ flipped, equal in size at every j. The
+    posit's Pareto is Bayes–Laplace carried by the corner's Möbius map u = (1 + s)/(1 − s), w ↦ iw. The density matches
+    at six rational points exactly, not shown symbolically.
+- **E2(c): held.** m₂ at j = 0 was 0.111, 0.167, 0.142, −0.142 and 0.414.
+- **KC2A: killed,** by E1's and E2(a)'s numerical tolerances alone. The argument's identities are exact, every start's
+  moments fall, and the rates are as predicted. A fix sets the tolerance by the quadrature, or splits Jeffreys
+  differently, in a new run. Since Part D found the argument stated (Chin, Jung and Markowsky 2019, Lemma 6), the
+  uniqueness can be cited there as a classical proof, with this run's identities as a check of its pieces.
+- **C5′: held, KC2C not killed.**
+  - With the tie named (half-open slots, s = 1.0 to slot K/2), every index on both streams at K = 2 to 64 equals the
+    reference with no band.
+  - Every count equals B5's laid-edge count under side "left", and the deficits agree to 0.0 (printed to 10⁻¹), on
+    KiDS too.
+  - No slope other than 1.0 lies within 10⁻¹² of an edge. 0 calls, 0 roots.
+  - Run 1's kill was the tie and nothing else.
+- **C6′.**
+  - First wrong index at m = 41 (band 35–43). Held.
+  - Growth 2.01 a bit. Held.
+  - Share at 55: 0.245. Held.
+  - Share at least 0.9 first at m = 60 (band 57–60). Held, at its edge.
+  - Share at 62: 0.982, against at least 0.99. Killed. The saturation runs slower than 1 − exp(−c·2^m): about 98% by 62.
+- **Part D, opened (by a delegated search, 14 December; sources read as noted).**
+  - **D1, Letac 1977 (*Proc. AMS* 67(2), 277–286):** not opened; ams.org refused automated reads. Second-hand from
+    Aaronson 1978, p. 234, opened in full: "a measurable transformation T of ℝ preserves the class of Cauchy
+    distributions iff either T ∈ M(ℝ) or −T ∈ M(ℝ)", the real restrictions of inner functions of the upper
+    half-plane. Also Proposition 2.3, attributed to Letac: Lebesgue measure is kept when α(f) = 1 (Boole). T_k
+    belongs to the class: it is (k/2)[1/(1 − s) − 1/(1 + s)], point masses at ±1. That is our inference, not stated.
+    Confirmed second-hand; the verbatim theorem is open.
+  - **D2, Aaronson 1978 (*Ann. IHP B* 14(3), 233–253, Numdam), opened in full.**
+    - Theorem 1.1: an inner function with an interior fixed point ω₀, not one-to-one, is exact for P_{ω₀}.
+    - Proposition 2.2: α(f) > 1 is dissipative.
+    - Theorem 3.4: f(ω) = ω + ∫ dν/(t − ω), Boole's case, is exact and rationally ergodic, with return sequence √n.
+
+    Confirmed. "Unique absolutely continuous invariant law" follows from exactness and is not stated in those words.
+    Adler and Weiss 1973 (*Israel J. Math.* 16(3), 263–278) was seen as abstract only: Boole's map is ergodic.
+  - **D3, Lindstrom 2019 (CoNGA '19, DOI 10.1145/3316279.3316286, OSTI 1526855), opened in full.**
+    - "Note that reciprocal closure generally holds only when one of the interval endpoints is in X₁", that is,
+      {±∞, 0}. Confirmed nearly verbatim.
+    - Posits are type-1 Pareto; at es = 0, f(x) = x⁻².
+    - tan⁻¹ is named as an admissible coding function. The Cauchy is not named, and the chord's midpoint is not found.
+
+    The posit paper is Gustafson and Yonemoto 2017 (*Supercomputing Frontiers and Innovations* 4(2), 71–86), not
+    Gustafson alone.
+  - **D4, the assembly.** Seven web searches; queries listed in the delegated report and kept with the run's notes.
+    - Umeno 1997 (arXiv chao-dyn/9704007; Phys. Rev. E 58, 1998, 2644): ½(x − 1/x) ergodic for a unique absolutely
+      continuous invariant law, the Cauchy, through cot doubling.
+    - Chin, Jung and Markowsky 2019 (arXiv 1908.04006), Lemma 6–7: the Cayley conjugacy to z ↦ −z² and the Fourier
+      argument "|c_n| = |c_{2n}| = |c_{4n}| = ⋯ and lim c_n = 0", for ergodicity.
+
+    Part E's argument is therefore classical, a reproduction. Not found:
+    - the comparison of the Cauchy, Bayes–Laplace, Jeffreys and the posit as invariant laws of one bit map, with the
+      exchange;
+    - the doubling used as a table-free, arctangent-free slot index for equal Cauchy slots.
+
+    "The assembly ours" holds as far as these seven searches reach.
