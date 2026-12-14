@@ -1030,3 +1030,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   its trade of speed for worst look reproduced in slew; the record still sums, the hold no longer a projection; the
   4–5× not at a matched bill) and §10 an open item 5 (levels against a gear in slew, predicted, unmeasured). The
   archive copy untouched. SPN "The Unit Rule and BTL".
+  The BTL run 4 plan (14 Dec 2026, Tom: "run btl 4"): `plans/btl4-plan.md`, the fairer race of *The Unit Rule* §10,
+  item 5: run 3's gearshift against run 2's log tables at K = 64 and 128 and the log filter with a gear of its own
+  (the same m-match trigger on the sign of ln x − L, gain γ₀·2^g capped at 1), and the four under gaps (half dropped,
+  bursts of 200), calibrated before any data in `runs/btl4/predict.py` (readers of runs 2 and 3 taken by name;
+  `slots_run`, `gear_gap`, `gfilt_run`, `logf_gap`, `masks`; output `predict.txt`). Seed 20261216. Predictions P1–P7,
+  kill KB4. SPN "The BTL run 4 plan". Nothing run on data.
