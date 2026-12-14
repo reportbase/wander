@@ -220,6 +220,7 @@ merged with every point and tag kept (R1424); a new rule goes at the top of its 
 - Say "finite first moment", never "bounded", for when a mean settles. (R1461)
 
 ### Wording
+- The Cauchy is a large body of work, classical and current, the Gaussian's counterpart (stable laws, α = 1 against 2): its failed mean and its median (Poisson 1824; Cauchy–Bienaymé 1853; the median's 8/π²), its Möbius, angle-free side (Knight 1976, Letac 1977, McCullagh 1996) and its present uses are known; ours is the framing, the Cauchy explained as part of the read–write cycle (the stage, K against N, the median the read's); never present a Cauchy fact as ours or as neglected, cite the piece and claim the reading. (R1650)
 - Classical does not mean well known: name each piece's source, and say whether the assembly was found stated; where the pieces are trivial and the package obscure, claim the assembly only. (R1619)
 - Begin the geometry with "take any point; from it pick another"; say two points turned, not a bar; no eyes: say points taken and picked, and don't explain geometry with eyes or human vision. (R1156, R1153, R1165, R1426)
 - Say read geometry and write geometry. (R1091)
