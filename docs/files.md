@@ -1295,3 +1295,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   two segments' second moments only and gives the models Z, C (Imhof's formula) and B (scale mixture over 1 s blocks);
   no lean of the data. The test is a 16 ms local shuffle against B. The same change puts `runs/bit/bit.py`'s run under
   `if __name__ == "__main__":`, so `from bit import ligo, kids` (OBP) no longer reruns BIT. SPN "The FDC plan".
+
+  14 Dec 2026 (Tom: "run fdc"): FDC run 1, `runs/fdc/fdc.py` and `runs/fdc/run1.txt`, about 20 s from
+  `/tmp/bit-cache`. KLS and KLC killed, L2 held: the departure of FDD's segment 1258000000 is in the whitened strain's
+  marginal, not its dependence. Record in the plan's Runs, runs §33, SPN "FDC run 1".

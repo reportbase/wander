@@ -93,3 +93,27 @@ Also in this change: `runs/bit/bit.py`'s run is put under `if __name__ == "__mai
 moves.
 
 ## Runs
+
+### Run 1 (14 December 2026; Tom: "run fdc"; `python3 runs/fdc/fdc.py`, output `runs/fdc/run1.txt`)
+
+**KLS and KLC killed.** L2 held; L1 and L3 failed.
+
+- **L1 failed (1258000000).** The 16 ms shuffle leaves the gap where it was: at m = 8 S64 gives 0.03549, 0.01571,
+  0.06911 for d = 2, 3, 4, against B's 0.03293, 0.01700, 0.07412 and the unshuffled 0.03525, 0.01531, 0.06873
+  (+7.8%, −7.6%, −6.8% from B). Every depth from 2 to 8 is outside the 5% band for all three, and H_1 for d = 2 and 4.
+- **The full shuffle (reported) says where the cause is.** S-inf, which removes every dependence and keeps only each
+  channel's marginal, gives 0.03509, 0.01573, 0.07021: the same gap (+6.6%, −7.5%, −5.3%). On 1258000000 the departure
+  is in the marginal of the whitened, IQR-scaled strain, the shape of a single sample's law, not in how samples
+  depend on one another at any range. H1's kurtosis there is 3.24, against 3 for normal noise (`model.txt`).
+- **L2 held (1245000000).** S64 within the band of B for d = 2, 3 and 4 at every m and n, and in H_1 (d = 4 at m = 8
+  0.07212 against 0.07200). Unshuffled was within the band too. S-inf moves d = 4 to 0.07306 (+1.5%), the loud
+  stretches mixed into the quiet.
+- **L3 failed on d = 1.** d = 0 moved by at most 1.0·10⁻⁵ under S64, as predicted. d = 1 moved by up to 1.26·10⁻³ bits
+  in a D_m on 1245000000 and 7.3·10⁻⁴ on 1258000000, and its Ĥ_1 by 7.6·10⁻⁴, over the 3·10⁻⁴ bound. The full
+  shuffle moves d = 1 by about as much, so the change looks like the sampling noise of re-pairing two million
+  samples, whose size grows with a lean near half a bit (d = 0's, near zero, barely moves); the bound was set below
+  it. Not tested further; the kill stands.
+- **What it says.** FDD's model is right where the strain is an equal-scale normal; 1245000000's small under-lean
+  is H1's slow changes of loudness (B, as the plan's moments read); 1258000000's departure is the shape of the
+  marginal itself. Correlation, slow variance and dependence under 16 ms are each ruled out as its cause by this run
+  (the first by the moments, the second by B ≈ F there, the third by S64 and, with any range, S-inf).
