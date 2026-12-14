@@ -1041,3 +1041,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   SPN "BTL run 4". Kill KB4 killed by P3 on LIGO (the geared filter's five-decade first hit 1.80 times the
   gearshift's); P2 holds (levels do not buy slew); P6 killed on both streams; the geared filter settles faster than
   the gearshift and overshoots a fifth to a tenth as far. The papers' R1627 passages not yet updated.
+  BTL run 4, applied (14 Dec 2026, Tom: "yes, proceeed."): *Reads and Writes* (the claim table, after the BTL
+  paragraph, its R1627 and DHV-route paragraphs), the physics paper (§9, §13.2's row, §13.3, the SHV-preferred and
+  DHV-route paragraphs, Code and data), CLAUDE.md's R1627 line and *The Unit Rule* (§6's note, §10's item 5,
+  answered): two numbers favour the DHV, each paid in calls, OCT's nodes and recovery after a jump at equal memory in
+  the write. SPN "BTL run 4, applied".
