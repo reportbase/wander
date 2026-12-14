@@ -665,3 +665,22 @@ to the constant-gain log filter's steady RMS 0.200; on BIT's LIGO and KiDS slope
   - N7, the counts: one exp in each counted run, the table's α₀ laid inside the run, the same at every length; none a
     cycle, no square root. Killed by the check as written.
 
+## 15. From the central hypothesis: the fairer race (BTL run 4)
+
+`plans/btl4-plan.md`, `runs/btl4/btl4.py`, `runs/btl4/run1.txt`, `runs/btl4/predict.py`; SPN "BTL run 4". Predictions
+first, calibrated on synthetic draws of the turn's weight. The race *The Unit Rule* §10, item 5, left open: run 3's
+gearshift against run 2's log tables at K = 64 and 128 (the gear's state as levels) and against the log filter given the
+gearshift's gear on its gain (γ₀·2^g, capped at 1), all at steady RMS 0.200; and under gaps, every register held through
+a dropped frame. On BIT's LIGO and KiDS slopes, run 1's schedule.
+
+- Run 1 (14 Dec 2026, Tom: "run btl 4"): kill KB4 killed, by P3 on LIGO (one ratio of sixteen); P2 holds; P1, P4, P5
+  and P7 hold; P6 killed on both streams.
+  - P2, levels: K = 64 and 128 first hit at five and ten decades 4.7 to 7.8 times gear m = 4's, 1.12 to 1.60 times the
+    filter's (LIGO ten decades: K = 128 200.5 cycles, the filter 139.5, the gear 28).
+  - P3, a gear for the filter: first hit and settle under half the plain filter's everywhere (0.14 to 0.42), settle 0.50
+    to 0.94 of the gearshift's; first hit at five decades on LIGO 1.80 times the gearshift's at m = 4 (band 1.5). Killed
+    on LIGO.
+  - P4, the price: the geared filter's overshoot at ten decades 0.57 to 0.91 in ln, the gearshift's 1.09 to 6.16.
+  - P6, gaps: three readers at 1.77 to 2.20 times their unbroken first hits under half dropped; the geared filter's
+    five-decade first hit unsteady (1.11 to 4.35). Killed on both.
+  - P1, P5, P7: rest within 4%, tails within 2%, bursts as predicted.
