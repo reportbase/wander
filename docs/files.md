@@ -1046,3 +1046,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   DHV-route paragraphs, Code and data), CLAUDE.md's R1627 line and *The Unit Rule* (§6's note, §10's item 5,
   answered): two numbers favour the DHV, each paid in calls, OCT's nodes and recovery after a jump at equal memory in
   the write. SPN "BTL run 4, applied".
+  The essays and BTL (14 Dec 2026, Tom: "update the essays"): essay 11 gains "Memory in the write" (BTL runs 2 to 4),
+  essay 1's "The cycle as a loop" two sentences, essay 40's "Where the DHV is the road taken" two numbers (OCT;
+  recovery after a jump, memory in the step on either road), the README's row for essay 11. SPN "The essays and BTL".
