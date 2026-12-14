@@ -1257,3 +1257,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   and not the hinge; fences: a Haar-random qubit's tan(θ/2) has density 2t/(1 + t²)², not the Cauchy; the weight a
   premise; one bit a pass, the rivals' lean and Landauer's place predictions for RWC, not written. README row
   ("forty-two essays"), `essays.html` card, smoke count 42 (not run). SPN "Essay 42 and the cycle search".
+  `plans/rwc-plan.md` (14 Dec 2026, Tom: "write the RWC plan"): RWC's plan, before any script: the read–write cycle's
+  bookkeeping on slopes. L, one bit a pass: the rational coboundary T′(s) = 2(1 + T(s)²)/(1 + s²) on both branches
+  telescopes the stretch, ln 2 under the Cauchy; checked exactly, along fair orbits, on LIGO and KiDS (within 0.01
+  nats) and for the rivals after six passes. V, the rivals lean (Bayes–Laplace, Jeffreys, the log-normal matched in
+  quartiles): the depth-m lean D_m rises to KL(ν‖μ)/ln 2, and the passes drive it down. E, what a pass forgets: H(b₁ |
+  T(s)) = 1 − [KL(ν‖μ) − KL(T#ν‖μ)]/ln 2, one bit only under the Cauchy; Landauer's kT ln 2 a reading, no
+  thermodynamics tested. Kills KRL, KRV, KRE. No probe made. SPN "The RWC plan".
