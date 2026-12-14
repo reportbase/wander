@@ -1119,3 +1119,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   empty and full relative to each other; the corner becomes the next read's edge; gloss "bits are read as a continuum
   and written as a choice". In *Reads and Writes* part 1 after "A bit's geometry", CLAUDE.md (a line at the top of
   "The sweep, the read and Ω", R1643's line pointed to it), essay 1, SPN R1647.
+  `plans/cbu4-plan.md` (14 Dec 2026, Tom's "yes"): CBU run 4's plan, before any script: J the cycle's bits on BIT's
+  data against the rivals' exact leans (KC4J), R the leans deeper (KC4R), P a split of two Poisson totals (scored), K
+  the three-slot rational reader (KC4K). SPN "The CBU run 4 plan".
