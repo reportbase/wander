@@ -1,0 +1,80 @@
+CBU run 4
+
+LIGO 1258000000: H1 sha256 1de4aa92ace306652da8c9d2143f37fd0a8142df9a37e5722705858b09ebbe45
+LIGO 1258000000: L1 sha256 80c78cc647010480fea23b078f68b8b9cad945f477f783dfa481200c6fe435dc
+LIGO: 2080768 slopes |L/H| (whitened as FWD, IQR-scaled)
+KiDS G9: rows 0-599999 sha256 91d89ea8ed066e7e82c436ce087f96c3369adda29ede7aa97226111687290020
+KiDS: kept 598791 (weight > 0, fitclass = 0), 1130 dropped for an exact 0; 597661 slopes |e2/e1|
+
+Part J: the cycle's bits on data (run 2's tie-named reader to m = 6)
+  LIGO m = 1: deficit 8.752e-07 = unfairness 8.752e-07 + total correlation 0.000e+00 (off 0.0e+00) True
+  LIGO m = 2: deficit 8.539e-06 = unfairness 1.395e-06 + total correlation 7.144e-06 (off 1.1e-16) True
+  LIGO m = 3: deficit 1.089e-05 = unfairness 1.573e-06 + total correlation 9.315e-06 (off 1.1e-16) True
+  LIGO m = 4: deficit 1.400e-05 = unfairness 3.357e-06 + total correlation 1.064e-05 (off 1.1e-16) True
+  LIGO m = 5: deficit 1.668e-05 = unfairness 3.366e-06 + total correlation 1.332e-05 (off 2.2e-16) True
+  LIGO m = 6: deficit 3.051e-05 = unfairness 3.460e-06 + total correlation 2.705e-05 (off 2.2e-16) True
+  LIGO: P(b2 = 1 given b1 = 0) = 0.49800 (n = 1041530, standard error 0.00049; within 0.003 of 1/2: True)
+  LIGO: P(b2 = 1 given b1 = 1) = 0.50115 (n = 1039238, standard error 0.00049; within 0.003 of 1/2: True)
+  LIGO: 62 prefixes of j = 1..5 with >= 1e4 samples; worst |P(b_(j+1) = 1 given prefix) - 1/2| = 0.00549 at (5, '00000', 65341): True
+  LIGO J4: at m = 6 deficit 3.051e-05, unfairness 3.460e-06, total correlation 2.705e-05: each at most the deficit True; the larger part: total correlation
+  KiDS m = 1: deficit 5.884e-06 = unfairness 5.884e-06 + total correlation 0.000e+00 (off 0.0e+00) True
+  KiDS m = 2: deficit 7.495e-06 = unfairness 6.571e-06 + total correlation 9.247e-07 (off 0.0e+00) True
+  KiDS m = 3: deficit 1.898e-05 = unfairness 8.627e-06 + total correlation 1.036e-05 (off 0.0e+00) True
+  KiDS m = 4: deficit 5.690e-05 = unfairness 8.771e-06 + total correlation 4.813e-05 (off 2.2e-16) True
+  KiDS m = 5: deficit 1.106e-04 = unfairness 8.776e-06 + total correlation 1.018e-04 (off 1.1e-16) True
+  KiDS m = 6: deficit 2.582e-04 = unfairness 9.637e-06 + total correlation 2.485e-04 (off 3.3e-16) True
+  KiDS: P(b2 = 1 given b1 = 0) = 0.50106 (n = 297977, standard error 0.00092; within 0.003 of 1/2: True)
+  KiDS: P(b2 = 1 given b1 = 1) = 0.49992 (n = 299684, standard error 0.00091; within 0.003 of 1/2: True)
+  KiDS: 62 prefixes of j = 1..5 with >= 1e4 samples; worst |P(b_(j+1) = 1 given prefix) - 1/2| = 0.02315 at (5, '10000', 19480): False
+  KiDS J4: at m = 6 deficit 2.582e-04, unfairness 9.637e-06, total correlation 2.485e-04: each at most the deficit True; the larger part: total correlation
+
+Part R: the rivals' lean, exactly (30 digits; slot edges tan(k pi / 2^(j+2)) the writer's referee)
+R1 Cauchy: P(b2 = 1 given b1 = 0) = 0.5, given b1 = 1 = 0.5; off the table 0.0 True
+  lean lambda_j, j = 1..10: 0.0, 0.0, 0.0, 0.0, 0.0, 2.268e-30, 3.451e-30, 5.226e-30, 9.454e-30, 2.069e-29
+R1 Bayes-Laplace: P(b2 = 1 given b1 = 0) = 0.41421356, given b1 = 1 = 0.58578644; off the table 2.0e-31 True
+  lean lambda_j, j = 1..10: 0.08579, 0.04712, 0.02428, 0.01224, 0.006132, 0.003067, 0.001534, 0.000767, 0.0003835, 0.0001917
+R1 Pareto: P(b2 = 1 given b1 = 0) = 0.58578644, given b1 = 1 = 0.41421356; off the table 9.9e-32 True
+  lean lambda_j, j = 1..10: 0.08579, 0.04712, 0.02428, 0.01224, 0.006132, 0.003067, 0.001534, 0.000767, 0.0003835, 0.0001917
+R1 Jeffreys: P(b2 = 1 given b1 = 0) = 0.27188667, given b1 = 1 = 0.72811333; off the table 2.0e-31 True
+  lean lambda_j, j = 1..10: 0.2281, 0.1786, 0.1344, 0.09885, 0.07172, 0.05159, 0.03691, 0.02631, 0.01871, 0.01328
+R2 Bayes-Laplace: slope of log2 lambda_j over j = 2..8: -0.992 (predicted -2 +- 0.4) False
+R2 Pareto: slope of log2 lambda_j over j = 2..8: -0.992 (predicted -2 +- 0.4) False
+R2 Jeffreys: slope of log2 lambda_j over j = 2..8: -0.463 (predicted -0.5 +- 0.2) True
+R3: |lambda_j(BL) - lambda_j(PA)|, j = 1..10, worst 7.2e-31: True
+
+Part P: a split of two Poisson totals, s = n1/n2 (n2 > 0), the tie named (n1 = n2 goes up)
+  lambda = 10: P(b1 = 0) = 0.455130506951, formula 0.455130506951 True; P(n1 = n2) = 0.08978; P(b2 = 1 given b1 = 0) = 0.923263; deficit at K = 64: 0.927 bits
+  lambda = 100: P(b1 = 0) = 0.485886420025, formula 0.485886420025 True; P(n1 = n2) = 0.02823; P(b2 = 1 given b1 = 0) = 1.000000; deficit at K = 64: 2.425 bits
+  lambda = 1000: P(b1 = 0) = 0.495539410862, formula 0.495539410862 True; P(n1 = n2) = 0.00892; P(b2 = 1 given b1 = 0) = 1.000000; deficit at K = 64: 4.019 bits
+
+Part K: three values a cycle
+K1: w(T3) = w^3: True; w(-1/T3) = -w^3: True; T3' = 3*(s**2 + 1)**2/(3*s**2 - 1)**2
+K1: the whole-line transfer of T3 (three preimages, RootSum) keeps C(0, 1): True
+K1: the half-line three-branch transfer keeps 2/(pi(1 + s^2)) at six points: worst off 1.0e-51 True
+  LIGO K =  3: off the reference 0 (+ 0 within 1e-14 of an edge); deficit 8.742e-06 True
+  LIGO K =  9: off the reference 0 (+ 0 within 1e-14 of an edge); deficit 1.214e-05 True
+  LIGO K = 27: off the reference 0 (+ 0 within 1e-14 of an edge); deficit 1.937e-05 True
+  LIGO K = 81: off the reference 0 (+ 0 within 1e-14 of an edge); deficit 3.971e-05 (band 0.0001) True
+  LIGO: slopes within 1e-14 (relative) of a K = 81 edge: 0; reader: 0 transcendental calls, 0 square roots
+  KiDS K =  3: off the reference 0 (+ 0 within 1e-14 of an edge); deficit 1.042e-05 True
+  KiDS K =  9: off the reference 0 (+ 0 within 1e-14 of an edge); deficit 3.981e-05 True
+  KiDS K = 27: off the reference 0 (+ 0 within 1e-14 of an edge); deficit 1.159e-04 True
+  KiDS K = 81: off the reference 0 (+ 0 within 1e-14 of an edge); deficit 2.778e-04 (band 0.0004) True
+  KiDS: slopes within 1e-14 (relative) of a K = 81 edge: 0; reader: 0 transcendental calls, 0 square roots
+
+J1: held
+J2: held
+J3: KILLED
+J4: held
+R1: held
+R2: KILLED
+R3: held
+P1: held
+P2: held
+P3: held
+K1: held
+K2: held
+K3: held
+KC4J: not killed
+KC4R: not killed
+KC4K: not killed

@@ -759,3 +759,22 @@ slots read bit by bit by the doubling, s ↦ 2s/(1 − s²) below the corner and
     depth (57 against 53), with no transcendental call. That is R1602's float gain at a measured size, obvious route
     against obvious route.
   - Jeffreys's quadrature stays at 10⁻²⁶, not cancellation (two diagnostics), cause open. Letac 1977 not opened.
+
+## 20. From the central hypothesis: the next read reads the last write (CBU run 4)
+
+`plans/cbu4-plan.md`, `runs/cbu4/cbu4.py`, `runs/cbu4/run1.txt`; SPN "CBU run 4"; R1647. Predictions first.
+
+- Run 1 (14 Dec 2026, Tom: "run cbu4"): KC4J, KC4R and KC4K not killed. J3 killed on one KiDS prefix by the corner's
+  553 ties. R2 killed for Bayes–Laplace and Pareto.
+  - On LIGO and KiDS the second bit given the first is within 0.002 of ½. Each rival would lean by an exact amount:
+    √2 − 1 and 2 − √2 for Bayes–Laplace and the posit's Pareto, equal and opposite at every depth (the corner's turn),
+    and 0.272 for Jeffreys. The bits are fair one by one under every law that keeps the exchange; only the Cauchy's
+    cycle has them independent.
+  - BIT's deficits are mostly the bits leaning on each other (total correlation 89% on LIGO, 96% on KiDS), with fair
+    marginals.
+  - Under a smooth rival the lean halves a depth (R2's −2 killed): each cycle's conditional law is off at first order
+    in the cell's width. The pushed law's faster approach to the Cauchy is cancellation across prefixes.
+  - A split of two Poisson totals on the same stage: the first bit exact, the second given the first 1.000000 at
+    λ = 100, 2.4 bits of deficit at K = 64. The stage is unchanged and the fill is the play's.
+  - Three values a cycle: slot by 3s² < 1 and s² ≥ 3, the triple-angle map, w ↦ ±w³. It reads LIGO and KiDS at
+    K = 3 to 81 with every index exact, no root and no call.
