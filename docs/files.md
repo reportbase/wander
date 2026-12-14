@@ -1299,3 +1299,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   14 Dec 2026 (Tom: "run fdc"): FDC run 1, `runs/fdc/fdc.py` and `runs/fdc/run1.txt`, about 20 s from
   `/tmp/bit-cache`. KLS and KLC killed, L2 held: the departure of FDD's segment 1258000000 is in the whitened strain's
   marginal, not its dependence. Record in the plan's Runs, runs §33, SPN "FDC run 1".
+
+  14 Dec 2026 (Tom: "yes, update the papers"): *Reads and Writes* gained "The lean read from how a reading is taken"
+  (FDD and FDC), a claims row and a Checked bullet; essay 42 a line in §4 and a §7 item (PR 1172).
+
+  14 Dec 2026 (Tom: "yes, write the plan for gamma-ray bursts"): `plans/grc-plan.md`, GRC, the read–write cycle on
+  burst directions. `runs/grc/model.py` (about 1 min; fetches BATSE's 4B exposure, recomputes EXP's GBM model, reads
+  no burst) gives the readings' exact leans under each sky and the estimator's spread from 400 drawn skies at each
+  catalogue's size, the bands the predictions use. SPN "The GRC plan".
