@@ -1,0 +1,56 @@
+CBU run 3
+
+Part E': the quadrature, with tolerances set by it (50 digits, t^2 at every piece's ends, eight pieces a period)
+E1' mix 1/2 C(0,2)+1/2 C(0,1/2): n=2 off 3.3e-52 (estimates 1.5e-94) False; n=4 off 1.1e-51 (estimates 3.7e-97) False; n=6 off 1.8e-51 (estimates 1.6e-97) False
+E1' mix 1/3 C(0,3)+C(0,1)+C(0,1/3): n=2 off 9.2e-52 (estimates 5.4e-91) False; n=4 off 1.3e-51 (estimates 4.0e-96) False; n=6 off 2.1e-51 (estimates 2.5e-97) False
+E1' Bayes-Laplace: n=2 off 3.3e-52 (estimates 2.9e-98) False; n=4 off 1.3e-51 (estimates 7.4e-98) False; n=6 off 2.3e-51 (estimates 1.4e-97) False
+E1' Pareto: n=2 off 1.2e-51 (estimates 2.9e-98) False; n=4 off 8.8e-52 (estimates 7.4e-98) False; n=6 off 5.8e-52 (estimates 1.4e-97) False
+E1' Jeffreys: n=2 off 1.9e-26 (estimates 2.0e-26) False; n=4 off 8.5e-27 (estimates 2.2e-29) False; n=6 off 3.0e-26 (estimates 2.0e-29) False
+E1': worst |difference| 2.96e-26 against 1e-40
+E2(a)' mix 1/2 C(0,2)+1/2 C(0,1/2): j=0 n=2 off 1.2e-51; j=0 n=4 off 8.4e-53; j=1 n=2 off 2.5e-52; j=1 n=4 off 1.6e-52; j=2 n=2 off 8.4e-52; j=2 n=4 off 2.7e-52; j=3 n=2 off 7.3e-52; j=3 n=4 off 3.0e-53
+E2(a)' mix 1/3 C(0,3)+C(0,1)+C(0,1/3): j=0 n=2 off 6.7e-52; j=0 n=4 off 5.0e-52; j=1 n=2 off 4.2e-52; j=1 n=4 off 3.0e-52; j=2 n=2 off 5.3e-52; j=2 n=4 off 2.8e-53; j=3 n=2 off 5.6e-52; j=3 n=4 off 1.1e-52
+
+Part F: the corner's turn u = (s + 1)/(1 - s), symbolically
+F1/F2: u > 1: BL->PA True, PA->BL True, C->C True; 0 < u < 1: BL->PA True, PA->BL True, C->C True; -1 < u < 0: BL->PA True, PA->BL True, C->C True; u < -1: BL->PA True, PA->BL True, C->C True
+F2: Jeffreys turned at u = 2: sqrt(3)/(12*pi) = 0.045944; minus each of the four at 2: Cauchy -0.017718, Bayes-Laplace -0.009611, Pareto -0.016556, Jeffreys +0.008431; none equal True
+F3: w(u(s)) = i w(s): True
+F3: m_2(BL) = (-6*meijerg(((-1, -1, -1/2), ()), ((-1/2, 0, 0), ()), 1) + meijerg(((-1, 0, 1/2), ()), ((0, 1/2, 1), ()), 1) + meijerg(((-2, -3/2, -1), ()), ((-3/2, -1, 0), ()), 1))/pi = 0.141593; m_2(PA) = 3 - pi = -0.141593; m_2(PA) = i^2 m_2(BL): False
+F3: m_4(BL) = 19/3 - 2*pi = 0.050148; m_4(PA) = 19/3 - 2*pi = 0.050148; m_4(PA) = i^4 m_4(BL): True
+
+Part G: the ceiling's law, 1e5 fresh C(0, 1) draws on s > 0, seed 20261222, read to m = 70
+  float states: finite True; exact zeros reached 0; exact 1.0 reached 0
+  ... 20000 samples, 15 s
+  ... 40000 samples, 30 s
+  ... 60000 samples, 45 s
+  ... 80000 samples, 61 s
+  referee done in 76 s
+G1: the reader's bits equal the digits of Phi_j for every sample and m <= 70: True (samples off: 0)
+G2: max |delta_i| = 0.725 * 2^-53 (below 1.3); mean |delta_i| = 0.1022 * 2^-53 (0.03-0.3): True
+G3: of 99991 samples wrong by m = 70, Delta_10 predicts the first wrong depth exactly for 0.9948 (>= 0.99)
+G4: observed / model share wrong: m=40: 0.00001 / 0.00001, m=41: 0.00001 / 0.00001, m=42: 0.00001 / 0.00003, m=43: 0.00004 / 0.00006, m=44: 0.00011 / 0.00012, m=45: 0.00019 / 0.00024, m=46: 0.00044 / 0.00048, m=47: 0.00090 / 0.00095, m=48: 0.00181 / 0.00191, m=49: 0.00370 / 0.00382, m=50: 0.00772 / 0.00764, m=51: 0.01502 / 0.01527, m=52: 0.03037 / 0.03055, m=53: 0.06118 / 0.06110, m=54: 0.12175 / 0.12219, m=55: 0.24194 / 0.24362, m=56: 0.44232 / 0.44427, m=57: 0.65021 / 0.65249, m=58: 0.79904 / 0.79933, m=59: 0.88797 / 0.88827, m=60: 0.93871 / 0.93874, m=61: 0.96706 / 0.96678, m=62: 0.98227 / 0.98230, m=63: 0.99043 / 0.99059, m=64: 0.99508 / 0.99504, m=65: 0.99744 / 0.99745, m=66: 0.99881 / 0.99873, m=67: 0.99947 / 0.99941, m=68: 0.99967 / 0.99970, m=69: 0.99981 / 0.99986, m=70: 0.99991 / 0.99994: True
+G5: share right, per-bit ratio m = 59..66: 59: 0.557, 60: 0.547, 61: 0.537, 62: 0.538, 63: 0.540, 64: 0.514, 65: 0.520, 66: 0.465; 2^m * right, m = 60..66: 7.07e+16, 7.6e+16, 8.18e+16, 8.83e+16, 9.08e+16, 9.44e+16, 8.78e+16; mean 8.42e+16: True
+  counts right by depth: m=54: 87825, m=55: 75806, m=56: 55768, m=57: 34979, m=58: 20096, m=59: 11203, m=60: 6129, m=61: 3294, m=62: 1773, m=63: 957, m=64: 492, m=65: 256, m=66: 119, m=67: 53, m=68: 33, m=69: 19, m=70: 9
+  |Delta|: mean 0.0611 * 2^-53, median 0.0472; share below 2^-62: 0.0338
+
+Part H: against the float64 arctangent reader, floor(arctan(s) * (2/pi) * 2^m), the tie at 1 named
+  share wrong by depth (doubling / arctangent): m=36: 0.0000/0.0000, m=37: 0.0000/0.0000, m=38: 0.0000/0.0000, m=39: 0.0000/0.0000, m=40: 0.0000/0.0000, m=41: 0.0000/0.0001, m=42: 0.0000/0.0002, m=43: 0.0000/0.0006, m=44: 0.0001/0.0010, m=45: 0.0002/0.0022, m=46: 0.0004/0.0045, m=47: 0.0009/0.0093, m=48: 0.0018/0.0192, m=49: 0.0037/0.0387, m=50: 0.0077/0.0765, m=51: 0.0150/0.1524, m=52: 0.0304/0.3056, m=53: 0.0612/0.5582, m=54: 0.1217/0.6886, m=55: 0.2419/0.7840, m=56: 0.4423/0.8577, m=57: 0.6502/0.9112, m=58: 0.7990/0.9458, m=59: 0.8880/0.9682, m=60: 0.9387/0.9820, m=61: 0.9671/0.9900, m=62: 0.9823/0.9943, m=63: 0.9904/0.9967, m=64: 0.9951/0.9982, m=65: 0.9974/0.9990, m=66: 0.9988/0.9994, m=67: 0.9995/0.9997, m=68: 0.9997/0.9998, m=69: 0.9998/0.9999, m=70: 0.9999/1.0000
+H1: the arctangent reader's first wrong index at m = 35 (36-45); the doubling reader's at m = 39
+H2: head constants p(m)/2^m: doubling 6.68e-18 (m 48-53), arctangent 6.62e-17 (m 45-50); ratio 9.91 (2-12)
+H3: half-wrong depth: doubling m = 57, arctangent m = 53; the doubling deeper by 4 (1-3.5)
+H4: the doubling reader: 0 transcendental calls, 0 square roots (numpy arithmetic only); the arctangent reader: 100000 arctan calls
+
+E1': KILLED
+E2(a)': held
+F1: held
+F2: held
+F3: KILLED
+G2: held
+G4: held
+G5: held
+H1: KILLED
+H2: held
+H3: KILLED
+H4: held
+KC3A: KILLED
+KC3F: KILLED
+KC3G: not killed

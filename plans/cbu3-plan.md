@@ -147,3 +147,50 @@ It would not show:
 - anything about nature (TCK).
 
 ## Runs
+
+### Run 1 (14 December 2026; Tom: "run cbu3"; `python3 runs/cbu3/cbu3.py`, output `runs/cbu3/run1.txt`): KC3G not killed; KC3A killed again on Jeffreys and by the estimate clause; KC3F killed in the script's letter by SymPy's form of one moment, the identities holding; H1 and H3 killed, the doubling reader deeper than predicted
+
+- **E1′: killed.**
+  - Four starts: every |difference| 3·10⁻⁵² to 2.3·10⁻⁵¹, below 10⁻⁴⁰. But mpmath's estimates were 10⁻⁹¹ to
+    10⁻⁹⁸, under the 50-digit rounding floor, so the clause "below ten times the estimates" could not hold at 50 digits.
+    That clause was a plan error: it named the quadrature's error and left out the working precision's.
+  - Jeffreys: 1.9·10⁻²⁶, 8.5·10⁻²⁷, 3.0·10⁻²⁶ at n = 2, 4, 6, as in run 2. mpmath's own estimate at n = 2 was
+    2.0·10⁻²⁶, so the quadrature knew it had not converged.
+  - Two diagnostics after the verdict, changing nothing, rule out cancellation: L g at 120 working digits
+    (`runs/cbu3/diag1.py`) and the arguments a + t² and b − t² formed at 130 digits (`diag2.py`) give the same
+    1.94·10⁻²⁶. The cause is open.
+- **E2(a)′: held.** Both mixtures within 3·10⁻⁵³ to 1.2·10⁻⁵¹ of the Poisson formula, j = 0 to 3, n = 2, 4. Run 2's
+  2·10⁻¹⁸ was its four pieces a period.
+- **KC3A: killed,** by Jeffreys and by the estimate clause. Every identity stays exact. The numerical check stands at
+  10⁻⁵¹ on four starts and at 10⁻²⁶ on Jeffreys.
+- **F1: held.** Bayes–Laplace turned by the corner is Pareto, and Pareto turned is Bayes–Laplace, exactly, on all four
+  regions of u.
+- **F2: held.** The Cauchy turned is itself. Jeffreys turned is √3/(12π) at u = 2, none of the four there.
+- **F3: killed in the script's letter.**
+  - The planned identity w(u(s)) = i·w(s) holds symbolically, and with it m_n(f turned) = iⁿ·m_n(f).
+  - The script added an exact moment check. m₄(BL) = m₄(PA) = 19/3 − 2π held. m₂(PA) = 3 − π. SymPy left m₂(BL) as
+    three Meijer G functions and could not simplify the difference.
+  - A diagnostic after the verdict evaluates SymPy's m₂(BL) against π − 3: zero to 160 digits.
+  - So m₂(BL) = π − 3 and m₂(PA) = −(π − 3), run 2's ±0.1416. The moments carry π, being totals.
+- **KC3F: killed in its letter,** by the script's own added check, and only by its form. Every identity the plan named
+  holds.
+- **G1: held.** Every sample's bits, at every m ≤ 70, equal the digits of Φ_j: 0 off. The float states stayed finite and
+  never reached 0 or exactly 1.0.
+- **G2: held.** max |δ_i| = 0.725·2^(−53); mean 0.102·2^(−53).
+- **G3: held.** Of 99,991 samples wrong by m = 70, Δ₁₀ gives the first wrong depth exactly for 99.48%.
+- **KC3G: not killed.** The ceiling is the first steps' rounding, carried exactly by the doubling.
+- **G4: held.** E[min(1, 2^m·|Δ|)] matches the observed share at every m from 40 to 70: 0.24194 against 0.24362 at 55,
+  0.98227 against 0.98230 at 62, 0.99991 against 0.99994 at 70. Within 0.01 throughout, and within 15% wherever the share
+  is at least 10⁻³.
+- **G5: held.** The share right falls by 0.557, 0.547, 0.537, 0.538, 0.540, 0.514, 0.520, 0.465 a bit over m = 59 to 66.
+  2^m times it runs from 7.1 to 9.4 (·10¹⁶), within ±25% of its mean. Counts right: 6129 at 60, 492 at 64, 9 at 70.
+- **|Δ|.** Mean 0.061·2^(−53), median 0.047·2^(−53). 3.4% lie below 2^(−62), the tail's source.
+- **H1: killed.** The arctangent reader's first wrong index came at m = 35, against 36–45. The doubling reader's came at
+  39.
+- **H2: held.** Head constants 6.68·10⁻¹⁸ (doubling, m = 48–53) and 6.62·10⁻¹⁷ (arctangent, m = 45–50): ratio 9.9,
+  about 3.3 bits.
+- **H3: killed.** Half-wrong at m = 57 (doubling) and m = 53 (arctangent): 4 bits, against 1 to 3.5. The arctangent
+  reader's share jumps at m = 53 (0.306 to 0.558), where its float runs out of digits for φ ≥ ½.
+- **H4: held.** 0 transcendental calls and 0 square roots, against 10⁵ arctangent calls.
+- **D′: not opened.** A fetch of ams.org, JSTOR and Crossref for Letac 1977 was refused in this session, and no other
+  route was tried. Letac stays second-hand, from Aaronson 1978.
