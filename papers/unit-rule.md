@@ -294,6 +294,32 @@ Every larger figure was levels in disguise, a handicapped baseline, or a surrend
 costs information about the stream, and when that information is wrong the cost is paid in the worst look, the clip
 count and the certificate.
 
+### Tested since: the tailored step after a jump, BTL runs 1–3
+
+*Added 14 December 2026 (Tom: "should we update the unit rule papaer"). Run here, each with its predictions written
+first: `plans/btl-plan.md`, `plans/btl2-plan.md`, `plans/btl3-plan.md`, `runs/btl*/`, SPN "BTL run 1" to "BTL run 3".
+The data are LIGO strain and KiDS shear slopes; a jump multiplies the stream's scale by one, five or ten decades.*
+
+[§9–§14] scored how closely a held run tracks a stream whose scale stays put. BTL asked the channel they did not score:
+how many looks a hold takes to catch up after the scale jumps. Three readers were raced against a constant-gain filter
+on the log of the hold:
+- **memoryless reads** (one bit, then K = 2 to 16 slots, each a fixed step in levels): slower than the filter after a
+  jump at every K, since the outermost step grows only as about ln(2K/π) + 1 (ten decades on LIGO: 478, 383, 310 and
+  259 looks at K = 2, 4, 8, 16, against the filter's 127);
+- **the tailored step**, one bit with a gear of a few bits in the write (the step doubles after m matching bits, halves
+  on a change, capped at 2⁸; adaptive delta modulation, Jayant 1970, and CVSD, Greefkes and Riemens 1970): at the
+  filter's steady error (0.98–1.00 of it, the 99th percentile within 3%), it first reaches the stream in 0.20–0.26 of
+  the filter's looks after five and ten decades (ten on LIGO: 29 against 142), and overshoots by 1.3 to 6.2 in ln on
+  the way (m = 4 the least).
+
+This is [§10]'s trade again, in the slew channel: the tailored step buys speed and pays in the worst look, here the
+overshoot. One difference from [§10]'s auto-exposure: every step is 2^g whole steps, so the hold never leaves the lattice
+anchored at the first look and the record still sums exactly. What it gives up is [§15]'s projection: the gear is
+memory, so the hold depends on the path, and the overshoot is that memory showing.
+
+[§11] warns that the advantage halves each time the race is made fairer, and the 4–5× was not raced at a matched bill:
+the filter carried one value and no gear. Two fairer races are left open (§10, item 5).
+
 ## 7. The corner as a landmark
 
 [§14a] is where the rule wins by more than 1.2×. The question there is not "what was the level" but "where did the
@@ -514,6 +540,12 @@ To these, OFS's frame adds a fourth:
 4. **Is holding in order with one slot the reader of `fpv-plan.md` run 5?** The hold band there and the hysteresis
    here are one device, and run 5 already measured its price on a gaze trace. A test would race the unit rule's ±1
    level band against run 5's L on the same trace.
+5. **Do levels buy back the tailored step's speed after a jump, as they bought back its median in [§10]?** A
+   prediction from BTL's laws, not yet measured: no. A memoryless read's reach a look grows as ln K, so three more bits
+   of levels add about ln 8 ≈ 2, while three bits of gear multiply the step by up to 256. If so, [§10]'s "levels
+   instead" holds for the median and the worst look and fails for slew. A test would race the gear against the unit
+   rule given the gear's bits as levels, and against the filter given a gear of its own, scoring overshoot and closure
+   beside recovery, and across gaps as in [§14a], where a gear left high may carry as the trend rule did.
 
 What the paper is, in one sentence:
 

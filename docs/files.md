@@ -1025,3 +1025,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the claim table's row) and CLAUDE.md's R1627 line: one number favours the DHV (OCT's nodes); recovery after a jump
   turned (the filter beats every memoryless read, loses to one bit with a gear in the write). SPN "BTL run 3,
   applied".
+  The Unit Rule and BTL (14 Dec 2026, Tom: "should we update the unit rule papaer"): `papers/unit-rule.md` §6 gains
+  "Tested since: the tailored step after a jump, BTL runs 1–3" (the gearshift is the archived paper's auto-exposure;
+  its trade of speed for worst look reproduced in slew; the record still sums, the hold no longer a projection; the
+  4–5× not at a matched bill) and §10 an open item 5 (levels against a gear in slew, predicted, unmeasured). The
+  archive copy untouched. SPN "The Unit Rule and BTL".
