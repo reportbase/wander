@@ -1111,3 +1111,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   integers scaled by 2^200 so the decomposition is exact, about 80 s; E′ several minutes) and `run1.txt`; `diag1.py`,
   `diag2.py` the diagnostics after the verdict. KC3G not killed, KC3A and KC3F killed (see the plan's Runs). Runs §19,
   SPN "CBU run 3".
+  CBU run 3 applied (14 Dec 2026, Tom: "apply cbu3 to the papers etc."): Part 1 ("A bit's geometry", Code and data),
+  the physics paper (§9, §13.2, §13.3, Code and data), CLAUDE.md's R1646 line, essays 1, 16, 41 and the README. SPN
+  "CBU run 3, applied".
