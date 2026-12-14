@@ -1153,3 +1153,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   CBU run 6 applied (14 Dec 2026, Tom: "apply cbu6 to the papers etc."): Part 1 ("What the number system is, and what
   needs a root"; Code and data), the physics paper (§9, the §13.2 arithmetic row, §13.3, Code and data), essays 1 and
   16 and the README, CLAUDE.md's R1649 line. SPN "CBU run 6, applied".
+  `plans/cbu7-plan.md` (14 Dec 2026, Tom: "plan cbu7"): CBU run 7's plan, before any script or count: E the plane's
+  root-free equal-area word (KC7E), N the naive two-byte word's lean (KC7N), D the Fermi GBM bursts' words (KC7D) and
+  their evenness (scored). SPN "The CBU run 7 plan".
