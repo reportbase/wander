@@ -1231,3 +1231,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   predicts each pivot reads exactly half at any tilt, the 32/5 and Peters–Mathews's f(e) exactly, ⟨P⟩ free of π and
   Ṗ_b in P_b keeping π^{8/3} from the orbit's turn, and both pulsars' GR values and measured ratios. Kill KGW. SPN
   "The GWR plan".
+  `runs/gwr/` (14 Dec 2026, Tom: "yes"): `gwr.py` (run 1; sympy and mpmath, under two minutes; the pulsars' values
+  from Weisberg and Huang 2016 and Kramer et al. 2021, read in the run, papers not committed), `run1.txt`;
+  `run1_first.txt` a fault in the check (sympy did not close W3's difference). KGW not killed: each pivot reads
+  exactly half the quadrupole flux at any tilt, (1/5)⟨Q⃛²⟩ and the circular 32/5 with no π; the orbit in the
+  half-slope gives Peters–Mathews's f(e); B1913+16 at 0.9983 (−1.0σ) and the double pulsar at 0.99998 (−0.4σ) of the
+  read route's Ṗ_b. Runs §29, SPN "GWR run 1".
