@@ -1190,3 +1190,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   positions on an edge, the plan's carve-out left out of the script), KHPF (the word 4 bits deeper than predicted) and
   KHPS (HEALPix 1.03 over 1.0) killed. Applied the same day: part 1, the physics paper's §13.2 row, CLAUDE.md's R1627
   line. Runs §25, SPN "HPX runs 1 and 2".
+  `runs/hpx/hpx3.py`, `hpx4.py`, `run3.txt`, `run4.txt` (14 Dec 2026, Tom: "1 2", the first): the igloo whose rings
+  carry 4·2^m bearings, predictions in the plan before each. Run 3, a greedy layout, KHG6 killed by its last two thin
+  rings; run 4, the layout chosen whole by dynamic programming, largest reach 1.022 √Ω against HEALPix's 1.031, KHG6'
+  killed by its own bound of 1.0. Each about 20 s; run 2's data and seeds through `hpx2.py`. Runs §25, SPN "HPX runs 3
+  and 4".

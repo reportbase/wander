@@ -178,3 +178,74 @@ it is run again.
 - **S2 held, S1 KILLED. KHPS killed**, narrowly. HEALPix's largest reach was 0.901 √Ω at 48 cells and 1.031 at 3072,
   over the bound of 1.0. The word's was 1.061 at 48 cells and 4.336 at 3072 (the polar wedges, as predicted). Medians:
   the word 0.833 and 0.820, HEALPix 0.818 and 0.758. The shape is the DHV's win, by a factor of 4.2 at 3072 cells.
+
+### Run 3's prediction (written before it runs; Tom: "1 2", the first): an igloo whose rings carry different numbers of bearings
+
+Run 2's one clear loss for the word was the cells' shape: every ring carried K_a = 128 bearings, so near each face's
+pole the cells were long wedges (largest reach 4.34 √Ω against HEALPix's 1.03). Part S of this plan noted the remedy: let
+ring j carry n_j = 4·2^(m_j) bearings and give it n_j cells' worth of the face, so the cumulative share after ring j is
+c_j = (n_1 + … + n_j)/1536, rational, and its edge q_j = 1/(1 − c_j)² − 1 is rational too. The word stays a face, a ring by
+q against rational edges, a quadrant and m_j bits of bearing by the bit cycle (m_j − 1 doublings): no root, no call.
+
+- **The layout (3072 cells, 1536 a face).** Fixed once, before any point is read, by a writer's rule that uses the angle:
+  from the face's pole outward, each ring takes the n = 4·2^m (m = 0 to 6) whose cells come nearest to square, the
+  ring's width arccos(1 − c') − arccos(1 − c) against the bearing's width 2π·sin(mid-ring)/n, compared by |ln(w/b)|; n
+  never more than the cells left. The angle enters the design once, as constants; the word reads only the rational
+  edges and the counts. The layout is printed in the run's output.
+- **Referee.** At 170 bits in arb: ring by 1 − |z|/|v| against c_j; bearing ⌊n_j·φ/2π⌋ with φ = atan2(y, x).
+- **G1.** Exact equal area: 1 − (1 + q_j)^(−½) = c_j for every edge (SymPy), so every cell is 1/3072 of the sphere; and
+  a χ² of the 4·10⁶ simulated directions over the 3072 cells has p > 0.001.
+- **G2.** The word's float64 cell agrees with its referee on 10⁶ simulated directions, 0 off (undecided reported).
+- **G3.** On the 4,441 bursts, 0 off its referee, bursts within 10⁻¹⁰ of an edge in the cell index's units (ring and
+  bearing, as CBU run 7 counted) set apart and reported. Run 2's script left that carve-out out; this one has it.
+- **G4.** Calls: 0 a point from a vector.
+- **G5.** Float64 depth at the edges (4,000 crossings, the method of Part F): at least 47 bits, within 3 of run 2's 50.
+- **G6.** The cells' shape (Part S's measure on the same 4·10⁶ directions): the largest reach at most 1.3 √Ω, against
+  run 2's 4.34 for the equal-bearing word and 1.03 for HEALPix; the median within 0.1 of HEALPix's 0.758. A ring's
+  power-of-two count leaves its cells up to √2 from square (half-diagonal 0.73 √Ω), and the pole's four quarter-caps
+  reach about 0.9 √Ω.
+- **Kills.** KHG1 (G1 or G2 or G4 fails: the grid or its code), KHG3 (G3), KHG5 (G5), KHG6 (G6).
+- **What it would show.** That the shape lost in run 2 is the layout's, not the root-free route's: an equal-area grid
+  with near-square cells, read with no call from a vector and as deep as before. It stays a reproduction: igloo grids
+  with ring-varying azimuth counts are Crittenden and Turok's (1998), and HEALPix's own polar caps grow their counts ring
+  by ring.
+
+### Run 3 (14 December 2026; `python3 runs/hpx/hpx3.py`, output `runs/hpx/run3.txt`, 17 s): KHG1, KHG3, KHG5 not killed; KHG6 killed by the layout's last two rings
+
+- **Layout.** The greedy rule gave 27 rings a face, with bearings 4, 8, 16, 16, 32 ×4, 64 ×12, 128 ×4, 64, 16, 4. The
+  last three were forced: with 84 cells left the rule could not place another 128, and its last two rings took 16 and 4.
+  The rational edges run from 767/146689 to 147071/1 at the face's equator side (printed in full in the output).
+- **G1 held.** 1 − (1 + q_j)^(−½) = c_j exactly at every edge; counts over the 4·10⁶ directions 1176 to 1455, χ² 2951.3
+  on 3071 df, p = 0.938.
+- **G2, G3, G4 held.** The word was 0 off its referee on 10⁶ directions (0 undecided) and on the bursts, 0 off with 6
+  set apart within 10⁻¹⁰ of an edge (GRB081223419, GRB090305052, GRB210518545, GRB210625891, GRB230222404,
+  GRB260403105). It took 0 calls a point from a vector.
+- **G5 held.** Depth 49 bits (first mismatch at 2⁻⁵⁰, one point; 1,349 undecided).
+- **G6 KILLED. KHG6 killed.** The median reach was 0.752 √Ω (HEALPix 0.758). Rings 0 to 24 all reached at most 0.855.
+  Ring 25 (16 bearings) reached 3.16 and ring 26 (4 bearings, a thin ring a quarter-turn long at the face's edge) 12.65.
+  The fault is the greedy rule's end, not the root-free route: every well-placed ring was as square as HEALPix's.
+
+### Run 4's prediction (written before it runs): the layout chosen whole
+
+`runs/hpx/hpx4.py` is run 3's script with one change, the layout. Each ring's score |ln(w/b)| depends only on the cells
+used before it and its own count, so the whole layout is chosen by dynamic programming over the cells used (multiples of
+4, up to 1536): counts 4·2^m (m = 0 to 7), summing to 1536 exactly, minimising the largest score over the rings. Ties
+are broken toward fewer rings. Everything else is run 3's: the same seeds, data, referee, measures and bands.
+- **G1 to G5** as run 3 predicted (depth at least 47 bits).
+- **G6'.** The largest reach is at most 1.0 √Ω (every ring as square as run 3's well-placed ones, which reached 0.855 at
+  most) and the median is within 0.1 of HEALPix's 0.758.
+- **Kills.** KHG1, KHG3 and KHG5 as in run 3; KHG6' if G6' fails.
+
+### Run 4 (14 December 2026; `python3 runs/hpx/hpx4.py`, output `runs/hpx/run4.txt`, about 20 s): KHG1, KHG3, KHG5 not killed; KHG6' killed by 0.022
+
+- **Layout.** 24 rings a face, bearings 8, 8, 16, 32 ×5, 64 ×11, 128 ×5; largest ring score |ln(w/b)| 0.935 (the
+  polar ring, where a wedge's width is not the ring's); edges from 383/36481 up, all rational.
+- **G1 to G5 held.** Exact equal area (χ² 2959.0 on 3071 df, p = 0.925). 0 off the referee on 10⁶ directions and on the
+  bursts (8 set apart within 10⁻¹⁰ of an edge). 0 calls a point from a vector. Depth 49 bits.
+- **G6' KILLED. KHG6' killed.** Largest reach 1.022 √Ω, in ring 0 (8 polar wedges, median 1.003; ring 1 0.881, every
+  other ring at most 0.78); median 0.750. The bound of 1.0 was tighter than HEALPix meets: in run 2 HEALPix's largest
+  at 3072 cells was 1.031, its median 0.758. On shape, the whole-chosen layout is level with HEALPix (largest 1.022
+  against 1.031, median 0.750 against 0.758).
+- **Not run again.** A fifth run to clear 1.0 would chase the bound. The seam is recorded as closed: the shape lost in
+  run 2 was the equal-bearing layout's, not the root-free route's. HEALPix keeps what this run did not test (its nested
+  hierarchy, its use for spherical harmonics).
