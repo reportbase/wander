@@ -129,54 +129,55 @@ def instrument(on, saved={}):
         for name in TRANS_NP: setattr(np, name, saved["n" + name])
 
 # ---------------------------------------------------------------- the run
-say("BIT run 1: the entropy of measured directions in K slots laid three ways, against log2 K")
-say("")
-say("exact deficits under the turn (log2 K minus the entropy of the K shares):")
-EXACT = {}
-for K in KS:
-    row = []
-    for name, f in ALLOC:
-        d = math.log2(K) - ent(exact_shares(f(K))); EXACT[(name, K)] = d; row.append(f"{name} {d:.4f}")
-    say(f"  K = {K:2d}: " + ", ".join(row))
-say("")
-
-B5_edges = {}
-ulp_max = {}
-for K in KS:
-    ref = cauchy(K)
-    COUNT["sqrt"] = COUNT["calls"] = 0
-    instrument(True)
-    try:
-        edges, halves = lay(K)
-    finally:
-        instrument(False)
-    u = max(abs(a - b) / math.ulp(b) for a, b in zip(edges, ref))
-    B5_edges[K] = edges; ulp_max[K] = u
-    say(f"B5 lay K = {K:2d}: {halves} half-angle steps, {COUNT['sqrt']} square roots, {COUNT['calls']} transcendental calls; "
-        f"worst {u:.0f} ulps from numpy's tan(j pi/2K)")
-    ulp_max[(K, "ok")] = (u <= 16 and COUNT["sqrt"] == halves and COUNT["calls"] == 0)
-say("")
-
-verdict = {k: True for k in ["B1", "B2", "B3", "B4", "B5"]}
-for label, get in [("LIGO", ligo), ("KiDS", kids)]:
-    s = np.sort(get()); N = len(s)
-    say(f"{label}: N = {N}; Miller's floor at K = 64: {(63) / (2 * N * math.log(2)):.2e} bits")
-    for K in KS:
-        res = {}
-        for name, f in ALLOC:
-            H, c = counts_entropy(s, f(K)); res[name] = (math.log2(K) - H, c)
-        Hl, _ = counts_entropy(s, B5_edges[K])
-        dC, dch, ddb = res["Cauchy"][0], res["chord"][0], res["doubling"][0]
-        cC = res["Cauchy"][1] * K / N
-        say(f"  K = {K:2d}: deficits Cauchy {dC:.5f}, chord {dch:.5f} (exact {EXACT[('chord', K)]:.5f}, off {dch - EXACT[('chord', K)]:+.5f}), "
-            f"doubling {ddb:.5f} (exact {EXACT[('doubling', K)]:.5f}, off {ddb - EXACT[('doubling', K)]:+.5f}); "
-            f"Cauchy slot shares x K {cC.min():.4f}-{cC.max():.4f}; laid edges' entropy off {abs((math.log2(K) - Hl) - dC):.1e}")
-        if K == 2 and not all(abs(res[n][0]) <= 0.001 for n in res): verdict["B1"] = False
-        if not dC < 0.005: verdict["B2"] = False
-        if not abs(dch - EXACT[("chord", K)]) <= 0.005: verdict["B3"] = False
-        if not abs(ddb - EXACT[("doubling", K)]) <= 0.01: verdict["B4"] = False
-        if not (abs((math.log2(K) - Hl) - dC) <= 1e-12 and ulp_max[(K, "ok")]): verdict["B5"] = False
+if __name__ == "__main__":  # (14 Dec 2026, FDD) importing bit for ligo() and kids() no longer runs BIT run 1
+    say("BIT run 1: the entropy of measured directions in K slots laid three ways, against log2 K")
     say("")
-for k, ok in verdict.items(): say(f"{k}: {'not killed' if ok else 'KILLED'}")
-say(f"KB: {'not killed' if all(verdict.values()) else 'KILLED'}")
-open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "run1.txt"), "w").write("\n".join(out) + "\n")
+    say("exact deficits under the turn (log2 K minus the entropy of the K shares):")
+    EXACT = {}
+    for K in KS:
+        row = []
+        for name, f in ALLOC:
+            d = math.log2(K) - ent(exact_shares(f(K))); EXACT[(name, K)] = d; row.append(f"{name} {d:.4f}")
+        say(f"  K = {K:2d}: " + ", ".join(row))
+    say("")
+
+    B5_edges = {}
+    ulp_max = {}
+    for K in KS:
+        ref = cauchy(K)
+        COUNT["sqrt"] = COUNT["calls"] = 0
+        instrument(True)
+        try:
+            edges, halves = lay(K)
+        finally:
+            instrument(False)
+        u = max(abs(a - b) / math.ulp(b) for a, b in zip(edges, ref))
+        B5_edges[K] = edges; ulp_max[K] = u
+        say(f"B5 lay K = {K:2d}: {halves} half-angle steps, {COUNT['sqrt']} square roots, {COUNT['calls']} transcendental calls; "
+            f"worst {u:.0f} ulps from numpy's tan(j pi/2K)")
+        ulp_max[(K, "ok")] = (u <= 16 and COUNT["sqrt"] == halves and COUNT["calls"] == 0)
+    say("")
+
+    verdict = {k: True for k in ["B1", "B2", "B3", "B4", "B5"]}
+    for label, get in [("LIGO", ligo), ("KiDS", kids)]:
+        s = np.sort(get()); N = len(s)
+        say(f"{label}: N = {N}; Miller's floor at K = 64: {(63) / (2 * N * math.log(2)):.2e} bits")
+        for K in KS:
+            res = {}
+            for name, f in ALLOC:
+                H, c = counts_entropy(s, f(K)); res[name] = (math.log2(K) - H, c)
+            Hl, _ = counts_entropy(s, B5_edges[K])
+            dC, dch, ddb = res["Cauchy"][0], res["chord"][0], res["doubling"][0]
+            cC = res["Cauchy"][1] * K / N
+            say(f"  K = {K:2d}: deficits Cauchy {dC:.5f}, chord {dch:.5f} (exact {EXACT[('chord', K)]:.5f}, off {dch - EXACT[('chord', K)]:+.5f}), "
+                f"doubling {ddb:.5f} (exact {EXACT[('doubling', K)]:.5f}, off {ddb - EXACT[('doubling', K)]:+.5f}); "
+                f"Cauchy slot shares x K {cC.min():.4f}-{cC.max():.4f}; laid edges' entropy off {abs((math.log2(K) - Hl) - dC):.1e}")
+            if K == 2 and not all(abs(res[n][0]) <= 0.001 for n in res): verdict["B1"] = False
+            if not dC < 0.005: verdict["B2"] = False
+            if not abs(dch - EXACT[("chord", K)]) <= 0.005: verdict["B3"] = False
+            if not abs(ddb - EXACT[("doubling", K)]) <= 0.01: verdict["B4"] = False
+            if not (abs((math.log2(K) - Hl) - dC) <= 1e-12 and ulp_max[(K, "ok")]): verdict["B5"] = False
+        say("")
+    for k, ok in verdict.items(): say(f"{k}: {'not killed' if ok else 'KILLED'}")
+    say(f"KB: {'not killed' if all(verdict.values()) else 'KILLED'}")
+    open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "run1.txt"), "w").write("\n".join(out) + "\n")

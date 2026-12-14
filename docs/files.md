@@ -1289,3 +1289,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   1245000000 fetched to `/tmp/bit-cache`. KFL and KFE killed on 1258000000 alone; everything held on 1245000000;
   record in the plan's Runs, runs §32, SPN "FDD run 1". `fdd.py` reads KiDS from BIT's cache itself: `runs/bit/bit.py`
   has no `__main__` guard, so importing it runs BIT run 1 and rewrites `runs/bit/run1.txt`.
+
+  14 Dec 2026 (Tom: "yes", to writing the plan for option 1): `plans/fdc-plan.md`, FDC, why FDD's segment 1258000000
+  departs from F(d, d). `runs/fdc/model.py` (output `model.txt`, about 15 s, reading `/tmp/bit-cache`) measures the
+  two segments' second moments only and gives the models Z, C (Imhof's formula) and B (scale mixture over 1 s blocks);
+  no lean of the data. The test is a 16 ms local shuffle against B. The same change puts `runs/bit/bit.py`'s run under
+  `if __name__ == "__main__":`, so `from bit import ligo, kids` (OBP) no longer reruns BIT. SPN "The FDC plan".
