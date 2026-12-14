@@ -1085,3 +1085,5 @@ tested on measured data or exact mathematics; pages and engine work only where t
   row ("A read's slots, bit by bit"), §13.3 a paragraph, Code and data. SPN "CBU run 1, applied to the physics paper".
   CBU in the essays (14 Dec 2026, Tom: "apply cbu to the essays"): essay 1 "A bit's geometry", essay 16 "Reading the
   slots without a table", essay 41 the chord and the Thales arc. SPN "CBU run 1, applied to the essays".
+  The essays' README and CBU (14 Dec 2026, Tom: "update the essays readme"): the rows of essays 1, 16 and 41 name
+  their CBU passages.
