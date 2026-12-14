@@ -315,6 +315,19 @@ faster for small jumps, from its full step alone; near its target the hold's ste
 faster. That prediction was killed and stays recorded so. One bit a look buys a hold that keeps a scale as well as a
 float does; what it costs is the slew.
 
+**Memory in the write** (BTL runs 2 to 4, 14 December 2026). Three runs then asked where the slew goes. Asking more than
+one question a look did not buy it back: with 16 answers a look in place of two the hold crossed ten decades in 259
+looks, and with 128 answers in 200, still slower than the filter's 140. What bought it was memory in the step. A hold
+that doubles its step after a few answers the same way and halves it on a change (adaptive delta modulation, a telephone
+engineer's trick from 1970) still asked one question a look, and crossed ten decades in about 29 looks, a fifth of the
+filter's time, at the same error at rest. It paid by overshooting, up to six in the logarithm after the longest jumps.
+Then the race was made fair, as §7's races were: the filter was given the same memory on its own step. It too crossed in
+about a fifth of its old time, settled faster than the one-bit hold in every case, and overshot a fifth to a tenth as
+far. Its first arrival after a five-decade jump on the LIGO data was the one number that came out slower, and that
+killed the plan's prediction. What the one-bit hold keeps is its cost: one question and no logarithm a look, against a
+full number and a logarithm. The advantage shrank as §7's did when the race was made fair. Through dropped looks, with
+everything held, the hold lost only the looks it missed.
+
 ---
 
 ## 10. Every rule's corner marks what it believes
