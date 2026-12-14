@@ -1114,3 +1114,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   CBU run 3 applied (14 Dec 2026, Tom: "apply cbu3 to the papers etc."): Part 1 ("A bit's geometry", Code and data),
   the physics paper (§9, §13.2, §13.3, Code and data), CLAUDE.md's R1646 line, essays 1, 16, 41 and the README. SPN
   "CBU run 3, applied".
+  R1647, one pair, two uses (14 Dec 2026, Tom: "or more provacatively, bits are read continlusly but written
+  discretely.", then "yes"): the pair {0, 1} the same in read and write, only its use changing; the parties any two
+  empty and full relative to each other; the corner becomes the next read's edge; gloss "bits are read as a continuum
+  and written as a choice". In *Reads and Writes* part 1 after "A bit's geometry", CLAUDE.md (a line at the top of
+  "The sweep, the read and Ω", R1643's line pointed to it), essay 1, SPN R1647.
