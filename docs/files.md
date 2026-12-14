@@ -1129,3 +1129,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `runs/cbu4/` (14 Dec 2026, Tom: "run cbu4"): `cbu4.py` (Parts J, R, P, K; BIT's loaders by name; the 50-digit
   reference for K a few minutes) and `run1.txt`; `diag1.py`, J3's KiDS prefix with and without the ties. KC4J, KC4R,
   KC4K not killed; J3 and R2 killed (the plan's Runs). Runs §20, SPN "CBU run 4".
+  R1649, the bit, the number system and the Cauchy (14 Dec 2026, Tom: "the fact that you can do math with cauchy is
+  new to me.     and if true, does seem to prove our cauchy to bit connection.", then "yes"): a byte as eight cycles,
+  tangent addition as the carry, w ↦ ±wᵏ as multiplication; the arithmetic exact under every law, the Cauchy the one
+  law it leaves unchanged and so the one with fair, independent bits. In CLAUDE.md (top of "The sweep, the read and
+  Ω") and SPN R1649; not in the papers' body until CBU run 5.
+  `plans/cbu5-plan.md` (14 Dec 2026, Tom's "yes"): CBU run 5's plan, before any script: A the arithmetic under no law
+  (KC5A), I the law it leaves unchanged (KC5I), C the rivals' byte capacity, D a byte on BIT's data (KC5D), M mixed
+  radices. SPN "The CBU run 5 plan".
