@@ -1180,3 +1180,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   The number system consolidated (14 Dec 2026, Tom: "1 than 2"): part 1's four passages on the read's arithmetic made
   one, "The Cauchy as a number system"; the physics paper's §9 paragraphs, essays 1 and 16 and the README the same.
   SPN "The number system consolidated".
+  `plans/hpx-plan.md` (14 Dec 2026, Tom: "1 than 2", the second): HPX's plan, before any script: CBU run 7's plane
+  word against HEALPix on the GBM bursts and on points placed at cells' edges, at 48 and 3072 cells, each grid judged
+  against its own 170-bit referee; calls a point from a vector and from the catalog's angles, float64 depth at the
+  edges, the cells' shape. Kills KHPH, KHPD, KHPC, KHPF, KHPS. SPN "The HPX plan".
