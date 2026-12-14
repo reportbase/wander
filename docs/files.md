@@ -1009,3 +1009,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   CLAUDE.md's R1627 line name two numbers favouring the DHV, BTL's recovery after a jump and OCT's node count; "No
   number differs" now "no physical number differs"; "What a read picks" (against R1633) now "What a pick gives". SPN
   "R1627, two numbers".
+  The BTL run 3 plan (14 Dec 2026, Tom: "Go with BTL run 3 (the 1-bit gearshift / CVSD)"): `plans/btl3-plan.md`, the
+  gearshift (a 1-bit read, a gear of a few bits in the write: the non-overlapping m-match trigger, P = 2, m = 3 and 4,
+  cap G = 8), calibrated before any data in `runs/btl3/predict.py` (synthetic half-Cauchy, 40 replicates; output
+  `predict.txt`: δ₀ for the filter's steady RMS, the gears at rest, steady RMS, 99th percentile, first hit, settle and
+  peak overshoot at 1, 5, 10 decades). Seed 20261215. Predictions N1–N7, kill KB3. SPN "The BTL run 3 plan". Nothing
+  run on data.
