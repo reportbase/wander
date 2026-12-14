@@ -684,3 +684,20 @@ a dropped frame. On BIT's LIGO and KiDS slopes, run 1's schedule.
   - P6, gaps: three readers at 1.77 to 2.20 times their unbroken first hits under half dropped; the geared filter's
     five-decade first hit unsteady (1.11 to 4.35). Killed on both.
   - P1, P5, P7: rest within 4%, tails within 2%, bursts as predicted.
+
+## 16. From the central hypothesis: K in the read and memory in the write, matched (BTL run 5)
+
+`plans/btl5-plan.md`, `runs/btl5/btl5.py`, `runs/btl5/run1.txt`, `runs/btl5/predict.py`; SPN "BTL run 5". Predictions
+first, calibrated on synthetic draws of the turn's weight. Run 4's geared filter against a geared slot reader: K Cauchy
+slots read a cycle, the pivot moved by the slot's mean log-ratio times a gain the same gear doubles and halves, steps laid
+once, no transcendental call a cycle; K = 2, 4, 16, 128 at steady RMS 0.200. On BIT's LIGO and KiDS slopes, run 1's
+schedule.
+
+- Run 1 (14 Dec 2026, Tom: "run btl 5"): kill KB5 killed, by Q2 on KiDS; Q2 holds on LIGO; Q1, Q3, Q5, Q6 hold; Q4
+  killed on KiDS.
+  - Q2, matched: K = 128's first hit and settle at five and ten decades 0.57 to 1.35 of the geared filter's; overshoot at
+    ten decades 0.67 against 0.61 (LIGO), 1.27 against 0.67 (KiDS: 0.601 above, band 0.6), with the five-decade first
+    hit on KiDS faster than the band (21.5 against 38). The twelve overshoots behind each median run 0.4 to 2.9.
+  - Q3, the cap: one bit with a capped gear overshot 1.29 and 0.88, the gearshift 1.21 and 2.97.
+  - Q4, what K buys: the settle at ten decades 0.56 and 0.61 of K = 2's; the overshoot lower on LIGO, higher on KiDS.
+  - Q6: no call and no root a cycle.

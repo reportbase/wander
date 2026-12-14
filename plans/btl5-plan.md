@@ -93,3 +93,25 @@ adaptive delta modulation); nothing new claimed.
 If KB5 is killed: the filter's float read holds something 128 Cauchy slots do not, and run 4's reading stands.
 
 ## Runs
+
+- **Run 1** (14 Dec 2026, Tom: "run btl 5"; `runs/btl5/btl5.py`, output `runs/btl5/run1.txt`). Kill KB5 **killed**, by Q2
+  on KiDS: two of its five checks there. Q2 holds on LIGO. Q1, Q3, Q5 and Q6 hold on both streams; Q4 killed on KiDS.
+  - Q1: steady RMS 0.989 to 1.027 of 0.200.
+  - Q2, LIGO: geared slots K = 128 against the geared filter, first hit at five and ten decades 1.09 and 1.35 of it,
+    settle 1.10 and 1.24; overshoot at ten decades 0.67 against 0.61. Holds. KiDS: first hit 0.57 and 1.17, settle 1.03
+    and 1.28; overshoot 1.27 against 0.67. Killed twice: the five-decade first hit faster than the band (21.5 cycles
+    against the geared filter's 38, its unsteady cell again, as in run 4) and the overshoot 0.601 above, the band 0.6. The
+    twelve ten-decade overshoots behind those medians run 0.42 to 2.92 (K = 128) and 0.42 to 2.84 (the geared filter): the
+    median of twelve resolves no difference of that size.
+  - Q3: K = 2's overshoot at ten decades 1.29 (LIGO) and 0.88 (KiDS), against the gearshift's 1.21 and 2.97.
+  - Q4: K = 128's settle at ten decades 0.56 and 0.61 of K = 2's on both; its overshoot below K = 2's on LIGO (0.67 against
+    1.29), above on KiDS (1.27 against 0.88). Killed on KiDS.
+  - Q5: 99th percentile 0.960 to 1.015 of the filter's.
+  - Q6: no transcendental call and no square root in 20,000 cycles of any geared slot reader, its steps laid before.
+  - LIGO in time order (no prediction): K = 128 ten decades 27.5 cycles, settle 21, overshoot 0.65; the geared filter 26.5,
+    22, 0.64.
+  - The reading, beside the kill: matched in the read and the write, the slot reader recovered at the geared filter's pace
+    on both streams (settle 1.03 to 1.28 of it, first hit 0.57 to 1.35) with 7 bits and no transcendental call a cycle,
+    and as far past the target on LIGO, shuffled and in time order (0.67 against 0.61; 0.65 against 0.64). On KiDS its
+    median overshoot was 1.27 against 0.67, inside a per-jump spread of 0.4 to 2.9 for both. Run 4's gap in settle closed
+    to within 28%; its gap in overshoot closed on LIGO and was not resolved on KiDS.
