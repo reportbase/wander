@@ -8429,6 +8429,21 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Say "a write of log₂ K bits" or "a word"; keep "bit" for the unit of count and for K = 2 (R1644). What sets K for a
   given thing is physics, the write's side. In *Reads and Writes*, "A write is a word", after "One cycle,
   operationally".
+- **R1657** (15 Dec 2026; Tom: "k is what the read compresses to."; then "k is the one thing a reader can know, it's own
+  capacity."; then "yes, record the ruling"; refining R1656, R1628, answering his worry that a word of K loses the clean
+  origin of two points): K is what the read compresses to, and the one thing a reader has: its own capacity. The origin
+  stays two points: the pivot and the picked point give the thumb and the whole sweep, and the read has no K. The
+  compression is the read held in K equal-heat slots, and the write is that word, log₂ K bits; K is the size of what
+  comes out, never an input to the read. Everything else is not the reader's: the stage is the same for every reader,
+  the paint arrives whole and is never held as values (not N, not V, not places), and the thumb is a gap, a reference, H
+  a writer's name for it (R1633). So whatever a reader does is fixed by K alone: the slots' edges (BIT run 1), the
+  cull's reach (R1629), the most a write carries, log₂ K; two readers of one K are one reader on one stage, differing
+  only in pivot and paint. The bit is the smallest reader, K = 2, and the one compression the pair holds exactly (the
+  corner, rational, no π, no root); a compression to K > 2 pays π or a root at its inner edges (Niven; CBU run 6), the
+  write's price, not the read's. What a word keeps is log₂ K less the paint's contrast with the stage (WRI). Say a
+  reader "has" or "holds" only its capacity; "know" stays Tom's word, quoted (no mind in the read). Classical pieces:
+  quantization, rate–distortion, the quantile quantizer; the reading ours. In *Reads and Writes*, "K is the reader's
+  own", after "A write is a word".
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
