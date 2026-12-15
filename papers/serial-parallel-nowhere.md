@@ -8345,7 +8345,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   a row of the physics paper §13.2. KVA and KVC not killed. One answer on the cycle: 4 of 6,433,933 readings differ to
   depth 12, each within an ulp of a slot edge (GBM's two ties at float64's tan 45°: bit 0 by the slopes, bit 1 by the
   arctangent rounded to ½); the bookkeeping identical, or within 10⁻³. The costs: the slopes no call and no π, the angle
-  doubling an arctangent a reading and π. Two departures from the plan, recorded: V4's identity held on 837 orbits to 12
+  doubling an arctangent a reading and π. Two departures from the plan, recorded: V4's identity held on 818 orbits to 12
   passes, not 10⁴ and 30 (exact rationals double each pass, the size not costed); V5's first output counted 494 roots
   and read KVC killed, its script rebuilding every edge each level rather than the plan's level-by-level build, a fault
   in the check, fixed and run again with the prediction unchanged (254; the first output kept as `run1_first.txt`). A

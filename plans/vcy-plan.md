@@ -127,7 +127,7 @@ passes than planned. 6,433,933 slopes in 11 arms (LIGO 1245000000 at d = 0 to 4,
 - **V3, the cost, held.** The slopes' route made no numpy call; the angle route one arctangent a reading (1.0) and π
   once.
 - **V4, the stretch, held where computed; the plan's size not reached.** T′(s) = 2(1 + T²)/(1 + s²) on every pass,
-  and the product of the stretches 2ⁿ(1 + s_n²)/(1 + s₀²) exactly, on 837 orbits to 12 passes, against the planned
+  and the product of the stretches 2ⁿ(1 + s_n²)/(1 + s₀²) exactly, on 818 orbits to 12 passes, against the planned
   10⁴ orbits and 30 passes: exact rationals about double their numerators each pass, so the script stopped a pass
   past 200,000 bits and an orbit past 900 s. A fault in the plan's check design (its size was not costed), not in the
   claim; the identity is algebraic and held on every pass computed.
