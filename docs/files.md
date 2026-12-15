@@ -1311,3 +1311,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "proceed"): GRC run 1, `runs/grc/grc.py` (run from `runs/grc`; imports `model.py`, which rewrites
   `model.txt` with only its timing lines changed: restore them) and `runs/grc/run1.txt`, about 1 min with the HEASARC
   queries. Every prediction held. Record in the plan's Runs, runs §34, SPN "GRC run 1".
+
+  15 Dec 2026 (Tom: "yes, update the papers then write the plan"): GRC run 1 into *Reads and Writes* ("The lean read
+  from how a reading is taken", its claims row and Checked bullet) and essay 42 (§7, sources). SPN "GRC in Reads and
+  Writes".

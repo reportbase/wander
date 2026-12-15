@@ -177,11 +177,16 @@ reading offers is a way to see why the read and the write are two and how they m
   loudness changing in stretches, the second's to the noise's own law (it survives shuffling within 16 ms and whole;
   kurtosis 3.24), not to any dependence. The cycle's quantities follow the law the readings have. F(d, d), Imhof's
   formula and permutation tests are classical; the bookkeeping on them is OBP's.
+- **And on burst directions** (GRC run 1, 15 December 2026, `plans/grc-plan.md`; predictions and their bands written
+  first). On GBM's 4,441 and BATSE's 1,637 bursts every prediction held. A direction from two horizontal parts,
+  |tan RA|, carries the Cauchy and leans by nothing on both instruments; one part against two, |tan δ|, leans as its
+  law under each sky gives (0.169 bits against 0.170 on BATSE, 0.187 against 0.184 on GBM), each pass spending it. The
+  laws are classical, the isotropy and exposure BXP's and EXP's; the bookkeeping now holds on three kinds of reading.
 
 ---
 
 **Sources and demos.** The rulings: R1643–R1649, R1652 (`../serial-parallel-nowhere.md`). The runs: CBU runs 1, 2, 3
-and 5; CNS run 1; BIT run 1; OBP, FDD and FDC runs 1 (`../reads-and-writes-runs.md`).
+and 5; CNS run 1; BIT run 1; OBP, FDD, FDC and GRC runs 1 (`../reads-and-writes-runs.md`).
 Classical: J. von Neumann, *Mathematische Grundlagen der
 Quantenmechanik* (1932); R. Shaw, "Strange attractors, chaotic behavior, and information flow", *Z. Naturforsch.* 36a
 (1981), and its critique, *Z. Naturforsch.* 41a (1986), doi:10.1515/zna-1986-0607; G. Boole (1857), on the map
