@@ -8444,6 +8444,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   reader "has" or "holds" only its capacity; "know" stays Tom's word, quoted (no mind in the read). Classical pieces:
   quantization, rate–distortion, the quantile quantizer; the reading ours. In *Reads and Writes*, "K is the reader's
   own", after "A write is a word".
+- **R1658** (15 Dec 2026; Tom: "so it's really k geometry vs n geometry"; then "yes.   it fits and is clean."; refining
+  R1657, R1651, R1652): the SHV is K geometry, the DHV N geometry. K geometry needs only the reader's capacity: the
+  slots, their edges, the reach and the word follow from K alone (R1657; BIT run 1), N never enters (R1575, R1629), and
+  its cost does not grow with N; it has the median, the corner, ratios and the bit, π-free at K = 2, and no total, mean,
+  scale or place. N geometry needs the whole, counted (N discrete writes, a count giving a size) or declared (V = H,
+  with π, where N is endless; R1607): it has the mean (every value, a finite first moment), scale, places and mass
+  (faces summed until they cancel, all of them; R1641), the sphere held whole needing every distance (R220); its cost
+  grows with N or is paid once as a declaration. The read is K geometry; the world's record of writes, each a K-sized
+  word, counted, is N geometry. "Two routes, one answer" (R1651) is the two reaching one number where it is free of
+  chart and whole; they part where a number needs the whole (a mean, a total, a prior, a place). Two cautions: "N
+  geometry" means the whole, counted or declared, not only a count; and the contrast is "fixed from K alone, no total"
+  against "needs the whole", not small against large (Hill's estimator keeps a top k, a capacity too; HLR). In *Reads
+  and Writes*, "K geometry and N geometry", after "K is the reader's own".
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
