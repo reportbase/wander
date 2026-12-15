@@ -1380,3 +1380,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   meter of the tail index on FDD's F(d, d) readings of LIGO strain beside the turn; `runs/tix/model.py` (seed
   20261222, about 3 minutes) writes `runs/tix/model.txt`, the exact steady states and the 1,000-stream bands. SPN "The
   TIX plan".
+
+  15 Dec 2026 (Tom: "run tix"): `runs/tix/tix.py` (about 10 s with the strain cached) writes `runs/tix/run1.txt`; plan
+  Runs, runs §39, SPN "TIX run 1". KXA, KXB, KXC not killed: the wide band read the tail index of five laws within
+  0.89 to 1.01 of α on both LIGO segments.

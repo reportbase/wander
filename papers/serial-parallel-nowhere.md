@@ -8366,6 +8366,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   KXC. On 1258000000, where FDD found the law's centre off, X3 is reported, not killed: the question is whether the tail
   reads true where the centre does not. Hold shares reported (they re-test FDD's CDFs to 0.1%). Written because the beam
   tests so far were largely the model checked against itself.
+- **TIX run 1** (15 Dec 2026; Tom: "run tix"; `runs/tix/tix.py`, `run1.txt`). KXA, KXB, KXC not killed. The meter α̂ =
+  δ/(2 Var) at w = 4 ln 2 read 1.007, 0.491, 0.909, 1.417, 1.877 (1245000000) and 0.980, 0.470, 0.943, 1.363, 1.787
+  (1258000000) for α = 1, ½, 1, 3/2, 2: in band and ordered on both. d = 2 over the turn: 1.116 at w = 0 on both, 1.052
+  and 1.019 at the widest. X3 0 of 15 out on 1245000000; on 1258000000 d = 3's F0 and B2 out (reported), every W4 in:
+  the centre missed where FDD found it off, the tail held. No call; pivots within 1.9·10⁻¹² of their counts. Hold shares
+  reported: 3 of 15 out on 1245000000 (d = 4, at the edges), 11 of 15 on 1258000000. Resolution ±10 to 15%; not raced
+  against stored-sample estimators (Hill). A reproduction; the band's width as the dial from the centre to the tail is
+  the reading.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

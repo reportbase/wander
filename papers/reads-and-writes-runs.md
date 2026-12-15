@@ -1085,3 +1085,19 @@ Predictions first.
     closer (0.078 to 0.088) and follow a small jump slowly. No call; 1.2 bits a cycle.
   - A reproduction of the law's numbers; the pieces classical (a dead zone, a run rule), the reading ours: settling
     bought by a slot, following by a gear.
+
+## 39. The hold band as a meter of the tail (TIX run 1)
+
+`plans/tix-plan.md`, `runs/tix/model.py`, `runs/tix/tix.py`, `runs/tix/run1.txt`; SPN "TIX run 1". Predictions first.
+
+- Run 1 (15 Dec 2026, Tom: "run tix"): KXA, KXB, KXC not killed, on LIGO 1245000000 and 1258000000, five readings
+  each (the turn |L/H| and FDD's ratios of totals of d = 1 to 4 squares, tail index α = 1, ½, 1, 3/2, 2).
+  - The wide band's meter α̂ = δ/(2 Var) read 0.89 to 1.01 of α on every arm, in its band and in order, on both
+    segments.
+  - Same tail, different centre (d = 2 against the turn): 1.116 at w = 0, the centre's √(4/π), closing to 1.05 and
+    1.02 at the widest band.
+  - On 1258000000, where FDD found the law's centre off, d = 3's two centre numbers missed and every tail number held.
+    No call; each pivot within 1.9·10⁻¹² of its count.
+  - A reproduction of the laws' numbers, at a coarse resolution (±10 to 15%); not raced against stored-sample
+    estimators. The rule is classical; the reading is ours: the band's width as the dial from the centre to the tail.
+
