@@ -294,7 +294,7 @@ Every larger figure was levels in disguise, a handicapped baseline, or a surrend
 costs information about the stream, and when that information is wrong the cost is paid in the worst look, the clip
 count and the certificate.
 
-### Tested since: the side bit, the odd slot and the gear, RTD, TOB and BGR
+### Tested since: the side bit, the odd slot and the gear, RTD, TOB, BGR and TIX
 
 *Added 15 December 2026 (Tom: "Update the papers"). Run here, each with its predictions written first and every band
 from the Cauchy law alone: `plans/rtd-plan.md`, `plans/tob-plan.md`, `plans/bgr-plan.md`, `runs/rtd/`, `runs/tob/`,
@@ -320,10 +320,17 @@ whitened strain against the other's, and KiDS G9, a galaxy's two ellipticity com
   settled below both (0.095 to 0.115 in ln, the gear 0.124 to 0.135, the band 0.147 to 0.154) and caught five and ten
   decades in 40 to 66 looks, as the gear. A hold that broke the gear's run settled closer still and caught one decade
   slowly.
+- **The slot's width (TIX).** The band moves the beam from the law's centre to its tail: with no band its steady error is set by the
+  density at the median, with a wide band by the rate α at which the tails fall, toward √(δ/(2α)). On LIGO readings that are not
+  Cauchy (ratios of totals of d squares, α = d/2 from ½ to 2, and the turn) one register read α within 0.89 to 1.01 of it, in
+  order, on two segments, from the band's width alone; two laws with one tail and two centres parted by √(4/π) with no band
+  and came together at the widest. Where FDD had found the law's centre off, the centre numbers missed and the tail read
+  true. The odd slot is a dial, not only a rest.
 - **Exact records.** Every step a power of two of one grain, so every record, the gear's included,
   sums exactly: each hold matched its exact count of steps to 5·10⁻¹³. No transcendental call a look.
 
-About 220 numbers were banded across runs 2 of RTD, TOB and BGR; 2 fell out, each by a whisker. A reproduction of what
+About 220 numbers were banded across runs 2 of RTD, TOB and BGR; 2 fell out, each by a whisker. TIX's 40 killable
+numbers all held (its hold shares, which re-test the laws' shape to 0.1%, were reported). A reproduction of what
 the law predicts; the rules are classical (a dead zone, a run rule, Robbins–Monro, Kesten).
 
 ### Tested since: the tailored step after a jump, BTL runs 1–3

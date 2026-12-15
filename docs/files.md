@@ -1384,3 +1384,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "run tix"): `runs/tix/tix.py` (about 10 s with the strain cached) writes `runs/tix/run1.txt`; plan
   Runs, runs §39, SPN "TIX run 1". KXA, KXB, KXC not killed: the wide band read the tail index of five laws within
   0.89 to 1.01 of α on both LIGO segments.
+
+  15 Dec 2026 (Tom: "Update the papers"): TIX carried into the papers: the beam paragraph of
+  `papers/readers-and-writers.md`, "The slot's width (TIX)" in `papers/unit-rule.md`'s "Tested since" subsection, a
+  §13.2 row of `papers/reads-and-writes-physics.md`; SPN "TIX in the papers". No new rule.

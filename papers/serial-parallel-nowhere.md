@@ -8374,6 +8374,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   reported: 3 of 15 out on 1245000000 (d = 4, at the edges), 11 of 15 on 1258000000. Resolution ±10 to 15%; not raced
   against stored-sample estimators (Hill). A reproduction; the band's width as the dial from the centre to the tail is
   the reading.
+- **TIX in the papers** (15 Dec 2026; Tom: "Update the papers"). No new rule. *Reads and Writes*'s balance-beam
+  paragraph gains TIX (the slot's width chooses the centre or the tail; the tail index read within 0.89 to 1.01 of α
+  with no record; the tail true where the centre was off). *The Unit Rule*'s "Tested since" subsection gains "The slot's
+  width (TIX)" and its title TIX. The physics paper §13.2 gains "Reading a stream's tail index in real time", kind N,
+  the DHV side a stored-sample estimator (Hill), not raced. The K = 3 question stays Tom's.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
