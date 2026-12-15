@@ -8475,6 +8475,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   KAL's instrument "keeps", no longer "learns", which slot a reading fell in (no mind in the read). Changed: runs file
   §§39–40 (titles and lines), the unit-rule paper's TIX and HLR bullets, the physics paper §13.2's tail-index row, part
   1's beam and KAL passages, essay 42 §7. The plans and the SPN run entries keep the old words as the record.
+- **The DGT plan** (15 Dec 2026; Tom: "yes, do the wording fixes then write the digit plan"; no new rule):
+  `plans/dgt-plan.md`, `runs/dgt/model.py`, `model.txt` (seed 20261227). Where a word's bits go, digit by digit: by the
+  chain rule digit j of a K = 2^m word misses ΔD_j (FDD's D_m differenced), a sum over its parent slots, which locates
+  the loss along the sweep. The laws say, against the guess made before the model ran: past the first two digits 82 to
+  99.9% of every digit's loss lies in the two end slots (home and the horizon), for paint hotter than the stage there
+  (d1) and colder (d3, d4) alike; the corner slots lose under 6% at digit 3 and nothing after (two laws even in ln s
+  agree to second order at the corner); home and horizon lose equally (the exchange). R1656's "fine near home and coarse
+  toward the horizon" is the slots' widths in s; in the loss, home and the horizon are alike. Predictions: G1 the ends
+  (Ê ≥ 0.85, Ĉ ≤ 0.10 at 19 cells; d1's E within 0.02 at 12), G2 the corner digits full (≤ 2·10⁻³ bits a law,
+  1245000000), G3 mirrored (R̂ in [0.85, 1.176]); kills KGA, KGB, KGC. 1258000000 reported.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
