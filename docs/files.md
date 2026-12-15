@@ -1371,3 +1371,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "Run bgr"): BGR run 1, `runs/bgr/bgr.py` (about 5 s on the BIT cache) and `runs/bgr/run1.txt`:
   KGA, KGB, KGC not killed, 1 of 84 numbers out. The band with the gear settles below both parents and follows like
   the gear. Plan Runs, runs §38, SPN "BGR run 1".
+
+  15 Dec 2026 (Tom: "Update the papers"): RTD, TOB and BGR carried into the papers: the beam paragraph of
+  `papers/readers-and-writers.md` (the central hypothesis), a "Tested since" subsection of `papers/unit-rule.md` (before the BTL one) and a
+  §13.2 row of `papers/reads-and-writes-physics.md`; SPN "RTD, TOB and BGR in the papers". No new rule.
