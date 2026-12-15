@@ -1437,3 +1437,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   stage's two ends, mirrored, the corner full) and KMS run 1 (`runs/kms/kms.py`, `run1.txt`; KMA killed at T = 10 s by
   one bin of steeply falling rate, M2 and M3 held: K_eff = √(πen/2) on measured photons); the runs recorded in both
   plans, the runs file §42 and §43, and SPN "DGT run 1" and "KMS run 1".
+
+  15 Dec 2026 (Tom: "knowing k is connection to physics so it's important"; "yes, record the ruling and do the
+  search"): R1659, knowing K is the connection to physics, measured only when routes sharing no premise agree on one
+  thing; in SPN after "KMS run 1", in `papers/readers-and-writers.md` ("K is the connection to physics", after "K
+  geometry and N geometry") and as a standing rule in CLAUDE.md under the sweep.

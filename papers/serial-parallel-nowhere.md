@@ -8520,6 +8520,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   where the rate falls steeply at the start of a good-time interval; with bins over 5σ aside V is 0.95, but the
   prediction was judged on all bins. The kill stands: parts come to agree through the play's drift sooner than assumed.
   The K-is-mass hypothesis stays open; KMS does not test it. No new rule.
+- **R1659** (15 Dec 2026; Tom: "knowing k is connection to physics so it's important"; then "yes, record the ruling and
+  do the search"; refining R1657, R1658, the K-is-mass hypothesis): knowing K is the connection to physics. K is the one
+  number both sides name: the read has it as its capacity (R1657), everything a reader does fixed by it alone, and the
+  write side can count it, as parts, slots or a word's length, things with a size. Being a count, K carries no unit, so
+  it can cross from geometry to physics without V = H or V* (the bridge from unit relations to amounts stays a separate
+  matter: K gives reach in thumbs, never a length). It becomes physics only when routes that do not share a premise
+  agree on one thing: K from its parts (KMS: faces summed, K ≈ √(πen/2) for n independent parts), from its finest step
+  at the corner (w ≈ π/K), from its reach ((2K/π)²), and from the step and reach together (range ≈ 4/w², against about
+  1/w for even steps). One route alone is a reading; two agreeing on one thing are a measurement of K; two disagreeing
+  show where the stage stops describing that thing. Say "K inferred by two routes", never that a thing's K is known from
+  one; what a thing's K is set by (parts, mass) stays the open hypothesis until such routes agree. In *Reads and
+  Writes*, "K is the connection to physics", after "K geometry and N geometry"; in CLAUDE.md at the top of the sweep's
+  rules.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
