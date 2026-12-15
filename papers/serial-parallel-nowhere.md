@@ -8466,6 +8466,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gains HLR. Essay 42 gains §7, "The word, and the reader's one number" (Fences now §8); essay 37 gains §6, "Since: K
   geometry and N geometry", keeping its point that a running mean is two numbers and an exact stream median more (Munro
   and Paterson): the read's median is the stage's, not a data median kept. The essays' README and `essays.html` follow.
+- **The meters reworded** (15 Dec 2026; Tom: "yes, do the wording fixes then write the digit plan"; no new rule): the
+  slips flagged after TIX and HLR, fixed in the papers. The tail reading of TIX and HLR, α̂ = δ/(2 Var), is the variance
+  of the beam's pivots carried in six running sums: a writer's moment over a history (R1580, R1605), never the read's or
+  the beam's own reading; the beam's steps stay one bit a cycle with no record (K geometry), and the tail reading on
+  either side of HLR (six sums, a stored top k) is N geometry's in kind, however small (R1658). Readings are said to
+  have paint laid like or unlike the stage, never to be or not be Cauchy, where the passage is about the stage (R1560).
+  KAL's instrument "keeps", no longer "learns", which slot a reading fell in (no mind in the read). Changed: runs file
+  §§39–40 (titles and lines), the unit-rule paper's TIX and HLR bullets, the physics paper §13.2's tail-index row, part
+  1's beam and KAL passages, essay 42 §7. The plans and the SPN run entries keep the old words as the record.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

@@ -1086,14 +1086,14 @@ Predictions first.
   - A reproduction of the law's numbers; the pieces classical (a dead zone, a run rule), the reading ours: settling
     bought by a slot, following by a gear.
 
-## 39. The hold band as a meter of the tail (TIX run 1)
+## 39. The hold band's width and the tail (TIX run 1)
 
 `plans/tix-plan.md`, `runs/tix/model.py`, `runs/tix/tix.py`, `runs/tix/run1.txt`; SPN "TIX run 1". Predictions first.
 
 - Run 1 (15 Dec 2026, Tom: "run tix"): KXA, KXB, KXC not killed, on LIGO 1245000000 and 1258000000, five readings
   each (the turn |L/H| and FDD's ratios of totals of d = 1 to 4 squares, tail index α = 1, ½, 1, 3/2, 2).
-  - The wide band's meter α̂ = δ/(2 Var) read 0.89 to 1.01 of α on every arm, in its band and in order, on both
-    segments.
+  - With the wide band, α̂ = δ/(2 Var), from the variance of the beam's pivots carried in running sums (a writer's
+    moment, no sample stored), came to 0.89 to 1.01 of α on every arm, in its band and in order, on both segments.
   - Same tail, different centre (d = 2 against the turn): 1.116 at w = 0, the centre's √(4/π), closing to 1.05 and
     1.02 at the widest band.
   - On 1258000000, where FDD found the law's centre off, d = 3's two centre numbers missed and every tail number held.
@@ -1101,19 +1101,20 @@ Predictions first.
   - A reproduction of the laws' numbers, at a coarse resolution (±10 to 15%); not raced against stored-sample
     estimators. The rule is classical; the reading is ours: the band's width as the dial from the centre to the tail.
 
-## 40. The beam's tail meter raced against Hill's (HLR run 1)
+## 40. The pivots' carried variance raced against Hill's estimator (HLR run 1)
 
 `plans/hlr-plan.md`, `runs/hlr/model.py`, `runs/hlr/hlr.py`, `runs/hlr/run1.txt`; SPN "HLR run 1". Predictions first.
 
 - Run 1 (15 Dec 2026, Tom: "run hlr"): **KHA killed** by one number, Hill at k = 4096 (RMS 0.0341 against a band to
   0.0308); KHB, KHC, KHD not killed. TIX's ten LIGO arm-streams.
-  - RMS relative error in α over the ten: the beam 0.059 (six numbers, no call); Hill at 64, 256, 1024, 4096: 0.165,
+  - RMS relative error in α over the ten: the beam's pivots with their variance carried in six running sums
+    0.059 (no call); Hill at 64, 256, 1024, 4096: 0.165,
     0.065, 0.035, 0.034. The beam matched Hill with about 256 stored values and 257 logarithms and lost to Hill with
     1,024 by 1.7; past that Hill gained nothing on the real laws (the model said 0.022), reading 2 to 7% low.
   - Every beam reading and every Hill reading at 64, 256 and 1024 in band; the tail index d/2 holds at ±8% on both
     segments.
-  - The SHV's route for memory and calls, the DHV's (the record kept and sorted) for resolution, by under two on these
-    streams.
+  - Both are writer's records over the beam's or the stream's history: six running sums against a sample kept and
+    sorted. The six sums win on memory and calls, the stored sample on resolution, by under two on these streams.
 
 ## 41. The write's information (WRI run 1)
 

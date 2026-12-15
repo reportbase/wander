@@ -321,15 +321,17 @@ whitened strain against the other's, and KiDS G9, a galaxy's two ellipticity com
   decades in 40 to 66 looks, as the gear. A hold that broke the gear's run settled closer still and caught one decade
   slowly.
 - **The slot's width (TIX).** The band moves the beam from the law's centre to its tail: with no band its steady error is set by the
-  density at the median, with a wide band by the rate α at which the tails fall, toward √(δ/(2α)). On LIGO readings that are not
-  Cauchy (ratios of totals of d squares, α = d/2 from ½ to 2, and the turn) one register read α within 0.89 to 1.01 of it, in
+  density at the median, with a wide band by the rate α at which the tails fall, toward √(δ/(2α)). On LIGO readings whose paint is laid
+  unlike the stage (ratios of totals of d squares, α = d/2 from ½ to 2) and like it (the turn), the pivots' variance, a
+  writer's moment carried in running sums, gave α within 0.89 to 1.01 of it, in
   order, on two segments, from the band's width alone; two laws with one tail and two centres parted by √(4/π) with no band
   and came together at the widest. Where FDD had found the law's centre off, the centre numbers missed and the tail read
   true. The odd slot is a dial, not only a rest.
-- **Against a stored record (HLR).** The beam's tail reading, six running numbers, raced Hill's estimator over the top k of a
+- **Against a stored record (HLR).** The pivots' carried variance, six running sums, raced Hill's estimator over the top k of a
   kept sample on LIGO: the beam's error 0.059, Hill's 0.165 at k = 64, 0.065 at 256, 0.035 at 1024 and 0.034 at 4096. The
   beam matched a record of about 256 values and lost to larger ones; the band written for it was killed by Hill at 4096. The
-  beam is K geometry, Hill's top k a capacity too, the record behind it N geometry (R1658).
+  beam's steps are K geometry, one bit a cycle and no record; the tail reading on either side is a writer's moment
+  carried over a history, six sums or a top k, and so N geometry's in kind, however small (R1658).
 - **Exact records.** Every step a power of two of one grain, so every record, the gear's included,
   sums exactly: each hold matched its exact count of steps to 5·10⁻¹³. No transcendental call a look.
 

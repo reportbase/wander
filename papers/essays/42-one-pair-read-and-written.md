@@ -181,7 +181,7 @@ corner, ratios and the bit, and no total, mean, scale or place. The DHV is N geo
 declared with π where the count has no end, and has the mean, scale, places and mass. The world's record of writes, each
 a K-sized word, counted, is N geometry. The two reach one number where it needs neither a chart nor the whole, and part
 where it needs the whole. The contrast is not small against large: Hill's estimator of a tail keeps a fixed top k too,
-and raced against the beam's six running numbers it matched them with about 256 values stored and beat them with more
+and raced against six running sums a writer carries over the beam's pivots it matched them with about 256 values stored and beat them with more
 (HLR). It is fixed from K alone, with no total, against needing the whole.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
