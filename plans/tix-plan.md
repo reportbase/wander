@@ -187,3 +187,37 @@ band width.
   `/tmp/bit-cache`. Nothing large is committed.
 
 ## Runs
+
+### Run 1 (15 December 2026; Tom: "run tix"; `runs/tix/tix.py`, `runs/tix/run1.txt`)
+
+KXA, KXB and KXC not killed. X1, X2 and X4 held on both segments; X3 held on 1245000000 (0 of 15 out). On 1258000000 two
+of X3's centre numbers fell out, reported as the plan said.
+
+- **X1 held on both.** The meter at W4 read α̂ = 1.007, 0.491, 0.909, 1.417, 1.877 on 1245000000 and 0.980, 0.470,
+  0.943, 1.363, 1.787 on 1258000000 (T, d1, d2, d3, d4; α = 1, ½, 1, 3/2, 2). Each was in its band and the order was
+  d1 < T, d2 < d3 < d4. That is 0.89 to 1.01 of α, against the model's 0.92 to 1.00. On 1258000000 every arm read a little
+  under its model median (d3 0.909 of α, d4 0.893), all still in band.
+- **X2 held on both.** d2 over T at F0, B2, W2, W4: 1.116, 1.144, 1.109, 1.052 (1245000000) and 1.116, 1.133, 1.092,
+  1.019 (1258000000). The centre's √(4/π) = 1.128 at w = 0, closing toward 1 at the widest band, as the closed form says.
+  The two laws share a tail and part at the centre, and the beam's band moves it from one reading to the other.
+- **X3.** 1245000000: 0 of 15 out; the steady error at F0, B2 and W2 matched the laws' bands for every arm. 1258000000:
+  d3's F0 (0.1897 against 0.1825–0.1887) and B2 (0.1721 against 0.1652–0.1704) out, every arm's W4 in. The centre missed
+  where FDD found the law's centre off, and the tail read true there: question 3, answered at the size measured.
+- **X4 held.** No call inside the loops (5 arms × 4 rules × 500,000 cycles a segment); each float pivot within 1.9·10⁻¹²
+  of its exact count.
+- **Hold shares (reported).** 1245000000: all in but d4's three (0.251, 0.788, 0.979, each at or one step past the
+  band's edge). 1258000000: 11 of 15 out (T's all in; d2's W2 0.593 against 0.596–0.599, d3's W2 0.706 against
+  0.711–0.714). The CDFs again, read to 0.1%: on 1258000000 the readings of totals are not F(d, d) near the centre, as
+  FDD found.
+- **Named risks.** The finite band showed as the plan said: the meter reads under α, by more on 1258000000. Slow
+  settling did not move d4 out. The median: the wide band settled off it by up to +0.019 in ln (d4, 1258000000), +0.010
+  on the other segment, small against its 0.11 RMS.
+
+What it shows, at the size measured: one register, two comparisons and at most three multiplications a cycle, no stored
+sample and no call, read the tail index of five laws whose α runs from ½ to 2, on two segments of LIGO strain, within
+0.89 to 1.01 of α, from the band's width alone. The plain beam read the centre (d2 over T at √(4/π)), the wide band the
+tail (closing to 1), and on the segment where the law's centre was wrong the centre numbers missed and the tail held.
+This could have failed where TOB could not: α was set by how the reading was taken, not by the Cauchy. The resolution is
+coarse: the bands run ±10 to 15%, so the meter tells α = ½, 1, 3/2 and 2 apart, not 1 from 1.1. It was not raced
+against Hill's estimator or any stored-sample method. The rule is classical (a sign rule with a dead zone); the
+reading is ours: the band's width as the dial between the centre and the tail. A reproduction of what the laws predict.

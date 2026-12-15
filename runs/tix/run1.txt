@@ -1,0 +1,60 @@
+TIX run 1: the beam's hold band as a meter of the tail (plans/tix-plan.md)
+
+=== LIGO 1245000000: sha256 as FDD run 1; 2080768 samples a channel
+   T   2080768 values, median of the 500,000 m = 0.99960 (the beam started at 1)
+       steady RMS: F0 0.1882, B2 0.1705, W2 0.1494, W4 0.1467; mean e at W4 -0.0000
+       hold shares (reported): B2 0.214, W2 0.684, W4 0.919
+       meter alpha_hat = delta/(2 RMS_W4^2) = 1.007 against alpha 1.0, band (0.904, 1.093): in; that is 1.007 of alpha
+   d1  2080768 values, median of the 500,000 m = 1.00079 (the beam started at 1)
+       steady RMS: F0 0.2662, B2 0.2517, W2 0.2262, W4 0.2101; mean e at W4 +0.0014
+       hold shares (reported): B2 0.109, W2 0.407, W4 0.686
+       meter alpha_hat = delta/(2 RMS_W4^2) = 0.491 against alpha 0.5, band (0.45, 0.514): in; that is 0.981 of alpha
+   d2  1040384 values, median of the 500,000 m = 0.99962 (the beam started at 1)
+       steady RMS: F0 0.2100, B2 0.1950, W2 0.1657, W4 0.1543; mean e at W4 +0.0086
+       hold shares (reported): B2 0.170, W2 0.598, W4 0.881
+       meter alpha_hat = delta/(2 RMS_W4^2) = 0.909 against alpha 1.0, band (0.876, 1.005): in; that is 0.909 of alpha
+   d3  693589 values, median of the 500,000 m = 1.00012 (the beam started at 1)
+       steady RMS: F0 0.1861, B2 0.1685, W2 0.1376, W4 0.1236; mean e at W4 +0.0039
+       hold shares (reported): B2 0.214, W2 0.712, W4 0.951
+       meter alpha_hat = delta/(2 RMS_W4^2) = 1.417 against alpha 1.5, band (1.267, 1.537): in; that is 0.945 of alpha
+   d4  520192 values, median of the 500,000 m = 0.99812 (the beam started at 1)
+       steady RMS: F0 0.1710, B2 0.1526, W2 0.1219, W4 0.1074; mean e at W4 +0.0099
+       hold shares (reported): B2 0.251 (out), W2 0.788 (out), W4 0.979 (out)
+       meter alpha_hat = delta/(2 RMS_W4^2) = 1.877 against alpha 2.0, band (1.626, 2.123): in; that is 0.938 of alpha
+   X1 the meter: T 1.007, d1 0.491, d2 0.909, d3 1.417, d4 1.877; ordered and in band: True
+   X2 d2 over T: F0 1.116, B2 1.144, W2 1.109, W4 1.052; F0 in 1.101-1.152, W4 in 0.977-1.093, falling: True
+   X3 0 of 15 outside
+   X4 calls inside the loops (5 arms x 4 rules x 500000 cycles): none; float pivot against exact count, largest |ln H gap| 1.72e-12: True
+
+=== LIGO 1258000000: sha256 as FDD run 1; 2080768 samples a channel
+   T   2080768 values, median of the 500,000 m = 0.99886 (the beam started at 1)
+       steady RMS: F0 0.1862, B2 0.1701, W2 0.1508, W4 0.1487; mean e at W4 -0.0021
+       hold shares (reported): B2 0.213, W2 0.683, W4 0.919
+       meter alpha_hat = delta/(2 RMS_W4^2) = 0.980 against alpha 1.0, band (0.904, 1.093): in; that is 0.980 of alpha
+   d1  2080768 values, median of the 500,000 m = 1.00229 (the beam started at 1)
+       steady RMS: F0 0.2621, B2 0.2491, W2 0.2267, W4 0.2146; mean e at W4 -0.0039
+       hold shares (reported): B2 0.108, W2 0.406 (out), W4 0.685 (out)
+       meter alpha_hat = delta/(2 RMS_W4^2) = 0.470 against alpha 0.5, band (0.45, 0.514): in; that is 0.941 of alpha
+   d2  1040384 values, median of the 500,000 m = 1.00783 (the beam started at 1)
+       steady RMS: F0 0.2078, B2 0.1928, W2 0.1646, W4 0.1515; mean e at W4 +0.0044
+       hold shares (reported): B2 0.168 (out), W2 0.593 (out), W4 0.880 (out)
+       meter alpha_hat = delta/(2 RMS_W4^2) = 0.943 against alpha 1.0, band (0.876, 1.005): in; that is 0.943 of alpha
+   d3  693589 values, median of the 500,000 m = 1.00619 (the beam started at 1)
+       steady RMS: F0 0.1897 OUT, B2 0.1721 OUT, W2 0.1402, W4 0.1260; mean e at W4 +0.0088
+       hold shares (reported): B2 0.212 (out), W2 0.706 (out), W4 0.950 (out)
+       meter alpha_hat = delta/(2 RMS_W4^2) = 1.363 against alpha 1.5, band (1.267, 1.537): in; that is 0.909 of alpha
+   d4  520192 values, median of the 500,000 m = 1.00785 (the beam started at 1)
+       steady RMS: F0 0.1730, B2 0.1540, W2 0.1227, W4 0.1101; mean e at W4 +0.0192
+       hold shares (reported): B2 0.248 (out), W2 0.782 (out), W4 0.978 (out)
+       meter alpha_hat = delta/(2 RMS_W4^2) = 1.787 against alpha 2.0, band (1.626, 2.123): in; that is 0.893 of alpha
+   X1 the meter: T 0.980, d1 0.470, d2 0.943, d3 1.363, d4 1.787; ordered and in band: True
+   X2 d2 over T: F0 1.116, B2 1.133, W2 1.092, W4 1.019; F0 in 1.101-1.152, W4 in 0.977-1.093, falling: True
+   X3 2 of 15 outside: d3 F0 0.1897 not in (0.1825, 0.1887); d3 B2 0.1721 not in (0.1652, 0.1704) (reported, not killed, on this segment)
+   X4 calls inside the loops (5 arms x 4 rules x 500000 cycles): none; float pivot against exact count, largest |ln H gap| 1.89e-12: True
+
+1245000000: X1 held, X2 held, X3 0 of 15 out, X4 held
+1258000000: X1 held, X2 held, X3 2 of 15 out, X4 held
+KXA: not killed
+KXB: not killed (0 of 15 out on 1245000000; three or more kill)
+KXC: not killed
+[10 s]
