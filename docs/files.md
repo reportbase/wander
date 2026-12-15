@@ -1315,3 +1315,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "yes, update the papers then write the plan"): GRC run 1 into *Reads and Writes* ("The lean read
   from how a reading is taken", its claims row and Checked bullet) and essay 42 (§7, sources). SPN "GRC in Reads and
   Writes".
+
+  15 Dec 2026 (Tom: "yes, update the papers then write the plan"): `plans/vcy-plan.md`, VCY, where the vantages part
+  on the read–write cycle: the five quantities (bits, stretch, lean from data, lean from a law, forgetting) by the
+  slopes' route and the angle doubling's, with the same numbers predicted on LIGO 1245000000 and GRC's bursts and the
+  costs counted. SPN "The VCY plan".
