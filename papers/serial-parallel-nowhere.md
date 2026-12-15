@@ -8340,6 +8340,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   parent (58); holds that reset the run settle at 0.080 and recover from 1 decade slowly (288). Predictions G1 (below
   both parents, each stream), G2 (5- and 10-decade recovery under 120), G3 (84 banded numbers), G4 (no call); kills KGA,
   KGB, KGC. The trade's ratio to the gear's crosses 1 stream by stream and is reported only.
+- **BGR run 1** (15 Dec 2026; Tom: "Run bgr"; no new rule): `runs/bgr/bgr.py`, `runs/bgr/run1.txt`, plan Runs, runs §38.
+  KGA, KGB, KGC not killed; 1 of 84 banded numbers out (W2's 10-decade recovery on KiDS, 685 against 619–680). The band
+  with the gear, holds neutral, settled below both parents on every stream (0.115, 0.105, 0.095; over the gear's 0.926,
+  0.778, 0.733, over the band's 0.747, 0.692, 0.645, LIGO 1258000000's near both bands' tops) and followed 5- and
+  10-decade jumps in 40 to 66 cycles, as the gear; from 1 decade faster than the gear on all three. The trade over the
+  gear's, reported only, below 1 everywhere (0.34 to 0.93). No call. A reproduction of the law's numbers; settling
+  bought by a slot, following by a gear, the reading ours.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

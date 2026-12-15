@@ -1071,3 +1071,17 @@ Predictions first.
     after a small jump; no call.
   - A reproduction: a dead zone in a sign rule is classical; the odd slot, its limit as the tail index and its trade
     against levels are a reading.
+
+## 38. The hold band with the gear (BGR run 1)
+
+`plans/bgr-plan.md`, `runs/bgr/model.py`, `runs/bgr/bgr.py`, `runs/bgr/run1.txt`; SPN "BGR run 1". Predictions first.
+
+- Run 1 (15 Dec 2026, Tom: "Run bgr"): KGA, KGB, KGC not killed; 1 of 84 banded numbers out, on LIGO 1258000000, LIGO
+  1245000000 and KiDS G9.
+  - TOB's hold band with RTD's gear, a hold neutral to the gear: steady error 0.115, 0.105, 0.095, below the gear's
+    (0.124 to 0.135) and the band's (0.147 to 0.154) on every stream; recovery from 5 and 10 decades in 40 to 66 cycles,
+    as the gear, an eighth of the band alone's; from 1 decade faster than the gear.
+  - The trade over the gear's below 1 on every stream (0.34 to 0.93), reported only. Holds that reset the run settle
+    closer (0.078 to 0.088) and follow a small jump slowly. No call; 1.2 bits a cycle.
+  - A reproduction of the law's numbers; the pieces classical (a dead zone, a run rule), the reading ours: settling
+    bought by a slot, following by a gear.

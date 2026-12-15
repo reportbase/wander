@@ -1,0 +1,56 @@
+BGR run 1: the hold band with the gear (plans/bgr-plan.md)
+LIGO 1258000000: H1 sha256 1de4aa92ace306652da8c9d2143f37fd0a8142df9a37e5722705858b09ebbe45
+LIGO 1258000000: L1 sha256 80c78cc647010480fea23b078f68b8b9cad945f477f783dfa481200c6fe435dc
+LIGO: 2080768 slopes |L/H| (whitened as FWD, IQR-scaled)
+
+=== LIGO 1258000000: 2080768 slopes, median m = 0.998328; one shuffled stream of 111000, 36 jumps
+   calls inside the loops (6 rules x 111000 cycles): none; float pivot against exact count, largest |ln H gap| 4.64e-13
+   F0      steady RMS 0.1859; hold share 0.000 (bill 1.000 bits); recovery at 1, 5, 10 decades 87, 308, 578; trade 19.974
+   W2      steady RMS 0.1535; hold share 0.684 (bill 1.217 bits); recovery at 1, 5, 10 decades 186, 390, 674; trade 15.877
+   GEAR    steady RMS 0.1239; hold share 0.000 (bill 1.000 bits); recovery at 1, 5, 10 decades 88, 37, 49; trade 0.752
+   BGn-B2  steady RMS 0.1130; hold share 0.216 (bill 1.537 bits); recovery at 1, 5, 10 decades 84, 46, 50; trade 0.632
+   BGn-W2  steady RMS 0.1147; hold share 0.686 (bill 1.212 bits); recovery at 1, 5, 10 decades 78, 47, 53; trade 0.697
+   BGr-W2  steady RMS 0.0876; hold share 0.687 (bill 1.209 bits); recovery at 1, 5, 10 decades 272, 50, 56; trade 0.433
+   G1 BGn-W2 steady over GEAR 0.926 (0.689-0.938), over W2 0.747 (0.615-0.749): True
+   G2 BGn-W2 recovery at 5, 10 decades 47, 53 (each < 120): True
+   reported: trade over GEAR's BGn-B2 0.840, BGn-W2 0.927, BGr-W2 0.576
+LIGO 1245000000: H1 sha256 9cd4d190c332edb337b0af605204b63cc12c35ea84a1cbc3926491cfb44e09a4
+LIGO 1245000000: L1 sha256 9bf16e378db8c3b1c9ab4e432885fb1b02cdc13672d28e5e322d323765034dcb
+LIGO: 2080768 slopes |L/H| (whitened as FWD, IQR-scaled)
+
+=== LIGO 1245000000: 2080768 slopes, median m = 1.000061; one shuffled stream of 111000, 36 jumps
+   calls inside the loops (6 rules x 111000 cycles): none; float pivot against exact count, largest |ln H gap| 4.72e-13
+   F0      steady RMS 0.1903; hold share 0.000 (bill 1.000 bits); recovery at 1, 5, 10 decades 102, 313, 575; trade 20.824
+   W2      steady RMS 0.1516; hold share 0.686 (bill 1.212 bits); recovery at 1, 5, 10 decades 152, 398, 634; trade 14.577
+   GEAR    steady RMS 0.1347; hold share 0.000 (bill 1.000 bits); recovery at 1, 5, 10 decades 118, 87, 96; trade 1.743
+   BGn-B2  steady RMS 0.1234; hold share 0.216 (bill 1.537 bits); recovery at 1, 5, 10 decades 152, 34, 58; trade 0.875
+   BGn-W2  steady RMS 0.1049; hold share 0.687 (bill 1.209 bits); recovery at 1, 5, 10 decades 40, 50, 64; trade 0.709
+   BGr-W2  steady RMS 0.0815; hold share 0.688 (bill 1.208 bits); recovery at 1, 5, 10 decades 363, 52, 64; trade 0.429
+   G1 BGn-W2 steady over GEAR 0.778 (0.689-0.938), over W2 0.692 (0.615-0.749): True
+   G2 BGn-W2 recovery at 5, 10 decades 50, 64 (each < 120): True
+   reported: trade over GEAR's BGn-B2 0.502, BGn-W2 0.407, BGr-W2 0.246
+KiDS G9: rows 0-599999 sha256 91d89ea8ed066e7e82c436ce087f96c3369adda29ede7aa97226111687290020
+KiDS: kept 598791 (weight > 0, fitclass = 0), 1130 dropped for an exact 0; 597661 slopes |e2/e1|
+
+=== KiDS G9: 597661 slopes, median m = 1.001879; one shuffled stream of 111000, 36 jumps
+   calls inside the loops (6 rules x 111000 cycles): none; float pivot against exact count, largest |ln H gap| 4.19e-13
+   F0      steady RMS 0.1826; hold share 0.000 (bill 1.000 bits); recovery at 1, 5, 10 decades 92, 306, 571; trade 19.032
+   W2      steady RMS 0.1474; hold share 0.687 (bill 1.209 bits); recovery at 1, 5, 10 decades 156, 360, 685; trade 14.877   OUT: rec10
+   GEAR    steady RMS 0.1298; hold share 0.000 (bill 1.000 bits); recovery at 1, 5, 10 decades 128, 36, 104; trade 1.752
+   BGn-B2  steady RMS 0.1182; hold share 0.219 (bill 1.539 bits); recovery at 1, 5, 10 decades 107, 36, 74; trade 1.027
+   BGn-W2  steady RMS 0.0951; hold share 0.689 (bill 1.205 bits); recovery at 1, 5, 10 decades 97, 40, 66; trade 0.592
+   BGr-W2  steady RMS 0.0779; hold share 0.690 (bill 1.204 bits); recovery at 1, 5, 10 decades 364, 41, 71; trade 0.431
+   G1 BGn-W2 steady over GEAR 0.733 (0.689-0.938), over W2 0.645 (0.615-0.749): True
+   G2 BGn-W2 recovery at 5, 10 decades 40, 66 (each < 120): True
+   reported: trade over GEAR's BGn-B2 0.586, BGn-W2 0.338, BGr-W2 0.246
+
+G3: 1 of 84 banded numbers outside their bands:
+   KiDS G9 W2 rec10 685 not in (619, 680)
+G1: held
+G2: held
+G3: held (1 out; four or more kill)
+G4: held
+KGA: not killed
+KGB: not killed
+KGC: not killed
+[5 s]
