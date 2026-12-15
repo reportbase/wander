@@ -127,3 +127,27 @@ classical (a dead zone, a run rule); the reading is ours.
 All are cached at `/tmp/bit-cache`. Nothing large is committed.
 
 ## Runs
+
+### Run 1 (15 December 2026; Tom: "Run bgr"; `runs/bgr/bgr.py`, `runs/bgr/run1.txt`)
+
+KGA, KGB and KGC not killed. G1, G2 and G4 held on all three streams; G3 held with 1 of 84 numbers out (W2's 10-decade
+recovery on KiDS, 685 against 619–680), as chance allows.
+
+- **G1 held.** BGn-W2's steady RMS over the gear's: 0.926, 0.778, 0.733 (LIGO 1258000000, LIGO 1245000000, KiDS; band
+  0.689–0.938); over the band alone's: 0.747, 0.692, 0.645 (0.615–0.749). It settled below both parents on every stream
+  (0.115, 0.105, 0.095 against the gear's 0.124, 0.135, 0.130 and the band's 0.154, 0.152, 0.147). On LIGO 1258000000
+  both ratios sat near their bands' tops, and the narrower band (BGn-B2, 0.113) settled as low as the wide one.
+- **G2 held.** BGn-W2's recoveries at 5 and 10 decades: 47, 53; 50, 64; 40, 66, against the band alone's 360 to 685. Its
+  1-decade recoveries 78, 40, 97 were faster than the gear's (88, 118, 128) on all three.
+- **G3 held, 1 of 84 out.** Hold shares as the law on every stream (0.684–0.690 for the wide band, 0.216–0.219 for the
+  narrow).
+- **G4 held.** No call inside the loops; each pivot within 4.7·10⁻¹³ of its exact count.
+- **Reported:** the trade (steady variance times the 10-decade recovery) over the gear's: BGn-W2 0.927, 0.407, 0.338;
+  BGn-B2 0.840, 0.502, 0.586; BGr-W2 0.576, 0.246, 0.246. Below 1 on every stream for every combination, though the
+  model's per-stream spread crossed 1. Holds that reset the run settled closest (0.078 to 0.088) and recovered from 1
+  decade slowly (272 to 364), as the model said.
+
+What it shows, at the size measured: one beam can settle below the band and follow like the gear. The two halves of the
+trade are bought by two devices, the odd slot for settling and the run rule for following, and they combine: on one bit
+of state more than the gear (the band), no call, and 1.2 bits a cycle. The rules are classical (a dead zone, a run
+rule); the combination's numbers are the law's, reproduced on three streams; the reading is ours.

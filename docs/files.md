@@ -1367,3 +1367,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "Band with gear plans"): `plans/bgr-plan.md`, BGR, TOB's hold band with RTD's gear on LIGO
   1258000000, 1245000000 and KiDS. `runs/bgr/model.py` (about 30 s, no data) wrote the bands in `model.txt`. Not yet
   run. SPN "The BGR plan".
+
+  15 Dec 2026 (Tom: "Run bgr"): BGR run 1, `runs/bgr/bgr.py` (about 5 s on the BIT cache) and `runs/bgr/run1.txt`:
+  KGA, KGB, KGC not killed, 1 of 84 numbers out. The band with the gear settles below both parents and follows like
+  the gear. Plan Runs, runs §38, SPN "BGR run 1".
