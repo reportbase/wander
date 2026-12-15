@@ -8247,6 +8247,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   carries the same computation to the same number), not about the universe, and not an independent confirmation: the
   premises (general relativity's source, the paints) are shared and put in. Say so where "two routes, one answer" is
   asked about; the conception, not the number, is what differs.
+- **R1653** (15 Dec 2026; Tom: "Lets focus on how's Cauchys heat map focused  then diffuse is a cull and from that cull,
+  a bit its created", then, after Claude's account (the heat focused within one thumb and diffuse past the corner, the
+  halves equal by the exchange; the cull's K slots; K = 2 the bit; the handover laying the kept slot over the whole
+  sweep again), "This is the entire thesis.    Cauchy provides a clean way to focus an infinite stream, browsing
+  infinite paint, the same way our dials do.    The stage is fixed, infinite paint is played on the stage, k at a time,
+  new bit is written, next act of the play is generated."; gathering R1575, R1629, R1644, R1647, R1648): the thesis in
+  one sentence. The stage is fixed, the Cauchy heat; its shape in the slope chart, focused to the corner and diffuse
+  past it, equal heat over unequal extent with the halves swapped by the exchange, is the cull, which holds endless
+  paint K at a time whatever N, as the dials browse it; its coarsest case, K = 2, is the bit; a write keeps one slot and
+  leaves a bit, and the handover lays the kept slot over the whole sweep again, the next act of the play on the same
+  stage. Say it as that; name the chart where "focused, then diffuse" is used (per ln s it is ½ sech, focused at the
+  corner; in the angle's chart flat); the cull does not create the bit and the read does not pick: the read holds both
+  slots, the write keeps one, the bit records which (R1644, R1645). Classical pieces, the assembly ours, a reading; one
+  cycle, not the world-is-cycles hypothesis (TCK). R1598 stands beside it: this says what the thesis is, R1598 how it is
+  tested (reproduction). In *Reads and Writes*' Abstract, "The thesis: a fixed stage, endless paint, K at a time, a bit
+  a cycle", after "The cull: K, not N".
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
