@@ -1,0 +1,26 @@
+RTD model: the half-Cauchy law (ln s the hyperbolic secant law), seed 20261215
+
+P1: 2000 blocks of 10000, start 5 decades off (alternating sign); RMS of e at n; first n with |e| < 0.2
+  closed forms: median (pi/2)/sqrt(n) = 0.1571, 0.0497, 0.0157; FIX steady sqrt(pi*delta/4), delta = ln2/16: 0.1845
+  MEDIAN   RMS at 100, 1000, 10000: 0.1576, 0.0492, 0.0162; decide median 6, 90% 31, never 0
+  LOGMEAN  RMS at 100, 1000, 10000: 0.1604, 0.0493, 0.0163
+  FIX      RMS at 100, 1000, 10000: 7.1816, 0.1853, 0.1850; decide median 310, 90% 346, never 0
+  LOCK     RMS at 100, 1000, 10000: 0.1882, 0.0521, 0.0170; decide median 21, 90% 46, never 0
+  GEAR     RMS at 100, 1000, 10000: 0.3047, 0.1268, 0.1241; decide median 30, 90% 167, never 0
+  ratio to MEDIAN at n = 1000: FIX 3.767, LOCK 1.058, GEAR 2.577, LOGMEAN 1.003
+  ratio to MEDIAN at n = 10000: FIX 11.414, LOCK 1.049, GEAR 7.655, LOGMEAN 1.006
+  (an RMS over B blocks carries a relative sampling sd of about 1/sqrt(2B): 0.049 at B = 208, 0.092 at B = 59)
+
+P2: jumps of [+1, -1, +5, -5, +10, -10] decades x 6, 3000 cycles apart after 3000 to settle; 111000 cycles; 40 streams
+  FIX   steady RMS 0.1860; recovery median (5-95%) at 1, 5, 10 decades: 93 (68-139); 310 (282-358); 574 (548-619)
+  LOCK  steady RMS 9.6330; recovery median (5-95%) at 1, 5, 10 decades: 99999 (99999-99999) [100% none]; 99999 (99999-99999) [100% none]; 99999 (99999-99999) [100% none]
+  GEAR  steady RMS 0.1275; recovery median (5-95%) at 1, 5, 10 decades: 96 (19-234); 37 (29-176); 53 (46-220)
+  MEDIAN (all history): after a jump at cycle a it needs about a more cycles; none within 3000 after the first jump
+
+Bands for the data (1st to 99th percentile over 40 replicates)
+  LIGO (B = 208): MEDIAN RMS at 10000 over (pi/2)/100: 0.867-1.094; ratio to MEDIAN at 10000: LOCK 1.023-1.090, GEAR 6.757-9.502, FIX 10.556-13.372; median decide time: LOCK 21-25, GEAR 27-31, FIX 307-312
+  KiDS (B = 59): MEDIAN RMS at 10000 over (pi/2)/100: 0.850-1.145; ratio to MEDIAN at 10000: LOCK 0.944-1.112, GEAR 6.214-9.902, FIX 8.670-15.302; median decide time: LOCK 21-26, GEAR 26-34, FIX 304-316
+  P2 FIX: median over 12 jumps, 1st-99th over 40 streams, at 1, 5, 10 decades: 79-106; 297-332; 558-593
+  P2 GEAR: median over 12 jumps, 1st-99th over 40 streams, at 1, 5, 10 decades: 39-181; 32-120; 48-120
+
+[34 s]

@@ -8286,6 +8286,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   a burst's direction components). Say gravity is the literal beam's paint, not the mechanism; never make the mechanism
   a claim about gravity (R1184). In *Reads and Writes*, the end of "The balance beam: a candidate mechanism for the next
   act".
+- **The RTD plan** (15 Dec 2026; Tom: "Write the real time decision plan."; R1654, R1655; no new rule):
+  `plans/rtd-plan.md`, `runs/rtd/model.py`, `runs/rtd/model.txt`. The beam's one choice as real-time decisions on BIT
+  run 1's LIGO and KiDS slopes (two tippings that are not weights), the scale injected: LOCK (the step halved as the
+  flips double, Kesten's rule in dyadic form), FIX (one step) and GEAR (halved on a flip, doubled after three repeats;
+  PEST, BTL run 3), against the full-memory median and the carried log mean; steps ln 2/2^j, so a cycle is one
+  comparison and one multiplication by a table of 2^(2^−j) built once. Predictions from the law and a model run before
+  the data: LOCK within 1.023–1.090 (LIGO) and 0.944–1.112 (KiDS) of full memory's RMS at n = 10,000 (*The Balance*
+  §37.2, first run on measured data); decide times from five decades off (LOCK 21–26, GEAR 26–34, FIX 304–316); after
+  jumps LOCK never recovers, FIX 79–593 by size, GEAR 32–181; no transcendental call a cycle. Kills KRA, KRB, KRC.
+  KiDS's ties at s = 1 named as a risk, not widened for.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
