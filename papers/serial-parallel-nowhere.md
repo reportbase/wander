@@ -8457,6 +8457,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   geometry" means the whole, counted or declared, not only a count; and the contrast is "fixed from K alone, no total"
   against "needs the whole", not small against large (Hill's estimator keeps a top k, a capacity too; HLR). In *Reads
   and Writes*, "K geometry and N geometry", after "K is the reader's own".
+- **R1656–R1658 and HLR in the papers and essays** (15 Dec 2026; Tom: "update the papers and essays"; no new rule):
+  *Reads and Writes* part 1, the thesis paragraph points to "A write is a word", "K is the reader's own" and "K geometry
+  and N geometry", and the status key gains three rows (WRI run 1 Checked [data], a reproduction; R1657 and R1658
+  Readings). The physics paper §13.1 names K against N as the axis under the three kinds of seam (N there a count, not
+  the kind N); §13.2's tail-index row now records HLR (the beam 0.059 against Hill's 0.065 at k = 256, 0.034 at 4096;
+  its band killed by 4096) and a new row, what one write carries (WRI, kind N). The unit-rule paper's "Tested since"
+  gains HLR. Essay 42 gains §7, "The word, and the reader's one number" (Fences now §8); essay 37 gains §6, "Since: K
+  geometry and N geometry", keeping its point that a running mean is two numbers and an exact stream median more (Munro
+  and Paterson): the read's median is the stage's, not a data median kept. The essays' README and `essays.html` follow.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

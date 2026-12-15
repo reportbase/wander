@@ -294,7 +294,7 @@ Every larger figure was levels in disguise, a handicapped baseline, or a surrend
 costs information about the stream, and when that information is wrong the cost is paid in the worst look, the clip
 count and the certificate.
 
-### Tested since: the side bit, the odd slot and the gear, RTD, TOB, BGR and TIX
+### Tested since: the side bit, the odd slot and the gear, RTD, TOB, BGR, TIX and HLR
 
 *Added 15 December 2026 (Tom: "Update the papers"). Run here, each with its predictions written first and every band
 from the Cauchy law alone: `plans/rtd-plan.md`, `plans/tob-plan.md`, `plans/bgr-plan.md`, `runs/rtd/`, `runs/tob/`,
@@ -326,6 +326,10 @@ whitened strain against the other's, and KiDS G9, a galaxy's two ellipticity com
   order, on two segments, from the band's width alone; two laws with one tail and two centres parted by √(4/π) with no band
   and came together at the widest. Where FDD had found the law's centre off, the centre numbers missed and the tail read
   true. The odd slot is a dial, not only a rest.
+- **Against a stored record (HLR).** The beam's tail reading, six running numbers, raced Hill's estimator over the top k of a
+  kept sample on LIGO: the beam's error 0.059, Hill's 0.165 at k = 64, 0.065 at 256, 0.035 at 1024 and 0.034 at 4096. The
+  beam matched a record of about 256 values and lost to larger ones; the band written for it was killed by Hill at 4096. The
+  beam is K geometry, Hill's top k a capacity too, the record behind it N geometry (R1658).
 - **Exact records.** Every step a power of two of one grain, so every record, the gear's included,
   sums exactly: each hold matched its exact count of steps to 5·10⁻¹³. No transcendental call a look.
 

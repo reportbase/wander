@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652, the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1656–R1658 in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -124,7 +124,7 @@ Every move above is classical. What each piece has, and what it lacks for the cy
   the measurement's outcome the next frame's end, and they carry no Cauchy stage.
 - **Landauer** (1961). Letting a bit go costs at least kT ln 2. In the cycle the place for it is where a kept bit is let
   go, the two-to-one step of §3 run without the record [reading]; not the read, which keeps nothing to erase, and not the
-  write, which keeps. What that step forgets is one whole bit only under the Cauchy (OBP run 1, §7).
+  write, which keeps. What that step forgets is one whole bit only under the Cauchy (OBP run 1, §8).
 - **Wheeler's "it from bit"** (1989). Physics from yes-or-no answers. It has the bit as the root and no mechanism: no
   read, no handover, no law that makes the answers fair.
 - **Barandes's indivisible stochastic processes** (arXiv:2309.03085, 2507.21192). The nearest current programme: quantum
@@ -150,7 +150,46 @@ That is the claim and its limit: the pieces are known; the assembly is the serie
 (R1598, R1650). It changes no number. The SHV and the DHV share the physics and are expected to (R1652); what this
 reading offers is a way to see why the read and the write are two and how they make one cycle.
 
-## 7. Fences
+## 7. The word, and the reader's one number
+
+Back to the baker. Each fold leaves one answer, which half, and the essay has spoken as if a write were that answer, one
+bit. It need not be. The read holds the whole pair and everything between its ends at once: every density from home to
+the horizon. A write that kept only which side of the corner would drop all the rest. Tom put it on 15 December: "maybe
+a write is bytes not bits. a sweep is over a range of values which are written as bytes"; and "a sweep is the full
+hemisphere of densities, that is a huge amount of data, makes sense that create a larget write than 1 bit." So a write
+names one of K equal-heat slots across the whole sweep, a word of log₂ K bits, a byte at K = 256 (R1656). The bit is the
+narrowest word and the first digit of every word, the corner; the later digits pick out finer stretches, fine near home
+and coarse toward the horizon, as the heat is. Counting the word's digits one by one gives the same information, by the
+chain rule, and that is the baker's folds; but the read is given whole, so the word is written whole, one act.
+
+What a word carries was measured (WRI run 1, LIGO and KiDS, K = 3 to 256): log₂ K bits less the contrast between the
+paint's heat and the stage's, 47 of 47 numbers as the laws give. Paint laid as the stage lays it fills a byte, 8.000
+bits; Jeffreys's paint, hot near the horizon, 7.50. This is Shannon's entropy and the quantile quantizer, classical;
+what is the series' is that the stage places the slots, so the compression needs no data to set them.
+
+Does the word cost the essay its beginning, two points? It does not. Tom: "k is what the read compresses to."; and "k is
+the one thing a reader can know, it's own capacity." (R1657) The pivot and the picked point give the read, as before,
+and the read has no K. K is what comes out: the read held in K slots. And K is the one number a reader has. The stage is
+everyone's, the paint arrives whole and is never held as values, the thumb is a gap, not a length; so whatever a reader
+does is fixed by K alone. The bit, K = 2, is the smallest reader and the one compression the pair holds exactly: its
+edges are home, the corner and the horizon, rational, no π. Every finer word pays π or a root at its inner edges
+(Niven), and that price is the write's, not the read's.
+
+Then the two vantages fall into place. Tom: "so it's really k geometry vs n geometry" (R1658). The read is K geometry:
+everything from the capacity alone, the same whether ten things lie out there or no end of them; it has the median, the
+corner, ratios and the bit, and no total, mean, scale or place. The DHV is N geometry: it needs the whole, counted, or
+declared with π where the count has no end, and has the mean, scale, places and mass. The world's record of writes, each
+a K-sized word, counted, is N geometry. The two reach one number where it needs neither a chart nor the whole, and part
+where it needs the whole. The contrast is not small against large: Hill's estimator of a tail keeps a fixed top k too,
+and raced against the beam's six running numbers it matched them with about 256 values stored and beat them with more
+(HLR). It is fixed from K alone, with no total, against needing the whole.
+
+Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
+thing's faces sum into a word depends on how the play correlates them (WRI's third prediction, killed: the turn's faces
+summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and "has" is the word for
+what a reader holds, the "know" in the quotation is Tom's.
+
+## 8. Fences
 
 - **A random qubit's ratio is not Cauchy.** For a state drawn evenly over the sphere, t = tan(θ/2) = |β/α| has the
   density 2t/(1 + t²)², the plane's form (R1564). The stage's 1/(1 + t²) is the one-dimensional cut about an orientation
