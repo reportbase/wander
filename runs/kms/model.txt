@@ -1,0 +1,36 @@
+KMS model: K from a thing's own parts; seed 20261228
+
+1. Three readings of K for a thing of n one-bit parts: (a) K = n, log2 n bits; (b) K = 2^n, n bits;
+   (c) faces summed, H(Bin(n, 1/2)) bits, K_eff = 2^H, against sqrt(pi e n / 2); the corner step w = pi / K_eff
+         n  (a) bits  (b) bits  (c) bits     K_eff  sqrt(pien/2)  w = pi/K w sqrt(n)
+         1     0.000         1    1.0000     2.000         2.066   1.57080   1.57080
+         2     1.000         2    1.5000     2.828         2.922   1.11072   1.57080
+         4     2.000         4    2.0306     4.086         4.133   0.76889   1.53779
+        16     4.000        16    3.0465     8.262         8.265   0.38023   1.52092
+        64     6.000        64    4.0471    16.531        16.531   0.19005   1.52038
+       256     8.000       256    5.0471    33.062        33.062   0.09502   1.52035
+      1024    10.000      1024    6.0471    66.124        66.124   0.04751   1.52035
+      4096    12.000      4096    7.0471   132.247       132.247   0.02376   1.52035
+     16384    14.000     16384    8.0471   264.495       264.495   0.01188   1.52035
+     65536    16.000     65536    9.0471   528.990       528.990   0.00594   1.52035
+   the limit of w sqrt(n): sqrt(2 pi / e) = 1.52035; a 75% two-choice step on the same
+   sum, in ln of the faces' ratio, is 4 x 0.4769 / sqrt(n) = 1.90776 / sqrt(n): the same law, n^(-1/2), its
+   constant set by the criterion
+
+2. V = sum S^2 / sum n for B bins of Poisson(mu) photons, faces fair and independent: 400 simulated hours a case;
+   median, 0.5th-99.5th percentile, and the band rule 1 +- (4 sqrt(2/B) + 0.01)
+   mu =    20, B = 300000: median 0.9999, band 0.9925-1.0060; rule 1 +- 0.0203
+   mu =   200, B =  30000: median 0.9989, band 0.9779-1.0183; rule 1 +- 0.0427
+   mu =  2000, B =   3000: median 0.9996, band 0.9356-1.0676; rule 1 +- 0.1133
+   mu = 20000, B =    300: median 1.0066, band 0.8162-1.2163; rule 1 +- 0.3366
+
+3. What a trend in the rate does to V: a rate changing by a fraction g over one bin shifts S by about n g / 4 in mean;
+   V - 1 ~ n g^2 / 16. For a background changing 5% in 600 s at 2,000 photons a second:
+   T =   0.01 s: n ~       20, V - 1 ~ 8.68e-13
+   T =    0.1 s: n ~      200, V - 1 ~ 8.68e-10
+   T =      1 s: n ~     2000, V - 1 ~ 8.68e-07
+   T =     10 s: n ~    20000, V - 1 ~ 0.000868
+   T =    100 s: n ~   200000, V - 1 ~ 0.868
+   T =    300 s: n ~   600000, V - 1 ~ 23.4
+
+[17 s]
