@@ -8414,6 +8414,21 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   shuffled they keep exactly the binomial's. Which detector is louder drifts after whitening. The n = 1 band was printed
   1.0000–1.0000 and its four misses are by rounding, counted as the plan says. How measured faces aggregate is the
   play's. The kill stands.
+- **R1656** (15 Dec 2026; Tom: "maybe a write is bytes not bits. a sweep is over a range of values which are written as
+  bytes"; then "a sweep is the full hemisphere of densities, that is a huge amount of data, makes sense that create a
+  larget write than 1 bit."; then "yes, record the ruling"; refining R1644, R1649): a write is a word, not a bit. The
+  sweep holds the paint over the whole hemisphere at once, every density from home to the horizon, a huge amount of
+  data; the write that it leaves names one of the reader's K equal-heat slots over that whole range, a word of log₂ K
+  bits: a byte at K = 256. Its length is set by the cull, K, never by the data, N (R1575, R1628). The bit is the
+  narrowest word (K = 2) and every word's first digit: the corner, near or far; the later digits address ever finer
+  stretches by the doubling (R1649), fine near home and coarse toward the horizon, as the stage's heat is. One word
+  written in one act and its digits counted one by one carry the same information (the chain rule), but they are not the
+  same act: the sweep is given whole, so the word is written whole; R1649's "eight cycles read a byte" counts its
+  digits, not acts in time. What a word carries is log₂ K less the contrast between the paint's heat and the stage's
+  (WRI run 1: 8.000 bits a byte for the turn's paint on LIGO, 7.50 for Jeffreys's, matching the laws at K = 3 to 256).
+  Say "a write of log₂ K bits" or "a word"; keep "bit" for the unit of count and for K = 2 (R1644). What sets K for a
+  given thing is physics, the write's side. In *Reads and Writes*, "A write is a word", after "One cycle,
+  operationally".
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

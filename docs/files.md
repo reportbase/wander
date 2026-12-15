@@ -1403,3 +1403,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
 
   15 Dec 2026 (Tom: "run wri"): `runs/wri/wri.py` (seconds with the data cached) writes `runs/wri/run1.txt`; plan
   Runs, runs §41, SPN "WRI run 1". KWC killed (faces summed in time order); the write's bits held at every K.
+
+  15 Dec 2026 (Tom: "yes, record the ruling"): R1656, a write is a word of log₂ K bits over the whole sweep (a byte at
+  K = 256), the bit its first digit; in SPN, in `papers/readers-and-writers.md` ("A write is a word", after "One
+  cycle, operationally") and as a standing rule in CLAUDE.md.
