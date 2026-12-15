@@ -1057,3 +1057,17 @@ Predictions first.
   killed: everything in band but FIX's steady RMS on LIGO, 0.1776 against a floor of 0.1789, one of about thirty banded
   numbers (a quarter likely by chance). Run 1's misses fall inside the new bands, its log-mean kill the round 5%; on
   fresh LIGO the 10-decade recovery was in band (569).
+
+## 37. The beam with a third outcome (TOB run 1)
+
+`plans/tob-plan.md`, `runs/tob/model.py`, `runs/tob/tob.py`, `runs/tob/run1.txt`; SPN "TOB run 1". Predictions first.
+
+- Run 1 (15 Dec 2026, Tom: "Run tob"): KTA, KTB, KTC not killed; 0 of 69 banded numbers out, on LIGO 1258000000, LIGO
+  1245000000 and KiDS G9.
+  - A hold band about the pivot (*The Unit Rule*'s odd register) lowers the steady error at the same step: W2 over F0
+    0.815, 0.798, 0.818, the law 0.809, the limit √(2/π) set by the Cauchy's tail index.
+  - At the trade between settling and following the band beats a finer step (W2 over F0/2 0.69 to 0.77), which changes
+    nothing (F0/2 over F0 0.99 to 1.06). Paid in a second comparison, 0.2 to 0.5 bits more a cycle and a slower finish
+    after a small jump; no call.
+  - A reproduction: a dead zone in a sign rule is classical; the odd slot, its limit as the tail index and its trade
+    against levels are a reading.

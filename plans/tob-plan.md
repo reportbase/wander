@@ -134,3 +134,29 @@ The rule is classical (a dead zone in a sign rule); the reading is ours.
 All are cached at `/tmp/bit-cache`. Nothing large is committed.
 
 ## Runs
+
+### Run 1 (15 December 2026; Tom: "Run tob"; `runs/tob/tob.py`, `runs/tob/run1.txt`)
+
+KTA, KTB and KTC not killed. T1 to T4 held on all three streams; none of the 69 banded numbers fell outside its band.
+
+- **T1 held.** Steady RMS fell with the band on every stream: F0 0.1882, 0.1803, 0.1842; B2 0.1754, 0.1645, 0.1685; W2
+  0.1534, 0.1439, 0.1507 (LIGO 1258000000, LIGO 1245000000, KiDS). B8 was below F0 on all three, reported. W2 over F0:
+  0.815, 0.798, 0.818, against the law's 0.809 and the limit √(2/π) = 0.798.
+- **T2 held.** The trade (steady variance times the 10-decade recovery), W2 over the finer step F0/2: 0.709, 0.694,
+  0.768; B2 over F0/2: 0.819, 0.809, 0.854; F0/2 over F0: 1.062, 1.051, 0.992. The band bought the trade; the finer step
+  did not.
+- **T3 held: 0 of 69 out.** Hold shares 0.055, 0.055, 0.054 (B8), 0.212, 0.217, 0.215 (B2), 0.681, 0.687, 0.685 (W2),
+  each in its band. W2's recoveries 168, 409, 652 (LIGO 1258000000), 144, 374, 646 and 136, 385, 648: the band's cost at
+  the end of a recovery, as the model said.
+- **T4 held.** No call inside the loops on any stream; each pivot within 4.8·10⁻¹³ of its exact count. The bill from the
+  measured shares: 1.25 (B8), 1.53 to 1.54 (B2), 1.21 to 1.22 (W2) bits a cycle, against 1 for the bare beam.
+- **The named risks did not bite.** LIGO 1258000000's non-normal strain left its hold shares in band; no wide band
+  settled off the median past its band; KiDS's ties did not show.
+
+What it shows, at the size measured: the third outcome *The Unit Rule* asked for buys something on measured streams, and
+it is not what a finer step buys. At the same step the band lowers the steady error toward √(δ/2), the limit set by the
+Cauchy's tail index; at the trade between settling and following it beats a finer step by 0.69 to 0.85, where the finer
+step changes nothing (0.99 to 1.06). It pays in a second comparison and 0.2 to 0.5 bits more a cycle, and in a slower
+finish after a small jump. The rule is classical (a dead zone in a sign rule); the reading is ours: the odd slot as the
+register's level for nothing changed, its limit as the tail index, and its trade against levels. A reproduction of what
+the law predicts, not a new number.

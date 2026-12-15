@@ -8325,6 +8325,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   F0/2 on LIGO 1258000000 and 1245000000 and KiDS; kills KTA (ordering or the trade fails on any stream), KTB (four or
   more of 69 banded numbers out), KTC (a call a cycle). Classical pieces (a dead zone in a sign rule, Robbins–Monro,
   Kesten); the reading ours.
+- **TOB run 1** (15 Dec 2026; Tom: "Run tob"; no new rule): `runs/tob/tob.py`, `runs/tob/run1.txt`, plan Runs, runs §37.
+  KTA, KTB, KTC not killed; 0 of 69 banded numbers out on LIGO 1258000000, LIGO 1245000000 and KiDS. The hold band
+  lowered the steady error at the same step on every stream (W2 over F0 0.815, 0.798, 0.818; the law 0.809, the limit
+  √(2/π)); at the trade between settling and following it beat a finer step (W2 over F0/2 0.709, 0.694, 0.768), which
+  changed nothing (F0/2 over F0 1.062, 1.051, 0.992). Hold shares as the law (W2 0.681 to 0.687). No call a cycle; the
+  bill 1.2 to 1.5 bits against 1. The named risks did not bite. A reproduction of the law's prediction; the rule
+  classical, the reading (*The Unit Rule*'s odd slot, its limit the tail index, its trade against levels) ours.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
