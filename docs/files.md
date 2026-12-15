@@ -1388,3 +1388,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "Update the papers"): TIX carried into the papers: the beam paragraph of
   `papers/readers-and-writers.md`, "The slot's width (TIX)" in `papers/unit-rule.md`'s "Tested since" subsection, a
   §13.2 row of `papers/reads-and-writes-physics.md`; SPN "TIX in the papers". No new rule.
+
+  15 Dec 2026 (Tom: "yes, write the plan for the Hill race"): `plans/hlr-plan.md`, the beam's tail meter against
+  Hill's estimator on TIX's streams; `runs/hlr/model.py` (seed 20261224, about 4 minutes) writes `runs/hlr/model.txt`.
+  SPN "The HLR plan".

@@ -8379,6 +8379,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   with no record; the tail true where the centre was off). *The Unit Rule*'s "Tested since" subsection gains "The slot's
   width (TIX)" and its title TIX. The physics paper §13.2 gains "Reading a stream's tail index in real time", kind N,
   the DHV side a stored-sample estimator (Hill), not raced. The K = 3 question stays Tom's.
+- **The HLR plan** (15 Dec 2026; Tom: "yes, write the plan for the Hill race"; `plans/hlr-plan.md`, `runs/hlr/model.py`,
+  `model.txt`). The beam's tail meter (TIX's W4, now self-contained: the variance of ln H about its own mean, from two
+  exact running sums) raced against Hill's estimator (k + 1 largest of z = max(s, 1/s) in a heap, k + 1 logarithms at
+  the end, k = 4 to 4096) on TIX's ten LIGO arm-streams. From the laws alone: Hill matches the beam at about 256 stored
+  values (RMS relative error over ten streams 0.059 against 0.064), loses below (0.124 at 64), wins above (0.031 at
+  1024, 0.022 at 4096); at equal memory the beam is better tenfold. Predictions H1 (the race's RMS in band and the order
+  Hill 64 > beam > Hill 1024 > Hill 4096), H2 (30 readings in band), H3 (Hill at 1024 and 4096 in band: the tail index
+  d/2 at ±4 to 8%), H4 (the cost). Kills KHA to KHD.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

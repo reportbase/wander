@@ -1,0 +1,21 @@
+HLR model: the beam's meter against Hill's, on the exact laws; seed 20261224
+
+alpha_hat / alpha by arm: median (band)
+   beam:   T 1.000 (0.918-1.090), alpha_hat band 0.918-1.090; d1 0.961 (0.902-1.038), alpha_hat band 0.451-0.519; d2 0.940 (0.864-1.011), alpha_hat band 0.864-1.011; d3 0.931 (0.854-1.029), alpha_hat band 1.280-1.543; d4 0.922 (0.809-1.051), alpha_hat band 1.619-2.102
+   Hill    4: T 1.109 (0.359-6.637), alpha_hat band 0.359-6.637; d1 1.102 (0.353-5.612), alpha_hat band 0.176-2.806; d2 1.101 (0.310-6.351), alpha_hat band 0.310-6.351; d3 1.071 (0.349-5.427), alpha_hat band 0.524-8.140; d4 1.052 (0.382-6.145), alpha_hat band 0.763-12.290
+   Hill   16: T 1.025 (0.593-2.060), alpha_hat band 0.593-2.060; d1 1.020 (0.572-2.143), alpha_hat band 0.286-1.072; d2 1.039 (0.565-2.324), alpha_hat band 0.565-2.324; d3 1.011 (0.557-1.993), alpha_hat band 0.835-2.989; d4 1.020 (0.576-2.066), alpha_hat band 1.153-4.132
+   Hill   64: T 1.007 (0.767-1.360), alpha_hat band 0.767-1.360; d1 1.009 (0.735-1.392), alpha_hat band 0.368-0.696; d2 1.009 (0.749-1.387), alpha_hat band 0.749-1.387; d3 1.000 (0.749-1.420), alpha_hat band 1.124-2.130; d4 1.002 (0.743-1.447), alpha_hat band 1.486-2.893
+   Hill  256: T 1.004 (0.868-1.170), alpha_hat band 0.868-1.170; d1 1.001 (0.861-1.182), alpha_hat band 0.430-0.591; d2 1.001 (0.853-1.173), alpha_hat band 0.853-1.173; d3 0.994 (0.844-1.193), alpha_hat band 1.266-1.790; d4 0.992 (0.852-1.178), alpha_hat band 1.704-2.355
+   Hill 1024: T 1.001 (0.925-1.082), alpha_hat band 0.925-1.082; d1 1.001 (0.927-1.081), alpha_hat band 0.464-0.541; d2 1.000 (0.917-1.086), alpha_hat band 0.917-1.086; d3 0.993 (0.920-1.076), alpha_hat band 1.381-1.614; d4 0.984 (0.916-1.069), alpha_hat band 1.832-2.137
+   Hill 4096: T 1.000 (0.963-1.041), alpha_hat band 0.963-1.041; d1 1.001 (0.962-1.042), alpha_hat band 0.481-0.521; d2 0.997 (0.959-1.037), alpha_hat band 0.959-1.037; d3 0.987 (0.948-1.029), alpha_hat band 1.422-1.544; d4 0.967 (0.928-1.004), alpha_hat band 1.856-2.008
+
+The race's measure: RMS over ten arm-streams (five arms, two independent draws each) of alpha_hat/alpha - 1
+   beam: median 0.0641, band 0.0351-0.0947
+   Hill    4: median 0.7273, band 0.2425-3.1306; Hill below the beam in 0.000 of pairs; ratio Hill/beam median 11.744, band 3.550-52.818
+   Hill   16: median 0.2624, band 0.1186-0.6076; Hill below the beam in 0.000 of pairs; ratio Hill/beam median 4.133, band 1.643-10.190
+   Hill   64: median 0.1239, band 0.0627-0.2222; Hill below the beam in 0.022 of pairs; ratio Hill/beam median 1.941, band 0.863-4.369
+   Hill  256: median 0.0594, band 0.0291-0.1024; Hill below the beam in 0.566 of pairs; ratio Hill/beam median 0.946, band 0.440-2.102
+   Hill 1024: median 0.0312, band 0.0145-0.0486; Hill below the beam in 0.990 of pairs; ratio Hill/beam median 0.475, band 0.217-1.059
+   Hill 4096: median 0.0215, band 0.0127-0.0308; Hill below the beam in 1.000 of pairs; ratio Hill/beam median 0.338, band 0.172-0.637
+
+[234 s]
