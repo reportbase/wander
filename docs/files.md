@@ -1348,3 +1348,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   KRA and KRB killed by narrow misses (KiDS's log mean 6.8% from the median against 5%; three jump recoveries a few
   cycles outside their bands), KRC not killed (no call a cycle). The lock matched the full record within 3 to 6% and
   never followed a jump. Plan Runs, runs §36, SPN "RTD run 1".
+
+  15 Dec 2026 (Tom: "Rtd 2"): RTD run 2, `runs/rtd/model2.py` (about 6 min, the bands: 0.5th to 99.5th percentile over
+  1,000 replicates), `runs/rtd/rtd2.py` (run 1's script, LIGO segment 1245000000 and a new KiDS shuffle) and
+  `run2.txt`. KRB killed by FIX's steady RMS on LIGO alone (0.7% below its band), KRA and KRC not killed; run 1's
+  misses were bands too narrow. Plan Runs (prediction then result), runs §36, SPN "RTD run 2".
