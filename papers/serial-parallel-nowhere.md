@@ -8306,6 +8306,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   count. The kills are bands drawn too narrow from the model, not a different behaviour; they stand, and a wider band
   would be a new run with its own prediction. Time order reported: LOCK over MEDIAN 1.183 on KiDS, LIGO's median 1.70
   times the shuffled law's RMS.
+- **RTD run 2** (15 Dec 2026; Tom: "Rtd 2"; no new rule): `runs/rtd/model2.py`, `model2.txt`, `runs/rtd/rtd2.py`,
+  `run2.txt`, plan Runs (its prediction committed before the data were read), runs §36. Run 1's kills stand; run 2 set
+  every band by one rule (0.5th to 99.5th percentile over 1,000 replicates of the exact law at the data's sizes; run 1
+  had used near-extremes of 40 and a round 5% for the log mean) and ran on fresh LIGO 1245000000 and KiDS reshuffled.
+  KRB killed by one number, KRA and KRC not killed: FIX's steady RMS on LIGO 0.1776 against a floor of 0.1789, 0.7%
+  outside, one of about thirty banded numbers (by chance alone a quarter likely), stated with that and not explained
+  away; every other number in band (LOCK/MEDIAN 1.038 and 1.091; decide times 21 to 31 and 308 to 312; the jumps'
+  recoveries; no call a cycle). Run 1's misses fall inside the new bands, its KiDS log mean (1.068) among them; the
+  10-decade recovery on fresh LIGO (569) was in band, so run 1's 556 was the draw.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
