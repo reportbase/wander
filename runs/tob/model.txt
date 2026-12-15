@@ -1,0 +1,21 @@
+TOB model: the beam with a third outcome, on the exact law; seed 20261219
+
+1. The steady state, exact (stationary chain, lattice phase averaged)
+   the continuum's closed form: steady variance = delta (1 - F(w)) pi cosh(w) / 2; w = 0 gives pi delta/4, w -> infinity gives delta/2 (the law's tail: ln s falls as e^-|y|, the Cauchy's index 1)
+   F0    delta = ln2/16, w = 0.0000: steady RMS 0.1860, hold share 0.000, bits a cycle 1.000, closed form 0.1845
+   B8    delta = ln2/16, w = 0.0866: steady RMS 0.1811, hold share 0.054, bits a cycle 1.250, closed form 0.1796
+   B2    delta = ln2/16, w = 0.3466: steady RMS 0.1694, hold share 0.214, bits a cycle 1.535, closed form 0.1682
+   W2    delta = ln2/16, w = 1.3863: steady RMS 0.1504, hold share 0.685, bits a cycle 1.214, closed form 0.1502
+   F0/2  delta = ln2/32, w = 0.0000: steady RMS 0.1310, hold share 0.000, bits a cycle 1.000, closed form 0.1304
+   W2 over F0: 0.809 (sqrt(2/pi) = 0.798 in the limit)
+
+2. The jumps: 1,000 streams of 111,000 cycles, 36 jumps; bands 0.5th to 99.5th percentile
+   F0    steady RMS median 0.1859, band 0.1760-0.1965; hold share 0.000-0.000; median recovery at 1, 5, 10 decades: 92 (77-115), 309 (293-331), 574 (559-596); never 0
+   B8    steady RMS median 0.1811, band 0.1715-0.1917; hold share 0.051-0.057; median recovery at 1, 5, 10 decades: 94 (78-115), 310 (294-332), 574 (560-595); never 0
+   B2    steady RMS median 0.1693, band 0.1597-0.1798; hold share 0.209-0.219; median recovery at 1, 5, 10 decades: 97 (80-118), 314 (298-337), 578 (563-599); never 0
+   W2    steady RMS median 0.1504, band 0.1377-0.1623; hold share 0.679-0.691; median recovery at 1, 5, 10 decades: 164 (136-202), 385 (355-426), 648 (620-686); never 0
+   F0/2  steady RMS median 0.1306, band 0.1211-0.1416; hold share 0.000-0.000; median recovery at 1, 5, 10 decades: 192 (165-228), 624 (596-662), 1153 (1127-1192); never 0
+   settle x follow, steady variance times the 10-decade recovery (lower is better), median over streams: F0 19.82 (17.67-22.30), B8 18.80 (16.82-21.35), B2 16.58 (14.78-18.92), W2 14.66 (12.24-17.57), F0/2 19.71 (16.73-23.32)
+   over F0: F0 1.000, B8 0.949, B2 0.836, W2 0.740, F0/2 0.995; the band over the finer step, W2 / F0/2: 0.606-0.921; the finer step over F0: 0.904-1.091; B2 / F0/2: 0.748-0.949
+
+[9 s]
