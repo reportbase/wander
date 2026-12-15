@@ -8277,6 +8277,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Writes*, "The balance beam: a candidate mechanism for the next act", before "The Cauchy as a number system", with a
   pointer from the thesis paragraph. *The Observation Atom* was asked for and is not in the repositories; *The Algebra
   of Discrete Observation* names the atom as its standing topic.
+- **R1655** (15 Dec 2026; Tom: "The cool thing is that it does not need to be gravity that does the tipping, it is
+  abstracted."; refining R1654): the beam's tipping is abstracted. The tilt is the sign of h − v, h and v shares of any
+  two parties filling the 1 (R1647), so the mechanism is the stage's and gravity in the pans is one play (R1636, R1632),
+  beside a bridge's currents, a photometer's lights, an interferometer's arms; it needs no unit and no gain, only the
+  side of level (*The Balance* §32.2's finding, the null needing no gain calibration). The runs have read the bit from
+  non-gravitational tippings (BIT, FDD: L1's strain against H1's; BIT: a KiDS galaxy's two ellipticity components; GRC:
+  a burst's direction components). Say gravity is the literal beam's paint, not the mechanism; never make the mechanism
+  a claim about gravity (R1184). In *Reads and Writes*, the end of "The balance beam: a candidate mechanism for the next
+  act".
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
