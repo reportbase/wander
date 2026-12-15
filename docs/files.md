@@ -1375,3 +1375,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "Update the papers"): RTD, TOB and BGR carried into the papers: the beam paragraph of
   `papers/readers-and-writers.md` (the central hypothesis), a "Tested since" subsection of `papers/unit-rule.md` (before the BTL one) and a
   §13.2 row of `papers/reads-and-writes-physics.md`; SPN "RTD, TOB and BGR in the papers". No new rule.
+
+  15 Dec 2026 (Tom: "yes, write the plan for non-Cauchy streams"): `plans/tix-plan.md`, the beam's hold band as a
+  meter of the tail index on FDD's F(d, d) readings of LIGO strain beside the turn; `runs/tix/model.py` (seed
+  20261222, about 3 minutes) writes `runs/tix/model.txt`, the exact steady states and the 1,000-stream bands. SPN "The
+  TIX plan".
