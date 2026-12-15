@@ -8485,6 +8485,25 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   toward the horizon" is the slots' widths in s; in the loss, home and the horizon are alike. Predictions: G1 the ends
   (Ê ≥ 0.85, Ĉ ≤ 0.10 at 19 cells; d1's E within 0.02 at 12), G2 the corner digits full (≤ 2·10⁻³ bits a law,
   1245000000), G3 mirrored (R̂ in [0.85, 1.176]); kills KGA, KGB, KGC. 1258000000 reported.
+- **The K-is-mass hypothesis** (open; 15 Dec 2026; Tom: "we might be able to infer the size of k actual"; then "there is
+  probably multiple ways but maybe it simply itself, or it's mass."; then "yes, record the hypothesis and write the
+  plan"; no new rule): recorded as a hypothesis, not a ruling. K is the one number a reader has (R1657); from outside a
+  writer may infer it, by several routes: the corner step (w ≈ π/K, one equal-heat slot at the corner), the reach
+  (cot²(π/2K) ≈ (2K/π)²), their K-free tie (range ≈ 4/w² for a reader on the stage's slots, against about 1/w for a
+  uniform quantizer), and the record (entropy log₂ K per write for paint like the stage). The hypothesis: a thing's K is
+  the thing itself, its count of parts or its mass, closing R1628 and R1629 (H its own extent, K how much of it there
+  is) and sharpening R1658 (K geometry a thing's own count, N geometry everyone's). Three readings for n one-bit parts:
+  (a) K = n, log₂ n bits; (b) K = 2ⁿ, n bits, extensive; (c) the faces summed (mass is faces summed until they cancel,
+  R1641), H(Bin(n, ½)) bits, K_eff ≈ √(πen/2), the corner step falling as n^(−½): the counting limit (shot noise, de
+  Vries–Rose), a reproduction. Cautions: mass as a number is N geometry's (a writer's whole); correlated parts keep more
+  than √n's bits (WRI), how a thing's parts correlate the play's; keep the read's laws apart from the holographic bound
+  (R1608). (c) is tested first (KMS).
+- **The KMS plan** (15 Dec 2026; Tom: "yes, record the hypothesis and write the plan"; no new rule):
+  `plans/kms-plan.md`, `runs/kms/model.py`, `model.txt` (seed 20261228). Reading (c) of the K-is-mass hypothesis on
+  measured parts: Fermi GBM n0 photons in bins of T, each photon's face the half of its bin; V = ΣS²/Σn is 1 for
+  independent parts. Predictions: M1 V in 1 ± (4√(2/B) + 0.01) at T = 0.01 to 10 s; M2 the entropy of S | n within 0.04
+  bits of H(Bin(n, ½)), K_eff within 3% of √(πen/2); M3 V > 2 at T = 300 s (the rate's drift makes the parts agree);
+  kills KMA, KMB, KMC. A reproduction of the counting limit; it does not show that a material thing's K is its mass.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

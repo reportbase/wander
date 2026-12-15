@@ -1428,3 +1428,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "yes, do the wording fixes then write the digit plan"): `plans/dgt-plan.md`, `runs/dgt/model.py`
   and `model.txt`: DGT, where a word's bits go, digit by digit and slot by slot; predictions G1 to G3, kills KGA to
   KGC; SPN "The DGT plan".
+
+  15 Dec 2026 (Tom: "yes, record the hypothesis and write the plan"): SPN "The K-is-mass hypothesis" (open, three
+  readings) and "The KMS plan"; `plans/kms-plan.md`, `runs/kms/model.py` and `model.txt`: reading (c) on Fermi GBM
+  photons, predictions M1 to M3, kills KMA to KMC.
