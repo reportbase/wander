@@ -1,0 +1,9 @@
+RTD model 2: bands for run 2, 0.5th to 99.5th percentile over 1000 replicates at the data's sizes; seed 20261216
+  LIGO (B = 208): MEDIAN RMS at 10000 over (pi/2)/100 0.868-1.122; LOGMEAN/MEDIAN 0.893-1.134; LOCK/MEDIAN 0.988-1.111; GEAR/MEDIAN 6.825-9.824; FIX/MEDIAN 9.974-14.212; median decide: LOCK 21-24, GEAR 26-31, FIX 306-314   [246 s]
+  KiDS (B = 59): MEDIAN RMS at 10000 over (pi/2)/100 0.764-1.221; LOGMEAN/MEDIAN 0.797-1.289; LOCK/MEDIAN 0.944-1.190; GEAR/MEDIAN 5.524-12.208; FIX/MEDIAN 8.515-17.095; median decide: LOCK 20-26, GEAR 26-39, FIX 302-320   [320 s]
+  P2 (both datasets, one stream each; 36 jumps): [334 s]
+    FIX   steady RMS 0.1789-0.1940; jumps not recovered in 3000 0-0; median recovery over 12 jumps at 1, 5, 10 decades: 76-114, 294-331, 558-594
+    LOCK  steady RMS 9.6043-9.7185; jumps not recovered in 3000 36-36
+    GEAR  steady RMS 0.1182-0.1376; jumps not recovered in 3000 0-0; median recovery over 12 jumps at 1, 5, 10 decades: 31-172, 32-131, 48-142
+
+[334 s]

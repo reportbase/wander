@@ -1052,3 +1052,8 @@ Predictions first.
     of its exact count of doublings.
   - A reproduction: stochastic approximation (Robbins–Monro, Kesten), PEST, the steelyard; the table of what each step
     rule wins and costs on two tippings that are not weights is a reading.
+- Run 2 (15 Dec 2026, Tom: "Rtd 2"): bands by one stated rule (0.5th to 99.5th percentile over 1,000 replicates of the
+  exact law, `model2.txt`), on fresh LIGO 1245000000 and KiDS reshuffled. KRB killed by one number, KRA and KRC not
+  killed: everything in band but FIX's steady RMS on LIGO, 0.1776 against a floor of 0.1789, one of about thirty banded
+  numbers (a quarter likely by chance). Run 1's misses fall inside the new bands, its log-mean kill the round 5%; on
+  fresh LIGO the 10-decade recovery was in band (569).
