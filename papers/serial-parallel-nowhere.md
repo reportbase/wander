@@ -8533,6 +8533,25 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   one; what a thing's K is set by (parts, mass) stays the open hypothesis until such routes agree. In *Reads and
   Writes*, "K is the connection to physics", after "K geometry and N geometry"; in CLAUDE.md at the top of the sweep's
   rules.
+- **The K search** (15 Dec 2026; Tom: "yes, record the ruling and do the search"; no new rule): ten web searches, for
+  things whose K could be had by two routes and for the step–reach tie stated before. Not found: any source stating a
+  sensor's range as the inverse square of its finest step, or a tangent (Cauchy-quantile) compander; the companding
+  literature works through a point density (μ-law, high-resolution quantization). Worked out from the slots before
+  choosing data (exact, not a run): the tie's exponent reads the paint's tail index, its constant the law. The turn
+  (tail index 1): w = π/K, range (2K/π)² = 4/w². Equal steps in the sum share, v = s/(1 + s) (F(2, 2), Bayes–Laplace;
+  the Michaelis–Menten occupancy of a receptor and the Naka–Rushton response at exponent 1): w = 4/K, range (K − 1)² ≈
+  16/w², the same square at four times the constant. Jeffreys's (tail index ½): w = 2π/K, range ≈ 256/w⁴. So the square
+  law alone does not single out the turn; the constant does, and the shape of the step across the range: in u = ln s the
+  turn's step grows as cosh u, the occupancy's as cosh²(u/2). Found, by field: receptor sensing, limited by the count of
+  receptors (Berg and Purcell 1977; Bialek and Setayeshgar; equilibrium networks cannot beat the receptors' count),
+  occupancy-shaped, and E. coli's clusters, logarithmic sensing with Weber's law over a wide range, with channel
+  capacity and dynamic range computed and argued selected for (Cui and Marzen, arXiv:2601.02446); silicon
+  photomultipliers, a count of microcells known by construction, their range limited to about that count and their
+  saturation measured (arXiv:1304.2493, 2010.14886, 2407.17794), a thing for reading (a); monopulse and other
+  two-channel ratio sensors, whose ratio of two Gaussians is the Cauchy (DTIC ADA058459), the turn's own case; and Weber
+  fractions rising at low intensity and in some reports at high (a mild convexity; Jesteadt et al. 1977's fit a gentle
+  power, no full U fitted). The searches were standard web searches, not exhaustive. Next is a plan choosing one thing
+  and two routes, predictions first.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

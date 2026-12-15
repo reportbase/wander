@@ -1442,3 +1442,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   search"): R1659, knowing K is the connection to physics, measured only when routes sharing no premise agree on one
   thing; in SPN after "KMS run 1", in `papers/readers-and-writers.md` ("K is the connection to physics", after "K
   geometry and N geometry") and as a standing rule in CLAUDE.md under the sweep.
+
+  15 Dec 2026 (Tom: "yes, record the ruling and do the search"): SPN "The K search": where K could be had by two
+  routes (receptors, E. coli's clusters, silicon photomultipliers, two-channel ratio sensors), and the step–reach tie
+  worked out: its exponent the tail index, its constant the law (the turn 4/w², receptor occupancy 16/w²).
