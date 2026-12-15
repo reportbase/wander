@@ -1329,3 +1329,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "This is the entire thesis."): R1653, the thesis in one sentence (a fixed stage, endless paint K
   at a time, a bit a cycle), as a paragraph of *Reads and Writes*' Abstract after "The cull: K, not N", a line at the
   top of CLAUDE.md's "The sweep, the read and Ω", and SPN R1653.
+
+  15 Dec 2026 (Tom: "The balance beam metaphore is good candidate for the mechanism of how the next act of the play is
+  determined"): R1654, *Reads and Writes*' "The balance beam: a candidate mechanism for the next act" (before "The
+  Cauchy as a number system", with a pointer from the Abstract's thesis paragraph), a CLAUDE.md line and SPN R1654.
+  Its source is `papers/archive/the-balance.md` (§2, §21, §32, §37), still not for extraction.
