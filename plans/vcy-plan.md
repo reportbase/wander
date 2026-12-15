@@ -108,3 +108,39 @@ where each route pays. The DHV's flattening is not called a flaw: it is what V =
 Nothing large is committed.
 
 ## Runs
+
+### Run 1 (15 December 2026; Tom: "run vcy"; `python3 runs/vcy/vcy.py`, output `runs/vcy/run1.txt`, the first output `runs/vcy/run1_first.txt`)
+
+**KVA and KVC not killed: V1 to V5 hold**, V5 after a fault in its check was fixed (below), V4 on fewer orbits and
+passes than planned. 6,433,933 slopes in 11 arms (LIGO 1245000000 at d = 0 to 4, GBM and BATSE A, B, C), about 15 min.
+
+- **V1, one answer on the bits, held.** 4 readings of 6,433,933 have a digit to depth 12 that differs between the
+  routes; every LIGO arm is identical to the last digit.
+  - GBM C, 2 readings, at digit 1: s = 0.9999999999999999, float64's tan(45°), one ulp below 1. The slopes read it
+    as below the corner, bit 0; the angle route's arctangent rounds it to u = 0.5 exactly and reads bit 1. The tie
+    GRC named, met from the other side.
+  - BATSE A, 1 at digit 3 (s = 5.027339492125847); BATSE C, 1 at digit 2 (s = 2.4142135623730945, one ulp off
+    1 + √2 = tan(3π/8), an edge). Both lie within an ulp of a slot edge, where the angle route's arctangent and π/2
+    round differently from the slopes' rational steps.
+- **V2, one answer on the bookkeeping, held.** Identical counts, so identical D̂_m, D̂_6(n) and Ĥ_1, in 8 arms; in
+  the 3 with a differing reading the largest gap 3.3·10⁻⁴, 3.9·10⁻⁴ and 1.0·10⁻³, inside bounds of 1.1 to 1.3·10⁻².
+- **V3, the cost, held.** The slopes' route made no numpy call; the angle route one arctangent a reading (1.0) and π
+  once.
+- **V4, the stretch, held where computed; the plan's size not reached.** T′(s) = 2(1 + T²)/(1 + s²) on every pass,
+  and the product of the stretches 2ⁿ(1 + s_n²)/(1 + s₀²) exactly, on 837 orbits to 12 passes, against the planned
+  10⁴ orbits and 30 passes: exact rationals about double their numerators each pass, so the script stopped a pass
+  past 200,000 bits and an orbit past 900 s. A fault in the plan's check design (its size was not costed), not in the
+  claim; the identity is algebraic and held on every pass computed.
+- **V5, the edges, held after a fault in the check was fixed.** The 255 edges to depth 8 by the undo recursion, no π,
+  within 9.11·10⁻³⁸ of tan(jπ/2⁹), with 254 square roots, one a new edge. The first output counted 494 and read
+  KVC killed: its script rebuilt every old edge again at each level (lo + [1] + hi over the whole list), not the
+  level-by-level build the plan named, so its count was of another build. Fixed in the script (each level's new
+  edges from the last level's new edges, a root counted once per new edge made) and run again with the prediction
+  unchanged; the first output is kept as `run1_first.txt`. Reported: two new edges share their parent's √(1 + x²),
+  so 127 distinct roots would do.
+- **What it says.** On the read–write cycle the two vantages give one answer: the same bits on 6.4 million measured
+  slopes but for 4 readings within an ulp of an edge, the same lean, spending and forgetting. They part in what they
+  pay: the slopes' route closes each step rationally, with no call and no π, and holds one bit a pass and ln 2 a
+  pass as identities under the heat; the angle doubling gets both pointwise by paying an arctangent a reading and π,
+  the chart's flattening. A seam of kind N in the physics paper's §13. Nothing new: the conjugacy and the doubling
+  are classical; the table is a reading of where each route pays.

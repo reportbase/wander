@@ -1320,3 +1320,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   on the read–write cycle: the five quantities (bits, stretch, lean from data, lean from a law, forgetting) by the
   slopes' route and the angle doubling's, with the same numbers predicted on LIGO 1245000000 and GRC's bursts and the
   costs counted. SPN "The VCY plan".
+
+  15 Dec 2026 (Tom: "run vcy"): VCY run 1, `runs/vcy/vcy.py` (needs `/tmp/bit-cache` for LIGO and HEASARC for the
+  bursts; about 15 min, most of it V4's exact fractions, capped at 900 s) and `runs/vcy/run1.txt`; `run1_first.txt` is
+  the first output, whose V5 root count was of the wrong build (fixed in the script). KVA and KVC not killed. Recorded
+  in the plan's Runs, runs §35, the physics paper's §13.2 (a row) and SPN "VCY run 1".
