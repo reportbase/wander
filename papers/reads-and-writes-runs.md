@@ -1101,3 +1101,17 @@ Predictions first.
   - A reproduction of the laws' numbers, at a coarse resolution (±10 to 15%); not raced against stored-sample
     estimators. The rule is classical; the reading is ours: the band's width as the dial from the centre to the tail.
 
+## 40. The beam's tail meter raced against Hill's (HLR run 1)
+
+`plans/hlr-plan.md`, `runs/hlr/model.py`, `runs/hlr/hlr.py`, `runs/hlr/run1.txt`; SPN "HLR run 1". Predictions first.
+
+- Run 1 (15 Dec 2026, Tom: "run hlr"): **KHA killed** by one number, Hill at k = 4096 (RMS 0.0341 against a band to
+  0.0308); KHB, KHC, KHD not killed. TIX's ten LIGO arm-streams.
+  - RMS relative error in α over the ten: the beam 0.059 (six numbers, no call); Hill at 64, 256, 1024, 4096: 0.165,
+    0.065, 0.035, 0.034. The beam matched Hill with about 256 stored values and 257 logarithms and lost to Hill with
+    1,024 by 1.7; past that Hill gained nothing on the real laws (the model said 0.022), reading 2 to 7% low.
+  - Every beam reading and every Hill reading at 64, 256 and 1024 in band; the tail index d/2 holds at ±8% on both
+    segments.
+  - The SHV's route for memory and calls, the DHV's (the record kept and sorted) for resolution, by under two on these
+    streams.
+

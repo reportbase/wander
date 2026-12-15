@@ -1,0 +1,38 @@
+HLR run 1: the beam's tail meter raced against Hill's estimator (plans/hlr-plan.md)
+
+=== LIGO 1245000000: sha256 as FDD run 1
+   T   alpha 1.0: beam 1.007 (1.007), Hill 4 1.479 (1.479), Hill 16 1.010 (1.010), Hill 64 0.809 (0.809), Hill 256 0.957 (0.957), Hill 1024 0.981 (0.981), Hill 4096 0.975 (0.975)
+   d1  alpha 0.5: beam 0.491 (0.981), Hill 4 0.739 (1.479), Hill 16 0.505 (1.010), Hill 64 0.404 (0.809), Hill 256 0.478 (0.957), Hill 1024 0.490 (0.981), Hill 4096 0.488 (0.975)
+   d2  alpha 1.0: beam 0.912 (0.912), Hill 4 0.788 (0.788), Hill 16 0.727 (0.727), Hill 64 0.899 (0.899), Hill 256 0.971 (0.971), Hill 1024 0.998 (0.998), Hill 4096 0.994 (0.994)
+   d3  alpha 1.5: beam 1.418 (0.946), Hill 4 2.325 (1.550), Hill 16 2.052 (1.368), Hill 64 1.643 (1.096), Hill 256 1.555 (1.037), Hill 1024 1.498 (0.999), Hill 4096 1.469 (0.980)
+   d4  alpha 2.0: beam 1.893 (0.947), Hill 4 15.957 (7.979 (out)), Hill 16 2.010 (1.005), Hill 64 2.053 (1.026), Hill 256 1.823 (0.912), Hill 1024 1.839 (0.920), Hill 4096 1.854 (0.927 OUT)
+
+=== LIGO 1258000000: sha256 as FDD run 1
+   T   alpha 1.0: beam 0.980 (0.980), Hill 4 1.137 (1.137), Hill 16 0.641 (0.641), Hill 64 0.845 (0.845), Hill 256 0.977 (0.977), Hill 1024 0.969 (0.969), Hill 4096 0.978 (0.978)
+   d1  alpha 0.5: beam 0.471 (0.941), Hill 4 0.568 (1.137), Hill 16 0.321 (0.641), Hill 64 0.422 (0.845), Hill 256 0.489 (0.977), Hill 1024 0.484 (0.969), Hill 4096 0.489 (0.978)
+   d2  alpha 1.0: beam 0.944 (0.944), Hill 4 0.611 (0.611), Hill 16 0.945 (0.945), Hill 64 1.008 (1.008), Hill 256 1.102 (1.102), Hill 1024 1.026 (1.026), Hill 4096 0.988 (0.988)
+   d3  alpha 1.5: beam 1.370 (0.913), Hill 4 2.458 (1.638), Hill 16 1.631 (1.087), Hill 64 1.907 (1.271), Hill 256 1.686 (1.124), Hill 1024 1.552 (1.035), Hill 4096 1.492 (0.994)
+   d4  alpha 2.0: beam 1.843 (0.921), Hill 4 1.367 (0.683), Hill 16 1.387 (0.694), Hill 64 1.520 (0.760), Hill 256 1.918 (0.959), Hill 1024 1.938 (0.969), Hill 4096 1.882 (0.941)
+
+The race: RMS over the ten arm-streams of alpha_hat/alpha - 1
+   beam      0.0588, band (0.0351, 0.0947): in
+   Hill 4    2.2406, band (0.2425, 3.1306): in; over the beam 38.090
+   Hill 16   0.2392, band (0.1186, 0.6076): in; over the beam 4.066
+   Hill 64   0.1651, band (0.0627, 0.2222): in; over the beam 2.807
+   Hill 256  0.0649, band (0.0291, 0.1024): in; over the beam 1.103
+   Hill 1024 0.0346, band (0.0145, 0.0486): in; over the beam 0.589
+   Hill 4096 0.0341, band (0.0127, 0.0308): OUT; over the beam 0.580
+   order Hill 64 > beam > Hill 1024 > Hill 4096: True; beam against Hill 256 (reported): Hill 256 above the beam
+
+H4 the cost: the beam's loop calls none, pivots within 3.55e-13 of their counts, six numbers stored; Hill while the stream passed calls none, 4097 values stored, 40970 logarithms at the end over ten streams (4097 each)
+
+H1: FAILED
+H2: 0 of 30 out
+H3: 1 of 20 out: 1245000000 d4 Hill 4096 0.927 not in (0.928, 1.004)
+Reported, Hill 4 and 16 out of band: 1 of 20: 1245000000 d4 Hill 4 7.979
+H4: held
+KHA: KILLED
+KHB: not killed
+KHC: not killed
+KHD: not killed
+[4 s]

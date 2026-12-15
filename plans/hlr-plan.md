@@ -138,3 +138,33 @@ As TIX: LIGO H1 and L1, 1245000000 and 1258000000, 512 s (GWOSC, CC BY 4.0; sha2
 `/tmp/bit-cache`. Nothing large is committed.
 
 ## Runs
+
+### Run 1 (15 December 2026; Tom: "run hlr"; `runs/hlr/hlr.py`, `runs/hlr/run1.txt`)
+
+**KHA killed**, by one number: Hill at k = 4096's RMS over the ten arm-streams, 0.0341, above its band (0.0127–0.0308).
+KHB, KHC and KHD not killed. The order H1 asked for held.
+
+- **The race (H1).** RMS of α̂/α − 1 over the ten arm-streams: beam 0.0588; Hill at 4, 16, 64, 256, 1024, 4096:
+  2.24, 0.239, 0.165, 0.0649, 0.0346, 0.0341. All in band but Hill 4096. Order Hill 64 > beam > Hill 1024 > Hill 4096
+  held. Hill at 256 came out just above the beam (1.10 of it; the model's coin flip). Over the beam: Hill 64 2.8, Hill
+  1024 0.59, Hill 4096 0.58.
+- **What killed it.** Hill at 4096 gained almost nothing over 1024 on the data (0.0341 against 0.0346), where the model
+  said 0.022 against 0.031. It read low on most arms (T 0.975 and 0.978 of α, d1 0.975 and 0.978, d4 0.927 and 0.941):
+  at the top 0.85% of the stream the real laws' near tail bends Hill down more than the exact F(d, d) does. That is the
+  named risk "Hill's bias on the real law", at a size the model did not give it.
+- **H2 held: 0 of 30 out.** The beam read 1.007, 0.981, 0.912, 0.946, 0.947 of α on 1245000000 and 0.980, 0.941, 0.944,
+  0.913, 0.921 on 1258000000, every one in band; Hill at 64 and 256 all in band.
+- **H3 held: 1 of 20 out.** Hill at 4096 for d4 on 1245000000, 0.927 against 0.928–1.004. Hill at 1024 all in band: the
+  tail index d/2 holds on both segments at ±8%, finer than TIX's beam could resolve.
+- **H4 held.** The beam's loop: no call, pivots within 3.6·10⁻¹³ of their counts, six numbers stored. Hill: no call while
+  the stream passed, 4,097 values stored, 4,097 logarithms at the end of each stream.
+- **Reported.** Hill at 4 and 16: 1 of 20 out of its (wide) band (d4 at k = 4 read 8.0 of α).
+
+What it shows, at the size measured: the model priced the race well up to k = 1024. On ten measured streams the beam,
+keeping six numbers and calling nothing, matched Hill keeping about 256 values and taking 257 logarithms (Hill 256 at
+1.10 of the beam's error), and lost to Hill keeping 1,024 by a factor of 1.7. Past 1,024 Hill gained nothing on these
+streams, so the beam's deficit on measured data is about 1.7, not the model's 2 to 3: the stored read's extra
+resolution runs into the real law's shape before its variance runs out. Where each route is preferred: the beam for
+memory (forty times less at equal error) and calls (none against 257); Hill, given the record, for resolution, by a
+factor under two. The kill stands; a run that prices Hill's bias on the real law first would be a new run with its own
+prediction.
