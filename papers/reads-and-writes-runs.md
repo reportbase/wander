@@ -1131,3 +1131,35 @@ Predictions first.
     0.28 bits more. How measured faces aggregate is the play's (the write's side, physics). The n = 1 band was written
     too narrow by rounding; its four misses are counted.
 
+
+## 42. Where a word's bits go, digit by digit (DGT run 1)
+
+`plans/dgt-plan.md`, `runs/dgt/model.py`, `runs/dgt/dgt.py`, `runs/dgt/run1.txt`; SPN "DGT run 1". Predictions first.
+
+- Run 1 (15 Dec 2026, Tom: "proceed"): **KGA, KGB, KGC not killed**. LIGO 1245000000 (1258000000 reported) and KiDS G9.
+  - A word of K = 2^m slots is m digits, each splitting its parent slot into equal-heat halves; what digit j misses is a
+    sum over the parents. On measured paint 90 to 99.96% of each claimed digit's loss lies in the two end slots, home
+    and the horizon (Ê ≥ 0.898 at all 19 cells), for Jeffreys's paint hot at the ends and d3, d4 cold there alike;
+    Jeffreys's shares within 0.01 of the law at every digit.
+  - The corner slots carry their full bits: under 10⁻³ bits lost there over digits 3 to 8 for every law (d1 8.4·10⁻⁴, d4
+    10⁻⁵).
+  - Mirrored: the home end loses as the horizon end does, R̂ 0.935 to 1.101 on LIGO, 0.947 to 0.994 on KiDS.
+  - A reproduction of what the laws give; the reading, a word's loss located by the stage's own slots at its ends, is
+    ours.
+
+## 43. K from a thing's own parts (KMS run 1)
+
+`plans/kms-plan.md`, `runs/kms/model.py`, `runs/kms/kms.py`, `runs/kms/run1.txt`; SPN "KMS run 1". Predictions first.
+
+- Run 1 (15 Dec 2026, Tom: "proceed"): **KMA killed**; KMB, KMC not killed. Fermi GBM n0, two hourly TTE files of 14 Aug
+  2019 (they share 26 s).
+  - Each photon's face is the half of its bin it arrived in; a bin of n photons is a thing of n one-bit parts. Its faces
+    summed keep the binomial's bits: the entropy within 0.014 bits of H(Bin(n, ½)) at all 21 counts held by 10,000 bins
+    (T = 0.01 s, n = 6 to 18); K_eff = √(πen/2) to 0.71% at n = 16 to 18. The counting limit, its step at the corner
+    falling as n^(−½), reproduced on measured parts.
+  - The spread ratio V sits at 1 at 0.01, 0.1 and 1 s on both hours. At 10 s it fails on both (3.97, 2.48): one bin, the
+    same 10 s, at the start of a good-time interval where the rate falls steeply after a gap. Without the bins over 5σ V
+    is 0.95, in band, but the prediction was on all bins: killed.
+  - At 300 s V is 4.7 and 119: parts made to agree by a drifting rate keep more spread than their count gives, as WRI's
+    time order. How fast parts come to agree is the play's (the detector's background). Whether a material thing's K is
+    its mass is not tested.

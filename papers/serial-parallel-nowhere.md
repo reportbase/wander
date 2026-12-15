@@ -8504,6 +8504,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   independent parts. Predictions: M1 V in 1 ± (4√(2/B) + 0.01) at T = 0.01 to 10 s; M2 the entropy of S | n within 0.04
   bits of H(Bin(n, ½)), K_eff within 3% of √(πen/2); M3 V > 2 at T = 300 s (the rate's drift makes the parts agree);
   kills KMA, KMB, KMC. A reproduction of the counting limit; it does not show that a material thing's K is its mass.
+- **DGT run 1** (15 Dec 2026; Tom: "proceed"; `runs/dgt/dgt.py`, `run1.txt`). **KGA, KGB, KGC not killed.** G1 held at
+  all 19 cells: on LIGO 1245000000 and KiDS what each claimed digit of a word misses lies in the two end slots, home and
+  the horizon (Ê 0.898 to 0.9996), Jeffreys's shares within 0.01 of the law at j = 3 to 8 on both. G2 held: the corner
+  slots lose under 10⁻³ bits over digits 3 to 8 for every law (d1 8.4·10⁻⁴ against 7.8·10⁻⁴). G3 held: home and the
+  horizon lose alike (R̂ 0.935 to 1.101, KiDS 0.947 to 0.994). 1258000000, reported, would miss G3 at one cell (d3, j =
+  3, 1.184), and its off centre did not show at the corner. Paint hot at the ends and cold there lose in the same place.
+  A reproduction of the laws' arithmetic; the reading, a word's loss located by the stage's own slots, at the ends and
+  mirrored, is ours. No new rule.
+- **KMS run 1** (15 Dec 2026; Tom: "proceed"; `runs/kms/kms.py`, `run1.txt`). **KMA killed**; KMB, KMC not killed. Fermi
+  GBM n0, two hourly files of 14 Aug 2019 (found to share 26 s). M2 held: a bin of n photons read by its parts' faces
+  summed keeps H(Bin(n, ½)) to 0.014 bits at all 21 counts claimed (n = 6 to 18, T = 0.01 s), K_eff = √(πen/2) to 0.71%
+  at n = 16 to 18: reading (c)'s arithmetic, the counting limit, reproduced on measured parts. M3 held: at 300 s V = 4.7
+  and 119. M1 held at 0.01, 0.1 and 1 s and failed at 10 s on both hours (V 3.97, 2.48), by one bin, the same 10 s,
+  where the rate falls steeply at the start of a good-time interval; with bins over 5σ aside V is 0.95, but the
+  prediction was judged on all bins. The kill stands: parts come to agree through the play's drift sooner than assumed.
+  The K-is-mass hypothesis stays open; KMS does not test it. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

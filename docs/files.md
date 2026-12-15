@@ -1432,3 +1432,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "yes, record the hypothesis and write the plan"): SPN "The K-is-mass hypothesis" (open, three
   readings) and "The KMS plan"; `plans/kms-plan.md`, `runs/kms/model.py` and `model.txt`: reading (c) on Fermi GBM
   photons, predictions M1 to M3, kills KMA to KMC.
+
+  15 Dec 2026 (Tom: "proceed"): DGT run 1 (`runs/dgt/dgt.py`, `run1.txt`; no kill: a word's missed bits lie at the
+  stage's two ends, mirrored, the corner full) and KMS run 1 (`runs/kms/kms.py`, `run1.txt`; KMA killed at T = 10 s by
+  one bin of steeply falling rate, M2 and M3 held: K_eff = √(πen/2) on measured photons); the runs recorded in both
+  plans, the runs file §42 and §43, and SPN "DGT run 1" and "KMS run 1".
