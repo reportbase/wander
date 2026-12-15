@@ -1400,3 +1400,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "yes, write the plan for the write's information"): `plans/wri-plan.md`, the write framed in
   information theory (bits per write as log₂ K less the two heats' contrast; a sum of faces keeping the binomial's
   bits); `runs/wri/model.py` (seed 20261225, about 3 minutes) writes `runs/wri/model.txt`. SPN "The WRI plan".
+
+  15 Dec 2026 (Tom: "run wri"): `runs/wri/wri.py` (seconds with the data cached) writes `runs/wri/run1.txt`; plan
+  Runs, runs §41, SPN "WRI run 1". KWC killed (faces summed in time order); the write's bits held at every K.

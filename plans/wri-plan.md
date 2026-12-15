@@ -125,3 +125,37 @@ LIGO H1 and L1, 1245000000 and 1258000000 (GWOSC, CC BY 4.0; sha256 as FDD run 1
 `91d89ea8…`). Cached at `/tmp/bit-cache`. Nothing large is committed.
 
 ## Runs
+
+### Run 1 (15 December 2026; Tom: "run wri"; `runs/wri/wri.py`, `runs/wri/run1.txt`)
+
+**KWC killed**: 15 of W3's 28 numbers out, 13 of them the faces summed in time order. KWA and KWB not killed: W1 held at
+all 47 claimed numbers, W2 held.
+
+- **W1 held: 0 of 47 missed.** On 1245000000 every arm's D̂_K at K = 3 to 256 matched the law's: d1 0.09382, 0.15533,
+  0.19887 at K = 3, 4, 5 (law 0.09383, 0.1558, 0.1991), 0.49918 at 256 (0.4984); d2 0.01434 at K = 3 (0.01441); d4
+  0.01029 at K = 3 (0.0110, within 7%); the turn under 10⁻⁵ at every K. KiDS: the turn under 2·10⁻⁴, d1 0.09268 at K = 3
+  and 0.49991 at 256. The odd K, 3 and 5, behaved as the powers of two had in FDD. The write's bits on measured paint are
+  log₂ K less the two heats' contrast, at odd K too.
+- **W2 held on 1245000000.** D̂₂₅₆/D_∞: d1 0.919 (law 0.918), d2 1.008, d3 0.966, d4 0.965: the contrast still missing at
+  K = 256 is d1's, the paint hot at the stage's horizon. On 1258000000 (reported) d3 and d4 also read under 0.95 (0.905,
+  0.923): FDD's off centre there, not the horizon.
+- **W3: killed in time order.** Shuffled, every n from 2 to 1024 was in band on both segments (variance against the
+  binomial's 1.000 to 1.024). In time order the faces of neighbouring samples agree: the block sums' variance against
+  the binomial's grew with n, 1.006, 1.033, 1.120, 1.329, 1.855 at n = 4 to 1024 on 1245000000 (1.008 to 1.425 on
+  1258000000), and the sums' entropy rose above the binomial's by up to 0.28 bits (6.330 against 6.047 at n = 1024).
+  Which detector is louder, after whitening and the IQR scaling, drifts over tens to thousands of samples: an amplitude
+  modulation the whitening's flat spectrum does not remove, the named risk. The kill stands.
+- **The band at n = 1 was written wrong.** The plan printed it as 1.0000–1.0000 (four decimals); the Miller–Madow term
+  alone puts an estimate a few 10⁻⁷ above 1, so all four n = 1 numbers (time order and shuffled, both segments) fall
+  out by the band's rounding, not by the data (each 1.0000 to four decimals; faces up 0.500017 and 0.499449). They are
+  counted, as the plan's letter says; without them time order still misses 11 of 12.
+- **Reported.** 1258000000's part 1: d2 9% over the law at every K, d3 and d4 under by 8 to 20% at small K (FDD's
+  finding). KiDS d2 25% over Bayes–Laplace (FDD: isotropy fixes only d = 0 and 1).
+
+What it shows, at the size measured: on measured paint a write's bits are log₂ K less the contrast between the paint's
+heat and the stage's, at K = 3 to 256, odd K included, to within the 15% FDD set and mostly within 1%; and the contrast a
+write of K slots still misses is where the paint is hot at the stage's horizon (d1). What it does not show is the sum:
+the faces of measured strain are not independent in time, so a sum over consecutive samples keeps more spread, and up
+to 0.28 more bits, than the count of parts says. How measured faces aggregate depends on how the play correlates them:
+the write's side, physics, as Tom said. A fix is a new run with its own prediction (the sums against the faces' measured
+correlation, or blocks spaced apart).
