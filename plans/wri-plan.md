@@ -2,7 +2,7 @@
 
 *Plan, predictions and kills written 15 December 2026, before any script of the run and before the data were read for
 it (Claude; Tom: "yes, write the plan for the write's information", after "but we can frame the write in terms of
-information theory"). The predictions come from `runs/wri/model.py` (output `runs/wri/model.txt`, seed 20261225): exact
+information theory."). The predictions come from `runs/wri/model.py` (output `runs/wri/model.txt`, seed 20261225): exact
 arithmetic on the laws, no data. The code was checked free first (no `plans/wri-plan.md`, no `runs/wri/`, no WRI in
 SPN). Nothing above the "Runs" line is edited after a run.*
 
