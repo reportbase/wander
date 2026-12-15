@@ -1392,3 +1392,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "yes, write the plan for the Hill race"): `plans/hlr-plan.md`, the beam's tail meter against
   Hill's estimator on TIX's streams; `runs/hlr/model.py` (seed 20261224, about 4 minutes) writes `runs/hlr/model.txt`.
   SPN "The HLR plan".
+
+  15 Dec 2026 (Tom: "run hlr"): `runs/hlr/hlr.py` (seconds with the strain cached) writes `runs/hlr/run1.txt`; plan
+  Runs, runs §40, SPN "HLR run 1". KHA killed by Hill at k = 4096 alone; the beam matched Hill with about 256 stored
+  values and lost to 1,024 by 1.7.

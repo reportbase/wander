@@ -8387,6 +8387,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   1024, 0.022 at 4096); at equal memory the beam is better tenfold. Predictions H1 (the race's RMS in band and the order
   Hill 64 > beam > Hill 1024 > Hill 4096), H2 (30 readings in band), H3 (Hill at 1024 and 4096 in band: the tail index
   d/2 at ±4 to 8%), H4 (the cost). Kills KHA to KHD.
+- **HLR run 1** (15 Dec 2026; Tom: "run hlr"; `runs/hlr/hlr.py`, `run1.txt`). **KHA killed** by one number: Hill at k =
+  4096's RMS relative error over the ten arm-streams 0.0341, above its band (to 0.0308); it gained nothing over k = 1024
+  (0.0346) on the real laws, reading 2 to 7% low (the named risk, Hill's bias on the real law, larger than the model
+  gave). KHB, KHC, KHD not killed: the order Hill 64 > beam > Hill 1024 > Hill 4096 held; the beam 0.0588 (six numbers,
+  no call) against Hill 256 0.0649 (257 values and logarithms) and Hill 1024 0.0346; every beam reading and Hill at 64,
+  256, 1024 in band (1 of 20 out at 1024 and 4096, d4 at 4096). The beam matches a stored read of about 256 values and
+  loses to a larger one by 1.7 on measured streams, not the model's 2 to 3. The kill stands.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
