@@ -8332,6 +8332,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   changed nothing (F0/2 over F0 1.062, 1.051, 0.992). Hold shares as the law (W2 0.681 to 0.687). No call a cycle; the
   bill 1.2 to 1.5 bits against 1. The named risks did not bite. A reproduction of the law's prediction; the rule
   classical, the reading (*The Unit Rule*'s odd slot, its limit the tail index, its trade against levels) ours.
+- **The BGR plan** (15 Dec 2026; Tom: "Band with gear plans"; no new rule): `plans/bgr-plan.md`, `runs/bgr/model.py`,
+  `model.txt`. TOB's hold band settles closer, RTD's gear follows faster; BGR puts them together (three outcomes, the
+  gear on the step) with one new choice, what a hold does to the gear (neutral, or resetting the run). On the exact law:
+  the combination with neutral holds and a band of 2 ln 2 settles at 0.101 against the gear's 0.127 and the band's
+  0.150, and recovers from 5 and 10 decades in 42 and 56 cycles as the gear (38, 54), from 1 decade faster than either
+  parent (58); holds that reset the run settle at 0.080 and recover from 1 decade slowly (288). Predictions G1 (below
+  both parents, each stream), G2 (5- and 10-decade recovery under 120), G3 (84 banded numbers), G4 (no call); kills KGA,
+  KGB, KGC. The trade's ratio to the gear's crosses 1 stream by stream and is reported only.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

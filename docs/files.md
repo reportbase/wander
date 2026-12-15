@@ -1363,3 +1363,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   KTA, KTB, KTC not killed, 0 of 69 banded numbers out. The hold band lowers the steady error toward √(δ/2) and beats
   a finer step at the settle-follow trade (0.69 to 0.77); the finer step changes nothing. Plan Runs, runs §37, SPN
   "TOB run 1".
+
+  15 Dec 2026 (Tom: "Band with gear plans"): `plans/bgr-plan.md`, BGR, TOB's hold band with RTD's gear on LIGO
+  1258000000, 1245000000 and KiDS. `runs/bgr/model.py` (about 30 s, no data) wrote the bands in `model.txt`. Not yet
+  run. SPN "The BGR plan".
