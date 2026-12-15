@@ -1415,3 +1415,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "yes.   it fits and is clean."): R1658, the SHV is K geometry and the DHV N geometry; in SPN after
   R1657, in `papers/readers-and-writers.md` ("K geometry and N geometry", after "K is the reader's own") and as a
   standing rule in CLAUDE.md under the two vantages.
+
+  15 Dec 2026 (Tom: "update the papers and essays"): R1656–R1658 and HLR carried into part 1 (thesis paragraph, three
+  key rows), the physics paper §13.1 (K against N) and §13.2 (HLR in the tail-index row; a WRI row), the unit-rule
+  paper (HLR), essay 42 §7 and essay 37 §6, the essays' README and `essays.html`; SPN "R1656–R1658 and HLR in the
+  papers and essays".
