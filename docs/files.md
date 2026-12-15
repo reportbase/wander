@@ -1424,3 +1424,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "yes, do the wording fixes then write the digit plan"): the TIX and HLR tail reading reworded as a
   writer's carried moment (the pivots' variance in six running sums) in the runs file, the unit-rule paper, the
   physics paper §13.2, part 1 and essay 42; KAL's instrument "keeps", not "learns"; SPN "The meters reworded".
+
+  15 Dec 2026 (Tom: "yes, do the wording fixes then write the digit plan"): `plans/dgt-plan.md`, `runs/dgt/model.py`
+  and `model.txt`: DGT, where a word's bits go, digit by digit and slot by slot; predictions G1 to G3, kills KGA to
+  KGC; SPN "The DGT plan".
