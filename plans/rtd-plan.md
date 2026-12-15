@@ -1,0 +1,167 @@
+# RTD: a real-time decision, the beam levelled
+
+*Plan, predictions and kills written 15 December 2026, before any script touches data (Claude; Tom: "Write the real
+time decision plan.", after R1654, "The balance beam metaphore is good candidate for the mechanism of how the next act of
+the play is determined", and R1655). The predictions come from the closed forms below and from `runs/rtd/model.py`
+(output `runs/rtd/model.txt`): the turn's weight alone, half-Cauchy slopes drawn, no data. Nothing above the "Runs" line
+is edited after a run.*
+
+## The question
+
+R1654 names the balance beam as a candidate mechanism for how the next act is set:
+- the read is the tilt, the bit of a K = 2 read, which side of level the paint fell;
+- the write moves the pivot toward level, steered by that bit, as a steelyard is levelled, with no quotient formed;
+- how far the pivot moves is the mechanism's one choice: halve to lock, a fixed move to follow, a gear for both.
+
+This run puts the three choices side by side as decisions made in real time, on measured streams, against the
+record-keeping route (the full-memory median and the carried log mean), and asks three things:
+1. **Does one register lock as well as full memory?** The beam keeps a pivot and a step and nothing else. The
+   full-memory median keeps every reading so far. *The Balance* §37.2 found them indistinguishable on a simulated Cauchy
+   stream; it is a retired bench (R1654), so this is that claim's first run on measured data.
+2. **How soon does it decide?** From a cold start five decades off, how many cycles until the pivot is within 0.2 of
+   level in ln (about 20% in the scale)?
+3. **What does each choice cost when the level moves?** After jumps of one, five and ten decades: the lock cannot
+   follow, the fixed move follows slowly, the gear follows fast and pays in steady error.
+
+A reproduction under R1598. The pieces are classical:
+- the sign rule settling on the median (Robbins and Monro 1951; the up-and-down method, Dixon and Mood 1948);
+- a step shrunk as the sign changes (Kesten 1958). LOCK is its dyadic form;
+- a step halved at a reversal and doubled after repeats (PEST, Taylor and Creelman 1967; adaptive delta modulation),
+  which is BTL run 3's gear (`plans/btl3-plan.md`). GEAR here is that rule with P = 2, m = 3 and a floor;
+- the median's efficiency on the hyperbolic secant law, 8/π² of the Cramér–Rao bound.
+
+What is the series' own is the reading: the three rules are the beam's one choice, the tilt is the cycle's bit, and the
+decision is the write.
+
+**The bridge.** As in BTL: the slopes are measured, and the scale is injected. Each cycle's arriving amount is
+x_n = V\*_n · s_n, with s_n a measured slope and V\*_n a known schedule. The run holds V\* (R1613), so each rule's error
+e_n = ln H_n − ln(V\*_n · m) can be scored, m being the stream's own median slope.
+
+**Bits and calls.** Steps are ln 2 / 2^j, so each move multiplies the pivot by 2^(±2^−j). The multipliers come from a
+table built once by repeated square roots (√2, ⁴√2, …; j up to 40, so 40 roots in all). A cycle is then one comparison
+(is x above H?) and one multiplication, with no transcendental call and no root. The pivot's exponent is kept exactly as
+an integer count of 2^−40 doublings, and the float pivot is checked against it at the end.
+
+## Known beforehand
+
+For half-Cauchy slopes, Y = ln s has the hyperbolic secant law, density 1/(π cosh y), with f(0) = 1/π and Var Y = π²/4
+(R1643).
+- **The full-memory median** of n readings: variance π²/(4n) in ln, RMS (π/2)/√n (0.157, 0.0497 and 0.0157 at n = 100,
+  1000 and 10,000).
+- **The log mean**: the same variance, (π²/4)/n. Both sit at 8/π² of the Cramér–Rao bound (BTL plan).
+- **A fixed step δ**: steady RMS √(πδ/4), 0.1845 at δ = ln 2/16 (BTL run 1 L5, held within 2%).
+- **The model** (`runs/rtd/model.txt`; 2,000 blocks of 10,000; 40 streams of 111,000; seed 20261215):
+
+| rule | RMS at n = 1000 | RMS at 10,000 | over the median at 10,000 | median decide time | steady RMS after jumps | recovery at 1, 5, 10 decades |
+| --- | --- | --- | --- | --- | --- | --- |
+| MEDIAN (full memory) | 0.0492 | 0.0162 | 1 | 6 | — | — |
+| LOGMEAN (carried) | 0.0493 | 0.0163 | 1.006 | — | — | — |
+| LOCK | 0.0521 | 0.0170 | 1.049 | 21 | none recovers | none within 3,000 cycles |
+| GEAR | 0.1268 | 0.1241 | 7.66 | 30 | 0.1275 | 96, 37, 53 (single jumps 5–95%: 19–234, 29–176, 46–220) |
+| FIX (δ = ln 2/16) | 0.1853 | 0.1850 | 11.4 | 310 | 0.1860 | 93, 310, 574 |
+
+**Why LOCK nearly matches full memory.** Its step halves each time the count of flips doubles. Near level a flip comes
+about every other cycle, so the step goes as about 2 ln 2/n. That is near the optimal sign-rule gain π/(2n) (BTL plan),
+which reaches the median's own variance. Once locked, the step is too small to follow a move: after 3,000 cycles it is
+near ln 2/2048, and ten decades would take about 50,000 cycles.
+
+**Why the gear's one-decade recovery is slower than its ten-decade one.** At rest its step sits near the floor
+(ln 2/64). A small jump grows the step more slowly, because the run of same-side bits that doubles it starts from
+closer to level.
+
+## The rules
+
+| rule | step | memory kept in the write |
+| --- | --- | --- |
+| FIX | ln 2/16, always | none |
+| LOCK | ln 2 / 2^⌊log₂(1 + flips)⌋, from ln 2 | the flip count |
+| GEAR | from ln 2/16: halved on a flip (floor ln 2/64), doubled after 3 repeats in a row (cap ln 2) | the step and a repeat count |
+| MEDIAN | none: the median of every x so far | every reading |
+| LOGMEAN | none: the mean of ln x so far | a sum and a count; one ln a cycle |
+
+A flip is a bit different from the last one. A tie (x = H exactly) reads as above, as the cycle's tie goes up (VCY).
+
+## The data
+
+**BIT run 1's slopes**, loaded by BIT's own loaders, taken by name from `runs/bit/bit.py` as BTL did:
+- **LIGO** 1258000000: s = |L1/H1|, sample by sample on whitened strain, 2,080,768 slopes. One detector against the other.
+- **KiDS-450 G9**: s = |e₂/e₁|, 597,661 slopes. A galaxy's two ellipticity components.
+
+These are two tippings that are not weights (R1655). Both streams are shuffled with a fixed seed. In time order the run
+is reported, not predicted.
+
+**P1, the stationary part.**
+- Blocks of 10,000: 208 for LIGO, 59 for KiDS.
+- Each block has its own scale V\* = 10^u, with u uniform in [−5, 5], to show the run is scale-free. Its start H₀ is
+  V\*·10^(±5), the sign alternating by block.
+
+**P2, the jumps**, as BTL's track 2:
+- one shuffled stream of 111,000 per dataset;
+- after 3,000 cycles to settle, jumps of [+1, −1, +5, −5, +10, −10] decades, six times each, 3,000 cycles apart.
+
+## Predictions
+
+The bands come from the model at the data's own sizes: the 1st to 99th percentile over 40 replicates (`model.txt`,
+"Bands for the data").
+
+- **D1, one register locks as full memory does.** LOCK's RMS over MEDIAN's at n = 10,000 lies within 1.023–1.090 on
+  LIGO and within 0.944–1.112 on KiDS. *The Balance* §37.2's claim, on measured data.
+- **D2, the full-memory median is the referee it should be.** MEDIAN's RMS at n = 10,000, over (π/2)/100, lies within
+  0.867–1.094 (LIGO) and 0.850–1.145 (KiDS). LOGMEAN's is within 5% of MEDIAN's on both.
+- **D3, the decision comes fast with a lock or a gear, slowly with a fixed move.** The median over blocks of the first
+  cycle with |e| < 0.2, from five decades off, lies within:
+
+  | rule | LIGO | KiDS |
+  | --- | --- | --- |
+  | LOCK | 21–25 | 21–26 |
+  | GEAR | 27–31 | 26–34 |
+  | FIX | 307–312 | 304–316 |
+
+  Reported, no prediction: MEDIAN, which reads the amounts and so has no start (model median 6).
+- **D4, locking and following trade.**
+  - LOCK recovers from none of the 36 jumps within 3,000 cycles.
+  - FIX's median recovery over each size's 12 jumps lies within 79–106, 297–332 and 558–593 cycles (1, 5, 10 decades),
+    and its steady RMS within 5% of 0.1845.
+  - GEAR's median recovery lies within 39–181, 32–120 and 48–120, and its steady RMS within 10% of 0.1275.
+  - Reported, no prediction: MEDIAN with all its history, which must outweigh the old level's readings before it
+    recovers.
+- **D5, the cost.**
+  - Per cycle, FIX, LOCK and GEAR make 0 transcendental calls and 0 square roots: one comparison and one multiplication.
+  - The table costs 40 square roots, once.
+  - LOGMEAN makes 1 logarithm a cycle. MEDIAN keeps n readings and inserts each with about log₂ n comparisons.
+  - Each beam's float pivot agrees with its exact exponent count to 10⁻⁹ in ln H at the end.
+
+**Kills.**
+- **KRA:** D1 or D2 fails. One register does not lock as full memory does on measured streams, or the referee is not
+  what the law says.
+- **KRB:** D3 or D4 fails. The beam's choices do not trade as the law predicts.
+- **KRC:** D5 fails. The costs are not as stated.
+
+A known risk, named and not widened for: KiDS's 553 exact ties at s = 1 put mass at the median, which a sign rule reads
+and a mean does not (BTL run 1, L3, KiDS 0.898). It could move LOCK on KiDS low in D1.
+
+## What it would and would not show
+
+**It would show**, at the size measured, that the beam's one choice decides how a next act is set in real time:
+- **a lock** matches the full record's estimate with one register and decides in about twenty cycles, but cannot follow
+  a move;
+- **a fixed move** follows a move, slowly;
+- **a gear** decides and follows fast and pays a steadier error;
+- **all three** make no transcendental call and keep no record, on two measured tippings that are not weights.
+
+Where it holds, the next act is set by one bit and a small state, not by a total. That is R1654's candidate mechanism,
+measured as a decision.
+
+**It would not show** that the next act *is* so set: R1654 stays a candidate and a picture. Nor would it show anything
+new about the rules, which are classical (Robbins–Monro, Kesten, PEST). The gear's recoveries overlap BTL run 3's, which
+had its own predictions; this run sets the gear beside the lock and the full record as one choice, it does not replace
+BTL.
+
+## Data
+
+- **LIGO** H1 and L1 1258000000 (GWOSC, CC BY 4.0; sha256 as BIT run 1, H1 `1de4aa92…`, L1 `80c78cc6…`).
+- **KiDS-450 G9** rows 0–599,999 (sha256 `91d89ea8…`).
+
+Both are cached at `/tmp/bit-cache`. Nothing large is committed.
+
+## Runs

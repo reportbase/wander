@@ -1338,3 +1338,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "The cool thing is that it does not need to be gravity that does the tipping, it is abstracted."):
   R1655, a closing passage of *Reads and Writes*' "The balance beam: a candidate mechanism for the next act", the
   CLAUDE.md line widened, SPN R1655.
+
+  15 Dec 2026 (Tom: "Write the real time decision plan."): `plans/rtd-plan.md`, RTD, the beam levelled (R1654) as
+  real-time decisions: LOCK, FIX and GEAR against the full-memory median and the log mean on BIT run 1's LIGO and KiDS
+  slopes, from a cold start and through jumps. `runs/rtd/model.py` (about 40 s, no data) wrote the bands in
+  `model.txt` before any data were read. SPN "The RTD plan".
