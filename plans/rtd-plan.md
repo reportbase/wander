@@ -196,3 +196,27 @@ no call) matched the full record within 3 to 6% and decided in about 22 cycles b
 followed at a pace set by the jump's size; a gear followed in tens to hundreds of cycles and paid a steady error seven
 to eight times the lock's. The kills are bands drawn too narrow, not a different behaviour; a re-run with wider bands
 would be a new run with its own prediction.
+
+### Run 2: the prediction (15 December 2026; Tom: "Rtd 2"; written before run 2's data were read)
+
+Run 1's kills stand. Run 2 asks whether they were bands drawn too narrow or a real departure from the law, with new
+bands set by one stated rule and on slopes run 1 did not see. Its script is `runs/rtd/rtd2.py`, run 1's with these
+changes only; its bands are `runs/rtd/model2.py` and `model2.txt`.
+
+- **The rule for every band:** the 0.5th to 99.5th percentile over 1,000 replicates of the exact law at the data's own
+  sizes (run 1 used the 1st to 99th over 40, nearly the extremes, and a round 5% for the log mean). With about thirty
+  banded numbers, one falling out by sampling alone has a chance of about a quarter even if the law were exact; a single
+  narrow miss is read with that said.
+- **The data:** LIGO segment 1245000000 (FDD's hashes, H1 `9cd4d190…`, L1 `9bf16e37…`), loaded by BIT's loader with only
+  the segment and hashes changed; KiDS G9 as in run 1, reshuffled with seed 20261217 and new scales. LIGO is fresh; KiDS
+  repeats run 1's slopes in a new order, so it tests whether run 1's KiDS misses were the draw.
+- **D1:** LOCK/MEDIAN at n = 10,000 within 0.988–1.111 (LIGO), 0.944–1.190 (KiDS).
+- **D2:** MEDIAN over (π/2)/100 within 0.868–1.122 and 0.764–1.221; LOGMEAN/MEDIAN within 0.893–1.134 and 0.797–1.289.
+- **D3:** median decide times: LOCK 21–24 and 20–26, GEAR 26–31 and 26–39, FIX 306–314 and 302–320 (LIGO, KiDS).
+- **D4:** LOCK recovers from none of the 36 jumps. FIX's median recovery 76–114, 294–331, 558–594 (1, 5, 10 decades),
+  steady RMS 0.1789–0.1940. GEAR's 31–172, 32–131, 48–142, steady RMS 0.1182–0.1376. Both datasets.
+- **D5:** as run 1: no transcendental call or root a cycle, 40 roots once, the float pivot within 10⁻⁹ of its count.
+- **Kills:** KRA, KRB, KRC as run 1. Named before the run: run 1's LIGO FIX 10-decade median (556) lies below the new
+  band's floor too (558; the floor of a ten-decade climb at ln 2/16 a step is 532 cycles with no wrong bit), so if
+  1245000000 does the same, that is a departure from the law in how often the far tail reads the wrong side, not a band
+  drawn too narrow.

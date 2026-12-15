@@ -108,8 +108,12 @@ rms = lambda a: float(np.sqrt(np.mean(np.asarray(a) ** 2)))
 VERD = {}
 def check(k, ok): VERD[k] = VERD.get(k, True) and bool(ok)
 
-BANDS = None  # filled from runs/rtd/model2.txt before any data are read
-P2B = None
+# from runs/rtd/model2.txt (0.5th to 99.5th percentile over 1,000 replicates), written before any data were read
+BANDS = {"LIGO": dict(D1=(0.988, 1.111), D2=(0.868, 1.122), LOGM=(0.893, 1.134), LOCK=(21, 24), GEAR=(26, 31), FIX=(306, 314)),
+         "KiDS": dict(D1=(0.944, 1.190), D2=(0.764, 1.221), LOGM=(0.797, 1.289), LOCK=(20, 26), GEAR=(26, 39), FIX=(302, 320))}
+P2B = {"FIX": {1: (76, 114), 5: (294, 331), 10: (558, 594), "steady": (0.1789, 0.1940)},
+       "GEAR": {1: (31, 172), 5: (32, 131), 10: (48, 142), "steady": (0.1182, 0.1376)},
+       "LOCKNONE": (36, 36)}
 inb = lambda v, b: b[0] <= v <= b[1]
 
 say("RTD run 2: a real-time decision, the beam levelled (plans/rtd-plan.md)")
