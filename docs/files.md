@@ -1325,3 +1325,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   bursts; about 15 min, most of it V4's exact fractions, capped at 900 s) and `runs/vcy/run1.txt`; `run1_first.txt` is
   the first output, whose V5 root count was of the wrong build (fixed in the script). KVA and KVC not killed. Recorded
   in the plan's Runs, runs §35, the physics paper's §13.2 (a row) and SPN "VCY run 1".
+
+  15 Dec 2026 (Tom: "This is the entire thesis."): R1653, the thesis in one sentence (a fixed stage, endless paint K
+  at a time, a bit a cycle), as a paragraph of *Reads and Writes*' Abstract after "The cull: K, not N", a line at the
+  top of CLAUDE.md's "The sweep, the read and Ω", and SPN R1653.
