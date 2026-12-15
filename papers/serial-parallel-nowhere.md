@@ -8355,6 +8355,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   runs to §5's side bit, "reading is seeking", the odd register and "levels instead". The physics paper §13.2 gains a
   row, "Setting the next pivot in real time", kind N. Whether the read is three slots and the write one bit stays open
   for Tom; no K = 3 ruling.
+- **The TIX plan** (15 Dec 2026; Tom: "yes, write the plan for non-Cauchy streams"; `plans/tix-plan.md`,
+  `runs/tix/model.py`, `model.txt`). The beam's hold band as a meter of the law's tail, on FDD's ratios of totals of d
+  squares of LIGO strain (F(d, d), tail index α = d/2) beside the turn |L/H| (α = 1): TOB's closed form δ(1 −
+  F(w))/(2f(w)) reads the centre at w = 0 (δ/(4f(0))) and the tail as w grows (δ/(2α)). Four rules at δ = ln 2/16 (w =
+  0, ln 2/2, 2 ln 2, 4 ln 2); each beam starts at the corner, 500,000 cycles, 20,000 dropped. Predictions: the meter α̂
+  = δ/(2 Var) at w = 4 ln 2 in its band and ordered by d (X1); d = 2 against the turn, same tail and different centre,
+  1.101–1.152 at w = 0 and 0.977–1.093 at the widest (X2); the steady error at the three narrower bands in band on
+  1245000000 (X3); no call (X4). Kills KXA (X1 or X2, either segment), KXB (three or more of X3's 15 out on 1245000000),
+  KXC. On 1258000000, where FDD found the law's centre off, X3 is reported, not killed: the question is whether the tail
+  reads true where the centre does not. Hold shares reported (they re-test FDD's CDFs to 0.1%). Written because the beam
+  tests so far were largely the model checked against itself.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
