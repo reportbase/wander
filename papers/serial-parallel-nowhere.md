@@ -8406,6 +8406,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   W2 (the contrast d1's write misses at K = 256 lies at the horizon: D₂₅₆/D_∞ lowest for d1, 0.917), W3 (the turn's
   faces summed over n = 1 to 1024 consecutive samples keep the binomial's bits, in band, time order and shuffled). Kills
   KWA, KWB, KWC.
+- **WRI run 1** (15 Dec 2026; Tom: "run wri"; `runs/wri/wri.py`, `run1.txt`). **KWC killed**; KWA, KWB not killed. W1
+  held at all 47 claimed numbers: the write's bits are log₂ K less the two heats' contrast at K = 3 to 256 on LIGO
+  1245000000 and KiDS (d1 0.09382 at K = 3 against 0.09383). W2 held: at K = 256 only d1's contrast is still short
+  (0.919 of D_∞), the paint hot at the horizon. W3 killed: the turn's faces summed in time order keep more than the
+  binomial's bits (variance 1.86 times at n = 1024 on 1245000000, 1.43 on 1258000000; entropy up to 0.28 bits over);
+  shuffled they keep exactly the binomial's. Which detector is louder drifts after whitening. The n = 1 band was printed
+  1.0000–1.0000 and its four misses are by rounding, counted as the plan says. How measured faces aggregate is the
+  play's. The kill stands.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

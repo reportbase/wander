@@ -1115,3 +1115,18 @@ Predictions first.
   - The SHV's route for memory and calls, the DHV's (the record kept and sorted) for resolution, by under two on these
     streams.
 
+## 41. The write's information (WRI run 1)
+
+`plans/wri-plan.md`, `runs/wri/model.py`, `runs/wri/wri.py`, `runs/wri/run1.txt`; SPN "WRI run 1". Predictions first.
+
+- Run 1 (15 Dec 2026, Tom: "run wri"): **KWC killed**; KWA, KWB not killed. LIGO 1245000000 and 1258000000, KiDS G9.
+  - The write's bits: log₂ K less the relative entropy of the fills against the stage's even slots (the two heats'
+    contrast) matched the laws at all 47 claimed numbers, K = 3 to 256, odd K included (d1 0.0938 at K = 3 against
+    0.0938; 0.499 at 256 against 0.498).
+  - The contrast a 256-slot write still misses is d1's (0.919 of D_∞; the others 0.97 to 1.01), the paint hot at the
+    stage's horizon.
+  - Killed: the turn's faces summed over consecutive samples do not keep the binomial's bits. Shuffled they do; in time
+    order neighbouring faces agree (the sums' variance 1.86 times the binomial's at n = 1024), and the sums carry up to
+    0.28 bits more. How measured faces aggregate is the play's (the write's side, physics). The n = 1 band was written
+    too narrow by rounding; its four misses are counted.
+
