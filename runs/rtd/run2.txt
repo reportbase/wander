@@ -1,0 +1,79 @@
+RTD run 2: a real-time decision, the beam levelled (plans/rtd-plan.md)
+table: 40 square roots, once; steps ln2/2^j as multipliers 2^(2^-j), j = 0..40
+LIGO 1245000000: H1 sha256 9cd4d190c332edb337b0af605204b63cc12c35ea84a1cbc3926491cfb44e09a4
+LIGO 1245000000: L1 sha256 9bf16e378db8c3b1c9ab4e432885fb1b02cdc13672d28e5e322d323765034dcb
+LIGO: 2080768 slopes |L/H| (whitened as FWD, IQR-scaled)
+
+=== LIGO: 2080768 slopes, median m = 1.000061
+-- P1, shuffled: 208 blocks of 10000, scale 10^u (u in [-5, 5]), start 5 decades off
+   MEDIAN   RMS at 100, 1000, 10000: 0.1650, 0.0485, 0.0157; decide median 5, 90% 31, never 0
+   LOGMEAN  RMS at 100, 1000, 10000: 0.1590, 0.0473, 0.0153
+   FIX      RMS at 100, 1000, 10000: 7.1820, 0.1882, 0.1866; decide median 308, 90% 342, never 0
+   LOCK     RMS at 100, 1000, 10000: 0.1948, 0.0512, 0.0163; decide median 21, 90% 44, never 0
+   GEAR     RMS at 100, 1000, 10000: 0.3001, 0.1326, 0.1233; decide median 31, 90% 149, never 0
+   LOCK/MEDIAN at 10000: 1.038; MEDIAN/((pi/2)/100): 1.000; LOGMEAN/MEDIAN: 0.974; FIX/MEDIAN 11.880, GEAR/MEDIAN 7.850
+   calls inside the beams' loops (all three rules, 6240000 beam-cycles): none; float pivot against exact count, largest |ln H gap|: 1.07e-13
+   D1 LOCK/MEDIAN 1.038 in (0.988, 1.111): True
+   D2 MEDIAN 1.000 in (0.868, 1.122), LOGMEAN/MEDIAN 0.974 in (0.893, 1.134): True
+   D3 LOCK decide 21 in (21, 24): True
+   D3 GEAR decide 31 in (26, 31): True
+   D3 FIX decide 308 in (306, 314): True
+-- P1, time order: 208 blocks of 10000, scale 10^u (u in [-5, 5]), start 5 decades off
+   MEDIAN   RMS at 100, 1000, 10000: 0.1580, 0.0670, 0.0356; decide median 6, 90% 26, never 0
+   LOGMEAN  RMS at 100, 1000, 10000: 0.1553, 0.0736, 0.0363
+   FIX      RMS at 100, 1000, 10000: 7.1820, 0.1915, 0.2017; decide median 312, 90% 352, never 0
+   LOCK     RMS at 100, 1000, 10000: 0.1815, 0.0673, 0.0357; decide median 21, 90% 63, never 0
+   GEAR     RMS at 100, 1000, 10000: 0.3092, 0.1382, 0.1353; decide median 31, 90% 155, never 0
+   LOCK/MEDIAN at 10000: 1.005; MEDIAN/((pi/2)/100): 2.265; LOGMEAN/MEDIAN: 1.021; FIX/MEDIAN 5.671, GEAR/MEDIAN 3.803
+   calls inside the beams' loops (all three rules, 6240000 beam-cycles): none; float pivot against exact count, largest |ln H gap|: 9.59e-14
+-- P2, shuffled: 111000 cycles, 36 jumps; calls inside the loops: none; float pivot against the scored error at the end: 4.02e-13
+   FIX   steady RMS 0.1776; median recovery at 1, 5, 10 decades: 91, 311, 569; jumps never recovered in 3000: 0 of 36
+   D4 FIX: recovery in [(76, 114), (294, 331), (558, 594)], steady in (0.1789, 0.194): False
+   LOCK  steady RMS 9.6306; median recovery at 1, 5, 10 decades: none, none, none; jumps never recovered in 3000: 36 of 36
+   D4 LOCK not recovered 36 in (36, 36): True
+   GEAR  steady RMS 0.1199; median recovery at 1, 5, 10 decades: 56, 36, 54; jumps never recovered in 3000: 0 of 36
+   D4 GEAR: recovery in [(31, 172), (32, 131), (48, 142)], steady in (0.1182, 0.1376): True
+   MEDIAN (all history), reported: |e| at each window's end, median 1.57, below 0.2 in 0 of 36
+KiDS G9: rows 0-599999 sha256 91d89ea8ed066e7e82c436ce087f96c3369adda29ede7aa97226111687290020
+KiDS: kept 598791 (weight > 0, fitclass = 0), 1130 dropped for an exact 0; 597661 slopes |e2/e1|
+
+=== KiDS: 597661 slopes, median m = 1.001879
+-- P1, shuffled: 59 blocks of 10000, scale 10^u (u in [-5, 5]), start 5 decades off
+   MEDIAN   RMS at 100, 1000, 10000: 0.1616, 0.0443, 0.0142; decide median 9, 90% 63, never 0
+   LOGMEAN  RMS at 100, 1000, 10000: 0.1782, 0.0555, 0.0156
+   FIX      RMS at 100, 1000, 10000: 7.1808, 0.1876, 0.1728; decide median 312, 90% 352, never 0
+   LOCK     RMS at 100, 1000, 10000: 0.1941, 0.0452, 0.0155; decide median 26, 90% 61, never 0
+   GEAR     RMS at 100, 1000, 10000: 0.3161, 0.1338, 0.1273; decide median 26, 90% 167, never 0
+   LOCK/MEDIAN at 10000: 1.091; MEDIAN/((pi/2)/100): 0.906; LOGMEAN/MEDIAN: 1.098; FIX/MEDIAN 12.138, GEAR/MEDIAN 8.942
+   calls inside the beams' loops (all three rules, 1770000 beam-cycles): none; float pivot against exact count, largest |ln H gap|: 9.59e-14
+   D1 LOCK/MEDIAN 1.091 in (0.944, 1.19): True
+   D2 MEDIAN 0.906 in (0.764, 1.221), LOGMEAN/MEDIAN 1.098 in (0.797, 1.289): True
+   D3 LOCK decide 26 in (20, 26): True
+   D3 GEAR decide 26 in (26, 39): True
+   D3 FIX decide 312 in (302, 320): True
+-- P1, time order: 59 blocks of 10000, scale 10^u (u in [-5, 5]), start 5 decades off
+   MEDIAN   RMS at 100, 1000, 10000: 0.1828, 0.0415, 0.0134; decide median 5, 90% 25, never 0
+   LOGMEAN  RMS at 100, 1000, 10000: 0.1755, 0.0484, 0.0159
+   FIX      RMS at 100, 1000, 10000: 7.1822, 0.1761, 0.1901; decide median 314, 90% 352, never 0
+   LOCK     RMS at 100, 1000, 10000: 0.1924, 0.0439, 0.0159; decide median 20, 90% 38, never 0
+   GEAR     RMS at 100, 1000, 10000: 0.2695, 0.1247, 0.1353; decide median 30, 90% 146, never 0
+   LOCK/MEDIAN at 10000: 1.183; MEDIAN/((pi/2)/100): 0.854; LOGMEAN/MEDIAN: 1.182; FIX/MEDIAN 14.172, GEAR/MEDIAN 10.088
+   calls inside the beams' loops (all three rules, 1770000 beam-cycles): none; float pivot against exact count, largest |ln H gap|: 9.06e-14
+-- P2, shuffled: 111000 cycles, 36 jumps; calls inside the loops: none; float pivot against the scored error at the end: 4.72e-13
+   FIX   steady RMS 0.1852; median recovery at 1, 5, 10 decades: 96, 306, 562; jumps never recovered in 3000: 0 of 36
+   D4 FIX: recovery in [(76, 114), (294, 331), (558, 594)], steady in (0.1789, 0.194): True
+   LOCK  steady RMS 9.6199; median recovery at 1, 5, 10 decades: none, none, none; jumps never recovered in 3000: 36 of 36
+   D4 LOCK not recovered 36 in (36, 36): True
+   GEAR  steady RMS 0.1280; median recovery at 1, 5, 10 decades: 83, 60, 63; jumps never recovered in 3000: 0 of 36
+   D4 GEAR: recovery in [(31, 172), (32, 131), (48, 142)], steady in (0.1182, 0.1376): True
+   MEDIAN (all history), reported: |e| at each window's end, median 1.57, below 0.2 in 0 of 36
+
+D1: held
+D2: held
+D3: held
+D4: FAILED
+D5: held
+KRA: not killed
+KRB: KILLED
+KRC: not killed
+[20 s]

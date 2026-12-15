@@ -220,3 +220,28 @@ changes only; its bands are `runs/rtd/model2.py` and `model2.txt`.
   band's floor too (558; the floor of a ten-decade climb at ln 2/16 a step is 532 cycles with no wrong bit), so if
   1245000000 does the same, that is a departure from the law in how often the far tail reads the wrong side, not a band
   drawn too narrow.
+
+### Run 2 (15 December 2026; Tom: "Rtd 2"; `runs/rtd/rtd2.py`, `runs/rtd/run2.txt`)
+
+KRB killed (D4, by one number), KRA and KRC not killed. D1, D2, D3 and D5 held on both datasets; D4 held on KiDS and
+failed on LIGO 1245000000 by FIX's steady RMS alone.
+
+- **D1 held.** LOCK/MEDIAN 1.038 (LIGO 1245000000) and 1.091 (KiDS, reshuffled).
+- **D2 held.** MEDIAN over (π/2)/100 1.000 and 0.906; LOGMEAN/MEDIAN 0.974 and 1.098. Run 1's KiDS log mean (1.068) is
+  inside the new band: its kill was the round 5%, narrower than the model's own spread (±11% at 208 blocks, ±25% at 59).
+- **D3 held**, three at an edge: LOCK 21 and 26, GEAR 31 and 26, FIX 308 and 312.
+- **D4 failed on LIGO, by one number.** LOCK followed none of 36 jumps on either. FIX's recoveries were in band on both
+  (LIGO 91, 311, 569; KiDS 96, 306, 562), and its steady RMS 0.1852 on KiDS; on LIGO it was 0.1776, below the floor
+  0.1789. GEAR in band on both (recoveries 56, 36, 54 and 83, 60, 63; steady 0.1199, 0.1280). The miss is 0.7% past a
+  99% band, one of about thirty banded numbers; by chance alone one such miss was about a quarter likely. The kill
+  stands. The named risk did not come: the 10-decade recovery on fresh LIGO was 569, inside the band, so run 1's 556 was
+  the draw, not the far tail.
+- **D5 held.** No call or root inside the loops; the float pivot within 4.7·10⁻¹³ of its count.
+- **Time order, reported:** LIGO 1245000000's MEDIAN 2.27 times the shuffled law's RMS at 10,000 (the slow changes of
+  loudness FDC named), LOCK/MEDIAN 1.005; KiDS as run 1.
+
+What run 2 shows: run 1's kills were bands set too narrow. With bands set by a stated rule, the beams behave as the
+exact law says on fresh LIGO and on KiDS reshuffled, to one number in about thirty, which falls 0.7% outside. The trade
+stands as run 1 read it: the lock matches the record (4% and 9% here) and decides in 21 to 26 cycles but never follows;
+the fixed step follows at a pace set by the jump; the gear follows in tens of cycles and pays a steady error about eight
+times the lock's.
