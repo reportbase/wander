@@ -8263,6 +8263,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   cycle, not the world-is-cycles hypothesis (TCK). R1598 stands beside it: this says what the thesis is, R1598 how it is
   tested (reproduction). In *Reads and Writes*' Abstract, "The thesis: a fixed stage, endless paint, K at a time, a bit
   a cycle", after "The cull: K, not N".
+- **R1654** (15 Dec 2026; Tom, after Claude read *The Balance* (`papers/archive/the-balance.md`) and set its steelyard
+  beside the cycle: "The balance beam metaphore is good candidate for the mechanism of how the next act of the play is
+  determined"; refining R1653): the balance beam is a candidate for the mechanism that sets the next act. The beam's
+  reading (A − B)/(A + B) is h − v = (1 − s)/(1 + s) on the chord, level at the corner, the exchange its pans swapped,
+  its travel carrying the heat 1/(1 + b²) (checked symbolically); its tilt is the bit of a K = 2 read; the next act is
+  set as a steelyard is levelled, the read the tilt, the write the pivot moved toward level by that bit, the next picked
+  point the kept side's median; the step rule (halve to lock, fixed to follow, a gear for both) is the mechanism's one
+  choice, its trade measured in BTL. Say "a candidate mechanism" and "a picture" (R882), never that the next act is
+  shown to be set so; the pieces are classical (the lever, bisection, the centre of mass, entrainment, the phase-locked
+  loop); *The Balance* stays a retired bench (its §15.40), its numbers re-run before any is cited; its own §32.2
+  narrowing (the beam's null wins by needing no gain calibration, not by sensitivity) goes with it. In *Reads and
+  Writes*, "The balance beam: a candidate mechanism for the next act", before "The Cauchy as a number system", with a
+  pointer from the thesis paragraph. *The Observation Atom* was asked for and is not in the repositories; *The Algebra
+  of Discrete Observation* names the atom as its standing topic.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
