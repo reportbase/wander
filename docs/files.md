@@ -1343,3 +1343,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   real-time decisions: LOCK, FIX and GEAR against the full-memory median and the log mean on BIT run 1's LIGO and KiDS
   slopes, from a cold start and through jumps. `runs/rtd/model.py` (about 40 s, no data) wrote the bands in
   `model.txt` before any data were read. SPN "The RTD plan".
+
+  15 Dec 2026 (Tom: "Run rtd"): RTD run 1, `runs/rtd/rtd.py` (about 30 s on the BIT cache) and `runs/rtd/run1.txt`:
+  KRA and KRB killed by narrow misses (KiDS's log mean 6.8% from the median against 5%; three jump recoveries a few
+  cycles outside their bands), KRC not killed (no call a cycle). The lock matched the full record within 3 to 6% and
+  never followed a jump. Plan Runs, runs §36, SPN "RTD run 1".

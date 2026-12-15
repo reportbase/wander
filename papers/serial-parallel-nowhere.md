@@ -8296,6 +8296,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   §37.2, first run on measured data); decide times from five decades off (LOCK 21–26, GEAR 26–34, FIX 304–316); after
   jumps LOCK never recovers, FIX 79–593 by size, GEAR 32–181; no transcendental call a cycle. Kills KRA, KRB, KRC.
   KiDS's ties at s = 1 named as a risk, not widened for.
+- **RTD run 1** (15 Dec 2026; Tom: "Run rtd"; no new rule): `runs/rtd/rtd.py`, `runs/rtd/run1.txt`, plan Runs, runs §36.
+  KRA killed, KRB killed, KRC not killed. D1 held: LOCK within 1.030 (LIGO) and 1.056 (KiDS) of the full-memory median's
+  RMS at 10,000 cycles, one register against the record. D2 failed on KiDS alone: the carried log mean 6.8% worse than
+  the median, against 5% allowed. D3 held (LOCK 21 and 24 cycles, GEAR 31 and 26, FIX 310 and 316, two at a band's
+  edge). D4 failed by a few cycles: LOCK followed none of 36 jumps, as predicted, but FIX's 10-decade median on LIGO was
+  556 against 558, its 1-decade on KiDS 107 against 106, and GEAR's 1-decade on LIGO 36 against 39; steady errors in
+  band. D5 held: no transcendental call or root a cycle, 40 roots once, the float pivot within 6·10⁻¹³ of its exact
+  count. The kills are bands drawn too narrow from the model, not a different behaviour; they stand, and a wider band
+  would be a new run with its own prediction. Time order reported: LOCK over MEDIAN 1.183 on KiDS, LIGO's median 1.70
+  times the shuffled law's RMS.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

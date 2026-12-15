@@ -1033,3 +1033,22 @@ Predictions first.
     254 roots; the first output's 494 counted a build that redid every edge each level, a fault in the check, fixed
     and run again.
   - A reproduction: the conjugacy and the doubling are classical; the table of where each route pays is a reading.
+
+## 36. A real-time decision, the beam levelled (RTD run 1)
+
+`plans/rtd-plan.md`, `runs/rtd/rtd.py`, `runs/rtd/run1.txt`, the bands in `runs/rtd/model.txt`; SPN "RTD run 1". Predictions first.
+
+- Run 1 (15 Dec 2026, Tom: "Run rtd"): KRA killed (D2), KRB killed (D4), KRC not killed, on BIT run 1's LIGO 1258000000
+  (2,080,768 slopes) and KiDS G9 (597,661), shuffled.
+  - One register against the full record: LOCK over MEDIAN at n = 10,000, 1.030 (LIGO) and 1.056 (KiDS), in band (*The
+    Balance* §37.2 on measured data). The carried log mean was 6.8% worse than the median on KiDS, past the 5% allowed:
+    KRA's kill.
+  - Decide times from five decades off: LOCK 21 and 24, GEAR 31 and 26, FIX 310 and 316, all in band; the full-record
+    median 6.
+  - Jumps: LOCK recovered from none of 36, as predicted. FIX and GEAR followed every jump, but three medians fell just
+    outside their bands (FIX LIGO 556 against 558, FIX KiDS 107 against 106, GEAR LIGO 36 against 39): KRB's kill, bands
+    too narrow. Steady RMS in band (FIX 0.183 to 0.185, GEAR 0.119 to 0.122).
+  - Cost: no transcendental call or root inside the loops; 40 roots once for the table; the float pivot within 6·10⁻¹³
+    of its exact count of doublings.
+  - A reproduction: stochastic approximation (Robbins–Monro, Kesten), PEST, the steelyard; the table of what each step
+    rule wins and costs on two tippings that are not weights is a reading.
