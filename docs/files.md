@@ -1334,3 +1334,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   determined"): R1654, *Reads and Writes*' "The balance beam: a candidate mechanism for the next act" (before "The
   Cauchy as a number system", with a pointer from the Abstract's thesis paragraph), a CLAUDE.md line and SPN R1654.
   Its source is `papers/archive/the-balance.md` (§2, §21, §32, §37), still not for extraction.
+
+  15 Dec 2026 (Tom: "The cool thing is that it does not need to be gravity that does the tipping, it is abstracted."):
+  R1655, a closing passage of *Reads and Writes*' "The balance beam: a candidate mechanism for the next act", the
+  CLAUDE.md line widened, SPN R1655.
