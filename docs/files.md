@@ -1411,3 +1411,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "yes, record the ruling"): R1657, K is what the read compresses to and the one thing a reader has,
   its own capacity; the origin stays two points. In SPN after R1656, in `papers/readers-and-writers.md` ("K is the
   reader's own", after "A write is a word") and as a standing rule in CLAUDE.md.
+
+  15 Dec 2026 (Tom: "yes.   it fits and is clean."): R1658, the SHV is K geometry and the DHV N geometry; in SPN after
+  R1657, in `papers/readers-and-writers.md` ("K geometry and N geometry", after "K is the reader's own") and as a
+  standing rule in CLAUDE.md under the two vantages.
