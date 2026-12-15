@@ -1353,3 +1353,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   1,000 replicates), `runs/rtd/rtd2.py` (run 1's script, LIGO segment 1245000000 and a new KiDS shuffle) and
   `run2.txt`. KRB killed by FIX's steady RMS on LIGO alone (0.7% below its band), KRA and KRC not killed; run 1's
   misses were bands too narrow. Plan Runs (prediction then result), runs §36, SPN "RTD run 2".
+
+  15 Dec 2026 (Tom: "2", after *The Unit Rule* was read again): `plans/tob-plan.md`, TOB, the beam with a third
+  outcome (a hold band about the pivot, *The Unit Rule*'s odd register), against RTD's bare beam and a finer step on
+  LIGO 1258000000, 1245000000 and KiDS. `runs/tob/model.py` (about 10 s, no data) wrote the closed form's check and
+  the bands in `model.txt`. Not yet run. SPN "The TOB plan".

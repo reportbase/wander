@@ -8315,6 +8315,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   away; every other number in band (LOCK/MEDIAN 1.038 and 1.091; decide times 21 to 31 and 308 to 312; the jumps'
   recoveries; no call a cycle). Run 1's misses fall inside the new bands, its KiDS log mean (1.068) among them; the
   10-decade recovery on fresh LIGO (569) was in band, so run 1's 556 was the draw.
+- **The TOB plan** (15 Dec 2026; Tom: "The unit rule paper is worth a read it is not in your memory", then "2", to
+  writing the three-outcome beam plan; no new rule): `plans/tob-plan.md`, `runs/tob/model.py`, `model.txt`. RTD's beam
+  reads one bit and always moves (K = 2), so it twitches at the level (*The Unit Rule* §8, the odd register); TOB adds a
+  hold band about the pivot (up past H·b, down below H/b, hold between). The closed form, from the law alone: steady
+  variance δ(1 − F(w))π cosh(w)/2, πδ/4 at w = 0 and δ/2 as w grows (the tail index 1 of the Cauchy read off a decision
+  rule), the exact stationary chain within 1%. Simulated on the law: the band lowers steady error times recovery to 0.74
+  of the bare beam's at w = 2 ln 2, a finer step leaves it at 1.00 (levels do not buy the trade). Rules F0, B8, B2, W2,
+  F0/2 on LIGO 1258000000 and 1245000000 and KiDS; kills KTA (ordering or the trade fails on any stream), KTB (four or
+  more of 69 banded numbers out), KTC (a call a cycle). Classical pieces (a dead zone in a sign rule, Robbins–Monro,
+  Kesten); the reading ours.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
