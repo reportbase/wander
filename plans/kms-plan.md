@@ -102,3 +102,37 @@ Fermi GBM TTE (NASA HEASARC, public domain), two hourly files of 14 August 2019;
 recorded at the run; nothing large committed.
 
 ## Runs
+
+### Run 1 (15 December 2026; Tom: "proceed"; `python3 -I runs/kms/kms.py /tmp/kms-cache`, output `runs/kms/run1.txt`)
+
+**KMA killed**, by one bin on each hour at T = 10 s. KMB and KMC not killed.
+
+- **The data.** `glg_tte_n0_190814_01z_v00.fit.gz` sha256
+  6edb016908376eddf16a0294e072913ecc1bc0fd85f90133ff0c6282ed579195, 2,230,903 photons in its GTIs (2,092 s, 1,066 a
+  second); `glg_tte_n0_190814_02z_v00.fit.gz` sha256 dae40479fe96eca3d52c5a0db9cc6206a259f6502c5202859ac699cea07e83bd,
+  4,374,981 photons (3,626 s, 1,207 a second). The two files overlap: the first's second GTI (587440779 to 587440805) is
+  the first 26 s of the second's. Not foreseen; the two hours are not wholly independent.
+- **M1, 6 of 8 held.** V at T = 0.01, 0.1 and 1 s: 0.9914, 0.9778, 1.1097 on the first hour (bands ±0.022, ±0.049,
+  ±0.134), 0.9975, 0.9857, 1.0848 on the second (±0.019, ±0.040, ±0.104). **At T = 10 s it failed on both**: V = 3.967
+  (band ±0.402) and 2.481 (±0.307). One bin drives each, and it is the same 10 s: the start of the GTI at 587440779,
+  just after a 27-minute gap in the good time (most likely a passage through the South Atlantic Anomaly; not checked),
+  where the count rate falls steeply; 14,503 photons, S = −2,585, 76% of the first hour's ΣS² and 62% of the second's.
+  With the bins over 5σ in n set aside (7 and 5 at 10 s) V is 0.946 and 0.949, inside the band; but the prediction was
+  judged on all bins, as written, and the named risk (the rate's drift faster than assumed) is what killed it. The kill
+  stands.
+- **M2 held** at all 21 n-groups it claims, all at T = 0.01 s: 9 on the first hour (n = 6 to 14), 12 on the second (n =
+  7 to 18); the measured entropy of S | n within 0.014 bits of H(Bin(n, ½)) everywhere (largest −0.0140 at n = 13).
+  Where n ≥ 16 (n = 16, 17, 18, second hour) K_eff = 8.264, 8.459, 8.801 against √(πen/2) = 8.265, 8.520, 8.767: within
+  0.71%. At T = 0.1 s no count is held by 10,000 bins, so M2 claims nothing there.
+- **M3 held**: at T = 300 s V = 4.74 and 119.0 (16.9 with the spikes out).
+- **Reported.** V at 30 s 1.017 and 1.811 (1.000 and 0.906 with spikes out), at 100 s 1.76 and 4.88: the crossover from
+  independent to agreeing parts lies between 10 s and 100 s, earlier where a bin catches the rate's fall after the
+  anomaly. Bins over 5σ: 632 and 62 at 0.01 s, 414 and 186 at 0.1 s, 69 and 43 at 1 s; V without them moves by at most
+  0.002 at 0.01 and 0.1 s, and at 1 s from 1.110 to 0.971 on the first hour.
+- **What it says.** A bin of measured photons, read by its parts' faces summed, keeps the binomial's bits: K_eff =
+  √(πen/2) to under 1% where tested (n ≤ 18), its step at the corner falling as n^(−½), the counting limit reproduced.
+  Where the parts agree through a drifting rate the sum keeps more spread than its count of parts gives (M3, the
+  direction of WRI's time order). The kill says that at 10 s one steep stretch of rate already makes the parts agree;
+  how fast that happens is the play's (the detector's background), not the stage's. Nothing here bears on whether a
+  material thing's K is its mass; reading (c)'s arithmetic held on independent parts and failed where they were not, as
+  the reading says it should.

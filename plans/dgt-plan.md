@@ -139,3 +139,27 @@ LIGO H1 and L1, 1245000000 and 1258000000 (GWOSC, CC BY 4.0; sha256 as FDD run 1
 `91d89ea8…`). Cached at `/tmp/bit-cache`. Nothing large is committed.
 
 ## Runs
+
+### Run 1 (15 December 2026; Tom: "proceed"; `python3 runs/dgt/dgt.py`, output `runs/dgt/run1.txt`)
+
+**KGA, KGB and KGC not killed.** G1, G2 and G3 held at every claimed number.
+
+- **G1 held**, 19 of 19 cells: Ê_j from 0.898 (d4, j = 5) to 0.9996 (d4, j = 3), Ĉ_j at most 0.061 (d2, j = 3, the law's
+  0.059). d1 against the law, 12 of 12 within 0.02: on 1245000000 0.9932, 0.9800, 0.9727, 0.9698, 0.9719, 0.9701 at j =
+  3 to 8 (the law 0.9937, 0.9793, 0.9724, 0.9707, 0.9711, 0.9719); on KiDS 0.9947, 0.9794, 0.9740, 0.9725, 0.9699,
+  0.9710.
+- **G2 held** on 1245000000: the corner parents' loss over j = 3 to 8 is d1 8.4·10⁻⁴, d2 5.2·10⁻⁴, d3 1.4·10⁻⁴, d4
+  1.0·10⁻⁵ bits (the laws 7.8·10⁻⁴, 4.8·10⁻⁴, 1.1·10⁻⁴, 1.3·10⁻⁵).
+- **G3 held**, 19 of 19: R̂_j from 0.935 (d2, j = 3) to 1.101 (d3, j = 3) on 1245000000, 0.947 to 0.994 on KiDS (d1, its
+  lowest at j = 8).
+- **Reported.** 1258000000 would hold G1 and G2 at its 13 cells, and G3 at 12 of 13 (d3 at j = 3 1.184, just past 1.176;
+  d2 there 0.875): FDD's off centre on that segment did not show as corner loss (d1 7.8·10⁻⁴, d2 5.4·10⁻⁴, d3 1.6·10⁻⁴,
+  d4 under 10⁻⁵). The turn's ΔD̂_j under 5·10⁻⁶ on LIGO and 7·10⁻⁵ on KiDS. Below the claim threshold the end shares
+  follow the laws inward (d2 0.73, 0.43, 0.31 at j = 4 to 6 against 0.70, 0.45, 0.26; d4 0.79, 0.65, 0.66 at j = 6 to 8
+  against 0.79, 0.67, 0.58), and R̂ there scatters (0.08 to 4.2) where the digit misses 10⁻⁴ bits or less. At j = 5
+  every law's profile is largest in the two end slots and falls toward the corner on both sides.
+- **What it says.** On measured paint, what a word misses lies at the stage's two ends, home and the horizon, alike, for
+  paint hotter than the stage there (Jeffreys's) and colder (d3, d4); the corner slots carry their full bits. WRI's
+  whole-word contrast is located by the stage's own slots, as the laws placed it, to 0.01 in the share. A reproduction
+  of what the laws give (the chain rule, Taylor at the corner); the reading, the word's loss at the ends and mirrored,
+  is ours.
