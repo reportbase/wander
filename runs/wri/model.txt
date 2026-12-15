@@ -1,0 +1,38 @@
+WRI model: the write's information; seed 20261225
+
+1. Bits a write carries, H_K = log2 K - D_K; D_K (bits) by arm and K, and D_inf
+   K:              2          3          4          5          8         16         64        256      D_inf
+   T   D_K:         0          0          0   2.85e-32          0          0          0   1.04e-58           0
+   T   H_K:   1.00000    1.58496    2.00000    2.32193    3.00000    4.00000    6.00000    8.00000
+   d1  D_K: -7.11e-32     0.0938      0.156      0.199      0.276      0.358      0.453      0.498     0.54311
+   d1  H_K:   1.00000    1.49113    1.84416    2.12281    2.72416    3.64165    5.54707    7.50164
+   d2  D_K: -7.11e-32     0.0144     0.0213      0.025     0.0293     0.0315     0.0322     0.0323    0.032286
+   d2  H_K:   1.00000    1.57056    1.97866    2.29695    2.97071    3.96848    5.96776    7.96772
+   d3  D_K: -7.11e-32   4.44e-05   0.000408    0.00132    0.00464     0.0101     0.0156     0.0167    0.016927
+   d3  H_K:   1.00000    1.58492    1.99959    2.32061    2.99536    3.98990    5.98442    7.98328
+   d4  D_K: -7.11e-32      0.011     0.0213       0.03      0.047     0.0633     0.0732     0.0743    0.074445
+   d4  H_K:   1.00000    1.57397    1.97866    2.29190    2.95302    3.93672    5.92684    7.92567
+   (K = 2^m are FDD's D_m; D_1 = 0 for every arm by the exchange)
+
+2. Bits a sum keeps: n fair faced bits; one sum H(Bin(n, 1/2)), its share of n, and (1/2) log2(pi e n/2)
+   n =        1: H(S) =   1.0000 bits, 1 of the parts' 1; (1/2)log2(pi e n/2) =   1.0471
+   n =        2: H(S) =   1.5000 bits, 0.75 of the parts' 2; (1/2)log2(pi e n/2) =   1.5471
+   n =        4: H(S) =   2.0306 bits, 0.508 of the parts' 4; (1/2)log2(pi e n/2) =   2.0471
+   n =       16: H(S) =   3.0465 bits, 0.19 of the parts' 16; (1/2)log2(pi e n/2) =   3.0471
+   n =       64: H(S) =   4.0471 bits, 0.0632 of the parts' 64; (1/2)log2(pi e n/2) =   4.0471
+   n =      256: H(S) =   5.0471 bits, 0.0197 of the parts' 256; (1/2)log2(pi e n/2) =   5.0471
+   n =     1024: H(S) =   6.0471 bits, 0.00591 of the parts' 1024; (1/2)log2(pi e n/2) =   6.0471
+   n =  1048576: H(S) =  11.0471 bits, 1.05e-05 of the parts' 1048576; (1/2)log2(pi e n/2) =  11.0471
+   grouped, n = 1024 parts in g groups kept apart, each summed: g H(Bin(1024/g)) bits
+   g = 1: 6.0, g = 4: 20.2, g = 16: 64.8, g = 64: 195.0, g = 256: 519.8, g = 1024: 1024.0
+
+3. Plug-in (Miller-Madow) entropy of B blocks' sums, n fair independent bits; 2,000 datasets; bands
+   n =     1, B = 2080000: exact 1.0000; estimate median 1.0000, band 1.0000-1.0000
+   n =     2, B = 1040000: exact 1.5000; estimate median 1.5000, band 1.4986-1.5013
+   n =     4, B =  520000: exact 2.0306; estimate median 2.0306, band 2.0277-2.0335
+   n =    16, B =  130000: exact 3.0465; estimate median 3.0466, band 3.0394-3.0534
+   n =    64, B =   32500: exact 4.0471; estimate median 4.0467, band 4.0320-4.0607
+   n =   256, B =    8125: exact 5.0471; estimate median 5.0457, band 5.0191-5.0740
+   n =  1024, B =    2031: exact 6.0471; estimate median 6.0393, band 5.9790-6.0958
+
+[179 s]

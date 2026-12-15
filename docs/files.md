@@ -1396,3 +1396,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "run hlr"): `runs/hlr/hlr.py` (seconds with the strain cached) writes `runs/hlr/run1.txt`; plan
   Runs, runs §40, SPN "HLR run 1". KHA killed by Hill at k = 4096 alone; the beam matched Hill with about 256 stored
   values and lost to 1,024 by 1.7.
+
+  15 Dec 2026 (Tom: "yes, write the plan for the write's information"): `plans/wri-plan.md`, the write framed in
+  information theory (bits per write as log₂ K less the two heats' contrast; a sum of faces keeping the binomial's
+  bits); `runs/wri/model.py` (seed 20261225, about 3 minutes) writes `runs/wri/model.txt`. SPN "The WRI plan".
