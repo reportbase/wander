@@ -1028,7 +1028,7 @@ Predictions first.
     float64's tan 45°, which the slopes read as bit 0 and the angle route rounds to exactly ½, bit 1); the
     bookkeeping identical where none differs, within 10⁻³ where one does.
   - The costs: the slopes no call and no π; the angle doubling one arctangent a reading and π. The stretch
-    2(1 + T²)/(1 + s²), product exactly 2ⁿ(1 + s_n²)/(1 + s₀²), on 837 orbits to 12 passes (the plan's 10⁴ and 30
+    2(1 + T²)/(1 + s²), product exactly 2ⁿ(1 + s_n²)/(1 + s₀²), on 818 orbits to 12 passes (the plan's 10⁴ and 30
     not reached: exact rationals double each pass). The 255 slot edges to depth 8 by the undo, no π, within 10⁻³⁷,
     254 roots; the first output's 494 counted a build that redid every edge each level, a fault in the check, fixed
     and run again.
