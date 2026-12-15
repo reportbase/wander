@@ -8394,6 +8394,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   no call) against Hill 256 0.0649 (257 values and logarithms) and Hill 1024 0.0346; every beam reading and Hill at 64,
   256, 1024 in band (1 of 20 out at 1024 and 4096, d4 at 4096). The beam matches a stored read of about 256 values and
   loses to a larger one by 1.7 on measured streams, not the model's 2 to 3. The kill stands.
+- **The WRI plan** (15 Dec 2026; Tom: "but we can frame the write in terms of information theory", then "yes, write the
+  plan for the write's information"; `plans/wri-plan.md`, `runs/wri/model.py`, `model.txt`). Before it, in conversation:
+  Tom: "the play has it's own heat, so what you have is two heat maps, colliding, in every read"; "but you would need a
+  mind to distinguish the plays heat, a rock is oblivious to it until they collide"; "seems like it's the same with
+  gravity. the faces of the smallest thing cancel to give the rock no face, but the individual parts have a face.";
+  "this is a question for physics, the writes are physics problem. but we know it's arrives as paint continuously." Not
+  yet a ruling. The plan: a write's bits are log₂ K less D_K, the relative entropy of the fills against the stage's even
+  slots (the two heats' contrast, a writer's measure of the record, not the read's); a sum of n faced bits keeps
+  H(Bin(n, ½)) ≈ ½ log₂(πen/2) of n. Predictions W1 (D̂_K at K = 3 to 256 on LIGO 1245000000 and KiDS, FDD's 15% rule),
+  W2 (the contrast d1's write misses at K = 256 lies at the horizon: D₂₅₆/D_∞ lowest for d1, 0.917), W3 (the turn's
+  faces summed over n = 1 to 1024 consecutive samples keep the binomial's bits, in band, time order and shuffled). Kills
+  KWA, KWB, KWC.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
