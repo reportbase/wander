@@ -1,0 +1,37 @@
+VCY run 1: the cycle's bookkeeping by the slopes' route and the angle doubling's
+readings: LIGO 1245000000 (sha256 as FDD), GBM and BATSE (as GRC); 6433933 slopes in 11 arms
+
+V1-V3, by arm: readings with any digit differing to depth 12; the largest gap in the 14 estimates; calls per reading
+  LIGO d=0   N =  2080768: differing 0; largest gap 0.0e+00 (identical counts): V2 held
+  LIGO d=1   N =  2080768: differing 0; largest gap 0.0e+00 (identical counts): V2 held
+  LIGO d=2   N =  1040384: differing 0; largest gap 0.0e+00 (identical counts): V2 held
+  LIGO d=3   N =   693589: differing 0; largest gap 0.0e+00 (identical counts): V2 held
+  LIGO d=4   N =   520192: differing 0; largest gap 0.0e+00 (identical counts): V2 held
+  GBM A      N =     4441: differing 0; largest gap 0.0e+00 (identical counts): V2 held
+  GBM B      N =     4441: differing 0; largest gap 0.0e+00 (identical counts): V2 held
+  GBM C      N =     4441: differing 2 (first at digit 1; e.g. s = np.float64(0.9999999999999999)); largest gap 3.3e-04 (bound 1.1e-02): V2 held
+  BATSE A    N =     1635: differing 1 (first at digit 3; e.g. s = np.float64(5.027339492125847)); largest gap 3.9e-04 (bound 1.3e-02): V2 held
+  BATSE B    N =     1637: differing 0; largest gap 0.0e+00 (identical counts): V2 held
+  BATSE C    N =     1637: differing 1 (first at digit 2; e.g. s = np.float64(2.4142135623730945)); largest gap 1.0e-03 (bound 1.3e-02): V2 held
+V1: 4 readings of 6433933 differ anywhere to depth 12 (fewer than 10 predicted): held
+V3: per reading, SHV no call; DHV {'arctan': 1.0} and pi once
+V3: held
+
+V4: the stretch in exact fractions
+  837 orbits from fair 60-bit words (s0 = (1 - h)/h, h = w/2^60), up to 30 passes; exact rationals stopped at 12 passes where a numerator passed 200,000 bits (each pass about doubles it)
+  T'(s) = 2(1 + T(s)^2)/(1 + s^2) on every pass of every orbit: True; product of T' over the passes = 2^n (1 + s_n^2)/(1 + s_0^2) exactly: True
+  so the mean log-stretch is ln 2 + [ln(1 + s_n^2) - ln(1 + s_0^2)]/n on every orbit, exactly; the DHV's doubling u -> 2u - bit has derivative 2 at every pass
+V4: held
+
+V5: the Cauchy's slot edges to depth 8
+  255 edges by the undo recursion, 494 square roots, no pi; largest gap to tan(j pi/2^9): 9.11e-38
+V5: FAILED (254 roots and 10^-30 predicted)
+
+V1: held
+V2: held
+V3: held
+V4: held
+V5: FAILED
+KVA: not killed
+KVC: KILLED
+[912 s]

@@ -1016,3 +1016,20 @@ the bands from 400 drawn skies at each catalogue's size.
   - |z/x| holds its small lean (about 0.004 bits) on both.
   - The laws are classical (ratios of isotropic components); the isotropy and exposure are BXP's and EXP's. What is
     read is the cycle's bookkeeping on a third kind of measured reading.
+
+## 35. Where the vantages part on the read–write cycle (VCY run 1)
+
+`plans/vcy-plan.md`, `runs/vcy/vcy.py`, `runs/vcy/run1.txt` (`run1_first.txt` the first output); SPN "VCY run 1".
+Predictions first.
+
+- Run 1 (15 Dec 2026, Tom: "run vcy"): KVA and KVC not killed; V1 to V5 hold on 6,433,933 slopes (LIGO 1245000000,
+  GBM, BATSE).
+  - One answer: 4 readings differ in any digit to depth 12, each within an ulp of a slot edge (two GBM ties at
+    float64's tan 45°, which the slopes read as bit 0 and the angle route rounds to exactly ½, bit 1); the
+    bookkeeping identical where none differs, within 10⁻³ where one does.
+  - The costs: the slopes no call and no π; the angle doubling one arctangent a reading and π. The stretch
+    2(1 + T²)/(1 + s²), product exactly 2ⁿ(1 + s_n²)/(1 + s₀²), on 837 orbits to 12 passes (the plan's 10⁴ and 30
+    not reached: exact rationals double each pass). The 255 slot edges to depth 8 by the undo, no π, within 10⁻³⁷,
+    254 roots; the first output's 494 counted a build that redid every edge each level, a fault in the check, fixed
+    and run again.
+  - A reproduction: the conjugacy and the doubling are classical; the table of where each route pays is a reading.
