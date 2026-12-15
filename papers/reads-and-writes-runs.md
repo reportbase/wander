@@ -1000,3 +1000,19 @@ check); SPN "TWP run 1". Predictions first.
   - L3's bound on d = 1 was set below the re-pairing's sampling noise (changes up to 1.3·10⁻³ bits); the kill stands.
   - The cycle's quantities follow F(d, d) where the noise is the equal-scale normal; where it is not, they follow the
     law the noise has. Every tool is classical (Imhof, Satterthwaite, scale mixtures, permutation).
+
+## 34. The read–write cycle on gamma-ray burst directions (GRC run 1)
+
+`plans/grc-plan.md`, `runs/grc/model.py`, `runs/grc/grc.py`, `runs/grc/run1.txt`; SPN "GRC run 1". Predictions first,
+the bands from 400 drawn skies at each catalogue's size.
+
+- Run 1 (15 Dec 2026, Tom: "proceed"): KGA, KGC and KGB not killed; G0 to G3 hold on GBM (4,441) and BATSE (1,637).
+  - |tan RA|, a direction from two horizontal parts, leans by nothing within the spread on both (|z| ≤ 1.09): the
+    Cauchy, whatever the instrument.
+  - |tan δ|, one part against two, leans as its law under each sky gives: BATSE D̂_6 0.1690 against its exposure's
+    0.1697, GBM 0.1873 against 0.1839 at EXP run 1's quadrupole; each pass spends it and a pass forgets 0.12 to 0.15
+    bits short of a whole one. Against the even sky both sit 2.4 to 2.6 sd low, as the exposure's excess toward the
+    poles predicts.
+  - |z/x| holds its small lean (about 0.004 bits) on both.
+  - The laws are classical (ratios of isotropic components); the isotropy and exposure are BXP's and EXP's. What is
+    read is the cycle's bookkeeping on a third kind of measured reading.

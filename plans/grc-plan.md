@@ -128,3 +128,28 @@ each reading is taken. The weight stays a premise (R1645): A's Cauchy is the eve
 - Public NASA data; nothing large is committed.
 
 ## Runs
+
+### Run 1 (15 December 2026; Tom: "proceed"; `python3 runs/grc/grc.py` from `runs/grc`, output `runs/grc/run1.txt`)
+
+**KGA, KGC and KGB not killed: G0 to G3 all hold.** Both catalogues as the plan (sha256 e1212f14… and 82d5e117…).
+Largest |z| at any checked point: 1.76 (GBM's B, H_1).
+
+- **G0, the control, held on both.** |tan RA| leans by nothing within the estimator's spread: |z| ≤ 1.09 on GBM and
+  ≤ 0.82 on BATSE at every check; Ĥ_1 0.99944 and 0.99753 against the drawn 0.99981 and 0.99942.
+- **G1, BATSE's |tan δ|, held.** D̂_6 0.1690 against the 4B exposure's drawn 0.1697 (z −0.05), Ĥ_1 0.8776 against
+  0.8648 (z +0.92): a pass forgets about 0.12 bits short of a whole one, as the sky's law gives. Reported: D̂_6 lies
+  nearer the exposure's lean than the even sky's (0.1695 against 0.2086), z −2.64 from the even sky.
+- **G2, GBM's |tan δ|, held.** D̂_6 0.1873 against 0.1839 at the measured quadrupole (z +0.41), Ĥ_1 0.8503 against
+  0.8531 (z −0.31). Reported: z −2.39 from the even sky and +3.26 from EXP's full model, so the bursts' declinations
+  lie between the two, where EXP run 1's quadrupole put them.
+- **G3, |z/x|, held on both** (|z| ≤ 1.76). Its lean is small (GBM 0.0036 at D_6, BATSE 0.0039), the spread about
+  half as large; reported against the even sky, GBM's sits at z +2.19 at D_6.
+- **Ties.** One GBM burst at RA 45° and one at |δ| = 45° (each 1 of 4,441), read by float64's tan(π/4), one ulp
+  below 1, so as bit 0; two BATSE bursts at RA 0° or 180° give |tan RA| = 0 and are left out of A (1,635 used).
+- **What it says.** On a third kind of measured reading the cycle's lean, its spending and what a pass forgets follow
+  the law each reading's geometry and its sky give, predicted before the bursts were read. The direction from two
+  horizontal parts carries the Cauchy, lean nothing, as the premise says of a direction taken with nothing
+  preferred; the split of one part against two leans by its law's relative entropy, 0.17 to 0.19 bits, and the
+  instruments' exposure moves it as their exposure says. Nothing new about the bursts: their isotropy and exposure are
+  BXP's and EXP's, the laws classical.
+- `model.py` is imported by `grc.py` and rewrites `model.txt`; only its timing lines changed, and they were restored.

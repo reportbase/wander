@@ -1307,3 +1307,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   burst directions. `runs/grc/model.py` (about 1 min; fetches BATSE's 4B exposure, recomputes EXP's GBM model, reads
   no burst) gives the readings' exact leans under each sky and the estimator's spread from 400 drawn skies at each
   catalogue's size, the bands the predictions use. SPN "The GRC plan".
+
+  15 Dec 2026 (Tom: "proceed"): GRC run 1, `runs/grc/grc.py` (run from `runs/grc`; imports `model.py`, which rewrites
+  `model.txt` with only its timing lines changed: restore them) and `runs/grc/run1.txt`, about 1 min with the HEASARC
+  queries. Every prediction held. Record in the plan's Runs, runs §34, SPN "GRC run 1".
