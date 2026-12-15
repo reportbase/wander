@@ -165,3 +165,34 @@ BTL.
 Both are cached at `/tmp/bit-cache`. Nothing large is committed.
 
 ## Runs
+
+### Run 1 (15 December 2026; Tom: "Run rtd"; `runs/rtd/rtd.py`, `runs/rtd/run1.txt`)
+
+KRA killed (D2, on KiDS's log mean), KRB killed (D4, three recoveries just outside their bands), KRC not killed. D1, D3
+and D5 held.
+
+- **D1 held.** LOCK over MEDIAN's RMS at n = 10,000: 1.030 on LIGO (band 1.023–1.090), 1.056 on KiDS (0.944–1.112). One
+  register held within 3% and 6% of the full record on measured data, both tippings.
+- **D2 failed on KiDS.** MEDIAN over (π/2)/100: 1.010 (LIGO) and 0.978 (KiDS), both in band; LOGMEAN over MEDIAN 0.982
+  on LIGO, but 1.068 on KiDS, past the 5% allowed. The carried log mean is the worse estimator on KiDS's 59 blocks; the
+  band was too narrow for 59 blocks or KiDS's log spread, not tested here.
+- **D3 held**, two at an edge. Median decide times from five decades off: LOCK 21 and 24, GEAR 31 and 26, FIX 310 and
+  316 (LIGO, KiDS). MEDIAN, reported: 6 on both.
+- **D4 failed.** LOCK recovered from none of the 36 jumps on either dataset, as predicted. FIX: LIGO 90, 302, 556 (the
+  10-decade median 2 below 558), KiDS 107, 313, 561 (the 1-decade median 1 above 106); steady RMS 0.1853 and 0.1830,
+  both within 5% of 0.1845. GEAR: LIGO 36, 38, 71 (the 1-decade median 3 below 39), KiDS 175, 78, 56, all in band;
+  steady RMS 0.1219 and 0.1187, both within 10% of 0.1275. Every miss is the beam doing as expected, by a few cycles,
+  against bands drawn from a model's 5–95% range of medians; the kill stands. MEDIAN with all history, reported: |e| at
+  the end of each 3,000-cycle window had median 1.57 and was never below 0.2.
+- **D5 held.** Inside the beams' loops (6,240,000 beam-cycles on LIGO, 1,770,000 on KiDS, and P2's): no ln, exp, root,
+  arctangent, tangent or power, counted by wrapping numpy's and math's. The table cost 40 square roots, once. The float
+  pivot agreed with its exact count of 2^−40 doublings within 1.1·10⁻¹³ in ln H (P1) and 5.9·10⁻¹³ (P2, against the
+  scored error).
+- **Time order, reported:** LOCK over MEDIAN 1.029 (LIGO) and 1.183 (KiDS); LIGO's MEDIAN 1.70 times the shuffled law's
+  RMS (the stream not stationary at 10,000 cycles, as FDC found); decide times as shuffled within a few cycles.
+
+What it shows, at the size measured: the beam's one choice sets what a real-time decision costs. A lock (one register,
+no call) matched the full record within 3 to 6% and decided in about 22 cycles but never followed a jump; a fixed move
+followed at a pace set by the jump's size; a gear followed in tens to hundreds of cycles and paid a steady error seven
+to eight times the lock's. The kills are bands drawn too narrow, not a different behaviour; a re-run with wider bands
+would be a new run with its own prediction.
