@@ -1,0 +1,12 @@
+BGR model: the hold band with the gear, on the exact law; 1000 streams; seed 20261221
+   per rule: steady RMS median (band); hold share (band); median recovery at 1, 5, 10 decades (band); trade =
+   steady variance x 10-decade recovery, median (band)
+   F0      steady 0.1859 (0.1755-0.1960); hold 0.000 (0.000-0.000); recovery 92 (78-114), 309 (294-332), 574 (557-594); trade 19.854 (17.738-22.060); never 0
+   W2      steady 0.1498 (0.1388-0.1624); hold 0.685 (0.679-0.692); recovery 164 (135-201), 386 (357-423), 648 (619-680); trade 14.611 (12.481-17.189); never 0
+   GEAR    steady 0.1269 (0.1144-0.1395); hold 0.000 (0.000-0.000); recovery 96 (30-170), 38 (32-130), 54 (48-134); trade 0.887 (0.676-2.197); never 0
+   BGn-B2  steady 0.1149 (0.1028-0.1281); hold 0.215 (0.209-0.221); recovery 74 (28-157), 38 (32-112), 53 (48-110); trade 0.700 (0.549-1.538); never 0
+   BGn-W2  steady 0.1009 (0.0882-0.1164); hold 0.687 (0.681-0.693); recovery 58 (33-216), 42 (35-117), 56 (49-118); trade 0.584 (0.417-1.246); never 0
+   BGr-W2  steady 0.0795 (0.0686-0.0929); hold 0.687 (0.681-0.694); recovery 288 (49-446), 44 (35-240), 57 (50-206); trade 0.368 (0.250-1.330); never 0
+   paired ratios, per stream (band): BGn-W2 steady/GEAR 0.689-0.938; BGn-W2 steady/W2 0.615-0.749; BGn-W2 trade/GEAR 0.260-1.229; BGn-B2 trade/GEAR 0.338-1.484; BGr-W2 trade/GEAR 0.168-1.296
+
+[31 s]
