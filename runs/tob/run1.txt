@@ -1,0 +1,49 @@
+TOB run 1: the beam with a third outcome (plans/tob-plan.md)
+LIGO 1258000000: H1 sha256 1de4aa92ace306652da8c9d2143f37fd0a8142df9a37e5722705858b09ebbe45
+LIGO 1258000000: L1 sha256 80c78cc647010480fea23b078f68b8b9cad945f477f783dfa481200c6fe435dc
+LIGO: 2080768 slopes |L/H| (whitened as FWD, IQR-scaled)
+
+=== LIGO 1258000000: 2080768 slopes, median m = 0.998328; one shuffled stream of 111000, 36 jumps
+   calls inside the loops (5 rules x 111000 cycles): none; float pivot against exact count, largest |ln H gap| 4.16e-13
+   F0    steady RMS 0.1882; hold share 0.000 (bill 1.000 bits); recovery at 1, 5, 10 decades 98, 306, 574; trade 20.34
+   B8    steady RMS 0.1861; hold share 0.055 (bill 1.252 bits); recovery at 1, 5, 10 decades 93, 307, 572; trade 19.79
+   B2    steady RMS 0.1754; hold share 0.212 (bill 1.533 bits); recovery at 1, 5, 10 decades 100, 310, 576; trade 17.70
+   W2    steady RMS 0.1534; hold share 0.681 (bill 1.222 bits); recovery at 1, 5, 10 decades 168, 409, 652; trade 15.32
+   F0/2  steady RMS 0.1354; hold share 0.000 (bill 1.000 bits); recovery at 1, 5, 10 decades 198, 647, 1178; trade 21.60
+   T1 W2 < B2 < F0 in steady RMS: True (B8 below F0, reported); W2/F0 0.815 (law 0.809)
+   T2 trade W2/F0/2 0.709 (< 1), B2/F0/2 0.819 (< 1), F0/2 / F0 1.062 (0.904-1.091): True; over F0: F0 1.000, B8 0.973, B2 0.870, W2 0.753, F0/2 1.062
+LIGO 1245000000: H1 sha256 9cd4d190c332edb337b0af605204b63cc12c35ea84a1cbc3926491cfb44e09a4
+LIGO 1245000000: L1 sha256 9bf16e378db8c3b1c9ab4e432885fb1b02cdc13672d28e5e322d323765034dcb
+LIGO: 2080768 slopes |L/H| (whitened as FWD, IQR-scaled)
+
+=== LIGO 1245000000: 2080768 slopes, median m = 1.000061; one shuffled stream of 111000, 36 jumps
+   calls inside the loops (5 rules x 111000 cycles): none; float pivot against exact count, largest |ln H gap| 4.43e-13
+   F0    steady RMS 0.1803; hold share 0.000 (bill 1.000 bits); recovery at 1, 5, 10 decades 94, 303, 564; trade 18.34
+   B8    steady RMS 0.1771; hold share 0.055 (bill 1.253 bits); recovery at 1, 5, 10 decades 93, 302, 562; trade 17.65
+   B2    steady RMS 0.1645; hold share 0.217 (bill 1.538 bits); recovery at 1, 5, 10 decades 94, 306, 576; trade 15.59
+   W2    steady RMS 0.1439; hold share 0.687 (bill 1.209 bits); recovery at 1, 5, 10 decades 144, 374, 646; trade 13.38
+   F0/2  steady RMS 0.1303; hold share 0.000 (bill 1.000 bits); recovery at 1, 5, 10 decades 192, 615, 1136; trade 19.28
+   T1 W2 < B2 < F0 in steady RMS: True (B8 below F0, reported); W2/F0 0.798 (law 0.809)
+   T2 trade W2/F0/2 0.694 (< 1), B2/F0/2 0.809 (< 1), F0/2 / F0 1.051 (0.904-1.091): True; over F0: F0 1.000, B8 0.962, B2 0.850, W2 0.729, F0/2 1.051
+KiDS G9: rows 0-599999 sha256 91d89ea8ed066e7e82c436ce087f96c3369adda29ede7aa97226111687290020
+KiDS: kept 598791 (weight > 0, fitclass = 0), 1130 dropped for an exact 0; 597661 slopes |e2/e1|
+
+=== KiDS G9: 597661 slopes, median m = 1.001879; one shuffled stream of 111000, 36 jumps
+   calls inside the loops (5 rules x 111000 cycles): none; float pivot against exact count, largest |ln H gap| 4.82e-13
+   F0    steady RMS 0.1842; hold share 0.000 (bill 1.000 bits); recovery at 1, 5, 10 decades 84, 305, 569; trade 19.30
+   B8    steady RMS 0.1804; hold share 0.054 (bill 1.248 bits); recovery at 1, 5, 10 decades 82, 306, 569; trade 18.52
+   B2    steady RMS 0.1685; hold share 0.215 (bill 1.536 bits); recovery at 1, 5, 10 decades 88, 308, 576; trade 16.34
+   W2    steady RMS 0.1507; hold share 0.685 (bill 1.213 bits); recovery at 1, 5, 10 decades 136, 385, 648; trade 14.71
+   F0/2  steady RMS 0.1297; hold share 0.000 (bill 1.000 bits); recovery at 1, 5, 10 decades 184, 615, 1138; trade 19.14
+   T1 W2 < B2 < F0 in steady RMS: True (B8 below F0, reported); W2/F0 0.818 (law 0.809)
+   T2 trade W2/F0/2 0.768 (< 1), B2/F0/2 0.854 (< 1), F0/2 / F0 0.992 (0.904-1.091): True; over F0: F0 1.000, B8 0.959, B2 0.846, W2 0.762, F0/2 0.992
+
+T3: 0 of 69 banded numbers outside their bands
+T1: held
+T2: held
+T3: held (0 out; four or more kill)
+T4: held
+KTA: not killed
+KTB: not killed
+KTC: not killed
+[5 s]

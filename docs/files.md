@@ -1358,3 +1358,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   outcome (a hold band about the pivot, *The Unit Rule*'s odd register), against RTD's bare beam and a finer step on
   LIGO 1258000000, 1245000000 and KiDS. `runs/tob/model.py` (about 10 s, no data) wrote the closed form's check and
   the bands in `model.txt`. Not yet run. SPN "The TOB plan".
+
+  15 Dec 2026 (Tom: "Run tob"): TOB run 1, `runs/tob/tob.py` (about 5 s on the BIT cache) and `runs/tob/run1.txt`:
+  KTA, KTB, KTC not killed, 0 of 69 banded numbers out. The hold band lowers the steady error toward √(δ/2) and beats
+  a finer step at the settle-follow trade (0.69 to 0.77); the finer step changes nothing. Plan Runs, runs §37, SPN
+  "TOB run 1".
