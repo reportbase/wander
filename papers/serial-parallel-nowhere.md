@@ -8347,6 +8347,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   10-decade jumps in 40 to 66 cycles, as the gear; from 1 decade faster than the gear on all three. The trade over the
   gear's, reported only, below 1 everywhere (0.34 to 0.93). No call. A reproduction of the law's numbers; settling
   bought by a slot, following by a gear, the reading ours.
+- **RTD, TOB and BGR in the papers** (15 Dec 2026; Tom: "Update the papers"). No new rule. *Reads and Writes* §5's
+  balance-beam paragraph gains the measured passage (the lock matches the median and follows no jump; a finer step
+  leaves the settle×follow trade unchanged; the hold band, the odd slot, settles toward √(δ/2) and beats it; band with
+  gear settles below both parents and follows as the gear; no call a cycle), kept a candidate and a picture (R1654).
+  `papers/unit-rule.md` gains "Tested since: the side bit, the odd slot and the gear" before the BTL block, tying the
+  runs to §5's side bit, "reading is seeking", the odd register and "levels instead". The physics paper §13.2 gains a
+  row, "Setting the next pivot in real time", kind N. Whether the read is three slots and the write one bit stays open
+  for Tom; no K = 3 ruling.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

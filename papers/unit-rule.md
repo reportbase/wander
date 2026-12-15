@@ -294,6 +294,38 @@ Every larger figure was levels in disguise, a handicapped baseline, or a surrend
 costs information about the stream, and when that information is wrong the cost is paid in the worst look, the clip
 count and the certificate.
 
+### Tested since: the side bit, the odd slot and the gear, RTD, TOB and BGR
+
+*Added 15 December 2026 (Tom: "Update the papers"). Run here, each with its predictions written first and every band
+from the Cauchy law alone: `plans/rtd-plan.md`, `plans/tob-plan.md`, `plans/bgr-plan.md`, `runs/rtd/`, `runs/tob/`,
+`runs/bgr/`, SPN "RTD run 1" to "BGR run 1". The data are BIT's slopes: LIGO 1258000000 and 1245000000, one detector's
+whitened strain against the other's, and KiDS G9, a galaxy's two ellipticity components.*
+
+- **The side bit ([§7]; §5, "The side bit").** A hold stepped toward the short side settles on the median, measured on
+  real streams: with the step halved as the flips double, one register came within 3 to 9% of the full record's median
+  (LIGO 1.030 and 1.038, KiDS 1.056 and 1.091 of its error at 10,000 shuffled looks) and reached the level from five
+  decades off in 20 to 26 looks. A carried log mean matched the median within the law's spread; run 1's narrower band for it was
+  killed, run 2's was not.
+- **Reading is seeking ([§7]; §5, "The corner follows the focus").** The same lock followed none of 36 jumps on any
+  stream: its step had shrunk to nothing, so its hold no longer moved, and a hold that does not move is not reading.
+  The drift lemma, measured.
+- **The odd slot ([§8]; "Odd and even K" above).** A one-bit beam is an even register and moves every look; its steady
+  error, √(πδ/4) for a step δ, is the twitch [§8] names. Given a band about the hold in which it holds (a third
+  outcome, the level for *nothing changed*), its steady error at the same step fell toward √(δ/2), the limit set by
+  the Cauchy's tail index (0.80 to 0.82 of the bare beam's on three streams, the law 0.809).
+- **Levels instead ([§10]).** A finer step settled closer and followed a jump more slowly in the same proportion:
+  steady variance times recovery stayed at 0.99 to 1.06 of the coarser step's. The odd slot lowered it to 0.73 to 0.76
+  and beat the finer step by 0.69 to 0.77. Here levels did not buy what one slot did.
+- **The tailored step with the slot.** The gear of the item above with the band, a hold leaving the gear as it was,
+  settled below both (0.095 to 0.115 in ln, the gear 0.124 to 0.135, the band 0.147 to 0.154) and caught five and ten
+  decades in 40 to 66 looks, as the gear. A hold that broke the gear's run settled closer still and caught one decade
+  slowly.
+- **Exact records.** Every step a power of two of one grain, so every record, the gear's included,
+  sums exactly: each hold matched its exact count of steps to 5·10⁻¹³. No transcendental call a look.
+
+About 220 numbers were banded across runs 2 of RTD, TOB and BGR; 2 fell out, each by a whisker. A reproduction of what
+the law predicts; the rules are classical (a dead zone, a run rule, Robbins–Monro, Kesten).
+
 ### Tested since: the tailored step after a jump, BTL runs 1–3
 
 *Added 14 December 2026 (Tom: "should we update the unit rule papaer"). Run here, each with its predictions written
