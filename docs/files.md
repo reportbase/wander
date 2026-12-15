@@ -1420,3 +1420,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   key rows), the physics paper §13.1 (K against N) and §13.2 (HLR in the tail-index row; a WRI row), the unit-rule
   paper (HLR), essay 42 §7 and essay 37 §6, the essays' README and `essays.html`; SPN "R1656–R1658 and HLR in the
   papers and essays".
+
+  15 Dec 2026 (Tom: "yes, do the wording fixes then write the digit plan"): the TIX and HLR tail reading reworded as a
+  writer's carried moment (the pivots' variance in six running sums) in the runs file, the unit-rule paper, the
+  physics paper §13.2, part 1 and essay 42; KAL's instrument "keeps", not "learns"; SPN "The meters reworded".
