@@ -2662,7 +2662,8 @@ whole can ask. The contrast is not small against large (Hill's estimator also ke
 alone, with no total, against needing the whole. Along that axis K is a trade-off (R1662): small K exact and holding
 little per sweep, large K holding more per sweep at roots and about 0.234 K² parts, K without bound the continuous
 angle, N geometry itself; whatever K, one read leaves one bit (R1660), and reads are synthesized into writes, log₂ K
-reads to a write of K slots (R1664).
+reads to a write of K slots (R1664). The DHV is a synthesis of reads too, of the other kind: a write stops at K slots
+and stays K geometry, the DHV joins every read into one sphere and makes N geometry (R1667).
 
 ### 13.2 The seams found
 

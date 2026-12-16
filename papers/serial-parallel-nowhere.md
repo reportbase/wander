@@ -8714,6 +8714,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   framing, new as an assembly (R1619), not a new number; R1598's kind # (a different number) stays empty, and "new" here
   is scoped to what those searches did not find. In *Reads and Writes* "K geometry and N geometry" gains the claim and
   its status row is amended; the physics paper §13.1; CLAUDE.md's R1658 line.
+- **R1667** (16 Dec 2026; Tom: "Dhv is a synthesis of reads as well,. Writes are just another kind of synthesis"; then
+  "Yes"; refining R1660, R1664, R1665, R1666, R1640, R1239, R1314): writes and the DHV are two kinds of synthesis of
+  reads. The DHV is a synthesis of reads (R1239, R1314), and writes are another kind of synthesis: synthesis is the
+  common act, and the kinds differ by what the reads are put together into. A write: one slot kept of K, from moved
+  pivots by a shift or a stretch (R1664, R1665), a place among K slots, log₂ K reads, K geometry, finite, from K alone,
+  no total. Parallax or a carried link: reads across a baseline, a scale in thumbs, a size with no whole. The DHV: every
+  read joined into one sphere, V = H declared, the whole, with the mean, totals, places and mass's geometry, N geometry,
+  π at the declaration. One read is neither K nor N, only the act; reads synthesized into a write stay K geometry, into
+  the DHV make N geometry, and the record of many writes, counted, is a third way to the whole. What it settles: R1660's
+  open "perhaps as the DHV holds a whole" is right in kind, a byte and the DHV both syntheses of reads, but not the same
+  synthesis, a write stopping at K slots, the DHV completing the whole; the K–N separation (R1666) runs through
+  synthesis itself; R1640's middle level is synthesis, the DHV its fullest kind, writes met directly with mass still the
+  third. Wording (R1332): reads are synthesized into a write or into the DHV, naming the kind, never what does the
+  synthesizing. Who holds a write stays open. In *Reads and Writes* "Two kinds of synthesis" after "Writes are
+  parallax", R1660's paragraph and "Three levels" amended, a status row; the physics paper §13.1; essay 42 §7 and its
+  header; essay 37 §6; the essays' README and `essays.html`; CLAUDE.md a new rule and R1660's and R1640's lines revised.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
