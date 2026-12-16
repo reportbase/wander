@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A byte from eight reads</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap">
+<style>
+  :root { --bg: #0e0e13; --line: #2a2a36; --dim: #8a8a9a; --bright: #ecebf2; --gold: #e3c33b; --blue: #6fa8ff }
+  html, body { margin: 0; background: var(--bg); color: var(--bright); font: 13px/1.45 'DM Mono', ui-monospace, monospace }
+  main { max-width: 900px; margin: 0 auto; padding: 12px 16px 24px }
+  h1 { font-size: 15px; font-weight: 500; margin: 4px 0 6px }
+  h2 { font-size: 13px; font-weight: 500; margin: 14px 0 2px }
+  p { color: var(--dim); margin: 4px 0 8px }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 }
+  button, input { font: inherit; color: var(--bright); background: #1d1d27; border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px }
+  input { width: 9em }
+  canvas { display: block; width: 100%; height: 150px; touch-action: none }
+  .bits { display: flex; gap: 6px; align-items: center; margin: 4px 0 }
+  .bit { width: 26px; height: 26px; border: 1px solid var(--line); border-radius: 5px; display: grid; place-items: center }
+  .bit.on { border-color: var(--gold); color: var(--gold) }
+  .gold { color: var(--gold) } .blue { color: var(--blue) }
+  #say { min-height: 3em; white-space: pre-wrap }
+</style>
+</head>
+<body>
+<main>
+<h1>A byte from eight reads</h1>
+<p>One read writes one bit: which side of the corner the paint lies. A byte is eight reads put together, as parallax
+puts reads from several pivots together. There are two ways to move between reads. Both land on the same byte, bit for
+bit: the slot among 256 equal-heat slots that a K = 256 read would name.</p>
+<div class="bar">
+  <button id="draw">new slope</button>
+  <label>s = <input id="s" inputmode="decimal"></label>
+  <button id="step">read</button>
+  <button id="play">play</button>
+  <button id="reset">reset</button>
+</div>
+
+<h2><span class="gold">Parallax</span>: the pivot moves</h2>
+<p>The paint stays put. Each read is made from a new pivot whose corner is the middle, in heat, of the slot the bits so
+far have kept. The 255 corners are the stage's own, the same for every value, each had from its two neighbours by one
+square root.</p>
+<canvas id="cp"></canvas>
+<div class="bits" id="bp"></div>
+
+<h2><span class="gold">Handover</span>: the paint moves</h2>
+<p>The corner stays at s = 1. After each read the write lays the kept half over the whole sweep again:
+s ↦ 2s/(1 − s²) below the corner, s ↦ ½(s − 1/s) above it. Rational: no root, nothing but arithmetic.</p>
+<canvas id="ch"></canvas>
+<div class="bits" id="bh"></div>
+
+<div id="say"></div>
+<p>Drawn on the chord, the read's own frame: home on the left (s = 0), the horizon on the right (s → ∞), the corner in
+the middle, each slope at v = s/(1 + s). The ticks are the equal-heat edges of the reads made so far, the faint curve the heat on the chord, 1/(h² + v²). The
+run behind this page, on LIGO and KiDS slopes, is BYS (<code>plans/bys-plan.md</code>).</p>
+</main>
+<script>
+// A BYTE FROM EIGHT READS (16 Dec 2026; Tom: "Can we show how to create a bytes as a synthesis of reads, similar to
+// parallax", then "Yes , both"). R1660: one sweep writes one bit; a byte is a synthesis of eight. Two routes, one byte
+// (BYS): parallax moves the pivot (corners by roots, a table fixed by the stage), the handover moves the paint (the
+// doubling map on slopes, R1649, rational). The drawing is on the chord, v = s/(1 + s): no angle anywhere (R1577).
+const $ = id => document.getElementById(id);
+// the 255 corners, built level by level from their neighbours by roots: middle of (a, b) = (a·r_b + b·r_a)/(r_a + r_b),
+// of (a, ∞) = a + r_a, with r = √(1 + t²)
+const E = new Array(257), Rr = new Array(257);
+E[0] = 0; Rr[0] = 1; E[256] = Infinity; Rr[256] = Infinity;
+for (let st = 256; st > 1; st >>= 1) for (let a = 0; a < 256; a += st) {
+  const b = a + st, m = E[b] === Infinity ? E[a] + Rr[a] : (E[a] * Rr[b] + E[b] * Rr[a]) / (Rr[a] + Rr[b]);
+  E[a + st / 2] = (a + st / 2 === 128) ? 1 : m; Rr[a + st / 2] = Math.sqrt(1 + m * m);
+}
+const chord = s => s === Infinity ? 1 : s / (1 + s);
+let s0 = 0.7, k = 0, timer = null;
+const P = { lo: 0, bits: [] }, H = { s: s0, bits: [], trail: [] };
+function reset() {
+  k = 0; P.lo = 0; P.bits = []; H.s = s0; H.bits = []; H.trail = [s0];
+  $('s').value = +s0.toPrecision(6); draw();
+}
+function read() {
+  if (k >= 8) return;
+  const st = 128 >> k;
+  const bp = s0 >= E[P.lo + st] ? 1 : 0;           // parallax: the pivot's corner; a value on a corner goes up
+  P.bits.push(bp); P.lo += bp * st;
+  const bh = H.s >= 1 ? 1 : 0;                       // handover: the corner fixed at 1
+  H.bits.push(bh);
+  H.s = bh ? 0.5 * (H.s - 1 / H.s) : (H.s * H.s === 1 ? Infinity : 2 * H.s / (1 - H.s * H.s));
+  if (!isFinite(H.s) || H.s < 0) H.s = H.s < 0 ? 0 : Infinity;
+  H.trail.push(H.s); k++; draw();
+}
+function sizeCanvas(c) {
+  const d = devicePixelRatio || 1, w = c.clientWidth, h = c.clientHeight;
+  if (c.width !== w * d) { c.width = w * d; c.height = h * d; }
+  const g = c.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, w, h); return [g, w, h];
+}
+function axis(g, w, y) {
+  g.strokeStyle = '#2a2a36'; g.lineWidth = 2; g.beginPath(); g.moveTo(16, y); g.lineTo(w - 16, y); g.stroke();
+  g.fillStyle = '#8a8a9a'; g.font = '11px DM Mono, monospace'; g.textAlign = 'center';
+  g.fillText('home', 16 + 12, y + 30); g.fillText('horizon', w - 16 - 24, y + 30); g.fillText('corner', w / 2, y + 30);
+  // the heat on the chord, 1/(h² + v²): 1 at the ends, 2 at the corner
+  g.strokeStyle = 'rgba(111,168,255,0.35)'; g.lineWidth = 1; g.beginPath();
+  for (let i = 0; i <= 200; i++) { const v = i / 200, hh = 1 - v, x = 16 + v * (w - 32), yy = y - 18 * (1 / (hh * hh + v * v)) - 6;
+    i ? g.lineTo(x, yy) : g.moveTo(x, yy); }
+  g.stroke();
+}
+const X = (w, s) => 16 + chord(s) * (w - 32);
+function marks(g, w, y, list, col) {
+  g.strokeStyle = col; g.lineWidth = 1;
+  for (const s of list) { const x = X(w, s); g.beginPath(); g.moveTo(x, y - 6); g.lineTo(x, y + 6); g.stroke(); }
+}
+function dot(g, x, y, col, r = 5) { g.fillStyle = col; g.beginPath(); g.arc(x, y, r, 0, 2 * Math.PI); g.fill(); }
+function drawP() {
+  const [g, w, h] = sizeCanvas($('cp')); const y = h - 50; axis(g, w, y);
+  const span = 256 >> k, a = P.lo, b = P.lo + span;   // the slot kept so far
+  g.fillStyle = 'rgba(227,195,59,0.18)'; g.fillRect(X(w, E[a]), y - 10, X(w, E[b]) - X(w, E[a]), 20);
+  const shown = []; for (let j = 0; j < k; j++) { const st = 128 >> j; for (let c = st; c < 256; c += 2 * st) shown.push(E[c]); }
+  marks(g, w, y, shown, 'rgba(236,235,242,0.25)');
+  if (k < 8) { const c = E[P.lo + (128 >> k)]; g.strokeStyle = '#e3c33b'; g.lineWidth = 2;
+    g.beginPath(); g.moveTo(X(w, c), y - 14); g.lineTo(X(w, c), y + 14); g.stroke(); dot(g, X(w, c), y - 18, '#e3c33b', 3); }
+  dot(g, X(w, s0), y, '#6fa8ff');
+}
+function drawH() {
+  const [g, w, h] = sizeCanvas($('ch')); const y = h - 50; axis(g, w, y);
+  g.strokeStyle = '#e3c33b'; g.lineWidth = 2; g.beginPath(); g.moveTo(w / 2, y - 14); g.lineTo(w / 2, y + 14); g.stroke();
+  H.trail.forEach((s, i) => { if (i < H.trail.length - 1) dot(g, X(w, s), y, 'rgba(111,168,255,0.25)', 3); });
+  dot(g, X(w, H.s), y, '#6fa8ff');
+}
+function bitsRow(el, bits) {
+  el.innerHTML = '';
+  for (let i = 0; i < 8; i++) { const d = document.createElement('div'); d.className = 'bit' + (bits[i] ? ' on' : '');
+    d.textContent = i < bits.length ? bits[i] : '·'; el.appendChild(d); }
+}
+function draw() {
+  drawP(); drawH(); bitsRow($('bp'), P.bits); bitsRow($('bh'), H.bits);
+  const same = P.bits.every((b, i) => b === H.bits[i]);
+  let t = k === 0 ? 'Press read: one read, one bit.' : `${k} read${k > 1 ? 's' : ''}, ${k} bit${k > 1 ? 's' : ''}: ` +
+    (same ? 'the two routes agree, bit for bit.' : 'the routes differ here (a slope on a corner, rounded).');
+  if (k === 8) { const byte = P.lo; t += `\nThe byte: ${byte} (${byte.toString(2).padStart(8, '0')}), the slot of ${256} equal-heat slots that holds s.` +
+    `\nParallax paid one square root a corner, 255 in all, once for every value; the handover paid none.`; }
+  $('say').textContent = t;
+}
+function cauchy() {                                  // a slope from a point even in the disc: |x/y|, no angle needed
+  let x, y; do { x = 2 * Math.random() - 1; y = 2 * Math.random() - 1; } while (x * x + y * y > 1 || y === 0);
+  return Math.abs(x / y);
+}
+$('draw').onclick = () => { stop(); s0 = cauchy(); reset(); };
+$('s').onchange = () => { const v = parseFloat($('s').value); if (v >= 0) { stop(); s0 = v; reset(); } };
+$('step').onclick = () => { stop(); read(); };
+$('reset').onclick = () => { stop(); reset(); };
+function stop() { if (timer) { clearInterval(timer); timer = null; $('play').textContent = 'play'; } }
+$('play').onclick = () => {
+  if (timer) return stop();
+  if (k >= 8) reset();
+  $('play').textContent = 'pause'; timer = setInterval(() => { read(); if (k >= 8) stop(); }, 700);
+};
+addEventListener('resize', draw);
+const q = new URLSearchParams(location.search);
+if (q.has('s')) { const v = parseFloat(q.get('s')); if (v >= 0) s0 = v; }
+reset();
+if (q.get('play') === '1') $('play').click();
+</script>
+</body>
+</html>

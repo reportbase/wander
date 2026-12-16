@@ -1486,3 +1486,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the reader after the thumb, with its packing; the trade-off along the K–N axis), essay 37 §6 (K the reader's to
   adjust), essay 42 §7 (a paragraph on the trade-off and the reader's settings, the header to R1663), the essays'
   README and `essays.html`.
+
+  16 Dec 2026 (Tom: "Can we show how to create a bytes as a synthesis of reads, similar to parallax"; then "Yes ,
+  both"): BYS, a byte as a synthesis of reads. `plans/bys-plan.md` (predictions first), `runs/bys/bys.py` and
+  `run1.txt` (none killed: parallax, the pivot moved by a table of 255 corners from roots, and the handover, the paint
+  moved by the doubling map exact in integers, give the same byte and bits on every LIGO and KiDS slope), runs §44,
+  part 1's "A sweep leaves a bit" paragraph and row, SPN "BYS run 1". The page `byte-synthesis.html` shows both routes
+  on the chord (v = s/(1 + s), no angle), eight reads stepped or played, the bits side by side; `?s=` sets the slope,
+  `?play=1` plays; the corners built in the page by the same root recurrence, the slope drawn as |x/y| from a point
+  even in the disc. Listed in `demos.html` and CLAUDE.md. Probe: 2,000 random slopes, both routes equal to the direct
+  slot, no page errors.
