@@ -179,3 +179,33 @@ A reproduction: a fixed-CDF bucket index on data of another law loses the relati
 length's redundancy, Cover and Thomas §5.4), while an index from a sample loses the sample's chance whatever the law. What
 the run adds is where the two cross on measured streams: below a lean of about 0.045 bits at K = 2¹⁶ and M = 2²⁰, the
 stage's edges win without seeing a value; above it, the sample's.
+
+- **Run 4, first attempt** (16 Dec 2026; `runs/ens/ens4.py`). **Stopped by my code, no verdict.** It set the sample-edge
+  index's edges inside the first segment, which in the d = 2 arm holds 1,040,384 values, fewer than M = 2²⁰. Nothing was
+  counted. The script now keeps each arm's values and counts them in stream order once read, the sample-edge index's
+  sample the arm's first 2²⁰ values across segments, as the plan says. Predictions L1–L3 and kills KL1–KL3 unchanged.
+- **Run 4** (16 Dec 2026; `runs/ens/ens4.py`, `runs/ens/run4.txt`). **None killed**: KL1, KL2, KL3 not killed.
+  - **The stream.** Run 3's 32 segments, none with a gap: 33,292,288 values in the d = 2 arm, 11,097,408 in d = 6.
+  - **L1 held.** The parallax index's shortfall less Miller's stays at the model's lean at every checkpoint, never
+    falling with N:
+    - d = 2: 0.032157 at 2²⁰ to 0.032316 at the whole arm, 0.982 to 1.003 of the model's 0.032286;
+    - d = 6: 0.211812 to 0.216020, 0.975 to 0.994 of 0.217223, leaning under the model by 1 to 2.5%, as FDD's d ≥ 3 did.
+    The segments' own leans run 0.0316 to 0.0370 (d = 2) and 0.2028 to 0.2216 (d = 6).
+  - **L2 held, both halves.**
+    - d = 2: at the whole arm the parallax index falls short 0.033736 against the sample-edge index's 0.043044. The
+      stage's edges win by 1.28 times, without seeing a value.
+    - d = 6: the sample-edge index falls short 0.041006 against the parallax index's 0.218069, so the sample's edges win
+      by 5.3 times. The parallax index leaves slots empty (the least load 0 at every checkpoint): F(6, 6)'s totals
+      gather at the corner and leave the far slots unpainted.
+  - **L3 held.** No address in either arm differs from the edge search (none lies on an edge). The lean changed how the
+    slots fill, never where a value goes.
+  - **What it shows.** With the paint off the stage, K geometry pays the paint's relative entropy to the stage, exactly
+    and for ever: the shortfall floors at the lean, not at chance, and no N lowers it. An index balanced on a sample pays
+    its sample's chance whatever the paint. The crossing is where the lean equals that chance: about 0.045 bits at
+    K = 2¹⁶ and M = 2²⁰, measured here on each side, d = 2 below it and d = 6 above.
+    The stage's index still needs no value to set its edges, and its addresses stay exact and in order. What it gives up
+    on a leaning stream is balance, not place. A reading taken as a direction (run 3, d = 0) leans by nothing, and there
+    the stage wins by 61 times.
+  - A reproduction: a code fitted to one law and used on another loses the relative entropy between them (Cover and
+    Thomas §5.4), and an index from a sample loses its sample's chance. The crossing, measured on one stream read three
+    ways, is the run's own.

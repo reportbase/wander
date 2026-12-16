@@ -1614,3 +1614,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   1 (a sentence in "Writes are parallax" after PIW's and a status row), the physics paper §13.1, the parallax paper (a
   "16 December, at the end" iteration), essay 16 (a "Since (16 December 2026), last" note), essay 42 §7 (a paragraph and
   the header), the essays' README (rows 16, 42) and `essays.html` (entries 16, 42).
+
+  16 Dec 2026 (Tom: "yes, write it and run it"): ENS run 4, a stream that leans. `runs/ens/ens4.py`, `run4.txt`: run
+  3's segments read as FDD's ratios of totals (d = 2, 6). A first attempt stopped by my code; then none killed. The
+  parallax index floors at the paint's lean (the model's to 2.5%); the stage's edges beat a sample's below the sample's
+  chance (d = 2, 1.28 times) and lose above it (d = 6, 5.3 times). SPN "ENS run 4". Not yet in the papers or essays. No page.

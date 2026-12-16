@@ -8834,6 +8834,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   case is still to run. A reproduction (bucket sort with a known distribution against one from a sample). In *Reads and
   Writes* a sentence after PIW's and a status row; runs §51; the physics paper §13.1, the parallax paper, essays 16 and
   42. No new rule.
+- **ENS run 4** (16 Dec 2026; Tom: "yes, write it and run it", the stream that leans; `plans/ens-plan.md`,
+  `runs/ens/ens4.py`, `run4.txt`). Predictions from F(d, d) alone before the run (the lean at 2¹⁶ edges, 0.032286 bits
+  for d = 2 and 0.217223 for d = 6). A first attempt stopped by my code (the sample-edge index's sample set inside one
+  segment); then none killed, on run 3's 32 segments read as FDD's ratios of totals. The parallax index's shortfall less
+  Miller's stays at the paint's lean at every N (0.98 to 1.00 of the model for d = 2, 0.975 to 0.994 for d = 6). Below
+  the sample's chance (about 0.045 bits at K = 2¹⁶, M = 2²⁰) the stage's edges win (d = 2, 1.28 times); above it the
+  sample's edges win (d = 6, 5.3 times). Addresses exact in both. K geometry gives up balance, not place, on a leaning
+  stream. A reproduction (Cover and Thomas §5.4, a code fitted to the wrong law); the crossing measured on one stream
+  read three ways is the run's own. Not yet in *Reads and Writes* or the essays. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
