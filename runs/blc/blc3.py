@@ -3,7 +3,7 @@
 Hunt & Reffert 2023. Run from the repository's root:  python3 runs/blc/blc3.py"""
 import os, math, time, hashlib, ast
 import numpy as np
-import pandas as pd
+import pandas
 HERE = os.path.dirname(os.path.abspath(__file__)); C = os.environ.get("BLC_CACHE", "/tmp/blc-cache")
 # take run 2's route from blc2.py itself: its definitions up to the cluster list, nothing re-typed
 src = open(os.path.join(HERE, "blc2.py")).read(); mod = ast.parse(src)
@@ -15,8 +15,16 @@ route2, bearing_slot, address = ns["route2"], ns["bearing_slot"], ns["address"]
 T0 = time.time(); out = []
 def say(*a):
     s = " ".join(str(x) for x in a); print(s, flush=True); out.append(s)
-SHA = {}   # filled from fetch3.py's printout
-for f, h in SHA.items(): assert hashlib.sha256(open(f"{C}/{f}", "rb").read()).hexdigest() == h, f
+SHA = {"ic2602-gaia.csv": "888c41d6c8528c19f19af4bf046954cf8d780c783e73c4fa023845e6e2dc455a",
+       "ic2602-hr.tsv": "c556dd449a38bb026690ae8e02fecd7c68100764217aea2d52b8f4ce510baf79",
+       "ic2391-gaia.csv": "ec147b3274f5ca7ef90acf27c0fb7a4f122b55c12a0cb8ec8689b21bb8a60a57",
+       "ic2391-hr.tsv": "f90b3fd06cfc7ee7ce2c4b5fedb24629c98e7821bcd18bb69ceb2e9a5f743ed8",
+       "ngc2516-gaia.csv": "54f51fdb734cf8a2b1bbe12f6612f0666d90f92a85a3cd4c828ef2046464bac5",
+       "ngc2516-hr.tsv": "a4e996b90652b7b0322821b354cb8a48c83f4f7c4b9bdadd516bd42eab2e9068"}
+ONLY = os.environ.get("BLC3_ONLY")          # a preview of some clusters while the rest are fetched; run3.txt only from the whole run
+for f, h in SHA.items():
+    if ONLY and f.split("-")[0] not in ONLY.split(","): continue
+    assert hashlib.sha256(open(f"{C}/{f}", "rb").read()).hexdigest() == h, f
 CL = [("IC 2602", "a", "ic2602", (-17.77501877, 10.66920596), 6.60033095),
       ("IC 2391", "b", "ic2391", (-24.79695243, 23.26721701), 6.62159912),
       ("NGC 2516", "c", "ngc2516", (-4.63356801, 11.22568623), 2.42715498),
@@ -24,7 +32,8 @@ CL = [("IC 2602", "a", "ic2602", (-17.77501877, 10.66920596), 6.60033095),
 say("BLC run 3: run 2's route frozen, blind on four clusters (plans/blc-plan.md)")
 kills = []
 for name, x, key, (pa, pd), phr in CL:
-    g = pd.read_csv(f"{C}/{key}-gaia.csv")                    # pandas for speed: the cones near the plane hold millions
+    if ONLY and key not in ONLY.split(","): continue
+    g = pandas.read_csv(f"{C}/{key}-gaia.csv")                    # pandas for speed: the cones near the plane hold millions
     hr = {}
     for ln in open(f"{C}/{key}-hr.tsv"):
         p = ln.split("\t")
@@ -61,4 +70,4 @@ for name, x, key, (pa, pd), phr in CL:
 say("")
 for k, v in kills: say(f"{k}: {'KILLED' if v else 'not killed'}")
 say(f"[{time.time() - T0:.0f} s]")
-open(os.path.join(HERE, "run3.txt"), "w").write("\n".join(out) + "\n")
+if not ONLY: open(os.path.join(HERE, "run3.txt"), "w").write("\n".join(out) + "\n")
