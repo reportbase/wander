@@ -2679,6 +2679,15 @@ speed and reading again held the cluster at the corner: 96% of Babusiaux et al.'
 caught falling from 381 to 63. The members' tangential speed came out at 31.90 km/s against 32.02, their speed scaling
 with their parallax (slope 0.81), the classical moving-cluster method reproduced. A read, a write that moves the pivot,
 and a read again is one cycle, and the cycle is how a reader with one thumb comes to hold a thing at its corner.
+The bearings carry a geometry of their own (HYC). The Hyades' members' great circles of motion, each a direction with no
+scale, meet at one convergent point, found from bearings alone at (97.29°, +6.97°); the DHV's route, every star placed
+by its parallax before the mean velocity is taken, points 0.15° from it. One bridge to amounts, each star's radial
+velocity, then gives every distance, ϖ = 4.74 μ / (v_r tan λ), tan λ a slope from the point: Gaia's parallaxes to 0.7%
+in the median and 2% star by star, the space speed 46.32 against 46.43 km/s, the cluster at 46.2 against 46.6 pc. The
+one trend left, the brightest stars about 1% far, is the size of the radial velocities' own shifts (gravitational
+redshift, convection): it sits in the bridge, not the geometry. One read has no scale, and scale enters by a named
+bridge (R1635); here the read holds the motion's whole shape and one measured speed carries it to distance. A
+reproduction (the convergent-point method, Boss 1908).
 
 ### 13.2 The seams found
 
