@@ -1518,3 +1518,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   times"): R1666, the separation of K geometry from N geometry is what is new, a framing resting on the searches
   already made, not a new number. In SPN, part 1 ("K geometry and N geometry" and its status row), the physics paper
   §13.1, CLAUDE.md's R1658 line (with "don't propose searching it again").
+
+  16 Dec 2026 (Tom: "Update the papers and essays"): R1666 carried out: the physics paper §13.4 (what is new is the
+  axis, not a number), essay 37 §6 (a paragraph), essay 42 §7 (the vantages paragraph), essay 16 (a "Since (16
+  December 2026)" note in §14), the essays' README (rows 16, 37, 42) and `essays.html` (entries 16, 37, 42).
