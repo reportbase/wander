@@ -1,0 +1,46 @@
+PBY run 1: parallax organizes bytes (plans/pby-plan.md)
+
+P1 depth 16: all 65,535 corners built by the recurrence (65535 roots, 0 calls): worst 7.72 ulps from 40-digit tan(j*pi/2^17) [1 s]
+
+=== LIGO 1245000000: 2080768 slopes
+   parallax, 24 reads a slope: 2.67 s, 24 roots a slope, 0 transcendental calls (numpy's sort: 0.03 s)
+P1 depth 24: 750883 distinct corners met by 100,000 random slopes: worst 11.37 ulps [11 s]
+   n = 8: P2 addresses differing from the reference: 0 (off the edges 0); within 1e-13 of an edge 0 (ties at 1: 0); 40-digit rechecks 5
+          reported: float64 handover's addresses differing from the reference: 0
+          P4 shortfall 8.784e-05 bits; Miller's 8.840e-05 (ratio 0.99); loads max/mean 1.035, min/mean 0.971, empty 0
+          reported rival, equal steps in s: shortfall 7.996e+00; max/mean 255.9, empty 214
+          reported rival, equal steps in ln s: shortfall 2.115e+00; max/mean 8.7, empty 19
+          reported rival, the data's quantiles: shortfall 0.000e+00; max/mean 1.0, empty 0
+   n = 16: P2 addresses differing from the reference: 0 (off the edges 0); within 1e-13 of an edge 0 (ties at 1: 0); 40-digit rechecks 5
+          reported: float64 handover's addresses differing from the reference: 0
+          P4 shortfall 2.284e-02 bits; Miller's 2.272e-02 (ratio 1.01); loads max/mean 1.858, min/mean 0.346, empty 0
+          reported rival, equal steps in s: shortfall 1.542e+01; max/mean 60846.0, empty 64862
+          reported rival, equal steps in ln s: shortfall 2.130e+00; max/mean 10.4, empty 32314
+          reported rival, the data's quantiles: shortfall 1.349e-04; max/mean 1.0, empty 0
+   n = 24: P2 addresses differing from the reference: 0 (off the edges 0); within 1e-13 of an edge 1 (ties at 1: 0); 40-digit rechecks 2
+          reported: float64 handover's addresses differing from the reference: 0
+   P3 decreases of the 24-bit address over the sorted stream: 0; sort by address then within the slot equals numpy's: True (0.28 s)
+
+=== KiDS G9: 597661 slopes
+   parallax, 24 reads a slope: 0.49 s, 24 roots a slope, 0 transcendental calls (numpy's sort: 0.01 s)
+   n = 8: P2 addresses differing from the reference: 0 (off the edges 0); within 1e-13 of an edge 553 (ties at 1: 553); 40-digit rechecks 553
+          reported: float64 handover's addresses differing from the reference: 0
+          P4 shortfall 6.744e-04 bits; Miller's 3.078e-04 (ratio 2.19); loads max/mean 1.274, min/mean 0.950, empty 0
+          reported rival, equal steps in s: shortfall 7.777e+00; max/mean 250.2, empty 117
+          reported rival, equal steps in ln s: shortfall 1.507e+00; max/mean 6.1, empty 1
+          reported rival, the data's quantiles: shortfall 4.897e-08; max/mean 1.0, empty 0
+   n = 16: P2 addresses differing from the reference: 0 (off the edges 0); within 1e-13 of an edge 553 (ties at 1: 553); 40-digit rechecks 553
+          reported: float64 handover's addresses differing from the reference: 0
+          P4 shortfall 1.062e-01 bits; Miller's 7.910e-02 (ratio 1.34); loads max/mean 60.639, min/mean 0.000, empty 50
+          reported rival, equal steps in s: shortfall 1.023e+01; max/mean 4778.9, empty 62165
+          reported rival, equal steps in ln s: shortfall 1.584e+00; max/mean 60.9, empty 27082
+          reported rival, the data's quantiles: shortfall 2.412e-02; max/mean 60.6, empty 352
+   n = 24: P2 addresses differing from the reference: 0 (off the edges 0); within 1e-13 of an edge 553 (ties at 1: 553); 40-digit rechecks 553
+          reported: float64 handover's addresses differing from the reference: 0
+   P3 decreases of the 24-bit address over the sorted stream: 0; sort by address then within the slot equals numpy's: True (0.09 s)
+
+KPA: not killed
+KPB: not killed
+KPC: not killed
+KPD: not killed
+[33 s]

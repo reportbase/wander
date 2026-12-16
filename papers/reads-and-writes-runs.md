@@ -1180,3 +1180,19 @@ first.
   - The cost parts as the routes do: parallax pays its roots once, in a table the stage fixes, then compares (0.4 s for
     LIGO); the handover pays nothing but arithmetic per value (195 s exact in integers). A reproduction; the reading is
     the series'.
+
+## 45. Parallax organizes bytes (PBY run 1)
+
+`plans/pby-plan.md`, `runs/pby/pby.py`, `runs/pby/run1.txt`; SPN "PBY run 1". Predictions first.
+
+- Run 1 (16 Dec 2026, Tom: "Let's the put the parallax to work organizing bytes."): **none killed**.
+  - BYS's parallax carried on past one byte: 24 reads a slope, each from a moved pivot, the slot's edges and their
+    roots carried, the next corner their middle in heat by one root; no table, no call. The corners lie within 7.72
+    ulps of tan(jπ/2¹⁷) at depth 16 (all 65,535) and 11.37 at depth 24 (750,883 met).
+  - On LIGO (2,080,768 slopes) and KiDS (597,661) the 8-, 16- and 24-bit addresses are the exact equal-heat slots on
+    every slope; address order is slope order, and address-then-slot sorting is numpy's sort bit for bit.
+  - LIGO fills the slots as evenly as chance allows: its shortfall is Miller's (K − 1)/(2N ln 2) to the percent at one
+    byte and at two, with every edge fixed from K alone. Rivals set from the stream's extremes fall 2 to 8 bits short;
+    the data's quantiles balance but need the whole sorted first. KiDS leans (its 553 ties in one slot). As a sort,
+    no faster than numpy's (2.7 s against 0.03 s); the gain is an index fixed beforehand. A reproduction (a radix tree
+    on the Cauchy CDF); the reading is the series'.
