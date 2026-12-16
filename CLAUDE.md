@@ -107,6 +107,7 @@ In brief (each in full in `docs/files.md`):
 - `pool.html`: **pool from inside**
 - `pool-infinite.html`: **the infinite table**
 - `pool-cycle.html`: **the read–write cycle, on the pool table** (the engine's contacts as cycles, R1620)
+- `byte-synthesis.html`: **a byte from eight reads** (BYS: parallax moves the pivot, the handover the paint; one byte)
 - `ttc.html`: **two engines, one push** (TTC's runs as a page: the pool engine against a DHV referee on the tilt table)
 - `thin.html`, `ladder.html`, `sky.html`: **the physics correspondence**
 - `play-points.html`, `play-resolve.html`, `play-ladder.html`, `play-sky.html`: **gameplay sketches**
