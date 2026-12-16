@@ -8842,7 +8842,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the sample's chance (about 0.045 bits at K = 2¹⁶, M = 2²⁰) the stage's edges win (d = 2, 1.28 times); above it the
   sample's edges win (d = 6, 5.3 times). Addresses exact in both. K geometry gives up balance, not place, on a leaning
   stream. A reproduction (Cover and Thomas §5.4, a code fitted to the wrong law); the crossing measured on one stream
-  read three ways is the run's own. Not yet in *Reads and Writes* or the essays. No new rule.
+  read three ways is the run's own. Carried out the same day (Tom: "Update the papers"): runs §51, part 1's status row
+  and "Writes are parallax", the physics paper §13.1, the parallax paper, essays 16 and 42. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

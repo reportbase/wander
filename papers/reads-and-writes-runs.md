@@ -1294,9 +1294,9 @@ written before the stars were fetched.
     99.02%, 96.51%. Tangential speeds within 0.05 km/s of HR's.
   - Not blind on α Persei; checked on the other two. A count of two parts at once is what a crowded field does not win.
 
-## 51. The parallax index on an endless stream (ENS runs 1 to 3)
+## 51. The parallax index on an endless stream (ENS runs 1 to 4)
 
-`plans/ens-plan.md`, `runs/ens/ens.py`, `runs/ens/run2.txt`, `runs/ens/run3.txt`; SPN "ENS runs 1 to 3". Predictions first.
+`plans/ens-plan.md`, `runs/ens/ens.py`, `runs/ens/run2.txt`, `runs/ens/run3.txt`, `runs/ens/ens4.py`, `runs/ens/run4.txt`; SPN "ENS runs 1 to 3", "ENS run 4". Predictions first.
 
 - Run 1 (16 Dec 2026, Tom: "yes, write it and then run it."): stopped by my code. A segment served with a gap (H1 NaN
   for most of it) gave an empty segment and a division by zero.
@@ -1316,3 +1316,17 @@ written before the stars were fetched.
   - The stream stayed on the stage's corner for 4.5 hours, so it gave the fixed edges no reason to fail; a stream that
     leans from the stage is the harder test. A reproduction (bucket sort with a known distribution against one from a
     sample, Knuth vol. 3, §5.2; the sample's error as Miller's bias); the reading, an index that needs no N, the series'.
+- Run 4 (Tom: "yes, write it and run it"): a stream that leans. A first attempt stopped by my code (the sample-edge
+  index's sample set inside one segment, which in the d = 2 arm holds fewer than 2²⁰ values); then **none killed**.
+  - Run 3's 32 segments read as FDD's ratios of totals, s = (sum of d squares of H)/(sum of d squares of L), F(d, d) for
+    equal-scale normal noise: d = 2, 33,292,288 values; d = 6, 11,097,408. The model's lean at the 2¹⁶ equal-heat edges,
+    from f_d alone and written before the run: 0.032286 bits (d = 2), 0.217223 (d = 6).
+  - The parallax index's shortfall less Miller's floors at the lean at every checkpoint, never falling with N: 0.982 to
+    1.003 of the model for d = 2, 0.975 to 0.994 for d = 6 (under, as FDD's d ≥ 3 leaned under).
+  - Where each wins, at the whole arm: d = 2, the stage's edges 0.033736 against the sample's 0.043044 (1.28 times
+    better, no value seen); d = 6, the sample's edges 0.041006 against the stage's 0.218069 (5.3 times better), the
+    stage's far slots left empty, F(6, 6)'s totals gathered at the corner.
+  - Every address equal to the edge search in both arms: the lean changes how the slots fill, never where a value goes.
+  - The crossing is where the paint's lean equals the sample's chance, about 0.045 bits at K = 2¹⁶ and M = 2²⁰, measured
+    on each side. A reproduction (a code fitted to one law loses the relative entropy on another, Cover and Thomas §5.4);
+    the crossing, measured on one stream read three ways, the run's own.
