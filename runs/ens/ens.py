@@ -1,4 +1,4 @@
-"""ENS run 2 (plans/ens-plan.md): the parallax index on an endless stream. 32 contiguous LIGO segments of 512 s, slope by
+"""ENS run 3 (plans/ens-plan.md): the parallax index on an endless stream. 32 contiguous LIGO segments of 512 s, slope by
 slope in time order, laid into the parallax index (K = 2^16, edges fixed from K alone) and into an index balanced on the
 stream's first 2^20 values. Predictions E1-E4 and kills KE1-KE4 committed before this script.
 
@@ -19,8 +19,8 @@ CACHE = os.environ.get("BIT_CACHE", "/tmp/bit-cache"); DUR = 512; os.makedirs(CA
 G = dict(os=os, np=np, TimeSeries=TimeSeries, CACHE=CACHE, DUR=DUR)
 exec(compile(ast.unparse(ast.Module(body=keep, type_ignores=[])), "fdd.py", "exec"), G)
 
-say("ENS run 2: the parallax index on an endless stream (plans/ens-plan.md)")
-INF = float("inf"); NB = 16; K = 1 << NB; M = 1 << 20; GPS0 = 1245000000; NSEG = 32
+say("ENS run 3: the parallax index on an endless stream (plans/ens-plan.md)")
+INF = float("inf"); NB = 16; K = 1 << NB; M = 1 << 20; GPS0 = 1243394048; NSEG = 32
 
 def parallax(s, nb=NB):
     """PBY's moved pivots: nb reads, each at the middle (in heat) of the slot kept so far, by roots alone."""
@@ -69,9 +69,7 @@ for k in range(NSEG):
     nan_h, nan_l = int(np.isnan(h.value).sum()), int(np.isnan(l.value).sum())
     if nan_h or nan_l:   # (run 2: a segment with a gap is not served; run 1 stopped on one)
         say(f"segment {k:2d} GPS {gps}: a gap (H1 {nan_h}, L1 {nan_l} samples NaN of {len(h.value)}), skipped as not served"); continue
-    if k == 0:
-        assert (sh, sl) == ("9cd4d190c332edb337b0af605204b63cc12c35ea84a1cbc3926491cfb44e09a4",
-                            "9bf16e378db8c3b1c9ab4e432885fb1b02cdc13672d28e5e322d323765034dcb"), "first segment is not FDD's"
+    # (run 3: the stretch chosen from GWOSC's timeline, the longest O3a stretch with both detectors observing; every sha256 recorded)
     Hs, Ls = G["white"](h), G["white"](l); n_ = min(len(Hs), len(Ls)) // 2 * 2
     Hs, Ls = Hs[:n_] / G["iqr"](Hs[:n_]), Ls[:n_] / G["iqr"](Ls[:n_])
     s = np.abs(Ls / Hs)
@@ -128,4 +126,4 @@ kills = {"KE1": bool(KE1), "KE2": ratio_whole < 4, "KE3": share3 < 0.9, "KE4": k
 say("\nKills: " + ", ".join(f"{k} {'KILLED' if v else 'not killed'}" for k, v in kills.items())
     + (f" (KE1 at {KE1})" if KE1 else ""))
 say(f"[{time.time() - T0:.0f} s]")
-open(os.path.join(HERE, "run2.txt"), "w").write("\n".join(out) + "\n")
+open(os.path.join(HERE, "run3.txt"), "w").write("\n".join(out) + "\n")

@@ -94,3 +94,13 @@ Loads are counted at each checkpoint N = 2²⁰, 2²¹, …, 2²⁶ and at the w
   cannot serve is skipped and named") meant a segment with no usable data, and my code read it only as a failed fetch.
 - **Run 2** (to be run; predictions E1–E4 and kills KE1–KE4 unchanged): a segment with any NaN in H1 or L1 is skipped and
   named, as not served. Whether enough segments remain is reported; the checkpoints are counted only up to the N reached.
+- **Run 2** (16 Dec 2026; `runs/ens/ens.py`, `runs/ens/run2.txt`). **Void by my set-up.** The stretch I chose holds one
+  usable segment: segment 0 (2,080,768 slopes, ratio to Miller's 1.01, as PBY); in segments 1 to 6 H1 is NaN (out of
+  observing), and GWOSC serves nothing for 7 to 31. The stream reached 2²⁰, not 2²⁶, so E1 to E3 were not tested. E4 held
+  (0 addresses differing from the edge search). KE2 reads killed in its letter (the sample-edge index 0.02205 against the
+  parallax index's 0.02284), but the rival's edges were taken from half of the same 2 million slopes it was scored on: E2
+  was written for a stream 64 times its sample, which this was not.
+- **Run 3** (to be run; predictions E1–E4 and kills KE1–KE4 unchanged): the stretch chosen from GWOSC's timeline alone,
+  before any slope of it was read: the longest O3a stretch with both H1_DATA and L1_DATA, GPS 1243393026 to 1243509652
+  (32.4 hours); 32 segments of 512 s from GPS 1243394048. A segment with a gap is still skipped and named. The first
+  segment's sha256 check (FDD's segment) does not apply; every segment's sha256s are recorded.
