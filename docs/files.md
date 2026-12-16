@@ -1507,3 +1507,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   §13.2 row now "What a write carries", the BIT account), essays 1 and 16 (a read one bit, a write a synthesis of log₂
   K reads), essay 42 (§2 on the write, §7 a paragraph on BYS's two ways and R1664, the header), the essays' README and
   `essays.html`.
+
+  16 Dec 2026 (Tom: "So writes are paralax"; then "Yes and update the papers and essays"): R1665, writes are parallax:
+  a write reads put together from moved pivots, by a shift (tangent addition, R1595's parallax) or a stretch (the
+  handover, a zoom), a place among K slots, not a scale; the shift checked equal to BYS's moved corner on a million
+  slopes. In SPN, part 1 ("Writes are parallax", "Three levels" amended, a status row), CLAUDE.md (a new rule, R1640's
+  line revised), the physics paper's BIT account, essay 42 §7 and its header, the essays' README and `essays.html`.

@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1664 and the BYS run in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1665 and the BYS run in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -202,6 +202,12 @@ run 1, `byte-synthesis.html`). Tom: "Wow, this seems a clean insight, reads synt
 them"; then "Yes. This fits our entire thesis" (R1664). The read is one fold and leaves one bit; the write is the half
 finally kept, one of K, and it takes log₂ K folds. Reads are synthesized into writes. At K = 2 a single fold is the
 whole write; a byte is a write eight folds deep. Who keeps the write is still open.
+
+Tom then: "So writes are paralax" (R1665). In the series' own terms they are. Moving the knife is a shift, the slab
+read from a new place, and a shift of the map by tangent addition is what the series has called parallax all along
+(R1595). Keeping the knife and stretching the dough is a zoom. Either way the write is reads put together from moved
+pivots, as parallax is. What differs is what comes out: classical parallax, two reads across a baseline, gives a
+distance in thumbs; the folds give a place among K slots, how finely the raisin is found, with no length in it at all.
 
 Then the two vantages fall into place. Tom: "so it's really k geometry vs n geometry" (R1658). The read is K geometry:
 everything from the capacity alone, the same whether ten things lie out there or no end of them; it has the median, the
