@@ -8681,6 +8681,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   classical (binary search on a quantile grid, the doubling map's digits, Rényi 1957). In *Reads and Writes*, "Reads are
   synthesized into writes" after "A sweep leaves a bit", D4 widened, a status row and the thesis paragraph; in CLAUDE.md
   a new rule and R896's and R1644's lines revised.
+- **R1665** (16 Dec 2026; Tom: "So writes are paralax"; then "Yes and update the papers and essays"; refining R1664,
+  R1640, R1595): writes are parallax. A write is reads put together from moved pivots, by a shift or by a stretch, one
+  write either way. The shift is parallax in the series' own sense (R1595: a shift of the SHV's map by tangent addition
+  is parallax, the pivot moved): BYS's moved corners are such shifts, reading s against tan(3π/8) being the same as
+  shifting the paint by tan(π/8) = √2 − 1 and reading it against 1 (checked on a million slopes, no difference). The
+  stretch is the handover, the doubling s ↦ 2s/(1 − s²), a change of scale, a zoom ("H is a zoom"; R1631, another pair a
+  zoom). BYS run 1 showed the two give the same write bit for bit. Like parallax, a write is a synthesis of reads;
+  unlike classical parallax, whose baseline gives a distance in thumbs, it gives a place among K slots, a resolution,
+  not a scale. R1640's three levels change in the middle: reads put together (parallax, a carried link) give scale in
+  thumbs or, as a write, a place among K slots, still with no mass; "writes measured directly, with mass" names the
+  third level for amounts only, so "write" covers two things, the slot kept, built by putting reads together, and a
+  thing with a size, met directly (R1664's widening). In *Reads and Writes*, "Writes are parallax" after "Reads are
+  synthesized into writes", a sentence in "Three levels" and a status row; the physics paper's BIT account; essay 42 §7;
+  the essays' README and `essays.html`; CLAUDE.md a new rule and R1640's line revised.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
