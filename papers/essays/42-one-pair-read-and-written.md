@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW and XMT runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW, XMT and PLM runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -237,6 +237,16 @@ uneven as chance. On the sky the same folds, in two slopes about a star, find Hi
 pairs as a search on the sphere held whole and the published match for 99.73%. The folds' own cuts are the stage's, the
 same for every slab; cuts taken from one slab carry that slab's luck. That is the K–N separation doing work, and all of
 it is known machinery; the reading is the series'.
+
+Then the folds found something in the sky (PLM). Each star near the Pleiades drifts, and its drift is a pair: which way,
+and how fast. Which way has no scale, and the cluster's stars share it whatever their distance; but the field drifts
+that way too, the Sun's own motion, so the direction alone is a slab where the raisins and the dough are mixed. How fast
+carries the distance. A baker who folds about the middle of the whole slab finds the cluster's raisins far out at one
+edge, in a coarse half where the dough crowds in with them. Moving the knife to where they were found and folding again
+puts them in the middle, where the halves are finest: 96% of the published members found and the field's stray dough cut
+from 381 pieces to 63. That is a read, a write that moves the knife, and a read again, one turn of the cycle this essay
+is about, done on a star cluster; their speed across the sky came out at 31.9 km/s against the published 32.0, the
+classical moving cluster.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:

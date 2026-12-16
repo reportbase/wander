@@ -1562,3 +1562,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the cluster's speed, the Pleiades held at the corner; none killed (recovery 96.10%, purity 82.70%, field strays 63,
   31.90 km/s). `runs/plm/plm3.py`, `run3.txt`; runs §48, SPN "PLM run 3", part 1's "Writes are parallax" paragraph and
   its status row.
+
+  16 Dec 2026 (Tom: "Update the papers and essays"): PLM carried out: the physics paper §13.1 (a paragraph after the
+  index put to work), the parallax paper (a later 16 December iteration: the moving-cluster method), essay 42 §7 (a
+  paragraph, the header), the essays' README (row 42) and `essays.html` (entry 42).
