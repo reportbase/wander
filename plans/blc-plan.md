@@ -132,3 +132,26 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
     hand. The rest of the route, two moved pivots, is unchanged and finds all three. The run is not blind on α Persei
     (set after run 1's post hoc), and it holds on the two clusters it was also run on. A reproduction (membership from
     proper motion and parallax); the word and the moved pivots as the route are the reading.
+
+- **Run 3's prediction** (written 16 Dec 2026 after run 2 and before run 3's data were fetched; Tom: "Run BLC run 3").
+  Run 2's route, frozen in every part (`runs/blc/blc2.py`'s `route2`: the word's mode, the bearing slot ±2, the speed's
+  mode from the candidates' median, the pivot moved to the speed, slots 57 to 70, the pivot moved to the parallax, slots
+  59 to 68), run blind on four clusters it has not seen. Only Hunt & Reffert's cluster table rows were looked at, to
+  point the cones (5° × ϖ_HR/7.361, as before) and to write the references:
+
+  | Cluster | Centre (RA, Dec) | Radius | HR mean (μα*, μδ) | HR ϖ | Bearing | 4.74·|μ|/ϖ | HR N |
+  | --- | --- | --- | --- | --- | --- | --- | --- |
+  | IC 2602 | 160.973°, −64.393° | 4.48° | (−17.775, +10.669) | 6.600 | 149.03° | 14.89 km/s | 638 |
+  | IC 2391 | 130.260°, −53.042° | 4.50° | (−24.797, +23.267) | 6.622 | 136.82° | 24.34 km/s | 376 |
+  | NGC 2516 | 119.521°, −60.793° | 1.65° | (−4.634, +11.226) | 2.427 | 112.43° | 23.72 km/s | 3,784 |
+  | Coma Berenices (Melotte 111) | 186.017°, +26.423° | 7.95° | (−12.155, −8.855) | 11.709 | 216.08° | 6.09 km/s | 271 |
+
+  - **D1 to D4**, for each cluster: as run 2's C1 to C4 (the word's bearing slot HR's or one beside it; recovery of HR
+    members above probability 0.5 at least 90%; purity against HR at least 90%; the median 4.74·|μ|/ϖ within 1 km/s).
+  - **Kills:** KD1x to KD4x, x = a (IC 2602), b (IC 2391), c (NGC 2516), d (Coma Berenices): 16 in all.
+  - **Expected strains, written before (not kills):** IC 2602 and IC 2391 lie near the plane (b ≈ −5° and −7°), in
+    crowded fields as α Persei; IC 2602's speed (20.7 mas/yr) is slow enough that the field may share its cell. NGC 2516
+    is far (412 pc), its proper motion small (12.1 mas/yr) and its field crowded: the speed's step is where it may fail.
+    Coma Berenices is near (85 pc) and wide (7.95°): its bearings spread over more than ±2 slots, where α Persei lost 28
+    members, and its speed (15 mas/yr) is slow, its 6.1 km/s barely apart from the field's own drift.
+  - **Reported:** the word's five fullest cells; the steps' counts; where missed members are dropped.
