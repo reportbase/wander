@@ -1584,3 +1584,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Hunt & Reffert's, purity 99.12% against both. `runs/plm/plm4.py`, `run4.txt`; post hoc `plm4_posthoc.py`,
   `run4-posthoc.txt` (where the unlisted lie: as central as the members). Runs §48 (retitled "runs 1 to 4"), SPN "PLM
   run 4", part 1's PLM sentence and status row.
+  16 Dec 2026 (Tom: "update papers and essays"): PLM run 4 carried out: the physics paper §13.1 (sentences after PLM's,
+  before HYC's), the parallax paper (a "16 December, after" iteration), essay 42 §7 (a
+  paragraph after PLM's), the essays' README row 42 and `essays.html` entry 42.
