@@ -8844,6 +8844,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   stream. A reproduction (Cover and Thomas §5.4, a code fitted to the wrong law); the crossing measured on one stream
   read three ways is the run's own. Carried out the same day (Tom: "Update the papers"): runs §51, part 1's status row
   and "Writes are parallax", the physics paper §13.1, the parallax paper, essays 16 and 42. No new rule.
+- **KNV run 1** (16 Dec 2026; Tom: "ok, proceed with plan and run test", after "are we making progress"; `plans/knv-plan.md`,
+  `runs/knv/`). The seam "one quantity from many published values" (HMD, H₀) scored against values known later: the
+  PDG's 2026 Review (CC BY 4.0), 172 quantities with at least three measurements published by 2000 and a 2026 value at
+  least three times as precise. KK1 and KK2 not killed, KK3 and KK4 killed. The weighted mean is nearer than the median in
+  0.628 of them. Its 1σ interval holds today's value in 0.471 (nominal 0.683), and 14% miss by more than 3σ. Where it
+  misses by 3σ, the median is nearer in only half and misses by as much. The median's order interval undercovers by 22
+  points. The older values lean together (shared method, systematics, a pull toward earlier results), and no estimate
+  from those values alone, read or declared, sees a lean they share. At this size the DHV's weighted mean is the better
+  centre; the read's robustness does not reach a shared lean. A reproduction (Stigler 1977; Henrion and Fischhoff 1986;
+  Bailey 2017). Not yet in the physics paper's seam table. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
