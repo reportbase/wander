@@ -78,3 +78,37 @@ the part that carries distance, is ours.
 - **KPD:** the median tangential speed off 32.02 km/s by more than 1 km/s, or the slope outside 0.7 to 1.3.
 
 ## Runs
+
+- **Run 1** (16 Dec 2026; `runs/plm/fetch.py`, `runs/plm/plm.py`, `runs/plm/run1.txt`). **Killed**: KPB, KPC and KPD
+  killed, KPA not killed.
+  - **Data.** Gaia DR3 within 5°, G < 18, five-parameter solutions: 197,234 stars. Babusiaux's Pleiades members: 1,326,
+    of which 1,129 are among the stars fetched by equal source_id (the rest renamed between DR2 and DR3, fainter than
+    G 18 in DR3, or outside 5°).
+  - **P1 held, but not for the reason meant.** The mode is slot 209 (293.91° to 295.31°), next to the published
+    293.70° in slot 208. It holds 2,851 stars, and its neighbours hold 2,728 and 2,499. The peak is broad: the field's
+    own stars move the same way, the Sun's reflex motion at this place on the sky lying close to the cluster's
+    bearing. Of the 8,078 candidates in the three slots only 935 are members.
+  - **P2, P3 and P4 killed.** The candidates' median q is the field's (53.0 (mas/yr)², 7.28 mas/yr), not the
+    cluster's; the members sit at 43.8 to 49.4 times it (16th to 84th percentile), far outside the band ½ to 2. The
+    band picked 2,140 field stars (median parallax 0.73 mas) and no member: recovery 0%, purity 0%, nothing for P4.
+  - **Reported.** The members' bearings spread over 292.45° to 294.85° (16th to 84th percentile, a half-width of
+    1.20°); 194 of the 1,129 lie outside the three slots. Their speeds spread over 48.20 to 51.20 mas/yr, 0.087 of a
+    level. Bands ⅔ to 3/2 and ¼ to 4: recovery 0% too.
+  - **What it shows.** The design's fault, not the data's. The median belongs to whoever is most numerous, and in the
+    cluster's bearing the field outnumbers the cluster seven to one. The cluster stands apart in speed: a spike some 46
+    times the field's median q. Bearing alone does not separate it, because the field shares it.
+
+- **Run 2's prediction** (written 16 Dec 2026 after run 1 and before run 2's script; a new run, run 1's predictions
+  untouched). The fix reads the speed as the bearing was read, by parallax, and takes its mode instead of the median.
+  It is set from run 1's reported numbers, which is why it is a new run.
+  1. Candidates: the bearing mode's slot and two slots either side (±2.8°, against the members' half-width of 1.20°).
+  2. Each candidate's r = q/q̃, q̃ the candidates' median q (the thumb at the median, as before), addressed by 7 reads
+     of parallax on [0, ∞): 128 equal-heat slots, edges tan(jπ/256), K set after the thumb.
+  3. The mode of the r slots is read as the cluster's speed. Members: candidates in the mode's slot and its two
+     neighbours.
+  - **Q1.** The r slot holding the most candidates contains the published speed's r, 49.744²/q̃.
+  - **Q2.** Recovery at least 85% of the 1,129 members fetched.
+  - **Q3.** Purity at least 85%.
+  - **Q4.** As P4: the median 4.74·|μ|/ϖ within 1 km/s of 32.02, and the slope of ln |μ| on ln ϖ between 0.7 and 1.3,
+    among selected members with ϖ/σ_ϖ > 10.
+  - **Kills:** KQA (Q1 fails), KQB (recovery under 85%), KQC (purity under 85%), KQD (Q4 fails).

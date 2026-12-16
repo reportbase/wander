@@ -1,0 +1,25 @@
+PLM run 1: the Pleiades from their motion, read as a pair (plans/plm-plan.md)
+data: Gaia DR3 within 5 deg, G < 18, five-parameter: 197234; Babusiaux et al. 2018 Pleiades members: 1326, of which 1129 are among the Gaia stars fetched (DR2 source_id equal to DR3's)
+
+bearings: 256 slots of 1.4062 deg, 6 reads a star, 1183410 roots, 0 transcendental calls
+P1 the mode: slot 209 (293.91 to 295.31 deg) holds 2851 stars; the published mean bearing 293.70 deg is in slot 208
+   reported: the largest counts [2851, 2728, 2546, 2536, 2499, 2476]; the median slot 355; around the mode [2264, 2470, 2728, 2851, 2499, 2435, 2311]
+
+candidates in the mode's slot and its two neighbours: 8078; their median q = 53.0 (mas/yr)^2, speed 7.28 mas/yr (the root for the report only)
+P2 recovery: 0 of 1129 members selected (0.00%)
+P3 purity: 0 of 2140 selected are members (0.00%)
+   reported, band r in [0.667, 1.5]: selected 1321, recovery 0.00%, purity 0.00%
+   reported, band r in [0.25, 4]: selected 3772, recovery 0.00%, purity 0.00%
+
+P4 selected members with parallax/error > 10: 0: nothing to measure; KPD counts as killed
+   reported: members' speeds 16th-84th 48.20 to 51.20 mas/yr, their q against the candidates' median 43.8 to 49.4; members among the candidates 935 of 8078
+
+reported: among all 1129 members, bearing spread (16th-84th) 292.45 to 294.85 deg (half-width 1.20 deg); speed spread in levels (log2 of q's 16th-84th ratio, halved) 0.087
+reported: selected non-members 2140: parallax median 0.73 mas (members' 7.37); within 1 mas of 7.36: 0
+reported: members missed 1129: outside the three bearing slots 194, inside them but outside the speed band 935; missed bearings [292.7, 292.0, 294.4, 293.4, 293.9, 295.6, 294.0, 294.1, 291.6, 293.1, 292.4, 294.1, 293.5, 291.9, 293.3, 296.2, 291.9, 290.3, 293.3, 295.3, 293.6, 294.5, 291.5, 293.0, 294.1, 292.2, 294.9, 291.9, 291.9, 294.1]
+
+KPA: not killed
+KPB: KILLED
+KPC: KILLED
+KPD: KILLED
+[2 s]
