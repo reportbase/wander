@@ -8695,6 +8695,25 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   thing with a size, met directly (R1664's widening). In *Reads and Writes*, "Writes are parallax" after "Reads are
   synthesized into writes", a sentence in "Three levels" and a status row; the physics paper's BIT account; essay 42 §7;
   the essays' README and `essays.html`; CLAUDE.md a new rule and R1640's line revised.
+- **R1666** (16 Dec 2026; Tom: "Separating k geometry from n  geometry is what is new"; then, when Claude proposed a
+  search first, "You have searched for this numerous times"; refining R1658, R1598, R1619): the separation of K geometry
+  from N geometry is what is new in the series. What is new is the separation itself: one relation space held two
+  complete ways, K geometry (every operation fixed from K alone, laid by the Cauchy stage with no data needed, no total,
+  no mean, π only at a declared total) and N geometry (the whole, counted, or declared as V = H with π), agreeing on
+  every chart-free number (two routes, one answer) and parting exactly where a quantity needs the whole (a mean, a
+  total, a prior, a place, mass), with the read–write cycle running across it: reads are K geometry, writes are reads
+  put together (R1664, R1665), and the record of writes is N. The pieces are classical and named where used (stable laws
+  and the Cauchy, the quantile quantizer, the median against the mean, streaming memory bounds, sketches, Hill's
+  estimator). The claim rests on the searches already made, not a new one: the standpoint split searched for OFS
+  (`plans/ofs-literature.md`, R285: the pieces in print, the split placed at the standpoint not found); three searches
+  on 10 December (the π-free path, the debates, the Cauchy under its own names: the assembly not found, no source taking
+  the debates together from one vantage, none taking the Cauchy as the stage); essay 42's search of 14 December (each
+  piece of the cycle found, the hinge not); and the computer-science side (essay 16, *K, not N*; SKT against
+  HdrHistogram; Munro and Paterson's stream median; Hill's fixed top k, HLR), where memory fixed whatever N is known for
+  a task but not as a geometry. Claude was wrong to propose searching again; the record holds the searches. Its kind: a
+  framing, new as an assembly (R1619), not a new number; R1598's kind # (a different number) stays empty, and "new" here
+  is scoped to what those searches did not find. In *Reads and Writes* "K geometry and N geometry" gains the claim and
+  its status row is amended; the physics paper §13.1; CLAUDE.md's R1658 line.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

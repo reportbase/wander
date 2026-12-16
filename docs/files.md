@@ -1513,3 +1513,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   handover, a zoom), a place among K slots, not a scale; the shift checked equal to BYS's moved corner on a million
   slopes. In SPN, part 1 ("Writes are parallax", "Three levels" amended, a status row), CLAUDE.md (a new rule, R1640's
   line revised), the physics paper's BIT account, essay 42 §7 and its header, the essays' README and `essays.html`.
+
+  16 Dec 2026 (Tom: "Separating k geometry from n  geometry is what is new"; then "You have searched for this numerous
+  times"): R1666, the separation of K geometry from N geometry is what is new, a framing resting on the searches
+  already made, not a new number. In SPN, part 1 ("K geometry and N geometry" and its status row), the physics paper
+  §13.1, CLAUDE.md's R1658 line (with "don't propose searching it again").
