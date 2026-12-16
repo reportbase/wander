@@ -2651,8 +2651,9 @@ A seam is a question on which the two vantages, set side by side, do not do the 
   test: the SHV prediction written first and the DHV literature searched and found not to state it. None has been found;
   four candidates were searched and found stated (R1598).
 
-Under the three kinds lies one axis (R1658): the SHV is K geometry, the DHV N geometry (here N is a count of things, not
-the kind N above). A read is fixed by K alone, which the reader adjusts after the thumb, with how tightly its slots are
+Under the three kinds lies one axis (R1658), and it is what is new in the series (R1666), a framing not found in the
+searches made (§13.4), not a number: the SHV is K geometry, the DHV N geometry (here N is a count of things, not the
+kind N above). A read is fixed by K alone, which the reader adjusts after the thumb, with how tightly its slots are
 packed about the corner (R1661, R1663): its slots, their edges, its reach and its bit, at a cost that does not grow with
 what lies out there; it has the median, the corner, ratios and the bit, and no total, mean, scale or place. The DHV
 needs the whole, counted or, where N is endless, declared (V = H, with π): it has the mean, scale, places and mass.
