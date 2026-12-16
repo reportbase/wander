@@ -8730,6 +8730,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   synthesizing. Who holds a write stays open. In *Reads and Writes* "Two kinds of synthesis" after "Writes are
   parallax", R1660's paragraph and "Three levels" amended, a status row; the physics paper §13.1; essay 42 §7 and its
   header; essay 37 §6; the essays' README and `essays.html`; CLAUDE.md a new rule and R1660's and R1640's lines revised.
+- **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
+  `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
+  slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
+  table, no call (corners within 7.72 ulps at depth 16, all 65,535; 11.37 at depth 24, 750,883 met). On LIGO
+  1245000000 (2,080,768 slopes) and KiDS G9 (597,661) the 8-, 16- and 24-bit addresses are the exact equal-heat slots
+  on every slope; address order is slope order, address-then-slot sorting numpy's bit for bit. LIGO's slots fill to
+  Miller's chance shortfall at one byte and two (ratios 0.99, 1.01), every edge fixed from K alone (K geometry);
+  rivals set from the stream's extremes fall 2.1 to 8.0 bits short; the data's quantiles balance but need the whole
+  sorted (N geometry). KiDS leans (2.19 and 1.34 times Miller's; its 553 ties in one slot). As a sort no faster than
+  numpy's (2.7 s against 0.03 s); the gain is an index fixed beforehand. A reproduction (a radix tree on the Cauchy
+  CDF, distribution counting); the index of moved pivots is the reading. In *Reads and Writes* a sentence in "Writes
+  are parallax" and a status row; runs §45. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

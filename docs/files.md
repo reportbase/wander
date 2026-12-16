@@ -1528,3 +1528,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the DHV the whole, N geometry; one read neither). In SPN, part 1 ("Two kinds of synthesis", R1660's paragraph and
   "Three levels" amended, a status row), CLAUDE.md (a new rule, R1660's and R1640's lines), the physics paper §13.1,
   essay 42 §7 and header, essay 37 §6, the essays' README and `essays.html`.
+
+  16 Dec 2026 (Tom: "Let's the put the parallax to work organizing bytes."): PBY, parallax organizes bytes.
+  `plans/pby-plan.md` (predictions first), `runs/pby/pby.py` and `run1.txt`: BYS's moved pivots carried on to 24 bits
+  a slope, one root a read, no table; on LIGO and KiDS the addresses exact at 8, 16 and 24 bits, ordered, LIGO's slots
+  filling to Miller's chance shortfall with the edges fixed from K alone; none killed. Runs §45, SPN "PBY run 1", part
+  1's "Writes are parallax" paragraph and a status row. No page.

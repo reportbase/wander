@@ -72,3 +72,28 @@ scaled as FDD, s = |L/H|; KiDS-1000 G9 shear rows (600,000, sha256 91d89ea8…00
 - **KPD:** LIGO's shortfall at n = 8 or n = 16 above twice Miller's.
 
 ## Runs
+
+- **Run 1** (16 Dec 2026; `runs/pby/pby.py`, `runs/pby/run1.txt`). **None killed**: KPA, KPB, KPC, KPD not killed.
+  - **P1 held.** All 65,535 corners at depth 16, built by the recurrence (one root each, 0 calls), lie within 7.72 ulps
+    of tan(jπ/2¹⁷); the 750,883 distinct corners met by 100,000 random LIGO slopes at depth 24 within 11.37.
+  - **P2 held.** At 8, 16 and 24 bits the parallax address equals the reference on every LIGO and KiDS slope: 0
+    differing. Within 10⁻¹³ of an edge: one LIGO slope at 24 bits (its address still right); KiDS's 553 ties at 1,
+    which go up, as the reference sends them.
+  - **P3 held.** The 24-bit address never decreases over the sorted stream, and sorting by address and then within the
+    slot gives numpy's sort bit for bit, on both streams.
+  - **P4 held.** LIGO's shortfall from n bits is Miller's to the percent: 8.78·10⁻⁵ against 8.84·10⁻⁵ at one byte
+    (ratio 0.99), 0.02284 against 0.02272 at two (1.01). The slots fill as evenly as chance allows, with the edges
+    fixed from K alone before any value was read.
+  - **Reported.** KiDS leans: 2.19 times Miller's at one byte, 1.34 at two, its 553 ties all in slot 32,768 (60.6 times
+    the mean); the data's own quantiles pile them the same way. The rivals at one byte on LIGO: equal steps in s, set
+    by the maximum, fall 8.0 bits short (214 of 256 slots empty); equal steps in ln s, set by the minimum and maximum,
+    2.1 bits (largest load 8.7 times the mean); KiDS alike (7.8 and 1.5). The data's quantiles are balanced, by
+    construction, but need the whole stream sorted first. The float64 handover gave the reference's address at 8, 16
+    and 24 bits on every slope. Cost: 24 reads a slope, 24 roots, 0 calls; 2.7 s for LIGO's 2 million slopes in numpy
+    against 0.03 s for numpy's own sort: as a sort it is no faster here; what it gives is an index fixed beforehand.
+  - **What it shows.** Parallax carried on byte after byte organizes a stream: each slope's address is its exact
+    equal-heat slot, address order is slope order, and on a Cauchy stream the slots fill as evenly as chance allows,
+    every edge fixed from K alone (K geometry). An index balanced on any data has to see the whole first (the quantiles,
+    N geometry); an index set from a few totals of the stream (its extremes) fails on it, a stream with no scale. Where
+    the paint leans from the stage (KiDS's ties) the loads show it. A reproduction (a radix tree on the Cauchy CDF,
+    distribution counting); the reading, an index of moved pivots, is ours.
