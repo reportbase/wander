@@ -1294,3 +1294,25 @@ written before the stars were fetched.
     99.02%, 96.51%. Tangential speeds within 0.05 km/s of HR's.
   - Not blind on α Persei; checked on the other two. A count of two parts at once is what a crowded field does not win.
 
+## 51. The parallax index on an endless stream (ENS runs 1 to 3)
+
+`plans/ens-plan.md`, `runs/ens/ens.py`, `runs/ens/run2.txt`, `runs/ens/run3.txt`; SPN "ENS runs 1 to 3". Predictions first.
+
+- Run 1 (16 Dec 2026, Tom: "yes, write it and then run it."): stopped by my code. A segment served with a gap (H1 NaN
+  for most of it) gave an empty segment and a division by zero.
+- Run 2: void by my set-up. The stretch chosen (GPS 1245000000) holds one usable segment; the stream reached 2²⁰.
+- Run 3: **none killed**.
+  - The longest O3a stretch with both H1 and L1 observing, chosen from GWOSC's timeline before any slope was read: 32
+    segments of 512 s from GPS 1243394048, 66,584,576 slopes, s = |L/H| whitened and scaled as FDD.
+  - The parallax index at K = 2¹⁶ (PBY's moved pivots, 16 reads and 16 roots a slope, no call): shortfall from 16 bits
+    within 1% of Miller's chance at every checkpoint from 2²⁰ to the whole stream (0.045378 against 0.045084 at 2²⁰,
+    0.000715 against 0.000710 at the whole); loads closing on the mean (largest 2.13 to 1.13, smallest 0.19 to 0.87); no
+    edge moved, nothing rebuilt.
+  - Edges at the quantiles of the first 2²⁰ slopes, then fixed: 0.0437 at the whole stream, levelling at the sample's
+    chance (0.0451), 61.2 times the parallax index's. A balanced index rebuilt at each doubling re-sorts 132,644,864
+    values. Equal steps in ln s from the first million's extremes: 2.11 bits short throughout.
+  - Every segment alone within twice Miller's (ratios 0.99 to 1.02); the segments' median slopes 0.9985 to 1.0022.
+  - Every address equal to the equal-heat edge search.
+  - The stream stayed on the stage's corner for 4.5 hours, so it gave the fixed edges no reason to fail; a stream that
+    leans from the stage is the harder test. A reproduction (bucket sort with a known distribution against one from a
+    sample, Knuth vol. 3, §5.2; the sample's error as Miller's bias); the reading, an index that needs no N, the series'.

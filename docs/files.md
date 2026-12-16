@@ -1609,3 +1609,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   within 1% of Miller's chance at every N from 2²⁰ to the whole, nothing rebuilt; edges from the first 2²⁰ slopes level
   at their sample's chance, 61 times as short by the end; every segment within twice Miller's; none killed. Not yet in
   the runs file, SPN or the papers. No page.
+
+  16 Dec 2026 (Tom: "merge it and update the papers and essays"): ENS carried out: runs §51, SPN "ENS runs 1 to 3", part
+  1 (a sentence in "Writes are parallax" after PIW's and a status row), the physics paper §13.1, the parallax paper (a
+  "16 December, at the end" iteration), essay 16 (a "Since (16 December 2026), last" note), essay 42 §7 (a paragraph and
+  the header), the essays' README (rows 16, 42) and `essays.html` (entries 16, 42).

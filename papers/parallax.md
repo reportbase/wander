@@ -69,6 +69,10 @@ Proposition 11(a)–(c), which this paper builds on.*
   together, all three clusters were found (94% to 100% recovery, 97% to 99% purity), and both moved pivots, speed and
   parallax, landed within 1 mas/yr and 0.05 mas of the catalogue's. The parallax enters as before, a ratio about a moved
   thumb.
+- 16 December, at the end (ENS runs 1 to 3; Tom: "yes, write it and then run it."): the index of moved pivots on a
+  stream with no end. 67 million LIGO slopes fill its slots as evenly as chance allows at every N, with nothing rebuilt;
+  edges taken from a sample keep that sample's error, 61 times as uneven by the end. Parallax in the series' sense
+  needs no N; the classical distance from a baseline (§1–§7) is unchanged.
 
 **Standing marks.** Each claim carries one:
 - **[classical]**: established outside this corpus (geometry, surveying, stereo vision, astrometry), quoted;

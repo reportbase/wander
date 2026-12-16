@@ -8823,6 +8823,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   two parts at once what it does not: the cluster is compact in both, the field spread in both. Not blind on α Persei,
   checked on the other two. A reproduction (membership from proper motion and parallax); the word and the moved pivots
   as the route are the reading. Runs §50. No new rule.
+- **ENS runs 1 to 3** (16 Dec 2026; Tom: "yes, write it and then run it.", to the index on a stream with no end, then
+  "merge it and update the papers and essays"; `plans/ens-plan.md`, `runs/ens/`). Run 1 stopped by my code (a segment
+  with a gap); run 2 void by my set-up (one usable segment in the stretch chosen). Run 3, none killed: the longest O3a
+  stretch with both detectors observing, chosen from GWOSC's timeline before any slope was read, 32 segments and
+  66,584,576 slopes. The parallax index at K = 2¹⁶, edges fixed from K alone, stays within 1% of Miller's chance at every
+  N from 2²⁰ to the whole, nothing rebuilt, 16 roots a slope; edges from the stream's first 2²⁰ slopes level at their
+  sample's chance, 61 times as short by the end; every segment alone within twice Miller's, its median slope within 0.2%
+  of the corner. K geometry against N geometry measured on a stream; the stream never leaned from the stage, so the hard
+  case is still to run. A reproduction (bucket sort with a known distribution against one from a sample). In *Reads and
+  Writes* a sentence after PIW's and a status row; runs §51; the physics paper §13.1, the parallax paper, essays 16 and
+  42. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
