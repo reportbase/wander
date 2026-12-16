@@ -1598,3 +1598,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the Pleiades (PLM's cache, `hr23.tsv`), Praesepe and α Persei. None killed: recovery 100%, 99.55%, 93.96%; purity
   98.01%, 99.02%, 96.51%. `runs/blc/blc2.py`, `run2.txt`. Runs §50 (retitled "runs 1 and 2"), SPN "BLC run 2", part
   1's sentence and status row.
+  16 Dec 2026 (Tom: "Update papers and essays"): BLC carried out: the physics paper §13.1 (sentences after PLM run
+  4's, before HYC's), the parallax paper (a "16 December, latest" iteration), essay 42 §7 (a paragraph after PLM's and
+  the header), the essays' README row 42 and `essays.html` entry 42.

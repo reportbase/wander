@@ -2686,6 +2686,13 @@ from DR3 by another method (Hunt and Reffert 2023): it holds 129, mostly at its 
 neither, so 99% of the selection are members by one list or the other. The leftover was where two catalogues' cuts
 disagree, not field the read let in. Two moved pivots, two corners, the motion's and the distance's; a reproduction
 (membership from proper motion and parallax).
+Frozen and run blind on two clusters it was never fitted to (BLC), the route found Praesepe unchanged, 99.6% of Hunt and
+Reffert's members at 99.0% purity, and failed on α Persei, near the Galactic plane, where the field fills every bearing
+slot with some 4,300 stars and the cluster adds at most 196: a count of one part is what a crowded field wins. Counting
+a word of two parts instead, the bearing's slot and the speed's together (run 2), the fullest cell is the cluster's in
+all three cones, the field spread in both parts and the cluster compact in both: 94% to 100% of the members, 97% to 99%
+purity, tangential speeds within 0.05 km/s, the rest of the route unchanged. Run 2 was set after run 1's look at α
+Persei, so it is checked, not blind, there.
 The bearings carry a geometry of their own (HYC). The Hyades' members' great circles of motion, each a direction with no
 scale, meet at one convergent point, found from bearings alone at (97.29°, +6.97°); the DHV's route, every star placed
 by its parallax before the mean velocity is taken, points 0.15° from it. One bridge to amounts, each star's radial
