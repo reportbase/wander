@@ -1631,3 +1631,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Run 1: 172 quantities. The weighted mean is nearer in 0.628 and its 1σ interval holds in 0.471. The median is no
   better where the weighted mean fails, and its order interval undercovers by 22 points; the older values lean
   together. KK1, KK2 not killed; KK3, KK4 killed. SPN "KNV run 1". Not yet in the papers. No page.
+
+- `plans/obc-plan.md`, `runs/obc/` (16 Dec 2026; Tom: "plan and run the one-bit correlator"): OBC, the one-bit
+  correlator against the same correlation by sweeps. Run 1 on LIGO H1 (GPS 1243394048, from the cache), whitened and
+  band-passed, lags 1 to 32: Van Vleck within 0.0038 of the full-resolution ρ, the sweeps' pivots within 0.0037, the two
+  within 0.0006 of each other; none killed. SPN "OBC run 1". Not yet in the papers. No page.

@@ -86,3 +86,29 @@ A reproduction: Van Vleck's law and the Cauchy ratio of correlated normals are b
 the correlation as a pivot found by sweeps and parallax: the stage's centre moved to the regression slope, with no π.
 
 ## Runs
+
+- **Run 1** (16 Dec 2026; `runs/obc/obc.py`, `runs/obc/run1.txt`). **None killed**: KO1, KO2, KO3 not killed.
+  - **The signal.** H1 at GPS 1243394048 (sha256 19873958…a5b), 2,080,768 samples, whitened and band-passed 40 to
+    400 Hz. Its correlation at lags 1 to 32 runs from −0.330 to 0.935, through zero and back, as an autocorrelation
+    spectrometer's lags do.
+  - **O1 held.** Van Vleck's arcsine law on the signs alone is within 0.00377 of the full-resolution ρ at every lag
+    (root-mean-square 0.00194).
+  - **O2 held.** The sweeps' route is within 0.00369 at every lag (root-mean-square 0.00192). It uses three pivots
+    levelled on comparison bits, (x − m·y)·y < 0, with no division, no π and no trigonometric call, and ρ =
+    a/√(a² + b²) from the Cauchy's centre and half-width.
+  - **O3 held, with room.** The two routes differ by at most 0.00059. That is six times closer than either comes to
+    Pearson's ρ.
+  - **Reported.** The two routes' errors against Pearson's ρ rise and fall together with the lag: both are below it near
+    lags 4 to 8 and above it near lags 11 to 14 and 21 to 24, by as much as 0.004. They share their departure because
+    both read the pair's direction alone. Pearson's ρ weighs each pair by its size as well. Where the signal's law
+    departs from elliptical (LGO), a direction read and a size-weighted sum part by that much; between the two direction
+    reads there is almost nothing left. The calls: V one sine a lag, with π in it; S no transcendental call and no π, one
+    root a lag, and 3 × (60 + a few) passes of bits.
+  - **What it shows.** A correlation can be read from bits by sweeps and parallax: the pivot moved by comparison bits
+    until it stands at the ratio's quartiles, the stage's centre landing on the regression slope. It gives the same
+    number as the one-bit correlator radio astronomy uses, to 6·10⁻⁴, with no π where Van Vleck's law pays it at every
+    lag. The price is named: the comparator needs both values, which a one-bit sampler has thrown away. From signs alone
+    the way back is the angle's share of a half turn and pays π at that total (Sheppard 1899), and no rational route
+    from the signs alone exists. A reproduction: Van Vleck's law (Van Vleck and Middleton 1966; Weinreb 1963) and the
+    Cauchy ratio of correlated normals (Geary 1930; Marsaglia 1965). The reading, the correlation as a pivot set by
+    sweeps, is the series'.
