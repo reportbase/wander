@@ -8552,6 +8552,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   fractions rising at low intensity and in some reports at high (a mild convexity; Jesteadt et al. 1977's fit a gentle
   power, no full U fitted). The searches were standard web searches, not exhaustive. Next is a plan choosing one thing
   and two routes, predictions first.
+- **The SiPM's two Ks, parked** (16 Dec 2026; Tom: "yes, record it and park the plan"; no new rule; no code taken):
+  worked out from the laws, not a run. A silicon photomultiplier of N microcells is an occupancy sensor: a cell fires or
+  not, so its readout is equal steps in the fired share v = f/N, the sum share (s = v/(1 − v); the Michaelis–Menten
+  form), whose step–reach constant is 16 (w = 4/N at the corner, range (N − 1)² ≈ 16/w²), not the turn's 4. It has two
+  Ks by construction: K = N, its cells (reading (a), K = n); and the levels its count tells apart once each cell's
+  chance firing is counted, about √N: in y = 2√N arcsin √v the binomial spread is one unit everywhere and y spans π√N,
+  so about π√N levels a standard deviation apart, the constant set by the criterion (reading (c) by entropy gives
+  √(πen/2)). Crosstalk, afterpulses and recovery during a pulse are left out. Which K the device has is the question a
+  run would answer, by photon-number-resolved spectra at many light levels. Data: none open was found (Zenodo;
+  arXiv:1304.2493, 2010.14886, 2407.17794 give summaries and figures). Known beforehand, seen while searching, so no
+  test: 2407.17794's maximum photons against nominal cells, 51,347 of 57,600 (0.89), 82,664 of 89,984 (0.92), 125,775 of
+  244,719 (0.51). Parked until raw spectra are found; a plan is written from the model first when they are.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
