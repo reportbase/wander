@@ -8854,6 +8854,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   from those values alone, read or declared, sees a lean they share. At this size the DHV's weighted mean is the better
   centre; the read's robustness does not reach a shared lean. A reproduction (Stigler 1977; Henrion and Fischhoff 1986;
   Bailey 2017). Not yet in the physics paper's seam table. No new rule.
+- **OBC run 1** (16 Dec 2026; Tom: "each sweep and parallax results in a bit, we should be able to use this set up to do
+  interesting things", then "plan and run the one-bit correlator"; `plans/obc-plan.md`, `runs/obc/`). None killed. LIGO
+  H1, whitened and band-passed 40 to 400 Hz, correlated at lags 1 to 32 (ρ −0.33 to 0.94). Radio astronomy's one-bit
+  correlator (Van Vleck's arcsine law on signs) is within 0.0038 of the full-resolution ρ. The sweeps' route (three
+  pivots levelled on comparison bits at the quartiles of x/y, the stage's centre on the regression slope; no division, no
+  π, no trigonometric call) is within 0.0037. The two agree to 0.0006, sharing their departure from Pearson's ρ as two
+  reads of direction. Price named: the comparator needs both values; from signs alone the way back pays π at the half
+  turn (Sheppard). A reproduction (Van Vleck; Geary; Marsaglia). No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
