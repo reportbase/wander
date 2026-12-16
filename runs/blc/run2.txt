@@ -1,0 +1,45 @@
+BLC run 2: the first read a word of two parts, (bearing, speed); the rest as run 1 (plans/blc-plan.md)
+
+==== Pleiades (Melotte 22)
+data: 197234 stars; HR members fetched 1370 (930 with probability > 0.5)
+C1 the word's mode: cell (bearing slot 208, speed slot 127) with 516 stars; HR's mean bearing 293.70 deg is in slot 208; HR's speed's r0 91.1 in speed slot 127
+   reported: the five fullest cells [(208, 127, 516), (209, 127, 462), (207, 127, 234), (210, 127, 167), (209, 126, 107)]; the cone's median q 27.0; HR members in the winning cell 461
+   reported: candidates 12812 (HR 1356); speed mode r slot 126 (1450); the pivot at the speed 49.63 mas/yr (HR 49.64), kept 1319; at the parallax 7.361 mas (HR 7.378), kept 1257
+C2 recovery of HR members with probability > 0.5: 930 of 930 (100.00%)
+C3 purity against HR, any probability: 1232 of 1257 (98.01%)
+C4 median 4.74|mu|/plx of 1257 selected with parallax/error > 10: 31.90 km/s (reference 31.89)
+   reported: HR p > 0.5 missed 0: outside the bearing slots 0, at the speed 0, at the parallax 0; all HR members fetched found 1232 of 1370; selected non-members 25, parallax median 7.34, within 1 mas of 7.38: 25
+
+==== Praesepe (NGC 2632)
+data: 67541 stars; HR members fetched 892 (666 with probability > 0.5)
+C1 the word's mode: cell (bearing slot 142, speed slot 124) with 199 stars; HR's mean bearing 199.75 deg is in slot 142; HR's speed's r0 26.7 in speed slot 124
+   reported: the five fullest cells [(142, 124, 199), (141, 124, 167), (142, 125, 126), (143, 124, 107), (141, 125, 103)]; the cone's median q 54.7; HR members in the winning cell 185
+   reported: candidates 3602 (HR 851); speed mode r slot 121 (629); the pivot at the speed 38.01 mas/yr (HR 38.19), kept 858; at the parallax 5.401 mas (HR 5.404), kept 814
+C2 recovery of HR members with probability > 0.5: 663 of 666 (99.55%)
+C3 purity against HR, any probability: 806 of 814 (99.02%)
+C4 median 4.74|mu|/plx of 814 selected with parallax/error > 10: 33.45 km/s (reference 33.50)
+   reported: HR p > 0.5 missed 3: outside the bearing slots 3, at the speed 0, at the parallax 0; all HR members fetched found 806 of 892; selected non-members 8, parallax median 5.30, within 1 mas of 5.40: 8
+
+==== alpha Persei (Melotte 20)
+data: 399155 stars; HR members fetched 652 (530 with probability > 0.5)
+C1 the word's mode: cell (bearing slot 222, speed slot 127) with 432 stars; HR's mean bearing 311.99 deg is in slot 221; HR's speed's r0 199.2 in speed slot 127
+   reported: the five fullest cells [(222, 127, 432), (221, 127, 379), (220, 127, 288), (223, 127, 273), (224, 127, 239)]; the cone's median q 5.9; HR members in the winning cell 196
+   reported: candidates 21453 (HR 597); speed mode r slot 126 (819); the pivot at the speed 33.28 mas/yr (HR 34.26), kept 734; at the parallax 5.696 mas (HR 5.741), kept 602
+C2 recovery of HR members with probability > 0.5: 498 of 530 (93.96%)
+C3 purity against HR, any probability: 581 of 602 (96.51%)
+C4 median 4.74|mu|/plx of 601 selected with parallax/error > 10: 28.31 km/s (reference 28.28)
+   reported: HR p > 0.5 missed 32: outside the bearing slots 28, at the speed 4, at the parallax 0; all HR members fetched found 581 of 652; selected non-members 21, parallax median 5.63, within 1 mas of 5.74: 21
+
+KCL1: not killed
+KCL2: not killed
+KCL3: not killed
+KCL4: not killed
+KCP1: not killed
+KCP2: not killed
+KCP3: not killed
+KCP4: not killed
+KCA1: not killed
+KCA2: not killed
+KCA3: not killed
+KCA4: not killed
+roots 13829154, 0 transcendental calls in the addresses; [7 s]

@@ -1270,7 +1270,7 @@ first.
   - The brightest stars read about 1% far, as v_r shifts of a few tenths of a km/s would make them.
   - A reproduction (the convergent-point method).
 
-## 50. The Pleiades route, frozen, run blind on two clusters (BLC run 1)
+## 50. The Pleiades route, frozen, run blind on two clusters (BLC runs 1 and 2)
 
 `plans/blc-plan.md`, `runs/blc/fetch.py`, `runs/blc/blc.py`, `runs/blc/run1.txt`; SPN "BLC run 1". Predictions first,
 written before the stars were fetched.
@@ -1285,4 +1285,12 @@ written before the stars were fetched.
     4,660 stars, and the cluster adds at most 196.
   - The route travels to a sparse field unchanged; its first read, a count, fails where the field outnumbers the cluster
     in every bearing. A reproduction where it holds (membership from proper motion and parallax).
+- Run 2 (its own prediction, after run 1's post hoc; Tom: "Run BLC run 2"): **none killed**, on all three clusters.
+  - One read changed, the first: the mode of a word of two parts, (bearing slot, speed slot about the whole cone's median),
+    instead of the bearing's alone. The rest as run 1.
+  - The word's fullest cell is the cluster's in every cone (α Persei: 432 stars, 196 of them members), the field spread
+    in both parts.
+  - Recovery of HR members above probability 0.5: Pleiades 100%, Praesepe 99.55%, α Persei 93.96%. Purity 98.01%,
+    99.02%, 96.51%. Tangential speeds within 0.05 km/s of HR's.
+  - Not blind on α Persei; checked on the other two. A count of two parts at once is what a crowded field does not win.
 
