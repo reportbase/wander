@@ -86,3 +86,11 @@ Loads are counted at each checkpoint N = 2²⁰, 2²¹, …, 2²⁶ and at the w
 - **KE4:** any slope off an edge whose parallax address differs from the edge search's.
 
 ## Runs
+
+- **Run 1** (16 Dec 2026; `runs/ens/ens.py`). **Stopped by my code, no verdict.** Segment 0 reproduced PBY (2,080,768
+  slopes, shortfall 0.02284 against Miller's 0.02272, the sha256s FDD's). Segment 1 (GPS 1245000512) was served with a gap:
+  H1 has 1,339,392 of its 2,097,152 samples NaN, the detector out of observing for most of it. Whitened, every slope came
+  out NaN, the script dropped them all, and it divided by zero on an empty segment. The plan's rule ("a segment GWOSC
+  cannot serve is skipped and named") meant a segment with no usable data, and my code read it only as a failed fetch.
+- **Run 2** (to be run; predictions E1–E4 and kills KE1–KE4 unchanged): a segment with any NaN in H1 or L1 is skipped and
+  named, as not served. Whether enough segments remain is reported; the checkpoints are counted only up to the N reached.
