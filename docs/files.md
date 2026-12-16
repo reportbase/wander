@@ -1468,3 +1468,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   In SPN, part 1 ("K is set after the thumb" in place of "K is the reader's own", the thesis paragraph, a status row,
   R1658's and R1659's paragraphs), the physics paper §13.1, essays 37 §6 and 42 §7, the README, `essays.html` and
   CLAUDE.md (R1657's and R1659's lines revised, R1661's added).
+
+  16 Dec 2026 (Tom: "K is the apreture"; "For now it's just a metaphore.   Large k more towards N son there is a trade
+  off, small k sees less per sweep,"; "Yes, first reading"): R1662, K a trade-off between the geometries, small K
+  exact and holding little per sweep, large K holding more per sweep toward N at roots and parts; a sweep writes one
+  bit whatever K; "aperture" a metaphor only. In SPN, part 1 ("The trade-off in K", after "K is set after the thumb",
+  and a status row) and CLAUDE.md.

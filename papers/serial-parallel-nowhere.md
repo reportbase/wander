@@ -8618,6 +8618,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   log₂ K sweeps fills in. In *Reads and Writes*, "K is set after the thumb" in place of "K is the reader's own", with
   the thesis paragraph, a status row and R1658's and R1659's paragraphs reworded; the physics paper §13.1; essays 37 §6
   and 42 §7, the README and `essays.html`; CLAUDE.md's R1657 and R1659 lines revised and R1661's added.
+- **R1662** (16 Dec 2026; Tom: "K is the apreture"; then "For now it's just a metaphore.   Large k more towards N son
+  there is a trade off, small k sees less per sweep,"; then "Yes, first reading"; refining R1658, R1660, R1661): K is a
+  trade-off between the two geometries. Small K lies near K geometry: at K = 2 the read is exact, no π and no root, one
+  part, and holds little per sweep, one edge at the thumb; more takes many sweeps, a synthesis (R1660). Large K moves
+  toward N: each sweep holds a wider span, about (2K/π)², and a finer step at the corner, π/K, at a cost: a root at
+  every inner edge, and, held as faces summed (reading (c), KMS), about 2K²/(πe) ≈ 0.234 K² independent parts, so each
+  doubling of K, one more bit of resolution, costs four times the parts. At the far end K → ∞ is the continuous angle,
+  the whole declared with π: N geometry itself. "As large as it needs to be" (R1661) is the balance struck on that line.
+  The first reading is taken: a large-K sweep reads over K slots but still writes one bit (R1660 stands); the trade-off
+  is in how much a sweep holds, not in how much it writes, and more bits come only from a synthesis of sweeps. "The
+  aperture" is a metaphor only, not a ruling (Tom: "For now it's just a metaphore."); read as a telescope's (how much it
+  takes in, how finely it separates), not a camera's depth of field, which runs the other way. Tom's "sees" is quoted;
+  say "holds" in the body (no eyes, R1426). In *Reads and Writes*, "The trade-off in K", after "K is set after the
+  thumb", and a status row; in CLAUDE.md at the top of the sweep's rules.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
