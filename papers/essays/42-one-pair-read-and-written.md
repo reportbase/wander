@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1661 in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1663 in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -178,6 +178,17 @@ baker's one fold, nearer or farther. At K = 256 the edges run from about a hundr
 a hundred and sixty thumbs, the heat spread evenly over all of it. The bit is the smallest K and the one compression
 the pair holds exactly: its edges are home, the corner and the horizon, rational, no π. Every finer compression pays π
 or a root at its inner edges (Niven), which is why a diffuse read is a synthesis of bits, not one fold.
+
+K is a trade-off, and it has settings. Small K is exact and cheap and holds little per sweep; large K holds a wider
+span and a finer step at the corner, paid in roots at its inner edges and in about 0.234 K² parts, four times the
+parts for each bit of resolution; K without bound is the continuous angle, the DHV's (R1662). Whatever K, the fold is
+one fold: a sweep writes one bit, and the word comes of many. Tom: "Point is k has options and they mirror the normal
+settings that people are familiar with,"; then "Yes, k is the readers to adjust" (R1663). The thumb is the zoom, no
+one's choice; K is the resolution; how tightly the K slots are packed about the corner is the aperture; the equal-heat
+layout is the default curve, as a log or gamma curve is; and a synthesis of sweeps is exposures stacked. The Cauchy's
+equal slots are already packed most tightly at the corner, and packing them tighter still sharpens the corner and
+carries fewer bits: at K = 256, 8 bits at equal heat, 6.94 laid evenly in ln s at the same corner step, 5.15 at half
+the step. The baker can fold finer near the middle of the slab, but each fold still says one thing, which half.
 
 Then the two vantages fall into place. Tom: "so it's really k geometry vs n geometry" (R1658). The read is K geometry:
 everything from the capacity alone, the same whether ten things lie out there or no end of them; it has the median, the

@@ -139,13 +139,13 @@ each is the kind of number it is.
 ## 6. Since: K geometry and N geometry
 
 Added 15 December 2026. The split this essay draws, the sky now against the normal for the date, has since been given
-its plainest name. Tom: "so it's really k geometry vs n geometry" (R1658). K is set after the thumb, as large as it
-needs to be (R1657, R1661), and a read is fixed by K alone: the median at the corner, ratios, the bit, at a cost that does not
-grow with what lies out there. The mean belongs to N geometry: it needs every value, a whole counted or declared, and a
-finite first moment. One care: §2's point that a running mean is two numbers, and Munro and Paterson's that an exact
-median of a stream needs more storage, still stand. The read's median is not a data median kept; it is the stage's, at
-the corner whatever the paint. The contrast is what each needs, K alone against the whole, not how much memory either
-keeps.
+its plainest name. Tom: "so it's really k geometry vs n geometry" (R1658). K is the reader's to adjust, set after the
+thumb, as large as it needs to be (R1657, R1661, R1663), and a read is fixed by K alone: the median at the corner,
+ratios, the bit, at a cost that does not grow with what lies out there. The mean belongs to N geometry: it needs every
+value, a whole counted or declared, and a finite first moment. One care: §2's point that a running mean is two numbers,
+and Munro and Paterson's that an exact median of a stream needs more storage, still stand. The read's median is not a
+data median kept; it is the stage's, at the corner whatever the paint. The contrast is what each needs, K alone against
+the whole, not how much memory either keeps.
 
 ---
 
