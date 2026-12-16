@@ -1,0 +1,7 @@
+PLM run 2, post hoc: the selected non-members (reported only)
+Babusiaux members whose DR2 source_id is not in the DR3 set fetched: 197
+selected non-members within 1" of one of those (renamed members, epoch differences under 1"): 21 of 614
+the rest 593: parallax within 1 mas of 7.364: 212; by speed slot (125, 126, 127): [170, 311, 112]; of those near in parallax, in slot 126: 181
+the rest near in parallax: G median 14.95 (members' 15.98); within 3 deg of the centre 155
+the rest far in parallax 381: parallax median 3.97 mas; in slot 126 130
+purity counting the renamed as members: 65.82%; counting also the rest near in parallax and in slot 126: 76.25% (post hoc, not a prediction)

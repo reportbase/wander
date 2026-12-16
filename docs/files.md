@@ -1550,3 +1550,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   16 Dec 2026 (Tom: "Update the papers and essays"): PBY, PIW and XMT carried out: the physics paper §13.1 (the axis
   put to work), the parallax paper (a 16 December iteration), essay 16 (a later "Since (16 December 2026)" note),
   essay 42 §7 (a paragraph, the header), the essays' README (rows 16, 42) and `essays.html` (entries 16, 42).
+
+  16 Dec 2026 (Tom: "Yea and run it", to the Pleiades plan): PLM, the Pleiades from Gaia DR3 proper motions read as a
+  pair. `plans/plm-plan.md`, `runs/plm/fetch.py` (the data to PLM_CACHE, not committed), `plm.py` and `run1.txt`
+  (killed: the field shares the bearing, the median was the field's), `plm2.py` and `run2.txt` (its own prediction;
+  killed on purity only: recovery 99.29%, tangential speed 31.90 against 32.02 km/s, the moving-cluster slope 0.864),
+  `plm2_posthoc.py` and `run2-posthoc.txt` (the strays, reported). Runs §48, SPN "PLM runs 1 and 2", a status row in
+  part 1. No page.

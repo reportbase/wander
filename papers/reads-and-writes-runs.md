@@ -1225,3 +1225,21 @@ first.
   - The heat's stretch (1 + s²) is the gnomonic plane's, so a cell set just above the radius makes the 3 × 3 block
     enough. A reproduction (a gnomonic grid match); the reading is the series'.
 
+## 48. The Pleiades from their motion, read as a pair (PLM runs 1 and 2)
+
+`plans/plm-plan.md`, `runs/plm/`; SPN "PLM runs 1 and 2". Predictions first.
+
+- Run 1 (16 Dec 2026, Tom: "Yea and run it"): **killed** (KPB, KPC, KPD).
+  - The bearing's mode lay beside the published 293.70°. But the field shares that bearing: the Sun's reflex motion
+    runs the same way, and the field outnumbers the cluster seven to one there.
+  - A speed band about the candidates' median picked the field and no member.
+- Run 2 (its own prediction, after run 1): **killed** (KQC only).
+  - The speed, read by parallax from the median, has its mode at the cluster's (slot 126, 1,452 against about 110 to
+    170 next to it).
+  - Recovery 99.29% of 1,129 members. The selected members' tangential speed is 31.90 km/s against the published
+    32.02, and ln |μ| on ln ϖ has slope 0.864: the moving-cluster relation.
+  - Purity 64.61%, under the 85% predicted. Post hoc: 21 renamed members, 212 stars at the cluster's parallax not in
+    the list, and 381 field stars, mostly in the wide slots either side of the mode. The thumb at the field's median
+    put the cluster where the read is diffuse.
+  - A reproduction (common proper-motion membership; the moving-cluster method).
+
