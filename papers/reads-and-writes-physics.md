@@ -2664,6 +2664,13 @@ little per sweep, large K holding more per sweep at roots and about 0.234 K² pa
 angle, N geometry itself; whatever K, one read leaves one bit (R1660), and reads are synthesized into writes, log₂ K
 reads to a write of K slots (R1664). The DHV is a synthesis of reads too, of the other kind: a write stops at K slots
 and stays K geometry, the DHV joins every read into one sphere and makes N geometry (R1667).
+Put to work, the axis shows in practice (PBY, PIW, XMT). Parallax carried on byte after byte gives every LIGO and KiDS
+slope its exact equal-heat address to 24 bits, in order, and LIGO's slots fill as evenly as chance allows (Miller's
+shortfall to the percent) with every edge fixed from K alone; two streams addressed apart merge by address and are
+looked up in each other exactly, while slot edges taken from one stream's data and sent to the other double the
+shortfall, the data's edges carrying their sample's chance and the stage's none; and on the sky the same index matches
+Hipparcos-2 to Gaia DR3 with the pairs of a k-d tree on the sphere held whole and Gaia's published best neighbour for
+99.73%. Each is a reproduction (a radix tree on the Cauchy CDF, bucket merging, a gnomonic grid match).
 
 ### 13.2 The seams found
 

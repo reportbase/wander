@@ -1546,3 +1546,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   XMT_CACHE, not committed; Hipparcos-2 from VizieR's CfA mirror, CDS's TAP resetting on the day), `runs/xmt/xmt.py`
   and `run1.txt`: the same pairs as astropy and the brute force, Gaia's published best neighbour for 99.73%; none
   killed. Runs §47, SPN "XMT run 1", part 1's "Writes are parallax" paragraph and a status row. No page.
+
+  16 Dec 2026 (Tom: "Update the papers and essays"): PBY, PIW and XMT carried out: the physics paper §13.1 (the axis
+  put to work), the parallax paper (a 16 December iteration), essay 16 (a later "Since (16 December 2026)" note),
+  essay 42 §7 (a paragraph, the header), the essays' README (rows 16, 42) and `essays.html` (entries 16, 42).

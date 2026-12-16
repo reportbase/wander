@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS run in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW and XMT runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -227,6 +227,16 @@ values stored and beat them with more (HLR). It is fixed from K alone, with no t
 that separation is what is new: Tom: "Separating k geometry from n  geometry is what is new" (R1666). The baker's
 folds, the dough's evenness, the raisin's digits are all old; the series' own is holding the slab two ways, by the
 folds alone or by the whole, and showing where the two agree and where they part.
+
+The folds were then put to work (PBY, PIW, XMT). A baker who keeps folding past eight finds the raisin to 24 places, and
+the list of halves is an address: sorted by it, the raisins come out in order, and on LIGO's two million slopes the
+halves fill as evenly as chance allows, with no slab measured first. Two bakers folding apart, who never compare notes,
+put their raisins in one order by the same lists, and each finds the other's nearest; a baker who instead cut the slab
+where the first baker's raisins happened to fall, and handed those cuts to the second, made the second's halves twice as
+uneven as chance. On the sky the same folds, in two slopes about a star, find Hipparcos's stars among Gaia's: the same
+pairs as a search on the sphere held whole and the published match for 99.73%. The folds' own cuts are the stage's, the
+same for every slab; cuts taken from one slab carry that slab's luck. That is the K–N separation doing work, and all of
+it is known machinery; the reading is the series'.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
