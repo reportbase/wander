@@ -104,3 +104,29 @@ Loads are counted at each checkpoint N = 2²⁰, 2²¹, …, 2²⁶ and at the w
   before any slope of it was read: the longest O3a stretch with both H1_DATA and L1_DATA, GPS 1243393026 to 1243509652
   (32.4 hours); 32 segments of 512 s from GPS 1243394048. A segment with a gap is still skipped and named. The first
   segment's sha256 check (FDD's segment) does not apply; every segment's sha256s are recorded.
+- **Run 3** (16 Dec 2026; `runs/ens/ens.py`, `runs/ens/run3.txt`). **None killed**: KE1, KE2, KE3, KE4 not killed.
+  - **The stream.** All 32 segments served, none with a gap: 66,584,576 slopes, 4.55 hours, GPS 1243394048 to 1243410432.
+    Each segment's sha256s are in the run's output.
+  - **E1 held.** The parallax index's shortfall from 16 bits is Miller's at every checkpoint, the ratio 1.00 or 1.01 from
+    2²⁰ to the whole stream: 0.045378 at 2²⁰ (Miller 0.045084), 0.002836 at 2²⁴ (0.002818), 0.000715 at the whole stream
+    (0.000710). The loads close in on the mean as N grows (largest 2.13, 1.27, 1.13 times the mean; smallest 0.19, 0.75,
+    0.87). There were no rebuilds, and the work was the same for every slope: 16 reads, 16 roots, 0 transcendental calls,
+    38 s for all 67 million.
+  - **E2 held.** The sample-edge index stops improving: 0.0220 at 2²¹, 0.0386 at 2²³, 0.0437 at the whole stream,
+    levelling at the sample's own chance (0.0451). At the whole stream it falls short 61.2 times as far as the parallax
+    index. Its shortfall grows at first, because its own sample is diluted as the stream outgrows it.
+  - **E3 held.** 32 of 32 segments, taken alone, lie within twice Miller's, their ratios 0.99 to 1.02. The segments'
+    median slopes run from 0.9985 to 1.0022: over 4.5 hours LIGO's slopes stayed on the stage's corner.
+  - **E4 held.** No slope's parallax address differs from the edge search (none lies on an edge).
+  - **Reported.** Equal steps in ln s set by the first million's extremes fall 2.11 bits short throughout. A balanced
+    index kept even by rebuilding at each doubling re-sorts 132,644,864 values over the stream (1.99 a slope, more if kept
+    even between doublings); the parallax index re-sorts none.
+  - **What it shows.** On a measured stream growing 64 times past its first checkpoint, the parallax index, its edges
+    fixed from K alone before any value arrived, stays exactly as even as chance allows at every N, with the same work
+    per value and nothing rebuilt: it needs no N (K geometry). An index balanced on data has two ways to go. It can fix
+    its edges from a sample, and then it keeps that sample's error for ever (here 61 times the parallax index's by the
+    end). Or it can rebuild as N grows, and then it must see the whole again each time (N geometry). The stream gave the
+    stage's index no reason to fail: the segments' slopes stayed Cauchy about the corner for 4.5 hours. A stream whose
+    paint leans from the stage would show in E3's ratios; this one did not.
+  - A reproduction: bucket sort with a known distribution against one built from a sample (Knuth vol. 3, §5.2), the
+    sample's error as Miller's bias. The reading, an index of moved pivots that needs no N, is ours.
