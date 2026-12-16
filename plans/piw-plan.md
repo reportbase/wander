@@ -60,3 +60,27 @@ cuts), split into its even and odd rows as two streams, reported only.
 - **KPD:** the step-out share outside 2.52% to 3.78%.
 
 ## Runs
+
+- **Run 1** (16 Dec 2026; `runs/piw/piw.py`, `runs/piw/run1.txt`). **None killed**: KPA, KPB, KPC, KPD not killed.
+  - **P1 held.** LIGO 1245000000 and 1258000000 (2,080,768 slopes each), addressed apart at 24 bits with nothing
+    passed between them, merged by address and then value: numpy's sort of the two together, bit for bit.
+  - **P2 held.** The union's 16-bit shortfall is 1.01 times Miller's (1.1445·10⁻² against 1.1360·10⁻²); each stream
+    alone 1.01.
+  - **P3 held.** Every one of B's 2,080,768 queries on A found the same predecessor, successor and nearest value through
+    A's 16-bit index as by bisection: 0 differing.
+  - **P4 held.** 3.140% of the queries stepped out of their slot against (1 − e^(−λ))/λ = 3.150% at λ = 31.75 (ratio
+    0.997).
+  - **Reported.** Quantile edges taken from one LIGO stream and sent to the other fall 2.02 times Miller's short, both
+    ways, where the stage's edges, the same for both and drawn from neither, fall 1.01: the data's edges carry their own
+    sample's chance and add it to the other's. A look-up spent 5.50 comparisons inside its slot (after 16 reads for its
+    address) against bisection's 20.99. The stage's rank N_A·φ(q) missed the true rank by 384 RMS (mean −166), under
+    the 589 chance level of an exact Cauchy sample (FDD's scaling by each detector's interquartile range fixes the
+    quartiles from the data, which narrows the error between them). KiDS's even and odd rows (298,831 and 298,830):
+    the merge exact, the union 1.34 times Miller's (each half 1.22, the ties at 1), quantile edges sent across 2.23 and
+    2.24, look-ups all exact, 21.33% stepping out against 21.70% at λ = 4.56 (0.983), rank error 174 RMS against 223.
+  - **What it shows.** Two streams that never see each other are put in one order and searched with one index, because
+    the index's edges are the stage's, fixed from K alone (K geometry): no edges are passed, nothing is recomputed, and
+    the union is as even as chance allows. Edges taken from a stream's own data (N geometry) can be sent, but they carry
+    that stream's chance and double the shortfall. The look-up steps out of its slot as often as Poisson slots about
+    equal heat say, to the third digit on LIGO. A reproduction (bucket merging, interpolation search with a known
+    distribution); the reading, one index of moved pivots for streams that never meet, is ours.

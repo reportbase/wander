@@ -1,0 +1,33 @@
+PIW run 1: the parallax index at work (plans/piw-plan.md)
+
+=== LIGO 1245000000 (2080768) and LIGO 1258000000 (2080768), addressed apart
+   parallax addresses, 24 reads a slope, each stream by itself: 3.58 s, 0 transcendental calls
+   P1 merged by address then value equals numpy's sort of the two together: True
+   P2 the union's 16-bit shortfall 1.1445e-02 bits; Miller's 1.1360e-02 (ratio 1.01)
+      reported: LIGO 1245000000 alone 1.01 times Miller's
+      reported: LIGO 1258000000 alone 1.01 times Miller's
+      reported: LIGO 1245000000's 16-bit quantile edges sent to LIGO 1258000000: shortfall 2.02 times Miller's (parallax's edges on LIGO 1258000000: the same edges as on every stream)
+      reported: LIGO 1258000000's 16-bit quantile edges sent to LIGO 1245000000: shortfall 2.02 times Miller's (parallax's edges on LIGO 1245000000: the same edges as on every stream)
+   P3 look-ups through the index differing from bisection (predecessor, successor, nearest): 0 [1.8 s]
+   P4 queries stepping out of their slot: 3.140%; (1 - e^-lam)/lam = 3.150% at lam 31.75 (ratio 0.997)
+      reported: comparisons inside the slot 5.50 a query (plus 16 reads for its address), against bisection's 20.99
+      reported: the stage's rank N_A*phi(q) against the true rank: RMS error 384 (chance level for an exact Cauchy stream sqrt(N_A/6) = 589); mean -166
+
+=== KiDS even rows (298831) and KiDS odd rows (298830), addressed apart
+   parallax addresses, 24 reads a slope, each stream by itself: 0.48 s, 0 transcendental calls
+   P1 merged by address then value equals numpy's sort of the two together: True
+   P2 the union's 16-bit shortfall 1.0617e-01 bits; Miller's 7.9098e-02 (ratio 1.34)
+      reported: KiDS even rows alone 1.22 times Miller's
+      reported: KiDS odd rows alone 1.21 times Miller's
+      reported: KiDS even rows's 16-bit quantile edges sent to KiDS odd rows: shortfall 2.23 times Miller's (parallax's edges on KiDS odd rows: the same edges as on every stream)
+      reported: KiDS odd rows's 16-bit quantile edges sent to KiDS even rows: shortfall 2.24 times Miller's (parallax's edges on KiDS even rows: the same edges as on every stream)
+   P3 look-ups through the index differing from bisection (predecessor, successor, nearest): 0 [0.2 s]
+   P4 queries stepping out of their slot: 21.329%; (1 - e^-lam)/lam = 21.701% at lam 4.56 (ratio 0.983)
+      reported: comparisons inside the slot 2.72 a query (plus 16 reads for its address), against bisection's 18.19
+      reported: the stage's rank N_A*phi(q) against the true rank: RMS error 174 (chance level for an exact Cauchy stream sqrt(N_A/6) = 223); mean +104
+
+KPA: not killed
+KPB: not killed
+KPC: not killed
+KPD: not killed
+[11 s]
