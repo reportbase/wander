@@ -248,6 +248,12 @@ from 381 pieces to 63. That is a read, a write that moves the knife, and a read 
 is about, done on a star cluster; their speed across the sky came out at 31.9 km/s against the published 32.0, the
 classical moving cluster.
 
+Then the knife moved a second time, to how far away the cluster's stars sit, and the slab was folded once more about
+that (PLM run 4). No member was lost and no stray dough was left. What remained were 140 stars the published list leaves
+out; a newer list, made another way, holds 129 of them. The raisins the first list missed were raisins: what was left
+over was where two lists disagree, not dough the folds let in. Two moves of the knife, two middles: the drift's and the
+distance's.
+
 And the drift's direction turned out to hold a shape of its own (HYC). The Hyades are near enough that their stars'
 directions of drift are not parallel: traced across the sky they meet at one point, where the cluster is heading. That
 point comes from directions alone, with no distance in them, and it lies 0.15° from where the cluster heads once every

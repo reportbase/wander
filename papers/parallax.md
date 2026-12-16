@@ -57,6 +57,12 @@ Proposition 11(a)–(c), which this paper builds on.*
   by ϖ = 4.74 μ / (v_r tan λ): Gaia's to 0.7% in the median and 2% star by star, the cluster at 46.2 against 46.6 pc.
   Classical parallax measures a distance from a baseline; the moving cluster measures it from a shape read with no scale
   and one speed: two rungs of the ladder, one answer.
+- 16 December, after (PLM run 4; Tom: "Yes, write the PLM run 4 plan and run it"): the parallax itself as the second
+  moved pivot. Run 3's selection read again against its median parallax, 7.361 mas, each star's ϖ/ϖ̃ by 7 reads and the
+  slots about the corner kept (about ±12%): no member lost, no field star left. Of the 140 stars kept outside Babusiaux
+  et al.'s list, Hunt and Reffert 2023's DR3 list holds 129; 99% of the selection are members by one list or the other.
+  Here the parallax is used as the speed was, a ratio about a moved thumb, not as a distance: the cluster's own parallax
+  is the thumb, and a member is a star whose ratio to it sits at the corner.
 
 **Standing marks.** Each claim carries one:
 - **[classical]**: established outside this corpus (geometry, surveying, stereo vision, astrometry), quoted;

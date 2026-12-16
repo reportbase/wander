@@ -2679,6 +2679,13 @@ speed and reading again held the cluster at the corner: 96% of Babusiaux et al.'
 caught falling from 381 to 63. The members' tangential speed came out at 31.90 km/s against 32.02, their speed scaling
 with their parallax (slope 0.81), the classical moving-cluster method reproduced. A read, a write that moves the pivot,
 and a read again is one cycle, and the cycle is how a reader with one thumb comes to hold a thing at its corner.
+A second cycle on the same cluster moves the pivot again, to the selection's median parallax, and reads the distance as
+the speed was read (PLM run 4): the cluster held at the corner of its distance, about ±12% kept, no member lost and no
+field star left (63 to none). What remained, 140 stars outside Babusiaux et al.'s list, was put to a second list made
+from DR3 by another method (Hunt and Reffert 2023): it holds 129, mostly at its lower probabilities, and 11 are in
+neither, so 99% of the selection are members by one list or the other. The leftover was where two catalogues' cuts
+disagree, not field the read let in. Two moved pivots, two corners, the motion's and the distance's; a reproduction
+(membership from proper motion and parallax).
 The bearings carry a geometry of their own (HYC). The Hyades' members' great circles of motion, each a direction with no
 scale, meet at one convergent point, found from bearings alone at (97.29°, +6.97°); the DHV's route, every star placed
 by its parallax before the mean velocity is taken, points 0.15° from it. One bridge to amounts, each star's radial
