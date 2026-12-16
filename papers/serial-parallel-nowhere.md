@@ -8752,6 +8752,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and odd rows alike (exact; step-out 0.983 of the expected; leaning from its ties). A reproduction (bucket merging,
   interpolation search with a known distribution); one index of moved pivots for streams that never meet is the
   reading. In *Reads and Writes* a sentence after PBY's and a status row; runs §46. No new rule.
+- **XMT run 1** (16 Dec 2026; Tom: "Yes and proceed"; `plans/xmt-plan.md`, `runs/xmt/fetch.py`, `xmt.py`, `run1.txt`).
+  None killed. The parallax index on the sky: Hipparcos-2 (1,811 stars, carried to J2016.0 by proper motion, a
+  writer's step) matched to Gaia DR3 (69,473, G < 13) within 15° of Alcyone at 2″, each star's two gnomonic slopes
+  about the centre addressed by a sign and 16 reads of parallax (the thumb at 1, K = 2¹⁶ set after it to put a cell
+  just above the radius; 0 calls past the catalogues' angles, the same for every route). The same 1,850 pairs as
+  astropy's search_around_sky and the brute force; Gaia's published best neighbour for 1,487 of 1,491 (99.73%; three
+  nearer close-pair choices, one published match 8.46″ away). The heat's stretch (1 + s²) is the gnomonic plane's, so
+  the 3 × 3 block suffices; 1.06 candidates a look-up. Two routes, one answer, on measured data; a reproduction (a
+  gnomonic grid match). In *Reads and Writes* a sentence after PIW's and a status row; runs §47. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

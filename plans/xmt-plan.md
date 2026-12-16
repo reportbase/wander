@@ -71,3 +71,29 @@ al. 2007; Budavári and Lee 2013). The reading, the cells as equal-heat slots of
 - **KXC:** any brute-force pair within 2″ outside the query's 3 × 3 block.
 
 ## Runs
+
+- **Run 1** (16 Dec 2026; `runs/xmt/fetch.py`, `runs/xmt/xmt.py`, `runs/xmt/run1.txt`). **None killed**: KXA, KXB, KXC
+  not killed.
+  - **Data.** Gaia DR3 G < 13 within 15°: 69,473 stars; Gaia's published Hipparcos-2 best neighbours in the cone: 1,494;
+    Hipparcos-2 from the cone query: 1,813, of which 1,811 lie 10″ or more inside the cone's edge. CDS's TAP service
+    reset every connection on the day; Hipparcos-2 came from VizieR's ASU service at the CfA mirror (the same table, a
+    change of route, not of data). sha256 in `run1.txt`.
+  - **P1 held.** Through the index 1,850 pairs within 2″; astropy's `search_around_sky` 1,850; no pair in one and not
+    the other.
+  - **P2 held.** Of the 1,491 Hipparcos stars whose published best neighbour is among the Gaia stars fetched, the
+    index's nearest within 2″ is the published one for 1,487 (99.73%). Three chose a nearer Gaia star (0.141″ against
+    the published 0.384″; 0.010″ against 0.685″; 0.018″ against 0.793″: close pairs, where Gaia's figure of merit
+    weighs more than distance); one, HIP 21132, has no Gaia star within 2″, its published neighbour 8.46″ away.
+  - **P3 held.** The brute force (every Gaia star against every Hipparcos star, the same chord test) finds the same
+    1,850 pairs; none outside the query's 3 × 3 block.
+  - **Reported.** The index: 2 × 16 reads a star, 2,281,088 roots, 0 transcendental calls, 0.07 s for both catalogues;
+    69,038 cells used, 1.006 Gaia stars a used cell, at most 3; a look-up examined 1.06 candidates against the brute
+    force's 69,473 (0.05 s for all, astropy 0.27 s, the brute force 1.8 s). Turning the catalogues' angles to vectors
+    cost 286,961 calls, the same for every route. Separations to the nearest Gaia star: median 47.0 mas, 90th
+    percentile 129.5 mas, largest 1.539″; 3 Hipparcos stars with no Gaia star within 2″, 42 with two or more.
+  - **What it shows.** The parallax index, laid on the stage before either catalogue was read (the thumb at 1, K = 2¹⁶
+    each way, set after it to put a cell just above the match radius), matches two catalogues made decades apart
+    exactly as the DHV's routes do: the same pairs as a k-d tree on the sphere held whole and as the brute force, and
+    the published best neighbour for 99.73%, the rest close pairs where the published match weighs more than
+    distance. The heat's own stretch, (1 + s²), is the gnomonic plane's, so the 3 × 3 block always suffices. Two
+    routes, one answer, on measured data. A reproduction (a gnomonic grid match); the reading is ours.
