@@ -1,11 +1,11 @@
 """HYC's data (plans/hyc-plan.md): Babusiaux et al. 2018's Hyades members (table A1a) and their Gaia DR3 astrometry and
 radial velocities, by source_id. Written to HYC_CACHE (default /tmp/hyc-cache), outside the repository.
-Gaia: ESA/Gaia/DPAC, CC BY-SA 3.0 IGO (gea.esac.esa.int). Babusiaux et al. 2018, A&A 616, A10 (VizieR, CfA mirror).
+Gaia: ESA/Gaia/DPAC, CC BY-SA 3.0 IGO (gea.esac.esa.int). Babusiaux et al. 2018, A&A 616, A10 (VizieR; the IDIA mirror, the CfA one and CDS not answering on 16 Dec 2026).
 Run: python3 -I runs/hyc/fetch.py"""
 import urllib.parse, urllib.request, os, time, hashlib
 C = os.environ.get("HYC_CACHE", "/tmp/hyc-cache"); os.makedirs(C, exist_ok=True)
-u = ("https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A%2BA/616/A10/tablea1a&-out.max=unlimited"
-     "&Cluster=Hyades&-out=Source&-out=Cluster")
+u = ("https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/A%2BA/616/A10/tablea1a&-out.max=unlimited"
+     "&Cluster=Hyades&-out=Source&-out=Cluster&-out=RAdeg&-out=DEdeg&-out=Gmag&-out=plx")
 t = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "curl/8"}), timeout=600).read().decode()
 open(f"{C}/members.tsv", "w").write(t)
 ids = [ln.split("\t")[0].strip() for ln in t.split("\n") if ln.split("\t")[0].strip().isdigit() and "Hyades" in ln]

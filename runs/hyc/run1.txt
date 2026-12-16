@@ -1,0 +1,27 @@
+HYC run 1: the Hyades' convergent point from bearings alone (plans/hyc-plan.md)
+data: Babusiaux et al. 2018 Hyades members 515; in Gaia DR3 by equal source_id 495; with five-parameter astrometry 494
+
+the convergent point from bearings (494 great circles): (ra, dec) = (97.285, 6.967) deg; eigenvalues 0.0307, 14.6, 479.4
+   reported: |m.C| (the point's angular distance from each star's great circle, as a sine): median 0.0051, over 0.1 (about 5.7 deg): 0
+
+members with a radial velocity whose error is under 1 km/s: 158
+H1 the DHV's mean velocity: (ra, dec) = (97.418, 6.907) deg, size 46.431 km/s; angle between the two convergent points 0.145 deg
+H2 median of plx_cp / plx_Gaia: 1.0068
+H3 its robust spread (1.4826 MAD): 0.0199
+H4 the space speed by the series' route, median v_r / cos(lambda): 46.320 km/s; the DHV's 46.431
+   reported: lambda from 16.2 to 45.5 deg; the cluster's distance, median 1000/plx_cp 46.17 pc against median 1000/plx_Gaia 46.62 pc
+   reported: G 0-8: 38 stars, median ratio 1.0159
+   reported: G 8-10: 40 stars, median ratio 1.0072
+   reported: G 10-12: 47 stars, median ratio 1.0070
+   reported: G 12-14: 33 stars, median ratio 0.9969
+   reported: lambda 0-20 deg: 4 stars, median ratio 0.9885
+   reported: lambda 20-30 deg: 54 stars, median ratio 1.0071
+   reported: lambda 30-40 deg: 94 stars, median ratio 1.0063
+   reported: lambda 40-90 deg: 6 stars, median ratio 1.0108
+   reported: ratios outside 0.8-1.2: 0 of 158
+
+KHA: not killed
+KHB: not killed
+KHC: not killed
+KHD: not killed
+[0 s]

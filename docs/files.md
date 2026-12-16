@@ -1566,3 +1566,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   16 Dec 2026 (Tom: "Update the papers and essays"): PLM carried out: the physics paper §13.1 (a paragraph after the
   index put to work), the parallax paper (a later 16 December iteration: the moving-cluster method), essay 42 §7 (a
   paragraph, the header), the essays' README (row 42) and `essays.html` (entry 42).
+
+  16 Dec 2026 (Tom: "Yes, write the Hyades plan and run it"): HYC, the Hyades' convergent point from bearings alone.
+  `plans/hyc-plan.md` (predictions first), `runs/hyc/fetch.py` (the data to HYC_CACHE, not committed; the member list
+  from VizieR's IDIA mirror, the CfA mirror and CDS not answering), `runs/hyc/hyc.py` and `run1.txt`: the point 0.145°
+  from the DHV's mean velocity, distances by v_r and tan λ agreeing with Gaia's parallaxes to 1.0068 ± 2.0%, the space
+  speed 46.32 against 46.43 km/s; none killed. Runs §49, SPN "HYC run 1", part 1's "Writes are parallax" paragraph and
+  a status row. No page.
