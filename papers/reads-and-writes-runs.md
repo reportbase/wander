@@ -1225,7 +1225,7 @@ first.
   - The heat's stretch (1 + s²) is the gnomonic plane's, so a cell set just above the radius makes the 3 × 3 block
     enough. A reproduction (a gnomonic grid match); the reading is the series'.
 
-## 48. The Pleiades from their motion, read as a pair (PLM runs 1 and 2)
+## 48. The Pleiades from their motion, read as a pair (PLM runs 1 to 3)
 
 `plans/plm-plan.md`, `runs/plm/`; SPN "PLM runs 1 and 2". Predictions first.
 
@@ -1242,4 +1242,10 @@ first.
     the list, and 381 field stars, mostly in the wide slots either side of the mode. The thumb at the field's median
     put the cluster where the read is diffuse.
   - A reproduction (common proper-motion membership; the moving-cluster method).
+- Run 3 (its own prediction, after run 2's post hoc; Tom: "if we are making progress, please proceed"): **none killed**.
+  - The pivot moved to the cluster's speed that run 2 found (49.63 mas/yr against the published 49.744). Read again
+    from there, the cluster sits at the corner, and the members are the slots about it, a quarter level either way.
+  - Recovery 96.10%. Purity 82.70%. Field stars caught 63 (run 2: 381). Tangential speed 31.90 km/s, slope 0.808.
+  - What remains are stars that move and sit like members but are not in the list. One read–write cycle: find far
+    out, move the pivot, read focused.
 

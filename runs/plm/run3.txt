@@ -1,0 +1,30 @@
+PLM run 3: the pivot moved to the cluster's speed (plans/plm-plan.md)
+data: Gaia DR3 within 5 deg, G < 18, five-parameter: 197234; Babusiaux et al. 2018 Pleiades members: 1326, of which 1129 are among the Gaia stars fetched (DR2 source_id equal to DR3's)
+
+bearings: 256 slots of 1.4062 deg, 6 reads a star, 1183410 roots, 0 transcendental calls
+P1 the mode: slot 209 (293.91 to 295.31 deg) holds 2851 stars; the published mean bearing 293.70 deg is in slot 208
+   reported: the largest counts [2851, 2728, 2546, 2536, 2499, 2476]; the median slot 355; around the mode [2264, 2470, 2728, 2851, 2499, 2435, 2311]
+
+candidates in the mode's slot and 2 either side: 12983 (members among them 1121); median q 47.2 (mas/yr)^2
+Q1 the speed's mode: r slot 126 holds 1452 candidates (edges tan(j pi/256): 40.7 to 81.5); the published speed's r 52.5 is in slot 126
+   reported: the largest r-slot counts [1452, 369, 342, 290, 256]; slots 124..127: [111, 171, 1452, 112]
+
+the pivot moved: the median q of the 1452 candidates in r slot 126: 2463.2 (mas/yr)^2, speed 49.63 mas/yr (published 49.744; the root for the report only)
+   reported: r2 slots 54..73 around the corner: [20, 21, 27, 28, 26, 39, 66, 118, 169, 212, 203, 176, 105, 75, 38, 34, 23, 14, 16, 6]
+R1 recovery: 1085 of 1129 members selected (96.10%)
+R2 purity: 1085 of 1312 selected are members (82.70%)
+R3 selected non-members 1 mas or more from the cluster's parallax: 63 (of 227 non-members)
+
+R4 selected members with parallax/error > 10: 1085; median tangential speed 4.74|mu|/plx = 31.90 km/s (published 32.02); slope of ln|mu| on ln plx = 0.808
+   reported: Spearman correlation of |mu| with plx 0.745; tangential speed spread (16th to 84th percentile) 31.35 to 32.47 km/s; ln plx spread 0.0297, ln|mu| spread 0.0303
+   reported: members' speeds 16th-84th 48.20 to 51.20 mas/yr, their q against the candidates' median 49.3 to 55.6; members among the candidates 1121 of 12983
+
+reported: among all 1129 members, bearing spread (16th-84th) 292.45 to 294.85 deg (half-width 1.20 deg); speed spread in levels (log2 of q's 16th-84th ratio, halved) 0.087
+reported: selected non-members 227: parallax median 7.29 mas (members' 7.37); within 1 mas of 7.36: 164
+reported: members missed 44: outside the bearing slots 8, inside them but outside the speed slots 36; missed bearings [294.4, 293.3, 290.3, 293.4, 293.3, 293.7, 293.9, 293.4, 294.1, 293.3, 290.3, 295.4, 292.7, 293.7, 292.7, 290.9, 292.3, 293.8, 292.9, 293.7, 293.1, 291.0, 292.4, 294.1, 294.8, 293.5, 291.1, 289.1, 289.4, 291.7]
+
+KRA: not killed
+KRB: not killed
+KRC: not killed
+KRD: not killed
+[3 s]

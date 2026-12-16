@@ -1557,3 +1557,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   killed on purity only: recovery 99.29%, tangential speed 31.90 against 32.02 km/s, the moving-cluster slope 0.864),
   `plm2_posthoc.py` and `run2-posthoc.txt` (the strays, reported). Runs §48, SPN "PLM runs 1 and 2", a status row in
   part 1. No page.
+
+  16 Dec 2026 (Tom: "if we are making progress, please proceed"): PLM run 3, its own prediction: the pivot moved to
+  the cluster's speed, the Pleiades held at the corner; none killed (recovery 96.10%, purity 82.70%, field strays 63,
+  31.90 km/s). `runs/plm/plm3.py`, `run3.txt`; runs §48, SPN "PLM run 3", part 1's "Writes are parallax" paragraph and
+  its status row.

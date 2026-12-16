@@ -163,3 +163,24 @@ the part that carries distance, is ours.
     fails).
   - **Not expected:** run 2's 212 stars at the cluster's parallax that the list leaves out move like members, so no
     cut on motion removes them; R2 is set below 85% for that reason.
+
+- **Run 3** (16 Dec 2026; `runs/plm/plm3.py`, `runs/plm/run3.txt`). **None killed**: KRA, KRB, KRC, KRD not killed.
+  - **The pivot moved.** The median q of the 1,452 candidates in run 2's speed mode is 2,463.2 (mas/yr)², a speed of
+    49.63 mas/yr against the published 49.744. Read from there, the candidates pile about the corner: slots 60 to 66
+    hold 66, 118, 169, 212, 203, 176 and 105, against about 20 to 40 further out on either side.
+  - **R1 held.** 1,085 of 1,129 members selected (96.10%). Of the 44 missed, 8 lie outside the bearing slots and 36
+    move more than about 9% faster or slower than the cluster.
+  - **R2 held.** 1,085 of 1,312 selected are members (82.70%; run 2: 64.61%).
+  - **R3 held.** 63 of the 227 selected non-members lie 1 mas or more from the cluster's parallax (run 2: 381). 164 lie
+    within 1 mas: stars that sit and move like members and are not in the list.
+  - **R4 held.** The median 4.74·|μ|/ϖ is 31.90 km/s (published 32.02), and the slope of ln |μ| on ln ϖ is 0.808
+    (Spearman 0.745). The band about the corner now trims the speeds, and with them a little of the slope.
+  - **What it shows.** One cycle of the series' read–write, done on a star cluster:
+    - the read from the field's median found where the cluster was, far out where the read is diffuse;
+    - the write moved the pivot there;
+    - the read again from the new pivot holds the cluster at the corner, where the read is focused.
+
+    The field stars caught fell from 381 to 63, purity rose from 65% to 83%, and recovery stayed at 96%. What is left
+    is mostly stars that move and sit like members, which motion alone cannot separate from members, and which the
+    reference list leaves out. The physics is the classical moving cluster: one space velocity, 31.9 km/s across the
+    line of sight, the speed scaling with the parallax. A reproduction; the moved pivot as the route is the reading.

@@ -8773,6 +8773,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the corner where the read is diffuse, R1661). A reproduction (common proper-motion membership, the moving-cluster
   method). The bearing as the scale-free part and the speed as the part that carries distance is the reading. A moved
   pivot (the thumb at the cluster's speed) is the fix, not run. Runs §48. No new rule.
+- **PLM run 3** (16 Dec 2026; Tom: "if we are making progress, please proceed"; `runs/plm/plm3.py`, `run3.txt`). None
+  killed. Its own prediction, written after run 2's post hoc. The pivot moved (R1665): the thumb set again at the
+  cluster's speed run 2 found (49.63 mas/yr against the published 49.744), so the cluster sits at the corner, where
+  the read is focused (R1661); members are the 14 slots about it, a quarter level either way. Recovery 96.10% of
+  1,129; purity 82.70% (run 2: 64.61%); field stars by parallax 63 (run 2: 381); tangential speed 31.90 km/s, slope
+  0.808. What remains (164) sit and move like members and are not in the list. One read–write cycle on a star cluster:
+  the read finds it far out where the read is diffuse, the write moves the pivot, the next read holds it focused. A
+  reproduction (the moving-cluster method). Runs §48. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
