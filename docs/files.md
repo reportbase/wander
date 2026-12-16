@@ -1540,3 +1540,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   looked up in each other exactly through the 16-bit index, the step-out share Poisson's to the third digit, the union
   at Miller's chance shortfall; quantile edges sent across double it; none killed. Runs §46, SPN "PIW run 1", part 1's
   "Writes are parallax" paragraph and a status row. No page.
+
+  16 Dec 2026 (Tom: "Yes and proceed", to the catalogue-matching plan): XMT, Hipparcos-2 matched to Gaia DR3 through
+  the parallax index about Alcyone. `plans/xmt-plan.md` (predictions first), `runs/xmt/fetch.py` (the data to
+  XMT_CACHE, not committed; Hipparcos-2 from VizieR's CfA mirror, CDS's TAP resetting on the day), `runs/xmt/xmt.py`
+  and `run1.txt`: the same pairs as astropy and the brute force, Gaia's published best neighbour for 99.73%; none
+  killed. Runs §47, SPN "XMT run 1", part 1's "Writes are parallax" paragraph and a status row. No page.

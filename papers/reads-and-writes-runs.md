@@ -1212,3 +1212,16 @@ first.
     sample's chance, the stage's carry none. KiDS's halves alike (look-ups exact, step-out 0.983 of the expected,
     leaning from its ties). A reproduction (bucket merging, interpolation search); the reading is the series'.
 
+## 47. Matching two star catalogues through the parallax index (XMT run 1)
+
+`plans/xmt-plan.md`, `runs/xmt/fetch.py`, `runs/xmt/xmt.py`, `runs/xmt/run1.txt`; SPN "XMT run 1". Predictions first.
+
+- Run 1 (16 Dec 2026, Tom: "Yes and proceed"): **none killed**.
+  - Hipparcos-2 (1,811 stars, carried to J2016.0 by proper motion) matched to Gaia DR3 (69,473 stars, G < 13) within
+    15° of Alcyone at 2″, through cells of two gnomonic slopes each addressed by a sign and 16 reads of parallax (no
+    call, 1.06 candidates a look-up).
+  - The same 1,850 pairs as astropy's k-d tree and as the brute force; the published Gaia best neighbour for 1,487 of
+    1,491 (99.73%), the other four close pairs or a far published match.
+  - The heat's stretch (1 + s²) is the gnomonic plane's, so a cell set just above the radius makes the 3 × 3 block
+    enough. A reproduction (a gnomonic grid match); the reading is the series'.
+

@@ -1,0 +1,23 @@
+XMT run 1: Hipparcos-2 matched to Gaia DR3 through the parallax index (plans/xmt-plan.md)
+data: Gaia DR3 G < 13 within 15 deg: 69473 stars; Hipparcos-2 from the cone query: 1813; Gaia's best neighbours for Hipparcos-2 in the cone: 1494
+Hipparcos-2 stars within 15 deg less 10" of the centre: 1811 (the rest dropped: a match could lie outside Gaia's cone)
+
+the index: 69473 Gaia and 1811 Hipparcos stars addressed, 2 x 16 reads a star, 2281088 roots, 0 transcendental calls [0.07 s]; turning the catalogues' angles to vectors: 286961 calls, the same for both routes
+   Gaia cells used 69038; stars a used cell: mean 1.006, largest 3
+   look-ups: 1917 candidates examined, 1.06 a Hipparcos star (the brute force: 69473); pairs within 2": 1850 [0.05 s]
+
+P1 astropy's search_around_sky: 1850 pairs [0.27 s]; index's pairs not in astropy's: 0; astropy's not in the index's: 0
+P3 brute force on the chord: 1850 pairs [1.8 s]; outside the 3 x 3 block (in the brute force, not found through the index): 0
+
+P2 Hipparcos stars with a published best neighbour among the Gaia stars fetched: 1491; the index's nearest within 2" is the published one for 1487 (99.73%); a different Gaia star 3; none within 2" 1
+   HIP 16376: index's nearest 0.141", the published 0.384"
+   HIP 19201: index's nearest 0.010", the published 0.685"
+   HIP 19576: index's nearest 0.018", the published 0.793"
+   HIP 21132: no Gaia star within 2"; the published neighbour 8.46" away
+   reported: published best neighbours not among the Gaia stars fetched (fainter than G 13, or a Hipparcos star outside the inner cone): 1
+   reported: separation of each Hipparcos star from its nearest Gaia star within 2": median 47.0 mas, 90th percentile 129.5 mas, largest 1.539"; Hipparcos stars with no Gaia star within 2": 3; with two or more: 42
+
+KXA: not killed
+KXB: not killed
+KXC: not killed
+[2 s]
