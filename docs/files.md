@@ -1496,3 +1496,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `?play=1` plays; the corners built in the page by the same root recurrence, the slope drawn as |x/y| from a point
   even in the disc. Listed in `demos.html` and CLAUDE.md. Probe: 2,000 random slopes, both routes equal to the direct
   slot, no page errors.
+
+  16 Dec 2026 (Tom: "Wow, this seems a clean insight, reads synthesis into bytes or writes as we call them"; then
+  "Yes. This fits our entire thesis"): R1664, reads are synthesized into writes: a write the slot kept of K, a
+  synthesis of log₂ K reads, a bit each (a byte eight reads), one write by parallax or the handover (BYS run 1). In
+  SPN, part 1 ("Reads are synthesized into writes" after "A sweep leaves a bit", D4 widened, a status row, the thesis
+  paragraph) and CLAUDE.md (a new rule; R896's and R1644's lines revised).

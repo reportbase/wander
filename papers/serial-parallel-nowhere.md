@@ -8663,6 +8663,24 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   slopes), the handover arithmetic per value (195 s exact). A reproduction (binary search on the equal-heat grid; the
   doubling map's digits, Rényi 1957; CBU run 5); the byte as a parallax-like synthesis is the reading. In *Reads and
   Writes* a sentence in "A sweep leaves a bit; a word is a synthesis" and its status row; runs §44. No new rule.
+- **R1664** (16 Dec 2026; Tom: "Wow, this seems a clean insight, reads synthesis into bytes or writes as we call them",
+  after BYS run 1; then "Yes. This fits our entire thesis"; refining R1644, R1653, R1660, R896, D4): reads are
+  synthesized into writes. A read is one act, given whole, and leaves one bit, which side of the corner. A write is the
+  slot kept, one of K, and naming it takes log₂ K bits: a write of K slots is a synthesis of log₂ K reads, a byte a
+  write of 256 slots, eight reads in. BYS run 1 showed the synthesis made two ways, the pivot moved (parallax, a table
+  of corners by roots) and the paint moved (the handover, rational), giving the same write bit for bit on every LIGO and
+  KiDS slope. The chain: the read, one act, one bit; the bit, the record of one read's side; the write, the slot kept, a
+  synthesis of log₂ K reads; K, how many reads a write takes, the trade-off the reader sets (R1662, R1663). This fits
+  the whole thesis (R1653): a fixed stage, paint played K at a time, a write keeps one slot, the handover lays it over
+  the sweep again. What changes: R1644's "the bit counts the write and is not a write" stands, read now as a bit being
+  one read's share of a write; at K = 2 the write is one read's bit, the smallest write and the read's record
+  coinciding. R896 and D4 are widened: a write is a thing with a size or an amount in a unit, or the slot a cycle keeps,
+  which meets D4's test by moving the pivot (R1645), so it affects the world. Wording (R1332): "reads are synthesized
+  into a write", naming the way (parallax, the handover), never what does the synthesizing; never say a read
+  synthesizes. Open still: who holds the write (R1660's "perhaps as the DHV holds a whole"). A reading; the pieces are
+  classical (binary search on a quantile grid, the doubling map's digits, Rényi 1957). In *Reads and Writes*, "Reads are
+  synthesized into writes" after "A sweep leaves a bit", D4 widened, a status row and the thesis paragraph; in CLAUDE.md
+  a new rule and R896's and R1644's lines revised.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
