@@ -1446,3 +1446,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   15 Dec 2026 (Tom: "yes, record the ruling and do the search"): SPN "The K search": where K could be had by two
   routes (receptors, E. coli's clusters, silicon photomultipliers, two-channel ratio sensors), and the step–reach tie
   worked out: its exponent the tail index, its constant the law (the turn 4/w², receptor occupancy 16/w²).
+
+  16 Dec 2026 (Tom: "yes, record it and park the plan"): SPN "The SiPM's two Ks, parked": an SiPM is an occupancy
+  sensor (step–reach constant 16) with two Ks by construction, N cells and about π√N levels its count tells apart; no
+  open spectra found, so no plan yet.
