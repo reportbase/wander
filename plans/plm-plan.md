@@ -184,3 +184,27 @@ the part that carries distance, is ours.
     is mostly stars that move and sit like members, which motion alone cannot separate from members, and which the
     reference list leaves out. The physics is the classical moving cluster: one space velocity, 31.9 km/s across the
     line of sight, the speed scaling with the parallax. A reproduction; the moved pivot as the route is the reading.
+
+- **Run 4's prediction** (written 16 Dec 2026 after run 3 and before run 4's script; Tom: "Yes, write the PLM run 4 plan
+  and run it"). Run 3 left 227 selected stars outside Babusiaux's list: 63 field stars by parallax and 164 that sit and
+  move like members. Run 4 reads the parallax as a second moved pivot, and asks a second list made by another method
+  whether the 164 are members. It is set from run 3's numbers, so it is a new run. The second list, Hunt & Reffert
+  2023's Melotte 22 (VizieR J/A+A/673/A114/members, DR3 source_ids, HDBSCAN on five parameters; `runs/plm/fetch4.py`),
+  was fetched before this was written: 1,721 rows, sha256 6a0700bc…; only its count and header were looked at.
+  1. Run 3's selection, as run 3 (1,312 stars).
+  2. The parallax's thumb: ϖ̃, the median parallax of run 3's selection. Each selected star with ϖ > 0 read as
+     p = ϖ/ϖ̃ by 7 reads of parallax (128 slots, edges tan(jπ/256), the corner at p = 1). Members: p in slots 59 to 68,
+     edges tan(59π/256) = 0.884 to tan(69π/256) = 1.131, about ±12% in distance (the cluster's depth across 5°, some
+     ±8%, with the faint stars' parallax errors, some 2 to 4%, a writer's band, named). Stars with ϖ ≤ 0 are dropped.
+  3. Members are also matched by position: a selected star within 1″ of a Babusiaux member whose DR2 source_id is not in
+     DR3 counts as that member (renamed).
+  - **S1.** Recovery at least 93% of the 1,129 members fetched (run 3: 96.10%).
+  - **S2.** Selected non-members 1 mas or more from 7.364: at most 15 (run 3: 63).
+  - **S3.** Of the selected stars in neither Babusiaux's list (by source_id or the 1″ match), at least half are in Hunt &
+     Reffert's (any probability).
+  - **S4.** Purity against the two lists together (a star counts as a member if either list holds it) at least 95%.
+  - **Kills:** KSA (recovery under 93%), KSB (more than 15 field stars by parallax), KSC (S3 fails), KSD (purity under
+    95% against both lists).
+  - **Reported, no prediction:** purity against Babusiaux's list alone (at most about 1,085/1,249 = 87% if the 164 stay);
+    the unlisted stars' magnitudes against the members'; Hunt & Reffert's probabilities for them; recovery of Hunt &
+    Reffert's members within the 5° field.
