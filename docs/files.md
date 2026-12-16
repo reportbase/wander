@@ -1534,3 +1534,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   a slope, one root a read, no table; on LIGO and KiDS the addresses exact at 8, 16 and 24 bits, ordered, LIGO's slots
   filling to Miller's chance shortfall with the edges fixed from K alone; none killed. Runs §45, SPN "PBY run 1", part
   1's "Writes are parallax" paragraph and a status row. No page.
+
+  16 Dec 2026 (Tom: "Proceed", after PBY): PIW, the parallax index at work. `plans/piw-plan.md` (predictions first),
+  `runs/piw/piw.py` and `run1.txt`: two LIGO streams addressed apart merge by address into their joint sort and are
+  looked up in each other exactly through the 16-bit index, the step-out share Poisson's to the third digit, the union
+  at Miller's chance shortfall; quantile edges sent across double it; none killed. Runs §46, SPN "PIW run 1", part 1's
+  "Writes are parallax" paragraph and a status row. No page.

@@ -8742,6 +8742,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   numpy's (2.7 s against 0.03 s); the gain is an index fixed beforehand. A reproduction (a radix tree on the Cauchy
   CDF, distribution counting); the index of moved pivots is the reading. In *Reads and Writes* a sentence in "Writes
   are parallax" and a status row; runs §45. No new rule.
+- **PIW run 1** (16 Dec 2026; Tom: "Proceed", after PBY; `plans/piw-plan.md`, `runs/piw/piw.py`, `run1.txt`). None
+  killed. PBY's index given work. LIGO 1245000000 and 1258000000 (2,080,768 slopes each) addressed apart by parallax,
+  nothing passed between them: merged by address, numpy's sort of both bit for bit; the union's 16-bit shortfall 1.01
+  times Miller's. Every query of one on the other through the 16-bit index finds bisection's predecessor, successor
+  and nearest value; 3.140% step out of their slot against (1 − e^(−λ))/λ = 3.150% (λ = 31.75); 5.5 comparisons in the
+  slot against bisection's 21. Quantile edges sent from one stream to the other fall 2.02 times Miller's short, the
+  stage's 1.01: edges from data (N geometry) carry their sample's chance, the stage's (K geometry) none. KiDS's even
+  and odd rows alike (exact; step-out 0.983 of the expected; leaning from its ties). A reproduction (bucket merging,
+  interpolation search with a known distribution); one index of moved pivots for streams that never meet is the
+  reading. In *Reads and Writes* a sentence after PBY's and a status row; runs §46. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

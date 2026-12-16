@@ -1196,3 +1196,19 @@ first.
     the data's quantiles balance but need the whole sorted first. KiDS leans (its 553 ties in one slot). As a sort,
     no faster than numpy's (2.7 s against 0.03 s); the gain is an index fixed beforehand. A reproduction (a radix tree
     on the Cauchy CDF); the reading is the series'.
+
+## 46. The parallax index at work (PIW run 1)
+
+`plans/piw-plan.md`, `runs/piw/piw.py`, `runs/piw/run1.txt`; SPN "PIW run 1". Predictions first.
+
+- Run 1 (16 Dec 2026, Tom: "Proceed", after PBY): **none killed**.
+  - Two LIGO streams (1245000000 and 1258000000, 2,080,768 slopes each) addressed apart by parallax, nothing passed
+    between them: merged by address they are numpy's sort of the two, bit for bit, and the union's 16-bit shortfall is
+    Miller's chance level (1.01).
+  - Each of one stream's values looked up in the other through its 16-bit index finds bisection's predecessor,
+    successor and nearest value every time; 3.140% step out of their slot against the 3.150% Poisson slots about
+    equal heat give; 5.5 comparisons in the slot against bisection's 21.
+  - Quantile edges sent from one stream to the other fall twice Miller's short (2.02): the data's edges carry their
+    sample's chance, the stage's carry none. KiDS's halves alike (look-ups exact, step-out 0.983 of the expected,
+    leaning from its ties). A reproduction (bucket merging, interpolation search); the reading is the series'.
+
