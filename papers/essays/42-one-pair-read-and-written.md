@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652 (and, since 15 December, R1656–R1658 in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660 in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -42,9 +42,9 @@ the series' gloss, bits are read as a continuum and written as a choice (R1647).
 
 ## 2. How the write uses it
 
-The write does the opposite. It keeps one end. Its record is one bit, which of two named ends, or up to log₂ K bits,
-which of the K equal slots a reader of capacity K lays on the space (R1644). The bit counts the write; it is not the
-write itself, which is the change a thing undergoes, with a size.
+The write does the opposite. It keeps one end. Its record is one bit, which of two named ends; log₂ K bits, which of
+the K equal slots a reader of capacity K lays on the space, is what log₂ K writes leave together (R1644, R1660). The
+bit counts the write; it is not the write itself, which is the change a thing undergoes, with a size.
 
 Keeping an end breaks the exchange. The read was even between home and the horizon; the record is not. And keeping an
 end moves the pivot: the next read is taken from where the write left things (R1645). A write does not undo or collapse
@@ -150,44 +150,46 @@ That is the claim and its limit: the pieces are known; the assembly is the serie
 (R1598, R1650). It changes no number. The SHV and the DHV share the physics and are expected to (R1652); what this
 reading offers is a way to see why the read and the write are two and how they make one cycle.
 
-## 7. The word, and the reader's one number
+## 7. The bit, the word, and the reader's one number
 
-Back to the baker. Each fold leaves one answer, which half, and the essay has spoken as if a write were that answer, one
-bit. It need not be. The read holds the whole pair and everything between its ends at once: every density from home to
-the horizon. A write that kept only which side of the corner would drop all the rest. Tom put it on 15 December: "maybe
-a write is bytes not bits. a sweep is over a range of values which are written as bytes"; and "a sweep is the full
-hemisphere of densities, that is a huge amount of data, makes sense that create a larget write than 1 bit." So a write
-names one of K equal-heat slots across the whole sweep, a word of log₂ K bits, a byte at K = 256 (R1656). The bit is the
-narrowest word and the first digit of every word, the corner; the later digits pick out finer stretches, fine near home
-and coarse toward the horizon, as the heat is. Counting the word's digits one by one gives the same information, by the
-chain rule, and that is the baker's folds; but the read is given whole, so the word is written whole, one act.
+Back to the baker. Each fold leaves one answer, which half, and the essay has spoken as if a write were that answer,
+one bit. On 15 December Tom asked whether it need be: "maybe a write is bytes not bits. a sweep is over a range of
+values which are written as bytes" (R1656). A day later he took it back: "Restore the sweep results in a bit .   I
+don't think bytes works for one sweep, maybe bytes are a synthesis similar to dhv." (R1660). So it stands as the baker
+has it. One fold, one sweep, leaves one bit: the read holds every density from home to the horizon at once, and what
+it leaves is which side of the corner, the one compression the pair holds exactly. A word of log₂ K bits, which of K
+equal-heat slots, a byte at K = 256, is not one fold's. It is many folds kept together, the raisin's list of halves: a
+synthesis of log₂ K sweeps, a bit each, the first the corner and each later one a finer stretch, held by whoever keeps
+the list, perhaps as the DHV holds a whole. That last is Tom's "maybe", and it stays open.
 
-What a word carries was measured (WRI run 1, LIGO and KiDS, K = 3 to 256): log₂ K bits less the contrast between the
-paint's heat and the stage's, 47 of 47 numbers as the laws give. Paint laid as the stage lays it fills a byte, 8.000
-bits; Jeffreys's paint, hot near the horizon, 7.50. This is Shannon's entropy and the quantile quantizer, classical;
-what is the series' is that the stage places the slots, so the compression needs no data to set them.
+What such a word carries was measured (WRI run 1, LIGO and KiDS, K = 3 to 256): log₂ K bits less the contrast between
+the paint's heat and the stage's, 47 of 47 numbers as the laws give. Paint laid as the stage lays it fills a byte,
+8.000 bits; Jeffreys's paint, hot near the horizon, 7.50. And where it falls short was measured digit by digit (DGT
+run 1): at the two ends, home and the horizon, alike, never at the corner. This is Shannon's entropy, the quantile
+quantizer and the chain rule, classical; what is the series' is that the stage places the slots, so the compression
+needs no data to set them.
 
-Does the word cost the essay its beginning, two points? It does not. Tom: "k is what the read compresses to."; and "k is
-the one thing a reader can know, it's own capacity." (R1657) The pivot and the picked point give the read, as before,
-and the read has no K. K is what comes out: the read held in K slots. And K is the one number a reader has. The stage is
-everyone's, the paint arrives whole and is never held as values, the thumb is a gap, not a length; so whatever a reader
-does is fixed by K alone. The bit, K = 2, is the smallest reader and the one compression the pair holds exactly: its
-edges are home, the corner and the horizon, rational, no π. Every finer word pays π or a root at its inner edges
-(Niven), and that price is the write's, not the read's.
+Does K cost the essay its beginning, two points? It does not. Tom: "k is what the read compresses to."; and "k is the
+one thing a reader can know, it's own capacity." (R1657) The pivot and the picked point give the read, as before, and
+the read has no K. K is what comes out: the read held in K slots, its write the bit. And K is the one number a reader
+has. The stage is everyone's, the paint arrives whole and is never held as values, the thumb is a gap, not a length;
+so whatever a reader does is fixed by K alone. The bit, K = 2, is the smallest reader and the one compression the pair
+holds exactly: its edges are home, the corner and the horizon, rational, no π. Every finer compression pays π or a
+root at its inner edges (Niven), which is why a word is a synthesis of bits, not one fold.
 
 Then the two vantages fall into place. Tom: "so it's really k geometry vs n geometry" (R1658). The read is K geometry:
 everything from the capacity alone, the same whether ten things lie out there or no end of them; it has the median, the
 corner, ratios and the bit, and no total, mean, scale or place. The DHV is N geometry: it needs the whole, counted, or
-declared with π where the count has no end, and has the mean, scale, places and mass. The world's record of writes, each
-a K-sized word, counted, is N geometry. The two reach one number where it needs neither a chart nor the whole, and part
+declared with π where the count has no end, and has the mean, scale, places and mass. The world's record of writes, a bit
+each, counted, is N geometry. The two reach one number where it needs neither a chart nor the whole, and part
 where it needs the whole. The contrast is not small against large: Hill's estimator of a tail keeps a fixed top k too,
 and raced against six running sums a writer carries over the beam's pivots it matched them with about 256 values stored and beat them with more
 (HLR). It is fixed from K alone, with no total, against needing the whole.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
-thing's faces sum into a word depends on how the play correlates them (WRI's third prediction, killed: the turn's faces
-summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and "has" is the word for
-what a reader holds, the "know" in the quotation is Tom's.
+thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
+the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and
+"has" is the word for what a reader holds, the "know" in the quotation is Tom's.
 
 ## 8. Fences
 
