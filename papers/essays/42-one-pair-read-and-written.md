@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW, XMT, PLM and HYC runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW, XMT, PLM, BLC and HYC runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -253,6 +253,13 @@ that (PLM run 4). No member was lost and no stray dough was left. What remained 
 out; a newer list, made another way, holds 129 of them. The raisins the first list missed were raisins: what was left
 over was where two lists disagree, not dough the folds let in. Two moves of the knife, two middles: the drift's and the
 distance's.
+
+Then the same folds, set down and not touched, were tried on two other clusters (BLC). In Praesepe they found the
+raisins as before. In α Persei they found nothing: that slab lies near the plane of the Milky Way, so crowded that the
+dough fills every direction more thickly than the raisins can, and the first fold, a count of one thing, went to the
+dough. Counting two things at once, which way and how fast together, put the raisins on top in all three slabs, because
+the dough is spread in both and the raisins gathered in both; the folds after were unchanged. The second try was made
+after seeing the first fail, so on α Persei it is a check, not a blind test.
 
 And the drift's direction turned out to hold a shape of its own (HYC). The Hyades are near enough that their stars'
 directions of drift are not parallel: traced across the sky they meet at one point, where the cluster is heading. That

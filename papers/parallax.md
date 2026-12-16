@@ -63,6 +63,12 @@ Proposition 11(a)–(c), which this paper builds on.*
   et al.'s list, Hunt and Reffert 2023's DR3 list holds 129; 99% of the selection are members by one list or the other.
   Here the parallax is used as the speed was, a ratio about a moved thumb, not as a distance: the cluster's own parallax
   is the thumb, and a member is a star whose ratio to it sits at the corner.
+- 16 December, latest (BLC runs 1 and 2; Tom: "Run blind clusters", then "Run BLC run 2"): the route, frozen, on
+  clusters it never saw. Praesepe was found unchanged (99.6% recovery, 99.0% purity); α Persei was lost at the first
+  read, the bearing's mode, which its crowded field wins. With the first read a word of two parts, bearing and speed
+  together, all three clusters were found (94% to 100% recovery, 97% to 99% purity), and both moved pivots, speed and
+  parallax, landed within 1 mas/yr and 0.05 mas of the catalogue's. The parallax enters as before, a ratio about a moved
+  thumb.
 
 **Standing marks.** Each claim carries one:
 - **[classical]**: established outside this corpus (geometry, surveying, stereo vision, astrometry), quoted;
