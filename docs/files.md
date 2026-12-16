@@ -1573,3 +1573,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   from the DHV's mean velocity, distances by v_r and tan λ agreeing with Gaia's parallaxes to 1.0068 ± 2.0%, the space
   speed 46.32 against 46.43 km/s; none killed. Runs §49, SPN "HYC run 1", part 1's "Writes are parallax" paragraph and
   a status row. No page.
+
+  16 Dec 2026 (Tom: "Update the papers and essays"): HYC carried out: the physics paper §13.1 (a paragraph after
+  PLM's), the parallax paper (a last 16 December iteration), essay 42 §7 (a paragraph, the header), the essays' README
+  (row 42) and `essays.html` (entry 42).

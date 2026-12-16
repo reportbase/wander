@@ -51,6 +51,12 @@ Proposition 11(a)–(c), which this paper builds on.*
   selected members gave v_t = 31.90 km/s against the published 32.02 and a slope of ln |μ| on ln ϖ of 0.81 to 0.86. The
   members were found by moving the pivot (run 3): the read from the field's median found the cluster far out, and the
   read again from the cluster's speed held it at the corner, purity 65% to 83%.
+- 16 December, last (HYC run 1; Tom: "Yes, write the Hyades plan and run it"): the convergent-point method on the Hyades
+  from Gaia DR3. The members' bearings alone, no parallax, meet at (97.29°, +6.97°), 0.15° from where the mean velocity
+  points once every star is placed by its parallax. Each star's radial velocity, the one bridge, then gives its parallax
+  by ϖ = 4.74 μ / (v_r tan λ): Gaia's to 0.7% in the median and 2% star by star, the cluster at 46.2 against 46.6 pc.
+  Classical parallax measures a distance from a baseline; the moving cluster measures it from a shape read with no scale
+  and one speed: two rungs of the ladder, one answer.
 
 **Standing marks.** Each claim carries one:
 - **[classical]**: established outside this corpus (geometry, surveying, stereo vision, astrometry), quoted;

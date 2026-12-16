@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW, XMT and PLM runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW, XMT, PLM and HYC runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -247,6 +247,13 @@ puts them in the middle, where the halves are finest: 96% of the published membe
 from 381 pieces to 63. That is a read, a write that moves the knife, and a read again, one turn of the cycle this essay
 is about, done on a star cluster; their speed across the sky came out at 31.9 km/s against the published 32.0, the
 classical moving cluster.
+
+And the drift's direction turned out to hold a shape of its own (HYC). The Hyades are near enough that their stars'
+directions of drift are not parallel: traced across the sky they meet at one point, where the cluster is heading. That
+point comes from directions alone, with no distance in them, and it lies 0.15° from where the cluster heads once every
+star has been placed in space by its parallax first. Then one measured speed for each star, how fast it comes toward us,
+turns the shape into distances, Gaia's to 0.7% in the median and 2% star by star. The folds keep the shape with no
+scale; one measured speed is the bridge to how far.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
