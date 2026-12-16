@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1663 in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1664 and the BYS run in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -42,9 +42,10 @@ the series' gloss, bits are read as a continuum and written as a choice (R1647).
 
 ## 2. How the write uses it
 
-The write does the opposite. It keeps one end. Its record is one bit, which of two named ends; log₂ K bits, which of
-the K equal slots a reader of capacity K lays on the space, is what log₂ K writes leave together (R1644, R1660). The
-bit counts the write; it is not the write itself, which is the change a thing undergoes, with a size.
+The write does the opposite. It keeps one end. Its record is one bit, which of two named ends; log₂ K bits, which of the
+K equal slots a reader of capacity K lays on the space, is a write too, the slot kept, and it takes log₂ K reads (R1644,
+R1660, R1664). The bit counts the write: it is one read's share of it. A write is the slot a cycle keeps or the change a
+thing undergoes, with a size.
 
 Keeping an end breaks the exchange. The read was even between home and the horizon; the record is not. And keeping an
 end moves the pivot: the next read is taken from where the write left things (R1645). A write does not undo or collapse
@@ -189,6 +190,18 @@ layout is the default curve, as a log or gamma curve is; and a synthesis of swee
 equal slots are already packed most tightly at the corner, and packing them tighter still sharpens the corner and
 carries fewer bits: at K = 256, 8 bits at equal heat, 6.94 laid evenly in ln s at the same corner step, 5.15 at half
 the step. The baker can fold finer near the middle of the slab, but each fold still says one thing, which half.
+
+How are the folds put together? Tom asked to see it: "Can we show how to create a bytes as a synthesis of reads,
+similar to parallax" (BYS). There are two ways, and the first is parallax's: move the standpoint between reads. The
+baker can keep the slab still and move the knife: each new fold is made at the middle, in heat, of the half kept so
+far, and the 255 places a byte's folds can fall are the stage's own, each found from its two neighbours by one square
+root. Or the baker can keep the knife at the middle and move the dough: the handover stretches the kept half over the
+whole slab again, 2s/(1 − s²) below the corner and ½(s − 1/s) above it, with nothing but arithmetic. On every one of
+LIGO's two million slopes and KiDS's six hundred thousand the two ways gave the same byte and the same eight bits (BYS
+run 1, `byte-synthesis.html`). Tom: "Wow, this seems a clean insight, reads synthesis into bytes or writes as we call
+them"; then "Yes. This fits our entire thesis" (R1664). The read is one fold and leaves one bit; the write is the half
+finally kept, one of K, and it takes log₂ K folds. Reads are synthesized into writes. At K = 2 a single fold is the
+whole write; a byte is a write eight folds deep. Who keeps the write is still open.
 
 Then the two vantages fall into place. Tom: "so it's really k geometry vs n geometry" (R1658). The read is K geometry:
 everything from the capacity alone, the same whether ten things lie out there or no end of them; it has the median, the
