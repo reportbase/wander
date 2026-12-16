@@ -37,6 +37,13 @@ Proposition 11(a)–(c), which this paper builds on.*
   "bar" left only in the 19 November entry above, the record. No number changed.
 - 2 December (SPN R1392; Tom: "Describe parallax using this better read write insights."): §5¾, parallax as one link
   of a chain of pivots: read, write, read. No number changed; the formulas are §1's and §6's, said in slopes.
+- 16 December (SPN R1665, then PBY, PIW and XMT; Tom: "So writes are paralax", then "Let's the put the parallax to work
+  organizing bytes."): parallax in the series' sense, the pivot moved by tangent addition (R1595), carried read after
+  read gives a write, a place among K slots rather than a distance in thumbs (R1665). Put to work, the moved pivots make
+  an index: exact equal-heat addresses to 24 bits on LIGO and KiDS (PBY), one index for streams that never meet (PIW),
+  and Hipparcos-2 matched to Gaia DR3 with the pairs of the sphere held whole and the published match for 99.73% (XMT),
+  which is the astrometric parallax catalogues themselves, organized by the series' parallax. The classical distance
+  from a baseline (§1–§7) is unchanged.
 
 **Standing marks.** Each claim carries one:
 - **[classical]**: established outside this corpus (geometry, surveying, stereo vision, astrometry), quoted;

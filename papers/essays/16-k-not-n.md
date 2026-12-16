@@ -753,6 +753,18 @@ declared, agreeing wherever a number needs no chart and no whole, parting where 
 are reads put together, eight to a byte (BYS); the record of writes is N. The searches made for the papers found the
 pieces, not the separation.
 
+*Since (16 December 2026), later.* The separation was then put to computing's own jobs. An index of moved pivots, each
+slot's middle in heat from its two edges by one root, gives every value an address to 24 bits with no table and no
+transcendental call (PBY): exact on LIGO's and KiDS's 2.7 million slopes, address order the values' order (a bucket sort
+that is numpy's, bit for bit), and on LIGO the buckets as even as a multinomial's chance with edges fixed before any
+value arrived. Two streams indexed apart merge by address and answer each other's predecessor, successor and
+nearest-value queries exactly, 3.140% of queries stepping out of their bucket against the 3.150% a Poisson load predicts
+(PIW); quantile edges computed on one stream and shipped to the other double the imbalance, where the stage's edges,
+computed from K alone, add none. On the sky the same index, over two gnomonic slopes, matches Hipparcos-2 to Gaia DR3
+with the pairs of a k-d tree and the published best neighbour for 99.73% (XMT). As a sort it is no faster than numpy's;
+what it buys is an index fixed before the data, the same for every stream, which never needs the whole. All of it is
+classical (distribution counting, interpolation search, zone matching); the K–N reading is the series'.
+
 ---
 
 ## Sources
