@@ -107,3 +107,40 @@ piece, if any, is the split: the declaration wins where it holds and the order w
 field's record against values known later.
 
 ## Runs
+
+- **Run 1** (16 Dec 2026; `runs/knv/knv.py`, `runs/knv/run1.txt`). **KK1 and KK2 not killed; KK3 and KK4 killed.**
+  - **The set.** 26,473 measurements count under the rule, in 8,931 quantities. With the cut at 2000 and σ_T ≤ σ_w/3,
+    172 quantities take part, with 946 older measurements (3 to 33 a quantity, median 4): 22 masses, 11 widths,
+    84 branching fractions and 55 others.
+  - **K1 held.** The weighted mean is nearer to today's value than the median in 108 of 172 (0.628). It held at every
+    cut and precision tried (0.600 to 0.641). The declared σ carry information the order alone throws away.
+  - **K2 held.** w ± σ_w holds T in 0.471 of the quantities, against 0.683. It holds within 2σ_w in 0.756 (against
+    0.954) and within 3σ_w in 0.860 (against 0.997): 14% of the quantities miss by more than 3σ_w, about 50 times
+    a Gaussian's share. The other cuts give 0.444 to 0.489. Henrion–Fischhoff and Bailey reproduced on values known later.
+  - **K3 killed.** Of the 24 quantities where the weighted mean misses by more than 3σ_w, the median is nearer in 12
+    (0.500, the kill's "half or fewer"). There it misses by as much (median z_m 4.12 against z_w 3.94). At the other
+    cuts the share is 0.471, 0.368 and 0.250 (on 17, 19 and 4 quantities).
+  - **K4 killed.** The median's order-statistic interval holds T in 0.599 of the 172, against a mean nominal 0.821
+    (−0.222; −0.155 to −0.204 at the other cuts). The named risk came true: the older measurements are not independent
+    draws about today's value.
+  - **Reported.**
+    - z_w has median 1.07 and 90th percentile 3.29; z_m has 1.52 and 4.47.
+    - The PDG's 2026 scale factor is above 1 for 0.538 of these quantities.
+    - By kind, the weighted mean is nearer for 0.55 of the masses and widths, 0.63 of the branching fractions and
+      0.67 of the others.
+  - **What it shows.** On a field's own record scored against values known later, the declaration wins where it holds.
+    The weighted mean beats the median in about five quantities of eight, because the quoted σ do carry who measured
+    better. It also fails more often than it says: about half of the 1σ intervals miss, and one in seven misses by
+    3σ. When it fails, the median does not rescue it, and the median's own interval, built from the order alone,
+    fails too, by about as much.
+
+    So what goes wrong is not scatter with heavy tails, which the median would hold (R1609). It is the older values
+    sharing one lean: several measurements displaced together from today's value, by a common method, common
+    systematics, or a pull toward earlier results. No estimate made from those values alone, read or declared, can see
+    a lean they share. The seam on H₀ (HMD) is therefore not settled in the read's favour by known values: at this
+    size the DHV's weighted mean is the better centre, and both vantages' intervals are too narrow.
+
+    The hope that the read holds where the declaration fails was a prediction, and it was killed.
+  - A reproduction: Stigler 1977 (the mean ahead of the median on real data with true values), Henrion and Fischhoff
+    1986 and Bailey 2017 (quoted errors too small, tails heavy). The run's own piece is the split measured against
+    later values: where the weighted mean fails, the median fails with it, because the measurements lean together.

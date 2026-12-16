@@ -1624,3 +1624,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   status row and a sentence in "Writes are parallax" after run 3's), the physics paper §13.1, the parallax paper (a "16
   December, last" iteration), essay 16 (a paragraph after its ENS note), essay 42 §7 (a paragraph) and the essays' README
   (rows 16, 42) and `essays.html` (entries 16, 42).
+
+- `plans/knv-plan.md`, `runs/knv/` (16 Dec 2026; Tom: "ok, proceed with plan and run test"): KNV, the median against
+  the weighted mean on values known later. Data: the PDG 2026 Review through its Python package (`pip install pdg`,
+  2026.0; database sha256 40dc2587…453fe; CC BY 4.0), read from the package's own `pdg.sqlite`, nothing committed.
+  Run 1: 172 quantities. The weighted mean is nearer in 0.628 and its 1σ interval holds in 0.471. The median is no
+  better where the weighted mean fails, and its order interval undercovers by 22 points; the older values lean
+  together. KK1, KK2 not killed; KK3, KK4 killed. SPN "KNV run 1". Not yet in the papers. No page.

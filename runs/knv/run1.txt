@@ -1,0 +1,41 @@
+KNV run 1: the median and the weighted mean against values known later (plans/knv-plan.md)
+PDG 2026.0 database sha256 40dc2587d9ae912d26fafb6b41f300f341d2a1f4bd620ff5b5f03827c39453fe; 1780173684.546848
+Measurements counting: 26473 in 8931 quantities; quantities with a 2026 AC or FC value: 8164
+
+== cut 2000, sigma_T <= sigma_w/3: 172 quantities, 946 older measurements ==
+K1: weighted mean nearer in 0.628 (108 of 172; ties 0)
+K2: w +- sigma_w holds T in 0.471 (nominal 0.683); within 2 sigma 0.756 (0.954), 3 sigma 0.860 (0.997)
+K3: of 24 quantities with z_w > 3, the median nearer in 0.500
+K4: the median's order interval holds T in 0.599 of 172, mean nominal 0.821 (difference -0.222)
+z_w median 1.07, 90th 3.29; z_m median 1.52, 90th 4.47
+  mass     :   22 quantities, weighted mean nearer 0.545; z_w > 3: 5, median nearer there 0.600
+  width    :   11 quantities, weighted mean nearer 0.545; z_w > 3: 3, median nearer there 0.333
+  branching:   84 quantities, weighted mean nearer 0.631; z_w > 3: 11, median nearer there 0.545
+  other    :   55 quantities, weighted mean nearer 0.673; z_w > 3: 5, median nearer there 0.400
+  PDG 2026 scale factors given for 171: median 1.00, share above 1 0.538
+  where z_w > 3: median z_w 3.94, median z_m 4.12
+  older measurements per quantity: median 4, range 3 to 33
+
+== cut 1990, sigma_T <= sigma_w/3: 144 quantities, 725 older measurements ==
+K1: weighted mean nearer in 0.611 (88 of 144; ties 0)
+K2: w +- sigma_w holds T in 0.444 (nominal 0.683); within 2 sigma 0.764 (0.954), 3 sigma 0.882 (0.997)
+K3: of 17 quantities with z_w > 3, the median nearer in 0.471
+K4: the median's order interval holds T in 0.646 of 144, mean nominal 0.826 (difference -0.180)
+z_w median 1.16, 90th 3.11; z_m median 1.48, 90th 3.70
+
+== cut 2010, sigma_T <= sigma_w/3: 131 quantities, 705 older measurements ==
+K1: weighted mean nearer in 0.641 (84 of 131; ties 0)
+K2: w +- sigma_w holds T in 0.489 (nominal 0.683); within 2 sigma 0.740 (0.954), 3 sigma 0.855 (0.997)
+K3: of 19 quantities with z_w > 3, the median nearer in 0.368
+K4: the median's order interval holds T in 0.618 of 131, mean nominal 0.823 (difference -0.204)
+z_w median 1.01, 90th 3.45; z_m median 1.44, 90th 5.82
+
+== cut 2000, sigma_T <= sigma_w/10: 35 quantities, 152 older measurements ==
+K1: weighted mean nearer in 0.600 (21 of 35; ties 0)
+K2: w +- sigma_w holds T in 0.486 (nominal 0.683); within 2 sigma 0.743 (0.954), 3 sigma 0.886 (0.997)
+K3: of 4 quantities with z_w > 3, the median nearer in 0.250
+K4: the median's order interval holds T in 0.657 of 35, mean nominal 0.812 (difference -0.155)
+z_w median 1.05, 90th 3.04; z_m median 1.69, 90th 5.51
+
+Kills: KK1 not killed, KK2 not killed, KK3 KILLED, KK4 KILLED
+[0 s]
