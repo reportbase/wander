@@ -2671,6 +2671,14 @@ looked up in each other exactly, while slot edges taken from one stream's data a
 shortfall, the data's edges carrying their sample's chance and the stage's none; and on the sky the same index matches
 Hipparcos-2 to Gaia DR3 with the pairs of a k-d tree on the sphere held whole and Gaia's published best neighbour for
 99.73%. Each is a reproduction (a radix tree on the Cauchy CDF, bucket merging, a gnomonic grid match).
+The same route finds a physical object (PLM). Each Gaia DR3 star's proper motion near the Pleiades, read as a pair,
+parts as the vantages do: its bearing has no scale, and members share it whatever their distance; its speed carries the
+distance. Read from the field's median, the speed's mode was the cluster's, far out where the read is diffuse, and the
+field crowded in (purity 65%; run 1, reading about the median itself, found no member at all). Moving the pivot to that
+speed and reading again held the cluster at the corner: 96% of Babusiaux et al.'s members at 83% purity, the field stars
+caught falling from 381 to 63. The members' tangential speed came out at 31.90 km/s against 32.02, their speed scaling
+with their parallax (slope 0.81), the classical moving-cluster method reproduced. A read, a write that moves the pivot,
+and a read again is one cycle, and the cycle is how a reader with one thumb comes to hold a thing at its corner.
 
 ### 13.2 The seams found
 

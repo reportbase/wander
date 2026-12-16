@@ -44,6 +44,13 @@ Proposition 11(a)–(c), which this paper builds on.*
   and Hipparcos-2 matched to Gaia DR3 with the pairs of the sphere held whole and the published match for 99.73% (XMT),
   which is the astrometric parallax catalogues themselves, organized by the series' parallax. The classical distance
   from a baseline (§1–§7) is unchanged.
+- 16 December, later (PLM runs 1 to 3; Tom: "Yea and run it", then "if we are making progress, please proceed"): the
+  moving-cluster method, classical parallax's older cousin (Boss 1908), reproduced on the Pleiades from Gaia DR3. A
+  member's proper motion read as a pair parts in two: the bearing, a slope with no scale, shared whatever the distance;
+  and the speed, which scales with the parallax, |μ| = ϖ·v_t/4.74, so a member's speed against the cluster's is a distance ratio. The
+  selected members gave v_t = 31.90 km/s against the published 32.02 and a slope of ln |μ| on ln ϖ of 0.81 to 0.86. The
+  members were found by moving the pivot (run 3): the read from the field's median found the cluster far out, and the
+  read again from the cluster's speed held it at the corner, purity 65% to 83%.
 
 **Standing marks.** Each claim carries one:
 - **[classical]**: established outside this corpus (geometry, surveying, stereo vision, astrometry), quoted;
