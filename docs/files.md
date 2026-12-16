@@ -1474,3 +1474,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   exact and holding little per sweep, large K holding more per sweep toward N at roots and parts; a sweep writes one
   bit whatever K; "aperture" a metaphor only. In SPN, part 1 ("The trade-off in K", after "K is set after the thumb",
   and a status row) and CLAUDE.md.
+
+  16 Dec 2026 (Tom: "K can also be tightly packed around the corner which is the apreture"; "Point is k has options
+  and they mirror the normal settings that people are familiar with,"; "Yes, k is the readers to adjust"): R1663, K's
+  options the reader's to adjust, mirroring instruments' settings (thumb the zoom, K the resolution, the packing about
+  the corner the aperture, equal heat the default curve, a synthesis exposures stacked), with the packing's bits at K
+  = 256; R1661's "naming no setter" withdrawn for K, kept for the thumb. In SPN, part 1 ("The reader's settings", a
+  status row, "K is set after the thumb" reworded) and CLAUDE.md (a new rule, R1661's line revised).

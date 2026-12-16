@@ -8632,6 +8632,27 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   takes in, how finely it separates), not a camera's depth of field, which runs the other way. Tom's "sees" is quoted;
   say "holds" in the body (no eyes, R1426). In *Reads and Writes*, "The trade-off in K", after "K is set after the
   thumb", and a status row; in CLAUDE.md at the top of the sweep's rules.
+- **R1663** (16 Dec 2026; Tom: "K can also be tightly packed around the corner which is the apreture"; then "Point is k
+  has options and they mirror the normal settings that people are familiar with,"; then "Yes, k is the readers to
+  adjust"; refining R1661, R1662): K has options, and they mirror settings people know from instruments; K and its
+  options are the reader's to adjust. The settings: the thumb is the zoom, or the pointing (where the corner sits,
+  R1631); K is the resolution (how many slots); the packing about the corner is the aperture (how wide a band the K
+  slots share); the equal-heat layout is the default curve, as a log or gamma curve is; and a synthesis of sweeps is
+  exposures stacked. The aperture is now a setting of its own beside K, not a name for K (R1662's metaphor made
+  concrete): the Cauchy's equal slots are already packed most tightly at the corner, and packing them tighter (inner
+  edges laid evenly in ln s within a band, the two end slots still running to home and the horizon, so the whole sweep
+  is still held) sharpens the corner and carries fewer bits under the Cauchy. At K = 256 (exact arithmetic on the
+  Cauchy, not data): equal heat, corner step π/K, span about 26,600, 8.00 bits, each end slot 1/256; packed at the same
+  step, span 22.6, 6.94 bits, end slots 13% each; at half the step, span 4.8, 5.15 bits, 27%; at a quarter, span 2.2,
+  3.49 bits, 38%; at an eighth, span 1.5, 2.40 bits, 44%. So a sharper corner comes by a narrower aperture (bits per
+  sweep lost, about 1.5 to 1.8 a halving) or by a larger K (about four times the parts a doubling, R1662); a paint known
+  to sit near the corner would score the narrow aperture better than the Cauchy's spread does. Who adjusts: the reader
+  (Tom's words); R1661's "naming no setter" is withdrawn for K and its packing. It stays for the thumb: nothing selects
+  the pair (R1631), and a read never picks, chooses or sets H (R1633); the read, one act, still has a pivot and a picked
+  point and nothing else, and the reader holds it in K slots it adjusts. The instruments are analogies, as the aperture
+  is (R1662): name instruments (a telescope, a scale, a meter), never the eye (R1426). In *Reads and Writes*, "The
+  reader's settings", after "The trade-off in K", a status row, and "K is set after the thumb" reworded; in CLAUDE.md a
+  new rule and R1661's line revised.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
