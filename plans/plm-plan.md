@@ -144,3 +144,22 @@ the part that carries distance, is ours.
     wide (R1661: the read is focused at the corner, diffuse past it), so the neighbouring slots took in field stars.
     The series' own fix is a moved pivot, the thumb set again at the cluster's speed found by run 2 (parallax, R1665).
     It is not run here.
+
+- **Run 3's prediction** (written 16 Dec 2026 after run 2 and its post hoc, before run 3's script; Tom: "if we are
+  making progress, please proceed"). The pivot moved (R1665): the thumb set again at the cluster's speed that run 2
+  found, so the cluster sits at the corner, where the read is focused (R1661). It is set from run 2's reported and
+  post-hoc numbers, so it is a new run, not a test blind to them.
+  1. Candidates: as run 2 (the bearing mode's slot and two either side).
+  2. The new thumb: q̃₂, the median q of the candidates in run 2's speed mode (r slot 126).
+  3. Each candidate's r₂ = q/q̃₂, by 7 reads of parallax (128 slots, edges tan(jπ/256), the corner at slot 64's lower
+     edge, r₂ = 1). Members: r₂ in slots 57 to 70, edges tan(57π/256) = 0.840 to tan(71π/256) = 1.190, about a quarter
+     level either side of the corner (speeds within about 9%).
+  - **R1.** Recovery at least 95% of the 1,129 members fetched.
+  - **R2.** Purity at least 75% (run 2: 64.61%).
+  - **R3.** Selected non-members whose parallax lies 1 mas or more from 7.364 (field stars by parallax): at most 100
+    (run 2: 381).
+  - **R4.** As P4: the median 4.74·|μ|/ϖ within 1 km/s of 32.02, and the slope of ln |μ| on ln ϖ between 0.7 and 1.3.
+  - **Kills:** KRA (recovery under 95%), KRB (purity under 75%), KRC (more than 100 field stars by parallax), KRD (R4
+    fails).
+  - **Not expected:** run 2's 212 stars at the cluster's parallax that the list leaves out move like members, so no
+    cut on motion removes them; R2 is set below 85% for that reason.
