@@ -1249,3 +1249,16 @@ first.
   - What remains are stars that move and sit like members but are not in the list. One read–write cycle: find far
     out, move the pivot, read focused.
 
+## 49. The Hyades' convergent point, from bearings alone (HYC run 1)
+
+`plans/hyc-plan.md`, `runs/hyc/fetch.py`, `runs/hyc/hyc.py`, `runs/hyc/run1.txt`; SPN "HYC run 1". Predictions first.
+
+- Run 1 (16 Dec 2026, Tom: "Yes, write the Hyades plan and run it"): **none killed**.
+  - The Hyades' convergent point from 494 members' bearings alone, each great circle's pole a direction with no scale:
+    (97.285°, +6.967°). The DHV's mean velocity, every star placed by its parallax first, points 0.145° from it.
+  - With each star's radial velocity as the one bridge, ϖ = 4.74 μ / (v_r tan λ) agrees with Gaia's parallax to 1.0068
+    in the median, with a 2.0% spread, over 158 stars.
+  - The space speed is 46.32 km/s against the DHV's 46.43. The cluster is at 46.2 pc against 46.6.
+  - The brightest stars read about 1% far, as v_r shifts of a few tenths of a km/s would make them.
+  - A reproduction (the convergent-point method).
+

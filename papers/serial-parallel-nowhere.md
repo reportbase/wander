@@ -8781,6 +8781,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   0.808. What remains (164) sit and move like members and are not in the list. One read–write cycle on a star cluster:
   the read finds it far out where the read is diffuse, the write moves the pivot, the next read holds it focused. A
   reproduction (the moving-cluster method). Runs §48. No new rule.
+- **HYC run 1** (16 Dec 2026; Tom: "Yes, write the Hyades plan and run it"; `plans/hyc-plan.md`, `runs/hyc/`). None
+  killed. The Hyades' convergent point from bearings alone: each of Babusiaux et al. 2018's 494 members' great circle
+  of motion, its pole a direction with no scale (no parallax), the point square to all of them, (97.285°, +6.967°).
+  The DHV's route, every star placed by its parallax and the mean velocity taken, points 0.145° from it. With each
+  star's radial velocity as the one bridge to amounts, ϖ = 4.74 μ / (v_r tan λ), tan λ a slope from the point: the
+  median against Gaia's parallax 1.0068, spread 2.0%, over 158 stars; the space speed 46.32 against 46.43 km/s; the
+  cluster at 46.2 against 46.6 pc. The brightest read about 1% far, the size of the v_r shifts from gravitational
+  redshift and convection. Two routes, one answer: one needs every distance before the motion, the other the motion's
+  geometry before any distance. A reproduction (the convergent-point method, Boss 1908); the bearings as the
+  scale-free part and v_r as the one bridge are the reading. The member list came from VizieR's IDIA mirror, the CfA
+  mirror and CDS not answering. In *Reads and Writes* a sentence after PLM's and a status row; runs §49. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
