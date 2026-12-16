@@ -1454,3 +1454,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   16 Dec 2026 (Tom: "yes, knowing what it should be from logic is a good starting point"): SPN "What K must be, from
   logic": K ≥ 2, the exact bit alone, K = 2^m (or 2^a times Fermat primes), K finite, K buys resolution not reach;
   reasoning, not a run; the word-act tension left for the owner.
+
+  16 Dec 2026 (Tom: "Restore the sweep results in a bit .   I don't think bytes works for one sweep, maybe bytes are a
+  synthesis similar to dhv."): R1660, one sweep results in a bit; a word of log₂ K bits is a synthesis of sweeps,
+  perhaps as the DHV holds a whole (open); superseding R1656's one-word act. In SPN, part 1 ("A sweep leaves a bit; a
+  word is a synthesis" in place of "A write is a word", the thesis paragraph, two status rows, R1644's, R1657's,
+  R1658's and R1659's paragraphs), the physics paper (§13.1, §13.2's row, the BIT account), essays 1, 16, 41 and 42
+  (§7 rewritten), the README, `essays.html`, and CLAUDE.md (R1656's line replaced).

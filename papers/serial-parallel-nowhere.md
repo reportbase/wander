@@ -8581,6 +8581,24 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   pays roots (an exact algebraic cost) or it is m exact bit-acts counted as one; which reading is right decides whether
   K > 2 is real or bookkeeping, and is the owner's to decide. Constraints (1), (2), (3) and (5) follow from our rulings;
   (4) is read from R1658; (6) holds only under reading (c).
+- **R1660** (16 Dec 2026; Tom: "Restore the sweep results in a bit .   I don't think bytes works for one sweep, maybe
+  bytes are a synthesis similar to dhv."; superseding R1656's one word written in one act; refining R1644, R1657,
+  R1658): one sweep results in a bit, restored. These are R1644's own words ("resulting in a descrite write of a 1 bit")
+  and the thesis's "a bit a cycle" (R1653). The sweep is given whole, every density from home to the horizon at once,
+  and what it leaves is which side of the corner, near or far: the one compression the pair holds exactly, with no π and
+  no root. A byte, a word of log₂ K bits naming one of K equal-heat slots, does not fit one sweep. It is a synthesis of
+  log₂ K sweeps, a bit each, the first the corner and each later one a finer stretch by the doubling, as R1649 counted
+  it ("eight cycles read a byte"), held by whoever carries them; perhaps as the DHV holds a whole (Tom's "maybe": open).
+  This settles the tension left in "What K must be, from logic": only the bit is exact in one act, and a word is exact
+  bit-acts counted, the counting a synthesis. What stands: WRI run 1's numbers are what a K-slot word carries (log₂ K
+  less the paint's contrast with the stage), now read as a synthesis's; DGT run 1's digits are the synthesis's sweeps,
+  the corner first, the loss at the two ends; KMS's faces summed are a synthesis of one-bit parts; BIT's slot counts are
+  entropies over many reads, a writer's measure (N geometry). Open: what K is for one read, now that its write is a bit;
+  K > 2 slots, and R1657's "what the read compresses to" and R1659's count both sides name, may belong to the synthesis,
+  not the sweep. In *Reads and Writes*, "A sweep leaves a bit; a word is a synthesis" in place of "A write is a word",
+  with R1644's, R1657's, R1658's and R1659's paragraphs, the thesis paragraph and two status rows reworded; the physics
+  paper §13.1, §13.2 and the BIT account; essays 1, 16, 41 and 42 (§7 rewritten), the essays' README and `essays.html`;
+  in CLAUDE.md the R1656 line replaced by R1660's.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
