@@ -1163,3 +1163,20 @@ Predictions first.
   - At 300 s V is 4.7 and 119: parts made to agree by a drifting rate keep more spread than their count gives, as WRI's
     time order. How fast parts come to agree is the play's (the detector's background). Whether a material thing's K is
     its mass is not tested.
+
+## 44. A byte as a synthesis of reads (BYS run 1)
+
+`plans/bys-plan.md`, `runs/bys/bys.py`, `runs/bys/run1.txt`; SPN "BYS run 1"; the page `byte-synthesis.html`. Predictions
+first.
+
+- Run 1 (16 Dec 2026, Tom: "Can we show how to create a bytes as a synthesis of reads, similar to parallax"; then "Yes ,
+  both"): **none killed**.
+  - Eight one-bit reads name one of 256 equal-heat slots, two ways. Parallax: the paint stays, the pivot moves, each new
+    corner the middle in heat of the slot kept, the 255 corners built from their neighbours by one square root each
+    (within 2.78 ulps of tan(jπ/512)), no call. The handover: the corner stays at 1, the paint moves by the doubling
+    map, exact in integers, no root, no call.
+  - On LIGO (2,080,768 slopes) and KiDS (597,661, the ties at 1 kept) the two routes give the same byte and the same
+    eight bits on every slope. The float64 handover matched too. The bytes carry 7.99991 and 7.99933 bits, as CBU run 5.
+  - The cost parts as the routes do: parallax pays its roots once, in a table the stage fixes, then compares (0.4 s for
+    LIGO); the handover pays nothing but arithmetic per value (195 s exact in integers). A reproduction; the reading is
+    the series'.

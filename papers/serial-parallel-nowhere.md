@@ -8653,6 +8653,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   is (R1662): name instruments (a telescope, a scale, a meter), never the eye (R1426). In *Reads and Writes*, "The
   reader's settings", after "The trade-off in K", a status row, and "K is set after the thumb" reworded; in CLAUDE.md a
   new rule and R1661's line revised.
+- **BYS run 1** (16 Dec 2026; Tom: "Can we show how to create a bytes as a synthesis of reads, similar to parallax";
+  then "Yes , both"; `plans/bys-plan.md`, `runs/bys/bys.py`, `run1.txt`; the page `byte-synthesis.html`). None killed. A
+  byte as a synthesis of eight one-bit reads (R1660), two routes: parallax, the pivot moved, its 255 corners built from
+  neighbours by one root each (worst 2.78 ulps from tan(jπ/512), 0 calls); and the handover, the corner fixed at 1 and
+  the paint moved by the doubling map, exact in integers, no root or call. On LIGO 1245000000 (2,080,768 slopes) and
+  KiDS G9 (597,661, ties at 1 kept) the bytes and all eight bits agree on every slope; the float64 handover too; entropy
+  7.999912 and 7.999326 bits (CBU run 5's). Parallax pays its roots once in a table the stage fixes (0.4 s for LIGO's
+  slopes), the handover arithmetic per value (195 s exact). A reproduction (binary search on the equal-heat grid; the
+  doubling map's digits, Rényi 1957; CBU run 5); the byte as a parallax-like synthesis is the reading. In *Reads and
+  Writes* a sentence in "A sweep leaves a bit; a word is a synthesis" and its status row; runs §44. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

@@ -62,3 +62,20 @@ sha256 91d89ea8…0020), FDD's cuts, s = |e2/e1|, the exact ties at 1 kept (CBU 
   directly).
 
 ## Runs
+
+- **Run 1** (16 Dec 2026; `runs/bys/bys.py`, `runs/bys/run1.txt`). **None killed**: KPA, KPB, KPC not killed.
+  - **P1 held.** The 255 corners built by roots lie within 2.78 ulps of tan(jπ/512) at 50 digits; 255 square roots, 0
+    transcendental calls, once for every value.
+  - **P2 held.** LIGO 1245000000 (2,080,768 slopes) and KiDS G9 (597,661, the 553 ties at exactly 1 kept): the parallax
+    byte equals the exact integer handover's on every slope, 0 differing. No LIGO slope within 10⁻¹⁴ of a corner; KiDS's
+    553 within it are its ties at the corner itself, all to slot 128 by both routes.
+  - **P3 held.** Read by read the eight bits agree on every slope: 0 bits differing.
+  - **Reported.** The handover in float64 gave the same bytes as in integers on every slope (no doubling chain lost a
+    bit inside eight reads here). Byte entropy: LIGO 7.999912 (deficit 8.8·10⁻⁵), KiDS 7.999326 (6.7·10⁻⁴), CBU run 5's;
+    every slot used; each read's share of ones within 0.0014 of ½. Cost: parallax 0.4 s for LIGO's 2 million slopes
+    (eight comparisons each against the table), the exact integer handover 195 s (eight rational maps each, integers
+    growing to thousands of bits), 0 roots, 0 calls.
+  - **What it shows.** A byte is a synthesis of eight one-bit reads, made two ways: the pivot moved (parallax, a table
+    of corners from roots, fixed by the stage) or the paint moved (the handover, rational). Two routes, one byte, bit
+    for bit, on measured data. A reproduction: binary search on the equal-heat grid against the doubling map's digits
+    (Rényi 1957; CBU run 5's handover byte); the reading, the byte as a parallax-like synthesis, is ours.
