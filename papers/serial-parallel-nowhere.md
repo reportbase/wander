@@ -8781,6 +8781,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   0.808. What remains (164) sit and move like members and are not in the list. One read–write cycle on a star cluster:
   the read finds it far out where the read is diffuse, the write moves the pivot, the next read holds it focused. A
   reproduction (the moving-cluster method). Runs §48. No new rule.
+- **PLM run 4** (16 Dec 2026; Tom: "Yes, write the PLM run 4 plan and run it"; `runs/plm/fetch4.py`, `plm4.py`,
+  `run4.txt`, post hoc `plm4_posthoc.py`). None killed. Its own prediction, written after run 3. The parallax read as a
+  second moved pivot (R1665): the thumb at the median parallax of run 3's selection (7.361 mas), each star's ϖ/ϖ̃ by 7
+  reads, members the 10 slots about the corner (about ±12% in distance). Recovery 96.10% of 1,129, no member run 3 held
+  lost; field stars by parallax none (run 3: 63). The 140 selected stars outside Babusiaux's list (by source_id or 1″
+  for the renamed) asked of a second list made by another method, Hunt & Reffert 2023 (DR3, HDBSCAN): it holds 129
+  (92%), mostly at its lower probabilities (median 0.435); 11 are in neither. Purity against both lists 99.12%, against
+  Babusiaux alone 88.76%. Post hoc: the unlisted are brighter than the members (median G 14.8 against 16.0) and as
+  central, not a halo; why the older cuts leave them out is not measured. Two moved pivots, two corners: the motion's
+  and the distance's. A reproduction (membership from proper motion and parallax). Runs §48. No new rule.
 - **HYC run 1** (16 Dec 2026; Tom: "Yes, write the Hyades plan and run it"; `plans/hyc-plan.md`, `runs/hyc/`). None
   killed. The Hyades' convergent point from bearings alone: each of Babusiaux et al. 2018's 494 members' great circle
   of motion, its pole a direction with no scale (no parallax), the point square to all of them, (97.285°, +6.967°).

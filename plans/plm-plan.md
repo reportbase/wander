@@ -208,3 +208,28 @@ the part that carries distance, is ours.
   - **Reported, no prediction:** purity against Babusiaux's list alone (at most about 1,085/1,249 = 87% if the 164 stay);
     the unlisted stars' magnitudes against the members'; Hunt & Reffert's probabilities for them; recovery of Hunt &
     Reffert's members within the 5° field.
+
+- **Run 4** (16 Dec 2026; `runs/plm/fetch4.py`, `runs/plm/plm4.py`, `runs/plm/run4.txt`; post hoc
+  `runs/plm/plm4_posthoc.py`, `run4-posthoc.txt`). **None killed**: KSA, KSB, KSC, KSD not killed.
+  - **The parallax's pivot.** The median parallax of run 3's 1,312 is 7.361 mas (135.9 pc). Read from there the
+    selection piles about the corner: slots 60 to 66 hold 18, 59, 130, 390, 405, 143 and 65; 50 lie below slot 54 and
+    5 above 73. No star has ϖ ≤ 0.
+  - **S1 held.** 1,085 of 1,129 members kept (96.10%, as run 3): the parallax band dropped no member run 3 held. With
+    the 21 renamed (1″ from a member whose DR2 source_id is not in DR3), 1,105 of 1,150.
+  - **S2 held.** No selected non-member lies 1 mas or more from 7.364 (run 3: 63). The band dropped 66 of run 3's
+    non-members, 3 of them in Hunt & Reffert's list.
+  - **S3 held.** 140 selected stars are in neither Babusiaux list; Hunt & Reffert hold 129 of them (92.1%).
+  - **S4 held.** 1,234 of 1,245 selected are in one list or the other (99.12%).
+  - **Reported.** Purity against Babusiaux alone 88.76% (by source_id alone 87.15%); against Hunt & Reffert alone
+    98.31%. The unlisted are not faint: median G 14.83 against the listed members' 15.98, parallax/error median 92 against
+    131, none under 10. Hunt & Reffert give the 129 a median probability 0.435 (55 above 0.5, 3 above 0.9). 11 are in
+    neither list (median parallax 7.33 mas). Of Hunt & Reffert's members fetched, 1,224 of 1,370 selected (89.34%), and
+    926 of their 930 with probability above 0.5. Tangential speed of the selected listed members 31.89 km/s.
+  - **Post hoc (no prediction).** The unlisted lie as the members do, concentrated to the centre (median 1.22° from it
+    against the members' 1.40°; 61 within 1°), so they are not a halo the older list missed. Why Babusiaux's cuts leave
+    them out is not measured here.
+  - **What it shows.** A second cycle: the speed's pivot held the cluster at the corner of its motion, the parallax's
+    pivot holds it at the corner of its distance, and the field stars left fall from 63 to none. What remains is what
+    two lists made by other methods disagree about: 129 of the 140 stars outside the older list are in the newer one,
+    mostly at its lower probabilities, and 11 in neither. Against both, the route's selection is 99% members. A
+    reproduction (membership from proper motion and parallax); the two moved pivots as the route are the reading.
