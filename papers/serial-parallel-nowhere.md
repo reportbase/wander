@@ -8564,6 +8564,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   arXiv:1304.2493, 2010.14886, 2407.17794 give summaries and figures). Known beforehand, seen while searching, so no
   test: 2407.17794's maximum photons against nominal cells, 51,347 of 57,600 (0.89), 82,664 of 89,984 (0.92), 125,775 of
   244,719 (0.51). Parked until raw spectra are found; a plan is written from the model first when they are.
+- **What K must be, from logic** (16 Dec 2026; Tom: "inferring k through logic is fine for now. for example, what would
+  k have to be for the math to work"; then "yes, knowing what it should be from logic is a good starting point";
+  reasoning, not a run; no new rule): from rulings already in place, five constraints. (1) K ≥ 2: with one slot there is
+  no choice, log₂ 1 = 0 bits, no corner (R1656). (2) Only K = 2 is exact in one act: the slot edges tan(jπ/2K) are
+  rational only at 0 and 1 (Niven), so every K > 2 pays a root at its inner edges (K = 4 needs √2 − 1, K = 3 needs
+  1/√3); the bit is the one compression the pair holds exactly (R1657). (3) Larger K are built by halving, one root and
+  one two-way choice each (CBU), so K = 2^m; if other roots are allowed, Gauss–Wantzel admits K = 2^a times distinct
+  Fermat primes (3, 5, 15, …), not 7. (4) K is finite: unbounded K is the continuous angle, π at every point, the DHV's
+  vantage, so a finite K is what marks the read against N geometry (R1658); this is R1658's reading, not checked as a
+  limit. (5) Reaching infinity puts no bound on K (R1630): any K ≥ 2 holds the whole sweep, and K buys resolution, the
+  corner step π/K and the span (2K/π)², so a ratio R needs about K = (π/2)√R. Tied to parts under reading (c), √(πen/2)
+  (K_eff): one part is one bit exactly, n = 1 gives K = 2, and a word of m bits takes about 0.234 × 4^m independent
+  parts (a byte about 15,350). Each extra bit of word costs four times the parts; that is the counting limit read as a
+  price. Standing tension: R1656 writes a word in one act, but only the bit is exact in one act (2). Either a word's act
+  pays roots (an exact algebraic cost) or it is m exact bit-acts counted as one; which reading is right decides whether
+  K > 2 is real or bookkeeping, and is the owner's to decide. Constraints (1), (2), (3) and (5) follow from our rulings;
+  (4) is read from R1658; (6) holds only under reading (c).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

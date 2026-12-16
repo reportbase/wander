@@ -1450,3 +1450,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   16 Dec 2026 (Tom: "yes, record it and park the plan"): SPN "The SiPM's two Ks, parked": an SiPM is an occupancy
   sensor (step–reach constant 16) with two Ks by construction, N cells and about π√N levels its count tells apart; no
   open spectra found, so no plan yet.
+
+  16 Dec 2026 (Tom: "yes, knowing what it should be from logic is a good starting point"): SPN "What K must be, from
+  logic": K ≥ 2, the exact bit alone, K = 2^m (or 2^a times Fermat primes), K finite, K buys resolution not reach;
+  reasoning, not a run; the word-act tension left for the owner.
