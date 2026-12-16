@@ -765,6 +765,15 @@ with the pairs of a k-d tree and the published best neighbour for 99.73% (XMT). 
 what it buys is an index fixed before the data, the same for every stream, which never needs the whole. All of it is
 classical (distribution counting, interpolation search, zone matching); the K–N reading is the series'.
 
+*Since (16 December 2026), last.* The claim that the index needs no N was then put to a stream (ENS). Four and a half
+hours of LIGO, 67 million slopes, went into the 16-bit index in the order they arrived. At every size from a million to
+the whole it stayed exactly as even as chance allows, Miller's shortfall to the percent, with no edge moved and nothing
+rebuilt, every slope taking the same 16 roots. An index whose edges were cut from the stream's first million stopped
+improving at that sample's own luck and ended 61 times as uneven; one kept even by rebuilding re-sorts everything seen at
+every doubling. The stream stayed on the stage's corner all the way, so it never pushed back; a stream that leans from
+the stage is the harder test, still to run. This too is classical (bucket sort with a known distribution, a sample's
+bias); the K–N reading is the series'.
+
 ---
 
 ## Sources

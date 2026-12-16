@@ -2671,6 +2671,10 @@ looked up in each other exactly, while slot edges taken from one stream's data a
 shortfall, the data's edges carrying their sample's chance and the stage's none; and on the sky the same index matches
 Hipparcos-2 to Gaia DR3 with the pairs of a k-d tree on the sphere held whole and Gaia's published best neighbour for
 99.73%. Each is a reproduction (a radix tree on the Cauchy CDF, bucket merging, a gnomonic grid match).
+On a stream with no end (ENS run 3) the index needs no N: 67 million LIGO slopes, 4.55 hours, fill its 65,536 slots as
+evenly as chance allows at every N from a million to the whole, nothing rebuilt, while edges taken from the stream's
+first million level at that sample's chance and end 61 times as uneven. The stream stayed on the stage's corner
+throughout; a stream leaning from it is the harder test. A reproduction (bucket sort with a known distribution).
 The same route finds a physical object (PLM). Each Gaia DR3 star's proper motion near the Pleiades, read as a pair,
 parts as the vantages do: its bearing has no scale, and members share it whatever their distance; its speed carries the
 distance. Read from the field's median, the speed's mode was the cluster's, far out where the read is diffuse, and the

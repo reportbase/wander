@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW, XMT, PLM, BLC and HYC runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW, XMT, ENS, PLM, BLC and HYC runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -237,6 +237,13 @@ uneven as chance. On the sky the same folds, in two slopes about a star, find Hi
 pairs as a search on the sphere held whole and the published match for 99.73%. The folds' own cuts are the stage's, the
 same for every slab; cuts taken from one slab carry that slab's luck. That is the K–N separation doing work, and all of
 it is known machinery; the reading is the series'.
+
+Then the baker kept folding while the dough kept coming (ENS). Four and a half hours of LIGO, 67 million raisins, went
+through the same folds as they arrived. At every size, from a million to the whole, the halves filled as evenly as chance
+allows, and the folds never changed: no slab measured first, nothing redone as the slab grew. A baker who had cut the
+slab where the first million raisins fell, and kept those cuts, stopped getting better and ended 61 times as uneven; one
+who kept recutting had to sort everything again each time the slab doubled. The dough never leaned away from the folds
+in those hours, so they were never pushed; dough that leans is the harder test.
 
 Then the folds found something in the sky (PLM). Each star near the Pleiades drifts, and its drift is a pair: which way,
 and how fast. Which way has no scale, and the cluster's stars share it whatever their distance; but the field drifts
