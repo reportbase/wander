@@ -1481,3 +1481,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the corner the aperture, equal heat the default curve, a synthesis exposures stacked), with the packing's bits at K
   = 256; R1661's "naming no setter" withdrawn for K, kept for the thumb. In SPN, part 1 ("The reader's settings", a
   status row, "K is set after the thumb" reworded) and CLAUDE.md (a new rule, R1661's line revised).
+
+  16 Dec 2026 (Tom: "Update the papers and essays"): R1661–R1663 carried out: the physics paper §13.1 (K adjusted by
+  the reader after the thumb, with its packing; the trade-off along the K–N axis), essay 37 §6 (K the reader's to
+  adjust), essay 42 §7 (a paragraph on the trade-off and the reader's settings, the header to R1663), the essays'
+  README and `essays.html`.

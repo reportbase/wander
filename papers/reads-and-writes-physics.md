@@ -2652,12 +2652,15 @@ A seam is a question on which the two vantages, set side by side, do not do the 
   four candidates were searched and found stated (R1598).
 
 Under the three kinds lies one axis (R1658): the SHV is K geometry, the DHV N geometry (here N is a count of things, not
-the kind N above). A read is fixed by K alone, set after the thumb (R1661): its slots, their edges, its reach and its bit, at
-a cost that does not grow with what lies out there; it has the median, the corner, ratios and the bit, and no total,
-mean, scale or place. The DHV needs the whole, counted or, where N is endless, declared (V = H, with π): it has the
-mean, scale, places and mass. Seams of kind N are mostly the same number had from K alone and from the whole; seams of
-kind Q are questions only the whole can ask. The contrast is not small against large (Hill's estimator also keeps a
-fixed top k, HLR) but fixed from K alone, with no total, against needing the whole.
+the kind N above). A read is fixed by K alone, which the reader adjusts after the thumb, with how tightly its slots are
+packed about the corner (R1661, R1663): its slots, their edges, its reach and its bit, at a cost that does not grow with
+what lies out there; it has the median, the corner, ratios and the bit, and no total, mean, scale or place. The DHV
+needs the whole, counted or, where N is endless, declared (V = H, with π): it has the mean, scale, places and mass.
+Seams of kind N are mostly the same number had from K alone and from the whole; seams of kind Q are questions only the
+whole can ask. The contrast is not small against large (Hill's estimator also keeps a fixed top k, HLR) but fixed from K
+alone, with no total, against needing the whole. Along that axis K is a trade-off (R1662): small K exact and holding
+little per sweep, large K holding more per sweep at roots and about 0.234 K² parts, K without bound the continuous
+angle, N geometry itself; whatever K, one sweep writes one bit (R1660).
 
 ### 13.2 The seams found
 
