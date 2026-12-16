@@ -1,0 +1,9 @@
+PLM run 4, post hoc: distance from the cluster's centre (deg)
+selected listed members: 1105; median 1.40, 16th-84th 0.57 to 2.74; beyond 3 deg 143
+selected unlisted: 140; median 1.22, 16th-84th 0.50 to 3.20; beyond 3 deg 25
+unlisted held by Hunt & Reffert: 129; median 1.20, 16th-84th 0.48 to 2.95; beyond 3 deg 21
+  ring 0-1 deg: listed 380, unlisted 61
+  ring 1-2 deg: listed 386, unlisted 38
+  ring 2-3 deg: listed 196, unlisted 16
+  ring 3-4 deg: listed 89, unlisted 15
+  ring 4-5.5 deg: listed 54, unlisted 10

@@ -1225,7 +1225,7 @@ first.
   - The heat's stretch (1 + s²) is the gnomonic plane's, so a cell set just above the radius makes the 3 × 3 block
     enough. A reproduction (a gnomonic grid match); the reading is the series'.
 
-## 48. The Pleiades from their motion, read as a pair (PLM runs 1 to 3)
+## 48. The Pleiades from their motion, read as a pair (PLM runs 1 to 4)
 
 `plans/plm-plan.md`, `runs/plm/`; SPN "PLM runs 1 and 2". Predictions first.
 
@@ -1248,6 +1248,14 @@ first.
   - Recovery 96.10%. Purity 82.70%. Field stars caught 63 (run 2: 381). Tangential speed 31.90 km/s, slope 0.808.
   - What remains are stars that move and sit like members but are not in the list. One read–write cycle: find far
     out, move the pivot, read focused.
+- Run 4 (its own prediction, after run 3; Tom: "Yes, write the PLM run 4 plan and run it"): **none killed**.
+  - The parallax read as a second moved pivot: the thumb at run 3's median parallax (7.361 mas), members the 10 slots
+    about the corner, about ±12% in distance.
+  - Recovery 96.10% (no member lost). Field stars by parallax 0 (run 3: 63).
+  - Of the 140 selected stars in neither Babusiaux list, Hunt & Reffert 2023's DR3 list holds 129, mostly at its lower
+    probabilities (median 0.435); 11 are in neither. Purity against both lists 99.12%; against Babusiaux alone 88.76%.
+  - Post hoc: the unlisted are brighter than the members and lie as close to the centre, not a halo.
+  - A reproduction (proper-motion and parallax membership). Two pivots moved, two corners: the motion's and the distance's.
 
 ## 49. The Hyades' convergent point, from bearings alone (HYC run 1)
 

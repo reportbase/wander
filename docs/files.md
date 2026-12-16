@@ -1577,3 +1577,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   16 Dec 2026 (Tom: "Update the papers and essays"): HYC carried out: the physics paper §13.1 (a paragraph after
   PLM's), the parallax paper (a last 16 December iteration), essay 42 §7 (a paragraph, the header), the essays' README
   (row 42) and `essays.html` (entry 42).
+  16 Dec 2026 (Tom: "Yes, write the PLM run 4 plan and run it"): PLM run 4, the parallax as a second moved pivot. Its
+  prediction was committed before the script (KSA to KSD); a second member list, Hunt & Reffert 2023 (VizieR
+  J/A+A/673/A114/members, Melotte 22, from the IDIA mirror), is fetched by `runs/plm/fetch4.py` into the cache. None
+  killed: recovery 96.10%, no field star left (run 3: 63), 129 of the 140 selected stars outside Babusiaux's list in
+  Hunt & Reffert's, purity 99.12% against both. `runs/plm/plm4.py`, `run4.txt`; post hoc `plm4_posthoc.py`,
+  `run4-posthoc.txt` (where the unlisted lie: as central as the members). Runs §48 (retitled "runs 1 to 4"), SPN "PLM
+  run 4", part 1's PLM sentence and status row.
