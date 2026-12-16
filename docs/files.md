@@ -1522,3 +1522,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   16 Dec 2026 (Tom: "Update the papers and essays"): R1666 carried out: the physics paper §13.4 (what is new is the
   axis, not a number), essay 37 §6 (a paragraph), essay 42 §7 (the vantages paragraph), essay 16 (a "Since (16
   December 2026)" note in §14), the essays' README (rows 16, 37, 42) and `essays.html` (entries 16, 37, 42).
+
+  16 Dec 2026 (Tom: "Dhv is a synthesis of reads as well,. Writes are just another kind of synthesis"; then "Yes"):
+  R1667, writes and the DHV two kinds of synthesis of reads (a write stops at K slots, K geometry; parallax a scale;
+  the DHV the whole, N geometry; one read neither). In SPN, part 1 ("Two kinds of synthesis", R1660's paragraph and
+  "Three levels" amended, a status row), CLAUDE.md (a new rule, R1660's and R1640's lines), the physics paper §13.1,
+  essay 42 §7 and header, essay 37 §6, the essays' README and `essays.html`.

@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1665 and the BYS run in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS run in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -208,6 +208,13 @@ read from a new place, and a shift of the map by tangent addition is what the se
 (R1595). Keeping the knife and stretching the dough is a zoom. Either way the write is reads put together from moved
 pivots, as parallax is. What differs is what comes out: classical parallax, two reads across a baseline, gives a
 distance in thumbs; the folds give a place among K slots, how finely the raisin is found, with no length in it at all.
+
+And Tom again: "Dhv is a synthesis of reads as well,. Writes are just another kind of synthesis" (R1667). The DHV was
+always called a synthesis of reads; the write is one too, of another kind. The baker's list of halves stops at K, the
+raisin found to one slot in K, with no length and no total in it: K geometry. The DHV joins every fold of every slab
+into one loaf held whole, with V = H declared, and has the mean, the totals and the places: N geometry. One fold is
+neither; it is only the fold. So the open guess earlier in this section, that a word might be held as the DHV holds a
+whole, was right in kind and not in extent.
 
 Then the two vantages fall into place. Tom: "so it's really k geometry vs n geometry" (R1658). The read is K geometry:
 everything from the capacity alone, the same whether ten things lie out there or no end of them; it has the median,

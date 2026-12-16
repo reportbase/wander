@@ -147,12 +147,13 @@ and Munro and Paterson's that an exact median of a stream needs more storage, st
 data median kept; it is the stage's, at the corner whatever the paint. The contrast is what each needs, K alone against
 the whole, not how much memory either keeps.
 
-A day later the split was named as the series' own: Tom: "Separating k geometry from n  geometry is what is new"
-(R1666). The weather report's two numbers are old, and so are the median's robustness, the mean's need for a whole and a
-stream's fixed memory. What the series adds is the separation held as two complete geometries of one relation space:
-they agree on every number that needs no chart and no whole, and part exactly where the whole is needed, a mean, a
-total, a prior, a place. The searches the series has made found the pieces and not that separation. It is new as a way
-of seeing, not as a number.
+A day later the split was named as the series' own: Tom: "Separating k geometry from n  geometry is what is new" (R1666).
+The weather report's two numbers are old, and so are the median's robustness, the mean's need for a whole and a stream's
+fixed memory. What the series adds is the separation held as two complete geometries of one relation space: they agree
+on every number that needs no chart and no whole, and part exactly where the whole is needed, a mean, a total, a prior,
+a place. The searches the series has made found the pieces and not that separation. It is new as a way of seeing, not as
+a number. Both sides are syntheses of reads (R1667): a write stops at K slots and stays K geometry; the normal for the
+date, a history joined into one whole, is the DHV's kind, N geometry.
 
 ---
 
