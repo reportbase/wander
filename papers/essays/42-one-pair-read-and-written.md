@@ -210,13 +210,16 @@ pivots, as parallax is. What differs is what comes out: classical parallax, two 
 distance in thumbs; the folds give a place among K slots, how finely the raisin is found, with no length in it at all.
 
 Then the two vantages fall into place. Tom: "so it's really k geometry vs n geometry" (R1658). The read is K geometry:
-everything from the capacity alone, the same whether ten things lie out there or no end of them; it has the median, the
-corner, ratios and the bit, and no total, mean, scale or place. The DHV is N geometry: it needs the whole, counted, or
-declared with π where the count has no end, and has the mean, scale, places and mass. The world's record of writes, a bit
-each, counted, is N geometry. The two reach one number where it needs neither a chart nor the whole, and part
-where it needs the whole. The contrast is not small against large: Hill's estimator of a tail keeps a fixed top k too,
-and raced against six running sums a writer carries over the beam's pivots it matched them with about 256 values stored and beat them with more
-(HLR). It is fixed from K alone, with no total, against needing the whole.
+everything from the capacity alone, the same whether ten things lie out there or no end of them; it has the median,
+the corner, ratios and the bit, and no total, mean, scale or place. The DHV is N geometry: it needs the whole,
+counted, or declared with π where the count has no end, and has the mean, scale, places and mass. The world's record
+of writes, a bit each, counted, is N geometry. The two reach one number where it needs neither a chart nor the whole,
+and part where it needs the whole. The contrast is not small against large: Hill's estimator of a tail keeps a fixed
+top k too, and raced against six running sums a writer carries over the beam's pivots it matched them with about 256
+values stored and beat them with more (HLR). It is fixed from K alone, with no total, against needing the whole. And
+that separation is what is new: Tom: "Separating k geometry from n  geometry is what is new" (R1666). The baker's
+folds, the dough's evenness, the raisin's digits are all old; the series' own is holding the slab two ways, by the
+folds alone or by the whole, and showing where the two agree and where they part.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:

@@ -2787,8 +2787,9 @@ killed, so "much" is narrowed: about seven of sixteen dissolve under the rulings
 ### 13.4 What the seams show, and the DHV's flaws
 
 No seam so far is of kind #: where both vantages answer the same question the numbers agree, and none is a new result
-(R1598). Each kind-N row is a reproduction and each kind-Q row a difference in the question. What the seams also show,
-stated plainly (R1625; Tom: "Withdraw r1616.  Dhv has many flaws, let's not pretend that it does not", then "Yes, revise
+(R1598). What is new is not a number but the axis under the kinds, the separation of K geometry from N geometry (R1666,
+§13.1). Each kind-N row is a reproduction and each kind-Q row a difference in the question. What the seams also show,
+stated plainly (R1625; Tom: "Withdraw r1616. Dhv has many flaws, let's not pretend that it does not", then "Yes, revise
 13.4"), is where the DHV's default tools do worse or cost more. None of these is a wrong number for the same question.
 
 - **Its middle misses.** The DHV's default middle is the mean. On the sphere the mean polar angle is 1 radian, slope
