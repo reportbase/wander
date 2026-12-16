@@ -1502,3 +1502,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   synthesis of log₂ K reads, a bit each (a byte eight reads), one write by parallax or the handover (BYS run 1). In
   SPN, part 1 ("Reads are synthesized into writes" after "A sweep leaves a bit", D4 widened, a status row, the thesis
   paragraph) and CLAUDE.md (a new rule; R896's and R1644's lines revised).
+
+  16 Dec 2026 (Tom: "Update the papers and essays"): R1664 and BYS carried out: the physics paper (§13.1's close, the
+  §13.2 row now "What a write carries", the BIT account), essays 1 and 16 (a read one bit, a write a synthesis of log₂
+  K reads), essay 42 (§2 on the write, §7 a paragraph on BYS's two ways and R1664, the header), the essays' README and
+  `essays.html`.
