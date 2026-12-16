@@ -73,6 +73,9 @@ Proposition 11(a)–(c), which this paper builds on.*
   stream with no end. 67 million LIGO slopes fill its slots as evenly as chance allows at every N, with nothing rebuilt;
   edges taken from a sample keep that sample's error, 61 times as uneven by the end. Parallax in the series' sense
   needs no N; the classical distance from a baseline (§1–§7) is unchanged.
+- 16 December, last (ENS run 4; Tom: "yes, write it and run it"): the same stream read so that it leans from the stage.
+  The index pays the paint's lean, the model's to 2.5%, at every N; it beats a sample's edges below the sample's chance
+  and loses above it, every address exact. Balance is lost on a leaning stream, never place.
 
 **Standing marks.** Each claim carries one:
 - **[classical]**: established outside this corpus (geometry, surveying, stereo vision, astrometry), quoted;

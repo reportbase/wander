@@ -774,6 +774,15 @@ every doubling. The stream stayed on the stage's corner all the way, so it never
 the stage is the harder test, still to run. This too is classical (bucket sort with a known distribution, a sample's
 bias); the K–N reading is the series'.
 
+The harder test was run the same day (ENS run 4). The same four and a half hours were read so that they lean from the
+stage by a known amount: each value a ratio of two totals of squares, whose law and lean are written down before any value
+is read. The fixed index then falls short by exactly that lean, at every size, and no amount of data takes it back.
+That is the price of an index that never looks: a hash function chosen for the wrong distribution. Where the lean is
+smaller than a sample's luck (0.032 bits against 0.045) the index that never looked still wins; where it is larger
+(0.217) the sample's edges win by five times. Either way every value lands in its right slot, in order: the leaning
+stream costs balance, never place. Also classical (a code fitted to the wrong law loses the relative entropy, Cover and
+Thomas §5.4); what is measured is the crossing.
+
 ---
 
 ## Sources

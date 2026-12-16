@@ -2674,7 +2674,11 @@ Hipparcos-2 to Gaia DR3 with the pairs of a k-d tree on the sphere held whole an
 On a stream with no end (ENS run 3) the index needs no N: 67 million LIGO slopes, 4.55 hours, fill its 65,536 slots as
 evenly as chance allows at every N from a million to the whole, nothing rebuilt, while edges taken from the stream's
 first million level at that sample's chance and end 61 times as uneven. The stream stayed on the stage's corner
-throughout; a stream leaning from it is the harder test. A reproduction (bucket sort with a known distribution).
+throughout. Read so that it leans from the stage by a known amount (ENS run 4, FDD's ratios of totals, F(d, d)), the same
+stream puts the index's shortfall at the paint's relative entropy to the stage, the model's to 2.5%, at every N: the
+stage's edges beat a sample's below the sample's chance (d = 2, 0.032 bits, 1.28 times) and lose above it (d = 6, 0.217
+bits, 5.3 times), every address exact. A reproduction (bucket sort with a known distribution; a code fitted to the wrong
+law, Cover and Thomas §5.4).
 The same route finds a physical object (PLM). Each Gaia DR3 star's proper motion near the Pleiades, read as a pair,
 parts as the vantages do: its bearing has no scale, and members share it whatever their distance; its speed carries the
 distance. Read from the field's median, the speed's mode was the cluster's, far out where the read is diffuse, and the

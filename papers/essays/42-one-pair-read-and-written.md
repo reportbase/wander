@@ -245,6 +245,12 @@ slab where the first million raisins fell, and kept those cuts, stopped getting 
 who kept recutting had to sort everything again each time the slab doubled. The dough never leaned away from the folds
 in those hours, so they were never pushed; dough that leans is the harder test.
 
+So the baker was given dough that leans (ENS run 4), the same hours read so that the raisins bunch near the middle by an
+amount known in advance. The folds, never changed, filled unevenly by exactly that amount, at every size, and more dough
+did not even it out. A little lean, and the folds still beat the baker who cut where the first million fell; a large
+lean, and the cutting baker won by five times. Every raisin still landed in its right half at every fold: leaning dough
+costs evenness, never place.
+
 Then the folds found something in the sky (PLM). Each star near the Pleiades drifts, and its drift is a pair: which way,
 and how fast. Which way has no scale, and the cluster's stars share it whatever their distance; but the field drifts
 that way too, the Sun's own motion, so the direction alone is a slab where the raisins and the dough are mixed. How fast
