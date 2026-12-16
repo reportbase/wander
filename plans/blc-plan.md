@@ -1,0 +1,87 @@
+# BLC: the Pleiades route, frozen, run blind on two other clusters
+
+*Plan, predictions and kills written 16 December 2026, before the run's script and before the stars were fetched
+(Claude; Tom: "Run blind clusters", to "Shall I write the plan for the blind run on Praesepe and α Persei, with the
+route frozen, and run it?"). The code was checked free first (no `plans/blc-plan.md`, no `runs/blc/`, no BLC in SPN).
+Only Hunt & Reffert 2023's cluster table rows for the two clusters were looked at (centre, radii, mean motion and
+parallax), to point the cones and to write the references below. Nothing above the "Runs" line is edited after a run.*
+
+## The question
+
+PLM found the Pleiades from Gaia DR3 by a route built over four runs (`plans/plm-plan.md`): the bearing's mode, the
+speed's mode read from the field's median, the pivot moved to the cluster's speed, the pivot moved to the cluster's
+parallax. Each run's prediction was set from the last run's numbers on the same data, so run 4's 99% purity says in part
+how well the route was fitted to the Pleiades. Does the route, frozen, find other clusters it was never fitted to?
+
+## The route, frozen (exactly PLM runs 3 and 4; `runs/plm/plm3.py`, `plm4.py`)
+
+1. **Bearing slots.** Each star's (μα*, μδ) bearing by quadrant and 6 reads of PBY's parallax recurrence on the slope:
+   256 slots of 1.40°.
+2. **Candidates.** The most-filled bearing slot and two either side.
+3. **The speed's mode.** Each candidate's r = q/q̃ (q = μα*² + μδ², q̃ the candidates' median), by 7 reads (128 slots,
+   edges tan(jπ/256)); the most-filled r slot is the cluster's speed.
+4. **The pivot moved to the speed.** q̃₂ the median q of the candidates in that slot; r₂ = q/q̃₂ by 7 reads; kept: slots
+   57 to 70.
+5. **The pivot moved to the parallax.** ϖ̃ the median parallax of what step 4 kept; p = ϖ/ϖ̃ by 7 reads (stars with
+   ϖ ≤ 0 dropped); kept: slots 59 to 68. These are the members.
+
+No threshold, slot range or count is changed. PLM run 3's assertion that the speed's mode is slot 126 is not carried:
+the route takes whatever slot is most filled.
+
+**The data, as PLM's.** Gaia DR3, G < 18, five-parameter solutions, in a cone about Hunt & Reffert's centre. The cone's
+radius is PLM's 5° scaled by distance, 5° × ϖ_HR/7.361 (the same physical size as the Pleiades' cone), a writer's
+choice, named:
+
+| Cluster | Centre (RA, Dec) | Radius | HR mean (μα*, μδ) | HR ϖ | Bearing | 4.74·|μ|/ϖ |
+| --- | --- | --- | --- | --- | --- | --- |
+| Praesepe (NGC 2632) | 130.088°, +19.666° | 3.67° | (−35.943, −12.903) mas/yr | 5.404 mas | 199.75° | 33.50 km/s |
+| α Persei (Melotte 20) | 51.332°, +49.119° | 3.90° | (+22.918, −25.463) mas/yr | 5.741 mas | 311.99° | 28.28 km/s |
+
+**The reference.** Hunt & Reffert 2023's members of each (VizieR J/A+A/673/A114/members, DR3 source_ids, with a
+probability), the list that held 98.3% of PLM run 4's selection. α Persei lies at b ≈ −7°, in a crowded field; Praesepe
+at b ≈ +32°, in a sparse one. α Persei is the harder test.
+
+## Predictions (each cluster separately)
+
+- **B1.** The bearing's mode lies in the slot of HR's mean bearing or one beside it.
+- **B2.** Recovery: at least 90% of the HR members with probability above 0.5 among the stars fetched are selected
+  (Pleiades, run 4: 926 of 930).
+- **B3.** Purity: at least 90% of the selected are HR members, any probability (Pleiades, run 4: 98.3%).
+- **B4.** Among the selected with ϖ/σ_ϖ > 10, the median 4.74·|μ|/ϖ within 1 km/s of the table's value above.
+
+**Kills:** for Praesepe KBP1 to KBP4, for α Persei KBA1 to KBA4, each the failure of B1 to B4. A failure says which
+step was fitted to the Pleiades; it is not repaired in this run.
+
+**Reported, no prediction:** the speed's mode slot and its neighbours; the counts after each step; recovery of all HR
+members fetched; where the selected non-members lie in parallax.
+
+A reproduction if it holds (membership from proper motion and parallax); the route as frozen is the reading.
+
+## Runs
+
+- **Run 1** (16 Dec 2026; `runs/blc/fetch.py`, `runs/blc/blc.py`, `runs/blc/run1.txt`; post hoc `runs/blc/blc_posthoc.py`,
+  `run1-posthoc.txt`). **Praesepe: none killed. α Persei: all four killed** (KBA1 to KBA4).
+  - **Data.** Praesepe's cone 67,541 stars, 892 of Hunt & Reffert's 1,314 members among them (666 with probability
+    above 0.5). α Persei's cone 399,155 stars, 652 of their 938 (530 above 0.5).
+  - **Praesepe, B1 held.** The bearing's mode is slot 142 (853 stars), the slot of HR's mean bearing, 199.75°.
+  - **Praesepe, the steps.** The speed's mode is r slot 121 (629 candidates against 101 and 181 beside it), the slot of
+    HR's speed. The pivot moved to the speed reads 38.01 mas/yr (HR 38.19), keeping 858; moved to the parallax, 5.401 mas
+    (HR 5.404), keeping 814.
+  - **Praesepe, B2 held.** 663 of the 666 members above 0.5 selected (99.55%); the 3 missed lie outside the bearing slots.
+  - **Praesepe, B3 held.** 806 of 814 selected are HR members (99.02%); the other 8 sit within 1 mas of the cluster's
+    parallax.
+  - **Praesepe, B4 held.** 33.45 km/s against HR's 33.50.
+  - **α Persei, B1 killed.** The bearing's mode is slot 208 (292.5° to 293.9°, 4,658 stars), 13 slots from HR's mean
+    bearing (311.99°, slot 221). No HR member is among the candidates, so every later step reads the field: the speed's
+    mode is the last slot, the parallax's pivot 3.512 mas against 5.741, 10 stars selected, none a member (B2, B3 killed),
+    their speed 49.11 km/s against 28.28 (B4 killed).
+  - **Post hoc (no prediction).** At α Persei's latitude (b ≈ −7°) the field fills every bearing slot nearly evenly, about
+    4,000 to 4,660 a slot over a wide arc (the field's median slot 955), and the cluster adds at most 196 members to a
+    slot of 4,334, less than the field's own spread from slot to slot. In Praesepe's sparse field the cluster's 299
+    make the slot of 853 the mode. Among the stars faster than 20 mas/yr, α Persei's bearing mode is slot 222, the one
+    holding most members.
+  - **What it shows.** The route is not merely fitted to the Pleiades: on Praesepe, never seen, it gives 99.6% recovery
+    and 99.0% purity with no setting changed. It fails where its first read is a count the field can win: the bearing's
+    mode assumes the cluster outnumbers the field's own scatter in some slot. In the Pleiades the field shared the
+    cluster's bearing and helped; in α Persei it buries it. The order of the reads matters there: speed then bearing
+    would find α Persei's slot (post hoc above), but that is a new route and a new run, not this one.

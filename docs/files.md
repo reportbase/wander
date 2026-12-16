@@ -1587,3 +1587,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   16 Dec 2026 (Tom: "update papers and essays"): PLM run 4 carried out: the physics paper §13.1 (sentences after PLM's,
   before HYC's), the parallax paper (a "16 December, after" iteration), essay 42 §7 (a
   paragraph after PLM's), the essays' README row 42 and `essays.html` entry 42.
+  16 Dec 2026 (Tom: "Run blind clusters"): BLC, PLM's route frozen and run blind on Praesepe and α Persei. The plan
+  and predictions (KBP1 to KBP4, KBA1 to KBA4) were committed before the stars were fetched; `runs/blc/fetch.py` takes
+  two Gaia DR3 cones (radius 5° scaled by distance) and Hunt & Reffert 2023's members of each into /tmp/blc-cache.
+  Praesepe none killed (99.55% recovery, 99.02% purity); α Persei all four killed, the bearing's mode the crowded
+  field's. `runs/blc/blc.py`, `run1.txt`; post hoc `blc_posthoc.py`, `run1-posthoc.txt`. Runs §50, SPN "BLC run 1",
+  part 1's PLM sentence and a status row.

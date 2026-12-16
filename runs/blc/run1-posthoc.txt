@@ -1,0 +1,5 @@
+BLC run 1, post hoc: the bearing counts
+praesepe: 67541 stars; the bearing mode slot 142 (853); HR members' own most-filled slot 142 holds 299 members among 853 stars; slots 139..145 all stars [504, 673, 775, 853, 715, 586, 595], HR members [33, 138, 254, 299, 137, 23, 2]; the field's median slot count 154, largest [853, 775, 726]
+   stars moving faster than 20 mas/yr: 9575; their bearing mode slot 142 (388), HR members there 299
+aper: 399155 stars; the bearing mode slot 208 (4658); HR members' own most-filled slot 222 holds 196 members among 4334 stars; slots 219..225 all stars [4373, 4377, 4468, 4334, 4222, 4052, 4023], HR members [37, 110, 179, 196, 87, 25, 4]; the field's median slot count 955, largest [4658, 4608, 4591]
+   stars moving faster than 20 mas/yr: 10818; their bearing mode slot 222 (468), HR members there 196
