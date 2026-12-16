@@ -8599,6 +8599,25 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   with R1644's, R1657's, R1658's and R1659's paragraphs, the thesis paragraph and two status rows reworded; the physics
   paper §13.1, §13.2 and the BIT account; essays 1, 16, 41 and 42 (§7 rewritten), the essays' README and `essays.html`;
   in CLAUDE.md the R1656 line replaced by R1660's.
+- **R1661** (16 Dec 2026; Tom: "don't't think k is special, it is as large as it needs to be, and probably a second
+  choice after selecting the thumb"; then "Small k is a focus, large k is diffused"; then "Yes"; refining R1657, R1658,
+  R1659, R1660): K is not special. It is set after the thumb, second, and is as large as it needs to be. The thumb
+  places the read (the zoom: where the corner sits); K sets how focused or diffuse it is (the resolution: how many
+  equal-heat slots lie between home and the horizon). Small K is a focus: at K = 2 one edge, at the thumb itself, nearer
+  or farther, everything else lumped into the two ends. Large K is diffused: at K = 256 the edges run from about
+  thumb/163 to about 163 × thumb, a span of about 26,600, the heat spread evenly over it a slot at a time, the finest
+  step π/K at the corner. So K tunes the stage's own shape, focused at the corner and diffuse past it (R1653), widening
+  the diffuse part while the slots keep equal heat. Said "K is set after the thumb", with no setter named: nothing
+  selects the pair (R1631) and a read never picks, chooses or sets (R1633). What this changes: R1657's "the one thing a
+  reader has" is withdrawn, the read having a pivot and a picked point and nothing else (R1633); R1659's K, inferred
+  from a thing by routes that agree, measures the K set for it, how finely it is laid, physics but no fixed property;
+  R1658 stands with K a number set after the thumb, the contrast fixed by K whatever N against needing the whole; "What
+  K must be, from logic" stands (K ≥ 2, the bit the one exact compression, K = 2^m by halving, K finite, K as large as
+  the resolution needs, about (π/2)√R for a ratio R); KMS's √n becomes the cost of a larger K in parts; and R1660's open
+  question is answered: one sweep leaves a bit, the focused read, and a diffuse read in K slots is what a synthesis of
+  log₂ K sweeps fills in. In *Reads and Writes*, "K is set after the thumb" in place of "K is the reader's own", with
+  the thesis paragraph, a status row and R1658's and R1659's paragraphs reworded; the physics paper §13.1; essays 37 §6
+  and 42 §7, the README and `essays.html`; CLAUDE.md's R1657 and R1659 lines revised and R1661's added.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

@@ -1461,3 +1461,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   word is a synthesis" in place of "A write is a word", the thesis paragraph, two status rows, R1644's, R1657's,
   R1658's and R1659's paragraphs), the physics paper (§13.1, §13.2's row, the BIT account), essays 1, 16, 41 and 42
   (§7 rewritten), the README, `essays.html`, and CLAUDE.md (R1656's line replaced).
+
+  16 Dec 2026 (Tom: "don't't think k is special, it is as large as it needs to be, and probably a second choice after
+  selecting the thumb"; "Small k is a focus, large k is diffused"; "Yes"): R1661, K is not special, set after the
+  thumb as large as it needs to be, small K a focus and large K diffused; R1657's "one thing a reader has" withdrawn.
+  In SPN, part 1 ("K is set after the thumb" in place of "K is the reader's own", the thesis paragraph, a status row,
+  R1658's and R1659's paragraphs), the physics paper §13.1, essays 37 §6 and 42 §7, the README, `essays.html` and
+  CLAUDE.md (R1657's and R1659's lines revised, R1661's added).

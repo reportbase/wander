@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660 in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1661 in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -150,7 +150,7 @@ That is the claim and its limit: the pieces are known; the assembly is the serie
 (R1598, R1650). It changes no number. The SHV and the DHV share the physics and are expected to (R1652); what this
 reading offers is a way to see why the read and the write are two and how they make one cycle.
 
-## 7. The bit, the word, and the reader's one number
+## 7. The bit, the word, and K after the thumb
 
 Back to the baker. Each fold leaves one answer, which half, and the essay has spoken as if a write were that answer,
 one bit. On 15 December Tom asked whether it need be: "maybe a write is bytes not bits. a sweep is over a range of
@@ -169,13 +169,15 @@ run 1): at the two ends, home and the horizon, alike, never at the corner. This 
 quantizer and the chain rule, classical; what is the series' is that the stage places the slots, so the compression
 needs no data to set them.
 
-Does K cost the essay its beginning, two points? It does not. Tom: "k is what the read compresses to."; and "k is the
-one thing a reader can know, it's own capacity." (R1657) The pivot and the picked point give the read, as before, and
-the read has no K. K is what comes out: the read held in K slots, its write the bit. And K is the one number a reader
-has. The stage is everyone's, the paint arrives whole and is never held as values, the thumb is a gap, not a length;
-so whatever a reader does is fixed by K alone. The bit, K = 2, is the smallest reader and the one compression the pair
-holds exactly: its edges are home, the corner and the horizon, rational, no π. Every finer compression pays π or a
-root at its inner edges (Niven), which is why a word is a synthesis of bits, not one fold.
+Does K cost the essay its beginning, two points? It does not. Tom first said "k is what the read compresses to."
+(R1657), and then: "don't't think k is special, it is as large as it needs to be, and probably a second choice after
+selecting the thumb"; and "Small k is a focus, large k is diffused" (R1661). The pivot and the picked point give the
+read, as before, and the read has no K. K comes second, after the thumb, as large as it needs to be. The thumb places
+the read, where the corner sits; K sets how focused or diffuse it is. At K = 2 there is one edge, at the thumb: the
+baker's one fold, nearer or farther. At K = 256 the edges run from about a hundred-and-sixtieth of the thumb to about
+a hundred and sixty thumbs, the heat spread evenly over all of it. The bit is the smallest K and the one compression
+the pair holds exactly: its edges are home, the corner and the horizon, rational, no π. Every finer compression pays π
+or a root at its inner edges (Niven), which is why a diffuse read is a synthesis of bits, not one fold.
 
 Then the two vantages fall into place. Tom: "so it's really k geometry vs n geometry" (R1658). The read is K geometry:
 everything from the capacity alone, the same whether ten things lie out there or no end of them; it has the median, the
