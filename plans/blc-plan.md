@@ -85,3 +85,28 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
     mode assumes the cluster outnumbers the field's own scatter in some slot. In the Pleiades the field shared the
     cluster's bearing and helped; in α Persei it buries it. The order of the reads matters there: speed then bearing
     would find α Persei's slot (post hoc above), but that is a new route and a new run, not this one.
+
+- **Run 2's prediction** (written 16 Dec 2026 after run 1 and its post hoc, before run 2's script; Tom: "Run BLC run
+  2"). Run 1's first read, the bearing's mode, is a count the field wins in α Persei. Run 2 changes that one read: the
+  first read is a word of two parts, the bearing and the speed together, and its mode. Everything after is frozen as in
+  run 1. It is set after run 1's post hoc (which showed α Persei's slot among fast stars, with a writer's cut at 20
+  mas/yr not used here), so it is not blind on α Persei; it is blind on nothing it changes elsewhere, and it is run on
+  all three clusters so that a fix for one is checked on the others.
+  1. **The word.** Each star's bearing slot (6 reads, 256 slots, as before) and its speed slot: r₀ = q/q̃₀, q̃₀ the median
+     q of every star in the cone (the field's thumb), by 7 reads (128 slots, edges tan(jπ/256)). The word is the pair of
+     slots, 256 × 128 cells.
+  2. **The mode.** The most-filled cell; its bearing slot is the bearing's mode. No cut on speed is set by hand: the
+     cluster is a spike in both parts at once, the field spread in both.
+  3. to 5. As run 1 (candidates the bearing slot ±2, the speed's mode from the candidates' median, the pivot moved to
+     the speed, slots 57 to 70, the pivot moved to the parallax, slots 59 to 68).
+  - The clusters: Praesepe and α Persei as run 1, and the Pleiades on PLM's cone (`/tmp/plm-cache/gaia.csv`, 5°), all
+    checked against Hunt & Reffert 2023's members (for the Pleiades `hr23.tsv`, PLM run 4's), reference motions from
+    their cluster table: Pleiades (Melotte 22) (+19.955, −45.457) mas/yr, ϖ 7.378 mas, bearing 293.70°, 4.74·|μ|/ϖ =
+    31.89 km/s; Praesepe and α Persei as run 1's table.
+  - **C1.** The word's bearing slot is HR's mean bearing's slot or one beside it.
+  - **C2.** Recovery of HR members with probability above 0.5 among the stars fetched at least 90%.
+  - **C3.** Purity against HR, any probability, at least 90%.
+  - **C4.** The median 4.74·|μ|/ϖ of the selected with ϖ/σ_ϖ > 10 within 1 km/s of the reference.
+  - **Kills:** KCL1 to KCL4 (Pleiades), KCP1 to KCP4 (Praesepe), KCA1 to KCA4 (α Persei).
+  - **Reported:** the winning cell and its count against the next cells; for α Persei, the counts after each step and
+    where the missed members are dropped.
