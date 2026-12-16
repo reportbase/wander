@@ -1,0 +1,26 @@
+PLM run 2: the speed read by parallax too, its mode (plans/plm-plan.md)
+data: Gaia DR3 within 5 deg, G < 18, five-parameter: 197234; Babusiaux et al. 2018 Pleiades members: 1326, of which 1129 are among the Gaia stars fetched (DR2 source_id equal to DR3's)
+
+bearings: 256 slots of 1.4062 deg, 6 reads a star, 1183410 roots, 0 transcendental calls
+P1 the mode: slot 209 (293.91 to 295.31 deg) holds 2851 stars; the published mean bearing 293.70 deg is in slot 208
+   reported: the largest counts [2851, 2728, 2546, 2536, 2499, 2476]; the median slot 355; around the mode [2264, 2470, 2728, 2851, 2499, 2435, 2311]
+
+candidates in the mode's slot and 2 either side: 12983 (members among them 1121); median q 47.2 (mas/yr)^2
+Q1 the speed's mode: r slot 126 holds 1452 candidates (edges tan(j pi/256): 40.7 to 81.5); the published speed's r 52.5 is in slot 126
+   reported: the largest r-slot counts [1452, 369, 342, 290, 256]; slots 124..127: [111, 171, 1452, 112]
+Q2 recovery: 1121 of 1129 members selected (99.29%)
+Q3 purity: 1121 of 1735 selected are members (64.61%)
+
+Q4 selected members with parallax/error > 10: 1121; median tangential speed 4.74|mu|/plx = 31.90 km/s (published 32.02); slope of ln|mu| on ln plx = 0.864
+   reported: Spearman correlation of |mu| with plx 0.767; tangential speed spread (16th to 84th percentile) 31.35 to 32.46 km/s; ln plx spread 0.0337, ln|mu| spread 0.0347
+   reported: members' speeds 16th-84th 48.20 to 51.20 mas/yr, their q against the candidates' median 49.3 to 55.6; members among the candidates 1121 of 12983
+
+reported: among all 1129 members, bearing spread (16th-84th) 292.45 to 294.85 deg (half-width 1.20 deg); speed spread in levels (log2 of q's 16th-84th ratio, halved) 0.087
+reported: selected non-members 614: parallax median 6.04 mas (members' 7.37); within 1 mas of 7.36: 233
+reported: members missed 8: outside the bearing slots 8, inside them but outside the speed slots 0; missed bearings [290.3, 290.3, 290.9, 291.0, 291.1, 289.1, 289.4, 291.0]
+
+KQA: not killed
+KQB: not killed
+KQC: KILLED
+KQD: not killed
+[3 s]

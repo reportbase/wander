@@ -112,3 +112,35 @@ the part that carries distance, is ours.
   - **Q4.** As P4: the median 4.74·|μ|/ϖ within 1 km/s of 32.02, and the slope of ln |μ| on ln ϖ between 0.7 and 1.3,
     among selected members with ϖ/σ_ϖ > 10.
   - **Kills:** KQA (Q1 fails), KQB (recovery under 85%), KQC (purity under 85%), KQD (Q4 fails).
+
+- **Run 2** (16 Dec 2026; `runs/plm/plm2.py`, `runs/plm/run2.txt`; post hoc `runs/plm/plm2_posthoc.py`,
+  `run2-posthoc.txt`). **Killed**: KQC killed; KQA, KQB and KQD not killed.
+  - **Q1 held.** Among the 12,983 candidates (1,121 of them members) the most-filled r slot is 126 (r from 40.7 to
+    81.5), with 1,452 candidates against 111, 171 and 112 in slots 124, 125 and 127. The published speed's r, 52.5,
+    lies in it. The field fills the slots near the corner, about evenly, and the cluster stands out as one spike far
+    out.
+  - **Q2 held.** 1,121 of the 1,129 members selected (99.29%). The 8 missed lie at bearings 289.1° to 291.1°, outside
+    the five slots.
+  - **Q3 killed.** 1,121 of 1,735 selected are members (64.61%).
+  - **Q4 held.** Among the 1,121 selected members with ϖ/σ_ϖ > 10 the median 4.74·|μ|/ϖ is 31.90 km/s (published
+    32.02), spread 31.35 to 32.46 (16th to 84th percentile). The slope of ln |μ| on ln ϖ is 0.864 (Spearman 0.767):
+    the speed carries the distance, as the moving-cluster relation says, diluted a little by the parallaxes' errors.
+  - **Reported, post hoc (no prediction).** Of the 614 selected non-members:
+    - 21 lie within 1″ of a Babusiaux member whose DR2 source_id is not in DR3 (renamed);
+    - 212 have parallaxes within 1 mas of the cluster's, 181 of them in slot 126 (stars that move and sit like
+      members but are not in the list, which used all five parameters and its own cuts);
+    - 381 are field stars by parallax (median 3.97 mas), 251 of them in the wide neighbouring slots 125 (r from 27.2 to
+      40.7) and 127 (r above 81.5).
+
+    Counting the renamed as members, purity is 65.82%; counting also the near-parallax stars in slot 126, 76.25%.
+  - **What it shows.** Read as a pair, the motion finds the Pleiades:
+    - the bearing's mode is the cluster's direction, though the field shares that bearing;
+    - the speed's mode, read by parallax from the field's median, is the cluster's speed;
+    - nearly every member is found (99.3%), and the selected members give the cluster's tangential speed to 0.1 km/s,
+      with the speed tracking the parallax.
+
+    It does not reach the purity predicted. Proper motion alone cannot separate stars that move like the cluster from
+    stars that are in it. And the thumb at the field's median put the cluster far from the corner, where slots are
+    wide (R1661: the read is focused at the corner, diffuse past it), so the neighbouring slots took in field stars.
+    The series' own fix is a moved pivot, the thumb set again at the cluster's speed found by run 2 (parallax, R1665).
+    It is not run here.

@@ -8761,6 +8761,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   nearer close-pair choices, one published match 8.46″ away). The heat's stretch (1 + s²) is the gnomonic plane's, so
   the 3 × 3 block suffices; 1.06 candidates a look-up. Two routes, one answer, on measured data; a reproduction (a
   gnomonic grid match). In *Reads and Writes* a sentence after PIW's and a status row; runs §47. No new rule.
+- **PLM runs 1 and 2** (16 Dec 2026; Tom: "Yea and run it"; `plans/plm-plan.md`, `runs/plm/`). The Pleiades from Gaia
+  DR3 proper motions within 5° of Alcyone (197,234 stars, G < 18), each motion a pair: its bearing (a slope, no scale)
+  in 256 slots by parallax, its speed (which carries the distance) read against a median. Run 1 killed (KPB, KPC,
+  KPD): the bearing's mode beside the published 293.70°, but the field shares the bearing (the solar reflex), so the
+  candidates' median speed was the field's and the band about it held no member. Run 2, its own prediction, killed on
+  purity only (KQC): the speed read by parallax from the median has its mode at the cluster's; 99.29% of Babusiaux et
+  al. 2018's 1,129 members recovered; their tangential speed 31.90 km/s against 32.02; ln |μ| on ln ϖ slope 0.864, the
+  moving-cluster relation; purity 64.61% against 85% predicted (post hoc: 21 renamed members, 212 stars at the
+  cluster's parallax not in the list, 381 field stars mostly in the wide slots next to the mode, the cluster far from
+  the corner where the read is diffuse, R1661). A reproduction (common proper-motion membership, the moving-cluster
+  method). The bearing as the scale-free part and the speed as the part that carries distance is the reading. A moved
+  pivot (the thumb at the cluster's speed) is the fix, not run. Runs §48. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
