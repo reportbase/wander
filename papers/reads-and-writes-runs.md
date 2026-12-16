@@ -1270,3 +1270,19 @@ first.
   - The brightest stars read about 1% far, as v_r shifts of a few tenths of a km/s would make them.
   - A reproduction (the convergent-point method).
 
+## 50. The Pleiades route, frozen, run blind on two clusters (BLC run 1)
+
+`plans/blc-plan.md`, `runs/blc/fetch.py`, `runs/blc/blc.py`, `runs/blc/run1.txt`; SPN "BLC run 1". Predictions first,
+written before the stars were fetched.
+
+- Run 1 (16 Dec 2026, Tom: "Run blind clusters"): **Praesepe none killed; α Persei all four killed.**
+  - PLM's route frozen: bearing mode, speed mode from the median, the pivot moved to the speed, then to the parallax; no
+    setting changed. Checked against Hunt & Reffert 2023.
+  - Praesepe: the bearing and speed modes in HR's slots; 99.55% of members above probability 0.5 found, 99.02% of the
+    selection members; 33.45 against 33.50 km/s.
+  - α Persei: the bearing's mode is the field's, 13 slots from the cluster's; no member reaches the candidates, so every
+    step after reads the field. Post hoc: in that crowded field (b ≈ −7°) the field fills every slot with about 4,000 to
+    4,660 stars, and the cluster adds at most 196.
+  - The route travels to a sparse field unchanged; its first read, a count, fails where the field outnumbers the cluster
+    in every bearing. A reproduction where it holds (membership from proper motion and parallax).
+

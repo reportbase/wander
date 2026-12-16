@@ -8802,6 +8802,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   geometry before any distance. A reproduction (the convergent-point method, Boss 1908); the bearings as the
   scale-free part and v_r as the one bridge are the reading. The member list came from VizieR's IDIA mirror, the CfA
   mirror and CDS not answering. In *Reads and Writes* a sentence after PLM's and a status row; runs §49. No new rule.
+- **BLC run 1** (16 Dec 2026; Tom: "Run blind clusters"; `plans/blc-plan.md`, `runs/blc/`). PLM's route frozen (bearing
+  mode, speed mode from the median, the pivot moved to the speed, then to the parallax; no setting changed) and run
+  blind on two clusters, predictions written before the stars were fetched, checked against Hunt & Reffert 2023.
+  Praesepe, none killed: the bearing and speed modes in the slots of HR's mean motion; 663 of 666 members above
+  probability 0.5 found (99.55%), 806 of 814 selected members (99.02%); 33.45 against 33.50 km/s. α Persei, all four
+  killed: the bearing's mode is the field's, 13 slots from the cluster's, so no member reached the candidates. Post hoc:
+  at b ≈ −7° the field fills every bearing slot with about 4,000 to 4,660 stars and the cluster adds at most 196; among
+  stars faster than 20 mas/yr the mode is the cluster's slot. The route is not merely fitted to the Pleiades; its first
+  read, a count, fails where the field outnumbers the cluster in every bearing. Which read comes first matters; speed
+  before bearing would be a new route and a new run. A reproduction where it holds. In *Reads and Writes* a sentence
+  after PLM's and a status row; runs §50. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

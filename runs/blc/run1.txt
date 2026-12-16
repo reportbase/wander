@@ -1,0 +1,38 @@
+
+==== Praesepe (NGC 2632)
+data: Gaia DR3 cone 67541 stars; Hunt & Reffert members 1314, 892 among the stars fetched (666 with probability > 0.5)
+B1 bearing mode slot 142 (199.69 to 201.09 deg), 853 stars; HR's mean bearing 199.75 deg is in slot 142
+   reported: around the mode [504, 673, 775, 853, 715, 586, 595]; candidates 3602 (HR members among them 851)
+   reported: speed mode r slot 121 with 629 candidates; slots 118..123: [14, 27, 101, 629, 181, 20]; the median q 113.8; HR's speed's r 12.8 in slot 121
+   reported: the pivot moved to the speed: 38.01 mas/yr (HR 38.19); kept 858 (HR members 807)
+   reported: the pivot moved to the parallax: 5.401 mas (HR 5.404); kept 814
+B2 recovery of HR members with probability > 0.5: 663 of 666 (99.55%)
+B3 purity against HR, any probability: 806 of 814 (99.02%)
+B4 median 4.74|mu|/plx of 814 selected with parallax/error > 10: 33.45 km/s (HR's 33.50)
+   reported: recovery of all HR members fetched 806 of 892 (90.36%)
+   reported: selected non-members 8: parallax median 5.30 mas, within 1 mas of 5.40: 8; G median 16.55
+   reported: HR p > 0.5 members missed 3: outside the bearing slots 3, dropped at the speed 0, at the parallax 0
+
+==== alpha Persei (Melotte 20)
+data: Gaia DR3 cone 399155 stars; Hunt & Reffert members 938, 652 among the stars fetched (530 with probability > 0.5)
+B1 bearing mode slot 208 (292.50 to 293.91 deg), 4658 stars; HR's mean bearing 311.99 deg is in slot 221
+   reported: around the mode [4348, 4400, 4410, 4658, 4519, 4591, 4573]; candidates 22578 (HR members among them 0)
+   reported: speed mode r slot 127 with 351 candidates; slots 124..127: [265, 274, 324, 351]; the median q 7.8; HR's speed's r 150.3 in slot 127
+   reported: the pivot moved to the speed: 35.68 mas/yr (HR 34.26); kept 61 (HR members 0)
+   reported: the pivot moved to the parallax: 3.512 mas (HR 5.741); kept 10
+B2 recovery of HR members with probability > 0.5: 0 of 530 (0.00%)
+B3 purity against HR, any probability: 0 of 10 (0.00%)
+B4 median 4.74|mu|/plx of 10 selected with parallax/error > 10: 49.11 km/s (HR's 28.28)
+   reported: recovery of all HR members fetched 0 of 652 (0.00%)
+   reported: selected non-members 10: parallax median 3.45 mas, within 1 mas of 5.74: 0; G median 16.00
+   reported: HR p > 0.5 members missed 530: outside the bearing slots 530, dropped at the speed 0, at the parallax 0
+
+KBP1: not killed
+KBP2: not killed
+KBP3: not killed
+KBP4: not killed
+KBA1: KILLED
+KBA2: KILLED
+KBA3: KILLED
+KBA4: KILLED
+roots 3173155, 0 transcendental calls in the addresses; [3 s]
