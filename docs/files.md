@@ -1593,3 +1593,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Praesepe none killed (99.55% recovery, 99.02% purity); α Persei all four killed, the bearing's mode the crowded
   field's. `runs/blc/blc.py`, `run1.txt`; post hoc `blc_posthoc.py`, `run1-posthoc.txt`. Runs §50, SPN "BLC run 1",
   part 1's PLM sentence and a status row.
+  16 Dec 2026 (Tom: "Run BLC run 2"): BLC run 2, its prediction committed before the script (KCL, KCP, KCA 1 to 4).
+  The first read made the mode of a word (bearing slot, speed slot about the cone's median q), the rest frozen; run on
+  the Pleiades (PLM's cache, `hr23.tsv`), Praesepe and α Persei. None killed: recovery 100%, 99.55%, 93.96%; purity
+  98.01%, 99.02%, 96.51%. `runs/blc/blc2.py`, `run2.txt`. Runs §50 (retitled "runs 1 and 2"), SPN "BLC run 2", part
+  1's sentence and status row.

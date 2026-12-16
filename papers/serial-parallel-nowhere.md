@@ -8813,6 +8813,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   read, a count, fails where the field outnumbers the cluster in every bearing. Which read comes first matters; speed
   before bearing would be a new route and a new run. A reproduction where it holds. In *Reads and Writes* a sentence
   after PLM's and a status row; runs §50. No new rule.
+- **BLC run 2** (16 Dec 2026; Tom: "Run BLC run 2"; `runs/blc/blc2.py`, `run2.txt`). None killed, on all three clusters.
+  Its own prediction, written after run 1's post hoc. One read changed, the first: the mode of a word of two parts, the
+  bearing's slot and the speed's slot about the whole cone's median q, 256 × 128 cells, instead of the bearing's mode
+  alone; the rest of the route frozen. The fullest cell is the cluster's in every cone (α Persei 432 stars, 196 members;
+  the field, spread in both parts, fills no cell as full). Recovery of Hunt & Reffert's members above probability 0.5:
+  the Pleiades 100%, Praesepe 99.55%, α Persei 93.96%; purity 98.01%, 99.02%, 96.51%, every stray within 1 mas of its
+  cluster's parallax; tangential speeds within 0.05 km/s. A count of one part is what a crowded field wins, a count of
+  two parts at once what it does not: the cluster is compact in both, the field spread in both. Not blind on α Persei,
+  checked on the other two. A reproduction (membership from proper motion and parallax); the word and the moved pivots
+  as the route are the reading. Runs §50. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
