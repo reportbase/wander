@@ -1601,3 +1601,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   16 Dec 2026 (Tom: "Update papers and essays"): BLC carried out: the physics paper §13.1 (sentences after PLM run
   4's, before HYC's), the parallax paper (a "16 December, latest" iteration), essay 42 §7 (a paragraph after PLM's and
   the header), the essays' README row 42 and `essays.html` entry 42.
+
+  16 Dec 2026 (Tom: "yes, write it and then run it.", to the index on a stream with no end): ENS, the parallax index on an
+  endless stream. `plans/ens-plan.md` (predictions first), `runs/ens/ens.py`, `run2.txt` and `run3.txt`. Run 1 stopped by
+  my code (a segment with a gap); run 2 void by my set-up (one usable segment in the stretch chosen); run 3 on the longest
+  O3a stretch with both detectors observing, 32 segments and 66.6 million slopes. Run 3: the parallax index at K = 2¹⁶
+  within 1% of Miller's chance at every N from 2²⁰ to the whole, nothing rebuilt; edges from the first 2²⁰ slopes level
+  at their sample's chance, 61 times as short by the end; every segment within twice Miller's; none killed. Not yet in
+  the runs file, SPN or the papers. No page.
