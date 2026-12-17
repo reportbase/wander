@@ -9033,6 +9033,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   congruence on a² + b² is a pattern on the lattice. The mechanism named after run 7, measured. A reproduction. The GPD
   line in one place: the stage the fairness (Hecke), the zeros the long-range rigidity (RW), the small primes' sieve
   the short-range floor (Chen et al.'s form). No new rule.
+- **BLC run 6, the blind run** (17 Dec 2026; Tom: "Write the blind run plan and run it"; `runs/blc/fetch6.py`,
+  `blc6.py`, `run6.txt`). As predicted on all 24 kills: none killed on Blanco 1, NGC 2547, NGC 3532, NGC 2682 and
+  Ruprecht 147; NGC 6633 all four killed. Run 5's route frozen and taken unchanged, on six clusters chosen from Hunt &
+  Reffert's cluster table alone, the prediction committed before the stars were fetched. Recovery of their members above
+  probability 0.5: 100%, 97.31%, 94.47%, 98.92%, 100%; purity 99.28%, 96.81%, 97.48%, 99.61%, 93.94%; tangential speeds
+  within 0.1 km/s. In NGC 3532's cone, at b = +1.4°, the parallax's median is the field's (0.69 mas) and the contrast
+  keeps the cluster's slot (2.087 against 2.088 mas), where run 4's route would have lost it. NGC 6633, at 2.2 mas/yr
+  inside the field's slow stars, is lost at the first read, as written (its own cell 0.96). With runs 2 and 5, ten of
+  thirteen clusters found by one route with nothing set per cluster, the three missed lost at the first read where the
+  cluster's cell does not stand above the field's chance. A reproduction (membership from proper motion and parallax);
+  every read that chooses a place a contrast, the beam's tilt times the root of the load, and every band about a moved
+  pivot, is the reading. Runs §50. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
