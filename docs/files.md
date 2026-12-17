@@ -1644,7 +1644,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   breaks seen by bits (5.4σ, 3.7σ). SPN "CRS run 1". Run 2 (17 Dec 2026, Tom: "plan and run the
   K-slot test"): `crs2.py` reads the events in K slots equal in the ratio (K = 2 to 64) and fits the counts; the
   variance ratio follows the grouped Fisher information worked out first (0.7 at one bit, 0.98 at three, 1 at six), K6
-  killed in one cell by a band too narrow (`after2.py`: ten fresh bootstraps, 0.745 ± 0.016). SPN "CRS run 2". No page. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"):
+  killed in one cell by a band too narrow (`after2.py`: ten fresh bootstraps, 0.745 ± 0.016). SPN "CRS run 2". Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §58, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`. No page. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"):
   runs §58, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - `plans/aug-plan.md`, `runs/aug/` (17 Dec 2026; Tom: "plan and run the Auger dipole test"): AUG, the cosmic-ray
   dipole in right ascension from the Auger open data (release 3, `dataSummarySD1500.csv`, kept outside the repo; source,

@@ -352,6 +352,12 @@ it matches the usual answer, and finds both places where the steepness changes, 
 the folds pay a little more than before, about a third more scatter, a price worked out before looking; the
 logarithms' average settles, so it is the better tool on a clean slope.
 
+And more questions an arrival close the gap (CRS, again). Ask each arrival not one above-or-below question but two,
+three, more, each halving its window again, still with no logarithm anywhere. One question holds about three quarters
+of what the logarithms hold; two questions, 93 parts in a hundred; three, 98; six, all of it. The first question
+carries the most, and each further one less, by a curve worked out before the arrivals were looked at. The word of
+questions grows toward the whole, which is how few reads can stand in for many numbers.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and

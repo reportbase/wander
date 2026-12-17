@@ -1560,7 +1560,7 @@ Predictions first.
     dipole at all.
 - A reproduction (Rayleigh 1880; the Pierre Auger Collaboration, Science 357 (2017) 1266; the sign test's 8/π², Pitman).
 
-## 58. The cosmic-ray spectrum's index read by one bit an event (CRS run 1)
+## 58. The cosmic-ray spectrum's index read by one bit an event, then by K slots (CRS runs 1 and 2)
 
 `plans/crs-plan.md`, `runs/crs/crs.py`, `runs/crs/run1.txt`; SPN "CRS run 1". Predictions first.
 
@@ -1577,3 +1577,15 @@ Predictions first.
     bends inside the window, the routes part, neither a γ.
 - A reproduction (Auger 2020; Hill 1975; Aban, Meerschaert and Panorska 2006; the quantile estimator of a Pareto's
   index).
+- Run 2 (17 Dec 2026, Tom: "plan and run the K-slot test"): **K5 and K7 not killed; K6 killed in one cell of fifteen**.
+  - The same events in K slots equal in the ratio, K = 2, 4, 8, 16, 64: an event's slot by comparisons with the edges,
+    a word of log₂ K reads, no logarithm an event; the index fitted to the counts (the grouped likelihood).
+  - The index within 1.6σ of the likelihood's at every K (K5).
+  - The information held, against the grouped Fisher information worked out first: 0.69–0.78 at one bit, 0.91–0.96 at
+    two, 0.98–0.99 at three, 0.995–0.997 at four, 1.000 at six; rising in every window (K7). Each further bit holds
+    less than the one before.
+  - K6 killed in [3, 5) at K = 2: 0.779 against 0.738. Ten fresh bootstraps give 0.745 ± 0.016; the band's error, from
+    batches inside one bootstrap, fell below its floor where the ratio's own spread is 0.016. The fifth band set
+    without the draws' real spread.
+  - R1662's trade-off between K and N geometry as a measured curve. A reproduction (grouped estimation, Sheppard 1898,
+    Fisher 1922).

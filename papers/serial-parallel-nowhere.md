@@ -9078,7 +9078,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   0.745 ± 0.016, the window a power law (χ² 11.1 on 14); the band's error, from batches within one bootstrap, fell below
   its floor of 0.010 where the ratio's own spread is 0.016. The fifth band set without the draws' real spread. R1662's
   trade-off between K and N geometry as a measured curve: one read holds three quarters, a word of three 98 %. A
-  reproduction (grouped estimation, Sheppard, Fisher). No new rule.
+  reproduction (grouped estimation, Sheppard, Fisher). No new rule. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §58, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
