@@ -1,0 +1,35 @@
+file sha256 b5abfe82e8a280c1ce571e5d38c85ebc8393e2ba76054e4734e39ebe9d451e1b
+rows 24319, distinct ids 24285, theta<60 with energy and RA 22727
+
+== 4-8 EeV: N = 5864, median E 5.08 EeV
+  Rayleigh: a -0.0171 b +0.0213 r 0.0273 phase  128.7  p 3.35e-01  sigma sqrt(2/N) 0.0185
+  bits:     u -0.0123 v +0.0085 -> a -0.0193 b +0.0134 r 0.0235 phase  145.2  p 5.19e-01
+  bootstrap: sd Rayleigh a,b 0.0185 0.0185; bits a,b 0.0203 0.0206
+  bootstrap r: Rayleigh 16-84% [0.0179, 0.0496]  bits [0.0162, 0.0493]
+  variance ratio Rayleigh/bits: a 0.832  b 0.806   (8/pi^2 = 0.811)
+  difference bits - Rayleigh: r -0.0038 (sd 0.0097, 0.39 sd); phase +16.6 deg (sd 32.2, 0.51 sd)
+  K =  4 slots: r 0.0235 phase  145.2
+  K =  8 slots: r 0.0262 phase  124.8
+  K = 16 slots: r 0.0290 phase  129.3
+  K = 64 slots: r 0.0276 phase  127.3
+  A4 bound: r < 0.0604
+
+== >=8 EeV: N = 2453, median E 11.65 EeV
+  Rayleigh: a -0.0461 b +0.0339 r 0.0572 phase  143.7  p 1.34e-01  sigma sqrt(2/N) 0.0286
+  bits:     u -0.0216 v +0.0281 -> a -0.0339 b +0.0442 r 0.0557 phase  127.5  p 2.14e-01
+  bootstrap: sd Rayleigh a,b 0.0291 0.0279; bits a,b 0.0323 0.0313
+  bootstrap r: Rayleigh 16-84% [0.0384, 0.0910]  bits [0.0361, 0.0934]
+  variance ratio Rayleigh/bits: a 0.810  b 0.795   (8/pi^2 = 0.811)
+  difference bits - Rayleigh: r -0.0015 (sd 0.0150, 0.10 sd); phase -16.2 deg (sd 24.3, 0.67 sd)
+  K =  4 slots: r 0.0557 phase  127.5
+  K =  8 slots: r 0.0460 phase  138.9
+  K = 16 slots: r 0.0494 phase  140.2
+  K = 64 slots: r 0.0566 phase  143.0
+  A3 band: r 0.047 +- 0.0857; phase 100 +- 104.4
+
+== verdicts
+  A1 4-8 EeV: holds (phase tested: False)
+  A1 >=8 EeV: holds (phase tested: False)
+  A2: holds
+  A3: holds
+  A4: holds

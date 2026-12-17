@@ -1637,6 +1637,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   band-passed, lags 1 to 32: Van Vleck within 0.0038 of the full-resolution ρ, the sweeps' pivots within 0.0037, the two
   within 0.0006 of each other; none killed. SPN "OBC run 1". Not yet in the papers. No page.
 
+- `plans/aug-plan.md`, `runs/aug/` (17 Dec 2026; Tom: "plan and run the Auger dipole test"): AUG, the cosmic-ray
+  dipole in right ascension from the Auger open data (release 3, `dataSummarySD1500.csv`, kept outside the repo; source,
+  licence and sha256 in the plan), read by Rayleigh's sums and by two bits an event. `aug.py` takes the file's path
+  (`python -I runs/aug/aug.py FILE`), prints both routes, 2,000 bootstrap resamples, the K-slot harmonics and the
+  verdicts. Run 1: none killed; the routes agree, the variance ratio 0.80–0.83 (8/π²); the dipole at 2.0 σ in the open
+  tenth, its bands too wide to test it. SPN "AUG run 1". No page.
 - `plans/gpd-plan.md`, `runs/gpd/` (17 Dec 2026; Tom: "plan and run the primes on the dial"): GPD, the Gaussian primes
   on the dial, each a + bi read and squared eight times in integers (`gpd.py`, no data; sieve to 10⁷, mpmath for the
   60-digit check). `after1.py` works out, on run 1's counts, the mirror, the octant's χ² and the axis. Run 1: every byte

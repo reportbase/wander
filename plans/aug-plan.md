@@ -72,3 +72,34 @@ The counts per bin; both routes' amplitudes, phases and chance probabilities; th
 harmonics.
 
 ## Runs
+
+### Run 1 (17 December 2026): none killed; the price of a bit measured, the dipole too faint in a tenth of the data
+
+`runs/aug/aug.py`, output `runs/aug/run1.txt`. The file's sha256 checked as above. 24,319 rows, 24,285 distinct events,
+22,727 with θ < 60°: 5,864 between 4 and 8 EeV (median 5.08 EeV), 2,453 at 8 EeV and above (median 11.65 EeV).
+
+| | 4–8 EeV | ≥ 8 EeV |
+| --- | --- | --- |
+| Rayleigh r, phase, p | 0.0273, 128.7°, 0.34 | 0.0572, 143.7°, 0.13 |
+| bits r, phase, p | 0.0235, 145.2°, 0.52 | 0.0557, 127.5°, 0.21 |
+| difference in r (bootstrap σ) | −0.0038 (0.39 σ) | −0.0015 (0.10 σ) |
+| difference in phase (bootstrap σ) | +16.6° (0.51 σ) | −16.2° (0.67 σ) |
+| variance ratio Rayleigh / bits, a and b | 0.832, 0.806 | 0.810, 0.795 |
+| K = 8, 16, 64 slots: r | 0.026, 0.029, 0.028 | 0.046, 0.049, 0.057 |
+
+- **A1 holds** in both bins: the two routes give one answer, within a fraction of the noise of their difference. The
+  phase was not tested: neither amplitude reached 2 of its σ in either bin (above 8 EeV, 2.0 σ for Rayleigh, 1.7 for the
+  bits). Its phase differences are reported only.
+- **A2 holds**: 0.810 and 0.795, about 8/π² = 0.811. The bit route reads the dipole with the median's efficiency, as
+  predicted: a reproduction of the classical sign test's price, on cosmic rays.
+- **A3 holds**, but the band was nearly empty: with 2,453 events σ = 0.029, so 3σ took in zero amplitude and any phase
+  within 104°. The amplitude (0.057) sits 0.35 σ from Auger's 0.047; the phase (144°) 44° from 100°, 1.3 σ_φ.
+- **A4 holds**: 0.027 below the bound 0.060. Read on its own, that amplitude is 1.5 σ, chance (p = 0.34).
+
+What the run shows: on measured directions, the two bits an event (the half-planes as intervals of the written angle,
+no trigonometric call, π once at the declared share-to-amplitude step) recover Rayleigh's harmonic within noise, and pay
+the price in variance that classical statistics names (8/π², the median's efficiency, Pitman's for the sign test). The
+sky's dipole itself is not established by a tenth of the data: above 8 EeV it stands at 2.0 σ (p = 0.13), where Auger's
+full sample stands at 5.2 σ. A3 and A4 held because their bands were wide, not because they were tested hard; the
+prediction should have sized the bands from the open sample's count before writing them, and did not (the count was not
+computed). A reproduction, and a weak one on the sky; strong on the price. No new rule.
