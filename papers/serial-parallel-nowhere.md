@@ -9362,7 +9362,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   endless record is at most its lean, once (Bayes–Laplace 0.0323 bits). A reading: no heat, bath or carrier is in the
   series; whether anything is ever erased is open (R1607, R1620, R1664). Part A gathers what is measured in three layers,
   capacity (BIT, WRI, DGT, BYS, CRS 2, KAL), the price of a bit (AUG, CRS 1, XTL, BTL) and entropy per pass (OBP, CBU,
-  CNS, FDD, FDC, GRC), each with its classical source; the assembly is the claim. No new rule.
+  CNS, FDD, FDC, GRC), each with its classical source; the assembly is the claim. No new rule. Carried out 17 Dec 2026 (Tom: "yes", to carrying Part B into part 1 and essay 42): part 1's paragraph "Where letting go costs, and why the Cauchy's record cannot be shortened" and its status row, essay 42's Landauer item and a §7 paragraph, the README and `essays.html`.
 - **Part 1 and §13 consolidated** (17 Dec 2026; Tom: "Consolidate part 1 and §13", after stock-take 2). *Reads and
   Writes in Physics* gains §13.5, "Where the read wins, measured, and what stays a reading": the three conditions in one
   table with their measured cases, where the carried route matched or won, the conditions' common source (no total, mean
