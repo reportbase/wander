@@ -46,15 +46,28 @@ CHECK = os.environ.get("BLC_CHECK")     # count-check an existing cone file inst
 for key, (name, ra, de, r) in CL.items():
     f = f"{C}/{key}-gaia.csv"
     if not os.path.exists(f):
+        # Each strip is kept as it comes, in a .part file with the edge reached, so a fetch stopped part way (HSC 2636's
+        # cone twice ran past a two-hour limit on 17 Dec 2026) carries on from there; and a strip widens again, up to
+        # half a degree, once the last came back under 8,000 rows, since a strip cut fine near the plane stays fine.
         parts, lo, step = [], de - r, 0.5
+        pf = f + ".part"
+        if os.path.exists(pf):
+            for ln in open(pf):
+                e, row = ln.rstrip("\n").split(" ", 1)
+                if e == "edge": lo = float(row)
+                else: parts.append([row])
+            print(key, "resumed at", f"{lo:.6f}", "with", sum(map(len, parts)), "lines")
         while lo < de + r:
             hi = min(lo + step, de + r + 1e-9)
             lines = strip(ra, de, r, lo, hi, 2 if step > 0.05 else 5)
             if lines is None: step /= 2; continue                          # timed out (HTTP 408 on Coma's wide strips): cut finer
             n = len(lines) - 1
             if n >= 50000 and step > 0.05: step /= 2; continue                # cut finer
-            print(key, f"{lo:.3f}", n); parts.append(lines[1:] if parts else lines); lo = hi
+            print(key, f"{lo:.3f}", n, flush=True); kept = lines[1:] if parts else lines; parts.append(kept); lo = hi
+            with open(pf, "a") as o: o.write("".join(f"row {x}\n" for x in kept) + f"edge {lo!r}\n")
+            if n < 8000 and step < 0.5: step = min(0.5, step * 2)
         open(f, "w").write("\n".join(sum(parts, [])) + "\n")
+        os.remove(pf)
     m = f"{C}/{key}-hr.tsv"
     if not os.path.exists(m):
         open(m, "w").write(get("https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/A%2BA/673/A114/members&-out.max=unlimited"
