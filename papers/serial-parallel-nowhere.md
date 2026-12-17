@@ -9079,6 +9079,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   its floor of 0.010 where the ratio's own spread is 0.016. The fifth band set without the draws' real spread. R1662's
   trade-off between K and N geometry as a measured curve: one read holds three quarters, a word of three 98 %. A
   reproduction (grouped estimation, Sheppard, Fisher). No new rule. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §58, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
+- **CRS run 3, the blind run on SD750** (17 Dec 2026; Tom: "plan and run the blind run on SD750"; `plans/crs-plan.md`,
+  `runs/crs/crs3.py`, `run3.txt`). B1, B2, B4 hold; B3 killed. The routes of runs 1 and 2 frozen and taken to the
+  SD750 array's 54,473 events (θ < 40°, release 3), predictions committed before the events were read, the noise from
+  ten independent bootstraps (run 2's lesson). Above the turn-over, [0.3, 3) EeV, the likelihood 3.296 against Auger's
+  3.31 (EPJC 81 (2021) 966), the bit 3.267 within 0.8 σ (B1, B2); the information curve as worked out in both windows,
+  every ratio within 1.4 se (B4). B3, the second knee as a step from [0.1, 0.2) to [0.3, 3), killed: +0.076, 1.3 σ;
+  the low window holds the bend and its one index is the upper part's. Windows of a fifth of a decade, read after,
+  show the turn-over (3.02 ± 0.05 against the published local 3.00, then 3.27), and the routes part at large K inside
+  the bent window. The window was misjudged; the kill stays. Above 0.63 EeV the bits fall to 2.3 to 2.8 on a few
+  hundred events, reported only. A reproduction where it held. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
