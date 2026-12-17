@@ -2701,6 +2701,18 @@ a word of two parts instead, the bearing's slot and the speed's together (run 2)
 all three cones, the field spread in both parts and the cluster compact in both: 94% to 100% of the members, 97% to 99%
 purity, tangential speeds within 0.05 km/s, the rest of the route unchanged. Run 2 was set after run 1's look at α
 Persei, so it is checked, not blind, there.
+Run blind on four more (run 3), the same route found NGC 2516 and lost IC 2602, IC 2391 and Coma Berenices, near and
+poor: the word's mode is a count, and there the field's fullest cell outnumbers the cluster's though the cluster's is
+compact and apart. Each read that chooses a place was then made a contrast, the cell weighed against the ring of cells
+about it by the balance beam's tilt times the root of the load, (n − m)/√(n + m), and each band set about a moved pivot,
+the corner's slots the same width in speed and parallax for every cluster (runs 4 and 5, set after seeing these
+clusters). Frozen so and run on six clusters it had never seen, its prediction written before their stars were fetched
+(run 6), it found the five predicted, Blanco 1, NGC 2547, NGC 3532, M67 and Ruprecht 147, at 94% to 100% recovery and
+94% to 100% purity, tangential speeds within 0.1 km/s, and lost NGC 6633, whose 2.2 mas/yr lies inside the field's own
+slow stars, as written. In NGC 3532's cone, at b = +1.4°, the parallax's median was the field's and the contrast kept
+the cluster's slot, 2.087 against Hunt and Reffert's 2.088 mas. Ten of thirteen clusters are found by one route with
+nothing set per cluster; the three lost fail at the first read, where the cluster's cell does not stand above the
+field's chance. Hunt and Reffert find clusters by a density contrast too: two routes, one membership; a reproduction.
 The bearings carry a geometry of their own (HYC). The Hyades' members' great circles of motion, each a direction with no
 scale, meet at one convergent point, found from bearings alone at (97.29°, +6.97°); the DHV's route, every star placed
 by its parallax before the mean velocity is taken, points 0.15° from it. One bridge to amounts, each star's radial

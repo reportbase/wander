@@ -1726,3 +1726,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   all 24: Blanco 1, NGC 2547, NGC 3532, NGC 2682, Ruprecht 147 none killed (recovery 94.47% to 100%, purity 93.94% to
   99.61%); NGC 6633 all four killed. `run6.txt`. Plan, runs §50 ("runs 1 to 6"), SPN "BLC run 6", part 1's sentence
   and status row.
+  17 Dec 2026 (Tom: "Update the papers and essays"): BLC runs 3 to 6 carried out: the physics paper §13.1 (sentences
+  after BLC runs 1 and 2's, before HYC's), the parallax paper (a "17 December" iteration after "16 December, latest"),
+  essay 42 §7 (a paragraph after BLC's), the essays' README row 42 and `essays.html` entry 42.
