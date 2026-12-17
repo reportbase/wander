@@ -9021,7 +9021,6 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   papers' wording of run 7 (runs §56, part 1, the physics paper §13.1) carries the overreach until corrected. No new rule.
   Corrected 17 Dec (Tom: "yes"): runs §56, part 1 and the physics paper §13.1 now give the form as Chen et al.'s, the
   plateau and bound as found before, and the sieve as the mechanism.
-  a band on a mean of draws is set from the draws' own spread.
 - **BLC run 6, the blind run** (17 Dec 2026; Tom: "Write the blind run plan and run it"; `runs/blc/fetch6.py`,
   `blc6.py`, `run6.txt`). As predicted on all 24 kills: none killed on Blanco 1, NGC 2547, NGC 3532, NGC 2682 and
   Ruprecht 147; NGC 6633 all four killed. Run 5's route frozen and taken unchanged, on six clusters chosen from Hunt &
