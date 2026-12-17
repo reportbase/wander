@@ -9352,6 +9352,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   play's physics reproduced; they are readings, to be marked so. Assessment: the data side has reached diminishing
   returns for the thesis; the effort is better spent on part 1 and §13, written around K against N geometry and the
   three conditions; one construction worth doing, the standpoint reads on Frauchiger–Renner. No new rule.
+- **The cycle as information** (17 Dec 2026; Tom: "let's move away from tests for now.   lets focus on the information
+  theory", then "proceed as suggested"; `plans/information-theory.md`). No run. Part B places the cycle in the
+  thermodynamics of information (Landauer 1961; Bennett 1973, 1982; Sagawa and Ueda 2009; del Rio et al. 2011): the read
+  and the write with its record are logically reversible, and only letting the record go is Landauer's step, priced by
+  the record's entropy given the kept state. By the chain rule n times, H(b₁ … bₙ | Tⁿ(s)) = n − [KL(ν‖μ) −
+  KL(Tⁿ#ν‖μ)]/ln 2 (checked numerically under Bayes–Laplace, n = 1 to 4, to 2·10⁻¹¹): under the Cauchy the record is
+  incompressible and shares nothing with the state, a whole kT ln 2 a pass; under any other law the saving over an
+  endless record is at most its lean, once (Bayes–Laplace 0.0323 bits). A reading: no heat, bath or carrier is in the
+  series; whether anything is ever erased is open (R1607, R1620, R1664). Part A gathers what is measured in three layers,
+  capacity (BIT, WRI, DGT, BYS, CRS 2, KAL), the price of a bit (AUG, CRS 1, XTL, BTL) and entropy per pass (OBP, CBU,
+  CNS, FDD, FDC, GRC), each with its classical source; the assembly is the claim. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
