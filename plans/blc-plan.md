@@ -1,53 +1,35 @@
 
 
-- **Run 8, the first read held to the cone's centre** (17 Dec 2026; `runs/blc/blc8.py`, `runs/blc/run8.txt`). **19 of
-  76 killed against 14 predicted; 69 of the 76 as written, 7 not: six kills unpredicted (KH2a, KH1l, KH1o, KH3o, KH3k,
-  KH4k) and one predicted kill not made (KH1j).** No new fetch: the nineteen cones of runs 2 to 7, their sha256 checked.
-  - | Cluster | Kept cell (n, m, score) | Recovery | Purity | 4.74·|μ|/ϖ (HR) | Killed |
-    | --- | --- | --- | --- | --- | --- |
-    | Pleiades | as run 7 | 99.78% | 98.00% | 31.90 (31.89) | none |
-    | Praesepe | | 99.40% | 99.01% | | none |
-    | α Persei | | 94.72% | 96.72% | | none |
-    | IC 2602 | (52, 59, 62): 83, 1, 8.95, HR's own | 68.00% | 96.41% | 14.89 (14.89) | KH2 |
-    | IC 2391 | | 99.15% | 95.73% | | none |
-    | NGC 2516 | | 90.80% | 99.02% | | none |
-    | Coma Berenices | (77, 32, 60): 12, 0, 3.46, beside HR's | 73.64% | 98.94% | 6.14 (6.09) | KH2 |
-    | Blanco 1 | | 100% | 99.28% | | none |
-    | NGC 2547 | (54, 50, 58): 94, 0, 9.70, HR's own | 97.31% | 96.81% | 17.58 (17.68) | none |
-    | NGC 3532 | | 94.54% | 97.43% | | none |
-    | NGC 2682 (M67) | | 98.92% | 99.61% | | none |
-    | Ruprecht 147 | | 100% | 93.43% | | none |
-    | NGC 6633 | (108, 6, 58): 9, 0, 3.00, beside HR's | 12.21% | 100% | 4.02 (4.05) | KH2 |
-    | Collinder 69 | (106, 63, 50): 6, 0, 2.45, chance | 0% | 0% | 126.55 (4.51) | KH2 to KH4 |
-    | NGC 1662 | (84, 8, 52): 14, 0, 3.74, beside HR's | 27.49% | 100% | 4.26 (4.43) | KH1, KH2 |
-    | NGC 1980 | (7, 15, 33): 7, 0, 2.65, beside HR's | 15.03% | 57.65% | 2.60 (2.46) | KH2, KH3 |
-    | NGC 2451A | (54, 57, 58): 151, 0, 12.29, NGC 2451B | 0% | 0% | 18.49 (23.71) | all four |
-    | HSC 2907 | (90, 61, 61): 103, 0, 10.15, another group | 0% | 0% | 17.80 (18.02) | KH1 to KH3 |
-    | HSC 2636 | (76, 61, 61): 91, 1, 9.38, HR's own | 79.19% | 66.54% | 20.67 (20.57) | KH2, KH3 |
-    (The nine found in run 7: recovery and purity within 1.6 points of run 7's, blank cells as run 7's table.)
-  - **Part (1) held: the nine stay found, none of their 36 killed.**
-  - **Part (2) held for NGC 2547 and in part for IC 2602.** Both first reads now keep HR members' own cell. NGC 2547
-    comes out as in run 6, 97.31% and 96.81%. IC 2602's purity is 96.41% and its tangential speed 14.89 against 14.89
-    km/s, but recovery is 68.00%: 96 members fall outside ±2 bearing slots, the cluster spread over a 4.5° cone at 150
-    pc. KH2a killed, against the prediction.
-  - **Part (3) killed.** M4's cell is gone from HSC 2907's first read, but the read keeps another group, 103 stars
-    within R/2 at 27.7 mas/yr and HR's parallax slot, eight fine slots from HSC 2907's bearing, none an HR member of HSC
-    2907: KH1, KH2, KH3 killed, KH4 not (17.80 against 18.02 km/s, a group at the same distance moving alike). Hunt &
-    Reffert split that part of the sky (Upper Scorpius, ρ Ophiuchi) into several groups; which one this is was not
-    checked.
-  - **Part (4) killed.** Collinder 69's first read again keeps a chance cell at the speed's top slot (6 stars, none a
-    member); KH1 not killed only because its bearing is HR's; KH3 and KH4 killed.
-  - **Part (5) held:** NGC 2451A lost to NGC 2451B, all four killed; B's cell lies over A's on the sky (0.79 of it
-    within R/2).
-  - **Part (6) held but for two.** Coma, NGC 1980 and HSC 2636 as written. NGC 6633's kept cell moves next to HR's own,
-    its fine slot 216 against 215, so KH1j, predicted killed, is not (the strain written before). NGC 1662's moves the
-    other way, its fine slot 168 against 170: KH1l killed, against the prediction. Their recoveries (12% and 27%) are
-    lost at the bands, as written.
-  - **What it shows.** Holding the first read to the cone's centre names the cluster asked wherever the rival lies off
-    it: IC 2602 and NGC 2547 found at HR members' own cell, M4's numbers gone. It cannot where the rival lies over the
-    cluster (NGC 2451B) or beside it at the same distance and motion (HSC 2907's neighbour). The first read now keeps
-    the cluster's own cell or the one beside it in 16 of 19 cones; recovery reaches 90% in 10. What is lost now is lost
-    at the bands after the first read, fixed in slots: near clusters wide on the sky (IC 2602, Coma, HSC 2636) spread
-    in bearing beyond ±2 slots, slow ones (NGC 6633, NGC 1662, NGC 1980) beyond both bearing and speed. A reproduction
-    where it holds; the centred read is the question's place put into the read, not found by it. No fix is proposed
-    here.
+- **Run 9's prediction, the motion band sized by the cluster's own spread** (written 17 Dec 2026 after run 8 and before
+  any script for it was run; Tom: "Write the run 9 plan and run it"). Run 8's first read keeps the asked cluster's cell
+  or the one beside it in 16 of 19 cones; what it loses after is lost at the bands, fixed in slots (bearing ±2 fine
+  slots, speed slots 57 to 70 twice): too narrow for near clusters wide on the sky and for slow ones, whose members
+  spread in motion by their own dispersion and by projection, not by a fixed share of |μ|. Run 9 keeps run 8's first
+  read and its parallax bound and replaces the two motion bands, and run 5's speed's step, by one band in the motion's
+  plane, its radius read from the data.
+  - **The motion's pivot.** μ_c = the medians of μα* and μδ over the kept cell's stars.
+  - **The ring read.** Over the stars within R/2 of the cone's centre with ϖ > 0 (run 8's read), d50 is the median of
+    d = |μ − μ_c|. The stars of those inside the parallax bound (the kept cell's 6-read slot ±2) with d < d50 are laid
+    in 256 rings of equal area about μ_c, ring j = ⌊256·d²/d50²⌋ (no root: d² is compared). The field level F is the
+    median count of rings 64 to 255; each ring's score is (n_j − F)/√(n_j + F), run 4's contrast against the field's
+    level; J is the first ring, from ring 0, scoring under 2 (J at least 1). The band's radius D = d50·√(J/256).
+  - **The candidates and after.** Over the whole cone: ϖ > 0, inside the parallax bound, d² < D². Then the parallax's
+    read as run 5's (`pcontrast`, its pivot, slots 59 to 68), word for word; no speed's step.
+  - **H1 to H4 and the kills** as runs 7 and 8: KH1x to KH4x on the same nineteen cones, 76 in all. A check, not
+    blind: all nineteen seen. H1 is run 8's first read unchanged, so its outcomes are run 8's.
+  - **Prediction.** (1) H1 as run 8: killed only on NGC 1662, NGC 2451A, HSC 2907. (2) The ten at 90% recovery in
+    run 8 (Pleiades, Praesepe, α Persei, IC 2391, NGC 2516, Blanco 1, NGC 2547, NGC 3532, M67, Ruprecht 147) none
+    killed. (3) IC 2602, Coma Berenices and HSC 2636 rise to 90% recovery (KH2 not killed): their losses were outside
+    the bearing slots, which the ring does not have; HSC 2636's purity stays under 90% (KH3q killed), its Sco-Cen
+    neighbours moving alike. (4) The slow three found at the first read: NGC 1662 reaches 90% (KH2l not killed);
+    NGC 6633 (inside the field's slow stars) and NGC 1980 (in Orion's groups) do not (KH2j, KH2m killed), NGC 1980's
+    purity still under 90% (KH3m killed), NGC 6633's not (KH3j not killed). (5) The three lost at the first read stay
+    lost: Collinder 69 KH2 to KH4, NGC 2451A all four, HSC 2907 KH1 to KH3. In all 15 kills: KH1l; KH2j; KH2m, KH3m;
+    KH2k, KH3k, KH4k; KH1n to KH4n; KH1o, KH2o, KH3o; KH3q.
+  - **Expected strains, written before (not kills).** A rich cluster whose parallax bound holds few field stars has F
+    near 0, and its ring scores fall under 2 only where its own tail thins to under four stars a ring: the band may run
+    wide and take field stars at the cluster's distance (purity). Where projection over a wide cone moves μ by more
+    than the inner stars' spread (IC 2602, Coma: |μ| × R up to 1.6 mas/yr), members in the cone's outer half may fall
+    outside D. A dense field near μ_c (slow clusters, NGC 3532 at b = +1.4°) sets F high and D small.
+  - **Reported:** for each cone μ_c, d50, F, the first rings' counts and scores, J and D, the candidates, and where
+    missed members are dropped (outside the parallax bound, outside D, at the parallax).
