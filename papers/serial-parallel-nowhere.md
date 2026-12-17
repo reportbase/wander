@@ -9067,7 +9067,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   route on a clean power law; the likelihood within about 1σ of Auger's 3.29, 2.51, 3.05 (C3); and both breaks by bits
   alone, the ankle at 5.4σ and the second break at 3.7σ (C4). Past 46 EeV, where the suppression bends inside the window,
   the routes part (3.51 against 4.43 on 40 events), neither a γ. A reproduction. The hope that the read wins on a heavy
-  tail does not apply: the likelihood takes the mean of ln E, which settles. No new rule.
+  tail does not apply: the likelihood takes the mean of ln E, which settles. No new rule. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"):
+  runs §58, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

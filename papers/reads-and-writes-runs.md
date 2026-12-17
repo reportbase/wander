@@ -1559,3 +1559,21 @@ Predictions first.
     sample's 0.047 at 100° (5.2σ). A3 and A4 held on bands sized without the sample's count, wide enough to take in no
     dipole at all.
 - A reproduction (Rayleigh 1880; the Pierre Auger Collaboration, Science 357 (2017) 1266; the sign test's 8/π², Pitman).
+
+## 58. The cosmic-ray spectrum's index read by one bit an event (CRS run 1)
+
+`plans/crs-plan.md`, `runs/crs/crs.py`, `runs/crs/run1.txt`; SPN "CRS run 1". Predictions first.
+
+- Run 1 (17 Dec 2026, Tom: "plan and run the spectrum test"): **none killed**.
+  - The data: as AUG, the Auger open data release 3, zenith angle below 60°, 14,572 events above 3 EeV.
+  - Two routes to a power law's index in a window [E₁, E₂). The truncated likelihood takes ln E of every event, a mean.
+    The bit asks only whether an event is above the window's geometric middle √(E₁E₂), the window's corner, where E/E₁
+    and E₂/E exchange; the share above is 1/(1 + e^{αL/2}), so γ = 1 + (2/L) ln((1 − p)/p), one logarithm a window.
+  - In Auger's windows 3–5, 5–13 and 13–46 EeV: bits 3.162, 2.585, 3.093, the likelihood 3.204, 2.586, 3.153, within 1σ
+    of their difference (C1); Auger's 3.29, 2.51, 3.05 within about 1σ (C3).
+  - The bit's price as worked out first: the variance ratio 0.779, 0.756, 0.687 against the formula's 0.738, 0.728,
+    0.681 (C2). On a clean power law the likelihood is the efficient route; it takes the mean of ln E, which settles.
+  - Both breaks by bits alone: the ankle at 5.4σ, the second break at 3.7σ (C4). Past 46 EeV, where the suppression
+    bends inside the window, the routes part, neither a γ.
+- A reproduction (Auger 2020; Hill 1975; Aban, Meerschaert and Panorska 2006; the quantile estimator of a Pareto's
+  index).

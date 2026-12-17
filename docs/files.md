@@ -1641,7 +1641,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   spectrum's index from the Auger open data (the AUG file), by the truncated likelihood and by one bit an event, above
   the window's geometric middle or not. `crs.py` takes the file's path (`python -I runs/crs/crs.py FILE`). Run 1: none
   killed; the routes agree within 1σ in Auger's three windows, the bit's price as the formula says (0.69 to 0.78), both
-  breaks seen by bits (5.4σ, 3.7σ). SPN "CRS run 1". No page.
+  breaks seen by bits (5.4σ, 3.7σ). SPN "CRS run 1". No page. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"):
+  runs §58, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - `plans/aug-plan.md`, `runs/aug/` (17 Dec 2026; Tom: "plan and run the Auger dipole test"): AUG, the cosmic-ray
   dipole in right ascension from the Auger open data (release 3, `dataSummarySD1500.csv`, kept outside the repo; source,
   licence and sha256 in the plan), read by Rayleigh's sums and by two bits an event. `aug.py` takes the file's path

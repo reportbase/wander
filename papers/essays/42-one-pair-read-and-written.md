@@ -345,6 +345,13 @@ lean. On the Auger Observatory's open tenth of its data the two ways agree, and 
 in place of a measurement is known to pay: a fifth to a quarter more variance, 8/π² of the efficiency. The tenth is too
 small to show the lean itself plainly; the full data does.
 
+And the same arrivals read how fast the highest energies thin out (CRS). The usual way takes the logarithm of every
+energy and averages. Folding asks each arrival one question: above the middle of its window or below, the middle where
+"so many times the bottom" and "so many times short of the top" are the same. The share above gives the steepness, and
+it matches the usual answer, and finds both places where the steepness changes, the ankle and the bend above it. Here
+the folds pay a little more than before, about a third more scatter, a price worked out before looking; the
+logarithms' average settles, so it is the better tool on a clean slope.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and
