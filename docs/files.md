@@ -1654,6 +1654,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Run 4 (17 Dec 2026, Tom: "plan and run the three-set comparison"): `gpd4.py` (imports `gpd3.py`, reads run 2's
   cached words) sets the primes against the primitive lattice, the lattice thinned at random to the primes' density,
   and uniform angles. The lattice is rigid (∝ K); thinned, it is chance; the primes are far below it. SPN "GPD run 4".
+  Run 5 (17 Dec 2026, Tom: "plan and run the crossover"): `gpd5.py` gives every prime ideal to 10⁸ a 14-bit word (about
+  10 minutes; cached as `words14.npy`, which cut to 12 bits equals run 2's) and looks for the K where Var/mean reaches
+  0.9. It is not reached past 10⁵; neither the edge picture ((π/2)√X) nor the offset model places it; the control's
+  excess over 1 is the inert primes' lump at angle 0 (`after5.py`). SPN "GPD run 5".
   Carried out 17 Dec 2026 in the same passages as runs 1 to 3, and `essays.html` (entry 42).
   17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs 1 and 2 carried out: runs §56; part 1 (a status row
   after ZBW's); the physics paper §13.1 (a paragraph after ZBW's) and §13.2 (a seam row after ZBW's); essay 42 §7 (a
