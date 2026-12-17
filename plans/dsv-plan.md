@@ -113,8 +113,8 @@ and where the order does.
   - **A slip, recorded.** The script's first execution kept only member stars with an `e_<HV>`, and the catalogue gives
     none for a star seen once, so it took 219, 411, 233 and 182 stars, not the rule's 746, 2,279, 1,349 and 397. Its
     output is kept as `runs/dsv/run1-slip.txt`. The code was brought to rule 1 (a star seen once takes its one epoch's
-    error) and run again; that is run 1. Nothing in the plan was changed. The verdicts are the same on both but for DK3,
-    which the slip's output would have passed.
+    error) and run again; that is run 1. Nothing in the plan was changed. On the slip's output DK1 and DK2 fall as here, DK3
+    would have passed and D4 would have been killed (Sextans −13%).
   - **The reference.** T is 6.46 (Carina), 10.01 (Fornax), 8.78 (Sculptor) and 6.83 (Sextans), against Walker's
     published 6.6, 11.7, 9.2 and 7.9. The published values come from fuller models than one Gaussian on the members;
     Fornax and Sextans sit 14% below them.
