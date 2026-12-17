@@ -262,3 +262,37 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
     cluster after the speed's step moves it; and a band of slots has a width in speed set by where the cluster sits in
     the address, fine near the median and coarse far out, so a band of fixed count is too narrow for a slow cluster.
     The kills stand; a fix is a run of its own.
+
+- **Run 5's prediction** (written 17 Dec 2026 after run 4 and before any script for it; Tom: "Write the run 5 plan and
+  run it"). Run 4 found two faults past the first read, and run 5 changes those two reads; the first read (run 4's
+  contrast) and the speed's step stay as run 4:
+  1. **The first read:** as run 4 (the word's cell kept by (n − m)/√(n + m), m the median of the ring two cells out).
+  2. **The candidates, a band in speed, not in slots.** The stars in the kept cell's bearing slot ±2 whose speed, read
+     from the pivot moved to the kept cell's median q, lies in slots 57 to 70 of `address(q/q_cell, 7)`: the corner's
+     slots, so the band is the same in speed for every cluster, |μ| from 0.917 to 1.090 times the cell's, wherever the
+     cell sits in the whole cone's address. This is the route's own move (the pivot moved to the speed), made at the
+     second read; in run 4 a band of five slots was 1.9% a slot in |μ| at NGC 2516's speed and 22% at IC 2391's.
+  3. **The speed's step:** as run 4 (the speed's mode about the candidates' median, the pivot moved there, slots 57 to
+     70).
+  4. **The parallax's read, a contrast.** The stars kept with positive parallax are laid on `address(ϖ/ϖ̃, 7)`, ϖ̃
+     their median. For each slot, n its count and m the median of the four slots two and three away on either side
+     (slots outside 0 to 127 left out); the slot kept is the one with the largest (n − m)/√(n + m), as the first read.
+     The pivot is moved to the median parallax of the stars in the kept slot and its two neighbours, and the stars in
+     slots 59 to 68 about it are kept, as before (ϖ from 0.884 to 1.131 times the pivot's). In run 4 the median of 636
+     stars of which 272 were members was the field's.
+  - **The clusters:** the seven of run 4, the same cones and members. Not blind on any. A blind test, on clusters no
+    run has seen, follows as a run of its own with the route frozen.
+  - **F1 to F4**, for each cluster: as run 4's E1 to E4. **Kills:** KF1x to KF4x, x = p, r, s, a, b, c, d as run 4: 28
+    in all.
+  - **Prediction:** none killed on the Pleiades, Praesepe, α Persei, IC 2391 and NGC 2516. IC 2602 and Coma Berenices
+    all four killed: their first read is run 4's, unchanged and deterministic, and it kept the field's cell in both,
+    so every step after reads the field; they are kept in the run as a check that nothing else moves.
+  - **Expected strains, written before (not kills):** NGC 2516's bearing: in run 4, 96 of its 1,131 members lay
+    outside the kept cell's five bearing slots, so recovery can reach at most about 91.5% and any further loss at the
+    speed or the parallax brings it under 90%. IC 2391's parallax: its members are 272 of 636 after the speed's step,
+    and the field's parallax spread is broad; if the field fills a slot near its own median more than the cluster
+    fills its own over its ring, the contrast picks the field. The speed's band at 57 to 70 about the cell (±9% in
+    |μ|) is wider than run 4's for the slow and narrower for the fast: the Pleiades (slot 127 in run 4, 22% and more a
+    slot) may lose members whose speeds lie more than 9% from the cell's median.
+  - **Reported:** the kept cell; the candidates and their members; the parallax slot kept, its n, m and score against
+    the next four, and the slot the median would have given; where missed members are dropped.
