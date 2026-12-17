@@ -125,7 +125,8 @@ Every move above is classical. What each piece has, and what it lacks for the cy
   the measurement's outcome the next frame's end, and they carry no Cauchy stage.
 - **Landauer** (1961). Letting a bit go costs at least kT ln 2. In the cycle the place for it is where a kept bit is let
   go, the two-to-one step of §3 run without the record [reading]; not the read, which keeps nothing to erase, and not the
-  write, which keeps. What that step forgets is one whole bit only under the Cauchy (OBP run 1, §8).
+  write, which keeps. What that step forgets is one whole bit only under the Cauchy (OBP run 1, §8); over n passes the
+  record holds n bits beyond the state under the Cauchy alone, so it cannot be let go for less (§7).
 - **Wheeler's "it from bit"** (1989). Physics from yes-or-no answers. It has the bit as the root and no mechanism: no
   read, no handover, no law that makes the answers fair.
 - **Barandes's indivisible stochastic processes** (arXiv:2309.03085, 2507.21192). The nearest current programme: quantum
@@ -461,6 +462,16 @@ and no patchwork of them, it said, could tile the space. Working it out showed t
 the field's own units fall, tile it exactly, and the dial, squaring and stepping back by a unit, wrote every prime
 ideal to a hundred million as a word of two halves, every one exact. Both halves come out even and independent, as
 Hecke proved. The second size costs about nine questions a step, and never any more precision.
+
+Where does forgetting cost? Landauer said letting a bit go costs at least kT ln 2, and Bennett showed that reading and
+keeping cost nothing in principle: only throwing the record away does. The cycle splits the same way. The read keeps
+nothing. The write keeps its bit, and with the bit the handover can be run backwards exactly. Only dropping the bit is
+many-to-one. How much that costs depends on how much the bit says that the next state does not already say, and that is
+where the Cauchy comes in. Under it, the next state says nothing about any of the bits before it, so a record of n passes
+is n whole bits that nothing else remembers, and erasing it costs n kT ln 2 whatever trick is used. Under any other law
+the record overlaps the state a little, and the most that can ever be saved is the law's lean, a fixed amount, once: a
+thirtieth of a bit for Bayes–Laplace, however long the record. This is a placement, not a measurement: the series has
+no heat and no bath, and nothing in the cycle as written ever throws a record away.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
