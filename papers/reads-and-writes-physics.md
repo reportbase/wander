@@ -2816,6 +2816,13 @@ index over a bend is its upper part's. Narrower windows, read after, show it (3.
 inside the bent window the routes part at large K, as they do wherever the law is not a power law. A reproduction where
 it held; the window misjudged where it did not.
 
+The same open data carry the depths of showers seen by the fluorescence telescopes (XTL run 1). The deepest fifth
+falls off exponentially, with a slope Λ_η that carries the proton–air cross-section. Read by one comparison an event at
+a pivot moved until half the tail lies beyond it, Λ = median/ln 2: 49.6 ± 4.0 g/cm², against the likelihood's 47.9 ±
+2.9, the tail's mean, on 271 showers. The tail is exponential (χ² 5.9 on 8), and the bit holds about half the
+information, as an exponential's median is known to. The open data's Λ sits 2.7σ below Auger's 55.8, a selection not
+reproduced; the cross-section itself is not reached here. A reproduction of the route.
+
 ### 13.2 The seams found
 
 | Question | The read (SHV) | The carried view (DHV) | Kind | Where found |
@@ -2868,6 +2875,7 @@ it held; the window misjudged where it did not.
 | A dipole in arrival directions | two bits an event, which side of two meridians; no trigonometric call, π once at the share's conversion; variance 1.20 to 1.26 times Rayleigh's | Rayleigh's sums of cos α and sin α, two calls an event, π in every angle; 8/π² of the bits' variance | N, meeting | AUG |
 | A power law's index (cosmic rays) | one bit an event, above the window's geometric middle; one logarithm a window; variance 1.28 to 1.46 times the likelihood's, as the formula says; both breaks seen | the truncated likelihood, ln E of every event, a mean (of ln E, which settles); efficient on a clean power law | N, meeting | CRS |
 | How much a word of K reads holds | K slots equal in the ratio, comparisons only; 0.69–0.78 at one read, 0.98–0.99 at three, 1.000 at six, the grouped information worked out first | the likelihood, a logarithm an event: the whole, 1 | N, meeting | CRS run 2 |
+| An exponential tail's slope (shower depth, Λ_η) | one bit an event at a pivot moved to the tail's median, Λ = median/ln 2; about half the information | the tail's mean, every event summed; efficient on a clean exponential | N, meeting | XTL |
 | What quantum mechanics calls weird | the stage read: Born's weight the heat at one slope, a state the whole sweep about its pick, no value without a total, the outcome the cycle's write, the pivot a choice, the ray's one free factor the carried thumb (R1631) | a held whole expected: a point with a value, a carried mean, a total; the stage met in that frame looks strange; Bell's correlations stand in both | reading | R1557, R1590, R1605, R1620, R1626, R1631; TSR, BNT |
 
 ### 13.3 What each seam rests on

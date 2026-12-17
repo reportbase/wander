@@ -9098,7 +9098,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the exponential median's 0.480 at 5 se of the resampling's noise, where the bootstrap's ratio on one sample of 271
   varies from sample to sample with sd 0.21 (100 simulated samples): the sixth band set without the draws' real spread,
   and the median's bootstrap known to be unsteady (Hall and Martin 1988). A reproduction of the route on the quantity
-  that carries σ_p-air, not of the cross-section. No new rule.
+  that carries σ_p-air, not of the cross-section. No new rule. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §59, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
