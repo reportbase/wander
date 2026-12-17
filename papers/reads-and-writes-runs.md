@@ -1754,3 +1754,29 @@ Predictions first; the bands from the count by residue alone (R1668).
 - A reproduction (Hecke 1920; Pell's units; Fermat's split primes). The reading: the imaginary fields give the turn's
   Cauchy, the real field the scale law; the series' two laws under one dial, the doubling of its levels the squaring
   that doubles log x.
+
+## 65. The turn and the scale in one word: the dial on Z[∛2] (CUB run 1)
+
+`plans/cub-plan.md`, `runs/cub/bands.py`, `bands.txt`, `cub.py`, `run1.txt`, `after1.py`, `after1.txt`; SPN "CUB run 1".
+Predictions first; the bands from the count by residue alone, with the triples' constraint (R1668).
+
+- Run 1 (17 Dec 2026, Tom: "proceed per your suggestions", after RQF): **none killed**.
+  - Q(∛2) has one real place and one complex pair, so a degree-1 prime ideal has two places at once: a scale U
+    (σ₁ against |σ₂|, which the unit ε = 1 + ∛2 + ∛4 moves by exactly 1) and an angle Φ (arg σ₂, on the half turn).
+    The dial writes 10 bits of each in integers: every test the sign of a norm or of b³ − 2c³, the scale part squaring
+    and turning back by θ − 1 = 1/ε, the angle part squaring on the half turn. No ∛2, √3, π or logarithm.
+  - Q2: 5,760,342 degree-1 prime ideals to 10⁸, each prime's count as its residue says (one for p ≡ 2 mod 3, three
+    when 2 is a cube mod p ≡ 1, none otherwise).
+  - Q3: over all 959,802 fully split p the three generators multiply to ±p εᵏ in integers (k = 1 and 2 equally often).
+  - Q1: every 20-bit word equal to the 50-digit route's to 10⁷, float64 agreeing on all; no edge met, none possible.
+  - Q4: Hecke's evenness in the scale, in the angle and in both; the largest deviation 0.070, 0.043, 0.031 at 10⁷.
+  - Q5: the scale part fills dx/x, the median of r = |σ₁/σ₂| 2.747413 against ε^{3/4} = 2.747065; the angle part the
+    turn's Cauchy, the slope at its lower quartile 0.999968 against the corner, 1.
+  - Q6, Q7: the two parts uncorrelated (−0.000055); each, and both together, more even than chance at every K (at 10⁸
+    and K = 256: 0.654, 0.390 and 0.349).
+  - Fell out: the generators on the binary cubic forms a³ + 2b³ and a³ + 4c³ cannot pass r = 2 and crowd at it; the
+    other primes leave a hole there (z −10.24 at 10⁸) and the total comes out even, as the inert primes fill the split
+    primes' hole by the axis on Z[i] (GPD run 3). Not searched.
+- A reproduction (Hecke 1918, 1920; Dirichlet's unit; the splitting law). The reading: the quadratic fields gave the
+  series' two laws one at a time, the imaginary the turn's and the real the scale's; here they are the two halves of
+  one prime's word.
