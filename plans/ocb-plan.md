@@ -57,6 +57,22 @@ GCP's fault was a scale drawn per cluster and none shared. Here, in each of 2,00
 - a share of each cluster's test stars equal to its control's estimate is the field: drawn ϖ_c·U(0, 3) + k_c σ N(0, 1);
 - the 0.5% and 99.5% points of each statistic are its band.
 
+**The bands, computed 17 Dec 2026 before any test star's parallax was read** (`runs/ocb/bands.txt`). All 40 clusters
+fetched whole (856,425 rows, each part matching its count; `runs/ocb/fetch.txt`). The selection keeps 6: NGC 6791,
+NGC 2506, NGC 2243, Berkeley 39, Pismis 2 and Berkeley 8, 3.1 to 4.2 kpc, truths from 62 to 657 bright members, 7,304
+test members. Of the 34 dropped, 33 for the field's share of the faint set (5% to 85%: the disc's stars share the
+clusters' motions at G ≥ 17 within 1 mas/yr) and NGC 1193 for its truth's error (8%). By bin: [0, 0.2) 9, [0.2, 0.5)
+3,010, [0.5, 1) 2,153, [1, 2) 1,524, [2, 5) 575, [5, ∞) 33, so three bins are judged and [5, ∞) is not.
+
+| bin in f | O1 the read covers | O2 the read reaches ∞ |
+| --- | --- | --- |
+| [0.5, 1) | 0.5741 to 0.7394 | 0.3279 to 0.4176 |
+| [1, 2) | 0.5781 to 0.7467 | 0.5768 to 0.6575 |
+| [2, 5) | 0.5670 to 0.7600 | 0.6730 to 0.7983 |
+
+O3, the share of the read's misses at f ≥ 1 too near: 0.4493 to 0.5666. The O1 bands are wide: the scale shared by
+every star, even in [1.0, 1.3], moves all six clusters together, which is the repair, and leaves O1 a weak test here.
+
 ## Predictions
 
 - **O1 (the read is calibrated at every f).** In each judged bin the share whose ϖ ± 1.1σ_ϖ holds ϖ_true lies in its
