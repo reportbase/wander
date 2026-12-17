@@ -1,0 +1,53 @@
+split ideals in the first octant, norm <= 100000000: 2880504 (so 5761008 in the quadrant); 1.3 s
+the dial, 12 bits, exact: 94.6 s; no edge met
+H6 check, X <= 1e7: 332180 words against mpmath at 50 digits: 0 differ; 4.5 s
+
+Var/mean, moving window (fixed partition in brackets); control (random) after the bar
+X        N          K=8              K=16             K=32             K=64             K=128            K=256            K=512            K=1024          
+1e+06    78437      0.028 (0.064)   0.093 (0.126)   0.160 (0.124)   0.255 (0.291)   0.352 (0.404)   0.453 (0.522)   0.546 (0.556)   0.648 (0.619)  
+         control    0.434 (0.530)   0.760 (1.051)   1.086 (1.161)   1.063 (1.047)   1.095 (0.992)   1.067 (0.875)   1.083 (1.044)   1.047 (1.009)  
+1e+07    664585     0.066 (0.040)   0.101 (0.100)   0.183 (0.216)   0.208 (0.209)   0.242 (0.302)   0.359 (0.398)   0.477 (0.515)   0.564 (0.605)  
+         control    0.715 (0.810)   0.607 (0.709)   0.666 (0.489)   0.807 (0.747)   0.825 (0.791)   0.883 (0.836)   0.998 (1.011)   1.056 (1.057)  
+1e+08    5761627    0.048 (0.113)   0.082 (0.190)   0.102 (0.138)   0.174 (0.166)   0.277 (0.334)   0.361 (0.433)   0.455 (0.494)   0.543 (0.572)  
+         control    0.613 (0.920)   1.038 (0.937)   1.211 (1.089)   1.155 (1.083)   1.074 (1.021)   1.090 (1.016)   1.066 (1.109)   1.075 (1.103)  
+
+RW leading form, min(1, 2 ln K / ln N) and min(1, 2 ln K / ln X); B fitted as (2 ln K + B)/ln X (moving window)
+X=1e+06 N=78437 sqrt(N)=280
+   K=8     measured 0.028  RW(lnN) 0.369  RW(lnX) 0.301  B -3.77
+   K=16    measured 0.093  RW(lnN) 0.492  RW(lnX) 0.401  B -4.26
+   K=32    measured 0.160  RW(lnN) 0.615  RW(lnX) 0.502  B -4.72
+   K=64    measured 0.255  RW(lnN) 0.738  RW(lnX) 0.602  B -4.79
+   K=128   measured 0.352  RW(lnN) 0.861  RW(lnX) 0.702  B -4.84
+   K=256   measured 0.453  RW(lnN) 0.984  RW(lnX) 0.803  B -4.83
+   K=512   measured 0.546  RW(lnN) 1.000  RW(lnX) 0.903  B -4.93
+   K=1024  measured 0.648  RW(lnN) 1.000  RW(lnX) 1.000  B -4.92
+X=1e+07 N=664585 sqrt(N)=815
+   K=8     measured 0.066  RW(lnN) 0.310  RW(lnX) 0.258  B -3.10
+   K=16    measured 0.101  RW(lnN) 0.414  RW(lnX) 0.344  B -3.92
+   K=32    measured 0.183  RW(lnN) 0.517  RW(lnX) 0.430  B -3.98
+   K=64    measured 0.208  RW(lnN) 0.620  RW(lnX) 0.516  B -4.96
+   K=128   measured 0.242  RW(lnN) 0.724  RW(lnX) 0.602  B -5.80
+   K=256   measured 0.359  RW(lnN) 0.827  RW(lnX) 0.688  B -5.31
+   K=512   measured 0.477  RW(lnN) 0.931  RW(lnX) 0.774  B -4.78
+   K=1024  measured 0.564  RW(lnN) 1.000  RW(lnX) 0.860  B -4.78
+X=1e+08 N=5761627 sqrt(N)=2400
+   K=8     measured 0.048  RW(lnN) 0.267  RW(lnX) 0.226  B -3.28
+   K=16    measured 0.082  RW(lnN) 0.356  RW(lnX) 0.301  B -4.03
+   K=32    measured 0.102  RW(lnN) 0.445  RW(lnX) 0.376  B -5.04
+   K=64    measured 0.174  RW(lnN) 0.534  RW(lnX) 0.452  B -5.12
+   K=128   measured 0.277  RW(lnN) 0.623  RW(lnX) 0.527  B -4.61
+   K=256   measured 0.361  RW(lnN) 0.712  RW(lnX) 0.602  B -4.44
+   K=512   measured 0.455  RW(lnN) 0.801  RW(lnX) 0.677  B -4.09
+   K=1024  measured 0.543  RW(lnN) 0.891  RW(lnX) 0.753  B -3.86
+
+VERDICTS
+H1: slope in ln K over K=8..256 at 1e8 = 0.0915 (RW 2/lnX 0.1086, 2/lnN 0.1285); rises True: held
+H2: max Var/mean over K=8..1024 at 1e8 = 0.543 < 0.8: held
+H3: K=256 at 1e8 = 0.361 in [0.30, 0.50]: held
+H4: gap at K=256, 1e7 0.329, 1e8 0.241: held
+H5: control range 0.434 to 1.211 in [0.85, 1.15]: KILLED
+H6: 0 words differ, no edge: held
+
+real	1m41.167s
+user	5m45.060s
+sys	0m0.795s
