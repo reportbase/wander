@@ -81,6 +81,14 @@ Proposition 11(a)–(c), which this paper builds on.*
   read is now a contrast too: in NGC 3532's cone the median parallax was the field's, and the slot standing above its
   neighbours gave 2.087 mas against the catalogue's 2.088. The parallax is still a ratio about a moved thumb; what
   changed is how the thumb is placed, by the slot that stands out, not the one that is fullest.
+- 17 December, later (BLC runs 7 to 12; Tom: "Write the run 7 plan and run it" to "Update the papers and essays"): the
+  first read made a word of three parts, held to the inner half of the cone, and the band about the moved pivot read
+  from the cluster's own rings of motion. The first read keeps the asked cluster's cell or its neighbour in 33 of 37;
+  with the band's edge where the rings together stand highest above the field, 90% of the members or more are recovered
+  in 28 of 31, blind clusters among them; purity against Hunt and Reffert follows from none of three edges tried, the
+  extra stars field. The parallax stays a ratio about a moved thumb: the bound is ±2 slots of a 6-read address about the
+  kept cell's, and the field's level was read once from the slots beside it (run 12), which a cluster's own scattered
+  parallaxes then fill.
 - 16 December, at the end (ENS runs 1 to 3; Tom: "yes, write it and then run it."): the index of moved pivots on a
   stream with no end. 67 million LIGO slopes fill its slots as evenly as chance allows at every N, with nothing rebuilt;
   edges taken from a sample keep that sample's error, 61 times as uneven by the end. Parallax in the series' sense

@@ -284,6 +284,17 @@ were said to find, nearly every raisin and nearly no dough, and missed the sixth
 slowly as the dough, as written. Ten clusters of thirteen, one set of folds. The ones missed are lost at the first fold,
 where the raisins' heap does not rise above the dough's chance heaps; weighing, not counting, is what the rest needed.
 
+Then the folds were pushed until they broke (BLC runs 7 to 12). Counting three things at once, which way, how fast and
+how far, found raisins in every slab but not always the cluster asked for: where two clusters share a slab, the richer
+heap wins, and NGC 2451A was taken by its neighbour, CWNU 1044 by IC 2391 a degree away. Holding the first fold to the
+middle of the slab found the cluster asked for, or the heap beside it, in 33 slabs of 37. Then the knife's width about
+the moved middle was read from the raisins' own spread, ring by ring outward, stopping where the rings together stood
+highest above the dough: nearly every raisin was kept, in the slabs seen and in six never seen. But the knife now cut
+wide, and what it took in with the raisins was dough: of 655 extra stars, 653 belong to no cluster at all. Three ways of
+setting the width each mended one slab and spoiled another. The published lists weigh each star on its own against a
+model of the dough; a knife keeps or drops a whole ring, and where the raisins thin into dough as thick as their edge,
+no width gets both. The folds find the clusters and their raisins; where a cluster ends is not theirs to say.
+
 And the drift's direction turned out to hold a shape of its own (HYC). The Hyades are near enough that their stars'
 directions of drift are not parallel: traced across the sky they meet at one point, where the cluster is heading. That
 point comes from directions alone, with no distance in them, and it lies 0.15° from where the cluster heads once every

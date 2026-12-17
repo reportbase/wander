@@ -2725,6 +2725,21 @@ slow stars, as written. In NGC 3532's cone, at b = +1.4°, the parallax's median
 the cluster's slot, 2.087 against Hunt and Reffert's 2.088 mas. Ten of thirteen clusters are found by one route with
 nothing set per cluster; the three lost fail at the first read, where the cluster's cell does not stand above the
 field's chance. Hunt and Reffert find clusters by a density contrast too: two routes, one membership; a reproduction.
+Six more runs looked for where the route stops (BLC runs 7 to 12, nineteen and then thirty-seven clusters, each blind
+set fetched after its prediction was written). Made a word of three parts, bearing, speed and parallax at once, the
+first read finds clusters but not always the one asked: a richer group in the same cone, NGC 2451B over NGC 2451A, M4's
+stars in HSC 2907's, wins the contrast. Held to the inner half of the cone, it keeps the asked cluster's cell or the one
+beside it in 33 of 37; the four it does not are lost to a stronger group or a chance cell in the cone, IC 2391 taking
+CWNU 1044's first read from a degree away. The band about the moved pivot was then read from the cluster's own rings of
+motion: with its edge where the rings taken together stand furthest above the field, (C − B)/√(C + B) on the running
+counts, the members are recovered, 90% or more in 28 of 31 clusters, all six blind ones among them, the tangential
+speeds within 1 km/s. Purity against Hunt and Reffert does not follow. Of the stars kept beyond their members in the
+eight cones under 90%, 653 of 655 belong to no cluster of theirs: field, taken in because the band runs three to four
+times wider than the members. Three ways of setting the band's edge (runs 9, 11, 12) each mended what the last broke,
+and blind each left half the poor clusters impure. Hunt and Reffert weigh each star's membership against a model of the
+field's density; a band keeps or drops a whole ring of motion, and where a cluster thins into a field of like density no
+edge does both. That is a reading, not checked. The route reproduces their clusters and their members; it does not
+reproduce their edges.
 The bearings carry a geometry of their own (HYC). The Hyades' members' great circles of motion, each a direction with no
 scale, meet at one convergent point, found from bearings alone at (97.29°, +6.97°); the DHV's route, every star placed
 by its parallax before the mean velocity is taken, points 0.15° from it. One bridge to amounts, each star's radial
