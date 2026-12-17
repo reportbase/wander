@@ -24,7 +24,7 @@
     | NGC 2451A | (54, 57, 58): 151, 0, 12.29, NGC 2451B | 0% | 0% | 18.49 (23.71) | all four |
     | HSC 2907 | (90, 61, 61): 103, 0, 10.15, another group | 0% | 0% | 17.80 (18.02) | KH1 to KH3 |
     | HSC 2636 | (76, 61, 61): 91, 1, 9.38, HR's own | 79.19% | 66.54% | 20.67 (20.57) | KH2, KH3 |
-    (The nine found in run 7 keep their kept cells; their other columns within 1.2 points of run 7's.)
+    (The nine found in run 7: recovery and purity within 1.6 points of run 7's, blank cells as run 7's table.)
   - **Part (1) held: the nine stay found, none of their 36 killed.**
   - **Part (2) held for NGC 2547 and in part for IC 2602.** Both first reads now keep HR members' own cell. NGC 2547
     comes out as in run 6, 97.31% and 96.81%. IC 2602's purity is 96.41% and its tangential speed 14.89 against 14.89
