@@ -212,6 +212,16 @@ obvious injection but it could be chemical or whatever." The stage prefers neith
 in a cell, any two parties weighed against each other gives the tilt. The baker's hands are the play's, not the
 dough's.
 
+What does the smallest thing do, then? Tom: "the smallest thing however faces.  it's only got one face.   it doesn't
+select points, it just points somewhere.   but it only has one face, which inherently picks only one point." A thing
+with one face points at one place, and that is the whole pair the read needs: the thing and where it points. It folds
+once, a bit, and something from outside turns its face for the next fold. Folding between two marks on the slab, the old
+cut and the new, needs two marks held at once, and one face holds one; so a byte, eight folds each between the ends the
+last one kept, belongs to many things together, never to the smallest. Between any two marks there are endless points,
+so the folds never run out. And when many faces are added up they cancel: that sum is the pull, the payload's. The baker
+is a picture, and so is any person observing: "human observation is built from the principles but is much more complicated, so
+it's just a metaohore" (R1670).
+
 How are the folds put together? Tom asked to see it: "Can we show how to create a bytes as a synthesis of reads,
 similar to parallax" (BYS). There are two ways, and the first is parallax's: move the standpoint between reads. The
 baker can keep the slab still and move the knife: each new fold is made at the middle, in heat, of the half kept so

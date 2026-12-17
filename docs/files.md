@@ -1905,3 +1905,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   law on slopes unchanged by tangent addition of one fixed rational slope other than 0 and ±1 (Niven, Weyl–Kronecker,
   the Cayley map); halving's evenness forces nothing; no prime needed. In the physics paper beside CBU's uniqueness,
   part 1's R1646 paragraph and a status row, essay 42 and both summaries; SPN "The strong form searched".
+
+  R1670, one face, one point (17 Dec 2026; Tom: "yes, record the ruling and update the papers and essays"): SPN
+  R-list; CLAUDE.md's first line under "The sweep, the read and Ω", with R1665's and R1643's lines pointed to it; part
+  1 a paragraph after "Geometry is free for everything" and a status row; the physics paper a paragraph after R1669's;
+  essay 42 §7 a paragraph after the R1669 one; both essay summaries.

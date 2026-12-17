@@ -2775,6 +2775,14 @@ layout is open to every thing at no cost, as the stage is; what a thing has to h
 pushes it are physics, the thing's and the play's, and the runs that would measure them (DGT's routes, R1659) are of
 that side. Nothing in the tables above changes: the settings were geometry's before they had a name.
 
+One face, one point (R1670). The smallest discrete thing has one face and points; one face picks one point, so its read
+is the open sweep and its write a bit, the face turned by the play. The sweep between two picked points, at a locked
+pivot, is a second kind: no horizon, endless points between its ends, one stage with the open sweep under the Cauchy (a
+Möbius map), held only by an aggregate, two ends at once. Bounded sweeps are geometry's byte mechanism, bit for bit the
+handover's (BYS run 1's first route is this); parallax, the pivot moved and a link carried, is the play's and gives
+scale. Words are aggregates', and faces summed cancel into the payload's pull (R1632). Human observation, built from
+these and far more complicated, is a metaphor only.
+
 The same sweeps read a correlation (OBC run 1). The ratio of two correlated values is a Cauchy centred on the
 regression slope, so pivots levelled on comparison bits at the ratio's quartiles give ρ = a/√(a² + b²). On LIGO H1 at
 32 lags this is within 0.0037 of the full-resolution ρ, and within 0.0006 of radio astronomy's one-bit correlator
