@@ -8784,6 +8784,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1661's "as large as it needs to be" is an aggregate's. (6) Human observation is built from these principles but far
   more complicated: a metaphor only, never the mechanism; choosing, adjusting and selecting are aggregates', never the
   smallest thing's (R1426, R1153, R1669). A reading. Refines R1621, R1631, R1633, R1643, R1661, R1664, R1665 and R1595.
+- **R1671** (17 Dec 2026; Tom: "so each smallest thing is a pair of points", then "discrete things can aggregate and
+  have a collective single  face.", then "keep is simple, how they aggregate is no known", then "yes, record it and
+  update the papers and essays"). The smallest thing is a pair of points: its pivot and where its one face points.
+  Discrete things can aggregate; an aggregate's faces may cancel (the pull, R1632) or it may have a single collective
+  face. How they aggregate is not known: physics, open; no mechanism is proposed (the examples offered in chat, a
+  flock's order parameter, magnetization, nesting, were set aside as guesses at the how). Corrects R1670's ladder, which
+  had faces summed always cancelling. A reading. Refines R1670.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

@@ -218,7 +218,7 @@ with one face points at one place, and that is the whole pair the read needs: th
 once, a bit, and something from outside turns its face for the next fold. Folding between two marks on the slab, the old
 cut and the new, needs two marks held at once, and one face holds one; so a byte, eight folds each between the ends the
 last one kept, belongs to many things together, never to the smallest. Between any two marks there are endless points,
-so the folds never run out. And when many faces are added up they cancel: that sum is the pull, the payload's. The baker
+so the folds never run out. So the smallest thing is just a pair of points, where it stands and where it points (R1671). Many things can gather into one: their faces may cancel, and that sum is the pull, the payload's, or they may line up into a single face for the whole; how they gather is not known. The baker
 is a picture, and so is any person observing: "human observation is built from the principles but is much more complicated, so
 it's just a metaohore" (R1670).
 
