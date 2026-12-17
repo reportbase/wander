@@ -1449,5 +1449,13 @@ Predictions first.
   - J4's sign was reversed. The inert primes at angle 0 fill the hole the split primes leave by the axis (RW Lemma
     2.1), so taking them out raises the variance. This is the same as run 1's slot beside home.
   - Every K from 16 to 1,024 at both X lies below chance's 2.5% point.
+- **Run 4** (17 Dec 2026, Tom: "plan and run the three-set comparison"): **none killed**.
+  - The question: the lattice or the primes?
+  - The primitive lattice is far more rigid: Var/mean 0.042 at K = 256 and 10⁷, growing in proportion to K, a
+    boundary error of about 28 points a window. Every one of its 2.39 million words is exact.
+  - Thinned at random to the primes' count and density (c = 2.093 against 2π/3), it is nearly chance: 0.872, exactly
+    (1 − q) + q·L.
+  - The primes (0.445) lie below the thinned lattice's 2.5% point at every K from 16 to 1,024. Their evenness is their
+    own, not the lattice's.
 - A reproduction (Fermat; Hecke 1918; Rudnick and Waxman 2019). The lower-order term is measured, not explained, and
   kept (R1599).

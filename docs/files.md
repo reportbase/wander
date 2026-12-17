@@ -1654,7 +1654,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Run 4 (17 Dec 2026, Tom: "plan and run the three-set comparison"): `gpd4.py` (imports `gpd3.py`, reads run 2's
   cached words) sets the primes against the primitive lattice, the lattice thinned at random to the primes' density,
   and uniform angles. The lattice is rigid (∝ K); thinned, it is chance; the primes are far below it. SPN "GPD run 4".
-  Not yet in the papers.
+  Carried out 17 Dec 2026 in the same passages as runs 1 to 3, and `essays.html` (entry 42).
   17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs 1 and 2 carried out: runs §56; part 1 (a status row
   after ZBW's); the physics paper §13.1 (a paragraph after ZBW's) and §13.2 (a seam row after ZBW's); essay 42 §7 (a
   paragraph after ZBW's, the header's run list); the essays' README (row 42) and `essays.html` (entry 42).

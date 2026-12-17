@@ -8939,7 +8939,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - U, uniform. 0.987.
   The primes lie below T's 2.5% point at every K from 16 to 1,024. Their evenness is their own, not the lattice's:
   chosen at random, the same lattice at the same density is nearly Poisson. A reproduction of what Rudnick and
-  Waxman's model says, separated from the geometry by a control. Not yet in the papers. No new rule.
+  Waxman's model says, separated from the geometry by a control. Carried out 17 Dec (Tom: "Update the papers and essays
+  and merge"): runs §56, part 1, the physics paper §13.1, essay 42, the README and `essays.html`. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

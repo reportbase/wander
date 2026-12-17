@@ -2739,7 +2739,11 @@ Rudnick and Waxman's 2/ln X = 0.109, below their conjecture's leading form by a 
 reproduction; the conjecture is theirs, met here by exact integer words. The gap is the conjecture's own (GPD run 3):
 the weighted count their random-matrix model speaks of shares it (0.357 against 0.602 at K = 256), a lower-order term
 of about −4.5/ln X, measured and not explained; with 200 control draws every K lies below chance's 2.5% point; and the
-inert primes, all at angle 0, fill the hole the split primes leave by the axis.
+inert primes, all at angle 0, fill the hole the split primes leave by the axis. And the evenness is the primes' own
+(GPD run 4): every primitive lattice point together is far more rigid still (0.042 at K = 256, growing as K, an error at
+the windows' edges), but the same lattice thinned at random to the primes' density is nearly chance (0.872, as a
+thinning predicts), and the primes lie below it at every K from 16 to 1,024. Which lattice points are prime is what
+keeps the directions even.
 
 ### 13.2 The seams found
 
