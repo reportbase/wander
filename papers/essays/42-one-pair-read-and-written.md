@@ -316,6 +316,10 @@ pick the same number of them at random and the order is gone, as even as raisins
 by being prime, keep it. How fine the slots must be before the primes are no more even than chance was not found:
 at 16,384 slots they are still about a fifth more even, even where the slots are far finer than the conjecture's
 switch, and where this series guessed the switch would sit, the slot as narrow as the gap beside the axis, it does not.
+Finer still, the answer is a floor: as long as a slot holds a prime or two to compare, the primes stay a fixed step more
+even than chance, and only when a slot is so thin it holds one prime or none does the difference vanish, as it must,
+having nothing left to count. The step shrinks slowly as the primes grow, about as fast as primes thin out among the
+whole-number points, a hint, not yet tested, that the primes keep a share of the grid's own order.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:

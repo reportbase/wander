@@ -1489,5 +1489,16 @@ Predictions first.
   - Fell out (R1599): without the lump the primes sit at 0.78 to 0.84 of chance in the finest cells at every X, and
     at 10⁵ and 10⁶ flatten there with K 13 to 52 times √X, where the leading form and the offset model both give 1.
     A slow climb or a floor; more bits at small X would settle it.
+- **Run 6** (17 Dec 2026, Tom: "plan and run the deeper bits test"): **T3, T5, T6 not killed; T1, T2, T4 killed**.
+  - 20-bit words (1,048,576 cells) at 10⁵, 10⁶ and 10⁷, the inert primes left out, against a uniform control.
+  - A floor, not a climb: at 10⁷ the primes sit at 0.840 to 0.846 of chance from K = 20,000 to 350,000, windows
+    holding 30 primes down to 2. The floors are at about 0.76, 0.78 and 0.84 at 10⁵, 10⁶ and 10⁷.
+  - They reach 1 only once a window holds at most one prime, where the ratio must be 1 − m (written first, held to
+    10⁻⁵): run 5's rise at the finest cells was that limit, not the primes becoming chance.
+  - T1 was killed by its check, which compared ideals out of order; matched ideal to ideal every word is exact. T2 by
+    3.14 standard errors against 3, in one of 171 pairs.
+  - A reading, not tested: the shortfall times ln X is 2.5 to 2.9, the primes' share of the lattice's primitive points,
+    so the lattice's local order kept at the primes' density is a candidate, rising to 1 as 1/ln X, a lower-order term
+    not against RW's conjecture.
 - A reproduction (Fermat; Hecke 1918; Rudnick and Waxman 2019). The lower-order term is measured, not explained, and
   kept (R1599).
