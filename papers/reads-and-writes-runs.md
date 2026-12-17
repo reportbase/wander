@@ -1913,3 +1913,31 @@ route inverted to the mirrors' R through a model of the OSA's blur.
   27.9 to 17.5 against 17.6 to 1.9); the width's in direction, its numbers on the wrong FSR. The cavity's K is the
   wedge's, not the mirrors'. FPK closes: a clean cavity would reproduce the Airy function, not test the framing.
 
+## 70. Two scales in one word: the dial on a totally real cubic field (TRC run 1)
+
+`plans/trc-plan.md`, `runs/trc/ring.py`, `dial.py`, `geom.py`, `bands.py`, `bands.txt`, `trc.py`, `run1.txt`,
+`stats.py`, `stats1.txt`, `after1.py`, `after1.txt`; SPN "TRC run 1". Predictions first; the bands from the count of
+split primes alone, with the Galois triples (R1668).
+
+- The obstacle, claimed and refuted before the run. Claude had told Tom the dial could not read a field with two
+  independent units in integers: its tests compare products of the embeddings' sizes, which draw only rational lines in
+  the log plane, and the units' logarithms follow no such line. Working out the plan refuted it: the first return of a
+  vertical line to a segment modulo the unit lattice gives a fundamental domain of two rectangles, every edge at a
+  unit's coordinate, so every edge is an integer test. A tile's edges need not lie along the lattice.
+- Run 1 (17 Dec 2026, Tom: "plan and run the totally real cubic dial", then "both"): **T0 to T5 held, T6 killed at one
+  point.**
+  - Z[θ], θ = 2cos(2π/7) (discriminant 49, units θ and gθ, regulator 0.525455): every degree-1 prime ideal to 10⁸,
+    5,761,989, three for each p ≡ ±1 (mod 7), put in the domain by integer tests (T0, T2).
+  - The dial: square, then the one unit of nine that returns to the domain, two bits a digit; eight digits, 16 bits.
+    The size test decides σ₁ by bounds on θ certified in integers. All 664,287 words to 10⁷ equal the 50-digit route
+    through the logarithm; float64 agrees on all (T1). The Galois triples exact (T3).
+  - Hecke's evenness: the largest deviation over 256 cells 0.418, 0.126, 0.042, 0.012 at 10⁵ to 10⁸ (T4); the two
+    scales' medians 0.499925 and 0.500075, their correlation −0.000003 (T5).
+  - T6 killed at K = 16 and 10⁷ alone: Var/mean 0.398 against the control's 0.303; below it at every other K and X
+    (at 10⁸ 0.134, 0.338, 0.460, 0.597). At K = 16 the value wanders 0.11 to 0.40 with X.
+  - The cost: 9.27 size tests a digit, against one for Z[∛2]'s scale bit; of 427 million tests none needed the bounds
+    on θ narrowed.
+- A reproduction (Hecke 1918, 1920; the cyclotomic units; the first return of a circle rotation). The reading: the
+  dial's two moves carry over to two scales at a fixed price in comparisons; the turn, the scale, one of each and two
+  scales are now each read exactly in integers.
+

@@ -9295,7 +9295,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   through the logarithm, the Galois triples exact, the two scales even (medians 0.499925, 0.500075) and uncorrelated
   (−0.000003), the deviation falling to 0.012. Var/mean below the control's 2.5% point everywhere but K = 16 at 10⁷
   (0.398 against 0.303; the value wanders 0.11 to 0.40 at K = 16). The cost: 9.27 tests of size a digit, no bound on
-  θ ever narrowed. A reproduction (Hecke; the cyclotomic units); a claim of Claude's refuted and recorded. No new rule.
+  θ ever narrowed. A reproduction (Hecke; the cyclotomic units); a claim of Claude's refuted and recorded. No new rule. Carried out 17 Dec 2026 (Tom: "yes", to updating the papers and essays): runs §70, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - **BLC run 12, the field's level read beside the cluster in parallax** (17 Dec 2026; Tom: "yes", to "Should I write and
   run BLC run 12 with a tighter band edge, or close BLC?"; `runs/blc/fetch12.py`, `blc12.py`, `run12.txt`). Part A, the
   thirty-one clusters of runs 2 to 11 (not evidence), 24 of 124 killed against 17 predicted, every predicted kill made;

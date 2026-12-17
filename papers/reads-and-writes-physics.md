@@ -2917,6 +2917,12 @@ exact. The scale part fills the scale law (the median of r at ε^¾, 2.7474 agai
 Cauchy (its quartile at the corner, 0.99997), the two uncorrelated and each more even than chance. The quadratic
 fields gave the two laws one at a time; here they are the two halves of one word. A reproduction (Hecke; Dirichlet).
 
+A totally real cubic field was put on the dial (TRC run 1, Z[2cos(2π/7)]), whose prime ideals have two scales and no
+angle. Claude had said its integer tests could not tile that torus; two rectangles with edges at the units'
+coordinates do, and the dial writes every degree-1 prime ideal to 10⁸ in 16 bits, every word equal to the logarithm's
+route, both scales even and uncorrelated. The price is comparisons, 9.27 a two-bit digit, never precision. A
+reproduction (Hecke).
+
 ### 13.2 The seams found
 
 | Question | The read (SHV) | The carried view (DHV) | Kind | Where found |
@@ -2976,6 +2982,7 @@ fields gave the two laws one at a time; here they are the two halves of one word
 | A prime ideal's slot among K with two classes (Z[√−5]) | the dial in integers on the half turn: u < 0, then squaring and −1; the non-principal class through 𝔞, its first square principal; exact, no √5, no π | the angle, atan2 with √5 and π; agrees on all 2.88 million in float64, checked at 50 digits to 10⁷ | arithmetic, measured | CLS |
 | A prime ideal's slot among K on a real field (Z[√2]) | the dial in integers: x ≥ ε as the sign of a pair of integers (α against ε times its conjugate's size), then squaring and √2 − 1; exact, no √2, no logarithm | log x / log ε², a logarithm and √2 an ideal; agrees on all 2.88 million in float64, checked at 50 digits to 10⁷ | arithmetic, measured | RQF |
 | A prime ideal's slot among K² on a cubic field (Z[∛2]), scale and angle | the dial in integers: the sign of a norm or of b³ − 2c³, squaring, the unit θ − 1 turning the scale back; exact, no ∛2, √3, π or logarithm | a logarithm of σ₁ against σ₂ and an argument, needing ∛2, √3 and π; agrees on all 5.76 million in float64, checked at 50 digits to 10⁷ | arithmetic, measured | CUB |
+| A prime ideal's slot on a totally real cubic field (Z[2cos(2π/7)]), two scales | the dial in integers on a domain of two rectangles, edges at the units' coordinates; the size test by bounds on θ certified in integers; 9.27 tests a digit; exact | the two scales as logarithms of the embeddings in the units' basis, modulo 1, needing the logarithm; agrees on all 5.76 million in float64, checked at 50 digits to 10⁷ | arithmetic, measured | TRC |
 | A dipole in arrival directions | two bits an event, which side of two meridians; no trigonometric call, π once at the share's conversion; variance 1.20 to 1.26 times Rayleigh's | Rayleigh's sums of cos α and sin α, two calls an event, π in every angle; 8/π² of the bits' variance | N, meeting | AUG |
 | A power law's index (cosmic rays) | one bit an event, above the window's geometric middle; one logarithm a window; variance 1.28 to 1.46 times the likelihood's, as the formula says; both breaks seen | the truncated likelihood, ln E of every event, a mean (of ln E, which settles); efficient on a clean power law | N, meeting | CRS |
 | How much a word of K reads holds | K slots equal in the ratio, comparisons only; 0.69–0.78 at one read, 0.98–0.99 at three, 1.000 at six, the grouped information worked out first | the likelihood, a logarithm an event: the whole, 1 | N, meeting | CRS run 2 |
