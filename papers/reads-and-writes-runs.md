@@ -1888,3 +1888,23 @@ Birge's factor; bands from 20,000 whole sets simulated before any value was scor
 - A reproduction (Henrion and Fischhoff 1986; Bailey 2017; Birge 1932). The reading: where the declarations disagree,
   the read's ranks, K geometry, keep their stated rate and the carried σ does not, even scaled; the cost is width. Kind
   Q.
+
+## 69. A Fabry–Pérot cavity's K, by its width and by its contrast (FPK run 1)
+
+`plans/fpk-plan.md`, `runs/fpk/model.py`, `model.txt`, `exact.txt`, `fpk.py`, `run1.txt`; SPN "FPK run 1". R1659's
+two routes to K on a physical thing. A cavity's transmission in the slope u = tan(δ/2) is the stage's heat at width
+γ = (1 − R)/(1 + R) over its heat at width 1 (exact); its finesse plays K, the lines' width the step and the contrast
+the reach, 1 + (2𝓕/π)² exactly. Measured: one cavity at eight lengths (Zenodo 17139355, an OSA at 0.02 nm), each
+route inverted to the mirrors' R through a model of the OSA's blur.
+
+- Run 1 (17 Dec 2026, Tom: "Write the Fabry–Pérot plan and run it"): **E1, E2 held (exact); D1, D2 killed; D3, D4
+  held.**
+  - R by contrast falls from 0.86 at 1.3 mm to 0.24 at 4.8 mm, where one mirror should give one R; R by width runs
+    0.15 to 0.24 below it. Raw K by width is under K by contrast at every length and falls with L at every step.
+  - The blur explains neither. The cavity is not one Airy function: a spread of round trips (an uncollimated beam, a
+    multimode fibre, mirrors not parallel) broadens the lines more than it fills the troughs, the more so the longer
+    the cavity. Named, not measured.
+- The exact tie is classical (Born and Wolf; the wrapped Cauchy, McCullagh 1996); the reading is ours. On this cavity
+  the step and the reach part: R1659's disagreement, showing where the stage stops. A cavity with one clean mode
+  (a confocal or fibre cavity scanned in length) would be the test where they should meet. Kind Q.
+
