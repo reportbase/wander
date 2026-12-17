@@ -390,3 +390,60 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
     NGC 6633) are lost at the first read, a cluster whose cell does not stand above the field's chance. A reproduction
     (membership from proper motion and parallax, as Hunt & Reffert's, who use a density contrast too); the contrast as
     the beam's tilt and the moved pivots as the route are the reading.
+
+- **Run 7's prediction, a first read of motion and distance together** (written 17 Dec 2026 after run 6 and before any
+  script for it or any star of its new cones was fetched; Tom: "Write the run 7 plan and run it"). The three clusters
+  missed (IC 2602, Coma Berenices, NGC 6633) are lost at the first read, a word of motion alone, where the field's
+  stars at every distance share a cluster's cell. Run 7 changes the first read only: its word becomes three parts,
+  motion and distance read at once, and the candidates are bounded in all three of its parts. Everything after is run
+  5's, unchanged (`route5` from the speed's step on, `pcontrast` as it stands).
+  - **The first read.** Over the stars with ϖ > 0: the bearing in 128 slots (`bearing_slot` >> 1, the quadrant and
+    five reads, 2.8° a slot), the speed `address(q/q₀, 6)` and the parallax `address(ϖ/ϖ₀, 6)` (64 slots each, q₀ and
+    ϖ₀ the medians of those stars; one read fewer than run 2's speed slot), the word their 19 bits, 524,288 cells.
+    Each cell is scored as run 4's: n its count, m the median of its ring two cells out (the border of the 5 × 5 × 5
+    block, 98 cells; bearings wrap, speed and parallax slots past 0 and 63 left out), the score (n − m)/√(n + m); the
+    cell with the highest score is kept.
+  - **The candidates.** The fine bearing slot (256) holding most of the kept cell's stars, ±2 as run 5; the speed band
+    about the cell's median q, `address(q/q_c, 7)` in slots 57 to 70, as run 5; and new, the parallax bounded by the
+    first read's own slots: the kept cell's parallax slot ±2. From there run 5's route word for word: the speed's
+    step, the parallax's contrast, slots 59 to 68.
+  - **The clusters.** All thirteen of runs 2 to 6, the cones and members as fetched (a check, not blind: the three
+    misses shaped this change), and six new ones, blind. They were chosen from Hunt & Reffert's cluster table
+    (`J/A+A/673/A114/clusters`, rows with ϖ > 2 mas, sha256 fbed5df8…) by a rule set before looking: open clusters
+    (type o) with N ≥ 200 and |b| ≥ 5°, not among the thirteen, of two kinds, the three richest of each: slow, |μ| < 3
+    mas/yr (NGC 6633's kind): Collinder 69, NGC 1662, NGC 1980; near, ϖ > 5 mas (the kind of IC 2602 and Coma): NGC
+    2451A, HSC 2907, HSC 2636. Cones as before, 5° × ϖ_HR/7.361, G < 18, every strip checked against the archive's
+    count.
+
+  | Cluster | Centre (RA, Dec) | b | Radius | HR mean (μα*, μδ) | HR ϖ | Bearing | 4.74·|μ|/ϖ | HR N |
+  | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+  | Collinder 69 | 83.814°, +9.888° | −12.0° | 1.70° | (+1.215, −2.047) | 2.504 | 300.69° | 4.51 km/s | 1,247 |
+  | NGC 1662 | 72.114°, +10.904° | −21.1° | 1.66° | (−1.154, −1.966) | 2.439 | 239.60° | 4.43 km/s | 384 |
+  | NGC 1980 | 83.801°, −5.921° | −19.6° | 1.77° | (+1.265, +0.472) | 2.600 | 20.48° | 2.46 km/s | 364 |
+  | NGC 2451A | 115.971°, −38.241° | −7.1° | 3.53° | (−20.987, +15.327) | 5.196 | 143.86° | 23.71 km/s | 407 |
+  | HSC 2907 | 244.773°, −24.450° | +18.1° | 4.32° | (−10.679, −21.702) | 6.361 | 243.80° | 18.02 km/s | 349 |
+  | HSC 2636 | 204.889°, −44.482° | +17.6° | 5.08° | (−25.972, −19.412) | 7.472 | 216.77° | 20.57 km/s | 284 |
+
+  - **H1 to H4**, for each cluster: as run 6's G1 to G4 (the kept cell's bearing within one fine slot of HR's, the
+    kept fine slot standing for the cell; recovery of HR members above probability 0.5 at least 90%; purity against HR
+    at least 90%; the median 4.74·|μ|/ϖ of the selected with ϖ/σ_ϖ > 10 within 1 km/s of the reference).
+  - **Kills:** KH1x to KH4x, x = p, r, s, a, b, c, d (run 5's seven), e, f, g, h, i, j (run 6's six), k (Collinder
+    69), l (NGC 1662), m (NGC 1980), n (NGC 2451A), o (HSC 2907), q (HSC 2636): 76 in all.
+  - **Prediction.** (1) The ten found stay found, none of their 40 killed: where a cluster stood clear in motion alone
+    it stands clearer with distance added, and the parallax bound (±2 slots of 64) is no narrower than run 5's own
+    parallax band. (2) IC 2602, Coma Berenices, HSC 2907, HSC 2636 and NGC 2451A found, none killed: a near cluster's
+    parallax is far out in the cone's (ϖ/ϖ₀ near 10), where the field is thin, so its cell stands above its ring
+    however many field stars share its motion. (3) The four slow clusters (NGC 6633, Collinder 69, NGC 1662, NGC 1980)
+    found at the first read (KH1 not killed) and lost at the bands after it (KH2 killed): at 1.4 to 2.4 mas/yr a
+    dispersion of a few tenths of a mas/yr spreads the members over ±5° or more of bearing and ±10% or more of speed,
+    wider than run 5's bands (±2 fine slots, 2.8° each; ±9% in |μ|), which run 7 leaves as they were. Their purity and
+    tangential speed are not killed (KH3, KH4).
+  - **Expected strains, written before (not kills).** NGC 2451A's cone holds NGC 2451B (ϖ 2.68, |μ| 10.5), and the
+    first read may keep B: KH1n then killed. NGC 1980 lies in Orion's young groups at one distance and one motion, and
+    Collinder 69 near them: the kept cell may be a neighbouring group's, KH1 or KH3 killed. Run 6's M67 is far (ϖ
+    1.15) where the 6-read parallax slots are narrow (about 7% of ϖ a slot): the bound of ±2 slots may cut faint
+    members. The 3D ring is mostly empty in the cone's far tails, where a handful of stars scores √n: a chance cell
+    may outscore a poor cluster.
+  - **Reported:** for each cone the kept cell (bearing, speed, parallax slots; n, m, score) against the next four and
+    against HR members' own fullest cell, the candidates at each step, the parallax slot kept, and where missed
+    members are dropped.
