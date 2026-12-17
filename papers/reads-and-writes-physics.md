@@ -2858,6 +2858,16 @@ are expected, and there the median is nearer in 14. The order's interval holds 0
 the misses are single solutions off by themselves, which the order holds, not KNV's older values leaning together,
 which no read of them can see. A reproduction; the split by field rests on 20 planets.
 
+A third field, where there is no later truth to score against (CCV run 1): three constants whose measurements disagree
+beyond their errors, Newton's G (CODATA 2022's 16 input values), the proton charge radius (PDG, 22) and the neutron
+mean life (PDG, 30), each measurement predicted from those of strictly earlier years, 46 trials, bands simulated on
+the design first (R1668). The order interval of the earlier ranks (Wilks 1941), no σ and no mean, holds the next value
+in 0.848 against its nominal 0.751, inside its band; the weighted mean's prediction interval holds 0.370 and the
+Birge-scaled one 0.478, both below what honest errors give (G's weighted mean one in ten). The proton radius is the
+order's weak case, 0.615, where the muonic values fell outside all that came before. The price is width, 3.5 to 9.3
+times; a carried interval widened to match was not tested. A reproduction (Henrion and Fischhoff; Bailey); with KNV
+and EXM, the ranks keep their rate where the declarations fail, and lose only where the earlier values lean together.
+
 The stock-take's other aim, a dispersion from few stars with contaminants, was taken to four dwarf spheroidals
 (DSV run 1, Walker et al. 2009): 25 single-epoch stars at a time, the spread by the quartiles against the plain
 Gaussian likelihood, scored against the likelihood on the field's clean members. On clean members the likelihood is
@@ -2943,6 +2953,7 @@ fields gave the two laws one at a time; here they are the two halves of one word
 | One quantity from many published values (H₀) | the median, 68 (95% range 66–69) on Huchra's 583 values, declaring nothing of the quoted errors; within 1 when any large method group is dropped | the inverse-variance mean, declaring every σ: 66.4, eight formal errors below the median, with a quarter of entries beyond 2σ; one stray entry quoted at σ 0.03 takes it to 20 | Q | HMD |
 | The same, scored against values known later (172 PDG quantities) | the median nearer in 0.372; where the weighted mean misses by 3σ, the median misses by as much; its order interval holds in 0.599 against 0.821 | the weighted mean nearer in 0.628; its 1σ interval holds in 0.471 against 0.683, 14% beyond 3σ | Q, measured | KNV |
 | The same on exoplanet masses, against the latest solution (252 planets) | the median nearer in 0.456; beyond 3σ (20 planets) nearer in 14; its order interval holds in 0.591, inside its simulated band | the weighted mean nearer in 0.544; its 1σ interval holds in 0.722, inside the honest band; 0.079 beyond 3σ against 0.003 | Q, measured | EXM |
+| Contested constants, each next measurement from the earlier ones (G, the proton radius, the neutron lifetime; 46 trials) | the order interval of the earlier ranks, no σ, no mean: holds 0.848 against 0.751, inside its band; the proton radius 0.615, a shift no ranking foresees | the weighted mean's prediction interval: 0.370, Birge-scaled 0.478, both below their honest bands; 3.5 to 9.3 times narrower | Q | CCV |
 | A dispersion from few stars with foreground (four dwarf spheroidals, 25 stars) | the quartiles; within 10% where a tenth of the sample is foreground, nearer there; behind on clean members, their error correction crude | the plain likelihood; 66 to 73% high with a tenth foreground; nearer on clean members and with a fiftieth | Q, measured | DSV |
 | A correlation from bits | pivots levelled on comparison bits at the ratio's quartiles, ρ = a/√(a² + b²): no π, no trigonometric call, one root; within 0.0037 of the full-resolution ρ on LIGO; both values needed at the comparator | the one-bit correlator, ρ = sin(πr/2) from signs alone: π and a sine a lag; within 0.0038 | N | OBC |
 | A convergent point | votes, one bit a star a step: the least-absolute point, no squares; holds at a tenth of field stars (0.74°), breaks at a quarter | the least-squares eigenvector, or every star placed by its parallax and the mean velocity taken; moves 17.65° at a tenth | Q, measured | CPV, HYC |
