@@ -78,7 +78,19 @@ those lines could tile the torus. Tom asked for both: the obstacle tested, and t
 
 ## The bands (from `bands.txt`)
 
-*(written below once `bands.py` has run, before the run's script)*
+Computed 17 Dec 2026 from the count of split primes alone (400 whole samples at 10⁷, 200 at 10⁸, each split p three
+points x, Rx, R²x, x even on the torus):
+
+| | |
+| --- | --- |
+| split primes to 10⁵, 10⁶, 10⁷, 10⁸ | 3,189; 26,153; 221,429; 1,920,663 (ideals 9,567; 78,459; 664,287; 5,761,989) |
+| Var/mean control 2.5% at 10⁷, K = 16, 64, 256, 1,024 | 0.303, 0.624, 0.831, 0.905 |
+| Var/mean control 2.5% at 10⁸ | 0.381, 0.663, 0.810, 0.896 |
+| median of U₁, 99% band at 10⁸ | 0.499510 to 0.500435 |
+| median of U₂, 99% band | 0.499565 to 0.500490 |
+| correlation of U₁ and U₂, 99% band | −0.000426 to 0.000365 |
+
+The control at K = 16 is already well below 1: the Galois triples place two of every three points by the first.
 
 ## Predictions
 

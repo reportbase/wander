@@ -31,9 +31,10 @@ def s1_interval(x, k):
     # a quadratic in theta: on [t, t+1] its extreme is at an end unless the vertex is inside; widen by |c| to be safe
     return min(vals) - abs(c), max(vals) + abs(c)
 def x1_ge0(x):
-    """|sigma1(x)|^2 >= |sigma2 sigma3| = |sigma1(adj x)|, decided by intervals refined until they part; returns (bool, bits used)"""
+    """|sigma1(x)|^2 >= |sigma2 sigma3| = |sigma1(adj x)|, decided by intervals refined until they part; returns (bool,
+    whether the bounds on theta had to be narrowed past the first)"""
     y = adj(x)
-    k = max(64, int(max(abs(v) for v in x + y).bit_length()) + 64)
+    k = k0 = max(64, int(max(abs(v) for v in x + y).bit_length()) + 64)
     while True:
         s = s1_interval(x, k); t = s1_interval(y, k)
         if s[0] > 0 or s[1] < 0:
@@ -41,8 +42,8 @@ def x1_ge0(x):
                 sl, sh = (s if s[0] > 0 else (-s[1], -s[0])); tl, th = (t if t[0] > 0 else (-t[1], -t[0]))
                 # compare sl^2 .. sh^2 (scale 2^4k) against tl .. th (scale 2^2k): multiply t by 2^(2k)
                 F = mpz(2)**(2*k)
-                if sl*sl > th*F: return True, k
-                if sh*sh < tl*F: return False, k
+                if sl*sl > th*F: return True, k > k0
+                if sh*sh < tl*F: return False, k > k0
         k *= 2
 def s1_pos(x):
     k = max(64, int(max(abs(v) for v in x).bit_length()) + 64)

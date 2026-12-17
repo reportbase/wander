@@ -12,10 +12,12 @@ UVi = mul(Ui, Vi)
 CAND = [(0, 0), (0, 1), (1, 0), (1, 1), (-1, 0), (-1, 1), (1, -1), (-2, 1), (-2, 0)]   # by frequency, from the geometry
 SHIFT = {mn: mul(power(U, -mn[0]), power(V, -mn[1])) for mn in CAND}
 class Counter_:
-    n = 0
+    n = 0          # tests of size
+    narrowed = 0   # tests whose bounds on theta were narrowed past the first
 def t1(x):
     Counter_.n += 1
-    return x1_ge0(x)[0]
+    r, nar = x1_ge0(x); Counter_.narrowed += nar
+    return r
 def inF(d):
     """x in F = [-c, a-c) x [0, d) u [a-c, a) x [0, b), every edge a unit's coordinate"""
     if not t1(gal(d)): return False                     # x2 >= 0
