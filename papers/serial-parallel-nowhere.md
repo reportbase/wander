@@ -9123,6 +9123,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   nominal 0.826 is not reachable with a noisy T). The declarations hold at their core and fail in the tail; the tail
   is scatter here, which the order holds, where KNV's was a shared lean, which it did not. A reproduction (Stigler,
   Henrion and Fischhoff, Bailey); the split by field is the run's piece, on 20 planets.
+  Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §60, part 1, the physics paper §13.1
+  and §13.2, essay 42 §7, the README and `essays.html`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
