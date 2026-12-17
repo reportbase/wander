@@ -1641,6 +1641,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
   must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
   next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- `plans/ocb-plan.md`, `runs/ocb/` (17 Dec 2026; Tom: "plan and run the open cluster blind test"): OCB, GCP's question
+  blind on open clusters in the disc. `fetch.py` takes Hunt and Reffert's clusters by the plan's rule and their Gaia DR3
+  stars with Bailer-Jones et al.'s distances (`fetch.txt`); `common.py` is the selection, the truth each cluster's median
+  parallax of its members at G < 17, the test set those at G ≥ 17; `bands.py` the bands with a shared scale (R1668,
+  `bands.txt`); `ocb.py` the run (`run1.txt`). Run 1: the read held (O1 to O3); the carried interval covered 74% to 79%
+  in the disc, killing O4, and Pismis 2 killed O5. SPN "OCB run 1". No page.
 - `plans/gcp-plan.md`, `runs/gcp/` (17 Dec 2026; Tom: "plan and run the parallax test", "use the globular clusters"):
   GCP, one star's parallax in every globular cluster. `fetch.py` takes Harris's and Vasiliev and Baumgardt's tables
   from the CfA mirror and each cluster's Gaia DR3 stars, joined to Bailer-Jones et al.'s distances, in parts of 20,000

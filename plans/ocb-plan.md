@@ -99,3 +99,39 @@ A reproduction whichever way it falls (R1598). What the run adds: GCP's split, b
 carries a shared scale. Kind Q (what each needs), the physics paper §13.2.
 
 ## Runs
+
+### Run 1 (17 Dec 2026; `runs/ocb/ocb.py`, `run1.txt`)
+
+**O1, O2 and O3 held; O4 and O5 killed.** 6 clusters, 7,304 test members (G ≥ 17), every one with a Bailer-Jones
+interval; the package's zero point for 6,990.
+
+| bin in f | N | the read covers | reaches ∞ | BJ covers | BJ misses short |
+| --- | --- | --- | --- | --- | --- |
+| [0.2, 0.5) | 3,010 | 69.53% | 5.71% | 69.70% | 54.93% |
+| [0.5, 1) | 2,153 | 69.53% (band 57.41 to 73.94) | 36.51% (32.79 to 41.76) | 78.82% | 76.54% |
+| [1, 2) | 1,524 | 67.65% (57.81 to 74.67) | 60.63% (57.68 to 65.75) | 74.21% | 90.84% |
+| [2, 5) | 575 | 71.30% (56.70 to 76.00) | 79.65% (67.30 to 79.83) | **73.91%** | 96.67% |
+| [5, ∞) | 33 | 84.85% | 96.97% | 60.61% | 100% |
+
+- **O1, O2, O3 held:** the read covers 67.7% to 71.3% in the judged bins, its error scale read off as 1.03 to 1.11; it
+  reaches ∞ as the stated errors give; its misses at f ≥ 1 are 51.3% too near. The repaired bands were wide (the
+  shared scale moves the six clusters together), so O1 here is a weak test; it held, and the read sat within three
+  points of 68.3% in every bin with more than 500 stars.
+- **O4 killed:** the carried interval holds the truth for 73.9% at f 2–5, not under 53.3%; and 78.8% and 74.2% at f
+  0.5–1 and 1–2, above the read and above its own nominal 68.3%. In the disc at 3 to 4 kpc the prior's length lies near
+  the clusters, and a prior that is right where the parallax says little narrows the interval and keeps the truth: its
+  finite intervals are 0.75, 0.94 and 1.12 wide in ln d against the read's 1.25, 1.45 and 1.78. GCP's halo clusters, at
+  8 to 82 kpc, lay far past the prior's length; these do not. The prediction took the halo's result for the prior's
+  everywhere.
+- **O5 killed, by Pismis 2 alone:** 33 of its 44 carried misses at f ≥ 1 are long, 75% on one side against 80%. The
+  other five clusters miss short, 97% to 100%. Pismis 2 lies at b = −3.3°, the nearest to the plane, where the prior's
+  length is longest.
+- **Reported:** 840 test members with ϖ ≤ 0, given a median 4.83 kpc by the prior where their clusters' median is
+  3.95 kpc. 33 of 40 clusters were dropped for the field's share of the faint set, which the rule required under 5%:
+  in the disc the faint field shares the clusters' motions.
+
+A reproduction: the read's coverage is the error model's (Neyman 1937); a prior's interval covers well where its prior
+is right and badly where it is not (Bailer-Jones et al. 2021's own account of their prior). What the two runs show
+together: the read's interval holds its rate in the halo and in the disc alike, declaring nothing; the carried
+interval holds 74% to 79% in the disc, better than the read, and 7% to 52% in the halo, worse, its coverage set by
+where its prior's length lies against the truth, a thing a single star does not tell it. Kind Q.
