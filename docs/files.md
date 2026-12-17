@@ -1696,3 +1696,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `blc3_missing.py` (`run3-missing.txt`) finds every absent member outside the radius or past G = 18. A Gaia cone
   fetched through this session must be count-checked. Plan, runs §50 (retitled "runs 1 to 3"), SPN "BLC run 3", part
   1's sentence and status row.
+  17 Dec 2026 (Tom: "yes", then "Run BLC run 4"): BLC run 4, its prediction (KE1x to KE4x, x = p, r, s, a to d)
+  committed before the script; the first read a contrast ((n − m)/√(n + m) against the ring two cells out), the
+  candidates the 5 × 5 block about it, on all seven fetched cones, not blind. The Pleiades, Praesepe and α Persei none
+  killed; IC 2391 found at the first read and lost at the parallax's median; NGC 2516 74.09% (the speed band too
+  narrow); IC 2602 and Coma all four killed. `runs/blc/blc4.py`, `run4.txt`. Plan, runs §50 ("runs 1 to 4"), SPN "BLC
+  run 4", part 1's sentence and status row.

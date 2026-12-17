@@ -8969,6 +8969,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     points, so the lattice's local order kept at the primes' density is a candidate, rising to 1 as 1/ln X, a
     lower-order term not against RW's conjecture. A thinned lattice at the same depth would test it.
   A reproduction where it reproduces; the shelf measured, not explained. No new rule.
+- **BLC run 4** (17 Dec 2026; Tom: "Run BLC run 4"; `runs/blc/blc4.py`, `run4.txt`). The Pleiades, Praesepe and α Persei
+  none killed; IC 2391 KE2 to KE4 killed, NGC 2516 KE2, IC 2602 and Coma Berenices all four. Its prediction written
+  after run 3, not blind on any: the first read a contrast, the word's cell kept by (n − m)/√(n + m), m the median of
+  the ring two cells out (the balance beam's tilt times the root of the load), and the candidates the 5 × 5 block about
+  it; the rest frozen. The prediction (none killed on five) is wrong on NGC 2516 and IC 2391. The contrast keeps run 2's
+  cells and finds IC 2391's (6.18 against the count's mode's 2.90) and its speed (33.92 against 34.00 mas/yr); then the
+  parallax's pivot, a median over 636 stars of which 272 are members, lands on the field (3.83 against 6.62 mas). NGC
+  2516 falls to 74.09% recovery: the speed slots are equal in heat, not in speed (1.2% in |μ| at the median, 1.9% at its
+  slot, 22% at IC 2391's), so a band of five slots is too narrow for a slow cluster. IC 2602's and Coma's cells score
+  below the field's chance peaks. The count-not-contrast flaw is fixed in the first read and remains in the parallax's
+  median; a band of fixed slot count has a width set by where the cluster sits in the address. The kills stand. Runs
+  §50. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

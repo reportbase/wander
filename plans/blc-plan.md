@@ -189,3 +189,76 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
     when short, and halves the strip on a timeout. `runs/blc/verify.py` checked the earlier cones the same way, strip
     by strip: PLM's Pleiades (197,234), Praesepe (67,541), α Persei (399,155) and NGC 2516 (60,669) all whole, so
     PLM's and BLC's earlier runs stand.
+
+- **Run 4's prediction** (written 17 Dec 2026 after run 3 and before any script for it; Tom: "yes", to writing the run
+  4 plan). Run 3 showed the word's mode is a count, not a contrast: it takes the fullest cell, and where the field's
+  slow, distant stars bunch the field's cell is fullest even when the cluster is compact and apart. Two reads change,
+  the rest is frozen:
+  1. **The first read, a contrast.** The word as run 2's (bearing slot × speed slot about the whole cone's median q,
+     256 × 128 cells). For each cell, n its count and m the median count of the 16 cells on the ring two cells out
+     (the border of the 5 × 5 block about it; bearings wrap, speed slots outside 0 to 127 are left out of the ring).
+     The cell kept is the one with the largest (n − m)/√(n + m): the balance beam's tilt (n − m)/(n + m), the cell
+     weighed against its surroundings, times the root of the load, so a large cell's chance excess does not outweigh a
+     small cell's clear one; one root a cell. The ring skips the eight cells touching, so a cluster spread over
+     neighbouring cells is not weighed against itself.
+  2. **The candidates, about the kept cell in both parts.** The stars in the 5 × 5 block about the kept cell (bearing
+     slot ±2 and speed slot ±2), not the bearing's ±2 slots alone: in run 3 every bearing band about a near cluster
+     held hundreds of thousands of field stars, whose speed mode the next read would take.
+  3. to 5. As run 2 (the speed's mode from the candidates' median, the pivot moved to the speed, slots 57 to 70, the
+     pivot moved to the parallax, slots 59 to 68).
+  - **The clusters:** all seven already fetched, with the cones and members as in runs 2 and 3 (the Pleiades on PLM's
+    cone and `hr23.tsv`; Praesepe and α Persei as run 1; IC 2602, IC 2391, NGC 2516 and Coma Berenices as run 3), each
+    cone already checked whole against the archive's count. **Not blind on any**: the change is made after seeing run
+    3. Run 2's three and NGC 2516 test that the change loses nothing the count found; IC 2602, IC 2391 and Coma test
+    whether it finds what the count lost. A blind test of the changed route, on clusters none of the runs has seen, is
+    a run of its own after this one.
+  - **E1 to E4**, for each cluster: as run 3's D1 to D4 (the kept cell's bearing slot HR's or one beside it; recovery
+    of HR members above probability 0.5 at least 90%; purity against HR at least 90%; the median 4.74·|μ|/ϖ of the
+    selected with ϖ/σ_ϖ > 10 within 1 km/s of the reference).
+  - **Kills:** KE1x to KE4x, x = p (Pleiades), r (Praesepe), s (α Persei), a (IC 2602), b (IC 2391), c (NGC 2516), d
+    (Coma Berenices): 28 in all.
+  - **Prediction:** none killed on the Pleiades, Praesepe, α Persei, NGC 2516 and IC 2391. No prediction either way on
+    IC 2602 and Coma Berenices beyond the strains below. The cluster's cell stands far above its ring (IC 2391's own
+    cell 181 stars, 92 members, at a speed the field barely reaches), while the field's fullest cells sit in a smooth
+    hump whose ring is nearly as full.
+  - **Expected strains, written before (not kills):** IC 2602's own cell holds 42 members among 249 stars, so the
+    field is dense even at its speed and its excess over the ring may be no larger than the field's chance peaks
+    across 32,768 cells. Coma's members are spread by its nearness over many cells (its fullest 8 members among 15),
+    so its excess is small in every cell, and its bearing and speed may each spread beyond ±2 slots (perspective over
+    7.95°). α Persei lost 28 members beyond ±2 bearing slots in run 2, and the speed band now cuts as well, so its
+    recovery may fall toward 90%. A large cell at the speed slots' ends (slot 0 or 127) has a ring of only nine cells,
+    which may raise or lower its m.
+  - **Reported:** for each cone the kept cell and its n, m and score against the next four; where the count's mode
+    stood; the steps' counts; where missed members are dropped.
+
+- **Run 4** (17 Dec 2026; Tom: "Run BLC run 4"; `runs/blc/blc4.py`, `runs/blc/run4.txt`). **The Pleiades, Praesepe and
+  α Persei none killed; IC 2391 KE2 to KE4 killed (KE1 not); NGC 2516 KE2 killed; IC 2602 and Coma Berenices all four
+  killed.** The prediction (none killed on five) is wrong on NGC 2516 and IC 2391. The script as the plan reads; one
+  fault fixed before any result was read (a name, K, not carried from `blc2.py`; the bearing slots written as 256).
+  - **Run 2's three hold.** The contrast keeps the count's own cell in each (Pleiades (208, 127) n 516, m 46, score
+    19.83; Praesepe (142, 124) 199, 9, 13.17; α Persei (222, 127) 432, 132, 12.63). Recovery 100%, 99.55%, 94.72%;
+    purity 98.02%, 99.02%, 96.56%; tangential speeds within 0.03 km/s.
+  - **The contrast finds IC 2391.** The count's mode (93, 46), 734 stars against a ring of 627, scores 2.90; the
+    cluster's cell (97, 125), 181 stars, 92 members, against 81, scores 6.18 and is kept, in HR's bearing and speed
+    slots. The pivot at the speed, 33.92 mas/yr against HR's 34.00. **Then the parallax's read fails:** the speed's
+    step keeps 636 stars, 272 of them members, and the pivot moved to their median parallax, 3.826 mas (HR 6.622), is
+    the field's; 234 of 236 members are dropped at the parallax. The same flaw as the first read's, a count where the
+    field outnumbers the cluster, met one read later.
+  - **NGC 2516 loses members to the speed band.** The kept cell (79, 99), beside the count's (80, 98); 197 of the 293
+    missed lie inside the bearing slots but outside the speed slots ±2. Recovery 74.09% (run 3 90.98%); purity 98.85%;
+    23.86 against 23.72 km/s. The speed slots are equal in heat, not in speed: about the cone's median (slot 64) a
+    slot is 1.2% in |μ|, at NGC 2516's slot 98 1.9%, at IC 2602's 119 6.1%, at IC 2391's 125 22%. Five slots about NGC
+    2516 span about ±0.56 mas/yr of its 12.1, narrower than its members' spread; for the fast clusters, out in the
+    slots' far reach, they are wide. The strain was written for α Persei's speed band, which held (its 28 missed all
+    outside the bearing slots, as in run 2).
+  - **IC 2602 and Coma Berenices: the contrast does not single them out.** IC 2602's cell (105, 119) scores 4.21 (249
+    against 163.5), below the field's chance peaks (5.54, at (111, 53): 3,008 against 2,593.5). Coma's cell (153, 65)
+    scores 1.00 (15 against 10), the field's slowest edge (151, 1) 5.33 (54 against 11, on a ring of nine). As the
+    strains wrote.
+  - **What it shows.** Weighing a cell against its ring, the beam's tilt times the root of the load, finds a cluster
+    the count lost when the cluster's cell stands clear of its ring (IC 2391), and keeps every cell the count found.
+    It does not find a cluster whose excess is within the field's chance (IC 2602) or spread thin by nearness (Coma).
+    Two faults lie past the first read: the parallax's pivot is a median, a count, and a field that outnumbers the
+    cluster after the speed's step moves it; and a band of slots has a width in speed set by where the cluster sits in
+    the address, fine near the median and coarse far out, so a band of fixed count is too narrow for a slow cluster.
+    The kills stand; a fix is a run of its own.
