@@ -1641,6 +1641,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
   must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
   next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- `plans/cub-plan.md`, `runs/cub/` (17 Dec 2026; Tom: "proceed per your suggestions"): CUB, the dial on Z[∛2], a
+  word of two parts, a scale U and an angle Φ, each 10 bits in integers. `bands.py` sizes the bands from the count by
+  residue, with the triples' constraint (R1668, `bands.txt`); `cub.py` (about 20 minutes, four processes) finds every
+  degree-1 prime ideal to 10⁸, checks the counts and the triples, writes and checks every word; `after1.py` finds the
+  binary cubic forms' crowd at r = 2. Run 1: none killed; the scale law and the turn's Cauchy in one word. SPN "CUB run 1".
+  No page.
 - `plans/rqf-plan.md`, `runs/rqf/` (17 Dec 2026; Tom: "plan and run the real quadratic test"): RQF, the dial on Z[√2],
   reading x = |α/α′| modulo the unit ε² by integer signs. `bands.py` sizes the bands from the count by residue (R1668,
   `bands.txt`); `rqf.py` (about 10 minutes, four processes) writes every split prime ideal to 10⁸ and checks it;

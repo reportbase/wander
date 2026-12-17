@@ -111,3 +111,35 @@ are classical. What would be the series': the turn's law and the scale's met in 
 exactly in integers by the same two steps, the bit and the handover.
 
 ## Runs
+
+### Run 1 (17 December 2026): none killed
+
+`runs/cub/cub.py`, `runs/cub/run1.txt`; `runs/cub/after1.py`, `after1.txt` (worked out after, R1599).
+
+- **Q2 held.** 5,760,342 normalized generators to 10⁸ (664,144 to 10⁷), each prime's count as its residue says: one for
+  p ≡ 2 (mod 3), three for each fully split p, none for the rest.
+- **Q3 held.** Over all 959,802 fully split p the three generators multiply to ±p εᵏ in integers: k = 1 for 479,901,
+  k = 2 for 479,901, k = 0 never (three scales in [0, 1) cannot sum to 0).
+- **Q1 held.** Every 20-bit word written in integers with no edge met (1,090 s on four processes); all 664,144 to 10⁷
+  equal the 50-digit route's, which needs ∛2, √3, π and the logarithm, and float64 agrees on all 5.76 million.
+- **Q4 held.** The largest deviation of the 256 slots falls 0.755, 0.228, 0.070 (U), 0.377, 0.128, 0.043 (Φ) and
+  0.406, 0.121, 0.031 (16 × 16 cells) at 10⁵, 10⁶, 10⁷.
+- **Q5 held.** At 10⁸ the median of r = |σ₁/σ₂| is 2.747413 against ε^{3/4} = 2.747065 (even in r would give 4.273),
+  and the slope at Φ's lower quartile 0.999968 against the corner, 1: the scale law in one part of the word and the
+  turn's Cauchy in the other.
+- **Q6 held.** The correlation of U and Φ is −0.000055.
+- **Q7 held.** Var/mean below the control's 2.5% point at every K and both X, in U, Φ and two dimensions. At 10⁸, K = 256:
+  0.654 (U), 0.390 (Φ), 0.349 (2D); at K = 1,024 in 2D 0.500.
+- **Fell out (R1599; `after1.py`).** U's slot 87 is high at every X (z 4.59, 4.00, 3.55 at 10⁵, 10⁶, 10⁷; 1.92 at 10⁸).
+  It is r = 2, U = 2 log 2 / (3 log ε) = 0.342961: the generators on the planes c = 0 and b = 0, the binary cubic forms
+  a³ + 2b³ and a³ + 4c³, have r at most 2 (r² = (1 + x)²/(1 − x + x²), largest at x = 1) and crowd at that edge. They
+  are 3.6% of the ideals at 10⁵ and 0.36% at 10⁸ (about X^{2/3} of X), and all of the slot's excess. Without them the
+  slot is short, and more so as X grows (z −0.79, −2.71, −5.72, −10.24): the other primes leave a hole where the planes'
+  crowd, and the total evens out. The same pattern as GPD run 3's J4, the inert primes filling the hole the split ones
+  leave by the axis. Not searched in the literature.
+- **What it shows.** One dial, in integers, writes a prime ideal of a cubic field as a word of two parts, every word
+  exact; the scale part fills the scale law, dx/x, its median at ε^{3/4}, and the angle part the turn's Cauchy, its
+  quartile at the corner, the two independent and each more even than chance. The series' two laws, which the quadratic
+  fields gave one at a time (the imaginary the turn's, the real the scale's), are here the two halves of one word. A
+  reproduction: Hecke's evenness on the two-dimensional torus (1918, 1920), the splitting law (2 a cube mod p), the unit
+  (Dirichlet). The reading is the series'.
