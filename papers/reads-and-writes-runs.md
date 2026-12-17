@@ -1411,6 +1411,10 @@ written before the stars were fetched.
     OC 0450, CWNU 1024 and Pozzo 1 under 60% pure.
   - Three ways of setting the band (runs 9, 11, 12) each mend what the last broke; recovery holds with run 11's,
     purity against HR follows from none.
+- Closed after run 12 (Tom: "yes", to writing the closing entry). Reproduced: clusters found and their members
+  recovered from slopes, medians and contrasts, the asked cluster's cell or its neighbour in 33 of 37, members at 90%
+  or more in 28 of 31 with run 11's band, blind sets among them. Not reproduced: HR's edges, the stars a band takes in
+  being field. Lost at the first read where a richer group or a chance cell shares the cone.
 
 ## 51. The parallax index on an endless stream (ENS runs 1 to 4)
 

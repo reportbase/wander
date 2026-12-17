@@ -943,3 +943,22 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
     and blind each loses half the poor clusters' purity. Across runs 2 to 12, the first read keeps the asked cluster's
     cell or the one beside it in 33 of 37, and with run 11's rule recovery reaches 90% in 28 of the 31 run with it;
     purity against HR does not follow from any of the three. No fix is proposed here.
+
+- **BLC closed** (17 Dec 2026; Tom: "yes", to "Should I write the BLC closing entry?"). Twelve runs on thirty-seven
+  clusters from Hunt & Reffert 2023, five blind sets fetched after their predictions were written. No further run is
+  planned under this code.
+  - **Reproduced.** Clusters found and their members recovered from slopes, medians and contrasts alone, with no mean,
+    total or angle in the route: the first read (a word of bearing, speed and parallax, held to the inner half of the
+    cone, the cell weighed against its ring by (n − m)/√(n + m)) keeps the asked cluster's cell or the one beside it in
+    33 of 37; with run 11's band, members recovered at 90% or more in 28 of 31, all six of run 11's blind set among
+    them; the tangential speed within 1 km/s wherever the cluster was found.
+  - **Not reproduced.** Hunt & Reffert's edges. Purity at 90% or more in 15 to 19 of 31 under the three band rules
+    tried (runs 9, 11, 12), and half or fewer of each blind set's poor clusters; the stars taken in are field (653 of
+    655 in no HR cluster, run 11). The route reads the band as a cut of whole rings; HR weigh each star against a model
+    of the field; where a cluster thins into a field of like density, no cut matches both (a reading, not checked).
+  - **Where it fails at the first read.** A richer group or a chance cell in the cone outscores the asked cluster
+    (NGC 2451A, HSC 2907, Collinder 69, CWNU 1044): the read answers what stands out most in the cone, not which one was
+    named.
+  - **Kept for any later work.** The fetches check every strip against the archive's count and every member list
+    against the cluster table's N (`fetch10.py` to `fetch12.py`); a plan entry is appended, never written over the file
+    (runs 8 to 10 overwrote it; restored before run 11).
