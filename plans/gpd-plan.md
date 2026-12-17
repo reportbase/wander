@@ -118,3 +118,66 @@ Fermat says.
 A reproduction: Hecke's equidistribution of the Gaussian primes' angles, on the dial's equal-heat slots, every byte
 written in integers with no π. G2's kill is my threshold's. What fell out (the primes more even than chance) is known
 in kind and kept for later: a run could set Rudnick and Waxman's predicted variance against the dial's counts.
+
+### Run 2: the variance against Rudnick and Waxman (predictions and kills written 17 December 2026, before its script and before any of its numbers were computed; Tom: "plan and run the Rudnick Waxman test")
+
+**The conjecture.** Rudnick and Waxman, "Angles of Gaussian primes" (arXiv:1705.07498v2, Israel J. Math. 2019; the
+PDF read on the day, sha256 `9b656df6…dd16`), Conjecture 1.2:
+- N is the number of prime ideals of Z[i] of norm ≤ x. N_K(θ) is the count whose angle lies in an arc of length
+  (π/2)/K centred at θ. The variance is taken over θ uniform in [0, π/2).
+- For 1 ≪ K ≪ N^(1−o(1)): Var(N_K) ∼ (N/K) · min(1, 2 log K / log N). Random angles would give N/K.
+- So below K ≈ √N the angles are more even than chance by the factor 2 log K / log N (the saturation); above it they
+  are as random.
+- It comes from a random-matrix model of the zeros of Hecke L-functions (their §5), proved in a function-field analogue
+  (§6). The model is written with log X (Conjecture 5.1), and at leading order log X and log N are the same.
+- It is an asymptotic. The paper gives no lower-order term for the sharp count.
+
+**What was already seen.** Run 1's fixed partition at K = 256 gave Var/mean 0.622, 0.540 and 0.416 at X = 10⁵, 10⁶
+and 10⁷. The conjecture's leading form gives (2 ln K / ln N) 1.21 (so 1), 0.98 and 0.83, or (2 ln K / ln X) 0.96,
+0.80 and 0.69. The seen values lie under both. Written as (2 ln K + B) / ln X, they give B −3.9, −3.6 and −4.4, so
+B ≈ −4. The predictions below are for numbers not yet seen: other K, X = 10⁸ and the moving window.
+
+**The route.**
+- Every prime ideal of norm ≤ X, as RW count them:
+  - the split ones, a + bi with a, b ≥ 1, a ≠ b, a² + b² prime;
+  - the inert ones, p ≡ 3 mod 4 with p² ≤ X, at angle 0.
+  - 1 + i is left out: it stands on the corner, on an edge for every K. It is one ideal.
+- Each split ideal gets a 12-bit dial word in exact integers (gmpy2 2.3.2, GMP 6.3.0). Only the first octant (b < a)
+  is read; the mirror's word is 4095 − w.
+- The counts are made on the 4,096 cells. For K = 2^m, m = 3 to 10, the window is 4096/K cells long and is moved
+  circularly over all 4,096 offsets, so θ is taken uniform as RW take it on a grid of (π/2)/4096. The fixed dial
+  partition (offset 0) is reported beside it.
+- X = 10⁶, 10⁷ and 10⁸.
+- **The control:** random angles in the same layout (N/2 uniform pairs and their mirrors, plus the inert count at 0),
+  seed 1, through the same windows.
+
+**Predictions.**
+- **H1 (saturation, its slope).** At X = 10⁸ the moving-window Var/mean rises with ln K over K = 8 to 256. A
+  least-squares line in ln K over those six K has slope between 0.08 and 0.15. RW's leading form gives 2/ln X = 0.109,
+  or 2/ln N ≈ 0.128.
+- **H2 (more even than chance).** At X = 10⁸, Var/mean < 0.8 for every K from 8 to 1,024.
+- **H3 (the offset, from what was seen).** At X = 10⁸ and K = 256, the moving-window Var/mean lies between 0.30 and
+  0.50. (2 ln K − 4) / ln X gives 0.385, and RW's leading form gives 0.60 (log X) or 0.71 (log N). A value above 0.50
+  would put the run with the leading form and against the offset read from run 1.
+- **H4 (toward the conjecture as X grows).** At K = 256, the gap between the leading form (2 ln K / ln X) and the
+  moving-window Var/mean is smaller at X = 10⁸ than at X = 10⁷.
+- **H5 (the control).** The random angles give Var/mean between 0.85 and 1.15 at every K from 8 to 1,024 and every X.
+  (The mirror pairs points, which doubles the variance of a window that holds a point and its mirror together; at
+  these K that is only a window crossing π/4.)
+- **H6 (exact).** Every split ideal's 12-bit word is checked against mpmath at 50 digits at X = 10⁷, and matches. No
+  word meets an edge.
+
+**Kills.**
+- **KH1:** the slope is outside [0.08, 0.15], or Var/mean does not rise from K = 8 to K = 256.
+- **KH2:** any K from 8 to 1,024 at 10⁸ with Var/mean ≥ 0.8.
+- **KH3:** K = 256 at 10⁸ outside [0.30, 0.50].
+- **KH4:** the gap at 10⁸ is not smaller than at 10⁷.
+- **KH5:** any control value outside [0.85, 1.15].
+- **KH6:** any word that differs from the 50-digit angle's, or an edge met.
+
+**Reported, not predicted:** the whole table of Var/mean over K and X for both windows; B fitted as
+(2 ln K + B)/ln X at each K and X; K = 512 and 1,024 against √N (the crossover).
+
+A reproduction if it holds: RW's saturation, measured on the dial. Their conjecture is proved only in the function-field
+model; for Z[i] it rests on their numerics (their Figure 1, x ≈ 10⁸), so a measurement here adds a check. It is not new
+under R1598: the conjecture is theirs.
