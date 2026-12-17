@@ -435,6 +435,16 @@ range did better here, three times in four, because its guess about where stars 
 these clusters. Put beside the halo, the lesson is the guess's: right, it helps; wrong, it misleads; and one star
 cannot say which. The plain range does the same in both places.
 
+And to the constants no one agrees on (CCV): the pull of gravity's constant G, the proton's size, how long a free
+neutron lives. Each has been measured again and again, and the measurements disagree by more than their quoted errors
+allow. With no later value to trust, each measurement was guessed from those before it, two ways. The plain way lines
+the earlier values up and takes the stretch between the second-lowest and second-highest, or nearer in, by how many
+there are; it asks nothing of the errors. The usual way weights each by its quoted error. The plain stretch caught the
+next measurement about five times in six, as often as it said it would; the weighted one about one time in three, and
+for G one time in ten, even widened by the usual remedy. The plain stretch is several times wider: it is honest by not
+pretending to know. And it missed where a new method moved everything, the proton measured in muonic hydrogen, which
+no lining up of the past could see coming.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and
