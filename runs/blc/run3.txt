@@ -1,0 +1,59 @@
+BLC run 3: run 2's route frozen, blind on four clusters (plans/blc-plan.md)
+
+==== IC 2602
+data: 2605962 stars; HR members 638, fetched 470 (300 with probability > 0.5)
+D1 the word's mode: cell (bearing slot 111, speed slot 56) with 3155 stars (0 HR members); HR's mean bearing 149.03 deg in slot 105, HR's speed in speed slot 119
+   reported: five fullest cells [(111, 56, 3155), (112, 62, 3139), (111, 59, 3130), (111, 60, 3101), (112, 60, 3087)]; HR members' own fullest cell (105, 119) holds 42 members among 249 stars; the cone's median q 45.1
+   reported: candidates 734599 (HR 80); speed mode r slot 57 (14797); the pivot at the speed 6.19 mas/yr (HR 20.73), kept 194764 (HR 0); at the parallax 0.197 mas (HR 6.600), kept 32549
+D2 recovery of HR members with probability > 0.5: 0 of 300 (0.00%)
+D3 purity against HR, any probability: 0 of 32549 (0.00%)
+D4 median 4.74|mu|/plx of 2797 selected with parallax/error > 10: 145.46 km/s (reference 14.89)
+   reported: HR p > 0.5 missed 300: outside the bearing slots 274, at the speed 26, at the parallax 0; all HR members fetched found 0 of 470; selected non-members 32549, parallax median 0.20, within 1 mas of 6.60: 0
+
+==== IC 2391
+data: 1093127 stars; HR members 376, fetched 295 (236 with probability > 0.5)
+D1 the word's mode: cell (bearing slot 93, speed slot 46) with 734 stars (0 HR members); HR's mean bearing 136.82 deg in slot 97, HR's speed in speed slot 125
+   reported: five fullest cells [(93, 46, 734), (93, 65, 715), (92, 46, 715), (93, 42, 714), (91, 41, 714)]; HR members' own fullest cell (97, 125) holds 92 members among 181 stars; the cone's median q 37.7
+   reported: candidates 265956 (HR 41); speed mode r slot 52 (3314); the pivot at the speed 5.23 mas/yr (HR 34.00), kept 42955 (HR 0); at the parallax 0.200 mas (HR 6.622), kept 7510
+D2 recovery of HR members with probability > 0.5: 0 of 236 (0.00%)
+D3 purity against HR, any probability: 0 of 7510 (0.00%)
+D4 median 4.74|mu|/plx of 560 selected with parallax/error > 10: 122.52 km/s (reference 24.34)
+   reported: HR p > 0.5 missed 236: outside the bearing slots 211, at the speed 25, at the parallax 0; all HR members fetched found 0 of 295; selected non-members 7510, parallax median 0.20, within 1 mas of 6.62: 0
+
+==== NGC 2516
+data: 60669 stars; HR members 3784, fetched 1658 (1131 with probability > 0.5)
+D1 the word's mode: cell (bearing slot 80, speed slot 98) with 91 stars (79 HR members); HR's mean bearing 112.43 deg in slot 79, HR's speed in speed slot 98
+   reported: five fullest cells [(80, 98, 91), (80, 99, 88), (79, 99, 85), (79, 97, 81), (79, 98, 79)]; HR members' own fullest cell (80, 98) holds 79 members among 91 stars; the cone's median q 55.7
+   reported: candidates 9890 (HR 1383); speed mode r slot 90 (307); the pivot at the speed 12.25 mas/yr (HR 12.14), kept 2064 (HR 1345); at the parallax 2.397 mas (HR 2.427), kept 1353
+D2 recovery of HR members with probability > 0.5: 1029 of 1131 (90.98%)
+D3 purity against HR, any probability: 1336 of 1353 (98.74%)
+D4 median 4.74|mu|/plx of 1352 selected with parallax/error > 10: 23.78 km/s (reference 23.72)
+   reported: HR p > 0.5 missed 102: outside the bearing slots 99, at the speed 3, at the parallax 0; all HR members fetched found 1336 of 1658; selected non-members 17, parallax median 2.43, within 1 mas of 2.43: 17
+
+==== Coma Berenices (Melotte 111)
+data: 125325 stars; HR members 271, fetched 151 (110 with probability > 0.5)
+D1 the word's mode: cell (bearing slot 151, speed slot 1) with 54 stars (0 HR members); HR's mean bearing 216.08 deg in slot 153, HR's speed in speed slot 66
+   reported: five fullest cells [(151, 1, 54), (148, 1, 46), (152, 1, 46), (150, 1, 42), (149, 1, 40)]; HR members' own fullest cell (153, 65) holds 8 members among 15 stars; the cone's median q 212.9
+   reported: candidates 6909 (HR 78); speed mode r slot 1 (220); the pivot at the speed 1.86 mas/yr (HR 15.04), kept 128 (HR 0); at the parallax 0.015 mas (HR 11.709), kept 0
+D2 recovery of HR members with probability > 0.5: 0 of 110 (0.00%)
+D3 purity against HR, any probability: 0 of 0 (0.00%)
+D4 median 4.74|mu|/plx of 0 selected with parallax/error > 10: nan km/s (reference 6.09)
+   reported: HR p > 0.5 missed 110: outside the bearing slots 47, at the speed 63, at the parallax 0; all HR members fetched found 0 of 151; selected non-members 0
+
+KD1a: KILLED
+KD2a: KILLED
+KD3a: KILLED
+KD4a: KILLED
+KD1b: KILLED
+KD2b: KILLED
+KD3b: KILLED
+KD4b: KILLED
+KD1c: not killed
+KD2c: not killed
+KD3c: not killed
+KD4c: not killed
+KD1d: KILLED
+KD2d: KILLED
+KD3d: KILLED
+KD4d: KILLED
+[8 s]

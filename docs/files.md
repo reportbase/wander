@@ -1648,3 +1648,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   status rows, and a sentence in "Writes are parallax" after HYC's); the physics paper §13.1 (two paragraphs after HYC's)
   and §13.2 (three seam rows after H₀'s); the parallax paper (a "17 December" entry); essay 42 §7 (three paragraphs after
   HYC's); the essays' README (row 42) and `essays.html` (entry 42).
+  17 Dec 2026 (Tom: "Run BLC run 3"): BLC run 3, its prediction (KD1x to KD4x, x = a to d) and expected strains
+  committed before the data were fetched; run 2's route frozen, blind on IC 2602, IC 2391, NGC 2516 and Coma Berenices
+  (`runs/blc/fetch3.py`, `blc3.py`, `run3.txt`). NGC 2516 none killed (90.98% recovery, 98.74% purity, 23.78 against
+  23.72 km/s); the other three all four killed, the word's fullest cell the field's. Transfers through the session's
+  proxy were cut short at multiples of 8,192 lines with no error: `fetch3.py` keeps a strip only when its rows equal
+  the archive's COUNT(*) and halves it on a timeout; `runs/blc/verify.py` checked every earlier cone whole;
+  `blc3_missing.py` (`run3-missing.txt`) finds every absent member outside the radius or past G = 18. A Gaia cone
+  fetched through this session must be count-checked. Plan, runs §50 (retitled "runs 1 to 3"), SPN "BLC run 3", part
+  1's sentence and status row.

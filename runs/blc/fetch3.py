@@ -1,0 +1,59 @@
+"""BLC run 3's data (plans/blc-plan.md): Gaia DR3 cones about IC 2602, IC 2391, NGC 2516 and Coma Berenices (G < 18, five-parameter solutions,
+radius 5 deg x plx_HR/7.361), and Hunt & Reffert 2023's members of each. Written to BLC_CACHE (default /tmp/blc-cache),
+outside the repository. Gaia: ESA/Gaia/DPAC, CC BY-SA 3.0 IGO (gea.esac.esa.int). Hunt & Reffert 2023, A&A 673, A114
+(VizieR J/A+A/673/A114, IDIA mirror). Run: python3 -I runs/blc/fetch3.py"""
+import urllib.parse, urllib.request, os, time, hashlib, math
+C = os.environ.get("BLC_CACHE", "/tmp/blc-cache"); os.makedirs(C, exist_ok=True)
+GAIA = "https://gea.esac.esa.int/tap-server/tap/sync"
+CL = {"ic2602": ("IC_2602", 160.97308272, -64.39323626, 5 * 6.60033095 / 7.361),
+      "ic2391": ("IC_2391", 130.26015116, -53.04169916, 5 * 6.62159912 / 7.361),
+      "ngc2516": ("NGC_2516", 119.52149869, -60.79290454, 5 * 2.42715498 / 7.361),
+      "com": ("Melotte_111", 186.01719879, 26.42267478, 5 * 11.70934406 / 7.361)}
+def get(url, data=None, tries=5):
+    for attempt in range(tries):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, data=data, headers={"User-Agent": "curl/8"}),
+                                          timeout=900).read().decode()
+        except Exception as e:
+            print("retry", attempt + 1, e); time.sleep(10 * (attempt + 1))
+    if tries < 5: return None                                   # a strip that times out is cut finer
+    raise SystemExit("no answer")
+def tap(q, tries=5):
+    return get(GAIA, urllib.parse.urlencode({"REQUEST": "doQuery", "LANG": "ADQL", "FORMAT": "csv", "QUERY": q}).encode(), tries)
+def where(ra, de, r, lo, hi):
+    return (f"phot_g_mean_mag < 18 AND pmra IS NOT NULL AND dec >= {lo:.6f} AND dec < {hi:.6f}"
+            f" AND 1=CONTAINS(POINT(ra,dec),CIRCLE({ra},{de},{r:.6f}))")
+def strip(ra, de, r, lo, hi, tries):
+    """A strip's rows, checked against the server's own COUNT(*): on 16 Dec 2026 transfers through the session's proxy
+    were cut short at multiples of 8,192 lines with no error (IC 2391's strips came back 8,193 lines each), so a strip is
+    kept only when its rows equal the count, and asked again otherwise."""
+    c = tap(f"SELECT COUNT(*) AS n FROM gaiadr3.gaia_source WHERE {where(ra, de, r, lo, hi)}", tries)
+    if c is None: return None
+    n = int(c.strip().split("\n")[1])
+    for attempt in range(2 if tries < 5 else 6):          # short twice: the strip is cut finer, smaller answers come whole
+        t = tap("SELECT source_id, ra, dec, parallax, parallax_error, pmra, pmdec, phot_g_mean_mag FROM gaiadr3.gaia_source"
+                f" WHERE {where(ra, de, r, lo, hi)}", tries)
+        if t is None: return None
+        lines = [x for x in t.strip().split("\n") if x]
+        if len(lines) - 1 == n and lines[-1].count(",") == 7: return lines
+        print("  short", len(lines) - 1, "of", n, "asking again")
+    if tries < 5: return None
+    raise SystemExit("strip never came whole")
+CHECK = os.environ.get("BLC_CHECK")     # count-check an existing cone file instead of fetching it
+for key, (name, ra, de, r) in CL.items():
+    f = f"{C}/{key}-gaia.csv"
+    if not os.path.exists(f):
+        parts, lo, step = [], de - r, 0.5
+        while lo < de + r:
+            hi = min(lo + step, de + r + 1e-9)
+            lines = strip(ra, de, r, lo, hi, 2 if step > 0.05 else 5)
+            if lines is None: step /= 2; continue                          # timed out (HTTP 408 on Coma's wide strips): cut finer
+            n = len(lines) - 1
+            if n >= 50000 and step > 0.05: step /= 2; continue                # cut finer
+            print(key, f"{lo:.3f}", n); parts.append(lines[1:] if parts else lines); lo = hi
+        open(f, "w").write("\n".join(sum(parts, [])) + "\n")
+    m = f"{C}/{key}-hr.tsv"
+    if not os.path.exists(m):
+        open(m, "w").write(get("https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/A%2BA/673/A114/members&-out.max=unlimited"
+                               f"&Name={name}&-out=GaiaDR3&-out=Prob&-out=Plx"))
+    for g in (f, m): print(os.path.basename(g), hashlib.sha256(open(g, "rb").read()).hexdigest())

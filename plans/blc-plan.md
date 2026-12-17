@@ -132,3 +132,60 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
     hand. The rest of the route, two moved pivots, is unchanged and finds all three. The run is not blind on α Persei
     (set after run 1's post hoc), and it holds on the two clusters it was also run on. A reproduction (membership from
     proper motion and parallax); the word and the moved pivots as the route are the reading.
+
+- **Run 3's prediction** (written 16 Dec 2026 after run 2 and before run 3's data were fetched; Tom: "Run BLC run 3").
+  Run 2's route, frozen in every part (`runs/blc/blc2.py`'s `route2`: the word's mode, the bearing slot ±2, the speed's
+  mode from the candidates' median, the pivot moved to the speed, slots 57 to 70, the pivot moved to the parallax, slots
+  59 to 68), run blind on four clusters it has not seen. Only Hunt & Reffert's cluster table rows were looked at, to
+  point the cones (5° × ϖ_HR/7.361, as before) and to write the references:
+
+  | Cluster | Centre (RA, Dec) | Radius | HR mean (μα*, μδ) | HR ϖ | Bearing | 4.74·|μ|/ϖ | HR N |
+  | --- | --- | --- | --- | --- | --- | --- | --- |
+  | IC 2602 | 160.973°, −64.393° | 4.48° | (−17.775, +10.669) | 6.600 | 149.03° | 14.89 km/s | 638 |
+  | IC 2391 | 130.260°, −53.042° | 4.50° | (−24.797, +23.267) | 6.622 | 136.82° | 24.34 km/s | 376 |
+  | NGC 2516 | 119.521°, −60.793° | 1.65° | (−4.634, +11.226) | 2.427 | 112.43° | 23.72 km/s | 3,784 |
+  | Coma Berenices (Melotte 111) | 186.017°, +26.423° | 7.95° | (−12.155, −8.855) | 11.709 | 216.08° | 6.09 km/s | 271 |
+
+  - **D1 to D4**, for each cluster: as run 2's C1 to C4 (the word's bearing slot HR's or one beside it; recovery of HR
+    members above probability 0.5 at least 90%; purity against HR at least 90%; the median 4.74·|μ|/ϖ within 1 km/s).
+  - **Kills:** KD1x to KD4x, x = a (IC 2602), b (IC 2391), c (NGC 2516), d (Coma Berenices): 16 in all.
+  - **Expected strains, written before (not kills):** IC 2602 and IC 2391 lie near the plane (b ≈ −5° and −7°), in
+    crowded fields as α Persei; IC 2602's speed (20.7 mas/yr) is slow enough that the field may share its cell. NGC 2516
+    is far (412 pc), its proper motion small (12.1 mas/yr) and its field crowded: the speed's step is where it may fail.
+    Coma Berenices is near (85 pc) and wide (7.95°): its bearings spread over more than ±2 slots, where α Persei lost 28
+    members, and its speed (15 mas/yr) is slow, its 6.1 km/s barely apart from the field's own drift.
+  - **Reported:** the word's five fullest cells; the steps' counts; where missed members are dropped.
+
+- **Run 3** (17 Dec 2026; `runs/blc/fetch3.py`, `runs/blc/blc3.py`, `runs/blc/run3.txt`). **NGC 2516 none killed; IC
+  2602, IC 2391 and Coma Berenices all four killed** (KD1c to KD4c not killed; KD1a to KD4a, KD1b to KD4b, KD1d to
+  KD4d killed). The route frozen as written; nothing changed between the prediction and the run.
+  - **NGC 2516.** The word's fullest cell (80, 98), 91 stars, 79 of them HR members, HR's own fullest cell; bearing
+    slot 80 beside HR's 79. The pivot at the speed 12.25 mas/yr (HR 12.14), at the parallax 2.397 mas (2.427).
+    Recovery 1,029 of 1,131 (90.98%), 99 of the 102 missed outside the five bearing slots; purity 1,336 of 1,353
+    (98.74%), all 17 strays within 1 mas of the cluster's parallax; 23.78 against 23.72 km/s. The speed's step, where
+    the strain was expected, held.
+  - **IC 2602 and IC 2391.** The word's fullest cell is the field's: IC 2602 (111, 56) with 3,155 stars, none members,
+    in a cone of 2,605,962; IC 2391 (93, 46) with 734, none members, in 1,093,127. The clusters' own fullest cells
+    hold 42 members among 249 stars (105, 119) and 92 among 181 (97, 125): compact and apart from the field in both
+    parts, but outnumbered. The field's cells lie at slow speeds, its distant stars bunched. Every step after reads
+    the field: 0 members recovered, 0% purity, 145.46 and 122.52 km/s. Of the missed members 274 of 300 and 211 of 236
+    lie outside the bearing slots.
+  - **Coma Berenices.** The word's fullest cell (151, 1), 54 stars, none members, in the slowest speed slot, in a cone
+    of 125,325 stars far from the plane (b ≈ +84°). The cluster's own fullest cell (153, 65) holds 8 members among 15:
+    near (85 pc) and wide (7.95°), its 271 members spread over many cells in both parts. The parallax's step keeps no
+    star.
+  - **What it shows.** The two-part word's mode is the cluster where the cluster outnumbers the field's fullest cell;
+    it is a count, not a contrast. Run 2's three and NGC 2516 are rich or compact enough (hundreds of members in one
+    cell); IC 2602 and IC 2391 are poor in a crowded field, and Coma poor and spread in a sparse one. The radius
+    scaled by parallax widens the cone for the near, which adds field and spreads the cluster at once. The expected
+    strains named the crowded field (IC 2602, IC 2391) and the slow, wide Coma; they named NGC 2516's speed step,
+    which held. The kills stand; a fix is a run of its own.
+  - **The members not fetched** (checked 17 Dec 2026 against the archive by source_id; `runs/blc/blc3_missing.py`, `run3-missing.txt`): every HR member absent from a
+    cone lies outside its radius or has G ≥ 18, the query's two cuts (IC 2602 128 and 40, IC 2391 40 and 41, NGC 2516
+    490 and 1,636, Coma 109 and 11); none was lost in transfer.
+  - **The data's transfer** (16 Dec 2026). The first fetch's IC 2602 and IC 2391 cones were cut short with no error,
+    at multiples of 8,192 lines (strips of exactly 8,193 rows), by the session's proxy; a preview on them was
+    discarded. `fetch3.py` now keeps a strip only when its rows equal the archive's own COUNT(*) for it, asks again
+    when short, and halves the strip on a timeout. `runs/blc/verify.py` checked the earlier cones the same way, strip
+    by strip: PLM's Pleiades (197,234), Praesepe (67,541), α Persei (399,155) and NGC 2516 (60,669) all whole, so
+    PLM's and BLC's earlier runs stand.

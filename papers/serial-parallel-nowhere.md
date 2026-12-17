@@ -8870,6 +8870,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   reflex motion the plan named): at 10% the votes move 0.74° and the squares 17.65°; at 25% both give way (17.66° and
   25.71°; KV5's 1° killed). The votes hold where the squares move at once and break between a tenth and a quarter, as
   least absolute deviations do. A reproduction (Boss 1908; Boscovich 1757). Carried out 17 Dec (Tom: "Update the papers and essays and merge"): runs §54, part 1, the physics paper §13, the parallax paper, essay 42. No new rule.
+- **BLC run 3** (17 Dec 2026; Tom: "Run BLC run 3"; `runs/blc/fetch3.py`, `blc3.py`, `run3.txt`). NGC 2516 none killed;
+  IC 2602, IC 2391 and Coma Berenices all four killed. Run 2's route frozen and run blind on four clusters, its
+  prediction and expected strains written before the data were fetched. NGC 2516: the word's fullest cell the cluster's
+  (91 stars, 79 of them Hunt & Reffert's members), recovery 90.98%, purity 98.74%, 23.78 against 23.72 km/s. IC 2602 and
+  IC 2391, near and poor in crowded fields: the fullest cell the field's (3,155 and 734 stars, no members), the
+  clusters' own holding 42 members among 249 and 92 among 181. Coma Berenices, near, poor and wide in a sparse field:
+  the fullest cell the field's slowest, the cluster's own 8 members among 15. The word's mode is a count, not a
+  contrast: it finds a cluster that outnumbers the field's fullest cell, and misses one compact and apart but poor; the
+  radius scaled by parallax widens the cone for the near, adding field and spreading the cluster at once. The kills
+  stand; a fix is a run of its own. The data: transfers through the session's proxy were cut short at multiples of 8,192
+  lines with no error (16 Dec 2026), so each strip is now kept only when it equals the archive's COUNT(*); every earlier
+  cone (PLM's Pleiades, Praesepe, α Persei) was checked whole (`runs/blc/verify.py`), so PLM's and BLC's earlier runs
+  stand; every member absent from a cone lies outside its radius or past G = 18 (`blc3_missing.py`). A reproduction
+  where it holds (membership from proper motion and parallax). Runs §50. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

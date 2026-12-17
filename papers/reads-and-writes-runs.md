@@ -1270,7 +1270,7 @@ first.
   - The brightest stars read about 1% far, as v_r shifts of a few tenths of a km/s would make them.
   - A reproduction (the convergent-point method).
 
-## 50. The Pleiades route, frozen, run blind on two clusters (BLC runs 1 and 2)
+## 50. The Pleiades route, frozen, run blind on six clusters (BLC runs 1 to 3)
 
 `plans/blc-plan.md`, `runs/blc/fetch.py`, `runs/blc/blc.py`, `runs/blc/run1.txt`; SPN "BLC run 1". Predictions first,
 written before the stars were fetched.
@@ -1293,6 +1293,21 @@ written before the stars were fetched.
   - Recovery of HR members above probability 0.5: Pleiades 100%, Praesepe 99.55%, α Persei 93.96%. Purity 98.01%,
     99.02%, 96.51%. Tangential speeds within 0.05 km/s of HR's.
   - Not blind on α Persei; checked on the other two. A count of two parts at once is what a crowded field does not win.
+- Run 3 (its own prediction, before the data were fetched; Tom: "Run BLC run 3"): **NGC 2516 none killed; IC 2602, IC
+  2391 and Coma Berenices all four killed.** `runs/blc/fetch3.py`, `blc3.py`, `run3.txt`.
+  - Run 2's route frozen and run blind on four clusters it had not seen.
+  - NGC 2516: the word's fullest cell the cluster's (91 stars, 79 members); recovery 90.98%, purity 98.74%, 23.78
+    against 23.72 km/s.
+  - IC 2602 and IC 2391, near and poor in crowded fields (b ≈ −5°, −7°; cones of 2.6 and 1.1 million stars): the fullest
+    cell the field's (3,155 and 734 stars, no members) against the clusters' own (42 members among 249, 92 among 181).
+    Coma Berenices, near, poor and wide (7.95°) in a sparse field: the fullest cell the field's slowest (54 stars), the
+    cluster's own 8 members among 15. No member recovered in any of the three.
+  - The word's mode is a count, not a contrast: it finds a cluster that outnumbers the field's fullest cell, and misses
+    one that is compact and apart but poor.
+  - Data: transfers through the session's proxy were cut short at multiples of 8,192 lines with no error; each strip is
+    now checked against the archive's COUNT(*), and every earlier cone (PLM's Pleiades, Praesepe, α Persei) was checked
+    whole (`runs/blc/verify.py`). Every member absent from a cone is outside its radius or fainter than G = 18
+    (`blc3_missing.py`).
 
 ## 51. The parallax index on an endless stream (ENS runs 1 to 4)
 
