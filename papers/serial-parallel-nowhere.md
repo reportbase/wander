@@ -9286,6 +9286,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   nearest the plane, its misses 75% long against 80%. With GCP: the read holds its rate in halo and disc alike; the
   carried interval's coverage, 7% to 79%, is set by where its prior lies against the truth. A reproduction (Neyman
   1937; Bailer-Jones et al. 2021); kind Q. No new rule. Carried out 17 Dec 2026 (Tom: "yes", to updating the papers and essays): runs §67, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
+- **TRC run 1** (17 Dec 2026; Tom: "plan and run the totally real cubic dial", then "both"; `plans/trc-plan.md`,
+  `runs/trc/`). T6 killed at one point, T0 to T5 held. Before planning Claude told Tom the dial could not read a
+  totally real cubic field's two scales in integers, its tests drawing only rational lines in the log plane; working
+  out the plan refuted that: two rectangles with edges at the units' coordinates tile the torus (the first return of a
+  circle rotation). On Z[2cos(2π/7)] the dial (square, then the one unit of nine that returns to the domain; two bits a
+  digit) writes every degree-1 prime ideal to 10⁸, 5,761,989, in 16 bits, all to 10⁷ equal to the 50-digit route
+  through the logarithm, the Galois triples exact, the two scales even (medians 0.499925, 0.500075) and uncorrelated
+  (−0.000003), the deviation falling to 0.012. Var/mean below the control's 2.5% point everywhere but K = 16 at 10⁷
+  (0.398 against 0.303; the value wanders 0.11 to 0.40 at K = 16). The cost: 9.27 tests of size a digit, no bound on
+  θ ever narrowed. A reproduction (Hecke; the cyclotomic units); a claim of Claude's refuted and recorded. No new rule.
 - **BLC run 12, the field's level read beside the cluster in parallax** (17 Dec 2026; Tom: "yes", to "Should I write and
   run BLC run 12 with a tighter band edge, or close BLC?"; `runs/blc/fetch12.py`, `blc12.py`, `run12.txt`). Part A, the
   thirty-one clusters of runs 2 to 11 (not evidence), 24 of 124 killed against 17 predicted, every predicted kill made;

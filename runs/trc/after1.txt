@@ -1,0 +1,6 @@
+X = 1e+05: 9567 ideals, Var/mean at K = 16 0.303
+X = 1e+06: 78459 ideals, Var/mean at K = 16 0.163
+X = 3e+06: 216834 ideals, Var/mean at K = 16 0.288
+X = 1e+07: 664287 ideals, Var/mean at K = 16 0.398
+X = 3e+07: 1857702 ideals, Var/mean at K = 16 0.109
+X = 1e+08: 5761989 ideals, Var/mean at K = 16 0.134
