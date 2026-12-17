@@ -48,7 +48,16 @@ SHA6 = {"ngc2682-gaia.csv": "76eb39e8f4f75e3fb120e2052fb76e7428d8325250fe4782188
        "ngc3532-hr.tsv": "168cd13156cee5636c362ef6c4558ea81407e9dae82bc44f90b6f7e8ade10f09",
        "rup147-gaia.csv": "aeb8e7840d35e48363b2d5ae4ff7f29ca7d72aa2e4eab1f27ec84c3b80dc8c35",
        "rup147-hr.tsv": "7fcaa964ad11726d8edd5a111cf245dfbe02df9a0363d9deba8d54a16fde09f5"}
-SHA7 = {}   # filled in after runs/blc/fetch7.py, from its printed sums
+SHA7 = {"col69-gaia.csv": "9c0e1930df7a81d39906504e87cdfa1a7595a97743a9f48efea6266baae436d8",
+        "col69-hr.tsv": "27734fafc88d6cf4019a5ccd8647307145d0c3d902de7ec65d126a3d0c7281ea",
+        "ngc1662-gaia.csv": "aba2f8b79c90d2f563da64503fed3c64a6b0d5236599ec83146273fc992e7f8e",
+        "ngc1662-hr.tsv": "a46275b8bcc27143a571ac58ab293e0d4997e7b6e716cf5049841c73c3ced493",
+        "ngc1980-gaia.csv": "faccc8abe707e1e7cf8f6862fc049d3315711d3a7bd5fb225217864cb1b5778c",
+        "ngc1980-hr.tsv": "4e7428fbb463dbf72d2eb81b8dbc904b8d2a1097634c3c314d71c259953d2938",
+        "ngc2451a-gaia.csv": "c295ff9e37df284a3a277695adeae9d9ddbbadaa7c3f687fc0506ecab4f5525e",
+        "ngc2451a-hr.tsv": "3ea29f1704838843a50a2384efcda68bcd259ad60abd5700cfcb2657f6bcb42b",
+        "hsc2907-gaia.csv": "b5a58313bfa0ba364f8ecfe7c446823b25398b6d2ad864da4891c047cda25f75",
+        "hsc2907-hr.tsv": "a886c7ad45c42f3a62ab2243ecdf096269cb6870be21fa5d5fe14c1256b4c955"}   # runs/blc/fetch7.py's printed sums, each strip checked against the server's count
 for f, h in list(SHA.items()) + [(f"{C}/{k}", v) for k, v in list(SHA6.items()) + list(SHA7.items())]:
     assert hashlib.sha256(open(f, "rb").read()).hexdigest() == h, f
 RING3 = [(a, b, c) for a in range(-2, 3) for b in range(-2, 3) for c in range(-2, 3) if max(abs(a), abs(b), abs(c)) == 2]
