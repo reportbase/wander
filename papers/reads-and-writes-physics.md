@@ -2800,6 +2800,14 @@ logarithm for the window. In Auger's three windows the bits give 3.16, 2.59 and 
 before the run (variance ratios 0.69 to 0.78): on a clean power law the likelihood is efficient, its mean of ln E
 settling. A reproduction.
 
+How much a word of reads holds is a curve (CRS run 2). Read the same events in K slots equal in the ratio, by
+comparisons with the slots' edges, a word of log₂ K reads an event and no logarithm, and fit the index to the counts.
+The index agrees with the likelihood's at every K, and the information held climbs as the grouped Fisher information
+says, worked out first: about three quarters at one read, 0.93 at two, 0.98 at three, all of it at six. One cell of
+fifteen missed its band, set too narrow for the bootstrap's own spread. This is the trade-off between K and N geometry
+(R1662) measured: the word's first read holds most, each further read less, and a few reads hold what a logarithm an
+event holds. A reproduction (Sheppard; Fisher).
+
 ### 13.2 The seams found
 
 | Question | The read (SHV) | The carried view (DHV) | Kind | Where found |
@@ -2851,6 +2859,7 @@ settling. A reproduction.
 | A Gaussian prime's slot among K | the dial in integers: b ≥ a, then a + bi squared; eight steps a byte, no π, no call, exact with no check; 3.9 s for 664,360 bytes in plain Python | floor(K · atan2(b, a)/(π/2)): a transcendental call a prime; float64 right here (no slope near an edge) and 0.013 s in numpy, 60 digits 6.9 s | N | GPD |
 | A dipole in arrival directions | two bits an event, which side of two meridians; no trigonometric call, π once at the share's conversion; variance 1.20 to 1.26 times Rayleigh's | Rayleigh's sums of cos α and sin α, two calls an event, π in every angle; 8/π² of the bits' variance | N, meeting | AUG |
 | A power law's index (cosmic rays) | one bit an event, above the window's geometric middle; one logarithm a window; variance 1.28 to 1.46 times the likelihood's, as the formula says; both breaks seen | the truncated likelihood, ln E of every event, a mean (of ln E, which settles); efficient on a clean power law | N, meeting | CRS |
+| How much a word of K reads holds | K slots equal in the ratio, comparisons only; 0.69–0.78 at one read, 0.98–0.99 at three, 1.000 at six, the grouped information worked out first | the likelihood, a logarithm an event: the whole, 1 | N, meeting | CRS run 2 |
 | What quantum mechanics calls weird | the stage read: Born's weight the heat at one slope, a state the whole sweep about its pick, no value without a total, the outcome the cycle's write, the pivot a choice, the ray's one free factor the carried thumb (R1631) | a held whole expected: a point with a value, a carried mean, a total; the stage met in that frame looks strange; Bell's correlations stand in both | reading | R1557, R1590, R1605, R1620, R1626, R1631; TSR, BNT |
 
 ### 13.3 What each seam rests on
