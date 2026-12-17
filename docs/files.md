@@ -1646,7 +1646,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   residue, with the triples' constraint (R1668, `bands.txt`); `cub.py` (about 20 minutes, four processes) finds every
   degree-1 prime ideal to 10⁸, checks the counts and the triples, writes and checks every word; `after1.py` finds the
   binary cubic forms' crowd at r = 2. Run 1: none killed; the scale law and the turn's Cauchy in one word. SPN "CUB run 1".
-  No page.
+  No page. Carried out 17 Dec 2026 (Tom: "yes", to updating the papers and essays): runs §65, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - `plans/rqf-plan.md`, `runs/rqf/` (17 Dec 2026; Tom: "plan and run the real quadratic test"): RQF, the dial on Z[√2],
   reading x = |α/α′| modulo the unit ε² by integer signs. `bands.py` sizes the bands from the count by residue (R1668,
   `bands.txt`); `rqf.py` (about 10 minutes, four processes) writes every split prime ideal to 10⁸ and checks it;

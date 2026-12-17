@@ -405,6 +405,12 @@ of the middle?" and "square it and stretch it back", whole numbers all the way, 
 got its word exactly. But what the primes fill here is not the turn's spread: it is the scale's, even in the
 logarithm, the series' other law. The two kinds of field are the series' two laws, under one dial.
 
+And to a field that has both (CUB). In the numbers a + b∛2 + c∛4 a prime has a size against its mirror images and a
+direction among them at once. The dial asks its two questions of each, whole numbers all the way, and writes each
+prime a word in two halves, every one exact to a hundred million. One half fills the scale's spread, the other the
+turn's, and neither tells you anything about the other: the series' two laws, which the earlier fields showed one at
+a time, are here the two halves of one word.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and

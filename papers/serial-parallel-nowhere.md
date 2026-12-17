@@ -9209,6 +9209,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   primes leave a hole there (z −10.24 at 10⁸) while the total evens out, as in GPD run 3's J4; not searched. A
   reproduction (Hecke; Dirichlet; the splitting law). The reading: the series' two laws, which the quadratic fields gave
   one at a time, are the two halves of one word. No new rule.
+  Carried out 17 Dec 2026 (Tom: "yes", to updating the papers and essays): runs §65, part 1, the physics paper §13.1
+  and §13.2, essay 42 §7, the README and `essays.html`.
 - **BLC run 9, the motion band sized by the cluster's own spread** (17 Dec 2026; Tom: "Write the run 9 plan and run it";
   `runs/blc/blc9.py`, `run9.txt`). 14 of 76 kills against 15 predicted; 73 of the 76 as written (KH2j and KH2m predicted
   and not killed, KH2h killed and not predicted). Run 8's first read kept; its bearing and speed bands, and run 5's
