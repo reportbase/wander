@@ -589,3 +589,53 @@ The deficits times ln X are 2.8, 2.9 and 2.5, the order of the primes' share of 
 thinned lattice gave (1 − q) + q·L. If so, the shelf rises to 1 as 1/ln X, a lower-order term that does not contradict
 RW's conjecture, which is asymptotic. A thinned lattice at the same depth, with its prediction written first, would
 test it.
+
+### Run 7: the thinned lattice at depth (predictions and kills written 17 December 2026, before its script and before any of its numbers were computed; Tom: "plan and run the thinned lattice test")
+
+**Why.** Run 6 found a floor: while windows hold primes to compare, the primes stay a fixed amount below chance (about
+0.76, 0.78, 0.84 at 10⁵, 10⁶, 10⁷), and the shortfall times ln X is 2.5 to 2.9, the order of the primes' share of the
+lattice's primitive points. The candidate: the primes keep the lattice's local order at their own density, so a
+lattice thinned at random to the primes' density has the same floor. The rival: the primes are more even than any
+random thinning of the lattice at depth too, as run 4 found at K ≤ 1,024.
+
+What is known before the run: a random thinning keeping point i with chance qᵢ has, in a window, the variance
+Σ qᵢ(1 − qᵢ) (the draws) plus the variance across windows of Σ qᵢ (the lattice's own arrangement, weighted). With one q
+for every point that is (1 − q) + q·L. At run 6's floors the mean q is about 0.20, 0.16 and 0.14, so even a lattice with
+no variance of its own (L = 0) gives 0.80, 0.84 and 0.86, above the primes' 0.76, 0.78 and 0.84. But q falls with the
+norm, and a falling q weights the small norms, where q is larger: the effective q is Σq²/Σq, larger than the mean.
+Which way it comes out is not known.
+
+**The route.**
+- Every primitive lattice point (a > b ≥ 1, gcd 1, a² + b² ≤ X) with its mirror, at X = 10⁵, 10⁶ and 10⁷ (about
+  24,000, 239,000 and 2.39 million in the octant); 20-bit words (1,048,576 cells) from the 60-digit angle, none
+  within 10⁻⁴⁰ of an edge.
+- The keep rate: 200 shells equal in ln(norm); in each, q is the split primes' count over the lattice's. So the thinned
+  lattice has the primes' count and their density profile in the norm.
+- T: 20 thinned draws at each X. T_pred: the same worked out without draws, from the lattice and q (the formula
+  above). L: the whole lattice. P: the split primes as run 6 counted them (no inert). The control as run 6's, 20 draws.
+- The floor points: K = 2,048 at 10⁵ (m ≈ 4.7), K = 16,384 at 10⁶ (m ≈ 4.8), K = 262,144 at 10⁷ (m ≈ 2.5), where run 6's
+  P/ctl sat on its floor.
+
+**Predictions.**
+- **V1 (exact).** The lattice's words at the prime points equal run 6's words (the integer dial's to 10⁶, the
+  angle's to 10⁷); 50,000 lattice points drawn at random to 10⁷ give the integer dial's 16-bit word; no edge is met.
+- **V2 (the arithmetic).** At every K and X the mean of T's draws lies within 0.005 of T_pred.
+- **V3 (the candidate).** At the three floor points, T/ctl lies within 0.02 of P/ctl.
+- **V4 (the rival).** At two or more of the three floor points, P/ctl lies more than 0.04 below T/ctl.
+  V3 and V4 cannot both hold. I lean to V4, because of the arithmetic above, but not by much.
+- **V5 (the scaling).** (1 − T/ctl)·ln X lies in [2.0, 3.5] at the three floor points.
+- **V6 (the control).** Every control mean lies within 4 of its own standard errors of 1 (run 6's 3 was passed once
+  in 171 by chance alone).
+
+**Kills.**
+- **KV1:** any word that differs, or an edge met.
+- **KV2:** any |mean T − T_pred| above 0.005.
+- **KV3:** any |T/ctl − P/ctl| above 0.02 at a floor point.
+- **KV4:** fewer than two floor points with P/ctl more than 0.04 below T/ctl.
+- **KV5:** any (1 − T/ctl)·ln X outside [2.0, 3.5].
+- **KV6:** a control mean more than 4 standard errors from 1.
+
+**Reported, not predicted:**
+- L, T and P over ctl against K at each X;
+- the effective q, Σq²/Σq, and the mean q at each X;
+- T_pred's two parts at the floor points (the draws' share and the lattice's own).
