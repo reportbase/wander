@@ -233,7 +233,19 @@ CL11 = [("UPK 545", "A", f"{C}/upk545-gaia.csv", f"{C}/upk545-hr.tsv", (-8.41735
         ("LISC 3534", "D", f"{C}/lisc3534-gaia.csv", f"{C}/lisc3534-hr.tsv", (7.36805554, -3.08160515), 2.18873386),
         ("FoF 2383", "E", f"{C}/fof2383-gaia.csv", f"{C}/fof2383-hr.tsv", (-5.36977486, 5.04856008), 2.69210135),
         ("OC 0470", "F", f"{C}/oc0470-gaia.csv", f"{C}/oc0470-hr.tsv", (-4.68403055, 8.97455095), 2.54001531)]
-SHA12 = {}   # runs/blc/fetch12.py's printed sums, filled in once the fetch is done
+SHA12 = {"oc0450-gaia.csv": "822f333eeab34539786783af84c79720c425de1c448bdcf1699c56e6630687ff",
+         "oc0450-hr.tsv": "dfd1f21edbad67f910e69dc63ca910d8a3fd85d33e3e1cfedc772ddf211eeaf1",
+         "cwnu1044-gaia.csv": "143f502efd5351bdfd08e48131906d1f6b70e06b12ef63377989bcc7eca4c539",
+         "cwnu1044-hr.tsv": "60295cb73afd58374bd9f54b08ce6ca4800edee05804dc4381e2485aaeabde4e",
+         "alessi24-gaia.csv": "58682e4038feff21fff72cff05c33db49a907fb0b2b0977c3c6fc2789a1f8787",
+         "alessi24-hr.tsv": "b5aadcc760037fd4afb6cbc0bea013a55021a8f32d147157f6661d9146ffc537",
+         "pozzo1-gaia.csv": "93779f0d0473b845461a6fb2033181176bacfb6e2b9b061402ea50bea0b3066e",
+         "pozzo1-hr.tsv": "af114c9a4f28d23d6f14ca7e1ddf1009a4cebfd039db7b2aa3d3bc779b8d9403",
+         "teutsch35-gaia.csv": "018aa183a46be85aa4d08124ff372a50bfbffb980ce82434867a2d3447df31ab",
+         "teutsch35-hr.tsv": "a205d623884ae2d02ebd0c906a456f5499a1943bdd6f8bbdf2dfaf3bec89db63",
+         "cwnu1024-gaia.csv": "649192030b2d659f2fadc37ab117b9f5b229fb04764a828951d75e4a9c233972",
+         "cwnu1024-hr.tsv": "dbb4a01fd44e7c18d3ae126b30f27daed7ce5011b180562cf481a01221824b57"}   # runs/blc/fetch12.py's printed sums, each strip checked against the server's count and each
+# member list against the cluster table's N
 for f, h in SHA12.items():
     assert hashlib.sha256(open(f"{C}/{f}", "rb").read()).hexdigest() == h, f
 CL12 = [("OC 0450", "G", f"{C}/oc0450-gaia.csv", f"{C}/oc0450-hr.tsv", (-11.39780711, 4.65864242), 3.05137269),

@@ -911,3 +911,35 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
     OB2 groups at like distances and motions (KO1J, KO3J). OC 0450's members are spread over more than its whole cone
     (r50 3.14° against R 2.07°), so few stand within R/2 (KO1G, KO2G).
   - **Reported:** as run 11's, with s, the sidebands' rings and B_J.
+
+- **Run 12, the field's level read beside the cluster in parallax** (17 Dec 2026; `runs/blc/fetch12.py`,
+  `runs/blc/blc12.py`, `runs/blc/run12.txt`). **Part A: 24 of 124 killed against 17 predicted; every predicted kill
+  made, seven unpredicted (KN3s, KN2h, KN3i, KN3j, KN2m, KN2u, KN3A). Part B, blind: 8 of 24 killed against 1
+  predicted (KO3G, KO1H to KO4H, KO3J, KO1L, KO3L killed; KO3K, predicted, not); 15 of 24 as written.** `route12` is
+  `route11`'s text with its background replaced, by asserted replacements; the six new cones fetched after the
+  prediction was committed, every strip equal to the archive's count and every member list equal to the table's N.
+  - **Part A, a trade and no gain.** IC 2391 mended (94.85% pure against 88.02%), and NGC 1039, Gulliver 9, NGC 752
+    and NGC 2547 purer; but alpha Persei (86.59%), Ruprecht 147 (79.32%, worse than run 11's 89.05%), NGC 6633
+    (86.99%) and UPK 545 (83.84%) stay or fall under 90%, the sidebands' scale s carrying the band wider there (J 22,
+    9, 35, 25). M67 lost again as the strain written (81.85%; s 7.86, its own stars scattered past the bound raising
+    B where its members are; D 0.34), Alessi 34 to 89.27% and NGC 1980 to 89.88%. Across the thirty-one, purity 90%
+    or more in 19 (run 11's rule 18) and recovery 90% or more in 25 (run 11's 28).
+  - | Blind | Kept cell (HR's) | J, D (mas/yr) | Recovery | Purity | 4.74·|μ|/ϖ (HR) | Killed |
+    | --- | --- | --- | --- | --- | --- | --- |
+    | OC 0450 | (56, 57, 59) (same) | 65, 4.80 | 94 of 94 (100%) | 27.25% | 18.99 (19.13) | O3 |
+    | CWNU 1044 | (48, 62, 61) ((49, 57, 58)) | 1, 1.76 | 0 of 117 | 0% | 24.33 (26.61) | O1 to O4 |
+    | Alessi 24 | (94, 42, 56) ((95, 42, 56)) | 9, 1.02 | 96.60% | 91.82% | 20.62 (20.83) | none |
+    | Pozzo 1 | (44, 55, 58) ((44, 54, 58)) | 20, 2.02 | 94.29% | 33.22% | 18.93 (18.95) | O3 |
+    | Teutsch 35 | (90, 7, 57) (same) | 13, 0.87 | 98.20% | 94.38% | 6.03 (6.06) | none |
+    | CWNU 1024 | (48, 57, 57) ((47, 57, 57)) | 22, 2.01 | 100% | 58.29% | 15.90 (15.54) | O1, O3 |
+  - **Blind.** Teutsch 35, slow at 2.6 mas/yr, was found whole (the prediction wrong), and Alessi 24. CWNU 1044's
+    first read kept IC 2391's cell, (48, 62, 61), the same as in IC 2391's own cone: IC 2391 stands about a degree
+    away, inside CWNU 1044's R/2, and outnumbers it. CWNU 1024's fine slot is two from HR's. OC 0450 (r50 3.14° in a
+    cone of 2.07°: 94 members fetched) and CWNU 1024 (109) are poor in their cones and take in field over a wide band;
+    Pozzo 1, in Vela, takes in 210 stars beside its 105 members kept; which they are was not checked.
+  - **What it shows.** Reading the field beside the cluster in parallax does not fix the edge: it moves purity one
+    way in some cones and the other in others, and costs recovery where a cluster's own parallaxes scatter into the
+    sidebands. Runs 9, 11 and 12 set the band three ways; each mends what the last broke and breaks something else,
+    and blind each loses half the poor clusters' purity. Across runs 2 to 12, the first read keeps the asked cluster's
+    cell or the one beside it in 33 of 37, and with run 11's rule recovery reaches 90% in 28 of the 31 run with it;
+    purity against HR does not follow from any of the three. No fix is proposed here.
