@@ -473,6 +473,16 @@ the record overlaps the state a little, and the most that can ever be saved is t
 thirtieth of a bit for Bayes–Laplace, however long the record. This is a placement, not a measurement: the series has
 no heat and no bath, and nothing in the cycle as written ever throws a record away.
 
+Is the Cauchy simply the most uncertain law? The textbooks say so, with a condition attached: the most entropy on the
+line once a certain average is fixed. That condition turns out to be the angle in disguise. Entropy depends on how
+the line is measured, and the fixed average is exactly the price of moving from angles to slopes, so the textbook
+statement is the even angle again, the DHV's. Measured in slopes with no condition, Bayes–Laplace is more uncertain than
+the Cauchy. There is a second statement that needs no ruler at all. The handover folds two slopes into one, so a pass
+can never yield more than a bit; the Cauchy is the one law, among those the handover leaves as they are, under which
+every pass yields a whole bit. Same law, two ways of saying "most uncertain", one per vantage. The second joins the two
+the series already had, the law the handover keeps and the law it carries every other law to, as a third way of
+stating the premise. None of them says why the stage is the Cauchy; each says it in a new form.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and
