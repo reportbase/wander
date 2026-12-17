@@ -1664,6 +1664,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   finds a shelf: the primes stay a fixed amount below chance (0.84 at 10⁷) while windows hold a prime or more, and
   reach 1 only at the one-prime limit. `after6.py` redoes T1's comparison ideal by ideal. SPN "GPD run 6". Carried out
   17 Dec 2026 (Tom: "Update the papers and essays and merge") in the same passages as runs 1 to 5.
+  Run 7 (17 Dec 2026, Tom: "plan and run the thinned lattice test"): `gpd7.py` (imports `gpd6.py`, reads its cached
+  words; about 2 minutes; the lattice's words cached as `lattice20.npy`) thins every primitive lattice point to 10⁷ at
+  random to the primes' count and profile: near chance at depth (0.95 to 0.97), far above the primes, and the primes
+  fall below 1 − Σq²/Σq, the least any independent thinning can reach. SPN "GPD run 7".
   Carried out 17 Dec 2026 in the same passages as runs 1 to 3, and `essays.html` (entry 42).
   17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs 1 and 2 carried out: runs §56; part 1 (a status row
   after ZBW's); the physics paper §13.1 (a paragraph after ZBW's) and §13.2 (a seam row after ZBW's); essay 42 §7 (a

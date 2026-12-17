@@ -8993,6 +8993,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   read that chooses a place a contrast (the beam's tilt times the root of the load) and every band about a moved pivot,
   five of seven clusters are found with nothing set per cluster; the two missed are lost at the first read. The route is
   frozen for a blind run. A reproduction; the reading is ours. Runs §50. No new rule.
+- **GPD run 7** (17 Dec 2026; Tom: "plan and run the thinned lattice test"; `plans/gpd-plan.md`, `runs/gpd/gpd7.py`,
+  `run7.txt`). V1, V4, V6 held; V2, V3, V5 killed. Every primitive lattice point to 10⁷ (2.39 million in the octant),
+  20-bit words, all exact; thinned at random to the split primes' count and profile in the norm:
+  - The candidate of run 6 is wrong (V3 killed, V4 held): at the floor points the thinned lattice is at 0.954, 0.961,
+    0.969 of chance, the primes at 0.760, 0.787, 0.845.
+  - V2 was killed by its band, written again without the draws' own noise (largest gap 0.037 at K = 64; 0.006 at the
+    floor points); V5 with V3.
+  - Worked out after (R1599): any independent thinning has Var/mean at least 1 − Σq²/Σq whatever the points'
+    arrangement, here 0.793, 0.834, 0.860; the primes sit below it at all three X. No independent choice of points at
+    the primes' density is as even: which numbers are prime correlates with where their angles fall, as RW's model
+    says through the Hecke zeros, measured at short range. Not searched in the literature.
+  A reproduction of what the model says; the bound a control. No new rule. A standing lesson, broken a fourth time:
+  a band on a mean of draws is set from the draws' own spread.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
