@@ -9056,7 +9056,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   sample, took in no dipole at all; 4–8 EeV 0.027, chance (A4). The phase was never tested (no amplitude reached 2σ).
   A reproduction: one route to the harmonic by bits, at the price classical statistics names. The bands were set without
   the open sample's count, which was not computed before the predictions: the sky's dipole is not tested here. No new
-  rule.
+  rule. Carried out 17 Dec (Tom: "Update the papers and essays and merge"): runs §57, part 1, the physics paper §13.1
+  and §13.2, essay 42 §7, the README and `essays.html`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

@@ -1539,3 +1539,23 @@ Predictions first.
   one geometric prediction, the edge picture, was killed (run 5).
 - A reproduction (Fermat; Hecke 1918; Rudnick and Waxman 2019). The lower-order term is measured, not explained, and
   kept (R1599).
+
+## 57. The cosmic-ray dipole read a bit at a time (AUG run 1)
+
+`plans/aug-plan.md`, `runs/aug/aug.py`, `runs/aug/run1.txt`; SPN "AUG run 1". Predictions first.
+
+- Run 1 (17 Dec 2026, Tom: "plan and run the Auger dipole test"): **none killed**.
+  - The data: the Auger open data, release 3 (a tenth of the surface detector's events to 2020, CC BY-SA 4.0), zenith
+    angle below 60°: 5,864 events between 4 and 8 EeV, 2,453 at 8 EeV and above.
+  - Two routes to the first harmonic in right ascension. Rayleigh's sums take cos α and sin α of every event. The bits
+    ask only which side of the 0° and of the 90° meridian an event arrives on, intervals of the written angle with no
+    trigonometric call; the shares u and v are (2r/π) cos φ and (2r/π) sin φ, so π enters once, at the share's
+    conversion to an amplitude.
+  - Two routes, one answer: the amplitudes differ by 0.10 and 0.39 of the bootstrap σ of their difference (A1). The
+    phases were not compared: no amplitude reached 2σ.
+  - The price of a bit, measured: the variance ratio is 0.795 to 0.832, the predicted 8/π² = 0.811 (A2), the sign
+    test's classical efficiency, the median's.
+  - The sky's dipole is not tested by the open tenth: above 8 EeV r = 0.057 at 144°, 2.0σ, against Auger's full
+    sample's 0.047 at 100° (5.2σ). A3 and A4 held on bands sized without the sample's count, wide enough to take in no
+    dipole at all.
+- A reproduction (Rayleigh 1880; the Pierre Auger Collaboration, Science 357 (2017) 1266; the sign test's 8/π², Pitman).

@@ -1642,7 +1642,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   licence and sha256 in the plan), read by Rayleigh's sums and by two bits an event. `aug.py` takes the file's path
   (`python -I runs/aug/aug.py FILE`), prints both routes, 2,000 bootstrap resamples, the K-slot harmonics and the
   verdicts. Run 1: none killed; the routes agree, the variance ratio 0.80–0.83 (8/π²); the dipole at 2.0 σ in the open
-  tenth, its bands too wide to test it. SPN "AUG run 1". No page.
+  tenth, its bands too wide to test it. SPN "AUG run 1". No page. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §57, part 1,
+  the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - `plans/gpd-plan.md`, `runs/gpd/` (17 Dec 2026; Tom: "plan and run the primes on the dial"): GPD, the Gaussian primes
   on the dial, each a + bi read and squared eight times in integers (`gpd.py`, no data; sieve to 10⁷, mpmath for the
   60-digit check). `after1.py` works out, on run 1's counts, the mirror, the octant's χ² and the axis. Run 1: every byte
