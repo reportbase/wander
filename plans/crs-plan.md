@@ -97,3 +97,35 @@ mean, gives the likelihood's number within noise and finds both breaks, at a pri
 formulas. A reproduction (Auger 2020; Hill 1975; Aban, Meerschaert and Panorska 2006; the quantile estimator of a
 Pareto's index is classical). The hope said before the plan, that the read wins on heavy tails, does not apply here: the
 likelihood takes the mean of ln E, which settles. No new rule.
+
+### Run 2: from one bit to K slots (predictions written 17 December 2026, before the script)
+
+Tom, 17 December 2026: "plan and run the K-slot test". Run 1 read each event by one bit (K = 2) and paid about a
+quarter to a third of the information. R1662 says K trades between the geometries: small K near K geometry, large K
+toward N. Here the same events in the same three windows are read in K slots equal in the ratio, edges
+E₁ (E₂/E₁)^{j/K}: an event's slot is found by comparisons with the edges (log₂ K of them by halving, a word of log₂ K
+reads, R1664), no logarithm per event. α is then fitted to the K counts (the grouped likelihood, one root a window; at
+K = 2 it is run 1's closed form).
+
+Worked out before the run, from the formulas alone: the grouped Fisher information over the full one, at Auger's
+indices,
+
+| window | K = 2 | 4 | 8 | 16 | 64 |
+| --- | --- | --- | --- | --- | --- |
+| [3, 5) | 0.737 | 0.933 | 0.983 | 0.996 | 1.000 |
+| [5, 13) | 0.730 | 0.931 | 0.983 | 0.996 | 1.000 |
+| [13, 46) | 0.687 | 0.917 | 0.979 | 0.995 | 1.000 |
+
+The shortfall falls about four times a doubling of K (1/K², Sheppard's grouping correction's order): one bit holds 0.7
+of what the logarithms hold, two bits 0.93, three 0.98. The prediction is that measured events follow the curve.
+
+- **K5 (one answer at every K).** For each window and each K in {2, 4, 8, 16, 64}, the grouped γ lies within 2
+  bootstrap σ of its difference from the likelihood's γ.
+- **K6 (the curve).** For each window and K, the bootstrap variance ratio (likelihood over grouped, 2,000 resamples, the
+  same resamples for both) lies within 3 standard errors of the formula's value at the likelihood's α; the standard
+  error from the resamples themselves, the ratio's spread over 20 batches of 100 divided by √20, with a floor of 0.01.
+- **K7 (rising).** In each window the measured ratio rises from K = 2 to 4 and from 4 to 8.
+
+Kills: **KK5** any difference beyond 2σ; **KK6** any ratio outside its band; **KK7** a fall from 2 to 4 or 4 to 8 in any
+window. Reported, not predicted: the ratio per bit of the word (log₂ K), and slots of equal count (edges at the
+likelihood's quantiles, fixed from the data, so not a prediction).
