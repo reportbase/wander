@@ -1637,6 +1637,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   band-passed, lags 1 to 32: Van Vleck within 0.0038 of the full-resolution ρ, the sweeps' pivots within 0.0037, the two
   within 0.0006 of each other; none killed. SPN "OBC run 1". Not yet in the papers. No page.
 
+- `plans/stock-take-dec-2026.md` (17 Dec 2026; Tom: "write the stock-take page and the band rule"): every run sorted
+  into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
+  must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
+  next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
 - `plans/xtl-plan.md`, `runs/xtl/` (17 Dec 2026; Tom: "plan and run the shower-depth tail test"): XTL, the tail of
   the shower-depth distribution (Λ_η, which carries the proton–air cross-section) in the Auger open data's hybrid events
   (the AUG file), by the likelihood and by one bit an event at a pivot moved to the tail's median. `xtl.py` takes the
