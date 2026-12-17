@@ -1822,3 +1822,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   `runs/blc/blc10.py` asserts its `route9` equal to `blc9.py`'s text and checks every file's sha256 (`SHA10`);
   `BLC10_ONLY=<letters>`. 5 of 24 killed against none predicted. Plan, runs §50 ("runs 1 to 10"), SPN "BLC run 10", part
   1's sentence and status row.
+  17 Dec 2026 (Tom: "Write the run 11 plan and run it"): BLC run 11. The plan was found overwritten: the commits of
+  runs 8 to 10 each wrote their entry over `plans/blc-plan.md` instead of after it, so `main` held run 10's result
+  alone; it was put back word for word from the branches `claude/blc-run8` to `claude/blc-run10` (a new entry is
+  appended, never written over the file). `runs/blc/fetch11.py` is fetch10's with six new cones (UPK 545, Gulliver 9,
+  NGC 752, LISC 3534, FoF 2383, OC 0470), the next six richest by run 10's rule; the CfA mirror sent UPK 545's member
+  list empty five times and whole on a second start (the fetch resumes). `runs/blc/blc11.py` is blc10's with
+  `route11`, made from `route9`'s text by asserted replacements of its stopping rule (the field's level a mean, the
+  edge where the cumulative score is greatest), part A on the twenty-five seen (kills KL), part B on the six (KM),
+  sha256 in `SHA11`; `BLC11_ONLY=<letters>`. Part A 19 of 100 killed against 15 predicted, part B 3 of 24 against 2.
+  `run11.txt`. Plan, runs §50 ("runs 1 to 11"), SPN "BLC run 11", part 1's status row.

@@ -1270,7 +1270,7 @@ first.
   - The brightest stars read about 1% far, as v_r shifts of a few tenths of a km/s would make them.
   - A reproduction (the convergent-point method).
 
-## 50. The Pleiades route, frozen, run blind on new clusters (BLC runs 1 to 10)
+## 50. The Pleiades route, frozen, run blind on new clusters (BLC runs 1 to 11)
 
 `plans/blc-plan.md`, `runs/blc/fetch.py`, `runs/blc/blc.py`, `runs/blc/run1.txt`; SPN "BLC run 1". Predictions first,
 written before the stars were fetched.
@@ -1381,6 +1381,19 @@ written before the stars were fetched.
   - Alessi 34 (58.76%) and Mamajek 4 (84.09%), the poorest in their cones, lose members at a band stopped early where
     their tails thin to a few stars a ring against an empty field.
   - Member lists checked against the cluster table's N: the IDIA mirror sent two empty and one cut short with no error.
+- Run 11, the band's edge read from the cumulative excess (Tom: "Write the run 11 plan and run it"): **part A, the
+  twenty-five seen, 19 of 100 killed against 15 predicted, every predicted kill made; part B, six blind, 3 of 24 killed
+  against 2 predicted.** `runs/blc/fetch11.py`, `blc11.py`, `run11.txt`.
+  - One step of run 9's route changed: the field's level the outer rings' mean, not their median, and the band's edge
+    where the score of the rings taken together, (C − B)/√(C + B) on the running counts, is greatest.
+  - The band losses mended: M67 90.86% (73.39%), Alessi 34 93.22% (58.76%), Mamajek 4 100% (84.09%), its speed inside
+    1 km/s. Recovery 90% or more in 22 of 25, every cluster whose first read and parallax read were its own.
+  - Blind: every first read the cluster's own, recovery 91% or more and the speed within 1 km/s in all six; Gulliver 9,
+    NGC 752 and LISC 3534 at 90.87% to 91.80% purity, UPK 545 at 85.94%; FoF 2383 (64.71%) and OC 0470 (60.61%) take
+    in stars HR does not count as theirs.
+  - The cost is purity: the band now runs wide where the field near the cluster's motion is denser than the rings'
+    mean (a reading, not checked); alpha Persei, IC 2391, Ruprecht 147 and NGC 6633 fall just under 90%, NGC 2451B to
+    68.38%. Purity 90% or more in 15 of 25 seen and 3 of 6 blind.
 
 ## 51. The parallax index on an endless stream (ENS runs 1 to 4)
 

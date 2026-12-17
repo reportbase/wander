@@ -200,7 +200,19 @@ CL10 = [("NGC 1039 (M34)", "t", f"{C}/ngc1039-gaia.csv", f"{C}/ngc1039-hr.tsv", 
         ("IC 4756", "w", f"{C}/ic4756-gaia.csv", f"{C}/ic4756-hr.tsv", (1.28434803, -4.96816324), 2.1075134),
         ("Mamajek 4", "x", f"{C}/mamajek4-gaia.csv", f"{C}/mamajek4-hr.tsv", (3.65935229, -21.66951799), 2.21879027),
         ("NGC 2451B", "y", f"{C}/ngc2451b-gaia.csv", f"{C}/ngc2451b-hr.tsv", (-9.40029622, 4.74440955), 2.67578508)]
-SHA11 = {}   # runs/blc/fetch11.py's printed sums, filled in once the fetch is done
+SHA11 = {"upk545-gaia.csv": "aaf376e47fa1b87e9b2624b831ff764dbbfa70bd0688b3270adb41c080888b54",
+         "upk545-hr.tsv": "65081bbd744ee9f8dabd1ba177aa73a57052aca5a65f83fb12f94d6356e23e38",
+         "gulliver9-gaia.csv": "7a2ff4348379f3c1e6439953bc468da511b7cdced92fe59a31d32f0fa9ce89ae",
+         "gulliver9-hr.tsv": "fbd0d123ba17dc9ad36eea92b874c7a3a6532d53ce456e7ff0223d21378e924f",
+         "ngc752-gaia.csv": "03586b72342b6f6fc1d7cbcaf82650341f1763cae8ebb721670e5ce0e2dd9cb6",
+         "ngc752-hr.tsv": "0ab3c1fd934c8dacb9427c3e58d2ecfb027ab4bcf988ddc84743d81c1f4e5721",
+         "lisc3534-gaia.csv": "3245ca9fae1d4fa636ba888a5fdd8675b1298ee5dee8e4c018fdad51e8936b95",
+         "lisc3534-hr.tsv": "b03cfb24a06b524ee83be26278a6f891bea4da3620aedb7606842e31cea68f05",
+         "fof2383-gaia.csv": "814a9ac8a1c034e993f2ef315d5cd1df5042f6d5b4891fa32bb5b5e1b4556b99",
+         "fof2383-hr.tsv": "ebdaf25eb24e6e8d398f4b466297e5bf800c89105c7ee36ca772e3247470971c",
+         "oc0470-gaia.csv": "d48e141416ee9e87b84a30e3aa762581fae8eebd34a47c64889187f1e76f8549",
+         "oc0470-hr.tsv": "fadbf701a4d7c802a98cdd57658910386965e52cb14ddbf9bf187552b7881732"}   # runs/blc/fetch11.py's printed sums, each strip checked against the server's count and each
+# member list against the cluster table's N
 for f, h in SHA11.items():
     assert hashlib.sha256(open(f"{C}/{f}", "rb").read()).hexdigest() == h, f
 CL11 = [("UPK 545", "A", f"{C}/upk545-gaia.csv", f"{C}/upk545-hr.tsv", (-8.41735262, 2.53057003), 2.95321026),

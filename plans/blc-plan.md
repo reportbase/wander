@@ -799,3 +799,39 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
     near NGC 2451A and B on the sky and may lose its first read to them (KM1F). LISC 3534 is spread (r50 0.99°) at b =
     −13° (KM2D). FoF 2383 moves at 7.4 mas/yr, the slowest of the six (KM3E).
   - **Reported:** as run 9's, with F, the rings' counts, Z_J and J; part A beside run 9's and run 10's D and outcomes.
+
+- **Run 11, the band's edge read from the cumulative excess** (17 Dec 2026; `runs/blc/fetch11.py`,
+  `runs/blc/blc11.py`, `runs/blc/run11.txt`). **Part A: 19 of 100 killed against 15 predicted; every predicted kill
+  made, four unpredicted (KL3s, KL3b, KL3i, KL3j). Part B, blind: 3 of 24 killed against 2 predicted (KM3A, KM3E, KM3F
+  killed; KM2A and KM3B, predicted, not); 19 of 24 as written.** `route11` is `route9`'s text with the two lines of the
+  stopping rule replaced, by asserted replacements; the six new cones were fetched after the prediction was committed,
+  every strip equal to the archive's count and every member list equal to the table's N (the CfA mirror sent UPK
+  545's list empty five times, then whole on the fetch's second start).
+  - **The band losses mended, as predicted.** M67 90.86% (73.39% in run 9; J 70, D 0.42 mas/yr against 0.30; 60
+    members still outside D, 8 outside the parallax bound), Alessi 34 93.22% (58.76%; D 1.25 against 0.44), Mamajek 4
+    100% (84.09%; D 1.86 against 1.08), its speed 45.99 km/s against 46.95, inside 1 km/s; its bearing slot two from
+    HR's, as predicted. Coma Berenices 100% (92.73%), IC 2602 98.00% (97.00%). Recovery reaches 90% in every one of the
+    twenty-five whose first read and parallax read were its own, 22 of 25 (19 in runs 9 and 10).
+  - **The cost is purity.** The band widened in nearly every cone (the Pleiades J 9 and D 8.69 mas/yr, not run 9's 4
+    and 5.79 as written), and purity fell below 90% in alpha Persei (89.19%), IC 2391 (88.02%), Ruprecht 147 (89.05%)
+    and NGC 6633 (88.11%), the strain written for three of them (IC 2602 held at 92.81%); NGC 2451B fell from 86.35% to
+    68.38% (D 2.19 against 1.03), NGC 1980 from 26% to 17%.
+  - | Blind | J, D (mas/yr) | Recovery | Purity | 4.74·|μ|/ϖ (HR) | Killed |
+    | --- | --- | --- | --- | --- | --- |
+    | UPK 545 | 22, 1.77 | 163 of 179 (91.06%) | 165 of 192 (85.94%) | 14.34 (14.11) | KM3 |
+    | Gulliver 9 | 12, 0.94 | 100% | 209 of 230 (90.87%) | 21.76 (21.63) | none |
+    | NGC 752 | 11, 2.86 | 100% | 270 of 297 (90.91%) | 31.98 (32.04) | none |
+    | LISC 3534 | 4, 1.13 | 98.80% | 168 of 183 (91.80%) | 17.32 (17.30) | none |
+    | FoF 2383 | 21, 2.01 | 100% | 231 of 357 (64.71%) | 12.83 (12.98) | KM3 |
+    | OC 0470 | 13, 1.36 | 100% | 317 of 523 (60.61%) | 19.03 (18.89) | KM3 |
+  - **Blind, every first read the cluster's own** (M1 none killed), recovery 91% or more in all six, the speed within
+    1 km/s in all six. UPK 545, spread past its cone (182 of its 597 members inside it), was recovered (the prediction wrong: its 16
+    missed members are lost at the parallax read, not the band), and Gulliver 9 was pure enough (the prediction wrong again); FoF 2383
+    and OC 0470, unpredicted, take in 126 and 206 stars HR does not count as theirs. Which those stars are was not
+    checked.
+  - **What it shows.** The stopping rule was the recovery's limit: read from the rings taken together it holds every
+    cluster's members the first read finds, seen and blind. It now stops late where the field near the cluster's motion
+    is denser than the rings' mean, which is a reading, not checked: the field's level is one number over the disc
+    within d50, and the field in motion is not flat. Both rules are one statistic of the rings; neither sets the band
+    by the field's own shape. A reproduction of HR's membership on recovery; on purity, 3 of 6 blind and 15 of 25 seen
+    at 90% or more. No fix is proposed here.

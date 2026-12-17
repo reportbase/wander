@@ -9242,6 +9242,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   one's cell or its neighbour in twenty-two. The first member lists from VizieR's IDIA mirror came back empty (NGC 1039,
   NGC 2451B) or cut short (Alessi 34) with no error; a list is now kept only when its rows equal the cluster table's N
   (`fetch10.py`, the CfA mirror, by Name and then by position). A reproduction where it holds. Runs §50. No new rule.
+- **BLC run 11, the band's edge read from the cumulative excess** (17 Dec 2026; Tom: "Write the run 11 plan and run it";
+  `runs/blc/fetch11.py`, `blc11.py`, `run11.txt`). Part A, the twenty-five clusters of runs 2 to 10 (not evidence: the
+  rule was written after them), 19 of 100 killed against 15 predicted, every predicted kill made; part B, six blind
+  clusters chosen by run 10's rule, 3 of 24 killed against 2 predicted, 19 of 24 as written. One step of run 9's route
+  changed, by asserted replacements on its text: the field's level the mean of rings 64 to 255, not their median (0
+  where most are empty), and the band's edge where the score of the rings taken together is greatest. M67 (90.86%),
+  Alessi 34 (93.22%) and Mamajek 4 (100%) mended as predicted; recovery 90% or more in 22 of 25 seen and all six blind,
+  every first read in part B the cluster's own. The cost is purity: four seen clusters fall just under 90%, NGC 2451B to
+  68.38%, and blind FoF 2383 (64.71%), OC 0470 (60.61%) and UPK 545 (85.94%). The band now stops late where the field
+  near a cluster's motion is denser than the rings' mean, a reading, not checked. Before the prediction the plan was
+  found overwritten by the commits of runs 8 to 10, each entry written over the file instead of after it, and was put
+  back word for word from the run branches; run 10's prediction had recomputed its table's reference speeds before any
+  star was fetched, which its entry had not said. A reproduction of HR's membership on recovery, not on purity. Runs
+  §50. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
