@@ -9171,6 +9171,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the first execution let in the ramified √2, caught by R2's count and stopped before any word. A reproduction (Hecke
   1920; Pell; Fermat). The reading: the series' two laws, the turn's and the scale's, are the imaginary and the real
   quadratic fields under one dial. No new rule.
+  Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §64, part 1, the physics paper §13.1
+  and §13.2, essay 42 §7, the README and `essays.html`.
 - **BLC run 7, motion and distance read together** (17 Dec 2026; Tom: "Write the run 7 plan and run it";
   `runs/blc/fetch7.py`, `blc7.py`, `run7.txt`). 27 of 76 kills, 23 against the prediction. The first read made a word of
   three parts, bearing, speed and parallax (128 × 64 × 64 cells), each against its ring, the parallax then bounded by
