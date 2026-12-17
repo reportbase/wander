@@ -1645,7 +1645,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Eisenstein integers (the hexagonal lattice): the read b against a − b, the handover squaring with the unit −ω turning
   the upper half back. `eis.py` (about 2.5 minutes, four processes, gmpy2 and mpmath) writes every split prime ideal to
   norm 10⁸ as a 12-bit word and checks it, the bytes, the lattice ratio's quartiles and the variance against a control.
-  Run 1: none killed; the stage there is 1/(1 + s + s²). SPN "EIS run 1". No page.
+  Run 1: none killed; the stage there is 1/(1 + s + s²). SPN "EIS run 1". No page. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §62, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - `plans/dsv-plan.md`, `runs/dsv/` (17 Dec 2026; Tom: "yes", to the dwarf-galaxy dispersion test): DSV, a dwarf
   spheroidal's velocity dispersion from few single-epoch stars by the quartiles and by the plain likelihood (Walker et
   al. 2009, VizieR J/AJ/137/3100, through the CfA mirror). `common.py` holds the two routes, `bands.py` the simulated

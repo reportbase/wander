@@ -9148,6 +9148,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     ω: the lower quartile 0.36606 against (√3 − 1)/2 = 0.36603, not the plain Cauchy's 0.41421 (E3).
   A reproduction (Hecke 1920; the reciprocal-form weighting of lattice directions classical). The reading: the dial's
   exactness is the ring's, not the square lattice's; the stage on a lattice is the reciprocal of its norm form. No new rule.
+  Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §62, part 1, the physics paper §13.1
+  and §13.2, essay 42 §7, the README and `essays.html`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

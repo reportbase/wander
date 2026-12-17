@@ -1659,3 +1659,22 @@ Predictions first; the bands simulated on the design before any velocity was rea
     again, the plan unchanged.
 - A reproduction (Tukey 1960; Huber 1964; the field's mixture models); the line, near 5 to 10% contamination as the
   simulation put it, measured on real foreground.
+
+## 62. The Eisenstein primes on the dial (EIS run 1)
+
+`plans/eis-plan.md`, `runs/eis/eis.py`, `run1.txt`; SPN "EIS run 1". Predictions first.
+
+- Run 1 (17 Dec 2026, Tom: "plan and run the Eisenstein dial"): **none killed**.
+  - The dial on the hexagonal lattice Z[ω], where a + bω sits at (a − b/2, b√3/2): one ideal a point of the sector
+    0 ≤ b < a; the read the sign of b against a − b; the handover (a + bω)² = (a² − b²) + (2ab − b²)ω, turned back from
+    the upper half by the unit −ω, d + (d − c)ω. Integers only.
+  - E1: every split prime ideal to norm 10⁸ (5,761,034 in the sector) written as a 12-bit word with no edge met; all
+    664,388 to 10⁷ equal the 50-digit angle's word, which needs √3 and π. The mirror (a, a − b) gives 4095 − w exactly.
+  - E2: the largest byte-slot deviation falls 0.572, 0.152, 0.039 at 10⁵, 10⁶, 10⁷.
+  - E3: in the lattice's own ratio s = b/(a − b) the stage is 1/(1 + s + s²), the reciprocal of the norm form, the
+    Cauchy at ω: the lower quartile 0.36606 against (√3 − 1)/2 = 0.36603, not the plain Cauchy's 0.41421; √3 and π
+    only at the total, 2π/(3√3), and at the quartiles' places.
+  - E4, E5: the primes below the control's 2.5% point at every K from 16 to 1,024; Var/mean at K = 256 and 10⁸ 0.374
+    against Z[i]'s 0.361, the two lattices together across K.
+- A reproduction (Hecke 1920; the reciprocal-form weighting of lattice directions classical). The reading: the dial's
+  exactness is the ring's, and the stage on a lattice is the reciprocal of its norm form.
