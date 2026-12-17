@@ -499,3 +499,52 @@ small X (16 to 20, 10⁵ and 10⁶), where it costs little.
 So neither account written before the run places the switch: the sweep's edge meeting the lattice's hole is not where
 the primes become chance, and RW's lower-order term, read off K ≤ 1,024, does not carry past K ≈ √X. What stands is
 the run's exactness (S6) and the absence of any overshoot (S4). Not a new result: a crossover not reached, measured.
+
+### Run 6: deeper bits, a climb or a floor (predictions and kills written 17 December 2026, before its script and before any of its numbers were computed; Tom: "plan and run the deeper bits test")
+
+**Why.** Run 5 left the primes at about 0.8 of chance in the finest 14-bit cells at every X, and flat there at 10⁵ and
+10⁶, where Rudnick and Waxman's leading form already gives 1. Either the ratio climbs slowly to 1 (their conjecture,
+with lower-order terms), or something holds it near 0.8 (a floor). More bits settle it. One limit is certain and is
+written here so it is not mistaken for a climb: once a window is narrower than the closest two primes' angles, it
+holds at most one prime, and then Var/mean is exactly 1 − m, where m is the window's mean count. RW's Lemma 2.1 puts
+the closest pair at least about 1/X apart. So the ratio must reach 1 at the finest cells whatever the primes do. The
+test is what it does while windows still hold one prime or more on average (m ≥ 1).
+
+**The route.**
+- All split prime ideals of norm ≤ X with their mirrors; the inert primes are left out of the main count (run 5: their
+  lump at angle 0 set the control's level, not the primes') and reported beside it. 1 + i left out.
+- X = 10⁵, 10⁶ and 10⁷; 20-bit words, 1,048,576 cells.
+- At 10⁵ and 10⁶ the 20-bit words come from the integer dial itself (b ≥ a, then a + bi squared, gmpy2).
+- At 10⁷ (9 hours for the integer dial at 20 bits) they come from the angle at 60 digits; each is checked against the
+  integer dial's 16-bit word, and no angle may lie within 10⁻⁴⁰ of a cell's edge.
+- Windows of L whole cells, L log-spaced from 1 to 16,384 (K from 64 to 1,048,576), moved over every offset.
+- The control: uniform angles in the same mirrored layout, 20 draws. Its band is its own (the lesson of runs 1, 2 and 5):
+  its mean must lie within 3 standard errors of 1, the standard error the draws' own spread over √20.
+- The measure is P/ctl, the primes' Var/mean over the control's mean, with m, the window's mean count, beside it.
+
+**Predictions.**
+- **T1 (exact).** At 10⁵ and 10⁶ the integer words cut to 14 bits equal run 5's cached words; at 10⁷ every angle word's
+  top 16 bits equal the integer dial's, and no edge is met.
+- **T2 (the control).** At every K and X the control's mean lies within 3 of its own standard errors of 1.
+- **T3 (the certain limit).** At 10⁵ and K = 1,048,576 (m ≈ 0.009, cells 15 times narrower than RW's least gap), P's
+  Var/mean equals 1 − m within 0.002.
+- **T4 (a climb, RW's).** At 10⁷ and K = 262,144 (m ≈ 2.5, windows still holding more than one prime), P/ctl lies in
+  [0.88, 1.05].
+- **T5 (a floor, the rival).** At the same place, P/ctl lies in [0.72, 0.86].
+  T4 and T5 are rivals: at most one holds. I do not know which; run 5's flat stretch at 10⁵ and 10⁶ leans to T5, RW's
+  form to T4.
+- **T6 (run 5 again).** Without the inert primes, P/ctl at K = 16,384 is within 0.03 of run 5's after5 values (0.800,
+  0.802, 0.842 at 10⁵, 10⁶, 10⁷): the finer offsets of the 20-bit cells change the windows only slightly.
+
+**Kills.**
+- **KT1:** any word that differs, or an edge met.
+- **KT2:** a control mean more than 3 of its standard errors from 1.
+- **KT3:** P's Var/mean at 10⁵, K = 1,048,576 more than 0.002 from 1 − m.
+- **KT4:** P/ctl at 10⁷, K = 262,144 outside [0.88, 1.05].
+- **KT5:** the same outside [0.72, 0.86].
+- **KT6:** any of the three more than 0.03 from run 5's.
+
+**Reported, not predicted:**
+- P/ctl against K at each X, with m;
+- where P/ctl reaches 0.9 and 0.95, as K, K/√X and m;
+- the same with the inert primes kept.
