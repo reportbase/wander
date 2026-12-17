@@ -1270,7 +1270,7 @@ first.
   - The brightest stars read about 1% far, as v_r shifts of a few tenths of a km/s would make them.
   - A reproduction (the convergent-point method).
 
-## 50. The Pleiades route, frozen, run blind on six clusters (BLC runs 1 to 3)
+## 50. The Pleiades route, frozen, run blind on six clusters (BLC runs 1 to 4)
 
 `plans/blc-plan.md`, `runs/blc/fetch.py`, `runs/blc/blc.py`, `runs/blc/run1.txt`; SPN "BLC run 1". Predictions first,
 written before the stars were fetched.
@@ -1308,6 +1308,19 @@ written before the stars were fetched.
     now checked against the archive's COUNT(*), and every earlier cone (PLM's Pleiades, Praesepe, α Persei) was checked
     whole (`runs/blc/verify.py`). Every member absent from a cone is outside its radius or fainter than G = 18
     (`blc3_missing.py`).
+- Run 4 (its own prediction, after run 3; Tom: "Run BLC run 4"; not blind on any): **the Pleiades, Praesepe and α Persei
+  none killed; IC 2391 three of four killed, NGC 2516 one, IC 2602 and Coma Berenices all four.** `runs/blc/blc4.py`,
+  `run4.txt`.
+  - Two reads changed: the cell kept by (n − m)/√(n + m), m the median of its ring two cells out (the beam's tilt times
+    the root of the load), and the candidates the 5 × 5 block about it. The rest as run 2.
+  - Run 2's three keep their cells and numbers. IC 2391's cell is found (score 6.18 against the count's mode's 2.90) and
+    its speed (33.92 against 34.00 mas/yr), but the parallax's pivot, a median over 636 stars of which 272 are members,
+    lands on the field (3.83 against 6.62 mas).
+  - NGC 2516 falls to 74.09% recovery: the speed slots are equal in heat, about 1.9% in |μ| at its slot, so ±2 slots are
+    narrower than its members' spread. IC 2602's and Coma's cells score below the field's chance peaks (4.21 against
+    5.54; 1.00 against 5.33).
+  - Contrast fixes the first read where the cluster's cell stands clear; the same count-not-contrast flaw remains in the
+    parallax's median, and a band of fixed slot count has a speed width set by where the cluster sits.
 
 ## 51. The parallax index on an endless stream (ENS runs 1 to 4)
 
