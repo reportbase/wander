@@ -380,6 +380,12 @@ is ahead, by what honest errors would give it. But one planet in twelve is misse
 and for those the middle is nearer, seven times in ten: a single solution gone astray, which the middle simply sets
 aside. Among the particles the misses had leaned together, and the middle could not help.
 
+And to the small galaxies that circle ours (DSV). How fast a dwarf galaxy's stars move about their middle tells how
+much it weighs, and it is often read from a few stars, among which stand some of our own Galaxy's, seen through it. The
+usual average adds every star in, and a tenth of strangers puts the answer some seventy per cent too high; the middle
+half of the stars, the quartiles, is off by a tenth. Where only one star in fifty is a stranger, the usual average is
+nearer again. The line between them is how many strangers there are, and it fell where it had been worked out to.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and

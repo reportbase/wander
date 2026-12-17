@@ -9135,6 +9135,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (Fornax, Sculptor); the read's bias above the likelihood's in Sculptor by 0.001. A slip recorded: the first execution
   dropped single-epoch members; brought to the plan's rule and run again, the plan unchanged. A reproduction (Tukey,
   Huber); the line, near 5 to 10% contamination, measured on real foreground.
+  Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §61, part 1, the physics paper §13.1
+  and §13.2, essay 42 §7, the README and `essays.html`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

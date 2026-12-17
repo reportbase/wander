@@ -1638,3 +1638,24 @@ bands simulated on the design before any mass was read (R1668's first use).
     solutions off by themselves, which the order holds (R1609).
 - A reproduction (Stigler 1977; Henrion and Fischhoff 1986; Bailey 2017); the split by field is the run's own piece, on
   20 planets.
+
+## 61. A dwarf galaxy's velocity dispersion, by the quartiles and by the likelihood (DSV run 1)
+
+`plans/dsv-plan.md`, `runs/dsv/common.py`, `bands.py`, `bands.txt`, `dsv.py`, `run1.txt`, `run1-slip.txt`; SPN "DSV run 1".
+Predictions first; the bands simulated on the design before any velocity was read (R1668).
+
+- Run 1 (17 Dec 2026, Tom: "yes", to the dwarf-galaxy dispersion test): **D4 not killed; DK1, DK2, DK3 killed**.
+  - The data: Walker et al. 2009 (VizieR J/AJ/137/3100), Carina, Fornax, Sculptor and Sextans, 8,855 epochs. 25 stars
+    a subsample, one epoch each, 2,000 draws; scored against the likelihood on the field's clean members (Mmb ≥ 0.95),
+    6.46, 10.01, 8.78 and 6.83 km/s.
+  - D4 held: on the full clean samples the quartiles agree with T within 3.1%.
+  - DK1 killed: on clean members the likelihood wins (R 3.14, 1.63, 1.72, 2.72), but in Carina and Sextans by more
+    than the bands allowed: the quartiles' error correction, by the median square, runs 10% and 17% low where the
+    errors are large and uneven.
+  - DK2 killed: within ±50 km/s of the systemic velocity, member or not, R is 0.88, 1.14, 1.25, 0.73; the read wins in
+    two. The window's foreground share is 0.083, 0.017, 0.027, 0.094: the read wins where about a tenth is foreground.
+  - DK3 killed by 0.001: the likelihood is pulled +73%, +19%, +8%, +66%; the read +10%, +10%, −8.2%, +7%.
+  - A slip recorded: the first execution dropped single-epoch members; the code was brought to the plan's rule and run
+    again, the plan unchanged.
+- A reproduction (Tukey 1960; Huber 1964; the field's mixture models); the line, near 5 to 10% contamination as the
+  simulation put it, measured on real foreground.
