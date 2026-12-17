@@ -1500,5 +1500,18 @@ Predictions first.
   - A reading, not tested: the shortfall times ln X is 2.5 to 2.9, the primes' share of the lattice's primitive points,
     so the lattice's local order kept at the primes' density is a candidate, rising to 1 as 1/ln X, a lower-order term
     not against RW's conjecture.
+- **Run 7** (17 Dec 2026, Tom: "plan and run the thinned lattice test"): **V1, V4, V6 not killed; V2, V3, V5 killed**.
+  - Every primitive lattice point to 10⁷ (2.39 million in the octant), 20-bit words, all exact, thinned at random to
+    the split primes' count and density profile in the norm.
+  - Run 6's candidate is wrong: at the floor points the thinned lattice is at 0.954, 0.961 and 0.969 of chance, the
+    primes at 0.760, 0.787 and 0.845.
+  - Any independent thinning has Var/mean at least 1 − Σq²/Σq whatever the points' arrangement (here 0.793, 0.834,
+    0.860), and the primes sit below it at every X. No independent choice of directions at the primes' density is as
+    even: which numbers are prime is tied to where their angles fall, and at short range they avoid one another, as
+    RW's model says through the zeros of Hecke L-functions. Worked out after the run; not searched in the literature.
+  - V2 was killed by a band set without the draws' own noise (0.006 at the floor points, 0.037 at K = 64).
+- What the runs separate: the stage, equal-heat slots, gives the fairness (Hecke: the primes' slopes are Cauchy); the
+  play, which integers are prime, gives everything beyond it. The series' one geometric prediction, the edge picture,
+  was killed (run 5).
 - A reproduction (Fermat; Hecke 1918; Rudnick and Waxman 2019). The lower-order term is measured, not explained, and
   kept (R1599).
