@@ -8956,6 +8956,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   No overshoot (S4). Not a new result: a crossover not reached, measured. No new rule. Carried out 17 Dec (Tom: "Update
   the papers and essays and merge"): runs §56, part 1, the physics paper §13.1, essay 42 §7, the README and
   `essays.html`.
+- **GPD run 6** (17 Dec 2026; Tom: "plan and run the deeper bits test"; `plans/gpd-plan.md`, `runs/gpd/gpd6.py`,
+  `run6.txt`, and `after6.py`, worked out afterwards). T3, T5, T6 held; T1, T2, T4 killed. 20-bit words (1,048,576
+  cells) at 10⁵, 10⁶ and 10⁷, the inert primes left out:
+  - A floor, not a climb (T5 held, T4 killed): at 10⁷ the primes sit at 0.84 of chance from K = 20,000 to 350,000,
+    windows holding 30 primes down to 2. The shelves are at 0.76, about 0.78 and 0.84 at 10⁵, 10⁶ and 10⁷.
+  - The rise to 1 at 10⁵ and 10⁶ in the finest cells is the certain limit written first, 1 − m once a window holds
+    at most one prime (T3 held to 10⁻⁵), not the primes becoming chance.
+  - T1 was killed by the check: it compared ideals out of order. Matched ideal to ideal, every word is exact (after6).
+    T2 by 3.14 standard errors against 3, one of 171 pairs.
+  - A reading, not tested (R1599): the deficit times ln X is 2.5 to 2.9, the primes' share of the lattice's primitive
+    points, so the lattice's local order kept at the primes' density is a candidate, rising to 1 as 1/ln X, a
+    lower-order term not against RW's conjecture. A thinned lattice at the same depth would test it.
+  A reproduction where it reproduces; the shelf measured, not explained. No new rule.
 - **BLC run 4** (17 Dec 2026; Tom: "Run BLC run 4"; `runs/blc/blc4.py`, `run4.txt`). The Pleiades, Praesepe and α Persei
   none killed; IC 2391 KE2 to KE4 killed, NGC 2516 KE2, IC 2602 and Coma Berenices all four. Its prediction written
   after run 3, not blind on any: the first read a contrast, the word's cell kept by (n − m)/√(n + m), m the median of
