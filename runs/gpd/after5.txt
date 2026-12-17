@@ -1,0 +1,40 @@
+X=1e+05 inert 34, sqrtX 316
+  K       P/ctl   ctl    | no inert: P     ctl    P/ctl
+  16384   0.818  1.114  | 0.798  0.998  0.800
+  4096    0.775  1.111  | 0.760  0.996  0.763
+  1024    0.709  1.124  | 0.745  1.010  0.738
+  256     0.469  1.129  | 0.588  1.013  0.580
+  64      0.274  1.103  | 0.346  0.977  0.354
+  P/ctl reaches 0.5: K 304 (K/sqrtX 0.96); without the inert lump: K 162 (K/sqrtX 0.51)
+  P/ctl reaches 0.75: K 1748 (K/sqrtX 5.53); without the inert lump: K 1354 (K/sqrtX 4.28)
+  P/ctl reaches 0.9: not reached; without the inert lump: not reached
+X=1e+06 inert 87, sqrtX 1000
+  K       P/ctl   ctl    | no inert: P     ctl    P/ctl
+  16384   0.810  1.093  | 0.800  0.998  0.802
+  4096    0.757  1.087  | 0.770  0.990  0.777
+  1024    0.600  1.081  | 0.698  0.983  0.710
+  256     0.425  1.078  | 0.587  0.977  0.600
+  64      0.238  1.080  | 0.355  0.973  0.364
+  P/ctl reaches 0.5: K 449 (K/sqrtX 0.45); without the inert lump: K 139 (K/sqrtX 0.14)
+  P/ctl reaches 0.75: K 3642 (K/sqrtX 3.64); without the inert lump: K 1877 (K/sqrtX 1.88)
+  P/ctl reaches 0.9: not reached; without the inert lump: not reached
+X=1e+07 inert 225, sqrtX 3162
+  K       P/ctl   ctl    | no inert: P     ctl    P/ctl
+  16384   0.827  1.076  | 0.842  1.001  0.842
+  4096    0.687  1.077  | 0.765  1.001  0.765
+  1024    0.516  1.067  | 0.615  0.991  0.620
+  256     0.337  1.058  | 0.446  0.979  0.456
+  64      0.206  1.013  | 0.323  0.941  0.343
+  P/ctl reaches 0.5: K 902 (K/sqrtX 0.29); without the inert lump: K 343 (K/sqrtX 0.11)
+  P/ctl reaches 0.75: K 6758 (K/sqrtX 2.14); without the inert lump: K 3567 (K/sqrtX 1.13)
+  P/ctl reaches 0.9: not reached; without the inert lump: not reached
+X=1e+08 inert 619, sqrtX 10000
+  K       P/ctl   ctl    | no inert: P     ctl    P/ctl
+  16384   0.725  1.068  | 0.783  1.001  0.782
+  4096    0.622  1.060  | 0.720  0.993  0.725
+  1024    0.513  1.052  | 0.613  0.988  0.621
+  256     0.351  1.035  | 0.405  0.971  0.417
+  64      0.174  1.000  | 0.206  0.950  0.217
+  P/ctl reaches 0.5: K 878 (K/sqrtX 0.09); without the inert lump: K 451 (K/sqrtX 0.05)
+  P/ctl reaches 0.75: not reached; without the inert lump: K 5363 (K/sqrtX 0.54)
+  P/ctl reaches 0.9: not reached; without the inert lump: not reached

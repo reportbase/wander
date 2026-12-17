@@ -458,3 +458,44 @@ here before any K past 1,024 has been seen:
 S2 and S3 are rivals: at most one can hold. If the edge picture holds, the sweep's geometry places a number in number
 theory, recorded where it falls (R1599). If the offset model holds, the switch is RW's with their lower-order term, and
 the edge is not where it sits.
+
+### Run 5 (17 December 2026): S4 and S6 not killed; S1, S2, S3 and S5 killed
+
+`runs/gpd/gpd5.py`, output `runs/gpd/run5.txt`; 9 minutes 35 seconds (the 14-bit words to 10⁸ in four processes, 570 s;
+cached as `words14.npy` beside run 2's). Worked out afterwards on the same words, not predicted: `runs/gpd/after5.py`,
+output `after5.txt`.
+
+- **S6 held.** All 39,175 words to 10⁶ match the 50-digit angle, and no word to 10⁸ meets an edge. The 2,880,504
+  14-bit words, cut to 12 bits, equal run 2's words to the last one.
+- **S4 held.** The largest Var/mean anywhere is 0.911. There is no overshoot.
+- **S1 killed. The switch is not reached.** Var/mean reaches 0.9 only at 10⁵, at K = 12,398. At 10⁶, 10⁷ and 10⁸ it
+  is still 0.885, 0.891 and 0.774 at K = 16,384, the finest the 14 bits give.
+- **S2 killed. The edge picture does not place it.** The one K* reached is 39 √X, not about (π/2)√X. Its levels below
+  0.9 do not scale as √X either: the ratio reaches 0.75 at K = 732, 1,986, 4,419 and 10,532 (2.3, 2.0, 1.4 and 1.05 √X),
+  an exponent 0.38 in X, and 0.5 at an exponent 0.18.
+- **S3 killed. The offset model overshoots.** At 10⁵, K* is 7.3 times K_off. The model's 0.81 at 10⁸ and K = 16,384
+  is matched (0.774, inside [0.70, 0.90]), but at 10⁵ the model saturates by K ≈ 1,700 and the count does not.
+- **S5 killed, by the layout.** The control's mean runs to 1.13, not about 1, because the inert primes all land in
+  cell 0 and both the primes and the control carry them there: 34 in one cell at 10⁵, where a cell's mean is 0.6. With
+  the lump taken out of both (after5), the control reads 0.94 to 1.01 and the band would have held. The band was written
+  for chance alone, without the lump. A fault of the plan, not of the count.
+
+| Var/mean at K = 16,384 | 10⁵ | 10⁶ | 10⁷ | 10⁸ |
+| --- | --- | --- | --- | --- |
+| the primes | 0.911 | 0.885 | 0.891 | 0.774 |
+| the control (50 draws) | 1.114 | 1.093 | 1.076 | 1.068 |
+| the primes, inert taken out (after5) | 0.798 | 0.800 | 0.842 | 0.783 |
+| the control, inert taken out (after5) | 0.998 | 0.998 | 1.001 | 1.001 |
+| K = 16,384 over √X | 52 | 16 | 5.2 | 1.6 |
+
+**What fell out (after5; recorded where it fell, R1599).** Read against the control without the inert lump, the
+primes sit at 0.78 to 0.84 of chance at the finest cells at every X, and at 10⁵ and 10⁶ they flatten there: from
+K = 4,096 to 16,384 the ratio moves 0.76 to 0.80 at 10⁵ and 0.78 to 0.80 at 10⁶, when K is already 13 to 52 times
+√X. Rudnick and Waxman's leading form (min(1, 2 log K/log X)) is 1 there, and so is the offset model with B = −4.5.
+Within 14 bits the switch to chance is not seen at any X: the primes stay about a fifth below chance in cells far
+smaller than √X. Whether that is a slow climb or a floor is not settled by these windows; it needs more bits at the
+small X (16 to 20, 10⁵ and 10⁶), where it costs little.
+
+So neither account written before the run places the switch: the sweep's edge meeting the lattice's hole is not where
+the primes become chance, and RW's lower-order term, read off K ≤ 1,024, does not carry past K ≈ √X. What stands is
+the run's exactness (S6) and the absence of any overshoot (S4). Not a new result: a crossover not reached, measured.
