@@ -1883,3 +1883,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   blurred R = 0.94 cavity sets, computed after the run with `model.py`'s functions at the stated FSRs. Runs §69, SPN
   "FPK, the setup checked; FPK closed", the physics paper (a paragraph after CCV's and a seams row), essay 42 and the
   essays' summaries.
+  17 Dec 2026 (Tom: "Yes, write the second stock-take"): `plans/stock-take-2-dec-2026.md`, the ledger since the first
+  stock-take (runs §60 to §69, BLC runs 7 to 12, TRC) by won, matched and lost; the pattern checked; each open
+  question of the core scored on whether a test could decide it; where the work goes next. SPN "Stock-take 2"; a line
+  under the first stock-take's "After".

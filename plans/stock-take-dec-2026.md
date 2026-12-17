@@ -98,3 +98,5 @@ prediction, and its spread sets the band.
 - 17 Dec 2026: the first aim, a second field, was taken by CCV run 1 (`plans/ccv-plan.md`): contested constants,
   each next measurement predicted from the earlier ones; the order interval kept its rate (0.848 against 0.751), the
   weighted mean did not (0.370, Birge-scaled 0.478). The three aims are now each run once.
+- 17 Dec 2026: the second stock-take (`plans/stock-take-2-dec-2026.md`) checked these aims' runs against this page's
+  pattern: confirmed, nothing outside it.
