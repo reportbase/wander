@@ -1651,6 +1651,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   is the conjecture's own (the weighted count shares it), and the inert primes fill the axis's hole (J4 killed, the sign
   reversed). SPN "GPD run 3". Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §56,
   part 1's row, the physics paper §13.1's paragraph, essay 42 §7's paragraph and the essays' README (row 42).
+  Run 4 (17 Dec 2026, Tom: "plan and run the three-set comparison"): `gpd4.py` (imports `gpd3.py`, reads run 2's
+  cached words) sets the primes against the primitive lattice, the lattice thinned at random to the primes' density,
+  and uniform angles. The lattice is rigid (∝ K); thinned, it is chance; the primes are far below it. SPN "GPD run 4".
+  Not yet in the papers.
   17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs 1 and 2 carried out: runs §56; part 1 (a status row
   after ZBW's); the physics paper §13.1 (a paragraph after ZBW's) and §13.2 (a seam row after ZBW's); essay 42 §7 (a
   paragraph after ZBW's, the header's run list); the essays' README (row 42) and `essays.html` (entry 42).
