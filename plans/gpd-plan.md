@@ -181,3 +181,39 @@ B ≈ −4. The predictions below are for numbers not yet seen: other K, X = 10�
 A reproduction if it holds: RW's saturation, measured on the dial. Their conjecture is proved only in the function-field
 model; for Z[i] it rests on their numerics (their Figure 1, x ≈ 10⁸), so a measurement here adds a check. It is not new
 under R1598: the conjecture is theirs.
+
+### Run 2 (17 December 2026): H1, H2, H3, H4, H6 not killed; H5 killed
+
+`runs/gpd/gpd2.py`, output `runs/gpd/run2.txt`; 101 seconds on four cores. Up to norm 10⁸ there are 5,761,627 prime
+ideals: 2,880,504 split ones in the first octant, their mirrors, and the inert ones; 1 + i is left out. Each split ideal
+got a 12-bit dial word in integers, 95 s on four cores.
+
+- **H6 held.** All 332,180 octant words up to 10⁷ match the 50-digit angle, and no word met an edge.
+- **The table** (moving window; the fixed partition and the control are in `run2.txt`):
+
+| Var/mean | K = 8 | 16 | 32 | 64 | 128 | 256 | 512 | 1024 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| X = 10⁶ (N 78,437) | 0.028 | 0.093 | 0.160 | 0.255 | 0.352 | 0.453 | 0.546 | 0.648 |
+| X = 10⁷ (N 664,585) | 0.066 | 0.101 | 0.183 | 0.208 | 0.242 | 0.359 | 0.477 | 0.564 |
+| X = 10⁸ (N 5,761,627) | 0.048 | 0.082 | 0.102 | 0.174 | 0.277 | 0.361 | 0.455 | 0.543 |
+| RW's leading form at 10⁸, 2 ln K / ln X | 0.226 | 0.301 | 0.376 | 0.452 | 0.527 | 0.602 | 0.677 | 0.753 |
+
+- **H1 held. The saturation has RW's shape.** Var/mean rises with ln K, with slope 0.092 at 10⁸ against RW's 2/ln X
+  = 0.109 (2/ln N = 0.128). That is about 85% of the log X form.
+- **H2 held.** Every K up to 1,024 at 10⁸ is below 0.55: the Gaussian primes are far more even than chance at every
+  scale measured. K = 1,024 is still under √N = 2,400, inside the saturation range, as RW say.
+- **H3 held.** K = 256 at 10⁸ is 0.361, inside [0.30, 0.50] and well under the leading form's 0.602. Run 1's offset
+  stands: written as (2 ln K + B)/ln X, B runs −3.3 to −5.1 over K at 10⁸ (−3.1 to −5.8 at 10⁷). That is not one
+  constant. It is a lower-order term the conjecture does not give, of size about 4/ln X.
+- **H4 held.** The gap to the leading form at K = 256 shrinks from 0.329 at 10⁷ to 0.241 at 10⁸, toward RW's
+  asymptotic as X grows, at about the 1/ln X rate an offset predicts (0.329 × 16.1/18.4 = 0.288; measured 0.241).
+- **H5 killed: the control ranges 0.43 to 1.21.** I set its band without the sampling noise of a single random draw.
+  With the mirror, K windows give about K/2 independent values, so a variance estimate scatters by about √(4/K) (70% at
+  K = 8, 12% at K = 256). The same noise is in the primes' own small-K values: K = 8 and 16 carry little weight, and
+  the slope is fitted over them. A fix is a run of its own: many control draws, and an error bar on each of the primes'
+  values from the same count.
+
+A reproduction: Rudnick and Waxman's saturation, met on the dial. The Gaussian primes' angles are more even than chance
+for sectors wider than about 1/√N, their variance rising as ln K. At X up to 10⁸ it sits below the conjecture's leading
+form by a lower-order term that shrinks as X grows. The conjecture is theirs; this checks it on Z[i] at 10⁸, as their
+Figure 1 does, now by exact integer words with no π.
