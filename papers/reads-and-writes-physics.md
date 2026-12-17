@@ -2730,6 +2730,14 @@ answer, both 0.43 GeV under the PDG's 91.188 by the sample's momentum scale. The
 takes a declared Gaussian, and with Γ left free the fit takes blur and tail for width (3.77 GeV against 2.50). A
 reproduction.
 
+The dial is number theory too (GPD runs 1 and 2). On a rational slope b/a the read is b ≥ a and the handover squares
+the Gaussian integer a + bi, so a byte is eight sign tests and squarings in integers, no π. Every one of 664,360
+Gaussian primes' bytes, and every 12-bit word to norm 10⁷, equals the angle's at 50 to 60 digits. They fill the dial's
+equal-heat slots as Hecke's theorem says (the largest deviation falling 0.438, 0.167, 0.054 to 10⁷), and more evenly
+than chance: on 5.76 million prime ideals to 10⁸ the variance over the mean rises as ln K, at slope 0.092 against
+Rudnick and Waxman's 2/ln X = 0.109, below their conjecture's leading form by a term that shrinks as X grows. A
+reproduction; the conjecture is theirs, met here by exact integer words.
+
 ### 13.2 The seams found
 
 | Question | The read (SHV) | The carried view (DHV) | Kind | Where found |
@@ -2778,6 +2786,7 @@ reproduction.
 | A correlation from bits | pivots levelled on comparison bits at the ratio's quartiles, ρ = a/√(a² + b²): no π, no trigonometric call, one root; within 0.0037 of the full-resolution ρ on LIGO; both values needed at the comparator | the one-bit correlator, ρ = sin(πr/2) from signs alone: π and a sine a lag; within 0.0038 | N | OBC |
 | A convergent point | votes, one bit a star a step: the least-absolute point, no squares; holds at a tenth of field stars (0.74°), breaks at a quarter | the least-squares eigenvector, or every star placed by its parallax and the mean velocity taken; moves 17.65° at a tenth | Q, measured | CPV, HYC |
 | A resonance's mass and width (the Z) | the votes' median, one bit an event, no model: 90.758 GeV; the quartiles' half-width 1.698, the line blurred | the Voigt fit, a declared Gaussian and Γ put in: 90.765, σ 1.585; with Γ free, width and blur not parted (Γ 3.77 against 2.50) | N for the centre, Q for the width | ZBW |
+| A Gaussian prime's slot among K | the dial in integers: b ≥ a, then a + bi squared; eight steps a byte, no π, no call, exact with no check; 3.9 s for 664,360 bytes in plain Python | floor(K · atan2(b, a)/(π/2)): a transcendental call a prime; float64 right here (no slope near an edge) and 0.013 s in numpy, 60 digits 6.9 s | N | GPD |
 | What quantum mechanics calls weird | the stage read: Born's weight the heat at one slope, a state the whole sweep about its pick, no value without a total, the outcome the cycle's write, the pivot a choice, the ray's one free factor the carried thumb (R1631) | a held whole expected: a point with a value, a carried mean, a total; the stage met in that frame looks strange; Bell's correlations stand in both | reading | R1557, R1590, R1605, R1620, R1626, R1631; TSR, BNT |
 
 ### 13.3 What each seam rests on

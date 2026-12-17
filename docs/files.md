@@ -1641,11 +1641,14 @@ tested on measured data or exact mathematics; pages and engine work only where t
   on the dial, each a + bi read and squared eight times in integers (`gpd.py`, no data; sieve to 10⁷, mpmath for the
   60-digit check). `after1.py` works out, on run 1's counts, the mirror, the octant's χ² and the axis. Run 1: every byte
   exact; Hecke's evenness held as X grows; G2 killed by a threshold set too tight; the primes more even than chance
-  (0.42 of Poisson's variance). SPN "GPD run 1". Not yet in the papers. No page.
+  (0.42 of Poisson's variance). SPN "GPD run 1". No page.
   Run 2 (17 Dec 2026, Tom: "plan and run the Rudnick Waxman test"): `gpd2.py` (gmpy2 2.3.2, four processes; about
   100 s) gives every prime ideal of norm up to 10⁸ a 12-bit word and sets moving-window Var/mean against Rudnick and
   Waxman's Conjecture 1.2. The saturation has their shape (slope 0.092 in ln K against 0.109), with a lower-order offset
   that shrinks as X grows. H5, the one-draw control, was killed by its band. SPN "GPD run 2".
+  17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs 1 and 2 carried out: runs §56; part 1 (a status row
+  after ZBW's); the physics paper §13.1 (a paragraph after ZBW's) and §13.2 (a seam row after ZBW's); essay 42 §7 (a
+  paragraph after ZBW's, the header's run list); the essays' README (row 42) and `essays.html` (entry 42).
 - `plans/zbw-plan.md`, `runs/zbw/` (17 Dec 2026; Tom: "yes, plan and run the Z boson test"): ZBW, the Z boson's peak
   read by votes and fitted with a Voigt profile, on scikit-hep-testdata's CMS 2010 dimuons (`uproot-Zmumu.root`, sha256 in
   the plan; ZMUMU sets its path). `zbw.py` needs uproot and scipy. Run 1: none killed. The median is 90.758 GeV and the
