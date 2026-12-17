@@ -8927,7 +8927,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - J4's sign was reversed: the inert primes at angle 0 fill the hole the split primes leave by the axis (RW Lemma 2.1),
     so taking them out raises the variance.
   - With 200 control draws, every K from 16 to 1,024 at both X lies below chance's 2.5% point.
-  A reproduction, with a lower-order term measured and kept. Not yet in the papers. No new rule.
+  A reproduction, with a lower-order term measured and kept. Carried out 17 Dec (Tom: "Update the papers and essays and
+  merge"): runs §56, part 1, the physics paper §13.1, essay 42, the essays' README. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

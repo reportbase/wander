@@ -1441,4 +1441,13 @@ Predictions first.
   - It sits below the leading form by a lower-order term (K = 256: 0.361 against 0.602), which shrinks from 10⁷ to 10⁸
     (gap 0.329 to 0.241).
   - H5 was killed by the control's band: one random draw scatters by √(4/K).
-- A reproduction (Fermat; Hecke 1918; Rudnick and Waxman 2019).
+- **Run 3** (17 Dec 2026, Tom: "plan and run GPD run 3"): **J1, J2, J3, J5, J6 not killed; J4 killed**.
+  - Five counts on run 2's words to 10⁸, with 200 control draws.
+  - The weighted count with powers, the form RW's Conjecture 5.1 is stated for, sits under the leading form as the
+    plain count does (0.357 against 0.602 at K = 256). The offset is the conjecture's own lower-order term, about
+    −4.5/ln X, not the plain count's conversion. The powers change the ratio by 0.001.
+  - J4's sign was reversed. The inert primes at angle 0 fill the hole the split primes leave by the axis (RW Lemma
+    2.1), so taking them out raises the variance. This is the same as run 1's slot beside home.
+  - Every K from 16 to 1,024 at both X lies below chance's 2.5% point.
+- A reproduction (Fermat; Hecke 1918; Rudnick and Waxman 2019). The lower-order term is measured, not explained, and
+  kept (R1599).

@@ -2736,7 +2736,10 @@ Gaussian primes' bytes, and every 12-bit word to norm 10⁷, equals the angle's 
 equal-heat slots as Hecke's theorem says (the largest deviation falling 0.438, 0.167, 0.054 to 10⁷), and more evenly
 than chance: on 5.76 million prime ideals to 10⁸ the variance over the mean rises as ln K, at slope 0.092 against
 Rudnick and Waxman's 2/ln X = 0.109, below their conjecture's leading form by a term that shrinks as X grows. A
-reproduction; the conjecture is theirs, met here by exact integer words.
+reproduction; the conjecture is theirs, met here by exact integer words. The gap is the conjecture's own (GPD run 3):
+the weighted count their random-matrix model speaks of shares it (0.357 against 0.602 at K = 256), a lower-order term
+of about −4.5/ln X, measured and not explained; with 200 control draws every K lies below chance's 2.5% point; and the
+inert primes, all at angle 0, fill the hole the split primes leave by the axis.
 
 ### 13.2 The seams found
 
