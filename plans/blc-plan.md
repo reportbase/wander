@@ -861,3 +861,53 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
   - **What it shows.** Purity's losses are the band's, not a naming difference with HR: a run 12 would mend the
     edge, not the comparison. Half the extras in FoF 2383 and OC 0470 lie inside D/2, nearer the members; whether
     some are cluster stars HR left out (fainter, or poorer astrometry) was not checked.
+
+- **Run 12's prediction, the field's level read beside the cluster in parallax** (written 17 Dec 2026 after the
+  check on run 11's extra stars and before any script for it was run or any star of its new cones fetched; Tom:
+  "yes", to "Should I write and run BLC run 12 with a tighter band edge, or close BLC?"). One step of run 11's route
+  changes, the background the band's edge is read against; everything else is `route11`'s text.
+  - **Why.** After run 11, 653 of the 655 stars it took in beyond HR's members were field, at three to four times the
+    members' distance from the motion's pivot: the band ran on because the field near a cluster's motion is denser
+    than the mean level of rings 64 to 255, which is one number over the whole disc.
+  - **The rule.** The field's shape is read from stars that share the cluster's sky and nearly its distance but not
+    its parallax slots: the sidebands, ϖ > 0 with 3 ≤ |P6 − p6| ≤ 5 (the six 6-read slots just outside the bound of
+    ±2), within R/2 and d < d50, counted in the same 256 rings (sb_j). Their level is set to the bound's own on the
+    outer rings: s = Σ rn_j / Σ sb_j over rings 64 to 255, and B_j = s·(sb_0 + … + sb_j), the field expected in rings 0
+    to j with the shape it has near the cluster's motion. Z_j = (C_j − B_j)/√(C_j + B_j), J = 1 + the first j where it
+    is greatest, as run 11. Where the sidebands hold no star in rings 64 to 255, B_j is run 11's, (j + 1)·F. Like the
+    parallax's read, the contrast is with the neighbouring slots.
+  - **Part A, the thirty-one clusters already seen** (runs 2 to 11, the same cones, sha256 checked): N1 to N4 as L1
+    to L4. Kills KN1x to KN4x with each cluster's letter (a to y, A to F): 124 in all. Not evidence.
+  - **Prediction, part A: 17 of 124 killed.** N1 is run 9's first read: KN1l, KN1n, KN1o, KN1x. Lost before the
+    band, as before: KN2k, KN3k, KN4k, KN2n, KN3n, KN4n, KN2o, KN3o. Purity under 90% where the extras sit near the
+    core or a group shares the cluster's motion and distance: KN3m (NGC 1980), KN3q (HSC 2636), KN3y (NGC 2451B, 86%
+    even at run 9's narrow band), KN3E (FoF 2383) and KN3F (OC 0470), half of whose extras lay inside D/2. Mended:
+    alpha Persei, IC 2391, Ruprecht 147, NGC 6633 and UPK 545 back over 90% pure (KN3s, KN3b, KN3i, KN3j, KN3A not
+    killed), and every recovery run 11 brought over 90% kept there.
+  - **Expected strains, written before (not kills).** A cluster's own stars whose parallaxes scatter past the bound
+    fall in the sidebands near the pivot and raise B where the members are: the band may stop short in a far cluster
+    or a nearby wide one (M67 at 1.15 mas, KN2h; the Pleiades and Praesepe, whose sidebands lie at the address's top
+    end). Alessi 34 and Mamajek 4, mended by run 11, may lose members again (KN2u, KN2x).
+  - **Part B, blind: six clusters no run has seen, by run 10's rule set before looking at any star** (open, N ≥ 150,
+    |b| ≥ 5°, 2 < ϖ < 5 mas, not among the thirty-one; the six richest; fifty-five rows qualify). Cones, checks and
+    member lists as run 11's (`runs/blc/fetch12.py`).
+
+  | Cluster | Centre (RA, Dec) | b | Radius | HR mean (μα*, μδ) | HR ϖ | 4.74·|μ|/ϖ | HR N | r50 |
+  | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+  | OC 0450 | 118.138°, −42.432° | −7.7° | 2.07° | (−11.398, +4.659) | 3.051 | 19.13 km/s | 398 | 3.14° |
+  | CWNU 1044 | 129.930°, −51.859° | −6.2° | 1.84° | (−11.640, +9.761) | 2.706 | 26.61 km/s | 377 | 2.30° |
+  | Alessi 24 | 260.978°, −62.818° | −14.7° | 1.39° | (−0.430, −8.963) | 2.042 | 20.83 km/s | 371 | 0.41° |
+  | Pozzo 1 | 122.375°, −47.354° | −7.7° | 1.93° | (−6.364, +9.437) | 2.847 | 18.95 km/s | 365 | 0.42° |
+  | Teutsch 35 | 294.084°, +35.708° | +7.2° | 1.36° | (−0.630, −2.477) | 2.000 | 6.06 km/s | 337 | 0.52° |
+  | CWNU 1024 | 104.286°, −27.392° | −11.0° | 1.70° | (−5.545, +6.018) | 2.495 | 15.54 km/s | 336 | 1.93° |
+
+  - **O1 to O4**, for each: as N1 to N4. Kills KO1x to KO4x, x = G (OC 0450), H (CWNU 1044), I (Alessi 24), J (Pozzo
+    1), K (Teutsch 35), L (CWNU 1024): 24 in all. This part is the evidence; the route is frozen at this commit.
+  - **Prediction, part B: 1 of 24 killed, KO3K.** Teutsch 35 moves at 2.6 mas/yr, inside the field's own peak of
+    motion, where the field outnumbers a poor cluster in every ring and any band takes it in (NGC 1980, NGC 6633 and
+    Collinder 69 were the slow ones before). The three spread past their cones (OC 0450, CWNU 1044 and CWNU 1024, r50
+    1.9° to 3.1°) are predicted found and recovered as UPK 545 was.
+  - **Expected strains, written before (not kills).** Pozzo 1 lies in Vela with NGC 2547 and Gulliver 9 and the Vela
+    OB2 groups at like distances and motions (KO1J, KO3J). OC 0450's members are spread over more than its whole cone
+    (r50 3.14° against R 2.07°), so few stand within R/2 (KO1G, KO2G).
+  - **Reported:** as run 11's, with s, the sidebands' rings and B_J.
