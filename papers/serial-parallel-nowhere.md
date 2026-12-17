@@ -8730,6 +8730,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   synthesizing. Who holds a write stays open. In *Reads and Writes* "Two kinds of synthesis" after "Writes are
   parallax", R1660's paragraph and "Three levels" amended, a status row; the physics paper §13.1; essay 42 §7 and its
   header; essay 37 §6; the essays' README and `essays.html`; CLAUDE.md a new rule and R1660's and R1640's lines revised.
+- **R1668** (17 Dec 2026; Tom: "write the stock-take page and the band rule"): a band on a statistic of draws is sized
+  from whole samples of the data's size simulated from the stated model, run before the data are read, never from one
+  sample's resampling alone. The simulation goes in the plan with the prediction, and its spread sets the band. Why:
+  six kills from one mistake (GPD runs 1, 2, 5, 7; CRS run 2; XTL run 1), a mean of draws, a variance ratio or a
+  coverage banded by the spread inside one sample's bootstrap, or by a guess. XTL's was the sharpest: ten bootstraps of
+  271 events put a variance ratio's standard error at 0.010, its spread across samples of 271 being 0.21. In
+  `plans/stock-take-dec-2026.md` (the stock-take that gathered it) and CLAUDE.md.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -9099,6 +9106,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   varies from sample to sample with sd 0.21 (100 simulated samples): the sixth band set without the draws' real spread,
   and the median's bootstrap known to be unsteady (Hall and Martin 1988). A reproduction of the route on the quantity
   that carries σ_p-air, not of the cross-section. No new rule. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §59, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
+- **The stock-take of 17 December** (Tom: "write the stock-take page and the band rule"; `plans/stock-take-dec-2026.md`).
+  After AUG, CRS runs 1 to 3 and XTL, every run sorted by what happened. The read won at a measured size in three kinds
+  of situation only: where the carried route must declare what it does not know (SPX's priors, HMD's and KNV's quoted
+  σ), where the sample is contaminated (CPV, HMD), and where the arithmetic is the question (CBU, HPX, DRN, GPD). It
+  matched or paid wherever the law is clean and fully specified (AUG, CRS, XTL, ZBW, OBC, the gravity line), the last
+  six runs all of that kind, reproductions by design. Aim: published values scored against later ones in a second
+  field (CODATA's adjustments, exoplanet masses), a dwarf galaxy's dispersion from few stars with binaries and
+  foreground, parallaxes where a prior is customary. The band rule, R1668.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
