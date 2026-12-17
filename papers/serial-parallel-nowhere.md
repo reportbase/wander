@@ -9007,6 +9007,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   A reproduction of what the model says; the bound a control. No new rule. A standing lesson, broken a fourth time:
   a band on a mean of draws is set from the draws' own spread. Carried out 17 Dec (Tom: "Update the papers and essays
   and merge"): runs §56, part 1, the physics paper §13.1, essay 42 §7, the README and `essays.html`.
+- **GPD: the literature on the floor** (17 Dec 2026; Tom: "yes proceed"; `plans/gpd-plan.md`, "After run 7"). Three
+  sources, read against runs 5 to 7:
+  - Rudnick and Waxman §2.2: the smallest prime-angle gap is about 1/x, against 1/N² at random.
+  - Chen et al., "A Refined Conjecture for the Variance of Gaussian Primes Across Sectors" (arXiv:1901.07386): for
+    1/2 < λ < 1 the variance has no K in it and a lower-order constant over log X. Run 6's floor has that form (flat
+    in K at λ 0.61 to 0.79, shortfall × ln X about constant); the constant for our statistic was not worked out.
+  - joe-meyer/primes-research (GitHub, unrefereed, Dec 2026): the same plateau, 0.87 to 0.90 at 10⁸ to 10¹⁰ (0.883 at
+    10⁹; run 6's form gives 0.88), the same floor for independent selection, and sieve models reproducing the plateau.
+  Correction to run 7's record: "as RW's model says through the Hecke zeros" went too far. The form is Chen et al.'s
+  lower-order term, the mechanism the sieve (no small factor, set by congruences on the lattice), and the bound is
+  stated in joe-meyer's report. Nothing in runs 5 to 7 is new; they reproduce the floor exactly and add a control. The
+  papers' wording of run 7 (runs §56, part 1, the physics paper §13.1) carries the overreach until corrected. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

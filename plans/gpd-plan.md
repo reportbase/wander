@@ -681,3 +681,32 @@ from any set of directions at all, is as even as the primes. Which numbers are p
 angles fall: the primes avoid one another in angle at short range. This is what Rudnick and Waxman's model says through
 the zeros of Hecke L-functions, measured here at short range. Whether this short-range shortfall is stated in the
 literature was not searched; it is recorded where it fell.
+
+### After run 7: the literature on the floor (searched 17 December 2026; Tom: "yes proceed", to searching for the short-range shortfall)
+
+What was found, read against runs 5 to 7:
+- **Rudnick and Waxman, §2.2** (arXiv:1705.07498): the smallest gap between the prime angles to norm x is about 1/x,
+  against about 1/N² for N random angles. The repulsion at the finest scale is stated there.
+- **Chen, Kim, Lichtman, Miller, Shubina, Sweitzer, Waxman, Winsor and Yang**, "A Refined Conjecture for the Variance of
+  Gaussian Primes Across Sectors" (arXiv:1901.07386; Experimental Mathematics, DOI 10.1080/10586458.2020.1753598). From
+  the ratios conjecture for Hecke L-functions, for smooth sectors and counts weighted by Λ, with K = X^λ: for
+  1/2 < λ < 1, Var(ψ)/(C_f X^{1−λ}) = C_Φ log X + Δ_Φ + O(X^{−ε}) (their Conjecture 1.2), with no K in it; a second
+  bifurcation at λ = 1, where the constant changes (their Theorem 1.1, unconditional for λ > 1). Divided by the mean,
+  that is a ratio flat in K with a lower-order constant over log X. Run 6's floor has that form: flat in K across a
+  factor of 17 at 10⁷ (λ from 0.61 to 0.79), its shortfall times ln X about constant (2.5 to 2.9). The constant for
+  our statistic (sharp windows, unweighted, the inert primes left out) was not worked out, so this is a match of
+  form, not of number.
+- **joe-meyer/primes-research** (GitHub, unrefereed, December 2026; MIT code, CC BY 4.0 text): the same small-arc
+  plateau, Var/mean 0.87 to 0.90, at X = 10⁸ to 10¹⁰ (0.883 for Z[i] at 10⁹), inert primes left out, every window
+  position. Run 6's shortfall times ln X (about 2.5) gives 0.88 at 10⁹: the two agree. It states the same floor for
+  independent selection that run 7 worked out, and notes that it says nothing of correlated selection. Its 2D Granville
+  sieve models (numbers with a small prime factor, up to z, removed) reproduce the plateau, z = 1,000 most closely.
+  It calls the plateau "a lattice effect".
+
+**What this changes.** Run 7's record said the short-range shortfall is "what Rudnick and Waxman's model says through
+the zeros of Hecke L-functions, measured at short range". That went too far. The form is Chen et al.'s lower-order
+term. The mechanism others reproduce is the sieve: being prime means having no small factor, and that is set by
+congruences on the lattice, which tie selection to position. A random thinning has no such tie. Run 7's bound is
+stated in joe-meyer's report, so it is not new. The floor's existence and its 1/ln X form are known in the literature
+(Chen et al. in form, joe-meyer in number); runs 5 to 7 reproduce them with exact words and add a control. Nothing
+here is new.
