@@ -311,7 +311,9 @@ a century ago, and more evenly than raisins dropped at random would: at every wi
 vary less than chance allows, by the amount Rudnick and Waxman's conjecture says, a little less still at these sizes,
 the difference shrinking as the primes grow. That little extra belongs to the conjecture's own count, not to how the
 primes were tallied, and the primes that are not sums of two squares, standing on the axis, fill exactly the gap the
-others leave beside it.
+others leave beside it. Nor is the evenness the grid's. Every whole-number direction together is more even still, but
+pick the same number of them at random and the order is gone, as even as raisins dropped by chance; the primes, picked
+by being prime, keep it.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
