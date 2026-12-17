@@ -9406,6 +9406,24 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   kept as said. Essay 37's added note reworded the same way. Essay 42 §7: a paragraph after the baker's settings quoting
   R1669's two remarks, and the section's fence now calls K the thing's own capacity. Both essay summaries: R1663's
   clause reworded and an R1669 clause added. No number changed; no run.
+- **The strong form searched** (17 Dec 2026; Tom, after the locked pivot and the sweep between two picked points: "thats
+  why the connection to primes is so important, my guess is that there may be a forcing statement in the somewhere",
+  then "do the search for the strong form", then "yes, record the search and update the papers"). The strong form asked:
+  is the Cauchy the unique law making prime-generated halving even at every depth? Split in two. Even at every depth
+  under halving forces nothing: equal heat presupposes the weight, and the doubling w ↦ w² keeps many laws. Invariance
+  under a prime's turn forces it: a Gaussian prime's slope b/a is rational, not 0 or ±1, so its angle is an irrational
+  multiple of π (Niven); tangent addition by it is an irrational rotation, uniquely ergodic, Haar its one invariant law
+  (Weyl, Kronecker); Haar through the Cayley map is the Cauchy (Knight 1976, Letac 1977). Hence: the Cauchy is the only
+  law on slopes unchanged by tangent addition of one fixed rational slope other than 0 and ±1. Four searches (Cauchy and
+  the Cayley map on rational points; Gaussian prime slopes and the Cauchy; invariant measures under Pythagorean
+  rotations; the Cauchy invariant under one tangent addition) found every piece (Rudnick and Waxman arXiv:1705.07498
+  give the slope b/a = tan θ; Benoist and Quint on stationary measures; the Cayley pushforward of Haar,
+  arXiv:1604.06934) and not the statement in slopes; the assembly ours as far as searched (R1619). No prime is needed:
+  any exact pick at a locked pivot forces the stage; the primes generate every rational turn and fill the law (Hecke;
+  Rudnick and Waxman; GPD). R1646's premise is made smaller, not removed: uniqueness over smooth densities (Chin, Jung
+  and Markowsky) becomes invariance under one exact pick's turn, the invariance assumed. The locked pivot and the sweep
+  between picks were discussed, not ruled. Carried into the physics paper (beside CBU's uniqueness), part 1 (R1646's
+  paragraph and a status row), essay 42 §4 and both summaries. No run, no new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
