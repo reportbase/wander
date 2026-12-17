@@ -1892,3 +1892,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   stock-take (runs §60 to §69, BLC runs 7 to 12, TRC) by won, matched and lost; the pattern checked; each open
   question of the core scored on whether a test could decide it; where the work goes next. SPN "Stock-take 2"; a line
   under the first stock-take's "After".
+  17 Dec 2026 (Tom: "Consolidate part 1 and §13"): the physics paper's §13.5, "Where the read wins, measured, and what
+  stays a reading", gathers the two stock-takes; part 1 carries it in brief ("Where the read wins, measured, and only
+  there"; "What stays a reading") and in the abstract's last sentence. SPN "Part 1 and §13 consolidated".

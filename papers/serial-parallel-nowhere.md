@@ -9363,6 +9363,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   series; whether anything is ever erased is open (R1607, R1620, R1664). Part A gathers what is measured in three layers,
   capacity (BIT, WRI, DGT, BYS, CRS 2, KAL), the price of a bit (AUG, CRS 1, XTL, BTL) and entropy per pass (OBP, CBU,
   CNS, FDD, FDC, GRC), each with its classical source; the assembly is the claim. No new rule. Carried out 17 Dec 2026 (Tom: "yes", to carrying Part B into part 1 and essay 42): part 1's paragraph "Where letting go costs, and why the Cauchy's record cannot be shortened" and its status row, essay 42's Landauer item and a §7 paragraph, the README and `essays.html`.
+- **Part 1 and §13 consolidated** (17 Dec 2026; Tom: "Consolidate part 1 and §13", after stock-take 2). *Reads and
+  Writes in Physics* gains §13.5, "Where the read wins, measured, and what stays a reading": the three conditions in one
+  table with their measured cases, where the carried route matched or won, the conditions' common source (no total, mean
+  or declared V, K geometry) and the open core questions held as readings (what sets K, energy not at a point, how much
+  of V is counted, facts relative to an observer, the weight on the sweep); §13.4's estimation bullet points to it. Part
+  1 gains the same in brief in "The thesis met, the DHV's flaws, where the SHV is preferred", and one sentence closing
+  the abstract. Nothing cut; no new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

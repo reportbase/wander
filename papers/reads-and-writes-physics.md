@@ -3165,7 +3165,7 @@ weight; it ties everywhere else checked, but for one number that favours the DHV
   against 13 in the half-slope chart, which needs no call (OCT): calls against nodes, a trade. [simulation, exact]
 - **Estimating from heavy-tailed or directional data.** The median at the corner holds where the carried mean fails
   (SHS, PLX, R1609); a direction taken from two parts carries the turn's weight (FWD, on LIGO and KiDS). The right
-  estimator, not only an equivalent one. [exact, data]
+  estimator, not only an equivalent one; where it wins on data, and only there, is in §13.5. [exact, data]
 - **Deriving the even weight on directions.** Tangent addition and its small turn give the heat with no constant; π enters
   only when a total is declared (RCP, R1601, R1602). A preferred derivation path in the strict sense: it shows where π
   comes from, which the angle's route hides. [exact]
@@ -3385,6 +3385,45 @@ Sedgwick's. Not found: the assembly, one declaration that starts a read (the thu
 Cauchy), joins the reads into a figure when carried, and is what V = H names when the figure is held; nor the factor
 V*/H as that declaration's only cost. Claimed as the assembly only (R1619), and as far as searched: six searches,
 summaries read, no paper read in full.
+
+
+### 13.5 Where the read wins, measured, and what stays a reading
+
+Two stock-takes sorted every run with a number against the carried route (`plans/stock-take-dec-2026.md`, after AUG,
+CRS and XTL; `plans/stock-take-2-dec-2026.md`, after FPK). The second checked the first's pattern on the runs aimed by
+it and found nothing outside it. The read does better, at a measured size, in three conditions and only there.
+
+| Condition | Why the read holds | Measured |
+| --- | --- | --- |
+| The carried route declares what it cannot check (a prior, every quoted σ) | the read declares nothing, so a wrong declaration cannot move it; it has no total to complete (R1607) | SPX; GCP: the read's interval 66.6–69.3% at every fractional error in 32 globular clusters, the prior's 6.7% past f = 5; HMD; KNV's intervals; CCV: 0.848 against 0.751 nominal, the weighted mean 0.370, Birge-scaled 0.478 |
+| The sample is contaminated (field stars, stray entries, foreground) | the median and the votes have bounded influence, the mean none | CPV: 0.74° at a tenth of field stars against least squares' 17.65°; HMD; DSV: the quartiles 7–10% off with a tenth foreground, the likelihood 66–73%; EXM: beyond 3σ the median nearer in 14 of 20 |
+| The arithmetic is the question | a read's operations close without π, root or transcendental call (R1602) | CBU, HPX (3 to 4 bits deeper in float64); DRN, PSV, VSK (no call a step); the dial in six rings, every slot exact in integers (GPD, EIS, CLS, RQF, CUB, TRC) |
+
+Where the errors are honest, the sample clean and the law fully specified, the carried route matched or won, as it
+must where the likelihood is efficient by theorem: the bit's price (AUG, CRS, XTL), the point estimate (KNV), the
+exoplanets' core (EXM), a dispersion on clean members (DSV), a prior whose length lies near the truth (OCB: 74–79%
+against the read's 68–71%). The read pays in width where it holds its rate (CCV, 3.5 to 9.3 times). GCP and OCB are
+the cleanest pair: one design, the read's coverage 67–71% in halo and disc alike, the prior's 7% to 79% by where its
+length lies, which one star cannot tell. Each win is classical in its theory (Neyman; Huber's robustness; Wildberger's
+π-free arithmetic): the series' part is that all three follow from one thing, the read's having no total, mean or
+declared V (K geometry, R1658). Kind # is empty, and by R1652 is expected to stay so: the premises are shared.
+
+**What stays a reading.** Each open question of the core was asked whether any test could tell the framing from the
+usual physics (stock-take 2). None could; each is held as a reading, named here so that a later test can change it.
+- **What sets K for a thing** (R1659). Two routes tried: a thing's parts, its faces summed, keep the binomial's bits
+  (KMS, shot noise reproduced); a cavity's finesse is K, step and reach tied by 1 + (2𝓕/π)² exactly (FPK), but the
+  measured cavity was a wedge and the routes parted. Any data test found reproduces the play's physics. Held by logic
+  for now (Tom: "inferring k through logic is fine for now").
+- **Energy not at a point** (R1607): a reading inside the quasi-local debate of general relativity; no measurement
+  separates its readings.
+- **How much of V is counted** (R1608): the read's ln V, the holographic bound's area, ordinary matter's volume, kept
+  apart; no data in reach.
+- **Facts relative to an observer**: the SHV's reads, one standpoint each, against the DHV's one frame; a construction
+  could put it to Frauchiger and Renner's setup, exact, but not a measurement.
+- **The weight on the sweep** (SPN §14): settled as far as data reach (FWD, ISO on LIGO and KiDS); further fields
+  would repeat it.
+
+[data: the runs named; reading: the conditions' common source and the items above]
 
 ## Code and data
 
