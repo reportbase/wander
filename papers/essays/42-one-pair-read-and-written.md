@@ -313,7 +313,9 @@ the difference shrinking as the primes grow. That little extra belongs to the co
 primes were tallied, and the primes that are not sums of two squares, standing on the axis, fill exactly the gap the
 others leave beside it. Nor is the evenness the grid's. Every whole-number direction together is more even still, but
 pick the same number of them at random and the order is gone, as even as raisins dropped by chance; the primes, picked
-by being prime, keep it.
+by being prime, keep it. How fine the slots must be before the primes are no more even than chance was not found:
+at 16,384 slots they are still about a fifth more even, even where the slots are far finer than the conjecture's
+switch, and where this series guessed the switch would sit, the slot as narrow as the gap beside the axis, it does not.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
