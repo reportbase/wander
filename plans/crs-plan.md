@@ -40,8 +40,8 @@ repo. θ < 60°, each `id` once, `sd_energy` in EeV. Known before these predicti
 - Per window: N, the likelihood's α and γ (a root by bisection), the bit's α and γ, 2,000 bootstrap resamples for each
   route's σ and for their difference, and the variance ratio.
 - The breaks by bits: γ_bit in W1, W2, W3; differences with σ in quadrature (the windows share no event).
-- Reported, not predicted: the bits' γ in octave windows from 3 to 96 EeV; W4 = [46, ∞) by the untruncated bit (share
-  above √2·46 ... reported only, too few events); a single power law fitted over 3–46 EeV by both routes, the break
+- Reported, not predicted: the bits' γ in octave windows from 3 to 96 EeV; W4 = [46, ∞) by the untruncated bit (the share
+  above 92 EeV is 2^−α; reported only, too few events); a single power law fitted over 3–46 EeV by both routes, the break
   ignored, to show what each route makes of a law that is not one.
 - Simplifications, named: no unfolding of the energy resolution (about 10 to 16 % here, which steepens or flattens raw
   counts near a break by a few hundredths in γ); the energy scale's 14 % systematic moves the breaks' places, not the
