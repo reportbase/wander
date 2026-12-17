@@ -1641,6 +1641,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
   must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
   next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- `plans/cls-plan.md`, `runs/cls/` (17 Dec 2026; Tom: "plan and run the class-number-2 test"): CLS, the dial on Z[√−5]
+  (class number 2), the non-principal class met through 𝔞 = (2, 1 + √−5). `bands.py` sizes the bands from the counts by
+  residue (R1668, `bands.txt`); `cls.py` (about 3 minutes, four processes) writes both classes' words to 10⁸ and checks
+  them; `after1.py` finds the principal class's hole by the axis. Run 1: none killed. SPN "CLS run 1". No page.
 - `plans/eis-plan.md`, `runs/eis/` (17 Dec 2026; Tom: "plan and run the Eisenstein dial"): EIS, GPD's dial on the
   Eisenstein integers (the hexagonal lattice): the read b against a − b, the handover squaring with the unit −ω turning
   the upper half back. `eis.py` (about 2.5 minutes, four processes, gmpy2 and mpmath) writes every split prime ideal to

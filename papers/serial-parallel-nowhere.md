@@ -9150,6 +9150,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   exactness is the ring's, not the square lattice's; the stage on a lattice is the reciprocal of its norm form. No new rule.
   Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §62, part 1, the physics paper §13.1
   and §13.2, essay 42 §7, the README and `essays.html`.
+- **CLS run 1** (17 Dec 2026; Tom: "plan and run the class-number-2 test"; `plans/cls-plan.md`, `runs/cls/`). None
+  killed. The dial on Z[√−5], class number 2: principal primes a² + 5b² as points, non-principal ones met through the
+  fixed ideal 𝔞 = (2, 1 + √−5) as (2x + y) + y√−5 of norm 2p; the bit u < 0 on the half turn, the handover squaring and
+  the unit −1. Every word exact for 2.88 million points to 10⁸ (C1), no edge possible (α/ᾱ a root of unity only for
+  ±1); one squaring takes a non-principal point to twice an element of norm p² (C3). The stage in the plane's ratio is
+  1/(1 + 5s²) for both classes: the median 0.4473 and 0.4471 at the irrational corner 1/√5, which no symmetry fixes
+  (C5). Each class below chance (C6). Fell out: the principal class carries the axis's hole (slot 0 at −4.33σ), the
+  inert primes being principal; the non-principal class has none. A reproduction (Hecke; Lagrange, Gauss; Rudnick and
+  Waxman's Lemma 2.1). No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

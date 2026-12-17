@@ -1,0 +1,16 @@
+principal (p = 1, 9 mod 20)
+  X=1e+07: 165940 primes, so 165940 quadrant points and 331880 ideals in the half turn
+   Var/mean control 2.5%: K=16 0.339  K=32 0.508  K=64 0.704  K=128 0.756  K=256 0.826  K=512 0.848  K=1024 0.895
+  X=1e+08: 1440104 primes, so 1440104 quadrant points and 2880208 ideals in the half turn
+   Var/mean control 2.5%: K=16 0.386  K=32 0.490  K=64 0.642  K=128 0.724  K=256 0.791  K=512 0.869  K=1024 0.906
+   lower quartile of s: heat value 0.185242; control 0.5% 0.184473, 99.5% 0.186007
+   median of s: heat value 0.447214; control 0.5% 0.445710, 99.5% 0.448740
+   share with u^2 > 5 v^2: control 0.5% 0.49892, 99.5% 0.50107
+non-principal (p = 3, 7 mod 20)
+  X=1e+07: 166202 primes, so 166202 quadrant points and 332404 ideals in the half turn
+   Var/mean control 2.5%: K=16 0.378  K=32 0.505  K=64 0.642  K=128 0.734  K=256 0.813  K=512 0.879  K=1024 0.892
+  X=1e+08: 1440570 primes, so 1440570 quadrant points and 2881140 ideals in the half turn
+   Var/mean control 2.5%: K=16 0.350  K=32 0.515  K=64 0.664  K=128 0.759  K=256 0.804  K=512 0.840  K=1024 0.895
+   lower quartile of s: heat value 0.185242; control 0.5% 0.184476, 99.5% 0.186010
+   median of s: heat value 0.447214; control 0.5% 0.445717, 99.5% 0.448710
+   share with u^2 > 5 v^2: control 0.5% 0.49893, 99.5% 0.50108
