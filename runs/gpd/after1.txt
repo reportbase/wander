@@ -1,0 +1,7 @@
+mirror: c[j] == c[255-j] for every j: True
+first octant: N=332180, 128 slots, chi2 53.3 on 127 dof; upper p 1.0000; lower p (this even or more) 9.43e-10
+variance of counts / Poisson: 0.416
+  X=100000: variance / Poisson 0.622
+  X=1000000: variance / Poisson 0.540
+slot 0 z -2.73; chance that the largest |z| of 128 Poisson slots exceeds 2.73: 0.56; that it exceeds G2's 5% (z 2.55): 0.75
+inert primes p = 3 mod 4 with p^2 <= X (Gaussian primes on the axis, angle 0): 225; slot 0 with them, z 1.65

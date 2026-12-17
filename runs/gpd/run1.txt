@@ -1,0 +1,21 @@
+Gaussian primes in the open first quadrant, norm <= 10000000: 664360 (primes p = 1 mod 4 up to X: 332180, twice that 664360)
+sieve and pairs: 0.4 s
+the dial: 3.9 s for 664360 bytes; largest integer after the eighth handover 2977 bits; no edge met
+the angle, float64: 0.013 s (vectorized); disagreements with the dial: 0
+the angle, 60 digits: 6.9 s; disagreements with the dial: 0
+
+THE SLOTS
+X=   100000: N=   9566, per slot     37.4, max |dev|/e 0.4380 (Poisson sd/e 0.1636), chi2   159.3 (dof 255), p 1, shortfall 1.216e-02 bits, Miller 1.923e-02
+X=  1000000: N=  78350, per slot    306.1, max |dev|/e 0.1668 (Poisson sd/e 0.0572), chi2   138.3 (dof 255), p 1, shortfall 1.285e-03 bits, Miller 2.348e-03
+X= 10000000: N= 664360, per slot   2595.2, max |dev|/e 0.0536 (Poisson sd/e 0.0196), chi2   106.5 (dof 255), p 1, shortfall 1.159e-04 bits, Miller 2.769e-04
+share of ones, bits 1..8: 0.50000 0.50000 0.50000 0.50000 0.50000 0.50000 0.50000 0.50000
+slot z-scores at X=1e7: sd 0.645, min -2.73 (slot 0), max 1.53 (slot 14)
+first eight slots (near home) z: -2.73 -0.85 0.63 0.43 -0.00 -0.77 0.35 -0.65
+last eight slots (near the horizon) z: -0.65 0.35 -0.77 -0.00 0.43 0.63 -0.85 -2.73
+
+VERDICTS
+G1: dial = 60-digit angle for every prime, no edge: held
+G2: max |dev|/e at 1e7 = 0.0536 < 0.05: KILLED
+G3: max dev falls 0.4380 > 0.1668 > 0.0536: held
+G4: chi2 p at 1e7 = 1 > 0.001: held
+G5: float64 disagreements 0 < 10: held
