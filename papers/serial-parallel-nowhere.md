@@ -8907,7 +8907,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - The exchange mirrors every byte, so the 256 slots are 128 independent ones.
   - Fell out: the primes are more even than chance (variance 0.42 of Poisson's at 10⁷, falling with X; chance this even
     9·10⁻¹⁰), the sub-Poisson sector variance Rudnick and Waxman study, not checked against their formula.
-  A reproduction (Fermat; Hecke 1918). Not yet in the papers. No new rule.
+  A reproduction (Fermat; Hecke 1918). Carried out with run 2, below. No new rule.
 - **GPD run 2** (17 Dec 2026; Tom: "plan and run the Rudnick Waxman test"; `plans/gpd-plan.md`, `runs/gpd/gpd2.py`,
   `run2.txt`). H1 to H4 and H6 not killed; H5 killed.
   - Rudnick and Waxman's Conjecture 1.2 (arXiv:1705.07498): below K ≈ √N the variance over the mean is
@@ -8917,7 +8917,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - Var/mean rises with ln K, slope 0.092 against RW's 2/ln X = 0.109. It stays below 0.55 for every K up to 1,024.
   - It sits below the leading form by a lower-order term (K = 256: 0.361 against 0.602), which shrinks from 10⁷ to 10⁸.
   - H5 was killed by my control band: one random draw's variance scatters by √(4/K), which the band ignored.
-  A reproduction (Rudnick and Waxman 2019). Not yet in the papers. No new rule.
+  A reproduction (Rudnick and Waxman 2019). Carried out 17 Dec (Tom: "Update the papers and essays and merge"): runs
+  §56, part 1, the physics paper §13, essay 42. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

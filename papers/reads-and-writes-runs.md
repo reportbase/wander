@@ -1413,3 +1413,32 @@ written before the stars were fetched.
   - With Γ left free, the fit cannot part width from blur (Γ 3.77 ± 0.35, σ 0.66 ± 0.42). The split needs the Gaussian
     declared and Γ put in.
   - A reproduction (the Z's mass from CMS dimuons; Breit and Wigner 1936; Voigt 1912).
+
+## 56. The Gaussian primes on the dial (GPD runs 1 and 2)
+
+`plans/gpd-plan.md`, `runs/gpd/gpd.py`, `gpd2.py`, `after1.py`, `run1.txt`, `run2.txt`; SPN "GPD run 1", "GPD run 2".
+Predictions first.
+
+- **The dial in integers.** On a rational slope b/a the dial is the Gaussian integer a + bi. The read is b ≥ a; the
+  handover squares a + bi, giving (a² − b², 2ab) below the corner and (2ab, b² − a²) at or above it. A byte comes from
+  eight sign tests and squarings, with no division, no root and no π.
+- **Run 1** (17 Dec 2026, Tom: "let's move to pure number theory", then "plan and run the primes on the dial"): **G1,
+  G3, G4, G5 not killed; G2 killed**.
+  - All 664,360 Gaussian primes of norm up to 10⁷ were written as bytes. Every byte equals the 60-digit angle's, and no
+    prime meets an edge (Niven).
+  - Hecke's evenness at the sizes measured: the largest slot's deviation falls 0.438, 0.167, 0.054 over 10⁵, 10⁶, 10⁷.
+  - G2's 5% was killed by the slot beside home at −2.73σ, beside the axis the open quadrant leaves out. The threshold
+    was too tight: chance alone passes it three times in four.
+  - The exchange s ↔ 1/s mirrors every byte, so there are 128 independent slots.
+  - Fell out: the primes are more even than chance, at 0.42 of Poisson's variance (chance this even 9·10⁻¹⁰).
+- **Run 2** (17 Dec 2026, Tom: "plan and run the Rudnick Waxman test"): **H1 to H4 and H6 not killed; H5 killed**.
+  - The test: Rudnick and Waxman's Conjecture 1.2 (arXiv:1705.07498) says that below K ≈ √N the variance over the mean
+    is min(1, 2 log K / log N).
+  - 5.76 million prime ideals of norm up to 10⁸, each split one given a 12-bit word in exact integers (every word up to
+    10⁷ matching the 50-digit angle), counted in windows moved over the 4,096 cells.
+  - Var/mean rises with ln K at slope 0.092, against 2/ln X = 0.109.
+  - It stays below 0.55 for every K up to 1,024, under √N = 2,400.
+  - It sits below the leading form by a lower-order term (K = 256: 0.361 against 0.602), which shrinks from 10⁷ to 10⁸
+    (gap 0.329 to 0.241).
+  - H5 was killed by the control's band: one random draw scatters by √(4/K).
+- A reproduction (Fermat; Hecke 1918; Rudnick and Waxman 2019).

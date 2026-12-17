@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW, XMT, ENS, PLM, BLC, HYC, CPV, OBC, KNV and ZBW runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW, XMT, ENS, PLM, BLC, HYC, CPV, OBC, KNV, ZBW and GPD runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -303,6 +303,13 @@ an event, is it more than the guess or less, lands on its peak 0.007 GeV from wh
 0.43 GeV low, together, from how that year's detector measured. The folds' spread is the particle's own width blurred
 by the detector; parting the two takes the blur declared, and the fit left to find both alone mistakes one for the
 other.
+
+And the folds are arithmetic (GPD). A slope that is a fraction b/a folds by squaring the whole number a + bi: the
+question is only which of a and b is bigger, and the fold multiplies. So the place a prime sits among 256 slots, or
+4,096, comes from whole-number sums alone. The primes that are sums of two squares spread over the slots as Hecke proved
+a century ago, and more evenly than raisins dropped at random would: at every width up to a thousand slots their counts
+vary less than chance allows, by the amount Rudnick and Waxman's conjecture says, a little less still at these sizes,
+the difference shrinking as the primes grow.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
