@@ -1394,6 +1394,11 @@ written before the stars were fetched.
   - The cost is purity: the band now runs wide where the field near the cluster's motion is denser than the rings'
     mean (a reading, not checked); alpha Persei, IC 2391, Ruprecht 147 and NGC 6633 fall just under 90%, NGC 2451B to
     68.38%. Purity 90% or more in 15 of 25 seen and 3 of 6 blind.
+  - After it, no prediction (Tom: "Run the check on who the extra stars are"; `blc11_extra.py`,
+    `run11-extra.txt`): in the eight cones under 90% pure, 653 of the 655 stars the route took in belong to no HR
+    cluster (2 to HSC 2156): field, not a neighbour HR names apart. They lie at three to four times the members'
+    distance from the motion's pivot, half or more past D/2, where almost no member lies: the band is several times
+    wider than the members, and purity's loss is its edge's.
 
 ## 51. The parallax index on an endless stream (ENS runs 1 to 4)
 
