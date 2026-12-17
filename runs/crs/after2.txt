@@ -1,0 +1,4 @@
+[3, 5): chi2(16 slots, 14 dof) 11.1; empirical ratio 0.753 (power law 0.738); var(ln E/E1) 0.0208 against the law's 0.0204
+[5, 13): chi2(16 slots, 14 dof) 19.9; empirical ratio 0.749 (power law 0.728); var(ln E/E1) 0.0700 against the law's 0.0681
+[13, 46): chi2(16 slots, 14 dof) 10.2; empirical ratio 0.694 (power law 0.681); var(ln E/E1) 0.0950 against the law's 0.0953
+[3, 5) K = 2 ratio over ten bootstraps: [0.747, 0.778, 0.723, 0.726, 0.738, 0.747, 0.752, 0.749, 0.757, 0.731]; mean 0.745, sd 0.016

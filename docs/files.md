@@ -1637,6 +1637,60 @@ tested on measured data or exact mathematics; pages and engine work only where t
   band-passed, lags 1 to 32: Van Vleck within 0.0038 of the full-resolution ρ, the sweeps' pivots within 0.0037, the two
   within 0.0006 of each other; none killed. SPN "OBC run 1". Not yet in the papers. No page.
 
+- `plans/stock-take-dec-2026.md` (17 Dec 2026; Tom: "write the stock-take page and the band rule"): every run sorted
+  into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
+  must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
+  next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- `plans/rqf-plan.md`, `runs/rqf/` (17 Dec 2026; Tom: "plan and run the real quadratic test"): RQF, the dial on Z[√2],
+  reading x = |α/α′| modulo the unit ε² by integer signs. `bands.py` sizes the bands from the count by residue (R1668,
+  `bands.txt`); `rqf.py` (about 10 minutes, four processes) writes every split prime ideal to 10⁸ and checks it;
+  `run1-slip.txt` the first execution, stopped on a ramified prime let in. Run 1: none killed; the primes spread as
+  dx/x. SPN "RQF run 1". No page.
+- `plans/cls-plan.md`, `runs/cls/` (17 Dec 2026; Tom: "plan and run the class-number-2 test"): CLS, the dial on Z[√−5]
+  (class number 2), the non-principal class met through 𝔞 = (2, 1 + √−5). `bands.py` sizes the bands from the counts by
+  residue (R1668, `bands.txt`); `cls.py` (about 3 minutes, four processes) writes both classes' words to 10⁸ and checks
+  them; `after1.py` finds the principal class's hole by the axis. Run 1: none killed. SPN "CLS run 1". No page. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §63, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
+- `plans/eis-plan.md`, `runs/eis/` (17 Dec 2026; Tom: "plan and run the Eisenstein dial"): EIS, GPD's dial on the
+  Eisenstein integers (the hexagonal lattice): the read b against a − b, the handover squaring with the unit −ω turning
+  the upper half back. `eis.py` (about 2.5 minutes, four processes, gmpy2 and mpmath) writes every split prime ideal to
+  norm 10⁸ as a 12-bit word and checks it, the bytes, the lattice ratio's quartiles and the variance against a control.
+  Run 1: none killed; the stage there is 1/(1 + s + s²). SPN "EIS run 1". No page. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §62, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
+- `plans/dsv-plan.md`, `runs/dsv/` (17 Dec 2026; Tom: "yes", to the dwarf-galaxy dispersion test): DSV, a dwarf
+  spheroidal's velocity dispersion from few single-epoch stars by the quartiles and by the plain likelihood (Walker et
+  al. 2009, VizieR J/AJ/137/3100, through the CfA mirror). `common.py` holds the two routes, `bands.py` the simulated
+  bands (R1668, `bands.txt`), `dsv.py` the run (it takes the stars' and epochs' files); `run1-slip.txt` the first
+  execution, which dropped single-epoch members. Run 1: D4 held, DK1, DK2, DK3 killed; the read wins where about a
+  tenth of the window is foreground. SPN "DSV run 1". No page. Data stays outside the repo. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §61, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
+- `plans/exm-plan.md`, `runs/exm/` (17 Dec 2026; Tom: "plan and run the exoplanet mass test"): EXM, KNV's design on
+  exoplanet masses (NASA Exoplanet Archive, table `ps`, true masses, planets with four or more solutions; the latest
+  scored against the older median and weighted mean). `design.py` builds the sample from the errors and dates alone and
+  simulates the bands (R1668), `bands.txt` its output; `exm.py` takes the masses' file. Run 1: EK1, EK2 killed (the
+  declared σ hold at their core), E3, E4 held (in the tail the median is nearer, 14 of 20, and the order's interval
+  keeps its band). SPN "EXM run 1". No page. Data stays outside the repo. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §60, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
+- `plans/xtl-plan.md`, `runs/xtl/` (17 Dec 2026; Tom: "plan and run the shower-depth tail test"): XTL, the tail of
+  the shower-depth distribution (Λ_η, which carries the proton–air cross-section) in the Auger open data's hybrid events
+  (the AUG file), by the likelihood and by one bit an event at a pivot moved to the tail's median. `xtl.py` takes the
+  file's path; `after1.py` tests why X2 missed. Run 1: the routes agree, the tail exponential, Λ 47.9 against Auger's
+  55.8; X2 killed by a band from the resampling's noise alone. SPN "XTL run 1". No page. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §59, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
+- `plans/crs-plan.md`, `runs/crs/` (17 Dec 2026; Tom: "plan and run the spectrum test"): CRS, the cosmic-ray energy
+  spectrum's index from the Auger open data (the AUG file), by the truncated likelihood and by one bit an event, above
+  the window's geometric middle or not. `crs.py` takes the file's path (`python -I runs/crs/crs.py FILE`). Run 1: none
+  killed; the routes agree within 1σ in Auger's three windows, the bit's price as the formula says (0.69 to 0.78), both
+  breaks seen by bits (5.4σ, 3.7σ). SPN "CRS run 1". Run 2 (17 Dec 2026, Tom: "plan and run the
+  K-slot test"): `crs2.py` reads the events in K slots equal in the ratio (K = 2 to 64) and fits the counts; the
+  variance ratio follows the grouped Fisher information worked out first (0.7 at one bit, 0.98 at three, 1 at six), K6
+  killed in one cell by a band too narrow (`after2.py`: ten fresh bootstraps, 0.745 ± 0.016). SPN "CRS run 2". Run 3 (17 Dec 2026, Tom: "plan and run
+  the blind run on SD750"): `crs3.py` takes the frozen routes to `dataSummarySD750.csv` (release 3, sha256 in the plan,
+  outside the repo), ten independent bootstraps for the noise; the index above the turn-over and the curve held, the
+  second knee as a step between two wide windows killed. SPN "CRS run 3". Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §58, part 1, the physics paper §13.1, essay 42 §7, the README and `essays.html`. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §58, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`. No page. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"):
+  runs §58, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
+- `plans/aug-plan.md`, `runs/aug/` (17 Dec 2026; Tom: "plan and run the Auger dipole test"): AUG, the cosmic-ray
+  dipole in right ascension from the Auger open data (release 3, `dataSummarySD1500.csv`, kept outside the repo; source,
+  licence and sha256 in the plan), read by Rayleigh's sums and by two bits an event. `aug.py` takes the file's path
+  (`python -I runs/aug/aug.py FILE`), prints both routes, 2,000 bootstrap resamples, the K-slot harmonics and the
+  verdicts. Run 1: none killed; the routes agree, the variance ratio 0.80–0.83 (8/π²); the dipole at 2.0 σ in the open
+  tenth, its bands too wide to test it. SPN "AUG run 1". No page. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §57, part 1,
+  the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - `plans/gpd-plan.md`, `runs/gpd/` (17 Dec 2026; Tom: "plan and run the primes on the dial"): GPD, the Gaussian primes
   on the dial, each a + bi read and squared eight times in integers (`gpd.py`, no data; sieve to 10⁷, mpmath for the
   60-digit check). `after1.py` works out, on run 1's counts, the mirror, the octant's χ² and the axis. Run 1: every byte
@@ -1674,6 +1728,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Run 8 (17 Dec 2026, Tom: "plan and run the sieve test"): `gpd8.py` (imports `gpd6.py`, reads run 7's `lattice20.npy`;
   about 3 minutes) sieves the lattice of norms with a factor ≤ z and thins it to the primes: the sieve to 100 makes
   90 to 97 per cent of the floor, and z = √X gives the primes exactly. SPN "GPD run 8". Carried out 17 Dec 2026 (Tom:
+  "Update the papers and essays and merge") in the same passages as runs 1 to 7. Carried out 17 Dec 2026 (Tom:
   "Update the papers and essays and merge") in the same passages as runs 1 to 6.
   Carried out 17 Dec 2026 in the same passages as runs 1 to 3, and `essays.html` (entry 42).
   17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs 1 and 2 carried out: runs §56; part 1 (a status row

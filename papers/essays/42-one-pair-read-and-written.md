@@ -333,6 +333,71 @@ whole-number points, a hint that the primes keep a share of the grid's own order
 points at random, at exactly the primes' rate, and they are nearly as uneven as raisins; and no way of picking points
 one at a time, from any grid at all, can be as even as the primes are. The primes keep apart from one another in
 direction because they are prime. The slots are fair because of the stage; the extra evenness is the arithmetic's own.
+And it is the smallest arithmetic that does it. Strike out of the grid every point whose sum of squares is even, then
+every one divisible by 5, then by the primes up to a hundred, and pick at random among what is left: the evenness comes
+back, nearly all of it, before a single larger prime is asked about. A prime is a number that passes every small test,
+and each small test, drawn on the grid, is a pattern of where points may stand.
+
+Folds read the sky too (AUG). Cosmic rays of the highest energies arrive a little more from one side, and the usual
+way to see it sums a trigonometric function of every arrival. Folding asks each arrival two questions only, east or
+west of one line on the sky, east or west of a line a quarter round, and the shares that answer yes carry the same
+lean. On the Auger Observatory's open tenth of its data the two ways agree, and the folds pay exactly what a coin toss
+in place of a measurement is known to pay: a fifth to a quarter more variance, 8/π² of the efficiency. The tenth is too
+small to show the lean itself plainly; the full data does.
+
+And the same arrivals read how fast the highest energies thin out (CRS). The usual way takes the logarithm of every
+energy and averages. Folding asks each arrival one question: above the middle of its window or below, the middle where
+"so many times the bottom" and "so many times short of the top" are the same. The share above gives the steepness, and
+it matches the usual answer, and finds both places where the steepness changes, the ankle and the bend above it. Here
+the folds pay a little more than before, about a third more scatter, a price worked out before looking; the
+logarithms' average settles, so it is the better tool on a clean slope.
+
+And more questions an arrival close the gap (CRS, again). Ask each arrival not one above-or-below question but two,
+three, more, each halving its window again, still with no logarithm anywhere. One question holds about three quarters
+of what the logarithms hold; two questions, 93 parts in a hundred; three, 98; six, all of it. The first question
+carries the most, and each further one less, by a curve worked out before the arrivals were looked at. The word of
+questions grows toward the whole, which is how few reads can stand in for many numbers.
+
+Then the questions were fixed and taken to arrivals they had never met (CRS, blind). Auger's second, denser array
+catches showers a hundred times fainter; with the questions frozen and the guesses written before a single arrival was
+read, the steepness above the faint end came out 3.30 against the published 3.31, and the curve of how much each extra
+question holds came out as drawn beforehand. The one guess that failed was where the slope bends at the faint end:
+the window chosen straddled the bend, and one steepness over a bend is mostly the steeper part's. Narrower windows
+show the bend, but they were looked at afterwards, so they prove nothing yet.
+
+And the folds reach into the air itself (XTL). A cosmic ray striking the atmosphere makes a shower that grows to a
+peak and fades; the deepest showers come from protons that went far before their first collision, and how quickly
+the deep ones thin out tells how large a target the air is to a proton. Folding asks each of the deepest showers one
+question, deeper than a mark or not, and moves the mark until half say deeper; the mark gives the thinning, 49.6
+against the usual average's 47.9. The fold pays about half here, as a middle is known to cost on such a tail. And a
+guess failed: how much the fold's answer would scatter was itself too uncertain, from so few showers, to be pinned as
+tightly as was written.
+
+And the same question was put to the planets (EXM). A planet's mass is published again and again, each time with
+an error its authors quote; the latest is held back, and the earlier ones are asked for it two ways, by their middle
+value and by their average weighted by the quoted errors. Here the quoted errors mostly hold, and the weighted average
+is ahead, by what honest errors would give it. But one planet in twelve is missed by more than three of its errors,
+and for those the middle is nearer, seven times in ten: a single solution gone astray, which the middle simply sets
+aside. Among the particles the misses had leaned together, and the middle could not help.
+
+And to the small galaxies that circle ours (DSV). How fast a dwarf galaxy's stars move about their middle tells how
+much it weighs, and it is often read from a few stars, among which stand some of our own Galaxy's, seen through it. The
+usual average adds every star in, and a tenth of strangers puts the answer some seventy per cent too high; the middle
+half of the stars, the quartiles, is off by a tenth. Where only one star in fifty is a stranger, the usual average is
+nearer again. The line between them is how many strangers there are, and it fell where it had been worked out to.
+
+And the dial was taken to a second lattice (EIS). The Gaussian numbers sit on a square grid; the Eisenstein numbers
+sit on a grid of triangles, like a honeycomb, where every direction's angle needs the square root of three. Still the
+dial's questions are only "which side of the middle?" and "square it and turn it back", whole numbers all the way,
+and every prime to a hundred million got its word exactly. The primes spread there by the honeycomb's own measure, one
+over its norm, as on the square grid by the square's, and they hold themselves apart from chance by the same amount.
+
+And to a ring where the primes come in two kinds (CLS). In the numbers a + b√−5, some primes are points of the
+grid and some are not: no single number makes them, and they can only be reached through a go-between. Put through
+the go-between they land on the same plane, and the dial reads them as it reads the rest, whole numbers all the way;
+squared once, the second kind becomes the first. And their middle falls where the honeycomb's and the square's did,
+at the grid's own corner, though here nothing about the grid's symmetry puts it there: no point of the grid ever lands
+on it.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:

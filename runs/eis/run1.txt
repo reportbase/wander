@@ -1,0 +1,44 @@
+split ideals in the lower half-sector, norm <= 100000000: 2880517 (so 5761034 in the sector); primes p = 1 mod 3 to X: 2880517; 2.1 s
+the dial, 12 bits, exact: 119.8 s; no edge met; largest integer at the last read 54427 bits
+the exchange: 39231 mirrors dialled directly to 1e6, 0 differ from 4095 - w
+E1: 664388 words to 1e7 against the angle at 50 digits: 0 differ; 8.9 s
+float64 angle: 0 of 5761034 words differ from the dial
+
+THE BYTES (first 8 bits, 256 slots)
+X=   100000: N=   9568  max |dev|/e 0.5719  (Poisson sd/e 0.1636)  chi2 157.1 on 255
+X=  1000000: N=  78462  max |dev|/e 0.1517  (Poisson sd/e 0.0571)  chi2 129.9 on 255
+X= 10000000: N= 664388  max |dev|/e 0.0392  (Poisson sd/e 0.0196)  chi2 107.0 on 255
+E2: 0.5719 > 0.1517 > 0.0392: held
+   bit 2: share of ones 0.50000
+   bit 3: share of ones 0.50000
+   bit 4: share of ones 0.50000
+   bit 5: share of ones 0.50000
+   bit 6: share of ones 0.50000
+   bit 7: share of ones 0.50000
+   bit 8: share of ones 0.50000
+
+THE STAGE IN THE LATTICE'S OWN RATIO, s = b/(a - b)
+N 5761034: lower quartile 0.36606 (heat 1/(1+s+s^2): 0.36603; plain Cauchy: 0.41421); median 1.00000; upper quartile 2.73176 (heat 2.73205)
+   control: the quartile of 5761034 even directions, 200 samples: 2.5% 0.36542, 97.5% 0.36665
+E3: held
+   shares below the heat's eighths: 0.1249 0.2500 0.3750 0.5000 0.6250 0.7500 0.8751
+
+THE VARIANCE (moving windows of 4096/K cells; split and inert ideals); control 200 samples
+X=1e+07 N=664617 (inert 229)
+   K=   16  Var/mean 0.099   control [0.436, 1.909]  below   RW min(1, 2lnK/lnX) 0.344
+   K=   32  Var/mean 0.143   control [0.581, 1.718]  below   RW min(1, 2lnK/lnX) 0.430
+   K=   64  Var/mean 0.187   control [0.715, 1.505]  below   RW min(1, 2lnK/lnX) 0.516
+   K=  128  Var/mean 0.282   control [0.813, 1.421]  below   RW min(1, 2lnK/lnX) 0.602
+   K=  256  Var/mean 0.391   control [0.884, 1.296]  below   RW min(1, 2lnK/lnX) 0.688
+   K=  512  Var/mean 0.480   control [0.933, 1.242]  below   RW min(1, 2lnK/lnX) 0.774
+   K= 1024  Var/mean 0.569   control [0.981, 1.189]  below   RW min(1, 2lnK/lnX) 0.860
+X=1e+08 N=5761651 (inert 617)
+   K=   16  Var/mean 0.143   control [0.447, 1.810]  below   RW min(1, 2lnK/lnX) 0.301
+   K=   32  Var/mean 0.194   control [0.572, 1.611]  below   RW min(1, 2lnK/lnX) 0.376
+   K=   64  Var/mean 0.263   control [0.700, 1.464]  below   RW min(1, 2lnK/lnX) 0.452
+   K=  128  Var/mean 0.320   control [0.785, 1.377]  below   RW min(1, 2lnK/lnX) 0.527
+   K=  256  Var/mean 0.374   control [0.878, 1.285]  below   RW min(1, 2lnK/lnX) 0.602
+   K=  512  Var/mean 0.412   control [0.948, 1.222]  below   RW min(1, 2lnK/lnX) 0.677
+   K= 1024  Var/mean 0.498   control [0.978, 1.179]  below   RW min(1, 2lnK/lnX) 0.753
+E4: held
+E5: K=256, X=1e8: 0.374 against the Gaussian 0.361, |diff| 0.013: held

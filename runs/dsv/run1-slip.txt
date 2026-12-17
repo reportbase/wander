@@ -1,0 +1,31 @@
+== 25 stars a subsample, 2000 draws
+Car: T 6.93 (published 6.6), read on the full clean sample 6.51 (-0.060), 219 stars
+   Car clean : R 2.920  ml bias -0.075  read bias -0.220
+   Car window: R 0.980  ml bias +0.616  read bias +0.025  foreground share 0.083
+For: T 10.31 (published 11.7), read on the full clean sample 10.69 (+0.037), 411 stars
+   For clean : R 1.733  ml bias -0.029  read bias -0.035
+   For window: R 1.205  ml bias +0.152  read bias +0.066  foreground share 0.017
+Scl: T 8.17 (published 9.2), read on the full clean sample 8.54 (+0.045), 233 stars
+   Scl clean : R 1.652  ml bias -0.055  read bias -0.062
+   Scl window: R 1.053  ml bias +0.162  read bias -0.013  foreground share 0.027
+Sex: T 6.52 (published 7.9), read on the full clean sample 5.66 (-0.131), 182 stars
+   Sex clean : R 2.736  ml bias -0.035  read bias -0.186
+   Sex window: R 0.690  ml bias +0.741  read bias +0.125  foreground share 0.094
+== 15 stars a subsample, 1000 draws
+   Car clean : R 2.465  ml bias -0.122  read bias -0.257
+   Car window: R 1.442  ml bias +0.543  read bias -0.049  foreground share 0.083
+   For clean : R 1.576  ml bias -0.049  read bias -0.079
+   For window: R 1.328  ml bias +0.131  read bias +0.042  foreground share 0.017
+   Scl clean : R 1.643  ml bias -0.087  read bias -0.111
+   Scl window: R 1.451  ml bias +0.107  read bias -0.062  foreground share 0.027
+   Sex clean : R 2.423  ml bias -0.077  read bias -0.223
+   Sex window: R 1.242  ml bias +0.600  read bias +0.058  foreground share 0.094
+== 50 stars a subsample, 1000 draws
+   Car clean : R 2.244  ml bias -0.040  read bias -0.186
+   Car window: R 0.437  ml bias +0.658  read bias +0.070  foreground share 0.083
+   For clean : R 1.728  ml bias -0.012  read bias +0.004
+   For window: R 0.951  ml bias +0.179  read bias +0.098  foreground share 0.017
+   Scl clean : R 1.616  ml bias -0.032  read bias -0.036
+   Scl window: R 0.794  ml bias +0.213  read bias +0.036  foreground share 0.027
+   Sex clean : R 2.215  ml bias -0.020  read bias -0.152
+   Sex window: R 0.436  ml bias +0.765  read bias +0.145  foreground share 0.094

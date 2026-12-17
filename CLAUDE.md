@@ -376,6 +376,10 @@ interesting. we should do the correct physics testing, UI is secondary or even n
   checked to the last digit (`plans/ref-plan.md`, run 1, is the example of what not to count).
 - **Prediction first, from the theory alone**, with the bridge from unit relations to amounts named (see "keep the case").
 - **No page needed.** A test is a plan, a script and an entry in the papers; a demo only where it helps to see.
+- **A band on a statistic of draws is sized from simulated whole samples** (17 Dec 2026, R1668; Tom: "write the
+  stock-take page and the band rule"): a mean of draws, a variance ratio or a coverage is banded by its spread across
+  samples of the data's size simulated from the stated model, run before the data are read and written into the plan,
+  never by one sample's resampling alone (six kills from it, `plans/stock-take-dec-2026.md`).
 - **A new code is checked free first** (14 Dec 2026, OBP): `plans/<code>-plan.md` and `runs/<code>/` must not exist,
   and the code must not be in SPN, before a plan is written under it (RWC was reused and overwrote a plan; SPN "OBP, renamed from RWC").
 - **Data.** Until 14 Oct 2026 the cloud environment's network access was the default, Trusted, which reaches GitHub, PyPI

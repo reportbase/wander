@@ -1536,8 +1536,177 @@ Predictions first.
     mechanism is the sieve: a prime has no small factor, a condition of congruences on the lattice that ties which
     points are kept to where they sit.
   - V2 was killed by a band set without the draws' own noise (0.006 at the floor points, 0.037 at K = 64).
+- **Run 8** (17 Dec 2026, Tom: "plan and run the sieve test"): **none killed**.
+  - The primitive lattice to 10⁷, its norms with a prime factor ≤ z removed (a prime norm kept), then thinned at random
+    to the primes' count and profile. At z = √X the survivors are exactly the primes.
+  - The sieve makes the floor. At 10⁷ (K = 262,144): no sieve 0.969, the even norms removed 0.938, with 5 0.891, the
+    primes to 100 0.849, to 1,000 0.846, the primes 0.845. The primes to 100 close 90 to 97 per cent of the gap at every
+    X; past them, which survivors are prime acts as chance.
+  - The test at z = 1,000 was a real one only at 10⁷ (below it z ≥ √X), and z = 10 met its line at 10⁶ (0.50).
+  - The short-range evenness is local arithmetic: each small congruence on a² + b² is a pattern on the lattice.
 - What the runs separate: the stage, equal-heat slots, gives the fairness (Hecke: the primes' slopes are Cauchy); the
-  play, which integers are prime, gives everything beyond it. The series' one geometric prediction, the edge picture,
-  was killed (run 5).
+  play, which integers are prime, gives everything beyond it: the long-range rigidity through the Hecke zeros (RW,
+  runs 2 to 4), the short-range floor through the small primes' sieve (runs 6 to 8, Chen et al.'s form). The series'
+  one geometric prediction, the edge picture, was killed (run 5).
 - A reproduction (Fermat; Hecke 1918; Rudnick and Waxman 2019). The lower-order term is measured, not explained, and
   kept (R1599).
+
+## 57. The cosmic-ray dipole read a bit at a time (AUG run 1)
+
+`plans/aug-plan.md`, `runs/aug/aug.py`, `runs/aug/run1.txt`; SPN "AUG run 1". Predictions first.
+
+- Run 1 (17 Dec 2026, Tom: "plan and run the Auger dipole test"): **none killed**.
+  - The data: the Auger open data, release 3 (a tenth of the surface detector's events to 2020, CC BY-SA 4.0), zenith
+    angle below 60°: 5,864 events between 4 and 8 EeV, 2,453 at 8 EeV and above.
+  - Two routes to the first harmonic in right ascension. Rayleigh's sums take cos α and sin α of every event. The bits
+    ask only which side of the 0° and of the 90° meridian an event arrives on, intervals of the written angle with no
+    trigonometric call; the shares u and v are (2r/π) cos φ and (2r/π) sin φ, so π enters once, at the share's
+    conversion to an amplitude.
+  - Two routes, one answer: the amplitudes differ by 0.10 and 0.39 of the bootstrap σ of their difference (A1). The
+    phases were not compared: no amplitude reached 2σ.
+  - The price of a bit, measured: the variance ratio is 0.795 to 0.832, the predicted 8/π² = 0.811 (A2), the sign
+    test's classical efficiency, the median's.
+  - The sky's dipole is not tested by the open tenth: above 8 EeV r = 0.057 at 144°, 2.0σ, against Auger's full
+    sample's 0.047 at 100° (5.2σ). A3 and A4 held on bands sized without the sample's count, wide enough to take in no
+    dipole at all.
+- A reproduction (Rayleigh 1880; the Pierre Auger Collaboration, Science 357 (2017) 1266; the sign test's 8/π², Pitman).
+
+## 58. The cosmic-ray spectrum's index read by one bit an event, then by K slots (CRS runs 1 to 3)
+
+`plans/crs-plan.md`, `runs/crs/crs.py`, `runs/crs/run1.txt`; SPN "CRS run 1". Predictions first.
+
+- Run 1 (17 Dec 2026, Tom: "plan and run the spectrum test"): **none killed**.
+  - The data: as AUG, the Auger open data release 3, zenith angle below 60°, 14,572 events above 3 EeV.
+  - Two routes to a power law's index in a window [E₁, E₂). The truncated likelihood takes ln E of every event, a mean.
+    The bit asks only whether an event is above the window's geometric middle √(E₁E₂), the window's corner, where E/E₁
+    and E₂/E exchange; the share above is 1/(1 + e^{αL/2}), so γ = 1 + (2/L) ln((1 − p)/p), one logarithm a window.
+  - In Auger's windows 3–5, 5–13 and 13–46 EeV: bits 3.162, 2.585, 3.093, the likelihood 3.204, 2.586, 3.153, within 1σ
+    of their difference (C1); Auger's 3.29, 2.51, 3.05 within about 1σ (C3).
+  - The bit's price as worked out first: the variance ratio 0.779, 0.756, 0.687 against the formula's 0.738, 0.728,
+    0.681 (C2). On a clean power law the likelihood is the efficient route; it takes the mean of ln E, which settles.
+  - Both breaks by bits alone: the ankle at 5.4σ, the second break at 3.7σ (C4). Past 46 EeV, where the suppression
+    bends inside the window, the routes part, neither a γ.
+- A reproduction (Auger 2020; Hill 1975; Aban, Meerschaert and Panorska 2006; the quantile estimator of a Pareto's
+  index).
+- Run 2 (17 Dec 2026, Tom: "plan and run the K-slot test"): **K5 and K7 not killed; K6 killed in one cell of fifteen**.
+  - The same events in K slots equal in the ratio, K = 2, 4, 8, 16, 64: an event's slot by comparisons with the edges,
+    a word of log₂ K reads, no logarithm an event; the index fitted to the counts (the grouped likelihood).
+  - The index within 1.6σ of the likelihood's at every K (K5).
+  - The information held, against the grouped Fisher information worked out first: 0.69–0.78 at one bit, 0.91–0.96 at
+    two, 0.98–0.99 at three, 0.995–0.997 at four, 1.000 at six; rising in every window (K7). Each further bit holds
+    less than the one before.
+  - K6 killed in [3, 5) at K = 2: 0.779 against 0.738. Ten fresh bootstraps give 0.745 ± 0.016; the band's error, from
+    batches inside one bootstrap, fell below its floor where the ratio's own spread is 0.016. The fifth band set
+    without the draws' real spread.
+  - R1662's trade-off between K and N geometry as a measured curve. A reproduction (grouped estimation, Sheppard 1898,
+    Fisher 1922).
+- Run 3, the blind run (17 Dec 2026, Tom: "plan and run the blind run on SD750"): **B1, B2, B4 not killed; B3
+  killed**.
+  - The routes of runs 1 and 2 frozen and taken unchanged to the SD750 array's 54,473 events (θ < 40°), the
+    predictions committed before the events were read; the noise from ten independent bootstraps.
+  - Above the turn-over, [0.3, 3) EeV: the likelihood 3.296 against Auger's 3.31 (EPJC 81 (2021) 966), the bit 3.267
+    within 0.8σ (B1, B2). The information curve as worked out in both windows, every ratio within 1.4 se (B4).
+  - B3 killed: the second knee as a step from [0.1, 0.2) to [0.3, 3) was +0.076, 1.3σ. The low window holds the bend,
+    and its one index is its upper part's. Windows of a fifth of a decade, read after, show the turn-over (3.02 ± 0.05
+    against the published local 3.00, then 3.27), and the routes part at large K inside the bent window. The window
+    was misjudged.
+  - A reproduction where it held.
+
+## 59. The deepest showers' tail read by one bit an event (XTL run 1)
+
+`plans/xtl-plan.md`, `runs/xtl/xtl.py`, `run1.txt`, `after1.py`, `after1.txt`; SPN "XTL run 1". Predictions first.
+
+- Run 1 (17 Dec 2026, Tom: "plan and run the shower-depth tail test"): **X1, X3, X4 not killed; X2 killed**.
+  - The data: the Auger open data's hybrid events (release 3), the flag of an Xmax eye as the selection, 1,355 between
+    1 and 3.16 EeV; the deepest 20 %, 271 showers past X₀ = 786.4 g/cm².
+  - The tail's slope Λ_η, which carries the proton–air cross-section: by the likelihood (the tail's mean) 47.87 ± 2.93
+    g/cm², by one bit an event at a pivot moved to the tail's median, Λ = median/ln 2, 49.57 ± 4.02; 0.56σ apart (X1).
+    The tail exponential, χ² 5.92 on 8 (X4).
+  - Against Auger's 55.8 ± 2.3 ± 1.6 (PRL 109 (2012) 062002): within the band only by its named 6 g/cm² for the
+    selection, 2.7σ low otherwise (X3); whether the open flag carries every fiducial cut of 2012 is not known here.
+  - X2 killed: the variance ratio 0.530 against the exponential median's 0.480, 5 se of the resampling's noise. The
+    bootstrap's ratio on one sample of 271 varies from sample to sample with sd 0.21 (100 simulated samples); the band
+    took only the resampling's noise. The sixth band set without the draws' real spread (Hall and Martin 1988 on the
+    median's bootstrap).
+- A reproduction of the route on the quantity that carries σ_p-air, not of the cross-section.
+
+## 60. Exoplanet masses: the median and the weighted mean against the latest solution (EXM run 1)
+
+`plans/exm-plan.md`, `runs/exm/design.py`, `bands.txt`, `exm.py`, `run1.txt`; SPN "EXM run 1". Predictions first; the
+bands simulated on the design before any mass was read (R1668's first use).
+
+- Run 1 (17 Dec 2026, Tom: "plan and run the exoplanet mass test"): **E3, E4 not killed; EK1, EK2 killed**.
+  - The data: the NASA Exoplanet Archive's table `ps`, true masses with both errors; 252 planets with four or more
+    solutions, the latest by publication month taken as T and scored against the 1,109 older ones.
+  - The bands: 2,000 whole samples on the design with the quoted σ taken as honest. They put the median interval's
+    share near 0.62, not its nominal 0.826, T having noise of its own.
+  - EK1 killed: the weighted mean nearer in 0.544, inside the honest band (0.504 to 0.623); the prediction allowed 0.504.
+  - EK2 killed: its 1σ interval holds T in 0.722, inside the honest band (0.627 to 0.738). The core of the declarations
+    holds; the tail does not: 20 planets beyond 3σ against 0.67 expected (0.921 within 3σ against 0.997).
+  - E3 held: of those 20, the median nearer in 14 (chance 0.058 under ½).
+  - E4 held: the median's order interval holds T in 0.591, inside its band (0.568 to 0.679).
+  - Against KNV: there the misses leaned together and the median failed with the weighted mean; here they are single
+    solutions off by themselves, which the order holds (R1609).
+- A reproduction (Stigler 1977; Henrion and Fischhoff 1986; Bailey 2017); the split by field is the run's own piece, on
+  20 planets.
+
+## 61. A dwarf galaxy's velocity dispersion, by the quartiles and by the likelihood (DSV run 1)
+
+`plans/dsv-plan.md`, `runs/dsv/common.py`, `bands.py`, `bands.txt`, `dsv.py`, `run1.txt`, `run1-slip.txt`; SPN "DSV run 1".
+Predictions first; the bands simulated on the design before any velocity was read (R1668).
+
+- Run 1 (17 Dec 2026, Tom: "yes", to the dwarf-galaxy dispersion test): **D4 not killed; DK1, DK2, DK3 killed**.
+  - The data: Walker et al. 2009 (VizieR J/AJ/137/3100), Carina, Fornax, Sculptor and Sextans, 8,855 epochs. 25 stars
+    a subsample, one epoch each, 2,000 draws; scored against the likelihood on the field's clean members (Mmb ≥ 0.95),
+    6.46, 10.01, 8.78 and 6.83 km/s.
+  - D4 held: on the full clean samples the quartiles agree with T within 3.1%.
+  - DK1 killed: on clean members the likelihood wins (R 3.14, 1.63, 1.72, 2.72), but in Carina and Sextans by more
+    than the bands allowed: the quartiles' error correction, by the median square, runs 10% and 17% low where the
+    errors are large and uneven.
+  - DK2 killed: within ±50 km/s of the systemic velocity, member or not, R is 0.88, 1.14, 1.25, 0.73; the read wins in
+    two. The window's foreground share is 0.083, 0.017, 0.027, 0.094: the read wins where about a tenth is foreground.
+  - DK3 killed by 0.001: the likelihood is pulled +73%, +19%, +8%, +66%; the read +10%, +10%, −8.2%, +7%.
+  - A slip recorded: the first execution dropped single-epoch members; the code was brought to the plan's rule and run
+    again, the plan unchanged.
+- A reproduction (Tukey 1960; Huber 1964; the field's mixture models); the line, near 5 to 10% contamination as the
+  simulation put it, measured on real foreground.
+
+## 62. The Eisenstein primes on the dial (EIS run 1)
+
+`plans/eis-plan.md`, `runs/eis/eis.py`, `run1.txt`; SPN "EIS run 1". Predictions first.
+
+- Run 1 (17 Dec 2026, Tom: "plan and run the Eisenstein dial"): **none killed**.
+  - The dial on the hexagonal lattice Z[ω], where a + bω sits at (a − b/2, b√3/2): one ideal a point of the sector
+    0 ≤ b < a; the read the sign of b against a − b; the handover (a + bω)² = (a² − b²) + (2ab − b²)ω, turned back from
+    the upper half by the unit −ω, d + (d − c)ω. Integers only.
+  - E1: every split prime ideal to norm 10⁸ (5,761,034 in the sector) written as a 12-bit word with no edge met; all
+    664,388 to 10⁷ equal the 50-digit angle's word, which needs √3 and π. The mirror (a, a − b) gives 4095 − w exactly.
+  - E2: the largest byte-slot deviation falls 0.572, 0.152, 0.039 at 10⁵, 10⁶, 10⁷.
+  - E3: in the lattice's own ratio s = b/(a − b) the stage is 1/(1 + s + s²), the reciprocal of the norm form, the
+    Cauchy at ω: the lower quartile 0.36606 against (√3 − 1)/2 = 0.36603, not the plain Cauchy's 0.41421; √3 and π
+    only at the total, 2π/(3√3), and at the quartiles' places.
+  - E4, E5: the primes below the control's 2.5% point at every K from 16 to 1,024; Var/mean at K = 256 and 10⁸ 0.374
+    against Z[i]'s 0.361, the two lattices together across K.
+- A reproduction (Hecke 1920; the reciprocal-form weighting of lattice directions classical). The reading: the dial's
+  exactness is the ring's, and the stage on a lattice is the reciprocal of its norm form.
+
+## 63. Class number 2: the dial on Z[√−5] (CLS run 1)
+
+`plans/cls-plan.md`, `runs/cls/bands.py`, `bands.txt`, `cls.py`, `run1.txt`, `after1.py`, `after1.txt`; SPN "CLS run 1".
+Predictions first; the bands from the counts by residue alone (R1668).
+
+- Run 1 (17 Dec 2026, Tom: "plan and run the class-number-2 test"): **none killed**.
+  - Two classes in one plane: principal primes p ≡ 1, 9 (mod 20) as a² + 5b², non-principal p ≡ 3, 7 (mod 20) met
+    through the fixed ideal 𝔞 = (2, 1 + √−5) as (2x + y) + y√−5 of norm 2p. The dial on the half turn: the bit u < 0,
+    the handover squaring and the unit −1. Integers only.
+  - C1, C2: 1,440,104 and 1,440,570 points to 10⁸, each its primes by residue; every word to 10⁷ equal the 50-digit
+    angle's; no edge, and none can occur (α/ᾱ a root of unity only for ±1).
+  - C3: one squaring takes every non-principal point to twice an element of norm p² (𝔞² = (2)).
+  - C4, C6: Hecke's evenness in each class; each below the control's 2.5% point at every K (Var/mean at K = 256 and
+    10⁸ 0.550 principal, 0.354 non-principal).
+  - C5: the stage 1/(1 + 5s²) in both classes; the median 0.447333 and 0.447087 against the irrational corner
+    1/√5 = 0.447214, which no symmetry of the lattice fixes; the lower quartile 0.18522 and 0.18528 against 0.18524.
+  - Fell out: the principal class's slot by the axis is short by 4.33σ, the non-principal's is not: the inert primes,
+    real, are principal, and the split principal primes avoid them (Rudnick and Waxman's Lemma 2.1).
+- A reproduction (Hecke; Lagrange, Gauss; Rudnick and Waxman). The reading: the dial is its ring's arithmetic and
+  carries the class group; the stage is the reciprocal of the norm, on a third lattice.

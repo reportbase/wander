@@ -1,0 +1,37 @@
+points found: 5.1 s
+
+=== principal
+C2 X=1e+07: 165940 quadrant points, 165940 primes by residue, 165940 distinct p: equal
+C2 X=1e+08: 1440104 quadrant points, 1440104 primes by residue, 1440104 distinct p: equal
+the dial, 12 bits: 82.6 s; no edge met
+mirrors dialled to 1e6: 19514, 0 not 4095 - w
+C1: 165940 words to 1e7 against 50 digits: 0 differ (3.2 s); float64 on all 1440104: 0 differ
+bytes (the quadrant's 2,048 cells in 256 slots):
+   X=1e+05 N=2371: max |dev|/e 1.1594 (Poisson sd/e 0.3286)
+   X=1e+06 N=19514: max |dev|/e 0.4752 (Poisson sd/e 0.1145)
+   X=1e+07 N=165940: max |dev|/e 0.1700 (Poisson sd/e 0.0393)
+C5: s lower quartile 0.185224 (heat 0.185242), median 0.447333 (1/sqrt5 0.447214), share u^2 > 5v^2 0.49992
+C6 X=1e+07: K=16 0.300  K=32 0.348  K=64 0.441  K=128 0.490  K=256 0.549  K=512 0.619  K=1024 0.650
+C6 X=1e+08: K=16 0.172  K=32 0.227  K=64 0.366  K=128 0.495  K=256 0.550  K=512 0.581  K=1024 0.620
+
+=== non-principal
+C2 X=1e+07: 166202 quadrant points, 166202 primes by residue, 166202 distinct p: equal
+C2 X=1e+08: 1440570 quadrant points, 1440570 primes by residue, 1440570 distinct p: equal
+the dial, 12 bits: 83.4 s; no edge met
+mirrors dialled to 1e6: 19626, 0 not 4095 - w
+C1: 166202 words to 1e7 against 50 digits: 0 differ (2.8 s); float64 on all 1440570: 0 differ
+C3: every non-principal point squared is twice an element of norm p^2: True
+/home/user/wander/runs/cls/cls.py:92: RuntimeWarning: divide by zero encountered in divide
+  t = v / ((u - v) / 2)     # x = (u - v)/2, y = v
+   the form's own ratio t = y/x (x != 0): quartiles [-2.13349, 0.4121, 1.46471]
+bytes (the quadrant's 2,048 cells in 256 slots):
+   X=1e+05 N=2402: max |dev|/e 0.8934 (Poisson sd/e 0.3265)
+   X=1e+06 N=19626: max |dev|/e 0.2956 (Poisson sd/e 0.1142)
+   X=1e+07 N=166202: max |dev|/e 0.0782 (Poisson sd/e 0.0392)
+C5: s lower quartile 0.185280 (heat 0.185242), median 0.447087 (1/sqrt5 0.447214), share u^2 > 5v^2 0.50011
+C6 X=1e+07: K=16 0.131  K=32 0.194  K=64 0.285  K=128 0.379  K=256 0.464  K=512 0.533  K=1024 0.630
+C6 X=1e+08: K=16 0.125  K=32 0.205  K=64 0.225  K=128 0.276  K=256 0.354  K=512 0.437  K=1024 0.547
+union X=1e+07: K=16 0.096  K=32 0.164  K=64 0.227  K=128 0.314  K=256 0.404  K=512 0.504  K=1024 0.604
+union X=1e+08: K=16 0.116  K=32 0.206  K=64 0.297  K=128 0.388  K=256 0.430  K=512 0.494  K=1024 0.575
+
+C2: held  C1: held  C4: held  C5: held  C6: held  C3: held

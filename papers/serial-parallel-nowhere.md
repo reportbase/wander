@@ -8730,6 +8730,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   synthesizing. Who holds a write stays open. In *Reads and Writes* "Two kinds of synthesis" after "Writes are
   parallax", R1660's paragraph and "Three levels" amended, a status row; the physics paper §13.1; essay 42 §7 and its
   header; essay 37 §6; the essays' README and `essays.html`; CLAUDE.md a new rule and R1660's and R1640's lines revised.
+- **R1668** (17 Dec 2026; Tom: "write the stock-take page and the band rule"): a band on a statistic of draws is sized
+  from whole samples of the data's size simulated from the stated model, run before the data are read, never from one
+  sample's resampling alone. The simulation goes in the plan with the prediction, and its spread sets the band. Why:
+  six kills from one mistake (GPD runs 1, 2, 5, 7; CRS run 2; XTL run 1), a mean of draws, a variance ratio or a
+  coverage banded by the spread inside one sample's bootstrap, or by a guess. XTL's was the sharpest: ten bootstraps of
+  271 events put a variance ratio's standard error at 0.010, its spread across samples of 271 being 0.21. In
+  `plans/stock-take-dec-2026.md` (the stock-take that gathered it) and CLAUDE.md.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -9032,7 +9039,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Past the small primes, which survivors are prime acts as chance. The short-range evenness is local arithmetic: each
   congruence on a² + b² is a pattern on the lattice. The mechanism named after run 7, measured. A reproduction. The GPD
   line in one place: the stage the fairness (Hecke), the zeros the long-range rigidity (RW), the small primes' sieve
-  the short-range floor (Chen et al.'s form). No new rule.
+  the short-range floor (Chen et al.'s form). No new rule. Carried out 17 Dec (Tom: "Update the papers and essays and
+  merge"): runs §56, part 1, the physics paper §13.1, essay 42 §7, the README and `essays.html`.
 - **BLC run 6, the blind run** (17 Dec 2026; Tom: "Write the blind run plan and run it"; `runs/blc/fetch6.py`,
   `blc6.py`, `run6.txt`). As predicted on all 24 kills: none killed on Blanco 1, NGC 2547, NGC 3532, NGC 2682 and
   Ruprecht 147; NGC 6633 all four killed. Run 5's route frozen and taken unchanged, on six clusters chosen from Hunt &
@@ -9045,6 +9053,124 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   cluster's cell does not stand above the field's chance. A reproduction (membership from proper motion and parallax);
   every read that chooses a place a contrast, the beam's tilt times the root of the load, and every band about a moved
   pivot, is the reading. Runs §50. No new rule.
+- **AUG run 1** (17 Dec 2026; Tom: "plan and run the Auger dipole test"; `plans/aug-plan.md`, `runs/aug/aug.py`,
+  `run1.txt`). None killed. The Auger open data (release 3, a tenth of the events to 2020, CC BY-SA 4.0), θ < 60°: the
+  first harmonic in right ascension by Rayleigh's sums and by two bits an event (which side of the 0° and of the 90°
+  meridian, intervals of the written angle, no trigonometric call; π once, at the share's conversion to an amplitude).
+  The two routes agree within 0.1 to 0.4 σ of their difference in amplitude (A1); the variance ratio is 0.795 to 0.832,
+  the predicted 8/π² (A2), the sign test's classical efficiency, the median's. Above 8 EeV, 2,453 events give r = 0.057
+  at 144° (2.0 σ, p = 0.13) against Auger's full-sample 0.047 at 100°: within the band (A3), but the band, 3σ of a small
+  sample, took in no dipole at all; 4–8 EeV 0.027, chance (A4). The phase was never tested (no amplitude reached 2σ).
+  A reproduction: one route to the harmonic by bits, at the price classical statistics names. The bands were set without
+  the open sample's count, which was not computed before the predictions: the sky's dipole is not tested here. No new
+  rule. Carried out 17 Dec (Tom: "Update the papers and essays and merge"): runs §57, part 1, the physics paper §13.1
+  and §13.2, essay 42 §7, the README and `essays.html`.
+- **CRS run 1** (17 Dec 2026; Tom: "plan and run the spectrum test"; `plans/crs-plan.md`, `runs/crs/crs.py`,
+  `run1.txt`). None killed. The Auger open data (as AUG), θ < 60°, 14,572 events above 3 EeV. In Auger's three windows
+  (3–5, 5–13, 13–46 EeV) the power law's index by one bit an event, above the window's geometric middle √(E₁E₂) or
+  not, with one logarithm a window (γ = 1 + (2/L) ln((1 − p)/p)), against the truncated likelihood (the mean of ln E):
+  3.162, 2.585, 3.093 against 3.204, 2.586, 3.153, within 1σ of their difference (C1); the variance ratio 0.779, 0.756,
+  0.687 against the formula's 0.738, 0.728, 0.681, worked out first (C2): the bit pays, the likelihood is the efficient
+  route on a clean power law; the likelihood within about 1σ of Auger's 3.29, 2.51, 3.05 (C3); and both breaks by bits
+  alone, the ankle at 5.4σ and the second break at 3.7σ (C4). Past 46 EeV, where the suppression bends inside the window,
+  the routes part (3.51 against 4.43 on 40 events), neither a γ. A reproduction. The hope that the read wins on a heavy
+  tail does not apply: the likelihood takes the mean of ln E, which settles. No new rule. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"):
+  runs §58, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
+- **CRS run 2** (17 Dec 2026; Tom: "plan and run the K-slot test"; `plans/crs-plan.md`, `runs/crs/crs2.py`,
+  `run2.txt`, `after2.py`, `after2.txt`). K5 and K7 hold, K6 killed in one cell of fifteen. The same events read in K
+  slots equal in the ratio (K = 2, 4, 8, 16, 64; comparisons with the edges, a word of log₂ K reads, no logarithm an
+  event), the index fitted to the counts: within 1.6σ of the likelihood's at every K (K5); the variance ratio against
+  the grouped Fisher information worked out first, 0.69–0.78, 0.91–0.96, 0.98–0.99, 0.995–0.997, 1.000, rising in
+  every window (K7). K6 killed in [3, 5) at K = 2 (0.779 against 0.738, 4.0 se): ten fresh bootstraps give that ratio
+  0.745 ± 0.016, the window a power law (χ² 11.1 on 14); the band's error, from batches within one bootstrap, fell below
+  its floor of 0.010 where the ratio's own spread is 0.016. The fifth band set without the draws' real spread. R1662's
+  trade-off between K and N geometry as a measured curve: one read holds three quarters, a word of three 98 %. A
+  reproduction (grouped estimation, Sheppard, Fisher). No new rule. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §58, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
+- **CRS run 3, the blind run on SD750** (17 Dec 2026; Tom: "plan and run the blind run on SD750"; `plans/crs-plan.md`,
+  `runs/crs/crs3.py`, `run3.txt`). B1, B2, B4 hold; B3 killed. The routes of runs 1 and 2 frozen and taken to the
+  SD750 array's 54,473 events (θ < 40°, release 3), predictions committed before the events were read, the noise from
+  ten independent bootstraps (run 2's lesson). Above the turn-over, [0.3, 3) EeV, the likelihood 3.296 against Auger's
+  3.31 (EPJC 81 (2021) 966), the bit 3.267 within 0.8 σ (B1, B2); the information curve as worked out in both windows,
+  every ratio within 1.4 se (B4). B3, the second knee as a step from [0.1, 0.2) to [0.3, 3), killed: +0.076, 1.3 σ;
+  the low window holds the bend and its one index is the upper part's. Windows of a fifth of a decade, read after,
+  show the turn-over (3.02 ± 0.05 against the published local 3.00, then 3.27), and the routes part at large K inside
+  the bent window. The window was misjudged; the kill stays. Above 0.63 EeV the bits fall to 2.3 to 2.8 on a few
+  hundred events, reported only. A reproduction where it held. No new rule. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §58, part 1, the physics paper §13.1, essay 42 §7, the README and `essays.html`.
+- **XTL run 1** (17 Dec 2026; Tom: "plan and run the shower-depth tail test"; `plans/xtl-plan.md`, `runs/xtl/xtl.py`,
+  `run1.txt`, `after1.py`, `after1.txt`). X1, X3, X4 hold; X2 killed. The deepest 20 % of the Auger open data's hybrid
+  showers between 1 and 3.16 EeV (271 of 1,355, the flag `fd_hdXmaxEye` as the selection): the tail's slope Λ_η by the
+  likelihood (its mean) 47.87 ± 2.93 g/cm² and by one bit an event at a pivot moved to the tail's median 49.57 ± 4.02,
+  0.56σ apart (X1); the tail exponential (χ² 5.92 on 8, X4); against Auger's 55.8 (PRL 109 (2012) 062002) within the
+  band only by its named 6 g/cm² for the selection, 2.7σ low otherwise (X3). X2 killed: the variance ratio 0.530 against
+  the exponential median's 0.480 at 5 se of the resampling's noise, where the bootstrap's ratio on one sample of 271
+  varies from sample to sample with sd 0.21 (100 simulated samples): the sixth band set without the draws' real spread,
+  and the median's bootstrap known to be unsteady (Hall and Martin 1988). A reproduction of the route on the quantity
+  that carries σ_p-air, not of the cross-section. No new rule. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §59, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
+- **The stock-take of 17 December** (Tom: "write the stock-take page and the band rule"; `plans/stock-take-dec-2026.md`).
+  After AUG, CRS runs 1 to 3 and XTL, every run sorted by what happened. The read won at a measured size in three kinds
+  of situation only: where the carried route must declare what it does not know (SPX's priors, HMD's and KNV's quoted
+  σ), where the sample is contaminated (CPV, HMD), and where the arithmetic is the question (CBU, HPX, DRN, GPD). It
+  matched or paid wherever the law is clean and fully specified (AUG, CRS, XTL, ZBW, OBC, the gravity line), the last
+  six runs all of that kind, reproductions by design. Aim: published values scored against later ones in a second
+  field (CODATA's adjustments, exoplanet masses), a dwarf galaxy's dispersion from few stars with binaries and
+  foreground, parallaxes where a prior is customary. The band rule, R1668.
+- **EXM run 1** (17 Dec 2026; Tom: "plan and run the exoplanet mass test"; `plans/exm-plan.md`, `runs/exm/exm.py`,
+  `runs/exm/design.py`). KNV's design in a second field: the NASA Exoplanet Archive's true-mass solutions, 252 planets
+  with four or more, the latest solution scored against the older ones' median and weighted mean; the bands simulated
+  on the design before any mass was read (R1668's first use). EK1 and EK2 killed: the weighted mean is nearer in 0.544
+  and its 1σ interval holds 0.722, both inside the honest bands. E3 and E4 held: 20 planets miss by more than 3σ (0.67
+  expected), and there the median is nearer in 14; the order's interval holds 0.591, inside its simulated band (the
+  nominal 0.826 is not reachable with a noisy T). The declarations hold at their core and fail in the tail; the tail
+  is scatter here, which the order holds, where KNV's was a shared lean, which it did not. A reproduction (Stigler,
+  Henrion and Fischhoff, Bailey); the split by field is the run's piece, on 20 planets.
+  Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §60, part 1, the physics paper §13.1
+  and §13.2, essay 42 §7, the README and `essays.html`.
+- **DSV run 1** (17 Dec 2026; Tom: "yes", to "plan and run the dwarf-galaxy dispersion test"; `plans/dsv-plan.md`,
+  `runs/dsv/`). A dwarf spheroidal's velocity dispersion from 25 single-epoch stars, by the quartiles (the read: no sum,
+  no declared tails) and by the plain Gaussian likelihood (every quoted error declared), scored against the likelihood
+  on the field's clean members (Walker et al. 2009, four galaxies); bands simulated first (R1668). D4 held (the routes
+  agree on the full clean samples within 3%). DK1, DK2, DK3 killed: on clean members the likelihood wins by more than
+  the bands allowed (the quartiles' error correction crude); in a ±50 km/s window the read wins where about a tenth is
+  foreground (Carina, Sextans: the likelihood +73% and +66% high, the read +10% and +7%) and loses where a fiftieth is
+  (Fornax, Sculptor); the read's bias above the likelihood's in Sculptor by 0.001. A slip recorded: the first execution
+  dropped single-epoch members; brought to the plan's rule and run again, the plan unchanged. A reproduction (Tukey,
+  Huber); the line, near 5 to 10% contamination, measured on real foreground.
+  Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §61, part 1, the physics paper §13.1
+  and §13.2, essay 42 §7, the README and `essays.html`.
+- **EIS run 1** (17 Dec 2026; Tom: "plan and run the Eisenstein dial"; `plans/eis-plan.md`, `runs/eis/eis.py`,
+  `run1.txt`). None killed. The dial on the hexagonal lattice Z[ω]: the read b against a − b, the handover squaring and,
+  from the upper half, the unit −ω turning it back; integers only.
+  - Every split prime ideal to norm 10⁸ (5.76 million in the sixth-turn sector) given a 12-bit word with no edge met;
+    all 664,388 to 10⁷ equal the 50-digit angle's, which needs √3 and π (E1); the mirror (a, a − b) gives 4095 − w exactly.
+  - Hecke's evenness (E2); the primes below the control's 2.5% point at every K from 16 to 1,024 (E4); Var/mean at
+    K = 256 and 10⁸ 0.374 against Z[i]'s 0.361 (E5).
+  - The stage in the lattice's own ratio s = b/(a − b) is 1/(1 + s + s²), the reciprocal of the norm form, the Cauchy at
+    ω: the lower quartile 0.36606 against (√3 − 1)/2 = 0.36603, not the plain Cauchy's 0.41421 (E3).
+  A reproduction (Hecke 1920; the reciprocal-form weighting of lattice directions classical). The reading: the dial's
+  exactness is the ring's, not the square lattice's; the stage on a lattice is the reciprocal of its norm form. No new rule.
+  Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §62, part 1, the physics paper §13.1
+  and §13.2, essay 42 §7, the README and `essays.html`.
+- **CLS run 1** (17 Dec 2026; Tom: "plan and run the class-number-2 test"; `plans/cls-plan.md`, `runs/cls/`). None
+  killed. The dial on Z[√−5], class number 2: principal primes a² + 5b² as points, non-principal ones met through the
+  fixed ideal 𝔞 = (2, 1 + √−5) as (2x + y) + y√−5 of norm 2p; the bit u < 0 on the half turn, the handover squaring and
+  the unit −1. Every word exact for 2.88 million points to 10⁸ (C1), no edge possible (α/ᾱ a root of unity only for
+  ±1); one squaring takes a non-principal point to twice an element of norm p² (C3). The stage in the plane's ratio is
+  1/(1 + 5s²) for both classes: the median 0.4473 and 0.4471 at the irrational corner 1/√5, which no symmetry fixes
+  (C5). Each class below chance (C6). Fell out: the principal class carries the axis's hole (slot 0 at −4.33σ), the
+  inert primes being principal; the non-principal class has none. A reproduction (Hecke; Lagrange, Gauss; Rudnick and
+  Waxman's Lemma 2.1). No new rule.
+  Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §63, part 1, the physics paper §13.1
+  and §13.2, essay 42 §7, the README and `essays.html`.
+- **RQF run 1** (17 Dec 2026; Tom: "plan and run the real quadratic test"; `plans/rqf-plan.md`, `runs/rqf/`). None
+  killed. The dial on Z[√2], a real quadratic field: an ideal's x = |α/α′| on [1, ε²), ε = 1 + √2; the bit x ≥ ε, the
+  handover squaring α (doubling log x) and √2 − 1 turning it back; every test the sign of α − ε^k|α′|, a pair of
+  integers. Every split prime ideal to 10⁸ (2.88 million in the lower half) written exactly against 50-digit logarithms,
+  no edge possible (R1, R2); Hecke's evenness (R3); the lower half's median 1.553764 against √ε = 1.553774, the
+  quartiles at ε^(1/4) and ε^(3/4) (R4): the primes spread as dx/x, the scale law; below chance at every K, 0.410 at
+  K = 256 (R5). The hole by x = 1, where the inert primes lie, as by the axis on the imaginary lattices. A slip recorded:
+  the first execution let in the ramified √2, caught by R2's count and stopped before any word. A reproduction (Hecke
+  1920; Pell; Fermat). The reading: the series' two laws, the turn's and the scale's, are the imaginary and the real
+  quadratic fields under one dial. No new rule.
 - **BLC run 7, motion and distance read together** (17 Dec 2026; Tom: "Write the run 7 plan and run it";
   `runs/blc/fetch7.py`, `blc7.py`, `run7.txt`). 27 of 76 kills, 23 against the prediction. The first read made a word of
   three parts, bearing, speed and parallax (128 × 64 × 64 cells), each against its ring, the parallax then bounded by

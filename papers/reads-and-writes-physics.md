@@ -2774,8 +2774,85 @@ long range, Rudnick and Waxman's through the Hecke zeros, and the floor at short
 al.'s lower-order term (arXiv:1901.07386: flat in K for √X < K < X, a constant over log X) and is reproduced
 elsewhere by sieve models (joe-meyer/primes-research, unrefereed, the same plateau at 10⁸ to 10¹⁰): a prime has no
 small factor, a condition set by congruences on the lattice, so which points are kept is tied to where they sit. The
-floor is known; the runs reproduce it with exact words and add the control. The series' own geometric guess at the switch, the
+floor is known; the runs reproduce it with exact words and add the control. And the sieve is measured (GPD run 8):
+take the lattice, remove the points whose norm has a prime factor up to z, thin the rest at random to the primes'
+density, and the floor appears. The even norms alone close a quarter of the gap; with 5, half to two thirds; the
+primes to 100 close 90 to 97 per cent (0.849 against the primes' 0.845 at 10⁷). Past the small primes, which survivors
+are prime acts as chance. Every piece of the GPD line is known, and the series' route reproduces each with exact
+integer words and no π: the stage the fairness (Hecke), the zeros the long-range rigidity (Rudnick and Waxman), the
+small primes' congruences the short-range floor. The series' own geometric guess at the switch, the
 edge picture, was killed: the stage stops at the fairness.
+
+On the sky a bit an event reads a dipole (AUG run 1). The Auger Observatory found the cosmic rays above 8 EeV coming
+more from one side, by Rayleigh's first harmonic in right ascension: cos α and sin α summed over the events. Ask instead
+only which side of the 0° and of the 90° meridian each event arrives on, two intervals of the written angle, and the
+shares are (2r/π) cos φ and (2r/π) sin φ: π enters once, where a share becomes an amplitude. On the open tenth of the
+data (release 3) the two routes agree within 0.1 to 0.4σ of their difference, and the bits pay in variance what the
+sign test is known to pay, 0.80 to 0.83 against 8/π² = 0.811, the median's efficiency. The open tenth holds the dipole
+only at 2.0σ (0.057 at 144°, against the full sample's 0.047 at 100°), so the sky's dipole is not tested here. A
+reproduction.
+
+The same file holds the spectrum (CRS run 1). Above a few EeV the flux falls as a power law, a Pareto in energy, and
+its index is found by the likelihood, the mean of ln E. Ask each event instead only whether it lies above the window's
+geometric middle √(E₁E₂), the window's corner, where E/E₁ and E₂/E exchange: the share above fixes the index with one
+logarithm for the window. In Auger's three windows the bits give 3.16, 2.59 and 3.09 against the likelihood's 3.20,
+2.59 and 3.15, within 1σ, and both breaks, the ankle at 5.4σ and the second at 3.7σ. The bits pay the price worked out
+before the run (variance ratios 0.69 to 0.78): on a clean power law the likelihood is efficient, its mean of ln E
+settling. A reproduction.
+
+How much a word of reads holds is a curve (CRS run 2). Read the same events in K slots equal in the ratio, by
+comparisons with the slots' edges, a word of log₂ K reads an event and no logarithm, and fit the index to the counts.
+The index agrees with the likelihood's at every K, and the information held climbs as the grouped Fisher information
+says, worked out first: about three quarters at one read, 0.93 at two, 0.98 at three, all of it at six. One cell of
+fifteen missed its band, set too narrow for the bootstrap's own spread. This is the trade-off between K and N geometry
+(R1662) measured: the word's first read holds most, each further read less, and a few reads hold what a logarithm an
+event holds. A reproduction (Sheppard; Fisher).
+
+The routes then ran blind (CRS run 3). Frozen as runs 1 and 2 left them and taken unchanged to the 54,473 events of
+Auger's denser array, read only after the predictions were committed, they give the index above the second knee as
+3.296 against the published 3.31, the bit within 0.8σ, and the information curve over K as worked out, in both windows.
+The second knee itself was not found as a step between the two windows chosen: the lower window held the bend, and one
+index over a bend is its upper part's. Narrower windows, read after, show it (3.02 against the published local 3.00);
+inside the bent window the routes part at large K, as they do wherever the law is not a power law. A reproduction where
+it held; the window misjudged where it did not.
+
+The same open data carry the depths of showers seen by the fluorescence telescopes (XTL run 1). The deepest fifth
+falls off exponentially, with a slope Λ_η that carries the proton–air cross-section. Read by one comparison an event at
+a pivot moved until half the tail lies beyond it, Λ = median/ln 2: 49.6 ± 4.0 g/cm², against the likelihood's 47.9 ±
+2.9, the tail's mean, on 271 showers. The tail is exponential (χ² 5.9 on 8), and the bit holds about half the
+information, as an exponential's median is known to. The open data's Λ sits 2.7σ below Auger's 55.8, a selection not
+reproduced; the cross-section itself is not reached here. A reproduction of the route.
+
+KNV's design was taken to a second field (EXM run 1): the NASA Exoplanet Archive's true masses, 252 planets with
+four or more solutions, the latest scored against the older ones, with the bands simulated on the design before any
+mass was read (R1668). There the quoted σ hold at their core: the weighted mean is nearer in 0.544 and its 1σ interval
+holds 0.722, both inside what honest errors give. They fail in the tail: 20 planets miss by more than 3σ, where 0.67
+are expected, and there the median is nearer in 14. The order's interval holds 0.591, inside its simulated band. So
+the misses are single solutions off by themselves, which the order holds, not KNV's older values leaning together,
+which no read of them can see. A reproduction; the split by field rests on 20 planets.
+
+The stock-take's other aim, a dispersion from few stars with contaminants, was taken to four dwarf spheroidals
+(DSV run 1, Walker et al. 2009): 25 single-epoch stars at a time, the spread by the quartiles against the plain
+Gaussian likelihood, scored against the likelihood on the field's clean members. On clean members the likelihood is
+nearer, by more than the simulated bands allowed. In a ±50 km/s window, member or not, the line is the foreground's
+share: with about a tenth (Carina, Sextans) the likelihood is pulled 66 to 73% high and the quartiles 7 to 10%, and the
+quartiles are nearer; with a fiftieth (Fornax, Sculptor) the likelihood still is. A reproduction; the crossover, near 5
+to 10% contamination, is where the simulation put it.
+
+The dial was carried to the hexagonal lattice (EIS run 1), the Eisenstein integers, where every direction's angle
+needs √3. The read is the sign of b against a − b, the handover the ring's squaring with a unit turning the upper half
+back, integers only; every prime ideal to norm 10⁸ was written exactly, and all to 10⁷ match the 50-digit angle. In the
+lattice's own ratio the stage is 1/(1 + s + s²), the reciprocal of its norm form, as the square lattice's is
+1/(1 + s²): the Cauchy at ω rather than at i, rational, with √3 and π only at the total (the lower quartile 0.36606
+against 0.36603). The primes' rigidity is the same in size on both lattices (0.374 against 0.361 at K = 256). A
+reproduction (Hecke); the exactness is the ring's, not the square lattice's.
+
+A ring with two ideal classes was put on the dial (CLS run 1, Z[√−5]): principal primes a² + 5b² as points, the
+others, which no element generates, met through a fixed ideal as points of norm 2p in the same plane. Every word is
+exact to 10⁸, and one squaring carries a non-principal prime into the principal class: the dial carries the class
+group. The stage is 1/(1 + 5s²) in both classes, and their medians sit at the corner 1/√5 (0.4473 and 0.4471 against
+0.4472), which no integer point meets and no symmetry of the lattice fixes. The hole by the axis is the principal
+class's alone, where the inert primes lie. A reproduction (Hecke; Gauss; Rudnick and Waxman).
 
 ### 13.2 The seams found
 
@@ -2822,10 +2899,18 @@ edge picture, was killed: the stage stops at the fairness.
 | One star's distance from its own parallax | the interval ϖ ± kσ through the exchange, reaching ∞ where the parallax gives no upper bound; it holds the truth at its nominal rate at every f (65.6–69.3% against 68.3%), declaring nothing | a finite interval from a declared prior; at its nominal rate only where the parallax dominates, 25–52% at f ≥ 1, missing toward the prior | Q | SPX |
 | One quantity from many published values (H₀) | the median, 68 (95% range 66–69) on Huchra's 583 values, declaring nothing of the quoted errors; within 1 when any large method group is dropped | the inverse-variance mean, declaring every σ: 66.4, eight formal errors below the median, with a quarter of entries beyond 2σ; one stray entry quoted at σ 0.03 takes it to 20 | Q | HMD |
 | The same, scored against values known later (172 PDG quantities) | the median nearer in 0.372; where the weighted mean misses by 3σ, the median misses by as much; its order interval holds in 0.599 against 0.821 | the weighted mean nearer in 0.628; its 1σ interval holds in 0.471 against 0.683, 14% beyond 3σ | Q, measured | KNV |
+| The same on exoplanet masses, against the latest solution (252 planets) | the median nearer in 0.456; beyond 3σ (20 planets) nearer in 14; its order interval holds in 0.591, inside its simulated band | the weighted mean nearer in 0.544; its 1σ interval holds in 0.722, inside the honest band; 0.079 beyond 3σ against 0.003 | Q, measured | EXM |
+| A dispersion from few stars with foreground (four dwarf spheroidals, 25 stars) | the quartiles; within 10% where a tenth of the sample is foreground, nearer there; behind on clean members, their error correction crude | the plain likelihood; 66 to 73% high with a tenth foreground; nearer on clean members and with a fiftieth | Q, measured | DSV |
 | A correlation from bits | pivots levelled on comparison bits at the ratio's quartiles, ρ = a/√(a² + b²): no π, no trigonometric call, one root; within 0.0037 of the full-resolution ρ on LIGO; both values needed at the comparator | the one-bit correlator, ρ = sin(πr/2) from signs alone: π and a sine a lag; within 0.0038 | N | OBC |
 | A convergent point | votes, one bit a star a step: the least-absolute point, no squares; holds at a tenth of field stars (0.74°), breaks at a quarter | the least-squares eigenvector, or every star placed by its parallax and the mean velocity taken; moves 17.65° at a tenth | Q, measured | CPV, HYC |
 | A resonance's mass and width (the Z) | the votes' median, one bit an event, no model: 90.758 GeV; the quartiles' half-width 1.698, the line blurred | the Voigt fit, a declared Gaussian and Γ put in: 90.765, σ 1.585; with Γ free, width and blur not parted (Γ 3.77 against 2.50) | N for the centre, Q for the width | ZBW |
 | A Gaussian prime's slot among K | the dial in integers: b ≥ a, then a + bi squared; eight steps a byte, no π, no call, exact with no check; 3.9 s for 664,360 bytes in plain Python | floor(K · atan2(b, a)/(π/2)): a transcendental call a prime; float64 right here (no slope near an edge) and 0.013 s in numpy, 60 digits 6.9 s | N | GPD |
+| An Eisenstein prime's slot among K (the hexagonal lattice) | the dial in integers: b against a − b, then squaring and the unit −ω; exact with no check, no √3, no π | the angle, atan2 with √3 and π; agrees on all 5.76 million in float64, checked at 50 digits to 10⁷ | arithmetic, measured | EIS |
+| A prime ideal's slot among K with two classes (Z[√−5]) | the dial in integers on the half turn: u < 0, then squaring and −1; the non-principal class through 𝔞, its first square principal; exact, no √5, no π | the angle, atan2 with √5 and π; agrees on all 2.88 million in float64, checked at 50 digits to 10⁷ | arithmetic, measured | CLS |
+| A dipole in arrival directions | two bits an event, which side of two meridians; no trigonometric call, π once at the share's conversion; variance 1.20 to 1.26 times Rayleigh's | Rayleigh's sums of cos α and sin α, two calls an event, π in every angle; 8/π² of the bits' variance | N, meeting | AUG |
+| A power law's index (cosmic rays) | one bit an event, above the window's geometric middle; one logarithm a window; variance 1.28 to 1.46 times the likelihood's, as the formula says; both breaks seen | the truncated likelihood, ln E of every event, a mean (of ln E, which settles); efficient on a clean power law | N, meeting | CRS |
+| How much a word of K reads holds | K slots equal in the ratio, comparisons only; 0.69–0.78 at one read, 0.98–0.99 at three, 1.000 at six, the grouped information worked out first | the likelihood, a logarithm an event: the whole, 1 | N, meeting | CRS run 2 |
+| An exponential tail's slope (shower depth, Λ_η) | one bit an event at a pivot moved to the tail's median, Λ = median/ln 2; about half the information | the tail's mean, every event summed; efficient on a clean exponential | N, meeting | XTL |
 | What quantum mechanics calls weird | the stage read: Born's weight the heat at one slope, a state the whole sweep about its pick, no value without a total, the outcome the cycle's write, the pivot a choice, the ray's one free factor the carried thumb (R1631) | a held whole expected: a point with a value, a carried mean, a total; the stage met in that frame looks strange; Bell's correlations stand in both | reading | R1557, R1590, R1605, R1620, R1626, R1631; TSR, BNT |
 
 ### 13.3 What each seam rests on

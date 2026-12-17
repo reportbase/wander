@@ -1,0 +1,5 @@
+X0 fixed, tail resampled (271 events): ratio 0.534 +- 0.009
+simulated exponential tails of 271: ratio 0.478 (asymptotic 0.480)
+X0 over resamples: sd 2.67 g/cm2, against the likelihood sd 2.91
+tail: mean 47.87, sd 48.10 (an exponential has sd = mean), median/ln2 49.57
+bootstrap ratio over 100 exponential samples of 271: mean 0.522, sd 0.207; share at or above 0.530: 0.37
