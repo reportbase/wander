@@ -63,6 +63,25 @@ offset o_c ~ N(0, 0.011 mas); each of its stars a parallax ϖ_ref(1 + δ_c)⁻¹
 own. 2,000 such whole samples; the 0.5% and 99.5% points of each statistic, per bin, are the bands. The model is
 stated; the bands carry its range of scales, truth errors and offsets, not one value of each.
 
+**The bands, computed 17 Dec 2026 before any parallax was read** (`runs/gcp/bands.txt`; only σ_ϖ and ϖ_ref enter).
+The selection keeps 32 clusters and 175,368 members (28 dropped after selection, 27 by the field's share or too few
+members: listed there); by bin [0, 0.2) 4,362, [0.2, 0.5) 20,894, [0.5, 1) 30,285, [1, 2) 40,080, [2, 5) 51,805,
+[5, ∞) 27,942, so all four judged bins are judged.
+
+| bin in f | G1 the read covers | G2 the read reaches ∞ |
+| --- | --- | --- |
+| [0.5, 1) | 0.6202 to 0.7030 | 0.3460 to 0.4415 |
+| [1, 2) | 0.6280 to 0.6961 | 0.6059 to 0.6523 |
+| [2, 5) | 0.6374 to 0.6871 | 0.7338 to 0.7599 |
+| [5, ∞) | 0.6395 to 0.6840 | 0.7877 to 0.8128 |
+
+G3, the share of the read's misses at f ≥ 1 that are too near: 0.4820 to 0.5219.
+
+**The fetch's correction, before the bands.** 47 Tuc (NGC 104, 116,264 rows) came back cut short twice with no error
+(100,000 in two parts, 110,249 in three); `fetch.py` now splits into parts of 20,000 and checks each part against its
+own COUNT, and the refetch matched. The other 59 clusters matched their counts the first time. The stars' files,
+sha256 of their sorted per-file hashes `ac821cb1…73e2bd` (`runs/gcp/fetch.txt`).
+
 ## Predictions
 
 - **G1 (the read is calibrated at every f).** In each judged bin the share of stars whose interval ϖ ± 1.1σ_ϖ holds

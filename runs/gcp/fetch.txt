@@ -1,0 +1,152 @@
+Harris rows 147, Vasiliev-Baumgardt rows 170
+clusters to fetch: 60; dropped before fetching: 87
+   dropped Pal 2 |b| < 15
+   dropped Pyxis |b| < 15
+   dropped NGC 2808 |b| < 15
+   dropped NGC 3201 |b| < 15
+   dropped NGC 4372 |b| < 15
+   dropped Rup 106 |b| < 15
+   dropped NGC 4833 |b| < 15
+   dropped NGC 5139 |b| < 15
+   dropped NGC 5286 |b| < 15
+   dropped AM 4 no member annulus
+   dropped NGC 5927 |b| < 15
+   dropped NGC 5946 |b| < 15
+   dropped BH 176 a Harris field missing
+   dropped NGC 5986 |b| < 15
+   dropped Lynga 7 a Harris field missing
+   dropped NGC 6139 |b| < 15
+   dropped Terzan 3 |b| < 15
+   dropped 1636-283 a Harris field missing
+   dropped NGC 6235 |b| < 15
+   dropped NGC 6256 |b| < 15
+   dropped NGC 6266 |b| < 15
+   dropped NGC 6273 |b| < 15
+   dropped NGC 6284 |b| < 15
+   dropped NGC 6287 |b| < 15
+   dropped NGC 6293 |b| < 15
+   dropped NGC 6304 |b| < 15
+   dropped NGC 6316 |b| < 15
+   dropped NGC 6325 |b| < 15
+   dropped NGC 6333 |b| < 15
+   dropped NGC 6342 |b| < 15
+   dropped NGC 6356 |b| < 15
+   dropped NGC 6355 |b| < 15
+   dropped NGC 6352 |b| < 15
+   dropped IC 1257 a Harris field missing
+   dropped Terzan 2 |b| < 15
+   dropped Terzan 4 a Harris field missing
+   dropped HP 1 |b| < 15
+   dropped Liller 1 |b| < 15
+   dropped NGC 6380 a Harris field missing
+   dropped Terzan 1 |b| < 15
+   dropped Ton 2 |b| < 15
+   dropped NGC 6388 |b| < 15
+   dropped NGC 6402 |b| < 15
+   dropped NGC 6401 |b| < 15
+   dropped NGC 6397 |b| < 15
+   dropped Pal 6 |b| < 15
+   dropped Djorg 1 |b| < 15
+   dropped Terzan 5 |b| < 15
+   dropped NGC 6440 |b| < 15
+   dropped NGC 6441 |b| < 15
+   dropped Terzan 6 |b| < 15
+   dropped NGC 6453 |b| < 15
+   dropped UKS 1 |b| < 15
+   dropped NGC 6496 |b| < 15
+   dropped Terzan 9 |b| < 15
+   dropped Djorg 2 |b| < 15
+   dropped NGC 6517 |b| < 15
+   dropped Terzan 10 a Harris field missing
+   dropped NGC 6522 |b| < 15
+   dropped NGC 6535 |b| < 15
+   dropped NGC 6528 |b| < 15
+   dropped NGC 6539 |b| < 15
+   dropped NGC 6540 |b| < 15
+   dropped NGC 6544 |b| < 15
+   dropped NGC 6541 |b| < 15
+   dropped NGC 6553 |b| < 15
+   dropped NGC 6558 |b| < 15
+   dropped IC 1276 |b| < 15
+   dropped Terzan 12 a Harris field missing
+   dropped NGC 6569 |b| < 15
+   dropped NGC 6624 |b| < 15
+   dropped NGC 6626 |b| < 15
+   dropped NGC 6638 |b| < 15
+   dropped NGC 6637 |b| < 15
+   dropped NGC 6642 |b| < 15
+   dropped NGC 6652 |b| < 15
+   dropped NGC 6656 |b| < 15
+   dropped Pal 8 |b| < 15
+   dropped NGC 6681 |b| < 15
+   dropped NGC 6712 |b| < 15
+   dropped NGC 6715 |b| < 15
+   dropped NGC 6717 |b| < 15
+   dropped NGC 6749 |b| < 15
+   dropped NGC 6760 |b| < 15
+   dropped NGC 6779 |b| < 15
+   dropped Pal 10 |b| < 15
+   dropped NGC 6838 |b| < 15
+NGC 104    count  116264 fetched  100000 parts 2 sha256 78fb7d947b377b98  CUT SHORT
+NGC 288    count   10899 fetched   10899 parts 1 sha256 7d82231c9610f132
+NGC 362    count   15141 fetched   15141 parts 1 sha256 46bac90e54d44c8b
+NGC 1261   count    4722 fetched    4722 parts 1 sha256 6961084a2ea6cd9c
+Pal 1      count    2189 fetched    2189 parts 1 sha256 da095105daff2e04
+AM 1       count      55 fetched      55 parts 1 sha256 bfb75190a949e9b6
+Eridanus   count      64 fetched      64 parts 1 sha256 ebd521a141c7ede0
+NGC 1851   count   10749 fetched   10749 parts 1 sha256 e6975d062192861b
+NGC 1904   count    6780 fetched    6780 parts 1 sha256 33a79914c228269b
+NGC 2298   count    3399 fetched    3399 parts 1 sha256 2cf4ac8a7da3e29d
+NGC 2419   count    2170 fetched    2170 parts 1 sha256 af22e54b7eb33258
+E 3        count    2158 fetched    2158 parts 1 sha256 a5bceaaa03beca59
+Pal 3      count      87 fetched      87 parts 1 sha256 6a86009346fab977
+Pal 4      count     103 fetched     103 parts 1 sha256 ed4bd933335feda0
+NGC 4147   count    1144 fetched    1144 parts 1 sha256 a34c2252d196e17c
+NGC 4590   count   10057 fetched   10057 parts 1 sha256 6e2fee9e46d6bedc
+NGC 5024   count    9268 fetched    9268 parts 1 sha256 ff2f6455dcd8b357
+NGC 5053   count    2742 fetched    2742 parts 1 sha256 aff95b48915450f4
+NGC 5272   count   25529 fetched   25529 parts 1 sha256 bd7683d1712cb2e0
+NGC 5466   count    6330 fetched    6330 parts 1 sha256 defd17817c2b4a71
+NGC 5634   count    1473 fetched    1473 parts 1 sha256 374234914942ef79
+NGC 5694   count     729 fetched     729 parts 1 sha256 bd0c03f638331813
+IC 4499    count    3184 fetched    3184 parts 1 sha256 4dd2e19df4877d30
+NGC 5824   count    5480 fetched    5480 parts 1 sha256 20bd86a11a048c19
+Pal 5      count    1410 fetched    1410 parts 1 sha256 e7370cbf2e540e2e
+NGC 5897   count    8069 fetched    8069 parts 1 sha256 db421ee2b65760a1
+NGC 5904   count   24665 fetched   24665 parts 1 sha256 d08595527fcf6bcc
+Pal 14     count     211 fetched     211 parts 1 sha256 a9221e60f883e5b4
+NGC 6093   count   11768 fetched   11768 parts 1 sha256 2876884cdf913784
+NGC 6121   count   26752 fetched   26752 parts 1 sha256 18a4cbb12c12d1ea
+NGC 6101   count    8006 fetched    8006 parts 1 sha256 79939885e8d2bc00
+NGC 6144   count   62196 fetched   62196 parts 2 sha256 713f9f47b2e1f4a3
+NGC 6171   count   13606 fetched   13606 parts 1 sha256 bccbf4ecac6e4733
+NGC 6205   count   34500 fetched   34500 parts 1 sha256 c0fc2bcb9798745f
+NGC 6229   count    1212 fetched    1212 parts 1 sha256 58b7cde95a82d518
+NGC 6218   count   19913 fetched   19913 parts 1 sha256 15b9afd3a8b054b2
+NGC 6254   count   28430 fetched   28430 parts 1 sha256 17848ba49a6efc91
+Pal 15     count     423 fetched     423 parts 1 sha256 3dbd67b3db3fdafe
+NGC 6341   count   15776 fetched   15776 parts 1 sha256 60685b33aeeb3985
+NGC 6366   count   17732 fetched   17732 parts 1 sha256 a2fc6f86dc2c01d3
+NGC 6362   count   24678 fetched   24678 parts 1 sha256 596fa957848fbedf
+NGC 6426   count    9556 fetched    9556 parts 1 sha256 6119f3ced8190a7e
+NGC 6584   count    9235 fetched    9235 parts 1 sha256 2cc0a3be38d23333
+NGC 6723   count   15070 fetched   15070 parts 1 sha256 25eda246f0461063
+NGC 6752   count   70708 fetched   70708 parts 2 sha256 f617c9d688cba4f5
+Terzan 7   count    2741 fetched    2741 parts 1 sha256 36db9bda9241cc92
+Arp 2      count    7169 fetched    7169 parts 1 sha256 3b87cd716227e26f
+NGC 6809   count   26965 fetched   26965 parts 1 sha256 ccdad93e08a1870e
+Terzan 8   count     909 fetched     909 parts 1 sha256 aea98ed186e9e123
+Pal 11     count    7347 fetched    7347 parts 1 sha256 0a1cb0ada70f8975
+NGC 6864   count    3090 fetched    3090 parts 1 sha256 a33968a2ded648a6
+NGC 6934   count    6066 fetched    6066 parts 1 sha256 7d1663221980b2ac
+NGC 6981   count    3518 fetched    3518 parts 1 sha256 324cc882290391e4
+NGC 7006   count    1263 fetched    1263 parts 1 sha256 dc07a6b291ff36f3
+NGC 7078   count   20877 fetched   20877 parts 1 sha256 498b937fce470a0f
+NGC 7089   count   11312 fetched   11312 parts 1 sha256 b030789c138a8283
+NGC 7099   count    9119 fetched    9119 parts 1 sha256 f595754b54f613c1
+Pal 12     count    1027 fetched    1027 parts 1 sha256 8120c66e6c783a54
+Pal 13     count      75 fetched      75 parts 1 sha256 53be38e219c85223
+NGC 7492   count     553 fetched     553 parts 1 sha256 6ddb40a449a2e9d3
+all 60 clusters, 730399 rows, 1 cut short; sha256 of the per-cluster hashes 29df07afed742958130b652d99c4a8536a8723617bc62061d1e255e7e875d1fa
+refetch: NGC 104    count  116264 fetched  116264 parts 6 sha256 481f1ad730dfcdcf
+refetch: all 1 clusters, 116264 rows, 0 cut short; sha256 of the per-cluster hashes 4709338f269913fd5fc089185ed6e3e831fd1ff99b3a75d574189af580936559

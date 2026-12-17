@@ -1,0 +1,33 @@
+clusters kept 32, dropped after selection 28
+   dropped Pal 1 27 members < 30
+   dropped AM 1 0 members < 30
+   dropped Eridanus 2 members < 30
+   dropped E 3 field 78.4 of 139 members > 5%
+   dropped Pal 3 5 members < 30
+   dropped Pal 4 7 members < 30
+   dropped NGC 5053 field 12.5 of 87 members > 5%
+   dropped NGC 5694 28 members < 30
+   dropped IC 4499 field 23.1 of 382 members > 5%
+   dropped Pal 5 field 54.2 of 122 members > 5%
+   dropped NGC 5897 field 100.9 of 1041 members > 5%
+   dropped Pal 14 field 8.7 of 32 members > 5%
+   dropped NGC 6144 field 292.8 of 726 members > 5%
+   dropped NGC 6171 field 276.3 of 933 members > 5%
+   dropped Pal 15 field 15.0 of 32 members > 5%
+   dropped NGC 6366 field 479.0 of 2839 members > 5%
+   dropped NGC 6362 field 232.6 of 3975 members > 5%
+   dropped NGC 6426 field 100.5 of 212 members > 5%
+   dropped NGC 6584 field 84.7 of 1174 members > 5%
+   dropped NGC 6723 field 303.8 of 2695 members > 5%
+   dropped Terzan 7 field 122.8 of 153 members > 5%
+   dropped Arp 2 field 513.6 of 518 members > 5%
+   dropped Terzan 8 field 35.5 of 150 members > 5%
+   dropped Pal 11 field 385.9 of 442 members > 5%
+   dropped NGC 7006 field 3.4 of 52 members > 5%
+   dropped Pal 12 field 8.4 of 68 members > 5%
+   dropped Pal 13 9 members < 30
+   dropped NGC 7492 field 8.7 of 43 members > 5%
+members 175368; by bin: [0, 0.2) 4362, [0.2, 0.5) 20894, [0.5, 1) 30285, [1, 2) 40080, [2, 5) 51805, [5, inf) 27942
+G1 the read covers: [0.5, 1) 0.6202 to 0.7030  [1, 2) 0.6280 to 0.6961  [2, 5) 0.6374 to 0.6871  [5, inf) 0.6395 to 0.6840
+G2 the read reaches infinity: [0.5, 1) 0.3460 to 0.4415  [1, 2) 0.6059 to 0.6523  [2, 5) 0.7338 to 0.7599  [5, inf) 0.7877 to 0.8128
+G3 share of the read's misses at f >= 1 that are too near: 0.4820 to 0.5219
