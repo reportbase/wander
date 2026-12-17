@@ -8953,7 +8953,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - Fell out (R1599): without the inert lump the primes sit at 0.78 to 0.84 of chance in the finest cells at every X, and
     at 10⁵ and 10⁶ flatten there with K 13 to 52 times √X, where RW's leading form and the offset model are both 1.
     A slow climb or a floor; more bits at small X would settle it.
-  No overshoot (S4). Not a new result: a crossover not reached, measured. No new rule.
+  No overshoot (S4). Not a new result: a crossover not reached, measured. No new rule. Carried out 17 Dec (Tom: "Update
+  the papers and essays and merge"): runs §56, part 1, the physics paper §13.1, essay 42 §7, the README and
+  `essays.html`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

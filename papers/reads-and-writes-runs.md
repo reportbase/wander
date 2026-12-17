@@ -1457,5 +1457,15 @@ Predictions first.
     (1 − q) + q·L.
   - The primes (0.445) lie below the thinned lattice's 2.5% point at every K from 16 to 1,024. Their evenness is their
     own, not the lattice's.
+- **Run 5** (17 Dec 2026, Tom: "plan and run the crossover"): **S4, S6 not killed; S1, S2, S3, S5 killed**.
+  - The question: at what K do the primes become chance? 14-bit words (16,384 cells) for every prime ideal to 10⁸,
+    all exact; cut to 12 bits they equal run 2's.
+  - Not reached: Var/mean reaches 0.9 only at 10⁵ (K = 12,398); at 10⁸ it is 0.774 at K = 16,384.
+  - The edge picture, the sweep's slot meeting the lattice's hole at K = (π/2)√X, does not place the switch: the one K*
+    is 39 √X, and the 0.75 level grows as X^0.38. The offset model of runs 2 and 3 saturates too soon (7.3 times).
+  - The control's band was set without the inert primes' lump at angle 0; without it the control reads 0.94 to 1.01.
+  - Fell out (R1599): without the lump the primes sit at 0.78 to 0.84 of chance in the finest cells at every X, and
+    at 10⁵ and 10⁶ flatten there with K 13 to 52 times √X, where the leading form and the offset model both give 1.
+    A slow climb or a floor; more bits at small X would settle it.
 - A reproduction (Fermat; Hecke 1918; Rudnick and Waxman 2019). The lower-order term is measured, not explained, and
   kept (R1599).

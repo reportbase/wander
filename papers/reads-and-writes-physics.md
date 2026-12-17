@@ -2743,7 +2743,12 @@ inert primes, all at angle 0, fill the hole the split primes leave by the axis. 
 (GPD run 4): every primitive lattice point together is far more rigid still (0.042 at K = 256, growing as K, an error at
 the windows' edges), but the same lattice thinned at random to the primes' density is nearly chance (0.872, as a
 thinning predicts), and the primes lie below it at every K from 16 to 1,024. Which lattice points are prime is what
-keeps the directions even.
+keeps the directions even. Where they stop being even was not found (GPD run 5): with 14-bit words to 10⁸, all exact,
+Var/mean reaches 0.9 only at 10⁵. The series' own picture, the sweep's slot meeting the lattice's hole by the axis at
+K = (π/2)√X, does not place the switch (the one crossing is at 39 √X), and the lower-order term read at K ≤ 1,024 has
+it saturate too soon. With the inert primes' lump at angle 0 taken out, the primes sit at about 0.8 of chance in cells
+13 to 52 times finer than √X, where the conjecture's leading form is already 1: recorded where it fell, a slow climb
+or a floor, for more bits at small X to settle.
 
 ### 13.2 The seams found
 
