@@ -207,3 +207,39 @@ learning from run 2's kill: the variance ratio and every σ from ten independent
 Kills: **KB1** a difference beyond 2 σ; **KB2** W_high's γ outside its band; **KB3** no step, or one under 2 σ; **KB4** a
 ratio outside its band. Reported, not predicted: N per window, the bits' γ in half-decade windows from 0.1 to 3 EeV
 beside the published local index, and the ankle region in this array.
+
+#### Run 3 results (17 December 2026): B1, B2, B4 hold; B3 killed
+
+`runs/crs/crs3.py`, output `runs/crs/run3.txt`. 54,481 distinct events, 54,473 at θ < 40° with an energy, median
+0.137 EeV (so `sd_energy` is in EeV, as taken). W_low holds 43,013 events, W_high 4,513.
+
+| window | likelihood γ | bits γ (K = 2) | K = 2, 4, 8, 16, 64: ratio measured / formula |
+| --- | --- | --- | --- |
+| [0.1, 0.2) | 3.165 ± 0.025 | 3.192 ± 0.030 (1.74 σ) | 0.715/0.729, 0.941/0.931, 0.979/0.983, 0.994/0.996, 0.995/1.000 |
+| [0.3, 3) | 3.296 ± 0.037 | 3.267 ± 0.051 (0.80 σ) | 0.517/0.505, 0.841/0.844, 0.959/0.958, 0.991/0.989, 1.002/0.999 |
+
+- **B1 holds** in both windows (1.74 σ and 0.80 σ).
+- **B2 holds**: W_high's γ 3.296 against the published 3.31, 0.014 apart, within about half its own σ.
+- **B4 holds**: all ten ratios within 1.4 se of the formula, the noise now taken from ten independent bootstraps (the
+  ten's spread 0.03 to 0.06 at K = 2, so run 2's kill was the band's). In the wide window W_high one bit holds only
+  half (L = ln 10: the middle is far from where the events are), and the curve still climbs to 1 as worked out.
+- **B3 killed**: the step by bits from W_low to W_high is +0.076, 1.3 σ, where the published turn-over gives about 0.28
+  between the windows' unfolded means. W_low's single index came out 3.16 to 3.19, not near 3.0.
+
+What killed it, read after: W_low is not one power law, and a single index over it is a weighted average dominated by
+its upper part. The windows of a fifth of a decade (reported, not predicted) show the turn-over plainly: by bits 3.02 ±
+0.05 in [0.100, 0.158) against the published local index 3.00, then 3.27 ± 0.08, 3.25, 3.32 against 3.17, 3.27, 3.31.
+The bend inside W_low shows also as the routes parting at large K (the grouped γ 3.6 to 5.3 σ of their small difference
+from the likelihood's at K = 8, 16, 64, where they agree in W_high): when the law is not a power law, each route gives
+its own number, as above 46 EeV in run 1. The prediction chose a window twice too wide for the feature. The kill stays;
+a narrower window would be a new run with its own prediction, and the fifth-decade table, having been seen, could not
+be its blind test.
+
+Reported, not predicted: above 0.63 EeV the bits fall to 2.29 ± 0.37, 2.80 ± 0.62, 2.71 ± 1.04 on 514, 191 and 72
+events, below the published 3.33 to 3.34 by up to 2.8 σ in the first of them, well below the ankle at 3.9 EeV. Not
+looked into; the SD750's own spectrum there carries the small array's few events, and this is not a measurement.
+
+What the run shows: the routes frozen in runs 1 and 2, taken unchanged to 54,000 events none of them had seen, give
+Auger's SD750 index above the turn-over to 0.014 and follow the information curve worked out beforehand in both
+windows; the second knee was not found by the window the prediction chose, though narrower windows read after show it.
+A reproduction where it held; a misjudged window where it did not. No new rule.
