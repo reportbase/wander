@@ -1712,3 +1712,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   a contrast. As predicted: none killed on the Pleiades, Praesepe, α Persei, IC 2391 (99.15%, 95.77%) and NGC 2516
   (90.72%, 99.02%); IC 2602 and Coma all four killed. `runs/blc/blc5.py`, `run5.txt`. Plan, runs §50 ("runs 1 to 5"),
   SPN "BLC run 5", part 1's sentence and status row.
+  17 Dec 2026 (Tom: "Write the blind run plan and run it"): BLC run 6, the blind run. The prediction (KG1x to KG4x, x
+  = e to j) committed before the stars were fetched; six clusters chosen from Hunt & Reffert's cluster table alone
+  (whole-cone counts time out at the archive, so the cones were sized from run 3's densities); `runs/blc/fetch6.py`
+  count-checks every strip. Run 5's route taken unchanged (`blc6.py` execs `blc5.py`'s definitions). As predicted on
+  all 24: Blanco 1, NGC 2547, NGC 3532, NGC 2682, Ruprecht 147 none killed (recovery 94.47% to 100%, purity 93.94% to
+  99.61%); NGC 6633 all four killed. `run6.txt`. Plan, runs §50 ("runs 1 to 6"), SPN "BLC run 6", part 1's sentence
+  and status row.

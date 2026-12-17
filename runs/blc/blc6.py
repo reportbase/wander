@@ -20,7 +20,18 @@ route5, bearing_slot, address = ns["route5"], ns["bearing_slot"], ns["address"]
 T0 = time.time(); out = []
 def say(*a):
     s = " ".join(str(x) for x in a); print(s, flush=True); out.append(s)
-SHA = {}                                      # filled from fetch6.py's printed hashes once the fetch is whole
+SHA = {"ngc2682-gaia.csv": "76eb39e8f4f75e3fb120e2052fb76e7428d8325250fe478218814e54b6b559bb",
+       "ngc2682-hr.tsv": "e6a307ff5255d696e8c8536afbdddd29940948f479a98daf0fea1411d1cfb342",
+       "blanco1-gaia.csv": "6ece6f7f7bba7066d4364aac284a5f3c805430d75979e06d7ba7a70596d41e97",
+       "blanco1-hr.tsv": "496cfc2628835b737f7c4bf7440cacb7899cb08708ceb4211cdc3dcea8934d44",
+       "ngc2547-gaia.csv": "6c9d0247a47bbe7a1873fe1533f89446dd46b5a05b68f8e1407f850d927742ce",
+       "ngc2547-hr.tsv": "de36065bebe1bb1d7eddbb9b011bff04cee651ebd4fe42932a4280c2dfcdbf2f",
+       "ngc6633-gaia.csv": "587f2467981a3e338ffe3915ff18dc067f850b5dff0d55b87b788429d3fcb527",
+       "ngc6633-hr.tsv": "220866b7e1c2f5f78fa263edea44836fa85694c6328a9cb2289b97cd3d6c3b53",
+       "ngc3532-gaia.csv": "5ed55c037563cb297829526301d5a2f7b4d734984a6f92312d7439d4ba569b15",
+       "ngc3532-hr.tsv": "168cd13156cee5636c362ef6c4558ea81407e9dae82bc44f90b6f7e8ade10f09",
+       "rup147-gaia.csv": "aeb8e7840d35e48363b2d5ae4ff7f29ca7d72aa2e4eab1f27ec84c3b80dc8c35",
+       "rup147-hr.tsv": "7fcaa964ad11726d8edd5a111cf245dfbe02df9a0363d9deba8d54a16fde09f5"}
 for f, h in SHA.items():
     assert hashlib.sha256(open(f"{C}/{f}", "rb").read()).hexdigest() == h, f
 CL = [("Blanco 1", "e", f"{C}/blanco1-gaia.csv", f"{C}/blanco1-hr.tsv", (18.72451366, 2.59262019), 4.23183644),
