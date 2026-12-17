@@ -2721,6 +2721,15 @@ regression slope, so pivots levelled on comparison bits at the ratio's quartiles
 (Van Vleck's ρ = sin(πr/2)), with no π. Its price is the comparator's: both values at once. From signs alone the way
 back pays π at the half turn (Sheppard).
 
+In particle physics the stage is the physics (ZBW run 1). A short-lived particle's mass is spread on the Breit–Wigner,
+a Cauchy with centre M and half-width Γ/2: no mean, the median its centre. On 2,304 CMS 2010 dimuon events, a pivot
+moved by one bit an event, in a window centred on itself, puts the Z's peak at 90.758 ± 0.060 GeV. The Voigt fit, the
+Breit–Wigner convolved with a Gaussian resolution and the PDG's Γ held, puts it at 90.765 ± 0.068: two routes, one
+answer, both 0.43 GeV under the PDG's 91.188 by the sample's momentum scale. The votes' quartiles give a half-width of
+1.698 GeV, the line blurred by the fit's resolution 1.719. What the read cannot do is part the width from the blur: that
+takes a declared Gaussian, and with Γ left free the fit takes blur and tail for width (3.77 GeV against 2.50). A
+reproduction.
+
 ### 13.2 The seams found
 
 | Question | The read (SHV) | The carried view (DHV) | Kind | Where found |
@@ -2768,6 +2777,7 @@ back pays π at the half turn (Sheppard).
 | The same, scored against values known later (172 PDG quantities) | the median nearer in 0.372; where the weighted mean misses by 3σ, the median misses by as much; its order interval holds in 0.599 against 0.821 | the weighted mean nearer in 0.628; its 1σ interval holds in 0.471 against 0.683, 14% beyond 3σ | Q, measured | KNV |
 | A correlation from bits | pivots levelled on comparison bits at the ratio's quartiles, ρ = a/√(a² + b²): no π, no trigonometric call, one root; within 0.0037 of the full-resolution ρ on LIGO; both values needed at the comparator | the one-bit correlator, ρ = sin(πr/2) from signs alone: π and a sine a lag; within 0.0038 | N | OBC |
 | A convergent point | votes, one bit a star a step: the least-absolute point, no squares; holds at a tenth of field stars (0.74°), breaks at a quarter | the least-squares eigenvector, or every star placed by its parallax and the mean velocity taken; moves 17.65° at a tenth | Q, measured | CPV, HYC |
+| A resonance's mass and width (the Z) | the votes' median, one bit an event, no model: 90.758 GeV; the quartiles' half-width 1.698, the line blurred | the Voigt fit, a declared Gaussian and Γ put in: 90.765, σ 1.585; with Γ free, width and blur not parted (Γ 3.77 against 2.50) | N for the centre, Q for the width | ZBW |
 | What quantum mechanics calls weird | the stage read: Born's weight the heat at one slope, a state the whole sweep about its pick, no value without a total, the outcome the cycle's write, the pivot a choice, the ray's one free factor the carried thumb (R1631) | a held whole expected: a point with a value, a carried mean, a total; the stage met in that frame looks strange; Bell's correlations stand in both | reading | R1557, R1590, R1605, R1620, R1626, R1631; TSR, BNT |
 
 ### 13.3 What each seam rests on

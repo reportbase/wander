@@ -1641,7 +1641,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   read by votes and fitted with a Voigt profile, on scikit-hep-testdata's CMS 2010 dimuons (`uproot-Zmumu.root`, sha256 in
   the plan; ZMUMU sets its path). `zbw.py` needs uproot and scipy. Run 1: none killed. The median is 90.758 GeV and the
   fit 90.765 GeV, both 0.43 GeV below the PDG. The half-width is 1.698 GeV, the Breit–Wigner blurred by the fit's
-  σ. SPN "ZBW run 1". Not yet in the papers. No page.
+  σ. SPN "ZBW run 1". No page.
+
+  17 Dec 2026 (Tom: "yes"): carried out: runs §55; part 1 (a status row after CPV's); the physics paper §13.1 (a
+  paragraph before §13.2) and §13.2 (a seam row after CPV's); essay 42 §7 (a paragraph after KNV's, the header's run
+  list); the essays' README (row 42) and `essays.html` (entry 42).
 - `plans/cpv-plan.md`, `runs/cpv/` (17 Dec 2026; Tom: "proceed with the convergent point"): CPV, the Hyades'
   convergent point by votes. `fetch.py` fetches the field (Gaia DR3, 3,700 stars, into HYC_CACHE); the members are HYC's
   (`runs/hyc/fetch.py`; the refetched files' sha256s differ from HYC's by VizieR's dated header, and HYC run 1's
