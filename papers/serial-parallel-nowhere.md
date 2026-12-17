@@ -9069,6 +9069,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the routes part (3.51 against 4.43 on 40 events), neither a γ. A reproduction. The hope that the read wins on a heavy
   tail does not apply: the likelihood takes the mean of ln E, which settles. No new rule. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"):
   runs §58, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
+- **CRS run 2** (17 Dec 2026; Tom: "plan and run the K-slot test"; `plans/crs-plan.md`, `runs/crs/crs2.py`,
+  `run2.txt`, `after2.py`, `after2.txt`). K5 and K7 hold, K6 killed in one cell of fifteen. The same events read in K
+  slots equal in the ratio (K = 2, 4, 8, 16, 64; comparisons with the edges, a word of log₂ K reads, no logarithm an
+  event), the index fitted to the counts: within 1.6σ of the likelihood's at every K (K5); the variance ratio against
+  the grouped Fisher information worked out first, 0.69–0.78, 0.91–0.96, 0.98–0.99, 0.995–0.997, 1.000, rising in
+  every window (K7). K6 killed in [3, 5) at K = 2 (0.779 against 0.738, 4.0 se): ten fresh bootstraps give that ratio
+  0.745 ± 0.016, the window a power law (χ² 11.1 on 14); the band's error, from batches within one bootstrap, fell below
+  its floor of 0.010 where the ratio's own spread is 0.016. The fifth band set without the draws' real spread. R1662's
+  trade-off between K and N geometry as a measured curve: one read holds three quarters, a word of three 98 %. A
+  reproduction (grouped estimation, Sheppard, Fisher). No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

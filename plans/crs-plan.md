@@ -129,3 +129,41 @@ of what the logarithms hold, two bits 0.93, three 0.98. The prediction is that m
 Kills: **KK5** any difference beyond 2σ; **KK6** any ratio outside its band; **KK7** a fall from 2 to 4 or 4 to 8 in any
 window. Reported, not predicted: the ratio per bit of the word (log₂ K), and slots of equal count (edges at the
 likelihood's quantiles, fixed from the data, so not a prediction).
+
+#### Run 2 results (17 December 2026): K5 and K7 hold; K6 killed in one cell of fifteen
+
+`runs/crs/crs2.py`, output `runs/crs/run2.txt`; after the run `runs/crs/after2.py`, `after2.txt`.
+
+Variance ratio, likelihood over K slots (measured / formula worked out first):
+
+| window | K = 2 | 4 | 8 | 16 | 64 |
+| --- | --- | --- | --- | --- | --- |
+| [3, 5) | **0.779** / 0.738 | 0.958 / 0.934 | 0.992 / 0.983 | 0.997 / 0.996 | 1.000 / 1.000 |
+| [5, 13) | 0.756 / 0.728 | 0.937 / 0.931 | 0.983 / 0.983 | 0.995 / 0.996 | 1.001 / 1.000 |
+| [13, 46) | 0.687 / 0.681 | 0.906 / 0.915 | 0.976 / 0.978 | 0.996 / 0.995 | 1.000 / 1.000 |
+
+- **K5 holds**: at every K and window the grouped γ is within 1.6σ of the likelihood's (most within 1σ); at K = 8 and
+  above within 0.012 of it in γ.
+- **K6 killed** in [3, 5) at K = 2: 0.779 against 0.738, 4.0 of its band's standard errors. The other fourteen cells
+  hold, nine of them within 0.5 se.
+- **K7 holds**: the ratio rises from K = 2 to 4 to 8 in every window.
+
+After the run (`after2.py`): the window is a power law (χ² of 16 slots against the likelihood's law 11.1 on 14 degrees
+of freedom), and the ratio on the sample itself by the delta method is 0.753. Ten fresh bootstraps of 2,000 give the
+K = 2 ratio 0.723 to 0.778, mean 0.745, sd 0.016: the run's seed drew 0.779, 2.1 of that sd above the mean, and the
+mean is within half an sd of the formula. The band's standard error, from 20 batches of 100 within the one bootstrap,
+came out below its floor of 0.010, where the ratio's own spread is 0.016: the band was set too narrow, the fifth time a
+band on a mean of draws has been set without the draws' real spread (GPD runs 1, 2, 5, 7). The kill stays. The curve
+itself is followed: across the three windows and five K, the measured ratios trace 1 − c/K², the information of a word of
+log₂ K reads climbing 0.69–0.78, 0.91–0.96, 0.98–0.99, 0.995–0.997, 1.000.
+
+Reported: per bit of the word the ratio falls (0.78, 0.48, 0.33, 0.25, 0.17 in [3, 5)): the first bit holds most, each
+further bit less, and three bits hold 98 % of what a logarithm an event holds. Slots of equal count (edges at the
+likelihood's quantiles) carry slightly less here than slots equal in the ratio (K = 2: 0.700 to 0.721 against 0.728 to
+0.738): for estimating a rate from a cut exponential the most informative cut is not the median.
+
+What the run shows: R1662's trade-off between K and N geometry, on measured events, as a curve worked out before the
+run: one comparison an event holds about three quarters of the information, a word of three comparisons 98 %, six
+comparisons all of it, with no logarithm an event at any K. A reproduction (grouped estimation and its Fisher
+information, Sheppard 1898, Fisher 1922; the quantile estimators of a Pareto index). No new rule; the band lesson is
+recorded again.
