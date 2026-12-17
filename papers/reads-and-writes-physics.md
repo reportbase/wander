@@ -2725,6 +2725,21 @@ slow stars, as written. In NGC 3532's cone, at b = +1.4°, the parallax's median
 the cluster's slot, 2.087 against Hunt and Reffert's 2.088 mas. Ten of thirteen clusters are found by one route with
 nothing set per cluster; the three lost fail at the first read, where the cluster's cell does not stand above the
 field's chance. Hunt and Reffert find clusters by a density contrast too: two routes, one membership; a reproduction.
+Six more runs looked for where the route stops (BLC runs 7 to 12, nineteen and then thirty-seven clusters, each blind
+set fetched after its prediction was written). Made a word of three parts, bearing, speed and parallax at once, the
+first read finds clusters but not always the one asked: a richer group in the same cone, NGC 2451B over NGC 2451A, M4's
+stars in HSC 2907's, wins the contrast. Held to the inner half of the cone, it keeps the asked cluster's cell or the one
+beside it in 33 of 37; the four it does not are lost to a stronger group or a chance cell in the cone, IC 2391 taking
+CWNU 1044's first read from a degree away. The band about the moved pivot was then read from the cluster's own rings of
+motion: with its edge where the rings taken together stand furthest above the field, (C − B)/√(C + B) on the running
+counts, the members are recovered, 90% or more in 28 of 31 clusters, all six blind ones among them, the tangential
+speeds within 1 km/s. Purity against Hunt and Reffert does not follow. Of the stars kept beyond their members in the
+eight cones under 90%, 653 of 655 belong to no cluster of theirs: field, taken in because the band runs three to four
+times wider than the members. Three ways of setting the band's edge (runs 9, 11, 12) each mended what the last broke,
+and blind each left half the poor clusters impure. Hunt and Reffert weigh each star's membership against a model of the
+field's density; a band keeps or drops a whole ring of motion, and where a cluster thins into a field of like density no
+edge does both. That is a reading, not checked. The route reproduces their clusters and their members; it does not
+reproduce their edges.
 The bearings carry a geometry of their own (HYC). The Hyades' members' great circles of motion, each a direction with no
 scale, meet at one convergent point, found from bearings alone at (97.29°, +6.97°); the DHV's route, every star placed
 by its parallax before the mean velocity is taken, points 0.15° from it. One bridge to amounts, each star's radial
@@ -2843,6 +2858,28 @@ are expected, and there the median is nearer in 14. The order's interval holds 0
 the misses are single solutions off by themselves, which the order holds, not KNV's older values leaning together,
 which no read of them can see. A reproduction; the split by field rests on 20 planets.
 
+A third field, where there is no later truth to score against (CCV run 1): three constants whose measurements disagree
+beyond their errors, Newton's G (CODATA 2022's 16 input values), the proton charge radius (PDG, 22) and the neutron
+mean life (PDG, 30), each measurement predicted from those of strictly earlier years, 46 trials, bands simulated on
+the design first (R1668). The order interval of the earlier ranks (Wilks 1941), no σ and no mean, holds the next value
+in 0.848 against its nominal 0.751, inside its band; the weighted mean's prediction interval holds 0.370 and the
+Birge-scaled one 0.478, both below what honest errors give (G's weighted mean one in ten). The proton radius is the
+order's weak case, 0.615, where the muonic values fell outside all that came before. The price is width, 3.5 to 9.3
+times; a carried interval widened to match was not tested. A reproduction (Henrion and Fischhoff; Bailey); with KNV
+and EXM, the ranks keep their rate where the declarations fail, and lose only where the earlier values lean together.
+
+A thing whose K can be measured two ways (FPK run 1): a Fabry–Pérot cavity, two mirrors of reflectance R. Its
+transmission, written in the slope u = tan(δ/2) of the round-trip phase, is exactly the stage's heat at width (1 −
+R)/(1 + R) over the heat at width 1, the wrapped Cauchy carried to the line; its finesse 𝓕 plays K, its lines' width
+in u the step and its contrast the reach, which is 1 + (2𝓕/π)² exactly. The identities are classical (Born and Wolf;
+McCullagh 1996), the reading ours: R1659's tie between step and reach, on a physical object. On one measured cavity at
+eight lengths (Zenodo 17139355, an OSA at 0.02 nm) the two routes did not meet and neither held one R: the contrast
+read the mirrors' R falling from 0.86 to 0.24 as the cavity lengthened, the width lower still. The data's paper gives
+the cause: flat mirrors of R above 94%, set not parallel, a wedge, the light gathered through a multimode fibre. The
+cavity is a sum of Airy functions at spread phases, its K the wedge's, not its mirrors'. Where the routes part, the
+stage stops on that thing (R1659). A clean single-mode cavity would bring them together and reproduce the Airy
+function; the framing's part is the identity, already exact.
+
 The stock-take's other aim, a dispersion from few stars with contaminants, was taken to four dwarf spheroidals
 (DSV run 1, Walker et al. 2009): 25 single-epoch stars at a time, the spread by the quartiles against the plain
 Gaussian likelihood, scored against the likelihood on the field's clean members. On clean members the likelihood is
@@ -2928,6 +2965,8 @@ fields gave the two laws one at a time; here they are the two halves of one word
 | One quantity from many published values (H₀) | the median, 68 (95% range 66–69) on Huchra's 583 values, declaring nothing of the quoted errors; within 1 when any large method group is dropped | the inverse-variance mean, declaring every σ: 66.4, eight formal errors below the median, with a quarter of entries beyond 2σ; one stray entry quoted at σ 0.03 takes it to 20 | Q | HMD |
 | The same, scored against values known later (172 PDG quantities) | the median nearer in 0.372; where the weighted mean misses by 3σ, the median misses by as much; its order interval holds in 0.599 against 0.821 | the weighted mean nearer in 0.628; its 1σ interval holds in 0.471 against 0.683, 14% beyond 3σ | Q, measured | KNV |
 | The same on exoplanet masses, against the latest solution (252 planets) | the median nearer in 0.456; beyond 3σ (20 planets) nearer in 14; its order interval holds in 0.591, inside its simulated band | the weighted mean nearer in 0.544; its 1σ interval holds in 0.722, inside the honest band; 0.079 beyond 3σ against 0.003 | Q, measured | EXM |
+| Contested constants, each next measurement from the earlier ones (G, the proton radius, the neutron lifetime; 46 trials) | the order interval of the earlier ranks, no σ, no mean: holds 0.848 against 0.751, inside its band; the proton radius 0.615, a shift no ranking foresees | the weighted mean's prediction interval: 0.370, Birge-scaled 0.478, both below their honest bands; 3.5 to 9.3 times narrower | Q | CCV |
+| A cavity's K by two routes (a Fabry–Pérot at eight lengths) | the transmission the stage's heat ratio in u = tan(δ/2), exactly; finesse as K, the step its width, the reach its contrast, 1 + (2𝓕/π)² exactly; on the measured wedge the routes part, K the wedge's | the Airy function and its coefficient of finesse, the same identities in the phase δ; the same numbers | N for the identities; the data a limit of the stage | FPK |
 | A dispersion from few stars with foreground (four dwarf spheroidals, 25 stars) | the quartiles; within 10% where a tenth of the sample is foreground, nearer there; behind on clean members, their error correction crude | the plain likelihood; 66 to 73% high with a tenth foreground; nearer on clean members and with a fiftieth | Q, measured | DSV |
 | A correlation from bits | pivots levelled on comparison bits at the ratio's quartiles, ρ = a/√(a² + b²): no π, no trigonometric call, one root; within 0.0037 of the full-resolution ρ on LIGO; both values needed at the comparator | the one-bit correlator, ρ = sin(πr/2) from signs alone: π and a sine a lag; within 0.0038 | N | OBC |
 | A convergent point | votes, one bit a star a step: the least-absolute point, no squares; holds at a tenth of field stars (0.74°), breaks at a quarter | the least-squares eigenvector, or every star placed by its parallax and the mean velocity taken; moves 17.65° at a tenth | Q, measured | CPV, HYC |

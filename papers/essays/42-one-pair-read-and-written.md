@@ -284,6 +284,17 @@ were said to find, nearly every raisin and nearly no dough, and missed the sixth
 slowly as the dough, as written. Ten clusters of thirteen, one set of folds. The ones missed are lost at the first fold,
 where the raisins' heap does not rise above the dough's chance heaps; weighing, not counting, is what the rest needed.
 
+Then the folds were pushed until they broke (BLC runs 7 to 12). Counting three things at once, which way, how fast and
+how far, found raisins in every slab but not always the cluster asked for: where two clusters share a slab, the richer
+heap wins, and NGC 2451A was taken by its neighbour, CWNU 1044 by IC 2391 a degree away. Holding the first fold to the
+middle of the slab found the cluster asked for, or the heap beside it, in 33 slabs of 37. Then the knife's width about
+the moved middle was read from the raisins' own spread, ring by ring outward, stopping where the rings together stood
+highest above the dough: nearly every raisin was kept, in the slabs seen and in six never seen. But the knife now cut
+wide, and what it took in with the raisins was dough: of 655 extra stars, 653 belong to no cluster at all. Three ways of
+setting the width each mended one slab and spoiled another. The published lists weigh each star on its own against a
+model of the dough; a knife keeps or drops a whole ring, and where the raisins thin into dough as thick as their edge,
+no width gets both. The folds find the clusters and their raisins; where a cluster ends is not theirs to say.
+
 And the drift's direction turned out to hold a shape of its own (HYC). The Hyades are near enough that their stars'
 directions of drift are not parallel: traced across the sky they meet at one point, where the cluster is heading. That
 point comes from directions alone, with no distance in them, and it lies 0.15° from where the cluster heads once every
@@ -423,6 +434,26 @@ rule written before a star was fetched. The plain range held the truth about two
 range did better here, three times in four, because its guess about where stars usually are happened to be right for
 these clusters. Put beside the halo, the lesson is the guess's: right, it helps; wrong, it misleads; and one star
 cannot say which. The plain range does the same in both places.
+
+And to the constants no one agrees on (CCV): the pull of gravity's constant G, the proton's size, how long a free
+neutron lives. Each has been measured again and again, and the measurements disagree by more than their quoted errors
+allow. With no later value to trust, each measurement was guessed from those before it, two ways. The plain way lines
+the earlier values up and takes the stretch from the lowest to the highest, or nearer in as there are more; it asks
+nothing of the errors. The usual way weights each by its quoted error. The plain stretch caught the next measurement
+about five times in six, as often as it said it would; the weighted one about one time in three, and for G one time in
+ten, even widened by the usual remedy. The plain stretch is several times wider: it is honest by not pretending to
+know. And it missed where a new method moved everything, the proton measured in muonic hydrogen, which no lining up of
+the past could see coming.
+
+And to two mirrors facing each other (FPK). Light let in between two mirrors goes back and forth, and only some
+colours get through, in sharp lines evenly spaced. How sharp the lines are, against how far apart, is how many slots
+the pair of mirrors holds; how bright the lines are, against the dark between them, says the same number another way.
+For perfect mirrors, perfectly set, the two ways agree exactly, and the shape of each line is the same lean the whole
+series has been reading, laid round a circle. On a real pair, measured at eight spacings, they did not agree, and the
+number fell as the mirrors moved apart. The paper that made the measurements says why: its mirrors were set at a
+slight angle on purpose, a wedge, and the light was gathered through a wide fibre that takes many paths at once. Light
+walking off along the wedge is many sets of lines blurred together, not one. So the two ways of counting part, and
+where they part is where the clean picture stops for that thing.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:

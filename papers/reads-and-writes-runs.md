@@ -1270,7 +1270,7 @@ first.
   - The brightest stars read about 1% far, as v_r shifts of a few tenths of a km/s would make them.
   - A reproduction (the convergent-point method).
 
-## 50. The Pleiades route, frozen, run blind on new clusters (BLC runs 1 to 11)
+## 50. The Pleiades route, frozen, run blind on new clusters (BLC runs 1 to 12)
 
 `plans/blc-plan.md`, `runs/blc/fetch.py`, `runs/blc/blc.py`, `runs/blc/run1.txt`; SPN "BLC run 1". Predictions first,
 written before the stars were fetched.
@@ -1399,6 +1399,22 @@ written before the stars were fetched.
     cluster (2 to HSC 2156): field, not a neighbour HR names apart. They lie at three to four times the members'
     distance from the motion's pivot, half or more past D/2, where almost no member lies: the band is several times
     wider than the members, and purity's loss is its edge's.
+- Run 12, the field's level read beside the cluster in parallax (Tom: "yes", to running a tighter band edge): **part
+  A, the thirty-one seen, 24 of 124 killed against 17 predicted; part B, six blind, 8 of 24 killed against 1
+  predicted.** `runs/blc/fetch12.py`, `blc12.py`, `run12.txt`.
+  - The background the band's edge is read against taken from the slots 3 to 5 beside the cluster's in parallax,
+    scaled to the bound's own outer rings, so it has the field's shape near the cluster's motion.
+  - A trade, no gain: IC 2391 mended, Ruprecht 147, alpha Persei, NGC 6633 and UPK 545 still or more impure; M67
+    (81.85%) and Alessi 34 (89.27%) lose recovery, their own stars in the sidebands. Purity 90% or more in 19 of 31
+    (run 11's rule 18), recovery in 25 (28).
+  - Blind: Teutsch 35 and Alessi 24 whole; CWNU 1044 lost at the first read to IC 2391, a degree away in its cone;
+    OC 0450, CWNU 1024 and Pozzo 1 under 60% pure.
+  - Three ways of setting the band (runs 9, 11, 12) each mend what the last broke; recovery holds with run 11's,
+    purity against HR follows from none.
+- Closed after run 12 (Tom: "yes", to writing the closing entry). Reproduced: clusters found and their members
+  recovered from slopes, medians and contrasts, the asked cluster's cell or its neighbour in 33 of 37, members at 90%
+  or more in 28 of 31 with run 11's band, blind sets among them. Not reproduced: HR's edges, the stars a band takes in
+  being field. Lost at the first read where a richer group or a chance cell shares the cone.
 
 ## 51. The parallax index on an endless stream (ENS runs 1 to 4)
 
@@ -1853,4 +1869,47 @@ members at G < 17, the test its members at G ≥ 17; the band repaired from GCP'
 - A reproduction (Neyman 1937; Bailer-Jones et al. 2021). The reading, with GCP: the read keeps its rate in halo and
   disc alike, declaring nothing; the carried interval runs from 7% in the far halo to 79% in the disc, set by where its
   prior lies against the truth, which one star does not tell it. Kind Q.
+
+## 68. Contested constants, each next measurement from those before it (CCV run 1)
+
+`plans/ccv-plan.md`, `runs/ccv/ccv.py`, `run1.txt`; SPN "CCV run 1". The stock-take's open aim, a second field: Newton's
+G (CODATA 2022's 16 input values), the proton charge radius (PDG, 22) and the neutron mean life (PDG, 30). No precise
+later value exists to score against, so each measurement is predicted from those of strictly earlier years: the order
+interval of their ranks (Wilks 1941; no σ, no mean) against the weighted mean's prediction interval, plain and scaled by
+Birge's factor; bands from 20,000 whole sets simulated before any value was scored (R1668).
+
+- Run 1 (17 Dec 2026, Tom: "Write the contested constants plan and run it"): **CV1 to CV4 held.**
+  - Pooled over 46 trials the order interval holds 0.848 against its mean nominal 0.751 (band 0.609 to 0.870); the
+    weighted mean's 0.370 (band from 0.543), Birge-scaled 0.478 (band from 0.565).
+  - G: order 0.800, weighted mean 0.100, Birge 0.400. Proton radius: 0.615, 0.308, 0.385, the order under its nominal
+    where the muonic values fell outside what came before. Neutron lifetime: 1.000, 0.522, 0.565.
+  - The order interval is 3.5 to 9.3 times as wide as the weighted mean's (median), 3.5 to 6.7 times Birge's. A carried
+    interval widened to match was not tested.
+- A reproduction (Henrion and Fischhoff 1986; Bailey 2017; Birge 1932). The reading: where the declarations disagree,
+  the read's ranks, K geometry, keep their stated rate and the carried σ does not, even scaled; the cost is width. Kind
+  Q.
+
+## 69. A Fabry–Pérot cavity's K, by its width and by its contrast (FPK run 1)
+
+`plans/fpk-plan.md`, `runs/fpk/model.py`, `model.txt`, `exact.txt`, `fpk.py`, `run1.txt`; SPN "FPK run 1". R1659's
+two routes to K on a physical thing. A cavity's transmission in the slope u = tan(δ/2) is the stage's heat at width
+γ = (1 − R)/(1 + R) over its heat at width 1 (exact); its finesse plays K, the lines' width the step and the contrast
+the reach, 1 + (2𝓕/π)² exactly. Measured: one cavity at eight lengths (Zenodo 17139355, an OSA at 0.02 nm), each
+route inverted to the mirrors' R through a model of the OSA's blur.
+
+- Run 1 (17 Dec 2026, Tom: "Write the Fabry–Pérot plan and run it"): **E1, E2 held (exact); D1, D2 killed; D3, D4
+  held.**
+  - R by contrast falls from 0.86 at 1.3 mm to 0.24 at 4.8 mm, where one mirror should give one R; R by width runs
+    0.15 to 0.24 below it. Raw K by width is under K by contrast at every length and falls with L at every step.
+  - The blur explains neither. The cavity is not one Airy function: a spread of round trips (an uncollimated beam, a
+    multimode fibre, mirrors not parallel) broadens the lines more than it fills the troughs, the more so the longer
+    the cavity. Named, not measured.
+- The exact tie is classical (Born and Wolf; the wrapped Cauchy, McCullagh 1996); the reading is ours. On this cavity
+  the step and the reach part: R1659's disagreement, showing where the stage stops. A cavity with one clean mode
+  (a confocal or fibre cavity scanned in length) would be the test where they should meet. Kind Q.
+- The setup checked after the run (the paper, arXiv 2503.13712): flat mirrors of R > 94% (a finesse of at least 51),
+  set not parallel, a wedge 1.1 to 1.5 mm at the shortest length, light gathered by a multimode fibre; the FSR 274 to
+  100 pm, not the plan's air gap (462 to 125 pm). The contrast's kill stands (a blurred R = 0.94 cavity would read
+  27.9 to 17.5 against 17.6 to 1.9); the width's in direction, its numbers on the wrong FSR. The cavity's K is the
+  wedge's, not the mirrors'. FPK closes: a clean cavity would reproduce the Airy function, not test the framing.
 

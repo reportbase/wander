@@ -861,3 +861,104 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
   - **What it shows.** Purity's losses are the band's, not a naming difference with HR: a run 12 would mend the
     edge, not the comparison. Half the extras in FoF 2383 and OC 0470 lie inside D/2, nearer the members; whether
     some are cluster stars HR left out (fainter, or poorer astrometry) was not checked.
+
+- **Run 12's prediction, the field's level read beside the cluster in parallax** (written 17 Dec 2026 after the
+  check on run 11's extra stars and before any script for it was run or any star of its new cones fetched; Tom:
+  "yes", to "Should I write and run BLC run 12 with a tighter band edge, or close BLC?"). One step of run 11's route
+  changes, the background the band's edge is read against; everything else is `route11`'s text.
+  - **Why.** After run 11, 653 of the 655 stars it took in beyond HR's members were field, at three to four times the
+    members' distance from the motion's pivot: the band ran on because the field near a cluster's motion is denser
+    than the mean level of rings 64 to 255, which is one number over the whole disc.
+  - **The rule.** The field's shape is read from stars that share the cluster's sky and nearly its distance but not
+    its parallax slots: the sidebands, ϖ > 0 with 3 ≤ |P6 − p6| ≤ 5 (the six 6-read slots just outside the bound of
+    ±2), within R/2 and d < d50, counted in the same 256 rings (sb_j). Their level is set to the bound's own on the
+    outer rings: s = Σ rn_j / Σ sb_j over rings 64 to 255, and B_j = s·(sb_0 + … + sb_j), the field expected in rings 0
+    to j with the shape it has near the cluster's motion. Z_j = (C_j − B_j)/√(C_j + B_j), J = 1 + the first j where it
+    is greatest, as run 11. Where the sidebands hold no star in rings 64 to 255, B_j is run 11's, (j + 1)·F. Like the
+    parallax's read, the contrast is with the neighbouring slots.
+  - **Part A, the thirty-one clusters already seen** (runs 2 to 11, the same cones, sha256 checked): N1 to N4 as L1
+    to L4. Kills KN1x to KN4x with each cluster's letter (a to y, A to F): 124 in all. Not evidence.
+  - **Prediction, part A: 17 of 124 killed.** N1 is run 9's first read: KN1l, KN1n, KN1o, KN1x. Lost before the
+    band, as before: KN2k, KN3k, KN4k, KN2n, KN3n, KN4n, KN2o, KN3o. Purity under 90% where the extras sit near the
+    core or a group shares the cluster's motion and distance: KN3m (NGC 1980), KN3q (HSC 2636), KN3y (NGC 2451B, 86%
+    even at run 9's narrow band), KN3E (FoF 2383) and KN3F (OC 0470), half of whose extras lay inside D/2. Mended:
+    alpha Persei, IC 2391, Ruprecht 147, NGC 6633 and UPK 545 back over 90% pure (KN3s, KN3b, KN3i, KN3j, KN3A not
+    killed), and every recovery run 11 brought over 90% kept there.
+  - **Expected strains, written before (not kills).** A cluster's own stars whose parallaxes scatter past the bound
+    fall in the sidebands near the pivot and raise B where the members are: the band may stop short in a far cluster
+    or a nearby wide one (M67 at 1.15 mas, KN2h; the Pleiades and Praesepe, whose sidebands lie at the address's top
+    end). Alessi 34 and Mamajek 4, mended by run 11, may lose members again (KN2u, KN2x).
+  - **Part B, blind: six clusters no run has seen, by run 10's rule set before looking at any star** (open, N ≥ 150,
+    |b| ≥ 5°, 2 < ϖ < 5 mas, not among the thirty-one; the six richest; fifty-five rows qualify). Cones, checks and
+    member lists as run 11's (`runs/blc/fetch12.py`).
+
+  | Cluster | Centre (RA, Dec) | b | Radius | HR mean (μα*, μδ) | HR ϖ | 4.74·|μ|/ϖ | HR N | r50 |
+  | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+  | OC 0450 | 118.138°, −42.432° | −7.7° | 2.07° | (−11.398, +4.659) | 3.051 | 19.13 km/s | 398 | 3.14° |
+  | CWNU 1044 | 129.930°, −51.859° | −6.2° | 1.84° | (−11.640, +9.761) | 2.706 | 26.61 km/s | 377 | 2.30° |
+  | Alessi 24 | 260.978°, −62.818° | −14.7° | 1.39° | (−0.430, −8.963) | 2.042 | 20.83 km/s | 371 | 0.41° |
+  | Pozzo 1 | 122.375°, −47.354° | −7.7° | 1.93° | (−6.364, +9.437) | 2.847 | 18.95 km/s | 365 | 0.42° |
+  | Teutsch 35 | 294.084°, +35.708° | +7.2° | 1.36° | (−0.630, −2.477) | 2.000 | 6.06 km/s | 337 | 0.52° |
+  | CWNU 1024 | 104.286°, −27.392° | −11.0° | 1.70° | (−5.545, +6.018) | 2.495 | 15.54 km/s | 336 | 1.93° |
+
+  - **O1 to O4**, for each: as N1 to N4. Kills KO1x to KO4x, x = G (OC 0450), H (CWNU 1044), I (Alessi 24), J (Pozzo
+    1), K (Teutsch 35), L (CWNU 1024): 24 in all. This part is the evidence; the route is frozen at this commit.
+  - **Prediction, part B: 1 of 24 killed, KO3K.** Teutsch 35 moves at 2.6 mas/yr, inside the field's own peak of
+    motion, where the field outnumbers a poor cluster in every ring and any band takes it in (NGC 1980, NGC 6633 and
+    Collinder 69 were the slow ones before). The three spread past their cones (OC 0450, CWNU 1044 and CWNU 1024, r50
+    1.9° to 3.1°) are predicted found and recovered as UPK 545 was.
+  - **Expected strains, written before (not kills).** Pozzo 1 lies in Vela with NGC 2547 and Gulliver 9 and the Vela
+    OB2 groups at like distances and motions (KO1J, KO3J). OC 0450's members are spread over more than its whole cone
+    (r50 3.14° against R 2.07°), so few stand within R/2 (KO1G, KO2G).
+  - **Reported:** as run 11's, with s, the sidebands' rings and B_J.
+
+- **Run 12, the field's level read beside the cluster in parallax** (17 Dec 2026; `runs/blc/fetch12.py`,
+  `runs/blc/blc12.py`, `runs/blc/run12.txt`). **Part A: 24 of 124 killed against 17 predicted; every predicted kill
+  made, seven unpredicted (KN3s, KN2h, KN3i, KN3j, KN2m, KN2u, KN3A). Part B, blind: 8 of 24 killed against 1
+  predicted (KO3G, KO1H to KO4H, KO3J, KO1L, KO3L killed; KO3K, predicted, not); 15 of 24 as written.** `route12` is
+  `route11`'s text with its background replaced, by asserted replacements; the six new cones fetched after the
+  prediction was committed, every strip equal to the archive's count and every member list equal to the table's N.
+  - **Part A, a trade and no gain.** IC 2391 mended (94.85% pure against 88.02%), and NGC 1039, Gulliver 9, NGC 752
+    and NGC 2547 purer; but alpha Persei (86.59%), Ruprecht 147 (79.32%, worse than run 11's 89.05%), NGC 6633
+    (86.99%) and UPK 545 (83.84%) stay or fall under 90%, the sidebands' scale s carrying the band wider there (J 22,
+    9, 35, 25). M67 lost again as the strain written (81.85%; s 7.86, its own stars scattered past the bound raising
+    B where its members are; D 0.34), Alessi 34 to 89.27% and NGC 1980 to 89.88%. Across the thirty-one, purity 90%
+    or more in 19 (run 11's rule 18) and recovery 90% or more in 25 (run 11's 28).
+  - | Blind | Kept cell (HR's) | J, D (mas/yr) | Recovery | Purity | 4.74·|μ|/ϖ (HR) | Killed |
+    | --- | --- | --- | --- | --- | --- | --- |
+    | OC 0450 | (56, 57, 59) (same) | 65, 4.80 | 94 of 94 (100%) | 27.25% | 18.99 (19.13) | O3 |
+    | CWNU 1044 | (48, 62, 61) ((49, 57, 58)) | 1, 1.76 | 0 of 117 | 0% | 24.33 (26.61) | O1 to O4 |
+    | Alessi 24 | (94, 42, 56) ((95, 42, 56)) | 9, 1.02 | 96.60% | 91.82% | 20.62 (20.83) | none |
+    | Pozzo 1 | (44, 55, 58) ((44, 54, 58)) | 20, 2.02 | 94.29% | 33.22% | 18.93 (18.95) | O3 |
+    | Teutsch 35 | (90, 7, 57) (same) | 13, 0.87 | 98.20% | 94.38% | 6.03 (6.06) | none |
+    | CWNU 1024 | (48, 57, 57) ((47, 57, 57)) | 22, 2.01 | 100% | 58.29% | 15.90 (15.54) | O1, O3 |
+  - **Blind.** Teutsch 35, slow at 2.6 mas/yr, was found whole (the prediction wrong), and Alessi 24. CWNU 1044's
+    first read kept IC 2391's cell, (48, 62, 61), the same as in IC 2391's own cone: IC 2391 stands about a degree
+    away, inside CWNU 1044's R/2, and outnumbers it. CWNU 1024's fine slot is two from HR's. OC 0450 (r50 3.14° in a
+    cone of 2.07°: 94 members fetched) and CWNU 1024 (109) are poor in their cones and take in field over a wide band;
+    Pozzo 1, in Vela, takes in 210 stars beside its 105 members kept; which they are was not checked.
+  - **What it shows.** Reading the field beside the cluster in parallax does not fix the edge: it moves purity one
+    way in some cones and the other in others, and costs recovery where a cluster's own parallaxes scatter into the
+    sidebands. Runs 9, 11 and 12 set the band three ways; each mends what the last broke and breaks something else,
+    and blind each loses half the poor clusters' purity. Across runs 2 to 12, the first read keeps the asked cluster's
+    cell or the one beside it in 33 of 37, and with run 11's rule recovery reaches 90% in 28 of the 31 run with it;
+    purity against HR does not follow from any of the three. No fix is proposed here.
+
+- **BLC closed** (17 Dec 2026; Tom: "yes", to "Should I write the BLC closing entry?"). Twelve runs on thirty-seven
+  clusters from Hunt & Reffert 2023, five blind sets fetched after their predictions were written. No further run is
+  planned under this code.
+  - **Reproduced.** Clusters found and their members recovered from slopes, medians and contrasts alone, with no mean,
+    total or angle in the route: the first read (a word of bearing, speed and parallax, held to the inner half of the
+    cone, the cell weighed against its ring by (n − m)/√(n + m)) keeps the asked cluster's cell or the one beside it in
+    33 of 37; with run 11's band, members recovered at 90% or more in 28 of 31, all six of run 11's blind set among
+    them; the tangential speed within 1 km/s wherever the cluster was found.
+  - **Not reproduced.** Hunt & Reffert's edges. Purity at 90% or more in 19 of 25 under run 9's band (runs 9 and 10),
+    18 of 31 under run 11's and 19 of 31 under run 12's, and half or fewer of each blind set's poor clusters; the stars taken in are field (653 of
+    655 in no HR cluster, run 11). The route reads the band as a cut of whole rings; HR weigh each star against a model
+    of the field; where a cluster thins into a field of like density, no cut matches both (a reading, not checked).
+  - **Where it fails at the first read.** A richer group or a chance cell in the cone outscores the asked cluster
+    (NGC 2451A, HSC 2907, Collinder 69, CWNU 1044): the read answers what stands out most in the cone, not which one was
+    named.
+  - **Kept for any later work.** The fetches check every strip against the archive's count and every member list
+    against the cluster table's N (`fetch10.py` to `fetch12.py`); a plan entry is appended, never written over the file
+    (runs 8 to 10 overwrote it; restored before run 11).

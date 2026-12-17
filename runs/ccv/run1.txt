@@ -1,0 +1,5 @@
+tex sha256 5d61e7241dbc7dfd49f8f8b9ffcde070cd52bb693681466d17e849847c10df34
+G     trials 10  order 0.800 (nominal 0.764)  wmean 0.100  birge 0.400  median widths order/wmean 9.30 order/birge 6.66
+rp    trials 13  order 0.615 (nominal 0.751)  wmean 0.308  birge 0.385  median widths order/wmean 3.55 order/birge 3.53
+taun  trials 23  order 1.000 (nominal 0.746)  wmean 0.522  birge 0.565  median widths order/wmean 6.15 order/birge 5.94
+pooled trials 46  order 0.8478 (nominal 0.7514)  wmean 0.3696  birge 0.4783

@@ -9296,6 +9296,52 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (−0.000003), the deviation falling to 0.012. Var/mean below the control's 2.5% point everywhere but K = 16 at 10⁷
   (0.398 against 0.303; the value wanders 0.11 to 0.40 at K = 16). The cost: 9.27 tests of size a digit, no bound on
   θ ever narrowed. A reproduction (Hecke; the cyclotomic units); a claim of Claude's refuted and recorded. No new rule.
+- **BLC run 12, the field's level read beside the cluster in parallax** (17 Dec 2026; Tom: "yes", to "Should I write and
+  run BLC run 12 with a tighter band edge, or close BLC?"; `runs/blc/fetch12.py`, `blc12.py`, `run12.txt`). Part A, the
+  thirty-one clusters of runs 2 to 11 (not evidence), 24 of 124 killed against 17 predicted, every predicted kill made;
+  part B, six blind clusters by run 10's rule, 8 of 24 killed against 1 predicted, 15 of 24 as written. One step of run
+  11's route changed, by asserted replacements on its text: the background the band's edge is read against taken from
+  the parallax slots 3 to 5 beside the cluster's, scaled to the bound's own outer rings. A trade with no gain: IC 2391
+  mended, alpha Persei, Ruprecht 147, NGC 6633 and UPK 545 under 90% pure, M67 (81.85%) and Alessi 34 (89.27%) losing
+  recovery as their own stars scatter into the sidebands; purity 90% or more in 19 of 31 against run 11's 18, recovery
+  in 25 against 28. Blind, Teutsch 35 (predicted impure) and Alessi 24 pass every test; CWNU 1044's first read keeps IC
+  2391's cell, a degree away inside its cone; OC 0450, CWNU 1024 and Pozzo 1 fall to 27% to 58% purity. Runs 9, 11 and
+  12 set the band three ways, each mending what the last broke. Across runs 2 to 12 the first read keeps the asked
+  cluster's cell or its neighbour in 33 of 37, and with run 11's rule recovery reaches 90% in 28 of 31; purity against
+  HR follows from none of the three. Runs §50. No new rule.
+- **BLC closed** (17 Dec 2026; Tom: "yes", to "Should I write the BLC closing entry?"). Twelve runs, thirty-seven
+  clusters, five blind sets each fetched after its prediction was committed. Reproduced from slopes, medians and
+  contrasts, with no mean, total or angle in the route: the asked cluster found (its cell or the one beside it in 33 of
+  37) and its members recovered (90% or more in 28 of 31 with run 11's band). Not reproduced: Hunt & Reffert's edges,
+  purity at 90% in 19 of 25, 18 of 31 and 19 of 31 under the three band rules, the stars taken in field. The first read
+  answers what stands out most in the cone, not which cluster was named, and fails where a richer group shares it. A
+  reproduction on finding and recovery; no claim on membership at the edges. No further run under BLC. Runs §50. No new
+  rule.
+- **CCV run 1** (17 Dec 2026; Tom: "Write the contested constants plan and run it"; `plans/ccv-plan.md`, `runs/ccv/`).
+  The stock-take's open aim in a second field: G (CODATA 2022's 16 input values), the proton radius (PDG S016CR, 22) and
+  the neutron mean life (PDG S017T, 30), each measurement predicted from those of strictly earlier years, 46 trials;
+  bands from 20,000 simulated whole sets before any value was scored (R1668). CV1 to CV4 held: the order interval of the
+  earlier ranks (Wilks) holds 0.848 against its nominal 0.751; the weighted mean's prediction interval 0.370 and
+  Birge-scaled 0.478, both below their honest bands. The price is width, 3.5 to 9.3 times; a carried interval widened to
+  match was not tested. A reproduction (Henrion and Fischhoff; Bailey; Birge); the reading is that the read's ranks keep
+  their rate where the declarations disagree. Runs §68. No new rule.
+- **FPK run 1** (17 Dec 2026; Tom: "yes, find tests closer to the core", then "Write the Fabry–Pérot plan and run it";
+  `plans/fpk-plan.md`, `runs/fpk/`). R1659's two routes to K on a physical thing: a Fabry–Pérot cavity's transmission in
+  u = tan(δ/2) is the stage's heat at width (1 − R)/(1 + R) over its heat at width 1, exactly; its finesse plays K, the
+  step its lines' width and the reach its contrast, 1 + (2𝓕/π)² exactly (E1, E2 held; the tie classical, Born and Wolf).
+  On one cavity at eight lengths (Zenodo 17139355, an OSA at 0.02 nm, the blur modelled), D1 and D2 were killed: the
+  contrast reads R from 0.86 to 0.24 as the cavity lengthens, the width 0.15 to 0.24 lower; D3 and D4 held. The cavity
+  is not one Airy function (a spread of round trips, named, not measured): the routes part, and that is where the stage
+  stops on this thing. A clean single-mode cavity is where they should meet. Runs §69. No new rule.
+- **FPK, the setup checked; FPK closed** (17 Dec 2026; Tom: "how clean is it, is it worth it time", then "Yes, do the
+  setup check and update the papers"). The data's paper (Yaraghi et al., arXiv 2503.13712): flat mirrors of R > 94%, set
+  not parallel (a wedge, 1.1 to 1.5 mm at the 1.3 mm length), light through a multimode fibre, FSR 274 to 100 pm where
+  the plan assumed an air gap's 462 to 125. D1's kill stands by far more than blur or FSR (a blurred R = 0.94 cavity
+  reads K by contrast 27.9 to 17.5 against the data's 17.6 to 1.9); D2's in direction, its numbers on the wrong FSR. The
+  cavity's K is the wedge's, not the mirrors'. Closed on Claude's assessment, which Tom asked for: a clean single-mode
+  cavity would reproduce the Airy function, textbook optics, not the framing; the thesis's content is the exact identity
+  (the Airy function the stage's heat ratio, finesse as K, step and reach tied by 1 + (2𝓕/π)²). Lesson for plans: read
+  the data's paper for its setup before writing predictions, not only its files. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

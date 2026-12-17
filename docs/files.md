@@ -1856,3 +1856,30 @@ tested on measured data or exact mathematics; pages and engine work only where t
   pure), asks VizieR's CfA mirror for HR's members of every cluster within each cone (twice, kept when alike; cached
   in `BLC_CACHE/allm`), and names the cluster of each star kept beyond the target's members. 653 of 655 in no HR
   cluster. `run11-extra.txt`. Plan, runs §50, SPN "BLC run 11, after".
+  17 Dec 2026 (Tom: "yes", to running BLC run 12 with a tighter band edge): BLC run 12. `runs/blc/fetch12.py` is
+  fetch11's with six new cones (OC 0450, CWNU 1044, Alessi 24, Pozzo 1, Teutsch 35, CWNU 1024), the next six by run
+  10's rule. `runs/blc/blc12.py` is blc11's with `route12`, made from `route11`'s text by asserted replacements: the
+  band's background from the parallax sidebands (slots 3 to 5 from the kept one), scaled to the bound's outer rings
+  (s, `sb`, `Bj`); part A on the thirty-one seen (kills KN), part B on the six (KO), sha256 in `SHA12`;
+  `BLC12_ONLY=<letters>`. Part A 24 of 124 killed against 17 predicted, part B 8 of 24 against 1. `run12.txt`. Plan,
+  runs §50 ("runs 1 to 12"), SPN "BLC run 12", part 1's status row.
+  17 Dec 2026 (Tom: "yes", to writing the BLC closing entry): BLC closed after run 12. The plan's last entry, "BLC
+  closed", says what was reproduced (clusters found, 33 of 37; members recovered, 28 of 31) and what was not (Hunt &
+  Reffert's edges); runs §50's last bullet, SPN "BLC closed", part 1's status row. No further run under the code.
+  17 Dec 2026 (Tom: "Write the contested constants plan and run it"): CCV run 1. `runs/ccv/ccv.py` reads G's 16 input
+  values from CODATA 2022's LaTeX source (arXiv 2409.03787, unpacked to `/tmp/ccv-cache/arx/x/`, not committed; sha256
+  in the plan) and the proton radius and neutron mean life from the `pdg` package's sqlite; `sim` prints the R1668
+  null bands from the layout and σ's alone, `run` the scores: each measurement predicted from those of strictly
+  earlier years by the order interval of their ranks, the weighted mean's prediction interval and the Birge-scaled
+  one. CV1 to CV4 held. `run1.txt`. Plan, runs §68, SPN "CCV run 1", part 1's status row.
+  17 Dec 2026 (Tom: "Write the Fabry–Pérot plan and run it"): FPK run 1. `runs/fpk/model.py` (`model.txt`) blurs an
+  ideal Airy function by the OSA's 0.02 nm and reads K by width and by contrast (`routes`); `runs/fpk/fpk.py exact`
+  checks the Airy function as the heat ratio and the contrast as 1 + (2𝓕/π)² in sympy (`exact.txt`); `fpk.py run`
+  reads Zenodo 17139355's eight conventional spectra (cached in `/tmp/fpk-cache/z`, md5 in the script, NUL-padded
+  headers read), takes the two routes order by order and inverts each to R through the blurred model. D1, D2 killed,
+  D3, D4 held. `run1.txt`. Plan, runs §69, SPN "FPK run 1", part 1's status row.
+  17 Dec 2026 (Tom: "Yes, do the setup check and update the papers"): FPK closed. The data's paper read for its setup
+  (a wedge of flat mirrors, R > 94%, FSR as stated, a multimode fibre); the plan's "After run 1" gives the bound a
+  blurred R = 0.94 cavity sets, computed after the run with `model.py`'s functions at the stated FSRs. Runs §69, SPN
+  "FPK, the setup checked; FPK closed", the physics paper (a paragraph after CCV's and a seams row), essay 42 and the
+  essays' summaries.
