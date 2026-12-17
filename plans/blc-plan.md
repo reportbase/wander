@@ -1,53 +1,44 @@
 
 
-- **Run 8, the first read held to the cone's centre** (17 Dec 2026; `runs/blc/blc8.py`, `runs/blc/run8.txt`). **19 of
-  76 killed against 14 predicted; 69 of the 76 as written, 7 not: six kills unpredicted (KH2a, KH1l, KH1o, KH3o, KH3k,
-  KH4k) and one predicted kill not made (KH1j).** No new fetch: the nineteen cones of runs 2 to 7, their sha256 checked.
-  - | Cluster | Kept cell (n, m, score) | Recovery | Purity | 4.74·|μ|/ϖ (HR) | Killed |
+- **Run 9, the motion band sized by the cluster's own spread** (17 Dec 2026; `runs/blc/blc9.py`, `runs/blc/run9.txt`).
+  **14 of 76 killed against 15 predicted; 73 of the 76 as written, 3 not: KH2j and KH2m predicted killed and not,
+  KH2h (M67) killed and not predicted.** No new fetch.
+  - | Cluster | J, D (mas/yr) | Recovery | Purity | 4.74·|μ|/ϖ (HR) | Killed |
     | --- | --- | --- | --- | --- | --- |
-    | Pleiades | as run 7 | 99.78% | 98.00% | 31.90 (31.89) | none |
-    | Praesepe | | 99.40% | 99.01% | | none |
-    | α Persei | | 94.72% | 96.72% | | none |
-    | IC 2602 | (52, 59, 62): 83, 1, 8.95, HR's own | 68.00% | 96.41% | 14.89 (14.89) | KH2 |
-    | IC 2391 | | 99.15% | 95.73% | | none |
-    | NGC 2516 | | 90.80% | 99.02% | | none |
-    | Coma Berenices | (77, 32, 60): 12, 0, 3.46, beside HR's | 73.64% | 98.94% | 6.14 (6.09) | KH2 |
-    | Blanco 1 | | 100% | 99.28% | | none |
-    | NGC 2547 | (54, 50, 58): 94, 0, 9.70, HR's own | 97.31% | 96.81% | 17.58 (17.68) | none |
-    | NGC 3532 | | 94.54% | 97.43% | | none |
-    | NGC 2682 (M67) | | 98.92% | 99.61% | | none |
-    | Ruprecht 147 | | 100% | 93.43% | | none |
-    | NGC 6633 | (108, 6, 58): 9, 0, 3.00, beside HR's | 12.21% | 100% | 4.02 (4.05) | KH2 |
-    | Collinder 69 | (106, 63, 50): 6, 0, 2.45, chance | 0% | 0% | 126.55 (4.51) | KH2 to KH4 |
-    | NGC 1662 | (84, 8, 52): 14, 0, 3.74, beside HR's | 27.49% | 100% | 4.26 (4.43) | KH1, KH2 |
-    | NGC 1980 | (7, 15, 33): 7, 0, 2.65, beside HR's | 15.03% | 57.65% | 2.60 (2.46) | KH2, KH3 |
-    | NGC 2451A | (54, 57, 58): 151, 0, 12.29, NGC 2451B | 0% | 0% | 18.49 (23.71) | all four |
-    | HSC 2907 | (90, 61, 61): 103, 0, 10.15, another group | 0% | 0% | 17.80 (18.02) | KH1 to KH3 |
-    | HSC 2636 | (76, 61, 61): 91, 1, 9.38, HR's own | 79.19% | 66.54% | 20.67 (20.57) | KH2, KH3 |
-    (The nine found in run 7: recovery and purity within 1.6 points of run 7's, blank cells as run 7's table.)
-  - **Part (1) held: the nine stay found, none of their 36 killed.**
-  - **Part (2) held for NGC 2547 and in part for IC 2602.** Both first reads now keep HR members' own cell. NGC 2547
-    comes out as in run 6, 97.31% and 96.81%. IC 2602's purity is 96.41% and its tangential speed 14.89 against 14.89
-    km/s, but recovery is 68.00%: 96 members fall outside ±2 bearing slots, the cluster spread over a 4.5° cone at 150
-    pc. KH2a killed, against the prediction.
-  - **Part (3) killed.** M4's cell is gone from HSC 2907's first read, but the read keeps another group, 103 stars
-    within R/2 at 27.7 mas/yr and HR's parallax slot, eight fine slots from HSC 2907's bearing, none an HR member of HSC
-    2907: KH1, KH2, KH3 killed, KH4 not (17.80 against 18.02 km/s, a group at the same distance moving alike). Hunt &
-    Reffert split that part of the sky (Upper Scorpius, ρ Ophiuchi) into several groups; which one this is was not
-    checked.
-  - **Part (4) killed.** Collinder 69's first read again keeps a chance cell at the speed's top slot (6 stars, none a
-    member); KH1 not killed only because its bearing is HR's; KH3 and KH4 killed.
-  - **Part (5) held:** NGC 2451A lost to NGC 2451B, all four killed; B's cell lies over A's on the sky (0.79 of it
-    within R/2).
-  - **Part (6) held but for two.** Coma, NGC 1980 and HSC 2636 as written. NGC 6633's kept cell moves next to HR's own,
-    its fine slot 216 against 215, so KH1j, predicted killed, is not (the strain written before). NGC 1662's moves the
-    other way, its fine slot 168 against 170: KH1l killed, against the prediction. Their recoveries (12% and 27%) are
-    lost at the bands, as written.
-  - **What it shows.** Holding the first read to the cone's centre names the cluster asked wherever the rival lies off
-    it: IC 2602 and NGC 2547 found at HR members' own cell, M4's numbers gone. It cannot where the rival lies over the
-    cluster (NGC 2451B) or beside it at the same distance and motion (HSC 2907's neighbour). The first read now keeps
-    the cluster's own cell or the one beside it in 16 of 19 cones; recovery reaches 90% in 10. What is lost now is lost
-    at the bands after the first read, fixed in slots: near clusters wide on the sky (IC 2602, Coma, HSC 2636) spread
-    in bearing beyond ±2 slots, slow ones (NGC 6633, NGC 1662, NGC 1980) beyond both bearing and speed. A reproduction
-    where it holds; the centred read is the question's place put into the read, not found by it. No fix is proposed
-    here.
+    | Pleiades | 4, 5.79 | 100% | 97.30% | 31.89 (31.89) | none |
+    | Praesepe | 5, 4.90 | 100% | 97.99% | 33.43 (33.50) | none |
+    | α Persei | 5, 4.60 | 100% | 93.67% | 28.32 (28.28) | none |
+    | IC 2602 | 12, 3.08 | 97.00% | 93.35% | 14.92 (14.89) | none |
+    | IC 2391 | 5, 3.95 | 100% | 93.55% | 24.39 (24.34) | none |
+    | NGC 2516 | 15, 1.64 | 100% | 97.52% | 23.73 (23.72) | none |
+    | Coma Berenices | 4, 1.68 | 92.73% | 99.16% | 6.15 (6.09) | none |
+    | Blanco 1 | 3, 1.99 | 100% | 99.30% | 21.20 (21.17) | none |
+    | NGC 2547 | 4, 0.80 | 99.66% | 97.73% | 17.60 (17.68) | none |
+    | NGC 3532 | 15, 1.30 | 100% | 96.83% | 26.44 (26.44) | none |
+    | NGC 2682 (M67) | 35, 0.30 | 73.39% | 99.72% | 46.68 (46.75) | KH2 |
+    | Ruprecht 147 | 2, 2.03 | 99.39% | 93.33% | 38.71 (38.63) | none |
+    | NGC 6633 | 8, 0.85 | 97.69% | 96.41% | 4.15 (4.05) | none |
+    | Collinder 69 | 1, 2.18 | 0% | none kept | — (4.51) | KH2 to KH4 |
+    | NGC 1662 | 6, 0.74 | 97.16% | 98.61% | 4.41 (4.43) | KH1 |
+    | NGC 1980 | 28, 0.67 | 95.40% | 26.36% | 2.45 (2.46) | KH3 |
+    | NGC 2451A | 14, 1.93 | 0% | 0% | 18.49 (23.71) | all four |
+    | HSC 2907 | 27, 7.44 | 51.94% | 11.76% | 17.63 (18.02) | KH1 to KH3 |
+    | HSC 2636 | 5, 3.74 | 95.02% | 59.66% | 20.63 (20.57) | KH3 |
+  - **Parts (1), (3) and (5) held; (2) and (4) killed in one kill each.** The H1 outcomes are run 8's. IC 2602 (97.00%),
+    Coma (92.73%) and HSC 2636 (95.02%) now pass 90%, HSC 2636's purity 59.66% as written. Of the slow three all pass
+    90%: NGC 1662 as predicted, NGC 6633 (97.69%, purity 96.41%) and NGC 1980 (95.40%) against it; NGC 1980's purity is
+    26.36%, 869 non-members at its distance and motion, Orion's young stars.
+  - **M67, the one new kill.** M67's cone is small (0.78°) at b = +32°, and the cluster is most of its inner stars at
+    their distance: d50, meant as the field's scale, falls inside the cluster (0.81 mas/yr), the field's level F is 0,
+    and the rings stop at the 35th, D = 0.30 mas/yr, where the members' own spread (errors near 0.1 to 0.2 mas/yr at G
+    near 18, 837 pc) runs past it: 190 members outside D. The strain written before expected a rich cluster's band to
+    run wide; here d50 set it narrow.
+  - **HSC 2907.** The first read keeps the neighbouring group's cell, as in run 8; its band (7.44 mas/yr, both groups'
+    scale) and the parallax's re-pivot (7.19 mas) take in 147 of HSC 2907's 283 members among 1,250 stars.
+  - **What it shows.** With the motion band read from the cluster's own rings, twelve of nineteen clusters pass all four
+    tests, and recovery reaches 90% in 15 of 19, slow clusters and near, wide ones included; the motion's spread was
+    the limit run 8 named. What is left is what no motion band can mend: a cone where another group shares the
+    cluster's distance and motion (NGC 1980's Orion stars, HSC 2636's and HSC 2907's Sco-Cen neighbours, NGC 2451B), a
+    first read that keeps a chance cell (Collinder 69), and a scale meant as the field's that the cluster itself sets
+    (M67). A reproduction where it holds (membership from motion and parallax, as Hunt & Reffert's); the contrast in
+    rings, cells and slots is the reading. No fix is proposed here.

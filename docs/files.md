@@ -1800,3 +1800,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   run 5's route after (`TAIL` asserted in both files); `BLC8_ONLY=<letters>` runs some and writes no `run8.txt`. 19 of
   76 killed against 14 predicted. `run8.txt`. Plan, runs §50 ("runs 1 to 8"), SPN "BLC run 8", part 1's sentence and
   status row.
+  17 Dec 2026 (Tom: "Write the run 9 plan and run it"): BLC run 9, the motion band sized by the cluster's own spread.
+  The prediction (KH1x to KH4x on the nineteen, 76; a check) committed before the script ran. `runs/blc/blc9.py` is
+  `blc8.py` with `route9`: run 8's first read and parallax bound, then one band about the kept cell's median motion, its
+  radius from 256 equal-area rings of d² against the field's level (rings 64 to 255), then run 5's parallax read (its
+  lines asserted in `TAIL`); `BLC9_ONLY=<letters>` runs some and writes no `run9.txt`. 14 of 76 killed against 15
+  predicted; twelve of nineteen none killed. `run9.txt`. Plan, runs §50 ("runs 1 to 9"), SPN "BLC run 9", part 1's
+  sentence and status row.
