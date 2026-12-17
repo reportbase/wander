@@ -9088,7 +9088,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the low window holds the bend and its one index is the upper part's. Windows of a fifth of a decade, read after,
   show the turn-over (3.02 ± 0.05 against the published local 3.00, then 3.27), and the routes part at large K inside
   the bent window. The window was misjudged; the kill stays. Above 0.63 EeV the bits fall to 2.3 to 2.8 on a few
-  hundred events, reported only. A reproduction where it held. No new rule.
+  hundred events, reported only. A reproduction where it held. No new rule. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §58, part 1, the physics paper §13.1, essay 42 §7, the README and `essays.html`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

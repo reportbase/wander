@@ -1647,7 +1647,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   killed in one cell by a band too narrow (`after2.py`: ten fresh bootstraps, 0.745 ± 0.016). SPN "CRS run 2". Run 3 (17 Dec 2026, Tom: "plan and run
   the blind run on SD750"): `crs3.py` takes the frozen routes to `dataSummarySD750.csv` (release 3, sha256 in the plan,
   outside the repo), ten independent bootstraps for the noise; the index above the turn-over and the curve held, the
-  second knee as a step between two wide windows killed. SPN "CRS run 3". Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §58, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`. No page. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"):
+  second knee as a step between two wide windows killed. SPN "CRS run 3". Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §58, part 1, the physics paper §13.1, essay 42 §7, the README and `essays.html`. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §58, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`. No page. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"):
   runs §58, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - `plans/aug-plan.md`, `runs/aug/` (17 Dec 2026; Tom: "plan and run the Auger dipole test"): AUG, the cosmic-ray
   dipole in right ascension from the Auger open data (release 3, `dataSummarySD1500.csv`, kept outside the repo; source,

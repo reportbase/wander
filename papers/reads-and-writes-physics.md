@@ -2808,6 +2808,14 @@ fifteen missed its band, set too narrow for the bootstrap's own spread. This is 
 (R1662) measured: the word's first read holds most, each further read less, and a few reads hold what a logarithm an
 event holds. A reproduction (Sheppard; Fisher).
 
+The routes then ran blind (CRS run 3). Frozen as runs 1 and 2 left them and taken unchanged to the 54,473 events of
+Auger's denser array, read only after the predictions were committed, they give the index above the second knee as
+3.296 against the published 3.31, the bit within 0.8σ, and the information curve over K as worked out, in both windows.
+The second knee itself was not found as a step between the two windows chosen: the lower window held the bend, and one
+index over a bend is its upper part's. Narrower windows, read after, show it (3.02 against the published local 3.00);
+inside the bent window the routes part at large K, as they do wherever the law is not a power law. A reproduction where
+it held; the window misjudged where it did not.
+
 ### 13.2 The seams found
 
 | Question | The read (SHV) | The carried view (DHV) | Kind | Where found |
