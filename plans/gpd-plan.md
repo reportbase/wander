@@ -83,3 +83,38 @@ written in integers with no π. What is the series' own is the reading: the dial
 its slots set from K alone, the primes as paint on the stage.
 
 ## Runs
+
+### Run 1 (17 December 2026): G1, G3, G4, G5 not killed; G2 killed
+
+`runs/gpd/gpd.py`, output `runs/gpd/run1.txt`; 16 seconds. Worked out afterwards on the same counts (not predicted):
+`runs/gpd/after1.py`, `after1.txt`.
+
+There are 664,360 Gaussian primes of norm up to 10⁷ in the open quadrant: twice the 332,180 primes p ≡ 1 mod 4, as
+Fermat says.
+
+- **G1 held. The dial is exact.** Every byte from eight sign tests and squarings in integers equals the angle's byte at
+  60 digits. No prime met an edge (Niven). The integers reach 2,977 bits at the last handover.
+- **G5 held.** Float64's arctangent also agreed for every prime: no slope came near enough to an edge to matter.
+- **G2 killed.** The largest deviation is 5.36% against the 5% predicted. It is slot 0, the slot next to home (and its
+  mirror slot 255), at z = −2.73. The fault is in how I set G2: over 128 independent slots, pure Poisson chance passes
+  5% three times in four. Slot 0's shortfall sits where the open quadrant leaves out the axis. The 225 inert primes
+  (p ≡ 3 mod 4, norm p², angle 0) are Gaussian primes too, and with them slot 0 stands at z = +1.65.
+- **G3 held.** The largest deviation falls 0.438, 0.167, 0.054 as X goes 10⁵, 10⁶, 10⁷: Hecke at the sizes measured.
+- **G4 held, but the test was the wrong way round.**
+  - The exchange pair mirrors the counts exactly (c_j = c_{255−j}), so there are 128 independent slots, not 256. For
+    the same reason the share of ones is exactly ½ in every bit, not only the first: s and 1/s complement each other's
+    whole byte. The plan said bits 2 to 8 would test something; that was wrong.
+  - On the first octant's 128 slots, χ² is 53.3 on 127 degrees of freedom. That is not too uneven but far too even:
+    the chance of counts this even under Poisson is 9·10⁻¹⁰.
+  - The counts' variance is 0.42 of Poisson's at 10⁷, down from 0.62 at 10⁵ and 0.54 at 10⁶. The entropy shortfall is
+    0.42 of Miller's chance.
+  - The Gaussian primes fill the dial's slots more evenly than random points would. This is the sub-Poisson variance
+    in sectors that Rudnick and Waxman (2019) study. Their formula was not checked here; it fell out of the run and is
+    recorded where it fell.
+- **Cost.** The dial took 3.9 s in a plain Python loop with no transcendental call; the 60-digit angle took 6.9 s. Float64
+  in numpy took 0.013 s and was right everywhere here, because no prime's slope comes near an edge. The dial's gain is
+  exactness that needs no check, not speed at this size.
+
+A reproduction: Hecke's equidistribution of the Gaussian primes' angles, on the dial's equal-heat slots, every byte
+written in integers with no π. G2's kill is my threshold's. What fell out (the primes more even than chance) is known
+in kind and kept for later: a run could set Rudnick and Waxman's predicted variance against the dial's counts.

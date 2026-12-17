@@ -8895,6 +8895,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - With Γ free the fit cannot part width from blur (Γ 3.77, σ 0.66): the split needs the declared Gaussian and Γ put in.
   A reproduction (the Z's mass, CMS). Carried out 17 Dec (Tom: "yes", to adding it to the papers and essays): runs §55, part 1,
   the physics paper §13, essay 42. No new rule.
+- **GPD run 1** (17 Dec 2026; Tom: "let's move to pure number theory. seems to me we have dial that can be rotated to
+  create bytes", then "plan and run the primes on the dial"; `plans/gpd-plan.md`, `runs/gpd/`). G1, G3, G4, G5 not
+  killed; G2 killed.
+  - The dial is the Gaussian integers' squaring: the read b ≥ a, the handover (a² − b², 2ab) or (2ab, b² − a²).
+  - All 664,360 Gaussian primes of norm up to 10⁷ were written as bytes in integers, no π. Every byte equals the 60-digit
+    angle's, and no prime meets an edge.
+  - Hecke's evenness at the sizes measured: the largest slot's deviation falls 0.438, 0.167, 0.054.
+  - G2 (5%) was killed by slot 0 at −2.73σ, beside the axis the open quadrant leaves out. My threshold was too tight:
+    chance alone passes it three times in four.
+  - The exchange mirrors every byte, so the 256 slots are 128 independent ones.
+  - Fell out: the primes are more even than chance (variance 0.42 of Poisson's at 10⁷, falling with X; chance this even
+    9·10⁻¹⁰), the sub-Poisson sector variance Rudnick and Waxman study, not checked against their formula.
+  A reproduction (Fermat; Hecke 1918). Not yet in the papers. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
