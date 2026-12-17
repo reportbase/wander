@@ -2665,8 +2665,8 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 
 Under the three kinds lies one axis (R1658), and it is what is new in the series (R1666), a framing not found in the
 searches made (§13.4), not a number: the SHV is K geometry, the DHV N geometry (here N is a count of things, not the
-kind N above). A read is fixed by K alone, which the reader adjusts after the thumb, with how tightly its slots are
-packed about the corner (R1661, R1663): its slots, their edges, its reach and its bit, at a cost that does not grow with
+kind N above). A read is fixed by K alone, set after the thumb, with how tightly its slots are
+packed about the corner, a layout free to every thing (R1661, R1663, R1669): its slots, their edges, its reach and its bit, at a cost that does not grow with
 what lies out there; it has the median, the corner, ratios and the bit, and no total, mean, scale or place. The DHV
 needs the whole, counted or, where N is endless, declared (V = H, with π): it has the mean, scale, places and mass.
 Seams of kind N are mostly the same number had from K alone and from the whole; seams of kind Q are questions only the
@@ -2753,6 +2753,14 @@ Found by votes (CPV run 1), the same point needs no squares: each star gives one
 circle the candidate lies, and the candidate moves by the votes. That is the least-absolute point (Boscovich), 0.034°
 from the least-squares one. Against real field stars, whose circles crowd at their own centre on the sky, it holds at a
 tenth of the sample (0.74° against the least-squares point's 17.65°) and gives way at a quarter.
+
+Geometry names no setter (R1669). The stage prefers no end, so what tips a write is injected from outside the cycle, by
+the play: gravity on a beam, a chemical gradient, anything with two parties; the tilt is the sign of h − v whatever
+supplies it (R1655). A discrete thing meets the stage through its own discrete capacity K, and that capacity is adapted
+to its purpose geometrically, by its layout: the packing about the corner, where the pivot stands, the zoom. Every
+layout is open to every thing at no cost, as the stage is; what a thing has to hand (its count of parts) and what
+pushes it are physics, the thing's and the play's, and the runs that would measure them (DGT's routes, R1659) are of
+that side. Nothing in the tables above changes: the settings were geometry's before they had a name.
 
 The same sweeps read a correlation (OBC run 1). The ratio of two correlated values is a Cauchy centred on the
 regression slope, so pivots levelled on comparison bits at the ratio's quartiles give ρ = a/√(a² + b²). On LIGO H1 at

@@ -1895,3 +1895,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   17 Dec 2026 (Tom: "Consolidate part 1 and §13"): the physics paper's §13.5, "Where the read wins, measured, and what
   stays a reading", gathers the two stock-takes; part 1 carries it in brief ("Where the read wins, measured, and only
   there"; "What stays a reading") and in the abstract's last sentence. SPN "Part 1 and §13 consolidated".
+
+  R1669 in the papers (17 Dec 2026; Tom: "update the papers and essays"): the setter wording ("the reader's to
+  adjust", "which the reader adjusts") is gone from the physics paper §13.1, part 1, essay 37 and both essay
+  summaries; the physics paper and essay 42 §7 each gain a paragraph on geometry naming no setter and the tip injected
+  by the play. Tom's own quoted words are kept. SPN "R1669 carried into the papers and essays".
