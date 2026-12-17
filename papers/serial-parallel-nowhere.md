@@ -8968,6 +8968,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   below the field's chance peaks. The count-not-contrast flaw is fixed in the first read and remains in the parallax's
   median; a band of fixed slot count has a width set by where the cluster sits in the address. The kills stand. Runs
   §50. No new rule.
+- **BLC run 5** (17 Dec 2026; Tom: "Write the run 5 plan and run it"; `runs/blc/blc5.py`, `run5.txt`). As predicted:
+  none killed on the Pleiades, Praesepe, α Persei, IC 2391 and NGC 2516; IC 2602 and Coma Berenices all four killed. Its
+  prediction written after run 4, not blind. Two reads changed: the candidates a band in speed, the pivot moved to the
+  kept cell's speed and the corner's slots 57 to 70 kept (±9% in |μ| for every cluster, where run 4's five slots were
+  1.9% a slot for NGC 2516 and 22% for IC 2391); and the parallax's read a contrast, the slot weighed against the slots
+  two and three away. IC 2391: the parallax's median the field's (3.91 mas), the contrast's slot the cluster's (6.61
+  against 6.62); recovery 99.15%, purity 95.77%. NGC 2516 90.72%, 99.02%; run 2's three unchanged in effect. With every
+  read that chooses a place a contrast (the beam's tilt times the root of the load) and every band about a moved pivot,
+  five of seven clusters are found with nothing set per cluster; the two missed are lost at the first read. The route is
+  frozen for a blind run. A reproduction; the reading is ours. Runs §50. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

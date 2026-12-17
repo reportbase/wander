@@ -1,0 +1,115 @@
+BLC run 5: run 4's first read; the candidates a band in speed; the parallax's read a contrast (plans/blc-plan.md)
+
+==== Pleiades (Melotte 22)
+data: 197234 stars; HR members 1721, fetched 1370 (930 with probability > 0.5)
+F1 the kept cell: (bearing slot 208, speed slot 127), n 516 (461 HR members), m 46, score 19.83; HR's mean bearing 293.70 deg in slot 208, HR's speed in speed slot 127
+   reported: five highest scores [(208, 127, 516, 46.0, 19.83), (209, 127, 462, 46.0, 18.46), (207, 127, 234, 46.0, 11.24), (210, 127, 167, 44.0, 8.47), (209, 126, 107, 38.0, 5.73)]
+   reported: the count's mode (208, 127) with 516 stars, m 46, score 19.83; HR members' own fullest cell (208, 127) holds 461 members among 516 stars, m 46, score 19.83
+   reported: candidates 1310 (HR 1228; in the bearing slots 12812, HR 1356), the cell's speed 49.97 mas/yr; speed mode r slot 63 (220); the pivot at the speed 49.35 mas/yr (HR 49.64), kept 1295 (HR 1216)
+   reported: the parallax's median 7.361 mas (slot 64); the slot kept 64, n 404, m 59.5, score 16.00; five highest [(64, 404, 59.5, 16.0), (63, 398, 59.5, 15.83), (65, 145, 75.5, 4.68), (62, 129, 78.5, 3.51), (9, 2, 0.0, 1.41)]; the pivot at the parallax 7.388 mas (HR 7.378), kept 1239
+F2 recovery of HR members with probability > 0.5: 928 of 930 (99.78%)
+F3 purity against HR, any probability: 1214 of 1239 (97.98%)
+F4 median 4.74|mu|/plx of 1239 selected with parallax/error > 10: 31.90 km/s (reference 31.89)
+   reported: HR p > 0.5 missed 2: outside the bearing slots 0, inside them but outside the speed band 0, at the speed 2, at the parallax 0; all HR members fetched found 1214 of 1370; selected non-members 25, parallax median 7.34, within 1 mas of 7.38: 25
+
+==== Praesepe (NGC 2632)
+data: 67541 stars; HR members 1314, fetched 892 (666 with probability > 0.5)
+F1 the kept cell: (bearing slot 142, speed slot 124), n 199 (185 HR members), m 9, score 13.17; HR's mean bearing 199.75 deg in slot 142, HR's speed in speed slot 124
+   reported: five highest scores [(142, 124, 199, 9.0, 13.17), (141, 124, 167, 7.0, 12.13), (142, 125, 126, 8.5, 10.13), (143, 124, 107, 7.5, 9.3), (141, 125, 103, 8.0, 9.02)]
+   reported: the count's mode (142, 124) with 199 stars, m 9, score 13.17; HR members' own fullest cell (142, 124) holds 185 members among 199 stars, m 9, score 13.17
+   reported: candidates 866 (HR 809; in the bearing slots 3602, HR 851), the cell's speed 37.49 mas/yr; speed mode r slot 64 (141); the pivot at the speed 38.31 mas/yr (HR 38.19), kept 837 (HR 790)
+   reported: the parallax's median 5.402 mas (slot 64); the slot kept 64, n 297, m 22, score 15.40; five highest [(64, 297, 22.0, 15.4), (63, 274, 22.0, 14.65), (65, 82, 42.0, 3.59), (62, 78, 45.0, 2.98), (36, 4, 0.0, 2.0)]; the pivot at the parallax 5.418 mas (HR 5.404), kept 796
+F2 recovery of HR members with probability > 0.5: 662 of 666 (99.40%)
+F3 purity against HR, any probability: 788 of 796 (98.99%)
+F4 median 4.74|mu|/plx of 796 selected with parallax/error > 10: 33.44 km/s (reference 33.50)
+   reported: HR p > 0.5 missed 4: outside the bearing slots 3, inside them but outside the speed band 1, at the speed 0, at the parallax 0; all HR members fetched found 788 of 892; selected non-members 8, parallax median 5.30, within 1 mas of 5.40: 8
+
+==== alpha Persei (Melotte 20)
+data: 399155 stars; HR members 938, fetched 652 (530 with probability > 0.5)
+F1 the kept cell: (bearing slot 222, speed slot 127), n 432 (196 HR members), m 132, score 12.63; HR's mean bearing 311.99 deg in slot 221, HR's speed in speed slot 127
+   reported: five highest scores [(222, 127, 432, 132.0, 12.63), (221, 127, 379, 132.0, 10.93), (220, 127, 288, 134.0, 7.5), (223, 127, 273, 134.0, 6.89), (203, 118, 143, 57.5, 6.04)]
+   reported: the count's mode (222, 127) with 432 stars, m 132, score 12.63; HR members' own fullest cell (222, 127) holds 196 members among 432 stars, m 132, score 12.63
+   reported: candidates 742 (HR 590; in the bearing slots 21453, HR 597), the cell's speed 34.18 mas/yr; speed mode r slot 63 (128); the pivot at the speed 34.05 mas/yr (HR 34.26), kept 736 (HR 589)
+   reported: the parallax's median 5.706 mas (slot 64); the slot kept 64, n 192, m 37, score 10.24; five highest [(64, 192, 37.0, 10.24), (63, 146, 37.0, 8.06), (65, 121, 34.0, 6.99), (15, 5, 1.5, 1.37), (53, 4, 1.5, 1.07)]; the pivot at the parallax 5.765 mas (HR 5.741), kept 608
+F2 recovery of HR members with probability > 0.5: 502 of 530 (94.72%)
+F3 purity against HR, any probability: 589 of 608 (96.88%)
+F4 median 4.74|mu|/plx of 608 selected with parallax/error > 10: 28.31 km/s (reference 28.28)
+   reported: HR p > 0.5 missed 28: outside the bearing slots 28, inside them but outside the speed band 0, at the speed 0, at the parallax 0; all HR members fetched found 589 of 652; selected non-members 19, parallax median 5.65, within 1 mas of 5.74: 19
+
+==== IC 2602
+data: 2605962 stars; HR members 638, fetched 470 (300 with probability > 0.5)
+F1 the kept cell: (bearing slot 111, speed slot 53), n 3008 (0 HR members), m 2593.5, score 5.54; HR's mean bearing 149.03 deg in slot 105, HR's speed in speed slot 119
+   reported: five highest scores [(111, 53, 3008, 2593.5, 5.54), (111, 52, 2850, 2468.0, 5.24), (110, 48, 2355, 2041.0, 4.74), (111, 54, 3046, 2699.5, 4.57), (111, 56, 3155, 2822.0, 4.31)]
+   reported: the count's mode (111, 56) with 3155 stars, m 2822, score 4.31; HR members' own fullest cell (105, 119) holds 42 members among 249 stars, m 163.5, score 4.21
+   reported: candidates 179055 (HR 0; in the bearing slots 734599, HR 80), the cell's speed 5.90 mas/yr; speed mode r slot 69 (14766); the pivot at the speed 6.37 mas/yr (HR 20.73), kept 109488 (HR 0)
+   reported: the parallax's median 0.201 mas (slot 64); the slot kept 16, n 363, m 322.5, score 1.55; five highest [(16, 363, 322.5, 1.55), (36, 906, 845.0, 1.46), (76, 1839, 1752.0, 1.45), (97, 574, 531.5, 1.28), (104, 253, 225.5, 1.26)]; the pivot at the parallax 0.041 mas (HR 6.600), kept 1323
+F2 recovery of HR members with probability > 0.5: 0 of 300 (0.00%)
+F3 purity against HR, any probability: 0 of 1323 (0.00%)
+F4 median 4.74|mu|/plx of 0 selected with parallax/error > 10: nan km/s (reference 14.89)
+   reported: HR p > 0.5 missed 300: outside the bearing slots 274, inside them but outside the speed band 26, at the speed 0, at the parallax 0; all HR members fetched found 0 of 470; selected non-members 1323, parallax median 0.04, within 1 mas of 6.60: 0
+
+==== IC 2391
+data: 1093127 stars; HR members 376, fetched 295 (236 with probability > 0.5)
+F1 the kept cell: (bearing slot 97, speed slot 125), n 181 (92 HR members), m 81, score 6.18; HR's mean bearing 136.82 deg in slot 97, HR's speed in speed slot 125
+   reported: five highest scores [(97, 125, 181, 81.0, 6.18), (96, 125, 154, 80.0, 4.84), (94, 18, 328, 251.0, 3.2), (98, 125, 121, 77.5, 3.09), (101, 116, 179, 126.0, 3.03)]
+   reported: the count's mode (93, 46) with 734 stars, m 627, score 2.90; HR members' own fullest cell (97, 125) holds 92 members among 181 stars, m 81, score 6.18
+   reported: candidates 627 (HR 272; in the bearing slots 200418, HR 280), the cell's speed 34.25 mas/yr; speed mode r slot 64 (83); the pivot at the speed 34.25 mas/yr (HR 34.00), kept 627 (HR 272)
+   reported: the parallax's median 3.907 mas (slot 64); the slot kept 84, n 140, m 7.5, score 10.91; five highest [(84, 140, 7.5, 10.91), (85, 53, 7.5, 5.85), (83, 54, 9.5, 5.58), (17, 7, 1.5, 1.89), (16, 4, 0.5, 1.65)]; the pivot at the parallax 6.610 mas (HR 6.622), kept 284
+F2 recovery of HR members with probability > 0.5: 234 of 236 (99.15%)
+F3 purity against HR, any probability: 272 of 284 (95.77%)
+F4 median 4.74|mu|/plx of 284 selected with parallax/error > 10: 24.39 km/s (reference 24.34)
+   reported: HR p > 0.5 missed 2: outside the bearing slots 2, inside them but outside the speed band 0, at the speed 0, at the parallax 0; all HR members fetched found 272 of 295; selected non-members 12, parallax median 6.72, within 1 mas of 6.62: 12
+
+==== NGC 2516
+data: 60669 stars; HR members 3784, fetched 1658 (1131 with probability > 0.5)
+F1 the kept cell: (bearing slot 79, speed slot 99), n 85 (72 HR members), m 42, score 3.82; HR's mean bearing 112.43 deg in slot 79, HR's speed in speed slot 98
+   reported: five highest scores [(79, 99, 85, 42.0, 3.82), (80, 99, 88, 45.5, 3.68), (79, 97, 81, 42.0, 3.52), (81, 99, 73, 37.0, 3.43), (80, 98, 91, 51.0, 3.36)]
+   reported: the count's mode (80, 98) with 91 stars, m 51, score 3.36; HR members' own fullest cell (80, 98) holds 79 members among 91 stars, m 51, score 3.36
+   reported: candidates 2020 (HR 1341; in the bearing slots 9604, HR 1387), the cell's speed 12.35 mas/yr; speed mode r slot 63 (235); the pivot at the speed 12.08 mas/yr (HR 12.14), kept 1931 (HR 1323)
+   reported: the parallax's median 2.403 mas (slot 64); the slot kept 64, n 633, m 42, score 22.75; five highest [(64, 633, 42.0, 22.75), (63, 263, 42.0, 12.65), (65, 246, 38.0, 12.34), (35, 14, 5.5, 1.92), (14, 39, 25.5, 1.68)]; the pivot at the parallax 2.431 mas (HR 2.427), kept 1324
+F2 recovery of HR members with probability > 0.5: 1026 of 1131 (90.72%)
+F3 purity against HR, any probability: 1311 of 1324 (99.02%)
+F4 median 4.74|mu|/plx of 1322 selected with parallax/error > 10: 23.70 km/s (reference 23.72)
+   reported: HR p > 0.5 missed 105: outside the bearing slots 96, inside them but outside the speed band 7, at the speed 2, at the parallax 0; all HR members fetched found 1311 of 1658; selected non-members 13, parallax median 2.40, within 1 mas of 2.43: 13
+
+==== Coma Berenices (Melotte 111)
+data: 125325 stars; HR members 271, fetched 151 (110 with probability > 0.5)
+F1 the kept cell: (bearing slot 151, speed slot 1), n 54 (0 HR members), m 11, score 5.33; HR's mean bearing 216.08 deg in slot 153, HR's speed in speed slot 66
+   reported: five highest scores [(151, 1, 54, 11.0, 5.33), (148, 1, 46, 11.0, 4.64), (152, 1, 46, 13.0, 4.3), (150, 1, 42, 11.0, 4.26), (149, 1, 40, 11.0, 4.06)]
+   reported: the count's mode (151, 1) with 54 stars, m 11, score 5.33; HR members' own fullest cell (153, 65) holds 8 members among 15 stars, m 10, score 1.00
+   reported: candidates 129 (HR 0; in the bearing slots 6909, HR 78), the cell's speed 1.91 mas/yr; speed mode r slot 65 (16); the pivot at the speed 1.94 mas/yr (HR 15.04), kept 116 (HR 0)
+   reported: the parallax's median 0.120 mas (slot 64); the slot kept 70, n 3, m 0, score 1.73; five highest [(70, 3, 0.0, 1.73), (3, 4, 0.5, 1.65), (80, 2, 0.0, 1.41), (101, 1, 0.0, 1.0), (92, 1, 0.0, 1.0)]; the pivot at the parallax 0.142 mas (HR 11.709), kept 7
+F2 recovery of HR members with probability > 0.5: 0 of 110 (0.00%)
+F3 purity against HR, any probability: 0 of 7 (0.00%)
+F4 median 4.74|mu|/plx of 0 selected with parallax/error > 10: nan km/s (reference 6.09)
+   reported: HR p > 0.5 missed 110: outside the bearing slots 47, inside them but outside the speed band 63, at the speed 0, at the parallax 0; all HR members fetched found 0 of 151; selected non-members 7, parallax median 0.14, within 1 mas of 11.71: 0
+
+KF1p: not killed
+KF2p: not killed
+KF3p: not killed
+KF4p: not killed
+KF1r: not killed
+KF2r: not killed
+KF3r: not killed
+KF4r: not killed
+KF1s: not killed
+KF2s: not killed
+KF3s: not killed
+KF4s: not killed
+KF1a: KILLED
+KF2a: KILLED
+KF3a: KILLED
+KF4a: KILLED
+KF1b: not killed
+KF2b: not killed
+KF3b: not killed
+KF4b: not killed
+KF1c: not killed
+KF2c: not killed
+KF3c: not killed
+KF4c: not killed
+KF1d: KILLED
+KF2d: KILLED
+KF3d: KILLED
+KF4d: KILLED
+[7 s]

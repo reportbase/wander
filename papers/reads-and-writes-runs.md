@@ -1270,7 +1270,7 @@ first.
   - The brightest stars read about 1% far, as v_r shifts of a few tenths of a km/s would make them.
   - A reproduction (the convergent-point method).
 
-## 50. The Pleiades route, frozen, run blind on six clusters (BLC runs 1 to 4)
+## 50. The Pleiades route, frozen, run blind on six clusters (BLC runs 1 to 5)
 
 `plans/blc-plan.md`, `runs/blc/fetch.py`, `runs/blc/blc.py`, `runs/blc/run1.txt`; SPN "BLC run 1". Predictions first,
 written before the stars were fetched.
@@ -1321,6 +1321,15 @@ written before the stars were fetched.
     5.54; 1.00 against 5.33).
   - Contrast fixes the first read where the cluster's cell stands clear; the same count-not-contrast flaw remains in the
     parallax's median, and a band of fixed slot count has a speed width set by where the cluster sits.
+- Run 5 (its own prediction, after run 4; Tom: "Write the run 5 plan and run it"; not blind): **as predicted, none
+  killed on the Pleiades, Praesepe, α Persei, IC 2391 and NGC 2516; IC 2602 and Coma Berenices all four killed.**
+  `runs/blc/blc5.py`, `run5.txt`.
+  - The candidates a band in speed (the pivot moved to the kept cell's speed, the corner's slots 57 to 70, ±9% in |μ|
+    for every cluster); the parallax's read a contrast (the slot against the slots two and three away).
+  - IC 2391: the parallax's median the field's (3.91 mas), the contrast's slot the cluster's (6.61 against 6.62);
+    recovery 99.15%, purity 95.77%. NGC 2516: 90.72%, 99.02%. Run 2's three: 94.72% to 99.78%, 96.88% to 98.99%.
+  - Every read that chooses a place a contrast, every band about a moved pivot: five of seven found, the two missed lost
+    at the first read.
 
 ## 51. The parallax index on an endless stream (ENS runs 1 to 4)
 

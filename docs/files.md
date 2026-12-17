@@ -1698,3 +1698,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   killed; IC 2391 found at the first read and lost at the parallax's median; NGC 2516 74.09% (the speed band too
   narrow); IC 2602 and Coma all four killed. `runs/blc/blc4.py`, `run4.txt`. Plan, runs §50 ("runs 1 to 4"), SPN "BLC
   run 4", part 1's sentence and status row.
+  17 Dec 2026 (Tom: "Write the run 5 plan and run it"): BLC run 5, its prediction (KF1x to KF4x) committed before the
+  script; run 4's first read, the candidates a band in speed about the kept cell (slots 57 to 70), the parallax's read
+  a contrast. As predicted: none killed on the Pleiades, Praesepe, α Persei, IC 2391 (99.15%, 95.77%) and NGC 2516
+  (90.72%, 99.02%); IC 2602 and Coma all four killed. `runs/blc/blc5.py`, `run5.txt`. Plan, runs §50 ("runs 1 to 5"),
+  SPN "BLC run 5", part 1's sentence and status row.

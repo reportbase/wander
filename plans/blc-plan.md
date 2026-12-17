@@ -296,3 +296,26 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
     slot) may lose members whose speeds lie more than 9% from the cell's median.
   - **Reported:** the kept cell; the candidates and their members; the parallax slot kept, its n, m and score against
     the next four, and the slot the median would have given; where missed members are dropped.
+
+- **Run 5** (17 Dec 2026; `runs/blc/blc5.py`, `runs/blc/run5.txt`). **As predicted: none killed on the Pleiades,
+  Praesepe, α Persei, IC 2391 and NGC 2516; IC 2602 and Coma Berenices all four killed.** The script as the plan
+  reads; nothing changed between the prediction and the run.
+  - **IC 2391 found.** The kept cell as run 4's; the band in speed keeps 627 stars, 272 of them members, at 34.25
+    mas/yr (HR 34.00). The parallax's median, 3.907 mas, is the field's, as in run 4; the contrast keeps slot 84
+    instead (140 stars against a median of 7.5, score 10.91; the next 5.85), and the pivot moved there is 6.610 mas
+    (HR 6.622). Recovery 234 of 236 (99.15%), purity 272 of 284 (95.77%), 24.39 against 24.34 km/s; the 12 strays lie
+    within 1 mas of its parallax.
+  - **NGC 2516 back over 90%.** The band in speed keeps 1,341 of the 1,387 members in the bearing slots (run 4's five
+    slots kept 1,041). Recovery 1,026 of 1,131 (90.72%), 96 of the 105 missed outside the bearing slots, as the strain
+    said; purity 99.02%; 23.70 against 23.72 km/s.
+  - **Run 2's three hold:** recovery 99.78%, 99.40%, 94.72%; purity 97.98%, 98.99%, 96.88%; tangential speeds within
+    0.06 km/s. Where the cluster outnumbers the field after the speed's step the contrast keeps the median's own slot
+    (64), so nothing moves. The Pleiades lose 2 members at the speed's step, not at the band.
+  - **IC 2602 and Coma Berenices** read the field from the first read on, as run 4, and keep no member.
+  - **What it shows.** With every read that chose a place made a contrast (the cell against its ring, the parallax
+    slot against its neighbours) and every band set about a moved pivot (the corner's slots, the same width in speed
+    and in parallax for every cluster), the route finds five of seven clusters at 91% to 100% recovery and 96% to 99%
+    purity, with nothing set by hand per cluster. The two it misses are lost at the first read: IC 2602's excess is
+    within the field's chance and Coma's members are spread thin. Not blind: the route is now frozen for a blind run
+    on clusters none of the runs has seen. A reproduction (membership from proper motion and parallax); the contrast
+    as the beam's tilt and the moved pivots as the route are the reading.
