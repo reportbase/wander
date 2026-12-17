@@ -8754,6 +8754,36 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   physics, not geometry. Refines R1663 ("the reader's to adjust": the options are geometry's, free to all, no setter
   named) and R1655. In *Reads and Writes* "Geometry is free for everything" after "The reader's settings"; CLAUDE.md a
   new rule and R1663's line marked.
+- **R1670** (17 Dec 2026; Tom, chatting after the forcing search and before it: "there is a big difference in a new read
+  that keeps its previous pivot and a new read that has a different pivot"; "geometry itself can't do parallex, but with
+  a locked pivot, there is only the old and new selected point"; "but there is an infinite number of points between two
+  points"; "this is a different kind of sweep, not to infinity, but between two picked points"; "this may be another
+  byte creating mechanism"; then "here's what I think is going on.   the smallest discrete thing has a facing, but when
+  they organize into larger discreet things, the aggregate facings cancels.     the smallest thing however faces.  it's
+  only got one face.   it doesn't select points, it just points somewhere.   but it only has one face, which inherently
+  picks only one point."; "human observation is built from the principles but is much more complicated, so it's just a
+  metaohore"; "yes, record the ruling and update the papers and essays"). One face, one point; the open sweep the
+  smallest thing's, the sweep between two picked points an aggregate's. (1) The smallest discrete thing has one face
+  (R1621). It does not select; it points, and one face points at one place, so the pair nothing selects (R1631) is the
+  thing, the pivot, and where its face points, the picked point (R1633). (2) Its read is the open sweep, one pick, home
+  to the horizon; its write is a bit (K = 2), its face turned, the turn injected by the play (R1669). (3) A locked pivot
+  has only the old and the new picked point. The sweep between two picked points is a second kind of sweep: no horizon,
+  endless points between its ends, the infinite moved inside; its ends alike, their swap its exchange, its corner the
+  middle in heat. Under the Cauchy it is one stage with the open sweep (a Möbius map carries one onto the other, R1647,
+  CBU); as an act it differs, and it needs two ends held at once, so it is an aggregate's (more than one face, or a
+  record), never the smallest thing's. R1643's "no part of a sweep is a sweep" stands for the open sweep; the bounded
+  one is the other kind. (4) Bounded sweeps at a locked pivot, each the sweep between the ends the last write kept, its
+  corner the next pick, are geometry's byte mechanism: no edges laid out, no array, nothing looked up; with the handover
+  one act in two charts, bit for bit (BYS's first route, "move the knife", is this, not parallax). Geometry cannot do
+  parallax: a moved pivot carries a link, a write with a size (R1639), the play's (R1620); parallax gives scale in
+  thumbs, the locked pivot depth at one place and no scale. R1665 (writes are parallax) narrows to the moved pivot;
+  R1595's "a shift of the map is parallax" holds only when the pivot moves, tangent addition at a locked pivot being a
+  new picked point. (5) A ladder: the smallest thing, one face, the open sweep, a bit a cycle; an aggregate, many faces,
+  bounded sweeps between their points, words of log₂ K bits (who holds a word, R1664: an aggregate); the faces summed,
+  cancelling, the payload's pull, mass (R1632). K grows with the faces held together: the smallest thing is K = 2, and
+  R1661's "as large as it needs to be" is an aggregate's. (6) Human observation is built from these principles but far
+  more complicated: a metaphor only, never the mechanism; choosing, adjusting and selecting are aggregates', never the
+  smallest thing's (R1426, R1153, R1669). A reading. Refines R1621, R1631, R1633, R1643, R1661, R1664, R1665 and R1595.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
