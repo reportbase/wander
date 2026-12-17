@@ -386,6 +386,12 @@ usual average adds every star in, and a tenth of strangers puts the answer some 
 half of the stars, the quartiles, is off by a tenth. Where only one star in fifty is a stranger, the usual average is
 nearer again. The line between them is how many strangers there are, and it fell where it had been worked out to.
 
+And the dial was taken to a second lattice (EIS). The Gaussian numbers sit on a square grid; the Eisenstein numbers
+sit on a grid of triangles, like a honeycomb, where every direction's angle needs the square root of three. Still the
+dial's questions are only "which side of the middle?" and "square it and turn it back", whole numbers all the way,
+and every prime to a hundred million got its word exactly. The primes spread there by the honeycomb's own measure, one
+over its norm, as on the square grid by the square's, and they hold themselves apart from chance by the same amount.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and
