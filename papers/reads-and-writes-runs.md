@@ -1678,3 +1678,24 @@ Predictions first; the bands simulated on the design before any velocity was rea
     against Z[i]'s 0.361, the two lattices together across K.
 - A reproduction (Hecke 1920; the reciprocal-form weighting of lattice directions classical). The reading: the dial's
   exactness is the ring's, and the stage on a lattice is the reciprocal of its norm form.
+
+## 63. Class number 2: the dial on Z[√−5] (CLS run 1)
+
+`plans/cls-plan.md`, `runs/cls/bands.py`, `bands.txt`, `cls.py`, `run1.txt`, `after1.py`, `after1.txt`; SPN "CLS run 1".
+Predictions first; the bands from the counts by residue alone (R1668).
+
+- Run 1 (17 Dec 2026, Tom: "plan and run the class-number-2 test"): **none killed**.
+  - Two classes in one plane: principal primes p ≡ 1, 9 (mod 20) as a² + 5b², non-principal p ≡ 3, 7 (mod 20) met
+    through the fixed ideal 𝔞 = (2, 1 + √−5) as (2x + y) + y√−5 of norm 2p. The dial on the half turn: the bit u < 0,
+    the handover squaring and the unit −1. Integers only.
+  - C1, C2: 1,440,104 and 1,440,570 points to 10⁸, each its primes by residue; every word to 10⁷ equal the 50-digit
+    angle's; no edge, and none can occur (α/ᾱ a root of unity only for ±1).
+  - C3: one squaring takes every non-principal point to twice an element of norm p² (𝔞² = (2)).
+  - C4, C6: Hecke's evenness in each class; each below the control's 2.5% point at every K (Var/mean at K = 256 and
+    10⁸ 0.550 principal, 0.354 non-principal).
+  - C5: the stage 1/(1 + 5s²) in both classes; the median 0.447333 and 0.447087 against the irrational corner
+    1/√5 = 0.447214, which no symmetry of the lattice fixes; the lower quartile 0.18522 and 0.18528 against 0.18524.
+  - Fell out: the principal class's slot by the axis is short by 4.33σ, the non-principal's is not: the inert primes,
+    real, are principal, and the split principal primes avoid them (Rudnick and Waxman's Lemma 2.1).
+- A reproduction (Hecke; Lagrange, Gauss; Rudnick and Waxman). The reading: the dial is its ring's arithmetic and
+  carries the class group; the stage is the reciprocal of the norm, on a third lattice.
