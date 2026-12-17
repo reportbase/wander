@@ -1330,3 +1330,51 @@ written before the stars were fetched.
   - The crossing is where the paint's lean equals the sample's chance, about 0.045 bits at K = 2¹⁶ and M = 2²⁰, measured
     on each side. A reproduction (a code fitted to one law loses the relative entropy on another, Cover and Thomas §5.4);
     the crossing, measured on one stream read three ways, the run's own.
+
+## 52. The median and the weighted mean against values known later (KNV run 1)
+
+`plans/knv-plan.md`, `runs/knv/knv.py`, `runs/knv/run1.txt`; SPN "KNV run 1". Predictions first.
+
+- Run 1 (16 Dec 2026, Tom: "ok, proceed with plan and run test"): **KK1 and KK2 not killed, KK3 and KK4 killed**.
+  - The PDG's 2026 Review through its Python package (CC BY 4.0). 172 quantities with at least three measurements
+    published by 2000 and a 2026 value at least three times as precise as their weighted mean.
+  - The weighted mean, declaring every quoted σ, is nearer to today's value than the median in 0.628 of them (0.600 to
+    0.641 at every cut tried).
+  - Its 1σ interval holds today's value in 0.471 against 0.683, and 14% miss by more than 3σ.
+  - Where it misses by more than 3σ (24 quantities), the median is nearer in only half and misses by as much (median z
+    4.12 against 3.94).
+  - The median's order-statistic interval holds in 0.599 against a nominal 0.821.
+  - The older values lean together (one method, shared systematics, a pull toward earlier results). No estimate from
+    them alone, read or declared, sees a lean they share. At this size the weighted mean is the better centre.
+  - A reproduction (Stigler 1977; Henrion and Fischhoff 1986; Bailey 2017).
+
+## 53. The one-bit correlator, and the same correlation by sweeps (OBC run 1)
+
+`plans/obc-plan.md`, `runs/obc/obc.py`, `runs/obc/run1.txt`; SPN "OBC run 1". Predictions first.
+
+- Run 1 (16 Dec 2026, Tom: "plan and run the one-bit correlator"): **none killed**.
+  - LIGO H1 at GPS 1243394048, whitened and band-passed 40 to 400 Hz, correlated at lags 1 to 32 (ρ from −0.330 to
+    0.935).
+  - Van Vleck's arcsine law on the signs alone, ρ = sin(πr/2), is within 0.0038 of the full-resolution ρ at every lag.
+  - The sweeps' route is within 0.0037. It uses three pivots levelled on comparison bits (x − m·y)·y < 0 at the
+    quartiles of x/y, the Cauchy's centre on the regression slope, ρ = a/√(a² + b²). It has no division, no π and no
+    trigonometric call.
+  - The two agree to 0.0006, sharing their departure from Pearson's ρ: both read the pair's direction alone.
+  - The price: the comparator needs both values, which a one-bit sampler has thrown away. From signs alone the way back
+    pays π at the half turn (Sheppard 1899).
+  - A reproduction (Van Vleck; Weinreb 1963; Geary 1930; Marsaglia 1965).
+
+## 54. The Hyades' convergent point by votes (CPV run 1)
+
+`plans/cpv-plan.md`, `runs/cpv/fetch.py`, `runs/cpv/cpv.py`, `runs/cpv/run1.txt`; SPN "CPV run 1". Predictions first.
+
+- Run 1 (17 Dec 2026, Tom: "proceed with the convergent point"): **KV1 to KV4 not killed, KV5 killed**.
+  - HYC's members, each giving one bit a step: which side of its great circle the candidate lies. The candidate is moved
+    by the votes, with the step halved when the push reverses, from the cluster's place 31° away.
+  - Members only: 193 steps; 0.034° from the least-squares point and 0.179° from the DHV's mean velocity. Distances as
+    in HYC (median ratio 1.0082, spread 2.0%). The members' bits end split 248 to 246.
+  - With Gaia field stars added: at a 10% share the votes move 0.74° and the least-squares point 17.65°. At 25% both
+    give way (17.66° and 25.71°), so KV5's 1° is killed.
+  - The field leans toward its own centre on the sky, not the Sun's reflex motion the plan named: every star's great
+    circle passes through the star.
+  - A reproduction (Boss 1908; Boscovich 1757's least absolute deviations; the subgradient stepped by signs).

@@ -1643,3 +1643,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   output is reproduced line for line). Run 1: members only, 0.034° from the least-squares point and 0.179° from the DHV's;
   with field stars, the votes hold at 10% (0.74° against 17.65°) and give way at 25%. KV5 killed. SPN "CPV run 1".
   Not yet in the papers. No page.
+
+  17 Dec 2026 (Tom: "Update the papers and essays and merge"): KNV, OBC and CPV carried out: runs §52 to §54; part 1 (three
+  status rows, and a sentence in "Writes are parallax" after HYC's); the physics paper §13.1 (two paragraphs after HYC's)
+  and §13.2 (three seam rows after H₀'s); the parallax paper (a "17 December" entry); essay 42 §7 (three paragraphs after
+  HYC's); the essays' README (row 42) and `essays.html` (entry 42).

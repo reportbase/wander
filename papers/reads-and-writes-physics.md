@@ -2710,6 +2710,16 @@ one trend left, the brightest stars about 1% far, is the size of the radial velo
 redshift, convection): it sits in the bridge, not the geometry. One read has no scale, and scale enters by a named
 bridge (R1635); here the read holds the motion's whole shape and one measured speed carries it to distance. A
 reproduction (the convergent-point method, Boss 1908).
+Found by votes (CPV run 1), the same point needs no squares: each star gives one bit a step, which side of its great
+circle the candidate lies, and the candidate moves by the votes. That is the least-absolute point (Boscovich), 0.034°
+from the least-squares one. Against real field stars, whose circles crowd at their own centre on the sky, it holds at a
+tenth of the sample (0.74° against the least-squares point's 17.65°) and gives way at a quarter.
+
+The same sweeps read a correlation (OBC run 1). The ratio of two correlated values is a Cauchy centred on the
+regression slope, so pivots levelled on comparison bits at the ratio's quartiles give ρ = a/√(a² + b²). On LIGO H1 at
+32 lags this is within 0.0037 of the full-resolution ρ, and within 0.0006 of radio astronomy's one-bit correlator
+(Van Vleck's ρ = sin(πr/2)), with no π. Its price is the comparator's: both values at once. From signs alone the way
+back pays π at the half turn (Sheppard).
 
 ### 13.2 The seams found
 
@@ -2755,6 +2765,9 @@ reproduction (the convergent-point method, Boss 1908).
 | One cluster's distance from noisy parallaxes | the median parallax, negatives kept as slopes past the vertical; the same at every f, no declaration | the standard route (average the parallaxes, invert once) meets it; a per-star distance with a mean needs a declared prior, and where the parallax is weak the prior sets it, in the prior's direction (4.6 kpc against 2.4; 2.0 against 4.55); dropping ϖ ≤ 0 and averaging overshoots | N for the cluster, Q per star | PLX |
 | One star's distance from its own parallax | the interval ϖ ± kσ through the exchange, reaching ∞ where the parallax gives no upper bound; it holds the truth at its nominal rate at every f (65.6–69.3% against 68.3%), declaring nothing | a finite interval from a declared prior; at its nominal rate only where the parallax dominates, 25–52% at f ≥ 1, missing toward the prior | Q | SPX |
 | One quantity from many published values (H₀) | the median, 68 (95% range 66–69) on Huchra's 583 values, declaring nothing of the quoted errors; within 1 when any large method group is dropped | the inverse-variance mean, declaring every σ: 66.4, eight formal errors below the median, with a quarter of entries beyond 2σ; one stray entry quoted at σ 0.03 takes it to 20 | Q | HMD |
+| The same, scored against values known later (172 PDG quantities) | the median nearer in 0.372; where the weighted mean misses by 3σ, the median misses by as much; its order interval holds in 0.599 against 0.821 | the weighted mean nearer in 0.628; its 1σ interval holds in 0.471 against 0.683, 14% beyond 3σ | Q, measured | KNV |
+| A correlation from bits | pivots levelled on comparison bits at the ratio's quartiles, ρ = a/√(a² + b²): no π, no trigonometric call, one root; within 0.0037 of the full-resolution ρ on LIGO; both values needed at the comparator | the one-bit correlator, ρ = sin(πr/2) from signs alone: π and a sine a lag; within 0.0038 | N | OBC |
+| A convergent point | votes, one bit a star a step: the least-absolute point, no squares; holds at a tenth of field stars (0.74°), breaks at a quarter | the least-squares eigenvector, or every star placed by its parallax and the mean velocity taken; moves 17.65° at a tenth | Q, measured | CPV, HYC |
 | What quantum mechanics calls weird | the stage read: Born's weight the heat at one slope, a state the whole sweep about its pick, no value without a total, the outcome the cycle's write, the pivot a choice, the ray's one free factor the carried thumb (R1631) | a held whole expected: a point with a value, a carried mean, a total; the stage met in that frame looks strange; Bell's correlations stand in both | reading | R1557, R1590, R1605, R1620, R1626, R1631; TSR, BNT |
 
 ### 13.3 What each seam rests on
