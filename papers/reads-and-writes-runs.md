@@ -1393,3 +1393,23 @@ written before the stars were fetched.
   - The field leans toward its own centre on the sky, not the Sun's reflex motion the plan named: every star's great
     circle passes through the star.
   - A reproduction (Boss 1908; Boscovich 1757's least absolute deviations; the subgradient stepped by signs).
+
+## 55. The Z boson's peak, read by votes and fitted (ZBW run 1)
+
+`plans/zbw-plan.md`, `runs/zbw/zbw.py`, `runs/zbw/run1.txt`; SPN "ZBW run 1". Predictions first.
+
+- Run 1 (17 Dec 2026, Tom: "yes, plan and run the Z boson test"): **none killed**.
+  - The data: 2,304 CMS 2010 dimuon events (`uproot-Zmumu.root`, scikit-hep-testdata 0.6.9). They were not checked
+    against CERN's own record, whose portal gave 504.
+  - Why it matters here: the Breit–Wigner, the line a short-lived particle's mass is spread on, is a Cauchy with centre
+    M and half-width Γ/2. Here the stage is nature's line shape, not a framing.
+  - The votes' median, one bit an event, in a window centred on its own pivot (±10 GeV, 1,775 events): 90.758 ± 0.060
+    GeV.
+  - The Voigt fit (the Breit–Wigner convolved with a Gaussian resolution), with the PDG's Γ held: 90.765 ± 0.068 GeV.
+  - The two routes agree to 7.5 MeV. Both lie 0.43 GeV below the PDG's 91.188, the sample's momentum scale, which no
+    estimator of the peak removes.
+  - The quartile half-width is 1.698 GeV, against Γ/2 = 1.248. The Breit–Wigner blurred by the fit's σ = 1.585 gives
+    1.719, within 1.2%.
+  - With Γ left free, the fit cannot part width from blur (Γ 3.77 ± 0.35, σ 0.66 ± 0.42). The split needs the Gaussian
+    declared and Γ put in.
+  - A reproduction (the Z's mass from CMS dimuons; Breit and Wigner 1936; Voigt 1912).

@@ -8893,7 +8893,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     91.188, the sample's momentum scale.
   - The quartile half-width: 1.698 GeV, against Γ/2 = 1.248; the stage blurred by the fit's σ = 1.585 gives 1.719.
   - With Γ free the fit cannot part width from blur (Γ 3.77, σ 0.66): the split needs the declared Gaussian and Γ put in.
-  A reproduction (the Z's mass, CMS). Not yet in the papers. No new rule.
+  A reproduction (the Z's mass, CMS). Carried out 17 Dec (Tom: "yes", to adding it to the papers and essays): runs §55, part 1,
+  the physics paper §13, essay 42. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
