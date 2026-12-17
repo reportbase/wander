@@ -8737,6 +8737,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   coverage banded by the spread inside one sample's bootstrap, or by a guess. XTL's was the sharpest: ten bootstraps of
   271 events put a variance ratio's standard error at 0.010, its spread across samples of 271 being 0.21. In
   `plans/stock-take-dec-2026.md` (the stock-take that gathered it) and CLAUDE.md.
+- **R1669** (17 Dec 2026; Tom, chatting after the consolidation, of what tips the beam: "Its injected into the cycle
+  from the outside, gravity is the obvious injection but it could be chemical or whatever."; then "consider this,
+  discrete things must interface with continuous things, discrete things have a discrete capacity to do so, but that
+  capacity can be adapted to different purposes geometrically"; then "geometry does not care about who, geometry is what
+  is free for everything"; then "record that as a ruling"): **geometry is free for everything.** Three parts. (1) The
+  tip of a write is injected into the cycle from outside: the stage prefers no end (the exchange makes them equal, which
+  is why the corner is fair), so which end is kept comes from the play, gravity the obvious case, chemistry or anything
+  else as well (R1655 said what tips need not be gravity; this says it cannot be the stage). (2) Discrete things
+  interface with the continuous stage through a discrete capacity, K, which is the thing's own (R1657); that capacity is
+  adapted to purposes geometrically, by its layout: the packing about the corner, the pivot, the zoom (R1663's
+  settings). (3) Geometry names no who: every layout, pivot and zoom is open to every thing at no cost, and none owns
+  it. Say the layouts are free for everything; never ask or say who sets a thing's layout (R1332, R1631, R1633). What is
+  not free is the count and the push, which are the thing's and the play's, physics; which layout a given thing has is a
+  fact about that thing, the play's, not the stage's, so a line between the inert and the adaptive, if drawn, is
+  physics, not geometry. Refines R1663 ("the reader's to adjust": the options are geometry's, free to all, no setter
+  named) and R1655. In *Reads and Writes* "Geometry is free for everything" after "The reader's settings"; CLAUDE.md a
+  new rule and R1663's line marked.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
