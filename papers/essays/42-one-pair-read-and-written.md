@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW, XMT, ENS, PLM, BLC and HYC runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW, XMT, ENS, PLM, BLC, HYC, CPV, OBC and KNV runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -280,6 +280,22 @@ point comes from directions alone, with no distance in them, and it lies 0.15° 
 star has been placed in space by its parallax first. Then one measured speed for each star, how fast it comes toward us,
 turns the shape into distances, Gaia's to 0.7% in the median and 2% star by star. The folds keep the shape with no
 scale; one measured speed is the bridge to how far.
+
+The same point can be found by folds alone (CPV). Each star is asked one thing at each step: is the guess on this side
+of your path or that? The guess moves toward the side most stars point to, and the step shrinks when it turns back. It
+ends 0.03° from the point the careful fit finds, with nothing squared and nothing added up. It is also steadier: when a
+tenth of the stars are strangers from the same patch of sky, whose paths all crowd about that patch, the folds' point
+moves less than a degree while the careful fit's moves seventeen. At a quarter strangers, both are carried off.
+
+Folds read how two signals go together too (OBC). Radio telescopes have long kept only each sample's sign and recovered
+the signals' likeness by a rule that needs π. Folding instead, asking only whether one value is more than so many times
+the other, and moving the "so many" until half the answers say yes, lands on the same likeness for LIGO's signal to six
+parts in ten thousand, with no π. The price is that the folds need both values side by side, where the telescope kept
+only the signs.
+
+And there is a limit (KNV). Where many old measurements of one quantity, now known far better, missed it together, the
+middle of them missed with them. The fold's steadiness is against stray values, not against values that lean the same
+way.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:

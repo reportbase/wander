@@ -57,6 +57,10 @@ Proposition 11(a)–(c), which this paper builds on.*
   by ϖ = 4.74 μ / (v_r tan λ): Gaia's to 0.7% in the median and 2% star by star, the cluster at 46.2 against 46.6 pc.
   Classical parallax measures a distance from a baseline; the moving cluster measures it from a shape read with no scale
   and one speed: two rungs of the ladder, one answer.
+- 17 December (CPV run 1; Tom: "proceed with the convergent point"): the Hyades' convergent point found by votes, each
+  star one bit a step for which side of its great circle the candidate lies, the candidate moved by the votes: a pivot
+  moved by sweeps, no squares. 0.034° from the least-squares point; with a tenth of the sample real field stars it moves
+  0.74° where least squares moves 17.65°, and both give way at a quarter.
 - 16 December, after (PLM run 4; Tom: "Yes, write the PLM run 4 plan and run it"): the parallax itself as the second
   moved pivot. Run 3's selection read again against its median parallax, 7.361 mas, each star's ϖ/ϖ̃ by 7 reads and the
   slots about the corner kept (about ±12%): no member lost, no field star left. Of the 140 stars kept outside Babusiaux
