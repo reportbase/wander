@@ -2868,6 +2868,18 @@ order's weak case, 0.615, where the muonic values fell outside all that came bef
 times; a carried interval widened to match was not tested. A reproduction (Henrion and Fischhoff; Bailey); with KNV
 and EXM, the ranks keep their rate where the declarations fail, and lose only where the earlier values lean together.
 
+A thing whose K can be measured two ways (FPK run 1): a Fabry–Pérot cavity, two mirrors of reflectance R. Its
+transmission, written in the slope u = tan(δ/2) of the round-trip phase, is exactly the stage's heat at width (1 −
+R)/(1 + R) over the heat at width 1, the wrapped Cauchy carried to the line; its finesse 𝓕 plays K, its lines' width
+in u the step and its contrast the reach, which is 1 + (2𝓕/π)² exactly. The identities are classical (Born and Wolf;
+McCullagh 1996), the reading ours: R1659's tie between step and reach, on a physical object. On one measured cavity at
+eight lengths (Zenodo 17139355, an OSA at 0.02 nm) the two routes did not meet and neither held one R: the contrast
+read the mirrors' R falling from 0.86 to 0.24 as the cavity lengthened, the width lower still. The data's paper gives
+the cause: flat mirrors of R above 94%, set not parallel, a wedge, the light gathered through a multimode fibre. The
+cavity is a sum of Airy functions at spread phases, its K the wedge's, not its mirrors'. Where the routes part, the
+stage stops on that thing (R1659). A clean single-mode cavity would bring them together and reproduce the Airy
+function; the framing's part is the identity, already exact.
+
 The stock-take's other aim, a dispersion from few stars with contaminants, was taken to four dwarf spheroidals
 (DSV run 1, Walker et al. 2009): 25 single-epoch stars at a time, the spread by the quartiles against the plain
 Gaussian likelihood, scored against the likelihood on the field's clean members. On clean members the likelihood is
@@ -2954,6 +2966,7 @@ fields gave the two laws one at a time; here they are the two halves of one word
 | The same, scored against values known later (172 PDG quantities) | the median nearer in 0.372; where the weighted mean misses by 3σ, the median misses by as much; its order interval holds in 0.599 against 0.821 | the weighted mean nearer in 0.628; its 1σ interval holds in 0.471 against 0.683, 14% beyond 3σ | Q, measured | KNV |
 | The same on exoplanet masses, against the latest solution (252 planets) | the median nearer in 0.456; beyond 3σ (20 planets) nearer in 14; its order interval holds in 0.591, inside its simulated band | the weighted mean nearer in 0.544; its 1σ interval holds in 0.722, inside the honest band; 0.079 beyond 3σ against 0.003 | Q, measured | EXM |
 | Contested constants, each next measurement from the earlier ones (G, the proton radius, the neutron lifetime; 46 trials) | the order interval of the earlier ranks, no σ, no mean: holds 0.848 against 0.751, inside its band; the proton radius 0.615, a shift no ranking foresees | the weighted mean's prediction interval: 0.370, Birge-scaled 0.478, both below their honest bands; 3.5 to 9.3 times narrower | Q | CCV |
+| A cavity's K by two routes (a Fabry–Pérot at eight lengths) | the transmission the stage's heat ratio in u = tan(δ/2), exactly; finesse as K, the step its width, the reach its contrast, 1 + (2𝓕/π)² exactly; on the measured wedge the routes part, K the wedge's | the Airy function and its coefficient of finesse, the same identities in the phase δ; the same numbers | N for the identities; the data a limit of the stage | FPK |
 | A dispersion from few stars with foreground (four dwarf spheroidals, 25 stars) | the quartiles; within 10% where a tenth of the sample is foreground, nearer there; behind on clean members, their error correction crude | the plain likelihood; 66 to 73% high with a tenth foreground; nearer on clean members and with a fiftieth | Q, measured | DSV |
 | A correlation from bits | pivots levelled on comparison bits at the ratio's quartiles, ρ = a/√(a² + b²): no π, no trigonometric call, one root; within 0.0037 of the full-resolution ρ on LIGO; both values needed at the comparator | the one-bit correlator, ρ = sin(πr/2) from signs alone: π and a sine a lag; within 0.0038 | N | OBC |
 | A convergent point | votes, one bit a star a step: the least-absolute point, no squares; holds at a tenth of field stars (0.74°), breaks at a quarter | the least-squares eigenvector, or every star placed by its parallax and the mean velocity taken; moves 17.65° at a tenth | Q, measured | CPV, HYC |

@@ -1873,3 +1873,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   reads Zenodo 17139355's eight conventional spectra (cached in `/tmp/fpk-cache/z`, md5 in the script, NUL-padded
   headers read), takes the two routes order by order and inverts each to R through the blurred model. D1, D2 killed,
   D3, D4 held. `run1.txt`. Plan, runs §69, SPN "FPK run 1", part 1's status row.
+  17 Dec 2026 (Tom: "Yes, do the setup check and update the papers"): FPK closed. The data's paper read for its setup
+  (a wedge of flat mirrors, R > 94%, FSR as stated, a multimode fibre); the plan's "After run 1" gives the bound a
+  blurred R = 0.94 cavity sets, computed after the run with `model.py`'s functions at the stated FSRs. Runs §69, SPN
+  "FPK, the setup checked; FPK closed", the physics paper (a paragraph after CCV's and a seams row), essay 42 and the
+  essays' summaries.

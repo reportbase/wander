@@ -9323,6 +9323,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   contrast reads R from 0.86 to 0.24 as the cavity lengthens, the width 0.15 to 0.24 lower; D3 and D4 held. The cavity
   is not one Airy function (a spread of round trips, named, not measured): the routes part, and that is where the stage
   stops on this thing. A clean single-mode cavity is where they should meet. Runs §69. No new rule.
+- **FPK, the setup checked; FPK closed** (17 Dec 2026; Tom: "how clean is it, is it worth it time", then "Yes, do the
+  setup check and update the papers"). The data's paper (Yaraghi et al., arXiv 2503.13712): flat mirrors of R > 94%, set
+  not parallel (a wedge, 1.1 to 1.5 mm at the 1.3 mm length), light through a multimode fibre, FSR 274 to 100 pm where
+  the plan assumed an air gap's 462 to 125. D1's kill stands by far more than blur or FSR (a blurred R = 0.94 cavity
+  reads K by contrast 27.9 to 17.5 against the data's 17.6 to 1.9); D2's in direction, its numbers on the wrong FSR. The
+  cavity's K is the wedge's, not the mirrors'. Closed on Claude's assessment, which Tom asked for: a clean single-mode
+  cavity would reproduce the Airy function, textbook optics, not the framing; the thesis's content is the exact identity
+  (the Airy function the stage's heat ratio, finesse as K, step and reach tied by 1 + (2𝓕/π)²). Lesson for plans: read
+  the data's paper for its setup before writing predictions, not only its files. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
