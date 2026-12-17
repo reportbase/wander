@@ -9046,6 +9046,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   cluster's cell does not stand above the field's chance. A reproduction (membership from proper motion and parallax);
   every read that chooses a place a contrast, the beam's tilt times the root of the load, and every band about a moved
   pivot, is the reading. Runs §50. No new rule.
+- **AUG run 1** (17 Dec 2026; Tom: "plan and run the Auger dipole test"; `plans/aug-plan.md`, `runs/aug/aug.py`,
+  `run1.txt`). None killed. The Auger open data (release 3, a tenth of the events to 2020, CC BY-SA 4.0), θ < 60°: the
+  first harmonic in right ascension by Rayleigh's sums and by two bits an event (which side of the 0° and of the 90°
+  meridian, intervals of the written angle, no trigonometric call; π once, at the share's conversion to an amplitude).
+  The two routes agree within 0.1 to 0.4 σ of their difference in amplitude (A1); the variance ratio is 0.795 to 0.832,
+  the predicted 8/π² (A2), the sign test's classical efficiency, the median's. Above 8 EeV, 2,453 events give r = 0.057
+  at 144° (2.0 σ, p = 0.13) against Auger's full-sample 0.047 at 100°: within the band (A3), but the band, 3σ of a small
+  sample, took in no dipole at all; 4–8 EeV 0.027, chance (A4). The phase was never tested (no amplitude reached 2σ).
+  A reproduction: one route to the harmonic by bits, at the price classical statistics names. The bands were set without
+  the open sample's count, which was not computed before the predictions: the sky's dipole is not tested here. No new
+  rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
