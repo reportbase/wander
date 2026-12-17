@@ -9286,6 +9286,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   nearest the plane, its misses 75% long against 80%. With GCP: the read holds its rate in halo and disc alike; the
   carried interval's coverage, 7% to 79%, is set by where its prior lies against the truth. A reproduction (Neyman
   1937; Bailer-Jones et al. 2021); kind Q. No new rule. Carried out 17 Dec 2026 (Tom: "yes", to updating the papers and essays): runs §67, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
+- **BLC run 12, the field's level read beside the cluster in parallax** (17 Dec 2026; Tom: "yes", to "Should I write and
+  run BLC run 12 with a tighter band edge, or close BLC?"; `runs/blc/fetch12.py`, `blc12.py`, `run12.txt`). Part A, the
+  thirty-one clusters of runs 2 to 11 (not evidence), 24 of 124 killed against 17 predicted, every predicted kill made;
+  part B, six blind clusters by run 10's rule, 8 of 24 killed against 1 predicted, 15 of 24 as written. One step of run
+  11's route changed, by asserted replacements on its text: the background the band's edge is read against taken from
+  the parallax slots 3 to 5 beside the cluster's, scaled to the bound's own outer rings. A trade with no gain: IC 2391
+  mended, alpha Persei, Ruprecht 147, NGC 6633 and UPK 545 under 90% pure, M67 (81.85%) and Alessi 34 (89.27%) losing
+  recovery as their own stars scatter into the sidebands; purity 90% or more in 19 of 31 against run 11's 18, recovery
+  in 25 against 28. Blind, Teutsch 35 (predicted impure) and Alessi 24 pass every test; CWNU 1044's first read keeps IC
+  2391's cell, a degree away inside its cone; OC 0450, CWNU 1024 and Pozzo 1 fall to 27% to 58% purity. Runs 9, 11 and
+  12 set the band three ways, each mending what the last broke. Across runs 2 to 12 the first read keeps the asked
+  cluster's cell or its neighbour in 33 of 37, and with run 11's rule recovery reaches 90% in 28 of 31; purity against
+  HR follows from none of the three. Runs §50. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

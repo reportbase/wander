@@ -1270,7 +1270,7 @@ first.
   - The brightest stars read about 1% far, as v_r shifts of a few tenths of a km/s would make them.
   - A reproduction (the convergent-point method).
 
-## 50. The Pleiades route, frozen, run blind on new clusters (BLC runs 1 to 11)
+## 50. The Pleiades route, frozen, run blind on new clusters (BLC runs 1 to 12)
 
 `plans/blc-plan.md`, `runs/blc/fetch.py`, `runs/blc/blc.py`, `runs/blc/run1.txt`; SPN "BLC run 1". Predictions first,
 written before the stars were fetched.
@@ -1399,6 +1399,18 @@ written before the stars were fetched.
     cluster (2 to HSC 2156): field, not a neighbour HR names apart. They lie at three to four times the members'
     distance from the motion's pivot, half or more past D/2, where almost no member lies: the band is several times
     wider than the members, and purity's loss is its edge's.
+- Run 12, the field's level read beside the cluster in parallax (Tom: "yes", to running a tighter band edge): **part
+  A, the thirty-one seen, 24 of 124 killed against 17 predicted; part B, six blind, 8 of 24 killed against 1
+  predicted.** `runs/blc/fetch12.py`, `blc12.py`, `run12.txt`.
+  - The background the band's edge is read against taken from the slots 3 to 5 beside the cluster's in parallax,
+    scaled to the bound's own outer rings, so it has the field's shape near the cluster's motion.
+  - A trade, no gain: IC 2391 mended, Ruprecht 147, alpha Persei, NGC 6633 and UPK 545 still or more impure; M67
+    (81.85%) and Alessi 34 (89.27%) lose recovery, their own stars in the sidebands. Purity 90% or more in 19 of 31
+    (run 11's rule 18), recovery in 25 (28).
+  - Blind: Teutsch 35 and Alessi 24 whole; CWNU 1044 lost at the first read to IC 2391, a degree away in its cone;
+    OC 0450, CWNU 1024 and Pozzo 1 under 60% pure.
+  - Three ways of setting the band (runs 9, 11, 12) each mend what the last broke; recovery holds with run 11's,
+    purity against HR follows from none.
 
 ## 51. The parallax index on an endless stream (ENS runs 1 to 4)
 
