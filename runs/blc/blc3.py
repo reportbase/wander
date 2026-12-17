@@ -15,9 +15,9 @@ route2, bearing_slot, address = ns["route2"], ns["bearing_slot"], ns["address"]
 T0 = time.time(); out = []
 def say(*a):
     s = " ".join(str(x) for x in a); print(s, flush=True); out.append(s)
-SHA = {"ic2602-gaia.csv": "888c41d6c8528c19f19af4bf046954cf8d780c783e73c4fa023845e6e2dc455a",
+SHA = {"ic2602-gaia.csv": "6f5790179f9df735d94abe7ecf6c9f9e425ed68596371d543418644a3b1f6782",
        "ic2602-hr.tsv": "c556dd449a38bb026690ae8e02fecd7c68100764217aea2d52b8f4ce510baf79",
-       "ic2391-gaia.csv": "ec147b3274f5ca7ef90acf27c0fb7a4f122b55c12a0cb8ec8689b21bb8a60a57",
+       "ic2391-gaia.csv": "817cacd05d6833f1bc60dfb84ad0bdd141085bb6dea020a388c39c0071be0695",
        "ic2391-hr.tsv": "f90b3fd06cfc7ee7ce2c4b5fedb24629c98e7821bcd18bb69ceb2e9a5f743ed8",
        "ngc2516-gaia.csv": "54f51fdb734cf8a2b1bbe12f6612f0666d90f92a85a3cd4c828ef2046464bac5",
        "ngc2516-hr.tsv": "a4e996b90652b7b0322821b354cb8a48c83f4f7c4b9bdadd516bd42eab2e9068"}
