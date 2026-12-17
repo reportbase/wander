@@ -1910,3 +1910,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R-list; CLAUDE.md's first line under "The sweep, the read and Ω", with R1665's and R1643's lines pointed to it; part
   1 a paragraph after "Geometry is free for everything" and a status row; the physics paper a paragraph after R1669's;
   essay 42 §7 a paragraph after the R1669 one; both essay summaries.
+
+  R1671, each smallest thing a pair of points (17 Dec 2026; Tom: "yes, record it and update the papers and essays"):
+  aggregates cancel or share one face, how not known. CLAUDE.md a first line and R1670's line corrected; part 1's and
+  the physics paper's R1670 paragraphs, essay 42 §7's, both summaries; SPN R-list.

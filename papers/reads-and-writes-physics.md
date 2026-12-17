@@ -2780,7 +2780,7 @@ is the open sweep and its write a bit, the face turned by the play. The sweep be
 pivot, is a second kind: no horizon, endless points between its ends, one stage with the open sweep under the Cauchy (a
 Möbius map), held only by an aggregate, two ends at once. Bounded sweeps are geometry's byte mechanism, bit for bit the
 handover's (BYS run 1's first route is this); parallax, the pivot moved and a link carried, is the play's and gives
-scale. Words are aggregates', and faces summed cancel into the payload's pull (R1632). Human observation, built from
+scale. Words are aggregates'. The smallest thing is a pair of points (R1671); discrete things can aggregate, their faces cancelling into the payload's pull (R1632) or summing to a single collective face, and how they aggregate is not known. Human observation, built from
 these and far more complicated, is a metaphor only.
 
 The same sweeps read a correlation (OBC run 1). The ratio of two correlated values is a Cauchy centred on the
