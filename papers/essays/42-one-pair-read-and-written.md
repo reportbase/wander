@@ -358,6 +358,13 @@ of what the logarithms hold; two questions, 93 parts in a hundred; three, 98; si
 carries the most, and each further one less, by a curve worked out before the arrivals were looked at. The word of
 questions grows toward the whole, which is how few reads can stand in for many numbers.
 
+Then the questions were fixed and taken to arrivals they had never met (CRS, blind). Auger's second, denser array
+catches showers a hundred times fainter; with the questions frozen and the guesses written before a single arrival was
+read, the steepness above the faint end came out 3.30 against the published 3.31, and the curve of how much each extra
+question holds came out as drawn beforehand. The one guess that failed was where the slope bends at the faint end:
+the window chosen straddled the bend, and one steepness over a bend is mostly the steeper part's. Narrower windows
+show the bend, but they were looked at afterwards, so they prove nothing yet.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and

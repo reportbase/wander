@@ -1560,7 +1560,7 @@ Predictions first.
     dipole at all.
 - A reproduction (Rayleigh 1880; the Pierre Auger Collaboration, Science 357 (2017) 1266; the sign test's 8/π², Pitman).
 
-## 58. The cosmic-ray spectrum's index read by one bit an event, then by K slots (CRS runs 1 and 2)
+## 58. The cosmic-ray spectrum's index read by one bit an event, then by K slots (CRS runs 1 to 3)
 
 `plans/crs-plan.md`, `runs/crs/crs.py`, `runs/crs/run1.txt`; SPN "CRS run 1". Predictions first.
 
@@ -1589,3 +1589,14 @@ Predictions first.
     without the draws' real spread.
   - R1662's trade-off between K and N geometry as a measured curve. A reproduction (grouped estimation, Sheppard 1898,
     Fisher 1922).
+- Run 3, the blind run (17 Dec 2026, Tom: "plan and run the blind run on SD750"): **B1, B2, B4 not killed; B3
+  killed**.
+  - The routes of runs 1 and 2 frozen and taken unchanged to the SD750 array's 54,473 events (θ < 40°), the
+    predictions committed before the events were read; the noise from ten independent bootstraps.
+  - Above the turn-over, [0.3, 3) EeV: the likelihood 3.296 against Auger's 3.31 (EPJC 81 (2021) 966), the bit 3.267
+    within 0.8σ (B1, B2). The information curve as worked out in both windows, every ratio within 1.4 se (B4).
+  - B3 killed: the second knee as a step from [0.1, 0.2) to [0.3, 3) was +0.076, 1.3σ. The low window holds the bend,
+    and its one index is its upper part's. Windows of a fifth of a decade, read after, show the turn-over (3.02 ± 0.05
+    against the published local 3.00, then 3.27), and the routes part at large K inside the bent window. The window
+    was misjudged.
+  - A reproduction where it held.
