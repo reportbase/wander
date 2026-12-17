@@ -1,0 +1,4 @@
+ic2602 HR 638 missing 168 returned 168 | outside cone 128 | G>=18 inside 40 | no pm inside bright 0 | other 0 | missing with p>0.5 14 of which outside 0
+ic2391 HR 376 missing 81 returned 81 | outside cone 40 | G>=18 inside 41 | no pm inside bright 0 | other 0 | missing with p>0.5 28 of which outside 0
+ngc2516 HR 3784 missing 2126 returned 2126 | outside cone 490 | G>=18 inside 1636 | no pm inside bright 0 | other 0 | missing with p>0.5 520 of which outside 3
+com HR 271 missing 120 returned 120 | outside cone 109 | G>=18 inside 11 | no pm inside bright 0 | other 0 | missing with p>0.5 7 of which outside 2

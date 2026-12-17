@@ -20,7 +20,9 @@ SHA = {"ic2602-gaia.csv": "6f5790179f9df735d94abe7ecf6c9f9e425ed68596371d5434186
        "ic2391-gaia.csv": "817cacd05d6833f1bc60dfb84ad0bdd141085bb6dea020a388c39c0071be0695",
        "ic2391-hr.tsv": "f90b3fd06cfc7ee7ce2c4b5fedb24629c98e7821bcd18bb69ceb2e9a5f743ed8",
        "ngc2516-gaia.csv": "54f51fdb734cf8a2b1bbe12f6612f0666d90f92a85a3cd4c828ef2046464bac5",
-       "ngc2516-hr.tsv": "a4e996b90652b7b0322821b354cb8a48c83f4f7c4b9bdadd516bd42eab2e9068"}
+       "ngc2516-hr.tsv": "a4e996b90652b7b0322821b354cb8a48c83f4f7c4b9bdadd516bd42eab2e9068",
+       "com-gaia.csv": "d77a24c12c310dac5062eea7e52e1e108a1194aa133b86f5d755288c59ef5b5b",
+       "com-hr.tsv": "0f0cef5997d64e9c05509fb68ae111f99511d5def8a4a50846355b389cb4a621"}
 ONLY = os.environ.get("BLC3_ONLY")          # a preview of some clusters while the rest are fetched; run3.txt only from the whole run
 for f, h in SHA.items():
     if ONLY and f.split("-")[0] not in ONLY.split(","): continue
