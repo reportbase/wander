@@ -1601,6 +1601,53 @@ tested on measured data or exact mathematics; pages and engine work only where t
   16 Dec 2026 (Tom: "Update papers and essays"): BLC carried out: the physics paper §13.1 (sentences after PLM run
   4's, before HYC's), the parallax paper (a "16 December, latest" iteration), essay 42 §7 (a paragraph after PLM's and
   the header), the essays' README row 42 and `essays.html` entry 42.
+
+  16 Dec 2026 (Tom: "yes, write it and then run it.", to the index on a stream with no end): ENS, the parallax index on an
+  endless stream. `plans/ens-plan.md` (predictions first), `runs/ens/ens.py`, `run2.txt` and `run3.txt`. Run 1 stopped by
+  my code (a segment with a gap); run 2 void by my set-up (one usable segment in the stretch chosen); run 3 on the longest
+  O3a stretch with both detectors observing, 32 segments and 66.6 million slopes. Run 3: the parallax index at K = 2¹⁶
+  within 1% of Miller's chance at every N from 2²⁰ to the whole, nothing rebuilt; edges from the first 2²⁰ slopes level
+  at their sample's chance, 61 times as short by the end; every segment within twice Miller's; none killed. Not yet in
+  the runs file, SPN or the papers. No page.
+
+  16 Dec 2026 (Tom: "merge it and update the papers and essays"): ENS carried out: runs §51, SPN "ENS runs 1 to 3", part
+  1 (a sentence in "Writes are parallax" after PIW's and a status row), the physics paper §13.1, the parallax paper (a
+  "16 December, at the end" iteration), essay 16 (a "Since (16 December 2026), last" note), essay 42 §7 (a paragraph and
+  the header), the essays' README (rows 16, 42) and `essays.html` (entries 16, 42).
+
+  16 Dec 2026 (Tom: "yes, write it and run it"): ENS run 4, a stream that leans. `runs/ens/ens4.py`, `run4.txt`: run
+  3's segments read as FDD's ratios of totals (d = 2, 6). A first attempt stopped by my code; then none killed. The
+  parallax index floors at the paint's lean (the model's to 2.5%); the stage's edges beat a sample's below the sample's
+  chance (d = 2, 1.28 times) and lose above it (d = 6, 5.3 times). SPN "ENS run 4". No page.
+
+  16 Dec 2026 (Tom: "Update the papers"): ENS run 4 carried out: runs §51 (heading now runs 1 to 4), part 1 (the
+  status row and a sentence in "Writes are parallax" after run 3's), the physics paper §13.1, the parallax paper (a "16
+  December, last" iteration), essay 16 (a paragraph after its ENS note), essay 42 §7 (a paragraph) and the essays' README
+  (rows 16, 42) and `essays.html` (entries 16, 42).
+
+- `plans/knv-plan.md`, `runs/knv/` (16 Dec 2026; Tom: "ok, proceed with plan and run test"): KNV, the median against
+  the weighted mean on values known later. Data: the PDG 2026 Review through its Python package (`pip install pdg`,
+  2026.0; database sha256 40dc2587…453fe; CC BY 4.0), read from the package's own `pdg.sqlite`, nothing committed.
+  Run 1: 172 quantities. The weighted mean is nearer in 0.628 and its 1σ interval holds in 0.471. The median is no
+  better where the weighted mean fails, and its order interval undercovers by 22 points; the older values lean
+  together. KK1, KK2 not killed; KK3, KK4 killed. SPN "KNV run 1". Not yet in the papers. No page.
+
+- `plans/obc-plan.md`, `runs/obc/` (16 Dec 2026; Tom: "plan and run the one-bit correlator"): OBC, the one-bit
+  correlator against the same correlation by sweeps. Run 1 on LIGO H1 (GPS 1243394048, from the cache), whitened and
+  band-passed, lags 1 to 32: Van Vleck within 0.0038 of the full-resolution ρ, the sweeps' pivots within 0.0037, the two
+  within 0.0006 of each other; none killed. SPN "OBC run 1". Not yet in the papers. No page.
+
+- `plans/cpv-plan.md`, `runs/cpv/` (17 Dec 2026; Tom: "proceed with the convergent point"): CPV, the Hyades'
+  convergent point by votes. `fetch.py` fetches the field (Gaia DR3, 3,700 stars, into HYC_CACHE); the members are HYC's
+  (`runs/hyc/fetch.py`; the refetched files' sha256s differ from HYC's by VizieR's dated header, and HYC run 1's
+  output is reproduced line for line). Run 1: members only, 0.034° from the least-squares point and 0.179° from the DHV's;
+  with field stars, the votes hold at 10% (0.74° against 17.65°) and give way at 25%. KV5 killed. SPN "CPV run 1".
+  Not yet in the papers. No page.
+
+  17 Dec 2026 (Tom: "Update the papers and essays and merge"): KNV, OBC and CPV carried out: runs §52 to §54; part 1 (three
+  status rows, and a sentence in "Writes are parallax" after HYC's); the physics paper §13.1 (two paragraphs after HYC's)
+  and §13.2 (three seam rows after H₀'s); the parallax paper (a "17 December" entry); essay 42 §7 (three paragraphs after
+  HYC's); the essays' README (row 42) and `essays.html` (entry 42).
   17 Dec 2026 (Tom: "Run BLC run 3"): BLC run 3, its prediction (KD1x to KD4x, x = a to d) and expected strains
   committed before the data were fetched; run 2's route frozen, blind on IC 2602, IC 2391, NGC 2516 and Coma Berenices
   (`runs/blc/fetch3.py`, `blc3.py`, `run3.txt`). NGC 2516 none killed (90.98% recovery, 98.74% purity, 23.78 against

@@ -1309,3 +1309,87 @@ written before the stars were fetched.
     whole (`runs/blc/verify.py`). Every member absent from a cone is outside its radius or fainter than G = 18
     (`blc3_missing.py`).
 
+## 51. The parallax index on an endless stream (ENS runs 1 to 4)
+
+`plans/ens-plan.md`, `runs/ens/ens.py`, `runs/ens/run2.txt`, `runs/ens/run3.txt`, `runs/ens/ens4.py`, `runs/ens/run4.txt`; SPN "ENS runs 1 to 3", "ENS run 4". Predictions first.
+
+- Run 1 (16 Dec 2026, Tom: "yes, write it and then run it."): stopped by my code. A segment served with a gap (H1 NaN
+  for most of it) gave an empty segment and a division by zero.
+- Run 2: void by my set-up. The stretch chosen (GPS 1245000000) holds one usable segment; the stream reached 2²⁰.
+- Run 3: **none killed**.
+  - The longest O3a stretch with both H1 and L1 observing, chosen from GWOSC's timeline before any slope was read: 32
+    segments of 512 s from GPS 1243394048, 66,584,576 slopes, s = |L/H| whitened and scaled as FDD.
+  - The parallax index at K = 2¹⁶ (PBY's moved pivots, 16 reads and 16 roots a slope, no call): shortfall from 16 bits
+    within 1% of Miller's chance at every checkpoint from 2²⁰ to the whole stream (0.045378 against 0.045084 at 2²⁰,
+    0.000715 against 0.000710 at the whole); loads closing on the mean (largest 2.13 to 1.13, smallest 0.19 to 0.87); no
+    edge moved, nothing rebuilt.
+  - Edges at the quantiles of the first 2²⁰ slopes, then fixed: 0.0437 at the whole stream, levelling at the sample's
+    chance (0.0451), 61.2 times the parallax index's. A balanced index rebuilt at each doubling re-sorts 132,644,864
+    values. Equal steps in ln s from the first million's extremes: 2.11 bits short throughout.
+  - Every segment alone within twice Miller's (ratios 0.99 to 1.02); the segments' median slopes 0.9985 to 1.0022.
+  - Every address equal to the equal-heat edge search.
+  - The stream stayed on the stage's corner for 4.5 hours, so it gave the fixed edges no reason to fail; a stream that
+    leans from the stage is the harder test. A reproduction (bucket sort with a known distribution against one from a
+    sample, Knuth vol. 3, §5.2; the sample's error as Miller's bias); the reading, an index that needs no N, the series'.
+- Run 4 (Tom: "yes, write it and run it"): a stream that leans. A first attempt stopped by my code (the sample-edge
+  index's sample set inside one segment, which in the d = 2 arm holds fewer than 2²⁰ values); then **none killed**.
+  - Run 3's 32 segments read as FDD's ratios of totals, s = (sum of d squares of H)/(sum of d squares of L), F(d, d) for
+    equal-scale normal noise: d = 2, 33,292,288 values; d = 6, 11,097,408. The model's lean at the 2¹⁶ equal-heat edges,
+    from f_d alone and written before the run: 0.032286 bits (d = 2), 0.217223 (d = 6).
+  - The parallax index's shortfall less Miller's floors at the lean at every checkpoint, never falling with N: 0.982 to
+    1.003 of the model for d = 2, 0.975 to 0.994 for d = 6 (under, as FDD's d ≥ 3 leaned under).
+  - Where each wins, at the whole arm: d = 2, the stage's edges 0.033736 against the sample's 0.043044 (1.28 times
+    better, no value seen); d = 6, the sample's edges 0.041006 against the stage's 0.218069 (5.3 times better), the
+    stage's far slots left empty, F(6, 6)'s totals gathered at the corner.
+  - Every address equal to the edge search in both arms: the lean changes how the slots fill, never where a value goes.
+  - The crossing is where the paint's lean equals the sample's chance, about 0.045 bits at K = 2¹⁶ and M = 2²⁰, measured
+    on each side. A reproduction (a code fitted to one law loses the relative entropy on another, Cover and Thomas §5.4);
+    the crossing, measured on one stream read three ways, the run's own.
+
+## 52. The median and the weighted mean against values known later (KNV run 1)
+
+`plans/knv-plan.md`, `runs/knv/knv.py`, `runs/knv/run1.txt`; SPN "KNV run 1". Predictions first.
+
+- Run 1 (16 Dec 2026, Tom: "ok, proceed with plan and run test"): **KK1 and KK2 not killed, KK3 and KK4 killed**.
+  - The PDG's 2026 Review through its Python package (CC BY 4.0). 172 quantities with at least three measurements
+    published by 2000 and a 2026 value at least three times as precise as their weighted mean.
+  - The weighted mean, declaring every quoted σ, is nearer to today's value than the median in 0.628 of them (0.600 to
+    0.641 at every cut tried).
+  - Its 1σ interval holds today's value in 0.471 against 0.683, and 14% miss by more than 3σ.
+  - Where it misses by more than 3σ (24 quantities), the median is nearer in only half and misses by as much (median z
+    4.12 against 3.94).
+  - The median's order-statistic interval holds in 0.599 against a nominal 0.821.
+  - The older values lean together (one method, shared systematics, a pull toward earlier results). No estimate from
+    them alone, read or declared, sees a lean they share. At this size the weighted mean is the better centre.
+  - A reproduction (Stigler 1977; Henrion and Fischhoff 1986; Bailey 2017).
+
+## 53. The one-bit correlator, and the same correlation by sweeps (OBC run 1)
+
+`plans/obc-plan.md`, `runs/obc/obc.py`, `runs/obc/run1.txt`; SPN "OBC run 1". Predictions first.
+
+- Run 1 (16 Dec 2026, Tom: "plan and run the one-bit correlator"): **none killed**.
+  - LIGO H1 at GPS 1243394048, whitened and band-passed 40 to 400 Hz, correlated at lags 1 to 32 (ρ from −0.330 to
+    0.935).
+  - Van Vleck's arcsine law on the signs alone, ρ = sin(πr/2), is within 0.0038 of the full-resolution ρ at every lag.
+  - The sweeps' route is within 0.0037. It uses three pivots levelled on comparison bits (x − m·y)·y < 0 at the
+    quartiles of x/y, the Cauchy's centre on the regression slope, ρ = a/√(a² + b²). It has no division, no π and no
+    trigonometric call.
+  - The two agree to 0.0006, sharing their departure from Pearson's ρ: both read the pair's direction alone.
+  - The price: the comparator needs both values, which a one-bit sampler has thrown away. From signs alone the way back
+    pays π at the half turn (Sheppard 1899).
+  - A reproduction (Van Vleck; Weinreb 1963; Geary 1930; Marsaglia 1965).
+
+## 54. The Hyades' convergent point by votes (CPV run 1)
+
+`plans/cpv-plan.md`, `runs/cpv/fetch.py`, `runs/cpv/cpv.py`, `runs/cpv/run1.txt`; SPN "CPV run 1". Predictions first.
+
+- Run 1 (17 Dec 2026, Tom: "proceed with the convergent point"): **KV1 to KV4 not killed, KV5 killed**.
+  - HYC's members, each giving one bit a step: which side of its great circle the candidate lies. The candidate is moved
+    by the votes, with the step halved when the push reverses, from the cluster's place 31° away.
+  - Members only: 193 steps; 0.034° from the least-squares point and 0.179° from the DHV's mean velocity. Distances as
+    in HYC (median ratio 1.0082, spread 2.0%). The members' bits end split 248 to 246.
+  - With Gaia field stars added: at a 10% share the votes move 0.74° and the least-squares point 17.65°. At 25% both
+    give way (17.66° and 25.71°), so KV5's 1° is killed.
+  - The field leans toward its own centre on the sky, not the Sun's reflex motion the plan named: every star's great
+    circle passes through the star.
+  - A reproduction (Boss 1908; Boscovich 1757's least absolute deviations; the subgradient stepped by signs).

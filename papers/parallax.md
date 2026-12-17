@@ -57,6 +57,10 @@ Proposition 11(a)–(c), which this paper builds on.*
   by ϖ = 4.74 μ / (v_r tan λ): Gaia's to 0.7% in the median and 2% star by star, the cluster at 46.2 against 46.6 pc.
   Classical parallax measures a distance from a baseline; the moving cluster measures it from a shape read with no scale
   and one speed: two rungs of the ladder, one answer.
+- 17 December (CPV run 1; Tom: "proceed with the convergent point"): the Hyades' convergent point found by votes, each
+  star one bit a step for which side of its great circle the candidate lies, the candidate moved by the votes: a pivot
+  moved by sweeps, no squares. 0.034° from the least-squares point; with a tenth of the sample real field stars it moves
+  0.74° where least squares moves 17.65°, and both give way at a quarter.
 - 16 December, after (PLM run 4; Tom: "Yes, write the PLM run 4 plan and run it"): the parallax itself as the second
   moved pivot. Run 3's selection read again against its median parallax, 7.361 mas, each star's ϖ/ϖ̃ by 7 reads and the
   slots about the corner kept (about ±12%): no member lost, no field star left. Of the 140 stars kept outside Babusiaux
@@ -69,6 +73,13 @@ Proposition 11(a)–(c), which this paper builds on.*
   together, all three clusters were found (94% to 100% recovery, 97% to 99% purity), and both moved pivots, speed and
   parallax, landed within 1 mas/yr and 0.05 mas of the catalogue's. The parallax enters as before, a ratio about a moved
   thumb.
+- 16 December, at the end (ENS runs 1 to 3; Tom: "yes, write it and then run it."): the index of moved pivots on a
+  stream with no end. 67 million LIGO slopes fill its slots as evenly as chance allows at every N, with nothing rebuilt;
+  edges taken from a sample keep that sample's error, 61 times as uneven by the end. Parallax in the series' sense
+  needs no N; the classical distance from a baseline (§1–§7) is unchanged.
+- 16 December, last (ENS run 4; Tom: "yes, write it and run it"): the same stream read so that it leans from the stage.
+  The index pays the paint's lean, the model's to 2.5%, at every N; it beats a sample's edges below the sample's chance
+  and loses above it, every address exact. Balance is lost on a leaning stream, never place.
 
 **Standing marks.** Each claim carries one:
 - **[classical]**: established outside this corpus (geometry, surveying, stereo vision, astrometry), quoted;

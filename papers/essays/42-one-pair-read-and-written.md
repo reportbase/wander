@@ -4,7 +4,7 @@
 turn out attention to the read write hypothesis and how the read and write differ in how they manage the bit, and the
 cycle that that creates."; "much of this is also been explored classically.   however, we have some new ideas that may
 finally explain how that are connected into a cycle."; "do the search first"; "this deserves a new essay."). It gathers
-R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW, XMT, PLM, BLC and HYC runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
+R1643–R1649 and R1652 (and, since 15 December, R1657–R1658 and, since 16 December, R1660–R1667 and the BYS, PBY, PIW, XMT, ENS, PLM, BLC, HYC, CPV, OBC and KNV runs in §7), the runs behind them, CBU, CNS and BIT (`plans/cbu-plan.md` to `plans/cbu7-plan.md`,
 `plans/cns-plan.md`, `plans/bit-plan.md`), and a search of the literature made the same day. It can be read alone.
 Every piece below is classical, and the essay names where each comes from. What is the series' own is the hinge that
 joins them into a cycle, and that is a reading, searched for and not found stated.*
@@ -238,6 +238,19 @@ pairs as a search on the sphere held whole and the published match for 99.73%. T
 same for every slab; cuts taken from one slab carry that slab's luck. That is the K–N separation doing work, and all of
 it is known machinery; the reading is the series'.
 
+Then the baker kept folding while the dough kept coming (ENS). Four and a half hours of LIGO, 67 million raisins, went
+through the same folds as they arrived. At every size, from a million to the whole, the halves filled as evenly as chance
+allows, and the folds never changed: no slab measured first, nothing redone as the slab grew. A baker who had cut the
+slab where the first million raisins fell, and kept those cuts, stopped getting better and ended 61 times as uneven; one
+who kept recutting had to sort everything again each time the slab doubled. The dough never leaned away from the folds
+in those hours, so they were never pushed; dough that leans is the harder test.
+
+So the baker was given dough that leans (ENS run 4), the same hours read so that the raisins bunch near the middle by an
+amount known in advance. The folds, never changed, filled unevenly by exactly that amount, at every size, and more dough
+did not even it out. A little lean, and the folds still beat the baker who cut where the first million fell; a large
+lean, and the cutting baker won by five times. Every raisin still landed in its right half at every fold: leaning dough
+costs evenness, never place.
+
 Then the folds found something in the sky (PLM). Each star near the Pleiades drifts, and its drift is a pair: which way,
 and how fast. Which way has no scale, and the cluster's stars share it whatever their distance; but the field drifts
 that way too, the Sun's own motion, so the direction alone is a slab where the raisins and the dough are mixed. How fast
@@ -267,6 +280,22 @@ point comes from directions alone, with no distance in them, and it lies 0.15° 
 star has been placed in space by its parallax first. Then one measured speed for each star, how fast it comes toward us,
 turns the shape into distances, Gaia's to 0.7% in the median and 2% star by star. The folds keep the shape with no
 scale; one measured speed is the bridge to how far.
+
+The same point can be found by folds alone (CPV). Each star is asked one thing at each step: is the guess on this side
+of your path or that? The guess moves toward the side most stars point to, and the step shrinks when it turns back. It
+ends 0.03° from the point the careful fit finds, with nothing squared and nothing added up. It is also steadier: when a
+tenth of the stars are strangers from the same patch of sky, whose paths all crowd about that patch, the folds' point
+moves less than a degree while the careful fit's moves seventeen. At a quarter strangers, both are carried off.
+
+Folds read how two signals go together too (OBC). Radio telescopes have long kept only each sample's sign and recovered
+the signals' likeness by a rule that needs π. Folding instead, asking only whether one value is more than so many times
+the other, and moving the "so many" until half the answers say yes, lands on the same likeness for LIGO's signal to six
+parts in ten thousand, with no π. The price is that the folds need both values side by side, where the telescope kept
+only the signs.
+
+And there is a limit (KNV). Where many old measurements of one quantity, now known far better, missed it together, the
+middle of them missed with them. The fold's steadiness is against stray values, not against values that lean the same
+way.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:

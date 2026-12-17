@@ -765,6 +765,24 @@ with the pairs of a k-d tree and the published best neighbour for 99.73% (XMT). 
 what it buys is an index fixed before the data, the same for every stream, which never needs the whole. All of it is
 classical (distribution counting, interpolation search, zone matching); the K–N reading is the series'.
 
+*Since (16 December 2026), last.* The claim that the index needs no N was then put to a stream (ENS). Four and a half
+hours of LIGO, 67 million slopes, went into the 16-bit index in the order they arrived. At every size from a million to
+the whole it stayed exactly as even as chance allows, Miller's shortfall to the percent, with no edge moved and nothing
+rebuilt, every slope taking the same 16 roots. An index whose edges were cut from the stream's first million stopped
+improving at that sample's own luck and ended 61 times as uneven; one kept even by rebuilding re-sorts everything seen at
+every doubling. The stream stayed on the stage's corner all the way, so it never pushed back; a stream that leans from
+the stage is the harder test, still to run. This too is classical (bucket sort with a known distribution, a sample's
+bias); the K–N reading is the series'.
+
+The harder test was run the same day (ENS run 4). The same four and a half hours were read so that they lean from the
+stage by a known amount: each value a ratio of two totals of squares, whose law and lean are written down before any value
+is read. The fixed index then falls short by exactly that lean, at every size, and no amount of data takes it back.
+That is the price of an index that never looks: a hash function chosen for the wrong distribution. Where the lean is
+smaller than a sample's luck (0.032 bits against 0.045) the index that never looked still wins; where it is larger
+(0.217) the sample's edges win by five times. Either way every value lands in its right slot, in order: the leaning
+stream costs balance, never place. Also classical (a code fitted to the wrong law loses the relative entropy, Cover and
+Thomas §5.4); what is measured is the crossing.
+
 ---
 
 ## Sources

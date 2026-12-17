@@ -8823,6 +8823,53 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   two parts at once what it does not: the cluster is compact in both, the field spread in both. Not blind on α Persei,
   checked on the other two. A reproduction (membership from proper motion and parallax); the word and the moved pivots
   as the route are the reading. Runs §50. No new rule.
+- **ENS runs 1 to 3** (16 Dec 2026; Tom: "yes, write it and then run it.", to the index on a stream with no end, then
+  "merge it and update the papers and essays"; `plans/ens-plan.md`, `runs/ens/`). Run 1 stopped by my code (a segment
+  with a gap); run 2 void by my set-up (one usable segment in the stretch chosen). Run 3, none killed: the longest O3a
+  stretch with both detectors observing, chosen from GWOSC's timeline before any slope was read, 32 segments and
+  66,584,576 slopes. The parallax index at K = 2¹⁶, edges fixed from K alone, stays within 1% of Miller's chance at every
+  N from 2²⁰ to the whole, nothing rebuilt, 16 roots a slope; edges from the stream's first 2²⁰ slopes level at their
+  sample's chance, 61 times as short by the end; every segment alone within twice Miller's, its median slope within 0.2%
+  of the corner. K geometry against N geometry measured on a stream; the stream never leaned from the stage, so the hard
+  case is still to run. A reproduction (bucket sort with a known distribution against one from a sample). In *Reads and
+  Writes* a sentence after PIW's and a status row; runs §51; the physics paper §13.1, the parallax paper, essays 16 and
+  42. No new rule.
+- **ENS run 4** (16 Dec 2026; Tom: "yes, write it and run it", the stream that leans; `plans/ens-plan.md`,
+  `runs/ens/ens4.py`, `run4.txt`). Predictions from F(d, d) alone before the run (the lean at 2¹⁶ edges, 0.032286 bits
+  for d = 2 and 0.217223 for d = 6). A first attempt stopped by my code (the sample-edge index's sample set inside one
+  segment); then none killed, on run 3's 32 segments read as FDD's ratios of totals. The parallax index's shortfall less
+  Miller's stays at the paint's lean at every N (0.98 to 1.00 of the model for d = 2, 0.975 to 0.994 for d = 6). Below
+  the sample's chance (about 0.045 bits at K = 2¹⁶, M = 2²⁰) the stage's edges win (d = 2, 1.28 times); above it the
+  sample's edges win (d = 6, 5.3 times). Addresses exact in both. K geometry gives up balance, not place, on a leaning
+  stream. A reproduction (Cover and Thomas §5.4, a code fitted to the wrong law); the crossing measured on one stream
+  read three ways is the run's own. Carried out the same day (Tom: "Update the papers"): runs §51, part 1's status row
+  and "Writes are parallax", the physics paper §13.1, the parallax paper, essays 16 and 42. No new rule.
+- **KNV run 1** (16 Dec 2026; Tom: "ok, proceed with plan and run test", after "are we making progress"; `plans/knv-plan.md`,
+  `runs/knv/`). The seam "one quantity from many published values" (HMD, H₀) scored against values known later: the
+  PDG's 2026 Review (CC BY 4.0), 172 quantities with at least three measurements published by 2000 and a 2026 value at
+  least three times as precise. KK1 and KK2 not killed, KK3 and KK4 killed. The weighted mean is nearer than the median in
+  0.628 of them. Its 1σ interval holds today's value in 0.471 (nominal 0.683), and 14% miss by more than 3σ. Where it
+  misses by 3σ, the median is nearer in only half and misses by as much. The median's order interval undercovers by 22
+  points. The older values lean together (shared method, systematics, a pull toward earlier results), and no estimate
+  from those values alone, read or declared, sees a lean they share. At this size the DHV's weighted mean is the better
+  centre; the read's robustness does not reach a shared lean. A reproduction (Stigler 1977; Henrion and Fischhoff 1986;
+  Bailey 2017). Carried out 17 Dec (Tom: "Update the papers and essays and merge"): runs §52, part 1, the physics paper §13, essay 42. No new rule.
+- **OBC run 1** (16 Dec 2026; Tom: "each sweep and parallax results in a bit, we should be able to use this set up to do
+  interesting things", then "plan and run the one-bit correlator"; `plans/obc-plan.md`, `runs/obc/`). None killed. LIGO
+  H1, whitened and band-passed 40 to 400 Hz, correlated at lags 1 to 32 (ρ −0.33 to 0.94). Radio astronomy's one-bit
+  correlator (Van Vleck's arcsine law on signs) is within 0.0038 of the full-resolution ρ. The sweeps' route (three
+  pivots levelled on comparison bits at the quartiles of x/y, the stage's centre on the regression slope; no division, no
+  π, no trigonometric call) is within 0.0037. The two agree to 0.0006, sharing their departure from Pearson's ρ as two
+  reads of direction. Price named: the comparator needs both values; from signs alone the way back pays π at the half
+  turn (Sheppard). A reproduction (Van Vleck; Geary; Marsaglia). Carried out 17 Dec (Tom: "Update the papers and essays and merge"): runs §53, part 1, the physics paper §13, essay 42. No new rule.
+- **CPV run 1** (17 Dec 2026; Tom: "proceed with the convergent point"; `plans/cpv-plan.md`, `runs/cpv/`). The
+  Hyades' convergent point by votes: one bit a star a step (which side of its great circle the candidate lies), the
+  candidate moved by the votes, no squares and no eigen-solver. KV1 to KV4 not killed, KV5 killed. Members only: 0.034°
+  from HYC's least-squares point, 0.179° from the DHV's mean velocity, distances as HYC (median ratio 1.0082, spread
+  2.0%). With real Gaia field stars added, their circles crowding at their own centre on the sky (a shared lean, not the
+  reflex motion the plan named): at 10% the votes move 0.74° and the squares 17.65°; at 25% both give way (17.66° and
+  25.71°; KV5's 1° killed). The votes hold where the squares move at once and break between a tenth and a quarter, as
+  least absolute deviations do. A reproduction (Boss 1908; Boscovich 1757). Carried out 17 Dec (Tom: "Update the papers and essays and merge"): runs §54, part 1, the physics paper §13, the parallax paper, essay 42. No new rule.
 - **BLC run 3** (17 Dec 2026; Tom: "Run BLC run 3"; `runs/blc/fetch3.py`, `blc3.py`, `run3.txt`). NGC 2516 none killed;
   IC 2602, IC 2391 and Coma Berenices all four killed. Run 2's route frozen and run blind on four clusters, its
   prediction and expected strains written before the data were fetched. NGC 2516: the word's fullest cell the cluster's

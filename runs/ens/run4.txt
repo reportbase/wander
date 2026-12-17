@@ -1,0 +1,60 @@
+ENS run 4: a stream that leans (plans/ens-plan.md)
+The model's lean D_16: d = 2 0.032286, d = 6 0.217223
+segment  0 GPS 1243394048:  d = 2: 1040384 values, median 0.9966;  d = 6: 346794 values, median 0.9947;
+segment  1 GPS 1243394560:  d = 2: 1040384 values, median 0.9937;  d = 6: 346794 values, median 0.9953;
+segment  2 GPS 1243395072:  d = 2: 1040384 values, median 0.9953;  d = 6: 346794 values, median 0.9932;
+segment  3 GPS 1243395584:  d = 2: 1040384 values, median 0.9986;  d = 6: 346794 values, median 0.9899;
+segment  4 GPS 1243396096:  d = 2: 1040384 values, median 0.9996;  d = 6: 346794 values, median 0.9985;
+segment  5 GPS 1243396608:  d = 2: 1040384 values, median 0.9972;  d = 6: 346794 values, median 0.9972;
+segment  6 GPS 1243397120:  d = 2: 1040384 values, median 0.9975;  d = 6: 346794 values, median 0.9977;
+segment  7 GPS 1243397632:  d = 2: 1040384 values, median 0.9994;  d = 6: 346794 values, median 0.9973;
+segment  8 GPS 1243398144:  d = 2: 1040384 values, median 0.9963;  d = 6: 346794 values, median 0.9919;
+segment  9 GPS 1243398656:  d = 2: 1040384 values, median 1.0023;  d = 6: 346794 values, median 1.0012;
+segment 10 GPS 1243399168:  d = 2: 1040384 values, median 0.9990;  d = 6: 346794 values, median 0.9984;
+segment 11 GPS 1243399680:  d = 2: 1040384 values, median 0.9970;  d = 6: 346794 values, median 0.9969;
+segment 12 GPS 1243400192:  d = 2: 1040384 values, median 0.9967;  d = 6: 346794 values, median 0.9965;
+segment 13 GPS 1243400704:  d = 2: 1040384 values, median 0.9971;  d = 6: 346794 values, median 0.9922;
+segment 14 GPS 1243401216:  d = 2: 1040384 values, median 0.9967;  d = 6: 346794 values, median 0.9960;
+segment 15 GPS 1243401728:  d = 2: 1040384 values, median 0.9978;  d = 6: 346794 values, median 0.9969;
+segment 16 GPS 1243402240:  d = 2: 1040384 values, median 0.9987;  d = 6: 346794 values, median 0.9939;
+segment 17 GPS 1243402752:  d = 2: 1040384 values, median 1.0001;  d = 6: 346794 values, median 0.9994;
+segment 18 GPS 1243403264:  d = 2: 1040384 values, median 0.9994;  d = 6: 346794 values, median 0.9987;
+segment 19 GPS 1243403776:  d = 2: 1040384 values, median 0.9980;  d = 6: 346794 values, median 1.0000;
+segment 20 GPS 1243404288:  d = 2: 1040384 values, median 0.9975;  d = 6: 346794 values, median 0.9962;
+segment 21 GPS 1243404800:  d = 2: 1040384 values, median 0.9985;  d = 6: 346794 values, median 0.9962;
+segment 22 GPS 1243405312:  d = 2: 1040384 values, median 1.0014;  d = 6: 346794 values, median 1.0003;
+segment 23 GPS 1243405824:  d = 2: 1040384 values, median 1.0002;  d = 6: 346794 values, median 0.9962;
+segment 24 GPS 1243406336:  d = 2: 1040384 values, median 1.0000;  d = 6: 346794 values, median 0.9968;
+segment 25 GPS 1243406848:  d = 2: 1040384 values, median 0.9950;  d = 6: 346794 values, median 0.9942;
+segment 26 GPS 1243407360:  d = 2: 1040384 values, median 0.9963;  d = 6: 346794 values, median 0.9942;
+segment 27 GPS 1243407872:  d = 2: 1040384 values, median 1.0007;  d = 6: 346794 values, median 0.9957;
+segment 28 GPS 1243408384:  d = 2: 1040384 values, median 0.9959;  d = 6: 346794 values, median 0.9942;
+segment 29 GPS 1243408896:  d = 2: 1040384 values, median 0.9988;  d = 6: 346794 values, median 0.9990;
+segment 30 GPS 1243409408:  d = 2: 1040384 values, median 1.0011;  d = 6: 346794 values, median 0.9984;
+segment 31 GPS 1243409920:  d = 2: 1040384 values, median 0.9996;  d = 6: 346794 values, median 0.9987;
+
+== d = 2: 33292288 values; model lean 0.032286; sample-edge floor (K - 1)/(2M ln 2) = 0.0451 ==
+             N    Miller  parallax less Miller  /model sample-edge max/mean min/mean
+       1048576  0.045084  0.077241    0.032157   0.996    0.000000    2.750    0.125
+       2097152  0.022542  0.054249    0.031707   0.982    0.022263    2.312    0.312
+       4194304  0.011271  0.043366    0.032095   0.994    0.033345    2.094    0.375
+       8388608  0.005635  0.037978    0.032343   1.002    0.038941    2.312    0.500
+      16777216  0.002818  0.035196    0.032378   1.003    0.041666    2.645    0.547
+whole 33292288  0.001420  0.033736    0.032316   1.001    0.043044    2.404    0.642
+At the whole arm: parallax 0.033736, sample-edge 0.043044 (sample-edge / parallax 1.276)
+Segments' leans: 0.03156 to 0.03702 (mean 0.03293); medians 0.9937 to 1.0023
+L3: addresses differing from the edge search, off an edge: 0; on an edge: 0
+
+== d = 6: 11097408 values; model lean 0.217223; sample-edge floor (K - 1)/(2M ln 2) = 0.0451 ==
+             N    Miller  parallax less Miller  /model sample-edge max/mean min/mean
+       1048576  0.045084  0.261104    0.216020   0.994    0.000000    2.750    0.000
+       2097152  0.022542  0.236694    0.214152   0.986    0.022311    2.281    0.000
+       4194304  0.011271  0.223083    0.211812   0.975    0.034563    2.062    0.000
+       8388608  0.005635  0.219007    0.213371   0.982    0.039744    1.914    0.000
+whole 11097408  0.004260  0.218069    0.213809   0.984    0.041006    1.837    0.000
+At the whole arm: parallax 0.218069, sample-edge 0.041006 (sample-edge / parallax 0.188)
+Segments' leans: 0.20282 to 0.22160 (mean 0.21746); medians 0.9899 to 1.0012
+L3: addresses differing from the edge search, off an edge: 0; on an edge: 0
+
+Kills: KL1 not killed, KL2 not killed, KL3 not killed
+[87 s]

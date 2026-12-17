@@ -1,0 +1,55 @@
+ENS run 3: the parallax index on an endless stream (plans/ens-plan.md)
+segment  0 GPS 1243394048: 2080768 slopes, median s 1.0000, parallax shortfall 0.02267 (Miller 0.02272, ratio 1.00); H1 1987395841ee, L1 00b8105b6667
+segment  1 GPS 1243394560: 2080768 slopes, median s 1.0017, parallax shortfall 0.02275 (Miller 0.02272, ratio 1.00); H1 aa590a7176c2, L1 23c25712175d
+segment  2 GPS 1243395072: 2080768 slopes, median s 1.0014, parallax shortfall 0.02288 (Miller 0.02272, ratio 1.01); H1 7abad0665853, L1 1505a2dba399
+segment  3 GPS 1243395584: 2080768 slopes, median s 1.0011, parallax shortfall 0.02302 (Miller 0.02272, ratio 1.01); H1 4ab89487f3ba, L1 27a6b9c34902
+segment  4 GPS 1243396096: 2080768 slopes, median s 0.9998, parallax shortfall 0.02285 (Miller 0.02272, ratio 1.01); H1 a0a6d2647c6e, L1 c6b94d8c9fb6
+segment  5 GPS 1243396608: 2080768 slopes, median s 1.0017, parallax shortfall 0.02298 (Miller 0.02272, ratio 1.01); H1 48b912dff54f, L1 ea63b0cc2092
+segment  6 GPS 1243397120: 2080768 slopes, median s 1.0018, parallax shortfall 0.02273 (Miller 0.02272, ratio 1.00); H1 f8e0c20d1591, L1 6154ddbc2e9e
+segment  7 GPS 1243397632: 2080768 slopes, median s 1.0003, parallax shortfall 0.02290 (Miller 0.02272, ratio 1.01); H1 8cc6a90bfc6b, L1 fe29a6e327e3
+segment  8 GPS 1243398144: 2080768 slopes, median s 0.9986, parallax shortfall 0.02303 (Miller 0.02272, ratio 1.01); H1 b52e82b86203, L1 d56ca6555a58
+segment  9 GPS 1243398656: 2080768 slopes, median s 0.9987, parallax shortfall 0.02260 (Miller 0.02272, ratio 0.99); H1 8bc3896f0e92, L1 1e9f448a56a7
+segment 10 GPS 1243399168: 2080768 slopes, median s 1.0013, parallax shortfall 0.02284 (Miller 0.02272, ratio 1.01); H1 5a1ede40813a, L1 bf7f56f6f73a
+segment 11 GPS 1243399680: 2080768 slopes, median s 1.0001, parallax shortfall 0.02284 (Miller 0.02272, ratio 1.01); H1 beb453ab043a, L1 12015147c323
+segment 12 GPS 1243400192: 2080768 slopes, median s 1.0022, parallax shortfall 0.02314 (Miller 0.02272, ratio 1.02); H1 23fadf6a8afa, L1 cb69e3d1c0a7
+segment 13 GPS 1243400704: 2080768 slopes, median s 1.0016, parallax shortfall 0.02270 (Miller 0.02272, ratio 1.00); H1 08ac43d378b3, L1 03eec5d2a839
+segment 14 GPS 1243401216: 2080768 slopes, median s 1.0004, parallax shortfall 0.02266 (Miller 0.02272, ratio 1.00); H1 1a2ebcb8455f, L1 356dec035c2a
+segment 15 GPS 1243401728: 2080768 slopes, median s 1.0002, parallax shortfall 0.02259 (Miller 0.02272, ratio 0.99); H1 e43cb46a0a9d, L1 d1e1fbdf145e
+segment 16 GPS 1243402240: 2080768 slopes, median s 1.0001, parallax shortfall 0.02294 (Miller 0.02272, ratio 1.01); H1 037f5ba3e3dd, L1 fb1745667442
+segment 17 GPS 1243402752: 2080768 slopes, median s 0.9991, parallax shortfall 0.02265 (Miller 0.02272, ratio 1.00); H1 f90dbffbead3, L1 ef0858f1ce8e
+segment 18 GPS 1243403264: 2080768 slopes, median s 1.0017, parallax shortfall 0.02280 (Miller 0.02272, ratio 1.00); H1 148cadf23dd5, L1 d6f471665c0c
+segment 19 GPS 1243403776: 2080768 slopes, median s 0.9998, parallax shortfall 0.02288 (Miller 0.02272, ratio 1.01); H1 a659e8cff142, L1 31b39ae03f84
+segment 20 GPS 1243404288: 2080768 slopes, median s 1.0010, parallax shortfall 0.02306 (Miller 0.02272, ratio 1.01); H1 82dbb225a727, L1 ff73222f9032
+segment 21 GPS 1243404800: 2080768 slopes, median s 1.0015, parallax shortfall 0.02270 (Miller 0.02272, ratio 1.00); H1 899137245007, L1 6bbb9c8240ac
+segment 22 GPS 1243405312: 2080768 slopes, median s 0.9995, parallax shortfall 0.02279 (Miller 0.02272, ratio 1.00); H1 9414fbdd0266, L1 08cce607349c
+segment 23 GPS 1243405824: 2080768 slopes, median s 0.9999, parallax shortfall 0.02270 (Miller 0.02272, ratio 1.00); H1 64a3b97b6f8c, L1 a2edbc9c7c20
+segment 24 GPS 1243406336: 2080768 slopes, median s 0.9985, parallax shortfall 0.02280 (Miller 0.02272, ratio 1.00); H1 7ab8e47b1cc9, L1 66cc1f59a69a
+segment 25 GPS 1243406848: 2080768 slopes, median s 1.0013, parallax shortfall 0.02285 (Miller 0.02272, ratio 1.01); H1 973f8f3728ec, L1 e69191850839
+segment 26 GPS 1243407360: 2080768 slopes, median s 1.0021, parallax shortfall 0.02288 (Miller 0.02272, ratio 1.01); H1 91fa051da1f1, L1 73e706c63bcd
+segment 27 GPS 1243407872: 2080768 slopes, median s 1.0001, parallax shortfall 0.02278 (Miller 0.02272, ratio 1.00); H1 ee5e5bdf5a79, L1 b2b3d4bee4ac
+segment 28 GPS 1243408384: 2080768 slopes, median s 1.0013, parallax shortfall 0.02271 (Miller 0.02272, ratio 1.00); H1 e74f5a7e006a, L1 a7aaf6f5d575
+segment 29 GPS 1243408896: 2080768 slopes, median s 0.9998, parallax shortfall 0.02267 (Miller 0.02272, ratio 1.00); H1 d754877df818, L1 56dd16fdd43d
+segment 30 GPS 1243409408: 2080768 slopes, median s 0.9993, parallax shortfall 0.02284 (Miller 0.02272, ratio 1.01); H1 0db6f7c5b2ea, L1 1a9f18c87080
+segment 31 GPS 1243409920: 2080768 slopes, median s 0.9994, parallax shortfall 0.02293 (Miller 0.02272, ratio 1.01); H1 e1d59d46a806, L1 bcb5a5521530
+
+The stream: 66584576 slopes from 32 segments (4.55 hours)
+Work: 16 reads and 16 roots a slope, 0 transcendental calls, every slope alike; 38.2 s in all
+E4: slopes whose parallax address differs from the edge search, off an edge: 0; lying exactly on an edge: 0
+
+Shortfall from 16 bits at each checkpoint (Miller's is chance about equal heat):
+           N    Miller  parallax  ratio sample-edge ln-extremes max/mean min/mean
+     1048576  0.045084  0.045378   1.01    0.000000      2.1402    2.125    0.188
+     2097152  0.022542  0.022529   1.00    0.022003      2.1297    1.781    0.344
+     4194304  0.011271  0.011288   1.00    0.032995      2.1228    1.562    0.531
+     8388608  0.005635  0.005685   1.01    0.038574      2.1184    1.344    0.633
+    16777216  0.002818  0.002836   1.01    0.041478      2.1155    1.270    0.754
+    33554432  0.001409  0.001409   1.00    0.043024      2.1143    1.195    0.822
+whole 66584576  0.000710  0.000715   1.01    0.043733      2.1141    1.129    0.870
+
+Reported: a balanced index rebuilt at each doubling is even by construction and re-sorts 132644864 values over the stream (1.99 a slope, growing as log N if it is kept even between doublings too); the parallax index re-sorts none
+Sample-edge against parallax at the whole stream: 0.043733 against 0.000715 (61.2 times); the sample's own chance, (K - 1)/(2M ln 2) = 0.0451
+E3: segments within twice Miller's: 32 of 32 (100.0%)
+Reported: the segments' median slopes run from 0.9985 to 1.0022 (the stage's corner is 1)
+
+Kills: KE1 not killed, KE2 not killed, KE3 not killed, KE4 not killed
+[537 s]

@@ -1,0 +1,50 @@
+ENS run 2: the parallax index on an endless stream (plans/ens-plan.md)
+segment  0 GPS 1245000000: 2080768 slopes, median s 1.0001, parallax shortfall 0.02284 (Miller 0.02272, ratio 1.01); H1 9cd4d190c332, L1 9bf16e378db8
+segment  1 GPS 1245000512: a gap (H1 1339392, L1 0 samples NaN of 2097152), skipped as not served
+segment  2 GPS 1245001024: a gap (H1 2097152, L1 0 samples NaN of 2097152), skipped as not served
+segment  3 GPS 1245001536: a gap (H1 2097152, L1 0 samples NaN of 2097152), skipped as not served
+segment  4 GPS 1245002048: a gap (H1 2097152, L1 0 samples NaN of 2097152), skipped as not served
+segment  5 GPS 1245002560: a gap (H1 2097152, L1 0 samples NaN of 2097152), skipped as not served
+segment  6 GPS 1245003072: a gap (H1 2097152, L1 0 samples NaN of 2097152), skipped as not served
+segment 7 (GPS 1245003584): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 8 (GPS 1245004096): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 9 (GPS 1245004608): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 10 (GPS 1245005120): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 11 (GPS 1245005632): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 12 (GPS 1245006144): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 13 (GPS 1245006656): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 14 (GPS 1245007168): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 15 (GPS 1245007680): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 16 (GPS 1245008192): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 17 (GPS 1245008704): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 18 (GPS 1245009216): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 19 (GPS 1245009728): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 20 (GPS 1245010240): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 21 (GPS 1245010752): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 22 (GPS 1245011264): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 23 (GPS 1245011776): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 24 (GPS 1245012288): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 25 (GPS 1245012800): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 26 (GPS 1245013312): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 27 (GPS 1245013824): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 28 (GPS 1245014336): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 29 (GPS 1245014848): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 30 (GPS 1245015360): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+segment 31 (GPS 1245015872): not served, skipped (GetExceptionGroup: failed to get data from any source (1 sub-exception))
+
+The stream: 2080768 slopes from 1 segments (0.14 hours)
+Work: 16 reads and 16 roots a slope, 0 transcendental calls, every slope alike; 1.3 s in all
+E4: slopes whose parallax address differs from the edge search, off an edge: 0; lying exactly on an edge: 0
+
+Shortfall from 16 bits at each checkpoint (Miller's is chance about equal heat):
+           N    Miller  parallax  ratio sample-edge ln-extremes max/mean min/mean
+     1048576  0.045084  0.045755   1.01    0.000000      2.1013    2.250    0.125
+whole 2080768  0.022719  0.022839   1.01    0.022054      2.0870    1.858    0.346
+
+Reported: a balanced index rebuilt at each doubling is even by construction and re-sorts 3129344 values over the stream (1.50 a slope, growing as log N if it is kept even between doublings too); the parallax index re-sorts none
+Sample-edge against parallax at the whole stream: 0.022054 against 0.022839 (1.0 times); the sample's own chance, (K - 1)/(2M ln 2) = 0.0451
+E3: segments within twice Miller's: 1 of 1 (100.0%)
+Reported: the segments' median slopes run from 1.0001 to 1.0001 (the stage's corner is 1)
+
+Kills: KE1 not killed, KE2 KILLED, KE3 not killed, KE4 not killed
+[103 s]
