@@ -319,3 +319,74 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
     within the field's chance and Coma's members are spread thin. Not blind: the route is now frozen for a blind run
     on clusters none of the runs has seen. A reproduction (membership from proper motion and parallax); the contrast
     as the beam's tilt and the moved pivots as the route are the reading.
+
+- **Run 6's prediction, the blind run** (written 17 Dec 2026 after run 5 and before run 6's stars were fetched; Tom:
+  "Write the blind run plan and run it"). Run 5's route, frozen in every part (`runs/blc/blc5.py`'s `route5`, taken
+  unchanged: the first read a contrast, the candidates a band in speed about the kept cell, the speed's step, the
+  parallax's read a contrast, slots 59 to 68), run on six clusters no run has seen. They were chosen from Hunt &
+  Reffert's cluster table alone, to span latitude, distance, richness and speed, among clusters whose cones (5° ×
+  ϖ_HR/7.361, as before) hold well under IC 2391's 1.1 million stars at G < 18 (sized from runs 3's densities:
+  whole-cone counts time out at the archive). No member list was looked at; the table's rows give the cones and the
+  references:
+
+  | Cluster | Centre (RA, Dec) | b | Radius | HR mean (μα*, μδ) | HR ϖ | Bearing | 4.74·|μ|/ϖ | HR N |
+  | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+  | Blanco 1 | 0.915°, −30.011° | −79.1° | 2.87° | (+18.725, +2.593) | 4.232 | 7.88° | 21.17 km/s | 841 |
+  | NGC 2547 | 122.533°, −49.195° | −8.6° | 1.75° | (−8.568, +4.331) | 2.574 | 153.19° | 17.68 km/s | 675 |
+  | NGC 3532 | 166.394°, −58.694° | +1.4° | 1.42° | (−10.402, +5.229) | 2.088 | 153.31° | 26.44 km/s | 3,414 |
+  | NGC 2682 (M67) | 132.850°, +11.817° | +31.9° | 0.78° | (−10.965, −2.906) | 1.150 | 194.84° | 46.75 km/s | 1,844 |
+  | Ruprecht 147 | 289.141°, −16.269° | −12.8° | 2.22° | (−0.949, −26.672) | 3.275 | 267.96° | 38.63 km/s | 279 |
+  | NGC 6633 | 276.805°, +6.559° | +8.4° | 1.73° | (+1.204, −1.804) | 2.540 | 303.73° | 4.05 km/s | 515 |
+  - **G1 to G4**, for each cluster: as run 5's F1 to F4 (the kept cell's bearing slot HR's or one beside it; recovery
+    of HR members above probability 0.5 at least 90%; purity against HR at least 90%; the median 4.74·|μ|/ϖ of the
+    selected with ϖ/σ_ϖ > 10 within 1 km/s of the reference).
+  - **Kills:** KG1x to KG4x, x = e (Blanco 1), f (NGC 2547), g (NGC 3532), h (NGC 2682), i (Ruprecht 147), j (NGC
+    6633): 24 in all.
+  - **Prediction:** none killed on Blanco 1, NGC 2547, NGC 3532, NGC 2682 and Ruprecht 147; NGC 6633 all four killed.
+    Each of the five moves at a speed or in a bearing the field fills thinly and is rich or compact enough for its
+    cell to stand above its ring: Blanco 1 in a sparse field far from the plane (as Coma, but three times as far, so
+    compact, and three times as rich); NGC 2547 as NGC 2516 and IC 2391, in the plane at moderate speed; NGC 3532 rich
+    (3,414) in a small cone; M67 rich in a small cone at b = +32°; Ruprecht 147 fast (26.7 mas/yr, due south). NGC
+    6633 moves at 2.2 mas/yr, inside the field's own hump of slow, distant stars, where a cell's excess over its ring
+    is within the field's chance, as IC 2602's was.
+  - **Expected strains, written before (not kills):** M67 is far (837 pc): at G near 18 a parallax error near 0.1 mas
+    is 9% of its 1.150, against the parallax band's 0.884 to 1.131, and the speed band's ±9% is ±1.0 mas/yr, so faint
+    members may fall out of either and recovery may dip under 90%. Ruprecht 147 is poor (279) and spread (r50 0.64°)
+    toward the inner Galaxy, where the field is dense: its cell may not stand clear. NGC 3532 lies at b = +1.4°, the
+    densest field of the six. NGC 2547's speed (9.6 mas/yr) is slow enough that the field shares its cell, as IC
+    2602's did. Blanco 1's members may spread beyond ±2 bearing slots over its 2.87° cone, as α Persei's 28 did.
+  - **Reported:** for each cone the kept cell (n, m, score) against the next four and HR's own; the parallax slot kept
+    against the median's; the steps' counts; where missed members are dropped. Each strip of each cone is checked
+    against the archive's COUNT(*), as run 3's fetch.
+
+- **Run 6, the blind run** (17 Dec 2026; `runs/blc/fetch6.py`, `runs/blc/blc6.py`, `runs/blc/run6.txt`). **As
+  predicted on all 24: none killed on Blanco 1, NGC 2547, NGC 3532, NGC 2682 and Ruprecht 147; NGC 6633 all four
+  killed.** The route as run 5's, taken from `blc5.py` by its definitions; the cones fetched after the prediction was
+  committed, every strip equal to the archive's count (four came back short and were asked again).
+  - | Cluster | Kept cell (n, m, score) | Recovery | Purity | 4.74·|μ|/ϖ (HR) |
+    | --- | --- | --- | --- | --- |
+    | Blanco 1 | (5, 84): 51, 4, 6.34 | 310 of 310 (100%) | 99.28% | 21.21 (21.17) |
+    | NGC 2547 | (108, 100): 52, 12.5, 4.92 | 289 of 297 (97.31%) | 96.81% | 17.58 (17.68) |
+    | NGC 3532 | (109, 101): 208, 111.5, 5.40 | 1,419 of 1,502 (94.47%) | 97.48% | 26.45 (26.44) |
+    | NGC 2682 (M67) | (138, 67): 178, 6, 12.68 | 736 of 744 (98.92%) | 99.61% | 46.67 (46.75) |
+    | Ruprecht 147 | (190, 124): 128, 14.5, 9.51 | 164 of 164 (100%) | 93.94% | 38.72 (38.63) |
+    | NGC 6633 | (202, 120): 17, 5, 2.56, field | 0 of 303 | 0% | 47.55 (4.05) |
+  - **Each kept cell is in HR's bearing slot and its speed slot or the next**, for the five found. Every selected
+    non-member lies within 1 mas of its cluster's parallax.
+  - **The parallax's contrast does work blind.** In NGC 3532's cone, at b = +1.4°, the speed's step keeps 4,719 stars
+    of which 1,776 members; their median parallax is 0.692 mas, the field's, and the contrast keeps slot 101 (822
+    stars against 27), the pivot at 2.087 mas against HR's 2.088. Run 4's route would have lost NGC 3532 there, as it
+    lost IC 2391.
+  - **The strains:** M67 lost 8 members at the parallax, not enough to matter (98.92%); Ruprecht 147, poor and spread
+    toward the inner Galaxy, stands clear (score 9.51) and is found whole, its purity the lowest (93.94%); NGC 3532's
+    dense field and NGC 2547's slow speed cost nothing; Blanco 1's bearings stayed within the band.
+  - **NGC 6633, as predicted.** At 2.2 mas/yr it sits in the field's slow hump: its own fullest cell (213, 14) holds 6
+    members among 16 stars against a ring of 11 (score 0.96), and the kept cell is a chance peak of 17 stars
+    elsewhere.
+  - **What it shows.** Frozen after run 5 and run on six clusters it had never seen, the route finds the five whose
+    cell stands clear of its ring at 94% to 100% recovery and 94% to 100% purity, the tangential speed within 0.1
+    km/s, and misses the one whose motion lies inside the field's, as written beforehand. With runs 2 and 5, ten of
+    thirteen clusters are found by one route with nothing set per cluster; the three missed (IC 2602, Coma Berenices,
+    NGC 6633) are lost at the first read, a cluster whose cell does not stand above the field's chance. A reproduction
+    (membership from proper motion and parallax, as Hunt & Reffert's, who use a density contrast too); the contrast as
+    the beam's tilt and the moved pivots as the route are the reading.

@@ -1270,7 +1270,7 @@ first.
   - The brightest stars read about 1% far, as v_r shifts of a few tenths of a km/s would make them.
   - A reproduction (the convergent-point method).
 
-## 50. The Pleiades route, frozen, run blind on six clusters (BLC runs 1 to 5)
+## 50. The Pleiades route, frozen, run blind on new clusters (BLC runs 1 to 6)
 
 `plans/blc-plan.md`, `runs/blc/fetch.py`, `runs/blc/blc.py`, `runs/blc/run1.txt`; SPN "BLC run 1". Predictions first,
 written before the stars were fetched.
@@ -1329,6 +1329,17 @@ written before the stars were fetched.
   - IC 2391: the parallax's median the field's (3.91 mas), the contrast's slot the cluster's (6.61 against 6.62);
     recovery 99.15%, purity 95.77%. NGC 2516: 90.72%, 99.02%. Run 2's three: 94.72% to 99.78%, 96.88% to 98.99%.
   - Every read that chooses a place a contrast, every band about a moved pivot: five of seven found, the two missed lost
+    at the first read.
+- Run 6, the blind run (prediction committed before the stars were fetched; Tom: "Write the blind run plan and run it"):
+  **as predicted on all 24, none killed on Blanco 1, NGC 2547, NGC 3532, NGC 2682 and Ruprecht 147; NGC 6633 all four
+  killed.** `runs/blc/fetch6.py`, `blc6.py`, `run6.txt`.
+  - Run 5's route frozen, on six clusters chosen from the cluster table alone. Recovery 100%, 97.31%, 94.47%, 98.92%,
+    100%; purity 99.28%, 96.81%, 97.48%, 99.61%, 93.94%; tangential speeds within 0.1 km/s.
+  - In NGC 3532's cone (b = +1.4°) the parallax's median is the field's (0.69 mas); the contrast keeps the cluster's
+    slot, 2.087 against 2.088 mas.
+  - NGC 6633, at 2.2 mas/yr inside the field's slow stars, is lost at the first read, as written: its own cell scores
+    0.96.
+  - With runs 2 and 5: ten of thirteen clusters found by one route with nothing set per cluster; the three missed lost
     at the first read.
 
 ## 51. The parallax index on an endless stream (ENS runs 1 to 4)
