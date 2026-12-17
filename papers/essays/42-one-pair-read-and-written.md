@@ -274,6 +274,16 @@ dough. Counting two things at once, which way and how fast together, put the rai
 the dough is spread in both and the raisins gathered in both; the folds after were unchanged. The second try was made
 after seeing the first fail, so on α Persei it is a check, not a blind test.
 
+On four more slabs the two-thing count found one cluster and lost three (BLC run 3). These were near and thin: a few
+hundred raisins spread over a wide slab of dough, and the dough's thickest heap, slow distant stars, outweighed the
+raisins' heap even where the raisins sat close together and apart. So the folds were changed to weigh, not to count:
+each heap set on a balance against the ring of heaps around it, the one that tips furthest kept (runs 4 and 5); and the
+knife's width set after it moved, the same for every slab. Then the folds were set down again and tried on six slabs
+they had never seen, with what they would find written down before the slabs were cut (run 6). They found the five they
+were said to find, nearly every raisin and nearly no dough, and missed the sixth, NGC 6633, whose raisins drift as
+slowly as the dough, as written. Ten clusters of thirteen, one set of folds. The ones missed are lost at the first fold,
+where the raisins' heap does not rise above the dough's chance heaps; weighing, not counting, is what the rest needed.
+
 And the drift's direction turned out to hold a shape of its own (HYC). The Hyades are near enough that their stars'
 directions of drift are not parallel: traced across the sky they meet at one point, where the cluster is heading. That
 point comes from directions alone, with no distance in them, and it lies 0.15° from where the cluster heads once every

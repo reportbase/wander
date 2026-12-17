@@ -73,6 +73,14 @@ Proposition 11(a)–(c), which this paper builds on.*
   together, all three clusters were found (94% to 100% recovery, 97% to 99% purity), and both moved pivots, speed and
   parallax, landed within 1 mas/yr and 0.05 mas of the catalogue's. The parallax enters as before, a ratio about a moved
   thumb.
+- 17 December (BLC runs 3 to 6; Tom: "Run BLC run 3", "Run BLC run 4", "Write the run 5 plan and run it", "Write the
+  blind run plan and run it"): the route made a contrast and run blind. On four more clusters the count lost three, near
+  and poor, the field's cell fullest. With each read that chooses a place weighed against its surroundings, (n − m)/√(n
+  + m), and each band set about a moved pivot, the route, frozen, found five of six clusters it had never seen exactly
+  as predicted (94% to 100% recovery and purity) and lost NGC 6633, slower than its field, as written. The parallax's
+  read is now a contrast too: in NGC 3532's cone the median parallax was the field's, and the slot standing above its
+  neighbours gave 2.087 mas against the catalogue's 2.088. The parallax is still a ratio about a moved thumb; what
+  changed is how the thumb is placed, by the slot that stands out, not the one that is fullest.
 - 16 December, at the end (ENS runs 1 to 3; Tom: "yes, write it and then run it."): the index of moved pivots on a
   stream with no end. 67 million LIGO slopes fill its slots as evenly as chance allows at every N, with nothing rebuilt;
   edges taken from a sample keep that sample's error, 61 times as uneven by the end. Parallax in the series' sense
