@@ -9242,6 +9242,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   one's cell or its neighbour in twenty-two. The first member lists from VizieR's IDIA mirror came back empty (NGC 1039,
   NGC 2451B) or cut short (Alessi 34) with no error; a list is now kept only when its rows equal the cluster table's N
   (`fetch10.py`, the CfA mirror, by Name and then by position). A reproduction where it holds. Runs §50. No new rule.
+- **GCP run 1** (17 Dec 2026; Tom: "plan and run the parallax test", then "use the globular clusters";
+  `plans/gcp-plan.md`, `runs/gcp/`). G1 killed at f ≥ 5, G2 to G5 held. One star's parallax in 32 globular clusters
+  (|b| ≥ 15°, 175,368 Gaia DR3 members by position and proper motion, never by parallax), scored against Harris's
+  distances made before Gaia: the read's interval ϖ ± 1.1σ (SPX's, through the exchange) covers 66.6%, 67.3%, 67.9% and
+  69.3% in the bins f = σ/ϖ_ref of [0.5, 1) to [5, ∞), its misses 49.6% too near; Bailer-Jones et al.'s [r_lo, r_hi]
+  covers 63.5%, 51.6%, 28.6% and 6.7%, missing short for 94% to 99.9%, and short in every cluster at 6 kpc or more (27
+  of 27). The kill is the band's: each cluster's error scale drawn on its own in [1.0, 1.3] pooled to a narrow band about
+  1.15, while the faintest stars' errors are nearer their stated size (scale 1.08); the read covered more, not less.
+  47 Tuc's download came back cut short twice with no error; each part is now checked against its own COUNT. A
+  reproduction (Neyman 1937; Bailer-Jones et al. 2021's caveat); kind Q. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

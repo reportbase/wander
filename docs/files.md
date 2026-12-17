@@ -1641,6 +1641,13 @@ tested on measured data or exact mathematics; pages and engine work only where t
   into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
   must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
   next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- `plans/gcp-plan.md`, `runs/gcp/` (17 Dec 2026; Tom: "plan and run the parallax test", "use the globular clusters"):
+  GCP, one star's parallax in every globular cluster. `fetch.py` takes Harris's and Vasiliev and Baumgardt's tables
+  from the CfA mirror and each cluster's Gaia DR3 stars, joined to Bailer-Jones et al.'s distances, in parts of 20,000
+  each checked against its own COUNT (`fetch.txt`; data in a folder outside the repository); `common.py` is the
+  selection and the zero point; `bands.py` sizes the bands from σ_ϖ and ϖ_ref alone (R1668, `bands.txt`); `gcp.py` is
+  the run (`run1.txt`). Run 1: G1 killed at f ≥ 5 by the band's narrowness (the read covered more), G2 to G5 held; the
+  carried interval covers 6.7% at f ≥ 5, missing short. SPN "GCP run 1". No page.
 - `plans/cub-plan.md`, `runs/cub/` (17 Dec 2026; Tom: "proceed per your suggestions"): CUB, the dial on Z[∛2], a
   word of two parts, a scale U and an angle Φ, each 10 bits in integers. `bands.py` sizes the bands from the count by
   residue, with the triples' constraint (R1668, `bands.txt`); `cub.py` (about 20 minutes, four processes) finds every
