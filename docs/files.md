@@ -1646,7 +1646,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   al. 2009, VizieR J/AJ/137/3100, through the CfA mirror). `common.py` holds the two routes, `bands.py` the simulated
   bands (R1668, `bands.txt`), `dsv.py` the run (it takes the stars' and epochs' files); `run1-slip.txt` the first
   execution, which dropped single-epoch members. Run 1: D4 held, DK1, DK2, DK3 killed; the read wins where about a
-  tenth of the window is foreground. SPN "DSV run 1". No page. Data stays outside the repo.
+  tenth of the window is foreground. SPN "DSV run 1". No page. Data stays outside the repo. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §61, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - `plans/exm-plan.md`, `runs/exm/` (17 Dec 2026; Tom: "plan and run the exoplanet mass test"): EXM, KNV's design on
   exoplanet masses (NASA Exoplanet Archive, table `ps`, true masses, planets with four or more solutions; the latest
   scored against the older median and weighted mean). `design.py` builds the sample from the errors and dates alone and
