@@ -65,3 +65,35 @@ repo. θ < 60°, each `id` once, `sd_energy` in EeV. Known before these predicti
   outside its band. **KC4:** either break not seen by bits at 2σ.
 
 ## Runs
+
+### Run 1 (17 December 2026): none killed; the same steepness by one comparison an event, both breaks seen by bits
+
+`runs/crs/crs.py`, output `runs/crs/run1.txt`. 22,727 events at θ < 60°, 14,572 at 3 EeV and above.
+
+| window (EeV) | N | likelihood γ | bits γ | difference (σ of it) | variance ratio (formula) | Auger γ |
+| --- | --- | --- | --- | --- | --- | --- |
+| [3, 5) | 9,046 | 3.204 ± 0.075 | 3.162 ± 0.085 | −0.042 (0.97) | 0.779 (0.738) | 3.29 ± 0.02 |
+| [5, 13) | 4,564 | 2.586 ± 0.057 | 2.585 ± 0.066 | −0.001 (0.04) | 0.756 (0.728) | 2.51 ± 0.03 |
+| [13, 46) | 922 | 3.153 ± 0.102 | 3.093 ± 0.123 | −0.060 (0.83) | 0.687 (0.681) | 3.05 ± 0.05 |
+
+- **C1 holds** in all three windows: the bit's γ within 1σ of the likelihood's.
+- **C2 holds**: the variance ratios lie 0.006 to 0.041 from the formula's. The bit pays what was worked out beforehand,
+  about a quarter to a third of the information, as predicted; it is not the better route on a clean power law.
+- **C3 holds**, with room: the likelihood's γ is 0.086, 0.076 and 0.103 from Auger's, about one of its own σ, inside
+  bands of 0.32 to 0.46 (most of them the named 0.15 for no unfolding, which was not needed at this precision).
+- **C4 holds**: by bits alone the index falls at the ankle by 0.58 (5.4σ) and rises past 13 EeV by 0.51 (3.7σ). Both
+  breaks of the spectrum, from one comparison an event with the window's geometric middle and one logarithm a window.
+
+Reported: the octaves give the same picture (3.12, 2.54, 3.24, 3.10 by bits, the likelihood within 0.2 each), and the
+octave above 48 EeV, 26 events, steepens to about 5.9 by bits and 5.4 by the likelihood, the suppression (γ₄ = 5.1 ±
+0.3); its bootstrap σ failed where resamples held no event in the upper half. Above 46 EeV the untruncated bit gives
+3.51 and Hill 4.43 on 40 events: a law that is not a power law (the suppression bends inside the window) gives each
+route its own number, and neither is a γ. One law forced over 3 to 46 EeV likewise: 2.860 by the likelihood, 2.790 by
+bits.
+
+What the run shows: the steepness of a power law, a scale-free quantity, read by the read's own question, which side
+of the window's corner (√(E₁E₂), where E/E₁ and E₂/E exchange) each event falls, with no logarithm per event and no
+mean, gives the likelihood's number within noise and finds both breaks, at a price in variance fixed beforehand from the
+formulas. A reproduction (Auger 2020; Hill 1975; Aban, Meerschaert and Panorska 2006; the quantile estimator of a
+Pareto's index is classical). The hope said before the plan, that the read wins on heavy tails, does not apply here: the
+likelihood takes the mean of ln E, which settles. No new rule.

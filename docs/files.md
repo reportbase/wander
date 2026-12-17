@@ -1637,6 +1637,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   band-passed, lags 1 to 32: Van Vleck within 0.0038 of the full-resolution ρ, the sweeps' pivots within 0.0037, the two
   within 0.0006 of each other; none killed. SPN "OBC run 1". Not yet in the papers. No page.
 
+- `plans/crs-plan.md`, `runs/crs/` (17 Dec 2026; Tom: "plan and run the spectrum test"): CRS, the cosmic-ray energy
+  spectrum's index from the Auger open data (the AUG file), by the truncated likelihood and by one bit an event, above
+  the window's geometric middle or not. `crs.py` takes the file's path (`python -I runs/crs/crs.py FILE`). Run 1: none
+  killed; the routes agree within 1σ in Auger's three windows, the bit's price as the formula says (0.69 to 0.78), both
+  breaks seen by bits (5.4σ, 3.7σ). SPN "CRS run 1". No page.
 - `plans/aug-plan.md`, `runs/aug/` (17 Dec 2026; Tom: "plan and run the Auger dipole test"): AUG, the cosmic-ray
   dipole in right ascension from the Auger open data (release 3, `dataSummarySD1500.csv`, kept outside the repo; source,
   licence and sha256 in the plan), read by Rayleigh's sums and by two bits an event. `aug.py` takes the file's path
