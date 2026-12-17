@@ -9379,7 +9379,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   map and a rational corner (Parry; the variational principle; Zdunik); for laws not kept the first n bits fall short by
   Dₙ, rising to the lean (Bayes–Laplace to 0.0323, Jeffreys to 0.543). A third classical route to the weight, beside
   keeping (CBU) and going to (OBP): it moves the premise, not removes it. The DHV's form hides its declaration in the
-  constraint, named under R1625. No new rule.
+  constraint, named under R1625. No new rule. Carried out 17 Dec 2026 (Tom: "yes", to carrying Part C into part 1 and essay 42): part 1's paragraph "The most a pass can yield: the maximum-entropy law, stated once per vantage" and its status row, an essay 42 §7 paragraph, the README and `essays.html`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
