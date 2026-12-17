@@ -9137,6 +9137,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Huber); the line, near 5 to 10% contamination, measured on real foreground.
   Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §61, part 1, the physics paper §13.1
   and §13.2, essay 42 §7, the README and `essays.html`.
+- **EIS run 1** (17 Dec 2026; Tom: "plan and run the Eisenstein dial"; `plans/eis-plan.md`, `runs/eis/eis.py`,
+  `run1.txt`). None killed. The dial on the hexagonal lattice Z[ω]: the read b against a − b, the handover squaring and,
+  from the upper half, the unit −ω turning it back; integers only.
+  - Every split prime ideal to norm 10⁸ (5.76 million in the sixth-turn sector) given a 12-bit word with no edge met;
+    all 664,388 to 10⁷ equal the 50-digit angle's, which needs √3 and π (E1); the mirror (a, a − b) gives 4095 − w exactly.
+  - Hecke's evenness (E2); the primes below the control's 2.5% point at every K from 16 to 1,024 (E4); Var/mean at
+    K = 256 and 10⁸ 0.374 against Z[i]'s 0.361 (E5).
+  - The stage in the lattice's own ratio s = b/(a − b) is 1/(1 + s + s²), the reciprocal of the norm form, the Cauchy at
+    ω: the lower quartile 0.36606 against (√3 − 1)/2 = 0.36603, not the plain Cauchy's 0.41421 (E3).
+  A reproduction (Hecke 1920; the reciprocal-form weighting of lattice directions classical). The reading: the dial's
+  exactness is the ring's, not the square lattice's; the stage on a lattice is the reciprocal of its norm form. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
