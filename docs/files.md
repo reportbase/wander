@@ -1900,3 +1900,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   adjust", "which the reader adjusts") is gone from the physics paper §13.1, part 1, essay 37 and both essay
   summaries; the physics paper and essay 42 §7 each gain a paragraph on geometry naming no setter and the tip injected
   by the play. Tom's own quoted words are kept. SPN "R1669 carried into the papers and essays".
+
+  The strong form searched (17 Dec 2026; Tom: "yes, record the search and update the papers"): the Cauchy is the only
+  law on slopes unchanged by tangent addition of one fixed rational slope other than 0 and ±1 (Niven, Weyl–Kronecker,
+  the Cayley map); halving's evenness forces nothing; no prime needed. In the physics paper beside CBU's uniqueness,
+  part 1's R1646 paragraph and a status row, essay 42 and both summaries; SPN "The strong form searched".

@@ -99,6 +99,17 @@ spent pass by pass (OBP run 1, below). Under the Cauchy every pass is already on
 first passes are spent arriving at it. On measured readings the lean is the readings' own: how they were
 taken, d squared samples to a total, sets the law, and the law sets the lean (FDD and FDC runs 1, below).
 
+Do the primes force the stage? Tom guessed they might: "my guess is that there may be a forcing statement in the
+somewhere". The search split the guess in two. Asking the folds to stay even at every depth forces nothing, because
+"even" already means even in the Cauchy's heat. But asking the stage to stay the same when one exact point is picked
+does force it. Pick a point whose slope is a fraction, say 3/4, from a pivot that stays put. Turning by that slope over
+and over never comes back to where it started (Niven: only the slopes 0 and ±1 do), so the turns fill every direction,
+and the one spread of directions that such turns leave unchanged is the even one (Weyl, Kronecker), which in slopes is
+the Cauchy. Each piece is old; the statement in slopes was not found. The catch is that no prime is needed: any fraction
+but 0 and ±1 will do. The primes are the turns every fraction is built from, and they fill the law evenly, as Hecke
+showed and the dial's runs reproduced. The premise is smaller now, one exact pick and a stage the pick leaves unchanged,
+but it is still a premise.
+
 The weight stays a premise (R1645, R1646). The pick implies the relation space, two ends and the continuum between them;
 it does not imply the Cauchy's weight on it, which is the even turn's. What the series shows is that, given that weight,
 the cycle closes; not that the cycle forces it.
