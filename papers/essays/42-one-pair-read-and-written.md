@@ -399,6 +399,12 @@ squared once, the second kind becomes the first. And their middle falls where th
 at the grid's own corner, though here nothing about the grid's symmetry puts it there: no point of the grid ever lands
 on it.
 
+And to a field with no plane at all (RQF). In the numbers a + b√2 nothing turns: a prime's place is how much larger
+it is than its mirror image, counted up to a fixed stretch. The dial asks the same two questions there, "which side
+of the middle?" and "square it and stretch it back", whole numbers all the way, and every prime to a hundred million
+got its word exactly. But what the primes fill here is not the turn's spread: it is the scale's, even in the
+logarithm, the series' other law. The two kinds of field are the series' two laws, under one dial.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and

@@ -1710,3 +1710,26 @@ Predictions first; the bands from the counts by residue alone (R1668).
     real, are principal, and the split principal primes avoid them (Rudnick and Waxman's Lemma 2.1).
 - A reproduction (Hecke; Lagrange, Gauss; Rudnick and Waxman). The reading: the dial is its ring's arithmetic and
   carries the class group; the stage is the reciprocal of the norm, on a third lattice.
+
+## 64. A real quadratic field: the dial on Z[√2] (RQF run 1)
+
+`plans/rqf-plan.md`, `runs/rqf/bands.py`, `bands.txt`, `rqf.py`, `run1.txt`, `run1-slip.txt`; SPN "RQF run 1".
+Predictions first; the bands from the count by residue alone (R1668).
+
+- Run 1 (17 Dec 2026, Tom: "plan and run the real quadratic test"): **none killed**.
+  - A real field has no plane to turn in: a prime ideal's place is x = |α/α′|, its generator against its conjugate,
+    taken modulo the unit ε² (ε = 1 + √2) into [1, ε²). The dial: the bit x ≥ ε, the handover squaring α (which doubles
+    log x) and √2 − 1 turning it back; every test the sign of α − ε^k|α′|, a pair of integers. No √2, no logarithm.
+  - R2: the lower half holds 2,880,376 ideals to 10⁸ (332,213 to 10⁷), one for each split prime p ≡ ±1 (mod 8).
+  - R1: every 12-bit word written exactly, no edge met and none possible (550 s; the largest integer 54,427 bits); all
+    to 10⁷ equal the 50-digit logarithm's; the conjugate's word is 4095 − w.
+  - R3: Hecke's evenness; the largest byte-slot deviation 0.893, 0.122, 0.043 at 10⁵, 10⁶, 10⁷.
+  - R4: the stage is dx/x, the scale law: the median of x 1.553764 against √ε = 1.553774 (even in x would give
+    1.707107), the quartiles 1.246602 and 1.936799 against ε^(1/4) and ε^(3/4).
+  - R5: below chance at every K; Var/mean at K = 256 and 10⁸ 0.410, beside the imaginary lattices' 0.35 to 0.55.
+  - Fell out: the hole at x = 1 (slot 0, z −5.46 at 10⁵, −2.21 at 10⁷), where the inert and ramified primes lie, as by
+    the axis on the imaginary lattices.
+  - A slip recorded: the first execution let in the ramified √2, caught by R2's count and stopped before any word.
+- A reproduction (Hecke 1920; Pell's units; Fermat's split primes). The reading: the imaginary fields give the turn's
+  Cauchy, the real field the scale law; the series' two laws under one dial, the doubling of its levels the squaring
+  that doubles log x.

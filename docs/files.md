@@ -1645,7 +1645,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   reading x = |α/α′| modulo the unit ε² by integer signs. `bands.py` sizes the bands from the count by residue (R1668,
   `bands.txt`); `rqf.py` (about 10 minutes, four processes) writes every split prime ideal to 10⁸ and checks it;
   `run1-slip.txt` the first execution, stopped on a ramified prime let in. Run 1: none killed; the primes spread as
-  dx/x. SPN "RQF run 1". No page.
+  dx/x. SPN "RQF run 1". No page. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §64, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - `plans/cls-plan.md`, `runs/cls/` (17 Dec 2026; Tom: "plan and run the class-number-2 test"): CLS, the dial on Z[√−5]
   (class number 2), the non-principal class met through 𝔞 = (2, 1 + √−5). `bands.py` sizes the bands from the counts by
   residue (R1668, `bands.txt`); `cls.py` (about 3 minutes, four processes) writes both classes' words to 10⁸ and checks
