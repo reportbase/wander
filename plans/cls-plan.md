@@ -96,3 +96,36 @@ classical. What would be the series': the dial exact with two stages at once, it
 and the class carried by the handover.
 
 ## Runs
+
+### Run 1 (17 December 2026): none killed
+
+`runs/cls/cls.py`, `runs/cls/run1.txt`; `runs/cls/after1.py`, `after1.txt` (worked out after, R1599).
+
+- **C2 held.** The quadrant holds 1,440,104 principal and 1,440,570 non-principal points to 10⁸ (165,940 and 166,202 to
+  10⁷), each equal to its primes by residue and each p met once.
+- **C1 held.** Every word written in integers with no edge met; all 332,142 to 10⁷ equal the 50-digit angle's (which
+  needs √5 and π), and the float64 angle agrees on all 2.88 million; 39,140 mirrors dialled to 10⁶ all give 4095 − w.
+- **C3 held.** Every non-principal point squared is twice an element of norm p²: the handover carries the class group
+  (𝔞² = (2)), its first step taking 𝔭 to the principal 𝔭².
+- **C4 held.** The largest byte-slot deviation falls 1.159, 0.475, 0.170 (principal) and 0.893, 0.296, 0.078
+  (non-principal) at 10⁵, 10⁶, 10⁷.
+- **C5 held.** At 10⁸, s's lower quartile is 0.185224 and 0.185280 against the heat's 0.185242; its median 0.447333 and
+  0.447087 against 1/√5 = 0.447214, a corner no integer point meets and no symmetry fixes; the share past the corner
+  0.49992 and 0.50011. All inside the 99% bands. The plain Cauchy (0.414, 1) is far off. Both classes, two forms, one
+  plane: the stage is 1/(1 + 5s²) in the plane's ratio, the reciprocal of the norm.
+- **C6 held.** Var/mean below the control's 2.5% point at every K and both X, in each class. At K = 256 and 10⁸: 0.550
+  (principal), 0.354 (non-principal), 0.430 (the union), beside Z[i]'s 0.361 and Z[ω]'s 0.374.
+- **Reported.** The non-principal form's own ratio t = y/x passes through ∞ inside the quadrant (at u = v), so its
+  quartiles as printed are not a statistic of the heat 1/(2 + 2t + 3t²) and are not read. The dial took 83 s a class.
+- **Fell out (R1599; `after1.py`).** The principal class is less even than the non-principal (0.170 against 0.078 at
+  10⁷, and Var/mean 0.550 against 0.354): its byte slot 0, beside the axis, is short by 4.33σ, and no other slot of
+  either class passes 2.2σ. The inert primes are real, so principal, and sit on the axis; the split principal primes
+  avoid it (Rudnick and Waxman's Lemma 2.1, met as GPD run 1's slot 0 and run 3's J4). The non-principal class has no
+  element on the axis, and no hole. The class group decides which class carries the axis's hole.
+- **What it shows.** With class number 2 the dial writes both classes exactly in one plane, through the fixed ideal 𝔞
+  for the class with no generators; its corner is irrational and fixed by no symmetry, yet the median sits there to
+  within its band; and one squaring carries a non-principal prime into the principal class. Three lattices now (Z[i],
+  Z[ω], Z[√−5]) give the stage as the reciprocal of the norm form in the plane's own ratio and the words exact in
+  integers. A reproduction: Hecke's evenness by class (with characters of the class group), the forms (Lagrange, Gauss),
+  the hole by the axis (Rudnick and Waxman). The reading, the dial as the ring's arithmetic carrying its class group and
+  the stage as the reciprocal form, is the series'.
