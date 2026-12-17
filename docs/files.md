@@ -1637,6 +1637,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   band-passed, lags 1 to 32: Van Vleck within 0.0038 of the full-resolution ρ, the sweeps' pivots within 0.0037, the two
   within 0.0006 of each other; none killed. SPN "OBC run 1". Not yet in the papers. No page.
 
+- `plans/zbw-plan.md`, `runs/zbw/` (17 Dec 2026; Tom: "yes, plan and run the Z boson test"): ZBW, the Z boson's peak
+  read by votes and fitted with a Voigt profile, on scikit-hep-testdata's CMS 2010 dimuons (`uproot-Zmumu.root`, sha256 in
+  the plan; ZMUMU sets its path). `zbw.py` needs uproot and scipy. Run 1: none killed. The median is 90.758 GeV and the
+  fit 90.765 GeV, both 0.43 GeV below the PDG. The half-width is 1.698 GeV, the Breit–Wigner blurred by the fit's
+  σ. SPN "ZBW run 1". Not yet in the papers. No page.
 - `plans/cpv-plan.md`, `runs/cpv/` (17 Dec 2026; Tom: "proceed with the convergent point"): CPV, the Hyades'
   convergent point by votes. `fetch.py` fetches the field (Gaia DR3, 3,700 stars, into HYC_CACHE); the members are HYC's
   (`runs/hyc/fetch.py`; the refetched files' sha256s differ from HYC's by VizieR's dated header, and HYC run 1's

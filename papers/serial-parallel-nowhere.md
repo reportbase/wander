@@ -8884,6 +8884,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   cone (PLM's Pleiades, Praesepe, α Persei) was checked whole (`runs/blc/verify.py`), so PLM's and BLC's earlier runs
   stand; every member absent from a cone lies outside its radius or past G = 18 (`blc3_missing.py`). A reproduction
   where it holds (membership from proper motion and parallax). Runs §50. No new rule.
+- **ZBW run 1** (17 Dec 2026; Tom: "yes, plan and run the Z boson test", after "why do many tests about stars";
+  `plans/zbw-plan.md`, `runs/zbw/`). The Z boson's peak in 2,304 CMS 2010 dimuon events (`uproot-Zmumu.root`,
+  scikit-hep-testdata 0.6.9; not checked against CERN's record, which gave 504). The Breit–Wigner is a Cauchy, the stage
+  as nature's line shape. Z1 to Z5 not killed.
+  - The votes' median (one bit an event, the window self-centred at ±10 GeV): 90.758 ± 0.060 GeV.
+  - The Voigt fit with the PDG's Γ: 90.765 ± 0.068 GeV. The two agree to 7.5 MeV; both lie 0.43 GeV below the PDG's
+    91.188, the sample's momentum scale.
+  - The quartile half-width: 1.698 GeV, against Γ/2 = 1.248; the stage blurred by the fit's σ = 1.585 gives 1.719.
+  - With Γ free the fit cannot part width from blur (Γ 3.77, σ 0.66): the split needs the declared Gaussian and Γ put in.
+  A reproduction (the Z's mass, CMS). Not yet in the papers. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

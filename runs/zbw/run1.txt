@@ -1,0 +1,24 @@
+file uproot-Zmumu.root sha256 8290ddc1f2b1f866f30df016558936da27107f7f5b87e574c741f2baab1bad64 ok
+events 2304 max |M - M(four-vectors)| 2.86e-08 GeV
+types {'GG': 516, 'GT': 1145, 'TT': 643}
+M range 0.39 to 172.10 GeV
+
+THE READ (window +-10.0 GeV, self-centred in 4 moves, 92 bit-steps in the last pass)
+events in window 1775; median 90.7579; q1 89.0466; q3 92.4424; b 1.6979 GeV
+check against numpy: median 90.7579, quartiles 89.0485 92.4417
+bootstrap (1000, seed 1): median +- 0.0596, b +- 0.0570 GeV
+window +-5.0: events 1571, median 90.7788, b 1.3938
+window +-15.0: events 1858, median 90.6651, b 1.8238
+share of all events below 81 GeV: 0.2161
+
+THE FIT (Voigt, maximum likelihood, normalized over the window)
+(a) Gamma fixed 2.4955: M 90.7654 +- 0.0679, sigma 1.5851 +- 0.0884 GeV
+(b) all free: M 90.7735 +- 0.0654, Gamma 3.7657 +- 0.3548, sigma 0.6612 +- 0.4209 GeV
+Voigt (PDG Gamma, fit sigma) quartile half-width in the window: 1.7188 GeV; the Breit-Wigner alone: 1.2477
+
+VERDICTS
+Z1: |median - PDG| = 0.4300 GeV, tolerance 0.5: held
+Z2: |fit (a) M - PDG| = 0.4225 GeV, tolerance 0.5: held
+Z3: |median - fit (a) M| = 0.0075 GeV, tolerance 0.3: held
+Z4: b = 1.6979, band (1.248, 2.5): held
+Z5: |Voigt b - b| / b = 0.0123, tolerance 0.10: held
