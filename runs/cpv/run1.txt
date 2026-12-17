@@ -1,0 +1,26 @@
+CPV run 1: the Hyades' convergent point by votes (plans/cpv-plan.md)
+  members.tsv sha256 4d8896bfe6717bc7f9a628aeead43cda08c89f48a74d8e8c0b7a13d95fa217ac
+  gaia.csv sha256 ae2bbfa10b5df4a3400d335c3e64c9d5ee73860e83b959b4fe6ca9679069f4e1
+  field.csv sha256 d02e0e648edb3e0900e02575c1ef0d04018599a5151e8f52ff51006cb70e62c5
+members with five-parameter astrometry 494; field stars not members 3416
+
+Members only (494 great circles):
+  the vote point (97.252, 6.977) deg after 193 steps (95342 bits)
+  the eigenvector point (97.285, 6.967) deg (HYC run 1: 97.285, 6.967)
+V1: vote point to eigenvector point 0.034 deg
+V2: vote point to the DHV's mean velocity 0.179 deg (the eigenvector point's 0.145)
+  the members' bits at the end: 248 one side, 246 the other
+V3: with the vote point, 158 stars: median plx_cp/plx_Gaia 1.0082, robust spread 0.0202
+
+The field alone (3416): vote point (68.89, 15.54), eigenvector point (68.20, 15.58); 29.1 deg from the members' vote point
+
+With the field added (members all, field drawn at random, seed 1):
+ share  field  vote moves  eigen moves  vote point          eigen point
+  0.10     55      0.736°      17.649°  (96.57, 7.27)  (80.41, 12.94)
+  0.25    165     17.658°      25.709°  (80.40, 13.03)  (72.47, 15.31)
+  0.40    329     25.702°      28.147°  (72.49, 15.49)  (70.04, 16.01)
+
+Calls: one root a star for its pole; the votes no root and no call but the one normalization a step; the eigenvector point an eigen-solver; (ra, dec) read out by the writer's angles only
+
+Kills: KV1 not killed, KV2 not killed, KV3 not killed, KV4 not killed, KV5 KILLED
+[0 s]

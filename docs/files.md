@@ -1636,3 +1636,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   correlator against the same correlation by sweeps. Run 1 on LIGO H1 (GPS 1243394048, from the cache), whitened and
   band-passed, lags 1 to 32: Van Vleck within 0.0038 of the full-resolution ρ, the sweeps' pivots within 0.0037, the two
   within 0.0006 of each other; none killed. SPN "OBC run 1". Not yet in the papers. No page.
+
+- `plans/cpv-plan.md`, `runs/cpv/` (17 Dec 2026; Tom: "proceed with the convergent point"): CPV, the Hyades'
+  convergent point by votes. `fetch.py` fetches the field (Gaia DR3, 3,700 stars, into HYC_CACHE); the members are HYC's
+  (`runs/hyc/fetch.py`; the refetched files' sha256s differ from HYC's by VizieR's dated header, and HYC run 1's
+  output is reproduced line for line). Run 1: members only, 0.034° from the least-squares point and 0.179° from the DHV's;
+  with field stars, the votes hold at 10% (0.74° against 17.65°) and give way at 25%. KV5 killed. SPN "CPV run 1".
+  Not yet in the papers. No page.

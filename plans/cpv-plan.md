@@ -92,3 +92,37 @@ moved by signs. The reading is the series': a point found by sweeps and parallax
 and no total.
 
 ## Runs
+
+- **Run 1** (17 Dec 2026; `runs/cpv/fetch.py`, `runs/cpv/cpv.py`, `runs/cpv/run1.txt`). **KV1 to KV4 not killed; KV5
+  killed.**
+  - **Data.** HYC's 494 members (refetched; HYC run 1's output reproduced line for line). The field: 3,700 Gaia DR3
+    stars under the plan's cut, 3,416 of them not listed members (sha256 d02e0e64…62c5).
+  - **V1 held.** The vote point is (97.252°, +6.977°), reached from the cluster's own place 31° away in 193 steps (95,342
+    bits in all). It lies 0.034° from the least-squares eigenvector point. At the end the members' bits split 248 to 246.
+  - **V2 held.** It is 0.179° from the DHV's mean velocity (the eigenvector point's distance is 0.145°).
+  - **V3 held.** With the vote point, the 158 stars' distances give a median ϖ_cp/ϖ_Gaia of 1.0082, with spread 2.0%.
+  - **V4 held.** At a 25% field share the vote point moves 17.66° and the eigenvector point 25.71°.
+  - **V5 killed.** At 25% the vote point moves 17.66°, far beyond 1°.
+  - **Where the break lies.**
+    - At a 10% field share (55 stars) the vote point moves 0.74°, while the eigenvector point moves 17.65°, 24 times as
+      far.
+    - At 25% both are carried off: the vote point to (80.40°, +13.03°), where the eigenvector point already was at 10%.
+    - At 40% both lie near the field's own point.
+  - **What the field leans toward.** The plan expected the field to lean toward the Sun's reflex motion. Its own points
+    are (68.89°, +15.54°) by votes and (68.20°, +15.58°) by squares: the field's own centre on the sky. Every star's great
+    circle passes through the star, so stars gathered within 20° of one place have circles that crowd there, whatever
+    their motions. The field's lean is that geometry, a lean shared by every field star, stronger than its reflex motion.
+  - **What it shows.**
+    - Members only: a point found by sweeps and parallax, one bit a star a step, with no squares, no eigen-solver and no
+      total, matches the least-squares point to 0.03° and the DHV's direction to 0.18°. Every star's distance then
+      follows as in HYC.
+    - Against a shared lean, the votes hold where the squares give way: at a tenth of the sample, 0.7° against 17.6°.
+      Least squares moves as soon as any lean enters.
+    - The votes have their own breaking point, between a tenth and a quarter. Past it a crowd whose circles share one
+      place outvotes the cluster. That is what KNV found in another form: no read of the data alone holds against a lean
+      shared by enough of them.
+    - The kill stands as recorded. The plan's 1° at 25% asked more than the least-absolute point's breakdown allows
+      against a lean this coherent.
+  - A reproduction: the convergent-point method (Boss 1908) found by least absolute deviations (Boscovich 1757), the
+    subgradient stepped by signs. Its robustness and its breakdown are classical. The reading, a point found one bit a
+    star a step, is the series'.
