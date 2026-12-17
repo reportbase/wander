@@ -9089,6 +9089,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   show the turn-over (3.02 ± 0.05 against the published local 3.00, then 3.27), and the routes part at large K inside
   the bent window. The window was misjudged; the kill stays. Above 0.63 EeV the bits fall to 2.3 to 2.8 on a few
   hundred events, reported only. A reproduction where it held. No new rule. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §58, part 1, the physics paper §13.1, essay 42 §7, the README and `essays.html`.
+- **XTL run 1** (17 Dec 2026; Tom: "plan and run the shower-depth tail test"; `plans/xtl-plan.md`, `runs/xtl/xtl.py`,
+  `run1.txt`, `after1.py`, `after1.txt`). X1, X3, X4 hold; X2 killed. The deepest 20 % of the Auger open data's hybrid
+  showers between 1 and 3.16 EeV (271 of 1,355, the flag `fd_hdXmaxEye` as the selection): the tail's slope Λ_η by the
+  likelihood (its mean) 47.87 ± 2.93 g/cm² and by one bit an event at a pivot moved to the tail's median 49.57 ± 4.02,
+  0.56σ apart (X1); the tail exponential (χ² 5.92 on 8, X4); against Auger's 55.8 (PRL 109 (2012) 062002) within the
+  band only by its named 6 g/cm² for the selection, 2.7σ low otherwise (X3). X2 killed: the variance ratio 0.530 against
+  the exponential median's 0.480 at 5 se of the resampling's noise, where the bootstrap's ratio on one sample of 271
+  varies from sample to sample with sd 0.21 (100 simulated samples): the sixth band set without the draws' real spread,
+  and the median's bootstrap known to be unsteady (Hall and Martin 1988). A reproduction of the route on the quantity
+  that carries σ_p-air, not of the cross-section. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

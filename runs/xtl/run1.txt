@@ -1,0 +1,21 @@
+events with an Xmax eye, one row each: 3057; in [1, 3.162) EeV: 1355; median fd_dxmax 14.8 g/cm2
+X0 (eta 0.2) 786.4 g/cm2; tail events 271; tail median 34.4
+likelihood Lambda 47.87   bit Lambda 49.57   Auger 55.8 +- 2.3 +- 1.6
+bootstrap: likelihood +- 2.93, bit +- 4.02; difference +1.70 (sd 3.05, 0.56 sd)
+variance ratio 0.530 (ten 0.504-0.551, se 0.010) against 0.480 (5.0 se)
+tail counts [75, 60, 46, 30, 19, 7, 9, 9, 16]
+ expected  [81.7, 57.1, 39.9, 27.8, 19.4, 13.6, 9.5, 6.6, 15.3]
+ chi2 5.92, p 0.657
+
+== reported
+  eta 0.1: X0 819.9, tail 136, likelihood 46.86, bit 38.95
+  eta 0.3: X0 763.0, tail 407, likelihood 51.22, bit 55.08
+  [1.0, 1.778) EeV: N 885, tail 177, likelihood 48.83, bit 54.03
+  [1.778, 3.162) EeV: N 470, tail 94, likelihood 46.38, bit 38.54
+  best single cut at 1.594 Lambda (76.3): share beyond 0.177 -> Lambda 44.08
+
+== verdicts
+  X1: holds
+  X2: KILLED
+  X3: |47.87 - 55.8| = 7.93 vs 14.78: holds
+  X4: holds
