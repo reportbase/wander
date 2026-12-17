@@ -1,0 +1,6 @@
+r = 2 sits at U = 0.342961, slot 87.80
+largest U on the planes: 0.342961
+X=1e+05: 337 on the planes (3.5537%); slot 87: 65 (z 4.59), 34 of them on the planes; without them z -0.79, largest |z| 3.47
+X=1e+06: 1300 on the planes (1.6590%); slot 87: 376 (z 4.00), 122 of them on the planes; without them z -2.71, largest |z| 4.61
+X=1e+07: 5092 on the planes (0.7667%); slot 87: 2775 (z 3.55), 491 of them on the planes; without them z -5.72, largest |z| 5.72
+X=1e+08: 20450 on the planes (0.3550%); slot 87: 22789 (z 1.92), 1901 of them on the planes; without them z -10.24, largest |z| 10.24

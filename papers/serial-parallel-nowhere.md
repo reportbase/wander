@@ -9197,6 +9197,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   lost now is lost at the bands after the first read, fixed in slots, too narrow for near clusters wide on the sky and
   for slow ones. The centred read is the question's place put into the read, not found by it. A reproduction where it
   holds. Runs §50. No new rule.
+- **CUB run 1** (17 Dec 2026; Tom: "proceed per your suggestions", after RQF; `plans/cub-plan.md`, `runs/cub/`). None
+  killed. The dial on Z[∛2], a cubic field with one real place and one complex pair: a degree-1 prime ideal's place is
+  a scale U (σ₁ against |σ₂|, a unit moving it by 1) and an angle Φ (arg σ₂), and the dial writes 10 bits of each in
+  integers (every test the sign of a norm or of b³ − 2c³; the scale part squaring and turning back by θ − 1, the angle
+  part squaring on the half turn). Every degree-1 prime ideal to 10⁸ (5.76 million) found and counted as its residue
+  says (Q2); every fully split p's three generators multiply to ±p εᵏ (Q3); every word exact against 50 digits, no edge
+  (Q1); Hecke's evenness in each part and in both (Q4); the scale part's median at ε^{3/4} and the angle part's quartile
+  at the corner (Q5): the scale law and the turn's Cauchy in one word; independent (Q6); below chance at every K (Q7).
+  Fell out (R1599): the planes c = 0 and b = 0 (the binary cubic forms) crowd at r = 2, their largest r, and the other
+  primes leave a hole there (z −10.24 at 10⁸) while the total evens out, as in GPD run 3's J4; not searched. A
+  reproduction (Hecke; Dirichlet; the splitting law). The reading: the series' two laws, which the quadratic fields gave
+  one at a time, are the two halves of one word. No new rule.
 - **BLC run 9, the motion band sized by the cluster's own spread** (17 Dec 2026; Tom: "Write the run 9 plan and run it";
   `runs/blc/blc9.py`, `run9.txt`). 14 of 76 kills against 15 predicted; 73 of the 76 as written (KH2j and KH2m predicted
   and not killed, KH2h killed and not predicted). Run 8's first read kept; its bearing and speed bands, and run 5's

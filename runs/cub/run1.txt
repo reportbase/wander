@@ -1,0 +1,27 @@
+generators: 5760342 (9.8 s)
+Q2 X=1e+05: 9483 ideals, residue count 9483; primes whose count differs: 0
+Q2 X=1e+06: 78361 ideals, residue count 78361; primes whose count differs: 0
+Q2 X=1e+07: 664144 ideals, residue count 664144; primes whose count differs: 0
+Q2 X=1e+08: 5760342 ideals, residue count 5760342; primes whose count differs: 0
+Q3: 959802 fully split p, products ±p eps^k with k = 0, 1, 2: [0, 479901, 479901]; not of that form: 0 (5.0 s)
+the dial, 10 + 10 bits: 1089.6 s; no edge met
+Q1: 664144 words to 1e7 against the 50-digit route: 0 differ (16.6 s); float64 on all 5760342: 0 differ
+bytes U X=1e+05 N=9483: max |dev|/e 0.7547 (Poisson sd/e 0.1643), at slot 87 (z 4.59)
+bytes Phi X=1e+05 N=9483: max |dev|/e 0.3768 (Poisson sd/e 0.1643), at slot 204 (z 2.29)
+bytes 2D X=1e+05 N=9483: max |dev|/e 0.4061 (Poisson sd/e 0.1643), at slot 51 (z -2.47)
+bytes U X=1e+06 N=78361: max |dev|/e 0.2284 (Poisson sd/e 0.0572), at slot 87 (z 4.00)
+bytes Phi X=1e+06 N=78361: max |dev|/e 0.1277 (Poisson sd/e 0.0572), at slot 243 (z -2.23)
+bytes 2D X=1e+06 N=78361: max |dev|/e 0.1206 (Poisson sd/e 0.0572), at slot 93 (z 2.11)
+bytes U X=1e+07 N=664144: max |dev|/e 0.0696 (Poisson sd/e 0.0196), at slot 87 (z 3.55)
+bytes Phi X=1e+07 N=664144: max |dev|/e 0.0433 (Poisson sd/e 0.0196), at slot 66 (z -2.21)
+bytes 2D X=1e+07 N=664144: max |dev|/e 0.0313 (Poisson sd/e 0.0196), at slot 175 (z -1.60)
+Q5: median of r 2.747413 (eps^3/4 2.747065; even in r 4.273183); slope at Phi's lower quartile 0.999968 (the corner 1)
+Q6: correlation of U and Phi -0.000055
+Q7 X=1e+07 U: K=16 0.282  K=32 0.366  K=64 0.484  K=128 0.606  K=256 0.721
+Q7 X=1e+07 Phi: K=16 0.172  K=32 0.253  K=64 0.361  K=128 0.449  K=256 0.500
+Q7 X=1e+07 2D: K=16 0.131  K=64 0.229  K=256 0.341  K=1024 0.578
+Q7 X=1e+08 U: K=16 0.164  K=32 0.271  K=64 0.397  K=128 0.513  K=256 0.654
+Q7 X=1e+08 Phi: K=16 0.128  K=32 0.198  K=64 0.286  K=128 0.325  K=256 0.390
+Q7 X=1e+08 2D: K=16 0.183  K=64 0.221  K=256 0.349  K=1024 0.500
+
+Q1: held  Q2: held  Q3: held  Q4: held  Q5: held  Q6: held  Q7: held

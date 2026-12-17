@@ -1,0 +1,17 @@
+X=1e+05: 4806 primes p = 2 mod 3 (one ideal each), 1559 fully split (three each), 3225 inert: 9483 degree-1 prime ideals
+X=1e+06: 39265 primes p = 2 mod 3 (one ideal each), 13032 fully split (three each), 26199 inert: 78361 degree-1 prime ideals
+X=1e+07: 332383 primes p = 2 mod 3 (one ideal each), 110587 fully split (three each), 221607 inert: 664144 degree-1 prime ideals
+X=1e+08: 2880936 primes p = 2 mod 3 (one ideal each), 959802 fully split (three each), 1920715 inert: 5760342 degree-1 prime ideals
+the unit eps = 1 + cbrt2 + cbrt4 = 3.847322102; its step in Phi, a = 0.187772407
+X=1e+07 Var/mean control 2.5%:
+   U   K=16 0.494  K=32 0.622  K=64 0.725  K=128 0.804  K=256 0.846
+   Phi K=16 0.480  K=32 0.612  K=64 0.745  K=128 0.826  K=256 0.862
+   2D  K=16 0.415  K=64 0.687  K=256 0.807  K=1024 0.900
+X=1e+08 Var/mean control 2.5%:
+   U   K=16 0.524  K=32 0.642  K=64 0.755  K=128 0.822  K=256 0.882
+   Phi K=16 0.532  K=32 0.587  K=64 0.730  K=128 0.802  K=256 0.870
+   2D  K=16 0.406  K=64 0.684  K=256 0.831  K=1024 0.914
+X=1e+08, 1,000 samples, 99% bands:
+   median of r = |sigma1|/|sigma2|: even in log r 2.747065; band 2.743968 to 2.750206  (even in r itself 4.273183)
+   slope at Phi's lower quartile, tan(pi q1): the corner 1; band 0.996788 to 1.002898
+   correlation of U and Phi: 0; band -0.001140 to 0.001052
