@@ -1641,6 +1641,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
   must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
   next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- `plans/dsv-plan.md`, `runs/dsv/` (17 Dec 2026; Tom: "yes", to the dwarf-galaxy dispersion test): DSV, a dwarf
+  spheroidal's velocity dispersion from few single-epoch stars by the quartiles and by the plain likelihood (Walker et
+  al. 2009, VizieR J/AJ/137/3100, through the CfA mirror). `common.py` holds the two routes, `bands.py` the simulated
+  bands (R1668, `bands.txt`), `dsv.py` the run (it takes the stars' and epochs' files); `run1-slip.txt` the first
+  execution, which dropped single-epoch members. Run 1: D4 held, DK1, DK2, DK3 killed; the read wins where about a
+  tenth of the window is foreground. SPN "DSV run 1". No page. Data stays outside the repo.
 - `plans/exm-plan.md`, `runs/exm/` (17 Dec 2026; Tom: "plan and run the exoplanet mass test"): EXM, KNV's design on
   exoplanet masses (NASA Exoplanet Archive, table `ps`, true masses, planets with four or more solutions; the latest
   scored against the older median and weighted mean). `design.py` builds the sample from the errors and dates alone and
