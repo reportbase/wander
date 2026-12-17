@@ -192,6 +192,15 @@ equal slots are already packed most tightly at the corner, and packing them tigh
 carries fewer bits: at K = 256, 8 bits at equal heat, 6.94 laid evenly in ln s at the same corner step, 5.15 at half
 the step. The baker can fold finer near the middle of the slab, but each fold still says one thing, which half.
 
+A later word sharpened "the reader's". Tom: "geometry does not care about who, geometry is what is free for
+everything" (R1669). The settings are not anyone's to own: every way of laying the slots, tight about the corner or
+even in heat, is open to every thing at no cost, as the stage is. What a thing has is its own discrete capacity, K,
+and it meets the endless stage through it, the layout adapting that capacity to a purpose. And what tips a fold one
+way rather than the other comes from outside the fold: "Its injected into the cycle from the outside, gravity is the
+obvious injection but it could be chemical or whatever." The stage prefers neither end; a pull on a beam, a gradient
+in a cell, any two parties weighed against each other gives the tilt. The baker's hands are the play's, not the
+dough's.
+
 How are the folds put together? Tom asked to see it: "Can we show how to create a bytes as a synthesis of reads,
 similar to parallax" (BYS). There are two ways, and the first is parallax's: move the standpoint between reads. The
 baker can keep the slab still and move the knife: each new fold is made at the middle, in heat, of the half kept so
@@ -483,7 +492,7 @@ every pass yields a whole bit. Same law, two ways of saying "most uncertain", on
 the series already had, the law the handover keeps and the law it carries every other law to, as a third way of
 stating the premise. None of them says why the stage is the Cauchy; each says it in a new form.
 
-Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
+Fences for this section: K is the thing's own capacity, its layouts free to every thing (R1669), and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and
 "has" is the word for what a reader holds, the "know" in the quotation is Tom's.

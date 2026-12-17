@@ -9397,6 +9397,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Dₙ, rising to the lean (Bayes–Laplace to 0.0323, Jeffreys to 0.543). A third classical route to the weight, beside
   keeping (CBU) and going to (OBP): it moves the premise, not removes it. The DHV's form hides its declaration in the
   constraint, named under R1625. No new rule. Carried out 17 Dec 2026 (Tom: "yes", to carrying Part C into part 1 and essay 42): part 1's paragraph "The most a pass can yield: the maximum-entropy law, stated once per vantage" and its status row, an essay 42 §7 paragraph, the README and `essays.html`.
+- **R1669 carried into the papers and essays** (17 Dec 2026; Tom: "update the papers and essays"). The physics paper's
+  K/N paragraph (§13.1) no longer says the reader adjusts K: "set after the thumb, … a layout free to every thing", and
+  a paragraph follows it: geometry names no setter, the tip of a write injected by the play (gravity, chemistry,
+  anything; the tilt the sign of h − v, R1655), K the thing's own discrete capacity adapted by its layout, the count and
+  the push physics. Part 1: the status row and two passages ("K is set after the thumb", "The reader's settings")
+  reworded from "the reader's to adjust" to options free to every thing, Tom's quoted "Yes, k is the readers to adjust"
+  kept as said. Essay 37's added note reworded the same way. Essay 42 §7: a paragraph after the baker's settings quoting
+  R1669's two remarks, and the section's fence now calls K the thing's own capacity. Both essay summaries: R1663's
+  clause reworded and an R1669 clause added. No number changed; no run.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
