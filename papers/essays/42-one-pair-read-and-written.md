@@ -309,7 +309,9 @@ question is only which of a and b is bigger, and the fold multiplies. So the pla
 4,096, comes from whole-number sums alone. The primes that are sums of two squares spread over the slots as Hecke proved
 a century ago, and more evenly than raisins dropped at random would: at every width up to a thousand slots their counts
 vary less than chance allows, by the amount Rudnick and Waxman's conjecture says, a little less still at these sizes,
-the difference shrinking as the primes grow.
+the difference shrinking as the primes grow. That little extra belongs to the conjecture's own count, not to how the
+primes were tallied, and the primes that are not sums of two squares, standing on the axis, fill exactly the gap the
+others leave beside it.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
