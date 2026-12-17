@@ -952,8 +952,8 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
     cone, the cell weighed against its ring by (n − m)/√(n + m)) keeps the asked cluster's cell or the one beside it in
     33 of 37; with run 11's band, members recovered at 90% or more in 28 of 31, all six of run 11's blind set among
     them; the tangential speed within 1 km/s wherever the cluster was found.
-  - **Not reproduced.** Hunt & Reffert's edges. Purity at 90% or more in 15 to 19 of 31 under the three band rules
-    tried (runs 9, 11, 12), and half or fewer of each blind set's poor clusters; the stars taken in are field (653 of
+  - **Not reproduced.** Hunt & Reffert's edges. Purity at 90% or more in 19 of 25 under run 9's band (runs 9 and 10),
+    18 of 31 under run 11's and 19 of 31 under run 12's, and half or fewer of each blind set's poor clusters; the stars taken in are field (653 of
     655 in no HR cluster, run 11). The route reads the band as a cut of whole rings; HR weigh each star against a model
     of the field; where a cluster thins into a field of like density, no cut matches both (a reading, not checked).
   - **Where it fails at the first read.** A richer group or a chance cell in the cone outscores the asked cluster
