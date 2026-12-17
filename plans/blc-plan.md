@@ -1,44 +1,35 @@
 
 
-- **Run 9, the motion band sized by the cluster's own spread** (17 Dec 2026; `runs/blc/blc9.py`, `runs/blc/run9.txt`).
-  **14 of 76 killed against 15 predicted; 73 of the 76 as written, 3 not: KH2j and KH2m predicted killed and not,
-  KH2h (M67) killed and not predicted.** No new fetch.
-  - | Cluster | J, D (mas/yr) | Recovery | Purity | 4.74·|μ|/ϖ (HR) | Killed |
-    | --- | --- | --- | --- | --- | --- |
-    | Pleiades | 4, 5.79 | 100% | 97.30% | 31.89 (31.89) | none |
-    | Praesepe | 5, 4.90 | 100% | 97.99% | 33.43 (33.50) | none |
-    | α Persei | 5, 4.60 | 100% | 93.67% | 28.32 (28.28) | none |
-    | IC 2602 | 12, 3.08 | 97.00% | 93.35% | 14.92 (14.89) | none |
-    | IC 2391 | 5, 3.95 | 100% | 93.55% | 24.39 (24.34) | none |
-    | NGC 2516 | 15, 1.64 | 100% | 97.52% | 23.73 (23.72) | none |
-    | Coma Berenices | 4, 1.68 | 92.73% | 99.16% | 6.15 (6.09) | none |
-    | Blanco 1 | 3, 1.99 | 100% | 99.30% | 21.20 (21.17) | none |
-    | NGC 2547 | 4, 0.80 | 99.66% | 97.73% | 17.60 (17.68) | none |
-    | NGC 3532 | 15, 1.30 | 100% | 96.83% | 26.44 (26.44) | none |
-    | NGC 2682 (M67) | 35, 0.30 | 73.39% | 99.72% | 46.68 (46.75) | KH2 |
-    | Ruprecht 147 | 2, 2.03 | 99.39% | 93.33% | 38.71 (38.63) | none |
-    | NGC 6633 | 8, 0.85 | 97.69% | 96.41% | 4.15 (4.05) | none |
-    | Collinder 69 | 1, 2.18 | 0% | none kept | — (4.51) | KH2 to KH4 |
-    | NGC 1662 | 6, 0.74 | 97.16% | 98.61% | 4.41 (4.43) | KH1 |
-    | NGC 1980 | 28, 0.67 | 95.40% | 26.36% | 2.45 (2.46) | KH3 |
-    | NGC 2451A | 14, 1.93 | 0% | 0% | 18.49 (23.71) | all four |
-    | HSC 2907 | 27, 7.44 | 51.94% | 11.76% | 17.63 (18.02) | KH1 to KH3 |
-    | HSC 2636 | 5, 3.74 | 95.02% | 59.66% | 20.63 (20.57) | KH3 |
-  - **Parts (1), (3) and (5) held; (2) and (4) killed in one kill each.** The H1 outcomes are run 8's. IC 2602 (97.00%),
-    Coma (92.73%) and HSC 2636 (95.02%) now pass 90%, HSC 2636's purity 59.66% as written. Of the slow three all pass
-    90%: NGC 1662 as predicted, NGC 6633 (97.69%, purity 96.41%) and NGC 1980 (95.40%) against it; NGC 1980's purity is
-    26.36%, 869 non-members at its distance and motion, Orion's young stars.
-  - **M67, the one new kill.** M67's cone is small (0.78°) at b = +32°, and the cluster is most of its inner stars at
-    their distance: d50, meant as the field's scale, falls inside the cluster (0.81 mas/yr), the field's level F is 0,
-    and the rings stop at the 35th, D = 0.30 mas/yr, where the members' own spread (errors near 0.1 to 0.2 mas/yr at G
-    near 18, 837 pc) runs past it: 190 members outside D. The strain written before expected a rich cluster's band to
-    run wide; here d50 set it narrow.
-  - **HSC 2907.** The first read keeps the neighbouring group's cell, as in run 8; its band (7.44 mas/yr, both groups'
-    scale) and the parallax's re-pivot (7.19 mas) take in 147 of HSC 2907's 283 members among 1,250 stars.
-  - **What it shows.** With the motion band read from the cluster's own rings, twelve of nineteen clusters pass all four
-    tests, and recovery reaches 90% in 15 of 19, slow clusters and near, wide ones included; the motion's spread was
-    the limit run 8 named. What is left is what no motion band can mend: a cone where another group shares the
-    cluster's distance and motion (NGC 1980's Orion stars, HSC 2636's and HSC 2907's Sco-Cen neighbours, NGC 2451B), a
-    first read that keeps a chance cell (Collinder 69), and a scale meant as the field's that the cluster itself sets
-    (M67). A reproduction where it holds (membership from motion and parallax, as Hunt & Reffert's); the contrast in
-    rings, cells and slots is the reading. No fix is proposed here.
+- **Run 10, the blind run of run 9's route** (17 Dec 2026; `runs/blc/fetch10.py`, `runs/blc/blc10.py`,
+  `runs/blc/run10.txt`). **5 of 24 killed against none predicted: KI2u, KI1x, KI2x, KI4x, KI3y.** Run 9's route
+  frozen (`route9`, asserted equal to `blc9.py`'s text); the six cones fetched after the prediction was committed, every
+  strip equal to the archive's count.
+  - **The members, fetched twice.** The first member lists, from VizieR's IDIA mirror, came back empty for NGC 1039
+    and NGC 2451B and cut short for Alessi 34 (703 of 857 rows), with no error; a first pass of the script scored
+    against them and was not taken as the run (the route reads no member, so its selections were the same; only the
+    tallies against HR were wrong). `fetch10.py` now keeps a member list only when its rows equal the cluster table's
+    N, asked of the CfA mirror by Name and then by position (10° about the centre, kept by the Name column: a query by
+    Name finds no row of NGC_1039 on any mirror, and Alessi 34 has 20 members past 5°). All six then came whole.
+  - | Cluster | Kept cell (n, score) | J, D (mas/yr) | Recovery | Purity | 4.74·|μ|/ϖ (HR) | Killed |
+    | --- | --- | --- | --- | --- | --- | --- |
+    | NGC 1039 (M34) | (98, 48, 53): 33, 5.74 | 7, 0.87 | 489 of 489 (100%) | 98.64% | 13.78 (13.79) | none |
+    | Alessi 34 | (47, 42, 56): 19, 4.36 | 3, 0.44 | 104 of 177 (58.76%) | 99.09% | 17.48 (17.66) | KI2 |
+    | BH 164 | (83, 52, 58): 74, 8.60 | 4, 0.96 | 200 of 205 (97.56%) | 96.48% | 25.91 (26.00) | none |
+    | IC 4756 | (100, 31, 57): 23, 4.80 | 10, 0.81 | 349 of 353 (98.87%) | 95.28% | 11.52 (11.54) | none |
+    | Mamajek 4 | (100, 60, 56): 40, 6.32 | 1, 1.08 | 111 of 132 (84.09%) | 98.31% | 45.75 (46.95) | KI1, KI2, KI4 |
+    | NGC 2451B | (54, 57, 58): 113, 10.63 | 4, 1.03 | 266 of 277 (96.03%) | 86.35% | 18.58 (18.65) | KI3 |
+  - **Every first read keeps the cluster's own cell or the one beside it**, all of its stars HR members but one in
+    Alessi 34's, two in BH 164's and one in IC 4756's. NGC 1039, the richest of the twenty-five, did not set its own
+    band narrow as M67 did (d50 5.26 mas/yr, D 0.87). NGC 2451B's first read is its own, not NGC 2451A's.
+  - **The band ran narrow on the two poorest in their cones.** Alessi 34 has 95 members above probability 0.5 within
+    R/2, Mamajek 4 71; at a field level of 0 or 2 a ring needs four stars or more to score 2, and their tails thin
+    below that within a ring or three: D 0.44 and 1.08 mas/yr, 73 and 21 members outside it. Mamajek 4's motion pivot,
+    the median of its kept cell (4.57, −20.87), lies 1.2 mas/yr from HR's (3.66, −21.67), half a 2.8° cell's width at
+    22 mas/yr; its fine slot is two from HR's (KI1x) and its tangential speed 1.2 km/s off (KI4x). The strain written
+    for a rich cluster was the other way.
+  - **NGC 2451B's purity is 86.35%**: 43 non-members at its distance and motion; which they are was not checked.
+  - **What it shows.** Frozen and blind, run 9's route finds all six clusters at the first read, three of them whole
+    on every test (NGC 1039 100% and 98.64%, BH 164, IC 4756) and NGC 2451B but for purity; the band's stopping rule,
+    a ring under two roots above the field, stops early where a poor cluster's tail thins to a few stars a ring and
+    the field is empty. With runs 2 to 9: of twenty-five clusters, the route's first read keeps the asked cluster's own
+    cell or the one beside it in twenty-two. A reproduction where it holds; no fix is proposed here.

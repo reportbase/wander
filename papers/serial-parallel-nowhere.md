@@ -9231,6 +9231,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (R1645), nothing said of observation; the words' exactness counted as two routes, one result, the laws as a
   reproduction, the identification as the reason the routes agree. Hecke and Tate added to part 1's references. No new
   rule.
+- **BLC run 10, run 9's route frozen and run blind** (17 Dec 2026; Tom: "Write the blind run plan and run it";
+  `runs/blc/fetch10.py`, `blc10.py`, `run10.txt`). 5 of 24 kills against none predicted. Six clusters chosen from Hunt &
+  Reffert's table by a rule set before looking (open, N ≥ 150, |b| ≥ 5°, 2 < ϖ < 5 mas, the six richest not yet seen),
+  the prediction committed before their stars were fetched. Every first read keeps the cluster's own cell or the one
+  beside it; NGC 1039 (100%, 98.64%), BH 164 and IC 4756 pass every test, NGC 2451B all but purity (86.35%). Alessi 34
+  (58.76%) and Mamajek 4 (84.09%), the poorest in their cones, lose members at a band stopped early, where a tail thins
+  to a few stars a ring against an empty field; Mamajek 4's motion pivot lies 1.2 mas/yr from HR's, its bearing two fine
+  slots and its tangential speed 1.2 km/s off. Of twenty-five clusters in runs 2 to 10 the first read keeps the asked
+  one's cell or its neighbour in twenty-two. The first member lists from VizieR's IDIA mirror came back empty (NGC 1039,
+  NGC 2451B) or cut short (Alessi 34) with no error; a list is now kept only when its rows equal the cluster table's N
+  (`fetch10.py`, the CfA mirror, by Name and then by position). A reproduction where it holds. Runs §50. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
