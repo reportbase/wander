@@ -9005,7 +9005,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     the primes' density is as even: which numbers are prime correlates with where their angles fall, as RW's model
     says through the Hecke zeros, measured at short range. Not searched in the literature.
   A reproduction of what the model says; the bound a control. No new rule. A standing lesson, broken a fourth time:
-  a band on a mean of draws is set from the draws' own spread.
+  a band on a mean of draws is set from the draws' own spread. Carried out 17 Dec (Tom: "Update the papers and essays
+  and merge"): runs §56, part 1, the physics paper §13.1, essay 42 §7, the README and `essays.html`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
