@@ -9307,6 +9307,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   answers what stands out most in the cone, not which cluster was named, and fails where a richer group shares it. A
   reproduction on finding and recovery; no claim on membership at the edges. No further run under BLC. Runs §50. No new
   rule.
+- **CCV run 1** (17 Dec 2026; Tom: "Write the contested constants plan and run it"; `plans/ccv-plan.md`, `runs/ccv/`).
+  The stock-take's open aim in a second field: G (CODATA 2022's 16 input values), the proton radius (PDG S016CR, 22) and
+  the neutron mean life (PDG S017T, 30), each measurement predicted from those of strictly earlier years, 46 trials;
+  bands from 20,000 simulated whole sets before any value was scored (R1668). CV1 to CV4 held: the order interval of the
+  earlier ranks (Wilks) holds 0.848 against its nominal 0.751; the weighted mean's prediction interval 0.370 and
+  Birge-scaled 0.478, both below their honest bands. The price is width, 3.5 to 9.3 times; a carried interval widened to
+  match was not tested. A reproduction (Henrion and Fischhoff; Bailey; Birge); the reading is that the read's ranks keep
+  their rate where the declarations disagree. Runs §68. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

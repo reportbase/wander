@@ -92,3 +92,9 @@ standard error of a variance ratio at 0.010, where its spread across samples is 
 **a band on a statistic of draws is sized from whole samples of the data's size simulated from the stated model, run
 before the data are read, never from one sample's resampling alone.** The simulation goes in the plan with the
 prediction, and its spread sets the band.
+
+## After
+
+- 17 Dec 2026: the first aim, a second field, was taken by CCV run 1 (`plans/ccv-plan.md`): contested constants,
+  each next measurement predicted from the earlier ones; the order interval kept its rate (0.848 against 0.751), the
+  weighted mean did not (0.370, Birge-scaled 0.478). The three aims are now each run once.

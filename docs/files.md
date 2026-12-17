@@ -1861,3 +1861,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   17 Dec 2026 (Tom: "yes", to writing the BLC closing entry): BLC closed after run 12. The plan's last entry, "BLC
   closed", says what was reproduced (clusters found, 33 of 37; members recovered, 28 of 31) and what was not (Hunt &
   Reffert's edges); runs §50's last bullet, SPN "BLC closed", part 1's status row. No further run under the code.
+  17 Dec 2026 (Tom: "Write the contested constants plan and run it"): CCV run 1. `runs/ccv/ccv.py` reads G's 16 input
+  values from CODATA 2022's LaTeX source (arXiv 2409.03787, unpacked to `/tmp/ccv-cache/arx/x/`, not committed; sha256
+  in the plan) and the proton radius and neutron mean life from the `pdg` package's sqlite; `sim` prints the R1668
+  null bands from the layout and σ's alone, `run` the scores: each measurement predicted from those of strictly
+  earlier years by the order interval of their ranks, the weighted mean's prediction interval and the Birge-scaled
+  one. CV1 to CV4 held. `run1.txt`. Plan, runs §68, SPN "CCV run 1", part 1's status row.
