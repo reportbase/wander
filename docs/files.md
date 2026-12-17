@@ -1670,7 +1670,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   fall below 1 − Σq²/Σq, the least any independent thinning can reach. SPN "GPD run 7". The literature on the floor
   (17 Dec 2026, Tom: "yes proceed"): the plan's "After run 7" and SPN "GPD: the literature on the floor" (Chen et al.'s
   lower-order term in form; the same plateau and bound in joe-meyer/primes-research; the sieve the mechanism).
-  Carried into runs §56, part 1 and the physics paper §13.1 the same day (Tom: "yes"), correcting run 7's wording. Carried out 17 Dec 2026 (Tom:
+  Carried into runs §56, part 1 and the physics paper §13.1 the same day (Tom: "yes"), correcting run 7's wording.
+  Run 8 (17 Dec 2026, Tom: "plan and run the sieve test"): `gpd8.py` (imports `gpd6.py`, reads run 7's `lattice20.npy`;
+  about 3 minutes) sieves the lattice of norms with a factor ≤ z and thins it to the primes: the sieve to 100 makes
+  90 to 97 per cent of the floor, and z = √X gives the primes exactly. SPN "GPD run 8". Carried out 17 Dec 2026 (Tom:
   "Update the papers and essays and merge") in the same passages as runs 1 to 6.
   Carried out 17 Dec 2026 in the same passages as runs 1 to 3, and `essays.html` (entry 42).
   17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs 1 and 2 carried out: runs §56; part 1 (a status row

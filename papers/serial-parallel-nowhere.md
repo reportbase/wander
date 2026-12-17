@@ -9021,6 +9021,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   papers' wording of run 7 (runs §56, part 1, the physics paper §13.1) carries the overreach until corrected. No new rule.
   Corrected 17 Dec (Tom: "yes"): runs §56, part 1 and the physics paper §13.1 now give the form as Chen et al.'s, the
   plateau and bound as found before, and the sieve as the mechanism.
+- **GPD run 8** (17 Dec 2026; Tom: "plan and run the sieve test"; `plans/gpd-plan.md`, `runs/gpd/gpd8.py`, `run8.txt`).
+  None killed. The primitive lattice to 10⁷, sieved of norms with a prime factor ≤ z (a prime norm kept), then thinned at
+  random to the primes' count and profile:
+  - z = √X leaves exactly the primes (W1).
+  - The floor is the sieve's: removing even norms closes a fifth to a quarter of the gap between run 7's thinned
+    lattice and the primes, adding 5 half to two thirds, the primes to 100 90 to 97 per cent; at 10⁷ the sieve to 100
+    gives 0.849 against the primes' 0.845, the sieve to 1,000 0.846.
+  - W3 was a real test only at 10⁷ (z = 1,000 ≥ √X below it), and W4 held at 10⁶ on its line (0.50).
+  Past the small primes, which survivors are prime acts as chance. The short-range evenness is local arithmetic: each
+  congruence on a² + b² is a pattern on the lattice. The mechanism named after run 7, measured. A reproduction. The GPD
+  line in one place: the stage the fairness (Hecke), the zeros the long-range rigidity (RW), the small primes' sieve
+  the short-range floor (Chen et al.'s form). No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

@@ -751,3 +751,42 @@ words and controls as runs 6 and 7.
 - the curves S_z/ctl against K at each X;
 - the survivors' share of the lattice and the keep rate at each z;
 - G_z at every z and floor point.
+
+### Run 8 (17 December 2026): none killed
+
+`runs/gpd/gpd8.py` (imports `gpd6.py`, reads run 7's cached lattice words), output `runs/gpd/run8.txt`; 2 minutes 49
+seconds. "No prime factor ≤ z" was read as no factor ≤ z other than the norm itself, so a prime norm is never removed
+by its own factor; that is what makes z = √X leave exactly the primes, as the plan says.
+
+- **W1 held.** At z = √X (316, 1,000, 3,162) the survivors are exactly the split primes, and their Var/mean equals P's
+  at every K (difference 0).
+- **W5 held.** The control's farthest mean is 3.14 standard errors from 1 (band 4).
+- **W2, W3 and W4 held. The sieve makes the floor.**
+
+| at the floor point, over ctl | P | T (run 7) | S₂ | S₁₀ | S₁₀₀ | S₁₀₀₀ |
+| --- | --- | --- | --- | --- | --- | --- |
+| 10⁵, K = 2,048 | 0.760 | 0.954 | 0.904 (G 0.26) | 0.825 (0.66) | 0.767 (0.96) | 0.760 (1.00) |
+| 10⁶, K = 16,384 | 0.787 | 0.961 | 0.927 (0.19) | 0.874 (0.50) | 0.804 (0.90) | 0.787 (1.00) |
+| 10⁷, K = 262,144 | 0.845 | 0.969 | 0.938 (0.25) | 0.891 (0.63) | 0.849 (0.97) | 0.846 (0.99) |
+
+Two cautions on these verdicts:
+- W3 was a real test only at 10⁷. At 10⁵ and 10⁶, z = 1,000 is at or above √X, so S₁₀₀₀ is the primes exactly there.
+  The plan did not see this. At 10⁷ it is a test, and S₁₀₀₀ is within 0.001 of P.
+- W4 held at 10⁶ on the line: G₁₀ = 0.087/0.174 = 0.50.
+
+**What it shows.**
+- The floor is the sieve's. Thin the lattice to the primes' count and profile after removing the points whose norm
+  has a small factor, and the floor appears. Removing the even norms (z = 2) closes a fifth to a quarter of the gap.
+  Adding 5 (z = 10) closes half to two thirds. The primes to 100 close 90 to 97 per cent. At 10⁷ the sieve to 100,
+  25 primes of the 446 below √X, leaves a set whose Var/mean is 0.849 against the primes' 0.845.
+- Past z = 100 the rest is chance: once the small congruences are imposed, which survivors are prime acts like a
+  random draw at these depths.
+- So the short-range evenness is local arithmetic. Being prime means passing every small congruence, and each
+  congruence on a² + b² is a pattern on the lattice, so it shapes which directions are allowed. This is the mechanism
+  named after run 7 (joe-meyer's sieve models, unrefereed), measured here with exact words and the same controls. A
+  reproduction.
+
+**Where the GPD runs stand.** The stage gives the fairness (Hecke). At long range Rudnick and Waxman's rigidity holds,
+with its lower-order term (runs 2 and 3). At short range there is a floor of the form Chen et al. give (runs 5 and 6).
+It is not the lattice's own order (run 7), but the small primes' sieve (run 8). Every piece is known; the series' route
+reproduces each with exact integer words, no π, and controls that separate them.
