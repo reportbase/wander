@@ -1,0 +1,35 @@
+
+[3, 5) EeV, N = 9046: likelihood gamma 3.2035 (Auger 3.29)
+  K =  2 (1 bits): gamma 3.1620  diff -0.0416 (0.97 sd)  ratio 0.779  formula 0.738  se 0.010 (4.0 se)  per bit 0.779
+  K =  4 (2 bits): gamma 3.1964  diff -0.0072 (0.36 sd)  ratio 0.958  formula 0.934  se 0.010 (2.5 se)  per bit 0.479
+  K =  8 (3 bits): gamma 3.2032  diff -0.0004 (0.04 sd)  ratio 0.992  formula 0.983  se 0.010 (0.8 se)  per bit 0.331
+  K = 16 (4 bits): gamma 3.2013  diff -0.0023 (0.48 sd)  ratio 0.997  formula 0.996  se 0.010 (0.1 se)  per bit 0.249
+  K = 64 (6 bits): gamma 3.2046  diff +0.0011 (0.89 sd)  ratio 1.000  formula 1.000  se 0.010 (0.0 se)  per bit 0.167
+  equal-count K = 2: counts [4527, 4519], information ratio 0.721
+  equal-count K = 4: counts [2307, 2220, 2225, 2294], information ratio 0.927
+  equal-count K = 8: counts [1146, 1161, 1110, 1110, 1106, 1119, 1139, 1155], information ratio 0.982
+
+[5, 13) EeV, N = 4564: likelihood gamma 2.5865 (Auger 2.51)
+  K =  2 (1 bits): gamma 2.5851  diff -0.0014 (0.04 sd)  ratio 0.756  formula 0.728  se 0.028 (1.0 se)  per bit 0.756
+  K =  4 (2 bits): gamma 2.5760  diff -0.0104 (0.67 sd)  ratio 0.937  formula 0.931  se 0.013 (0.5 se)  per bit 0.468
+  K =  8 (3 bits): gamma 2.5748  diff -0.0116 (1.61 sd)  ratio 0.983  formula 0.983  se 0.010 (0.0 se)  per bit 0.328
+  K = 16 (4 bits): gamma 2.5844  diff -0.0020 (0.55 sd)  ratio 0.995  formula 0.996  se 0.010 (0.1 se)  per bit 0.249
+  K = 64 (6 bits): gamma 2.5855  diff -0.0009 (0.98 sd)  ratio 1.001  formula 1.000  se 0.010 (0.1 se)  per bit 0.167
+  equal-count K = 2: counts [2320, 2244], information ratio 0.700
+  equal-count K = 4: counts [1165, 1155, 1088, 1156], information ratio 0.919
+  equal-count K = 8: counts [607, 558, 583, 572, 529, 559, 561, 595], information ratio 0.979
+
+[13, 46) EeV, N = 922: likelihood gamma 3.1526 (Auger 3.05)
+  K =  2 (1 bits): gamma 3.0930  diff -0.0596 (0.83 sd)  ratio 0.687  formula 0.681  se 0.019 (0.3 se)  per bit 0.687
+  K =  4 (2 bits): gamma 3.1276  diff -0.0250 (0.79 sd)  ratio 0.906  formula 0.915  se 0.010 (0.9 se)  per bit 0.453
+  K =  8 (3 bits): gamma 3.1537  diff +0.0011 (0.07 sd)  ratio 0.976  formula 0.978  se 0.010 (0.2 se)  per bit 0.325
+  K = 16 (4 bits): gamma 3.1482  diff -0.0045 (0.55 sd)  ratio 0.996  formula 0.995  se 0.010 (0.1 se)  per bit 0.249
+  K = 64 (6 bits): gamma 3.1513  diff -0.0013 (0.65 sd)  ratio 1.000  formula 1.000  se 0.010 (0.1 se)  per bit 0.167
+  equal-count K = 2: counts [466, 456], information ratio 0.627
+  equal-count K = 4: counts [231, 235, 221, 235], information ratio 0.878
+  equal-count K = 8: counts [118, 113, 111, 124, 99, 122, 123, 112], information ratio 0.965
+
+== verdicts
+  (3, 5): K5 holds  K6 KILLED [2]  K7 holds
+  (5, 13): K5 holds  K6 holds  K7 holds
+  (13, 46): K5 holds  K6 holds  K7 holds
