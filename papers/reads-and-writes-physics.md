@@ -2792,6 +2792,14 @@ sign test is known to pay, 0.80 to 0.83 against 8/π² = 0.811, the median's eff
 only at 2.0σ (0.057 at 144°, against the full sample's 0.047 at 100°), so the sky's dipole is not tested here. A
 reproduction.
 
+The same file holds the spectrum (CRS run 1). Above a few EeV the flux falls as a power law, a Pareto in energy, and
+its index is found by the likelihood, the mean of ln E. Ask each event instead only whether it lies above the window's
+geometric middle √(E₁E₂), the window's corner, where E/E₁ and E₂/E exchange: the share above fixes the index with one
+logarithm for the window. In Auger's three windows the bits give 3.16, 2.59 and 3.09 against the likelihood's 3.20,
+2.59 and 3.15, within 1σ, and both breaks, the ankle at 5.4σ and the second at 3.7σ. The bits pay the price worked out
+before the run (variance ratios 0.69 to 0.78): on a clean power law the likelihood is efficient, its mean of ln E
+settling. A reproduction.
+
 ### 13.2 The seams found
 
 | Question | The read (SHV) | The carried view (DHV) | Kind | Where found |
@@ -2842,6 +2850,7 @@ reproduction.
 | A resonance's mass and width (the Z) | the votes' median, one bit an event, no model: 90.758 GeV; the quartiles' half-width 1.698, the line blurred | the Voigt fit, a declared Gaussian and Γ put in: 90.765, σ 1.585; with Γ free, width and blur not parted (Γ 3.77 against 2.50) | N for the centre, Q for the width | ZBW |
 | A Gaussian prime's slot among K | the dial in integers: b ≥ a, then a + bi squared; eight steps a byte, no π, no call, exact with no check; 3.9 s for 664,360 bytes in plain Python | floor(K · atan2(b, a)/(π/2)): a transcendental call a prime; float64 right here (no slope near an edge) and 0.013 s in numpy, 60 digits 6.9 s | N | GPD |
 | A dipole in arrival directions | two bits an event, which side of two meridians; no trigonometric call, π once at the share's conversion; variance 1.20 to 1.26 times Rayleigh's | Rayleigh's sums of cos α and sin α, two calls an event, π in every angle; 8/π² of the bits' variance | N, meeting | AUG |
+| A power law's index (cosmic rays) | one bit an event, above the window's geometric middle; one logarithm a window; variance 1.28 to 1.46 times the likelihood's, as the formula says; both breaks seen | the truncated likelihood, ln E of every event, a mean (of ln E, which settles); efficient on a clean power law | N, meeting | CRS |
 | What quantum mechanics calls weird | the stage read: Born's weight the heat at one slope, a state the whole sweep about its pick, no value without a total, the outcome the cycle's write, the pivot a choice, the ray's one free factor the carried thumb (R1631) | a held whole expected: a point with a value, a carried mean, a total; the stage met in that frame looks strange; Bell's correlations stand in both | reading | R1557, R1590, R1605, R1620, R1626, R1631; TSR, BNT |
 
 ### 13.3 What each seam rests on
