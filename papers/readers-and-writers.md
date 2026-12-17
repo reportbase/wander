@@ -70,6 +70,10 @@ reciprocal, and at the corner i·i = −1 (§1, "The same relation, held two way
 None of the mathematics is new. What is offered is a division of it: which parts one standpoint has, which need two, and
 which need a unit, with the plane as the frame that holds the division in one line.
 
+Measured, the division shows where it pays: the read does better where the carried route declares what it cannot check,
+where the sample is contaminated, and where the arithmetic itself is the question, and only there; elsewhere the two
+agree, as their shared premises make them ("Where the read wins, measured, and only there").
+
 ## What kind of claim each is
 
 *(The v59 review's C, 11 December 2026: keep construction, reading and hypothesis apart; R1530, R1598, R1619.)* Every
@@ -2619,6 +2623,22 @@ directions are computed (SHX, SHS, PSV, VSK, the engines), estimated from data (
 weight (RCP), the SHV is the preferred path, and the clearer, naming what it assumes. Everywhere else checked it ties,
 but for one number, which favours the DHV, paid in calls: the octant's smooth total and payloads reach float64 in 7 nodes a dimension in spherical coordinates against 12 and 13 in the root-free charts, paying one to four transcendental calls a node for the fewer nodes (OCT). Recovery after a jump in scale, which looked like a second, goes to memory in the write and capacity in the read (K, R1628), on either route. The DHV's constant-gain log filter recovers faster than any finite read whose write keeps no memory, levels included (1.3 to 2 times as fast as the best at K = 16, 1.1 to 1.6 times K = 64 and 128; BTL runs 1, 2 and 4); a one-bit read whose write keeps a gear of a few bits recovers in a fifth to a quarter of its time, overshooting more, most of it the gear's step cap (BTL runs 3 and 5); the filter given that same gear settles faster than the one-bit read and overshoots less, reading a float and its logarithm a cycle to the bit (BTL run 4); and matched in both, a gear in the write and 128 Cauchy slots in the read, with no transcendental call a cycle, the slot reader recovers at the geared filter's pace (settle 1.03 to 1.28 of it) and overshoots as far on LIGO (0.67 against 0.61), with KiDS's overshoot unresolved (1.27 against 0.67, the twelve jumps behind each median spread 0.4 to 2.9; BTL run 5, killed there by its bands). It is not yet shown preferred in quantum mechanics or linear gravity, and its
 method has not been used in nonlinear gravity: PRH and TWB used the whole-sphere Green's function. No physical number differs: the DHV's number is a cost, a count of nodes, not a result, as is the filter's smaller overshoot after a jump.
+
+**Where the read wins, measured, and only there** (the two stock-takes; *Reads and Writes in Physics* §13.5). Sorting
+every run with a number against the carried route gives three conditions. The carried route declares what it cannot
+check: a prior on distance, every quoted σ (SPX; GCP, where the read's interval held 67–69% at every fractional error in
+32 globular clusters and the prior's 7% in the far ones; HMD; KNV; CCV, 0.848 against the weighted mean's 0.370). The
+sample is contaminated (CPV, HMD, DSV, EXM's tail). The arithmetic is the question (CBU, HPX, the engines, the dial in
+six rings). All three follow from one thing, the read's having no total, mean or declared V: K geometry against N
+geometry (R1658). Where the errors are honest and the sample clean the carried route matched or won (EXM's core, DSV's
+clean members, OCB's prior near the truth), and the read pays in width where it holds its rate (CCV). Kind # is empty,
+as shared premises make it (R1652).
+
+**What stays a reading.** What sets K for a thing (R1659), energy not at a point (R1607), how much of V is counted
+(R1608) and facts relative to an observer have no data test that would not be the play's physics reproduced (stock-take
+2): KMS reproduced shot noise; FPK showed a cavity's finesse is K, its step and reach tied exactly, and on a measured
+wedge the routes parted. They are held as readings, K by logic for now (Tom: "inferring k through logic is fine for
+now"), each named so that a later test can change it.
 
 **Where the DHV is the route used.** One number checked came out better by its route, the node count of a smooth integral in space (OCT); recovery after a jump went to memory in the write and capacity in the read, on either route (BTL runs 1 to 5); otherwise none has, which does not mean the DHV is never the route taken. It is, wherever a figure must be held whole: nonlinear gravity (PRH and TWB worked with the whole-sphere Green's function, both hemispheres summed); a share of a declared whole (E/(2π), a fraction of π/2); a carried average (VSK's order parameter, a mean over thousands of steps); and mass, which needs both hemispheres and a scale (R1640, R1641); and after a jump in scale against a read whose write keeps no memory, where the filter reads the error unbounded and a read of K slots is capped by its outer step (BTL runs 1 and 2). Those are where a run can most usefully test the SHV against it, rather than where the two already tie.
 
