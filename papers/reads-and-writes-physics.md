@@ -1698,6 +1698,11 @@ scored against Harris's distances made before Gaia) gives the same split. The re
 narrow about a mean error scale of 1.15 where the faintest stars' is nearer 1.08. Bailer-Jones et al.'s interval holds
 it for 51.6%, 28.6% and 6.7% at f 1–2, 2–5 and past 5, missing short in all 27 clusters at 6 kpc or more. A
 reproduction. [data]
+Blind in the disc (OCB, `plans/ocb-plan.md`, six open clusters at 3–4 kpc chosen by a rule fixed first, 7,304 faint
+members against each cluster's bright-member median), the read held again, 67.7–71.3% at f 0.5–5, its misses even. The
+carried interval covered 78.8%, 74.2% and 73.9%, better than the read: there its prior's length lies near the clusters,
+and a prior that is right helps a weak parallax. Its coverage, 7% in the far halo to 79% here, is set by where its
+prior lies against the truth; the read's is the same in both. A reproduction. [data]
 Many published values of one quantity are the opposite case (HMD, `plans/hmd-plan.md`): the late J. Huchra's final list
 of H₀ estimates, each with its authors' quoted error. The median, which declares nothing of those errors (Gott et al.
 2001's median statistics), is 68 km s⁻¹ Mpc⁻¹ with a binomial 95% range of 66–69, Chen and Ratra's (2011) h = 0.68
@@ -2919,6 +2924,7 @@ fields gave the two laws one at a time; here they are the two halves of one word
 | One cluster's distance from noisy parallaxes | the median parallax, negatives kept as slopes past the vertical; the same at every f, no declaration | the standard route (average the parallaxes, invert once) meets it; a per-star distance with a mean needs a declared prior, and where the parallax is weak the prior sets it, in the prior's direction (4.6 kpc against 2.4; 2.0 against 4.55); dropping ϖ ≤ 0 and averaging overshoots | N for the cluster, Q per star | PLX |
 | One star's distance from its own parallax | the interval ϖ ± kσ through the exchange, reaching ∞ where the parallax gives no upper bound; it holds the truth at its nominal rate at every f (65.6–69.3% against 68.3%), declaring nothing | a finite interval from a declared prior; at its nominal rate only where the parallax dominates, 25–52% at f ≥ 1, missing toward the prior | Q | SPX |
 | The same in every globular cluster (32, 175,368 members, Harris's distances) | the read's interval; 66.6–69.3% at every f from 0.5 to past 5, its misses even (49.6% too near) | the prior's finite interval; 51.6%, 28.6%, 6.7% at f 1–2, 2–5, past 5, short in all 27 far clusters | Q | GCP |
+| The same in open clusters in the disc, blind (6, 7,304 faint members) | the read's interval; 67.7–71.3% at f 0.5–5, its misses even | the prior's finite interval; 73.9–78.8%, better than the read where its prior lies near the truth; with GCP, 7% to 79% by where the prior lies | Q | OCB |
 | One quantity from many published values (H₀) | the median, 68 (95% range 66–69) on Huchra's 583 values, declaring nothing of the quoted errors; within 1 when any large method group is dropped | the inverse-variance mean, declaring every σ: 66.4, eight formal errors below the median, with a quarter of entries beyond 2σ; one stray entry quoted at σ 0.03 takes it to 20 | Q | HMD |
 | The same, scored against values known later (172 PDG quantities) | the median nearer in 0.372; where the weighted mean misses by 3σ, the median misses by as much; its order interval holds in 0.599 against 0.821 | the weighted mean nearer in 0.628; its 1σ interval holds in 0.471 against 0.683, 14% beyond 3σ | Q, measured | KNV |
 | The same on exoplanet masses, against the latest solution (252 planets) | the median nearer in 0.456; beyond 3σ (20 planets) nearer in 14; its order interval holds in 0.591, inside its simulated band | the weighted mean nearer in 0.544; its 1σ interval holds in 0.722, inside the honest band; 0.079 beyond 3σ against 0.003 | Q, measured | EXM |

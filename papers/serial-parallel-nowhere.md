@@ -9285,7 +9285,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   prior's length lies near these clusters, and right where the parallax says little it helps. O5 killed by Pismis 2,
   nearest the plane, its misses 75% long against 80%. With GCP: the read holds its rate in halo and disc alike; the
   carried interval's coverage, 7% to 79%, is set by where its prior lies against the truth. A reproduction (Neyman
-  1937; Bailer-Jones et al. 2021); kind Q. No new rule.
+  1937; Bailer-Jones et al. 2021); kind Q. No new rule. Carried out 17 Dec 2026 (Tom: "yes", to updating the papers and essays): runs §67, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
