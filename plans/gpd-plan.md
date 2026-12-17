@@ -548,3 +548,44 @@ test is what it does while windows still hold one prime or more on average (m �
 - P/ctl against K at each X, with m;
 - where P/ctl reaches 0.9 and 0.95, as K, K/√X and m;
 - the same with the inert primes kept.
+
+### Run 6 (17 December 2026): T3, T5, T6 not killed; T1, T2, T4 killed
+
+`runs/gpd/gpd6.py`, output `runs/gpd/run6.txt`; 19 minutes 56 seconds (the integer dial's 20-bit words to 10⁶, 819 s
+in four processes; the integer dial's 16-bit words to 10⁷, 334 s; cached as `words20.npz`). Worked out afterwards:
+`runs/gpd/after6.py`, output `after6.txt`.
+
+- **T1 killed, by the check, not the words.** Two of its three comparisons held: the integer words to 10⁶, cut to 14
+  bits, equal run 5's (0 differ), and the angle words to 10⁷, cut to 16 bits, equal the integer dial's (0 differ, no
+  angle within 10⁻⁴⁰ of an edge). The third printed 13,074 differences because the script compared `W7[:len(W6)]` with
+  `W6`, and the ideals of norm ≤ 10⁶ are not the first ones in the 10⁷ list. Matched ideal to ideal (after6), all
+  39,175 angle words equal the integer dial's 20-bit words. The kill stands as recorded; every word is exact.
+- **T2 killed, narrowly, by its own band.** The control's farthest mean from 1 is 3.14 of its own standard errors (the
+  band was 3), among 171 (X, K) pairs; the rest are within it. With that many pairs, one past 3 is about what chance gives.
+- **T3 held.** At 10⁵ and K = 1,048,576 the primes' Var/mean is 0.99088, and 1 − m is 0.99088: every window holds at most
+  one prime, as written.
+- **T6 held.** At K = 16,384, 0.799, 0.787 and 0.839 against run 5's 0.800, 0.802 and 0.842.
+- **T5 held, T4 killed: a floor, not a climb.** At 10⁷ and K = 262,144, where a window still holds 2.5 primes on average,
+  P/ctl is 0.845.
+
+| P/ctl, no inert | K = 4,096 | 16,384 | 65,536 | 262,144 | 1,048,576 |
+| --- | --- | --- | --- | --- | --- |
+| 10⁵ (m at K) | 0.759 (2.3) | 0.799 (0.58) | 0.880 (0.15) | 0.964 (0.037) | 0.991 (0.009) |
+| 10⁶ | 0.764 (19) | 0.787 (4.8) | 0.818 (1.2) | 0.862 (0.30) | 0.929 (0.075) |
+| 10⁷ | 0.768 (162) | 0.839 (41) | 0.840 (10) | 0.845 (2.5) | 0.862 (0.63) |
+
+**What it shows.** At each X the ratio climbs with K (the long-range rigidity, RW's ln K) and then stops on a shelf: at
+10⁷ it sits at 0.840 to 0.846 from K = 20,000 to 350,000, a factor of 17 in K, with windows holding from 30 primes down to
+2. At 10⁵ the shelf is at 0.759 to 0.763 from K = 1,200 to 4,900 (m 8 to 2); at 10⁶ it is less flat, 0.76 to 0.80 at
+m from 25 down to 2.4. The ratio leaves the shelf only once a window holds fewer than about one prime, and then it goes
+toward 1 − m, the certain limit. So the climb to chance seen at 10⁵ and 10⁶ in the finest cells is the limit written
+before the run, not the primes becoming chance. Where windows hold primes to compare, they stay below chance by a fixed
+amount at each X: about 0.24, 0.21 and 0.16 at 10⁵, 10⁶ and 10⁷.
+
+**A reading, not tested (R1599).** A fixed deficit across a wide range of window sizes is what a short-range shortage
+of close pairs gives: past its range, each prime is missing the same number of near neighbours, whatever the window.
+The deficits times ln X are 2.8, 2.9 and 2.5, the order of the primes' share of the lattice's primitive points
+(c/ln norm, c ≈ 2π/3, run 4), so the lattice's local order, kept at the primes' density, is a candidate: run 4's
+thinned lattice gave (1 − q) + q·L. If so, the shelf rises to 1 as 1/ln X, a lower-order term that does not contradict
+RW's conjecture, which is asymptotic. A thinned lattice at the same depth, with its prediction written first, would
+test it.

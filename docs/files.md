@@ -1659,6 +1659,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   0.9. It is not reached past 10⁵; neither the edge picture ((π/2)√X) nor the offset model places it; the control's
   excess over 1 is the inert primes' lump at angle 0 (`after5.py`). SPN "GPD run 5". Carried out 17 Dec 2026 (Tom:
   "Update the papers and essays and merge") in the same passages as runs 1 to 4.
+  Run 6 (17 Dec 2026, Tom: "plan and run the deeper bits test"): `gpd6.py` gives 20-bit words (the integer dial to
+  10⁶, about 14 minutes; the 60-digit angle to 10⁷, checked against the dial at 16 bits; cached as `words20.npz`) and
+  finds a shelf: the primes stay a fixed amount below chance (0.84 at 10⁷) while windows hold a prime or more, and
+  reach 1 only at the one-prime limit. `after6.py` redoes T1's comparison ideal by ideal. SPN "GPD run 6".
   Carried out 17 Dec 2026 in the same passages as runs 1 to 3, and `essays.html` (entry 42).
   17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs 1 and 2 carried out: runs §56; part 1 (a status row
   after ZBW's); the physics paper §13.1 (a paragraph after ZBW's) and §13.2 (a seam row after ZBW's); essay 42 §7 (a
