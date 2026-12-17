@@ -1641,6 +1641,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
   must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
   next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- `plans/information-theory.md` (17 Dec 2026; Tom: "lets focus on the information theory", "proceed as suggested"): a
+  working note, no code. Part B, the write as erasure: the cycle's steps in Landauer's and Bennett's terms, the n-pass
+  identity for what the record holds beyond the state, the Cauchy's record incompressible, what stays open. Part A, one
+  page in three layers (capacity, the price of a bit, entropy per pass) of results already measured, each with its
+  classical source. SPN "The cycle as information".
 - `plans/trc-plan.md`, `runs/trc/` (17 Dec 2026; Tom: "plan and run the totally real cubic dial", "both"): TRC, the
   dial on Z[2cos(2π/7)], two scales in one word. `ring.py` (the ring, the size test by certified bounds on θ),
   `dial.py` (the two-rectangle domain and the digits, in integers), `geom.py` (the same in float), `bands.py` (R1668,
