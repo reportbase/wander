@@ -68,3 +68,26 @@ the next value at their stated rate and the stated errors do not; the read's int
 is the price, reported. A kill of CV2 would be KNV's shared lean again, in sequence.
 
 ## Runs
+
+### Run 1 (17 Dec 2026): CV1, CV2, CV3 and CV4 held
+
+`runs/ccv/ccv.py run`, `run1.txt`, committed after this plan (86689357).
+
+| | trials | order (nominal) | weighted mean | Birge-scaled | median width, order / wmean | order / Birge |
+| --- | --- | --- | --- | --- | --- | --- |
+| G | 10 | 0.800 (0.764) | 0.100 | 0.400 | 9.30 | 6.66 |
+| proton radius | 13 | 0.615 (0.751) | 0.308 | 0.385 | 3.55 | 3.53 |
+| neutron lifetime | 23 | 1.000 (0.746) | 0.522 | 0.565 | 6.15 | 5.94 |
+| pooled | 46 | 0.848 (0.751) | 0.370 | 0.478 | | |
+
+- CV1 held: the weighted mean's interval holds 0.370, below its honest-errors band (0.5435). G's holds one of ten.
+- CV2 held: the order interval holds 0.848, inside 0.6087 to 0.8696, near its top: the neutron lifetime's 23 all held,
+  its early values spreading the earlier range wide; the proton radius's 0.615 is under its nominal, the muonic values
+  and those after them falling outside what came before.
+- CV3 held: Birge's scale lifts the weighted mean to 0.478, still under its band (0.5652) and under the order's.
+- CV4 held: the order interval is over its nominal by 0.096; the weighted mean under 0.6827 by 0.313.
+- The price: the order interval is 3.5 to 9.3 times as wide (median), 3.5 to 6.7 times the Birge-scaled. Whether a
+  carried interval widened to the order's width would hold as well was not planned and is not claimed.
+- Reading: where measurements disagree, the ranks of what came before hold the next value at their stated rate and the
+  stated errors, even scaled by Birge's factor, do not. A reproduction (Henrion and Fischhoff 1986; Bailey 2017;
+  Wilks 1941 for the interval); the read's part is K geometry, ranks with no σ, no mean and no total.

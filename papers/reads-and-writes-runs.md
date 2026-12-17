@@ -1870,3 +1870,21 @@ members at G < 17, the test its members at G ≥ 17; the band repaired from GCP'
   disc alike, declaring nothing; the carried interval runs from 7% in the far halo to 79% in the disc, set by where its
   prior lies against the truth, which one star does not tell it. Kind Q.
 
+## 68. Contested constants, each next measurement from those before it (CCV run 1)
+
+`plans/ccv-plan.md`, `runs/ccv/ccv.py`, `run1.txt`; SPN "CCV run 1". The stock-take's open aim, a second field: Newton's
+G (CODATA 2022's 16 input values), the proton charge radius (PDG, 22) and the neutron mean life (PDG, 30). No precise
+later value exists to score against, so each measurement is predicted from those of strictly earlier years: the order
+interval of their ranks (Wilks 1941; no σ, no mean) against the weighted mean's prediction interval, plain and scaled by
+Birge's factor; bands from 20,000 whole sets simulated before any value was scored (R1668).
+
+- Run 1 (17 Dec 2026, Tom: "Write the contested constants plan and run it"): **CV1 to CV4 held.**
+  - Pooled over 46 trials the order interval holds 0.848 against its mean nominal 0.751 (band 0.609 to 0.870); the
+    weighted mean's 0.370 (band from 0.543), Birge-scaled 0.478 (band from 0.565).
+  - G: order 0.800, weighted mean 0.100, Birge 0.400. Proton radius: 0.615, 0.308, 0.385, the order under its nominal
+    where the muonic values fell outside what came before. Neutron lifetime: 1.000, 0.522, 0.565.
+  - The order interval is 3.5 to 9.3 times as wide as the weighted mean's (median), 3.5 to 6.7 times Birge's. A carried
+    interval widened to match was not tested.
+- A reproduction (Henrion and Fischhoff 1986; Bailey 2017; Birge 1932). The reading: where the declarations disagree,
+  the read's ranks, K geometry, keep their stated rate and the carried σ does not, even scaled; the cost is width. Kind
+  Q.
