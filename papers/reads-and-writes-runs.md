@@ -1600,3 +1600,21 @@ Predictions first.
     against the published local 3.00, then 3.27), and the routes part at large K inside the bent window. The window
     was misjudged.
   - A reproduction where it held.
+
+## 59. The deepest showers' tail read by one bit an event (XTL run 1)
+
+`plans/xtl-plan.md`, `runs/xtl/xtl.py`, `run1.txt`, `after1.py`, `after1.txt`; SPN "XTL run 1". Predictions first.
+
+- Run 1 (17 Dec 2026, Tom: "plan and run the shower-depth tail test"): **X1, X3, X4 not killed; X2 killed**.
+  - The data: the Auger open data's hybrid events (release 3), the flag of an Xmax eye as the selection, 1,355 between
+    1 and 3.16 EeV; the deepest 20 %, 271 showers past X₀ = 786.4 g/cm².
+  - The tail's slope Λ_η, which carries the proton–air cross-section: by the likelihood (the tail's mean) 47.87 ± 2.93
+    g/cm², by one bit an event at a pivot moved to the tail's median, Λ = median/ln 2, 49.57 ± 4.02; 0.56σ apart (X1).
+    The tail exponential, χ² 5.92 on 8 (X4).
+  - Against Auger's 55.8 ± 2.3 ± 1.6 (PRL 109 (2012) 062002): within the band only by its named 6 g/cm² for the
+    selection, 2.7σ low otherwise (X3); whether the open flag carries every fiducial cut of 2012 is not known here.
+  - X2 killed: the variance ratio 0.530 against the exponential median's 0.480, 5 se of the resampling's noise. The
+    bootstrap's ratio on one sample of 271 varies from sample to sample with sd 0.21 (100 simulated samples); the band
+    took only the resampling's noise. The sixth band set without the draws' real spread (Hall and Martin 1988 on the
+    median's bootstrap).
+- A reproduction of the route on the quantity that carries σ_p-air, not of the cross-section.

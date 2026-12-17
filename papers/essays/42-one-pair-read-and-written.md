@@ -365,6 +365,14 @@ question holds came out as drawn beforehand. The one guess that failed was where
 the window chosen straddled the bend, and one steepness over a bend is mostly the steeper part's. Narrower windows
 show the bend, but they were looked at afterwards, so they prove nothing yet.
 
+And the folds reach into the air itself (XTL). A cosmic ray striking the atmosphere makes a shower that grows to a
+peak and fades; the deepest showers come from protons that went far before their first collision, and how quickly
+the deep ones thin out tells how large a target the air is to a proton. Folding asks each of the deepest showers one
+question, deeper than a mark or not, and moves the mark until half say deeper; the mark gives the thinning, 49.6
+against the usual average's 47.9. The fold pays about half here, as a middle is known to cost on such a tail. And a
+guess failed: how much the fold's answer would scatter was itself too uncertain, from so few showers, to be pinned as
+tightly as was written.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and
