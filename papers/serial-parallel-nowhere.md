@@ -9197,6 +9197,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   lost now is lost at the bands after the first read, fixed in slots, too narrow for near clusters wide on the sky and
   for slow ones. The centred read is the question's place put into the read, not found by it. A reproduction where it
   holds. Runs §50. No new rule.
+- **BLC run 9, the motion band sized by the cluster's own spread** (17 Dec 2026; Tom: "Write the run 9 plan and run it";
+  `runs/blc/blc9.py`, `run9.txt`). 14 of 76 kills against 15 predicted; 73 of the 76 as written (KH2j and KH2m predicted
+  and not killed, KH2h killed and not predicted). Run 8's first read kept; its bearing and speed bands, and run 5's
+  speed's step, replaced by one band about the kept cell's median motion, its radius where 256 equal-area rings (d²
+  compared, no root) stop scoring two roots above the field's level; run 5's parallax read after. A check on the
+  nineteen cones already seen. Twelve of nineteen clusters pass all four tests and recovery reaches 90% in 15, the slow
+  (NGC 6633 97.69%, NGC 1662, NGC 1980) and the near and wide (IC 2602 97.00%, Coma 92.73%, HSC 2636) among them. M67 is
+  newly killed: the field's scale d50 fell inside the cluster and the band, 0.30 mas/yr, cut 190 members. What is left
+  no motion band mends: groups sharing a cluster's distance and motion (NGC 1980's purity 26.36%, Orion's young stars;
+  HSC 2636, HSC 2907, NGC 2451B) and Collinder 69's chance cell. A reproduction where it holds (membership from motion
+  and parallax); the contrast in rings, cells and slots is the reading. Runs §50. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
