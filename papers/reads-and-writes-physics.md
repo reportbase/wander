@@ -2748,7 +2748,11 @@ Var/mean reaches 0.9 only at 10⁵. The series' own picture, the sweep's slot me
 K = (π/2)√X, does not place the switch (the one crossing is at 39 √X), and the lower-order term read at K ≤ 1,024 has
 it saturate too soon. With the inert primes' lump at angle 0 taken out, the primes sit at about 0.8 of chance in cells
 13 to 52 times finer than √X, where the conjecture's leading form is already 1: recorded where it fell, a slow climb
-or a floor, for more bits at small X to settle.
+or a floor, for more bits at small X to settle. It is a floor (GPD run 6): with 20-bit words the primes sit at 0.84 of
+chance at 10⁷ from K = 20,000 to 350,000, while each window still holds two primes or more, and reach 1 only where a
+window holds at most one prime and the ratio must be 1 − m. The shortfall shrinks with X (about 0.24, 0.21, 0.16 at
+10⁵, 10⁶, 10⁷), and times ln X it is about the primes' share of the lattice's points: the lattice's local order kept at
+the primes' density is the candidate, a lower-order term going as 1/ln X, measured and not yet tested.
 
 ### 13.2 The seams found
 

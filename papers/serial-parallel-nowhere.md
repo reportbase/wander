@@ -8968,7 +8968,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - A reading, not tested (R1599): the deficit times ln X is 2.5 to 2.9, the primes' share of the lattice's primitive
     points, so the lattice's local order kept at the primes' density is a candidate, rising to 1 as 1/ln X, a
     lower-order term not against RW's conjecture. A thinned lattice at the same depth would test it.
-  A reproduction where it reproduces; the shelf measured, not explained. No new rule.
+  A reproduction where it reproduces; the shelf measured, not explained. No new rule. Carried out 17 Dec (Tom: "Update
+  the papers and essays and merge"): runs §56, part 1, the physics paper §13.1, essay 42 §7, the README and
+  `essays.html`.
 - **BLC run 4** (17 Dec 2026; Tom: "Run BLC run 4"; `runs/blc/blc4.py`, `run4.txt`). The Pleiades, Praesepe and α Persei
   none killed; IC 2391 KE2 to KE4 killed, NGC 2516 KE2, IC 2602 and Coma Berenices all four. Its prediction written
   after run 3, not blind on any: the first read a contrast, the word's cell kept by (n − m)/√(n + m), m the median of
