@@ -9222,6 +9222,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   no motion band mends: groups sharing a cluster's distance and motion (NGC 1980's purity 26.36%, Orion's young stars;
   HSC 2636, HSC 2907, NGC 2451B) and Collinder 69's chance cell. A reproduction where it holds (membership from motion
   and parallax); the contrast in rings, cells and slots is the reading. Runs §50. No new rule.
+- **Part 1: the two laws as Haar measures** (17 Dec 2026; Tom: "write the Haar identification into part 1", after
+  CUB). A paragraph after "The Cauchy as a number system": the turn's Cauchy and the scale's dx/x are the Haar measures
+  of the circle and the ray, the two one-dimensional groups multiplication acts on (Haar 1933); Hecke's torus is their
+  product over a field's places modulo units (Hecke 1918, 1920; Tate 1950), measured by the dial on Z[i], Z[ω], Z[√−5]
+  (circle), Z[√2] (ray) and Z[∛2] (both, in one word). Why squaring keeps both laws, why they do not lean on each other
+  and why the read's route and the writer's agree follow, each classical. Not new (R1650), the premise moved not removed
+  (R1645), nothing said of observation; the words' exactness counted as two routes, one result, the laws as a
+  reproduction, the identification as the reason the routes agree. Hecke and Tate added to part 1's references. No new
+  rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
