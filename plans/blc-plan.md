@@ -1,44 +1,36 @@
 
 
-- **Run 9, the motion band sized by the cluster's own spread** (17 Dec 2026; `runs/blc/blc9.py`, `runs/blc/run9.txt`).
-  **14 of 76 killed against 15 predicted; 73 of the 76 as written, 3 not: KH2j and KH2m predicted killed and not,
-  KH2h (M67) killed and not predicted.** No new fetch.
-  - | Cluster | J, D (mas/yr) | Recovery | Purity | 4.74·|μ|/ϖ (HR) | Killed |
-    | --- | --- | --- | --- | --- | --- |
-    | Pleiades | 4, 5.79 | 100% | 97.30% | 31.89 (31.89) | none |
-    | Praesepe | 5, 4.90 | 100% | 97.99% | 33.43 (33.50) | none |
-    | α Persei | 5, 4.60 | 100% | 93.67% | 28.32 (28.28) | none |
-    | IC 2602 | 12, 3.08 | 97.00% | 93.35% | 14.92 (14.89) | none |
-    | IC 2391 | 5, 3.95 | 100% | 93.55% | 24.39 (24.34) | none |
-    | NGC 2516 | 15, 1.64 | 100% | 97.52% | 23.73 (23.72) | none |
-    | Coma Berenices | 4, 1.68 | 92.73% | 99.16% | 6.15 (6.09) | none |
-    | Blanco 1 | 3, 1.99 | 100% | 99.30% | 21.20 (21.17) | none |
-    | NGC 2547 | 4, 0.80 | 99.66% | 97.73% | 17.60 (17.68) | none |
-    | NGC 3532 | 15, 1.30 | 100% | 96.83% | 26.44 (26.44) | none |
-    | NGC 2682 (M67) | 35, 0.30 | 73.39% | 99.72% | 46.68 (46.75) | KH2 |
-    | Ruprecht 147 | 2, 2.03 | 99.39% | 93.33% | 38.71 (38.63) | none |
-    | NGC 6633 | 8, 0.85 | 97.69% | 96.41% | 4.15 (4.05) | none |
-    | Collinder 69 | 1, 2.18 | 0% | none kept | — (4.51) | KH2 to KH4 |
-    | NGC 1662 | 6, 0.74 | 97.16% | 98.61% | 4.41 (4.43) | KH1 |
-    | NGC 1980 | 28, 0.67 | 95.40% | 26.36% | 2.45 (2.46) | KH3 |
-    | NGC 2451A | 14, 1.93 | 0% | 0% | 18.49 (23.71) | all four |
-    | HSC 2907 | 27, 7.44 | 51.94% | 11.76% | 17.63 (18.02) | KH1 to KH3 |
-    | HSC 2636 | 5, 3.74 | 95.02% | 59.66% | 20.63 (20.57) | KH3 |
-  - **Parts (1), (3) and (5) held; (2) and (4) killed in one kill each.** The H1 outcomes are run 8's. IC 2602 (97.00%),
-    Coma (92.73%) and HSC 2636 (95.02%) now pass 90%, HSC 2636's purity 59.66% as written. Of the slow three all pass
-    90%: NGC 1662 as predicted, NGC 6633 (97.69%, purity 96.41%) and NGC 1980 (95.40%) against it; NGC 1980's purity is
-    26.36%, 869 non-members at its distance and motion, Orion's young stars.
-  - **M67, the one new kill.** M67's cone is small (0.78°) at b = +32°, and the cluster is most of its inner stars at
-    their distance: d50, meant as the field's scale, falls inside the cluster (0.81 mas/yr), the field's level F is 0,
-    and the rings stop at the 35th, D = 0.30 mas/yr, where the members' own spread (errors near 0.1 to 0.2 mas/yr at G
-    near 18, 837 pc) runs past it: 190 members outside D. The strain written before expected a rich cluster's band to
-    run wide; here d50 set it narrow.
-  - **HSC 2907.** The first read keeps the neighbouring group's cell, as in run 8; its band (7.44 mas/yr, both groups'
-    scale) and the parallax's re-pivot (7.19 mas) take in 147 of HSC 2907's 283 members among 1,250 stars.
-  - **What it shows.** With the motion band read from the cluster's own rings, twelve of nineteen clusters pass all four
-    tests, and recovery reaches 90% in 15 of 19, slow clusters and near, wide ones included; the motion's spread was
-    the limit run 8 named. What is left is what no motion band can mend: a cone where another group shares the
-    cluster's distance and motion (NGC 1980's Orion stars, HSC 2636's and HSC 2907's Sco-Cen neighbours, NGC 2451B), a
-    first read that keeps a chance cell (Collinder 69), and a scale meant as the field's that the cluster itself sets
-    (M67). A reproduction where it holds (membership from motion and parallax, as Hunt & Reffert's); the contrast in
-    rings, cells and slots is the reading. No fix is proposed here.
+- **Run 10's prediction, run 9's route frozen and run blind** (written 17 Dec 2026 after run 9 and before any star of
+  its cones was fetched; Tom: "Write the blind run plan and run it"). Run 9's route (`route9` in `runs/blc/blc9.py`)
+  taken unchanged, by its text, on six clusters no run has seen.
+  - **The clusters, by a rule set before looking at any star.** From Hunt & Reffert's cluster table (the rows with ϖ >
+    2 mas, sha256 fbed5df8…, as run 7's): open clusters (type o) with N ≥ 150, |b| ≥ 5°, 2 < ϖ < 5 mas (cones under
+    3.4°, fetched in hours, not days), not among the nineteen; the six richest. Sixty-seven rows qualify. Cones as
+    before, 5° × ϖ_HR/7.361, G < 18, each strip checked against the archive's count and kept as it comes
+    (`runs/blc/fetch10.py`, fetch7's).
+
+  | Cluster | Centre (RA, Dec) | b | Radius | HR mean (μα*, μδ) | HR ϖ | 4.74·|μ|/ϖ | HR N |
+  | --- | --- | --- | --- | --- | --- | --- | --- |
+  | NGC 1039 (M34) | 40.548°, +42.722° | −15.6° | 1.36° | (+0.652, −5.791) | 2.003 | 13.80 km/s | 1,095 |
+  | Alessi 34 | 120.062°, −50.655° | −10.7° | 1.39° | (−5.010, +5.743) | 2.045 | 17.62 km/s | 857 |
+  | BH 164 | 222.323°, −66.392° | −6.2° | 1.61° | (−7.437, −10.696) | 2.375 | 26.08 km/s | 819 |
+  | IC 4756 | 279.627°, +5.437° | +5.3° | 1.43° | (+1.284, −4.968) | 2.108 | 11.53 km/s | 718 |
+  | Mamajek 4 | 276.371°, −50.637° | −16.8° | 1.51° | (+3.659, −21.670) | 2.219 | 47.13 km/s | 655 |
+  | NGC 2451B | 116.176°, −37.942° | −6.8° | 1.82° | (−9.400, +4.744) | 2.676 | 18.61 km/s | 615 |
+
+  - **I1 to I4**, for each: as H1 to H4 (the kept fine bearing slot within one of HR's; recovery of HR members above
+    probability 0.5 at least 90%; purity against HR at least 90%; the median 4.74·|μ|/ϖ of the selected with ϖ/σ_ϖ >
+    10 within 1 km/s of the reference).
+  - **Kills:** KI1x to KI4x, x = t (NGC 1039), u (Alessi 34), v (BH 164), w (IC 4756), x (Mamajek 4), y (NGC 2451B):
+    24 in all.
+  - **Prediction: none of the 24 killed.** Each is rich (615 to 1,095 members), off the plane, and moves at 5.1 to 22
+    mas/yr; run 9 found every cluster whose first read kept its own cell, at 92.7% recovery or more, but M67. None of
+    the six is slow as Collinder 69 or NGC 1980, or shares its cone with a group at its distance as run 9's losses
+    did, so far as the table shows: NGC 2451A lies in NGC 2451B's cone but at twice its parallax, outside the parallax
+    bound.
+  - **Expected strains, written before (not kills).** NGC 1039 is the richest of all twenty-five: as M67, it may be
+    most of the inner stars at its distance, set d50 inside itself and cut its band narrow (KI2t). IC 4756 lies at b =
+    +5.3° toward l = 36°, a dense field, and moves at 5.1 mas/yr, NGC 6633's neighbour on the sky (purity, KI3w).
+    NGC 2451A, near and spread over B's cone, may take B's first read as B took A's (KI1y). Alessi 34 and BH 164 lie
+    in the southern Milky Way's crowded fields at b = −10.7° and −6.2°.
+  - **Reported:** as run 9's.
