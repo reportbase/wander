@@ -106,3 +106,37 @@ pulled). The run's piece is the measured line, on one field's real contaminants,
 and where the order does.
 
 ## Runs
+
+- **Run 1** (17 Dec 2026; `runs/dsv/dsv.py`, `runs/dsv/run1.txt`). **DK1, DK2 and DK3 killed; D4 held.**
+  - **The data.** `stars` with Target, o_Target, Mmb, `<HV>`, `e_<HV>` (sha256 `cd1a71c3145b4dc05309ee9068f498d6667f369fa624f929965a27b69780f6e9`)
+    and `tables` with Target, HJD, HV, e_HV, Mmb (sha256 `524ea430fd7b1fab7c6ba96a5e8156139902cce2ad26546d8cdc0f2425f22e72`).
+  - **A slip, recorded.** The script's first execution kept only member stars with an `e_<HV>`, and the catalogue gives
+    none for a star seen once, so it took 219, 411, 233 and 182 stars, not the rule's 746, 2,279, 1,349 and 397. Its
+    output is kept as `runs/dsv/run1-slip.txt`. The code was brought to rule 1 (a star seen once takes its one epoch's
+    error) and run again; that is run 1. Nothing in the plan was changed. The verdicts are the same on both but for DK3,
+    which the slip's output would have passed.
+  - **The reference.** T is 6.46 (Carina), 10.01 (Fornax), 8.78 (Sculptor) and 6.83 (Sextans), against Walker's
+    published 6.6, 11.7, 9.2 and 7.9. The published values come from fuller models than one Gaussian on the members;
+    Fornax and Sextans sit 14% below them.
+  - **D4 held.** The read's σ on each full clean sample is within +2.1%, +3.1%, −0.8% and +0.8% of T.
+  - **DK1 killed.** On the clean subsamples the likelihood wins everywhere (R 3.14, 1.63, 1.72, 2.72), but Carina and
+    Sextans lie above both their bands (honest to 2.59 and 2.10). There the read is biased low (−10% and −17%): taking
+    the errors off by their median square fails where the errors are large against σ and vary from star to star.
+  - **DK2 killed.** In the window R is 0.88 (Carina), 1.14 (Fornax), 1.25 (Sculptor) and 0.73 (Sextans): the read wins
+    in two. The window's foreground share is 0.083, 0.017, 0.027 and 0.094, so the read wins where about a tenth of the
+    window is foreground and loses where a fiftieth is, as the bands said it would.
+  - **DK3 killed, by 0.001.** The likelihood's median bias in the window is +73%, +19%, +8% and +66% (above +15% in
+    three, as predicted); the read's is +10%, +10%, −8.2% and +7%. Sculptor's read is off by 0.082 against the
+    likelihood's 0.081.
+  - **Reported.** With 50 stars a subsample the read wins in three windows of four (R 0.43, 0.92, 1.01, 0.44); with 15
+    it wins in none (1.31, 1.27, 1.60, 1.34). The likelihood's bias in the windows hardly moves with the sample's size
+    (+66% to +78% in Carina and Sextans); the read's stays within ±15%.
+  - **What it shows.** With a tenth of the window foreground, the plain likelihood puts a dwarf galaxy's dispersion
+    about 70% high, the quartiles within about 10%, and from 25 or 50 stars the quartiles are nearer. With a fiftieth,
+    the likelihood is pulled by a fifth and is still nearer. On clean members the likelihood wins by more than the
+    bands allowed, through the quartiles' crude error correction. So the line between the routes is the contamination's
+    share, near the 5% to 10% the simulation put it at; the predictions overreached in calling it for three galaxies of
+    four, and in the read's bias in Sculptor.
+  - A reproduction: the quartiles' robustness and the likelihood's breakdown under contamination are classical (Tukey
+    1960; Huber 1964), and the field's mixture models exist because of it. The run measures the line on one survey's
+    real foreground.

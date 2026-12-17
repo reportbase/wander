@@ -9125,6 +9125,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Henrion and Fischhoff, Bailey); the split by field is the run's piece, on 20 planets.
   Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §60, part 1, the physics paper §13.1
   and §13.2, essay 42 §7, the README and `essays.html`.
+- **DSV run 1** (17 Dec 2026; Tom: "yes", to "plan and run the dwarf-galaxy dispersion test"; `plans/dsv-plan.md`,
+  `runs/dsv/`). A dwarf spheroidal's velocity dispersion from 25 single-epoch stars, by the quartiles (the read: no sum,
+  no declared tails) and by the plain Gaussian likelihood (every quoted error declared), scored against the likelihood
+  on the field's clean members (Walker et al. 2009, four galaxies); bands simulated first (R1668). D4 held (the routes
+  agree on the full clean samples within 3%). DK1, DK2, DK3 killed: on clean members the likelihood wins by more than
+  the bands allowed (the quartiles' error correction crude); in a ±50 km/s window the read wins where about a tenth is
+  foreground (Carina, Sextans: the likelihood +73% and +66% high, the read +10% and +7%) and loses where a fiftieth is
+  (Fornax, Sculptor); the read's bias above the likelihood's in Sculptor by 0.001. A slip recorded: the first execution
+  dropped single-epoch members; brought to the plan's rule and run again, the plan unchanged. A reproduction (Tukey,
+  Huber); the line, near 5 to 10% contamination, measured on real foreground.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
