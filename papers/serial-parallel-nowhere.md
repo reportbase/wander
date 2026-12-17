@@ -9342,6 +9342,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   cavity would reproduce the Airy function, textbook optics, not the framing; the thesis's content is the exact identity
   (the Airy function the stage's heat ratio, finesse as K, step and reach tied by 1 + (2𝓕/π)²). Lesson for plans: read
   the data's paper for its setup before writing predictions, not only its files. No new rule.
+- **Stock-take 2** (17 Dec 2026; Tom: "Yes, write the second stock-take"; `plans/stock-take-2-dec-2026.md`). After EXM,
+  DSV, EIS, CLS, RQF, CUB, TRC, GCP, OCB, BLC runs 7 to 12, CCV and FPK. The second stretch confirms the first
+  stock-take's three conditions (a declaration the carried route cannot check, contamination, the arithmetic) and adds
+  nothing outside them: the read won in GCP, CCV, EXM's tail and DSV with foreground; matched in the five rings and BLC;
+  lost or paid in EXM's core, DSV's clean members, OCB, BLC's edges, CCV's width, FPK and TRC's cost. Kind # empty, and
+  by R1652 expected to stay so. Each open question of the core scored on whether a test could decide it: what sets K,
+  energy not at a point, how much of V is counted, and facts relative to an observer have no data test that is not the
+  play's physics reproduced; they are readings, to be marked so. Assessment: the data side has reached diminishing
+  returns for the thesis; the effort is better spent on part 1 and §13, written around K against N geometry and the
+  three conditions; one construction worth doing, the standpoint reads on Frauchiger–Renner. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
