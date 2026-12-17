@@ -9299,6 +9299,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   12 set the band three ways, each mending what the last broke. Across runs 2 to 12 the first read keeps the asked
   cluster's cell or its neighbour in 33 of 37, and with run 11's rule recovery reaches 90% in 28 of 31; purity against
   HR follows from none of the three. Runs §50. No new rule.
+- **BLC closed** (17 Dec 2026; Tom: "yes", to "Should I write the BLC closing entry?"). Twelve runs, thirty-seven
+  clusters, five blind sets each fetched after its prediction was committed. Reproduced from slopes, medians and
+  contrasts, with no mean, total or angle in the route: the asked cluster found (its cell or the one beside it in 33 of
+  37) and its members recovered (90% or more in 28 of 31 with run 11's band). Not reproduced: Hunt & Reffert's edges,
+  purity at 90% in 15 to 19 of 31 under three band rules, the stars taken in field. The first read answers what stands
+  out most in the cone, not which cluster was named, and fails where a richer group shares it. A reproduction on finding
+  and recovery; no claim on membership at the edges. No further run under BLC. Runs §50. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

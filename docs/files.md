@@ -1858,3 +1858,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   (s, `sb`, `Bj`); part A on the thirty-one seen (kills KN), part B on the six (KO), sha256 in `SHA12`;
   `BLC12_ONLY=<letters>`. Part A 24 of 124 killed against 17 predicted, part B 8 of 24 against 1. `run12.txt`. Plan,
   runs §50 ("runs 1 to 12"), SPN "BLC run 12", part 1's status row.
+  17 Dec 2026 (Tom: "yes", to writing the BLC closing entry): BLC closed after run 12. The plan's last entry, "BLC
+  closed", says what was reproduced (clusters found, 33 of 37; members recovered, 28 of 31) and what was not (Hunt &
+  Reffert's edges); runs §50's last bullet, SPN "BLC closed", part 1's status row. No further run under the code.
