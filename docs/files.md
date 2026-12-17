@@ -1646,7 +1646,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   stars with Bailer-Jones et al.'s distances (`fetch.txt`); `common.py` is the selection, the truth each cluster's median
   parallax of its members at G < 17, the test set those at G ≥ 17; `bands.py` the bands with a shared scale (R1668,
   `bands.txt`); `ocb.py` the run (`run1.txt`). Run 1: the read held (O1 to O3); the carried interval covered 74% to 79%
-  in the disc, killing O4, and Pismis 2 killed O5. SPN "OCB run 1". No page.
+  in the disc, killing O4, and Pismis 2 killed O5. SPN "OCB run 1". No page. Carried out 17 Dec 2026 (Tom: "yes", to updating the papers and essays): runs §67, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - `plans/gcp-plan.md`, `runs/gcp/` (17 Dec 2026; Tom: "plan and run the parallax test", "use the globular clusters"):
   GCP, one star's parallax in every globular cluster. `fetch.py` takes Harris's and Vasiliev and Baumgardt's tables
   from the CfA mirror and each cluster's Gaia DR3 stars, joined to Bailer-Jones et al.'s distances, in parts of 20,000
