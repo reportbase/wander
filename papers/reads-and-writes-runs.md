@@ -1270,7 +1270,7 @@ first.
   - The brightest stars read about 1% far, as v_r shifts of a few tenths of a km/s would make them.
   - A reproduction (the convergent-point method).
 
-## 50. The Pleiades route, frozen, run blind on new clusters (BLC runs 1 to 7)
+## 50. The Pleiades route, frozen, run blind on new clusters (BLC runs 1 to 8)
 
 `plans/blc-plan.md`, `runs/blc/fetch.py`, `runs/blc/blc.py`, `runs/blc/run1.txt`; SPN "BLC run 1". Predictions first,
 written before the stars were fetched.
@@ -1352,6 +1352,16 @@ written before the stars were fetched.
   - Lost to a second cluster in the cone: NGC 2451A to NGC 2451B; HSC 2907 to a cell with the numbers of M4 (0.50 mas,
     22.9 mas/yr, 203 km/s); IC 2602 to an unnamed group. Collinder 69's kept cell is chance, at the speed's top slot.
   - The first read became a finder of clusters, not of the cluster asked: the route holds nothing of which is asked.
+- Run 8, the first read held to the cone's centre (Tom: "yes priceed"): **19 of 76 killed against 14 predicted; 69 of
+  76 as written.** `runs/blc/blc8.py`, `run8.txt`.
+  - Run 7's route with its first read over the stars within half the cone's radius of its centre; the candidates over
+    the whole cone. A check: all nineteen cones seen before.
+  - The nine found stay found; IC 2602 and NGC 2547 now found at HR members' own cell (NGC 2547 97.31% and 96.81%; IC
+    2602 96.41% pure, 68.00% recovered, 96 members outside the bearing slots); M4's cell gone from HSC 2907's read.
+  - Still lost: NGC 2451A to NGC 2451B, which lies over it on the sky; HSC 2907 to another group at its distance and
+    motion; Collinder 69 to a chance cell.
+  - The first read keeps the cluster's cell or the one beside it in 16 of 19 cones; what is lost now is lost at the
+    bands after it, too narrow for near, wide clusters and for slow ones.
 
 ## 51. The parallax index on an endless stream (ENS runs 1 to 4)
 

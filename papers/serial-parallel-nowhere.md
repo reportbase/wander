@@ -9186,6 +9186,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   is chance, at the speed's top slot. The first read became a finder of clusters, not of the cluster asked: the route
   holds nothing of which is asked. A reproduction where it holds (membership from motion and parallax, as Hunt &
   Reffert's 5D clustering); the contrast as the beam's tilt is the reading. Runs §50. No new rule.
+- **BLC run 8, the first read held to the cone's centre** (17 Dec 2026; Tom: "yes priceed", to "Write run 8 with the
+  target's own position in the first read?"; `runs/blc/blc8.py`, `run8.txt`). 19 of 76 kills against 14 predicted; 69 of
+  the 76 as written. Run 7's route with its first read over the stars within half the cone's radius of its centre, the
+  cluster asked being at the centre; a check on the nineteen cones already seen. The nine found stay found; IC 2602 and
+  NGC 2547 are found at HR members' own cell (NGC 2547 97.31% recovery and 96.81% purity; IC 2602 96.41% purity, 68.00%
+  recovery, 96 members outside ±2 bearing slots); M4's cell leaves HSC 2907's read, but another group at its distance
+  and motion takes it; NGC 2451A stays lost to NGC 2451B, which lies over it on the sky; Collinder 69 to a chance cell.
+  The first read keeps the cluster's cell or the one beside it in 16 of 19 cones, recovery reaches 90% in 10: what is
+  lost now is lost at the bands after the first read, fixed in slots, too narrow for near clusters wide on the sky and
+  for slow ones. The centred read is the question's place put into the read, not found by it. A reproduction where it
+  holds. Runs §50. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

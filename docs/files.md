@@ -1793,3 +1793,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   and writes no `run7.txt`. 27 of 76 killed, 23 against the prediction: the three-part read finds clusters, not the one
   asked (NGC 2451B, M4's numbers). `run7.txt`. Plan, runs §50 ("runs 1 to 7"), SPN "BLC run 7", part 1's sentence and
   status row.
+  17 Dec 2026 (Tom: "yes priceed"): BLC run 8, the first read held to the cone's centre. The prediction (KH1x to KH4x on
+  the nineteen, 76; a check, the cones all seen, with run 7's kept cells' positions read beforehand) committed before
+  the script ran. `runs/blc/blc8.py` is `blc7.py` with `route8(X, Y, plx, inr)`, its word and contrast over the stars
+  within R/2 of the cone's centre (`CEN`, parsed from the fetch scripts, 19 cones), the candidates over the whole cone,
+  run 5's route after (`TAIL` asserted in both files); `BLC8_ONLY=<letters>` runs some and writes no `run8.txt`. 19 of
+  76 killed against 14 predicted. `run8.txt`. Plan, runs §50 ("runs 1 to 8"), SPN "BLC run 8", part 1's sentence and
+  status row.
