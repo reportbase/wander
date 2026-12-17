@@ -9251,7 +9251,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   of 27). The kill is the band's: each cluster's error scale drawn on its own in [1.0, 1.3] pooled to a narrow band about
   1.15, while the faintest stars' errors are nearer their stated size (scale 1.08); the read covered more, not less.
   47 Tuc's download came back cut short twice with no error; each part is now checked against its own COUNT. A
-  reproduction (Neyman 1937; Bailer-Jones et al. 2021's caveat); kind Q. No new rule.
+  reproduction (Neyman 1937; Bailer-Jones et al. 2021's caveat); kind Q. No new rule. Carried out 17 Dec 2026 (Tom:
+  "yes", to updating the papers and essays): runs §66, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the
+  README and `essays.html`.
 - **BLC run 11, the band's edge read from the cumulative excess** (17 Dec 2026; Tom: "Write the run 11 plan and run it";
   `runs/blc/fetch11.py`, `blc11.py`, `run11.txt`). Part A, the twenty-five clusters of runs 2 to 10 (not evidence: the
   rule was written after them), 19 of 100 killed against 15 predicted, every predicted kill made; part B, six blind

@@ -1801,3 +1801,29 @@ Predictions first; the bands from the count by residue alone, with the triples' 
 - A reproduction (Hecke 1918, 1920; Dirichlet's unit; the splitting law). The reading: the quadratic fields gave the
   series' two laws one at a time, the imaginary the turn's and the real the scale's; here they are the two halves of
   one prime's word.
+
+## 66. One star's parallax in every globular cluster (GCP run 1)
+
+`plans/gcp-plan.md`, `runs/gcp/fetch.py`, `fetch.txt`, `common.py`, `bands.py`, `bands.txt`, `gcp.py`, `run1.txt`; SPN
+"GCP run 1". SPX's two clusters widened to every globular cluster at |b| ≥ 15° that passes the selection; predictions
+first, the bands from the stars' errors and the clusters' distances alone (R1668).
+
+- Run 1 (17 Dec 2026, Tom: "plan and run the parallax test", then "use the globular clusters"): **G1 killed at f ≥ 5;
+  G2 to G5 held.**
+  - 32 clusters, 175,368 Gaia DR3 members by position and proper motion, never by parallax; the truth Harris's
+    distances, made before Gaia; Lindegren et al.'s zero point for 166,846.
+  - The read's interval, ϖ ± 1.1σ through the exchange, holds the truth for 66.6%, 67.3%, 67.9% and 69.3% in the
+    bins f = σ/ϖ_ref of [0.5, 1), [1, 2), [2, 5) and [5, ∞); it reaches ∞ for 41%, 65%, 75% and 81%, in its bands; its
+    misses at f ≥ 1 are 49.6% too near, in its band.
+  - G1's kill: 69.3% at f ≥ 5 against a band up to 68.4%, the read covering more, not less (72.9% for errors exactly as
+    stated). The band drew each cluster's error scale on its own in [1.0, 1.3], so pooled over 32 clusters it sat near
+    1.15; the faintest stars' errors are nearer their stated size (1.08). The band's narrowness, found by the kill.
+  - Bailer-Jones et al.'s interval holds the truth for 63.5%, 51.6%, 28.6% and 6.7%; 94% to 99.9% of its misses at
+    f ≥ 1 short; short in every one of the 27 clusters at 6 kpc or more (99.5% to 100%), the other way in the nearest
+    (NGC 6121, 2.2 kpc, 7.5% short).
+  - Reported: 47,138 members with ϖ ≤ 0, given a median 3.94 kpc by the prior where their clusters' median is 7.30.
+  - A download cut short with no error (47 Tuc, twice) and refetched in parts checked against their own counts.
+- A reproduction (Neyman 1937; Bailer-Jones et al. 2021's caveat). The reading: an interval that declares nothing keeps
+  its rate at every f and its misses even; one that needs a declared prior to be finite holds the truth for one star in
+  fifteen at f ≥ 5, missing toward its prior. Kind Q.
+

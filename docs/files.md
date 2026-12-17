@@ -1648,6 +1648,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   selection and the zero point; `bands.py` sizes the bands from σ_ϖ and ϖ_ref alone (R1668, `bands.txt`); `gcp.py` is
   the run (`run1.txt`). Run 1: G1 killed at f ≥ 5 by the band's narrowness (the read covered more), G2 to G5 held; the
   carried interval covers 6.7% at f ≥ 5, missing short. SPN "GCP run 1". No page.
+  Carried out 17 Dec 2026 (Tom: "yes", to updating the papers and essays): runs §66, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - `plans/cub-plan.md`, `runs/cub/` (17 Dec 2026; Tom: "proceed per your suggestions"): CUB, the dial on Z[∛2], a
   word of two parts, a scale U and an angle Φ, each 10 bits in integers. `bands.py` sizes the bands from the count by
   residue, with the triples' constraint (R1668, `bands.txt`); `cub.py` (about 20 minutes, four processes) finds every
