@@ -2762,7 +2762,13 @@ long range, Rudnick and Waxman's through the Hecke zeros, and the floor at short
 al.'s lower-order term (arXiv:1901.07386: flat in K for √X < K < X, a constant over log X) and is reproduced
 elsewhere by sieve models (joe-meyer/primes-research, unrefereed, the same plateau at 10⁸ to 10¹⁰): a prime has no
 small factor, a condition set by congruences on the lattice, so which points are kept is tied to where they sit. The
-floor is known; the runs reproduce it with exact words and add the control. The series' own geometric guess at the switch, the
+floor is known; the runs reproduce it with exact words and add the control. And the sieve is measured (GPD run 8):
+take the lattice, remove the points whose norm has a prime factor up to z, thin the rest at random to the primes'
+density, and the floor appears. The even norms alone close a quarter of the gap; with 5, half to two thirds; the
+primes to 100 close 90 to 97 per cent (0.849 against the primes' 0.845 at 10⁷). Past the small primes, which survivors
+are prime acts as chance. Every piece of the GPD line is known, and the series' route reproduces each with exact
+integer words and no π: the stage the fairness (Hecke), the zeros the long-range rigidity (Rudnick and Waxman), the
+small primes' congruences the short-range floor. The series' own geometric guess at the switch, the
 edge picture, was killed: the stage stops at the fairness.
 
 ### 13.2 The seams found

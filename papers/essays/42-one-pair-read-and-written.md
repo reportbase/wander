@@ -323,6 +323,10 @@ whole-number points, a hint that the primes keep a share of the grid's own order
 points at random, at exactly the primes' rate, and they are nearly as uneven as raisins; and no way of picking points
 one at a time, from any grid at all, can be as even as the primes are. The primes keep apart from one another in
 direction because they are prime. The slots are fair because of the stage; the extra evenness is the arithmetic's own.
+And it is the smallest arithmetic that does it. Strike out of the grid every point whose sum of squares is even, then
+every one divisible by 5, then by the primes up to a hundred, and pick at random among what is left: the evenness comes
+back, nearly all of it, before a single larger prime is asked about. A prime is a number that passes every small test,
+and each small test, drawn on the grid, is a pattern of where points may stand.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:

@@ -1525,8 +1525,17 @@ Predictions first.
     mechanism is the sieve: a prime has no small factor, a condition of congruences on the lattice that ties which
     points are kept to where they sit.
   - V2 was killed by a band set without the draws' own noise (0.006 at the floor points, 0.037 at K = 64).
+- **Run 8** (17 Dec 2026, Tom: "plan and run the sieve test"): **none killed**.
+  - The primitive lattice to 10⁷, its norms with a prime factor ≤ z removed (a prime norm kept), then thinned at random
+    to the primes' count and profile. At z = √X the survivors are exactly the primes.
+  - The sieve makes the floor. At 10⁷ (K = 262,144): no sieve 0.969, the even norms removed 0.938, with 5 0.891, the
+    primes to 100 0.849, to 1,000 0.846, the primes 0.845. The primes to 100 close 90 to 97 per cent of the gap at every
+    X; past them, which survivors are prime acts as chance.
+  - The test at z = 1,000 was a real one only at 10⁷ (below it z ≥ √X), and z = 10 met its line at 10⁶ (0.50).
+  - The short-range evenness is local arithmetic: each small congruence on a² + b² is a pattern on the lattice.
 - What the runs separate: the stage, equal-heat slots, gives the fairness (Hecke: the primes' slopes are Cauchy); the
-  play, which integers are prime, gives everything beyond it. The series' one geometric prediction, the edge picture,
-  was killed (run 5).
+  play, which integers are prime, gives everything beyond it: the long-range rigidity through the Hecke zeros (RW,
+  runs 2 to 4), the short-range floor through the small primes' sieve (runs 6 to 8, Chen et al.'s form). The series'
+  one geometric prediction, the edge picture, was killed (run 5).
 - A reproduction (Fermat; Hecke 1918; Rudnick and Waxman 2019). The lower-order term is measured, not explained, and
   kept (R1599).

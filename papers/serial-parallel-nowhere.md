@@ -9032,7 +9032,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Past the small primes, which survivors are prime acts as chance. The short-range evenness is local arithmetic: each
   congruence on a² + b² is a pattern on the lattice. The mechanism named after run 7, measured. A reproduction. The GPD
   line in one place: the stage the fairness (Hecke), the zeros the long-range rigidity (RW), the small primes' sieve
-  the short-range floor (Chen et al.'s form). No new rule.
+  the short-range floor (Chen et al.'s form). No new rule. Carried out 17 Dec (Tom: "Update the papers and essays and
+  merge"): runs §56, part 1, the physics paper §13.1, essay 42 §7, the README and `essays.html`.
 - **BLC run 6, the blind run** (17 Dec 2026; Tom: "Write the blind run plan and run it"; `runs/blc/fetch6.py`,
   `blc6.py`, `run6.txt`). As predicted on all 24 kills: none killed on Blanco 1, NGC 2547, NGC 3532, NGC 2682 and
   Ruprecht 147; NGC 6633 all four killed. Run 5's route frozen and taken unchanged, on six clusters chosen from Hunt &
