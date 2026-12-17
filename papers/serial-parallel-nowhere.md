@@ -9045,6 +9045,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   cluster's cell does not stand above the field's chance. A reproduction (membership from proper motion and parallax);
   every read that chooses a place a contrast, the beam's tilt times the root of the load, and every band about a moved
   pivot, is the reading. Runs §50. No new rule.
+- **BLC run 7, motion and distance read together** (17 Dec 2026; Tom: "Write the run 7 plan and run it";
+  `runs/blc/fetch7.py`, `blc7.py`, `run7.txt`). 27 of 76 kills, 23 against the prediction. The first read made a word of
+  three parts, bearing, speed and parallax (128 × 64 × 64 cells), each against its ring, the parallax then bounded by
+  the kept cell's slot ±2, run 5's route after; on the thirteen clusters and six new ones chosen from Hunt & Reffert's
+  table by a rule set before looking (three slow, three near). Nine of the ten found stay found; NGC 2547 is lost to
+  another group in its cone. Where motion alone failed, the three-part read finds the cluster's own cell or the one
+  beside it: Coma (purity 98.99%, recovery 78.18%), NGC 6633, NGC 1662, NGC 1980, HSC 2636; the slow four lose recovery
+  at run 5's bands, as written. Four cones are lost to a second cluster that stands higher: NGC 2451A to NGC 2451B
+  (written before as a strain), HSC 2907 to a cell with the numbers of the globular cluster M4 (0.50 mas, 22.9 mas/yr,
+  203 km/s; not checked against a member list), IC 2602 and NGC 2547 to groups not identified; Collinder 69's kept cell
+  is chance, at the speed's top slot. The first read became a finder of clusters, not of the cluster asked: the route
+  holds nothing of which is asked. A reproduction where it holds (membership from motion and parallax, as Hunt &
+  Reffert's 5D clustering); the contrast as the beam's tilt is the reading. Runs §50. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

@@ -57,7 +57,9 @@ SHA7 = {"col69-gaia.csv": "9c0e1930df7a81d39906504e87cdfa1a7595a97743a9f48efea62
         "ngc2451a-gaia.csv": "c295ff9e37df284a3a277695adeae9d9ddbbadaa7c3f687fc0506ecab4f5525e",
         "ngc2451a-hr.tsv": "3ea29f1704838843a50a2384efcda68bcd259ad60abd5700cfcb2657f6bcb42b",
         "hsc2907-gaia.csv": "b5a58313bfa0ba364f8ecfe7c446823b25398b6d2ad864da4891c047cda25f75",
-        "hsc2907-hr.tsv": "a886c7ad45c42f3a62ab2243ecdf096269cb6870be21fa5d5fe14c1256b4c955"}   # runs/blc/fetch7.py's printed sums, each strip checked against the server's count
+        "hsc2907-hr.tsv": "a886c7ad45c42f3a62ab2243ecdf096269cb6870be21fa5d5fe14c1256b4c955",
+        "hsc2636-gaia.csv": "0f1472231de15ff35142e2ea61efd485929ac5739f2a75182f24b03c250618de",
+        "hsc2636-hr.tsv": "d11a710980b2700d612123990e3db765f34f5ef5668967e8f8322491f248da44"}   # runs/blc/fetch7.py's printed sums, each strip checked against the server's count
 for f, h in list(SHA.items()) + [(f"{C}/{k}", v) for k, v in list(SHA6.items()) + list(SHA7.items())]:
     assert hashlib.sha256(open(f, "rb").read()).hexdigest() == h, f
 RING3 = [(a, b, c) for a in range(-2, 3) for b in range(-2, 3) for c in range(-2, 3) if max(abs(a), abs(b), abs(c)) == 2]

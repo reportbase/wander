@@ -447,3 +447,54 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
   - **Reported:** for each cone the kept cell (bearing, speed, parallax slots; n, m, score) against the next four and
     against HR members' own fullest cell, the candidates at each step, the parallax slot kept, and where missed
     members are dropped.
+
+- **Run 7, a first read of motion and distance together** (17 Dec 2026; `runs/blc/fetch7.py`, `runs/blc/blc7.py`,
+  `runs/blc/run7.txt`). **27 of 76 killed, 23 of them against the prediction; its three parts each killed in part.**
+  The six new cones fetched after the prediction was committed, every strip equal to the archive's count (HSC 2636's
+  cone, 810,803 stars, ran past two two-hour limits; `fetch7.py` now keeps each strip as it comes and resumes).
+  - | Cluster | Kept cell (n, m, score) | Recovery | Purity | 4.74·|μ|/ϖ (HR) | Killed |
+    | --- | --- | --- | --- | --- | --- |
+    | Pleiades | (104, 63, 60): 965, 2, 30.97 | 99.78% | 98.00% | 31.90 (31.89) | none |
+    | Praesepe | (71, 62, 57): 298, 1, 17.18 | 99.25% | 99.00% | 33.46 (33.50) | none |
+    | α Persei | (110, 63, 60): 330, 1, 18.08 | 95.66% | 97.25% | 28.32 (28.28) | none |
+    | IC 2602 | (60, 56, 59): 222, 10, 13.92, another group | 0% | 0% | 29.45 (14.89) | all four |
+    | IC 2391 | (48, 62, 61): 198, 9, 13.14 | 99.15% | 95.73% | 24.38 (24.34) | none |
+    | NGC 2516 | (40, 49, 55): 253, 0.5, 15.86 | 90.98% | 98.74% | 23.78 (23.72) | none |
+    | Coma Berenices | (76, 32, 60): 13, 0, 3.61, HR's own | 78.18% | 98.99% | 6.13 (6.09) | KH2 |
+    | Blanco 1 | (2, 41, 54): 100, 0, 10.00 | 100% | 99.28% | 21.21 (21.17) | none |
+    | NGC 2547 | (43, 54, 58): 77, 0, 8.77, another group | 0% | 0% | 18.94 (17.68) | all four |
+    | NGC 3532 | (54, 50, 58): 448, 1, 21.10 | 92.94% | 97.48% | 26.43 (26.44) | none |
+    | NGC 2682 (M67) | (69, 33, 33): 223, 1, 14.83 | 98.92% | 99.61% | 46.66 (46.75) | none |
+    | Ruprecht 147 | (95, 62, 59): 158, 2, 12.33 | 100% | 93.43% | 38.73 (38.63) | none |
+    | NGC 6633 | (109, 7, 58): 10, 0, 3.16, near HR's | 11.88% | 100% | 4.45 (4.05) | KH1, KH2 |
+    | Collinder 69 | (107, 63, 59): 11, 0, 3.32, chance | 0% | 0% | 55.56 (4.51) | KH2 to KH4 |
+    | NGC 1662 | (84, 8, 53): 13, 0, 3.61, HR's own | 31.28% | 100% | 4.27 (4.43) | KH2 |
+    | NGC 1980 | (7, 6, 50): 20, 0, 4.47, HR's own | 12.27% | 57.14% | 2.57 (2.46) | KH2, KH3 |
+    | NGC 2451A | (54, 57, 58): 137, 2, 11.45, NGC 2451B | 0% | 0% | 18.55 (23.71) | all four |
+    | HSC 2907 | (84, 60, 35): 732, 3, 26.89, M4's numbers | 0% | 0% | 203.04 (18.02) | all four |
+    | HSC 2636 | (76, 61, 61): 130, 4.5, 10.82, HR's own | 79.19% | 66.54% | 20.67 (20.57) | KH2, KH3 |
+  - **Part (1) killed: nine of the ten stay found, NGC 2547 is lost.** The nine come out as in runs 5 and 6, within
+    two points of recovery (NGC 3532 94.47% to 92.94%). In NGC 2547's cone the first read keeps a cell of 77 stars and
+    no members, its pivots at 11.6 mas/yr and 2.90 mas against NGC 2547's 9.6 and 2.57: another group in the cone,
+    standing higher than NGC 2547's own cell (70 members among 72, score 8.49 against 8.77). Not identified here.
+  - **Part (2) killed: of the five near clusters one is found and four are not.** HSC 2636's own cell is kept
+    (recovery 79.19%, purity 66.54%: 40 members fall outside ±2 bearing slots, and 88 non-members inside, likely
+    Sco-Cen's neighbouring groups, not checked). Coma's first read now keeps HR members' own cell (KH1 not killed), and purity is 98.99%; recovery stays 78.18%, 20 members outside the bearing slots. The
+    other three lose to a second cluster in their cones: NGC 2451A to NGC 2451B (the pivots 10.75 mas/yr and 2.745 mas,
+    B's 10.5 and 2.68, the strain written before); HSC 2907 to a cell of 732 stars at 22.9 mas/yr and 0.50 mas with a
+    tangential speed of 203 km/s, the numbers of the globular cluster M4 (NGC 6121), 2.3° from the cone's centre (not
+    checked against a member list); IC 2602 to a group at 15.8 mas/yr and 2.52 mas, not identified here.
+  - **Part (3) killed in KH1 and KH3, held in KH2.** KH2 killed on all four slow clusters, as written. NGC 1662 and NGC
+    1980 are found at the first read, each kept cell HR members' own; NGC 6633's kept cell is two cells from HR's (10
+    stars, all members), its fine slot 219 against HR's 215: KH1 killed by two slots. Collinder 69's kept cell is a
+    chance one, 11 stars at the speed's top slot (42 mas/yr) and none a member: KH1 not killed only because its bearing
+    falls one slot from HR's; KH3 and KH4 killed. NGC 1980's purity is 57.14%, the Orion strain written before. NGC
+    1662's purity is 100% and its tangential speed within 0.16 km/s.
+  - **What it shows.** With distance in the first read, a compact group stands clear of its ring in all three parts:
+    five clusters whose own cell motion alone could not lift (Coma, NGC 6633, NGC 1662, NGC 1980, HSC 2636) are found or
+    found beside at the first read. But the route holds nothing of which cluster is asked, and in a cone holding two it
+    keeps the one standing higher: NGC 2451B, M4's numbers and two unnamed groups took four cones. Run 5's motion-only
+    read was kept from them by the field that shared their motion. The first read became a finder of clusters, not of
+    the cluster; the bands after it are unchanged and stay too narrow for the slow ones. A reproduction where it holds
+    (membership from motion and parallax, as Hunt & Reffert's, whose 5D clustering finds every group and names them
+    after). No fix is proposed here: a next run would need its own prediction before it is run.

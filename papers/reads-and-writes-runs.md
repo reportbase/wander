@@ -1270,7 +1270,7 @@ first.
   - The brightest stars read about 1% far, as v_r shifts of a few tenths of a km/s would make them.
   - A reproduction (the convergent-point method).
 
-## 50. The Pleiades route, frozen, run blind on new clusters (BLC runs 1 to 6)
+## 50. The Pleiades route, frozen, run blind on new clusters (BLC runs 1 to 7)
 
 `plans/blc-plan.md`, `runs/blc/fetch.py`, `runs/blc/blc.py`, `runs/blc/run1.txt`; SPN "BLC run 1". Predictions first,
 written before the stars were fetched.
@@ -1341,6 +1341,17 @@ written before the stars were fetched.
     0.96.
   - With runs 2 and 5: ten of thirteen clusters found by one route with nothing set per cluster; the three missed lost
     at the first read.
+- Run 7, a first read of motion and distance together (Tom: "Write the run 7 plan and run it"): **27 of 76 killed, 23
+  against the prediction.** `runs/blc/fetch7.py`, `blc7.py`, `run7.txt`.
+  - The first read a word of three parts (128 bearing slots, 64 of speed, 64 of parallax), each cell against its ring;
+    the parallax bounded by the kept cell's slot ±2; run 5's route after. On the thirteen and six new clusters.
+  - Nine of the ten found stay found as before; NGC 2547 is lost to another group in its cone (11.6 mas/yr, 2.90 mas).
+  - Found or found beside at the first read where motion alone failed: Coma (HR's own cell, purity 98.99%, recovery
+    78.18%), NGC 6633, NGC 1662, NGC 1980, HSC 2636 (79.19%, 66.54%). The slow four lose recovery at the bands, as
+    written.
+  - Lost to a second cluster in the cone: NGC 2451A to NGC 2451B; HSC 2907 to a cell with the numbers of M4 (0.50 mas,
+    22.9 mas/yr, 203 km/s); IC 2602 to an unnamed group. Collinder 69's kept cell is chance, at the speed's top slot.
+  - The first read became a finder of clusters, not of the cluster asked: the route holds nothing of which is asked.
 
 ## 51. The parallax index on an endless stream (ENS runs 1 to 4)
 
