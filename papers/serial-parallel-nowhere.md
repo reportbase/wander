@@ -9159,6 +9159,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (C5). Each class below chance (C6). Fell out: the principal class carries the axis's hole (slot 0 at −4.33σ), the
   inert primes being principal; the non-principal class has none. A reproduction (Hecke; Lagrange, Gauss; Rudnick and
   Waxman's Lemma 2.1). No new rule.
+  Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §63, part 1, the physics paper §13.1
+  and §13.2, essay 42 §7, the README and `essays.html`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

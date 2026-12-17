@@ -2847,6 +2847,13 @@ lattice's own ratio the stage is 1/(1 + s + s²), the reciprocal of its norm for
 against 0.36603). The primes' rigidity is the same in size on both lattices (0.374 against 0.361 at K = 256). A
 reproduction (Hecke); the exactness is the ring's, not the square lattice's.
 
+A ring with two ideal classes was put on the dial (CLS run 1, Z[√−5]): principal primes a² + 5b² as points, the
+others, which no element generates, met through a fixed ideal as points of norm 2p in the same plane. Every word is
+exact to 10⁸, and one squaring carries a non-principal prime into the principal class: the dial carries the class
+group. The stage is 1/(1 + 5s²) in both classes, and their medians sit at the corner 1/√5 (0.4473 and 0.4471 against
+0.4472), which no integer point meets and no symmetry of the lattice fixes. The hole by the axis is the principal
+class's alone, where the inert primes lie. A reproduction (Hecke; Gauss; Rudnick and Waxman).
+
 ### 13.2 The seams found
 
 | Question | The read (SHV) | The carried view (DHV) | Kind | Where found |
@@ -2899,6 +2906,7 @@ reproduction (Hecke); the exactness is the ring's, not the square lattice's.
 | A resonance's mass and width (the Z) | the votes' median, one bit an event, no model: 90.758 GeV; the quartiles' half-width 1.698, the line blurred | the Voigt fit, a declared Gaussian and Γ put in: 90.765, σ 1.585; with Γ free, width and blur not parted (Γ 3.77 against 2.50) | N for the centre, Q for the width | ZBW |
 | A Gaussian prime's slot among K | the dial in integers: b ≥ a, then a + bi squared; eight steps a byte, no π, no call, exact with no check; 3.9 s for 664,360 bytes in plain Python | floor(K · atan2(b, a)/(π/2)): a transcendental call a prime; float64 right here (no slope near an edge) and 0.013 s in numpy, 60 digits 6.9 s | N | GPD |
 | An Eisenstein prime's slot among K (the hexagonal lattice) | the dial in integers: b against a − b, then squaring and the unit −ω; exact with no check, no √3, no π | the angle, atan2 with √3 and π; agrees on all 5.76 million in float64, checked at 50 digits to 10⁷ | arithmetic, measured | EIS |
+| A prime ideal's slot among K with two classes (Z[√−5]) | the dial in integers on the half turn: u < 0, then squaring and −1; the non-principal class through 𝔞, its first square principal; exact, no √5, no π | the angle, atan2 with √5 and π; agrees on all 2.88 million in float64, checked at 50 digits to 10⁷ | arithmetic, measured | CLS |
 | A dipole in arrival directions | two bits an event, which side of two meridians; no trigonometric call, π once at the share's conversion; variance 1.20 to 1.26 times Rayleigh's | Rayleigh's sums of cos α and sin α, two calls an event, π in every angle; 8/π² of the bits' variance | N, meeting | AUG |
 | A power law's index (cosmic rays) | one bit an event, above the window's geometric middle; one logarithm a window; variance 1.28 to 1.46 times the likelihood's, as the formula says; both breaks seen | the truncated likelihood, ln E of every event, a mean (of ln E, which settles); efficient on a clean power law | N, meeting | CRS |
 | How much a word of K reads holds | K slots equal in the ratio, comparisons only; 0.69–0.78 at one read, 0.98–0.99 at three, 1.000 at six, the grouped information worked out first | the likelihood, a logarithm an event: the whole, 1 | N, meeting | CRS run 2 |

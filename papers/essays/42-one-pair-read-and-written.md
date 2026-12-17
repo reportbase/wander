@@ -392,6 +392,13 @@ dial's questions are only "which side of the middle?" and "square it and turn it
 and every prime to a hundred million got its word exactly. The primes spread there by the honeycomb's own measure, one
 over its norm, as on the square grid by the square's, and they hold themselves apart from chance by the same amount.
 
+And to a ring where the primes come in two kinds (CLS). In the numbers a + b√−5, some primes are points of the
+grid and some are not: no single number makes them, and they can only be reached through a go-between. Put through
+the go-between they land on the same plane, and the dial reads them as it reads the rest, whole numbers all the way;
+squared once, the second kind becomes the first. And their middle falls where the honeycomb's and the square's did,
+at the grid's own corner, though here nothing about the grid's symmetry puts it there: no point of the grid ever lands
+on it.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and
