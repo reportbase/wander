@@ -1784,3 +1784,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   17 Dec 2026 (Tom: "Update the papers and essays"): BLC runs 3 to 6 carried out: the physics paper §13.1 (sentences
   after BLC runs 1 and 2's, before HYC's), the parallax paper (a "17 December" iteration after "16 December, latest"),
   essay 42 §7 (a paragraph after BLC's), the essays' README row 42 and `essays.html` entry 42.
+  17 Dec 2026 (Tom: "Write the run 7 plan and run it"): BLC run 7, motion and distance read together. The prediction
+  (KH1x to KH4x on the thirteen and six new clusters, 76) committed before the new cones were fetched; the six chosen
+  from Hunt & Reffert's cluster table by a rule set before looking. `runs/blc/fetch7.py` count-checks every strip and
+  keeps each as it comes in a `.part` file, resuming from its last edge (HSC 2636's cone ran past two two-hour limits),
+  and widens strips again under 8,000 rows. `runs/blc/blc7.py` execs blc2's and blc5's definitions, asserts run 5's
+  route text after the speed's step, and checks every cone's sha256 (`SHA7`); `BLC7_ONLY=<letters>` runs some clusters
+  and writes no `run7.txt`. 27 of 76 killed, 23 against the prediction: the three-part read finds clusters, not the one
+  asked (NGC 2451B, M4's numbers). `run7.txt`. Plan, runs §50 ("runs 1 to 7"), SPN "BLC run 7", part 1's sentence and
+  status row.
