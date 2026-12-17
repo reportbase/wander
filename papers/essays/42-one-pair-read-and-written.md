@@ -445,6 +445,16 @@ ten, even widened by the usual remedy. The plain stretch is several times wider:
 know. And it missed where a new method moved everything, the proton measured in muonic hydrogen, which no lining up of
 the past could see coming.
 
+And to two mirrors facing each other (FPK). Light let in between two mirrors goes back and forth, and only some
+colours get through, in sharp lines evenly spaced. How sharp the lines are, against how far apart, is how many slots
+the pair of mirrors holds; how bright the lines are, against the dark between them, says the same number another way.
+For perfect mirrors, perfectly set, the two ways agree exactly, and the shape of each line is the same lean the whole
+series has been reading, laid round a circle. On a real pair, measured at eight spacings, they did not agree, and the
+number fell as the mirrors moved apart. The paper that made the measurements says why: its mirrors were set at a
+slight angle on purpose, a wedge, and the light was gathered through a wide fibre that takes many paths at once. Light
+walking off along the wedge is many sets of lines blurred together, not one. So the two ways of counting part, and
+where they part is where the clean picture stops for that thing.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and

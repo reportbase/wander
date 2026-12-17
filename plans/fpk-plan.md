@@ -91,3 +91,27 @@ rule is unchanged.
   Born and Wolf §7.6), named here, not measured; the run had no handle on it. The exact part stands: for one Airy
   function the step and the reach are tied by 1 + (2𝓕/π)², and this cavity is not one Airy function.
 
+### After run 1: the setup checked (17 Dec 2026)
+
+Tom: "Yes, do the setup check and update the papers". The paper behind the data (Yaraghi et al., arXiv 2503.13712v1,
+*Nature Communications* 2025, DOI 10.1038/s41467-025-65348-0), read in its HTML version; its supplement was not read.
+- Mirrors: "two high-reflectivity flat mirrors (R>94% at a wavelength ~1096 nm)", so a finesse of at least 51.
+- Not parallel: "The mirrors M1 and M2 are not parallel to accommodate the HPM diffraction angle"; the length is "the
+  average of the 'long' and 'short' sides", the 1.3 mm cavity 1.1 mm on one side and 1.5 mm on the other. The
+  conventional spectra are the same cavity with the phase mask's area moved out of the beam, "without changing the
+  cavity length"; the mask's 1 mm plate likely stays in the gap (not stated).
+- The FSR as stated: 274, 205 and 150 pm at 1.3, 2.3 and 3.3 mm, 100 pm at 4.8 mm. The plan's air gap gave 462, 261,
+  182 and 125 pm: wrong by 1.21 to 1.69. The source: an Yb fibre laser 5 nm wide; the input a Gaussian beam; the output
+  through a multimode fibre.
+- What this does to run 1. The contrast route (D1) needs no FSR except through the blur. A cavity of R = 0.94 blurred
+  by the OSA at the stated FSRs (computed after the run, a bound, not a prediction) reads K by contrast 27.9, 24.7,
+  21.5 and 17.5 at 1.3, 2.3, 3.3 and 4.8 mm; the data read 17.6, 4.5, 3.4 and 1.9. D1's kill stands, by far more than
+  the blur or the FSR. The width route (D2) used the wrong FSR: its K is too large by the factors above (5.94 at 1.3 mm
+  is 3.5 at the stated FSR, against the bound's 11.4). D2's kill stands in direction, the width under the contrast; its
+  numbers in the table are the plan's air gap, kept as recorded.
+- The reading is now the paper's own geometry: a wedge of flat mirrors, the round trips walking off and spread in
+  phase, light gathered by a multimode fibre. The cavity's K is set by the wedge, not by its mirrors (at least 51),
+  and falls as the wedge lengthens. The two routes part there because the cavity is a sum of Airy functions, not one.
+  No run 2: a clean single-mode cavity, not this one, is where the routes should meet, and it would reproduce textbook
+  optics (the Airy function), not the framing; FPK closes on run 1 and this check.
+

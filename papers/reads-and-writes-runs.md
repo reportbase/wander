@@ -1907,4 +1907,9 @@ route inverted to the mirrors' R through a model of the OSA's blur.
 - The exact tie is classical (Born and Wolf; the wrapped Cauchy, McCullagh 1996); the reading is ours. On this cavity
   the step and the reach part: R1659's disagreement, showing where the stage stops. A cavity with one clean mode
   (a confocal or fibre cavity scanned in length) would be the test where they should meet. Kind Q.
+- The setup checked after the run (the paper, arXiv 2503.13712): flat mirrors of R > 94% (a finesse of at least 51),
+  set not parallel, a wedge 1.1 to 1.5 mm at the shortest length, light gathered by a multimode fibre; the FSR 274 to
+  100 pm, not the plan's air gap (462 to 125 pm). The contrast's kill stands (a blurred R = 0.94 cavity would read
+  27.9 to 17.5 against 17.6 to 1.9); the width's in direction, its numbers on the wrong FSR. The cavity's K is the
+  wedge's, not the mirrors'. FPK closes: a clean cavity would reproduce the Airy function, not test the framing.
 
