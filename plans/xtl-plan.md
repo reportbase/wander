@@ -60,3 +60,38 @@ Kills: **KX1** difference beyond 2σ; **KX2** ratio outside its band; **KX3** Λ
 at or below 0.01.
 
 ## Runs
+
+### Run 1 (17 December 2026): X1, X3, X4 hold; X2 killed
+
+`runs/xtl/xtl.py`, output `runs/xtl/run1.txt`; after the run `runs/xtl/after1.py`, `after1.txt`. 3,057 events with an
+Xmax eye; 1,355 between 1 and 3.162 EeV; the depths' median uncertainty 14.8 g/cm². X₀ = 786.4 g/cm² (η = 0.2); 271
+tail events, their median 34.4 g/cm² beyond X₀.
+
+- **X1 holds**: the bit gives Λ = 49.57 ± 4.02, the likelihood 47.87 ± 2.93 g/cm², 0.56σ of their difference apart.
+- **X2 killed**: the variance ratio is 0.530 (ten bootstraps 0.504 to 0.551, se 0.010) against 0.480, 5.0 se.
+- **X3 holds**, by the named allowance: 47.87 against Auger's 55.8, 7.9 apart in a band of 14.8. Without the 6 g/cm²
+  it would be 2.7σ low.
+- **X4 holds**: the tail is exponential, χ² 5.92 on 8 degrees of freedom, p = 0.66.
+
+What killed X2, read after (`after1.py`): not the shared X₀ (held fixed, the ratio is still 0.534 ± 0.009), and not
+the formula (simulated exponential tails of 271 give 0.478, the tail's sd 48.1 equal to its mean 47.9 as an
+exponential's is). It is the band. The bootstrap's ratio is itself a statistic of the one sample, and for the median of
+271 events it varies from sample to sample far more than resampling the one sample shows: over 100 simulated
+exponential samples of 271, each bootstrapped, the ratio has mean 0.522 and sd 0.207, and 37 % of them are at 0.530 or
+above. The ten bootstraps measured only the resampling's own noise (0.010), twenty times too small. This is the sixth
+band set without the draws' real spread (GPD runs 1, 2, 5, 7; CRS run 2) and a sharper form of the lesson: a bootstrap
+of a median on a few hundred events does not measure the median's variance to better than about 40 %, a classical
+property of the median's bootstrap (it is a lattice statistic; Hall and Martin 1988). CRS's windows held thousands, and
+the bit there is a share, not a median.
+
+Reported: the bit's Λ moves more than the likelihood's with η and with the energy split (η = 0.1: 46.9 and 39.0;
+η = 0.3: 51.2 and 55.1; 1 to 1.78 EeV: 48.8 and 54.0; 1.78 to 3.16: 46.4 and 38.5), its tails of 94 to 407 events
+holding about half the information. The best single cut, at 1.594 Λ with the likelihood's Λ put in, gives 44.1.
+
+What the run shows: on a quantity of particle physics, the depth of the deepest showers, which carries the
+proton–air cross-section, one comparison an event at a pivot moved to the tail's median gives the likelihood's Λ_η
+within noise, the tail is exponential, and the price is about half the information, as an exponential's median is known
+to cost. The open data's Λ is 47.9 ± 2.9 against Auger's 55.8 ± 2.3 ± 1.6: lower by 2.7σ of this sample, which the
+selection's unknowns (whether the flag carries every fiducial cut of 2012, which matter most for the deepest showers)
+were allowed for and may explain; not looked into. A reproduction of the route, not of the cross-section. No new rule;
+the band lesson is recorded again.

@@ -1637,6 +1637,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   band-passed, lags 1 to 32: Van Vleck within 0.0038 of the full-resolution ρ, the sweeps' pivots within 0.0037, the two
   within 0.0006 of each other; none killed. SPN "OBC run 1". Not yet in the papers. No page.
 
+- `plans/xtl-plan.md`, `runs/xtl/` (17 Dec 2026; Tom: "plan and run the shower-depth tail test"): XTL, the tail of
+  the shower-depth distribution (Λ_η, which carries the proton–air cross-section) in the Auger open data's hybrid events
+  (the AUG file), by the likelihood and by one bit an event at a pivot moved to the tail's median. `xtl.py` takes the
+  file's path; `after1.py` tests why X2 missed. Run 1: the routes agree, the tail exponential, Λ 47.9 against Auger's
+  55.8; X2 killed by a band from the resampling's noise alone. SPN "XTL run 1". No page.
 - `plans/crs-plan.md`, `runs/crs/` (17 Dec 2026; Tom: "plan and run the spectrum test"): CRS, the cosmic-ray energy
   spectrum's index from the Auger open data (the AUG file), by the truncated likelihood and by one bit an event, above
   the window's geometric middle or not. `crs.py` takes the file's path (`python -I runs/crs/crs.py FILE`). Run 1: none
