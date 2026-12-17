@@ -1270,7 +1270,7 @@ first.
   - The brightest stars read about 1% far, as v_r shifts of a few tenths of a km/s would make them.
   - A reproduction (the convergent-point method).
 
-## 50. The Pleiades route, frozen, run blind on new clusters (BLC runs 1 to 8)
+## 50. The Pleiades route, frozen, run blind on new clusters (BLC runs 1 to 9)
 
 `plans/blc-plan.md`, `runs/blc/fetch.py`, `runs/blc/blc.py`, `runs/blc/run1.txt`; SPN "BLC run 1". Predictions first,
 written before the stars were fetched.
@@ -1362,6 +1362,17 @@ written before the stars were fetched.
     motion; Collinder 69 to a chance cell.
   - The first read keeps the cluster's cell or the one beside it in 16 of 19 cones; what is lost now is lost at the
     bands after it, too narrow for near, wide clusters and for slow ones.
+- Run 9, the motion band sized by the cluster's own spread (Tom: "Write the run 9 plan and run it"): **14 of 76 killed
+  against 15 predicted; 73 of 76 as written.** `runs/blc/blc9.py`, `run9.txt`.
+  - Run 8's first read; the bearing and speed bands and run 5's speed's step replaced by one band about the kept cell's
+    median motion, its radius where equal-area rings stop standing two roots above the field's level; run 5's
+    parallax read after.
+  - Twelve of nineteen pass all four tests; recovery 90% or more in 15, IC 2602 (97.00%), Coma (92.73%), NGC 6633
+    (97.69%), NGC 1662 (97.16%), NGC 1980 (95.40%) and HSC 2636 (95.02%) among them.
+  - M67 newly killed (73.39%): the field's scale, d50, fell inside the cluster, and the band (0.30 mas/yr) cut 190
+    members.
+  - Left: groups sharing a cluster's distance and motion (NGC 1980 at 26% purity, HSC 2636, HSC 2907, NGC 2451B), and
+    Collinder 69's chance cell.
 
 ## 51. The parallax index on an endless stream (ENS runs 1 to 4)
 
