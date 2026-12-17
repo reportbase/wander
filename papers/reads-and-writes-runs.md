@@ -1507,8 +1507,12 @@ Predictions first.
     primes at 0.760, 0.787 and 0.845.
   - Any independent thinning has Var/mean at least 1 − Σq²/Σq whatever the points' arrangement (here 0.793, 0.834,
     0.860), and the primes sit below it at every X. No independent choice of directions at the primes' density is as
-    even: which numbers are prime is tied to where their angles fall, and at short range they avoid one another, as
-    RW's model says through the zeros of Hecke L-functions. Worked out after the run; not searched in the literature.
+    even: which numbers are prime is tied to where their angles fall, and at short range they avoid one another.
+    Worked out after the run, and known: the floor has the form of Chen et al.'s lower-order term (arXiv:1901.07386,
+    flat in K for 1/2 < λ < 1, a constant over log X); the same plateau (0.87 to 0.90 at 10⁸ to 10¹⁰), the same bound
+    for independent selection and sieve models that reproduce it are in joe-meyer/primes-research (unrefereed). The
+    mechanism is the sieve: a prime has no small factor, a condition of congruences on the lattice that ties which
+    points are kept to where they sit.
   - V2 was killed by a band set without the draws' own noise (0.006 at the floor points, 0.037 at K = 64).
 - What the runs separate: the stage, equal-heat slots, gives the fairness (Hecke: the primes' slopes are Cauchy); the
   play, which integers are prime, gives everything beyond it. The series' one geometric prediction, the edge picture,
