@@ -9114,6 +9114,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   six runs all of that kind, reproductions by design. Aim: published values scored against later ones in a second
   field (CODATA's adjustments, exoplanet masses), a dwarf galaxy's dispersion from few stars with binaries and
   foreground, parallaxes where a prior is customary. The band rule, R1668.
+- **EXM run 1** (17 Dec 2026; Tom: "plan and run the exoplanet mass test"; `plans/exm-plan.md`, `runs/exm/exm.py`,
+  `runs/exm/design.py`). KNV's design in a second field: the NASA Exoplanet Archive's true-mass solutions, 252 planets
+  with four or more, the latest solution scored against the older ones' median and weighted mean; the bands simulated
+  on the design before any mass was read (R1668's first use). EK1 and EK2 killed: the weighted mean is nearer in 0.544
+  and its 1σ interval holds 0.722, both inside the honest bands. E3 and E4 held: 20 planets miss by more than 3σ (0.67
+  expected), and there the median is nearer in 14; the order's interval holds 0.591, inside its simulated band (the
+  nominal 0.826 is not reachable with a noisy T). The declarations hold at their core and fail in the tail; the tail
+  is scatter here, which the order holds, where KNV's was a shared lean, which it did not. A reproduction (Stigler,
+  Henrion and Fischhoff, Bailey); the split by field is the run's piece, on 20 planets.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

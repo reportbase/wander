@@ -97,3 +97,29 @@ in particle physics (the declaration wins where it holds; where it fails the ord
 errors fail differently.
 
 ## Runs
+
+- **Run 1** (17 Dec 2026; `runs/exm/exm.py`, `runs/exm/run1.txt`). **EK1 and EK2 killed; E3 and E4 held.**
+  - **The data.** The masses' file, 4,771 rows, sha256 `b6604d6d5ea21d45a7243bb3cf3f86011007dd4e1710ff4f032e6bd405b0f092`,
+    the same rows as the design. The rule gives the design's 252 planets and 1,109 older solutions.
+  - **E1 killed.** The weighted mean is nearer to T in 0.544 of the planets, above the 0.504 the prediction allowed and
+    inside the honest band (0.504 to 0.623): 0.573 with three older solutions, 0.528 with four, 0.527 with five or more.
+    The declared σ carry as much as honest errors would, not less.
+  - **E2 killed.** z_w ≤ 1 in 0.722, inside the honest band (0.627 to 0.738), not below it. The core of the declarations
+    holds. Their tail does not: z_w ≤ 2 in 0.861 (against 0.954) and z_w ≤ 3 in 0.921 (against 0.997); 20 planets miss
+    by more than 3σ where the honest model expects 0.67. z_w has median 0.55 and 90th percentile 2.43; z_m 0.66 and 2.91.
+    A median z_w of 0.55, below a Gaussian's 0.67, is what a T sharing radial velocities with the older solutions gives.
+  - **E3 held.** Of the 20 planets with z_w > 3, the median is nearer in 14 (0.700). Under ½ that many or more has
+    chance 0.058, so it does not clear a two-sided 95% point on its own. KNV's K3 was killed on the same test (0.500).
+  - **E4 held.** The median's interval holds T in 0.591, inside the honest band (0.568 to 0.679), against a nominal 0.826
+    that the honest model itself does not reach, T having noise of its own.
+  - **Reported.** With σ_T ≤ σ_w (31 planets): E1 0.581, E2 0.355, E3 4 of 4, E4 0.548. With σ_T ≤ 2σ_w (167): E1 0.581,
+    E2 0.677, E3 10 of 15, E4 0.587.
+  - **What it shows.** In this field the declarations hold at their core and fail in the tail: about one planet in
+    twelve misses by more than 3σ, some thirty times the honest share. There the median is nearer in seven of ten, and
+    the order's interval keeps its simulated confidence across all 252. So the misses here are scatter, single
+    solutions off by themselves, which the order holds (R1609), not KNV's shared lean, which it could not. The weighted
+    mean is still ahead overall (0.544), by what honest errors would give it. Both predictions against the declaration's
+    core (E1, E2) were killed; the two about the tail and the order held.
+  - A reproduction: robust against weighted estimation and understated errors (Stigler 1977; Henrion and Fischhoff 1986;
+    Bailey 2017). The split by field, a lean in KNV and scatter here, is the run's own piece, at 20 planets in the tail.
+    R1668 earned its place: the median interval's nominal 0.826 would have killed E4 at 0.591 had it been the band.
