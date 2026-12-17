@@ -1839,3 +1839,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   edge where the cumulative score is greatest), part A on the twenty-five seen (kills KL), part B on the six (KM),
   sha256 in `SHA11`; `BLC11_ONLY=<letters>`. Part A 19 of 100 killed against 15 predicted, part B 3 of 24 against 2.
   `run11.txt`. Plan, runs §50 ("runs 1 to 11"), SPN "BLC run 11", part 1's status row.
+  17 Dec 2026 (Tom: "Run the check on who the extra stars are"): after BLC run 11, no prediction.
+  `runs/blc/blc11_extra.py` runs `blc11.py`'s text up to its loop (`BLC11_ONLY=sbijyAEF`, the eight cones under 90%
+  pure), asks VizieR's CfA mirror for HR's members of every cluster within each cone (twice, kept when alike; cached
+  in `BLC_CACHE/allm`), and names the cluster of each star kept beyond the target's members. 653 of 655 in no HR
+  cluster. `run11-extra.txt`. Plan, runs §50, SPN "BLC run 11, after".

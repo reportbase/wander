@@ -9266,6 +9266,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   back word for word from the run branches; run 10's prediction had recomputed its table's reference speeds before any
   star was fetched, which its entry had not said. A reproduction of HR's membership on recovery, not on purity. Runs
   §50. No new rule.
+- **BLC run 11, after: who the extra stars are** (17 Dec 2026; Tom: "Run the check on who the extra stars are";
+  `runs/blc/blc11_extra.py`, `run11-extra.txt`). No prediction, a look at run 11's selections. In the eight cones where
+  purity fell under 90%, 653 of the 655 stars kept beyond the target's HR members belong to no HR cluster (2 to HSC
+  2156): the route takes in field, not a neighbouring group HR names apart. The extras lie at three to four times the
+  members' median distance from the motion's pivot, half or more past D/2, where almost no member lies; the cumulative
+  score keeps the edge moving while a ring holds a little more than the field's mean, so the band runs several times
+  wider than the members. Purity's loss is the edge's, not the comparison's. Runs §50. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

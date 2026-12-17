@@ -1,0 +1,42 @@
+BLC run 11, after: who the extra stars are (no prediction; a look at run 11's selections)
+
+==== alpha Persei (Melotte 20)  (aper, run 11 part A)
+   selected 731, HR's members of the target 652, the rest 79; HR members of any cluster in the cone 3994
+   (no HR cluster): 79
+   the stars in no HR cluster: their distance from the motion's pivot, median 4.373 mas/yr against D 7.700 (the target's members 1.341); share past D/2 0.61 (members 0.00)
+
+==== IC 2391  (ic2391, run 11 part A)
+   selected 334, HR's members of the target 294, the rest 40; HR members of any cluster in the cone 4704
+   (no HR cluster): 38
+   HSC_2156: 2 (their HR probability median 1.00); HR lists 22 of that cluster in the cone, the route kept 2
+   the stars in no HR cluster: their distance from the motion's pivot, median 3.792 mas/yr against D 5.584 (the target's members 1.182); share past D/2 0.68 (members 0.08)
+
+==== Ruprecht 147  (rup147, run 11 part A)
+   selected 210, HR's members of the target 187, the rest 23; HR members of any cluster in the cone 283
+   (no HR cluster): 23
+   the stars in no HR cluster: their distance from the motion's pivot, median 1.956 mas/yr against D 2.487 (the target's members 0.552); share past D/2 0.83 (members 0.15)
+
+==== NGC 6633  (ngc6633, run 11 part A)
+   selected 387, HR's members of the target 341, the rest 46; HR members of any cluster in the cone 478
+   (no HR cluster): 46
+   the stars in no HR cluster: their distance from the motion's pivot, median 1.300 mas/yr against D 1.641 (the target's members 0.400); share past D/2 0.80 (members 0.06)
+
+==== NGC 2451B  (ngc2451b, run 11 part A)
+   selected 408, HR's members of the target 279, the rest 129; HR members of any cluster in the cone 4140
+   (no HR cluster): 129
+   the stars in no HR cluster: their distance from the motion's pivot, median 1.254 mas/yr against D 2.192 (the target's members 0.333); share past D/2 0.64 (members 0.02)
+
+==== UPK 545  (upk545, run 11 part B)
+   selected 192, HR's members of the target 165, the rest 27; HR members of any cluster in the cone 434
+   (no HR cluster): 27
+   the stars in no HR cluster: their distance from the motion's pivot, median 1.376 mas/yr against D 1.766 (the target's members 0.439); share past D/2 0.89 (members 0.15)
+
+==== FoF 2383  (fof2383, run 11 part B)
+   selected 357, HR's members of the target 231, the rest 126; HR members of any cluster in the cone 385
+   (no HR cluster): 126
+   the stars in no HR cluster: their distance from the motion's pivot, median 1.036 mas/yr against D 2.014 (the target's members 0.280); share past D/2 0.52 (members 0.00)
+
+==== OC 0470  (oc0470, run 11 part B)
+   selected 523, HR's members of the target 317, the rest 206; HR members of any cluster in the cone 584
+   (no HR cluster): 206
+   the stars in no HR cluster: their distance from the motion's pivot, median 0.730 mas/yr against D 1.359 (the target's members 0.254); share past D/2 0.52 (members 0.03)

@@ -835,3 +835,29 @@ A reproduction if it holds (membership from proper motion and parallax); the rou
     within d50, and the field in motion is not flat. Both rules are one statistic of the rings; neither sets the band
     by the field's own shape. A reproduction of HR's membership on recovery; on purity, 3 of 6 blind and 15 of 25 seen
     at 90% or more. No fix is proposed here.
+
+- **Run 11, after: who the extra stars are** (17 Dec 2026; Tom: "Run the check on who the extra stars are";
+  `runs/blc/blc11_extra.py`, `runs/blc/run11-extra.txt`). No prediction: a look at run 11's selections, its kills
+  unchanged. In the eight cones where purity fell under 90%, the stars the route kept that HR does not count as the
+  target's were matched against HR's members of every cluster in the cone (VizieR's CfA mirror by position, each list
+  asked twice and kept when the two agreed).
+  - **653 of the 655 belong to no HR cluster**; 2, in IC 2391's cone, are HSC 2156's. The route does not merge a
+    neighbouring group HR names apart: what it takes in is field.
+  - | Cone | Extra | In no HR cluster | Their median distance from the pivot (mas/yr) | The members' | D | Extra past D/2 |
+    | --- | --- | --- | --- | --- | --- | --- |
+    | alpha Persei | 79 | 79 | 4.37 | 1.34 | 7.70 | 61% |
+    | IC 2391 | 40 | 38 | 3.79 | 1.18 | 5.58 | 68% |
+    | Ruprecht 147 | 23 | 23 | 1.96 | 0.55 | 2.49 | 83% |
+    | NGC 6633 | 46 | 46 | 1.30 | 0.40 | 1.64 | 80% |
+    | NGC 2451B | 129 | 129 | 1.25 | 0.33 | 2.19 | 64% |
+    | UPK 545 | 27 | 27 | 1.38 | 0.44 | 1.77 | 89% |
+    | FoF 2383 | 126 | 126 | 1.04 | 0.28 | 2.01 | 52% |
+    | OC 0470 | 206 | 206 | 0.73 | 0.25 | 1.36 | 52% |
+  - **The band is several times wider than the members.** The target's members lie at a median of a fifth to a
+    third of D from the motion's pivot, and almost none past D/2 (0% to 15%); the extra stars lie at three to four
+    times the members' distance, half or more past D/2. The cumulative score, (C − B)/√(C + B), keeps rising while a
+    ring holds a few stars more than the field's mean level, so a field a little above that level near the cluster's
+    motion carries the edge out well past the members, as read after run 11.
+  - **What it shows.** Purity's losses are the band's, not a naming difference with HR: a run 12 would mend the
+    edge, not the comparison. Half the extras in FoF 2383 and OC 0470 lie inside D/2, nearer the members; whether
+    some are cluster stars HR left out (fainter, or poorer astrometry) was not checked.
