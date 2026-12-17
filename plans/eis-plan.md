@@ -87,3 +87,36 @@ directions are classical. What would be the series' is the reading: the dial exa
 √3, and the stage met there as the Cauchy at ω, rational in the lattice's own ratio, with √3 and π only at the total.
 
 ## Runs
+
+### Run 1 (17 December 2026): none killed
+
+`runs/eis/eis.py`, `runs/eis/run1.txt`.
+
+- **The set.** 2,880,517 split ideals in the lower half-sector to norm 10⁸, one for each prime p ≡ 1 (mod 3) up to 10⁸
+  (the count matches the sieve's exactly), so 5,761,034 in the sector with their mirrors; 617 inert ideals at arg 0.
+- **E1 held.** The dial wrote every word in integers (120 s on four processes; the largest integer at the last read
+  54,427 bits) and met no edge. All 664,388 words to 10⁷ equal the 50-digit angle's, which needed √3 and π; the float64
+  angle also agrees on all 5,761,034. The exchange is exact: 39,231 mirrors dialled directly to 10⁶ all give 4095 − w.
+- **E2 held.** The largest byte-slot deviation falls 0.572, 0.152, 0.039 at 10⁵, 10⁶, 10⁷ (Poisson's sd 0.164, 0.057,
+  0.020). χ² on 255 is 157, 130 and 107: the mirror makes the 256 slots 128 independent ones, and the primes sit below
+  even that, as on Z[i].
+- **E3 held.** The lower quartile of s = b/(a − b) is 0.36606 against the heat's (√3 − 1)/2 = 0.36603, inside the
+  control's band (0.36542 to 0.36665), and 0.048 from the plain Cauchy's 0.41421. The upper quartile is 2.73176 against
+  √3 + 1 = 2.73205; the median is 1 by the exchange. Below the heat's eight equal-heat edges the shares are 0.1249,
+  0.2500, …, 0.8751. The stage on the hexagonal lattice is 1/(1 + s + s²), the reciprocal of its norm form in its own
+  ratio, the Cauchy at ω.
+- **E4 held.** Var/mean is below the control's 2.5% point at every K from 16 to 1,024 at both X, by large margins
+  (0.374 at K = 256 and 10⁸ against the control's 0.878).
+- **E5 held.** At K = 256 and X = 10⁸, 0.374 against the Gaussian primes' 0.361. Across K at 10⁸ the two lattices run
+  together: 0.143, 0.194, 0.263, 0.320, 0.374, 0.412, 0.498 here against 0.082, 0.102, 0.174, 0.277, 0.361, 0.455,
+  0.543 on Z[i], both under Rudnick and Waxman's leading form (0.301 to 0.753) by a lower-order term.
+- **Reported.** Every bit's share of ones is exactly ½: the mirror flips all twelve bits, so this is the exchange, not
+  evidence.
+- **What it shows.** On a lattice whose geometry needs √3, the dial still writes every prime's direction exactly with
+  integer signs and squarings: the exactness is the ring's (squaring doubles a direction, a unit turns it back), not
+  the square lattice's. The stage is met there in the lattice's own ratio as 1/(1 + s + s²), rational, √3 and π only
+  at the total and the quartiles' places; the square lattice's 1/(1 + s²) is the same thing for a² + b². And the primes'
+  rigidity is the same in size on both lattices. A reproduction: Hecke (1920) for the evenness, the reciprocal-form
+  weight classical, the variance as Rudnick and Waxman's heuristic says for any such field (not searched for Z[ω]'s
+  sectors). The reading, the stage as the reciprocal of the lattice's norm form, the dial as its ring's arithmetic, is
+  the series'.
