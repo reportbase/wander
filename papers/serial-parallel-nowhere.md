@@ -9197,6 +9197,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   lost now is lost at the bands after the first read, fixed in slots, too narrow for near clusters wide on the sky and
   for slow ones. The centred read is the question's place put into the read, not found by it. A reproduction where it
   holds. Runs §50. No new rule.
+- **CUB run 1** (17 Dec 2026; Tom: "proceed per your suggestions", after RQF; `plans/cub-plan.md`, `runs/cub/`). None
+  killed. The dial on Z[∛2], a cubic field with one real place and one complex pair: a degree-1 prime ideal's place is
+  a scale U (σ₁ against |σ₂|, a unit moving it by 1) and an angle Φ (arg σ₂), and the dial writes 10 bits of each in
+  integers (every test the sign of a norm or of b³ − 2c³; the scale part squaring and turning back by θ − 1, the angle
+  part squaring on the half turn). Every degree-1 prime ideal to 10⁸ (5.76 million) found and counted as its residue
+  says (Q2); every fully split p's three generators multiply to ±p εᵏ (Q3); every word exact against 50 digits, no edge
+  (Q1); Hecke's evenness in each part and in both (Q4); the scale part's median at ε^{3/4} and the angle part's quartile
+  at the corner (Q5): the scale law and the turn's Cauchy in one word; independent (Q6); below chance at every K (Q7).
+  Fell out (R1599): the planes c = 0 and b = 0 (the binary cubic forms) crowd at r = 2, their largest r, and the other
+  primes leave a hole there (z −10.24 at 10⁸) while the total evens out, as in GPD run 3's J4; not searched. A
+  reproduction (Hecke; Dirichlet; the splitting law). The reading: the series' two laws, which the quadratic fields gave
+  one at a time, are the two halves of one word. No new rule.
+  Carried out 17 Dec 2026 (Tom: "yes", to updating the papers and essays): runs §65, part 1, the physics paper §13.1
+  and §13.2, essay 42 §7, the README and `essays.html`.
 - **BLC run 9, the motion band sized by the cluster's own spread** (17 Dec 2026; Tom: "Write the run 9 plan and run it";
   `runs/blc/blc9.py`, `run9.txt`). 14 of 76 kills against 15 predicted; 73 of the 76 as written (KH2j and KH2m predicted
   and not killed, KH2h killed and not predicted). Run 8's first read kept; its bearing and speed bands, and run 5's
@@ -9208,6 +9222,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   no motion band mends: groups sharing a cluster's distance and motion (NGC 1980's purity 26.36%, Orion's young stars;
   HSC 2636, HSC 2907, NGC 2451B) and Collinder 69's chance cell. A reproduction where it holds (membership from motion
   and parallax); the contrast in rings, cells and slots is the reading. Runs §50. No new rule.
+- **Part 1: the two laws as Haar measures** (17 Dec 2026; Tom: "write the Haar identification into part 1", after
+  CUB). A paragraph after "The Cauchy as a number system": the turn's Cauchy and the scale's dx/x are the Haar measures
+  of the circle and the ray, the two one-dimensional groups multiplication acts on (Haar 1933); Hecke's torus is their
+  product over a field's places modulo units (Hecke 1918, 1920; Tate 1950), measured by the dial on Z[i], Z[ω], Z[√−5]
+  (circle), Z[√2] (ray) and Z[∛2] (both, in one word). Why squaring keeps both laws, why they do not lean on each other
+  and why the read's route and the writer's agree follow, each classical. Not new (R1650), the premise moved not removed
+  (R1645), nothing said of observation; the words' exactness counted as two routes, one result, the laws as a
+  reproduction, the identification as the reason the routes agree. Hecke and Tate added to part 1's references. No new
+  rule.
 - **BLC run 10, run 9's route frozen and run blind** (17 Dec 2026; Tom: "Write the blind run plan and run it";
   `runs/blc/fetch10.py`, `blc10.py`, `run10.txt`). 5 of 24 kills against none predicted. Six clusters chosen from Hunt &
   Reffert's table by a rule set before looking (open, N ≥ 150, |b| ≥ 5°, 2 < ϖ < 5 mas, the six richest not yet seen),
