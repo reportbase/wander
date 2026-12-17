@@ -1645,7 +1645,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   dial on Z[2cos(2π/7)], two scales in one word. `ring.py` (the ring, the size test by certified bounds on θ),
   `dial.py` (the two-rectangle domain and the digits, in integers), `geom.py` (the same in float), `bands.py` (R1668,
   `bands.txt`), `trc.py` (the run, about an hour on four processes; `run1.txt`), `stats.py` (`stats1.txt`), `after1.py`.
-  Run 1: the obstacle refuted, every word exact, T6 killed at K = 16 and 10⁷ alone. SPN "TRC run 1". No page.
+  Run 1: the obstacle refuted, every word exact, T6 killed at K = 16 and 10⁷ alone. SPN "TRC run 1". No page. Carried out 17 Dec 2026 (Tom: "yes", to updating the papers and essays): runs §70, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - `plans/ocb-plan.md`, `runs/ocb/` (17 Dec 2026; Tom: "plan and run the open cluster blind test"): OCB, GCP's question
   blind on open clusters in the disc. `fetch.py` takes Hunt and Reffert's clusters by the plan's rule and their Gaia DR3
   stars with Bailer-Jones et al.'s distances (`fetch.txt`); `common.py` is the selection, the truth each cluster's median

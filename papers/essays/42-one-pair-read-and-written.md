@@ -455,6 +455,13 @@ slight angle on purpose, a wedge, and the light was gathered through a wide fibr
 walking off along the wedge is many sets of lines blurred together, not one. So the two ways of counting part, and
 where they part is where the clean picture stops for that thing.
 
+And back to the primes, in a field where a prime has two sizes and no direction (TRC). Before starting, Claude said
+the dial's whole-number questions could not cover that ground: its questions draw straight cuts at the wrong slant,
+and no patchwork of them, it said, could tile the space. Working it out showed the opposite. Two rectangles, cut where
+the field's own units fall, tile it exactly, and the dial, squaring and stepping back by a unit, wrote every prime
+ideal to a hundred million as a word of two halves, every one exact. Both halves come out even and independent, as
+Hecke proved. The second size costs about nine questions a step, and never any more precision.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and
