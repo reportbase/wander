@@ -139,3 +139,80 @@ series' reading (R1650, essay 42).
 - No heat, temperature or energy was measured.
 - "Information" here is Shannon's and Kullback's, on the stage's law; physical information (a carrier, a bath) is the
   play's.
+
+## Part C. The Cauchy as the maximum-entropy law: two statements, one per vantage
+
+17 Dec 2026 (Tom: "yes, start with the maximum-entropy note"). Still no run. The numbers below were checked numerically
+for this note (quadrature, and 30-digit mpmath where a closed form is named); they are not a test.
+
+### The classical statement and where it lives
+Kapur's tables (and Cover and Thomas's exercises) list the Cauchy as the maximum-entropy law on the line given
+E[log(1 + s²)]: the maximizer is ∝ (1 + s²)^(−λ), and the Cauchy is λ = 1, where the constraint takes the value 2 ln 2
+and the entropy is ln 4π (on one facing, s ≥ 0, the half-Cauchy: ln 2π, the same constraint). On its face this is a
+π-free constraint picking out the stage. It is not, and the reason is one line. Differential entropy depends on the chart:
+moving from the angle θ to the slope s = tan θ adds the mean log-Jacobian,
+
+  h_s(ν) = h_θ(ν) + E_ν[log(1 + s²)],
+
+and h_θ(ν) = ln(π/2) − KL(ν‖μ) on the facing. So maximizing h_s with E[log(1 + s²)] fixed is maximizing h_θ, which is
+the even angle. The constraint is the chart's Jacobian back to the angle, and Kapur's statement is the DHV's
+statement (uniform in θ, which needs the unit circle, V = H) carried into the slope chart. Checked on three laws:
+
+| Law on s ≥ 0 | h_s (nats) | E[log(1 + s²)] | h_s − E | ln(π/2) − KL(ν‖μ) |
+| --- | --- | --- | --- | --- |
+| Cauchy | 1.83788 = ln 2π | 1.38629 = 2 ln 2 | 0.45158 = ln(π/2) | 0.45158 |
+| Bayes–Laplace, 1/(1 + s)² | 2.00000 | 1.57080 = π/2 | 0.42920 | 0.42920 |
+| Jeffreys, 1/(π√s(1 + s)) | 2.53102 | 2.45589 | 0.07513 | 0.07513 |
+
+Two things follow plainly:
+- **The slope chart's own entropy does not pick the Cauchy.** Bayes–Laplace has more (2.000 against 1.838 nats), and
+  Jeffreys more still. Without the constraint, "most uncertain" in s prefers broad laws. The constraint does all the
+  work.
+- **The constraint's value is chart-bound.** In the slope chart it is 2 ln 2, with no π; on the chord, h = 1/(1 + s),
+  the same statement constrains E[log(h² + v²)], whose value under the Cauchy is ln 2 − 4G/π = −0.473096…
+  (G Catalan's constant; 30 digits), with π and G. A constraint that is π-free in one chart and not in another is not
+  the read's: it is the angle's measure seen through a chart. So the maximum-entropy statement in this form belongs
+  with the DHV, beside "the even turn" (R1577, R1619): the same law, reached by declaring the angle.
+
+### The SHV's statement: the handover's law of maximal entropy
+There is a form that needs no chart, because entropy of a map is not a chart's: the Kolmogorov–Sinai entropy of the
+handover T under a law it keeps is unchanged by any change of coordinates. T is rational on slopes (2s/(1 − s²) below
+the corner, (s² − 1)/(2s) above) and the corner, s = 1, is rational; nothing here needs π or an angle.
+- T is two-to-one, so no law it keeps has entropy above ln 2 a pass (its topological entropy; the variational
+  principle). The corner splits the facing into a generating partition: the bits b₁, b₂, … of the passes fix s.
+- So a kept law's entropy is the entropy rate of its bits, at most one bit a pass, and exactly one bit only if the bits
+  are fair and independent at every depth: each of the 2ⁿ slots cut by the corner's preimages under Tⁿ carries 2⁻ⁿ of
+  the heat. Those slots are the Cauchy's equal-heat slots (BIT; OBP's "each preimage carries half"), so the one law
+  with a whole bit a pass is the Cauchy.
+- **Statement.** Among the laws the handover keeps, the Cauchy is the one of maximal entropy, ln 2 a pass, and the only
+  one; every other kept law (a periodic orbit's, the image of a Bernoulli(p) word) yields less, H(p) bits. Classical:
+  the doubling's measure of maximal entropy is Lebesgue (Parry 1964 for the full shift; the variational principle,
+  Goodwyn, Dinaburg, Goodman 1969–71), carried to slopes by the conjugacy; for rational maps the measure of maximal
+  entropy is smooth only for the exceptional maps (Zdunik 1990), and the handover is one of them, which CXB used.
+- **For laws not kept**, the same holds pass by pass: the first n bits carry n − Dₙ bits, where Dₙ, the shortfall,
+  rises with n to the law's lean, KL(ν‖μ)/ln 2, and is zero at every depth only for the Cauchy. Checked by summing each
+  law's heat over the 2ⁿ slots: Bayes–Laplace Dₙ = 0, 0.02134, 0.03152, 0.03228, 0.03229 at n = 1, 2, 4, 8, 12 (lean
+  0.0323); Jeffreys 0, 0.156, 0.358, 0.498, 0.532, 0.540 at n = 1, 2, 4, 8, 12, 16 (lean 0.543, reached slowly, as its
+  singularity says). The first bit is fair for both, since the exchange alone fixes it (R1646).
+
+### What the pair of statements says
+- **One law, two maximum-entropy statements, one per vantage.** The DHV's: the most uncertain law on the even angle,
+  or, carried into a chart, the most uncertain given that chart's Jacobian. The SHV's: the law under which the cycle's
+  passes yield the most, a whole bit each, stated with a rational map and a rational corner. They agree in number, as
+  the vantages are expected to (R1615, R1651).
+- **It moves the premise once more and does not remove it** (R1645, R1649). The SHV's form says: if the read–write
+  cycle yields as much as a two-to-one step can, the stage is the Cauchy. That joins two statements already made:
+  the law the handover keeps, smooth and with the exchange (CBU; Chin, Jung and Markowsky 2019), and the law every
+  other law is carried to (OBP). Three classical routes to the same weight, each a premise in another form: keeping,
+  going to, yielding the most. Why the cycle should yield the most is not answered here.
+- **The DHV's flaw, named at its size** (R1625): stated as maximum entropy on the line, the Cauchy needs a constraint
+  that is the angle's Jacobian, so the statement hides its declaration in the constraint. Slope-chart entropy alone
+  prefers Bayes–Laplace. This is not a wrong number; it is a declaration not said.
+
+### What is not claimed
+- No new mathematics: Kapur's entry, the change of variables for differential entropy, Parry's measure, the
+  variational principle and Zdunik's theorem are classical; the shortfall Dₙ rising to the relative entropy is the
+  martingale convergence of relative entropy on refining partitions.
+- The reading, the two statements as the two vantages' and the third route to the premise, is ours as far as searched;
+  it was not searched for beyond this session's grep of the series (no prior use of Kapur, Parry or a measure of maximal
+  entropy for the handover; CXB used maximal entropy for chaos, not the stage).

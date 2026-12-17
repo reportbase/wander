@@ -1645,7 +1645,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   working note, no code. Part B, the write as erasure: the cycle's steps in Landauer's and Bennett's terms, the n-pass
   identity for what the record holds beyond the state, the Cauchy's record incompressible, what stays open. Part A, one
   page in three layers (capacity, the price of a bit, entropy per pass) of results already measured, each with its
-  classical source. SPN "The cycle as information". Carried out 17 Dec 2026 (Tom: "yes", to carrying Part B into part 1 and essay 42): part 1's paragraph "Where letting go costs, and why the Cauchy's record cannot be shortened" and its status row, essay 42's Landauer item and a §7 paragraph, the README and `essays.html`.
+  classical source. SPN "The cycle as information". Part C (17 Dec 2026, "yes, start with the maximum-entropy note"): the Cauchy as the maximum-entropy law, Kapur's statement the DHV's (the constraint the angle's Jacobian) and the handover's law of maximal entropy the SHV's; SPN "The Cauchy as the maximum-entropy law". Carried out 17 Dec 2026 (Tom: "yes", to carrying Part B into part 1 and essay 42): part 1's paragraph "Where letting go costs, and why the Cauchy's record cannot be shortened" and its status row, essay 42's Landauer item and a §7 paragraph, the README and `essays.html`.
 - `plans/trc-plan.md`, `runs/trc/` (17 Dec 2026; Tom: "plan and run the totally real cubic dial", "both"): TRC, the
   dial on Z[2cos(2π/7)], two scales in one word. `ring.py` (the ring, the size test by certified bounds on θ),
   `dial.py` (the two-rectangle domain and the digits, in integers), `geom.py` (the same in float), `bands.py` (R1668,
