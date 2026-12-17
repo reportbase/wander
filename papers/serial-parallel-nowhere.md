@@ -9019,6 +9019,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   lower-order term, the mechanism the sieve (no small factor, set by congruences on the lattice), and the bound is
   stated in joe-meyer's report. Nothing in runs 5 to 7 is new; they reproduce the floor exactly and add a control. The
   papers' wording of run 7 (runs §56, part 1, the physics paper §13.1) carries the overreach until corrected. No new rule.
+  Corrected 17 Dec (Tom: "yes"): runs §56, part 1 and the physics paper §13.1 now give the form as Chen et al.'s, the
+  plateau and bound as found before, and the sieve as the mechanism.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
