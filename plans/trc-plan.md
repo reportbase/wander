@@ -123,3 +123,34 @@ read in one word, exactly in integers, by the same two moves as before, the squa
 and the obstacle that was not one, recorded as claimed and refuted.
 
 ## Runs
+
+### Run 1 (17 December 2026): T6 killed at one point, the rest held
+
+`runs/trc/trc.py`, `run1.txt` (3,361 s on four processes), `stats.py`, `stats1.txt`; `after1.py`, `after1.txt` (worked
+out after, R1599). The ideals' table (5,761,989 rows) is kept outside the repository, sha256 `b5f1a1cf…92b1fba6`.
+
+- **T0 held: the obstacle is refuted.** 10⁶ points in float each lie in exactly one translate of F; the box held
+  833,816,805 elements and 5,761,998 candidates by float, and the integer tests put exactly the 5,761,989 ideals in F,
+  the 9 others falling just outside an edge.
+- **T2 held.** Three generators for each of the 1,920,663 split primes to 10⁸, none for any other.
+- **T1 held.** Every 16-bit word written in integers; all 664,287 to 10⁷ equal the 50-digit route's through the
+  logarithm, and float64 agrees on all 5,761,989. No test was left undecided.
+- **T3 held.** For all 1,920,663 split p the three generators multiply to ±p times a unit, and g of each is another
+  times a unit, in integers.
+- **T4 held.** The largest deviation over 256 cells falls 0.418, 0.126, 0.042, 0.012 at 10⁵, 10⁶, 10⁷, 10⁸.
+- **T5 held.** At 10⁸ the medians of U₁ and U₂ are 0.499925 and 0.500075, their correlation −0.000003: the two scales
+  even and apart.
+- **T6 killed, at 10⁷ and K = 16 alone:** Var/mean 0.398 against the control's 2.5% point 0.303. Below it at every
+  other K and X: at 10⁷ 0.514, 0.573, 0.726 (K = 64, 256, 1,024); at 10⁸ 0.134, 0.338, 0.460, 0.597. Worked out after
+  (`after1.py`): at K = 16 the value wanders 0.303, 0.163, 0.288, 0.398, 0.109, 0.134 at 10⁵, 10⁶, 3·10⁶, 10⁷, 3·10⁷,
+  10⁸, so 10⁷ is a high point of a quantity that moves a great deal at 16 cells; the kill stands.
+- **The cost (reported).** 9.27 tests of size a digit (4.6 a bit; 74 for 8 digits at the median, 124 at most), 4.34 to
+  put a generator in F; and of 427,193,902 tests none needed the bounds on θ narrowed past the first. Z[∛2]'s scale bit
+  was one test. The second scale costs a fixed factor in comparisons and nothing else: no logarithm, no growing
+  precision.
+- **What it shows.** The obstacle claimed before planning was not one: two rectangles whose edges sit at the units'
+  own coordinates tile the torus, and the dial, squaring and turning back by a unit, writes a prime ideal of a totally
+  real cubic field as two scales in one word, exactly in integers, every word to 10⁸ agreeing with the logarithm's
+  route. The two scales are even and independent, as Hecke's theorem says, and the primes more even than chance at
+  every K but one. A reproduction (Hecke 1918, 1920; the cyclotomic units; the first return of a circle rotation). The
+  reading is the series': the dial's two moves carry over to two scales at a constant price in comparisons.

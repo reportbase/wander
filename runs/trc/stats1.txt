@@ -1,0 +1,16 @@
+ideals 5761989; to 10^5, 10^6, 10^7, 10^8: 9567, 78459, 664287, 5761989
+T2: split primes 1920663, with a count other than 3: 0; generators for other primes: 0
+T1: words against the 50-digit route to 10^7: 664287 compared, 0 differ
+   float64 route: 0 of 5761989 words differ
+T3: triples checked 1920663, failing 0
+T4: largest deviation over 256 cells at 10^5..10^8: 0.4182, 0.1257, 0.0424, 0.0117
+T5: median of U1 0.499925 (band 0.499510 to 0.500435) in
+T5: median of U2 0.500075 (band 0.499565 to 0.500490) in
+T5: corr(U1, U2) -0.000003 (band -0.000426 to 0.000365) in
+T6 at 1e+07: K=16 0.398 (< 0.303 NO); K=64 0.514 (< 0.624 yes); K=256 0.573 (< 0.831 yes); K=1024 0.726 (< 0.905 yes)
+T6 at 1e+08: K=16 0.134 (< 0.381 yes); K=64 0.338 (< 0.663 yes); K=256 0.460 (< 0.810 yes); K=1024 0.597 (< 0.896 yes)
+cost: tests of size per digit 9.268 (largest for one ideal 124); tests needing the bounds on theta narrowed 0 of 427193902; putting a generator in F 4.34 tests
+   tests for 8 digits, 5th/50th/95th percentiles [54.0, 74.0, 96.0]
+reported: cells farthest from even (256): 188 z -1.75, 68 z -1.72, 96 z +1.55, 120 z +1.49, 38 z -1.46
+
+T1: held  T2: held  T3: held  T4: held  T5: held  T6: KILLED
