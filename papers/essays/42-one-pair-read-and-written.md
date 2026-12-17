@@ -373,6 +373,13 @@ against the usual average's 47.9. The fold pays about half here, as a middle is 
 guess failed: how much the fold's answer would scatter was itself too uncertain, from so few showers, to be pinned as
 tightly as was written.
 
+And the same question was put to the planets (EXM). A planet's mass is published again and again, each time with
+an error its authors quote; the latest is held back, and the earlier ones are asked for it two ways, by their middle
+value and by their average weighted by the quoted errors. Here the quoted errors mostly hold, and the weighted average
+is ahead, by what honest errors would give it. But one planet in twelve is missed by more than three of its errors,
+and for those the middle is nearer, seven times in ten: a single solution gone astray, which the middle simply sets
+aside. Among the particles the misses had leaned together, and the middle could not help.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and

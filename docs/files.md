@@ -1646,7 +1646,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   scored against the older median and weighted mean). `design.py` builds the sample from the errors and dates alone and
   simulates the bands (R1668), `bands.txt` its output; `exm.py` takes the masses' file. Run 1: EK1, EK2 killed (the
   declared σ hold at their core), E3, E4 held (in the tail the median is nearer, 14 of 20, and the order's interval
-  keeps its band). SPN "EXM run 1". No page. Data stays outside the repo.
+  keeps its band). SPN "EXM run 1". No page. Data stays outside the repo. Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §60, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - `plans/xtl-plan.md`, `runs/xtl/` (17 Dec 2026; Tom: "plan and run the shower-depth tail test"): XTL, the tail of
   the shower-depth distribution (Λ_η, which carries the proton–air cross-section) in the Auger open data's hybrid events
   (the AUG file), by the likelihood and by one bit an event at a pivot moved to the tail's median. `xtl.py` takes the

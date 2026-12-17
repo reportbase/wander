@@ -2823,6 +2823,14 @@ a pivot moved until half the tail lies beyond it, Λ = median/ln 2: 49.6 ± 4.0 
 information, as an exponential's median is known to. The open data's Λ sits 2.7σ below Auger's 55.8, a selection not
 reproduced; the cross-section itself is not reached here. A reproduction of the route.
 
+KNV's design was taken to a second field (EXM run 1): the NASA Exoplanet Archive's true masses, 252 planets with
+four or more solutions, the latest scored against the older ones, with the bands simulated on the design before any
+mass was read (R1668). There the quoted σ hold at their core: the weighted mean is nearer in 0.544 and its 1σ interval
+holds 0.722, both inside what honest errors give. They fail in the tail: 20 planets miss by more than 3σ, where 0.67
+are expected, and there the median is nearer in 14. The order's interval holds 0.591, inside its simulated band. So
+the misses are single solutions off by themselves, which the order holds, not KNV's older values leaning together,
+which no read of them can see. A reproduction; the split by field rests on 20 planets.
+
 ### 13.2 The seams found
 
 | Question | The read (SHV) | The carried view (DHV) | Kind | Where found |
@@ -2868,6 +2876,7 @@ reproduced; the cross-section itself is not reached here. A reproduction of the 
 | One star's distance from its own parallax | the interval ϖ ± kσ through the exchange, reaching ∞ where the parallax gives no upper bound; it holds the truth at its nominal rate at every f (65.6–69.3% against 68.3%), declaring nothing | a finite interval from a declared prior; at its nominal rate only where the parallax dominates, 25–52% at f ≥ 1, missing toward the prior | Q | SPX |
 | One quantity from many published values (H₀) | the median, 68 (95% range 66–69) on Huchra's 583 values, declaring nothing of the quoted errors; within 1 when any large method group is dropped | the inverse-variance mean, declaring every σ: 66.4, eight formal errors below the median, with a quarter of entries beyond 2σ; one stray entry quoted at σ 0.03 takes it to 20 | Q | HMD |
 | The same, scored against values known later (172 PDG quantities) | the median nearer in 0.372; where the weighted mean misses by 3σ, the median misses by as much; its order interval holds in 0.599 against 0.821 | the weighted mean nearer in 0.628; its 1σ interval holds in 0.471 against 0.683, 14% beyond 3σ | Q, measured | KNV |
+| The same on exoplanet masses, against the latest solution (252 planets) | the median nearer in 0.456; beyond 3σ (20 planets) nearer in 14; its order interval holds in 0.591, inside its simulated band | the weighted mean nearer in 0.544; its 1σ interval holds in 0.722, inside the honest band; 0.079 beyond 3σ against 0.003 | Q, measured | EXM |
 | A correlation from bits | pivots levelled on comparison bits at the ratio's quartiles, ρ = a/√(a² + b²): no π, no trigonometric call, one root; within 0.0037 of the full-resolution ρ on LIGO; both values needed at the comparator | the one-bit correlator, ρ = sin(πr/2) from signs alone: π and a sine a lag; within 0.0038 | N | OBC |
 | A convergent point | votes, one bit a star a step: the least-absolute point, no squares; holds at a tenth of field stars (0.74°), breaks at a quarter | the least-squares eigenvector, or every star placed by its parallax and the mean velocity taken; moves 17.65° at a tenth | Q, measured | CPV, HYC |
 | A resonance's mass and width (the Z) | the votes' median, one bit an event, no model: 90.758 GeV; the quartiles' half-width 1.698, the line blurred | the Voigt fit, a declared Gaussian and Γ put in: 90.765, σ 1.585; with Γ free, width and blur not parted (Γ 3.77 against 2.50) | N for the centre, Q for the width | ZBW |

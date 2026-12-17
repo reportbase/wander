@@ -1618,3 +1618,23 @@ Predictions first.
     took only the resampling's noise. The sixth band set without the draws' real spread (Hall and Martin 1988 on the
     median's bootstrap).
 - A reproduction of the route on the quantity that carries σ_p-air, not of the cross-section.
+
+## 60. Exoplanet masses: the median and the weighted mean against the latest solution (EXM run 1)
+
+`plans/exm-plan.md`, `runs/exm/design.py`, `bands.txt`, `exm.py`, `run1.txt`; SPN "EXM run 1". Predictions first; the
+bands simulated on the design before any mass was read (R1668's first use).
+
+- Run 1 (17 Dec 2026, Tom: "plan and run the exoplanet mass test"): **E3, E4 not killed; EK1, EK2 killed**.
+  - The data: the NASA Exoplanet Archive's table `ps`, true masses with both errors; 252 planets with four or more
+    solutions, the latest by publication month taken as T and scored against the 1,109 older ones.
+  - The bands: 2,000 whole samples on the design with the quoted σ taken as honest. They put the median interval's
+    share near 0.62, not its nominal 0.826, T having noise of its own.
+  - EK1 killed: the weighted mean nearer in 0.544, inside the honest band (0.504 to 0.623); the prediction allowed 0.504.
+  - EK2 killed: its 1σ interval holds T in 0.722, inside the honest band (0.627 to 0.738). The core of the declarations
+    holds; the tail does not: 20 planets beyond 3σ against 0.67 expected (0.921 within 3σ against 0.997).
+  - E3 held: of those 20, the median nearer in 14 (chance 0.058 under ½).
+  - E4 held: the median's order interval holds T in 0.591, inside its band (0.568 to 0.679).
+  - Against KNV: there the misses leaned together and the median failed with the weighted mean; here they are single
+    solutions off by themselves, which the order holds (R1609).
+- A reproduction (Stigler 1977; Henrion and Fischhoff 1986; Bailey 2017); the split by field is the run's own piece, on
+  20 planets.
