@@ -9275,6 +9275,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   members' median distance from the motion's pivot, half or more past D/2, where almost no member lies; the cumulative
   score keeps the edge moving while a ring holds a little more than the field's mean, so the band runs several times
   wider than the members. Purity's loss is the edge's, not the comparison's. Runs §50. No new rule.
+- **OCB run 1** (17 Dec 2026; Tom: "plan and run the open cluster blind test", after GCP; `plans/ocb-plan.md`,
+  `runs/ocb/`). O1 to O3 held, O4 and O5 killed. GCP's question blind in the disc: the 40 richest of Hunt and
+  Reffert's open clusters at 1.5–6 kpc and |b| ≥ 3°, chosen by a rule committed before any star was fetched; 6 kept
+  (3.2 to 4.2 kpc; 33 dropped for field stars among the faint members, one for its truth's error), 7,304 members at
+  G ≥ 17 scored against each cluster's median from its members at G < 17. The band repaired with a scale shared by
+  every star, which made it wide. The read's interval covers 67.7% to 71.3% at f 0.5 to 5, its misses even (51.3% too
+  near). Bailer-Jones et al.'s covers 78.8%, 74.2% and 73.9%, above the read, killing O4 (under 53.3% at f ≥ 2): the
+  prior's length lies near these clusters, and right where the parallax says little it helps. O5 killed by Pismis 2,
+  nearest the plane, its misses 75% long against 80%. With GCP: the read holds its rate in halo and disc alike; the
+  carried interval's coverage, 7% to 79%, is set by where its prior lies against the truth. A reproduction (Neyman
+  1937; Bailer-Jones et al. 2021); kind Q. No new rule. Carried out 17 Dec 2026 (Tom: "yes", to updating the papers and essays): runs §67, part 1, the physics paper §13.1 and §13.2, essay 42 §7, the README and `essays.html`.
 - **BLC run 12, the field's level read beside the cluster in parallax** (17 Dec 2026; Tom: "yes", to "Should I write and
   run BLC run 12 with a tighter band edge, or close BLC?"; `runs/blc/fetch12.py`, `blc12.py`, `run12.txt`). Part A, the
   thirty-one clusters of runs 2 to 11 (not evidence), 24 of 124 killed against 17 predicted, every predicted kill made;

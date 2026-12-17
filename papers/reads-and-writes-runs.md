@@ -1844,3 +1844,25 @@ first, the bands from the stars' errors and the clusters' distances alone (R1668
   its rate at every f and its misses even; one that needs a declared prior to be finite holds the truth for one star in
   fifteen at f ≥ 5, missing toward its prior. Kind Q.
 
+## 67. One star's parallax in open clusters, blind (OCB run 1)
+
+`plans/ocb-plan.md`, `runs/ocb/fetch.py`, `fetch.txt`, `common.py`, `bands.py`, `bands.txt`, `ocb.py`, `run1.txt`; SPN
+"OCB run 1". GCP's question in the disc, on clusters chosen by a rule committed before any star was fetched (the 40
+richest of Hunt and Reffert's open clusters at 1.5–6 kpc, |b| ≥ 3°), the truth each cluster's median parallax of its
+members at G < 17, the test its members at G ≥ 17; the band repaired from GCP's with a scale shared by every star
+(R1668).
+
+- Run 1 (17 Dec 2026, Tom: "plan and run the open cluster blind test"): **O1, O2, O3 held; O4 and O5 killed.**
+  - 6 clusters kept (3.2 to 4.2 kpc), 7,304 test members; 33 dropped because faint field stars share the clusters'
+    motions, one for its truth's error. The shared scale made the bands wide, so O1 was a weak test.
+  - The read covers 69.5%, 67.7% and 71.3% at f 0.5–1, 1–2 and 2–5, reaches ∞ as its errors give, and misses even
+    (51.3% too near).
+  - O4 killed: Bailer-Jones et al.'s interval covers 78.8%, 74.2% and 73.9%, above the read and above 68.3%. The
+    prior's length lies near these clusters, and a right prior helps a weak parallax; its finite intervals 0.75 to 1.12
+    wide in ln d against the read's 1.25 to 1.78.
+  - O5 killed by Pismis 2 (b = −3.3°), 75% of its carried misses long against 80%; the other five miss short, 97% to
+    100%.
+- A reproduction (Neyman 1937; Bailer-Jones et al. 2021). The reading, with GCP: the read keeps its rate in halo and
+  disc alike, declaring nothing; the carried interval runs from 7% in the far halo to 79% in the disc, set by where its
+  prior lies against the truth, which one star does not tell it. Kind Q.
+

@@ -418,6 +418,12 @@ distances measured before Gaia, the plain range held the truth about two times i
 on both sides alike; the faintest stars' range held it a little more often than the run allowed, a band drawn too
 narrow. The published range, for the faintest, held it once in fifteen, and almost always fell short, toward its guess.
 
+And then in the disc, blind (OCB): six clusters ten to thirteen thousand light-years away, picked by a
+rule written before a star was fetched. The plain range held the truth about two times in three again. The published
+range did better here, three times in four, because its guess about where stars usually are happened to be right for
+these clusters. Put beside the halo, the lesson is the guess's: right, it helps; wrong, it misleads; and one star
+cannot say which. The plain range does the same in both places.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and

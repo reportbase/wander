@@ -1,0 +1,46 @@
+clusters kept 6, dropped after selection 34
+   dropped Collinder_261 field 290.5 of 2495 test members > 5%
+   dropped NGC_6819 field 497.3 of 1395 test members > 5%
+   dropped Melotte_66 field 145.2 of 1281 test members > 5%
+   dropped Berkeley_53 field 95.0 of 1443 test members > 5%
+   dropped Melotte_71 field 67.7 of 604 test members > 5%
+   dropped NGC_2141 field 324.3 of 1446 test members > 5%
+   dropped NGC_7044 field 107.3 of 856 test members > 5%
+   dropped NGC_6939 field 88.7 of 404 test members > 5%
+   dropped NGC_1245 field 173.5 of 618 test members > 5%
+   dropped King_11 field 122.5 of 910 test members > 5%
+   dropped NGC_6253 field 1296.5 of 1604 test members > 5%
+   dropped NGC_2204 field 206.8 of 792 test members > 5%
+   dropped NGC_2660 field 137.8 of 600 test members > 5%
+   dropped IC_1276 field 236.7 of 1885 test members > 5%
+   dropped Berkeley_18 field 532.2 of 2061 test members > 5%
+   dropped Gaia_1 field 748.8 of 1743 test members > 5%
+   dropped IC_361 field 157.5 of 792 test members > 5%
+   dropped NGC_457 field 542.3 of 925 test members > 5%
+   dropped NGC_2658 field 385.5 of 771 test members > 5%
+   dropped NGC_2439 field 363.0 of 698 test members > 5%
+   dropped NGC_2420 field 25.0 of 345 test members > 5%
+   dropped NGC_3960 field 678.2 of 963 test members > 5%
+   dropped Ruprecht_112 field 2330.3 of 3169 test members > 5%
+   dropped Tombaugh_1 field 119.2 of 431 test members > 5%
+   dropped NGC_2324 field 380.2 of 713 test members > 5%
+   dropped Melotte_101 field 1917.5 of 2267 test members > 5%
+   dropped Berkeley_17 field 80.7 of 702 test members > 5%
+   dropped FSR_0166 field 943.3 of 1324 test members > 5%
+   dropped Berkeley_32 field 290.5 of 686 test members > 5%
+   dropped NGC_2355 field 26.5 of 248 test members > 5%
+   dropped NGC_1193 truth 0.1860 mas, its error 0.0152 > 5%
+   dropped NGC_6645 field 742.5 of 820 test members > 5%
+   dropped Ruprecht_68 field 68.2 of 354 test members > 5%
+   dropped NGC_2627 field 1013.7 of 1274 test members > 5%
+   kept NGC_6791               4.19 kpc  b   10.9  truth 0.2369 +- 0.0027 mas from 266  test 3492  field 101.7
+   kept NGC_2506               3.14 kpc  b    9.9  truth 0.3130 +- 0.0019 mas from 657  test 1160  field 42.8
+   kept NGC_2243               3.93 kpc  b  -18.0  truth 0.2531 +- 0.0030 mas from 231  test 649  field 21.3
+   kept Berkeley_39            3.81 kpc  b   10.1  truth 0.2618 +- 0.0048 mas from 189  test 881  field 43.2
+   kept Pismis_2               3.52 kpc  b   -3.3  truth 0.2781 +- 0.0058 mas from 62  test 609  field 27.5
+   kept Berkeley_8             3.25 kpc  b   13.2  truth 0.2989 +- 0.0066 mas from 81  test 513  field 21.5
+test members 7304; by bin: [0, 0.2) 9, [0.2, 0.5) 3010, [0.5, 1) 2153, [1, 2) 1524, [2, 5) 575, [5, inf) 33
+judged bins: (0.5, 1), (1, 2), (2, 5)
+O1 the read covers: [0.5, 1) 0.5741 to 0.7394  [1, 2) 0.5781 to 0.7467  [2, 5) 0.5670 to 0.7600
+O2 the read reaches infinity: [0.5, 1) 0.3279 to 0.4176  [1, 2) 0.5768 to 0.6575  [2, 5) 0.6730 to 0.7983
+O3 share of the read's misses at f >= 1 that are too near: 0.4493 to 0.5666

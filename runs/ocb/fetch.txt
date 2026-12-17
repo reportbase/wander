@@ -1,0 +1,43 @@
+Hunt-Reffert rows 7167
+passing the rule 644; the 40 richest taken
+NGC_6791   count   10630 fetched   10630 parts 1 sha256 31ab6acfcbe9cd7d
+Collinder_261 count   29186 fetched   29186 parts 2 sha256 0974274b46898d8c
+NGC_2506   count    5627 fetched    5627 parts 1 sha256 fc68eb3559018dcf
+NGC_6819   count   22095 fetched   22095 parts 2 sha256 55e6b6e77d2a8676
+Melotte_66 count    7574 fetched    7574 parts 1 sha256 9edf6e4a4ec45838
+Berkeley_53 count    8506 fetched    8506 parts 1 sha256 0257bc0f5e6c7584
+NGC_2243   count    2147 fetched    2147 parts 1 sha256 11b050f109a3f23f
+Melotte_71 count    6911 fetched    6911 parts 1 sha256 f131ec4e2c4e2c4c
+NGC_2141   count   14035 fetched   14035 parts 1 sha256 c63fcfef8eca45ba
+NGC_7044   count    7210 fetched    7210 parts 1 sha256 6a3ac92b37d8ae77
+Berkeley_39 count    4488 fetched    4488 parts 1 sha256 bd0bf86dc1cf4cb4
+NGC_6939   count    6951 fetched    6951 parts 1 sha256 8031049e3f6a3ec4
+NGC_1245   count    9138 fetched    9138 parts 1 sha256 e68eeecccf9f9f87
+King_11    count    6939 fetched    6939 parts 1 sha256 026319339b0abc69
+NGC_6253   count   66862 fetched   66862 parts 4 sha256 8a9145c1abf60b74
+NGC_2204   count    9888 fetched    9888 parts 1 sha256 f162d6c03bc188bc
+NGC_2660   count   11555 fetched   11555 parts 1 sha256 23fa276d7fefc36f
+IC_1276    count   18239 fetched   18239 parts 1 sha256 36aeed895e1c12e4
+Berkeley_18 count   23030 fetched   23030 parts 2 sha256 ccaa47d588b2fa41
+Gaia_1     count   23192 fetched   23192 parts 2 sha256 d6e878e9a6f60b3c
+IC_361     count    9756 fetched    9756 parts 1 sha256 0bec78c576400b04
+NGC_457    count   21228 fetched   21228 parts 2 sha256 ba9156a974d34ccf
+NGC_2658   count   13659 fetched   13659 parts 1 sha256 9f14feb66e37693c
+NGC_2439   count   18068 fetched   18068 parts 1 sha256 0aa87166caba3688
+NGC_2420   count    2329 fetched    2329 parts 1 sha256 a2736fc3bac93962
+Pismis_2   count    2464 fetched    2464 parts 1 sha256 af1cfe9a6fba9b38
+Berkeley_8 count    1975 fetched    1975 parts 1 sha256 5a724fecbbaefc61
+NGC_3960   count   31741 fetched   31741 parts 2 sha256 306241c82958df57
+Ruprecht_112 count  164534 fetched  164534 parts 9 sha256 4a33cd6dd9d0a8c9
+Tombaugh_1 count    9992 fetched    9992 parts 1 sha256 c449c5d01c4041dc
+NGC_2324   count   12866 fetched   12866 parts 1 sha256 dfcb44596364e8b7
+Melotte_101 count   91646 fetched   91646 parts 5 sha256 0d7cc2368de469ed
+Berkeley_17 count    7581 fetched    7581 parts 1 sha256 6912e3a5cd110115
+FSR_0166   count   44252 fetched   44252 parts 3 sha256 06a98067b78fbd8b
+Berkeley_32 count   14364 fetched   14364 parts 1 sha256 83affd1fde63e17a
+NGC_2355   count    2820 fetched    2820 parts 1 sha256 8d005b9b745d2bc3
+NGC_1193   count    1891 fetched    1891 parts 1 sha256 1ef3809dc4607954
+NGC_6645   count   61962 fetched   61962 parts 4 sha256 22ae3050c1060e21
+Ruprecht_68 count    6664 fetched    6664 parts 1 sha256 aaee372fdc668ac2
+NGC_2627   count   42430 fetched   42430 parts 3 sha256 7561313f18bb80be
+all 40 clusters, 856425 rows, 0 cut short; sha256 of the per-cluster hashes 718af59c6d45bb10329ac037fe915f4bc1be1d5d580c167fb2e30c3c6b698c15
