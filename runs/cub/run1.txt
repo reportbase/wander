@@ -1,0 +1,6 @@
+generators: 5760342 (9.8 s)
+Q2 X=1e+05: 9483 ideals, residue count 9483; primes whose count differs: 0
+Q2 X=1e+06: 78361 ideals, residue count 78361; primes whose count differs: 0
+Q2 X=1e+07: 664144 ideals, residue count 664144; primes whose count differs: 0
+Q2 X=1e+08: 5760342 ideals, residue count 5760342; primes whose count differs: 0
+Q3: 959802 fully split p, products ±p eps^k with k = 0, 1, 2: [0, 479901, 479901]; not of that form: 0 (5.0 s)
