@@ -90,3 +90,37 @@ resonance as the stage itself, its centre found by one bit an event, its width t
 declared Gaussian.
 
 ## Runs
+
+### Run 1 (17 December 2026): none killed
+
+`runs/zbw/zbw.py`, output `runs/zbw/run1.txt`; one second. The file's sha256 matched. Its `M` agrees with the
+four-vectors' mass to 3·10⁻⁸ GeV. Of the 2,304 events, 1,775 lie in the self-centred ±10 GeV window. The window settled
+in four moves; the last pass took 92 bit-steps for the three pivots.
+
+| | value (GeV) | PDG 2026 | verdict |
+| --- | --- | --- | --- |
+| the votes' median | 90.758 ± 0.060 | 91.188 | Z1 held (0.430 off) |
+| fit (a), Γ fixed: M | 90.765 ± 0.068 | 91.188 | Z2 held (0.423 off) |
+| median − fit (a) M | 0.0075 | | Z3 held |
+| quartile half-width b | 1.698 ± 0.057 | Γ/2 = 1.248 | Z4 held |
+| Voigt b from fit (a)'s σ = 1.585 and the PDG's Γ | 1.719 | | Z5 held (1.2% from b) |
+
+- **The two routes agree to 7.5 MeV**, a tenth of either's statistical error. Both stand 0.43 GeV below the PDG, the
+  same offset. That is the detector's momentum scale in this sample (0.47%), which no estimator of the peak can remove.
+  It sits inside the 0.5 GeV the plan allowed, but nearer its edge than expected.
+- **The read's spread is the stage blurred, and no more.** The Breit–Wigner's own half-width, blurred by the Gaussian
+  the fit declares (σ = 1.59 GeV), gives 1.719 GeV; the votes' quartiles give 1.698.
+- **Fit (b), all free, cannot separate the width from the blur:** Γ 3.77 ± 0.35, σ 0.66 ± 0.42. The likelihood trades
+  one for the other along the tail. Γ comes out 1.3 GeV too wide where the radiative tail and the background, neither
+  modelled, are taken for width. This was named as the DHV's step before the run. Here it fails without the PDG's Γ put
+  in.
+- **The window.** ±5 GeV: median 90.779, b 1.394. ±15 GeV: median 90.665, b 1.824. The median moves 0.11 GeV low as the
+  low-side tail enters; 21.6% of all events lie below 81 GeV.
+
+A reproduction: the Z's mass and the line's width from CMS dimuons, the votes' median and the Voigt fit one answer. What
+the run adds to the series:
+- the Cauchy met as nature's line shape, not as a framing;
+- its centre found by bits with no fit and no model;
+- its width needing a declared Gaussian (the DHV's step) to be split from the resolution.
+
+Not checked: the file against CERN's own record (the portal gave 504), and the sample's momentum-scale correction.
