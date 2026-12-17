@@ -2752,7 +2752,18 @@ or a floor, for more bits at small X to settle. It is a floor (GPD run 6): with 
 chance at 10⁷ from K = 20,000 to 350,000, while each window still holds two primes or more, and reach 1 only where a
 window holds at most one prime and the ratio must be 1 − m. The shortfall shrinks with X (about 0.24, 0.21, 0.16 at
 10⁵, 10⁶, 10⁷), and times ln X it is about the primes' share of the lattice's points: the lattice's local order kept at
-the primes' density is the candidate, a lower-order term going as 1/ln X, measured and not yet tested.
+the primes' density is the candidate, a lower-order term going as 1/ln X, measured and not yet tested. It is not that
+(GPD run 7): the lattice thinned at random to the primes' count and profile is at 0.95 to 0.97 of chance at the floor
+points, and the primes sit below 1 − Σq²/Σq, the least any independent thinning can reach whatever the points'
+arrangement. So no choice of directions made point by point at the primes' density is as even: which numbers are prime
+is tied to where their angles fall. The runs part stage and play cleanly. The stage, the equal-heat slots, gives the
+fairness (Hecke's theorem says the primes' slopes are Cauchy); the play, primality, gives the rest: the rigidity at
+long range, Rudnick and Waxman's through the Hecke zeros, and the floor at short range, which has the form of Chen et
+al.'s lower-order term (arXiv:1901.07386: flat in K for √X < K < X, a constant over log X) and is reproduced
+elsewhere by sieve models (joe-meyer/primes-research, unrefereed, the same plateau at 10⁸ to 10¹⁰): a prime has no
+small factor, a condition set by congruences on the lattice, so which points are kept is tied to where they sit. The
+floor is known; the runs reproduce it with exact words and add the control. The series' own geometric guess at the switch, the
+edge picture, was killed: the stage stops at the fairness.
 
 ### 13.2 The seams found
 

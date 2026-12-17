@@ -319,7 +319,10 @@ switch, and where this series guessed the switch would sit, the slot as narrow a
 Finer still, the answer is a floor: as long as a slot holds a prime or two to compare, the primes stay a fixed step more
 even than chance, and only when a slot is so thin it holds one prime or none does the difference vanish, as it must,
 having nothing left to count. The step shrinks slowly as the primes grow, about as fast as primes thin out among the
-whole-number points, a hint, not yet tested, that the primes keep a share of the grid's own order.
+whole-number points, a hint that the primes keep a share of the grid's own order. The hint was wrong. Pick the grid's
+points at random, at exactly the primes' rate, and they are nearly as uneven as raisins; and no way of picking points
+one at a time, from any grid at all, can be as even as the primes are. The primes keep apart from one another in
+direction because they are prime. The slots are fair because of the stage; the extra evenness is the arithmetic's own.
 
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:

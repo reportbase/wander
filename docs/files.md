@@ -1667,7 +1667,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   Run 7 (17 Dec 2026, Tom: "plan and run the thinned lattice test"): `gpd7.py` (imports `gpd6.py`, reads its cached
   words; about 2 minutes; the lattice's words cached as `lattice20.npy`) thins every primitive lattice point to 10⁷ at
   random to the primes' count and profile: near chance at depth (0.95 to 0.97), far above the primes, and the primes
-  fall below 1 − Σq²/Σq, the least any independent thinning can reach. SPN "GPD run 7".
+  fall below 1 − Σq²/Σq, the least any independent thinning can reach. SPN "GPD run 7". The literature on the floor
+  (17 Dec 2026, Tom: "yes proceed"): the plan's "After run 7" and SPN "GPD: the literature on the floor" (Chen et al.'s
+  lower-order term in form; the same plateau and bound in joe-meyer/primes-research; the sieve the mechanism).
+  Carried into runs §56, part 1 and the physics paper §13.1 the same day (Tom: "yes"), correcting run 7's wording. Carried out 17 Dec 2026 (Tom:
+  "Update the papers and essays and merge") in the same passages as runs 1 to 6.
   Carried out 17 Dec 2026 in the same passages as runs 1 to 3, and `essays.html` (entry 42).
   17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs 1 and 2 carried out: runs §56; part 1 (a status row
   after ZBW's); the physics paper §13.1 (a paragraph after ZBW's) and §13.2 (a seam row after ZBW's); essay 42 §7 (a
