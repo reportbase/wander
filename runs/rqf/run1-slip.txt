@@ -1,0 +1,3 @@
+R2 X=1e+07: 332214 ideals in the lower half, 332214 distinct p, 332213 split primes: DIFFER
+R2 X=1e+08: 2880377 ideals in the lower half, 2880377 distinct p, 2880376 split primes: DIFFER
+points: 15.7 s

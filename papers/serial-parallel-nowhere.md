@@ -9161,6 +9161,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Waxman's Lemma 2.1). No new rule.
   Carried out 17 Dec 2026 (Tom: "Update the papers and essays and merge"): runs §63, part 1, the physics paper §13.1
   and §13.2, essay 42 §7, the README and `essays.html`.
+- **RQF run 1** (17 Dec 2026; Tom: "plan and run the real quadratic test"; `plans/rqf-plan.md`, `runs/rqf/`). None
+  killed. The dial on Z[√2], a real quadratic field: an ideal's x = |α/α′| on [1, ε²), ε = 1 + √2; the bit x ≥ ε, the
+  handover squaring α (doubling log x) and √2 − 1 turning it back; every test the sign of α − ε^k|α′|, a pair of
+  integers. Every split prime ideal to 10⁸ (2.88 million in the lower half) written exactly against 50-digit logarithms,
+  no edge possible (R1, R2); Hecke's evenness (R3); the lower half's median 1.553764 against √ε = 1.553774, the
+  quartiles at ε^(1/4) and ε^(3/4) (R4): the primes spread as dx/x, the scale law; below chance at every K, 0.410 at
+  K = 256 (R5). The hole by x = 1, where the inert primes lie, as by the axis on the imaginary lattices. A slip recorded:
+  the first execution let in the ramified √2, caught by R2's count and stopped before any word. A reproduction (Hecke
+  1920; Pell; Fermat). The reading: the series' two laws, the turn's and the scale's, are the imaginary and the real
+  quadratic fields under one dial. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

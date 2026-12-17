@@ -1,0 +1,14 @@
+R2 X=1e+07: 332213 ideals in the lower half, 332213 distinct p, 332213 split primes: equal
+R2 X=1e+08: 2880376 ideals in the lower half, 2880376 distinct p, 2880376 split primes: equal
+points: 22.3 s
+the dial, 12 bits: 549.5 s; no edge met; largest integer at the last read 54427 bits
+conjugates dialled to 1e6: 39221, 0 not 4095 - w
+R1: 332213 words to 1e7 against 50-digit logarithms: 0 differ (5.3 s); float64 on all 2880376: 0 differ
+bytes X=1e+05 N=9566: max |dev|/e 0.8930 (Poisson sd/e 0.1636), at slot 0 (z -5.46)
+bytes X=1e+06 N=78442: max |dev|/e 0.1221 (Poisson sd/e 0.0571), at slot 71 (z -2.14)
+bytes X=1e+07 N=664426: max |dev|/e 0.0433 (Poisson sd/e 0.0196), at slot 0 (z -2.21)
+R4: lower half, median of x 1.553764 (sqrt eps 1.553774; even in x 1.707107); quartiles 1.246602, 1.936799 (eps^1/4 1.246505, eps^3/4 1.936787)
+R5 X=1e+07: K=16 0.211  K=32 0.252  K=64 0.338  K=128 0.428  K=256 0.500  K=512 0.598  K=1024 0.716
+R5 X=1e+08: K=16 0.129  K=32 0.204  K=64 0.282  K=128 0.338  K=256 0.410  K=512 0.511  K=1024 0.609
+
+R1: held  R2: held  R3: held  R4: held  R5: held

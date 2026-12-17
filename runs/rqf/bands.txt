@@ -1,0 +1,6 @@
+X=1e+07: 332213 split primes, so 664426 prime ideals (332213 in the lower half)
+   Var/mean control 2.5%: K=16 0.368  K=32 0.510  K=64 0.661  K=128 0.741  K=256 0.825  K=512 0.862  K=1024 0.898
+X=1e+08: 2880376 split primes, so 5760752 prime ideals (2880376 in the lower half)
+   Var/mean control 2.5%: K=16 0.375  K=32 0.529  K=64 0.639  K=128 0.728  K=256 0.825  K=512 0.886  K=1024 0.922
+   lower half, median of x: log-even value 1.553774; control 0.5% 1.552734, 99.5% 1.554814
+   (even in x itself would give 1.707107)
