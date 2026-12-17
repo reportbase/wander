@@ -79,3 +79,32 @@ series' two laws, the turn's (the Cauchy) and the scale's (dx/x), are the imagin
 one dial.
 
 ## Runs
+
+### Run 1 (17 December 2026): none killed
+
+`runs/rqf/rqf.py`, `runs/rqf/run1.txt`; `runs/rqf/run1-slip.txt` (the first execution, stopped).
+
+- **A slip, recorded.** The first execution's enumeration let in √2 (n = 2, the ramified prime, at x = 1), so R2's
+  count came out one over (2,880,377 against 2,880,376; `run1-slip.txt`). It was stopped there, before any word was
+  written, the ramified prime left out as the route says, and run again. The same stop changed the dial's tests from
+  carrying the norm (which squares every step, too slow) to the sign of α − ε^k|α′|, a pair of integers: the same
+  comparison, so the same words. Nothing in the plan was changed.
+- **R2 held.** The lower half holds 2,880,376 ideals to 10⁸ (332,213 to 10⁷), one for each split prime p ≡ ±1 (mod 8).
+- **R1 held.** Every word written in integers with no edge met (550 s on four processes; the largest integer 54,427
+  bits); all 332,213 to 10⁷ equal the 50-digit logarithm's, which needs √2 and a logarithm; the float64 logarithm agrees
+  on all 2.88 million; 39,221 conjugates dialled to 10⁶ all give 4095 − w.
+- **R3 held.** The largest byte-slot deviation falls 0.893, 0.122, 0.043 at 10⁵, 10⁶, 10⁷.
+- **R4 held.** The lower half's median of x is 1.553764 against √ε = 1.553774 (band 1.552734 to 1.554814); even in x
+  would give 1.707107. Its quartiles are 1.246602 and 1.936799 against ε^(1/4) = 1.246505 and ε^(3/4) = 1.936787. The
+  primes spread as dx/x: the scale law.
+- **R5 held.** Var/mean below the control's 2.5% point at every K and both X; at K = 256 and 10⁸, 0.410, beside the
+  imaginary fields' 0.361 (Z[i]), 0.374 (Z[ω]), 0.354 and 0.550 (Z[√−5]'s classes).
+- **Reported.** The largest deviation sits at slot 0 at 10⁵ (z −5.46) and 10⁷ (z −2.21): x = 1, where the inert and
+  ramified primes lie (their generators rational or √2, α′ = ±α). The split primes avoid it, as they avoid the axis on
+  the imaginary lattices: the same hole, met on the scale's circle.
+- **What it shows.** The dial reads a real quadratic field as it read the imaginary ones: the bit a sign of integers,
+  the handover the ring's squaring with a unit turning it back, every word exact, no edge possible. What it reads there
+  is the scale law, even in log x, where the imaginary fields gave the turn's Cauchy. The series' two laws, the turn's
+  and the scale's, are the two kinds of quadratic field under one dial, and the doubling that the series' levels are
+  made of is here the squaring that doubles log x. A reproduction: Hecke (1920), Pell's units, the split primes (Fermat).
+  The reading is the series'.
