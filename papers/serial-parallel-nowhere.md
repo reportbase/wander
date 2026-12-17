@@ -9370,6 +9370,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   of V is counted, facts relative to an observer, the weight on the sweep); §13.4's estimation bullet points to it. Part
   1 gains the same in brief in "The thesis met, the DHV's flaws, where the SHV is preferred", and one sentence closing
   the abstract. Nothing cut; no new rule.
+- **The Cauchy as the maximum-entropy law** (17 Dec 2026; Tom: "yes, start with the maximum-entropy note";
+  `plans/information-theory.md` Part C). No run. Kapur's statement, the Cauchy the most uncertain law on the line given
+  E[log(1 + s²)], is the DHV's: h_s = h_θ + E[log(1 + s²)], so the constraint is the chart's Jacobian back to the even
+  angle (checked on the Cauchy, Bayes–Laplace and Jeffreys; slope-chart entropy alone prefers Bayes–Laplace, 2.000
+  against 1.838 nats; the constraint 2 ln 2 in slopes, ln 2 − 4G/π on the chord). The SHV's statement needs no chart:
+  among the laws the handover keeps, the Cauchy is the one of maximal entropy, a whole bit a pass, stated with a rational
+  map and a rational corner (Parry; the variational principle; Zdunik); for laws not kept the first n bits fall short by
+  Dₙ, rising to the lean (Bayes–Laplace to 0.0323, Jeffreys to 0.543). A third classical route to the weight, beside
+  keeping (CBU) and going to (OBP): it moves the premise, not removes it. The DHV's form hides its declaration in the
+  constraint, named under R1625. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
