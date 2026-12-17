@@ -9058,6 +9058,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the open sample's count, which was not computed before the predictions: the sky's dipole is not tested here. No new
   rule. Carried out 17 Dec (Tom: "Update the papers and essays and merge"): runs §57, part 1, the physics paper §13.1
   and §13.2, essay 42 §7, the README and `essays.html`.
+- **CRS run 1** (17 Dec 2026; Tom: "plan and run the spectrum test"; `plans/crs-plan.md`, `runs/crs/crs.py`,
+  `run1.txt`). None killed. The Auger open data (as AUG), θ < 60°, 14,572 events above 3 EeV. In Auger's three windows
+  (3–5, 5–13, 13–46 EeV) the power law's index by one bit an event, above the window's geometric middle √(E₁E₂) or
+  not, with one logarithm a window (γ = 1 + (2/L) ln((1 − p)/p)), against the truncated likelihood (the mean of ln E):
+  3.162, 2.585, 3.093 against 3.204, 2.586, 3.153, within 1σ of their difference (C1); the variance ratio 0.779, 0.756,
+  0.687 against the formula's 0.738, 0.728, 0.681, worked out first (C2): the bit pays, the likelihood is the efficient
+  route on a clean power law; the likelihood within about 1σ of Auger's 3.29, 2.51, 3.05 (C3); and both breaks by bits
+  alone, the ankle at 5.4σ and the second break at 3.7σ (C4). Past 46 EeV, where the suppression bends inside the window,
+  the routes part (3.51 against 4.43 on 40 events), neither a γ. A reproduction. The hope that the read wins on a heavy
+  tail does not apply: the likelihood takes the mean of ln E, which settles. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
