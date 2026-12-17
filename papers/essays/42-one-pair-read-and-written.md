@@ -338,6 +338,13 @@ every one divisible by 5, then by the primes up to a hundred, and pick at random
 back, nearly all of it, before a single larger prime is asked about. A prime is a number that passes every small test,
 and each small test, drawn on the grid, is a pattern of where points may stand.
 
+Folds read the sky too (AUG). Cosmic rays of the highest energies arrive a little more from one side, and the usual
+way to see it sums a trigonometric function of every arrival. Folding asks each arrival two questions only, east or
+west of one line on the sky, east or west of a line a quarter round, and the shares that answer yes carry the same
+lean. On the Auger Observatory's open tenth of its data the two ways agree, and the folds pay exactly what a coin toss
+in place of a measurement is known to pay: a fifth to a quarter more variance, 8/π² of the efficiency. The tenth is too
+small to show the lean itself plainly; the full data does.
+
 Fences for this section: K is the reader's, and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and
