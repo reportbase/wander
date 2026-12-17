@@ -8862,6 +8862,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   π, no trigonometric call) is within 0.0037. The two agree to 0.0006, sharing their departure from Pearson's ρ as two
   reads of direction. Price named: the comparator needs both values; from signs alone the way back pays π at the half
   turn (Sheppard). A reproduction (Van Vleck; Geary; Marsaglia). No new rule.
+- **CPV run 1** (17 Dec 2026; Tom: "proceed with the convergent point"; `plans/cpv-plan.md`, `runs/cpv/`). The
+  Hyades' convergent point by votes: one bit a star a step (which side of its great circle the candidate lies), the
+  candidate moved by the votes, no squares and no eigen-solver. KV1 to KV4 not killed, KV5 killed. Members only: 0.034°
+  from HYC's least-squares point, 0.179° from the DHV's mean velocity, distances as HYC (median ratio 1.0082, spread
+  2.0%). With real Gaia field stars added, their circles crowding at their own centre on the sky (a shared lean, not the
+  reflex motion the plan named): at 10% the votes move 0.74° and the squares 17.65°; at 25% both give way (17.66° and
+  25.71°; KV5's 1° killed). The votes hold where the squares move at once and break between a tenth and a quarter, as
+  least absolute deviations do. A reproduction (Boss 1908; Boscovich 1757). No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
