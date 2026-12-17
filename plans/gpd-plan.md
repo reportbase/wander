@@ -285,3 +285,42 @@ Soundararajan's constant), and not the plain count's.
 
 A reproduction where it holds; where the offset is located is a measurement the paper does not make, to be recorded
 where it falls (R1599), not a new result.
+
+### Run 3 (17 December 2026): J1, J2, J3, J5, J6 not killed; J4 killed
+
+`runs/gpd/gpd3.py`, output `runs/gpd/run3.txt`; 102 seconds. The words were computed again, as in run 2, and cached
+outside the repository (GPD_CACHE). There are 678 powers of split octant ideals and 23 inert powers up to 10⁸.
+
+**At X = 10⁸** (the full table for both X is in `run3.txt`). The ± is the control's relative spread applied to (b).
+| K | (a) plain | (b) no inert ± | (c) ψ^prime | (d) ψ | RW 2 ln K/ln X | control mean [95%] |
+| --- | --- | --- | --- | --- | --- | --- |
+| 16 | 0.082 | 0.131 ± 0.053 | 0.083 | 0.082 | 0.301 | 0.912 [0.346, 1.770] |
+| 64 | 0.174 | 0.205 ± 0.041 | 0.173 | 0.172 | 0.452 | 0.964 [0.628, 1.352] |
+| 256 | 0.361 | 0.400 ± 0.045 | 0.357 | 0.357 | 0.602 | 0.992 [0.785, 1.217] |
+| 1024 | 0.543 | 0.604 ± 0.031 | 0.528 | 0.528 | 0.753 | 0.998 [0.905, 1.098] |
+
+- **ψ(X)/X = 1.0000** (the prime ideal theorem), and ψ^prime(X)/X = 0.9999.
+- **J1 held. The weights change only the scale.** (c) over (a) times (ln X − 1)/ln X lies at 1.028 to 1.052 for K = 64
+  to 1,024. The weighted ratio is within a few percent of the plain one. It is a little nearer (a) than the mean of
+  log p predicted, but the weights do not close the gap.
+- **J2 held. The offset is the conjecture's own.** The weighted count with powers, the form Conjecture 5.1 is stated
+  for, gives 0.357 at K = 256 against the leading 0.602. Written as (2 ln K + B)/ln X, B for (d) is −4.1 to −5.1 over
+  K = 32 to 1,024 at 10⁸, and −4.0 to −5.9 at 10⁷. That is a lower-order term of about −4.5/ln X, still a quarter of
+  the leading form at 10⁸. Of what it is made (the zeros' lower-order terms, as Montgomery and Soundararajan's constant
+  for primes in short intervals), this run says nothing; it fell out and is recorded where it fell.
+- **J3 held.** The powers change the weighted ratio by at most 0.0012.
+- **J4 killed, the sign reversed.** Taking out the inert primes raises Var/mean (by 0.03 to 0.13), it does not lower
+  it. My reasoning left out RW's Lemma 2.1: no split prime's angle lies below about 1/√Norm, so the split primes leave
+  a hole at the axis, and the inert primes, all at angle 0, fill it. With them the count near the axis is more even,
+  not less: the same as run 1's slot beside home (z −2.73 without them, +1.65 with them).
+- **J5 held.** The 200 control draws' mean lies at 0.91 to 1.00 for K = 16 to 1,024. The mirror and the fixed total
+  pull small K a little under 1.
+- **J6 held. The evenness is far beyond chance.** Even without the inert primes, every K from 16 to 1,024 at both X
+  lies below the control's 2.5% point, the largest at 0.69 of it. Run 2's one-draw control is replaced by this band.
+- **The shell** (X/2 < Norm ≤ X): Var/mean 0.447 at K = 256 against RW's 0.748 by its own N. That is the same deficit
+  on primes of one size.
+
+A reproduction (Rudnick and Waxman's saturation, with error bars at 10⁸). Measured beside it, and not in the paper:
+the sharp count sits under the leading form by a lower-order term that is the conjecture's own, not the conversion's
+and not the inert primes', of about −4.5/ln X. That is kept for a paper of its own (R1599); this run does not show
+where it comes from.
