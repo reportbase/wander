@@ -9315,6 +9315,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Birge-scaled 0.478, both below their honest bands. The price is width, 3.5 to 9.3 times; a carried interval widened to
   match was not tested. A reproduction (Henrion and Fischhoff; Bailey; Birge); the reading is that the read's ranks keep
   their rate where the declarations disagree. Runs §68. No new rule.
+- **FPK run 1** (17 Dec 2026; Tom: "yes, find tests closer to the core", then "Write the Fabry–Pérot plan and run it";
+  `plans/fpk-plan.md`, `runs/fpk/`). R1659's two routes to K on a physical thing: a Fabry–Pérot cavity's transmission in
+  u = tan(δ/2) is the stage's heat at width (1 − R)/(1 + R) over its heat at width 1, exactly; its finesse plays K, the
+  step its lines' width and the reach its contrast, 1 + (2𝓕/π)² exactly (E1, E2 held; the tie classical, Born and Wolf).
+  On one cavity at eight lengths (Zenodo 17139355, an OSA at 0.02 nm, the blur modelled), D1 and D2 were killed: the
+  contrast reads R from 0.86 to 0.24 as the cavity lengthens, the width 0.15 to 0.24 lower; D3 and D4 held. The cavity
+  is not one Airy function (a spread of round trips, named, not measured): the routes part, and that is where the stage
+  stops on this thing. A clean single-mode cavity is where they should meet. Runs §69. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

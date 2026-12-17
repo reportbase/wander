@@ -59,3 +59,35 @@ trough; the OSA's line shape not Gaussian. A kill of D2 with D1 held would say t
 by more than the blur explains: where, on this thing, the stage stops.
 
 ## Runs
+
+### Run 1 (17 Dec 2026): D1 and D2 killed, D3 and D4 held
+
+`fpk.py run`, `run1.txt`, after the plan (29f6f066). One fix before any number was read off: eight files' headers differ
+(some carry NUL padding and no commas), so the loader reads the lines after `[TRACE DATA]` whatever the separator; the
+rule is unchanged.
+
+| L (mm) | orders | K width | K contrast | R by width | R by contrast |
+| --- | --- | --- | --- | --- | --- |
+| 1.3 | 4 | 5.94 | 17.59 | 0.619 | 0.860 |
+| 1.8 | 5 | 3.34 | 5.67 | 0.420 | 0.593 |
+| 2.3 | 9 | 2.77 | 4.48 | 0.359 | 0.520 |
+| 2.8 | 12 | 2.42 | 4.13 | 0.315 | 0.498 |
+| 3.3 | 13 | 2.17 | 3.35 | 0.282 | 0.428 |
+| 3.8 | 14 | 2.04 | 2.95 | 0.267 | 0.388 |
+| 4.3 | 13 | 1.79 | 2.14 | 0.226 | 0.279 |
+| 4.8 | 1 | 1.74 | 1.88 | (below the table) | 0.243 |
+
+- D1 killed: R by contrast falls from 0.860 to 0.243 as the cavity lengthens, 0.397 from its median; one mirror does
+  not read as one R. The OSA's blur, modelled, explains none of this fall.
+- D2 killed: R by width sits 0.15 to 0.24 below R by contrast at 1.3 to 3.8 mm and the two close only at the longest,
+  where both are small; at 4.8 mm K by width falls below the blurred table's reach (no R).
+- D3 held: raw K by width under raw K by contrast at all eight lengths. D4 held: raw K by width falls with L at every
+  step (ρ = −1).
+- Reading: on this cavity the stage stops. One Airy function, a single Cauchy in u, does not hold its lines: the
+  measured K falls with length faster than the instrument explains, and the step (width) reads lower than the reach
+  (contrast). Both are what a spread of round trips does (a beam not collimated, light through a multimode fibre, plane
+  mirrors not parallel): a sum of Airy functions at slightly different phases, whose lines broaden more than their
+  troughs fill, and more so as L grows. That is a known limit of plane-mirror cavities (the defect and aperture finesse,
+  Born and Wolf §7.6), named here, not measured; the run had no handle on it. The exact part stands: for one Airy
+  function the step and the reach are tied by 1 + (2𝓕/π)², and this cavity is not one Airy function.
+

@@ -1867,3 +1867,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   null bands from the layout and σ's alone, `run` the scores: each measurement predicted from those of strictly
   earlier years by the order interval of their ranks, the weighted mean's prediction interval and the Birge-scaled
   one. CV1 to CV4 held. `run1.txt`. Plan, runs §68, SPN "CCV run 1", part 1's status row.
+  17 Dec 2026 (Tom: "Write the Fabry–Pérot plan and run it"): FPK run 1. `runs/fpk/model.py` (`model.txt`) blurs an
+  ideal Airy function by the OSA's 0.02 nm and reads K by width and by contrast (`routes`); `runs/fpk/fpk.py exact`
+  checks the Airy function as the heat ratio and the contrast as 1 + (2𝓕/π)² in sympy (`exact.txt`); `fpk.py run`
+  reads Zenodo 17139355's eight conventional spectra (cached in `/tmp/fpk-cache/z`, md5 in the script, NUL-padded
+  headers read), takes the two routes order by order and inverts each to R through the blurred model. D1, D2 killed,
+  D3, D4 held. `run1.txt`. Plan, runs §69, SPN "FPK run 1", part 1's status row.

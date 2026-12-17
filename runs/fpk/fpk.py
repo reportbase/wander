@@ -37,9 +37,12 @@ def exact():
 def load(name):
     p = os.path.join(DIR, name + '.CSV')
     assert hashlib.md5(open(p, 'rb').read()).hexdigest() == MD5[name], name
-    rows = [l.strip().split(',') for l in open(p)]
-    i = next(k for k, r in enumerate(rows) if r[0].startswith('[TRACE DATA]'))
-    d = np.array([[float(a), float(b)] for a, b, *_ in rows[i+1:] if a.strip()])
+    # some files are written without commas after the header's fields and carry NUL padding; the trace is the
+    # lines after '[TRACE DATA]', wavelength and level, comma or tab apart
+    txt = open(p, 'rb').read().replace(b'\x00', b'').decode('latin-1')
+    body = txt.split('[TRACE DATA]', 1)[1].splitlines()[1:]
+    d = np.array([[float(x) for x in l.replace('\t', ',').split(',')[:2]] for l in body
+                  if l.strip() and l.replace('\t', ',').split(',')[0].strip()])
     return d[:, 0], d[:, 1]
 
 def table(L, Rs):
