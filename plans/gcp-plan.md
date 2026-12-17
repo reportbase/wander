@@ -112,3 +112,46 @@ nothing, calibrated star by star across every cluster and every f, against an in
 be finite and is off where the prior speaks; kind Q, the seam being what each needs (the physics paper §13.2).
 
 ## Runs
+
+### Run 1 (17 Dec 2026; `runs/gcp/gcp.py`, `run1.txt`)
+
+**G1 killed (GK1, at f ≥ 5); G2, G3, G4 and G5 held.** 32 clusters, 175,368 members, every one with a Bailer-Jones
+interval; the package's zero point for 166,846 (`gaiadr3-zeropoint` 0.1.0), −0.017 mas for the rest.
+
+| bin in f | N | the read covers | reaches ∞ | BJ covers | BJ misses short |
+| --- | --- | --- | --- | --- | --- |
+| [0, 0.2) | 4,362 | 53.46% | 0.00% | 52.25% | 66.83% |
+| [0.2, 0.5) | 20,894 | 65.27% | 8.50% | 63.81% | 58.09% |
+| [0.5, 1) | 30,285 | 66.62% (band 62.02 to 70.30) | 41.35% (34.60 to 44.15) | 63.54% | 77.04% |
+| [1, 2) | 40,080 | 67.31% (62.80 to 69.61) | 64.54% (60.59 to 65.23) | 51.62% | 93.75% |
+| [2, 5) | 51,805 | 67.87% (63.74 to 68.71) | 75.41% (73.38 to 75.99) | 28.57% | 98.97% |
+| [5, ∞) | 27,942 | **69.28%** (63.95 to 68.40) | 80.87% (78.77 to 81.28) | 6.70% | 99.92% |
+
+- **G1, killed at f ≥ 5 by 0.88 points over its band's upper edge**; in the other three judged bins. The read covers
+  more than the band allowed, not less: 69.28% against 72.87% for errors exactly as stated (k = 1). Read as a scale on
+  σ_ϖ, the four judged bins give 1.138, 1.122, 1.109, 1.077, falling as the stars grow fainter. The band's fault, found
+  by the kill: each cluster's k_c was drawn evenly in [1.0, 1.3] on its own, so pooled over 32 clusters the scale sat
+  near their mean, 1.15, and the band was narrow about it; the model carried the range per cluster but not a scale
+  shared by all, and the faintest stars' errors are nearer their stated size than that mean. Not fitted afterwards; the
+  kill stands. A band with one shared scale drawn as well would be a new run with its own prediction.
+- **G2 held** in every judged bin: the read says "no upper bound" for 41% to 81% of the stars, as the stated errors
+  give.
+- **G3 held:** of 38,327 read misses at f ≥ 1, 49.63% too near (band 48.20 to 52.19): the read's misses fall either side.
+- **G4 held:** Bailer-Jones et al.'s interval holds Harris's distance for 51.62%, 28.57% and 6.70% at f ≥ 1, falling as f
+  grows, where the read holds 67% to 69%.
+- **G5 held in all 27 clusters** with R_sun ≥ 6 kpc and at least 30 carried misses at f ≥ 1: 99.5% to 100% of the
+  misses short (NGC 6093, 8.7 kpc, at 100%; NGC 2419, 82.3 kpc, 419 of 419 members missed, all short). Reported: the
+  nearer clusters' misses lie the other way where the prior's length is beyond them (NGC 6121, 2.2 kpc, 7.5% short;
+  NGC 6254, 4.3 kpc, 77%; 47 Tuc, 4.3 kpc, 98.6%).
+- **Reported:** median widths in ln d where finite, the read's against the carried, 0.28 to 0.25 at f < 0.2 rising to
+  1.74 to 1.04 at f ≥ 5 (the carried interval narrower because the prior fills it, and so it misses); 47,138 members
+  with ϖ ≤ 0, for which Bailer-Jones et al. give a median 3.94 kpc (16% to 84%: 2.47 to 6.05) where their clusters'
+  median R_sun is 7.30. At f < 0.2 both intervals cover about 53%, as the plan said the truth's error and Gaia's
+  small-scale systematics would make them; not judged.
+
+A reproduction: the read's coverage is the error model's (Neyman 1937), the carried interval's pull to its prior is
+Bailer-Jones et al.'s own caveat (2021), measured here star by star against distances made before
+Gaia. What the run shows for the series: the read's interval, declaring nothing, keeps its coverage within about five
+points of 68% at every f to f ≥ 5 (the kill is the band's narrowness, the read covering more, not less), with its
+misses even on both sides; the interval that needs a declared prior to be finite holds the truth for 7% of the stars at
+f ≥ 5, missing short for all but 0.08%. Kind Q (what each needs), physics paper §13.2.
