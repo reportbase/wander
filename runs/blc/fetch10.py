@@ -12,6 +12,7 @@ CL = {"ngc1039": ("NGC_1039", 40.54817559, 42.72207819, 5 * 2.00346796 / 7.361),
       "ic4756": ("IC_4756", 279.6274683, 5.43708948, 5 * 2.1075134 / 7.361),
       "mamajek4": ("Mamajek_4", 276.37097642, -50.63734376, 5 * 2.21879027 / 7.361),
       "ngc2451b": ("NGC_2451B", 116.17612228, -37.94207387, 5 * 2.67578508 / 7.361)}
+NHR = {"ngc1039": 1095, "alessi34": 857, "bh164": 819, "ic4756": 718, "mamajek4": 655, "ngc2451b": 615}   # the table's N
 def get(url, data=None, tries=5):
     for attempt in range(tries):
         try:
@@ -69,7 +70,22 @@ for key, (name, ra, de, r) in CL.items():
         open(f, "w").write("\n".join(sum(parts, [])) + "\n")
         os.remove(pf)
     m = f"{C}/{key}-hr.tsv"
-    if not os.path.exists(m):
-        open(m, "w").write(get("https://vizier.idia.ac.za/viz-bin/asu-tsv?-source=J/A%2BA/673/A114/members&-out.max=unlimited"
-                               f"&Name={name}&-out=GaiaDR3&-out=Prob&-out=Plx"))
+    # The member list is kept only when its rows equal the cluster table's N (17 Dec 2026: the IDIA mirror sent NGC 1039's
+    # and Alessi 34's back empty and NGC 2451B's and Alessi 34's cut short, with no error), asked again.
+    for attempt in range(8) if not os.path.exists(m) else []:
+        # The CfA mirror sent whole lists where the IDIA one did not; a query by Name finds no row of NGC_1039 on any
+        # mirror though a query by position finds them under that name, so a list is asked by Name and then by position
+        # (10 deg about the centre), and kept by its Name column.
+        host = "vizier.cfa.harvard.edu"
+        by = f"&Name={name}" if attempt % 2 == 0 else f"&-c={ra}+{de:+}&-c.rd=10"   # by Name, else by position (Alessi 34
+        t = get(f"https://{host}/viz-bin/asu-tsv?-source=J/A%2BA/673/A114/members&-out.max=unlimited"  # has 20 past 5 deg)
+                f"{by}&-out=Name&-out=GaiaDR3&-out=Prob&-out=Plx") or ""
+        keep = [ln.split("\t", 1)[1] for ln in t.split("\n") if "\t" in ln and ln.split("\t", 1)[0].strip() == name]
+        rows = sum(1 for ln in keep if ln.split("\t")[0].strip().isdigit())
+        t = "GaiaDR3\tProb\tPlx\n" + "\n".join(keep) + "\n"
+        print(" ", key, "members", rows, "of", NHR[key], "from", host, flush=True)
+        if rows == NHR[key]: open(m, "w").write(t); break
+        time.sleep(15)
+    else:
+        if not os.path.exists(m): raise SystemExit(f"{key}: member list never came whole")
     for g in (f, m): print(os.path.basename(g), hashlib.sha256(open(g, "rb").read()).hexdigest())

@@ -1,0 +1,117 @@
+BLC run 10: run 9's route frozen, blind on six clusters (plans/blc-plan.md)
+
+==== NGC 1039 (M34)
+data: 32034 stars; HR members 1095, fetched 638 (489 with probability > 0.5)
+   reported: cone centre (40.54817559, 42.72207819), radius 1.3609 deg; within R/2 8398 stars, HR p > 0.5 421
+I1 the kept cell (98, 48, 53) (bearing/2, speed, parallax), n 33 (33 HR members), m 0, score 5.74; its fine bearing slot 196; HR's mean bearing 276.43 deg in slot 196; HR's cell (98, 47, 52)
+   reported: the kept cell's word over the whole cone 44 stars, within R/2 33 (0.75)
+   reported: five highest scores [((98, 48, 53), 33, 0.0, 5.74), ((98, 47, 52), 28, 0.0, 5.29), ((98, 46, 52), 26, 0.0, 5.1), ((98, 48, 52), 22, 0.0, 4.69), ((97, 47, 53), 22, 0.0, 4.69)]
+   reported: HR members' own fullest cell (98, 48, 53) holds 33 members among 33 stars, m 0, score 5.74
+   reported: the motion's pivot (0.724, -5.895) mas/yr (HR (0.652, -5.791)); d50 5.263 mas/yr; the field's level F 0; rings 0 to 7 [248, 121, 52, 28, 21, 9, 11, 3], scores [15.75, 11.0, 7.21, 5.29, 4.58, 3.0, 3.32, 1.73]; J 7, the band's radius D 0.870 mas/yr
+   reported: candidates 604 (HR 590; inside D 867, HR 604; in the parallax bound 2301, HR 618)
+   reported: the parallax's median 2.006 mas; the slot kept 64, n 169, m 23.5, score 10.49; five highest [(64, 169, 23.5, 10.49), (63, 167, 23.5, 10.4), (65, 76, 45.5, 2.77), (62, 78, 47.5, 2.72), (75, 1, 0.0, 1.0)]; the pivot at the parallax 2.014 mas (HR 2.003), kept 587
+I2 recovery of HR members with probability > 0.5: 489 of 489 (100.00%)
+I3 purity against HR, any probability: 579 of 587 (98.64%)
+I4 median 4.74|mu|/plx of 586 selected with parallax/error > 10: 13.78 km/s (reference 13.79)
+   reported: HR p > 0.5 missed 0: outside the parallax bound 0, inside it but outside D 0, at the parallax 0; selected non-members 8
+
+==== Alessi 34
+data: 61008 stars; HR members 857, fetched 218 (177 with probability > 0.5)
+   reported: cone centre (120.06233695, -50.65517502), radius 1.3891 deg; within R/2 15152 stars, HR p > 0.5 95
+I1 the kept cell (47, 42, 56) (bearing/2, speed, parallax), n 19 (18 HR members), m 0, score 4.36; its fine bearing slot 94; HR's mean bearing 131.10 deg in slot 93; HR's cell (46, 41, 55)
+   reported: the kept cell's word over the whole cone 27 stars, within R/2 19 (0.70)
+   reported: five highest scores [((47, 42, 56), 19, 0.0, 4.36), ((47, 42, 55), 12, 0.0, 3.46), ((47, 41, 55), 11, 0.0, 3.32), ((46, 43, 56), 6, 0.0, 2.45), ((47, 43, 56), 6, 0.0, 2.45)]
+   reported: HR members' own fullest cell (47, 42, 56) holds 18 members among 19 stars, m 0, score 4.36
+   reported: the motion's pivot (-5.393, 5.738) mas/yr (HR (-5.010, 5.743)); d50 4.084 mas/yr; the field's level F 0; rings 0 to 7 [49, 22, 7, 3, 4, 3, 5, 2], scores [7.0, 4.69, 2.65, 1.73, 2.0, 1.73, 2.24, 1.41]; J 3, the band's radius D 0.442 mas/yr
+   reported: candidates 114 (HR 111; inside D 416, HR 112; in the parallax bound 2576, HR 215)
+   reported: the parallax's median 2.127 mas; the slot kept 64, n 39, m 5.5, score 5.02; five highest [(64, 39, 5.5, 5.02), (63, 30, 5.5, 4.11), (65, 13, 7.0, 1.34), (62, 13, 7.5, 1.21), (70, 1, 0.0, 1.0)]; the pivot at the parallax 2.142 mas (HR 2.045), kept 110
+I2 recovery of HR members with probability > 0.5: 104 of 177 (58.76%)
+I3 purity against HR, any probability: 109 of 110 (99.09%)
+I4 median 4.74|mu|/plx of 110 selected with parallax/error > 10: 17.48 km/s (reference 17.66)
+   reported: HR p > 0.5 missed 73: outside the parallax bound 0, inside it but outside D 73, at the parallax 0; selected non-members 1
+
+==== BH 164
+data: 345241 stars; HR members 819, fetched 264 (205 with probability > 0.5)
+   reported: cone centre (222.3238529, -66.39249343), radius 1.6131 deg; within R/2 90917 stars, HR p > 0.5 164
+I1 the kept cell (83, 52, 58) (bearing/2, speed, parallax), n 74 (72 HR members), m 0, score 8.60; its fine bearing slot 167; HR's mean bearing 235.19 deg in slot 167; HR's cell (83, 52, 58)
+   reported: the kept cell's word over the whole cone 78 stars, within R/2 74 (0.95)
+   reported: five highest scores [((83, 52, 58), 74, 0.0, 8.6), ((83, 53, 58), 40, 0.0, 6.32), ((84, 53, 58), 26, 0.0, 5.1), ((84, 52, 58), 17, 0.0, 4.12), ((74, 50, 52), 18, 1.0, 3.9)]
+   reported: HR members' own fullest cell (83, 52, 58) holds 72 members among 74 stars, m 0, score 8.60
+   reported: the motion's pivot (-7.387, -10.562) mas/yr (HR (-7.437, -10.696)); d50 7.681 mas/yr; the field's level F 1; rings 0 to 7 [138, 35, 15, 9, 1, 6, 2, 8], scores [11.62, 5.67, 3.5, 2.53, 0.0, 1.89, 0.58, 2.33]; J 4, the band's radius D 0.960 mas/yr
+   reported: candidates 264 (HR 233; inside D 913, HR 233; in the parallax bound 5602, HR 264)
+   reported: the parallax's median 2.379 mas; the slot kept 64, n 76, m 12.5, score 6.75; five highest [(64, 76, 12.5, 6.75), (63, 58, 12.5, 5.42), (62, 29, 14.5, 2.2), (58, 9, 2.5, 1.92), (65, 26, 17.5, 1.29)]; the pivot at the parallax 2.394 mas (HR 2.375), kept 227
+I2 recovery of HR members with probability > 0.5: 200 of 205 (97.56%)
+I3 purity against HR, any probability: 219 of 227 (96.48%)
+I4 median 4.74|mu|/plx of 226 selected with parallax/error > 10: 25.91 km/s (reference 26.00)
+   reported: HR p > 0.5 missed 5: outside the parallax bound 0, inside it but outside D 4, at the parallax 1; selected non-members 8
+
+==== IC 4756
+data: 176419 stars; HR members 718, fetched 505 (353 with probability > 0.5)
+   reported: cone centre (279.6274683, 5.43708948), radius 1.4315 deg; within R/2 46008 stars, HR p > 0.5 281
+I1 the kept cell (100, 31, 57) (bearing/2, speed, parallax), n 23 (22 HR members), m 0, score 4.80; its fine bearing slot 201; HR's mean bearing 284.49 deg in slot 202; HR's cell (101, 31, 57)
+   reported: the kept cell's word over the whole cone 30 stars, within R/2 23 (0.77)
+   reported: five highest scores [((100, 31, 57), 23, 0.0, 4.8), ((101, 30, 57), 22, 0.0, 4.69), ((100, 30, 57), 20, 0.0, 4.47), ((101, 32, 57), 18, 0.0, 4.24), ((101, 31, 57), 18, 0.0, 4.24)]
+   reported: HR members' own fullest cell (100, 31, 57) holds 22 members among 23 stars, m 0, score 4.80
+   reported: the motion's pivot (1.139, -5.051) mas/yr (HR (1.284, -4.968)); d50 4.074 mas/yr; the field's level F 0; rings 0 to 7 [124, 77, 54, 26, 23, 8, 15, 7], scores [11.14, 8.77, 7.35, 5.1, 4.8, 2.83, 3.87, 2.65]; J 10, the band's radius D 0.805 mas/yr
+   reported: candidates 522 (HR 477; inside D 2786, HR 477; in the parallax bound 4814, HR 505)
+   reported: the parallax's median 2.109 mas; the slot kept 64, n 152, m 27, score 9.34; five highest [(64, 152, 27.0, 9.34), (63, 140, 27.0, 8.74), (62, 49, 30.5, 2.07), (54, 4, 0.0, 2.0), (53, 3, 0.0, 1.73)]; the pivot at the parallax 2.116 mas (HR 2.108), kept 487
+I2 recovery of HR members with probability > 0.5: 349 of 353 (98.87%)
+I3 purity against HR, any probability: 464 of 487 (95.28%)
+I4 median 4.74|mu|/plx of 482 selected with parallax/error > 10: 11.52 km/s (reference 11.54)
+   reported: HR p > 0.5 missed 4: outside the parallax bound 0, inside it but outside D 4, at the parallax 0; selected non-members 23
+
+==== Mamajek 4
+data: 113145 stars; HR members 655, fetched 145 (132 with probability > 0.5)
+   reported: cone centre (276.37097642, -50.63734376), radius 1.5071 deg; within R/2 28551 stars, HR p > 0.5 71
+I1 the kept cell (100, 60, 56) (bearing/2, speed, parallax), n 40 (40 HR members), m 0, score 6.32; its fine bearing slot 200; HR's mean bearing 279.59 deg in slot 198; HR's cell (99, 60, 56)
+   reported: the kept cell's word over the whole cone 74 stars, within R/2 40 (0.54)
+   reported: five highest scores [((100, 60, 56), 40, 0.0, 6.32), ((100, 60, 57), 21, 0.0, 4.58), ((99, 60, 56), 6, 0.0, 2.45), ((96, 48, 28), 6, 0.0, 2.45), ((101, 63, 62), 5, 0.0, 2.24)]
+   reported: HR members' own fullest cell (100, 60, 56) holds 40 members among 40 stars, m 0, score 6.32
+   reported: the motion's pivot (4.571, -20.874) mas/yr (HR (3.659, -21.670)); d50 17.210 mas/yr; the field's level F 2; rings 0 to 7 [69, 8, 7, 3, 4, 3, 2, 3], scores [7.95, 1.9, 1.67, 0.45, 0.82, 0.45, 0.0, 0.45]; J 1, the band's radius D 1.076 mas/yr
+   reported: candidates 125 (HR 117; inside D 170, HR 117; in the parallax bound 3701, HR 145)
+   reported: the parallax's median 2.222 mas; the slot kept 64, n 37, m 6.5, score 4.62; five highest [(64, 37, 6.5, 4.62), (63, 31, 6.5, 4.0), (62, 14, 8.0, 1.28), (53, 1, 0.0, 1.0), (52, 1, 0.0, 1.0)]; the pivot at the parallax 2.230 mas (HR 2.219), kept 118
+I2 recovery of HR members with probability > 0.5: 111 of 132 (84.09%)
+I3 purity against HR, any probability: 116 of 118 (98.31%)
+I4 median 4.74|mu|/plx of 118 selected with parallax/error > 10: 45.75 km/s (reference 46.95)
+   reported: HR p > 0.5 missed 21: outside the parallax bound 0, inside it but outside D 21, at the parallax 0; selected non-members 2
+
+==== NGC 2451B
+data: 149024 stars; HR members 615, fetched 289 (277 with probability > 0.5)
+   reported: cone centre (116.17612228, -37.94207387), radius 1.8175 deg; within R/2 36819 stars, HR p > 0.5 207
+I1 the kept cell (54, 57, 58) (bearing/2, speed, parallax), n 113 (113 HR members), m 0, score 10.63; its fine bearing slot 108; HR's mean bearing 153.22 deg in slot 108; HR's cell (54, 56, 58)
+   reported: the kept cell's word over the whole cone 141 stars, within R/2 113 (0.80)
+   reported: five highest scores [((54, 57, 58), 113, 0.0, 10.63), ((51, 62, 61), 89, 0.0, 9.43), ((54, 56, 58), 31, 0.0, 5.57), ((55, 57, 58), 30, 0.0, 5.48), ((53, 57, 58), 16, 0.0, 4.0)]
+   reported: HR members' own fullest cell (54, 57, 58) holds 113 members among 113 stars, m 0, score 10.63
+   reported: the motion's pivot (-9.710, 4.887) mas/yr (HR (-9.400, 4.744)); d50 8.267 mas/yr; the field's level F 1; rings 0 to 7 [178, 18, 18, 12, 6, 9, 3, 10], scores [13.23, 3.9, 3.9, 3.05, 1.89, 2.53, 1.0, 2.71]; J 4, the band's radius D 1.033 mas/yr
+   reported: candidates 329 (HR 272; inside D 473, HR 272; in the parallax bound 4310, HR 289)
+   reported: the parallax's median 2.753 mas; the slot kept 64, n 95, m 18, score 7.24; five highest [(64, 95, 18.0, 7.24), (63, 83, 18.5, 6.4), (65, 36, 20.0, 2.14), (54, 2, 0.0, 1.41), (80, 1, 0.0, 1.0)]; the pivot at the parallax 2.764 mas (HR 2.676), kept 315
+I2 recovery of HR members with probability > 0.5: 266 of 277 (96.03%)
+I3 purity against HR, any probability: 272 of 315 (86.35%)
+I4 median 4.74|mu|/plx of 313 selected with parallax/error > 10: 18.58 km/s (reference 18.65)
+   reported: HR p > 0.5 missed 11: outside the parallax bound 0, inside it but outside D 11, at the parallax 0; selected non-members 43
+
+KI1t: not killed
+KI2t: not killed
+KI3t: not killed
+KI4t: not killed
+KI1u: not killed
+KI2u: KILLED
+KI3u: not killed
+KI4u: not killed
+KI1v: not killed
+KI2v: not killed
+KI3v: not killed
+KI4v: not killed
+KI1w: not killed
+KI2w: not killed
+KI3w: not killed
+KI4w: not killed
+KI1x: KILLED
+KI2x: KILLED
+KI3x: not killed
+KI4x: KILLED
+KI1y: not killed
+KI2y: not killed
+KI3y: KILLED
+KI4y: not killed
+[23 s]

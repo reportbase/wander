@@ -1807,3 +1807,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   lines asserted in `TAIL`); `BLC9_ONLY=<letters>` runs some and writes no `run9.txt`. 14 of 76 killed against 15
   predicted; twelve of nineteen none killed. `run9.txt`. Plan, runs §50 ("runs 1 to 9"), SPN "BLC run 9", part 1's
   sentence and status row.
+  17 Dec 2026 (Tom: "Write the blind run plan and run it"): BLC run 10, run 9's route frozen and run blind on six
+  clusters (NGC 1039, Alessi 34, BH 164, IC 4756, Mamajek 4, NGC 2451B), chosen from Hunt & Reffert's cluster table
+  (cached at `/tmp/blc-cache/tab7/c7.tsv`, sha256 fbed5df8…) by a rule in the plan. `runs/blc/fetch10.py` is fetch7's
+  with the six cones, and keeps a member list only when its rows equal the table's N (`NHR`): VizieR's IDIA mirror sent
+  two lists empty and one cut short with no error, a query by Name finds no row of NGC_1039 on any mirror, and Alessi 34
+  has members past 5°, so it asks the CfA mirror by Name, then by position within 10°, kept by the Name column.
+  `runs/blc/blc10.py` asserts its `route9` equal to `blc9.py`'s text and checks every file's sha256 (`SHA10`);
+  `BLC10_ONLY=<letters>`. 5 of 24 killed against none predicted. Plan, runs §50 ("runs 1 to 10"), SPN "BLC run 10", part
+  1's sentence and status row.

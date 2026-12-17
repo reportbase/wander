@@ -1270,7 +1270,7 @@ first.
   - The brightest stars read about 1% far, as v_r shifts of a few tenths of a km/s would make them.
   - A reproduction (the convergent-point method).
 
-## 50. The Pleiades route, frozen, run blind on new clusters (BLC runs 1 to 9)
+## 50. The Pleiades route, frozen, run blind on new clusters (BLC runs 1 to 10)
 
 `plans/blc-plan.md`, `runs/blc/fetch.py`, `runs/blc/blc.py`, `runs/blc/run1.txt`; SPN "BLC run 1". Predictions first,
 written before the stars were fetched.
@@ -1373,6 +1373,14 @@ written before the stars were fetched.
     members.
   - Left: groups sharing a cluster's distance and motion (NGC 1980 at 26% purity, HSC 2636, HSC 2907, NGC 2451B), and
     Collinder 69's chance cell.
+- Run 10, run 9's route frozen and run blind (Tom: "Write the blind run plan and run it"): **5 of 24 killed against
+  none predicted.** `runs/blc/fetch10.py`, `blc10.py`, `run10.txt`.
+  - Six clusters chosen from the cluster table by a rule set before looking. Every first read keeps the cluster's own
+    cell or the one beside it.
+  - NGC 1039 (100%, 98.64%), BH 164 and IC 4756 none killed; NGC 2451B 96.03% recovered, 86.35% pure.
+  - Alessi 34 (58.76%) and Mamajek 4 (84.09%), the poorest in their cones, lose members at a band stopped early where
+    their tails thin to a few stars a ring against an empty field.
+  - Member lists checked against the cluster table's N: the IDIA mirror sent two empty and one cut short with no error.
 
 ## 51. The parallax index on an endless stream (ENS runs 1 to 4)
 

@@ -1,36 +1,35 @@
 
 
-- **Run 10's prediction, run 9's route frozen and run blind** (written 17 Dec 2026 after run 9 and before any star of
-  its cones was fetched; Tom: "Write the blind run plan and run it"). Run 9's route (`route9` in `runs/blc/blc9.py`)
-  taken unchanged, by its text, on six clusters no run has seen.
-  - **The clusters, by a rule set before looking at any star.** From Hunt & Reffert's cluster table (the rows with ϖ >
-    2 mas, sha256 fbed5df8…, as run 7's): open clusters (type o) with N ≥ 150, |b| ≥ 5°, 2 < ϖ < 5 mas (cones under
-    3.4°, fetched in hours, not days), not among the nineteen; the six richest. Sixty-seven rows qualify. Cones as
-    before, 5° × ϖ_HR/7.361, G < 18, each strip checked against the archive's count and kept as it comes
-    (`runs/blc/fetch10.py`, fetch7's).
-
-  | Cluster | Centre (RA, Dec) | b | Radius | HR mean (μα*, μδ) | HR ϖ | 4.74·|μ|/ϖ | HR N |
-  | --- | --- | --- | --- | --- | --- | --- | --- |
-  | NGC 1039 (M34) | 40.548°, +42.722° | −15.6° | 1.36° | (+0.652, −5.791) | 2.003 | 13.79 km/s | 1,095 |
-  | Alessi 34 | 120.062°, −50.655° | −10.7° | 1.39° | (−5.010, +5.743) | 2.045 | 17.66 km/s | 857 |
-  | BH 164 | 222.323°, −66.392° | −6.2° | 1.61° | (−7.437, −10.696) | 2.375 | 26.00 km/s | 819 |
-  | IC 4756 | 279.627°, +5.437° | +5.3° | 1.43° | (+1.284, −4.968) | 2.108 | 11.54 km/s | 718 |
-  | Mamajek 4 | 276.371°, −50.637° | −16.8° | 1.51° | (+3.659, −21.670) | 2.219 | 46.95 km/s | 655 |
-  | NGC 2451B | 116.176°, −37.942° | −6.8° | 1.82° | (−9.400, +4.744) | 2.676 | 18.65 km/s | 615 |
-
-  - **I1 to I4**, for each: as H1 to H4 (the kept fine bearing slot within one of HR's; recovery of HR members above
-    probability 0.5 at least 90%; purity against HR at least 90%; the median 4.74·|μ|/ϖ of the selected with ϖ/σ_ϖ >
-    10 within 1 km/s of the reference).
-  - **Kills:** KI1x to KI4x, x = t (NGC 1039), u (Alessi 34), v (BH 164), w (IC 4756), x (Mamajek 4), y (NGC 2451B):
-    24 in all.
-  - **Prediction: none of the 24 killed.** Each is rich (615 to 1,095 members), off the plane, and moves at 5.1 to 22
-    mas/yr; run 9 found every cluster whose first read kept its own cell, at 92.7% recovery or more, but M67. None of
-    the six is slow as Collinder 69 or NGC 1980, or shares its cone with a group at its distance as run 9's losses
-    did, so far as the table shows: NGC 2451A lies in NGC 2451B's cone but at twice its parallax, outside the parallax
-    bound.
-  - **Expected strains, written before (not kills).** NGC 1039 is the richest of all twenty-five: as M67, it may be
-    most of the inner stars at its distance, set d50 inside itself and cut its band narrow (KI2t). IC 4756 lies at b =
-    +5.3° toward l = 36°, a dense field, and moves at 5.1 mas/yr, NGC 6633's neighbour on the sky (purity, KI3w).
-    NGC 2451A, near and spread over B's cone, may take B's first read as B took A's (KI1y). Alessi 34 and BH 164 lie
-    in the southern Milky Way's crowded fields at b = −10.7° and −6.2°.
-  - **Reported:** as run 9's.
+- **Run 10, the blind run of run 9's route** (17 Dec 2026; `runs/blc/fetch10.py`, `runs/blc/blc10.py`,
+  `runs/blc/run10.txt`). **5 of 24 killed against none predicted: KI2u, KI1x, KI2x, KI4x, KI3y.** Run 9's route
+  frozen (`route9`, asserted equal to `blc9.py`'s text); the six cones fetched after the prediction was committed, every
+  strip equal to the archive's count.
+  - **The members, fetched twice.** The first member lists, from VizieR's IDIA mirror, came back empty for NGC 1039
+    and NGC 2451B and cut short for Alessi 34 (703 of 857 rows), with no error; a first pass of the script scored
+    against them and was not taken as the run (the route reads no member, so its selections were the same; only the
+    tallies against HR were wrong). `fetch10.py` now keeps a member list only when its rows equal the cluster table's
+    N, asked of the CfA mirror by Name and then by position (10° about the centre, kept by the Name column: a query by
+    Name finds no row of NGC_1039 on any mirror, and Alessi 34 has 20 members past 5°). All six then came whole.
+  - | Cluster | Kept cell (n, score) | J, D (mas/yr) | Recovery | Purity | 4.74·|μ|/ϖ (HR) | Killed |
+    | --- | --- | --- | --- | --- | --- | --- |
+    | NGC 1039 (M34) | (98, 48, 53): 33, 5.74 | 7, 0.87 | 489 of 489 (100%) | 98.64% | 13.78 (13.79) | none |
+    | Alessi 34 | (47, 42, 56): 19, 4.36 | 3, 0.44 | 104 of 177 (58.76%) | 99.09% | 17.48 (17.66) | KI2 |
+    | BH 164 | (83, 52, 58): 74, 8.60 | 4, 0.96 | 200 of 205 (97.56%) | 96.48% | 25.91 (26.00) | none |
+    | IC 4756 | (100, 31, 57): 23, 4.80 | 10, 0.81 | 349 of 353 (98.87%) | 95.28% | 11.52 (11.54) | none |
+    | Mamajek 4 | (100, 60, 56): 40, 6.32 | 1, 1.08 | 111 of 132 (84.09%) | 98.31% | 45.75 (46.95) | KI1, KI2, KI4 |
+    | NGC 2451B | (54, 57, 58): 113, 10.63 | 4, 1.03 | 266 of 277 (96.03%) | 86.35% | 18.58 (18.65) | KI3 |
+  - **Every first read keeps the cluster's own cell or the one beside it**, all of its stars HR members but one in
+    Alessi 34's, two in BH 164's and one in IC 4756's. NGC 1039, the richest of the twenty-five, did not set its own
+    band narrow as M67 did (d50 5.26 mas/yr, D 0.87). NGC 2451B's first read is its own, not NGC 2451A's.
+  - **The band ran narrow on the two poorest in their cones.** Alessi 34 has 95 members above probability 0.5 within
+    R/2, Mamajek 4 71; at a field level of 0 or 2 a ring needs four stars or more to score 2, and their tails thin
+    below that within a ring or three: D 0.44 and 1.08 mas/yr, 73 and 21 members outside it. Mamajek 4's motion pivot,
+    the median of its kept cell (4.57, −20.87), lies 1.2 mas/yr from HR's (3.66, −21.67), half a 2.8° cell's width at
+    22 mas/yr; its fine slot is two from HR's (KI1x) and its tangential speed 1.2 km/s off (KI4x). The strain written
+    for a rich cluster was the other way.
+  - **NGC 2451B's purity is 86.35%**: 43 non-members at its distance and motion; which they are was not checked.
+  - **What it shows.** Frozen and blind, run 9's route finds all six clusters at the first read, three of them whole
+    on every test (NGC 1039 100% and 98.64%, BH 164, IC 4756) and NGC 2451B but for purity; the band's stopping rule,
+    a ring under two roots above the field, stops early where a poor cluster's tail thins to a few stars a ring and
+    the field is empty. With runs 2 to 9: of twenty-five clusters, the route's first read keeps the asked cluster's own
+    cell or the one beside it in twenty-two. A reproduction where it holds; no fix is proposed here.

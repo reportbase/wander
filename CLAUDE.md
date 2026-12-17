@@ -386,7 +386,7 @@ interesting. we should do the correct physics testing, UI is secondary or even n
   and npm but not the astronomy archives (VizieR, CDS, ESA), arXiv, Wikipedia or the CDNs (jsDelivr, unpkg, cdnjs). On
   14 Oct Tom set it to Full (at claude.ai/code: the cloud button above the message box, the environment's gear, Network
   access); VizieR, arXiv and jsDelivr then answered. The smoke test still serves three.js from `node_modules`; GitHub's CI
-  runner reaches the CDNs. Record each dataset's source, licence and sha256 in its plan, and do not commit large data. A large download through the session's proxy can come back cut short with no error (17 Dec 2026, BLC run 3: Gaia strips at multiples of 8,192 lines): check each piece against the server's own count (`runs/blc/fetch3.py`).
+  runner reaches the CDNs. Record each dataset's source, licence and sha256 in its plan, and do not commit large data. A large download through the session's proxy can come back cut short with no error (17 Dec 2026, BLC run 3: Gaia strips at multiples of 8,192 lines): check each piece against the server's own count (`runs/blc/fetch3.py`); a VizieR member list against its catalogue's N, from the CfA mirror (the IDIA mirror sent lists empty or cut short, BLC run 10, `runs/blc/fetch10.py`).
 
 ## Read this first: THE LAB GUIDE
 The labs have their own rules, written in `labs.html`. Read two comments

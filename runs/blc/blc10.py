@@ -162,7 +162,19 @@ for f in ["fetch.py", "fetch3.py", "fetch6.py", "fetch7.py", "fetch10.py"]:
 assert len(CEN) == 25, len(CEN)
 def unit(ra, de):
     a, d = np.radians(ra), np.radians(de); return np.stack([np.cos(d) * np.cos(a), np.cos(d) * np.sin(a), np.sin(d)], 1)
-SHA10 = {}   # filled in after runs/blc/fetch10.py, from its printed sums
+SHA10 = {"ngc1039-gaia.csv": "90fcf8ac2f1b3004bc7263760f8da13cad41be608482b7f633ec1afc844beff3",
+         "ngc1039-hr.tsv": "99f0ad8496197cc0a7db59260a2e73e7b3b35de30b2f4ff442136eba8e4916f7",
+         "alessi34-gaia.csv": "1879dcac57bdeb77a33d4341ca0fd1fab423bb8aa1a0076112e5eff765fe6537",
+         "alessi34-hr.tsv": "ae56b913833fdcbf6bde93e199a8b78453c09fdea81f6c6b5d6dd29d0191d004",
+         "bh164-gaia.csv": "c7975c89cb843c4db64d0e6e86930b9e1abe874210f42b0ec57b376abcbc1900",
+         "bh164-hr.tsv": "55ae5da43f4f52164c9ef2859af0d2490d2c07ea30a2046417e80683481d748b",
+         "ic4756-gaia.csv": "799241e43d85bbf71b8863659b4898b69d9aa76d5cf8c00018ebb7f433200260",
+         "ic4756-hr.tsv": "1dbd301e8d8db01a421626507f72f1996b5eb408d2acb671d5d700fe3f8781ed",
+         "mamajek4-gaia.csv": "9934caece42f22c0be3962da762aa8da178783b40be144c01e459bf67ecf22f6",
+         "mamajek4-hr.tsv": "e51bb28437cb3aa6d47b046a76af5d1728ce68e873638b3f47ac2e96865c54af",
+         "ngc2451b-gaia.csv": "66f4b2762b52a05c5805fb7b63977599cacd46178aeb717d1b09a9ad9c815d0f",
+         "ngc2451b-hr.tsv": "91e1d2cf9020a285b056a97abe4df8f7cd57ccd80e1b96eaa27c33ecc73aefd2"}   # runs/blc/fetch10.py's printed sums, each strip checked against the server's count and each member list
+# against the cluster table's N
 for f, h in SHA10.items():
     assert hashlib.sha256(open(f"{C}/{f}", "rb").read()).hexdigest() == h, f
 CL10 = [("NGC 1039 (M34)", "t", f"{C}/ngc1039-gaia.csv", f"{C}/ngc1039-hr.tsv", (0.65212726, -5.79089943), 2.00346796),
