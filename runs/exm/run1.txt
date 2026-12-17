@@ -1,0 +1,8 @@
+all: N 252  E1 0.544  E2 0.722  E3 0.700 on 20  E4 0.591  nominal 0.826
+z_w median 0.55 p90 2.43;  z_m median 0.66 p90 2.91
+z_w<=2 0.861  z_w<=3 0.921
+E1 with n=3: 51/89 = 0.573
+E1 with n=4: 38/72 = 0.528
+E1 with n=5+: 48/91 = 0.527
+sigma_T <= sigma_w: N 31  E1 0.581  E2 0.355  E3 1.000 on 4  E4 0.548  nominal 0.852
+sigma_T <= 2 sigma_w: N 167  E1 0.581  E2 0.677  E3 0.667 on 15  E4 0.587  nominal 0.825
