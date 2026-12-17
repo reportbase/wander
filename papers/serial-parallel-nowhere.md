@@ -8929,6 +8929,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - With 200 control draws, every K from 16 to 1,024 at both X lies below chance's 2.5% point.
   A reproduction, with a lower-order term measured and kept. Carried out 17 Dec (Tom: "Update the papers and essays and
   merge"): runs §56, part 1, the physics paper §13.1, essay 42, the essays' README. No new rule.
+- **GPD run 4** (17 Dec 2026; Tom: "plan and run the three-set comparison"; `plans/gpd-plan.md`, `runs/gpd/gpd4.py`,
+  `run4.txt`). None killed. Four sets on the dial (12-bit words, all exact):
+  - P, the primes. At K = 256 and 10⁷, Var/mean 0.445.
+  - L, every primitive lattice point. Far more rigid, 0.042, its ratio growing in proportion to K: a boundary error
+    of about 28 points a window.
+  - T, the lattice thinned at random to the primes' count and density (c = 2.093 against 2π/3). 0.872, as a thinning
+    predicts, (1 − q) + q·L.
+  - U, uniform. 0.987.
+  The primes lie below T's 2.5% point at every K from 16 to 1,024. Their evenness is their own, not the lattice's:
+  chosen at random, the same lattice at the same density is nearly Poisson. A reproduction of what Rudnick and
+  Waxman's model says, separated from the geometry by a control. Not yet in the papers. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

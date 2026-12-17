@@ -374,3 +374,37 @@ axis points and the corner left out):
 If M1 and M2 hold, the rigidity Rudnick and Waxman model with the zeros of Hecke L-functions is the primes' own, not
 the lattice's: a reproduction of what their model says, now separated from the geometry by a control. If P sits with
 T, the evenness is the lattice's, and the primes add nothing beyond density.
+
+### Run 4 (17 December 2026): none killed
+
+`runs/gpd/gpd4.py` (it imports `gpd3.py`), output `runs/gpd/run4.txt`; 3 minutes 14 seconds.
+- **Counts.** 2,387,342 primitive octant points to 10⁷; 23,873,247 to 10⁸, of which 2,881,198 were kept for T's draw
+  there (P has 2,880,504).
+- **Thinning.** c = 2.093 at 10⁷ and 2.094 at 10⁸, against 2π/3 = 2.094 from the densities. The mean keep rate at
+  10⁷ is q = 0.139.
+
+| Var/mean, X = 10⁷ | K = 16 | 64 | 256 | 1024 |
+| --- | --- | --- | --- | --- |
+| P, the primes | 0.228 | 0.322 | 0.445 | 0.619 |
+| L, the primitive lattice | 0.0029 | 0.0107 | 0.0422 | 0.163 |
+| T, the lattice thinned to the primes (200 draws) | 0.856 [0.31, 1.75] | 0.872 [0.57, 1.34] | 0.872 [0.72, 1.07] | 0.893 [0.81, 0.98] |
+| (1 − q) + q·L, predicted for T | 0.861 | 0.862 | 0.867 | 0.883 |
+| U, uniform (200 draws) | 0.947 | 0.973 | 0.987 | 0.996 |
+
+At 10⁸, P is 0.131, 0.205, 0.400 and 0.604; T's one draw is 0.485, 0.858, 0.868 and 0.890.
+
+- **M5 held.** All 2,387,342 lattice words match the 50-digit angle, and none meets an edge.
+- **M3 and M4 held. The lattice is far more rigid than the primes, by another law.** L is 0.003 at K = 16 and grows in
+  proportion to K (×14.8 from 16 to 256), not as ln K. Var/mean ∝ K means each window's count is off by about the same
+  number of points whatever its size, about 28 at 10⁷: a boundary error (the window's two edges), the lattice's own.
+- **M1 held. Thinned, the lattice's rigidity is gone.** T sits at 0.86 to 0.89, exactly the (1 − q) + q·L a random
+  thinning gives (within 0.01). Choosing 14% of the lattice at random throws away nearly all of its order: what is left
+  is chance, less the small share the kept points carry. At 10⁸, T's draw lies inside chance's band at every K.
+- **M2 held. The primes are not a thinned lattice.** At the same density profile and on the same lattice, the primes
+  lie below T's 2.5% point at every K from 16 to 1,024 at 10⁷, and at 0.68 of T or below at 10⁸ for K ≥ 64.
+
+So the rigidity Runs 2 and 3 measured is the primes' own. It is not the lattice's: the lattice's repulsion and its hole
+by the axis, diluted to the primes' density by chance, give almost Poisson counts. Which of the lattice's points are
+prime keeps the directions even, at the level Rudnick and Waxman's model draws from the zeros of Hecke L-functions.
+That is what their conjecture says, now separated from the geometry by a control. A reproduction; the separation by a
+thinned lattice is a control, not a result of its own.
