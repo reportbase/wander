@@ -9711,6 +9711,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   after run 1 and the skipped check of draw's labs are told in the body. The reading of the four heights as R1618's four
   ways is the series'; the number theory is classical and cited (Dirichlet, Mertens, Franel, Landau, Peyre). Listed in
   the essays' README and `essays.html`.
+- **HTT plan written** (18 Dec 2026; Tom: "what does this mean for geometry practically?", then "write a plan to test it
+  in 3D"): `plans/htt-plan.md`, HTS carried to triples of whole numbers, the octant of directions, code checked free and
+  draw's labs read first (none on lattice directions). Predicted from the continuum laws alone (`runs/htt/predict.py`,
+  quadrature checked against six closed forms to eight digits): under the sum, the length and the larger, every pair
+  keeps its 2D law (1/3 and 3; tan(π/8), tan(3π/8); 1/2 and 2); the norms part on joint statistics (the median share of
+  three 0.29289, 0.31276, 1/3; the cone a² ≥ b² + c² 1 − ln 2, 1 − 1/√2, π/12; a ≥ b + c 1/4, 0.21635, 1/6); under the
+  product the three logarithms are even on the simplex, so the pair's quartile of ln(b/a)/ln N tends to 1 − 1/√2 against
+  2D's ½: the third party narrows the pair where there is no total. A first-order term carried over from HTS run 2's
+  formula is predicted separately and marked a heuristic; the count by Piltz's D₃. Bands from HTS's measured 2D errors
+  (2/N), the counts being deterministic. Not run.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

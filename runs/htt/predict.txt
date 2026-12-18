@@ -1,0 +1,26 @@
+sum     median a/(a+b+c) = 0.29289322   P(a^2>=b^2+c^2) = 0.30685282   P(a>=b+c) = 0.25000000
+length  median a/(a+b+c) = 0.31275722   P(a^2>=b^2+c^2) = 0.29289322   P(a>=b+c) = 0.21634690
+larger  median a/(a+b+c) = 0.33333333   P(a^2>=b^2+c^2) = 0.26179939   P(a>=b+c) = 0.16666667
+
+closed-form checks:
+  sum    median 1-1/sqrt2 = 0.29289322, P(a>=b+c) 1/4
+  length P(a^2>=b^2+c^2) 1-1/sqrt2 = 0.29289322
+  larger P(a^2>=b^2+c^2) pi/12 = 0.26179939, P(a>=b+c) 1/6 = 0.16666667
+
+pair quartiles of b/a (each norm's 2D law, unchanged by a third party):
+  sum 1/3, 3;  length tan(pi/8) = 0.41421356, 2.41421356;  larger 1/2, 2
+
+product, leading: upper quartile of ln(b/a)/ln N -> 1 - 1/sqrt2 = 0.29289322  (2D: 1/2)
+  delta = gamma - 1/2 = 0.07721566;  zeta'(3)/zeta(3) = -0.16482268
+  heuristic: all triples  q = 0.292893 (1 + 0.231647/ln N);  primitive q = 0.292893 (1 + 0.726115/ln N)
+    N = 1e5: all 0.298786   primitive 0.311366
+    N = 1e6: all 0.297804   primitive 0.308287
+    N = 1e7: all 0.297103   primitive 0.306088
+    N = 1e8: all 0.296576   primitive 0.304439
+
+sum-of-cone check: sum P(a^2>=b^2+c^2) = 1 - ln 2 = 0.30685282
+count: P2(L) = L^2/2 + 0.73164699 L + 0.48633431   (gamma1 = -0.07281585)
+    N = 1e5: all 7.518346e+06   primitive 6.703925e+06
+    N = 1e6: all 1.060286e+08   primitive 9.364671e+07
+    N = 1e7: all 1.421756e+09   primitive 1.246648e+09
+    N = 1e8: all 1.836245e+10   primitive 1.600937e+10
