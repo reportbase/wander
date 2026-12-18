@@ -9804,6 +9804,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   two failing on the script's form (an assumption ω₀ > γ left out; atanh against log not simplified), redone in run 2 with
   both passing. Nothing killed. A reproduction (Klein, Lie, Liouville, Knight, McCullagh, Haldane, Yaglom); the reading
   and the sorting the series', not searched. It extends R1686 from the one composition to any relation's.
+- **KDT plan** (18 Dec 2026; Tom: "yes, plan the data test"; `plans/kdt-plan.md`, `runs/kdt/bands.py`). KFM's kept form
+  on measured data, one relation outside geometry from each class, the class read from the equations before the data:
+  A, definite, a tide's M2 height and its rate (NOAA, Boston and Newport, 2024), the share η′/(ωη) predicted the Cauchy
+  at i with nothing fitted, zero crossings at 3.8645 a day, η's kurtosis near a sine's; B, two lines, Cs-134 and Cs-137
+  in Fukushima river sediments (PANGAEA 928594, 2011–2020), ln of the activity ratio falling at 0.31259 a year from the
+  half-lives alone, R₀ 0.85 to 1.10, a line in s leaving a U; C, a square, two GPS stations' places (NGL, ALGO and TIDB,
+  2015–2025), no acceleration. Bands from simulated whole samples (R1668), written before any data are read; three probes
+  declared. Not yet run.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
