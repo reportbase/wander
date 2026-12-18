@@ -10054,6 +10054,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   doubling; the Cauchy not forced (R1686). The wide bands, the slow asymptotes, the two cited claims, the references
   from memory and the unsearched assembly are told in the body; the writing paper's repeating word (√2) is worked by
   hand, not in the run. A reproduction. Listed in the essays' README and `essays.html`.
+- **Essay 46 reworded** (18 Dec 2026; Tom: "I didn't see anything about the density map"): essay 46 was written in
+  kept laws and paints and never named the map. Reworded in R1687's terms, as essays 44 and 45 are: the doubling is the
+  Cauchy density map's cull done a bit a pass (n passes, 2ⁿ slots of equal heat, the map left as it was); EUC's question
+  is whether the fractions' own fold keeps a density map and whether it culls. It keeps one, ds/s, the weight of scaling
+  (R1686), which has no total and reaches neither end in any number of equal-heat slots, where the Cauchy reaches both in
+  K (R1630): it cannot cull. Its fair bits are under Minkowski's law, which is no density map. Its slots, cut at
+  fractions, are a poor cull of the Cauchy density map: 2²⁴ of them hold what about 172,000 equal ones would (24 less
+  the 6.607 bits short, arithmetic on run 1, not a line of its output), and the map's own edges are fractions only at
+  home and the corner (Niven). The cull's cost is fixed from K (R1658), Euclid's set by N. The four-folds table now says
+  where the count falls on the map (R1687: the Cauchy never one of the laws a count tends to). One sentence to the same
+  effect added to *Reads and Writes* §15. No number of the run changed; nothing above the plan's Runs line touched.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

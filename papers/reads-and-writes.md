@@ -1763,7 +1763,11 @@ paints is the kept law of a fold with the exchange: the length's of the composit
 larger's of the doubling carried through its own share (four pieces), the product's of Euclid's. The reading: Euclid's
 fold works on the counts and ends at their common unit, a counted total reached in finitely many steps (R1607), a
 writer's arithmetic; the doubling works on the relation and asks no count. A heat, a total and a whole bit a pass come
-together only for the doubling of the two; an end on every fraction is Euclid's alone. Every piece is classical (Euclid;
+together only for the doubling of the two; an end on every fraction is Euclid's alone. In the map's terms (R1687): the
+discrete side's own fold keeps no density map that culls. Its ds/s reaches neither end in any number of slots of equal
+heat, where the Cauchy reaches both in K (R1630); its 2²⁴ slots, cut at fractions, hold on the Cauchy density map what
+about 172,000 slots of equal heat would (24 less the 6.61 short), the map's own edges being fractions only at home and
+the corner (Niven); and the cull's cost is fixed from K where Euclid's is set by N. Every piece is classical (Euclid;
 Stern 1858; Brocot 1861; Minkowski 1904; Parry 1962; Thaler 1983): a reproduction, nothing killed, the reading ours. It
 places Euclid's fold beside the handover and does not force the Cauchy, since the chord's fold has a whole bit too
 (R1686).
