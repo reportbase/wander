@@ -9916,6 +9916,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the octant under the turn has geodesic edges, exact right corners, an excess of half-slope 1 as a count, and an area
   that is the number named π/2 (Gauss–Bonnet, two routes). Exact in sympy, the area by mpmath and Gauss–Legendre; a
   reproduction of Helmholtz–Lie, Beltrami and Gauss–Bonnet. Nothing computed yet.
+- **CRV run 1** (18 Dec 2026; Tom: "I think this may be the reason the full circle is not necessariy needed, the
+  relation is curved by definition at every part", then "yes, add it and run crv"; `plans/crv-plan.md`, its C6 addendum
+  written before the script; runs file §73). C1 to C6′ held: the turn's group keeps one metric up to scale, curvature
+  +1; the boost's −1; adding and scaling 0, exact; the octant's edges geodesic, corners right, excess half-slope 1, area
+  the number named π/2 to 40 digits; small triangles inside one facing (d to 1/128) have excess equal to their 2D-Cauchy
+  area to 2·10⁻³³, the plain slope area off by the weight at the centre. A reproduction; the reading R1690's (the curve
+  is the relation's) and R1691's (curved at every part, the circle not needed).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
