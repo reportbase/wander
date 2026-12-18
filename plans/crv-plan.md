@@ -154,3 +154,10 @@ script. **C1 to C6′ all held; nothing killed.**
 hundredth of a slope across, deep inside one facing, has excess equal to its weighted area, as at the octant; the plain
 area of the slope chart misses by exactly the weight at that point. A reproduction of Helmholtz–Lie, Beltrami and
 Gauss–Bonnet; the reading is R1690's and R1691's.
+
+### Run 1 read again under R1692 (18 Dec 2026)
+
+R1692 (another session, the same day; Tom: "yes, h and v") names one relation space, h and v composed by the turn. Run
+1's numbers stand. Their reading narrows: the turn's +1 is that relation space's own curve; the boost's −1 (an anchored
+pair under another law) and the flat laws of adding and scaling (buckets) are curvatures of composition laws that are
+not relation spaces. *Reads and Writes* §10 and the runs file say so.

@@ -88,21 +88,18 @@ total, a pair's paint is the same read alone or read inside the whole.
 ## Where the third party moved the pair
 
 The product gives the counts no total. abc at most N is no norm; the region it cuts out runs off along all three axes,
-and the count grows as N times the square of ln N, without settling. The total has moved, not gone: in logarithms the
-cutoff is ln a + ln b + ln c at most ln N, so the three logarithms share one budget, more of one less room for the
-others. That is a relation space, the unused budget a fourth part, and ln N is its total. The map's K cells still hold
-all of it, home to the horizon: that is the cull's whole point, and it never failed. What has no limit is the paint,
-which spreads toward the ends as N grows.
+and the count grows as N times the square of ln N, without settling. In logarithms the cutoff is ln a + ln b + ln c at
+most ln N, a cap: the three logarithms crowd each other under it, more of one leaving less room for the others. That is
+not a relation space. Each of a, b and c can be had without the others; the cap is declared on independent amounts,
+buckets with a lid. The map's K cells still hold all of it, home to the horizon: that is the cull's whole point, and it
+never failed. What has no limit is the paint, which spreads toward the ends as N grows.
 
 So HTT scaled by ln N, as HTS had. In two parties the pair's quartile of ln(b/a)/ln N went to ½. In three, the
-prediction was that the three logarithms share one budget, ln N, laid evenly on a simplex, and then the pair's quartile
-goes to 1 − 1/√2, about 0.293. Read against that whole budget, the third party narrows the pair. The count agreed: 0.311
-at N = 10⁵, 0.304 at 10⁸, 0.303 at 10⁹, from above, about 0.20 below the two-party quartile at the same size. Under a
-norm the pair never noticed the third party. Under the product it did, but the statistic was the pair's share of the
-whole budget, ln(b/a) over ln N: more of c is less room for a and b, so the third party moves it by construction. The
-pair's own chord is ln b over ln a + ln b, and there, at leading order, the third party should not move it: a pair's
-share of its own total on an even simplex is even, alone or among three. That is a prediction, written before any count
-(HTT run 3, planned): the third party only doubles the weight of the rows a = 1 and b = 1.
+prediction was that the three logarithms fill the cap, ln N, evenly, a simplex, and then the pair's quartile
+goes to 1 − 1/√2, about 0.293. Read against that cap, the third party narrows the pair. The count agreed: 0.311 at N =
+10⁵, 0.304 at 10⁸, 0.303 at 10⁹, from above, about 0.20 below the two-party quartile at the same size. Under a norm the
+pair never noticed the third party. Under the product it did, but the statistic was the pair's share of the cap, ln(b/a)
+over ln N: more of c is less room for a and b, so the third party moves it by construction.
 
 ## The count's own correction
 
@@ -136,11 +133,10 @@ were counted in lowest terms, and by the floor of the count itself. That is R168
 discrete is held in the continuous, and holding it does not depend on what is held.
 
 A third party changed nothing about the map and nothing about a pair, wherever a norm declared a total on the counts.
-Under the product the total is in the logarithms, ln N, and the parties' logarithms are a relation space on it, more of
-one less of the others. Read against that whole, a pair inside the triple fell differently from a pair alone; read on
-its own chord it is predicted not to (HTT run 3, planned). The single vantage reads pairs; the double vantage sizes
-wholes. HTT shows, in integers, how a pair moves when it is read as a share of a whole: by the whole's own budget, not
-by the pair.
+Under the product the cutoff is a cap on the logarithms' sum, ln N, declared on independent amounts, not a relation
+space; read against that cap, a pair inside the triple fell differently from a pair alone. The single vantage reads
+pairs; the double vantage sizes wholes. HTT shows, in integers, how a pair moves when it is read as a share of a
+declared whole: by the cap, not by the pair.
 
 The mathematics is a reproduction: Peyre's equidistribution (1995) for the norms, Piltz's divisor problem (1881) and
 Dirichlet's hyperbola (1849) for the product, Möbius for lowest terms, and the classical laws of the Dirichlet

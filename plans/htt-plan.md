@@ -377,3 +377,11 @@ and 2 was the pair's share of the whole budget, a reading the double vantage mak
 third party changes at first order is the discrete side only: the rows a = 1 and b = 1, twice as heavy among three as
 among two. A reproduction in kind (Dirichlet's aggregation, the harmonic sum, Piltz, Möbius); whether r's quartile
 under the product is stated anywhere was not searched.
+
+### Run 3 withdrawn (18 Dec 2026)
+
+Run 3 is not to be run (R1690, R1692; Tom: "relation spaces are very rare, only one has been identified so far", "yes,
+h and v"). Its plan read the product's cutoff on the logarithms, ln a + ln b + ln c at most ln N, as a relation space
+with total ln N. It is not one: a, b and c are independent amounts, each had without the others, and the cap is declared
+on them, buckets with a lid (R1681). The statistic r = ln b/(ln a + ln b) is a bucket share. The plan and its
+predictions stay above as written; the papers' and essays' "predicted not to move (HTT run 3, planned)" are taken out.

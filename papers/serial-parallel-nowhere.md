@@ -9930,6 +9930,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the number named π/2 to 40 digits; small triangles inside one facing (d to 1/128) have excess equal to their 2D-Cauchy
   area to 2·10⁻³³, the plain slope area off by the weight at the centre. A reproduction; the reading R1690's (the curve
   is the relation's) and R1691's (curved at every part, the circle not needed).
+- **R1692 carried into CRV and HTT** (18 Dec 2026, Tom: "relation spaces are very rare, only one has been identified so
+  far", then "yes, h and v"). CRV run 1's numbers stand; *Reads and Writes* §10 and the runs file now give the turn's +1
+  as the one relation space's curve, the boost's −1 and the flat laws as curvatures of laws that are not relation
+  spaces. The wording of 18 Dec (essays 44 and 45, §15, essays.html) that called the product's logarithms "a relation
+  space with total ln N" is replaced: the cutoff is a cap declared on independent amounts, buckets with a lid (R1681),
+  and the third party moves the pair's share of the cap. HTT run 3, whose statistic is a bucket share, is withdrawn
+  (`plans/htt-plan.md`, below Runs).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

@@ -1093,15 +1093,15 @@ stretched by 1/cos(φ/2) at the old centre and up to 2 at a quarter turn, and th
 loses heat, a quarter as hot at its rim (Euler 1777; Gauss 1828); the plane's chart keeps both because a line times a
 circle is flat (FLC).
 
-**The relation creates the curve** (CRV, R1690, R1691). Two relations anchored to each other stand in a curve, and how
-they compose sets its sign. With three parties read in slopes, the turn's compositions keep one metric up to scale, the
-one whose area is the 2D Cauchy, with curvature +1 at every point; the boost's keep Beltrami's, −1; adding and scaling,
-the compositions of independent amounts, keep only flat ones. The curve is in every piece: a small triangle deep inside
-one facing, corners at rational slopes, has excess equal to its weighted area at every size, so no circle and no total
-are needed to have it; the octant's excess is a quarter turn as a count (each corner's half-slope 1), and only its area
-names π/2. The plain area in slopes misses by exactly the weight there: the curve is carried in the weight. **Checked**
-(CRV run 1, exact; areas to 40 digits). A reproduction of Helmholtz–Lie, Beltrami and Gauss–Bonnet; the reading, the
-curve the relation's, is the series'.
+**The relation creates the curve** (CRV, R1690 to R1692). The one relation space, h and v composed by the turn, stands
+in a curve. With three parties read in slopes, the turn's compositions keep one metric up to scale, the one whose area
+is the 2D Cauchy, with curvature +1 at every point. Other laws give other curvatures but are not relation spaces: the
+boost's compositions keep Beltrami's, −1; adding and scaling, the compositions of independent amounts, keep only flat
+ones. The curve is in every piece: a small triangle deep inside one facing, corners at rational slopes, has excess equal
+to its weighted area at every size, so no circle and no total are needed to have it; the octant's excess is a quarter
+turn as a count (each corner's half-slope 1), and only its area names π/2. The plain area in slopes misses by exactly
+the weight there: the curve is carried in the weight. **Checked** (CRV run 1, exact; areas to 40 digits). A reproduction
+of Helmholtz–Lie, Beltrami and Gauss–Bonnet; the reading, the curve the relation's, is the series'.
 
 ## 11. Which numbers belong to whom
 
@@ -1796,26 +1796,24 @@ needs a declared size, and the size sets how the paint falls on the map, never t
 Gaussian integers) the paint falls on the map's own edges, its quartiles tan(π/8) and tan(3π/8); sized by the sum
 (fractions up to a denominator) it leans to the ends, the sum share's 1/3 and 3; by the larger it leans to the corner,
 the line's 1/2 and 2: FWD's three laws, in integers, as three paints on one map, within 1.4·10⁻⁴ at N = 10⁴, the lean
-settling as 1/N, lowest terms changing nothing. Sized by the product, no norm, the counts have no total (the logarithms
-do: they share ln N, more of one less of the other, a relation space) and the paint never settles: ln
-s spreads as ln N, the ray's dx/x, more of the count landing in the end slots as N grows, while the map's K slots still
-hold all of it; the paint's quartiles at finite N are ±(½ + c/ln N), the lattice's rows giving c = γ − ½ and lowest
-terms c = γ − ½ − ζ′(2)/ζ(2) (Dirichlet's hyperbola method; a guess from the area alone, a smooth stand-in for the
-count, was killed, this one held blind at N = 10⁸ to 2·10⁻⁵). What is the map's alone held without exception: the cull
-at K = 2, half the points each side of the corner, exactly, under all four sizes at every N. The four sizes are R1618's
-four ways two parts stand against a whole, now as four paints on one map. A reproduction (Peyre 1995; Franel and Landau
-1924); the four read as one fact was not found in two searches. On the map's own 256 slots the Gaussian lattice is some
-600 times more even than chance, where the Gaussian primes sit near chance (GPD): that evenness is the primes'.
-In three parties (HTT) the map is the 2D Cauchy on the octant and the cull at K = 2 holds again: the six orderings of
-(a, b, c) equal in count at every N. Under the sum, the length and the larger each pair's paint falls on its two-party
-map as with two parties, while statistics of all three tell the paints apart at values fixed beforehand (the cone a² ≥
-b² + c² holds 1 − ln 2, 1 − 1/√2 and π/12 of the triples, within 2.7·10⁻⁴ at N = 400); under the product the counts have
-no total, the three logarithms share one, ln N, and read against it the pair's paint narrows, its scaled quartile from ½
-to 1 − 1/√2, approached
-as 0.303 at N = 10⁹, its first-order term the count's (an even simplex of total ln N + 3γ − 1, held blind). Where a norm
-declares a total a pair's paint is the same read alone or in the whole; under the product the third party moves the
-pair's share of the whole budget, and on the pair's own chord, ln b/(ln a + ln b), it is predicted not to (HTT run 3,
-planned); in every case the cull
+settling as 1/N, lowest terms changing nothing. Sized by the product, no norm, the counts have no total (the cutoff only
+caps the logarithms' sum, independent amounts under a lid) and the paint never settles: ln s spreads as ln N, the ray's
+dx/x, more of the count landing in the end slots as N grows, while the map's K slots still hold all of it; the paint's
+quartiles at finite N are ±(½ + c/ln N), the lattice's rows giving c = γ − ½ and lowest terms c = γ − ½ − ζ′(2)/ζ(2)
+(Dirichlet's hyperbola method; a guess from the area alone, a smooth stand-in for the count, was killed, this one held
+blind at N = 10⁸ to 2·10⁻⁵). What is the map's alone held without exception: the cull at K = 2, half the points each
+side of the corner, exactly, under all four sizes at every N. The four sizes are R1618's four ways two parts stand
+against a whole, now as four paints on one map. A reproduction (Peyre 1995; Franel and Landau 1924); the four read as
+one fact was not found in two searches. On the map's own 256 slots the Gaussian lattice is some 600 times more even than
+chance, where the Gaussian primes sit near chance (GPD): that evenness is the primes'. In three parties (HTT) the map is
+the 2D Cauchy on the octant and the cull at K = 2 holds again: the six orderings of (a, b, c) equal in count at every N.
+Under the sum, the length and the larger each pair's paint falls on its two-party map as with two parties, while
+statistics of all three tell the paints apart at values fixed beforehand (the cone a² ≥ b² + c² holds 1 − ln 2, 1 − 1/√2
+and π/12 of the triples, within 2.7·10⁻⁴ at N = 400); under the product the counts have no total, the cutoff caps the
+three logarithms' sum at ln N (independent amounts under a lid, not a relation space), and read against that cap the
+pair's paint narrows, its scaled quartile from ½ to 1 − 1/√2, approached as 0.303 at N = 10⁹, its first-order term the
+count's (an even simplex of total ln N + 3γ − 1, held blind). Where a norm declares a total a pair's paint is the same
+read alone or in the whole; under the product the third party moves the pair's share of the cap; in every case the cull
 is the map's and the paint the count's.
 
 ## 16. The thesis met
