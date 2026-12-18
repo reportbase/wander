@@ -232,6 +232,15 @@ and nothing sets it up; "the geometry that follows from that facing is universal
 played on a stage already there. Leibniz, Kant and, nearer us, Rovelli said kin things; the series' version names the
 geometry.
 
+What, then, is the relation? Tom first: "typically this is conceptualized with H and V.  these are lengths.   but that
+conflates the relation space." And then, to get it right: "it's the relation space, how two things are related, and the
+sweep and geometry that it creates.    it's not  lengths, its not volume, it's relation space that is created, it's the
+sweep between all possible ways two things relate." Picture two buckets whose water together always fills one bucket.
+One can be full and the other empty, or the reverse, or anything between; every split is a way the two can relate, and
+all the splits at once are the sweep. Level is the corner, swapping the buckets is the exchange, and the stage's heat is
+greatest where they are level. How much water there is never enters, nor how tall the buckets are: only how full each is
+against the other. The buckets are a picture too, the best so far because they show nothing but the relation (R1673).
+
 How are the folds put together? Tom asked to see it: "Can we show how to create a bytes as a synthesis of reads,
 similar to parallax" (BYS). There are two ways, and the first is parallax's: move the standpoint between reads. The
 baker can keep the slab still and move the knife: each new fold is made at the middle, in heat, of the half kept so
