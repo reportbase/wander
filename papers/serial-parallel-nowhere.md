@@ -8821,6 +8821,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   one act, pouring between the buckets the play's. "Unit relations" stays the term (R204, "I don't like the term fill
   levels"). Holds to the 9 Oct settled view's "the sweep is every way h and v relate". A reading. Refines R1672 and
   R1618.
+- **R1674** (18 Dec 2026; Tom: "notice what happenes when we say the total volume of water 1 and we have two buckets to
+  share that water volume of 1.", then "let's say the total amount of water is N.   we only have two buckets. we declare
+  bucket 1 to be our bucket, and it has the size of our thumb.    dhv says the second bucket is the size of the first
+  bucket., even though the total amount of water in unknown", then "yes, record the ruling and update the papers and
+  essays"). The two vantages in buckets. With the total 1, two numbers become one (v = 1 − h), size drops out, the
+  slope's infinity is one bucket full, neither bucket changes alone (the beam's h − v), the bit's ends are the two
+  extremes and the sweep every split. With the water N unknown and our bucket the thumb's size: the SHV reads the share,
+  other over ours, from 0 without end, held in K slots, half the heat each side of the corner whatever N, never asking
+  the second bucket's size, its one declaration the thumb as median (R1580); the DHV declares the second bucket equal to
+  the first (V = H) though N is unknown, buying a closed figure, a total 2H, scale, places, a mean and π, and assuming
+  the water fits, every amount off by V*/H until a bridge (R1613). K geometry against N geometry (R1658), in one
+  picture. Shares summing to 1 never ask the second size, so V = H enters only where shares become amounts: R1613's
+  "declared in every case" read as for the DHV and for amounts. Neither clean; only both buckets and N known declare
+  nothing. A reading. Refines R1580, R1613, R1658 and R1673.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

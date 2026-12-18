@@ -1927,3 +1927,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   The H and V wording pass (18 Dec 2026; Tom: "do the wording pass on H and V as lengths"): essay 26 §7 (two points
   named as parties, near and far in the buckets, the recap), essay 13's altitude and azimuth, CLAUDE.md's settled-view
   line; the core papers already used H and V only as amounts or declarations. SPN "The H and V wording pass".
+
+  R1674, the two vantages in buckets (18 Dec 2026; Tom: "yes, record the ruling and update the papers and essays"):
+  CLAUDE.md a first line under "The two vantages"; part 1 a paragraph after R1673's and a status row; the physics
+  paper a paragraph after R1673's; essay 42 §7 a paragraph after R1673's; both summaries; SPN R-list.

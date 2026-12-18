@@ -2780,6 +2780,12 @@ bridge, the physics this paper tests; they are not the relation, and reading the
 picture is two buckets whose fills sum to 1, the chord h + v = 1, home and horizon both reached, the weight greatest at
 equal fill; a picture only.
 
+The two vantages in buckets (R1674). With the water N unknown and our bucket the thumb's size, the SHV reads the share
+alone, other over ours, every value held in K slots, half the heat each side of the corner whatever N; the DHV declares
+the second bucket equal to the first, V = H, to get a whole: a total, scale, a mean and π, every amount off by V*/H
+until a bridge. That is the K geometry and N geometry of §13.1 in one picture, and it says where V = H enters: only
+where shares are turned into amounts, which is where this paper's bridges are needed.
+
 Geometry names no setter (R1669). The stage prefers no end, so what tips a write is injected from outside the cycle, by
 the play: gravity on a beam, a chemical gradient, anything with two parties; the tilt is the sign of h − v whatever
 supplies it (R1655). A discrete thing meets the stage through its own discrete capacity K, and that capacity is adapted
