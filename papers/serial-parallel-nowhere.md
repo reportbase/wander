@@ -9491,6 +9491,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and Markowsky) becomes invariance under one exact pick's turn, the invariance assumed. The locked pivot and the sweep
   between picks were discussed, not ruled. Carried into the physics paper (beside CBU's uniqueness), part 1 (R1646's
   paragraph and a status row), essay 42 §4 and both summaries. No run, no new rule.
+- **The H and V wording pass** (18 Dec 2026; Tom: "do the wording pass on H and V as lengths"). Under R1673, the papers
+  and essays were searched for H and V used as the relation rather than as amounts ("from H to V", "between H and V",
+  "all of H", "H and V" beside a sweep). The core papers were already clean: their H and V are amounts, declarations (V
+  = H) or a completed shape's two known breadths. Changed: essay 26 §7, whose two points were called H and V and whose
+  near and far were told as a thumb against a length from 0 to infinity, now names H and V as the two parties and tells
+  near and far in the buckets (v in terms of h below the even split, h in terms of v above, the infinity the slope's,
+  one bucket full), and its recap says the same; essay 13's altitude and azimuth "from H up to V" and "round from H to
+  V₂" now say every way the parties relate; CLAUDE.md's settled-view line "from all of H to all of V" now reads "from
+  all one to all the other". Left as record: `papers/v-and-h.md` (its items quoted as they stood), SPN, the archive and
+  the plans. No run.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
