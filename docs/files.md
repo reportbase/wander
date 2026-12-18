@@ -1,3 +1,5 @@
+*ZNO planned (18 Dec 2026, Tom: "explore the read write hypothesis", then "yes, write the ZNO plan and run it").* `plans/zno-plan.md`: the cycle's tick on a write that keeps a slot, asked of a decay (the central hypothesis's open case): Z1 to Z5 exact (a turning pair kept each tick, an amount added, the Cauchy map in energy, a threshold and a cutoff, the least tick), D1 and D2 on published measurements (a ¹⁷¹Yb⁺ pair's coherence; the 2001 Zeno and anti-Zeno experiment from its own uninterrupted curve). Predictions and kills merged before any script. SPN "ZNO plan written".
+
 
 
 *The read–write cycle, running (18 Dec 2026, Tom: "let's create a proof of concept the shows the read write hypothesis in action").* `read-write.html`, a demo. A stream with no end goes through the cycle one value at a time:
@@ -117,3 +119,7 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 
 - **Essay 47** (18 Dec 2026, Tom: "yes, write essay 46"; the number was taken that day): `papers/essays/47-the-leftover.md`,
   what CRV taught; its card on `essays.html` (`#e47`) and its row in `papers/essays/README.md`. SPN "Essay 47".
+
+- **THP planned** (18 Dec 2026, Tom: "yes", to planning the boost run for Thomas's ½): `plans/thp-plan.md`, the two routes
+  to Thomas's ½ (pairs in fractions against rapidities and angles), with the cycle's price in bits; predictions P1 to P6
+  and kills written first; no `runs/thp/` yet. SPN "THP planned".
