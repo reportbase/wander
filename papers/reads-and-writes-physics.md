@@ -398,7 +398,7 @@ weight sits on it as dh/(h² + v²) = dh/(1 − 2hv), rational, symmetric in h �
 median at the corner and its quartiles at 1/√2 and 1 − 1/√2; its total, ∫₀¹ dh/(h² + v²), a proper integral (both ends reached,
 no ∞ declared), is a completion, the one chart-free number, named π/2 in the angle's chart (R1633, R1639). The arc is the DHV's
 drawing of the same turn, a square root a direction, V = H declared. The chord carries the sum share's weight, dh, as
-well: one frame, two laws told apart by the weight, as FWD found on LIGO (§9). A reading; the identities are textbook,
+well: one frame, two laws told apart by the weight, as FWD found on LIGO's two detectors (§9). A reading; the identities are textbook,
 the chord's weight a change of variable, barycentric coordinates its classical name (Möbius 1827). The four forms do not
 share one pair of numbers: h and v name the parts in the chart chosen, the chord's h = 1/(1 + s), the arc's
 1/√(1 + s²), the square's 1/max(1, s), so one direction has a different h in each; what is the same across charts is the
@@ -518,7 +518,7 @@ must be carried in to state it in amounts. "None" means one standpoint reads it.
 | the reciprocal of a sum of two reads | a triangulated depth | its law unmoved by scaling | the baseline |
 | the point at twice the angle (the dual hemispherical vantage's, Euclid III.20): height 2hv, foot h² | the Bloch point; Born's weight; the visibility bound | none | Born's rule |
 | the sum cut of two standpoints' readings, h + v = 1 | hard-ball contact | unmoved by scaling | none |
-| a direction of two channels read at one instant | LIGO's [H1 : L1] | unmoved by averaging | none |
+| a vector's two components read at one instant (h and v) | a galaxy's ellipticity (e₁, e₂); ground motion north and east | unmoved by averaging | none |
 | dimensionless groups | Buckingham's π groups | unmoved by scaling | the base units |
 
 ## 4. Motion and time
@@ -1994,7 +1994,7 @@ by the total intensity moves the angle's RM by 10⁻¹⁴ while the full fit's m
 turn read between samples is fixed only to whole half turns, and one source (RM ≈ −711 rad m⁻²) slipped by π across the
 band's gap. **Checked** (FRD; F3 and F4 killed).
 
-## 9. Two detectors, one direction [data]
+## 9. Two detectors, one ratio [data]
 
 Open data from the two LIGO detectors (Abbott et al. 2023) give, in each detector, about two million whitened samples
 over 512 s. Read with the sort, the predictions were written before the data were fetched.
@@ -2003,7 +2003,7 @@ over 512 s. Read with the sort, the predictions were written before the data wer
   with one loud transient, and the interquartile range of block means falls as n^(−½) through the whitened band, which
   nothing Cauchy can do. The old preference for a Cauchy over a Gaussian at one sample (by more than a million in
   log-likelihood) reproduces, and is the transient's.
-- **The direction of the two is a read.** The ratio L1/H1 taken sample by sample, each channel drawn at its own spread,
+- **The ratio of the two carries the turn's numbers.** The ratio L1/H1 taken sample by sample, each channel drawn at its own spread,
   is a Cauchy at its corner: on two segments not seen when the predictions were written, the median |L1/H1| is 1.0010
   and 0.9996, the quartiles within 0.004 of ∓1. Its spread does not shrink under averaging (slope −0.002 and −0.008
   against 0).
@@ -2013,8 +2013,14 @@ over 512 s. Read with the sort, the predictions were written before the data wer
   its corner and its departure from the uniform turn are the two channels' own laws, measured separately. A disturbance
   shared at one instant would have broken this; none did.
 
-A classical analysis would not predict otherwise. What the sort adds is where the Cauchy is (the direction, not either
+A classical analysis would not predict otherwise. What the sort adds is where the Cauchy is (the ratio, not either
 amount) and why averaging helps one and not the other.
+
+The two channels are two instruments, each had alone: buckets, not h and v (R1681, R1692). Their ratio carries the
+turn's numbers because two independent centred channels of equal spread make a pair even over the facings, and the ratio
+of such a pair is a Cauchy (classical: the ratio of two normals). So LIGO shows the law in a ratio of buckets, not h and
+v. Measured h and v carrying the turn is ISO's (a galaxy's ellipticity, e₁ and e₂, one vector's components) and SMN's
+(ground motion north and east), below and in §12.
 
 **Which fair weight (FWD).** Every weight fair to the facings puts the median at the corner and leaves no mean, so the
 corner and the ±1 quartiles above do not say which weight the direction carries (SPN §14, "Burdens of proof", item 3).
@@ -2025,7 +2031,7 @@ from the other two. From the same samples, the ratio of two totals, P = (H₁² 
 split rather than a direction, carries the sum share instead: quartiles 0.33370, 3.00487 and 0.33212, 3.05012. Per
 ln s (R1597) both laws are flat at the corner (gradient under 0.013 of the height), and their curvature there tells
 them apart: −0.486 and −0.466 against the turn's −½, −0.243 and −0.236 against the sum share's −¼, with heights 1/π
-and ¼ to 0.6% and 1.2%. So on one instrument the weight follows what is read: a direction of two amounts the turn's,
+and ¼ to 0.6% and 1.2%. So on one instrument the weight follows what is read: a ratio of two channels the turn's,
 a split of two totals the sum share's. The choice stays a choice in the geometry; on data the reading makes it. A
 normal-noise analysis predicts the same numbers (`plans/fwd-plan.md`, runs 1–2). Per ln s the bins are chosen here; no
 open instrument binned natively in ln s on a fair ratio was found.
@@ -2427,7 +2433,7 @@ It changes no physics. It sorts, and the sort gives four working rules.
   bridge each time: a speed, a rest frequency, a baseline, a kind, a clock.
 - **Read the median where a turn is named; average only amounts.** A Cauchy-type quantity is a direction where a turn
   that lays it can be named apart from the law's shape. There the median and quartiles are its statistics, and averaging
-  gains nothing (LIGO's direction; the inverted parallax). A fat tail alone is no evidence of a turn.
+  gains nothing (a galaxy's ellipticity, ground motion; the inverted parallax). A fat tail alone is no evidence of a turn.
 - **Separate what the observer brings from what arrives.** The second test splits a formula into the directions' part
   and the paint's (aberration from Doppler; the dipole's 2 from x(1 + α); Berry's geometric phase from the dynamical).
   The directions' part must be the same whatever is counted; where it is not, part of the effect belongs to what arrives.
@@ -3235,7 +3241,7 @@ weight; it ties everywhere else checked, but for one number that favours the DHV
   (R1604). Preferred in practice. For a smooth total over the octant the angle's chart needs fewer nodes, 7 a dimension
   against 13 in the half-slope chart, which needs no call (OCT): calls against nodes, a trade. [simulation, exact]
 - **Estimating from heavy-tailed or directional data.** The median at the corner holds where the carried mean fails
-  (SHS, PLX, R1609); a direction taken from two parts carries the turn's weight (FWD, on LIGO and KiDS). The right
+  (SHS, PLX, R1609); a direction taken from h and v carries the turn's weight (ISO, on KiDS; SMN, on ground motion), and LIGO's ratio of two detectors shows the same numbers as two normals' ratio does (FWD). The right
   estimator, not only an equivalent one; where it wins on data, and only there, is in §13.5. [exact, data]
 - **Deriving the even weight on directions.** Tangent addition and its small turn give the heat with no constant; π enters
   only when a total is declared (RCP, R1601, R1602). A preferred derivation path in the strict sense: it shows where π
@@ -3491,7 +3497,7 @@ usual physics (stock-take 2). None could; each is held as a reading, named here 
   apart; no data in reach.
 - **Facts relative to an observer**: the SHV's reads, one standpoint each, against the DHV's one frame; a construction
   could put it to Frauchiger and Renner's setup, exact, but not a measurement.
-- **The weight on the sweep** (SPN §14): settled as far as data reach (FWD, ISO on LIGO and KiDS); further fields
+- **The weight on the sweep** (SPN §14): settled as far as data reach (ISO on KiDS, SMN on ground motion; FWD's LIGO is a ratio of two detectors, buckets, R1692); further fields
   would repeat it.
 
 [data: the runs named; reading: the conditions' common source and the items above]

@@ -9941,6 +9941,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   space with total ln N" is replaced: the cutoff is a cap declared on independent amounts, buckets with a lid (R1681),
   and the third party moves the pair's share of the cap. HTT run 3, whose statistic is a bucket share, is withdrawn
   (`plans/htt-plan.md`, below Runs).
+- **The LIGO audit** (18 Dec 2026; Tom: "yes, do the LIGO audit"; `plans/ligo-audit.md`). Under R1692, LIGO's H1 and L1 are two instruments: buckets, not h and v. Their ratio L1/H1 carries the turn's numbers as the ratio of two normals does (classical). Each LIGO citation is sorted three ways:
+  - **A, stands:** BIT, CBU, CNS, BYS, PBY, PIW, ENS, WRI, DGT, BTL, RTD, TOB, BGR, TIX, VCY, HLR, FDD, FDC, GRC. These use LIGO as a stream of slopes for arithmetic, quantizers, indexes and loops.
+  - **B, moves to KiDS (ISO) and seismic ground motion (SMN):** the claims that measured h and v carries the turn's weight. Changed in the physics paper (§9 retitled "Two detectors, one ratio", with a paragraph naming the buckets; §2; the dictionary row; the median rule; the preferred-path and open lists), in *Reads and Writes* §12 and in CLAUDE.md.
+  - **C, counted as a direction:** "find the z" goes from two passes to one (SMN). LGO G3 to G5's reading as a direction is withdrawn; the numbers stand.
+  - **Not changed:** essays 03, 07, 17, 33, 40, 43 and 44 call the ratio a direction; they are left for Tom (an erratum each, if wanted). The old plans keep their wording as records.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
