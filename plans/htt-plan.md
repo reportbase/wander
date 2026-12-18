@@ -214,3 +214,60 @@ D₂'s linear coefficient: the effective budget is the L that makes the count N 
 error was to give each coordinate the floor's −½, which belongs to the count once. Primitive: 1.053, 1.077, 1.098,
 1.111, rising toward 3γ − 1 − 3ζ′(3)/ζ(3) = 1.226 perhaps. Unchecked: a second run would have to predict it at sizes
 not yet read.
+
+### Run 2 plan (written 18 December 2026, before run 2; Tom: "yes, plan htt run 2")
+
+*Predictions written after run 1 was read and before any count at the sizes below. Computed by `runs/htt/predict2.py`
+(`197103f26a9ed7e7…`), output `predict2.txt` (`a556d98682a92052…`), from Piltz's count and the principle below; no triple counted. The
+principle was found by reading run 1, and its fit at run 1's sizes is a calibration, not evidence. Only N = 3·10⁸ and
+10⁹, sizes never counted, test it.*
+
+**The principle: the effective budget.** Under the product the logarithms of the parties are even on a simplex whose
+total Λ is the budget that makes the count its leading term: in d parties D_d(N) = N Λ^(d−1)/(d−1)! to first order.
+In 2D, D₂(N) = N(L + 2γ − 1) gives Λ = L + 2γ − 1 and the quartile ½Λ/L, HTS run 2's exact result; for coprime pairs
+the count's extra −2ζ′(2)/ζ(2) gives run 2's c₁. In 3D, P₂(L) = L²/2 + (3γ − 1)L + … gives Λ = L + 3γ − 1, and the
+pair's upper quartile of ln(b/a)/ln N is q₀Λ/L, q₀ = 1 − 1/√2. Run 1's heuristic gave each logarithm 2D's −½ and so
+used 3γ − 3/2 in place of 3γ − 1; the −½ is the floor's, and the floor enters the count once.
+
+For primitive triples two forms:
+- (A) linear: Λ = L + 3γ − 1 − 3ζ′(3)/ζ(3) = L + 1.226115;
+- (B) the Möbius mixture: primitive = Σ_e μ(e) [all triples at N/e³], each piece even on its own simplex
+  (Λ_e = ln(N/e³) + 3γ − 1, weight N/e³ · P₂(ln(N/e³))), the quartile solved numerically. (A) is (B)'s first order.
+
+Calibration on run 1 (read before this plan): the misfit of observed minus predicted at N = 10⁵ to 10⁸ was −5.5, −5.8,
+−4.4, −3.1·10⁻⁴ for all triples against (A); −4.4, −3.2, −2.3, −1.8·10⁻³ for primitive against (A); and −6.9, −5.4,
+−3.7, −3.2·10⁻⁴ for primitive against (B). So (B) brings the primitive into line with all triples, and what is left
+is small, negative and shrinking for both.
+
+**Predicted values** (upper quartile of ln(b/a)/ln N):
+
+| N | all triples, (A) | primitive, (A) | primitive, (B) |
+| --- | --- | --- | --- |
+| 3·10⁸ | 0.303872 | 0.311291 | 0.309941 |
+| 10⁹ | 0.303234 | 0.310223 | 0.309020 |
+
+**The route.** `runs/htt/htt.py` unchanged in its counting, called as `product((3*10**8, 10**9))`, with the run-2
+predictions added to its verdict lines (`runs/htt/htt2.py`, a wrapper). Expected time about 45 minutes.
+
+**Predictions:**
+- **H8 (all triples, the budget).** At N = 3·10⁸ and 10⁹ the upper quartile within 4·10⁻⁴ of (A), below it, and the
+  misfit at 10⁹ no larger in size than at 10⁸ (3.1·10⁻⁴).
+- **H9 (primitive, the mixture).** At both sizes within 4·10⁻⁴ of (B), below it.
+- **H10 (the linear form is not enough for primitive triples at these sizes).** At both sizes the primitive quartile
+  more than 1·10⁻³ below (A).
+- **H11 (the count).** All and primitive within 2·10⁻⁶ of Piltz's form at 3·10⁸ and 1·10⁻⁶ at 10⁹.
+
+**Reported, not predicted:** the median of ln a/ln N (run 1 showed it below q₀ and rising; the effective-budget
+picture, with an even shift, puts it near 0.291 at 10⁸ against 0.274 observed, so the axis rows hold ln a's median
+down and the principle is not claimed for it); the misfits' rate; the joint total variation; the time.
+
+**Kills:**
+- **HK8:** an all-triples quartile more than 4·10⁻⁴ from (A), or above it, or its misfit at 10⁹ larger than 3.1·10⁻⁴.
+- **HK9:** a primitive quartile more than 4·10⁻⁴ from (B), or above it.
+- **HK10:** a primitive quartile within 1·10⁻³ of (A).
+- **HK11:** a count off Piltz's form by more than the bound named.
+
+**What it would show.** If H8 and H9 hold: the first-order term of the product's law in three parties is the count's,
+c = 3γ − 1, and lowest terms enter through the Möbius mixture whole, not through a single shift; the same principle
+gives the 2D results exactly. Still a reproduction in kind: Dirichlet and Piltz count these; what was not found stated
+is the pair's quartile under the product in three parties, with its first-order term from the count.
