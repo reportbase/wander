@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The read–write cycle, running</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap">
+<style>
+  :root { --bg: #0e0e13; --line: #2a2a36; --dim: #8a8a9a; --bright: #ecebf2; --gold: #e3c33b; --blue: #6fa8ff;
+          --green: #7fd18b; --rose: #d98bb8 }
+  html, body { margin: 0; background: var(--bg); color: var(--bright); font: 13px/1.45 'DM Mono', ui-monospace, monospace }
+  main { max-width: 960px; margin: 0 auto; padding: 12px 16px 24px }
+  h1 { font-size: 15px; font-weight: 500; margin: 4px 0 6px }
+  h2 { font-size: 13px; font-weight: 500; margin: 14px 0 2px }
+  p { color: var(--dim); margin: 4px 0 8px }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 }
+  button, select { font: inherit; color: var(--bright); background: #1d1d27; border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px }
+  canvas { display: block; width: 100%; touch-action: none }
+  #cs { height: 210px } #cg { height: 120px } #cf { height: 90px }
+  .bits { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin: 4px 0 }
+  .bit { width: 22px; height: 22px; border: 1px solid var(--line); border-radius: 5px; display: grid; place-items: center }
+  .bit.on { border-color: var(--gold); color: var(--gold) }
+  .gold { color: var(--gold) } .blue { color: var(--blue) } .green { color: var(--green) } .rose { color: var(--rose) }
+  .wrap { overflow-x: auto }
+  table { border-collapse: collapse; width: 100%; min-width: 620px; margin: 6px 0 }
+  td, th { border-bottom: 1px solid var(--line); padding: 4px 6px; text-align: left; vertical-align: top; font-weight: 400 }
+  th { color: var(--dim) }
+  td.n { text-align: right; white-space: nowrap }
+  #say { white-space: pre-wrap }
+</style>
+</head>
+<body>
+<main>
+<h1>The read–write cycle, running</h1>
+<p>A stream arrives one value at a time, with no end. The reader has a pivot and nothing else. Each value is read against
+the pivot as a share, r = x/p, on the stage: K equal-heat slots from home to the horizon, laid from K alone before any
+value arrives. Each read leaves a bit, which side of the corner; the handover lays the kept half over the whole sweep
+again, and log₂ K reads are synthesized into a write, one slot of K kept. The write does two things: it is the record,
+and it moves the pivot toward level by the slot it kept. The next value is read on the same stage, from the new pivot.
+No value is stored.</p>
+<div class="bar">
+  <label>paint <select id="paint">
+    <option value="drift">drifting</option>
+    <option value="jump">jumping ×100</option>
+    <option value="skew">skewed (one-sided)</option>
+    <option value="heavy">heavy tails (1 in 100 off by 10⁴)</option>
+    <option value="steady">steady</option>
+    <option value="cauchy">the stage's own (Cauchy)</option>
+  </select></label>
+  <label>K <select id="K">
+    <option value="2">2 (one read)</option>
+    <option value="16" selected>16 (four reads)</option>
+    <option value="256">256 (eight reads, a byte)</option>
+  </select></label>
+  <label>speed <select id="speed">
+    <option value="1">1 a frame</option>
+    <option value="10" selected>10 a frame</option>
+    <option value="100">100 a frame</option>
+  </select></label>
+  <button id="play">pause</button>
+  <button id="step">one value</button>
+  <button id="reset">reset</button>
+</div>
+
+<h2>The stream and four ways of holding its centre</h2>
+<p>Dots are the values (on a log scale), the dashed line the paint's median now. <span class="gold">The pivot</span> is the
+cycle's; <span class="blue">the carried mean</span>, <span class="green">the log filter</span> and
+<span class="rose">the exact median of everything</span> are the double vantage's routes, each carrying the stream's
+history in a different way.</p>
+<canvas id="cs"></canvas>
+
+<h2>The stage: where each value lands</h2>
+<p>Drawn on the chord, the read's own frame: home on the left (r = 0, the value nothing beside the pivot), the horizon on
+the right, the corner in the middle (the value equal to the pivot), each share at r/(1 + r). The ticks are the K slots'
+edges, equal in heat; the faint curve is the heat on the chord. The last value's slot is shaded.</p>
+<canvas id="cg"></canvas>
+<div class="bits" id="bits"></div>
+
+<h2>The record: the last 2,048 writes, counted</h2>
+<p>How full each slot has been. With the pivot at the median, half land each side of the corner whatever the paint. Only
+the stage's own paint fills every slot alike; any other leans, and the lean is the paint's (ENS run 4: what the stage
+gives up on a leaning stream is balance, never place).</p>
+<canvas id="cf"></canvas>
+
+<div class="wrap"><table>
+  <thead><tr><th></th><th>holds</th><th>pays a value</th><th class="n">transcendental calls</th><th class="n">off the median now (ln, last 1,000)</th></tr></thead>
+  <tbody id="ledger"></tbody>
+</table></div>
+<div id="say"></div>
+
+<h2>What to look for</h2>
+<p>When the stream moves (drifting, jumping), the pivot follows it at once, each write a step from where the last left
+it, about as close as the log filter, and closer after a jump. The carried mean and the exact median of everything carry the whole
+history, so they lag a moving stream for ever. When the paint has heavy tails, or is the stage's own, the carried mean
+never settles; the pivot is not moved far by any one value, because a value can only land in a slot. When the stream
+holds still, the double vantage wins plainly: the exact median of everything closes in on the median as N grows (its
+price is every value kept), and the log filter, paying a logarithm a value, sits closer than the pivot. The cycle's
+price is fixed from K whatever N: the same few reads, no value kept, no transcendental call. K = 2 reads one bit a value
+and moves by it; a larger K reads how far off the value lies and moves by that, quicker after a jump and jostled more by
+a stray value.</p>
+
+<p>What is classical here: holding a median by steps (Robbins and Monro, 1951; the "frugal" streaming median of Ma,
+Muthukrishnan and Sandler, 2013, one number of memory), a step that widens after a run and narrows on a flip (Jayant's
+adaptive step, as in CVSD), slots of equal probability carrying the most bits (the quantile quantizer), and the price of
+a code fitted to one law used on another (Cover and Thomas, §5.4). This page is a reproduction of those pieces; the
+reading, the read–write cycle on the stage, is ours. The paint here is made up, to show the cycle at work, and is no
+evidence: the runs on measured streams are BTL (the loop, its gear and its slots), ENS (an endless stream in K slots),
+BYS (a write synthesized from reads) and BIT (equal-heat slots on LIGO and KiDS). The page draws the paint with whatever
+functions it likes; the reader uses none.</p>
+</main>
+<script>
+// THE READ–WRITE CYCLE, RUNNING (18 Dec 2026; Tom: "let's create a proof of concept the shows the read write hypothesis
+// in action"). One cycle per value: the read, the value's share r = x/p against the pivot on the stage, read k = log₂ K
+// times with the handover between (BYS: rational, no root); the k bits synthesized into a write, one slot of K (R1664);
+// the write kept as the record and moving the pivot by the slot it kept, geared (BTL runs 3 and 5); the next read on the
+// same stage. The stage's edges and the slots' factors are fixed from K alone before any value arrives (R1658), built
+// by square roots from their neighbours (byte-synthesis.html's corners); the reader makes no transcendental call. Against
+// it, the double vantage's routes (R1605: the mean is carried, the median present-tense): the carried mean, a log filter
+// (BTL's rival, a float and its logarithm a value) and the exact median of all N, which must keep every value.
+// R1696: the cycle is what is shown, on paints that are mostly not the stage's.
+const $ = id => document.getElementById(id);
+const GAMMA_ROOTS = 5;              // the step a slot moves the pivot: the slot's middle share to the 1/32 (five roots)
+const GEAR_MAX = 6, GEAR_M = 3;     // the gear: up after 3 bits on one side (non-overlapping), down on a flip
+const SHOW = 2000, ERRW = 1000, RECW = 2048;
+
+// ── THE STAGE, from K alone ──
+// The 2K-slot corners from home (0) to the horizon (∞), level by level: the middle in heat of (a, b) is
+// (a·r_b + b·r_a)/(r_a + r_b), of (a, ∞) is a + r_a, with r = √(1 + t²); the middle of all is the corner, 1.
+// Even indices are the K slots' edges, odd ones each slot's middle.
+let K, k, E, F;
+function buildStage(KK) {
+  K = KK; k = Math.round(Math.log2(K));            // k is read from the menu's K, not from the stream
+  const M = 2 * K; E = new Float64Array(M + 1); const R = new Float64Array(M + 1);
+  E[0] = 0; R[0] = 1; E[M] = Infinity; R[M] = Infinity;
+  for (let st = M; st > 1; st >>= 1) for (let a = 0; a < M; a += st) {
+    const b = a + st, c = a + st / 2;
+    const m = c === M / 2 ? 1 : (E[b] === Infinity ? E[a] + R[a] : (E[a] * R[b] + E[b] * R[a]) / (R[a] + R[b]));
+    E[c] = m; R[c] = Math.sqrt(1 + m * m);
+  }
+  F = new Float64Array(K);                         // each slot's factor: its middle share, rooted GAMMA_ROOTS times
+  for (let j = 0; j < K; j++) { let f = E[2 * j + 1]; for (let i = 0; i < GAMMA_ROOTS; i++) f = Math.sqrt(f); F[j] = f; }
+}
+
+// ── THE READ: k reads, the handover between them (BYS) ──
+// A read leaves a bit: which side of the corner the share lies. The handover lays the kept half over the whole sweep:
+// r ↦ 2r/(1 − r²) below the corner, r ↦ ½(r − 1/r) above it. Arithmetic only.
+const lastBits = [];
+function readSlot(r) {
+  let j = 0; lastBits.length = 0;
+  for (let i = 0; i < k; i++) {
+    const b = r >= 1 ? 1 : 0; j = (j << 1) | b; lastBits.push(b);
+    r = b ? 0.5 * (r - 1 / r) : (r * r === 1 ? Infinity : 2 * r / (1 - r * r));
+    if (!(r >= 0)) r = r < 0 ? 0 : Infinity;
+  }
+  return j;
+}
+// The same slot by parallax, a search of the stage's edges, kept only to show the two routes agree.
+function edgeSlot(r) {
+  let lo = 0, hi = K;                              // E[2·lo] ≤ r < E[2·hi]
+  while (hi - lo > 1) { const mid = (lo + hi) >> 1; if (r >= E[2 * mid]) lo = mid; else hi = mid; }
+  return lo;
+}
+
+// ── THE PAINT: the stream, made up (the page may use any function here; the reader uses none) ──
+let n, rng;
+function mulberry(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a);
+  t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function gauss() { let u; do u = rng(); while (u === 0); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * rng()); }
+const PAINT = {
+  // centre(n) is the paint's median at value n; noise() a factor with median 1
+  drift:  { centre: n => Math.exp(2 * Math.sin(2 * Math.PI * n / 5000) + 0.6 * Math.sin(2 * Math.PI * n / 900)), noise: () => Math.exp(0.5 * gauss()) },
+  jump:   { centre: n => (Math.floor(n / 1500) % 2 ? 100 : 1), noise: () => Math.exp(0.5 * gauss()) },
+  skew:   { centre: () => 2, noise: () => { let u; do u = rng(); while (u === 0); return -Math.log(u) / Math.LN2; } },
+  heavy:  { centre: () => 5, noise: () => { const u = rng(); const z = Math.exp(0.3 * gauss());
+            return u < 0.005 ? z * 1e4 : u < 0.01 ? z * 1e-4 : z; } },
+  steady: { centre: () => 3, noise: () => Math.exp(0.5 * gauss()) },
+  cauchy: { centre: () => 1, noise: () => { let x, y; do { x = 2 * rng() - 1; y = 2 * rng() - 1; } while (x * x + y * y > 1 || y === 0); return Math.abs(x / y); } },
+};
+let paint;
+
+// ── THE CYCLE'S STATE: a pivot, a gear and a run, nothing of the stream ──
+let p, gear, run, side, lastSlot, lastR, agree;
+// ── THE DOUBLE VANTAGE'S ROUTES ──
+let sum, L, lnCalls;                                // carried mean; log filter (one ln a value)
+const LO = [], HI = [];                             // the exact median of all N: two heaps holding every value
+function hpush(h, v, less) { h.push(v); let i = h.length - 1; while (i) { const q = (i - 1) >> 1; if (!less(h[i], h[q])) break; [h[i], h[q]] = [h[q], h[i]]; i = q; } }
+function hpop(h, less) { const top = h[0], last = h.pop(); if (h.length) { h[0] = last; let i = 0;
+  for (;;) { const a = 2 * i + 1, b = a + 1; let m = i; if (a < h.length && less(h[a], h[m])) m = a; if (b < h.length && less(h[b], h[m])) m = b;
+    if (m === i) break; [h[i], h[m]] = [h[m], h[i]]; i = m; } } return top; }
+const gt = (a, b) => a > b, lt = (a, b) => a < b;
+function medPush(x) {
+  if (!LO.length || x <= LO[0]) hpush(LO, x, gt); else hpush(HI, x, lt);
+  if (LO.length > HI.length + 1) hpush(HI, hpop(LO, gt), lt); else if (HI.length > LO.length) hpush(LO, hpop(HI, lt), gt);
+}
+const median = () => LO.length > HI.length ? LO[0] : (LO[0] + HI[0]) / 2;
+
+// histories for the drawing and the errors
+let hist, err, rec, recCount, landings;
+function ring(len) { return { a: new Array(len), i: 0, len, n: 0 }; }
+function put(rb, v) { rb.a[rb.i] = v; rb.i = (rb.i + 1) % rb.len; if (rb.n < rb.len) rb.n++; }
+function each(rb, f) { for (let t = 0; t < rb.n; t++) f(rb.a[(rb.i - rb.n + t + rb.len) % rb.len], t); }
+
+function reset() {
+  buildStage(+$('K').value); paint = PAINT[$('paint').value]; rng = mulberry(20261218);
+  n = 0; p = 1; gear = 0; run = 0; side = -1; lastSlot = -1; lastR = NaN; agree = 0;
+  sum = 0; L = 0; lnCalls = 0; LO.length = 0; HI.length = 0;
+  hist = ring(SHOW); err = { pivot: ring(ERRW), mean: ring(ERRW), filt: ring(ERRW), med: ring(ERRW) };
+  rec = ring(RECW); recCount = new Uint32Array(K); landings = ring(240);
+  draw();
+}
+
+function cycle() {
+  const c = paint.centre(n), x = c * paint.noise();
+  // the read and the write
+  const r = x / p, j = readSlot(r);
+  if (j === edgeSlot(r)) agree++;
+  if (rec.n === RECW) recCount[rec.a[rec.i]]--;    // the record keeps the last 2,048 writes, counted
+  put(rec, j); recCount[j]++; put(landings, r);
+  const b = j >= K / 2 ? 1 : 0;                    // the first bit: which side of the corner
+  if (b === side) { if (++run === GEAR_M) { gear = Math.min(GEAR_MAX, gear + 1); run = 0; } }
+  else { gear = Math.max(0, gear - 1); run = 1; side = b; }
+  let f = F[j]; for (let i = 0; i < gear; i++) f *= f;   // the gear: the slot's factor squared g times
+  p = Math.min(1e300, Math.max(1e-300, p * f));
+  lastSlot = j; lastR = r;
+  // the double vantage's routes
+  sum += x; const mean = sum / (n + 1);
+  L += (Math.log(x) - L) / 32; lnCalls++;
+  medPush(x);
+  n++;
+  // what the page measures (its own logarithms, not the reader's)
+  const lc = Math.log(c);
+  put(err.pivot, Math.log(p) - lc); put(err.mean, Math.log(mean) - lc); put(err.filt, L - lc); put(err.med, Math.log(median()) - lc);
+  put(hist, { x, c, p, mean, filt: Math.exp(L), med: median() });
+}
+
+// ── DRAWING ──
+function sizeCanvas(cv) {
+  const d = devicePixelRatio || 1, w = cv.clientWidth, h = cv.clientHeight;
+  if (cv.width !== Math.round(w * d) || cv.height !== Math.round(h * d)) { cv.width = Math.round(w * d); cv.height = Math.round(h * d); }
+  const g = cv.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, w, h); return [g, w, h];
+}
+function drawStream() {
+  const [g, w, h] = sizeCanvas($('cs'));
+  if (!hist.n) return;
+  let lo = Infinity, hi = -Infinity;
+  each(hist, o => { for (const v of [o.c, o.p]) { const l = Math.log(v); lo = Math.min(lo, l); hi = Math.max(hi, l); } });
+  lo -= 2.2; hi += 2.2;
+  const Y = v => { const l = Math.log(v); return h - 8 - (Math.min(hi, Math.max(lo, l)) - lo) / (hi - lo) * (h - 16); };
+  const X = t => 8 + t / (SHOW - 1) * (w - 16);
+  g.fillStyle = 'rgba(236,235,242,0.28)';
+  each(hist, (o, t) => g.fillRect(X(t) - 1, Y(o.x) - 1, 2, 2));
+  const line = (key, col, dash) => { g.strokeStyle = col; g.lineWidth = key === 'p' ? 2 : 1.5; g.setLineDash(dash || []);
+    g.beginPath(); each(hist, (o, t) => t ? g.lineTo(X(t), Y(o[key])) : g.moveTo(X(t), Y(o[key]))); g.stroke(); g.setLineDash([]); };
+  line('c', 'rgba(236,235,242,0.7)', [4, 4]);
+  line('med', '#d98bb8'); line('mean', '#6fa8ff'); line('filt', '#7fd18b'); line('p', '#e3c33b');
+  g.fillStyle = '#8a8a9a'; g.font = '11px DM Mono, monospace'; g.textAlign = 'left';
+  g.fillText(`value ${n.toLocaleString()}`, 10, 14);
+}
+const chord = r => r === Infinity ? 1 : r / (1 + r);
+function drawStage() {
+  const [g, w, h] = sizeCanvas($('cg')); const y = h - 34, Xc = r => 16 + chord(r) * (w - 32);
+  g.strokeStyle = 'rgba(111,168,255,0.35)'; g.lineWidth = 1; g.beginPath();
+  for (let i = 0; i <= 200; i++) { const v = i / 200, hh = 1 - v, x = 16 + v * (w - 32), yy = y - 20 * (1 / (hh * hh + v * v)) - 8;
+    i ? g.lineTo(x, yy) : g.moveTo(x, yy); }
+  g.stroke();
+  if (lastSlot >= 0) { g.fillStyle = 'rgba(227,195,59,0.2)'; const a = Xc(E[2 * lastSlot]), b = Xc(E[2 * lastSlot + 2]);
+    g.fillRect(a, y - 12, Math.max(1.5, b - a), 24); }
+  g.strokeStyle = '#2a2a36'; g.lineWidth = 2; g.beginPath(); g.moveTo(16, y); g.lineTo(w - 16, y); g.stroke();
+  g.strokeStyle = K > 32 ? 'rgba(236,235,242,0.12)' : 'rgba(236,235,242,0.35)'; g.lineWidth = 1;
+  for (let j = 1; j < K; j++) { const x = Xc(E[2 * j]); g.beginPath(); g.moveTo(x, y - 6); g.lineTo(x, y + 6); g.stroke(); }
+  g.strokeStyle = '#e3c33b'; g.lineWidth = 2; g.beginPath(); g.moveTo(w / 2, y - 14); g.lineTo(w / 2, y + 14); g.stroke();
+  g.fillStyle = 'rgba(111,168,255,0.35)';
+  each(landings, (r, t) => { g.beginPath(); g.arc(Xc(r), y - 9 + ((t * 7919) % 19), 1.6, 0, 7); g.fill(); });
+  if (isFinite(lastR) || lastR === Infinity) { g.fillStyle = '#6fa8ff'; g.beginPath(); g.arc(Xc(lastR), y, 5, 0, 7); g.fill(); }
+  g.fillStyle = '#8a8a9a'; g.font = '11px DM Mono, monospace'; g.textAlign = 'center';
+  g.fillText('home', 30, y + 28); g.fillText('corner: the value equals the pivot', w / 2, y + 28); g.fillText('horizon', w - 40, y + 28);
+}
+function drawRecord() {
+  const [g, w, h] = sizeCanvas($('cf'));
+  let top = 1; for (let j = 0; j < K; j++) top = Math.max(top, recCount[j]);
+  const bw = (w - 32) / K, even = rec.n / K;
+  for (let j = 0; j < K; j++) { const bh = recCount[j] / top * (h - 22);
+    g.fillStyle = j < K / 2 ? 'rgba(111,168,255,0.7)' : 'rgba(227,195,59,0.7)';
+    g.fillRect(16 + j * bw + (bw > 3 ? 0.5 : 0), h - 14 - bh, Math.max(0.8, bw - (bw > 3 ? 1 : 0)), bh); }
+  if (rec.n) { const ye = h - 14 - even / top * (h - 22); g.strokeStyle = 'rgba(236,235,242,0.6)'; g.setLineDash([3, 3]);
+    g.beginPath(); g.moveTo(16, ye); g.lineTo(w - 16, ye); g.stroke(); g.setLineDash([]); }
+  g.fillStyle = '#8a8a9a'; g.font = '11px DM Mono, monospace'; g.textAlign = 'center';
+  g.fillText('below the corner', 16 + (w - 32) / 4, h - 2); g.fillText('above the corner', 16 + 3 * (w - 32) / 4, h - 2);
+}
+function rms(rb) { let s = 0; each(rb, v => { s += v * v; }); return rb.n ? Math.sqrt(s / rb.n) : NaN; }
+function fmt(v) { return !isFinite(v) ? '—' : v < 0.01 ? v.toExponential(1) : v.toFixed(3); }
+function drawLedger() {
+  const N = n.toLocaleString();
+  const rows = [
+    ['<span class="gold">the read–write cycle</span>', `a pivot, a gear and a run: 3 numbers (and the stage, ${K} slots, fixed from K)`,
+      `${k} read${k > 1 ? 's' : ''} with the handover, then ${gear ? gear + ' squaring' + (gear > 1 ? 's' : '') + ' and ' : ''}one multiply`, 0, rms(err.pivot)],
+    ['<span class="blue">the carried mean</span>', 'a sum and a count: 2 numbers', 'one add', 0, rms(err.mean)],
+    ['<span class="green">the log filter</span>', '1 number', 'one logarithm, one multiply-add', lnCalls.toLocaleString(), rms(err.filt)],
+    ['<span class="rose">the exact median of everything</span>', `every value: ${N} numbers`, `about ${Math.max(1, Math.round(2 * Math.log2(n + 1)))} comparisons, growing with N`, 0, rms(err.med)],
+  ];
+  $('ledger').innerHTML = rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td class="n">${r[3]}</td><td class="n">${fmt(r[4])}</td></tr>`).join('');
+  let below = 0; for (let j = 0; j < K / 2; j++) below += recCount[j];
+  let H = 0; for (let j = 0; j < K; j++) if (recCount[j]) { const q = recCount[j] / rec.n; H -= q * Math.log2(q); }
+  const chance = (K - 1) / (2 * Math.max(1, rec.n) * Math.LN2);
+  $('say').textContent = !n ? '' :
+    `The record: ${(below / rec.n * 100).toFixed(1)}% of the last ${rec.n.toLocaleString()} writes below the corner, ` +
+    `${(100 - below / rec.n * 100).toFixed(1)}% above.` + (K > 2 ? ` Their slots fall ${Math.max(0, Math.log2(K) - H).toFixed(3)} bits short ` +
+    `of log₂ K = ${Math.log2(K)} (chance alone, at this count: about ${chance.toFixed(3)}); the rest is the paint's lean.` : '') +
+    `\nThe two routes to a slot, the handover and the stage's edges, agreed on ${agree.toLocaleString()} of ${N} values.`;
+}
+function drawBits() {
+  const el = $('bits'); el.innerHTML = '';
+  const lab = document.createElement('span'); lab.style.color = 'var(--dim)'; lab.textContent = 'the last write: ';
+  el.appendChild(lab);
+  for (let i = 0; i < k; i++) { const d = document.createElement('div'); d.className = 'bit' + (lastBits[i] ? ' on' : '');
+    d.textContent = i < lastBits.length ? lastBits[i] : '·'; el.appendChild(d); }
+  const t = document.createElement('span'); t.style.color = 'var(--dim)';
+  t.textContent = lastSlot >= 0 ? ` slot ${lastSlot} of ${K}; gear ${gear}` : ''; el.appendChild(t);
+}
+function draw() { drawStream(); drawStage(); drawRecord(); drawLedger(); drawBits(); }
+
+// ── RUNNING ──
+let playing = true;
+function frame() { if (playing) { const m = +$('speed').value; for (let i = 0; i < m; i++) cycle(); draw(); } requestAnimationFrame(frame); }
+$('play').onclick = () => { playing = !playing; $('play').textContent = playing ? 'pause' : 'play'; };
+$('step').onclick = () => { playing = false; $('play').textContent = 'play'; cycle(); draw(); };
+$('reset').onclick = reset; $('paint').onchange = reset; $('K').onchange = reset;
+addEventListener('resize', draw);
+const q = new URLSearchParams(location.search);
+if (q.has('paint') && PAINT[q.get('paint')]) $('paint').value = q.get('paint');
+if (['2', '16', '256'].includes(q.get('K'))) $('K').value = q.get('K');
+if (['1', '10', '100'].includes(q.get('speed'))) $('speed').value = q.get('speed');
+if (q.get('play') === '0') { playing = false; $('play').textContent = 'play'; }
+window.__rw = { cycle, state: () => ({ n, p, gear, K, agree, err: { pivot: rms(err.pivot), mean: rms(err.mean), filt: rms(err.filt), med: rms(err.med) } }) };
+reset();
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

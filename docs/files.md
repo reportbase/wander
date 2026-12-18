@@ -1,5 +1,21 @@
 
 
+*The read–write cycle, running (18 Dec 2026, Tom: "let's create a proof of concept the shows the read write hypothesis in action").* `read-write.html`, a demo. A stream with no end goes through the cycle one value at a time:
+- **The read.** The value's share against the pivot, r = x/p, is read log₂ K times, with the handover between reads (BYS: r ↦ 2r/(1 − r²) below the corner, ½(r − 1/r) above it, arithmetic only).
+- **The write.** The bits are synthesized into a write, one slot of K (R1664). The write is the record: the last 2,048 are counted.
+- **The pivot moved.** The write also moves the pivot by its slot's middle share, rooted five times (to the 1/32), with BTL run 3's gear (up after three bits on one side, down on a flip; at most 6), squared once a gear.
+- **The stage is fixed beforehand.** Its edges and factors are fixed from K alone before any value arrives, built by square roots from their neighbours (`byte-synthesis.html`'s corners). The reader makes no transcendental call and keeps three numbers.
+
+Beside it run the double vantage's routes (R1605): the carried mean, a log filter (gain 1/32, one logarithm a value, BTL's rival), and the exact median of all N (two heaps, every value kept). Six paints, made up by the page: drifting, jumping ×100, skewed (exponential), heavy tails (1 in 100 off by 10⁴), steady, and the stage's own. The page measures each route's r.m.s. log-error from the paint's median now, over the last 1,000 values. It is a demonstration, not a run and no evidence; the runs on measured streams are BTL, ENS, BYS and BIT.
+
+A probe at 20,000 values (seed fixed) found:
+- The handover and the stage's edges named the same slot on all 20,000 values in every paint and K.
+- **Moving streams.** The pivot was 0.09 to 0.13 off on the drift (the filter 0.105) and 0.29 to 0.42 after jumps (the filter 0.57, the mean 2.85, the stored median 2.76).
+- **Heavy tails.** The pivot was 0.06 to 0.11 off, the filter 0.111 and the mean 3.96.
+- **Steady streams.** The stored median won plainly (0.002 to 0.008; 0.003 on the skewed one), and the filter beat the pivot on the steady stream (0.069 against 0.11) and on the stage's own (0.21 against 0.25 to 0.31).
+
+So the cycle holds a moving stream's centre at a cost fixed from K, as well as a filter that pays a logarithm a value. Where the stream holds still, keeping every value wins. A reproduction: Robbins–Monro, the frugal streaming median (Ma, Muthukrishnan and Sandler 2013), Jayant's adaptive step, the quantile quantizer. The reading, the cycle on the stage, is ours.
+
 *The stage audit (18 Dec 2026, Tom: "yes, write the audit. please don't run any tests that don't explore the read write hypothesis").* `plans/stage-audit.md` sorts every plan that names the Cauchy into paint tests (a stream asked to fall as the Cauchy), tests of the read and the write, exact mathematics of the stage, and reproductions by the read's route. R1695: the Cauchy is the stage, a premise; no data settle its weight; paint tests are reproductions about their plays. R1696: only tests that explore the read–write hypothesis are run. Edited: CLAUDE.md (a rule at the top of "The sweep, the read and Ω", a testing rule, the "Still open" line), *Reads and Writes* §12 (a lead, FWD's sentence, "find the z") and §16, physics §9, §12.2 and §13.5. SPN "The stage audit".
 
 *KDT and BKT, the stage and the paint (18 Dec 2026, Tom: "I didn't see about the density map or the stage").* *Reads and Writes* §12's two paragraphs and physics §9's two accounts rewritten to name the stage (the Cauchy density map over the two parts' relation space), the paint (the tide, the wobble) and the count laid on the map (R1687), in place of "the share is the Cauchy". SPN "KDT and BKT, the stage and the paint".
