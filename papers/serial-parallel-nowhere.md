@@ -8863,6 +8863,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   relation space from outside. Part 1's R1676 paragraph and row reworded as "The corner is the thumb", R1674's paragraph
   and row, the physics paper's two paragraphs, essay 42 §7, the essays' summaries and CLAUDE.md's two lines brought to
   it.
+- **R1678** (18 Dec 2026; Tom: "think of n as continuously flowing water, k as the resivour"; then "what is the device
+  to keep water throttled"; then "yes, record the ruling and update the papers and essays") **The river and the
+  reservoir.** N is continuously flowing water, the play's paint (R1620); K is the reservoir, the thumb's one bucket
+  (R1677) in K equal-heat slots, holding the whole river at every K (R1675). The reservoir is not a volume (slots, no
+  unit, R1673) and does not fill over time (the read one act, R1541; what builds up is the record of writes, R1607). The
+  device that keeps the water throttled is the exchange, folding the far field onto the near; a spillway or weir holds
+  the level by discarding the excess (truncation, which the Cauchy does not do), a valve meters a rate the read lacks, a
+  V-notch weir reads every flow on one compressed scale but in a unit: pictures of the effect only (R1672). Refines
+  R1675 and R1677. Carried into part 1 ("The river and the reservoir" and its status row), the physics paper (beside
+  R1675), essay 42 §7, the essays' summaries and CLAUDE.md.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

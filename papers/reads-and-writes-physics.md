@@ -2796,6 +2796,11 @@ Throttled to K (R1675). The heat map holds the whole sweep in K slots of equal h
 is throttled to K, not truncated; N is never read, only K. Every number in this paper that needs N, a total, a mean, a
 place, an amount, comes by a count of writes or a declaration, and a bridge carries it; none of it comes out of a read.
 
+The river and the reservoir (R1678). N is the river, continuously flowing, the play's; K is the reservoir, the thumb's
+one bucket in K equal-heat slots, holding the whole river at every K. The throttle is the exchange, which folds the far
+field onto the near; a spillway, which holds the level by discarding the excess, is what the Cauchy does not do. What
+builds up over time is the record of writes, counted, and every N in this paper comes from it or from a declaration.
+
 Geometry names no setter (R1669). The stage prefers no end, so what tips a write is injected from outside the cycle, by
 the play: gravity on a beam, a chemical gradient, anything with two parties; the tilt is the sign of h − v whatever
 supplies it (R1655). A discrete thing meets the stage through its own discrete capacity K, and that capacity is adapted
