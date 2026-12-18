@@ -1941,3 +1941,26 @@ split primes alone, with the Galois triples (R1668).
   dial's two moves carry over to two scales at a fixed price in comparisons; the turn, the scale, one of each and two
   scales are now each read exactly in integers.
 
+## 71. The height sets the law on slopes (HTS run 1)
+
+`plans/hts-plan.md`, `runs/hts/bands.py`, `bands.txt`, `hts.py`, `run1.txt`; SPN "HTS run 1". Predictions first; the
+bands from the laws alone and the exchange's quartiles from the area alone (R1668). One quick unrecorded look at the
+three norms' quartiles came first and was declared.
+
+- Run 1 (18 Dec 2026, Tom: "yes, run hts"): **H1, H2, H3 and H6 held; H4 killed on its quartiles; H5 killed at one
+  point.**
+  - Every pair a, b ≥ 1 under four heights, coprime and all: the sum (N to 10⁴), the Euclidean norm, the larger, and
+    the product (N to 10⁷, 105,854,997 coprime pairs).
+  - The median exactly 1 under all four at every N, the corner the one coprime pair on it (H1).
+  - The norms' quartiles at N = 10⁴: 0.333378 and 2.999596; 0.414213 and 2.414219; 0.500001 and 2.000004: the sum
+    share, the Cauchy and the line. The distance to each law 1/N (KS·N = 1.00, 0.63, 0.50) (H2); lowest terms changes
+    nothing, 10⁻⁴ at 10⁴ (H3).
+  - The product: quartiles of ln s / ln N ±0.5685 down to ±0.5401, toward ±½ from above, against the area's ±0.446 to
+    ±0.469: killed (H4); its count within 10⁻⁵ of (6/π²) N ln N + 0.787 N; its slots tens of thousands of times as
+    uneven as chance against the area (H6).
+  - H5: every norm far more even than chance (0.0001 to 0.0043 at 10⁴) but the sum's at N = 10³, K = 1,024 (1.218
+    against 0.915).
+  - The arc's lattice 0.0014 at K = 256, against the Gaussian primes' 0.84 of chance (GPD).
+- A reproduction (Peyre 1995; Franel 1924, Landau 1924; Mertens 1874). The reading: the law on a relation space of counts
+  is the declared size's, the median at the corner the relation space's.
+

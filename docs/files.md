@@ -2014,3 +2014,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
   18 Dec 2026, `plans/hts-plan.md` and `runs/hts/` (Tom: "yes, write the plan"): HTS, the height sets the law on
   slopes; plan, predictions H1–H6, kills and bands (`bands.py`, `bands.txt`) written, not yet run. The run is to be
   `runs/hts/hts.py`.
+
+  18 Dec 2026, `runs/hts/hts.py`, `run1.txt` (Tom: "yes, run hts"): HTS run 1, 24 s; H1, H2, H3, H6 held, H4 killed on
+  the product's quartiles, H5 at one point. Account in *Reads and Writes* §15, "The size sets the law"; runs file §71.

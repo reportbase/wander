@@ -124,3 +124,43 @@ fourth, the median exact at the corner under all four. The law on a relation spa
 the relation space's, here in integers, as FWD found on data. It would not say anything about where the primes are.
 
 ## Runs
+
+### Run 1 (18 December 2026): H1, H2, H3 and H6 held; H4 killed on its quartiles, H5 at one point
+
+`runs/hts/hts.py`, `run1.txt` (sha256 `d7661a2464e1fccf…`), 24 s. The first attempt stopped at the exchange on a
+script error (`np.isqrt`, which numpy does not have), before any exchange pair was counted; fixed to `math.isqrt` and
+the whole run repeated (the norms' numbers deterministic and unchanged). Four arc values fell within 10⁻⁹ of a slot edge
+and were placed at 50 digits.
+
+- **H1 held.** Under every height, every N, coprime and all: slopes below 1 and above 1 equal in number (at N = 10⁴ by
+  the square 30,397,485 each side, coprime); the corner (1, 1) the only coprime pair at s = 1 (the all-pairs count at 1
+  is the diagonal (k, k)).
+- **H2 held.** At N = 10⁴ the coprime quartiles: the chord 0.333378 and 2.999596 (1.35·10⁻⁴), the arc 0.414213 and
+  2.414219 (2.1·10⁻⁶), the square 0.500001 and 2.000004 (1.9·10⁻⁶, the fine bins' resolution). Each Kolmogorov distance
+  fell at each step, as 1/N: KS·N = 1.000, 0.999, 0.997 (chord), 0.643, 0.637, 0.631 (arc), 0.500, 0.500, 0.496 (square).
+- **H3 held.** Coprime against all pairs, KS at N = 10², 10³, 10⁴: chord 8.7·10⁻³, 9.6·10⁻⁴, 9.9·10⁻⁵; arc 6.2·10⁻³,
+  6.4·10⁻⁴, 6.4·10⁻⁵; square 5.0·10⁻³, 5.0·10⁻⁴, 5.0·10⁻⁵.
+- **H4 killed on its quartiles; the count and the direction held.** The coprime quartiles of ln s / ln N were ±0.5685,
+  ±0.5556, ±0.5467, ±0.5401 at N = 10⁴ to 10⁷, against the area's ±0.4464 to ±0.4690: 0.07 to 0.12 off, and on the
+  other side of ½. They did move toward ±½ at each step, from above. All pairs gave ±0.5087 to ±0.5048, also outside
+  the area's, so the area law itself misplaces the lattice near the axes, not only the coprime excess. The count of
+  coprime pairs held: 1.00013, 0.99999, 1.00000, 1.00000 of (6/π²) N ln N + 0.78687 N.
+- **H5 killed at one point:** the chord at N = 10³ and K = 1,024, Var/mean 1.218 against the control's 0.915 (and above
+  its 97.5% point). Everywhere else far below chance: at 10⁴ the chord 0.0001 to 0.0036, the arc 0.0001 to 0.0043, the
+  square 0.0000 to 0.0014; at 10³ every other value at most 0.35. Worked out after, not checked: 1,024 slots of width
+  1/1,024 against Farey fractions of denominator at most 1,000, whose gaps beside each fraction of small denominator q
+  are about 1/(qN), as wide as a slot.
+- **H6 held.** The exchange's Var/mean at K = 256: 29,640 at 10⁶, 286,345 at 10⁷, against 1.185.
+- **Reported.** The rate is 1/N for all three norms (KS·N steady), not (log N)/N. The arc's Var/mean at K = 256 is
+  0.0014 at N = 10⁴ against GPD's floor of 0.84 of chance for Gaussian primes: the lattice alone is some 600 times more
+  even than chance, so the primes' near-chance evenness is the primes', not the lattice's.
+- **The search** (two searches, 18 Dec). Found: Peyre's equidistribution with respect to the Tamagawa measure, local
+  measures at each place including the archimedean (Peyre 1995; "Beyond heights", arXiv:1806.11437); the gap
+  statistics of lattice directions and Farey fractions (Marklof and Strömbergsson; Athreya and Cheung,
+  arXiv:1210.0816). Not found: the four heights read as one fact, ℓ1, ℓ2 and ℓ∞ giving the sum share, the Cauchy and
+  the line law on the slope, and the product the ray's dx/x with no total. Two searches are not a survey.
+- **Read together.** A reproduction (Peyre; Franel and Landau; Mertens). One relation space of counts, the slopes in
+  lowest terms, carries FWD's three laws exactly under three declared sizes, at the rate 1/N, lowest terms changing
+  nothing; under the fourth, the product, no law settles and ln s spreads as ln N. The median sat exactly at the corner
+  under all four at every N. The law is the declared size's; the median is the relation space's. The finite-N
+  prediction for the product, taken from area alone, was wrong.
