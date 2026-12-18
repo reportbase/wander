@@ -9010,6 +9010,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   oscillation's height and rate, amplitudes, polarization, a free particle's place and momentum are relation spaces; two
   isotopes, parent and daughter, two pools, two alleles, two detectors (LIGO's H1 and L1) are buckets. KDT run 1 read two
   relation spaces (the tide, the GPS place and rate) and one pair of buckets (the caesium).
+- **R1690** (18 Dec 2026; Tom, after R1689: "think about it, that's were curved space comes from", then "the relation
+  itself creates the curve", and "yes, record the ruling and plan the test"). The relation itself creates the curve:
+  every way two anchored relations stand (R1689) is a curve, not a set of points put into a flat space; it is carried in
+  the weight even on the straight chord (dh/(h² + v²), heaviest at the corner), and the Cauchy is that curve read in the
+  flat slope; in three parties it is the relation space's own curvature (the octant's three right angles). Flat space is
+  what has no relation: independent amounts, each on its own axis (buckets, R1681). Curvature is intrinsic (Gauss 1828),
+  and that a freely composing relation has constant curvature is Helmholtz–Lie's; the reading, that the curve is the
+  relation's and its sign the composition law's (a turn positive, a boost negative, adding and scaling flat), is the
+  series'. In two parties a law's map is a weight on a line, with no curvature of its own (R1689's "a boost flat in
+  rapidity" is that weight); the sign shows from three parties. Spacetime's curvature read this way is a way to think
+  about gravity, untested. Consequence for HTT: the triples and their logarithms under abc ≤ N are buckets, the cutoff a
+  declared cap on the paint; the wording merged in reportbase/wander#1370 that calls the logarithms a relation space
+  with total ln N is superseded (its text not yet changed), and HTT run 3's statistic ln b/(ln a + ln b) is a bucket
+  share. The test: CRV (`plans/crv-plan.md`).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -9880,6 +9894,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   page now says the counts have none and the logarithms share ln N; the closing claim of essay 45, that a pair inside
   the whole fell differently from a pair alone, is now the pair's share of the whole budget, its own chord predicted
   unmoved.
+- **CRV planned** (18 Dec 2026; R1690; `plans/crv-plan.md`). In three parties each of R1686's composition laws, acting
+  on the slopes as its group (rational maps, turns and boosts by rational m), is predicted to leave one metric up to
+  scale, with curvature +1 for the turn (the 2D Cauchy's chart), −1 for the boost (Beltrami), 0 for adding and scaling;
+  the octant under the turn has geodesic edges, exact right corners, an excess of half-slope 1 as a count, and an area
+  that is the number named π/2 (Gauss–Bonnet, two routes). Exact in sympy, the area by mpmath and Gauss–Legendre; a
+  reproduction of Helmholtz–Lie, Beltrami and Gauss–Bonnet. Nothing computed yet.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
