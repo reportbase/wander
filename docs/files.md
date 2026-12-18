@@ -1641,6 +1641,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
   must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
   next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- R1685 (18 Dec 2026; Tom: "so it's not k and n geometry it's k and n relational spaces."): K geometry and N geometry
+  renamed the K and N relation spaces in *Reads and Writes*, the physics paper, `unit-rule.md`, essays 16, 37 and 42, the
+  README, `essays.html` and CLAUDE.md. SPN "R1685".
 - R1684 (18 Dec 2026; Tom: "don't say everything that exists has a relation space.    say the relation space is what is
   read.  it is the set of all possible ways two realtions stand relative to each other."): "whatever exists has a relation
   space" reworded to "the relation space is what is read" in *Reads and Writes* (the opening and §1, retitled "The relation

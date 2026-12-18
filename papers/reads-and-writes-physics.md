@@ -2677,7 +2677,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
   four candidates were searched and found stated (R1598).
 
 Under the three kinds lies one axis (R1658), and it is what is new in the series (R1666), a framing not found in the
-searches made (§13.4), not a number: the SHV is K geometry, the DHV N geometry (here N is a count of things, not the
+searches made (§13.4), not a number: the SHV is the K relation space, the DHV the N relation space (here N is a count of things, not the
 kind N above). A read is fixed by K alone, set after the thumb, with how tightly its slots are
 packed about the corner, a layout free to every thing (R1661, R1663, R1669): its slots, their edges, its reach and its bit, at a cost that does not grow with
 what lies out there; it has the median, the corner, ratios and the bit, and no total, mean, scale or place. The DHV
@@ -2686,9 +2686,9 @@ Seams of kind N are mostly the same number had from K alone and from the whole; 
 whole can ask. The contrast is not small against large (Hill's estimator also keeps a fixed top k, HLR) but fixed from K
 alone, with no total, against needing the whole. Along that axis K is a trade-off (R1662): small K exact and holding
 little per sweep, large K holding more per sweep at roots and about 0.234 K² parts, K without bound the continuous
-angle, N geometry itself; whatever K, one read leaves one bit (R1660), and reads are synthesized into writes, log₂ K
+angle, the N relation space itself; whatever K, one read leaves one bit (R1660), and reads are synthesized into writes, log₂ K
 reads to a write of K slots (R1664). The DHV is a synthesis of reads too, of the other kind: a write stops at K slots
-and stays K geometry, the DHV joins every read into one sphere and makes N geometry (R1667).
+and stays the K relation space, the DHV joins every read into one sphere and makes the N relation space (R1667).
 Put to work, the axis shows in practice (PBY, PIW, XMT). Parallax carried on byte after byte gives every LIGO and KiDS
 slope its exact equal-heat address to 24 bits, in order, and LIGO's slots fill as evenly as chance allows (Miller's
 shortfall to the percent) with every edge fixed from K alone; two streams addressed apart merge by address and are
@@ -2791,7 +2791,7 @@ V, declares them equal, and only there does the relation become the amounts this
 The two vantages on a and b (R1674, R1681). With N unknown, the SHV sizes neither relation and reads how a and b stand,
 the chord's a = 1/(1 + s), every value held in K slots, half the heat each side of the corner whatever N; the DHV gives
 a and b sizes and declares them equal, V = H, to get a whole: a total, scale, a mean and π, every amount off by V*/H
-until a bridge. That is the K geometry and N geometry of §13.1 in one picture, and it says where V = H enters: only
+until a bridge. That is the K and N relation spaces of §13.1 in one picture, and it says where V = H enters: only
 where the relation is turned into amounts, which is where this paper's bridges are needed.
 
 The corner is the thumb (R1677). In the SHV neither relation has a size, and the thumb is the median: the corner a = b,
@@ -2902,7 +2902,7 @@ How much a word of reads holds is a curve (CRS run 2). Read the same events in K
 comparisons with the slots' edges, a word of log₂ K reads an event and no logarithm, and fit the index to the counts.
 The index agrees with the likelihood's at every K, and the information held climbs as the grouped Fisher information
 says, worked out first: about three quarters at one read, 0.93 at two, 0.98 at three, all of it at six. One cell of
-fifteen missed its band, set too narrow for the bootstrap's own spread. This is the trade-off between K and N geometry
+fifteen missed its band, set too narrow for the bootstrap's own spread. This is the trade-off between the K and N relation spaces
 (R1662) measured: the word's first read holds most, each further read less, and a few reads hold what a logarithm an
 event holds. A reproduction (Sheppard; Fisher).
 
@@ -3137,7 +3137,7 @@ killed, so "much" is narrowed: about seven of sixteen dissolve under the rulings
 ### 13.4 What the seams show, and the DHV's flaws
 
 No seam so far is of kind #: where both vantages answer the same question the numbers agree, and none is a new result
-(R1598). What is new is not a number but the axis under the kinds, the separation of K geometry from N geometry (R1666,
+(R1598). What is new is not a number but the axis under the kinds, the separation of the K relation space from the N relation space (R1666,
 §13.1). Each kind-N row is a reproduction and each kind-Q row a difference in the question. What the seams also show,
 stated plainly (R1625; Tom: "Withdraw r1616. Dhv has many flaws, let's not pretend that it does not", then "Yes, revise
 13.4"), is where the DHV's default tools do worse or cost more. None of these is a wrong number for the same question.
@@ -3477,7 +3477,7 @@ against the read's 68–71%). The read pays in width where it holds its rate (CC
 the cleanest pair: one design, the read's coverage 67–71% in halo and disc alike, the prior's 7% to 79% by where its
 length lies, which one star cannot tell. Each win is classical in its theory (Neyman; Huber's robustness; Wildberger's
 π-free arithmetic): the series' part is that all three follow from one thing, the read's having no total, mean or
-declared V (K geometry, R1658). Kind # is empty, and by R1652 is expected to stay so: the premises are shared.
+declared V (the K relation space, R1658). Kind # is empty, and by R1652 is expected to stay so: the premises are shared.
 
 **What stays a reading.** Each open question of the core was asked whether any test could tell the framing from the
 usual physics (stock-take 2). None could; each is held as a reading, named here so that a later test can change it.

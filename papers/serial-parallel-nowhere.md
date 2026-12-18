@@ -8950,6 +8950,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   stand, the next read (R1645); the echoes of Leibniz, Kant and Rovelli. Reworded the same day in *Reads and Writes*
   (the opening and §1), the physics paper, essays 42 and 43, the README, `essays.html` and CLAUDE.md; dated records and
   quoted titles left as they stand.
+- **R1685** (18 Dec 2026; Tom: "so it's not k and n geometry it's k and n relational spaces."). K geometry and N
+  geometry (R1658, R1666) are renamed the K relation space and the N relation space: the single vantage's side is the
+  relation space held in K slots, fixed from K alone with no total; the double vantage's is the whole, counted or declared
+  (V = H). It follows R1682 (relation space prior to geometry) and R1684 (the relation space is what is read): geometry is
+  one relation space, so the split is named by relation space, not by geometry. Nothing in R1658 or R1666 changes but the
+  name ("relation space", the series' term since R1673, for Tom's "relational space"). Renamed the same day in *Reads and
+  Writes* (§6 retitled "K and N relation spaces", §15, §16, the closing), the physics paper, `unit-rule.md`, essays 16, 37
+  and 42, the README, `essays.html` and CLAUDE.md; quoted words (Tom's "so it's really k geometry vs n geometry", ENS run 4's
+  "what K geometry gives up …"), dated records, plans and the runs file left as they stand.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
