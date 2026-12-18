@@ -1976,3 +1976,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   pictures of R1673, R1674, R1677, R1678 and R1679 reworded in part 1 ("Relation a and relation b, not buckets", "The
   two vantages on a and b"), the physics paper, essays 42 and 26, the essays' summaries and CLAUDE.md; ruling in SPN.
   The acronyms' demotion is still open.
+
+  18 Dec 2026, essay 43 (`papers/essays/43-relation-spaces.md`, Tom: "write an essay that defines relation spaces with
+  examples"): the definition of a relation space after R1672–R1681, with a table of examples and near misses; listed
+  in the essays' README and `essays.html`; SPN records it, and reads Tom's "internal documents" as closing the acronym
+  pass.
