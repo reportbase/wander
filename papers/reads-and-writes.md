@@ -1594,6 +1594,41 @@ What
 the series adds is the sort by a test, and the classical result wherever the cycle can be computed (R1229); unlike
 Rovelli's, no thing here reads (R1679).
 
+**The tick on a write that keeps** (ZNO). TCK's write adds an amount, a kick; the write of §5 keeps a slot (R1664). The
+two go to different limits as the tick shrinks, so "continuous laws are the cycle at its limit" holds for the first and
+not for the second. Exactly, on the smallest cases: the cycle that reads a height and adds to its rate (the leapfrog on
+x″ = −x) keeps x²(1 − h²/4) + v² at every tick h (a time here, TCK's letter, not the unit relation) and its error falls
+by 4 a halving, the continuous turn at the limit; a turning pair composed 1,024 times with no write loses 0.7081 of
+home, the writer's cos² to 10⁻⁴¹, and with home kept at Born's weight 1/(1 + s²) every tick it loses 9.8·10⁻⁴, the loss
+halving with the tick: at the limit nothing happens (the quantum Zeno effect; Misra and Sudarshan 1977). On the
+hypothesis's open case, a decay, a keeping cycle at tick h reads the rate −ln P(h)/h off the play, P the play's
+survival when untouched. That rate is the same at every tick only when P is exponential (Cauchy's functional
+equation), which a Cauchy map in energy gives (by quadrature to 10⁻³⁸ at ticks from 10⁻³ to 30 lifetimes, in run 2;
+run 1's quadrature failed at the shortest tick and is recorded killed) and no map with a least energy can (Paley and
+Wiener 1934; Khalfin 1957). The map is paint, the play's (R1695). Given a threshold E^p and a cutoff Λ, the same map
+has three regimes: at short ticks the rate is h·ΔE², ΔE the spread (0.9999 of it at h = 0.01/Λ); then a plateau,
+Γ − ln|Z|²/h, Z the pole's residue (within 0.2% at 1 to 10 lifetimes); and past a crossover t_L, 25 to 55 lifetimes on
+the four sets, a power law t^(−2(p+1)). To 1% the tick does not matter only on a window, from 100·|ln|Z|²| lifetimes
+(3.5, 0.35 and 0.035 with the line 10, 100 and 1,000 widths above the threshold) to a few lifetimes short of t_L,
+wider as the threshold recedes. Two predictions were killed there: ln|Z|² is negative at p = 3/2, where the cycle
+hastens the decay at every tick up to the crossover, by 4.75 times at its worst (the anti-Zeno effect; Kofman and
+Kurizki 2000); and the window's top lies 3.3 to 5.9 lifetimes under t_L, not within 3, the pole and the background
+beating. The least tick that can write a certain bit is the stage's total in units of ħ/E, (π/2)·ħ/E (Margolus and
+Levitin 1998; held on 1,000 spectra), the corner at half of it. On measurements: one pair of a ¹⁷¹Yb⁺ ion's states
+kept a Ramsey contrast of 0.816 after 960 s (Wang et al. 2021, the points recovered from the figure's drawing), so
+keeping writes land on that pair no oftener than once in 4,715 s, 9·10⁴ times the 0.05 s ceiling on the adding tick:
+one tick for both kinds of write is excluded, which the hypothesis does not ask for. And where the tick was turned by
+hand (Fischer, Gutiérrez-Medina and Raizen 2001: sodium atoms tunnelling out of an accelerated standing wave, the
+decay interrupted every 1 or 5 μs), the formula P_free(h)ⁿ, from the paper's own uninterrupted curve with nothing
+fitted, has the side right in every series whose interruption the paper counts complete, slower at 1 μs and faster
+at 5 μs, and the size within 9% at 1 μs; the 5 μs series fall short of it by a share that grows with the ticks, 28%
+after four and up to 56%, outside the 15% band: killed. The plan's rule for the side, the rate at the tick against the late rate, was killed as well: late, the curve
+is |Z|²·e^(−Γt), and |Z|² is under 1 there. So a keeping cycle on a continuous stream gives no continuous law at any
+tick; it gives a rate set by the tick, and the exponential is the stream whose rate no tick changes. The tick costs
+ln|Z|² a tick on the plateau and everything at the limit. Nothing here finds a tick, or says whether a decay is
+written (R1435 stays open). Every piece is classical, a reproduction (R1598) with four clauses killed; the reading,
+two kinds of write with two limits, is ours and was not searched for.
+
 **One bit a pass** (OBP). The handover T has stretch T′(s) = 2(1 + T(s)²)/(1 + s²) on both branches, and
 (1/n)Σ ln T′ = ln 2 + [ln(1 + (Tⁿs)²) − ln(1 + s²)]/n: under the Cauchy the mean stretch is ln 2 exactly, one bit a pass
 (Kolmogorov–Sinai), checked in fractions, along 10⁷ orbit points (within 3·10⁻⁶), on LIGO (0.229% under) and KiDS
@@ -2195,3 +2230,25 @@ the plans.*
 
 *Added with EUC, 18 December 2026, as they are usually cited; Giampieri and Isola and Yao and Knuth were found by a
 search that day, the rest are not checked against the originals.*
+
+- Fischer, M. C., Gutiérrez-Medina, B. and Raizen, M. G. (2001). Observation of the quantum Zeno and anti-Zeno effects
+  in an unstable system. *Physical Review Letters* 87, 040402.
+- Fock, V. and Krylov, N. (1947). On the uncertainty relation between time and energy. *Journal of Physics (USSR)* 11,
+  112–120.
+- Itano, W. M., Heinzen, D. J., Bollinger, J. J. and Wineland, D. J. (1990). Quantum Zeno effect. *Physical Review A*
+  41, 2295–2300.
+- Khalfin, L. A. (1958). Contribution to the decay theory of a quasi-stationary state. *Soviet Physics JETP* 6,
+  1053–1063.
+- Kofman, A. G. and Kurizki, G. (2000). Acceleration of quantum decay processes by frequent observations. *Nature* 405,
+  546–550.
+- Mandelstam, L. and Tamm, I. (1945). The uncertainty relation between energy and time in non-relativistic quantum
+  mechanics. *Journal of Physics (USSR)* 9, 249–254.
+- Margolus, N. and Levitin, L. B. (1998). The maximum speed of dynamical evolution. *Physica D* 120, 188–195.
+- Misra, B. and Sudarshan, E. C. G. (1977). The Zeno's paradox in quantum theory. *Journal of Mathematical Physics* 18,
+  756–763.
+- Paley, R. E. A. C. and Wiener, N. (1934). *Fourier Transforms in the Complex Domain*. American Mathematical Society.
+- Wang, P., Luan, C.-Y., Qiao, M., Um, M., Zhang, J., Wang, Y., Yuan, X., Gu, M., Zhang, J. and Kim, K. (2021). Single
+  ion qubit with estimated coherence time exceeding one hour. *Nature Communications* 12, 233.
+
+*Added with ZNO, 18 December 2026, as they are usually cited. Fischer et al. and Wang et al. were read in their arXiv
+e-prints (quant-ph/0104035, 2008.00251); the rest are from memory and not checked against the originals.*

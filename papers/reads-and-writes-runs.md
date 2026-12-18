@@ -1,6 +1,49 @@
 
 
 
+## 76. The tick on a write that keeps (ZNO runs 1 and 2)
+
+`plans/zno-plan.md`, `runs/zno/zno.py` (`run1.txt`), `zno_data.py` (`run1-data.txt`), `zno2.py` (`run2.txt`); SPN "ZNO
+runs 1 and 2". Integers and fractions for the pair and the leapfrog, mpmath at 40 digits for the decay; the two
+papers' points recovered from their e-prints' figures, which are drawings. Predictions Z1 to Z5 and D1 to D3 written
+first and merged before any script.
+
+- Run 1 (18 Dec 2026, Tom: "yes, write the ZNO plan and run it"): **killed: Z3, two clauses of Z4, D2.** A cycle whose
+  write keeps a slot, set beside one whose write adds an amount (TCK's), on the smallest cases and then on a decay.
+  - Z1 held: a turning pair composed 1,024 times in integers with no write loses 0.708073 of home (the writer's cos²
+    to 6·10⁻⁴²); with home kept each tick it loses 9.7609·10⁻⁴, and 1.9990, 1.9981, 1.9961, 1.9923 times the last as
+    the tick doubles.
+  - Z2 held: the leapfrog's invariant exact in fractions; error by 4.0000 a halving; θ_h/h − 1 = h²/24 to 3·10⁻⁵.
+  - Z3 killed: by quadrature the Cauchy map's rate was off by 0.0078 at h = 0.001 (exact to 10⁻¹⁶ at the other five
+    ticks). The script's quadrature (run 2).
+  - Z4, a Cauchy map with a threshold E^p and a cutoff Λ, four sets. Held: the pole and the fall down the axis
+    against plain quadrature (to 6·10⁻⁸); short ticks, rate/(h·ΔE²) = 0.99993 to 0.99997; the plateau
+    Γ − ln|Z|²/h within 0.15% at 1, 3, 10 lifetimes; the crossover t_L = 37.63, 55.20, 24.88, 49.99 (predicted 38,
+    55.5, 25, 50) and the power law past it (size to 1.5·10⁻⁴, slope within 0.015); the window's lower edge, 1.003 times
+    100·ln|Z|² (3.53, 0.347, 0.0346 lifetimes at E₀ = 10, 100, 1,000); the window widening with E₀. **Killed:**
+    ln|Z|² positive on every set (it is −0.01249 at p = 3/2, where the rate is above Γ on the whole plateau and
+    4.75 Γ at h = 0.0015); the window's upper edge within 3 of t_L (the last tick at which every phase is within 1%
+    is 3.3 to 5.9 under it; the last at which any phase is, 1.7 to 1.9 over).
+  - Z5 held: no state of 1,000 seeded spectra reaches its horizon sooner than (π/2)/E; the pair in equal parts
+    reaches it there to 3·10⁻⁴¹.
+  - D1 held: Wang et al. (2021), Fig. 3, superposition states at 960 s: contrast 0.8158 (0.7642 to 0.8708). Keeping
+    writes on that pair: mean interval at least 4,715 s at a steady chance, 5,211 s at a fixed interval (3,570 s and
+    4,072 s from the bar's low end); 9.4·10⁴ times TCK's 0.05 s.
+  - D2 killed (Fischer, Gutiérrez-Medina and Raizen 2001, Figs. 3 to 5; P_int = P_free(h)ⁿ, nothing fitted). The
+    side held: above the uninterrupted curve at 1 μs (6 of 6), below at 5 μs (15 of 15; 11 of 12 at 50 and 60 μs
+    interruptions). The band killed: 1 μs within 9.1%; 5 μs, Fig. 4, 17 of 20 inside, the last three 18 to 28% above
+    the formula; Fig. 5 at 50 and 60 μs, 9 and 8 of 17 inside, the rest up to 56% above; the 10 to 30 μs
+    interruptions, incomplete by the paper's account, far out. The sign by the late rate killed: at 1 μs the rate at
+    the tick (0.0587 per μs) is above the late rate (0.040) and the series still lies above the curve, whose late
+    line meets t = 0 at ln P = −0.22.
+- Run 2 (18 Dec 2026): **Z3 held.** The first half period integrated in pieces, the rest unchanged: e^(−h) to twenty
+  figures at all six ticks, the largest |rate/Γ − 1| 1.5·10⁻³⁸. Run 1's Z3 stays killed.
+- A reproduction (Misra and Sudarshan 1977; Itano et al. 1990; Fock and Krylov 1947; Khalfin 1957; Paley and Wiener
+  1934; Kofman and Kurizki 2000; Margolus and Levitin 1998). The reading: a write that adds goes to the continuous
+  law as the tick shrinks and a write that keeps goes to nothing happening; on a decay the keeping cycle's rate is set
+  by its tick, and the exponential is the stream whose rate no tick changes. No tick is found, and whether a decay
+  is written stays open (R1435).
+
 ## 75. The fold that ends on a fraction (EUC run 1)
 
 `plans/euc-plan.md`, `runs/euc/euc.py`, `run1.txt`; SPN "EUC run 1". Integers and fractions for the identities, numpy

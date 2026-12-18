@@ -10085,6 +10085,28 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   P_int = P_free(h)ⁿ, nothing fitted. One model and two search summaries were seen and are declared. Under R1696: the
   cycle put through a continuous stream, what a kept slot costs, on paint that is not Cauchy; a Lorentzian met is
   paint (R1695).
+- **ZNO runs 1 and 2** (18 Dec 2026; `runs/zno/zno.py`, `zno_data.py`, `zno2.py`; `run1.txt`, `run1-data.txt`,
+  `run2.txt`; no new rule). **Run 1 killed Z3, two clauses of Z4 and D2; run 2 held Z3.** Held: Z1 (a turning pair in
+  integers: untouched it loses 0.7081 of home over 1,024 fine ticks, kept each tick 9.76·10⁻⁴, the loss halving with
+  the tick), Z2 (the leapfrog's invariant exact, error by 4 a halving, h²/24), Z4's decomposition, short ticks
+  (h·ΔE² to 3·10⁻⁵), plateau band (Γ − ln|Z|²/h to 0.15%), long ticks (t_L 37.6, 55.2, 24.9, 50.0; the power law),
+  the window's lower edge (100·ln|Z|² to 0.4%) and its widening, Z5 (the least tick on 1,000 spectra), D1 (a ¹⁷¹Yb⁺
+  pair's contrast 0.8158 at 960 s, recovered from Wang et al.'s figure: the keeping tick on that pair at least 4,715
+  s). Killed: Z3 in run 1, by the script's quadrature at h = 0.001 (0.0078 off), held in run 2 with the first half
+  period integrated in pieces (1.5·10⁻³⁸), run 1's verdict left as it was; Z4's "ln|Z|² positive on every set" (it is
+  −0.0125 at p = 3/2, where the keeping cycle hastens the decay at every tick up to the crossover, by 4.75 at most);
+  Z4's window's upper edge (3.3 to 5.9 lifetimes under t_L, not within 3; foreseen on paper after the plan was
+  merged, the plan not changed); D2's band (Fischer et al.'s 1 μs series within 9% of P_free(h)ⁿ, the 5 μs series up
+  to 28% and 56% above it, the fall short growing with the ticks) and D2's rule for the side (the rate at the tick
+  against the late rate: wrong at 1 μs, the same oversight as Z4's sign, |Z|² under 1). D2's side held in every
+  series with a complete interruption. A misstatement found in the plan's D1 ("at most the measured contrast" for
+  "at least") is noted in the run and not edited. Choices made on seeing the figures, declared: each series divided
+  by its own point at t = 0; the late rate taken over the last half of the uninterrupted points. What stands: a
+  write that adds and a write that keeps have different limits, so the hypothesis's limit clause (R1320) is true of
+  the first only; on a decay the keeping cycle's rate is set by its tick and the exponential is the tick-indifferent
+  stream; one universal tick for both kinds of write is excluded by 0.05 s against 4,715 s. A reproduction; the
+  reading ours and not searched. *Reads and Writes* §15 has the account, the runs file §76 the record. `npm test`
+  not run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

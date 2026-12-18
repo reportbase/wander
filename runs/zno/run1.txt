@@ -1,0 +1,150 @@
+ZNO run 1, exact part (plans/zno-plan.md). mpmath 1.4.1, 40 digits.
+
+Z1. A turning pair. Fine tick slope 1/1024 (the Gaussian integer 1024 + i); a stretch of 1,024 fine ticks.
+  no write: slope after the stretch b/a with a, b integers of 10240 and 10240 bits
+  no write: loss 0.708073129216; against the writer's cos^2(1024 arctan(1/1024)): differs by 5.74e-42
+   k   fine ticks a tick   ticks   loss with a slot kept each tick   L_k / L_(k-1)
+   0        1               1024   9.7608535282e-04                
+   1        2                512   1.9512188925e-03                1.999025
+   2        4                256   3.8986379514e-03                1.998053
+   3        8                128   7.7821356669e-03                1.996117
+   4       16                 64   1.5504179180e-02                1.992278
+   5       32                 32   3.0771677307e-02                1.984734
+   6       64                 16   6.0625163711e-02                1.970161
+   7      128                  8   1.1779145359e-01                1.942947
+   8      256                  4   2.2325894572e-01                1.895375
+   9      512                  2   4.0686699562e-01                1.822400
+  10     1024                  1   7.0807312922e-01                1.740306
+  => Z1: held  (no write exact to 5.7e-42, loss 0.70807; kept: smaller at every finer tick: True; L0 = 9.7609e-04; ratios k = 1..4 in [1.95, 2.05]: True)
+  (kept at every fine tick the pair loses 9.7609e-04 of home over the stretch; untouched it loses 0.7081)
+
+Z2. An amount added each tick: the leapfrog on x'' = -x from (1, 0), in fractions, to T = 1.
+   k   tick h      ticks   invariant kept exactly   distance from (cos 1, -sin 1)   ratio to next finer   (theta_h/h - 1)/(h^2/24)
+   0   1/1024      1024   True                     8.5638869e-8                                     1.000000
+   1   1/512        512   True                     3.4255557e-7               4.00000               1.000000
+   2   1/256        256   True                     1.3702238e-6               4.00000               1.000002
+   3   1/128        128   True                     5.4809195e-6               4.00002               1.000007
+   4   1/64          64   True                     2.1924067e-5               4.00007               1.000027
+   5   1/32          32   True                     8.7702498e-5               4.00028               1.000110
+   6   1/16          16   True                     0.0003509097               4.00114               1.000440
+  => Z2: held  (invariant exact: True; error by 4 a halving (k = 1..4): True; h^2/24 within 1%: True)
+
+Z3. The Cauchy map in energy (half-width 1/2, so Gamma = 1), its transform by direct quadrature.
+   tick h (lifetimes)   P(h) by quadrature          rate(h)/Gamma - 1
+   0.001                0.99899267063738179969   0.00784
+   0.01                 0.99004983374916805422   -6.54e-17
+   0.1                  0.90483741803595957316   1.38e-40
+   1                    0.3678794411714423216   0.0
+   10                   0.000045399929762484851536   0.0
+   30                   9.3576229688401746049e-14   8.49e-40
+  => Z3: KILLED  (largest |rate/Gamma - 1| = 0.00784)
+
+Z4. A Cauchy map given a threshold and a cutoff: rho(E) = E^p e^(-E/L) / (N ((E - E0)^2 + 1/4)) on E > 0; time in lifetimes.
+  set A: p = 0.5, E0 = 100, L = 1000:  spread dE = 22.201284,  |Z| = 1.00172902342,  ln|Z|^2 = 0.0034550608,  c0 = 1.76192e-6
+  set B: p = 1.5, E0 = 100, L = 1000:  spread dE = 85.529489,  |Z| = 0.993774284448,  ln|Z|^2 = -0.012490352,  c0 = 1.74791e-8
+  set C: p = 0.5, E0 = 10, L = 100:  spread dE = 7.0170764,  |Z| = 1.01773836734,  ln|Z|^2 = 0.035165757,  c0 = 0.000564326
+  set D: p = 0.5, E0 = 1000, L = 10000:  spread dE = 70.209421,  |Z| = 1.00017245472,  ln|Z|^2 = 0.00034487971,  c0 = 5.5632e-9
+  set S: p = 0.5, E0 = 30, L = 300:  spread dE = 12.158772,  |Z| = 1.0058021173,  ln|Z|^2 = 0.0115707,  c0 = 3.58763e-5
+
+  The decomposition (pole + fall down the axis) against plain quadrature of the real-axis integral:
+   set A  t = 0.3:  |difference| = 1.13e-10
+   set A  t = 1.0:  |difference| = 5.24e-11
+   set B  t = 0.3:  |difference| = 1.02e-15
+   set B  t = 1.0:  |difference| = 3.14e-16
+   set C  t = 0.3:  |difference| = 5.56e-08
+   set C  t = 1.0:  |difference| = 4.60e-08
+   set D  t = 0.3:  |difference| = 3.90e-13
+   set D  t = 1.0:  |difference| = 2.42e-13
+   set S  t = 0.3:  |difference| = 3.44e-09
+   set S  t = 1.0:  |difference| = 2.05e-09
+  set S against the rates declared in the plan:
+   tick 0.0001  rate 0.01478   declared 0.01478   
+   tick 0.001   rate 0.14417   declared 0.14417   
+   tick 0.01    rate 0.63969   declared 0.63969   
+   tick 0.1     rate 0.86906   declared 0.86906   
+   tick 1       rate 0.98851   declared 0.98851   
+   tick 3       rate 0.99613   declared 0.99613   
+   tick 10      rate 0.99886   declared 0.99886   
+   tick 20      rate 0.99885   declared 0.99885   
+  => Z4 decomposition: held  (against plain quadrature to 1e-6: True; S's declared rates to four figures: True)
+
+  Short ticks: rate(h) / (h dE^2) at h = 0.01 / L
+   set A  h = 1.0e-5:  0.9999711657
+   set B  h = 1.0e-5:  0.9999315037
+   set C  h = 0.0001:  0.9999711449
+   set D  h = 1.0e-6:  0.9999711679
+  => Z4 short ticks: held  (within 0.1% of 1 on A to D)
+
+  The plateau: (Gamma - rate(h)) h against ln|Z|^2 from the formula
+   set A  h = 1  : (1 - rate) h = 0.003450057   / ln|Z|^2 = 0.99855176
+   set A  h = 3  : (1 - rate) h = 0.0034532167   / ln|Z|^2 = 0.99946626
+   set A  h = 10 : (1 - rate) h = 0.0034577851   / ln|Z|^2 = 1.0007885
+   set B  h = 1  : (1 - rate) h = -0.012490369   / ln|Z|^2 = 1.0000013
+   set B  h = 3  : (1 - rate) h = -0.012490342   / ln|Z|^2 = 0.99999922
+   set B  h = 10 : (1 - rate) h = -0.012490374   / ln|Z|^2 = 1.0000017
+   set D  h = 1  : (1 - rate) h = 0.00034488271   / ln|Z|^2 = 1.0000087
+   set D  h = 3  : (1 - rate) h = 0.0003448869   / ln|Z|^2 = 1.0000208
+   set D  h = 10 : (1 - rate) h = 0.00034490087   / ln|Z|^2 = 1.0000613
+   set C  h = 1  : (1 - rate) h = 0.035840017   / ln|Z|^2 = 1.0191738   (reported)
+   set C  h = 3  : (1 - rate) h = 0.034524264   / ln|Z|^2 = 0.98175801   (reported)
+   set C  h = 10 : (1 - rate) h = 0.030690257   / ln|Z|^2 = 0.8727313   (reported)
+   set S  h = 1  : (1 - rate) h = 0.011492737   / ln|Z|^2 = 0.99326207   (reported)
+   set S  h = 3  : (1 - rate) h = 0.011621961   / ln|Z|^2 = 1.0044303   (reported)
+   set S  h = 10 : (1 - rate) h = 0.0113662   / ln|Z|^2 = 0.98232603   (reported)
+  => Z4 plateau: KILLED  (within 2% on A, B, D at h = 1, 3, 10: True; ln|Z|^2 positive on every set: False)
+
+  Long ticks: the crossover t_L (the last time the pole's size exceeds the background's), and the fall past it
+   set A: t_L = 37.626 (predicted 38.0);  at t_L + 20: P t^(2(p+1)) / (c0 Gamma(p+1))^2 = 1.0000287;  slope of ln P in ln t = -2.984879 (predicted -3.0)
+   set B: t_L = 55.197 (predicted 55.5);  at t_L + 20: P t^(2(p+1)) / (c0 Gamma(p+1))^2 = 1.0000865;  slope of ln P in ln t = -4.99931 (predicted -5.0)
+   set C: t_L = 24.879 (predicted 25.0);  at t_L + 20: P t^(2(p+1)) / (c0 Gamma(p+1))^2 = 1.0001438;  slope of ln P in ln t = -2.991619 (predicted -3.0)
+   set D: t_L = 49.992 (predicted 50.0);  at t_L + 20: P t^(2(p+1)) / (c0 Gamma(p+1))^2 = 1.0000926;  slope of ln P in ln t = -3.005162 (predicted -3.0)
+  => Z4 long ticks: held  (t_L within 2 of the predicted; the power law's size within 5% and its slope within 0.05)
+
+  The window: the ticks at which rate(h) is within 1% of Gamma.
+  Near the top the pole and the background beat at E0, so two upper edges are given: the last tick up to which
+  every phase of the beat is within 1% (the solid window), and the last tick at which any phase is.
+   set C: lower edge 3.52754 lifetimes (100 ln|Z|^2 = 3.51658, ratio 1.0031);  upper edge: solid 19.00, any phase 26.55;  t_L = 24.88
+   set A: lower edge 0.346736 lifetimes (100 ln|Z|^2 = 0.345506, ratio 1.0036);  upper edge: solid 33.55, any phase 39.35;  t_L = 37.63
+   set D: lower edge 0.0346016 lifetimes (100 ln|Z|^2 = 0.034488, ratio 1.0033);  upper edge: solid 46.60, any phase 51.75;  t_L = 49.99
+   set B: lower edge 1.24904 lifetimes (100 ln|Z|^2 = -1.24904, ratio -1.0);  upper edge: solid 51.85, any phase 57.05;  t_L = 55.20
+   upper edge within 3 lifetimes of t_L: by the solid window False; by any phase True
+   along C, A, D the lower edge falls and the upper rises: True
+   lower edge over 100 ln|Z|^2 (no band was declared for it): C 1.0031, A 1.0036, D 1.0033, B -1.0
+  => Z4 window: KILLED  (the solid window's upper edge within 3 of t_L: False; widening along C, A, D: True)
+   the guess for the lower edges (3.5, 0.35, 0.035 lifetimes, within a factor 1.5): C 3.5275, A 0.3467, D 0.0346
+  => Z4g (the guess, killed alone): held
+
+  Reported, not a kill: the largest rate(h)/Gamma below the crossover, on a grid of ticks from 1e-5 to t_L - 5
+   set A: largest rate/Gamma = 1.002155842 at h = 30.216 lifetimes  (exceeds Gamma)
+   set B: largest rate/Gamma = 4.751351896 at h = 0.0014701 lifetimes  (exceeds Gamma)
+   set C: largest rate/Gamma = 0.998575708 at h = 19.879 lifetimes  (never exceeds Gamma)
+   set D: largest rate/Gamma = 1.000347221 at h = 44.992 lifetimes  (exceeds Gamma)
+
+  The cycle's rate over Gamma against its tick (lifetimes):
+   tick      set A       set B       set C       set D       
+   1e-6      0.000492897 0.00731529  4.92394e-5  0.00492922  
+   1e-5      0.00492883  0.0731479   0.000492393 0.0491522   
+   1e-4      0.0491483   0.726558    0.00492379  0.39686     
+   1e-3      0.396821    4.50226     0.049098    0.748669    
+   0.01      0.748327    2.27474     0.396346    0.965083    
+   0.03      0.870111    1.41828     0.638742    0.988552    
+   0.1       0.965002    1.12479     0.744845    0.996554    
+   0.3       0.988538    1.04163     0.865988    0.998851    
+   1         0.99655     1.01249     0.96416     0.999655    
+   3         0.998849    1.00416     0.988492    0.999885    
+   10        0.999654    1.00125     0.996931    0.999966    
+   20        0.999792    1.00062     1.01057     0.999983    
+   30        0.998153    1.00042     0.851574    0.999989    
+   40        0.942038    1.00026     0.656714    0.999781    
+   50        0.769619    0.997977    0.538749    1.00976     
+   60        0.650381    0.928217    0.458073    0.842055    
+   80        0.498573    0.713316    0.354343    0.642523    
+   100       0.405553    0.58181     0.290168    0.520713    
+
+Z5. The least tick: no state reaches its horizon sooner than (pi/2) / E (units with hbar = 1).
+  1,000 seeded spectra: violations of Re a(t) >= 1 - (2/pi)(E t + |Im a(t)|): 0;  zeros of |a| below (pi/2)/max(E, spread): 0  (smallest |a| met: 0.0087)
+  the pair in equal parts, gap 3: |a| at t = (pi/2)/E is 3.0e-41;  at half that time the kept weight is 0.5 (the corner, a fair bit)
+  => Z5: held
+
+Killed: Z3, Z4 plateau, Z4 window.
+(1534 s)
