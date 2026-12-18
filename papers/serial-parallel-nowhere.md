@@ -8942,6 +8942,37 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (part 1 holds the core ideas and stands where part 2 conflicts) carries over as Part I standing where a later part
   conflicts. Links from the pages were moved: `essays.html` and `boost-sky.html` to the new file (boost-sky's §2 to §7),
   `demos.html`'s §2 to the record.
+- **R1684** (18 Dec 2026; Tom: "don't say everything that exists has a relation space.    say the relation space is what
+  is read.  it is the set of all possible ways two realtions stand relative to each other."). The relation space is what
+  is read: the set of all possible ways two relations stand relative to each other. Retires R1679's and R1672's "whatever
+  exists has a relation space" (and "nothing exists without one"), which made a claim about existence; the series'
+  claim is about the read. What stays: a thing is a write (R1679); a bit picked implies its two ends and every way they
+  stand, the next read (R1645); the echoes of Leibniz, Kant and Rovelli. Reworded the same day in *Reads and Writes*
+  (the opening and §1), the physics paper, essays 42 and 43, the README, `essays.html` and CLAUDE.md; dated records and
+  quoted titles left as they stand.
+- **R1685** (18 Dec 2026; Tom: "so it's not k and n geometry it's k and n relational spaces."). K geometry and N
+  geometry (R1658, R1666) are renamed the K relation space and the N relation space: the single vantage's side is the
+  relation space held in K slots, fixed from K alone with no total; the double vantage's is the whole, counted or declared
+  (V = H). It follows R1682 (relation space prior to geometry) and R1684 (the relation space is what is read): geometry is
+  one relation space, so the split is named by relation space, not by geometry. Nothing in R1658 or R1666 changes but the
+  name ("relation space", the series' term since R1673, for Tom's "relational space"). Renamed the same day in *Reads and
+  Writes* (§6 retitled "K and N relation spaces", §15, §16, the closing), the physics paper, `unit-rule.md`, essays 16, 37
+  and 42, the README, `essays.html` and CLAUDE.md; quoted words (Tom's "so it's really k geometry vs n geometry", ENS run 4's
+  "what K geometry gives up …"), dated records, plans and the runs file left as they stand.
+- **R1686** (18 Dec 2026; Tom: "seems like cautchy is what emerges from relation space not geometry", then "if we can
+  show cauchy is a concept that emerges independent from geometry, it can than be easily conceptualized on it's own
+  terms"; `plans/cauchy-own-terms.md`). The Cauchy emerges from relation space under one premise about composing, not
+  from geometry. Relation space alone (the pair, the ends, the corner, the exchange) gives the median at the corner and no
+  mean, not the Cauchy: Bayes–Laplace and Jeffreys are exchange-symmetric too, and the tent fold on the chord gives
+  Bayes–Laplace a whole bit a pass. Premise: relations compose by linear recombination of their two parts (shares change
+  by Möbius maps), and the composition reaches every way of standing, ends included. Of the three one-parameter
+  compositions (adding: the horizon fixed, weight 1; scaling: home and horizon fixed, dx/x; relating: nothing fixed,
+  containing the exchange), only relating qualifies: s ⊕ t = (s + t)/(1 − st), its weight 1/(1 + s²), no constant, no π,
+  its one free scale the thumb. The handover is s ⊕ s, so CBU's, OBP's and Part C's statements follow from one. The angle,
+  circle and π are the composition in its additive coordinate drawn at V = H: a picture, not the source. Checked
+  symbolically; classical pieces (Klein, Lie, Haar, Knight, McCullagh); the reading the series', not searched beyond the
+  series. Corrected the same day: Part I §2's "the most a two-to-one step can" (the tent is two-to-one too) to "among the
+  laws the handover keeps".
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -9745,6 +9776,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   each about 2.5·10⁻⁴ below and shrinking; the single-shift form 1.5·10⁻³ off for primitive; counts within 4·10⁻⁷. The
   principle was read from run 1 and gives HTS run 2's 2D formulas exactly; the median of ln a stays outside it (0.276 at
   10⁹), held down by the axis rows. A first launch was stopped unread.
+- **The third route to the weight in Part I** (18 Dec 2026; Tom: "yes", after the reread of the rewritten *Reads and
+  Writes*). §2 "What it rests on" gains the cycle's two statements of the premise, the weight carried to (OBP) and the
+  weight under which a pass yields a whole bit (Parry; Zdunik), the latter in a and b with no chart, Kapur's line statement
+  the DHV's (§15 keeps the numbers), as R1683 puts core ideas in Part I. `plans/information-theory.md`'s three "facing"s
+  read "relation space" (R1679). No new rule.
+- **The price of a bit as Fisher information** (18 Dec 2026; Tom: "yes, start with the Fisher-information note";
+  `plans/information-theory.md` Part D). No run; checked to 30 digits. The corner's place in u = ln s under the sech law
+  has Fisher information ½; K equal-heat slots hold ½·sinc²(π/2K) (KAL's closed form, 15 digits at K = 2 to 64; 1 −
+  π²/(12K²) for large K). Gathered as one identity: the median's 8/π², BTL's median and mean of ln s (the sech law's
+  variance π²/4 equal to the median's asymptotic variance), BTL and KAL's loops, AUG's dipole (a uniform angle is the Cauchy
+  in slopes, (E∣cos∣)²/E[cos²] = 8/π²); XTL's "about half" is the same computation on an exponential tail, (ln 2)²; CRS's on
+  a power law. The read pays no π; the price carries π² because it is stated against the whole (a total, R1639, R1607),
+  and as a ratio of informations it is chart-free. No new rule. Carried out 18 Dec 2026 (Tom: "yes"): Part I §3 of *Reads and Writes*, "What K slots hold of the whole".
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

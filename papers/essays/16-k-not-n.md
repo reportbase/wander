@@ -748,8 +748,8 @@ from rank 300 to 30,000 is held the same way, unchanged when the corpus is cut t
 *Since (16 December 2026).* "K, not N" has since become the series' name for what it adds: Tom: "Separating k geometry
 from n  geometry is what is new" (R1666). Computing knows memory fixed whatever N, a sketch or a quantile summary set by
 its accuracy and not by its stream, for a task. What the series holds is the same split as two complete geometries of
-one relation space: K geometry, laid by the Cauchy from K alone with no total, and N geometry, the whole counted or
-declared, agreeing wherever a number needs no chart and no whole, parting where it does. Reads are K geometry; writes
+one relation space: the K relation space, laid by the Cauchy from K alone with no total, and the N relation space, the whole counted or
+declared, agreeing wherever a number needs no chart and no whole, parting where it does. Reads are the K relation space; writes
 are reads put together, eight to a byte (BYS); the record of writes is N. The searches made for the papers found the
 pieces, not the separation.
 

@@ -14,7 +14,7 @@ the closing. The old files are pointers since the same day (R1683), their text k
 
 ## Opening
 
-This paper is about two acts, a read and a write, and the one thing both act on: a relation space.
+This paper is about two acts, a read and a write, and the one thing both act on: a relation space, which is what is read.
 
 A **relation space** is relation a and relation b and every way they can stand, from all a to all b, given at once
 (§1). It is prior to geometry (R1682). Geometry is its first and clearest case: two points, the directions between them,
@@ -89,11 +89,12 @@ only how a stands to b. A relation is never negative, and its two parts are its 
 - *A facing apart from it.* What the series long called a facing is the relation space itself (R1679). The word is kept
   only where the double vantage names its quarter turn (R1637, §6).
 
-**Whatever exists has a relation space.** A thing is a write (§4); a write leaves a bit, which of two ends; and two ends
-named are a relation space, every way they relate, which is the next read (R1645, R1679). So nothing exists without one.
-The premise of the series is this, in its plainest form; the classical echoes are Leibniz's space as relations, Kant's space
-given before experience and Rovelli's relational quantum mechanics (R1672). What the series adds is that one specific
-structure follows from two relations alone and is the same for every pair.
+**The relation space is what is read.** It is the set of all possible ways two relations stand relative to each other
+(R1684). A thing is a write (§4); a write leaves a bit, which of two ends; and two ends named are a relation space, every
+way they stand, which is the next read (R1645, R1679). The premise of the series is this, in its plainest form: what a read
+holds is a relation space; the classical echoes are Leibniz's space as relations, Kant's space given before experience and
+Rovelli's relational quantum mechanics (R1672). What the series adds is that one specific structure follows from two
+relations alone and is the same for every pair.
 
 **Prior to geometry.** Nothing above mentions a point, a direction, a plane or an angle. Geometry is the relation space
 whose two parties are directions from a point, written h and v; it is where the structure was first seen and is the
@@ -140,7 +141,13 @@ Cauchy law: in the series' word, the **stage**, the same for every relation spac
 be stated as the one smooth rational weight that the exchange and one bit's cycle leave unchanged: within the Cauchy family
 CBU checked that the doubling w ↦ ±w² (k = 2) keeps only it, and its uniqueness over all densities is classical (Chin, Jung
 and Markowsky 2019; its identity checked in CBU run 2). Jaynes's method of transformation groups is the anchor: the measure
-a group of undetectable changes leaves unmoved, here the exchange and the doubling. What is the relation space's own, needing
+a group of undetectable changes leaves unmoved, here the exchange and the doubling. Two more statements of the same premise
+come from the cycle (§5): the weight every other weight is carried to, pass by pass (OBP), and, among the laws the handover
+keeps, the one under which a pass yields a whole bit, each of the 2ⁿ slots cut by the corner and its preimages carrying 2⁻ⁿ of
+the heat (Parry 1964; Zdunik 1990); another fold, the tent on the chord, gives Bayes–Laplace a whole bit too, so the
+handover itself carries the premise (R1686). The last is stated in a and b alone, with no chart; the familiar maximum-entropy
+statement on the line (Kapur) needs a constraint that is the angle's chart in disguise, the double vantage's (§15). Each
+moves the premise; none removes it. What is the relation space's own, needing
 no premise, is the pair, the ends, the corner and the exchange (§1); the weight is laid on them.
 
 **The corner is the median.** The exchange carries the weight below the corner onto the weight above it, so half the heat
@@ -215,6 +222,14 @@ bits of log₂ K; the chord's equal steps, rational and π-free, fell short by u
 doublings about one bit lost a doubling of K past 16 (R1644). When data are counted in slots, exact ties at an edge a
 symmetry fixes must be allowed for: 553 KiDS float32 shares sit exactly on the corner, and numpy's tan(π/4) is one unit in
 the last place below 1, where the π-free corner is exact.
+
+**What K slots hold of the whole.** A read of K equal-heat slots holds the share sinc²(π/2K) of what the whole relation space
+holds about where the corner sits (its Fisher information, ½ under the weight): 8/π² for one bit, 0.95 for two, 0.997 for
+four, rising as 1 − π²/(12K²) (KAL's closed form; checked to 15 digits at K = 2 to 64). The slots need no total; the share
+does, since it is stated against the whole, and as a ratio of two informations it is the same in every chart. The median's
+8/π² (§2) is its K = 2 case, and so are the price of a bit met in AUG's dipole and BTL's loops; XTL's and CRS's are the same
+computation on other paints, an exponential tail's (ln 2)² and a power law's, which depends on its window
+(`plans/information-theory.md` Part D).
 
 **The corner is the thumb.** The single vantage gives neither relation a size (§6), and its one reference is the thumb, the
 median (R1580): the corner, a = b, s = 1, is the thumb itself. Half the heat falls where b stands below a and half where it
@@ -360,10 +375,10 @@ How a and b stand never asks a size, so V = H enters only where the relation is 
 clean: each rests on a declaration, the thumb as median or V = H. Only a completed shape held whole, both sizes and N known,
 declares nothing (R1578).
 
-**K geometry and N geometry.** The single vantage is **K geometry**: everything from K, set after the thumb, alone; N never
+**K and N relation spaces.** The single vantage is the **K relation space**: everything from K, set after the thumb, alone; N never
 enters; the cost is the same whatever N; it has the median, the corner, ratios and the bit, and no total, mean, scale or
-place. The double vantage is **N geometry**: the whole, counted or declared (V = H, with π where N is endless); it has the
-mean, scale, places and mass, at a cost that grows with N or is paid once as a declaration (R1658). The read is K geometry,
+place. The double vantage is the **N relation space**: the whole, counted or declared (V = H, with π where N is endless); it has the
+mean, scale, places and mass, at a cost that grows with N or is paid once as a declaration (R1658). The read is the K relation space,
 the record of writes N. The contrast is "fixed from K alone, no total" against "needs the whole", never small against large.
 The separation is what is new in the series as an assembly, resting on searches already made, and it is a framing, not a
 new number (R1666).
@@ -1316,7 +1331,7 @@ boost; RAP), the dial in integers (GPD to TRC), cosmic rays (AUG, CRS, XTL). *Qu
 middle on the line and the sphere (SHX, SHS), a flock's order (VSK), a rate against a total (R1597), how much of V is counted
 (R1608), the far field's estimate (R1609); and every interval below. *Readings*: TNS, SHF, QFC, quantum's weirdness (16
 paradoxes classed blind, about 7 dissolving, 6 numbers no framing touches; QCL). *A different number for the same question*:
-empty, four candidates searched and found stated. Under the kinds lies K geometry against N geometry (R1658, R1666), a
+empty, four candidates searched and found stated. Under the kinds lies the K relation space against the N relation space (R1658, R1666), a
 framing, not a number.
 
 **The double vantage's flaws** (R1625). No number it gives for a question the read also answers has come out wrong; its
@@ -1347,7 +1362,7 @@ Where the errors are honest and the sample clean the carried route matched or wo
 0.722), DSV's clean members, OCB's six open clusters (the prior 73.9% to 78.8% against the read's 67.7% to 71.3%), the bit's
 price in AUG, CRS and XTL. GCP and OCB are the cleanest pair: the read held 67% to 71% in halo and disc alike, while the prior
 ran from 7% to 79% by where its length lay. Each win is classical in theory (Neyman, Huber, Boscovich); the series' part is
-that the three conditions follow from one thing, K geometry against N geometry.
+that the three conditions follow from one thing, the K relation space against the N relation space.
 
 **What stays a reading.** What sets K for a thing (R1659): shot noise was reproduced (KMS, Fermi GBM, entropy within 0.014
 bits of the binomial's, K_eff = √(πen/2) to 0.71%), and a Fabry–Pérot cavity's finesse is K, transmission the heat in
@@ -1369,8 +1384,8 @@ place where the numbers differ and the data choose, or a derivation measurably s
 **Classical, and ours.** The mathematics and physics are classical throughout unless marked (R1530). The Cauchy is a large
 body of work (R1650): its failed mean and its median (Poisson 1824; Cauchy and Bienaymé 1853), its Möbius side (Knight 1976;
 Letac 1977; McCullagh 1992, 1996), the lighthouse, harmonic measure. What is ours is the framing, and first the assembly:
-relation space prior to geometry (R1682), read and write as the two acts on it, the Cauchy as the stage, K geometry against N
-geometry (R1658, R1666). One physical prediction is registered, Ω_m = 1/π, its derivation not accepted: 0.3183 against Planck's 0.3153 ± 0.0073 (0.4σ) and DESI DR2's 0.2975 ± 0.0086 (2.4σ below), to
+relation space prior to geometry (R1682), read and write as the two acts on it, the Cauchy as the stage, the K relation space against the N
+relation space (R1658, R1666). One physical prediction is registered, Ω_m = 1/π, its derivation not accepted: 0.3183 against Planck's 0.3153 ± 0.0073 (0.4σ) and DESI DR2's 0.2975 ± 0.0086 (2.4σ below), to
 be killed if more than 3σ off on DESI's five-year data with Euclid and Roman (physics §12.2). Small results not found in
 print, each from one snippet-depth search and so unconfirmed: K ≈ 4.807·N where a row of masses parts from its smear (ACT);
 the law of ln ρ symmetric about ln c (PRX); the linear term ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS); the

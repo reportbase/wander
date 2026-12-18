@@ -136,12 +136,12 @@ as its limit; a pool game played from inside each ball matches the referee's to 
 hypothesis. But the way into it is the weather report: a normal for the date, and the sky right now, and the reason
 each is the kind of number it is.
 
-## 6. Since: K geometry and N geometry
+## 6. Since: K and N relation spaces
 
 Added 15 December 2026. The split this essay draws, the sky now against the normal for the date, has since been given
 its plainest name. Tom: "so it's really k geometry vs n geometry" (R1658). K is set after the thumb, its layout free to
 every thing (R1669), as large as it needs to be (R1657, R1661, R1663), and a read is fixed by K alone: the median at the corner,
-ratios, the bit, at a cost that does not grow with what lies out there. The mean belongs to N geometry: it needs every
+ratios, the bit, at a cost that does not grow with what lies out there. The mean belongs to the N relation space: it needs every
 value, a whole counted or declared, and a finite first moment. One care: §2's point that a running mean is two numbers,
 and Munro and Paterson's that an exact median of a stream needs more storage, still stand. The read's median is not a
 data median kept; it is the stage's, at the corner whatever the paint. The contrast is what each needs, K alone against
@@ -152,8 +152,8 @@ The weather report's two numbers are old, and so are the median's robustness, th
 fixed memory. What the series adds is the separation held as two complete geometries of one relation space: they agree
 on every number that needs no chart and no whole, and part exactly where the whole is needed, a mean, a total, a prior,
 a place. The searches the series has made found the pieces and not that separation. It is new as a way of seeing, not as
-a number. Both sides are syntheses of reads (R1667): a write stops at K slots and stays K geometry; the normal for the
-date, a history joined into one whole, is the DHV's kind, N geometry.
+a number. Both sides are syntheses of reads (R1667): a write stops at K slots and stays the K relation space; the normal for the
+date, a history joined into one whole, is the DHV's kind, the N relation space.
 
 ---
 

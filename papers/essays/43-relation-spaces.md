@@ -64,7 +64,8 @@ which side of the corner (R1644, R1679). No thing reads, and the geometry does n
 relation space, logically first (R1672).
 
 The two meet at K, the slots a write keeps one of (R1669). And they imply each other: a bit picked names two ends, and two
-ends are a relation space, the next read (R1645). That is why the series says whatever exists has a relation space.
+ends are a relation space, the next read (R1645). That is why the series says the relation space is what is read: the set of all possible ways two relations stand
+relative to each other (R1684).
 
 ## 4. The two vantages, in these terms
 

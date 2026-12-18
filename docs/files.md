@@ -1641,11 +1641,23 @@ tested on measured data or exact mathematics; pages and engine work only where t
   into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
   must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
   next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- `plans/cauchy-own-terms.md` (18 Dec 2026; Tom: "seems like cautchy is what emerges from relation space not geometry",
+  "if we can show cauchy is a concept that emerges independent from geometry, ..."): a working note, no run, checked in
+  sympy. Relations compose by linear recombination (Möbius); of the three one-parameter compositions only relating reaches
+  every way of standing, ends included, and its weight is 1/(1 + s²); the handover is s ⊕ s; geometry a drawing of it.
+  Part I §2's sentence corrected. SPN "R1686".
+- R1685 (18 Dec 2026; Tom: "so it's not k and n geometry it's k and n relational spaces."): K geometry and N geometry
+  renamed the K and N relation spaces in *Reads and Writes*, the physics paper, `unit-rule.md`, essays 16, 37 and 42, the
+  README, `essays.html` and CLAUDE.md. SPN "R1685".
+- R1684 (18 Dec 2026; Tom: "don't say everything that exists has a relation space.    say the relation space is what is
+  read.  it is the set of all possible ways two realtions stand relative to each other."): "whatever exists has a relation
+  space" reworded to "the relation space is what is read" in *Reads and Writes* (the opening and §1, retitled "The relation
+  space is what is read"), the physics paper, essays 42 and 43, the README, `essays.html` and CLAUDE.md. SPN "R1684".
 - `plans/information-theory.md` (17 Dec 2026; Tom: "lets focus on the information theory", "proceed as suggested"): a
   working note, no code. Part B, the write as erasure: the cycle's steps in Landauer's and Bennett's terms, the n-pass
   identity for what the record holds beyond the state, the Cauchy's record incompressible, what stays open. Part A, one
   page in three layers (capacity, the price of a bit, entropy per pass) of results already measured, each with its
-  classical source. SPN "The cycle as information". Part C (17 Dec 2026, "yes, start with the maximum-entropy note"): the Cauchy as the maximum-entropy law, Kapur's statement the DHV's (the constraint the angle's Jacobian) and the handover's law of maximal entropy the SHV's; SPN "The Cauchy as the maximum-entropy law". Carried out 17 Dec 2026 (Tom: "yes", to carrying Part C into part 1 and essay 42): part 1's paragraph "The most a pass can yield: the maximum-entropy law, stated once per vantage" and its status row, an essay 42 §7 paragraph, the README and `essays.html`. Carried out 17 Dec 2026 (Tom: "yes", to carrying Part B into part 1 and essay 42): part 1's paragraph "Where letting go costs, and why the Cauchy's record cannot be shortened" and its status row, essay 42's Landauer item and a §7 paragraph, the README and `essays.html`.
+  classical source. SPN "The cycle as information". Part C (17 Dec 2026, "yes, start with the maximum-entropy note"): the Cauchy as the maximum-entropy law, Kapur's statement the DHV's (the constraint the angle's Jacobian) and the handover's law of maximal entropy the SHV's; SPN "The Cauchy as the maximum-entropy law". Part D (18 Dec 2026, "yes, start with the Fisher-information note"): the price of a bit as Fisher information, sinc²(π/2K) gathering the median, BTL, KAL, AUG, XTL and CRS; SPN "The price of a bit as Fisher information". Carried out 17 Dec 2026 (Tom: "yes", to carrying Part C into part 1 and essay 42): part 1's paragraph "The most a pass can yield: the maximum-entropy law, stated once per vantage" and its status row, an essay 42 §7 paragraph, the README and `essays.html`. Carried out 17 Dec 2026 (Tom: "yes", to carrying Part B into part 1 and essay 42): part 1's paragraph "Where letting go costs, and why the Cauchy's record cannot be shortened" and its status row, essay 42's Landauer item and a §7 paragraph, the README and `essays.html`.
 - `plans/trc-plan.md`, `runs/trc/` (17 Dec 2026; Tom: "plan and run the totally real cubic dial", "both"): TRC, the
   dial on Z[2cos(2π/7)], two scales in one word. `ring.py` (the ring, the size test by certified bounds on θ),
   `dial.py` (the two-rectangle domain and the digits, in integers), `geom.py` (the same in float), `bands.py` (R1668,

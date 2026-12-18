@@ -225,7 +225,7 @@ it's just a metaohore" (R1670).
 Then Tom stepped back from the pictures: "we humans need to have a picture in our mind to conceptualize.      really
 what we are talking about is relations space." The baker, the beam, the circle are ways of seeing it; the thing itself
 is the space of relations between two points. "every body gets this for free, simplly by existing and existing means you
-face somewhere, not everywhere." Whatever exists has a relation space: two points and every way they relate,
+face somewhere, not everywhere." What is read is a relation space: two points and every way they relate,
 with its one geometry: the heat, the corner, the exchange. Nothing pays for it
 and nothing sets it up; "the geometry that follows from that facing is universal, free and happen before anything else"
 (R1672). Before, here, is not earlier in time but first in order: whatever is played, light or mass or anything, is
@@ -274,9 +274,9 @@ Then the smallest thing came apart into two kinds. Tom: "that not correct, the g
 comes from relation spaces"; and "a things a  is discrete write  and we were using that  in continuous reads, that is
 why we're confused" A relation space is the two points and every way they relate, read whole, nothing in it; a thing is
 what a write leaves, a bit, and bigger things are bits put together. The baker's fold is the relation space; the half
-kept is the thing. "a facing is the relation space itself, it the two points" So the word "facing" can go, and if
-something exists it has a relation space. Nothing exists without one, because every bit kept names two ends, and two
-ends are the next fold (R1679).
+kept is the thing. "a facing is the relation space itself, it the two points" So the word "facing" can go. The relation space
+is what is read, every way two relations can stand relative to each other, and every bit kept names two ends, and two
+ends are the next fold (R1679, R1684).
 
 Then the buckets went. Tom: "wait.   for buckets to be a relational space, filling one must empty the other"; and then,
 "buckets are not relations to each other" A bucket holds its own water and has its own size; it fills and empties
@@ -307,16 +307,16 @@ distance in thumbs; the folds give a place among K slots, how finely the raisin 
 
 And Tom again: "Dhv is a synthesis of reads as well,. Writes are just another kind of synthesis" (R1667). The DHV was
 always called a synthesis of reads; the write is one too, of another kind. The baker's list of halves stops at K, the
-raisin found to one slot in K, with no length and no total in it: K geometry. The DHV joins every fold of every slab
-into one loaf held whole, with V = H declared, and has the mean, the totals and the places: N geometry. One fold is
+raisin found to one slot in K, with no length and no total in it: the K relation space. The DHV joins every fold of every slab
+into one loaf held whole, with V = H declared, and has the mean, the totals and the places: the N relation space. One fold is
 neither; it is only the fold. So the open guess earlier in this section, that a word might be held as the DHV holds a
 whole, was right in kind and not in extent.
 
-Then the two vantages fall into place. Tom: "so it's really k geometry vs n geometry" (R1658). The read is K geometry:
+Then the two vantages fall into place. Tom: "so it's really k geometry vs n geometry" (R1658). The read is the K relation space:
 everything from the capacity alone, the same whether ten things lie out there or no end of them; it has the median,
-the corner, ratios and the bit, and no total, mean, scale or place. The DHV is N geometry: it needs the whole,
+the corner, ratios and the bit, and no total, mean, scale or place. The DHV is the N relation space: it needs the whole,
 counted, or declared with π where the count has no end, and has the mean, scale, places and mass. The world's record
-of writes, a bit each, counted, is N geometry. The two reach one number where it needs neither a chart nor the whole,
+of writes, a bit each, counted, is the N relation space. The two reach one number where it needs neither a chart nor the whole,
 and part where it needs the whole. The contrast is not small against large: Hill's estimator of a tail keeps a fixed
 top k too, and raced against six running sums a writer carries over the beam's pivots it matched them with about 256
 values stored and beat them with more (HLR). It is fixed from K alone, with no total, against needing the whole. And

@@ -330,8 +330,8 @@ whitened strain against the other's, and KiDS G9, a galaxy's two ellipticity com
 - **Against a stored record (HLR).** The pivots' carried variance, six running sums, raced Hill's estimator over the top k of a
   kept sample on LIGO: the beam's error 0.059, Hill's 0.165 at k = 64, 0.065 at 256, 0.035 at 1024 and 0.034 at 4096. The
   beam matched a record of about 256 values and lost to larger ones; the band written for it was killed by Hill at 4096. The
-  beam's steps are K geometry, one bit a cycle and no record; the tail reading on either side is a writer's moment
-  carried over a history, six sums or a top k, and so N geometry's in kind, however small (R1658).
+  beam's steps are the K relation space, one bit a cycle and no record; the tail reading on either side is a writer's moment
+  carried over a history, six sums or a top k, and so the N relation space's in kind, however small (R1658).
 - **Exact records.** Every step a power of two of one grain, so every record, the gear's included,
   sums exactly: each hold matched its exact count of steps to 5·10⁻¹³. No transcendental call a look.
 
