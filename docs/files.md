@@ -1,5 +1,9 @@
 
 
+*EUC planned (18 Dec 2026, Tom: "yes, write the EUC plan and run it").* `plans/euc-plan.md`: Euclid's subtraction as a fold on slopes with the exchange, set beside the doubling: where it ends, what it keeps, under what law its bits are fair, and the four paints of HTS as four folds' kept laws. Predictions E0 to E9 and their kills, written before `runs/euc/` exists; what a quick check saw first is declared at its top. Exact mathematics, a reproduction. SPN "EUC plan written".
+
+*BKT planned (18 Dec 2026, Tom: "yes, plan the buckets test").* `plans/bkt-plan.md`, `runs/bkt/bands.py`, `bands.txt`: on NOAA tide gauges in 2023, K1 over M2 at one station (buckets, predicted the ratio of independent sines, not the Cauchy) and M2 over M2 at two stations (one turn seen twice, predicted the Cauchy at a z fitted on 2024). Not run. SPN "BKT plan".
+
 *KDT in the papers (18 Dec 2026, Tom: "yes, write it into the papers").* *Reads and Writes* §12: a paragraph on the tide and the pole, "find the z" at three passes, the open item replaced by a pass predicted to fail on buckets. Physics paper: the KDT account in §9, and KDT in §12's lists and Code and data. CLAUDE.md's "Still open" line. SPN "KDT in the papers".
 
 *KDT run 2 (18 Dec 2026, Tom: "run KDT run 2").* `runs/kdt/kdt2.py`, `run2.txt`, `run2-sha256.txt`; the account under `plans/kdt2-plan.md`'s Runs. Not killed: the tide's share is the Cauchy at i on six coasts in 2025, and the Chandler wobble's y/x over 1990–2015, nothing fitted. SPN "KDT run 2".

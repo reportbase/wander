@@ -1,0 +1,23 @@
+reference: |cos a/cos b| quartiles 0.5906 1.0001 1.6946 ; the turn (|Cauchy|) tan(pi/8), 1, tan(3pi/8) = 0.4142, 1, 2.4142
+
+B1. buckets: K1/M2 at one station
+ station 9447130: 2024 r M2 0.0539, K1 0.0264
+   q25/median of |s|      +0.5827 .. +0.5970   (all +0.5820 .. +0.5977)
+   q75/median of |s|      +1.6485 .. +1.7394   (all +1.6477 .. +1.7412)
+   KS against buckets     +0.0029 .. +0.0125   (all +0.0025 .. +0.0133)
+   KS against the turn    +0.0889 .. +0.0977   (all +0.0887 .. +0.0979)
+ station 9410660: 2024 r M2 0.0536, K1 0.0248
+   q25/median of |s|      +0.5827 .. +0.5976   (all +0.5824 .. +0.5988)
+   q75/median of |s|      +1.6442 .. +1.7470   (all +1.6425 .. +1.7513)
+   KS against buckets     +0.0031 .. +0.0125   (all +0.0030 .. +0.0133)
+   KS against the turn    +0.0889 .. +0.0982   (all +0.0888 .. +0.0986)
+
+B2. one turn seen twice: M2 at station B over M2 at station A
+ 9447130 over 8443970: 2024 amplitudes 1.3383 and 1.0308 m, lag 261.35 deg, r 0.0537 and 0.0539; predicted z = -0.1158 -0.7614i
+   median - Re z          -0.0651 .. +0.0726   (all -0.0659 .. +0.0817)
+   half IQR - |Im z|      -0.0639 .. +0.0620   (all -0.0667 .. +0.0625)
+   KS against Cauchy at z +0.0014 .. +0.0315   (all +0.0014 .. +0.0367)
+ 8665530 over 8443970: 2024 amplitudes 1.3383 and 0.7462 m, lag 260.26 deg, r 0.0537 and 0.0628; predicted z = -0.0943 -0.5496i
+   median - Re z          -0.0468 .. +0.0476   (all -0.0605 .. +0.0481)
+   half IQR - |Im z|      -0.0550 .. +0.0497   (all -0.0590 .. +0.0521)
+   KS against Cauchy at z +0.0014 .. +0.0304   (all +0.0013 .. +0.0364)

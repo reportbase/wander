@@ -10021,6 +10021,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the corners miss by more than a quarter turn (Re W > 0), the pair keeping it, one turn triangle past a half turn. The
   prediction forgot RGH's correction 1 (keep the pair). The root of runs 2 and 3 is the chart's choice of rational
   points, not the route's: in half-slopes every rational point carries the curve in fractions.
+- **EUC plan written** (18 Dec 2026; Tom: "read the paper and pick an issue related to the information theory or number
+  theory", then "yes, write the EUC plan and run it"). `plans/euc-plan.md`, code checked free. *Reads and Writes* has the
+  doubling fair on the continuum (§5, §15) and endless on every fraction (§11, CHS), and no cycle for the fractions.
+  Euclid's subtraction as a fold with the exchange, s/(1 − s) below the corner and s − 1 above, is set beside it:
+  predicted to end on every fraction with the kept bits the fraction (the Stern–Brocot path), to be carried to the
+  doubling by Minkowski's question-mark function on the chord, to keep ds/s (HTS's fourth paint, no total), to have fair
+  bits only under a law with no density, and to be the chord's fold with its factor 2 taken out (a family
+  λs/(1 − s), kept density 1/((s + c)(1 + cs)), c = λ − 1, total 2 ln(1/c)/(1 − c²), entropy a pass about
+  π²/(6 ln(1/c))). E0 to E9, kills written; a quick check below 60 and three record lengths were seen first and are
+  declared. Known beforehand: Euclid, Stern, Brocot, Minkowski, Salem, Parry, Thaler, Yao and Knuth, Giampieri and
+  Isola: a reproduction whichever way it falls. Not yet run.
+- **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
+  put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
+  independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
+  two stations (Seattle and Charleston over Boston), two instruments driven by one phase, predicted the Cauchy at
+  z = (b/a)e^{iφ} from 2024's harmonic constants. Test year 2023; bands from 2,000 simulated years (R1668). Whether the
+  anchoring, not the instrument count, sets the law (R1692, R1693).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
