@@ -1,0 +1,66 @@
+RWS run 1. Streams of 1,000,000 values, the first 10,000 burn-in; n = 990,000 scored.
+The reader's per-value code calls a Math function: False
+
+S1 two routes to one slot: 0 mismatches over 18 runs of 10^6 -> held
+  S2 K =   2: work a value 1.2919 (first tenth), 1.2955 (last tenth), 0.28% apart
+  S2 K =  16: work a value 4.3114 (first tenth), 4.3155 (last tenth), 0.09% apart
+  S2 K = 256: work a value 8.3122 (first tenth), 8.3184 (last tenth), 0.07% apart
+S2 cost fixed from K: held (reader: 3 numbers, 0 transcendental calls; exact median of all keeps 1,000,000 values, the window 256)
+
+  S3 steady  K =   2: share below 0.50003 (predicted 0.5000 ± 0.002) ok;  median ln(p/m) +0.0031 (predicted +0.0000 ± 0.03) ok
+  S3 steady  K =  16: share below 0.50023 (predicted 0.5000 ± 0.002) ok;  median ln(p/m) +0.0001 (predicted +0.0000 ± 0.03) ok
+  S3 steady  K = 256: share below 0.50025 (predicted 0.5000 ± 0.002) ok;  median ln(p/m) +0.0001 (predicted +0.0000 ± 0.03) ok
+  S3 skewed  K =   2: share below 0.49976 (predicted 0.5000 ± 0.002) ok;  median ln(p/m) -0.0046 (predicted +0.0000 ± 0.03) ok
+  S3 skewed  K =  16: share below 0.45254 (predicted 0.4368 ± 0.01) OUT;  median ln(p/m) -0.1431 (predicted -0.1884 ± 0.03) OUT
+  S3 skewed  K = 256: share below 0.44715 (predicted 0.4300 ± 0.01) OUT;  median ln(p/m) -0.1587 (predicted -0.2095 ± 0.03) OUT
+  S3 heavy   K =   2: share below 0.49994 (predicted 0.5000 ± 0.002) ok;  median ln(p/m) -0.0119 (predicted +0.0000 ± 0.03) ok
+  S3 heavy   K =  16: share below 0.49997 (predicted 0.5000 ± 0.002) ok;  median ln(p/m) -0.0002 (predicted +0.0000 ± 0.03) ok
+  S3 heavy   K = 256: share below 0.50008 (predicted 0.5000 ± 0.002) ok;  median ln(p/m) -0.0001 (predicted +0.0000 ± 0.03) ok
+  S3 stage   K =   2: share below 0.49963 (predicted 0.5000 ± 0.002) ok;  median ln(p/m) +0.0000 (predicted +0.0000 ± 0.03) ok
+  S3 stage   K =  16: share below 0.49979 (predicted 0.5000 ± 0.002) ok;  median ln(p/m) +0.0007 (predicted +0.0000 ± 0.03) ok
+  S3 stage   K = 256: share below 0.49991 (predicted 0.5000 ± 0.002) ok;  median ln(p/m) +0.0009 (predicted +0.0000 ± 0.03) ok
+S3 place: KILLED
+
+  S4a drift K =   2: pivot 0.1391, carried mean 1.8069, median of all 1.4765 ok;  S4c window 0.4155, filter 0.1223, ratio to the better 1.137 ok
+  S4a drift K =  16: pivot 0.1093, carried mean 1.8069, median of all 1.4765 ok;  S4c window 0.4155, filter 0.1223, ratio to the better 0.894 ok
+  S4a drift K = 256: pivot 0.1090, carried mean 1.8069, median of all 1.4765 ok;  S4c window 0.4155, filter 0.1223, ratio to the better 0.891 ok
+  S4a jump  K =   2: pivot 0.3863, carried mean 2.8873, median of all 2.4540 ok
+  S4a jump  K =  16: pivot 0.2884, carried mean 2.8873, median of all 2.4540 ok
+  S4a jump  K = 256: pivot 0.2713, carried mean 2.8873, median of all 2.4540 ok
+  S4b jump K =   2: over 660 jumps, median first hit 15, median settle 17 ok
+  S4b jump K =  16: over 660 jumps, median first hit 11, median settle 12 ok
+  S4b jump K = 256: over 660 jumps, median first hit 11, median settle 12 ok
+      win  : median first hit 152, median settle 152 (1500 = not within the segment)
+      filt : median first hit 70, median settle 70 (1500 = not within the segment)
+      mean : median first hit 1500, median settle 1500 (1500 = not within the segment)
+      all  : median first hit 1500, median settle 1500 (1500 = not within the segment)
+S4 a moving stream: held
+
+  S5 heavy K =   2: pivot 0.1016, carried mean 3.9790 ok
+  S5 heavy K =  16: pivot 0.0716, carried mean 3.9790 ok
+  S5 heavy K = 256: pivot 0.1016, carried mean 3.9790 ok
+  S5 stage K =   2: pivot 0.2217, carried mean 2.4958 ok
+  S5 stage K =  16: pivot 0.2574, carried mean 2.4958 ok
+  S5 stage K = 256: pivot 0.2684, carried mean 2.4958 ok
+S5 heavy tails and the stage's own paint: held
+
+  S6 steady  K =  16: lean 0.7371 bits (fixed pivot 0.7545, with jitter 0.0890: 0.7370); band [0.7070, 0.7645] ok;  bits held a write 3.2629
+  S6 steady  K = 256: lean 0.7501 bits (fixed pivot 0.7672, with jitter 0.0882: 0.7498); band [0.7198, 0.7772] ok;  bits held a write 7.2499
+  S6 skewed  K =  16: lean 0.1013 bits (fixed pivot 0.1187, with jitter 0.2155: 0.1042); band [0.0742, 0.1287] ok;  bits held a write 3.8987
+  S6 skewed  K = 256: lean 0.1116 bits (fixed pivot 0.1314, with jitter 0.2225: 0.1164); band [0.0864, 0.1414] ok;  bits held a write 7.8884
+  S6 heavy   K =  16: lean 1.2774 bits (fixed pivot 1.3112, with jitter 0.0716: 1.2764); band [1.2464, 1.3212] ok;  bits held a write 2.7226
+  S6 heavy   K = 256: lean 1.3108 bits (fixed pivot 1.3787, with jitter 0.1016: 1.3080); band [1.2780, 1.3887] ok;  bits held a write 6.6892
+  S6 stage   K =  16: lean 0.0003 bits (fixed pivot 0.0000, with jitter 0.2574: 0.0004); band ≤ 0.01 ok;  bits held a write 3.9997
+  S6 stage   K = 256: lean 0.0006 bits (fixed pivot 0.0000, with jitter 0.2684: 0.0004); band ≤ 0.01 ok;  bits held a write 7.9994
+S6 the record is the paint's: held
+
+Reported: each route's r.m.s. ln-error from the paint's median now
+  steady  pivot K=2 0.1327, K=16 0.0890, K=256 0.0882 | mean 0.1249 | log filter 0.0625 | window 0.0395 | median of all 0.0008
+  skewed  pivot K=2 0.2095, K=16 0.2620, K=256 0.2778 | mean 0.3666 | log filter 0.2650 | window 0.0903 | median of all 0.0023
+  heavy   pivot K=2 0.1016, K=16 0.0716, K=256 0.1016 | mean 3.9790 | log filter 0.1228 | window 0.0237 | median of all 0.0005
+  stage   pivot K=2 0.2217, K=16 0.2574, K=256 0.2684 | mean 2.4958 | log filter 0.1976 | window 0.0972 | median of all 0.0032
+  drift   pivot K=2 0.1391, K=16 0.1093, K=256 0.1090 | mean 1.8069 | log filter 0.1223 | window 0.4155 | median of all 1.4765
+  jump    pivot K=2 0.3863, K=16 0.2884, K=256 0.2713 | mean 2.8873 | log filter 0.4689 | window 1.2657 | median of all 2.4540
+Gear share (steady): K=2 0.735 0.234 0.028 0.002 0.000 0.000 0.000; K=16 0.726 0.236 0.034 0.004 0.000 0.000 0.000; K=256 0.726 0.236 0.034 0.004 0.000 0.000 0.000
+
+Verdicts: S1 held, S2 held, S3 KILLED, S4 held, S5 held, S6 held

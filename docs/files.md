@@ -1,3 +1,14 @@
+*RWS run 1: the read–write cycle on synthetic streams (18 Dec 2026, Tom: "let's first show that it could be done on a synthetic stream").* `plans/rws-plan.md`, `runs/rws/`. The cycle of `read-write.html`, unchanged, ran on six synthetic paints of 10⁶ values at K = 2, 16 and 256. Beside it ran the carried mean, a log filter, the exact median of all and a window of 256. The predictions came first, the balance points and leans worked from the theory (`predict.py`). **Killed by KS3** on one paint; S1, S2, S4, S5 and S6 were not killed.
+- **Two routes, one slot:** the handover and the stage's edges agreed on all 18 million values.
+- **Cost fixed from K:** the reader keeps 3 numbers, makes no transcendental call, and its work per value is the same at the start and the end.
+- **Place:** the pivot sat at the median on every paint symmetric in ln, and at K = 2 on every paint.
+- **The kill:** on skewed paint at K > 2 the pivot settled below the median, as predicted, but only about three-quarters as far as the gear-free balance point. The gear was left out of the prediction and pulls the balance back.
+- **The record's lean** was the paint's, predicted to the third decimal with the pivot's jitter folded in.
+- **A moving stream:** the pivot was back within 11 to 15 values of a jump, against the log filter's 70 and a window of 256's 152, and tied the filter on the drift. The routes that carry all history never recovered.
+- **A steady stream:** keeping values won plainly (the median of all 0.0008 off, the window 0.04, the pivot 0.09 to 0.13).
+
+A reproduction (Robbins–Monro, the frugal streaming median, Jayant's step, the quantile quantizer); the reading ours. The paint is synthetic: the machinery shown working as stated, no evidence about a measured stream.
+
 *ZNO planned (18 Dec 2026, Tom: "explore the read write hypothesis", then "yes, write the ZNO plan and run it").* `plans/zno-plan.md`: the cycle's tick on a write that keeps a slot, asked of a decay (the central hypothesis's open case): Z1 to Z5 exact (a turning pair kept each tick, an amount added, the Cauchy map in energy, a threshold and a cutoff, the least tick), D1 and D2 on published measurements (a ¹⁷¹Yb⁺ pair's coherence; the 2001 Zeno and anti-Zeno experiment from its own uninterrupted curve). Predictions and kills merged before any script. SPN "ZNO plan written".
 
 

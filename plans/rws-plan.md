@@ -164,3 +164,74 @@ Each prediction is scored at every K unless it says otherwise.
 Neither is written yet.
 
 ## Runs
+
+- **Run 1** (18 Dec 2026; `runs/rws/rws.mjs`, `runs/rws/check.py`, `runs/rws/run1.json`, `runs/rws/run1.txt`, sha256s in
+  `runs/rws/run1-sha256.txt`; 13 s for 18 streams of 10⁶). **Killed by KS3** on one paint. S1, S2, S4, S5 and S6 were
+  not killed.
+  - **S1 held.** The handover and the stage's edges named the same slot on all 18 million values (0 mismatches).
+  - **S2 held.**
+    - The reader's per-value code calls no Math function (checked on its text).
+    - It keeps 3 numbers.
+    - Its work per value (reads plus gear squarings) was 1.292, 4.311 and 8.312 in the first tenth of the steady stream
+      and 1.296, 4.316 and 8.318 in the last (0.07% to 0.28% apart).
+    - The exact median of all kept 10⁶ values.
+  - **S3: killed on the skewed paint at K > 2.**
+    - Every other case held:
+      - the share below the corner was 0.4996 to 0.5003;
+      - the pivot's median ln(p/m) was −0.012 to +0.003.
+    - **The skewed paint at K > 2.** The pivot settled below the median, as predicted, but nearer to it than the
+      gear-free balance point:
+      - ln(p/m): −0.143 against −0.188 at K = 16, and −0.159 against −0.210 at K = 256;
+      - the share below the corner: 0.4525 and 0.4472, against 0.4368 and 0.4300.
+
+      Both readings are outside their bands (± 0.03 and ± 0.01). The plan left the gear out of the balance, as
+      symmetric in the two sides. It is not, on a paint that is not symmetric in ln: the runs on the two sides differ,
+      and the gear moved the balance about a quarter of the way back toward the median.
+
+    The finding stands as killed. A balance with the gear in it would be a new run with its own prediction.
+  - **S4 held.**
+    - **(a)** The pivot was 0.109 to 0.139 off on the drift and 0.271 to 0.386 on the jumps. The carried mean was 1.807
+      and 2.887 off, and the median of all 1.477 and 2.454.
+    - **(b)** Over 660 jumps the pivot's median first hit was 15 values at K = 2 and 11 at K = 16 and 256. It settled
+      in 17, 12 and 12. The log filter's first hit was 70, the window's 152. The carried mean and the median of all
+      never came within 0.5 inside a segment.
+    - **(c)** On the drift, the pivot's error was 1.137 times the better rival's (the log filter, 0.122) at K = 2, and
+      0.894 and 0.891 times at K = 16 and 256.
+  - **S5 held.**
+    - Heavy tails: the pivot was 0.072 to 0.102 off, the carried mean 3.979.
+    - The stage's own paint: the pivot was 0.222 to 0.268 off, the mean 2.496.
+  - **S6 held.** The record's lean was the paint's, less what the pivot's jitter folds in. Measured against the value
+    with the jitter folded in:
+
+    | paint | K = 16 | K = 256 |
+    | --- | --- | --- |
+    | steady | 0.7371 (0.7370) | 0.7501 (0.7498) |
+    | skewed | 0.1013 (0.1042) | 0.1116 (0.1164) |
+    | heavy | 1.2774 (1.2764) | 1.3108 (1.3080) |
+    | the stage's own | 0.0003 | 0.0006 |
+
+    The bits held a write were 3.26 to 4.00 at K = 16 and 6.69 to 7.999 at K = 256.
+  - **Reported.**
+    - **The steady paint.** Every stored route beat the pivot (0.088 to 0.133): the median of all (0.0008), the window
+      of 256 (0.040) and the log filter (0.063). The carried mean (0.125) sat between the pivot's K = 2 and K = 16
+      errors.
+    - **The window of 256** beat the pivot on all four stationary paints. It lost to the pivot on the drift (0.416) and
+      the jumps (1.266), where its 256 values lag.
+    - **The gear** sat at 0 for 73% of the steady stream and at 1 for 23%. It reached 3 for 0.2 to 0.4%.
+  - **What it shows.**
+    - On streams of known paint, the cycle of `read-write.html` does what the hypothesis says of it:
+      - two routes name one slot;
+      - the cost is fixed from K whatever N, with no value kept and no transcendental call;
+      - the pivot sits at the median whenever the paint is symmetric in ln, and at K = 2 on every paint;
+      - the record's lean is the paint's (ENS run 4's finding again, here predicted to the third decimal once the
+        pivot's jitter is folded in).
+    - Where the stream moves, the cycle beats every route that carries history. After a jump it is back in 11 to 15
+      values, against the log filter's 70 and the window's 152; on the drift it ties the filter.
+    - Where the stream holds still, keeping values wins plainly, as the double vantage should.
+    - The kill shows where a K > 2 cycle is not a median reader. On paint skewed in ln it balances the slots'
+      log-middles, and its gear pulls that balance partway back toward the median. The run predicted the first and
+      not the second.
+  - **A reproduction.** The pieces are Robbins–Monro stochastic approximation, the frugal streaming median (Ma,
+    Muthukrishnan and Sandler 2013), Jayant's adaptive step, and the quantile quantizer's lean as relative entropy
+    (Cover and Thomas §5.4). The cycle on the stage, read and written as one machine, is the reading, ours. The paint is
+    synthetic: this run shows the machinery works as stated, and is no evidence about a measured stream.
