@@ -1139,6 +1139,13 @@ unless it says otherwise.
 
 ## 12. Directions in data
 
+**What these runs test.** The stage is the read's weight, a premise (§2); no stream measured can confirm it, since
+whatever a stream does is paint (R1695). The runs below asked measured streams whether they fall as the Cauchy. What
+they show is how each play paints: an even turn's paint fills the stage's equal-heat slots alike, and a paint that is not
+even does not. They are reproductions about the plays (a galaxy's shape is isotropic, a tide's phase goes evenly in
+time), kept as such; the read itself is tested where a stream is put through K slots, the cycle or the two vantages'
+routes (§15; `plans/stage-audit.md`).
+
 **A direction from two parts carries the turn's weight** (FWD). Every fair weight puts the median at the corner and
 leaves
 no mean, so the corner alone does not say which weight a direction carries; the quartiles do. The turn's are
@@ -1151,7 +1158,7 @@ parts them: −0.486 and −0.466 against the turn's −½, −0.243 and −0.23
 the
 weight follows what is read, a direction the turn's and a split the sum share's: the choice stays a choice in the
 geometry,
-and on data the reading makes it. The ratio of two normals predicts the same numbers. LIGO's two detectors are two
+and on data what the reading decides is how the paint falls, never the stage's weight (R1695). The ratio of two normals predicts the same numbers. LIGO's two detectors are two
 instruments, each had alone: buckets, not h and v (R1692), so this shows the law in a ratio of buckets; h and v itself is
 read below, in KiDS's shapes. Physics §9.
 
@@ -1250,8 +1257,9 @@ standard account name the angle or phase the law belongs to. An assessment, stat
 be
 modified later.").
 
-**Find the z: a test that can fail.** A Cauchy is the stage only where the point z and what is even are named apart from
-the curve; a fat tail alone is no evidence of a turn, since a mixture of amounts makes one too (R719). The rule has
+**Find the z: a sort of plays.** A Cauchy met in data is paint, never the stage: the count of a play that turns evenly,
+filling the stage's slots alike (R1695). "Find the z" asks whether a play turns evenly, with the point z and what is even
+named apart from the curve; a fat tail alone is no evidence of a turn, since a mixture of amounts makes one too (R719). The rule has
 sorted
 where it was tried, the turn named from the apparatus before the data each time: three passes on h and v, ambient seismic
 noise
@@ -1882,9 +1890,8 @@ bits of the binomial's, K_eff = √(πen/2) to 0.71%), and a Fabry–Pérot cavi
 tan(δ/2) and the reach 1 + (2𝓕/π)² exactly, though on the measured wedge cavity the routes parted (FPK); Tom: "inferring
 k
 through logic is fine for now". Energy not at a point (R1607), how much of V is counted (R1608) and facts relative to an
-observer have no data test that would not be the play's physics reproduced. The weight on the sweep is settled as far as
-data
-reach (FWD, ISO).
+observer have no data test that would not be the play's physics reproduced. The weight on the sweep is the stage, a premise; no
+data settle it (R1695), and the runs once cited for it (FWD, ISO) show how their plays paint.
 
 **How much the reproductions persuade.** Plainly: they show the single vantage's math consistent with known physics in
 many
