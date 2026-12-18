@@ -9721,6 +9721,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2D's ½: the third party narrows the pair where there is no total. A first-order term carried over from HTS run 2's
   formula is predicted separately and marked a heuristic; the count by Piltz's D₃. Bands from HTS's measured 2D errors
   (2/N), the counts being deterministic. Not run.
+- **HTT run 1** (18 Dec 2026; Tom: "run htt"): `runs/htt/htt.py`, `run1.txt`. H1, H3, H4, H5 and H7 held; H2 killed for
+  the sum (error 2.9/N against the band 2/N, falling as 1/N) and the larger (exact at both sizes, so its error could not
+  fall, the falling clause killing it by the letter), held for the length; H6 killed on its size (the first-order
+  heuristic a third of the measured excess), its sign held. Triples under the three norms keep each pair's 2D law and
+  part on the joint statistics within 2.7·10⁻⁴ of the predicted table at N = 400; the product's pair quartile of
+  ln(b/a)/ln N falls toward 1 − 1/√2 (0.30422 all, 0.31056 primitive at 10⁸) where 2D's is ½; counts within 1.3·10⁻⁶ of
+  Piltz. Read after, unchecked: the excess is c/ln N with c ≈ 0.71, near Piltz's linear coefficient 3γ − 1; the
+  heuristic gave each coordinate the floor's −½, which belongs to the count once. The product's code was checked against
+  brute force at N = 2,000 before the run. *Reads and Writes* §15 and the runs file §72 carry it.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

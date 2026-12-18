@@ -156,4 +156,61 @@ even directions (the length, a² + b² + c² ≤ N², no root), and how far a sq
 
 ## Runs
 
-None yet.
+### Run 1 (18 December 2026, Tom: "run htt")
+
+`runs/htt/htt.py` (sha256 `f713b3d54fc85c13…`), output `run1.txt` (`ac4578210fcf2486…`), 247 s. Before it, the
+product's code was checked against brute force at N = 2,000, a size outside the plan: the counts (69,924 all, 63,946
+primitive), both quartiles and the median of ln a agreed exactly. One fix after that check, to a print line only (no
+Piltz number for N = 2,000).
+
+**H1, H3, H4, H5 and H7 held; H2 killed for the sum and the larger, held for the length; H6 killed on its size, its
+sign held.**
+
+- **H1 held.** Under all three norms at all three N, primitive and all, the six orderings equal in count to the
+  triple, b < a and b > a equal, and (1, 1, 1) the only primitive triple on the triple corner.
+- **H2: the pair's 2D law, unmoved by the third party, but two kills by the letter.**
+  - Length, held: quartiles of b/a 0.415473 and 2.406895 at N = 400, largest relative error 3.04·10⁻³ against the
+    band 5·10⁻³, falling from 1.24·10⁻² at 100.
+  - Sum, killed by the band: 0.335766 and 2.978261, error 7.30·10⁻³ against 5·10⁻³. The error falls exactly as 1/N
+    (2.86·10⁻², 1.47·10⁻², 7.30·10⁻³: 2.9/N each time) toward 1/3 and 3; the 2D errors HTS measured (at most 1/N)
+    set the band too tight for three parties.
+  - Larger, killed by the falling clause: primitive quartiles 0.500000 and 1.999999 at N = 100 and at 400, error
+    7·10⁻⁷, the histogram's resolution: the quartile lands on the law's value exactly at both sizes, so it cannot
+    fall. All triples at 400: 0.501252, within the band.
+  - b/a, c/a and c/b equal at every N, as the permutations require.
+- **H3 held.** The joint statistics at N = 400, primitive, against the table:
+
+  | | median a/(a+b+c) | a² ≥ b² + c² | a ≥ b + c | largest error |
+  | --- | --- | --- | --- | --- |
+  | sum | 0.293051 (0.292893) | 0.306580 (0.306853) | 0.250004 (0.25) | 2.7·10⁻⁴ |
+  | length | 0.312796 (0.312757) | 0.292696 (0.292893) | 0.216393 (0.216347) | 2.0·10⁻⁴ |
+  | larger | 0.333333 (1/3) | 0.261575 (0.261799) | 0.166667 (1/6) | 2.3·10⁻⁴ |
+
+  Each error about a fifth of the band's at 400 and falling from 100 by a factor 4 to 5.
+- **H4 held.** Primitive against all at 400: at most 2.03·10⁻³ (sum), 1.10·10⁻³ (length), 2.50·10⁻³ (larger).
+- **H5 held.** The pair's upper quartile of ln(b/a)/ln N, all triples: 0.31096, 0.30782, 0.30575, 0.30422 at
+  N = 10⁵ to 10⁸; primitive 0.31969, 0.31572, 0.31285, 0.31056, toward 1 − 1/√2 = 0.29289 from above and within
+  0.018 of it at 10⁸. The median of ln a/ln N: 0.26445 to 0.27414 (all), 0.26021 to 0.27309 (primitive), toward the
+  same number from below. HTS's 2D values at the same N: 0.50671 to 0.50419 (all), 0.55621 to 0.53513 (primitive),
+  0.20 to 0.24 higher at every N. The third party narrows the pair.
+- **H6 killed on its size; its sign held.** Off the heuristic by +0.0086 and +0.0076 (all) and +0.0068 and +0.0061
+  (primitive) at 10⁷ and 10⁸, against 0.004. Primitive above all at every N, as the Möbius sum requires.
+- **H7 held.** Counts against Piltz's form: all +6.7·10⁻⁵, +1.9·10⁻⁵, +3.0·10⁻⁶, +1.3·10⁻⁶ at N = 10⁵ to 10⁸
+  (1.836247·10¹⁰ triples at 10⁸); primitive +4.3·10⁻⁵ to +8.1·10⁻⁷ (1.600938·10¹⁰).
+
+**Reported:**
+- K = 256 slots of the pair's 2D law: Var/mean 38 to 563, far above chance, unlike 2D's far below. A pair's ratio
+  among triples takes only the 2D lattice's values, each repeated once for every c, so the slots hold atoms (b/a = 1
+  alone holds every triple on that plane). Evenness in slots is a property of the 2D lattice, not of the triples.
+- Ties (two coordinates equal): 0.8% (sum), 0.6% (length), 0.5% (larger) of primitive triples at 400.
+- The product's joint law of (ln a, ln b)/ln N against the even triangle, total variation 0.342, 0.265, 0.195, 0.135
+  (all), falling faster than 1/ln N; the rows at a = 1 and b = 1 hold the excess, as in 2D.
+- Rates: the norms' joint errors fall about as 1/N; the sum's pair error as 2.9/N.
+
+**Read after the run, not predicted:** the scaled excess (q − q₀) ln N / q₀, q₀ = 1 − 1/√2, is 0.710, 0.704, 0.708,
+0.713 for all triples at N = 10⁵ to 10⁸: a clean c/ln N with c ≈ 0.71, three times the heuristic's 0.2316 and close
+to 3γ − 1 = 0.7316, the linear coefficient of Piltz's P₂. In 2D the exact c, 2γ − 1 over two logarithms, is likewise
+D₂'s linear coefficient: the effective budget is the L that makes the count N L^(d−1)/(d−1)!, and the heuristic's
+error was to give each coordinate the floor's −½, which belongs to the count once. Primitive: 1.053, 1.077, 1.098,
+1.111, rising toward 3γ − 1 − 3ζ′(3)/ζ(3) = 1.226 perhaps. Unchecked: a second run would have to predict it at sizes
+not yet read.
