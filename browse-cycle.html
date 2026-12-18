@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The cycle, browsing a stream</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap">
+<style>
+  :root { --bg: #0e0e13; --line: #2a2a36; --dim: #8a8a9a; --bright: #ecebf2; --gold: #e3c33b; --blue: #6fa8ff; --rose: #d98bb8 }
+  html, body { margin: 0; background: var(--bg); color: var(--bright); font: 13px/1.45 'DM Mono', ui-monospace, monospace }
+  main { max-width: 960px; margin: 0 auto; padding: 12px 16px 24px }
+  h1 { font-size: 15px; font-weight: 500; margin: 4px 0 6px }
+  h2 { font-size: 13px; font-weight: 500; margin: 14px 0 2px }
+  p { color: var(--dim); margin: 4px 0 8px }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 }
+  button, select { font: inherit; color: var(--bright); background: #1d1d27; border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px }
+  label.chk { display: inline-flex; gap: 6px; align-items: center; color: var(--dim) }
+  canvas { display: block; width: 100%; touch-action: none; cursor: pointer }
+  #cs { height: 170px } #ck { height: 120px } #cw { height: 56px }
+  .gold { color: var(--gold) } .blue { color: var(--blue) }
+  #record { font-size: 12px; color: var(--dim); white-space: pre; overflow-x: auto; max-height: 13.5em; overflow-y: auto;
+            border-top: 1px solid var(--line); padding-top: 4px }
+  #say { white-space: pre-wrap; margin: 6px 0 }
+</style>
+</head>
+<body>
+<main>
+<h1>The read–write cycle, browsing a stream</h1>
+<p>The stream is continuous and has no end. It has a value at every moment and structure at every scale, from a millionth
+of a thumb to a million thumbs. It is never cut into values and never counted. Each act of the read lays the whole of
+it, both ways out to the horizon, on the density map about the pivot, and holds it in K slots equal in heat: K shares of
+the paint, near moments finely and far ones broadly, the last slot on each side holding everything out to the horizon.
+The play picks one slot, which is the write. The kept slot's middle, in heat, becomes the next pivot, and the old
+pivot becomes the next read's picked point: their gap is the next thumb. A slot near home zooms in, a slot near a corner
+walks a thumb at the same scale, and a far slot jumps out and zooms out by just as much as its mirror near home zooms in
+(the exchange pairs them). Then the stream is held whole again, K at a time.
+What the act costs is fixed from K, wherever the browse has gone.</p>
+<div class="bar">
+  <label>K <select id="K">
+    <option value="4">4 (2 bits a write)</option>
+    <option value="8">8 (3 bits)</option>
+    <option value="16" selected>16 (4 bits)</option>
+    <option value="32">32 (5 bits)</option>
+  </select></label>
+  <label>the play picks <select id="play">
+    <option value="you">what you tap</option>
+    <option value="bright" selected>the brightest slot</option>
+    <option value="dim">the dimmest slot</option>
+    <option value="any">any slot, even chance</option>
+  </select></label>
+  <label class="chk"><input type="checkbox" id="flow"> the stream flows past</label>
+  <button id="run">run</button>
+  <button id="act">one act</button>
+  <button id="home">home</button>
+</div>
+
+<div id="phase" class="gold"></div>
+<h2>The stream on the stage</h2>
+<p>The whole line, drawn on the read's own frame, s/(1 + ∣s∣), where s is the moment's distance from the pivot in
+thumbs: home (the pivot) in the middle, the corners (one thumb either way) at the quarter marks, the horizon at the
+ends. The trace is the paint at each pixel, its mean over the moments that pixel covers. The lines are the K slots'
+edges, equal in heat. <span class="gold">Gold</span> is the span of the stream the last write kept, followed as the next
+read is laid on it; the ring is the last pivot, which becomes the next read's picked point, on a corner.</p>
+<canvas id="cs"></canvas>
+
+<h2>The read: K slots, equal in heat</h2>
+<p>What one act holds: the paint's share in each slot, side by side, each slot the same width because each holds the
+same heat. The two at the ends hold the stream out to the horizon. When the play is yours, tap one, here or above.</p>
+<canvas id="ck"></canvas>
+
+<h2>Where the browse has gone</h2>
+<p>The thumb on a scale of powers of ten, with every write so far. <span class="blue">Blue</span> is the thumb now.</p>
+<canvas id="cw"></canvas>
+<div id="say"></div>
+<div id="record"></div>
+
+<p>The pieces are known. Focus-plus-context browsing is Furnas's generalized fisheye (1986), Sarkar and Brown's graphical
+fisheye (1992) and Lamping and Rao's hyperbolic browser (1995). Equal-heat slots on the Cauchy are the quantile
+quantizer. The ring of games' toolbars and the calendar's dial (<code>dial-bridge.html</code>) are this browser over an
+array. The reading is ours: the read is the browser, of a continuous stream, set by the density map and K. The stream
+here is made up. Its sines, and each slot's mean (the paint's own integral over the slot's span, a closed form), are
+the paint's own; the read uses neither. The read's own work in an act is K edges, fixed from K by square roots before
+anything is browsed, each scaled by one thumb and moved by one pivot.</p>
+</main>
+<script>
+// THE READ–WRITE CYCLE, BROWSING A STREAM (18 Dec 2026; Tom: "the read is a browser of a continuous stream based on the
+// density map and k", "we need to show the full cycle in action", after "n did not arrive, that's impossible" and "see
+// the dial in calandar or the toolbars on games"). read-write.html took the stream as values arriving one at a time, a
+// cycle each, which counts it (N); here nothing arrives. The stream is a function of the moment, endless both ways and
+// structured at every scale. Each act lays all of it on the density map about the pivot and holds it in K equal-heat
+// slots (R1675: throttled to K, not truncated; N never read). The play picks one slot, the write (R1669: the tip is the
+// play's), log₂ K bits. The kept slot's middle in heat becomes the next pivot, and the old pivot the next read's picked
+// point, so the next thumb is their gap (R1633: a read is a pivot and a picked point; a shift and a stretch at once, R1665).
+// The middles pair to 1 under the exchange (mid_i · mid_(K/2−1−i) = 1), so a slot near home zooms in by exactly what its
+// mirror out toward the horizon zooms out, and the slot by a corner walks a thumb at the same scale. (The first version
+// made the kept slot's near half the next thumb; every pick then zoomed in and the browse fell to the smallest scale.)
+// The record of writes is the browse's address. The reader's work an act is fixed from K: K/2 edges a side, built once
+// by roots, scaled and moved.
+const $ = id => document.getElementById(id);
+const H_MIN = 1e-6, H_MAX = 1e9, PICK_MS = 400, MOVE_MS = 550, ACT_MS = 1300;
+
+// ── THE STAGE, from K alone: K/2 slots a side, each 1/K of the heat. E[2i] the edges, E[2i+1] the middles in heat,
+// built level by level by roots: the middle of (a, b) is (a·r_b + b·r_a)/(r_a + r_b), of (a, ∞) a + r_a, r = √(1 + t²).
+let K, E;
+function buildStage(KK) {
+  K = KK; const M = K; E = new Float64Array(M + 1); const R = new Float64Array(M + 1);
+  E[0] = 0; R[0] = 1; E[M] = Infinity; R[M] = Infinity;
+  for (let st = M; st > 1; st >>= 1) for (let a = 0; a < M; a += st) {
+    const b = a + st, c = a + st / 2;
+    const m = c === M / 2 ? 1 : (E[b] === Infinity ? E[a] + R[a] : (E[a] * R[b] + E[b] * R[a]) / (R[a] + R[b]));
+    E[c] = m; R[c] = Math.sqrt(1 + m * m);
+  }
+}
+// slot j of K, left horizon (0) to right horizon (K − 1): its span in slopes from the pivot
+function slotSlopes(j) {
+  const h = K / 2;
+  if (j >= h) { const i = j - h; return [E[2 * i], E[2 * i + 2], E[2 * i + 1], 1]; }
+  const i = h - 1 - j; return [-E[2 * i + 2], -E[2 * i], -E[2 * i + 1], -1];
+}
+
+// ── THE PAINT: the stream, a value at every moment, twenty-five scales from 10⁻⁶ to 10⁶ thumbs (the page's sines) ──
+const SC = []; for (let m = -12; m <= 12; m++) { const ph = (Math.abs(Math.sin(m * 12.9898 + 1.7) * 43758.5453) % 1) * 2 * Math.PI;
+  SC.push({ lam: Math.pow(10, m / 2), ph }); }
+const AMP = 1 / 5;
+// the paint's mean over [a, b]: its own integral, a closed form (b may be ±∞: an oscillation's mean out to the horizon is 0)
+function paintMean(a, b) {
+  if (a > b) [a, b] = [b, a];
+  if (!isFinite(a) || !isFinite(b)) return 0;
+  const w = b - a; let s = 0;
+  for (const { lam, ph } of SC) {
+    const k = 2 * Math.PI / lam;
+    s += w * k < 1e-6 ? Math.cos(k * (a + b) / 2 + ph) : (Math.sin(k * b + ph) - Math.sin(k * a + ph)) / (k * w);
+  }
+  return AMP * s;
+}
+
+// ── THE CYCLE'S STATE: a pivot and a thumb; the record of writes ──
+let p, H, held, kept, record, acts, anim = null, pending = null, keptSpan = null, lastPivot = null, running = false, lastAct = 0, lastT = 0;
+function reset() {
+  buildStage(+$('K').value); p = 0; H = 1; kept = -1; record = []; acts = 0; anim = null; pending = null; keptSpan = null; lastPivot = null;
+  read(); draw();
+}
+// the read: one act, the whole stream held in K shares
+function read() {
+  held = new Float64Array(K);
+  for (let j = 0; j < K; j++) { const [s0, s1] = slotSlopes(j); held[j] = paintMean(p + H * s0, p + H * s1); }
+}
+// the write: keep slot j, then lay the next read on it
+function write(j) {
+  if (anim || pending) return;
+  pending = { j, t0: performance.now() };                // the write: slot j kept, shown a beat before the handover
+  const [s0, s1] = slotSlopes(j); keptSpan = [p + H * s0, p + H * s1]; lastPivot = p; kept = j;
+}
+function handover(j) {
+  const [s0, s1, mid, side] = slotSlopes(j);
+  const p1 = p + H * mid;                               // the kept slot's middle becomes the next pivot
+  let H1 = H * Math.abs(mid);                           // the old pivot its picked point: the gap is the next thumb
+  H1 = Math.min(H_MAX, Math.max(H_MIN, H1));
+  acts++;
+  record.push({ act: acts, j, bits: j.toString(2).padStart(Math.log2(K), '0'), p: p1, H: H1 });
+  anim = { t0: performance.now(), p0: p, p1, l0: Math.log(H), l1: Math.log(H1) };
+}
+function pick() {
+  const mode = $('play').value;
+  if (mode === 'you') return -1;
+  if (mode === 'any') return Math.floor(Math.random() * K);
+  let best = 0; for (let j = 1; j < K; j++) if (mode === 'bright' ? held[j] > held[best] : held[j] < held[best]) best = j;
+  return best;
+}
+
+// ── DRAWING ──
+function sizeCanvas(cv) {
+  const d = devicePixelRatio || 1, w = cv.clientWidth, h = cv.clientHeight;
+  if (cv.width !== Math.round(w * d) || cv.height !== Math.round(h * d)) { cv.width = Math.round(w * d); cv.height = Math.round(h * d); }
+  const g = cv.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, w, h); return [g, w, h];
+}
+const U = s => s === Infinity ? 1 : s === -Infinity ? -1 : s / (1 + Math.abs(s));   // the frame, s/(1 + |s|)
+const S = u => u / (1 - Math.abs(u));
+function drawStage() {
+  const [g, w, h] = sizeCanvas($('cs')), L = 14, Wd = w - 2 * L, X = u => L + (u + 1) / 2 * Wd, mid = (h - 22) / 2;
+  if (keptSpan) { const a = X(U((keptSpan[0] - p) / H)), b = X(U((keptSpan[1] - p) / H)); g.fillStyle = 'rgba(227,195,59,0.16)';
+    g.fillRect(a, 6, Math.max(1.5, b - a), h - 34); }
+  g.strokeStyle = 'rgba(236,235,242,0.16)'; g.lineWidth = 1;
+  for (let j = 1; j < K; j++) { const x = X(U(slotSlopes(j)[0])); g.beginPath(); g.moveTo(x, 6); g.lineTo(x, h - 28); g.stroke(); }
+  g.strokeStyle = '#2a2a36'; g.beginPath(); g.moveTo(L, mid); g.lineTo(w - L, mid); g.stroke();
+  g.strokeStyle = '#6fa8ff'; g.lineWidth = 1.4; g.beginPath();
+  for (let px = 0; px <= Wd; px++) {
+    const u0 = Math.max(-0.99999999, (px - 0.5) / Wd * 2 - 1), u1 = Math.min(0.99999999, (px + 0.5) / Wd * 2 - 1);
+    const v = paintMean(p + H * S(u0), p + H * S(u1)), y = mid - v * (mid - 8);
+    px ? g.lineTo(L + px, y) : g.moveTo(L + px, y);
+  }
+  g.stroke();
+  g.strokeStyle = '#e3c33b'; g.lineWidth = 2; for (const u of [0]) { g.beginPath(); g.moveTo(X(u), 4); g.lineTo(X(u), h - 26); g.stroke(); }
+  g.fillStyle = '#e3c33b'; for (const u of [-0.5, 0.5]) { g.beginPath(); g.arc(X(u), h - 28, 3, 0, 7); g.fill(); }
+  if (lastPivot !== null) { g.strokeStyle = '#ecebf2'; g.lineWidth = 1.5; g.beginPath(); g.arc(X(U((lastPivot - p) / H)), h - 28, 6, 0, 7); g.stroke(); }
+  g.fillStyle = '#8a8a9a'; g.font = '11px DM Mono, monospace'; g.textAlign = 'center';
+  g.fillText('horizon', L + 24, h - 8); g.fillText('horizon', w - L - 24, h - 8);
+  g.fillText('home: the pivot', X(0), h - 8); g.fillText('−1 thumb', X(-0.5), h - 8); g.fillText('+1 thumb', X(0.5), h - 8);
+}
+function drawSlots() {
+  const [g, w, h] = sizeCanvas($('ck')), L = 14, bw = (w - 2 * L) / K, mid = (h - 18) / 2;
+  let top = 1e-9; for (let j = 0; j < K; j++) top = Math.max(top, Math.abs(held[j]));
+  for (let j = 0; j < K; j++) {
+    const v = held[j], bh = v / top * (mid - 6), x = L + j * bw;
+    g.fillStyle = pending && j === pending.j ? 'rgba(227,195,59,0.9)' : 'rgba(111,168,255,0.65)';
+    g.fillRect(x + 1, v >= 0 ? mid - bh : mid, Math.max(1, bw - 2), Math.abs(bh));
+    g.strokeStyle = '#2a2a36'; g.strokeRect(x + 0.5, 4, bw - 1, h - 22);
+  }
+  g.strokeStyle = 'rgba(236,235,242,0.3)'; g.beginPath(); g.moveTo(L, mid); g.lineTo(w - L, mid); g.stroke();
+  g.fillStyle = '#8a8a9a'; g.font = '11px DM Mono, monospace'; g.textAlign = 'left'; g.fillText('← to the horizon', L, h - 3);
+  g.textAlign = 'right'; g.fillText('to the horizon →', w - L, h - 3);
+  g.textAlign = 'center'; g.fillText('home', w / 2, h - 3);
+}
+function drawWhere() {
+  const [g, w, h] = sizeCanvas($('cw')), L = 14, lo = Math.log10(H_MIN), hi = Math.log10(H_MAX);
+  const X = v => L + (Math.log10(v) - lo) / (hi - lo) * (w - 2 * L);
+  g.strokeStyle = '#2a2a36'; g.beginPath(); g.moveTo(L, 22); g.lineTo(w - L, 22); g.stroke();
+  g.fillStyle = '#8a8a9a'; g.font = '11px DM Mono, monospace'; g.textAlign = 'center';
+  for (let e = lo; e <= hi; e += 3) { g.fillText(`10${sup(e)}`, X(10 ** e), 46); g.fillRect(X(10 ** e) - 0.5, 18, 1, 8); }
+  g.fillStyle = 'rgba(227,195,59,0.55)'; record.forEach(r => { g.beginPath(); g.arc(X(r.H), 22, 2.5, 0, 7); g.fill(); });
+  g.fillStyle = '#6fa8ff'; g.beginPath(); g.arc(X(H), 22, 5, 0, 7); g.fill();
+}
+const sup = e => String(e).replace(/-/g, '⁻').replace(/\d/g, d => '⁰¹²³⁴⁵⁶⁷⁸⁹'[d]);
+const fmt = v => Math.abs(v) >= 1e4 || (Math.abs(v) < 1e-3 && v !== 0) ? v.toExponential(3) : v.toFixed(4);
+function drawText() {
+  const k = Math.log2(K);
+  const phase = pending ? `the write: slot ${pending.j} kept (${pending.j.toString(2).padStart(k, '0')})` :
+    anim ? 'the handover: the next read laid on the kept slot' : `the read: the whole stream held in ${K} slots`;
+  $('phase').textContent = `act ${acts + (pending ? 1 : 0)} · ${phase}`;
+  $('say').textContent = `Each act holds the whole stream, both ways to the horizon, in K = ${K} slots: ${K} shares of the paint, ` +
+    `${k} bits a write. The read's work an act: ${K} edges, scaled by the thumb and moved by the pivot; nothing else.\n` +
+    `Counted: ${acts} act${acts === 1 ? '' : 's'}, ${acts * k} bits written. The stream: no end, nothing in it counted.\n` +
+    `The pivot is at ${fmt(p)} thumbs from where the browse began; the thumb is ${fmt(H)} of the first.`;
+  $('record').textContent = 'the record of writes, the browse\'s address (newest first)\n' + record.slice(-40).reverse()
+    .map(r => `act ${String(r.act).padStart(3)}   slot ${String(r.j).padStart(2)} of ${K}  (${r.bits})   pivot ${fmt(r.p).padStart(11)}   thumb ${fmt(r.H)}`).join('\n');
+}
+function draw() { drawStage(); drawSlots(); drawWhere(); drawText(); }
+
+// ── RUNNING ──
+function frame(now) {
+  const dt = lastT ? Math.min(0.1, (now - lastT) / 1000) : 0; lastT = now;
+  let changed = false;
+  if (pending && now - pending.t0 > PICK_MS) { handover(pending.j); pending = null; changed = true; }
+  else if (pending) changed = true;
+  if (anim) {
+    const f = Math.min(1, (now - anim.t0) / MOVE_MS), e = f * f * (3 - 2 * f);
+    p = anim.p0 + (anim.p1 - anim.p0) * e; H = Math.exp(anim.l0 + (anim.l1 - anim.l0) * e);
+    if (f >= 1) { p = anim.p1; H = Math.exp(anim.l1); anim = null; lastAct = now; }
+    read(); changed = true;
+  } else if ($('flow').checked) { p += 0.25 * H * dt; read(); changed = true; }
+  if (running && !anim && !pending && now - lastAct > ACT_MS) { const j = pick(); if (j >= 0) { write(j); changed = true; } else lastAct = now; }
+  if (changed) draw();
+  requestAnimationFrame(frame);
+}
+function act() { const j = pick(); if (j >= 0) write(j); }
+$('run').onclick = () => { running = !running; $('run').textContent = running ? 'pause' : 'run'; };
+$('act').onclick = act;
+$('home').onclick = reset; $('K').onchange = reset;
+function tapSlotFromX(cv, ev, fromStage) {
+  if ($('play').value !== 'you' || anim || pending) return;
+  const r = cv.getBoundingClientRect(), L = 14, x = ev.clientX - r.left;
+  let j;
+  if (fromStage) { const u = Math.max(-0.9999999, Math.min(0.9999999, (x - L) / (r.width - 2 * L) * 2 - 1)), s = S(u);
+    for (j = 0; j < K - 1; j++) if (s < slotSlopes(j)[1]) break; }
+  else j = Math.max(0, Math.min(K - 1, Math.floor((x - L) / ((r.width - 2 * L) / K))));
+  write(j);
+}
+$('cs').addEventListener('pointerup', ev => tapSlotFromX($('cs'), ev, true));
+$('ck').addEventListener('pointerup', ev => tapSlotFromX($('ck'), ev, false));
+addEventListener('resize', draw);
+const q = new URLSearchParams(location.search);
+if (['4', '8', '16', '32'].includes(q.get('K'))) $('K').value = q.get('K');
+if (['you', 'bright', 'dim', 'any'].includes(q.get('play'))) $('play').value = q.get('play');
+if (q.get('flow') === '1') $('flow').checked = true;
+window.__browse = { write, act, read, state: () => ({ p, H, K, acts, kept, held: [...held], record }) };
+reset();
+if (q.get('run') === '1') $('run').click();
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
