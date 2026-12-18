@@ -1641,6 +1641,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
   must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
   next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- `plans/kdt-plan.md` and `runs/kdt/` (KDT, 18 Dec 2026; Tom: "yes, plan the data test"): the plan for KFM on
+  measured data, one relation per class (tides, Cs-134/Cs-137 decay, GPS places), predictions, kills and bands
+  (`runs/kdt/bands.py`, `bands.txt`, no data read). Not yet run. SPN "KDT plan".
 - `plans/kfm-plan.md` and `runs/kfm/` (KFM, 18 Dec 2026; Tom: "what I want to do is apply cautchy to relations other
   than geometry", then "yes"): exact mathematics, sympy, two runs. A relation's share keeps the weight 1/Q(1, s), Q the
   quadratic form its recombination keeps: definite the Cauchy at the eigenvalue, a square an even law, two lines flat in a
