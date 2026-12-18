@@ -206,3 +206,109 @@ decay whose rate no tick changes; the window as how near a paint is to that) is 
   as it stands.
 
 ## Runs
+
+### Run 1 (18 Dec 2026; exact part `python3 runs/zno/zno.py`, output `runs/zno/run1.txt`, 1,534 s; data part `python3 -I runs/zno/zno_data.py <Fischer's figures> <Wang's Fig3.pdf>`, output `runs/zno/run1-data.txt`; each the first and only attempt)
+
+**Killed: Z3, Z4's plateau (its sign clause), Z4's window (its upper edge), D2 (its band and its sign clause).** The
+rest held.
+
+- **Z1 held.** With no write, 1,024 compositions of the slope 1/1024 in integers (two of 10,240 bits) give a loss of
+  0.708073129216, the writer's cos²(1024·arctan(1/1024)) to 6·10⁻⁴². With a slot kept every tick the loss over the
+  same stretch is 9.7609·10⁻⁴ at the finest tick, and 1.999025, 1.998053, 1.996117, 1.992278 times the last at k = 1
+  to 4 (1.740 at k = 10, one tick): smaller at every finer tick.
+- **Z2 held.** The leapfrog's invariant x²(1 − h²/4) + v² is exact in fractions at every tick; the distance from
+  (cos 1, −sin 1) is 8.56·10⁻⁸ at h = 1/1024 and 4.00000, 4.00000, 4.00002, 4.00007 times the last at k = 1 to 4;
+  θ_h/h − 1 over h²/24 is 1.000000 to 1.000027 for h ≤ 1/64.
+- **Z3 killed.** At h = 0.001 the quadrature gave P = 0.99899267 against e⁻⁰·⁰⁰¹ = 0.99900050, rate/Γ − 1 = 0.0078;
+  at h = 0.01, 0.1, 1, 10 and 30 it gave 7·10⁻¹⁷, 10⁻⁴⁰, 0, 0 and 8·10⁻⁴⁰. The closed form is not in doubt, so this
+  is very likely the script's quadrature: at h = 0.001 the cosine's half period is 3,142 wide and the peak half a
+  unit, inside the oscillatory rule's first panel. Not shown by this run; run 2 below asks it.
+- **Z4, the decomposition, held.** The pole and the fall down the imaginary axis against plain quadrature along the
+  real axis: 10⁻¹⁶ to 6·10⁻⁸ at t = 0.3 and 1 on the five sets; set S's declared rates reproduced to their four
+  figures. The sets' numbers: spread ΔE 22.201, 85.529, 7.0171, 70.209 (A to D); ln|Z|² 0.0034551, −0.012490,
+  0.035166, 0.00034488.
+- **Z4, short ticks, held.** rate/(h·ΔE²) at h = 0.01/Λ: 0.999971, 0.999932, 0.999971, 0.999971.
+- **Z4, the plateau: the 2% band held, the sign clause was killed.** (Γ − rate)·h over ln|Z|² at h = 1, 3, 10: A
+  0.9986, 0.9995, 1.0008; B 1.000001, 0.999999, 1.000002; D 1.00001, 1.00002, 1.00006 (reported: C 1.019, 0.982,
+  0.873; S 0.993, 1.004, 0.982). But ln|Z|² is negative on set B (p = 3/2), so there the plateau's rate is above Γ:
+  the prediction "ln|Z|² positive on every set" was wrong, and with it the plan's sentence that a keeping cycle on
+  the plateau slows the decay. On B the cycle hastens the decay at every tick from 2·10⁻⁴ lifetimes to the
+  crossover, by up to 4.75 times at h = 0.0015.
+- **Z4, long ticks, held.** t_L = 37.63, 55.20, 24.88, 49.99 (predicted 38, 55.5, 25, 50); P·t^(2(p+1)) over
+  (c₀Γ(p + 1))² at t_L + 20: 1.00003, 1.00009, 1.00014, 1.00009; slope of ln P in ln t −2.985, −4.999, −2.992, −3.005.
+- **Z4, the window: killed on its upper edge.** The lower edge is 3.5275, 0.34674, 0.034602 lifetimes on C, A, D:
+  1.0031, 1.0036, 1.0033 times 100·ln|Z|² (on B, 1.24904 = 100·|ln|Z|²|), and the guess held alone (3.5, 0.35,
+  0.035). The window widens along C, A, D at both edges. But the last tick up to which every phase is within 1% is
+  19.00, 33.55, 46.60, 51.85 (C, A, D, B), 5.9, 4.1, 3.4 and 3.3 below t_L, outside the 3 predicted: near the top the
+  pole and the background beat at E₀ and the rate leaves the 1% band while the background is still about a
+  hundredth of the pole. The last tick at which any phase is within 1% is 26.55, 39.35, 51.75, 57.05, within 3 of
+  t_L. (Foreseen on paper after the plan was merged and before the run; the plan was not changed.)
+- **Z4, reported.** The largest rate over Γ below the crossover: A 1.0022 (h = 30.2), B 4.7514 (h = 0.0015), D
+  1.00035 (h = 45.0); C 0.9986 on the grid, though 1.0106 at h = 20, just past the grid's end.
+- **Z5 held.** 1,000 seeded spectra: no violation of the bound, no zero of |a| below (π/2)/max(E, σ) (smallest |a|
+  met 0.0087); the pair in equal parts reaches 3·10⁻⁴¹ at (π/2)/E, and the corner, a kept weight of ½, at half that.
+- **D1 held** (not blind for the time). Wang et al.'s Fig. 3 gives the Ramsey contrast at 8, 16, 40, 120, 240, 480
+  and 960 s; for the four superposition states at 960 s it is 0.8158 (error bar 0.7642 to 0.8708). So the mean
+  interval of keeping writes at a steady chance is at least 4,715 s, and a fixed interval at least 5,211 s (3,570 s
+  and 4,072 s from the bar's low end): 9.4·10⁴ times the double pulsar's 0.05 s. A misstatement in D1 above: "the
+  fraction of runs unwritten at time t at most the measured contrast" should read *at least*; the two bounds as
+  written are the ones that follow. The paper holds the pair with decoupling pulses throughout; a write that left
+  the pair at an end would still cost the fringe.
+- **D2 killed**, on two of its three clauses. The points were recovered from the e-print's figures, which are
+  drawings (every symbol and error bar a number in the file); nothing was fitted. Each series is divided by its own
+  point at t = 0 where the figure does not draw it from 1 (Figs. 4 and 5), a choice made on seeing the figures.
+  - *The side held.* The series interrupted every 1 μs (Fig. 3) lies above the uninterrupted curve at all six points
+    past the first tick; the series interrupted every 5 μs lies below it at all 15 (Fig. 4) and at 11 of 12 where
+    the interruption is 50 or 60 μs (Fig. 5).
+  - *The band was killed.* Fig. 3: all 7 points inside, measured over predicted 0.997 to 1.091. Fig. 4: 17 of 20
+    inside; the last three, at 18 to 20 μs, are 18%, 23% and 28% above the formula. Fig. 5: with the interruption 50
+    and 60 μs, 9 and 8 of 17 inside, the rest 16% to 56% above; with 30, 20 and 10 μs, which the paper calls
+    incomplete measurements (shorter than the Bloch period, 30 μs), 6 of 17, 6 of 30 and 6 of 30, the 10 μs series
+    following the uninterrupted curve. In every series the measured survival falls short of the formula's fall by a
+    share that grows with the number of ticks: the measured decay is hastened or slowed in the formula's direction,
+    by less than a complete restart at each tick would give.
+  - *The sign by the late rate was killed.* For Fig. 3 the rate at the tick, 0.0587 per μs, is above the
+    uninterrupted curve's late rate, 0.040 per μs (0.042 over its last third), so the plan's criterion says
+    "hastens", and the series lies above the curve. The formula itself, P_free(h)ⁿ against P_free(n·h), has the
+    side right: the uninterrupted curve drops steeply between 1 and 5 μs, and its late line meets t = 0 at
+    ln P = −0.22. The criterion left that out. It is the same oversight as Z4's sign clause: late, the curve is
+    |Z|²·e^(−Γt), and |Z|² need not be above 1. Carried on, the formula's line for Fig. 3 would cross below the
+    uninterrupted curve near 12 μs; the series stops at 5.5 μs.
+  - The paper's own analysis: it compares Fig. 3 with a simulation of the Schrödinger equation with no adjustable
+    parameter, and says the measured Zeno series decays faster than the simulation, which it puts down to an
+    under-estimate of the tunnelling time; it does not compare with P_free(h)ⁿ. Its times in Fig. 3 are corrected
+    for the apparatus's response (the 1 μs point is plotted at 0.774 μs), and the tick was taken as plotted.
+- **D3**, reported. The adding tick's ceilings: 2.4 s and 0.05 s (TCK). The keeping tick's floor on one pair: 4,715
+  s. Z5's floor: half a period for a pair in equal parts, 9.8·10⁻¹⁶ s a sodium D line apart and 4.0·10⁻¹¹ s for the
+  ion's hyperfine pair; for the double pulsar's orbit (binding energy 2.5·10⁴¹ J) 6.6·10⁻⁷⁶ s, 74 powers of ten
+  under its ceiling. Norman et al. and Rothe et al. as the search summarized them; neither paper was read.
+
+Sources: Fischer, Gutiérrez-Medina and Raizen, arXiv quant-ph/0104035, e-print source sha256 `ed00268c…44ef22`
+(above); `Figure3.eps` `3e1a57b3099904696771095d86ce32f6ed4e548e169ac567b98f2318491e7f86`, `Figure4.eps`
+`01b2ec558d02d460f991eb472e36207ce7b6d50a22c6f344dfc3c9d6a462b278`, `Figure5.eps`
+`e75293f219693bc9c46a803d82347b7275868d80a3952535af20c07ebd3b8778`. Wang et al., arXiv 2008.00251, e-print source
+sha256 `927b7dbae7dc32fb9e2f6db308a0cc83b51ff1475bc8cde0549b4590bab5974a`; `Fig3.pdf`
+`eb357778b61451989dc277e6c1d25dd2ecb179ddbcec4617481f79a8e36d27e9`. arXiv's licence; the files are not committed,
+the recovered points are printed whole in `run1-data.txt`.
+
+What run 1 shows: a write that keeps a slot and a write that adds an amount go to different limits as the tick
+shrinks (Z1, Z2), so the hypothesis's limit clause holds for the adding write and not for the keeping one. On a decay
+the keeping cycle's rate depends on its tick everywhere but on a window, whose lower edge is 100·|ln|Z|²| lifetimes
+at 1%; inside the window the rate is Γ − ln|Z|²/h, on either side of Γ. One pair of an ion's states has gone 960 s
+with at least 0.82 of its runs unwritten. Where the tick was turned by hand, the decay moved to the side the
+formula gives and by less than it gives.
+
+What it does not show: that the exponential is the tick-indifferent case by quadrature (Z3, run 2); that the
+experiment's interruption is a keeping write (it is a stretch of slower acceleration, and falls short of a complete
+restart); anything about whether a decay is written at all.
+
+### Run 2, the prediction (written before `runs/zno/zno2.py` is run)
+
+**Z3 again.** The same integral, the same six ticks, the same band. The one change is to the quadrature: where the
+cosine's half period π/h is wider than the peak (h below about 3 lifetimes), that first half period is integrated in
+pieces, with breakpoints at ½, 2, 8, … lifetimes⁻¹, and the oscillatory rule is given only the tail past it.
+- |rate(h)/Γ − 1| < 10⁻¹⁰ at h = 0.001, 0.01, 0.1, 1, 10 and 30.
+- **Kill KZ3b:** any tick outside. A kill here would say run 1's fault was not the first panel, and Z3 would stay
+  killed with its cause unknown.
+
+Nothing else is run again: Z4's two kills and D2's are wrong predictions, not faults, and stand as recorded.
