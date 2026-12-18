@@ -10056,6 +10056,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   quartiles 0.5915, 1.6907 and 0.5906, 1.7130 against 0.5906, 1.6946; KS 0.006 and 0.005), the turn's Cauchy absent (KS
   0.091). B2, one turn seen twice: M2 at Seattle and at Charleston over Boston is the Cauchy at the z named from 2024 (within
   0.007; KS 0.004 and 0.002). The law follows the anchoring, not the instrument count (R1692, R1693).
+- **BKT in the papers** (18 Dec 2026; Tom: "yes, write it into the papers"). *Reads and Writes* §12 gains "Buckets, and
+  one turn seen twice" after KDT's paragraph; "find the z" counts four passes on h and v and one failure predicted and
+  found; the open item "find the z predicted to fail" is met and removed. The physics paper §9 gains the BKT account after
+  KDT's, with BKT in its open list and its code-and-data list.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

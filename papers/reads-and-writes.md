@@ -1180,6 +1180,18 @@ amplitude, so the triaxial ellipse named beforehand does not show at that size. 
 gives its tangent the Cauchy, and the tide and the wobble are classical. It shows the turn's weight where two parts are
 anchored and turned (R1693) in two more kinds of stuff, with no parameter. Physics §9.
 
+**Buckets, and one turn seen twice** (BKT). The same gauges, one year further back (2023), read by the same method, with
+only the anchoring changed. Two tidal constituents at one station, M2 (twice a day) and K1 (once a day), are each an
+oscillation of their own, nothing turning one into the other: buckets (R1692). Their heights' ratio was predicted the
+ratio of two independent sines, |s| over its median with quartiles 0.5906 and 1.6946, not the turn's 0.4142 and 2.4142;
+at Seattle and Los Angeles it is 0.5915, 1.6907 and 0.5906, 1.7130, the Cauchy absent (0.091 from it in Kolmogorov
+distance, 0.005 to 0.006 from the buckets' law). M2 at two stations a continent apart is two instruments, each had alone,
+as LIGO's two detectors are; but one phase drives both, so they are two components of one turned vector, h and v
+(R1693), and their ratio was predicted the Cauchy at z = (b/a)e^{iφ}, b/a and the lag φ taken from 2024. Seattle over
+Boston and Charleston over Boston meet it to within 0.007 (−0.116 − 0.761i, −0.094 − 0.550i). What decides the law is
+what turns what, not how many instruments read it. A reproduction in its pieces (the ratio of independent arcsine laws,
+a Möbius map carrying a Cauchy to a Cauchy, tidal harmonic constants); the sort is what was tested. Physics §9.
+
 **The same law in other roles** (physics §12.3). On Gaia DR3 (GSC, 168,766 stars to G 8.95, 4,000 foci), the pooled near
 share is within 0.42% of the stage's third whatever the paint, while each focus reads the paint (54 times the even sky's
 spread; 0.366 at |b| < 10°, 0.180 beyond 60°). In line widths (VGT, CO₂ by cavity ring-down, CO and CH₄ by FTS),
@@ -1233,8 +1245,9 @@ where it was tried, the turn named from the apparatus before the data each time:
 noise
 at 1–4 Hz (LIGO's ratio of two detectors, counted here before, is buckets, R1692; SMN, the direction of horizontal motion Cauchy at the second moments' z at 8 of 9 station-weeks, unmoved by
 loudness, while the amounts carry kurtosis in the thousands), a tide's height and rate (z = i, named from the forcing's
-kept form; KDT, six coasts) and the pole's two coordinates in the Chandler wobble (z = i, from the free nutation; KDT),
-and four refusals, where no turn could be named and no
+kept form; KDT, six coasts), the pole's two coordinates in the Chandler wobble (z = i, from the free nutation; KDT)
+and one tidal constituent at two stations (z from the year before; BKT); one failure predicted and found, two
+constituents at one station, buckets, whose ratio is two independent sines' and not the Cauchy (BKT); and four refusals, where no turn could be named and no
 Cauchy
 was claimed: seed dispersal (Clark's 2Dt with p = ½ predicted, the median p 0.10 on Bullock et al. 2017; physics §11),
 the
@@ -1899,8 +1912,6 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
 - *What sets K for a thing*, and what holds a write (R1659, R1664).
 - *How things aggregate*, faces cancelling or giving a collective face: physics, no mechanism proposed (R1671).
 - *A test of the first kind*: a different number for the same question, the data choosing. None yet.
-- *"Find the z" predicted to fail*: a pair the catalog calls buckets (two stations' heights, two isotopes' counts), its law
-  written first and the turn's predicted absent (§12; the third pass on h and v was KDT's, chosen beforehand).
 - *Joinings with no gap.* Orders (R792) and maps between reads (R825, R826) are different structures: an order has no
   cycle,
   a map has an inverse and can cycle, and two quarter turns of space joined in the two orders land 120° apart. That the
