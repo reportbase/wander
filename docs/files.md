@@ -2081,3 +2081,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   paints" (file name kept), with an HTT section; *Reads and Writes* §15's HTS–HTT passage retitled "The cutoff paints,
   the Cauchy culls"; the essays' README row and `essays.html` card rewritten; a dated "reading restated" note at the
   foot of the HTS and HTT plans and in the runs file; the rule line in CLAUDE.md. No number changed.
+
+18 Dec 2026, essay 45 (`papers/essays/45-a-third-party.md`, Tom: "write an essay on what htt taught"): HTT told in
+  R1687's terms, opening on a recipe in whole cups; the second half of essay 44. Listed in the essays' README and
+  `essays.html`; SPN records it as "Essay 45".
