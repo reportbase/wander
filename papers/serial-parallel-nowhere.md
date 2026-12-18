@@ -10098,6 +10098,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **Essay 47** (18 Dec 2026; Tom: "yes, write essay 46"; 46 was taken the same day by *The fold that ends*):
   `papers/essays/47-the-leftover.md`, *The leftover: what the curve taught*, CRV runs 1 to 4 told as one account, with
   its card on `essays.html` and a row in the essays' README.
+- **THP planned** (18 Dec 2026; Tom, asked "Shall I plan the boost run that reproduces Thomas's ½?": "yes"):
+  `plans/thp-plan.md`, predictions and kills written before any script, the code checked free. Under R1696 a route
+  comparison (group D of `plans/stage-audit.md`): Thomas's ½ by the single vantage's route (boosts held as projective
+  pairs [[1, p], [p̄, 1]] at rational half-slopes, the leftover the pair 1 + q p̄, Ungar's gyration) against the double
+  vantage's (rapidities, tanh, angles summed); predicted exact in slopes, tan(Ω/2)/t = (1 − γ)/(1 + γt²), the angle ratio
+  reaching 1 − γ only as t → 0 (departure −γ(1 + γ)t²/3), (γ − 1)/β² = γ²/(γ + 1) → ½; the cycle of 1,000 steps kept
+  exactly as a pair at a price in bits growing linearly. The boost is not a relation space (R1692): the read's machinery on
+  a play. Known beforehand: TWG runs 1 to 3, CRV run 2, Thomas 1926. Not run until Tom asks.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
