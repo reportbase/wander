@@ -2010,3 +2010,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   their text is in `papers/archive/rw/` as the `-record-2` files, and section numbers cited before this day are the
   records'. The notes above that name these files describe them as they stood. Links moved in `essays.html`, `boost-
   sky.html` and `demos.html`.
+
+  18 Dec 2026, `plans/hts-plan.md` and `runs/hts/` (Tom: "yes, write the plan"): HTS, the height sets the law on
+  slopes; plan, predictions H1–H6, kills and bands (`bands.py`, `bands.txt`) written, not yet run. The run is to be
+  `runs/hts/hts.py`.

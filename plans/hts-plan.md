@@ -1,0 +1,126 @@
+# HTS: the height sets the law on slopes
+
+*Plan, predictions and kills written 18 December 2026, before the run's script (Claude; Tom: "I wonder if the relation
+space reading makes the number theory snap into place", then "yes, write the plan"). The code was checked free first
+(no `plans/hts-plan.md`, no `runs/hts/`, no HTS in SPN or the physics paper). The bands and the exchange height's
+predicted quartiles were computed from the laws and the area alone, no lattice point counted (`runs/hts/bands.py`,
+`bands.txt`, sha256 `b6c008cbbdd45aa5…`, R1668). Nothing above the "Runs" line is edited after a run.*
+
+*Declared beforehand, so the predictions are read fairly:* a quick check in the session that proposed this plan (not
+recorded as a run) counted the coprime pairs up to about 1,500 under three heights and saw their quartiles of b/a:
+0.3336, 1, 2.9973 (by the sum), 0.4142, 1, 2.4142 (by the Euclidean norm), 0.5002, 1, 1.9993 (by the larger). H2's
+quartiles are therefore not blind. The exchange height (H4), the rates, the comparison of all pairs with coprime ones
+(H3) and the evenness against chance (H5) were not looked at.
+
+## The question
+
+A relation space has no size (R1673, R1681), and in number theory removing the size is reducing a pair of integers to
+lowest terms: (a, b) with gcd 1, read as the slope s = b/a, a point of the rational projective line. That line is the
+relation space of counts. Counting its points needs a size for each pair, a height, and the height is a declaration
+(R1607, R1613). The question: does the height alone set the law the slopes carry, and are the laws the series met on
+data (FWD: the turn's, the sum share's, the line's) the same relation space under three declarations, with R1618's
+four ways two parts stand against a whole (the chord a + b, the arc a² + b², the square max(a, b), the exchange a · b)
+as the four heights?
+
+## Worked out before the run
+
+- **The law from a norm.** Count pairs with ‖(a, b)‖ ≤ N for a norm ‖·‖. The pairs in a thin wedge of slopes
+  [s, s + ds] fill the part of the unit ball's dilate in it, so their share tends to the wedge's area,
+  ½ N² ds/‖(1, s)‖², for all pairs and for coprime pairs alike (the coprime share 6/π² is the same in every wedge of
+  positive width). So on s > 0 the law is c · ds/‖(1, s)‖²:
+  - the chord, |a| + |b|: ds/(1 + s)², h = 1/(1 + s) uniform: **the sum share**, quartiles 1/3, 1, 3;
+  - the arc, √(a² + b²): ds/(1 + s²) · (2/π): **the turn, the half-Cauchy**, quartiles tan(π/8) = 0.414214, 1,
+    tan(3π/8) = 2.414214;
+  - the square, max(|a|, |b|): ds on [0, 1] and ds/s² beyond, each half: **the line**, quartiles 1/2, 1, 2.
+- **The exchange is not a norm.** {a, b ≥ 1, ab ≤ N} is no dilate of a bounded ball: the wedge's area is
+  N ds/(2s), the ray's Haar measure dx/x, with no total. Slopes run from 1/N to N, ln s even on (−ln N, ln N), and
+  there is no limit law: the quartiles of ln s / ln N tend to ±½ only slowly, from the area at each N (`bands.txt`):
+  ±0.4464, ±0.4567, ±0.4639, ±0.4690 at N = 10⁴, 10⁵, 10⁶, 10⁷. The coprime pairs with ab ≤ N number Σ_{n≤N} 2^{ω(n)}
+  = (6/π²) N ln N + c N + O(√N log N), c = (6/π²)(2γ − 1 − 2ζ′(2)/ζ(2)) ≈ 0.787 (classical): N ln N, not N².
+- **The corner is exact at every N.** Every height here is symmetric in a and b, so swapping them (the exchange
+  s ↔ 1/s) pairs the slopes below 1 with those above, the only fixed point the corner (1, 1): the median is exactly 1 in
+  every finite count, for every height, before any law is reached. The median needs no height; the quartiles do. This
+  is the series' "median at the corner whatever the weight" (R1675) in integers.
+- **Edges.** The chord's and the square's K equal slots have rational edges (h = j/K; s = 2j/K and K/(2K − 2j)), so a
+  slope is placed in its slot by integer comparisons, exactly. The arc's edges tan(jπ/2K) are irrational (Niven: no
+  rational slope but 0 and 1 on an edge), so placed in float64 and every slope within 10⁻⁹ of an edge placed again at
+  50 digits. The exchange's slots are the area law's at that N, edges by bisection in float64.
+
+## Known beforehand
+
+- That the law of rational points of bounded height on the projective line is set by the height: Peyre (1995),
+  equidistribution with respect to the measure the adelic metric defines (here the archimedean norm), in the setting of
+  Manin's conjecture (Franke, Manin and Tschinkel 1989; Batyrev and Manin 1990); on the line it is elementary lattice
+  counting in a star body. The general fact this plan tests is therefore classical, and the run is a reproduction.
+- The Farey sequence's evenness (Franel 1924, Landau 1924; the chord's case), the circle problem's error (Gauss), the
+  divisor-type sum Σ 2^{ω(n)} (Mertens 1874), Niven (1956).
+- The series': FWD and ISO (the three laws on LIGO and KiDS), R1618 (the four forms), CBU run 6 (rational edges only at
+  home and the corner), GPD to TRC (the dial on Gaussian and other primes, more even than chance, the sieve's floor).
+
+## The route
+
+- `runs/hts/hts.py`, numpy in chunks: every pair a, b ≥ 1 under each height, kept or not by gcd = 1.
+  - Norms (chord, arc, square): N = 10², 10³, 10⁴ (at 10⁴ about 6·10⁷ coprime pairs by the square).
+  - Exchange: N = 10⁴, 10⁵, 10⁶, 10⁷ (at 10⁷ about 1.1·10⁸ coprime pairs).
+- For each height and N, coprime and all pairs: the count; the quartiles of s; the median's two sides counted; the
+  Kolmogorov distance to the law (the norms) or to the area law at that N (the exchange); the counts in K = 16, 64,
+  256, 1,024 equal slots of the law, Var/mean.
+
+## The bands (from `bands.txt`)
+
+The control: whole samples of independent draws from the law, counted in its own equal slots (2,000 samples; the law's
+shape drops out). 2.5% points of Var/mean, the same at n = 10⁶ and 10⁷ to within the samples' spread:
+
+| K | 16 | 64 | 256 | 1,024 |
+| --- | --- | --- | --- | --- |
+| 2.5% point (n = 10⁶ / 10⁷) | 0.405 / 0.413 | 0.692 / 0.685 | 0.838 / 0.831 | 0.915 / 0.914 |
+| 97.5% point (n = 10⁶ / 10⁷) | 1.774 / 1.786 | 1.364 / 1.364 | 1.185 / 1.181 | 1.086 / 1.087 |
+
+## Predictions
+
+- **H1 (the corner, exact).** For every height, every N, coprime and all: the slopes below 1 and above 1 equal in
+  number, the corner (1, 1) the only pair at s = 1 among the coprime.
+- **H2 (three norms, three laws).** At N = 10⁴ the coprime quartiles of s lie within 10⁻³ (relative) of the law's: the
+  chord 1/3 and 3, the arc 0.414214 and 2.414214, the square 1/2 and 2; and each Kolmogorov distance falls at each
+  tenfold step of N.
+- **H3 (lowest terms changes nothing).** For each norm and N, all pairs and coprime pairs carry the same law: the
+  Kolmogorov distance between them falls at each tenfold step and is below 10⁻³ at N = 10⁴.
+- **H4 (the exchange, no total).** The median exactly 1 (H1); the coprime quartiles of ln s / ln N within 0.02 of the
+  area's (±0.4464 to ±0.4690) at every N, and moving toward ±½ at each step; the coprime count within 1% of
+  (6/π²) N ln N + 0.787 N at N = 10⁶ and 10⁷.
+- **H5 (more even than chance, the norms).** For the three norms, coprime pairs, Var/mean below the control's 2.5% point
+  at every K and at N = 10³ and 10⁴.
+- **H6 (the exchange, uneven against its area).** For the exchange, coprime pairs, Var/mean above the control's 97.5%
+  point at K = 256 at N = 10⁶ and 10⁷: near the axes every pair (1, b) is coprime, against 6/π² in the bulk, so the
+  area law under-counts the extreme slots. Reasoned, not computed.
+
+**Reported, not predicted:** the rate each Kolmogorov distance falls (against 1/N and (log N)/N); the arc's Var/mean
+beside GPD's floor (0.84 of chance for Gaussian primes), to see how much of that floor is the primes' and how much the
+lattice's; the slots farthest from even; the time.
+
+## Kills
+
+- **HK1:** a count below 1 differing from the count above, or a second coprime pair at s = 1.
+- **HK2:** a quartile outside 10⁻³ at N = 10⁴, or a Kolmogorov distance not falling at a step.
+- **HK3:** the coprime and all-pairs distance not falling, or at or above 10⁻³ at N = 10⁴.
+- **HK4:** an exchange quartile more than 0.02 from the area's, or not moving toward ±½, or the count more than 1% off
+  the two-term form.
+- **HK5:** Var/mean at or above the control's 2.5% point for a norm at any K and N named.
+- **HK6:** the exchange's Var/mean at or below the 97.5% point at K = 256 at N = 10⁶ or 10⁷.
+
+## The search
+
+Beside the run, a search (stated as searched, not as a survey, R1530): whether the reading this plan tests is stated
+anywhere as one fact, that the norms ℓ1, ℓ2 and ℓ∞ on pairs of integers give the uniform share, the Cauchy and the
+line law on their ratio, and that the product, being no norm, gives the ray's Haar measure with no total. Peyre's
+theorem gives each case; what would be the series' is the reading: the four heights are R1618's four ways two parts
+stand against a whole, the three laws FWD's, and the median at the corner exact before any height is declared.
+
+## What it would show
+
+A reproduction whichever way it falls (Peyre; Franel and Landau; Mertens). If H1 to H4 hold: one relation space of
+counts, the rational slopes, carries the series' three laws under three declared sizes and the ray's Haar under the
+fourth, the median exact at the corner under all four. The law on a relation space is then the declaration's, never
+the relation space's, here in integers, as FWD found on data. It would not say anything about where the primes are.
+
+## Runs
