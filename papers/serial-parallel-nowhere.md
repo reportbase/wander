@@ -10045,6 +10045,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   arithmetic (R1607), and a heat, a total and a whole bit a pass come together only for the doubling of the two; the
   four paints of HTS are four folds' kept laws. No new rule. *Reads and Writes* §15 ("The fold that ends on a
   fraction"), clauses in §3 and §11, eight references; the runs file §75.
+- **Essay 46** (18 Dec 2026; Tom: "write an essay on what euc taught"): `papers/essays/46-the-fold-that-ends.md`, EUC's
+  one run told beside essay 42's doubling, opening on a sheet of paper 7 by 3 with the largest square cut off until a
+  square is left: Euclid's fold ends on every fraction, its kept bits the fraction; Minkowski's ? its chart to binary;
+  its kept law ds/s with no total, so heat drains to the ends; fair bits only under a law with no heat, and a long
+  record; the chord's fold with its factor 2 taken out; the four paints as four folds' kept laws. The reading: Euclid's
+  fold counts, a writer's arithmetic (R1607), and a heat, a total and a whole bit a pass come together only for the
+  doubling; the Cauchy not forced (R1686). The wide bands, the slow asymptotes, the two cited claims, the references
+  from memory and the unsearched assembly are told in the body; the writing paper's repeating word (√2) is worked by
+  hand, not in the run. A reproduction. Listed in the essays' README and `essays.html`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
