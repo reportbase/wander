@@ -9743,6 +9743,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   weight under which a pass yields a whole bit (Parry; Zdunik), the latter in a and b with no chart, Kapur's line statement
   the DHV's (§15 keeps the numbers), as R1683 puts core ideas in Part I. `plans/information-theory.md`'s three "facing"s
   read "relation space" (R1679). No new rule.
+- **The price of a bit as Fisher information** (18 Dec 2026; Tom: "yes, start with the Fisher-information note";
+  `plans/information-theory.md` Part D). No run; checked to 30 digits. The corner's place in u = ln s under the sech law
+  has Fisher information ½; K equal-heat slots hold ½·sinc²(π/2K) (KAL's closed form, 15 digits at K = 2 to 64; 1 −
+  π²/(12K²) for large K). Gathered as one identity: the median's 8/π², BTL's median and mean of ln s (the sech law's
+  variance π²/4 equal to the median's asymptotic variance), BTL and KAL's loops, AUG's dipole (a uniform angle is the Cauchy
+  in slopes, (E∣cos∣)²/E[cos²] = 8/π²); XTL's "about half" is the same computation on an exponential tail, (ln 2)²; CRS's on
+  a power law. The read pays no π; the price carries π² because it is stated against the whole (a total, R1639, R1607),
+  and as a ratio of informations it is chart-free. No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

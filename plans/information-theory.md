@@ -216,3 +216,65 @@ the corner, (s² − 1)/(2s) above) and the corner, s = 1, is rational; nothing 
 - The reading, the two statements as the two vantages' and the third route to the premise, is ours as far as searched;
   it was not searched for beyond this session's grep of the series (no prior use of Kapur, Parry or a measure of maximal
   entropy for the handover; CXB used maximal entropy for chaos, not the stage).
+
+## Part D. The price of a bit as Fisher information
+
+18 Dec 2026 (Tom: "yes, start with the Fisher-information note"). No run; every number below was checked to 30 digits
+with mpmath for this note.
+
+### One identity, already in KAL
+The parameter is where the corner sits: the thumb, a scale on the share s = b/a, or a location in u = ln s. Under the
+Cauchy, u has the hyperbolic secant law, (1/π) sech u (R1643). Its Fisher information about the corner's place is
+
+  I = E[tanh² u] = ½,
+
+the same as the Cauchy's for its centre. A read of K equal-heat slots, edges at s_j = tan(jπ/2K) (written by the DHV;
+fixed from K alone), holds the grouped information
+
+  I_K = (2K²/π²) sin²(π/2K) = ½ · sinc²(π/2K),
+
+since the heat at the edges is sin(jπ/K)/π and the sum of squared differences closes. KAL run 1 derived this (plans/kal-plan.md,
+"a share sinc²(π/2K) of the unsliced ½"). Checked again here: at K = 2, 3, 4, 8, 16, 64 the grouped sum and the closed form
+agree to 15 digits: 0.810569, 0.911891, 0.949641, 0.987215, 0.996791, 0.999799. For large K the share is
+1 − π²/(12K²) + …, the same form as Sheppard's correction for grouping.
+
+### What it gathers
+The series has met the price of a bit in five places and named it differently each time. They are this identity, or the
+same computation on another law:
+
+| Where | What was measured | The identity |
+| --- | --- | --- |
+| The median of a Cauchy sample (§2; classical) | efficiency 8/π² | the K = 2 case: a bit at the corner holds 4f(0)² = 4/π² of the whole's ½ |
+| BTL run 1 | median and mean of ln s equally efficient, 8/π² each | the bit's 8/π²; and the mean of u has variance π²/4, which is exactly the median's asymptotic variance 1/(4f(0)²) under the sech law, so the two tie |
+| BTL run 2, KAL | a K-slot loop's efficiency sinc²(π/2K); at K = 16 as tight as the turn's score | I_K/I |
+| AUG run 1 (Auger dipole) | sign test against Rayleigh, variance ratio 0.80–0.83 against 8/π² | a dipole's phase read from a uniform angle: (E∣cos∣)²/E[cos²] = (2/π)²/(½) = 8/π². A uniform angle is the Cauchy in slopes and the sign at a meridian is the corner's bit, so it is the same identity, not a coincidence |
+| XTL run 1 (a tail's slope) | one bit "about half" the likelihood's information | the same computation on an exponential tail: one bit at the median holds (ln 2)² = 0.4805 of the log-scale's information (checked to 30 digits) |
+| CRS runs 1–3 (a power law's index) | one read 0.69–0.78, a word of three 0.98–0.99, six 1.000; 1 − c/K² | the same computation on a truncated power law; the share depends on the window, so no single number, but the same climb toward 1 as K² |
+
+So "the price of a bit" is one quantity, the share of the relation space's information about the corner's place that a
+read of K slots holds, and under the Cauchy it has a closed form, sinc²(π/2K). Off the Cauchy it is the same computation on
+the paint's law (XTL's exponential, CRS's power law), and its value changes with the law.
+
+### Where π comes in, and why
+- **The read needs none.** Which side of the corner, and which of K slots, are fixed from K alone; the corner and the
+  slots' equality need no total (§3, R1644). The edges are tan(jπ/2K) only in the DHV's writing; in the share they are the
+  corner's preimages under the handover (Part C), rational maps from the corner.
+- **The price carries π², because it is measured against the whole.** sinc²(π/2K) compares what K slots hold with what the
+  whole relation space holds about the corner, I = ½, and "the whole" is a total: normalizing the heat to a law is the
+  completion that brings π in (R1633, R1639). The bit's share 8/π² is a ratio of two such completions. So the price is a
+  DHV number in the precise sense of R1607: it needs the whole to be stated. The read does not pay it; a writer comparing
+  the read with the whole quotes it.
+- **The price is chart-free.** Fisher information about one parameter changes with the parameter's chart, but a ratio of two
+  informations about the same parameter does not. So sinc²(π/2K) is the same in the share, in ln s, on the chord and in the
+  angle: like the total π/2, one number every chart shares, named with π.
+
+### In a and b (for Part I §3, if wanted)
+A read of K equal-heat slots holds the share sinc²(π/2K) of what the whole relation space holds about where the corner
+sits: 8/π² for one bit, 0.95 for two, 0.997 for four, rising as 1 − π²/(12K²). The slots need no total; the share does,
+since it is stated against the whole. KAL derived it; the median's 8/π² (§2), AUG's dipole and BTL's loops are its cases,
+and XTL's and CRS's the same computation on other paints.
+
+### What is not claimed
+- No new mathematics: grouped Fisher information, Sheppard's correction, the sign test's efficiency (Pitman) and the median's
+  8/π² are classical; the closed form for equal-heat Cauchy cells is KAL's, searched there and not found stated.
+- The gathering, five measured prices as one identity under the Cauchy and one computation off it, is the reading.
