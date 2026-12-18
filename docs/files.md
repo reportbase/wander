@@ -1914,3 +1914,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1671, each smallest thing a pair of points (17 Dec 2026; Tom: "yes, record it and update the papers and essays"):
   aggregates cancel or share one face, how not known. CLAUDE.md a first line and R1670's line corrected; part 1's and
   the physics paper's R1670 paragraphs, essay 42 §7's, both summaries; SPN R-list.
+
+  R1672, to exist is to face somewhere (18 Dec 2026; Tom: "yes, record the ruling and update the papers and essays"):
+  CLAUDE.md a first line; part 1 a paragraph before "Geometry is free for everything" and a status row; the physics
+  paper a paragraph before R1669's; essay 42 §7 a paragraph after the one-face paragraph; both summaries; SPN R-list.

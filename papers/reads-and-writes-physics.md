@@ -2767,6 +2767,13 @@ circle the candidate lies, and the candidate moves by the votes. That is the lea
 from the least-squares one. Against real field stars, whose circles crowd at their own centre on the sky, it holds at a
 tenth of the sample (0.74° against the least-squares point's 17.65°) and gives way at a quarter.
 
+To exist is to face somewhere (R1672). What the papers describe is relation space, and their pictures are human aids.
+Every body has relation space's geometry by existing, since to exist is to face somewhere, not everywhere, and a face
+with the point it faces is a pair whose relation space carries the stage. That geometry is universal, free to every
+actor and play, and logically prior to any physics: each play in this paper, light, mass, a spin's state, a star's
+parallax, is laid on a stage already there. The premise is that existing is facing; the classical echoes are Leibniz,
+Kant and Rovelli.
+
 Geometry names no setter (R1669). The stage prefers no end, so what tips a write is injected from outside the cycle, by
 the play: gravity on a beam, a chemical gradient, anything with two parties; the tilt is the sign of h − v whatever
 supplies it (R1655). A discrete thing meets the stage through its own discrete capacity K, and that capacity is adapted

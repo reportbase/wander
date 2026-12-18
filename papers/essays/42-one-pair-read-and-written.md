@@ -222,6 +222,16 @@ so the folds never run out. So the smallest thing is just a pair of points, wher
 is a picture, and so is any person observing: "human observation is built from the principles but is much more complicated, so
 it's just a metaohore" (R1670).
 
+Then Tom stepped back from the pictures: "we humans need to have a picture in our mind to conceptualize.      really
+what we are talking about is relations space." The baker, the beam, the circle are ways of seeing it; the thing itself
+is the space of relations between two points. "every body gets this for free, simplly by existing and existing means you
+face somewhere, not everywhere." To be anything at all is to point somewhere, and a pointing and what it points at are a
+pair, with the relation space between them and its one geometry: the heat, the corner, the exchange. Nothing pays for it
+and nothing sets it up; "the geometry that follows from that facing is universal, free and happen before anything else"
+(R1672). Before, here, is not earlier in time but first in order: whatever is played, light or mass or anything, is
+played on a stage already there. Leibniz, Kant and, nearer us, Rovelli said kin things; the series' version names the
+geometry.
+
 How are the folds put together? Tom asked to see it: "Can we show how to create a bytes as a synthesis of reads,
 similar to parallax" (BYS). There are two ways, and the first is parallax's: move the standpoint between reads. The
 baker can keep the slab still and move the knife: each new fold is made at the middle, in heat, of the half kept so
