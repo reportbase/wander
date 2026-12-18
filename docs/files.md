@@ -65,3 +65,6 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
   its own text for roots and transcendentals; sympy for C0, mpmath as referee for C6), output `runs/crv/run2.txt`. C5
   killed on one halving-factor band at one centre; the rest held. Record in the plan, runs file §74, *Reads and Writes*
   §10, SPN "CRV run 2".
+
+- **CRV run 3** (18 Dec 2026, Tom: "run crv3"): `runs/crv/crv3.py` (run 2's evidence functions to d = 1/4096), output
+  `runs/crv/run3.txt`; nothing killed, the rate d² settled. Plan, runs file §74, *Reads and Writes* §10, SPN "CRV run 3".

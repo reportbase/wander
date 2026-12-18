@@ -9985,6 +9985,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   about a point closes with no 2π; the angle route agrees to 10⁻⁴¹. Off doubled points a corner costs one root (−3√11
   at (1/3, 1/3)), never π. The single vantage finds the curve without V. Plan, runs file §74 and *Reads and Writes* §10.
 - **LIGO errata in the essays** (18 Dec 2026; Tom: "yes", to the LIGO audit's list). Essays 03, 07, 17, 33, 40 and 44 each gain a dated erratum after the passage that calls LIGO's L1/H1 a direction: the two detectors are buckets (R1692), their ratio a Cauchy as two normals' ratio is, and h and v is read in KiDS's shapes (ISO) and ground motion (SMN). Essay 43 already named the two detectors as buckets and needed none. `plans/ligo-audit.md`.
+- **CRV run 3** (18 Dec 2026; Tom: "run crv3"): predictions written first (`plans/crv-plan.md`, Run 3 plan), then
+  `runs/crv/crv3.py`, `run3.txt`. Run 2's triangles, unchanged, to d = 1/4096: halving factors within 4 ± 0.05 in all
+  four cases; |R ∓ 1| 6·10⁻⁸ to 3·10⁻⁶ at the smallest; at (1/5, 1/7) under the turn the factor's distance from 4 halves
+  each step (d³ term, b/a = 6.3, the d² coefficient near home about 1 against 30 at (1/2, 1/3)). Nothing killed. Run 2's
+  kill stands as recorded; the rate is d². Runs file §74, *Reads and Writes* §10.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

@@ -1,7 +1,7 @@
 
 
 
-## 74. The curve found without V (CRV run 2)
+## 74. The curve found without V (CRV runs 2 and 3)
 
 `plans/crv-plan.md` (Run 2), `runs/crv/crv2.py`, `run2.txt`; SPN "CRV run 2". Fractions only in the evidence; sympy for
 the corner's derivation; mpmath at 40 digits as referee.
@@ -14,6 +14,10 @@ the corner's derivation; mpmath at 40 digits as referee.
   area) → 1 (turn) and −1 (boost), within 1.6·10⁻⁵ to 7.3·10⁻⁴ at d = 1/256; at (1/5, 1/7) under the turn the halving
   factor came 4.395, 4.197, 4.098, the first outside the predicted 4 ± 0.25 (a large next-order term near home). The
   leftover equals the tangent of run 1's 2D Cauchy area to 10⁻⁴¹. Off the doubled points a corner costs one root, never π.
+- Run 3 (18 Dec 2026, Tom: "run crv3"): **nothing killed.** Run 2's triangles carried to d = 1/4096: the halving
+  factors within 4 ± 0.05 in all four cases (turn and boost, two centres), |R ∓ 1| 6·10⁻⁸ to 3·10⁻⁶; near home the
+  factor's distance from 4 halves each halving (ratios 2.0018 to 2.0005), the d³ term behind run 2's kill. The rate d²
+  holds; run 2's band was too tight.
 - A reproduction of Gauss–Bonnet, local and additive, by the single vantage's route.
 
 ## 73. The relation creates the curve (CRV run 1)
