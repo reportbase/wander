@@ -221,6 +221,14 @@ doublings about one bit lost a doubling of K past 16 (R1644). When data are coun
 symmetry fixes must be allowed for: 553 KiDS float32 shares sit exactly on the corner, and numpy's tan(π/4) is one unit in
 the last place below 1, where the π-free corner is exact.
 
+**What K slots hold of the whole.** A read of K equal-heat slots holds the share sinc²(π/2K) of what the whole relation space
+holds about where the corner sits (its Fisher information, ½ under the weight): 8/π² for one bit, 0.95 for two, 0.997 for
+four, rising as 1 − π²/(12K²) (KAL's closed form; checked to 15 digits at K = 2 to 64). The slots need no total; the share
+does, since it is stated against the whole, and as a ratio of two informations it is the same in every chart. The median's
+8/π² (§2) is its K = 2 case, and so are the price of a bit met in AUG's dipole and BTL's loops; XTL's and CRS's are the same
+computation on other paints, an exponential tail's (ln 2)² and a power law's, which depends on its window
+(`plans/information-theory.md` Part D).
+
 **The corner is the thumb.** The single vantage gives neither relation a size (§6), and its one reference is the thumb, the
 median (R1580): the corner, a = b, s = 1, is the thumb itself. Half the heat falls where b stands below a and half where it
 stands above, whatever N. The corner has no unit, needs no V = H, and is unmoved by the exchange; and "below or above the

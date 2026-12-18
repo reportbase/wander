@@ -9750,7 +9750,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   variance π²/4 equal to the median's asymptotic variance), BTL and KAL's loops, AUG's dipole (a uniform angle is the Cauchy
   in slopes, (E∣cos∣)²/E[cos²] = 8/π²); XTL's "about half" is the same computation on an exponential tail, (ln 2)²; CRS's on
   a power law. The read pays no π; the price carries π² because it is stated against the whole (a total, R1639, R1607),
-  and as a ratio of informations it is chart-free. No new rule.
+  and as a ratio of informations it is chart-free. No new rule. Carried out 18 Dec 2026 (Tom: "yes"): Part I §3 of *Reads and Writes*, "What K slots hold of the whole".
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
