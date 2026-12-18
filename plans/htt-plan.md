@@ -300,3 +300,7 @@ the misfit, about −2.5·10⁻⁴ at 10⁹, common to both and shrinking, is th
 total ln N + 3γ − 1, and lowest terms enter through the Möbius sum whole. The same principle gives HTS's 2D formulas
 exactly. The principle was found by reading run 1 and held blind at sizes never counted.
 
+*Reading restated, 18 December 2026 (R1687; Tom: "keep in mind that cauchy is a density map, the purpose of which to
+cull n into k"):* where the runs above call the Cauchy the law the length's count tends to, read it as the density map
+every count is laid on, fixed from K; the size declared sets the paint (how the count falls on the map), and the cull at
+K = 2, half each side of the corner, is the map's. No number changes.

@@ -8973,6 +8973,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   symbolically; classical pieces (Klein, Lie, Haar, Knight, McCullagh); the reading the series', not searched beyond the
   series. Corrected the same day: Part I §2's "the most a two-to-one step can" (the tent is two-to-one too) to "among the
   laws the handover keeps".
+- **R1687** (18 Dec 2026; Tom: "keep in mind that cauchy is a density map, the purpose of which to cull n into k", then
+  "yes, reword them.   it's a subtle but important point, cauchy is how discreetness interfaces with the continuous"):
+  the Cauchy is a density map over the relation space (the heat per unit of slope, home to the horizon), and its purpose
+  is to cull N into K; it is how the discrete interfaces with the continuous: the relation space and its map are the
+  continuous side, a count of discrete things (writes, lattice points, data) the other, and the cull, N held in K slots
+  of equal heat fixed from K alone, is where one is held in the other. Never present the Cauchy as one of the laws a
+  count tends to or as a population's distribution: a count is paint laid on the map, and a size declared sets how it
+  falls (HTS, HTT: by length on the map's own edges, by sum toward the ends, by the larger toward the corner); the cull
+  at K = 2, half each side of the corner, is the map's whatever the paint. Restating R1575, R1630, R1675 at the
+  interface; consistent with R1686 (why that map: the weight of relations composed). Essay 44, *Reads and Writes* §15
+  ("The cutoff paints, the Cauchy culls"), the HTS and HTT plans and the runs file reworded the same day; no number
+  changed.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

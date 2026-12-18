@@ -2071,3 +2071,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
 18 Dec 2026, HTT run 2 (`runs/htt/htt2.py`, `run2.txt`; Tom: "run htt run 2"): H8–H11 held blind at 3·10⁸ and 10⁹; the
   plan's Runs section, the runs file §72, SPN and a clause of *Reads and Writes* §15 carry it. `htt.py`'s product()
   gained a `verdicts` switch only.
+
+18 Dec 2026, R1687 (Tom: "keep in mind that cauchy is a density map, the purpose of which to cull n into k"; "cauchy
+  is how discreetness interfaces with the continuous"): essay 44 reworded and retitled "The Cauchy culls, the size
+  paints" (file name kept), with an HTT section; *Reads and Writes* §15's HTS–HTT passage retitled "The cutoff paints,
+  the Cauchy culls"; the essays' README row and `essays.html` card rewritten; a dated "reading restated" note at the
+  foot of the HTS and HTT plans and in the runs file; the rule line in CLAUDE.md. No number changed.
