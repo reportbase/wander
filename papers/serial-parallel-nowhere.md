@@ -8844,6 +8844,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the record of writes, or declared, V = H with π, the DHV's (R1607, R1674); only the Cauchy throttles so cycle after
   cycle (R1649). Refines R1628, R1630, R1653 and R1674. Carried into part 1 ("Throttled to K: N is never read" and its
   status row), the physics paper (beside R1674), essay 42 §7, the essays' summaries and CLAUDE.md.
+- **R1676** (18 Dec 2026; Tom: "the corner is easy to visualize as buckets, it's and they have the same amount of
+  water."; then "yes, record it and update the papers and essays") **The corner pictured in buckets is equal water.** A
+  ratio of 1, a half share each, with no unit: it asks neither bucket's size, so every read has the corner and none
+  needs V = H for it. Equal water, not equal buckets: equal buckets is the DHV's declaration (R1674). The exchange
+  (which bucket is ours) leaves it put; it is the median whatever N (R1675); the chord's weight is greatest there
+  (R1673); it is the K = 2 read's edge (R1644). A picture only (R1672). Refines R1673 and R1674. Carried into part 1
+  ("The corner in buckets: equal water" and its status row), the physics paper (beside R1675), essay 42 §7, the essays'
+  summaries and CLAUDE.md.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

@@ -1941,3 +1941,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   not truncating it; N is never read, only K, coming in only counted or declared. Part 1's "Throttled to K: N is never
   read" with a status row, a paragraph in the physics paper beside R1674's, essay 42 §7, the essays' summaries, a line
   at the head of CLAUDE.md's first group; ruling in SPN.
+
+  18 Dec 2026, R1676 (Tom: "the corner is easy to visualize as buckets, it's and they have the same amount of
+  water."): the corner in buckets is equal water, not equal buckets, needing neither size and no V = H. Part 1's "The
+  corner in buckets: equal water" with a status row, a paragraph in the physics paper beside R1675's, essay 42 §7, the
+  essays' summaries, a line at the head of CLAUDE.md's first group; ruling in SPN.
