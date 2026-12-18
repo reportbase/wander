@@ -1,0 +1,6 @@
+
+product, N = 3e+08  (512 s, 408 squarefree e)
+  all  quartiles of ln(b/a)/ln N -0.30359 +0.30359   median ln a/ln N 0.27515   heuristic 0.29637 (off +0.00723)   2D 0.50396
+       count 6.158072e+10 against Piltz nan (rel. +nan)   joint (ln a, ln b)/L against the even triangle, total variation 0.1330
+  prim quartiles of ln(b/a)/ln N -0.30967 +0.30967   median ln a/ln N 0.27418   heuristic 0.30379 (off +0.00588)   2D 0.53316
+       count 5.356555e+10 against Piltz nan (rel. +nan)   joint (ln a, ln b)/L against the even triangle, total variation 0.1515
