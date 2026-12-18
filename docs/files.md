@@ -1641,6 +1641,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
   must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
   next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- `plans/cauchy-own-terms.md` (18 Dec 2026; Tom: "seems like cautchy is what emerges from relation space not geometry",
+  "if we can show cauchy is a concept that emerges independent from geometry, ..."): a working note, no run, checked in
+  sympy. Relations compose by linear recombination (Möbius); of the three one-parameter compositions only relating reaches
+  every way of standing, ends included, and its weight is 1/(1 + s²); the handover is s ⊕ s; geometry a drawing of it.
+  Part I §2's sentence corrected. SPN "R1686".
 - R1685 (18 Dec 2026; Tom: "so it's not k and n geometry it's k and n relational spaces."): K geometry and N geometry
   renamed the K and N relation spaces in *Reads and Writes*, the physics paper, `unit-rule.md`, essays 16, 37 and 42, the
   README, `essays.html` and CLAUDE.md. SPN "R1685".
