@@ -9961,6 +9961,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   thing it holds. Part II's and Part III's headings and openings follow ("Geometry, h and v completed"; "h and v in
   other stuff"); CLAUDE.md's R1683 line follows. Part I was rewrapped at 120 (its lines had been broken mid-sentence);
   a word-level diff shows no other change. Essay 43 is noted as predating R1692, not rewritten.
+- **Essay 43 rewritten** (18 Dec 2026, Tom: "yes, rewrite essay 43"). Retitled "Relation space: what it is, with
+  examples". It now states R1692 to R1694: one relation space, h and v (anchored, different, composed by the turn),
+  curved at every part (R1690, R1691, CRV); h and v in different stuff (a vector's components, an oscillation's height
+  and rate, a spin's amplitudes, polarization, an interferometer's outputs); the balance beam's loads, ingredients,
+  signal and noise, coin counts and two detectors moved to the buckets; boost and shear pairs named as not relation
+  spaces; geometry as the completion and the vantages parting at V = H. LIGO's two strain channels left the examples
+  (two detectors are buckets). Retired from it: "every relation space starts with take any point" (geometry's way in,
+  R1682) and the source title "whatever exists has a relation space" (R1684). The essays.html card follows.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
