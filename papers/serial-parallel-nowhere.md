@@ -10095,6 +10095,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   ratio, the count showing the paint alone; one turn seen twice keeps the map and moves its frame (pivot Re z, thumb |Im z|);
   LIGO's ratio showed the map's numbers with no map under it, its paint two centred normals.
 - **The stage audit** (18 Dec 2026; Tom: "yes, write the audit. please don't run any tests that don't explore the read write hypothesis"; `plans/stage-audit.md`, R1695, R1696). Every plan that names the Cauchy sorted: A, paint tests (a stream asked to fall as the Cauchy); B, tests of the read and the write (K slots on a stream, the cycle, the loop, the median against the carried mean, mapping); C, exact mathematics of the stage; D, reproductions by the read's route. The "settled as far as data reach" lines withdrawn in CLAUDE.md, *Reads and Writes* §12 and §16 and physics §9, §12.2 and §13.5; "find the z" reworded as a sort of plays. Three tests that would explore the hypothesis proposed, not planned.
+- **Essay 47** (18 Dec 2026; Tom: "yes, write essay 46"; 46 was taken the same day by *The fold that ends*):
+  `papers/essays/47-the-leftover.md`, *The leftover: what the curve taught*, CRV runs 1 to 4 told as one account, with
+  its card on `essays.html` and a row in the essays' README.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
