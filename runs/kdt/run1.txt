@@ -1,0 +1,56 @@
+A. tides
+ station 8443970: 8784 hours, 0 missing (interpolated), M2 band holds 0.876 of the variance, M2 rms 0.9478 m, 7344 shares
+   q25   -0.9986  band -1.0111 .. -0.9864  in
+   med   +0.0008  band -0.0076 .. +0.0070  in
+   q75   +1.0025  band +0.9895 .. +1.0112  in
+   ks    +0.0010  band +0.0000 .. +0.0037  in
+   zc    +3.8627  band +3.8627 .. +3.8660  in
+   kurt  -1.4969  band -1.4985 .. -1.2485  in
+ station 8452660: 8784 hours, 0 missing (interpolated), M2 band holds 0.756 of the variance, M2 rms 0.3476 m, 7344 shares
+   q25   -0.9915  band -1.0111 .. -0.9864  in
+   med   +0.0017  band -0.0076 .. +0.0070  in
+   q75   +1.0060  band +0.9895 .. +1.0112  in
+   ks    +0.0018  band +0.0000 .. +0.0037  in
+   zc    +3.8660  band +3.8627 .. +3.8660  OUT (killed)
+   kurt  -1.4964  band -1.4985 .. -1.2485  in
+
+B. Cs-134 / Cs-137
+ rows 782, both positive 782
+ selected, Cs-137 >= 1000 Bq/kg (counted): n = 687, dates 2011.88 .. 2020.83
+   slope -0.30143 /yr (predicted -0.31259), band n=400: -0.3181 .. -0.3067 -> OUT (killed)
+   R0 = 0.8215 (0.85 .. 1.10 -> OUT); scatter of ln s about the line 0.0832
+   line in s: mean residual first/middle/last fifth +0.0760 -0.0570 +0.0471 -> U present
+   line in ln s (reading): +0.0017 +0.0021 +0.0023
+     2011: n   65  mean ln s - predicted line -0.2009  (ln R0 if the slope is right)
+     2012: n  111  mean ln s - predicted line -0.1537  (ln R0 if the slope is right)
+     2013: n  110  mean ln s - predicted line -0.1664  (ln R0 if the slope is right)
+     2014: n  104  mean ln s - predicted line -0.1521  (ln R0 if the slope is right)
+     2015: n  122  mean ln s - predicted line -0.1809  (ln R0 if the slope is right)
+     2016: n   59  mean ln s - predicted line -0.1317  (ln R0 if the slope is right)
+     2017: n   39  mean ln s - predicted line -0.2457  (ln R0 if the slope is right)
+     2018: n   41  mean ln s - predicted line -0.0254  (ln R0 if the slope is right)
+     2019: n   18  mean ln s - predicted line -0.0333  (ln R0 if the slope is right)
+     2020: n   18  mean ln s - predicted line -0.0592  (ln R0 if the slope is right)
+ every sample (reported, not counted): n = 782, dates 2011.88 .. 2020.83
+   slope -0.29861 /yr (predicted -0.31259), band n=400: -0.3181 .. -0.3067 -> OUT (killed)
+   R0 = 0.8164 (0.85 .. 1.10 -> OUT); scatter of ln s about the line 0.0878
+   line in s: mean residual first/middle/last fifth +0.0792 -0.0618 +0.0518 -> U present
+   line in ln s (reading): +0.0067 -0.0026 +0.0025
+     2011: n   71  mean ln s - predicted line -0.2004  (ln R0 if the slope is right)
+     2012: n  121  mean ln s - predicted line -0.1526  (ln R0 if the slope is right)
+     2013: n  115  mean ln s - predicted line -0.1668  (ln R0 if the slope is right)
+     2014: n  114  mean ln s - predicted line -0.1482  (ln R0 if the slope is right)
+     2015: n  125  mean ln s - predicted line -0.1810  (ln R0 if the slope is right)
+     2016: n   87  mean ln s - predicted line -0.1271  (ln R0 if the slope is right)
+     2017: n   45  mean ln s - predicted line -0.2374  (ln R0 if the slope is right)
+     2018: n   47  mean ln s - predicted line -0.0266  (ln R0 if the slope is right)
+     2019: n   27  mean ln s - predicted line -0.0238  (ln R0 if the slope is right)
+     2020: n   30  mean ln s - predicted line -0.0193  (ln R0 if the slope is right)
+
+C. GPS
+ ALGO: 3444 days, equipment steps in window ['2016-06-29', '2020-08-18'], earthquake steps []
+   east: velocity -16.84 mm/yr, acceleration +0.034 mm/yr^2 (band -0.466 .. +0.419 -> in), residual rms 3.52 mm (<= 3.10 -> OUT (killed))
+   north: velocity +2.43 mm/yr, acceleration +0.135 mm/yr^2 (band -0.466 .. +0.419 -> in), residual rms 2.50 mm (<= 3.10 -> in)
+ TIDB: 3653 days, equipment steps in window ['2016-03-24'], earthquake steps []
+   east: velocity +18.56 mm/yr, acceleration -0.216 mm/yr^2 (band -0.466 .. +0.419 -> in), residual rms 2.04 mm (<= 3.10 -> in)
+   north: velocity +55.41 mm/yr, acceleration +0.024 mm/yr^2 (band -0.466 .. +0.419 -> in), residual rms 1.34 mm (<= 3.10 -> in)

@@ -127,3 +127,41 @@ even phase, Rutherford and Soddy's decay, plate motion); the sorting is the seri
 result (R1598).
 
 ## Runs
+
+**Run 1** (18 Dec 2026; `runs/kdt/kdt.py`, output `runs/kdt/run1.txt`; data in `runs/kdt/data-sha256.txt`, kept out of
+the repository). Run exactly as planned. **Each of the three parts is killed by one statistic**; the rest hold.
+
+- **A, tides: killed, at Newport's zero-crossing count.** Every other statistic is inside its band at both stations, with
+  nothing fitted: Boston (8443970; no hour missing; the M2 band 0.876 of the variance, r.m.s. 0.948 m) quartiles of
+  s = η′/(ωη) −0.9986, +0.0008, +1.0025, KS 0.0010, kurtosis −1.4969, 3.8627 crossings a day; Newport (8452660; no hour
+  missing; 0.756, 0.348 m) quartiles −0.9915, +0.0017, +1.0060, KS 0.0018, kurtosis −1.4964. Newport's crossings,
+  3.86601 a day, lie above the band's written upper end, 3.8660. Reading (`runs/kdt/readings.py`,
+  `run1-readings.txt`): the count is a whole number, 1,183 crossings in 306 days against 1,182.6 predicted (Boston
+  1,182); the simulation's upper end was that same count, 1,183/306, rounded down to four places when the band was
+  written. The share is the Cauchy at i at both stations, as predicted with no parameter; the kill is the band's rounding
+  of a discrete count, recorded as it stands. A fix is a new run with the band stated in counts.
+- **B, Cs-134 / Cs-137: killed.** Of 782 rows, all with both activities positive; 687 with Cs-137 ≥ 1,000 Bq/kg, dated
+  2011.88 to 2020.83. The slope of ln(A134/A137) on time is −0.30143 a year against −0.31259 predicted, outside the band
+  (n = 400 row: −0.3181 to −0.3067); R₀ 0.8215, outside 0.85 to 1.10. The even law's signature is absent as predicted: a
+  line in s leaves the U (+0.076, −0.057, +0.047), a line in ln s none (+0.002 in each fifth); scatter of ln s about the
+  line 0.083. Every sample (782) gives the same (−0.29861, R₀ 0.8164). Reading: by year, ln s minus the predicted line is
+  −0.13 to −0.25 for 2011–2017 and −0.03 to −0.06 for 2018–2020 (77 samples); the samples of 2011–2017 alone give
+  −0.31561 a year (1.0% from the half-lives) and R₀ 0.852. The late campaigns sit about 0.15 above the decay line and
+  flatten the slope. The data's second date column ("Date", a median 0.17 years after the sampling date) does not remove
+  it (slope −0.29967 against it). Why the late samples sit high is not known from this file: a Cs-134 near its detection
+  limit reported only when found, or a change in how late campaigns were decay-corrected, would each do it; neither is
+  checked here. The ratio decays as a two-lines relation should in shape (a line in ln s, the U in s), at the half-lives'
+  rate over the first seven years, and the test as written fails.
+- **C, GPS: killed, at ALGO east's residual r.m.s.** All four accelerations are inside the band (ALGO east +0.034 and
+  north +0.135, TIDB east −0.216 and north +0.024 mm/yr²; velocities −16.84, +2.43, +18.56, +55.41 mm/yr; equipment steps
+  2016-06-29 and 2020-08-18 at ALGO, 2016-03-24 at TIDB, no earthquake step). The residual r.m.s. is 3.52 mm at ALGO east
+  against a band of ≤ 3.10; 2.50, 2.04 and 1.34 mm elsewhere. The band's noise model (white 1.5 mm, flicker scaled by
+  hand) was quieter than ALGO's east; the straight line itself, the class's prediction, holds at every component.
+
+**Where it stands.** Killed in all three parts, each on one statistic, none on the law the class predicts: the tide's share
+is the Cauchy at i with nothing fitted (quartiles within 0.009 of ∓1 and 0.002 of 0), the caesium ratio is a line in
+ln s and not in s, the stations' places are straight lines. Two kills are of the bands (a rounded discrete count, a noise
+model too quiet); one is of the data or the physics, the caesium ratio's late campaigns, 1.0% from the half-lives' slope
+before 2018 and 3.6% with them. A run 2 would state the tide's band in counts, size the GPS residual from each station's
+own published noise (or drop the r.m.s. as a kill), and ask why the caesium ratio's late campaigns sit high; each with its
+own prediction, written first.
