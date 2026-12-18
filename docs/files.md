@@ -98,3 +98,6 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 - **CRV run 4** (18 Dec 2026, Tom: "run crv run 4"): `runs/crv/crv4.py` (half-slopes, fractions only, run 2's slope
   route read from `crv2.py` for E2), output `runs/crv/run4.txt`; `crv4-diag.py` and `run4-diag.txt` the exact diagnosis
   of E4's kill, written after it. Plan, runs file §74, *Reads and Writes* §10, SPN "CRV run 4".
+
+- **Essay 47** (18 Dec 2026, Tom: "yes, write essay 46"; the number was taken that day): `papers/essays/47-the-leftover.md`,
+  what CRV taught; its card on `essays.html` (`#e47`) and its row in `papers/essays/README.md`. SPN "Essay 47".
