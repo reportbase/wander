@@ -9640,6 +9640,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   cycle (the handover, the number system, CBU, CNS, the beam), §6 the two vantages (sizes or none, K and N geometry, V*,
   flaws, where each is the route). Parts II and III are placeholders; the old parts stand for them until the draft is
   whole.
+- **Reads and Writes, Part II rewritten** (18 Dec 2026; Tom: "yes, proceed with part 2"): `papers/reads-and-writes.md`
+  now holds Part II, geometry as the canonical relation space, in h and v: §7 two points (take any point, pick another;
+  the thumb; h and v as a and b for directions; the turn's premise; the heat as the cost of laying readings on a line;
+  the exchange, corner, horizon and total; tangent addition and the two rotations; trigonometry the double vantage's;
+  the Cauchy family and its routes; gradients; calculus; the plane; π with direction, e with distance; read and write
+  geometry), §8 near and far and the paint (the overlay, the crosshairs, H a zoom with K first, KAL, heat and paint, the
+  lighthouse and Mercator, a moving sky), §9 extents and amounts (the room, parallax, chains of pivots, irregular
+  shapes, the zero and its bridges, SHD, the mountain and the tower), §10 in space (the wedge, the cone, three surfaces
+  and where π enters, a sphere needs a mechanism, half-slopes, three loops, two boosts, Gauss–Bonnet), §11 which numbers
+  belong to whom (rates, code, the Tangent Bridge, RAH and MSR, rationals, roots and limits, ELM, the constant and the
+  pole, PYT and PYK, four identities). Written from three fact sheets of the records' §0–§10 by subagents; histories of
+  kills and retired wording left in the records. Part III and the closing to come.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

@@ -1994,3 +1994,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   written; Parts II (geometry, h and v) and III (other relation spaces) are placeholders, and `papers/readers-and-
   writers.md` and `papers/reads-and-writes-part-2.md` stand for them until the draft is whole. Plan and checklist:
   `plans/rw-relation-space-outline.md`.
+
+  18 Dec 2026, `papers/reads-and-writes.md` (Tom: "yes, proceed with part 2"): Part II written, geometry as the
+  canonical relation space in h and v (§7 two points, §8 near and far and the paint, §9 extents and amounts with the
+  mountain, §10 in space, §11 which numbers belong to whom), about 8,400 words. Part III (other relation spaces) and
+  the closing remain placeholders; the old live parts still stand for them.
