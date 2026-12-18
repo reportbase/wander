@@ -166,13 +166,12 @@ thumb, held horizontal, is assigned to the unknown, held vertical: H to V. The s
 thumb to the vertical one. That is the heat map from one thumb to the other (the DHV draws it as a quarter turn, ninety degrees), and it is all it
 takes: the relation space between the two thumbs creates the complete geometry.
 
-**Near and far.** Picture the relation as two buckets whose fills always add to one: h how full the first, v how full the
-second, each anywhere between 0 and 1 (R1673). Where v is the smaller, the relation reads as v in terms of h, a fraction
-under one: the near field, a proportional space with h the denominator. Where v is the larger, it reads as h in terms of
-v, and as the first bucket empties the slope v/h runs on without end: the far field, and it is what holds the infinity,
-though in the buckets it is only the second one full. Read as lengths, V would be unknown, anywhere from nothing to
-infinity; read as a relation it never needs to be known. One heat map between the two, and the near field and the far
-field come with it.
+**Near and far.** Take the relation as relation a and relation b, h and v, always adding to one, each anywhere between 0
+and 1 (R1673, R1681). Where v is the smaller, the relation reads as v in terms of h, a fraction under one: the near
+field, a proportional space with h the denominator. Where v is the larger, it reads as h in terms of v, and as h goes to
+nothing the slope v/h runs on without end: the far field, and it is what holds the infinity, though on the chord it is
+only v at one. Read as lengths, V would be unknown, anywhere from nothing to infinity; read as a relation it never needs
+to be known. One heat map between the two, and the near field and the far field come with it.
 
 **Continuous and discrete, in thumbs.** Inside the thumb, in the near field, any fraction of a thumb will do: a third
 of a thumb, 0.7 of a thumb, any value at all between nothing and one. That is the continuous, the distance a facing

@@ -1970,3 +1970,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   part its room, half full the corner; in the DHV two buckets. Part 1's new paragraph and row "One bucket, how full",
   R1674's and R1677's paragraphs and rows reworded from the share laid against the thumb to the bucket's fill; the
   physics paper, essay 42 §7, the essays' summaries and CLAUDE.md brought to it; ruling in SPN.
+
+  18 Dec 2026, R1681 (Tom: "replace buckets with just relation a and relation b.   explain what a relation space is
+  and it's not buckets."): relation space is relation a and relation b, never buckets; R1680 withdrawn and the bucket
+  pictures of R1673, R1674, R1677, R1678 and R1679 reworded in part 1 ("Relation a and relation b, not buckets", "The
+  two vantages on a and b"), the physics paper, essays 42 and 26, the essays' summaries and CLAUDE.md; ruling in SPN.
+  The acronyms' demotion is still open.
