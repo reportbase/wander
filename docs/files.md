@@ -1936,3 +1936,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   read needs no V = H; part 1's "How the carried thumb becomes V = H" and essay 04's near-field sphere reworded so a
   writer or the DHV declares it, CLAUDE.md's settled-view bullets pointed to R1674; account in SPN, "The V = H in the
   read wording pass".
+
+  18 Dec 2026, R1675 (Tom: "yes.   point is N is never read, only  k."): the Cauchy heat map throttles the read to K,
+  not truncating it; N is never read, only K, coming in only counted or declared. Part 1's "Throttled to K: N is never
+  read" with a status row, a paragraph in the physics paper beside R1674's, essay 42 §7, the essays' summaries, a line
+  at the head of CLAUDE.md's first group; ruling in SPN.

@@ -8835,6 +8835,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   picture. Shares summing to 1 never ask the second size, so V = H enters only where shares become amounts: R1613's
   "declared in every case" read as for the DHV and for amounts. Neither clean; only both buckets and N known declare
   nothing. A reading. Refines R1580, R1613, R1658 and R1673.
+- **R1675** (18 Dec 2026; Tom: "the geometry that creates is a cauchy destiny heat map.  which allows the read to be
+  throttled to readers capacity, named K"; then, to Claude's reading (throttled, not truncated; N never entering), "yes.
+  point is N is never read, only  k.") **The Cauchy heat map lets the read be throttled to K; N is never read, only K.**
+  The K slots are laid at equal heat, the first from home and the last to the horizon, so the whole sweep is held at
+  every K and only the resolution changes (R1630); N (the paint arriving, the count of things, the water in both
+  buckets) never enters a read, whose slots, edges and reach follow from K alone (R1658); N comes in only counted, as
+  the record of writes, or declared, V = H with π, the DHV's (R1607, R1674); only the Cauchy throttles so cycle after
+  cycle (R1649). Refines R1628, R1630, R1653 and R1674. Carried into part 1 ("Throttled to K: N is never read" and its
+  status row), the physics paper (beside R1674), essay 42 §7, the essays' summaries and CLAUDE.md.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
