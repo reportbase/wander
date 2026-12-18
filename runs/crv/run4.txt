@@ -1,0 +1,97 @@
+CRV run 4, 2026-12-18
+
+== E1: the direction from the circle (sympy)
+[held] E1: turn: Im(direction from the circle x conj(tau)) = 0; Re = (x**2 + y**2 + 1)*(u**2 - 2*u*x + v**2 - 2*v*y + x**2 + y**2)
+[held] E1: boost: Im(direction from the circle x conj(tau)) = 0; Re = (x**2 + y**2 - 1)*(u**2 - 2*u*x + v**2 - 2*v*y + x**2 + y**2)
+   (Re is |B - A|^2 (1 + |A|^2) for the turn, |B - A|^2 (1 - |A|^2) for the boost: positive, so tau points toward B)
+
+== E2: two routes, one fraction
+[held] E2: 44 of 44 triangles (turn and boost, two centres, d = 1/4 to 1/4096): half-slope L == slope L exactly
+
+== E3: every rational point
+[held] E3: every value a Fraction: True; names in the evidence block: none
+[held] E3: 600 vertices: each a doubled slope point True, and back exactly True
+
+== E4: signs, closing, additivity
+[held] E4: flat W real and negative for all 200
+[KILLED] E4: turn L > 0 for 176 of 200
+[KILLED] E4: boost L < 0 for 163 of 200
+[held] E4: fan k = 3: Im 0, Re > 0 True
+[held] E4: fan k = 4: Im 0, Re > 0 True
+[held] E4: fan k = 5: Im 0, Re > 0 True
+[held] E4: fan k = 6: Im 0, Re > 0 True
+[held] E4: fan k = 7: Im 0, Re > 0 True
+[held] E4: fan k = 8: Im 0, Re > 0 True
+[held] E4: patch n = 2 (8 triangles): ratio Im 0, Re > 0 True; patch L = small L composed: True (5.0546548205e-02)
+[held] E4: patch n = 4 (32 triangles): ratio Im 0, Re > 0 True; patch L = small L composed: True (5.0515479324e-02)
+[held] E4: patch n = 8 (128 triangles): ratio Im 0, Re > 0 True; patch L = small L composed: True (5.0507716872e-02)
+
+== E5: the limit with the chord area
+-- turn, centre (1/5, 1/7)
+   d = 1/4     L =  3.523418e-01  R - (1) =  2.033875e-01
+   d = 1/8     L =  8.328090e-02  R - (1) =  3.055889e-02  factor 6.65559
+   d = 1/16    L =  2.075726e-02  R - (1) =  3.454874e-03  factor 8.84515
+   d = 1/32    L =  5.196496e-03  R - (1) = -8.833889e-04  factor -3.91093
+   d = 1/64    L =  1.300708e-03  R - (1) = -1.068437e-03  factor 0.82681
+   d = 1/128   L =  3.254138e-04  R - (1) = -6.886634e-04  factor 1.55146
+   d = 1/256   L =  8.138539e-05  R - (1) = -3.827251e-04  factor 1.79937
+   d = 1/512   L =  2.035049e-05  R - (1) = -2.009375e-04  factor 1.90470
+   d = 1/1024  L =  5.088148e-06  R - (1) = -1.028598e-04  factor 1.95351
+   d = 1/2048  L =  1.272103e-06  R - (1) = -5.202737e-05  factor 1.97703
+   d = 1/4096  L =  3.180342e-07  R - (1) = -2.616301e-05  factor 1.98859
+[held] E5: turn 1/5,1/7: last three factors 1.95351, 1.97703, 1.98859 within 2 +- 0.1
+[held] E5: turn 1/5,1/7: |R - (1)| at 1/4096 = 2.616e-05
+   reported: R - (1) = c1 d + c2 d^2 with c1 = -0.107775, c2 = 2.5052
+-- turn, centre (1/2, 1/3)
+   d = 1/4     L =  2.016674e-01  R - (1) = -8.262910e-03
+   d = 1/8     L =  4.974574e-02  R - (1) = -2.087990e-02  factor 0.39574
+   d = 1/16    L =  1.251379e-02  R - (1) = -1.201391e-02  factor 1.73798
+   d = 1/32    L =  3.144029e-03  R - (1) = -6.223526e-03  factor 1.93040
+   d = 1/64    L =  7.882545e-04  R - (1) = -3.152875e-03  factor 1.97392
+   d = 1/128   L =  1.973620e-04  R - (1) = -1.585657e-03  factor 1.98837
+   d = 1/256   L =  4.937884e-05  R - (1) = -7.950365e-04  factor 1.99445
+   d = 1/512   L =  1.234957e-05  R - (1) = -3.980605e-04  factor 1.99728
+   d = 1/1024  L =  3.088004e-06  R - (1) = -1.991647e-04  factor 1.99865
+   d = 1/2048  L =  7.720776e-07  R - (1) = -9.961583e-05  factor 1.99933
+   d = 1/4096  L =  1.930290e-07  R - (1) = -4.981627e-05  factor 1.99966
+[held] E5: turn 1/2,1/3: last three factors 1.99865, 1.99933, 1.99966 within 2 +- 0.1
+[held] E5: turn 1/2,1/3: |R - (1)| at 1/4096 = 4.982e-05
+   reported: R - (1) = c1 d + c2 d^2 with c1 = -0.204082, c2 = 0.1402
+-- boost, centre (1/5, 1/7)
+   d = 1/4     L = -4.459078e-01  R - (-1) =  1.557072e-01
+   d = 1/8     L = -1.070491e-01  R - (-1) =  4.544220e-02  factor 3.42649
+   d = 1/16    L = -2.668264e-02  R - (-1) =  8.760463e-03  factor 5.18719
+   d = 1/32    L = -6.657718e-03  R - (-1) =  3.914749e-04  factor 22.37809
+   d = 1/64    L = -1.662119e-03  R - (-1) = -8.429486e-04  factor -0.46441
+   d = 1/128   L = -4.151895e-04  R - (-1) = -6.848964e-04  factor 1.23077
+   d = 1/256   L = -1.037515e-04  R - (-1) = -4.086810e-04  factor 1.67587
+   d = 1/512   L = -2.593193e-05  R - (-1) = -2.209401e-04  factor 1.84974
+   d = 1/1024  L = -6.482226e-06  R - (-1) = -1.146248e-04  factor 1.92751
+   d = 1/2048  L = -1.620461e-06  R - (-1) = -5.835165e-05  factor 1.96438
+   d = 1/4096  L = -4.051033e-07  R - (-1) = -2.943571e-05  factor 1.98234
+[held] E5: boost 1/5,1/7: last three factors 1.92751, 1.96438, 1.98234 within 2 +- 0.1
+[held] E5: boost 1/5,1/7: |R - (-1)| at 1/4096 = 2.944e-05
+   reported: R - (-1) = c1 d + c2 d^2 with c1 = -0.121633, c2 = 4.3602
+-- boost, centre (1/2, 1/3)
+   d = 1/4     L = -1.327789e+00  R - (-1) =  3.561761e-01
+   d = 1/8     L = -2.420775e-01  R - (-1) =  1.354461e-01  factor 2.62965
+   d = 1/16    L = -5.877573e-02  R - (-1) =  2.822502e-02  factor 4.79880
+   d = 1/32    L = -1.453430e-02  R - (-1) =  1.083260e-03  factor 26.05564
+   d = 1/64    L = -3.612087e-03  R - (-1) = -3.038078e-03  factor -0.35656
+   d = 1/128   L = -9.001652e-04  R - (-1) = -2.447916e-03  factor 1.24109
+   d = 1/256   L = -2.246724e-04  R - (-1) = -1.459982e-03  factor 1.67668
+   d = 1/512   L = -5.612125e-05  R - (-1) = -7.894443e-04  factor 1.84938
+   d = 1/1024  L = -1.402441e-05  R - (-1) = -4.096396e-04  factor 1.92717
+   d = 1/2048  L = -3.505361e-06  R - (-1) = -2.085558e-04  factor 1.96417
+   d = 1/4096  L = -8.762474e-07  R - (-1) = -1.052127e-04  factor 1.98223
+[held] E5: boost 1/2,1/3: last three factors 1.92717, 1.96417, 1.98223 within 2 +- 0.1
+[held] E5: boost 1/2,1/3: |R - (-1)| at 1/4096 = 1.052e-04
+   reported: R - (-1) = c1 d + c2 d^2 with c1 = -0.434780, c2 = 15.6838
+
+== reported: L digits (numerator/denominator) at d = 1/4096, half-slope route
+   turn 1/5,1/7: 55/62
+   turn 1/2,1/3: 43/50
+   boost 1/5,1/7: 55/62
+   boost 1/2,1/3: 42/48
+
+2 killed: ['E4']; 1.2 s

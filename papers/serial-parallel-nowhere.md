@@ -10013,6 +10013,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the direction from the circle, symbolically; the half-slope L equal to run 2's slope L exactly on every run 2 and 3
   triangle; 200 random rational triangles all fractions; signs, closing, additivity; the limit at rate d with the chord
   area (edges bow in this chart). The root of runs 2 and 3 read as the chart's, not the route's. Not yet run.
+- **CRV run 4** (18 Dec 2026; Tom: "run crv run 4"): `runs/crv/crv4.py`, `run4.txt`, 1.2 s. E1 (the direction
+  (B − A)(1 ± A·B̄) from the geodesic circle), E2 (half-slope L equal to slope L on all 44 run 2 and 3 triangles), E3
+  (all fractions, no square needed, 600 random vertices doubled and returned) and E5 (rate d with chord areas, factors
+  within 2 ± 0.1) held. E4 killed: on 200 independently drawn, often large, triangles the slope L had the law's sign
+  176 (turn) and 163 (boost) times; a diagnosis after the run (`crv4-diag.py`, exact) found the slope wrong exactly where
+  the corners miss by more than a quarter turn (Re W > 0), the pair keeping it, one turn triangle past a half turn. The
+  prediction forgot RGH's correction 1 (keep the pair). The root of runs 2 and 3 is the chart's choice of rational
+  points, not the route's: in half-slopes every rational point carries the curve in fractions.
 - **EUC plan written** (18 Dec 2026; Tom: "read the paper and pick an issue related to the information theory or number
   theory", then "yes, write the EUC plan and run it"). `plans/euc-plan.md`, code checked free. *Reads and Writes* has the
   doubling fair on the continuum (§5, §15) and endless on every fraction (§11, CHS), and no cycle for the fractions.

@@ -1,7 +1,7 @@
 
 
 
-## 74. The curve found without V (CRV runs 2 and 3)
+## 74. The curve found without V (CRV runs 2 to 4)
 
 `plans/crv-plan.md` (Run 2), `runs/crv/crv2.py`, `run2.txt`; SPN "CRV run 2". Fractions only in the evidence; sympy for
 the corner's derivation; mpmath at 40 digits as referee.
@@ -18,6 +18,13 @@ the corner's derivation; mpmath at 40 digits as referee.
   factors within 4 ± 0.05 in all four cases (turn and boost, two centres), |R ∓ 1| 6·10⁻⁸ to 3·10⁻⁶; near home the
   factor's distance from 4 halves each halving (ratios 2.0018 to 2.0005), the d³ term behind run 2's kill. The rate d²
   holds; run 2's band was too tight.
+- Run 4 (18 Dec 2026, Tom: "run crv run 4"): **E1, E2, E3, E5 held; E4 killed on a sign.** Read in half-slopes
+  z = a + ib, the turn's metric needs no square and an edge's direction at A toward B is (B − A)(1 + A·B̄), the
+  composition (z − A)/(1 + Āz) in two dimensions: every corner and leftover a fraction at any rational point, the
+  leftover the same fraction as the slope route on all 44 run 2 and 3 triangles, and → weight × area at rate d with
+  chord areas (edges bow). Killed: on 200 large random triangles the slope L had the law's sign for 176 (turn) and 163
+  (boost); exactly where the corners miss by more than a quarter turn the slope flips, while the pair (Re W, Im W) keeps
+  it (one turn triangle past a half turn). The root of runs 2 and 3 was the chart's, not the route's.
 - A reproduction of Gauss–Bonnet, local and additive, by the single vantage's route.
 
 ## 73. The relation creates the curve (CRV run 1)
