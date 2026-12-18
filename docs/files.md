@@ -1964,3 +1964,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   "Relation space comes first", R1670's "Two points, one bit", R1673's and R1669's reworded; the physics paper's
   paragraphs, essay 42 §7, the essays' summaries and CLAUDE.md's lines brought to it; ruling in SPN, which lists what
   is left for a later pass.
+
+  18 Dec 2026, R1680 (Tom: "in shv, the relation space  is a single bucket, how full or empty it is.   in dvv, the
+  relation space consists of tow buckets"): in the SHV the relation space is one bucket and how full it is, the empty
+  part its room, half full the corner; in the DHV two buckets. Part 1's new paragraph and row "One bucket, how full",
+  R1674's and R1677's paragraphs and rows reworded from the share laid against the thumb to the bucket's fill; the
+  physics paper, essay 42 §7, the essays' summaries and CLAUDE.md brought to it; ruling in SPN.

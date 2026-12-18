@@ -244,8 +244,8 @@ against the other. The buckets are a picture too, the best so far because they s
 Tom set the two vantages in the buckets. "let's say the total amount of water is N.   we only have two buckets. we
 declare bucket 1 to be our bucket, and it has the size of our thumb.    dhv says the second bucket is the size of the
 first bucket., even though the total amount of water in unknown." For the single vantage there is no second bucket,
-only its own, the thumb. It looks only at how whatever it reads stands against the thumb: less, the same, more, without
-end. Half of what it can hold falls below the thumb, half above, and the line between is the thumb itself; none of that
+only its own, the thumb. It looks only at how full that one bucket is, from full to empty, the empty part just room
+in it (R1680). Half of what it can hold falls on the fuller side, half on the emptier, and the line between is the bucket half full; none of that
 cares how much water there is. The double vantage wants the whole, so it draws a second bucket and says it is
 the same size as ours. Now there is a total, a middle, a circle, a mean, and π; and if the water was more than two thumbs' worth,
 every amount it gives is off by the same factor, until something from outside tells it the true size. Neither is free of
@@ -283,6 +283,11 @@ to buckets.  the facing is one bucket in shv and two buckets in dhv.   maybe we 
 relation space.   if something exists it has a relation space" The single vantage draws the relation space as one
 bucket, the thumb; the double draws it as two. And nothing exists without a relation space, because every bit kept names
 two ends, and two ends are the next fold (R1679).
+
+Then Tom said what the one bucket is: "in shv, the relation space  is a single bucket, how full or empty it is.   in
+dvv, the relation space consists of tow buckets" The single vantage needs nothing but how full its one bucket is. The
+empty part is not another bucket, only room; full is home, empty is the horizon, and half full is the corner. The double
+vantage has two buckets, each with a size, and that is what lets it turn a fill into an amount (R1680).
 
 How are the folds put together? Tom asked to see it: "Can we show how to create a bytes as a synthesis of reads,
 similar to parallax" (BYS). There are two ways, and the first is parallax's: move the standpoint between reads. The

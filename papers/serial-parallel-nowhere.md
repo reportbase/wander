@@ -8893,6 +8893,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   rows reworded), the physics paper, essay 42 §7, the essays' summaries and CLAUDE.md. Left for a later pass: other uses
   of "facing" and "smallest faced thing" in the papers' bodies (physics paper §6.4.2's "The smallest faced thing", the
   faced reads of the gravity sections, R1621's account in part 1).
+- **R1680** (18 Dec 2026; Tom: "in shv, the relation space  is a single bucket, how full or empty it is.   in dvv, the
+  relation space consists of tow buckets"; then "yes, record the ruling and update the papers and essays") **One bucket,
+  how full.** In the SHV the relation space is a single bucket and how full or empty it is; the empty part is the
+  bucket's room, never a second bucket, with no size of its own. Full is home, empty the horizon (the exchange swaps
+  them), half full the corner; the thumb is the bucket, no unit. The fill is the chord's h = 1/(1 + s); R1677's share
+  laid against the thumb (s from 0 without end) is the same read in the slope's chart, the fill reaching both ends
+  (R1633). In the DHV ("dvv" in Tom's words) the relation space consists of two buckets, each a size, the second
+  declared equal (V = H, R1674); R1673's two buckets whose fills sum to 1 are that drawing (R1679). Refines R1677 ("laid
+  against it as a share" becomes the bucket's fill), R1679 and R1673. Carried into part 1 ("One bucket, how full", with
+  R1674's and R1677's paragraphs and rows), the physics paper, essay 42 §7, the essays' summaries and CLAUDE.md.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

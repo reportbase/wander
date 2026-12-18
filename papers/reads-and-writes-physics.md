@@ -2780,17 +2780,22 @@ exists has a relation space; the classical echoes are Leibniz, Kant and Rovelli.
 Relation space, not lengths or volume (R1673). The relation space is how two things are related, its sweep every
 possible way they relate, and the stage's geometry follows from that sweep. H and V are amounts placed on it by a
 bridge, the physics this paper tests; they are not the relation, and reading them as it brings in scale and V*/H. In
-buckets it is one bucket in the SHV, the thumb, and two whose fills sum to 1 in the DHV, the chord h + v = 1, home and
+buckets it is one bucket in the SHV, the thumb, and how full it is (R1680), and two whose fills sum to 1 in the DHV, the chord h + v = 1, home and
 horizon both reached, the weight greatest at equal fill; a picture only (R1679).
 
-The two vantages in buckets (R1674). With the water N unknown, the SHV has one bucket, the thumb, and reads the share
-alone, other over ours, every value held in K slots, half the heat each side of the corner whatever N; the DHV draws
+One bucket, how full (R1680). In the SHV the relation space is a single bucket and how full or empty it is; the empty
+part is its room, never a second bucket. The fill is the chord's h = 1/(1 + s), home full and the horizon empty, the
+corner half full; the share s is the same read in the slope's chart. In the DHV the relation space consists of two
+buckets, each a size, V = H, and only there do fills become the amounts this paper's bridges carry.
+
+The two vantages in buckets (R1674). With the water N unknown, the SHV has one bucket, the thumb, and reads how full
+it is alone (R1680), the fill h = 1/(1 + s), every value held in K slots, half the heat each side of the corner whatever N; the DHV draws
 a second bucket and declares it equal to the first, V = H, to get a whole: a total, scale, a mean and π, every amount off by V*/H
 until a bridge. That is the K geometry and N geometry of §13.1 in one picture, and it says where V = H enters: only
 where shares are turned into amounts, which is where this paper's bridges are needed.
 
 The corner is the thumb (R1677). In the SHV there is no second bucket, only the thumb, which is the median: the
-corner s = 1 is the thumb itself, no unit, no V = H, no bridge; "equal water in two buckets" is that corner once a
+corner s = 1 is the thumb itself, the bucket half full, no unit, no V = H, no bridge; "equal water in two buckets" is that corner once a
 second bucket is drawn, a step toward the DHV. Every corner in this paper (a pair's equal share, the median of a ratio,
 the K = 2 read's edge) is a thumb for some named pair of parties, and none of them carries an amount until a bridge is
 named.
