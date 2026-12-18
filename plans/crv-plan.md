@@ -333,3 +333,77 @@ held; nothing killed.**
 **Read:** the leftover over the vertex-weighted area goes to ±1 at the rate d², in all four cases, in fractions. Run 2's
 kill was the band, not the rate: near home the weight is so flat across a triangle that the d² error is small and the
 next order shows longer. CRV's small-triangle result now stands whole by the single vantage's route.
+
+## Run 4 plan: the curve in half-slopes (written 18 December 2026, before any script)
+
+*Tom: "yes, write the plan for crv run 4". Nothing below has been computed.*
+
+**The question.** Runs 2 and 3 found the curve with no V and no π, every number a fraction, but only at doubled points
+(1 + s² + t² a square); at a general rational slope point a corner costs √(1 + s² + t²). Run 4 reads the three parties
+in half-slopes z = a + ib, the coordinates the doubled points came from, and asks whether there the curve needs no root
+at any rational point.
+
+**Worked out before the run.**
+- *The chart and its weight.* In half-slopes the turn's metric is 4|dz|²/(1 + |z|²)²: rational, and the same in every
+  direction at a point, so a corner's turn is the plain turn between the two edges' directions. The weight
+  4/(1 + |z|²)² needs no square at any rational point. The boost's is 4|dz|²/(1 − |z|²)² on |z| < 1; flat is |dz|².
+- *An edge's direction.* The geodesic from A to B is the circle through A, B and A's opposite point −1/Ā (a line when
+  A = 0). Sending A to 0 and −1/Ā to ∞ straightens it, and its direction at A toward B comes out, up to a positive
+  factor, as τ_AB = (B − A)(1 + A·B̄). This is the turn's composition in two dimensions: z ↦ (z − A)/(1 + Āz) is the
+  complex form of (s − t)/(1 + st), the composition carried one dimension up. For the boost τ_AB = (B − A)(1 − A·B̄);
+  flat, τ_AB = B − A. All polynomial in the vertices: rational at every rational point.
+- *A corner and the leftover.* The corner at A is the pair conj(τ_AB)·τ_AC (its slope Im/Re the corner's slope). A
+  counterclockwise triangle's three corners multiply to W; L = Im W / Re W, the leftover, as in run 2.
+- *What it implies about the root.* Every rational half-slope point is a doubled slope point (s = 2a/(1 − |z|²) has
+  1 + s² + t² = ((1 + |z|²)/(1 − |z|²))²), and a doubled point has rational half-slopes back (a = s/(1 + q)). A
+  rational slope point that is not doubled has irrational half-slopes. So the root is not a cost of the single vantage's
+  route; it marks which chart's rational points are taken. If the identities below hold, half-slopes are the chart in
+  which every rational point carries the curve in fractions.
+- *The area.* A geodesic edge bows in this chart (Euclidean curvature 2|z × u|/(1 + |z|²) for an edge in direction u
+  at z), so the straight-chord (shoelace) area misses the curved triangle's by about Σ κℓ³/12, relative order d. With
+  run 2's vertex offsets and centres the signed sum is not zero (−1.03 and −2.5 in units of d³, before the factor), so
+  R − 1 should fall as d, not d².
+
+**Known beforehand.** Stereographic projection is conformal and sends circles to circles (Hipparchus, Ptolemy); the
+sphere's turns act as the Möbius maps z ↦ (αz + β)/(−β̄z + ᾱ), and the disk's as (z − A)/(1 − Āz) (Poincaré); rational
+points on the sphere are the stereographic images of rational points. RGH kept corners as half-slopes; run 2's doubled
+points are this chart's rational points. A reproduction (R1598); what would be the series' is the reading: the
+composition law carried to two dimensions gives each edge's direction, and the curve in fractions at every rational point.
+
+**The route.** `runs/crv/crv4.py`: fractions only in the evidence block (self-checked, as in runs 2 and 3), run 2's
+functions imported unchanged for E2; sympy for E1.
+
+### Run 4 predictions
+
+- **E1 (the direction from the circle).** Symbolically, for general A and B (A ≠ 0), τ_AB = (B − A)(1 + A·B̄) is tangent
+  at A to the circle through A, B and −1/Ā, pointing along the arc toward B (the Möbius map sending A to 0 and −1/Ā to ∞
+  sends B to a positive multiple of τ_AB times a positive real); the same for the boost with −1/Ā replaced by 1/Ā and
+  1 + A·B̄ by 1 − A·B̄.
+- **E2 (two routes, one fraction).** For every triangle of runs 2 and 3 (two centres, d = 1/4 to 1/4096, turn and boost),
+  the half-slope route's L equals run 2's slope route L exactly, as a `Fraction`.
+- **E3 (every rational point).** 200 triangles with vertices drawn (seed 4) as rational half-slopes with denominators up
+  to 50 inside |z| < 0.9: every corner pair, W and L a `Fraction`, no square tested or needed; each vertex sent to slopes
+  is a doubled point, and each doubled point sent back returns the vertex exactly.
+- **E4 (the sign is the law's; closing; additivity).** For the 200: flat W real and negative exactly, turn L > 0, boost
+  L < 0 (each triangle counterclockwise and inside |z| < 0.9). Fans of k = 3 to 8 about (1/5, 1/7) close to a positive
+  real; a patch of 2n² triangles (n = 2, 4, 8) composes to its boundary's W up to a positive rational.
+- **E5 (the limit, with the chord area).** R = L/(w̄·A_chord), w̄ the mean of 4/(1 + |z|²)² at the three vertices,
+  A_chord the shoelace area in (a, b), for run 2's triangles to d = 1/4096: R → 1 (turn), → −1 (boost); halving factors
+  within 2 ± 0.1 over the last three halvings in all four cases (the rate d, from the bowing edges); |R ∓ 1| < 10⁻³ at
+  d = 1/4096.
+
+**Reported, not predicted:** the sign of R ∓ 1 against the sign of the bowing sum; the coefficient of d fitted exactly
+from the two smallest sizes; the digits of L in each route.
+
+### Run 4 kills
+
+- **KE1:** a difference in E1 not simplifying to 0, or a direction pointing away from B.
+- **KE2:** any triangle whose two L differ.
+- **KE3:** a non-`Fraction` value, a root, π or transcendental named in the evidence block, or a vertex not returned.
+- **KE4:** a flat W not real and negative, a sign of L other than the law's, a fan not closing to a positive real, or a
+  patch ratio not a positive rational.
+- **KE5:** a halving factor outside 2 ± 0.1 over the last three halvings, or |R ∓ 1| ≥ 10⁻³ at d = 1/4096.
+
+**What it would show.** The single vantage needs no root to find the curve, only the right chart's rational points:
+in half-slopes each edge's direction is the composition law carried to two dimensions, every corner and leftover is a
+fraction at any rational point, and the leftover is the curve, agreeing exactly with the slope route where both apply.

@@ -74,3 +74,7 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 
 - **CRV run 3** (18 Dec 2026, Tom: "run crv3"): `runs/crv/crv3.py` (run 2's evidence functions to d = 1/4096), output
   `runs/crv/run3.txt`; nothing killed, the rate d² settled. Plan, runs file §74, *Reads and Writes* §10, SPN "CRV run 3".
+
+- **CRV run 4 planned** (18 Dec 2026, Tom: "yes, write the plan for crv run 4"): `plans/crv-plan.md` gains the run 4
+  plan (the curve in half-slopes, predictions E1 to E5 and kills) before `runs/crv/crv4.py` exists. SPN "CRV run 4
+  planned".
