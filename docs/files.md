@@ -2020,3 +2020,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
 
   18 Dec 2026, `plans/hts-plan.md` (Tom: "yes"): HTS run 2 planned below the Runs line, the product's quartiles from
   Dirichlet's hyperbola method with Möbius, blind at N = 3·10⁷ and 10⁸; to run as `runs/hts/hts2.py`.
+
+  18 Dec 2026, `runs/hts/hts2.py`, `run2.txt` (Tom: "run hts run 2"): HTS run 2, 187 s, H7 to H10 held; the product's
+  quartiles from the hyperbola method, blind at N = 3·10⁷ and 10⁸. Account updated in *Reads and Writes* §15.

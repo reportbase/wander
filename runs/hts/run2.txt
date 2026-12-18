@@ -1,0 +1,16 @@
+HTS run 2, 18 Dec 2026
+c1 = 0.647177
+N=   30000000 cop: n=   337601161 count/pred=0.9999997  below/above/at 1 = 168800580/168800580/1
+    quartiles -0.53759 +0.53759  predicted ±0.53759  off 4.76e-06 4.76e-06
+    deciles p=0.1: -0.85798 (formula -0.86014); p=0.9: +0.85798 (formula +0.86014)
+N=   30000000 all: n=   521134177 count/pred=1.0000000  below/above/at 1 = 260564350/260564350/5477
+    quartiles -0.50449 +0.50449  predicted ±0.50448  off 2.11e-06 2.11e-06
+    deciles p=0.1: -0.80758 (formula -0.80718); p=0.9: +0.80758 (formula +0.80718)
+  (48 s)
+N=  100000000 cop: n=  1198530315 count/pred=1.0000000  below/above/at 1 = 599265157/599265157/1
+    quartiles -0.53512 +0.53512  predicted ±0.53513  off 1.79e-05 1.79e-05
+    deciles p=0.1: -0.85440 (formula -0.85621); p=0.9: +0.85440 (formula +0.85621)
+N=  100000000 all: n=  1857511568 count/pred=1.0000002  below/above/at 1 = 928750784/928750784/10000
+    quartiles -0.50419 +0.50419  predicted ±0.50419  off 1.51e-06 1.51e-06
+    deciles p=0.1: -0.80664 (formula -0.80671); p=0.9: +0.80664 (formula +0.80671)
+  (187 s)

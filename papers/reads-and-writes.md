@@ -1267,7 +1267,9 @@ removed: the rational slopes are the relation space of counts. Counting them nee
 their law. Sized by the sum a + b (fractions up to a denominator) they carry the sum share, by the Euclidean norm (the
 Gaussian integers) the turn, by the larger the line: FWD's three laws, in integers, quartiles within 1.4·10⁻⁴ at
 N = 10⁴, the distance to each law falling as 1/N, lowest terms changing nothing. Sized by the product, no norm, no law
-settles: ln s spreads as ln N, the ray's dx/x with no total (the finite-N quartiles predicted from area were killed).
+settles: ln s spreads as ln N, the ray's dx/x with no total; its quartiles at finite N are ±(½ + c/ln N), the
+lattice's rows giving c = γ − ½ and lowest terms c = γ − ½ − ζ′(2)/ζ(2) (Dirichlet's hyperbola method; a prediction from
+area alone was killed, this one held blind at N = 10⁸ to 2·10⁻⁵).
 Under all four the median sat exactly at the corner at every N, before any size was declared. These are R1618's four
 ways two parts stand against a whole, now as four heights on one relation space. A reproduction (Peyre 1995; Franel and
 Landau 1924); the four read as one fact was not found in two searches. The lattice alone is some 600 times more even
