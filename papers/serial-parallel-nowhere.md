@@ -10024,6 +10024,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   π²/(6 ln(1/c))). E0 to E9, kills written; a quick check below 60 and three record lengths were seen first and are
   declared. Known beforehand: Euclid, Stern, Brocot, Minkowski, Salem, Parry, Thaler, Yao and Knuth, Giampieri and
   Isola: a reproduction whichever way it falls. Not yet run.
+- **EUC run 1** (18 Dec 2026; Tom: "yes, write the EUC plan and run it"; `runs/euc/euc.py`, `run1.txt`, the script
+  written after the plan was merged). Nothing killed, E0 to E8. Euclid's fold ends on all 304,191 fractions with
+  a + b ≤ 1,000, the kept bits the fraction; the word as a binary number is ?(b/(a + b)) on 27,397; it keeps ds/s and,
+  with a factor λ, ds/((s + c)(1 + cs)), the sum's paint at λ = 2, the square's fold the line's law (exact at 200
+  rational points). A law with a total drains to the ends (the middle half's heat 1/3 to 0.185 in twenty passes); the
+  n-th bit holds 0.918, 0.865, … 0.596 at n = 24 under Bayes–Laplace (the Cauchy's 0.976 … 0.602), the shortfall 7.03
+  bits and rising against the doubling's 0.0323; the slots' heats 2·10⁸ to 1 at n = 24 (n against F₂ₙ); the mean word
+  58.535 and 72.632 bits at N = 10⁴ and 3·10⁴ (predicted 58.51, 72.60) against 24.9 and 28.0 to name a fraction; a
+  pass's entropy times ln(1/c) within 1.6·10⁻¹¹ of π²/6 at c = 2⁻⁴⁰. BIT's limit 0.0310378 is (4G/π − ln π)/ln 2. A
+  reproduction; the reading (E9): Euclid's fold works on the counts and ends at their common unit, a writer's
+  arithmetic (R1607), and a heat, a total and a whole bit a pass come together only for the doubling of the two; the
+  four paints of HTS are four folds' kept laws. No new rule. *Reads and Writes* §15 ("The fold that ends on a
+  fraction"), clauses in §3 and §11, eight references; the runs file §75.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

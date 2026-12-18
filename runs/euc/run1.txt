@@ -1,0 +1,112 @@
+E0. BIT's limit in closed form (not blind)
+  integral            0.031037751977142145735418425401461
+  (4G/pi - ln pi)/ln2 0.031037751977142145735418425401461
+  => E0: held  (difference 2.15e-41)
+
+E1. The fold ends on every fraction, and the kept bits are the fraction (a + b <= 1,000)
+  coprime pairs 304,191; corner not reached 0; passes != quotients' sum - 1: 0;
+  not written back 0; exchange not the word turned over 0; longest word 998
+  => E1: held
+
+E2. The record is long
+       N        fractions  log2    mean word  predicted   mean runs  predicted  division steps  word/log2
+      100          3,043  11.571     15.451     15.448      3.424      3.427        3.924       1.335
+    1,000        304,191  18.215     33.751     33.759      5.368      5.368        5.868       1.853
+    3,000      2,736,187  21.384     44.771     44.766      6.293      6.293        6.793       2.094
+   10,000     30,397,485  24.857     58.535     58.515      7.308      7.308        7.808       2.355
+   30,000    273,571,773  28.027     72.632     72.599      8.234      8.234        8.734       2.591
+  (N = 100, 1,000, 3,000 were seen before the plan: 15.451, 33.751, 44.771 and 3.924, 5.868, 6.793 steps)
+  => E2: held  (word 58.535 against 58.51 +- 0.25, 72.632 against 72.60 +- 0.40; runs 7.3079 against 7.308, 8.2337 against 8.234, +- 0.01)
+
+E3. Minkowski's map carries Euclid's fold to the doubling (a + b <= 300)
+  fractions 27,397; word as 0.b1...bn1 != ?(b/(a + b)): 0; g(E(s)) != 2 g(s) mod 1: 0
+  => E3: held
+
+E4. Each paint is a fold's kept law (200 rational points, in fractions)
+  the doubling keeps ds/(1 + s^2): failures 0 of 200
+  E_lambda at lambda =    3 keeps ds/((s + c)(1 + cs)), c =    2: failures 0 of 200
+  E_lambda at lambda =    2 keeps ds/((s + c)(1 + cs)), c =    1: failures 0 of 200  = ds/(1 + s)^2, the sum's paint
+  E_lambda at lambda =  3/2 keeps ds/((s + c)(1 + cs)), c =  1/2: failures 0 of 200
+  E_lambda at lambda =  5/4 keeps ds/((s + c)(1 + cs)), c =  1/4: failures 0 of 200
+  E_lambda at lambda =  9/8 keeps ds/((s + c)(1 + cs)), c =  1/8: failures 0 of 200
+  E_lambda at lambda =    1 keeps ds/((s + c)(1 + cs)), c =    0: failures 0 of 200  = ds/s, Euclid's fold, the product's paint
+  the square's fold Q keeps the line's law (ds below the corner, ds/s^2 above): failures 0 of 200
+  Euclid's fold and ds/s^0: kept at 0 of 200 points
+  Euclid's fold and ds/s^1: kept at 200 of 200 points
+  Euclid's fold and ds/s^2: kept at 0 of 200 points
+  => E4: held
+
+E5. With no total the heat drains to the ends: the heat in 1/2 <= s <= 2 after n passes
+   n   from Bayes-Laplace   from the Cauchy   ln2/heat - ln n (BL)
+   0   0.333333            0.409666                 -
+   1   0.300000            0.339003             2.310
+   2   0.278571            0.303807             1.795
+   3   0.263170            0.281348             1.535
+   4   0.251357            0.265313             1.371
+   5   0.241895            0.253079             1.256
+   6   0.234077            0.243320             1.169
+   7   0.227465            0.235284             1.101
+   8   0.221769            0.228505             1.046
+   9   0.216790            0.222679             1.000
+  10   0.212384            0.217595             0.961
+  11   0.208446            0.213104             0.927
+  12   0.204896            0.209095             0.898
+  13   0.201672            0.205486             0.872
+  14   0.198725            0.202211             0.849
+  15   0.196017            0.199221             0.828
+  16   0.193515            0.196474             0.809
+  17   0.191193            0.193939             0.792
+  18   0.189031            0.191588             0.776
+  19   0.187009            0.189400             0.762
+  20   0.185113            0.187356             0.749
+  the doubling from Bayes-Laplace, n = 0, 1, 2, 4, 8, 12: 0.33333333, 0.38196601, 0.40152703, 0.40912072, 0.40966339, 0.40966552   (the Cauchy's 0.40966553)
+  => E5: held  (falls at every pass: True; hand values: True; at n = 20 0.1851 and 0.1874 in [0.11, 0.22], apart 0.0022; the doubling off by 8.4e-09)
+
+E6. Euclid's bits under a law with a heat; E7. the slots' heat  (n to 24; the half below the corner)
+   n   bit n holds (BL)  (Cauchy)   shortfall n - H_n (BL)  (Cauchy)   (BL) x ln n   least dot  greatest dot  F_2n
+   1     1.000000      1.000000          0.0000            0.0000       0.0000         1             1             1
+   2     0.918296      0.976325          0.0817            0.0237       0.6365         2             3             3
+   3     0.864502      0.918848          0.2172            0.1048       0.9498         3             8             8
+   4     0.825051      0.868927          0.3922            0.2359       1.1438         4            21            21
+   5     0.794269      0.829649          0.5979            0.4063       1.2783         5            55            55
+   6     0.769250      0.798392          0.8286            0.6079       1.3783         6           144           144
+   7     0.748315      0.772853          1.0803            0.8350       1.4562         7           377           377
+   8     0.730411      0.751465          1.3499            1.0835       1.5188         8           987           987
+   9     0.714836      0.733186          1.6351            1.3504       1.5707         9          2584          2584
+  10     0.701099      0.717301          1.9340            1.6331       1.6143        10          6765          6765
+  11     0.688849      0.703309          2.2451            1.9297       1.6518        11         17711         17711
+  12     0.677820      0.690844          2.5673            2.2389       1.6843        12         46368         46368
+  13     0.667812      0.679635          2.8995            2.5593       1.7129        13        121393        121393
+  14     0.658668      0.669473          3.2408            2.8898       1.7383        14        317811        317811
+  15     0.650264      0.660196          3.5906            3.2296       1.7609        15        832040        832040
+  16     0.642499      0.651677          3.9481            3.5779       1.7814        16       2178309       2178309
+  17     0.635293      0.643812          4.3128            3.9341       1.7999        17       5702887       5702887
+  18     0.628577      0.636517          4.6842            4.2976       1.8168        18      14930352      14930352
+  19     0.622295      0.629722          5.0619            4.6679       1.8323        19      39088169      39088169
+  20     0.616399      0.623370          5.4455            5.0445       1.8466        20     102334155     102334155
+  21     0.610850      0.617412          5.8346            5.4271       1.8597        21     267914296     267914296
+  22     0.605613      0.611806          6.2290            5.8153       1.8720        22     701408733     701408733
+  23     0.600657      0.606517          6.6284            6.2088       1.8834        23    1836311903    1836311903
+  24     0.595957      0.601515          7.0324            6.6072       1.8940        24    4807526976    4807526976
+  asymptote for (bit n holds) x ln n: pi^2/(6 ln 2) = 2.3731 (reported, not a kill)
+  => E6: held  (falls: True; hand values: True; bit 24 holds 0.5960 in [0.40, 0.75], shortfall 7.032 in [4, 10]; the Cauchy's above: True, within 0.1 from n = 6: True (largest gap 0.0291))
+  the doubling's 2^8 slots under Bayes-Laplace: shortfall 0.03228 bits, greatest over least heat 1.98780
+  the doubling's 2^12 slots under Bayes-Laplace: shortfall 0.03229 bits, greatest over least heat 1.99923
+  the doubling's 2^16 slots under Bayes-Laplace: shortfall 0.03229 bits, greatest over least heat 1.99995
+  least dot = n with one slot (the end slot, heat (2/pi) arctan(1/n)): True; greatest = F_2n with one slot: True; that slot the alternating word's: True
+  at n = 24 the end slot holds 0.02651 of the heat, the alternating 1.324e-10: 2.003e+08 to 1
+  => E7: held  (the doubling's factor at 2^12 slots 1.99923)
+
+E8. Along the family the bit a pass goes as the total comes
+  total at c =     0.5: closed form 1.848392481493187491779, quadrature off by 0.0
+  total at c =    0.25: closed form 2.957427970389099986847, quadrature off by 0.0
+  total at c =  0.0625: closed form 5.566923238379482328182, quadrature off by 0.0
+  h(1) = 0.6931471805599453094172321; ln 2 = 0.6931471805599453094172321; off by 0.0
+  h(c) in bits at c = 1, 1/2, 1/4, 1/8, 1/16: 1.0, 0.9721214, 0.89893371, 0.80300455, 0.70441208
+  c = 2^-10: I(c) = 3.27243453298969 (pi^2/3 = 3.28986813369645); h ln(1/c)/(pi^2/6) = 1 - 0.0053  (tolerance 0.02)
+  c = 2^-20: I(c) = 3.28983787754915 (pi^2/3 = 3.28986813369645); h ln(1/c)/(pi^2/6) = 1 - 9.2e-6  (tolerance 0.0001)
+  c = 2^-40: I(c) = 3.28986813364238 (pi^2/3 = 3.28986813369645); h ln(1/c)/(pi^2/6) = 1 - 1.64e-11  (tolerance 1.0e-8)
+  => E8: held
+
+Killed: none.   19 s
+
