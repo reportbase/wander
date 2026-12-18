@@ -8998,6 +8998,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Fresnel, coupled modes, two-flavour neutrinos, equal-mass collisions) and in amounts (decay into a stable daughter, a
   reversible exchange, a constant transfer, a split of a kept total), the pairs that fail, and the series' runs sorted by
   it: no strict relation space in amounts has been tested.
+- **R1689** (18 Dec 2026; Tom: "I think relation spaces are like h and v, different, but anchored to each other, cant
+  have one without the other"; `plans/relation-spaces.md`). A pair is a relation space when, like h and v, its two parts
+  are anchored (neither can be had without the other: an axis comes with the axis across it, a rate with the thing whose
+  rate it is, an amplitude only relative to the other) and different (not two lots of the same stuff); the trade then
+  names the map through KFM's kept form. Replaces R1688's first two points (a whole kept by the physics, one part's gain
+  the other's loss): two pools with a conserved total pass those and are buckets, and a place and its rate fail them and
+  are anchored. Anchoring decides whether a pair is a relation space and the trade decides the map, independently: a turn
+  can run between two bodies (coupled pendulums), and an anchored pair can be boosted, not turned (an event's time and
+  place; a particle's energy and momentum, flat in rapidity). Re-sorted the same day: a vector's components, an
+  oscillation's height and rate, amplitudes, polarization, a free particle's place and momentum are relation spaces; two
+  isotopes, parent and daughter, two pools, two alleles, two detectors (LIGO's H1 and L1) are buckets. KDT run 1 read two
+  relation spaces (the tide, the GPS place and rate) and one pair of buckets (the caesium).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
