@@ -251,6 +251,13 @@ size as ours. Now there is a total, a middle, a circle, a mean, and π; and if t
 every amount it gives is off by the same factor, until something from outside tells it the true size. Neither is free of
 a guess: one guesses its own bucket is the middle, the other that the second bucket matches it (R1674).
 
+Then Tom put the point in one line: "the geometry that creates is a cauchy destiny heat map.  which allows the read to
+be throttled to readers capacity, named K"; and, "yes.   point is N is never read, only  k." However much water there
+is, and however many things are out there, a read holds the same K slots, each with the same share of the heat, the
+first at home and the last reaching the horizon. Nothing is cut off; the picture is just coarser or finer. How much
+there is never comes into the read at all. It comes in only by counting what was written, or by the double vantage
+declaring it (R1675).
+
 How are the folds put together? Tom asked to see it: "Can we show how to create a bytes as a synthesis of reads,
 similar to parallax" (BYS). There are two ways, and the first is parallax's: move the standpoint between reads. The
 baker can keep the slab still and move the knife: each new fold is made at the middle, in heat, of the half kept so

@@ -2786,6 +2786,10 @@ the second bucket equal to the first, V = H, to get a whole: a total, scale, a m
 until a bridge. That is the K geometry and N geometry of §13.1 in one picture, and it says where V = H enters: only
 where shares are turned into amounts, which is where this paper's bridges are needed.
 
+Throttled to K (R1675). The heat map holds the whole sweep in K slots of equal heat, home to the horizon, so the read
+is throttled to K, not truncated; N is never read, only K. Every number in this paper that needs N, a total, a mean, a
+place, an amount, comes by a count of writes or a declaration, and a bridge carries it; none of it comes out of a read.
+
 Geometry names no setter (R1669). The stage prefers no end, so what tips a write is injected from outside the cycle, by
 the play: gravity on a beam, a chemical gradient, anything with two parties; the tilt is the sign of h − v whatever
 supplies it (R1655). A discrete thing meets the stage through its own discrete capacity K, and that capacity is adapted
