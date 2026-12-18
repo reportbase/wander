@@ -9630,6 +9630,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   near misses and more than two parties. Tom's "these are internal documents so they only need to make sense to us" is
   read as closing R1681's acronym question: no pass on the papers; the essay names the two vantages in words first and
   the acronyms after.
+- **Reads and Writes, Part I rewritten** (18 Dec 2026; Tom: "yes, proceed with part 1", taking the outline's O1–O5 as
+  proposed: *Reads and Writes* kept as the title, one file, about half the length, a and b in Part I and h and v from
+  Part II, Part I first, the physics paper unchanged): `papers/reads-and-writes.md` holds the opening and Part I,
+  relation space with no geometry in it: §1 relation a and relation b (the definition, the test, what it is not,
+  whatever exists has one, prior to geometry, examples, more than two), §2 the weight (the heat, its premise, the
+  median, no mean, the total a completion, charts, four fills), §3 the read (the sweep, K not N, the slots, the corner
+  is the thumb, one bit, the river), §4 things are writes (synthesis, the record, K where read and write meet), §5 the
+  cycle (the handover, the number system, CBU, CNS, the beam), §6 the two vantages (sizes or none, K and N geometry, V*,
+  flaws, where each is the route). Parts II and III are placeholders; the old parts stand for them until the draft is
+  whole.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

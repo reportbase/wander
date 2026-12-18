@@ -1988,3 +1988,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   edited), the live parts standing until the new draft is whole; the outline, the map from every record section, the
   survival checklist and points O1–O5 in `plans/rw-relation-space-outline.md`; the new paper to be `papers/reads-and-
   writes.md`. Ruling in SPN; CLAUDE.md's line at the top of the first group.
+
+  18 Dec 2026, `papers/reads-and-writes.md` (Tom: "yes, proceed with part 1"): the rewritten *Reads and Writes*, begun
+  from relation space (R1682). The opening and Part I (§1–§6, relation space with no geometry, in a and b) are
+  written; Parts II (geometry, h and v) and III (other relation spaces) are placeholders, and `papers/readers-and-
+  writers.md` and `papers/reads-and-writes-part-2.md` stand for them until the draft is whole. Plan and checklist:
+  `plans/rw-relation-space-outline.md`.
