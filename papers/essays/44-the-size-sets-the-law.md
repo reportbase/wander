@@ -71,15 +71,16 @@ near home or the horizon, is set by how the points were sized, and nothing else.
 fixed from K; how the count falls needs a size, a declaration, the N side. HTS found this in the integers, where
 nothing about it could be a habit of a picture or a choice of chart.
 
-## The size whose total is in the logarithms
+## The size with no total
 
 The product is the odd one. ab ≤ N is no norm: it does not scale like a length, and the region it cuts out, under a
 hyperbola, has no edge where the axes are, running out along both. Its area as seen from the slopes is N ds/(2s), the
-ray's own even measure dx/x (Haar's on the multiplicative line), which has no total. The counts have none, but the
-logarithms do: ln a + ln b at most ln N, two logarithms sharing one budget, more of one less room for the other, a
-relation space whose total is ln N. On the counts, with no total, the paint never settles: the slopes' logarithm spreads
-wider as N grows, by ln N, and more and more of the count lands in the map's end slots. The map still holds all of it,
-home to the horizon, K slots whatever N; that is the cull's whole point. What has no limit is the paint.
+ray's own even measure dx/x (Haar's on the multiplicative line), which has no total. In logarithms the cutoff is ln a +
+ln b at most ln N: a cap declared on two independent amounts, which can crowd each other under it but are not anchored
+to each other, so not a relation space (buckets with a lid). With no total, the paint never settles: the slopes'
+logarithm spreads wider as N grows, by ln N, and more and more of the count lands in the map's end slots. The map still
+holds all of it, home to the horizon, K slots whatever N; that is the cull's whole point. What has no limit is the
+paint.
 
 So HTS scaled by ln N and asked for the quarter marks of ln s / ln N. The plan predicted them from the area, as the
 other three had been predicted, at about ±0.45 to ±0.47 over N = 10⁴ to 10⁷. The box gave ±0.569, ±0.556, ±0.547,
@@ -143,12 +144,12 @@ HTT asked the same of triples (a, b, c). The map there is the 2D Cauchy on the o
 at K = 2 held exactly again: the six orderings of a, b and c equal in count at every N, (1, 1, 1) alone on the triple
 corner. Under the sum, the length and the larger, each pair's paint falls on its two-party map as it did in two parties,
 and statistics of all three tell the paints apart at values fixed beforehand (the share with a² ≥ b² + c²: 1 − ln 2, 1 −
-1/√2, π/12, each within 2.7·10⁻⁴ at N = 400). Under the product the counts have no total, but the three logarithms share
-one, ln N, more of one less for the others, and read against that budget the pair's paint narrows: its scaled quartile
-goes from ½ to 1 − 1/√2, reached as 0.303 at N = 10⁹, its first-order term the count's (an even simplex of total ln N +
-3γ − 1, found from run 1 and held blind in run 2). Where a norm declares a total, a pair's paint is the same read alone
-or in the whole; under the product the third party moves the pair's share of the whole budget, and the pair's own chord,
-ln b over ln a + ln b, is predicted not to move (HTT run 3, planned). In every case the map stayed where it was.
+1/√2, π/12, each within 2.7·10⁻⁴ at N = 400). Under the product the counts have no total; the cutoff caps the three
+logarithms' sum at ln N, and read against that cap the pair's paint narrows: its scaled quartile goes from ½ to 1 −
+1/√2, reached as 0.303 at N = 10⁹, its first-order term the count's (an even simplex of total ln N + 3γ − 1, found from
+run 1 and held blind in run 2). Where a norm declares a total, a pair's paint is the same read alone or in the whole;
+under the product the third party moves the pair's share of the cap, since more of c leaves less room for a and b. In
+every case the map stayed where it was.
 
 ## What it taught
 

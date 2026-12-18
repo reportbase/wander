@@ -13,5 +13,6 @@
   named π/2 at 40 digits (Gauss–Bonnet, two routes). Small triangles inside one facing (d = 1/4 to 1/128, two centres):
   excess over the 2D Cauchy's area 1 to 2·10⁻³³ at every size, the excess quartering per halving; the plain slope area
   off by the weight at the centre, (1 + s₀² + t₀²)^(3/2), to 10⁻⁵.
-- A reproduction (Helmholtz 1868, Lie 1890, Beltrami 1868, Gauss 1828, Bonnet 1848). The reading: the curve is the
-  relation's, its sign the composition law's, present in every piece; flat is what composes independent amounts.
+- A reproduction (Helmholtz 1868, Lie 1890, Beltrami 1868, Gauss 1828, Bonnet 1848). The reading (R1692): +1 is the one
+  relation space's own curve, h and v, present in every piece; the boost's −1 and the flat laws belong to laws that are
+  not relation spaces.
