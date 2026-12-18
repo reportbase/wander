@@ -92,7 +92,7 @@ one cycle, and these numbers as its bookkeeping.
 | Result | Value | Where measured | Classical source |
 | --- | --- | --- | --- |
 | K equal-heat slots of the Cauchy carry log₂ K bits | within 3·10⁻⁵ to 2.6·10⁻⁴ bits, K = 2 to 64 | BIT run 1 (LIGO, KiDS) | the quantile quantizer: equal-probability cells maximize entropy (Shannon) |
-| The chord's rational slots (no π) | all but 0.0310378 bits in the limit | BIT run 1 | the same, at a lay not equal in heat |
+| The chord's rational slots (no π) | all but 0.0310378 bits in the limit, (4G/π − ln π)/ln 2 (EUC E0) | BIT run 1 | the same, at a lay not equal in heat |
 | One sweep leaves one bit; a word of log₂ K bits is a synthesis of log₂ K sweeps | 47 of 47 bits exact; one byte bit for bit by parallax and by the handover | WRI run 1, DGT run 1, BYS run 1 | the chain rule of entropy |
 | A word's holding as K grows: one read, three, six | 0.69–0.78, 0.98–0.99, 1.000 of the likelihood's information | CRS run 2 (Auger) | grouped Fisher information; Sheppard |
 | K's reach and step | span (2K/π)², corner step π/K; about 0.234 K² parts | R1662, KAL | slot edges H·tan(jπ/2K) |

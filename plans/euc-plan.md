@@ -196,3 +196,47 @@ their heats and entropies; mpmath at 40 digits for E0 and E8.
   run only places Euclid's fold beside them.
 
 ## Runs
+
+### Run 1 (18 Dec 2026; `python3 runs/euc/euc.py`, output `runs/euc/run1.txt`, 19 s; the first and only attempt)
+
+Nothing killed.
+
+- **E0 held** (not blind): the integral and (4G/π − ln π)/ln 2 agree to 10⁻⁴⁰: 0.031037751977142145735418425401.
+- **E1 held**: 304,191 coprime pairs with a + b ≤ 1,000; every one reaches the corner, in the partial quotients' sum
+  less one passes; every word written back gives the fraction; the exchange's word is the word turned over. The
+  longest word, 998 bits, is 1/999's.
+- **E2 held**: mean word 58.535 at N = 10⁴ (predicted 58.51 ± 0.25) and 72.632 at 3·10⁴ (72.60 ± 0.40), over
+  30,397,485 and 273,571,773 fractions; mean runs 7.3079 and 8.2337 (7.308 and 8.234, ± 0.01). The word's length over
+  log₂ of the number of fractions: 1.335, 1.853, 2.094, 2.355, 2.591 at N = 100 to 3·10⁴. The three sizes seen
+  beforehand came out as seen (15.451, 33.751, 44.771), by a different method (the tree walked from the corner).
+- **E3 held**: 27,397 fractions with a + b ≤ 300; the word read as 0.b₁…bₙ1 is ?(b/(a + b)) for every one, and
+  g(E(s)) = 2g(s) mod 1.
+- **E4 held**: every transfer identity exact at 200 rational points: the doubling and ds/(1 + s²) (at y = D(t), t
+  rational, so that both preimages are fractions); E_λ and ds/((s + c)(1 + cs)) at λ = 3, 2, 3/2, 5/4, 9/8 and 1; the
+  square's fold and the line's law; Euclid's fold keeps ds/s at all 200 and ds, ds/s² at none.
+- **E5 held**: the heat in ½ ≤ s ≤ 2 falls at every pass from both starts; from Bayes–Laplace 0.333333, 0.300000,
+  0.278571 at n = 0, 1, 2 and 0.1851 at n = 20; from the Cauchy 0.409666 to 0.1874; the two 0.0022 apart at n = 20.
+  Under the doubling Bayes–Laplace's is within 8·10⁻⁹ of 0.409666 at n = 12.
+- **E6 held**: the n-th bit holds 1, 0.918296, 0.864502, … 0.595957 at n = 24 under Bayes–Laplace and 1, 0.976325,
+  0.918848, … 0.601515 under the Cauchy, falling at every n, the Cauchy's above at every n ≥ 2 and within 0.029 from
+  n = 6. The shortfall at n = 24: 7.032 bits (Bayes–Laplace), 6.607 (the Cauchy), rising about 0.4 a pass. The
+  doubling's slots under Bayes–Laplace: 0.03229. Reported: ΔHₙ·ln n = 1.894 at n = 24 against the asymptote 2.373,
+  still climbing (1.61 at n = 10, 1.85 at n = 20).
+- **E7 held**: for n = 2 to 24 the least a₁a₂ + b₁b₂ is n, in one slot of the half below the corner (the end slot),
+  and the greatest F₂ₙ, in one slot, the alternating word's. At n = 24 the end slot holds 0.0265 of the heat and the
+  alternating one 1.3·10⁻¹⁰: 2.0·10⁸ to 1. The doubling's 2¹² slots under Bayes–Laplace lie within a factor 1.99923.
+- **E8 held**: the total's closed form against quadrature below 10⁻⁴⁰ at c = ½, ¼, 1/16; h(1) = ln 2 to 10⁻⁴⁰; h(c)
+  in bits 1, 0.9721, 0.8989, 0.8030, 0.7044 at c = 1, ½, ¼, 1/8, 1/16; h·ln(1/c)/(π²/6) = 1 − 5.3·10⁻³, 1 − 9.2·10⁻⁶,
+  1 − 1.6·10⁻¹¹ at c = 2⁻¹⁰, 2⁻²⁰, 2⁻⁴⁰.
+- **E9**, the reading, stands as written: none of E1, E4, E6, E8 was killed.
+
+Post hoc, read off the output and not predicted: ln 2 over the middle heat, less ln n, is still falling at n = 20
+(2.31, 1.00, 0.75 at n = 1, 9, 20), so Thaler's constant is not reached there; the fitted lower terms of E2's word
+length held to 0.02 and 0.03 at the two blind sizes.
+
+What the run does not show: that no other law with a density is kept by Euclid's fold (cited, Parry and Thaler; the
+run checked three powers), and that Minkowski's law has no density (cited, Salem; the run shows the slots' heats
+2·10⁸ to 1 apart at n = 24 and the bits' holding falling, which is what a singular law looks like at finite depth).
+
+Account: *Reads and Writes* §15 ("The fold that ends on a fraction"), a clause in §11 and E0's closed form in §3; the
+runs file §75; SPN "EUC run 1".

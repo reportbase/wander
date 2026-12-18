@@ -236,7 +236,7 @@ factor (2K/π)², and the step at the corner is about π/K. At K = 256 the edges
 **Equal slots carry the most.** Slots of equal weight carry the most bits per slot, the quantile quantizer's classical
 result. **Measured** (BIT run 1, LIGO and KiDS, K = 2 to 64): the Cauchy's slots, fixed from K alone, came within 3·10⁻⁵
 to 2.6·10⁻⁴ bits of log₂ K; the chord's equal steps, rational and π-free, fell short by up to 0.03 bits (exact limit
-0.0310378); and the doublings about one bit lost a doubling of K past 16 (R1644). When data are counted in slots, exact
+0.0310378, which is (4G/π − ln π)/ln 2 with G Catalan's constant; EUC); and the doublings about one bit lost a doubling of K past 16 (R1644). When data are counted in slots, exact
 ties at an edge a symmetry fixes must be allowed for: 553 KiDS float32 shares sit exactly on the corner, and numpy's
 tan(π/4) is one unit in the last place below 1, where the π-free corner is exact.
 
@@ -1120,7 +1120,8 @@ carry
 π at odd ν (1/π, 2/(π√3), 8/(3π√5)) and none at even (1/(2√2), 3/8) (STT). The doubling map s ↦ 2s/(1 − s²) is Boole's
 (1857) and the logistic map's (Ulam–von Neumann 1947), ln 2 a step; from 3/7 its twelfth denominator has 9,950 binary
 digits
-(CHS). A gain in the pool engine runs 1.5 to 2 digits a contact (POL runs 8 and 9). The thumb is a mean share times a
+(CHS); the fold that does end on every fraction is Euclid's subtraction, which keeps no law with a total (EUC, §15). A
+gain in the pool engine runs 1.5 to 2 digits a contact (POL runs 8 and 9). The thumb is a mean share times a
 length:
 ∫ h dℓ = 1, chord 1/√2 × √2, arc 1/Ω × Ω, square ½ × 2 (Cauchy 1841, Crofton 1868, Buffon 1777; ONE, exact). The joins:
 2Ω = π the semicircle, 4Ω = 2π the circle, 8Ω = 4π the sphere, each a join of sweeps that changes none (R1105, R1114).
@@ -1712,6 +1713,36 @@ count's (an even simplex of total ln N + 3γ − 1, held blind). Where a norm de
 read alone or in the whole; under the product the third party moves the pair's share of the cap; in every case the cull
 is the map's and the paint the count's.
 
+**The fold that ends on a fraction** (EUC). The handover never closes on a fraction (§11, CHS), and number theory has a
+fold that does: Euclid's subtraction, the smaller count taken from the larger, which on the share s = b/a is s/(1 − s)
+below the corner and s − 1 above it. Like the doubling it is rational, with no root and no π, commutes with the
+exchange, lays each side of the corner over the whole, and keeps which side: one bit a pass. Set beside the doubling,
+in fractions and integers: on every fraction with a + b ≤ 1,000 (304,191 of them) it reaches the corner, in as many
+passes as the partial quotients add up to less one, and the kept bits written back are the fraction, its path in the
+Stern–Brocot tree. Read as a binary number the word is Minkowski's ?(b/(a + b)): that is the chart carrying Euclid's
+fold to the doubling, as the turn's share (the double vantage's writing) carries the handover, and it sends every
+fraction to a dyadic one, where the turn's share of a rational slope is rational only at home and the corner (Niven).
+What Euclid's fold keeps is ds/s, the product's paint above, which has no total; a law with a total passed through it
+drains to the ends, the heat between ½ and 2 falling from 1/3 to 0.185 in twenty passes from Bayes–Laplace and from
+0.410 to 0.187 from the Cauchy, where the doubling brings Bayes–Laplace within 10⁻⁸ of the Cauchy's 0.409666 in twelve.
+Its bits are fair only under Minkowski's law, which has no density (Salem 1943). Under a law with a heat the n-th bit
+holds less each pass, 0.918, 0.865, … 0.596 at n = 24 under Bayes–Laplace and 0.976, 0.919, … 0.602 under the Cauchy,
+the shortfall 7.03 bits of 24 and rising where the doubling's stops at the lean, 0.0323; and its 2ⁿ slots hold heats
+from (2/π)·arctan(1/n) at the ends to (2/π)·arctan(1/F₂ₙ) at the alternating word, 2·10⁸ to 1 at n = 24. The record is
+long: over the fractions with a + b ≤ 3·10⁴ the mean word is 72.6 bits, (6/π²)·ln²N to leading order (Yao and Knuth
+1975), against the 28.0 that naming one of them needs. And Euclid's fold is the chord's fold (§2) with its factor 2
+taken out: λs/(1 − s) below the corner and (s − 1)/λ above keeps ds/((s + c)(1 + cs)), c = λ − 1, the sum's paint and a
+whole bit at λ = 2; its total is 2 ln(1/c)/(1 − c²) and a pass's entropy goes as π²/(6 ln(1/c)) when λ → 1, the bit a
+pass going to nothing as the total goes without bound (Giampieri and Isola 2005, in another form). So each of the four
+paints is the kept law of a fold with the exchange: the length's of the composition, the sum's of the chord's fold, the
+larger's of the doubling carried through its own share (four pieces), the product's of Euclid's. The reading: Euclid's
+fold works on the counts and ends at their common unit, a counted total reached in finitely many steps (R1607), a
+writer's arithmetic; the doubling works on the relation and asks no count. A heat, a total and a whole bit a pass come
+together only for the doubling of the two; an end on every fraction is Euclid's alone. Every piece is classical (Euclid;
+Stern 1858; Brocot 1861; Minkowski 1904; Parry 1962; Thaler 1983): a reproduction, nothing killed, the reading ours. It
+places Euclid's fold beside the handover and does not force the Cauchy, since the chord's fold has a whole bit too
+(R1686).
+
 ## 16. The thesis met
 
 **What counts.** The thesis is reproduction (R1598; Tom: "Reproducing known dhv results with shv math is the thesis.
@@ -2112,3 +2143,21 @@ usually cited.
 *Added with the rewrite, 18 December 2026, as they are usually cited; the sources of the runs are in the physics paper
 and
 the plans.*
+
+- Brocot, A. (1861). Calcul des rouages par approximation, nouvelle méthode. *Revue Chronométrique* 3, 186–194.
+- Giampieri, M. and Isola, S. (2005). A one-parameter family of analytic Markov maps with an intermittency transition.
+  *Discrete and Continuous Dynamical Systems* 12(1), 115–136.
+- Minkowski, H. (1904). Zur Geometrie der Zahlen. *Verhandlungen des III. Internationalen Mathematiker-Kongresses in
+  Heidelberg*, 164–173.
+- Parry, W. (1962). Ergodic properties of some permutation processes. *Biometrika* 49, 151–154.
+- Salem, R. (1943). On some singular monotonic functions which are strictly increasing. *Transactions of the American
+  Mathematical Society* 53, 427–439.
+- Stern, M. A. (1858). Ueber eine zahlentheoretische Funktion. *Journal für die reine und angewandte Mathematik* 55,
+  193–220.
+- Thaler, M. (1983). Transformations on [0, 1] with infinite invariant measures. *Israel Journal of Mathematics* 46,
+  67–96.
+- Yao, A. C. and Knuth, D. E. (1975). Analysis of the subtractive algorithm for greatest common divisors. *Proceedings
+  of the National Academy of Sciences* 72(12), 4720–4722.
+
+*Added with EUC, 18 December 2026, as they are usually cited; Giampieri and Isola and Yao and Knuth were found by a
+search that day, the rest are not checked against the originals.*

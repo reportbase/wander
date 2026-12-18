@@ -1,6 +1,28 @@
 
 
 
+## 75. The fold that ends on a fraction (EUC run 1)
+
+`plans/euc-plan.md`, `runs/euc/euc.py`, `run1.txt`; SPN "EUC run 1". Integers and fractions for the identities, numpy
+for the slots, mpmath at 40 digits. Predictions E0 to E9 written first and merged before the script.
+
+- Run 1 (18 Dec 2026, Tom: "yes, write the EUC plan and run it"): **nothing killed.** Euclid's subtraction as a fold
+  with the exchange, s/(1 − s) below the corner and s − 1 above, set beside the doubling. It ends on every fraction
+  with a + b ≤ 1,000 (304,191), the kept bits written back the fraction; the word as a binary number is Minkowski's
+  ?(b/(a + b)) (27,397 fractions). It keeps ds/s and, of ds/s^p, nothing else; with a factor λ on it,
+  ds/((s + c)(1 + cs)), c = λ − 1, the sum's paint at λ = 2; the square's fold keeps the line's law (200 rational
+  points each, exact). A law with a total drains to the ends under it: the heat between ½ and 2 falls from 1/3 to
+  0.185 in twenty passes from Bayes–Laplace and from 0.410 to 0.187 from the Cauchy. Its n-th bit holds 0.918, 0.865,
+  … 0.596 (n = 24) under Bayes–Laplace and 0.976, 0.919, … 0.602 under the Cauchy, the shortfall 7.03 and 6.61 bits
+  of 24 and rising, against the doubling's 0.0323; its slots' heats run 2·10⁸ to 1 at n = 24 (end slot against the
+  alternating word, a₁a₂ + b₁b₂ = n against F₂ₙ). Mean word 58.535 and 72.632 bits over the fractions with
+  a + b ≤ 10⁴ and 3·10⁴ (predicted 58.51 and 72.60), against 24.9 and 28.0 to name one. Along the family the total is
+  2 ln(1/c)/(1 − c²) and a pass's entropy times ln(1/c) tends to π²/6 (within 1.6·10⁻¹¹ at c = 2⁻⁴⁰).
+- E0: BIT's limit 0.0310378 bits is (4G/π − ln π)/ln 2, G Catalan's constant, to 10⁻⁴⁰.
+- A reproduction (Euclid; Stern 1858; Brocot 1861; Minkowski 1904; Salem 1943; Parry 1962; Thaler 1983; Yao and
+  Knuth 1975; Giampieri and Isola 2005). The reading: Euclid's fold works on the counts and ends at their common
+  unit; a heat, a total and a whole bit a pass come together only for the doubling of the two.
+
 ## 74. The curve found without V (CRV runs 2 to 4)
 
 `plans/crv-plan.md` (Run 2), `runs/crv/crv2.py`, `run2.txt`; SPN "CRV run 2". Fractions only in the evidence; sympy for
