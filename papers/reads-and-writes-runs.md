@@ -1969,3 +1969,27 @@ three norms' quartiles came first and was declared.
   ±(½ + (γ − ½)/ln N) to the bins' resolution; the median exact; the counts within 3·10⁻⁷. The deciles, reported, off
   by up to 2·10⁻³, where the rows near the axes are fewest.
 
+## 72. The height sets the law in three dimensions (HTT run 1)
+
+`plans/htt-plan.md`, `runs/htt/predict.py`, `predict.txt`, `htt.py`, `run1.txt`; SPN "HTT run 1". Every predicted
+number from the continuum laws before any triple was counted; the product's code checked against brute force at a size
+outside the plan.
+
+- Run 1 (18 Dec 2026, Tom: "run htt"): **H1, H3, H4, H5 and H7 held; H2 killed for the sum (band) and the larger
+  (falling clause at exactness), held for the length; H6 killed on its size, its sign held.**
+  - Triples a, b, c ≥ 1 under the sum, the length and the larger (N = 100 to 400, up to 6.4·10⁷), and the product
+    (N = 10⁵ to 10⁸, 1.8·10¹⁰ triples at 10⁸), primitive and all.
+  - The six orderings equal in count and (1, 1, 1) alone on the triple corner at every N (H1).
+  - A pair keeps its 2D law: at N = 400 the length's quartiles 0.415473 and 2.406895, the sum's 0.335766 and
+    2.978261 (error 2.9/N, the band 2/N too tight), the larger's exactly 1/2 and 2 at every N (H2).
+  - The norms part on joint statistics: the median share of three, the cone a² ≥ b² + c² and a ≥ b + c within
+    2.7·10⁻⁴ of 0.292893, 0.306853 (1 − ln 2), 1/4; 0.312757, 0.292893 (1 − 1/√2), 0.216347; 1/3, 0.261799 (π/12), 1/6
+    (H3); lowest terms changing them by at most 2.5·10⁻³ (H4).
+  - The product: the pair's scaled log-quartile 0.31096 to 0.30422 (all), 0.31969 to 0.31056 (primitive), toward
+    1 − 1/√2, where 2D's is ½ (H5): the third party narrows the pair. The first-order heuristic killed, its excess a
+    third of the measured (H6); counts within 1.3·10⁻⁶ of Piltz at 10⁸ (H7).
+  - Read after: the excess is c/ln N with c ≈ 0.71 for all triples, near 3γ − 1, Piltz's linear coefficient; unchecked.
+- A reproduction (Peyre 1995; Piltz 1881). The reading: in three parties as in two, the median is the relation
+  space's and the law the declared size's; under these norms a pair read alone carries the law of the pair in the whole;
+  where there is no total, the parties share one logarithmic budget and the third changes the pair.
+

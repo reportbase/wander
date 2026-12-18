@@ -1274,6 +1274,12 @@ Under all four the median sat exactly at the corner at every N, before any size 
 ways two parts stand against a whole, now as four heights on one relation space. A reproduction (Peyre 1995; Franel and
 Landau 1924); the four read as one fact was not found in two searches. The lattice alone is some 600 times more even
 than chance where the Gaussian primes sit near it (GPD): that evenness is the primes'.
+In three parties (HTT) the same holds: the six orderings of (a, b, c) are equal in count at every N; under the sum, the
+length and the larger each pair keeps its two-party law, while statistics of all three part the norms at values fixed
+beforehand (the cone a² ≥ b² + c² holds 1 − ln 2, 1 − 1/√2 and π/12 of the triples, within 2.7·10⁻⁴ at N = 400); under
+the product, with no total, the three logarithms share one budget and the pair's scaled quartile falls from ½ to 1 −
+1/√2, approached as 0.304 at N = 10⁸. A pair read alone carries the law of the pair in the whole where a total is
+declared, and not where none is.
 
 ## 16. The thesis met
 

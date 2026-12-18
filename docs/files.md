@@ -2036,3 +2036,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   norms; three joint statistics part the norms (table in the plan); under the product the pair's scaled log-quartile
   tends to 1 − 1/√2, not ½, and a heuristic first-order term and the Piltz count are predicted beside it. Kills
   HK1–HK7. Not run; the run script will be `runs/htt/htt.py`.
+
+18 Dec 2026, HTT run 1 (`runs/htt/htt.py`, `run1.txt`; Tom: "run htt"): H1, H3, H4, H5, H7 held; H2 killed for the sum
+  and the larger by the letter of its band and falling clause, held for the length; H6 killed on its size. Results in
+  the plan's Runs section, the runs file §72 and a closing sentence of *Reads and Writes* §15's "The size sets the
+  law". The product's code (pairs weighted by ⌊N/(ab)⌋, Möbius over e³ with ln a shifted by ln e) checked against
+  brute force at N = 2,000. Not done: a run 2 to test the post-hoc c = 3γ − 1 blind.

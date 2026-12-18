@@ -1,0 +1,137 @@
+
+sum, N = 100  (1.7 s)
+  prim n = 135,739  orderings [21863, 21863, 21863, 21863, 21863, 21863]  ties 4,561  b<a 67,109 b>a 67,109  a=b=c 1
+       pair quartiles: ba 0.342857 2.916667  ca 0.342857 2.916667  cb 0.342857 2.916667   largest rel. error 2.86e-02
+       joint: median a/(a+b+c) 0.293478  cone 0.305564  a>=b+c 0.250046   largest abs. error 1.29e-03   (2/N = 2.00e-02)
+       K = 256 slots of the 2D law, Var/mean 38.3320
+  all  n = 161,700  orderings [25736, 25736, 25736, 25736, 25736, 25736]  ties 7,284  b<a 79,625 b>a 79,625  a=b=c 33
+       pair quartiles: ba 0.346153 2.888894  ca 0.346153 2.888894  cb 0.346153 2.888894   largest rel. error 3.85e-02
+       joint: median a/(a+b+c) 0.293478  cone 0.304966  a>=b+c 0.250000   largest abs. error 1.89e-03   (2/N = 2.00e-02)
+       K = 256 slots of the 2D law, Var/mean 81.7888
+
+sum, N = 200  (3.1 s)
+  prim n = 1,098,601  orderings [180043, 180043, 180043, 180043, 180043, 180043]  ties 18,343  b<a 546,243 b>a 546,243  a=b=c 1
+       pair quartiles: ba 0.338235 2.956525  ca 0.338235 2.956525  cb 0.338235 2.956525   largest rel. error 1.47e-02
+       joint: median a/(a+b+c) 0.293233  cone 0.306251  a>=b+c 0.249993   largest abs. error 6.02e-04   (2/N = 1.00e-02)
+       K = 256 slots of the 2D law, Var/mean 75.4196
+  all  n = 1,313,400  orderings [213972, 213972, 213972, 213972, 213972, 213972]  ties 29,568  b<a 651,750 b>a 651,750  a=b=c 66
+       pair quartiles: ba 0.339623 2.944440  ca 0.339623 2.944440  cb 0.339623 2.944440   largest rel. error 1.89e-02
+       joint: median a/(a+b+c) 0.293334  cone 0.305985  a>=b+c 0.250000   largest abs. error 8.68e-04   (2/N = 1.00e-02)
+       K = 256 slots of the 2D law, Var/mean 144.0751
+
+sum, N = 400  (7.4 s)
+  prim n = 8,827,132  orderings [1459020, 1459020, 1459020, 1459020, 1459020, 1459020]  ties 73,012  b<a 4,401,397 b>a 4,401,397  a=b=c 1
+       pair quartiles: ba 0.335766 2.978261  ca 0.335766 2.978261  cb 0.335766 2.978261   largest rel. error 7.30e-03
+       joint: median a/(a+b+c) 0.293051  cone 0.306580  a>=b+c 0.250004   largest abs. error 2.73e-04   (2/N = 5.00e-03)
+       K = 256 slots of the 2D law, Var/mean 196.6481
+  all  n = 10,586,800  orderings [1744611, 1744611, 1744611, 1744611, 1744611, 1744611]  ties 119,134  b<a 5,273,500 b>a 5,273,500  a=b=c 133
+       pair quartiles: ba 0.336449 2.972217  ca 0.336449 2.972217  cb 0.336449 2.972217   largest rel. error 9.35e-03
+       joint: median a/(a+b+c) 0.293104  cone 0.306453  a>=b+c 0.250000   largest abs. error 4.00e-04   (2/N = 5.00e-03)
+       K = 256 slots of the 2D law, Var/mean 337.6932
+
+length, N = 100  (1.6 s)
+  prim n = 428,341  orderings [69704, 69704, 69704, 69704, 69704, 69704]  ties 10,117  b<a 212,484 b>a 212,484  a=b=c 1
+       pair quartiles: ba 0.419355 2.384616  ca 0.419355 2.384616  cb 0.419355 2.384616   largest rel. error 1.24e-02
+       joint: median a/(a+b+c) 0.312977  cone 0.292013  a>=b+c 0.216554   largest abs. error 8.81e-04   (2/N = 2.00e-02)
+       K = 256 slots of the 2D law, Var/mean 44.0618
+  all  n = 511,776  orderings [82581, 82581, 82581, 82581, 82581, 82581]  ties 16,290  b<a 253,154 b>a 253,154  a=b=c 57
+       pair quartiles: ba 0.421053 2.374997  ca 0.421053 2.374997  cb 0.421053 2.374997   largest rel. error 1.65e-02
+       joint: median a/(a+b+c) 0.312977  cone 0.291589  a>=b+c 0.216593   largest abs. error 1.30e-03   (2/N = 2.00e-02)
+       K = 256 slots of the 2D law, Var/mean 93.5418
+
+length, N = 200  (3.3 s)
+  prim n = 3,455,941  orderings [569239, 569239, 569239, 569239, 569239, 569239]  ties 40,507  b<a 1,721,219 b>a 1,721,219  a=b=c 1
+       pair quartiles: ba 0.416666 2.400002  ca 0.416666 2.400002  cb 0.416666 2.400002   largest rel. error 5.92e-03
+       joint: median a/(a+b+c) 0.312821  cone 0.292462  a>=b+c 0.216441   largest abs. error 4.32e-04   (2/N = 1.00e-02)
+       K = 256 slots of the 2D law, Var/mean 101.8030
+  all  n = 4,141,525  orderings [679273, 679273, 679273, 679273, 679273, 679273]  ties 65,887  b<a 2,059,743 b>a 2,059,743  a=b=c 115
+       pair quartiles: ba 0.417647 2.394367  ca 0.417647 2.394367  cb 0.417647 2.394367   largest rel. error 8.29e-03
+       joint: median a/(a+b+c) 0.312850  cone 0.292275  a>=b+c 0.216472   largest abs. error 6.18e-04   (2/N = 1.00e-02)
+       K = 256 slots of the 2D law, Var/mean 178.8006
+
+length, N = 400  (9.9 s)
+  prim n = 27,762,775  orderings [4600120, 4600120, 4600120, 4600120, 4600120, 4600120]  ties 162,055  b<a 13,854,378 b>a 13,854,378  a=b=c 1
+       pair quartiles: ba 0.415473 2.406895  ca 0.415473 2.406895  cb 0.415473 2.406895   largest rel. error 3.04e-03
+       joint: median a/(a+b+c) 0.312796  cone 0.292696  a>=b+c 0.216393   largest abs. error 1.97e-04   (2/N = 5.00e-03)
+       K = 256 slots of the 2D law, Var/mean 161.2590
+  all  n = 33,321,533  orderings [5509416, 5509416, 5509416, 5509416, 5509416, 5509416]  ties 265,037  b<a 16,616,517 b>a 16,616,517  a=b=c 230
+       pair quartiles: ba 0.415930 2.404252  ca 0.415930 2.404252  cb 0.415930 2.404252   largest rel. error 4.14e-03
+       joint: median a/(a+b+c) 0.312808  cone 0.292606  a>=b+c 0.216409   largest abs. error 2.87e-04   (2/N = 5.00e-03)
+       K = 256 slots of the 2D law, Var/mean 336.8602
+
+larger, N = 100  (1.7 s)
+  prim n = 832,693  orderings [135739, 135739, 135739, 135739, 135739, 135739]  ties 18,259  b<a 413,303 b>a 413,303  a=b=c 1
+       pair quartiles: ba 0.500000 1.999999  ca 0.500000 1.999999  cb 0.500000 1.999999   largest rel. error 7.15e-07
+       joint: median a/(a+b+c) 0.333333  cone 0.260812  a>=b+c 0.166666   largest abs. error 9.88e-04   (2/N = 2.00e-02)
+       K = 256 slots of the 2D law, Var/mean 72.3441
+  all  n = 1,000,000  orderings [161700, 161700, 161700, 161700, 161700, 161700]  ties 29,800  b<a 495,000 b>a 495,000  a=b=c 100
+       pair quartiles: ba 0.505051 1.999999  ca 0.505051 1.999999  cb 0.505051 1.999999   largest rel. error 1.01e-02
+       joint: median a/(a+b+c) 0.333333  cone 0.260349  a>=b+c 0.166650   largest abs. error 1.45e-03   (2/N = 2.00e-02)
+       K = 256 slots of the 2D law, Var/mean 136.6700
+
+larger, N = 200  (3.3 s)
+  prim n = 6,664,993  orderings [1098601, 1098601, 1098601, 1098601, 1098601, 1098601]  ties 73,387  b<a 3,320,265 b>a 3,320,265  a=b=c 1
+       pair quartiles: ba 0.502513 1.989998  ca 0.502513 1.989998  cb 0.502513 1.989998   largest rel. error 5.03e-03
+       joint: median a/(a+b+c) 0.333333  cone 0.261324  a>=b+c 0.166667   largest abs. error 4.75e-04   (2/N = 1.00e-02)
+       K = 256 slots of the 2D law, Var/mean 126.2848
+  all  n = 8,000,000  orderings [1313400, 1313400, 1313400, 1313400, 1313400, 1313400]  ties 119,600  b<a 3,980,000 b>a 3,980,000  a=b=c 200
+       pair quartiles: ba 0.502513 1.999999  ca 0.502513 1.999999  cb 0.502513 1.999999   largest rel. error 5.03e-03
+       joint: median a/(a+b+c) 0.333333  cone 0.261118  a>=b+c 0.166662   largest abs. error 6.81e-04   (2/N = 1.00e-02)
+       K = 256 slots of the 2D law, Var/mean 269.4800
+
+larger, N = 400  (13.5 s)
+  prim n = 53,254,855  orderings [8827132, 8827132, 8827132, 8827132, 8827132, 8827132]  ties 292,063  b<a 26,578,750 b>a 26,578,750  a=b=c 1
+       pair quartiles: ba 0.500000 1.999999  ca 0.500000 1.999999  cb 0.500000 1.999999   largest rel. error 7.15e-07
+       joint: median a/(a+b+c) 0.333333  cone 0.261575  a>=b+c 0.166667   largest abs. error 2.25e-04   (2/N = 5.00e-03)
+       K = 256 slots of the 2D law, Var/mean 261.9028
+  all  n = 64,000,000  orderings [10586800, 10586800, 10586800, 10586800, 10586800, 10586800]  ties 479,200  b<a 31,920,000 b>a 31,920,000  a=b=c 400
+       pair quartiles: ba 0.501252 1.999999  ca 0.501252 1.999999  cb 0.501252 1.999999   largest rel. error 2.50e-03
+       joint: median a/(a+b+c) 0.333333  cone 0.261476  a>=b+c 0.166666   largest abs. error 3.23e-04   (2/N = 5.00e-03)
+       K = 256 slots of the 2D law, Var/mean 562.5400
+
+== norms: verdicts
+H1 orderings equal, pair medians 1, (1,1,1) alone: held
+H2 sum    : error at 400 7.30e-03 (band 5.0e-03), at 100 2.86e-02: KILLED
+H2 length : error at 400 3.04e-03 (band 5.0e-03), at 100 1.24e-02: held
+H2 larger : error at 400 7.15e-07 (band 5.0e-03), at 100 7.15e-07: KILLED
+H3 sum    : error at 400 2.73e-04 (band 5.0e-03), at 100 1.29e-03: held
+H3 length : error at 400 1.97e-04 (band 5.0e-03), at 100 8.81e-04: held
+H3 larger : error at 400 2.25e-04 (band 5.0e-03), at 100 9.88e-04: held
+H4 sum    : largest primitive/all difference at 400 2.03e-03: held
+H4 length : largest primitive/all difference at 400 1.10e-03: held
+H4 larger : largest primitive/all difference at 400 2.50e-03: held
+
+product, N = 1e+05  (1 s, 30 squarefree e)
+  all  quartiles of ln(b/a)/ln N -0.31096 +0.31096   median ln a/ln N 0.26445   heuristic 0.29879 (off +0.01217)   2D 0.50671
+       count 7.518850e+06 against Piltz 7.518346e+06 (rel. +6.70e-05)   joint (ln a, ln b)/L against the even triangle, total variation 0.3424
+  prim quartiles of ln(b/a)/ln N -0.31969 +0.31969   median ln a/ln N 0.26021   heuristic 0.31137 (off +0.00832)   2D 0.55621
+       count 6.704215e+06 against Piltz 6.703925e+06 (rel. +4.33e-05)   joint (ln a, ln b)/L against the even triangle, total variation 0.3576
+
+product, N = 1e+06  (4 s, 61 squarefree e)
+  all  quartiles of ln(b/a)/ln N -0.30782 +0.30782   median ln a/ln N 0.26880   heuristic 0.29780 (off +0.01001)   2D 0.50559
+       count 1.060306e+08 against Piltz 1.060286e+08 (rel. +1.88e-05)   joint (ln a, ln b)/L against the even triangle, total variation 0.2652
+  prim quartiles of ln(b/a)/ln N -0.31572 +0.31572   median ln a/ln N 0.26701   heuristic 0.30829 (off +0.00743)   2D 0.54684
+       count 9.364778e+07 against Piltz 9.364671e+07 (rel. +1.14e-05)   joint (ln a, ln b)/L against the even triangle, total variation 0.2823
+
+product, N = 1e+07  (25 s, 133 squarefree e)
+  all  quartiles of ln(b/a)/ln N -0.30575 +0.30575   median ln a/ln N 0.27109   heuristic 0.29710 (off +0.00864)   2D 0.50479
+       count 1.421760e+09 against Piltz 1.421756e+09 (rel. +2.99e-06)   joint (ln a, ln b)/L against the even triangle, total variation 0.1948
+  prim quartiles of ln(b/a)/ln N -0.31285 +0.31285   median ln a/ln N 0.27030   heuristic 0.30609 (off +0.00676)   2D 0.54015
+       count 1.246651e+09 against Piltz 1.246648e+09 (rel. +2.12e-06)   joint (ln a, ln b)/L against the even triangle, total variation 0.2114
+
+product, N = 1e+08  (171 s, 284 squarefree e)
+  all  quartiles of ln(b/a)/ln N -0.30422 +0.30422   median ln a/ln N 0.27414   heuristic 0.29658 (off +0.00764)   2D 0.50419
+       count 1.836247e+10 against Piltz 1.836245e+10 (rel. +1.29e-06)   joint (ln a, ln b)/L against the even triangle, total variation 0.1350
+  prim quartiles of ln(b/a)/ln N -0.31056 +0.31056   median ln a/ln N 0.27309   heuristic 0.30444 (off +0.00612)   2D 0.53513
+       count 1.600938e+10 against Piltz 1.600937e+10 (rel. +8.11e-07)   joint (ln a, ln b)/L against the even triangle, total variation 0.1529
+
+== product: verdicts
+H5 all : held
+H6 all  within 0.004 of the heuristic at 1e7, 1e8: KILLED
+H7 all  count within 1e-3 of Piltz: held
+H5 prim: held
+H6 prim within 0.004 of the heuristic at 1e7, 1e8: KILLED
+H7 prim count within 1e-3 of Piltz: held
+H6 primitive above all at every N: held
+
+247 s
