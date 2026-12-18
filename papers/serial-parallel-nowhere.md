@@ -10037,6 +10037,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   arithmetic (R1607), and a heat, a total and a whole bit a pass come together only for the doubling of the two; the
   four paints of HTS are four folds' kept laws. No new rule. *Reads and Writes* §15 ("The fold that ends on a
   fraction"), clauses in §3 and §11, eight references; the runs file §75.
+- **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
+  put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
+  independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
+  two stations (Seattle and Charleston over Boston), two instruments driven by one phase, predicted the Cauchy at
+  z = (b/a)e^{iφ} from 2024's harmonic constants. Test year 2023; bands from 2,000 simulated years (R1668). Whether the
+  anchoring, not the instrument count, sets the law (R1692, R1693).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
