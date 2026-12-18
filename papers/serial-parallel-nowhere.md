@@ -9652,6 +9652,21 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   belong to whom (rates, code, the Tangent Bridge, RAH and MSR, rationals, roots and limits, ELM, the constant and the
   pole, PYT and PYK, four identities). Written from three fact sheets of the records' §0–§10 by subagents; histories of
   kills and retired wording left in the records. Part III and the closing to come.
+- **Reads and Writes, Part III and the closing rewritten** (18 Dec 2026; Tom: "yes, proceed with part 3").
+  `papers/reads-and-writes.md` gains Part III, other relation spaces read the same way as geometry: §12 directions in
+  data (FWD, ISO, GSC, VGT, GRH; the Cauchy misread as a law of amounts, CCA, FLR, ORB, CAH, CMU; find the z, two passes
+  and four refusals), §13 spin, light and a pull (ISX to BLS; the half-angle stage, R1626, SML to FRD; the pull in the
+  four homes, R1485, with the aggregation law and Funk–Hecke, things writes and aggregation open, R1671, R1679), §14 the
+  engines (POL, ENG, PEB, PSV, one top, TTC, CNB, VSK; laws and memory, LWS, PIE, NTN), §15 the cycle, measured (the
+  central hypothesis and TCK; OBP, letting go, the most a pass yields; FDD, FDC, GRC; writes as parallax, PBY to ENS;
+  clusters, PLM to XTL; the beam, RTD to HLR; the Haar identification, GPD to TRC) and §16 the thesis met (R1598 to
+  R1602, R1615, R1651, R1652; RCP, SHX, SHR, SHS, PIT, DRV, DIF; the seams by kind; the double vantage's flaws; the
+  three conditions where the read wins; what stays a reading). The closing: classical and ours, the open questions, code
+  and data, and the old reference list carried whole with six added. The draft is whole, about 26,000 words. A scripted
+  scan found every checklist code and every Part III code from the fact sheets in the text; three numbers missed on the
+  first scan and nine codes (LNS, MVM, ACC, LDL, CRC, ACS, CDW, SEP, OCD) were added; one sentence on aimed reads was
+  corrected against physics §6.4 (they fail on the binary pulsars, 1.2·10⁸ times the allowance). Not done: a line-by-
+  line read against the records.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
