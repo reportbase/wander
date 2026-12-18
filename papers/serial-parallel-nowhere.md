@@ -10007,6 +10007,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and its open item "a third pass" becomes a pass predicted to fail on buckets. The physics paper §9 gains the KDT
   account after the LIGO paragraph; its preferred-path line, its open list and its code-and-data list name KDT. CLAUDE.md's
   "Still open" line too.
+- **CRV run 4 planned** (18 Dec 2026; Tom: "yes, write the plan for crv run 4"): the curve in half-slopes z = a + ib,
+  where the turn's metric 4|dz|²/(1 + |z|²)² needs no square and an edge's direction at A toward B is
+  (B − A)(1 + A·B̄), the composition (z − A)/(1 + Āz) carried to two dimensions. Predictions E1 to E5 (`plans/crv-plan.md`):
+  the direction from the circle, symbolically; the half-slope L equal to run 2's slope L exactly on every run 2 and 3
+  triangle; 200 random rational triangles all fractions; signs, closing, additivity; the limit at rate d with the chord
+  area (edges bow in this chart). The root of runs 2 and 3 read as the chart's, not the route's. Not yet run.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
