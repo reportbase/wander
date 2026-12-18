@@ -2089,3 +2089,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
 18 Dec 2026, essay 45 (`papers/essays/45-a-third-party.md`, Tom: "write an essay on what htt taught"): HTT told in
   R1687's terms, opening on a recipe in whole cups; the second half of essay 44. Listed in the essays' README and
   `essays.html`; SPN records it as "Essay 45".
+
+*HTT run 3 planned; the product's total restated (18 Dec 2026, Tom: "but do you notice that more h means less v.   it
+  must be a relation space.", then "yes, plan htt run 3 and fix the wording").* `plans/htt-plan.md` gains "Run 3
+  plan": the pair read on its own chord, r = ln b/(ln a + ln b), under abc ≤ N and ab ≤ N, predicted by
+  `runs/htt/predict3.py` (output `predict3.txt`) from a mass model (harmonic lumps γ at the end rows, the floors
+  spread evenly), H12 to H15, band 2/L², sizes 10⁶ to 10⁹; the script `runs/htt/htt3.py` is to be written at run time.
+  Essays 44 and 45, *Reads and Writes* §15, the runs file §72 and the e44 and e45 cards now say the product's counts
+  have no total while the logarithms share ln N, a relation space, and that what the third party moved was the pair's
+  share of that whole.

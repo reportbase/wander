@@ -22,7 +22,13 @@ distinguishes the forms is what each needs, never a different number. What the s
 as gravity's, the weight a consequence of the inverse square. Here the weight is the stage's heat: the law of a
 standpoint's directions, the same for a look with no mass in it and for every arrangement of matter. What is gravity's
 is on the paint's side, the amount along each direction. The separation is of roles; a pull needs both, and no
-classical number changes. The separation runs one way only (R1197): the Cauchy form, a theorem for any pull falling as the inverse square (its potential harmonic, the Poisson kernel its weight), fixes the heat and says nothing about the paint, and different paints can give the same pull outright (a point mass and a uniform shell of the same mass pull alike everywhere outside the shell; matter rearranged inside a body without changing its outer field is not met outside), the classical non-uniqueness of the gravity inverse problem. So a density, a shape or a depth comes from elsewhere (run 11's line and ball curves not told apart). Each item below is a case of it. Eight so far, each from a run, each classical in
+classical number changes. The separation runs one way only (R1197): the Cauchy form, a theorem for any pull falling as
+the inverse square (its potential harmonic, the Poisson kernel its weight), fixes the heat and says nothing about the
+paint, and different paints can give the same pull outright (a point mass and a uniform shell of the same mass pull
+alike everywhere outside the shell; matter rearranged inside a body without changing its outer field is not met
+outside), the classical non-uniqueness of the gravity inverse problem. So a density, a shape or a depth comes from
+elsewhere (run 11's line and ball curves not told apart). Each item below is a case of it. Eight so far, each from a
+run, each classical in
 its mathematics, the details in the lists below:
 
 1. *Corners without an amount.* A pull through a plane has the look's corners (half within one height across a thumb,
@@ -89,7 +95,8 @@ its mathematics, the details in the lists below:
    payload r/a holds on every conic (dM = (r/a)·dF); and the ellipse of eccentricity e and the hyperbola of 1/e share
    k exactly (tanh η and coth η), their maps differing by tan ↔ tanh, the parabola the exchange's fixed point.
 
-None of this is new physics or a mechanism, and a pull is not a look (R1183, R1318). "New" is said of the way of thinking: the
+None of this is new physics or a mechanism, and a pull is not a look (R1183, R1318). "New" is said of the way of
+thinking: the
 formulas are classical, and that an even spread from a point lands on a plane as the Cauchy is in print for light.
 
 *Where a pull keeps the read's law.*
@@ -102,8 +109,10 @@ formulas are classical, and that an even spread from a point lands on a plane as
   matter per direction at slope r, and a facing takes exactly that back, so the sheet's pull straight down is even per
   direction, the uniform turn.
 - A buried body is found as a standpoint is. Along the ground over a long buried cylinder the pull is exactly a Cauchy
-  curve, and its depth is the curve's half-width at half height; over a ball the half-width is 0.77 of the depth. This is
-  "find the z" (§2) used in practice: the law's scale is the distance to its source. (Geophysics' depth rules, checked in Unsworth's lecture notes, and
+  curve, and its depth is the curve's half-width at half height; over a ball the half-width is 0.77 of the depth. This
+  is
+  "find the z" (§2) used in practice: the law's scale is the distance to its source. (Geophysics' depth rules, checked
+  in Unsworth's lecture notes, and
   upward continuation, Blakely 1995 §12.1; `plans/fcl-literature.md`.)
 - Light bent past masses on one line keeps the Cauchy along that line: images that follow the Cauchy with point z come
   from sources that follow the Cauchy with point z − Σ εᵢ/(z − aᵢ), and Cauchy sources are seen as one Cauchy per
@@ -116,7 +125,8 @@ formulas are classical, and that an even spread from a point lands on a plane as
   scaling and its strength is not.
 - It has no facing. Given one for a moment, what is taken from in front less what is taken from behind is the pull along
   that facing, where a read's two halves add to all there is. Six facings give the whole pull. The facings without their
-  directions give one amount only. Inside an even shell every facing equals its opposite: the nothing there is a balance,
+  directions give one amount only. Inside an even shell every facing equals its opposite: the nothing there is a
+  balance,
   each side far from nothing.
 - One facing of an endless even world has no total (a sideways take over a sheet grows without limit), as the Cauchy has
   no mean; only the difference of opposite facings has a limit.
@@ -168,7 +178,8 @@ far along; a place's pull has each direction and how much matter lies along it, 
 pull to the read's situation and adds per direction only the amount, so the stage and the paint are the line along which
 the classical law is built. This is support of the kind the framing can have (R1229): it derives the same result,
 no new or different physics (Newton's cone argument already holds the content), and here a simpler route to one part,
-the inside of a shell from a chord's two equal angles with no field equation; and a pull is still not a look: it shares the stage
+the inside of a shell from a chord's two equal angles with no field equation; and a pull is still not a look: it shares
+the stage
 and sums along each direction where a read counts once. Light and gravity stand on it alike (LGS, LNS, exact): the
 brightness theorem (radiance unchanged along a ray) is light's inverse square as the column is gravity's, so a ball's
 light is B·D and its pull Gρ(4R/3)·D on one D, and one ball's pull over its light is a mass-to-light reading with no
@@ -187,8 +198,10 @@ ring √(θ₊|θ₋|) and the source's place from the images' directions, their
 distances' ratio, so the unseen lens is placed by it; the turning pair's mass ratio, separation and places from six
 directions, unmoved by scaling with Kepler's rate. The lens's mass needs its distances. For a point mass the ring is the
 geometric mean of the images' distances, the exchange's corner; for an isothermal sphere it is their arithmetic mean:
-which mean is the corner belongs to the deflection law, the paint, not to the stage. (3) Tried once (FCL run 11), on the one clean site an open search found: two measured profiles across a railway tunnel
-of built depth (Blecha and Mašín, the Březno tunnel; the values read from the paper's figure). Fitting the Cauchy's curve
+which mean is the corner belongs to the deflection law, the paint, not to the stage. (3) Tried once (FCL run 11), on the
+one clean site an open search found: two measured profiles across a railway tunnel
+of built depth (Blecha and Mašín, the Březno tunnel; the values read from the paper's figure). Fitting the Cauchy's
+curve
 gives the depth from the profile's width alone, with no density: 18.9 ± 2.3 m and 13.6 ± 1.8 m against mid-heights of
 16.25 m and 17.25 m, their mean 15.6 ± 1.4 m against 16.75 m. So the rule holds there to the profile's noise, about
 2 m in 17, and no better; the same data cannot tell the line's curve from the ball's. On a messy site (Medford Cave,
@@ -200,13 +213,15 @@ corner again. The fit gives D₁ = 1.64 ± 0.39 m against the 2.0 m the building
 the fit's mirror solution with the sensors swapped, taken by its absolute value; my code). On curves with no noise the
 tunnel alone, a box 2 m across, reads 2.11 m, nearly as a line, and the walls and ground of the authors' own site model
 pull the reading to 1.82 m; the data sit within half an error of that. Two measured sites, both within their errors,
-with no density and no G; still two sites, and errors of 9–24%. The same curve's height (DEN, R1311): with the depth read,
+with no density and no G; still two sites, and errors of 9–24%. The same curve's height (DEN, R1311): with the depth
+read,
 A = 2Gλ gives the missing mass per metre, G carried in; −3,778 ± 1,434 kg/m against the plans' −7,454 (the box at
 −1,800 kg/m³), 49% short and killed, but within half an error of the authors' site model read the same way (−4,377). The
 walls and ground move the depth read 14% and the mass read 46%: the width is the stage's and hardly notices the
 neighbours, the height is the paint's and takes up everything in view. Put as a rule (R1315): **the width reads where,
 unmoved by the neighbours; the height reads how much, of everything in view**, so a mass read from a curve is the
-whole site's until the other bodies are known and taken out, and naming it one body's is bookkeeping. No density comes out of the curve; one comes out
+whole site's until the other bodies are known and taken out, and naming it one body's is bookkeeping. No density comes
+out of the curve; one comes out
 only with the plans' area divided in (R1197), and with the tunnel's area alone it reads 912 kg/m³, half the soil's,
 because the mass is the site's. (4) Begun (MVM,
 exact) for a mass in uniform motion: a look and a pull, one direction at rest, part. The look points where the light
@@ -222,7 +237,10 @@ smaller), while for an isothermal sphere the extra paths cancel and the delay is
 opposite charge, toward one place, ½aT² along its acceleration (T the light-time), where it will be a light-time later;
 its weak-field gravity pulls toward a place seven times as far, (7/2)aT², the departure a·r/c² times the sine of the
 angle, unmoved by scaling every length and time. What accelerates the mass is left out, and its own field would add,
-so the 7/2 was the moving mass's part of the pull; a pair in orbit, each mass accelerated by the other and nothing left out at the first post-Newtonian order (ACC run 2, checked exactly against the Einstein–Infeld–Hoffmann equation), keeps it: the partner adds terms in G² and in the velocities and none with an acceleration (classical). (5) Done once (`plans/fcl-literature.md`): that an even spread from a point lands on a plane as the Cauchy is in
+so the 7/2 was the moving mass's part of the pull; a pair in orbit, each mass accelerated by the other and nothing left
+out at the first post-Newtonian order (ACC run 2, checked exactly against the Einstein–Infeld–Hoffmann equation), keeps
+it: the partner adds terms in G² and in the velocities and none with an acceleration (classical). (5) Done once
+(`plans/fcl-literature.md`): that an even spread from a point lands on a plane as the Cauchy is in
 print for light (Lu 2020; Dupuy, Belcour and Heitz 2019); its statement for gravity beside a standpoint's directions,
 the add-and-subtract difference and the Cauchy kept along a line of lens masses were not found, in one search. None of
 this is new physics, and a pull is not a look (R1318).
@@ -240,7 +258,8 @@ are stated in z. The shapes were
 PTB's U-shaped octagon, a 16-vertex spiral corridor and a seeded irregular 12-gon, all with rational pivots.
 
 - **The chain is fractions.** Every pair is two fractions, with no root, angle or limit.
-- **It holds no size, place or facing.** Moving, turning or scaling the shape changes no pair. The links' lengths squared
+- **It holds no size, place or facing.** Moving, turning or scaling the shape changes no pair. The links' lengths
+  squared
   change by the scale squared. So the chain is a read and each link a write.
 - **The count is the shape's.** n pivots give 2n − 4 free numbers (12, 28 and 20 here), the shape with place, facing and
   size taken off.
@@ -296,37 +315,48 @@ the record is in the plan. What follows the first sentence of each point is Clau
 ## 3. From §9: completions, run by run
 
 *The test R1348 asked for* (WOS, R1359–R1360; `plans/wos-plan.md`, `runs/wos/`; Tom: "add it and merge"). Each way was
-written out in exact fractions as reads (slopes, composed by s ⊕ a), kept writes and counts, with a tally of every angle,
+written out in exact fractions as reads (slopes, composed by s ⊕ a), kept writes and counts, with a tally of every
+angle,
 trigonometric call, π, square root and limit it needed. A new trace (½ ⊕ ⅓ = 1), a new pivot (a point placed from two
 slopes and one step), more pivots (a U octagon, each corner hidden from some single pivot, placed whole and exactly from
 four), the silhouettes of a polygon (its hull from as many looks as it has edges), a count of steps (3 as 4 strides of
 7/10 and 2/7 of one) and the join of four facings (t ↦ (t + 1)/(1 − t) four times returns every t) all came out with
 every tally zero: each is a finite read–write cycle and nothing else. The parts that are neither appeared only where the
-target needs a completion. One is the round's total: no rational half-slope but 0 and 1 returns within 200 composed reads
-(Niven), and reads of half-slope 1/m pass the horizon at counts N with 2N/m above π (4, 16/5, 79/25, 1571/500). The other
-is the hull of a curved outline: n tangent looks at rational points of the circle give a rational area above π at every n,
-by 0.858 at n = 4 down to 1.8·10⁻⁴ at n = 256. Post hoc, the two completions are one number: the curved hull tends to the
+target needs a completion. One is the round's total: no rational half-slope but 0 and 1 returns within 200 composed
+reads
+(Niven), and reads of half-slope 1/m pass the horizon at counts N with 2N/m above π (4, 16/5, 79/25, 1571/500). The
+other
+is the hull of a curved outline: n tangent looks at rational points of the circle give a rational area above π at every
+n,
+by 0.858 at n = 4 down to 1.8·10⁻⁴ at n = 256. Post hoc, the two completions are one number: the curved hull tends to
+the
 round's area, π, the total the facings need. So silhouettes are finite for a polygon and a limit for a curve; the split
 is by the target, finite or needing the round's total, and whichever way asks for that total meets it only as a limit.
-Runs 1–2 were killed by my code (the tally counted the `log` calls of the comparisons with π and of their printing); run 3
+Runs 1–2 were killed by my code (the tally counted the `log` calls of the comparisons with π and of their printing); run
+3
 killed nothing. A reading, Claude's.
 
 *Is the completion π, or only a limit?* (CPL, R1361–R1362; `plans/cpl-plan.md`, `runs/cpl/`; Tom: "add it and merge").
-Three curved targets were read the same way, in exact fractions, every tally zero. An ellipse's tangent hull is exactly ab
-times the circle's from the same rational points, so its limit is π again. A parabolic segment is a limit for Archimedes'
+Three curved targets were read the same way, in exact fractions, every tally zero. An ellipse's tangent hull is exactly
+ab
+times the circle's from the same rational points, so its limit is π again. A parabolic segment is a limit for
+Archimedes'
 exhaustion (short by exactly 4/3·4⁻ᵏ) and for its tangent hull (over by exactly 2/(3n²)), yet Simpson's rule on three
 reads gives its 4/3 exactly: a law in place of the limit (R864). The area under xy = 1 from 1 to 2 is bracketed by
 rational chords above and rational tangents below at every n, and no finite rule reaches it: it is ln 2. That area is
 the same, exactly, on [a, 2a] for every a, so it is a reading, unmoved by scaling, as the turn's share is. So the part
-that is neither read nor kept write is a completion whose value no fraction is, and there are at least two: π for the turn
+that is neither read nor kept write is a completion whose value no fraction is, and there are at least two: π for the
+turn
 and the logarithm for the scale, the totals of the read's two charts ("π with the direction, e with the distance", §2).
 A curve whose total is a fraction needs none. Classical throughout (Archimedes, Simpson, Saint-Vincent, Lindemann); the
 sorting is Claude's.
 
-*And for length* (ARC, R1363–R1364; `plans/arc-plan.md`, `runs/arc/`; Tom: "add it and merge"). Length reaches further than
+*And for length* (ARC, R1363–R1364; `plans/arc-plan.md`, `runs/arc/`; Tom: "add it and merge"). Length reaches further
+than
 area. A segment between rational points has length √(a fraction), so a polygon's perimeter already needs roots where its
 area did not. The exception is the circle: a tangent polygon at its rational points has each side twice the tangent of a
-rational half-gap, composed by tangent subtraction, so its perimeter is a fraction with no root at all, above 2π at every
+rational half-gap, composed by tangent subtraction, so its perimeter is a fraction with no root at all, above 2π at
+every
 n. The parabola's chords need a root each, and their limit is √5 + ½·ln(2 + √5), a root and the scale's logarithm, found
 exactly by an integer-relation search. The ellipse's rim (a = 2, b = 1, 9.68844822…) and the arc of xy = 1 from 1 to 2
 (1.13209039…) need a root for nearly every side, and their limits are related to no π, logarithm or root in the bases
@@ -340,17 +370,20 @@ two curves that needed the third kind have something in common: the ellipse is t
 lengths (V = cH, c ≠ 1; R533), and the hyperbola is the circle's rule with the boost's sign (PYK's κ = −1). With one
 length turned (c = 1) the perimeter is 2π, the turn's alone. Drawn with two (c = 1/2, 1/3, 2/3, 9/10) it is related to
 no π, root or logarithm in the bases searched (300 digits, coefficients up to 10¹²). The second length enters smoothly:
-(P − π(1 + c))/(1 − c)² tends to π/8, so the departure from the turn's π(1 + c) is second order. The elliptic is π(1 + c)
+(P − π(1 + c))/(1 − c)² tends to π/8, so the departure from the turn's π(1 + c) is second order. The elliptic is π(1 +
+c)
 times the Gauss–Kummer series, every term a fraction in h = ((1 − c)/(1 + c))², and no finite count of its terms closes
 it: a completion again, of a count of fractions. On xy = 1 the exchange holds (its arc on [1/2, 1] equals its arc on
 [1, 2]), and the unit hyperbola's arc to the rational point (5/4, 3/4) is related to nothing in its basis. So the
 elliptic completion appears where a second length enters, a stretch or the boost's sign, and never on the curve the one
-length traces (but see the swing, next). The identities are classical (Legendre, Gauss, Kummer, Ivory, Liouville, Schneider); the absence of a relation
+length traces (but see the swing, next). The identities are classical (Legendre, Gauss, Kummer, Ivory, Liouville,
+Schneider); the absence of a relation
 is bounded by the search, not proved; the placing is Claude's reading. Nothing killed.
 
 *The swing, where it enters on one length* (PND, R1367–R1368; `plans/pnd-plan.md`, `runs/pnd/`; Tom: "add it and
 merge"). A pendulum on a large swing is one length turned, with no second length drawn, and its period over the small
-swing's is (2/π)·K(k²), k = sin(θ₀/2). That ratio is a reading: scaling the length, the pull or both moves it not at all,
+swing's is (2/π)·K(k²), k = sin(θ₀/2). That ratio is a reading: scaling the length, the pull or both moves it not at
+all,
 and it is set by the start alone. At the rational starts k = 3/5, 5/13, 8/17 it is related to no π, logarithm or
 fraction in the basis searched (300 digits, coefficients up to 10¹²); at 90° it is lemniscatic, ½·Γ(¼)²/π^(3/2). It is
 1/AGM(1, k′), Gauss's mean of two lengths taken again and again, one arithmetic mean a fraction and then roots at every
@@ -400,43 +433,60 @@ rational slope through one rational point of a conic meet it again at a rational
 hyperbola and y² = 1 + 4x² every one of 1,959 rational slopes gave a point but the poles, and the points of height up to
 N grew as N. Past genus 0 the walk stops reaching. On y² = 1 − x⁴ (the lemniscate's quartic) and y² = x³ − x only
 x = 0 and ±1 were found up to height 1,000; on y² = x³ − 2 only P = (3, 5) and 2P, one slope in 1,959 (the tangent)
-leading anywhere, and the digits of nP growing as about 0.59·n², a finitely generated group (Mordell), not a fill; on the
+leading anywhere, and the digits of nP growing as about 0.59·n², a finitely generated group (Mordell), not a fill; on
+the
 genus-2 curve y² = x⁵ − x + 1 the same five points at every height. So the half-slope fills exactly the curves whose
 completions are elementary (DEG's degree two or less); the elliptic and beyond are reached by no walk of slopes, only by
 a completion. Classical (Diophantus, Mordell, Néron–Tate, Faltings); the searches are bounded at height 1,000, not
 proved; the link to the read is Claude's reading. Nothing killed.
 
 *What one read holds.* The same sorting asked of one read (RGZ). Its heat on a flat screen square to the look is
-(1/2π)(1 + r²)^(−3/2), r in thumbs from the crosshair, and a region's share of it is exact for the read's own figures: a disc
-about the look 1 − 1/√(1 + r²) (1 − 1/√2 at one thumb); a round cone of directions of half-slope t the same 1 − 1/√(1 + t²)
-wherever it points (its image on the screen an ellipse); any figure with straight edges a sum of arctangents of fractions
+(1/2π)(1 + r²)^(−3/2), r in thumbs from the crosshair, and a region's share of it is exact for the read's own figures: a
+disc
+about the look 1 − 1/√(1 + r²) (1 − 1/√2 at one thumb); a round cone of directions of half-slope t the same 1 − 1/√(1 +
+t²)
+wherever it points (its image on the screen an ellipse); any figure with straight edges a sum of arctangents of
+fractions
 and roots (the square about the look exactly ⅓; Van Oosterom and Strackee's form for a triangle). A circle drawn on the
-screen off the look (centre ½ a thumb out, radius one thumb) gives 0.26055312…, related to no π, root or logarithm in its
+screen off the look (centre ½ a thumb out, radius one thumb) gives 0.26055312…, related to no π, root or logarithm in
+its
 basis at 400 digits (a bound, not a proof). Its edge at each heading carries a root of its own, nested in the heat's
-√(1 + ρ²), so the degree under the root reaches four, DEG's elliptic. Round in the read's terms stays genus 0; round in the
+√(1 + ρ²), so the degree under the root reaches four, DEG's elliptic. Round in the read's terms stays genus 0; round in
+the
 screen's units is a second length drawn on the read's chart, and the elliptic comes with it. One read holds genus 0; the
 link is Claude's reading. Run 1's search found a chance relation at 200 digits, run 2 nothing.
 
 *Two pivots, and which rule brings the elliptic* (TPG, R1376–R1377; `plans/tpg-plan.md`, `runs/tpg/`; Tom: "add it and
 merge"). The gardener's oval is two pivots held together by a kept length. With pivots one unit either side of a middle,
 four rules on a point's two distances r₁ and r₂ draw four curves. The ratio r₁/r₂, which scaling the world leaves alone,
-draws Apollonius's circle; found ray by ray from the rule, its length is 2π times a rational radius (8π/3 at ratio ½, 3π/2
+draws Apollonius's circle; found ray by ray from the rule, its length is 2π times a rational radius (8π/3 at ratio ½,
+3π/2
 at ⅓). The sum (the string), the difference and the product, each moved by scaling, draw the ellipse, the hyperbola and
-Cassini's ovals; their lengths are related to no π, root or logarithm in the basis searched (300 digits, coefficients up to
+Cassini's ovals; their lengths are related to no π, root or logarithm in the basis searched (300 digits, coefficients up
+to
 10¹²), the product's lemniscate exactly Γ(¼)²/√π, the lemniscatic kind. Only the rule that is a reading keeps the length
-element genus 0. What the line sorts is the length, not the curve: the ellipse and the lemniscate are themselves rational
-curves (a walk of slopes lands 511 rational points on the ellipse, none missing; Bernoulli's form satisfies the lemniscate
-exactly), and the areas do not follow it either (πab, and the lemniscate's exactly 2). Classical; the absences bounded, not
+element genus 0. What the line sorts is the length, not the curve: the ellipse and the lemniscate are themselves
+rational
+curves (a walk of slopes lands 511 rational points on the ellipse, none missing; Bernoulli's form satisfies the
+lemniscate
+exactly), and the areas do not follow it either (πab, and the lemniscate's exactly 2). Classical; the absences bounded,
+not
 proved; the sorting is Claude's reading. Nothing killed.
 
-*And in space, where the line stops* (TPS, R1378–R1379; `plans/tps-plan.md`, `runs/tps/`; Tom: "add it and merge"). The same
-four rules, each curve spun about the line through the pivots, give surfaces of area 2π∫ y ds, and there the line does not
-hold. The ratio's sphere is 64π/9. The sum's spheroids are (96π + 200π·arcsin(3/5))/27 and (36π + 75π·arcsin(4/5))/32, and
-the difference's cap (1919π − 3600π·ln(10/9))/12500: elementary, though their rims were elliptic, because for a conic y·ds
+*And in space, where the line stops* (TPS, R1378–R1379; `plans/tps-plan.md`, `runs/tps/`; Tom: "add it and merge"). The
+same
+four rules, each curve spun about the line through the pivots, give surfaces of area 2π∫ y ds, and there the line does
+not
+hold. The ratio's sphere is 64π/9. The sum's spheroids are (96π + 200π·arcsin(3/5))/27 and (36π + 75π·arcsin(4/5))/32,
+and
+the difference's cap (1919π − 3600π·ln(10/9))/12500: elementary, though their rims were elliptic, because for a conic
+y·ds
 has only a quadratic under its root. The product's lemniscate surface is 4π(2 − √2), elementary where its length was
 lemniscatic (the root a perfect square). The other Cassini surfaces are related to nothing in the basis searched (300
-digits, coefficients up to 10¹², Γ(¼)²/√π included). So in space two of the three rules built from amounts give elementary
-areas, and what decides is still the degree under the root (DEG). The ratio's place in the plane was a fact about lengths,
+digits, coefficients up to 10¹², Γ(¼)²/√π included). So in space two of the three rules built from amounts give
+elementary
+areas, and what decides is still the degree under the root (DEG). The ratio's place in the plane was a fact about
+lengths,
 not a law that writes bring the elliptic. Classical; the absences bounded; the sorting Claude's. Run 1 was stopped by my
 code (a cosine rounded below zero at the lemniscate's end); run 2 killed nothing.
 
@@ -453,15 +503,18 @@ runs, kept here with the record so the paper's open questions show only what is 
   already requires; the record's "the read's own length" describes how it is chosen, not a different kind.
 - **O3. Completed joins, and their name.** *Closed (12 November):* a completed join (π, the one-length circle, the
   facings joined) is unmoved by scaling, so it is not a write; it had only an informal name until a word was chosen.
-  The word is the **dual hemispherical vantage** (DHV): both hemispheres at once, from no standpoint, apart from reads and writes (§1, "Reads, writes and
-  the dual hemispherical vantage"). *Settled (R890, R891; R922):* it is neither a kind beside D1–D7 nor their sum. It has no standpoint, so
+  The word is the **dual hemispherical vantage** (DHV): both hemispheres at once, from no standpoint, apart from reads
+  and writes (§1, "Reads, writes and
+  the dual hemispherical vantage"). *Settled (R890, R891; R922):* it is neither a kind beside D1–D7 nor their sum. It
+  has no standpoint, so
   it has nothing to do with reads and writes, and no reads or writes, finite or carried to a limit, make it; it is
   classical geometry, set beside a read's form only for comparison. *Sharpened
   (R796):* what an angle needs comes in two stages. The ratio s = v/h needs nothing; it is the read. The shares h and v
   with h² + v² = 1 need the other party held at the one length (V = H, the one-length circle): with them come
   cos and sin as the shares themselves, √(1 + s²) = 1/h, and halving a turn, t = v/(1 + h). The angle θ needs the circle
   and the turn completed as well (π, a limit): an arc over the radius, counted against the whole. Neither stage needs a
-  true breadth V* or a unit, so neither is a write; both are completed joins, the circle first and π second. *And (R797):* the exact V is a third, the limit of parallax:
+  true breadth V* or a unit, so neither is a write; both are completed joins, the circle first and π second. *And
+  (R797):* the exact V is a third, the limit of parallax:
   unknowable against the universe, knowable across one hemisphere, known only held or written (§1, "Four things").
   *And (R798–R801):* the completed joins are the DHV's, both hemispheres at once with no facing; four identities
   state them, and each has a read's form about the exchange and the corner (§9, "Four identities, one exchange").
@@ -473,23 +526,30 @@ runs, kept here with the record so the paper's open questions show only what is 
 The account is *Reads and Writes* §1, "Collapsing the tower is such a law" and the paragraphs after it (R1450–R1454);
 the predictions and full records are in the plans.
 
-- **PTA** (`plans/pta-plan.md`, `runs/pta/`, 4 Dec, SPN R1447): ENG's sorting put blind to pooltool 0.6.0. A1 killed in its
+- **PTA** (`plans/pta-plan.md`, `runs/pta/`, 4 Dec, SPN R1447): ENG's sorting put blind to pooltool 0.6.0. A1 killed in
+  its
   letter (an angle prefilter before a share test in content), A2–A4 not killed, A6 killed (19 of 20 Froude-scaled shots
   part). With Alciatore's c, `u_sp_proportionality` and the 10⁻⁶ m contact spacer scaled, all 20 bitwise the same game.
-- **MJA** (`plans/mja-plan.md`, `runs/mja/`, 4 Dec, SPN R1448): the same audit on MuJoCo 4.1.0. B1, B3, B6 not killed (the
+- **MJA** (`plans/mja-plan.md`, `runs/mja/`, 4 Dec, SPN R1448): the same audit on MuJoCo 4.1.0. B1, B3, B6 not killed
+  (the
   only angle in a step the quaternion's turn; reversed body order changes nothing under Newton, 6 of 20 under PGS; with
-  the tick, `solref`'s time constant and `solimp`'s width scaled, all 20 the same to 8.5·10⁻¹⁴ L); B2 killed in its letter
+  the tick, `solref`'s time constant and `solimp`'s width scaled, all 20 the same to 8.5·10⁻¹⁴ L); B2 killed in its
+  letter
   (sphere contact by squared distance: the share test multiplied out); B4's letter holds, an auto-reset and an opt-in
   sleep found.
-- **PEX** (`plans/pex-plan.md`, `runs/pex/`, 4 Dec, SPN R1449): the trick-shot engine rewritten with one top. X1 not killed
-  (35 of 35 bitwise at four times the top; 0 of 35 with the tick in seconds); X1b killed (the absolute slip threshold never
-  decides); X2 (Han equal to pooltool's to 8.5·10⁻¹⁶, no trig call) and X3 (squirt to 7·10⁻¹⁸) not killed; X4 killed in its
+- **PEX** (`plans/pex-plan.md`, `runs/pex/`, 4 Dec, SPN R1449): the trick-shot engine rewritten with one top. X1 not
+  killed
+  (35 of 35 bitwise at four times the top; 0 of 35 with the tick in seconds); X1b killed (the absolute slip threshold
+  never
+  decides); X2 (Han equal to pooltool's to 8.5·10⁻¹⁶, no trig call) and X3 (squirt to 7·10⁻¹⁸) not killed; X4 killed in
+  its
   letter (the drag left out); X5 (c) killed (a facing turns in a ball 1.2 R off the bisector); X6 not killed after four
   reference shots re-found and the throw's set-up moved to 13°.
 - **The shared engine** (SPN R1452): the engine moved into `pool-engine.js`, merged with the games page's additions; PEX
   run 1's outputs (scale, solve, Han, squirt, roll, jaws) come out the same through it. Two faults found by the games
   page's tests and fixed in the engine, both leaving PEX's outputs unchanged: a fast ball could pass a rail's segment
-  (each rail now keeps its side, and a table without pockets reads its rails as whole lines, as the old engine did), and a
+  (each rail now keeps its side, and a table without pockets reads its rails as whole lines, as the old engine did), and
+  a
   ball smaller than a pool ball met the cushion past Han's share of 1 (its share now held to a pool ball's).
 
 ## 6. From the central hypothesis: the take–write cycle without a shared tick (RWC runs 3–4)
@@ -512,28 +572,36 @@ the predictions and full records are in the plans.
 
 ## 7. From §7: the thin lens, Brewster and the Smith chart as the exchange (BLS)
 
-*Added 5 Dec 2026 (R1488). The full record, predictions first, is in `plans/bls-plan.md`; the account is in §7, "The same
+*Added 5 Dec 2026 (R1488). The full record, predictions first, is in `plans/bls-plan.md`; the account is in §7, "The
+same
 share elsewhere".*
 - **Run 1** (`runs/bls/bls.py`, R1487): L1, L2 and B2 killed by my denominators (degenerate draws set aside but counted:
   497/500, 478/500); the other twelve not killed.
 - **Run 2** (`runs/bls/bls2.py`): the denominators fixed, nothing killed.
-  - The lens: s′ = 1/s, m = −1/s, the corner u = v = 2f the least separation; a lens guide's cell trace 2 − d/f, elliptic,
+  - The lens: s′ = 1/s, m = −1/s, the corner u = v = 2f the least separation; a lens guide's cell trace 2 − d/f,
+    elliptic,
     parabolic or hyperbolic by d against 4f; at d = 2f the cell squared is −I (two corners, i·i = −1).
-  - Brewster: r_p = 0 exactly when t₁t₂ = 1, at t₁ = n; the amplitude r_s = (1 − n²)/(1 + n²) = Re w(n) (the plan's "share"
-    corrected to an amplitude, R1488); R(n) = R(1/n); a random rational incidence refracts to a rational slope 5 times in 329.
-  - The Smith chart: Γ(ix) = −1/w(x); a line tangent addition, Γ′ = Γ·w(t)⁻¹; a quarter-wave z ↦ 1/z, Γ ↦ −Γ; Z₀ the unit.
+  - Brewster: r_p = 0 exactly when t₁t₂ = 1, at t₁ = n; the amplitude r_s = (1 − n²)/(1 + n²) = Re w(n) (the plan's
+    "share"
+    corrected to an amplitude, R1488); R(n) = R(1/n); a random rational incidence refracts to a rational slope 5 times
+    in 329.
+  - The Smith chart: Γ(ix) = −1/w(x); a line tangent addition, Γ′ = Γ·w(t)⁻¹; a quarter-wave z ↦ 1/z, Γ ↦ −Γ; Z₀ the
+    unit.
 
 ## 8. From §8: the sphere and the Cauchy from one pick (SCI)
 
 `plans/sci-plan.md`, `runs/sci/`; SPN R1508–R1514. Exact (sympy), predictions first.
 
-- Run 1: P1's space check killed by my code (`nsimplify` on exact fractions); run 1b: P1–P8 not killed, P9 killed. Points:
+- Run 1: P1's space check killed by my code (`nsimplify` on exact fractions); run 1b: P1–P8 not killed, P9 killed.
+  Points:
   σ = 1/conj(1 + is) in one sweep, 1/q̄ in space, d_s·d_l = H². The corner s = 1 the near sphere's equator (a mirror)
   and the screen's one-thumb circle (r ↔ 1/r). The measure: equal in one sweep; in space the read's law is the near
   sphere's even law times √(1 + s²)/2. P9 killed: the read is even by area on the thumb's ball and on a spun lemniscate
   f² = c·sin 2α, not only on the ball.
-- Run 2 (R1512): x² + y² + z² = H² over x², area H²·da·db/(1 + a² + b²)^(3/2) (squares compared; unsquared sympy left the
-  root unsimplified and read False), front half 2πH², the share the 2D Cauchy exactly, H gone; in the plane 1/(π(1 + s²)).
+- Run 2 (R1512): x² + y² + z² = H² over x², area H²·da·db/(1 + a² + b²)^(3/2) (squares compared; unsquared sympy left
+  the
+  root unsimplified and read False), front half 2πH², the share the 2D Cauchy exactly, H gone; in the plane 1/(π(1 +
+  s²)).
 - R1513 (no run): the Cauchy with the pick, the sphere inferred with π.
 - Run 3 (R1514): three rational points on a circle of radius 7/2, curvature² = 4/49 exactly; collinear 0; three rational
   points of the unit sphere read in a loop come back turned by the excess, tan(E/2) = 1/6 and 1770794/1929881, equal to
@@ -550,7 +618,8 @@ rationals (Python `fractions`), Gauss–Legendre nodes by Newton at 50 digits.
   - W2, the round trip H = ½∫₋₁¹ dx/√(1 − x²): 1.369·10⁻² at n = 40; log-log fit R² 0.99981, slope −0.960, against
     semilog 0.92182: algebraic, about 1/n. Not killed.
   - W3: D (n = 30), D½, `math.pi/2`, `2·atan(1)`, `atan2(1, 0)` all 1.5707963267948966, 0 ulps apart. Not killed.
-  - W4, exact Simpson on the chord: exponent −6.109 over m = 8 … 1024, outside the predicted −4.4 to −3.6. Killed. Cause,
+  - W4, exact Simpson on the chord: exponent −6.109 over m = 8 … 1024, outside the predicted −4.4 to −3.6. Killed.
+    Cause,
     found after: f′ = ±2, f‴ = 0, f⁽⁵⁾ = ∓960 at h = 0 and 1, so the h⁴ Euler–Maclaurin term vanishes and h⁶ leads.
     m = 1024 gives 7.0·10⁻¹⁹, its denominator 1,644 digits.
   - W5, the corner split D½ = 2∫_½¹: 3.0 ulps from D at n = 22 (predicted ≤ 2). Killed. Cause, found after: D was itself
@@ -560,7 +629,8 @@ rationals (Python `fractions`), Gauss–Legendre nodes by Newton at 50 digits.
 ## 10. From the central hypothesis: a read's K in bits (BIT)
 
 `plans/bit-plan.md`, `runs/bit/bit.py`, `runs/bit/run1.txt`; SPN "BIT run 1", R1644. Predictions first. The entropy of
-measured directions in K = 2 … 64 slots laid three ways (the Cauchy's, tan(jπ/2K); the chord's, j/(K − j); the doublings,
+measured directions in K = 2 … 64 slots laid three ways (the Cauchy's, tan(jπ/2K); the chord's, j/(K − j); the
+doublings,
 2^(j − K/2)), against log₂ K. Data as FWD run 2 (LIGO, segment 1258000000, |L/H|, 2,080,768) and ISO run 2 (KiDS-450 G9,
 |e₂/e₁|, 597,661), both hashes matched.
 
@@ -568,10 +638,13 @@ measured directions in K = 2 … 64 slots laid three ways (the Cauchy's, tan(jπ
   - B1, the corner one bit: at K = 2 every deficit under 10⁻⁵ bits on both. Not killed.
   - B2, the Cauchy's slots within 0.005 bits of log₂ K: at most 3·10⁻⁵ (LIGO, near Miller's floor 2.2·10⁻⁵) and
     2.6·10⁻⁴ (KiDS, at K = 64). Not killed.
-  - B3, the chord's exact cost within 0.005: within 0.001 on both (0.0300 and 0.0312 at K = 64; exact 0.0310). Not killed.
+  - B3, the chord's exact cost within 0.005: within 0.001 on both (0.0300 and 0.0312 at K = 64; exact 0.0310). Not
+    killed.
   - B4, the doublings' exact cost within 0.01: within 0.004 on both (2.80 at K = 64). Not killed.
-  - B5, the slots laid with no π: the lay held (a square root a half-angle step, no transcendental call, within 12 ulps of
-    numpy's tan), and LIGO's entropies matched exactly; on KiDS they differed by up to 2.8·10⁻⁵ bits against 10⁻¹². Killed.
+  - B5, the slots laid with no π: the lay held (a square root a half-angle step, no transcendental call, within 12 ulps
+    of
+    numpy's tan), and LIGO's entropies matched exactly; on KiDS they differed by up to 2.8·10⁻⁵ bits against 10⁻¹².
+    Killed.
     Cause, found after: 553 KiDS slopes are exactly 1 (float32 shapes with |e₁| = |e₂|); the laid corner is exactly 1.0,
     numpy's tan(π/4) 0.9999999999999999, so those 553, and only they, counted on opposite sides.
 
@@ -586,23 +659,29 @@ decades, still (blocks of 1,000) and jumping (±1, ±5, ±10 decades, 36 jumps).
 - Run 1 (13 Dec 2026, Tom: "run the btl plan"): kill KBT killed, by L7 on both streams; L6 not killed.
   - L1, amounts fail: the mean of x 1.93 and 1.75, the linear filter 1.67 and 1.61, never within σ. Not killed.
   - L2, the log mean 0.0497: 0.0491 and 0.0528. Not killed.
-  - L3, the sign rule ties the log mean: 1.024 (LIGO); 0.898 on KiDS, the sign rule better, 0.002 past the band. Killed on
+  - L3, the sign rule ties the log mean: 1.024 (LIGO); 0.898 on KiDS, the sign rule better, 0.002 past the band. Killed
+    on
     KiDS. Cause, found after: about 3% sampling error in each RMS over 597 blocks, and KiDS's 553 exact ties at s = 1
     putting mass at the median.
-  - L4, the rational score at gain 2/n: 2.605 and 1.106 of the log mean against 0.85–0.95. Killed. Cause, found after: at
+  - L4, the rational score at gain 2/n: 2.605 and 1.106 of the log mean against 0.85–0.95. Killed. Cause, found after:
+    at
     n = 1 the rational update is exactly H₁ = x₁²/H₀, a jump of 2Y₁ a bounded score at gain 2/n cannot undo (16 LIGO
     blocks, 3 KiDS); started at 2/(n + 10), not planned, 0.905 and 0.849.
   - L5, the fixed-step wander √(πδ/4): within 2% at δ = 0.01 and 0.05 on both. Not killed.
   - L6, the tie at equal τ (σ = 0.2): 1-bit over log 1.013 and 0.993, rational over log 0.909 and 0.901 (0.900
     predicted). Not killed.
-  - L7, the recoveries: the log filter within 20% at every size; the 1-bit loop at five and ten decades; the 1-bit loop at
-    one decade (78, 92 against 41) and the rational score at one and five decades outside. Killed. Cause, found after: the
+  - L7, the recoveries: the log filter within 20% at every size; the 1-bit loop at five and ten decades; the 1-bit loop
+    at
+    one decade (78, 92 against 41) and the rational score at one and five decades outside. Killed. Cause, found after:
+    the
     plan took each loop at full step to the target; with the mean drift near it, δ·(2/π)·gd(e) and η·E[tanh(Y − e)],
     the integrals give 87, 271, 497 (1-bit), 82, 227, 405 (rational), 75, 125, 146 (log), within 17% of every recovery
     measured. The 1-bit loop is never the faster at σ = 0.2.
   - L8, the counts: per cycle the 1-bit loop and the rational score no transcendental call and no square root, the log
-    filter one ln. Not killed. The 1-bit counter reached 464 and 466 steps against the script's band of 463.9 (452.1 plus 3σ
-    of wander; the plan gave no number). Killed at that band; the excess is the expected largest wander over 111,000 cycles.
+    filter one ln. Not killed. The 1-bit counter reached 464 and 466 steps against the script's band of 463.9 (452.1
+    plus 3σ
+    of wander; the plan gave no number). Killed at that band; the excess is the expected largest wander over 111,000
+    cycles.
 
 ## 12. From §3: the chord in three dimensions (OCT)
 
@@ -649,7 +728,8 @@ BIT's LIGO and KiDS slopes; and run 1's two fixes.
 
 `plans/btl3-plan.md`, `runs/btl3/btl3.py`, `runs/btl3/run1.txt`, `runs/btl3/predict.py`; SPN "BTL run 3". Predictions
 first, calibrated on synthetic draws of the turn's weight. The 1-bit loop given a gear in its write: up one after m like
-bits counted without overlap, down one on a flip, steps α₀^(±2^g) on run 1's lattice (P = 2, m = 3 and 4, cap 8), matched
+bits counted without overlap, down one on a flip, steps α₀^(±2^g) on run 1's lattice (P = 2, m = 3 and 4, cap 8),
+matched
 to the constant-gain log filter's steady RMS 0.200; on BIT's LIGO and KiDS slopes, run 1's schedule.
 
 - Run 1 (14 Dec 2026, Tom: "rum btl3"): kill KB3 not killed; N1–N4 and N6 hold, N5 killed on KiDS, N7 killed by the
@@ -689,13 +769,15 @@ a dropped frame. On BIT's LIGO and KiDS slopes, run 1's schedule.
 
 `plans/btl5-plan.md`, `runs/btl5/btl5.py`, `runs/btl5/run1.txt`, `runs/btl5/predict.py`; SPN "BTL run 5". Predictions
 first, calibrated on synthetic draws of the turn's weight. Run 4's geared filter against a geared slot reader: K Cauchy
-slots read a cycle, the pivot moved by the slot's mean log-ratio times a gain the same gear doubles and halves, steps laid
+slots read a cycle, the pivot moved by the slot's mean log-ratio times a gain the same gear doubles and halves, steps
+laid
 once, no transcendental call a cycle; K = 2, 4, 16, 128 at steady RMS 0.200. On BIT's LIGO and KiDS slopes, run 1's
 schedule.
 
 - Run 1 (14 Dec 2026, Tom: "run btl 5"): kill KB5 killed, by Q2 on KiDS; Q2 holds on LIGO; Q1, Q3, Q5, Q6 hold; Q4
   killed on KiDS.
-  - Q2, matched: K = 128's first hit and settle at five and ten decades 0.57 to 1.35 of the geared filter's; overshoot at
+  - Q2, matched: K = 128's first hit and settle at five and ten decades 0.57 to 1.35 of the geared filter's; overshoot
+    at
     ten decades 0.67 against 0.61 (LIGO), 1.27 against 0.67 (KiDS: 0.601 above, band 0.6), with the five-decade first
     hit on KiDS faster than the band (21.5 against 38). The twelve overshoots behind each median run 0.4 to 2.9.
   - Q3, the cap: one bit with a capped gear overshot 1.29 and 0.88, the gearshift 1.21 and 2.97.
@@ -828,10 +910,12 @@ Predictions first.
 
 ## 24. The Cauchy as a number system for the read–write cycle (CNS runs 1 and 2)
 
-`plans/cns-plan.md`, `runs/cns/cns.py`, `runs/cns/cns2.py`, `run1.txt`, `run2.txt`; SPN "CNS runs 1 and 2"; R1649, R1650.
+`plans/cns-plan.md`, `runs/cns/cns.py`, `runs/cns/cns2.py`, `run1.txt`, `run2.txt`; SPN "CNS runs 1 and 2"; R1649,
+R1650.
 Predictions first.
 
-- Run 1 (14 Dec 2026, Tom: "do what you need to do to establish the cauchy as a number system that could be used in the read-write cycle."): KCNS and KCNR not killed; KCNA killed by A3 on one thumb.
+- Run 1 (14 Dec 2026, Tom: "do what you need to do to establish the cauchy as a number system that could be used in the
+  read-write cycle."): KCNS and KCNR not killed; KCNA killed by A3 on one thumb.
   - The type: tangent addition on one facing a commutative group, whole multiples distributing, the digits carrying 0
     or 1, the doubling the shift; exact on 10⁴ cases each.
   - The cycle backwards: on what a doubling leaves, 1 + y² is a rational square, so the kept bit undoes it; 4,000 LIGO
@@ -845,7 +929,8 @@ Predictions first.
 
 ## 25. The plane word against HEALPix, head to head (HPX runs 1 and 2)
 
-`plans/hpx-plan.md`, `runs/hpx/hpx.py`, `runs/hpx/hpx2.py`, `run1.txt`, `run2.txt`; SPN "HPX runs 1 and 2"; R1606, R1627.
+`plans/hpx-plan.md`, `runs/hpx/hpx.py`, `runs/hpx/hpx2.py`, `run1.txt`, `run2.txt`; SPN "HPX runs 1 and 2"; R1606,
+R1627.
 Predictions first.
 
 - Run 1 (14 Dec 2026, Tom: "1 than 2"): KHPH killed by a fault in the script (the bearing read one bit too many);
@@ -907,7 +992,8 @@ check); SPN "PSL run 1". Predictions first.
 
 ## 29. Gravitational radiation by the read route, the binary pulsars' decay (GWR run 1)
 
-`plans/gwr-plan.md`, `runs/gwr/gwr.py`, `runs/gwr/run1.txt` (and `run1_first.txt`, a fault in the check); SPN "GWR run 1".
+`plans/gwr-plan.md`, `runs/gwr/gwr.py`, `runs/gwr/run1.txt` (and `run1_first.txt`, a fault in the check); SPN "GWR run
+1".
 Predictions first.
 
 - Run 1 (14 Dec 2026, Tom: "yes"): KGW not killed; W1–W5 hold.
@@ -977,7 +1063,8 @@ check); SPN "TWP run 1". Predictions first.
   - The readings. A ratio of totals of d squared whitened strain samples, H over L: d = 0 the Cauchy's |L/H| (the
     control), d = 1 Jeffreys, d = 2 Bayes–Laplace, d = 3 and 4 beyond.
   - 1245000000: every prediction holds. The lean at each depth, the rate each pass spends it, and what a pass forgets
-    follow the law the reading's kind gives, to 6.7% at worst where the lean is above 3·10⁻³ (d = 4 at depth 2; d ≥ 3 lean a little under at every depth); d = 3 leans least
+    follow the law the reading's kind gives, to 6.7% at worst where the lean is above 3·10⁻³ (d = 4 at depth 2; d ≥ 3
+    lean a little under at every depth); d = 3 leans least
     (0.0164 bits), as predicted.
   - 1258000000: the control, the order and the spending hold; the sizes miss by up to 25% at depths 2 and 3, and
     d = 4's forgotten bit by 0.0058 against a 0.005 bound. Its d = 2 leans 9% over, its d = 3 and 4 about 8% under:
@@ -1036,7 +1123,8 @@ Predictions first.
 
 ## 36. A real-time decision, the beam levelled (RTD run 1)
 
-`plans/rtd-plan.md`, `runs/rtd/rtd.py`, `runs/rtd/run1.txt`, the bands in `runs/rtd/model.txt`; SPN "RTD run 1". Predictions first.
+`plans/rtd-plan.md`, `runs/rtd/rtd.py`, `runs/rtd/run1.txt`, the bands in `runs/rtd/model.txt`; SPN "RTD run 1".
+Predictions first.
 
 - Run 1 (15 Dec 2026, Tom: "Run rtd"): KRA killed (D2), KRB killed (D4), KRC not killed, on BIT run 1's LIGO 1258000000
   (2,080,768 slopes) and KiDS G9 (597,661), shuffled.
@@ -1166,7 +1254,8 @@ Predictions first.
 
 ## 44. A byte as a synthesis of reads (BYS run 1)
 
-`plans/bys-plan.md`, `runs/bys/bys.py`, `runs/bys/run1.txt`; SPN "BYS run 1"; the page `byte-synthesis.html`. Predictions
+`plans/bys-plan.md`, `runs/bys/bys.py`, `runs/bys/run1.txt`; SPN "BYS run 1"; the page `byte-synthesis.html`.
+Predictions
 first.
 
 - Run 1 (16 Dec 2026, Tom: "Can we show how to create a bytes as a synthesis of reads, similar to parallax"; then "Yes ,
@@ -1255,7 +1344,8 @@ first.
   - Of the 140 selected stars in neither Babusiaux list, Hunt & Reffert 2023's DR3 list holds 129, mostly at its lower
     probabilities (median 0.435); 11 are in neither. Purity against both lists 99.12%; against Babusiaux alone 88.76%.
   - Post hoc: the unlisted are brighter than the members and lie as close to the centre, not a halo.
-  - A reproduction (proper-motion and parallax membership). Two pivots moved, two corners: the motion's and the distance's.
+  - A reproduction (proper-motion and parallax membership). Two pivots moved, two corners: the motion's and the
+    distance's.
 
 ## 49. The Hyades' convergent point, from bearings alone (HYC run 1)
 
@@ -1286,7 +1376,8 @@ written before the stars were fetched.
   - The route travels to a sparse field unchanged; its first read, a count, fails where the field outnumbers the cluster
     in every bearing. A reproduction where it holds (membership from proper motion and parallax).
 - Run 2 (its own prediction, after run 1's post hoc; Tom: "Run BLC run 2"): **none killed**, on all three clusters.
-  - One read changed, the first: the mode of a word of two parts, (bearing slot, speed slot about the whole cone's median),
+  - One read changed, the first: the mode of a word of two parts, (bearing slot, speed slot about the whole cone's
+    median),
     instead of the bearing's alone. The rest as run 1.
   - The word's fullest cell is the cluster's in every cone (α Persei: 432 stars, 196 of them members), the field spread
     in both parts.
@@ -1418,7 +1509,8 @@ written before the stars were fetched.
 
 ## 51. The parallax index on an endless stream (ENS runs 1 to 4)
 
-`plans/ens-plan.md`, `runs/ens/ens.py`, `runs/ens/run2.txt`, `runs/ens/run3.txt`, `runs/ens/ens4.py`, `runs/ens/run4.txt`; SPN "ENS runs 1 to 3", "ENS run 4". Predictions first.
+`plans/ens-plan.md`, `runs/ens/ens.py`, `runs/ens/run2.txt`, `runs/ens/run3.txt`, `runs/ens/ens4.py`,
+`runs/ens/run4.txt`; SPN "ENS runs 1 to 3", "ENS run 4". Predictions first.
 
 - Run 1 (16 Dec 2026, Tom: "yes, write it and then run it."): stopped by my code. A segment served with a gap (H1 NaN
   for most of it) gave an empty segment and a division by zero.
@@ -1437,7 +1529,8 @@ written before the stars were fetched.
   - Every address equal to the equal-heat edge search.
   - The stream stayed on the stage's corner for 4.5 hours, so it gave the fixed edges no reason to fail; a stream that
     leans from the stage is the harder test. A reproduction (bucket sort with a known distribution against one from a
-    sample, Knuth vol. 3, §5.2; the sample's error as Miller's bias); the reading, an index that needs no N, the series'.
+    sample, Knuth vol. 3, §5.2; the sample's error as Miller's bias); the reading, an index that needs no N, the
+    series'.
 - Run 4 (Tom: "yes, write it and run it"): a stream that leans. A first attempt stopped by my code (the sample-edge
   index's sample set inside one segment, which in the d = 2 arm holds fewer than 2²⁰ values); then **none killed**.
   - Run 3's 32 segments read as FDD's ratios of totals, s = (sum of d squares of H)/(sum of d squares of L), F(d, d) for
@@ -1450,7 +1543,8 @@ written before the stars were fetched.
     stage's far slots left empty, F(6, 6)'s totals gathered at the corner.
   - Every address equal to the edge search in both arms: the lean changes how the slots fill, never where a value goes.
   - The crossing is where the paint's lean equals the sample's chance, about 0.045 bits at K = 2¹⁶ and M = 2²⁰, measured
-    on each side. A reproduction (a code fitted to one law loses the relative entropy on another, Cover and Thomas §5.4);
+    on each side. A reproduction (a code fitted to one law loses the relative entropy on another, Cover and Thomas
+    §5.4);
     the crossing, measured on one stream read three ways, the run's own.
 
 ## 52. The median and the weighted mean against values known later (KNV run 1)
@@ -1703,7 +1797,8 @@ bands simulated on the design before any mass was read (R1668's first use).
     solutions, the latest by publication month taken as T and scored against the 1,109 older ones.
   - The bands: 2,000 whole samples on the design with the quoted σ taken as honest. They put the median interval's
     share near 0.62, not its nominal 0.826, T having noise of its own.
-  - EK1 killed: the weighted mean nearer in 0.544, inside the honest band (0.504 to 0.623); the prediction allowed 0.504.
+  - EK1 killed: the weighted mean nearer in 0.544, inside the honest band (0.504 to 0.623); the prediction allowed
+    0.504.
   - EK2 killed: its 1σ interval holds T in 0.722, inside the honest band (0.627 to 0.738). The core of the declarations
     holds; the tail does not: 20 planets beyond 3σ against 0.67 expected (0.921 within 3σ against 0.997).
   - E3 held: of those 20, the median nearer in 14 (chance 0.058 under ½).
@@ -1715,7 +1810,8 @@ bands simulated on the design before any mass was read (R1668's first use).
 
 ## 61. A dwarf galaxy's velocity dispersion, by the quartiles and by the likelihood (DSV run 1)
 
-`plans/dsv-plan.md`, `runs/dsv/common.py`, `bands.py`, `bands.txt`, `dsv.py`, `run1.txt`, `run1-slip.txt`; SPN "DSV run 1".
+`plans/dsv-plan.md`, `runs/dsv/common.py`, `bands.py`, `bands.txt`, `dsv.py`, `run1.txt`, `run1-slip.txt`; SPN "DSV run
+1".
 Predictions first; the bands simulated on the design before any velocity was read (R1668).
 
 - Run 1 (17 Dec 2026, Tom: "yes", to the dwarf-galaxy dispersion test): **D4 not killed; DK1, DK2, DK3 killed**.
@@ -1961,7 +2057,8 @@ three norms' quartiles came first and was declared.
   - H5: every norm far more even than chance (0.0001 to 0.0043 at 10⁴) but the sum's at N = 10³, K = 1,024 (1.218
     against 0.915).
   - The arc's lattice 0.0014 at K = 256, against the Gaussian primes' 0.84 of chance (GPD).
-- A reproduction (Peyre 1995; Franel 1924, Landau 1924; Mertens 1874). The reading: the law on a relation space of counts
+- A reproduction (Peyre 1995; Franel 1924, Landau 1924; Mertens 1874). The reading: the law on a relation space of
+  counts
   is the declared size's, the median at the corner the relation space's.
 - Run 2 (18 Dec 2026, Tom: "run hts run 2"): **H7 to H10 held.** The product's quartiles from Dirichlet's hyperbola
   method with Möbius, ±(½ + c₁/ln N), c₁ = γ − ½ − ζ′(2)/ζ(2) = 0.647177, found after run 1 and tested blind at
@@ -1991,7 +2088,8 @@ outside the plan.
   - Read after: the excess is c/ln N with c ≈ 0.71 for all triples, near 3γ − 1, Piltz's linear coefficient; unchecked.
 - A reproduction (Peyre 1995; Piltz 1881). The reading: in three parties as in two, the median is the relation
   space's and the law the declared size's; under these norms a pair read alone carries the law of the pair in the whole;
-  where there is no total, the parties share one logarithmic budget and the third changes the pair.
+  where the counts have no total, the parties' logarithms share one budget, ln N (a relation space), and the third
+  changes the pair's share of it (its own chord predicted unmoved, HTT run 3, planned).
 - Run 2 (18 Dec 2026, Tom: "run htt run 2"): **H8 to H11 held.** The principle read from run 1, that under the product
   the logarithms are even on a simplex whose total is the budget making the count its leading term, ln N + 3γ − 1 (in 2D
   it gives HTS run 2's formulas exactly), with lowest terms through the Möbius sum, tested blind at N = 3·10⁸ and 10⁹
