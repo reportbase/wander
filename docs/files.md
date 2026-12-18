@@ -2023,3 +2023,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
 
   18 Dec 2026, `runs/hts/hts2.py`, `run2.txt` (Tom: "run hts run 2"): HTS run 2, 187 s, H7 to H10 held; the product's
   quartiles from the hyperbola method, blind at N = 3·10⁷ and 10⁸. Account updated in *Reads and Writes* §15.
+
+18 Dec 2026, essay 44 (`papers/essays/44-the-size-sets-the-law.md`, Tom: "write an essay on what hts taught"): HTS's
+  two runs told as an essay, opening on a box of fractions b/a: the median 1 at every size, the exchange's; the law
+  set by the size declared (sum, length, larger); the product with no total, the area's guess killed, the whole rows
+  deciding by Dirichlet's hyperbola, confirmed blind; even slots; the peek, the after-the-fact formula and the kill at
+  N = 10³ owned in the body. Listed in the essays' README and `essays.html`; SPN records it as "Essay 44".
