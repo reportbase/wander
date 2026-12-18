@@ -9608,6 +9608,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   needs or requires V = H: no other hit. Left as written: the passages that already give V = H to the DHV or a writer
   (part 1's drawn V, part 2's join, the physics paper's bridges, essay 02's "No read ever set it"), and the record
   (SPN's R-list, the plans, `papers/v-and-h.md`).
+- **Essay 43, relation spaces** (18 Dec 2026; Tom: "do what you can to salvage the  situation.  these are internal
+  documents so they only need to make sense to us.    write an essay that defines relation spaces with examples"):
+  `papers/essays/43-relation-spaces.md` gathers R1672–R1681 and states where they settled: the definition (relation a
+  and relation b, every way they stand, more of a less of b by what they are), what it is not (lengths, buckets, a
+  facing apart from it), things as writes, the two vantages as sizing neither relation or both, a table of examples,
+  near misses and more than two parties. Tom's "these are internal documents so they only need to make sense to us" is
+  read as closing R1681's acronym question: no pass on the papers; the essay names the two vantages in words first and
+  the acronyms after.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
