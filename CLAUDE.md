@@ -378,7 +378,7 @@ Where things stand (SPN §1 opens with "The settled view, 9 October"; read it be
   (OFS Theorem 6(e)); only the Cauchy's exact shape is the even turn's.
   On measured data the reading makes the choice (FWD, ISO; physics paper §9, §12.3): a direction taken from two parts
   carries the turn's weight (about three million KiDS galaxies, e₁ and e₂ one vector's components, quartiles within 0.6%, curvature per ln s
-  about −½; LIGO's L1/H1 shows the same numbers, but two detectors are buckets, R1692, and their ratio is two normals'), a split of two totals the sum share's; and the turn goes with isotropy, not normality (ISO's shuffle, reproducing Arnold and Brockett 1992).
+  about −½; LIGO's L1/H1 shows the same numbers, but two detectors are buckets, R1692, and their ratio is two normals'; a tide's height and rate on six coasts and the pole's x and y in the Chandler wobble are the Cauchy at i with nothing fitted, KDT), a split of two totals the sum share's; and the turn goes with isotropy, not normality (ISO's shuffle, reproducing Arnold and Brockett 1992).
 
 ## Read this first: check draw's labs before new work
 Since 17 Oct 2026 (SPN R342; Tom: "they are your tests from another session."): before planning any new work on readers,

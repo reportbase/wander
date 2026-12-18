@@ -2019,8 +2019,24 @@ amount) and why averaging helps one and not the other.
 The two channels are two instruments, each had alone: buckets, not h and v (R1681, R1692). Their ratio carries the
 turn's numbers because two independent centred channels of equal spread make a pair even over the facings, and the ratio
 of such a pair is a Cauchy (classical: the ratio of two normals). So LIGO shows the law in a ratio of buckets, not h and
-v. Measured h and v carrying the turn is ISO's (a galaxy's ellipticity, e₁ and e₂, one vector's components) and SMN's
-(ground motion north and east), below and in §12.
+v. Measured h and v carrying the turn is ISO's (a galaxy's ellipticity, e₁ and e₂, one vector's components), SMN's
+(ground motion north and east) and KDT's (below), below and in §12.
+
+**h and v in a tide and in the pole (KDT).** Two plays of h and v, the class read from the equations and the law written
+before the data (`plans/kdt-plan.md`, `plans/kdt2-plan.md`). A tide's M2 part η and its rate η′/ω turn into each other
+under the forcing, keeping η² + (η′/ω)²; the share s = η′/(ωη) is predicted the Cauchy at i, nothing fitted. NOAA hourly
+heights for 2025 at Boston, Newport, Portland (Maine), Charleston, Los Angeles and Seattle, kept within ±0.012 cycles a
+day of M2 and trimmed 30 days each end, give quartiles −0.9997 to −0.9972, −0.0014 to +0.0008 and +0.9965 to +1.0009,
+Kolmogorov distance of arctan s/π + ½ from uniform 0.0008 to 0.0015, 1,178 or 1,179 zero crossings of η (twice a
+period), and η's excess kurtosis −1.4918 to −1.4941, a sine's: the turn, not normality. Every statistic lies inside bands
+sized beforehand from each station's 2024 (2,000 simulated years each, R1668), on mixed tides (Los Angeles, Seattle,
+where M2 holds 0.44 to 0.46 of the variance) as on semidiurnal ones. The pole's coordinates x and y (IERS EOP 20 C04,
+daily) turn in the Chandler wobble; kept in 0.803 to 0.883 cycles a year over 1990–2015 (9,496 days, about 20 turns)
+the share y/x has quartiles −0.9560, +0.0167, +0.9996 and Kolmogorov distance 0.0091, inside bands sized from simulated
+spans, and x and y have r.m.s. 96.7 and 95.4 mas: a circle to about 1.4%, the triaxial ellipse named as the alternative
+not shown at that size. Run 1 (2024 at Boston and Newport) passed the same law and was killed only by a crossing count
+rounded at its band's edge. A reproduction: the tangent of an evenly turning phase is a Cauchy, and tide and wobble are
+classical; what it adds is the sort, the law named from the kept form before the data and met with no parameter.
 
 **Which fair weight (FWD).** Every weight fair to the facings puts the median at the corner and leaves no mean, so the
 corner and the ±1 quartiles above do not say which weight the direction carries (SPN §14, "Burdens of proof", item 3).
@@ -3241,7 +3257,7 @@ weight; it ties everywhere else checked, but for one number that favours the DHV
   (R1604). Preferred in practice. For a smooth total over the octant the angle's chart needs fewer nodes, 7 a dimension
   against 13 in the half-slope chart, which needs no call (OCT): calls against nodes, a trade. [simulation, exact]
 - **Estimating from heavy-tailed or directional data.** The median at the corner holds where the carried mean fails
-  (SHS, PLX, R1609); a direction taken from h and v carries the turn's weight (ISO, on KiDS; SMN, on ground motion), and LIGO's ratio of two detectors shows the same numbers as two normals' ratio does (FWD). The right
+  (SHS, PLX, R1609); a direction taken from h and v carries the turn's weight (ISO, on KiDS; SMN, on ground motion; KDT, on tides and the pole), and LIGO's ratio of two detectors shows the same numbers as two normals' ratio does (FWD). The right
   estimator, not only an equivalent one; where it wins on data, and only there, is in §13.5. [exact, data]
 - **Deriving the even weight on directions.** Tangent addition and its small turn give the heat with no constant; π enters
   only when a total is declared (RCP, R1601, R1602). A preferred derivation path in the strict sense: it shows where π
@@ -3497,7 +3513,7 @@ usual physics (stock-take 2). None could; each is held as a reading, named here 
   apart; no data in reach.
 - **Facts relative to an observer**: the SHV's reads, one standpoint each, against the DHV's one frame; a construction
   could put it to Frauchiger and Renner's setup, exact, but not a measurement.
-- **The weight on the sweep** (SPN §14): settled as far as data reach (ISO on KiDS, SMN on ground motion; FWD's LIGO is a ratio of two detectors, buckets, R1692); further fields
+- **The weight on the sweep** (SPN §14): settled as far as data reach (ISO on KiDS, SMN on ground motion, KDT on tides and the Chandler wobble; FWD's LIGO is a ratio of two detectors, buckets, R1692); further fields
   would repeat it.
 
 [data: the runs named; reading: the conditions' common source and the items above]
@@ -3537,7 +3553,7 @@ written before it was run and its runs recorded as they came out, the killed one
   `plans/wvd-plan.md`, `runs/wvd/`; the plane's two laws, `plans/pfl-plan.md`, `runs/pfl/`; Berry's phase as the share,
   `plans/bwl-plan.md`, `runs/bwl/`; a resonance's width, `plans/phr-plan.md`; Faraday rotation, `plans/frd-plan.md`.
 - §12.3 and §13: the chord in space, `plans/oct-plan.md`, `runs/oct/`.
-- §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`; a read in bits, `plans/bit-plan.md`, `runs/bit/`; one bit a cycle in a loop,
+- §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`; h and v in a tide and in the pole, `plans/kdt-plan.md`, `plans/kdt2-plan.md`, `runs/kdt/`; a read in bits, `plans/bit-plan.md`, `runs/bit/`; one bit a cycle in a loop,
   `plans/btl-plan.md`, `runs/btl/`; K slots a cycle, `plans/btl2-plan.md`, `runs/btl2/`; a gear in the write, `plans/btl3-plan.md`, `runs/btl3/`; the fairer race, `plans/btl4-plan.md`, `runs/btl4/`; K and memory matched, `plans/btl5-plan.md`, `runs/btl5/`. The bit's own cycle: `plans/cbu-plan.md`, `runs/cbu/`; uniqueness and the tie, `plans/cbu2-plan.md`, `runs/cbu2/`; the corner's turn and the reader's depth, `plans/cbu3-plan.md`, `runs/cbu3/`; the next read and the last write, `plans/cbu4-plan.md`, `runs/cbu4/`; bytes and the arithmetic of slopes, `plans/cbu5-plan.md`, `runs/cbu5/`; the number system's shape and what needs a root, `plans/cbu6-plan.md`, `runs/cbu6/`; a word on the plane, `plans/cbu7-plan.md`, `runs/cbu7/`; the Cauchy as a number system, `plans/cns-plan.md`, `runs/cns/`.
 - §10: pool from inside, `plans/pol-plan.md`, `plans/por-plan.md`; the engines' tower, `plans/pex-plan.md`, `plans/pta-plan.md`,
   `plans/mja-plan.md`, the engine `pool-engine.js`; cooling, `plans/mrb-plan.md`; the face from home, `plans/cfh-plan.md`.
