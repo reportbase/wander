@@ -101,3 +101,7 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 
 - **Essay 47** (18 Dec 2026, Tom: "yes, write essay 46"; the number was taken that day): `papers/essays/47-the-leftover.md`,
   what CRV taught; its card on `essays.html` (`#e47`) and its row in `papers/essays/README.md`. SPN "Essay 47".
+
+- **THP planned** (18 Dec 2026, Tom: "yes", to planning the boost run for Thomas's ½): `plans/thp-plan.md`, the two routes
+  to Thomas's ½ (pairs in fractions against rapidities and angles), with the cycle's price in bits; predictions P1 to P6
+  and kills written first; no `runs/thp/` yet. SPN "THP planned".
