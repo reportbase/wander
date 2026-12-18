@@ -2767,18 +2767,21 @@ circle the candidate lies, and the candidate moves by the votes. That is the lea
 from the least-squares one. Against real field stars, whose circles crowd at their own centre on the sky, it holds at a
 tenth of the sample (0.74° against the least-squares point's 17.65°) and gives way at a quarter.
 
-To exist is to face somewhere (R1672). What the papers describe is relation space, and their pictures are human aids.
-Every body has relation space's geometry by existing, since to exist is to face somewhere, not everywhere, and a face
-with the point it faces is a pair whose relation space carries the stage. That geometry is universal, free to every
-actor and play, and logically prior to any physics: each play in this paper, light, mass, a spin's state, a star's
-parallax, is laid on a stage already there. The premise is that existing is facing; the classical echoes are Leibniz,
-Kant and Rovelli.
+A thing is a write; whatever exists has a relation space (R1679). A relation space is two points and every way they
+relate, continuous and read; a thing is a write, discrete, the smallest one bit, and the record of writes is what this
+paper's counts, means, masses and places come from. No thing reads. Whatever exists has a relation space, since a bit
+picked implies its two ends and every way they relate (R1645); what was called a facing is that relation space.
+
+Relation space comes first (R1672, R1679). What the papers describe is relation space, and their pictures are human
+aids. Its geometry is universal, free to every actor and play, and logically prior to any physics: each play in this
+paper, light, mass, a spin's state, a star's parallax, is laid on a stage already there. The premise is that whatever
+exists has a relation space; the classical echoes are Leibniz, Kant and Rovelli.
 
 Relation space, not lengths or volume (R1673). The relation space is how two things are related, its sweep every
 possible way they relate, and the stage's geometry follows from that sweep. H and V are amounts placed on it by a
-bridge, the physics this paper tests; they are not the relation, and reading them as it brings in scale and V*/H. The
-picture is two buckets whose fills sum to 1, the chord h + v = 1, home and horizon both reached, the weight greatest at
-equal fill; a picture only.
+bridge, the physics this paper tests; they are not the relation, and reading them as it brings in scale and V*/H. In
+buckets it is one bucket in the SHV, the thumb, and two whose fills sum to 1 in the DHV, the chord h + v = 1, home and
+horizon both reached, the weight greatest at equal fill; a picture only (R1679).
 
 The two vantages in buckets (R1674). With the water N unknown, the SHV has one bucket, the thumb, and reads the share
 alone, other over ours, every value held in K slots, half the heat each side of the corner whatever N; the DHV draws
@@ -2803,19 +2806,20 @@ builds up over time is the record of writes, counted, and every N in this paper 
 
 Geometry names no setter (R1669). The stage prefers no end, so what tips a write is injected from outside the cycle, by
 the play: gravity on a beam, a chemical gradient, anything with two parties; the tilt is the sign of h − v whatever
-supplies it (R1655). A discrete thing meets the stage through its own discrete capacity K, and that capacity is adapted
+supplies it (R1655). A write meets the stage through a discrete capacity K, the slots it keeps one of (R1679), adapted
 to its purpose geometrically, by its layout: the packing about the corner, where the pivot stands, the zoom. Every
 layout is open to every thing at no cost, as the stage is; what a thing has to hand (its count of parts) and what
 pushes it are physics, the thing's and the play's, and the runs that would measure them (DGT's routes, R1659) are of
 that side. Nothing in the tables above changes: the settings were geometry's before they had a name.
 
-One face, one point (R1670). The smallest discrete thing has one face and points; one face picks one point, so its read
-is the open sweep and its write a bit, the face turned by the play. The sweep between two picked points, at a locked
-pivot, is a second kind: no horizon, endless points between its ends, one stage with the open sweep under the Cauchy (a
-Möbius map), held only by an aggregate, two ends at once. Bounded sweeps are geometry's byte mechanism, bit for bit the
+Two points, one bit (R1670, R1679). The two points are the relation space; its read is the open sweep, and what it
+leaves is a bit, the smallest thing. The sweep between two picked points, at a locked pivot, is a second kind: no
+horizon, endless points between its ends, one stage with the open sweep under the Cauchy (a Möbius map), kept only where
+two ends are held at once, by writes put together. Bounded sweeps are geometry's byte mechanism, bit for bit the
 handover's (BYS run 1's first route is this); parallax, the pivot moved and a link carried, is the play's and gives
-scale. Words are aggregates'. The smallest thing is a pair of points (R1671); discrete things can aggregate, their faces cancelling into the payload's pull (R1632) or summing to a single collective face, and how they aggregate is not known. Human observation, built from
-these and far more complicated, is a metaphor only.
+scale. Words are writes put together. Things are writes, and they can aggregate, their faces cancelling into the
+payload's pull (R1632) or summing to a single collective face; how they aggregate is not known. Human observation, built
+from these and far more complicated, is a metaphor only.
 
 The same sweeps read a correlation (OBC run 1). The ratio of two correlated values is a Cauchy centred on the
 regression slope, so pivots levelled on comparison bits at the ratio's quartiles give ρ = a/√(a² + b²). On LIGO H1 at

@@ -205,8 +205,8 @@ the step. The baker can fold finer near the middle of the slab, but each fold st
 
 A later word sharpened "the reader's". Tom: "geometry does not care about who, geometry is what is free for
 everything" (R1669). The settings are not anyone's to own: every way of laying the slots, tight about the corner or
-even in heat, is open to every thing at no cost, as the stage is. What a thing has is its own discrete capacity, K,
-and it meets the endless stage through it, the layout adapting that capacity to a purpose. And what tips a fold one
+even in heat, is open to every thing at no cost, as the stage is. What a write has is a discrete capacity, K, the
+slots it keeps one of, and it meets the endless stage through it, the layout adapting that capacity to a purpose. And what tips a fold one
 way rather than the other comes from outside the fold: "Its injected into the cycle from the outside, gravity is the
 obvious injection but it could be chemical or whatever." The stage prefers neither end; a pull on a beam, a gradient
 in a cell, any two parties weighed against each other gives the tilt. The baker's hands are the play's, not the
@@ -218,15 +218,15 @@ with one face points at one place, and that is the whole pair the read needs: th
 once, a bit, and something from outside turns its face for the next fold. Folding between two marks on the slab, the old
 cut and the new, needs two marks held at once, and one face holds one; so a byte, eight folds each between the ends the
 last one kept, belongs to many things together, never to the smallest. Between any two marks there are endless points,
-so the folds never run out. So the smallest thing is just a pair of points, where it stands and where it points (R1671). Many things can gather into one: their faces may cancel, and that sum is the pull, the payload's, or they may line up into a single face for the whole; how they gather is not known. The baker
+so the folds never run out. The pair of points, where it stands and where it points, turned out to be the relation space, not the thing (R1671, R1679). Many things can gather into one: their faces may cancel, and that sum is the pull, the payload's, or they may line up into a single face for the whole; how they gather is not known. The baker
 is a picture, and so is any person observing: "human observation is built from the principles but is much more complicated, so
 it's just a metaohore" (R1670).
 
 Then Tom stepped back from the pictures: "we humans need to have a picture in our mind to conceptualize.      really
 what we are talking about is relations space." The baker, the beam, the circle are ways of seeing it; the thing itself
 is the space of relations between two points. "every body gets this for free, simplly by existing and existing means you
-face somewhere, not everywhere." To be anything at all is to point somewhere, and a pointing and what it points at are a
-pair, with the relation space between them and its one geometry: the heat, the corner, the exchange. Nothing pays for it
+face somewhere, not everywhere." Whatever exists has a relation space: two points and every way they relate,
+with its one geometry: the heat, the corner, the exchange. Nothing pays for it
 and nothing sets it up; "the geometry that follows from that facing is universal, free and happen before anything else"
 (R1672). Before, here, is not earlier in time but first in order: whatever is played, light or mass or anything, is
 played on a stage already there. Leibniz, Kant and, nearer us, Rovelli said kin things; the series' version names the
@@ -235,7 +235,7 @@ geometry.
 What, then, is the relation? Tom first: "typically this is conceptualized with H and V.  these are lengths.   but that
 conflates the relation space." And then, to get it right: "it's the relation space, how two things are related, and the
 sweep and geometry that it creates.    it's not  lengths, its not volume, it's relation space that is created, it's the
-sweep between all possible ways two things relate." Picture two buckets whose water together always fills one bucket.
+sweep between all possible ways two things relate." For the double vantage, picture two buckets whose water together always fills one bucket.
 One can be full and the other empty, or the reverse, or anything between; every split is a way the two can relate, and
 all the splits at once are the sweep. Level is the corner, swapping the buckets is the exchange, and the stage's heat is
 greatest where they are level. How much water there is never enters, nor how tall the buckets are: only how full each is
@@ -273,6 +273,16 @@ leave. And what keeps the water throttled? "what is the device to keep water thr
 level by letting the extra pour away; the single vantage keeps every drop, folding the far water in toward the thumb so
 that half of an endless river always stands on each side of it. No dam does that; the geometry does it for nothing
 (R1678).
+
+Then the smallest thing came apart into two kinds. Tom: "that not correct, the geometry does not come from things, it
+comes from relation spaces"; and "a things a  is discrete write  and we were using that  in continuous reads, that is
+why we're confused" A relation space is the two points and every way they relate, read whole, nothing in it; a thing is
+what a write leaves, a bit, and bigger things are bits put together. The baker's fold is the relation space; the half
+kept is the thing. "a facing is the relation space itself, it the two points" So the word "facing" can go: "apply this
+to buckets.  the facing is one bucket in shv and two buckets in dhv.   maybe we should do facing and just can it
+relation space.   if something exists it has a relation space" The single vantage draws the relation space as one
+bucket, the thumb; the double draws it as two. And nothing exists without a relation space, because every bit kept names
+two ends, and two ends are the next fold (R1679).
 
 How are the folds put together? Tom asked to see it: "Can we show how to create a bytes as a synthesis of reads,
 similar to parallax" (BYS). There are two ways, and the first is parallax's: move the standpoint between reads. The
@@ -565,7 +575,7 @@ every pass yields a whole bit. Same law, two ways of saying "most uncertain", on
 the series already had, the law the handover keeps and the law it carries every other law to, as a third way of
 stating the premise. None of them says why the stage is the Cauchy; each says it in a new form.
 
-Fences for this section: K is the thing's own capacity, its layouts free to every thing (R1669), and what sets it for a given thing is physics, the write's side; how a
+Fences for this section: K is the slots a write keeps one of (R1679), its layouts free to every thing (R1669), and what sets it for a given thing is physics, the write's side; how a
 thing's faces sum into a word, a synthesis, depends on how the play correlates them (WRI's third prediction, killed:
 the turn's faces summed in time order drifted from the binomial's bits, and kept them exactly when shuffled); and
 "has" is the word for what a reader holds, the "know" in the quotation is Tom's.
