@@ -1,0 +1,43 @@
+PASS  P1 ds/dt = Q(1,s), trace drops out  Q(1,s) = -m11*s - m12*s**2 + m21 + m22*s
+PASS  P2a X^2 = Delta I  
+PASS  P2b Q(e^{tX} v) = Q(v)  
+PASS  P2c det e^{tX} = 1  
+PASS  P3a rho(phi_t(s)) phi_t'(s) = rho(s), general X  
+PASS  P3b stationary density = C/Q(1,s), no other  C1/(2*p*s + q*s**2 - r)
+PASS  P3c finite map keeps 1/Q, rotation  phi = -(s*cos(t) + sin(t))/(s*sin(t) - cos(t)), 1/Q = 1/(s**2 + 1)
+PASS  P3c finite map keeps 1/Q, shear  phi = s + t, 1/Q = 1
+PASS  P3c finite map keeps 1/Q, scaling  phi = s*exp(t), 1/Q = 1/s
+PASS  P4 disc of Q(1,s) in s = 4 Delta  
+PASS  P5a definite: total finite  total = pi/nu
+PASS  P5b law = Cauchy at z (root of Q(1,z) in upper half-plane)  z = (I*nu - p)/qq
+PASS  P5c z = share of X's eigenvector (eigenvalue +i nu)  
+PASS  P5d square (Q = a^2... (s-s0)^2): integral to the fixed share diverges  
+PASS  P5e product: integral to a fixed share diverges  
+PASS  P6a rotation keeps a^2+b^2 -> 1/(1+s^2)  
+PASS  P6b transfer keeping the total keeps (a+b)^2 -> 1/(1+s)^2  Delta = 0, total on s>=0 = 1
+PASS  P6c scaling keeps ab -> 1/s  
+PASS  P6d Jeffreys: 1/Q(1,s) for no quadratic Q  
+PASS  P7a Q(1,s) = -(s^2 + 2 gamma s + omega0^2)  
+FAIL  P7b z = eigenvalue -gamma + i omega_d  [-gamma - sqrt(gamma**2 - omega0**2), -gamma + sqrt(gamma**2 - omega0**2)]
+PASS  P7c quartiles of x'/x = -gamma -/+ omega_d (RK4, 1e6 even samples, 20 half-periods)  quartiles [-2.277343 -0.300016  1.677277] vs [-2.277372 -0.3       1.677372], max err 4.79e-05 omega_d
+PASS  P8 oscillator (x, p/m omega): definite  keeps -omega*(a**2 + b**2)
+PASS  P8 LC circuit (sqrt(C) v, sqrt(L) i): definite  keeps (a**2 + b**2)/(sqrt(C)*sqrt(L))
+PASS  P8 spin amplitudes, field across (Rabi, real): definite  keeps Omega*(a**2 + b**2)/2
+PASS  P8 polarization rotator (Ex, Ey): definite  keeps rho*(a**2 + b**2)
+PASS  P8 coupled oscillators (A1, i A2): definite  keeps kappa*(a**2 + b**2)
+PASS  P8 Galilean boost (t, x): square  keeps a**2
+PASS  P8 free particle (p, x): square  keeps a**2/m
+PASS  P8 transfer keeping the total: square  keeps -(a + b)**2
+PASS  P8 Lorentz boost (ct, x): two lines  keeps (a - b)*(a + b)
+PASS  P8 Bayesian odds update: two lines  keeps a*b
+PASS  P8 two populations growing at r1 > r2: two lines  keeps -a*b*r1
+PASS  P8 squeezing (x, p): two lines  keeps 2*a*b*r_sq
+PASS  P8 mixing toward share 3/2: two lines  keeps (a + b)*(3*a - 2*b)/5
+PASS  P8 mixing fixed at the target share and at -1  
+PASS  P8 transmission line: x_in = (x + tan bl)/(1 - x tan bl)  
+PASS  P8 Lorentz: weight 1/(1-beta^2) is flat in rapidity  
+PASS  P9a Doppler factors multiply when boosts compose  
+PASS  P9b k^2 = odds of (1+beta)/2  
+FAIL  P9c rapidity = half the log-odds  
+
+SOME FAILED

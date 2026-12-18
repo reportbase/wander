@@ -1,0 +1,2 @@
+PASS  P7b z = -gamma + i omega_d, a root of Q(1,z) and an eigenvalue of M [-gamma - I*nu, -gamma + I*nu] [-gamma - I*nu, -gamma + I*nu]
+PASS  P9c rapidity = half the log-odds (same derivative 1/(1-beta^2), equal at beta = 0)

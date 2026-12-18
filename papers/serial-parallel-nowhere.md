@@ -9782,6 +9782,21 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   in slopes, (E∣cos∣)²/E[cos²] = 8/π²); XTL's "about half" is the same computation on an exponential tail, (ln 2)²; CRS's on
   a power law. The read pays no π; the price carries π² because it is stated against the whole (a total, R1639, R1607),
   and as a ratio of informations it is chart-free. No new rule. Carried out 18 Dec 2026 (Tom: "yes"): Part I §3 of *Reads and Writes*, "What K slots hold of the whole".
+- **KFM run 1 and 2** (18 Dec 2026; Tom: "what I want to do is apply cautchy to relations other than geometry", then
+  "yes"; `plans/kfm-plan.md`, `runs/kfm/`). The kept form: when relation a and relation b are recombined continuously,
+  d/dt (a, b) = M (a, b), the share s = b/a changes at the rate Q(1, s), Q(a, b) = det[(a, b), X(a, b)] with X the
+  traceless part of M (the trace, a common growth or decay, moves no share), and the weight the share keeps is 1/Q(1, s),
+  no other. Definite Q (the parts turning into each other, a² + b²) gives the Cauchy at z, the recombination's eigenvalue;
+  a square (one thing kept) an even law; two lines (the parts pulling apart) a law flat in a logarithm; only the definite
+  class is a law over every way of standing. FWD's three laws are three kept forms (a² + b², (a + b)², ab); Jeffreys is
+  none. Sorted by their equations: an oscillator's quadratures, an LC circuit, Rabi's amplitudes, a polarization rotator,
+  coupled modes and a lossless line's reactance are Cauchy; Galilean velocities, a free particle and a kept total even;
+  relativistic velocities, odds, growth, squeezing and mixing flat in a logarithm; velocities are odds (k² the odds of
+  (1 + β)/2, rapidity half the log-odds). A damped oscillation's x′/x, sampled evenly in time, is the Cauchy at
+  −γ + iω_d, centre the damping and scale the frequency (RK4, quartiles within 4.8·10⁻⁵ ω_d). Run 1: 39 of 41 checks,
+  two failing on the script's form (an assumption ω₀ > γ left out; atanh against log not simplified), redone in run 2 with
+  both passing. Nothing killed. A reproduction (Klein, Lie, Liouville, Knight, McCullagh, Haldane, Yaglom); the reading
+  and the sorting the series', not searched. It extends R1686 from the one composition to any relation's.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

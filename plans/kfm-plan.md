@@ -94,3 +94,39 @@ resonator, where P7 predicts the Cauchy at its pole); a hyperbolic case (odds or
 Its own code and plan.
 
 ## Runs
+
+**Run 1** (18 Dec 2026; `runs/kfm/kfm.py`, output `runs/kfm/run1.txt`, sympy 1.14, about 20 s). 39 of 41 checks pass; none
+of the predictions' identities failed, but two checks failed on the script's form and are recorded as they came out:
+- P1 to P6 pass as predicted. The rate is Q(1, s) for every M, the trace dropping out; Q is kept by e^{tX} (det 1); the
+  finite map keeps 1/Q(1, s) for general X and for the three standard forms (rotation 1/(1 + s²), shear 1, scaling 1/s);
+  the stationary density is C/Q(1, s) and no other; the discriminant of Q(1, s) is 4Δ. A definite Q has total π/ν
+  (Δ = −ν²) over the whole line, its law the Cauchy at z = (−p + iν)/q, the share of X's eigenvector; a square or a
+  product diverges at each fixed share. The transfer keeping the total keeps (a + b)², Δ = 0, Bayes–Laplace with total 1
+  on s ≥ 0; Jeffreys is 1/Q for no quadratic Q.
+- P7: the kept form of the damped oscillator is −(s² + 2γs + ω₀²) (P7a). On an RK4 trajectory (γ = 0.3, ω₀ = 2, 10⁶ even
+  samples over 20 half-periods, the amplitude falling by e^{−9.5}) the quartiles of x′/x are −2.277343, −0.300016,
+  1.677277 against −γ ∓ ω_d = −2.277372, −0.3, 1.677372: within 4.8·10⁻⁵ ω_d, the band 10⁻³ (P7c). **P7b failed on the
+  script**: the symbols did not say ω₀ > γ, so sympy wrote the root as −γ ± √(γ² − ω₀²), which is −γ ± iω_d but was not
+  matched as such.
+- P8 passes for all thirteen examples, each in the class listed: the oscillator, the LC circuit, Rabi's real amplitudes,
+  the polarization rotator and the coupled oscillators keep a multiple of a² + b²; the Galilean boost, the free particle
+  and the transfer keep a square; the Lorentz boost (a² − b²), odds (ab), two growths, squeezing and mixing (fixed at
+  the target share 3/2 and at −1) keep two lines. The transmission line's reactance is tangent addition in x and tan βl;
+  the Lorentz weight 1/(1 − β²) is flat in rapidity.
+- P9: Doppler factors multiply as boosts compose and k² is the odds of (1 + β)/2 (P9a, P9b). **P9c failed on the
+  script**: sympy did not reduce atanh β − ½ ln((1 + β)/(1 − β)) to 0.
+
+**Run 2** (18 Dec 2026; `runs/kfm/kfm2.py`, `runs/kfm/run2.txt`). P7b and P9c again, with what run 1's script left out:
+ω₀ = √(γ² + ν²), so ω₀ > γ and ω_d = ν; and for P9c the two sides' derivatives (both 1/(1 − β²)) and their values at
+β = 0. Both pass: −γ ± iν are the roots of Q(1, z) and the eigenvalues of M; rapidity is half the log-odds.
+
+**Where it stands.** Every prediction holds; nothing is killed. The rule is checked: **a relation's share keeps the weight
+1/Q(1, s), Q the form its recombination keeps; definite Q, the Cauchy, at z the recombination's eigenvalue; a square, an
+even law; two lines, a law flat in a logarithm; only the Cauchy is a law over every way of standing.** FWD's three laws
+are three kept forms (a² + b², (a + b)², ab). Relations outside geometry that turn their parts into each other (energy
+between two quadratures, two amplitudes, two field components, two modes, a line's reactance) are predicted Cauchy from
+their equations alone; relations that keep one part (Galilean velocities, a free particle, a total) an even law; relations
+whose parts pull apart (relativistic velocities, odds, growth, squeezing, mixing) flat in a logarithm. A reproduction
+throughout: every piece is classical (above); the series' part is the reading and the sorting. P7 is the bridge to data:
+a damped oscillation's x′/x, sampled evenly in time, is the Cauchy at its pole, centre the damping and scale the
+frequency, whatever the decay; step 2 can test that on measured ringing.

@@ -1641,6 +1641,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
   must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
   next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- `plans/kfm-plan.md` and `runs/kfm/` (KFM, 18 Dec 2026; Tom: "what I want to do is apply cautchy to relations other
+  than geometry", then "yes"): exact mathematics, sympy, two runs. A relation's share keeps the weight 1/Q(1, s), Q the
+  quadratic form its recombination keeps: definite the Cauchy at the eigenvalue, a square an even law, two lines flat in a
+  logarithm; non-geometric relations sorted by their equations; a damped oscillation's x′/x the Cauchy at its pole. Step 2,
+  a blind data test, is to have its own code. SPN "KFM run 1 and 2".
 - `plans/cauchy-own-terms.md` (18 Dec 2026; Tom: "seems like cautchy is what emerges from relation space not geometry",
   "if we can show cauchy is a concept that emerges independent from geometry, ..."): a working note, no run, checked in
   sympy. Relations compose by linear recombination (Möbius); of the three one-parameter compositions only relating reaches
