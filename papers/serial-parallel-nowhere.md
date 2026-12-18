@@ -9047,6 +9047,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **Buckets** stay buckets (R1681).
   - **KDT.** Run 1's tide was a play of the relation space, the caesium buckets and the GPS a shear. Run 2 is worth it only as another play of h and v.
   - **Supersedes** the plural catalog of R1688 and R1689 (anchoring stays the test a play must pass).
+- **R1693** (18 Dec 2026; Tom: "h and v can be many things, but it's still h and v", then "yes, record it"; `plans/relation-spaces.md`).
+  - **The ruling.** Whatever two things are anchored and turned are h and v. A vector's components, an oscillation's height and rate, a two-level system's amplitudes, Ex and Ey, an interferometer's outputs, r and t: each is h and v itself, made of different stuff. None is an analogy to h and v (R1682) or a play of it, and none is a relation space of its own (R1692).
+  - **The paint.** The play is the paint, what the direction is a direction of (a galaxy's shape, a swing's phase, a quantum state; R1636), never the pair.
+  - **Refines** R1692's wording ("that one space played"); the catalog's table is now "h and v as …".
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

@@ -1,5 +1,10 @@
 
 
+*R1693 (18 Dec 2026, Tom: "h and v can be many things, but it's still h and v", then "yes, record it").*
+- **SPN** gains R1693: whatever two things are anchored and turned are h and v itself; only the paint is the play.
+- **`plans/relation-spaces.md`** is retitled "Relation space: one, h and v". Its table "its plays" becomes "h and v as …".
+- **CLAUDE.md**'s R1692 line is reworded.
+
 *R1692 and the catalog cut to one (18 Dec 2026, Tom: "I think relation spaces are quite rare, we've only identified one so far.", then "yes").*
 - **SPN** gains R1692.
 - **CLAUDE.md** gains a line at the top of "The sweep, the read and Ω".

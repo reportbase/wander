@@ -1,13 +1,14 @@
-# Relation space: one, and its plays
+# Relation space: one, h and v
 
 18 Dec 2026, a working note with no run (SPN R1688, R1689, R1692). Tom's words, in order:
 - After KDT run 1: "is the data a relation space, more of one relation means less of the other".
 - "we should catalog known relation spaces. just being related is not enough."
 - "I think relation spaces are like h and v, different, but anchored to each other, cant have one without the other".
 - "I think relation spaces are quite rare, we've only identified one so far.", then "yes".
+- "h and v can be many things, but it's still h and v", then "yes, record it" (R1693).
 
 R1688 began this note as a catalog of many relation spaces, and R1689 re-sorted it by anchoring. R1692 cuts it down to
-**one** relation space, h and v, with the pairs that read it listed as its plays.
+**one** relation space, h and v. R1693: the turned pairs are h and v themselves, made of different stuff, not plays of it.
 
 ## The one relation space
 
@@ -16,13 +17,14 @@ h and v: two relations from a point, each had only against the other (an axis co
 the Cauchy, its curve κ = +1 at every part (R1690, R1691), its cull K equal-heat slots. Nothing else identified so far
 passes as a relation space of its own.
 
-## Its plays: pairs whose state is a direction in a plane
+## h and v as …: pairs whose state is a direction in a plane
 
-Each pair below is anchored the way h and v are, and is turned. Each is h and v played with a different paint, its
-state a direction in a plane (R1636: one stage, many plays). They are not separate relation spaces. A test of the Cauchy
-on one of them is a test of the one relation space through that play.
+Whatever two things are anchored and turned are h and v (R1693). Each pair below is h and v: not an analogy to it
+(R1682), not a relation space of its own (R1692). What differs is the paint, what the direction is a direction of (a
+galaxy's shape, a swing's phase, a quantum state); the paint is the play (R1636), and the pair is h and v. A test of
+the Cauchy on one of them is a test of h and v.
 
-| Play | The pair | The paint | Measured data | In the series |
+| h and v as | The pair | The paint | Measured data | In the series |
 | --- | --- | --- | --- | --- |
 | a direction | a vector's two components | what points: a galaxy's shape, ground motion, a star's place on the sky | KiDS (e₁, e₂), seismic north and east, the sky | ISO, SMN, GSC, the direction runs |
 | an oscillation | height (or place) and rate, x and p/mω | the phase of a swing | tide gauges, normal modes, pendulums | KDT A (the Cauchy at i, nothing fitted) |
@@ -57,16 +59,16 @@ corner or none. LCV's κ < 0 and κ = 0 cases are these laws: how such pairs com
 
 ## What this says about the series' runs
 
-Every Cauchy result the series has on measured data is a play of the one relation space: the direction runs, the tide,
+Every Cauchy result the series has on measured data is h and v: the direction runs, the tide,
 the spin set, the interferometers, Fresnel, Faraday rotation. The exception is LIGO's H1/L1 ratio, which is buckets
 whose numbers come from the ratio of normals. Of KDT run 1's three parts:
-- **A** read a play of the relation space (the tide);
+- **A** read h and v (as the tide's height and rate);
 - **B** read buckets (the caesium);
 - **C** read an anchored pair under a shear (GPS), which is not a relation space.
 
 ## For KDT run 2
 
-As re-aimed by R1689, run 2 had one play (the tide) and two pairs that are not relation spaces (a boost, a shear). After
-R1692 only the tide part tests the relation space. A run 2 is worth it as another play of h and v, a paint the series has
+As re-aimed by R1689, run 2 had one test of h and v (the tide) and two pairs that are not relation spaces (a boost, a shear). After
+R1692 only the tide part tests the relation space. A run 2 is worth it as another reading of h and v, in a paint the series has
 not read: an LC circuit's ringing, a free-induction decay, or the tide at more stations. The boost and the shear can be
 tested as their own laws if wanted, but those are not tests of relation space.
