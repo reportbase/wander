@@ -85,3 +85,5 @@ anchoring allows a curve, and flat is the limit κ → 0. Tom's ruling is needed
 anchored.
 
 This is a **reproduction** throughout: Riemann, Beltrami, Cayley–Klein, Girard–Gauss and Varićak, each identity checked exactly. The reading is ours: the relation's own composition creates the curve, and the space's curvature is a reading of it.
+
+**Closed (18 Dec 2026, R1692).** The point to settle above is closed in R1690's favour. Only h and v is identified as a relation space; a shear's pair, though anchored, is not one. The κ < 0 and κ = 0 cases here are how other pairs compose; κ = +1 is the relation space's own.

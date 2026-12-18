@@ -1,5 +1,15 @@
 
 
+*R1692 and the catalog cut to one (18 Dec 2026, Tom: "I think relation spaces are quite rare, we've only identified one so far.", then "yes").*
+- **SPN** gains R1692.
+- **CLAUDE.md** gains a line at the top of "The sweep, the read and Ω".
+- **`plans/relation-spaces.md`** is rewritten as "Relation space: one, and its plays":
+  - **the one space:** h and v;
+  - **its plays:** the turned pairs, each with its paint and data;
+  - **not relation spaces:** the boosted and sheared pairs, and buckets;
+  - **KDT run 2:** worth it only as another play (an LC ringing, a free-induction decay, more tide stations).
+- **LCV:** its open point on the shear is closed in R1690's favour.
+
 *CRV run 1 (18 Dec 2026, Tom: "yes, add it and run crv").* `plans/crv-plan.md` gains the C6 addendum (small triangles
   inside one facing, written before the script) and Run 1: all held. `runs/crv/crv.py` (sympy and mpmath, 62 s),
   `run1.txt`; the runs file §73; *Reads and Writes* §10 a paragraph, "The relation creates the curve"; SPN "CRV run
