@@ -1,5 +1,7 @@
 
 
+*KDT run 2 planned (18 Dec 2026, Tom: "yes, plan KDT run 2").* `plans/kdt2-plan.md`, with `runs/kdt/bands2.py`, `bands2.txt` and `bands2-sha256.txt`: the tide at six NOAA stations in 2025 and the Chandler wobble in IERS C04 for 1990–2015, each share predicted the Cauchy at i with nothing fitted, the bands from each record's earlier years (R1668). A separate file because nothing above `plans/kdt-plan.md`'s Runs line may change. Not run. SPN "KDT run 2 plan".
+
 *LIGO errata (18 Dec 2026, Tom: "yes").* Essays 03, 07, 17, 33, 40 and 44 each gain a dated erratum: LIGO's L1/H1 is a ratio of buckets, not a direction, and h and v is read in KiDS and SMN. Essay 43 needed none. SPN "LIGO errata in the essays".
 
 *The LIGO audit (18 Dec 2026, Tom: "yes, do the LIGO audit").* `plans/ligo-audit.md` sorts every LIGO citation under R1692:

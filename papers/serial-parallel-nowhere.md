@@ -9990,6 +9990,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   four cases; |R ∓ 1| 6·10⁻⁸ to 3·10⁻⁶ at the smallest; at (1/5, 1/7) under the turn the factor's distance from 4 halves
   each step (d³ term, b/a = 6.3, the d² coefficient near home about 1 against 30 at (1/2, 1/3)). Nothing killed. Run 2's
   kill stands as recorded; the rate is d². Runs file §74, *Reads and Writes* §10.
+- **KDT run 2 plan** (18 Dec 2026; Tom: "yes, plan KDT run 2"; `plans/kdt2-plan.md`, `runs/kdt/bands2.py`). After R1692 and
+  R1693 only h and v is read: the tide again (A2: six coasts, 2025, the crossing count banded in whole numbers) and the
+  pole (E: the Chandler wobble, x and y of IERS EOP 20 C04, 1990–2015, the band 0.803–0.883 cycles a year). Both predict the
+  share the Cauchy at i, nothing fitted. Bands sized per station from 2024 and for the pole from 1962–1989 (its sense of
+  turning only), 2,000 simulated whole samples each (R1668). The named alternative for the pole is a triaxial ellipse,
+  quartiles at ∓b/a. The tide filter's own floor (r = 0.0636 for a pure cosine) is stated before the run. A spin's free
+  precession (an NMR FID) was the first choice for E; no public single-line raw FID was found.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
