@@ -1,5 +1,7 @@
 
 
+*KDT and BKT, the stage and the paint (18 Dec 2026, Tom: "I didn't see about the density map or the stage").* *Reads and Writes* §12's two paragraphs and physics §9's two accounts rewritten to name the stage (the Cauchy density map over the two parts' relation space), the paint (the tide, the wobble) and the count laid on the map (R1687), in place of "the share is the Cauchy". SPN "KDT and BKT, the stage and the paint".
+
 *Essay 46 (18 Dec 2026, Tom: "write an essay on what euc taught").* `papers/essays/46-the-fold-that-ends.md`: EUC's run told beside essay 42's doubling, opening on a sheet of paper with squares cut off. Listed in `papers/essays/README.md` and on `essays.html` (card `e46`). SPN "Essay 46".
 
 *BKT in the papers (18 Dec 2026, Tom: "yes, write it into the papers").* *Reads and Writes* §12: "Buckets, and one turn seen twice", "find the z" at four passes and one predicted failure found, the open item removed. Physics paper §9: the BKT account; BKT in the open list and Code and data. SPN "BKT in the papers".

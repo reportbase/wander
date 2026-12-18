@@ -10069,6 +10069,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   one turn seen twice" after KDT's paragraph; "find the z" counts four passes on h and v and one failure predicted and
   found; the open item "find the z predicted to fail" is met and removed. The physics paper §9 gains the BKT account after
   KDT's, with BKT in its open list and its code-and-data list.
+- **KDT and BKT, the stage and the paint** (18 Dec 2026; Tom: "I didn't see about the density map or the stage"). The KDT and
+  BKT accounts in *Reads and Writes* §12 and physics §9 had said the share "is the Cauchy", a law the counts follow, which
+  R1687 forbids, and named no stage or paint, which Part III asks of every account. Rewritten: the stage is the Cauchy
+  density map over the two parts' relation space, fixed from the relation with nothing fitted; the paint is the tide or the
+  wobble (its size, its kind, the weather); the hours or days are a count laid on the map, filling its equal-heat slots
+  alike because the turn is even in time, the quartiles landing on the four slots' edges. Buckets have no map under their
+  ratio, the count showing the paint alone; one turn seen twice keeps the map and moves its frame (pivot Re z, thumb |Im z|);
+  LIGO's ratio showed the map's numbers with no map under it, its paint two centred normals.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

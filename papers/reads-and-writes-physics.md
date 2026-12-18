@@ -2024,34 +2024,45 @@ v. Measured h and v carrying the turn is ISO's (a galaxy's ellipticity, e₁ and
 
 **h and v in a tide and in the pole (KDT).** Two plays of h and v, the class read from the equations and the law written
 before the data (`plans/kdt-plan.md`, `plans/kdt2-plan.md`). A tide's M2 part η and its rate η′/ω turn into each other
-under the forcing, keeping η² + (η′/ω)²; the share s = η′/(ωη) is predicted the Cauchy at i, nothing fitted. NOAA hourly
+under the forcing, keeping η² + (η′/ω)². The stage is the Cauchy density map over their relation space, the share
+s = η′/(ωη) from home (all height) to the horizon (all rate), fixed by the relation with nothing fitted; the paint is the
+tide (its height at each place, semidiurnal or mixed, the weather on it); the hours are a count laid on the map (R1687),
+predicted to fill its equal-heat slots alike because the turn goes evenly in time, so that the count's quartiles land on
+the four slots' edges, −1, 0, +1. NOAA hourly
 heights for 2025 at Boston, Newport, Portland (Maine), Charleston, Los Angeles and Seattle, kept within ±0.012 cycles a
 day of M2 and trimmed 30 days each end, give quartiles −0.9997 to −0.9972, −0.0014 to +0.0008 and +0.9965 to +1.0009,
 Kolmogorov distance of arctan s/π + ½ from uniform 0.0008 to 0.0015, 1,178 or 1,179 zero crossings of η (twice a
 period), and η's excess kurtosis −1.4918 to −1.4941, a sine's: the turn, not normality. Every statistic lies inside bands
 sized beforehand from each station's 2024 (2,000 simulated years each, R1668), on mixed tides (Los Angeles, Seattle,
 where M2 holds 0.44 to 0.46 of the variance) as on semidiurnal ones. The pole's coordinates x and y (IERS EOP 20 C04,
-daily) turn in the Chandler wobble; kept in 0.803 to 0.883 cycles a year over 1990–2015 (9,496 days, about 20 turns)
+daily) turn in the Chandler wobble, the same map under another paint (the wobble's size, about 0.1 arcsecond, and its
+wandering pace); kept in 0.803 to 0.883 cycles a year over 1990–2015 (9,496 days, about 20 turns)
 the share y/x has quartiles −0.9560, +0.0167, +0.9996 and Kolmogorov distance 0.0091, inside bands sized from simulated
 spans, and x and y have r.m.s. 96.7 and 95.4 mas: a circle to about 1.4%, the triaxial ellipse named as the alternative
 not shown at that size. Run 1 (2024 at Boston and Newport) passed the same law and was killed only by a crossing count
 rounded at its band's edge. A reproduction: the tangent of an evenly turning phase is a Cauchy, and tide and wobble are
-classical; what it adds is the sort, the law named from the kept form before the data and met with no parameter.
+classical; what it adds is the sort, the map named from the kept form before the data and the count found filling it
+evenly with no parameter, the paint (heights from 0.35 to 0.95 m, mixed or semidiurnal, a pole's 0.1 arcsecond) moving
+nothing on the stage.
 
 **Buckets, and one turn seen twice (BKT).** The sort put where it should fail (`plans/bkt-plan.md`). On NOAA hourly
 heights for 2023, by the same method, two pairs whose only difference is the anchoring. **Buckets:** K1 (|f − 1.0027379
 cpd| ≤ 0.004) over M2 at one station, two oscillations with nothing turning one into the other. Their phases fill the
-torus independently, so |s|/median|s| should have the law of |cos α/cos β|, α and β independent and even: quartiles
+torus independently. Each has its own stage, its height and rate, but between the two heights there is no relation space
+and no map: a count of their ratio shows the paint alone, each sine's own spread divided, so |s|/median|s| should have
+the law of |cos α/cos β|, α and β independent and even: quartiles
 0.5906 and 1.6946, against the turn's 0.4142 and 2.4142. Seattle gives 0.5915 and 1.6907, Los Angeles 0.5906 and 1.7130;
 Kolmogorov distance 0.0062 and 0.0047 from the buckets' law and 0.0911 at both from the turn's, inside bands sized
 beforehand (2,000 simulated years from each station's 2024, R1668). **One turn seen twice:** M2 at Seattle and at
 Charleston over M2 at Boston. If η_A = a cos θ and η_B = b cos(θ − φ), then η_B/η_A = (b/a)(cos φ + sin φ tan θ), a
-Möbius map of the Cauchy at i, so the ratio is the Cauchy at z = (b/a)e^{iφ}. With a, b and φ fitted on 2024, z was
+Möbius map of the Cauchy at i: the same map under the ratio, its frame moved, the pivot to Re z and the thumb to |Im z|,
+z = (b/a)e^{iφ}, and the count predicted to fill its slots alike about z. With a, b and φ fitted on 2024, z was
 named −0.1158 − 0.7614i and −0.0943 − 0.5496i; 2023's median and half interquartile range miss them by −0.0071, +0.0054
 and −0.0013, +0.0032, and the Kolmogorov distance from the Cauchy at z is 0.0042 and 0.0024. So two instruments, each had
 alone, carry the turn where one phase drives both, and two oscillations at one instrument do not: the law follows what
 turns what, not the instrument count. LIGO's two detectors are buckets because nothing turns one into the other, not
-because they are two. A reproduction in its pieces; the sort is what was tested, with nothing fitted in B1 and z named a
+because they are two; its ratio showed the map's numbers with no map under it, because its paint, two centred normals
+of equal spread, falls that way. A reproduction in its pieces; the sort is what was tested, with nothing fitted in B1 and z named a
 year ahead in B2.
 
 **Which fair weight (FWD).** Every weight fair to the facings puts the median at the corner and leaves no mean, so the

@@ -1168,29 +1168,41 @@ keeps each part and makes the two independent moves the law 4.0% to 5.8% toward 
 Brockett (1992), any scale mixture of elliptically symmetric pairs has Cauchy ratios. Killed: e₁ far from normal (it is
 within 0.014).
 
-**h and v in an oscillation and in the pole** (KDT). Two more plays of h and v, each predicted from its equations before
-the data and read with nothing fitted. A tide's M2 height η and its rate η′/ω are an oscillation's two parts, turned into
-each other by the forcing, keeping η² + (η′/ω)² (KFM's definite class); the share η′/(ωη), sampled hourly, is the Cauchy
-at i on six coasts in 2025, the Atlantic's semidiurnal tides and the Pacific's mixed ones alike: quartiles within 0.003
-of ∓1 and 0.002 of 0, η's excess kurtosis −1.49 (a sine's, far from normal), every statistic inside bands sized from each
-station's 2024 (run 2; run 1's only tidal kill was a crossing count rounded at its band's edge). The pole's place on the
-crust, x and y in IERS C04, turns in the Chandler wobble, Earth's free nutation; in its band (0.803 to 0.883 cycles a
-year) over 1990–2015, about 20 turns, y/x is the Cauchy at i: quartiles −0.956, +0.017, +1.000, x and y within 1.4% in
-amplitude, so the triaxial ellipse named beforehand does not show at that size. A reproduction: an evenly turning phase
-gives its tangent the Cauchy, and the tide and the wobble are classical. It shows the turn's weight where two parts are
-anchored and turned (R1693) in two more kinds of stuff, with no parameter. Physics §9.
+**h and v in an oscillation and in the pole** (KDT). Two more plays of h and v, each named from its equations before the
+data. In the tide, a is the M2 height η and b its rate η′/ω: an oscillation's two parts, which the forcing turns into
+each other, keeping η² + (η′/ω)² (KFM's definite class). The stage is the Cauchy density map over their relation space,
+the share s = η′/(ωη) from home (all height) to the horizon (all rate), the corner where the two shares are equal; it is
+fixed by the relation alone, with no size and nothing fitted, and it is the same at every coast. The paint is the tide:
+how high it runs at each place, whether the day's tide is semidiurnal or mixed, the weather on it, what the Moon and the
+basin put there. The hours are a count laid on the map (R1687). Because the turn goes evenly in time, the paint falls
+evenly over the map, so the count fills its equal-heat slots alike: four slots have their edges at −1, 0 and +1, and on
+six coasts in 2025 the hours' quartiles land within 0.003 of those edges and 0.002 of the centre, every statistic inside
+bands sized from each station's 2024. η itself is far from normal (excess kurtosis −1.49, a sine's): the even fill is
+the turn's, not the paint's shape. The tide's height, 0.35 m at Newport and 0.95 m at Boston, the mixed tides of the
+Pacific with M2 under half the variance, move nothing on the stage. In the pole, a and b are its place on the crust, x
+and y, turned by the Chandler wobble, Earth's free nutation; the stage is the same map, the paint the wobble's size
+(about 0.1 arcsecond) and its wandering pace. Over 1990–2015, about 20 turns, the days' quartiles land at −0.956, +0.017
+and +1.000, and x and y are within 1.4% in amplitude: the count's corner falls at the map's corner, the triaxial ellipse
+named beforehand not shown at that size. A reproduction: an evenly turning phase gives its tangent the Cauchy, and the
+tide and the wobble are classical; what it shows is one map under two more paints, where two parts are anchored and
+turned (R1693). Physics §9.
 
-**Buckets, and one turn seen twice** (BKT). The same gauges, one year further back (2023), read by the same method, with
-only the anchoring changed. Two tidal constituents at one station, M2 (twice a day) and K1 (once a day), are each an
-oscillation of their own, nothing turning one into the other: buckets (R1692). Their heights' ratio was predicted the
-ratio of two independent sines, |s| over its median with quartiles 0.5906 and 1.6946, not the turn's 0.4142 and 2.4142;
-at Seattle and Los Angeles it is 0.5915, 1.6907 and 0.5906, 1.7130, the Cauchy absent (0.091 from it in Kolmogorov
-distance, 0.005 to 0.006 from the buckets' law). M2 at two stations a continent apart is two instruments, each had alone,
-as LIGO's two detectors are; but one phase drives both, so they are two components of one turned vector, h and v
-(R1693), and their ratio was predicted the Cauchy at z = (b/a)e^{iφ}, b/a and the lag φ taken from 2024. Seattle over
-Boston and Charleston over Boston meet it to within 0.007 (−0.116 − 0.761i, −0.094 − 0.550i). What decides the law is
-what turns what, not how many instruments read it. A reproduction in its pieces (the ratio of independent arcsine laws,
-a Möbius map carrying a Cauchy to a Cauchy, tidal harmonic constants); the sort is what was tested. Physics §9.
+**Buckets, and one turn seen twice** (BKT). The same gauges, 2023, the same method, with only the anchoring changed.
+Two tidal constituents at one station, M2 (twice a day) and K1 (once a day), are each an oscillation with its own
+stage (its height and rate), but nothing turns the one's height into the other's: buckets (R1692). Between them there is
+no relation space, so no map under their ratio; what a count of that ratio shows is the paint alone, each sine's own
+spread of values, divided. Predicted from that paint, |s| over its median has quartiles 0.5906 and 1.6946, not the map's
+edges 0.4142 and 2.4142 (tan(π/8), tan(3π/8)); Seattle and Los Angeles give 0.5915, 1.6907 and 0.5906, 1.7130, 0.091
+from the map in Kolmogorov distance and 0.005 to 0.006 from the paint's own law. M2 at two stations a continent apart is
+two instruments, each had alone, as LIGO's two detectors are; but one phase drives both, so their heights are two
+components of one turned vector, h and v (R1693), and under their ratio stands the same map, seen through a skewed
+pair: the ratio is (b/a)(cos φ + sin φ tan θ), which keeps the stage and moves its frame, the pivot to Re z and the thumb
+to |Im z|, with z = (b/a)e^{iφ} from 2024's amplitudes and lag. Seattle over Boston and Charleston over Boston put 2023's
+hours in that map's slots, the centre and the edges within 0.007 of where z put them (−0.116 − 0.761i,
+−0.094 − 0.550i). What decides whether a map stands under a ratio is what turns what, not how many instruments read it;
+LIGO's ratio showed the map's numbers with no map under it, because its paint, two centred normals of equal spread,
+happens to fall that way. A reproduction in its pieces (the ratio of independent arcsine laws, a Möbius map carrying a
+Cauchy to a Cauchy, tidal harmonic constants); the sort is what was tested. Physics §9.
 
 **The same law in other roles** (physics §12.3). On Gaia DR3 (GSC, 168,766 stars to G 8.95, 4,000 foci), the pooled near
 share is within 0.42% of the stage's third whatever the paint, while each focus reads the paint (54 times the even sky's
