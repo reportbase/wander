@@ -1957,3 +1957,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   reservoir, the throttle the exchange, never a spillway. Part 1's "The river and the reservoir" with a status row, a
   paragraph in the physics paper beside R1675's, essay 42 §7, the essays' summaries, a line at the head of CLAUDE.md's
   first group; ruling in SPN.
+
+  18 Dec 2026, R1679 (Tom: "a things a  is discrete write  and we were using that  in continuous reads, that is why
+  we're confused"): a thing is a write; whatever exists has a relation space; "facing" retired for relation space in
+  new writing; one bucket in the SHV, two in the DHV. Part 1's new paragraph and row, R1672's paragraph retitled
+  "Relation space comes first", R1670's "Two points, one bit", R1673's and R1669's reworded; the physics paper's
+  paragraphs, essay 42 §7, the essays' summaries and CLAUDE.md's lines brought to it; ruling in SPN, which lists what
+  is left for a later pass.

@@ -8873,6 +8873,26 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   V-notch weir reads every flow on one compressed scale but in a unit: pictures of the effect only (R1672). Refines
   R1675 and R1677. Carried into part 1 ("The river and the reservoir" and its status row), the physics paper (beside
   R1675), essay 42 §7, the essays' summaries and CLAUDE.md.
+- **R1679** (18 Dec 2026; Tom: "that not correct, the geometry does not come from things, it comes from relation
+  spaces"; then "a things a  is discrete write  and we were using that  in continuous reads, that is why we're
+  confused"; then "a facing is not discrete, its bool keeping i"; then "a facing is the relation space itself, it the
+  two points"; then "apply this to buckets.  the facing is one bucket in shv and two buckets in dhv.   maybe we should
+  do facing and just can it relation space.   if something exists it has a relation space"; then "yes, record the ruling
+  and update the papers and essays") **A thing is a write; whatever exists has a relation space.** A relation space is
+  two points and every way they relate, continuous, given whole, read, its geometry its own and first; a thing is a
+  write, discrete (the slot kept, the bit, the record, R1607), the smallest one bit. Putting things into continuous
+  reads was the confusion: no thing reads, and the geometry does not come from things. Whatever exists has a relation
+  space (a bit picked implies its two ends, R1645). A facing is the relation space itself, the two points, and the word
+  is retired for relation space in new writing (kept as the DHV's name for its quarter turn, R1637; older text keeps it,
+  as "fill level" was kept). In buckets the relation space is one bucket in the SHV, the thumb (R1677), two in the DHV,
+  the second declared equal (R1674). Revises R1621 (a thing does not read), R1669 (K the slots a write keeps one of),
+  R1670 (the two points the relation space, the bit the thing; retitled "Two points, one bit"), R1671 (the pair of
+  points a relation space, not a thing), R1672 (retitled "Relation space comes first": whatever exists has a relation
+  space, replacing "to exist is to face somewhere") and R1673 (the two buckets the DHV's drawing). Carried into part 1
+  ("A thing is a write; whatever exists has a relation space", with R1670's, R1672's, R1673's and R1669's paragraphs and
+  rows reworded), the physics paper, essay 42 §7, the essays' summaries and CLAUDE.md. Left for a later pass: other uses
+  of "facing" and "smallest faced thing" in the papers' bodies (physics paper §6.4.2's "The smallest faced thing", the
+  faced reads of the gravity sections, R1621's account in part 1).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
