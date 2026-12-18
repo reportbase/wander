@@ -123,3 +123,26 @@ model; if they moved z, this part is killed and the reading says so.
 - A kill is recorded as killed; a fix is a new run with its own prediction.
 
 ## Runs
+
+**Run 1** (18 Dec 2026; Tom: "run BKT"; `runs/bkt/bkt.py`, output `runs/bkt/run1.txt`; data sha256 in
+`runs/bkt/run1-sha256.txt`, the files kept out of the repository). Run exactly as planned. No station missed an hour of
+2023. **Neither part is killed.**
+
+- **B1, buckets: not killed.** K1 over M2 is the ratio of two independent sines, not the turn's Cauchy. Seattle (M2 1.040
+  m, K1 0.921 m): |s|/median quartiles 0.5915 and 1.6907, KS 0.0062 against the buckets' law and 0.0911 against the
+  turn's. Los Angeles (0.501, 0.375 m): 0.5906 and 1.7130, KS 0.0047 and 0.0911. The buckets' law is 0.5906 and 1.6946;
+  the turn's would be 0.4142 and 2.4142. The Cauchy is absent where buckets were predicted.
+- **B2, one turn seen twice: not killed.** The ratio of M2 at two stations is the Cauchy at the z named from 2024.
+  Seattle over Boston: predicted z −0.1158 − 0.7614i; 2023's median −0.1229 and half interquartile range 0.7669 (off by
+  −0.0071 and +0.0054), KS against the Cauchy at z 0.0042. Charleston over Boston: predicted −0.0943 − 0.5496i; median
+  −0.0955, half IQR 0.5528 (−0.0013, +0.0032), KS 0.0024. Readings, not kill conditions: z fitted on 2023 itself is
+  −0.1214 − 0.7664i and −0.0952 − 0.5529i, the harmonic constants moved by under 1% in a year; and the ratio about its
+  median, against B1's law, is 0.0906 and 0.0903 away, as far as B1's is from the turn's.
+
+**Where it stands.** On the same gauges and the same method the law follows the anchoring. Two constituents at one
+station, each its own oscillation and nothing turning one into the other, give the ratio of independent sines to within
+0.0062 in KS, and the Cauchy is not there (0.091). The same constituent at two stations a continent apart, two
+instruments each had alone, gives the Cauchy at a z named a year earlier, to within 0.007, because one phase drives both.
+So "find the z" fails where it was predicted to fail and passes where an instrument count would have said buckets: what
+decides is what turns what, not how many instruments read it. A reproduction in its pieces: the ratio of independent
+arcsine laws and a Möbius map carrying a Cauchy to a Cauchy are classical, and so are tidal harmonic constants.
