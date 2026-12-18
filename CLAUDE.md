@@ -284,7 +284,7 @@ before 9 Oct often conflates them (SPN's opening warning and §1, "H and h kept 
 `plans/physics-vh-audit.md`). "The corner" is h = v, which has no scale; a point set by amounts (one step across, a photon
 count) is physics (the resolution limit), not the corner.
 Where things stand (SPN §1 opens with "The settled view, 9 October"; read it before working on the papers):
-- The sweep is every way h and v relate, from all of H to all of V; v fills against a full h up to the corner, then h
+- The sweep is every way h and v relate, from all one to all the other (R1673: relation space, not lengths; H and V are amounts placed on it); v fills against a full h up to the corner, then h
   empties against a full v. Any two parties have a sweep: name the pair before saying "the corner".
 - The corner h = v is found by every reader (geometry). It is at 45° because the facing (the second degree of freedom a
   straight line lacks) is square to the line there; facing = 2θ (`facing.html`).

@@ -134,7 +134,8 @@ into the next face. But the read has the −1 first, by fractions, at the end of
 
 ## 7. Toward and away
 
-Put two points on the page, H and V, and stand on H.
+Put two points on the page and stand on one. Call it H and the other V: names for the two parties, not lengths. What follows is
+about how the two relate, the relation space between them (R1673), never about how long either is.
 
 Everything this section needs is already there. The Ω sweep is every way H can stand relative to V: not some of the
 relations, all of them, every one there is. A face on H can take that sweep in only two ways, because it can start in
@@ -165,12 +166,13 @@ thumb, held horizontal, is assigned to the unknown, held vertical: H to V. The s
 thumb to the vertical one. That is the heat map from one thumb to the other (the DHV draws it as a quarter turn, ninety degrees), and it is all it
 takes: the relation space between the two thumbs creates the complete geometry.
 
-**Near and far.** Think of the horizontal thumb as any value between 0 and 1, and of the vertical thumb the same way,
-any value between 0 and 1. But remember that V is not actually known, so V really stands for any value between 0 and
-infinity. Assigning V to H therefore makes two spaces at once. Where V is within the thumb, it is the near field, a
-proportional space with H the denominator: V in terms of H. Where V runs on past the thumb toward infinity, the unknown
-far field is made too, and it is what holds the infinity: there V is the denominator and H the numerator, H in terms of
-V. One heat map between two thumbs, and the near field and the far field come with it.
+**Near and far.** Picture the relation as two buckets whose fills always add to one: h how full the first, v how full the
+second, each anywhere between 0 and 1 (R1673). Where v is the smaller, the relation reads as v in terms of h, a fraction
+under one: the near field, a proportional space with h the denominator. Where v is the larger, it reads as h in terms of
+v, and as the first bucket empties the slope v/h runs on without end: the far field, and it is what holds the infinity,
+though in the buckets it is only the second one full. Read as lengths, V would be unknown, anywhere from nothing to
+infinity; read as a relation it never needs to be known. One heat map between the two, and the near field and the far
+field come with it.
 
 **Continuous and discrete, in thumbs.** Inside the thumb, in the near field, any fraction of a thumb will do: a third
 of a thumb, 0.7 of a thumb, any value at all between nothing and one. That is the continuous, the distance a facing
@@ -195,8 +197,8 @@ it, the far field, which holds the whole infinity: one thumb's worth of space we
 it never asks how much there is. Double the world, or make it endless, and the read is the same; it needs only that
 there is something there.
 
-**So, to recap.** Two points, H and V, and you stand on H. H is your thumb, held horizontal, anyone's thumb. V is never
-known, only in terms of H, anywhere from nothing to infinity. One relation space: the thumb against the vertical, home to horizon,
+**So, to recap.** Two points, and you stand on one. The gap between them is your thumb, anyone's thumb; H and V name the
+two parties, not lengths, and the read never needs V's size, only how the two relate. One relation space: the thumb against the vertical, home to horizon,
 one heat map and never two. That one sweep makes the near field and the far field, the continuous inside the thumb and the counted
 beyond it, every tower of ratios ending on the thumb, with no circle, no angle and no π, the same at any size and for
 any amount. And every relation of H to V has two values, s or 1/s, chosen only by the way you happened to face. A complete geometry, from one vantage, facing one direction, with one thumb, of a V you will never
