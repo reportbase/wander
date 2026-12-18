@@ -8791,6 +8791,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   face. How they aggregate is not known: physics, open; no mechanism is proposed (the examples offered in chat, a
   flock's order parameter, magnetization, nesting, were set aside as guesses at the how). Corrects R1670's ladder, which
   had faces summed always cancelling. A reading. Refines R1670.
+- **R1672** (18 Dec 2026; Tom: "I've had an important insight.", then "we humans need to have a picture in our mind to
+  conceptualize.      really what we are talking about is relations space.   and the relation space has a geometry and
+  it is universal, free for all actors and plays to use.  every body gets this for free, simplly by existing and
+  existing means you face somewhere, not everywhere.  the geometry that follows from that facing is universal, free and
+  happen before anything else.", then "yes, record the ruling and update the papers and essays"). To exist is to face
+  somewhere. What the series describes is relation space; its pictures are human aids to conceiving it. Relation space
+  has one geometry, universal and free to every actor and play; every body has it by existing, since existing is facing
+  somewhere, never everywhere (R1624), a face and what it faces being a pair (R1671) whose relation space carries the
+  stage. The geometry that follows from facing comes before anything else: read as logical priority, not time, time
+  being counted in cycles (R1620); it is why the stage is the same whatever is played (R1636) and why it is free
+  (R1669). The premise is the first clause, existing as facing; the Cauchy's weight rests beside it on one exact pick
+  leaving the stage unchanged (the strong form searched). Classical echoes named, not searched for this assembly:
+  Leibniz's relational space, Kant's space as a form before experience, Rovelli's relational quantum mechanics. A
+  reading. Gathers R1669, R1670 and R1671; refines R1636 and R1624.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
