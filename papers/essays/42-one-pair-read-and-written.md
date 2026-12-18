@@ -235,21 +235,19 @@ geometry.
 What, then, is the relation? Tom first: "typically this is conceptualized with H and V.  these are lengths.   but that
 conflates the relation space." And then, to get it right: "it's the relation space, how two things are related, and the
 sweep and geometry that it creates.    it's not  lengths, its not volume, it's relation space that is created, it's the
-sweep between all possible ways two things relate." For the double vantage, picture two buckets whose water together always fills one bucket.
-One can be full and the other empty, or the reverse, or anything between; every split is a way the two can relate, and
-all the splits at once are the sweep. Level is the corner, swapping the buckets is the exchange, and the stage's heat is
-greatest where they are level. How much water there is never enters, nor how tall the buckets are: only how full each is
-against the other. The buckets are a picture too, the best so far because they show nothing but the relation (R1673).
+sweep between all possible ways two things relate." Call the two parts relation a and relation b. They are not two of
+anything: they are the two sides of one relation, so the more of a, the less of b, by what a relation is. All a, all b,
+and every split between are the ways the two can stand, and all of them at once are the sweep. a equal to b is the
+corner, swapping them is the exchange, and the stage's heat is greatest at the corner. How much there is never enters,
+only how a stands to b (R1673, R1681).
 
-Tom set the two vantages in the buckets. "let's say the total amount of water is N.   we only have two buckets. we
-declare bucket 1 to be our bucket, and it has the size of our thumb.    dhv says the second bucket is the size of the
-first bucket., even though the total amount of water in unknown." For the single vantage there is no second bucket,
-only its own, the thumb. It looks only at how full that one bucket is, from full to empty, the empty part just room
-in it (R1680). Half of what it can hold falls on the fuller side, half on the emptier, and the line between is the bucket half full; none of that
-cares how much water there is. The double vantage wants the whole, so it draws a second bucket and says it is
-the same size as ours. Now there is a total, a middle, a circle, a mean, and π; and if the water was more than two thumbs' worth,
-every amount it gives is off by the same factor, until something from outside tells it the true size. Neither is free of
-a guess: one guesses its own bucket is the middle, the other that a second bucket matches it (R1674).
+The two vantages part on one question: does the relation have sizes? The single vantage gives a and b none. It looks
+only at how they stand, from all a to all b; half of what it can hold falls where b is the less, half where it is the
+more, and the line between is the corner; none of that cares how much there is. The double vantage wants the whole, so
+it gives a a size, the thumb, and declares b the same size. Now there is a total, a middle, a circle, a mean, and π; and
+if b was really more than a thumb's worth, every amount it gives is off by the same factor, until something from outside
+tells it the true size. Neither is free of a guess: one guesses its thumb is the middle, the other that the two sizes
+match (R1674).
 
 Then Tom put the point in one line: "the geometry that creates is a cauchy destiny heat map.  which allows the read to
 be throttled to readers capacity, named K"; and, "yes.   point is N is never read, only  k." However much water there
@@ -258,15 +256,13 @@ first at home and the last reaching the horizon. Nothing is cut off; the picture
 there is never comes into the read at all. It comes in only by counting what was written, or by the double vantage
 declaring it (R1675).
 
-And the corner, Tom said, is easy to picture in the buckets: "the corner is easy to visualize as buckets, it's and they
-have the same amount of water." Then he took the second bucket away: "but in shv there is no second bucket, only the
-thumb, which is the median." The single vantage has one bucket and nothing to compare it with but what it reads, so its
-middle is the thumb itself: half of what a read holds falls below it, half above, and "below or above" is the one
-question a fold answers. Two buckets with the same water is that middle once someone draws a second bucket, which is
-already a step toward the double vantage; the single vantage never needs it (R1677).
+And the corner needs no sizes. The single vantage has only how a stands to b, so its middle is the thumb itself, a equal
+to b: half of what a read holds falls below it, half above, and "below or above" is the one question a fold answers. Two
+equal amounts is that middle once someone gives the two sizes, which is already a step toward the double vantage; the
+single vantage never needs it (R1677).
 
 Then Tom changed the water into a river: "think of n as continuously flowing water, k as the resivour" The river never
-stops, and nobody can say how much has flowed. The reservoir is the single vantage's one bucket, marked off into K bands
+stops, and nobody can say how much has flowed. The reservoir is the relation space, marked off into K bands
 that each hold the same share of what a read can hold, so the whole river always has a band to stand in. It is not a
 tank that fills up: each read is one look at where the water stands, and what piles up is the list of bits the reads
 leave. And what keeps the water throttled? "what is the device to keep water throttled" A spillway holds a reservoir's
@@ -278,16 +274,18 @@ Then the smallest thing came apart into two kinds. Tom: "that not correct, the g
 comes from relation spaces"; and "a things a  is discrete write  and we were using that  in continuous reads, that is
 why we're confused" A relation space is the two points and every way they relate, read whole, nothing in it; a thing is
 what a write leaves, a bit, and bigger things are bits put together. The baker's fold is the relation space; the half
-kept is the thing. "a facing is the relation space itself, it the two points" So the word "facing" can go: "apply this
-to buckets.  the facing is one bucket in shv and two buckets in dhv.   maybe we should do facing and just can it
-relation space.   if something exists it has a relation space" The single vantage draws the relation space as one
-bucket, the thumb; the double draws it as two. And nothing exists without a relation space, because every bit kept names
-two ends, and two ends are the next fold (R1679).
+kept is the thing. "a facing is the relation space itself, it the two points" So the word "facing" can go, and if
+something exists it has a relation space. Nothing exists without one, because every bit kept names two ends, and two
+ends are the next fold (R1679).
 
-Then Tom said what the one bucket is: "in shv, the relation space  is a single bucket, how full or empty it is.   in
-dvv, the relation space consists of tow buckets" The single vantage needs nothing but how full its one bucket is. The
-empty part is not another bucket, only room; full is home, empty is the horizon, and half full is the corner. The double
-vantage has two buckets, each with a size, and that is what lets it turn a fill into an amount (R1680).
+Then the buckets went. Tom: "wait.   for buckets to be a relational space, filling one must empty the other"; and then,
+"buckets are not relations to each other" A bucket holds its own water and has its own size; it fills and empties
+without the other noticing, so two buckets are two things, not a relation, and the trade between them has to be added
+from outside. "replace buckets with just relation a and relation b.   explain what a relation space is and it's not
+buckets." A relation space is relation a and relation b: two sides of one relation, so the more of one, the less of the
+other, with nothing added; every way they can stand, from all a to all b, given at once. The single vantage reads how
+they stand and sizes neither; the double gives them sizes and declares them equal, and only then can it count amounts
+(R1681).
 
 How are the folds put together? Tom asked to see it: "Can we show how to create a bytes as a synthesis of reads,
 similar to parallax" (BYS). There are two ways, and the first is parallax's: move the standpoint between reads. The

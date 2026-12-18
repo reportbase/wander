@@ -8903,6 +8903,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   declared equal (V = H, R1674); R1673's two buckets whose fills sum to 1 are that drawing (R1679). Refines R1677 ("laid
   against it as a share" becomes the bucket's fill), R1679 and R1673. Carried into part 1 ("One bucket, how full", with
   R1674's and R1677's paragraphs and rows), the physics paper, essay 42 §7, the essays' summaries and CLAUDE.md.
+- **R1681** (18 Dec 2026; Tom: "wait.   for buckets to be a relational space, filling one must empty the other"; then
+  "buckets are not relations to each other"; then "this is not a public facing document.  shv and dhv can be used, but
+  demote the acronyms." (not yet carried); then "replace buckets with just relation a and relation b.   explain what a
+  relation space is and it's not buckets.") **Relation a and relation b, not buckets.** A relation space is relation a
+  and relation b (the unit relations h and v) and every way they stand, from all a to all b, given whole; they are the
+  two parts of one relation, so more of a is less of b, a + b = 1 on the chord, with nothing added. Buckets are
+  containers, each with its own size and amount, filling without the other: two things (writes, R1679) that never
+  relate, whose trade has to be imposed by fixing a total; a bucket pictures a thing, never a relation. The bucket
+  pictures are retired: R1680 ("one bucket, how full") is withdrawn, its paragraph replaced; R1673's two buckets summing
+  to 1, R1674's "two vantages in buckets" (now "on a and b": the SHV sizes neither relation, the DHV gives them sizes H
+  and V and declares them equal), R1677's "no second bucket" (now: neither relation has a size; the corner a = b is the
+  thumb), R1678's "the thumb's one bucket" (now: the relation space in K slots; the river and the reservoir stay) and
+  R1679's bucket sentence are reworded. Carried into part 1, the physics paper, essays 42 and 26, the essays' summaries
+  and CLAUDE.md; Tom's bucket quotes stay in SPN and in the R1673, R1679 quotations, as record. The demotion of the
+  acronyms SHV and DHV, asked in the same exchange, is not yet carried: its scope (the definitions and a rule, or a full
+  pass) is open.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

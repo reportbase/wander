@@ -2779,33 +2779,32 @@ exists has a relation space; the classical echoes are Leibniz, Kant and Rovelli.
 
 Relation space, not lengths or volume (R1673). The relation space is how two things are related, its sweep every
 possible way they relate, and the stage's geometry follows from that sweep. H and V are amounts placed on it by a
-bridge, the physics this paper tests; they are not the relation, and reading them as it brings in scale and V*/H. In
-buckets it is one bucket in the SHV, the thumb, and how full it is (R1680), and two whose fills sum to 1 in the DHV, the chord h + v = 1, home and
-horizon both reached, the weight greatest at equal fill; a picture only (R1679).
+bridge, the physics this paper tests; they are not the relation, and reading them as it brings in scale and V*/H. It
+is relation a and relation b, the chord a + b = 1 (h + v = 1), home and horizon both reached, the weight greatest
+where a = b (R1681).
 
-One bucket, how full (R1680). In the SHV the relation space is a single bucket and how full or empty it is; the empty
-part is its room, never a second bucket. The fill is the chord's h = 1/(1 + s), home full and the horizon empty, the
-corner half full; the share s is the same read in the slope's chart. In the DHV the relation space consists of two
-buckets, each a size, V = H, and only there do fills become the amounts this paper's bridges carry.
+Relation a and relation b, not buckets (R1681). A relation space is relation a and relation b, the two parts of one
+relation, so the more of a, the less of b, with nothing added; buckets are containers, two things that never relate, and
+picture a thing, not a relation. The SHV reads how a and b stand and sizes neither; the DHV gives a and b sizes, H and
+V, declares them equal, and only there does the relation become the amounts this paper's bridges carry.
 
-The two vantages in buckets (R1674). With the water N unknown, the SHV has one bucket, the thumb, and reads how full
-it is alone (R1680), the fill h = 1/(1 + s), every value held in K slots, half the heat each side of the corner whatever N; the DHV draws
-a second bucket and declares it equal to the first, V = H, to get a whole: a total, scale, a mean and π, every amount off by V*/H
+The two vantages on a and b (R1674, R1681). With N unknown, the SHV sizes neither relation and reads how a and b stand,
+the chord's a = 1/(1 + s), every value held in K slots, half the heat each side of the corner whatever N; the DHV gives
+a and b sizes and declares them equal, V = H, to get a whole: a total, scale, a mean and π, every amount off by V*/H
 until a bridge. That is the K geometry and N geometry of §13.1 in one picture, and it says where V = H enters: only
-where shares are turned into amounts, which is where this paper's bridges are needed.
+where the relation is turned into amounts, which is where this paper's bridges are needed.
 
-The corner is the thumb (R1677). In the SHV there is no second bucket, only the thumb, which is the median: the
-corner s = 1 is the thumb itself, the bucket half full, no unit, no V = H, no bridge; "equal water in two buckets" is that corner once a
-second bucket is drawn, a step toward the DHV. Every corner in this paper (a pair's equal share, the median of a ratio,
-the K = 2 read's edge) is a thumb for some named pair of parties, and none of them carries an amount until a bridge is
-named.
+The corner is the thumb (R1677). In the SHV neither relation has a size, and the thumb is the median: the corner a = b,
+s = 1, is the thumb itself, no unit, no V = H, no bridge; two equal amounts are that corner once sizes are given, a step
+toward the DHV. Every corner in this paper (a pair's equal share, the median of a ratio, the K = 2 read's edge) is a
+thumb for some named pair of parties, and none of them carries an amount until a bridge is named.
 
 Throttled to K (R1675). The heat map holds the whole sweep in K slots of equal heat, home to the horizon, so the read
 is throttled to K, not truncated; N is never read, only K. Every number in this paper that needs N, a total, a mean, a
 place, an amount, comes by a count of writes or a declaration, and a bridge carries it; none of it comes out of a read.
 
-The river and the reservoir (R1678). N is the river, continuously flowing, the play's; K is the reservoir, the thumb's
-one bucket in K equal-heat slots, holding the whole river at every K. The throttle is the exchange, which folds the far
+The river and the reservoir (R1678). N is the river, continuously flowing, the play's; K is the reservoir, the relation
+space in K equal-heat slots, holding the whole river at every K. The throttle is the exchange, which folds the far
 field onto the near; a spillway, which holds the level by discarding the excess, is what the Cauchy does not do. What
 builds up over time is the record of writes, counted, and every N in this paper comes from it or from a declaration.
 
