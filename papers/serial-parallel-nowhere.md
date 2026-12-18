@@ -9855,6 +9855,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   from run 1 and held blind in run 2. The kills, the too-tight bands, the underived second order and the median of ln a
   outside the rule are told in the body. A reproduction (Peyre, Piltz, Dirichlet, Möbius); the pair's three-party
   quartile under the product not searched. Listed in the essays' README and `essays.html`.
+- **HTT run 3 planned, and the product's total restated** (18 Dec 2026; Tom: "but do you notice that more h means less
+  v.   it must be a relation space.", then "yes, plan htt run 3 and fix the wording"). Under the product the counts have
+  no total, but the logarithms do: ln a + ln b + ln c ≤ ln N, the unused budget a fourth part, more of one less of the
+  others, a relation space whose total is ln N. Runs 1 and 2 read the pair against that whole, (ln b − ln a)/ln N, so
+  the third party moved it by construction. Run 3 (`plans/htt-plan.md`, "Run 3 plan"; `runs/htt/predict3.py`) reads the
+  pair on its own chord, r = ln b/(ln a + ln b): at leading order even in two parties and three (the Dirichlet law's
+  aggregation), quartiles ¼ and ¾; at first order the rows a = 1 and b = 1 give lumps γ at the ends and the floors
+  spread evenly, so q₁ = ¼ − γ/L in three parties against ¼ − γ/(2L) in two, the third party doubling only the rows'
+  weight; lowest terms by the Möbius mixture. Predicted at N = 10⁶ to 10⁹ with a band of 2/L², before any count of r.
+  The wording "the product has no total" in essays 44 and 45, *Reads and Writes* §15, the runs file §72 and the essays
+  page now says the counts have none and the logarithms share ln N; the closing claim of essay 45, that a pair inside
+  the whole fell differently from a pair alone, is now the pair's share of the whole budget, its own chord predicted
+  unmoved.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

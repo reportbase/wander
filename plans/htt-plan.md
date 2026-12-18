@@ -304,3 +304,76 @@ exactly. The principle was found by reading run 1 and held blind at sizes never 
 cull n into k"):* where the runs above call the Cauchy the law the length's count tends to, read it as the density map
 every count is laid on, fixed from K; the size declared sets the paint (how the count falls on the map), and the cull at
 K = 2, half each side of the corner, is the map's. No number changes.
+
+### Run 3 plan (written 18 December 2026, before run 3; Tom: "but do you notice that more h means less v.   it must be a relation space.", then "yes, plan htt run 3 and fix the wording")
+
+*Predictions written before any count of the statistic below, at any size; runs 1 and 2 never computed it. Computed by
+`runs/htt/predict3.py` (`71886230e3edbd2f…`), output `predict3.txt` (`b56a15343e8dafa2…`), from the harmonic sum, Piltz's
+first two terms and the Möbius sum alone; no triple or pair counted. Its numerical piece is checked against the closed
+form to ten digits.*
+
+**Why.** Under the product the logarithms share one budget: ln a + ln b + ln c ≤ ln N, the unused part a fourth share.
+More of one is less of the others, so the logarithms in shares of ln N are a relation space, and ln N is its total in
+the log chart. Runs 1 and 2 read the pair against that whole budget, (ln b − ln a)/ln N, and the third party moved it
+(½ to 1 − 1/√2): a share of the whole, not the pair's own relation. The pair's own chord is
+r = ln b/(ln a + ln b), with r and 1 − r summing to 1 whatever the third party does.
+
+**Leading order.** The logarithms are even on a simplex (the unused budget a part), and there a pair's share of its own
+total is even on [0, 1] and independent of the other parts (the Dirichlet law's aggregation property, classical). So r
+is even in two parties (ab ≤ N) and in three (abc ≤ N): quartiles ¼ and ¾. The third party does not move the pair read
+on its own chord.
+
+**First order, a mass model.** (1) Weighted 1/a, the logarithm of a whole number carries du + γδ₀ (the harmonic sum
+ln x + γ): the rows a = 1 and b = 1 put a lump γ at r = 1 and r = 0 (at scale ln N the rows a = 2, 3, … sit there too).
+(2) The floors of the count, Σ{N/(ab)}, take (1 − γ) per unit of the hypotenuse in three parties and 1 in two (fixed by
+Piltz's and Dirichlet's second terms); they sit where ab is near N, where r runs evenly, so they are spread evenly in r.
+In three parties: interior L²/2 − (1 − γ)L, lumps γL at each end, total L²/2 + (3γ − 1)L (Piltz). In two: interior
+L − 1, lumps γ at each end, total L + 2γ − 1 (Dirichlet). L = ln N. Then
+- 3D, all triples: q₁ = (L − 2γ − 2)/(4(L − 2 + 2γ)) = ¼ − γ/L + O(1/L²);
+- 2D, all pairs: q₁ = ¼ − γ/(2(L − 1)) = ¼ − γ/(2L) + O(1/L²) (the same as an exact count of Σ_a min(⌊a^k⌋, ⌊N/a⌋) gives);
+- 3D, lowest terms: the Möbius mixture Σ_e μ(e)[the model at N/e³, ln a and ln b shifted by ln e], solved numerically.
+
+So the third party leaves the pair's chord even and only doubles the lumps of the end rows: γ/L against γ/(2L).
+The pair (a, b) = (1, 1) has no r and is left out (2/L² of the triples, below the order modelled).
+
+**Predicted lower quartiles** (upper = 1 − lower):
+
+| N | 3D all, model | 2D all, model | 3D lowest terms, mixture | band 2/L² |
+| --- | --- | --- | --- | --- |
+| 10⁶ | 0.205496 | 0.227480 | 0.193749 | 0.0105 |
+| 10⁷ | 0.212206 | 0.230910 | 0.202154 | 0.0077 |
+| 10⁸ | 0.217157 | 0.233433 | 0.208363 | 0.0059 |
+| 10⁹ | 0.220962 | 0.235367 | 0.213141 | 0.0047 |
+
+**The band.** The count is exact, not a draw (R1668 does not apply): the misfit is the model's dropped terms, of order
+1 in mass against L² (3D) or L (2D), so O(1/L²) in q₁. The two first-order forms of the 2D quartile differ by about
+0.29/L²; the band 2/L² is about seven times that. At 10⁹ it is smaller than the gap the model puts between three
+parties and two (0.0144) and than the first-order term itself (0.029 in 3D).
+
+**The route.** `runs/htt/htt3.py`: `htt.py`'s product enumeration (pairs (a, b), each weighted ⌊M/(ab)⌋ for c, the
+Möbius sum over e for lowest terms, ln a and ln b shifted by ln e), histogramming r in 2²⁰ bins; the 2D pairs are the
+e = 1 loop's pairs with weight 1. N = 10⁶, 10⁷, 10⁸, 10⁹. Expected time about 35 minutes.
+
+**Predictions:**
+- **H12 (the cull).** For all three series at every N, q₁ + q₃ = 1 to one bin, and the median is ½ to one bin (the
+  swap a ↔ b sends r to 1 − r).
+- **H13 (the third party does not move the pair on its own chord).** The 3D and 2D lower quartiles each below ¼ and
+  rising with N at all four sizes; at 10⁹ they differ by less than 0.02 (runs 1 and 2's statistic: 0.20 at 10⁸).
+- **H14 (first order, all).** 3D all and 2D within 2/L² of their models at all four sizes; at 10⁹ the 3D quartile
+  below the 2D by at least 0.0094 (the model's gap less the band).
+- **H15 (lowest terms).** Within 2/L² of the mixture at all four sizes, and below the all-triples quartile at every N.
+
+**Reported, not predicted:** the misfits' sign and rate; the median of ln a/ln N, for comparison with run 2; the time.
+
+**Kills:**
+- **HK12:** a quartile pair off 1 by more than one bin, or a median off ½ by more than one bin.
+- **HK13:** a quartile at or above ¼, or not rising with N, or a 3D–2D gap at 10⁹ of 0.02 or more.
+- **HK14:** a 3D all or 2D quartile more than 2/L² from its model, or a 3D–2D gap at 10⁹ under 0.0094.
+- **HK15:** a lowest-terms quartile more than 2/L² from the mixture, or at or above the all-triples quartile.
+
+**What it would show.** If H13 and H14 hold: under the product the parties' logarithms are a relation space whose total
+is ln N; a pair read on its own chord is the same alone or inside the triple, and what the third party moved in runs 1
+and 2 was the pair's share of the whole budget, a reading the double vantage makes by scaling to the whole. What the
+third party changes at first order is the discrete side only: the rows a = 1 and b = 1, twice as heavy among three as
+among two. A reproduction in kind (Dirichlet's aggregation, the harmonic sum, Piltz, Möbius); whether r's quartile
+under the product is stated anywhere was not searched.

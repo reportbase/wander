@@ -71,14 +71,15 @@ near home or the horizon, is set by how the points were sized, and nothing else.
 fixed from K; how the count falls needs a size, a declaration, the N side. HTS found this in the integers, where
 nothing about it could be a habit of a picture or a choice of chart.
 
-## The size with no total
+## The size whose total is in the logarithms
 
 The product is the odd one. ab ≤ N is no norm: it does not scale like a length, and the region it cuts out, under a
-hyperbola, has no edge where the axes are, running out along both. Its area as seen from the slopes is N ds/(2s),
-the ray's own even measure dx/x (Haar's on the multiplicative line), which has no total. With no total the paint never
-settles: the slopes' logarithm spreads wider as N grows, by ln N, and more and more of the count lands in the map's end
-slots. The map still holds all of it, home to the horizon, K slots whatever N; that is the cull's whole point. What
-has no limit is the paint.
+hyperbola, has no edge where the axes are, running out along both. Its area as seen from the slopes is N ds/(2s), the
+ray's own even measure dx/x (Haar's on the multiplicative line), which has no total. The counts have none, but the
+logarithms do: ln a + ln b at most ln N, two logarithms sharing one budget, more of one less room for the other, a
+relation space whose total is ln N. On the counts, with no total, the paint never settles: the slopes' logarithm spreads
+wider as N grows, by ln N, and more and more of the count lands in the map's end slots. The map still holds all of it,
+home to the horizon, K slots whatever N; that is the cull's whole point. What has no limit is the paint.
 
 So HTS scaled by ln N and asked for the quarter marks of ln s / ln N. The plan predicted them from the area, as the
 other three had been predicted, at about ±0.45 to ±0.47 over N = 10⁴ to 10⁷. The box gave ±0.569, ±0.556, ±0.547,
@@ -88,9 +89,9 @@ What went wrong is the second lesson. Under the norms the count has a total and 
 to within a few millionths; the corners of the region are a small share and get smaller. Under the product nearly
 everything is in the corners. The points near the axes are whole rows, (1, 1) to (1, N), (2, 1) to (2, N/2), and they
 are not few: the rows near a = 1 and b = 1 carry a share of the count that falls only as 1/ln N, and they land far out
-on the map. The area smooths them over; the box does not. **Where there is no total, the discreteness decides how the
-paint falls, not a continuum picture of it.** The area was a guess at the paint, a smooth stand-in for the count, and
-it was wrong by a fixed amount over ln N, which shrinks too slowly to hide. The map was never in question.
+on the map. The area smooths them over; the box does not. **Where the counts have no total, the discreteness decides how
+the paint falls, not a continuum picture of it.** The area was a guess at the paint, a smooth stand-in for the count,
+and it was wrong by a fixed amount over ln N, which shrinks too slowly to hide. The map was never in question.
 
 The count itself held all along (6/π² N ln N plus a known linear term, within 1.3·10⁻⁴ at N = 10⁴ and to five digits
 after): what failed was the guess at where it falls, not its size.
@@ -129,24 +130,25 @@ the primes' own, not the lattice's passed on. The sum's and the larger's paint, 
 even (0.0043 or less at N = 10⁴); laid on the Cauchy's slots they would lean by the gaps in the table above, which HTS
 did not count that way.
 
-One point broke the pattern and is recorded as a kill (H5): the sum, N = 10³, K = 1024, where the fill was 1.218
-against a control's 0.915. Too many slots for too few fractions; the gaps between Farey fractions near small
-denominators are about 1/(qN), wider than a slot there, so some slots are left empty by the arithmetic. That
-explanation was worked out after the fact and has not been checked by a run of its own. Under the product the paint's
-area-slots are wildly uneven (29,640 and 286,345 against chance's 1.2, H6 held): with no total, a guessed paint has
-nothing to be equal shares of.
+One point broke the pattern and is recorded as a kill (H5): the sum, N = 10³, K = 1024, where the fill was 1.218 against
+a control's 0.915. Too many slots for too few fractions; the gaps between Farey fractions near small denominators are
+about 1/(qN), wider than a slot there, so some slots are left empty by the arithmetic. That explanation was worked out
+after the fact and has not been checked by a run of its own. Under the product the paint's area-slots are wildly uneven
+(29,640 and 286,345 against chance's 1.2, H6 held): with no total on the counts, a guessed paint has nothing to be equal
+shares of.
 
 ## In three parties
 
 HTT asked the same of triples (a, b, c). The map there is the 2D Cauchy on the octant, K cells of equal heat. The cull
 at K = 2 held exactly again: the six orderings of a, b and c equal in count at every N, (1, 1, 1) alone on the triple
 corner. Under the sum, the length and the larger, each pair's paint falls on its two-party map as it did in two parties,
-and statistics of all three tell the paints apart at values fixed beforehand (the share with a² ≥ b² + c²: 1 − ln 2,
-1 − 1/√2, π/12, each within 2.7·10⁻⁴ at N = 400). Under the product, with no total, the three logarithms share one
-budget and the pair's paint narrows: its scaled quartile goes from ½ to 1 − 1/√2, reached as 0.303 at N = 10⁹, its
-first-order term the count's (an even simplex of total ln N + 3γ − 1, found from run 1 and held blind in run 2). Where a
-size declares a total, a pair's paint is the same read alone or in the whole; where none does, a third party moves it.
-In every case the map stayed where it was.
+and statistics of all three tell the paints apart at values fixed beforehand (the share with a² ≥ b² + c²: 1 − ln 2, 1 −
+1/√2, π/12, each within 2.7·10⁻⁴ at N = 400). Under the product the counts have no total, but the three logarithms share
+one, ln N, more of one less for the others, and read against that budget the pair's paint narrows: its scaled quartile
+goes from ½ to 1 − 1/√2, reached as 0.303 at N = 10⁹, its first-order term the count's (an even simplex of total ln N +
+3γ − 1, found from run 1 and held blind in run 2). Where a norm declares a total, a pair's paint is the same read alone
+or in the whole; under the product the third party moves the pair's share of the whole budget, and the pair's own chord,
+ln b over ln a + ln b, is predicted not to move (HTT run 3, planned). In every case the map stayed where it was.
 
 ## What it taught
 
@@ -159,12 +161,12 @@ theorem this is a case of, and the search found it; it did not find the four hei
 two parts stand against a whole. That reading is the series'. The mathematics is not, and HTS reproduced it, which is
 what the series' runs are for (R1598).
 
-In the other sense the box made the interface plain. The Cauchy is not one more law a count might tend to; it is the
-map the count is held on, continuous, fixed from K, and indifferent to N. The count is discrete and brings its own
-paint, set by the size declared. The series' errors came where the two were run together: the area under the
-hyperbola was a smooth picture taken for the count, and it failed exactly where there was no total to make the count
-look smooth. The map never failed. Half the points sat each side of the corner every time, in two parties and three,
-whatever the size and whatever N, because that is the cull, and the cull is how the discrete is held in the continuous.
+In the other sense the box made the interface plain. The Cauchy is not one more law a count might tend to; it is the map
+the count is held on, continuous, fixed from K, and indifferent to N. The count is discrete and brings its own paint,
+set by the size declared. The series' errors came where the two were run together: the area under the hyperbola was a
+smooth picture taken for the count, and it failed exactly where the counts had no total to make them look smooth. The
+map never failed. Half the points sat each side of the corner every time, in two parties and three, whatever the size
+and whatever N, because that is the cull, and the cull is how the discrete is held in the continuous.
 
 Three things are owed in honesty. Before the plan was written, a quick look at N ≈ 1,500, not recorded as a run, had
 already shown the three norms' quarter marks near 1/3, 0.414 and 1/2; the predictions for them were not blind in the
