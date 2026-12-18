@@ -406,6 +406,8 @@ mixture, and seven the Cauchy picked by a designer for its tail, where nothing m
 say; and in none of the thirty did the usual account name the angle or the phase the law is about (CMU).
 (*Reads and Writes* §11, "The Cauchy is repeatedly misunderstood"; an assessment, to be revised as the evidence changes.)
 
+*Erratum, 18 December 2026.* The Cauchy there was in the ratio of the two detectors, not a direction. LIGO's two detectors are two instruments, each had alone: buckets, not h and v (R1692). Their ratio carries the turn's numbers because the ratio of two independent channels of equal spread is a Cauchy, as the ratio of two normals is; it shows the law, not a direction. The direction read as h and v itself is a galaxy's shape, e₁ against e₂ (ISO), and ground motion, north against east (SMN); see the physics paper §9 and `plans/ligo-audit.md`.
+
 It changes what to expect of an average. The map's middle is a median, and the median is the statistic that survives
 every change of chart. Practice already takes the median of a Cauchy and never its mean; the map says why.
 

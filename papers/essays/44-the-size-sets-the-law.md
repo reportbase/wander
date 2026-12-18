@@ -64,6 +64,8 @@ the sum's and the larger's paint lean on the same map, one toward its ends, one 
 laws, the three ways the series has found directions arriving on measured data (LIGO, KiDS; the physics paper §9):
 here they are three paints laid by three sizes on one map.
 
+*Erratum, 18 December 2026.* Of the two data sets named, only KiDS is directions. LIGO's two detectors are two instruments, each had alone: buckets, not h and v (R1692). Their ratio carries the turn's numbers because the ratio of two independent channels of equal spread is a Cauchy, as the ratio of two normals is; it shows the law, not a direction. The direction read as h and v itself is a galaxy's shape, e₁ against e₂ (ISO), and ground motion, north against east (SMN); see the physics paper §9 and `plans/ligo-audit.md`.
+
 So the box taught the first lesson plainly. **The cull is the map's; how N falls among the slots is the count's.**
 Every box has half its points each side of the corner, because swapping a and b is in the relation space itself and
 the corner is the map's first edge. What lies in the other slots, how much of the box sits near the corner and how much

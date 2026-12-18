@@ -409,6 +409,8 @@ with the predictions written down before the data were fetched. So the departure
 not to anything the two share. The reading said where to look, in the direction and not in the amount, and what a
 departure would mean.
 
+*Erratum, 18 December 2026.* What is called the direction of the pair below is their ratio. LIGO's two detectors are two instruments, each had alone: buckets, not h and v (R1692). Their ratio carries the turn's numbers because the ratio of two independent channels of equal spread is a Cauchy, as the ratio of two normals is; it shows the law, not a direction. The direction read as h and v itself is a galaxy's shape, e₁ against e₂ (ISO), and ground motion, north against east (SMN); see the physics paper §9 and `plans/ligo-audit.md`.
+
 **The quasar dipole.** An observer moving through a sky of distant sources counts more of them ahead than behind. With no
 limit on brightness, that census is a count of directions alone, and the motion turns a uniform sky into a Cauchy on the
 sphere. The count's dipole is twice the speed, to first order: the "2" that George Ellis and John Baldwin derived in 1984.
