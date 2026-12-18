@@ -9970,6 +9970,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   spaces; geometry as the completion and the vantages parting at V = H. LIGO's two strain channels left the examples
   (two detectors are buckets). Retired from it: "every relation space starts with take any point" (geometry's way in,
   R1682) and the source title "whatever exists has a relation space" (R1684). The essays.html card follows.
+- **CRV run 2 planned** (18 Dec 2026; Tom: "the interesting question is how the shv finds the curve without V.", then
+  "yes, write the plan for crv run 2"): run 1's small triangles (C6) took each corner by an arctangent, the double
+  vantage's route. Run 2 (`plans/crv-plan.md`, below Runs) takes each corner's turn in g₊ as a slope, composes a
+  triangle's three by tangent addition and reads the leftover L as the curve, compared with the vertex weight 1/q³ times
+  the plain area: all in fractions, the vertices at doubled points (1 + s² + t² a square, the handover in two
+  dimensions), where q is rational; off them one root a vertex, never π. Controls: flat corners close exactly, g₋ leaves
+  a negative leftover; additivity is tangent addition; an mpmath referee ties L to run 1's area. Not yet run.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
