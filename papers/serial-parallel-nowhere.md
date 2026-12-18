@@ -10013,6 +10013,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the direction from the circle, symbolically; the half-slope L equal to run 2's slope L exactly on every run 2 and 3
   triangle; 200 random rational triangles all fractions; signs, closing, additivity; the limit at rate d with the chord
   area (edges bow in this chart). The root of runs 2 and 3 read as the chart's, not the route's. Not yet run.
+- **EUC plan written** (18 Dec 2026; Tom: "read the paper and pick an issue related to the information theory or number
+  theory", then "yes, write the EUC plan and run it"). `plans/euc-plan.md`, code checked free. *Reads and Writes* has the
+  doubling fair on the continuum (§5, §15) and endless on every fraction (§11, CHS), and no cycle for the fractions.
+  Euclid's subtraction as a fold with the exchange, s/(1 − s) below the corner and s − 1 above, is set beside it:
+  predicted to end on every fraction with the kept bits the fraction (the Stern–Brocot path), to be carried to the
+  doubling by Minkowski's question-mark function on the chord, to keep ds/s (HTS's fourth paint, no total), to have fair
+  bits only under a law with no density, and to be the chord's fold with its factor 2 taken out (a family
+  λs/(1 − s), kept density 1/((s + c)(1 + cs)), c = λ − 1, total 2 ln(1/c)/(1 − c²), entropy a pass about
+  π²/(6 ln(1/c))). E0 to E9, kills written; a quick check below 60 and three record lengths were seen first and are
+  declared. Known beforehand: Euclid, Stern, Brocot, Minkowski, Salem, Parry, Thaler, Yao and Knuth, Giampieri and
+  Isola: a reproduction whichever way it falls. Not yet run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
