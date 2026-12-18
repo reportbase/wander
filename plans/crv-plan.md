@@ -107,3 +107,50 @@ reproduction of Helmholtz–Lie and Gauss–Bonnet in the series' charts; the re
 spacetime: general relativity's curvature read this way stays "a way to think about gravity" until a run measures it.
 
 ## Runs
+
+### Run 1 addendum (written 18 December 2026, before any script; Tom: "I think this may be the reason the full circle is not necessariy needed, the relation is curved by definition at every part", then "yes, add it and run crv")
+
+Curvature is local (Gauss): it is had at a point from the weight there and nearby, so a piece of one facing should carry
+the curve with no circle in view. Added before run 1:
+
+- **C6 (the curve in a piece).** Small triangles inside one facing, their corners rational slopes, their edges straight
+  in the slope chart (great circles are straight lines there, the gnomonic chart's own property). Centres (s, t) =
+  (1/3, 1/5) and (2, 3/2); corners at the centre plus d·(1, 0), d·(0, 1), d·(−1, −1), d = 1/4, 1/8, …, 1/128 (six sizes).
+  The excess (the three corners' angles from the triple's own vectors, less half a turn, at 40 digits) equals the area
+  (the 2D Cauchy's weight (1 + s² + t²)^(−3/2) integrated over the triangle, 40 digits) to 10⁻²⁵ at every size and both
+  centres: excess per unit area 1, however small the piece. The excess falls by a factor within 4 ± 0.05 per halving over
+  the last three halvings.
+- **C6′ (control: the flat area).** The triangle's plain area in the slope chart, with no weight, divided by the excess,
+  tends to (1 + s₀² + t₀²)^(3/2) at the centre (within 1% at the smallest size): about 1.235 and 19.52, not 1. The curve
+  is in the weight, point by point.
+- **KC6:** a ratio off 1 by more than 10⁻²⁵, or a halving factor outside 4 ± 0.05 over the last three halvings; **KC6′:**
+  the control off its predicted limit by more than 1% at the smallest size, or within 10% of 1.
+
+### Run 1 (18 December 2026, Tom: "yes, add it and run crv")
+
+`runs/crv/crv.py` (sha256 `9f57ae77c30b73ff…`), output `run1.txt` (`96857d00beb1d0d5…`), 62 s. The C6 addendum above was written before the
+script. **C1 to C6′ all held; nothing killed.**
+
+- **C1, C1′:** g₊ unchanged exactly by the three turns at m = 1/2, 2/3, 3/7; g₋ by the turn about home and both boosts;
+  a general constant metric by adding, and one constant in (ln s, ln t) by scaling. All five controls changed.
+- **C2:** the metrics at home kept by the turn about home are a·I, dimension 1 (m = 1/2 and 2/3); adding and scaling
+  keep every constant metric, dimension 3.
+- **C3:** K(g₊) = 1, K(g₋) = −1, K = 0 for the general constant metric in (s, t) and in (ln s, ln t), and K(c·g₊) = 1/c,
+  each an exact identity.
+- **C4:** on the chord K = 1; the three edges' geodesic curvature exactly 0; each corner's inner product 0 and
+  half-slope 1; W = −2 + 2i, the excess's half-slope 1.
+- **C5:** the area at 40 digits 1.5707963267948966192313216916398, equal to the number named π/2 to the last digit
+  carried; Gauss–Legendre 4.3·10⁻¹³ off at n = 16, 1.1·10⁻¹⁵ at n = 32, 1.8·10⁻¹⁵ at n = 64 (float64's floor; none
+  reached 10⁻¹⁵ exactly, so the reported "first n" is none).
+- **C6:** at both centres and all six sizes the excess over the 2D Cauchy's area is 1 to within 2·10⁻³³ (from
+  d = 1/4 to 1/128: excess 0.0747 down to 7.4·10⁻⁵ at (1/3, 1/5), 0.00485 down to 4.7·10⁻⁶ at (2, 3/2)); the halving
+  factor 3.953, 3.989, 3.997, 3.9993, 3.9998 and 4.030, 4.007, 4.002, 4.0005, 4.0001.
+- **C6′:** the plain slope-chart area over the excess at d = 1/128: 1.23504 against (1 + s₀² + t₀²)^(3/2) = 1.23503, and
+  19.521 against 19.5212.
+- **Reported:** on a line each law's group keeps R1686's weight (1/(1 + s²), 1/(1 − s²), 1, 1/s), checked exactly.
+
+**Read:** composing relations fixes the metric up to one scale, and its curvature by the law alone: +1 for the turn,
+−1 for the boost, 0 for adding and scaling, the laws of independent amounts. The curve is in every piece: a triangle a
+hundredth of a slope across, deep inside one facing, has excess equal to its weighted area, as at the octant; the plain
+area of the slope chart misses by exactly the weight at that point. A reproduction of Helmholtz–Lie, Beltrami and
+Gauss–Bonnet; the reading is R1690's and R1691's.

@@ -1093,6 +1093,16 @@ stretched by 1/cos(φ/2) at the old centre and up to 2 at a quarter turn, and th
 loses heat, a quarter as hot at its rim (Euler 1777; Gauss 1828); the plane's chart keeps both because a line times a
 circle is flat (FLC).
 
+**The relation creates the curve** (CRV, R1690, R1691). Two relations anchored to each other stand in a curve, and how
+they compose sets its sign. With three parties read in slopes, the turn's compositions keep one metric up to scale, the
+one whose area is the 2D Cauchy, with curvature +1 at every point; the boost's keep Beltrami's, −1; adding and scaling,
+the compositions of independent amounts, keep only flat ones. The curve is in every piece: a small triangle deep inside
+one facing, corners at rational slopes, has excess equal to its weighted area at every size, so no circle and no total
+are needed to have it; the octant's excess is a quarter turn as a count (each corner's half-slope 1), and only its area
+names π/2. The plain area in slopes misses by exactly the weight there: the curve is carried in the weight. **Checked**
+(CRV run 1, exact; areas to 40 digits). A reproduction of Helmholtz–Lie, Beltrami and Gauss–Bonnet; the reading, the
+curve the relation's, is the series'.
+
 ## 11. Which numbers belong to whom
 
 **Rates, not angles.** "Six in twelve", "10%", "one in twelve": a pitch is a ratio had at once; degrees need the whole
