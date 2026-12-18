@@ -1,79 +1,72 @@
-# A catalog of relation spaces
+# Relation space: one, and its plays
 
-18 Dec 2026 (Tom, after KDT run 1: "is the data a relation space, more of one relation means less of the other", then
-"we should catalog known relation spaces. just being related is not enough."; revised the same day after Tom: "I think
-relation spaces are like h and v, different, but anchored to each other, cant have one without the other"). A working
-note, no run; SPN R1688, R1689.
+18 Dec 2026, a working note with no run (SPN R1688, R1689, R1692). Tom's words, in order:
+- After KDT run 1: "is the data a relation space, more of one relation means less of the other".
+- "we should catalog known relation spaces. just being related is not enough."
+- "I think relation spaces are like h and v, different, but anchored to each other, cant have one without the other".
+- "I think relation spaces are quite rare, we've only identified one so far.", then "yes".
 
-## Why a catalog
+R1688 began this note as a catalog of many relation spaces, and R1689 re-sorted it by anchoring. R1692 cuts it down to
+**one** relation space, h and v, with the pairs that read it listed as its plays.
 
-KDT tested KFM's kept form on three pairs and only one of them was a relation space. The tide's height and rate share one
-energy: more of one is less of the other. Cs-134 and Cs-137 are two amounts decaying side by side, and a GPS station's
-place and velocity are two amounts; their ratio is something we form, and nothing passes from one to the other (R1681:
-buckets, not relation a and relation b). Any two quantities are related, and any two can be divided into a share. That is
-not enough. This note fixes the test, lists the relation spaces physics knows by it, and names the pairs that fail it, so
-that a test of the Cauchy picks its data from the list.
+## The one relation space
 
-## The test (R1689, replacing R1688's first two points)
+h and v: two relations from a point, each had only against the other (an axis comes with the axis across it), different
+(not two lots of the same stuff), composed by the turn, s ⊕ t = (s + t)/(1 − st). Its corner is the corner, its weight
+the Cauchy, its curve κ = +1 at every part (R1690, R1691), its cull K equal-heat slots. Nothing else identified so far
+passes as a relation space of its own.
 
-A pair (a, b) is a relation space when it is like h and v:
+## Its plays: pairs whose state is a direction in a plane
 
-1. **Anchored: neither can be had without the other.** Each part is had only against its partner: an axis comes with the
-   axis across it, a rate with the thing whose rate it is, an amplitude only relative to the other amplitude. Take one
-   away and the other is no longer defined.
-2. **Different.** The two are not two lots of the same stuff. Two pools of atoms, two populations, two instruments'
-   outputs are two things, each had alone (buckets, R1681), even when a conservation law keeps their total: a kept total
-   does not anchor them.
-3. **The trade is named.** How the pair is recombined, and so, through KFM's kept form, the density map it keeps (R1687:
-   the map, the data its paint): a turn keeps the Cauchy (a² + b² kept), a shear the even map (a square kept), a boost or
-   a scaling a map flat in a logarithm (two lines kept).
+Each pair below is anchored the way h and v are, and is turned. Each is h and v played with a different paint, its
+state a direction in a plane (R1636: one stage, many plays). They are not separate relation spaces. A test of the Cauchy
+on one of them is a test of the one relation space through that play.
 
-R1688 asked for a whole kept by the physics and for one part's gain to be the other's loss. That was the wrong test:
-two pools with a conserved total pass it and are buckets, and a place and its rate fail it and are anchored. Anchoring
-decides whether a pair is a relation space; the trade decides the map; the two are independent. A turn can run between
-two bodies (coupled pendulums beat energy between two things), and an anchored pair can be boosted, not turned
-(an event's time and place, a particle's energy and momentum).
+| Play | The pair | The paint | Measured data | In the series |
+| --- | --- | --- | --- | --- |
+| a direction | a vector's two components | what points: a galaxy's shape, ground motion, a star's place on the sky | KiDS (e₁, e₂), seismic north and east, the sky | ISO, SMN, GSC, the direction runs |
+| an oscillation | height (or place) and rate, x and p/mω | the phase of a swing | tide gauges, normal modes, pendulums | KDT A (the Cauchy at i, nothing fitted) |
+| an LC circuit | √C·v and √L·i | the phase of a ringing | none public found yet | none |
+| a two-level system | amplitudes α, β | the state (Born's weight the heat at one slope) | Rabi oscillations | SML, QRC, WVP, BNT, BWL |
+| a precessing spin | Mx and My | the transverse magnetization | free-induction decays | none |
+| polarization | Ex and Ey | the field's direction | Faraday rotation measures | FRD |
+| an interferometer | the two output amplitudes | the phase between the arms | photon and neutron interferometry | WVP, DUO |
+| reflection and transmission | r and t | the interface's answer | Brewster and Fresnel measurements | BLS |
+| two-flavour neutrinos | flavour amplitudes | the flavour state | reactor and accelerator experiments | none |
 
-## Relation spaces: anchored pairs
+## Not relation spaces
 
-| Relation space | a, b | Why anchored | The trade | Map kept | Measured data | In the series |
-| --- | --- | --- | --- | --- | --- | --- |
-| a direction | a vector's two components | each component is the vector against one axis, which comes with the axis across it | a turn | the Cauchy | KiDS shapes (e₁, e₂), seismic ground motion (north, east), the sky's directions | ISO, SMN, GSC, the direction runs |
-| an oscillation | height (or place) and rate, x and p/mω | a rate is the rate of that height | a turn at ω (damping a common decay, moving no share) | the Cauchy | tide gauges, seismic normal modes, pendulums | KDT A: the Cauchy at i, nothing fitted |
-| an LC circuit | √C·v and √L·i | the current is the voltage's rate, through C | a turn at 1/√(LC) | the Cauchy | ringing circuits; none public found yet | none |
-| a two-level system | amplitudes α, β | only their ratio and relative phase are had | Rabi precession | the Cauchy (Born's weight the heat at one slope) | Rabi oscillations (ions, NMR, superconducting qubits) | SML, QRC, WVP, BNT, BWL |
-| a precessing spin's transverse part | Mx and My | components of one magnetization | Larmor precession (T₂ a common decay) | the Cauchy | free-induction decays | none |
-| polarization | Ex and Ey | components of one field | a rotator (optical activity, Faraday rotation) | the Cauchy | Faraday rotation measures | FRD |
-| a beam splitter's two outputs, an interferometer | the two output amplitudes | two components of one state | a turn by the phase | the Cauchy | single-photon and neutron interferometry | WVP, DUO |
-| reflection and transmission | r and t | both are the one interface's answer to one wave | the refractive index | the Cauchy on [1 : n] | Brewster and Fresnel measurements | BLS |
-| two-flavour neutrinos | flavour amplitudes | components of one state | a turn at Δm²L/4E | the Cauchy | reactor and accelerator experiments | none |
-| an event | time and place, ct and x | an event has both | a Lorentz boost (c²t² − x² kept) | flat in rapidity | (through the next row) | none |
-| a particle along the beam | energy and momentum, E and p_z | both are the one particle's, E² − p_z² = m_T² | a boost | flat in rapidity, y | rapidity spectra in collisions (HEPData) | none |
-| a free particle | place and momentum, x and p | a momentum is the rate of that place | a shear (p kept) | even in time | coasting bodies; a GPS station's place and velocity | KDT C: straight lines (killed on a noise band) |
+**Anchored pairs with another law.** These are anchored, but they do not compose by the turn, so they have their own
+corner or none. LCV's κ < 0 and κ = 0 cases are these laws: how such pairs compose, not the read.
 
-## Buckets: related, and not relation spaces
+| Pair | Its law | Why not the relation space |
+| --- | --- | --- |
+| an event's time and place, ct and x | a boost (κ < 0) | the corner is the light cone, fixed and never reached; flat in rapidity |
+| a particle's energy and momentum along the beam | a boost | the same |
+| a free particle's place and momentum | a shear (κ = 0) | no corner, no scale; flat (R1690) |
+
+**Buckets.** These are related, but each part is had alone (R1681).
 
 | Pair | Why not |
 | --- | --- |
-| Cs-134 and Cs-137 in a sample (KDT B) | two isotopes, each had alone |
-| a parent and its daughter, A and B in A ⇌ B, two pools at a constant transfer | two lots of atoms or charge, each had alone; their total is conserved, which does not anchor them |
-| a split of a kept total read at random (FWD's P = (H₁² + H₂²)/(L₁² + L₂²)) | two totals; the share is formed |
-| ice and ocean, two alleles, two prices, two populations | two lots, each had alone |
-| two detectors' strains (LIGO H1 and L1) | two instruments, each had alone; the turn's weight appears in their ratio as the ratio of two normals does (classical), not because they are a relation space |
-| two coupled pendulums, two balls after a collision | two bodies, each had alone; they trade by a turn all the same (the kept form is definite), so the Cauchy's numbers can appear between buckets |
+| Cs-134 and Cs-137 (KDT B), a parent and its daughter, two pools at a constant transfer | two lots of atoms or charge; a conserved total does not anchor them |
+| a split of a kept total read at random (FWD) | two totals; the share is formed |
+| ice and ocean, two alleles, two prices, two populations | two lots |
+| two detectors' strains (LIGO H1 and L1) | two instruments; the Cauchy appears in their ratio as the ratio of two normals does (classical) |
+| two coupled pendulums, two balls after a collision | two bodies; they trade by a turn, so the Cauchy's numbers can appear between buckets without a relation space |
 
-## What the catalog says about the series' runs
+## What this says about the series' runs
 
-The series' direction runs read relation spaces where the two parts are components of one thing (KiDS's e₁ and e₂,
-seismic north and east, the sky), and buckets where they are two instruments (LIGO's H1 and L1), whose Cauchy numbers
-come from the ratio of normals. The spin set, the interferometers, Fresnel and Faraday rotation are relation spaces, all
-turned. KDT run 1 read two relation spaces (the tide, turned; the GPS station's place and rate, sheared) and one pair of
-buckets (the caesium). No anchored pair that is boosted rather than turned has been read: a particle's energy and
-momentum along the beam, flat in rapidity, is the one to read.
+Every Cauchy result the series has on measured data is a play of the one relation space: the direction runs, the tide,
+the spin set, the interferometers, Fresnel, Faraday rotation. The exception is LIGO's H1/L1 ratio, which is buckets
+whose numbers come from the ratio of normals. Of KDT run 1's three parts:
+- **A** read a play of the relation space (the tide);
+- **B** read buckets (the caesium);
+- **C** read an anchored pair under a shear (GPS), which is not a relation space.
 
 ## For KDT run 2
 
-Each class on an anchored pair: the tide again (a turn: the Cauchy at i); a particle's energy and momentum along the beam
-(a boost: flat in rapidity, published spectra); a coasting place and its rate (a shear: even in time, its noise band sized
-from the station's own published noise). The caesium leaves the test: it is two lots, each had alone. The datasets are to
-be found and named, predictions written, before any is read.
+As re-aimed by R1689, run 2 had one play (the tide) and two pairs that are not relation spaces (a boost, a shear). After
+R1692 only the tide part tests the relation space. A run 2 is worth it as another play of h and v, a paint the series has
+not read: an LC circuit's ringing, a free-induction decay, or the tide at more stations. The boost and the shear can be
+tested as their own laws if wanted, but those are not tests of relation space.

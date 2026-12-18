@@ -9040,6 +9040,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **Run 2.** It passed the sphere's chart, symbolically and to 30 digits.
   - **Status.** A reproduction.
   - **Open with R1690.** R1690 calls flat space buckets; R1689 lists a free particle's place and momentum as anchored and flat. That is left for Tom.
+- **R1692** (18 Dec 2026; Tom: "I think relation spaces are quite rare, we've only identified one so far.", then "yes"; `plans/relation-spaces.md`).
+  - **The ruling.** Relation spaces are rare, and only one has been identified: h and v, two relations from a point, anchored, different and composed by the turn.
+  - **The plays.** The pairs R1689's catalog listed as relation spaces in amplitudes are that one space played with different paints, each a state that is a direction in a plane (R1636: one stage, many plays): a vector's components, an oscillation's height and rate, a two-level system's amplitudes, polarization, an interferometer's outputs, r and t. A Cauchy test on one of them tests the one relation space through that play.
+  - **Not relation spaces.** Anchored pairs under another law: the boost (an event's time and place, a particle's energy and momentum) and the shear (a free particle's place and momentum). This closes R1691's open point in R1690's favour. LCV's κ < 0 and κ = 0 cases are those laws, not the read; κ = +1 is the relation space's own (R1686).
+  - **Buckets** stay buckets (R1681).
+  - **KDT.** Run 1's tide was a play of the relation space, the caesium buckets and the GPS a shear. Run 2 is worth it only as another play of h and v.
+  - **Supersedes** the plural catalog of R1688 and R1689 (anchoring stays the test a play must pass).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
