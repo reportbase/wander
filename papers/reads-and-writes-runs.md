@@ -1,6 +1,21 @@
 
 
 
+## 74. The curve found without V (CRV run 2)
+
+`plans/crv-plan.md` (Run 2), `runs/crv/crv2.py`, `run2.txt`; SPN "CRV run 2". Fractions only in the evidence; sympy for
+the corner's derivation; mpmath at 40 digits as referee.
+
+- Run 2 (18 Dec 2026, Tom: "yes, run crv run 2"): **C0 to C4 and C6 held; C5 killed on one halving-factor band.** Each
+  corner's turn under the turn's metric kept as a slope (a pair), a triangle's three composed by tangent addition; at
+  doubled points (1 + s² + t² a square) every number a fraction. Flat corners close to a half turn exactly; the turn
+  leaves a positive leftover, the boost a negative one; a full turn about a point closes with no 2π; 8 to 128 triangles
+  compose, by tangent addition of their leftovers, to the patch's leftover exactly. Leftover over (vertex weight × plain
+  area) → 1 (turn) and −1 (boost), within 1.6·10⁻⁵ to 7.3·10⁻⁴ at d = 1/256; at (1/5, 1/7) under the turn the halving
+  factor came 4.395, 4.197, 4.098, the first outside the predicted 4 ± 0.25 (a large next-order term near home). The
+  leftover equals the tangent of run 1's 2D Cauchy area to 10⁻⁴¹. Off the doubled points a corner costs one root, never π.
+- A reproduction of Gauss–Bonnet, local and additive, by the single vantage's route.
+
 ## 73. The relation creates the curve (CRV run 1)
 
 `plans/crv-plan.md`, `runs/crv/crv.py`, `run1.txt`; SPN "CRV run 1"; R1690, R1691. Exact in sympy, areas in mpmath at

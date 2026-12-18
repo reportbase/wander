@@ -58,3 +58,8 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
   plan below Runs: the excess of small triangles under the turn's metric read as a slope by composing corner slopes
   (tangent addition), at doubled points so every number is a fraction; predictions C0 to C6 and kills written before
   `runs/crv/crv2.py` exists. SPN "CRV run 2 planned".
+
+- **CRV run 2** (18 Dec 2026, Tom: "yes, run crv run 2"): `runs/crv/crv2.py` (fractions in an evidence block that checks
+  its own text for roots and transcendentals; sympy for C0, mpmath as referee for C6), output `runs/crv/run2.txt`. C5
+  killed on one halving-factor band at one centre; the rest held. Record in the plan, runs file §74, *Reads and Writes*
+  §10, SPN "CRV run 2".

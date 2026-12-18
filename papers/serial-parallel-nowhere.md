@@ -9977,6 +9977,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the plain area: all in fractions, the vertices at doubled points (1 + s² + t² a square, the handover in two
   dimensions), where q is rational; off them one root a vertex, never π. Controls: flat corners close exactly, g₋ leaves
   a negative leftover; additivity is tangent addition; an mpmath referee ties L to run 1's area. Not yet run.
+- **CRV run 2** (18 Dec 2026; Tom: "yes, run crv run 2"): `runs/crv/crv2.py`, `run2.txt`, 9.7 s. C0 to C4 and C6 held;
+  C5 killed on one band: under the turn at half-slope centre (1/5, 1/7) the halving factors 4.395, 4.197, 4.098, the
+  first outside 4 ± 0.25 (their distance from 4 halving each step: a large d³ term near home); the limit itself held,
+  |R − 1| 1.6·10⁻⁵ at d = 1/256. Corner slopes composed by tangent addition, in fractions at doubled points, leave a
+  leftover that is the weight times the area (turn +, boost −, flat 0); additivity exact by tangent addition; a full turn
+  about a point closes with no 2π; the angle route agrees to 10⁻⁴¹. Off doubled points a corner costs one root (−3√11
+  at (1/3, 1/3)), never π. The single vantage finds the curve without V. Plan, runs file §74 and *Reads and Writes* §10.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

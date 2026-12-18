@@ -246,3 +246,37 @@ with no radius; the exact L of the triangle home, (3/4, 0), (0, 3/4) (all double
 slopes, by tangent addition, and the corners fail to close by a leftover slope that is its weight times its area, the
 weight's 1 at home the only scale. The sign is the law's; the parts compose with no total; the octant's π/2 is not
 needed for any of it. Off the doubled points it costs one root a vertex, never π.
+
+### Run 2 (18 December 2026, Tom: "yes, run crv run 2")
+
+`runs/crv/crv2.py` (sha256 `c434d82d4d670221…`), output `run2.txt` (`564e406e8fc37513…`), 9.7 s. **C0 to C4 and C6
+held; C5 killed on one band, at one centre.**
+
+- **C0:** for g₊ and g₋, det g = (1 ± r²)⁻³ and g(u, w)(1 ± r²)² equals the corner pair's real part, exactly: the
+  corner's slope is (u × w)·q / re.
+- **C1:** every vertex a doubled point, every value a `Fraction`; the evidence block names no root, π or transcendental
+  (the self-check found none).
+- **C2:** flat corners closed to a half turn exactly (W real, negative) for all 28 triangles; L > 0 under the turn and
+  L < 0 under the boost for all 14 each.
+- **C3:** fans of k = 3 to 8: the product of the corners at the interior vertex real and positive exactly.
+- **C4:** patches of 8, 32 and 128 triangles: product of the triangles' W over the boundary's W a positive rational
+  exactly; the patch's L equal, as a fraction, to the small leftovers composed by tangent addition (0.05055, 0.05052,
+  0.05051).
+- **C5:** R = L/(w̄·A) → 1 under the turn and → −1 under the boost at both centres; |R ∓ 1| at d = 1/256: 1.6·10⁻⁵ and
+  4.6·10⁻⁴ (turn), 1.7·10⁻⁴ and 7.3·10⁻⁴ (boost), all under 10⁻³. Halving factors over the last three halvings: turn
+  (1/2, 1/3) 3.956, 3.995, 4.002; boost 3.913, 3.960, 3.981 and 3.783, 3.906, 3.957, all within 4 ± 0.25. **Killed:**
+  turn at (1/5, 1/7), 4.395, 4.197, 4.098; the first is outside the band. The factors' distance from 4 halves each step
+  (0.395, 0.197, 0.098), as it does when |R − 1| = a·d² + b·d³ with b/a large: near home the weight is flat enough that
+  the d² term is small and the next order is still seen at d = 1/64. The band was set too tight for that, not the order
+  wrong; the kill stands as recorded.
+- **C6:** L equal to the tangent of the 2D Cauchy area (run 1's quadrature) to 10⁻⁴¹ or better at all eight triangles.
+- **Reported:** at the non-doubled vertex (1/3, 1/3) the corner slope is −3√11, one root, no π. With the weight's 1
+  replaced by c, R → 1/c (0.500008, 0.333339 at d = 1/256): the curvature +1 has its scale from the heat's 1 at home. The
+  triangle home, (3/4, 0), (0, 3/4): W = (−3645/8192, −6561/65536), L = 9/40 exactly.
+
+**Read:** the single vantage finds the curve without V. Corner turns kept as slopes, composed by tangent addition, fail
+to close by a leftover slope; that leftover is the weight times the area as the triangles shrink, positive for the
+turn, negative for the boost, zero for flat corners; parts compose to the whole by tangent addition with no total; a
+full turn about a point closes with no 2π named. All in fractions at doubled points; off them, one root a vertex, never
+π. The angle route (C6) agrees to 40 digits. A reproduction of Gauss–Bonnet, local and additive, by the single vantage's
+route. A fix of C5's band would be a new run with its own prediction (more halvings, or the d³ term predicted).

@@ -971,8 +971,13 @@ boost's compositions keep Beltrami's, −1; adding and scaling, the compositions
 ones. The curve is in every piece: a small triangle deep inside one facing, corners at rational slopes, has excess equal
 to its weighted area at every size, so no circle and no total are needed to have it; the octant's excess is a quarter
 turn as a count (each corner's half-slope 1), and only its area names π/2. The plain area in slopes misses by exactly
-the weight there: the curve is carried in the weight. **Checked** (CRV run 1, exact; areas to 40 digits). A reproduction
-of Helmholtz–Lie, Beltrami and Gauss–Bonnet; the reading, the curve the relation's, is the series'.
+the weight there: the curve is carried in the weight. The single vantage finds it without V: each corner's turn kept as
+a slope, the three composed by tangent addition, miss closing by a leftover slope equal, as the triangle shrinks, to its
+weight times its area; positive for the turn, negative for the boost, nothing for flat corners; the parts compose to the
+whole with no total. At doubled points (1 + s² + t² a square) every number is a fraction; elsewhere a corner costs one
+root, never π. **Checked** (CRV runs 1 and 2, exact; areas to 40 digits; run 2's one kill a halving-factor band set too
+tight near home). A reproduction of Helmholtz–Lie, Beltrami and Gauss–Bonnet; the reading, the curve the relation's, is
+the series'.
 
 ## 11. Which numbers belong to whom
 
