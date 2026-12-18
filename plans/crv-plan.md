@@ -161,3 +161,88 @@ R1692 (another session, the same day; Tom: "yes, h and v") names one relation sp
 1's numbers stand. Their reading narrows: the turn's +1 is that relation space's own curve; the boost's −1 (an anchored
 pair under another law) and the flat laws of adding and scaling (buckets) are curvatures of composition laws that are
 not relation spaces. *Reads and Writes* §10 and the runs file say so.
+
+## Run 2 plan: the curve found without V (written 18 December 2026, before any script)
+
+*Tom: "the interesting question is how the shv finds the curve without V.", then "yes, write the plan for crv run 2".
+Nothing below has been computed; every predicted value is a theorem or an estimate stated before the run.*
+
+**Why a second run.** Run 1's octant (C4) was the single vantage's route: corners kept as slopes, W = (1 + i)³, exact.
+Its small triangles (C6) were not: `excess()` sums an arctangent a corner, the double vantage's route. Run 2 does C6
+again by the single vantage's route: every corner's turn as a slope, the corners composed by tangent addition (as a
+pair, RGH's correction 1), the leftover compared with the weight. No V, no π, no arctangent, no root in the evidence.
+
+**The leftover.** Three parties read from home in slopes, P = (s, t). In g₊ (run 1's turn metric) the turn at a corner
+P between edges u and w (straight in the slope chart, which is gnomonic, so the edges are geodesics) has the slope
+
+  T = (u × w)·q / [(1 + r²)(u · w) − (P · u)(P · w)],  q = √(1 + r²), r² = s² + t²,
+
+read from g₊ as √(det g)·(u × w)/g(u, w). The corner is kept as the pair z = ([(1 + r²)(u · w) − (P · u)(P · w)],
+(u × w)·q). A triangle's three corners compose to W = z₁z₂z₃. If the relation were flat the corners would close to a
+half turn: W real and negative. The leftover L = Im W / Re W is the turn by which they miss, a slope; Gauss–Bonnet
+says it is the slope of the weighted area, L = tan(∫∫ (1 + r²)^(−3/2) ds dt).
+
+**Where it is rational.** q is a root at a general vertex: one root a vertex, never π, and not V (it is the arc
+chart's normalization of the three parties, the 1 being h over itself). It is rational exactly where 1 + s² + t² is a
+square: the doubled points, s = 2a/(1 − a² − b²), t = 2b/(1 − a² − b²) for rational half-slopes (a, b) with a² + b² < 1
+(the handover s ⊕ s in two dimensions, R1686; one hemisphere), where q = (1 + a² + b²)/(1 − a² − b²). They are dense.
+The run puts every vertex there, so every number in the evidence is a `Fraction`. The weight at a vertex is 1/q³,
+rational too.
+
+**The boost control.** g₋ in Klein's chart, the same formula with 1 + r² → 1 − r² and the sign of (P · u)(P · w)
+flipped, q₋ = √(1 − r²); its doubled points s = 2a/(1 + a² + b²), t = 2b/(1 + a² + b²), q₋ = (1 − a² − b²)/(1 + a² + b²).
+The flat control: the plain corner pair (u · w, u × w).
+
+**Known beforehand.** Girard (1626) and Gauss–Bonnet; the tangent of half a spherical triangle's excess from its vertex
+vectors (Eriksson 1990), which carries |A||B||C|, roots at general vertices; Wildberger's rational spherical
+trigonometry, whose spreads (sin²) are rational at every rational vertex but compose by the triple-spread formula, not by
+adding; rational points dense on the sphere (stereographic). In the series: RGH (Regge deficits as composed half-slopes,
+flat triangles, one root a corner from Heron), TWG, run 1. What run 2 adds is the curved metric's own excess read as a
+composed slope at every size, in fractions, with additivity as tangent addition. A reproduction (R1598).
+
+**The route.** `runs/crv/crv2.py`: Python `fractions` for C1 to C5 (the script's evidence part imports no `math`,
+`mpmath`, `sympy` or `numpy`, checked by the script reading its own text); sympy for C0; mpmath at 40 digits for C6
+only, the double vantage's route kept as referee.
+
+### Run 2 predictions
+
+- **C0 (the corner from the metric).** Symbolically, (u × w)·q / [(1 + r²)(u · w) − (P · u)(P · w)] equals
+  √(det g₊)·(u × w)/g₊(u, w) for general P, u, w; the same for g₋ with its formula. Simplifies to 0 difference.
+- **C1 (all fractions).** Every vertex of every triangle below has 1 + r² (1 − r² for g₋) an exact square; every corner
+  pair, W, L, weight and area is a `Fraction`; the evidence part contains no root, π or transcendental call.
+- **C2 (the sign is the law's).** For every triangle in C4 and C5: under the flat corner pair, W is real and negative
+  exactly (L = 0); under g₊, L > 0; under g₋, L < 0.
+- **C3 (the full turn closes at a point).** Around an interior doubled vertex with k = 3 to 8 doubled neighbours (a fan),
+  the product of the k corner pairs at that vertex under g₊ is real and positive exactly: the turns compose back to home,
+  with no 2π named.
+- **C4 (additivity, an identity of the composition).** A patch in the half-slope chart, n × n squares of side 1/(8n)
+  at (a, b) = (1/5, 1/7), each split into two triangles, n = 2, 4, 8, mapped to doubled points. The product of the
+  2n² triangles' W divided by the product of the patch's boundary corners under g₊ is a positive rational, exactly; so the
+  patch's leftover is the small leftovers composed by tangent addition. (This follows from the algebra; the check is of
+  the code and of the claim that the parts add with no total.)
+- **C5 (the leftover is the weighted area, rational).** Triangles with half-slope vertices (a₀, b₀) + d·(−1, −1),
+  d·(1, 0), d·(0, 1) at (a₀, b₀) = (1/5, 1/7) and (1/2, 1/3), d = 1/4, 1/8, …, 1/256. R(d) = L/(w̄·A), with w̄ the mean of
+  the three vertex weights 1/q³ and A the plain (shoelace) area in (s, t): |R − 1| shrinks as d², the factor per
+  halving within 4 ± 0.25 over the last three halvings, and |R − 1| < 10⁻³ at d = 1/256. Under g₋ the same with
+  w̄₋ = mean of 1/q₋³ and (a₀, b₀) the same: R₋ → −1 at the same rate.
+- **C6 (two routes, one number; referee).** For each C5 triangle under g₊ with d ≥ 1/32, the rational L equals the
+  tangent of the 2D Cauchy area of the triangle in (s, t) computed by run 1's `area_tri` at 40 digits, within 10⁻³⁰.
+
+**Reported, not predicted:** at a non-doubled vertex (1/3, 1/3), the corner slope written in Q(√11), one root; R(d) with
+the weight's 1 at home replaced by c (weight c/q³), giving R → 1/c: the scale is the heat's 1 at home, the curvature +1
+with no radius; the exact L of the triangle home, (3/4, 0), (0, 3/4) (all doubled points).
+
+### Run 2 kills
+
+- **KC0:** a difference in C0 not simplifying to 0.
+- **KC1:** a vertex not a doubled point, or a non-`Fraction` value, root, π or transcendental call in the evidence part.
+- **KC2:** a flat W not real and negative, or a sign of L other than the law's.
+- **KC3:** a fan's product not real and positive.
+- **KC4:** a ratio in C4 not a positive rational.
+- **KC5:** a halving factor outside 4 ± 0.25 over the last three halvings, or |R − 1| ≥ 10⁻³ at d = 1/256 (R₋ + 1 for g₋).
+- **KC6:** |L − tan(area)| ≥ 10⁻³⁰ for any triangle in C6.
+
+**What it would show.** The single vantage finds the curve with no V: it composes each triangle's corner turns as
+slopes, by tangent addition, and the corners fail to close by a leftover slope that is its weight times its area, the
+weight's 1 at home the only scale. The sign is the law's; the parts compose with no total; the octant's π/2 is not
+needed for any of it. Off the doubled points it costs one root a vertex, never π.

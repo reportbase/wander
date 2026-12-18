@@ -53,3 +53,8 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 - **R1694, the case** (18 Dec 2026, Tom: "but shv has no V", "but it has h and v", "yes, add it"): R1694 in SPN, its
   CLAUDE.md line and *Reads and Writes* §6 now say the line between the vantages falls at the change of case: the
   single vantage has h and v (shares, no size) and no H or V; the double vantage has H and V declared equal.
+
+- **CRV run 2 planned** (18 Dec 2026, Tom: "yes, write the plan for crv run 2"): `plans/crv-plan.md` gains the run 2
+  plan below Runs: the excess of small triangles under the turn's metric read as a slope by composing corner slopes
+  (tangent addition), at doubled points so every number is a fraction; predictions C0 to C6 and kills written before
+  `runs/crv/crv2.py` exists. SPN "CRV run 2 planned".
