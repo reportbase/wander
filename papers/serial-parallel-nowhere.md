@@ -9676,6 +9676,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   first scan and nine codes (LNS, MVM, ACC, LDL, CRC, ACS, CDW, SEP, OCD) were added; one sentence on aimed reads was
   corrected against physics §6.4 (they fail on the binary pulsars, 1.2·10⁸ times the allowance). Not done: a line-by-
   line read against the records.
+- **HTS plan written** (18 Dec 2026; Tom: "I wonder if the relation space reading makes the number theory snap into
+  place", then "yes, write the plan"). `plans/hts-plan.md`: the rational slopes b/a in lowest terms as the relation
+  space of counts, and the height declared on them as what sets their law: the chord a + b the sum share, the arc a² +
+  b² the turn, the square max(a, b) the line (FWD's three laws), the exchange a · b the ray's Haar dx/x with no total;
+  the median exactly at the corner under every height. Known beforehand: Peyre (1995), so a reproduction whichever way
+  it falls. A quick unrecorded check at N ≈ 1,500 saw the three norms' quartiles first, declared in the plan; the
+  exchange, the rates and the evenness are blind. Bands and the exchange's area quartiles in `runs/hts/bands.txt`. Not
+  yet run.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
