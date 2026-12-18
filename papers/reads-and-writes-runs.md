@@ -1998,3 +1998,6 @@ outside the plan.
   (2.3·10¹¹ triples): the pair's quartile 0.303594 and 0.302981 against 0.303872 and 0.303234 (all), 0.309671 and
   0.308771 against 0.309941 and 0.309020 (primitive), each about 2.5·10⁻⁴ below and shrinking; the linear form 1.5·10⁻³
   off for primitive; counts within 4·10⁻⁷ of Piltz.
+- The reading restated (18 Dec 2026, R1687), for §71 and §72 alike: the Cauchy is the density map that culls N into K,
+  not one of the laws the count tends to; the cull at K = 2 (half each side of the corner) is the map's and held exactly
+  in both codes; the size declared sets how the discrete count falls on the map, its paint.

@@ -1277,24 +1277,31 @@ rigidity 0.374 against 0.361 (EIS); Z[√−5]'s medians 0.4473 and 0.4471 again
 digit (TRC). A reproduction of Hecke; the identification is the reason, not an instance, and it neither removes the premise
 nor says anything of observation.
 
-**The size sets the law** (HTS). A pair of whole numbers in lowest terms, b/a, is a relation of two counts with the size
-removed: the rational slopes are the relation space of counts. Counting them needs a declared size, and the size sets
-their law. Sized by the sum a + b (fractions up to a denominator) they carry the sum share, by the Euclidean norm (the
-Gaussian integers) the turn, by the larger the line: FWD's three laws, in integers, quartiles within 1.4·10⁻⁴ at
-N = 10⁴, the distance to each law falling as 1/N, lowest terms changing nothing. Sized by the product, no norm, no law
-settles: ln s spreads as ln N, the ray's dx/x with no total; its quartiles at finite N are ±(½ + c/ln N), the
-lattice's rows giving c = γ − ½ and lowest terms c = γ − ½ − ζ′(2)/ζ(2) (Dirichlet's hyperbola method; a prediction from
-area alone was killed, this one held blind at N = 10⁸ to 2·10⁻⁵).
-Under all four the median sat exactly at the corner at every N, before any size was declared. These are R1618's four
-ways two parts stand against a whole, now as four heights on one relation space. A reproduction (Peyre 1995; Franel and
-Landau 1924); the four read as one fact was not found in two searches. The lattice alone is some 600 times more even
-than chance where the Gaussian primes sit near it (GPD): that evenness is the primes'.
-In three parties (HTT) the same holds: the six orderings of (a, b, c) are equal in count at every N; under the sum, the
-length and the larger each pair keeps its two-party law, while statistics of all three part the norms at values fixed
-beforehand (the cone a² ≥ b² + c² holds 1 − ln 2, 1 − 1/√2 and π/12 of the triples, within 2.7·10⁻⁴ at N = 400); under
-the product, with no total, the three logarithms share one budget and the pair's scaled quartile falls from ½ to 1 −
-1/√2, approached as 0.303 at N = 10⁹, its first-order term the count's (an even simplex of total ln N + 3γ − 1, held blind). A pair read alone carries the law of the pair in the whole where a total is
-declared, and not where none is.
+**The cutoff paints, the Cauchy culls** (HTS, HTT). A pair of whole numbers in lowest terms, b/a, is a relation of two
+counts with the size removed: the rational slopes are a discrete count, N points laid on the relation space of counts.
+The Cauchy is the density map over that relation space, K slots of equal heat from home to the horizon, fixed from K
+alone, and its purpose is to cull N into K: it is how the discrete meets the continuous (R1687). Counting the points
+needs a declared size, and the size sets how the paint falls on the map, never the map. Sized by the Euclidean norm (the
+Gaussian integers) the paint falls on the map's own edges, its quartiles tan(π/8) and tan(3π/8); sized by the sum
+(fractions up to a denominator) it leans to the ends, the sum share's 1/3 and 3; by the larger it leans to the corner,
+the line's 1/2 and 2: FWD's three laws, in integers, as three paints on one map, within 1.4·10⁻⁴ at N = 10⁴, the lean
+settling as 1/N, lowest terms changing nothing. Sized by the product, no norm and no total, the paint never settles: ln
+s spreads as ln N, the ray's dx/x, more of the count landing in the end slots as N grows, while the map's K slots still
+hold all of it; the paint's quartiles at finite N are ±(½ + c/ln N), the lattice's rows giving c = γ − ½ and lowest
+terms c = γ − ½ − ζ′(2)/ζ(2) (Dirichlet's hyperbola method; a guess from the area alone, a smooth stand-in for the
+count, was killed, this one held blind at N = 10⁸ to 2·10⁻⁵). What is the map's alone held without exception: the cull
+at K = 2, half the points each side of the corner, exactly, under all four sizes at every N. The four sizes are R1618's
+four ways two parts stand against a whole, now as four paints on one map. A reproduction (Peyre 1995; Franel and Landau
+1924); the four read as one fact was not found in two searches. On the map's own 256 slots the Gaussian lattice is some
+600 times more even than chance, where the Gaussian primes sit near chance (GPD): that evenness is the primes'.
+In three parties (HTT) the map is the 2D Cauchy on the octant and the cull at K = 2 holds again: the six orderings of
+(a, b, c) equal in count at every N. Under the sum, the length and the larger each pair's paint falls on its two-party
+map as with two parties, while statistics of all three tell the paints apart at values fixed beforehand (the cone a² ≥
+b² + c² holds 1 − ln 2, 1 − 1/√2 and π/12 of the triples, within 2.7·10⁻⁴ at N = 400); under the product, with no total,
+the three logarithms share one budget and the pair's paint narrows, its scaled quartile from ½ to 1 − 1/√2, approached
+as 0.303 at N = 10⁹, its first-order term the count's (an even simplex of total ln N + 3γ − 1, held blind). Where a
+total is declared a pair's paint is the same read alone or in the whole, and not where none is; in every case the cull
+is the map's and the paint the count's.
 
 ## 16. The thesis met
 

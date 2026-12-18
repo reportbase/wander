@@ -222,3 +222,7 @@ N = 10⁸. Quartiles read in fine bins 2/2²⁰ = 1.9·10⁻⁶ wide in ln s / l
   the area prediction stands; the corrected form, found after run 1, held blind at two N never counted. A reproduction
   (Dirichlet 1849; Mertens 1874; Möbius).
 
+*Reading restated, 18 December 2026 (R1687; Tom: "keep in mind that cauchy is a density map, the purpose of which to
+cull n into k"):* where the runs above call the Cauchy the law the length's count tends to, read it as the density map
+every count is laid on, fixed from K; the size declared sets the paint (how the count falls on the map), and the cull at
+K = 2, half each side of the corner, is the map's. No number changes.
