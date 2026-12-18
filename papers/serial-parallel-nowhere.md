@@ -9824,6 +9824,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   half-lives alone, R₀ 0.85 to 1.10, a line in s leaving a U; C, a square, two GPS stations' places (NGL, ALGO and TIDB,
   2015–2025), no acceleration. Bands from simulated whole samples (R1668), written before any data are read; three probes
   declared. Not yet run.
+- **KDT run 1** (18 Dec 2026; Tom: "run KDT"; `plans/kdt-plan.md`, `runs/kdt/`). Killed in all three parts, each on one
+  statistic, none on the law its class predicts. A, tides (Boston, Newport, 2024): the M2 share η′/(ωη) is the Cauchy at i
+  with nothing fitted (quartiles −0.9986, +0.0008, +1.0025 and −0.9915, +0.0017, +1.0060; KS 0.0010, 0.0018; kurtosis
+  −1.497, −1.496); killed at Newport's zero crossings, 1,183 in 306 days against 1,182.6 predicted, the band's upper end
+  that same count rounded down. B, Cs-134/Cs-137 in Fukushima sediments (687 samples): a line in ln s, not in s, as the
+  two-lines class says, but slope −0.30143 a year against −0.31259 and R₀ 0.82, both outside; 2011–2017 alone −0.31561
+  (1.0%) and R₀ 0.85, the 2018–2020 campaigns sitting about 0.15 high in ln s, cause not known from the file. C, GPS
+  (ALGO, TIDB, 2015–2025): every acceleration in its band; killed at ALGO east's residual r.m.s., 3.52 mm against ≤ 3.10,
+  the band's noise model too quiet. Readings, not counted, in `run1-readings.txt`. Two kills are of the bands, one of
+  the caesium data or physics; a run 2 would need its own predictions.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

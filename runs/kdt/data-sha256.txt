@@ -1,0 +1,8 @@
+# KDT run 1, data as fetched 18 Dec 2026 (kept in /tmp, not committed)
+f83221aeef62e12145d8a4365554663f6378459b44e539b4e44b0d442e27cc52  tide_8443970.csv  NOAA CO-OPS hourly_height 2024, MSL, metric, GMT
+0084abc6c2253ceb8098fb4dc69fa45333f384f3b5e9d6b63e33b4733c67076d  tide_8452660.csv
+f051d218cc89a0e75718baf9b9dfac2546960d7f9942e296ab119d1fd0887113  cs.tab  PANGAEA 928594, format=textfile (CC-BY-4.0)
+63a6af19e6cdb4e41660e8c0d84521484bbc80942d7c0757f758c13bf6c95aa4  ALGO.tenv3  NGL IGS20 tenv3
+55ec49350649597ae0cd54587ade1674862c8b31b42bd305052c08c7991b8b1e  TIDB.tenv3
+26642552c13576eb7eae56362b9652431c970cb370d95158fd159500fae6e025  BRAZ.tenv3  (fetched, not used: no earthquake step at ALGO or TIDB)
+562afb1481ab290224b4b157c182d3e51835cd305493e8ad0c4b135580ecefb5  steps.txt  NGL steps file

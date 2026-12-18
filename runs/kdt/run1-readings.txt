@@ -1,0 +1,16 @@
+A 8443970: 1182 zero crossings in 306 days = 3.862745/day; 2 f_M2 x days = 1182.6
+A 8452660: 1183 zero crossings in 306 days = 3.866013/day; 2 f_M2 x days = 1182.6
+
+B: "Date" minus "Date/Time" (years): median 0.172, range -0.016 .. 1.117, missing 0
+  2011: n  65  median gap +0.208 y   ln s - pred line at Date/Time -0.2009   at Date -0.1352
+  2012: n 111  median gap +0.189 y   ln s - pred line at Date/Time -0.1537   at Date -0.0958
+  2013: n 110  median gap +0.205 y   ln s - pred line at Date/Time -0.1664   at Date -0.1109
+  2014: n 104  median gap +0.131 y   ln s - pred line at Date/Time -0.1521   at Date -0.1015
+  2015: n 122  median gap +0.093 y   ln s - pred line at Date/Time -0.1809   at Date -0.1461
+  2016: n  59  median gap +0.118 y   ln s - pred line at Date/Time -0.1317   at Date -0.0938
+  2017: n  39  median gap +0.216 y   ln s - pred line at Date/Time -0.2457   at Date -0.1817
+  2018: n  41  median gap +0.517 y   ln s - pred line at Date/Time -0.0254   at Date +0.1359
+  2019: n  18  median gap +0.074 y   ln s - pred line at Date/Time -0.0333   at Date -0.0106
+  2020: n  18  median gap -0.015 y   ln s - pred line at Date/Time -0.0592   at Date -0.0640
+  slope against "Date": -0.29967/yr, R0 0.8605, scatter 0.0935
+  slope against "Date/Time", samples 2011-2017 only: -0.31561/yr, R0 0.8518
