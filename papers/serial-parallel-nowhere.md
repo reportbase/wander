@@ -9515,6 +9515,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   V₂" now say every way the parties relate; CLAUDE.md's settled-view line "from all of H to all of V" now reads "from
   all one to all the other". Left as record: `papers/v-and-h.md` (its items quoted as they stood), SPN, the archive and
   the plans. No run.
+- **The V = H in the read wording pass** (18 Dec 2026; Tom: "do the wording pass on V = H in the read"). Under R1674 the
+  read reads the share and needs no V = H; it enters only where shares become amounts, the DHV's. Part 1's "How the
+  carried thumb becomes V = H" now says the read needs none and that a writer drawing the read as a turn declares it (it
+  had said each pivot's read declares V = H for its pair); essay 04's near-field sphere is the DHV's declaration about
+  the pivot, not set by choosing H about the eye (R1426, R1633); CLAUDE.md's settled-view bullets on R533 and R220 point
+  to R1674. Scanned part 1, part 2, the physics paper and the essays for a read, reader or thumb that sets, declares,
+  needs or requires V = H: no other hit. Left as written: the passages that already give V = H to the DHV or a writer
+  (part 1's drawn V, part 2's join, the physics paper's bridges, essay 02's "No read ever set it"), and the record
+  (SPN's R-list, the plans, `papers/v-and-h.md`).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
