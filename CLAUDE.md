@@ -128,6 +128,7 @@ Where two conflict, the later ruling stands. Grouped by topic on 8 Dec 2026 (Tom
 merged with every point and tag kept (R1424); a new rule goes at the top of its group.
 
 ### The sweep, the read and Ω
+- The Cauchy is the stage, how a read holds a continuous stream whole (N in K equal-heat slots, cost fixed from K whatever N), a premise and never a law the data follow: whatever a measured stream does is paint, and a count landing on the stage's slot edges shows an even paint (the play's, R1647), never the read's weight; so no data settle the weight, "find the z" sorts plays by whether they turn evenly, and paint tests (FWD, ISO, SMN, KDT, BKT and the rest) are reproductions about their plays, never the stage's evidence; the sort is `plans/stage-audit.md`. (R1695)
 - Relation space is h and v; geometry is its completion: h and v as directions from a point plus sizes, the circle at V = H, angles, totals and π, not a relation space of its own; the single vantage reads relation space (no size, K slots, the π-free part of geometry: pivot and picked point, slopes, the chord, tangent addition, R1600), the double vantage completes it into geometry held whole by declaring V = H, the two splits falling together at V = H; a vantage is never the thing it holds (R1642): never say the single vantage is relation space or the double vantage is geometry; the line falls at the change of case: the single vantage has h and v (unit relations, shares, no size) and no H or V, the double vantage has H and V (breadths) declared equal. (R1694, refining R1682)
 - Relation spaces are rare: one is identified, h and v (anchored, different, composed by the turn); whatever two things are anchored and turned are h and v itself (a vector's components, an oscillation's height and rate, amplitudes, polarization, an interferometer's outputs; R1693), not an analogy, a play or a relation space of its own, the play being only the paint, what the direction is of (R1636); anchored pairs under a boost or a shear (an event's time and place, energy and momentum, a free particle's place and momentum) are not relation spaces, nor are buckets; call nothing else a relation space until it is shown to be one; a Cauchy test picks h and v in some stuff, `plans/relation-spaces.md`. (R1692, R1693)
 - The relation is curved at every part, so the full circle is not needed for the curve: two small shares compose with a shortfall κ s t (s + t) at every scale and pivot, and the kept weight bends at home as 1 − κs²; the circle, its total and π are the curve completed, only where the whole is declared (R1639); the one hemisphere and K slots lose no curvature; classical (Gauss, Riemann), the reading ours. (R1691, `plans/lcv-plan.md`)
@@ -373,12 +374,12 @@ Where things stand (SPN §1 opens with "The settled view, 9 October"; read it be
   Then physics assigns the values (R227; Tom: "once the
   geometry is defined, physics assigns the values of the placeholders. geometry is agnostic to that step"), as
   multipliers on the amounts, never redrawing a whole; the values decide only where things land, the zoom.
-- Still open: the weight on the sweep is a choice (SPN §14, "Burdens of proof"). Since R217 the main result's core does
-  not rest on it: any fair weight that does not vanish at the horizon puts the median at the corner and leaves no mean
-  (OFS Theorem 6(e)); only the Cauchy's exact shape is the even turn's.
-  On measured data the reading makes the choice (FWD, ISO; physics paper §9, §12.3): a direction taken from two parts
-  carries the turn's weight (about three million KiDS galaxies, e₁ and e₂ one vector's components, quartiles within 0.6%, curvature per ln s
-  about −½; LIGO's L1/H1 shows the same numbers, but two detectors are buckets, R1692, and their ratio is two normals'; a tide's height and rate on six coasts and the pole's x and y in the Chandler wobble are the Cauchy at i with nothing fitted, KDT), a split of two totals the sum share's; and the turn goes with isotropy, not normality (ISO's shuffle, reproducing Arnold and Brockett 1992).
+- The weight on the sweep is the stage, a premise (SPN §14, "Burdens of proof"; R1695): no data settle it, and none could.
+  Since R217 the main result's core does not rest on its exact shape: any fair weight that does not vanish at the horizon
+  puts the median at the corner and leaves no mean (OFS Theorem 6(e)); only the Cauchy's exact shape is the even turn's,
+  and the cycle's statements of the premise (CBU, OBP) are where it is stated. Runs that asked measured streams to fall as
+  the Cauchy (FWD, ISO, SMN, KDT, BKT) show how those plays paint, an even turn's paint falling on the stage's slot edges,
+  and are reproductions about the plays, not the stage's evidence (`plans/stage-audit.md`).
 
 ## Read this first: check draw's labs before new work
 Since 17 Oct 2026 (SPN R342; Tom: "they are your tests from another session."): before planning any new work on readers,
@@ -400,6 +401,10 @@ interesting. we should do the correct physics testing, UI is secondary or even n
   stock-take page and the band rule"): a mean of draws, a variance ratio or a coverage is banded by its spread across
   samples of the data's size simulated from the stated model, run before the data are read and written into the plan,
   never by one sample's resampling alone (six kills from it, `plans/stock-take-dec-2026.md`).
+- **Only tests that explore the read–write hypothesis** (18 Dec 2026, R1696; Tom: "please don't run any tests that don't
+  explore the read write hypothesis"): a test puts a stream, the cycle or the two vantages' routes through the read's
+  machinery and measures what is held, kept, lost or paid, preferably on paint that is not Cauchy, against the double
+  vantage's route; a test that only asks whether a stream falls as the Cauchy (or any law) is not run (`plans/stage-audit.md`).
 - **A new code is checked free first** (14 Dec 2026, OBP): `plans/<code>-plan.md` and `runs/<code>/` must not exist,
   and the code must not be in SPN, before a plan is written under it (RWC was reused and overwrote a plan; SPN "OBP, renamed from RWC").
 - **Data.** Until 14 Oct 2026 the cloud environment's network access was the default, Trusted, which reaches GitHub, PyPI

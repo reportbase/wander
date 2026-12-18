@@ -2043,7 +2043,8 @@ not shown at that size. Run 1 (2024 at Boston and Newport) passed the same law a
 rounded at its band's edge. A reproduction: the tangent of an evenly turning phase is a Cauchy, and tide and wobble are
 classical; what it adds is the sort, the map named from the kept form before the data and the count found filling it
 evenly with no parameter, the paint (heights from 0.35 to 0.95 m, mixed or semidiurnal, a pole's 0.1 arcsecond) moving
-nothing on the stage.
+nothing on the stage. Both are about the paint (a tide's phase, the wobble's, going evenly in time), not evidence for
+the stage, which no data settle (R1695).
 
 **Buckets, and one turn seen twice (BKT).** The sort put where it should fail (`plans/bkt-plan.md`). On NOAA hourly
 heights for 2023, by the same method, two pairs whose only difference is the anchoring. **Buckets:** K1 (|f − 1.0027379
@@ -2063,7 +2064,7 @@ alone, carry the turn where one phase drives both, and two oscillations at one i
 turns what, not the instrument count. LIGO's two detectors are buckets because nothing turns one into the other, not
 because they are two; its ratio showed the map's numbers with no map under it, because its paint, two centred normals
 of equal spread, falls that way. A reproduction in its pieces; the sort is what was tested, with nothing fitted in B1 and z named a
-year ahead in B2.
+year ahead in B2. Like KDT, it sorts paints, not the stage (R1695; `plans/stage-audit.md`).
 
 **Which fair weight (FWD).** Every weight fair to the facings puts the median at the corner and leaves no mean, so the
 corner and the ±1 quartiles above do not say which weight the direction carries (SPN §14, "Burdens of proof", item 3).
@@ -2075,7 +2076,7 @@ split rather than a direction, carries the sum share instead: quartiles 0.33370,
 ln s (R1597) both laws are flat at the corner (gradient under 0.013 of the height), and their curvature there tells
 them apart: −0.486 and −0.466 against the turn's −½, −0.243 and −0.236 against the sum share's −¼, with heights 1/π
 and ¼ to 0.6% and 1.2%. So on one instrument the weight follows what is read: a ratio of two channels the turn's,
-a split of two totals the sum share's. The choice stays a choice in the geometry; on data the reading makes it. A
+a split of two totals the sum share's. The choice stays a choice in the geometry; on data what the reading decides is how the paint falls, never the stage's weight (R1695). A
 normal-noise analysis predicts the same numbers (`plans/fwd-plan.md`, runs 1–2). Per ln s the bins are chosen here; no
 open instrument binned natively in ln s on a fair ratio was found.
 
@@ -3284,7 +3285,7 @@ weight; it ties everywhere else checked, but for one number that favours the DHV
   (R1604). Preferred in practice. For a smooth total over the octant the angle's chart needs fewer nodes, 7 a dimension
   against 13 in the half-slope chart, which needs no call (OCT): calls against nodes, a trade. [simulation, exact]
 - **Estimating from heavy-tailed or directional data.** The median at the corner holds where the carried mean fails
-  (SHS, PLX, R1609); a direction taken from h and v carries the turn's weight (ISO, on KiDS; SMN, on ground motion; KDT, on tides and the pole), and LIGO's ratio of two detectors shows the same numbers as two normals' ratio does (FWD). The right
+  (SHS, PLX, R1609); where a play paints the stage evenly (KiDS's shapes, ground motion, tides and the pole: ISO, SMN, KDT), the read's median and slots meet it exactly; those runs are about the paint, not evidence for the stage (R1695). The right
   estimator, not only an equivalent one; where it wins on data, and only there, is in §13.5. [exact, data]
 - **Deriving the even weight on directions.** Tangent addition and its small turn give the heat with no constant; π enters
   only when a total is declared (RCP, R1601, R1602). A preferred derivation path in the strict sense: it shows where π
@@ -3540,8 +3541,8 @@ usual physics (stock-take 2). None could; each is held as a reading, named here 
   apart; no data in reach.
 - **Facts relative to an observer**: the SHV's reads, one standpoint each, against the DHV's one frame; a construction
   could put it to Frauchiger and Renner's setup, exact, but not a measurement.
-- **The weight on the sweep** (SPN §14): settled as far as data reach (ISO on KiDS, SMN on ground motion, KDT on tides and the Chandler wobble, BKT where buckets give no Cauchy and one turn seen twice does; FWD's LIGO is a ratio of two detectors, buckets, R1692); further fields
-  would repeat it.
+- **The weight on the sweep** (SPN §14): the stage, a premise; no data settle it (R1695). The runs once cited (ISO, SMN,
+  KDT, BKT, FWD) show how their plays paint, and stay as reproductions about the plays (`plans/stage-audit.md`).
 
 [data: the runs named; reading: the conditions' common source and the items above]
 
