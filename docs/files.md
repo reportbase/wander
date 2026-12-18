@@ -38,3 +38,9 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
   π), not a relation space of its own; the single vantage reads relation space with the π-free part of geometry, the
   double vantage completes it into geometry held whole, both splits at V = H; neither vantage *is* what it holds (R1642).
   SPN R1694; a new line in CLAUDE.md and R1682's line reworded. *Reads and Writes* Part I not yet changed.
+
+- **Part I and R1694** (18 Dec 2026, Tom: "yes, update part 1"): *Reads and Writes*' opening, §1, §2's stage and median
+  and §6 follow R1692 to R1694 (one relation space, h and v; geometry its completion; the vantages part at V = H); §1's
+  examples are h and v in different stuff, with buckets, boosts and shears listed as not relation spaces; Part II is
+  "Geometry, h and v completed", Part III "h and v in other stuff". Part I rewrapped at 120, words otherwise unchanged.
+  SPN "Part I brought into line with R1692 to R1694".
