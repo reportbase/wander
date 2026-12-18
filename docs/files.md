@@ -2029,3 +2029,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   set by the size declared (sum, length, larger); the product with no total, the area's guess killed, the whole rows
   deciding by Dirichlet's hyperbola, confirmed blind; even slots; the peek, the after-the-fact formula and the kill at
   N = 10³ owned in the body. Listed in the essays' README and `essays.html`; SPN records it as "Essay 44".
+
+18 Dec 2026, HTT plan (`plans/htt-plan.md`, `runs/htt/predict.py` and `predict.txt`; Tom: "write a plan to test it in
+  3D"): HTS in three dimensions, triples (a, b, c) under the sum, the length, the larger and the product. Predictions
+  computed from the continuum laws alone before any triple is counted: each pair keeps its 2D law under the three
+  norms; three joint statistics part the norms (table in the plan); under the product the pair's scaled log-quartile
+  tends to 1 − 1/√2, not ½, and a heuristic first-order term and the Piltz count are predicted beside it. Kills
+  HK1–HK7. Not run; the run script will be `runs/htt/htt.py`.

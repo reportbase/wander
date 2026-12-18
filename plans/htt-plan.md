@@ -1,0 +1,159 @@
+# HTT: the height sets the law in three dimensions
+
+*Plan, predictions and kills written 18 December 2026, before the run's script (Claude; Tom: "what does this mean for
+geometry practically?", then "write a plan to test it in 3D"). The code was checked free first (no `plans/htt-plan.md`,
+no `runs/htt/`, no HTT in SPN). Draw's labs were read for prior work (CLAUDE.md): none counts lattice directions under
+a cutoff; the one lattice lab there recovers contour lengths. Every predicted number below was computed from the
+continuum laws and classical constants alone, no lattice point counted (`runs/htt/predict.py`, `predict.txt`, sha256
+`cd7c9ebcece15387…`), its quadrature checked against six closed forms to eight digits. Nothing above the "Runs" line is
+edited after a run.*
+
+*Declared beforehand:* HTS (`plans/hts-plan.md`) is the 2D case and its results are known: three norms gave three laws
+to about 10⁻⁴ at N = 10⁴, the error falling as 1/N; the product's quartiles were ±(½ + c/ln N). Nothing in three
+dimensions has been counted, peeked at or sampled. The product's first-order term below is a heuristic carried over
+from the 2D formula, not derived; it is predicted separately from the leading term so either can fall alone.
+
+## The question
+
+HTS found, on pairs of whole numbers, that the median belongs to the relation space and the law to the size declared:
+the sum, the length and the larger gave the sum share, the Cauchy and the line law; the product, with no total, gave
+no law, and the whole rows near the axes decided. With three parties (a, b, c), the octant of directions (R240's
+wedge): does the same hold, and what is new?
+
+Three things could be new in three dimensions, and each is a prediction:
+
+1. **A pair's law is unmoved by a third party, under every norm.** The ratio b/a carries the same law as in 2D.
+2. **The norms part on joint statistics** the 2D case cannot ask (a share of three, a cone), each at a value fixed
+   beforehand.
+3. **Under the product the third party narrows the pair.** With no total, the three logarithms share one budget,
+   ln N, and the pair's quartile moves from ½ to 1 − 1/√2.
+
+## Worked out before the run
+
+- **The law from a norm.** Points with ‖(a, b, c)‖ ≤ N, a, b, c ≥ 1. On the slope chart x = (1, s, t) the cone over
+  [s, s + ds] × [t, t + dt] has volume N³ ds dt / (3‖(1, s, t)‖³) (the Jacobian of r(1, s, t) is r²), so directions
+  spread with weight ∝ ‖(1, s, t)‖⁻³, the 2D rule's ‖(1, s)‖⁻² one power up. Equivalently, on the simplex
+  w = x/(a + b + c), density ∝ ‖w‖⁻³.
+  - Sum: uniform on the simplex, the shares (a, b, c)/(a + b + c) Dirichlet(1, 1, 1), the three-party sum share.
+  - Length: (1 + s² + t²)^(−3/2), the 2D Cauchy, even on the sphere's octant.
+  - Larger: uniform in the cube, so on each face where one coordinate is largest the other two slopes are uniform.
+- **A pair's law (1).** Under the sum, b/a is a ratio of two independent exponentials: P(b/a ≤ x) = x/(1 + x), the
+  2D sum share. Under the length, the azimuth about the c axis of an even direction is even: b/a is half-Cauchy. Under
+  the larger, b/a is a ratio of two independent uniforms: the line law. Each pair's quartiles are HTS's 2D ones:
+  1/3 and 3; tan(π/8) = 0.41421356 and tan(3π/8) = 2.41421356; 1/2 and 2. This holds for these three norms (each
+  has a reason of its own), not for every norm, and is not claimed beyond them.
+- **Joint statistics (2),** from `predict.txt`:
+
+  | Statistic | Sum | Length | Larger |
+  | --- | --- | --- | --- |
+  | median of a/(a + b + c) | 0.29289322 (1 − 1/√2) | 0.31275722 | 0.33333333 |
+  | share with a² ≥ b² + c² (a cone) | 0.30685282 (1 − ln 2) | 0.29289322 (1 − 1/√2) | 0.26179939 (π/12) |
+  | share with a ≥ b + c | 0.25 | 0.21634690 | 0.16666667 (1/6) |
+
+  The closed forms in brackets were checked against the quadrature, all to eight digits.
+- **The corner, exact (the 3D H1).** Every size here is symmetric in a, b, c, so the six orderings (a < b < c and its
+  permutations) are permuted into each other: they hold exactly equal counts at every N, and each pair's median is
+  exactly 1. Among primitive triples, (1, 1, 1) is the only one on the triple corner.
+- **The product (3), leading term.** Count triples with abc ≤ N by summing over (a, b): each pair carries
+  ⌊N/(ab)⌋ values of c, about N/(ab), which in u = ln a, v = ln b is N du dv, even on the triangle u + v ≤ L = ln N.
+  With w = ln c ≈ L − u − v, the three logarithms are, to leading order, even on the simplex u + v + w = L. Then
+  (v − u)/L has P(> x) = (1 − x)²/2, so the upper quartile of ln(b/a)/ln N tends to **1 − 1/√2 = 0.29289322**, and
+  the median of ln a/ln N, a Beta(1, 2) marginal, to the same number. In 2D the same argument gives ½, which HTS
+  confirmed. There is again no limit law for b/a itself; the scaled logarithms have one.
+- **The product, first order (heuristic).** In 2D the exact quartile was ½(L + 2δ)/L for all pairs, δ = γ − ½: as if
+  each logarithm started at −δ. Carried to three logarithms, the quartile is (1 − 1/√2)(L + 3δ)/L. For primitive
+  triples, all triples are a sum over d of primitive ones at N/d³, which shifts the effective L by 3ζ′(3)/ζ(3), so
+  primitive quartiles are (1 − 1/√2)(L + 3δ − 3ζ′(3)/ζ(3))/L. Numbers (`predict.txt`):
+
+  | N | 10⁵ | 10⁶ | 10⁷ | 10⁸ |
+  | --- | --- | --- | --- | --- |
+  | all triples | 0.298786 | 0.297804 | 0.297103 | 0.296576 |
+  | primitive | 0.311366 | 0.308287 | 0.306088 | 0.304439 |
+
+  The direction of the primitive shift, outward of all triples at every N, follows from the Möbius sum alone (all
+  triples mix in copies at N/d³, narrower in units of ln N); its size is the heuristic's.
+- **The count.** Triples with abc ≤ N number D₃(N) = N P₂(ln N) + O(N^(1/2+ε)) (Piltz's divisor problem), P₂ the
+  residue of ζ(s)³N^s/s at s = 1: P₂(L) = L²/2 + 0.73164699 L + 0.48633431 (γ₁ the first Stieltjes constant).
+  Primitive: Σ_d μ(d) D₃(N/d³). At N = 10⁶ to 10⁸: 1.060286·10⁸, 1.421756·10⁹, 1.836245·10¹⁰ all;
+  9.364671·10⁷, 1.246648·10⁹, 1.600937·10¹⁰ primitive.
+
+## Known beforehand
+
+- The law of rational points of bounded height on the projective plane is set by the height: Peyre (1995), as in HTS;
+  three dimensions is the plane's case, the lattice in a star body. The 2D Cauchy as the even law on the gnomonic
+  chart, the Dirichlet law of normalized exponentials, the ratio of uniforms: classical. Piltz (1881) for D₃; the
+  Stieltjes constants. A reproduction whichever way it falls.
+- The series': HTS (the 2D case); R240 (the reader's space the octant's wedge, seen from home the sum's triangle);
+  R220–R225 (with two other parties the even measure is the 2D Cauchy, every pair keeping its corner); HPX and the
+  sky's word (equal-area cells on the sphere); FWD (the three laws on data).
+- R225's claim, every pair keeping its corner with n parties, is what H1 checks in integers; prediction (1) goes
+  further, every pair keeping its whole law under the three norms.
+
+## The route
+
+- `runs/htt/htt.py`, numpy in chunks, every triple a, b, c ≥ 1, kept or not by gcd(a, b, c) = 1.
+  - Norms: N = 100, 200, 400 under each (at 400 about 3·10⁷ triples by the length, 6·10⁷ by the larger). The
+    length's test a² + b² + c² ≤ N² is in integers, no root.
+  - Product: N = 10⁵, 10⁶, 10⁷, 10⁸, as a sum over pairs (a, b) with ab ≤ N weighted by ⌊N/(ab)⌋ (a loop over the
+    smaller of a and b, about 2√N steps), ln(b/a)/ln N binned at 10⁻⁵; primitive by Σ_d μ(d) H(N/d³), H the
+    all-triples histogram. The joint statistic (ln a/ln N) from the same sums.
+- For each size and N, primitive and all: the six orderings' counts; the quartiles of b/a, c/a and c/b; the three
+  joint statistics (norms); the quartile of ln(b/a)/ln N and the median of ln a/ln N (product); the count.
+- Exact comparisons: orderings, a ≥ b + c, and the cone a² ≥ b² + c² are integer tests. The pair quartiles are read
+  from rationals compared exactly where an edge is rational (1/3, 3, 1/2, 2); the length's irrational edges as in HTS
+  (float64, every ratio within 10⁻⁹ of an edge again at 50 digits).
+
+## The bands
+
+These are deterministic lattice counts, not draws, so R1668's simulated samples do not apply; the bands come from
+HTS's measured 2D errors. There the quartile errors were about 1/N or below, and the Kolmogorov distance times N was
+at most 1.0. Three dimensions is given twice that: an error of at most 2/N. At N = 400 that is 0.005.
+
+## Predictions
+
+- **H1 (the corner, exact).** For every size and N, primitive and all: the six orderings equal in count; each pair's
+  median exactly 1; (1, 1, 1) the only primitive triple on the triple corner.
+- **H2 (a pair's law unmoved).** For each norm, primitive triples, the quartiles of b/a, c/a and c/b within 2/N (relative)
+  of the 2D law's at N = 400, and the largest of those errors at N = 400 below the largest at N = 100.
+- **H3 (the norms part on joint statistics).** For each norm, primitive triples, the three joint statistics within
+  2/N of the table's at N = 400, and the largest error at N = 400 below the largest at N = 100.
+- **H4 (lowest terms changes nothing under the norms).** Each statistic of H2 and H3 differs between primitive and
+  all triples by less than 2/N at N = 400.
+- **H5 (the product, leading term).** For primitive and all triples, the upper quartile of ln(b/a)/ln N and the median
+  of ln a/ln N within 0.03 of 1 − 1/√2 at N = 10⁶, 10⁷ and 10⁸, and closer at 10⁸ than at 10⁵. At every N the pair's
+  quartile is at least 0.15 below HTS's 2D value at the same N.
+- **H6 (the product, first order).** The upper quartile within 0.004 of the heuristic's number at N = 10⁷ and 10⁸,
+  primitive and all; and the primitive quartile above the all-triples one at every N.
+- **H7 (the count).** All and primitive counts within 10⁻³ (relative) of the Piltz form at N = 10⁶, 10⁷ and 10⁸.
+
+**Reported, not predicted:** the rates at which the norms' errors fall; the pair ratio b/a in K = 256 equal slots of
+its law, Var/mean, beside HTS's 2D values; the six orderings' share of ties; the product's joint law of (u, v, w)/L
+against the even simplex (the distance in 2D histograms); the time.
+
+## Kills
+
+- **HK1:** any two orderings unequal in count, a pair median not exactly 1, or a second primitive triple on the
+  triple corner.
+- **HK2:** a pair quartile more than 2/N (relative) off its 2D law at N = 400, or the largest error not lower at 400 than at 100.
+- **HK3:** a joint statistic more than 2/N off the table at N = 400, or the largest error not lower at 400 than at 100.
+- **HK4:** a primitive and all-triples difference of 2/N or more at N = 400.
+- **HK5:** a product quartile or median more than 0.03 from 1 − 1/√2 at N ≥ 10⁶, or not closer at 10⁸ than at 10⁵, or
+  within 0.15 of the 2D value at any N.
+- **HK6:** a product quartile more than 0.004 from the heuristic at N = 10⁷ or 10⁸, or a primitive quartile at or
+  below the all-triples one at any N.
+- **HK7:** a count more than 10⁻³ off the Piltz form at N ≥ 10⁶.
+
+## What it would show
+
+A reproduction whichever way it falls (Peyre; Piltz; the classical laws). If H1 to H4 hold: in three parties as in
+two, the median belongs to the relation space and the law to the declared size, and under these three norms a pair's
+law is the same whether or not a third party is counted, so a pair read alone (the single vantage's pair, R225) carries
+the same law as the pair inside the whole. If H5 holds: under the product the third party changes the pair's law,
+because with no total the parties share one logarithmic budget, the sum share again, laid in logarithms. If H6 fails
+and H5 holds, the leading picture stands and the 2D first-order rule does not carry over; that would be recorded and
+the term derived properly before any claim. In practice the run would show which cutoff to put on a 3D grid to get
+even directions (the length, a² + b² + c² ≤ N², no root), and how far a square box's directions lean from even.
+
+## Runs
+
+None yet.
