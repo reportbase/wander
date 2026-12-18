@@ -9951,6 +9951,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **B, moves to KiDS (ISO) and seismic ground motion (SMN):** the claims that measured h and v carries the turn's weight. Changed in the physics paper (§9 retitled "Two detectors, one ratio", with a paragraph naming the buckets; §2; the dictionary row; the median rule; the preferred-path and open lists), in *Reads and Writes* §12 and in CLAUDE.md.
   - **C, counted as a direction:** "find the z" goes from two passes to one (SMN). LGO G3 to G5's reading as a direction is withdrawn; the numbers stand.
   - **Not changed:** essays 03, 07, 17, 33, 40, 43 and 44 call the ratio a direction; they are left for Tom (an erratum each, if wanted). The old plans keep their wording as records.
+- **Part I brought into line with R1692 to R1694** (18 Dec 2026, Tom: "yes, update part 1"). *Reads and Writes*: the
+  opening names one relation space, h and v, geometry its completion and physics h and v in other stuff; §1's "Prior to
+  geometry" becomes "One relation space, and prior to geometry"; its table of examples becomes h and v in different
+  stuff (run and rise, size against distance, a vector's components, an oscillation's height and rate, a spin's
+  amplitudes, polarization, an interferometer's outputs), and the beam's loads, ingredients, signal and noise, two
+  detectors and heads and tails move to the buckets, with the boost and shear named beside them; §2's stage and median
+  lose "every relation space"; §6 says the vantages part where relation space and geometry part, at V = H, neither the
+  thing it holds. Part II's and Part III's headings and openings follow ("Geometry, h and v completed"; "h and v in
+  other stuff"); CLAUDE.md's R1683 line follows. Part I was rewrapped at 120 (its lines had been broken mid-sentence);
+  a word-level diff shows no other change. Essay 43 is noted as predating R1692, not rewritten.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
