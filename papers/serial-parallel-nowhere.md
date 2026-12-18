@@ -9834,6 +9834,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (ALGO, TIDB, 2015–2025): every acceleration in its band; killed at ALGO east's residual r.m.s., 3.52 mm against ≤ 3.10,
   the band's noise model too quiet. Readings, not counted, in `run1-readings.txt`. Two kills are of the bands, one of
   the caesium data or physics; a run 2 would need its own predictions.
+- **Essay 45** (18 Dec 2026; Tom: "write an essay on what htt taught"): `papers/essays/45-a-third-party.md`, HTT's two
+  runs told in R1687's terms, opening on a recipe in whole cups: the cull at K = 2 exact in three parties at every size;
+  the size declared sets the paint on the 2D Cauchy, the three-party statistics parting sum, length and larger; a pair
+  inside a triple falls as a pair alone where a total is declared, and narrows from ½ to 1 − 1/√2 under the product,
+  where the parties share one budget; the first-order term the count's (ln N + 3γ − 1, Möbius for lowest terms), read
+  from run 1 and held blind in run 2. The kills, the too-tight bands, the underived second order and the median of ln a
+  outside the rule are told in the body. A reproduction (Peyre, Piltz, Dirichlet, Möbius); the pair's three-party
+  quartile under the product not searched. Listed in the essays' README and `essays.html`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
