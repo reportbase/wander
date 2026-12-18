@@ -397,9 +397,10 @@ How a and b stand never asks a size, so V = H enters only where the relation is 
 relation space becomes geometry held whole: the single vantage reads relation space, sizes left out, with the π-free
 part of geometry (a pivot and a picked point, slopes, the chord, tangent addition; R1600); the double vantage completes
 it into geometry held whole, with sizes, the circle, angles, a total and π (R1694). Neither is the thing it holds
-(R1642): the single vantage reads relation space, the double vantage completes it. Neither vantage is clean: each rests
-on a declaration, the thumb as median or V = H. Only a completed shape held whole, both sizes and N known, declares
-nothing (R1578).
+(R1642): the single vantage reads relation space, the double vantage completes it. The line falls at the change of case:
+the single vantage has h and v, the unit relations, shares with no size, and no H or V; the double vantage has H and V,
+breadths placed on h and v, declared equal (R1633, R1694). Neither vantage is clean: each rests on a declaration, the
+thumb as median or V = H. Only a completed shape held whole, both sizes and N known, declares nothing (R1578).
 
 **K and N relation spaces.** The single vantage is the **K relation space**: everything from K, set after the thumb,
 alone; N never enters; the cost is the same whatever N; it has the median, the corner, ratios and the bit, and no total,
