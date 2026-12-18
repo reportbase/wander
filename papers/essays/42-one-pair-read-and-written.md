@@ -258,6 +258,12 @@ first at home and the last reaching the horizon. Nothing is cut off; the picture
 there is never comes into the read at all. It comes in only by counting what was written, or by the double vantage
 declaring it (R1675).
 
+And the corner, Tom said, is easy to picture in the buckets: "the corner is easy to visualize as buckets, it's and they
+have the same amount of water." Equal water, not equal buckets. The two halves need no size for either bucket, so the
+single vantage has the corner with nothing declared; it is the double vantage that says the buckets are the same size.
+Swap which bucket is ours and the corner stays where it is. Half of what a read holds falls where the other has less,
+half where it has more, and "which has more" is the one question a fold answers (R1676).
+
 How are the folds put together? Tom asked to see it: "Can we show how to create a bytes as a synthesis of reads,
 similar to parallax" (BYS). There are two ways, and the first is parallax's: move the standpoint between reads. The
 baker can keep the slab still and move the knife: each new fold is made at the middle, in heat, of the half kept so

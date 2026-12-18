@@ -2786,6 +2786,11 @@ the second bucket equal to the first, V = H, to get a whole: a total, scale, a m
 until a bridge. That is the K geometry and N geometry of §13.1 in one picture, and it says where V = H enters: only
 where shares are turned into amounts, which is where this paper's bridges are needed.
 
+The corner in buckets (R1676). The corner is equal water in the two buckets: a ratio of 1, no unit, asking neither
+bucket's size, so it needs no V = H and no bridge; equal buckets is the DHV's declaration, equal water the corner. Every
+corner in this paper (a pair's equal share, the median of a ratio, the K = 2 read's edge) is equal water for some named
+pair of parties, and none of them carries an amount until a bridge is named.
+
 Throttled to K (R1675). The heat map holds the whole sweep in K slots of equal heat, home to the horizon, so the read
 is throttled to K, not truncated; N is never read, only K. Every number in this paper that needs N, a total, a mean, a
 place, an amount, comes by a count of writes or a declaration, and a bridge carries it; none of it comes out of a read.
