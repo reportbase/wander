@@ -164,3 +164,41 @@ and were placed at 50 digits.
   nothing; under the fourth, the product, no law settles and ln s spreads as ln N. The median sat exactly at the corner
   under all four at every N. The law is the declared size's; the median is the relation space's. The finite-N
   prediction for the product, taken from area alone, was wrong.
+
+### Run 2, planned (18 December 2026; Tom: "yes", to planning the product's correction near the axes)
+
+*Written before run 2's script and before any pair at its N was counted. H4's area prediction stays killed; this is a
+new prediction for a new run, not an edit of H4.*
+
+**Worked out after run 1, and so not blind at run 1's N.** The area misses the lattice's rows near the axes: the pairs
+with ab ≤ N and b > ta are the rows a < √(N/t), each holding ⌊N/a⌋ − ⌊ta⌋ pairs, and Σ_{a≤A} N/a is N(ln A + γ), not
+the area's N ln A − N (Dirichlet's hyperbola method, 1849). So for t ≥ 1, all pairs:
+U(N, t) = N(½ ln(N/t) + γ − ½) + O(√(Nt)), of a total N(ln N + 2γ − 1) + O(√N). For coprime pairs, Möbius over the
+common factor d (Σ μ(d) ln d/d² = ζ′(2)/ζ(2)²): U_c(N, t) = (N/ζ(2))(½ ln(N/t) + c₁) + O(√(Nt) log N), of a total
+(N/ζ(2))(ln N + 2c₁), c₁ = γ − ½ − ζ′(2)/ζ(2) = 0.647177. Setting the upper share to ¼ puts the quartiles of
+ln s / ln N at ±(½ + c₁/ln N) for coprime pairs and ±(½ + (γ − ½)/ln N) for all pairs. Laid against run 1 (seen):
+coprime 0.5703, 0.5562, 0.5468, 0.5402 against 0.5685, 0.5556, 0.5467, 0.5401; all pairs 0.5084, 0.5067, 0.5056,
+0.5048 against 0.5087, 0.5067, 0.5056, 0.5048. A formula with no fitted number, but found after the numbers were seen,
+so run 1 does not test it. Run 2 does, at N never counted.
+
+**Route.** `runs/hts/hts2.py`: run 1's exchange route at N = 3·10⁷ and 10⁸ (about 1.9·10⁹ pairs at 10⁸), each row
+split into blocks of 10⁷ so no array outgrows memory; quartiles read from the counts directly in ln s (fine bins in
+ln s / ln N on (−1, 1), 2²⁰ of them), coprime and all.
+
+**Predictions.**
+- **H7 (the corner, again exact).** Below 1 and above 1 equal in number, the corner the one coprime pair on it.
+- **H8 (coprime quartiles).** ±(½ + c₁/ln N) = ±0.53759 at 3·10⁷ and ±0.53513 at 10⁸, each within 5·10⁻⁴.
+- **H9 (all-pair quartiles).** ±(½ + (γ − ½)/ln N) = ±0.50448 and ±0.50419, each within 5·10⁻⁴.
+- **H10 (the count).** Coprime pairs within 10⁻⁴ of (N/ζ(2))(ln N + 2c₁); all pairs within 10⁻⁴ of N(ln N + 2γ − 1).
+
+**Kills.** HK7: a count below 1 differing from above, or a second coprime pair at 1. HK8, HK9: a quartile more than
+5·10⁻⁴ off. HK10: a count more than 10⁻⁴ off. The tolerance is set from the error term, O(1/√N) against the quartile's
+O(1/ln N) correction, and from run 1's shrinking residuals (seen): 0.0018, 0.0006, 0.0001, 0.00005 at 10⁴ to 10⁷.
+
+**Reported, not predicted:** the deciles against the same formula, ln t = (1 − 2p) ln N + (2 − 4p) c₁ for an upper share
+p, where the rows near the axes are fewest and the error term largest; the time.
+
+A reproduction whichever way it falls (Dirichlet; Mertens; Möbius). What it would show: the product's slopes have no
+limit law, and their finite-N law is the lattice's rows plus one constant, c₁, from the common factors removed. Lowest
+terms, which changed nothing under the three norms, moves the product's quartiles by (c₁ − γ + ½)/ln N =
+0.5699/ln N, exactly −ζ′(2)/ζ(2) over ln N.
