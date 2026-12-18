@@ -8985,6 +8985,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   interface; consistent with R1686 (why that map: the weight of relations composed). Essay 44, *Reads and Writes* §15
   ("The cutoff paints, the Cauchy culls"), the HTS and HTT plans and the runs file reworded the same day; no number
   changed.
+- **R1688** (18 Dec 2026; Tom, after KDT run 1: "is the data a relation space, more of one relation means less of the
+  other", then "we should catalog known relation spaces. just being related is not enough."; `plans/relation-spaces.md`).
+  A pair is a relation space only when (1) it is two parts of one whole that the physics keeps (energy, probability, a
+  number of atoms, a lossless beam's power), not a total formed by adding two independent amounts; (2) what one gains the
+  other loses, a + b = 1 in amounts (the chord) or a² + b² = 1 in amplitudes (the arc); (3) the trade is named, which
+  through KFM's kept form names the map: a turn the Cauchy, a constant transfer the even map in the share of the whole, a
+  transfer in proportion a map flat in a logarithm. Being related is not enough: two amounts side by side, divided into a
+  share, are buckets (R1681); KDT run 1's caesium and GPS pairs were such, its tide a relation space. A vector's direction
+  is one only where its length is kept or set aside by the read's own drawing: flagged, not settled. The catalog lists the
+  strict relation spaces in amplitudes (oscillators, LC, two-level systems, precession, polarization, beam splitters,
+  Fresnel, coupled modes, two-flavour neutrinos, equal-mass collisions) and in amounts (decay into a stable daughter, a
+  reversible exchange, a constant transfer, a split of a kept total), the pairs that fail, and the series' runs sorted by
+  it: no strict relation space in amounts has been tested.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

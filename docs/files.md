@@ -1641,6 +1641,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
   must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
   next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- `plans/relation-spaces.md` (18 Dec 2026, R1688; Tom: "we should catalog known relation spaces. just being related is
+  not enough."): the test (a whole the physics keeps, what one gains the other loses, the trade named), the strict
+  relation spaces in amplitudes and in amounts with their data and the series' runs, the pairs that fail (KDT's caesium
+  and GPS), and the direction flagged. SPN "R1688".
 - KDT run 1 (18 Dec 2026; Tom: "run KDT"; `runs/kdt/kdt.py`, `run1.txt`, `readings.py`, `run1-readings.txt`,
   `data-sha256.txt`): killed in each part on one statistic (Newport's crossing count by a rounded band; the caesium
   slope −0.3014 against −0.3126 and R₀ 0.82; ALGO east's residual r.m.s.); the classes' laws hold (the tide share the
