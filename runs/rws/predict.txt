@@ -1,0 +1,19 @@
+K = 2
+  steady (lognormal 0.5)         ln(b/m) = -0.0000   share below the corner = 0.5000   lean = 0.0000 bits
+  skew (exponential)             ln(b/m) = -0.0000   share below the corner = 0.5000   lean = 0.0000 bits
+  heavy (1 in 100 off by 1e4)    ln(b/m) = +0.0000   share below the corner = 0.5000   lean = 0.0000 bits
+  the stage's own (Cauchy)       ln(b/m) = +0.0000   share below the corner = 0.5000   lean = 0.0000 bits
+K = 16
+  steady (lognormal 0.5)         ln(b/m) = -0.0000   share below the corner = 0.5000   lean = 0.7545 bits
+  skew (exponential)             ln(b/m) = -0.1884   share below the corner = 0.4368   lean = 0.1187 bits
+  heavy (1 in 100 off by 1e4)    ln(b/m) = -0.0000   share below the corner = 0.5000   lean = 1.3112 bits
+  the stage's own (Cauchy)       ln(b/m) = -0.0000   share below the corner = 0.5000   lean = 0.0000 bits
+K = 256
+  steady (lognormal 0.5)         ln(b/m) = -0.0000   share below the corner = 0.5000   lean = 0.7672 bits
+  skew (exponential)             ln(b/m) = -0.2095   share below the corner = 0.4300   lean = 0.1314 bits
+  heavy (1 in 100 off by 1e4)    ln(b/m) = -0.0000   share below the corner = 0.5000   lean = 1.3787 bits
+  the stage's own (Cauchy)       ln(b/m) = -0.0000   share below the corner = 0.5000   lean = 0.0000 bits
+
+S3 band at K = 2: 0.5 +- 0.0020 (4 sd of a fair coin over 990,000 writes; the loop makes the bits anti-correlated, which narrows the spread, so the band is wide on that side)
+Miller at K = 16, n = 990,000: 0.000011 bits
+Miller at K = 256, n = 990,000: 0.000186 bits
