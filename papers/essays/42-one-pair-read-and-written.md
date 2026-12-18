@@ -241,6 +241,16 @@ all the splits at once are the sweep. Level is the corner, swapping the buckets 
 greatest where they are level. How much water there is never enters, nor how tall the buckets are: only how full each is
 against the other. The buckets are a picture too, the best so far because they show nothing but the relation (R1673).
 
+Tom set the two vantages in the buckets. "let's say the total amount of water is N.   we only have two buckets. we
+declare bucket 1 to be our bucket, and it has the size of our thumb.    dhv says the second bucket is the size of the
+first bucket., even though the total amount of water in unknown." The single vantage never asks how big the second
+bucket is. It looks only at how full ours is against the other: less, the same, more, without end. Half of what it can
+hold falls where the other has less than ours, half where it has more, and the line between is where they hold the same;
+none of that cares how much water there is. The double vantage wants the whole, so it says the second bucket is the same
+size as ours. Now there is a total, a middle, a circle, a mean, and π; and if the water was more than two thumbs' worth,
+every amount it gives is off by the same factor, until something from outside tells it the true size. Neither is free of
+a guess: one guesses its own bucket is the middle, the other that the second bucket matches it (R1674).
+
 How are the folds put together? Tom asked to see it: "Can we show how to create a bytes as a synthesis of reads,
 similar to parallax" (BYS). There are two ways, and the first is parallax's: move the standpoint between reads. The
 baker can keep the slab still and move the knife: each new fold is made at the middle, in heat, of the half kept so
