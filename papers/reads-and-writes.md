@@ -7,9 +7,9 @@ unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and `papers/arc
 section numbers cited before 18 December are the records'. The order, the map from the records and the checklist of what
 must survive are in `plans/rw-relation-space-outline.md`. Written with AI assistance (Claude).*
 
-*Status, 18 December 2026: the opening, Part I (§1–§6) and Part II (§7–§11) are written. Part III and the closing are to
-come; until the draft is whole, the old paper (`papers/readers-and-writers.md`, `papers/reads-and-writes-part-2.md`)
-stands for them.*
+*Status, 18 December 2026: the draft is whole: the opening, Part I (§1–§6), Part II (§7–§11), Part III (§12–§16) and
+the closing. The old paper (`papers/readers-and-writers.md`, `papers/reads-and-writes-part-2.md`) stays as it is until
+it is retired to a pointer.*
 
 ---
 
@@ -891,11 +891,694 @@ tan 1 = 1.5574… is the double vantage's account of where a direction is: met, 
 
 # Part III. Other relation spaces
 
-*To be written: §12 directions in data (FWD, ISO); §13 spin, light and a pull; §14 the engines; §15 the thesis met. Until
-then, the old paper's §11 and "The thesis met", and the physics paper.*
+Geometry is one relation space. Physics is others, read the same way: a direction taken from two measured components, a
+spin's two amplitudes, the near and far of a source, a pull whose parts cancel, the slots of a stream, the members of a
+cluster against its field. Each section names what plays a and b, what is the stage and what the paint, and what was
+checked, and points to *Reads and Writes in Physics* (`papers/reads-and-writes-physics.md`) and the runs file
+(`papers/reads-and-writes-runs.md`) for the run-by-run record. Every number is a reproduction of a known result (R1598)
+unless it says otherwise.
+
+## 12. Directions in data
+
+**A direction from two parts carries the turn's weight** (FWD). Every fair weight puts the median at the corner and leaves
+no mean, so the corner alone does not say which weight a direction carries; the quartiles do. The turn's are
+tan(π/8) = 0.41421 and tan(3π/8) = 2.41421, the sum share's 1/3 and 3, the line's 1/2 and 2. On two LIGO segments, with
+predictions committed before the fetch, |L1/H1| had quartiles 0.41366, 2.41393 and 0.41186, 2.41731: the turn's within
+0.6%, 17% to 24% from the others. From the same samples a split of two totals, P = (H₁² + H₂²)/(L₁² + L₂²), carries the sum
+share's instead (0.33370, 3.00487 and 0.33212, 3.05012). Per ln s both are flat at the corner, and their curvature there
+parts them: −0.486 and −0.466 against the turn's −½, −0.243 and −0.236 against the sum share's −¼. So on one instrument the
+weight follows what is read, a direction the turn's and a split the sum share's: the choice stays a choice in the geometry,
+and on data the reading makes it. The ratio of two normals predicts the same numbers. Physics §9.
+
+**The turn goes with isotropy, not normality** (ISO). A normal pair is both isotropic and normal, so FWD cannot say which
+carries the turn. On SDSS DR17 shapes the premise failed (the doubled position angle not uniform, Kolmogorov distance 0.025
+against a bound of 0.01, an instrumental elongation), so nothing was counted there. On KiDS-450's lensfit shapes, corrected
+for the point-spread function (five patches, about three million galaxies; G9 alone 598,791), the doubled angle is uniform
+to 0.0031 and the direction carries the turn: quartiles within 0.6%, curvature per ln s −0.50 to −0.53; a shuffle that
+keeps each part and makes the two independent moves the law 4.0% to 5.8% toward the sum share. Reproduced: Arnold and
+Brockett (1992), any scale mixture of elliptically symmetric pairs has Cauchy ratios. Killed: e₁ far from normal (it is
+within 0.014).
+
+**The same law in other roles** (physics §12.3). On Gaia DR3 (GSC, 168,766 stars to G 8.95, 4,000 foci), the pooled near
+share is within 0.42% of the stage's third whatever the paint, while each focus reads the paint (54 times the even sky's
+spread; 0.366 at |b| < 10°, 0.180 beyond 60°). In line widths (VGT, CO₂ by cavity ring-down, CO and CH₄ by FTS),
+Lorentzian widths are linear in pressure through the origin within 1.2%, the Gaussian is the thermal Doppler width to 0.4%
+at 0.2 mbar, and CH₄'s widths go as √T within 0.7%; the Doppler layer kept apart at 50–100 Torr was killed, so the thermal
+spread joins the stage as a separate layer only below a few tens of millibars, the clearest boundary found. In upward
+continuation of gravity (GRH, NGS surface gravity over Colorado to GRAV-D's flight at 5.2–7.9 km) the kernel
+Δz dA/(2πr³) is the even weight over the hemisphere below the flight point: RMS 8.1 mGal plain and 4.6 with model and
+terrain removed and restored (correlation 0.994), beating no carrying, half and double the height difference, and a Gaussian
+of the same half-width; the accuracy bounds of 6 and 4 mGal were killed. One law in three roles, the law of a direction from
+two parts, the profile whose widths add and the kernel that carries a pull; two are one property, a Cauchy carried over a
+Cauchy being a Cauchy at the summed scale. Several agree by construction (GRH's kernel is Poisson's; ISO is Arnold and
+Brockett; FWD follows from the ratio of normals), so they show consistency, not that the reading adds anything.
+
+**The Cauchy is repeatedly misread as a law of amounts.** Where a turn can be named, the law is the law of directions it
+lays, the amount carried by something else; the standard numbers are right in every case, and what is misread is what the
+law is. LIGO's heavy tail was a t and one transient, the Cauchy in the direction [H1 : L1]. Canonical correlation's "shared
+variance" is a squared cosine of a principal angle between two planes of data: amounts cancel to 5·10⁻⁵⁵, and with no
+association the first pair "shares more than half its variance" in 89% to 99.95% of datasets (CCA). Fieller's "exclusive"
+interval for a ratio is one arc of directions through the slope chart's infinity, holding the vertical in about a third of
+random cases (FLR). The half-space's Poisson kernel is held as part of gravity's formula where it is the stage and gravity's
+part the paint (GRV, FCL). The wrapped Cauchy sits in Kepler's dE/dν, set by the eccentricity alone, beside the payload r/a
+(ORB). The same misreading misled the series' own earlier work, the turn's 2/π taken for the payload's (CAH). On 30 cases
+not looked at before, classed blind with predictions first (CMU): 17 a turn or a pole off the line (2 turns, 15 resonances
+and line shapes, read as a phase turning and fading, physics §4.4), 4 stable sums, 1 a mixture of amounts, 7 a designer's
+choice of the Cauchy for its tail, where nothing produces it and the reading does not apply, 1 other; in none did the
+standard account name the angle or phase the law belongs to. An assessment, stated plainly, to change with the evidence
+(Tom, 25 November: "This is an internal document so we didn't need to be careful, just accurate, our assessments can can be
+modified later.").
+
+**Find the z: a test that can fail.** A Cauchy is the stage only where the point z and what is even are named apart from
+the curve; a fat tail alone is no evidence of a turn, since a mixture of amounts makes one too (R719). The rule has sorted
+where it was tried, the turn named from the apparatus before the data each time: two passes, LIGO and ambient seismic noise
+at 1–4 Hz (SMN, the direction of horizontal motion Cauchy at the second moments' z at 8 of 9 station-weeks, unmoved by
+loudness, while the amounts carry kurtosis in the thousands), and four refusals, where no turn could be named and no Cauchy
+was claimed: seed dispersal (Clark's 2Dt with p = ½ predicted, the median p 0.10 on Bullock et al. 2017; physics §11), the
+microseism band (directional), one-minute wind (the turn below the data's step, WND) and the geomagnetic field's changes
+(preferred directions that move with the disturbance, the undone angle 0.075 to 0.132 from uniform, GMF). The geomagnetic
+amounts also show the warning: a tail within 0.014 to 0.041 of a Cauchy in shape with no turn anywhere (R923, R924, R929,
+R1233, R1243).
+
+## 13. Spin, light and a pull
+
+One stage, many plays (R1560): the Cauchy is the same baseline for observation, gravity and quantum; the paint, coloured
+light, mass or the arriving state, is the play, different for each, and never the Cauchy's. Each play has its own geometry,
+understood in its own terms (R1636).
+
+**Light: the inverse square as heat and paint** (physics §6.1–6.3). The relation space is near and far about a source,
+s = d/a, distance over the disc's radius: flat in the near field, 1/s² in the far, the exchange making the two complements
+and the corner d = a. The paint per direction does not carry the law (the radiance theorem); the law is in the count of
+directions. An even emitter on a flat receiver is the (D − 1)-dimensional Cauchy of scale d, ½·c_D·d/(d² + r²)^(D/2),
+c_D = Γ(D/2)/π^(D/2); its height is the inverse square only at D = 3, the receiver catching exactly half: the cos³ law, a
+lens adding the fourth cosine. On its axis a Lambertian disc gives E/(πL) = 1/(1 + s²), so E(s) + E(1/s) = πL, half each
+at the corner (ISX, exact at 50 digits); the log slope is −2s²/(1 + s²), σ(s) + σ(1/s) = −2; only at D = 3 does the
+disc's share keep its exchange and its half at one radius (ISD, D = 2 to 5). A payload summed with no face counts plain
+solid angle, (1 − cos α)/2, and keeps the falloff, (a/d)²/4, but loses the corner: the falloff belongs to every read, the
+corner to a face (R1345, R1632). Paired sources (PRX, exact at 40 digits): E(d) + E(c²/d) = πL exactly when the law of ln ρ
+over the turn is symmetric about ln c. On Hipparcos, G0–G5 dwarfs fall as d^(−2.02) (83 stars) and K0 giants as d^(−1.93)
+(533); counts by light go as S^(−1.23), not 1.5, a count by flux being a read and needing no distance. The order Cauchy,
+inverse square, gravity or light is one of need, and the last step, the inverse square carrying an amount, is a premise
+(R1343, R1344). The thin lens and Brewster's angle are the same share: x·x′ = f² is s · 1/s = 1, f/u + f/v = 1 is
+h + v = 1, r_p = 0 where the slopes multiply to 1, and r_s = (1 − n²)/(1 + n²) = h² − v² of [1 : n] (BLS, RWX).
+
+**Spin: the stage and the play** (R1626; physics §8). The relation space is a spin's two amplitudes,
+|α|² = 1/(1 + t²) and |β|² = t²/(1 + t²), t = |β/α| = tan(θ/2): two parts of one whole in the arc's form, the corner equal
+amplitudes. The half-angle sweep about an orientation is the stage, heat 1/(1 + t²): pivot along n (heat 1), corner at the
+equator (½), horizon at the opposite pole. The spin is played on it: its orientation is where the play puts the pivot,
+never the pivot; precession and measurement are physics on the play; taking the state's orientation rather than the
+measurement's axis for the pivot is a choice, named. The paint is the arriving state, met only as ρ; a click is a write,
+recording one of the two ends the play names, the only place the sweep is met as a bit (R1643). Born's weight is the
+stage's heat at one slope, h² = 1/(1 + |ζ|²); what is not Born's weight is that heat totalled, the arctangent (R1557,
+R1558). The Bloch point (2hv, 0, h² − v²) is the doubled angle, in slopes (1 + is)/(1 − is) (Majorana 1932; Bloch 1946);
+the reading as pivot, corner and horizon is ours. Checked exactly: the spin-½ weight (1 + n·u)/2 = 1/(1 + t²), averaged
+over orientations I/2, cancelling exactly on any balanced set (SML). Real amplitudes spread evenly give ζ the standard
+Cauchy and the arcsine law for Born's weights; complex ones give 1/(π(1 + |ζ|²)²) (Fubini–Study), weights uniform; only the
+corner is shared (QRC). On a plane, name the law (R1564): counted plainly h³, the 2D Cauchy, half within √3 and no
+exchange; through a face h⁴, Born's weight squared, half within the corner and s ↔ 1/s exact; a complex phase does what a
+face does (PFL). Arctan replaced by slopes and a count of quarter turns agrees to 10⁻⁴⁰ with no trig call: CHSH = 82/29 at
+slopes 0, 1 | ±2/5, and exactly 2√2 at √2 − 1 (QSL).
+
+**Spin in data.** The duality relation V² + P² ≤ 1 has V ≤ 2hv = sech(ln(v/h)) and P = |h² − v²| (Greenberger and Yasin
+1988; Englert 1996): on single photons 2hv = 0.997 and 1.000 against contrasts 0.69 and 0.56 (WVP; Aspden, Padgett and
+Spalding 2016), on neutrons foils keeping √a and a chopper a (DUO). A Bell test: the read's share gives E = −v·cos φ; the
+linear share a total would give needs v = 1.365 ± 0.012 to meet Weihs et al.'s S = 2.728 ± 0.024, 30σ past 1, and is
+killed, while the read's at v = 0.965 gives 2.729; on Dehlinger and Mitchell the triangle's third harmonic is excluded at
+8.3σ (BNT). No mechanism for the correlations is offered; that is Bell's. Concurrence is 2hv = sech(ln s), the heat per
+ratio (Wootters 1998), and the Bell maximum 2√(1 + (2hv)²) runs from 2 at home to 2√2 at the corner (ENH, exact on 2,000
+rational slopes). Berry's phase per turn round a cone is a full turn × v² (BWL, HOL): held at 1% on Leek et al., killed on
+an NV centre whose field path bent (slope 1.204 ± 0.003), a line slope of 1.0065 ± 0.0025 on Ericsson et al. Faraday
+rotation from the angle alone gives the rotation measure on 14 of 15 sources, median 0.19σ from the full fit, dividing by
+intensity moving it 10⁻¹⁴ (FRD; Anderson et al. 2016).
+
+**A pull** (R1632; physics §6.4). A pull at a place is a read whose payload's parts' orientations cancel: both hemispheres,
+the sum and the move under scaling are the payload's, never the read's. There is one read–write cycle, played as dynamics
+with no single face or as faced observation; gravity is a play on the read, never a read itself (R1173). Its relation space
+is the place and each direction: the weight per direction is the stage, the column along it the paint, and the body's mass
+the occupant, which cancels, so equal fall is a premise (R1229). Read geometry and write geometry meet only in what each
+direction carries; all the hard parts are on the write side (R1234). Say "a pull read at a place, laid on a plane, has the
+stage's form", never that gravity uses the Cauchy; ease of derivation persuades and is not evidence (R1240, R1343). It is
+**a way to think about gravity**, not new physics (R1184). The passages sit in four homes (R1485; physics §6.4.1–6.4.4):
+
+- *Write geometry and the cycle.* A point mass laid on a plane is 2πGM × the 2D Cauchy of scale d: half the pull crosses
+  any plane, half of that within √3·d (GRV, FCL). Distance culls a pull only over a sheet or round a bounded cluster, not
+  through evenly filled space (R1576; Seeliger 1895). A read's halves add, a pull's subtract. Read, write, read is a
+  symplectic splitting: momentum and angular momentum exact at every step, energy in a band over 10⁴ orbits, Newton's
+  ellipse the limit (RWC runs 1 and 2).
+- *Read geometry reading gravity.* Faced parts summed give Newton's field and Poisson's equation with no inverse square put
+  in (GEQ, exact; TOY's flux −52.640 ± 0.077 against −4πM = −52.638), the 4π a declared total. Tensor paint gives
+  linearized general relativity, γ = 1 and a bend of 4M/b, rational with no π, 0.9σ from Cassini's γ − 1 = (2.1 ± 2.3)·10⁻⁵
+  (Bertotti, Iess and Tortora 2003), mass in g₀₀ 4·10⁴σ off and Nordström's scalar 9·10⁴σ (TNS). One hemisphere at a time,
+  weight (1 + |s|²)^(−3/2), a ball reads M/D² exactly on the pole and two single vantages added make the whole sphere; a
+  crossing reader couples as (2M/r)(1 + β²), and light's doubling is 1 + s² at s = 1 (SHF). Newton's shell theorems come
+  from a chord's equal angles, only the inside one shorter (CLM). A lens reads the column, the plane's shell theorem one
+  dimension down (LNS); a ball's light and pull are alike outside at every distance, a cube's not (COS, LGS); the pull at
+  a + b is the pull at a continued up by b (CRC); a moving mass's pull points at its present place where arriving paint
+  points at the retarded one (MVM), the test body keeping the 7/2 of Einstein–Infeld–Hoffmann (ACC); and a mass is read
+  from the profile alone, no distance (LDL). The moving lens bends as (4M/b)γ(1 − v_z) (QFC).
+- *The first nonlinear order.* GR's source gives β = 1 and Mercury's 42.98″ a century, 0.5σ from the ephemerides' β − 1 =
+  (−4.1 ± 7.8)·10⁻⁵, where field energy read as mass gives β = −1/4, 16,000σ off (PRH; Gupta 1954, Deser 1970). The
+  Einstein–Infeld–Hoffmann acceleration comes out exactly and the double pulsar's periastron advance at 16.918 ± 0.039° a
+  year against 16.899323(13) measured, 0.49σ; without the momentum paint it is 5.65 (865σ off), summed at the moment rather than on arrival
+  17.62 (17.8σ off) (TWB; Kidder 1995;
+  Kramer et al. 2021). Both used the whole-sphere Green's function; the same orders come out of two pivots' reads in slopes,
+  β = 1 and 42.980577″ with no π in the arithmetic, each pivot's π/4 cancelling in the sum (PSL), and TWB's paints by two
+  pivots to 10⁻⁴⁰, the double pulsar again at +0.49σ (TWP): two routes, one answer (R1651). Radiation by the read route
+  gives Peters and Mathews' f(e) exactly, B1913+16 at 0.99829 of it (−1.0σ) and the double pulsar at 0.999977 (−0.4σ)
+  (GWR). Both roads stop where the tensor and the second-order source are put in rather than derived, short of strong
+  fields.
+- *Bookkeeping and measured ground.* Overlapping Cauchys pulled apart, each a standpoint m + iγ, the difficulty a function of their half-plane distance alone
+  (SEP); a row of stations' twin x/sin x (ACS); past the corner a continuous read cannot tell discrete writes from a
+  continuum, the ripple about 2e^(−2πH) (CDW). Tunnels from gravity: Březno's depths 18.9 ± 2.3 m and 13.6 ± 1.8 m against 16.25 and
+  17.25 m (FCL run 11); 1.64 ± 0.39 m against 2.0 m on Stray et al.'s quantum gravimeter (FCL runs 13 and 14); the mass line
+  −3,778 ± 1,434 kg/m against −7,454, killed at 2.6σ and within half an error of the site model's −4,377 (DEN); the curve's total gives the missing mass, 71
+  and 61 t/m against 75–97 (OCD). The whole
+  pull with no π, by half-slope pairs joined by multiplying (Van Oosterom and Strackee 1983), to 5.6·10⁻¹⁵ (GSH). A smear and
+  a row of N masses part at K = 4.807·N, by |x/sinh x − 1| = 1, within 0.4% across six geometries, the first result the
+  framing predicted rather than recovered, its closed form not found in a snippet-depth search (ACT; Trefethen and Weideman
+  2014). S2 about Sgr A\* gives 8.6 kpc and 4.6·10⁶ suns within 4%, the period in the observer's years from the reads alone
+  (KPL; Gillessen et al. 2017).
+
+**When faces cancel.** The aggregation law, named where it is used (R1624): the paint along each direction,
+P(u) = ∫ρ dr (or ∫T_μν dr), and the pull Σᵢ ∫ w(nᵢ·u) P(u) u dΩ, faceless when W(u) = Σᵢ w(nᵢ·u) is constant; then
+∫ P(u) u dΩ = ∫ ρ (x − p)/|x − p|³ dV, mass giving Newton and energy and momentum linearized GR. A sum of contributions is
+never a write. By Funk–Hecke, W cancels iff Σᵢ Y_ℓ(nᵢ) = 0 for every ℓ ≥ 1 with a nonzero coefficient: the spin-j face
+((1 + x)/2)^(2j) cancels exactly on a spherical 2j-design (Delsarte, Goethals and Seidel 1977), spin ½ on any balanced set,
+spin 1 the tetrahedron, spin 2 the icosahedron, spin 3 none of the regular solids; Lambert's max(0, x) never cancels on a
+finite set (spread 0.34, 0.16, 0.091 on the tetrahedron, icosahedron, dodecahedron) (QFC, RAD; the three-case statement
+assembled, not found). Measured: a spin face carrying the pull is excluded by 19 to 21 orders of magnitude (Heckel et al.
+2008; Venema et al. 1992), and the random residue per thing is under 0.14 (MICROSCOPE), the prediction of under 0.1 killed
+(FRS). The face-sum is a decomposition consistent with gravity, not shown to be its make-up: things are writes, and how
+they aggregate is not known, no mechanism proposed (R1671, R1679). A search on 10 December found the coherent monopole and
+cancelling dipole said of spin (Wen, Xiao and Yan 2026) but not the pull's lack of orientation as the exact sum of faced
+parts' orientations; four searches are not a survey.
+
+**Neighbouring cases** (physics §6.5–6.8). Rutherford scattering by the half-slope, s·b = d/2 from Hamilton's hodograph and
+the exchange, within the Geiger–Marsden counts (gold 0.90 to 1.29, silver at 15° killing the ±50% band; RUT); flybys four of
+five within 0.13%, Galileo off by 0.62%. A drone's attitude in Cayley and modified Rodrigues charts agrees with the
+exponential to 1.4·10⁻¹¹ rad against gyro errors of 10⁻² to 10⁻¹ rad, no root or trig call a step, gimbal lock the angle
+chart's corner (DRN). The rapidity plateau on the detector's chord fits the boost's law with log residual 0.028 to 0.047
+against 0.43 for the turn's, the pPb frame 104/41 (RAP).
+
+## 14. The engines
+
+**The pool engine is the single vantage in code** (R1604). A collision sorts in four steps. Before contact there are only
+reads: ball A reads B as v = r_B/d and is told h = r_A/d; the product r_A·r_B/d² is shared, the ratio v/h = r_B/r_A is the
+sizes, and the sum h + v = 1 decides contact, equal balls touching at the corner; all three are unmoved by scaling. At
+contact, h + v = 1 is the last read. The push's direction is a read; its share a read only under a carried premise, one
+material, the mass ratio (v/h)³. Restitution, cloth grip, gravity and speeds are writes. When, for all balls at once, is the
+double vantage's: the world frame, the shared tick, the integrator. "Where and which way is read, how much is written, and
+when is the double vantage's." Every contact sits on h + v = 1 to 2·10⁻¹⁶ (POL runs 1 and 9). Contact is the chord's sum,
+not the arc's squares (R1325): the two agree at the quadrant's ends and part at the corner, (½, ½) against
+(1/√2, 1/√2); the sum joins two parties' readings, stays a sum in every dimension, and needs no root. In space whether two
+balls touch is one sum on one line; where the contact points takes legs, one slope in the plane and two in space; an engine
+holding positions compares d² with (r_A + r_B)², the frame's (R1326).
+
+**Audited** (ENG). Every arithmetic call counted over 60 shots: contact, push direction and mass ratio use no angle and no
+trig function; trig entered once a shot, the aim turned to a direction, 12 or 13 calls whatever the shot did. The double
+vantage sat in the integrator and in two jobs not predicted, the stop and the order of pairs; both come off: with no sweep
+over all balls the original to the bit on 60 of 60 shots, and with every pair resolved together from the tick's start,
+independent of numbering, 60 of 60 within 10⁻⁹ and all 15 challenges solved, parting only where contacts chain within one
+tick. Four predictions were killed. Since PSV the aim and the white's leaving direction are held as pairs, divided once:
+zero trig calls against 13 a shot, an angle only where a writer writes one, the 15 reference shots solved as before and the
+break moved by 7·10⁻¹¹ of a table.
+
+**On slopes, and the bridge across its aims** (PEB, runs 1 to 5). With the aim and the cue's tilt held as half-slopes and
+the cut kept as its sine, every shot plays as the angle path does, to 10⁻¹², with no trig call. Held as one shot across
+every aim, a fixed tick rounds every event to a whole step (26 jumps in one piece of a single cut); with the tick replaced
+by events, each the least root ahead in closed-form motion, the old program converges to the new at first order (×3.6 and
+×4.2 for each ×4), the same outcome on 36 of 36 shots: "the fixed tick was the dual vantage's clock". The table's own edges
+are of two kinds, contact order changing (rest places linear in the distance to the edge) and a graze (√distance on the
+side where the contact happens, the cut's own √(1 − f²)). With the clipped rules made events, 160 of 184 pieces were held,
+most by 6 leaves; of the 24 left, 5 hide a jump the map missed and 19 converge slowly, cause not found. Killed: P2, P3, P4,
+runs 2 and 3's maps, run 5's S2 at 87% against 90%.
+
+**One top** (R1449; PEX, PTA, MJA). The engine's constants are each stated in terms of the one above, a/b · b/c = a/c, one
+amount at the top: every number a ratio of the ball's radius R or the table's pull G, the tick a share of √(R/G). Han's
+cushion in s = h/R − 1 and √(1 − s²), squirt as a slope, cloth tilt as a share of G and pockets in R came in with no new
+top. Scaling the top by 4 plays the game the same bit for bit, 35 shots of 35; with the tick left in seconds, none
+(`__trick.scaleTest(4, __trick.refShots())`). Two conventional engines passed only after hidden amounts were named and
+scaled by hand: pooltool three, MuJoCo its soft contact's stiffness and width. The collapse is not everywhere (a screw
+thread's pitch against diameter is a table of amounts, ISO 261; MOD), partly imposed (the world does not scale: Galileo's
+square and cube), and makes nothing more correct. Buckingham's π groups (1914) are the same collapse with one base unit;
+about two dozen pure numbers of physics (the fine-structure constant, the proton–electron mass ratio) are levels that do not
+collapse, as atoms keep their size. In slopes and shares a system's tower shows; in angles, each term through a
+transcendental, it must be dug out. A reading.
+
+**Two engines, one push** (TTC; `ttc.html`). The pool engine against a referee of the double vantage on the tilt table:
+on 2.04 million collisions the bound 10⁻¹² + 64ε/g² held, the largest error a third of it (run 1's bare 10⁻¹² killed by
+1,068 misses, 993 of them grazing); games identical on 48 to 99 of 100 boards a level, times to clear within 4%, cost a tick
+0.96 to 1.07. The one need: a mass not following its size parts from the textbook by exactly 2/1.343 until carried in. It
+does not show the single vantage is the better engine.
+
+**A flight, many writes** (CNB). In a vacuum every shape number is a fraction of the launch slope s: range share 2s/(1 + s²),
+the same at s and 1/s and greatest at the corner; the apex at half range, at slope s/2 from the cannon; the landing at −s;
+g only writes how far and how long. With air the shape depends only on β = v₀²/(gL), L the drag length: any (v₀, g, L) with
+one β flies one shape to 10⁻¹¹, the best slope falls below the corner, and the flat shot of each pair carries farther. A
+real flight has many writers (gravity, air, wind with height, spin, the surface), each adding a ratio, and one read of the
+path cannot sort which did what. Pool is the clean case, little written between contacts; a flight the opposite. A uniform
+sphere's pull is (4/3)GρR times its cosine-weighted share π(R/d)², exactly as an evenly glowing sphere's light. Checked one
+write at a time (CNB runs 1 and 2, exact).
+
+**The swarm engine** (VSK; `swarm-engine.js`). Vicsek et al.'s flock (1995): N points at one speed, each taking the mean
+heading of those within r plus a turn within η/2. The mean heading is the neighbours' pairs added and divided once by the
+length; the noise is a turn (p, q) by tangent addition, drawn even in the sector by rejection against the bound pair, the
+writer's, so that evenness in angle is the model's declared law, not the stage's. One step agrees to 3.3·10⁻¹⁶; the order
+parameter against noise and density within the seeds' scatter at 16 seeds; zero trig in 3.65·10⁹ particle-steps against the
+angle route's 3 a particle-step. The critical exponents were reproduced on neither route (β 0.16 to 0.20 against
+0.45 ± 0.07): the fit's failure, not the vantage's, and not counted against either (Grégoire and Chaté 2004 contest
+continuity). Checked by `runs/vsk/engine-check.mjs` against `vicsek.py`.
+
+**Laws and memory.** The engines keep a law, not a history. Tangent addition, w(s)·w(1/s) = −1 and Euler's formula hold for
+every pair of steps at once: what steps do is a law, given; which steps were taken is a history, and only history needs
+keeping. A law leaves an empty place (n, or s) that a read fills (which slope, now) or a count (how many, so far); it
+shortens a chain of writes to its least, and the least is one counted step, never zero: "the law gives the expression; one
+write fills its empty place". A law is a synthesis across reads (R1332) and is held where it is stated. What is kept is a
+count laid over writes, held only in things: a number with nothing holding it is nowhere in the world. The geometry keeps
+no memory and no unit; a count keeps memory and no unit; a write both. Of 125 laws the series states, 23 are chains (the
+middle denominators cancel) and 10 shared sums, against three quarters predicted: the prediction killed, and chains and
+shared sums are how laws look that relate reads to each other, not every law (LWS). Of the same 125, 82 carry π or e; by a
+rule written first (restatable in slopes and shares, fractions and roots only, exact to 10⁻³⁰), 30 are notation, 10 of 11
+projections and identities, 20 of 34 chart laws and 0 of 32 limits; π or e is content only where a limit is taken, where a
+chart or total is what the law states, or in a whole turn as a period (PIE, NTN, HLX). Across eight further lists from
+Wikipedia, classed blind, exact restatement held for 335 of 358 of the chart cases, and the edge between a direction and an
+amount of turn never settled (DVB to DVJ).
+
+## 15. The cycle, measured
+
+**The central hypothesis** (R1320; Tom: "This is read write cycle is very elegant, so much so that it might be engine of
+reality. Just a hypothesis."). What happens in the world is reads and writes in turn: a read holds a relation space whole,
+a write is what it leaves, the next read is of the writes accumulated, and continuous laws are the cycle at its limit
+(R807, R1239). A hypothesis, the paper's central one, not a result. It fails where a write has no read behind it (R1319);
+a nucleus decaying is the open case (R1435). Its handle is the tick's bound (TCK): a finite tick turns the periapsis back by
+C(e)·(2πh/P)² an orbit (C = −1.81 at Mercury's eccentricity, −3.95 at ½), so Mercury puts any tick under 3·10⁻⁷ of its
+orbit (2.4 s) and the double pulsar under 0.05 s. Reads from the retarded place are excluded, and on the binary pulsars
+the aimed read fails too (π(4μ/M)(v/c)³ an orbit, 1.2·10⁸ times the double pulsar's allowance), so only the present read,
+Newton's, passes (R1503, R1506). One shared tick
+is the double vantage's (ENG, PEB); late reads at the speed of light break angular momentum by 4π(μ/M)(v_rel/c) an orbit,
+aimed reads lose only third order (RWC runs 3 and 4; Laplace 1805; in general relativity aberration is cancelled by
+velocity terms, Carlip 2000); a clock per pair keeps momentum exactly. Open: a first read, what sets a tick, whether the
+limit is reached. Its neighbours (cited from memory, to be checked): Heraclitus; Leibniz's monads (1714); Whitehead's
+*Process and Reality* (1929), the nearest ("the many become one, and are increased by one"); Peirce; Zuse (1969),
+Fredkin and Wolfram (2002, 2020); Wheeler ("no elementary phenomenon is a phenomenon until it is a registered
+phenomenon"); Rovelli (1996); causal sets (Bombelli, Lee, Meyer and Sorkin 1987, "order plus number equals geometry"). What
+the series adds is the sort by a test, and the classical result wherever the cycle can be computed (R1229); unlike
+Rovelli's, no thing here reads (R1679).
+
+**One bit a pass** (OBP). The handover T has stretch T′(s) = 2(1 + T(s)²)/(1 + s²) on both branches, and
+(1/n)Σ ln T′ = ln 2 + [ln(1 + (Tⁿs)²) − ln(1 + s²)]/n: under the Cauchy the mean stretch is ln 2 exactly, one bit a pass
+(Kolmogorov–Sinai), checked in fractions, along 10⁷ orbit points (within 3·10⁻⁶), on LIGO (0.229% under) and KiDS (0.016%
+over). Another law leans by its relative entropy to the Cauchy, KL(ν‖μ)/ln 2: Bayes–Laplace 0.0323 bits, Jeffreys 0.543,
+a log-normal matched to the Cauchy's quartiles 0.0409; the lean never rises (data processing), so the cycle carries every law
+to the Cauchy, as sums are carried (CNS). What a pass forgets is H(b₁ | T(s)) = 1 − [KL(ν‖μ) − KL(T#ν‖μ)]/ln 2: one whole bit
+under the Cauchy, 0.972, 0.764 and 0.977 under the rivals; LIGO and KiDS within bias. This moves the premise to the law the
+cycle drives everything to; it does not remove it.
+
+**Where letting go costs.** The read keeps nothing (Bennett 1973), and the write with its record, s ↦ (b₁, T(s)), is one to
+one, undone in fractions (CBU run 6, CNS run 2). Only dropping the record, (b₁, T(s)) ↦ T(s), is two to one (Landauer 1961),
+at kT ln 2 times the conditional entropy (Sagawa and Ueda 2009; del Rio et al. 2011). Under the Cauchy the record of n passes
+holds exactly n bits beyond the state, so nothing lets it go for less than n kT ln 2; any other law saves at most its lean,
+once (checked for n = 1 to 4 to 2·10⁻¹¹). There is no heat, bath or carrier in the series, nothing in the cycle lets a record
+go (R1607, R1620), and who holds it is open (R1664): a reading. **The most a pass can yield.** Given E[log(1 + s²)], the
+Cauchy has the most entropy on the line (Kapur): the double vantage's statement, its constraint the angle's Jacobian;
+unconstrained, Bayes–Laplace has more (2.000 nats against 1.838). The single vantage's: the handover is two to one, so no
+kept law yields more than ln 2 a pass, and a whole bit a pass needs each of 2ⁿ slots to carry 2⁻ⁿ, the Cauchy alone (Parry
+1964; Zdunik 1990); Jeffreys's shortfall climbs 0.156, 0.358, 0.498, 0.540 toward 0.543. A third route to the weight,
+beside CBU (kept) and OBP (carried to).
+
+**The lean read from how a reading is taken** (FDD, FDC, GRC). Whitened LIGO H over L as a ratio of totals of d squared
+samples has law F(d, d): the Cauchy at d = 0, Jeffreys at 1, Bayes–Laplace at 2, d = 3 leaning least (0.0167 bits) and d = 2
+and 4 sharing their lean exactly. On one segment every prediction held; on the other the order held and the sizes missed by
+7% to 10% (two kills); the first's under-lean is H1 louder and quieter in stretches, the second's a single sample's law
+(kurtosis 3.24). Gamma-ray burst directions (GBM 4,441, BATSE 1,637): |tan RA| carries the Cauchy, lean nothing; |tan δ|
+leans 0.169 and 0.187 bits against its exposure's 0.170 and 0.184; every prediction held, the largest departure 1.76 sd.
+
+**Writes are parallax** (R1665). A shift and a stretch are one write: reading s against tan(3π/8) is shifting the paint by
+√2 − 1 and reading against 1 (no difference on a million slopes); the handover is a zoom; BYS's two routes give one byte bit
+for bit. Carried on, the moved pivots give every value its exact equal-heat address, address order slope order: every LIGO
+and KiDS slope's 8-, 16- and 24-bit address exact, LIGO's slots filling as evenly as chance with every edge from K alone
+(PBY). Two streams addressed apart merge by address into their joint sort, bit for bit, lookups stepping out of the slot as
+predicted (3.140% against 3.150%), and edges taken from one stream's data double the other's shortfall where the stage's add
+none (PIW). 67 million LIGO slopes over 4.55 hours fill 65,536 slots as evenly as chance at every N from a million to the
+whole, Miller's shortfall to the percent, no edge moved, where an index with edges from the first million is 61 times as
+uneven (ENS run 3); on a leaning stream the shortfall floors at the paint's lean, the model's to 2.5%, and addresses stay
+exact: "what K geometry gives up on a leaning stream is balance, never place" (ENS run 4). Hipparcos-2 in Gaia DR3 at 2″:
+the same 1,850 pairs as a k-d tree on the sphere held whole, Gaia's published best neighbour for 99.73% (XMT). A word of
+K slots carries log₂ K less the paint's contrast with the stage, 8.000 bits a byte of the turn's paint and 7.50 of Jeffreys's,
+47 of 47 within tolerance (WRI), the miss lying at the two ends, the corner whole (DGT). Reproductions: a radix tree on the
+Cauchy's distribution, bucket merging, interpolation search, a gnomonic grid match.
+
+**Clusters, read as pairs.** A cluster's motion is a pair: the bearing scale-free, shared with the field; the speed's mode by
+parallax, the cluster's. The Pleiades: 96% of members at 83% purity, then with a second pivot at its parallax 99%,
+tangential speed 31.90 against 32.02 km/s (PLM runs 3 and 4; runs 1 and 2 killed). The route frozen and run blind on 37
+clusters (BLC, runs 1 to 12): clusters and members reproduced (90% recovery or more in 28 of 31), their edges not (purity
+not reproduced; lost where a second group shares the cone). The Hyades' convergent point from bearings alone, 0.145° from the
+mean velocity's, every distance from one bridge (v_r) to 0.7% in the median, 46.32 against 46.43 km/s (HYC); by votes, one
+bit a star, no squares, 0.034° from the least-squares point, and with a tenth field stars 0.74° against 17.65° (CPV, both
+carried off at a quarter). Correlation from comparison bits with pivots at the ratio's quartiles: within 0.0038 of full
+resolution and 0.0006 of Van Vleck's one-bit correlator, no π (OBC). The Z's peak by votes, one bit an event: 90.758 against
+the Voigt fit's 90.765 GeV, the quartiles' half-width 1.698 against the blurred line's 1.719, both 0.43 under the PDG's (ZBW, 2,304 CMS dimuons). Cosmic rays: a dipole within 0.1 to 0.4σ of
+Rayleigh, variance ratio 0.80 to 0.83 against 8/π² = 0.811 (AUG); the spectral index within 1σ in three windows, the ankle
+at 5.4σ, one read holding about ¾ of the information and six all of it, blind 3.296 against 3.31 (CRS); Λ 49.6 ± 4.0
+against 47.9 ± 2.9 g/cm² (XTL).
+
+**The beam, measured** (R1654). On the beam b = h − v = (1 − s)/(1 + s), the heat over its travel 1/(1 + b²); the next pick
+√2 − 1 after bit 0, 1 + √2 after bit 1; halving locks in O(log 1/ε) but follows no jump. A lock matched the full record's
+median within 3% to 9% and followed none of 36 jumps (RTD); a hold band lowered the steady error toward √(δ/2), beating the
+finer move by 0.69 to 0.77 (TOB); gear plus band settled at 0.095 to 0.115 in ln and followed 5- and 10-decade jumps in 40 to
+66 cycles (BGR). The variance of the pivots, carried in six running sums with no sample stored, gave a tail index within 0.89
+to 1.01 of α on every stream, true where the centre was wrong (TIX), and matched Hill's estimator with about 256 kept values
+(HLR). The loop's recovery (BTL runs 1 to 5) is in §6: held scale at 1.013 and 0.993 of the log filter's error, the turn's
+rational score 10% tighter (0.909 and 0.901 against √8/π = 0.900), efficiency sinc²(π/2K), the one-bit loop's predicted lead
+at small jumps killed.
+
+**The two laws as Haar measures.** The Cauchy is the circle's Haar measure through the Cayley map, dx/x the ray's; ℂ× is ray
+× circle (Haar 1933; Hecke 1918, 1920; Tate 1950). So doubling keeps both, they combine as a product, and the routes agree.
+On a rational slope b/a the read is b ≥ a and the handover squares a + bi; a byte is eight sign tests and squarings. Every
+byte of 664,360 Gaussian primes and every 12-bit word to 10⁷ equals the 50-digit angle; the variance over the mean rises with
+ln K at slope 0.092 against Rudnick and Waxman's 0.109, with a floor at 0.84 of chance that is the small primes' sieve (the
+primes to 100 make 90% to 97% of it; the series' edge picture of the switch killed) (GPD). The Eisenstein integers'
+rigidity 0.374 against 0.361 (EIS); Z[√−5]'s medians 0.4473 and 0.4471 against 1/√5 (CLS); Z[√2]'s 1.55376 against
+√ε = 1.55377 (RQF); Z[∛2]'s 2.7474 against ε^¾ = 2.7471 (CUB); Z[2cos(2π/7)], every word exact, 9.27 comparisons a two-bit
+digit (TRC). A reproduction of Hecke; the identification is the reason, not an instance, and it neither removes the premise
+nor says anything of observation.
+
+## 16. The thesis met
+
+**What counts.** The thesis is reproduction (R1598; Tom: "Reproducing known dhv results with shv math is the thesis.   The
+stretch goal is new results, and that now seems more and more likely"): known results of the double vantage got again by the
+single vantage's math. New results are not hunted (R1599). The single vantage is the π-free geometry carried into physics by
+the Cauchy reimagined as the stage (R1600; Tom: "It's not a small reformulation,  it's the pi free version of geometry."),
+beside Wildberger's rational trigonometry (2005), π-free but with no even weight on directions; π-free proofs show it exists
+as a structure of its own (R1602). The two are one turn in two charts with one weight, so every chart-free number is shared,
+and they part only where a quantity depends on the chart or a completed whole (R1615); their agreement is about the
+mathematics, not the universe (R1652), and a known number reached by the read's route counts by that agreement (R1651).
+
+**The π-free core, exact.** Tangent addition leaves 1/(1 + s²) unchanged and the small turn leaves only C/(1 + s²) with C
+free; on the plane C(1 + s₁² + s₂²)^(−3/2); only the total fixes C, the one step with π (RCP; "searched for and not found":
+the free constant as π's one door). On the line (SHX): the quarter point √2 − 1, the equal-heat test rational, the near field
+⅓ by an order-three rational map, the mean angle π/4 the slope-1 median, floats exact on integer turns below 2⁵³ and 2 to 4
+times as accurate as angles on random chains. The q equal-heat cuts from Re(1 + it)^q with no π, exact to q = 64, and every
+rational slope but the corner with an irrational share (SHR, 2,203 slopes; Niven). On the sphere (SHS): the Gibbs vector,
+the median cap slope √3 (the hat-box), about twice the float accuracy of angles or Rodrigues matrices; the mean polar angle
+1 radian, slope 1.557, 10% off √3. Where π comes from in the 39 results that agree by construction: 10 have none, 10 only at
+totals, none from the geometry or the heat; the rest from a declared V, mostly a period in radians, or a convention (PIT; the
+prediction that every total is the stage's own killed by three laws laid over the stage). Simpler to derive? On three cases,
+no: widths adding equal, carrying up 7 steps against 4, a ratio of normals equal (DRV). A live different number? Of 49
+tagged passages, classed blind, 39 the textbook's formula by construction, 7 a reading, 2 mathematics only, 1 different and
+killed by the binary pulsars and Mercury (the cycle's late and aimed reads): "the framing is a reformulation, and its
+evidence is reproduction" (DIF).
+
+**The seams, by kind** (R1606, R1612; physics §13). Where the vantages part is mapped by what each needs: a total, π, a V,
+a record. *Needs* (the same number by another structure): a share, a turn, chord against arc (FRM), where π is paid, the
+total (SWD, OCT), capacity in bits (BIT), slots bit by bit (CBU), arithmetic on slopes (CBU, HPX, CNS), a scale across a
+stream (BTL), the next pivot (RTD, TOB, BGR), the tail index (TIX), what a write carries (WRI), the engines (POL, PSV, VSK,
+TTC, DRN), gravity (PRH, TWB, PSL, TWP, GWR), the boosts (HYP: boosts multiply σ, the double vantage adds a logarithm a
+boost; RAP), the dial in integers (GPD to TRC), cosmic rays (AUG, CRS, XTL). *Questions* (each asks a different thing): the
+middle on the line and the sphere (SHX, SHS), a flock's order (VSK), a rate against a total (R1597), how much of V is counted
+(R1608), the far field's estimate (R1609); and every interval below. *Readings*: TNS, SHF, QFC, quantum's weirdness (16
+paradoxes classed blind, about 7 dissolving, 6 numbers no framing touches; QCL). *A different number for the same question*:
+empty, four candidates searched and found stated. Under the kinds lies K geometry against N geometry (R1658, R1666), a
+framing, not a number.
+
+**The double vantage's flaws** (R1625). No number it gives for a question the read also answers has come out wrong; its
+flaws cost steps and declarations, not correctness. Its middle, the mean, misses (SHS's 10%; PLX, where the prior set the
+per-star answer, 4.6 kpc against 2.4 in one cluster and 2.0 against 4.55 in the other); its turns by angles are 2 to 4
+times less accurate in floats (SHX, SHS); it calls transcendentals a read does not, 13 a shot (PSV), 3 a particle-step
+(VSK), 4 a step (DRN); its coordinate is transcendental at every nonzero rational slope; it declares without naming (V = H;
+the whole-sphere Green's function with 4π built in, SHF); it merges stage and play (general relativity; spin-½'s half angle,
+R1626). Beside the flaws, its contribution: it gives mass a geometry (R1640, R1641).
+
+**Where the read wins, measured, and only there** (physics §13.5; `plans/stock-take-dec-2026.md`,
+`plans/stock-take-2-dec-2026.md`). Three conditions, all from one thing, the read's having no total, mean or declared V:
+
+- *The carried route declares what it cannot check* (a prior on distance, every quoted σ). The read's parallax interval held
+  65.6% to 69.3% against a nominal 68.3%, where Bailer-Jones et al.'s held 25.2% to 52.4% (SPX); across 32 globular
+  clusters (175,368 members) the read held 66.6% to 69.3% at every fractional error, its misses even, while the prior held
+  51.6%, 28.6% and 6.7% at fractional errors of 1 to 2, 2 to 5 and past 5, short in all 27 clusters at 6 kpc or more (GCP).
+  Huchra's 583 values of the Hubble constant: median 68, inverse-variance mean 66.4, eight formal errors below, 25% of
+  entries beyond 2σ (HMD). On 172 PDG quantities the weighted mean is nearer in 0.628 but its 1σ interval holds 0.471
+  against 0.683 (KNV). On 46 trials of G, the proton radius and the neutron lifetime the order interval holds 0.848 against
+  a nominal 0.751, the weighted mean 0.370, Birge-scaled 0.478, at 3.5 to 9.3 times the width (CCV).
+- *The sample is contaminated.* A convergent point at 0.74° with a tenth field stars against least squares' 17.65° (CPV); on
+  four dwarf spheroidals with a tenth foreground, the quartiles 7% to 10% off and the likelihood 66% to 73% high (DSV); on
+  252 planets, 20 beyond 3σ against 0.67 expected, the median nearer in 14 (EXM).
+- *The arithmetic is the question*: CBU, HPX, DRN, PSV, VSK, the dial in integers.
+
+Where the errors are honest and the sample clean the carried route matched or won: EXM's core (nearer in 0.544, 1σ holding
+0.722), DSV's clean members, OCB's six open clusters (the prior 73.9% to 78.8% against the read's 67.7% to 71.3%), the bit's
+price in AUG, CRS and XTL. GCP and OCB are the cleanest pair: the read held 67% to 71% in halo and disc alike, while the prior
+ran from 7% to 79% by where its length lay. Each win is classical in theory (Neyman, Huber, Boscovich); the series' part is
+that the three conditions follow from one thing, K geometry against N geometry.
+
+**What stays a reading.** What sets K for a thing (R1659): shot noise was reproduced (KMS, Fermi GBM, entropy within 0.014
+bits of the binomial's, K_eff = √(πen/2) to 0.71%), and a Fabry–Pérot cavity's finesse is K, transmission the heat in
+tan(δ/2) and the reach 1 + (2𝓕/π)² exactly, though on the measured wedge cavity the routes parted (FPK); Tom: "inferring k
+through logic is fine for now". Energy not at a point (R1607), how much of V is counted (R1608) and facts relative to an
+observer have no data test that would not be the play's physics reproduced. The weight on the sweep is settled as far as data
+reach (FWD, ISO).
+
+**How much the reproductions persuade.** Plainly: they show the single vantage's math consistent with known physics in many
+unrelated fields, on published measurements, every prediction written first and its kills kept. They do not yet show it
+doing work the double vantage's does not: several agree by construction, the precision promised mostly failed, and the
+three conditions where the read wins are each classical in theory. What would persuade a reader not already inclined is a
+place where the numbers differ and the data choose, or a derivation measurably simpler (R918); neither has been found.
 
 ---
 
 ## Closing
 
-*To be written: classical and ours; open questions; code and data; references.*
+**Classical, and ours.** The mathematics and physics are classical throughout unless marked (R1530). The Cauchy is a large
+body of work (R1650): its failed mean and its median (Poisson 1824; Cauchy and Bienaymé 1853), its Möbius side (Knight 1976;
+Letac 1977; McCullagh 1992, 1996), the lighthouse, harmonic measure. What is ours is the framing, and first the assembly:
+relation space prior to geometry (R1682), read and write as the two acts on it, the Cauchy as the stage, K geometry against N
+geometry (R1658, R1666). One physical prediction is registered, Ω_m = 1/π, its derivation not accepted: 0.3183 against Planck's 0.3153 ± 0.0073 (0.4σ) and DESI DR2's 0.2975 ± 0.0086 (2.4σ below), to
+be killed if more than 3σ off on DESI's five-year data with Euclid and Roman (physics §12.2). Small results not found in
+print, each from one snippet-depth search and so unconfirmed: K ≈ 4.807·N where a row of masses parts from its smear (ACT);
+the law of ln ρ symmetric about ln c (PRX); the linear term ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS); the
+orbit as a wrapped-Cauchy stage times the payload r/a (ORB); the Cauchy as the only law on slopes unchanged by tangent
+addition of one fixed rational slope other than 0 and ±1 (Niven; Weyl and Kronecker's unique ergodicity; the Cayley map;
+four searches, 17 December). Searched for, the assembly not found: the π-free path (Wildberger, quaternions,
+Penrose–Terrell, Kato–McCullagh, egocentric frames, Kalman filters); the thumb as a synthesis bridge (Weyl 1918, Helmholtz,
+Reichenbach, SLAM's Sim(3)); K against the Cauchy (posits; Schwartz's map). Jaynes's transformation groups (1968, 1973) give
+the method; Poincaré's universe made a thousand times larger overnight is the first test; Leibniz's order of coexistences,
+Kant and Rovelli are echoes; Klein's programme is the form of the sort.
+
+**Open questions.**
+- *What sets K for a thing*, and what holds a write (R1659, R1664).
+- *How things aggregate*, faces cancelling or giving a collective face: physics, no mechanism proposed (R1671).
+- *A test of the first kind*: a different number for the same question, the data choosing. None yet.
+- *A third pass of "find the z"* in a domain chosen beforehand (§12).
+- *Joinings with no gap.* Orders (R792) and maps between reads (R825, R826) are different structures: an order has no cycle,
+  a map has an inverse and can cycle, and two quarter turns of space joined in the two orders land 120° apart. That the maps
+  are the Möbius maps is conditional on O8's premises (ORD illustrates it, nine maps and six slopes, and proves nothing); a
+  cross ratio is an invariant of maps, not a fourth joining (R1243). Open: whether orders and maps exhaust the joinings
+  with no gap, and whether extents, orders and maps exhaust the relations between reads.
+- *Why the sky is conformal.* Four premises (a change of standpoint acts on directions alone, is fixed by finitely many
+  numbers, includes the turns, and carries directions from the back toward the front) with Lie's classification (1880)
+  leave the Möbius maps: so(3, 1), six numbers, in space; PSL(2, ℝ), three, in the plane (SRB runs 1 and 2). Two premises
+  carry physics, neither follows from reading, and the classification is local (R1243, R1244). A reconstruction, not an
+  explanation.
+- *The Doppler factor and relations between standpoints.* The rapidity is the double vantage's coordinate on a map between
+  reads (R824 to R827); the Doppler factor is two variables with one value, the map's stretch at a direction and the ratio
+  of frequencies received, their equality a premise of physics (MBR); a time to contact d₁/B is an extent, and read as
+  ticks still to come it is bookkeeping (R1243). Found by a blind classification (BCL run 2). Open: whether relations
+  between standpoints need a name of their own, and whether the rapidity is always recoverable from one sky.
+- *Do observers put the thing read on the corner?* The best thumb puts it there; that is a "should", not a claim about
+  instruments.
+- *The cycle without a shared tick* (RWC runs 3 and 4): whether a read carrying more closes the budget.
+- *Why the counts by light give 1.2*, a ratio against an angle in looming (θ/θ̇ overstating by π/2 at the corner), a
+  calibration as one shift (a parallax zero-point), and a scale test generalised as a test for convention (physics §12.2).
+- *Posits and Schwartz's map* against the slots; the gravitational energy reading; why cluster edges are not reproduced
+  (BLC); where the primes' switch to chance lies (GPD); a clean single-mode cavity for FPK; a carried interval widened to
+  match the read's (CCV).
+- *Why the cycle should yield the most*, a whole bit a pass (§15).
+
+**Code and data.** Every check cited is in this repository (reportbase/wander), each with its plan written before it was run:
+a code XXX names `plans/xxx-plan.md` and `runs/xxx/`, and the run-by-run record is in `papers/reads-and-writes-runs.md`. The
+known physics sorted by the same tests is *Reads and Writes in Physics* (`papers/reads-and-writes-physics.md`). Pages:
+`read.html`, `crosshairs.html`, `heat-cube.html`, `euler.html`, `approach.html`, `slide-rule.html`, `byte-synthesis.html`,
+`ttc.html`, `ring.html`, `dial-bridge.html`, `thumb-sphere.html`, `sky-city.html`. The read as a control: reportbase/calendar
+(`dial.js`). The engines: `pool-engine.js` and `swarm-engine.js`. The rewrite's map and checklist:
+`plans/rw-relation-space-outline.md`; the records it was written from: `papers/archive/rw/`.
+
+## References
+
+- Aaronson, J. (1978). Ergodic theory for inner functions of the upper half plane. *Annales de l'Institut Henri Poincaré B*
+  14(3), 233–253.
+- Chin, W., Jung, P. and Markowsky, G. (2019). A note on invariance of the Cauchy and related distributions (arXiv:1908.04006).
+- Letac, G. (1977). Which functions preserve Cauchy laws? *Proceedings of the American Mathematical Society* 67(2), 277–286.
+- Lindstrom, P. (2019). Universal coding of the reals using bisection. *CoNGA '19*, ACM.
+- The pool engine audited (§1, "The engine, audited"): `plans/eng-plan.md`, `runs/eng/eng.mjs`, `runs/eng/eng2.mjs`.
+- The pool engine as SHV in code (shots held as pairs): `plans/psv-plan.md`, `runs/psv/`.
+- The engine on slopes and the bridge across its aims (§1): `plans/peb-plan.md`, `runs/peb/` (the event-driven copy `play-trick-event.html`).
+- A cannonball under drag (§1, "A flight, many writes"): `plans/cnb-plan.md`, `runs/cnb/cnb.py`, `runs/cnb/cnb2.py`.
+- Abbott, R. et al. (LIGO, Virgo and KAGRA Collaborations) (2023). Open data from the third observing run of LIGO, Virgo,
+  KAGRA and GEO. *Astrophysical Journal Supplement Series* 267, 29.
+- Anderson, C. S., Gaensler, B. M., Feain, I. J. et al. (2016). A study of broadband Faraday rotation and polarization
+  behavior over 1.3–10 GHz in 36 discrete radio sources. *Astrophysical Journal* 825, 59. Data: VizieR J/ApJ/825/59.
+- Archimedes. *On the Sphere and Cylinder*, Book I.
+- Aspden, R. S., Padgett, M. J. and Spalding, G. C. (2016). Video recording true single-photon double-slit interference.
+  *American Journal of Physics* 84, 671.
+- Baird, E., Boeddeker, N., Ibbotson, M. R. and Srinivasan, M. V. (2013). A universal strategy for visually guided
+  landing. *Proceedings of the National Academy of Sciences* 110(46), 18686–18691.
+- Bernoulli, J. (1690). *Quæstiones nonnullæ de usuris.* Acta Eruditorum.
+- Bernstein, A. J. (1966). Analysis of programs for parallel processing. *IEEE Transactions on Electronic Computers*
+  EC-15(5), 757–763.
+- Berry, M. V. (1984). Quantal phase factors accompanying adiabatic changes. *Proceedings of the Royal Society of London
+  A* 392, 45–57.
+- Bitter, T. and Dubbers, D. (1987). Manifestation of Berry's topological phase in neutron spin rotation. *Physical Review
+  Letters* 59, 251–254.
+- Blakely, R. J. (1995). *Potential Theory in Gravity and Magnetic Applications.* Cambridge University Press.
+- Bondi, H. (1964). *Relativity and Common Sense.* Garden City, NY: Doubleday.
+- Bonnet, O. (1848). Mémoire sur la théorie générale des surfaces. *Journal de l'École Polytechnique* 19, 1–146.
+- Boole, G. (1857). On the comparison of transcendents, with certain applications to the theory of definite
+  integrals. *Philosophical Transactions of the Royal Society of London* 147, 745–803.
+- Borel, É. (1914). *Introduction géométrique à quelques théories physiques.* Gauthier-Villars, Paris.
+- Bridgman, P. W. (1922). *Dimensional Analysis.* Yale University Press.
+- Brinkman, T. (2026). *Observation from Somewhere: addresses given, payloads met.* Working paper, archived.
+- Bullock, J. M., Mallada González, L., Tamme, R., Götzenberger, L., White, S. M., Pärtel, M. and Hooftman, D. A. P.
+  (2017). A synthesis of empirical plant dispersal kernels. *Journal of Ecology* 105(1), 6–19.
+- Burn, B. J. (1966). On the depolarization of discrete radio sources by Faraday dispersion. *Monthly Notices of the Royal
+  Astronomical Society* 133, 67–83.
+- Buffon, G.-L. Leclerc, comte de (1777). Essai d'arithmétique morale. *Histoire naturelle, générale et particulière*,
+  Supplément, tome 4. Imprimerie Royale, Paris.
+- Buckingham, E. (1914). On physically similar systems; illustrations of the use of dimensional equations. *Physical
+  Review* 4, 345–376.
+- Carter, F. W., Khaire, T., Novosad, V. and Chang, C. L. (2016). scraps: an open-source Python-based analysis package
+  for analyzing and plotting superconducting resonator data. *IEEE Transactions on Applied Superconductivity*. Data:
+  Zenodo 10.5281/zenodo.61575.
+- Chyzak, F. and Nielsen, F. (2019). A closed-form formula for the Kullback–Leibler divergence between Cauchy
+  distributions. arXiv:1905.10965.
+- Clark, J. S., Silman, M., Kern, R., Macklin, E. and HilleRisLambers, J. (1999). Seed dispersal near and far:
+  patterns across temperate and tropical forests. *Ecology* 80(5), 1475–1494.
+- Cauchy, A.-L. (1841). Note sur divers théorèmes relatifs à la rectification des courbes et à la quadrature des
+  surfaces. *Comptes rendus de l'Académie des Sciences* 13, 1060–1063.
+- Cayley, A. (1846). Sur quelques propriétés des déterminants gauches. *Journal für die reine und angewandte
+  Mathematik* 32, 119–123.
+- Cayley, A. (1859). A sixth memoir upon quantics. *Philosophical Transactions of the Royal Society* 149, 61–90.
+- Crofton, M. W. (1868). On the theory of local probability. *Philosophical Transactions of the Royal Society* 158,
+  181–199.
+- Dampney, C. N. G. (1969). The equivalent source technique. *Geophysics* 34(1), 39–53.
+- de Moivre, A. (1733). *Approximatio ad summam terminorum binomii (a + b)ⁿ in seriem expansi.* London.
+- Ellis, G. F. R. and Baldwin, J. E. (1984). On the expected anisotropy of radio source counts. *Monthly Notices of the
+  Royal Astronomical Society* 206, 377.
+- Englert, B.-G. (1996). Fringe visibility and which-way information: an inequality. *Physical Review Letters* 77,
+  2154–2157.
+- Euclid. *Elements*, Book III, Proposition 20.
+- Euler, L. (1748). *Introductio in analysin infinitorum.* Lausanne.
+- Euler, L. (1776). Formulae generales pro translatione quacunque corporum rigidorum. *Novi Commentarii Academiae
+  Scientiarum Petropolitanae* 20, 189–207.
+- Euler, L. (1778). De repraesentatione superficiei sphaericae super plano. *Acta Academiae Scientiarum Imperialis
+  Petropolitanae* 1777, I, 107–132.
+- Gauss, C. F. (1828). Disquisitiones generales circa superficies curvas. *Commentationes Societatis Regiae Scientiarum
+  Gottingensis Recentiores* 6, 99–146.
+- Gibbs, J. W. (1899). Fourier's series. *Nature* 59, 606.
+- Gibson, J. J. (1979). *The Ecological Approach to Visual Perception.* Houghton Mifflin.
+- Gill, R. D. (2023). Optimal statistical analyses of Bell experiments. *Entropy*; arXiv:2209.00702.
+- Gillessen, S., Plewa, P. M., Eisenhauer, F. et al. (2017). An update on monitoring stellar orbits in the Galactic
+  Center. *The Astrophysical Journal* 837, 30.
+- Girard, A. (1629). *Invention nouvelle en l'algèbre.* Blaeuw, Amsterdam.
+- Gosset, W. S. ("Student") (1908). The probable error of a mean. *Biometrika* 6(1), 1–25.
+- Greenberger, D. M. and Yasin, A. (1988). Simultaneous wave and particle knowledge in a neutron interferometer.
+  *Physics Letters A* 128, 391–394.
+- Haar, A. (1933). Der Massbegriff in der Theorie der kontinuierlichen Gruppen. *Annals of Mathematics* 34, 147–169.
+- Hammer, S. (1945). Estimating ore masses in gravity prospecting. *Geophysics* 10(1), 50–62.
+- Hecke, E. (1918, 1920). Eine neue Art von Zetafunktionen und ihre Beziehungen zur Verteilung der Primzahlen.
+  *Mathematische Zeitschrift* 1, 357–376; 6, 11–51.
+- Hopf, H. (1935). Über die Drehung der Tangenten und Sehnen ebener Kurven. *Compositio Mathematica* 2, 50–62. (From
+  memory, unchecked.)
+- Hölder, O. (1889). Ueber einen Mittelwerthssatz. *Göttinger Nachrichten*, 38–47.
+- IAU (2015). Resolution B2, on recommended zero points for the absolute and apparent bolometric magnitude scales
+  (the parsec as 648000/π au). XXIXth General Assembly, Honolulu.
+- Jain, R. and Chlamtac, I. (1985). The P² algorithm for dynamic calculation of quantiles and histograms without storing
+  observations. *Communications of the ACM* 28(10), 1076–1085.
+- Jaynes, E. T. (1968). Prior probabilities. *IEEE Transactions on Systems Science and Cybernetics* 4(3), 227–241.
+- Jaynes, E. T. (1973). The well-posed problem. *Foundations of Physics* 3, 477–492.
+- Kakutani, S. (1944). Two-dimensional Brownian motion and harmonic functions. *Proceedings of the Imperial Academy
+  (Tokyo)* 20(10), 706–714.
+- Klein, F. (1871). Über die sogenannte Nicht-Euklidische Geometrie. *Mathematische Annalen* 4, 573–625.
+- Klein, F. (1872). *Vergleichende Betrachtungen über neuere geometrische Forschungen.* Erlangen.
+- Lambert, J. H. (1772). *Anmerkungen und Zusätze zur Entwerfung der Land- und Himmelscharten.* In *Beyträge zum
+  Gebrauche der Mathematik*, Theil III. Berlin.
+- Laguerre, E. (1853). Note sur la théorie des foyers. *Nouvelles annales de mathématiques* 12, 57–66.
+- Lee, D. N. (1976). A theory of visual control of braking based on information about time-to-collision. *Perception*
+  5, 437–459.
+- Leibniz, G. W., and Clarke, S. (1717). *A Collection of Papers … Relating to the Principles of Natural Philosophy and
+  Religion.* London.
+- Lie, S. (1880). Theorie der Transformationsgruppen I. *Mathematische Annalen* 16, 441–528.
+- Lindemann, F. (1882). Ueber die Zahl π. *Mathematische Annalen* 20, 213–225.
+- Liouville, J. (1850). Extension au cas des trois dimensions de la question du tracé géographique. Note VI in
+  G. Monge, *Application de l'analyse à la géométrie*, 5th ed., Paris, 609–616.
+- Lopez et al. (2025). Performance study of the vibrating wire technique to determine longitudinal magnetic field
+  profile using scans to high wire harmonic. Data: Zenodo 10.5281/zenodo.15485044.
+- Machin, J. (1706), in W. Jones, *Synopsis palmariorum matheseos.* London.
+- Malmquist, F. (1926). Sur la détermination d'une classe de fonctions analytiques par leurs valeurs dans un ensemble
+  donné de points. *Comptes Rendus du Sixième Congrès des Mathématiciens Scandinaves* (Copenhagen, 1925), 253–259.
+- McCullagh, P. (1992). Conditional inference and Cauchy models. *Biometrika* 79, 247–259.
+- Mercator, G. (1569). *Nova et aucta orbis terrae descriptio ad usum navigantium emendate accommodata.* Duisburg.
+- Mikkola, S. and Tanikawa, K. (1999). Explicit symplectic algorithms for time-transformed Hamiltonians. *Celestial Mechanics and Dynamical Astronomy* 74, 287–295.
+- Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica.* London.
+- Niven, I. (1956). *Irrational Numbers.* Carus Mathematical Monographs 11. Mathematical Association of America.
+- Poincaré, H. (1902). *La Science et l'hypothèse.* Paris. (1908). *Science et méthode.* Paris.
+- Preto, M. and Tremaine, S. (1999). A class of symplectic integrators with adaptive time step for separable Hamiltonian systems. *The Astronomical Journal* 118, 2532–2541.
+- Qian, T. and Wang, Y.-B. (2011). Adaptive Fourier series, a variation of greedy algorithm. *Advances in
+  Computational Mathematics* 34, 279–293.
+- Rieger, D., Günzler, S. et al. (2023). Fano interference in microwave resonator measurements. Data: Zenodo
+  10.5281/zenodo.7767046.
+- Rodrigues, O. (1840). Des lois géométriques qui régissent les déplacements d'un système solide dans l'espace. *Journal de Mathématiques Pures et Appliquées* 5, 380–440.
+- Roy, W. (1785). An account of the measurement of a base on Hounslow-Heath. *Philosophical Transactions* 75, 385–480.
+- Secrest, N. J. et al. (2021). A test of the cosmological principle with quasars. *Astrophysical Journal Letters* 908,
+  L51.
+- Shepard, R. N. (1964). Circularity in judgments of relative pitch. *Journal of the Acoustical Society of America*
+  36(12), 2346–2353.
+- Snellius, W. (1617). *Eratosthenes Batavus.* Leiden.
+- Srinivasan, M. V., Zhang, S. W., Chahl, J. S., Barth, E. and Venkatesh, S. (2000). How honeybees make grazing
+  landings on flat surfaces. *Biological Cybernetics* 83(3), 171–183.
+- Staudt, K. G. C. von (1847). *Geometrie der Lage.* Nürnberg: Bauer und Raspe.
+- Stolfi, J. (1991). *Oriented Projective Geometry: A Framework for Geometric Computations.* Academic Press.
+- Stray, B., Lamb, A., Kaushik, A., Vovrosh, J., Rodgers, A., Winch, J., Hayati, F., Boddice, D., Stabrawa, A., Niggebaum, A., Langlois, M., Lien, Y.-H., Lellouch, S., Roshanmanesh, S., Ridley, K., de Villiers, G., Brown, G., Cross, T., Tuckwell, G., Faramarzi, A., Metje, N., Bongs, K. and Holynski, M. (2022). Quantum sensing for gravity cartography. *Nature* 602, 590–594.
+- Takenaka, S. (1925). On the orthogonal functions and a new formula of interpolation. *Japanese Journal of
+  Mathematics* 2, 129–145.
+- Tate, J. T. (1950). *Fourier Analysis in Number Fields and Hecke's Zeta-Functions.* Thesis, Princeton. In Cassels,
+  J. W. S. and Fröhlich, A. (eds.) (1967), *Algebraic Number Theory*, 305–347. London: Academic Press.
+- Thomas, L. H. (1926). The motion of the spinning electron. *Nature* 117, 514.
+- Tomita, A. and Chiao, R. Y. (1986). Observation of Berry's topological phase by use of an optical fiber. *Physical
+  Review Letters* 57, 937–940.
+- Trefethen, L. N. and Weideman, J. A. C. (2014). The exponentially convergent trapezoidal rule. *SIAM Review*
+  56(3), 385–458.
+- Trotter, H. F. (1959). On the product of semi-groups of operators. *Proceedings of the American Mathematical Society*
+  10, 545–551.
+- Uieda, L., Barbosa, V. C. F. and Braitenberg, C. (2016). Tesseroids: forward-modeling gravitational fields in
+  spherical coordinates. *Geophysics* 81(5), F41–F48.
+- Ulam, S. M. and von Neumann, J. (1947). On combination of stochastic and deterministic processes (abstract).
+  *Bulletin of the American Mathematical Society* 53(11), 1120.
+- Umeno, K. (1998). Exactly solvable chaos and addition theorems of elliptic functions (arXiv:chao-dyn/9704007, v3).
+- Van Oosterom, A. and Strackee, J. (1983). The solid angle of a plane triangle. *IEEE Transactions on Biomedical
+  Engineering* BME-30(2), 125–126.
+- Viète, F. (1593). *Variorum de rebus mathematicis responsorum liber VIII.* Tours.
+- Wallis, J. (1656). *Arithmetica infinitorum.* Oxford.
+- Wantzel, P. L. (1837). Recherches sur les moyens de reconnaître si un problème de géométrie peut se résoudre avec la
+  règle et le compas. *Journal de Mathématiques Pures et Appliquées* 2, 366–372.
+- Weihs, G., Jennewein, T., Simon, C., Weinfurter, H. and Zeilinger, A. (1998). Violation of Bell's inequality under
+  strict Einstein locality conditions. *Physical Review Letters* 81, 5039–5043.
+- Wigner, E. (1939). On unitary representations of the inhomogeneous Lorentz group. *Annals of Mathematics* 40(1),
+  149–204.
+- Wilbraham, H. (1848). On a certain periodic function. *Cambridge and Dublin Mathematical Journal* 3, 198–201.
+
+The entries were checked against Crossref and library catalogues on 3 November 2026; Malmquist (1926) is given as it is
+usually cited, Lie (1880), added 10 November, as `plans/srb-plan.md` cites it, and Buffon (1777), Cauchy (1841) and Crofton (1868),
+added 10 November: Crofton checked against the Royal Society's catalogue, Cauchy against a later reference list, and
+Buffon to the volume only; Niven (1956), de Moivre (1733), Wallis (1656) and the IAU's resolution (2015) as they are usually cited.
+
+- Arnold, B. C. and Brockett, P. L. (1992). On distributions whose component ratios are Cauchy. *The American Statistician*
+  46(1), 25–26.
+- Haar, A. (1933). Der Massbegriff in der Theorie der kontinuierlichen Gruppen. *Annals of Mathematics* 34(1), 147–169.
+- Parry, W. (1964). Intrinsic Markov chains. *Transactions of the American Mathematical Society* 112, 55–66.
+- Vicsek, T., Czirók, A., Ben-Jacob, E., Cohen, I. and Shochet, O. (1995). Novel type of phase transition in a system of
+  self-driven particles. *Physical Review Letters* 75(6), 1226–1229.
+- Whitehead, A. N. (1929). *Process and Reality*. Macmillan.
+- Wildberger, N. J. (2005). *Divine Proportions: Rational Trigonometry to Universal Geometry*. Wild Egg.
+
+*Added with the rewrite, 18 December 2026, as they are usually cited; the sources of the runs are in the physics paper and
+the plans.*

@@ -1999,3 +1999,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   canonical relation space in h and v (§7 two points, §8 near and far and the paint, §9 extents and amounts with the
   mountain, §10 in space, §11 which numbers belong to whom), about 8,400 words. Part III (other relation spaces) and
   the closing remain placeholders; the old live parts still stand for them.
+
+  18 Dec 2026, `papers/reads-and-writes.md` (Tom: "yes, proceed with part 3"): Part III written (§12 directions in
+  data, §13 spin, light and a pull, §14 the engines, §15 the cycle, measured, §16 the thesis met) and the closing
+  (classical and ours, open questions, code and data, references). The draft is whole, about 26,000 words. The old
+  live parts still stand until Tom retires them to pointers.
