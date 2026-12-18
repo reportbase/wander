@@ -1,0 +1,49 @@
+HTS run 1, 18 Dec 2026
+
+== The three norms
+N=   100 chord  cop: n=      3043  below/above/at 1 = 1521/1521/1  q1=0.333334 q3=3.000008  rel 2.54e-06 2.54e-06  KS=9.999e-03 KS*N=1.000  Var/mean 0.0037 0.1502 0.6835 0.6139
+N=   100 chord  all: n=      4950  below/above/at 1 = 2450/2450/50  q1=0.342106 q3=2.923071  rel 2.63e-02 2.56e-02  KS=9.999e-03 KS*N=1.000
+    chord coprime vs all KS=8.671e-03
+N=   100 arc    cop: n=      4771  below/above/at 1 = 2385/2385/1  q1=0.415384 q3=2.407412  rel 2.83e-03 2.82e-03  KS=6.430e-03 KS*N=0.643  Var/mean 0.0229 0.1746 0.7935 0.6827
+N=   100 arc    all: n=      7754  below/above/at 1 = 3842/3842/70  q1=0.420455 q3=2.378375  rel 1.51e-02 1.48e-02  KS=6.645e-03 KS*N=0.665
+    arc coprime vs all KS=6.213e-03
+N=   100 square cop: n=      6087  below/above/at 1 = 3043/3043/1  q1=0.500001 q3=2.000004  rel 1.91e-06 1.91e-06  KS=4.999e-03 KS*N=0.500  Var/mean 0.0010 0.0351 0.7050 0.7321
+N=   100 square all: n=     10000  below/above/at 1 = 4950/4950/100  q1=0.500001 q3=1.980003  rel 1.91e-06 1.00e-02  KS=5.000e-03 KS*N=0.500
+    square coprime vs all KS=5.049e-03
+  (0 s; arc values rechecked at 50 digits so far: 0)
+N=  1000 chord  cop: n=    304191  below/above/at 1 = 152095/152095/1  q1=0.333779 q3=2.995999  rel 1.34e-03 1.33e-03  KS=9.995e-04 KS*N=0.999  Var/mean 0.0004 0.0020 0.0291 1.2180
+N=  1000 chord  all: n=    499500  below/above/at 1 = 249500/249500/500  q1=0.334218 q3=2.991998  rel 2.65e-03 2.67e-03  KS=9.995e-04 KS*N=0.999
+    chord coprime vs all KS=9.614e-04
+N=  1000 arc    cop: n=    477443  below/above/at 1 = 238721/238721/1  q1=0.414216 q3=2.414198  rel 6.36e-06 6.36e-06  KS=6.371e-04 KS*N=0.637  Var/mean 0.0018 0.0112 0.0342 0.3456
+N=  1000 arc    all: n=    784387  below/above/at 1 = 391840/391840/707  q1=0.414815 q3=2.410714  rel 1.45e-03 1.45e-03  KS=6.445e-04 KS*N=0.645
+    arc coprime vs all KS=6.447e-04
+N=  1000 square cop: n=    608383  below/above/at 1 = 304191/304191/1  q1=0.500001 q3=2.000004  rel 1.91e-06 1.91e-06  KS=4.997e-04 KS*N=0.500  Var/mean 0.0003 0.0013 0.0084 0.1543
+N=  1000 square all: n=   1000000  below/above/at 1 = 499500/499500/1000  q1=0.500001 q3=1.997999  rel 1.91e-06 1.00e-03  KS=5.000e-04 KS*N=0.500
+    square coprime vs all KS=5.027e-04
+  (1 s; arc values rechecked at 50 digits so far: 0)
+N= 10000 chord  cop: n=  30397485  below/above/at 1 = 15198742/15198742/1  q1=0.333378 q3=2.999596  rel 1.35e-04 1.35e-04  KS=9.968e-05 KS*N=0.997  Var/mean 0.0001 0.0002 0.0006 0.0036
+N= 10000 chord  all: n=  49995000  below/above/at 1 = 24995000/24995000/5000  q1=0.333422 q3=2.999199  rel 2.67e-04 2.67e-04  KS=9.991e-05 KS*N=0.999
+    chord coprime vs all KS=9.931e-05
+N= 10000 arc    cop: n=  47746495  below/above/at 1 = 23873247/23873247/1  q1=0.414213 q3=2.414219  rel 2.12e-06 2.12e-06  KS=6.314e-05 KS*N=0.631  Var/mean 0.0001 0.0004 0.0014 0.0043
+N= 10000 arc    all: n=  78529763  below/above/at 1 = 39261346/39261346/7071  q1=0.414272 q3=2.413871  rel 1.42e-04 1.42e-04  KS=6.385e-05 KS*N=0.638
+    arc coprime vs all KS=6.373e-05
+N= 10000 square cop: n=  60794971  below/above/at 1 = 30397485/30397485/1  q1=0.500001 q3=2.000004  rel 1.91e-06 1.91e-06  KS=4.959e-05 KS*N=0.496  Var/mean 0.0000 0.0001 0.0002 0.0014
+N= 10000 square all: n= 100000000  below/above/at 1 = 49995000/49995000/10000  q1=0.500001 q3=1.999798  rel 1.91e-06 1.01e-04  KS=5.000e-05 KS*N=0.500
+    square coprime vs all KS=5.025e-05
+  (12 s; arc values rechecked at 50 digits so far: 4)
+
+== The exchange
+N=    10000 cop: n=      63869  below/above/at 1 = 31934/31934/1  q of ln s/ln N = -0.5685 +0.5685  KS to area law=8.519e-02  count/pred=1.00013  Var/mean 1132.587 710.217 313.597 113.039
+N=    10000 all: n=      93668  below/above/at 1 = 46784/46784/100  q of ln s/ln N = -0.5087 +0.5087  KS to area law=4.847e-02
+  (13 s)
+N=   100000 cop: n=     778581  below/above/at 1 = 389290/389290/1  q of ln s/ln N = -0.5556 +0.5556  KS to area law=7.226e-02  count/pred=0.99999  Var/mean 9336.559 6567.008 3059.230 1127.970
+N=   100000 all: n=    1166750  below/above/at 1 = 583217/583217/316  q of ln s/ln N = -0.5067 +0.5067  KS to area law=4.023e-02
+  (13 s)
+N=  1000000 cop: n=    9185685  below/above/at 1 = 4592842/4592842/1  q of ln s/ln N = -0.5467 +0.5467  KS to area law=6.280e-02  count/pred=1.00000  Var/mean 88435.368 60116.657 29640.476 11156.367
+N=  1000000 all: n=   13970034  below/above/at 1 = 6984517/6984517/1000  q of ln s/ln N = -0.5056 +0.5056  KS to area law=3.432e-02
+  (14 s)
+N= 10000000 cop: n=  105854997  below/above/at 1 = 52927498/52927498/1  q of ln s/ln N = -0.5401 +0.5401  KS to area law=5.574e-02  count/pred=1.00000  Var/mean 780584.540 550681.755 286345.175 109911.782
+N= 10000000 all: n=  162725364  below/above/at 1 = 81361101/81361101/3162  q of ln s/ln N = -0.5048 +0.5048  KS to area law=3.007e-02
+  (24 s)
+
+c in the two-term count: 0.78687; time 24 s

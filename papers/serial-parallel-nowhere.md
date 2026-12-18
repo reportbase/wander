@@ -9684,6 +9684,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   it falls. A quick unrecorded check at N ≈ 1,500 saw the three norms' quartiles first, declared in the plan; the
   exchange, the rates and the evenness are blind. Bands and the exchange's area quartiles in `runs/hts/bands.txt`. Not
   yet run.
+- **HTS run 1** (18 Dec 2026; Tom: "yes, run hts"). H1, H2, H3 and H6 held; H4 killed on its quartiles; H5 killed at one
+  point. Rational slopes in lowest terms, sized four ways: the sum, the Euclidean norm and the larger gave the sum
+  share, the Cauchy and the line (quartiles at N = 10⁴ within 1.4·10⁻⁴, the distance 1/N, lowest terms changing
+  nothing); the product gave no law, ln s spreading as ln N, its quartiles ±0.5685 to ±0.5401 against the area's ±0.446
+  to ±0.469 (killed; the area misplaces the lattice near the axes), its count within 10⁻⁵ of (6/π²) N ln N + 0.787 N,
+  its slots far from even (H6). The median exactly at the corner under all four at every N. H5: far more even than
+  chance except the sum at N = 10³, K = 1,024 (1.218 against 0.915). A reproduction (Peyre; Franel and Landau; Mertens);
+  the four heights as one fact not found in two searches. Account in *Reads and Writes* §15 ("The size sets the law");
+  record in the runs file, §71. The first attempt stopped on a script error before the exchange was counted and was
+  repeated whole.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
