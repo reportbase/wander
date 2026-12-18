@@ -10071,6 +10071,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   home and the corner (Niven). The cull's cost is fixed from K (R1658), Euclid's set by N. The four-folds table now says
   where the count falls on the map (R1687: the Cauchy never one of the laws a count tends to). One sentence to the same
   effect added to *Reads and Writes* §15. No number of the run changed; nothing above the plan's Runs line touched.
+- **ZNO plan written** (18 Dec 2026; Tom: "explore the read write hypothesis", then "yes, write the ZNO plan and run
+  it"; `plans/zno-plan.md`; no new rule). The exploration first: the central hypothesis (R1320) has one handle, TCK's,
+  and TCK's write adds an amount; the write the paper now means keeps a slot (R1664, R1679), and for that write the
+  limit clause was never tested. ZNO asks it on the hypothesis's own open case, a decay (R1435): a K = 2 write every
+  tick keeps *not yet gone* with Born's weight 1/(1 + s²), so the cycle reads a rate −ln P(h)/h that depends on its
+  tick. Predictions before any script: Z1 a turning pair (composition exact with no write; a slot kept each tick
+  freezes it, the loss halving with the tick); Z2 an amount added (the leapfrog, its invariant exact, error by 4 a
+  halving); Z3 the Cauchy map in energy the one for which the tick does not matter; Z4 a threshold and a cutoff
+  (short ticks h·ΔE², a plateau Γ − ln|Z|²/h, long ticks a power law, the window widening as the map nears the Cauchy);
+  Z5 the least tick, (π/2)·ħ/E; D1 a ¹⁷¹Yb⁺ pair's coherence as a floor on the keeping tick (Wang et al. 2021); D2
+  the Zeno and anti-Zeno experiment of Fischer, Gutiérrez-Medina and Raizen (2001) from its own uninterrupted curve,
+  P_int = P_free(h)ⁿ, nothing fitted. One model and two search summaries were seen and are declared. Under R1696: the
+  cycle put through a continuous stream, what a kept slot costs, on paint that is not Cauchy; a Lorentzian met is
+  paint (R1695).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
