@@ -779,6 +779,8 @@ corner. Two segments of data gave 0.414 and 2.414 to within 0.6%. The ratio of t
 gave a different fair weight, one with quartiles at 1/3 and 3, as the turn's sum share says it should. Which law
 appears depends on what is divided by what.
 
+*Erratum, 18 December 2026.* The ratio of the two detectors is not a direction. LIGO's two detectors are two instruments, each had alone: buckets, not h and v (R1692). Their ratio carries the turn's numbers because the ratio of two independent channels of equal spread is a Cauchy, as the ratio of two normals is; it shows the law, not a direction. The direction read as h and v itself is a galaxy's shape, e₁ against e₂ (ISO), and ground motion, north against east (SMN); see the physics paper §9 and `plans/ligo-audit.md`.
+
 **The shapes of three million galaxies.** A galaxy's shape has two parts, and their ratio is again a direction. The
 usual derivation of the Cauchy asks for the two parts to be normal. The stage asks only that the pair be even over the
 facings. KiDS's weak-lensing shapes gave the turn's quartiles to 0.6% on all five of its patches. Then the parts were

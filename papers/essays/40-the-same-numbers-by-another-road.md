@@ -75,6 +75,8 @@ ratio's quartiles came within 0.6% of the turn's, with the curvature per ln s pr
 make them independent while keeping each, moved the law 4–6% toward the sum share's, the law of a split of two totals, as predicted. The turn went with
 isotropy, not normality: Arnold and Brockett's theorem of 1992, found again from a standpoint.
 
+*Erratum, 18 December 2026.* The LIGO half of this is a ratio of two detectors, not a direction from two parts. LIGO's two detectors are two instruments, each had alone: buckets, not h and v (R1692). Their ratio carries the turn's numbers because the ratio of two independent channels of equal spread is a Cauchy, as the ratio of two normals is; it shows the law, not a direction. The direction read as h and v itself is a galaxy's shape, e₁ against e₂ (ISO), and ground motion, north against east (SMN); see the physics paper §9 and `plans/ligo-audit.md`.
+
 **Widths that add** (VGT). A spectral line broadened by collisions is a Lorentzian whose width is linear in pressure. The
 SHV reads this as the stage's one property that matters here: it is the one fair weight closed under adding scales, so
 independent fadings stack linearly in width. On CO₂ and CO lines the widths were linear through the origin to 1.2%. The

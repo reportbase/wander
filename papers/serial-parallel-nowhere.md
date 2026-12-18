@@ -9984,6 +9984,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   leftover that is the weight times the area (turn +, boost −, flat 0); additivity exact by tangent addition; a full turn
   about a point closes with no 2π; the angle route agrees to 10⁻⁴¹. Off doubled points a corner costs one root (−3√11
   at (1/3, 1/3)), never π. The single vantage finds the curve without V. Plan, runs file §74 and *Reads and Writes* §10.
+- **LIGO errata in the essays** (18 Dec 2026; Tom: "yes", to the LIGO audit's list). Essays 03, 07, 17, 33, 40 and 44 each gain a dated erratum after the passage that calls LIGO's L1/H1 a direction: the two detectors are buckets (R1692), their ratio a Cauchy as two normals' ratio is, and h and v is read in KiDS's shapes (ISO) and ground motion (SMN). Essay 43 already named the two detectors as buckets and needed none. `plans/ligo-audit.md`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

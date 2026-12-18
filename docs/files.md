@@ -1,5 +1,7 @@
 
 
+*LIGO errata (18 Dec 2026, Tom: "yes").* Essays 03, 07, 17, 33, 40 and 44 each gain a dated erratum: LIGO's L1/H1 is a ratio of buckets, not a direction, and h and v is read in KiDS and SMN. Essay 43 needed none. SPN "LIGO errata in the essays".
+
 *The LIGO audit (18 Dec 2026, Tom: "yes, do the LIGO audit").* `plans/ligo-audit.md` sorts every LIGO citation under R1692:
 - **A, stands:** LIGO used as a stream of slopes.
 - **B, moves to KiDS and SMN:** the claims that measured h and v carries the turn's weight.

@@ -17,6 +17,8 @@ time. Those sorted heat from paint. The cases here are older and more familiar, 
 what the one-length circle, the dual hemispherical vantage's drawing of the thumb's pointing, looks like once it is drawn on a page, a shore
 or a chart, where a second axis exists and can be stretched.
 
+*Erratum, 18 December 2026.* The first of those cases is a ratio, not a direction. LIGO's two detectors are two instruments, each had alone: buckets, not h and v (R1692). Their ratio carries the turn's numbers because the ratio of two independent channels of equal spread is a Cauchy, as the ratio of two normals is; it shows the law, not a direction. The direction read as h and v itself is a galaxy's shape, e₁ against e₂ (ISO), and ground motion, north against east (SMN); see the physics paper §9 and `plans/ligo-audit.md`.
+
 ---
 
 ## 1. The lighthouse

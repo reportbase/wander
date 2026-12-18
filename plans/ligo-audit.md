@@ -79,3 +79,5 @@ is a direction:
 - 44 (line 64).
 
 Essays 01, 11, 16, 41 and 42 use LIGO as a stream of slopes (A) and stand.
+
+**Errata added** (18 Dec 2026, Tom: "yes"): essays 03, 07, 17, 33, 40 and 44 each gain a dated erratum after the passage. Essay 43 already said the two detectors are buckets, so it needed none.
