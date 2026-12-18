@@ -32,3 +32,9 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
   that are not relation spaces; essays 44 and 45, §15 and their essays.html cards no longer call the product's
   logarithms a relation space (a cap on independent amounts, buckets with a lid); HTT run 3 withdrawn in its plan, below
   Runs; a note under CRV's Runs. SPN "R1692 carried into CRV and HTT".
+
+- **R1694, relation space and geometry** (18 Dec 2026, Tom: "so is shv relation space and geometry the dhv", then "yes,
+  record the ruling"): relation space is h and v; geometry is its completion (sizes, the circle at V = H, angles, totals,
+  π), not a relation space of its own; the single vantage reads relation space with the π-free part of geometry, the
+  double vantage completes it into geometry held whole, both splits at V = H; neither vantage *is* what it holds (R1642).
+  SPN R1694; a new line in CLAUDE.md and R1682's line reworded. *Reads and Writes* Part I not yet changed.
