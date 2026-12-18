@@ -1931,3 +1931,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1674, the two vantages in buckets (18 Dec 2026; Tom: "yes, record the ruling and update the papers and essays"):
   CLAUDE.md a first line under "The two vantages"; part 1 a paragraph after R1673's and a status row; the physics
   paper a paragraph after R1673's; essay 42 §7 a paragraph after R1673's; both summaries; SPN R-list.
+
+  18 Dec 2026, the V = H in the read wording pass (Tom: "do the wording pass on V = H in the read"): under R1674 the
+  read needs no V = H; part 1's "How the carried thumb becomes V = H" and essay 04's near-field sphere reworded so a
+  writer or the DHV declares it, CLAUDE.md's settled-view bullets pointed to R1674; account in SPN, "The V = H in the
+  read wording pass".

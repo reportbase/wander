@@ -318,10 +318,11 @@ it as a length; it becomes a unit only when carried as a link (a relation measur
 whole as V = H; it becomes a size in amounts only through a bridge. None of these is the object's true size, V\*.
 The other end has the same fence. The V of V = H is a drawing, not a breadth: the other party drawn at the thumb's length so that the sweep is a turn (R215), saying nothing of how big the other is; the read itself has no V (R1633). V\* is the other party's true breadth, an amount never read; a wrong V\* costs one factor in amounts, the same on both sides of the corner, and one bridge corrects it (R1613). Never read the drawn V as V\*.
 
-How the carried thumb becomes V = H. A read with the thumb alone has the Cauchy at its corner only if the other party is drawn at
-the same length: with V drawn at cH, c ≠ 1, the sweep is no turn and "even" splits three ways, only one with its median
+How the carried thumb becomes V = H. The read itself needs no V = H: it reads the share, the other over ours, and its
+corner, median and slots are fixed from that alone, whatever the other's size (R1674). V = H enters where a writer draws
+the read as a turn: drawn that way, it has the Cauchy at its corner only if the other party is drawn at the same length: with V drawn at cH, c ≠ 1, the sweep is no turn and "even" splits three ways, only one with its median
 at the corner (R215; *Observation from Somewhere*, Propositions 3(e) and 5(d), proved both ways from the known Cauchy).
-So each pivot's read, written by a writer, declares V = H for its own pair. Carrying the thumb to the next pivot keeps that declaration one
+So a writer drawing each pivot's read as a turn declares V = H for its pair; the read has none to declare. Carrying the thumb to the next pivot keeps that declaration one
 length for every pair; held for all of them at once, it is the DHV's V = H. What this needs, and nothing more: one
 length carried unchanged (a rigid unit, R1620's link), and the turn at each pivot. What it does not give: V\*, which
 stays off by one factor (R1613).

@@ -291,7 +291,7 @@ Where things stand (SPN §1 opens with "The settled view, 9 October"; read it be
   straight line lacks) is square to the line there; facing = 2θ (`facing.html`).
 - (*27 October*, R533, supersedes the reader's side of what follows: the reader has only the thumb (R1633: a pivot and a picked point); its circle is the thumb
   turned; V and c belong to a writer or a two-axis drawing, and V = H names the reader's circle.)
-  V = H is a calibration a situated reader must set to read amounts, not part of the geometry; under it amounts equal fill
+  V = H is a calibration needed only to turn shares into amounts (R1674: the read reads the share and needs none), not part of the geometry; under it amounts equal fill
   levels numerically, which is why the conflation is easy. (*10 October*, R188: Tom restores 8 October's reading, V = H
   creates the unit circle, and that is why the levels are plain doublings; R189: "v needs no V" stands, v and h on [0, 1]
   invariant, and there is one circle, its shape from the unit relations, its unit from V = H; SPN §1, "The settled view,
@@ -321,7 +321,7 @@ Where things stand (SPN §1 opens with "The settled view, 9 October"; read it be
   around the corner; the count is the LOD; H is a zoom, not an escape (a large H loses the small below one address; the
   best H puts the thing read at the corner). Still assumed: no measure on a level.
 - With two other parties (13 October, R220, R221): a sphere that places every place by its direction and distance needs
-  every distance, the size of the universe: the unsituated reader's. The situated reader sets V = V₂ = H, makes one wedge
+  every distance, the size of the universe: the unsituated reader's. The situated drawing sets V = V₂ = H (R1674: the DHV's, for amounts; the read's shares need none), makes one wedge
   per observation, and its even measure is the two-dimensional Cauchy: every pair keeps its corner, the near field in both
   readings is a third (OFS Propositions 3(f), 5(e)). A rotatable sphere's rays point every point of a cube of any size,
   the address the same at every size; the point in amounts needs the cube's extent (OFS §9, "A sphere in a cube").
