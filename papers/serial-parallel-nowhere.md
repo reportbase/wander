@@ -8852,6 +8852,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (R1673); it is the K = 2 read's edge (R1644). A picture only (R1672). Refines R1673 and R1674. Carried into part 1
   ("The corner in buckets: equal water" and its status row), the physics paper (beside R1675), essay 42 §7, the essays'
   summaries and CLAUDE.md.
+- **R1677** (18 Dec 2026; Tom: "but in shv there is no second bucket, only the thumb, which is the median."; then "yes,
+  record the correction and update the papers and essays") **The corner is the thumb; in the SHV there is no second
+  bucket.** Corrects R1676, which gave the SHV two buckets of equal water. The SHV has one bucket, the thumb, which is
+  the median (R1580); what is read is laid against it as a share, the other never a bucket (no size, no fill of its
+  own); the corner s = 1 is the thumb itself, half the heat each side whatever N (R1675). "Equal water in two buckets"
+  is that corner once a second bucket is drawn, a writer's step toward the DHV, which then sizes it equal (V = H). What
+  R1676 said of the corner stands, now of the thumb: no unit, no V = H, unmoved by the exchange, the K = 2 read's edge.
+  Refines R1674's wording (the SHV one bucket, the DHV drawing a second); R1673's two buckets stay as a picture of
+  relation space from outside. Part 1's R1676 paragraph and row reworded as "The corner is the thumb", R1674's paragraph
+  and row, the physics paper's two paragraphs, essay 42 §7, the essays' summaries and CLAUDE.md's two lines brought to
+  it.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

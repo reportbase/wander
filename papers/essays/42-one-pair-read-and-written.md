@@ -243,13 +243,13 @@ against the other. The buckets are a picture too, the best so far because they s
 
 Tom set the two vantages in the buckets. "let's say the total amount of water is N.   we only have two buckets. we
 declare bucket 1 to be our bucket, and it has the size of our thumb.    dhv says the second bucket is the size of the
-first bucket., even though the total amount of water in unknown." The single vantage never asks how big the second
-bucket is. It looks only at how full ours is against the other: less, the same, more, without end. Half of what it can
-hold falls where the other has less than ours, half where it has more, and the line between is where they hold the same;
-none of that cares how much water there is. The double vantage wants the whole, so it says the second bucket is the same
-size as ours. Now there is a total, a middle, a circle, a mean, and π; and if the water was more than two thumbs' worth,
+first bucket., even though the total amount of water in unknown." For the single vantage there is no second bucket,
+only its own, the thumb. It looks only at how whatever it reads stands against the thumb: less, the same, more, without
+end. Half of what it can hold falls below the thumb, half above, and the line between is the thumb itself; none of that
+cares how much water there is. The double vantage wants the whole, so it draws a second bucket and says it is
+the same size as ours. Now there is a total, a middle, a circle, a mean, and π; and if the water was more than two thumbs' worth,
 every amount it gives is off by the same factor, until something from outside tells it the true size. Neither is free of
-a guess: one guesses its own bucket is the middle, the other that the second bucket matches it (R1674).
+a guess: one guesses its own bucket is the middle, the other that a second bucket matches it (R1674).
 
 Then Tom put the point in one line: "the geometry that creates is a cauchy destiny heat map.  which allows the read to
 be throttled to readers capacity, named K"; and, "yes.   point is N is never read, only  k." However much water there
@@ -259,10 +259,11 @@ there is never comes into the read at all. It comes in only by counting what was
 declaring it (R1675).
 
 And the corner, Tom said, is easy to picture in the buckets: "the corner is easy to visualize as buckets, it's and they
-have the same amount of water." Equal water, not equal buckets. The two halves need no size for either bucket, so the
-single vantage has the corner with nothing declared; it is the double vantage that says the buckets are the same size.
-Swap which bucket is ours and the corner stays where it is. Half of what a read holds falls where the other has less,
-half where it has more, and "which has more" is the one question a fold answers (R1676).
+have the same amount of water." Then he took the second bucket away: "but in shv there is no second bucket, only the
+thumb, which is the median." The single vantage has one bucket and nothing to compare it with but what it reads, so its
+middle is the thumb itself: half of what a read holds falls below it, half above, and "below or above" is the one
+question a fold answers. Two buckets with the same water is that middle once someone draws a second bucket, which is
+already a step toward the double vantage; the single vantage never needs it (R1677).
 
 How are the folds put together? Tom asked to see it: "Can we show how to create a bytes as a synthesis of reads,
 similar to parallax" (BYS). There are two ways, and the first is parallax's: move the standpoint between reads. The

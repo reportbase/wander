@@ -2780,16 +2780,17 @@ bridge, the physics this paper tests; they are not the relation, and reading the
 picture is two buckets whose fills sum to 1, the chord h + v = 1, home and horizon both reached, the weight greatest at
 equal fill; a picture only.
 
-The two vantages in buckets (R1674). With the water N unknown and our bucket the thumb's size, the SHV reads the share
-alone, other over ours, every value held in K slots, half the heat each side of the corner whatever N; the DHV declares
-the second bucket equal to the first, V = H, to get a whole: a total, scale, a mean and π, every amount off by V*/H
+The two vantages in buckets (R1674). With the water N unknown, the SHV has one bucket, the thumb, and reads the share
+alone, other over ours, every value held in K slots, half the heat each side of the corner whatever N; the DHV draws
+a second bucket and declares it equal to the first, V = H, to get a whole: a total, scale, a mean and π, every amount off by V*/H
 until a bridge. That is the K geometry and N geometry of §13.1 in one picture, and it says where V = H enters: only
 where shares are turned into amounts, which is where this paper's bridges are needed.
 
-The corner in buckets (R1676). The corner is equal water in the two buckets: a ratio of 1, no unit, asking neither
-bucket's size, so it needs no V = H and no bridge; equal buckets is the DHV's declaration, equal water the corner. Every
-corner in this paper (a pair's equal share, the median of a ratio, the K = 2 read's edge) is equal water for some named
-pair of parties, and none of them carries an amount until a bridge is named.
+The corner is the thumb (R1677). In the SHV there is no second bucket, only the thumb, which is the median: the
+corner s = 1 is the thumb itself, no unit, no V = H, no bridge; "equal water in two buckets" is that corner once a
+second bucket is drawn, a step toward the DHV. Every corner in this paper (a pair's equal share, the median of a ratio,
+the K = 2 read's edge) is a thumb for some named pair of parties, and none of them carries an amount until a bridge is
+named.
 
 Throttled to K (R1675). The heat map holds the whole sweep in K slots of equal heat, home to the horizon, so the read
 is throttled to K, not truncated; N is never read, only K. Every number in this paper that needs N, a total, a mean, a
