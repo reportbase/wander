@@ -2017,3 +2017,6 @@ tested on measured data or exact mathematics; pages and engine work only where t
 
   18 Dec 2026, `runs/hts/hts.py`, `run1.txt` (Tom: "yes, run hts"): HTS run 1, 24 s; H1, H2, H3, H6 held, H4 killed on
   the product's quartiles, H5 at one point. Account in *Reads and Writes* §15, "The size sets the law"; runs file §71.
+
+  18 Dec 2026, `plans/hts-plan.md` (Tom: "yes"): HTS run 2 planned below the Runs line, the product's quartiles from
+  Dirichlet's hyperbola method with Möbius, blind at N = 3·10⁷ and 10⁸; to run as `runs/hts/hts2.py`.

@@ -9694,6 +9694,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the four heights as one fact not found in two searches. Account in *Reads and Writes* §15 ("The size sets the law");
   record in the runs file, §71. The first attempt stopped on a script error before the exchange was counted and was
   repeated whole.
+- **HTS run 2 planned** (18 Dec 2026; Tom: "yes"). Below the Runs line of `plans/hts-plan.md`: after run 1 killed the
+  product's area quartiles, Dirichlet's hyperbola method with Möbius gives ±(½ + c₁/ln N) for coprime pairs, c₁ = γ − ½
+  − ζ′(2)/ζ(2) = 0.647177, and ±(½ + (γ − ½)/ln N) for all pairs, matching run 1 but found after it was seen; run 2
+  tests it blind at N = 3·10⁷ and 10⁸ (H7 to H10, tolerance 5·10⁻⁴ on quartiles, 10⁻⁴ on counts). Not yet run.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
