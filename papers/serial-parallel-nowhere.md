@@ -8942,6 +8942,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (part 1 holds the core ideas and stands where part 2 conflicts) carries over as Part I standing where a later part
   conflicts. Links from the pages were moved: `essays.html` and `boost-sky.html` to the new file (boost-sky's §2 to §7),
   `demos.html`'s §2 to the record.
+- **R1684** (18 Dec 2026; Tom: "don't say everything that exists has a relation space.    say the relation space is what
+  is read.  it is the set of all possible ways two realtions stand relative to each other."). The relation space is what
+  is read: the set of all possible ways two relations stand relative to each other. Retires R1679's and R1672's "whatever
+  exists has a relation space" (and "nothing exists without one"), which made a claim about existence; the series'
+  claim is about the read. What stays: a thing is a write (R1679); a bit picked implies its two ends and every way they
+  stand, the next read (R1645); the echoes of Leibniz, Kant and Rovelli. Reworded the same day in *Reads and Writes*
+  (the opening and §1), the physics paper, essays 42 and 43, the README, `essays.html` and CLAUDE.md; dated records and
+  quoted titles left as they stand.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

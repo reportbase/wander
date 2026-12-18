@@ -1641,6 +1641,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
   must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
   next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- R1684 (18 Dec 2026; Tom: "don't say everything that exists has a relation space.    say the relation space is what is
+  read.  it is the set of all possible ways two realtions stand relative to each other."): "whatever exists has a relation
+  space" reworded to "the relation space is what is read" in *Reads and Writes* (the opening and §1, retitled "The relation
+  space is what is read"), the physics paper, essays 42 and 43, the README, `essays.html` and CLAUDE.md. SPN "R1684".
 - `plans/information-theory.md` (17 Dec 2026; Tom: "lets focus on the information theory", "proceed as suggested"): a
   working note, no code. Part B, the write as erasure: the cycle's steps in Landauer's and Bennett's terms, the n-pass
   identity for what the record holds beyond the state, the Cauchy's record incompressible, what stays open. Part A, one

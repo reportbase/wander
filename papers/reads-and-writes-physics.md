@@ -2767,15 +2767,15 @@ circle the candidate lies, and the candidate moves by the votes. That is the lea
 from the least-squares one. Against real field stars, whose circles crowd at their own centre on the sky, it holds at a
 tenth of the sample (0.74° against the least-squares point's 17.65°) and gives way at a quarter.
 
-A thing is a write; whatever exists has a relation space (R1679). A relation space is two points and every way they
+A thing is a write; the relation space is what is read (R1679, R1684). A relation space is two points and every way they
 relate, continuous and read; a thing is a write, discrete, the smallest one bit, and the record of writes is what this
-paper's counts, means, masses and places come from. No thing reads. Whatever exists has a relation space, since a bit
-picked implies its two ends and every way they relate (R1645); what was called a facing is that relation space.
+paper's counts, means, masses and places come from. No thing reads. The relation space is the set of all possible ways two relations stand relative to each other; a bit
+picked implies its two ends and every way they stand, the next read (R1645); what was called a facing is that relation space.
 
 Relation space comes first (R1672, R1679). What the papers describe is relation space, and their pictures are human
 aids. Its geometry is universal, free to every actor and play, and logically prior to any physics: each play in this
-paper, light, mass, a spin's state, a star's parallax, is laid on a stage already there. The premise is that whatever
-exists has a relation space; the classical echoes are Leibniz, Kant and Rovelli.
+paper, light, mass, a spin's state, a star's parallax, is laid on a stage already there. The premise is that what is
+read is a relation space; the classical echoes are Leibniz, Kant and Rovelli.
 
 Relation space, not lengths or volume (R1673). The relation space is how two things are related, its sweep every
 possible way they relate, and the stage's geometry follows from that sweep. H and V are amounts placed on it by a

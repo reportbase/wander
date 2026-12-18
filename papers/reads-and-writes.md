@@ -14,7 +14,7 @@ the closing. The old files are pointers since the same day (R1683), their text k
 
 ## Opening
 
-This paper is about two acts, a read and a write, and the one thing both act on: a relation space.
+This paper is about two acts, a read and a write, and the one thing both act on: a relation space, which is what is read.
 
 A **relation space** is relation a and relation b and every way they can stand, from all a to all b, given at once
 (§1). It is prior to geometry (R1682). Geometry is its first and clearest case: two points, the directions between them,
@@ -89,11 +89,12 @@ only how a stands to b. A relation is never negative, and its two parts are its 
 - *A facing apart from it.* What the series long called a facing is the relation space itself (R1679). The word is kept
   only where the double vantage names its quarter turn (R1637, §6).
 
-**Whatever exists has a relation space.** A thing is a write (§4); a write leaves a bit, which of two ends; and two ends
-named are a relation space, every way they relate, which is the next read (R1645, R1679). So nothing exists without one.
-The premise of the series is this, in its plainest form; the classical echoes are Leibniz's space as relations, Kant's space
-given before experience and Rovelli's relational quantum mechanics (R1672). What the series adds is that one specific
-structure follows from two relations alone and is the same for every pair.
+**The relation space is what is read.** It is the set of all possible ways two relations stand relative to each other
+(R1684). A thing is a write (§4); a write leaves a bit, which of two ends; and two ends named are a relation space, every
+way they stand, which is the next read (R1645, R1679). The premise of the series is this, in its plainest form: what a read
+holds is a relation space; the classical echoes are Leibniz's space as relations, Kant's space given before experience and
+Rovelli's relational quantum mechanics (R1672). What the series adds is that one specific structure follows from two
+relations alone and is the same for every pair.
 
 **Prior to geometry.** Nothing above mentions a point, a direction, a plane or an angle. Geometry is the relation space
 whose two parties are directions from a point, written h and v; it is where the structure was first seen and is the
