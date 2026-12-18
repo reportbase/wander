@@ -1992,4 +1992,9 @@ outside the plan.
 - A reproduction (Peyre 1995; Piltz 1881). The reading: in three parties as in two, the median is the relation
   space's and the law the declared size's; under these norms a pair read alone carries the law of the pair in the whole;
   where there is no total, the parties share one logarithmic budget and the third changes the pair.
-
+- Run 2 (18 Dec 2026, Tom: "run htt run 2"): **H8 to H11 held.** The principle read from run 1, that under the product
+  the logarithms are even on a simplex whose total is the budget making the count its leading term, ln N + 3γ − 1 (in 2D
+  it gives HTS run 2's formulas exactly), with lowest terms through the Möbius sum, tested blind at N = 3·10⁸ and 10⁹
+  (2.3·10¹¹ triples): the pair's quartile 0.303594 and 0.302981 against 0.303872 and 0.303234 (all), 0.309671 and
+  0.308771 against 0.309941 and 0.309020 (primitive), each about 2.5·10⁻⁴ below and shrinking; the linear form 1.5·10⁻³
+  off for primitive; counts within 4·10⁻⁷ of Piltz.

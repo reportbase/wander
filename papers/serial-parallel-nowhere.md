@@ -9738,6 +9738,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   −3.2·10⁻⁴ at 10⁸ (calibration, read). Blind at N = 3·10⁸ and 10⁹: H8 (all triples within 4·10⁻⁴ of q₀(1 + (3γ − 1)/L),
   below it, the misfit shrinking), H9 (primitive within 4·10⁻⁴ of the mixture), H10 (primitive more than 10⁻³ below the
   linear form), H11 (counts against Piltz).
+- **HTT run 2** (18 Dec 2026; Tom: "run htt run 2"): `runs/htt/htt2.py`, `run2.txt`. H8 to H11 held, blind at N = 3·10⁸
+  and 10⁹ (2.3·10¹¹ triples at 10⁹). Under the product the three logarithms are even on a simplex whose total is the
+  budget that makes Piltz's count its leading term, ln N + 3γ − 1, and lowest terms enter through the Möbius sum whole:
+  the pair's quartile of ln(b/a)/ln N 0.302981 against 0.303234 (all), 0.308771 against 0.309020 (primitive) at 10⁹,
+  each about 2.5·10⁻⁴ below and shrinking; the single-shift form 1.5·10⁻³ off for primitive; counts within 4·10⁻⁷. The
+  principle was read from run 1 and gives HTS run 2's 2D formulas exactly; the median of ln a stays outside it (0.276 at
+  10⁹), held down by the axis rows. A first launch was stopped unread.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

@@ -1278,7 +1278,7 @@ In three parties (HTT) the same holds: the six orderings of (a, b, c) are equal 
 length and the larger each pair keeps its two-party law, while statistics of all three part the norms at values fixed
 beforehand (the cone a² ≥ b² + c² holds 1 − ln 2, 1 − 1/√2 and π/12 of the triples, within 2.7·10⁻⁴ at N = 400); under
 the product, with no total, the three logarithms share one budget and the pair's scaled quartile falls from ½ to 1 −
-1/√2, approached as 0.304 at N = 10⁸. A pair read alone carries the law of the pair in the whole where a total is
+1/√2, approached as 0.303 at N = 10⁹, its first-order term the count's (an even simplex of total ln N + 3γ − 1, held blind). A pair read alone carries the law of the pair in the whole where a total is
 declared, and not where none is.
 
 ## 16. The thesis met
