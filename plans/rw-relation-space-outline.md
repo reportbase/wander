@@ -19,7 +19,7 @@ and `papers/reads-and-writes-part-2.md` stay as they are and stand (R1638 and R1
 **Step 2, this note.** The new paper's order, a map from every section of the records to its place (or why it is left
 out), a checklist of what must survive, and the points for Tom.
 
-**Step 3, begun 18 Dec** (Tom: "yes, proceed with part 1", taking O1–O5 as proposed): the opening and Part I (§1–§6) written into `papers/reads-and-writes.md`, 6,360 words, a and b throughout; Part I's share of the checklist (BIT, CBU runs 2–7, CNS, SWD, OCT, BTL runs 1–5, HPX, FWD, ISO, BYS, FRM; 0.0310378, 5.15, 0.234, 8/π², 1.022) found in it by a scripted search. Parts II and III to come.
+**Step 3, begun 18 Dec** (Tom: "yes, proceed with part 1", taking O1–O5 as proposed): the opening and Part I (§1–§6) written into `papers/reads-and-writes.md`, 6,360 words, a and b throughout; Part I's share of the checklist (BIT, CBU runs 2–7, CNS, SWD, OCT, BTL runs 1–5, HPX, FWD, ISO, BYS, FRM; 0.0310378, 5.15, 0.234, 8/π², 1.022) found in it by a scripted search. Parts II and III to come. Part II (§7–§11, geometry in h and v) written the same day (Tom: "yes, proceed with part 2"), about 8,400 words, from three fact sheets of the records' §0–§10; its share of the checklist found in it by a scripted search (listed in SPN). Part III and the closing to come.
 
 **Step 3, as planned.** The new paper written into `papers/reads-and-writes.md`, a part at a time, each a PR; when it is
 whole the two live files are retired to pointers, and CLAUDE.md's "Where things go" lines are rewritten for it.
