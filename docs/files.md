@@ -1981,3 +1981,10 @@ tested on measured data or exact mathematics; pages and engine work only where t
   examples"): the definition of a relation space after R1672–R1681, with a table of examples and near misses; listed
   in the essays' README and `essays.html`; SPN records it, and reads Tom's "internal documents" as closing the acronym
   pass.
+
+  18 Dec 2026, R1682 (Tom: "really what this means is that relation space is prior to geometry"): relation space is
+  prior to geometry; h and v its canonical example. *Reads and Writes* to be rewritten from relation space: both parts
+  frozen in `papers/archive/rw/` as `readers-and-writers-record-2.md` and `reads-and-writes-part-2-record-2.md` (never
+  edited), the live parts standing until the new draft is whole; the outline, the map from every record section, the
+  survival checklist and points O1–O5 in `plans/rw-relation-space-outline.md`; the new paper to be `papers/reads-and-
+  writes.md`. Ruling in SPN; CLAUDE.md's line at the top of the first group.

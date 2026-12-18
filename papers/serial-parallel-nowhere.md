@@ -8919,6 +8919,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and CLAUDE.md; Tom's bucket quotes stay in SPN and in the R1673, R1679 quotations, as record. The demotion of the
   acronyms SHV and DHV, asked in the same exchange, is not yet carried: its scope (the definitions and a rule, or a full
   pass) is open.
+- **R1682** (18 Dec 2026; Tom: "this was very important insight.   h and v are the conocal example but the read is about
+  relation space"; then "good time to archive the paper and rewrite it completely."; then "really what this means is
+  that relation space is prior to geometry"; then "yes.   proceed.") **Relation space is prior to geometry.** The order
+  is relation space, geometry, physics. The read is about relation space, relation a and relation b (R1681); h and v,
+  directions from a point, are its canonical example, the one the series first worked out, not its definition. The heat,
+  the corner, the exchange, the K slots and the bit belong to the relation space and are stated in a and b; geometry is
+  the first relation space, where points, the plane, the circle, the angle and π come in; physics is further relation
+  spaces (a direction's two components, a spin's amplitudes, a pull's payload) read the same way, not analogies to h and
+  v. Refines R1672 (one structure, geometry its first instance), R1669 (relation space, not geometry, is what is free
+  for everything), R1631 and R1156 ("take any point, pick another" is geometry's way in), R1600 (π is geometry's and the
+  declared totals', not the relation space's). *Reads and Writes* is to be rewritten in this order: both parts frozen as
+  `papers/archive/rw/readers-and-writers-record-2.md` (sha256 566716c9…) and `reads-and-writes-part-2-record-2.md`
+  (dca117b4…), standing until the new draft is whole; the outline, map, survival checklist and points O1–O5 for Tom in
+  `plans/rw-relation-space-outline.md`; the new paper to be `papers/reads-and-writes.md`. The physics paper stays.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
