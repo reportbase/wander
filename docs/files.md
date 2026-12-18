@@ -44,3 +44,8 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
   examples are h and v in different stuff, with buckets, boosts and shears listed as not relation spaces; Part II is
   "Geometry, h and v completed", Part III "h and v in other stuff". Part I rewrapped at 120, words otherwise unchanged.
   SPN "Part I brought into line with R1692 to R1694".
+
+- **Essay 43 rewritten** (18 Dec 2026, Tom: "yes, rewrite essay 43"): `papers/essays/43-relation-spaces.md` is now
+  "Relation space: what it is, with examples", following R1692 to R1694 (one relation space, h and v in different
+  stuff, buckets and boost or shear pairs not relation spaces, geometry its completion); the essays.html card follows.
+  SPN "Essay 43 rewritten".
