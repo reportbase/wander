@@ -307,16 +307,16 @@ distance in thumbs; the folds give a place among K slots, how finely the raisin 
 
 And Tom again: "Dhv is a synthesis of reads as well,. Writes are just another kind of synthesis" (R1667). The DHV was
 always called a synthesis of reads; the write is one too, of another kind. The baker's list of halves stops at K, the
-raisin found to one slot in K, with no length and no total in it: K geometry. The DHV joins every fold of every slab
-into one loaf held whole, with V = H declared, and has the mean, the totals and the places: N geometry. One fold is
+raisin found to one slot in K, with no length and no total in it: the K relation space. The DHV joins every fold of every slab
+into one loaf held whole, with V = H declared, and has the mean, the totals and the places: the N relation space. One fold is
 neither; it is only the fold. So the open guess earlier in this section, that a word might be held as the DHV holds a
 whole, was right in kind and not in extent.
 
-Then the two vantages fall into place. Tom: "so it's really k geometry vs n geometry" (R1658). The read is K geometry:
+Then the two vantages fall into place. Tom: "so it's really k geometry vs n geometry" (R1658). The read is the K relation space:
 everything from the capacity alone, the same whether ten things lie out there or no end of them; it has the median,
-the corner, ratios and the bit, and no total, mean, scale or place. The DHV is N geometry: it needs the whole,
+the corner, ratios and the bit, and no total, mean, scale or place. The DHV is the N relation space: it needs the whole,
 counted, or declared with π where the count has no end, and has the mean, scale, places and mass. The world's record
-of writes, a bit each, counted, is N geometry. The two reach one number where it needs neither a chart nor the whole,
+of writes, a bit each, counted, is the N relation space. The two reach one number where it needs neither a chart nor the whole,
 and part where it needs the whole. The contrast is not small against large: Hill's estimator of a tail keeps a fixed
 top k too, and raced against six running sums a writer carries over the beam's pivots it matched them with about 256
 values stored and beat them with more (HLR). It is fixed from K alone, with no total, against needing the whole. And

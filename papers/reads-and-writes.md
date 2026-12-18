@@ -374,10 +374,10 @@ How a and b stand never asks a size, so V = H enters only where the relation is 
 clean: each rests on a declaration, the thumb as median or V = H. Only a completed shape held whole, both sizes and N known,
 declares nothing (R1578).
 
-**K geometry and N geometry.** The single vantage is **K geometry**: everything from K, set after the thumb, alone; N never
+**K and N relation spaces.** The single vantage is the **K relation space**: everything from K, set after the thumb, alone; N never
 enters; the cost is the same whatever N; it has the median, the corner, ratios and the bit, and no total, mean, scale or
-place. The double vantage is **N geometry**: the whole, counted or declared (V = H, with π where N is endless); it has the
-mean, scale, places and mass, at a cost that grows with N or is paid once as a declaration (R1658). The read is K geometry,
+place. The double vantage is the **N relation space**: the whole, counted or declared (V = H, with π where N is endless); it has the
+mean, scale, places and mass, at a cost that grows with N or is paid once as a declaration (R1658). The read is the K relation space,
 the record of writes N. The contrast is "fixed from K alone, no total" against "needs the whole", never small against large.
 The separation is what is new in the series as an assembly, resting on searches already made, and it is a framing, not a
 new number (R1666).
@@ -1330,7 +1330,7 @@ boost; RAP), the dial in integers (GPD to TRC), cosmic rays (AUG, CRS, XTL). *Qu
 middle on the line and the sphere (SHX, SHS), a flock's order (VSK), a rate against a total (R1597), how much of V is counted
 (R1608), the far field's estimate (R1609); and every interval below. *Readings*: TNS, SHF, QFC, quantum's weirdness (16
 paradoxes classed blind, about 7 dissolving, 6 numbers no framing touches; QCL). *A different number for the same question*:
-empty, four candidates searched and found stated. Under the kinds lies K geometry against N geometry (R1658, R1666), a
+empty, four candidates searched and found stated. Under the kinds lies the K relation space against the N relation space (R1658, R1666), a
 framing, not a number.
 
 **The double vantage's flaws** (R1625). No number it gives for a question the read also answers has come out wrong; its
@@ -1361,7 +1361,7 @@ Where the errors are honest and the sample clean the carried route matched or wo
 0.722), DSV's clean members, OCB's six open clusters (the prior 73.9% to 78.8% against the read's 67.7% to 71.3%), the bit's
 price in AUG, CRS and XTL. GCP and OCB are the cleanest pair: the read held 67% to 71% in halo and disc alike, while the prior
 ran from 7% to 79% by where its length lay. Each win is classical in theory (Neyman, Huber, Boscovich); the series' part is
-that the three conditions follow from one thing, K geometry against N geometry.
+that the three conditions follow from one thing, the K relation space against the N relation space.
 
 **What stays a reading.** What sets K for a thing (R1659): shot noise was reproduced (KMS, Fermi GBM, entropy within 0.014
 bits of the binomial's, K_eff = √(πen/2) to 0.71%), and a Fabry–Pérot cavity's finesse is K, transmission the heat in
@@ -1383,8 +1383,8 @@ place where the numbers differ and the data choose, or a derivation measurably s
 **Classical, and ours.** The mathematics and physics are classical throughout unless marked (R1530). The Cauchy is a large
 body of work (R1650): its failed mean and its median (Poisson 1824; Cauchy and Bienaymé 1853), its Möbius side (Knight 1976;
 Letac 1977; McCullagh 1992, 1996), the lighthouse, harmonic measure. What is ours is the framing, and first the assembly:
-relation space prior to geometry (R1682), read and write as the two acts on it, the Cauchy as the stage, K geometry against N
-geometry (R1658, R1666). One physical prediction is registered, Ω_m = 1/π, its derivation not accepted: 0.3183 against Planck's 0.3153 ± 0.0073 (0.4σ) and DESI DR2's 0.2975 ± 0.0086 (2.4σ below), to
+relation space prior to geometry (R1682), read and write as the two acts on it, the Cauchy as the stage, the K relation space against the N
+relation space (R1658, R1666). One physical prediction is registered, Ω_m = 1/π, its derivation not accepted: 0.3183 against Planck's 0.3153 ± 0.0073 (0.4σ) and DESI DR2's 0.2975 ± 0.0086 (2.4σ below), to
 be killed if more than 3σ off on DESI's five-year data with Euclid and Roman (physics §12.2). Small results not found in
 print, each from one snippet-depth search and so unconfirmed: K ≈ 4.807·N where a row of masses parts from its smear (ACT);
 the law of ln ρ symmetric about ln c (PRX); the linear term ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS); the
