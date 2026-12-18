@@ -1,5 +1,7 @@
 
 
+*BKT in the papers (18 Dec 2026, Tom: "yes, write it into the papers").* *Reads and Writes* §12: "Buckets, and one turn seen twice", "find the z" at four passes and one predicted failure found, the open item removed. Physics paper §9: the BKT account; BKT in the open list and Code and data. SPN "BKT in the papers".
+
 *BKT run 1 (18 Dec 2026, Tom: "run BKT").* `runs/bkt/bkt.py`, `run1.txt`, `run1-sha256.txt`; the account under `plans/bkt-plan.md`'s Runs. Not killed: K1 over M2 at one station is the ratio of independent sines, not the Cauchy; M2 at two stations is the Cauchy at the z named from 2024. SPN "BKT run 1".
 
 *EUC run 1 (18 Dec 2026, Tom: "yes, write the EUC plan and run it").* `runs/euc/euc.py` (integers, fractions, numpy, mpmath; 19 s), `run1.txt`; the account under `plans/euc-plan.md`'s Runs. Nothing killed: Euclid's fold ends on every fraction with the kept bits the fraction, is carried to the doubling by Minkowski's ?, keeps ds/s (no total), has fair bits only under a law with no density, and is the chord's fold with its factor 2 taken out. *Reads and Writes* §15 gains "The fold that ends on a fraction", §11 a clause, §3 the closed form of BIT's limit, (4G/π − ln π)/ln 2, and eight references; the runs file §75; `plans/information-theory.md` Layer 1's row. SPN "EUC run 1".
