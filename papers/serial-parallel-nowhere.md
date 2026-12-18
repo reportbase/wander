@@ -9010,6 +9010,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   oscillation's height and rate, amplitudes, polarization, a free particle's place and momentum are relation spaces; two
   isotopes, parent and daughter, two pools, two alleles, two detectors (LIGO's H1 and L1) are buckets. KDT run 1 read two
   relation spaces (the tide, the GPS place and rate) and one pair of buckets (the caesium).
+- **R1690** (18 Dec 2026). Tom, after R1689 and the Cayley–Klein reading: "think about it, that's were curved space comes from", then "the relation itself creates the curve". Note and checks: `plans/crv-plan.md`.
+  - **The ruling.** An anchored pair's shares compose as s ⊕ t = (s + t)/(1 − κst), with one constant κ fixed by the trade: a turn κ > 0, a shear κ = 0, a boost κ < 0. The denominator is the curve, and it belongs to the relation, not to a space the relation sits in. The curvature of space is a reading of how its relations compose, which puts curvature at R1682's first step. Buckets, each had alone, add and carry no curve.
+  - **What follows.** The weight the composition keeps, 1/(1 + κs²), is the curve's own measure: the Cauchy at κ = 1. The corner tells the sign:
+    - turn: the corner doubles to the horizon (the handover);
+    - boost: the corner is fixed and is the horizon (c added to c is c; the light cone);
+    - shear: there is no corner.
+  - **Flat.** Flat is the limit κ → 0, where the relation has no corner and no scale. Anchoring makes a curve possible but does not force one (a free particle's place and momentum are anchored and flat).
+  - **Curvature at points.** Riemann's curvature is one κ per pair of directions at a point, that is, one per relation space per pivot. At a pivot the directions always turn (the stage, R1636). Curvature lives in how pivots compose (links carried, parallax, writes), and a loop's leftover turn is κ times its area.
+  - **The read.** The read's tangent addition is κ = 1 with the thumb as radius: the slope chart is the circle's gnomonic chart.
+  - **Status.** A reproduction (Riemann 1854, Beltrami 1865, Cayley 1859, Klein 1871, Girard and Gauss, Varićak 1910, Yaglom); the reading is ours. Mass setting κ place by place, as in general relativity, is "a way to think about gravity" (R1184), not new physics.
+- **CRV runs 1 and 2** (18 Dec 2026, `runs/crv/`). Run 1 killed prediction 1 at the sphere's chart, on the script's form: tan((d + β)/R) was left unexpanded. Run 2 checked the same identity, written as d/R + β/R, and passed it symbolically and to 30 digits. The other five predictions passed in run 1: the invariant weight; the shortfall κst(s + t); the corners; ten geodesic triangles whose excess equals κ × area, to 10⁻³⁹; and geodesics straight in the gnomonic chart.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

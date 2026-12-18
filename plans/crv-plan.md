@@ -49,3 +49,20 @@ integral. Any one failing kills it.
    read's own composition, tangent addition, is κ = 1 with the thumb as radius.
 
 ## Runs
+
+**Run 1** (18 Dec 2026, `runs/crv/crv.py`, `run1.txt`). Predictions 2 to 6 pass. **Prediction 1 killed**:
+- **Passed in 1:** the hyperbolic chart and velocities.
+- **Failed in 1:** the sphere's chart. The script wrote the moved pivot as tan((d + β)/R), and sympy's `expand_trig` leaves that unexpanded, so the difference never simplified to 0. That is a fault of the script's form; the identity itself was not tested.
+
+The other results:
+- **2.** The weight ds/(1 + κs²) is unchanged under ⊕ for every κ.
+- **3.** The shortfall's first term is exactly κ s t (s + t).
+- **4.** Turn: 1 ⊕ 1 → ∞. Boost: 1 ⊕ 1 = 1, with fixed points −1, 0, 1. Shear: fixed point 0 only.
+- **5.** Ten geodesic triangles (five spherical, five hyperbolic): the angle excess equals κ × area, with the area integrated separately in the gnomonic or Klein chart. The worst difference is 1.2·10⁻³⁹ against the band of 10⁻²⁵.
+- **6.** Great circles are straight in the gnomonic chart.
+
+**Run 2** (18 Dec 2026, `runs/crv/crv2.py`, `run2.txt`). A new run for prediction 1's sphere chart. Its prediction is run 1's, unchanged. The moved pivot is written as d/R + β/R, and the identity is also checked at 20 random points to 30 digits. **Passes**: the symbolic difference is 0 and the worst numeric difference is 2.8·10⁻⁴⁰.
+
+**Verdict.** All six hold. The three charts compose by the one rule (s + t)/(1 − κst), and the weight that rule leaves unchanged is 1/(1 + κs²), the Cauchy at κ = 1. Composing falls short of adding by κ s t (s + t), so buckets, which add, carry no curve. The corner tells the sign. The turn a loop leaves over is κ times its area.
+
+This is a **reproduction** throughout: Riemann, Beltrami, Cayley–Klein, Girard–Gauss and Varićak, each identity checked exactly. The reading is ours: the relation's own composition creates the curve, and the space's curvature is a reading of it.

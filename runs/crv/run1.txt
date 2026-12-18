@@ -1,0 +1,23 @@
+1  sphere False  hyperbolic True  velocities True
+2  True True True
+3  True e**3*kappa*s*t*(s + t)
+4  turn 1+1 -> oo  boost 1+1 = 1  boost fixed points [-1, 0, 1]  shear fixed points [0]
+5  sphere 0 excess 0.09257723619308279934  kappa*area 0.09257723619308279934  diff 1.62e-40
+5  sphere 1 excess 0.0029872811470180046399  kappa*area 0.0029872811470180046399  diff 1.21e-39
+5  sphere 2 excess 0.41957550132492799109  kappa*area 0.41957550132492799109  diff 1.72e-41
+5  sphere 3 excess 0.13566030021776402722  kappa*area 0.13566030021776402722  diff 2.87e-42
+5  sphere 4 excess 0.061547828583002300884  kappa*area 0.061547828583002300884  diff 1.12e-40
+5  hyperbolic 0 excess -0.16418376726517286639  kappa*area -0.16418376726517286639  diff 6.03e-41
+5  hyperbolic 1 excess -0.21970150432300622672  kappa*area -0.21970150432300622672  diff 7.46e-41
+5  hyperbolic 2 excess -0.17201496207670704291  kappa*area -0.17201496207670704291  diff 1.23e-40
+5  hyperbolic 3 excess -0.0039747861076128429003  kappa*area -0.0039747861076128429003  diff 6.42e-40
+5  hyperbolic 4 excess -0.030517182087907828772  kappa*area -0.030517182087907828772  diff 3.23e-41
+6  True
+
+1 charts KILLED
+2 weight PASS
+3 shortfall PASS
+4 corners PASS
+5 loop PASS
+6 straight PASS
+worst loop difference 1.21e-39

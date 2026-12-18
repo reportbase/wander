@@ -1641,6 +1641,11 @@ tested on measured data or exact mathematics; pages and engine work only where t
   into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
   must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
   next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- `plans/crv-plan.md`, `runs/crv/` (18 Dec 2026, R1690; Tom: "the relation itself creates the curve"). CRV is a note with six exact checks.
+  - **The claim.** An anchored pair's shares compose as (s + t)/(1 − κst), with κ the trade's sign: the sphere's gnomonic chart, the hyperbolic plane's and relativistic velocities all follow this one rule.
+  - **The checks.** The kept weight 1/(1 + κs²); the shortfall from a sum, κst(s + t); the corners for each sign; a loop's leftover turn equal to κ × area (ten triangles, to 10⁻³⁹); geodesics straight in the slope chart.
+  - **Runs.** Run 1 killed the sphere's chart on the script's form; run 2 passed it.
+  - **Status.** A reproduction; the reading is ours. SPN "R1690".
 - `plans/relation-spaces.md` revised (18 Dec 2026, R1689; Tom: "I think relation spaces are like h and v, different, but
   anchored to each other, cant have one without the other"): the test is anchoring (neither part had without the other)
   and difference, not a kept whole; re-sorted into anchored pairs (directions, oscillations, amplitudes, polarization,
