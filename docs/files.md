@@ -1,5 +1,12 @@
 
 
+*The LIGO audit (18 Dec 2026, Tom: "yes, do the LIGO audit").* `plans/ligo-audit.md` sorts every LIGO citation under R1692:
+- **A, stands:** LIGO used as a stream of slopes.
+- **B, moves to KiDS and SMN:** the claims that measured h and v carries the turn's weight.
+- **C, counted as a direction:** "find the z" goes from two passes to one; LGO's reading as a direction is withdrawn.
+
+Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, the dictionary, the median rule and the lists), *Reads and Writes* §12, and CLAUDE.md's "Still open" line. Seven essays are listed for Tom, not edited. SPN "The LIGO audit".
+
 *R1693 (18 Dec 2026, Tom: "h and v can be many things, but it's still h and v", then "yes, record it").*
 - **SPN** gains R1693: whatever two things are anchored and turned are h and v itself; only the paint is the play.
 - **`plans/relation-spaces.md`** is retitled "Relation space: one, h and v". Its table "its plays" becomes "h and v as …".

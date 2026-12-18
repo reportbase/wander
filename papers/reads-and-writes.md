@@ -1271,7 +1271,9 @@ parts them: −0.486 and −0.466 against the turn's −½, −0.243 and −0.23
 the
 weight follows what is read, a direction the turn's and a split the sum share's: the choice stays a choice in the
 geometry,
-and on data the reading makes it. The ratio of two normals predicts the same numbers. Physics §9.
+and on data the reading makes it. The ratio of two normals predicts the same numbers. LIGO's two detectors are two
+instruments, each had alone: buckets, not h and v (R1692), so this shows the law in a ratio of buckets; h and v itself is
+read below, in KiDS's shapes. Physics §9.
 
 **The turn goes with isotropy, not normality** (ISO). A normal pair is both isotropic and normal, so FWD cannot say
 which
@@ -1308,7 +1310,8 @@ Brockett; FWD follows from the ratio of normals), so they show consistency, not 
 **The Cauchy is repeatedly misread as a law of amounts.** Where a turn can be named, the law is the law of directions it
 lays, the amount carried by something else; the standard numbers are right in every case, and what is misread is what
 the
-law is. LIGO's heavy tail was a t and one transient, the Cauchy in the direction [H1 : L1]. Canonical correlation's
+law is. LIGO's heavy tail was a t and one transient, the Cauchy in the ratio L1/H1 (two detectors, buckets: the ratio of two
+normals). Canonical correlation's
 "shared
 variance" is a squared cosine of a principal angle between two planes of data: amounts cancel to 5·10⁻⁵⁵, and with no
 association the first pair "shares more than half its variance" in 89% to 99.95% of datasets (CCA). Fieller's
@@ -1334,9 +1337,9 @@ modified later.").
 **Find the z: a test that can fail.** A Cauchy is the stage only where the point z and what is even are named apart from
 the curve; a fat tail alone is no evidence of a turn, since a mixture of amounts makes one too (R719). The rule has
 sorted
-where it was tried, the turn named from the apparatus before the data each time: two passes, LIGO and ambient seismic
+where it was tried, the turn named from the apparatus before the data each time: one pass on h and v, ambient seismic
 noise
-at 1–4 Hz (SMN, the direction of horizontal motion Cauchy at the second moments' z at 8 of 9 station-weeks, unmoved by
+at 1–4 Hz (LIGO's ratio of two detectors, counted here before, is buckets, R1692; SMN, the direction of horizontal motion Cauchy at the second moments' z at 8 of 9 station-weeks, unmoved by
 loudness, while the amounts carry kurtosis in the thousands), and four refusals, where no turn could be named and no
 Cauchy
 was claimed: seed dispersal (Clark's 2Dt with p = ½ predicted, the median p 0.10 on Bullock et al. 2017; physics §11),
