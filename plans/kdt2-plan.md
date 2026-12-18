@@ -148,3 +148,25 @@ narrow band's do, and no ellipse. Each band the 0.05% to 99.95% range. Seed as a
 - A kill is recorded as killed; a fix is a new run with its own prediction (R1668, the lab guide).
 
 ## Runs
+
+**Run 2** (18 Dec 2026; Tom: "run KDT run 2"; `runs/kdt/kdt2.py`, output `runs/kdt/run2.txt`; data sha256 in
+`runs/kdt/run2-sha256.txt`, the files kept out of the repository). Run exactly as planned, the methods `bands2.py`'s copied
+unchanged. A first call stopped at a wrong data path before any statistic was computed. **Neither part is killed.**
+
+- **A2, the tide: not killed.** All six stations judged, none missing an hour in 2025. Every statistic is inside its band
+  at every station, with nothing fitted. Quartiles of s = η′/(ωη): Boston −0.9997, +0.0001, +0.9989; Newport −0.9991,
+  −0.0002, +0.9994; Portland −0.9972, +0.0008, +1.0009; Charleston −1.0017, −0.0014, +0.9965; Los Angeles −1.0028,
+  −0.0001, +0.9999; Seattle −0.9998, −0.0004, +0.9981. KS 0.0008 to 0.0015; crossings 1,178 or 1,179; excess kurtosis
+  −1.4918 to −1.4941. The M2 band holds 0.44 (Seattle) to 0.91 (Portland) of each year's variance: the share is the
+  Cauchy at i on the Pacific's mixed tides as on the Atlantic's semidiurnal ones.
+- **E, the pole: not killed.** 9,496 days, no gaps. Quartiles of s = y/x −0.9560, +0.0167, +0.9996; KS 0.0091; 41
+  crossings of x, the band's upper end. The band's r.m.s. is 96.7 mas in x and 95.4 mas in y, a ratio of 0.987: the
+  wobble is a circle to about 1% over these 20 turns, so the triaxial ellipse named as the alternative is not seen at this
+  size (a reading, not a kill condition).
+
+**Where it stands.** h and v turned, read in two more plays, carries the Cauchy at i with nothing fitted: an oscillation's
+height and rate on six coasts in a year not read before (quartiles within 0.003 of ∓1 and 0.002 of 0), and the Earth's
+pole's two coordinates in its free wobble (within 0.05 of ∓1 and 0.02 of 0, in bands sized for 20 turns). A reproduction
+throughout: an evenly turning phase giving the Cauchy for its tangent is classical, and the tide and the wobble are known.
+What it adds is the sorting R1692 and R1693 asked for: where two parts are anchored and turned, the turn's weight is
+there, with no parameter, in stuff other than light and ground motion.

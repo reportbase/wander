@@ -1,0 +1,53 @@
+A2. the tide, 2025
+ station 8443970: 0 hours missing (filled), M2 band r.m.s. 0.947 m, share of variance 0.907
+   q25              -0.9997   band -1.0075 .. -0.9898   in
+   median           +0.0001   band -0.0042 .. +0.0044   in
+   q75              +0.9989   band +0.9909 .. +1.0075   in
+   KS               +0.0009   band +0.0000 .. +0.0022   in
+   zero crossings   +1179.0000   band +1178.0000 .. +1179.0000   in
+   excess kurtosis  -1.4933   band -1.4969 .. -1.4843   in
+ station 8452660: 0 hours missing (filled), M2 band r.m.s. 0.348 m, share of variance 0.765
+   q25              -0.9991   band -1.0079 .. -0.9909   in
+   median           -0.0002   band -0.0043 .. +0.0038   in
+   q75              +0.9994   band +0.9907 .. +1.0077   in
+   KS               +0.0008   band +0.0000 .. +0.0021   in
+   zero crossings   +1178.0000   band +1178.0000 .. +1179.0000   in
+   excess kurtosis  -1.4941   band -1.4971 .. -1.4847   in
+ station 8418150: 0 hours missing (filled), M2 band r.m.s. 0.946 m, share of variance 0.910
+   q25              -0.9972   band -1.0079 .. -0.9910   in
+   median           +0.0008   band -0.0041 .. +0.0038   in
+   q75              +1.0009   band +0.9903 .. +1.0077   in
+   KS               +0.0015   band +0.0000 .. +0.0022   in
+   zero crossings   +1179.0000   band +1178.0000 .. +1179.0000   in
+   excess kurtosis  -1.4934   band -1.4968 .. -1.4834   in
+ station 8665530: 0 hours missing (filled), M2 band r.m.s. 0.530 m, share of variance 0.803
+   q25              -1.0017   band -1.0080 .. -0.9910   in
+   median           -0.0014   band -0.0044 .. +0.0039   in
+   q75              +0.9965   band +0.9908 .. +1.0079   in
+   KS               +0.0014   band +0.0000 .. +0.0022   in
+   zero crossings   +1178.0000   band +1178.0000 .. +1179.0000   in
+   excess kurtosis  -1.4918   band -1.4981 .. -1.4783   in
+ station 9410660: 0 hours missing (filled), M2 band r.m.s. 0.353 m, share of variance 0.459
+   q25              -1.0028   band -1.0078 .. -0.9891   in
+   median           -0.0001   band -0.0037 .. +0.0042   in
+   q75              +0.9999   band +0.9909 .. +1.0079   in
+   KS               +0.0010   band +0.0000 .. +0.0021   in
+   zero crossings   +1178.0000   band +1178.0000 .. +1179.0000   in
+   excess kurtosis  -1.4928   band -1.4970 .. -1.4840   in
+ station 9447130: 0 hours missing (filled), M2 band r.m.s. 0.731 m, share of variance 0.437
+   q25              -0.9998   band -1.0080 .. -0.9899   in
+   median           -0.0004   band -0.0040 .. +0.0038   in
+   q75              +0.9981   band +0.9915 .. +1.0075   in
+   KS               +0.0012   band +0.0000 .. +0.0020   in
+   zero crossings   +1178.0000   band +1178.0000 .. +1179.0000   in
+   excess kurtosis  -1.4936   band -1.4968 .. -1.4829   in
+ A2: 6 stations judged; not killed
+
+E. the pole, 1990-2015
+ 9496 days, 0 gaps; band amplitude: x r.m.s. 96.7 mas, y 95.4 mas
+   q25              -0.9560   band -1.0714 .. -0.9475   in
+   median           +0.0167   band -0.0432 .. +0.0364   in
+   q75              +0.9996   band +0.9478 .. +1.0671   in
+   KS               +0.0091   band +0.0000 .. +0.0170   in
+   zero crossings   +41.0000   band +38.0000 .. +41.0000   in
+ E: not killed
