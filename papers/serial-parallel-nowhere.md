@@ -8959,6 +8959,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Writes* (§6 retitled "K and N relation spaces", §15, §16, the closing), the physics paper, `unit-rule.md`, essays 16, 37
   and 42, the README, `essays.html` and CLAUDE.md; quoted words (Tom's "so it's really k geometry vs n geometry", ENS run 4's
   "what K geometry gives up …"), dated records, plans and the runs file left as they stand.
+- **R1686** (18 Dec 2026; Tom: "seems like cautchy is what emerges from relation space not geometry", then "if we can
+  show cauchy is a concept that emerges independent from geometry, it can than be easily conceptualized on it's own
+  terms"; `plans/cauchy-own-terms.md`). The Cauchy emerges from relation space under one premise about composing, not
+  from geometry. Relation space alone (the pair, the ends, the corner, the exchange) gives the median at the corner and no
+  mean, not the Cauchy: Bayes–Laplace and Jeffreys are exchange-symmetric too, and the tent fold on the chord gives
+  Bayes–Laplace a whole bit a pass. Premise: relations compose by linear recombination of their two parts (shares change
+  by Möbius maps), and the composition reaches every way of standing, ends included. Of the three one-parameter
+  compositions (adding: the horizon fixed, weight 1; scaling: home and horizon fixed, dx/x; relating: nothing fixed,
+  containing the exchange), only relating qualifies: s ⊕ t = (s + t)/(1 − st), its weight 1/(1 + s²), no constant, no π,
+  its one free scale the thumb. The handover is s ⊕ s, so CBU's, OBP's and Part C's statements follow from one. The angle,
+  circle and π are the composition in its additive coordinate drawn at V = H: a picture, not the source. Checked
+  symbolically; classical pieces (Klein, Lie, Haar, Knight, McCullagh); the reading the series', not searched beyond the
+  series. Corrected the same day: Part I §2's "the most a two-to-one step can" (the tent is two-to-one too) to "among the
+  laws the handover keeps".
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
