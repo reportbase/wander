@@ -9703,6 +9703,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   10⁸ (off 4.8·10⁻⁶ and 1.8·10⁻⁵); all pairs ±(½ + (γ − ½)/ln N) at the bins' resolution; the median exact; counts
   within 3·10⁻⁷. Deciles, reported, off by up to 2·10⁻³. Lowest terms moves the product's quartiles by −ζ′(2)/ζ(2) over
   ln N. A reproduction (Dirichlet, Mertens, Möbius); run 1's kill of the area prediction stands.
+- **Essay 44** (18 Dec 2026; Tom: "write an essay on what hts taught"): `papers/essays/44-the-size-sets-the-law.md`,
+  what HTS's two runs taught, opening on a box of fractions: the median the relation space's (1 at every size, the
+  exchange), the law the declared size's (sum, length, larger: the sum share, the Cauchy, the line law, FWD's three as
+  three sizes on one box), the product with no total and no law, where the area's guess was killed and the whole rows
+  decide (±(½ + c/ln N), Dirichlet and Möbius, held blind in run 2); the kills, the unrecorded peek, the formula found
+  after run 1 and the skipped check of draw's labs are told in the body. The reading of the four heights as R1618's four
+  ways is the series'; the number theory is classical and cited (Dirichlet, Mertens, Franel, Landau, Peyre). Listed in
+  the essays' README and `essays.html`.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
