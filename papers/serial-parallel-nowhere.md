@@ -10051,6 +10051,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   two stations (Seattle and Charleston over Boston), two instruments driven by one phase, predicted the Cauchy at
   z = (b/a)e^{iφ} from 2024's harmonic constants. Test year 2023; bands from 2,000 simulated years (R1668). Whether the
   anchoring, not the instrument count, sets the law (R1692, R1693).
+- **BKT run 1** (18 Dec 2026; Tom: "run BKT"; `plans/bkt-plan.md`, `runs/bkt/run1.txt`). Not killed in either part, 2023
+  NOAA hourly heights. B1, buckets: K1 over M2 at Seattle and Los Angeles is the ratio of two independent sines (|s|/median
+  quartiles 0.5915, 1.6907 and 0.5906, 1.7130 against 0.5906, 1.6946; KS 0.006 and 0.005), the turn's Cauchy absent (KS
+  0.091). B2, one turn seen twice: M2 at Seattle and at Charleston over Boston is the Cauchy at the z named from 2024 (within
+  0.007; KS 0.004 and 0.002). The law follows the anchoring, not the instrument count (R1692, R1693).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

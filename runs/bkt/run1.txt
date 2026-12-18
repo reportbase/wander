@@ -1,0 +1,28 @@
+B1. buckets: K1/M2 at one station, 2023
+ station 9447130: 0 hours missing; amplitudes M2 1.0404, K1 0.9207 m; median |s| 0.8827
+   q25/median of |s|        +0.5915   band +0.5827 .. +0.5970   in
+   q75/median of |s|        +1.6907   band +1.6485 .. +1.7394   in
+   KS against buckets       +0.0062   band +0.0000 .. +0.0125   in
+   KS against the turn      +0.0911   band +0.0889 .. +0.0977   in
+ station 9410660: 0 hours missing; amplitudes M2 0.5005, K1 0.3749 m; median |s| 0.7484
+   q25/median of |s|        +0.5906   band +0.5827 .. +0.5976   in
+   q75/median of |s|        +1.7130   band +1.6442 .. +1.7470   in
+   KS against buckets       +0.0047   band +0.0000 .. +0.0125   in
+   KS against the turn      +0.0911   band +0.0889 .. +0.0982   in
+ B1: not killed
+
+B2. one turn seen twice: M2 at B over M2 at A, 2023, z from 2024
+ station 8443970: 2023 0 hours missing
+ station 9447130: 2023 0 hours missing
+ station 8665530: 2023 0 hours missing
+ 9447130 over 8443970: predicted z -0.1158 -0.7614i; 2023 median -0.1229, half IQR 0.7669; (reading: z fitted on 2023 -0.1214 -0.7664i)
+   (reading: KS of |s - median|/its median against the buckets' law 0.0906)
+   median - Re z            -0.0071   band -0.0651 .. +0.0726   in
+   half IQR - |Im z|        +0.0054   band -0.0639 .. +0.0620   in
+   KS against Cauchy at z   +0.0042   band +0.0000 .. +0.0315   in
+ 8665530 over 8443970: predicted z -0.0943 -0.5496i; 2023 median -0.0955, half IQR 0.5528; (reading: z fitted on 2023 -0.0952 -0.5529i)
+   (reading: KS of |s - median|/its median against the buckets' law 0.0903)
+   median - Re z            -0.0013   band -0.0468 .. +0.0476   in
+   half IQR - |Im z|        +0.0032   band -0.0550 .. +0.0497   in
+   KS against Cauchy at z   +0.0024   band +0.0000 .. +0.0304   in
+ B2: not killed
