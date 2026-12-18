@@ -9997,6 +9997,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   turning only), 2,000 simulated whole samples each (R1668). The named alternative for the pole is a triaxial ellipse,
   quartiles at ∓b/a. The tide filter's own floor (r = 0.0636 for a pure cosine) is stated before the run. A spin's free
   precession (an NMR FID) was the first choice for E; no public single-line raw FID was found.
+- **KDT run 2** (18 Dec 2026; Tom: "run KDT run 2"; `plans/kdt2-plan.md`, `runs/kdt/run2.txt`). Not killed in either
+  part. The tide's share η′/(ωη) at six NOAA stations in 2025 is the Cauchy at i with nothing fitted, every statistic in
+  its band (quartiles within 0.003 of ∓1, KS ≤ 0.0015, kurtosis near −1.49). The Chandler wobble's y/x, IERS C04
+  1990–2015, likewise (quartiles −0.956, +0.017, +1.000; KS 0.009); x and y band r.m.s. 96.7 and 95.4 mas, a circle to
+  about 1%. A reproduction: h and v turned (R1693) carries the turn's weight in two more plays.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
