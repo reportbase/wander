@@ -10002,6 +10002,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   its band (quartiles within 0.003 of ∓1, KS ≤ 0.0015, kurtosis near −1.49). The Chandler wobble's y/x, IERS C04
   1990–2015, likewise (quartiles −0.956, +0.017, +1.000; KS 0.009); x and y band r.m.s. 96.7 and 95.4 mas, a circle to
   about 1%. A reproduction: h and v turned (R1693) carries the turn's weight in two more plays.
+- **KDT in the papers** (18 Dec 2026; Tom: "yes, write it into the papers"). *Reads and Writes* §12 gains "h and v in an
+  oscillation and in the pole" (KDT runs 1 and 2), "find the z" counts three passes on h and v (SMN, the tide, the pole),
+  and its open item "a third pass" becomes a pass predicted to fail on buckets. The physics paper §9 gains the KDT
+  account after the LIGO paragraph; its preferred-path line, its open list and its code-and-data list name KDT. CLAUDE.md's
+  "Still open" line too.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

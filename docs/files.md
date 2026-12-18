@@ -1,5 +1,7 @@
 
 
+*KDT in the papers (18 Dec 2026, Tom: "yes, write it into the papers").* *Reads and Writes* §12: a paragraph on the tide and the pole, "find the z" at three passes, the open item replaced by a pass predicted to fail on buckets. Physics paper: the KDT account in §9, and KDT in §12's lists and Code and data. CLAUDE.md's "Still open" line. SPN "KDT in the papers".
+
 *KDT run 2 (18 Dec 2026, Tom: "run KDT run 2").* `runs/kdt/kdt2.py`, `run2.txt`, `run2-sha256.txt`; the account under `plans/kdt2-plan.md`'s Runs. Not killed: the tide's share is the Cauchy at i on six coasts in 2025, and the Chandler wobble's y/x over 1990–2015, nothing fitted. SPN "KDT run 2".
 
 *KDT run 2 planned (18 Dec 2026, Tom: "yes, plan KDT run 2").* `plans/kdt2-plan.md`, with `runs/kdt/bands2.py`, `bands2.txt` and `bands2-sha256.txt`: the tide at six NOAA stations in 2025 and the Chandler wobble in IERS C04 for 1990–2015, each share predicted the Cauchy at i with nothing fitted, the bands from each record's earlier years (R1668). A separate file because nothing above `plans/kdt-plan.md`'s Runs line may change. Not run. SPN "KDT run 2 plan".

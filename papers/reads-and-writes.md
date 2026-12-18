@@ -1165,6 +1165,18 @@ keeps each part and makes the two independent moves the law 4.0% to 5.8% toward 
 Brockett (1992), any scale mixture of elliptically symmetric pairs has Cauchy ratios. Killed: e₁ far from normal (it is
 within 0.014).
 
+**h and v in an oscillation and in the pole** (KDT). Two more plays of h and v, each predicted from its equations before
+the data and read with nothing fitted. A tide's M2 height η and its rate η′/ω are an oscillation's two parts, turned into
+each other by the forcing, keeping η² + (η′/ω)² (KFM's definite class); the share η′/(ωη), sampled hourly, is the Cauchy
+at i on six coasts in 2025, the Atlantic's semidiurnal tides and the Pacific's mixed ones alike: quartiles within 0.003
+of ∓1 and 0.002 of 0, η's excess kurtosis −1.49 (a sine's, far from normal), every statistic inside bands sized from each
+station's 2024 (run 2; run 1's only tidal kill was a crossing count rounded at its band's edge). The pole's place on the
+crust, x and y in IERS C04, turns in the Chandler wobble, Earth's free nutation; in its band (0.803 to 0.883 cycles a
+year) over 1990–2015, about 20 turns, y/x is the Cauchy at i: quartiles −0.956, +0.017, +1.000, x and y within 1.4% in
+amplitude, so the triaxial ellipse named beforehand does not show at that size. A reproduction: an evenly turning phase
+gives its tangent the Cauchy, and the tide and the wobble are classical. It shows the turn's weight where two parts are
+anchored and turned (R1693) in two more kinds of stuff, with no parameter. Physics §9.
+
 **The same law in other roles** (physics §12.3). On Gaia DR3 (GSC, 168,766 stars to G 8.95, 4,000 foci), the pooled near
 share is within 0.42% of the stage's third whatever the paint, while each focus reads the paint (54 times the even sky's
 spread; 0.366 at |b| < 10°, 0.180 beyond 60°). In line widths (VGT, CO₂ by cavity ring-down, CO and CH₄ by FTS),
@@ -1214,10 +1226,12 @@ modified later.").
 **Find the z: a test that can fail.** A Cauchy is the stage only where the point z and what is even are named apart from
 the curve; a fat tail alone is no evidence of a turn, since a mixture of amounts makes one too (R719). The rule has
 sorted
-where it was tried, the turn named from the apparatus before the data each time: one pass on h and v, ambient seismic
+where it was tried, the turn named from the apparatus before the data each time: three passes on h and v, ambient seismic
 noise
 at 1–4 Hz (LIGO's ratio of two detectors, counted here before, is buckets, R1692; SMN, the direction of horizontal motion Cauchy at the second moments' z at 8 of 9 station-weeks, unmoved by
-loudness, while the amounts carry kurtosis in the thousands), and four refusals, where no turn could be named and no
+loudness, while the amounts carry kurtosis in the thousands), a tide's height and rate (z = i, named from the forcing's
+kept form; KDT, six coasts) and the pole's two coordinates in the Chandler wobble (z = i, from the free nutation; KDT),
+and four refusals, where no turn could be named and no
 Cauchy
 was claimed: seed dispersal (Clark's 2Dt with p = ½ predicted, the median p 0.10 on Bullock et al. 2017; physics §11),
 the
@@ -1852,7 +1866,8 @@ Kant and Rovelli are echoes; Klein's programme is the form of the sort.
 - *What sets K for a thing*, and what holds a write (R1659, R1664).
 - *How things aggregate*, faces cancelling or giving a collective face: physics, no mechanism proposed (R1671).
 - *A test of the first kind*: a different number for the same question, the data choosing. None yet.
-- *A third pass of "find the z"* in a domain chosen beforehand (§12).
+- *"Find the z" predicted to fail*: a pair the catalog calls buckets (two stations' heights, two isotopes' counts), its law
+  written first and the turn's predicted absent (§12; the third pass on h and v was KDT's, chosen beforehand).
 - *Joinings with no gap.* Orders (R792) and maps between reads (R825, R826) are different structures: an order has no
   cycle,
   a map has an inverse and can cycle, and two quarter turns of space joined in the two orders land 120° apart. That the
