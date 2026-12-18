@@ -974,9 +974,11 @@ turn as a count (each corner's half-slope 1), and only its area names π/2. The 
 the weight there: the curve is carried in the weight. The single vantage finds it without V: each corner's turn kept as
 a slope, the three composed by tangent addition, miss closing by a leftover slope equal, as the triangle shrinks, to its
 weight times its area; positive for the turn, negative for the boost, nothing for flat corners; the parts compose to the
-whole with no total. At doubled points (1 + s² + t² a square) every number is a fraction; elsewhere a corner costs one
-root, never π. **Checked** (CRV runs 1 to 3, exact; areas to 40 digits; run 2's one kill a halving-factor band set too
-tight near home, run 3 settling the rate at d²). A reproduction of Helmholtz–Lie, Beltrami and Gauss–Bonnet; the reading, the curve the relation's, is
+whole with no total. Read in half-slopes, where an edge's direction is the composition carried to two dimensions,
+(B − A)(1 + A·B̄), every number is a fraction at every rational point; the root a slope point can cost is the chart's
+choice of rational points, not the route's. A leftover past a quarter turn is kept as the pair, not the slope.
+**Checked** (CRV runs 1 to 4, exact; areas to 40 digits; run 2's kill a halving-factor band set too tight near home,
+run 4's a sign read from the slope where only the pair keeps it). A reproduction of Helmholtz–Lie, Beltrami and Gauss–Bonnet; the reading, the curve the relation's, is
 the series'.
 
 ## 11. Which numbers belong to whom
