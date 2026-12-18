@@ -271,3 +271,32 @@ down and the principle is not claimed for it); the misfits' rate; the joint tota
 c = 3γ − 1, and lowest terms enter through the Möbius mixture whole, not through a single shift; the same principle
 gives the 2D results exactly. Still a reproduction in kind: Dirichlet and Piltz count these; what was not found stated
 is the pair's quartile under the product in three parties, with its first-order term from the count.
+
+### Run 2 (18 December 2026, Tom: "run htt run 2")
+
+`runs/htt/htt2.py` (sha256 `e83b1075c1e61172…`), counting by `htt.py`'s product() unchanged (`ed98c45e0aa3d918…`;
+a switch added to skip run 1's verdicts), output `run2.txt` (`0cc54fbd0fbe7012…`), 2,157 s. A first launch was
+stopped before it printed anything (a syntax check that imported the script ran it); nothing was read from it.
+
+**H8, H9, H10 and H11 held.**
+
+| N | all, observed | (A) | misfit | primitive, observed | (B) | misfit | primitive against (A) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 3·10⁸ | 0.303594 | 0.303872 | −2.78·10⁻⁴ | 0.309671 | 0.309941 | −2.70·10⁻⁴ | −1.62·10⁻³ |
+| 10⁹ | 0.302981 | 0.303234 | −2.53·10⁻⁴ | 0.308771 | 0.309020 | −2.49·10⁻⁴ | −1.45·10⁻³ |
+
+- **H8 held:** all triples within 4·10⁻⁴ of q₀(1 + (3γ − 1)/L), below it, the misfit at 10⁹ (2.53·10⁻⁴) below
+  10⁸'s (3.1·10⁻⁴).
+- **H9 held:** primitive within 4·10⁻⁴ of the Möbius mixture, below it; the two misfits agree to 10⁻⁵ at both sizes.
+- **H10 held:** the linear form misses the primitive by 1.6·10⁻³ and 1.5·10⁻³.
+- **H11 held:** counts against Piltz's form +4.1·10⁻⁷ and +2.9·10⁻⁷ at 3·10⁸ (6.158·10¹⁰ all, 5.357·10¹⁰ primitive),
+  +2.3·10⁻⁷ and +1.5·10⁻⁷ at 10⁹ (2.304·10¹¹ all, 1.999·10¹¹ primitive).
+
+**Reported:** the median of ln a/ln N 0.27515 and 0.27604 (all), 0.27418 and 0.27523 (primitive), still well below
+q₀ and rising slowly, so the axis rows hold it down as in run 1; the joint total variation 0.133 and 0.116 (all);
+the misfit, about −2.5·10⁻⁴ at 10⁹, common to both and shrinking, is the second order the budget principle leaves out.
+
+**Read:** the product's first-order term in three parties is the count's: the logarithms are even on a simplex of
+total ln N + 3γ − 1, and lowest terms enter through the Möbius sum whole. The same principle gives HTS's 2D formulas
+exactly. The principle was found by reading run 1 and held blind at sizes never counted.
+

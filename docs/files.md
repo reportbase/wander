@@ -2059,3 +2059,7 @@ tested on measured data or exact mathematics; pages and engine work only where t
   plan htt run 2"): the effective-budget principle (Λ = L + 3γ − 1) and the Möbius mixture for primitive triples,
   predicted blind at N = 3·10⁸ and 10⁹, H8–H11. The run will use `htt.py`'s counting unchanged through a wrapper,
   `runs/htt/htt2.py`.
+
+18 Dec 2026, HTT run 2 (`runs/htt/htt2.py`, `run2.txt`; Tom: "run htt run 2"): H8–H11 held blind at 3·10⁸ and 10⁹; the
+  plan's Runs section, the runs file §72, SPN and a clause of *Reads and Writes* §15 carry it. `htt.py`'s product()
+  gained a `verdicts` switch only.

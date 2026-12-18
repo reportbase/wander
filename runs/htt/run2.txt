@@ -1,0 +1,24 @@
+
+product, N = 3e+08  (512 s, 408 squarefree e)
+  all  quartiles of ln(b/a)/ln N -0.30359 +0.30359   median ln a/ln N 0.27515   heuristic 0.29637 (off +0.00723)   2D 0.50396
+       count 6.158072e+10 against Piltz nan (rel. +nan)   joint (ln a, ln b)/L against the even triangle, total variation 0.1330
+  prim quartiles of ln(b/a)/ln N -0.30967 +0.30967   median ln a/ln N 0.27418   heuristic 0.30379 (off +0.00588)   2D 0.53316
+       count 5.356555e+10 against Piltz nan (rel. +nan)   joint (ln a, ln b)/L against the even triangle, total variation 0.1515
+
+product, N = 1e+09  (1645 s, 608 squarefree e)
+  all  quartiles of ln(b/a)/ln N -0.30298 +0.30298   median ln a/ln N 0.27604   heuristic 0.29617 (off +0.00681)   2D 0.50373
+       count 2.303754e+11 against Piltz nan (rel. +nan)   joint (ln a, ln b)/L against the even triangle, total variation 0.1158
+  prim quartiles of ln(b/a)/ln N -0.30877 +0.30877   median ln a/ln N 0.27523   heuristic 0.30316 (off +0.00562)   2D 0.53123
+       count 1.999332e+11 against Piltz nan (rel. +nan)   joint (ln a, ln b)/L against the even triangle, total variation 0.1295
+
+== run 2: verdicts
+N = 3e+08: all 0.303594 vs (A) 0.303872, misfit -2.78e-04;  prim 0.309671 vs (B) 0.309941, misfit -2.70e-04;  prim vs (A) 0.311291, misfit -1.62e-03
+           counts 6.158071526e+10 / Piltz 6.158068999e+10 (+4.10e-07);  5.356554832e+10 / 5.356553295e+10 (+2.87e-07);  median ln a/ln N 0.27515 all, 0.27418 prim
+N = 1e+09: all 0.302981 vs (A) 0.303234, misfit -2.53e-04;  prim 0.308771 vs (B) 0.309020, misfit -2.49e-04;  prim vs (A) 0.310223, misfit -1.45e-03
+           counts 2.303753752e+11 / Piltz 2.303753230e+11 (+2.27e-07);  1.999332258e+11 / 1.999331956e+11 (+1.51e-07);  median ln a/ln N 0.27604 all, 0.27523 prim
+H8: held
+H9: held
+H10: held
+H11: held
+
+2157 s

@@ -136,7 +136,7 @@ def norms():
 
 # ---------------------------------------------------------------- product
 W = 1e-4                       # bin width in ln
-def product(Ns=(10**5, 10**6, 10**7, 10**8)):
+def product(Ns=(10**5, 10**6, 10**7, 10**8), verdicts=True):
     from math import log, isqrt
     def mu(n):
         r, k = 1, 2
@@ -223,6 +223,8 @@ def product(Ns=(10**5, 10**6, 10**7, 10**8)):
                 f"   heuristic {PRED_HEUR[N][k]:.5f} (off {o['q3'] - PRED_HEUR[N][k]:+.5f})   2D {two_d[N][k]:.5f}")
             say(f"       count {o['count']:.6e} against Piltz {count_pred.get(N, (math.nan,) * 2)[k]:.6e} (rel. {o['count'] / count_pred.get(N, (math.nan,) * 2)[k] - 1:+.2e})"
                 f"   joint (ln a, ln b)/L against the even triangle, total variation {o['tv']:.4f}")
+    if not verdicts:  # run 2 (htt2.py) judges its own predictions
+        return res
     say("\n== product: verdicts")
     q0 = 1 - 1 / math.sqrt(2)
     Ns = sorted(res)
