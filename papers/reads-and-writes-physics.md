@@ -2774,6 +2774,12 @@ actor and play, and logically prior to any physics: each play in this paper, lig
 parallax, is laid on a stage already there. The premise is that existing is facing; the classical echoes are Leibniz,
 Kant and Rovelli.
 
+Relation space, not lengths or volume (R1673). The relation space is how two things are related, its sweep every
+possible way they relate, and the stage's geometry follows from that sweep. H and V are amounts placed on it by a
+bridge, the physics this paper tests; they are not the relation, and reading them as it brings in scale and V*/H. The
+picture is two buckets whose fills sum to 1, the chord h + v = 1, home and horizon both reached, the weight greatest at
+equal fill; a picture only.
+
 Geometry names no setter (R1669). The stage prefers no end, so what tips a write is injected from outside the cycle, by
 the play: gravity on a beam, a chemical gradient, anything with two parties; the tilt is the sign of h − v whatever
 supplies it (R1655). A discrete thing meets the stage through its own discrete capacity K, and that capacity is adapted

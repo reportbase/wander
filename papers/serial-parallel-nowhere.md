@@ -8805,6 +8805,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   leaving the stage unchanged (the strong form searched). Classical echoes named, not searched for this assembly:
   Leibniz's relational space, Kant's space as a form before experience, Rovelli's relational quantum mechanics. A
   reading. Gathers R1669, R1670 and R1671; refines R1636 and R1624.
+- **R1673** (18 Dec 2026; Tom: "typically this is conceptualized with H and V.  these are lengths.   but that conflates
+  the relation space.   you could conceptualize the relation space as fluid dynamics, two buckets and how full they are
+  relative to each other, normalized to a total fill of the two buckets equal to 1.", then "I think buckets are needed
+  to help understand the relation space.   let's get it right this time.    it's the relation space, how two things are
+  related, and the sweep and geometry that it creates.    it's not  lengths, its not volume, it's relation space that is
+  created, it's the sweep between all possible ways two things relate.", then "yes, record the ruling and update the
+  papers and essays"). Relation space is how two things are related; its sweep is every possible way they relate, from
+  all one to all the other, given whole; the geometry follows from that sweep. Not lengths: H and V are amounts placed
+  on it, and taking them for it brings in scale, a V and V*/H (the conflation the "keep the case" rules correct). Not
+  volume. The picture to use is two buckets whose fills sum to 1: the chord h + v = 1 (R1618), home all in one, the
+  horizon all in the other, both ordinary ends, the corner the even split, the exchange the swap, the weight dh/(h² +
+  v²) 1 at the ends and 2 at equal fill (R1648). The buckets are a picture (R1672), the best so far because they carry
+  relation and no size; "fluid dynamics" read as the picture only, since a read has no duration (R1620): the relation at
+  one act, pouring between the buckets the play's. "Unit relations" stays the term (R204, "I don't like the term fill
+  levels"). Holds to the 9 Oct settled view's "the sweep is every way h and v relate". A reading. Refines R1672 and
+  R1618.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

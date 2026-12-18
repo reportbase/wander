@@ -1918,3 +1918,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   R1672, to exist is to face somewhere (18 Dec 2026; Tom: "yes, record the ruling and update the papers and essays"):
   CLAUDE.md a first line; part 1 a paragraph before "Geometry is free for everything" and a status row; the physics
   paper a paragraph before R1669's; essay 42 §7 a paragraph after the one-face paragraph; both summaries; SPN R-list.
+
+  R1673, relation space, not lengths or volume (18 Dec 2026; Tom: "yes, record the ruling and update the papers and
+  essays"): the two buckets summing to 1 as the picture. CLAUDE.md a first line; part 1 a paragraph after R1672's and
+  a status row; the physics paper a paragraph after R1672's; essay 42 §7 a paragraph after R1672's; both summaries;
+  SPN R-list.
