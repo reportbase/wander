@@ -280,3 +280,56 @@ turn, negative for the boost, zero for flat corners; parts compose to the whole 
 full turn about a point closes with no 2π named. All in fractions at doubled points; off them, one root a vertex, never
 π. The angle route (C6) agrees to 40 digits. A reproduction of Gauss–Bonnet, local and additive, by the single vantage's
 route. A fix of C5's band would be a new run with its own prediction (more halvings, or the d³ term predicted).
+
+## Run 3 plan: C5's rate settled (written 18 December 2026, before any script)
+
+*Tom: "run crv3". Run 2's C5 was killed on one band: under the turn at half-slope centre (1/5, 1/7) the halving factors
+4.395, 4.197, 4.098, the first outside 4 ± 0.25. The kill stands. Run 3 is a new run with its own predictions, reading
+run 2's numbers as the model: |R − 1| = a·d² + b·d³ + …, with b/a large near home, so the factor's distance from 4
+halves each halving.*
+
+**The route.** `runs/crv/crv3.py`: run 2's evidence functions unchanged (fractions only, doubled points, the same corner
+pairs and triangles), d = 1/4, 1/8, …, 1/4096 (eleven sizes), the same four cases: turn and boost, half-slope centres
+(1/5, 1/7) and (1/2, 1/3). The self-check of the evidence block for roots and transcendentals is kept.
+
+### Run 3 predictions
+
+- **D1 (the rate).** In all four cases the halving factors over the last three halvings (to d = 1/1024, 1/2048, 1/4096)
+  lie within 4 ± 0.05.
+- **D2 (the limit).** |R ∓ 1| < 10⁻⁵ at d = 1/4096 in all four cases (run 2's values at 1/256 divided by 4⁴, about
+  6·10⁻⁸ to 3·10⁻⁶).
+- **D3 (the next order, near home).** Under the turn at (1/5, 1/7), the factor's distance from 4 halves each halving:
+  the ratio of consecutive distances within 2 ± 0.15 over the last three.
+- **D4 (all fractions).** Every vertex a doubled point, every value a `Fraction`, the evidence block naming no root, π or
+  transcendental.
+
+**Reported, not predicted:** the factors' approach to 4 at the other three cases (run 2 showed (1/2, 1/3) under the turn
+crossing 4, so no rule is predicted there); a and b fitted exactly from the two smallest sizes at each case.
+
+### Run 3 kills
+
+- **KD1:** a factor outside 4 ± 0.05 over the last three halvings in any case.
+- **KD2:** |R ∓ 1| ≥ 10⁻⁵ at d = 1/4096 in any case.
+- **KD3:** a ratio of consecutive distances outside 2 ± 0.15 over the last three, at (1/5, 1/7) under the turn.
+- **KD4:** a non-doubled vertex, a non-`Fraction` value, or a root, π or transcendental named in the evidence block.
+
+### Run 3 (18 December 2026, Tom: "run crv3")
+
+`runs/crv/crv3.py` (sha256 `db218c2f9010d6de…`), output `run3.txt` (`cc492d24d5a48ea1…`), under a second. **D1 to D4
+held; nothing killed.**
+
+- **D1:** last three halving factors (to d = 1/4096): turn (1/5, 1/7) 4.0245, 4.0122, 4.0061; turn (1/2, 1/3) 4.0012,
+  4.0007, 4.0004; boost (1/5, 1/7) 3.9955, 3.9978, 3.9989; boost (1/2, 1/3) 3.9901, 3.9951, 3.9976.
+- **D2:** |R ∓ 1| at d = 1/4096: 6.2·10⁻⁸, 1.8·10⁻⁶, 6.6·10⁻⁷, 2.9·10⁻⁶.
+- **D3:** at (1/5, 1/7) under the turn the distances from 4 (0.0490, 0.0245, 0.0122, 0.0061) halve, ratios 2.0018,
+  2.0009, 2.0005.
+- **D4:** every vertex doubled, every value a `Fraction`, nothing named in the evidence block.
+- **Reported:** fitted exactly from the two smallest sizes, R ∓ 1 ≈ a·d² + b·d³ with (a, b) = (1.03, 6.48) for the turn at
+  (1/5, 1/7), b/a = 6.3; (−30.3, −10.9) for the turn at (1/2, 1/3); (11.1, −12.6) and (48.2, −119.6) for the boost. The
+  turn's d² coefficient near home is thirty times smaller than at (1/2, 1/3), where the weight bends more across the
+  triangle; that is why the d³ term showed at run 2's sizes there. At (1/2, 1/3) under the turn the factor crossed 4 and
+  its distances' ratios rise toward 2 (1.57, 1.81, 1.91), the d⁴ term still seen.
+
+**Read:** the leftover over the vertex-weighted area goes to ±1 at the rate d², in all four cases, in fractions. Run 2's
+kill was the band, not the rate: near home the weight is so flat across a triangle that the d² error is small and the
+next order shows longer. CRV's small-triangle result now stands whole by the single vantage's route.

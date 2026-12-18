@@ -975,8 +975,8 @@ the weight there: the curve is carried in the weight. The single vantage finds i
 a slope, the three composed by tangent addition, miss closing by a leftover slope equal, as the triangle shrinks, to its
 weight times its area; positive for the turn, negative for the boost, nothing for flat corners; the parts compose to the
 whole with no total. At doubled points (1 + s² + t² a square) every number is a fraction; elsewhere a corner costs one
-root, never π. **Checked** (CRV runs 1 and 2, exact; areas to 40 digits; run 2's one kill a halving-factor band set too
-tight near home). A reproduction of Helmholtz–Lie, Beltrami and Gauss–Bonnet; the reading, the curve the relation's, is
+root, never π. **Checked** (CRV runs 1 to 3, exact; areas to 40 digits; run 2's one kill a halving-factor band set too
+tight near home, run 3 settling the rate at d²). A reproduction of Helmholtz–Lie, Beltrami and Gauss–Bonnet; the reading, the curve the relation's, is
 the series'.
 
 ## 11. Which numbers belong to whom
