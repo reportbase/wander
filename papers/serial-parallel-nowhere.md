@@ -10024,6 +10024,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   π²/(6 ln(1/c))). E0 to E9, kills written; a quick check below 60 and three record lengths were seen first and are
   declared. Known beforehand: Euclid, Stern, Brocot, Minkowski, Salem, Parry, Thaler, Yao and Knuth, Giampieri and
   Isola: a reproduction whichever way it falls. Not yet run.
+- **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
+  put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
+  independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
+  two stations (Seattle and Charleston over Boston), two instruments driven by one phase, predicted the Cauchy at
+  z = (b/a)e^{iφ} from 2024's harmonic constants. Test year 2023; bands from 2,000 simulated years (R1668). Whether the
+  anchoring, not the instrument count, sets the law (R1692, R1693).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
