@@ -2004,3 +2004,9 @@ tested on measured data or exact mathematics; pages and engine work only where t
   data, §13 spin, light and a pull, §14 the engines, §15 the cycle, measured, §16 the thesis met) and the closing
   (classical and ours, open questions, code and data, references). The draft is whole, about 26,000 words. The old
   live parts still stand until Tom retires them to pointers.
+
+  18 Dec 2026, `papers/readers-and-writers.md` and `papers/reads-and-writes-part-2.md` (Tom: "yes, retire the old
+  files"; SPN R1683): retired to pointers at `papers/reads-and-writes.md`, now the one file of *Reads and Writes*;
+  their text is in `papers/archive/rw/` as the `-record-2` files, and section numbers cited before this day are the
+  records'. The notes above that name these files describe them as they stood. Links moved in `essays.html`, `boost-
+  sky.html` and `demos.html`.

@@ -8,8 +8,7 @@ section numbers cited before 18 December are the records'. The order, the map fr
 must survive are in `plans/rw-relation-space-outline.md`. Written with AI assistance (Claude).*
 
 *Status, 18 December 2026: the draft is whole: the opening, Part I (§1–§6), Part II (§7–§11), Part III (§12–§16) and
-the closing. The old paper (`papers/readers-and-writers.md`, `papers/reads-and-writes-part-2.md`) stays as it is until
-it is retired to a pointer.*
+the closing. The old files are pointers since the same day (R1683), their text kept in the records named above.*
 
 ---
 

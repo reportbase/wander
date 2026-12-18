@@ -8933,6 +8933,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   `papers/archive/rw/readers-and-writers-record-2.md` (sha256 566716c9…) and `reads-and-writes-part-2-record-2.md`
   (dca117b4…), standing until the new draft is whole; the outline, map, survival checklist and points O1–O5 for Tom in
   `plans/rw-relation-space-outline.md`; the new paper to be `papers/reads-and-writes.md`. The physics paper stays.
+- **R1683** (18 Dec 2026; Tom: "yes, retire the old files"). *Reads and Writes* is one file, `papers/reads-and-
+  writes.md`, rewritten from relation space (R1682) and whole since #1347: the opening, Part I (§1–§6), Part II
+  (§7–§11), Part III (§12–§16) and the closing. The two old live files, `papers/readers-and-writers.md` (the opening and
+  §0–§5) and `papers/reads-and-writes-part-2.md` (§6–§12), are retired to pointers; their text, checked byte for byte
+  the same, is kept as `papers/archive/rw/readers-and-writers-record-2.md` and `reads-and-writes-part-2-record-2.md`,
+  and every section number cited before 18 December is the records'. Supersedes R1594 (two files, numbered on); R1638
+  (part 1 holds the core ideas and stands where part 2 conflicts) carries over as Part I standing where a later part
+  conflicts. Links from the pages were moved: `essays.html` and `boost-sky.html` to the new file (boost-sky's §2 to §7),
+  `demos.html`'s §2 to the record.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
