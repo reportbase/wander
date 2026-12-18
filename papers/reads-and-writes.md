@@ -140,7 +140,12 @@ Cauchy law: in the series' word, the **stage**, the same for every relation spac
 be stated as the one smooth rational weight that the exchange and one bit's cycle leave unchanged: within the Cauchy family
 CBU checked that the doubling w ↦ ±w² (k = 2) keeps only it, and its uniqueness over all densities is classical (Chin, Jung
 and Markowsky 2019; its identity checked in CBU run 2). Jaynes's method of transformation groups is the anchor: the measure
-a group of undetectable changes leaves unmoved, here the exchange and the doubling. What is the relation space's own, needing
+a group of undetectable changes leaves unmoved, here the exchange and the doubling. Two more statements of the same premise
+come from the cycle (§5): the weight every other weight is carried to, pass by pass (OBP), and the one under which a pass
+yields the most a two-to-one step can, a whole bit, each of the 2ⁿ slots cut by the corner and its preimages carrying 2⁻ⁿ of
+the heat (Parry 1964; Zdunik 1990). The last is stated in a and b alone, with no chart; the familiar maximum-entropy
+statement on the line (Kapur) needs a constraint that is the angle's chart in disguise, the double vantage's (§15). Each
+moves the premise; none removes it. What is the relation space's own, needing
 no premise, is the pair, the ends, the corner and the exchange (§1); the weight is laid on them.
 
 **The corner is the median.** The exchange carries the weight below the corner onto the weight above it, so half the heat

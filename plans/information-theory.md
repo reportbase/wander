@@ -148,13 +148,13 @@ for this note (quadrature, and 30-digit mpmath where a closed form is named); th
 ### The classical statement and where it lives
 Kapur's tables (and Cover and Thomas's exercises) list the Cauchy as the maximum-entropy law on the line given
 E[log(1 + s²)]: the maximizer is ∝ (1 + s²)^(−λ), and the Cauchy is λ = 1, where the constraint takes the value 2 ln 2
-and the entropy is ln 4π (on one facing, s ≥ 0, the half-Cauchy: ln 2π, the same constraint). On its face this is a
+and the entropy is ln 4π (on one relation space, s ≥ 0, the half-Cauchy: ln 2π, the same constraint). On its face this is a
 π-free constraint picking out the stage. It is not, and the reason is one line. Differential entropy depends on the chart:
 moving from the angle θ to the slope s = tan θ adds the mean log-Jacobian,
 
   h_s(ν) = h_θ(ν) + E_ν[log(1 + s²)],
 
-and h_θ(ν) = ln(π/2) − KL(ν‖μ) on the facing. So maximizing h_s with E[log(1 + s²)] fixed is maximizing h_θ, which is
+and h_θ(ν) = ln(π/2) − KL(ν‖μ) on the relation space. So maximizing h_s with E[log(1 + s²)] fixed is maximizing h_θ, which is
 the even angle. The constraint is the chart's Jacobian back to the angle, and Kapur's statement is the DHV's
 statement (uniform in θ, which needs the unit circle, V = H) carried into the slope chart. Checked on three laws:
 
@@ -179,7 +179,7 @@ There is a form that needs no chart, because entropy of a map is not a chart's: 
 handover T under a law it keeps is unchanged by any change of coordinates. T is rational on slopes (2s/(1 − s²) below
 the corner, (s² − 1)/(2s) above) and the corner, s = 1, is rational; nothing here needs π or an angle.
 - T is two-to-one, so no law it keeps has entropy above ln 2 a pass (its topological entropy; the variational
-  principle). The corner splits the facing into a generating partition: the bits b₁, b₂, … of the passes fix s.
+  principle). The corner splits the relation space into a generating partition: the bits b₁, b₂, … of the passes fix s.
 - So a kept law's entropy is the entropy rate of its bits, at most one bit a pass, and exactly one bit only if the bits
   are fair and independent at every depth: each of the 2ⁿ slots cut by the corner's preimages under Tⁿ carries 2⁻ⁿ of
   the heat. Those slots are the Cauchy's equal-heat slots (BIT; OBP's "each preimage carries half"), so the one law

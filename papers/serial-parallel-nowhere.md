@@ -9738,6 +9738,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   −3.2·10⁻⁴ at 10⁸ (calibration, read). Blind at N = 3·10⁸ and 10⁹: H8 (all triples within 4·10⁻⁴ of q₀(1 + (3γ − 1)/L),
   below it, the misfit shrinking), H9 (primitive within 4·10⁻⁴ of the mixture), H10 (primitive more than 10⁻³ below the
   linear form), H11 (counts against Piltz).
+- **The third route to the weight in Part I** (18 Dec 2026; Tom: "yes", after the reread of the rewritten *Reads and
+  Writes*). §2 "What it rests on" gains the cycle's two statements of the premise, the weight carried to (OBP) and the
+  weight under which a pass yields a whole bit (Parry; Zdunik), the latter in a and b with no chart, Kapur's line statement
+  the DHV's (§15 keeps the numbers), as R1683 puts core ideas in Part I. `plans/information-theory.md`'s three "facing"s
+  read "relation space" (R1679). No new rule.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
