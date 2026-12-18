@@ -407,3 +407,37 @@ from the two smallest sizes; the digits of L in each route.
 **What it would show.** The single vantage needs no root to find the curve, only the right chart's rational points:
 in half-slopes each edge's direction is the composition law carried to two dimensions, every corner and leftover is a
 fraction at any rational point, and the leftover is the curve, agreeing exactly with the slope route where both apply.
+
+### Run 4 (18 December 2026, Tom: "run crv run 4")
+
+`runs/crv/crv4.py` (sha256 `fd0b695b5acbb03e…`), output `run4.txt` (`5e08ce50673b64f7…`), 1.2 s. **E1, E2, E3 and E5
+held; E4 killed on the sign of L for the 200 random triangles.**
+
+- **E1:** the direction from the geodesic circle times conj(τ) is real, exactly: |B − A|²(1 + |A|²) for the turn,
+  |B − A|²(1 − |A|²) for the boost, positive (inside the disk), so τ_AB = (B − A)(1 ± A·B̄) points along the edge toward B.
+- **E2:** all 44 triangles of runs 2 and 3 (turn and boost, two centres, d = 1/4 to 1/4096): the half-slope route's L
+  equals the slope route's exactly, as the same fraction.
+- **E3:** every value a `Fraction`, nothing named in the evidence block; all 600 random vertices doubled slope points and
+  returned exactly from slopes. No square tested or needed in the half-slope route.
+- **E4:** flat W real and negative for all 200; fans k = 3 to 8 close to a positive real; patches of 8, 32, 128
+  triangles compose to their boundary (patch L = small leftovers by tangent addition, exactly, the same fractions as run
+  2). **Killed:** turn L > 0 for 176 of 200, boost L < 0 for 163 of 200.
+- **E5:** R → ±1 with the chord area, the factors over the last three halvings 1.954, 1.977, 1.989; 1.9987, 1.9993,
+  1.9997; 1.928, 1.964, 1.982; 1.927, 1.964, 1.982, all within 2 ± 0.1; |R ∓ 1| at d = 1/4096 2.6·10⁻⁵ to 1.1·10⁻⁴.
+  Fitted R ∓ 1 = c₁d + c₂d²: c₁ = −0.108, −0.204, −0.122, −0.435 (the bowing edges); the factors crossed through 0 and
+  negative values at d = 1/32 to 1/64 where the d² and d terms cancel, then settled.
+
+**The kill, diagnosed after the run** (`runs/crv/crv4-diag.py`, exact, output `run4-diag.txt`; sha256 `fde1464cab0545f0…`,
+`d623400cccce4f85…`). The 200 triangles have vertices drawn independently in |z| < 0.9, so many are large. The slope
+L = Im W / Re W keeps the leftover only up to a half turn and flips sign once the corners miss closing by more than a
+quarter turn (Re W > 0): turn 25 such, the slope's sign wrong at exactly those but one; boost 37, wrong at exactly those.
+The one turn exception misses by more than a half turn (Im W of the wrong sign too). The pair (Re W, Im W) carries the
+quarter and half turns the slope drops (RGH's correction 1, which run 2 applied and this prediction forgot). The
+prediction should have been put on the pair, or on small triangles; the kill stands as recorded.
+
+**Read:** in half-slopes the single vantage finds the curve with no root at any rational point. An edge's direction is
+the turn's composition carried to two dimensions, (B − A)(1 + A·B̄); every corner, W and L is a fraction; the leftover is
+the same fraction the slope route gives where both apply, and goes to the weight times the area (at rate d with chord
+areas, the edges bowing). The root of runs 2 and 3 was the chart's choice of rational points, not a cost of the route.
+A reproduction (Poincaré's and the sphere's Möbius maps, stereographic projection); the reading is the series'. And a
+second lesson on slopes: a leftover larger than a quarter turn must be kept as the pair.

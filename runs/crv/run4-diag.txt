@@ -1,0 +1,2 @@
+turn: slope sign right 176/200; corners miss by more than a quarter turn (Re W > 0) 25/200; slope wrong exactly there 199/200; the pair's Im W of the law's sign 199/200
+boost: slope sign right 163/200; corners miss by more than a quarter turn (Re W > 0) 37/200; slope wrong exactly there 200/200; the pair's Im W of the law's sign 200/200
