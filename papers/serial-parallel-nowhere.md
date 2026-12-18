@@ -9730,6 +9730,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Piltz. Read after, unchecked: the excess is c/ln N with c ≈ 0.71, near Piltz's linear coefficient 3γ − 1; the
   heuristic gave each coordinate the floor's −½, which belongs to the count once. The product's code was checked against
   brute force at N = 2,000 before the run. *Reads and Writes* §15 and the runs file §72 carry it.
+- **HTT run 2 planned** (18 Dec 2026; Tom: "yes, plan htt run 2"): `plans/htt-plan.md` "Run 2 plan",
+  `runs/htt/predict2.py`, `predict2.txt`. The principle, read from run 1 and checked against HTS run 2's exact 2D
+  formulas: under the product the logarithms are even on a simplex of total Λ, the budget that makes the count its
+  leading term, Λ = L + 3γ − 1 in three parties; run 1's heuristic had put 2D's −½ on each logarithm. For primitive
+  triples the Möbius mixture (each e³ piece on its own simplex), which brings run 1's primitive misfit from −1.8·10⁻³ to
+  −3.2·10⁻⁴ at 10⁸ (calibration, read). Blind at N = 3·10⁸ and 10⁹: H8 (all triples within 4·10⁻⁴ of q₀(1 + (3γ − 1)/L),
+  below it, the misfit shrinking), H9 (primitive within 4·10⁻⁴ of the mixture), H10 (primitive more than 10⁻³ below the
+  linear form), H11 (counts against Piltz).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

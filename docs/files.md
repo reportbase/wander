@@ -2042,3 +2042,8 @@ tested on measured data or exact mathematics; pages and engine work only where t
   the plan's Runs section, the runs file §72 and a closing sentence of *Reads and Writes* §15's "The size sets the
   law". The product's code (pairs weighted by ⌊N/(ab)⌋, Möbius over e³ with ln a shifted by ln e) checked against
   brute force at N = 2,000. Not done: a run 2 to test the post-hoc c = 3γ − 1 blind.
+
+18 Dec 2026, HTT run 2 planned (`plans/htt-plan.md` "Run 2 plan", `runs/htt/predict2.py`, `predict2.txt`; Tom: "yes,
+  plan htt run 2"): the effective-budget principle (Λ = L + 3γ − 1) and the Möbius mixture for primitive triples,
+  predicted blind at N = 3·10⁸ and 10⁹, H8–H11. The run will use `htt.py`'s counting unchanged through a wrapper,
+  `runs/htt/htt2.py`.
