@@ -9024,6 +9024,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   declared cap on the paint; the wording merged in reportbase/wander#1370 that calls the logarithms a relation space
   with total ln N is superseded (its text not yet changed), and HTT run 3's statistic ln b/(ln a + ln b) is a bucket
   share. The test: CRV (`plans/crv-plan.md`).
+- **R1691** (18 Dec 2026; Tom: "I think this may be the reason the full circle is not necessariy needed, the relation is curved by definition at every part"; `plans/lcv-plan.md`).
+  - **The ruling.** The relation is curved at every part, so the full circle is not needed to have the curve. Two small shares, ε s and ε t, compose with a shortfall of ε³ κ s t (s + t), and the kept weight bends at home as 1 − κs², so every part of the relation carries the same κ, at every scale and every pivot.
+  - **The circle is a completion.** The full circle is the curve completed: its total and π come only where the whole is declared (V = H, R1639). This is why the SHV's one hemisphere, its K slots and its rational charts lose no curvature.
+  - **Agreement with R1643.** No part of the open sweep is a sweep (a part loses home and the horizon), yet every part is curved: the curve is the composition's, the sweep the whole read.
+  - **Status.** Local curvature is classical: Gauss, curvature as a limit over small loops, and Riemann. The reading is ours.
+- **LCV runs 1 and 2** (18 Dec 2026, `runs/lcv/`; written as CRV and renamed, `plans/lcv-plan.md`).
+  - **The law.** An anchored pair's shares compose as (s + t)/(1 − κst): the sphere's gnomonic chart, the hyperbolic plane's and relativistic velocities.
+  - **Run 1.** It killed prediction 1 at the sphere's chart on the script's form: tan((d + β)/R) was left unexpanded. The other five predictions passed:
+    - the invariant weight 1/(1 + κs²);
+    - the shortfall κst(s + t);
+    - the corners: the turn doubles the corner to the horizon, the boost holds it fixed (c added to c is c), the shear has none;
+    - ten geodesic triangles whose excess equals κ × area, to 10⁻³⁹;
+    - geodesics straight in the gnomonic chart.
+  - **Run 2.** It passed the sphere's chart, symbolically and to 30 digits.
+  - **Status.** A reproduction.
+  - **Open with R1690.** R1690 calls flat space buckets; R1689 lists a free particle's place and momentum as anchored and flat. That is left for Tom.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
