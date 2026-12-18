@@ -202,3 +202,23 @@ A reproduction whichever way it falls (Dirichlet; Mertens; Möbius). What it wou
 limit law, and their finite-N law is the lattice's rows plus one constant, c₁, from the common factors removed. Lowest
 terms, which changed nothing under the three norms, moves the product's quartiles by (c₁ − γ + ½)/ln N =
 0.5699/ln N, exactly −ζ′(2)/ζ(2) over ln N.
+
+### Run 2 (18 December 2026; Tom: "run hts run 2"): H7 to H10 held
+
+`runs/hts/hts2.py`, `run2.txt` (sha256 `dc17c2c8e3a29c12…`), 187 s; 1,198,530,315 coprime pairs and 1,857,511,568 in all at
+N = 10⁸. Quartiles read in fine bins 2/2²⁰ = 1.9·10⁻⁶ wide in ln s / ln N.
+
+- **H7 held.** Below and above 1 equal at both N (at 10⁸ 599,265,157 each side, coprime); the corner the one coprime pair
+  on it.
+- **H8 held.** Coprime quartiles ±0.53759 at 3·10⁷ (off 4.8·10⁻⁶) and ±0.53512 at 10⁸ (off 1.8·10⁻⁵), against
+  ±0.53759 and ±0.53513.
+- **H9 held.** All-pair quartiles ±0.50449 (off 2.1·10⁻⁶) and ±0.50419 (off 1.5·10⁻⁶), at the bins' resolution.
+- **H10 held.** Counts against the two-term forms: coprime 0.9999997 and 1.0000000, all 1.0000000 and 1.0000002.
+- **Reported.** The deciles, where the rows near the axes are fewest: coprime ±0.85798 and ±0.85440 against the formula's
+  ±0.86014 and ±0.85621 (off 2.2·10⁻³ and 1.8·10⁻³); all pairs ±0.80758 and ±0.80664 against ±0.80718 and ±0.80671
+  (4·10⁻⁴, 7·10⁻⁵). The formula holds less well out there, as its error term O(√(Nt)) said it would.
+- **Read together.** The product's quartiles are the lattice's rows plus one constant: γ − ½ for all pairs, and
+  c₁ = γ − ½ − ζ′(2)/ζ(2) once common factors are removed, the shift −ζ′(2)/ζ(2) over ln N exactly. Run 1's kill of
+  the area prediction stands; the corrected form, found after run 1, held blind at two N never counted. A reproduction
+  (Dirichlet 1849; Mertens 1874; Möbius).
+

@@ -9698,6 +9698,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   product's area quartiles, Dirichlet's hyperbola method with Möbius gives ±(½ + c₁/ln N) for coprime pairs, c₁ = γ − ½
   − ζ′(2)/ζ(2) = 0.647177, and ±(½ + (γ − ½)/ln N) for all pairs, matching run 1 but found after it was seen; run 2
   tests it blind at N = 3·10⁷ and 10⁸ (H7 to H10, tolerance 5·10⁻⁴ on quartiles, 10⁻⁴ on counts). Not yet run.
+- **HTS run 2** (18 Dec 2026; Tom: "run hts run 2"). H7 to H10 held. The product's quartiles ±(½ + c₁/ln N), c₁ = γ − ½
+  − ζ′(2)/ζ(2) = 0.647177, found after run 1 by Dirichlet's hyperbola method with Möbius, held blind at N = 3·10⁷ and
+  10⁸ (off 4.8·10⁻⁶ and 1.8·10⁻⁵); all pairs ±(½ + (γ − ½)/ln N) at the bins' resolution; the median exact; counts
+  within 3·10⁻⁷. Deciles, reported, off by up to 2·10⁻³. Lowest terms moves the product's quartiles by −ζ′(2)/ζ(2) over
+  ln N. A reproduction (Dirichlet, Mertens, Möbius); run 1's kill of the area prediction stands.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

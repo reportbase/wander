@@ -1963,4 +1963,9 @@ three norms' quartiles came first and was declared.
   - The arc's lattice 0.0014 at K = 256, against the Gaussian primes' 0.84 of chance (GPD).
 - A reproduction (Peyre 1995; Franel 1924, Landau 1924; Mertens 1874). The reading: the law on a relation space of counts
   is the declared size's, the median at the corner the relation space's.
+- Run 2 (18 Dec 2026, Tom: "run hts run 2"): **H7 to H10 held.** The product's quartiles from Dirichlet's hyperbola
+  method with Möbius, ±(½ + c₁/ln N), c₁ = γ − ½ − ζ′(2)/ζ(2) = 0.647177, found after run 1 and tested blind at
+  N = 3·10⁷ and 10⁸ (1.2·10⁹ coprime pairs): ±0.53759 and ±0.53512 against ±0.53759 and ±0.53513; all pairs
+  ±(½ + (γ − ½)/ln N) to the bins' resolution; the median exact; the counts within 3·10⁻⁷. The deciles, reported, off
+  by up to 2·10⁻³, where the rows near the axes are fewest.
 
