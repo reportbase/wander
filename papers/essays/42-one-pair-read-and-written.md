@@ -265,6 +265,15 @@ middle is the thumb itself: half of what a read holds falls below it, half above
 question a fold answers. Two buckets with the same water is that middle once someone draws a second bucket, which is
 already a step toward the double vantage; the single vantage never needs it (R1677).
 
+Then Tom changed the water into a river: "think of n as continuously flowing water, k as the resivour" The river never
+stops, and nobody can say how much has flowed. The reservoir is the single vantage's one bucket, marked off into K bands
+that each hold the same share of what a read can hold, so the whole river always has a band to stand in. It is not a
+tank that fills up: each read is one look at where the water stands, and what piles up is the list of bits the reads
+leave. And what keeps the water throttled? "what is the device to keep water throttled" A spillway holds a reservoir's
+level by letting the extra pour away; the single vantage keeps every drop, folding the far water in toward the thumb so
+that half of an endless river always stands on each side of it. No dam does that; the geometry does it for nothing
+(R1678).
+
 How are the folds put together? Tom asked to see it: "Can we show how to create a bytes as a synthesis of reads,
 similar to parallax" (BYS). There are two ways, and the first is parallax's: move the standpoint between reads. The
 baker can keep the slab still and move the knife: each new fold is made at the middle, in heat, of the half kept so
