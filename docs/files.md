@@ -49,3 +49,7 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
   "Relation space: what it is, with examples", following R1692 to R1694 (one relation space, h and v in different
   stuff, buckets and boost or shear pairs not relation spaces, geometry its completion); the essays.html card follows.
   SPN "Essay 43 rewritten".
+
+- **R1694, the case** (18 Dec 2026, Tom: "but shv has no V", "but it has h and v", "yes, add it"): R1694 in SPN, its
+  CLAUDE.md line and *Reads and Writes* §6 now say the line between the vantages falls at the change of case: the
+  single vantage has h and v (shares, no size) and no H or V; the double vantage has H and V declared equal.
