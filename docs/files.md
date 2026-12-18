@@ -1641,6 +1641,12 @@ tested on measured data or exact mathematics; pages and engine work only where t
   into where the read did better at a measured size, matched, or lost; the pattern (it wins where the carried route
   must declare what it does not know, where the sample is contaminated, and where the arithmetic is the question); the
   next runs aimed there; and the band rule, R1668. SPN "The stock-take of 17 December", "R1668".
+- `plans/relation-spaces.md` revised (18 Dec 2026, R1689; Tom: "I think relation spaces are like h and v, different, but
+  anchored to each other, cant have one without the other"): the test is anchoring (neither part had without the other)
+  and difference, not a kept whole; re-sorted into anchored pairs (directions, oscillations, amplitudes, polarization,
+  an event's time and place, a particle's energy and momentum, a free particle's place and momentum) and buckets
+  (isotopes, parent and daughter, pools, alleles, two detectors); KDT run 2 aimed at a turn, a boost and a shear, each on
+  an anchored pair. SPN "R1689".
 - `plans/relation-spaces.md` (18 Dec 2026, R1688; Tom: "we should catalog known relation spaces. just being related is
   not enough."): the test (a whole the physics keeps, what one gains the other loses, the trade named), the strict
   relation spaces in amplitudes and in amounts with their data and the series' runs, the pairs that fail (KDT's caesium
