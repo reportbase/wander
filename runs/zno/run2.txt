@@ -1,0 +1,14 @@
+ZNO run 2 (plans/zno-plan.md). mpmath 1.4.1, 40 digits.
+
+Z3 again. The Cauchy map in energy (half-width 1/2, so Gamma = 1), its transform by direct quadrature.
+   tick h (lifetimes)   P(h) by quadrature          exp(-h)                     rate(h)/Gamma - 1   how
+   0.001                0.99900049983337499167      0.99900049983337499167      -1.49e-38           first half period in 8 pieces, the tail by the oscillatory rule
+   0.01                 0.99004983374916805357      0.99004983374916805357      -3.9e-40            first half period in 6 pieces, the tail by the oscillatory rule
+   0.1                  0.90483741803595957316      0.90483741803595957316      1.38e-40            first half period in 4 pieces, the tail by the oscillatory rule
+   1                    0.3678794411714423216       0.3678794411714423216       0.0                 first half period in 3 pieces, the tail by the oscillatory rule
+   10                   0.000045399929762484851536  0.000045399929762484851536  0.0                 the oscillatory rule from 0 (the half period is narrower than the peak)
+   30                   9.3576229688401746049e-14   9.3576229688401746049e-14   8.49e-40            the oscillatory rule from 0 (the half period is narrower than the peak)
+  => Z3 (run 2): held  (largest |rate/Gamma - 1| = 1.49e-38)
+
+Killed: none.
+(4 s)

@@ -231,8 +231,8 @@ rest held.
 - **Z4, the plateau: the 2% band held, the sign clause was killed.** (Γ − rate)·h over ln|Z|² at h = 1, 3, 10: A
   0.9986, 0.9995, 1.0008; B 1.000001, 0.999999, 1.000002; D 1.00001, 1.00002, 1.00006 (reported: C 1.019, 0.982,
   0.873; S 0.993, 1.004, 0.982). But ln|Z|² is negative on set B (p = 3/2), so there the plateau's rate is above Γ:
-  the prediction "ln|Z|² positive on every set" was wrong, and with it the plan's sentence that a keeping cycle on
-  the plateau slows the decay. On B the cycle hastens the decay at every tick from 2·10⁻⁴ lifetimes to the
+  the prediction "ln|Z|² positive on every set" was wrong, and with it (e)'s wording of the plateau as Γ "less an
+  offset": the offset has either sign. On B the cycle hastens the decay at every tick from 2·10⁻⁴ lifetimes to the
   crossover, by up to 4.75 times at h = 0.0015.
 - **Z4, long ticks, held.** t_L = 37.63, 55.20, 24.88, 49.99 (predicted 38, 55.5, 25, 50); P·t^(2(p+1)) over
   (c₀Γ(p + 1))² at t_L + 20: 1.00003, 1.00009, 1.00014, 1.00009; slope of ln P in ln t −2.985, −4.999, −2.992, −3.005.
@@ -312,3 +312,15 @@ pieces, with breakpoints at ½, 2, 8, … lifetimes⁻¹, and the oscillatory ru
   killed with its cause unknown.
 
 Nothing else is run again: Z4's two kills and D2's are wrong predictions, not faults, and stand as recorded.
+
+### Run 2 (18 Dec 2026; `python3 runs/zno/zno2.py`, output `runs/zno/run2.txt`, 4 s; the first and only attempt)
+
+**Z3 held.** P(h) by quadrature equals e^(−h) to the twenty figures printed at all six ticks; the largest
+|rate/Γ − 1| is 1.5·10⁻³⁸, at h = 0.001, where run 1 gave 0.0078. Run 1's Z3 stays recorded as killed: its fault was
+the oscillatory rule's first panel, as guessed. So the exponential's indifference to the tick is shown by quadrature
+for the Cauchy map at ticks from 10⁻³ to 30 lifetimes; that it is the only such survival is Cauchy's functional
+equation, cited, not run.
+
+Standing after both runs: Z1, Z2, Z3 (run 2), Z5 and D1 held; Z4 held in its decomposition, short ticks, the
+plateau's band, long ticks, the lower edge and the widening, and was killed in the plateau's sign and the window's
+upper edge; D2 held in the side and was killed in its band and its sign criterion.
