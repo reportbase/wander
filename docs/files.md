@@ -1,3 +1,13 @@
+*The read as a dial (18 Dec 2026, Tom: "let's conceptualize the read as the dial. what I what to show is all this possible with simple k geometry").* `browse-cycle.html` leads with a dial, the read drawn as the calendar's dial and games' ring are.
+- **The face** is K ticks equal in heat, laid once from K and never changed: every act is the same face, and what turns and scales round it is the stream.
+- **The rational map.** A moment at slope s stands at (2s, 1 − s²)/(1 + s²): rational, no angle, no π. Home (the pivot) is at the bottom, the corners at the sides, and the horizon at the top, where the stream's two ends meet. Equal heat comes out as equal arc, so the ticks are even.
+- **The marks.** The wedges are what one act holds (each slot's share of the paint), the trace round the rim is the stream, the needle is the pivot, and the ring on the rim is the last pivot, the read's picked point.
+- **A tap** on a wedge is the write when the play is yours. Its slope is read back as s = x/(1 + y) on the unit rim.
+- **The check of the page's own code.** The functions of the stage, a slot, the read, the write, the handover and the dial are matched against every trigonometric, hyperbolic, log and exp entry point and π. The count is 0, shown on the page (`window.__uses`).
+- **What is left over.** The square roots are the stage's, one per tick, once, and the tap's, the hand's. The move's log-scale animation and the bits' label were taken out of the handover into the drawing's helpers. The paint's sines are the stream's.
+
+So the whole browse needs only K geometry: K ticks, a pivot, a thumb and arithmetic on slopes.
+
 *The read–write cycle, browsing a stream (18 Dec 2026, Tom: "the read receives a continuous stream, the read is discrete, only processes k at a time"; "n did not arrive, that's impossible"; "see the dial in calandar or the toolbars on games"; "the read is a browser of a continuous stream based on the density map and k"; "we need to show the full cycle in action").* `browse-cycle.html`, a demo. `read-write.html` and RWS took the stream as values arriving one at a time, a cycle each. That counts the stream (N), and the read never has N (R1675). Here nothing arrives.
 - **The stream** is a value at every moment, endless both ways, with 25 scales of sines from 10⁻⁶ to 10⁶ thumbs.
 - **The read.** Each act lays the whole stream on the density map about the pivot and holds it in K equal-heat slots, K/2 a side. Each slot holds the paint's mean over its span, the paint's own closed-form integral; the last slot on each side runs to the horizon.

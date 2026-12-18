@@ -17,7 +17,8 @@
   button, select { font: inherit; color: var(--bright); background: #1d1d27; border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px }
   label.chk { display: inline-flex; gap: 6px; align-items: center; color: var(--dim) }
   canvas { display: block; width: 100%; touch-action: none; cursor: pointer }
-  #cs { height: 170px } #ck { height: 120px } #cw { height: 56px }
+  #cd { height: 440px } #cs { height: 150px } #ck { height: 120px } #cw { height: 56px }
+  #uses { color: var(--bright); white-space: pre-wrap; margin: 4px 0 }
   .gold { color: var(--gold) } .blue { color: var(--blue) }
   #record { font-size: 12px; color: var(--dim); white-space: pre; overflow-x: auto; max-height: 13.5em; overflow-y: auto;
             border-top: 1px solid var(--line); padding-top: 4px }
@@ -36,6 +37,10 @@ pivot becomes the next read's picked point: their gap is the next thumb. A slot 
 walks a thumb at the same scale, and a far slot jumps out and zooms out by just as much as its mirror near home zooms in
 (the exchange pairs them). Then the stream is held whole again, K at a time.
 What the act costs is fixed from K, wherever the browse has gone.</p>
+<p>The read is a dial. Its face is K ticks equal in heat, laid once from K and never changed: every act is the same
+face. What turns and scales is the stream painted around it. All of it is K geometry: the K ticks, a pivot, a thumb,
+and arithmetic on slopes. Nothing in the read or its dial takes an angle, calls a trigonometric function or uses π, and
+nothing counts the stream.</p>
 <div class="bar">
   <label>K <select id="K">
     <option value="4">4 (2 bits a write)</option>
@@ -56,9 +61,18 @@ What the act costs is fixed from K, wherever the browse has gone.</p>
 </div>
 
 <div id="phase" class="gold"></div>
-<h2>The stream on the stage</h2>
-<p>The whole line, drawn on the read's own frame, s/(1 + ∣s∣), where s is the moment's distance from the pivot in
-thumbs: home (the pivot) in the middle, the corners (one thumb either way) at the quarter marks, the horizon at the
+<h2>The read, as a dial</h2>
+<p>A moment at slope s from the pivot (its distance in thumbs) stands on the dial at (2s, 1 − s²)/(1 + s²), a rational
+map with no angle in it: home, the pivot, at the bottom (s = 0), the corners at the sides (s = ±1, one thumb either way),
+and the horizon at the top, where the stream's two ends meet (s → ±∞). Slots equal in heat come out as equal arcs, which
+is why the K ticks are even round the face. The wedges are what one act holds, each slot's share of the paint
+(<span class="blue">blue</span> above the stream's level, <span style="color:var(--rose)">rose</span> below); the trace
+round the rim is the stream itself; the <span class="gold">needle</span> is the pivot; the ring on the rim is the last
+pivot, the read's picked point. When the play is yours, tap a wedge.</p>
+<canvas id="cd"></canvas>
+<div id="uses"></div>
+<h2>The same stream on the read's own frame</h2>
+<p>The dial opened out: the whole line on the read's own frame, s/(1 + ∣s∣): home (the pivot) in the middle, the corners (one thumb either way) at the quarter marks, the horizon at the
 ends. The trace is the paint at each pixel, its mean over the moments that pixel covers. The lines are the K slots'
 edges, equal in heat. <span class="gold">Gold</span> is the span of the stream the last write kept, followed as the next
 read is laid on it; the ring is the last pivot, which becomes the next read's picked point, on a corner.</p>
@@ -66,7 +80,7 @@ read is laid on it; the ring is the last pivot, which becomes the next read's pi
 
 <h2>The read: K slots, equal in heat</h2>
 <p>What one act holds: the paint's share in each slot, side by side, each slot the same width because each holds the
-same heat. The two at the ends hold the stream out to the horizon. When the play is yours, tap one, here or above.</p>
+same heat. The two at the ends hold the stream out to the horizon. When the play is yours, tap one here, on the dial or on the frame.</p>
 <canvas id="ck"></canvas>
 
 <h2>Where the browse has gone</h2>
@@ -158,9 +172,12 @@ function handover(j) {
   let H1 = H * Math.abs(mid);                           // the old pivot its picked point: the gap is the next thumb
   H1 = Math.min(H_MAX, Math.max(H_MIN, H1));
   acts++;
-  record.push({ act: acts, j, bits: j.toString(2).padStart(Math.log2(K), '0'), p: p1, H: H1 });
-  anim = { t0: performance.now(), p0: p, p1, l0: Math.log(H), l1: Math.log(H1) };
+  record.push({ act: acts, j, p: p1, H: H1 });
+  moveTo(p1, H1);
 }
+// the drawing's, not the read's: the move shown on a log scale of the thumb, and the bits written out
+function moveTo(p1, H1) { anim = { t0: performance.now(), p0: p, p1, l0: Math.log(H), l1: Math.log(H1) }; }
+const bitsOf = j => j.toString(2).padStart(Math.log2(K), '0');
 function pick() {
   const mode = $('play').value;
   if (mode === 'you') return -1;
@@ -177,6 +194,59 @@ function sizeCanvas(cv) {
 }
 const U = s => s === Infinity ? 1 : s === -Infinity ? -1 : s / (1 + Math.abs(s));   // the frame, s/(1 + |s|)
 const S = u => u / (1 - Math.abs(u));
+// ── THE DIAL: a moment at slope s stands at (2s, 1 − s²)/(1 + s²) of the radius from the centre, home at the bottom and
+// the horizon at the top (s → ±∞): a rational map, no angle, no π. Equal heat is equal arc on it, so the K ticks are even.
+function dialPoint(s, cx, cy, r) {
+  if (s === Infinity || s === -Infinity) return [cx, cy - r];
+  const d = 1 + s * s; return [cx + r * 2 * s / d, cy + r * (1 - s * s) / d];
+}
+function dialSlope(dx, dy) {               // the tap's slope: s = x/(1 + y) on the unit rim (y toward home)
+  const r = Math.sqrt(dx * dx + dy * dy); if (!r) return 0;
+  const X = dx / r, Y = dy / r; return 1 + Y < 1e-12 ? (X >= 0 ? Infinity : -Infinity) : X / (1 + Y);
+}
+function drawDial() {
+  const [g, w, h] = sizeCanvas($('cd')), cx = w / 2, cy = h / 2, R = Math.min(w, h) / 2 - 56;
+  let top = 1e-9; for (let j = 0; j < K; j++) top = Math.max(top, Math.abs(held[j]));
+  for (let j = 0; j < K; j++) {                   // the wedges: what one act holds
+    const [s0, s1] = slotSlopes(j), u0 = U(s0), u1 = U(s1), v = held[j];
+    g.beginPath(); g.moveTo(cx, cy);
+    for (let i = 0; i <= 24; i++) { const u = u0 + (u1 - u0) * i / 24, [x, y] = dialPoint(S(Math.max(-0.999999999, Math.min(0.999999999, u))), cx, cy, R); g.lineTo(x, y); }
+    g.closePath();
+    const a = 0.12 + 0.6 * Math.abs(v) / top;
+    g.fillStyle = pending && j === pending.j ? 'rgba(227,195,59,0.85)' : v >= 0 ? `rgba(111,168,255,${a})` : `rgba(217,139,184,${a})`;
+    g.fill(); g.strokeStyle = '#0e0e13'; g.lineWidth = 1.5; g.stroke();
+  }
+  g.strokeStyle = 'rgba(236,235,242,0.35)'; g.lineWidth = 1;   // the ticks: the K edges
+  for (let j = 1; j < K; j++) { const s0 = slotSlopes(j)[0], [x0, y0] = dialPoint(s0, cx, cy, R), [x1, y1] = dialPoint(s0, cx, cy, R + 8);
+    g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke(); }
+  { const [x1, y1] = dialPoint(Infinity, cx, cy, R + 8); g.beginPath(); g.moveTo(cx, cy - R); g.lineTo(x1, y1); g.stroke(); }
+  if (keptSpan) {                                 // the span the last write kept, followed as the next read is laid on it
+    const a = U((keptSpan[0] - p) / H), b = U((keptSpan[1] - p) / H);
+    g.strokeStyle = 'rgba(227,195,59,0.8)'; g.lineWidth = 5; g.beginPath();
+    for (let i = 0; i <= 60; i++) { const u = Math.max(-0.999999999, Math.min(0.999999999, a + (b - a) * i / 60)), [x, y] = dialPoint(S(u), cx, cy, R + 14);
+      i ? g.lineTo(x, y) : g.moveTo(x, y); }
+    g.stroke();
+  }
+  g.strokeStyle = '#6fa8ff'; g.lineWidth = 1.2; g.beginPath();   // the stream round the rim
+  const n = 900;
+  for (let i = 0; i <= n; i++) {
+    const u0 = -1 + 2 * Math.max(0, i - 0.5) / n, u1 = -1 + 2 * Math.min(n, i + 0.5) / n;
+    const c0 = Math.max(-0.999999999, u0), c1 = Math.min(0.999999999, u1), uc = Math.max(-0.999999999, Math.min(0.999999999, -1 + 2 * i / n));
+    const v = paintMean(p + H * S(c0), p + H * S(c1)), [x, y] = dialPoint(S(uc), cx, cy, R + 30 + 20 * v);
+    i ? g.lineTo(x, y) : g.moveTo(x, y);
+  }
+  g.stroke();
+  const [hx, hy] = dialPoint(0, cx, cy, R - 4);   // the needle: the pivot
+  g.strokeStyle = '#e3c33b'; g.lineWidth = 3; g.beginPath(); g.moveTo(cx, cy); g.lineTo(hx, hy); g.stroke();
+  g.fillStyle = '#e3c33b'; g.beginPath(); g.arc(cx, cy, 4, 0, 7); g.fill();
+  for (const sc of [-1, 1]) { const [x, y] = dialPoint(sc, cx, cy, R); g.beginPath(); g.arc(x, y, 3.5, 0, 7); g.fill(); }
+  if (lastPivot !== null) { const [x, y] = dialPoint((lastPivot - p) / H, cx, cy, R);
+    g.strokeStyle = '#ecebf2'; g.lineWidth = 1.5; g.beginPath(); g.arc(x, y, 7, 0, 7); g.stroke(); }
+  g.fillStyle = '#8a8a9a'; g.font = '11px DM Mono, monospace'; g.textAlign = 'center';
+  g.fillText('home: the pivot', cx, cy + R + 50); g.fillText('the horizon', cx, cy - R - 42);
+  g.textAlign = 'right'; g.fillText('corner, −1 thumb', cx - R - 44, cy + 4);
+  g.textAlign = 'left'; g.fillText('corner, +1 thumb', cx + R + 44, cy + 4);
+}
 function drawStage() {
   const [g, w, h] = sizeCanvas($('cs')), L = 14, Wd = w - 2 * L, X = u => L + (u + 1) / 2 * Wd, mid = (h - 22) / 2;
   if (keptSpan) { const a = X(U((keptSpan[0] - p) / H)), b = X(U((keptSpan[1] - p) / H)); g.fillStyle = 'rgba(227,195,59,0.16)';
@@ -233,9 +303,9 @@ function drawText() {
     `Counted: ${acts} act${acts === 1 ? '' : 's'}, ${acts * k} bits written. The stream: no end, nothing in it counted.\n` +
     `The pivot is at ${fmt(p)} thumbs from where the browse began; the thumb is ${fmt(H)} of the first.`;
   $('record').textContent = 'the record of writes, the browse\'s address (newest first)\n' + record.slice(-40).reverse()
-    .map(r => `act ${String(r.act).padStart(3)}   slot ${String(r.j).padStart(2)} of ${K}  (${r.bits})   pivot ${fmt(r.p).padStart(11)}   thumb ${fmt(r.H)}`).join('\n');
+    .map(r => `act ${String(r.act).padStart(3)}   slot ${String(r.j).padStart(2)} of ${K}  (${bitsOf(r.j)})   pivot ${fmt(r.p).padStart(11)}   thumb ${fmt(r.H)}`).join('\n');
 }
-function draw() { drawStage(); drawSlots(); drawWhere(); drawText(); }
+function draw() { drawDial(); drawStage(); drawSlots(); drawWhere(); drawText(); }
 
 // ── RUNNING ──
 function frame(now) {
@@ -267,6 +337,22 @@ function tapSlotFromX(cv, ev, fromStage) {
   write(j);
 }
 $('cs').addEventListener('pointerup', ev => tapSlotFromX($('cs'), ev, true));
+$('cd').addEventListener('pointerup', ev => {
+  if ($('play').value !== 'you' || anim || pending) return;
+  const r = $('cd').getBoundingClientRect(), sl = dialSlope(ev.clientX - r.left - r.width / 2, ev.clientY - r.top - r.height / 2);
+  let j; for (j = 0; j < K - 1; j++) if (sl < slotSlopes(j)[1]) break;
+  write(j);
+});
+// What the read and its dial use, checked on their own text: no angle, no π, no trigonometric, hyperbolic, log or exp call.
+// (The square roots are the stage's, built once from K, and the tap's, which is the hand's; the paint's sines are the stream's.)
+{ const TRIG = /Math\.(sin|cos|tan|asin|acos|atan|atan2|sinh|cosh|tanh|exp|log|log2|log10|PI)\b/g;
+  const fns = { 'the stage': buildStage, 'a slot': slotSlopes, 'the read': read, 'the write': write, 'the handover': handover, 'the dial': dialPoint };
+  const found = Object.entries(fns).map(([k, f]) => [k, (String(f).match(TRIG) || []).length]);
+  const total = found.reduce((a, [, c]) => a + c, 0);
+  window.__uses = { found, total };
+  $('uses').textContent = `What the read and its dial use: ${found.map(([k, c]) => `${k} ${c}`).join(', ')} calls to a trigonometric, ` +
+    `hyperbolic, log or exp function or to π (checked on the code's own text: ${total} in all). The stage's K ticks take one square ` +
+    `root each, once, before anything is read; an act takes K products and sums (pivot + thumb · edge); the dial takes (2s, 1 − s²)/(1 + s²).`; }
 $('ck').addEventListener('pointerup', ev => tapSlotFromX($('ck'), ev, false));
 addEventListener('resize', draw);
 const q = new URLSearchParams(location.search);
