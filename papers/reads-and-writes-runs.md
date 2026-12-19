@@ -1,6 +1,19 @@
 
 
 
+## 77. Thomas's ½ by the two routes (THP run 1)
+
+`plans/thp-plan.md`, `runs/thp/thp.py` (`run1.txt`), `thp-diag.py` (`run1-diag.txt`, written after the run); SPN "THP run
+1". Fractions for the single vantage's route, mpmath at 60 digits for the double vantage's and the referee. Predictions P1
+to P6 written first and merged before any script.
+
+- Run 1 (19 Dec 2026, Tom: "yes"): **killed: P4, on its band.** Boosts held as projective pairs [[1, p], [p̄, 1]] at rational
+  half-slopes: two compose to a turn whose pair is 1 + q p̄ (500/500 exact; TWG's formula by rapidities and angles to
+  4.6·10⁻⁵⁹). Thomas's step is exact in slopes, tan(Ω/2)/t = (1 − γ)/(1 + γt²) (180/180), and (γ − 1)/β² = γ²/(γ + 1) → ½.
+  The angle ratio's t² term, −γ(1 + γ)/3, is right (the gap falls 100-fold per tenfold t), but at a = 4/5 and 9/10 the next
+  term passed the fixed 10⁻⁶ band. The cycle of 1,000 frame steps keeps α^N exactly at 12.55 bits a step; float pairs (no
+  call) and float angles (five calls a step) both end within 2·10⁻¹⁴ rad of Ω₁₀₀₀ = −13.33.
+
 ## 76. The tick on a write that keeps (ZNO runs 1 and 2)
 
 `plans/zno-plan.md`, `runs/zno/zno.py` (`run1.txt`), `zno_data.py` (`run1-data.txt`), `zno2.py` (`run2.txt`); SPN "ZNO

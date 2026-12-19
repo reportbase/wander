@@ -1,0 +1,9 @@
+a = 1/10, gamma = 1.0202: gap 6.12e-9 at t = 1e-4, 6.12e-11 at 1e-5, ratio 100.0; gap/t^2 at 1e-4 = 0.612227
+a = 2/10, gamma = 1.08333: gap 7.3e-9 at t = 1e-4, 7.3e-11 at 1e-5, ratio 100.0; gap/t^2 at 1e-4 = 0.730372
+a = 3/10, gamma = 1.1978: gap 9.89e-9 at t = 1e-4, 9.89e-11 at 1e-5, ratio 100.0; gap/t^2 at 1e-4 = 0.989398
+a = 4/10, gamma = 1.38095: gap 1.55e-8 at t = 1e-4, 1.55e-10 at 1e-5, ratio 100.0; gap/t^2 at 1e-4 = 1.54632
+a = 5/10, gamma = 1.66667: gap 2.86e-8 at t = 1e-4, 2.86e-10 at 1e-5, ratio 100.0; gap/t^2 at 1e-4 = 2.8642
+a = 6/10, gamma = 2.125: gap 6.59e-8 at t = 1e-4, 6.59e-10 at 1e-5, ratio 100.0; gap/t^2 at 1e-4 = 6.58759
+a = 7/10, gamma = 2.92157: gap 2.06e-7 at t = 1e-4, 2.06e-9 at 1e-5, ratio 100.0; gap/t^2 at 1e-4 = 20.577
+a = 8/10, gamma = 4.55556: gap 1.07e-6 at t = 1e-4, 1.07e-8 at 1e-5, ratio 100.0; gap/t^2 at 1e-4 = 107.296
+a = 9/10, gamma = 9.52632: gap 1.83e-5 at t = 1e-4, 1.83e-7 at 1e-5, ratio 99.9999; gap/t^2 at 1e-4 = 1828.95

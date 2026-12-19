@@ -1,0 +1,47 @@
+THP: Thomas's 1/2 by the two routes (plans/thp-plan.md); 60-digit mpmath referee
+
+P6 / P1. The evidence block
+  P1 held: the block names no root, pi or transcendental call (found: none)
+
+P1. The leftover of two boosts is the pair 1 + q conj(p), against the double vantage's rapidities and angles
+  P1 held: product's diagonal is (1 + q conj p, its conjugate) exactly in 500/500
+  P1 held: slope of the pair against TWG's formula by the angle route: worst 4.61e-59
+
+P2. Thomas's step: tan(Omega/2)/t = (1 - gamma)/(1 + gamma t^2), exactly, at any direction of the velocity
+  P2 held: 180/180 exact (9 speeds x 5 steps x 4 directions)
+  e.g. a = 1/2, t = 1/100: leftover pair 30005/40004 + -50/10001 i, slope/t = -4000/6001 = (1 - 5/3)/(1 + (5/3)/10^4)
+
+P3. The 1/2
+  P3 held: (gamma - 1)/beta^2 = gamma^2/(gamma + 1) = (1 + a^2)^2/(2(1 - a^2)) exactly at 9/9 speeds
+  P3 held: limit at a -> 0: 1/2; series 3*a**2/2 + 1/2
+
+P4. The angle route reaches 1 - gamma only as t -> 0: ((Omega/delta)/(1 - gamma) - 1)/t^2 against -gamma(1 + gamma)/3
+  a = 1/10: -0.687004721286 against -0.687004727409
+  a = 1/5: -0.752314807511 against -0.752314814815
+  a = 3/10: -0.877510757727 against -0.877510767621
+  a = 2/5: -1.09599393767 against -1.09599395314
+  a = 1/2: -1.48148145284 against -1.48148148148
+  a = 3/5: -2.21354160079 against -2.21354166667
+  a = 7/10: -3.81904375168 against -3.81904395745
+  a = 4/5: -8.43621291881 against -8.43621399177
+  a = 9/10: -33.4256511472 against -33.4256694367
+  P4 KILLED: worst gap 1.83e-5 (band 1e-6)
+
+P5. The cycle at a = 1/2, t = 1/100: each step a pure boost in the frame's own terms, the leftover kept
+  N = 250: frame pair = alpha^N exactly: True; against (cos, sin)(N Omega_1/2): 1.94e-61; pair 3138 bits; velocity still at |v| = 1/2: True
+  P5a held: N = 250
+  N = 500: frame pair = alpha^N exactly: True; against (cos, sin)(N Omega_1/2): 3.89e-61; pair 6276 bits; velocity still at |v| = 1/2: True
+  P5a held: N = 500
+  N = 1000: frame pair = alpha^N exactly: True; against (cos, sin)(N Omega_1/2): 7.31e-61; pair 12551 bits; velocity still at |v| = 1/2: True
+  P5a held: N = 1000
+  the fraction cycle took 11.2 s; Omega_1 = -0.013330914054551, N Omega_1 at 1000 = -13.330914054551
+  P5bits held: bits/N: 12.552 at 250, 12.552 at 500, 12.551 at 1000; ratio 1000:500 0.9999
+  P5b held: float pairs, no call: error in Omega_N 1.6e-14 rad
+  P5c held: float angles: error in Omega_N 9.83e-15 rad
+
+P6. The calls (counted, not banded)
+  single vantage (P1, P2, P5a, P5b): no root, no transcendental call (the block's text, P1)
+  double vantage, P1 over 500 compositions: {'atanh': 1000, 'tanh': 1000, 'atan2': 1000, 'sqrt': 1000}
+  double vantage, P5c over 1000 steps: {'atan': 1, 'cos': 2000, 'sin': 2000, 'atan2': 1000}
+
+Verdicts: P1 held; P2 held; P3 held; P4 KILLED; P5a held; P5bits held; P5b held; P5c held
