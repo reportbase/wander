@@ -10120,6 +10120,43 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   opening them, the comparison at 1 μs ours and not the paper's, the plan's "at most" slip, one family of spreads, two
   papers not read, the reading not searched. A reproduction; no tick found; R1435 open. Listed in the essays' README
   and `essays.html`.
+- **DCH plan written** (19 Dec 2026; Tom: "explore the read write hypothesis", then "yes, write the DCH plan and run
+  it"; `plans/dch-plan.md`; no new rule). The exploration first: ZNO found no tick and a pair that turned about 10¹³
+  times with at most a fifth of a keeping write landed, so a pair's own turning does not write; the hypothesis says a
+  write records a read (R1319), and that clause had no test (no paper or plan here spoke of decoherence). DCH reads
+  decoherence as writes: a pair met by a third party left in one of two states at slope s keeps h = 1/√(1 + s²) of its
+  contrast, h² the heat (R1558), the two states h and v itself (R1693); meetings compose as products; for a scattered
+  photon the overlap is the kick's characteristic function at the separation, so one event is both of ZNO's writes.
+  Predictions before any script or plotted point: X1 to X4 exact (one meeting, products and bits that do not add, the
+  dipole's g, one event two writes and the Cauchy kick as the first-power case); K1 to K3 on Kokorowski et al. (2001)
+  (many photons with nothing fitted, each photon the same factor, a few photons and the share that met none); H1, H2 on
+  Hornberger et al. (2003) (each collision a whole write; nine gases). What was read of the two papers beforehand is
+  declared. Under R1696: the cycle's write as measured events make it, what is kept, what the record holds, on paint
+  that is not Cauchy.
+- **DCH run 1** (19 Dec 2026; `runs/dch/dch.py`, `dch_data.py`; `run1.txt`, `run1-data.txt`; no new rule). **K2, K3 and
+  H2 killed; X1 to X4, K1 and H1 held.** Held: X1 (a meeting's contrast h exact at twelve Pythagorean slopes; the
+  corner keeps 0.7071 and its record holds 0.3991 bits; 1/ln 2 bits for each unit of contrast lost at home), X2
+  (products to 8·10⁻⁴¹; 64 meetings at s = 1/8 hold 0.520 bits, not 0.712), X3 (g to 1.5·10⁻³⁷, its first zero at d/λ =
+  0.43667), X4 (10⁶ kicks within 1.13 standard errors of e^(ix)g(x), variance 0.39977 k₀²; Cauchy kicks e^(−γd), number
+  and separation trading exactly), K1 (Kokorowski's Fig. 4: the power of d 1.89 ± 0.10 and 1.99 ± 0.11, κ′ 5.55% and
+  5.38% under the value from the paper's stated photon numbers), H1 (Hornberger's Fig. 2: ln V a line in pressure over
+  2.9 mean collisions, p₀ = 0.810·10⁻⁶ mbar, 15.4% under the bare formula; its p² clause held by 0.003, 0.147 against
+  0.15, and would not have held unweighted). Killed: K2's envelope at d/λ = 0.06 (5 of 8 points inside, the three past
+  seven photons below it, the plan's form for the detector's acceptance flattening too much; its ratios held, 4.047 and
+  7.264); K3's fits (σ_n²/n̄ = 0.73, 0.12, 0.29, 0.42 against a band of 0.4 to 2.5 set from the many-photon pairs, and
+  19 of 26 points within 0.05 at n̄ = 0.9; its floor held, 0.2893); H2 (measured p₀ 0.50 to 0.86 of the bare formula's
+  on nine gases, 6 of 9 within 30%; the paper's own plotted theory 0.80 to 0.85 of the formula). All three are sizes
+  the plan set for the apparatus; none is the meeting's rule, and no corrected form was tested. Reported: a whole write
+  for every photon misses the points nearer than 0.3λ by 0.32 to 0.47 rms where the partial write is within 0.017 to
+  0.033. One fault in the script after its first execution (the d = 0 point counted in three series of Fig. 2),
+  corrected, no verdict changed; two diagnostics added after the kills and marked so. Declared in the run: what was
+  seen in numbers while the axes were worked out, and each choice made on seeing the figures (the 0.1 floor on Fig. 4's
+  fits; the slope through the origin; the left axis of Hornberger's Fig. 2 read from its 1-2-5 ticks). What stands: on
+  these measurements a write lands at a meeting and on no tick, its size 1 − h, a share set by the slope at which the
+  third party is left, level at home because the kick has a variance; ZNO's ion had at most 0.204 of a whole write's
+  worth land in 960 s. A reproduction of decoherence theory; the reading ours and not searched; whether a record never
+  read is a write stays open (R1319), as does R1435. *Reads and Writes* §15 has the account, the runs file §79 the
+  record. `npm test` not run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

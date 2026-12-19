@@ -1,0 +1,103 @@
+X1. One meeting: the pair in equal parts, the third party left at slope s = v/h
+   triple        h = overlap    s = v/h     contrast   C^2 + D^2   mixture's contrast   bits in the record
+   ( 3, 4, 5)   3/5            4/3         3/5        1           3/5                  0.53100441
+   ( 5,12,13)   5/13           12/5        5/13       1           5/13                 0.76480662
+   ( 8,15,17)   8/17           15/8        8/17       1           8/17                 0.67724304
+   ( 7,24,25)   7/25           24/7        7/25       1           7/25                 0.85855946
+   (20,21,29)   20/29          21/20       20/29      1           20/29                0.42120538
+   (12,35,37)   12/37          35/12       12/37      1           12/37                0.82074393
+   ( 9,40,41)   9/41           40/9        9/41       1           9/41                 0.90498275
+   (28,45,53)   28/53          45/28       28/53      1           28/53                0.6139811
+   (11,60,61)   11/61          60/11       11/61      1           11/61                0.93141391
+   (16,63,65)   16/65          63/16       16/65      1           16/65                0.88532449
+   (33,56,65)   33/65          56/33       33/65      1           33/65                0.63695355
+   (48,55,73)   48/73          55/48       48/73      1           48/73                0.46126209
+   at the corner, s = 1: contrast kept 0.70710678, the record holds 0.39912396 bits
+   at home, s = 1/1024: bits per unit of contrast lost 1.44269492623; 1/ln 2 = 1.44269504089; difference -1.15e-7
+   down the slopes: s, contrast lost 1 - C, bits, bits/(1 - C)
+     1/1     0.29289322     0.39912396     1.3626944
+     1/2     0.10557281     0.14951037     1.4161826
+     1/4     0.0298575      0.042858318    1.4354289
+     1/16    0.0019474215   0.0028086228   1.4422264
+     1/64    0.00012204797  0.00017607441  1.4426657
+     1/256   7.6293072e-6   1.100675e-5    1.4426932
+     1/1024  4.7683682e-7   6.8793006e-7   1.4426949
+  => X1: held
+
+X2. n meetings at one slope s = 1/8
+   built: the joint state of the pair and n third parties, each in a frame of its own
+     n =  1  (   2 amplitudes a path)  contrast 0.992277876713668   h^n 0.992277876713668   difference 0.0
+     n =  2  (   4 amplitudes a path)  contrast 0.984615384615385   h^n 0.984615384615385   difference 0.0
+     n =  3  (   8 amplitudes a path)  contrast 0.977012063225765   h^n 0.977012063225765   difference 2.3e-41
+     n =  4  (  16 amplitudes a path)  contrast 0.969467455621302   h^n 0.969467455621302   difference 4.59e-41
+     n =  5  (  32 amplitudes a path)  contrast 0.961981108406907   h^n 0.961981108406907   difference 2.3e-41
+     n =  6  (  64 amplitudes a path)  contrast 0.954552571688666   h^n 0.954552571688666   difference 4.59e-41
+     n =  7  ( 128 amplitudes a path)  contrast 0.947181399046801   h^n 0.947181399046801   difference 1.15e-41
+     n =  8  ( 256 amplitudes a path)  contrast 0.939867147508841   h^n 0.939867147508841   difference 5.74e-41
+     n =  9  ( 512 amplitudes a path)  contrast 0.932609377523004   h^n 0.932609377523004   difference 0.0
+     n = 10  (1024 amplitudes a path)  contrast 0.925407652931782   h^n 0.925407652931782   difference 8.04e-41
+   the record: bits held by n meetings against n times one meeting's (0.011126286)
+     n =    1  contrast 0.99227788    bits 0.011126286   n x one 0.011126286 
+     n =    2  contrast 0.98461538    bits 0.022138045   n x one 0.022252573 
+     n =    3  contrast 0.97701206    bits 0.033036337   n x one 0.033378859 
+     n =    4  contrast 0.96946746    bits 0.043822218   n x one 0.044505145 
+     n =    8  contrast 0.93986715    bits 0.085862398   n x one 0.08901029  
+     n =   16  contrast 0.88335025    bits 0.16485672    n x one 0.17802058  
+     n =   32  contrast 0.78030767    bits 0.3042066     n x one 0.35604116  
+     n =   64  contrast 0.60888006    bits 0.52041547    n x one 0.71208232  
+     n =  256  contrast 0.13744439    bits 0.95654025    n x one 2.8483293   
+     n = 1024  contrast 0.00035686839  bits 0.99999916    n x one 11.393317   
+   less than n times one at every n from 2 to 64: True;  1 - bits at n = 1,024: 8.39e-7
+  => X2: held
+
+X3. A photon scattered: g(x), the characteristic function of the pattern (3/8)(1 + u^2)
+   x = 0.01   closed form 0.999980000107142593   by quadrature of the pattern, difference 1.5e-37
+   x = 0.1    closed form 0.998001071164058739   by quadrature of the pattern, difference 2.74e-39
+   x = 0.3    closed form 0.982086593103488475   by quadrature of the pattern, difference 9.18e-41
+   x = 1      closed form 0.810453458802209576   by quadrature of the pattern, difference 0.0
+   x = 2.744  closed form -0.000124926254924630743 by quadrature of the pattern, difference 2.23e-42
+   x = 4.25   closed form -0.335435836487532521  by quadrature of the pattern, difference 0.0
+   x = 10     closed form -0.0933732079032182041 by quadrature of the pattern, difference 0.0
+   x = 20     closed form 0.0698300243018608638  by quadrature of the pattern, difference 1.43e-42
+   at x = 0.1: g - (1 - x^2/5 + 3x^4/280) = -2.65e-10
+   first zero at x = 2.74370727, d/lambda = 0.43667457
+   past it the largest |g| = 0.33547881 at x = 4.2328659, d/lambda = 0.673682
+   Poisson: the sum over the number scattered against exp(-nbar (1 - e^(ix) g))
+     largest difference over three nbar and five separations: 1.16e-41
+     d/lambda = 0.06: x = 0.37699112, g = 0.9717912, per photon 1 - g cos x = 0.096451396
+     d/lambda = 0.13: x = 0.81681409, g = 0.87125444, per photon 1 - g cos x = 0.4035853
+     d/lambda = 0.16: x = 1.0053096, g = 0.80854496, per photon 1 - g cos x = 0.56675995
+  => X3: held
+
+X4. One event, two writes: the kick added and the contrast kept
+   1000000 draws: the kick (1 - u) k0 has mean 1.00059 k0 and variance 0.39977 k0^2 (2/5 = 0.4; -0.74 standard errors)
+   x = 0.3    mean of the pair's turned relation +0.93818 +0.29040i; e^(ix) g = +0.93822 +0.29023i; off by -0.73 and +0.94 standard errors; size 0.98210 against |g| 0.98209
+   x = 1      mean of the pair's turned relation +0.43750 +0.68235i; e^(ix) g = +0.43789 +0.68197i; off by -0.80 and +1.13 standard errors; size 0.81056 against |g| 0.81045
+   x = 2.744  mean of the pair's turned relation -0.00056 -0.00039i; e^(ix) g = +0.00012 -0.00005i; off by -1.01 and -0.46 standard errors; size 0.00068 against |g| 0.00012
+   x = 4.25   mean of the pair's turned relation +0.14915 +0.29997i; e^(ix) g = +0.14963 +0.30021i; off by -0.72 and -0.36 standard errors; size 0.33501 against |g| 0.33544
+   Cauchy kicks of scale 1: the contrast against e^(-d), and n kicks at d against one at n d
+     d = 0.001  by quadrature 0.99900049983337499167   e^(-d) 0.99900049983337499167   difference 1.15e-41
+     d = 0.1    by quadrature 0.90483741803595957316   e^(-d) 0.90483741803595957316   difference 0.0
+     d = 1      by quadrature 0.3678794411714423216    e^(-d) 0.3678794411714423216    difference 0.0
+     d = 10     by quadrature 0.000045399929762484851536 e^(-d) 0.000045399929762484851536 difference 2.8e-45
+     d = 30     by quadrature 9.3576229688401746049e-14 e^(-d) 9.3576229688401746049e-14 difference 1.38e-45
+     eight kicks at d = 0.1: 0.449328964117221591; one at d = 0.8: 0.449328964117221591; difference 5.74e-42
+   the dipole's kicks, eight at x = 0.3: g^8 = 0.8653628733; the Gaussian of the same variance 0.8658877481; difference -0.000525
+   eight at x = 1: g^8 = 0.1861335414; the Gaussian 0.201896518; under it by 7.807%
+   the level start: 1 - |g| over x^2/5 at x = 0.01, 0.1, 0.3: 0.99999464, 0.99946442, 0.99518927; for Cauchy kicks 1 - e^(-d) over d at 0.01: 0.99501663
+  => X4: held
+
+R. Reported, no prediction
+   one photon at Kokorowski's separations: overlap |g|, contrast lost, the record's bits, bits per unit lost
+     d/lambda = 0.06   |g| = 0.971791   1 - |g| = 0.0282088  bits = 0.0405032  bits/(1 - |g|) = 1.43583; slope s = 0.242689
+     d/lambda = 0.13   |g| = 0.871254   1 - |g| = 0.128746   bits = 0.181537   bits/(1 - |g|) = 1.41004; slope s = 0.563362
+     d/lambda = 0.16   |g| = 0.808545   1 - |g| = 0.191455   bits = 0.266656   bits/(1 - |g|) = 1.39279; slope s = 0.72777
+     d/lambda = 0.25   |g| = 0.567911   1 - |g| = 0.432089   bits = 0.568708   bits/(1 - |g|) = 1.31618; slope s = 1.44933
+     d/lambda = 0.437  |g| = 0.00087225 1 - |g| = 0.999128   bits = 0.999995   bits/(1 - |g|) = 1.00087; slope s = 1146.46
+     d/lambda = 0.68   |g| = 0.335249   1 - |g| = 0.664751   bits = 0.810977   bits/(1 - |g|) = 1.21997; slope s = 2.81024
+     d/lambda = 1.0    |g| = 0.0379954  1 - |g| = 0.962005   bits = 0.99535    bits/(1 - |g|) = 1.03466; slope s = 26.2999
+     d/lambda = 1.4    |g| = 0.0832525  1 - |g| = 0.916747   bits = 0.981581   bits/(1 - |g|) = 1.07072; slope s = 11.97
+   ZNO's ion: contrast 0.8158 after 960 s is -ln C = 0.20359 of a whole write's worth over every meeting in that time
+
+kills: none
+5 s

@@ -1,6 +1,35 @@
 
 
 
+## 79. When a write lands, and how much of one (DCH run 1)
+
+`plans/dch-plan.md`, `runs/dch/dch.py` (`run1.txt`), `dch_data.py` (`run1-data.txt`); SPN "DCH run 1". Fractions and mpmath at 40 digits
+for the meeting, seeded numpy for the kicks; two papers' points recovered from their e-prints' figure files, which are drawings (Kokorowski
+et al. 2001, arXiv quant-ph/0009044; Hornberger et al. 2003, quant-ph/0303093). Predictions X1 to X4, K1 to K3, H1, H2 written first and
+merged before any script or plotted point.
+
+- Run 1 (19 Dec 2026, Tom: "yes, write the DCH plan and run it"): **K2, K3 and H2 killed; X1 to X4, K1 and H1 held.**
+- Exact, all held. A pair met by a third party left at slope s keeps h = 1/√(1 + s²) of its contrast, exact in fractions at twelve
+  Pythagorean slopes, with C² + D² = 1 and the same reduced state as a whole write landing with chance 1 − h. Corner: 0.70711 kept, 0.39912
+  bits in the record; at s = 1/1024, 1.4426949 bits for each unit of contrast lost (1/ln 2 less 1.15·10⁻⁷). Products to 8·10⁻⁴¹ on the
+  joint state built to ten meetings; bits do not add (0.5204 against 0.7121 at 64 meetings of s = 1/8). The photon's overlap g by
+  quadrature to 1.5·10⁻³⁷; first zero d/λ = 0.43667; 10⁶ kicks give e^(ix)g(x) within 1.13 standard errors and the variance 0.39977 k₀²;
+  Cauchy kicks give e^(−γd) and trade number for separation to 6·10⁻⁴².
+- K1 held (Kokorowski Fig. 4, nothing fitted): the power of d is 1.891 ± 0.095 and 1.991 ± 0.112; κ′ = 2.388 and 1.770 k₀, 5.55% and 5.38%
+  under 2.5287 and 1.8711.
+- K2 killed on its envelope (Fig. 3): 5 of 8 points inside at d/λ = 0.06 (10 of 10 at 0.13, 6 of 7 at 0.16), the three past seven photons
+  below it. Its ratios held: 4.047 and 7.264.
+- K3 killed on its fits (Fig. 2): σ_n²/n̄ = 0.729, 0.120, 0.288, 0.420 at n̄ = 0.9, 1.4, 1.8, 2.6 (the band 0.4 to 2.5), and 19 of 26
+  points within 0.05 at n̄ = 0.9. Its floor held: 0.2893. A whole write for every photon: rms 0.32 to 0.47 nearer than 0.3λ, the fitted
+  form 0.017 to 0.033.
+- H1 held (Hornberger Fig. 2): p₀ = 0.810 ± 0.029·10⁻⁶ mbar (15.4% under 0.9575), V₀ = 0.388, the p² term 0.147 of the line's (allowed
+  under 0.15; 0.200 unweighted).
+- H2 killed (Fig. 3): measured p₀ over the bare formula's 0.50 to 0.86 on nine gases, 6 of 9 within 30%; the paper's own plotted theory is
+  0.80 to 0.85 of the formula.
+- One fault in the script, found after the first execution and corrected: the d = 0 point counted in three of Fig. 2's series (20 of 27 for
+  19 of 26, and so on); no verdict changed. Choices made on seeing the figures, and what was seen in numbers before the script was written,
+  are in the plan's Runs.
+
 ## 78. Thomas's step kept in K slots (KSC runs 1 and 2)
 
 `plans/ksc-plan.md`, `runs/ksc/ksc.py` (`run1.txt`), `ksc2.py` (`run2.txt`); SPN "KSC run 1", "KSC run 2". mpmath at 40 digits for the slot write (its middles
