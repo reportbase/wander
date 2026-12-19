@@ -10709,6 +10709,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   lifts the slew limit. The record of kept slots was even on the slopes and carried the amplitudes' skew (0.286, 0.217,
   0.283, 0.214) with both bits even. No transcendental call and no root a cycle; the counter within −57 to 84. A
   reproduction under R1598 (Jayant's adaptive quantizer, 1973).
+- **Part I in line with R1698** (19 Dec 2026; Tom: "yes", to bringing Part I in line): *Reads and Writes* gains three passages, no new rule: the opening's "What kind of claim this is" (every claim checked an identity or a reproduction; a reformulation predicting nothing of its own until the tick is tied or a K named), §4's "K is the connection to physics" (no K named before its data; KMS reproduced shot noise, FPK parted on the wedge), §5's "One cycle, not a world of cycles" (the tick bounded by TCK, fixed by nothing; a reading until tied).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
