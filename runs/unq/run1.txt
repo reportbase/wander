@@ -1,0 +1,49 @@
+Q1. The two preimages, the far middle and the exchange (sympy, r^2 = 1 + y^2 imposed)
+  h(y + r) - y   (the positive preimage, the page's far middle mid(y, inf) = y + r_y): 0
+  h(y - r) - y   (the negative preimage): 0
+  (y - r)(y + r) + 1   (the two preimages are x and -1/x): 0
+  h(-1/x) - h(x): 0
+  h(1/s) + h(s)   (the exchange, up to sign): 0
+
+Q2. The edge form is rigid
+  forced edges against the page's recursion, K = 4 ... 1024: largest relative deviation 3.49e-120
+  power faces carried at K = 8 (h((sqrt2 + 1)^sigma) = 1): none of 14; e.g. sigma = 1.5 gives h = 1.7422784
+
+Q3. The address A(s) from 380 sign bits against 1/2 + arctan(s)/pi
+  10,000 points over ten decades, both signs: largest |A - (1/2 + arctan/pi)| = 4.06e-115 (2^-360 = 4.26e-109)
+
+Q4, Q5. The faces: misplaced middles, groupings, paints, and the first K at which the routes part
+  cauchy: first parts at K = None; predicted never: held
+     K=4: 0 misplaced, no witness; K=8: 0 misplaced, no witness; K=16: 0 misplaced, no witness; K=32: 0 misplaced, no witness; K=64: 0 misplaced, no witness; K=128: 0 misplaced; K=256: 0 misplaced; K=512: 0 misplaced; K=1024: 0 misplaced; K=2048: 0 misplaced; K=4096: 0 misplaced
+  chord: first parts at K = 32; predicted 32: held
+     K=4: 0 misplaced, no witness; K=8: 0 misplaced, no witness; K=16: 0 misplaced, no witness; K=32: 16 misplaced, witness; K=64: 48 misplaced, witness; K=128: 116 misplaced; K=256: 244 misplaced; K=512: 500 misplaced; K=1024: 1012 misplaced; K=2048: 2036 misplaced; K=4096: 4084 misplaced
+  sigma=1.5: first parts at K = 16; predicted 16 or 32: held
+     K=4: 0 misplaced, no witness; K=8: 0 misplaced, no witness; K=16: 8 misplaced, witness; K=32: 24 misplaced, witness; K=64: 56 misplaced, witness; K=128: 120 misplaced; K=256: 248 misplaced; K=512: 504 misplaced; K=1024: 1016 misplaced; K=2048: 2040 misplaced; K=4096: 4088 misplaced
+  sigma=0.5: first parts at K = 8; predicted 8 or 16: held
+     K=4: 0 misplaced, no witness; K=8: 4 misplaced, no witness DISAGREE; K=16: 12 misplaced, witness; K=32: 28 misplaced, witness; K=64: 60 misplaced, witness; K=128: 124 misplaced; K=256: 252 misplaced; K=512: 508 misplaced; K=1024: 1020 misplaced; K=2048: 2044 misplaced; K=4096: 4092 misplaced
+  sigma=1.25: first parts at K = 32; predicted 32 or 64: held
+     K=4: 0 misplaced, no witness; K=8: 0 misplaced, no witness; K=16: 0 misplaced, no witness; K=32: 20 misplaced, witness; K=64: 52 misplaced, witness; K=128: 116 misplaced; K=256: 244 misplaced; K=512: 500 misplaced; K=1024: 1012 misplaced; K=2048: 2036 misplaced; K=4096: 4084 misplaced
+  sigma=0.75: first parts at K = 32; predicted 32 or 64: held
+     K=4: 0 misplaced, no witness; K=8: 0 misplaced, no witness; K=16: 0 misplaced, no witness; K=32: 24 misplaced, witness; K=64: 56 misplaced, witness; K=128: 120 misplaced; K=256: 248 misplaced; K=512: 504 misplaced; K=1024: 1016 misplaced; K=2048: 2040 misplaced; K=4096: 4088 misplaced
+  sigma=1.125: first parts at K = 64; predicted 64 or 128: held
+     K=4: 0 misplaced, no witness; K=8: 0 misplaced, no witness; K=16: 0 misplaced, no witness; K=32: 0 misplaced, no witness; K=64: 40 misplaced, witness; K=128: 108 misplaced; K=256: 236 misplaced; K=512: 492 misplaced; K=1024: 1004 misplaced; K=2048: 2028 misplaced; K=4096: 4076 misplaced
+  sigma=0.875: first parts at K = 64; predicted 64 or 128: held
+     K=4: 0 misplaced, no witness; K=8: 0 misplaced, no witness; K=16: 0 misplaced, no witness; K=32: 0 misplaced, no witness; K=64: 44 misplaced, witness; K=128: 108 misplaced; K=256: 236 misplaced; K=512: 496 misplaced; K=1024: 1008 misplaced; K=2048: 2032 misplaced; K=4096: 4080 misplaced
+  sigma=1.0625: first parts at K = 128; predicted 128 or 256: held
+     K=4: 0 misplaced, no witness; K=8: 0 misplaced, no witness; K=16: 0 misplaced, no witness; K=32: 0 misplaced, no witness; K=64: 0 misplaced, no witness; K=128: 76 misplaced; K=256: 212 misplaced; K=512: 472 misplaced; K=1024: 984 misplaced; K=2048: 2008 misplaced; K=4096: 4060 misplaced
+  sigma=0.9375: first parts at K = 128; predicted 128 or 256: held
+     K=4: 0 misplaced, no witness; K=8: 0 misplaced, no witness; K=16: 0 misplaced, no witness; K=32: 0 misplaced, no witness; K=64: 0 misplaced, no witness; K=128: 84 misplaced; K=256: 216 misplaced; K=512: 476 misplaced; K=1024: 988 misplaced; K=2048: 2012 misplaced; K=4096: 4060 misplaced
+  sigma=1.03125: first parts at K = 256; predicted 256 or 512: held
+     K=4: 0 misplaced, no witness; K=8: 0 misplaced, no witness; K=16: 0 misplaced, no witness; K=32: 0 misplaced, no witness; K=64: 0 misplaced, no witness; K=128: 0 misplaced; K=256: 160 misplaced; K=512: 428 misplaced; K=1024: 944 misplaced; K=2048: 1972 misplaced; K=4096: 4020 misplaced
+  sigma=0.96875: first parts at K = 256; predicted 256 or 512: held
+     K=4: 0 misplaced, no witness; K=8: 0 misplaced, no witness; K=16: 0 misplaced, no witness; K=32: 0 misplaced, no witness; K=64: 0 misplaced, no witness; K=128: 0 misplaced; K=256: 164 misplaced; K=512: 432 misplaced; K=1024: 948 misplaced; K=2048: 1972 misplaced; K=4096: 4024 misplaced
+  sigma=1.01562: first parts at K = 512; predicted 512 or 1024: held
+     K=4: 0 misplaced, no witness; K=8: 0 misplaced, no witness; K=16: 0 misplaced, no witness; K=32: 0 misplaced, no witness; K=64: 0 misplaced, no witness; K=128: 0 misplaced; K=256: 0 misplaced; K=512: 324 misplaced; K=1024: 860 misplaced; K=2048: 1892 misplaced; K=4096: 3944 misplaced
+  sigma=0.984375: first parts at K = 512; predicted 512 or 1024: held
+     K=4: 0 misplaced, no witness; K=8: 0 misplaced, no witness; K=16: 0 misplaced, no witness; K=32: 0 misplaced, no witness; K=64: 0 misplaced, no witness; K=128: 0 misplaced; K=256: 0 misplaced; K=512: 328 misplaced; K=1024: 860 misplaced; K=2048: 1892 misplaced; K=4096: 3944 misplaced
+  sigma=1.00781: first parts at K = 1024; predicted 1024 or 2048: held
+     K=4: 0 misplaced, no witness; K=8: 0 misplaced, no witness; K=16: 0 misplaced, no witness; K=32: 0 misplaced, no witness; K=64: 0 misplaced, no witness; K=128: 0 misplaced; K=256: 0 misplaced; K=512: 0 misplaced; K=1024: 652 misplaced; K=2048: 1716 misplaced; K=4096: 3784 misplaced
+  sigma=0.992188: first parts at K = 1024; predicted 1024 or 2048: held
+     K=4: 0 misplaced, no witness; K=8: 0 misplaced, no witness; K=16: 0 misplaced, no witness; K=32: 0 misplaced, no witness; K=64: 0 misplaced, no witness; K=128: 0 misplaced; K=256: 0 misplaced; K=512: 0 misplaced; K=1024: 652 misplaced; K=2048: 1720 misplaced; K=4096: 3784 misplaced
+
+verdict: Q1 held, Q2 held, Q3 held, Q4 killed, Q5 held; 55 s

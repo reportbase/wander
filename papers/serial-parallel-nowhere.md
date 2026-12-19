@@ -10200,6 +10200,26 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Thomas's precession taught*, THP runs 1 and 2: the ½ by both routes, the slope route exact at every finite step, the
   angle route's gap the arctangents' series, π paid at the orbit's declared total, the cycle's two prices (a growing exact
   record, or drift at fixed size), the band kill owned; a reproduction, the boost a play (R1692). Card `#e48`, README row.
+- **UNQ runs 1 and 2, only the Cauchy keeps the routes together** (19 Dec 2026; Tom: "yes, plan and run the uniqueness
+  proof"; no new ruling). Recorded in `plans/unq-plan.md` (predictions committed before each run) and `runs/unq/`. The
+  converse of HOV.
+  - **Setting.** A face is laid by a law F: continuous, increasing, median at home. Its edges are at equal heat and its
+    middles at equal-heat midpoints.
+  - **The address.** The handover's address A(s), the binary number spelled by the signs of s, h(s), h(h(s)) and so on,
+    is the Cauchy's heat fraction. It is defined by signs alone, and checked against ½ + arctan(s)/π within 4·10⁻¹¹⁵.
+  - **The criterion at one K.** The page's two routes keep the same slot for every paint at K exactly when every middle
+    lies in the Cauchy slot of its pair at K/2.
+  - **At every K.** They agree at every K = 2ⁿ if and only if F is the Cauchy.
+  - **The band.** A face at distance δ keeps them together for K ≤ 1/2δ. In 27 of 27 faces it parted them at K* or 2K*:
+    power faces s^σ, which keep the exchange, and the chord.
+  - **The edge form is rigid.** Carrying edges onto edges forces the Cauchy's edges from K = 8 on. The forced edges are
+    the page's own recursion, within 3.5·10⁻¹²⁰. The page's far middle y + r_y is the handover's positive preimage.
+  - **Run 1's Q4 was killed.** At σ = 0.5, K = 8, middles strayed into their sibling's slot without parting the routes,
+    because route B reads on until a pair is split. Run 1 had put the criterion at K; the corrected criterion, at K/2,
+    held in run 2 at 27 faces.
+  - **Standing.** A reproduction under R1598: in the angle's chart, it is the uniqueness of the doubling-invariant law
+    under a continuous conjugacy. The finite-K criterion and band are the series' own and were not searched for.
+  - Papers not touched.
 - **KSC planned** (19 Dec 2026; Tom, offered "plan the K-slot Thomas cycle": "yes, plan the K-slot Thomas cycle"):
   `plans/ksc-plan.md`, K1 to K5 written before any script, the code checked free (KTC taken). THP's cycle kept four ways:
   the exact record (12.55 bits a step), floats, the cycle's K-slot write (one of K equal-heat slots of the frame's turn,
