@@ -10252,6 +10252,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   moved; X5 and the signed sum not measured. R1435 stays open: the unsorted pair is the same whether or not the record
   is ever read. `npm test` not run.
 
+- **Essay 55** (19 Dec 2026; Tom: "Write an essay on ERA"): `papers/essays/55-the-two-piles.md`, *The two piles: what
+  the eraser taught*, ERA run 1 told from a box of ruled glass slides, half ruled half a stripe over, shuffled to an
+  even grey and sorted by a notch into two striped piles with nothing put back. A record nobody read (DCH's open
+  sentence, the eraser's question); the meeting and the pivot in slopes; two piles (the halves on the arc at t = tφ·τ,
+  their signed sum h at every pivot); what one read tells and gives back (D·w and max(|c|, h), the arc only at the two
+  ends; where the box is too simple, one read at one pivot); a notch that says nothing (the mixed third party); a
+  record met again (G, past sorting once G ≤ h, not measured); one photon, two plates (Schwindt, Kwiat and Englert);
+  two photons, two rooms (Ma and others); what was killed (the plan's sign; the fixed basis under the square,
+  unexplained, the test with no setting the sharper). Owed, in the body: nine things. **A correction made with it**:
+  the essay's check of the source found that "sorts" is Schwindt, Kwiat and Englert's own account ("it sorts the
+  photons into sub-ensembles"; "non-erasing quantum erasure"), in a paper read whole before the plan; *Reads and
+  Writes* §15 had called that reading ours. The paragraph now gives it to the authors and claims only the statement in
+  slopes. Card `#e55`, README row. No number of the run changed.
+
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

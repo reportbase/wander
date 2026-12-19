@@ -1,3 +1,7 @@
+*Essay 55 (19 Dec 2026, Tom: "Write an essay on ERA").* `papers/essays/55-the-two-piles.md`: ERA's run told from a box of ruled slides sorted by a notch into two striped piles. The meeting is the loss and a later read sorts; the halves stand at the product of two half-slopes; a record that tells nothing sorts as well; a record met again can go past sorting. The two kills and nine things owed are in the body. Listed in `papers/essays/README.md` and on `essays.html` (card `e55`). SPN "Essay 55".
+
+With it, a correction to *Reads and Writes* §15: that erasure sorts is Schwindt, Kwiat and Englert's own account, not the series' reading; the paragraph now says so. No number of the run changed.
+
 *ERA, what a later read of the record does to the pair (19 Dec 2026, Tom: "Write ERA plan").* `plans/era-plan.md` and `runs/era/`. `era.py` is the exact part, in fractions: a pair met by a third party at overlap h, the third party read later at K = 2 at a pivot. `era_data.py` (`python3 -I`, given the two e-prints' unpacked folders) takes the points of Schwindt, Kwiat and Englert's Figs. 2 to 4 from their Illustrator files and Ma et al.'s Fig. 4 from its PDF, as coordinates.
 
 Run 1: X1 killed on a sign in the plan's wording, M1d killed (K at the fixed basis sits under the square of K at the corner pivot); the rest held. The later read sorts the pair and moves nothing: the meeting is the loss. R1435 stays open.

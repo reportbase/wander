@@ -1818,10 +1818,11 @@ it sits under the square at five of seven settings (by 0.018 to 0.052, rms 0.034
 points' own bars at three). A pivot 2° to 4° off the stated one, a writer's angle, would account for it; that was
 worked after the verdict and is not established. And the plan's sentence on the second half had the wrong sign turned
 (the lean's turns, not the contrast's). A record met again and the signed sum were not measured. Every piece is the
-theory of which-way marking and erasure, a reproduction (R1598); the reading, that the meeting is the loss and a later
-read sorts and restores nothing, an eraser a pivot at the midline, is ours and was not searched for. The unsorted pair
-is the same whether or not the third party is ever read, so nothing measured on the pair alone says whether a record
-never read is a write, and R1435 stays open.
+theory of which-way marking and erasure, a reproduction (R1598); that erasure sorts and destroys nothing is the
+authors' own account (Schwindt et al.: it "sorts the photons into sub-ensembles", and their mixed case is "non-erasing
+quantum erasure"). The series' part is the statement in slopes, the halves at the product of two half-slopes and an
+eraser a pivot at the midline; it was not searched for. The unsorted pair is the same whether or not the third party is
+ever read, so nothing measured on the pair alone says whether a record never read is a write, and R1435 stays open.
 
 **One bit a pass** (OBP). The handover T has stretch T′(s) = 2(1 + T(s)²)/(1 + s²) on both branches, and
 (1/n)Σ ln T′ = ln 2 + [ln(1 + (Tⁿs)²) − ln(1 + s²)]/n: under the Cauchy the mean stretch is ln 2 exactly, one bit a pass
