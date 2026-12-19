@@ -157,3 +157,19 @@ are at speeds and steps not used before, and c₆ is new.
 exact ratio is the arctangents' series, its terms growing as γ^(k+1)·t^(2k) at high speed. That is the price the angle route
 pays to state Thomas's rate at a finite step, against the slope route's single rational function. A reproduction; nothing
 new expected.
+
+### Run 2 (19 Dec 2026, Tom: "yes"), `runs/thp/thp2.py`, output `runs/thp/run2.txt`; nothing killed
+
+- Q1 held, 10/10: with the band 2|c₄|t², the gap from c₂ sat at half the band in every case (it is c₄t² itself), from
+  5.9·10⁻¹¹ at a = 1/20, t = 10⁻⁵ to 0.198 at a = 99/100, t = 10⁻⁴.
+- Q2 held, 10/10: the t⁴ term c₄ at the five fresh speeds, again at half its band (the gap is c₆t²); c₄ runs from 0.586 at
+  a = 1/20 to 1.98·10⁷ at a = 99/100.
+- Q3 held, 5/5: the t⁶ term c₆, new, within 9.5·10⁻¹¹ (a = 1/20) to 7.7·10⁻⁷ (a = 99/100) relative, from −0.543 to
+  −1.40·10¹¹.
+- Q4 held: the slope route's identity exact in fractions at the ten fresh inputs.
+
+The angle route here took the leftover's slope from the exact ratio and turned it and the step into angles by two
+arctangents; what it carries is the arctangents' series, its k-th term growing as γ^(k+1) at high speed. Run 1's kill was
+the band's: with the band scaled to the next term the series holds at every speed tried, to γ ≈ 99.5. The slope route
+states Thomas's rate at a finite step as one rational function, (1 − γ)/(1 + γt²), whose expansion is the geometric series
+in γt²; the angle route needs every term of the arctangents' series to say the same at a finite step.

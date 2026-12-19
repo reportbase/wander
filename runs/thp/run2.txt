@@ -1,0 +1,41 @@
+THP run 2: the angle route's series against the slope route's exact ratio; mpmath at 80 digits
+
+a = 1/20, gamma = 1.0050125: c2 = -0.6716875732, c4 = 0.5861795819, c6 = -0.5425760015
+  Q1 held: t = 0.0001: |dep - c2| = 5.862e-9 <= 2|c4|t^2 = 1.172e-8
+  Q2 held: t = 0.0001: t^4 estimate 0.586179576523, |gap| 5.426e-9 <= 1.085e-8
+  Q1 held: t = 1.0e-5: |dep - c2| = 5.862e-11 <= 2|c4|t^2 = 1.172e-10
+  Q2 held: t = 1.0e-5: t^4 estimate 0.586179581894, |gap| 5.426e-11 <= 1.085e-10
+  Q3 held: t^6 estimate -0.542576001423 against c6, relative 9.494e-11
+
+a = 1/4, gamma = 1.1333333: c2 = -0.8059259259, c4 = 0.8360138272, c6 = -0.9190182277
+  Q1 held: t = 0.0001: |dep - c2| = 8.36e-9 <= 2|c4|t^2 = 1.672e-8
+  Q2 held: t = 0.0001: t^4 estimate 0.83601381797, |gap| 9.19e-9 <= 1.838e-8
+  Q1 held: t = 1.0e-5: |dep - c2| = 8.36e-11 <= 2|c4|t^2 = 1.672e-10
+  Q2 held: t = 1.0e-5: t^4 estimate 0.836013827069, |gap| 9.19e-11 <= 1.838e-10
+  Q3 held: t^6 estimate -0.919018227605 against c6, relative 1.129e-10
+
+a = 3/4, gamma = 3.5714286: c2 = -5.442176871, c4 = 43.10055995, c6 = -396.0846066
+  Q1 held: t = 0.0001: |dep - c2| = 4.31e-7 <= 2|c4|t^2 = 8.62e-7
+  Q2 held: t = 0.0001: t^4 estimate 43.100555991, |gap| 3.961e-6 <= 7.922e-6
+  Q1 held: t = 1.0e-5: |dep - c2| = 4.31e-9 <= 2|c4|t^2 = 8.62e-9
+  Q2 held: t = 1.0e-5: t^4 estimate 43.1005599123, |gap| 3.961e-8 <= 7.922e-8
+  Q3 held: t^6 estimate -396.08460622 against c6, relative 9.955e-10
+
+a = 19/20, gamma = 19.512821: c2 = -133.420995, c4 = 30515.61839, c6 = -8301115.818
+  Q1 held: t = 0.0001: |dep - c2| = 0.0003052 <= 2|c4|t^2 = 0.0006103
+  Q2 held: t = 0.0001: t^4 estimate 30515.5353775, |gap| 0.08301 <= 0.166
+  Q1 held: t = 1.0e-5: |dep - c2| = 3.052e-6 <= 2|c4|t^2 = 6.103e-6
+  Q2 held: t = 1.0e-5: t^4 estimate 30515.6175583, |gap| 0.0008301 <= 0.00166
+  Q3 held: t^6 estimate -8301115.57211 against c6, relative 2.962e-8
+
+a = 99/100, gamma = 99.502513: c2 = -3333.417506, c4 = 19802888.95, c6 = -1.400465812e+11
+  Q1 held: t = 0.0001: |dep - c2| = 0.198 <= 2|c4|t^2 = 0.3961
+  Q2 held: t = 0.0001: t^4 estimate 19801488.5912, |gap| 1400.0 <= 2801.0
+  Q1 held: t = 1.0e-5: |dep - c2| = 0.00198 <= 2|c4|t^2 = 0.003961
+  Q2 held: t = 1.0e-5: t^4 estimate 19802874.9446, |gap| 14.0 <= 28.01
+  Q3 held: t^6 estimate -140046473383.0 against c6, relative 7.701e-7
+
+Q4. The slope route at the fresh inputs, in fractions
+  Q4 held: tan(Omega/2)/t = (1 - gamma)/(1 + gamma t^2) exactly in 10/10
+
+Verdicts: Q1 held (10/10); Q2 held (10/10); Q3 held (5/5); Q4 held (1/1)
