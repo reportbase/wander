@@ -159,3 +159,11 @@ how much of the read's handicap at n = 1000 is the measure (quartiles against mo
 A reproduction of known estimators read as the cycle, not a new result.
 
 ## Runs
+
+### Set aside, not run (19 December 2026)
+
+Tom asked whether QRT helps the read–write thesis, and on reading it again it helps only a little. It runs three
+independent one-bit loops beside each other. The K = 4 slot edges only set where they start: no slot is kept as one
+write and nothing is handed over. Its outcome is also largely fixed in advance by classical quantile tracking, which the
+band reproduced to within 2.5%. Tom chose the cycle itself instead: `plans/apr-plan.md` (APR), one read in the stage's
+four slots, a two-bit write and the next read laid from it. The plan, the band and its hashes above stay as the record.
