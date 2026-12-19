@@ -163,6 +163,12 @@ and edges pay π), fractions for the record and the count. Predictions K1 to K5 
   killed.** A step drawn at random, 40 test seeds a play. IID: the re-opening and floored gears' lower medians −0.595,
   −0.590, −0.557 (the median kept, the mean's excess lost; theory −0.55); the walk: −0.0063 to −0.0094; fixed K = 2²⁰
   −2.1·10⁻⁶ and −1.3·10⁻⁶ on both; halving off on both. No transcendental call, no root in a read.
+- Run 8 (19 Dec 2026, Tom: "yes"; `ksc8.py`, `run8.txt`, predicted values `pred8.py`, `pred8.txt` committed first):
+  **nothing killed.** Run 3's rough play zoomed by 2⁻¹² to 1, the leftover over acts 101 to 1,000 as σ/z. Floors as
+  ratios of the thumb (H·2⁻¹⁷, H·2⁻¹¹) keep σ/z within 10⁻³ across every zoom (0.04874, −0.02904) and grow the thumb to
+  about 6,000 bits; floors as amounts move with z (2⁻²⁴: 0.050 to 0.209; 2⁻¹⁸: 3.70 at 2⁻¹², its floor above the step);
+  the gear in the log of the thumb leaves the least (log7, −4.6·10⁻⁵ to −0.0066) in 80 to 191 bits but is not zoom-free.
+  No call, no root, no tie; every value as predicted to 2·10⁻⁹.
 
 ## 77. Thomas's ½ by the two routes (THP runs 1 and 2)
 

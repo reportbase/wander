@@ -384,3 +384,6 @@ in the plan, runs §78, *Reads and Writes* Three loops and SPN.
 **KSC run 8 planned** (19 Dec 2026; Tom: "yes"). `plans/ksc-plan.md` "Run 8 plan": run 3's rough play zoomed by
 2⁻¹² to 1, gears floored by amounts, by ratios of the thumb and in the log of the thumb; predicted values from
 `runs/ksc/pred8.py` (`pred8.txt`), committed before the exact run; predictions Z1 to Z6.
+
+**KSC run 8** (19 Dec 2026; Tom: "yes"). `runs/ksc/ksc8.py` → `run8.txt`: nothing killed; the ratio floors hold under
+the zoom and pay about six bits of thumb an act, the amount floors do not hold; record in `plans/ksc-plan.md` "Run 8 record".

@@ -776,3 +776,27 @@ play's own units at every zoom, the read having no size (R1635) and the keeper t
 pays in the record, its thumb growing about six bits an act, where the amount floor holds it near twenty. The gear in the
 log of the thumb pays little in record and leaves the least leftover, but does not zoom with the play. What it would not
 show: a random play under a zoom, a floor other than these, or why the log gear's values depend on the zoom.
+
+## Run 8 record
+
+**Run 8 (19 December 2026; Tom: "yes"): nothing killed.** `runs/ksc/ksc8.py` (sha256 60bcaeb1…), output
+`runs/ksc/run8.txt` (sha256 ec7afcee…); 3 s. Each value against `pred8.txt`.
+
+- **Z6 held.** No transcendental call while the cycles ran, no square root, no tie between a step and a thumb.
+- **Z1 held, 12/12.** rel17 σ/z 0.0487405, 0.0487405, 0.0487407, 0.0487805; rel11 −0.0290440, −0.0290464, −0.0290488,
+  −0.0290570: spread over the four zooms 8.2·10⁻⁴ and 4.5·10⁻⁴, over the three zoomed in 3.2·10⁻⁶ and 1.6·10⁻⁴. reopen
+  2.66619, 2.66628, 2.69114 and at z = 1 (+1, −0.514847): scale-free while zoomed in (spread 0.0094), sunk.
+- **Z2 held, 8/8.** floor24 0.0498, 0.104, 0.121, 0.209 (a factor 4.2); floor18 3.70, −0.0467, 0.0476, 0.0898.
+- **Z3 held, 8/8.** log11 0.0304, 0.0785, 0.0785, 0.0308; log7 −4.64·10⁻⁵, −0.00165, −0.00165, −0.00664.
+- **Z4 held, 28/28.** Thumb bits at act 1,000 as predicted (amount floors 18 to 25, ratio floors 5,755 to 6,403, log gears
+  80 to 191, reopen 200 to 204); the float64 gear with no floor parts from the exact one's bits on 156 to 197 acts, every
+  floored gear on none.
+- **Z5 held, 2/2.** At z = 1 the whole run is run 6's: reopen (+1, −0.5174929), floor24 (0, 0.2068095).
+- Every value as predicted to 2·10⁻⁹ (the leftover at 256 bits against float64's).
+
+What stands: a floor carried as a ratio of the thumb holds the leftover in the play's own units whatever the zoom, so the
+keeper, like the read, has no size; a floor carried as an amount keeps one zoom of the play and, zoomed far enough in,
+none. Being scale-free is paid in the record, the thumb's fraction growing about six bits an act where an amount floor
+holds it near twenty. The gear in the log of the thumb leaves the least and holds few bits but keeps the zoom it started
+at; why is open. Reproductions of scale covariance by the single vantage's route, no new number.
+
