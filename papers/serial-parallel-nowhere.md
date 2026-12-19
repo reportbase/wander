@@ -10379,6 +10379,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   not searched for (R1619). *Reads and Writes* not changed: whether it goes to Part I is Tom's to say (R1683). The
   first form offered to Tom, a plan with exact checks under a new code, was not written: R1698, merged the same day
   from another session, stops runs whose kills only a script could fail, and OBP already had the handover two to one.
+- **The far end twice is home, what is the series' corrected** (19 Dec 2026; Tom: "classical does not derive cauchy
+  like we do  from the shv"; `plans/far-end-twice.md`; no new rule). The note's first wording called every piece
+  classical and only the reading the series'. Corrected: the facts are classical (R1650), the derivation is the
+  series'. The classical routes to the Cauchy begin from a whole (the tangent of an even angle, a ratio of normals, the
+  stable law, Brownian motion's first meeting with a line), each with a total and π in its first line, the double
+  vantage's; the nearest, the Möbius characterization (Knight, Letac, McCullagh), needs no angle but characterizes the
+  normalized family and names no read and no pair. The series derives the weight from the single vantage on two named
+  premises (R1600, R1601, R1686), and the note adds the pair from the same premises; begun from the whole the pair is
+  out of sight inside the angle's "mod π". The classical routes listed from memory; not searched for (R1619). R1698
+  unchanged: no number the classical account lacks.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

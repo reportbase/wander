@@ -115,13 +115,22 @@ who holds the record is open (R1664).
   no number the classical account does not give (R1698). It supplies a reason, in the direction from the relation space
   to the pair, for Part I §5's "a bit and its relation space imply each other": there the bit implies the space and
   never its weight; here the space's composition implies the pair and never which.
-- **Classical pieces.** The circle as a group and its members of finite order; the one-dimensional connected groups,
-  the line and the circle; the squaring map's degree and the double cover; the doubling map's fair independent digits
-  under its even law (Parry 1964 and Zdunik 1990, as the paper cites them for the whole bit; Chin, Jung and Markowsky
-  2019 for the weight); Haar measure, finite only on the compact group; Niven's theorem. None is the series' (R1650).
-- **What is the series'.** The reading: the bit's two values as the two ends of the sweep, being exactly what a
-  relation composed with itself cannot tell apart; set beside adding and scaling, which leave nothing; and the pair
-  coming with the proper total. Not searched for beyond the series (R1619).
+- **Classical facts.** The circle as a group and its members of finite order; the one-dimensional connected groups, the
+  line and the circle; the squaring map's degree and the double cover; the doubling map's fair independent digits under
+  its even law (Parry 1964 and Zdunik 1990, as the paper cites them for the whole bit; Chin, Jung and Markowsky 2019
+  for the weight); Haar measure, finite only on the compact group; Niven's theorem. Each fact is known (R1650).
+- **What is the series': the derivation** (Tom, 19 Dec 2026, of this note's first wording, which called every piece
+  classical and only the reading the series': "classical does not derive cauchy like we do from the shv"). The
+  classical routes to the Cauchy begin from a whole: the tangent of an angle laid evenly on a circle, the ratio of two
+  normal amounts, the stable law, the place where Brownian motion first meets a line. Each starts with a total, and π
+  is in its first line: the double vantage's routes. The nearest to the series' is the Möbius characterization (Knight
+  1976; Letac 1977; McCullagh 1996), which needs no angle but characterizes the normalized family, and names no read
+  and no pair. The series derives the weight from the single vantage, on two named premises: relations composed, in one
+  facing, the heat with no constant, π only where a total is declared (R1600, R1601, R1686). This note adds that the
+  pair comes from the same premises: the bit's two values are the sweep's two ends, exactly what a relation composed
+  with itself cannot tell apart, where adding and scaling leave nothing. Begun from the whole, the pair is out of
+  sight, inside the angle's "mod π"; begun from the single vantage, the weight and the pair come together. The
+  classical routes are listed from memory; whether the derivation is stated elsewhere was not searched for (R1619).
 - **Not in the paper.** This note changes nothing in *Reads and Writes*. A new core idea goes to Part I first (R1683),
   and whether this is one is Tom's to say.
 
