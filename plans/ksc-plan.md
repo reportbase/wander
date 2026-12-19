@@ -204,3 +204,78 @@ the exact frame grows as n², sixty-six times the exact record's 15,288 bits. Th
 gear makes cheap is the thumb (1 bit a step) and the bounded error; a frame kept exactly under a learning thumb is the
 dearest record of all. Kept as the turn's size alone (the summed steps), or rounded to a fixed width, it would be cheap and
 the bounded error would then rest on that rounding: not tested.
+
+## Run 3 plan: a step that varies (written 19 December 2026, before any script)
+
+Tom, offered "a varying step": "yes, write the plan for ksc run 3". Runs 1 and 2 kept a constant step, where the count
+(N and the one step pair, 29 bits) holds the whole exactly and a thumb that converges once is enough. Run 3 lets the step
+move and asks which ways of keeping it still hold, and what each pays. The numbers below were worked out before the run by
+arithmetic on the steps alone (`/tmp` scratch, not committed): the slots' and the gears' arithmetic iterated on the list of
+step slopes. That arithmetic is the cycle's own, so the run's check is that the frame, carried step by step as pairs,
+keeps what the arithmetic says; the content is in the shapes below (bounded or growing, what the floor does), which were
+read from those numbers before the run.
+
+**The plays.** THP's step at t = 1/100, its speed a varying, every step pair in fractions, N = 1,000:
+- **Smooth:** a_n = 1/2 + n/4,000 (0.50025 to 3/4). |s_n| rises from 0.00667 to 0.0257; the whole turn is 27.79304062 rad.
+- **Rough:** a = 1/2 for steps 1 to 100, 1/4 for 101 to 200, and so on in blocks of 100 (|s| 0.00667 and 0.00133); the
+  whole turn is 7.998638477 rad.
+
+**The ways kept.**
+- **The exact record:** the product of the step pairs, in fractions.
+- **The steps listed:** each step's slope kept as a fraction (what the count must now hold: N and one pair no longer give
+  the whole). A rule that makes the steps (the smooth play's a_n is three numbers) is the play's; the cycle is given the
+  steps, not the rule.
+- **Z-fixed** as run 2: H = 1/128, K = 2^m (m = 1 to 20) equal-heat slots on u = |s_n|/H, the kept middle's step.
+- **Three gears, K = 2**, each read one bit (|s_n| above or below the thumb H), the kept step the thumb before it moves,
+  all fractions, no call:
+  - **halving:** run 2's gear (H the midpoint of an interval from [0, 1/64], the bit keeping a half);
+  - **re-opening:** the series' gear (RTD, BTL): H from 1/128 moves by d (from 1/256) toward the bit, d halved on a flip
+    and doubled after three moves the same way;
+  - **floored:** the re-opening gear with d never below 2⁻²⁴.
+
+Errors are signed as run 2's: E = |kept turn| − |whole turn|.
+
+## Run 3 predictions
+
+- **Y1. Z-fixed holds both plays, not monotone in K.** E at N = 1,000, to 3 figures:
+  - smooth: K = 2, 6.18; 4, 5.83; 8, 1.08; 16, −0.21; 32, −0.0508; 64, −0.00874; 128, 4.53·10⁻⁴; 256, 0.00246; 512, 0.00147;
+    1,024, 6.06·10⁻⁴; 2,048, 3.1·10⁻⁴; 4,096, 7.12·10⁻⁵; 8,192, −8.67·10⁻⁵; 16,384, −2.99·10⁻⁵; 32,768, −2.86·10⁻⁵;
+    65,536, −2.12·10⁻⁵; 131,072, −8.67·10⁻⁶; 262,144, −2.62·10⁻⁶; 524,288, −3.76·10⁻⁷; 1,048,576, −5.01·10⁻⁷.
+  - rough: K = 2, −1.53; 4, −1.22; 8, −0.818; 16, 0.241; 32, 0.096; 64, −0.168; 128, −0.0365; 256, 0.0296; 512, 0.0212;
+    1,024, 0.00464; 2,048, −0.00362; 4,096, −0.00257; 8,192, −5.1·10⁻⁴; 16,384, −2.48·10⁻⁴; 32,768, −3.79·10⁻⁴;
+    65,536, −1.21·10⁻⁴; 131,072, 8.42·10⁻⁶; 262,144, −5.61·10⁻⁵; 524,288, −2.38·10⁻⁵; 1,048,576, −7.71·10⁻⁶.
+  The roundings of different steps partly cancel, so E is no longer N times one rounding. Two calls a step (an arctangent
+  and a tangent).
+- **Y2. Run 2's halving gear cannot follow.** Its interval closes on the first steps and never opens: smooth E at
+  N = 100, 200, …, 1,000 is −0.0811, −0.356, −0.858, −1.62, −2.67, −4.06, −5.84, −8.08, −10.9, −14.3 (growing faster than
+  N); rough E is −0.00518 after the first block and then gains 1.066 rad over every a = ¼ block (1.06, 1.06, 2.13, 2.13,
+  3.19, 3.19, 4.26, 4.26, 5.33). Thumb 1,006 bits at N = 1,000, as run 2.
+- **Y3. Re-opening alone follows a smooth step, not a jump.** Smooth E: −0.00741, −0.0102, −0.0133, −0.0177, −0.0223,
+  −0.0272, −0.0327, −0.0398, −0.0489, −0.0588 (a lag that grows with the step's own growth), thumb at most 18 bits. Rough
+  E: −0.00418, then 1.06, 1.06, 2.13, 2.13, 3.20, 3.20, 4.26, 4.26, 5.33, no better than halving: in the first block d
+  falls to 2⁻²⁰² (thumb 202 bits), and doubling once every three moves cannot climb back within 100 steps.
+- **Y4. The floor makes the jump bounded.** Rough E alternates −0.00418, 0.408, −0.00417, 0.408, −0.00417, 0.408,
+  −0.00416, 0.408, −0.00415, 0.408: each jump costs about 0.41 rad of lag and the jump back returns it; thumb at most 24
+  bits. Smooth: the same as re-opening (the floor is never reached).
+- **Y5. What the whole costs.** The exact record at N = 1,000: smooth 33,971 bits, rough 16,288; the steps listed 33,743
+  and 15,500. The count of runs 1 and 2 (N and one pair) no longer holds the whole.
+- **Y6. The frame carries the arithmetic.** For every way, the frame kept step by step as a pair (mpmath at 40 digits for
+  Z-fixed, fractions for the gears to N = 1,000) agrees with the summed kept steps to 10⁻³⁰ rad, and no gear's thumb ever
+  equals a step's |s_n| (no tie).
+
+## Run 3 kills
+
+- Y1 to Y4: any value outside the figures it is given to; any thumb's largest size other than stated (1,006, 18, 202, 24
+  bits).
+- Y5: any bit count other than stated.
+- Y6: a departure beyond 10⁻³⁰ rad, or a tie.
+
+## What run 3 would show
+
+If nothing is killed: with a moving step the count loses its shortcut and every exact way pays for each step (16 to 34
+bits a step here). The slots placed by a fixed thumb still hold both plays, their roundings now partly cancelling. The one-bit
+cycle needs memory in its gear to follow (R1628: recovery goes to memory in the write): a gear that only converges (run 2's)
+fails once the step moves; one that re-opens follows a smooth change with a growing lag but cannot climb out of its own
+precision after a jump; with a floor, a jump costs a bounded lag (about 0.41 rad here) given back on the jump home. The
+floor is what caps both the thumb (24 bits) and the error: precision given up for the power to follow. Not tested: a
+step that varies at random, a floor other than 2⁻²⁴, a gear in the log of the thumb.

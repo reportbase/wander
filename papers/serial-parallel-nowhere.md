@@ -10157,6 +10157,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   worth land in 960 s. A reproduction of decoherence theory; the reading ours and not searched; whether a record never
   read is a write stays open (R1319), as does R1435. *Reads and Writes* §15 has the account, the runs file §79 the
   record. `npm test` not run.
+- **Essay 51** (19 Dec 2026; Tom: "write an essay on what dch taught"): `papers/essays/51-the-footprint.md`, *The
+  footprint: what the meetings taught*, DCH run 1 told from a step that pushes the walker and marks the ground: the
+  hypothesis's untested clause, a write records a read (R1319), asked on decoherence; one meeting (the pair keeps h =
+  1/√(1 + s²), the heat h², a whole write landing with chance 1 − h, the corner's 0.7071 and 0.3991 bits, level at
+  home), many meetings (products; bits that do not add), a photon (the overlap g as the footprint and as the kick's
+  characteristic function, so the amount added and the slot kept are one event; the level start as ZNO's lesson carried
+  over; a Cauchy spread of kicks the first-power case, paint, R1695), the atoms and the molecules, and the three kills
+  told as kills (the plan's envelope, the photon numbers' spread, the bare formula's pressures). What it taught: a
+  write lands at a meeting and on no tick, in a share set by a slope; ZNO's ion read again. Owed, in the body: the
+  references from memory but for the two e-prints, points seen in numbers before the measuring script and the choices
+  made after, the many-photon size not blind, the line's straightness held by 0.003, the script's fault, the fifth
+  series untested, one number fitted a series, the two looks after the kills, the reading not searched. A reproduction;
+  whether a record never read is a write stays open. Card `#e51`, README row. No number of the run changed.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
@@ -10309,6 +10322,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     a middling K.
   - **Open.** A look after the run found the large-K browse wandering locally at the floor, where the clamp keeps the
     old pivot off the next read's corner. That is a candidate cause, not shown.
+- **KSC run 3 planned** (19 Dec 2026; Tom, offered "a varying step": "yes, write the plan for ksc run 3"):
+  `plans/ksc-plan.md`, Y1 to Y6 below run 2's record. THP's step with its speed varying, smooth (a from ½ to ¾) and rough
+  (½ and ¼ in blocks of 100), kept by the exact record, the steps listed, Z-fixed's slots and three one-bit gears
+  (run 2's halving, the series' re-opening gear, and the same with a floor of 2⁻²⁴). Predicted: the count loses its
+  shortcut; halving fails once the step moves; re-opening follows the smooth step with a growing lag but not a jump; the
+  floor bounds a jump's lag at about 0.41 rad, thumb at most 24 bits. The numbers were worked out by the steps' own
+  arithmetic before the run, which checks that the frame carries them.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
