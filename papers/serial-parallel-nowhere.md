@@ -10353,6 +10353,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   *The gear and the floor: what KSC taught*, KSC runs 1 to 3 with the weight on 2 and 3: the thumb at the step's size,
   the halving gear as a ratchet, the count's shortcut lost to a moving step, the re-opening gear stranded by a jump, the
   floor trading precision for following (R1628, R1639, R1661); run 3's kill owned. Card `#e52`, README row 52.
+- **KSW run 3, how much a write darkens** (19 Dec 2026; Tom: "yes, plan and run KSW run 3"; no new ruling). Recorded in
+  `plans/ksw-plan.md` (predictions committed first) and `runs/ksw/ksw3.mjs`. The closed cycle was run with three marks:
+  the page's own (the kept slot, whose share of the next read falls as about 1/K), the next read's near field (half its
+  heat), and the K = 16 face's slot about the kept middle (a sixteenth, 0.14 to 0.19 of the next read).
+  - **W0, X2, X3 and X4 held.** With a sixteenth's mark, K = 64 and K = 128 rest at the K = 16 level (447 to 825 and 388
+    to 700 acts of 2,000, against 927 to 1,981 and 1,381 to 1,676 with the page's own mark). With the near-field mark
+    the rise past K = 16 is gone.
+  - **X1 killed (KSL).** The near-field mark is too much at small K: K = 8 rests more with it (1,050 to 1,623) than
+    with the page's own (811 to 971).
+  - **Reading.** The rise of resting with K is set by how much of the next read a write darkens, not by K. The share
+    that frees the browse depends on K, and is not yet measured.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

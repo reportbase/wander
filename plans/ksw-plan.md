@@ -223,3 +223,92 @@ This would explain the rise past K = 16 without the clamp. Why K = 16 rather tha
 freely is not explained. That is not shown; a run 3 would need its own prediction. Two ways to test it:
 - a floor float can resolve, relative to the pivot;
 - a write whose mark spans more than its slot.
+
+### Run 3: predictions (19 Dec 2026, Tom: "yes, plan and run KSW run 3"; written and committed before the run)
+
+Run 3 asks whether a write's darkened share of the next read is what sets the resting. Run 2 measured that a write's mark
+covers about 1/K of the next read, clamped or not.
+
+**The hypothesis.** The browse rests where a write leaves the near field of the next read bright, so the bright-seeking
+pick goes on keeping inner slots. Give the write a mark whose share of what is read does not fall with K, and the rise
+past K = 16 goes.
+
+**The arms.** K = 8 to 128 (and 4 in arm A), the five streams of runs 1 and 2, 2,000 acts from the start, the stream not
+changing, the floor at 10⁻⁶ as on the page. The unwritten runs are run 1's, unchanged in every arm.
+- **A.** The page as it is: the mark is the kept slot.
+- **N, the near field.** The mark is the next read's near field: from its pivot less its thumb to its pivot plus its
+  thumb, [p₁ − H₁, p₁ + H₁].
+  - That is half the next read's heat, at every K and clamped or not.
+  - Its level is taken as the page takes a mark's: the paint's mean over the span when written, fading by e^(−1/GROW)
+    an act.
+- **S, a sixteenth.** The mark is the slot of the K = 16 face (laid on the read that kept it) holding the kept slot's
+  middle.
+  - That is 1/16 of the kept-from read's heat at every K ≥ 16.
+  - At K = 16 it is the kept slot, so S is the page there.
+  - Where that sixteenth runs to the horizon, no mark is written, as the page writes none on an endless span.
+  - Run for K = 16 to 128 (a K = 8 middle lies on a sixteenth's edge).
+
+**Predictions.** "At the floor" is as in run 1.
+- **W0.** Arm A gives run 1's counts exactly.
+- **X1.** In arm N with the writes, at every K from 8 to 128 and in every stream, the acts at the floor are at most half
+  the unwritten count.
+- **X2.** In arm N, in every stream, K = 128's count with the writes is at most K = 16's plus 200. The rise past K = 16
+  goes.
+- **X3.** In arm S with the writes, at K = 64 and 128 and in every stream, the acts at the floor are at most half the
+  unwritten count.
+- **X4.** Arm S at K = 16 gives arm A's K = 16 counts exactly.
+
+**Kills.**
+- **KSK** W0 fails. Run 3 is void.
+- **KSL** X1 fails.
+- **KSM** X2 fails. The darkened share does not set the resting, or not alone.
+- **KSN** X3 fails.
+- **KSO** X4 fails. Arm S's code is wrong; arm S is void.
+
+**Reported as measured, not predicted:**
+- the half-decades visited;
+- the acts clamped;
+- the newest mark's mean share of the next read's heat (the writer's measure, (arctan b − arctan a)/π, taken by the
+  script).
+
+### Run 3 (19 Dec 2026)
+
+The script is `runs/ksw/ksw3.mjs`. Its output is `runs/ksw/run3.txt`, with every row in `run3.json`; the sha256 values
+are in `runs/ksw/run3-sha256.txt`. There were 105 runs of 2,000 acts, and the whole took 33 s. **W0, X2, X3 and X4
+held. X1 was killed (KSL).** The routes kept the same slot in all 210,000 writes, and every mark's span was at the level
+after its write to within 4.4·10⁻¹⁶.
+
+Acts at the floor with the writes, of 2,000. Without the writes every row is 1,957 to 1,995, as in run 1. Each cell is
+the range over the five streams; in brackets, the newest mark's mean share of the next read's heat.
+
+| K | A, the kept slot | N, the near field | S, a sixteenth |
+| --- | --- | --- | --- |
+| 8 | 811 to 971 (0.24) | 1,050 to 1,623 (0.500) | – |
+| 16 | 337 to 633 (0.14) | 713 to 1,511 (0.500) | 337 to 633 (0.14) |
+| 32 | 631 to 830 (0.07) | 415 to 956 (0.500) | 503 to 793 (0.15) |
+| 64 | 927 to 1,981 (0.03) | 40 to 1,338 (0.500) | 447 to 825 (0.16) |
+| 128 | 1,381 to 1,676 (0.012) | 134 to 985 (0.500) | 388 to 700 (0.17 to 0.19) |
+
+- **W0 held.** Arm A gave run 1's counts exactly.
+- **X4 held.** Arm S at K = 16 gave arm A's counts exactly.
+- **X3 held.** With a sixteenth's mark, K = 64 rested in 447 to 825 acts and K = 128 in 388 to 700, every stream under
+  half its unwritten count. That is the K = 16 level, where the page's own mark left 927 to 1,981 and 1,381 to 1,676.
+- **X2 held.** With the near-field mark, K = 128 rested in no more acts than K = 16 plus 200 in every stream; in four
+  of five it rested less. The rise past K = 16 is gone. Under this mark, resting falls with K.
+- **X1 killed (KSL).** The near-field mark is too much at small K:
+  - K = 8 rested in 1,050 to 1,623 acts, more than half its unwritten count in four streams, and more than with the
+    page's own mark in every stream;
+  - K = 16 in stream 2 (1,511) and K = 64 in stream 2 (1,338) failed too.
+
+**What the run shows.** The rise of resting past K = 16 is set by how much of the next read a write darkens, not by K
+itself. A mark that keeps a fixed share holds every K from 16 to 128 at the K = 16 level. The page's mark is the kept
+slot, whose share falls as about 1/K, and only it gives the rise.
+
+But more darkening is not always better. Half the next read darkens too much at K = 8 and 16, where the page's own
+smaller mark leaves the browse freer. Its effect is uneven across streams: from 40 to 1,338 at K = 64. The share that
+frees the browse depends on K. A sixteenth's share (0.14 to 0.19 of the next read) did well at every K tried, and the
+near field's half did well only at large K.
+
+**Not claimed.** Why a darkening that is too large makes the browse rest more is not shown. One reading: a whole near
+field taken leaves the pick with only the far slots, and their wide spans average the paint toward its coarse level.
+Nor is the best share at each K measured; that would be a run of its own.
