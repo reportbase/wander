@@ -427,7 +427,7 @@ ph = frac(|sin(12.9898 m + 1.7 + 7.31 · seed)| · 43758.5453) · 2π.
 **Kills.**
 - **KSU** Z1 fails. Some nearby share frees the browse more than a quarter.
 - **KSV** Z2 fails.
-- **KSW** Z3 fails.
+- **KSX** Z3 fails.
 
 **Reported as measured:**
 - every d(f) with its band;
