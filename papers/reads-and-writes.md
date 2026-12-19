@@ -947,7 +947,9 @@ angle-keeping maps of the sky are Möbius). Held as pairs at rational half-slope
 step is exact in slopes, tan(Ω/2)/t = (1 − γ)/(1 + γt²), its ½ the limit of γ²/(γ + 1); the angle route reaches 1 − γ only
 as the step shrinks, and a cycle of steps keeps the pair exactly at a price in bits each step (THP run 1; Thomas 1926; the
 pair is Ungar's gyration); the angle route's departure is the arctangents' series, its terms growing as γ^(k+1)·t^(2k) (THP
-run 2, to γ ≈ 99.5).
+run 2, to γ ≈ 99.5). Kept through the cycle in K slots of the frame's turn, the step is held to log₂ K binary digits of a turn and
+its rounding repeats: nothing is kept below K = π/|Ω₁|, and above it the drift is linear; the count of steps with the one
+step pair keeps the whole exactly in 29 bits (KSC run 1).
 
 **Gauss–Bonnet, from no standpoint and from one.** Whole, it is Girard (1629), Gauss (1828), Bonnet (1848): 4π for the
 sphere, the double vantage's, a completion. From one standpoint the turn between frames is ρ = −z_ij/z_ji, composed by

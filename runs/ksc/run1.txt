@@ -1,0 +1,76 @@
+KSC run 1: a = 1/2, t = 1/100; step pair 30005/40004 + (-50/10001) i; Omega_1 = -0.013330914054551020583; pi/|Omega_1| = 235.662209
+
+K1 to K3. The K-slot cycle, K = 2^m, m = 1 to 20, N to 1,000
+  K =       2: n_K =     0; slot at N = 1000:       0; error      13.3309 rad; nearest edge 1.56 rad
+  K1 held: K = 2: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K2 held: K = 2: dead band, frame kept at 0, error 13.330914
+  K =       4: n_K =     0; slot at N = 1000:       0; error      13.3309 rad; nearest edge 0.772 rad
+  K1 held: K = 4: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K2 held: K = 4: dead band, frame kept at 0, error 13.330914
+  K =       8: n_K =     0; slot at N = 1000:       0; error      13.3309 rad; nearest edge 0.379 rad
+  K1 held: K = 8: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K2 held: K = 8: dead band, frame kept at 0, error 13.330914
+  K =      16: n_K =     0; slot at N = 1000:       0; error      13.3309 rad; nearest edge 0.183 rad
+  K1 held: K = 16: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K2 held: K = 16: dead band, frame kept at 0, error 13.330914
+  K =      32: n_K =     0; slot at N = 1000:       0; error      13.3309 rad; nearest edge 0.0848 rad
+  K1 held: K = 32: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K2 held: K = 32: dead band, frame kept at 0, error 13.330914
+  K =      64: n_K =     0; slot at N = 1000:       0; error      13.3309 rad; nearest edge 0.0358 rad
+  K1 held: K = 64: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K2 held: K = 64: dead band, frame kept at 0, error 13.330914
+  K =     128: n_K =     0; slot at N = 1000:       0; error      13.3309 rad; nearest edge 0.0112 rad
+  K1 held: K = 128: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K2 held: K = 128: dead band, frame kept at 0, error 13.330914
+  K =     256: n_K =    -1; slot at N = 1000:   -1000; error      11.2128 rad; nearest edge 0.00106 rad
+  K1 held: K = 256: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K3 held: K = 256: E_K = N|Omega_1 - n_K w| at every N, <= N pi/K
+  K =     512: n_K =    -1; slot at N = 1000:   -1000; error      1.05907 rad; nearest edge 0.00508 rad
+  K1 held: K = 512: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K3 held: K = 512: E_K = N|Omega_1 - n_K w| at every N, <= N pi/K
+  K =    1024: n_K =    -2; slot at N = 1000:   -2000; error      1.05907 rad; nearest edge 0.00201 rad
+  K1 held: K = 1024: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K3 held: K = 1024: E_K = N|Omega_1 - n_K w| at every N, <= N pi/K
+  K =    2048: n_K =    -4; slot at N = 1000:   -4000; error      1.05907 rad; nearest edge 0.000475 rad
+  K1 held: K = 2048: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K3 held: K = 2048: E_K = N|Omega_1 - n_K w| at every N, <= N pi/K
+  K =    4096: n_K =    -9; slot at N = 1000:   -9000; error     0.474913 rad; nearest edge 0.000292 rad
+  K1 held: K = 4096: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K3 held: K = 4096: E_K = N|Omega_1 - n_K w| at every N, <= N pi/K
+  K =    8192: n_K =   -17; slot at N = 1000:  -17000; error     0.292077 rad; nearest edge 9.14e-5 rad
+  K1 held: K = 8192: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K3 held: K = 8192: E_K = N|Omega_1 - n_K w| at every N, <= N pi/K
+  K =   16384: n_K =   -35; slot at N = 1000:  -35000; error    0.0914178 rad; nearest edge 0.0001 rad
+  K1 held: K = 16384: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K3 held: K = 16384: E_K = N|Omega_1 - n_K w| at every N, <= N pi/K
+  K =   32768: n_K =   -70; slot at N = 1000:  -70000; error    0.0914178 rad; nearest edge 4.46e-6 rad
+  K1 held: K = 32768: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K3 held: K = 32768: E_K = N|Omega_1 - n_K w| at every N, <= N pi/K
+  K =   65536: n_K =  -139; slot at N = 1000: -139000; error   0.00445596 rad; nearest edge 4.35e-5 rad
+  K1 held: K = 65536: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K3 held: K = 65536: E_K = N|Omega_1 - n_K w| at every N, <= N pi/K
+  K =  131072: n_K =  -278; slot at N = 1000: -278000; error   0.00445596 rad; nearest edge 1.95e-5 rad
+  K1 held: K = 131072: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K3 held: K = 131072: E_K = N|Omega_1 - n_K w| at every N, <= N pi/K
+  K =  262144: n_K =  -556; slot at N = 1000: -556000; error   0.00445596 rad; nearest edge 7.53e-6 rad
+  K1 held: K = 262144: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K3 held: K = 262144: E_K = N|Omega_1 - n_K w| at every N, <= N pi/K
+  K =  524288: n_K = -1112; slot at N = 1000: -1112000; error   0.00445596 rad; nearest edge 1.54e-6 rad
+  K1 held: K = 524288: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K3 held: K = 524288: E_K = N|Omega_1 - n_K w| at every N, <= N pi/K
+  K = 1048576: n_K = -2225; slot at N = 1000: -2225000; error   0.00153615 rad; nearest edge 1.46e-6 rad
+  K1 held: K = 1048576: j_N = N n_K at N = 10, 100, 1000, no edge within 1e-20
+  K3 held: K = 1048576: E_K = N|Omega_1 - n_K w| at every N, <= N pi/K
+  calls in S_K (all K, 20,000 steps): {'cos': 20000, 'sin': 20000, 'atan2': 20000}
+
+K4. The count: N and the step pair, the whole declared as alpha^N
+  step pair as integers: 6001 + (-40) i; bits 13 + 6
+  K4 held: alpha^N from the count equals the exact record's pair at N = 10, 100, 1000; kept: 29 bits (N 10 + pair) against the record's 15288
+  K4 held: float64 evaluation by repeated squaring: error 2.89e-15 rad at N = 1000
+
+K5. The K the play demands: the first power of 2 at which the slot moves
+  K5 held: a = 1/10: pi/|Omega_1| = 7776.2352, first moving K = 8192 (predicted 8192)
+  K5 held: a = 1/4: pi/|Omega_1| = 1178.2315, first moving K = 2048 (predicted 2048)
+  K5 held: a = 1/2: pi/|Omega_1| = 235.66221, first moving K = 256 (predicted 256)
+
+Verdicts: K1 held (20/20); K2 held (7/7); K3 held (13/13); K4 held (2/2); K5 held (3/3)

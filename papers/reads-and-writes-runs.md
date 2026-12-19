@@ -1,6 +1,18 @@
 
 
 
+## 78. Thomas's step kept in K slots (KSC run 1)
+
+`plans/ksc-plan.md`, `runs/ksc/ksc.py` (`run1.txt`); SPN "KSC run 1". mpmath at 40 digits for the slot write (its middles
+and edges pay π), fractions for the record and the count. Predictions K1 to K5 written first and merged before any script.
+
+- Run 1 (19 Dec 2026, Tom: "yes, run ksc"): **nothing killed.** THP's cycle (a = ½, t = 1/100, 1,000 steps) kept in one of
+  K equal-heat slots of the frame's turn, each step composed onto the kept slot's middle and read back, K = 2 to 2²⁰: the
+  slot moves n_K = round(Ω₁K/2π) a step exactly (20/20); K ≤ 128 never moves, the whole 13.33 rad lost (7/7); above, the
+  error is N·|Ω₁ − n_K w|, linear in N (11.21 rad at K = 256, 0.0045 at 2¹⁶, 0.0015 at 2²⁰). The count (N and the step pair,
+  29 bits) gives the exact α^N; the record held 15,288 bits. The first K to move is 256, 2,048, 8,192 at a = ½, ¼, 1/10.
+  Not predicted: the error plateaus where |Ω₁|/2π's binary digits are 0; the slot write keeps log₂ K digits of the step.
+
 ## 77. Thomas's ½ by the two routes (THP runs 1 and 2)
 
 `plans/thp-plan.md`, `runs/thp/thp.py` (`run1.txt`), `thp-diag.py` (`run1-diag.txt`, written after the run); SPN "THP run
