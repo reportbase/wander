@@ -118,6 +118,61 @@ that might be what a tick is tied to. The first half is right and the second is 
   reach (range ≈ 4/w²) and R1608's logarithm, reached from the unit. It adds where the unit comes from and nothing
   else; it is not a route to a total, since N here is a place in thumbs and no sum.
 
+## 5. What is forced of K: the whole numbers
+Tom, the same day: "I think all those are good, but I'm also thinking what this means for number theory, K may be
+forced, as discrete things can't interface with continuous things, they must do something to throttle the continuous
+flow, but it need not flow. this creates the interesting possibility for novel number theory ideas." A first working of
+that. Two things are kept apart: which K a read has, which nothing here forces (R1661), and what kind of thing a K can
+be, which the composition forces completely.
+- **A throttle is a whole number.** A continuous map of the sweep to itself that respects the composition, f(s ⊕ t) =
+  f(s) ⊕ f(t), is a relation composed with itself K times, [K], K whole (classical: the endomorphisms of the circle are
+  the integers). Under adding f(s) = cs respects the composition for every real c, and under scaling s^c does: any
+  factor, no count. So the composition that reaches its ends is the one that forces a count, by the two premises that
+  give the heat and the pair and nothing more. Nothing has to flow for this: it is a statement about maps of the sweep,
+  with no paint in it.
+- **The whole numbers are the throttles, sum and product.** [K](s) ⊕ [L](s) = [K + L](s) and [K]([L](s)) = [KL](s), and
+  [K](s ⊕ t) = [K](s) ⊕ [K](t). Checked in pairs, the horizon included, for K and L from −6 to 12: 33,744 cases, no
+  failure. [0] sends everything home; [1] holds nothing back and leaves nothing; [−1] is the mirror; from 2 on a
+  throttle leaves a K-way which. A write of KL slots is a pass at K and a pass at L in either order (the same slot, the
+  digits differing), so a prime is a throttle that is no synthesis of smaller ones, and unique factoring says a write's
+  passes are fixed up to order. This is R1649's "radices mix", with its reason.
+- **The edges, and what laying them costs.** The K that [K] sends home are the slot edges, a copy of Z/K. Their
+  rational members, among pairs to height 40: home alone for odd K; home and the horizon for K = 2, 6, 10; those and
+  ±1, the corner, for K = 4, 8, 12 (Niven). In one facing the first edge is the DHV's tan(π/2K), an algebraic number of
+  degree φ(K), Euler's count (Lehmer 1933; Niven 1956; found by its least polynomial for K = 2 to 13: 1,
+  2, 2, 4, 2, 6, 4, 6, 4, 10, 4, 12), and every other edge is in its field by the composition. So φ(K) is what a
+  calibration costs:
+
+  | Cost φ(K) | 1 | 2 | 4 | 6 | 8 | 16 | 32 |
+  | --- | --- | --- | --- | --- | --- | --- | --- |
+  | K laid at that cost | 2 | 3, 4, 6 | 5, 8, 10, 12 | 7, 9, 14, 18 | 15, 16, 20, 24, 30 | 17, 32, 34, 40, 48, 60 | to 120 |
+
+Only K = 2 is laid in fractions. One square root lays 3, 4 or 6 slots: √2 lays four, √3 six. Square roots alone, which
+  is what the handover's halving uses, lay K exactly when φ(K) is a power of 2 (Gauss 1801; Wantzel 1837): not 7, 9,
+  11, 13 or 14. The most slots for a cost of 1, 2, 4, 8, 16, 32, 64 are 2, 6, 12, 30, 60, 120, 240. Bits a unit of
+  cost, log₂ K/φ(K): 1 at K = 2 and 4, 1.29 at K = 6, the most of any K, 0.90 at 12, 0.61 at 30.
+- **It need not flow: a still fraction.** No whole K finishes a fraction. A rational share other than home and the
+  corner lies on no edge of any K at any pass (Niven), so its address is endless at every K. What a count names exactly
+  (fractions, where Euclid's fold ends, EUC) and what a capacity lays exactly (the edges, where the handover ends) meet
+  only at home, the corner and the horizon. The address of 1/2: its first 18 bits by exact squaring of 2 + i,
+  010010111001000000, agree with its heat fraction's digits; taken to 100,000 digits by the DHV's route, 49,957 are
+  ones, the longest run is 15 (log₂ of the length is 16.6), and its lean as a record is 1·10⁻⁶, 2·10⁻⁵, 3.2·10⁻⁴ and
+  0.0134 bits at K = 2, 4, 16, 256, each below an even paint's own sampling bias, (K − 1)/(2n ln 2). So as far as
+  looked a still fraction is not told from an even paint. Whether it is even without end is open and classical: the
+  normality of an arctangent's digits.
+- **Stalls are bounded** (cited, not worked). The remainder of a fraction after n passes cannot come nearer an edge
+  than about 2^(−Cn), C depending on the fraction: 2ⁿ times its angle less a multiple of π is a linear form in two
+  logarithms of algebraic numbers (Baker 1966). So a run of equal bits beginning at pass n is at most about Cn long.
+  The six zeros that end the 18 bits above are a small one.
+- **Where a new idea might lie.** All of the above is classical number theory said in the series' terms: the integers
+  as the circle's endomorphisms, cyclotomy in the tangent, Niven, Gauss and Wantzel, Baker. What the reading adds is a
+  set of questions with the roles filled in: φ(K) as a cost, with a best buy at K = 6; primes as throttles that are no
+  synthesis; a fraction's digits as a paint with a lean. Three that seem worth a second working, none searched for: (a)
+  the lean of a fraction's record as a function of its height and of K, which is where normality would show first if it
+  failed; (b) the cost of a calibration when K is laid by a synthesis of passes and not at once (a pass at 2 and a pass
+  at 3 against K = 6 laid whole), where the costs may add or multiply; (c) which K lay their edges inside a field
+  already paid for, the series' form of asking which regular polygons share a ruler. No result is claimed.
+
 ## How it stands
 - **What is exact.** The split log₂ K = H_K + D_K; the three statements of idea 2; the digits of a still paint.
 - **What is classical.** All of it: relative entropy and its monotone rise, Sanov and Stein, Jaynes's reference

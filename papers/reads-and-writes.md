@@ -30,6 +30,9 @@ read-and-write account of the Cauchy into §2).*
 *19 December 2026, after R1700: §3 gains "Calibrated against the map" and the four things it opens, each with a first
 working (Tom: "add the four ideas to the paper, and let's start exploring them.").*
 
+*19 December 2026, after the four: §3 gains "What the composition forces of K", the whole numbers as throttles and φ(K)
+as the cost of a calibration (Tom: "K may be forced, as discrete things can't interface with continuous things").*
+
 ---
 
 ## Opening
@@ -382,6 +385,25 @@ fractions or to 30 digits, in `plans/calibrated-capacity.md`.
   2·2ⁿ/π thumbs out, 163 at n = 8; a paint that moves between passes breaks the compounding, and the passes then follow
   it. To place a thing N thumbs out to within a thumb takes K = (π/2)(1 + N²) slots, about 2 log₂ N bits. This lands on
   the step and the reach as they are already tied (R1659) and adds only where the unit comes from.
+
+**What the composition forces of K.** Which K a read is laid in is not forced: K is set after the thumb (§4). That a
+throttle is a whole number is forced, and by the same two premises as the heat and the pair (§2). A map of the sweep to
+itself that respects the composition is a relation composed with itself K times, K a whole number (classical: the
+circle's endomorphisms); under adding and under scaling any factor will do, and no count is singled out. So a discrete
+count comes out of a continuous composition, whether or not anything flows. The K-fold composed with the L-fold is the
+(K + L)-fold, and one after the other is the KL-fold: the whole numbers, with their sum and their product, are the
+throttles of a relation space (exact in pairs on 33,744 cases). The 1-fold holds nothing back and leaves nothing; the
+least that throttles is 2, the pair. The K that land on home are the slot edges, and laying them exactly costs Euler's
+φ(K), the degree of the edges as algebraic numbers (Lehmer 1933; Niven 1956; found so for K = 2 to 13): 1 at K = 2, the
+one capacity laid in fractions; 2 at K = 3, 4 and 6, one square root, √2 laying four slots and √3 six; and at K = 7, 9,
+11 and 13 no power of 2, so no chain of square roots lays them (Gauss 1801; Wantzel 1837). The most slots for a cost of
+1, 2, 4, 8, 16, 32 are 2, 6, 12, 30, 60, 120. And no whole K finishes a fraction: a rational share other than home and
+the corner has an endless address at every K (Niven), so what a count names exactly and what a capacity lays exactly
+meet only at home, the corner and the horizon. The address of 1/2, taken to 100,000 digits, is not told from an even
+paint: 49,957 ones, a longest run of 15, a lean below an even paint's own sampling bias at K = 2, 4, 16 and 256.
+Whether it is even without end is a classical open question, the normality of an arctangent's digits. Every fact here
+is classical; the reading, the whole numbers as throttles and φ(K) as what a calibration costs, is the series' and was
+not searched for (`plans/calibrated-capacity.md`).
 
 **The corner is the thumb.** The single vantage gives neither relation a size (§6), and its one reference is the thumb,
 the median (R1580): the corner, a = b, s = 1, is the thumb itself. Half the heat falls where b stands below a and half
@@ -2529,6 +2551,7 @@ reportbase/calendar
   Scientiarum Petropolitanae* 20, 189–207.
 - Euler, L. (1778). De repraesentatione superficiei sphaericae super plano. *Acta Academiae Scientiarum Imperialis
   Petropolitanae* 1777, I, 107–132.
+- Gauss, C. F. (1801). *Disquisitiones Arithmeticae*, Section VII. Leipzig: Fleischer.
 - Gauss, C. F. (1828). Disquisitiones generales circa superficies curvas. *Commentationes Societatis Regiae Scientiarum
   Gottingensis Recentiores* 6, 99–146.
 - Gibbs, J. W. (1899). Fourier's series. *Nature* 59, 606.
@@ -2565,6 +2588,7 @@ reportbase/calendar
 - Laguerre, E. (1853). Note sur la théorie des foyers. *Nouvelles annales de mathématiques* 12, 57–66.
 - Lee, D. N. (1976). A theory of visual control of braking based on information about time-to-collision. *Perception*
   5, 437–459.
+- Lehmer, D. H. (1933). A note on trigonometric algebraic numbers. *American Mathematical Monthly* 40(3), 165–166.
 - Leibniz, G. W., and Clarke, S. (1717). *A Collection of Papers … Relating to the Principles of Natural Philosophy and
   Religion.* London.
 - Lie, S. (1880). Theorie der Transformationsgruppen I. *Mathematische Annalen* 16, 441–528.
@@ -2618,6 +2642,8 @@ reportbase/calendar
   56(3), 385–458.
 - Trotter, H. F. (1959). On the product of semi-groups of operators. *Proceedings of the American Mathematical Society*
   10, 545–551.
+- Wantzel, P. L. (1837). Recherches sur les moyens de reconnaître si un problème de géométrie peut se résoudre avec la
+  règle et le compas. *Journal de Mathématiques Pures et Appliquées* 2, 366–372.
 - Uieda, L., Barbosa, V. C. F. and Braitenberg, C. (2016). Tesseroids: forward-modeling gravitational fields in
   spherical coordinates. *Geophysics* 81(5), F41–F48.
 - Ulam, S. M. and von Neumann, J. (1947). On combination of stochastic and deterministic processes (abstract).
