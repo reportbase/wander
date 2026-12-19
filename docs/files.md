@@ -380,3 +380,7 @@ seeds; predictions Q1 to Q5.
 
 **KSC run 7** (19 Dec 2026; Tom: "yes"). `runs/ksc/ksc7.py`, `run7.txt`: a step drawn at random, nothing killed; recorded
 in the plan, runs §78, *Reads and Writes* Three loops and SPN.
+
+**KSC run 8 planned** (19 Dec 2026; Tom: "yes"). `plans/ksc-plan.md` "Run 8 plan": run 3's rough play zoomed by
+2⁻¹² to 1, gears floored by amounts, by ratios of the thumb and in the log of the thumb; predicted values from
+`runs/ksc/pred8.py` (`pred8.txt`), committed before the exact run; predictions Z1 to Z6.
