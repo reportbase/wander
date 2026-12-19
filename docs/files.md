@@ -1,3 +1,10 @@
+*DCH, when a write lands and how much of one (19 Dec 2026, Tom: "explore the read write hypothesis", then "yes, write the DCH plan and run it").* `plans/dch-plan.md`, with one run in `runs/dch/`. It reads decoherence as writes: a pair (one thing on two paths) met by a third party keeps h = 1/√(1 + s²) of its contrast, s the slope between the third party's two states.
+
+- `dch.py` is the exact part (`run1.txt`; it needs mpmath and numpy). X1 to X4 all held: one meeting in fractions, products, the photon's overlap g, and one event as both an amount added and a slot kept.
+- `dch_data.py` is the measured part (`run1-data.txt`; numpy only). It reads the plotted points out of two e-prints' figure files, which are drawings: Kokorowski et al. (2001), arXiv quant-ph/0009044, and Hornberger et al. (2003), quant-ph/0303093. The files are not committed. Fetch each e-print's source, unpack it into its own directory and pass the two directories; the script checks each figure's sha256. It carries four small readers, for Igor, Illustrator, CorelDRAW and MATLAB PostScript.
+
+**K2, K3 and H2 were killed; K1 and H1 held.** The kills are of sizes the plan set for the apparatus (the detector's acceptance, the photon numbers' spread, the bare formula for the gases), and no corrected form was tested. The plan's Runs section has every number, what was seen before the measured predictions were evaluated, the choices made on seeing the figures, and one fault found in the script after its first execution. The account is in *Reads and Writes* §15, the record in the runs file §79, the entries in SPN ("DCH plan written", "DCH run 1").
+
 *The guarantee in Reads and Writes (19 Dec 2026, Tom: "yes, write it into the paper").* `papers/reads-and-writes.md` §5 now holds the handover's guarantee as a core idea of Part I. It has three paragraphs:
 - "One write, two routes: a guarantee", from HOV;
 - "Only the Cauchy", from UNQ, with its band and run 1's kill;

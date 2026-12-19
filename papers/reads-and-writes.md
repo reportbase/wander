@@ -1695,6 +1695,44 @@ ln|Z|² a tick on the plateau and everything at the limit. Nothing here finds a 
 written (R1435 stays open). Every piece is classical, a reproduction (R1598) with four clauses killed; the reading,
 two kinds of write with two limits, is ours and was not searched for.
 
+**When a write lands, and how much of one** (DCH). ZNO found no tick, and a pair that turned about 10¹³ times with at
+most a fifth of a keeping write landed: a pair's own turning does not write. The hypothesis says what does, a write
+records a read (R1319), and physics has measured it as decoherence: a pair (one thing on two paths) is met by a third
+party, which leaves in one of two states by the path it met. Those two states are anchored and turned, h and v itself
+(R1693): h their overlap, s = v/h. With the third party not looked at, the pair's contrast is multiplied by h = 1/√(1 +
+s²), and h² is the heat at that slope, Born's weight (R1558); what the third party alone can tell of the path is v, so
+the contrast and the knowledge lie on the arc (Englert 1996); meetings compose as products. Exactly, in fractions at
+twelve Pythagorean slopes and on the joint state built to ten meetings: for the pair, a meeting of overlap h is a whole
+write landing with chance 1 − h; at the corner 0.7071 of the contrast is kept and the best K = 2 read of the third
+party holds 0.3991 bits (Helstrom 1976); at home both go by s², 1/ln 2 = 1.4427 bits for each unit of contrast lost;
+and the record's bits do not add (64 meetings at s = 1/8 hold 0.520 bits, not 0.712). For a photon scattered the
+overlap is the characteristic function of its kick at the paths' separation (Stern, Aharonov and Imry 1990), g(x) =
+(3/2)[sin x/x + cos x/x² − sin x/x³] for the dipole's pattern, x the separation in the photon's unit. So the one event
+is both of ZNO's writes: an amount added to the thing, and a slot kept, in part, on its two paths (10⁶ seeded kicks:
+the mean turned relation is e^(ix)g(x) within 1.2 standard errors, the kick's variance (2/5)k₀²). A kick with a
+variance starts level, 1 − x²/5; Cauchy kicks would give e^(−γd), the first power, and are the one case where n kicks
+at d equal one at nd. On measurements, the points recovered from the e-prints' figure files, which are drawings: sodium
+atoms scattering photons in an interferometer (Kokorowski et al. 2001) lose contrast as exp(−½κ′²d²) with κ′ within
+5.6% of the value worked from the paper's stated photon numbers, nothing fitted, and the power of d fitted to the
+points is 1.89 ± 0.10 and 1.99 ± 0.11: the level start, not the first power. The single photon's curve in the file
+touches zero at d/λ = 0.4369 (g's first zero is 0.4367). With about one photon scattered, the contrast far apart
+settles at 0.289, the share that met none. A whole write for every photon misses the points nearer than 0.3λ by 0.32 to
+0.47 in contrast, where the partial write, one number fitted a series, is within 0.02 to 0.03. C₇₀ molecules in methane
+(Hornberger et al. 2003) lose visibility as the chance of no collision, a line in ln V against pressure over 2.9 mean
+collisions, at p₀ = 0.810·10⁻⁶ mbar, 15% under the paper's formula as worked here. Three predictions were killed, each
+on a size the plan set for the apparatus and not for the meeting. The contrast against photon number at d/λ = 0.06
+falls below the plan's envelope past seven photons (5 of 8 points inside): the plan's form for the detector's
+acceptance flattens too much there. The photon numbers' spread fitted on the few-photon series is σ_n²/n̄ = 0.12 to
+0.73, narrower than Poisson's and under the plan's band at two series of four, and one series scatters past its
+allowance (19 of 26 points). And the decoherence pressures of nine gases are 0.50 to 0.86 of the bare formula's, 6 of 9
+within 30%, the paper's own plotted theory standing at 0.80 to 0.85 of it. The ratios of the rates for each photon
+between separations held (4.05 and 7.26). So on these measurements a write lands at a meeting, by the count of meetings
+and on no tick; its size is 1 − h, a share set by the slope at which the third party is left; and it starts level
+because the kick has a variance. ZNO's ion, read so, had at most 0.204 of a whole write's worth land in 960 s, over
+every meeting in that time. Every piece is decoherence theory (Joos and Zeh 1985; Zurek 1991), a reproduction (R1598)
+with three predictions killed. Nothing here says whether a record never read is a write (Chapman et al. 1995 regained
+the contrast by selecting on the photon), and R1435 stays open. The reading is ours and was not searched for.
+
 **One bit a pass** (OBP). The handover T has stretch T′(s) = 2(1 + T(s)²)/(1 + s²) on both branches, and
 (1/n)Σ ln T′ = ln 2 + [ln(1 + (Tⁿs)²) − ln(1 + s²)]/n: under the Cauchy the mean stretch is ln 2 exactly, one bit a pass
 (Kolmogorov–Sinai), checked in fractions, along 10⁷ orbit points (within 3·10⁻⁶), on LIGO (0.229% under) and KiDS
@@ -2318,3 +2356,26 @@ search that day, the rest are not checked against the originals.*
 
 *Added with ZNO, 18 December 2026, as they are usually cited. Fischer et al. and Wang et al. were read in their arXiv
 e-prints (quant-ph/0104035, 2008.00251); the rest are from memory and not checked against the originals.*
+
+- Chapman, M. S., Hammond, T. D., Lenef, A., Schmiedmayer, J., Rubenstein, R. A., Smith, E. and Pritchard, D. E.
+  (1995). Photon scattering from atoms in an atom interferometer: coherence lost and regained. *Physical Review
+  Letters* 75, 3783–3787.
+- Gallis, M. R. and Fleming, G. N. (1990). Environmental and thermal decoherence. *Physical Review A* 42, 38–48.
+- Helstrom, C. W. (1976). *Quantum Detection and Estimation Theory*. Academic Press.
+- Hornberger, K., Uttenthaler, S., Brezger, B., Hackermüller, L., Arndt, M. and Zeilinger, A. (2003). Collisional
+  decoherence observed in matter wave interferometry. *Physical Review Letters* 90, 160401.
+- Joos, E. and Zeh, H. D. (1985). The emergence of classical properties through interaction with the environment.
+  *Zeitschrift für Physik B* 59, 223–243.
+- Kokorowski, D. A., Cronin, A. D., Roberts, T. D. and Pritchard, D. E. (2001). From single- to multiple-photon
+  decoherence in an atom interferometer. *Physical Review Letters* 86, 2191–2195.
+- Pfau, T., Spälter, S., Kurtsiefer, C., Ekstrom, C. R. and Mlynek, J. (1994). Loss of spatial coherence by a single
+  spontaneous emission. *Physical Review Letters* 73, 1223–1226.
+- Stern, A., Aharonov, Y. and Imry, Y. (1990). Phase uncertainty and loss of interference: a general picture. *Physical
+  Review A* 41, 3436–3448.
+- Tegmark, M. (1993). Apparent wave function collapse caused by scattering. *Foundations of Physics Letters* 6,
+  571–590.
+- Zurek, W. H. (1991). Decoherence and the transition from quantum to classical. *Physics Today* 44(10), 36–44.
+
+*Added with DCH, 19 December 2026, as they are usually cited. Kokorowski et al. and Hornberger et al. were read in
+their arXiv e-prints (quant-ph/0009044, quant-ph/0303093); the rest are from memory and not checked against the
+originals.*
