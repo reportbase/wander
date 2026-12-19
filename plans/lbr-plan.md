@@ -136,3 +136,45 @@ mean power, against a median window near 0. H1 has no loud transient. L1's best 
 - the found count measured once the browse can travel.
 
 Whether a floor at one sample frees the browse on real paint is open.
+
+### Run 2: predictions (19 Dec 2026, Tom: "yes, plan and run LBR run 2"; written and committed before the run)
+
+Run 2 makes the two changes run 1 called for. Everything else is run 1's: the same paint, starts, K, acts, loud places,
+random seeds and measures.
+
+**The floor at one sample.** The thumb's floor is one sample, 1/4096 s, not the page's 10⁻⁶ s. Below a sample the paint
+is flat and holds nothing to read.
+- The page's `nextOf`, the one place the floor is applied, which both the handover and the quarter use, is replaced by
+  the same arithmetic with that floor.
+- "At the floor" means a thumb at most one sample, times (1 + 10⁻⁷).
+
+**A tie rule both routes share.** The read holds each slot's share to a fixed grain: each mean is rounded to the nearest
+multiple of q = 2⁻³⁰ (about 10⁻⁹).
+- Every sum of such numbers that the two routes form is then exact in float64, whatever the order. The largest is
+  under 2⁵³ q.
+- A tie is an exact tie, broken by the page's own comparisons (strictly more goes right), which keep the lower slot on
+  both routes. Route B's handover is increasing on each side, so a kept half's left part stays left.
+- The rounding is applied by wrapping the page's `read`. The routes' own code is unchanged.
+
+**One more measure, reported and not predicted:** the pivots' range in seconds, and how many of the 4,064 windows are
+visited (pivot inside, thumb at most 1/8 s).
+
+**Predictions.**
+- **C0.** In every write, the two routes keep the same slot. After every write, the quarter's span is at the level to
+  within 10⁻⁹ · max(1, |v|).
+- **C1.** Without the writes, at least 90% of acts rest at the floor, at every K and on both detectors.
+- **C2.** With the writes, the acts at the floor are at most half the unwritten count, at every K and on both
+  detectors.
+- **C3.** With the writes, the browse leaves where it started: its pivots range over at least 10 s of the record, at
+  every K and on both detectors.
+- **C4.** With the writes, the balance finds more of the ten loud places than the 19th of the twenty random browses, at
+  every K and on both detectors.
+- **C5.** With the writes, the balance finds at least one of the ten, at every K and on both detectors.
+
+**Kills.**
+- **LBF** C0 fails. The run is void.
+- **LBG** C1 fails.
+- **LBH** C2 fails.
+- **LBI** C3 fails. Even at a sample's floor the browse stays where it began.
+- **LBJ** C4 fails. The balance finds the loud places no better than chance.
+- **LBK** C5 fails.
