@@ -279,3 +279,30 @@ fails once the step moves; one that re-opens follows a smooth change with a grow
 precision after a jump; with a floor, a jump costs a bounded lag (about 0.41 rad here) given back on the jump home. The
 floor is what caps both the thumb (24 bits) and the error: precision given up for the power to follow. Not tested: a
 step that varies at random, a floor other than 2⁻²⁴, a gear in the log of the thumb.
+
+## Run 3 record
+
+**Run 3 (19 December 2026; Tom: "yes, run ksc run 3"): Y4 killed on one value; everything else held.**
+`runs/ksc/ksc3.py` (sha256 2a71c487…), output `runs/ksc/run3.txt` (sha256 efc9939a…).
+
+- **Y1 held, 40/40.** Z-fixed's E at N = 1,000 is the predicted value at every K on both plays (smooth −5.01·10⁻⁷ rad at
+  2²⁰, rough −7.71·10⁻⁶), not monotone in K. Calls: 40,000 arctangents and 40,000 tangents.
+- **Y2 held, 2/2.** The halving gear fails once the step moves: smooth −14.28 rad at N = 1,000, rough +1.066 rad gained
+  over every a = ¼ block (5.327 at N = 1,000); thumb 1,006 bits.
+- **Y3 held, 2/2.** The re-opening gear follows the smooth step with a lag growing to −0.05876 rad, thumb at most 18 bits;
+  on the rough play it does no better than halving (5.328 rad), its thumb sunk to 202 bits in the first block.
+- **Y4 killed, 1/2.** Smooth held (the floor never reached). Rough: E alternates −0.004178, 0.4078, −0.004171, 0.4079,
+  −0.004165, 0.4079, −0.004159, 0.4079, −0.004152, 0.4079, thumb at most 24 bits, as predicted in shape and size, but
+  the fifth value is −0.0041649, and the plan gave it as −0.00417: the 4-figure scratch value −0.004165 rounded again to 3
+  figures, a double rounding (it is −0.00416 to 3 figures). It falls 5.07·10⁻⁶ outside its half-unit band, so the kill
+  stands. It is a fault in writing the prediction down, not in what the gear does; the reading of Y4 is unchanged.
+- **Y5 held, 2/2.** Exact record 33,971 bits (smooth) and 16,288 (rough); the steps listed 33,743 and 15,500.
+- **Y6 held, 8/8.** Every frame carried step by step agrees with its summed kept steps to below 10⁻³⁷ rad; no tie.
+
+**Not predicted.** The gears' frames kept exactly (as Gaussian integers over a power of 2, half-turn pairs) at N = 1,000:
+halving 506,500 bits a part on both plays; re-opening 14,956 (smooth) and 120,993 (rough); floored 14,956 and 22,867. On
+the smooth play the re-opening gear's exact frame is less than half the exact record (14,956 against 33,971), its thumbs
+short; on the rough play the floored frame costs more than the record (22,867 against 16,288). An exact frame is cheap
+under a gear only while the thumbs stay short.
+
+**Lesson for later plans.** Write a prediction from the full-precision value, never from a rounded scratch print.
