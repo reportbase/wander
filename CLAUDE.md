@@ -107,7 +107,7 @@ In brief (each in full in `docs/files.md`):
 - `pool.html`: **pool from inside**
 - `pool-infinite.html`: **the infinite table**
 - `pool-cycle.html`: **the read–write cycle, on the pool table** (the engine's contacts as cycles, R1620)
-- `browse-cycle.html`: **the read–write cycle, browsing a stream** (the read a browser of a continuous stream: the whole stream held in K equal-heat slots each act, the play's pick the write, the kept slot's middle the next pivot and the old pivot its picked point)
+- `browse-cycle.html`: **the read–write cycle, browsing a stream** (the read a browser of a continuous stream: the whole stream held in K equal-heat slots each act, the play's pick the write, the kept slot's middle the next pivot and the old pivot its picked point; it runs by itself, the write a balance tipping log₂ K times between equal-heat halves)
 - `read-write.html`: **the read–write cycle, running** (a stream through the cycle: K equal-heat slots, the write kept and the pivot moved, against the carried mean, a log filter and the exact median)
 - `byte-synthesis.html`: **a byte from eight reads** (BYS: parallax moves the pivot, the handover the paint; one byte)
 - `ttc.html`: **two engines, one push** (TTC's runs as a page: the pool engine against a DHV referee on the tilt table)
