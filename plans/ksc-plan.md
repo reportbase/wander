@@ -595,3 +595,70 @@ What stands: KSC runs 1 to 3 are reached on the read's own route, no arctangent 
 handover's signs (on the whole turn through the pair handover (x, y) ↦ (2xy, y² − x²)), the middles by square roots,
 every error whole turns and a leftover slope. A whole-turn count needs the kept pair's sign: a slope alone fixes a pair
 only up to a half turn (run 5's kill).
+
+## Run 7 plan: a step that varies at random (written 19 December 2026, before any test seed is run)
+
+Tom, offered a run with a randomly varying step after essay 54: "Plan random step run". Runs 3 and 4 varied the step by a
+rule, smoothly or in blocks of a hundred, so a gear could settle between changes. Run 7 asks what each keeper holds when
+the step is drawn at random, with and without memory in the play.
+
+**Known beforehand** (cited, not claimed): runs 1 to 6; R1605 (the median is the read's, the mean the double vantage's);
+R1628 (recovery goes to memory in the write, capacity in the read); the sign rule as a median finder (stochastic
+approximation, Robbins and Monro 1951; the sign gradient's fixed point is the median, classical); noisy bisection does
+not converge to the target (classical).
+
+**The plays.** N = 1,000, t = 1/100 as before; the speed a_n drawn each act:
+- **IID**: a_n uniform on {24/64, …, 40/64}, each act independent (`random.Random(seed)`, `randint(24, 40)/64`).
+- **WALK**: a_1 = ½, then a_n = a_{n−1} ± 1/256, each sign even (`random() < 0.5`), reflected at 3/8 and 5/8.
+
+**The keepers** (each as in runs 2 to 6, no arctangent: slots by the handover's signs, middles by inverse handovers,
+gears by comparing fractions): the fixed thumb H = 1/128 with K = 2, 2⁷ and 2²⁰ equal-heat slots of the facing; the gears
+on the slope: halving, re-opening, floored at 2⁻²⁴ and at 2⁻¹⁸. The error at N = 1,000 as whole turns p and leftover
+slope σ (R1697).
+
+**The statistic.** For each play and keeper, over the 40 test seeds (1 to 40): the lower median of the 40 errors, ordered
+as the unwound leftover is (by p, then σ, through the key p + g/2, g = σ/(1 + |σ|), monotone and rational; no angle).
+Reported beside it, not killed on: the share of seeds with p = 0, and the bits of the exact record against the count's.
+
+**The bands** (R1668), from `runs/ksc/band7.py` (sha256 cd72b494…), output `runs/ksc/band7.txt` (d87899ba…), committed with
+this plan: 8,000 band seeds a play (100000 + i, none a test seed), 200 groups of 40, float64 vectorised, the same keepers,
+no arctangent; each band is the least and greatest group lower median over the 200 groups. With 14 bands, each at about
+the 1-in-200 edges, the chance that one test median falls outside its band by chance alone is about 13%; a single kill at
+an edge is read with that in mind, and it stands.
+
+## Run 7 predictions
+
+From the theory first, then the bands.
+
+- **Q1. With no memory in the play, a gear keeps the median and loses the mean.** A one-bit gear that can let out is a
+  sign rule, and a sign rule settles where the step is above as often as below: at the median of |s|. The whole is a
+  sum, and a sum needs the mean. On IID the step slopes' mean exceeds their median by 0.000507 an act (worked out from
+  the 17 speeds), so the re-opening and floored gears drift linearly, the per-act gaps composed by tangent addition to a
+  leftover slope of about −0.55 at N = 1,000 (p = 0), with seed-to-seed spread from the gear's own wander. Bands:
+  re-opening (0, −2.109) to (0, 0.4156), centre (0, −0.5348); floored 2⁻²⁴ (0, −2.038) to (0, 0.4034), centre
+  (0, −0.5356); floored 2⁻¹⁸ (0, −1.000) to (0, −0.01514), centre (0, −0.5382).
+- **Q2. With memory in the play, the gear follows.** On WALK the step drifts slowly and the gear's median tracks it; the
+  error falls about a hundredfold. Bands: re-opening (0, −0.02551) to (0, 0.01428); floored 2⁻²⁴ (0, −0.02284) to
+  (0, 0.01416); floored 2⁻¹⁸ (0, −0.01323) to (0, 0.004524).
+- **Q3. Fixed slots at large K keep each step, whatever the play.** They hold log₂ K bits of every step's size, the gear
+  one; at K = 2²⁰ the error is three to five orders below every gear's on both plays. Bands: IID K = 2⁷ (0, 0.01151) to
+  (0, 0.01348), K = 2²⁰ (0, −2.194·10⁻⁶) to (0, −1.956·10⁻⁶); WALK K = 2⁷ (0, 9.810·10⁻⁵) to (0, 0.002438), K = 2²⁰
+  (0, −1.989·10⁻⁶) to (0, −1.100·10⁻⁶). At K = 2 one bit of a fixed thumb is too coarse for either play: IID (+1, −0.9373)
+  to (+1, −0.6191); WALK (−1, 7.019) to (+1, −0.06377).
+- **Q4. The halving gear follows neither.** Bisection on noisy bits freezes on whatever its first bits said: IID (0, −2.268)
+  to (0, 1.234); WALK (−1, 9.151) to (0, 0.9017).
+- **Q5. No call.** Every transcendental function trapped while the cycles run, as in runs 5 and 6; none called; no root in
+  a read.
+
+## Run 7 kills
+
+- Q1 to Q4: a test lower median outside its band (14 bands).
+- Q5: any transcendental call, or a root in a read.
+
+## What run 7 would show
+
+If nothing is killed: with a step drawn at random, the one-bit cycle keeps what a read keeps, the median, and the whole
+that needs the mean drifts away from it at the gap between them; a gear's memory pays only where the play has memory of
+its own; and to keep a step with no memory, the read must hold more of it each act, K slots of its size. The work splits
+as before (essay 54), and the split now follows the play: memory in the write for a play with memory, capacity in the
+read for a play without. What it would not show: anything about measured streams (the plays are drawn), or a new number.

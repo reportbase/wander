@@ -358,3 +358,7 @@ held. Run 6 planned in `plans/ksc-plan.md`: the kept step taken as the short one
 
 **KSC run 6** (19 Dec 2026; Tom: "yes, run ksc run 6"). `runs/ksc/ksc6.py`, `run6.txt`: run 5 with the kept step on one
 sheet; nothing killed. Recorded in the plan, runs §78, *Reads and Writes* Three loops and SPN.
+
+**KSC run 7 planned** (19 Dec 2026; Tom: "Plan random step run"). `plans/ksc-plan.md` "Run 7 plan": a step drawn at random
+(IID and a walk), the fixed thumb and the gears; bands from `runs/ksc/band7.py` (`band7.txt`), committed before the test
+seeds; predictions Q1 to Q5.

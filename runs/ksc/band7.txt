@@ -1,0 +1,19 @@
+KSC run 7 bands: 8,000 band seeds a play (100000 + i), 200 groups of 40, float64; statistic = lower median (p, sigma) of a group; share of p = 0
+
+IID
+     fixed K=2^1: median (p, sigma) band [(+1, -0.937342), (+1, -0.619128)] (centre (+1, -0.767339)); share p = 0 band [0.000, 0.000]; p values seen [1]
+     fixed K=2^7: median (p, sigma) band [(+0, 0.0115101), (+0, 0.0134754)] (centre (+0, 0.0124843)); share p = 0 band [1.000, 1.000]; p values seen [0]
+    fixed K=2^20: median (p, sigma) band [(+0, -2.19425e-06), (+0, -1.95583e-06)] (centre (+0, -2.08856e-06)); share p = 0 band [1.000, 1.000]; p values seen [0]
+           halve: median (p, sigma) band [(+0, -2.26838), (+0, 1.23435)] (centre (+0, -0.134911)); share p = 0 band [0.375, 0.750]; p values seen [-1, 0, 1, 2]
+          reopen: median (p, sigma) band [(+0, -2.10922), (+0, 0.415639)] (centre (+0, -0.534822)); share p = 0 band [0.650, 0.950]; p values seen [-1, 0, 1]
+         floor24: median (p, sigma) band [(+0, -2.03839), (+0, 0.403368)] (centre (+0, -0.535579)); share p = 0 band [0.675, 0.950]; p values seen [-1, 0, 1]
+         floor18: median (p, sigma) band [(+0, -1.00029), (+0, -0.0151429)] (centre (+0, -0.538228)); share p = 0 band [0.975, 1.000]; p values seen [-1, 0]
+
+WALK
+     fixed K=2^1: median (p, sigma) band [(-1, 7.01857), (+1, -0.0637738)] (centre (+0, 0.0831298)); share p = 0 band [0.175, 0.575]; p values seen [-1, 0, 1, 2, 3]
+     fixed K=2^7: median (p, sigma) band [(+0, 9.80964e-05), (+0, 0.0024379)] (centre (+0, 0.0011808)); share p = 0 band [1.000, 1.000]; p values seen [0]
+    fixed K=2^20: median (p, sigma) band [(+0, -1.9894e-06), (+0, -1.10031e-06)] (centre (+0, -1.55709e-06)); share p = 0 band [1.000, 1.000]; p values seen [0]
+           halve: median (p, sigma) band [(-1, 9.15117), (+0, 0.901676)] (centre (+0, -0.334296)); share p = 0 band [0.325, 0.825]; p values seen [-2, -1, 0, 1]
+          reopen: median (p, sigma) band [(+0, -0.0255107), (+0, 0.0142803)] (centre (+0, -0.00506492)); share p = 0 band [1.000, 1.000]; p values seen [0]
+         floor24: median (p, sigma) band [(+0, -0.0228406), (+0, 0.0141599)] (centre (+0, -0.00534039)); share p = 0 band [1.000, 1.000]; p values seen [0]
+         floor18: median (p, sigma) band [(+0, -0.0132266), (+0, 0.0045243)] (centre (+0, -0.00370001)); share p = 0 band [1.000, 1.000]; p values seen [0]

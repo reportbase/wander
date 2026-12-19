@@ -10517,6 +10517,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **A look, not shown.** Whitened power is white: one sample's power varies most and a span's mean only as 1/√n, so
     the balance is drawn to the brightest nearby sample. The page's stream, with the same amplitude at every scale,
     rewarded zooming out. A paint with coarse structure (unwhitened power, a loud event) is the candidate for a run 3.
+- **KSC run 7 planned** (19 Dec 2026; Tom: "Plan random step run"; `plans/ksc-plan.md` "Run 7 plan"). Thomas's step at a speed drawn each act, IID on {24/64 … 40/64} or a reflected walk of ±1/256; the fixed thumb at K = 2, 2⁷, 2²⁰ and the four slope gears; errors as (p, σ). Predictions Q1 to Q5: on IID a gear keeps the median and loses the mean (drift about −0.55 at N = 1,000, R1605); on the walk it follows; fixed slots at large K keep each step on both; halving follows neither; no call. Bands (R1668) from `runs/ksc/band7.py`, 8,000 band seeds a play, committed with the plan; about 13% chance of one band missed by chance.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
