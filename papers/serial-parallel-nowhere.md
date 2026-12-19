@@ -10400,6 +10400,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   A new paragraph, "How much a write takes", gives KSW runs 1 to 4 with their kills (KSC, KSJ void, KSL, KSP, KSR). It
   says the quarter is unexplained and placed only between neighbours a factor of two apart. There is a dated status
   line.
+- **KSW run 5, a quarter against closer neighbours** (19 Dec 2026; Tom: "yes, plan and run KSW run 5"; no new ruling).
+  Recorded in `plans/ksw-plan.md` (predictions committed first; the band, from eight sets of forty fresh streams,
+  committed before the test, R1668) and `runs/ksw/ksw5.mjs`. It tried shares 1/6, 1/5, 1/4, 2/7 and 1/3 on forty
+  unused streams, at K = 16 to 128.
+  - **Z1 held.** No share beats the quarter beyond its band.
+  - **Z2 killed (KSV).** The quarter does not beat 1/6 beyond the band. 1/6, 1/5 and 1/4 are not told apart (1/5 the
+    least mean at every K, within the band).
+  - **Measured.** Above a quarter the browse rests more, beyond the band at every K. The best share lies from about 1/6
+    to 1/4, steep on the side above.
+  - **The page's quarter** is as good as any share tried within the band.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

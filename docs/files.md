@@ -1,3 +1,9 @@
+*KSW run 5, a quarter against closer neighbours (19 Dec 2026, Tom: "yes, plan and run KSW run 5").* `runs/ksw/ksw5.mjs` runs four pages side by side, from the repo root, in two steps:
+- `band` (668 s) is the band from eight sets of forty fresh streams, committed before the test (R1668);
+- `test` (78 s) is the forty test streams.
+
+Shares 1/6, 1/5, 1/4, 2/7 and 1/3 were tried. No share beats the quarter beyond its band (Z1), but 1/6 to 1/4 are not told apart (Z2 killed, KSV); above a quarter the browse rests more at every K. The page's quarter stands.
+
 *KSW into *Reads and Writes* (19 Dec 2026, Tom: "yes, write it into the paper").* §5's closed cycle now has:
 - the quarter-share write and the page's counts;
 - a paragraph "How much a write takes" giving KSW runs 1 to 4 with their kills;
