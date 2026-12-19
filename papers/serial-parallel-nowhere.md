@@ -10266,6 +10266,24 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Writes* §15 had called that reading ours. The paragraph now gives it to the authors and claims only the statement in
   slopes. Card `#e55`, README row. No number of the run changed.
 
+- **HND plan written** (19 Dec 2026; Tom: "what's next", then "yes"; `plans/hnd-plan.md`; no new rule). The code was
+  checked free. QND measured one of §4's two ways reads are synthesized into a write, the pivot moved, at 0.176 bits a
+  read, and the paper it read names the other, a turn halved from read to read, "each atom providing a bit". HND puts
+  that route, the paint moved (§5's handover), through a measured play: Higgins, Berry, Bartlett, Wiseman and Pryde
+  2007 (arXiv 0709.2996), a photon's turn stretched p times, p halved from stage to stage, the pivot moved by the
+  digits kept. Worked out beforehand, X1 to X5: a share is certain only at home and at the horizon, so the digits are
+  read last first and the pivot moved is what makes each read a bit (with no pivot moved the same reads hold 1.5 bits
+  of 2, 3.28 of 6); off an edge the chance of a slot is the product of the heats along the handover's orbit (Fejér's
+  kernel in the writer's chart); the sharpness is N/(N + 1), the paper's 2/N + 1/N² as the pair (N, √(2N + 1)); the
+  leftover's median falls as 1/L, its mean as (ln L)/L and its mean square not at all (1 at every L), the double
+  vantage's capped mean as 1/L; the record holds K + 1 − 1.22 bits. Measured, M1 to M5, on the eighteen points of the
+  paper's Fig. 4, each against a band from simulated samples of 1,000 estimates (R1668; `runs/hnd/bands.py`, run before
+  the plan, `bands.txt`), from full contrast to the lowest the paper states. Declared: the TeX read whole, so the
+  theory and the stated numbers are not blind, and the authors' own remark on the wings is theirs; no figure opened;
+  the scheme rebuilt as `runs/hnd/kit.py` before the plan and checked against the paper's two exact variances; the
+  record kept at full contrast, assumed; draw's labs searched, nothing found; a second candidate (Peaudecerf et al.
+  2014) not used, no e-print found. A reproduction (R1598) of Kitaev's algorithm and its known analysis; the slots are
+  even in the writer's turn, the play's, so nothing bears on the stage (R1695).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
