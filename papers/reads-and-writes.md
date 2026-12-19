@@ -1033,7 +1033,7 @@ read, K = 2 and no call, the drift stops at a leftover slope of 0.0026, paid for
 cycle follows only with memory in its gear: a gear that only converges fails, one that re-opens follows a smooth change but
 sinks below a jump, and a floor on its step bounds a jump's lag (a leftover slope of 0.21 here) by giving up precision (KSC run 3). The slots need no call: read by the handover's signs they are the slots the angle route gives at
 every K to 2²⁰, and the kept middle needs only square roots; a gear moved in equal heat is no cheaper than one moved in the
-slope, so the read is free in heat and the thumb's write cheapest in the slope (KSC run 4, HOV's route). KSC's errors are leftover slopes, the whole's pair against the kept frame's with whole turns counted, and runs 1 to 3's angles are the writer's (R1697).
+slope, so the read is free in heat and the thumb's write cheapest in the slope (KSC run 4, HOV's route). KSC's errors are leftover slopes, the whole's pair against the kept frame's with whole turns counted, and runs 1 to 3's angles are the writer's (R1697); carried again with every transcendental call barred, the whole turn's slots read by the handover on the frame's pair, they come out the same in every slot and slope, the whole turns counted only when the kept pair keeps its sign (KSC runs 5 and 6).
 
 **Gauss–Bonnet, from no standpoint and from one.** Whole, it is Girard (1629), Gauss (1828), Bonnet (1848): 4π for the
 sphere, the double vantage's, a completion. From one standpoint the turn between frames is ρ = −z_ij/z_ji, composed by

@@ -580,3 +580,18 @@ the kept pair carried with its sign, or each kept step taken as the short one.
 Run 5's V2 was killed by the whole-turn count. Run 6 is run 5's script with one change: in arm W the kept step between
 two middles is taken as the short one (the pair negated when its first part is negative). Nothing else changes; the
 predictions are run 5's V1 to V8 as written, V2 included, and the kills the same.
+
+## Run 6 record
+
+**Run 6 (19 December 2026; Tom: "yes, run ksc run 6"): nothing killed.** `runs/ksc/ksc6.py` (sha256 fa7e9b23…), output
+`runs/ksc/run6.txt` (a576ba9f…); 13 s. Run 5's script with the one change planned (the kept step taken as the short one).
+
+- No transcendental call in any cycle (trapped); 778,777 square roots, none in a read.
+- V1 20/20, V2 20/20, V3 3/3, V4 20/20, V5 20/20, V6 80/80, V7 8/8, V8 23/23. Every slot as the angle route's, every
+  (p, σ) as predicted (run 1's from two whole turns and −0.402 in the dead band to 0 and 0.000768 at K = 2²⁰), every
+  writer's translation on the radians recorded in runs 1 to 3; float64 read every slot.
+
+What stands: KSC runs 1 to 3 are reached on the read's own route, no arctangent in a read or a write, the slots by the
+handover's signs (on the whole turn through the pair handover (x, y) ↦ (2xy, y² − x²)), the middles by square roots,
+every error whole turns and a leftover slope. A whole-turn count needs the kept pair's sign: a slope alone fixes a pair
+only up to a half turn (run 5's kill).
