@@ -1,0 +1,108 @@
+== LIGO slopes: model half-cauchy, truth m 1.000000, W 1.762747, A 1.166244, M 0.000000
+  T1 R1   lo 0.0433  med 0.0444  hi 0.0472
+  T1 E0   lo 0.0383  med 0.0398  hi 0.0417
+  T1 Rb   lo 0.0244  med 0.0257  hi 0.0285
+  T1 D1   lo 0.0280  med 0.0289  hi 0.0297
+  T1 DA   lo 0.0277  med 0.0286  hi 0.0295
+  T1 Q1   lo 1.0857  med 1.1209  hi 1.1517
+  T1 Q2   lo 1.4871  med 1.5422  hi 1.6216
+  T1 LOC  lo 0.0484  med 0.0501  hi 0.0519
+  T2 steady gamma 1     read     lo 0.1868  med 0.1955  hi 0.2033
+  T2 steady gamma 1     dhv      lo 0.1135  med 0.1195  hi 0.1251
+  T2 steady gamma 1     ratio    lo 1.5274  med 1.6333  hi 1.7253
+  T2 steady gamma 1     readloc  lo 0.1922  med 0.2016  hi 0.2129
+  T2 steady gamma 1     dhvloc   lo 0.1902  med 0.2015  hi 0.2130
+  T2 steady gamma 4     read     lo 0.0835  med 0.0959  hi 0.1096
+  T2 steady gamma 4     dhv      lo 0.1088  med 0.1194  hi 0.1329
+  T2 steady gamma 4     ratio    lo 0.7132  med 0.8039  hi 0.9255
+  T2 steady gamma 4     readloc  lo 0.3336  med 0.3994  hi 0.4938
+  T2 steady gamma 4     dhvloc   lo 0.7404  med 0.8033  hi 0.8659
+  T2 steady gamma 16    read     lo 0.0362  med 0.0492  hi 0.0686
+  T2 steady gamma 16    dhv      lo 0.1080  med 0.1192  hi 0.1298
+  T2 steady gamma 16    ratio    lo 0.3093  med 0.4118  hi 0.5421
+  T2 steady gamma 16    readloc  lo 0.5429  med 0.7950  hi 1.0563
+  T2 steady gamma 16    dhvloc   lo 2.9561  med 3.2159  hi 3.5655
+  T2 steady gamma 0.25  read     lo 0.4172  med 0.4381  hi 0.4589
+  T2 steady gamma 0.25  dhv      lo 0.1084  med 0.1195  hi 0.1299
+  T2 steady gamma 0.25  ratio    lo 3.3236  med 3.6748  hi 3.9886
+  T2 steady gamma 0.25  readloc  lo 0.0999  med 0.1038  hi 0.1082
+  T2 steady gamma 0.25  dhvloc   lo 0.0461  med 0.0502  hi 0.0551
+  T2 recovery to 4      read lo 61 med 85 hi 118   dhv lo 23 med 38 hi 56
+  T2 recovery 1 from 4  read lo 61 med 78 hi 99   dhv lo 57 med 68 hi 80
+  T2 recovery to 16     read lo 370 med 432 hi 507   dhv lo 29 med 45 hi 67
+  T2 recovery 1 from 16 read lo 269 med 292 hi 324   dhv lo 109 med 120 hi 132
+  T2 recovery to 0.25   read lo 13 med 19 hi 29   dhv lo 58 med 68 hi 80
+  T2 recovery 1 from 0.25 read lo 11 med 21 hi 33   dhv lo 24 med 38 hi 60
+  T2 largest |k| lo 309 med 329 hi 355
+== KiDS slopes: model half-cauchy, truth m 1.000000, W 1.762747, A 1.166244, M 0.000000
+  T1 R1   lo 0.0430  med 0.0453  hi 0.0484
+  T1 E0   lo 0.0381  med 0.0403  hi 0.0425
+  T1 Rb   lo 0.0232  med 0.0257  hi 0.0281
+  T1 D1   lo 0.0274  med 0.0290  hi 0.0311
+  T1 DA   lo 0.0272  med 0.0287  hi 0.0308
+  T1 Q1   lo 1.0568  med 1.1302  hi 1.1914
+  T1 Q2   lo 1.4277  med 1.5484  hi 1.6702
+  T1 LOC  lo 0.0472  med 0.0500  hi 0.0529
+  T2 steady gamma 1     read     lo 0.1870  med 0.1950  hi 0.2047
+  T2 steady gamma 1     dhv      lo 0.1133  med 0.1192  hi 0.1261
+  T2 steady gamma 1     ratio    lo 1.5622  med 1.6345  hi 1.7441
+  T2 steady gamma 1     readloc  lo 0.1927  med 0.2018  hi 0.2125
+  T2 steady gamma 1     dhvloc   lo 0.1896  med 0.2012  hi 0.2113
+  T2 steady gamma 4     read     lo 0.0857  med 0.0962  hi 0.1112
+  T2 steady gamma 4     dhv      lo 0.1092  med 0.1199  hi 0.1297
+  T2 steady gamma 4     ratio    lo 0.7142  med 0.8000  hi 0.9382
+  T2 steady gamma 4     readloc  lo 0.3495  med 0.3982  hi 0.4733
+  T2 steady gamma 4     dhvloc   lo 0.7429  med 0.8038  hi 0.8905
+  T2 steady gamma 16    read     lo 0.0361  med 0.0488  hi 0.0662
+  T2 steady gamma 16    dhv      lo 0.1105  med 0.1187  hi 0.1317
+  T2 steady gamma 16    ratio    lo 0.3126  med 0.4115  hi 0.5251
+  T2 steady gamma 16    readloc  lo 0.5825  med 0.7887  hi 1.0166
+  T2 steady gamma 16    dhvloc   lo 2.9264  med 3.2304  hi 3.5194
+  T2 steady gamma 0.25  read     lo 0.4156  med 0.4354  hi 0.4589
+  T2 steady gamma 0.25  dhv      lo 0.1070  med 0.1198  hi 0.1307
+  T2 steady gamma 0.25  ratio    lo 3.2569  med 3.6666  hi 4.0271
+  T2 steady gamma 0.25  readloc  lo 0.0990  med 0.1041  hi 0.1086
+  T2 steady gamma 0.25  dhvloc   lo 0.0463  med 0.0505  hi 0.0546
+  T2 recovery to 4      read lo 62 med 84 hi 123   dhv lo 23 med 38 hi 54
+  T2 recovery 1 from 4  read lo 62 med 78 hi 97   dhv lo 58 med 69 hi 82
+  T2 recovery to 16     read lo 378 med 432 hi 487   dhv lo 31 med 44 hi 59
+  T2 recovery 1 from 16 read lo 271 med 292 hi 312   dhv lo 109 med 120 hi 134
+  T2 recovery to 0.25   read lo 13 med 19 hi 27   dhv lo 57 med 68 hi 82
+  T2 recovery 1 from 0.25 read lo 11 med 19 hi 39   dhv lo 24 med 37 hi 61
+  T2 largest |k| lo 307 med 329 hi 361
+== LIGO |H|: model half-normal, truth m 0.674490, W 1.283761, A 0.832640, M -0.635181
+  T1 R1   lo 0.0459  med 0.0473  hi 0.0495
+  T1 E0   lo 0.0413  med 0.0426  hi 0.0442
+  T1 Rb   lo 0.0240  med 0.0254  hi 0.0269
+  T1 D1   lo 0.0333  med 0.0345  hi 0.0354
+  T1 DA   lo 0.0321  med 0.0331  hi 0.0341
+  T1 Q1   lo 1.0810  med 1.1126  hi 1.1483
+  T1 Q2   lo 1.3336  med 1.3775  hi 1.4378
+  T1 LOC  lo 0.0366  med 0.0383  hi 0.0395
+  T2 steady gamma 1     read     lo 0.2259  med 0.2335  hi 0.2436
+  T2 steady gamma 1     dhv      lo 0.1208  med 0.1279  hi 0.1344
+  T2 steady gamma 1     ratio    lo 1.7338  med 1.8251  hi 1.9417
+  T2 steady gamma 1     readloc  lo 0.1663  med 0.1742  hi 0.1799
+  T2 steady gamma 1     dhvloc   lo 0.1343  med 0.1421  hi 0.1491
+  T2 steady gamma 4     read     lo 0.0995  med 0.1128  hi 0.1298
+  T2 steady gamma 4     dhv      lo 0.1161  med 0.1284  hi 0.1413
+  T2 steady gamma 4     ratio    lo 0.7942  med 0.8780  hi 0.9906
+  T2 steady gamma 4     readloc  lo 0.2983  med 0.3425  hi 0.4104
+  T2 steady gamma 4     dhvloc   lo 0.5248  med 0.5701  hi 0.6274
+  T2 steady gamma 16    read     lo 0.0438  med 0.0570  hi 0.0738
+  T2 steady gamma 16    dhv      lo 0.1152  med 0.1275  hi 0.1399
+  T2 steady gamma 16    ratio    lo 0.3428  med 0.4490  hi 0.5665
+  T2 steady gamma 16    readloc  lo 0.5480  med 0.6826  hi 0.9327
+  T2 steady gamma 16    dhvloc   lo 2.0985  med 2.2757  hi 2.4701
+  T2 steady gamma 0.25  read     lo 0.5310  med 0.5521  hi 0.5759
+  T2 steady gamma 0.25  dhv      lo 0.1158  med 0.1279  hi 0.1407
+  T2 steady gamma 0.25  ratio    lo 3.8636  med 4.3228  hi 4.7714
+  T2 steady gamma 0.25  readloc  lo 0.0866  med 0.0897  hi 0.0929
+  T2 steady gamma 0.25  dhvloc   lo 0.0325  med 0.0356  hi 0.0382
+  T2 recovery to 4      read lo 42 med 58 hi 95   dhv lo 24 med 40 hi 64
+  T2 recovery 1 from 4  read lo 43 med 58 hi 76   dhv lo 59 med 73 hi 96
+  T2 recovery to 16     read lo 262 med 308 hi 361   dhv lo 32 med 48 hi 69
+  T2 recovery 1 from 16 read lo 205 med 236 hi 267   dhv lo 110 med 127 hi 145
+  T2 recovery to 0.25   read lo 10 med 15 hi 25   dhv lo 58 med 72 hi 88
+  T2 recovery 1 from 0.25 read lo 7 med 13 hi 27   dhv lo 25 med 40 hi 69
+  T2 largest |k| lo 260 med 280 hi 314
