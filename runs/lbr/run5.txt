@@ -1,0 +1,43 @@
+LBR run 5: the closed cycle on unwhitened LIGO power (GPS 1258000000, 508 s), 2,000 acts from the record's middle, thumb 1 s; floor one sample; shares held to 2^-30; the mark at half-width max((√2 − 1)·H₁, M)
+
+M 1/8 s, H1: K   floor unwritten | written   half-decades   balance found (first act of each found)   random found: median, 19th of 20   pivot range (s)   windows visited   written thumb 10/50/90/99% (s)
+    16   1994 | 1993         5 | 6         0 (–)                                         0, 0        1.07      2     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    32   1995 | 1995         5 | 5         0 (–)                                         0, 0        1.04      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    64   1995 | 1995         4 | 5         0 (–)                                         0, 0        1.55      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    128  1997 | 1997         4 | 4         0 (–)                                         0, 0        1.01      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+
+M 1/8 s, L1: K   floor unwritten | written   half-decades   balance found (first act of each found)   random found: median, 19th of 20   pivot range (s)   windows visited   written thumb 10/50/90/99% (s)
+    16   1994 | 1994         6 | 6         0 (–)                                         0, 0        1.87      2     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    32   1995 | 1995         5 | 5         0 (–)                                         0, 0        1.76      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    64   1995 | 1994         5 | 6         1 (#10@4)                                     0, 0        13.30     1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    128  1995 | 1994         4 | 4         0 (–)                                         0, 0        1.82      2     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+
+M 1/2 s, H1: K   floor unwritten | written   half-decades   balance found (first act of each found)   random found: median, 19th of 20   pivot range (s)   windows visited   written thumb 10/50/90/99% (s)
+    16   1994 | 1994         5 | 5         0 (–)                                         0, 0        0.94      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    32   1995 | 1995         5 | 5         0 (–)                                         0, 0        1.04      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    64   1995 | 1995         4 | 4         0 (–)                                         0, 0        1.07      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    128  1997 | 1997         4 | 4         0 (–)                                         0, 0        1.01      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+
+M 1/2 s, L1: K   floor unwritten | written   half-decades   balance found (first act of each found)   random found: median, 19th of 20   pivot range (s)   windows visited   written thumb 10/50/90/99% (s)
+    16   1994 | 1994         6 | 6         0 (–)                                         0, 0        1.87      2     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    32   1995 | 1995         5 | 5         0 (–)                                         0, 0        1.76      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    64   1995 | 1994         5 | 6         1 (#10@4)                                     0, 0        13.30     1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    128  1995 | 1995         4 | 4         0 (–)                                         0, 0        1.82      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+
+M 2 s, H1: K   floor unwritten | written   half-decades   balance found (first act of each found)   random found: median, 19th of 20   pivot range (s)   windows visited   written thumb 10/50/90/99% (s)
+    16   1994 | 1994         5 | 5         0 (–)                                         0, 0        0.94      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    32   1995 | 1995         5 | 5         0 (–)                                         0, 0        1.04      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    64   1995 | 1995         4 | 4         0 (–)                                         0, 0        1.07      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    128  1997 | 1997         4 | 4         0 (–)                                         0, 0        1.01      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+
+M 2 s, L1: K   floor unwritten | written   half-decades   balance found (first act of each found)   random found: median, 19th of 20   pivot range (s)   windows visited   written thumb 10/50/90/99% (s)
+    16   1994 | 1994         6 | 6         0 (–)                                         0, 0        1.87      2     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    32   1995 | 1995         5 | 5         0 (–)                                         0, 0        1.76      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    64   1995 | 1995         5 | 5         0 (–)                                         0, 0        1.83      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+    128  1995 | 1995         4 | 4         0 (–)                                         0, 0        1.82      1     2.4e-4 2.4e-4 2.4e-4 2.4e-4
+
+the written balance's pivot range, median over K (s): H1 1/8 s 1.05, 1/2 s 1.02, 2 s 1.02; L1 1/8 s 1.85, 1/2 s 1.85, 2 s 1.82
+
+worst span after a write, relative: 4.44e-16; routes the same in every balance write: true; the full scan reads 2080768 samples a detector; page errors: none
+
+verdict: H0 held, H1 killed, H2 killed, H3 killed, H4 killed, H5 killed; 512 browses, 18 s
