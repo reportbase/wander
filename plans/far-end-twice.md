@@ -141,6 +141,6 @@ who holds the record is open (R1664).
   the derivation gives, the pair of this note is the one thing that is the write's: it is where the read's own
   composition stops being able to hold something, and what it cannot hold is two-valued. That is as far as the
   connection is shown here. It does not show that a record is kept, or why a draw lands where it does.
-- **Not in the paper.** This note changes nothing in *Reads and Writes*. A new core idea goes to Part I first (R1683),
-  and whether this is one is Tom's to say.
-
+- **In the paper** (Tom, 19 Dec 2026: "yes", to writing the read-and-write account of the Cauchy into Part I §2).
+  *Reads and Writes* §2 has it since that day: "Where the weight comes from", "What the composition leaves: a pair" and
+  "One function, two uses". This note keeps the steps, the checks and the K-fold part, which the paper does not carry.
