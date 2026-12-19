@@ -1,0 +1,53 @@
+Fig. 3 picture sha256 2a330017b2b58760d20a284cdfbd4194fea4af4bba0dcc144aa218111ff02662 (as recorded)
+axis line at row 231
+x ticks at columns 58.0 107.0 156.0 205.0 254.0 303.5 352.0 401.5 (numbers 0 to 7)
+y ticks, first black row: 52 112 172 (0.15, 0.10, 0.05)
+  60.000 pixels to 0.05; ticks off the line by at most 0.00000; the line reaches 0 at row 232.00 (the axis line is at row 231)
+bar tops, first black row: 180 125 62 42 58 114 162 194
+the eight peaks read from the picture: 0.0433 0.0892 0.1417 0.1583 0.1450 0.0983 0.0583 0.0317; sum 0.7658 (the paper: 0.77)
+
+M1  route B keeps route A's weights, read mid-stream
+  (a) the paper's fitted mean 3.46 +- 0.04; n0 exp(-Tseq/2Tc) = 3.82 x exp(-0.0256/0.260) = 3.4614; off by -0.04% (band 4%)
+      with the paper's rounded 0.026 s: 3.4565. Not blind: the plan declared it, and the paper says the same itself.
+  M1a: held 
+  (b) like for like: the paper's peaks against the simulated share of sequences whose <n> ends within 0.1 of a whole number
+      peak 0  read 0.0433   simulated 0.0364, central 98% 0.0260 to 0.0455   in
+      peak 1  read 0.0892   simulated 0.0894, central 98% 0.0730 to 0.1055   in
+      peak 2  read 0.1417   simulated 0.1491, central 98% 0.1315 to 0.1665   in
+      peak 3  read 0.1583   simulated 0.1634, central 98% 0.1470 to 0.1805   in
+      peak 4  read 0.1450   simulated 0.1420, central 98% 0.1245 to 0.1585   in
+      peak 5  read 0.0983   simulated 0.1000, central 98% 0.0845 to 0.1175   in
+      peak 6  read 0.0583   simulated 0.0571, central 98% 0.0465 to 0.0700   in
+      peak 7  read 0.0317   simulated 0.0318, central 98% 0.0240 to 0.0410   in
+      8 of 8 inside (the plan's model of the record)
+      to the letter of the plan: the peaks made to sum to 1, against the simulated shares of the slot ranked first:
+      0.0566(in) 0.1164(in) 0.1850(in) 0.2067(in) 0.1893(in) 0.1284(in) 0.0762(in) 0.0413(in): 8 of 8 inside
+      a variant, not the verdict: the record built as the paper's Eq. (2) is printed (A + B cos and A - B cos): 4 of 8 inside (OUT OUT in OUT OUT in in in)
+  M1b: held 
+
+M2  the reads a write costs
+  simulated reads at which the first slot first holds 0.9: 1% 22, 5% 29, 25% 39, 50% 49, 75% 64, 95% 90, 99% 104; reached by 110 reads in 0.9722
+  the paper, of its two drawn sequences: "After ~50 atoms ... a main peak with a small satellite". It states no criterion;
+  the plan's 0.9 is used, and "~50" is taken as each sequence's count and as typical.
+  M2: held (a weak test: two sequences, and the paper's words are not a count at 0.9)
+  the variant record: 1% 21, 50% 42, 99% 101
+
+M3  the write is in the stream: not testable. The paper reads the field again with later atoms (a window of 110 slid
+    an atom at a time) and draws six histories; it states no share of second records that name the first's slot.
+    For the record, simulated: the two halves of the reads name one slot in 0.5388 (central 98% 0.5150 to 0.5635)
+M4  the stream's own writes: not testable. No fitted time and no measured dwell is reported; the six histories drawn
+    were chosen as rare ("We have selected them"). The paper states the dwell's formula, Tc/[n + nt(2n + 1)], the plan's.
+
+Reported only
+  chosen on reading the paper's text, before the picture was opened (not predictions of the plan):
+    in a peak: simulated 0.7691 (central 98% 0.7500 to 0.7905); the paper 0.77, and the picture's sum 0.7658
+    Poisson fitted to the peaks: simulated 3.3978 (3.2558 to 3.5701); the paper 3.46 +- 0.04
+    peak 0 over the fitted law: simulated 0.0106 (0.0005 to 0.0196); the paper 0.019 +- 0.006
+    the stream starts at 8 or more: Poisson at 3.82 gives 0.0411; the paper says 3.5%
+    the stream writes during the reading in 0.5150 of the sequences
+  one read holds 0.1757 bits; 3 bits need at least 17.1 reads; the paper uses 110, 6.4 times that
+  neighbours' overlap a read: 0.98176 to 0.98316 (slots 0-1 to 6-7); at full contrast and even slots 0.92388
+  the record's bits (3 less what is left open, mean over 40,000 simulated sequences): 4 reads 0.585, 10 reads 1.140, 20 reads 1.672, 30 reads 1.984, 50 reads 2.347, 80 reads 2.614, 110 reads 2.737
+  0.1757 bits a read would give 1.76 at 10 reads if bits added
+
+Killed: none | not testable: M3, M4
