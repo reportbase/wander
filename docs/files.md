@@ -298,3 +298,7 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 
 - **Essay 52** (19 Dec 2026, Tom: "write an essay on what ksc taught"): `papers/essays/52-the-gear-and-the-floor.md`,
   what KSC runs 1 to 3 taught; its card on `essays.html` (`#e52`) and its row in `papers/essays/README.md`. SPN "Essay 52".
+
+- **KSC run 4 planned** (19 Dec 2026, Tom: "yes, plan ksc run 4"): `plans/ksc-plan.md`, R1 to R7 below run 3's record:
+  HOV's handover route for the slot read (no call) and the middle (roots), and gears moved in heat against runs 2 and 3's
+  slope gears. SPN "KSC run 4 planned".

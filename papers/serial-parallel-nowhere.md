@@ -10375,6 +10375,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     K = 64 and 108 at K = 128, so the rise past K = 16 is gone and resting falls with K up to 64.
   - **Reading.** The rise of runs 1 to 3 is the page's mark covering a share that falls as 1/K. A write that darkens a
     quarter of what it hands over frees the cycle best among the shares tried. Why a quarter is not explained.
+- **KSC run 4 planned** (19 Dec 2026; Tom, offered a fourth run after the other sessions' work was read: "yes, plan ksc
+  run 4"): `plans/ksc-plan.md`, R1 to R7 below run 3's record. HOV's route on KSC's play: the fixed thumb's slot by the
+  handover's signs (no call, exact and float64 to K = 2²⁰) and the kept middle by inverse handovers (roots only), so runs
+  2 and 3's two calls a step were the arctangent route's; and gears moved in heat (the facing's address), against runs 2
+  and 3's slope gears. Predicted from full-precision values: the heat gear settles 37% further off on the constant step
+  and pays a root a bit; follows the smooth step slightly better; lags more after a jump at the same floor and leaves
+  0.0122 rad a pair of jumps (cause not worked out). Reading if it holds: the read is free in heat, the write cheaper in
+  the slope. HOV and UNQ cited as known beforehand.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
