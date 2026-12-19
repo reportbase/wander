@@ -139,3 +139,93 @@ KUA to KUD would mean the proof is wrong as stated. KUE before K* would mean U6'
 mean only that the prediction is too tight. Each kill is recorded as it falls.
 
 ## Runs
+
+### Run 1 (19 Dec 2026)
+
+The script is `runs/unq/unq.py` and its output `runs/unq/run1.txt`; the sha256 values are in `runs/unq/run1-sha256.txt`.
+It used sympy 1.14.0 and mpmath 1.3.0 and took 55 s. **Q1, Q2, Q3 and Q5 held. Q4 was killed (KUD).**
+
+- **Q1 held.** All five identities are 0. So the page's far middle y + r_y is the handover's positive preimage of y,
+  and h(1/s) = −h(s).
+- **Q2 held.**
+  - The edges forced by preimages from the K = 2 face equal the page's recursion within 3.5·10⁻¹²⁰ for K = 4 to 1024.
+  - No power face is carried at K = 8 (0 of 14). For example, σ = 1.5 sends (√2 + 1)^σ to 1.742, not to 1.
+- **Q3 held.** A(s), computed from 380 sign bits, equals ½ + arctan(s)/π within 4.1·10⁻¹¹⁵ at all 10,000 points.
+  The Cauchy's heat fraction is the handover's binary address.
+- **Q4 killed (KUD), at one face and one K.** At σ = 0.5, K = 8, four middles are misplaced, yet no three-slot paint
+  parts the routes. Route B's grouping is route A's.
+  - **The middles' addresses** are 1, 1, 2, 2, 5, 5, 6, 6, against slot indices 0 to 7. Each misplaced middle has
+    strayed into its sibling's slot: same pair, same slot of the K/2 face.
+  - **What the diagnosis found after the run.** Route B does not stop at n bits. The page reads on, handing over, until
+    one node is left, so it separates such a pair by deeper bits, in the right order. A search of every paint on three,
+    four or five slots, with integer weights 1 to 7, found none that parts the routes.
+  - **Where U4 went wrong.** It argued that a monotone address map that is not the identity is not one to one, and so
+    the groupings differ. The first half is true; the second is not.
+  - **Everywhere else the three conditions agreed.** At every other face and K, the first misplaced middle came with a
+    different grouping, and at K ≤ 64 with a paint that parts the routes on the page's own routes.
+  - **The Cauchy face** has no misplaced middle at any K up to 4096.
+- **Q5 held.** Every face's first misplaced K was K* or 2K*, and none came before K*.
+
+  | Face | First misplaced K |
+  | --- | --- |
+  | chord | 32 |
+  | σ = 1.5 | 16 |
+  | σ = 0.5 | 8 |
+  | σ = 1.25, 0.75 | 32 |
+  | σ = 1.125, 0.875 | 64 |
+  | σ = 1.0625, 0.9375 | 128 |
+  | σ = 1.03125, 0.96875 | 256 |
+  | σ = 1.015625, 0.984375 | 512 |
+  | σ = 1.0078125, 0.9921875 | 1024 |
+
+  Measured by the grouping instead, every face parts at the same K, except σ = 0.5, which first parts at 16 (2K*). That
+  is still in the band.
+
+**What run 1 leaves standing.** U5's "every K iff the Cauchy" does not rest on the step that failed. If F ≠ A, the
+deviation at some middle eventually exceeds 3/2K. The middle then leaves its own pair's slot of the K/2 face, and the
+groupings differ. U6's bound also stands: with no middle misplaced, the routes agree.
+
+What fails is U4's "only if". The criterion at one K is the K/2 face, not the K face: the routes agree at K for every
+paint exactly when every middle lies in the Cauchy slot ⌊j/2⌋ of the K/2 face. Run 2 states this and tests it.
+
+### Run 2, the prediction (19 Dec 2026, written before its script)
+
+- **U4′. The corrected criterion.** At K, route A and route B keep the same slot for every paint if and only if every
+  middle j lies in the Cauchy slot ⌊j/2⌋ of the K/2 face (call such a middle "out of its pair").
+  - **If every middle is in its pair:** at every level above the last, route B's groups are route A's. Within a pair,
+    the two middles are distinct points, so their addresses differ at some bit, and A is increasing, so that bit puts
+    them in order. Route B therefore separates every pair, and the two hierarchies are the same.
+  - **If some middle is out of its pair:** the addresses at n − 1 bits form a monotone map onto K/2 values that is not
+    the pairing, so some cluster of route B is not one of route A's.
+- **Predictions.**
+  - **R1.** For every face below and every K = 4 to 4096, three conditions hold together or fail together:
+    1. some middle is out of its pair;
+    2. route B's grouping differs from route A's;
+    3. at K ≤ 64, a three-slot paint parts the page's two routes.
+
+    That includes σ = 0.5 at K = 8, which is known from run 1's diagnosis: 0 out of their pairs, no parting.
+  - **R2.** On the twelve new power faces, the first K at which a middle is out of its pair is K* or 2K*, and never
+    before K*. Their δ(σ) and K* were computed beforehand from the formula alone, as in run 1:
+
+    | σ | δ | 1/2δ | K* |
+    | --- | --- | --- | --- |
+    | 11/8 | 0.033387 | 14.98 | 16 |
+    | 5/8 | 0.048929 | 10.22 | 16 |
+    | 19/16 | 0.018095 | 27.63 | 32 |
+    | 13/16 | 0.021845 | 22.89 | 32 |
+    | 35/32 | 0.009448 | 52.92 | 64 |
+    | 29/32 | 0.010377 | 48.18 | 64 |
+    | 67/64 | 0.004831 | 103.49 | 128 |
+    | 61/64 | 0.005063 | 98.75 | 128 |
+    | 131/128 | 0.002444 | 204.62 | 256 |
+    | 125/128 | 0.002502 | 199.88 | 256 |
+    | 259/256 | 0.001229 | 406.87 | 512 |
+    | 253/256 | 0.001243 | 402.13 | 512 |
+
+  - **R3.** The Cauchy face has no middle out of its pair, and no middle misplaced, at any K up to 4096.
+  - **R4.** Run 1's faces, re-run under the corrected criterion, first part at their run 1 K. The exception is
+    σ = 0.5, at 16. Those values are known from run 1; this is a consistency check, not a prediction.
+- **Kills.**
+  - **KUF.** R1's three conditions disagree anywhere.
+  - **KUG.** A new face parts before K*, which breaks the bound, or after 2K*.
+  - **KUH.** The Cauchy face has a middle out of its pair.
