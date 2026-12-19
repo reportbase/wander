@@ -115,6 +115,10 @@ and edges pay π), fractions for the record and the count. Predictions K1 to K5 
   turns off by ±2 for K ≥ 2⁹: the kept middle held as a slope has no sign, so the step between middles turned a half turn
   as the kept frame passed the vertical. Fixed on one sheet in run 6, predictions unchanged.
 
+- Run 6 (19 Dec 2026, Tom: "yes, run ksc run 6"; `ksc6.py`, `run6.txt`): **nothing killed.** Run 5 with the kept step taken
+  as the short one: V1 to V8 all held, every (p, σ) as predicted and every translation on runs 1 to 3's radians, no
+  transcendental call, float64 every slot.
+
 ## 77. Thomas's ½ by the two routes (THP runs 1 and 2)
 
 `plans/thp-plan.md`, `runs/thp/thp.py` (`run1.txt`), `thp-diag.py` (`run1-diag.txt`, written after the run); SPN "THP run

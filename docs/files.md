@@ -345,3 +345,6 @@ slope; predictions V1 to V8 written first.
 **KSC run 5** (19 Dec 2026; Tom: "yes, run ksc run 5"). `runs/ksc/ksc5.py`, `run5.txt`: runs 1 to 3 with every
 transcendental call trapped; V2 killed on the whole-turn count (a kept middle held as a slope drops its sign), the rest
 held. Run 6 planned in `plans/ksc-plan.md`: the kept step taken as the short one, predictions unchanged.
+
+**KSC run 6** (19 Dec 2026; Tom: "yes, run ksc run 6"). `runs/ksc/ksc6.py`, `run6.txt`: run 5 with the kept step on one
+sheet; nothing killed. Recorded in the plan, runs §78, *Reads and Writes* Three loops and SPN.
