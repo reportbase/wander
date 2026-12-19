@@ -99,3 +99,30 @@ the single vantage does not compose: π enters there, declared. A reproduction o
 the read's machinery, on a play (the boost) that is not a relation space; no new number is expected.
 
 ## Runs
+
+### Run 1 (19 Dec 2026, Tom: "yes"), `runs/thp/thp.py`, output `runs/thp/run1.txt`; killed: P4
+
+- P1 held: the evidence block names no root, π or transcendental call; the product's diagonal is (1 + q p̄, its conjugate)
+  exactly in 500/500; the pair's slope meets TWG's formula by the angle route (2 atanh, 2 tanh, 2 atan2, 2 roots a
+  composition) to 4.6·10⁻⁵⁹.
+- P2 held: tan(Ω/2)/t = (1 − γ)/(1 + γt²) exactly in 180/180 (9 speeds, 5 steps, 4 directions); at a = 1/2, t = 1/100 the
+  leftover pair is 30005/40004 − (50/10001)i, slope/t = −4000/6001.
+- P3 held: (γ − 1)/β² = γ²/(γ + 1) = (1 + a²)²/(2(1 − a²)) exactly at 9/9; limit ½, series ½ + 3a²/2.
+- **P4 killed** on its band: ((Ω/δ)/(1 − γ) − 1)/t² at t = 10⁻⁴ lies within 6·10⁻⁹ of −γ(1 + γ)/3 at a = 1/10 and
+  2.9·10⁻⁸ at 1/2, but 1.07·10⁻⁶ at 4/5 and 1.83·10⁻⁵ at 9/10, past 10⁻⁶. The band was fixed in absolute terms and did not
+  allow the next term's growth with γ.
+- P5 held: the frame's cycle (each step a pure boost in the frame's own terms, w = Λ⁻¹(v_next)) keeps the pair α^N
+  exactly at N = 250, 500, 1000, meeting (cos, sin)(NΩ₁/2) to 7·10⁻⁶¹, |v| = 1/2 kept exactly; the pair costs 12.55 bits a
+  step (3,138, 6,276, 12,551 bits; ratio 0.9999), 11 s in fractions. Float pairs, no call: error 1.6·10⁻¹⁴ rad in
+  Ω₁₀₀₀ = −13.33; float angles (2,000 cos, 2,000 sin, 1,000 atan2): 9.8·10⁻¹⁵.
+- P6: counted as above.
+
+Diagnosis, written after the run (`runs/thp/thp-diag.py`, `run1-diag.txt`): at every speed the gap falls by 100.0 from
+t = 10⁻⁴ to 10⁻⁵, so the coefficient −γ(1 + γ)/3 is right and the gap is the t⁴ term, its size growing with γ (gap/t² 0.61
+at a = 1/10, 107 at 4/5, 1,829 at 9/10). The kill stands; a fix would be a new run with a band scaled to that term.
+
+Reading: Thomas's ½ is reproduced by the single vantage's route as an exact rational function of the step, with no root,
+angle or π; the angle route reaches the same 1 − γ only as the step shrinks. The cycle keeps the leftover exactly as a
+pair, paying 12.55 bits a step without bound; floats keep a fixed size and lose about 10⁻¹⁷ rad a step, the pairs with no
+call, the angles with five calls a step. A reproduction (Thomas 1926, Ungar's gyration), on the boost, a play that is not a
+relation space.

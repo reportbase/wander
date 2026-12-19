@@ -165,3 +165,7 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 - **THP planned** (18 Dec 2026, Tom: "yes", to planning the boost run for Thomas's ½): `plans/thp-plan.md`, the two routes
   to Thomas's ½ (pairs in fractions against rapidities and angles), with the cycle's price in bits; predictions P1 to P6
   and kills written first; no `runs/thp/` yet. SPN "THP planned".
+
+- **THP run 1** (19 Dec 2026, Tom: "yes"): `runs/thp/thp.py` (the single vantage's route in an evidence block checked for
+  roots and calls, the double vantage's in mpmath), output `runs/thp/run1.txt`; `thp-diag.py` and `run1-diag.txt` the
+  diagnosis of P4's kill, written after it. Plan, runs file §77, *Reads and Writes* (Three loops), SPN "THP run 1".

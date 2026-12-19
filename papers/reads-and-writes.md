@@ -943,7 +943,10 @@ n-fold when repeated: they close only at c = 1 (BRL). Two boosts along one axis 
 Thomas–Wigner,
 tan(Θ/2) = ab·sin φ/(1 + ab·cos φ), inferred from three stars with no frequency or distance, its small loop ε²·sin φ, of
 curvature −1 against the turns' +1 (TWG, to 10⁻⁵⁸; Thomas 1926, Wigner 1939; Liouville for the premise that
-angle-keeping maps of the sky are Möbius).
+angle-keeping maps of the sky are Möbius). Held as pairs at rational half-slopes, two boosts leave the turn 1 + q p̄ in fractions, and Thomas's
+step is exact in slopes, tan(Ω/2)/t = (1 − γ)/(1 + γt²), its ½ the limit of γ²/(γ + 1); the angle route reaches 1 − γ only
+as the step shrinks, and a cycle of steps keeps the pair exactly at a price in bits each step (THP run 1; Thomas 1926; the
+pair is Ungar's gyration).
 
 **Gauss–Bonnet, from no standpoint and from one.** Whole, it is Girard (1629), Gauss (1828), Bonnet (1848): 4π for the
 sphere, the double vantage's, a completion. From one standpoint the turn between frames is ρ = −z_ij/z_ji, composed by

@@ -10142,6 +10142,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   reaching 1 − γ only as t → 0 (departure −γ(1 + γ)t²/3), (γ − 1)/β² = γ²/(γ + 1) → ½; the cycle of 1,000 steps kept
   exactly as a pair at a price in bits growing linearly. The boost is not a relation space (R1692): the read's machinery on
   a play. Known beforehand: TWG runs 1 to 3, CRV run 2, Thomas 1926. Not run until Tom asks.
+- **THP run 1** (19 Dec 2026; Tom: "yes"): `runs/thp/thp.py`, `run1.txt`; killed: P4, on its band. P1 to P3 held exactly
+  (the boost pair's leftover 1 + q p̄, 500/500, TWG's formula to 4.6·10⁻⁵⁹; Thomas's step tan(Ω/2)/t = (1 − γ)/(1 + γt²),
+  180/180; (γ − 1)/β² = γ²/(γ + 1) → ½). P4's coefficient −γ(1 + γ)/3 was right, the gap falling as t², but the fixed
+  10⁻⁶ band did not allow the t⁴ term's growth with γ (1.8·10⁻⁵ at a = 9/10); diagnosed after the run in `thp-diag.py`, the
+  kill standing. P5 held: the frame cycle keeps α^N exactly at 12.55 bits a step; floats end within 2·10⁻¹⁴ rad, the pairs
+  with no call. A reproduction (Thomas 1926; Ungar), the read's machinery on the boost, not a relation space (R1692).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
