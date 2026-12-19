@@ -10338,6 +10338,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   on the rough play costs more (22,867 against 16,288). Rule kept for later plans: predictions written from full precision,
   never from a rounded print. Reading: following a moving step takes memory in the gear (R1628), and the floor trades
   precision for the power to follow.
+- **Essay 52** (19 Dec 2026; Tom: "write an essay on what ksc taught"): `papers/essays/52-the-gear-and-the-floor.md`,
+  *The gear and the floor: what KSC taught*, KSC runs 1 to 3 with the weight on 2 and 3: the thumb at the step's size,
+  the halving gear as a ratchet, the count's shortcut lost to a moving step, the re-opening gear stranded by a jump, the
+  floor trading precision for following (R1628, R1639, R1661); run 3's kill owned. Card `#e52`, README row 52.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
