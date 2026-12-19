@@ -11,6 +11,9 @@ must survive are in `plans/rw-relation-space-outline.md`. Written with AI assist
 *Status, 18 December 2026: the draft is whole: the opening, Part I (§1–§6), Part II (§7–§11), Part III (§12–§16) and
 the closing. The old files are pointers since the same day (R1683), their text kept in the records named above.*
 
+*19 December 2026: §5 gains the handover's guarantee (HOV, UNQ) and the cycle closed with no ledger (Tom: "yes, write it
+into the paper").*
+
 ---
 
 ## Opening
@@ -346,6 +349,42 @@ as the new home: on the focused slot by s ↦ 2s/(1 − s²), on the diffuse by 
 This is the baker's fold: stretch, fold, and the slab is a slab again, even, ready for the next (essay 42). The kept
 slot's bit is recorded; the relation space is renewed.
 
+**One write, two routes: a guarantee.** A write of K slots can be had two ways.
+- **Held whole.** Every two neighbouring spans of equal heat are a fair beam, K − 1 beams in a tree. With the paint in
+  the slots, all of them tip at once, and the write is the path down them.
+- **Read at K = 2, log₂ K times.** Each read splits only at home. Between reads, the handover lays the kept half over the
+  whole sweep by s ↦ ½(s − 1/s).
+
+The two routes keep the same slot for every paint and every K = 2ⁿ. The relation space's own arithmetic guarantees it,
+with no angle:
+- the middle of two shares, built as the slots are built, is half their sum under tangent addition (m ⊕ m = a ⊕ b);
+- the handover is a share added to itself and turned to the horizon, h(s) = (s ⊕ s) ⊕ ∞;
+- so h carries the middle of two shares to the middle of their images, a rational identity once each square root is
+  held to its square;
+- so, by induction, h lays each half of the K slots, edge onto edge, over the K/2 slots.
+
+**Checked** (HOV run 1): the identities are exact, and the slots' own construction, run in exact algebraic numbers, is
+exact to K = 256 and within 10⁻³⁰⁰ to K = 1024. In the double vantage's chart this is angle doubling read as binary
+digits, which is classical, so it is a reproduction. The statement in shares, as the two routes of one write, is the
+series'.
+
+**Only the Cauchy.** The converse holds too.
+- **The address.** The signs of s, h(s), h(h(s)), … spell a binary number, and that number is the Cauchy's heat
+  fraction from the left horizon. So the Cauchy's slots are defined by signs alone, with no total and no π. Checked
+  against ½ + arctan(s)/π, the double vantage's name for it, it agrees within 4·10⁻¹¹⁵.
+- **At one K.** Lay the K slots by any other law with its median at home. The two routes then agree for every paint
+  exactly when each slot's middle lies in the Cauchy slot that holds its pair at K/2.
+- **At every K.** They agree at every K only when the law is the Cauchy (UNQ runs 1 and 2).
+- **The band.** A law whose heat fraction differs from the Cauchy's by at most δ keeps the routes together for every
+  K ≤ 1/2δ, so the band closes on the Cauchy as K grows. The chord's equal steps part them at K = 32. A law laid in
+  s^σ, which keeps home, the corner and the exchange, parts them at K = 1024 when σ = 1 ± 1/128. In all 27 laws tried,
+  the parting came at the first power of 2 past 1/2δ or the next.
+
+So keeping home, the corner and the exchange is not enough; the Cauchy's weight is. The uniqueness is classical: the
+Cauchy is the one law the handover leaves unchanged (Chin, Jung and Markowsky 2019, Lemma 6; Umeno 1998; Aaronson 1978).
+The criterion at finite K and its band are the series' own statements; they were not searched for. UNQ's first run put
+the criterion at K, not K/2, and was killed where a middle strayed into its sibling's slot without parting the routes.
+
 **The Cauchy as a number system.** On shares the cycle is arithmetic (R1649). Writing a share as w = (1 + is)/(1 − is),
 eight cycles read a byte, w ↦ ±w²⁵⁶; adding two shares by tangent addition adds their positions mod 1 with carries; w ↦
 ±wᵏ multiplies by k; radices mix. The arithmetic is exact under every law; the Cauchy is the one law it leaves
@@ -374,6 +413,25 @@ R1655). Its reading, (A − B)/(A + B), is a − b on the chord, level at the co
 read; the write moves the pivot toward level by that bit, as a steelyard is levelled, with no quotient formed. Its one
 choice is the step rule (halve, fixed, a gear), measured in BTL. What tips it need not be gravity: the tilt is the sign
 of a − b for any two parties. *The Balance* is a retired bench, to be re-run before it is cited.
+
+**The cycle closed, with no ledger.** Run on a page (`browse-cycle.html`), the cycle needs nothing beside the read and
+the write:
+- the K slots are laid once, from K;
+- the paint lands in them;
+- the beams tip, and that is the write;
+- the kept slot's middle becomes the next pivot, and the old pivot the picked point, on the next read's corner;
+- the write is written into the stream, taking the paint in the span it kept.
+
+The next read holds a stream that carries the write. Nothing reads a record of writes, because there is none apart from
+the stream: the world's state is its writes (R1607).
+
+What that does to the browse, at K = 16 over 2,000 acts:
+- with the writes not written, the balance comes to rest at a bright moment: 1,989 acts at the finest grain;
+- with them written, the browse keeps moving by itself, with nothing outside changing: 462 acts at the finest grain.
+
+At K = 4 nothing frees it: its two far slots reach the horizon and hold the stream's level. The page checks on its own
+code that the read and both routes call no angle, trigonometric function or π, and name no record. It is a
+demonstration on a made-up stream, not evidence about any play.
 
 **One cycle, not a world of cycles.** This is one read–write cycle, stated operationally. Whether the world is made of
 such cycles is a separate hypothesis (its handle TCK), not argued here. Time, where it enters, is counted in cycles,

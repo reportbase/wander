@@ -1,3 +1,10 @@
+*The guarantee in Reads and Writes (19 Dec 2026, Tom: "yes, write it into the paper").* `papers/reads-and-writes.md` §5 now holds the handover's guarantee as a core idea of Part I. It has three paragraphs:
+- "One write, two routes: a guarantee", from HOV;
+- "Only the Cauchy", from UNQ, with its band and run 1's kill;
+- "The cycle closed, with no ledger", from `browse-cycle.html`.
+
+The status has a dated line. Nothing else in the paper was changed.
+
 *The cycle closed on `browse-cycle.html` (19 Dec 2026, Tom: "yes, close the cycle on the page", after "does the read read the previous write").* The page already laid each read on the last write (the kept slot's middle the pivot, the old pivot the picked point, on a corner). What it lacked was the write reaching the stream: the next read held the stream as if nothing had been written.
 
 Now each write is written into the stream (`#written`, on by default; `?written=0` turns it off). The write takes the paint in the span it kept: a mark {a, b, v} takes v, the span's mean when it was kept, off every moment of the span, so the stream there is left at its level (checked: the kept span's mean after the write is within 4.4·10⁻¹⁶ of 0). The marks are the paint's (`marks`, read only by `paintMean`), not a ledger. The stream grows back, each mark fading by e^(−1/40) an act (`GROW`, `growBack`, the play's). A new line of the use-check (`__uses.ledger`) checks on their text that the read and the write's two routes name neither the record nor the marks: 0 times. The read holds the stream, and the stream carries the writes (R1607).
