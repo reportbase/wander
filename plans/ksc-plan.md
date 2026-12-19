@@ -542,3 +542,41 @@ If nothing is killed: runs 1 to 3 stand as they were in every slot and every num
 read or a write and every error read as whole turns and a leftover slope. The angle route's arctangent did no work the
 handover's signs could not do, on the whole turn as on the facing. What it would not show: any new number. It is a
 rerun to put the records on the read's own route (R1697).
+
+
+## Run 5 record
+
+**Run 5 (19 December 2026; Tom: "yes, run ksc run 5"): V2 killed (8/20); everything else held.** `runs/ksc/ksc5.py`
+(sha256 530d7086…), output `runs/ksc/run5.txt` (652285a5…); 13 s.
+
+- **No call.** Every transcendental function of mpmath and math was trapped while the cycles ran; none was called.
+  778,777 square roots in all, every one in a write or a 64-bit confirmation; none in a read.
+- **V1 held, 20/20.** Round the whole turn, carried act by act and read by the handover on pairs, the slot moved n_K
+  each act at every act to 1,000 at every K (0 to K = 128, then −1 … −2225), each read's slot the angle route's
+  (1,000/1,000 a K, the writer's check), no tie, at most m − 1 roots in a write (bound m).
+- **V2 killed, 8/20.** Every leftover slope σ was as predicted at every K to its sixth figure; the whole turns were
+  right for K = 2 to 2⁸ and off by ±2 for K = 2⁹ to 2²⁰ (+2 in place of 0 at 2⁹, 2¹⁰, 2¹¹, 2¹³, 2¹⁶ to 2¹⁹; −2 at 2¹², 2¹⁴,
+  2¹⁵, 2²⁰). The cause was found after the run and lies in the script's bookkeeping, not in the read: the kept middle is
+  held as a slope, (1, σ), which has no sign, so when the kept frame passes the vertical the step taken between two middles
+  is a pair turned a half turn, and the leftover counts that as a passing. The kept frame makes about two whole turns in
+  1,000 acts once it moves, hence ±2. With the kept step taken on one sheet (negated when its first part is negative: a
+  step of a few slots is far less than a quarter turn of the pair), a scratch copy of the script gave V2 20/20, each
+  translation on run 1's recorded radians; that copy is not the run. Why K = 2⁸ came out right all the same was not
+  worked out.
+- **V3 held, 3/3.** The first moving K by the handover: 8,192, 2,048, 256 at a = 1/10, ¼, ½.
+- **V4 to V6 held, 60/60 on the errors and 80/80 on the slots.** The fixed thumb on the const, smooth and rough plays,
+  K = 2 to 2²⁰: every (p, σ) as predicted, every translation on run 2's and run 3's recorded errors, every slot the
+  arctangent's, no tie, at most m roots for a new middle.
+- **V7 held, 8/8.** The gears' errors as predicted; no root and no call in them.
+- **V8 held, 23/23.** Float64 read the same slot as the exact cycle at every act and every K, whole turn and fixed thumb.
+
+What stands: runs 1 to 3's slots and leftover slopes are reached with no transcendental call in a read or a write, and
+float64 suffices for every slot to K = 2²⁰. The kill is in the whole-turn count of the error, from a sign the script
+dropped when it held a kept middle as a slope. A slope fixes a pair only up to a half turn; a count of whole turns needs
+the kept pair carried with its sign, or each kept step taken as the short one.
+
+## Run 6 plan: run 5 with the kept step on one sheet (written 19 December 2026, after run 5, before run 6)
+
+Run 5's V2 was killed by the whole-turn count. Run 6 is run 5's script with one change: in arm W the kept step between
+two middles is taken as the short one (the pair negated when its first part is negative). Nothing else changes; the
+predictions are run 5's V1 to V8 as written, V2 included, and the kills the same.

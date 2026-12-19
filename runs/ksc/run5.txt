@@ -1,0 +1,208 @@
+KSC run 5: runs 1 to 3 again with no arctangent (R1697); every transcendental call trapped during the cycles
+  transcendental calls during the cycles: none; square roots: 778777
+
+Arm W: run 1 round the whole turn, a = 1/2, t = 1/100, N = 1,000, carried act by act
+  V1 held: K = 2^1: slot moves 0 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 0 (bound 1)
+  V2 held: K = 2^1: whole turns -2, sigma -0.40204925 (predicted -2, -0.402049); writer's translation |E| = 13.330914 rad against run 1's 13.3309
+  V1 held: K = 2^2: slot moves 0 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 0 (bound 2)
+  V2 held: K = 2^2: whole turns -2, sigma -0.40204925 (predicted -2, -0.402049); writer's translation |E| = 13.330914 rad against run 1's 13.3309
+  V1 held: K = 2^3: slot moves 0 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 0 (bound 3)
+  V2 held: K = 2^3: whole turns -2, sigma -0.40204925 (predicted -2, -0.402049); writer's translation |E| = 13.330914 rad against run 1's 13.3309
+  V1 held: K = 2^4: slot moves 0 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 0 (bound 4)
+  V2 held: K = 2^4: whole turns -2, sigma -0.40204925 (predicted -2, -0.402049); writer's translation |E| = 13.330914 rad against run 1's 13.3309
+  V1 held: K = 2^5: slot moves 0 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 0 (bound 5)
+  V2 held: K = 2^5: whole turns -2, sigma -0.40204925 (predicted -2, -0.402049); writer's translation |E| = 13.330914 rad against run 1's 13.3309
+  V1 held: K = 2^6: slot moves 0 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 0 (bound 6)
+  V2 held: K = 2^6: whole turns -2, sigma -0.40204925 (predicted -2, -0.402049); writer's translation |E| = 13.330914 rad against run 1's 13.3309
+  V1 held: K = 2^7: slot moves 0 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 0 (bound 7)
+  V2 held: K = 2^7: whole turns -2, sigma -0.40204925 (predicted -2, -0.402049); writer's translation |E| = 13.330914 rad against run 1's 13.3309
+  V1 held: K = 2^8: slot moves -1 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 7 (bound 8)
+  V2 held: K = 2^8: whole turns +2, sigma -0.8033759 (predicted +2, -0.803376); writer's translation |E| = 11.212779 rad against run 1's 11.2128
+  V1 held: K = 2^9: slot moves -1 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 8 (bound 9)
+  V2 KILLED: K = 2^9: whole turns +2, sigma -0.58529104 (predicted +0, -0.585291); writer's translation |E| = 11.507303 rad against run 1's 1.05907
+  V1 held: K = 2^10: slot moves -2 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 8 (bound 10)
+  V2 KILLED: K = 2^10: whole turns +2, sigma -0.58529104 (predicted +0, -0.585291); writer's translation |E| = 11.507303 rad against run 1's 1.05907
+  V1 held: K = 2^11: slot moves -4 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 8 (bound 11)
+  V2 KILLED: K = 2^11: whole turns +2, sigma -0.58529104 (predicted +0, -0.585291); writer's translation |E| = 11.507303 rad against run 1's 1.05907
+  V1 held: K = 2^12: slot moves -9 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 11 (bound 12)
+  V2 KILLED: K = 2^12: whole turns -2, sigma 0.24202257 (predicted +0, 0.242023); writer's translation |E| = 12.091458 rad against run 1's 0.474913
+  V1 held: K = 2^13: slot moves -17 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 12 (bound 13)
+  V2 KILLED: K = 2^13: whole turns +2, sigma -0.14708582 (predicted +0, -0.147086); writer's translation |E| = 12.274293 rad against run 1's 0.292077
+  V1 held: K = 2^14: slot moves -35 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 13 (bound 14)
+  V2 KILLED: K = 2^14: whole turns -2, sigma 0.04574078 (predicted +0, 0.0457408); writer's translation |E| = 12.474953 rad against run 1's 0.0914178
+  V1 held: K = 2^15: slot moves -70 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 13 (bound 15)
+  V2 KILLED: K = 2^15: whole turns -2, sigma 0.04574078 (predicted +0, 0.0457408); writer's translation |E| = 12.474953 rad against run 1's 0.0914178
+  V1 held: K = 2^16: slot moves -139 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 15 (bound 16)
+  V2 KILLED: K = 2^16: whole turns +2, sigma -0.0022279836 (predicted +0, -0.00222798); writer's translation |E| = 12.561915 rad against run 1's 0.00445596
+  V1 held: K = 2^17: slot moves -278 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 15 (bound 17)
+  V2 KILLED: K = 2^17: whole turns +2, sigma -0.0022279836 (predicted +0, -0.00222798); writer's translation |E| = 12.561915 rad against run 1's 0.00445596
+  V1 held: K = 2^18: slot moves -556 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 15 (bound 18)
+  V2 KILLED: K = 2^18: whole turns +2, sigma -0.0022279836 (predicted +0, -0.00222798); writer's translation |E| = 12.561915 rad against run 1's 0.00445596
+  V1 held: K = 2^19: slot moves -1112 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 15 (bound 19)
+  V2 KILLED: K = 2^19: whole turns +2, sigma -0.0022279836 (predicted +0, -0.00222798); writer's translation |E| = 12.561915 rad against run 1's 0.00445596
+  V1 held: K = 2^20: slot moves -2225 an act at every act to 1,000 (yes); slots as the angle route's 1,000/1,000; ties 0; most roots in a write 19 (bound 20)
+  V2 KILLED: K = 2^20: whole turns -2, sigma 0.00076807648 (predicted +0, 0.000768076); writer's translation |E| = 12.564834 rad against run 1's 0.00153615
+
+Run 1's K5 by the handover: the first K at which the slot moves in 10 acts
+  V3 held: a = 1/10: first moving K = 8192 (predicted 8192)
+  V3 held: a = 1/4: first moving K = 2048 (predicted 2048)
+  V3 held: a = 1/2: first moving K = 256 (predicted 256)
+
+Arm F: the fixed thumb, H = 1/128, carried act by act
+  V4 held: const, K = 2^1: whole turns -1, sigma -0.29605348 (predicted -1, -0.296053); writer's translation -6.8588497 rad against 6.85885
+  V6 held: const, K = 2^1: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 2 (bound 2)
+  V4 held: const, K = 2^2: whole turns +0, sigma -7.9302417 (predicted +0, -7.93024); writer's translation -2.8907177 rad against 2.89072
+  V6 held: const, K = 2^2: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 3 (bound 3)
+  V4 held: const, K = 2^3: whole turns +0, sigma -0.25959837 (predicted +0, -0.259598); writer's translation -0.50798365 rad against 0.507984
+  V6 held: const, K = 2^3: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 4 (bound 4)
+  V4 held: const, K = 2^4: whole turns +0, sigma 0.44090149 (predicted +0, 0.440901); writer's translation 0.83052379 rad against 0.830524
+  V6 held: const, K = 2^4: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 5 (bound 5)
+  V4 held: const, K = 2^5: whole turns +0, sigma 0.073682713 (predicted +0, 0.0736827); writer's translation 0.1470996 rad against 0.1471
+  V6 held: const, K = 2^5: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 6 (bound 6)
+  V4 held: const, K = 2^6: whole turns +0, sigma -0.09217169 (predicted +0, -0.0921717); writer's translation -0.18382399 rad against 0.183824
+  V6 held: const, K = 2^6: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 7 (bound 7)
+  V4 held: const, K = 2^7: whole turns +0, sigma -0.0096138338 (predicted +0, -0.00961383); writer's translation -0.019227075 rad against 0.0192271
+  V6 held: const, K = 2^7: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 8 (bound 8)
+  V4 held: const, K = 2^8: whole turns +0, sigma 0.031869563 (predicted +0, 0.0318696); writer's translation 0.063717561 rad against 0.0637176
+  V6 held: const, K = 2^8: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 9 (bound 9)
+  V4 held: const, K = 2^9: whole turns +0, sigma 0.011095895 (predicted +0, 0.0110959); writer's translation 0.02219088 rad against 0.0221909
+  V6 held: const, K = 2^9: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 10 (bound 10)
+  V4 held: const, K = 2^10: whole turns +0, sigma 0.00073417541 (predicted +0, 0.000734175); writer's translation 0.0014683506 rad against 0.00146835
+  V6 held: const, K = 2^10: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 11 (bound 11)
+  V4 held: const, K = 2^11: whole turns +0, sigma -0.0044414019 (predicted +0, -0.0044414); writer's translation -0.0088827454 rad against 0.00888275
+  V6 held: const, K = 2^11: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 12 (bound 12)
+  V4 held: const, K = 2^12: whole turns +0, sigma -0.001854024 (predicted +0, -0.00185402); writer's translation -0.0037080438 rad against 0.00370804
+  V6 held: const, K = 2^12: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 13 (bound 13)
+  V4 held: const, K = 2^13: whole turns +0, sigma -0.00056002921 (predicted +0, -0.000560029); writer's translation -0.0011200583 rad against 0.00112006
+  V6 held: const, K = 2^13: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 14 (bound 14)
+  V4 held: const, K = 2^14: whole turns +0, sigma 8.7046603e-5 (predicted +0, 8.70466e-5); writer's translation 0.0001740932 rad against 0.000174093
+  V6 held: const, K = 2^14: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 15 (bound 15)
+  V4 held: const, K = 2^15: whole turns +0, sigma -0.00023649789 (predicted +0, -0.000236498); writer's translation -0.00047299578 rad against 0.000472996
+  V6 held: const, K = 2^15: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 16 (bound 16)
+  V4 held: const, K = 2^16: whole turns +0, sigma -7.4727297e-5 (predicted +0, -7.47273e-5); writer's translation -0.00014945459 rad against 0.000149455
+  V6 held: const, K = 2^16: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 17 (bound 17)
+  V4 held: const, K = 2^17: whole turns +0, sigma 6.1592393e-6 (predicted +0, 6.15924e-6); writer's translation 1.2318479e-5 rad against 1.23185e-5
+  V6 held: const, K = 2^17: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 18 (bound 18)
+  V4 held: const, K = 2^18: whole turns +0, sigma -3.4284132e-5 (predicted +0, -3.42841e-5); writer's translation -6.8568264e-5 rad against 6.85683e-5
+  V6 held: const, K = 2^18: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 19 (bound 19)
+  V4 held: const, K = 2^19: whole turns +0, sigma -1.4062472e-5 (predicted +0, -1.40625e-5); writer's translation -2.8124945e-5 rad against 2.81249e-5
+  V6 held: const, K = 2^19: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 20 (bound 20)
+  V4 held: const, K = 2^20: whole turns +0, sigma -3.951623e-6 (predicted +0, -3.95162e-6); writer's translation -7.9032459e-6 rad against 7.90325e-6
+  V6 held: const, K = 2^20: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 21 (bound 21)
+  V5 held: smooth, K = 2^1: whole turns +1, sigma -0.054091256 (predicted +1, -0.0540913); writer's translation 6.1751081 rad against 6.17511
+  V6 held: smooth, K = 2^1: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 2 (bound 2)
+  V5 held: smooth, K = 2^2: whole turns +1, sigma -0.2281008 (predicted +1, -0.228101); writer's translation 5.8346576 rad against 5.83466
+  V6 held: smooth, K = 2^2: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 3 (bound 3)
+  V5 held: smooth, K = 2^3: whole turns +0, sigma 0.60231902 (predicted +0, 0.602319); writer's translation 1.0842458 rad against 1.08425
+  V6 held: smooth, K = 2^3: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 4 (bound 4)
+  V5 held: smooth, K = 2^4: whole turns +0, sigma -0.10520236 (predicted +0, -0.105202); writer's translation -0.20963361 rad against -0.209634
+  V6 held: smooth, K = 2^4: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 5 (bound 5)
+  V5 held: smooth, K = 2^5: whole turns +0, sigma -0.025421543 (predicted +0, -0.0254215); writer's translation -0.050832138 rad against -0.0508321
+  V6 held: smooth, K = 2^5: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 6 (bound 6)
+  V5 held: smooth, K = 2^6: whole turns +0, sigma -0.0043700728 (predicted +0, -0.00437007); writer's translation -0.0087400899 rad against -0.00874009
+  V6 held: smooth, K = 2^6: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 7 (bound 7)
+  V5 held: smooth, K = 2^7: whole turns +0, sigma 0.00022671911 (predicted +0, 0.000226719); writer's translation 0.00045343821 rad against 0.000453438
+  V6 held: smooth, K = 2^7: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 8 (bound 8)
+  V5 held: smooth, K = 2^8: whole turns +0, sigma 0.0012275259 (predicted +0, 0.00122753); writer's translation 0.0024550507 rad against 0.00245505
+  V6 held: smooth, K = 2^8: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 9 (bound 9)
+  V5 held: smooth, K = 2^9: whole turns +0, sigma 0.00073677285 (predicted +0, 0.000736773); writer's translation 0.0014735454 rad against 0.00147355
+  V6 held: smooth, K = 2^9: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 10 (bound 10)
+  V5 held: smooth, K = 2^10: whole turns +0, sigma 0.00030286201 (predicted +0, 0.000302862); writer's translation 0.00060572401 rad against 0.000605724
+  V6 held: smooth, K = 2^10: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 11 (bound 11)
+  V5 held: smooth, K = 2^11: whole turns +0, sigma 0.00015480139 (predicted +0, 0.000154801); writer's translation 0.00030960278 rad against 0.000309603
+  V6 held: smooth, K = 2^11: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 12 (bound 12)
+  V5 held: smooth, K = 2^12: whole turns +0, sigma 3.5579163e-5 (predicted +0, 3.55792e-5); writer's translation 7.1158326e-5 rad against 7.11583e-5
+  V6 held: smooth, K = 2^12: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 13 (bound 13)
+  V5 held: smooth, K = 2^13: whole turns +0, sigma -4.3373663e-5 (predicted +0, -4.33737e-5); writer's translation -8.6747325e-5 rad against -8.67473e-5
+  V6 held: smooth, K = 2^13: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 14 (bound 14)
+  V5 held: smooth, K = 2^14: whole turns +0, sigma -1.4967288e-5 (predicted +0, -1.49673e-5); writer's translation -2.9934576e-5 rad against -2.99346e-5
+  V6 held: smooth, K = 2^14: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 15 (bound 15)
+  V5 held: smooth, K = 2^15: whole turns +0, sigma -1.4281385e-5 (predicted +0, -1.42814e-5); writer's translation -2.8562771e-5 rad against -2.85628e-5
+  V6 held: smooth, K = 2^15: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 16 (bound 16)
+  V5 held: smooth, K = 2^16: whole turns +0, sigma -1.0583896e-5 (predicted +0, -1.05839e-5); writer's translation -2.1167793e-5 rad against -2.11678e-5
+  V6 held: smooth, K = 2^16: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 17 (bound 17)
+  V5 held: smooth, K = 2^17: whole turns +0, sigma -4.3336383e-6 (predicted +0, -4.33364e-6); writer's translation -8.6672766e-6 rad against -8.66728e-6
+  V6 held: smooth, K = 2^17: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 18 (bound 18)
+  V5 held: smooth, K = 2^18: whole turns +0, sigma -1.3107515e-6 (predicted +0, -1.31075e-6); writer's translation -2.621503e-6 rad against -2.6215e-6
+  V6 held: smooth, K = 2^18: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 19 (bound 19)
+  V5 held: smooth, K = 2^19: whole turns +0, sigma -1.8815909e-7 (predicted +0, -1.88159e-7); writer's translation -3.7631818e-7 rad against -3.76318e-7
+  V6 held: smooth, K = 2^19: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 20 (bound 20)
+  V5 held: smooth, K = 2^20: whole turns +0, sigma -2.5031867e-7 (predicted +0, -2.50319e-7); writer's translation -5.0063734e-7 rad against -5.00637e-7
+  V6 held: smooth, K = 2^20: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 21 (bound 21)
+  V6 held: rough, K = 2^1: whole turns +0, sigma -0.95672758 (predicted +0, -0.956728); writer's translation -1.5265742 rad against -1.52657
+  V6 held: rough, K = 2^1: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 2 (bound 2)
+  V6 held: rough, K = 2^2: whole turns +0, sigma -0.70230211 (predicted +0, -0.702302); writer's translation -1.2245387 rad against -1.22454
+  V6 held: rough, K = 2^2: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 3 (bound 3)
+  V6 held: rough, K = 2^3: whole turns +0, sigma -0.43327019 (predicted +0, -0.43327); writer's translation -0.81770934 rad against -0.817709
+  V6 held: rough, K = 2^3: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 4 (bound 4)
+  V6 held: rough, K = 2^4: whole turns +0, sigma 0.12106372 (predicted +0, 0.121064); writer's translation 0.24095483 rad against 0.240955
+  V6 held: rough, K = 2^4: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 5 (bound 5)
+  V6 held: rough, K = 2^5: whole turns +0, sigma 0.04801929 (predicted +0, 0.0480193); writer's translation 0.095964866 rad against 0.0959649
+  V6 held: rough, K = 2^5: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 6 (bound 6)
+  V6 held: rough, K = 2^6: whole turns +0, sigma -0.084224418 (predicted +0, -0.0842244); writer's translation -0.16805221 rad against -0.168052
+  V6 held: rough, K = 2^6: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 7 (bound 7)
+  V6 held: rough, K = 2^7: whole turns +0, sigma -0.018265364 (predicted +0, -0.0182654); writer's translation -0.036526667 rad against -0.0365267
+  V6 held: rough, K = 2^7: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 8 (bound 8)
+  V6 held: rough, K = 2^8: whole turns +0, sigma 0.014799509 (predicted +0, 0.0147995); writer's translation 0.029596858 rad against 0.0295969
+  V6 held: rough, K = 2^8: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 9 (bound 9)
+  V6 held: rough, K = 2^9: whole turns +0, sigma 0.010584774 (predicted +0, 0.0105848); writer's translation 0.021168757 rad against 0.0211688
+  V6 held: rough, K = 2^9: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 10 (bound 10)
+  V6 held: rough, K = 2^10: whole turns +0, sigma 0.0023195358 (predicted +0, 0.00231954); writer's translation 0.0046390632 rad against 0.00463906
+  V6 held: rough, K = 2^10: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 11 (bound 11)
+  V6 held: rough, K = 2^11: whole turns +0, sigma -0.0018100479 (predicted +0, -0.00181005); writer's translation -0.0036200918 rad against -0.00362009
+  V6 held: rough, K = 2^11: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 12 (bound 12)
+  V6 held: rough, K = 2^12: whole turns +0, sigma -0.0012871972 (predicted +0, -0.0012872); writer's translation -0.002574393 rad against -0.00257439
+  V6 held: rough, K = 2^12: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 13 (bound 13)
+  V6 held: rough, K = 2^13: whole turns +0, sigma -0.00025479343 (predicted +0, -0.000254793); writer's translation -0.00050958685 rad against -0.000509587
+  V6 held: rough, K = 2^13: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 14 (bound 14)
+  V6 held: rough, K = 2^14: whole turns +0, sigma -0.00012396048 (predicted +0, -0.00012396); writer's translation -0.00024792095 rad against -0.000247921
+  V6 held: rough, K = 2^14: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 15 (bound 15)
+  V6 held: rough, K = 2^15: whole turns +0, sigma -0.00018938065 (predicted +0, -0.000189381); writer's translation -0.0003787613 rad against -0.000378761
+  V6 held: rough, K = 2^15: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 16 (bound 16)
+  V6 held: rough, K = 2^16: whole turns +0, sigma -6.0319026e-5 (predicted +0, -6.0319e-5); writer's translation -0.00012063805 rad against -0.000120638
+  V6 held: rough, K = 2^16: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 17 (bound 17)
+  V6 held: rough, K = 2^17: whole turns +0, sigma 4.2124808e-6 (predicted +0, 4.21248e-6); writer's translation 8.4249617e-6 rad against 8.42496e-6
+  V6 held: rough, K = 2^17: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 18 (bound 18)
+  V6 held: rough, K = 2^18: whole turns +0, sigma -2.8053331e-5 (predicted +0, -2.80533e-5); writer's translation -5.6106661e-5 rad against -5.61067e-5
+  V6 held: rough, K = 2^18: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 19 (bound 19)
+  V6 held: rough, K = 2^19: whole turns +0, sigma -1.1920439e-5 (predicted +0, -1.19204e-5); writer's translation -2.3840879e-5 rad against -2.38409e-5
+  V6 held: rough, K = 2^19: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 20 (bound 20)
+  V6 held: rough, K = 2^20: whole turns +0, sigma -3.8539829e-6 (predicted +0, -3.85398e-6); writer's translation -7.7079657e-6 rad against -7.70797e-6
+  V6 held: rough, K = 2^20: slots as the arctangent's 1,000/1,000; ties 0; most roots for a new middle 21 (bound 21)
+
+Arm G: the gears, errors as slopes
+  V7 held: ('const', 'halve'): whole turns +0, sigma -0.0025898762 (predicted +0, -0.00258988); writer's translation -0.0051797408 rad
+  V7 held: ('smooth', 'halve'): whole turns -2, sigma -1.1546719 (predicted -2, -1.15467); writer's translation -14.28049 rad
+  V7 held: ('rough', 'halve'): whole turns +1, sigma -0.51812816 (predicted +1, -0.518128); writer's translation 5.3270958 rad
+  V7 held: ('smooth', 'reopen'): whole turns +0, sigma -0.029389281 (predicted +0, -0.0293893); writer's translation -0.058761649 rad
+  V7 held: ('rough', 'reopen'): whole turns +1, sigma -0.51749292 (predicted +1, -0.517493); writer's translation 5.3280977 rad
+  V7 held: ('rough', 'floor'): whole turns +0, sigma 0.20680949 (predicted +0, 0.206809); writer's translation 0.40786898 rad
+  V7 held: floor200: whole turns +0, sigma 0.20679637 (predicted +0, 0.206796); writer's translation 0.40784381 rad
+  V7 held: square roots in the gears: 0
+
+Arm D: float64 against the exact cycle
+  V8 held: whole turn, K = 2^1: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^2: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^3: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^4: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^5: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^6: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^7: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^8: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^9: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^10: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^11: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^12: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^13: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^14: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^15: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^16: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^17: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^18: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^19: float64 slots the same at 1000/1,000 acts
+  V8 held: whole turn, K = 2^20: float64 slots the same at 1000/1,000 acts
+  V8 held: fixed thumb, const: float64 slots the same at every act for K = 2 to 2^20 (least 1000/1,000)
+  V8 held: fixed thumb, smooth: float64 slots the same at every act for K = 2 to 2^20 (least 1000/1,000)
+  V8 held: fixed thumb, rough: float64 slots the same at every act for K = 2 to 2^20 (least 1000/1,000)
+
+Verdicts: V1 held (20/20); V2 KILLED (8/20); V3 held (3/3); V4 held (20/20); V6 held (80/80); V5 held (20/20); V7 held (8/8); V8 held (23/23)
