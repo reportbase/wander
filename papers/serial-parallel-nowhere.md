@@ -10458,6 +10458,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     to 1/4, steep on the side above.
   - **The page's quarter** is as good as any share tried within the band.
 - **KSC errors restated as slopes** (19 Dec 2026; Tom: "why arctangent that make me uncomfortable", then "yes, correct the records and restate the errors as slopes"; R1697): `runs/ksc/slopes.py` (sha256 63fa15ce…), `slopes.txt` (9e180c54…) carry each KSC run's whole frame against its kept frame as pairs and give whole turns and a leftover slope; every recorded radian value is matched by the writer's translation. Run 1's dead band: two whole turns and a slope of −0.40; K = 256: two turns and −0.80; run 2's geared K = 2: −0.0026; run 3's floored rough play: 0.21; run 4's heat floors 0.28 and 0.18. The plan, runs §78, *Reads and Writes*, essays 50 and 52 and CLAUDE.md updated; KSC runs 1 to 3's slot writes marked as the angle route.
+- **LBR run 1, the closed cycle on LIGO: void** (19 Dec 2026; Tom: "yes, plan and run the closed cycle on LIGO"; no new
+  ruling). Recorded in `plans/lbr-plan.md` (predictions committed first) and `runs/lbr/`. `browse-cycle.html`'s own
+  code, with the quarter write, was run on whitened LIGO power (H1 and L1, GPS 1258000000, sha256 as FWD run 2). Its
+  span means came from a running sum, the stream's own.
+  - **B0 killed (LBA), so the run is void.** The routes parted once in 352,000 writes: inside one sample the paint is
+    flat, the halves tie to the last digit, and float broke the tie differently on the two routes. HOV's exact
+    guarantee assumes no ties; on sampled data a run needs a named tie rule.
+  - **A look after the run.** The written browse "moved" (B2 held), but only inside a sample or two at the record's
+    middle, thumbs 10⁻⁵·⁴ to 10⁻⁴·⁴ s against a sample's 2.4·10⁻⁴ s. On sampled data a sample is the stream's finest
+    grain, a floor of its own.
+  - **B3 and B4 killed.** Nothing found the ten loud places. A run 2 would set the floor at one sample, with a tie
+    rule.
 - **KSC run 5 planned** (19 Dec 2026; Tom, offered a rerun of runs 1 to 3 with no arctangent after R1697: "yes"; `plans/ksc-plan.md` "Run 5 plan"). Runs 1 to 3 carried again act by act with every transcendental call disabled: run 1's whole-turn slots as the whole line's K equal-heat slots, read by the handover on pairs, (x, y) ↦ (2xy, y² − x²), the kept frame an integer with whole turns counted, its middle by inverse handovers; the fixed thumb on the const, smooth and rough plays; the gears; and float64. Predictions V1 to V8, every error as (p, σ), worked out first by `slopes.py`'s shortcut; the arctangent only afterwards as the writer's check against the radians recorded.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been

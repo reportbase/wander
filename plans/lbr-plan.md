@@ -1,0 +1,138 @@
+# LBR: the closed cycle on LIGO
+
+*19 December 2026. Tom: "yes, plan and run the closed cycle on LIGO". Code LBR, checked free (no plan, no runs folder,
+not in SPN). Predictions written and committed before the run.*
+
+## The question
+
+KSW ran `browse-cycle.html`'s closed cycle on the page's made-up stream: each act holds the whole stream in K equal-heat
+slots, the balance tips to keep one, and the write takes a quarter of the next read. This plan puts the same code, the
+page's own, on a measured stream: LIGO's strain, whose paint is not a Cauchy. It asks three things:
+- does the closed cycle keep moving on real paint;
+- does it find the stream's loudest moments, at a cost fixed from K;
+- does it find them better than picks made at random, which read the same way?
+
+The double vantage's route is the full scan: it reads all N samples to rank the loud places.
+
+## The stream
+
+**Data.** GWOSC open strain, H1 and L1, 4096 Hz, GPS 1258000000 to 1258000512, fetched by gwpy and cached outside the
+repository (`/tmp/lbr`). The sha256 of each strain as fetched:
+- H1 `1de4aa92ace306652da8c9d2143f37fd0a8142df9a37e5722705858b09ebbe45`;
+- L1 `80c78cc647010480fea23b078f68b8b9cad945f477f783dfa481200c6fe435dc`.
+
+These are FWD run 2's, BIT's and BTL's. The licence is GWOSC's: CC BY 4.0, cite LIGO Scientific Collaboration and Virgo
+Collaboration.
+
+**The paint.** Each channel is whitened as FWD (gwpy `whiten(fftlength=4, overlap=2)`, with 2 s cut at each end) and
+divided by its IQR, giving w. The paint is the power less its mean over the record: e = w² − mean(w²).
+- Position is time in seconds from the record's start, 0 to T ≈ 508 s.
+- Each sample holds its value over its own 1/4096 s.
+- Outside the record the paint is the level (0), so a slot reaching the horizon holds the record's share and no more.
+
+**How the stream offers itself.** A slot's mean over [a, b] is the paint's integral over it, divided by b − a. The
+integral comes from a running sum over the record, made once before the read. That running sum is the stream's, as
+the page's closed form is for its sines: it is how the stream gives a span's mean. The read never sees N: it takes K
+means an act. The page's `paintMean` is replaced by this one, and the marks are taken off as the page takes them.
+Everything else is the page's own code: `read`, the two routes, `write` with the quarter, and `handover`.
+
+**The browse.** It starts at the record's middle (pivot T/2, thumb 1 s), at K = 16, 32, 64 and 128, for 2,000 acts. The
+floor is the page's (H_MIN, 10⁻⁶ s, below one sample). The stream does not change.
+
+**The double vantage's route: the loud places.** The record is cut into non-overlapping windows of 1/8 s (4,064 of
+them), each scored by its mean paint. The ten highest are the loud places.
+- A loud place is **found** by an act whose pivot lies inside the window and whose thumb is at most 1/8 s.
+- `found` is how many of the ten are found in 2,000 acts.
+
+**The random browse.** It is the same, but the play picks a slot at random (the page's "any slot", `Math.random` made
+seeded), with the writes and the quarter.
+- It is run with twenty seeds (1 to 20) at each K and on each detector.
+- Its spread across the seeds is the band: the null's own simulated samples (R1668), each a whole browse of 2,000
+  acts. Twenty seeds give a 95th percentile only to about the second largest of twenty; the 19th of twenty in order is
+  used.
+
+## Predictions
+
+- **B0.** In every write, the two routes keep the same slot. After every write, the quarter's span is at the level to
+  within 10⁻⁹ · max(1, |v|), where v is the level taken.
+- **B1.** Without the writes, at least 90% of acts rest at the floor, at every K and on both detectors. The balance is
+  drawn into a loud sample and holds it.
+- **B2.** With the writes (a quarter), the acts at the floor are at most half the unwritten count, at every K and on both
+  detectors. The closed cycle keeps moving on real paint.
+- **B3.** With the writes, the balance finds more of the ten loud places than the 19th of the twenty random browses' found
+  counts, at every K and on both detectors.
+- **B4.** With the writes, the balance finds at least one of the ten at every K on both detectors, reading 2,000 · K
+  spans. The full scan reads all N ≈ 2.08 million samples.
+
+## Kills
+
+- **LBA** B0 fails. The code is wrong; the run is void.
+- **LBB** B1 fails.
+- **LBC** B2 fails. On real paint the quarter does not free the cycle.
+- **LBD** B3 fails. The balance finds the loud places no better than chance.
+- **LBE** B4 fails.
+
+## Reported as measured
+
+For each K and detector:
+- the acts at the floor, with and without the writes;
+- the half-decades of thumb visited;
+- `found` for the balance and the random browses (median and the 19th of twenty);
+- which of the ten were found, and the act each was first found at;
+- the spans read.
+
+## Runs
+
+### Run 1 (19 Dec 2026)
+
+`python3 -I runs/lbr/prep.py` (output `runs/lbr/prep.txt`) checked both strains' sha256 against FWD run 2, and they
+matched. It made the paint and its running sum, and the full scan's ten loud places. `node runs/lbr/lbr.mjs` (output
+`runs/lbr/run1.txt`, rows in `run1.json`, sha256 values in `run1-sha256.txt`) ran 176 browses of 2,000 acts in 7 s.
+
+**Verdict: B0 was killed (LBA), so the run is void as planned. B3 (LBD) and B4 (LBE) were killed too; B1 and B2
+held.** Because B0 fell, none of B1 to B4 counts as evidence. They are recorded as they fell, with what a look after the
+run found.
+
+| detector | K | acts at the floor, unwritten | written | balance found | random found, median and 19th of 20 |
+| --- | --- | --- | --- | --- | --- |
+| H1 | 16 | 1,989 | 133 | 0 | 0, 0 |
+| H1 | 32 | 1,992 | 80 | 0 | 0, 0 |
+| H1 | 64 | 1,991 | 103 | 0 | 0, 0 |
+| H1 | 128 | 1,993 | 94 | 0 | 0, 0 |
+| L1 | 16 | 1,988 | 163 | 0 | 0, 0 |
+| L1 | 32 | 1,991 | 70 | 0 | 0, 0 |
+| L1 | 64 | 1,988 | 84 | 0 | 0, 0 |
+| L1 | 128 | 1,991 | 88 | 0 | 0, 0 |
+
+The full scan read 2,080,768 samples a detector. The balance read 32,000 to 256,000 spans.
+
+The loud places are mild. In this segment the full scan's ten loudest 1/8-s windows stand 0.1 to 0.2 above the record's
+mean power, against a median window near 0. H1 has no loud transient. L1's best four lie together at 409.25 to 409.9 s.
+
+- **B0 killed (LBA): the routes parted once in 352,000 writes.** It was L1, K = 32, without the writes, act 10, with the
+  thumb at 1.3·10⁻⁶ s, inside one sample. A look after the run found why:
+  - inside a sample the paint is flat, so every finite slot holds the same mean (2.3411166524…);
+  - the slots differ only in the running sum's rounding, about 10⁻¹⁰, and lie as a palindrome either side of home;
+  - route A's root compared the halves as 35.116749786786 against 35.116749786786**01**, a tie broken by the last digit;
+    route B, summing in another order, went the other way.
+
+  HOV's guarantee is for exact arithmetic on a paint with no ties. On sampled data an exact tie is common below one
+  sample, and float breaks it differently on the two routes. The guarantee is not contradicted. A run 2 must name a
+  rule for ties.
+- **B2 held, but hollow.** The written browse is at the floor in only 70 to 163 acts. But a look after the run (H1, K =
+  16 and 128) found it never left the record's middle: every pivot was within 0.1 s of 254.7 s, and the thumb's
+  quartiles were 10⁻⁵·⁴ to 10⁻⁴·⁴ s, below one sample (2.4·10⁻⁴ s).
+  - It moves, but only within a sample or two, where the paint is flat and the only structure is its own marks and
+    float rounding.
+  - On sampled data a sample is the stream's finest grain, as the page's 10⁻⁶ thumb is its: below it the paint has
+    nothing to read.
+  - The bright-seeking dive found the start's brightest sample and stayed there.
+- **B3 and B4 killed.** Neither the balance nor any random browse found any of the ten loud places. The browse never
+  reached them; it stayed inside a sample at the start.
+
+**For a run 2, with its own predictions:**
+- the floor set at one sample, not 10⁻⁶ s;
+- a tie rule both routes share, such as a slot that holds exactly what its neighbour holds keeps the side nearer home;
+- the found count measured once the browse can travel.
+
+Whether a floor at one sample frees the browse on real paint is open.

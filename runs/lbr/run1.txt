@@ -1,0 +1,17 @@
+LBR run 1: the closed cycle on LIGO (GPS 1258000000, 508 s each), 2,000 acts from the record's middle, thumb 1 s
+
+H1: K   floor unwritten | written   half-decades   balance found (first act of each found)   random found: median, 19th of 20   spans read
+    16   1989 | 133         12 | 12        0 (–)                                         0, 0        32000
+    32   1992 | 80           8 | 10        0 (–)                                         0, 0        64000
+    64   1991 | 103          7 | 10        0 (–)                                         0, 0        128000
+    128  1993 | 94           6 | 10        0 (–)                                         0, 0        256000
+
+L1: K   floor unwritten | written   half-decades   balance found (first act of each found)   random found: median, 19th of 20   spans read
+    16   1988 | 163          9 | 11        0 (–)                                         0, 0        32000
+    32   1991 | 70           8 | 15        0 (–)                                         0, 0        64000
+    64   1988 | 84           9 | 11        0 (–)                                         0, 0        128000
+    128  1991 | 88           8 | 11        0 (–)                                         0, 0        256000
+
+worst span after a write, relative: 8.88e-16; routes the same in every balance write: false; the full scan reads 2080768 samples a detector; page errors: none
+
+verdict: B0 killed, B1 held, B2 held, B3 killed, B4 killed; 7 s
