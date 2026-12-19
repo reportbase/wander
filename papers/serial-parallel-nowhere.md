@@ -10546,6 +10546,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     random seeds' 19th of 20. The event does not stand out in L1's whitened full-band power (its window ranks 306th),
     and H1 also finds it from 4 s before the merger.
 - **KSC run 7** (19 Dec 2026; Tom: "yes"): `runs/ksc/ksc7.py`, `run7.txt`; nothing killed (Q1 to Q5, 15/15). A step drawn at random, 40 test seeds a play, exact, no call. IID: gears keep the median, lower medians −0.595, −0.590, −0.557 against the theory's −0.55 (R1605); walk: −0.0063 to −0.0094; fixed K = 2²⁰ about 10⁻⁶ on both; halving off on both. Memory in the write pays only where the play has memory; a memoryless play is kept by capacity in the read (R1628).
+- **LBR run 4, the thumb's floor at the paint's scale** (19 Dec 2026; Tom: "yes", to planning it, then "yes" to running
+  it; no new ruling). Recorded in `plans/lbr-plan.md` (predictions committed first) and `runs/lbr/lbr4.mjs`. It is run 3's
+  arm U (unwhitened LIGO power) with the floor at 1/512, 1/64 and 1/8 s.
+  - **G0 and G1 held.**
+  - **G2 to G5 killed (LBX, LBY, LBZ, LCA).** At the 1/8-s floor the written browse rests at the floor in 1,666 to 1,996
+    acts and moves 1 to 5 s. The range does not grow with the floor, and nothing finds the loud places.
+  - **A flaw in the measure.** The script read the thumb back as exp(log(1/8)) = 0.125…03, so `found` could not pass at
+    that floor. Run again with 10⁻⁷ allowed after the run, it finds one loud place in eight browses, so G4 and G5 fall
+    the same way.
+  - **One browse of 24 travelled:** H1, K = 64, floor 1/64 s, over 194 s, finding five of the ten.
+  - **The reading, not shown:** the quarter's mark is sized to the thumb (±0.05 s at 1/8 s), smaller than a rise of the
+    ground's motion, so the near field stays bright.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

@@ -1,3 +1,7 @@
+*LBR run 4 (19 Dec 2026, Tom: "yes").* `runs/lbr/lbr4.mjs` is run 3's script, arm U only, with the thumb's floor at 1/512, 1/64 and 1/8 s (16 s). A job's `d` is its floor. It reads the thumb back as `exp(log(H))`, which puts 1/8 s a hair above 1/8, so `found` and the windows visited are blind at that floor (recorded in the plan).
+
+A coarser floor makes the written browse rest on it more, not travel (G2 to G5 killed). One browse of 24 travelled: H1, K = 64, 1/64 s.
+
 *LBR run 3 (19 Dec 2026, Tom: "Run LBR run 3").* `runs/lbr/prep3.py` (`python3 -I`; arm E's strain cached in `/tmp/lbr3` by gwpy) makes arm U's unwhitened paint from run 2's strain and arm E's whitened paint from GW150914's 512 s. `runs/lbr/lbr3.mjs` is run 2's script with the two arms: arm E starts at the merger ± 0.5, 4 and 32 s and counts the event's span as found (26 s).
 
 Unwhitened power frees the cycle from the floor (D2), but the browse still does not travel or find the loud places (D3 to D5 killed). GW150914 is found by H1 from close by and by nothing from 32 s (D6 tied the band, killed; D7 held).
