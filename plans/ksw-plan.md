@@ -176,3 +176,50 @@ stream not changing, with and without the writes.
 - the share of acts clamped;
 - the newest mark's share of the next read's heat, over clamped acts against unclamped ones (the writer's measure,
   (arctan b − arctan a)/π, taken by the script and never by the page).
+
+### Run 2 (19 Dec 2026)
+
+The script is `runs/ksw/ksw2.mjs`. Its output is `runs/ksw/run2.txt`, with every row in `run2.json`; the sha256 values
+are in `runs/ksw/run2-sha256.txt`. There were 160 runs of 2,000 acts, and the whole took 64 s. **W0 and W3 held. W4
+was killed (KSJ), so arm B is void, and with it W1 and W2.** The clamp question stays open.
+
+- **W0 held.** Arm A gave run 1's counts and half-decades exactly, in all 60 runs.
+- **W4 killed (KSJ).** In arm B the thumb fell so far below the pivot's own float that the slots blurred:
+  - every one of the 50 runs had 1,765 to 1,993 float-thin acts;
+  - the kept span's mean after a write was off the level by up to 0.555, where arms A and C were within 4.4·10⁻¹⁶.
+
+  As the plan says, arm B is void. Its W1 (held) and W2 (killed) are not evidence either way. A floor of 10⁻¹⁰
+  thumbs is below what a pivot of the size these browses reach can resolve.
+- **W3 held.** With the paint carried down to 10⁻¹⁰ and the floor kept at 10⁻⁶, K = 128 with the writes was still at the
+  bottom in 1,299 to 1,617 acts against 1,991 to 1,994 without, more than half in all five streams.
+  - The counts barely moved from arm A's at any K: K = 16 gave 458 to 715 against 337 to 633, and K = 64 gave 869 to
+    1,855 against 927 to 1,981.
+  - The paint's finest scale is not what holds the large-K browse at the floor.
+
+**Measured, not predicted: how much of the next read a write darkens.** The newest mark's mean share of the next read's
+heat, with the writes, in arm A:
+
+| K | clamped acts | free acts |
+| --- | --- | --- |
+| 4 | 0.294 | 0.554 |
+| 8 | 0.174 to 0.182 | 0.279 to 0.282 |
+| 16 | 0.095 to 0.101 | 0.149 to 0.156 |
+| 32 | 0.047 to 0.048 | 0.076 to 0.081 |
+| 64 | 0.019 to 0.024 | 0.037 to 0.058 |
+| 128 | 0.011 | 0.018 to 0.020 |
+
+Arm C gave the same to the third place.
+
+B2 held as arithmetic: a clamped act's mark covers about 1.4/K to 1.6/K of the next read. The free acts did not show
+B1's half, though. Their mean is only about 1.6 times the clamped one, about 2/K to 2.4/K, because a pick next to home
+is rare. A free write too darkens a share of the next read that falls as 1/K.
+
+**A look after the run, not a result.** A write keeps one slot of K, and the mark it leaves covers about one slot's share
+of what the next read holds, clamped or not. As K grows, a write darkens less of the read, and the bright-seeking pick
+finds the near field still bright. The clamp shrinks the share by about a third more, but the fall with K is there
+without it.
+
+This would explain the rise past K = 16 without the clamp. Why K = 16 rather than K = 8 is where the browse moves most
+freely is not explained. That is not shown; a run 3 would need its own prediction. Two ways to test it:
+- a floor float can resolve, relative to the pivot;
+- a write whose mark spans more than its slot.

@@ -1,3 +1,10 @@
+*KSW run 2, the floor's clamp against the paint's finest scale (19 Dec 2026, Tom: "yes, plan and run KSW run 2").* `runs/ksw/ksw2.mjs` (64 s, from the repo root) runs `browse-cycle.html`'s code in three arms: the page as it is, the floor moved down, and the paint carried down. Results:
+- Arm A reproduced run 1.
+- Carrying the paint down did not free large K.
+- The lowered floor (10⁻¹⁰) was below float's resolution at the pivots reached (KSJ), so that arm is void and the clamp question is open.
+
+The measured finding: a write's mark covers about 1/K of the next read, clamped or not. Its reading, that a write darkens too little of a large-K read, is a look and is not shown.
+
 *KSW, how many slots a closed cycle needs (19 Dec 2026, Tom: "yes, plan and run the K sweep").* `plans/ksw-plan.md` and `runs/ksw/` (`ksw.mjs` runs `browse-cycle.html`'s own code headless, from the repo root; it takes 19 s).
 
 Over K = 4 to 128, five streams, with the writes written:

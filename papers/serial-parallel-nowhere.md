@@ -10329,6 +10329,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   shortcut; halving fails once the step moves; re-opening follows the smooth step with a growing lag but not a jump; the
   floor bounds a jump's lag at about 0.41 rad, thumb at most 24 bits. The numbers were worked out by the steps' own
   arithmetic before the run, which checks that the frame carries them.
+- **KSW run 2, the floor's clamp against the paint's finest scale** (19 Dec 2026; Tom: "yes, plan and run KSW run 2"; no
+  new ruling). Recorded in `plans/ksw-plan.md` (predictions committed first) and `runs/ksw/ksw2.mjs`.
+  - **W0 held.** Arm A gave run 1's counts exactly.
+  - **W3 held.** Carrying the paint down to 10⁻¹⁰ with the floor kept left K = 128 at the floor as before, so the
+    paint's finest scale is not the cause.
+  - **W4 killed (KSJ).** The floor moved to 10⁻¹⁰ was below what the pivot's float resolves: the slots blurred in
+    nearly every act. Arm B is void, and with it W1 and W2, so the clamp question stays open.
+  - **Measured.** A write's mark covers about 1/K of the next read's heat: 1.4/K to 1.6/K when clamped, 2/K to 2.4/K
+    when free. The predicted half for a free write needs a pick next to home, which is rare.
+  - **A look, not a result.** A write darkens one slot's share of what is read, so as K grows the near field stays
+    bright. The clamp worsens this by about a third, but does not make it.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
