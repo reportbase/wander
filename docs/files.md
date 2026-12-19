@@ -221,3 +221,6 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 
 - **Essay 50** (19 Dec 2026, Tom: "write an essay on what ksc taught"; 49 was taken): `papers/essays/50-below-the-slot.md`,
   what KSC taught; its card on `essays.html` (`#e50`) and its row in `papers/essays/README.md`. SPN "Essay 50".
+
+- **KSC run 2 planned** (19 Dec 2026, Tom: "yes, plan the zoomed-slot run"): `plans/ksc-plan.md`, Z1 to Z4 below run 1's
+  record: slots placed by a thumb at the step's scale, fixed or geared by the one-bit read. SPN "KSC run 2 planned".

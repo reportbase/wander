@@ -10237,6 +10237,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   `papers/essays/50-below-the-slot.md`, *Below the slot: what the K-slot cycle taught*, KSC run 1: the dead band below
   half a slot, linear drift above, the slot write as log₂ K binary digits of the step, the count the cheapest exact keeping
   (the N side), the K a play demands, the zoomed layout next; the plan's two small errors owned. Card `#e50`, README row.
+- **KSC run 2 planned** (19 Dec 2026; Tom, offered "plan the zoomed-slot run": "yes, plan the zoomed-slot run"):
+  `plans/ksc-plan.md`, Z1 to Z4 written before any script. The read laid about the pivot in the step's facing, the thumb
+  at the step's scale (R1661): a fixed thumb H = 1/128 with K equal-heat slots (predicted: no dead band, error below run
+  1's at every K, still linear), and a thumb geared by a one-bit read (the balance beam's halving, R1654), all in fractions
+  (predicted: drift bounded at −0.0051797408136 rad from step 60 on, the thumb growing one bit a step).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

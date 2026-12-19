@@ -119,3 +119,61 @@ repeats its rounding every step, so it drifts linearly, and below K = π/|Ω₁|
 exactly in 29 bits; the exact record in 15,288 and growing; floats in 128, to 10⁻¹⁴. For Thomas's turn, second order in
 the speed, the K needed just to register a step grows as 1/(β² t). Not tested: a layout zoomed to the step, a varying step,
 any measured stream.
+
+## Run 2 plan: the slots placed by a thumb (written 19 December 2026, before any script)
+
+Tom, offered "plan the zoomed-slot run": "yes, plan the zoomed-slot run". Run 1 laid K equal slots round the whole turn,
+as if the thumb were the whole turn. R1661: the thumb places the read and K sets how fine it is. Run 2 sets the thumb at
+the step's own scale and asks what the cycle then keeps. The numbers below were worked out from the formulas before the
+run, by arithmetic on the step alone (no cycle run); the run does the cycle step by step and checks them.
+
+**The read about the pivot.** Each act takes the kept frame as its pivot. The step's leftover, relative to the pivot, is
+the pair α ∝ 6001 − 40i, whose half-turn slope is s₁ = −40/6001 (THP: exact, rational). Its sign, the facing it falls
+in, is the same every step (the play's), so the read is laid in that one facing, on u = |s|/H, from home (u = 0) to the
+horizon, the thumb H at the corner (u = 1).
+
+**Z-fixed: a fixed thumb.** H = 1/128, the power of 2 nearest |s₁| (|s₁| = 0.0066656, u₁ = 0.85319): a link carried once,
+7 bits. K equal-heat slots in the facing (equal arcs of arctan u over the facing, width π/2K); the slot u₁ falls in is
+read; its middle u_mid = tan((j + ½)π/2K) is kept, and the frame is turned by the pair of slope H·u_mid. The middles are
+roots or transcendental for K ≥ 2 (tan(π/8) = √2 − 1 at K = 2): the write's price at inner points (R1657); computed in
+mpmath at 40 digits.
+
+**Z-geared: a thumb that learns, K = 2.** The read is one bit, which side of the corner the step falls: |s₁| above or
+below H. The kept step is the thumb itself, the corner (rational). The gear halves an interval: start [0, 1/64] (twice
+Z-fixed's thumb), H the midpoint; the bit keeps the half that holds |s₁|. Everything is fractions: no root, no π, no call;
+the frame is kept as the product of the pairs (1 − iH_n)². This is the balance beam with a halving step (R1654), the
+gear of BTL run 3, on Thomas's step.
+
+## Run 2 predictions
+
+- **Z1. No dead band.** Z-fixed's kept turn is nonzero at every K = 2^m, m = 1 to 20; each step moves the frame by the same
+  kept turn 2·arctan(H·u_mid), and the cycle run step by step keeps exactly that (to 10⁻³⁰ relative) at N = 10, 100, 1,000.
+- **Z2. Z-fixed's error at N = 1,000**, from the formula N·|Ω₁| − N·2 arctan(H·u_mid) in absolute value, to 3 significant
+  figures: K = 2, 6.86 rad; 4, 2.89; 8, 0.508; 16, 0.831; 32, 0.147; 64, 0.184; 128, 0.0192; 256, 0.0637; 512, 0.0222;
+  1,024, 0.00147; 2,048, 0.00888; 4,096, 0.00371; 8,192, 0.00112; 16,384, 1.74·10⁻⁴; 32,768, 4.73·10⁻⁴; 65,536,
+  1.49·10⁻⁴; 131,072, 1.23·10⁻⁵; 262,144, 6.86·10⁻⁵; 524,288, 2.81·10⁻⁵; 1,048,576, 7.90·10⁻⁶. Below run 1's error at the
+  same K at every K (run 1: 13.33 rad to K = 128, then 11.21, 1.059 to 2,048, … 0.00154 at 2²⁰); still linear in N.
+- **Z3. The gear bounds the drift.** Z-geared's frame error (signed: kept turn minus NΩ₁) is +0.00229377 rad at N = 1,
+  −0.00516769 at N = 10, and −0.0051797408136 at every N from 60 on (the same at N = 1,000 and 10,000, to 10⁻¹²): the
+  error stops growing, since the thumb converges to the step. No step's |s₁| ever equals a thumb (40/6001 is not dyadic).
+- **Z4. What the gear pays.** The thumb is a dyadic fraction whose denominator gains one bit a step: 2^(n + 6) at step n
+  (1,006 bits at N = 1,000), against the exact record's 15.3 bits a step and the count's fixed 29; the read itself stays
+  one bit a step.
+
+## Run 2 kills
+
+- Z1: any K whose kept turn is 0, or a cycle that departs from its constant kept turn by more than 10⁻³⁰ relative.
+- Z2: any value outside its 3 figures, or any K at which Z-fixed's error is not below run 1's.
+- Z3: any of the three values off by more than 10⁻¹², or the error at N = 1,000 and 10,000 differing by more than 10⁻¹².
+- Z4: any step's thumb denominator other than 2^(n + 6), or a tie.
+
+## What run 2 would show
+
+If nothing is killed: placing the slots by a thumb at the step's own scale removes the dead band at every K and cuts the
+drift by one to three orders at the same K: where the slots are laid matters as much as how many there are (R1661). With
+a fixed thumb the drift is still linear: a fixed rounding of a constant step. With the thumb geared by the one-bit read,
+the cycle learns the step and the drift stops at 0.0052 rad for good: the K = 2 cycle keeps Thomas's precession with a
+bounded error, but only by carrying a thumb that grows a bit a step, a link that is itself a record (R1639: a link carried
+between pivots is a write). So the information moves: from the exact record (15 bits a step) or the count (29 bits, N's)
+into a thumb (1 bit a step, converging). A gear with a floor would cap the thumb and bring linear drift back at the
+floor's residual; not tested. Nor is a step that varies, where a geared thumb must track and a fixed one may cancel.
