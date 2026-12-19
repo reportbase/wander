@@ -10355,6 +10355,30 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   nearer a fifteenth, where the zero would stand half a setting off; the stated 91.6% is 0.977 from the figure. Monz et
   al., reported: 0.90 to 0.97 on the orbit's slots, the stated overlaps met to the third place. HND's median, 90% point
   and tail stay unmeasured: no source found draws a spread of repeated estimates.
+- **The far end twice is home** (19 Dec 2026; Tom: "we're looking for how cauchy forces writes, something pure
+  geometry, there is some connection to writes, something undeniable and should be clean.", then "yes";
+  `plans/far-end-twice.md`; no new rule, no run under R1698: its statements are identities and classical theorems). A
+  note continuing `plans/cauchy-own-terms.md` on its two premises alone. With a share held as a pair the ends compose,
+  and the horizon composed with itself is home, ∞ ⊕ ∞ = 0; so a relation composed with itself, the handover, lands s
+  and s ⊕ ∞ = −1/s (the exchange) on one share and no third: exactly two to one, and what it forgets is {home, the
+  horizon}, the pair whose ends bound the sweep (R1647). In one facing the two are s and 1/s, the edge the corner, the
+  which the sign of a − b. No weight, angle, total or π is used. Adding and scaling compose a relation with itself one
+  to one (2s; s² on shares) and leave nothing: for a composition that can be repeated and run backwards, reaching both
+  ends, a proper total, a member other than home that composes with itself to home, and a two-to-one self-composition
+  are one fact (classical: the line and the circle). So a pair is left exactly where the weight's integral is proper.
+  The weight says what becomes of the pair: under the Cauchy each of the two carries exactly half at every slope
+  (f(s)/|T′(s)| = f(T(s))/2), the stage is the same after, the which fair and independent of it (OBP, CBU); other
+  weights the exchange keeps give a fair first which and a changed stage, others lean. On the closed sweep (the double
+  vantage's, both facings) no continuous choice of one exists; in one facing the near-field inverse does and reaches
+  only the near field. A relation composed K times lands K on one, the K that land on home the slot edges (Z/K, CBU run
+  6), and only whole K respect the composition, where adding and scaling take any factor. Checked in exact fractions on
+  1,960 slopes as pairs, for the note, no script kept. What it comes to: the weight forces nothing; the composition
+  whose weight the Cauchy is leaves the pair, one premise with two consequences, the heat and the pair; which of the
+  two is kept, and that anything keeps it, are not the composition's (R1664, R1669); no number the classical account
+  lacks (R1698). Every piece classical (R1650); the reading, with adding and scaling beside it, is the series' and was
+  not searched for (R1619). *Reads and Writes* not changed: whether it goes to Part I is Tom's to say (R1683). The
+  first form offered to Tom, a plan with exact checks under a new code, was not written: R1698, merged the same day
+  from another session, stops runs whose kills only a script could fail, and OBP already had the handover two to one.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
