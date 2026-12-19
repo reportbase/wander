@@ -106,3 +106,94 @@ For each shape and K:
 - d_PRW and d_PW with their bands.
 
 ## Runs
+
+### Run 1 (19 Dec 2026, Tom: "yes", to running TRV once and then stopping the series)
+
+**What ran.**
+- `node runs/trv/trv.mjs band` ran the band first: 3,840 browses (shapes P, RW and W, 4 K, 320 fresh streams) in
+  731 s. Its output is `runs/trv/run1-band.txt`, with rows in `run1-band.json`.
+- `node runs/trv/trv.mjs test` then ran the code checks and the forty test streams: 960 browses in 163 s. Its output is
+  `runs/trv/run1.txt`, with rows in `run1.json`.
+- The sha256 values are in `run1-sha256.txt`.
+
+**Verdict.** T0 and T2 held. T1 (TVC), T3 (TVE) and T4 (TVG) were killed.
+
+| shape | K | acts at the floor, median [range] | travel (log₁₀ pivot range, start thumbs), median [range] | median log₁₀ thumb |
+| --- | --- | --- | --- | --- |
+| W | 16 | 1,680 [1,389–1,988] | −0.04 [−1.01 to 2.52] | −6.00 |
+| W | 32 | 1,830 [1,449–1,960] | 0.06 [−1.31 to 1.18] | −6.00 |
+| W | 64 | 1,935 [1,547–1,990] | 0.05 [−1.61 to 2.48] | −6.00 |
+| W | 128 | 1,916 [1,732–1,990] | 0.16 [−1.30 to 2.44] | −6.00 |
+| P | 16 | 518 [163–952] | 1.01 [−0.45 to 5.28] | −5.38 |
+| P | 32 | 118 [8–1,720] | 1.24 [−1.17 to 5.65] | −3.43 |
+| P | 64 | 61 [0–816] | 1.35 [−0.72 to 6.14] | −2.52 |
+| P | 128 | 35 [0–1,104] | 1.27 [−0.67 to 6.15] | −2.29 |
+| RW | 16 | 18 [2–37] | 0.69 [−0.58 to 2.04] | −2.57 |
+| RW | 32 | 0 [0–7] | 0.64 [−0.44 to 2.66] | −1.81 |
+| RW | 64 | 0 [0–5] | 1.08 [−0.44 to 2.63] | −1.65 |
+| RW | 128 | 0 [0–1] | 1.19 [−0.57 to 3.64] | −1.67 |
+| PW | 16 | 530 [417–791] | 0.14 [−0.66 to 2.16] | −5.40 |
+| PW | 32 | 234 [160–353] | 0.33 [−0.64 to 1.63] | −4.31 |
+| PW | 64 | 143 [51–257] | 0.72 [−0.59 to 2.33] | −3.66 |
+| PW | 128 | 117 [61–195] | 0.69 [−0.64 to 3.36] | −3.50 |
+| R | 16 | 11 [0–1,991] | 3.47 [1.01 to 6.15] | 1.12 |
+| R | 32 | 0 [0–1,993] | 3.48 [1.31 to 5.71] | 1.97 |
+| R | 64 | 0 [0–1,993] | 4.30 [1.61 to 5.71] | 2.75 |
+| R | 128 | 0 [0–1,994] | 4.44 [1.91 to 5.71] | 2.91 |
+
+| K | d_PRW on the test streams | its band b | d_PW | its band b |
+| --- | --- | --- | --- | --- |
+| 16 | 0.32 | 0.26 | 1.05 | 0.28 |
+| 32 | 0.60 | 1.50 | 1.18 | 1.53 |
+| 64 | 0.27 | 2.34 | 1.29 | 2.15 |
+| 128 | 0.08 | 2.20 | 1.12 | 2.26 |
+
+**The predictions, one by one.**
+- **T0 held.** The code is right:
+  - the routes kept the same slot in every balance write;
+  - the worst quarter span after a write was 4.4·10⁻¹⁶, relative;
+  - P run with KSW run 5's own mark reproduced its acts at the floor in 160 of 160 browses;
+  - the shaped closed form, all A_m = 1, equalled the page's to the bit on 10,000 of 10,000 spans.
+- **T1 killed (TVC), at one K.** On W the written browse rests at the floor in a median of 1,830 to 1,935 acts at
+  K = 32 to 128, but only 1,680 at K = 16. Its median thumb is the floor itself at every K. White paint holds the browse
+  as whitened LIGO power did, except at K = 16, where it rests a little less than predicted.
+- **T2 held.** On RW the written browse rests at the floor in a median of 0 to 18 acts, far under half W's. Paint with
+  its structure in a band frees the browse from the floor, as unwhitened LIGO power did.
+- **T3 killed (TVE).** P travels farther than RW beyond the band only at K = 16 (0.32 against 0.26). At K = 32 to 128,
+  d_PRW is 0.08 to 0.60 against bands of 1.5 to 2.3.
+- **T4 killed (TVG).** P travels farther than W by 1.05 to 1.29 in log₁₀ (eleven to nineteen times) at every K. That
+  exceeds the band at K = 16 (0.28) but not at K = 32 to 128 (1.5 to 2.3).
+
+**Why the bands at K ≥ 32 are wide.** P's travel has a heavy tail.
+- Of P's 160 browses (40 streams × 4 K), 48 range past 1,000 start thumbs. Only 1 of RW's does, and none of W's.
+- A set of forty fresh streams can therefore have a median of 0.6 or of 4.1. The band, sized as planned from the
+  spread of eight set medians, is wider than the differences the medians show.
+- The plan's statistic, a median, misses the tail where P and the others differ most. That is recorded, not counted:
+  the verdicts stand as planned.
+
+**Reported, not predicted: R, red at every scale, travels farthest.**
+- Median travel is 3.5 to 4.4 in log₁₀, 3,000 to 28,000 start thumbs, and 85 of its 160 browses range past 1,000.
+- Its median thumb is 10 to 800 start thumbs. Most of its browses rest at the floor almost never, but a few rest there
+  in nearly every act (up to 1,994 of 2,000).
+- PW (the page's below the start thumb, white above) travels about as little as RW, 0.1 to 0.7. It rests at the floor
+  in a median of 117 to 530 acts.
+
+**What run 1 shows.**
+- **Where the browse's thumb settles follows where the stream's amplitude lies:**
+
+  | shape | median thumb |
+  | --- | --- |
+  | W, its brightness finest | the floor |
+  | PW | 10⁻⁵·⁴ to 10⁻³·⁵ |
+  | P | 10⁻⁵·⁴ to 10⁻²·³ |
+  | RW, peaked at the start thumb | 10⁻²·⁶ to 10⁻¹·⁷ |
+  | R, brightest at the coarsest scales | 10¹ to 10³ |
+
+  The pivot's range grows with that thumb.
+- **So how far the browse travels is the stream's.** The write frees it from the floor wherever the stream has
+  structure above the finest grain (T2, and PW and R). How far it then goes is set by the scales where the stream is
+  bright.
+- **The reading behind LBR runs 2 to 5 was half right:** travel is the stream's, not the cycle's. Its stronger form,
+  that only a stream with the same amplitude at every scale makes the browse travel, is not shown. A stream red at every
+  scale travels farther than the page's. What the page's stream adds is a heavy tail: some of its browses go far.
+- This ends the browsing series (KSW, LBR, TRV), as planned before the run.

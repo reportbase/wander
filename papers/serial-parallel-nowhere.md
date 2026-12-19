@@ -10591,6 +10591,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **KSC run 8** (19 Dec 2026; Tom: "yes"; `plans/ksc-plan.md` "Run 8 record", `runs/ksc/ksc8.py`, `run8.txt`). Nothing killed, Z1 to Z6 held, every value as predicted to 2·10⁻⁹. Floors as ratios of the thumb keep σ/z within 10⁻³ over zooms 2⁻¹² to 1, the thumb growing about six bits an act (about 6,000 bits by act 1,000); floors as amounts move with z (2⁻¹⁸ cannot settle at 2⁻¹², its floor above the step); the log gear least leftover in few bits, not zoom-free; no call, no root. A keeper with no amount has no size, as the read (R1449, R1635); the price is held in the record (R1628).
 - **Essay 54 updated with KSC run 8** (19 Dec 2026; Tom: "yes"). A section "A floor with no size": the ratio floors keep the leftover at every zoom and pay about six bits of thumb an act, the amount floors do not keep it, the log gear least leftover but not zoom-free; the close and the open questions updated (run 8 took the floor from the play's scale).
 - **KSC run 9 planned** (19 Dec 2026; Tom: "yes", to a run on why the log gear keeps its starting zoom; `plans/ksc-plan.md` "Run 9 plan"). For a gear with no amount a zoom is a move of the start, and run 8's zooms were powers of two, which the adding gears absorb; run 9 runs run 8's seven gears from 64 starts across an octave on run 3's rough play. Predictions W1 to W5: floors whose moves undo each other (amounts, and the log gears) repeat with the play's period exactly and keep their start (range 0.024 to 0.051), bounded record; the ratio floors never repeat, pay about six bits an act, and still keep part of the start (0.0054, 0.019); unfloored, the gear sinks, forgets and is a whole turn off; the identity zoom = start move for gears with no amount, exact at z = 3/4 and 5/7; no call. Values from `runs/ksc/pred9.py` (`pred9.txt`), committed first. Run 8's "same at every zoom" is the power-of-two zooms' (R1631).
+- **TRV run 1, the closed cycle's travel against the stream's spectrum** (19 Dec 2026; Tom: "yes", to planning it after
+  "what have we learned", then "yes" to running it once and stopping the series; no new ruling). Recorded in
+  `plans/trv-plan.md` (predictions committed first) and `runs/trv/trv.mjs`. The page's 25 sines are reshaped: white,
+  the page's, red then white, the page's then white, and red.
+  - **T0 and T2 held.** KSW run 5 was reproduced in 160 of 160 browses, and the shaped paint matched the page's to the
+    bit. Red-then-white paint frees the browse from the floor (median 0 to 18 acts at the floor).
+  - **T1 killed (TVC) at K = 16 only:** white rests a median of 1,680 acts there and 1,830 to 1,935 elsewhere.
+  - **T3 and T4 killed (TVE, TVG):** the page's stream travels farther than red-then-white and white beyond the band
+    only at K = 16. At K ≥ 32 a heavy tail (48 of its 160 browses past 1,000 start thumbs) widens the band past the
+    differences.
+  - **Reported, not predicted:** red at every scale travels farthest, a median of 3,000 to 28,000 start thumbs.
+  - **What it shows.** The browse's thumb settles where the stream's amplitude lies, and its travel follows: travel is
+    the stream's. Equal amplitude at every scale is not needed. The browsing series (KSW, LBR, TRV) ends here.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
