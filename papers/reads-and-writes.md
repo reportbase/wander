@@ -2231,6 +2231,16 @@ three conditions where the read wins are each classical in theory. What would pe
 a
 place where the numbers differ and the data choose, or a derivation measurably simpler (R918); neither has been found.
 
+**The hypothesis's own claims** (R1698; `plans/stock-take-3-dec-2026.md`). Sorted by what could show it false, every
+claim tested so far is an identity of the construction (no call, cost from K alone, the read's balance a count of
+steps, the curvatures), a reproduction (QND to SWN on measured plays, and all above), or a simple model of the cycle
+meeting a laboratory whose own theory does better (DCH, ZNO). The claims the classical account does not make are a
+tick and a physical K, both free numbers: measured orbits bound the tick below 3·10⁻⁷ of Mercury's period and a
+twentieth of a second in the double pulsar (TCK), and nothing names its size. So the read–write cycle stands as a
+complete π-free reformulation, adequate wherever it has been taken, that as stated predicts nothing of its own. It
+becomes testable when the tick is tied to something it names or a thing's K is named before its data; until then
+no run is planned on it.
+
 ---
 
 ## Closing
