@@ -394,3 +394,42 @@ thumbs either side.
 - The best share is located only to the factor of two between the shares tried.
 - The streams spread widely at the quarter (7 to 790 at K = 64), so a median of five places it, not a band.
 - Why a quarter is not explained.
+
+### Run 5: predictions (19 Dec 2026, Tom: "yes, plan and run KSW run 5"; written and committed before the run)
+
+Run 5 asks whether a quarter is the best share, tried against neighbours closer than run 4's factor of two, on streams
+none of runs 1 to 4 used.
+
+**The marks.** As in run 4: [p₁ − c·H₁, p₁ + c·H₁] about the next pivot, covering a share f of the next read, with
+c = tan(πf/2) (the writer's conversion, by the script).
+- The shares are f = 1/6, 1/5, 1/4, 2/7 and 1/3.
+- K = 16, 32, 64 and 128. K = 8 is left out, since no share frees it to half (run 4, KSR).
+- 2,000 acts, the floor at 10⁻⁶, the stream not changing.
+
+**The data.** Forty streams, seeds 5 to 44, by run 1's rule:
+ph = frac(|sin(12.9898 m + 1.7 + 7.31 · seed)| · 43758.5453) · 2π.
+
+**The statistic.** For a share f at a K, d(f) is the mean over the forty streams of (acts at the floor with f) less
+(acts at the floor with a quarter), the same stream paired.
+
+**The band (R1668).** The band is sized from simulated whole samples of the data's size, run before the forty are read.
+- The samples are eight sets of forty fresh streams: seeds 1,000 to 1,319, set k being seeds 1,000 + 40k to 1,039 + 40k.
+- For each K and f, the band b(K, f) is twice the standard deviation of d(f) across the eight sets.
+- The bands are written into this plan and committed before seeds 5 to 44 are run.
+
+**Predictions.**
+- **Z1.** At every K, no share beats the quarter beyond its band: d(f) ≥ −b(K, f) for every f.
+- **Z2.** At K = 64 and 128, the quarter beats 1/6 and 1/3 beyond their bands: d(1/6) > b and d(1/3) > b. This places
+  the best share between 1/6 and 1/3.
+- **Z3.** The routes keep the same slot in every write, and every mark's span is at the level after its write to within
+  10⁻¹².
+
+**Kills.**
+- **KSU** Z1 fails. Some nearby share frees the browse more than a quarter.
+- **KSV** Z2 fails.
+- **KSW** Z3 fails.
+
+**Reported as measured:**
+- every d(f) with its band;
+- the share with the least mean at each K;
+- the mean and the range of acts at the floor.
