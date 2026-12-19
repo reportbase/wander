@@ -1,0 +1,76 @@
+
+=== smooth: |s| from 0.00667445 to 0.0257051; whole turn 27.79304062 rad
+Y1. Z-fixed, H = 1/128, the frame carried step by step
+  Y1 held: K =       2: E = 6.17511 (predicted 6.18)
+  Y1 held: K =       4: E = 5.83466 (predicted 5.83)
+  Y1 held: K =       8: E = 1.08425 (predicted 1.08)
+  Y1 held: K =      16: E = -0.209634 (predicted -0.21)
+  Y1 held: K =      32: E = -0.0508321 (predicted -0.0508)
+  Y1 held: K =      64: E = -0.00874009 (predicted -0.00874)
+  Y1 held: K =     128: E = 0.000453438 (predicted 4.53e-4)
+  Y1 held: K =     256: E = 0.00245505 (predicted 0.00246)
+  Y1 held: K =     512: E = 0.00147355 (predicted 0.00147)
+  Y1 held: K =    1024: E = 0.000605724 (predicted 6.06e-4)
+  Y1 held: K =    2048: E = 0.000309603 (predicted 3.1e-4)
+  Y1 held: K =    4096: E = 7.11583e-5 (predicted 7.12e-5)
+  Y1 held: K =    8192: E = -8.67473e-5 (predicted -8.67e-5)
+  Y1 held: K =   16384: E = -2.99346e-5 (predicted -2.99e-5)
+  Y1 held: K =   32768: E = -2.85628e-5 (predicted -2.86e-5)
+  Y1 held: K =   65536: E = -2.11678e-5 (predicted -2.12e-5)
+  Y1 held: K =  131072: E = -8.66728e-6 (predicted -8.67e-6)
+  Y1 held: K =  262144: E = -2.6215e-6 (predicted -2.62e-6)
+  Y1 held: K =  524288: E = -3.76318e-7 (predicted -3.76e-7)
+  Y1 held: K = 1048576: E = -5.00637e-7 (predicted -5.01e-7)
+  Y6 held: Z-fixed frame against summed kept steps, all K: 5.0e-38 rad
+Y2. the halve gear
+  Y2 held: E at N = 100..1000: -0.0811 -0.3561 -0.8577 -1.617 -2.669 -4.059 -5.84 -8.077 -10.86 -14.28; thumb at most 1006 bits (predicted 1006)
+  Y6 held: halve frame (integers, 506500 bits a part at N = 1000) against summed kept steps: 1.01e-38 rad; tie False
+Y3. the reopen gear
+  Y3 held: E at N = 100..1000: -0.007409 -0.01021 -0.01326 -0.01771 -0.0223 -0.02721 -0.03272 -0.03978 -0.04893 -0.05876; thumb at most 18 bits (predicted 18)
+  Y6 held: reopen frame (integers, 14956 bits a part at N = 1000) against summed kept steps: 2.94e-39 rad; tie False
+Y4. the floor gear
+  Y4 held: E at N = 100..1000: -0.007409 -0.01021 -0.01326 -0.01771 -0.0223 -0.02721 -0.03272 -0.03978 -0.04893 -0.05876; thumb at most 18 bits (predicted 18)
+  Y6 held: floor frame (integers, 14956 bits a part at N = 1000) against summed kept steps: 2.94e-39 rad; tie False
+  calls in the gears: none (a comparison of two fractions and a dyadic move each act)
+Y5. what the whole costs
+  Y5 held: exact record 33971 bits (33971 counting the second part), steps listed 33743 bits (predicted (33971, 33743))
+
+=== rough: |s| from 0.00133318 to 0.00666556; whole turn 7.998638477 rad
+Y1. Z-fixed, H = 1/128, the frame carried step by step
+  Y1 held: K =       2: E = -1.52657 (predicted -1.53)
+  Y1 held: K =       4: E = -1.22454 (predicted -1.22)
+  Y1 held: K =       8: E = -0.817709 (predicted -0.818)
+  Y1 held: K =      16: E = 0.240955 (predicted 0.241)
+  Y1 held: K =      32: E = 0.0959649 (predicted 0.096)
+  Y1 held: K =      64: E = -0.168052 (predicted -0.168)
+  Y1 held: K =     128: E = -0.0365267 (predicted -0.0365)
+  Y1 held: K =     256: E = 0.0295969 (predicted 0.0296)
+  Y1 held: K =     512: E = 0.0211688 (predicted 0.0212)
+  Y1 held: K =    1024: E = 0.00463906 (predicted 0.00464)
+  Y1 held: K =    2048: E = -0.00362009 (predicted -0.00362)
+  Y1 held: K =    4096: E = -0.00257439 (predicted -0.00257)
+  Y1 held: K =    8192: E = -0.000509587 (predicted -5.1e-4)
+  Y1 held: K =   16384: E = -0.000247921 (predicted -2.48e-4)
+  Y1 held: K =   32768: E = -0.000378761 (predicted -3.79e-4)
+  Y1 held: K =   65536: E = -0.000120638 (predicted -1.21e-4)
+  Y1 held: K =  131072: E = 8.42496e-6 (predicted 8.42e-6)
+  Y1 held: K =  262144: E = -5.61067e-5 (predicted -5.61e-5)
+  Y1 held: K =  524288: E = -2.38409e-5 (predicted -2.38e-5)
+  Y1 held: K = 1048576: E = -7.70797e-6 (predicted -7.71e-6)
+  Y6 held: Z-fixed frame against summed kept steps, all K: 2.04e-38 rad
+Y2. the halve gear
+  Y2 held: E at N = 100..1000: -0.00518 1.061 1.061 2.128 2.128 3.194 3.194 4.261 4.261 5.327; thumb at most 1006 bits (predicted 1006)
+  Y6 held: halve frame (integers, 506500 bits a part at N = 1000) against summed kept steps: 2.63e-38 rad; tie False
+Y3. the reopen gear
+  Y3 held: E at N = 100..1000: -0.004178 1.062 1.062 2.129 2.129 3.195 3.195 4.262 4.262 5.328; thumb at most 202 bits (predicted 202)
+  Y6 held: reopen frame (integers, 120993 bits a part at N = 1000) against summed kept steps: 4.59e-39 rad; tie False
+Y4. the floor gear
+  Y4 KILLED: E at N = 100..1000: -0.004178 0.4078 -0.004171 0.4079 -0.004165 0.4079 -0.004159 0.4079 -0.004152 0.4079; thumb at most 24 bits (predicted 24)
+  Y6 held: floor frame (integers, 22867 bits a part at N = 1000) against summed kept steps: 1.47e-39 rad; tie False
+  calls in the gears: none (a comparison of two fractions and a dyadic move each act)
+Y5. what the whole costs
+  Y5 held: exact record 16288 bits (16288 counting the second part), steps listed 15500 bits (predicted (16288, 15500))
+
+calls in Z-fixed (2 plays x 20 K x 1,000 steps): {'atan': 40000, 'tan': 40000}
+
+Verdicts: Y1 held (40/40); Y6 held (8/8); Y2 held (2/2); Y3 held (2/2); Y4 KILLED (1/2); Y5 held (2/2)

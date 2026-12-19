@@ -10340,6 +10340,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     when free. The predicted half for a free write needs a pick next to home, which is rare.
   - **A look, not a result.** A write darkens one slot's share of what is read, so as K grows the near field stays
     bright. The clamp worsens this by about a third, but does not make it.
+- **KSC run 3** (19 Dec 2026; Tom: "yes, run ksc run 3"): `runs/ksc/ksc3.py`, `run3.txt`. Y4 killed on one value: the
+  rough play's fifth error is −0.0041649, written in the plan as −0.00417 (a 4-figure scratch value rounded again), 5·10⁻⁶
+  outside its band; the kill stands, a fault in the prediction's writing, Y4's shape and sizes as predicted. Held: Y1
+  (40/40), Y2, Y3, Y5, Y6 (8/8). The count loses its shortcut on a varying step; the halving gear fails; re-opening
+  follows a smooth change, not a jump; a floor bounds a jump's lag at 0.41 rad, thumb ≤ 24 bits. Not predicted: under the
+  re-opening gear the smooth play's exact frame (14,956 bits) is under half the exact record (33,971); the floored frame
+  on the rough play costs more (22,867 against 16,288). Rule kept for later plans: predictions written from full precision,
+  never from a rounded print. Reading: following a moving step takes memory in the gear (R1628), and the floor trades
+  precision for the power to follow.
+- **Essay 52** (19 Dec 2026; Tom: "write an essay on what ksc taught"): `papers/essays/52-the-gear-and-the-floor.md`,
+  *The gear and the floor: what KSC taught*, KSC runs 1 to 3 with the weight on 2 and 3: the thumb at the step's size,
+  the halving gear as a ratchet, the count's shortcut lost to a moving step, the re-opening gear stranded by a jump, the
+  floor trading precision for following (R1628, R1639, R1661); run 3's kill owned. Card `#e52`, README row 52.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
