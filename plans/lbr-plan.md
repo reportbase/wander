@@ -446,3 +446,85 @@ Arm E is not run again.
 **Reported as measured:** for each floor, K and detector, run 3's rows: the acts at the floor with and without the
 writes, the half-decades, the pivot range, the windows visited, and `found` for the balance and the random browses
 (median and the 19th of twenty), with which places were found and when.
+
+### Run 4 (19 Dec 2026)
+
+`node runs/lbr/lbr4.mjs` is run 3's script, arm U only, with the floor at 1/512, 1/64 and 1/8 s (marked RUN 4). It ran
+528 browses of 2,000 acts in 16 s. The output is `runs/lbr/run4.txt`, with every row in `run4.json`; the sha256 values
+are in `run4-sha256.txt`.
+
+**Verdict.** G0 and G1 held. G2 (LBX), G3 (LBY), G4 (LBZ) and G5 (LCA) were killed.
+
+| floor | detector | K | acts at the floor, unwritten | written | pivot range (s) | windows visited | balance found | random found, median and 19th of 20 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1/512 s | H1 | 16 | 1,995 | 795 | 1.19 | 5 | 0 | 0, 0 |
+| 1/512 s | H1 | 32 | 1,997 | 771 | 2.21 | 12 | 0 | 0, 0 |
+| 1/512 s | H1 | 64 | 1,997 | 930 | 2.18 | 13 | 0 | 0, 0 |
+| 1/512 s | H1 | 128 | 1,997 | 744 | 2.18 | 15 | 0 | 0, 0 |
+| 1/512 s | L1 | 16 | 1,996 | 639 | 2.05 | 5 | 0 | 0, 0 |
+| 1/512 s | L1 | 32 | 1,996 | 763 | 2.03 | 7 | 0 | 0, 0 |
+| 1/512 s | L1 | 64 | 1,997 | 702 | 13.50 | 13 | 1 (the 10th, at act 4) | 0, 0 |
+| 1/512 s | L1 | 128 | 1,997 | 768 | 2.09 | 5 | 0 | 0, 0 |
+| 1/64 s | H1 | 16 | 1,997 | 1,785 | 1.56 | 8 | 0 | 0, 0 |
+| 1/64 s | H1 | 32 | 1,997 | 1,691 | 2.23 | 14 | 0 | 0, 0 |
+| 1/64 s | H1 | 64 | 1,997 | 1,492 | 194.16 | 41 | 5 (the 1st, 3rd, 6th, 8th and 10th, at acts 830 to 1,659) | 0, 0 |
+| 1/64 s | H1 | 128 | 1,998 | 1,617 | 25.37 | 17 | 0 | 0, 0 |
+| 1/64 s | L1 | 16 | 1,996 | 1,438 | 2.10 | 5 | 0 | 0, 0 |
+| 1/64 s | L1 | 32 | 1,998 | 1,373 | 2.09 | 8 | 0 | 0, 0 |
+| 1/64 s | L1 | 64 | 1,998 | 1,277 | 13.52 | 13 | 1 (the 10th, at act 4) | 0, 0 |
+| 1/64 s | L1 | 128 | 1,997 | 1,243 | 2.09 | 7 | 0 | 0, 0 |
+| 1/8 s | H1 | 16 | 1,999 | 1,995 | 1.14 | 0 | 0 | 0, 0 |
+| 1/8 s | H1 | 32 | 1,998 | 1,990 | 4.72 | 0 | 0 | 0, 0 |
+| 1/8 s | H1 | 64 | 1,999 | 1,996 | 1.55 | 0 | 0 | 0, 0 |
+| 1/8 s | H1 | 128 | 1,999 | 1,960 | 1.13 | 0 | 0 | 0, 0 |
+| 1/8 s | L1 | 16 | 1,998 | 1,864 | 1.96 | 0 | 0 | 0, 0 |
+| 1/8 s | L1 | 32 | 1,999 | 1,817 | 2.04 | 0 | 0 | 0, 0 |
+| 1/8 s | L1 | 64 | 1,999 | 1,666 | 13.47 | 0 | 0 | 0, 0 |
+| 1/8 s | L1 | 128 | 1,999 | 1,811 | 1.96 | 0 | 0 | 0, 0 |
+
+The written balance's pivot range, as the median over K:
+
+| detector | floor 1/512 s | 1/64 s | 1/8 s |
+| --- | --- | --- | --- |
+| H1 | 2.18 s | 13.80 s | 1.35 s |
+| L1 | 2.07 s | 2.10 s | 2.00 s |
+
+**The predictions, one by one.**
+- **G0 held.** At every floor, the routes kept the same slot in every balance write. The worst quarter span after a
+  write was 1.8·10⁻¹⁵, relative.
+- **G1 held.** Unwritten at the 1/8-s floor, 1,998 to 1,999 acts rest at the floor.
+- **G2 killed (LBX).** At the 1/8-s floor the written browse rests at the floor in 1,666 to 1,996 acts, and its pivots
+  range over only 1.1 to 4.7 s (13.5 s for L1 at K = 64). Held at the paint's scale, it moves less, not more.
+- **G3 killed (LBY).** The range does not grow with the floor.
+  - In H1 the median rises from 2.2 s at 1/512 s to 13.8 s at 1/64 s, then falls to 1.4 s at 1/8 s.
+  - In L1 it is about 2 s at every floor.
+  - The coarser the floor, the more of the written acts rest at it: about 700 of 2,000 at 1/512 s, 1,240 to 1,790 at
+    1/64 s, and 1,666 to 1,996 at 1/8 s.
+- **G4 and G5 killed (LBZ, LCA), as the script measured them.** At the 1/8-s floor no browse found a loud place and no
+  window was visited.
+- **A flaw in the measure, found after the run.**
+  - The script reads the thumb back as `exp(log(H))`, which gives 0.12500000000000003 for 1/8 s.
+  - So at that floor its tests of "thumb at most 1/8 s", for `found` and the windows visited, could never pass.
+  - Run again after the run with those tests allowed 10⁻⁷, as "at the floor" is (a look, not a result), the written
+    balance visited 3 to 10 windows. It found one loud place in eight browses (L1 at K = 64, the 10th at act 4, near
+    the start). The random browses found none (median and 19th of twenty both 0).
+  - G4 and G5 would have been killed the same way. The other floors are unaffected (1/64 s reads back as
+    0.015625000000000007, under 1/8).
+
+**Reported, not predicted.** One browse travelled: H1 at K = 64 with the 1/64-s floor.
+- Its pivots ranged over 194 s, and it visited 41 windows.
+- It found five of the ten loud places (the 1st, 3rd, 6th, 8th and 10th), first at act 830 and last at act 1,659.
+- No other browse at any floor ranged past 26 s. It is one browse of 24 and shows only that travel can happen here, not
+  how often.
+
+**What run 4 shows.** Holding the thumb at the paint's scale does not make the closed cycle travel.
+- The coarser the floor, the more the written browse sits on it.
+- At 1/8 s it rests there almost always and moves 1 to 5 s in 2,000 acts.
+- The quarter's mark at that thumb is ±0.05 s, a fraction of the tenths of a second over which a rise in the ground's
+  motion lasts. The next read's near slots are then still bright, as they were on the page's stream before a write took
+  a quarter (KSW runs 1 to 3).
+
+That is a reading, not shown. With run 3 it leaves open what would make the browse cover the record on this paint:
+- a mark sized to the paint's scale rather than the thumb's;
+- a longer memory (GROW);
+- or nothing within the cycle as the page has it.
