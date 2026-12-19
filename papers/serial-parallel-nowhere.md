@@ -10217,21 +10217,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   extended on reading the text, the text read whole, the picture's reader and its rule, the printed record's 4 of 8,
   the paper's 3.5%, the reading not searched. A reproduction, nothing killed. Card `#e53`, README row. No number of the
   run changed.
+- **Essay 54** (19 Dec 2026; Tom: "Wrote an easy on what kicks taught us"): `papers/essays/54-the-plain-needle.md`, *The plain needle: what KSC taught*, KSC runs 1 to 6 told from a compass needle with both ends painted alike: three keepers (the count the whole, the read a place where the thumb lays it, the gear the following, memory and a floor in the write); the read needs no call (run 4, HOV's route); the arctangent did no work (R1697; runs 5 and 6, the whole turn by the pair handover); run 5's kill, a slope with no sign, as the needle. No number changed; a reproduction (R1598).
 - **ERA plan written** (19 Dec 2026; Tom: "what's next", then "Write ERA plan"; `plans/era-plan.md`; no new rule). The
   code was checked free (ERA stood in SPN only as this test's name, kept since QND). DCH closed with "nothing here says
   whether a record never read is a write" (R1435). ERA asks what happens between the meeting and the write: a pair is
   met by a third party at overlap h, and the third party is then read at K = 2 at a pivot τ from the midline of its two
   states. Worked out beforehand, X1 to X5: the halves the read sorts lie on the arc, at the product of the meeting's
-  half-slope and the pivot's; no later read moves the unsorted pair (the signed sum is h at every pivot); one read tells
-  D·w and gives back max(|c|, h), on the arc only at the midline, the corner pivot or h = 0; a mixed third party is
-  sorted as well as a pure one; a record met again at overlap G gives back less, G multiplying the pivot's c, and nothing
-  once G ≤ h. Measured, M1 to M4, on two e-prints' figure files: Schwindt, Kwiat and Englert 1999 (quant-ph/9908072; one
-  photon, the polarization the third party, pure and mixed) and Ma et al. 2013 (1206.6578; the third party a second
-  photon read far away). S1 to S3 on stated numbers, not blind. Declared: Schwindt's TeX read whole and Ma's captions
-  and results, no figure file opened; scratch arithmetic in floating point, a first form of X4 wrong in a sign and put
-  right before the plan; draw's labs searched, nothing found; no band from a simulation, since the papers give no counts
-  (Schwindt's bands by judgment from its stated scatter, Ma's from its own error bars). A reproduction (R1598) of the
-  theory of which-way marking and erasure (Scully and Drühl 1982; Englert 1996; Englert and Bergou 2000).
+  half-slope and the pivot's; no later read moves the unsorted pair (the signed sum is h at every pivot); one read
+  tells D·w and gives back max(|c|, h), on the arc only at the midline, the corner pivot or h = 0; a mixed third party
+  is sorted as well as a pure one; a record met again at overlap G gives back less, G multiplying the pivot's c, and
+  nothing once G ≤ h. Measured, M1 to M4, on two e-prints' figure files: Schwindt, Kwiat and Englert 1999
+  (quant-ph/9908072; one photon, the polarization the third party, pure and mixed) and Ma et al. 2013 (1206.6578; the
+  third party a second photon read far away). S1 to S3 on stated numbers, not blind. Declared: Schwindt's TeX read
+  whole and Ma's captions and results, no figure file opened; scratch arithmetic in floating point, a first form of X4
+  wrong in a sign and put right before the plan; draw's labs searched, nothing found; no band from a simulation, since
+  the papers give no counts (Schwindt's bands by judgment from its stated scatter, Ma's from its own error bars). A
+  reproduction (R1598) of the theory of which-way marking and erasure (Scully and Drühl 1982; Englert 1996; Englert and
+  Bergou 2000).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

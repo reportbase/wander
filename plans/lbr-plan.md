@@ -223,3 +223,83 @@ candidates:
 - a segment holding a loud event, such as GW150914.
 
 A run 3 would have its own predictions.
+
+### Run 3: predictions (19 Dec 2026, Tom: "Plan LBR run 3"; written and committed before the run)
+
+Run 2 left a reading, not shown: on whitened LIGO power the brightness lives at one sample, so the balance is drawn to the
+brightest nearby sample and stays there. The reading says that a paint with structure at coarse scales draws the browse
+out. Run 3 tests that in two arms.
+- **Arm U** changes the paint and keeps the data: it uses unwhitened power, which has structure at coarse scales.
+- **Arm E** keeps the paint and changes the data: it uses a segment holding a loud event, which has structure only for
+  the event's own fraction of a second.
+
+Everything else is run 2's:
+- the code, the page's own, with run 2's floor at one sample and its grain of 2⁻³⁰;
+- K = 16, 32, 64 and 128, for 2,000 acts;
+- the balance with and without the writes (a quarter);
+- the twenty seeded random browses, with the writes, whose spread is the null's band (R1668);
+- "at the floor", "found" (pivot inside, thumb at most 1/8 s) and the windows visited.
+
+**Arm U: unwhitened power.**
+- **Data.** Run 2's strain: the same files and sha256 values, with 2 s cut at each end as before.
+- **Paint.** Each channel, less its mean, is divided by its IQR, giving u. The paint is e = u² − mean(u²), with no
+  whitening.
+  - GWOSC's strain is dominated below about 10 Hz by ground motion, so u² rises and falls over tenths of a second to
+    seconds. Adjacent samples nearly agree.
+- **Loud places and starts.** The full scan's ten loud places are this paint's ten highest non-overlapping 1/8-s windows,
+  ranked as before. The browse starts as runs 1 and 2 did: pivot T/2, thumb 1 s.
+
+**Arm E: a loud event, whitened.**
+- **Data.** GWOSC open strain, H1 and L1, 4096 Hz, GPS 1126259206 to 1126259718. That is 512 s holding GW150914, whose
+  merger is at GPS 1126259462.42.
+  - The data are fetched by gwpy as before, with each strain's sha256 recorded at the fetch.
+  - The licence is GWOSC's: CC BY 4.0. Cite the LIGO Scientific Collaboration and Virgo Collaboration, and the event's
+    paper (Abbott et al. 2016, Phys. Rev. Lett. 116, 061102).
+- **Paint.** Whitened as runs 1 and 2: gwpy `whiten(fftlength=4, overlap=2)`, 2 s cut at each end, divided by the IQR,
+  e = w² − mean(w²). The record starts at GPS 1126259208, so the merger stands at 254.42 s.
+- **The event.** The event is the span from 254.22 to 254.47 s: the chirp's last 0.2 s and the merger. It is **found** by
+  an act whose pivot lies inside the span with a thumb of at most 1/8 s.
+- **Starts.** The browse starts at six places, the merger ± 0.5 s, ± 4 s and ± 32 s, each with a thumb of 1 s. At each
+  start it runs at every K, on both detectors, and with all twenty random seeds.
+- **Loud places.** The full scan's ten loud places for this segment are reported, with the event's rank among the 4,064
+  windows. Nothing is predicted of them.
+
+**Why the reading predicts what follows.** The tree of beams compares sums of slot means.
+- On whitened power a slot's mean varies as 1/√n with its n samples, so the slots nearest home, a sample or two wide at
+  the floor, decide the tips.
+- On unwhitened power the near slots nearly agree, and the far slots, seconds wide, differ by about the paint's own size,
+  so the far slots decide.
+- GW150914's whitened power stands above the level only over its last few tenths of a second. From 32 s away it adds to
+  a slot holding it less than that slot's own noise. From 0.5 s away the event is in the first read's near field.
+
+**Predictions.**
+- **D0.** In both arms, in every write, the two routes keep the same slot. After every write, the quarter's span is at
+  the level to within 10⁻⁹ · max(1, |v|).
+- **Arm U:**
+  - **D1.** Without the writes, at least 90% of acts rest at the floor, at every K and on both detectors. The balance
+    still climbs to the brightest place it reaches and stays.
+  - **D2.** With the writes, the acts at the floor are at most half the unwritten count, at every K and on both
+    detectors. On run 2's data, this is what run 2 could not do.
+  - **D3.** With the writes, the pivots range over at least 10 s of the record, at every K and on both detectors.
+  - **D4.** With the writes, the balance finds more of the ten loud places than the 19th of the twenty random browses, at
+    every K and on both detectors.
+  - **D5.** With the writes, the balance finds at least one of the ten, at every K and on both detectors.
+- **Arm E:**
+  - **D6.** From 0.5 s away, the event is found by more of the balance's 16 written browses (± 0.5 s, 2 detectors,
+    4 K) than by the 19th of the twenty seeds' counts over the same 16 browses.
+  - **D7.** From 32 s away, none of the balance's 16 written browses (± 32 s, 2 detectors, 4 K) finds the event.
+
+The counts from 4 s away are reported, and nothing is predicted of them.
+
+**Kills.**
+- **LBL** D0 fails. The arm where it fails is void.
+- **LBM** D1 fails.
+- **LBN** D2 fails. Coarse structure does not free the cycle either; the reading of run 2 is wrong.
+- **LBO** D3 fails.
+- **LBP** D4 fails. On a paint that draws it out, the balance finds the loud places no better than chance.
+- **LBQ** D5 fails.
+- **LBT** D6 fails. Near a loud event, the balance finds it no better than chance.
+- **LBS** D7 fails. A loud event draws the browse from 32 s away, which the reading says it cannot.
+
+**Reported as measured:** for every arm, K, detector and start, the same rows as run 2's table. For arm E, also how many
+of each start's browses find the event, for the balance and for each seed.
