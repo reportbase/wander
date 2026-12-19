@@ -10700,6 +10700,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1598 (Jayant's adaptive quantizer, 1973; Kesten 1958; Hampel's MAD). Not run yet.
 - **Stock-take 3** (19 Dec 2026; Tom: "are we making progress on the read write hypothesis", then "yes" to a page sorting every claim; `plans/stock-take-3-dec-2026.md`; no new rule). The claims sorted by what could show them false: identities (no call, cost from K, SWN's balance as a count, CRV's curvatures, KSC's zoom identity), which only an error can fail; reproductions (SWN, QND, ERA, SFT, HND, DCH, ZNO, THP, EUC, CRV and the earlier wins), adequacy, never rightness (R1652); measured kills (DCH K2, K3, H2; ZNO D2; ERA M1d), each the plan's simple model against a laboratory the paper's own theory explains; and the claims the classical account does not make (a tick, a physical K, whether a decay is written), each a free number or a reading (TCK: "Neither is a prediction of the hypothesis, which fixes no h and no aim"). The assessment: as stated, no measurement can refute the hypothesis; the structure closes (R1602) and the framing is adequate (R1598), and runs whose kills only a script could fail add little. Three ways on, Tom's to choose: tie the tick to something the hypothesis names, name a K in advance (R1659), or accept the reformulation and turn to the papers, the last recommended unless a tie is in view.
 - **R1698 recorded** (19 Dec 2026; Tom: "proceed with your recommendation"): the stock-take's third way taken. *Reads and Writes* §16 ("The hypothesis's own claims"), the physics paper §13.5, the stock-take's "The ruling", CLAUDE.md's standing rules and `docs/files.md`.
+- **APR run 1, the cycle at K = 4** (19 Dec 2026; Tom: "yes"; `plans/apr-plan.md`, `runs/apr/run1.txt`). KAP not
+  killed; P1 to P9 held on LIGO slopes, KiDS slopes and LIGO amplitudes, 177 checks of 177. One read in the stage's
+  four slots, a two-bit write and the next read laid from it held the median and the spread (the median absolute
+  deviation of ln x) at every width, ¼× to 16×: the spread's relative error 0.153 to 0.169, flat, at 1.23 to 1.39 times
+  the double vantage's running mean deviation; the location tied (0.95 to 1.06). Ten decades of scale were recovered
+  in 88 to 96 cycles against BTL's 1-bit loop's 479 to 491 and the log filter's 132 to 138: the second bit (near or far)
+  lifts the slew limit. The record of kept slots was even on the slopes and carried the amplitudes' skew (0.286, 0.217,
+  0.283, 0.214) with both bits even. No transcendental call and no root a cycle; the counter within −57 to 84. A
+  reproduction under R1598 (Jayant's adaptive quantizer, 1973).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

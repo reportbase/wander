@@ -1,0 +1,1613 @@
+{
+ "results": {
+  "LIGO slopes": {
+   "N": 2080768,
+   "m": 0.998327550329279,
+   "D0": 0.8848690942595697,
+   "M0": -0.0023517047325301577,
+   "A0": 1.1696599551736295,
+   "counts": {
+    "cycle": [
+     0,
+     0,
+     2.0
+    ],
+    "agree": true,
+    "dhv": [
+     1.0001,
+     0
+    ]
+   },
+   "shuffled": {
+    "A": {
+     "steady": {
+      "1": {
+       "cycle": 0.15563167833468414,
+       "dhv": 0.11822109704192275,
+       "ratio": 1.3164458986495033,
+       "cycleloc": 0.2114161889282906,
+       "dhvloc": 0.20407849870364836,
+       "locratio": 1.0359552342419847
+      },
+      "4": {
+       "cycle": 0.1598726554017494,
+       "dhv": 0.12021979916967379,
+       "ratio": 1.3298363206888328,
+       "cycleloc": 0.8423538397412428,
+       "dhvloc": 0.8474021497612306,
+       "locratio": 0.9940426041857336
+      },
+      "16": {
+       "cycle": 0.15985781932360058,
+       "dhv": 0.11781166667692532,
+       "ratio": 1.3568929447537512,
+       "cycleloc": 3.4200749764632206,
+       "dhvloc": 3.367941652882045,
+       "locratio": 1.0154792834776587
+      },
+      "0.25": {
+       "cycle": 0.15711822037439416,
+       "dhv": 0.12227061536462346,
+       "ratio": 1.2850039226992649,
+       "cycleloc": 0.05084043232175738,
+       "dhvloc": 0.04853293875313604,
+       "locratio": 1.0475448968865964
+      }
+     },
+     "kept": {
+      "1": [
+       0.24838888888888888,
+       0.25116666666666665,
+       0.24872222222222223,
+       0.25172222222222224
+      ],
+      "4": [
+       0.25016666666666665,
+       0.24966666666666668,
+       0.24958333333333332,
+       0.2505833333333333
+      ],
+      "16": [
+       0.25675,
+       0.24375,
+       0.25566666666666665,
+       0.24383333333333335
+      ],
+      "0.25": [
+       0.25025,
+       0.24975,
+       0.24975,
+       0.25025
+      ]
+     },
+     "recovery": {
+      "to 4": [
+       61.0,
+       44.5
+      ],
+      "1 from 4": [
+       51.0,
+       73.5
+      ],
+      "to 16": [
+       92.0,
+       62.0
+      ],
+      "1 from 16": [
+       86.0,
+       121.0
+      ],
+      "to 0.25": [
+       43.0,
+       67.5
+      ],
+      "1 from 0.25": [
+       66.0,
+       31.0
+      ]
+     },
+     "z": [
+      -47,
+      82
+     ]
+    },
+    "B": {
+     "steady": {
+      "cycle": 0.21087104865522446,
+      "onebit": 0.20635865030355144,
+      "logf": 0.20374780356428782
+     },
+     "recovery": {
+      "1": [
+       53.5,
+       77.5,
+       76.5
+      ],
+      "5": [
+       78.5,
+       262.0,
+       118.0
+      ],
+      "10": [
+       92.5,
+       491.0,
+       132.5
+      ]
+     },
+     "z": [
+      -16,
+      61
+     ]
+    }
+   },
+   "time order": {
+    "A": {
+     "steady": {
+      "1": {
+       "cycle": 0.16336472281955275,
+       "dhv": 0.11936136583430311,
+       "ratio": 1.3686566141203083,
+       "cycleloc": 0.21889481889404516,
+       "dhvloc": 0.21086107287091033,
+       "locratio": 1.0380997114059698
+      },
+      "4": {
+       "cycle": 0.16572519932032997,
+       "dhv": 0.1179702069072717,
+       "ratio": 1.404805532388319,
+       "cycleloc": 0.8079345620575203,
+       "dhvloc": 0.7648636941331951,
+       "locratio": 1.056311821641811
+      },
+      "16": {
+       "cycle": 0.15673293148482684,
+       "dhv": 0.12273511989745291,
+       "ratio": 1.2770014940774868,
+       "cycleloc": 3.391858798489827,
+       "dhvloc": 3.4938349425918056,
+       "locratio": 0.9708125467351557
+      },
+      "0.25": {
+       "cycle": 0.16686550011161344,
+       "dhv": 0.12221292901140803,
+       "ratio": 1.3653669989043247,
+       "cycleloc": 0.05450324951462565,
+       "dhvloc": 0.051058000847136395,
+       "locratio": 1.0674771555941656
+      }
+     },
+     "kept": {
+      "1": [
+       0.249,
+       0.2513611111111111,
+       0.24863888888888888,
+       0.251
+      ],
+      "4": [
+       0.25166666666666665,
+       0.24908333333333332,
+       0.2509166666666667,
+       0.24833333333333332
+      ],
+      "16": [
+       0.24975,
+       0.25116666666666665,
+       0.24983333333333332,
+       0.24925
+      ],
+      "0.25": [
+       0.24908333333333332,
+       0.2509166666666667,
+       0.24925,
+       0.25075
+      ]
+     },
+     "recovery": {
+      "to 4": [
+       62.0,
+       44.5
+      ],
+      "1 from 4": [
+       57.0,
+       77.5
+      ],
+      "to 16": [
+       101.0,
+       36.5
+      ],
+      "1 from 16": [
+       82.0,
+       113.5
+      ],
+      "to 0.25": [
+       45.0,
+       75.0
+      ],
+      "1 from 0.25": [
+       46.0,
+       39.0
+      ]
+     },
+     "z": [
+      -50,
+      84
+     ]
+    },
+    "B": {
+     "steady": {
+      "cycle": 0.21635801517515493,
+      "onebit": 0.21264869163316882,
+      "logf": 0.2089765895155115
+     },
+     "recovery": {
+      "1": [
+       63.0,
+       93.5,
+       68.0
+      ],
+      "5": [
+       80.0,
+       264.0,
+       133.0
+      ],
+      "10": [
+       85.5,
+       488.0,
+       132.5
+      ]
+     },
+     "z": [
+      -16,
+      62
+     ]
+    }
+   }
+  },
+  "LIGO |H|": {
+   "N": 2080768,
+   "m": 0.5000262505908921,
+   "D0": 0.6144361307290769,
+   "M0": -0.9308645873021886,
+   "A0": 0.8365593965235125,
+   "counts": {
+    "cycle": [
+     0,
+     0,
+     2.0
+    ],
+    "agree": true,
+    "dhv": [
+     1.0001,
+     0
+    ]
+   },
+   "shuffled": {
+    "A": {
+     "steady": {
+      "1": {
+       "cycle": 0.16236738776607992,
+       "dhv": 0.12527117888365213,
+       "ratio": 1.2961272434171116,
+       "cycleloc": 0.154336324986134,
+       "dhvloc": 0.14505639435360493,
+       "locratio": 1.0639746401658607
+      },
+      "4": {
+       "cycle": 0.15755472015023347,
+       "dhv": 0.1282382318502815,
+       "ratio": 1.2286095798184355,
+       "cycleloc": 0.5551963309558853,
+       "dhvloc": 0.5818542976842012,
+       "locratio": 0.9541844636459412
+      },
+      "16": {
+       "cycle": 0.16909930986916677,
+       "dhv": 0.12993940035612872,
+       "ratio": 1.3013705573960734,
+       "cycleloc": 2.4609305895776474,
+       "dhvloc": 2.4556554341602643,
+       "locratio": 1.002148165961723
+      },
+      "0.25": {
+       "cycle": 0.15314541776429522,
+       "dhv": 0.12424356114858034,
+       "ratio": 1.2326225709286596,
+       "cycleloc": 0.03434744670303812,
+       "dhvloc": 0.03386191785901597,
+       "locratio": 1.0143384921682124
+      }
+     },
+     "kept": {
+      "1": [
+       0.2857777777777778,
+       0.21725,
+       0.2826111111111111,
+       0.2143611111111111
+      ],
+      "4": [
+       0.28833333333333333,
+       0.21616666666666667,
+       0.28391666666666665,
+       0.21158333333333335
+      ],
+      "16": [
+       0.29083333333333333,
+       0.213,
+       0.28608333333333336,
+       0.21008333333333334
+      ],
+      "0.25": [
+       0.2841666666666667,
+       0.22008333333333333,
+       0.27925,
+       0.2165
+      ]
+     },
+     "recovery": {
+      "to 4": [
+       62.0,
+       48.5
+      ],
+      "1 from 4": [
+       44.0,
+       76.0
+      ],
+      "to 16": [
+       109.0,
+       46.5
+      ],
+      "1 from 16": [
+       85.0,
+       123.0
+      ],
+      "to 0.25": [
+       51.0,
+       69.0
+      ],
+      "1 from 0.25": [
+       54.0,
+       34.0
+      ]
+     },
+     "z": [
+      -57,
+      74
+     ]
+    },
+    "B": {
+     "steady": {
+      "cycle": 0.14918372265395044,
+      "onebit": 0.1746379988083481,
+      "logf": 0.14464254788813297
+     },
+     "recovery": {
+      "1": [
+       51.0,
+       59.5,
+       68.5
+      ],
+      "5": [
+       81.5,
+       242.0,
+       115.5
+      ],
+      "10": [
+       96.5,
+       479.0,
+       138.0
+      ]
+     },
+     "z": [
+      -24,
+      62
+     ]
+    }
+   }
+  },
+  "KiDS slopes": {
+   "N": 597661,
+   "m": 1.0018790807399935,
+   "D0": 0.8799892902450037,
+   "M0": 0.0066786427726959864,
+   "A0": 1.1684018512508376,
+   "counts": {
+    "cycle": [
+     0,
+     0,
+     2.0
+    ],
+    "agree": true,
+    "dhv": [
+     1.0001,
+     0
+    ]
+   },
+   "shuffled": {
+    "A": {
+     "steady": {
+      "1": {
+       "cycle": 0.16035555661601747,
+       "dhv": 0.1188397503656321,
+       "ratio": 1.3493427588214755,
+       "cycleloc": 0.2035155454092853,
+       "dhvloc": 0.20401677772814758,
+       "locratio": 0.9975431808871612
+      },
+      "4": {
+       "cycle": 0.1569375916335782,
+       "dhv": 0.12330813896627689,
+       "ratio": 1.2727269501366696,
+       "cycleloc": 0.844665937685956,
+       "dhvloc": 0.8365659086119821,
+       "locratio": 1.0096824756909033
+      },
+      "16": {
+       "cycle": 0.16201891828398057,
+       "dhv": 0.12050830840279828,
+       "ratio": 1.3444626385629226,
+       "cycleloc": 3.3847713680208753,
+       "dhvloc": 3.345233905544264,
+       "locratio": 1.0118190427315361
+      },
+      "0.25": {
+       "cycle": 0.16343596697321497,
+       "dhv": 0.11755872723538338,
+       "ratio": 1.3902495443487861,
+       "cycleloc": 0.05071624054805447,
+       "dhvloc": 0.05023717624687302,
+       "locratio": 1.0095360515254133
+      }
+     },
+     "kept": {
+      "1": [
+       0.25069444444444444,
+       0.24986111111111112,
+       0.25030555555555556,
+       0.24913888888888888
+      ],
+      "4": [
+       0.25016666666666665,
+       0.25033333333333335,
+       0.24991666666666668,
+       0.24958333333333332
+      ],
+      "16": [
+       0.24925,
+       0.25025,
+       0.2509166666666667,
+       0.24958333333333332
+      ],
+      "0.25": [
+       0.24816666666666667,
+       0.25233333333333335,
+       0.24916666666666668,
+       0.25033333333333335
+      ]
+     },
+     "recovery": {
+      "to 4": [
+       65.0,
+       37.5
+      ],
+      "1 from 4": [
+       51.0,
+       59.0
+      ],
+      "to 16": [
+       99.0,
+       45.5
+      ],
+      "1 from 16": [
+       91.0,
+       117.0
+      ],
+      "to 0.25": [
+       63.0,
+       71.0
+      ],
+      "1 from 0.25": [
+       62.0,
+       40.0
+      ]
+     },
+     "z": [
+      -51,
+      82
+     ]
+    },
+    "B": {
+     "steady": {
+      "cycle": 0.20754181708550504,
+      "onebit": 0.20413975033728507,
+      "logf": 0.20559767095940631
+     },
+     "recovery": {
+      "1": [
+       60.5,
+       92.0,
+       68.5
+      ],
+      "5": [
+       81.0,
+       263.0,
+       114.5
+      ],
+      "10": [
+       88.0,
+       489.0,
+       132.0
+      ]
+     },
+     "z": [
+      -17,
+      61
+     ]
+    }
+   }
+  }
+ },
+ "verdicts": [
+  [
+   "P1",
+   "LIGO slopes",
+   "cycle spread, gamma 1",
+   "True"
+  ],
+  [
+   "P2",
+   "LIGO slopes",
+   "dhv spread, gamma 1",
+   "True"
+  ],
+  [
+   "P3",
+   "LIGO slopes",
+   "ratio, gamma 1",
+   "True"
+  ],
+  [
+   "P4",
+   "LIGO slopes",
+   "location ratio, gamma 1",
+   "True"
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 0 share, gamma 1",
+   true
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 1 share, gamma 1",
+   true
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 2 share, gamma 1",
+   true
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 3 share, gamma 1",
+   true
+  ],
+  [
+   "P1",
+   "LIGO slopes",
+   "cycle spread, gamma 4",
+   "True"
+  ],
+  [
+   "P2",
+   "LIGO slopes",
+   "dhv spread, gamma 4",
+   "True"
+  ],
+  [
+   "P3",
+   "LIGO slopes",
+   "ratio, gamma 4",
+   "True"
+  ],
+  [
+   "P4",
+   "LIGO slopes",
+   "location ratio, gamma 4",
+   "True"
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 0 share, gamma 4",
+   true
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 1 share, gamma 4",
+   true
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 2 share, gamma 4",
+   true
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 3 share, gamma 4",
+   true
+  ],
+  [
+   "P1",
+   "LIGO slopes",
+   "cycle spread, gamma 16",
+   "True"
+  ],
+  [
+   "P2",
+   "LIGO slopes",
+   "dhv spread, gamma 16",
+   "True"
+  ],
+  [
+   "P3",
+   "LIGO slopes",
+   "ratio, gamma 16",
+   "True"
+  ],
+  [
+   "P4",
+   "LIGO slopes",
+   "location ratio, gamma 16",
+   "True"
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 0 share, gamma 16",
+   true
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 1 share, gamma 16",
+   true
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 2 share, gamma 16",
+   true
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 3 share, gamma 16",
+   true
+  ],
+  [
+   "P1",
+   "LIGO slopes",
+   "cycle spread, gamma 0.25",
+   "True"
+  ],
+  [
+   "P2",
+   "LIGO slopes",
+   "dhv spread, gamma 0.25",
+   "True"
+  ],
+  [
+   "P3",
+   "LIGO slopes",
+   "ratio, gamma 0.25",
+   "True"
+  ],
+  [
+   "P4",
+   "LIGO slopes",
+   "location ratio, gamma 0.25",
+   "True"
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 0 share, gamma 0.25",
+   true
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 1 share, gamma 0.25",
+   true
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 2 share, gamma 0.25",
+   true
+  ],
+  [
+   "P6",
+   "LIGO slopes",
+   "slot 3 share, gamma 0.25",
+   true
+  ],
+  [
+   "P5",
+   "LIGO slopes",
+   "cycle recovery to 4",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO slopes",
+   "dhv recovery to 4",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO slopes",
+   "cycle recovery 1 from 4",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO slopes",
+   "dhv recovery 1 from 4",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO slopes",
+   "cycle recovery to 16",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO slopes",
+   "dhv recovery to 16",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO slopes",
+   "cycle recovery 1 from 16",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO slopes",
+   "dhv recovery 1 from 16",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO slopes",
+   "cycle recovery to 0.25",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO slopes",
+   "dhv recovery to 0.25",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO slopes",
+   "cycle recovery 1 from 0.25",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO slopes",
+   "dhv recovery 1 from 0.25",
+   "True"
+  ],
+  [
+   "P7",
+   "LIGO slopes",
+   "steady cycle",
+   true
+  ],
+  [
+   "P7",
+   "LIGO slopes",
+   "steady onebit",
+   true
+  ],
+  [
+   "P7",
+   "LIGO slopes",
+   "steady logf",
+   true
+  ],
+  [
+   "P8",
+   "LIGO slopes",
+   "cycle recovery 1 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO slopes",
+   "onebit recovery 1 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO slopes",
+   "logf recovery 1 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO slopes",
+   "cycle recovery 5 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO slopes",
+   "onebit recovery 5 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO slopes",
+   "logf recovery 5 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO slopes",
+   "cycle recovery 10 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO slopes",
+   "onebit recovery 10 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO slopes",
+   "logf recovery 10 decades",
+   "True"
+  ],
+  [
+   "P9",
+   "LIGO slopes",
+   "counter low",
+   true
+  ],
+  [
+   "P9",
+   "LIGO slopes",
+   "counter high",
+   true
+  ],
+  [
+   "P9",
+   "LIGO slopes",
+   "counts",
+   true
+  ],
+  [
+   "P1",
+   "LIGO |H|",
+   "cycle spread, gamma 1",
+   "True"
+  ],
+  [
+   "P2",
+   "LIGO |H|",
+   "dhv spread, gamma 1",
+   "True"
+  ],
+  [
+   "P3",
+   "LIGO |H|",
+   "ratio, gamma 1",
+   "True"
+  ],
+  [
+   "P4",
+   "LIGO |H|",
+   "location ratio, gamma 1",
+   "True"
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 0 share, gamma 1",
+   true
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 1 share, gamma 1",
+   true
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 2 share, gamma 1",
+   true
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 3 share, gamma 1",
+   true
+  ],
+  [
+   "P1",
+   "LIGO |H|",
+   "cycle spread, gamma 4",
+   "True"
+  ],
+  [
+   "P2",
+   "LIGO |H|",
+   "dhv spread, gamma 4",
+   "True"
+  ],
+  [
+   "P3",
+   "LIGO |H|",
+   "ratio, gamma 4",
+   "True"
+  ],
+  [
+   "P4",
+   "LIGO |H|",
+   "location ratio, gamma 4",
+   "True"
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 0 share, gamma 4",
+   true
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 1 share, gamma 4",
+   true
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 2 share, gamma 4",
+   true
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 3 share, gamma 4",
+   true
+  ],
+  [
+   "P1",
+   "LIGO |H|",
+   "cycle spread, gamma 16",
+   "True"
+  ],
+  [
+   "P2",
+   "LIGO |H|",
+   "dhv spread, gamma 16",
+   "True"
+  ],
+  [
+   "P3",
+   "LIGO |H|",
+   "ratio, gamma 16",
+   "True"
+  ],
+  [
+   "P4",
+   "LIGO |H|",
+   "location ratio, gamma 16",
+   "True"
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 0 share, gamma 16",
+   true
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 1 share, gamma 16",
+   true
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 2 share, gamma 16",
+   true
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 3 share, gamma 16",
+   true
+  ],
+  [
+   "P1",
+   "LIGO |H|",
+   "cycle spread, gamma 0.25",
+   "True"
+  ],
+  [
+   "P2",
+   "LIGO |H|",
+   "dhv spread, gamma 0.25",
+   "True"
+  ],
+  [
+   "P3",
+   "LIGO |H|",
+   "ratio, gamma 0.25",
+   "True"
+  ],
+  [
+   "P4",
+   "LIGO |H|",
+   "location ratio, gamma 0.25",
+   "True"
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 0 share, gamma 0.25",
+   true
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 1 share, gamma 0.25",
+   true
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 2 share, gamma 0.25",
+   true
+  ],
+  [
+   "P6",
+   "LIGO |H|",
+   "slot 3 share, gamma 0.25",
+   true
+  ],
+  [
+   "P5",
+   "LIGO |H|",
+   "cycle recovery to 4",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO |H|",
+   "dhv recovery to 4",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO |H|",
+   "cycle recovery 1 from 4",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO |H|",
+   "dhv recovery 1 from 4",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO |H|",
+   "cycle recovery to 16",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO |H|",
+   "dhv recovery to 16",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO |H|",
+   "cycle recovery 1 from 16",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO |H|",
+   "dhv recovery 1 from 16",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO |H|",
+   "cycle recovery to 0.25",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO |H|",
+   "dhv recovery to 0.25",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO |H|",
+   "cycle recovery 1 from 0.25",
+   "True"
+  ],
+  [
+   "P5",
+   "LIGO |H|",
+   "dhv recovery 1 from 0.25",
+   "True"
+  ],
+  [
+   "P7",
+   "LIGO |H|",
+   "steady cycle",
+   true
+  ],
+  [
+   "P7",
+   "LIGO |H|",
+   "steady onebit",
+   true
+  ],
+  [
+   "P7",
+   "LIGO |H|",
+   "steady logf",
+   true
+  ],
+  [
+   "P8",
+   "LIGO |H|",
+   "cycle recovery 1 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO |H|",
+   "onebit recovery 1 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO |H|",
+   "logf recovery 1 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO |H|",
+   "cycle recovery 5 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO |H|",
+   "onebit recovery 5 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO |H|",
+   "logf recovery 5 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO |H|",
+   "cycle recovery 10 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO |H|",
+   "onebit recovery 10 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "LIGO |H|",
+   "logf recovery 10 decades",
+   "True"
+  ],
+  [
+   "P9",
+   "LIGO |H|",
+   "counter low",
+   true
+  ],
+  [
+   "P9",
+   "LIGO |H|",
+   "counter high",
+   true
+  ],
+  [
+   "P9",
+   "LIGO |H|",
+   "counts",
+   true
+  ],
+  [
+   "P1",
+   "KiDS slopes",
+   "cycle spread, gamma 1",
+   "True"
+  ],
+  [
+   "P2",
+   "KiDS slopes",
+   "dhv spread, gamma 1",
+   "True"
+  ],
+  [
+   "P3",
+   "KiDS slopes",
+   "ratio, gamma 1",
+   "True"
+  ],
+  [
+   "P4",
+   "KiDS slopes",
+   "location ratio, gamma 1",
+   "True"
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 0 share, gamma 1",
+   true
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 1 share, gamma 1",
+   true
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 2 share, gamma 1",
+   true
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 3 share, gamma 1",
+   true
+  ],
+  [
+   "P1",
+   "KiDS slopes",
+   "cycle spread, gamma 4",
+   "True"
+  ],
+  [
+   "P2",
+   "KiDS slopes",
+   "dhv spread, gamma 4",
+   "True"
+  ],
+  [
+   "P3",
+   "KiDS slopes",
+   "ratio, gamma 4",
+   "True"
+  ],
+  [
+   "P4",
+   "KiDS slopes",
+   "location ratio, gamma 4",
+   "True"
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 0 share, gamma 4",
+   true
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 1 share, gamma 4",
+   true
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 2 share, gamma 4",
+   true
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 3 share, gamma 4",
+   true
+  ],
+  [
+   "P1",
+   "KiDS slopes",
+   "cycle spread, gamma 16",
+   "True"
+  ],
+  [
+   "P2",
+   "KiDS slopes",
+   "dhv spread, gamma 16",
+   "True"
+  ],
+  [
+   "P3",
+   "KiDS slopes",
+   "ratio, gamma 16",
+   "True"
+  ],
+  [
+   "P4",
+   "KiDS slopes",
+   "location ratio, gamma 16",
+   "True"
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 0 share, gamma 16",
+   true
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 1 share, gamma 16",
+   true
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 2 share, gamma 16",
+   true
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 3 share, gamma 16",
+   true
+  ],
+  [
+   "P1",
+   "KiDS slopes",
+   "cycle spread, gamma 0.25",
+   "True"
+  ],
+  [
+   "P2",
+   "KiDS slopes",
+   "dhv spread, gamma 0.25",
+   "True"
+  ],
+  [
+   "P3",
+   "KiDS slopes",
+   "ratio, gamma 0.25",
+   "True"
+  ],
+  [
+   "P4",
+   "KiDS slopes",
+   "location ratio, gamma 0.25",
+   "True"
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 0 share, gamma 0.25",
+   true
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 1 share, gamma 0.25",
+   true
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 2 share, gamma 0.25",
+   true
+  ],
+  [
+   "P6",
+   "KiDS slopes",
+   "slot 3 share, gamma 0.25",
+   true
+  ],
+  [
+   "P5",
+   "KiDS slopes",
+   "cycle recovery to 4",
+   "True"
+  ],
+  [
+   "P5",
+   "KiDS slopes",
+   "dhv recovery to 4",
+   "True"
+  ],
+  [
+   "P5",
+   "KiDS slopes",
+   "cycle recovery 1 from 4",
+   "True"
+  ],
+  [
+   "P5",
+   "KiDS slopes",
+   "dhv recovery 1 from 4",
+   "True"
+  ],
+  [
+   "P5",
+   "KiDS slopes",
+   "cycle recovery to 16",
+   "True"
+  ],
+  [
+   "P5",
+   "KiDS slopes",
+   "dhv recovery to 16",
+   "True"
+  ],
+  [
+   "P5",
+   "KiDS slopes",
+   "cycle recovery 1 from 16",
+   "True"
+  ],
+  [
+   "P5",
+   "KiDS slopes",
+   "dhv recovery 1 from 16",
+   "True"
+  ],
+  [
+   "P5",
+   "KiDS slopes",
+   "cycle recovery to 0.25",
+   "True"
+  ],
+  [
+   "P5",
+   "KiDS slopes",
+   "dhv recovery to 0.25",
+   "True"
+  ],
+  [
+   "P5",
+   "KiDS slopes",
+   "cycle recovery 1 from 0.25",
+   "True"
+  ],
+  [
+   "P5",
+   "KiDS slopes",
+   "dhv recovery 1 from 0.25",
+   "True"
+  ],
+  [
+   "P7",
+   "KiDS slopes",
+   "steady cycle",
+   true
+  ],
+  [
+   "P7",
+   "KiDS slopes",
+   "steady onebit",
+   true
+  ],
+  [
+   "P7",
+   "KiDS slopes",
+   "steady logf",
+   true
+  ],
+  [
+   "P8",
+   "KiDS slopes",
+   "cycle recovery 1 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "KiDS slopes",
+   "onebit recovery 1 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "KiDS slopes",
+   "logf recovery 1 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "KiDS slopes",
+   "cycle recovery 5 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "KiDS slopes",
+   "onebit recovery 5 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "KiDS slopes",
+   "logf recovery 5 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "KiDS slopes",
+   "cycle recovery 10 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "KiDS slopes",
+   "onebit recovery 10 decades",
+   "True"
+  ],
+  [
+   "P8",
+   "KiDS slopes",
+   "logf recovery 10 decades",
+   "True"
+  ],
+  [
+   "P9",
+   "KiDS slopes",
+   "counter low",
+   true
+  ],
+  [
+   "P9",
+   "KiDS slopes",
+   "counter high",
+   true
+  ],
+  [
+   "P9",
+   "KiDS slopes",
+   "counts",
+   true
+  ]
+ ]
+}
