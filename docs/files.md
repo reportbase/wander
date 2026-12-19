@@ -424,3 +424,9 @@ before 2019 is read. Set `SWN_CACHE` for where the year files go.
 
 **SWN run 1** (19 Dec 2026; Tom: "yes"). `runs/swn/swn1.py` → `run1.txt` (`run1-first.txt` the first output, with an unstated
 check folded into P1); nothing killed; runs file §84, record in `plans/swn-plan.md`.
+
+**`plans/stock-take-3-dec-2026.md`** (19 Dec 2026; Tom: "are we making progress on the read write hypothesis", then "yes").
+The third stock-take: every claim of the read–write hypothesis sorted by what could show it false (identities,
+reproductions, measured kills, claims the classical account does not make), from the runs file §73 to §84 and SPN. Its
+assessment: as stated, no measurement can refute the hypothesis, since its tick and K are free and its weight a premise;
+three ways on are offered for Tom to choose. SPN "Stock-take 3".
