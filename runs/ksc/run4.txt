@@ -1,0 +1,33 @@
+Arm R: the slot by the handover's signs, the middle by roots (fixed thumb H = 1/128, K = 2 to 2^20)
+
+=== smooth
+  R1 held: slots equal to the arctangent's: 20000 of 20,000; reads used no call and no root
+  R2 held: float64 agrees for the first 42 to 63 bits (median 55.0); misreads to K = 2^20: 0
+  R3 held: middles by roots against tan: 3.49e-38 relative; run 3's Y1 errors reproduced to 1e-30 at all 20 K: True; roots 230000
+  R7 held: arm R frames against summed kept steps: 4.85e-38 rad
+
+=== rough
+  R1 held: slots equal to the arctangent's: 20000 of 20,000; reads used no call and no root
+  R2 held: float64 agrees for the first 53 to 54 bits (median 53.5); misreads to K = 2^20: 0
+  R3 held: middles by roots against tan: 3.44e-40 relative; run 3's Y1 errors reproduced to 1e-30 at all 20 K: True; roots 230000
+  R7 held: arm R frames against summed kept steps: 2.04e-38 rad
+
+Arm G: gears moving the facing address a
+  R4 held: const, halve: N = 1: 0.002293768065651; 10: -0.007103302224015; 60: -0.007116084780872; 1000: -0.007116084780872; address at most 1000 bits (predicted 1000); roots 500500 (predicted 500500)
+  R7 held: const, halve: frame against summed kept steps 7.16e-39 rad; ties 0; reads unconfirmed 0
+  R5 held: smooth, reopen: N = 100..1000: -0.0076759 -0.010679 -0.014166 -0.018005 -0.022137 -0.026553 -0.031709 -0.038514 -0.046285 -0.056061; address at most 13 bits (predicted 13); roots 10467 (predicted 10467)
+  R7 held: smooth, reopen: frame against summed kept steps 3.67e-40 rad; ties 0; reads unconfirmed 0
+  R6 held: smooth, floor24: N = 100..1000: -0.0076759 -0.010679 -0.014166 -0.018005 -0.022137 -0.026553 -0.031709 -0.038514 -0.046285 -0.056061; address at most 13 bits (predicted 13); roots 10467 (predicted 10467)
+  R7 held: smooth, floor24: frame against summed kept steps 3.67e-40 rad; ties 0; reads unconfirmed 0
+  R6 held: smooth, floor18: N = 100..1000: -0.0076759 -0.010679 -0.014166 -0.018005 -0.022137 -0.026553 -0.031709 -0.038514 -0.046285 -0.056061; address at most 13 bits (predicted 13); roots 10467 (predicted 10467)
+  R7 held: smooth, floor18: frame against summed kept steps 3.67e-40 rad; ties 0; reads unconfirmed 0
+  R5 held: rough, reopen: N = 100..1000: -0.0052009 1.0613 1.0613 2.1277 2.1277 3.1942 3.1942 4.2606 4.2606 5.3271; address at most 184 bits (predicted 184); roots 111362 (predicted 111362)
+  R7 held: rough, reopen: frame against summed kept steps 3.67e-39 rad; ties 0; reads unconfirmed 0
+  R6 held: rough, floor24: N = 100..1000: -0.0052009 0.59222 -0.017418 0.58 -0.029635 0.56778 -0.041852 0.55557 -0.054069 0.54335; address at most 24 bits (predicted 24); roots 19937 (predicted 19937)
+  R7 held: rough, floor24: frame against summed kept steps 9.18e-40 rad; ties 0; reads unconfirmed 0
+  R6 held: rough, floor18: N = 100..1000: -0.0052059 0.40028 -0.017429 0.38806 -0.029651 0.37584 -0.041874 0.36362 -0.054097 0.35139; address at most 18 bits (predicted 18); roots 17303 (predicted 17303)
+  R7 held: rough, floor18: frame against summed kept steps 2.39e-39 rad; ties 0; reads unconfirmed 0
+
+all reads by signs confirmed at 64 more bits: True; no transcendental call in any read
+
+Verdicts: R1 held (2/2); R2 held (2/2); R3 held (2/2); R7 held (9/9); R4 held (1/1); R5 held (2/2); R6 held (4/4)

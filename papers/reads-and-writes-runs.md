@@ -30,9 +30,9 @@ merged before any script or plotted point.
   19 of 26, and so on); no verdict changed. Choices made on seeing the figures, and what was seen in numbers before the script was written,
   are in the plan's Runs.
 
-## 78. Thomas's step kept in K slots (KSC runs 1 to 3)
+## 78. Thomas's step kept in K slots (KSC runs 1 to 4)
 
-`plans/ksc-plan.md`, `runs/ksc/ksc.py` (`run1.txt`), `ksc2.py` (`run2.txt`), `ksc3.py` (`run3.txt`); SPN "KSC run 1", "KSC run 2", "KSC run 3". mpmath at 40 digits for the slot write (its middles
+`plans/ksc-plan.md`, `runs/ksc/ksc.py` (`run1.txt`), `ksc2.py` (`run2.txt`), `ksc3.py` (`run3.txt`), `ksc4.py` (`run4.txt`); SPN "KSC run 1" to "KSC run 4". mpmath at 40 digits for the slot write (its middles
 and edges pay π), fractions for the record and the count. Predictions K1 to K5 written first and merged before any script.
 
 - Run 1 (19 Dec 2026, Tom: "yes, run ksc"): **nothing killed.** THP's cycle (a = ½, t = 1/100, 1,000 steps) kept in one of
@@ -55,6 +55,13 @@ and edges pay π), fractions for the record and the count. Predictions K1 to K5 
   ≤ 18 bits) but not a jump (thumb sunk to 202 bits); with a floor of 2⁻²⁴ a jump costs a lag of 0.41 rad, returned on
   the jump back, thumb ≤ 24 bits. Not predicted: under the re-opening gear the exact frame on the smooth play is 14,956
   bits, under half the exact record.
+- Run 4 (19 Dec 2026, Tom: "yes, run ksc run 4"): **nothing killed** (`ksc4.py`, `run4.txt`). HOV's route on KSC's play:
+  the fixed thumb's slot from the handover's signs equals the arctangent's at every K to 2²⁰ and every step (20,000 of
+  20,000 a play), no call and no root in the read; float64 agrees for 42 to 63 bits, no misread; the middles by inverse
+  handovers (square roots only, 230,000 a play) reproduce run 3's errors to 10⁻³⁰. Gears moved in heat: halving bounded at
+  −0.007116 rad (slope's −0.005180), a root per address bit each act (500,500); re-opening −0.05606 on the smooth play
+  (slope's −0.05876), stranded on the rough; floored, a jump's lag 0.59 rad (2⁻²⁴) or 0.40 (2⁻¹⁸) and 0.0122 rad left
+  each pair of jumps, cause not worked out.
 
 ## 77. Thomas's ½ by the two routes (THP runs 1 and 2)
 

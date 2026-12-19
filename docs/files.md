@@ -302,3 +302,6 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 - **KSC run 4 planned** (19 Dec 2026, Tom: "yes, plan ksc run 4"): `plans/ksc-plan.md`, R1 to R7 below run 3's record:
   HOV's handover route for the slot read (no call) and the middle (roots), and gears moved in heat against runs 2 and 3's
   slope gears. SPN "KSC run 4 planned".
+
+- **KSC run 4** (19 Dec 2026, Tom: "yes, run ksc run 4"): `runs/ksc/ksc4.py`, output `runs/ksc/run4.txt`, nothing
+  killed; 9 s. Plan's run 4 record, runs file §78, *Reads and Writes* (Three loops), SPN "KSC run 4".
