@@ -126,3 +126,34 @@ angle or π; the angle route reaches the same 1 − γ only as the step shrinks.
 pair, paying 12.55 bits a step without bound; floats keep a fixed size and lose about 10⁻¹⁷ rad a step, the pairs with no
 call, the angles with five calls a step. A reproduction (Thomas 1926, Ungar's gyration), on the boost, a play that is not a
 relation space.
+
+## Run 2 plan: P4 with a band scaled to the next term (written 19 December 2026, before any script)
+
+Tom, asked "Shall I plan THP run 2 with a band scaled to the next term?": "yes". Run 1's P4 stays killed; this is a new run
+with its own predictions.
+
+**Worked out before the run.** With R = (1 − γ)/(1 + γt²) (P2, exact), Ω/2 = arctan(Rt) and δ/2 = arctan t, sympy's series
+(taken before this script, from the two arctangents' series) gives
+
+(Ω/δ)/(1 − γ) = 1 + c₂t² + c₄t⁴ + c₆t⁶ + O(t⁸),
+c₂ = −γ(γ + 1)/3, c₄ = γ(γ + 1)(9γ² + 4)/45, c₆ = −γ(γ + 1)(135γ⁴ + 72γ² + 44)/945.
+
+Known beforehand, not counted: run 1's diagnosis measured the t⁴ term at the nine speeds a = 1/10 … 9/10 (gap/t² = 0.612 …
+1,828.95), which c₄ matches (at a = 9/10, c₄ = 1,828.9); c₄ was derived after those numbers were seen. So the new tests
+are at speeds and steps not used before, and c₆ is new.
+
+**Predictions** (mpmath at 80 digits; a ∈ {1/20, 1/4, 3/4, 19/20, 99/100}, with γ up to 99.5; t ∈ {10⁻⁴, 10⁻⁵}):
+- **Q1.** P4 again with the band scaled: |((Ω/δ)/(1 − γ) − 1)/t² − c₂| ≤ 2|c₄|t² at every a and t (10 cases).
+- **Q2.** The t⁴ term at fresh speeds: |(((Ω/δ)/(1 − γ) − 1)/t² − c₂)/t² − c₄| ≤ 2|c₆|t² at every a and t.
+- **Q3.** The t⁶ term, new: at t = 10⁻⁵, the estimate ((((Ω/δ)/(1 − γ) − 1)/t² − c₂)/t² − c₄)/t² lies within 10⁻³ of c₆
+  relative, at all five speeds.
+- **Q4.** The slope route needs none of this: tan(Ω/2)/t = (1 − γ)/(1 + γt²) exactly in fractions at the five speeds and
+  t ∈ {1/10⁴, 1/10⁵} (P2's identity at fresh inputs); its expansion in t² is the geometric series (1 − γ)·Σ(−γt²)ᵏ, every
+  coefficient a polynomial in γ with integer coefficients, where the angle route's carry the arctangents' 1/3, 1/5, ….
+
+**Kills.** Any case of Q1, Q2 or Q3 outside its band; any Q4 case not exact.
+
+**What it would show.** Q1 to Q3 holding: run 1's kill was the band's, and the angle route's departure from the slope route's
+exact ratio is the arctangents' series, its terms growing as γ^(k+1)·t^(2k) at high speed. That is the price the angle route
+pays to state Thomas's rate at a finite step, against the slope route's single rational function. A reproduction; nothing
+new expected.
