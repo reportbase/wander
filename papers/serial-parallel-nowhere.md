@@ -10392,6 +10392,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   The numbers came from the cycle's own arithmetic before the run. Reading: KSC's read needs no call (HOV's route on a
   physics play, a reproduction); runs 2 and 3's two calls a step were the arctangent route's; the read is free in heat,
   the thumb's write cheapest in the slope.
+- **KSW into *Reads and Writes*** (19 Dec 2026; Tom: "yes, write it into the paper"; no new ruling). §5's "The cycle
+  closed, with no ledger" now says:
+  - the write takes a quarter of the next read about its pivot, as `browse-cycle.html` does;
+  - its counts are the page's: 1,200, 520, 128, 56 and 15 acts at rest at K = 8 to 128, against 1,981 to 1,991 unwritten.
+
+  A new paragraph, "How much a write takes", gives KSW runs 1 to 4 with their kills (KSC, KSJ void, KSL, KSP, KSR). It
+  says the quarter is unexplained and placed only between neighbours a factor of two apart. There is a dated status
+  line.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

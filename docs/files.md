@@ -1,3 +1,8 @@
+*KSW into *Reads and Writes* (19 Dec 2026, Tom: "yes, write it into the paper").* §5's closed cycle now has:
+- the quarter-share write and the page's counts;
+- a paragraph "How much a write takes" giving KSW runs 1 to 4 with their kills;
+- a dated status line.
+
 *The quarter-share write on the page (19 Dec 2026, Tom: "yes, put the quarter-share write on the page").* `browse-cycle.html`'s write now takes the paint over the next read's slopes from −(√2 − 1) to √2 − 1 about its pivot, a quarter of that read's heat (WHAT A WRITE TAKES, `QUARTER`, `nextOf`, which the handover shares).
 - A choice "a write takes" (`#mark`, `?mark=slot`) keeps the old mark, the kept slot alone.
 - K = 64 and 128 are on the page (`?K=64`).
