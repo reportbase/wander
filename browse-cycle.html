@@ -41,6 +41,18 @@ What the act costs is fixed from K, wherever the browse has gone.</p>
 face. What turns and scales is the stream painted around it. All of it is K geometry: the K ticks, a pivot, a thumb,
 and arithmetic on slopes. Nothing in the read or its dial takes an angle, calls a trigonometric function or uses π, and
 nothing counts the stream.</p>
+<p>And it runs by itself. Nothing in it decides, searches or remembers. The face is laid once. The paint lands in the K
+slots, each slot's share being the paint's own. The write is a balance: the two halves of the face hold equal heat, so they
+are a fair beam, and the beam tips toward the half holding more paint. The half it tips to is split in two again, and so
+on, log₂ K times, until one slot is left. The tips are the write's bits, first which side of home, then which side of the
+corner, and so on inward. Then the kept slot's middle becomes the pivot and the old pivot the picked point, and the next act
+holds the whole stream again on the same face. The read carries two numbers from act to act, a pivot and a thumb. An act
+takes sums, log₂ K comparisons and one move. The page starts running as soon as it opens.</p>
+<p>Where the browse goes is the play's, not the read's. Left to itself the balance comes to rest: it is drawn in to a
+bright moment and holds it at the stream's finest grain, a millionth of a thumb, its two pans level, the write going back
+and forth between the two slots by home. Nothing tells it to stop; a level beam has nowhere to tip. When the stream
+changes under it (every scale's phase turning at one rate, so it changes at the same pace at every scale) the moment
+dims, the far half outweighs the near, and the browse zooms out until it finds a bright moment again.</p>
 <div class="bar">
   <label>K <select id="K">
     <option value="4">4 (2 bits a write)</option>
@@ -49,13 +61,15 @@ nothing counts the stream.</p>
     <option value="32">32 (5 bits)</option>
   </select></label>
   <label>the play picks <select id="play">
+    <option value="tip" selected>the balance tips</option>
     <option value="you">what you tap</option>
-    <option value="bright" selected>the brightest slot</option>
+    <option value="bright">the brightest slot</option>
     <option value="dim">the dimmest slot</option>
     <option value="any">any slot, even chance</option>
   </select></label>
+  <label class="chk"><input type="checkbox" id="change" checked> the stream changes</label>
   <label class="chk"><input type="checkbox" id="flow"> the stream flows past</label>
-  <button id="run">run</button>
+  <button id="run">pause</button>
   <button id="act">one act</button>
   <button id="home">home</button>
 </div>
@@ -82,6 +96,14 @@ read is laid on it; the ring is the last pivot, which becomes the next read's pi
 <p>What one act holds: the paint's share in each slot, side by side, each slot the same width because each holds the
 same heat. The two at the ends hold the stream out to the horizon. When the play is yours, tap one here, on the dial or on the frame.</p>
 <canvas id="ck"></canvas>
+
+<h2>The write: the balance tips</h2>
+<p>Each row is one tip, a read at K = 2 of what is left. The beam's two pans are the two halves of the span, equal in heat;
+each pan's paint is the sum of its slots' shares; the beam goes down on the side holding more paint, and that side
+(<span class="gold">gold</span>) is the next row's span. After log₂ K rows one slot is left: the write. Its bits are the
+tips, read down the rows. Nothing compares one slot with every other slot, and nothing is weighed by its place: the
+halves are fair because the face is equal in heat.</p>
+<canvas id="cb"></canvas>
 
 <h2>Where the browse has gone</h2>
 <p>The thumb on a scale of powers of ten, with every write so far. <span class="blue">Blue</span> is the thumb now.</p>
@@ -137,14 +159,16 @@ function slotSlopes(j) {
 const SC = []; for (let m = -12; m <= 12; m++) { const ph = (Math.abs(Math.sin(m * 12.9898 + 1.7) * 43758.5453) % 1) * 2 * Math.PI;
   SC.push({ lam: Math.pow(10, m / 2), ph }); }
 const AMP = 1 / 5;
+// the stream changes: every scale's phase turns at one rate, so it changes at the same pace at every scale (the paint's own)
+const OMEGA = 0.5; let T = 0;
 // the paint's mean over [a, b]: its own integral, a closed form (b may be ±∞: an oscillation's mean out to the horizon is 0)
 function paintMean(a, b) {
   if (a > b) [a, b] = [b, a];
   if (!isFinite(a) || !isFinite(b)) return 0;
   const w = b - a; let s = 0;
   for (const { lam, ph } of SC) {
-    const k = 2 * Math.PI / lam;
-    s += w * k < 1e-6 ? Math.cos(k * (a + b) / 2 + ph) : (Math.sin(k * b + ph) - Math.sin(k * a + ph)) / (k * w);
+    const k = 2 * Math.PI / lam, q = ph + OMEGA * T;
+    s += w * k < 1e-6 ? Math.cos(k * (a + b) / 2 + q) : (Math.sin(k * b + q) - Math.sin(k * a + q)) / (k * w);
   }
   return AMP * s;
 }
@@ -152,13 +176,14 @@ function paintMean(a, b) {
 // ── THE CYCLE'S STATE: a pivot and a thumb; the record of writes ──
 let p, H, held, kept, record, acts, anim = null, pending = null, keptSpan = null, lastPivot = null, running = false, lastAct = 0, lastT = 0;
 function reset() {
-  buildStage(+$('K').value); p = 0; H = 1; kept = -1; record = []; acts = 0; anim = null; pending = null; keptSpan = null; lastPivot = null;
+  buildStage(+$('K').value); p = 0; H = 1; T = 0; kept = -1; record = []; acts = 0; anim = null; pending = null; keptSpan = null; lastPivot = null;
   read(); draw();
 }
 // the read: one act, the whole stream held in K shares
 function read() {
   held = new Float64Array(K);
   for (let j = 0; j < K; j++) { const [s0, s1] = slotSlopes(j); held[j] = paintMean(p + H * s0, p + H * s1); }
+  if (!pending) lastTip = null;                          // the beams shown are those of the act now held
 }
 // the write: keep slot j, then lay the next read on it
 function write(j) {
@@ -178,8 +203,27 @@ function handover(j) {
 // the drawing's, not the read's: the move shown on a log scale of the thumb, and the bits written out
 function moveTo(p1, H1) { anim = { t0: performance.now(), p0: p, p1, l0: Math.log(H), l1: Math.log(H1) }; }
 const bitsOf = j => j.toString(2).padStart(Math.log2(K), '0');
+// ── THE WRITE, AS A BALANCE: the span's two halves hold equal heat (the face is equal in heat), so they are a fair beam;
+// it tips toward the half holding more paint, which is split again, log₂ K times. Only sums and comparisons: no call of
+// any kind. The tips are the bits of the slot kept, first which side of home, then which side of the corner, and inward.
+// (R1654's balance beam: its tilt the sign of h − v, here of one half's paint against the other's.)
+let lastTip = null;
+function tip() {
+  let lo = 0, hi = K, adds = 0, cmps = 0; const rows = [];
+  while (hi - lo > 1) {
+    const m = (lo + hi) >> 1; let a = 0, b = 0;
+    for (let j = lo; j < m; j++) { a += held[j]; adds++; }
+    for (let j = m; j < hi; j++) { b += held[j]; adds++; }
+    const down = b > a ? 1 : 0; cmps++;
+    rows.push({ lo, m, hi, a, b, down });
+    if (down) lo = m; else hi = m;
+  }
+  return { j: lo, rows, adds, cmps };
+}
 function pick() {
   const mode = $('play').value;
+  if (mode === 'tip') { lastTip = tip(); return lastTip.j; }
+  lastTip = null;
   if (mode === 'you') return -1;
   if (mode === 'any') return Math.floor(Math.random() * K);
   let best = 0; for (let j = 1; j < K; j++) if (mode === 'bright' ? held[j] > held[best] : held[j] < held[best]) best = j;
@@ -282,6 +326,27 @@ function drawSlots() {
   g.textAlign = 'right'; g.fillText('to the horizon →', w - L, h - 3);
   g.textAlign = 'center'; g.fillText('home', w / 2, h - 3);
 }
+function drawBalance() {
+  const cv = $('cb'), k = Math.log2(K), rowH = 34; cv.style.height = (k * rowH + 26) + 'px';
+  const [g, w, h] = sizeCanvas(cv), L = 26, bw = (w - L - 14) / K, X = j => L + j * bw;
+  const t = lastTip || ($('play').value === 'tip' ? tip() : null);
+  g.font = '11px DM Mono, monospace';
+  if (!t) { g.fillStyle = '#8a8a9a'; g.textAlign = 'center'; g.fillText('the balance is the play "the balance tips"', w / 2, h / 2); return; }
+  t.rows.forEach((r, i) => {
+    const y = 18 + i * rowH, xa = X(r.lo), xm = X(r.m), xb = X(r.hi), tilt = r.down ? 1 : -1, d = 6;
+    g.fillStyle = 'rgba(42,42,54,0.6)'; g.fillRect(X(0), y - 10, X(K) - X(0), 20);                    // the slots out of play
+    g.fillStyle = 'rgba(111,168,255,0.18)'; g.fillRect(xa, y - 10, xb - xa, 20);                       // the span this tip weighs
+    g.fillStyle = 'rgba(227,195,59,0.35)'; r.down ? g.fillRect(xm, y - 10, xb - xm, 20) : g.fillRect(xa, y - 10, xm - xa, 20);
+    g.strokeStyle = '#ecebf2'; g.lineWidth = 2; g.beginPath();                                          // the beam, down on the heavier pan
+    g.moveTo(xa + 3, y + tilt * -d); g.lineTo(xb - 3, y + tilt * d); g.stroke();
+    g.fillStyle = '#e3c33b'; g.beginPath(); g.moveTo(xm, y + 1); g.lineTo(xm - 5, y + 11); g.lineTo(xm + 5, y + 11); g.closePath(); g.fill();
+    g.fillStyle = '#8a8a9a'; g.textAlign = 'right'; g.fillText(fmt(r.a), xm - 8, y + 15);
+    g.textAlign = 'left'; g.fillText(fmt(r.b), xm + 8, y + 15);
+    g.fillStyle = '#e3c33b'; g.textAlign = 'left'; g.fillText(String(r.down), 8, y + 4);
+  });
+  g.fillStyle = '#8a8a9a'; g.textAlign = 'center';
+  g.fillText(`the write: slot ${t.j} (${bitsOf(t.j)}), ${t.adds} additions and ${t.cmps} comparisons`, w / 2, h - 4);
+}
 function drawWhere() {
   const [g, w, h] = sizeCanvas($('cw')), L = 14, lo = Math.log10(H_MIN), hi = Math.log10(H_MAX);
   const X = v => L + (Math.log10(v) - lo) / (hi - lo) * (w - 2 * L);
@@ -305,7 +370,7 @@ function drawText() {
   $('record').textContent = 'the record of writes, the browse\'s address (newest first)\n' + record.slice(-40).reverse()
     .map(r => `act ${String(r.act).padStart(3)}   slot ${String(r.j).padStart(2)} of ${K}  (${bitsOf(r.j)})   pivot ${fmt(r.p).padStart(11)}   thumb ${fmt(r.H)}`).join('\n');
 }
-function draw() { drawDial(); drawStage(); drawSlots(); drawWhere(); drawText(); }
+function draw() { drawDial(); drawStage(); drawSlots(); drawBalance(); drawWhere(); drawText(); }
 
 // ── RUNNING ──
 function frame(now) {
@@ -318,7 +383,8 @@ function frame(now) {
     p = anim.p0 + (anim.p1 - anim.p0) * e; H = Math.exp(anim.l0 + (anim.l1 - anim.l0) * e);
     if (f >= 1) { p = anim.p1; H = Math.exp(anim.l1); anim = null; lastAct = now; }
     read(); changed = true;
-  } else if ($('flow').checked) { p += 0.25 * H * dt; read(); changed = true; }
+  } else if ($('flow').checked || $('change').checked) { if ($('flow').checked) p += 0.25 * H * dt; read(); changed = true; }
+  if ($('change').checked) T += dt;
   if (running && !anim && !pending && now - lastAct > ACT_MS) { const j = pick(); if (j >= 0) { write(j); changed = true; } else lastAct = now; }
   if (changed) draw();
   requestAnimationFrame(frame);
@@ -346,22 +412,25 @@ $('cd').addEventListener('pointerup', ev => {
 // What the read and its dial use, checked on their own text: no angle, no π, no trigonometric, hyperbolic, log or exp call.
 // (The square roots are the stage's, built once from K, and the tap's, which is the hand's; the paint's sines are the stream's.)
 { const TRIG = /Math\.(sin|cos|tan|asin|acos|atan|atan2|sinh|cosh|tanh|exp|log|log2|log10|PI)\b/g;
-  const fns = { 'the stage': buildStage, 'a slot': slotSlopes, 'the read': read, 'the write': write, 'the handover': handover, 'the dial': dialPoint };
+  const fns = { 'the stage': buildStage, 'a slot': slotSlopes, 'the read': read, 'the balance': tip, 'the write': write, 'the handover': handover, 'the dial': dialPoint };
   const found = Object.entries(fns).map(([k, f]) => [k, (String(f).match(TRIG) || []).length]);
   const total = found.reduce((a, [, c]) => a + c, 0);
-  window.__uses = { found, total };
+  const tipCalls = (String(tip).match(/Math\.\w+/g) || []).length;
+  window.__uses = { found, total, tipCalls };
   $('uses').textContent = `What the read and its dial use: ${found.map(([k, c]) => `${k} ${c}`).join(', ')} calls to a trigonometric, ` +
     `hyperbolic, log or exp function or to π (checked on the code's own text: ${total} in all). The stage's K ticks take one square ` +
-    `root each, once, before anything is read; an act takes K products and sums (pivot + thumb · edge); the dial takes (2s, 1 − s²)/(1 + s²).`; }
+    `root each, once, before anything is read; an act takes K products and sums (pivot + thumb · edge); the dial takes (2s, 1 − s²)/(1 + s²). ` +
+    `The balance, the write, calls nothing at all (${tipCalls} calls of any kind): it adds and compares.`; }
 $('ck').addEventListener('pointerup', ev => tapSlotFromX($('ck'), ev, false));
 addEventListener('resize', draw);
 const q = new URLSearchParams(location.search);
 if (['4', '8', '16', '32'].includes(q.get('K'))) $('K').value = q.get('K');
-if (['you', 'bright', 'dim', 'any'].includes(q.get('play'))) $('play').value = q.get('play');
+if (['tip', 'you', 'bright', 'dim', 'any'].includes(q.get('play'))) $('play').value = q.get('play');
 if (q.get('flow') === '1') $('flow').checked = true;
-window.__browse = { write, act, read, state: () => ({ p, H, K, acts, kept, held: [...held], record }) };
+if (q.get('change') === '0') $('change').checked = false;
+window.__browse = { write, act, read, tip, state: () => ({ p, H, K, acts, kept, held: [...held], record }) };
 reset();
-if (q.get('run') === '1') $('run').click();
+if (q.get('run') !== '0' && $('play').value !== 'you') { running = true; } else $('run').textContent = 'run';
 requestAnimationFrame(frame);
 </script>
 </body>
