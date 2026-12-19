@@ -306,3 +306,82 @@ short; on the rough play the floored frame costs more than the record (22,867 ag
 under a gear only while the thumbs stay short.
 
 **Lesson for later plans.** Write a prediction from the full-precision value, never from a rounded scratch print.
+
+## Run 4 plan: the handover's route and a gear in heat (written 19 December 2026, before any script)
+
+Tom, offered a fourth run after reading the other sessions' work: "yes, plan ksc run 4". HOV proved that a slot of K
+equal-heat slots is had by log₂ K one-bit reads with the handover h(s) = ½(s − 1/s) between them, the same slot as a K
+read for every paint; UNQ showed that the handover's signs spell the Cauchy's heat fraction, A(s) = Σ b_k 2⁻ᵏ with b_k the
+sign of h^(k−1)(s), with no π, and that only the Cauchy keeps the two routes together. Runs 2 and 3 found the fixed
+thumb's slot by an arctangent and paid two transcendental calls a step; that was the route chosen, not the read's cost.
+Run 4 takes HOV's route on KSC's play, and then lets a gear move in heat instead of in the slope.
+
+**Known beforehand** (cited, not claimed): HOV run 1 and UNQ runs 1 and 2 (`plans/hov-plan.md`, `plans/unq-plan.md`); the
+doubling map's binary digits and its invariant law (classical); CBU run 3 (the table-free reader reads 3 to 4 bits
+deeper in float64 than the arctangent); KSC run 3's numbers (Y1, Y3, Y4).
+
+**The facing's address.** For u = |s_n|/H > 0 (H = 1/128) the facing's heat address is a(u) = 2A(u) − 1, its bits the
+signs of h(u), h(h(u)), …; slot j at K = 2^m is the first m bits. A point with a finite facing address a (L bits) is
+reached by L inverse handovers from 0, y ↦ y ± √(y² + 1), the sign the bit: square roots only.
+
+**Arm R: the route.** Run 3's two plays (smooth and rough, N = 1,000), the fixed thumb, K = 2^m for m = 1 to 20:
+- the slot read by the handover's signs, exact (mpmath at L + 80 bits, confirmed at 64 bits more), and by float64;
+- the kept middle, address (j + ½)/K, by m + 1 inverse handovers (roots only).
+
+**Arm G: a gear in heat.** The thumb is a facing address a (dyadic), its point T(a) by inverse handovers; the read is one
+bit, a(u) ≥ a, from the first L bits of u's address (L the length of a): no call and no root in the read; the kept step
+is H·T(a), paid in L roots. Gears as run 3's, moving a instead of the slope: halving (a from [0, 1]), re-opening (a from
+½, its move d from ¼, halved on a flip, doubled after three moves the same way), and floored. The floor is set twice: at
+2⁻²⁴ (run 3's number) and at 2⁻¹⁸ (about run 3's floor in size at the corner, where du ≈ π·da: 1.2·10⁻⁵ against
+7.6·10⁻⁶ in u). Halving runs on run 2's constant step; re-opening and the floors on run 3's two plays.
+
+Every number below was worked out before the run from full-precision values (the run 3 lesson), by the same arithmetic on
+the steps (`/tmp` scratch, not committed); the run checks that the frame, carried step by step, keeps them, and the
+content is in the comparisons with runs 2 and 3. E = |kept turn| − |whole turn| as before.
+
+## Run 4 predictions
+
+- **R1. The slot needs no call.** On both plays, at every K = 2 to 2²⁰ and every step, the slot from the handover's signs
+  equals the arctangent's: 20,000 of 20,000 a play; no transcendental call and no root in the read.
+- **R2. Float64 reads it.** The float64 handover chain agrees with the exact signs for its first 42 to 63 bits on the
+  smooth play (median 55) and 53 to 54 on the rough (median 53.5), so float64 misreads no slot to K = 2²⁰.
+- **R3. The middle needs only roots.** The kept middle by m + 1 inverse handovers equals tan((j + ½)π/2K) within 10⁻³⁵
+  relative (worked out: 3.5·10⁻³⁸), so every Y1 error of run 3 is reproduced to 10⁻³⁰; 230,000 square roots a play
+  (m + 1 a step, summed over m), no transcendental call.
+- **R4. Halving in heat, the constant step.** E = 0.002293768066 at N = 1, −0.007103302224 at N = 10, and
+  −0.007116084781 at N = 60, 100, 200, …, 1,000 (to 10⁻¹²): bounded, as run 2's slope halving, but 37% larger
+  (−0.0051797). The address gains a bit a step (1,000 bits at N = 1,000) and the write pays that many roots each act,
+  500,500 by N = 1,000.
+- **R5. Re-opening in heat.** Smooth: E at N = 100, 200, …, 1,000 = −0.007676, −0.01068, −0.01417, −0.01801, −0.02214,
+  −0.02655, −0.03171, −0.03851, −0.04628, −0.05606, address at most 13 bits, 10,467 roots (run 3's slope gear: −0.05876,
+  18 bits). Rough: −0.005201, 1.061, 1.061, 2.128, 2.128, 3.194, 3.194, 4.261, 4.261, 5.327, address 184 bits, 111,362
+  roots: stranded by the jump as run 3's slope gear was (5.328, 202 bits).
+- **R6. Floored in heat.** Smooth at both floors: as R5 (the floor never reached). Rough, floor 2⁻²⁴: −0.005201, 0.5922,
+  −0.01742, 0.5800, −0.02964, 0.5678, −0.04185, 0.5556, −0.05407, 0.5433, address at most 24 bits, 19,937 roots. Rough,
+  floor 2⁻¹⁸: −0.005206, 0.4003, −0.01743, 0.3881, −0.02965, 0.3758, −0.04187, 0.3636, −0.05410, 0.3514, address at most
+  18 bits, 17,303 roots. Against run 3's slope gear (lag 0.4079, drift 6·10⁻⁶ a pair of blocks): each pair of jumps
+  leaves 0.0122 rad behind in heat at either floor, a drift the slope gear does not have; the lag itself is 0.59 rad at
+  2⁻²⁴ and 0.40 at 2⁻¹⁸. Its cause is not worked out: at the floor alone, on the constant step, the heat gear's error moves
+  by 10⁻⁶ (2⁻²⁴) and 1.4·10⁻⁵ (2⁻¹⁸) per 200 steps, far less.
+- **R7. The frame carries it.** Every frame carried step by step agrees with its summed kept steps to 10⁻³⁰ rad, and no
+  read is a tie (u = T(a) only at u = 1, a = ½, which no step meets).
+
+## Run 4 kills
+
+- R1: any slot that differs; any read using a transcendental call or a root.
+- R2: any float64 misread to K = 2²⁰, or the agreeing bits' least, median or largest other than stated.
+- R3: a middle off by more than 10⁻³⁵ relative, an error off run 3's Y1 value by more than 10⁻³⁰, or another root count.
+- R4 to R6: any value outside half a unit of its last digit (R4's to 10⁻¹²), or another address size or root count.
+- R7: a departure beyond 10⁻³⁰ rad, or a tie.
+
+## What run 4 would show
+
+If nothing is killed: KSC's read needs no call at all. The slot is the handover's signs (HOV's route, on a physics play),
+exact in fractions or in float64 to K = 2²⁰, and the kept middle needs only square roots: the price R1657 names for an
+inner point. So the "two calls a step" recorded in runs 2 and 3 was the arctangent route's, not the cycle's. A gear moved
+in heat, though, does no better than one moved in the slope, and mostly worse: on the constant step it settles 37%
+further off and pays a root for every bit of its address each act; it follows the smooth step about as well with a
+shorter address; at the same floor it lags more after a jump, and it leaves a small drift behind each pair of jumps. The
+stage's equal-heat layout is where the read is free; a gear's thumb is a write, and the slope's dyadic write is the
+cheaper one. Where to read and where to write need not share a chart. Not tested: the heat gear's drift's cause, floors
+chosen from the play's scale, a gear in the log of the thumb.

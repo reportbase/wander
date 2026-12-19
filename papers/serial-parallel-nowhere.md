@@ -10364,6 +10364,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     with the page's own (811 to 971).
   - **Reading.** The rise of resting with K is set by how much of the next read a write darkens, not by K. The share
     that frees the browse depends on K, and is not yet measured.
+- **KSC run 4 planned** (19 Dec 2026; Tom, offered a fourth run after the other sessions' work was read: "yes, plan ksc
+  run 4"): `plans/ksc-plan.md`, R1 to R7 below run 3's record. HOV's route on KSC's play: the fixed thumb's slot by the
+  handover's signs (no call, exact and float64 to K = 2²⁰) and the kept middle by inverse handovers (roots only), so runs
+  2 and 3's two calls a step were the arctangent route's; and gears moved in heat (the facing's address), against runs 2
+  and 3's slope gears. Predicted from full-precision values: the heat gear settles 37% further off on the constant step
+  and pays a root a bit; follows the smooth step slightly better; lags more after a jump at the same floor and leaves
+  0.0122 rad a pair of jumps (cause not worked out). Reading if it holds: the read is free in heat, the write cheaper in
+  the slope. HOV and UNQ cited as known beforehand.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
