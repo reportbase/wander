@@ -411,3 +411,57 @@ What stands: KSC's read needs no call. The slot is the handover's signs, the mid
 a step were the arctangent route's. A gear moved in heat is no cheaper and mostly worse than one moved in the slope: the
 read is free in equal heat, the thumb's write cheapest in the slope's dyadic numbers. The heat gear's drift over pairs of
 jumps is measured, its cause still not worked out.
+
+
+## Records corrected: the errors as slopes (R1697)
+
+*19 December 2026; Tom: "why arctangent that make me uncomfortable", then "yes, correct the records and restate the errors as
+slopes".* The records above stand as written; this section restates them. `runs/ksc/slopes.py` (sha256
+63fa15ceea9f06a215f772a06ed22cc3889292a26203125947853c0af40aa9fc), output `runs/ksc/slopes.txt` (sha256
+9e180c54d3ace50fa56c27191fd9db0bbf38b7bc89d08fd03a2e5d9f91f7839e).
+
+- **The error as a slope.** The whole frame's pair and the kept frame's are carried step by step as pairs; their quotient
+  Q = whole × conj(kept), rescaled by its larger part (no root), gives the leftover half-turn slope σ = Im Q / Re Q, and
+  the whole turns p are counted as Q's first part passes through zero. Every radian E above is the writer's translation
+  2pπ + 2 arctan σ, and each recorded value was matched.
+- **Where the arctangent was the read's route.** Run 1 laid its slots as equal arcs of the turn and read the frame back
+  by atan2; runs 2 and 3 found the slot by atan and the kept middle by tan. That is the double vantage's angle route put
+  into the read. Run 4 showed the handover's signs give the same slot at every K and step and the middles need only
+  square roots, so no number above changes; the route does. Run 4's arctangent was the writer's check only.
+- **Withdrawn:** "two calls a step" as the cycle's cost (runs 2 and 3); it was the angle route's.
+- **From now on** no KSC read or write uses an arctangent, and errors are given as (p, σ).
+
+```
+Run 1 (slots round the whole turn), N = 1,000
+  K =       4 (n_K = 0): whole turns -2, leftover slope sigma = -0.402049   [writer's translation -13.3309 rad; recorded |E| 13.3309]
+  K =     128 (n_K = 0): whole turns -2, leftover slope sigma = -0.402049   [writer's translation -13.3309 rad; recorded |E| 13.3309]
+  K =     256 (n_K = -1): whole turns +2, leftover slope sigma = -0.803376   [writer's translation 11.2128 rad; recorded |E| 11.2128]
+  K =     512 (n_K = -1): whole turns +0, leftover slope sigma = -0.585291   [writer's translation -1.05907 rad; recorded |E| 1.05907]
+  K =   65536 (n_K = -139): whole turns +0, leftover slope sigma = -0.00222798   [writer's translation -0.00445596 rad; recorded |E| 0.00445596]
+  K = 1048576 (n_K = -2225): whole turns +0, leftover slope sigma = 0.000768076   [writer's translation 0.00153615 rad; recorded |E| 0.00153615]
+
+Run 2, Z-fixed (H = 1/128), N = 1,000
+  K =       2: whole turns -1, leftover slope sigma = -0.296053   [writer's translation -6.85885 rad; recorded |E| 6.86]
+  K =     128: whole turns +0, leftover slope sigma = -0.00961383   [writer's translation -0.0192271 rad; recorded |E| 0.0192]
+  K =   16384: whole turns +0, leftover slope sigma = 8.70466e-5   [writer's translation 0.000174093 rad; recorded |E| 1.74e-4]
+  K = 1048576: whole turns +0, leftover slope sigma = -3.95162e-6   [writer's translation -7.90325e-6 rad; recorded |E| 7.90e-6]
+
+Run 2, Z-geared (halving), N = 1,000
+  halving: whole turns +0, leftover slope sigma = -0.00258988   [writer's translation -0.00517974 rad; recorded -0.0051797408136]
+
+Run 3, N = 1,000
+  smooth, Z-fixed K = 2^20: whole turns +0, leftover slope sigma = -2.50319e-7   [writer's translation -5.00637e-7 rad; recorded -5.01e-7]
+  rough, Z-fixed K = 2^20: whole turns +0, leftover slope sigma = -3.85398e-6   [writer's translation -7.70797e-6 rad; recorded -7.71e-6]
+  smooth, halve: whole turns -2, leftover slope sigma = -1.15467   [writer's translation -14.2805 rad; recorded -14.28]
+  rough, halve: whole turns +1, leftover slope sigma = -0.518128   [writer's translation 5.3271 rad; recorded 5.327]
+  smooth, reopen: whole turns +0, leftover slope sigma = -0.0293893   [writer's translation -0.0587616 rad; recorded -0.05876]
+  rough, reopen: whole turns +1, leftover slope sigma = -0.517493   [writer's translation 5.3281 rad; recorded 5.328]
+  rough, floor: whole turns +0, leftover slope sigma = 0.206809   [writer's translation 0.407869 rad; recorded 0.4079]
+    at N = 200 (after the first jump): whole turns +0, sigma = 0.206796  [recorded 0.4078]
+
+Run 4, gears in heat, N = 1,000
+  const, halve: whole turns +0, leftover slope sigma = -0.00355806   [writer's translation -0.00711608 rad; recorded -0.007116084781]
+  smooth, reopen: whole turns +0, leftover slope sigma = -0.028038   [writer's translation -0.0560612 rad; recorded -0.05606]
+  rough, floor24: whole turns +0, leftover slope sigma = 0.278561   [writer's translation 0.543348 rad; recorded 0.5433]
+  rough, floor18: whole turns +0, leftover slope sigma = 0.177527   [writer's translation 0.351394 rad; recorded 0.3514]
+```

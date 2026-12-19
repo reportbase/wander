@@ -181,3 +181,123 @@ slots are even in the writer's turn, the play's layout); a tick; anything about 
 eraser, is the test planned for that); or a decay beyond the cavity's own (R1435).
 
 ## Runs
+
+### Run 1 (19 Dec 2026, Tom: "yes, write the QND plan and run it"); nothing killed; M3 and M4 not testable
+
+`runs/qnd/qnd.py` (`run1.txt`, 7 s, first and only execution), `runs/qnd/bands.py` at the paper's numbers
+(`run1-bands-model.txt`, `run1-bands-paper.txt`, 43 s each), `runs/qnd/qnd_data.py` (`run1-data.txt`).
+
+**Held:** X1, X2, X3, X4, X5, M1a, M1b, M2. **Not testable:** M3, M4. **Killed:** none.
+
+**A fault in the plan, found before any script of the run was written.** X3's first clause, the record's share averaged
+over every record, is true of a record started from the paint. The model's record starts flat, and its averaged share
+at no reads is 1/K. The script tests the clause on the record started from the paint; the plan's words above are left
+as written. The clause is then the statement that the chances sum to 1, and tests little. X3's second clause (the
+sequences keep each slot as often as the paint weights it, from a flat start) is the one that carries weight.
+
+**The exact part.**
+- X1 held. 600 pairs of slopes: the overlap formula to 3.2·10⁻⁴⁰; no read's overlap below the pair's own h; on one side
+  of the pivot the read's overlap is the pair's own h; a slot and its mirror image at overlap 1.
+- X2 held. One pivot: five classes, {0}, {1, 7}, {2, 6}, {3, 5}, {4}; the record holds 1.045, 1.882 and 2.247 bits at
+  4, 16 and 64 reads, under log₂ 5 = 2.322. Four pivots: all 28 pairs under 1; neighbours at 0.923879532511 at every
+  pivot; slots one to four apart at 0.92388, 0.77110, 0.59460 and 0.
+- X3 held. Enumeration at R = 1 to 12, three paints, three contrasts: to 7·10⁻⁴⁰ (see the fault above). Simulation,
+  100,000 sequences of 200 reads at c = 0.8 from a flat start: the eight kept shares within 1.88 standard errors of the
+  paint; the kept slot is the stream's in 0.9994.
+- X4 held. One read holds 0.449562, 0.255280 and 0.093254 bits at c = 1, 0.8 and 0.5, so 3 bits need at least 6.67,
+  11.75 and 32.17 reads. A cycle of four holds 1.3991, 0.8679 and 0.3504 bits, under four times one read's (1.7983,
+  1.0211, 0.3730). At c = 1/64, bits/c² = 0.36068477 against 0.36067376, off by 3.05·10⁻⁵.
+- X5 held. c = 1: the kept slot is wrong in 0.01649, 5.304·10⁻⁴ and 1.884·10⁻⁵ at 40, 80 and 120 reads;
+  ln(P(80)/P(120))/40 = 0.08344, 5.4% over −ln ρ = 0.07917 (band 15%). c = 0.8: 0.1236, 0.0294, 0.00765; 0.03367, 13.7%
+  over 0.02962 (band 25%). c = 0.5, reported only: 0.3737, 0.2092, 0.1240; 32.6% over 0.00985.
+
+**The paper's stated numbers** (its text, read in the e-print's PDF, sha256 7b21238c783fcadfc18efd5e5e31b16803357ff2364b302df5532c2369f4a8f4):
+- the chance of the first outcome is [A + B cos(nΦ − φ)]/2 with A = 0.907 ± 0.004, B = 0.674 ± 0.004, Φ/π = 0.233 ±
+  0.004;
+- four pivots, φ/π = −0.464, −0.229, −0.015, +0.261, used "in random order";
+- 110 atoms a sequence, 2.33·10⁻⁴ s apart (0.0256 s; the paper rounds to 0.026 s); T_c = 0.130 s; n_t = 0.05; n₀ = 3.82
+  ± 0.04; 2,000 sequences; the record starts flat.
+
+**Choices made on reading the paper's text, before any picture was opened.**
+- `bands.py` was given the paper's turn a photon (0.233 of a half-turn, so n and n + 8 are not one slot: the stream's
+  own number sets the chance, and the record ranks slots 0 to 7), pivots in random order, and p₀ = A/2.
+- The paper's histogram is of the record's mean number ⟨n⟩ at the end, in bins of 0.2, and not of the slot ranked
+  first. `bands.py` was given that statistic: the share of sequences whose ⟨n⟩ ends within 0.1 of a whole number. M1b
+  is evaluated like for like on it, and to the letter of the plan as well.
+- The paper prints its record's factors as A + B cos for one outcome and A − B cos for the other, which do not sum to a
+  chance. `bands.py` was run both ways. The verdicts are the plan's model's (the chance and one less the chance); the
+  other is reported as a variant.
+- M2's criterion is the plan's 0.9; the paper states none.
+
+**Seen before the measured predictions were evaluated.** The text cannot be read in halves: with the numbers above,
+these were read before `bands.py` ran at them: the fitted mean 3.46 ± 0.04 and the paper's own account of it (decay
+over half the reading); the 0.77 in the peaks and the 23% outside; the excess 0.019 ± 0.006 at 0; "after ~50 atoms".
+The picture of Fig. 3 was opened after both band files were written, and the simulated peaks had been seen before
+the bars were read.
+
+**The picture's reading.** Fig. 3 is a 414 by 285 bitmap (sha256 of the extracted picture
+2a330017b2b58760d20a284cdfbd4194fea4af4bba0dcc144aa218111ff02662). `qnd_data.py` failed three times before it gave a
+reading: it missed the ticks under the axis, then took an error bar's cap and then the fitted curve (drawn in blue
+over some tops) for a bar's top. The rule it ends on, a bar's top is the first row with three black pixels across the
+bar, was settled with the pixels and the simulated peaks in view. The three ticks at 0.15, 0.10 and 0.05 are 60 rows
+apart exactly, so a row is 0.00083; 0.002 was added to each band. A reading by a rougher rule had differed by up to
+0.003 at one bar (0.0552 against 0.0583 at 6), inside the band either way.
+
+**The measured part.**
+- M1a held, not blind. The paper's fitted mean is 3.46 ± 0.04; n̄₀·exp(−T_seq/2T_c) = 3.82·exp(−0.0256/0.260) = 3.4614,
+  off by 0.04%. The plan declared the memory, and the paper says the same of its own number.
+- M1b held. The eight peaks read from the picture are 0.0433, 0.0892, 0.1417, 0.1583, 0.1450, 0.0983, 0.0583, 0.0317
+  (sum 0.766). Simulated: 0.0364, 0.0894, 0.1491, 0.1634, 0.1420, 0.1000, 0.0571, 0.0318. 8 of 8 inside the central 98%
+  for 2,000 sequences. To the letter of the plan (the peaks made to sum to 1, against the shares of the slot ranked
+  first): 8 of 8. The variant record: 4 of 8.
+- M2 held, a weak test. Simulated reads at which the first slot first holds 0.9: 1% 22, 5% 29, 25% 39, 50% 49, 75% 64,
+  95% 90, 99% 104; reached within 110 reads in 0.972 of sequences. The paper says of its two drawn sequences that after
+  about 50 atoms each record is a main peak with a small satellite. That is two sequences, and the paper's words are
+  not a count at 0.9.
+- M3 not testable. The paper reads the field again with later atoms (a window of 110 slid an atom at a time) and draws
+  six histories; it states no share of second records that name the first's slot.
+- M4 not testable. No fitted time and no measured dwell is reported, and the histories drawn were chosen as rare ("We
+  have selected them"). The paper states the dwell's formula, T_c/[n + n_t(2n + 1)], which is the plan's.
+
+**Reported only.**
+- Chosen on reading the text, not predictions of the plan: the share of sequences in a peak, simulated 0.769 (central
+  98% 0.750 to 0.791), the paper 0.77, the picture's sum 0.766; Poisson's law fitted to the peaks, simulated 3.398
+  (3.256 to 3.570), the paper 3.46 ± 0.04; the peak at 0 over the fitted law, simulated 0.011 (0.001 to 0.020), the
+  paper 0.019 ± 0.006.
+- Poisson's law at 3.82 puts 0.0411 at 8 or more; the paper says 3.5%.
+- At the paper's numbers one read holds 0.1757 bits, so 3 bits need at least 17.1 reads; the paper's 110 is 6.4 times
+  that. The neighbours' overlap a read is 0.9818 to 0.9832.
+- The record's bits on simulated sequences (3 less what is left open, the stream writing as it does): 0.585, 1.140,
+  1.672, 1.984, 2.347, 2.614 and 2.737 at 4, 10, 20, 30, 50, 80 and 110 reads. Ten reads would give 1.76 if bits added.
+- The stream writes during the reading in 0.515 of the sequences. The slot ranked first is the stream's at the end in
+  0.675 and at the start in 0.642. The two halves of the reads name one slot in 0.539, and in 0.711 where the stream
+  did not write.
+- The paper names the other route itself: a turn a photon of a half-turn, then a quarter, then an eighth, the pivot set
+  by the last result, "expresses n in binary code, each atom providing a bit", and the atoms needed are then the
+  fewest. That is the handover's route (log₂ K reads, the turn doubled between them). The experiment did not take it,
+  and nothing here tests it.
+
+**What the run shows.**
+- On a measured play a write of eight slots was synthesized from K = 2 reads at moved pivots, each holding 0.18 bits,
+  and the sequences kept each slot as often as the paint weights it, the paint as it stood mid-reading: all eight peaks
+  inside the bands, and the share that settled 0.769 against the paper's 0.77 (reported only).
+- A read holds a slope's size from its pivot and not its side. One pivot keeps five classes of eight slots however many
+  reads; the play moves the pivot.
+- No read tells two slots apart faster than the pair of them loses its relation: the read's overlap is never under the
+  pair's own h. DCH's loss and the record's gain are two sides of one meeting, and the loss is never the slower.
+- Bits do not add, and a write costs reads at the neighbours' overlap: 110 reads where 17 would do if every bit were
+  new.
+- The stream wrote by itself in half the sequences while it was being read. The record keeps the paint of the middle of
+  the reading.
+
+**What it does not show.**
+- That the write is in the stream (M3) or how the stream's own writes come (M4): the paper draws histories and states
+  no number for either.
+- The handover's route on a measured play: the paper names it and did not take it.
+- The Cauchy's slots: the eight slots are even in the writer's turn, the play's layout.
+- A sharp cost in reads: M2 rests on two sequences and the paper's words.
+- That the paper's record is the model's. The record as the paper prints it does not reproduce its peaks here (4 of 8);
+  the printed formula may have been read too literally.
+- A tick, a record never read (ERA), or a decay beyond the cavity's own (R1435).
+- The points of Fig. 3 are read from a small bitmap by a rule settled in view of the answer. The references are from
+  memory but for the paper. `npm test` was not run.

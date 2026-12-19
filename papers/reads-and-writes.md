@@ -1026,14 +1026,14 @@ step is exact in slopes, tan(Ω/2)/t = (1 − γ)/(1 + γt²), its ½ the limit 
 as the step shrinks, and a cycle of steps keeps the pair exactly at a price in bits each step (THP run 1; Thomas 1926; the
 pair is Ungar's gyration); the angle route's departure is the arctangents' series, its terms growing as γ^(k+1)·t^(2k) (THP
 run 2, to γ ≈ 99.5). Kept through the cycle in K slots of the frame's turn, the step is held to log₂ K binary digits of a turn and
-its rounding repeats: nothing is kept below K = π/|Ω₁|, and above it the drift is linear; the count of steps with the one
+its rounding repeats: nothing is kept until the step reaches past the middle of home's slot (K = 256 here), and above it the drift is linear; the count of steps with the one
 step pair keeps the whole exactly in 29 bits (KSC run 1). Laid about the kept frame with the thumb at the step's own scale,
 the slots keep a turn at every K and the drift falls one to three orders at the same K; with the thumb geared by the one-bit
-read, K = 2 and no call, the drift stops at 0.0052 rad, paid for by a thumb that gains a bit each step (KSC run 2). When the step varies, the count's shortcut is gone and the one-bit
+read, K = 2 and no call, the drift stops at a leftover slope of 0.0026, paid for by a thumb that gains a bit each step (KSC run 2). When the step varies, the count's shortcut is gone and the one-bit
 cycle follows only with memory in its gear: a gear that only converges fails, one that re-opens follows a smooth change but
-sinks below a jump, and a floor on its step bounds a jump's lag (0.41 rad here) by giving up precision (KSC run 3). The slots need no call: read by the handover's signs they are the arctangent's at
+sinks below a jump, and a floor on its step bounds a jump's lag (a leftover slope of 0.21 here) by giving up precision (KSC run 3). The slots need no call: read by the handover's signs they are the slots the angle route gives at
 every K to 2²⁰, and the kept middle needs only square roots; a gear moved in equal heat is no cheaper than one moved in the
-slope, so the read is free in heat and the thumb's write cheapest in the slope (KSC run 4, HOV's route).
+slope, so the read is free in heat and the thumb's write cheapest in the slope (KSC run 4, HOV's route). KSC's errors are leftover slopes, the whole's pair against the kept frame's with whole turns counted, and runs 1 to 3's angles are the writer's (R1697).
 
 **Gauss–Bonnet, from no standpoint and from one.** Whole, it is Girard (1629), Gauss (1828), Bonnet (1848): 4π for the
 sphere, the double vantage's, a completion. From one standpoint the turn between frames is ρ = −z_ij/z_ji, composed by
@@ -1757,6 +1757,37 @@ every meeting in that time. Every piece is decoherence theory (Joos and Zeh 1985
 with three predictions killed. Nothing here says whether a record never read is a write (Chapman et al. 1995 regained
 the contrast by selecting on the photon), and R1435 stays open. The reading is ours and was not searched for.
 
+**One write by many reads** (QND). DCH measured what a pair loses at a meeting and never which slot was kept. §5 says a
+write of K slots can be held whole or synthesized from reads at K = 2, and a measured play does the second (Guerlin et
+al. 2007). A field of a few photons stands in one of eight slots. Atoms cross it one at a time; each leaves at a
+half-slope a from a pivot, set by the slot, and is read at K = 2 with the heat 1/(1 + a²) as its chance. Exactly: two
+slots at half-slopes a and b from the pivot give records of overlap (1 + |a||b|)/√((1 + a²)(1 + b²)), the h of the two
+slopes' sizes subtracted by tangent addition. So a read holds a slope's size from its pivot and not its side: a slot
+and its mirror image in the pivot are not told apart, and with one pivot the eight slots are five classes however many
+reads (2.25 of log₂ 5 = 2.32 bits at 64 reads). The play moves the pivot (R1665); four pivots an eighth of a turn apart
+tell every two slots apart, neighbours at the pair's own h. No read tells two slots apart at less than their own h
+(Fuchs and Caves 1994): the loss DCH measured and the record's gain are two sides of one meeting, and the gain is never
+the faster. One read holds 0.45 bits at full contrast and c²/(4 ln 2) at small contrast c, the level start again; bits
+do not add (a cycle of four holds 1.40, not 1.80); and the chance that the kept slot is wrong falls, late, by the
+neighbours' overlap a read (0.0834 a read against 0.0792 at full contrast). From a flat start, 100,000 simulated
+sequences keep each slot as often as the paint weights it, within 1.9 standard errors. On the measurement, at the
+paper's stated numbers (contrast 0.674, a photon's turn 0.233π, four pivots in random order, 110 atoms in 0.0256 s, the
+cavity's time 0.130 s, a mean of 3.82 photons, 2,000 sequences) and with nothing fitted: the eight peaks of the paper's
+histogram, read from its picture, are 0.043, 0.089, 0.142, 0.158, 0.145, 0.098, 0.058, 0.032 against simulated 0.036,
+0.089, 0.149, 0.163, 0.142, 0.100, 0.057, 0.032, all eight inside the band for 2,000 sequences; the share of sequences
+that settle is 0.769 against the paper's 0.77; and the kept slots follow the paint as it stood at the middle of the
+reading (a mean of 3.46 against 3.82·e^(−T/2T_c) = 3.461, not blind, and the paper's own account). The stream wrote by
+itself, a photon lost, in half the sequences while it was read. A read there holds 0.176 bits, so 3 bits need at least
+17 reads and the play used 110; the record holds 1.14 bits at 10 reads and 2.74 at 110. The reads a write costs were
+tested only weakly (the paper's "after ~50 atoms" of two sequences against a simulated median of 49). Two predictions
+could not be tested: the paper draws the same slot read again and the stream's own steps down, and states no number for
+either. The paper names the other route itself, a photon's turn halved from read to read, "each atom providing a bit",
+the fewest atoms: that is the handover's route (§5), not taken there and not tested here. The eight slots are even in
+the writer's turn, the play's layout, so nothing here bears on the Cauchy's slots. Every piece is the theory of
+repeated measurement (Brune et al. 1990; Bauer and Bernard 2011), a reproduction (R1598) with nothing killed; the
+plan's first clause on the two routes was misstated and is recorded so. The reading, one route of a write by two on a
+measured play, is ours and was not searched for.
+
 **One bit a pass** (OBP). The handover T has stretch T′(s) = 2(1 + T(s)²)/(1 + s²) on both branches, and
 (1/n)Σ ln T′ = ln 2 + [ln(1 + (Tⁿs)²) − ln(1 + s²)]/n: under the Cauchy the mean stretch is ln 2 exactly, one bit a pass
 (Kolmogorov–Sinai), checked in fractions, along 10⁷ orbit points (within 3·10⁻⁶), on LIGO (0.229% under) and KiDS
@@ -2403,3 +2434,18 @@ e-prints (quant-ph/0104035, 2008.00251); the rest are from memory and not checke
 *Added with DCH, 19 December 2026, as they are usually cited. Kokorowski et al. and Hornberger et al. were read in
 their arXiv e-prints (quant-ph/0009044, quant-ph/0303093); the rest are from memory and not checked against the
 originals.*
+
+- Bauer, M. and Bernard, D. (2011). Convergence of repeated quantum nondemolition measurements and wave-function
+  collapse. *Physical Review A* 84, 044103.
+- Brune, M., Haroche, S., Lefevre, V., Raimond, J.-M. and Zagury, N. (1990). Quantum nondemolition measurement of small
+  photon numbers by Rydberg-atom phase-sensitive detection. *Physical Review Letters* 65, 976–979.
+- Chernoff, H. (1952). A measure of asymptotic efficiency for tests of a hypothesis based on the sum of observations.
+  *Annals of Mathematical Statistics* 23, 493–507.
+- Fuchs, C. A. and Caves, C. M. (1994). Ensemble-dependent bounds for accessible information in quantum mechanics.
+  *Physical Review Letters* 73, 3047–3050.
+- Guerlin, C., Bernu, J., Deléglise, S., Sayrin, C., Gleyzes, S., Kuhr, S., Brune, M., Raimond, J.-M. and Haroche, S.
+  (2007). Progressive field-state collapse and quantum non-demolition photon counting. *Nature* 448, 889–893.
+  arXiv:0707.3880.
+
+*Added with QND, 19 December 2026, as they are usually cited. Guerlin et al. was read in its arXiv e-print (0707.3880);
+the rest are from memory and not checked against the originals.*

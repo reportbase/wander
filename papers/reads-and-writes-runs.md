@@ -1,6 +1,49 @@
 
 
 
+## 80. One write by many reads, on a measured play (QND run 1)
+
+`plans/qnd-plan.md`, `runs/qnd/qnd.py` (`run1.txt`), `bands.py` (`run1-bands-model.txt`, `run1-bands-paper.txt`), `qnd_data.py`
+(`run1-data.txt`); SPN "QND run 1". mpmath at 40 digits and enumeration for the reads, seeded numpy for the sequences; the paper's stated
+numbers from its e-print's text and the eight peaks of its Fig. 3 from the picture, a bitmap (Guerlin et al. 2007, arXiv 0707.3880).
+Predictions X1 to X5 and M1 to M4 written first and merged before the run's scripts and before any number of the paper was read; the bands
+from simulated whole samples at the paper's numbers before the picture was opened.
+
+- Run 1 (19 Dec 2026, Tom: "yes, write the QND plan and run it"): **nothing killed; X1 to X5, M1a, M1b and M2 held; M3 and M4 not
+  testable.**
+- The model. A field of a few photons stands in one of K = 8 slots. An atom's pair leaves it at a half-slope a from the pivot set by the
+  slot, and is read at K = 2 with chance 1/(1 + a²), the heat, at full contrast. The record is the product of the reads' likelihoods from a
+  flat start; the kept slot is the one it ranks first.
+- Exact, all held. Two slots at half-slopes a and b from the pivot give records of overlap (1 + |a||b|)/√((1 + a²)(1 + b²)), the h of the
+  slopes' sizes subtracted by tangent addition (600 pairs to 3.2·10⁻⁴⁰): the pair's own h on one side of the pivot, 1 for a slot and its
+  mirror image, never under the pair's own. One pivot leaves five classes of eight slots and at most 2.247 of log₂ 5 = 2.322 bits at 64
+  reads; four pivots an eighth of a turn apart tell all 28 pairs apart, neighbours at 0.92388 at every pivot. From a flat start 100,000
+  sequences of 200 reads keep each slot within 1.88 standard errors of the paint. One read holds 0.4496, 0.2553 and 0.0933 bits at
+  contrasts 1, 0.8 and 0.5; bits/c² tends to 1/(4 ln 2) (off by 3·10⁻⁵ at c = 1/64); a cycle of four holds 1.399 against 1.798 if bits
+  added. The kept slot is wrong in 1.9·10⁻⁵ of sequences at 120 reads and c = 1, falling 0.0834 a read against −ln ρ = 0.0792.
+- A fault in the plan: X3's averaged share is true of a record started from the paint, not from a flat start. The script tests it so; the
+  plan's words stand.
+- The paper's numbers: A = 0.907, B = 0.674, a photon's turn 0.233π, pivots at −0.464π, −0.229π, −0.015π, 0.261π in random order, 110 atoms
+  in 0.0256 s, T_c = 0.130 s, n_t = 0.05, n₀ = 3.82, 2,000 sequences.
+- M1a held, not blind: the paper's fitted mean 3.46 ± 0.04 against n₀·exp(−T_seq/2T_c) = 3.4614.
+- M1b held: the eight peaks read from the picture (0.0433, 0.0892, 0.1417, 0.1583, 0.1450, 0.0983, 0.0583, 0.0317) against the simulated
+  shares of sequences whose mean number ends within 0.1 of a whole number (0.0364, 0.0894, 0.1491, 0.1634, 0.1420, 0.1000, 0.0571, 0.0318):
+  8 of 8 inside the central 98% for 2,000 sequences, and 8 of 8 to the letter of the plan. With the record built as the paper prints it (A
+  + B cos, A − B cos): 4 of 8, reported as a variant.
+- M2 held, weakly: the simulated reads at which the first slot first holds 0.9 run 22, 49, 104 at 1%, 50%, 99%; the paper says "after ~50
+  atoms" of two sequences.
+- M3 (the same slot read again) and M4 (the stream's own writes) not testable: the paper draws histories, chosen as rare, and states no
+  number.
+- Reported only, chosen on reading the text: in a peak 0.769 simulated against the paper's 0.77; Poisson fitted to the peaks 3.398 (3.256
+  to 3.570) against 3.46; the peak at 0 over the law 0.011 (0.001 to 0.020) against 0.019 ± 0.006. At the paper's numbers a read holds
+  0.1757 bits, 3 bits need 17.1 reads at least and 110 were used; the record holds 1.14 bits at 10 reads, 2.35 at 50 and 2.74 at 110. The
+  stream writes during the reading in 0.515 of sequences. Poisson at 3.82 puts 0.0411 at 8 or more, the paper says 3.5%.
+- The paper names the handover's route itself (a photon's turn halved from read to read, "each atom providing a bit") and did not take it.
+- The picture's reader failed three times before it gave a reading; its rule was settled with the simulated peaks in view. `npm test` not
+  run.
+- A reproduction (R1598): repeated measurement (Brune et al. 1990), the overlaps (Fuchs and Caves 1994), the rate (Chernoff 1952). The
+  reading, the experiment as one route of a write by two and DCH's loss beside the record's gain, is ours and was not searched for.
+
 ## 79. When a write lands, and how much of one (DCH run 1)
 
 `plans/dch-plan.md`, `runs/dch/dch.py` (`run1.txt`), `dch_data.py` (`run1-data.txt`); SPN "DCH run 1". Fractions and mpmath at 40 digits
@@ -62,6 +105,8 @@ and edges pay π), fractions for the record and the count. Predictions K1 to K5 
   −0.007116 rad (slope's −0.005180), a root per address bit each act (500,500); re-opening −0.05606 on the smooth play
   (slope's −0.05876), stranded on the rough; floored, a jump's lag 0.59 rad (2⁻²⁴) or 0.40 (2⁻¹⁸) and 0.0122 rad left
   each pair of jumps, cause not worked out.
+
+- Restated as slopes (19 Dec 2026, Tom: "yes, correct the records and restate the errors as slopes"; R1697): `runs/ksc/slopes.py`, `slopes.txt`. The radians above are the writer's translation of a leftover slope with whole turns counted, the whole's pair against the kept frame's; every recorded value matched. Runs 1 to 3's slot writes went through the arctangent and tangent (the angle route); run 4's handover gives the same slots with no call. Headlines: run 1's dead band two whole turns and σ = −0.402, K = 256 two turns and −0.803, 2²⁰ 0.00077; run 2 fixed K = 2 one turn and −0.296, geared −0.00259; run 3 smooth halving two turns and −1.155, reopening −0.0294, rough floored 0.207; run 4 halving −0.00356, floors 0.279 and 0.178.
 
 ## 77. Thomas's ½ by the two routes (THP runs 1 and 2)
 

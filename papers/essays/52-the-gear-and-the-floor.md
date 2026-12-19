@@ -19,7 +19,8 @@ KSC ended on that strap, and on what has to be added to it before it can follow 
 
 The play is THP's. A velocity at half the speed of light is turned a little each step, and each step leaves the moving
 frame turned back by Thomas's small angle. Held as a pair of fractions the step is exact: its half-turn slope is
-−40/6001, and over a thousand steps the frame turns by 13.33 rad. KSC asks how that run of steps is kept through the
+−40/6001, and over a thousand steps the frame turns by two whole turns and a little more (13.33 rad in
+the writer's angle). KSC asks how that run of steps is kept through the
 read–write cycle, where each act keeps one slot of K and the next act is laid on what was kept.
 
 ## The first run: slots laid on the whole turn
@@ -38,13 +39,14 @@ laid about the kept frame, in the one facing the step always falls in, with the 
 the step's slope.
 
 Every K now kept a turn, K = 2 included, and the error at a thousand steps fell by one to three orders at the same K:
-0.019 rad at K = 128, where the first run had lost all 13.33; 7.9·10⁻⁶ at K = 2²⁰, against 0.0015. Where the slots are
+a leftover slope of 0.0096 at K = 128, where the first run had lost the whole turn; 4.0·10⁻⁶ at K = 2²⁰, against
+7.7·10⁻⁴. Where the slots are
 laid matters as much as how many there are. The error still grew with N, a fixed rounding of a fixed step; and it did not
 fall steadily with K, since which slot the step lands in, and how near that slot's middle, decides it.
 
 Then the gear. With K = 2 the read is one bit: is the step above or below the thumb? Halve the interval toward the answer
 and keep the thumb as the step. No root, no π, no call: a comparison of two fractions and a halving. The error stopped
-growing. From step 60 to step 10,000 it stood at −0.0051797 rad, varying by 10⁻²¹. A cycle that reads one bit a step had
+growing. From step 60 to step 10,000 the leftover stood at a slope of −0.0025899, varying by 10⁻²¹. A cycle that reads one bit a step had
 kept Thomas's precession with an error that never grows.
 
 The price had moved. The read stayed one bit a step, but the thumb gained a bit a step, 1,006 bits by step 1,000. A
@@ -63,19 +65,19 @@ one pair, and every exact way pays for every step, 16 to 34 bits a step here. Th
 constancy, not the counting. A rule that makes the steps would be short (the smooth play is three numbers), but the rule
 is the play's; the cycle is given steps.
 
-The slots placed by a fixed thumb held both plays with nothing changed: 5·10⁻⁷ rad and 7.7·10⁻⁶ at K = 2²⁰. Different steps
+The slots placed by a fixed thumb held both plays with nothing changed: leftover slopes of 2.5·10⁻⁷ and 3.9·10⁻⁶ at K = 2²⁰. Different steps
 now rounded different ways and partly cancelled.
 
-The ratchet failed as a ratchet must: closed on the first steps, it could not let out, and lost 14.3 rad on the smooth
-play and a little over a radian for every drop in the rough one.
+The ratchet failed as a ratchet must: closed on the first steps, it could not let out, and lost two whole turns and a
+slope of 1.15 on the smooth play, and a sixth of a turn at every drop in the rough one.
 
 The series' usual gear, which halves its move on a flip and doubles it after three moves the same way, can let out. It
-followed the smooth step with a lag that grew as the step sped up, to 0.059 rad at step 1,000. But in the first still
+followed the smooth step with a lag that grew as the step sped up, to a leftover slope of 0.029 at step 1,000. But in the first still
 stretch of the rough play it refined itself down to a thumb of 202 bits, and when the step dropped it could not climb back
 out: doubling once every three moves, from 2⁻²⁰², does not reach the new step inside a hundred steps. It did no better
 than the ratchet. Precision gained while nothing moved had become the trap.
 
-A floor fixed it. The same gear, never allowed a move finer than 2⁻²⁴, lost 0.41 rad to each drop and got it back on
+A floor fixed it. The same gear, never allowed a move finer than 2⁻²⁴, lost a leftover slope of 0.21 to each drop and got it back on
 each rise, the thumb never longer than 24 bits. Bounded, through every jump.
 
 ## What the floor is
@@ -96,13 +98,13 @@ right frame kept in long ones. Under the floored gear on the jumps it cost more 
 
 Three runs give one table. With a constant step the count wins, 29 bits and exact. With a moving step the count becomes
 the record, and the cheapest way that still bounds the error is the one-bit cycle with a gear that can let out and a floor
-under it: one bit a step read, a thumb of at most 24 bits carried, the error held near 0.4 rad. Each way puts the
+under it: one bit a step read, a thumb of at most 24 bits carried, the leftover slope held near 0.2. Each way puts the
 information somewhere: in K, in the thumb, in the record. None of them makes it go away.
 
 That is a reading of a play, not a law of the stage. The step is a boost, so the play is not a relation space (R1692);
 no measured stream was used; and the third run's floor and starting thumb were chosen before it ran, not found.
 
-The third run had one kill, and it is owned. A value from the floored gear came out at −0.0041649 rad. The plan had
+The third run had one kill, and it is owned. A value from the floored gear came out at −0.0041649 rad (the plan wrote its numbers in the writer's angle). The plan had
 it as −0.00417, a figure rounded twice on its way from the scratch arithmetic to the page. Its band was half a unit of the
 last digit, and it missed by five millionths. The gear did what was predicted; the writing did not, and the kill stands.
 Later plans write their numbers from the full value.
@@ -110,3 +112,9 @@ Later plans write their numbers from the full value.
 The next questions are plain. A step that varies at random, with no blocks to adapt between. A floor set from the play's
 own scale. A gear that moves in the logarithm of the thumb. And whether the floored gear's sawtooth lag is the lag a known
 tracking filter gives on the same play, which would make it a reproduction rather than a curiosity.
+
+*Dated note, 19 December 2026 (Tom: "why arctangent that make me uncomfortable", then "yes, correct the records and
+restate the errors as slopes"; R1697): the errors here are leftover slopes, the half-turn slope of the whole frame's pair
+against the kept frame's, with whole turns counted; for small errors the slope is about half the angle. The runs measured
+them in radians, through the arctangent, which is the writer's translation, and the first three runs laid or read their
+slots through it as well; `runs/ksc/slopes.txt` gives each in both.*

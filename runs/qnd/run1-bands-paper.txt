@@ -1,0 +1,38 @@
+parameters: {'K': 8, 'c': 0.674, 'p0': 0.4535, 'pivots': '-0.464,-0.229,-0.015,0.261', 'R': 110, 'nbar': 3.82, 'Tc': 0.13, 'Tseq': 0.0256, 'nth': 0.05, 'nseq': 2000, 'thr': 0.9, 'samples': 400, 'Phi': 0.233, 'order': 'random', 'record': 'paper'}
+
+kept slot, share of sequences (mean over samples; central 98% of a sample of nseq):
+  slot 0  0.0389   0.0290 to 0.0490
+  slot 1  0.0904   0.0745 to 0.1040
+  slot 2  0.1827   0.1635 to 0.2005
+  slot 3  0.2412   0.2195 to 0.2645
+  slot 4  0.2095   0.1890 to 0.2285
+  slot 5  0.1379   0.1215 to 0.1590
+  slot 6  0.0675   0.0550 to 0.0805
+  slot 7  0.0319   0.0230 to 0.0410
+mean kept slot 3.3350, central 98% of a sample: 3.2515 to 3.4270
+  Poisson folded at the start of the reading (mean 3.8200): 0.0466 0.0942 0.1640 0.2051 0.1950 0.1488 0.0947 0.0517; mean slot 3.4909
+  Poisson folded at the middle of the reading (mean 3.4618): 0.0474 0.1148 0.1901 0.2176 0.1879 0.1300 0.0750 0.0371; mean slot 3.2594
+  Poisson folded at the end of the reading (mean 3.1372): 0.0535 0.1397 0.2147 0.2237 0.1753 0.1099 0.0575 0.0258; mean slot 3.0160
+mean of the record's mean (sum n P(n)): 3.3378
+
+the record's mean <n> within 0.1 of a whole number (the paper's peaks), share of sequences; central 98% of a sample:
+  peak 0  0.0290   0.0210 to 0.0365
+  peak 1  0.0680   0.0550 to 0.0820
+  peak 2  0.1403   0.1240 to 0.1560
+  peak 3  0.1914   0.1735 to 0.2110
+  peak 4  0.1689   0.1505 to 0.1885
+  peak 5  0.1100   0.0945 to 0.1290
+  peak 6  0.0507   0.0395 to 0.0620
+  peak 7  0.0220   0.0155 to 0.0300
+  in a peak: 0.7803, central 98% 0.7590 to 0.8000; outside (the background): 0.2197
+  mean number over the peaks: 3.3401, central 98% 3.2380 to 3.4229
+  Poisson fitted to the peaks: mean 3.5310, central 98% 3.4199 to 3.6443
+  peak 0 over the fitted law at 0: 0.0061, central 98% -0.0021 to 0.0139; the stream starts at 8 or more in 0.0411
+
+reads to a write (first read at which the top slot holds 0.90): reached in 0.9843 of sequences
+  quantiles of the count among those reached: 1% 21, 5% 26, 25% 34, 50% 42, 75% 56, 95% 83, 99% 101
+  top slot at the end: share above 0.9 0.7827, above 0.5 0.9999
+  kept slot = the stream's slot at the end 0.6378, at the start 0.6344
+
+the two halves of the reads name the same slot: 0.5363, central 98% of a sample 0.5125 to 0.5610
+  where the stream did not write: 0.6876 (share of sequences with no write 0.4850)

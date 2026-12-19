@@ -1,0 +1,35 @@
+X1  a read holds a slope's size and not its side (full contrast)
+  600 pairs: largest gap from the formula 3.2e-40; the read's overlap under the pair's own h by at most 1.61e-40
+  same side: the read's overlap is the pair's own h to 3.2e-40; mirrored: it is 1 to 0.0
+  X1: held 
+
+X2  eight slots; one pivot and four
+  one pivot: classes [[0], [1, 7], [2, 6], [3, 5], [4]]
+  mirrored pairs at overlap 1 to 0.0
+  one pivot, flat paint: the record holds 1.04468, 1.88222, 2.24676 bits at 4, 16 and 64 reads (log2 5 = 2.32193)
+  four pivots: all 28 pairs under 1: True; neighbours at each pivot between 0.923879532511 and 0.923879532511 (cos(pi/8) = 0.923879532511)
+  overlap a read, slots 1 to 4 apart: 0.92388, 0.771105, 0.594604, 0.0
+  X2: held 
+
+X3  two routes, one weight (no writes by the stream)
+  enumeration, R = 1 to 12, three paints, three contrasts: the averaged share is the paint to 7.12e-40
+  simulation, 100,000 sequences of 200 reads at c = 0.8, record from a flat start:
+    paint  0.0465 0.0952 0.1654 0.2059 0.1948 0.1478 0.0936 0.0508
+    kept   0.0473 0.0969 0.1639 0.2041 0.1953 0.1480 0.0940 0.0504
+    in standard errors +1.27 +1.88 -1.25 -1.40 +0.40 +0.16 +0.44 -0.60; kept slot is the stream's in 0.9994
+  X3: held 
+
+X4  the bits a read holds (flat paint, mean over the pivot cycle)
+  c = 1: one read 0.449562 bits (plan: 0.4496); 3 bits need at least 6.673 reads; a cycle of four holds 1.39912, four times one read 1.79825
+  c = 0.8: one read 0.25528 bits (plan: 0.2553); 3 bits need at least 11.75 reads; a cycle of four holds 0.867879, four times one read 1.02112
+  c = 0.5: one read 0.0932543 bits (plan: 0.0933); 3 bits need at least 32.17 reads; a cycle of four holds 0.350356, four times one read 0.373017
+  c = 1/64: bits/c^2 = 0.36068477; 1/(4 ln 2) = 0.36067376; off by 3.05e-5
+  X4: held 
+
+X5  the cost of a write (flat paint; the kept slot wrong, by enumeration over the counts at each pivot)
+  c = 1.0: rho = 0.92388, -ln rho = 0.07917; wrong at 40, 80, 120 reads: 0.01649, 0.0005304, 1.884e-05; ln(P(80)/P(120))/40 = 0.08344, +5.4% from -ln rho
+  c = 0.8: rho = 0.97082, -ln rho = 0.02962; wrong at 40, 80, 120 reads: 0.1236, 0.0294, 0.007647; ln(P(80)/P(120))/40 = 0.03367, +13.7% from -ln rho
+  c = 0.5: rho = 0.99020, -ln rho = 0.00985; wrong at 40, 80, 120 reads: 0.3737, 0.2092, 0.124; ln(P(80)/P(120))/40 = 0.01306, +32.6% from -ln rho (reported only)
+  X5: held 
+
+Killed: none

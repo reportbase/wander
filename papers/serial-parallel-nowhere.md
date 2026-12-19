@@ -9063,6 +9063,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **The sort** is `plans/stage-audit.md`: paint tests, tests of the read and the write, exact mathematics of the stage, reproductions by the read's route.
 - **R1696** (18 Dec 2026; Tom: "please don't run any tests that don't explore the read write hypothesis").
   - **The ruling.** A new test must explore the read–write hypothesis: put a stream, the cycle or the two vantages' routes through the read's machinery and measure what is held, kept, lost or paid (K slots on a stream, a bit left, a slot kept, reads synthesized into writes, a total or mean needed or not), preferably on paint that is not Cauchy, against the double vantage's route. A test that only asks whether a stream falls as the Cauchy, or any other law, is not run.
+- **R1697** (19 Dec 2026; Tom: "why arctangent that make me uncomfortable", then "yes, correct the records and restate the errors as slopes").
+  - **The ruling.** A cycle's error is a leftover slope: the whole frame's pair carried against the kept frame's pair, their quotient's half-turn slope σ, with the whole turns p counted (the quotient's passes through a zero first part), all in pairs, no root and no call. Radians appear only as the writer's translation (2pπ + 2 arctan σ), labelled so; never as the read's number.
+  - **No arctangent in a read or a write.** The slot is found by the handover's signs (HOV's route, KSC run 4), a kept middle by inverse handovers (square roots only). KSC runs 1 to 3 put the angle route into the read (run 1 laid equal arcs and read them back by atan2; runs 2 and 3 found the slot by atan and the middle by tan); their slots equal the handover's (run 4, 20,000 of 20,000 a play), so no number changes, but the route was the double vantage's. "Two calls a step" is withdrawn as the cycle's cost: it was that route's.
+  - **The records** are restated, not rewritten: `runs/ksc/slopes.py`, `slopes.txt` give (p, σ) for every KSC headline, each matching its recorded radians; `plans/ksc-plan.md` "Records corrected", runs file §78, *Reads and Writes* (Three loops), essays 50 and 52.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -10170,6 +10174,49 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   made after, the many-photon size not blind, the line's straightness held by 0.003, the script's fault, the fifth
   series untested, one number fitted a series, the two looks after the kills, the reading not searched. A reproduction;
   whether a record never read is a write stays open. Card `#e51`, README row. No number of the run changed.
+- **QND plan written** (19 Dec 2026; Tom: "explore the read write hypothesis", then "other sessions are working on the
+  hypothesis. avail yourself of their recent work", then "yes, write the QND plan and run it"; `plans/qnd-plan.md`,
+  `runs/qnd/bands.py`; no new rule). The code was checked free. An exploration first proposed ERA (what a later read of
+  the record does to the pair; the eraser), then, on Tom's word, was laid on the other sessions' work: one write by two
+  routes (HOV, UNQ), the cycle closed with no ledger, reads synthesized into a write from moved pivots (R1664, R1665).
+  DCH had measured what a pair loses at a meeting and never which slot was kept. QND puts route B on a measured play: a
+  field of a few photons in one of eight slots, read by atoms one at a time, each a K = 2 read at a pivot (Guerlin et
+  al. 2007, arXiv 0707.3880). Predictions X1 to X5 (a read holds a slope's size and not its side; five classes at one
+  pivot; the two routes keep one weight; the bits a read holds, level at small contrast; the cost of a write by the
+  neighbours' overlap) and M1 to M4 (the kept slots follow the paint mid-reading; the reads a write costs; the same
+  slot read again; the stream's own writes), with a rule that what the paper does not report is not testable. Declared:
+  only the paper's title page and its list of pictures had been read; the paper as remembered, with M1's mean not
+  blind; scratch arithmetic; `bands.py` run at remembered numbers (R1668). ERA is kept as the next run.
+- **QND run 1** (19 Dec 2026; `runs/qnd/qnd.py`, `bands.py`, `qnd_data.py`; `run1.txt`, `run1-bands-model.txt`,
+  `run1-bands-paper.txt`, `run1-data.txt`; no new rule). **Nothing killed; X1 to X5, M1a, M1b and M2 held; M3 and M4
+  not testable.** Exact: two slots at half-slopes a and b from a pivot give records of overlap (1 + |a||b|)/√((1 +
+  a²)(1 + b²)), never under the pair's own h, 1 for a slot and its mirror image; one pivot leaves five classes of eight
+  slots; four tell all apart, neighbours at 0.92388; a read holds 0.4496 bits at full contrast and c²/(4 ln 2) at
+  small; bits do not add; the kept slot is wrong at a rate 0.0834 a read against −ln ρ = 0.0792. Measured, at the
+  paper's stated numbers with nothing fitted: the eight peaks of its Fig. 3, read from the bitmap, all inside the bands
+  for 2,000 sequences (0.0433, 0.0892, 0.1417, 0.1583, 0.1450, 0.0983, 0.0583, 0.0317 against simulated 0.0364, 0.0894,
+  0.1491, 0.1634, 0.1420, 0.1000, 0.0571, 0.0318); the share that settles 0.769 against 0.77 (reported only); the mean
+  3.46 against 3.4614 (not blind); "after ~50 atoms" against a simulated median of 49 (weak). A read there holds 0.1757
+  bits; 110 reads were used where 17 are the least. Owed: X3's first clause was misstated in the plan (true of a record
+  started from the paint) and is recorded so; `bands.py` was extended on reading the text (the paper's turn, random
+  pivots, its histogram's statistic, its printed record as a variant, which gives 4 of 8); the measured values in the
+  text were read with the parameters; the picture's reader failed three times and its rule was settled with the
+  simulated peaks in view. The paper names the handover's route itself ("each atom providing a bit") and did not take
+  it. A reproduction (R1598). *Reads and Writes* §15 has the account, the runs file §80 the record. ERA stays the next
+  run; R1435 stays open.
+- **Essay 53** (19 Dec 2026; Tom: "write an essay on what qnd taught"): `papers/essays/53-the-draught.md`, *The
+  draught: what the photon count taught*, QND run 1 told from a window opened for a draught, the wind from one of eight
+  points: a window tells how far round the wind stands and not on which hand, and the wind can shift while the windows
+  are opened. DCH's half of a write and the other sessions' two routes; one window (the heat 1/(1 + a²), even in a; the
+  overlap of two slots' records, never under the pair's own h, so the loss and the gain are one meeting); four windows
+  (five classes at one pivot, the pivot moved, R1665); many gusts (bits that do not add, the level start, the cost by
+  the nearest rival, the two routes keeping one weight); the cavity (the eight peaks inside the bands, 0.769 against
+  0.77, the paint mid-reading, the stream writing in half the sequences); what could not be asked (the same slot read
+  again and the stream's steps, drawn and not counted); the route not taken (the paper's own "each atom providing a
+  bit", the handover's digits in the other order). Owed, in the body: the plan's misstated clause, the bands' script
+  extended on reading the text, the text read whole, the picture's reader and its rule, the printed record's 4 of 8,
+  the paper's 3.5%, the reading not searched. A reproduction, nothing killed. Card `#e53`, README row. No number of the
+  run changed.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
@@ -10410,6 +10457,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **Measured.** Above a quarter the browse rests more, beyond the band at every K. The best share lies from about 1/6
     to 1/4, steep on the side above.
   - **The page's quarter** is as good as any share tried within the band.
+- **KSC errors restated as slopes** (19 Dec 2026; Tom: "why arctangent that make me uncomfortable", then "yes, correct the records and restate the errors as slopes"; R1697): `runs/ksc/slopes.py` (sha256 63fa15ce…), `slopes.txt` (9e180c54…) carry each KSC run's whole frame against its kept frame as pairs and give whole turns and a leftover slope; every recorded radian value is matched by the writer's translation. Run 1's dead band: two whole turns and a slope of −0.40; K = 256: two turns and −0.80; run 2's geared K = 2: −0.0026; run 3's floored rough play: 0.21; run 4's heat floors 0.28 and 0.18. The plan, runs §78, *Reads and Writes*, essays 50 and 52 and CLAUDE.md updated; KSC runs 1 to 3's slot writes marked as the angle route.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
