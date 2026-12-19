@@ -198,3 +198,6 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 
 - **THP run 2** (19 Dec 2026, Tom: "yes"): `runs/thp/thp2.py`, output `runs/thp/run2.txt`, nothing killed: P4's series with
   the band scaled to the next term, c₆ new. Plan, runs file §77, *Reads and Writes* (Three loops), SPN "THP run 2".
+
+- **Essay 48** (19 Dec 2026, Tom: "write an essay on what thp taught"): `papers/essays/48-the-half.md`, what THP taught;
+  its card on `essays.html` (`#e48`) and its row in `papers/essays/README.md`. SPN "Essay 48".
