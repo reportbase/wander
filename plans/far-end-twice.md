@@ -131,6 +131,16 @@ who holds the record is open (R1664).
   with itself cannot tell apart, where adding and scaling leave nothing. Begun from the whole, the pair is out of
   sight, inside the angle's "mod π"; begun from the single vantage, the weight and the pair come together. The
   classical routes are listed from memory; whether the derivation is stated elsewhere was not searched for (R1619).
+- **Read and write** (Tom, 19 Dec 2026: "the thumb derivation of the cauchy defines many things ignored by classical.
+  the density map, the near field, the far field, the corner.  but those are all part of he read, not the write.
+  classical interprets the cauchy as a write." R1699). What the thumb derivation defines is the read's: the density
+  map, the near field, the far field, the corner. Classical takes the Cauchy as the law of a record: where draws land,
+  counted against a declared total, its scale a fitted amount. It has the same numbers (half the mass inside the scale
+  parameter, 1/X Cauchy again) and gives them no role. So the two are one function used two ways: read, the heat by
+  which one act holds the sweep whole; written, how often a record's slot is kept under an even paint. Of everything
+  the derivation gives, the pair of this note is the one thing that is the write's: it is where the read's own
+  composition stops being able to hold something, and what it cannot hold is two-valued. That is as far as the
+  connection is shown here. It does not show that a record is kept, or why a draw lands where it does.
 - **Not in the paper.** This note changes nothing in *Reads and Writes*. A new core idea goes to Part I first (R1683),
   and whether this is one is Tom's to say.
 
