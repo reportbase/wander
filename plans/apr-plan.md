@@ -331,3 +331,15 @@ carries what the layout does not, the paint's skew.
 Its price against the double vantage's floats is about a third more error on the spread, and a slower follow when the
 spread widens. All of this was predicted from simulation and held, as a reproduction should: Jayant's adaptive
 quantizer read as the cycle, not a new result.
+
+### Note on run 1 and R1698 (19 December 2026, after the run)
+
+R1698 was recorded in another session at 13:57 on 19 December, a minute after this plan was merged and before run 1
+started; this session saw it only afterwards. Read under it:
+- Run 1 is a reproduction wanted for itself, and is marked so: Jayant's adaptive quantizer and its relatives, read as
+  the cycle. It does not support the read–write cycle over the classical account.
+- KAP is a kill only a script could fail. The bands were simulated from the same lines (`cycle.py`) on model streams,
+  so what it tested is that the measured streams are close enough to those models. No claim of the hypothesis's own,
+  committing to a number the classical account does not give, was at stake.
+- What run 1 does record is the cycle's machinery working as stated on measured streams: two comparisons and a
+  two-bit write a cycle, no transcendental call, and location and spread held at every width.
