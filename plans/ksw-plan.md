@@ -312,3 +312,85 @@ near field's half did well only at large K.
 **Not claimed.** Why a darkening that is too large makes the browse rest more is not shown. One reading: a whole near
 field taken leaves the pick with only the far slots, and their wide spans average the paint toward its coarse level.
 Nor is the best share at each K measured; that would be a run of its own.
+
+### Run 4: predictions (19 Dec 2026, Tom: "yes, plan and run KSW run 4"; written and committed before the run)
+
+Run 4 asks which share of the next read a write should darken at each K.
+
+**The mark.** The mark is symmetric about the next pivot: [p₁ − c·H₁, p₁ + c·H₁]. It covers a share f of the next
+read's heat, with c = tan(πf/2). That is the writer's conversion, done once per run by the script and never by the page.
+- The shares are f = 1/64, 1/32, 1/16, 1/8, 1/4 and 1/2; 1/2 is run 3's near field.
+- The mark's level is taken as the page takes one: the paint's mean over the span when written, fading by e^(−1/GROW)
+  an act.
+- Everything else is runs 1 to 3's: K = 8, 16, 32, 64 and 128, the five streams, 2,000 acts, the floor at 10⁻⁶, the
+  stream not changing. The unwritten counts are run 1's.
+
+For each K and f, the score is the median over the five streams of the acts at the floor. **The best share** at a K is
+the f with the least score; ties go to the smaller f.
+
+**Known beforehand** (run 3, with marks shaped differently):
+- At K = 8 the page's mark (share 0.24) left the browse freer than half.
+- At K = 128 half (median 368) did better than a sixteenth's mark (share 0.17, median 480).
+So the best share should rise with K.
+
+**Predictions.**
+- **Y1.** The best share at K = 128 is larger than the best share at K = 8.
+- **Y2.** The best share does not fall from one K to the next, from K = 8 to 128.
+- **Y3.** At every K, the best share's score is at most half the median unwritten count. Some share frees every K.
+- **Y4.** At every K from 16 to 128, the best share's score is at most K = 16's best score plus 200. Chosen per K, the
+  share takes away the rise past K = 16.
+- **Y5.** The routes keep the same slot in every write, and every mark's span is at the level after its write to within
+  10⁻¹².
+
+**Kills.**
+- **KSP** Y1 fails.
+- **KSQ** Y2 fails.
+- **KSR** Y3 fails.
+- **KSS** Y4 fails.
+- **KST** Y5 fails.
+
+Every score is reported for every K and f, with each stream's range.
+
+### Run 4 (19 Dec 2026)
+
+The script is `runs/ksw/ksw4.mjs`. Its output is `runs/ksw/run4.txt`, with every row in `run4.json`; the sha256 values
+are in `runs/ksw/run4-sha256.txt`. There were 150 runs of 2,000 acts, and the whole took 52 s. **Y2, Y4 and Y5 held. Y1
+was killed (KSP) and Y3 was killed (KSR).** The routes kept the same slot in all 300,000 writes, and every mark's span was
+at the level after its write to within 8.9·10⁻¹⁶. The measured share of each mark in the next read was f to the fourth
+place at every K.
+
+Acts at the floor, of 2,000: the median over the five streams, with the range after it.
+
+| K | f = 1/64 | 1/32 | 1/16 | 1/8 | 1/4 | 1/2 | unwritten |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 8 | 1,985 (1,969–1,987) | 1,982 (1,967–1,988) | 1,963 (1,958–1,980) | 1,881 (1,590–1,915) | **1,226** (1,175–1,966) | 1,371 (1,050–1,623) | 1,983 |
+| 16 | 1,985 (1,976–1,986) | 1,936 (1,902–1,958) | 1,539 (1,424–1,578) | 578 (413–717) | **477** (282–753) | 908 (713–1,511) | 1,988 |
+| 32 | 1,881 (1,861–1,896) | 1,456 (1,441–1,562) | 697 (617–820) | 279 (258–824) | **128** (16–658) | 559 (415–956) | 1,991 |
+| 64 | 1,600 (1,496–1,819) | 923 (893–1,389) | 514 (407–1,725) | 167 (117–963) | **56** (7–790) | 262 (40–1,338) | 1,989 |
+| 128 | 1,483 (1,168–1,565) | 894 (729–920) | 480 (363–594) | 142 (91–948) | **108** (15–750) | 368 (134–985) | 1,991 |
+
+- **Y1 killed (KSP).** The best share does not rise with K: it is a quarter at every K. Run 3's comparison, which
+  suggested it, set marks of different shapes against each other: the page's kept slot lies to one side of the next
+  pivot, while these marks lie symmetric about it.
+- **Y2 held,** but only because the best share is the same at every K.
+- **Y3 killed (KSR).** No share tried frees K = 8 below half its unwritten count; its best is 1,226 of 1,983.
+  - Every K from 16 up is freed, the best scores 477, 128, 56 and 108.
+- **Y4 held.** With the quarter, K = 32, 64 and 128 rest less than K = 16, not more. Chosen per K, the share takes away
+  the rise past K = 16, and resting falls with K up to 64.
+- **Y5 held.**
+
+**What the run shows.** Among the six shares tried, the one that frees the closed cycle most is a quarter of the next
+read's heat, at every K from 8 to 128. That quarter is the half of the near field nearest the next pivot: c = tan(π/8)
+thumbs either side.
+- With it, the browse rests least at K = 64 (median 56 of 2,000).
+- The rise past K = 16 in runs 1 to 3 was the page's mark covering a share that falls as 1/K, not anything about large
+  K.
+- Either side of the quarter, resting grows: at an eighth or a half it is two to five times more from K = 16 up, and at
+  1/64 the browse barely moves.
+- K = 8 is the exception: no share tried frees it to half. It has one finite slot a side past the corner (A2), and that
+  may be too few.
+
+**Not claimed.**
+- The best share is located only to the factor of two between the shares tried.
+- The streams spread widely at the quarter (7 to 790 at K = 64), so a median of five places it, not a band.
+- Why a quarter is not explained.
