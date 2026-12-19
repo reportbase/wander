@@ -17,6 +17,9 @@ into the paper").*
 *19 December 2026, later: §5's closed cycle gains how much a write takes (KSW runs 1 to 4); the write takes a quarter of the
 next read, as `browse-cycle.html` now does (Tom: "yes, write it into the paper").*
 
+*19 December 2026, later still: §5 gains where the browse goes (LBR runs 1 to 5, TRV run 1): set by the stream, not by
+the cycle (Tom: "yes", to writing the qualifier into §5).*
+
 ---
 
 ## Opening
@@ -452,6 +455,31 @@ write darkens is what sets whether the browse keeps moving; K does not.
 That a quarter is best is placed only between neighbours a factor of two apart, and it is not explained. The page checks on its own
 code that the read and both routes call no angle, trigonometric function or π, and name no record. It is a
 demonstration on a made-up stream, not evidence about any play.
+
+**Where the browse goes is the stream's** (LBR runs 1 to 5 on LIGO strain, TRV run 1 on exact streams, every
+prediction written first). The page's stream has the same amplitude at every scale, and on it the browse keeps moving.
+On other paint it does not always.
+- **On measured paint.** The cycle was run on 508 s of LIGO strain from each of two detectors.
+  - **Whitened power**, white sample to sample: the browse rests at one sample in about 1,900 to 1,990 acts of 2,000,
+    with or without the writes.
+  - **Unwhitened power**, structured over tenths of a second: the quarter frees it from that floor (114 to 518 acts),
+    but it moves only milliseconds to tens of milliseconds.
+  - It does not find the record's loud places, which a full scan of every sample does.
+  - It finds GW150914 in one detector from 0.5 s and 4 s before the merger, and from nowhere 32 s away.
+  - Holding the thumb at the paint's scale makes it rest more (LBR run 4).
+- **A write steers only by darkening part of the next read.** A mark wider than the next read's near field takes the
+  same amount from every slot on both sides of home, which cancels in the beams. The written browse then retraces the
+  unwritten one exactly in 20 of 24 runs (LBR run 5). That is why the share a write takes matters (above).
+- **On exact streams.** The page's 25 sines were run again with their amplitudes reshaped across scale.
+  - The browse's thumb settles where the amplitude lies: at the floor on white paint, near the start on paint that peaks
+    there, and at ten to eight hundred times the start on paint red at every scale.
+  - How far it travels follows the thumb, from about one start thumb (white) to thousands (red).
+  - Equal amplitude at every scale is not needed for travel. What the page's stream shows is a heavy tail: some of its
+    browses go far.
+
+So the cycle's own claims stood throughout: the whole stream held in K slots each act, at a cost fixed from K, and one
+slot kept and carried into the next read, by both routes alike. Where the browse goes, and whether it covers a record,
+is the stream's: its play, not the read's. The cycle is not a search, and it is not offered as one.
 
 **One cycle, not a world of cycles.** This is one read–write cycle, stated operationally. Whether the world is made of
 such cycles is a separate hypothesis (its handle TCK), not argued here. Time, where it enters, is counted in cycles,
