@@ -18,17 +18,19 @@ That is what KSC found, on a play from physics instead of a clock.
 ## The play and the four keepings
 
 The play is THP's: a velocity at half the speed of light, turned a little each step, and each step leaving the moving
-frame turned back by Thomas's small angle, Ω₁ ≈ −0.0133 rad. After a thousand steps the frame has turned by −13.33 rad.
+frame turned back by Thomas's small step, a half-turn slope of −40/6001 (Ω₁ ≈ −0.0133 rad in the writer's angle). After a
+thousand steps the frame has turned back by two whole turns and a leftover slope of 0.40 (13.33 rad).
 THP had already shown that the step can be held exactly as a pair of fractions. KSC asked how the run of steps can be
 kept, four ways.
 
 **The exact record**: every step multiplied in, in fractions. Nothing lost; but the record grows by about fifteen bits a
 step, 15,288 bits after a thousand, and does not stop growing.
 
-**Floats**: the same, in fixed-size numbers. 128 bits, and a drift of about 10⁻¹⁴ rad by the end.
+**Floats**: the same, in fixed-size numbers. 128 bits, and a leftover slope of about 5·10⁻¹⁵ by the end.
 
 **The K-slot write**: the cycle's own way. The frame's turn is kept only as one of K slots, equal in heat, which here
-means K equal arcs of the whole turn. Each step, the kept slot's middle is composed with the step and read back into a
+means K equal arcs of the whole turn (laid in the writer's angle and read back by an arctangent; the single
+vantage reads the same slots by the handover's signs, with no call, as the fourth run showed). Each step, the kept slot's middle is composed with the step and read back into a
 slot, and only that slot is kept: log₂ K bits, the same at every step.
 
 **The count**: keep only how many steps there have been, and the one step pair. The frame is then the step raised to
@@ -38,7 +40,8 @@ the count, worked out when it is wanted.
 
 For K from 2 to 128 the slot never moved. Thomas's step is smaller than half of every such slot, so each act composed
 the step onto the kept slot's middle, read the result back, and found it in the same slot. After a thousand steps the
-frame was kept at no turn at all, and the whole 13.33 rad was lost. That is the clock with only an hour hand.
+frame was kept at no turn at all, and the whole of it was lost: two whole turns and a
+leftover slope of 0.40. That is the clock with only an hour hand.
 
 It is worth saying plainly what this is about the cycle. The thesis says a write keeps one slot and the handover lays
 the kept slot over the whole sweep again, the next act on the same stage (R1653). KSC shows what that leaves out: the
@@ -47,12 +50,13 @@ Small steps repeated are not added up; they are rounded away, every time.
 
 ## Above it, a straight line
 
-At K = 256 the slot first moves, one slot a step. But one slot is 0.0245 rad and the step is 0.0133, so it overshoots
-by 84%, and after a thousand steps it is 11.2 rad off: almost as far as standing still, the other way. As K grows the
-slot fits the step better, and the error falls: 0.29 rad at K = 8,192, 0.0045 at 65,536, 0.0015 at about a million.
+At K = 256 the slot first moves, one slot a step. But one slot's step has a half-turn slope of 0.0123 and Thomas's step
+0.0067, so it overshoots by 84%, and after a thousand steps it is two whole turns and a slope of 0.80 off: almost as far
+as standing still, the other way. As K grows the slot fits the step better, and the leftover slope falls: 0.15 at
+K = 8,192, 0.0022 at 65,536, 0.00077 at about a million.
 But at every K it grows in a straight line with the number of steps. The step is the same every time, so its rounding
 is the same every time, and the errors never cancel. Every K predicted held exactly: the slot moved by the nearest whole
-number to Ω₁K/2π each step, at every K from 2 to 2²⁰.
+number of slots to the step each step (Ω₁K/2π in the writer's angle), at every K from 2 to 2²⁰.
 
 ## Binary digits of a turn
 
@@ -69,7 +73,7 @@ and on a turn the bits are the step's binary expansion, cut off.
 
 The count kept the frame exactly in 29 bits: ten for the number of steps, nineteen for the one step pair, 6001 − 40i.
 Raising the pair to the thousandth power gave exactly the exact record's frame; in floats, by repeated squaring, it came
-within 3·10⁻¹⁵ rad. Against 15,288 bits for the record that kept each step, it is five hundred times smaller.
+within a leftover slope of 1.5·10⁻¹⁵. Against 15,288 bits for the record that kept each step, it is five hundred times smaller.
 
 It is cheap because the play is simple: the step never changes, so the steps need not be kept, only counted. And the
 count is not the K side's way. It is the record of writes counted, R1607's third way to the whole, the N side. On this
@@ -77,7 +81,8 @@ play the whole is kept best by counting writes, not by keeping the slot each wri
 
 ## The K a play demands
 
-How large must K be for the slot to move at all? Larger than π/|Ω₁|. At half the speed of light that is 236, so 256; at
+How large must K be for the slot to move at all? Large enough that the step reaches past the middle of home's slot:
+236 at half the speed of light (π/|Ω₁| in the writer's angle), so 256; at
 a quarter, 1,178, so 2,048; at a tenth, 7,776, so 8,192. All three came out as written. Thomas's turn is of second order
 in the speed, so the K it needs just to register grows as 1/(β²t): small effects need large K. This is R1659's link to
 physics in a concrete case: the K a write needs is set by the play, by the size of what it must keep against the size of
@@ -106,3 +111,9 @@ It is not about relation space: the play is the boost. It used no measured strea
 slots round the whole turn with home at a slot's middle, a choice made before the run and recorded. Two small things in
 the plan were wrong and are owned: home's place was not fixed in it, and it put the count at 36 bits, counting the step
 pair's second part as 13 bits where it is 6.
+
+*Dated note, 19 December 2026 (Tom: "why arctangent that make me uncomfortable", then "yes, correct the records and
+restate the errors as slopes"; R1697): the errors here are leftover slopes, the half-turn slope of the whole frame's pair
+against the kept frame's, with whole turns counted; for small errors the slope is about half the angle. The runs measured
+them in radians, through the arctangent, which is the writer's translation, and the first three runs laid or read their
+slots through it as well; `runs/ksc/slopes.txt` gives each in both.*
