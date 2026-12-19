@@ -9074,6 +9074,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **The ruling.** The classical Cauchy is the baseline. The series' reading must not contradict it: every fact and number of the Cauchy the series uses agrees with the classical one (R1615, R1650), and a statement of the series' that contradicts the baseline is a fault to be found before it is anything else. On that baseline the series has more to say, and says it as its own: where the Cauchy comes from (derived from the single vantage, relations composed in one facing, the heat with no constant, π only at a declared total; the classical routes begin from a whole, R1686, R1601), what it is for (the stage, the cull of N into K, R1695, R1687), which of its two centres is whose (the median the read's, the mean the double vantage's, R1605), and what it leaves (the pair, from the same premises as the weight; one bit a pass). Refines R1650: cite the classical piece for each fact, and claim the derivation and the framing, not only "the reading".
   - **What it does not change.** R1698: the more that is said commits to no number the classical account lacks. R1619: whether a derivation is stated elsewhere is said as searched or not searched.
   - **Refined the same day** (Tom: "the thumb derivation of the cauchy defines many things ignored by classical.   the density map, the near field, the far field, the corner.  but those are all part of he read, not the write.    classical interprets the cauchy as a write."). What the thumb derivation defines is all the read's: the density map, the near field, the far field, the corner. Classical takes the Cauchy as a write: the law of a record, where draws land, each an amount in a unit, counted against a declared total (normalized, with π), its place and scale fitted from the sample, a mean and a variance looked for. That is the N side (R1607, R1658). Kept honest to the baseline: classical has the numbers (half the mass inside the scale parameter, 1/X Cauchy again, the median) as properties of a population, and gives them no role; in the series the scale is the thumb, its quartile the corner, the inversion the exchange. One function, two uses (as R1647's pair): read, the heat by which one act holds the sweep whole; written, how often a record's slot is kept under an even paint, the same numbers. Of everything the derivation gives, only the pair is the write's (`plans/far-end-twice.md`).
+  - **Refined again the same day** (Tom: "here is the thing, the cauchy is the stage to  continuous paint, that  says nothing about the paint itself.    the pain might have not moved at all."). The Cauchy read is the stage to a continuous paint and says nothing about the paint itself: not how it falls, and not that it changed; the paint may not have moved at all between one act and the next, and the stage is the same (R1620, R1695). So the two uses say different things: classical's law of a record is a statement about a paint (draws falling as the heat, so when the paint is even, the play's); the stage is no statement about any paint. Never read a statement about the paint (how it falls, that it moved) off the stage; and the pair the composition leaves is the stage's, left whatever is painted, still or moved, so it does not show that anything in the paint changed.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -10406,6 +10407,25 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and gives them no role. One function, two uses; of what the thumb derivation gives, only the pair is the write's.
   Added under R1699, to its line in CLAUDE.md and as a bullet in `plans/far-end-twice.md`. *Reads and Writes* not
   changed.
+- **The Cauchy, read and written, in §2** (19 Dec 2026; Tom: "yes", to "Shall I write this read-and-write account of
+  the Cauchy into *Reads and Writes* Part I §2?"; then, while it was being written: "here is the thing, the cauchy is
+  the stage to continuous paint, that says nothing about the paint itself. the pain might have not moved at all.").
+  *Reads and Writes* §2 gains three passages. "Where the weight comes from": R1686's two premises in a and b (relations
+  compose by recombining their two parts; the composition reaches every way of standing, the ends included), the three
+  kinds of composing and their weights, the thumb as the one free number. "What the composition leaves: a pair": the
+  horizon composed with itself is home, so a relation composed with itself lands s and s ⊕ ∞ together and no third, the
+  pair the sweep's own ends; adding and scaling leave nothing; a pair is left exactly where the weight's total is
+  proper; under the heat each of the two carries half, so the stage carries no mark of which (`plans/far-end-twice.md`,
+  whose exact checks it cites; nothing was run again). "One function, two uses": the classical Cauchy the baseline
+  (R1699); classical takes it as a write, the law of a record, its routes begun from a whole; the thumb's derivation
+  gives it as a read, with a table of the read's parts against the classical facts; and, from Tom's second statement,
+  the read is the stage to a continuous paint and says nothing of the paint itself, which may not have moved at all,
+  where the law of a record is a statement about a paint, the play's (recorded under R1699 as "Refined again the same
+  day"; a clause in `CLAUDE.md`). The opening's "What kind of claim this is" and the closing's "Classical, and ours"
+  each gain a sentence naming the derivation as the series'. Stated plainly in the paper: the weight forces no write;
+  the connection shown is the pair and no further; no record is shown kept, no draw's landing explained, nothing shown
+  to change in the paint; no number the classical account lacks (R1698). The classical routes are listed as known and
+  the derivation was not searched for (R1619). No run, no script; `npm test` not run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

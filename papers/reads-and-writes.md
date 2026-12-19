@@ -23,6 +23,10 @@ the cycle (Tom: "yes", to writing the qualifier into §5).*
 *19 December 2026, last: Part I says where the hypothesis stands (R1698; Tom: "proceed with your recommendation", then
 "yes" to bringing Part I in line): the opening's claim, §4's K and §5's world of cycles.*
 
+*19 December 2026, after R1699: §2 gains where the weight comes from, the pair the composition leaves, and the Cauchy
+as one function with two uses, classical's as a write and the thumb's as a read (Tom: "yes", to writing the
+read-and-write account of the Cauchy into §2).*
+
 ---
 
 ## Opening
@@ -59,11 +63,14 @@ McCullagh 1996), Jaynes's transformation groups, the baker's map, the quantile q
 large body of work, the Gaussian's counterpart among the stable laws, and no Cauchy fact is presented here as the
 series' own (R1650). What the series adds is an assembly, searched for and not found stated: one definition, relation a
 and relation b, from which one structure follows for every pair, read whole and sized by no one, with things kept apart
-as the writes it leaves. That is a reading. Where a claim was checked, the run is named; where it is a reading, it is
-called one (R1530). Sorted by what could show it false, every claim of the cycle checked so far is an identity of its
-construction or a reproduction: it stands as a complete π-free reformulation, adequate wherever it has been taken, that
-as stated predicts nothing of its own. It would predict something once its tick is tied to something it names or a
-thing's K is named before its data (§4, §5, §16; R1698).
+as the writes it leaves. That is a reading. It adds a derivation too: the Cauchy's weight from relations composed,
+begun from the thumb and from no whole, with the pair the composition leaves and with what it defines taken as the
+read's, where classical takes the Cauchy as the law of a record (§2; R1699). The classical law is the baseline it
+agrees with; whether the derivation is stated elsewhere was not searched for. Where a claim was checked, the run is
+named; where it is a reading, it is called one (R1530). Sorted by what could show it false, every claim of the cycle
+checked so far is an identity of its construction or a reproduction: it stands as a complete π-free reformulation,
+adequate wherever it has been taken, that as stated predicts nothing of its own. It would predict something once its
+tick is tied to something it names or a thing's K is named before its data (§4, §5, §16; R1698).
 
 **How it is kept.** Rulings are tagged R-numbers in SPN (`papers/serial-parallel-nowhere.md`), with Tom's words; runs
 are three-letter codes with their plans in `plans/` and their scripts in `runs/`. This is an internal working document:
@@ -180,6 +187,42 @@ alone, with no chart; the familiar maximum-entropy statement on the line (Kapur)
 chart in disguise, the double vantage's (§15). Each moves the premise; none removes it. What is the relation space's
 own, needing no premise, is the pair, the ends, the corner and the exchange (§1); the weight is laid on them.
 
+**Where the weight comes from.** The premise can be stated in a and b with no angle, as two (R1686). *Relations compose
+by recombining their two parts*: a′ = pa + qb, b′ = ra + ub, which moves the share by a fractional-linear map. A way of
+composing that can be repeated and run backwards is one of three kinds (classical: the one-parameter subgroups of
+PSL(2, ℝ)): adding, s ↦ s + t, which leaves unchanged the weight even in s; scaling, s ↦ ts, whose weight is 1/s; and
+relating, s ⊕ t = (s + t)/(1 − st), whose weight is 1/(1 + s²). *The composition reaches every way of standing, the
+ends included*: only relating does. Adding never moves the horizon and scaling never moves either end; relating carries
+home to t and the horizon to −1/t, and s ⊕ ∞ = −1/s is the exchange with the share's sign turned. So the heat is the
+weight of relations composed. It comes with no constant, and its one free number is a scale, where the corner sits: the
+thumb, which nothing in the two premises sets (§3). The handover of §5 is a relation composed with itself, s ⊕ s. The
+angle, the circle and π are a drawing of this composition at V = H (§6). The three kinds and their weights are
+classical; the derivation in a and b, begun from the thumb, is the series' (`plans/cauchy-own-terms.md`).
+
+**What the composition leaves: a pair.** Hold a share as the pair (a, b); composing is (a, b)(c, d) = (ac − bd, ad +
+bc), with no division, so the ends compose like any other way of standing. Then the horizon composed with itself is
+home: (0, 1)(0, 1) = (−1, 0), ∞ ⊕ ∞ = 0. So a relation composed with itself cannot tell s from s ⊕ ∞: both land on s ⊕
+s. No third does, since s ⊕ s = t ⊕ t only when s ⊖ t is home or the horizon. What the handover cannot tell apart is a
+pair, and the pair is the sweep's own two ends (§5). On the sweep the two are s and 1/s, the far one with its sign
+turned; the edge between them is the corner; and which of the two it was is the sign of a − b, the K = 2 read's slot
+(§3). With the which kept, nothing is lost: s ↦ (which, s ⊕ s) is one to one. No weight, total or π is used in any of
+this. Adding and scaling leave nothing: 2s and, on shares, s² are one to one, and neither has a far end that composes
+with itself to home. For a composition that can be repeated and run backwards these are one fact said four ways
+(classical: such a composition is a line or a circle): it reaches both ends; its weight's integral is proper; some way
+of standing other than home, composed with itself, is home; composed with itself it is two to one. So a pair is left
+exactly where the weight's total is proper, and the two premises that give the heat give the pair.
+
+The weight says what becomes of the pair. Under the heat f, with T the handover, each of the two shares that land on
+T(s) carries exactly half of what stands there, f(s)/|T′(s)| = f(T(s))/2, a rational identity: the stage is the same
+after, and which of the two is fair and independent of what remains (§5, §15). Under another weight the exchange keeps,
+the first which is fair and the stage is changed; under one it does not keep, the which leans. So the stage carries no
+mark of which and cannot give it back: it is kept apart from the stage or it is gone, and kept, it is the slot a cycle
+keeps (§4). Which of the two is kept, and that anything keeps it, are not the composition's. The weight forces no
+write; the composition whose weight it is leaves the pair a write keeps one of. The identities were checked in exact
+fractions on 1,960 shares held as pairs (`plans/far-end-twice.md`). Each fact is classical: the circle's members of
+finite order, the squaring map's degree, the doubling's fair digits (Parry 1964). The statement in a and b, the bit's
+two values as the sweep's two ends, from the heat's own premises, is the series', and was not searched for.
+
 **The corner is the median.** The exchange carries the weight below the corner onto the weight above it, so half the
 heat lies on each side of s = 1, with no total taken: the halves are equal because the exchange swaps them. The corner
 is the median of the relation space under this weight, whatever stuff a and b are, and it is found by every read
@@ -202,6 +245,35 @@ corner and the composition of shares (§5), stay rational. The total has two rou
 chord, each point a fraction, float64 rounding is reached at 20 Gauss–Legendre points (12 when split at the corner),
 exact Simpson error falling as m⁻⁶; by the round trip through a hemisphere's arc it is still 0.014 off at 40 points,
 about 1/n (SWD run 1). The result does not change, only the route.
+
+**One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
+statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
+where draws land, each an amount in a unit, counted against a declared total with π in it, the centre and the scale
+fitted from the sample, a mean looked for and not found (Poisson 1824; Cauchy and Bienaymé 1853). Its routes to the law
+begin from a whole: the tangent of an angle laid evenly round a circle, the ratio of two normal amounts, the stable
+law, the place where Brownian motion first meets a line. The nearest to the route above, the Möbius characterization
+(Knight 1976; Letac 1977; McCullagh 1996), needs no angle; it characterizes the normalized family and names no read and
+no pair. The derivation from the thumb gives the same function as a read: the density map, the near field, the far
+field, the corner, the exchange. None of them is a record. Classical has each as a number and gives it no role:
+
+| The read's part | The classical fact |
+| --- | --- |
+| the thumb | the scale parameter, a fitted amount |
+| the corner | the quartile, one scale from the centre |
+| the near field and the far field | half the mass within one scale of the centre, half beyond |
+| the exchange | 1/X is Cauchy again |
+| the density map, with no constant | the density, normalized by 1/π |
+
+So it is one function used two ways, and they say different things. Read, it is the stage to a continuous paint: the
+weight by which one act holds the sweep whole, and it says nothing about the paint itself. The paint may fall evenly or
+any other way, and it may not have moved at all between one act and the next; the stage is the same (§8). Written, it
+is a statement about a paint: that a record's draws fall as the heat, which is so when the paint is even and not
+otherwise, the play's to settle and never the stage's (R1695). Of everything the derivation gives, only the pair is the
+write's: it is where the read's own composition stops being able to hold something, and what it cannot hold is
+two-valued. The pair is the stage's as well, left whatever is painted, by a paint that stood still as by one that
+moved. That is as far as the connection is shown. It does not show that a record is kept, why a draw lands where it
+does, or that anything in the paint changed, and it commits to no number the classical account lacks (R1698). The
+classical routes are listed as known; whether the derivation from the thumb is stated elsewhere was not searched for.
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
 of ln s it is flat at the corner; in log-odds it is the hyperbolic secant, Jeffreys's prior at twice the scale (R1643);
@@ -2262,7 +2334,8 @@ body of work (R1650): its failed mean and its median (Poisson 1824; Cauchy and B
 1976;
 Letac 1977; McCullagh 1992, 1996), the lighthouse, harmonic measure. What is ours is the framing, and first the
 assembly:
-relation space prior to geometry (R1682), read and write as the two acts on it, the Cauchy as the stage, the K relation
+relation space prior to geometry (R1682), read and write as the two acts on it, the Cauchy as the stage, derived from the thumb and held as a read where classical takes it as the law of a
+record (§2; R1699), the K relation
 space against the N
 relation space (R1658, R1666). One physical prediction is registered, Ω_m = 1/π, its derivation not accepted: 0.3183
 against Planck's 0.3153 ± 0.0073 (0.4σ) and DESI DR2's 0.2975 ± 0.0086 (2.4σ below), to
