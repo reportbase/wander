@@ -410,3 +410,8 @@ from `runs/ksc/pred9.py` (`pred9.txt`), committed before the exact run; predicti
 **KSC run 9** (19 Dec 2026; Tom: "yes"). `runs/ksc/ksc9.py` → `run9.txt`: nothing killed; what a gear keeps of its start;
 run 8's reading corrected in `plans/ksc-plan.md`; essay 54 ("What a gear keeps of its start", dated note), its README row
 and card, and *Reads and Writes* follow. The gear thread closes.
+
+**SWN planned** (19 Dec 2026; Tom: "yes"). `plans/swn-plan.md`: the cycle on the solar wind (NASA OMNI2 hourly proton
+density), the sign rule and KSC's gear against carried means and a day's median, the read's balance A; `runs/swn/swn_common.py`
+(data, keepers, statistics; fetches and checks each year's sha256), `band1.py` → `band1.txt` from 2017–2018 only, committed
+before 2019 is read. Set `SWN_CACHE` for where the year files go.
