@@ -237,3 +237,97 @@ location and spread, the record what is left.
 All of this is a reproduction of Jayant's adaptive quantizer and its relatives, read as the cycle, not a new result.
 
 ## Runs
+
+### Run 1 (19 December 2026; `python3 -I runs/apr/apr.py`, output `runs/apr/run1.txt`, `run1.json`, hashes in `runs/apr/run1-sha256.txt`): KAP not killed; P1 to P9 held on all three streams, 177 checks of 177
+
+Data as planned. The hashes matched FWD run 2's (H1, L1) and ISO run 2's (KiDS rows), through BIT run 1's loaders taken
+by name. The amplitudes are the same `ligo()` with its last line returning H beside the slopes; no exact zeros. The
+band's files were checked against `band-sha256.txt` before the run. The verdicts were computed by the script from
+`band.json` by the plan's rule (×0.9 and ×1.1, ×0.8 and ×1.2 for recoveries, ±0.01 for shares, the shares' band the
+widest over the four widths).
+
+The full scans (the targets) were:
+
+| stream | N | m | D₀ | M₀ | A₀ |
+| --- | --- | --- | --- | --- | --- |
+| LIGO slopes | 2,080,768 | 0.99833 | 0.88487 | −0.00235 | 1.16966 |
+| KiDS slopes | 597,661 | 1.00188 | 0.87999 | 0.00668 | 1.16840 |
+| LIGO amplitudes | 2,080,768 | 0.50003 | 0.61444 | −0.93087 | 0.83656 |
+
+The slopes' D₀ lies within 0.4% of the stage's ln(√2 + 1) = 0.88137, and the amplitudes' within 0.7% of the
+half-normal's 0.61065. The amplitudes' median and mean of ln differ from the half-normal model by its scale, which the
+cycle and the referees do not see.
+
+Track A, the spread jumping (steady relative spread error, the cycle against the double vantage):
+
+| γ | LIGO slopes | KiDS slopes | LIGO amplitudes |
+| --- | --- | --- | --- |
+| 1 | 0.156, 0.118 (1.32) | 0.160, 0.119 (1.35) | 0.162, 0.125 (1.30) |
+| 4 | 0.160, 0.120 (1.33) | 0.157, 0.123 (1.27) | 0.158, 0.128 (1.23) |
+| 16 | 0.160, 0.118 (1.36) | 0.162, 0.121 (1.34) | 0.169, 0.130 (1.30) |
+| ¼ | 0.157, 0.122 (1.29) | 0.163, 0.118 (1.39) | 0.153, 0.124 (1.23) |
+
+The location ratio (cycle over log filter) ran from 0.95 to 1.06. The kept slots' shares (far low, near low, near high,
+far high):
+- on the slopes, from 0.244 to 0.257 at every width;
+- on the amplitudes, 0.284 to 0.291, 0.213 to 0.220, 0.279 to 0.286 and 0.210 to 0.217 (the band's medians 0.288,
+  0.215, 0.285, 0.212).
+
+Spread recoveries, in cycles (cycle, double vantage):
+
+| jump | LIGO slopes | KiDS slopes | LIGO amplitudes |
+| --- | --- | --- | --- |
+| to 4 | 61, 44 | 65, 38 | 62, 48 |
+| 1 from 4 | 51, 74 | 51, 59 | 44, 76 |
+| to 16 | 92, 62 | 99, 46 | 109, 46 |
+| 1 from 16 | 86, 121 | 91, 117 | 85, 123 |
+| to ¼ | 43, 68 | 63, 71 | 51, 69 |
+| 1 from ¼ | 66, 31 | 62, 40 | 54, 34 |
+
+Track B, the scale jumping. Steady location RMS (the cycle, the 1-bit loop, the log filter):
+- LIGO slopes 0.211, 0.206, 0.204;
+- KiDS slopes 0.208, 0.204, 0.206;
+- LIGO amplitudes 0.149, 0.175, 0.145.
+
+Median recovery, in cycles, at 1, 5 and 10 decades:
+
+| tracker | LIGO slopes | KiDS slopes | LIGO amplitudes |
+| --- | --- | --- | --- |
+| the cycle | 54, 78, 92 | 60, 81, 88 | 51, 82, 96 |
+| the 1-bit loop | 78, 262, 491 | 92, 263, 489 | 60, 242, 479 |
+| the log filter | 76, 118, 132 | 68, 114, 132 | 68, 116, 138 |
+
+The 1-bit loop and the log filter repeat BTL run 1's numbers on the slope streams, as they should: the same trackers
+on the same shuffled streams.
+
+Counts. Over 10,000 cycles of each stream, the cycle's scalar lines, instrumented, made no transcendental call and no
+root, two comparisons a cycle, and their pivot's path agreed to the bit with `cycle.py`'s numpy lines. The double
+vantage made one ln a cycle. The aperture's counter ran from −57 to 84 over both tracks and all three streams.
+
+In time order on LIGO's slopes (reported, no prediction), the steady errors were within 6% of the shuffled stream's
+and the recoveries within 15 cycles, except the double vantage's into 16× (36 against 62) and the 1-bit loop's at one
+decade (94 against 78).
+
+- **P1 held** (12 of 12). The cycle's relative spread error was 0.153 to 0.169 at every width on every stream, flat
+  in γ, where QRT's fixed step would have run from 0.05 to 0.44.
+- **P2 held** (12 of 12) and **P3 held** (12 of 12): the cycle pays 1.23 to 1.39 times the double vantage's error,
+  at every width.
+- **P4 held** (12 of 12): the location ties at every width.
+- **P5 held** (36 of 36). The cycle is slower than the double vantage to follow a spread that widens (92 to 109 cycles
+  against 46 to 62 into 16×) and faster to follow one that narrows (43 to 63 against 68 to 71 into ¼).
+- **P6 held** (48 of 48). The record is even on the slopes. On the amplitudes, whose ln is skewed, it is uneven in the
+  model's proportions while both of its bits stay even (the side 0.50, far 0.50).
+- **P7 held** (9 of 9).
+- **P8 held** (27 of 27). The cycle recovered ten decades in 88 to 96 cycles, against the 1-bit loop's 479 to 491 and
+  the log filter's 132 to 138.
+- **P9 held** (9 of 9).
+
+**What it shows.** The cycle at K = 4 holds where a measured stream lies and how wide it is, with nothing added to it:
+one read in the stage's four slots, a two-bit write, and the next read laid from it. It does this on Cauchy paint and on
+paint that is not, with the stage's constants, at every width, with no float in its state and no transcendental call a
+cycle. The second bit, near or far, lifts BTL's slew limit, and it is what holds the spread. The record of kept slots
+carries what the layout does not, the paint's skew.
+
+Its price against the double vantage's floats is about a third more error on the spread, and a slower follow when the
+spread widens. All of this was predicted from simulation and held, as a reproduction should: Jayant's adaptive
+quantizer read as the cycle, not a new result.
