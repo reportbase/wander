@@ -229,3 +229,47 @@ paint exactly when every middle lies in the Cauchy slot ⌊j/2⌋ of the K/2 fac
   - **KUF.** R1's three conditions disagree anywhere.
   - **KUG.** A new face parts before K*, which breaks the bound, or after 2K*.
   - **KUH.** The Cauchy face has a middle out of its pair.
+
+### Run 2 (19 Dec 2026)
+
+The script is `runs/unq/unq2.py`, which keeps run 1's face, address and routes unchanged. Its output is
+`runs/unq/run2.txt`, and the sha256 values are in `runs/unq/run2-sha256.txt`. It took 68 s. **R1 to R4 all held;
+nothing was killed.**
+
+- **R1 held.** For all 27 faces and every K = 4 to 4096, three conditions held together or failed together:
+  - a middle out of its pair;
+  - route B's grouping differing from route A's;
+  - at K ≤ 64, a three-slot paint parting the page's two routes.
+
+  Where no middle was out of its pair, none of the 2,000 dense random paints parted the routes (K ≤ 256).
+  - At σ = 0.5, K = 8: 4 middles misplaced, 0 out of their pairs, no parting.
+  - At σ = 11/8, K = 16: 4 misplaced, 0 out of their pairs, no parting. This case is new.
+- **R2 held.** All twelve new power faces first part at K* or 2K*, none before K*:
+
+  | Faces | First parting K | Where in the band |
+  | --- | --- | --- |
+  | σ = 11/8 | 32 | 2K* |
+  | σ = 5/8 | 16 | K* |
+  | 19/16 and 13/16 | 32 | K* |
+  | 35/32 and 29/32 | 64 | K* |
+  | 67/64 and 61/64 | 128 | K* |
+  | 131/128 and 125/128 | 256 | K* |
+  | 259/256 and 253/256 | 512 | K* |
+
+- **R3 held.** The Cauchy face has nothing out of its pair and nothing misplaced, up to K = 4096.
+- **R4 held.** Run 1's faces part where run 1 found, with σ = 0.5 at 16.
+
+**What UNQ shows.**
+1. **At one K.** The page's two routes keep the same slot for every paint exactly when every middle of the face lies in
+   the Cauchy slot of its pair, at K/2. The Cauchy's slots are the handover's addresses, defined by signs alone (U3).
+2. **At every K.** The routes keep the same slot for every K = 2ⁿ and every paint if and only if the face is the
+   Cauchy's (U5).
+3. **The band.** A face at distance δ from the Cauchy keeps the routes together for every K ≤ 1/2δ. In 27 of 27 faces
+   it parted them at K* or 2K*.
+4. **The edges.** The edge form is rigid. Carrying edges onto edges forces the Cauchy's edges from K = 8 on, and they
+   are the page's recursion (Q2).
+
+The proof uses tangent addition, the page's one square root and the signs of the handover. The arctangent enters only
+the check of U3 and the predictions' δ. This is a reproduction under R1598: in the angle's chart, it is the uniqueness of
+the measure that angle doubling leaves unchanged with a continuous conjugacy, which is classical. The finite-K criterion,
+the band and its rate are the series' own statements, and were not searched for.

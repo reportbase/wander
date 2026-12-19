@@ -1,3 +1,12 @@
+*UNQ, only the Cauchy keeps the routes together (19 Dec 2026, Tom: "yes, plan and run the uniqueness proof").* `plans/unq-plan.md`, with two runs in `runs/unq/` (`unq.py`, `unq2.py`; they need sympy and mpmath). This is HOV's converse.
+
+- **The address.** The handover's address (the binary number spelled by the signs of s, h(s), h(h(s)), and so on) is the Cauchy's heat fraction, defined by signs alone.
+- **At one K.** `browse-cycle.html`'s two routes keep the same slot for every paint exactly when every middle of the face lies in the Cauchy slot of its pair, at K/2.
+- **At every K.** They agree at every K if and only if the face is the Cauchy's.
+- **The band.** A face at distance δ from the Cauchy keeps them together for K ≤ 1/2δ. In 27 of 27 faces it parted them at K* or 2K*.
+
+Run 1 put the criterion at K. Its Q4 was killed when middles strayed into their sibling's slot without parting the routes. Run 2 tested the corrected criterion, and it held. This is a reproduction (doubling's invariant law), and the finite-K statements are ours. `browse-cycle.html`'s route B text points here.
+
 *HOV, the handover's guarantee (19 Dec 2026, Tom: "we're trying to find a geometric truth, something the math guarantees", "yes, prove it exactly").* `plans/hov-plan.md` and `runs/hov/` (`hov.py`, `run1.txt`; it needs python-flint, sympy and mpmath).
 
 The two routes of `browse-cycle.html` keep the same slot for every K = 2ⁿ and every paint, and this is now proved exactly. The proof is the page's own root recursion read through tangent addition:
