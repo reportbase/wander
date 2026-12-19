@@ -10148,6 +10148,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   10⁻⁶ band did not allow the t⁴ term's growth with γ (1.8·10⁻⁵ at a = 9/10); diagnosed after the run in `thp-diag.py`, the
   kill standing. P5 held: the frame cycle keeps α^N exactly at 12.55 bits a step; floats end within 2·10⁻¹⁴ rad, the pairs
   with no call. A reproduction (Thomas 1926; Ungar), the read's machinery on the boost, not a relation space (R1692).
+- **THP run 2 planned** (19 Dec 2026; Tom, asked "Shall I plan THP run 2 with a band scaled to the next term?": "yes"):
+  `plans/thp-plan.md`, Q1 to Q4 written before any script. P4 again with the band 2|c₄|t², the t⁴ term c₄ = γ(γ + 1)(9γ² +
+  4)/45 and the new t⁶ term c₆ = −γ(γ + 1)(135γ⁴ + 72γ² + 44)/945 at speeds and steps not used before (γ to 99.5); c₄ was
+  derived after run 1's diagnosis had measured it, and is said so. Run 1's kill stands.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
