@@ -1,3 +1,7 @@
+*LBR run 3 (19 Dec 2026, Tom: "Run LBR run 3").* `runs/lbr/prep3.py` (`python3 -I`; arm E's strain cached in `/tmp/lbr3` by gwpy) makes arm U's unwhitened paint from run 2's strain and arm E's whitened paint from GW150914's 512 s. `runs/lbr/lbr3.mjs` is run 2's script with the two arms: arm E starts at the merger ± 0.5, 4 and 32 s and counts the event's span as found (26 s).
+
+Unwhitened power frees the cycle from the floor (D2), but the browse still does not travel or find the loud places (D3 to D5 killed). GW150914 is found by H1 from close by and by nothing from 32 s (D6 tied the band, killed; D7 held).
+
 *ERA, what a later read of the record does to the pair (19 Dec 2026, Tom: "Write ERA plan").* `plans/era-plan.md` and `runs/era/`. `era.py` is the exact part, in fractions: a pair met by a third party at overlap h, the third party read later at K = 2 at a pivot. `era_data.py` (`python3 -I`, given the two e-prints' unpacked folders) takes the points of Schwindt, Kwiat and Englert's Figs. 2 to 4 from their Illustrator files and Ma et al.'s Fig. 4 from its PDF, as coordinates.
 
 Run 1: X1 killed on a sign in the plan's wording, M1d killed (K at the fixed basis sits under the square of K at the corner pivot); the rest held. The later read sorts the pair and moves nothing: the meeting is the loss. R1435 stays open.
