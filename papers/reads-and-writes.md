@@ -1788,6 +1788,41 @@ repeated measurement (Brune et al. 1990; Bauer and Bernard 2011), a reproduction
 plan's first clause on the two routes was misstated and is recorded so. The reading, one route of a write by two on a
 measured play, is ours and was not searched for.
 
+**What a later read sorts** (ERA). DCH closed on a record never read and QND on one write by many reads. Between them
+stands what the eraser experiments ask (Scully and Drühl 1982): a pair is met by a third party at overlap h, and the
+third party is read later, at K = 2. Let the third party's two states stand either side of their midline at the
+half-slope tφ, so h = (1 − tφ²)/(1 + tφ²) and D = 2tφ/(1 + tφ²), and let the read's pivot stand at slope τ from the
+midline, with c = (1 − τ²)/(1 + τ²) and w = 2τ/(1 + τ²). Exactly, in fractions, with no root: the read sorts the pair
+into two halves, each on the arc, with contrast (1 − t²)/(1 + t²) and lean 2t/(1 + t²) at t = tφ·τ, the product of the
+meeting's half-slope and the pivot's; the second half is the first at the pivot −1/τ. The halves' contrasts are h ⊞ c
+and h ⊟ c, where x ⊞ y = (x + y)/(1 + xy), in shares (1 ± c·h)/2, and their signed sum by share is h at every pivot: no
+later read moves the pair as DCH left it, wherever the pivot stands. The meeting is the loss; the later read sorts. One
+read tells K = D·w of the way and gives back E = max(|c|, h) of the contrast, and E² + K² = 1 only at the midline
+(nothing told, everything given back, as two halves half a period apart), at the corner pivot (D told, nothing given
+back) or when h = 0; between them it falls short by h²w² or D²c² (Englert 1996; Björk and Karlsson 1998; Englert and
+Bergou 2000). A third party of purity s is sorted as well as a pure one: the pair's contrast is V_u = s·h, K = s·D·w,
+the halves V_u ⊞ c and V_u ⊟ c, at full contrast at the midline for every s, s = 0 included, where the third party
+tells nothing of the way at any pivot. A record met again, by a fourth party at overlap G on the third's corner slots,
+gives back less: G multiplies the pivot's c, and once G ≤ h no read of the third party alone gives anything back. On
+the measurements, the points taken from the e-prints' own figure files as coordinates, every predicted contrast times
+the empty interferometer's stated 0.98, and nothing fitted but the chart of one figure (its axis's origin and sense).
+Schwindt, Kwiat and Englert (1999), one photon with its polarization the third party: the unread pair's contrast
+follows 0.98·h and K at the corner pivot follows D (rms 0.004 and 0.001, within the 1° allowed on a plate's setting);
+at purity 0.65, V follows 0.98·s·h and K follows s·D (0.010, 0.017); with the third party fully mixed K and V stay
+under 0.052; and one half's contrast, as the pivot is moved, follows |V_u ⊞ c| in four series of 80 points (rms 0.005
+to 0.012), the settings of no contrast read at −15.67 and +60.70 on the figure's axis against −15.68 and +60.68, the
+fully mixed series at 0.981 and 0.975 at its midline and across it. Ma et al. (2013), the third party a second photon
+read far away: ten points on the arc scaled by the authors' own factors, none farther from it than one of its own bars.
+Two predictions were killed. With no setting used, K at the pivot τ = tφ was to be the square of K at the corner pivot;
+it sits under the square at five of seven settings (by 0.018 to 0.052, rms 0.034 against a band of 0.030, past the
+points' own bars at three). A pivot 2° to 4° off the stated one, a writer's angle, would account for it; that was
+worked after the verdict and is not established. And the plan's sentence on the second half had the wrong sign turned
+(the lean's turns, not the contrast's). A record met again and the signed sum were not measured. Every piece is the
+theory of which-way marking and erasure, a reproduction (R1598); the reading, that the meeting is the loss and a later
+read sorts and restores nothing, an eraser a pivot at the midline, is ours and was not searched for. The unsorted pair
+is the same whether or not the third party is ever read, so nothing measured on the pair alone says whether a record
+never read is a write, and R1435 stays open.
+
 **One bit a pass** (OBP). The handover T has stretch T′(s) = 2(1 + T(s)²)/(1 + s²) on both branches, and
 (1/n)Σ ln T′ = ln 2 + [ln(1 + (Tⁿs)²) − ln(1 + s²)]/n: under the Cauchy the mean stretch is ln 2 exactly, one bit a pass
 (Kolmogorov–Sinai), checked in fractions, along 10⁷ orbit points (within 3·10⁻⁶), on LIGO (0.229% under) and KiDS
@@ -2449,3 +2484,17 @@ originals.*
 
 *Added with QND, 19 December 2026, as they are usually cited. Guerlin et al. was read in its arXiv e-print (0707.3880);
 the rest are from memory and not checked against the originals.*
+
+- Björk, G. and Karlsson, A. (1998). Complementarity and quantum erasure in welcher Weg experiments. *Physical Review
+  A* 58, 3477–3483.
+- Englert, B.-G. and Bergou, J. A. (2000). Quantitative quantum erasure. *Optics Communications* 179, 337–355.
+- Ma, X.-S., Kofler, J., Qarry, A., Tetik, N., Scheidl, T., Ursin, R., Ramelow, S., Herbst, T., Ratschbacher, L.,
+  Fedrizzi, A., Jennewein, T. and Zeilinger, A. (2013). Quantum erasure with causally disconnected choice. *Proceedings
+  of the National Academy of Sciences* 110, 1221–1226. arXiv:1206.6578.
+- Schwindt, P. D. D., Kwiat, P. G. and Englert, B.-G. (1999). Quantitative wave-particle duality and nonerasing quantum
+  erasure. *Physical Review A* 60, 4285–4290. arXiv:quant-ph/9908072.
+- Scully, M. O. and Drühl, K. (1982). Quantum eraser: a proposed photon correlation experiment concerning observation
+  and "delayed choice" in quantum mechanics. *Physical Review A* 25, 2208–2216.
+
+*Added with ERA, 19 December 2026, as they are usually cited. Schwindt et al. and Ma et al. were read in their arXiv
+e-prints (quant-ph/9908072 and 1206.6578); the rest are from memory and not checked against the originals.*

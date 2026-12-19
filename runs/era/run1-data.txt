@@ -1,0 +1,114 @@
+ERA run 1, the measured part (plans/era-plan.md). V0 = 0.98.
+
+Schwindt, Kwiat and Englert (1999), quant-ph/9908072: Figs. 2 to 4, Illustrator drawings
+  FIG2.PS      sha256 dd42fde3d6ad9d9ede9299ce15a1c67912f2fbe70428f26a43978891bfc95ab6  as recorded
+  FIG3.PS      sha256 8e4e4c84fa6eef97a6093293108021e4bee297abd26b4bc4ffba675c0a3033b5  as recorded
+  FIG4.PS      sha256 2b2a8d5bb73d4a9f3a8508d84529b22b9a671a5b3b610916595e409957fc9506  as recorded
+
+Fig. 2: a pure third party; the plate at 0 to 45 (writer's), tφ its slope. Reading's precision 0.0020 (ticks 0.0007, markers against their bars 0.0013).
+  plate    V read   V0·h     K corner  D        K at τ=tφ  D²       V²+K² read
+   0.00    0.980    0.980    0.013     0.000    0.040      0.000    0.960
+   7.51    0.947    0.947    0.260     0.259    0.036      0.067    0.963
+  15.00    0.843    0.849    0.495     0.500    0.214      0.250    0.955
+  22.51    0.690    0.693    0.707     0.707    0.448      0.500    0.975
+  30.00    0.475    0.490    0.869     0.866    0.715      0.750    0.981
+  37.51    0.242    0.253    0.967     0.966    0.917      0.933    0.993
+  45.00    0.045    0.000    0.998     1.000    0.995      1.000    0.998
+  M1a, the pair unsorted, V0·h: 7 points; distance rms 0.0041, worst 0.0109 (at the stated settings: rms 0.0186, worst 0.0451); bands 0.030 and 0.080, plus the reading's 0.0020
+  M1b, K at the corner pivot, D: 7 points; distance rms 0.0007, worst 0.0018 (at the stated settings: rms 0.0055, worst 0.0131); bands 0.030 and 0.080, plus the reading's 0.0020
+  M1c, K at the pivot τ = tφ, D²: 7 points; distance rms 0.0175, worst 0.0392 (at the stated settings: rms 0.0343, worst 0.0526); bands 0.030 and 0.080, plus the reading's 0.0020
+  M1d, no setting used: K(τ = tφ) − K(corner)²: +0.040 -0.032 -0.031 -0.052 -0.041 -0.018 -0.000; rms 0.0344, worst 0.0516; bands 0.030 and 0.080, plus the reading's 0.0020
+       the points' own bars at τ = tφ: ±0.001 ±0.002 ±0.014 ±0.012 ±0.101 ±0.032 ±0.079
+  => M1a: held
+  => M1b: held
+  => M1c: held
+  => M1d: KILLED
+  S1 (not blind): the paper's mean V² + K² 0.976 ± 0.017; the circles read here average 0.9748; the model at the same seven plate angles 0.9802
+  => S1: held  (apart by 0.0042)
+  S2 (not blind): K > 0.998 leaves V up to 0.0632 on the arc; the paper's 0.044; the point read at 45, 0.045
+  => S2: held
+
+Fig. 3a: a mixed third party (s = 0). The drawing's visibility marks are not shapes this reader finds, so V is had from the circles (V² + K²) and the diamonds (K).
+  K read: 0.036 0.029 0.029 0.033 0.041 0.047 0.052
+  V² + K² read: 0.0026 0.0026 0.0026 0.0010 0.0026 0.0026 0.0042; so V: 0.036 0.042 0.042 0.000 0.031 0.019 0.039
+  => M2a: held  (greatest K 0.052, greatest V 0.042)
+
+Fig. 3b: purity s = 0.65 (the paper's, ± 0.01). A circle off the grid of plate angles, with no error bar, is left out: (20.10, 0.490)
+  plate    V read   V0·s·h   K read   s·D      V²+K² read  s²
+   0.00    0.628    0.637    0.033    0.000    0.394       0.4225
+   7.51    0.615    0.615    0.174    0.168    0.406       0.4225
+  15.00    0.540    0.552    0.323    0.325    0.395       0.4225
+  22.51    0.445    0.450    0.440    0.460    0.391       0.4225
+  30.00    0.289    0.319    0.524    0.563    0.356       0.4225
+  37.51    0.161    0.165    0.590    0.628    0.373       0.4225
+  45.00    0.044    0.000    0.639    0.650    0.408       0.4225
+  M2b, V = V0·s·h: 7 points; distance rms 0.0097, worst 0.0219 (at the stated settings: rms 0.0209, worst 0.0442); bands 0.030 and 0.080, plus the reading's 0.0006
+  M2b, K = s·D: 7 points; distance rms 0.0169, worst 0.0318 (at the stated settings: rms 0.0257, worst 0.0393); bands 0.030 and 0.080, plus the reading's 0.0006
+  => M2b: held
+
+Fig. 3c: V² + K² against the fraction pure, s. Each point between V0²s² − 0.05 and s² + 0.05.
+  s 0.007   read 0.001   s² 0.000   band -0.050 to 0.050   in
+  s 0.012   read 0.003   s² 0.000   band -0.050 to 0.050   in
+  s 0.041   read 0.003   s² 0.002   band -0.048 to 0.052   in
+  s 0.282   read 0.084   s² 0.080   band 0.026 to 0.130   in
+  s 0.334   read 0.101   s² 0.111   band 0.057 to 0.161   in
+  s 0.652   read 0.389   s² 0.425   band 0.359 to 0.475   in
+  s 0.844   read 0.650   s² 0.712   band 0.633 to 0.762   in
+  s 1.000   read 0.974   s² 1.000   band 0.910 to 1.050   in
+  s 1.000   read 0.995   s² 1.000   band 0.910 to 1.050   in
+  => M2c: held  (0 of 9 outside)
+
+Fig. 4: one half's contrast as the pivot is moved. The analyser's axis: 0 blocks one way, ±90 the other; the midline at 90 + plate (the sense fixed by the second setting of no contrast: +20 with the plate at 10, −15.7 and +60.7 with the plate at 22.5).
+  panel (a)'s points stand off its ticks by +0.65 to +0.77, mean +0.713: its origin is set by the circles (the 15-degree settings); the distances as drawn are given too.
+  M3, pure, plate 45, V0·|c|: 13 points; distance rms 0.0052, worst 0.0114 (at the stated settings: rms 0.0239, worst 0.0456); bands 0.050 and 0.120, plus the reading's 0.0007
+  M3, pure, plate 10, V0·|h ⊞ c|: 31 points; distance rms 0.0123, worst 0.0435 (at the stated settings: rms 0.0489, worst 0.1525); bands 0.050 and 0.120, plus the reading's 0.0007
+  M3, mixed (s = 0), plate 45, V0·|c|: 13 points; distance rms 0.0080, worst 0.0192 (at the stated settings: rms 0.0267, worst 0.0534); bands 0.050 and 0.120, plus the reading's 0.0007
+  M3, a third pure, plate 22.5, V0·|V_u ⊞ c|: 23 points; distance rms 0.0051, worst 0.0155 (at the stated settings: rms 0.0231, worst 0.0493); bands 0.050 and 0.120, plus the reading's 0.0007
+      (as drawn: pure, plate 45): 13 points; distance rms 0.0052, worst 0.0139 (at the stated settings: rms 0.0215, worst 0.0437); bands 0.050 and 0.120, plus the reading's 0.0007
+      (as drawn: pure, plate 10): 31 points; distance rms 0.0045, worst 0.0169 (at the stated settings: rms 0.0326, worst 0.0891); bands 0.050 and 0.120, plus the reading's 0.0007
+  the least contrast read: plate 10 at +0.03 (0.058) and +19.95 (0.114); plate 22.5 at +60.70 (0.027) and -15.67 (0.038); the model's settings of none: 0 and +20; −15.68 and +60.68
+  => M3: held
+
+Ma et al. (2013), arXiv 1206.6578: Fig. 4, a PDF drawing
+  Figure4.pdf  sha256 a98ebe276c5f9bd5846414cca631e5f9de3c7803b4557448bf7c2ff70cceaf5c  as recorded
+  six ticks an axis, 0 to 1; the ticks' departure from an even scale 0.0002; 10 squares, 19 and 20 caps
+  I       V       bar on I  bar on V   (I/0.97)² + (V/0.95)²   off the arc, in its bars   I² + V²
+  0.077   0.952   0.033    0.018     1.010                   0.26                 0.912
+  0.268   0.919   0.033    0.023     1.011                   0.22                 0.916
+  0.429   0.856   0.031    0.030     1.007                   0.11                 0.916
+  0.605   0.740   0.028    0.038     0.997                   0.05                 0.914
+  0.673   0.664   0.026    0.044     0.971                   0.38                 0.895
+  0.830   0.552   0.020    0.051     1.070                   0.99                 0.994
+  0.873   0.428   0.017    0.056     1.013                   0.21                 0.945
+  0.923   0.306   0.014    0.060     1.009                   0.18                 0.945
+  0.951   0.188   0.011    0.060     1.001                   0.02                 0.940
+  0.973   0.020   0.008      -       1.007                   0.07 (a bar not had: 0.05)                 0.948
+  => M4: held  (0 of 10 farther than 3 bars from the authors' arc; 0 outside the bare arc)
+  S3 (not blind): with I = 0.955 the arc leaves V up to 0.166, where the paper reports no fringes; with I = 0.077 and V = 0.951, (I/0.97)² + (V/0.95)² = 1.0084, its bar on V giving ± 0.038
+  => S3: held
+  the two ends as drawn: (0.973, 0.020) and (0.077, 0.952); as stated: (0.955, no fringes) and (0.077, 0.951)
+
+Reported only (the angles and the logarithm are the writer's).
+  Worked after M1d's verdict, and no verdict: with K = D·w, the w of the pivot the fixed basis stood at is K(τ = tφ)/K(corner), against D = K(corner) if it stood at τ = tφ; as a writer's angle, how far off:
+    plate   K(corner)   K(τ = tφ)/K(corner)   off by
+      7.5   0.260       0.137                 3.6°
+     15.0   0.495       0.432                 2.1°
+     22.5   0.707       0.634                 2.8°
+     30.0   0.869       0.822                 2.5°
+     37.5   0.967       0.948                 1.8°
+     45.0   0.998       0.998                 0.0°
+  The shortfall E² + K² − 1 of one read at the pivots of Fig. 2: nothing at the corner pivot; at τ = tφ, −h²D²:
+    plate    0.0    7.5   15.0   22.5   30.0   37.5   45.0
+          -0.000 -0.062 -0.188 -0.250 -0.188 -0.062 -0.000
+  over the pivots of Fig. 4 with the plate at 10.0 (h = 0.9397, the third party pure): the greatest shortfall -0.1033, at -70 on the figure's axis (where |c| = h)
+  over the pivots of Fig. 4 with the plate at 22.5 (h = 0.7071, the third party pure): the greatest shortfall -0.2500, at -45 on the figure's axis (where |c| = h)
+  n = ln h/ln g, the further meetings after which a record met again gives nothing back, for DCH's overlap for each photon (g = 0.903549, 0.596415, 0.433240 at d/λ = 0.06, 0.13, 0.16):
+    plate    h        n at each g
+      7.5   0.9659    0.34    0.07    0.04
+     10.0   0.9397    0.61    0.12    0.07
+     15.0   0.8660    1.42    0.28    0.17
+     22.5   0.7071    3.42    0.67    0.41
+     30.0   0.5000    6.83    1.34    0.83
+     37.5   0.2588   13.33    2.62    1.62
+
+Killed: M1d

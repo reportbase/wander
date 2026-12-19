@@ -212,3 +212,130 @@ it; a tick; the Cauchy's slots (K = 2 throughout); or the handover's route. The 
 as arithmetic; nothing is claimed from its form.
 
 ## Runs
+
+### Run 1 (19 Dec 2026; exact part `python3 runs/era/era.py`, output `runs/era/run1.txt`, 0.5 s, executed twice;
+measured part `python3 -I runs/era/era_data.py <quant-ph/9908072's files> <1206.6578's files>`, output
+`runs/era/run1-data.txt`, under a second, executed four times: see "Faults")
+
+**Killed: X1 (the sign in its sentence on the second half) and M1d.** X2 to X5, M1a to M1c, M2, M3, M4 and S1 to S3
+held; nothing was "not testable".
+
+- **X1 killed, on a sign in its second sentence.** The first half held in all 400 pairs: V = (1 − t²)/(1 + t²), P =
+  2t/(1 + t²) at t = tφ·τ, V² + P² = 1 and P/V = t ⊕ t, equal as fractions. The second half, "the same with τ exchanged
+  for 1/τ and the sign of V turned", is not equal in any of the 386 pairs that have one. What the fractions give is the
+  first half at the pivot −1/τ: the contrast (1 − t′²)/(1 + t′²) with its sign unturned and the lean −2t′/(1 + t′²), t′
+  = tφ/τ; it is the lean's sign that turns. That form is equal in 386 of 386, on the arc, and it is what X2's h ⊟ c
+  already said. A fault of the plan's wording, found by the run; the sizes were right.
+- **X2 held.** 400 of 400: the shares (1 ± c·h)/2, the halves h ⊞ c and h ⊟ c, and their signed sum by share h, the
+  unsorted pair's own contrast, at every pivot.
+- **X3 held.** 400 of 400: K = D·w, E = max(|c|, h), E² + K² = 1 − h²w² while |c| ≥ h and 1 − D²c² while |c| ≤ h. On
+  the arc in 129 cases, every one with τ = 0, τ = 1, h = 0 or h = 1; none with 0 < h < 1 and τ neither.
+- **X4 held.** 400 triples (s = 0 in 75, s = 1 in 66): V_u = s·h, V_u² + (sD)² = s², the halves V_u ⊞ c and V_u ⊟ c in
+  shares (1 ± c·V_u)/2, K = s·D·w, E = max(|c|, V_u); at the midline (28 cases) no half short of full contrast; where c
+  = −V_u (4 cases) the half's contrast nothing. "The most that can be told" was checked among reads at a pivot only
+  (s·D at the corner pivot); no wider class of reads was tried.
+- **X5 held.** One meeting, 400 triples (tφ, τ, u), the fourth party's states (1, ±u) and G = (1 − u²)/(1 + u²), G = 0
+  in 69 and G = 1 in 76: the halves h ⊞ (G·c) and h ⊟ (G·c), the shares (1 ± h·G·c)/2, K = D·w, E = max(G·|c|, h), the
+  unsorted pair still at h; at the midline no lean and both halves inside the arc (15 of 15 with G < 1 and 0 < h < 1);
+  G ≤ h in 206, a pivot giving back more than h in none. n separate meetings, each carried as its own party (2ⁿ terms),
+  n = 1 to 6, 40 triples each: 240 of 240 with G = gⁿ. The triples are (tφ, τ, u), not (tφ, τ, G): a G that is not of
+  the form (1 − u²)/(1 + u²) with u a fraction was not built.
+- **M1a held** (Schwindt Fig. 2, seven plate settings; the reading's precision 0.002). The unread pair's contrast
+  against 0.98·h: 0.980, 0.947, 0.843, 0.690, 0.475, 0.242, 0.045 against 0.980, 0.947, 0.849, 0.693, 0.490, 0.253, 0;
+  distance rms 0.0041, worst 0.0109 (at the stated settings 0.0186 and 0.0451).
+- **M1b held.** K at the corner pivot against D: 0.013, 0.260, 0.495, 0.707, 0.869, 0.967, 0.998 against 0, 0.259,
+  0.500, 0.707, 0.866, 0.966, 1; rms 0.0007, worst 0.0018 (at the stated settings 0.0055 and 0.0131).
+- **M1c held, by the allowance alone.** K at the pivot τ = tφ against D²: 0.040, 0.036, 0.214, 0.448, 0.715, 0.917,
+  0.995 against 0, 0.067, 0.250, 0.500, 0.750, 0.933, 1; rms 0.0175, worst 0.0392 within the 1° allowed on a plate's
+  setting; at the stated settings 0.0343 and 0.0526, which would not have held.
+- **M1d killed.** With no setting used, K(τ = tφ) − K(corner)²: +0.040, −0.032, −0.031, −0.052, −0.041, −0.018, −0.000;
+  rms 0.0344 against the band 0.030 (0.032 with the reading's precision), worst 0.0516 (band 0.080). The fixed-basis
+  points sit under the square at five of the seven settings, and past their own bars at three (bars ±0.002, ±0.014,
+  ±0.012 at 7.5°, 15°, 22.5°; ±0.101, ±0.032 at 30°, 37.5°). Worked after the verdict, and no verdict: with K = D·w,
+  the w of the pivot the fixed basis stood at is K(τ = tφ)/K(corner) = 0.137, 0.432, 0.634, 0.822, 0.948 against 0.260,
+  0.495, 0.707, 0.869, 0.967 if it stood at τ = tφ; as a writer's angle the pivot would be 3.6°, 2.1°, 2.8°, 2.5°, 1.8°
+  off. Not established: the paper gives no account of its fixed-basis points, and its own dotted curve was not found in
+  the file as a path and was not read.
+- **M2a held** (Fig. 3a, s = 0). K: 0.036, 0.029, 0.029, 0.033, 0.041, 0.047, 0.052. The visibility's marks are not
+  shapes the reader finds in this panel; V was had from the circles (V² + K²: 0.0026, 0.0026, 0.0026, 0.0010, 0.0026,
+  0.0026, 0.0042) and the diamonds: 0.036, 0.042, 0.042, 0.000, 0.031, 0.019, 0.039. All under 0.10.
+- **M2b held** (Fig. 3b, s = 0.65). V against 0.98·s·h: 0.628, 0.615, 0.540, 0.445, 0.289, 0.161, 0.044 against 0.637,
+  0.615, 0.552, 0.450, 0.319, 0.165, 0; rms 0.0097, worst 0.0219 (stated settings 0.0209, 0.0442). K against s·D:
+  0.033, 0.174, 0.323, 0.440, 0.524, 0.590, 0.639 against 0, 0.168, 0.325, 0.460, 0.563, 0.628, 0.650; rms 0.0169,
+  worst 0.0318 (stated settings 0.0257, 0.0393). K sits under s·D at the four largest settings.
+- **M2c held** (Fig. 3c). Nine points, s read from the circles' own places (0.007, 0.012, 0.041, 0.282, 0.334, 0.652,
+  0.844, 1, 1): V² + K² = 0.001, 0.003, 0.003, 0.084, 0.101, 0.389, 0.650, 0.974, 0.995 against s² = 0, 0, 0.002,
+  0.080, 0.111, 0.425, 0.712, 1, 1; none outside its band. Every point past s = 0.3 is under s².
+- **M3 held** (Fig. 4; 80 points in four series; distance rms and worst within the 1° allowed, and at the stated
+  settings). Pure, plate at 45°, 13 points, against 0.98·|c|: 0.0052 and 0.0114 (0.0239, 0.0456). Pure, plate at 10°,
+  31 points, against 0.98·|h ⊞ c|: 0.0123 and 0.0435 (0.0489, 0.1525: at the stated settings the worst point, on a
+  dip's side, would be outside its band). Mixed (s = 0), plate at 45°, 13 points, against 0.98·|c|: 0.0080 and 0.0192
+  (0.0267, 0.0534). A third pure, plate at 22.5°, 23 points, against 0.98·|V_u ⊞ c|: 0.0051 and 0.0155 (0.0231,
+  0.0493). The least contrasts read stand at +0.03 (0.058) and +19.95 (0.114) with the plate at 10°, the model's
+  settings of none 0 and +20; and at −15.67 (0.038) and +60.70 (0.027) with the plate at 22.5°, the model's −15.68 and
+  +60.68. The fully mixed series reads 0.981 and 0.975 at its midline and across it, against 0.98.
+- **M4 held** (Ma Fig. 4; ten points, the scale from six ticks an axis, even to 0.0002). (I, V) = (0.077, 0.952),
+  (0.268, 0.919), (0.429, 0.856), (0.605, 0.740), (0.673, 0.664), (0.830, 0.552), (0.873, 0.428), (0.923, 0.306),
+  (0.951, 0.188), (0.973, 0.020); (I/0.97)² + (V/0.95)² = 1.010, 1.011, 1.007, 0.997, 0.971, 1.070, 1.013, 1.009,
+  1.001, 1.007; off the arc by 0.26, 0.22, 0.11, 0.05, 0.38, 0.99, 0.21, 0.18, 0.02, 0.07 of each point's own bars,
+  none past 3. I² + V² runs 0.895 to 0.994, none outside the bare arc. The last point has no bar on V in the file (0.05
+  taken, as the plan says). The figure's last point stands at I = 0.973; the text's 0.955(7) is not that point.
+- **S1, S2, S3 held** (not blind). S1: the model's mean over the seven plate settings 0.9802 against the paper's 0.976
+  ± 0.017 (the circles read from Fig. 2 average 0.9748). S2: K > 0.998 leaves V up to 0.0632; the paper's 0.044, and
+  0.045 read at 45°. S3: with I = 0.955 the scaled arc leaves V up to 0.166; (0.077/0.97)² + (0.951/0.95)² = 1.0084,
+  the bar on V giving ± 0.038.
+- **Reported only.** One later read of a pure third party, in fractions and then floats (the logarithm the writer's):
+  at tφ = 1/2 (h = 0.6, D = 0.8) it holds 0, 0.159, 0.433, 0.531 bits about the way at τ = 0, 1/4, 1/2, 1, telling K =
+  0, 0.376, 0.640, 0.800 and giving back E = 1, 0.882, 0.600, 0.600; E² + K² = 1, 0.920, 0.770, 1. At h = 0 a read at
+  the corner pivot holds the whole bit. The shortfall at Fig. 2's pivot τ = tφ is −h²D²: 0, −0.062, −0.188, −0.250,
+  −0.188, −0.062, 0 at the seven plate settings; over Fig. 4's pivots it is greatest where |c| = h, −0.103 with the
+  plate at 10° and −0.250 at 22.5°. The further meetings after which a record met again gives nothing back, n = ln h/ln
+  g, for DCH's overlap for each photon (g = 0.9035, 0.5964, 0.4332 at d/λ = 0.06, 0.13, 0.16): 0.61, 0.12, 0.07 at h =
+  0.9397; 3.42, 0.67, 0.41 at h = 0.7071; 13.33, 2.62, 1.62 at h = 0.2588. Found by multiplying, with no logarithm: g =
+  4/5 against h = 3/5 takes 3 meetings, g = 15/17 against h = 3/5 takes 5.
+
+**Choices made at the run.**
+
+- The chart of Fig. 4. The analyser's angle on the figure's axis is taken from the setting that blocks one way (0; ±90
+  blocks the other), and the midline, the plate's own axis, stands at 90° + the plate's angle on it. The sense was
+  fixed with the points in view, by the second setting of no contrast (+20 with the plate at 10°; −15.7 and +60.7 with
+  the plate at 22.5°); the other sense puts them at −20 and elsewhere. The plan allowed this choice of chart and
+  nothing else was fitted.
+- Panel (a) of Fig. 4 has its points 0.65° to 0.77° off its own ticks (its ticks are spaced 31.62 where the other
+  panels' are 31.82). Its origin was set by the circles, which are at the 15° settings (a mean shift of 0.713°). As
+  drawn, with no shift: the plate at 45° has rms 0.0052 and worst 0.0139, the plate at 10° has 0.0045 and 0.0169; M3
+  holds either way, and the triangles lie nearer the curve as drawn.
+- Fig. 2's visibility has no marker shape of its own: its crosses are its error bars, and the middle of each bar was
+  taken. A marker's middle and its bar's middle differ by 0.0013 at most; with the ticks' departure from an even scale
+  (0.0007) that is the reading's precision, 0.002, added to the bands as the plan says of a reading. It changes no
+  verdict.
+- Fig. 3b holds a circle at (20.10°, 0.490) with no error bar, off the grid of plate settings. It was left out.
+- Ma's points: a bar is the half-length between a point's two caps; "3 of its own error bars" was taken as three times
+  the bars carried to the distance from the arc, √((x·σ_I/0.97)² + (y·σ_V/0.95)²)/r, a choice made at the run.
+- The files were explored in scratch to write the readers (shapes counted, coordinates listed), so every point was seen
+  before the comparisons were coded. The curves, V₀, the allowance and the bands were in the merged plan.
+
+**Faults.**
+
+- The exact part was executed twice. The first printing gave the second half's count a wrong denominator ("386 of 340")
+  and two rows of the reported table twice; the tests and their results were the same.
+- The measured part was executed four times. The first stopped at Ma's figure: the reader did not take a PDF rectangle
+  for a path, so it found no squares; after that the script was tidied and the two reported tables added. Schwindt's
+  verdicts were the same in every execution.
+- Ma's Figure 4 was also drawn as a bitmap in scratch and looked at, to see what the file holds, before its paths were
+  read.
+
+**What run 1 shows.** A reproduction (R1598) of which-way marking and erasure on two measured plays. The meeting is the
+loss: the pair's own contrast is h whether the third party is read or not, at whatever pivot, and a later K = 2 read
+sorts the pair into halves on the arc at the product of the two half-slopes. A read at the midline tells nothing of the
+way and gives everything back, as two halves half a period apart; a read at the corner pivot tells the most and gives
+nothing back; between them one read falls short of the arc. A mixed third party, which tells nothing, is sorted as well
+as a pure one (Fig. 4b). Measured to an rms of 0.001 to 0.017 on Schwindt's figures within the plan's allowance, and
+within one error bar on Ma's ten points.
+
+**What it does not show.** Whether a record never read is a write: X2 says the unsorted pair is the same either way, so
+nothing measured on the pair alone can tell, and R1435 stays open at that point. X2's signed sum was not measured (one
+half is measured in Fig. 4, and the unread pair in Figs. 2 and 3). X5, a record met again, was not measured at all. M1d
+is killed and not explained. M1c and the plate-at-10° series hold only with the 1° allowed on a setting. Nothing here
+bears on the order in time of the two reads, on a tick, on the Cauchy's slots (K = 2 throughout) or on the handover's
+route. `npm test` was not run.

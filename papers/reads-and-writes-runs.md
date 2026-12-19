@@ -1,6 +1,46 @@
 
 
 
+## 81. What a later read of the record does to the pair (ERA run 1)
+
+`plans/era-plan.md`, `runs/era/era.py` (`run1.txt`), `era_data.py` (`run1-data.txt`); SPN "ERA run 1". Fractions throughout the exact part;
+the figures' points from the e-prints' own files (Schwindt, Kwiat and Englert 1999, quant-ph/9908072; Ma et al. 2013, arXiv 1206.6578).
+Predictions X1 to X5, M1 to M4 and S1 to S3 written first and merged before the scripts and before any figure file was opened; the bands by
+judgment, declared, since the papers give no counts.
+
+- Run 1 (19 Dec 2026, Tom: "Write ERA plan"): **killed: X1, on a sign in the plan's sentence on the second half, and M1d; X2 to X5, M1a to
+  M1c, M2, M3, M4 and S1 to S3 held.**
+- The model. A pair on two ways in equal parts is met by a third party whose two states stand either side of their midline at the half-slope
+  tφ: h = (1 − tφ²)/(1 + tφ²), D = 2tφ/(1 + tφ²). The third party is read later at K = 2 at a pivot at slope τ from the midline: c = (1 −
+  τ²)/(1 + τ²), w = 2τ/(1 + τ²). A writer's plate at θ gives tφ = tan θ, turned once.
+- Exact, in fractions. The first half has contrast (1 − t²)/(1 + t²) and lean 2t/(1 + t²), t = tφ·τ, on the arc, 400 of 400. The second half
+  as the plan worded it (τ for 1/τ, the contrast's sign turned) is not equal in 386 of 386; it is the first half at the pivot −1/τ, the
+  lean's sign turned, 386 of 386. The shares (1 ± c·h)/2, the halves h ⊞ c and h ⊟ c, the signed sum h: 400 of 400. K = D·w, E = max(|c|,
+  h), E² + K² = 1 − h²w² or 1 − D²c²; on the arc only at τ = 0, τ = 1, h = 0 or h = 1. A third party of purity s: V_u = s·h, K = s·D·w, the
+  halves V_u ⊞ c and V_u ⊟ c, full contrast at the midline for every s; 400 of 400. A record met again at G: the halves h ⊞ (G·c), h ⊟
+  (G·c), K unchanged, E = max(G·|c|, h), nothing given back once G ≤ h; 400 of 400 for one meeting, 240 of 240 for n = 1 to 6 separate
+  meetings with G = gⁿ.
+- Schwindt, Kwiat and Englert (1999), points from the e-print's Illustrator files as coordinates, every predicted contrast times the stated
+  0.98, a point's distance the least within 1° of its setting. Fig. 2: V against 0.98·h, rms 0.0041 (0.0186 at the stated settings); K at
+  the corner pivot against D, 0.0007 (0.0055); K at τ = tφ against D², 0.0175 (0.0343, which would not have held).
+- M1d killed: K(τ = tφ) − K(corner)² = +0.040, −0.032, −0.031, −0.052, −0.041, −0.018, −0.000; rms 0.0344 against 0.030. Under the square at
+  five of seven settings, past the points' own bars at three. After the verdict: a pivot 1.8° to 3.6° off the stated basis would account for
+  it; not established.
+- Fig. 3: s = 0, K under 0.052 and V under 0.042; s = 0.65, V against 0.98·s·h rms 0.0097, K against s·D rms 0.0169; V² + K² against purity,
+  nine points, none outside its band, every point past s = 0.3 under s².
+- Fig. 4, one half's contrast as the pivot is moved, 80 points: rms 0.0052 (pure, plate 45°), 0.0123 (pure, plate 10°), 0.0080 (mixed, plate
+  45°), 0.0051 (a third pure, plate 22.5°); the settings of no contrast read at −15.67 and +60.70 against −15.68 and +60.68. The chart's
+  origin and sense were fixed from the figure with the points in view; panel (a)'s points stand 0.71° off its own ticks and hold with or
+  without that shift.
+- Ma et al. (2013), Fig. 4, ten points from the PDF's paths: (I/0.97)² + (V/0.95)² from 0.971 to 1.070, each within one of its own bars of
+  the arc; I² + V² from 0.895 to 0.994.
+- Stated numbers, not blind: the model's mean V² + K² 0.9802 against 0.976 ± 0.017; V = 0.044 under the 0.063 the arc leaves at K = 0.998;
+  Ma's two ends within their bars.
+- Reported only: at h = 0.6 one read holds 0, 0.159, 0.433, 0.531 bits at τ = 0, 1/4, 1/2, 1; the shortfall at τ = tφ is −h²D², −0.25 at
+  most; for DCH's photons a record met again gives nothing back after 0.6 to 13 meetings at d/λ = 0.06 and under 3 at 0.13 and 0.16, by h.
+- The exact part was executed twice and the measured part four times (a count's denominator; a PDF rectangle not taken for a path); no
+  verdict moved. X5 and X2's signed sum were not measured. `npm test` not run.
+
 ## 80. One write by many reads, on a measured play (QND run 1)
 
 `plans/qnd-plan.md`, `runs/qnd/qnd.py` (`run1.txt`), `bands.py` (`run1-bands-model.txt`, `run1-bands-paper.txt`), `qnd_data.py`
