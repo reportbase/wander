@@ -1,0 +1,23 @@
+KSC run 7: a step drawn at random, 40 test seeds a play, carried exactly; bands from band7.txt
+  transcendental calls during the cycles: none; square roots 65001, reads that took a root 0
+  Q5 held: no call, no root in a read
+
+IID: ties 0; exact record 20290 bits (lower median over seeds)
+  Q3 held: IID, fixed K=2^1: lower median (p, sigma) = (+1, -0.737272) in band [(+1, -0.937342), (+1, -0.619128)]; share p = 0: 0.000; spread (+1, -2.086) to (+1, -0.3603)
+  Q3 held: IID, fixed K=2^7: lower median (p, sigma) = (+0, 0.0124847) in band [(+0, 0.0115101), (+0, 0.0134754)]; share p = 0: 1.000; spread (+0, 0.008996) to (+0, 0.01541)
+  Q3 held: IID, fixed K=2^20: lower median (p, sigma) = (+0, -2.09714e-6) in band [(+0, -2.19425e-6), (+0, -1.95583e-6)]; share p = 0: 1.000; spread (+0, -2.577e-6) to (+0, -1.519e-6)
+  Q4 held: IID, halve: lower median (p, sigma) = (+0, -0.458169) in band [(+0, -2.26838), (+0, 1.23435)]; share p = 0: 0.650; spread (-1, -0.4559) to (+1, 8.988)
+  Q1 held: IID, reopen: lower median (p, sigma) = (+0, -0.595179) in band [(+0, -2.10922), (+0, 0.415639)]; share p = 0: 0.750; spread (-1, 1.65) to (+1, -3.383)
+  Q1 held: IID, floor24: lower median (p, sigma) = (+0, -0.590447) in band [(+0, -2.03839), (+0, 0.403368)]; share p = 0: 0.750; spread (-1, 1.813) to (+1, -4.538)
+  Q1 held: IID, floor18: lower median (p, sigma) = (+0, -0.556729) in band [(+0, -1.00029), (+0, -0.0151429)]; share p = 0: 1.000; spread (+0, -3.855) to (+0, 0.7154)
+
+WALK: ties 0; exact record 23293 bits (lower median over seeds)
+  Q3 held: WALK, fixed K=2^1: lower median (p, sigma) = (+1, -3.37656) in band [(-1, 7.01857), (+1, -0.0637738)]; share p = 0: 0.225; spread (-1, 0.6081) to (+3, -2.059)
+  Q3 held: WALK, fixed K=2^7: lower median (p, sigma) = (+0, 0.0017031) in band [(+0, 9.80964e-5), (+0, 0.0024379)]; share p = 0: 1.000; spread (+0, -0.006153) to (+0, 0.01009)
+  Q3 held: WALK, fixed K=2^20: lower median (p, sigma) = (+0, -1.28385e-6) in band [(+0, -1.9894e-6), (+0, -1.10031e-6)]; share p = 0: 1.000; spread (+0, -2.778e-6) to (+0, 6.548e-7)
+  Q4 held: WALK, halve: lower median (p, sigma) = (+0, -1.98096) in band [(-1, 9.15117), (+0, 0.901676)]; share p = 0: 0.525; spread (-1, -2.037) to (+1, -3.434)
+  Q2 held: WALK, reopen: lower median (p, sigma) = (+0, -0.00631412) in band [(+0, -0.0255107), (+0, 0.0142803)]; share p = 0: 1.000; spread (+0, -0.06692) to (+0, 0.3061)
+  Q2 held: WALK, floor24: lower median (p, sigma) = (+0, -0.00838063) in band [(+0, -0.0228406), (+0, 0.0141599)]; share p = 0: 1.000; spread (+0, -0.1593) to (+0, 0.0771)
+  Q2 held: WALK, floor18: lower median (p, sigma) = (+0, -0.00935327) in band [(+0, -0.0132266), (+0, 0.0045243)]; share p = 0: 1.000; spread (+0, -0.05779) to (+0, 0.03177)
+
+Verdicts: Q5 held (1/1); Q3 held (6/6); Q4 held (2/2); Q1 held (3/3); Q2 held (3/3)

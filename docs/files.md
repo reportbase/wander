@@ -373,3 +373,6 @@ sheet; nothing killed. Recorded in the plan, runs §78, *Reads and Writes* Three
 **KSC run 7 planned** (19 Dec 2026; Tom: "Plan random step run"). `plans/ksc-plan.md` "Run 7 plan": a step drawn at random
 (IID and a walk), the fixed thumb and the gears; bands from `runs/ksc/band7.py` (`band7.txt`), committed before the test
 seeds; predictions Q1 to Q5.
+
+**KSC run 7** (19 Dec 2026; Tom: "yes"). `runs/ksc/ksc7.py`, `run7.txt`: a step drawn at random, nothing killed; recorded
+in the plan, runs §78, *Reads and Writes* Three loops and SPN.

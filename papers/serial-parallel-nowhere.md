@@ -10545,6 +10545,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **D6 killed (LBT):** from 0.5 s away, the balance found the event in 8 of 16 browses, all of them H1's, tying the
     random seeds' 19th of 20. The event does not stand out in L1's whitened full-band power (its window ranks 306th),
     and H1 also finds it from 4 s before the merger.
+- **KSC run 7** (19 Dec 2026; Tom: "yes"): `runs/ksc/ksc7.py`, `run7.txt`; nothing killed (Q1 to Q5, 15/15). A step drawn at random, 40 test seeds a play, exact, no call. IID: gears keep the median, lower medians −0.595, −0.590, −0.557 against the theory's −0.55 (R1605); walk: −0.0063 to −0.0094; fixed K = 2²⁰ about 10⁻⁶ on both; halving off on both. Memory in the write pays only where the play has memory; a memoryless play is kept by capacity in the read (R1628).
 - **LBR run 4, the thumb's floor at the paint's scale** (19 Dec 2026; Tom: "yes", to planning it, then "yes" to running
   it; no new ruling). Recorded in `plans/lbr-plan.md` (predictions committed first) and `runs/lbr/lbr4.mjs`. It is run 3's
   arm U (unwhitened LIGO power) with the floor at 1/512, 1/64 and 1/8 s.

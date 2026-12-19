@@ -159,6 +159,11 @@ and edges pay π), fractions for the record and the count. Predictions K1 to K5 
   as the short one: V1 to V8 all held, every (p, σ) as predicted and every translation on runs 1 to 3's radians, no
   transcendental call, float64 every slot.
 
+- Run 7 (19 Dec 2026, Tom: "yes"; `ksc7.py`, `run7.txt`, bands `band7.py`, `band7.txt` committed first, R1668): **nothing
+  killed.** A step drawn at random, 40 test seeds a play. IID: the re-opening and floored gears' lower medians −0.595,
+  −0.590, −0.557 (the median kept, the mean's excess lost; theory −0.55); the walk: −0.0063 to −0.0094; fixed K = 2²⁰
+  −2.1·10⁻⁶ and −1.3·10⁻⁶ on both; halving off on both. No transcendental call, no root in a read.
+
 ## 77. Thomas's ½ by the two routes (THP runs 1 and 2)
 
 `plans/thp-plan.md`, `runs/thp/thp.py` (`run1.txt`), `thp-diag.py` (`run1-diag.txt`, written after the run); SPN "THP run

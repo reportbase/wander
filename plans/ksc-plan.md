@@ -662,3 +662,28 @@ that needs the mean drifts away from it at the gap between them; a gear's memory
 its own; and to keep a step with no memory, the read must hold more of it each act, K slots of its size. The work splits
 as before (essay 54), and the split now follows the play: memory in the write for a play with memory, capacity in the
 read for a play without. What it would not show: anything about measured streams (the plays are drawn), or a new number.
+
+## Run 7 record
+
+**Run 7 (19 December 2026; Tom: "yes"): nothing killed.** `runs/ksc/ksc7.py`, output `runs/ksc/run7.txt`; 84 s. Each test
+median against its band from `band7.txt`.
+
+- **Q5 held.** No transcendental call while the cycles ran; 65,001 square roots, all in middles, none in a read; no tie at
+  320 bits.
+- **Q1 held, 3/3 (IID).** Re-opening (0, −0.5952), floored 2⁻²⁴ (0, −0.5904), floored 2⁻¹⁸ (0, −0.5567): the gears keep
+  the median and drift by the mean's excess, as the theory's −0.55 said. The spread across seeds is wide (a quarter of
+  the seeds lose or gain a half turn under the two looser gears; none under the 2⁻¹⁸ floor).
+- **Q2 held, 3/3 (WALK).** Re-opening (0, −0.00631), floored 2⁻²⁴ (0, −0.00838), floored 2⁻¹⁸ (0, −0.00935): about
+  seventy to a hundred times smaller than on IID, every seed with p = 0.
+- **Q3 held, 6/6.** Fixed thumb, IID: K = 2 (+1, −0.7373), K = 2⁷ (0, 0.01248), K = 2²⁰ (0, −2.097·10⁻⁶); WALK: K = 2
+  (+1, −3.377), K = 2⁷ (0, 0.001703), K = 2²⁰ (0, −1.284·10⁻⁶). At K = 2²⁰ the error is five orders below the gears' on IID
+  and three on the walk.
+- **Q4 held, 2/2.** Halving: IID (0, −0.4582), WALK (0, −1.981); between a third and a half of the seeds a half turn off.
+- **Reported, not killed:** the exact record took 20,290 bits on IID and 23,293 on the walk (lower median over seeds); the
+  draws themselves need about 4,088 bits (1,000 draws of 17 values) and 1,000 bits (one sign an act). The rule that makes
+  them, a seed and a generator, is shorter still, but it is the play's.
+
+What stands: with a step drawn at random the one-bit cycle keeps the median and the whole drifts from it by the mean's
+excess (R1605), so a gear's memory pays only where the play has memory of its own; a play with none is kept only by
+holding more of each step in the read, K slots of its size (R1628). Reproductions of classical behaviour (the sign rule's
+median, noisy bisection's failure) by the single vantage's route, no new number.
