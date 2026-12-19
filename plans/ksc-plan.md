@@ -687,3 +687,92 @@ What stands: with a step drawn at random the one-bit cycle keeps the median and 
 excess (R1605), so a gear's memory pays only where the play has memory of its own; a play with none is kept only by
 holding more of each step in the read, K slots of its size (R1628). Reproductions of classical behaviour (the sign rule's
 median, noisy bisection's failure) by the single vantage's route, no new number.
+
+## Run 8 plan: the floor in the thumb's own units, under a zoom (written 19 December 2026, before the exact run)
+
+Tom, offered "a floor set from the play's own scale" from essay 54's open questions: "yes". Runs 3 and 7 floored the gear's
+step at 2⁻²⁴ and 2⁻¹⁸, numbers in the slope's units: amounts. A read has no size (R1635); the thumb's size only sets the
+zoom (R226), and the engine's rule is that a new constant is a ratio of its unit, never an amount (R1449). Run 8 asks
+what a floor carried as an amount costs when the play is zoomed, and what a floor carried as a ratio of the thumb keeps
+and pays.
+
+**Known beforehand** (cited, not claimed): run 3 (a floor bounds the lag of a jump; with no floor the thumb sinks to
+202 bits and does not climb back); run 7; R1449; R226, R1635; the step sizes adapted by multiplication on the sign's
+agreement (Rprop, Riedmiller and Braun 1993, its bounds amounts); LBR runs 2 to 4 (another session's floor on a thumb,
+in seconds).
+
+**The play.** Run 3's rough play (Thomas's step at t = 1/100, a = ½ for acts 1 to 100, ¼ for 101 to 200, and so on,
+N = 1,000), zoomed: each step pair (x, y) becomes (x, z·y), so every step slope is multiplied by z, for z = 2⁻¹², 2⁻⁸,
+2⁻⁴ and 1. Its slopes are 40/6001·z and 8/6001·z (about 0.0067 z and 0.0013 z), in fractions.
+
+**The keepers.** One-bit gears on the slope, each started at H = 1/128 (the gear's pick, the same at every zoom):
+- **reopen**, run 3's: H moves by d toward the bit, d from 1/256, halved on a flip, doubled after three moves the same way;
+- **floor24**, **floor18**: reopen with d never below 2⁻²⁴, 2⁻¹⁸ (amounts, runs 3 and 7);
+- **rel17**, **rel11**: reopen with d never below H·2⁻¹⁷, H·2⁻¹¹ (ratios of the thumb; at z = 1 near the two amounts);
+- **log11**, **log7**: the gear in the log of the thumb: H times (1 + d) on a bit up and divided by (1 + d) on a bit down,
+  d from ½, halved on a flip, doubled after three the same way, never below 2⁻¹¹, 2⁻⁷.
+Each gear only compares the step's slope with its thumb, both fractions, so its bits are exact and its thumb a fraction.
+
+**The error.** The leftover over acts 101 to 1,000, after the first block, so the gear's start is left out: the whole's
+pairs against the kept steps' (1, −H), as whole turns p and leftover slope σ (R1697), and σ/z, the leftover in the zoomed
+play's own units. Also the whole run at z = 1 for reopen and floor24, which are run 6's V7 values. And the thumb's size in
+bits at act 1,000 (the larger of its numerator's and denominator's).
+
+**The predicted values**, from `runs/ksc/pred8.py` (sha256 feb0c416…), output `runs/ksc/pred8.txt` (sha256 08d7030e…),
+committed with this plan: the gears' thumbs in fractions, the leftover composed in float64 from them, no arctangent.
+The deterministic play needs no band (R1668 is for statistics of draws).
+
+## Run 8 predictions
+
+The theory first: a keeper that carries no amount once it has started runs the zoomed copy of itself after it has found the
+play's scale, so its σ/z is the same at every zoom, up to how far composing slopes departs from adding them (at z = 1 the
+steps are below 0.0067, a part in a thousand). A floor carried as an amount is a different ratio of the thumb at each
+zoom, so its σ/z moves with z; zoomed far enough in, the floor stands above the step itself and the gear cannot settle.
+What being scale-free costs is held in the thumb: a floor of H·2⁻ᵠ multiplies the thumb by 1 ± 2⁻ᵠ, products that do not
+cancel, so its fraction grows each act; the log gear's up and down are exact inverses and cancel.
+
+Values (p, σ/z) over acts 101 to 1,000, at z = 2⁻¹², 2⁻⁸, 2⁻⁴, 1:
+
+| keeper | 2⁻¹² | 2⁻⁸ | 2⁻⁴ | 1 | thumb bits at act 1,000 |
+| --- | --- | --- | --- | --- | --- |
+| reopen | (0, 2.66619) | (0, 2.66628) | (0, 2.69114) | (+1, −0.514847) | 204, 200, 202, 202 |
+| floor24 | (0, 0.0497549) | (0, 0.104153) | (0, 0.120744) | (0, 0.208989) | 24, 22, 25, 20 |
+| floor18 | (0, 3.69844) | (0, −0.0466806) | (0, 0.0475578) | (0, 0.0898405) | 19, 19, 18, 19 |
+| rel17 | (0, 0.0487405) | (0, 0.0487405) | (0, 0.0487407) | (0, 0.0487805) | 5,755, 5,853, 5,951, 6,049 |
+| rel11 | (0, −0.0290440) | (0, −0.0290464) | (0, −0.0290488) | (0, −0.0290570) | 6,217, 6,279, 6,341, 6,403 |
+| log11 | (0, 0.0304122) | (0, 0.0784579) | (0, 0.0784586) | (0, 0.0308403) | 174, 183, 183, 191 |
+| log7 | (0, −4.63700·10⁻⁵) | (0, −0.00164666) | (0, −0.00164665) | (0, −0.00664103) | 84, 86, 86, 80 |
+
+- **Z1. A floor in the thumb's units holds under the zoom.** rel17 and rel11: σ/z the same at 2⁻¹², 2⁻⁸ and 2⁻⁴ to
+  2·10⁻⁴ of itself, and at z = 1 to 10⁻³ (composition's departure from adding). reopen, with no floor, is scale-free too
+  (2⁻¹² and 2⁻⁸ agree to 4·10⁻⁵) but sunk: at z = 1 it is a whole turn off.
+- **Z2. A floor as an amount does not.** floor24's σ/z moves fourfold across the zooms (0.0498 to 0.209); floor18's
+  changes sign, and at 2⁻¹² its floor (2⁻¹⁸, 3.8·10⁻⁶) stands above both steps (1.6·10⁻⁶ and 3.3·10⁻⁷), so the gear cannot
+  settle: 3.70, seventy-eight times its value at 2⁻⁴.
+- **Z3. The gear in the log of the thumb is not zoom-free here.** log11 and log7 agree at 2⁻⁸ and 2⁻⁴ to 10⁻⁵ but not at
+  2⁻¹² or 1 (log7 is thirty-five times smaller at 2⁻¹² than at 2⁻⁸): its thumb stays on the values its start and its
+  factors reach, which do not zoom with the play. Read from the numbers, not explained here. log7 has the smallest
+  leftover at every zoom.
+- **Z4. What it costs.** The amount floors keep the thumb at 18 to 25 bits; the floors in the thumb's units let it grow
+  about six bits an act (5,755 to 6,403 bits at act 1,000); the log gears keep it at 80 to 191 bits; reopen's is
+  run 3's sunk 200 to 204. A float64 thumb with no floor parts from the exact gear's bits on 156 to 197 of the 1,000 acts
+  (it cannot hold a sinking thumb); every floored gear's float64 bits are the exact ones at every act.
+- **Z5. The whole run at z = 1** is run 6's: reopen (+1, −0.517493), floor24 (0, 0.206809).
+- **Z6. No call.** No transcendental function called while the cycles run, no square root at all, no tie between a
+  step and a thumb.
+
+## Run 8 kills
+
+- Z1 to Z3, Z5: p other than stated, or σ/z more than 10⁻⁵ of itself from pred8.txt's value (the table rounds; the
+  test is against the file).
+- Z4: a thumb's bits other than pred8.txt's.
+- Z6: a call, a root, or a tie.
+
+## What run 8 would show
+
+If nothing is killed: a floor carried as an amount ties the gear to one zoom of the play, so a play zoomed in or out is
+kept differently, and far enough in not at all; a floor carried as a ratio of the thumb keeps the same leftover in the
+play's own units at every zoom, the read having no size (R1635) and the keeper then none either; but the scale-free floor
+pays in the record, its thumb growing about six bits an act, where the amount floor holds it near twenty. The gear in the
+log of the thumb pays little in record and leaves the least leftover, but does not zoom with the play. What it would not
+show: a random play under a zoom, a floor other than these, or why the log gear's values depend on the zoom.

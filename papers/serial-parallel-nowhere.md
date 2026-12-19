@@ -10558,6 +10558,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **One browse of 24 travelled:** H1, K = 64, floor 1/64 s, over 194 s, finding five of the ten.
   - **The reading, not shown:** the quarter's mark is sized to the thumb (±0.05 s at 1/8 s), smaller than a rise of the
     ground's motion, so the near field stays bright.
+- **KSC run 8 planned** (19 Dec 2026; Tom: "yes", to a floor set from the play's own scale; `plans/ksc-plan.md` "Run 8 plan"). Run 3's rough play zoomed by z = 2⁻¹², 2⁻⁸, 2⁻⁴, 1 (every step slope times z); one-bit gears from H = 1/128: reopen, floored by amounts (2⁻²⁴, 2⁻¹⁸), floored by ratios of the thumb (H·2⁻¹⁷, H·2⁻¹¹), and a gear in the log of the thumb (floors 2⁻¹¹, 2⁻⁷); the leftover over acts 101 to 1,000 as (p, σ/z) and the thumb's bits. Predictions Z1 to Z6: the ratio floors keep σ/z at every zoom (to 2·10⁻⁴, and 10⁻³ at z = 1) and pay about six bits of thumb an act; the amount floors move with z (floor18 cannot settle at 2⁻¹², its floor above the step); the log gear least leftover, few bits, but not zoom-free here; no call, no root. Values from `runs/ksc/pred8.py` (`pred8.txt`), the gears in fractions, committed with the plan (R1449, R1635).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
