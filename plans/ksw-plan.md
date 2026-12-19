@@ -433,3 +433,25 @@ ph = frac(|sin(12.9898 m + 1.7 + 7.31 · seed)| · 43758.5453) · 2π.
 - every d(f) with its band;
 - the share with the least mean at each K;
 - the mean and the range of acts at the floor.
+
+### Run 5: the band (19 Dec 2026; written and committed before seeds 5 to 44 are run)
+
+`node runs/ksw/ksw5.mjs band` ran eight sets of forty fresh streams (seeds 1,000 to 1,319) in 668 s. Its output is
+`runs/ksw/run5-band.txt`, with every row in `run5-band.json`; the sha256 values are in `run5-band-sha256.txt`. The
+routes kept the same slot in every write, and every span was at the level after its write to within 4.4·10⁻¹⁶.
+
+For each K and neighbour share, the table gives the range of d(f) over the eight sets and then the band b(K, f), twice
+the standard deviation of those eight values:
+
+| K | 1/6 | 1/5 | 2/7 | 1/3 |
+| --- | --- | --- | --- | --- |
+| 16 | −22 to 58; b = 55.4 | −76 to 22; b = 57.1 | 117 to 236; b = 75.9 | 146 to 314; b = 113.0 |
+| 32 | −47 to 32; b = 52.6 | −62 to 5; b = 49.5 | 41 to 117; b = 48.4 | 118 to 191; b = 52.4 |
+| 64 | −90 to −7; b = 54.5 | −51 to 44; b = 60.2 | 16 to 55; b = 26.9 | 66 to 137; b = 52.1 |
+| 128 | −60 to 1; b = 43.8 | −62 to 8; b = 44.6 | 15 to 63; b = 32.4 | 75 to 137; b = 39.1 |
+
+What the band's own sets already show, before the test:
+- Every share above a quarter (2/7, 1/3) rests more than the quarter in every set.
+- At K = 64, 1/6 rests less than the quarter in all eight sets, and at K = 128 in seven of eight.
+
+So Z2's 1/6 half is likely to fail. The predictions stand as written.
