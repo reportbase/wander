@@ -169,6 +169,13 @@ and edges pay π), fractions for the record and the count. Predictions K1 to K5 
   about 6,000 bits; floors as amounts move with z (2⁻²⁴: 0.050 to 0.209; 2⁻¹⁸: 3.70 at 2⁻¹², its floor above the step);
   the gear in the log of the thumb leaves the least (log7, −4.6·10⁻⁵ to −0.0066) in 80 to 191 bits but is not zoom-free.
   No call, no root, no tie; every value as predicted to 2·10⁻⁹.
+- Run 9 (19 Dec 2026, Tom: "yes"; `ksc9.py`, `run9.txt`, predicted values `pred9.py`, `pred9.txt` committed first):
+  **nothing killed.** Run 8's gears from 64 starts across an octave, z = 1. Floors whose moves undo each other (2⁻²⁴,
+  2⁻¹⁸, log11, log7) repeat with the play's period exactly from every start and keep it (the leftover ranging 0.024 to
+  0.051 over the starts), 19 to 209 bits; the ratio floors never repeat, 5,839 to 6,485 bits, and range 0.0054 and 0.019;
+  reopen forgets, a whole turn off; for the gears with no amount a zoom is exactly a move of the start (z = 3/4, 5/7).
+  Run 8's "same at every zoom" for the ratio floors was its power-of-two zooms' (`plans/ksc-plan.md`, "Run 8's reading
+  corrected").
 
 ## 77. Thomas's ½ by the two routes (THP runs 1 and 2)
 

@@ -1,0 +1,29 @@
+KSC run 9: the rough play at z = 1, seven gears from 64 starts; gears in fractions, leftover in mpmath at 256 bits
+
+W5: transcendental call while the cycles ran: none; square roots 0; ties 0
+  W5 held: no call, no root, no tie
+  W3 held: reopen: 64 starts, sigma -0.514847 to -0.514847 (range 4.073e-9); p [1]; repeats with the play 0/64; bits 190 to 215; largest relative gap to pred9 7.94e-10
+  W1 held: floor24: 64 starts, sigma 0.186802 to 0.236975 (range 0.05017); p [0]; repeats with the play 64/64 (latest from act 66); bits 20 to 31; largest relative gap to pred9 2.62e-9
+  W1 held: floor18: 64 starts, sigma 0.0881104 to 0.13951 (range 0.0514); p [0]; repeats with the play 64/64 (latest from act 38); bits 19 to 25; largest relative gap to pred9 3.51e-9
+  W2 held: rel17: 64 starts, sigma 0.0487788 to 0.0541317 (range 0.005353); p [0]; repeats with the play 0/64; bits 5839 to 6105; largest relative gap to pred9 9.69e-10
+  W2 held: rel11: 64 starts, sigma -0.0372807 to -0.0183148 (range 0.01897); p [0]; repeats with the play 0/64; bits 6342 to 6485; largest relative gap to pred9 2.33e-9
+  W1 held: log11: 64 starts, sigma 0.0304195 to 0.0798188 (range 0.0494); p [0]; repeats with the play 64/64 (latest from act 45); bits 157 to 209; largest relative gap to pred9 1.6e-9
+  W1 held: log7: 64 starts, sigma -0.011676 to 0.0125357 (range 0.02421); p [0]; repeats with the play 64/64 (latest from act 124); bits 64 to 90; largest relative gap to pred9 3.5e-9
+
+W4: the gear on the play zoomed by z from 2^-7 against z times the gear from 2^-7/z, at every act
+  W4 held: reopen, z = 3/4: the same at every act (predicted the same)
+  W4 held: reopen, z = 5/7: the same at every act (predicted the same)
+  W4 held: floor24, z = 3/4: first differs at act 26 (predicted act 26)
+  W4 held: floor24, z = 5/7: first differs at act 27 (predicted act 27)
+  W4 held: floor18, z = 3/4: first differs at act 16 (predicted act 16)
+  W4 held: floor18, z = 5/7: first differs at act 18 (predicted act 18)
+  W4 held: rel17, z = 3/4: the same at every act (predicted the same)
+  W4 held: rel17, z = 5/7: the same at every act (predicted the same)
+  W4 held: rel11, z = 3/4: the same at every act (predicted the same)
+  W4 held: rel11, z = 5/7: the same at every act (predicted the same)
+  W4 held: log11, z = 3/4: the same at every act (predicted the same)
+  W4 held: log11, z = 5/7: the same at every act (predicted the same)
+  W4 held: log7, z = 3/4: the same at every act (predicted the same)
+  W4 held: log7, z = 5/7: the same at every act (predicted the same)
+
+Verdicts: W5 held (1/1); W3 held (1/1); W1 held (4/4); W2 held (2/2); W4 held (14/14)

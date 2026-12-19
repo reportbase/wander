@@ -10604,6 +10604,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **Reported, not predicted:** red at every scale travels farthest, a median of 3,000 to 28,000 start thumbs.
   - **What it shows.** The browse's thumb settles where the stream's amplitude lies, and its travel follows: travel is
     the stream's. Equal amplitude at every scale is not needed. The browsing series (KSW, LBR, TRV) ends here.
+- **KSC run 9** (19 Dec 2026; Tom: "yes"; `plans/ksc-plan.md` "Run 9 record", `runs/ksc/ksc9.py`, `run9.txt`). Nothing killed, W1 to W5 held. Floors whose moves undo each other (amounts, log gears) repeat with the play's period exactly from every start and keep it (range 0.024 to 0.051), bounded record; the ratio floors never repeat, about six bits an act, and keep part of the start (0.0054, 0.019); the unfloored gear forgets, a whole turn off; for gears with no amount a zoom is exactly a move of the start (z = 3/4, 5/7). Run 8's "same at every zoom" was its power-of-two zooms' ("Run 8's reading corrected" in the plan; essay 54 and *Reads and Writes* reworded). KSC's gear thread closes (Tom: "yes", to running it and then turning to measured data). (R1631)
+- **Essay 54 updated with KSC run 9** (19 Dec 2026): a section "What a gear keeps of its start", the run 8 section narrowed to the power-of-two zooms with a dated note, close and open questions updated.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

@@ -884,3 +884,38 @@ a whole turn. The thumb is any value (R1631) and a write that follows the play c
 gears with no amount a zoom is only a move of the start, so run 8's question (why the log gear keeps its zoom) becomes
 this one; and run 8's reading that the ratio floor keeps "the same leftover at every zoom" holds for zooms by powers of
 two only. What it would not show: a play that is not periodic, or a gear that forgets its start without paying in record.
+
+## Run 9 record
+
+**Run 9 (19 December 2026; Tom: "yes"): nothing killed.** `runs/ksc/ksc9.py` (sha256 a977d7a8…), output `runs/ksc/run9.txt`
+(sha256 6f9a6898…); 20 s. Each start's values against `pred9.txt`, the largest relative gap 3.5·10⁻⁹.
+
+- **W5 held.** No transcendental call while the cycles ran, no square root, no tie.
+- **W1 held, 4/4.** floor24, floor18, log11, log7 repeat with the play's period exactly, as fractions, from every one of
+  the 64 starts (from act 66, 38, 45, 124 at the latest); the leftover ranges over the starts by 0.0502, 0.0514, 0.0494,
+  0.0242; the thumb stays at 19 to 209 bits.
+- **W2 held, 2/2.** rel17 and rel11 never repeat; 5,839 to 6,485 bits; the leftover still ranges over the starts by
+  0.00535 (0.0488 to 0.0541) and 0.0190 (−0.0373 to −0.0183).
+- **W3 held.** reopen: −0.514847 from every start to 4·10⁻⁹, a whole turn off, never repeating, 190 to 215 bits.
+- **W4 held, 14/14.** For the five gears with no amount the gear on the play zoomed by 3/4 or 5/7 is, at every act, that
+  factor times the gear on the play from the start moved the other way; the amount floors part at acts 26, 27 (2⁻²⁴) and
+  16, 18 (2⁻¹⁸).
+
+What stands: on a periodic play a one-bit gear whose moves up and down undo each other (a floor as an amount, or the gear
+in the log of the thumb) falls into an exact cycle of the play's period and carries its start for ever as which cycle,
+its record bounded; a floor as a ratio of the thumb never repeats, pays about six bits an act, and still keeps part of its
+start; only the unfloored gear forgets its start, by sinking, a whole turn off. For a gear with no amount a zoom is a move
+of the start, so the log gear's dependence on the zoom (run 8, Z3) is its dependence on the start. Reproductions of a
+quantized loop's periodic orbits and their start-dependent phase (sigma-delta modulators, digital filters' limit cycles)
+by the single vantage's route, no new number.
+
+## Run 8's reading corrected (19 December 2026, after run 9)
+
+Run 8's record says the ratio floors keep "the same leftover in the play's own units at every zoom", and its "What
+stands" that such a keeper "like the read, has no size". Its numbers stand; the reading went past them. Run 8's zooms
+were all powers of two, and the gears that add move by halvings and doublings, so starts a power of two apart come out
+the same; from other starts the ratio floors' leftover varies by a tenth (rel17) to two thirds (rel11) of itself (run 9,
+W2). What the ratio floor has, with every gear without an amount, is that a zoom is a move of its start (W4): it has no
+size, and it does not forget where it started. The run 8 record is left as written, per the rules; this section and run 9
+correct its reading.
+
