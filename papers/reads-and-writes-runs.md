@@ -108,6 +108,13 @@ and edges pay π), fractions for the record and the count. Predictions K1 to K5 
 
 - Restated as slopes (19 Dec 2026, Tom: "yes, correct the records and restate the errors as slopes"; R1697): `runs/ksc/slopes.py`, `slopes.txt`. The radians above are the writer's translation of a leftover slope with whole turns counted, the whole's pair against the kept frame's; every recorded value matched. Runs 1 to 3's slot writes went through the arctangent and tangent (the angle route); run 4's handover gives the same slots with no call. Headlines: run 1's dead band two whole turns and σ = −0.402, K = 256 two turns and −0.803, 2²⁰ 0.00077; run 2 fixed K = 2 one turn and −0.296, geared −0.00259; run 3 smooth halving two turns and −1.155, reopening −0.0294, rough floored 0.207; run 4 halving −0.00356, floors 0.279 and 0.178.
 
+- Run 5 (19 Dec 2026, Tom: "yes, run ksc run 5"; `ksc5.py`, `run5.txt`): **V2 killed (8/20), the rest held.** Runs 1 to 3
+  carried again act by act with every transcendental call trapped (none made; roots only in writes). Run 1's whole-turn
+  slots read by the handover on pairs moved n_K each act and matched the angle route's at every act and K; the fixed
+  thumb on three plays and the gears gave every predicted (p, σ); float64 read every slot. V2: every σ right, the whole
+  turns off by ±2 for K ≥ 2⁹: the kept middle held as a slope has no sign, so the step between middles turned a half turn
+  as the kept frame passed the vertical. Fixed on one sheet in run 6, predictions unchanged.
+
 ## 77. Thomas's ½ by the two routes (THP runs 1 and 2)
 
 `plans/thp-plan.md`, `runs/thp/thp.py` (`run1.txt`), `thp-diag.py` (`run1-diag.txt`, written after the run); SPN "THP run

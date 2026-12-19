@@ -341,3 +341,7 @@ runs §78, *Reads and Writes* Three loops, essays 50 and 52, SPN R1697, and a li
 **KSC run 5 planned** (19 Dec 2026; Tom: "yes"). `plans/ksc-plan.md` "Run 5 plan": runs 1 to 3 again with no arctangent
 in a read or a write (R1697), the whole turn's slots read by the handover on pairs, errors as whole turns and a leftover
 slope; predictions V1 to V8 written first.
+
+**KSC run 5** (19 Dec 2026; Tom: "yes, run ksc run 5"). `runs/ksc/ksc5.py`, `run5.txt`: runs 1 to 3 with every
+transcendental call trapped; V2 killed on the whole-turn count (a kept middle held as a slope drops its sign), the rest
+held. Run 6 planned in `plans/ksc-plan.md`: the kept step taken as the short one, predictions unchanged.
