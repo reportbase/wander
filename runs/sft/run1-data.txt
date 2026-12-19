@@ -1,0 +1,103 @@
+SFT run 1, the measured part.
+  Results03.pdf  sha256 ec80dc10c1bb4d18015be8dcedcbd2215dd30ffc107800765c4e0474775bd7d4
+
+Panel a, the two-bit output (00, 01, 10, 11; the first digit kept written last)
+  axis: ticks at [32.59, 68.01, 103.42, 138.83]; labels read 3 8 1 4 1 8 0;
+  taken as 3/8, 1/4, 1/8, 0; worst residual 0.00001
+  shares 0.3860, 0.2432, 0.1241, 0.2468  sum 1.0000
+  bars   0.0515, 0.0391, 0.0190, 0.0393  n from the bars 121 (median of p(1 - p)/sigma^2); band row n = 100
+  one less half the summed differences from 3/8, 1/4, 1/8, 1/4: 0.9890 (stated 0.99 +- 0.04)
+  |01 - 1/4| = 0.0068, |11 - 1/4| = 0.0032 (bands 0.1150, 0.1150); |00 + 10 - 1/2| = 0.0101 (band 0.1350)
+  00 - 10 = 0.2619 (band -0.0650 to 0.4250)
+
+Panel b, the first read (0, 1)
+  axis: ticks at [210.99, 301.79]; labels read 1 2 0; taken as 1/2, 0
+  shares 0.5101, 0.4899  sum 1.0000; bars 0.0630, 0.0647; n from the bars 61; band row n = 50
+  |0 - 1/2| = 0.0101 (band 0.1850)
+
+Panels c and d, sixteen pivots, the first digit 0 (c: the second digit 0; d: the second digit 1)
+  the pivot's axis: ticks at [119.58, 144.86, 170.14, 195.42, 220.7];
+  labels read '0 p p 3p p 0 - 2 2 2' (p is the symbol font's pi: -p/2, 0, p/2, p, 3p/2),
+  taken as -1/4, 0, 1/4, 1/2, 3/4 of a turn; a quarter turn is 25.28 points
+  panel c: ticks at [175.7, 202.99, 230.27] taken as 0.5, 0.25, 0 (worst residual 0.00003); 16 and 16 points
+  panel d: ticks at [246.42, 273.71, 300.99] taken as 0.5, 0.25, 0 (worst residual 0.00003); 16 and 16 points
+  the settings: 16, 0.0712 of a turn apart on the axis (1/14 = 0.0714, 1/16 = 0.0625), from -0.210 to 0.858
+  taken as whole fourteenths -3 to 12 (worst 0.10 of a step off: the markers stand on whole points)
+  FAULT of the plan: it assumed sixteenths. The fits below use the figure's fourteenths; the plan's bands
+  (simulated at sixteenths) judge, and bands simulated again at fourteenths are given beside them.
+  n from the 64 bars 395 (median of p(1 - p)/sigma^2, p the bar's middle); band row n = 200
+  the four series' sum at a setting: 1.000 to 1.000
+  panel d's series are panel c's taken from 1/2, setting by setting (worst difference 0.0000, by the
+  bars' middles): the figure gives each herald's two outcomes a half between them. So M3 (c), the
+  complement, is true by the figure's construction and tests nothing, and c and d are one series each.
+
+  By the markers' middles (the plan's rule):
+    c whole  level 0.2513, along +0.2460, across -0.0144, size 0.2465, rms 0.0251, leftover slope -0.0586
+    d whole  level 0.2484, along -0.2460, across +0.0144, size 0.2465, rms 0.0251, leftover slope -0.0586
+    c corner level 0.2607, along -0.0063, across -0.0039, size 0.0074, rms 0.0091
+    d corner level 0.2391, along +0.0063, across +0.0039, size 0.0074, rms 0.0091
+    M3 (a) rms 0.0251 (band 0.0504; at fourteenths 0.0515)  (b) leftover slope 0.0586 (under 0.1989)
+       (c) sizes apart 0.0000 (band 0.1375; at fourteenths 0.1426); the contrast q = 0.986 and 0.986
+    M4 size 0.0074 (band 0.0406; at fourteenths 0.0422), rms 0.0091 (band 0.0517; at fourteenths 0.0518)
+    levels off 1/4 (reported): whole +0.0013, -0.0016 (band 0.0262); corner +0.0107, -0.0109 (band 0.0263)
+    (the whole-pair series fitted as if the settings were sixteenths: rms 0.0295)
+
+  By the error bars' middles:
+    c whole  level 0.2523, along +0.2448, across -0.0152, size 0.2452, rms 0.0250, leftover slope -0.0620
+    d whole  level 0.2477, along -0.2448, across +0.0152, size 0.2452, rms 0.0250, leftover slope -0.0620
+    c corner level 0.2611, along -0.0069, across -0.0034, size 0.0077, rms 0.0090
+    d corner level 0.2389, along +0.0069, across +0.0034, size 0.0077, rms 0.0090
+    M3 (a) rms 0.0250 (band 0.0504; at fourteenths 0.0515)  (b) leftover slope 0.0620 (under 0.1989)
+       (c) sizes apart 0.0000 (band 0.1375; at fourteenths 0.1426); the contrast q = 0.981 and 0.981
+    M4 size 0.0077 (band 0.0406; at fourteenths 0.0422), rms 0.0090 (band 0.0517; at fourteenths 0.0518)
+    levels off 1/4 (reported): whole +0.0023, -0.0023 (band 0.0262); corner +0.0111, -0.0111 (band 0.0263)
+    (the whole-pair series fitted as if the settings were sixteenths: rms 0.0279)
+
+  panel c's whole-pair series less its fit, setting by setting (markers):
+    +0.063 +0.031 -0.005 -0.005 -0.002 -0.002 -0.019 +0.017 +0.003 +0.020 -0.007 -0.011 -0.020 -0.011 -0.020 -0.033
+
+  reported: the whole-pair series fitted with the settings 1/m of a turn apart (markers; bars' middles):
+    rms, and the zero's leftover slope: 1/12: 0.0908; 0.0909 (slope +0.221), 1/14: 0.0251; 0.0250 (slope -0.059)
+    1/15: 0.0133; 0.0114 (slope -0.212), 1/16: 0.0295; 0.0279 (slope -0.375)
+  the first and the sixteenth settings' points: 0.3827 and 0.3827 (markers), 0.3840 and 0.3848 (bars' middles)
+  the eight settings from home to the horizon: one less half the summed differences from the ideal,
+  mean 0.9768. The paper states 0.916 +- 0.006 for these: NOT reproduced from the figure as drawn
+  (the whole-pair herald alone, its two outcomes to 1: 0.9764; no way tried gives 0.916).
+
+M1's second part: 00 - 10 of panel a, 0.2619, against the whole-pair curves' size, 0.2465: apart 0.0155
+  (band, root 2 times the |s| band at n = 100 and the reading: 0.1888)
+
+Verdicts (by the plan's rule, the markers' middles; in brackets, by the error bars' middles)
+  S1, the sizes: 121, 61, 395 against 112, 50, 600: within a factor 3
+  M1: held
+  M2: held
+  M3 (a) the heat's shape: held ([held]; by the bands at fourteenths held [held])
+  M3 (b) the zero: held ([held])
+  M3 (c) the complement (no test, see above): held ([held]; by the bands at fourteenths held [held])
+  M4 the corner: held ([held]; by the bands at fourteenths held [held])
+
+Panel e, the pivot averaged (00, 01, 10, 11)
+  axis: ticks at [352.69, 388.1, 423.51]; labels read 1 4 1 8 0; taken as 1/4, 1/8, 0
+  shares 0.2573, 0.2264, 0.2528, 0.2636  sum 1.0001; bars 0.0323, 0.0305, 0.0317, 0.0354
+  n from the bars 186; band row n = 100
+  |00 - 10| = 0.0044 (limit 0.2201); reported: |01 - 1/4| = 0.0236, |11 - 1/4| = 0.0136
+  reported: panels c and d over the eight settings from home to the horizon, the first digit 0's half:
+  00 = 0.2516, 10 = 0.2482 (halves of the means 0.5032 and 0.4963)
+  M5: held
+
+Reported, Monz et al.: Paper_ShorResults_fixed.pdf
+  sha256 d9025a7eb8d2d759fce047a519de07ce46bf6481167b10398285cd792d6c0596
+  5 panels; the ideal's bars all 240.00 points high (the axis's 1.0, 'rel. probability')
+  base  2: orbit's slots [0, 2, 4, 6]; shares 0.188 0.004 0.272 0.004 0.227 0.003 0.288 0.013
+           on the orbit 0.9744, off it 0.0256; overlap from the bars 0.968 (stated 0.968)
+  base  7: orbit's slots [0, 2, 4, 6]; shares 0.240 0.004 0.261 0.012 0.217 0.006 0.248 0.012
+           on the orbit 0.9655, off it 0.0345; overlap from the bars 0.964 (stated 0.964)
+  base  8: orbit's slots [0, 2, 4, 6]; shares 0.207 0.006 0.271 0.016 0.226 0.000 0.266 0.010
+           on the orbit 0.9689, off it 0.0311; overlap from the bars 0.966 (stated 0.966)
+  base 11: orbit's slots [0, 4]; shares 0.429 0.004 0.024 0.014 0.472 0.008 0.033 0.014
+           on the orbit 0.9011, off it 0.0989; overlap from the bars 0.901 (stated 0.901)
+  base 13: orbit's slots [0, 2, 4, 6]; shares 0.246 0.004 0.247 0.011 0.224 0.001 0.256 0.011
+           on the orbit 0.9722, off it 0.0278; overlap from the bars 0.972 (stated 0.972)
+  S2, the share on the orbit's slots no less than the stated overlap: so
+
+The measured part: nothing killed.

@@ -191,3 +191,82 @@ A kill in M3 or M4 would say that the play's faults are not a contrast alone at 
 recorded as that, and the exact part would stand by itself.
 
 ## Runs
+
+### Run 1 (19 Dec 2026; exact part `python3 runs/sft/sft.py`, output `runs/sft/run1.txt`, under a second; measured part
+`python3 -I runs/sft/sft_data.py <Results03.pdf> <Paper_ShorResults_fixed.pdf>`, output `runs/sft/run1-data.txt`, a
+minute; both executed more than once: see "Faults")
+
+- **Nothing killed.** X1 to X5, M1, M2, M3 (a) and (b), M4 and M5 held. M3 (c) held and tested nothing (below). The
+  paper's stated 91.6% for panels c and d was not reproduced from the figure.
+- **X1 held.** At a third of a turn the leftover half-slopes from the four edges are √3, 2 − √3, −1/√3, −(2 + √3), each
+  orbit ending at U = √3, and the slots are kept in 1/16, 3/8 + (3/16)√3, 3/16, 3/8 − (3/16)√3 (0.0625, 0.6998, 0.1875,
+  0.0502): the product of the heats, HND's closed form and each other, equal in the rationals with √3. Mixed over the
+  three paints, and by the compiled circuit's amplitudes in the Gaussian rationals: 3/8, 1/4, 1/8, 1/4.
+- **X2 held.** The first read's heats are 1, 1/4, 1/4; the digit 0 in exactly 1/2; the paints given 0 stand as 2/3,
+  1/6, 1/6 and given 1 as 0, 1/2, 1/2.
+- **X3 held.** 200 rational f: the circuit's four shares are (1/2)/(1 + f²), 1/4, (1/2)f²/(1 + f²), 1/4 as fractions.
+  The pair arrives whole on the work register's way "1", the one the last controlled step leaves alone.
+- **X4 held.** 200 rational f in each branch: 00 and 10 are 1/4 ± (1/8)(1 − f²)/(1 + f²); 01 and 11 are 1/4 ±
+  (1/8)·2f/(1 + f²). Nine pivots at sixteenths: 1/4 and 1/4; eight: 17/64 and 15/64, to 15 places. The two digits are
+  0.0944 bits short of two. Added after the figure was read: its eight pivots, a fourteenth of a turn apart with home
+  and the horizon both in, give 1/4 and 1/4.
+- **X5 held.** Eight slots, paints at quarters and at halves: every read at home or the horizon; the outputs 0, 2, 4, 6
+  and 0, 4.
+- **The figure.** `Results03.pdf` (sha256 ec80dc10c1bb4d18015be8dcedcbd2215dd30ffc107800765c4e0474775bd7d4) writes
+  every bar, point and error bar as coordinates; read with pdfplumber 0.11.10. The axes' ticks lie on their labels
+  within 0.00003. In panels c and d the markers stand on whole points (a hundredth of a share); the error bars do not,
+  so each point is given twice, by its marker (the plan's rule) and by its bar's middle. No verdict differs between the
+  two.
+- **S1.** The sizes from the bars: 121 (panel a), 61 (b), 395 (c and d), against the 112, 50 and 600 the stated
+  uncertainties implied. Band rows n = 100, 50, 200.
+- **M1 held** (not blind). Panel a: 0.3860, 0.2432, 0.1241, 0.2468 for 00, 01, 10, 11 (bars 0.052, 0.039, 0.019,
+  0.039). 01 and 11 are 0.0068 and 0.0032 from 1/4 (band 0.115); 00 and 10 together 0.0101 from 1/2 (band 0.135); 00
+  less 10 is 0.2619 (band −0.065 to 0.425), and 0.0155 from the whole-pair curves' size, 0.2465 (band 0.189). One less
+  half the summed differences from the ideal is 0.989, the paper's 99%. The bands are wide: 121 counts.
+- **M2 held** (not blind). Panel b: 0.5101 and 0.4899 (band 0.185 about 1/2).
+- **M3 (a) held.** The whole-pair series fitted at the figure's own settings: level 0.2513, size 0.2465, rms 0.0251
+  about the heat's shape (band 0.0504; 0.0515 simulated again at the figure's settings; 0.0376 at the next row, n =
+  400). The contrast is 0.986 (0.981 by the bars' middles), the play's.
+- **M3 (b) held, by the figure's axis.** The zero's leftover slope is 0.059 (0.062), under 0.1989. See the second
+  fault.
+- **M3 (c) held and is no test.** Panel d's two series are panel c's taken from 1/2, setting by setting, to the fourth
+  place: the figure gives each herald's two outcomes a half between them. So the complement is the figure's
+  construction, and panels c and d hold one whole-pair series and one corner series, not two of each.
+- **M4 held.** The corner series: fitted size 0.0074 (band 0.0406; 0.0299 at the next row), rms 0.0091 (band 0.0517).
+  Its level is 0.2607 in panel c and 0.2391 in panel d, 0.011 either side of 1/4 (reported; band 0.026).
+- **M5 held.** Panel e: 0.2573, 0.2264, 0.2528, 0.2636; 00 and 10 differ by 0.0044 (limit 0.220). Reported: 01 and 11
+  are 0.024 and 0.014 from 1/4; panels c and d averaged over the eight settings from home to the horizon give 0.2516
+  and 0.2482 for 00 and 10.
+- **Reported, Monz et al.** `Paper_ShorResults_fixed.pdf` (sha256
+  d9025a7eb8d2d759fce047a519de07ce46bf6481167b10398285cd792d6c0596). The share on the orbit's slots: 0.9744, 0.9655,
+  0.9689, 0.9011, 0.9722 for the bases 2, 7, 8, 11, 13; off them 0.026 to 0.099. The overlaps worked from the bars are
+  0.968, 0.964, 0.966, 0.901, 0.972, the stated ones to the third place (S2 so). At base 11 (the orbit 0 and 4) the
+  slots 2 and 6 hold 0.024 and 0.033, most of what is off.
+
+**Faults.**
+- The plan assumed the sixteen settings a sixteenth of a turn apart. On the figure's axis they are 0.0712 of a turn
+  apart, a fourteenth, three before the setting called correct and twelve after. The fits use the figure's fourteenths;
+  the plan's bands, simulated at sixteenths, judge, and bands simulated again at fourteenths (in `sft_data.py`, reading
+  nothing measured but the spacing and the row) are given beside them. No verdict differs.
+- The points' own period is nearer a fifteenth. The first and the sixteenth points are equal (0.3827 and 0.3827), and
+  fitted at a fifteenth of a turn the rms falls to 0.0133 (0.0114), against 0.0251 at a fourteenth, 0.0295 at a
+  sixteenth and 0.0908 at a twelfth. At a fifteenth the zero's leftover slope is 0.212, past the plan's 0.1989. The
+  plan said the settings are those of the figure's axis, so M3 (b) stands held by that rule; which spacing the
+  experiment used is not settled by the figure, and the paper's text does not say.
+- The plan took the stated 91.6% as 0.084 from the ideal and expected more than counting in panels c and d. From the
+  figure the eight settings from home to the horizon are 0.977 by the paper's own measure (0.976 on the whole-pair
+  herald alone); no way tried gives 0.916. The expectation was not borne out: the shape's rms is inside counting's
+  band.
+- M3 (c) was written as a prediction and is the figure's construction.
+- `sft.py` first ran X3 and X4 with 164 slopes, then with the 200 planned. `sft_data.py` was executed several times
+  while its reported rows were added (the complement, the stated 91.6%, the other spacings) and its lines shortened. No
+  verdict moved.
+- The plan's bands for M5 were set as √2 times a band of panel a; they are far wider than the difference measured, and
+  M5 says little.
+
+**What it shows.** The kept slot off an edge is measured where it is smallest: four slots, the paint a third of a
+slot's width off an edge, and the shares 0.386, 0.243, 0.124, 0.247 against the product of the heats' 3/8, 1/4, 1/8,
+1/4, on 121 counts, so within a tenth and no closer. The read against the pivot is the sharper half: as the pivot is
+moved round, the share where the pair arrives whole follows the heat's shape within counting on about 400 counts a
+setting, at a contrast of 0.986, and where it does not the share holds at a half, its fitted size 0.007. The median,
+the 90% point and the tail of HND's X4 are not measured here or anywhere found. `npm test` not run.
