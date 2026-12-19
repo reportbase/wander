@@ -10148,6 +10148,32 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   10⁻⁶ band did not allow the t⁴ term's growth with γ (1.8·10⁻⁵ at a = 9/10); diagnosed after the run in `thp-diag.py`, the
   kill standing. P5 held: the frame cycle keeps α^N exactly at 12.55 bits a step; floats end within 2·10⁻¹⁴ rad, the pairs
   with no call. A reproduction (Thomas 1926; Ungar), the read's machinery on the boost, not a relation space (R1692).
+- **HOV run 1, the handover's guarantee** (19 Dec 2026; Tom: "we're trying to find a geometric truth, something the
+  math guarantees", then "yes, prove it exactly"; no new ruling). Recorded in `plans/hov-plan.md` (predictions committed
+  first), `runs/hov/hov.py` and `runs/hov/run1.txt`.
+  - **The claim.** The two routes of `browse-cycle.html` keep the same slot for every K = 2ⁿ and every paint. One route
+    holds K and lets K − 1 beams tip at once. The other reads at K = 2 log₂ K times with the handover h(s) = ½(s − 1/s)
+    between reads.
+  - **The proof.** It is in the read's own terms, with no angle and no π:
+    - the page's middle is half the sum under tangent addition (mid ⊕ mid = a ⊕ b);
+    - h = (x ⊕ x) ⊕ ∞;
+    - the lemma h(mid(a, b)) = mid(h(a), h(b)) holds in the inner, far and near cases as rational identities modulo
+      r² = 1 + t², and r_{h(x)} = (x² + 1)/(2x) needs no new root;
+    - so by induction h lays each half of the K face, edge onto edge, over the K/2 face.
+  - **Confirmed exactly** on the page's own recursion in Q[y]/(P), y₀ = 2cos(π/2K): 2 of 2, 6, 14 and 30 of 30 for
+    K = 4 to 32 (predicted), and 62, 126 and 254 for K = 64 to 256 (beyond the prediction). Each square root was a hint
+    checked exactly, with its sign fixed in a certified ball. The largest deviation was 6.5·10⁻³⁰¹ at 300 digits and
+    8.6·10⁻¹⁶ in float64, K up to 1024.
+  - **The chord's face** (exchange-symmetric, rational) fails at the first inner edge: h(1/3) = −4/3, h(−4/3) = −7/24,
+    and paint at 2/5 at K = 8 is read as slot 4, not its slot 5.
+  - **P5 was killed.** It predicted that route B first misreads the chord's middles at K = 128, slot 1. The misreads
+    came at K = 32, slots 2 to 5 from home and their mirrors; the estimate had looked only at slot 1.
+  - **Standing.** A reproduction under R1598: in the angle's chart it is the doubling map's binary digits. The assembly
+    is ours. Known beforehand:
+    - CBU's B₂ reading BIT's slots bit by bit, on data;
+    - the Cauchy's uniqueness under ½(x − 1/x) (Chin, Jung and Markowsky 2019, Lemma 6; Umeno 1998; Aaronson 1978);
+    - BIT's laid edges.
+  - Papers not touched.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

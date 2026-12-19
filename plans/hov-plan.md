@@ -111,3 +111,66 @@ KHA or KHB would mean the guarantee is not what the page shows. KHC or KHD would
 argument puts it. Every kill is recorded as it falls.
 
 ## Runs
+
+### Run 1 (19 Dec 2026; Tom: "yes, prove it exactly")
+
+The script is `runs/hov/hov.py` and its output `runs/hov/run1.txt`; sha256 in `runs/hov/run1-sha256.txt`. It used sympy
+1.14.0, mpmath 1.3.0 and python-flint 0.9.0 and took 57 s. **P1 to P4 held. P5 was killed (KHD).**
+
+**P1 held.** All 15 checks hold.
+- H1: the page's middle satisfies mid ⊕ mid = a ⊕ b. The far middle a + r_a satisfies (a + r_a) ⊕ (a + r_a) = −1/a.
+  Betweenness holds, with mid − a = r_a(b − a)/(r_a + r_b).
+- H2: on pairs (p, q), including ∞ = (1, 0), ⊕ is commutative and associative, x ⊕ 0 = x, ∞ ⊕ ∞ = 0, and h is the pair
+  (p² − q², 2pq).
+- H3 holds in the group form. The run also checked the lemma directly, in the three cases the recursion meets:
+  - inner: h(mid(a, b)) = mid(h(a), h(b));
+  - far: h(a + r_a) = h(a) + r_{h(a)}, which equals a;
+  - near: h(mid(0, b)) = h(b) − r_{h(b)}.
+
+  The direct check uses r_{h(x)} = (x² + 1)/(2x), which is rational: the handover's image needs no new root. The direct
+  form closes a step the plan's argument left open. The plan chose between the doubling's two roots x and −1/x by
+  betweenness, without showing that only one lies between. The direct identities need no choice. h′(s) =
+  (s² + 1)/(2s²) > 0.
+
+**P2 held.** The page's recursion was run in exact arithmetic in Q[y]/(P), where P is the minimal polynomial of
+2cos(π/2K). The K/2 face was built by its own recursion. Every handed-over edge and middle equals the K/2 face's
+exactly:
+
+| K | equal exactly |
+| --- | --- |
+| 4 | 2 of 2 |
+| 8 | 6 of 6 |
+| 16 | 14 of 14 |
+| 32 | 30 of 30 |
+| 64 | 62 of 62 (beyond the prediction) |
+| 128 | 126 of 126 (beyond the prediction) |
+| 256 | 254 of 254 (beyond the prediction, 53 s) |
+
+Each square root was found from the closed-form hint sec(jθ) and then checked: its square equals 1 + t² exactly in the
+ring, and its value at y₀ is positive in a certified 64 + 8K-bit ball. The hint is the double vantage's; the check uses
+none of it.
+
+**P3 held.** The largest relative deviation over K = 4 … 1024 was 6.5·10⁻³⁰¹ in mpmath at 300 digits and 8.6·10⁻¹⁶ in
+float64 as the page computes it.
+
+**P4 held.** On the chord's face, h(1/3) = −4/3 and h(−4/3) = −7/24, exactly. Its K = 8 edge 1/3 is not carried home.
+Its K = 4 middle 1/3 goes to −4/3, not −1. At K = 8, paint at s = 2/5 lies in the chord's slot 5, and route B reads it
+as slot 4.
+
+**P5 killed (KHD).** Route B on the chord's middles reads every middle as its own slot at K = 4, 8 and 16. At K = 32 it
+misreads 16 of the 32: slots 2–5 and 10–13, which are slots 2 to 5 from home on each side, and their mirrors from the
+horizon, slots 18–21 and 26–29. The prediction was K = 128 at slot 1. The estimate looked only at slot 1, whose margin
+at K = 32 is 3/29 = 0.1034 against the Cauchy's first edge, 0.0985. Slot 2's middle, 5/27 = 0.185, is already below
+the Cauchy's second edge, 0.199. The kill stands as recorded. The counterexample itself stands, and comes earlier than
+predicted: past K = 16, route B misreads the chord's middles, and from K = 128 on only 12 of the K are read as their own
+slot. No new run was made.
+
+**What run 1 shows.**
+- On the Cauchy's face the two routes of `browse-cycle.html` keep the same slot for every K = 2ⁿ and every paint.
+  - The general proof is P1's identities with the induction of H4.
+  - The page's own recursion confirms it exactly for K up to 256.
+- The proof uses tangent addition, the page's root recursion and the rational handover; no angle, trigonometric call or
+  π enters it.
+- On another face that keeps the exchange (the chord's), the routes part at the first inner edge.
+- Under R1598 this is a reproduction: in the angle's chart it is the doubling map's binary digits. The assembly is ours:
+  the guarantee stated in the read's own terms, as the page's two routes.
