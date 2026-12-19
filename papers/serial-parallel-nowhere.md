@@ -10217,6 +10217,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   extended on reading the text, the text read whole, the picture's reader and its rule, the printed record's 4 of 8,
   the paper's 3.5%, the reading not searched. A reproduction, nothing killed. Card `#e53`, README row. No number of the
   run changed.
+- **Essay 54** (19 Dec 2026; Tom: "Wrote an easy on what kicks taught us"): `papers/essays/54-the-plain-needle.md`, *The plain needle: what KSC taught*, KSC runs 1 to 6 told from a compass needle with both ends painted alike: three keepers (the count the whole, the read a place where the thumb lays it, the gear the following, memory and a floor in the write); the read needs no call (run 4, HOV's route); the arctangent did no work (R1697; runs 5 and 6, the whole turn by the pair handover); run 5's kill, a slope with no sign, as the needle. No number changed; a reproduction (R1598).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
