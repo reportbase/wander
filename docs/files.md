@@ -1,3 +1,7 @@
+*LBR run 2 (19 Dec 2026, Tom: "yes, plan and run LBR run 2").* `runs/lbr/lbr2.mjs` sets the floor at one sample (`nextOf` replaced) and holds the read's shares to 2⁻³⁰ (`read` wrapped), so the routes' sums are exact.
+
+The routes agree, but the written browse still rests at one sample (C2 to C5 killed). The reading, not shown: whitened power is white, so its brightness lives at the finest grain.
+
 *LBR, the closed cycle on LIGO (19 Dec 2026, Tom: "yes, plan and run the closed cycle on LIGO").* `plans/lbr-plan.md` and `runs/lbr/`. `prep.py` (`python3 -I`; it needs gwpy, with the strain cached in `/tmp/lbr`) makes the whitened power paint and its running sum. `lbr.mjs` runs `browse-cycle.html`'s own code on it, with `paintMean` replaced by the record's span mean (7 s).
 
 Run 1 is void (LBA): a float tie inside one sample parted the routes once in 352,000 writes. A look after the run found the browse trapped inside a sample at the record's middle, the sample being the stream's own floor. A run 2 would set the floor at one sample and name a tie rule.

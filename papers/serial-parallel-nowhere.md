@@ -10473,6 +10473,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **KSC run 5 planned** (19 Dec 2026; Tom, offered a rerun of runs 1 to 3 with no arctangent after R1697: "yes"; `plans/ksc-plan.md` "Run 5 plan"). Runs 1 to 3 carried again act by act with every transcendental call disabled: run 1's whole-turn slots as the whole line's K equal-heat slots, read by the handover on pairs, (x, y) ↦ (2xy, y² − x²), the kept frame an integer with whole turns counted, its middle by inverse handovers; the fixed thumb on the const, smooth and rough plays; the gears; and float64. Predictions V1 to V8, every error as (p, σ), worked out first by `slopes.py`'s shortcut; the arctangent only afterwards as the writer's check against the radians recorded.
 - **KSC run 5** (19 Dec 2026; Tom: "yes, run ksc run 5"): `runs/ksc/ksc5.py`, `run5.txt`; **V2 killed (8/20)**, the rest held. No transcendental call in any cycle (trapped); 778,777 square roots, none in a read. V1 20/20: run 1's whole-turn slots by the handover on pairs, n_K an act, the angle route's at every act. V3 3/3, V4 to V6 (the fixed thumb, three plays) and V7 (the gears) every (p, σ) as predicted; V8 float64 every slot. V2: every σ to six figures, the whole turns ±2 off for K = 2⁹ to 2²⁰, from the script holding a kept middle as a slope with no sign (a half turn lost as the kept frame passed the vertical). Run 6 planned: the kept step taken as the short one, predictions unchanged.
 - **KSC run 6** (19 Dec 2026; Tom: "yes, run ksc run 6"): `runs/ksc/ksc6.py`, `run6.txt`; nothing killed. Run 5 with the kept step taken as the short one: V1 to V8 all held (V2 20/20), no transcendental call, 778,777 roots none in a read, float64 every slot. KSC runs 1 to 3 now stand on the read's own route (R1697).
+- **LBR run 2, the closed cycle on LIGO, floor at one sample** (19 Dec 2026; Tom: "yes, plan and run LBR run 2"; no new
+  ruling). Recorded in `plans/lbr-plan.md` (predictions committed first) and `runs/lbr/lbr2.mjs`. The floor was set at
+  one sample, and the read's shares were held to 2⁻³⁰ so that every route sum is exact.
+  - **C0 and C1 held.** The routes agreed in every write.
+  - **C2 to C5 killed (LBH to LBK).** With the quarter, the written browse still rests at one sample in 1,912 to 1,986
+    acts of 2,000. Its pivots range over about a second, and nothing finds the ten loud places.
+  - **A look, not shown.** Whitened power is white: one sample's power varies most and a span's mean only as 1/√n, so
+    the balance is drawn to the brightest nearby sample. The page's stream, with the same amplitude at every scale,
+    rewarded zooming out. A paint with coarse structure (unwhitened power, a loud event) is the candidate for a run 3.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
