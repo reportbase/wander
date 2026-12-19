@@ -10710,6 +10710,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   0.283, 0.214) with both bits even. No transcendental call and no root a cycle; the counter within −57 to 84. A
   reproduction under R1598 (Jayant's adaptive quantizer, 1973).
 - **Part I in line with R1698** (19 Dec 2026; Tom: "yes", to bringing Part I in line): *Reads and Writes* gains three passages, no new rule: the opening's "What kind of claim this is" (every claim checked an identity or a reproduction; a reformulation predicting nothing of its own until the tick is tied or a K named), §4's "K is the connection to physics" (no K named before its data; KMS reproduced shot noise, FPK parted on the wedge), §5's "One cycle, not a world of cycles" (the tick bounded by TCK, fixed by nothing; a reading until tied).
+- **APR run 1 read under R1698** (19 Dec 2026). R1698 landed in another session a minute after APR's plan merged
+  and before its run; this session saw it after. APR run 1 is a reproduction wanted for itself (Jayant's adaptive
+  quantizer read as the cycle) and supports nothing over the classical account; KAP, banded from the same code on
+  model streams, was a kill only a script could fail. Noted under the plan's Runs; no further run on the cycle is
+  planned until a claim commits to a number the classical account does not give.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
