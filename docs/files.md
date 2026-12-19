@@ -1,3 +1,13 @@
+*HOV, the handover's guarantee (19 Dec 2026, Tom: "we're trying to find a geometric truth, something the math guarantees", "yes, prove it exactly").* `plans/hov-plan.md` and `runs/hov/` (`hov.py`, `run1.txt`; it needs python-flint, sympy and mpmath).
+
+The two routes of `browse-cycle.html` keep the same slot for every K = 2ⁿ and every paint, and this is now proved exactly. The proof is the page's own root recursion read through tangent addition:
+- the middle is half the sum, mid ⊕ mid = a ⊕ b;
+- the handover is h = (x ⊕ x) ⊕ ∞;
+- h(mid(a, b)) = mid(h(a), h(b)) holds as a rational identity modulo r² = 1 + t² in each case the recursion meets;
+- so, by induction, h lays each half of the K face edge onto edge over the K/2 face.
+
+The page's recursion run in exact arithmetic confirms it for K = 4 to 256. The chord's face, which keeps the exchange, fails at its first inner edge. P5 was killed: it predicted the chord's middles first misread at K = 128, and they were misread from K = 32. The run took 57 s. It is a reproduction (the doubling map's binary digits in the angle's chart); the assembly is ours. `browse-cycle.html`'s route B text now points here.
+
 *The write by two routes (19 Dec 2026, Tom: "we can show how k is continuously culled from n. how is this k processed?", then "yes, show both routes").* `browse-cycle.html` now shows how the K shares become one slot by two routes. Under the balance the two routes keep the same slot.
 
 Route A, the tree (`tip()`). Every two neighbouring spans of equal heat are a fair beam: home splits the face, each corner splits a half, and inward, K − 1 beams in a tree. The read has already filled every pan, so all K − 1 beams tip at once. The write is the path down the tipped beams. That is K − 1 additions and K − 1 comparisons. It picks the same slot as the balance of 19 Dec, which walked the same comparisons one level at a time, so the browse moves as it did.
