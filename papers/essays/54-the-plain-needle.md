@@ -1,10 +1,10 @@
 # The plain needle: what KSC taught
 
 *The fifty-fourth of a series of essays on what can be known from where one stands. Draft, 19 December 2026 (Tom: "Wrote
-an easy on what kicks taught us"). Essays 50 and 52 told KSC's first three runs. This one tells all six (`plans/ksc-plan.md`;
-the runs file §78), with the weight on the last three: what the read needs, what the write carries, and the one thing a
-slope cannot say. It can be read alone; essay 48 tells where the step comes from. It is written in R1690 to R1697's terms.
-Quantizing, bisection, the doubling map and the half-angle substitution are classical; the reading is the series' own.*
+an easy on what kicks taught us"). Essays 50 and 52 told KSC's first three runs. This one tells all seven (`plans/ksc-plan.md`;
+the runs file §78), with the weight on the last four: what the read needs, what the write carries, and the one thing a
+slope cannot say, and what a gear keeps when the step is drawn at random. It can be read alone; essay 48 tells where the step comes from. It is written in R1690 to R1697's terms.
+Quantizing, bisection, the doubling map, the half-angle substitution and the sign rule's median are classical; the reading is the series' own.*
 
 ## A plain needle
 
@@ -91,18 +91,40 @@ It is a small bug, and a lesson all the same. The read needs only the slope: whi
 handover's first bit gives. A count of whole turns needs more: the pair carried with its sign, or each step known to be
 short. The read and the record differ by exactly the half turn a slope forgets.
 
+## A step drawn at random
+
+The seventh run took away the rule. The speed was drawn each act, two ways: independently, from seventeen speeds between
+three eighths and five eighths of the speed of light, and as a walk, a 256th up or down each act. Forty seeds of each were
+carried exactly, with no call, and the median of each keeper's error was set against a band drawn beforehand from 8,000
+simulated seeds (R1668).
+
+The theory said what a one-bit gear keeps. A gear that can let out moves up when the step is above its thumb and down
+when it is below, and it comes to rest where the step is above as often as below: at the median. The whole is a sum, and
+a sum needs the mean. For these speeds the mean step exceeds the median by 0.000507 an act, so the gears should drift, a
+thousand gaps composed into a leftover slope of about −0.55. They came in at −0.60, −0.59 and −0.56. The median is the
+read's and the mean is the whole's (R1605), and here the difference between them is a measured drift.
+
+On the walk the same gears came in seventy to a hundred times closer, at slopes of −0.006 to −0.009: the play had memory
+of its own, so the gear's memory had something to follow. Fixed slots at K = 2²⁰ kept both plays to about 10⁻⁶, five
+orders better than the gears on the independent draws, because they hold twenty bits of every step's size and the gear
+holds one. Halving followed neither. Nothing was killed.
+
+So the split from the first runs holds and now follows the play: memory in the write pays where the play has memory, and
+a play with none is kept only by capacity in the read (R1628).
+
 ## Where it leaves the series
 
-Six runs give one division of labour. The read is fixed and free: one slot of K, read by signs, set after the thumb,
+Seven runs give one division of labour. The read is fixed and free: one slot of K, read by signs, set after the thumb,
 paying nothing but K. Following a play that changes is the write's: a gear, with its memory and a floor that refuses
 precision so it can follow. Holding the whole exactly is the count's while the step is constant and the record's once it
-is not. And counting whole turns needs a sign that the read never needed.
+is not. A gear's memory is worth its cost only on a play with memory; on a play without, the read must hold more of
+each step. And counting whole turns needs a sign that the read never needed.
 
 None of this is a new number. KSC reproduces Thomas's step by the single vantage's route and maps what each part of the
 cycle pays for it (R1598). The play is a boost, so it is not a relation space (R1692), and no measured stream was used.
 Two things were not worked out: the residue the gear in equal heat leaves after each pair of jumps, and why K = 2⁸ counted
 its whole turns right in run 5 despite the dropped sign.
 
-The open questions are the ones essay 52 left, with one added: a step that varies at random; a floor set from the play's
+The open questions are the ones essay 52 left, less the random step, which run 7 took: a floor set from the play's
 own scale; a gear in the logarithm of the thumb; whether the floored gear's lag is a known tracking filter's; and the
 heat gear's residue.
