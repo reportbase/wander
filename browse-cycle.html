@@ -42,12 +42,13 @@ face. What turns and scales is the stream painted around it. All of it is K geom
 and arithmetic on slopes. Nothing in the read or its dial takes an angle, calls a trigonometric function or uses π, and
 nothing counts the stream.</p>
 <p>And it runs by itself. Nothing in it decides, searches or remembers. The face is laid once. The paint lands in the K
-slots, each slot's share being the paint's own. The write is a balance: the two halves of the face hold equal heat, so they
-are a fair beam, and the beam tips toward the half holding more paint. The half it tips to is split in two again, and so
-on, log₂ K times, until one slot is left. The tips are the write's bits, first which side of home, then which side of the
-corner, and so on inward. Then the kept slot's middle becomes the pivot and the old pivot the picked point, and the next act
+slots, each slot's share being the paint's own. The write is a balance: two spans of equal heat are a fair beam, and it
+tips toward the one holding more paint. It goes by either of two routes to the same slot. Held whole, the face is a tree of
+K − 1 such beams, all tipping at once, and the write is the path down them. Or read at K = 2 log₂ K times, the kept half
+handed over onto the whole face between reads by a rational map, s to ½(s − 1/s). The tips are the write's bits, first
+which side of home, then which side of the corner, and so on inward. Then the kept slot's middle becomes the pivot and the old pivot the picked point, and the next act
 holds the whole stream again on the same face. The read carries two numbers from act to act, a pivot and a thumb. An act
-takes sums, log₂ K comparisons and one move. The page starts running as soon as it opens.</p>
+takes sums, comparisons and one move. The page starts running as soon as it opens.</p>
 <p>Where the browse goes is the play's, not the read's. Left to itself the balance comes to rest: it is drawn in to a
 bright moment and holds it at the stream's finest grain, a millionth of a thumb, its two pans level, the write going back
 and forth between the two slots by home. Nothing tells it to stop; a level beam has nowhere to tip. When the stream
@@ -97,13 +98,24 @@ read is laid on it; the ring is the last pivot, which becomes the next read's pi
 same heat. The two at the ends hold the stream out to the horizon. When the play is yours, tap one here, on the dial or on the frame.</p>
 <canvas id="ck"></canvas>
 
-<h2>The write: the balance tips</h2>
-<p>Each row is one tip, a read at K = 2 of what is left. The beam's two pans are the two halves of the span, equal in heat;
-each pan's paint is the sum of its slots' shares; the beam goes down on the side holding more paint, and that side
-(<span class="gold">gold</span>) is the next row's span. After log₂ K rows one slot is left: the write. Its bits are the
-tips, read down the rows. Nothing compares one slot with every other slot, and nothing is weighed by its place: the
-halves are fair because the face is equal in heat.</p>
+<h2>The write, route A: the beams tip at once</h2>
+<p>Every two neighbouring spans of equal heat are a fair beam: home splits the face, each corner splits a half, and so on
+inward, K − 1 beams in a tree. The read has already filled every pan (a pan's paint is the sum of its slots' shares), so
+all K − 1 beams tip at once, each down on the side holding more paint. The write is the path down the tipped beams, from
+the top: its bits (<span class="gold">gold</span>, left) are the tips met on the way, first which side of home, then which
+side of the corner, then inward. Nothing compares one slot with every other slot, and nothing is weighed by its place:
+the halves are fair because the face is equal in heat.</p>
 <canvas id="cb"></canvas>
+
+<h2>The write, route B: reads at K = 2, handed over</h2>
+<p>The same write as log₂ K reads at K = 2. Each read splits the face only at home and weighs the paint left of home against
+the paint right of it; the side holding more (<span class="gold">gold</span>) is kept. Then the handover lays the kept
+half over the whole face again: every kept place s moves to ½(s − 1/s), a rational map (the slope doubled, read from the
+far side), and the next read weighs the face again at home. Each bar is a slot's share standing at its middle; down the
+rows the kept half's K/2 shares spread over the whole face, then K/4, until one is left. The handover carries the kept
+half's middles exactly onto the middles of a face of half as many slots equal in heat, which only the Cauchy's layout does,
+so this route keeps the same slot as the tree: read and handed over, or held and tipped at once.</p>
+<canvas id="cr"></canvas>
 
 <h2>Where the browse has gone</h2>
 <p>The thumb on a scale of powers of ten, with every write so far. <span class="blue">Blue</span> is the thumb now.</p>
@@ -176,14 +188,14 @@ function paintMean(a, b) {
 // ── THE CYCLE'S STATE: a pivot and a thumb; the record of writes ──
 let p, H, held, kept, record, acts, anim = null, pending = null, keptSpan = null, lastPivot = null, running = false, lastAct = 0, lastT = 0;
 function reset() {
-  buildStage(+$('K').value); p = 0; H = 1; T = 0; kept = -1; record = []; acts = 0; anim = null; pending = null; keptSpan = null; lastPivot = null;
+  buildStage(+$('K').value); p = 0; H = 1; T = 0; routeActs = 0; routeSame = 0; routeDev = 0; kept = -1; record = []; acts = 0; anim = null; pending = null; keptSpan = null; lastPivot = null;
   read(); draw();
 }
 // the read: one act, the whole stream held in K shares
 function read() {
   held = new Float64Array(K);
   for (let j = 0; j < K; j++) { const [s0, s1] = slotSlopes(j); held[j] = paintMean(p + H * s0, p + H * s1); }
-  if (!pending) lastTip = null;                          // the beams shown are those of the act now held
+  if (!pending) { lastTip = null; lastRoute = null; }    // the beams shown are those of the act now held
 }
 // the write: keep slot j, then lay the next read on it
 function write(j) {
@@ -203,27 +215,47 @@ function handover(j) {
 // the drawing's, not the read's: the move shown on a log scale of the thumb, and the bits written out
 function moveTo(p1, H1) { anim = { t0: performance.now(), p0: p, p1, l0: Math.log(H), l1: Math.log(H1) }; }
 const bitsOf = j => j.toString(2).padStart(Math.log2(K), '0');
-// ── THE WRITE, AS A BALANCE: the span's two halves hold equal heat (the face is equal in heat), so they are a fair beam;
-// it tips toward the half holding more paint, which is split again, log₂ K times. Only sums and comparisons: no call of
-// any kind. The tips are the bits of the slot kept, first which side of home, then which side of the corner, and inward.
-// (R1654's balance beam: its tilt the sign of h − v, here of one half's paint against the other's.)
-let lastTip = null;
+// ── THE WRITE, BY TWO ROUTES (19 Dec 2026; Tom: "yes, show both routes", after "how is this k processed?").
+// Route A, the tree of beams: every pair of neighbouring spans equal in heat is a fair beam, K − 1 of them in a tree
+// (home splits the face, each corner splits a half, and inward). Each beam's pans are already filled by the read, so all
+// K − 1 tip at once; the write is the path down the tipped beams, its bits the tips met on the way. K − 1 additions and
+// K − 1 comparisons, no call of any kind. (R1654's balance beam: its tilt the sign of one half's paint against the other's.)
+let lastTip = null, lastRoute = null, routeActs = 0, routeSame = 0, routeDev = 0;
 function tip() {
-  let lo = 0, hi = K, adds = 0, cmps = 0; const rows = [];
-  while (hi - lo > 1) {
-    const m = (lo + hi) >> 1; let a = 0, b = 0;
-    for (let j = lo; j < m; j++) { a += held[j]; adds++; }
-    for (let j = m; j < hi; j++) { b += held[j]; adds++; }
-    const down = b > a ? 1 : 0; cmps++;
-    rows.push({ lo, m, hi, a, b, down });
-    if (down) lo = m; else hi = m;
+  const sum = new Float64Array(2 * K), down = new Uint8Array(K);
+  for (let j = 0; j < K; j++) sum[K + j] = held[j];
+  for (let i = K - 1; i >= 1; i--) { sum[i] = sum[2 * i] + sum[2 * i + 1]; down[i] = sum[2 * i + 1] > sum[2 * i] ? 1 : 0; }
+  let i = 1; while (i < K) i = 2 * i + down[i];
+  return { j: i - K, sum, down, adds: K - 1, cmps: K - 1 };
+}
+// Route B, reads at K = 2 with the handover between: the face is only ever split at home. The paint is laid at the slots'
+// middles, each carrying its share; the read at K = 2 weighs the paint left of home against the paint right of it; the
+// side holding more is kept, and the handover lays it over the whole face again by moving each kept place s to ½(s − 1/s),
+// a rational map (the slope doubled, s ⊕ s, read from the far side), with no root and no call. After log₂ K reads one
+// place is left: the write. The handover carries the kept half's middles onto the middles of a face of half as many
+// equal-heat slots, middle onto middle, which only the Cauchy's layout does (R1647); that is why the two routes keep the
+// same slot. dev is how far, in float, a moved middle stands from the face's own middle there.
+function routeB() {
+  let nodes = []; for (let j = 0; j < K; j++) nodes.push({ s: slotSlopes(j)[2], v: held[j], j });
+  const rows = []; let k = 0, dev = 0;
+  while (nodes.length > 1) {
+    let a = 0, b = 0; for (const n of nodes) { if (n.s > 0) b += n.v; else a += n.v; }
+    const bit = b > a ? 1 : 0, at = nodes.map(n => ({ s: n.s, v: n.v }));
+    nodes = nodes.filter(n => (n.s > 0) === (bit === 1));
+    rows.push({ a, b, bit, at });
+    nodes = nodes.map(n => ({ s: 0.5 * (n.s - 1 / n.s), v: n.v, j: n.j }));
+    k++;
+    const Kk = nodes.length, h = Kk / 2, st = 1 << k;                 // the face of Kk slots: its middles, E at st·(2i + 1)
+    if (Kk > 1) nodes.forEach((n, q) => { const want = q >= h ? E[st * (2 * (q - h) + 1)] : -E[st * (2 * (h - 1 - q) + 1)];
+      dev = Math.max(dev, Math.abs(n.s - want) / Math.max(1, Math.abs(want))); });
   }
-  return { j: lo, rows, adds, cmps };
+  return { j: nodes[0].j, rows, dev };
 }
 function pick() {
   const mode = $('play').value;
-  if (mode === 'tip') { lastTip = tip(); return lastTip.j; }
-  lastTip = null;
+  if (mode === 'tip') { lastTip = tip(); lastRoute = routeB(); routeActs++; if (lastRoute.j === lastTip.j) routeSame++;
+    routeDev = Math.max(routeDev, lastRoute.dev); return lastTip.j; }
+  lastTip = null; lastRoute = null;
   if (mode === 'you') return -1;
   if (mode === 'any') return Math.floor(Math.random() * K);
   let best = 0; for (let j = 1; j < K; j++) if (mode === 'bright' ? held[j] > held[best] : held[j] < held[best]) best = j;
@@ -326,26 +358,51 @@ function drawSlots() {
   g.textAlign = 'right'; g.fillText('to the horizon →', w - L, h - 3);
   g.textAlign = 'center'; g.fillText('home', w / 2, h - 3);
 }
-function drawBalance() {
-  const cv = $('cb'), k = Math.log2(K), rowH = 34; cv.style.height = (k * rowH + 26) + 'px';
+function drawBalance() {                        // route A: the tree of K − 1 beams, all tipped at once
+  const cv = $('cb'), k = Math.log2(K), rowH = 30; cv.style.height = (k * rowH + 30) + 'px';
   const [g, w, h] = sizeCanvas(cv), L = 26, bw = (w - L - 14) / K, X = j => L + j * bw;
-  const t = lastTip || ($('play').value === 'tip' ? tip() : null);
+  const t = lastTip || tip();
   g.font = '11px DM Mono, monospace';
-  if (!t) { g.fillStyle = '#8a8a9a'; g.textAlign = 'center'; g.fillText('the balance is the play "the balance tips"', w / 2, h / 2); return; }
-  t.rows.forEach((r, i) => {
-    const y = 18 + i * rowH, xa = X(r.lo), xm = X(r.m), xb = X(r.hi), tilt = r.down ? 1 : -1, d = 6;
-    g.fillStyle = 'rgba(42,42,54,0.6)'; g.fillRect(X(0), y - 10, X(K) - X(0), 20);                    // the slots out of play
-    g.fillStyle = 'rgba(111,168,255,0.18)'; g.fillRect(xa, y - 10, xb - xa, 20);                       // the span this tip weighs
-    g.fillStyle = 'rgba(227,195,59,0.35)'; r.down ? g.fillRect(xm, y - 10, xb - xm, 20) : g.fillRect(xa, y - 10, xm - xa, 20);
-    g.strokeStyle = '#ecebf2'; g.lineWidth = 2; g.beginPath();                                          // the beam, down on the heavier pan
-    g.moveTo(xa + 3, y + tilt * -d); g.lineTo(xb - 3, y + tilt * d); g.stroke();
-    g.fillStyle = '#e3c33b'; g.beginPath(); g.moveTo(xm, y + 1); g.lineTo(xm - 5, y + 11); g.lineTo(xm + 5, y + 11); g.closePath(); g.fill();
-    g.fillStyle = '#8a8a9a'; g.textAlign = 'right'; g.fillText(fmt(r.a), xm - 8, y + 15);
-    g.textAlign = 'left'; g.fillText(fmt(r.b), xm + 8, y + 15);
-    g.fillStyle = '#e3c33b'; g.textAlign = 'left'; g.fillText(String(r.down), 8, y + 4);
-  });
+  const onPath = new Set(); { let i = 1; while (i < K) { onPath.add(i); i = 2 * i + t.down[i]; } }
+  for (let lev = 0; lev < k; lev++) {
+    const y = 16 + lev * rowH, n = 1 << lev, span = K / n;
+    for (let q = 0; q < n; q++) {
+      const i = n + q, xa = X(q * span), xb = X((q + 1) * span), xm = (xa + xb) / 2, tilt = t.down[i] ? 1 : -1, d = Math.min(6, (xb - xa) / 6);
+      const lit = onPath.has(i);
+      if (lit) { g.fillStyle = 'rgba(227,195,59,0.3)'; t.down[i] ? g.fillRect(xm, y - 9, xb - xm, 18) : g.fillRect(xa, y - 9, xm - xa, 18); }
+      g.strokeStyle = lit ? '#ecebf2' : 'rgba(236,235,242,0.35)'; g.lineWidth = lit ? 2 : 1.2; g.beginPath();
+      g.moveTo(xa + 2, y - tilt * d); g.lineTo(xb - 2, y + tilt * d); g.stroke();
+      g.fillStyle = lit ? '#e3c33b' : 'rgba(227,195,59,0.4)'; g.beginPath(); g.moveTo(xm, y + 1); g.lineTo(xm - 4, y + 9); g.lineTo(xm + 4, y + 9); g.closePath(); g.fill();
+      if (lit) { g.fillStyle = '#e3c33b'; g.textAlign = 'left'; g.fillText(String(t.down[i]), 8, y + 4); }
+    }
+  }
   g.fillStyle = '#8a8a9a'; g.textAlign = 'center';
-  g.fillText(`the write: slot ${t.j} (${bitsOf(t.j)}), ${t.adds} additions and ${t.cmps} comparisons`, w / 2, h - 4);
+  g.fillText(`route A: slot ${t.j} (${bitsOf(t.j)}): ${K - 1} beams tipped at once, ${t.adds} additions and ${t.cmps} comparisons`, w / 2, h - 6);
+}
+function drawRoute() {                          // route B: reads at K = 2, the kept half handed over onto the whole face
+  const cv = $("cr"), k = Math.log2(K), rowH = 54; cv.style.height = (k * rowH + 30) + 'px';
+  const [g, w, h] = sizeCanvas(cv), L = 26, Wd = w - L - 14, X = u => L + (u + 1) / 2 * Wd;
+  const r = lastRoute || routeB();
+  g.font = '11px DM Mono, monospace';
+  let top = 1e-9; for (let j = 0; j < K; j++) top = Math.max(top, Math.abs(held[j]));
+  r.rows.forEach((row, lev) => {
+    const y = 22 + lev * rowH;
+    g.fillStyle = 'rgba(227,195,59,0.16)'; row.bit ? g.fillRect(X(0), y - 18, X(1) - X(0), 36) : g.fillRect(X(-1), y - 18, X(0) - X(-1), 36);
+    g.strokeStyle = '#2a2a36'; g.lineWidth = 1; g.beginPath(); g.moveTo(X(-1), y); g.lineTo(X(1), y); g.stroke();
+    g.strokeStyle = '#e3c33b'; g.beginPath(); g.moveTo(X(0), y - 18); g.lineTo(X(0), y + 18); g.stroke();
+    for (const n of row.at) {
+      const x = X(U(n.s)), bh = n.v / top * 16;
+      g.fillStyle = n.v >= 0 ? 'rgba(111,168,255,0.85)' : 'rgba(217,139,184,0.85)';
+      g.fillRect(x - 1.5, n.v >= 0 ? y - bh : y, 3, Math.abs(bh));
+    }
+    g.fillStyle = '#8a8a9a'; g.textAlign = 'right'; g.fillText(fmt(row.a), X(0) - 6, y + 28);
+    g.textAlign = 'left'; g.fillText(fmt(row.b), X(0) + 6, y + 28);
+    g.fillStyle = '#e3c33b'; g.fillText(String(row.bit), 8, y + 4);
+  });
+  const t = lastTip || tip();
+  g.fillStyle = '#8a8a9a'; g.textAlign = 'center';
+  g.fillText(`route B: slot ${r.j} (${bitsOf(r.j)}), ${r.j === t.j ? 'the same slot as route A' : 'NOT route A\'s slot'}; ` +
+    `${routeSame} of ${routeActs} writes the same so far; moved middles off the face's by at most ${Math.max(routeDev, r.dev).toExponential(1)}`, w / 2, h - 6);
 }
 function drawWhere() {
   const [g, w, h] = sizeCanvas($('cw')), L = 14, lo = Math.log10(H_MIN), hi = Math.log10(H_MAX);
@@ -370,7 +427,7 @@ function drawText() {
   $('record').textContent = 'the record of writes, the browse\'s address (newest first)\n' + record.slice(-40).reverse()
     .map(r => `act ${String(r.act).padStart(3)}   slot ${String(r.j).padStart(2)} of ${K}  (${bitsOf(r.j)})   pivot ${fmt(r.p).padStart(11)}   thumb ${fmt(r.H)}`).join('\n');
 }
-function draw() { drawDial(); drawStage(); drawSlots(); drawBalance(); drawWhere(); drawText(); }
+function draw() { drawDial(); drawStage(); drawSlots(); drawBalance(); drawRoute(); drawWhere(); drawText(); }
 
 // ── RUNNING ──
 function frame(now) {
@@ -412,15 +469,16 @@ $('cd').addEventListener('pointerup', ev => {
 // What the read and its dial use, checked on their own text: no angle, no π, no trigonometric, hyperbolic, log or exp call.
 // (The square roots are the stage's, built once from K, and the tap's, which is the hand's; the paint's sines are the stream's.)
 { const TRIG = /Math\.(sin|cos|tan|asin|acos|atan|atan2|sinh|cosh|tanh|exp|log|log2|log10|PI)\b/g;
-  const fns = { 'the stage': buildStage, 'a slot': slotSlopes, 'the read': read, 'the balance': tip, 'the write': write, 'the handover': handover, 'the dial': dialPoint };
+  const fns = { 'the stage': buildStage, 'a slot': slotSlopes, 'the read': read, 'route A, the beams': tip, 'route B, the handovers': routeB, 'the write': write, 'the handover': handover, 'the dial': dialPoint };
   const found = Object.entries(fns).map(([k, f]) => [k, (String(f).match(TRIG) || []).length]);
   const total = found.reduce((a, [, c]) => a + c, 0);
-  const tipCalls = (String(tip).match(/Math\.\w+/g) || []).length;
-  window.__uses = { found, total, tipCalls };
+  const tipCalls = (String(tip).match(/Math\.\w+/g) || []).length, routeCalls = (String(routeB).replace(/\n.*Math\.max.*\n?/g, '\n').match(/Math\.\w+/g) || []).length;
+  window.__uses = { found, total, tipCalls, routeCalls };
   $('uses').textContent = `What the read and its dial use: ${found.map(([k, c]) => `${k} ${c}`).join(', ')} calls to a trigonometric, ` +
     `hyperbolic, log or exp function or to π (checked on the code's own text: ${total} in all). The stage's K ticks take one square ` +
     `root each, once, before anything is read; an act takes K products and sums (pivot + thumb · edge); the dial takes (2s, 1 − s²)/(1 + s²). ` +
-    `The balance, the write, calls nothing at all (${tipCalls} calls of any kind): it adds and compares.`; }
+    `The write calls nothing: route A, the beams, adds and compares (${tipCalls} calls of any kind); route B, the handovers, adds, ` +
+    `compares and moves each kept place by ½(s − 1/s) (${routeCalls} calls of any kind, leaving aside the check of how far a moved middle stands from the face's).`; }
 $('ck').addEventListener('pointerup', ev => tapSlotFromX($('ck'), ev, false));
 addEventListener('resize', draw);
 const q = new URLSearchParams(location.search);
@@ -428,7 +486,7 @@ if (['4', '8', '16', '32'].includes(q.get('K'))) $('K').value = q.get('K');
 if (['tip', 'you', 'bright', 'dim', 'any'].includes(q.get('play'))) $('play').value = q.get('play');
 if (q.get('flow') === '1') $('flow').checked = true;
 if (q.get('change') === '0') $('change').checked = false;
-window.__browse = { write, act, read, tip, state: () => ({ p, H, K, acts, kept, held: [...held], record }) };
+window.__browse = { write, act, read, tip, routeB, routes: () => ({ routeActs, routeSame, routeDev }), state: () => ({ p, H, K, acts, kept, held: [...held], record }) };
 reset();
 if (q.get('run') !== '0' && $('play').value !== 'you') { running = true; } else $('run').textContent = 'run';
 requestAnimationFrame(frame);
