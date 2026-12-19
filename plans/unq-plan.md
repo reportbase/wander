@@ -1,0 +1,141 @@
+# UNQ: only the Cauchy keeps the two routes together
+
+19 Dec 2026. Tom asked: "yes, plan and run the uniqueness proof". This follows HOV (`plans/hov-plan.md`), which proved
+one direction: on the Cauchy's face, the two routes of `browse-cycle.html` keep the same slot for every K = 2ⁿ and every
+paint. UNQ asks for the converse. If the routes keep the same slot at every K, must the face be the Cauchy's?
+
+The code was checked free first: no `plans/unq-plan.md`, no `runs/unq/`, and no "UNQ" in SPN.
+
+## The question
+
+A face is laid by a law F on the slope line:
+- **The law.** F is continuous and strictly increasing, and its median is home. Route B's first read splits at home, so
+  the median must be there.
+- **The edges.** At K = 2ⁿ, the edges are F's quantiles j/K.
+- **The middles.** Each slot's middle is its equal-heat midpoint, F's quantile (2j + 1)/2K, as on the page.
+- **What is held.** Route A tips the beams over the paint held in F's slots. Route B reads at K = 2, splitting at home,
+  and hands the slots' middles over by h(s) = ½(s − 1/s) between reads.
+
+For which F do the routes keep the same slot for every paint, at one K, and at every K?
+
+## Known beforehand
+
+- **HOV run 1.** On the Cauchy's face, h carries the K face's edges onto the K/2 face's, and the routes agree.
+- **The chord's face.** The routes part on the chord's middles from K = 32. That was HOV's P5, killed because it
+  predicted K = 128.
+- **Classical.** The Cauchy is the one law left unchanged by ½(x − 1/x):
+  - Chin, Jung and Markowsky 2019, Lemma 6;
+  - Umeno 1998;
+  - Aaronson 1978.
+
+  In the angle's chart, h is angle doubling, and the signs of its iterates are the angle's binary digits.
+
+So the "only the Cauchy" direction is a reproduction under R1598. What UNQ adds is the statement in the read's terms, at
+finite K: the criterion, the band and the rate. That part has not been searched for and is not claimed new.
+
+## The argument, written before the script
+
+- **U1. The two preimages.** h(x) = y has exactly two roots: x₊ = y + √(1 + y²) > 0 and x₋ = y − √(1 + y²) = −1/x₊.
+  - x₊ is the page's far middle mid(y, ∞) = y + r_y.
+  - h(−1/x) = h(x), and h(1/s) = −h(s), so the handover respects the exchange up to sign.
+- **U2. The edge form is rigid.** Suppose h carries the positive edges of the K face onto the edges of the K/2 face,
+  in order, at every level up to K. Start from the K = 2 face: −∞, home, ∞. Each new edge is then the unique positive
+  or negative preimage of an edge one level up.
+  - So the face's edges are forced, level by level, to be the Cauchy's: the corner 1 at K = 4, √2 ∓ 1 at K = 8, and
+    so on.
+  - The forced edges are reached by rational operations and the page's one square root, with no angle.
+  - Any face whose K = 8 edges differ from √2 ∓ 1 already fails edge carriage at K = 8.
+- **U3. The handover's address is the Cauchy's heat fraction, with no π.**
+  - **Definition.** Let b_k(s) = 1 if h^(k−1)(s) > 0, else 0, and let A(s) = Σ b_k 2⁻ᵏ.
+  - **Claim.** By HOV, the first n bits of A(s) are the index of the Cauchy slot holding s, at K = 2ⁿ. So A is the
+    Cauchy's heat fraction from the left horizon, defined by signs alone.
+  - **The DHV's name for it.** A(s) = ½ + arctan(s)/π. This is classical: the binary digits of angle doubling. The
+    check uses the arctangent; the definition does not.
+- **U4. The criterion at one K.** Route B uses only the signs of h's iterates at the middles' places. So it groups the
+  slots by the middles' addresses, while route A groups them by their indices. The two agree for every paint exactly
+  when every middle's address is its own index, that is, when every middle lies in the Cauchy slot of its own index.
+  - **Why the condition suffices.** If every middle is in its slot, the groupings are the same tree, ties included, so
+    the routes agree for every paint.
+  - **Why a misplaced middle is enough to part them.** The addresses are monotone in j, because F and A are both
+    increasing. So if any middle is misplaced, the address map is not the identity. A monotone map of {0, …, K − 1}
+    into itself that is not the identity is not one to one, so the two groupings differ, and some paint parts the routes.
+    The script searches three-slot paints for that paint.
+- **U5. The criterion at every K.** Let G = A∘F⁻¹ on [0, 1].
+  - Middle j at K is misplaced exactly when |G(q) − q| ≥ 1/2K, where q = (2j + 1)/2K.
+  - If F = A, then G is the identity, and no middle is ever misplaced.
+  - If F ≠ A, then |G(u₀) − u₀| = δ > 0 at some u₀. G is continuous, so odd dyadics q near u₀ have |G(q) − q| > δ/2.
+    Once 1/2K < δ/2, such a middle is misplaced, and the routes part.
+
+  So **the routes keep the same slot at every K = 2ⁿ for every paint if and only if F is the Cauchy.**
+- **U6. The band, and the rate.** Let δ = sup |G(u) − u|.
+  - **Bound.** For every K ≤ 1/2δ no middle is misplaced, so the routes agree. This is a theorem.
+  - **Prediction.** They first part at K* or 2K*, where K* is the least power of 2 above 1/2δ.
+  - So any face near the Cauchy keeps the routes together up to a K set by its distance from the Cauchy. As K grows,
+    the band closes on the Cauchy alone.
+
+## The test faces
+
+- **The Cauchy**, as a control. The page's recursion, in mpmath.
+- **The chord**, a retrodiction of HOV. Its middles are (2i + 1)/(K − 2i − 1), i counted from home. Its δ is 0.022636,
+  at s = 3.19 and its mirror, so 1/2δ = 22.09 and K* = 32. HOV saw 32.
+- **The power faces.** σ = 1 ± 2⁻ᵐ, m = 1 to 7. Each lays the Cauchy's face with every edge raised to the power σ.
+  - The heat is a hyperbolic secant in ln |s|, of width σ.
+  - Every one keeps home, the corner, the horizon and the exchange s ↔ 1/s.
+  - None is carried edge onto edge at K = 8.
+
+  δ(σ) = max over s of |arctan(s^σ) − arctan(s)|/π, computed before the run from that formula alone, with no route run.
+
+| σ | δ | 1/2δ | K* |
+| --- | --- | --- | --- |
+| 1.5 | 0.042351 | 11.81 | 16 |
+| 0.5 | 0.071077 | 7.03 | 8 |
+| 1.25 | 0.023467 | 21.31 | 32 |
+| 0.75 | 0.030195 | 16.56 | 32 |
+| 1.125 | 0.012413 | 40.28 | 64 |
+| 0.875 | 0.014070 | 35.54 | 64 |
+| 1.0625 | 0.006393 | 78.21 | 128 |
+| 0.9375 | 0.006806 | 73.47 | 128 |
+| 1.03125 | 0.003246 | 154.06 | 256 |
+| 0.96875 | 0.003349 | 149.32 | 256 |
+| 1.015625 | 0.001635 | 305.75 | 512 |
+| 0.984375 | 0.001661 | 301.01 | 512 |
+| 1.0078125 | 0.000821 | 609.13 | 1024 |
+| 0.9921875 | 0.000827 | 604.39 | 1024 |
+
+For small |σ − 1|, δ ≈ 0.1056 |σ − 1|, the slope at s ≈ 3.32 and its mirror. So 1/2δ ≈ 4.73/|σ − 1|.
+
+## Predictions
+
+- **Q1.** U1's identities reduce to 0 in sympy, with r² = 1 + y² imposed.
+- **Q2.**
+  - The edges forced by preimages from the K = 2 face equal the page's recursion within 10⁻¹⁰⁰ for K = 4 to 1024, in
+    mpmath at 120 digits.
+  - Every power face with σ ≠ 1 fails edge carriage at K = 8. Its top edge (√2 + 1)^σ is not sent to 1.
+- **Q3.** A(s), computed from 380 sign bits, equals ½ + arctan(s)/π within 2⁻³⁶⁰ at 10,000 points: random rationals over
+  ten decades, both signs.
+- **Q4.** For every face in the list and every K = 4 to 4096, three conditions hold together or fail together:
+  1. some middle is misplaced;
+  2. route B's grouping, by addresses taken 30 bits past n, differs from route A's grouping by index;
+  3. for K ≤ 64, a three-slot paint is found on which the page's two routes pick different slots.
+
+  Where no middle is misplaced, 2,000 random dense paints give no disagreement, at K ≤ 256.
+  - **The Cauchy face** has no misplaced middle at any K up to 4096.
+- **Q5.**
+  - Each power face first parts at K* or 2K* from the table.
+  - None parts before K*, the theorem's bound.
+  - The chord first parts at 32.
+
+## Kills
+
+- **KUA.** A Q1 identity is not 0.
+- **KUB.** A forced edge differs from the page's by more than 10⁻¹⁰⁰, or a power face with σ ≠ 1 is carried at K = 8.
+- **KUC.** A(s) differs from ½ + arctan(s)/π by more than 2⁻³⁶⁰ anywhere.
+- **KUD.** Q4's three conditions disagree for some face and K, a dense paint parts routes with no misplaced middle, or
+  the Cauchy face has a misplaced middle.
+- **KUE.** A power face parts before K*, which breaks the theorem, or after 2K*, which breaks the prediction. Or the
+  chord parts anywhere but 32.
+
+KUA to KUD would mean the proof is wrong as stated. KUE before K* would mean U6's bound is wrong. KUE after 2K* would
+mean only that the prediction is too tight. Each kill is recorded as it falls.
+
+## Runs
