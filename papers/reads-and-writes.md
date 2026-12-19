@@ -460,8 +460,8 @@ demonstration on a made-up stream, not evidence about any play.
 prediction written first). The page's stream has the same amplitude at every scale, and on it the browse keeps moving.
 On other paint it does not always.
 - **On measured paint.** The cycle was run on 508 s of LIGO strain from each of two detectors.
-  - **Whitened power**, white sample to sample: the browse rests at one sample in about 1,900 to 1,990 acts of 2,000,
-    with or without the writes.
+  - **Whitened power**, white sample to sample: the browse rests at one sample in 1,912 to 1,997 acts of 2,000, with
+    or without the writes.
   - **Unwhitened power**, structured over tenths of a second: the quarter frees it from that floor (114 to 518 acts),
     but it moves only milliseconds to tens of milliseconds.
   - It does not find the record's loud places, which a full scan of every sample does.
@@ -471,8 +471,8 @@ On other paint it does not always.
   same amount from every slot on both sides of home, which cancels in the beams. The written browse then retraces the
   unwritten one exactly in 20 of 24 runs (LBR run 5). That is why the share a write takes matters (above).
 - **On exact streams.** The page's 25 sines were run again with their amplitudes reshaped across scale.
-  - The browse's thumb settles where the amplitude lies: at the floor on white paint, near the start on paint that peaks
-    there, and at ten to eight hundred times the start on paint red at every scale.
+  - The browse's thumb settles where the amplitude lies: at the floor on white paint, at a fiftieth to a four-hundredth of
+    the start on paint that peaks at the start, and at ten to eight hundred times the start on paint red at every scale.
   - How far it travels follows the thumb, from about one start thumb (white) to thousands (red).
   - Equal amplitude at every scale is not needed for travel. What the page's stream shows is a heavy tail: some of its
     browses go far.
