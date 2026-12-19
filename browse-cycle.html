@@ -49,8 +49,10 @@ handed over onto the whole face between reads by a rational map, s to ½(s − 1
 which side of home, then which side of the corner, and so on inward. Then the kept slot's middle becomes the pivot and the old pivot the picked point, and the next act
 holds the whole stream again on the same face. The read carries two numbers from act to act, a pivot and a thumb. An act
 takes sums, comparisons and one move. The page starts running as soon as it opens.</p>
-<p>And the cycle is closed: each write is written into the stream. The write takes the paint in the span it kept,
-leaving the stream at its level there, and the next read, laid on that span, holds a stream that carries the write. The
+<p>And the cycle is closed: each write is written into the stream. The write takes the paint where it hands over: over
+the next read's slopes from −(√2 − 1) to √2 − 1 about its pivot, a quarter of that read's heat (the K = 8 face's two
+slots by home), leaving the stream at its level there, so the next read, laid there, holds a stream that carries the
+write. The
 read never looks at a record of writes; there is none for it to look at. The stream it holds is the record: the world's
 state is its writes. So the bright moment the balance tipped toward is gone when the next read is laid on it, the balance
 tips elsewhere, and the browse keeps going by itself, with nothing outside it changing. The stream grows back where it was
@@ -59,19 +61,23 @@ taken, over about forty acts (the play's, not the read's).</p>
 rest: it is drawn in to a bright moment and holds it at the stream's finest grain, a millionth of a thumb, its two pans
 level, the write going back and forth between the two slots by home. Nothing tells it to stop; a level beam has nowhere
 to tip. A stream that changes on its own (every scale's phase turning at one rate) keeps it moving too, from outside.
-Measured on this page with the stream not changing (K = 16, 2,000 acts): with the writes not written, 1,989 acts rest at
-the finest grain; with them written, 462 do, and the browse ranges over fifteen half-decades of thumb. At K = 32, 631 rest.
-At K = 4 writing frees nothing (1,970 rest): its two far slots reach the horizon, where the stream's mean is its level, so
-once the near paint is taken every pan is level and the beam has nowhere to tip. The two routes kept the same slot in every
-one of these writes. Swept over K from 4 to 128 and five streams (KSW, <code>plans/ksw-plan.md</code>): K = 8, the first with a
-finite slot past the corner, is the first freed; the browse moves most freely at K = 16; and as K grows past it, the browse
-comes to rest more again, for a reason not yet shown.</p>
+Measured on this page with the stream not changing (2,000 acts): with the writes not written, 1,981 to 1,991 acts rest
+at the finest grain at every K from 4 to 128; with them written, 1,200 rest at K = 8, 520 at K = 16, 128 at K = 32, 56 at
+K = 64 and 15 at K = 128, the browse ranging over up to twenty-three half-decades of thumb. At K = 4 writing frees nothing
+(1,980 rest): its two far slots reach the horizon, where the stream's mean is its level, so once the near paint is taken
+every pan is level and the beam has nowhere to tip. A write that takes only the slot it kept (the other choice above)
+darkens about 1/K of the next read, so past K = 16 the near field stays bright and the browse comes to rest again: 462 rest
+at K = 16, 1,057 at K = 64, 1,484 at K = 128. Over five streams and six shares (KSW, <code>plans/ksw-plan.md</code>), a quarter
+frees the browse most at every K; K = 8, with one finite slot a side past the corner, is never freed below half. The two
+routes kept the same slot in every one of these writes.</p>
 <div class="bar">
   <label>K <select id="K">
     <option value="4">4 (2 bits a write)</option>
     <option value="8">8 (3 bits)</option>
     <option value="16" selected>16 (4 bits)</option>
     <option value="32">32 (5 bits)</option>
+    <option value="64">64 (6 bits)</option>
+    <option value="128">128 (7 bits)</option>
   </select></label>
   <label>the play picks <select id="play">
     <option value="tip" selected>the balance tips</option>
@@ -81,6 +87,10 @@ comes to rest more again, for a reason not yet shown.</p>
     <option value="any">any slot, even chance</option>
   </select></label>
   <label class="chk"><input type="checkbox" id="written" checked> the writes are written into the stream</label>
+  <label>a write takes <select id="mark">
+    <option value="quarter" selected>a quarter of the next read</option>
+    <option value="slot">the slot kept</option>
+  </select></label>
   <label class="chk"><input type="checkbox" id="change"> the stream changes on its own</label>
   <label class="chk"><input type="checkbox" id="flow"> the stream flows past</label>
   <button id="run">pause</button>
@@ -193,8 +203,9 @@ const AMP = 1 / 5;
 // the stream changes: every scale's phase turns at one rate, so it changes at the same pace at every scale (the paint's own)
 const OMEGA = 0.5; let T = 0;
 // THE WRITES, WRITTEN INTO THE STREAM (19 Dec 2026; Tom: "yes, close the cycle on the page", after "does the read read
-// the previous write"). A write takes the paint in the span it kept: the stream there is left at its level, a mark
-// {a, b, v} taking v off every moment of [a, b], v the span's mean when it was kept. The marks are the stream's, part of
+// the previous write"). A write takes the paint in a span (since KSW run 4 a quarter of the next read, WHAT A WRITE
+// TAKES below; at first the span it kept): the stream there is left at its level, a mark {a, b, v} taking v off every
+// moment of [a, b], v the span's mean when it was written. The marks are the stream's, part of
 // the paint, not a ledger beside it (R1607: the world's state is the record of its writes, no separate ledger): the read
 // holds the stream and never the list. The stream grows back, each mark fading by e^(−1/GROW) an act (the play's).
 let marks = [];
@@ -229,21 +240,31 @@ function read() {
   if (!pending) { lastTip = null; lastRoute = null; }    // the beams shown are those of the act now held
 }
 // the write: keep slot j, then lay the next read on it
+// WHAT A WRITE TAKES: A QUARTER OF THE NEXT READ (19 Dec 2026; Tom: "yes, put the quarter-share write on the page", after
+// KSW runs 1 to 4, plans/ksw-plan.md). The write takes the paint over the next read's slopes from −(√2 − 1) to √2 − 1
+// about its pivot: a quarter of that read's heat, the K = 8 face's two slots by home, whatever K. Taking only the slot
+// kept darkened about 1/K of the next read, so past K = 16 the near field stayed bright and the browse came to rest
+// again (runs 1 to 3); among the shares tried, a quarter frees the browse most at every K (run 4). √2 − 1 is a root, as
+// the stage's edges are: no angle, no π.
+const QUARTER = Math.SQRT2 - 1;
+// where slot j hands over to: its middle the next pivot, the old pivot the picked point, their gap the next thumb
+function nextOf(j) {
+  const mid = slotSlopes(j)[2];
+  return { p1: p + H * mid, H1: Math.min(H_MAX, Math.max(H_MIN, H * Math.abs(mid))) };
+}
 function write(j) {
   if (anim || pending) return;
   pending = { j, t0: performance.now() };                // the write: slot j kept, shown a beat before the handover
   const [s0, s1] = slotSlopes(j); keptSpan = [p + H * s0, p + H * s1]; lastPivot = p; kept = j;
-  if ($('written').checked && isFinite(keptSpan[0]) && isFinite(keptSpan[1])) {   // the write, written into the stream
-    const v = paintMean(keptSpan[0], keptSpan[1]);
-    if (v) marks.push({ a: keptSpan[0], b: keptSpan[1], v, act: acts });
+  if ($('written').checked) {                            // the write, written into the stream
+    let a = keptSpan[0], b = keptSpan[1];
+    if ($('mark').value === 'quarter') { const { p1, H1 } = nextOf(j); a = p1 - QUARTER * H1; b = p1 + QUARTER * H1; }
+    if (isFinite(a) && isFinite(b)) { const v = paintMean(a, b); if (v) marks.push({ a, b, v, act: acts }); }
     read();
   }
 }
 function handover(j) {
-  const [s0, s1, mid, side] = slotSlopes(j);
-  const p1 = p + H * mid;                               // the kept slot's middle becomes the next pivot
-  let H1 = H * Math.abs(mid);                           // the old pivot its picked point: the gap is the next thumb
-  H1 = Math.min(H_MAX, Math.max(H_MIN, H1));
+  const { p1, H1 } = nextOf(j);                         // the kept slot's middle the next pivot, the gap the next thumb
   acts++;
   growBack();
   record.push({ act: acts, j, p: p1, H: H1 });
@@ -529,11 +550,12 @@ $('cd').addEventListener('pointerup', ev => {
 $('ck').addEventListener('pointerup', ev => tapSlotFromX($('ck'), ev, false));
 addEventListener('resize', draw);
 const q = new URLSearchParams(location.search);
-if (['4', '8', '16', '32'].includes(q.get('K'))) $('K').value = q.get('K');
+if (['4', '8', '16', '32', '64', '128'].includes(q.get('K'))) $('K').value = q.get('K');
 if (['tip', 'you', 'bright', 'dim', 'any'].includes(q.get('play'))) $('play').value = q.get('play');
 if (q.get('flow') === '1') $('flow').checked = true;
 if (q.get('change') === '1') $('change').checked = true;
 if (q.get('written') === '0') $('written').checked = false;
+if (q.get('mark') === 'slot') $('mark').value = 'slot';
 window.__browse = { write, act, read, tip, routeB, routes: () => ({ routeActs, routeSame, routeDev }), state: () => ({ p, H, K, acts, kept, held: [...held], record, marks }) };
 reset();
 if (q.get('run') !== '0' && $('play').value !== 'you') { running = true; } else $('run').textContent = 'run';
