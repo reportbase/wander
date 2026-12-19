@@ -1,0 +1,129 @@
+== LIGO slopes: model half-cauchy, truth m 1.000000, D 0.881374, A 1.166244, M 0.000000
+  A steady gamma 1     cycle     lo 0.1550  med 0.1625  hi 0.1704
+  A steady gamma 1     dhv       lo 0.1130  med 0.1192  hi 0.1248
+  A steady gamma 1     ratio     lo 1.2886  med 1.3601  hi 1.4384
+  A steady gamma 1     cycleloc  lo 0.1947  med 0.2055  hi 0.2153
+  A steady gamma 1     dhvloc    lo 0.1926  med 0.2009  hi 0.2127
+  A steady gamma 1     locratio  lo 0.9713  med 1.0221  hi 1.0637
+  A kept   gamma 1     slot 0: 0.2463 0.2501 0.2535  slot 1: 0.2464 0.2500 0.2538  slot 2: 0.2466 0.2501 0.2535  slot 3: 0.2462 0.2499 0.2535
+  A steady gamma 4     cycle     lo 0.1499  med 0.1622  hi 0.1742
+  A steady gamma 4     dhv       lo 0.1101  med 0.1201  hi 0.1315
+  A steady gamma 4     ratio     lo 1.2262  med 1.3519  hi 1.4957
+  A steady gamma 4     cycleloc  lo 0.7348  med 0.8204  hi 0.9066
+  A steady gamma 4     dhvloc    lo 0.7352  med 0.8003  hi 0.8711
+  A steady gamma 4     locratio  lo 0.9448  med 1.0240  hi 1.1109
+  A kept   gamma 4     slot 0: 0.2432 0.2502 0.2549  slot 1: 0.2447 0.2499 0.2556  slot 2: 0.2449 0.2501 0.2551  slot 3: 0.2450 0.2500 0.2570
+  A steady gamma 16    cycle     lo 0.1467  med 0.1618  hi 0.1757
+  A steady gamma 16    dhv       lo 0.1065  med 0.1195  hi 0.1324
+  A steady gamma 16    ratio     lo 1.2227  med 1.3549  hi 1.4774
+  A steady gamma 16    cycleloc  lo 3.0174  med 3.2753  hi 3.5969
+  A steady gamma 16    dhvloc    lo 2.9186  med 3.2012  hi 3.4797
+  A steady gamma 16    locratio  lo 0.9501  med 1.0266  hi 1.0983
+  A kept   gamma 16    slot 0: 0.2410 0.2501 0.2563  slot 1: 0.2443 0.2500 0.2578  slot 2: 0.2427 0.2499 0.2551  slot 3: 0.2439 0.2500 0.2582
+  A steady gamma 0.25  cycle     lo 0.1491  med 0.1615  hi 0.1770
+  A steady gamma 0.25  dhv       lo 0.1097  med 0.1192  hi 0.1312
+  A steady gamma 0.25  ratio     lo 1.2298  med 1.3606  hi 1.5255
+  A steady gamma 0.25  cycleloc  lo 0.0470  med 0.0515  hi 0.0562
+  A steady gamma 0.25  dhvloc    lo 0.0458  med 0.0503  hi 0.0546
+  A steady gamma 0.25  locratio  lo 0.9318  med 1.0184  hi 1.1031
+  A kept   gamma 0.25  slot 0: 0.2444 0.2502 0.2553  slot 1: 0.2441 0.2501 0.2549  slot 2: 0.2453 0.2502 0.2553  slot 3: 0.2443 0.2498 0.2555
+  A recovery to 4        cycle lo 41 med 57 hi 78   dhv lo 26 med 38 hi 62
+  A recovery 1 from 4    cycle lo 36 med 49 hi 67   dhv lo 57 med 68 hi 81
+  A recovery to 16       cycle lo 83 med 97 hi 113   dhv lo 32 med 44 hi 69
+  A recovery 1 from 16   cycle lo 72 med 82 hi 103   dhv lo 108 med 120 hi 132
+  A recovery to 0.25     cycle lo 37 med 50 hi 69   dhv lo 56 med 68 hi 83
+  A recovery 1 from 0.25 cycle lo 40 med 56 hi 86   dhv lo 21 med 38 hi 58
+  A z range: min -54 to -45, max 79 to 86
+  B steady cycle   lo 0.1986  med 0.2052  hi 0.2112
+  B steady onebit  lo 0.1945  med 0.2022  hi 0.2084
+  B steady logf    lo 0.1941  med 0.2014  hi 0.2080
+  B recovery  1 decades cycle lo 45 med 56 hi 77   onebit lo 66 med 79 hi 99   logf lo 52 med 66 hi 80
+  B recovery  5 decades cycle lo 70 med 77 hi 94   onebit lo 249 med 264 hi 282   logf lo 102 med 114 hi 139
+  B recovery 10 decades cycle lo 84 med 90 hi 100   onebit lo 477 med 489 hi 507   logf lo 124 med 137 hi 154
+  B z range: min -21 to -14, max 61 to 63
+== KiDS slopes: model half-cauchy, truth m 1.000000, D 0.881374, A 1.166244, M 0.000000
+  A steady gamma 1     cycle     lo 0.1543  med 0.1622  hi 0.1695
+  A steady gamma 1     dhv       lo 0.1136  med 0.1196  hi 0.1266
+  A steady gamma 1     ratio     lo 1.2846  med 1.3572  hi 1.4387
+  A steady gamma 1     cycleloc  lo 0.1961  med 0.2058  hi 0.2159
+  A steady gamma 1     dhvloc    lo 0.1896  med 0.2017  hi 0.2120
+  A steady gamma 1     locratio  lo 0.9780  med 1.0193  hi 1.0726
+  A kept   gamma 1     slot 0: 0.2469 0.2499 0.2545  slot 1: 0.2457 0.2501 0.2532  slot 2: 0.2470 0.2500 0.2541  slot 3: 0.2456 0.2500 0.2531
+  A steady gamma 4     cycle     lo 0.1507  med 0.1620  hi 0.1749
+  A steady gamma 4     dhv       lo 0.1119  med 0.1198  hi 0.1321
+  A steady gamma 4     ratio     lo 1.2217  med 1.3558  hi 1.4880
+  A steady gamma 4     cycleloc  lo 0.7557  med 0.8233  hi 0.9026
+  A steady gamma 4     dhvloc    lo 0.7364  med 0.8066  hi 0.8800
+  A steady gamma 4     locratio  lo 0.9353  med 1.0164  hi 1.1100
+  A kept   gamma 4     slot 0: 0.2431 0.2497 0.2556  slot 1: 0.2447 0.2504 0.2568  slot 2: 0.2426 0.2497 0.2556  slot 3: 0.2441 0.2504 0.2571
+  A steady gamma 16    cycle     lo 0.1478  med 0.1625  hi 0.1774
+  A steady gamma 16    dhv       lo 0.1095  med 0.1196  hi 0.1297
+  A steady gamma 16    ratio     lo 1.1993  med 1.3560  hi 1.4858
+  A steady gamma 16    cycleloc  lo 3.0168  med 3.2981  hi 3.5762
+  A steady gamma 16    dhvloc    lo 2.9778  med 3.2530  hi 3.5126
+  A steady gamma 16    locratio  lo 0.9286  med 1.0156  hi 1.1007
+  A kept   gamma 16    slot 0: 0.2441 0.2502 0.2569  slot 1: 0.2445 0.2497 0.2557  slot 2: 0.2445 0.2503 0.2555  slot 3: 0.2448 0.2495 0.2560
+  A steady gamma 0.25  cycle     lo 0.1473  med 0.1616  hi 0.1804
+  A steady gamma 0.25  dhv       lo 0.1098  med 0.1188  hi 0.1330
+  A steady gamma 0.25  ratio     lo 1.2242  med 1.3596  hi 1.4968
+  A steady gamma 0.25  cycleloc  lo 0.0462  med 0.0515  hi 0.0562
+  A steady gamma 0.25  dhvloc    lo 0.0459  med 0.0505  hi 0.0553
+  A steady gamma 0.25  locratio  lo 0.9248  med 1.0181  hi 1.1051
+  A kept   gamma 0.25  slot 0: 0.2448 0.2502 0.2551  slot 1: 0.2437 0.2497 0.2553  slot 2: 0.2453 0.2502 0.2564  slot 3: 0.2449 0.2497 0.2548
+  A recovery to 4        cycle lo 37 med 56 hi 82   dhv lo 25 med 37 hi 56
+  A recovery 1 from 4    cycle lo 39 med 48 hi 71   dhv lo 57 med 68 hi 80
+  A recovery to 16       cycle lo 84 med 96 hi 118   dhv lo 31 med 46 hi 72
+  A recovery 1 from 16   cycle lo 72 med 83 hi 98   dhv lo 108 med 120 hi 134
+  A recovery to 0.25     cycle lo 40 med 50 hi 68   dhv lo 54 med 69 hi 80
+  A recovery 1 from 0.25 cycle lo 40 med 58 hi 82   dhv lo 19 med 39 hi 60
+  A z range: min -53 to -46, max 80 to 86
+  B steady cycle   lo 0.1975  med 0.2058  hi 0.2131
+  B steady onebit  lo 0.1946  med 0.2022  hi 0.2087
+  B steady logf    lo 0.1927  med 0.2016  hi 0.2081
+  B recovery  1 decades cycle lo 45 med 56 hi 73   onebit lo 66 med 80 hi 99   logf lo 55 med 67 hi 81
+  B recovery  5 decades cycle lo 70 med 76 hi 89   onebit lo 250 med 263 hi 292   logf lo 102 med 114 hi 130
+  B recovery 10 decades cycle lo 84 med 90 hi 99   onebit lo 474 med 490 hi 507   logf lo 123 med 136 hi 151
+  B z range: min -20 to -14, max 60 to 63
+== LIGO |H|: model half-normal, truth m 0.674490, D 0.610645, A 0.832640, M -0.635181
+  A steady gamma 1     cycle     lo 0.1552  med 0.1626  hi 0.1708
+  A steady gamma 1     dhv       lo 0.1214  med 0.1280  hi 0.1349
+  A steady gamma 1     ratio     lo 1.1913  med 1.2750  hi 1.3446
+  A steady gamma 1     cycleloc  lo 0.1392  med 0.1465  hi 0.1531
+  A steady gamma 1     dhvloc    lo 0.1361  med 0.1423  hi 0.1493
+  A steady gamma 1     locratio  lo 0.9805  med 1.0284  hi 1.0828
+  A kept   gamma 1     slot 0: 0.2841 0.2883 0.2921  slot 1: 0.2115 0.2150 0.2189  slot 2: 0.2810 0.2850 0.2885  slot 3: 0.2075 0.2116 0.2161
+  A steady gamma 4     cycle     lo 0.1479  med 0.1625  hi 0.1773
+  A steady gamma 4     dhv       lo 0.1160  med 0.1277  hi 0.1405
+  A steady gamma 4     ratio     lo 1.1485  med 1.2709  hi 1.4177
+  A steady gamma 4     cycleloc  lo 0.5340  med 0.5875  hi 0.6452
+  A steady gamma 4     dhvloc    lo 0.5199  med 0.5696  hi 0.6269
+  A steady gamma 4     locratio  lo 0.9571  med 1.0285  hi 1.1444
+  A kept   gamma 4     slot 0: 0.2802 0.2885 0.2965  slot 1: 0.2067 0.2150 0.2230  slot 2: 0.2762 0.2851 0.2939  slot 3: 0.2026 0.2114 0.2203
+  A steady gamma 16    cycle     lo 0.1495  med 0.1631  hi 0.1755
+  A steady gamma 16    dhv       lo 0.1151  med 0.1270  hi 0.1400
+  A steady gamma 16    ratio     lo 1.1464  med 1.2800  hi 1.4404
+  A steady gamma 16    cycleloc  lo 2.1392  med 2.3411  hi 2.5275
+  A steady gamma 16    dhvloc    lo 2.0779  med 2.2690  hi 2.4564
+  A steady gamma 16    locratio  lo 0.9531  med 1.0267  hi 1.1229
+  A kept   gamma 16    slot 0: 0.2816 0.2886 0.2940  slot 1: 0.2096 0.2149 0.2206  slot 2: 0.2794 0.2851 0.2907  slot 3: 0.2062 0.2113 0.2186
+  A steady gamma 0.25  cycle     lo 0.1511  med 0.1634  hi 0.1772
+  A steady gamma 0.25  dhv       lo 0.1123  med 0.1277  hi 0.1401
+  A steady gamma 0.25  ratio     lo 1.1694  med 1.2800  hi 1.4362
+  A steady gamma 0.25  cycleloc  lo 0.0334  med 0.0367  hi 0.0404
+  A steady gamma 0.25  dhvloc    lo 0.0329  med 0.0355  hi 0.0390
+  A steady gamma 0.25  locratio  lo 0.9335  med 1.0297  hi 1.1357
+  A kept   gamma 0.25  slot 0: 0.2824 0.2887 0.2958  slot 1: 0.2081 0.2150 0.2209  slot 2: 0.2787 0.2851 0.2918  slot 3: 0.2042 0.2113 0.2183
+  A recovery to 4        cycle lo 39 med 54 hi 71   dhv lo 25 med 40 hi 62
+  A recovery 1 from 4    cycle lo 33 med 45 hi 62   dhv lo 59 med 72 hi 94
+  A recovery to 16       cycle lo 78 med 94 hi 115   dhv lo 30 med 47 hi 72
+  A recovery 1 from 16   cycle lo 70 med 80 hi 94   dhv lo 111 med 127 hi 145
+  A recovery to 0.25     cycle lo 35 med 46 hi 56   dhv lo 62 med 72 hi 92
+  A recovery 1 from 0.25 cycle lo 41 med 54 hi 83   dhv lo 24 med 39 hi 65
+  A z range: min -64 to -55, max 70 to 76
+  B steady cycle   lo 0.1411  med 0.1465  hi 0.1519
+  B steady onebit  lo 0.1681  med 0.1738  hi 0.1794
+  B steady logf    lo 0.1374  med 0.1424  hi 0.1477
+  B recovery  1 decades cycle lo 47 med 57 hi 70   onebit lo 56 med 64 hi 78   logf lo 59 med 69 hi 87
+  B recovery  5 decades cycle lo 75 med 82 hi 92   onebit lo 235 med 247 hi 260   logf lo 107 med 119 hi 133
+  B recovery 10 decades cycle lo 92 med 96 hi 104   onebit lo 463 med 473 hi 485   logf lo 129 med 139 hi 153
+  B z range: min -29 to -23, max 60 to 63

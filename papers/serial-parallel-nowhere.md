@@ -10685,6 +10685,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   streams, run before the data (R1668, `runs/qrt/band.py`). Kill KQR: Q1 (the read within about an eighth of the
   scan) or Q3 at γ = 1 (its spread wander, 0.196 of the spread on the slopes). A reproduction under R1598 (Robbins and
   Monro; Kaernbach's weighted up-down). Not run yet.
+- **QRT set aside; APR planned, the cycle at K = 4** (19 Dec 2026; Tom: "is this helpful to the read write thesis",
+  "what do you prefer", "yes"; `plans/apr-plan.md`, `runs/apr/`). QRT ran three one-bit loops side by side, not the
+  cycle, and its outcome was classical; it stays unrun. APR runs the cycle: one read in the stage's four equal-heat
+  slots (two comparisons), a write keeping one slot (two bits), the next read laid from it (the pivot a step of the
+  layout's own unit toward the kept side, the aperture opened on far and closed on near). Its state holds the median
+  and the median absolute deviation of ln x; at rest on the stage's paint it lies on the equal-heat slots. Against the
+  double vantage's running mean and mean deviation, on LIGO slopes, KiDS slopes and LIGO amplitudes, while the spread
+  and the scale jump. The band (R1668, before the data): the spread's error flat in width (0.163), a third above the
+  referees' (1.36), and ten decades recovered in about 90 cycles against BTL's 490. Kill KAP. A reproduction under
+  R1598 (Jayant's adaptive quantizer, 1973; Kesten 1958; Hampel's MAD). Not run yet.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
