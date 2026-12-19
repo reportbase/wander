@@ -10107,6 +10107,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   stream; one universal tick for both kinds of write is excluded by 0.05 s against 4,715 s. A reproduction; the
   reading ours and not searched. *Reads and Writes* §15 has the account, the runs file §76 the record. `npm test`
   not run.
+- **Essay 49** (19 Dec 2026; Tom: "write an essay on what zno taught"; 48 was taken the same day by *The half*): `papers/essays/49-the-watched-pot.md`, ZNO's
+  two runs told from a staircase halved toward a ramp and a pot that is checked: the two kinds of write (an amount
+  added, a slot kept; R896, R1664) go to different limits as the tick shrinks, the leapfrog to the continuous turn and
+  the kept pair to nothing happening, and the difference is read off the density map, level at home, a kept slot
+  charged by the square of the slope where rises add by the first power; on a decay the keeping cycle's rate is the
+  tick's, the exponential the one stream no tick changes, the spread in energy that gives it paint (R1695); the three
+  regimes and the window; the least tick; the ion's 4,715 s against the adding tick's 0.05 s; the tunnelling
+  experiment's side right and its size killed at 5 μs. Told as kills: the script's quadrature (run 2 its own
+  prediction), the sign of ln|Z|², the window's top, the 5 μs band and the rule for the side. Owed, in the body: the
+  references from memory but for the two e-prints, the points from the figures' drawings and the two choices made on
+  opening them, the comparison at 1 μs ours and not the paper's, the plan's "at most" slip, one family of spreads, two
+  papers not read, the reading not searched. A reproduction; no tick found; R1435 open. Listed in the essays' README
+  and `essays.html`.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
