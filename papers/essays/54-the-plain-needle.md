@@ -1,9 +1,9 @@
 # The plain needle: what KSC taught
 
 *The fifty-fourth of a series of essays on what can be known from where one stands. Draft, 19 December 2026 (Tom: "Wrote
-an easy on what kicks taught us"). Essays 50 and 52 told KSC's first three runs. This one tells all eight (`plans/ksc-plan.md`;
+an easy on what kicks taught us"). Essays 50 and 52 told KSC's first three runs. This one tells all nine (`plans/ksc-plan.md`;
 the runs file §78), with the weight on the last five: what the read needs, what the write carries, and the one thing a
-slope cannot say, what a gear keeps when the step is drawn at random, and what its floor costs when the play is zoomed. It can be read alone; essay 48 tells where the step comes from. It is written in R1690 to R1697's terms.
+slope cannot say, what a gear keeps when the step is drawn at random, what its floor costs when the play is zoomed, and what it keeps of where it started. It can be read alone; essay 48 tells where the step comes from. It is written in R1690 to R1697's terms.
 Quantizing, bisection, the doubling map, the half-angle substitution and the sign rule's median are classical; the reading is the series' own.*
 
 ## A plain needle
@@ -121,7 +121,7 @@ after its first hundred acts in the zoomed play's own units, so that a gear with
 zoom. The values were worked out and committed before the exact run, which matched every one to two parts in a billion.
 
 A floor set as a ratio of the thumb, the step never smaller than the thumb times 2⁻¹⁷ or 2⁻¹¹, gave the same leftover at
-every zoom, 0.0487 and −0.0290, to a part in a thousand. Floors set as amounts did not: 2⁻²⁴'s leftover grew fourfold
+every one of these zooms, 0.0487 and −0.0290, to a part in a thousand. Floors set as amounts did not: 2⁻²⁴'s leftover grew fourfold
 across the zooms, and at 2⁻¹² the floor of 2⁻¹⁸ stood above the step itself, so the gear could not settle and the
 leftover was 3.70, seventy-eight times its value at 2⁻⁴. The engine's old rule says the same: a constant is a ratio of
 its unit, never an amount (R1449).
@@ -132,13 +132,34 @@ floor holds it near twenty. A third gear moved the thumb by multiplying and divi
 its moves up and down undo each other exactly, so its thumb stayed at 80 to 191 bits, and it left the least of all. But it
 did not zoom with the play: its values at 2⁻⁸ and 2⁻⁴ agreed and those at 2⁻¹² and 1 did not. Nothing was killed.
 
+## What a gear keeps of its start
+
+The ninth run asked why, and found that the eighth had read too much into its zooms. For a gear with no amount in it every
+move scales with the thumb, so zooming the play is exactly moving the gear's start the other way; the run checked it act
+by act at zooms of 3/4 and 5/7. The eighth run's zooms were all powers of two, and a gear that adds moves by halvings and
+doublings, so starts a power of two apart came out the same. Started from 64 points across an octave, the ratio floors'
+leftover varied by a tenth of itself (2⁻¹⁷) and by two thirds (2⁻¹¹). They have no size, but they do not forget where they
+started.
+
+What decides how a gear holds its start is whether its moves undo each other. A floor as an amount moves the thumb up and
+down by the same number; the log gear multiplies and divides by the same factor. On the jumping play, which repeats every
+200 acts, every such gear fell into a cycle of exactly 200 acts, the thumb's fractions repeating to the last digit, from
+every start, by act 124 at the latest. Which cycle it falls into is set by where it started, so it carries the start for
+ever, and its leftover ranged by 0.024 to 0.051 over the starts; its record stayed at 19 to 209 bits. The ratio floors'
+moves do not undo each other, so they never repeat, and their record grows about six bits an act. Only the gear with no
+floor forgot its start, by sinking, the same leftover from every start, a whole turn off. Nothing was killed.
+
+The thumb is any value: nothing selects the pair (R1631). A write that follows the play carries that first pick forward,
+as which cycle it settles into. The periodic orbit and its phase are classical, the limit cycles of quantized loops; the
+reading is the series'.
+
 ## Where it leaves the series
 
-Eight runs give one division of labour. The read is fixed and free: one slot of K, read by signs, set after the thumb,
+Nine runs give one division of labour. The read is fixed and free: one slot of K, read by signs, set after the thumb,
 paying nothing but K. Following a play that changes is the write's: a gear, with its memory and a floor that refuses
 precision so it can follow. Holding the whole exactly is the count's while the step is constant and the record's once it
 is not. A gear's memory is worth its cost only on a play with memory; on a play without, the read must hold more of
-each step. A floor with no size keeps the gear at every zoom and pays for it in the record. And counting whole turns needs a sign that the read never needed.
+each step. A floor with no size makes a zoom only a move of the gear's start, and a gear whose moves undo each other carries that start for ever as the cycle it settles into. And counting whole turns needs a sign that the read never needed.
 
 None of this is a new number. KSC reproduces Thomas's step by the single vantage's route and maps what each part of the
 cycle pays for it (R1598). The play is a boost, so it is not a relation space (R1692), and no measured stream was used.
@@ -146,5 +167,8 @@ Two things were not worked out: the residue the gear in equal heat leaves after 
 its whole turns right in run 5 despite the dropped sign.
 
 The open questions are the ones essay 52 left, less the random step, which run 7 took, and the floor from the play's
-own scale, which run 8 took: why the gear in the logarithm of the thumb keeps the zoom it started at; whether the
-floored gear's lag is a known tracking filter's; and the heat gear's residue.
+own scale, which run 8 took, and the log gear's zoom, which run 9 answered (it is its start): whether the floored gear's
+lag is a known tracking filter's, and the heat gear's residue. KSC's gear thread closes here.
+
+*Note, 19 December 2026: an earlier version of "A floor with no size" said the ratio floors gave the same leftover "at
+every zoom"; run 9 showed that held for the zooms by powers of two that run 8 used, and the text now says so.*
