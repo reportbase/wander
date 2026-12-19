@@ -333,3 +333,7 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 in pairs with no call; radians stay only as the writer's translation. Runs 1 to 3's slot writes are marked as the angle
 route (atan2, atan, tan); run 4's handover route gives the same slots. Recorded in `plans/ksc-plan.md` "Records corrected",
 runs §78, *Reads and Writes* Three loops, essays 50 and 52, SPN R1697, and a line in CLAUDE.md.
+
+**KSC run 5 planned** (19 Dec 2026; Tom: "yes"). `plans/ksc-plan.md` "Run 5 plan": runs 1 to 3 again with no arctangent
+in a read or a write (R1697), the whole turn's slots read by the handover on pairs, errors as whole turns and a leftover
+slope; predictions V1 to V8 written first.

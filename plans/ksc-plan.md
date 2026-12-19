@@ -465,3 +465,80 @@ Run 4, gears in heat, N = 1,000
   rough, floor24: whole turns +0, leftover slope sigma = 0.278561   [writer's translation 0.543348 rad; recorded 0.5433]
   rough, floor18: whole turns +0, leftover slope sigma = 0.177527   [writer's translation 0.351394 rad; recorded 0.3514]
 ```
+
+
+## Run 5 plan: runs 1 to 3 again, with no arctangent (written 19 December 2026, before any script)
+
+Tom, offered a rerun after the records were corrected (R1697): "yes". Runs 1 to 3 took the angle route in the read
+(run 1's equal arcs read back by atan2; runs 2 and 3's slot by atan, the middle by tan). Run 5 carries the same cycles act
+by act with no transcendental call anywhere in a read or a write, and gives every error as whole turns and a leftover
+slope.
+
+**Known beforehand** (cited, not claimed): run 4 (the facing's slot by the handover's signs equals the arctangent's at
+every K to 2²⁰; middles by inverse handovers); HOV, UNQ; `runs/ksc/slopes.py` (the errors as slopes, worked out by a
+shortcut: run 1's kept step taken as constant, n_K from the step's own address, not by carrying the cycle).
+
+**The whole turn's slots, in pairs.** Run 1 keeps the frame's turn as one of K slots of the whole turn, home in a slot's
+middle. A frame is a pair (x, y), its half-turn slope y/x over the whole line (the vertical (0, 1) included), so the whole
+turn's K equal slots are the K equal-heat slots of the whole line, home (slope 0) at address ½. The handover acts on the
+pair, (x, y) ↦ (2xy, y² − x²), rescaled by its larger part (no root, no division by zero); the address's bits are the
+signs of xy along the chain. The kept frame is an integer J, slot J mod K about home with whole turns J div K counted;
+its middle is the slope at address ½ + j/K (j taken in [−K/2, K/2)) by inverse handovers, roots only, the vertical at
+j = −K/2. An act: the middle's pair times the step pair, its slot read by m handover signs, and J moved to the nearest
+slot to J with that index (run 1's unwrap, now a count).
+
+**Arm W (run 1 again).** a = ½, t = 1/100, N = 1,000, K = 2^m for m = 1 to 20, carried act by act. Then run 1's K5:
+the first K at which the slot moves in 10 acts, at a = 1/10, ¼, ½.
+
+**Arm F (runs 2 and 3's fixed thumb again).** H = 1/128, K = 2^m, m = 1 to 20, on run 2's constant step and run 3's
+smooth and rough plays: the slot by m handover signs of u = |s|/H, the middle by inverse handovers (run 4's route), the
+error carried as a leftover. Run 4 did the slots and middles on run 3's plays; here the const play is added and every
+error is given as (p, σ).
+
+**Arm G (the gears again).** Run 2's halving gear and run 3's halving, re-opening and floored gears, as written. Their
+acts were already a comparison of fractions; only their errors were read by an arctangent. Each error as (p, σ).
+
+**Arm D (float64).** Arms W and F carried again in float64 pairs (roots by `math.sqrt`, no other call).
+
+**The instrument.** During every cycle mpmath's and math's atan, atan2, tan, sin, cos, exp, log, pi and their kin are
+replaced by functions that stop the run; square roots are counted. The arctangent comes back only after every cycle,
+for the writer's check: the slots against the angle route's and E = 2pπ + 2 arctan σ against the radians recorded in
+`run1.txt` to `run3.txt`, labelled the writer's.
+
+Every number below was worked out before the run, at 50 digits, by the shortcut of `slopes.py` (run 1's kept step
+constant, n_K from the step's address; the fixed thumb's slot from the step's address): independent of the act-by-act
+cycle the run will carry. (p, σ) below: whole turns, then σ to 6 figures (trailing zeros dropped: −0.43327 is −0.433270).
+
+## Run 5 predictions
+
+- **V1. Run 1's cycle with no call.** At every K the slot moves by n_K each act, exactly (J_n = n·n_K at every n to
+  1,000), n_K = 0 for K ≤ 128, then −1, −1, −2, −4, −9, −17, −35, −70, −139, −278, −556, −1112, −2225 for K = 2⁸ to 2²⁰;
+  each read's slot equals the angle route's (the writer's check). No transcendental call; no root in a read; at most m
+  square roots in an act's write.
+- **V2. Run 1's errors as slopes**, N = 1,000: K = 2^1: -2, -0.402049; K = 2^2: -2, -0.402049; K = 2^3: -2, -0.402049; K = 2^4: -2, -0.402049; K = 2^5: -2, -0.402049; K = 2^6: -2, -0.402049; K = 2^7: -2, -0.402049; K = 2^8: +2, -0.803376; K = 2^9: +0, -0.585291; K = 2^10: +0, -0.585291; K = 2^11: +0, -0.585291; K = 2^12: +0, 0.242023; K = 2^13: +0, -0.147086; K = 2^14: +0, 0.0457408; K = 2^15: +0, 0.0457408; K = 2^16: +0, -0.00222798; K = 2^17: +0, -0.00222798; K = 2^18: +0, -0.00222798; K = 2^19: +0, -0.00222798; K = 2^20: +0, 0.000768076. The writer's translation matches each |E| of `run1.txt` to its
+  printed digits.
+- **V3. Run 1's K5 by the handover.** The first moving K is 8,192, 2,048 and 256 at a = 1/10, ¼, ½.
+- **V4. The fixed thumb, const play**, N = 1,000: 2^1: -1, -0.296053; 2^2: +0, -7.93024; 2^3: +0, -0.259598; 2^4: +0, 0.440901; 2^5: +0, 0.0736827; 2^6: +0, -0.0921717; 2^7: +0, -0.00961383; 2^8: +0, 0.0318696; 2^9: +0, 0.0110959; 2^10: +0, 0.000734175; 2^11: +0, -0.0044414; 2^12: +0, -0.00185402; 2^13: +0, -0.000560029; 2^14: +0, 8.70466e-5; 2^15: +0, -0.000236498; 2^16: +0, -7.47273e-5; 2^17: +0, 6.15924e-6; 2^18: +0, -3.42841e-5; 2^19: +0, -1.40625e-5; 2^20: +0, -3.95162e-6.
+- **V5. The fixed thumb, smooth play**: 2^1: +1, -0.0540913; 2^2: +1, -0.228101; 2^3: +0, 0.602319; 2^4: +0, -0.105202; 2^5: +0, -0.0254215; 2^6: +0, -0.00437007; 2^7: +0, 0.000226719; 2^8: +0, 0.00122753; 2^9: +0, 0.000736773; 2^10: +0, 0.000302862; 2^11: +0, 0.000154801; 2^12: +0, 3.55792e-5; 2^13: +0, -4.33737e-5; 2^14: +0, -1.49673e-5; 2^15: +0, -1.42814e-5; 2^16: +0, -1.05839e-5; 2^17: +0, -4.33364e-6; 2^18: +0, -1.31075e-6; 2^19: +0, -1.88159e-7; 2^20: +0, -2.50319e-7.
+- **V6. The fixed thumb, rough play**: 2^1: +0, -0.956728; 2^2: +0, -0.702302; 2^3: +0, -0.43327; 2^4: +0, 0.121064; 2^5: +0, 0.0480193; 2^6: +0, -0.0842244; 2^7: +0, -0.0182654; 2^8: +0, 0.0147995; 2^9: +0, 0.0105848; 2^10: +0, 0.00231954; 2^11: +0, -0.00181005; 2^12: +0, -0.0012872; 2^13: +0, -0.000254793; 2^14: +0, -0.00012396; 2^15: +0, -0.000189381; 2^16: +0, -6.0319e-5; 2^17: +0, 4.21248e-6; 2^18: +0, -2.80533e-5; 2^19: +0, -1.19204e-5; 2^20: +0, -3.85398e-6. In V4 to V6 every slot equals the arctangent's (the writer's
+  check), no call, no root in a read, at most m + 1 roots for a new middle; each translation matches run 2's and run 3's
+  recorded errors to their printed digits.
+- **V7. The gears**, as in `slopes.txt`: run 2 halving 0, −0.00258988; run 3 smooth halving −2, −1.15467; rough halving
+  +1, −0.518128; smooth re-opening 0, −0.0293893; rough re-opening +1, −0.517493; rough floored 0, 0.206809 (and 0,
+  0.206796 at N = 200). No call, no root.
+- **V8. Float64 reads the same slots** as the exact cycle in arms W and F at every act and every K to 2²⁰.
+
+## Run 5 kills
+
+- V1, V3, V6: any slot other than stated or than the angle route's; any transcendental call; a root in a read; more
+  roots in a write than stated.
+- V2, V4 to V7: any p other than stated, or σ outside half a unit of its sixth figure; a translation off a recorded value
+  in its printed digits.
+- V8: any float64 slot that differs.
+
+## What run 5 would show
+
+If nothing is killed: runs 1 to 3 stand as they were in every slot and every number, now reached with no arctangent in a
+read or a write and every error read as whole turns and a leftover slope. The angle route's arctangent did no work the
+handover's signs could not do, on the whole turn as on the facing. What it would not show: any new number. It is a
+rerun to put the records on the read's own route (R1697).
