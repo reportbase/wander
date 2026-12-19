@@ -1,3 +1,9 @@
+*KSW run 3, how much a write darkens (19 Dec 2026, Tom: "yes, plan and run KSW run 3").* `runs/ksw/ksw3.mjs` (33 s, from the repo root) runs `browse-cycle.html`'s closed cycle with three marks: the kept slot (the page's), the next read's near field, and a sixteenth of the kept-from read.
+- With a sixteenth, K = 64 and K = 128 rest at the K = 16 level.
+- With the near field, the rise past K = 16 is gone, but K = 8 rests more (KSL killed).
+
+The rise is the darkened share falling as about 1/K. The page still writes the kept slot.
+
 *KSW run 2, the floor's clamp against the paint's finest scale (19 Dec 2026, Tom: "yes, plan and run KSW run 2").* `runs/ksw/ksw2.mjs` (64 s, from the repo root) runs `browse-cycle.html`'s code in three arms: the page as it is, the floor moved down, and the paint carried down. Results:
 - Arm A reproduced run 1.
 - Carrying the paint down did not free large K.
