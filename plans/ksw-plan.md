@@ -394,3 +394,110 @@ thumbs either side.
 - The best share is located only to the factor of two between the shares tried.
 - The streams spread widely at the quarter (7 to 790 at K = 64), so a median of five places it, not a band.
 - Why a quarter is not explained.
+
+### Run 5: predictions (19 Dec 2026, Tom: "yes, plan and run KSW run 5"; written and committed before the run)
+
+Run 5 asks whether a quarter is the best share, tried against neighbours closer than run 4's factor of two, on streams
+none of runs 1 to 4 used.
+
+**The marks.** As in run 4: [p₁ − c·H₁, p₁ + c·H₁] about the next pivot, covering a share f of the next read, with
+c = tan(πf/2) (the writer's conversion, by the script).
+- The shares are f = 1/6, 1/5, 1/4, 2/7 and 1/3.
+- K = 16, 32, 64 and 128. K = 8 is left out, since no share frees it to half (run 4, KSR).
+- 2,000 acts, the floor at 10⁻⁶, the stream not changing.
+
+**The data.** Forty streams, seeds 5 to 44, by run 1's rule:
+ph = frac(|sin(12.9898 m + 1.7 + 7.31 · seed)| · 43758.5453) · 2π.
+
+**The statistic.** For a share f at a K, d(f) is the mean over the forty streams of (acts at the floor with f) less
+(acts at the floor with a quarter), the same stream paired.
+
+**The band (R1668).** The band is sized from simulated whole samples of the data's size, run before the forty are read.
+- The samples are eight sets of forty fresh streams: seeds 1,000 to 1,319, set k being seeds 1,000 + 40k to 1,039 + 40k.
+- For each K and f, the band b(K, f) is twice the standard deviation of d(f) across the eight sets.
+- The bands are written into this plan and committed before seeds 5 to 44 are run.
+
+**Predictions.**
+- **Z1.** At every K, no share beats the quarter beyond its band: d(f) ≥ −b(K, f) for every f.
+- **Z2.** At K = 64 and 128, the quarter beats 1/6 and 1/3 beyond their bands: d(1/6) > b and d(1/3) > b. This places
+  the best share between 1/6 and 1/3.
+- **Z3.** The routes keep the same slot in every write, and every mark's span is at the level after its write to within
+  10⁻¹².
+
+**Kills.**
+- **KSU** Z1 fails. Some nearby share frees the browse more than a quarter.
+- **KSV** Z2 fails.
+- **KSX** Z3 fails.
+
+**Reported as measured:**
+- every d(f) with its band;
+- the share with the least mean at each K;
+- the mean and the range of acts at the floor.
+
+### Run 5: the band (19 Dec 2026; written and committed before seeds 5 to 44 are run)
+
+`node runs/ksw/ksw5.mjs band` ran eight sets of forty fresh streams (seeds 1,000 to 1,319) in 668 s. Its output is
+`runs/ksw/run5-band.txt`, with every row in `run5-band.json`; the sha256 values are in `run5-band-sha256.txt`. The
+routes kept the same slot in every write, and every span was at the level after its write to within 4.4·10⁻¹⁶.
+
+For each K and neighbour share, the table gives the range of d(f) over the eight sets and then the band b(K, f), twice
+the standard deviation of those eight values:
+
+| K | 1/6 | 1/5 | 2/7 | 1/3 |
+| --- | --- | --- | --- | --- |
+| 16 | −22 to 58; b = 55.4 | −76 to 22; b = 57.1 | 117 to 236; b = 75.9 | 146 to 314; b = 113.0 |
+| 32 | −47 to 32; b = 52.6 | −62 to 5; b = 49.5 | 41 to 117; b = 48.4 | 118 to 191; b = 52.4 |
+| 64 | −90 to −7; b = 54.5 | −51 to 44; b = 60.2 | 16 to 55; b = 26.9 | 66 to 137; b = 52.1 |
+| 128 | −60 to 1; b = 43.8 | −62 to 8; b = 44.6 | 15 to 63; b = 32.4 | 75 to 137; b = 39.1 |
+
+What the band's own sets already show, before the test:
+- Every share above a quarter (2/7, 1/3) rests more than the quarter in every set.
+- At K = 64, 1/6 rests less than the quarter in all eight sets, and at K = 128 in seven of eight.
+
+So Z2's 1/6 half is likely to fail. The predictions stand as written.
+
+### Run 5 (19 Dec 2026)
+
+`node runs/ksw/ksw5.mjs test` ran the forty test streams (seeds 5 to 44) in 78 s. Its output is `runs/ksw/run5.txt`,
+with every row in `run5.json`; the sha256 values are in `run5-sha256.txt`. **Z1 and Z3 held. Z2 was killed (KSV).** The
+routes kept the same slot in all 1,600,000 writes, and every span was at the level after its write to within
+4.4·10⁻¹⁶.
+
+Acts at the floor, of 2,000: the mean over the forty streams, with the range after it.
+
+| K | 1/6 | 1/5 | 1/4 | 2/7 | 1/3 |
+| --- | --- | --- | --- | --- | --- |
+| 16 | 524 (360–702) | 500 (303–656) | 523 (163–952) | 714 (379–1,236) | 750 (411–1,529) |
+| 32 | 223 (10–830) | 164 (12–628) | 193 (8–1,720) | 256 (26–1,465) | 361 (36–1,410) |
+| 64 | 150 (0–1,732) | 106 (0–814) | 125 (0–816) | 185 (0–1,109) | 272 (8–1,498) |
+| 128 | 105 (0–1,365) | 104 (0–1,154) | 128 (0–1,104) | 195 (0–1,976) | 215 (5–1,195) |
+
+d(f), the paired mean of (acts with f) less (acts with a quarter), ± its band:
+
+| K | d(1/6) | d(1/5) | d(2/7) | d(1/3) |
+| --- | --- | --- | --- | --- |
+| 16 | 1.0 ± 55.4 | −23.1 ± 57.1 | 190.2 ± 75.9 | 226.8 ± 113.0 |
+| 32 | 29.9 ± 52.6 | −28.8 ± 49.5 | 63.0 ± 48.4 | 167.3 ± 52.4 |
+| 64 | 24.9 ± 54.5 | −19.1 ± 60.2 | 59.6 ± 26.9 | 146.7 ± 52.1 |
+| 128 | −23.5 ± 43.8 | −23.8 ± 44.6 | 67.3 ± 32.4 | 86.8 ± 39.1 |
+
+- **Z1 held.** No share beats the quarter beyond its band, at any K.
+- **Z2 killed (KSV).** The quarter beats 1/3 beyond its band at K = 64 and 128, as at every K. It does not beat 1/6:
+  d(1/6) is 24.9 at K = 64 and −23.5 at K = 128, both within their bands. As the band's own sets foreshadowed, the
+  best share is not placed between 1/6 and 1/3.
+- **Z3 held.**
+
+**What the run shows.**
+- **Above a quarter.** The browse rests more at 2/7 and 1/3 than at a quarter, beyond the band at every K. The best
+  share is not above a quarter.
+- **Below it.** 1/6, 1/5 and 1/4 are not told apart. 1/5 has the least mean at every K, but always 19 to 29 acts below
+  the quarter, within a band of 45 to 60. With forty streams the best share lies somewhere from about 1/6 to 1/4.
+- **The steep side.** It is above: one step from 1/4 to 2/7 costs 60 to 190 acts at rest, and one step down to 1/5
+  saves at most 29.
+- **The page.** A quarter, √2 − 1 thumbs either side, the share the page writes, is as good as any share tried within
+  the band. No nearby share frees the browse more (Z1).
+
+**Not claimed.**
+- An exact best share; the data place it only in a range.
+- Why the side above a quarter is steep. A share of the next read past a quarter reaches out toward the corners, at ±1
+  thumb, but no argument for why that should cost is shown.
