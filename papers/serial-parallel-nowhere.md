@@ -10308,6 +10308,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   predicted: the frame kept in fractions under the learning thumb is 1,013,001 bits at N = 1,000 (n² growth), against the
   exact record's 15,288; Z4 had counted only the thumb. Reading: where the slots are laid matters as much as how many
   (R1661); a learning thumb is a carried link and so a record (R1639), and the information moves into it.
+- **KSC run 3 planned** (19 Dec 2026; Tom, offered "a varying step": "yes, write the plan for ksc run 3"):
+  `plans/ksc-plan.md`, Y1 to Y6 below run 2's record. THP's step with its speed varying, smooth (a from ½ to ¾) and rough
+  (½ and ¼ in blocks of 100), kept by the exact record, the steps listed, Z-fixed's slots and three one-bit gears
+  (run 2's halving, the series' re-opening gear, and the same with a floor of 2⁻²⁴). Predicted: the count loses its
+  shortcut; halving fails once the step moves; re-opening follows the smooth step with a growing lag but not a jump; the
+  floor bounds a jump's lag at about 0.41 rad, thumb at most 24 bits. The numbers were worked out by the steps' own
+  arithmetic before the run, which checks that the frame carries them.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
