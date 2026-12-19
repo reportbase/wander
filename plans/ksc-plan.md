@@ -800,3 +800,87 @@ none. Being scale-free is paid in the record, the thumb's fraction growing about
 holds it near twenty. The gear in the log of the thumb leaves the least and holds few bits but keeps the zoom it started
 at; why is open. Reproductions of scale covariance by the single vantage's route, no new number.
 
+
+## Run 9 plan: what a gear keeps of its start (written 19 December 2026, before the exact run)
+
+Tom, offered a run on why the gear in the log of the thumb keeps the zoom it started at: "yes". Run 8 found the log gears'
+leftover different at zooms 2⁻¹² and 1 than at 2⁻⁸ and 2⁻⁴, and the ratio floors' the same at all four. Worked out before
+this plan (scratch, not committed; the numbers are in `pred9.txt`), two things change that reading:
+- For a gear with no amount in it (reopen, the ratio floors, the log gears) every operation scales with the thumb, so
+  zooming the play by z is the same as moving the gear's start by 1/z: a zoom is a move of the start.
+- Run 8's zooms were all powers of two. The gears that add move the thumb by halvings and doublings, and they come out
+  the same from starts a power of two apart; from other starts they do not. Run 8's "the same at every zoom" for the
+  ratio floors held for those zooms, and it does not say the gear forgets its start.
+
+So run 9 asks the question directly: from starts across one octave, what does each gear keep of where it started, and what
+does keeping it or losing it cost?
+
+**Known beforehand** (cited, not claimed): runs 3 and 8; R1631 (take any point, pick another: nothing selects the pair,
+and the thumb is any value); R1628; a quantized integrator driven by a periodic input settling into a periodic orbit whose
+phase depends on its start (classical in sigma-delta modulation and in digital filters' limit cycles).
+
+**The play.** Run 3's rough play at z = 1 (a = ½ for acts 1 to 100, ¼ for 101 to 200, and so on, N = 1,000), period 200.
+
+**The keepers.** Run 8's seven gears (reopen; floor24, floor18; rel17, rel11; log11, log7), each from 64 starts
+H0 = 2⁻⁷(1 + j/64), j = 0 to 63, with the first step d0 = H0/2 for the gears that add (run 8's 1/256 at j = 0) and ½ for
+the log gears. Each gear only compares the step's slope with its thumb, both fractions.
+
+**The measures.** For each gear and start: the leftover over acts 101 to 1,000 as (p, σ) (R1697); the act from which the
+thumb repeats with the play's period exactly (the thumb at act n + 200 equal, as a fraction, to the thumb at act n for
+every n from there to 800), or never; the thumb's bits at act 1,000. And for each gear, whether the gear on the play
+zoomed by z = 3/4 and 5/7 from H0 = 2⁻⁷ is z times the gear on the play from H0/z, at every act.
+
+**The predicted values**, from `runs/ksc/pred9.py` (sha256 85a2ecbe…), output `runs/ksc/pred9.txt` (sha256 051317e5…),
+committed with this plan: the gears in fractions, the leftover composed in float64 from them, no arctangent.
+
+## Run 9 predictions
+
+The theory first. A gear at its floor moves the thumb by a fixed amount (H ± f) or a fixed factor (H(1 + d) and
+H/(1 + d)); either way a move up and a move down undo each other exactly, so on a periodic play the thumb falls into a
+cycle of the play's period and stays there, as fractions, and which cycle it falls into is set by where it started: it
+keeps its start for ever, and its record stays bounded. A floor that is a ratio of the thumb added to it moves the thumb by
+H(1 ± 2⁻ᵠ), and up then down gives H(1 − 2⁻²ᵠ), not H: it never repeats, and its record grows. Not repeating does not
+mean forgetting: how much of the start each keeps is read from the numbers.
+
+Values over the 64 starts (each start's value is in `pred9.txt`):
+
+| keeper | σ over starts (p) | range | repeats with the play | from act, at latest | thumb bits |
+| --- | --- | --- | --- | --- | --- |
+| reopen | −0.514847, every start (p = +1) | 4·10⁻⁹ | never | | 190 to 215 |
+| floor24 | 0.186802 to 0.236975 (0) | 0.0502 | 64 of 64 | 66 | 20 to 31 |
+| floor18 | 0.0881104 to 0.139510 (0) | 0.0514 | 64 of 64 | 38 | 19 to 25 |
+| rel17 | 0.0487788 to 0.0541317 (0) | 0.00535 | never | | 5,839 to 6,105 |
+| rel11 | −0.0372807 to −0.0183148 (0) | 0.0190 | never | | 6,342 to 6,485 |
+| log11 | 0.0304195 to 0.0798188 (0) | 0.0494 | 64 of 64 | 45 | 157 to 209 |
+| log7 | −0.0116760 to 0.0125357 (0) | 0.0242 | 64 of 64 | 124 | 64 to 90 |
+
+- **W1. A floor whose moves undo each other repeats exactly and keeps its start.** floor24, floor18, log11 and log7: the
+  thumb repeats with the play's period from act 124 at the latest, for every start, as fractions; the leftover ranges over
+  the starts by 0.024 to 0.051; the record stays at 19 to 209 bits.
+- **W2. The ratio floors never repeat, pay for it in the record, and still keep part of the start.** rel17 and rel11:
+  never periodic; 5,839 to 6,485 bits at act 1,000; the leftover still ranges over the starts by 0.0054 (rel17, a tenth of
+  its size) and 0.019 (rel11, two thirds of its size). Run 8's sameness across zooms was the power-of-two zooms', not a
+  forgotten start.
+- **W3. Unfloored, the gear sinks and forgets.** reopen: the same leftover from every start to 4·10⁻⁹, a whole turn off
+  (p = +1), never periodic, 190 to 215 bits.
+- **W4. A zoom is a move of the start.** For reopen, rel17, rel11, log11 and log7, the gear on the zoomed play is z times
+  the gear on the play from the start moved by 1/z, at every act, for z = 3/4 and 5/7. For the amount floors it is not:
+  floor24 parts at act 26 (z = 3/4) and 27 (5/7), floor18 at 16 and 18.
+- **W5. No call.** No transcendental function called while the cycles run, no square root, no tie.
+
+## Run 9 kills
+
+- W1 to W3: any start's p other than pred9.txt's, or its σ further than 10⁻⁵ of itself (or 10⁻¹² where |σ| < 10⁻⁷) from
+  pred9.txt's; any start's periodic-from act or thumb bits other than pred9.txt's.
+- W4: any identity holding or failing other than stated, or failing at another act.
+- W5: a call, a root, or a tie.
+
+## What run 9 would show
+
+If nothing is killed: a one-bit gear on a periodic play keeps where it started in exactly the gears whose record stays
+bounded, because the moves that undo each other are what make it both repeat and remember; a gear that never repeats
+pays about six bits an act and still remembers part of its start; only the gear that sinks forgets it, at the price of
+a whole turn. The thumb is any value (R1631) and a write that follows the play carries that pick forward as a phase. For
+gears with no amount a zoom is only a move of the start, so run 8's question (why the log gear keeps its zoom) becomes
+this one; and run 8's reading that the ratio floor keeps "the same leftover at every zoom" holds for zooms by powers of
+two only. What it would not show: a play that is not periodic, or a gear that forgets its start without paying in record.
