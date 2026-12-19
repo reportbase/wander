@@ -1,3 +1,5 @@
+*Essay 51 (19 Dec 2026, Tom: "write an essay on what dch taught").* `papers/essays/51-the-footprint.md`: DCH's run told from a step that pushes the walker and marks the ground. A write lands at a meeting with a third party and on no tick; its size is a share set by the slope at which the third party is left, level at home; for a scattered photon the amount added and the slot kept are one event. The atoms, the molecules and the three kills are told, with nine things owed. Listed in `papers/essays/README.md` and on `essays.html` (card `e51`). No number of the run changed. SPN "Essay 51".
+
 *DCH, when a write lands and how much of one (19 Dec 2026, Tom: "explore the read write hypothesis", then "yes, write the DCH plan and run it").* `plans/dch-plan.md`, with one run in `runs/dch/`. It reads decoherence as writes: a pair (one thing on two paths) met by a third party keeps h = 1/√(1 + s²) of its contrast, s the slope between the third party's two states.
 
 - `dch.py` is the exact part (`run1.txt`; it needs mpmath and numpy). X1 to X4 all held: one meeting in fractions, products, the photon's overlap g, and one event as both an amount added and a slot kept.
