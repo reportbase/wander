@@ -203,3 +203,6 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 
 - **Essay 48** (19 Dec 2026, Tom: "write an essay on what thp taught"): `papers/essays/48-the-half.md`, what THP taught;
   its card on `essays.html` (`#e48`) and its row in `papers/essays/README.md`. SPN "Essay 48".
+
+- **KSC planned** (19 Dec 2026, Tom: "yes, plan the K-slot Thomas cycle"): `plans/ksc-plan.md`, THP's cycle kept in K
+  slots against the exact record, floats and the count; K1 to K5 and kills written first; no `runs/ksc/` yet. SPN "KSC planned".
