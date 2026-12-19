@@ -79,3 +79,45 @@ KSB or KSD would mean A1 or A2 is not why K = 4 stays and K = 8 goes. KSA would 
 itself after all. Each kill is recorded as it falls.
 
 ## Runs
+
+### Run 1 (19 Dec 2026)
+
+The script is `runs/ksw/ksw.mjs`, which runs `browse-cycle.html`'s own code headless. Its output is `runs/ksw/run1.txt`,
+with every row in `run1.json`; the sha256 values are in `runs/ksw/run1-sha256.txt`. There were 60 runs of 2,000 acts,
+and the whole took 19 s. **S1, S2, S4 and S5 held. S3 was killed (KSC).**
+
+Acts at rest at the floor, of 2,000, without the writes | with them:
+
+| K | stream 0 | stream 1 | stream 2 | stream 3 | stream 4 |
+| --- | --- | --- | --- | --- | --- |
+| 4 | 1,981 \| 1,970 | 1,969 \| 1,967 | 1,957 \| 1,957 | 1,969 \| 1,967 | 1,985 \| 1,983 |
+| 8 | 1,985 \| 929 | 1,979 \| 876 | 1,971 \| 971 | 1,983 \| 866 | 1,985 \| 811 |
+| 16 | 1,989 \| 462 | 1,987 \| 555 | 1,980 \| 337 | 1,988 \| 556 | 1,991 \| 633 |
+| 32 | 1,991 \| 631 | 1,983 \| 742 | 1,976 \| 830 | 1,991 \| 677 | 1,995 \| 732 |
+| 64 | 1,989 \| 1,057 | 1,987 \| 927 | 1,992 \| 1,981 | 1,984 \| 952 | 1,994 \| 1,021 |
+| 128 | 1,991 \| 1,484 | 1,994 \| 1,676 | 1,991 \| 1,650 | 1,991 \| 1,615 | 1,993 \| 1,381 |
+
+- **S1 held.** Without the writes, every K and every stream rested in 1,957 to 1,995 acts.
+- **S2 held.** With the writes, K = 4 still rested in 1,957 to 1,983 acts: it sees nothing past one thumb (A1).
+- **S4 held.** With the writes, K = 8 rested in 811 to 971 acts, every stream under half. It is the first K freed (A2).
+- **S5 held.** The routes kept the same slot in all 120,000 writes. The kept span's mean after a write was at most
+  4.4·10⁻¹⁶.
+- **S3 killed (KSC).**
+  - At K = 128 the writes left 1,381 to 1,676 acts at rest, more than half the unwritten count in every stream.
+  - At K = 64 they did in stream 2, at 1,981.
+  - K = 8, 16 and 32 held S3 in every stream.
+
+**What the run shows.** Resting does not fall with K. It is least at K = 16, with 337 to 633 acts, and rises on both
+sides: K = 8 gives 811 to 971, K = 32 gives 631 to 830, K = 64 is about a thousand (one stream 1,981), and K = 128 gives
+1,381 to 1,676. So the closed cycle needs K = 8 to move at all, moves most freely near K = 16, and comes to rest more
+again as K grows.
+
+**A look after the run, not a result.** On stream 0 at K = 16 to 128, an act at the floor:
+- moves the pivot about half a thumb (0.46 to 0.50 on average);
+- returns within two millionths of a recent pivot within ten acts, every time;
+- picks slots spread over the face, not the near pair.
+
+So at large K the browse stays at the floor, wandering locally, its takes growing back. One candidate is the floor's
+clamp. A pick inside the corner asks for a thumb below 10⁻⁶ and is held at the floor, so the old pivot no longer lands
+on the next read's corner: there the cycle is not quite the cycle. Why that should bind harder as K grows is not shown.
+The cause is open, and it is not claimed; a run 2 would need its own prediction.

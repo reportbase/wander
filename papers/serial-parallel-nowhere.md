@@ -10295,6 +10295,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   predicted: the frame kept in fractions under the learning thumb is 1,013,001 bits at N = 1,000 (n² growth), against the
   exact record's 15,288; Z4 had counted only the thumb. Reading: where the slots are laid matters as much as how many
   (R1661); a learning thumb is a carried link and so a record (R1639), and the information moves into it.
+- **KSW run 1, how many slots a closed cycle needs** (19 Dec 2026; Tom: "yes, plan and run the K sweep"; no new
+  ruling). Recorded in `plans/ksw-plan.md` (predictions committed first) and `runs/ksw/`. It ran `browse-cycle.html`'s
+  closed cycle headless: K = 4 to 128, five streams, 2,000 acts each, the stream not changing.
+  - **S1, S2, S4 and S5 held.**
+    - Without the writes, every K rests at the floor: 1,957 to 1,995 acts.
+    - K = 4 rests even with them (1,957 to 1,983): its far slots reach the horizon, so it sees nothing past one thumb.
+    - K = 8, the first K with a finite slot past the corner, is freed: 811 to 971 acts at rest.
+    - The routes kept the same slot in all 120,000 writes.
+  - **S3 was killed (KSC).** The writes no longer halve the resting at K = 128 (1,381 to 1,676), nor at K = 64 in one
+    stream (1,981).
+  - **Resting is least at K = 16** (337 to 633 acts) and rises on both sides, so the closed cycle moves most freely at
+    a middling K.
+  - **Open.** A look after the run found the large-K browse wandering locally at the floor, where the clamp keeps the
+    old pivot off the next read's corner. That is a candidate cause, not shown.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

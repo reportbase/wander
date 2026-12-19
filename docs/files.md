@@ -1,3 +1,12 @@
+*KSW, how many slots a closed cycle needs (19 Dec 2026, Tom: "yes, plan and run the K sweep").* `plans/ksw-plan.md` and `runs/ksw/` (`ksw.mjs` runs `browse-cycle.html`'s own code headless, from the repo root; it takes 19 s).
+
+Over K = 4 to 128, five streams, with the writes written:
+- K = 4 rests (A1: nothing seen past one thumb);
+- K = 8 is the first K freed (A2);
+- resting is least at K = 16 and rises again to K = 128.
+
+S3 was killed: the writes do not halve the resting at large K. The cause is open; one candidate is the floor's clamp, which keeps the old pivot off the corner. `browse-cycle.html`'s measured sentence now points here.
+
 *DCH, when a write lands and how much of one (19 Dec 2026, Tom: "explore the read write hypothesis", then "yes, write the DCH plan and run it").* `plans/dch-plan.md`, with one run in `runs/dch/`. It reads decoherence as writes: a pair (one thing on two paths) met by a third party keeps h = 1/√(1 + s²) of its contrast, s the slope between the third party's two states.
 
 - `dch.py` is the exact part (`run1.txt`; it needs mpmath and numpy). X1 to X4 all held: one meeting in fractions, products, the photon's overlap g, and one event as both an amount added and a slot kept.
