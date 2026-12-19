@@ -1,0 +1,81 @@
+HND run 1, the measured part: Higgins et al. (2007), Fig. 4
+  fig4-results.pdf  sha256 40a848ca10767209abfb889820073ec8bf2af044b5095b7de2b9aa5a71327463
+  the upright axis: 10 labelled ticks (0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 2); 461.97 units a decade, 1.0 at 439.25; worst tick off the line by 0.11 units (0.05% of a value)
+  the level axis: 10 at 211.38 and 100 at 651.30, 439.92 units a decade; 16 small ticks, each on a whole multiple within 0.13%
+  the key's words: Experimental data, adaptive M = 6; Numerical calculation, adaptive M = 6; Experimental data, adaptive M = 1 (Kitaev’s); Analytic calculation, adaptive M = 1 (Kitaev’s); Experimental data, standard single pass; Standard Quantum Limit (numerical calc); Heisenberg limit (analytic calculation)
+
+M=1 (triangles, blue): 4 points drawn of 6
+   N     read N    drawn ×√N   deviation   the authors' bar      band                 sharper end   full: 1%–99%        typical: 1%–99%
+   7        7.00    1.4594     0.55161     0.50022 to 0.61303  0.49854 to 0.69731  0.64630       0.49854 to 0.61714  0.50027 to 0.64630  
+   15      15.00    1.4147     0.36528     0.32400 to 0.41603  0.31484 to 0.52916  0.44773       0.31484 to 0.42701  0.32883 to 0.44773  
+   31      30.99    1.4533     0.26103     0.21887 to 0.31675  0.19904 to 0.44313  0.35031       0.19904 to 0.30526  0.22014 to 0.35031  
+   63      63.00    1.7541     0.22100     0.17990 to 0.27756  0.13140 to 0.39917  0.27846       0.13140 to 0.22974  0.16302 to 0.27846  
+   not drawn: N = 1, 3 (the level axis begins at 5.0)
+
+M=6 (squares, red): 6 points drawn of 6
+   N     read N    drawn ×√N   deviation   the authors' bar      band                 sharper end   full: 1%–99%        typical: 1%–99%
+   6        6.00    1.1912     0.48632     0.45863 to 0.52282  0.45401 to 0.54154  0.51991       0.45401 to 0.51640  0.45690 to 0.51991  
+   18      18.00    0.8873     0.20914     0.20002 to 0.21985  0.19913 to 0.25179  0.24215       0.19913 to 0.23394  0.20136 to 0.24215  
+   42      41.99    0.7063     0.10898     0.10089 to 0.12686  0.09519 to 0.14772  0.12652       0.09519 to 0.12794  0.09653 to 0.12652  
+   90      89.99    0.5121     0.05398     0.04990 to 0.06372  0.04724 to 0.09079  0.07150       0.04724 to 0.06722  0.04753 to 0.07150  
+   186    185.88    0.3668     0.02689     0.02476 to 0.03171  0.02363 to 0.07352  0.03824       0.02363 to 0.03349  0.02416 to 0.03824  
+   378    377.86    0.2977     0.01531     0.01423 to 0.01700  0.01184 to 0.06629  0.01961       0.01184 to 0.01506  0.01289 to 0.01961  
+
+standard (discs, black): 6 points drawn of 6
+   N     read N    drawn ×√N   deviation   the authors' bar      band                 sharper end   full: 1%–99%        typical: 1%–99%
+   6        6.00    1.2639     0.51598     0.48982 to 0.54680  0.49585 to 0.60508  0.58210       0.49585 to 0.57399  0.50842 to 0.58210  
+   18      18.00    1.1641     0.27438     0.26117 to 0.28947  0.25747 to 0.30015  0.28741       0.25747 to 0.28747  0.25895 to 0.28741  
+   42      41.99    1.0696     0.16505     0.15753 to 0.17366  0.15839 to 0.19202  0.18079       0.15839 to 0.17653  0.16317 to 0.18079  
+   90      89.99    1.0939     0.11531     0.11068 to 0.12049  0.10640 to 0.12875  0.11962       0.10640 to 0.11671  0.10684 to 0.11962  
+   186    185.88    1.1077     0.08122     0.07782 to 0.08492  0.07258 to 0.09188  0.08241       0.07258 to 0.07978  0.07524 to 0.08241  
+   378    377.86    1.0709     0.05508     0.05276 to 0.05764  0.05027 to 0.06524  0.05773       0.05027 to 0.05493  0.05242 to 0.05773  
+
+Verdicts
+  M1   held  (4 of 4 drawn points in their bands; 2 not drawn, not testable)
+  M2   held  (6 of 6 drawn points in their bands)
+  M3   held  (6 of 6 drawn points in their bands)
+  the slope of ln deviation on ln N, M=1,     4 points: -0.4220   band -0.6426 to -0.1822 (the four points' band of bands.txt; medians -0.5196 full, -0.4310 typical, -0.2849 lowest)
+  the slope of ln deviation on ln N, M=6,     6 points: -0.8452   band -0.9088 to -0.5843 (the six points' band of bands.txt; medians -0.8828 full, -0.8666 typical, -0.8099 lowest)
+  the slope of ln deviation on ln N, standard, 6 points: -0.5351   band -0.5772 to -0.5109 (the six points' band of bands.txt; medians -0.5557 full, -0.5486 typical, -0.5286 lowest)
+  M4   held  (M = 6 steeper than the standard series by 0.310)
+  M5   held  (outside the sharper band: M=1 0; M=6 0; standard 0)
+  S1   held  (1/√4333 = 0.01519, in 0.01184 to 0.01961; the point drawn at N = 378 is 0.01531, which is 1/√4266, 1.84π/N and 10.5 dB under 1/N)
+
+Reported only (not in the plan's predictions: the figure also draws the authors' own lines as coordinates)
+  a red line of 6 corners:
+    N = 6: 0.48284 (rebuilt, 200,000 estimates: 0.48473)
+    N = 18: 0.21529 (rebuilt, 200,000 estimates: 0.21516)
+    N = 42: 0.10420 (rebuilt, 200,000 estimates: 0.10429)
+    N = 90: 0.05156 (rebuilt, 200,000 estimates: 0.05136)
+    N = 186: 0.02568 (rebuilt, 200,000 estimates: 0.02556)
+    N = 378: 0.01282 (rebuilt, 200,000 estimates: 0.01276)
+  a blue line of 5 corners:
+    N = 7: 0.55343 (√(2N + 1)/N = 0.55328)
+    N = 15: 0.37134 (√(2N + 1)/N = 0.37118)
+    N = 31: 0.25600 (√(2N + 1)/N = 0.25604)
+    N = 63: 0.17893 (√(2N + 1)/N = 0.17888)
+  a red, dashed line of 7 corners:
+    N = 6: 0.41404 (tan(π/(N + 2)) = 0.41421)
+    N = 18: 0.15841 (tan(π/(N + 2)) = 0.15838)
+    N = 42: 0.07153 (tan(π/(N + 2)) = 0.07152)
+    N = 90: 0.03415 (tan(π/(N + 2)) = 0.03416)
+    N = 186: 0.01671 (tan(π/(N + 2)) = 0.01671)
+    N = 378: 0.00827 (tan(π/(N + 2)) = 0.00827)
+  a black line of 38 corners:
+    N = 6: 0.53484 (rebuilt, the median of samples of 1,000: 0.53296)
+    N = 18: 0.27169 (rebuilt, the median of samples of 1,000: 0.27191)
+    N = 42: 0.16824 (rebuilt, the median of samples of 1,000: 0.16840)
+    N = 90: 0.11154 (rebuilt, the median of samples of 1,000: 0.11146)
+    N = 186: 0.07621 (rebuilt, the median of samples of 1,000: 0.07612)
+    N = 378: 0.05282 (rebuilt, the median of samples of 1,000: 0.05272)
+  where each drawn point lies among the simulated samples of 1,000 (ratio to the median):
+    M=1      N = 7: 0.997 full, 0.972 typical, 0.890 lowest; N = 15: 0.975 full, 0.933 typical, 0.791 lowest; N = 31: 1.018 full, 0.934 typical, 0.693 lowest; N = 63: 1.244 full, 0.996 typical, 0.662 lowest
+    M=6      N = 6: 1.010 full, 0.995 typical, 0.964 lowest; N = 18: 0.974 full, 0.964 typical, 0.912 lowest; N = 42: 1.060 full, 1.042 typical, 0.952 lowest; N = 90: 1.064 full, 1.044 typical, 0.923 lowest; N = 186: 1.058 full, 1.032 typical, 0.863 lowest; N = 378: 1.208 full, 1.095 typical, 0.863 lowest
+    standard N = 6: 0.968 full, 0.958 typical, 0.920 lowest; N = 18: 1.009 full, 1.005 typical, 0.961 lowest; N = 42: 0.980 full, 0.967 typical, 0.915 lowest; N = 90: 1.035 full, 1.014 typical, 0.940 lowest; N = 186: 1.067 full, 1.035 typical, 0.944 lowest; N = 378: 1.045 full, 1.004 typical, 0.886 lowest
+  the authors' bars (95%) against the simulated samples' 1% to 99% at the typical contrasts, as widths in ln:
+    M=1      N = 7: 0.203 against 0.256; N = 15: 0.250 against 0.309; N = 31: 0.370 against 0.465; N = 63: 0.434 against 0.535
+    M=6      N = 6: 0.131 against 0.129; N = 18: 0.095 against 0.184; N = 42: 0.229 against 0.271; N = 90: 0.245 against 0.408; N = 186: 0.248 against 0.459; N = 378: 0.178 against 0.420
+    standard N = 6: 0.110 against 0.135; N = 18: 0.103 against 0.104; N = 42: 0.097 against 0.103; N = 90: 0.085 against 0.113; N = 186: 0.087 against 0.091; N = 378: 0.089 against 0.096
+  the deviation times N/π, drawn: M=1 1.23, 1.74, 2.58, 4.43; M=6 0.93, 1.20, 1.46, 1.55, 1.59, 1.84; standard 0.99, 1.57, 2.21, 3.30, 4.81, 6.63
+
+Verdicts: M1 held, M2 held, M3 held, M4 held, M5 held, S1 held

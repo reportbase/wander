@@ -1,6 +1,44 @@
 
 
 
+## 82. The handover's route to a write, on a measured play (HND run 1)
+
+`plans/hnd-plan.md`, `runs/hnd/kit.py`, `bands.py` (`bands.txt`), `hnd.py` (`run1.txt`), `hnd_data.py` (`run1-data.txt`); SPN "HND run 1".
+The exact part in whole numbers and fractions, a slope held as a pair; the figure's points from the e-print's own file (Higgins, Berry,
+Bartlett, Wiseman and Pryde 2007, arXiv 0709.2996). Predictions X1 to X5, M1 to M5 and S1 and the bands, simulated from whole samples of
+1,000 estimates (R1668), written and merged before the scripts and before the figure was opened.
+
+- Run 1 (19 Dec 2026, Tom: "yes"): **nothing killed; X1 to X5, M1 to M5 and S1 held; two of M1's six points are not drawn and were not
+  testable.**
+- The model. A photon, a pair on two ways, is read at K = 2 after p passes through an unknown turn and a feedback: the first outcome has the
+  heat 1/(1 + a²) at the half-slope a of the stretched turn. The passes doubled is a ↦ a ⊕ a, §5's handover on the focused slot, the paint
+  moved; the feedback is a ⊖ f, the pivot moved. Stages p = 2^K, …, 1, M reads a stage, N = M(2^(K+1) − 1) passes; M = 1 is Kitaev's
+  algorithm. The slots are L = 2^(K+1), even in the writer's turn, the play's layout.
+- Exact. On an edge, the pivot moved by the digits kept: 18,434 reads over L = 2 to 1024, every one at home or at the horizon, the digits
+  last first, a bit a read. No pivot moved: 1.5 bits of 2, 1.9496 of 3, 2.3931 of 4, 3.2786 of 6; first digit first with the best pivot at
+  each read holds the same.
+- Off an edge the chance of the edge's slot is the product of the heats along the handover's orbit, equal as fractions to U²(1 + u²)/(L²u²(1
+  + U²)) in 3,200 of 3,200; the chances sum to 1 within 3.3·10⁻⁵⁹. The sharpness is (L − 1)/L = N/(N + 1) as a fraction for L to 1024, so
+  V_H = (2N + 1)/N², the pair (N, √(2N + 1)) on N + 1.
+- The leftover half-slope u. The nearest edge kept in 0.7737; the median 0.2705 of a slot's width (L·u = 0.8498), the 90% point 0.8485; the
+  mean of |u| 0.6366, 0.4244, 0.2668, 0.1609, 0.0540, 0.01695, 0.005099 at L = 2 to 1024; the mean of u² 1 at every L and the mean of u²/(1
+  + u²) 1/(2L), both exactly; L·P(|u| > 1) = 0.31831 = 1/π at L = 1024; the record holds K + 1 − 1.2185 bits at L = 1024.
+- The rebuilt scheme, not blind: every record enumerated gives (2N + 1)/N² at M = 1 and 2/N at M = 2 within 2.3·10⁻¹¹; M = 6 at N = 3,066,
+  200,000 estimates, 1.559π/N against the paper's 1.56.
+- The figure. Fig. 4's file writes every mark as coordinates; it draws the deviation times √N from N = 5, so sixteen points, each on its N
+  within 0.1%. Deviations: M = 1 at N = 7, 15, 31, 63: 0.5516, 0.3653, 0.2610, 0.2210; M = 6 at N = 6 to 378: 0.4863, 0.2091, 0.1090,
+  0.0540, 0.0269, 0.0153 (0.93 to 1.84 times π/N); standard: 0.5160, 0.2744, 0.1651, 0.1153, 0.0812, 0.0551. All sixteen in their bands and
+  in the sharper bands.
+- The slopes on logarithms: −0.845 (M = 6), −0.535 (standard), −0.422 (M = 1, four points, against the four-point band of `bands.txt`); M =
+  6 steeper by 0.310. The point at N = 378 is 1/√4266 against the stated 4,333.
+- Reported only. The points lie within 7% of the simulated medians at the typical contrasts (the last M = 6 point 9% over). The paper's own
+  lines, drawn in the file, against the rebuilt scheme: within 0.5% (M = 6), 0.05% (M = 1 and the limit), 0.4% (standard).
+- Reported only, simulated. One read a digit: the median stays at 0.54π/N while the deviation grows to 10.1π/N at N = 511, 0.996 of the
+  capped squared slope beyond the 90% point. Six reads a digit: the deviation 1.57π/N and the median 1.01π/N at N = 3,066. Bits a read
+  anywhere, one read a digit: 0.652, 0.800, 0.878 at L = 8, 64, 1024; QND's 0.176.
+- Both parts were executed twice (a doubled percent sign; two error bars matched to axis ticks, reported only); no verdict moved. The median
+  and the 90% point were not measured: the paper draws deviations only. `npm test` not run.
+
 ## 81. What a later read of the record does to the pair (ERA run 1)
 
 `plans/era-plan.md`, `runs/era/era.py` (`run1.txt`), `era_data.py` (`run1-data.txt`); SPN "ERA run 1". Fractions throughout the exact part;

@@ -1824,6 +1824,46 @@ quantum erasure"). The series' part is the statement in slopes, the halves at th
 eraser a pivot at the midline; it was not searched for. The unsorted pair is the same whether or not the third party is
 ever read, so nothing measured on the pair alone says whether a record never read is a write, and R1435 stays open.
 
+**The handover's route, measured** (HND). QND measured one of §4's two ways reads are synthesized into a write, the
+pivot moved, and the paper it read names the other. Higgins, Berry, Bartlett, Wiseman and Pryde (2007) take it: a
+photon, a pair on two ways, is sent p times through an unknown turn and read at K = 2, p halved from stage to stage,
+with a feedback set by the earlier outcomes (Kitaev's algorithm at one read a stage). In slopes: a read at K = 2 has
+the heat 1/(1 + a²) at the half-slope a of the stretched turn; the passes doubled is a ↦ a ⊕ a, the handover on the
+focused slot (§5), the paint moved; the feedback is a ⊖ f, the pivot moved. Both ways stand in one scheme, each with
+its part. A slope read by its sign is certain everywhere, so §5's digits come first digit first with no pivot moved. A
+share is certain only at home and at the horizon. With the paint on an edge of L = 2^(K+1) slots even in the writer's
+turn, the most stretched read stands at home or at the horizon and holds the last digit; with the pivot moved by the
+digits kept, so does every later read: K + 1 reads, K + 1 bits, exactly, on every edge to L = 1024. With no pivot moved
+the same reads hold 1.5 bits of 2 and 3.28 of 6, and first digit first holds no more with the best pivot at each read.
+Off an edge, with the paint a leftover half-slope u from it, the chance that the edge's slot is kept is the product of
+the heats along the handover's orbit, Π 1/(1 + u_j²) with u_(j+1) = u_j ⊕ u_j, equal in fractions to U²(1 + u²)/(L²u²(1
++ U²)), U the orbit's last (Fejér's kernel in the writer's chart). Over paint even in the turn the sharpness, the mean
+of (1 − u²)/(1 + u²), is exactly N/(N + 1), N = L − 1 the passes, so Holevo's variance is (2N + 1)/N², the paper's 2/N
++ 1/N²: the pair (N, √(2N + 1)) on the hypotenuse N + 1, the deviation a leftover slope (R1697). The leftover parts the
+two measures. The nearest edge is kept in 0.7737 of the records, and the median of |u| falls as 1/L (0.2705 of a slot's
+width), the limit's scaling, from the first; the mean of |u| falls as (ln L)/L; the mean of u² does not fall at all, 1
+exactly at every L; and the double vantage's capped mean, of u²/(1 + u²), is 1/(2L) exactly, which falls only as N
+single reads' does. The tail is an inverse square, L·P(|u| > 1) → 1/π. So one read a digit has the limit's median and
+not its mean: simulated, its median stays at 0.54π/N while its deviation grows past it as √N (10.1π/N at N = 511), all
+but 0.4% of the capped squared slope beyond the 90% point; with six reads a digit the deviation settles at 1.56π/N
+(simulated at N = 3,066) and the median at 1.01π/N, nearly twice the single read's. The repeats buy the mean and cost
+the median. The record of K + 1 single reads holds K + 1 − 1.22 bits about the slot, 0.88 of a bit a read at L = 1024,
+where QND's reads held 0.176 (0.45 at full contrast). On the measurement, Fig. 4's points taken from its file as
+coordinates, each against a band from simulated whole samples of 1,000 estimates (R1668) running from full contrast to
+the lowest the paper states, nothing fitted: all sixteen points drawn lie in their bands, and in the sharper bands that
+end at the paper's typical contrasts (two of the single-read series' six are off the figure's axis). Six reads a digit
+give 0.486, 0.209, 0.109, 0.0540, 0.0269, 0.0153 at N = 6 to 378, which is 0.93 to 1.84 times π/N, the last 1/√4,266
+against the paper's stated 4,333. The slopes on logarithms are −0.845 (six reads a digit), −0.535 (N single reads) and
+−0.422 (one read a digit, four points), each in its band. The points lie within a tenth of the simulated medians at the
+typical contrasts, and the paper's own lines, drawn in the file, agree with the scheme as rebuilt from its words within
+0.5%. Nothing was killed. The median and the 90% point were not measured: the paper draws deviations only. The slots
+are even in the writer's turn, the play's layout, so nothing here bears on the stage (R1695). Every piece is known:
+Kitaev's algorithm, the phase estimation of Cleve et al., Fejér's kernel, Holevo's variance, Berry and Wiseman's limit,
+and the authors' own remark that with one read a stage a confidence interval narrows as 2^(−K) while the deviation does
+not, for the "broad wings". A reproduction (R1598). The series' part is the statement in slopes: §4's two ways in one
+measured scheme, the chance of a slot as the product of the heats along the handover's orbit, the pair (N, √(2N + 1)),
+and the mean square that stays at 1; it was not searched for.
+
 **One bit a pass** (OBP). The handover T has stretch T′(s) = 2(1 + T(s)²)/(1 + s²) on both branches, and
 (1/n)Σ ln T′ = ln 2 + [ln(1 + (Tⁿs)²) − ln(1 + s²)]/n: under the Cauchy the mean stretch is ln 2 exactly, one bit a pass
 (Kolmogorov–Sinai), checked in fractions, along 10⁷ orbit points (within 3·10⁻⁶), on LIGO (0.229% under) and KiDS
@@ -2499,3 +2539,16 @@ the rest are from memory and not checked against the originals.*
 
 *Added with ERA, 19 December 2026, as they are usually cited. Schwindt et al. and Ma et al. were read in their arXiv
 e-prints (quant-ph/9908072 and 1206.6578); the rest are from memory and not checked against the originals.*
+
+- Berry, D. W. and Wiseman, H. M. (2000). Optimal states and almost optimal adaptive measurements for quantum
+  interferometry. *Physical Review Letters* 85, 5098–5101.
+- Cleve, R., Ekert, A., Macchiavello, C. and Mosca, M. (1998). Quantum algorithms revisited. *Proceedings of the Royal
+  Society of London A* 454, 339–354.
+- Fejér, L. (1904). Untersuchungen über Fouriersche Reihen. *Mathematische Annalen* 58, 51–69.
+- Higgins, B. L., Berry, D. W., Bartlett, S. D., Wiseman, H. M. and Pryde, G. J. (2007). Entanglement-free
+  Heisenberg-limited phase estimation. *Nature* 450, 393–396. arXiv:0709.2996.
+- Holevo, A. S. (1984). Covariant measurements and imprimitivity systems. *Lecture Notes in Mathematics* 1055, 153–172.
+- Kitaev, A. Yu. (1995). Quantum measurements and the Abelian stabilizer problem. arXiv:quant-ph/9511026.
+
+*Added with HND, 19 December 2026, as they are usually cited. Higgins et al. was read in its arXiv e-print (0709.2996);
+the rest are from memory and not checked against the originals.*

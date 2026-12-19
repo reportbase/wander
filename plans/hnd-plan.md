@@ -228,3 +228,76 @@ median and the 90% point cannot be had from the paper, which draws deviations on
 mathematics and not measured.
 
 ## Runs
+
+### Run 1 (19 Dec 2026; exact part `python3 runs/hnd/hnd.py`, output `runs/hnd/run1.txt`, 14 minutes,
+executed twice; measured part `python3 -I runs/hnd/hnd_data.py <0709.2996's files>`, output `runs/hnd/run1-data.txt`, 3
+minutes, executed twice: see "Faults")
+
+- **Nothing killed.** X1 to X5, M1 to M5 and S1 held. Two of M1's six points are not drawn in the figure and were not
+  testable.
+- **X1 held.** L = 2 to 1024, every edge, the pivot moved by the digits kept: 18,434 reads, every one at home or at the
+  horizon, every edge recovered, the digits last first. No pivot moved: 1.50000 bits of 2, 1.94956 of 3, 2.39311 of 4,
+  3.27862 of 6 (worst difference from the plan 0.00004). Reported: first digit first with the pivot moved, each pivot
+  the best of 2L (edges and middles), holds the same four numbers to four places. The order is what the pivot needs:
+  only last digit first puts every read at home or at the horizon.
+- **X2 held.** 400 rational leftovers, K + 1 = 1 to 8: 3,200 products of heats, each equal as a fraction to U²(1 +
+  u²)/(L²u²(1 + U²)); 43 reads stood at the horizon, a pair like any other. The chances over the L slots, 20 offsets
+  each, L = 2 to 256, at 60 digits: within 3.3·10⁻⁵⁹ of 1.
+- **X3 held.** K + 1 = 1 to 10: the sharpness is (L − 1)/L as a fraction, and V_H = (2N + 1)/N²: 3, 7/9, 15/49, 31/225,
+  63/961, 127/3969, …, 2047/1046529.
+- **X4 held.** L = 2 to 1024: the mean of u² is 1 and the mean of u²/(1 + u²) is 1/(2L), in whole numbers and
+  fractions. By 24-point Gauss–Legendre quadrature in floating point: the nearest edge kept in 0.77631, 0.77374,
+  0.77370 at L = 8, 64, 1024; within a slot and a half 0.93910, 0.93121, 0.93109; the median 0.27012, 0.27049, 0.27049
+  slot widths (L·u = 0.8518, 0.8498, 0.8498); the 90% point 0.7917, 0.8472, 0.8485 slot widths; the means of |u|
+  0.63662, 0.42441, 0.26677, 0.16089, 0.054006, 0.016949, 0.0050991; L·P(|u| > 1) = 0.31831 at L = 1024; the bits short
+  of K + 1, 1.0433, 1.1974, 1.2185. Worst differences from the plan: 0.000005 (shares and medians), 0.00001 bits, 1
+  part in 9,000 (the means).
+- **X5 held** (not blind). Every record enumerated: M = 1, K = 0 to 5 and M = 2, K = 0 to 4 within 2.3·10⁻¹¹ of (2N +
+  1)/N² and 2/N. M = 6, K = 8, N = 3,066, 200,000 estimates: √V_H·N/π = 1.559.
+- **The figure.** `fig4-results.pdf` (sha256 40a848ca10767209abfb889820073ec8bf2af044b5095b7de2b9aa5a71327463) writes
+  every mark as coordinates. It draws "Standard Deviation × N^(1/2)" on logarithmic axes, turned to the deviation by
+  that label. The upright axis: ten labelled ticks, 461.97 units a decade, the worst tick 0.05% of a value off the
+  line. The level axis: 10 and 100 labelled, 16 small ticks each on a whole multiple within 0.13%. It begins at N = 5,
+  so the M = 1 series' N = 1 and 3 are not drawn: sixteen points, each matched to its N within 0.1%.
+- **M1 held**, four of four drawn. The deviations at N = 7, 15, 31, 63: 0.5516, 0.3653, 0.2610, 0.2210, in the bands
+  0.499 to 0.697, 0.315 to 0.529, 0.199 to 0.443, 0.131 to 0.399. N = 1 and 3: not testable.
+- **M2 held**, six of six. At N = 6 to 378: 0.4863, 0.2091, 0.1090, 0.0540, 0.0269, 0.0153, which is 0.93, 1.20, 1.46,
+  1.55, 1.59, 1.84 times π/N.
+- **M3 held**, six of six. At N = 6 to 378: 0.5160, 0.2744, 0.1651, 0.1153, 0.0812, 0.0551.
+- **M4 held.** The slopes of ln deviation on ln N: −0.845 (M = 6; band −0.909 to −0.584), −0.535 (standard; −0.577 to
+  −0.511), −0.422 (M = 1, four points; band −0.643 to −0.182). M = 6 is steeper than the standard series by 0.310. The
+  plan tabled only the six-point bands; M = 1's four points are judged against the four-point band, which `bands.txt`
+  held when the plan was merged.
+- **M5 held.** No point of the sixteen is outside the sharper band.
+- **S1 held** (not blind). 1/√4333 = 0.01519 is in 0.0118 to 0.0196; the point drawn at N = 378 reads 0.01531, which is
+  1/√4266 and 10.5 dB under 1/N.
+- **Reported only, the points among the simulated samples.** Ratio to the median of samples of 1,000 at the typical
+  contrasts: M = 1, 0.97, 0.93, 0.93, 1.00; M = 6, 0.99, 0.96, 1.04, 1.04, 1.03, 1.09; standard, 0.96, 1.00, 0.97,
+  1.01, 1.04, 1.00. At full contrast the last M = 1 point is 1.24 and the last M = 6 point 1.21: the 32-pass contrast
+  of 0.954 accounts for most of both.
+- **Reported only, the authors' own lines.** The figure's file also draws the paper's four lines as coordinates, which
+  the plan did not foresee. The M = 6 numerical line against the rebuilt scheme (200,000 estimates a point): 0.4828,
+  0.2153, 0.1042, 0.0516, 0.0257, 0.0128 against 0.4847, 0.2152, 0.1043, 0.0514, 0.0256, 0.0128, within 0.5%. The M = 1
+  line against √(2N + 1)/N and the limit's line against tan(π/(N + 2)): within 0.05%. The standard line against the
+  rebuilt scheme's medians: within 0.4%. So the scheme rebuilt from the paper's words, feedback rule included, is the
+  authors'.
+- **Reported only, the median and the mean** (100,000 simulated estimates a row; a half-slope doubled, so in the
+  deviation's units). One read a digit: √V_H·N/π = 0.55, 1.23, 2.53, 5.00, 10.13 at N = 1, 7, 31, 127, 511 while the
+  median stays at 0.28, 0.48, 0.52, 0.54, 0.54 and the 90% point at 0.86 to 1.74; the share of the capped squared slope
+  beyond the 90% point is 0.31, 0.76, 0.94, 0.98, 0.996. Two reads a digit: 13.0 at N = 1,022. Three: 3.70 at 1,533,
+  still rising. Four: 0.79, 1.33, 1.48, 1.66, 1.56. Six: 0.92, 1.38, 1.52, 1.55, 1.57 at N = 6 to 3,066, the median at
+  1.01 and the 90% point at 2.44, the share beyond it 0.49. So six reads a digit settle the deviation at 1.56π/N and
+  nearly double the median that one read a digit has.
+- **Reported only, the bits.** On an edge a read holds a bit. Anywhere, one read a digit: 0.652, 0.800, 0.878 of a bit
+  a read at L = 8, 64, 1024. QND's reads, the pivot moved alone: 0.176 (0.45 at full contrast). The paper's limit
+  tan(π/(N + 2)) and the first edge of the stage's (N + 2)/2 slots are one form (0.41421 at N = 6), nothing measured.
+- **Not measured.** The median, the 90% point and the kept slot's share: the paper draws deviations only. The certainty
+  of X1 on an edge is not separable in the figure. The record was assumed kept at full contrast; the points lying at
+  the typical contrasts' medians is consistent with that and does not test it apart.
+- **Faults.** The first execution of the exact part printed a doubled percent sign in two headings. The first execution
+  of the measured part matched two of the standard series' error bars to axis ticks standing at the same N (a
+  reported-only column). Both were put right and both parts executed again; no verdict and no number of a prediction
+  moved. The plan said eighteen points; sixteen are drawn. The plan's "40-digit arithmetic" was 60 digits for X2's sum,
+  and X4's quadrature is floating point. The plan's question says "one photon reads a turn"; a thing does not read
+  (R1679): the photon is sent through the turn and read. The simulated rows' last digits depend on the seeds (20261219
+  + 1000, + 2000, + 3000). `npm test` not run.
