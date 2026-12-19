@@ -10170,6 +10170,36 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   made after, the many-photon size not blind, the line's straightness held by 0.003, the script's fault, the fifth
   series untested, one number fitted a series, the two looks after the kills, the reading not searched. A reproduction;
   whether a record never read is a write stays open. Card `#e51`, README row. No number of the run changed.
+- **QND plan written** (19 Dec 2026; Tom: "explore the read write hypothesis", then "other sessions are working on the
+  hypothesis. avail yourself of their recent work", then "yes, write the QND plan and run it"; `plans/qnd-plan.md`,
+  `runs/qnd/bands.py`; no new rule). The code was checked free. An exploration first proposed ERA (what a later read of
+  the record does to the pair; the eraser), then, on Tom's word, was laid on the other sessions' work: one write by two
+  routes (HOV, UNQ), the cycle closed with no ledger, reads synthesized into a write from moved pivots (R1664, R1665).
+  DCH had measured what a pair loses at a meeting and never which slot was kept. QND puts route B on a measured play: a
+  field of a few photons in one of eight slots, read by atoms one at a time, each a K = 2 read at a pivot (Guerlin et
+  al. 2007, arXiv 0707.3880). Predictions X1 to X5 (a read holds a slope's size and not its side; five classes at one
+  pivot; the two routes keep one weight; the bits a read holds, level at small contrast; the cost of a write by the
+  neighbours' overlap) and M1 to M4 (the kept slots follow the paint mid-reading; the reads a write costs; the same
+  slot read again; the stream's own writes), with a rule that what the paper does not report is not testable. Declared:
+  only the paper's title page and its list of pictures had been read; the paper as remembered, with M1's mean not
+  blind; scratch arithmetic; `bands.py` run at remembered numbers (R1668). ERA is kept as the next run.
+- **QND run 1** (19 Dec 2026; `runs/qnd/qnd.py`, `bands.py`, `qnd_data.py`; `run1.txt`, `run1-bands-model.txt`,
+  `run1-bands-paper.txt`, `run1-data.txt`; no new rule). **Nothing killed; X1 to X5, M1a, M1b and M2 held; M3 and M4
+  not testable.** Exact: two slots at half-slopes a and b from a pivot give records of overlap (1 + |a||b|)/√((1 +
+  a²)(1 + b²)), never under the pair's own h, 1 for a slot and its mirror image; one pivot leaves five classes of eight
+  slots; four tell all apart, neighbours at 0.92388; a read holds 0.4496 bits at full contrast and c²/(4 ln 2) at
+  small; bits do not add; the kept slot is wrong at a rate 0.0834 a read against −ln ρ = 0.0792. Measured, at the
+  paper's stated numbers with nothing fitted: the eight peaks of its Fig. 3, read from the bitmap, all inside the bands
+  for 2,000 sequences (0.0433, 0.0892, 0.1417, 0.1583, 0.1450, 0.0983, 0.0583, 0.0317 against simulated 0.0364, 0.0894,
+  0.1491, 0.1634, 0.1420, 0.1000, 0.0571, 0.0318); the share that settles 0.769 against 0.77 (reported only); the mean
+  3.46 against 3.4614 (not blind); "after ~50 atoms" against a simulated median of 49 (weak). A read there holds 0.1757
+  bits; 110 reads were used where 17 are the least. Owed: X3's first clause was misstated in the plan (true of a record
+  started from the paint) and is recorded so; `bands.py` was extended on reading the text (the paper's turn, random
+  pivots, its histogram's statistic, its printed record as a variant, which gives 4 of 8); the measured values in the
+  text were read with the parameters; the picture's reader failed three times and its rule was settled with the
+  simulated peaks in view. The paper names the handover's route itself ("each atom providing a bit") and did not take
+  it. A reproduction (R1598). *Reads and Writes* §15 has the account, the runs file §80 the record. ERA stays the next
+  run; R1435 stays open.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -9,6 +9,13 @@ the R reads spread evenly over Tseq; the record is the product of the reads' lik
     python3 runs/qnd/bands.py --c 0.8 --R 110 --nbar 3.8 --Tc 0.13 --Tseq 0.026 --nth 0.05 --nseq 2000
 
 Every argument is a number the paper states; nothing here reads a measured point. Seeds are fixed.
+
+Added on reading the paper's text (19 Dec 2026, before any picture was opened; the defaults are the plan's model):
+--Phi, the turn a photon gives in units of pi (the paper's is 0.233, so n and n + 8 are no longer one slot: the
+stream's own number sets the atom's chance, and the record ranks the slots 0 to 7); --order random (the paper's
+pivots come in random order); --record paper (the paper's record multiplies A + B cos for one outcome and
+A - B cos for the other; the model's multiplies the chance and one less the chance); and the paper's own
+statistic, the record's mean number <n> at the end, in bins of 0.2 about the whole numbers.
 """
 import argparse, math
 import numpy as np
@@ -20,7 +27,7 @@ def run(a, nsim, seed):
     n = rng.poisson(a.nbar, nsim)
     n0 = n.copy()
     lp = np.zeros((nsim, K)); lp1 = np.zeros((nsim, K)); lp2 = np.zeros((nsim, K))
-    dirs = np.arange(K) * 2 * math.pi / K
+    dirs = np.arange(K) * a.Phi * math.pi
     first = np.full(nsim, -1)
     dt = a.Tseq / R
     half = R // 2
@@ -30,12 +37,22 @@ def run(a, nsim, seed):
             lose = rng.random(nsim) < n * (1 + a.nth) * dt / a.Tc
             gain = rng.random(nsim) < (n + 1) * a.nth * dt / a.Tc
             n = n - lose + gain
-        j = r % len(ph)
-        p = a.p0 + 0.5 * a.c * np.cos(dirs - ph[j])            # by slot
-        p = np.clip(p, 1e-12, 1 - 1e-12)                        # a record that rules every slot out stays finite
-        pt = p[n % K]
+        if a.order == 'random':
+            j = rng.integers(0, len(ph), nsim)
+            cs = np.cos(dirs[None, :] - ph[j][:, None])            # sequence x slot
+            pt = a.p0 + 0.5 * a.c * np.cos(n * a.Phi * math.pi - ph[j])
+        else:
+            j = r % len(ph)
+            cs = np.broadcast_to(np.cos(dirs - ph[j])[None, :], (nsim, K))
+            pt = a.p0 + 0.5 * a.c * np.cos(n * a.Phi * math.pi - ph[j])
+        pt = np.clip(pt, 1e-12, 1 - 1e-12)
         d = rng.random(nsim) < pt
-        inc = np.where(d[:, None], np.log(p)[None, :], np.log1p(-p)[None, :])
+        if a.record == 'paper':
+            l1 = np.log(np.clip(2 * a.p0 + a.c * cs, 1e-12, None)); l0 = np.log(np.clip(2 * a.p0 - a.c * cs, 1e-12, None))
+        else:
+            p = np.clip(a.p0 + 0.5 * a.c * cs, 1e-12, 1 - 1e-12)   # a record that rules every slot out stays finite
+            l1 = np.log(p); l0 = np.log1p(-p)
+        inc = np.where(d[:, None], l1, l0)
         lp += inc
         (lp1 if r < half else lp2).__iadd__(inc)
         m = lp.max(axis=1, keepdims=True)
@@ -55,6 +72,7 @@ def main():
     P.add_argument('--Tc', type=float, default=0.13); P.add_argument('--Tseq', type=float, default=0.026)
     P.add_argument('--nth', type=float, default=0.05); P.add_argument('--nseq', type=int, default=2000)
     P.add_argument('--thr', type=float, default=0.9); P.add_argument('--samples', type=int, default=400)
+    P.add_argument('--Phi', type=float, default=0.25); P.add_argument('--order', default='cycle'); P.add_argument('--record', default='model')
     a = P.parse_args()
     K = a.K
     print('parameters:', vars(a))
@@ -75,6 +93,31 @@ def main():
               % (name, lam, ' '.join('%.4f' % x for x in pw), (pw * np.arange(K)).sum()))
     pm = o['mean']
     print('mean of the record\'s mean (sum n P(n)): %.4f' % pm.mean())
+    # the paper's statistic: <n> at the end, in bins of 0.2 about the whole numbers
+    pmr = pm.reshape(a.samples, a.nseq)
+    near = np.rint(pmr).astype(int); inpk = np.abs(pmr - near) <= 0.1
+    pk = np.stack([(inpk & (near == k)).mean(axis=1) for k in range(K)], axis=1)
+    conv = inpk.mean(axis=1)
+    print('\nthe record\'s mean <n> within 0.1 of a whole number (the paper\'s peaks), share of sequences; central 98% of a sample:')
+    for k in range(K):
+        print('  peak %d  %.4f   %.4f to %.4f' % (k, pk[:, k].mean(), q(pk[:, k], 0.01), q(pk[:, k], 0.99)))
+    print('  in a peak: %.4f, central 98%% %.4f to %.4f; outside (the background): %.4f' % (conv.mean(), q(conv, 0.01), q(conv, 0.99), 1 - conv.mean()))
+    mpk = (pk * np.arange(K)).sum(axis=1) / pk.sum(axis=1)
+    print('  mean number over the peaks: %.4f, central 98%% %.4f to %.4f' % (mpk.mean(), q(mpk, 0.01), q(mpk, 0.99)))
+    # Poisson's law fitted to the eight peaks, its total held at the share in a peak (as the paper fits)
+    def fit(row):
+        tot = row.sum(); best = None
+        for lam in np.arange(2.5, 4.5, 0.002):
+            pw = np.exp(-lam) * lam ** np.arange(K) / np.array([math.factorial(m) for m in range(K)])
+            e = ((row - tot * pw) ** 2).sum()
+            if best is None or e < best[0]: best = (e, lam)
+        return best[1]
+    fits = np.array([fit(pk[i]) for i in range(min(a.samples, 200))])
+    print('  Poisson fitted to the peaks: mean %.4f, central 98%% %.4f to %.4f' % (fits.mean(), q(fits, 0.01), q(fits, 0.99)))
+    lam = fits.mean(); pw = np.exp(-lam) * lam ** np.arange(K) / np.array([math.factorial(m) for m in range(K)])
+    ex0 = pk[:, 0] - pk.sum(axis=1) * pw[0]
+    print('  peak 0 over the fitted law at 0: %.4f, central 98%% %.4f to %.4f; the stream starts at 8 or more in %.4f'
+          % (ex0.mean(), q(ex0, 0.01), q(ex0, 0.99), (o['n0'] >= K).mean()))
     f = o['first']
     got = f[f > 0]
     print('\nreads to a write (first read at which the top slot holds %.2f): reached in %.4f of sequences' % (a.thr, (f > 0).mean()))
