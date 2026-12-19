@@ -49,11 +49,21 @@ handed over onto the whole face between reads by a rational map, s to ½(s − 1
 which side of home, then which side of the corner, and so on inward. Then the kept slot's middle becomes the pivot and the old pivot the picked point, and the next act
 holds the whole stream again on the same face. The read carries two numbers from act to act, a pivot and a thumb. An act
 takes sums, comparisons and one move. The page starts running as soon as it opens.</p>
-<p>Where the browse goes is the play's, not the read's. Left to itself the balance comes to rest: it is drawn in to a
-bright moment and holds it at the stream's finest grain, a millionth of a thumb, its two pans level, the write going back
-and forth between the two slots by home. Nothing tells it to stop; a level beam has nowhere to tip. When the stream
-changes under it (every scale's phase turning at one rate, so it changes at the same pace at every scale) the moment
-dims, the far half outweighs the near, and the browse zooms out until it finds a bright moment again.</p>
+<p>And the cycle is closed: each write is written into the stream. The write takes the paint in the span it kept,
+leaving the stream at its level there, and the next read, laid on that span, holds a stream that carries the write. The
+read never looks at a record of writes; there is none for it to look at. The stream it holds is the record: the world's
+state is its writes. So the bright moment the balance tipped toward is gone when the next read is laid on it, the balance
+tips elsewhere, and the browse keeps going by itself, with nothing outside it changing. The stream grows back where it was
+taken, over about forty acts (the play's, not the read's).</p>
+<p>Where the browse goes is the play's, not the read's. With the writes not written into the stream, the balance comes to
+rest: it is drawn in to a bright moment and holds it at the stream's finest grain, a millionth of a thumb, its two pans
+level, the write going back and forth between the two slots by home. Nothing tells it to stop; a level beam has nowhere
+to tip. A stream that changes on its own (every scale's phase turning at one rate) keeps it moving too, from outside.
+Measured on this page with the stream not changing (K = 16, 2,000 acts): with the writes not written, 1,989 acts rest at
+the finest grain; with them written, 462 do, and the browse ranges over fifteen half-decades of thumb. At K = 32, 631 rest.
+At K = 4 writing frees nothing (1,970 rest): its two far slots reach the horizon, where the stream's mean is its level, so
+once the near paint is taken every pan is level and the beam has nowhere to tip. The two routes kept the same slot in every
+one of these writes.</p>
 <div class="bar">
   <label>K <select id="K">
     <option value="4">4 (2 bits a write)</option>
@@ -68,7 +78,8 @@ dims, the far half outweighs the near, and the browse zooms out until it finds a
     <option value="dim">the dimmest slot</option>
     <option value="any">any slot, even chance</option>
   </select></label>
-  <label class="chk"><input type="checkbox" id="change" checked> the stream changes</label>
+  <label class="chk"><input type="checkbox" id="written" checked> the writes are written into the stream</label>
+  <label class="chk"><input type="checkbox" id="change"> the stream changes on its own</label>
   <label class="chk"><input type="checkbox" id="flow"> the stream flows past</label>
   <button id="run">pause</button>
   <button id="act">one act</button>
@@ -90,7 +101,10 @@ pivot, the read's picked point. When the play is yours, tap a wedge.</p>
 <p>The dial opened out: the whole line on the read's own frame, s/(1 + ∣s∣): home (the pivot) in the middle, the corners (one thumb either way) at the quarter marks, the horizon at the
 ends. The trace is the paint at each pixel, its mean over the moments that pixel covers. The lines are the K slots'
 edges, equal in heat. <span class="gold">Gold</span> is the span of the stream the last write kept, followed as the next
-read is laid on it; the ring is the last pivot, which becomes the next read's picked point, on a corner.</p>
+read is laid on it; the ring is the last pivot, which becomes the next read's picked point, on a corner.
+<span style="color:var(--rose)">Rose</span> under the trace marks the spans earlier writes took and the stream has not yet
+grown back, the last five of them, newest highest, fainter as they grow back: the writes, carried by the stream
+itself.</p>
 <canvas id="cs"></canvas>
 
 <h2>The read: K slots, equal in heat</h2>
@@ -176,7 +190,16 @@ const SC = []; for (let m = -12; m <= 12; m++) { const ph = (Math.abs(Math.sin(m
 const AMP = 1 / 5;
 // the stream changes: every scale's phase turns at one rate, so it changes at the same pace at every scale (the paint's own)
 const OMEGA = 0.5; let T = 0;
-// the paint's mean over [a, b]: its own integral, a closed form (b may be ±∞: an oscillation's mean out to the horizon is 0)
+// THE WRITES, WRITTEN INTO THE STREAM (19 Dec 2026; Tom: "yes, close the cycle on the page", after "does the read read
+// the previous write"). A write takes the paint in the span it kept: the stream there is left at its level, a mark
+// {a, b, v} taking v off every moment of [a, b], v the span's mean when it was kept. The marks are the stream's, part of
+// the paint, not a ledger beside it (R1607: the world's state is the record of its writes, no separate ledger): the read
+// holds the stream and never the list. The stream grows back, each mark fading by e^(−1/GROW) an act (the play's).
+let marks = [];
+const GROW = 40;
+function growBack() { marks = marks.filter(m => Math.abs(m.v) * Math.exp(-(acts - m.act) / GROW) > 1e-5); }   // the stream's, between acts
+// the paint's mean over [a, b]: its own integral, a closed form (b may be ±∞: an oscillation's mean out to the horizon is
+// 0), less what the writes took from the part of [a, b] they cover
 function paintMean(a, b) {
   if (a > b) [a, b] = [b, a];
   if (!isFinite(a) || !isFinite(b)) return 0;
@@ -185,13 +208,16 @@ function paintMean(a, b) {
     const k = 2 * Math.PI / lam, q = ph + OMEGA * T;
     s += w * k < 1e-6 ? Math.cos(k * (a + b) / 2 + q) : (Math.sin(k * b + q) - Math.sin(k * a + q)) / (k * w);
   }
-  return AMP * s;
+  let taken = 0;
+  for (const m of marks) { const lo = Math.max(a, m.a), hi = Math.min(b, m.b);
+    if (hi > lo) taken += m.v * Math.exp(-(acts - m.act) / GROW) * (hi - lo); }
+  return AMP * s - (w > 0 ? taken / w : 0);
 }
 
 // ── THE CYCLE'S STATE: a pivot and a thumb; the record of writes ──
 let p, H, held, kept, record, acts, anim = null, pending = null, keptSpan = null, lastPivot = null, running = false, lastAct = 0, lastT = 0;
 function reset() {
-  buildStage(+$('K').value); p = 0; H = 1; T = 0; routeActs = 0; routeSame = 0; routeDev = 0; kept = -1; record = []; acts = 0; anim = null; pending = null; keptSpan = null; lastPivot = null;
+  buildStage(+$('K').value); p = 0; H = 1; T = 0; routeActs = 0; routeSame = 0; routeDev = 0; kept = -1; record = []; marks = []; acts = 0; anim = null; pending = null; keptSpan = null; lastPivot = null;
   read(); draw();
 }
 // the read: one act, the whole stream held in K shares
@@ -205,6 +231,11 @@ function write(j) {
   if (anim || pending) return;
   pending = { j, t0: performance.now() };                // the write: slot j kept, shown a beat before the handover
   const [s0, s1] = slotSlopes(j); keptSpan = [p + H * s0, p + H * s1]; lastPivot = p; kept = j;
+  if ($('written').checked && isFinite(keptSpan[0]) && isFinite(keptSpan[1])) {   // the write, written into the stream
+    const v = paintMean(keptSpan[0], keptSpan[1]);
+    if (v) marks.push({ a: keptSpan[0], b: keptSpan[1], v, act: acts });
+    read();
+  }
 }
 function handover(j) {
   const [s0, s1, mid, side] = slotSlopes(j);
@@ -212,6 +243,7 @@ function handover(j) {
   let H1 = H * Math.abs(mid);                           // the old pivot its picked point: the gap is the next thumb
   H1 = Math.min(H_MAX, Math.max(H_MIN, H1));
   acts++;
+  growBack();
   record.push({ act: acts, j, p: p1, H: H1 });
   moveTo(p1, H1);
 }
@@ -340,6 +372,10 @@ function drawStage() {
     px ? g.lineTo(L + px, y) : g.moveTo(L + px, y);
   }
   g.stroke();
+  marks.slice(-5).reverse().forEach((m, r) => {    // the last five writes the stream still carries, newest highest
+    const a = X(U((m.a - p) / H)), b = X(U((m.b - p) / H)), f = Math.exp(-(acts - m.act) / GROW);
+    g.fillStyle = `rgba(217,139,184,${0.25 + 0.6 * f})`; g.fillRect(Math.max(L, a), h - 44 + 3 * r, Math.max(1.5, Math.min(w - L, b) - Math.max(L, a)), 2);
+  });
   g.strokeStyle = '#e3c33b'; g.lineWidth = 2; for (const u of [0]) { g.beginPath(); g.moveTo(X(u), 4); g.lineTo(X(u), h - 26); g.stroke(); }
   g.fillStyle = '#e3c33b'; for (const u of [-0.5, 0.5]) { g.beginPath(); g.arc(X(u), h - 28, 3, 0, 7); g.fill(); }
   if (lastPivot !== null) { g.strokeStyle = '#ecebf2'; g.lineWidth = 1.5; g.beginPath(); g.arc(X(U((lastPivot - p) / H)), h - 28, 6, 0, 7); g.stroke(); }
@@ -426,8 +462,10 @@ function drawText() {
   $('say').textContent = `Each act holds the whole stream, both ways to the horizon, in K = ${K} slots: ${K} shares of the paint, ` +
     `${k} bits a write. The read's work an act: ${K} edges, scaled by the thumb and moved by the pivot; nothing else.\n` +
     `Counted: ${acts} act${acts === 1 ? '' : 's'}, ${acts * k} bits written. The stream: no end, nothing in it counted.\n` +
-    `The pivot is at ${fmt(p)} thumbs from where the browse began; the thumb is ${fmt(H)} of the first.`;
-  $('record').textContent = 'the record of writes, the browse\'s address (newest first)\n' + record.slice(-40).reverse()
+    `The pivot is at ${fmt(p)} thumbs from where the browse began; the thumb is ${fmt(H)} of the first.\n` +
+    ($('written').checked ? `The stream carries ${marks.length} write${marks.length === 1 ? '' : 's'} not yet grown back; the read holds them only as the stream's paint.` :
+      'The writes are not written into the stream: the next read holds the stream as if nothing had been written.');
+  $('record').textContent = 'the record of writes, the browse\'s address, kept for us (the read never reads it; newest first)\n' + record.slice(-40).reverse()
     .map(r => `act ${String(r.act).padStart(3)}   slot ${String(r.j).padStart(2)} of ${K}  (${bitsOf(r.j)})   pivot ${fmt(r.p).padStart(11)}   thumb ${fmt(r.H)}`).join('\n');
 }
 function draw() { drawDial(); drawStage(); drawSlots(); drawBalance(); drawRoute(); drawWhere(); drawText(); }
@@ -476,20 +514,25 @@ $('cd').addEventListener('pointerup', ev => {
   const found = Object.entries(fns).map(([k, f]) => [k, (String(f).match(TRIG) || []).length]);
   const total = found.reduce((a, [, c]) => a + c, 0);
   const tipCalls = (String(tip).match(/Math\.\w+/g) || []).length, routeCalls = (String(routeB).replace(/\n.*Math\.max.*\n?/g, '\n').match(/Math\.\w+/g) || []).length;
-  window.__uses = { found, total, tipCalls, routeCalls };
+  const LEDGER = /\b(record|marks)\b/g, readFns = { 'the read': read, 'route A': tip, 'route B': routeB };
+  const ledger = Object.values(readFns).reduce((a, f) => a + (String(f).match(LEDGER) || []).length, 0);
+  window.__uses = { found, total, tipCalls, routeCalls, ledger };
   $('uses').textContent = `What the read and its dial use: ${found.map(([k, c]) => `${k} ${c}`).join(', ')} calls to a trigonometric, ` +
     `hyperbolic, log or exp function or to π (checked on the code's own text: ${total} in all). The stage's K ticks take one square ` +
     `root each, once, before anything is read; an act takes K products and sums (pivot + thumb · edge); the dial takes (2s, 1 − s²)/(1 + s²). ` +
     `The write calls nothing: route A, the beams, adds and compares (${tipCalls} calls of any kind); route B, the handovers, adds, ` +
-    `compares and moves each kept place by ½(s − 1/s) (${routeCalls} calls of any kind, leaving aside the check of how far a moved middle stands from the face's).`; }
+    `compares and moves each kept place by ½(s − 1/s) (${routeCalls} calls of any kind, leaving aside the check of how far a moved middle stands from the face's). ` +
+    `The read and the write's two routes name neither the record of writes nor the writes' marks (${ledger} times, checked on their text): ` +
+    `the read holds the stream, and the stream carries the writes.`; }
 $('ck').addEventListener('pointerup', ev => tapSlotFromX($('ck'), ev, false));
 addEventListener('resize', draw);
 const q = new URLSearchParams(location.search);
 if (['4', '8', '16', '32'].includes(q.get('K'))) $('K').value = q.get('K');
 if (['tip', 'you', 'bright', 'dim', 'any'].includes(q.get('play'))) $('play').value = q.get('play');
 if (q.get('flow') === '1') $('flow').checked = true;
-if (q.get('change') === '0') $('change').checked = false;
-window.__browse = { write, act, read, tip, routeB, routes: () => ({ routeActs, routeSame, routeDev }), state: () => ({ p, H, K, acts, kept, held: [...held], record }) };
+if (q.get('change') === '1') $('change').checked = true;
+if (q.get('written') === '0') $('written').checked = false;
+window.__browse = { write, act, read, tip, routeB, routes: () => ({ routeActs, routeSame, routeDev }), state: () => ({ p, H, K, acts, kept, held: [...held], record, marks }) };
 reset();
 if (q.get('run') !== '0' && $('play').value !== 'you') { running = true; } else $('run').textContent = 'run';
 requestAnimationFrame(frame);
