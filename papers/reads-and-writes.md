@@ -14,6 +14,9 @@ the closing. The old files are pointers since the same day (R1683), their text k
 *19 December 2026: §5 gains the handover's guarantee (HOV, UNQ) and the cycle closed with no ledger (Tom: "yes, write it
 into the paper").*
 
+*19 December 2026, later: §5's closed cycle gains how much a write takes (KSW runs 1 to 4); the write takes a quarter of the
+next read, as `browse-cycle.html` now does (Tom: "yes, write it into the paper").*
+
 ---
 
 ## Opening
@@ -420,16 +423,33 @@ the write:
 - the paint lands in them;
 - the beams tip, and that is the write;
 - the kept slot's middle becomes the next pivot, and the old pivot the picked point, on the next read's corner;
-- the write is written into the stream, taking the paint in the span it kept.
+- the write is written into the stream, taking the paint over a quarter of the next read about its pivot: its slopes
+  from −(√2 − 1) to √2 − 1, the K = 8 face's two slots by home, a root and no angle.
 
 The next read holds a stream that carries the write. Nothing reads a record of writes, because there is none apart from
 the stream: the world's state is its writes (R1607).
 
-What that does to the browse, at K = 16 over 2,000 acts:
-- with the writes not written, the balance comes to rest at a bright moment: 1,989 acts at the finest grain;
-- with them written, the browse keeps moving by itself, with nothing outside changing: 462 acts at the finest grain.
+What that does to the browse, over 2,000 acts with the stream not changing:
+- with the writes not written, the balance comes to rest at a bright moment, at every K: 1,981 to 1,991 acts at the finest
+  grain;
+- with them written, the browse keeps moving by itself, with nothing outside changing. At K = 8, 16, 32, 64 and 128 the
+  acts at the finest grain are 1,200, 520, 128, 56 and 15.
 
-At K = 4 nothing frees it: its two far slots reach the horizon and hold the stream's level. The page checks on its own
+At K = 4 nothing frees it: its two far slots reach the horizon and hold the stream's level.
+
+**How much a write takes** (KSW runs 1 to 4, five streams, every prediction written first). The share of the next read a
+write darkens is what sets whether the browse keeps moving; K does not.
+- **Taking only its own slot.** The write darkens about 1/K of the next read: 1.4/K to 1.6/K when the thumb is held at
+  the finest grain, 2/K to 2.4/K when it is not (run 2). The browse is freest at K = 16 and comes to rest again past it
+  (run 1, where that kill stands, KSC).
+- **The finest scale and the floor.** Carrying the paint below the finest grain changes nothing (run 2). A lower floor
+  could not be tested, because float blurs the slots there (void, KSJ).
+- **A fixed share.** It holds K = 64 and 128 at the K = 16 level, but half the next read is too much at K = 8 (run 3,
+  KSL killed).
+- **Six shares tried.** Of 1/64 to 1/2, a quarter frees the browse most at every K from 8 to 128. The prediction that
+  the best share grows with K was killed (KSP), and K = 8 is never freed below half (KSR) (run 4).
+
+That a quarter is best is placed only between neighbours a factor of two apart, and it is not explained. The page checks on its own
 code that the read and both routes call no angle, trigonometric function or π, and name no record. It is a
 demonstration on a made-up stream, not evidence about any play.
 
