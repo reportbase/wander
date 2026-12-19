@@ -390,3 +390,59 @@ of the 8 there (2 detectors, 4 K).
 - What makes the browse cover the record is open. The look above suggests the thumb would have to climb to the tenths of
   a second where unwhitened power varies, and the cycle with a quarter rarely climbs that far. A run 4 would have its
   own predictions.
+
+### Run 4: predictions (19 Dec 2026, Tom: "yes", to planning a run 4 that makes the thumb climb to the scale where unwhitened power varies; written and committed before the run)
+
+Run 3 freed the closed cycle from the floor on unwhitened power, but the browse did not travel. A look after the run
+showed its thumb at 1 to 3 ms, its 99th percentile at 0.04 to 0.5 s. That is below the tenths of a second over which
+the ground's motion makes the paint rise and fall. Run 4 asks whether a thumb held at that scale makes the browse
+travel and find the loud places.
+
+The thumb is held there by its floor. Run 2 set the floor at one sample, the stream's finest grain. Run 4 sets it
+coarser: the read's finest grain is then the paint's own scale. This holds the thumb at that scale rather than letting
+it climb there by itself. If the browse travels with a coarse floor, what would make it climb unaided is a later
+question.
+
+**What changes.** Only the floor, in the page's `nextOf` as in runs 2 and 3. It takes three values:
+- 1/512 s, 8 samples;
+- 1/64 s;
+- 1/8 s, the loud places' own width.
+
+"At the floor" means a thumb at most the floor times (1 + 10⁻⁷).
+
+**What stays run 3's.** Everything else:
+- arm U's paint, made by `runs/lbr/prep3.py` from run 2's strain, with the same sha256 values;
+- the start at the record's middle with a thumb of 1 s;
+- K = 16, 32, 64 and 128, for 2,000 acts;
+- the grain of 2⁻³⁰;
+- the balance with and without the writes (a quarter);
+- the twenty seeded random browses, with the writes, as the null's band (R1668);
+- the ten loud places, "found" (pivot inside, thumb at most 1/8 s), the pivot range and the windows visited.
+
+Arm E is not run again.
+
+**Predictions.**
+- **G0.** At every floor, in every write, the two routes keep the same slot. After every write, the quarter's span is at
+  the level to within 10⁻⁹ · max(1, |v|).
+- **G1.** Without the writes, at the 1/8-s floor, at least 90% of acts rest at the floor, at every K and on both
+  detectors. Unwritten, the balance still climbs to the brightest place it reaches and stays.
+- **G2.** With the writes, at the 1/8-s floor, the pivots range over at least 50 s of the record (a tenth of it), at
+  every K and on both detectors. A thumb held at the paint's scale travels.
+- **G3.** With the writes, the pivot range grows with the floor. On each detector, the median over K of the range is
+  larger at 1/64 s than at 1/512 s, and larger at 1/8 s than at 1/64 s.
+- **G4.** With the writes, at the 1/8-s floor, the balance finds more of the ten loud places than the 19th of the twenty
+  random browses at that floor, at every K and on both detectors.
+- **G5.** With the writes, at the 1/8-s floor, the balance finds at least one of the ten, at every K and on both
+  detectors.
+
+**Kills.**
+- **LBU** G0 fails. The run is void.
+- **LBW** G1 fails.
+- **LBX** G2 fails. Even with its thumb held at the paint's scale, the browse does not travel.
+- **LBY** G3 fails.
+- **LBZ** G4 fails. Travelling, the balance finds the loud places no better than chance.
+- **LCA** G5 fails.
+
+**Reported as measured:** for each floor, K and detector, run 3's rows: the acts at the floor with and without the
+writes, the half-decades, the pivot range, the windows visited, and `found` for the balance and the random browses
+(median and the 19th of twenty), with which places were found and when.
