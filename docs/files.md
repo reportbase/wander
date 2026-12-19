@@ -320,3 +320,10 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 
 - **KSC run 4** (19 Dec 2026, Tom: "yes, run ksc run 4"): `runs/ksc/ksc4.py`, output `runs/ksc/run4.txt`, nothing
   killed; 9 s. Plan's run 4 record, runs file §78, *Reads and Writes* (Three loops), SPN "KSC run 4".
+
+
+**KSC errors as slopes** (19 Dec 2026; Tom: "yes, correct the records and restate the errors as slopes"; R1697).
+`runs/ksc/slopes.py` restates every KSC error as whole turns and a leftover slope, the whole's pair against the kept frame's,
+in pairs with no call; radians stay only as the writer's translation. Runs 1 to 3's slot writes are marked as the angle
+route (atan2, atan, tan); run 4's handover route gives the same slots. Recorded in `plans/ksc-plan.md` "Records corrected",
+runs §78, *Reads and Writes* Three loops, essays 50 and 52, SPN R1697, and a line in CLAUDE.md.

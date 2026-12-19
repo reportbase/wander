@@ -106,6 +106,8 @@ and edges pay π), fractions for the record and the count. Predictions K1 to K5 
   (slope's −0.05876), stranded on the rough; floored, a jump's lag 0.59 rad (2⁻²⁴) or 0.40 (2⁻¹⁸) and 0.0122 rad left
   each pair of jumps, cause not worked out.
 
+- Restated as slopes (19 Dec 2026, Tom: "yes, correct the records and restate the errors as slopes"; R1697): `runs/ksc/slopes.py`, `slopes.txt`. The radians above are the writer's translation of a leftover slope with whole turns counted, the whole's pair against the kept frame's; every recorded value matched. Runs 1 to 3's slot writes went through the arctangent and tangent (the angle route); run 4's handover gives the same slots with no call. Headlines: run 1's dead band two whole turns and σ = −0.402, K = 256 two turns and −0.803, 2²⁰ 0.00077; run 2 fixed K = 2 one turn and −0.296, geared −0.00259; run 3 smooth halving two turns and −1.155, reopening −0.0294, rough floored 0.207; run 4 halving −0.00356, floors 0.279 and 0.178.
+
 ## 77. Thomas's ½ by the two routes (THP runs 1 and 2)
 
 `plans/thp-plan.md`, `runs/thp/thp.py` (`run1.txt`), `thp-diag.py` (`run1-diag.txt`, written after the run); SPN "THP run
