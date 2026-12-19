@@ -212,3 +212,12 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 
 - **Essay 48** (19 Dec 2026, Tom: "write an essay on what thp taught"): `papers/essays/48-the-half.md`, what THP taught;
   its card on `essays.html` (`#e48`) and its row in `papers/essays/README.md`. SPN "Essay 48".
+
+- **KSC planned** (19 Dec 2026, Tom: "yes, plan the K-slot Thomas cycle"): `plans/ksc-plan.md`, THP's cycle kept in K
+  slots against the exact record, floats and the count; K1 to K5 and kills written first; no `runs/ksc/` yet. SPN "KSC planned".
+
+- **KSC run 1** (19 Dec 2026, Tom: "yes, run ksc"): `runs/ksc/ksc.py`, output `runs/ksc/run1.txt`, nothing killed. Plan,
+  runs file §78, *Reads and Writes* (Three loops), SPN "KSC run 1".
+
+- **Essay 50** (19 Dec 2026, Tom: "write an essay on what ksc taught"; 49 was taken): `papers/essays/50-below-the-slot.md`,
+  what KSC taught; its card on `essays.html` (`#e50`) and its row in `papers/essays/README.md`. SPN "Essay 50".
