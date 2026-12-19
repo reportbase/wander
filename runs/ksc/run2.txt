@@ -1,0 +1,78 @@
+KSC run 2: step pair 30005/40004 + (-50/10001) i; half-turn slope s1 = -40/6001; Omega_1 = -0.013330914054551020583
+
+Z1, Z2. Z-fixed: H = 1/128, K = 2^m, m = 1 to 20, the cycle run step by step to N = 1,000
+  u1 = |s1|/H = 0.8531911348; arctan u1 = 0.7063437675
+  K =       2: slot       0, u_mid  0.41421356; kept turn -0.00647206432; error at N = 1000      6.85885 rad (run 1: 13.3309)
+  Z1 held: K = 2: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 2: error 6.86 (predicted 6.86), below run 1's
+  K =       4: slot       1, u_mid  0.66817864; kept turn -0.01044019639; error at N = 1000      2.89072 rad (run 1: 13.3309)
+  Z1 held: K = 4: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 4: error 2.89 (predicted 2.89), below run 1's
+  K =       8: slot       3, u_mid  0.82067879; kept turn  -0.0128229304; error at N = 1000     0.507984 rad (run 1: 13.3309)
+  Z1 held: K = 8: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 8: error 0.508 (predicted 0.508), below run 1's
+  K =      16: slot       7, u_mid  0.90634717; kept turn -0.01416143784; error at N = 1000     0.830524 rad (run 1: 13.3309)
+  Z1 held: K = 16: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 16: error 0.831 (predicted 0.831), below run 1's
+  K =      32: slot      14, u_mid  0.86260593; kept turn -0.01347801366; error at N = 1000       0.1471 rad (run 1: 13.3309)
+  Z1 held: K = 32: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 32: error 0.147 (predicted 0.147), below run 1's
+  K =      64: slot      28, u_mid  0.84142588; kept turn -0.01314709007; error at N = 1000     0.183824 rad (run 1: 13.3309)
+  Z1 held: K = 64: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 64: error 0.184 (predicted 0.184), below run 1's
+  K =     128: slot      57, u_mid  0.85196055; kept turn -0.01331168698; error at N = 1000    0.0192271 rad (run 1: 13.3309)
+  Z1 held: K = 128: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 128: error 0.0192 (predicted 0.0192), below run 1's
+  K =     256: slot     115, u_mid  0.85726924; kept turn -0.01339463162; error at N = 1000    0.0637176 rad (run 1: 11.2128)
+  Z1 held: K = 256: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 256: error 0.0637 (predicted 0.0637), below run 1's
+  K =     512: slot     230, u_mid  0.85461141; kept turn -0.01335310493; error at N = 1000    0.0221909 rad (run 1: 1.05907)
+  Z1 held: K = 512: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 512: error 0.0222 (predicted 0.0222), below run 1's
+  K =    1024: slot     460, u_mid  0.85328511; kept turn -0.01333238241; error at N = 1000   0.00146835 rad (run 1: 1.05907)
+  Z1 held: K = 1024: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 1024: error 0.00147 (predicted 0.00147), below run 1's
+  K =    2048: slot     920, u_mid  0.85262261; kept turn -0.01332203131; error at N = 1000   0.00888275 rad (run 1: 1.05907)
+  Z1 held: K = 2048: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 2048: error 0.00888 (predicted 0.00888), below run 1's
+  K =    4096: slot    1841, u_mid  0.85295381; kept turn -0.01332720601; error at N = 1000   0.00370804 rad (run 1: 0.474913)
+  Z1 held: K = 4096: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 4096: error 0.00371 (predicted 0.00371), below run 1's
+  K =    8192: slot    3683, u_mid  0.85311945; kept turn   -0.013329794; error at N = 1000   0.00112006 rad (run 1: 0.292077)
+  Z1 held: K = 8192: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 8192: error 0.00112 (predicted 0.00112), below run 1's
+  K =   16384: slot    7367, u_mid  0.85320228; kept turn -0.01333108815; error at N = 1000  0.000174093 rad (run 1: 0.0914178)
+  Z1 held: K = 16384: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 16384: error 0.000174 (predicted 0.000174), below run 1's
+  K =   32768: slot   14734, u_mid  0.85316086; kept turn -0.01333044106; error at N = 1000  0.000472996 rad (run 1: 0.0914178)
+  Z1 held: K = 32768: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 32768: error 0.000473 (predicted 0.000473), below run 1's
+  K =   65536: slot   29469, u_mid  0.85318157; kept turn  -0.0133307646; error at N = 1000  0.000149455 rad (run 1: 0.00445596)
+  Z1 held: K = 65536: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 65536: error 0.000149 (predicted 0.000149), below run 1's
+  K =  131072: slot   58939, u_mid  0.85319192; kept turn -0.01333092637; error at N = 1000   1.23185e-5 rad (run 1: 0.00445596)
+  Z1 held: K = 131072: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 131072: error 1.23e-5 (predicted 1.23e-05), below run 1's
+  K =  262144: slot  117878, u_mid  0.85318675; kept turn -0.01333084549; error at N = 1000   6.85683e-5 rad (run 1: 0.00445596)
+  Z1 held: K = 262144: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 262144: error 6.86e-5 (predicted 6.86e-05), below run 1's
+  K =  524288: slot  235757, u_mid  0.85318933; kept turn -0.01333088593; error at N = 1000   2.81249e-5 rad (run 1: 0.00445596)
+  Z1 held: K = 524288: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 524288: error 2.81e-5 (predicted 2.81e-05), below run 1's
+  K = 1048576: slot  471515, u_mid  0.85319063; kept turn -0.01333090615; error at N = 1000   7.90325e-6 rad (run 1: 0.00153615)
+  Z1 held: K = 1048576: kept turn nonzero, cycle = N x kept turn to 1e-30 at N = 10, 100, 1000
+  Z2 held: K = 1048576: error 7.9e-6 (predicted 7.9e-06), below run 1's
+  calls in Z-fixed (20 K x 1,000 steps): {'atan': 20000, 'tan': 20000}
+
+Z3, Z4. Z-geared: K = 2, the thumb halved toward the step, fractions to N = 1,000, the turn to N = 10,000
+  N =     1: thumb 0.0078125; signed error 0.0022937680656512 rad
+  N =    10: thumb 0.00666809082031; signed error -0.0051676908430416 rad
+  N =    60: thumb 0.00666555574071; signed error -0.0051797408135875 rad
+  N =  1000: thumb 0.00666555574071; signed error -0.0051797408135875 rad
+  N = 10000: thumb 0.00666555574071; signed error -0.0051797408135875 rad
+  Z3 held: N = 1, 10 to their 6 figures; N = 60, 1000, 10000 within 1e-12 of -0.0051797408136; |E(1000) - E(10000)| = 1.98e-36; largest spread over N = 60 to 10,000 5.48e-21
+  frame in fractions at N = 1,000: turn agrees with the summed kept steps to 7.53e-39 rad; pair denominator 1013001 bits
+  Z4 held: thumb denominator 2^(n + 6) at every step to 10,000 (1006 bits at N = 1000); no tie
+  calls in Z-geared: none (each read a comparison of two fractions, each write a halving)
+
+Verdicts: Z1 held (20/20); Z2 held (20/20); Z3 held (1/1); Z4 held (1/1)

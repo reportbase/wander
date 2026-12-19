@@ -1007,7 +1007,9 @@ as the step shrinks, and a cycle of steps keeps the pair exactly at a price in b
 pair is Ungar's gyration); the angle route's departure is the arctangents' series, its terms growing as γ^(k+1)·t^(2k) (THP
 run 2, to γ ≈ 99.5). Kept through the cycle in K slots of the frame's turn, the step is held to log₂ K binary digits of a turn and
 its rounding repeats: nothing is kept below K = π/|Ω₁|, and above it the drift is linear; the count of steps with the one
-step pair keeps the whole exactly in 29 bits (KSC run 1).
+step pair keeps the whole exactly in 29 bits (KSC run 1). Laid about the kept frame with the thumb at the step's own scale,
+the slots keep a turn at every K and the drift falls one to three orders at the same K; with the thumb geared by the one-bit
+read, K = 2 and no call, the drift stops at 0.0052 rad, paid for by a thumb that gains a bit each step (KSC run 2).
 
 **Gauss–Bonnet, from no standpoint and from one.** Whole, it is Girard (1629), Gauss (1828), Bonnet (1848): 4π for the
 sphere, the double vantage's, a completion. From one standpoint the turn between frames is ρ = −z_ij/z_ji, composed by
