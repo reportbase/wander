@@ -387,3 +387,6 @@ in the plan, runs §78, *Reads and Writes* Three loops and SPN.
 
 **KSC run 8** (19 Dec 2026; Tom: "yes"). `runs/ksc/ksc8.py` → `run8.txt`: nothing killed; the ratio floors hold under
 the zoom and pay about six bits of thumb an act, the amount floors do not hold; record in `plans/ksc-plan.md` "Run 8 record".
+
+**Essay 54 updated with KSC run 8** (19 Dec 2026; Tom: "yes"): a section "A floor with no size", the close and the
+open questions; README row and `essays.html` card `e54` follow.

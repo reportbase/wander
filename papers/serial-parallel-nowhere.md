@@ -10589,6 +10589,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     by darkening part of it, as the quarter does.
   - With run 4, neither a thumb held at the paint's scale nor a mark sized to it makes the cycle cover this paint.
 - **KSC run 8** (19 Dec 2026; Tom: "yes"; `plans/ksc-plan.md` "Run 8 record", `runs/ksc/ksc8.py`, `run8.txt`). Nothing killed, Z1 to Z6 held, every value as predicted to 2·10⁻⁹. Floors as ratios of the thumb keep σ/z within 10⁻³ over zooms 2⁻¹² to 1, the thumb growing about six bits an act (about 6,000 bits by act 1,000); floors as amounts move with z (2⁻¹⁸ cannot settle at 2⁻¹², its floor above the step); the log gear least leftover in few bits, not zoom-free; no call, no root. A keeper with no amount has no size, as the read (R1449, R1635); the price is held in the record (R1628).
+- **Essay 54 updated with KSC run 8** (19 Dec 2026; Tom: "yes"). A section "A floor with no size": the ratio floors keep the leftover at every zoom and pay about six bits of thumb an act, the amount floors do not keep it, the log gear least leftover but not zoom-free; the close and the open questions updated (run 8 took the floor from the play's scale).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

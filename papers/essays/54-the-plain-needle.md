@@ -1,9 +1,9 @@
 # The plain needle: what KSC taught
 
 *The fifty-fourth of a series of essays on what can be known from where one stands. Draft, 19 December 2026 (Tom: "Wrote
-an easy on what kicks taught us"). Essays 50 and 52 told KSC's first three runs. This one tells all seven (`plans/ksc-plan.md`;
-the runs file §78), with the weight on the last four: what the read needs, what the write carries, and the one thing a
-slope cannot say, and what a gear keeps when the step is drawn at random. It can be read alone; essay 48 tells where the step comes from. It is written in R1690 to R1697's terms.
+an easy on what kicks taught us"). Essays 50 and 52 told KSC's first three runs. This one tells all eight (`plans/ksc-plan.md`;
+the runs file §78), with the weight on the last five: what the read needs, what the write carries, and the one thing a
+slope cannot say, what a gear keeps when the step is drawn at random, and what its floor costs when the play is zoomed. It can be read alone; essay 48 tells where the step comes from. It is written in R1690 to R1697's terms.
 Quantizing, bisection, the doubling map, the half-angle substitution and the sign rule's median are classical; the reading is the series' own.*
 
 ## A plain needle
@@ -112,19 +112,39 @@ holds one. Halving followed neither. Nothing was killed.
 So the split from the first runs holds and now follows the play: memory in the write pays where the play has memory, and
 a play with none is kept only by capacity in the read (R1628).
 
+## A floor with no size
+
+The floor that made the gear follow a jump was a number in the slope's units, 2⁻²⁴ or 2⁻¹⁸: an amount. A read has no
+size; its thumb only sets the zoom (R1635). The eighth run asked what an amount costs a gear that has one. It took the
+jumping play of run 3 and zoomed it, every step's slope multiplied by 2⁻¹², 2⁻⁸, 2⁻⁴ or 1, and measured each gear's leftover
+after its first hundred acts in the zoomed play's own units, so that a gear with no size would come out the same at every
+zoom. The values were worked out and committed before the exact run, which matched every one to two parts in a billion.
+
+A floor set as a ratio of the thumb, the step never smaller than the thumb times 2⁻¹⁷ or 2⁻¹¹, gave the same leftover at
+every zoom, 0.0487 and −0.0290, to a part in a thousand. Floors set as amounts did not: 2⁻²⁴'s leftover grew fourfold
+across the zooms, and at 2⁻¹² the floor of 2⁻¹⁸ stood above the step itself, so the gear could not settle and the
+leftover was 3.70, seventy-eight times its value at 2⁻⁴. The engine's old rule says the same: a constant is a ratio of
+its unit, never an amount (R1449).
+
+Having no size has a price, and it is held in the record. A ratio floor nudges the thumb by one part in 2¹⁷ or 2¹¹, and
+those factors never cancel, so the thumb's fraction grows about six bits an act, past 6,000 by the thousandth. An amount
+floor holds it near twenty. A third gear moved the thumb by multiplying and dividing it, the gear in the log of the thumb;
+its moves up and down undo each other exactly, so its thumb stayed at 80 to 191 bits, and it left the least of all. But it
+did not zoom with the play: its values at 2⁻⁸ and 2⁻⁴ agreed and those at 2⁻¹² and 1 did not. Nothing was killed.
+
 ## Where it leaves the series
 
-Seven runs give one division of labour. The read is fixed and free: one slot of K, read by signs, set after the thumb,
+Eight runs give one division of labour. The read is fixed and free: one slot of K, read by signs, set after the thumb,
 paying nothing but K. Following a play that changes is the write's: a gear, with its memory and a floor that refuses
 precision so it can follow. Holding the whole exactly is the count's while the step is constant and the record's once it
 is not. A gear's memory is worth its cost only on a play with memory; on a play without, the read must hold more of
-each step. And counting whole turns needs a sign that the read never needed.
+each step. A floor with no size keeps the gear at every zoom and pays for it in the record. And counting whole turns needs a sign that the read never needed.
 
 None of this is a new number. KSC reproduces Thomas's step by the single vantage's route and maps what each part of the
 cycle pays for it (R1598). The play is a boost, so it is not a relation space (R1692), and no measured stream was used.
 Two things were not worked out: the residue the gear in equal heat leaves after each pair of jumps, and why K = 2⁸ counted
 its whole turns right in run 5 despite the dropped sign.
 
-The open questions are the ones essay 52 left, less the random step, which run 7 took: a floor set from the play's
-own scale; a gear in the logarithm of the thumb; whether the floored gear's lag is a known tracking filter's; and the
-heat gear's residue.
+The open questions are the ones essay 52 left, less the random step, which run 7 took, and the floor from the play's
+own scale, which run 8 took: why the gear in the logarithm of the thumb keeps the zoom it started at; whether the
+floored gear's lag is a known tracking filter's; and the heat gear's residue.
