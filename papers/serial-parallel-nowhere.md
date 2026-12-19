@@ -10200,6 +10200,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   simulated peaks in view. The paper names the handover's route itself ("each atom providing a bit") and did not take
   it. A reproduction (R1598). *Reads and Writes* §15 has the account, the runs file §80 the record. ERA stays the next
   run; R1435 stays open.
+- **Essay 53** (19 Dec 2026; Tom: "write an essay on what qnd taught"): `papers/essays/53-the-draught.md`, *The
+  draught: what the photon count taught*, QND run 1 told from a window opened for a draught, the wind from one of eight
+  points: a window tells how far round the wind stands and not on which hand, and the wind can shift while the windows
+  are opened. DCH's half of a write and the other sessions' two routes; one window (the heat 1/(1 + a²), even in a; the
+  overlap of two slots' records, never under the pair's own h, so the loss and the gain are one meeting); four windows
+  (five classes at one pivot, the pivot moved, R1665); many gusts (bits that do not add, the level start, the cost by
+  the nearest rival, the two routes keeping one weight); the cavity (the eight peaks inside the bands, 0.769 against
+  0.77, the paint mid-reading, the stream writing in half the sequences); what could not be asked (the same slot read
+  again and the stream's steps, drawn and not counted); the route not taken (the paper's own "each atom providing a
+  bit", the handover's digits in the other order). Owed, in the body: the plan's misstated clause, the bands' script
+  extended on reading the text, the text read whole, the picture's reader and its rule, the printed record's 4 of 8,
+  the paper's 3.5%, the reading not searched. A reproduction, nothing killed. Card `#e53`, README row. No number of the
+  run changed.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
