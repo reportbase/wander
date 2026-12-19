@@ -1,3 +1,7 @@
+*TRV, the closed cycle's travel against the stream's spectrum (19 Dec 2026, Tom: "yes").* `plans/trv-plan.md` and `runs/trv/`. `trv.mjs band` (12 min) and `trv.mjs test` (3 min) run `browse-cycle.html`'s own cycle on its 25 sines reshaped per scale (W, P, RW, PW, R). The page's `paintMean` is replaced by the same closed form times A_m, which is checked to the bit. `test` also replays KSW run 5's quarter exactly.
+
+The thumb settles where the stream's amplitude lies, and travel follows it (T0 and T2 held, T1, T3 and T4 killed). This ends the browsing series.
+
 *LBR run 5 (19 Dec 2026, Tom: "yes").* `runs/lbr/lbr5.mjs` is run 4's script with the floor back at one sample and the page's `write` replaced by the same code with the mark at half-width max((√2 − 1)·H₁, M), M = 1/8, 1/2 and 2 s (18 s). A job's `d` is its M; the unwritten balance is run once with d = 0. "Thumb at most 1/8 s" allows 10⁻⁷ (run 4's flaw).
 
 A mark wider than the next read's near field takes the same constant from every near slot. The written browse then retraces the unwritten one (H1 to H5 killed).
