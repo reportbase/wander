@@ -27,6 +27,9 @@ the cycle (Tom: "yes", to writing the qualifier into §5).*
 as one function with two uses, classical's as a write and the thumb's as a read (Tom: "yes", to writing the
 read-and-write account of the Cauchy into §2).*
 
+*19 December 2026, after R1700: §3 gains "Calibrated against the map" and the four things it opens, each with a first
+working (Tom: "add the four ideas to the paper, and let's start exploring them.").*
+
 ---
 
 ## Opening
@@ -336,6 +339,49 @@ total; the share does, since it is stated against the whole, and as a ratio of t
 chart. The median's 8/π² (§2) is its K = 2 case, and so are the price of a bit met in AUG's dipole and BTL's loops;
 XTL's and CRS's are the same computation on other paints, an exponential tail's (ln 2)² and a power law's, which depends
 on its window (`plans/information-theory.md` Part D).
+
+**Calibrated against the map.** The Cauchy is a density map, and what it gives a read is something to calibrate a
+capacity against (R1700): K slots, each 1/K of the heat, their edges laid from the map and K alone, by the handover's
+signs with no total and no π (§5). The calibration is against the stage and never the paint, so it is the same whatever
+arrives, moved or still, and whatever N. Four things follow from holding the map this way. Each is an identity or a
+classical theorem, none gives a number the classical account lacks (R1698), and each has had a first working, in exact
+fractions or to 30 digits, in `plans/calibrated-capacity.md`.
+
+- **The capacity is spent two ways.** For a paint ν on the stage μ, with p_j the paint's share of slot j, log₂ K = H_K
+  + D_K exactly: H_K the bits the kept slot carries, D_K = Σ p_j log₂(K p_j) the paint's lean, its relative entropy
+  against the stage as K slots hold it. An even paint fills the capacity and says nothing of itself (D_K = 0); a paint
+  that always arrives in one slot leaves the write nothing (H_K = 0, D_K = log₂ K). D_K never falls as K doubles and
+  rises to D(ν‖μ): for Bayes–Laplace 0, 0.0213, 0.0293, 0.0315 bits at K = 2, 4, 8, 16, to 0.0323 = (ln(π/2) + π/2 −
+  2)/ln 2; for 2/(1 + s)³, which the exchange does not keep, 0.189 at K = 2, to 0.311. What a record learns of the
+  paint is this lean: the chance that an even paint leaves a record with these slot counts falls as 2^(−n·D_K) in n
+  writes (Sanov 1957; Stein's lemma, Cover and Thomas 2006). The stage is the reference that entropy on a continuum
+  needs (Jaynes 1963, 1968, the limiting density of discrete points). The shortfalls from log₂ K measured above are D_K
+  for those paints; a test that asks whether a stream falls as the Cauchy measures D, the play's lean, and never the
+  stage.
+- **Recalibrating is a Möbius map.** A calibration is a pivot m and a thumb c, and the share against it is w = (x −
+  m)/c. Recombine the two parts by any real Möbius map g that keeps the order: the pivot and the thumb go to g(m + ic)
+  (McCullagh 1992), the heat's form c dx/((x − m)² + c²) is unchanged, and the new share is the old with one relation
+  composed, w′ = w ⊕ τ, τ the same for every x. So two calibrations differ by three numbers and no more: a pivot moved,
+  a thumb changed, the slots slid. These are §2's three ways of composing, adding, scaling and relating, each doing one
+  part of every recalibration (classical: Iwasawa 1949). The Cauchy family's closure under Möbius maps, which classical
+  has as a fact about a family of laws, is here the set of all calibrations of one map. K slots land on K slots only
+  when τ composed K times is home; otherwise they are slid. Checked exactly on 209 maps.
+- **A still paint and a moved one.** With the pivot, the thumb and K left as they are, a paint that has not moved
+  leaves the same slot, and a change registers only when an edge is crossed. Under the handover it is otherwise: a
+  paint that has not moved leaves another bit at every pass, the next digit of its address, and the digits do not end.
+  Of 294 rational shares none came to home, the corner or the horizon in 11 passes, and each one's bits were the binary
+  digits of its heat fraction (classical: Niven; the doubling map); the exact remainder is a fraction twice as long at
+  each pass. So the cycle's writes do not need the paint to move. A finite capacity laid on a continuous paint leaves a
+  remainder at every pass, and under the Cauchy the remainder stands on the same calibrated stage (§5), so one
+  calibration serves every pass. A lean is paid in the first passes: Bayes–Laplace's carry 1, 0.979, 0.992, 0.998 bits,
+  and 0.99999 at the eighth. That a paint moved shows as digits that differ on a second reading; that it has not moved
+  is never shown, only bounded, the bound halving at each pass. This ties the tick to nothing: a pass on a still paint
+  writes as a pass on a moved one does.
+- **The write's unit is the map's.** A write keeps one of K calibrated slots, so its unit is one of K, the same at
+  every pass and under every paint. On a still paint n passes are one write of 2ⁿ slots (§5), its last finite edge
+  2·2ⁿ/π thumbs out, 163 at n = 8; a paint that moves between passes breaks the compounding, and the passes then follow
+  it. To place a thing N thumbs out to within a thumb takes K = (π/2)(1 + N²) slots, about 2 log₂ N bits. This lands on
+  the step and the reach as they are already tied (R1659) and adds only where the unit comes from.
 
 **The corner is the thumb.** The single vantage gives neither relation a size (§6), and its one reference is the thumb,
 the median (R1580): the corner, a = b, s = 1, is the thumb itself. Half the heat falls where b stands below a and half
@@ -2468,6 +2514,7 @@ reportbase/calendar
 - Cayley, A. (1846). Sur quelques propriétés des déterminants gauches. *Journal für die reine und angewandte
   Mathematik* 32, 119–123.
 - Cayley, A. (1859). A sixth memoir upon quantics. *Philosophical Transactions of the Royal Society* 149, 61–90.
+- Cover, T. M. and Thomas, J. A. (2006). *Elements of Information Theory*, 2nd ed. Wiley.
 - Crofton, M. W. (1868). On the theory of local probability. *Philosophical Transactions of the Royal Society* 158,
   181–199.
 - Dampney, C. N. G. (1969). The equivalent source technique. *Geophysics* 34(1), 39–53.
@@ -2502,8 +2549,11 @@ reportbase/calendar
 - Hölder, O. (1889). Ueber einen Mittelwerthssatz. *Göttinger Nachrichten*, 38–47.
 - IAU (2015). Resolution B2, on recommended zero points for the absolute and apparent bolometric magnitude scales
   (the parsec as 648000/π au). XXIXth General Assembly, Honolulu.
+- Iwasawa, K. (1949). On some types of topological groups. *Annals of Mathematics* 50(3), 507–558.
 - Jain, R. and Chlamtac, I. (1985). The P² algorithm for dynamic calculation of quantiles and histograms without storing
   observations. *Communications of the ACM* 28(10), 1076–1085.
+- Jaynes, E. T. (1963). Information theory and statistical mechanics. In K. W. Ford (ed.), *Statistical Physics*
+  (Brandeis Summer Institute 1962), 181–218. Benjamin.
 - Jaynes, E. T. (1968). Prior probabilities. *IEEE Transactions on Systems Science and Cybernetics* 4(3), 227–241.
 - Jaynes, E. T. (1973). The well-posed problem. *Foundations of Physics* 3, 477–492.
 - Kakutani, S. (1944). Two-dimensional Brownian motion and harmonic functions. *Proceedings of the Imperial Academy
@@ -2542,6 +2592,8 @@ reportbase/calendar
 - Rodrigues, O. (1840). Des lois géométriques qui régissent les déplacements d'un système solide dans l'espace. *Journal
   de Mathématiques Pures et Appliquées* 5, 380–440.
 - Roy, W. (1785). An account of the measurement of a base on Hounslow-Heath. *Philosophical Transactions* 75, 385–480.
+- Sanov, I. N. (1957). On the probability of large deviations of random variables. *Matematicheskii Sbornik* 42(84),
+  11–44.
 - Secrest, N. J. et al. (2021). A test of the cosmological principle with quasars. *Astrophysical Journal Letters* 908,
   L51.
 - Shepard, R. N. (1964). Circularity in judgments of relative pitch. *Journal of the Acoustical Society of America*

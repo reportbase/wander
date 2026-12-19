@@ -10437,6 +10437,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Claude's reading and not ruled, that the calibration is what gives a write its unit, one of K. A line at the top of
   `CLAUDE.md`'s first group; one sentence in *Reads and Writes* §2's "One function, two uses", after "says nothing
   about the paint itself". No run; `npm test` not run.
+- **Calibrated capacity, four ideas** (19 Dec 2026; Tom, of R1700's framing: "that framing is rich with possibilities
+  for new ideas", then, of the four Claude listed: "add the four ideas to the paper, and let's start exploring them.";
+  `plans/calibrated-capacity.md`, a working note, no run, R1698). *Reads and Writes* §3 gains "Calibrated against the
+  map" with the four, each worked once. (1) The capacity is spent two ways: log₂ K = H_K + D_K exactly, the write's
+  bits and the paint's lean against the stage; D_K rises to D(ν‖μ) (Bayes–Laplace 0, 0.0213, 0.0293 to 0.0323 =
+  (ln(π/2) + π/2 − 2)/ln 2 bits; 2/(1 + s)³ 0.189 to 0.311); a record learns the lean and nothing else (Sanov, Stein,
+  cited); the stage is Jaynes's reference measure; BIT's shortfalls and the audit's paint tests are leans. (2)
+  Recalibrating is a Möbius map: pivot and thumb to g(m + ic), the heat's form unchanged, the share w′ = w ⊕ τ; three
+  numbers, one for each of §2's compositions (Iwasawa); exact on 209 maps. (3) A still paint: with nothing handed over
+  the same slot, change at an edge; under the handover another bit every pass, its address, endless (294 rational
+  shares, 11 passes, none ended; Niven), so the cycle's writes do not need the paint to move and one calibration serves
+  every pass; the lean is paid in the first passes; stillness is bounded, never shown. The idea as first put, that an
+  edge crossed might be the tick, does not hold under the handover: it ties the tick to nothing, said so in the paper.
+  (4) The write's unit is the map's; n passes on a still paint are one write of 2ⁿ slots; N thumbs to a thumb takes K =
+  (π/2)(1 + N²), landing on R1659. All classical; the reading as a calibration is the series' and was not searched for;
+  no number the classical account lacks. Four references added (Jaynes 1963, Sanov 1957, Iwasawa 1949, Cover and Thomas
+  2006), given from memory and not looked up. Checks in scratch, no script kept; `npm test` not run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
