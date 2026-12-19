@@ -99,3 +99,27 @@ balance. What it would not show: anything about the Cauchy (the paint is not ask
 sign rule's median and the mean's excess are classical), or that the gear follows the next day better (that is speed).
 
 ## Runs
+
+### Run 1 (19 December 2026; Tom: "yes"), `runs/swn/swn1.py` (sha256 34e179e0…), output `runs/swn/run1.txt` (sha256 fc273844…); nothing killed
+
+- **P6 held.** The three gears ran with every transcendental function of math and numpy trapped; none was called.
+- **P1 held, 2/2.** In fractions the fixed sign rule's last thumb is its start times (1 + 2⁻ᵉ)ᵏ with k = hours above −
+  hours below (k = 2 at 1 + 2⁻², 14 at 1 + 2⁻⁴). The float64 gears' balance +0.00023 and +0.00149, in their bands.
+- **P2 held, 2/2.** The carried mean sits above the corner: −0.05089 (rate 2⁻²), −0.13406 (2⁻⁴, 43.3% of hours above).
+- **P3 held, 2/2.** The carried log mean: +0.00735, −0.00528, one of each sign.
+- **P4 held.** log4 +0.00540. **P5 held.** win24 +0.01781.
+- **Reported.** Every I and R inside its band; at rate 2⁻⁴ the sign rule's imbalance 0.31529 against the carried means'
+  0.33303 and 0.32965, at 2⁻² 0.31874 against 0.31567 and 0.31441.
+- **The first output.** `swn1.py` as first written also required the float64 gear's count to equal the exact gear's, a
+  condition the plan does not state, and printed P1 KILLED for fix4 (`run1-first.txt`, sha256 729cceda…). The two are
+  different runs: in fractions the thumb returns exactly to measured values (the density is given to 0.1 and the thumb
+  starts on one), 19 ties at 1 + 2⁻⁴ where the float64 thumb moves, and after the first they part on 675 of 8,705 hours,
+  their counts 14 and 13. Each keeps its own count exactly. The comparison is now reported, not a verdict, and the script's
+  docstring says so. Under the plan's kills P1 held; the change was made after seeing the output, and is recorded here.
+
+What stands: on a measured, drifting, skewed stream the one-bit write keeps the read at the stream's corner by a count,
+with no total and no call; the carried mean at the same rate sits above it, 43% of hours above where the read has half
+(R1605), and the carried log mean is balanced only as far as the paint is in its log. Following the next day is speed's,
+not the vantage's. A reproduction of classical behaviour (the sign rule's median, the mean's excess) on paint we did not
+make, no new number.
+

@@ -415,3 +415,6 @@ and card, and *Reads and Writes* follow. The gear thread closes.
 density), the sign rule and KSC's gear against carried means and a day's median, the read's balance A; `runs/swn/swn_common.py`
 (data, keepers, statistics; fetches and checks each year's sha256), `band1.py` → `band1.txt` from 2017–2018 only, committed
 before 2019 is read. Set `SWN_CACHE` for where the year files go.
+
+**SWN run 1** (19 Dec 2026; Tom: "yes"). `runs/swn/swn1.py` → `run1.txt` (`run1-first.txt` the first output, with an unstated
+check folded into P1); nothing killed; runs file §84, record in `plans/swn-plan.md`.
