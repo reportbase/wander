@@ -10234,6 +10234,24 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the papers give no counts (Schwindt's bands by judgment from its stated scatter, Ma's from its own error bars). A
   reproduction (R1598) of the theory of which-way marking and erasure (Scully and Drühl 1982; Englert 1996; Englert and
   Bergou 2000).
+- **ERA run 1** (19 Dec 2026; `runs/era/era.py`, `era_data.py`; `run1.txt`, `run1-data.txt`; no new rule). **Killed:
+  X1, on a sign in the plan's sentence on the second half, and M1d; X2 to X5, M1a to M1c, M2, M3, M4 and S1 to S3
+  held.** Exact, in fractions: a later K = 2 read of the third party at a pivot at slope τ from the midline sorts the
+  pair into halves on the arc at t = tφ·τ (the second half is the first at the pivot −1/τ, the lean's sign turned, not
+  the contrast's as the plan said); the halves are h ⊞ c and h ⊟ c in shares (1 ± c·h)/2 and their signed sum is h at
+  every pivot; one read tells D·w and gives back max(|c|, h), on the arc only at the midline, the corner pivot or h =
+  0; a third party of purity s is sorted as well as a pure one; a record met again at G gives back max(G·|c|, h),
+  nothing once G ≤ h (n = 1 to 6 separate meetings built). Measured, from the e-prints' figure files as coordinates:
+  Schwindt, Kwiat and Englert's V against 0.98·h (rms 0.004), K at the corner pivot against D (0.001), the purity-0.65
+  series (0.010, 0.017), the fully mixed one under 0.052, and 80 points of one half's contrast against |V_u ⊞ c| (0.005
+  to 0.012), all within the 1° allowed on a setting; Ma et al.'s ten points within one bar of the scaled arc. M1d: K at
+  τ = tφ sits under the square of K at the corner pivot at five of seven settings (rms 0.034 against 0.030); a pivot 2°
+  to 4° off would account for it, worked after the verdict, not established. M1c and the plate-at-10° series hold by
+  the allowance alone. Declared: the chart of Fig. 4 fixed from the figure with its points in view; panel (a)'s points
+  0.71° off its own ticks, held either way; the exact part executed twice and the measured part four times, no verdict
+  moved; X5 and the signed sum not measured. R1435 stays open: the unsorted pair is the same whether or not the record
+  is ever read. `npm test` not run.
+
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

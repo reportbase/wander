@@ -1,0 +1,49 @@
+ERA run 1, the exact part: X1 to X5 in fractions (plans/era-plan.md)
+
+X1 to X3: 400 pairs (tφ, τ), tφ from 0 to 1, τ from 0 to 4, denominators to 12; τ = 0 in 14, τ = 1 in 19, h = 0 in 53, h = 1 in 47
+  X1, the first half: V = (1 − t²)/(1 + t²), P = 2t/(1 + t²), V² + P² = 1, P/V = t ⊕ t (t = tφ·τ): 0 of 400 not equal
+  X1, the second half as the plan words it (τ for 1/τ and V's sign turned): 386 of 386 not equal
+  X1, the second half as the first at the pivot −1/τ (V unturned, the lean's sign turned), on the arc, P/V = t′ ⊕ t′ with t′ = −tφ/τ: 0 of 386 not equal
+  => X1: KILLED  (the first half held in every case; the second half's sign as worded did not, in 386 of 386)
+  => X2: held (0 of 400 cases not equal as fractions)
+  X3: on the arc in 129 cases, every one with τ = 0, τ = 1, h = 0 or h = 1; with 0 < h < 1 and τ neither: 0
+  => X3: held (0 of 400 cases not equal as fractions)
+
+X4: 400 triples (tφ, τ, s); s = 0 in 75, s = 1 in 66; at the midline 28, a half short of full contrast there in 0; c = −V_u in 4, the half's contrast nothing in each
+  (the most that can be told is checked among reads at a pivot: K = s·D·w, greatest at the corner pivot; no wider class of reads is tried)
+  => X4: held (0 of 400 cases not equal as fractions)
+
+X5, one meeting: 400 triples (tφ, τ, u), the fourth party's states (1, ±u), G = (1 − u²)/(1 + u²); G = 0 in 69, G = 1 in 76; G ≤ h in 206, a pivot giving back more than h among them: 0; at the midline with G < 1 and 0 < h < 1, both halves inside the arc in 15 of 15
+  => X5, one meeting: held (0 of 400 cases not equal as fractions)
+X5, n separate meetings, each carried as its own party (2ⁿ terms), G = gⁿ: not equal at n = 1: 0 of 40; n = 2: 0 of 40; n = 3: 0 of 40; n = 4: 0 of 40; n = 5: 0 of 40; n = 6: 0 of 40
+  => X5, n meetings: held (0 of 240 cases not equal as fractions)
+  the first n at which gⁿ ≤ h, found by multiplying g (no logarithm):
+    h = 4/5, g = 15/17: n = 2 (gⁿ = 0.7785; the writer's ln h/ln g = 1.783)
+    h = 3/5, g = 15/17: n = 5 (gⁿ = 0.5348; the writer's ln h/ln g = 4.081)
+    h = 3/5, g = 4/5: n = 3 (gⁿ = 0.5120; the writer's ln h/ln g = 2.289)
+    h = 5/13, g = 4/5: n = 5 (gⁿ = 0.3277; the writer's ln h/ln g = 4.282)
+    h = 4/5, g = 3/5: n = 1 (gⁿ = 0.6000; the writer's ln h/ln g = 0.437)
+    h = 5/13, g = 3/5: n = 2 (gⁿ = 0.3600; the writer's ln h/ln g = 1.871)
+
+Reported only, in floats; the logarithm is the writer's. One later read at a pivot: what it tells of the way (K), what it gives back (E), E² + K², and the bits it holds about the way.
+  tφ     h      D      τ      K       E       E² + K²   bits
+  1/3    0.800  0.600  0      0.0000  1.0000  1.0000    0.0000
+  1/3    0.800  0.600  1/4    0.2824  0.8824  0.8583    0.1432
+  1/3    0.800  0.600  1/3    0.3600  0.8000  0.7696    0.2087
+  1/3    0.800  0.600  1/2    0.4800  0.8000  0.8704    0.2560
+  1/3    0.800  0.600  1      0.6000  0.8000  1.0000    0.2781
+  1/2    0.600  0.800  0      0.0000  1.0000  1.0000    0.0000
+  1/2    0.600  0.800  1/4    0.3765  0.8824  0.9203    0.1587
+  1/2    0.600  0.800  1/2    0.6400  0.6000  0.7696    0.4330
+  1/2    0.600  0.800  1      0.8000  0.6000  1.0000    0.5310
+  2/3    0.385  0.923  0      0.0000  1.0000  1.0000    0.0000
+  2/3    0.385  0.923  1/4    0.4344  0.8824  0.9672    0.1639
+  2/3    0.385  0.923  1/2    0.7385  0.6000  0.9053    0.5013
+  2/3    0.385  0.923  2/3    0.8521  0.3846  0.8740    0.6818
+  2/3    0.385  0.923  1      0.9231  0.3846  1.0000    0.7648
+  1      0.000  1.000  0      0.0000  1.0000  1.0000    0.0000
+  1      0.000  1.000  1/4    0.4706  0.8824  1.0000    0.1662
+  1      0.000  1.000  1/2    0.8000  0.6000  1.0000    0.5310
+  1      0.000  1.000  1      1.0000  0.0000  1.0000    1.0000
+
+Killed: X1

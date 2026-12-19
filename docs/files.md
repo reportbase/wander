@@ -1,3 +1,7 @@
+*ERA, what a later read of the record does to the pair (19 Dec 2026, Tom: "Write ERA plan").* `plans/era-plan.md` and `runs/era/`. `era.py` is the exact part, in fractions: a pair met by a third party at overlap h, the third party read later at K = 2 at a pivot. `era_data.py` (`python3 -I`, given the two e-prints' unpacked folders) takes the points of Schwindt, Kwiat and Englert's Figs. 2 to 4 from their Illustrator files and Ma et al.'s Fig. 4 from its PDF, as coordinates.
+
+Run 1: X1 killed on a sign in the plan's wording, M1d killed (K at the fixed basis sits under the square of K at the corner pivot); the rest held. The later read sorts the pair and moves nothing: the meeting is the loss. R1435 stays open.
+
 *LBR run 2 (19 Dec 2026, Tom: "yes, plan and run LBR run 2").* `runs/lbr/lbr2.mjs` sets the floor at one sample (`nextOf` replaced) and holds the read's shares to 2⁻³⁰ (`read` wrapped), so the routes' sums are exact.
 
 The routes agree, but the written browse still rests at one sample (C2 to C5 killed). The reading, not shown: whitened power is white, so its brightness lives at the finest grain.
