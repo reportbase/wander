@@ -303,3 +303,90 @@ The counts from 4 s away are reported, and nothing is predicted of them.
 
 **Reported as measured:** for every arm, K, detector and start, the same rows as run 2's table. For arm E, also how many
 of each start's browses find the event, for the balance and for each seed.
+
+### Run 3 (19 Dec 2026)
+
+**Data and code.**
+- `python3 -I runs/lbr/prep3.py`, output in `runs/lbr/prep3.txt`, made both arms' paints.
+  - Arm U uses run 2's strain, whose sha256 values matched again.
+  - Arm E fetched GW150914's segment with gwpy (`fetch_open_data`, 4096 Hz), with no gaps or NaNs. Its sha256 values,
+    taken at the fetch:
+    - H1 `0e19ea416893cb05718f7708b77627b0ef332a2678e3252014a3a8a1fbcf2716`
+    - L1 `2ce6205a419cff3dd8ad977f374b01d0a7545b9815433cb034503fa15960a97b`
+- `node runs/lbr/lbr3.mjs` is run 2's script with the two arms, marked RUN 3. It ran 1,232 browses of 2,000 acts in 26 s.
+  - The output is `runs/lbr/run3.txt`, with every row in `run3.json`.
+  - The sha256 values are in `run3-sha256.txt`.
+
+**Verdict.** D0, D1, D2 and D7 held. D3 (LBO), D4 (LBP), D5 (LBQ) and D6 (LBT) were killed.
+
+**The full scan's loud places.**
+- **Arm U.** The ten loud places stand 2.5 to 4.0 above the mean in H1 and 6.5 to 9.0 in L1, against a median window of
+  −0.16 and −0.29. They lie in a few clusters: H1 at 439 to 446 s, L1 at 405 to 410 s and 320 s.
+- **Arm E, H1.** H1's loudest place is not the event. A burst at 384.9 to 386.1 s fills six of the ten, the loudest
+  standing 0.58 above the mean. The merger's window, at 254.375 s with 0.30, ranks 7th of 4,064.
+- **Arm E, L1.** L1's merger window holds 0.13 and ranks 306th. In L1's full-band whitened power, GW150914 is not
+  among the loud places. L1's loudest place is at 37.1 s, with 0.84.
+
+**Arm U: unwhitened power, started at the record's middle.**
+
+| detector | K | acts at the floor, unwritten | written | pivot range (s) | windows visited | balance found | random found, median and 19th of 20 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| H1 | 16 | 1,994 | 191 | 1.56 | 6 | 0 | 0, 0 |
+| H1 | 32 | 1,995 | 134 | 1.19 | 5 | 0 | 0, 0 |
+| H1 | 64 | 1,995 | 114 | 3.97 | 15 | 0 | 0, 0 |
+| H1 | 128 | 1,997 | 152 | 4.75 | 12 | 0 | 0, 0 |
+| L1 | 16 | 1,994 | 518 | 1.99 | 4 | 0 | 0, 0 |
+| L1 | 32 | 1,995 | 180 | 2.05 | 5 | 0 | 0, 0 |
+| L1 | 64 | 1,995 | 275 | 16.26 | 17 | 1 (the 10th, at act 4) | 0, 0 |
+| L1 | 128 | 1,995 | 161 | 2.56 | 8 | 0 | 0, 0 |
+
+**Arm E: GW150914, whitened.** The table gives how many of the balance's written browses found the event at each start,
+of the 8 there (2 detectors, 4 K).
+
+| start | balance found the event (H1, L1) | balance found, unwritten | seeds finding it at all, of 20 per browse, summed | acts at the floor, written |
+| --- | --- | --- | --- | --- |
+| merger − 32 s | 0 (0, 0) | 0 | 0 | 1,839 to 1,989 |
+| merger − 4 s | 4 (4, 0), by act 3 to 6 | 4 | 0 | 1,651 to 1,981 |
+| merger − 0.5 s | 4 (4, 0), at act 2 | 4 | 22 | 1,644 to 1,986 |
+| merger + 0.5 s | 4 (4, 0), at act 2 | 4 | 12 | 1,813 to 1,994 |
+| merger + 4 s | 0 (0, 0) | 0 | 2 | 1,885 to 1,980 |
+| merger + 32 s | 0 (0, 0) | 0 | 0 | 1,787 to 1,994 |
+
+**The predictions, one by one.**
+- **D0 held.** The routes kept the same slot in every balance write of both arms. The worst quarter span after a write
+  was 1.8·10⁻¹⁵, relative.
+- **D1 held.** Without the writes, arm U's balance rests at one sample in 1,994 to 1,997 acts, as on whitened power.
+- **D2 held.** With the writes, arm U rests at the floor in only 114 to 518 acts: a tenth to a quarter of the unwritten
+  count. On run 2's data, with the paint unwhitened, the quarter frees the cycle from the sample's floor.
+- **D3 killed (LBO).** The browse does not travel. Its pivots range over 1.2 to 4.8 s, except L1 at K = 64 with 16 s. A
+  look at the written browses' thumbs after the run, not a prediction:
+  - the median thumb was 1 to 3 ms, 4 to 12 samples;
+  - the 90th percentile was 6 to 70 ms;
+  - the 99th percentile was 0.04 to 0.5 s.
+
+  It lives a few samples to some tens of milliseconds up. That is below the tenths of a second over which the ground's
+  motion makes the paint rise and fall, so it never stands back far enough to move along the record.
+- **D4 and D5 killed (LBP, LBQ).** Only one written browse found a loud place: L1 at K = 64 found the 10th, at act 4,
+  while it was still near the start. The others found none. No random browse found any.
+- **D6 killed (LBT).** From 0.5 s away, the balance's 16 written browses found the event 8 times. The seeds' counts over
+  the same 16, sorted, were 0 (thirteen times), 2, 2, 4, 4, 6, 8, 8, so the 19th of twenty is 8, and 8 is not more.
+  - All 8 finds are H1's, every K from both sides, at act 2, with or without the writes.
+  - L1 found the event in none, from any start. In L1's whitened power the event's window ranks 306th, so it is no
+    brighter than the noise around it.
+- **D7 held.** From 32 s away, no browse found the event: no balance and no seed, from either side.
+
+**Reported, not predicted: from 4 s away.**
+- H1's balance found the event from 4 s before the merger at every K, by act 3 to 6, written or not.
+- It did not find it from 4 s after, nor did L1 from either side.
+- Of the 320 seeded browses from 4 s, two found it.
+
+**What run 3 shows.**
+- **Unwhitening the paint frees the closed cycle from the floor** (D2). It does not make the browse travel or find the
+  loud places (D3 to D5). On the paint the cycle was built for, it did both.
+- **A loud event is found from close by and not from far.** H1 finds GW150914 from 0.5 s on either side and from 4 s
+  before; nothing finds it from 32 s.
+- **L1 finds nothing**, because the event does not stand out in L1's paint as made. Whether the balance beats chance near
+  the event is not shown: the count tied the band (D6).
+- What makes the browse cover the record is open. The look above suggests the thumb would have to climb to the tenths of
+  a second where unwhitened power varies, and the cycle with a quarter rarely climbs that far. A run 4 would have its
+  own predictions.

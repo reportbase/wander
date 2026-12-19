@@ -1,0 +1,84 @@
+LBR run 3: the closed cycle on two more LIGO paints, 2,000 acts, thumb 1 s at the start; floor one sample; shares held to 2^-30
+
+Arm U: run 2's strain (GPS 1258000000, 508 s), unwhitened power, started at the record's middle
+
+H1: K   floor unwritten | written   half-decades   balance found (first act of each found)   random found: median, 19th of 20   spans read   pivot range (s)   windows visited
+    16   1994 | 191          5 | 8         0 (–)                                         0, 0        32000    1.56      6
+    32   1995 | 134          5 | 8         0 (–)                                         0, 0        64000    1.19      5
+    64   1995 | 114          4 | 9         0 (–)                                         0, 0        128000   3.97      15
+    128  1997 | 152          4 | 9         0 (–)                                         0, 0        256000   4.75      12
+
+L1: K   floor unwritten | written   half-decades   balance found (first act of each found)   random found: median, 19th of 20   spans read   pivot range (s)   windows visited
+    16   1994 | 518          6 | 8         0 (–)                                         0, 0        32000    1.99      4
+    32   1995 | 180          5 | 8         0 (–)                                         0, 0        64000    2.05      5
+    64   1995 | 275          5 | 10        1 (#10@4)                                     0, 0        128000   16.26     17
+    128  1995 | 161          4 | 8         0 (–)                                         0, 0        256000   2.56      8
+
+Arm E: GW150914's segment (GPS 1126259208 to 1126259716), whitened, started at the merger ± 0.5, 4 and 32 s; the event 0.2 s before the merger to 0.05 s after
+
+start merger − 32 s: det K   floor unwritten | written   balance found the event (first act), unwritten | written   random found: of 20 seeds   pivot range (s)   windows visited
+    H1 16   1995 | 1966      no | no                     0       0.55      1
+    H1 32   1996 | 1982      no | no                     0       0.57      1
+    H1 64   1996 | 1989      no | no                     0       0.50      1
+    H1 128  1996 | 1932      no | no                     0       0.51      1
+    L1 16   1993 | 1982      no | no                     0       6.43      2
+    L1 32   1994 | 1891      no | no                     0       6.80      2
+    L1 64   1995 | 1978      no | no                     0       5.50      1
+    L1 128  1993 | 1839      no | no                     0       6.74      1
+
+start merger − 4 s: det K   floor unwritten | written   balance found the event (first act), unwritten | written   random found: of 20 seeds   pivot range (s)   windows visited
+    H1 16   1992 | 1840      yes@4 | yes@6               0       4.30      1
+    H1 32   1994 | 1733      yes@4 | yes@5               0       6.39      2
+    H1 64   1995 | 1781      yes@3 | yes@3               0       4.06      2
+    H1 128  1996 | 1651      yes@3 | yes@3               0       4.03      2
+    L1 16   1995 | 1981      no | no                     0       0.53      1
+    L1 32   1996 | 1935      no | no                     0       0.51      1
+    L1 64   1995 | 1968      no | no                     0       0.53      1
+    L1 128  1995 | 1981      no | no                     0       2.13      1
+
+start merger − 0.5 s: det K   floor unwritten | written   balance found the event (first act), unwritten | written   random found: of 20 seeds   pivot range (s)   windows visited
+    H1 16   1995 | 1914      yes@2 | yes@2               4       0.53      1
+    H1 32   1996 | 1889      yes@2 | yes@2               4       0.51      1
+    H1 64   1996 | 1777      yes@2 | yes@2               2       0.52      2
+    H1 128  1992 | 1644      yes@2 | yes@2               1       0.51      2
+    L1 16   1995 | 1953      no | no                     4       0.59      2
+    L1 32   1995 | 1921      no | no                     4       0.60      2
+    L1 64   1997 | 1799      no | no                     2       0.67      2
+    L1 128  1997 | 1986      no | no                     1       22.49     1
+
+start merger + 0.5 s: det K   floor unwritten | written   balance found the event (first act), unwritten | written   random found: of 20 seeds   pivot range (s)   windows visited
+    H1 16   1994 | 1988      yes@2 | yes@2               1       0.56      2
+    H1 32   1996 | 1934      yes@2 | yes@2               2       0.61      2
+    H1 64   1996 | 1897      yes@2 | yes@2               1       0.56      2
+    H1 128  1996 | 1908      yes@2 | yes@2               2       0.77      2
+    L1 16   1995 | 1982      no | no                     1       0.53      1
+    L1 32   1995 | 1994      no | no                     2       0.47      2
+    L1 64   1997 | 1860      no | no                     1       0.44      2
+    L1 128  1994 | 1813      no | no                     2       0.44      2
+
+start merger + 4 s: det K   floor unwritten | written   balance found the event (first act), unwritten | written   random found: of 20 seeds   pivot range (s)   windows visited
+    H1 16   1995 | 1975      no | no                     0       0.30      2
+    H1 32   1996 | 1977      no | no                     1       0.32      2
+    H1 64   1996 | 1897      no | no                     0       0.33      1
+    H1 128  1997 | 1966      no | no                     0       0.32      2
+    L1 16   1990 | 1939      no | no                     0       1.87      2
+    L1 32   1995 | 1980      no | no                     1       0.22      1
+    L1 64   1995 | 1893      no | no                     0       0.22      2
+    L1 128  1997 | 1885      no | no                     0       0.37      1
+
+start merger + 32 s: det K   floor unwritten | written   balance found the event (first act), unwritten | written   random found: of 20 seeds   pivot range (s)   windows visited
+    H1 16   1994 | 1994      no | no                     0       0.29      2
+    H1 32   1996 | 1985      no | no                     0       1.01      3
+    H1 64   1997 | 1787      no | no                     0       0.28      2
+    H1 128  1997 | 1994      no | no                     0       0.30      1
+    L1 16   1995 | 1968      no | no                     0       0.37      1
+    L1 32   1993 | 1942      no | no                     0       0.91      2
+    L1 64   1995 | 1941      no | no                     0       4.06      2
+    L1 128  1994 | 1933      no | no                     0       0.87      2
+
+the event found by the balance's 16 written browses: from 0.5 s 8, from 4 s 4, from 32 s 0
+the seeds' counts over the same 16 (sorted): from 0.5 s [0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,4,4,6,8,8], from 4 s [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2], from 32 s [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+
+worst span after a write, relative: 1.78e-15; routes the same in every balance write: true (arm U true); the full scan reads 2080768 samples a detector; page errors: none
+
+verdict: D0 held, D1 held, D2 held, D3 killed, D4 killed, D5 killed, D6 killed, D7 held; 1232 browses, 26 s

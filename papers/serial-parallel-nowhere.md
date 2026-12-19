@@ -10532,6 +10532,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     the balance is drawn to the brightest nearby sample. The page's stream, with the same amplitude at every scale,
     rewarded zooming out. A paint with coarse structure (unwhitened power, a loud event) is the candidate for a run 3.
 - **KSC run 7 planned** (19 Dec 2026; Tom: "Plan random step run"; `plans/ksc-plan.md` "Run 7 plan"). Thomas's step at a speed drawn each act, IID on {24/64 … 40/64} or a reflected walk of ±1/256; the fixed thumb at K = 2, 2⁷, 2²⁰ and the four slope gears; errors as (p, σ). Predictions Q1 to Q5: on IID a gear keeps the median and loses the mean (drift about −0.55 at N = 1,000, R1605); on the walk it follows; fixed slots at large K keep each step on both; halving follows neither; no call. Bands (R1668) from `runs/ksc/band7.py`, 8,000 band seeds a play, committed with the plan; about 13% chance of one band missed by chance.
+- **LBR run 3, the closed cycle on two more LIGO paints** (19 Dec 2026; Tom: "Plan LBR run 3", "Run LBR run 3"; no new
+  ruling). Recorded in `plans/lbr-plan.md` (predictions committed first), `runs/lbr/prep3.py` and `runs/lbr/lbr3.mjs`.
+  Arm U is run 2's strain as unwhitened power. Arm E is GW150914's 512 s, whitened, with the browse started 0.5, 4 and
+  32 s from the merger.
+  - **D0, D1, D2 and D7 held.**
+  - **D2:** unwhitened, the written browse rests at one sample in only 114 to 518 acts of 2,000, against about 1,995
+    unwritten.
+  - **D7:** nothing finds the event from 32 s away.
+  - **D3 to D5 killed (LBO, LBP, LBQ):** the browse still does not travel. Its pivots range over 1 to 5 s (16 s once),
+    its thumb at a few samples to tens of milliseconds, and it finds one loud place in eight browses.
+  - **D6 killed (LBT):** from 0.5 s away, the balance found the event in 8 of 16 browses, all of them H1's, tying the
+    random seeds' 19th of 20. The event does not stand out in L1's whitened full-band power (its window ranks 306th),
+    and H1 also finds it from 4 s before the merger.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
