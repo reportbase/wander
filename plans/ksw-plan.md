@@ -312,3 +312,41 @@ near field's half did well only at large K.
 **Not claimed.** Why a darkening that is too large makes the browse rest more is not shown. One reading: a whole near
 field taken leaves the pick with only the far slots, and their wide spans average the paint toward its coarse level.
 Nor is the best share at each K measured; that would be a run of its own.
+
+### Run 4: predictions (19 Dec 2026, Tom: "yes, plan and run KSW run 4"; written and committed before the run)
+
+Run 4 asks which share of the next read a write should darken at each K.
+
+**The mark.** The mark is symmetric about the next pivot: [p₁ − c·H₁, p₁ + c·H₁]. It covers a share f of the next
+read's heat, with c = tan(πf/2). That is the writer's conversion, done once per run by the script and never by the page.
+- The shares are f = 1/64, 1/32, 1/16, 1/8, 1/4 and 1/2; 1/2 is run 3's near field.
+- The mark's level is taken as the page takes one: the paint's mean over the span when written, fading by e^(−1/GROW)
+  an act.
+- Everything else is runs 1 to 3's: K = 8, 16, 32, 64 and 128, the five streams, 2,000 acts, the floor at 10⁻⁶, the
+  stream not changing. The unwritten counts are run 1's.
+
+For each K and f, the score is the median over the five streams of the acts at the floor. **The best share** at a K is
+the f with the least score; ties go to the smaller f.
+
+**Known beforehand** (run 3, with marks shaped differently):
+- At K = 8 the page's mark (share 0.24) left the browse freer than half.
+- At K = 128 half (median 368) did better than a sixteenth's mark (share 0.17, median 480).
+So the best share should rise with K.
+
+**Predictions.**
+- **Y1.** The best share at K = 128 is larger than the best share at K = 8.
+- **Y2.** The best share does not fall from one K to the next, from K = 8 to 128.
+- **Y3.** At every K, the best share's score is at most half the median unwritten count. Some share frees every K.
+- **Y4.** At every K from 16 to 128, the best share's score is at most K = 16's best score plus 200. Chosen per K, the
+  share takes away the rise past K = 16.
+- **Y5.** The routes keep the same slot in every write, and every mark's span is at the level after its write to within
+  10⁻¹².
+
+**Kills.**
+- **KSP** Y1 fails.
+- **KSQ** Y2 fails.
+- **KSR** Y3 fails.
+- **KSS** Y4 fails.
+- **KST** Y5 fails.
+
+Every score is reported for every K and f, with each stream's range.
