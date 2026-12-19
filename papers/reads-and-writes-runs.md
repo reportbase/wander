@@ -1,6 +1,42 @@
 
 
 
+## 83. The kept slot off an edge, and the read against the pivot (SFT run 1)
+
+`plans/sft-plan.md`, `runs/sft/bands.py` (`bands.txt`), `sft.py` (`run1.txt`), `sft_data.py` (`run1-data.txt`); SPN "SFT run 1". The exact
+part in the rationals with √3 and the Gaussian rationals; the figure's bars and points from the e-print's own file (Martín-López, Laing,
+Lawson, Alvarez, Zhou and O'Brien 2012, arXiv 1111.4147). Predictions X1 to X5, M1 to M5 and S1 and the bands, from simulated whole samples
+(R1668), written and merged before the scripts and before the figure was opened.
+
+- Run 1 (19 Dec 2026, Tom: "yes"): **nothing killed; X1 to X5, M1, M2, M3 (a) and (b), M4 and M5 held; M3 (c) held and tested nothing; the
+  paper's stated 91.6% was not reproduced from the figure.**
+- What was looked for and not found. A measured spread of repeated estimates with one read a digit, for HND's median: six e-prints read as
+  text, none draws one. The median, the 90% point and the tail stay unmeasured.
+- The play. The order 3 of 4 modulo 21, found to two bits by one control photon used twice: the paint at 0, 1/3 or 2/3 of a turn, mixed
+  evenly; four slots; the first read through the turn doubled, the second with the pivot moved a quarter turn if the first digit was 1 (the
+  semiclassical Fourier transform of Griffiths and Niu); then the pivot set wrong on purpose at sixteen places.
+- Exact. At a third of a turn the slots are kept in 1/16, 3/8 + (3/16)√3, 3/16, 3/8 − (3/16)√3 (0.0625, 0.6998, 0.1875, 0.0502), the product
+  of the heats along the orbits from √3, 2 − √3, −1/√3, −(2 + √3), each ending at √3; mixed over the paints 3/8, 1/4, 1/8, 1/4, and the same
+  from the circuit's amplitudes. The first digit is 0 in exactly 1/2.
+- Exact, the pivot off by a half-slope f (200 rational f): the four shares after a first digit 0 are (1/2)/(1 + f²), 1/4, (1/2)f²/(1 + f²),
+  1/4: the heat where the pair arrives whole, a half each where it does not. 00 and 10 are 1/4 ± (1/8)(1 − f²)/(1 + f²); with the other
+  branch's pivot off, 01 and 11 are 1/4 ± (1/8)·2f/(1 + f²). The two digits are 0.0944 bits short of two.
+- The figure. Every bar, point and error bar is written as coordinates. Sizes from the bars: 121 counts (panel a), 61 (b), 395 a setting (c
+  and d).
+- Panel a: 0.3860, 0.2432, 0.1241, 0.2468 against 3/8, 1/4, 1/8, 1/4; every difference under 0.011, the bands 0.115 to 0.135. Panel b:
+  0.5101 and 0.4899.
+- Panels c and d, the whole pair: level 0.2513, size 0.2465 (contrast 0.986), rms 0.0251 about the heat's shape (band 0.0504; 0.0376 at n =
+  400); the zero's leftover slope 0.059 (limit 0.1989). The corner: fitted size 0.0074 (band 0.0406), rms 0.0091; its levels 0.011 either
+  side of 1/4.
+- Panel e: 0.2573, 0.2264, 0.2528, 0.2636; 00 and 10 differ by 0.0044.
+- Monz et al. 2016 (arXiv 1507.08852), reported: eight slots, paints on edges; on the orbit's slots 0.9744, 0.9655, 0.9689, 0.9011, 0.9722;
+  the overlaps from the bars equal the stated ones to the third place.
+- Faults. The plan assumed sixteenths; the figure's axis has fourteenths (the plan's bands judge; bands at fourteenths beside them; no
+  verdict differs). The points' own period is nearer a fifteenth (rms 0.0133 against 0.0251; the first and sixteenth points equal), and at a
+  fifteenth the zero's leftover slope is 0.212, past the limit: M3 (b) holds by the figure's axis, the plan's rule. Panel d is panel c taken
+  from 1/2, so M3 (c) is the figure's construction. The stated 91.6% is 0.977 from the figure by the paper's own measure. The scripts were
+  executed more than once (164 slopes, then 200; reported rows added); no verdict moved. `npm test` not run.
+
 ## 82. The handover's route to a write, on a measured play (HND run 1)
 
 `plans/hnd-plan.md`, `runs/hnd/kit.py`, `bands.py` (`bands.txt`), `hnd.py` (`run1.txt`), `hnd_data.py` (`run1-data.txt`); SPN "HND run 1".

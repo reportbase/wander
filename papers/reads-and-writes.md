@@ -1892,6 +1892,38 @@ not, for the "broad wings". A reproduction (R1598). The series' part is the stat
 measured scheme, the chance of a slot as the product of the heats along the handover's orbit, the pair (N, √(2N + 1)),
 and the mean square that stays at 1; it was not searched for.
 
+**The kept slot off an edge, measured** (SFT). HND's product of the heats was arithmetic; its paper draws deviations
+only. A search for a measured spread of repeated estimates made with one read a digit found none in six papers, so the
+leftover's median, its 90% point and its tail stay unmeasured. What was found is the smallest case in which the product
+is not trivial. Martín-López, Laing, Lawson, Alvarez, Zhou and O'Brien (2012) find the order 3 of 4 modulo 21 to two
+bits with one control photon used twice, by the semiclassical Fourier transform of Griffiths and Niu: the paint is at
+none, a third or two thirds of a turn, mixed evenly; the slots are four; a photon is sent through the turn doubled and
+read at K = 2, the last digit, and a second through the turn as it is, with the pivot moved a quarter turn if that
+digit was 1. Two paints of three are a third of a slot's width off an edge. There the leftover half-slopes from the
+four edges are √3, 2 − √3, −1/√3 and −(2 + √3), and the product of the heats along each orbit keeps the slots in 1/16,
+3/8 + (3/16)√3, 3/16 and 3/8 − (3/16)√3, exactly: the nearest slot in 0.6998 of the records. Mixed over the paints the
+four outputs are 3/8, 1/4, 1/8, 1/4, the paper's ideal, and the compiled circuit's amplitudes give the same. The
+experiment then sets the pivot wrong on purpose. With the pivot off by a half-slope f the read parts in two: on the
+half of the records where the pair arrives whole its shares are the heat 1/(1 + f²) and f²/(1 + f²), and on the other
+half they are a half each, whatever the pivot. Where the pair arrives whole its slot is kept in 1/(1 + f²) of the
+records, half of them at f = 1. On the measurement, the paper's Fig. 3 taken from its file as coordinates, against
+bands from simulated whole samples (R1668): the four outputs are 0.386, 0.243, 0.124, 0.247 on 121 counts, each within
+0.011 of the product's shares where the bands are a tenth wide; the first digit is 0 in 0.510; over sixteen pivots,
+about 400 counts each, the share where the pair arrives whole follows the heat's shape with an rms of 0.025 (band
+0.050) at a contrast of 0.986, and where it does not it holds at a half, its fitted part along the pivot 0.007 (band
+0.041). Nothing was killed. Three things are said plainly. The figure's two panels are one series and its complement to
+a half, so the complement predicted was the figure's construction and tested nothing. The settings are a fourteenth of
+a turn apart on the figure's axis, not the sixteenth the plan assumed, and the points' own period is nearer a
+fifteenth; at a fifteenth the fringe's zero would stand half a setting from the pivot called correct. And the paper's
+stated 91.6% for these panels is 0.977 from the figure by the paper's own measure. Monz et al. (2016), 15 factored to
+three digits with the paints on edges of eight slots, is reported beside it: 0.90 to 0.97 of the records on the orbit's
+slots, where the arithmetic has every read at home or at the horizon. The slots are even in the writer's turn, the
+play's layout, so nothing here bears on the stage (R1695). Every piece is known: Shor's order finding, the
+semiclassical Fourier transform, the iterative order finding of Parker and Plenio and of Mosca and Ekert, Fejér's
+kernel, and the authors' own ideal curves. A reproduction (R1598). The series' part is the statement in slopes: the
+four shares as products of heats along the handover's orbit, and the read against the pivot as the heat from home to
+the horizon, with the corner where the pair does not arrive whole.
+
 **One bit a pass** (OBP). The handover T has stretch T′(s) = 2(1 + T(s)²)/(1 + s²) on both branches, and
 (1/n)Σ ln T′ = ln 2 + [ln(1 + (Tⁿs)²) − ln(1 + s²)]/n: under the Cauchy the mean stretch is ln 2 exactly, one bit a pass
 (Kolmogorov–Sinai), checked in fractions, along 10⁷ orbit points (within 3·10⁻⁶), on LIGO (0.229% under) and KiDS
@@ -2580,3 +2612,19 @@ e-prints (quant-ph/9908072 and 1206.6578); the rest are from memory and not chec
 
 *Added with HND, 19 December 2026, as they are usually cited. Higgins et al. was read in its arXiv e-print (0709.2996);
 the rest are from memory and not checked against the originals.*
+
+- Griffiths, R. B. and Niu, C.-S. (1996). Semiclassical Fourier transform for quantum computation. *Physical Review
+  Letters* 76, 3228–3231.
+- Martín-López, E., Laing, A., Lawson, T., Alvarez, R., Zhou, X.-Q. and O'Brien, J. L. (2012). Experimental realization
+  of Shor's quantum factoring algorithm using qubit recycling. *Nature Photonics* 6, 773–776. arXiv:1111.4147.
+- Monz, T., Nigg, D., Martinez, E. A., Brandl, M. F., Schindler, P., Rines, R., Wang, S. X., Chuang, I. L. and Blatt,
+  R. (2016). Realization of a scalable Shor algorithm. *Science* 351, 1068–1070. arXiv:1507.08852.
+- Mosca, M. and Ekert, A. (1999). The hidden subgroup problem and eigenvalue estimation on a quantum computer. *Lecture
+  Notes in Computer Science* 1509, 174–188.
+- Parker, S. and Plenio, M. B. (2000). Efficient factorization with a single pure qubit and log N mixed qubits.
+  *Physical Review Letters* 85, 3049–3052.
+- Shor, P. W. (1997). Polynomial-time algorithms for prime factorization and discrete logarithms on a quantum computer.
+  *SIAM Journal on Computing* 26, 1484–1509.
+
+*Added with SFT, 19 December 2026, as they are usually cited. Martín-López et al. and Monz et al. were read in their
+arXiv e-prints; the rest are from memory and not checked against the originals.*

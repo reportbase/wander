@@ -10323,6 +10323,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   is further from the ideal than counting leaves, so the contrast is the play's and the levels are reported, and the
   shape, the flat lines and the complement are judged against counting alone and may be killed by it; no figure opened.
   Monz et al. 2016 (15 factored to three digits, paints on edges) is reported and not judged.
+- **SFT run 1** (19 Dec 2026; `runs/sft/sft.py`, `sft_data.py`; `plans/sft-plan.md` "Run 1"; no new rule). Nothing
+  killed. Exact, X1 to X5: at four slots with the paint a third of a turn the slots are kept in 1/16, 3/8 + (3/16)√3,
+  3/16, 3/8 − (3/16)√3, the product of the heats along the handover's orbit, and 3/8, 1/4, 1/8, 1/4 mixed over the
+  paints, the same from the circuit's amplitudes; with the pivot off by a half-slope f the read's shares are the heat
+  1/(1 + f²) where the pair arrives whole and a half where it does not. Measured on Martín-López et al.'s Fig. 3, from
+  its file: the outputs 0.386, 0.243, 0.124, 0.247 on 121 counts (bands a tenth wide); over sixteen pivots the
+  whole-pair share follows the heat's shape, rms 0.025 (band 0.050), contrast 0.986, and the corner's fitted part is
+  0.007 (band 0.041). Said plainly: panel d is panel c taken from a half, so the complement predicted tested nothing;
+  the settings are a fourteenth of a turn apart on the axis, not the plan's sixteenth, and the points' own period is
+  nearer a fifteenth, where the zero would stand half a setting off; the stated 91.6% is 0.977 from the figure. Monz et
+  al., reported: 0.90 to 0.97 on the orbit's slots, the stated overlaps met to the third place. HND's median, 90% point
+  and tail stay unmeasured: no source found draws a spread of repeated estimates.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
