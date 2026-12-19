@@ -528,3 +528,60 @@ That is a reading, not shown. With run 3 it leaves open what would make the brow
 - a mark sized to the paint's scale rather than the thumb's;
 - a longer memory (GROW);
 - or nothing within the cycle as the page has it.
+
+### Run 5: predictions (19 Dec 2026, Tom: "yes", to planning a run 5 that sizes the write's mark to the paint's scale instead of the thumb's; written and committed before the run)
+
+Run 4's reading was not shown. It held that the quarter's mark is sized to the thumb (±(√2 − 1)·thumb about the next
+pivot), so at the thumbs the browse keeps on unwhitened power it covers milliseconds. A rise of the ground's motion
+lasts tenths of a second, so the next read's near field stays bright and the browse stays. Run 5 tests that by sizing
+the mark to the paint's scale.
+
+**The mark.** A write takes the paint over [p₁ − w, p₁ + w] about the next pivot p₁, where
+w = max((√2 − 1)·H₁, M):
+- the quarter of the next read, as the page has it, whenever that is wider;
+- otherwise a fixed half-width M, in seconds.
+
+M is the play's: how wide a span a write takes from this stream. It is set in seconds of the record, as the floor and
+the loud places' width are, and is not read. M takes three values: 1/8 s, 1/2 s and 2 s. The page's `write` is replaced
+by the same code with that width; the routes, `read`, `handover` and `nextOf` are untouched.
+
+**What stays run 3's.** Everything else:
+- arm U's paint (`runs/lbr/prep3.py`, run 2's strain unwhitened, the same sha256 values);
+- the floor at one sample;
+- the start at the record's middle, thumb 1 s;
+- K = 16, 32, 64 and 128, for 2,000 acts;
+- the grain of 2⁻³⁰;
+- the twenty seeded random browses, with the same mark, as the null's band (R1668);
+- the ten loud places, the pivot range and the windows visited.
+
+The unwritten balance does not depend on M and is run once.
+
+**One fix to the measure.** Run 4 found that the script reads the thumb back as exp(log H), a hair above an exact
+1/8 s. "Thumb at most 1/8 s", for `found` and the windows visited, is now tested as at most 1/8 · (1 + 10⁻⁷), as "at the
+floor" is.
+
+**Predictions.**
+- **H0.** At every M, in every write, the two routes keep the same slot. After every write, the mark's span is at the
+  level to within 10⁻⁹ · max(1, |v|).
+- **H1.** With M = 1/2 s, the written acts at the floor are at most half the unwritten count, at every K and on both
+  detectors.
+- **H2.** With M = 1/2 s, the pivots range over at least 50 s of the record, at every K and on both detectors. A mark as
+  wide as a rise of the paint frees the browse to travel.
+- **H3.** The pivot range grows from M = 1/8 s to M = 1/2 s. On each detector, the median over K of the range is larger
+  at 1/2 s than at 1/8 s.
+- **H4.** With M = 1/2 s, the balance finds more of the ten loud places than the 19th of the twenty random browses with
+  that mark, at every K and on both detectors.
+- **H5.** With M = 1/2 s, the balance finds at least one of the ten, at every K and on both detectors.
+
+M = 2 s is reported, with nothing predicted of it.
+
+**Kills.**
+- **LCB** H0 fails. The run is void.
+- **LCC** H1 fails.
+- **LCD** H2 fails. A mark sized to the paint's scale does not make the browse travel either.
+- **LCE** H3 fails.
+- **LCF** H4 fails. Travelling or not, the balance finds the loud places no better than chance.
+- **LCG** H5 fails.
+
+**Reported as measured:** run 4's rows for each M, K and detector, and the written thumbs' 10th, 50th, 90th and 99th
+percentiles, the look run 3 took after its run, now taken as a measure.
