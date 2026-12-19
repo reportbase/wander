@@ -10383,6 +10383,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   and pays a root a bit; follows the smooth step slightly better; lags more after a jump at the same floor and leaves
   0.0122 rad a pair of jumps (cause not worked out). Reading if it holds: the read is free in heat, the write cheaper in
   the slope. HOV and UNQ cited as known beforehand.
+- **KSC run 4** (19 Dec 2026; Tom: "yes, run ksc run 4"): `runs/ksc/ksc4.py`, `run4.txt`; nothing killed. R1 (2/2): the
+  fixed thumb's slot from the handover's signs equals the arctangent's at every K to 2²⁰ and every step, no call and no
+  root in the read (confirmed at 64 more bits). R2 (2/2): float64 agrees for 42 to 63 bits, no misread. R3 (2/2): middles
+  by inverse handovers, square roots only, run 3's errors reproduced to 10⁻³⁰. R4 to R6 (7/7): gears in heat bounded at
+  −0.007116 rad on the constant step (37% past the slope's), a root per address bit each act; slightly better on the
+  smooth play; stranded or lagging more on the rough, with 0.0122 rad left each pair of jumps (cause open). R7 (9/9).
+  The numbers came from the cycle's own arithmetic before the run. Reading: KSC's read needs no call (HOV's route on a
+  physics play, a reproduction); runs 2 and 3's two calls a step were the arctangent route's; the read is free in heat,
+  the thumb's write cheapest in the slope.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

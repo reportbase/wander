@@ -385,3 +385,29 @@ shorter address; at the same floor it lags more after a jump, and it leaves a sm
 stage's equal-heat layout is where the read is free; a gear's thumb is a write, and the slope's dyadic write is the
 cheaper one. Where to read and where to write need not share a chart. Not tested: the heat gear's drift's cause, floors
 chosen from the play's scale, a gear in the log of the thumb.
+
+## Run 4 record
+
+**Run 4 (19 December 2026; Tom: "yes, run ksc run 4"): nothing killed.** `runs/ksc/ksc4.py`, output `runs/ksc/run4.txt`;
+9 s. As in run 3, the numbers came from the cycle's own arithmetic before the run, so their holding mostly shows the frame
+carries them; the content is in the comparisons.
+
+- **R1 held, 2/2.** On both plays the slot read from the handover's signs equals the arctangent's at every K = 2 to 2²⁰
+  and every step, 20,000 of 20,000 a play. The reads used no transcendental call and no root; every read was confirmed at
+  64 more bits of precision. (The arctangent appears only as the writer's check.)
+- **R2 held, 2/2.** Float64's handover chain agrees with the exact signs for its first 42 to 63 bits on the smooth play
+  (median 55) and 53 to 54 on the rough (median 53.5); no float64 misread to K = 2²⁰.
+- **R3 held, 2/2.** The kept middles by inverse handovers equal tan((j + ½)π/2K) to 3.5·10⁻³⁸ relative; run 3's Y1 errors
+  are reproduced to 10⁻³⁰ at all 20 K; 230,000 square roots a play, no transcendental call.
+- **R4 held.** Halving in heat on the constant step: E = 0.002293768066 at N = 1, −0.007103302224 at 10,
+  −0.007116084781 from 60 to 1,000: bounded, 37% further off than run 2's slope halving; address 1,000 bits; 500,500 roots.
+- **R5 held, 2/2.** Re-opening in heat: smooth −0.05606 rad at N = 1,000 (run 3's slope gear −0.05876), address at most 13
+  bits; rough stranded at 5.327 rad, address 184 bits.
+- **R6 held, 4/4.** Floored in heat: smooth as re-opening; rough lag 0.592 (2⁻²⁴) and 0.400 (2⁻¹⁸) after the first jump,
+  0.0122 rad left behind each pair of jumps at either floor (0.5433 and 0.3514 at N = 1,000).
+- **R7 held, 9/9.** Every frame against its summed kept steps below 5·10⁻³⁸ rad; no tie.
+
+What stands: KSC's read needs no call. The slot is the handover's signs, the middle square roots; runs 2 and 3's two calls
+a step were the arctangent route's. A gear moved in heat is no cheaper and mostly worse than one moved in the slope: the
+read is free in equal heat, the thumb's write cheapest in the slope's dyadic numbers. The heat gear's drift over pairs of
+jumps is measured, its cause still not worked out.
