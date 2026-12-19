@@ -10200,6 +10200,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Thomas's precession taught*, THP runs 1 and 2: the ½ by both routes, the slope route exact at every finite step, the
   angle route's gap the arctangents' series, π paid at the orbit's declared total, the cycle's two prices (a growing exact
   record, or drift at fixed size), the band kill owned; a reproduction, the boost a play (R1692). Card `#e48`, README row.
+- **KSC planned** (19 Dec 2026; Tom, offered "plan the K-slot Thomas cycle": "yes, plan the K-slot Thomas cycle"):
+  `plans/ksc-plan.md`, K1 to K5 written before any script, the code checked free (KTC taken). THP's cycle kept four ways:
+  the exact record (12.55 bits a step), floats, the cycle's K-slot write (one of K equal-heat slots of the frame's turn,
+  laid on each step, K = 2 to 2²⁰) and the count (N and the step pair, the whole declared as α^N, R1607, R1667). Predicted:
+  the slot moves n_K = round(Ω₁K/2π) a step; a dead band below K* = π/|Ω₁| = 235.7 where the frame never turns; linear
+  drift above it; the count exact in 36 bits; the K Thomas's step demands growing as 1/(β²t). A test of what the cycle's
+  write keeps (R1696); quantization's behaviour classical.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
