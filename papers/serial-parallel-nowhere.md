@@ -10266,6 +10266,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Writes* §15 had called that reading ours. The paragraph now gives it to the authors and claims only the statement in
   slopes. Card `#e55`, README row. No number of the run changed.
 
+- **Essay 56** (19 Dec 2026; Tom: "yes", to "Shall I write the essay on what SFT and HND taught?"):
+  `papers/essays/56-the-fast-dial-first.md`, *The fast dial first: what the handover's route taught*, on HND run 1 and
+  SFT run 1. It opens on a water meter's row of dials, each geared to turn twice for the next one's once and each asked
+  one question once, and marks where the image is too simple (a read is one question answered by chance in the heat's
+  proportion, the photon spent; where the pair does not arrive whole the dial has no pointer). It tells the two ways to
+  a write as two parts of one route (the paint moved stretches the turn, the pivot moved places the read); the digits
+  last first, a bit a read, on an edge, against §5's first digit first for a slope read by its sign; the chance of a
+  slot off an edge as the heat multiplied along the handover's orbit; the median and the mean parting (the mean square
+  1 at every L, the capped mean 1/(2L); six reads a digit buy the mean and cost the median), the remark on the wings
+  given to Higgins and others; the sixteen drawn deviations; the search of six papers that found no measured spread, so
+  the median unmeasured; Martín-López and others' four slots a third of a slot off an edge and the read against a pivot
+  set wrong on purpose at sixteen places; the faults (a complement that was the figure's construction, sixteenths
+  assumed against the axis's fourteenths and the points' fifteenth, the stated 91.6% against the figure's 97.7%,
+  eighteen points counted where sixteen are drawn); what it did not teach (the median, anything about the stage, R1695)
+  and what is owed. Every piece named as its author's (R1650), a reproduction (R1598). Card `#e56`, README row. No
+  number of either run changed.
+
 - **HND plan written** (19 Dec 2026; Tom: "what's next", then "yes"; `plans/hnd-plan.md`; no new rule). The code was
   checked free. QND measured one of §4's two ways reads are synthesized into a write, the pivot moved, at 0.176 bits a
   read, and the paper it read names the other, a turn halved from read to read, "each atom providing a bit". HND puts
