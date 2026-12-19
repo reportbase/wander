@@ -1,3 +1,11 @@
+*KSW, how many slots a closed cycle needs (19 Dec 2026, Tom: "yes, plan and run the K sweep").* `plans/ksw-plan.md` and `runs/ksw/` (`ksw.mjs` runs `browse-cycle.html`'s own code headless, from the repo root; it takes 19 s).
+
+Over K = 4 to 128, five streams, with the writes written:
+- K = 4 rests (A1: nothing seen past one thumb);
+- K = 8 is the first K freed (A2);
+- resting is least at K = 16 and rises again to K = 128.
+
+S3 was killed: the writes do not halve the resting at large K. The cause is open; one candidate is the floor's clamp, which keeps the old pivot off the corner. `browse-cycle.html`'s measured sentence now points here.
 *Essay 51 (19 Dec 2026, Tom: "write an essay on what dch taught").* `papers/essays/51-the-footprint.md`: DCH's run told from a step that pushes the walker and marks the ground. A write lands at a meeting with a third party and on no tick; its size is a share set by the slope at which the third party is left, level at home; for a scattered photon the amount added and the slot kept are one event. The atoms, the molecules and the three kills are told, with nine things owed. Listed in `papers/essays/README.md` and on `essays.html` (card `e51`). No number of the run changed. SPN "Essay 51".
 
 *DCH, when a write lands and how much of one (19 Dec 2026, Tom: "explore the read write hypothesis", then "yes, write the DCH plan and run it").* `plans/dch-plan.md`, with one run in `runs/dch/`. It reads decoherence as writes: a pair (one thing on two paths) met by a third party keeps h = 1/√(1 + s²) of its contrast, s the slope between the third party's two states.

@@ -1,0 +1,123 @@
+# KSW: how many slots a closed cycle needs
+
+19 December 2026. Tom asked: "yes, plan and run the K sweep", after the cycle was closed on `browse-cycle.html`. The
+code was checked free first: there is no `plans/ksw-plan.md`, no `runs/ksw/`, and no "KSW" in SPN.
+
+## The question
+
+`browse-cycle.html` now runs the read–write cycle closed:
+- the read holds the stream in K equal-heat slots;
+- the balance tips, by either route, and that is the write;
+- the kept slot's middle becomes the pivot;
+- the write takes the paint in the span it kept, and the stream grows back over about 40 acts (`GROW`).
+
+Nothing outside changes. The question is how many slots a closed cycle needs to keep going by itself, rather than coming
+to rest at the stream's finest grain, a millionth of a thumb.
+
+This test explores the read–write hypothesis (R1696). It puts the cycle's own machinery to work on paint that is not
+Cauchy (the page's sines), and measures what the write does to where the next read can go.
+
+## Known beforehand
+
+Measured on 19 December, with the page's own stream and 2,000 acts. "At rest" means the acts whose thumb sits at the
+floor, 10⁻⁶.
+
+| K | The writes | Acts at rest |
+| --- | --- | --- |
+| 16 | not written | 1,989 |
+| 16 | written | 462 |
+| 32 | written | 631 |
+| 4 | written | 1,970 |
+
+So resting does not fall steadily with K: from 16 to 32 it rose. These four numbers are not predictions here.
+
+## The argument, written before the script
+
+- **A1. What K = 4 holds.** At K = 4 the slots are home to the corner on each side, (0, 1) and (−1, 0), and the corner
+  to the horizon, (1, ∞) and (−∞, −1). The paint's mean out to the horizon is the stream's level, 0, so the two far
+  slots always hold 0.
+  - The root beam therefore weighs only the two near slots against each other.
+  - Each half's beam then weighs a near slot against 0.
+  - So the write at K = 4 sees nothing of the stream past one thumb. Once it has taken the near paint, every pan holds
+    the level.
+- **A2. What K = 8 adds.** K = 8 is the first K with a finite slot past the corner, from 1 to 1 + √2 thumbs on each
+  side. With the near paint taken, that slot still holds the stream between one and 2.4 thumbs out. The beam can tip
+  toward it, and its middle, 1.50 thumbs, gives the next read a thumb 1.50 times larger. So from K = 8 on, the closed
+  cycle has somewhere to go once it has taken what lies near.
+- **A3. Without the writes,** nothing is taken. The balance is drawn in to a bright moment and holds it at the finest
+  grain, whatever K: the near slots keep their paint, and the beams keep tipping toward it.
+
+## Predictions
+
+The runs use K = 4, 8, 16, 32, 64 and 128, five streams each, and 2,000 acts from the start (pivot 0, thumb 1).
+- **Stream 0** is the page's own.
+- **Streams 1 to 4** set each scale's phase by the page's rule with a seed added:
+  ph = frac(|sin(12.9898 m + 1.7 + 7.31 · seed)| · 43758.5453) · 2π.
+- The stream does not change and does not flow.
+
+The predictions:
+- **S1.** Without the writes, at least 90% of acts rest at the floor, at every K and in every stream.
+- **S2.** With the writes, K = 4 still rests at the floor in at least 90% of acts, in every stream (A1).
+- **S3.** With the writes, at every K ≥ 8, the share of acts at rest is at most half its share without the writes, in
+  every stream.
+- **S4.** With the writes, K = 8 rests in at most 50% of acts, in every stream. It is the first K with a finite slot
+  past the corner (A2).
+- **S5.** In every write, the two routes keep the same slot. After every write, the kept span's mean is within 10⁻¹² of
+  the level.
+
+No order is predicted among the K ≥ 8; it is reported as measured.
+
+## Kills
+
+- **KSA** S1 fails.
+- **KSB** S2 fails.
+- **KSC** S3 fails.
+- **KSD** S4 fails.
+- **KSE** S5 fails.
+
+KSB or KSD would mean A1 or A2 is not why K = 4 stays and K = 8 goes. KSA would mean the unwritten cycle can move by
+itself after all. Each kill is recorded as it falls.
+
+## Runs
+
+### Run 1 (19 Dec 2026)
+
+The script is `runs/ksw/ksw.mjs`, which runs `browse-cycle.html`'s own code headless. Its output is `runs/ksw/run1.txt`,
+with every row in `run1.json`; the sha256 values are in `runs/ksw/run1-sha256.txt`. There were 60 runs of 2,000 acts,
+and the whole took 19 s. **S1, S2, S4 and S5 held. S3 was killed (KSC).**
+
+Acts at rest at the floor, of 2,000, without the writes | with them:
+
+| K | stream 0 | stream 1 | stream 2 | stream 3 | stream 4 |
+| --- | --- | --- | --- | --- | --- |
+| 4 | 1,981 \| 1,970 | 1,969 \| 1,967 | 1,957 \| 1,957 | 1,969 \| 1,967 | 1,985 \| 1,983 |
+| 8 | 1,985 \| 929 | 1,979 \| 876 | 1,971 \| 971 | 1,983 \| 866 | 1,985 \| 811 |
+| 16 | 1,989 \| 462 | 1,987 \| 555 | 1,980 \| 337 | 1,988 \| 556 | 1,991 \| 633 |
+| 32 | 1,991 \| 631 | 1,983 \| 742 | 1,976 \| 830 | 1,991 \| 677 | 1,995 \| 732 |
+| 64 | 1,989 \| 1,057 | 1,987 \| 927 | 1,992 \| 1,981 | 1,984 \| 952 | 1,994 \| 1,021 |
+| 128 | 1,991 \| 1,484 | 1,994 \| 1,676 | 1,991 \| 1,650 | 1,991 \| 1,615 | 1,993 \| 1,381 |
+
+- **S1 held.** Without the writes, every K and every stream rested in 1,957 to 1,995 acts.
+- **S2 held.** With the writes, K = 4 still rested in 1,957 to 1,983 acts: it sees nothing past one thumb (A1).
+- **S4 held.** With the writes, K = 8 rested in 811 to 971 acts, every stream under half. It is the first K freed (A2).
+- **S5 held.** The routes kept the same slot in all 120,000 writes. The kept span's mean after a write was at most
+  4.4·10⁻¹⁶.
+- **S3 killed (KSC).**
+  - At K = 128 the writes left 1,381 to 1,676 acts at rest, more than half the unwritten count in every stream.
+  - At K = 64 they did in stream 2, at 1,981.
+  - K = 8, 16 and 32 held S3 in every stream.
+
+**What the run shows.** Resting does not fall with K. It is least at K = 16, with 337 to 633 acts, and rises on both
+sides: K = 8 gives 811 to 971, K = 32 gives 631 to 830, K = 64 is about a thousand (one stream 1,981), and K = 128 gives
+1,381 to 1,676. So the closed cycle needs K = 8 to move at all, moves most freely near K = 16, and comes to rest more
+again as K grows.
+
+**A look after the run, not a result.** On stream 0 at K = 16 to 128, an act at the floor:
+- moves the pivot about half a thumb (0.46 to 0.50 on average);
+- returns within two millionths of a recent pivot within ten acts, every time;
+- picks slots spread over the face, not the near pair.
+
+So at large K the browse stays at the floor, wandering locally, its takes growing back. One candidate is the floor's
+clamp. A pick inside the corner asks for a thumb below 10⁻⁶ and is held at the floor, so the old pivot no longer lands
+on the next read's corner: there the cycle is not quite the cycle. Why that should bind harder as K grows is not shown.
+The cause is open, and it is not claimed; a run 2 would need its own prediction.
