@@ -432,3 +432,8 @@ The third stock-take: every claim of the read–write hypothesis sorted by what 
 reproductions, measured kills, claims the classical account does not make), from the runs file §73 to §84 and SPN. Its
 assessment: as stated, no measurement can refute the hypothesis, since its tick and K are free and its weight a premise;
 three ways on are offered for Tom to choose. SPN "Stock-take 3".
+
+**R1698 recorded** (19 Dec 2026; Tom: "proceed with your recommendation"). The stock-take's third way: the cycle stated
+as a complete π-free reformulation that predicts nothing of its own, in *Reads and Writes* §16 ("The hypothesis's own
+claims"), the physics paper §13.5 and the stock-take's "The ruling"; a standing rule in CLAUDE.md. No new run on the
+hypothesis until a claim commits to a number the classical account does not give.

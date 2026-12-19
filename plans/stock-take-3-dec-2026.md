@@ -147,3 +147,11 @@ papers support, and inventing one in order to have something to test would be wo
   ZNO). The rest came from signs and bands in the plans themselves (ERA X1, KSC Y4, CRV C5 and E4, THP P4).
 - **Pace.** Eleven codes in two days was faster than any of them could be absorbed. One run that could fail is worth
   more than a dozen that cannot.
+
+## The ruling
+
+*Added 19 December 2026.* Tom: "proceed with your recommendation". The third way is taken (R1698): the read–write
+cycle is stated in the papers as a complete π-free reformulation, adequate wherever it has been taken, that as stated
+predicts nothing of its own (*Reads and Writes* §16, "The hypothesis's own claims"; the physics paper §13.5). No new
+run is planned on the hypothesis until a claim commits to a number the classical account does not give: the tick
+tied to something the hypothesis names, or a thing's K named before its data. The work turns to the papers.

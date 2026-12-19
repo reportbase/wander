@@ -3529,6 +3529,13 @@ length lies, which one star cannot tell. Each win is classical in its theory (Ne
 π-free arithmetic): the series' part is that all three follow from one thing, the read's having no total, mean or
 declared V (the K relation space, R1658). Kind # is empty, and by R1652 is expected to stay so: the premises are shared.
 
+A third stock-take (`plans/stock-take-3-dec-2026.md`, after SWN) asked a narrower question of the cycle's own runs:
+which of them could have failed because the hypothesis was wrong. None could. Each was an identity of the
+construction, a reproduction, or a simple model of the cycle against a laboratory whose own theory did better (DCH's
+photons and gases, ZNO's interrupted decay). The cycle's claims beyond the classical account, a tick and a physical K,
+are free numbers: TCK bounds the tick and finds none. The cycle is therefore recorded as a reformulation that predicts
+nothing of its own, and runs on it wait for a claim that commits to a number (R1698).
+
 **What stays a reading.** Each open question of the core was asked whether any test could tell the framing from the
 usual physics (stock-take 2). None could; each is held as a reading, named here so that a later test can change it.
 - **What sets K for a thing** (R1659). Two routes tried: a thing's parts, its faces summed, keep the binomial's bits
