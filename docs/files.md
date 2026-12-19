@@ -390,3 +390,7 @@ the zoom and pay about six bits of thumb an act, the amount floors do not hold; 
 
 **Essay 54 updated with KSC run 8** (19 Dec 2026; Tom: "yes"): a section "A floor with no size", the close and the
 open questions; README row and `essays.html` card `e54` follow.
+
+**KSC run 9 planned** (19 Dec 2026; Tom: "yes"). `plans/ksc-plan.md` "Run 9 plan": run 8's gears from 64 starts across
+an octave; what each keeps of its start (exact periodicity, record, the zoom as a move of the start); predicted values
+from `runs/ksc/pred9.py` (`pred9.txt`), committed before the exact run; predictions W1 to W5.
