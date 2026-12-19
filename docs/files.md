@@ -271,3 +271,7 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 - **KSC run 3 planned** (19 Dec 2026, Tom: "yes, write the plan for ksc run 3"): `plans/ksc-plan.md`, Y1 to Y6 below
   run 2's record: a varying step (smooth and rough), the exact record and the steps listed against fixed slots and three
   one-bit gears (halving, re-opening, floored). SPN "KSC run 3 planned".
+
+- **KSC run 3** (19 Dec 2026, Tom: "yes, run ksc run 3"): `runs/ksc/ksc3.py`, output `runs/ksc/run3.txt`; Y4 killed on
+  one value (a double rounding in the plan), all else held; about six minutes. Plan's run 3 record, runs file §78,
+  *Reads and Writes* (Three loops), SPN "KSC run 3".
