@@ -9070,6 +9070,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1698** (19 Dec 2026; Tom: "are we making progress on the read write hypothesis", then "yes" to a stock-take, then "proceed with your recommendation"; `plans/stock-take-3-dec-2026.md`).
   - **The ruling.** The read–write cycle is a complete π-free reformulation: its structure closes (R1602), it is adequate wherever it has been taken (R1598), and as now stated it makes no prediction of its own. Its handles beyond the classical account, a tick and a physical K, are free numbers (TCK: "Neither is a prediction of the hypothesis, which fixes no h and no aim"); its weight is a premise (R1695); its other claims are readings. Say so plainly in the papers, never that a run supports the hypothesis over the classical account.
   - **Runs stop.** No new run is planned on the hypothesis until a claim is named that commits to a number the classical account does not also give: the tick tied to something the hypothesis names, or a thing's K named before its data (R1659). Reproductions may still be run where one is wanted for itself, marked as reproductions. A kill condition must be one the hypothesis could fail, not one only a script could fail (SWN's P1 was an identity). The work turns to the papers. Refines R1696 and R1599.
+- **R1699** (19 Dec 2026; Tom: "classical does not derive cauchy like we do  from the shv", then "classical cauchy is useful as a baseline, our reading of catchy should not contradict the baseline, but we have much more to say about it."; `plans/far-end-twice.md`).
+  - **The ruling.** The classical Cauchy is the baseline. The series' reading must not contradict it: every fact and number of the Cauchy the series uses agrees with the classical one (R1615, R1650), and a statement of the series' that contradicts the baseline is a fault to be found before it is anything else. On that baseline the series has more to say, and says it as its own: where the Cauchy comes from (derived from the single vantage, relations composed in one facing, the heat with no constant, π only at a declared total; the classical routes begin from a whole, R1686, R1601), what it is for (the stage, the cull of N into K, R1695, R1687), which of its two centres is whose (the median the read's, the mean the double vantage's, R1605), and what it leaves (the pair, from the same premises as the weight; one bit a pass). Refines R1650: cite the classical piece for each fact, and claim the derivation and the framing, not only "the reading".
+  - **What it does not change.** R1698: the more that is said commits to no number the classical account lacks. R1619: whether a derivation is stated elsewhere is said as searched or not searched.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -10389,6 +10392,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   premises (R1600, R1601, R1686), and the note adds the pair from the same premises; begun from the whole the pair is
   out of sight inside the angle's "mod π". The classical routes listed from memory; not searched for (R1619). R1698
   unchanged: no number the classical account lacks.
+- **R1699 recorded** (19 Dec 2026; Tom: "classical does not derive cauchy like we do  from the shv", then "classical
+  cauchy is useful as a baseline, our reading of catchy should not contradict the baseline, but we have much more to
+  say about it."): the classical Cauchy is the baseline, never contradicted, and the series says more on it as its own:
+  the derivation from the single vantage, what the Cauchy is for, whose its median and mean are, and the pair it
+  leaves. A line at the top of CLAUDE.md's Wording group, refining R1650. `plans/far-end-twice.md` already says the
+  facts are classical and the derivation the series'. *Reads and Writes* not changed.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
