@@ -629,7 +629,7 @@ The written thumbs' 10th, 50th, 90th and 99th percentiles were one sample (2.4·
 - **H1 to H5 killed (LCC, LCD, LCE, LCF, LCG).** With the mark at half a second the written browse rests at one sample
   as often as the unwritten one (1,994 to 1,997 acts). Its pivots range over 1 to 2 s, and it finds nothing. M = 1/8 s
   and 2 s do the same.
-  - In 21 of the 24 written browses the pivot range equals the unwritten balance's to the last digit shown. In 3 it
+  - In 20 of the 24 written browses the pivot range equals the unwritten balance's to the last digit shown. In 4 it
     is a little wider: H1 at K = 16 and 64 with M = 1/8 s, and L1 at K = 64 with M = 1/8 s and 1/2 s (13.3 s).
   - The mark sized to the paint undoes what run 3's quarter did: run 3, at one sample and with the quarter alone,
     rested at the floor in only 114 to 518 acts.
@@ -651,5 +651,5 @@ The written thumbs' 10th, 50th, 90th and 99th percentiles were one sample (2.4·
 **What runs 3 to 5 leave.**
 - On unwhitened LIGO power the closed cycle, with the quarter, moves off the sample's floor (run 3).
 - It does not cover the record whether its thumb is held at the paint's scale (run 4) or its mark is sized to it (run 5).
-- One browse of 64 written balance browses across runs 3 to 5 travelled far: run 4's H1, K = 64, floor 1/64 s, over 194 s.
+- One of the 56 written balance browses on arm U across runs 3 to 5 travelled far: run 4's H1, K = 64, floor 1/64 s, over 194 s.
 - What would make it cover this paint is open.

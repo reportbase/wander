@@ -10564,7 +10564,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   M = 1/8, 1/2 and 2 s.
   - **H0 held.**
   - **H1 to H5 killed (LCC to LCG).** The written browse rests at one sample in 1,994 to 1,997 acts, as the unwritten
-    one does. In 21 of 24 browses it retraces the unwritten pivot range exactly, and it finds nothing.
+    one does. In 20 of 24 browses it retraces the unwritten pivot range exactly, and it finds nothing.
   - **The reading, not shown.** A write takes a constant from its span. A mark wider than the next read's near field
     takes it from every near slot alike, which cancels in the tree's comparisons. A write redirects the next read only
     by darkening part of it, as the quarter does.
