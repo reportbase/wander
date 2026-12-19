@@ -10364,6 +10364,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     with the page's own (811 to 971).
   - **Reading.** The rise of resting with K is set by how much of the next read a write darkens, not by K. The share
     that frees the browse depends on K, and is not yet measured.
+- **KSW run 4, the best share a write darkens** (19 Dec 2026; Tom: "yes, plan and run KSW run 4"; no new ruling).
+  Recorded in `plans/ksw-plan.md` (predictions committed first) and `runs/ksw/ksw4.mjs`. The closed cycle was run with a
+  mark symmetric about the next pivot covering a share f of the next read (1/64 to 1/2), at K = 8 to 128, over five
+  streams.
+  - **Y1 killed (KSP).** The best share does not rise with K: it is a quarter at every K. Run 3 had set marks of
+    different shapes against each other.
+  - **Y3 killed (KSR).** No share tried frees K = 8 below half its unwritten count (best 1,226 of 1,983).
+  - **Y2, Y4 and Y5 held.** With the quarter, the median acts at the floor are 477 at K = 16, 128 at K = 32, 56 at
+    K = 64 and 108 at K = 128, so the rise past K = 16 is gone and resting falls with K up to 64.
+  - **Reading.** The rise of runs 1 to 3 is the page's mark covering a share that falls as 1/K. A write that darkens a
+    quarter of what it hands over frees the cycle best among the shares tried. Why a quarter is not explained.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

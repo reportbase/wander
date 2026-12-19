@@ -1,3 +1,10 @@
+*KSW run 4, the best share a write darkens (19 Dec 2026, Tom: "yes, plan and run KSW run 4").* `runs/ksw/ksw4.mjs` (52 s, from the repo root) runs `browse-cycle.html`'s closed cycle with a mark about the next pivot covering a share f of the next read, for f = 1/64 to 1/2.
+- The best share is a quarter at every K (KSP killed: it does not rise with K).
+- With it, resting falls with K up to 64 (median 56 of 2,000).
+- K = 8 is never freed below half (KSR killed).
+
+The page still writes the kept slot.
+
 *KSW run 3, how much a write darkens (19 Dec 2026, Tom: "yes, plan and run KSW run 3").* `runs/ksw/ksw3.mjs` (33 s, from the repo root) runs `browse-cycle.html`'s closed cycle with three marks: the kept slot (the page's), the next read's near field, and a sixteenth of the kept-from read.
 - With a sixteenth, K = 64 and K = 128 rest at the K = 16 level.
 - With the near field, the rise past K = 16 is gone, but K = 8 rests more (KSL killed).
