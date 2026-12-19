@@ -10213,6 +10213,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   miscounting the pair), the record 15,288; the first moving K 256, 2,048, 8,192 at a = ½, ¼, 1/10. Unpredicted: the
   error plateaus at the zero digits of |Ω₁|/2π in binary; a slot write keeps log₂ K digits of the step. Home was set at a
   slot's middle before the run (the plan had not fixed it).
+- **Essay 50** (19 Dec 2026; Tom: "write an essay on what ksc taught"; 49 was taken by *The watched pot*):
+  `papers/essays/50-below-the-slot.md`, *Below the slot: what the K-slot cycle taught*, KSC run 1: the dead band below
+  half a slot, linear drift above, the slot write as log₂ K binary digits of the step, the count the cheapest exact keeping
+  (the N side), the K a play demands, the zoomed layout next; the plan's two small errors owned. Card `#e50`, README row.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

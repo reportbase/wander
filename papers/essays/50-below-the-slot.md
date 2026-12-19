@@ -1,0 +1,108 @@
+# Below the slot: what the K-slot cycle taught
+
+*The fiftieth of a series of essays on what can be known from where one stands. Draft, 19 December 2026 (Tom: "write an
+essay on what ksc taught"). It tells what KSC found in its first run (`plans/ksc-plan.md`; the runs file §78): Thomas's
+step, known exactly, kept through the read–write cycle in four ways, and what each way keeps, loses and pays. It can be
+read alone; essay 48 tells where the step comes from. It is written in R1690 to R1696's terms. What a fixed rounding does
+to a constant step is classical; the reading is the series' own.*
+
+## A clock that only shows the hour
+
+Take a clock with only an hour hand, and a rule: each minute, look at where the hand points, move it on by one minute's
+worth, and then set it back to the nearest hour mark. A minute is a twelfth of a degree of the hand's turn, far less than
+half an hour's mark. So each minute the hand is moved a little and set straight back. The clock never moves. Every
+minute is real; none of them is kept.
+
+That is what KSC found, on a play from physics instead of a clock.
+
+## The play and the four keepings
+
+The play is THP's: a velocity at half the speed of light, turned a little each step, and each step leaving the moving
+frame turned back by Thomas's small angle, Ω₁ ≈ −0.0133 rad. After a thousand steps the frame has turned by −13.33 rad.
+THP had already shown that the step can be held exactly as a pair of fractions. KSC asked how the run of steps can be
+kept, four ways.
+
+**The exact record**: every step multiplied in, in fractions. Nothing lost; but the record grows by about fifteen bits a
+step, 15,288 bits after a thousand, and does not stop growing.
+
+**Floats**: the same, in fixed-size numbers. 128 bits, and a drift of about 10⁻¹⁴ rad by the end.
+
+**The K-slot write**: the cycle's own way. The frame's turn is kept only as one of K slots, equal in heat, which here
+means K equal arcs of the whole turn. Each step, the kept slot's middle is composed with the step and read back into a
+slot, and only that slot is kept: log₂ K bits, the same at every step.
+
+**The count**: keep only how many steps there have been, and the one step pair. The frame is then the step raised to
+the count, worked out when it is wanted.
+
+## Nothing kept below the slot
+
+For K from 2 to 128 the slot never moved. Thomas's step is smaller than half of every such slot, so each act composed
+the step onto the kept slot's middle, read the result back, and found it in the same slot. After a thousand steps the
+frame was kept at no turn at all, and the whole 13.33 rad was lost. That is the clock with only an hour hand.
+
+It is worth saying plainly what this is about the cycle. The thesis says a write keeps one slot and the handover lays
+the kept slot over the whole sweep again, the next act on the same stage (R1653). KSC shows what that leaves out: the
+part of the play that falls inside the slot. A cycle that carries nothing but the slot has no memory below the slot.
+Small steps repeated are not added up; they are rounded away, every time.
+
+## Above it, a straight line
+
+At K = 256 the slot first moves, one slot a step. But one slot is 0.0245 rad and the step is 0.0133, so it overshoots
+by 84%, and after a thousand steps it is 11.2 rad off: almost as far as standing still, the other way. As K grows the
+slot fits the step better, and the error falls: 0.29 rad at K = 8,192, 0.0045 at 65,536, 0.0015 at about a million.
+But at every K it grows in a straight line with the number of steps. The step is the same every time, so its rounding
+is the same every time, and the errors never cancel. Every K predicted held exactly: the slot moved by the nearest whole
+number to Ω₁K/2π each step, at every K from 2 to 2²⁰.
+
+## Binary digits of a turn
+
+One thing was not predicted. The error does not fall with every doubling of K. It sits flat from K = 512 to 2,048, again
+from 16,384 to 32,768, again from 65,536 to 524,288. Written in binary as a fraction of a turn, Thomas's step is
+0.000000001000101100001…, and the flat stretches fall exactly on its zeros.
+
+So the K-slot write keeps the step as binary digits: log₂ K of them, the step rounded to that many places of a turn.
+Doubling K buys the next digit; where that digit is 0, the step was already as well kept as it could be, and the doubling
+buys nothing. The cycle's slots and the number system are the same thing here, as R1649 says: K slots are log₂ K bits,
+and on a turn the bits are the step's binary expansion, cut off.
+
+## The cheapest exact keeping was a count
+
+The count kept the frame exactly in 29 bits: ten for the number of steps, nineteen for the one step pair, 6001 − 40i.
+Raising the pair to the thousandth power gave exactly the exact record's frame; in floats, by repeated squaring, it came
+within 3·10⁻¹⁵ rad. Against 15,288 bits for the record that kept each step, it is five hundred times smaller.
+
+It is cheap because the play is simple: the step never changes, so the steps need not be kept, only counted. And the
+count is not the K side's way. It is the record of writes counted, R1607's third way to the whole, the N side. On this
+play the whole is kept best by counting writes, not by keeping the slot each write leaves.
+
+## The K a play demands
+
+How large must K be for the slot to move at all? Larger than π/|Ω₁|. At half the speed of light that is 236, so 256; at
+a quarter, 1,178, so 2,048; at a tenth, 7,776, so 8,192. All three came out as written. Thomas's turn is of second order
+in the speed, so the K it needs just to register grows as 1/(β²t): small effects need large K. This is R1659's link to
+physics in a concrete case: the K a write needs is set by the play, by the size of what it must keep against the size of
+a slot.
+
+## What it means, and what is next
+
+KSC does not count against the read–write cycle; it marks where its plainest form stops. A cycle of K fixed slots, each
+act laid on the last kept slot, is a poor way to add up a small step repeated. Something has to carry more than the slot:
+a count, a growing record, or a layout that puts the slots where the step is.
+
+The series has a tool for the last of these, and KSC did not use it. The thumb places the read and K only sets how fine
+it is (R1661). Here the slots were laid evenly round the whole turn, as if the thumb were the whole turn. Set the thumb
+at the step's own size, and the step lands near the corner, where the slots are finest; the dead band may close at small
+K. That is the next run, and it tests the cycle on its own terms. A second run would let the step vary, to see whether
+rounding then cancels.
+
+## What it is, and what it is not
+
+What KSC shows is quantization, known: a fixed rounding of a constant step does not average out, and a step smaller than
+half a quantum is lost. The numbers are new only because the play is Thomas's. The reading is the series' own: what the
+cycle's write keeps of a play, that it keeps the step's turn as log₂ K binary digits, that the whole is kept most cheaply
+by a count on the N side, and that the K needed is set by the play.
+
+It is not about relation space: the play is the boost. It used no measured stream. And it tried one layout only, equal
+slots round the whole turn with home at a slot's middle, a choice made before the run and recorded. Two small things in
+the plan were wrong and are owned: home's place was not fixed in it, and it put the count at 36 bits, counting the step
+pair's second part as 13 bits where it is 6.
