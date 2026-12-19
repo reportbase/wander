@@ -1,3 +1,22 @@
+## 84. The read's balance on the solar wind (SWN run 1)
+
+`plans/swn-plan.md`, `runs/swn/swn_common.py`, `band1.py` (`band1.txt`), `swn1.py` (`run1.txt`; `run1-first.txt` the first
+output); SPN "SWN run 1". NASA OMNI2 hourly solar-wind proton density, 2017 and 2018 for the bands (2,000 years of 27-day
+rotations, R1668), 2019 the test, read only after the plan and bands were merged.
+
+- Run 1 (19 Dec 2026, Tom: "yes"): **nothing killed; P1 to P6 held.** 2019: 8,705 valid hours, median 5.40, mean 6.35 cm⁻³.
+- The read's balance (hours above the thumb held when they arrive, less those below, over all hours). The sign rule with
+  a fixed factor: +0.00023 (1 + 2⁻²) and +0.00149 (1 + 2⁻⁴), a count exactly (in fractions the last thumb is the start
+  times (1 + 2⁻ᵉ)ᵏ, k = 2 and 14). The carried mean: −0.0509 at rate 2⁻², −0.1341 at 2⁻⁴ (43.3% of hours above it). The
+  carried mean of the log: +0.0074 and −0.0053. KSC's log gear +0.0054; the last day's median +0.0178.
+- The gears made no transcendental call; the log means make a log and an exp an hour; the day's median holds 24 numbers.
+- The next day (reported): at rate 2⁻⁴ the sign rule follows the next 24 hours better than either carried mean
+  (imbalance 0.315 against 0.330 and 0.333), at 2⁻² about level (0.319 against 0.314 and 0.316): speed, not the vantage.
+- In fractions the fixed gear's thumb returns exactly to a measured value (the density is given to 0.1 and the thumb
+  starts on one): 61 ties at 1 + 2⁻², 19 at 1 + 2⁻⁴, where the float64 thumb, off by rounding, moves; at 1 + 2⁻⁴ the two
+  gears part on 675 hours and their counts are 14 and 13. The first output folded that comparison into P1's verdict, a
+  condition not in the plan, and printed KILLED; it is reported, not killed on (R1644's ties at edges, met again).
+
 
 
 
