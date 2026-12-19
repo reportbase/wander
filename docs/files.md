@@ -1,4 +1,14 @@
-*Essay 48 (19 Dec 2026, Tom: "write an essay on what zno taught").* `papers/essays/48-the-watched-pot.md`: ZNO's two runs told from a staircase halved toward a ramp and a pot that is checked. The two kinds of write go to different limits as the tick shrinks, and the difference is the density map's, level at home; on a decay a keeping cycle's rate is its tick's and the exponential is the one stream no tick changes; the window, the least tick, the ion's 4,715 s and the tunnelling experiment, with the kills told. Listed in `papers/essays/README.md` and on `essays.html` (card `e48`). No number of the runs changed. SPN "Essay 48".
+*HOV, the handover's guarantee (19 Dec 2026, Tom: "we're trying to find a geometric truth, something the math guarantees", "yes, prove it exactly").* `plans/hov-plan.md` and `runs/hov/` (`hov.py`, `run1.txt`; it needs python-flint, sympy and mpmath).
+
+The two routes of `browse-cycle.html` keep the same slot for every K = 2ⁿ and every paint, and this is now proved exactly. The proof is the page's own root recursion read through tangent addition:
+- the middle is half the sum, mid ⊕ mid = a ⊕ b;
+- the handover is h = (x ⊕ x) ⊕ ∞;
+- h(mid(a, b)) = mid(h(a), h(b)) holds as a rational identity modulo r² = 1 + t² in each case the recursion meets;
+- so, by induction, h lays each half of the K face edge onto edge over the K/2 face.
+
+The page's recursion run in exact arithmetic confirms it for K = 4 to 256. The chord's face, which keeps the exchange, fails at its first inner edge. P5 was killed: it predicted the chord's middles first misread at K = 128, and they were misread from K = 32. The run took 57 s. It is a reproduction (the doubling map's binary digits in the angle's chart); the assembly is ours. `browse-cycle.html`'s route B text now points here.
+
+*Essay 49 (19 Dec 2026, Tom: "write an essay on what zno taught"; the number 48 was taken that day).* `papers/essays/49-the-watched-pot.md`: ZNO's two runs told from a staircase halved toward a ramp and a pot that is checked. The two kinds of write go to different limits as the tick shrinks, and the difference is the density map's, level at home; on a decay a keeping cycle's rate is its tick's and the exponential is the one stream no tick changes; the window, the least tick, the ion's 4,715 s and the tunnelling experiment, with the kills told. Listed in `papers/essays/README.md` and on `essays.html` (card `e49`). No number of the runs changed. SPN "Essay 49".
 
 *The write by two routes (19 Dec 2026, Tom: "we can show how k is continuously culled from n. how is this k processed?", then "yes, show both routes").* `browse-cycle.html` now shows how the K shares become one slot by two routes. Under the balance the two routes keep the same slot.
 
@@ -190,3 +200,6 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 
 - **THP run 2** (19 Dec 2026, Tom: "yes"): `runs/thp/thp2.py`, output `runs/thp/run2.txt`, nothing killed: P4's series with
   the band scaled to the next term, c₆ new. Plan, runs file §77, *Reads and Writes* (Three loops), SPN "THP run 2".
+
+- **Essay 48** (19 Dec 2026, Tom: "write an essay on what thp taught"): `papers/essays/48-the-half.md`, what THP taught;
+  its card on `essays.html` (`#e48`) and its row in `papers/essays/README.md`. SPN "Essay 48".

@@ -1,6 +1,6 @@
 # The watched pot: what the tick taught
 
-*The forty-eighth of a series of essays on what can be known from where one stands. Draft, 19 December 2026 (Tom:
+*The forty-ninth of a series of essays on what can be known from where one stands. Draft, 19 December 2026 (Tom:
 "write an essay on what zno taught"). It tells what ZNO found in its two runs (`plans/zno-plan.md`; the runs file §76):
 the series' central hypothesis, that what happens is reads and writes in turn, put to a write that keeps a slot, where
 its one test so far had a write that adds an amount. It can be read alone, though essays 42 and 44 are behind it. It is

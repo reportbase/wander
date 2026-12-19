@@ -10107,7 +10107,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   stream; one universal tick for both kinds of write is excluded by 0.05 s against 4,715 s. A reproduction; the
   reading ours and not searched. *Reads and Writes* §15 has the account, the runs file §76 the record. `npm test`
   not run.
-- **Essay 48** (19 Dec 2026; Tom: "write an essay on what zno taught"): `papers/essays/48-the-watched-pot.md`, ZNO's
+- **Essay 49** (19 Dec 2026; Tom: "write an essay on what zno taught"; 48 was taken the same day by *The half*): `papers/essays/49-the-watched-pot.md`, ZNO's
   two runs told from a staircase halved toward a ramp and a pot that is checked: the two kinds of write (an amount
   added, a slot kept; R896, R1664) go to different limits as the tick shrinks, the leapfrog to the continuous turn and
   the kept pair to nothing happening, and the difference is read off the density map, level at home, a kept slot
@@ -10161,6 +10161,32 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   10⁻⁶ band did not allow the t⁴ term's growth with γ (1.8·10⁻⁵ at a = 9/10); diagnosed after the run in `thp-diag.py`, the
   kill standing. P5 held: the frame cycle keeps α^N exactly at 12.55 bits a step; floats end within 2·10⁻¹⁴ rad, the pairs
   with no call. A reproduction (Thomas 1926; Ungar), the read's machinery on the boost, not a relation space (R1692).
+- **HOV run 1, the handover's guarantee** (19 Dec 2026; Tom: "we're trying to find a geometric truth, something the
+  math guarantees", then "yes, prove it exactly"; no new ruling). Recorded in `plans/hov-plan.md` (predictions committed
+  first), `runs/hov/hov.py` and `runs/hov/run1.txt`.
+  - **The claim.** The two routes of `browse-cycle.html` keep the same slot for every K = 2ⁿ and every paint. One route
+    holds K and lets K − 1 beams tip at once. The other reads at K = 2 log₂ K times with the handover h(s) = ½(s − 1/s)
+    between reads.
+  - **The proof.** It is in the read's own terms, with no angle and no π:
+    - the page's middle is half the sum under tangent addition (mid ⊕ mid = a ⊕ b);
+    - h = (x ⊕ x) ⊕ ∞;
+    - the lemma h(mid(a, b)) = mid(h(a), h(b)) holds in the inner, far and near cases as rational identities modulo
+      r² = 1 + t², and r_{h(x)} = (x² + 1)/(2x) needs no new root;
+    - so by induction h lays each half of the K face, edge onto edge, over the K/2 face.
+  - **Confirmed exactly** on the page's own recursion in Q[y]/(P), y₀ = 2cos(π/2K): 2 of 2, 6, 14 and 30 of 30 for
+    K = 4 to 32 (predicted), and 62, 126 and 254 for K = 64 to 256 (beyond the prediction). Each square root was a hint
+    checked exactly, with its sign fixed in a certified ball. The largest deviation was 6.5·10⁻³⁰¹ at 300 digits and
+    8.6·10⁻¹⁶ in float64, K up to 1024.
+  - **The chord's face** (exchange-symmetric, rational) fails at the first inner edge: h(1/3) = −4/3, h(−4/3) = −7/24,
+    and paint at 2/5 at K = 8 is read as slot 4, not its slot 5.
+  - **P5 was killed.** It predicted that route B first misreads the chord's middles at K = 128, slot 1. The misreads
+    came at K = 32, slots 2 to 5 from home and their mirrors; the estimate had looked only at slot 1.
+  - **Standing.** A reproduction under R1598: in the angle's chart it is the doubling map's binary digits. The assembly
+    is ours. Known beforehand:
+    - CBU's B₂ reading BIT's slots bit by bit, on data;
+    - the Cauchy's uniqueness under ½(x − 1/x) (Chin, Jung and Markowsky 2019, Lemma 6; Umeno 1998; Aaronson 1978);
+    - BIT's laid edges.
+  - Papers not touched.
 - **THP run 2 planned** (19 Dec 2026; Tom, asked "Shall I plan THP run 2 with a band scaled to the next term?": "yes"):
   `plans/thp-plan.md`, Q1 to Q4 written before any script. P4 again with the band 2|c₄|t², the t⁴ term c₄ = γ(γ + 1)(9γ² +
   4)/45 and the new t⁶ term c₆ = −γ(γ + 1)(135γ⁴ + 72γ² + 44)/945 at speeds and steps not used before (γ to 99.5); c₄ was
@@ -10170,6 +10196,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   each within half their band (10/10), the new c₆ within 7.7·10⁻⁷ relative (5/5); Q4, the slope route's identity, exact.
   Run 1's P4 kill stands, and is now shown to be the band's: the angle route's departure from the slope route's single
   rational function is the arctangents' series, its terms growing as γ^(k+1)·t^(2k).
+- **Essay 48** (19 Dec 2026; Tom: "write an essay on what thp taught"): `papers/essays/48-the-half.md`, *The half: what
+  Thomas's precession taught*, THP runs 1 and 2: the ½ by both routes, the slope route exact at every finite step, the
+  angle route's gap the arctangents' series, π paid at the orbit's declared total, the cycle's two prices (a growing exact
+  record, or drift at fixed size), the band kill owned; a reproduction, the boost a play (R1692). Card `#e48`, README row.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
