@@ -585,3 +585,71 @@ M = 2 s is reported, with nothing predicted of it.
 
 **Reported as measured:** run 4's rows for each M, K and detector, and the written thumbs' 10th, 50th, 90th and 99th
 percentiles, the look run 3 took after its run, now taken as a measure.
+
+### Run 5 (19 Dec 2026)
+
+`node runs/lbr/lbr5.mjs` is run 4's script with the floor back at one sample and the page's `write` replaced by the same
+code with the mark at half-width max((√2 − 1)·H₁, M) (marked RUN 5). It ran 512 browses of 2,000 acts in 18 s. The
+output is `runs/lbr/run5.txt`, with every row in `run5.json`; the sha256 values are in `run5-sha256.txt`.
+
+**Verdict.** H0 held. H1 (LCC), H2 (LCD), H3 (LCE), H4 (LCF) and H5 (LCG) were killed.
+
+| M | detector | K | acts at the floor, unwritten | written | pivot range (s), written | unwritten | balance found | random found, median and 19th of 20 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1/8 s | H1 | 16 | 1,994 | 1,993 | 1.07 | 0.95 | 0 | 0, 0 |
+| 1/8 s | H1 | 32 | 1,995 | 1,995 | 1.04 | 1.04 | 0 | 0, 0 |
+| 1/8 s | H1 | 64 | 1,995 | 1,995 | 1.55 | 1.07 | 0 | 0, 0 |
+| 1/8 s | H1 | 128 | 1,997 | 1,997 | 1.01 | 1.01 | 0 | 0, 0 |
+| 1/8 s | L1 | 16 | 1,994 | 1,994 | 1.87 | 1.87 | 0 | 0, 0 |
+| 1/8 s | L1 | 32 | 1,995 | 1,995 | 1.76 | 1.76 | 0 | 0, 0 |
+| 1/8 s | L1 | 64 | 1,995 | 1,994 | 13.30 | 1.83 | 1 (the 10th, at act 4) | 0, 0 |
+| 1/8 s | L1 | 128 | 1,995 | 1,994 | 1.82 | 1.82 | 0 | 0, 0 |
+| 1/2 s | H1 | 16 | 1,994 | 1,994 | 0.94 | 0.95 | 0 | 0, 0 |
+| 1/2 s | H1 | 32 | 1,995 | 1,995 | 1.04 | 1.04 | 0 | 0, 0 |
+| 1/2 s | H1 | 64 | 1,995 | 1,995 | 1.07 | 1.07 | 0 | 0, 0 |
+| 1/2 s | H1 | 128 | 1,997 | 1,997 | 1.01 | 1.01 | 0 | 0, 0 |
+| 1/2 s | L1 | 16 | 1,994 | 1,994 | 1.87 | 1.87 | 0 | 0, 0 |
+| 1/2 s | L1 | 32 | 1,995 | 1,995 | 1.76 | 1.76 | 0 | 0, 0 |
+| 1/2 s | L1 | 64 | 1,995 | 1,994 | 13.30 | 1.83 | 1 (the 10th, at act 4) | 0, 0 |
+| 1/2 s | L1 | 128 | 1,995 | 1,995 | 1.82 | 1.82 | 0 | 0, 0 |
+| 2 s | H1 | 16 | 1,994 | 1,994 | 0.94 | 0.95 | 0 | 0, 0 |
+| 2 s | H1 | 32 | 1,995 | 1,995 | 1.04 | 1.04 | 0 | 0, 0 |
+| 2 s | H1 | 64 | 1,995 | 1,995 | 1.07 | 1.07 | 0 | 0, 0 |
+| 2 s | H1 | 128 | 1,997 | 1,997 | 1.01 | 1.01 | 0 | 0, 0 |
+| 2 s | L1 | 16 | 1,994 | 1,994 | 1.87 | 1.87 | 0 | 0, 0 |
+| 2 s | L1 | 32 | 1,995 | 1,995 | 1.76 | 1.76 | 0 | 0, 0 |
+| 2 s | L1 | 64 | 1,995 | 1,995 | 1.83 | 1.83 | 0 | 0, 0 |
+| 2 s | L1 | 128 | 1,995 | 1,995 | 1.82 | 1.82 | 0 | 0, 0 |
+
+The written thumbs' 10th, 50th, 90th and 99th percentiles were one sample (2.4·10⁻⁴ s) in every row.
+
+**The predictions, one by one.**
+- **H0 held.** The routes kept the same slot in every balance write. The worst mark span after a write was
+  4.4·10⁻¹⁶, relative.
+- **H1 to H5 killed (LCC, LCD, LCE, LCF, LCG).** With the mark at half a second the written browse rests at one sample
+  as often as the unwritten one (1,994 to 1,997 acts). Its pivots range over 1 to 2 s, and it finds nothing. M = 1/8 s
+  and 2 s do the same.
+  - In 20 of the 24 written browses the pivot range equals the unwritten balance's to the last digit shown. In 4 it
+    is a little wider: H1 at K = 16 and 64 with M = 1/8 s, and L1 at K = 64 with M = 1/8 s and 1/2 s (13.3 s).
+  - The mark sized to the paint undoes what run 3's quarter did: run 3, at one sample and with the quarter alone,
+    rested at the floor in only 114 to 518 acts.
+
+**A look after the run, a reading, not shown.**
+- **The two marks act differently.** The tree of beams compares sums of slot means, and a write takes a constant from
+  every moment of its span.
+  - A mark wider than the next read's near field takes the same constant from every slot it covers on both sides of
+    home. That cancels in every comparison among those slots.
+  - Only the few far slots it covers in part are changed, and on this paint they hold about the level already.
+- **So the next read tips as if nothing had been written.** The written browse retraces the unwritten one: to the
+  brightest nearby sample, where it rests.
+- **Run 3's quarter, ±0.41 of the next thumb**, darkened part of the next read's near field and not the rest. That is
+  what moves the balance off a bright sample.
+- **On this reading, a write redirects the next read only by darkening part of it.** Its mark has to be narrower than
+  the next read's near field. A mark at the paint's scale is that only if the thumb is at the paint's scale too, which
+  run 4's floors forced and which did not travel either.
+
+**What runs 3 to 5 leave.**
+- On unwhitened LIGO power the closed cycle, with the quarter, moves off the sample's floor (run 3).
+- It does not cover the record whether its thumb is held at the paint's scale (run 4) or its mark is sized to it (run 5).
+- One of the 56 written balance browses on arm U across runs 3 to 5 travelled far: run 4's H1, K = 64, floor 1/64 s, over 194 s.
+- What would make it cover this paint is open.

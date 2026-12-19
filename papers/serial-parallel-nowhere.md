@@ -10559,6 +10559,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **The reading, not shown:** the quarter's mark is sized to the thumb (±0.05 s at 1/8 s), smaller than a rise of the
     ground's motion, so the near field stays bright.
 - **KSC run 8 planned** (19 Dec 2026; Tom: "yes", to a floor set from the play's own scale; `plans/ksc-plan.md` "Run 8 plan"). Run 3's rough play zoomed by z = 2⁻¹², 2⁻⁸, 2⁻⁴, 1 (every step slope times z); one-bit gears from H = 1/128: reopen, floored by amounts (2⁻²⁴, 2⁻¹⁸), floored by ratios of the thumb (H·2⁻¹⁷, H·2⁻¹¹), and a gear in the log of the thumb (floors 2⁻¹¹, 2⁻⁷); the leftover over acts 101 to 1,000 as (p, σ/z) and the thumb's bits. Predictions Z1 to Z6: the ratio floors keep σ/z at every zoom (to 2·10⁻⁴, and 10⁻³ at z = 1) and pay about six bits of thumb an act; the amount floors move with z (floor18 cannot settle at 2⁻¹², its floor above the step); the log gear least leftover, few bits, but not zoom-free here; no call, no root. Values from `runs/ksc/pred8.py` (`pred8.txt`), the gears in fractions, committed with the plan (R1449, R1635).
+- **LBR run 5, the write's mark sized to the paint's scale** (19 Dec 2026; Tom: "yes", to planning it, then "yes" to
+  running it; no new ruling). Recorded in `plans/lbr-plan.md` (predictions committed first) and `runs/lbr/lbr5.mjs`. It
+  is run 3's arm U (unwhitened LIGO power, floor one sample) with the write's mark at half-width max((√2 − 1)·H₁, M),
+  M = 1/8, 1/2 and 2 s.
+  - **H0 held.**
+  - **H1 to H5 killed (LCC to LCG).** The written browse rests at one sample in 1,994 to 1,997 acts, as the unwritten
+    one does. In 20 of 24 browses it retraces the unwritten pivot range exactly, and it finds nothing.
+  - **The reading, not shown.** A write takes a constant from its span. A mark wider than the next read's near field
+    takes it from every near slot alike, which cancels in the tree's comparisons. A write redirects the next read only
+    by darkening part of it, as the quarter does.
+  - With run 4, neither a thumb held at the paint's scale nor a mark sized to it makes the cycle cover this paint.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

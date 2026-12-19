@@ -1,3 +1,7 @@
+*LBR run 5 (19 Dec 2026, Tom: "yes").* `runs/lbr/lbr5.mjs` is run 4's script with the floor back at one sample and the page's `write` replaced by the same code with the mark at half-width max((√2 − 1)·H₁, M), M = 1/8, 1/2 and 2 s (18 s). A job's `d` is its M; the unwritten balance is run once with d = 0. "Thumb at most 1/8 s" allows 10⁻⁷ (run 4's flaw).
+
+A mark wider than the next read's near field takes the same constant from every near slot. The written browse then retraces the unwritten one (H1 to H5 killed).
+
 *LBR run 4 (19 Dec 2026, Tom: "yes").* `runs/lbr/lbr4.mjs` is run 3's script, arm U only, with the thumb's floor at 1/512, 1/64 and 1/8 s (16 s). A job's `d` is its floor. It reads the thumb back as `exp(log(H))`, which puts 1/8 s a hair above 1/8, so `found` and the windows visited are blind at that floor (recorded in the plan).
 
 A coarser floor makes the written browse rest on it more, not travel (G2 to G5 killed). One browse of 24 travelled: H1, K = 64, 1/64 s.
