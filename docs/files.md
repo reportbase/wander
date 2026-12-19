@@ -1,3 +1,9 @@
+*The quarter-share write on the page (19 Dec 2026, Tom: "yes, put the quarter-share write on the page").* `browse-cycle.html`'s write now takes the paint over the next read's slopes from −(√2 − 1) to √2 − 1 about its pivot, a quarter of that read's heat (WHAT A WRITE TAKES, `QUARTER`, `nextOf`, which the handover shares).
+- A choice "a write takes" (`#mark`, `?mark=slot`) keeps the old mark, the kept slot alone.
+- K = 64 and 128 are on the page (`?K=64`).
+- Measured on the page, stream 0, 2,000 acts: 1,200, 520, 128, 56 and 15 acts at rest at K = 8, 16, 32, 64 and 128. This is run 4's seed 0 exactly; the slot choice gives run 1's.
+- The use-check still finds 0 calls and 0 ledger names; √2 − 1 is a root, as the stage's edges are.
+
 *KSW run 4, the best share a write darkens (19 Dec 2026, Tom: "yes, plan and run KSW run 4").* `runs/ksw/ksw4.mjs` (52 s, from the repo root) runs `browse-cycle.html`'s closed cycle with a mark about the next pivot covering a share f of the next read, for f = 1/64 to 1/2.
 - The best share is a quarter at every K (KSP killed: it does not rise with K).
 - With it, resting falls with K up to 64 (median 56 of 2,000).
