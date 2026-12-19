@@ -10242,6 +10242,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   at the step's scale (R1661): a fixed thumb H = 1/128 with K equal-heat slots (predicted: no dead band, error below run
   1's at every K, still linear), and a thumb geared by a one-bit read (the balance beam's halving, R1654), all in fractions
   (predicted: drift bounded at −0.0051797408136 rad from step 60 on, the thumb growing one bit a step).
+- **Reads and Writes §5: the guarantee written in** (19 Dec 2026; Tom: "yes, write it into the paper"; no new ruling).
+  §5 gains three paragraphs:
+  - "One write, two routes: a guarantee" (HOV);
+  - "Only the Cauchy" (UNQ runs 1 and 2, with run 1's kill named);
+  - "The cycle closed, with no ledger" (`browse-cycle.html`, the writes carried by the stream, R1607).
+
+  All three are stated in shares, with no angle. The doubling's digits and the invariant law are marked classical, and
+  the finite-K criterion and band as the series' own, not searched for. A dated line was added to the status.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
