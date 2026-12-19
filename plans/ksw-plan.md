@@ -121,3 +121,58 @@ So at large K the browse stays at the floor, wandering locally, its takes growin
 clamp. A pick inside the corner asks for a thumb below 10⁻⁶ and is held at the floor, so the old pivot no longer lands
 on the next read's corner: there the cycle is not quite the cycle. Why that should bind harder as K grows is not shown.
 The cause is open, and it is not claimed; a run 2 would need its own prediction.
+
+### Run 2: predictions (19 Dec 2026, Tom: "yes, plan and run KSW run 2"; written and committed before the run)
+
+Run 2 asks whether the floor's clamp is why the closed cycle comes to rest again at large K.
+
+**The argument, from the geometry alone.**
+- **B1. Unclamped.** In a handover the kept slot's middle (slope `mid`, in thumbs) becomes the next pivot, and the old
+  pivot its picked point, so the next thumb is H·|mid|. The mark the write left (the kept span) then lies about the next
+  pivot. In the next read's slopes it runs from E[2i]/mid − 1 to E[2i+2]/mid − 1, for a pick of slot i from home.
+  - For the slot next to home this is −1 to about 1: the mark covers half the next read's heat, whatever K (0.503 at
+    K = 16, 0.500 at K = 128).
+  - The write darkens the near field it keeps, and the next pick is pushed out.
+- **B2. Clamped.** At the floor the thumb is held, so the mark keeps the share it had as a slot: about 1/K of the next
+  read's heat whatever slot was kept. It is 0.063 at K = 16 and 0.008 at K = 128 for the slot by home, against half
+  unclamped.
+  - The write then darkens less and less of what is read as K grows.
+  - The browse goes on picking inner slots and stays at the floor.
+- **B3. The confound.** The floor (10⁻⁶ thumbs) is also where the paint's finest scale is. Run 1 cannot tell which of
+  the two holds the browse. Run 2 moves each in turn.
+
+**The arms.** K = 8, 16, 32, 64 and 128 (and 4 in arm A), the five streams of run 1, 2,000 acts from the start, the
+stream not changing, with and without the writes.
+- **A.** The page as it is: run 1 again.
+- **B.** The floor moved to 10⁻¹⁰, the paint unchanged.
+  - The clamp no longer acts at the paint's finest scale.
+  - The handover is run 1's arithmetic with that floor; nothing else changes.
+- **C.** The floor kept at 10⁻⁶, the paint carried down to 10⁻¹⁰.
+  - Its scales run from m = −20 to 12, each phase by run 1's rule.
+  - The 25 scales of A and B keep their phases.
+
+"At the bottom" means the thumb is at or below 10⁻⁶ after the act. In A and C that is at the floor.
+
+**Predictions.**
+- **W0.** Arm A gives run 1's counts exactly, in all 60 runs.
+- **W1.** In arm B without the writes, at least 90% of acts are at the bottom, at every K and in every stream. The dive
+  goes on past the old floor.
+- **W2.** In arm B with the writes, at every K from 16 to 128 and in every stream, the acts at the bottom are at most half
+  arm B's unwritten count. This is S3 again, without the clamp at the paint's finest scale.
+- **W3.** In arm C with the writes, K = 128 is at the bottom in more than half its unwritten count, in at least four
+  streams of five. Paint below the floor does not free it while the clamp stays.
+- **W4.** In arm B, at most 1% of acts in any run have a thumb so small beside the pivot that float blurs the slots:
+  H·E[2] < 10⁻⁹·|p|.
+
+**Kills.**
+- **KSF** W0 fails. Something broke; run 2 is void.
+- **KSG** W1 fails.
+- **KSH** W2 fails. The clamp is not the cause, or not the whole of it.
+- **KSI** W3 fails. The paint's finest scale, not the clamp, holds the browse.
+- **KSJ** W4 fails. Arm B is void; its floor must be raised.
+
+**Reported as measured, not predicted:**
+- the half-decades visited;
+- the share of acts clamped;
+- the newest mark's share of the next read's heat, over clamped acts against unclamped ones (the writer's measure,
+  (arctan b − arctan a)/π, taken by the script and never by the page).
