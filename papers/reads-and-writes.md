@@ -20,6 +20,9 @@ next read, as `browse-cycle.html` now does (Tom: "yes, write it into the paper")
 *19 December 2026, later still: §5 gains where the browse goes (LBR runs 1 to 5, TRV run 1): set by the stream, not by
 the cycle (Tom: "yes", to writing the qualifier into §5).*
 
+*19 December 2026, last: Part I says where the hypothesis stands (R1698; Tom: "proceed with your recommendation", then
+"yes" to bringing Part I in line): the opening's claim, §4's K and §5's world of cycles.*
+
 ---
 
 ## Opening
@@ -57,7 +60,10 @@ large body of work, the Gaussian's counterpart among the stable laws, and no Cau
 series' own (R1650). What the series adds is an assembly, searched for and not found stated: one definition, relation a
 and relation b, from which one structure follows for every pair, read whole and sized by no one, with things kept apart
 as the writes it leaves. That is a reading. Where a claim was checked, the run is named; where it is a reading, it is
-called one (R1530).
+called one (R1530). Sorted by what could show it false, every claim of the cycle checked so far is an identity of its
+construction or a reproduction: it stands as a complete π-free reformulation, adequate wherever it has been taken, that
+as stated predicts nothing of its own. It would predict something once its tick is tied to something it names or a
+thing's K is named before its data (§4, §5, §16; R1698).
 
 **How it is kept.** Rulings are tagged R-numbers in SPN (`papers/serial-parallel-nowhere.md`), with Tom's words; runs
 are three-letter codes with their plans in `plans/` and their scripts in `runs/`. This is an internal working document:
@@ -324,7 +330,10 @@ set second, as large as it needs to be (R1661).
 them: only when routes sharing no premise agree on one thing's K, from its parts (about √(πen/2) for n independent
 ones), its corner step (π/K) or its reach ((2K/π)²), step and reach tied (range about 4/w²). One route is a reading;
 disagreement shows where the stage stops. What they measure is the K set for that thing, not a fixed property, and what
-sets it, parts or mass, stays open (R1659).
+sets it, parts or mass, stays open (R1659). No thing's K has yet been named before its data: the two routes tried
+reproduced the play's own physics (shot noise, KMS) or parted on the apparatus (a wedge cavity, FPK), so K is inferred
+by logic for now. A K named in advance and met by two routes is one of the two ways the cycle could predict a number
+the classical account does not (R1698).
 
 **Things aggregate; how is not known.** Writes put together are larger things: their faces may cancel, as in a pull
 whose parts sum to no single direction (Part III), or give one collective face. How they aggregate is physics and open;
@@ -483,7 +492,9 @@ is the stream's: its play, not the read's. The cycle is not a search, and it is 
 
 **One cycle, not a world of cycles.** This is one read–write cycle, stated operationally. Whether the world is made of
 such cycles is a separate hypothesis (its handle TCK), not argued here. Time, where it enters, is counted in cycles,
-between acts, where the writes are (R1620).
+between acts, where the writes are (R1620). That hypothesis's handle is a tick, and it fixes none: measured orbits bound
+one below 3·10⁻⁷ of Mercury's period and a twentieth of a second in the double pulsar, and find no trace (TCK). Until
+the tick is tied to something the cycle names, the world of cycles is a reading, and no run is planned on it (R1698).
 
 ## 6. The two vantages
 

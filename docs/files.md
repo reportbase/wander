@@ -437,3 +437,7 @@ three ways on are offered for Tom to choose. SPN "Stock-take 3".
 as a complete π-free reformulation that predicts nothing of its own, in *Reads and Writes* §16 ("The hypothesis's own
 claims"), the physics paper §13.5 and the stock-take's "The ruling"; a standing rule in CLAUDE.md. No new run on the
 hypothesis until a claim commits to a number the classical account does not give.
+
+**Part I in line with R1698** (19 Dec 2026; Tom: "yes"). *Reads and Writes*' opening, §4 and §5 say where the hypothesis
+stands: a reformulation predicting nothing of its own, K named before no data, the tick bounded and fixed by nothing. SPN
+"Part I in line with R1698".
