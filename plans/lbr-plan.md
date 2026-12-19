@@ -178,3 +178,48 @@ visited (pivot inside, thumb at most 1/8 s).
 - **LBI** C3 fails. Even at a sample's floor the browse stays where it began.
 - **LBJ** C4 fails. The balance finds the loud places no better than chance.
 - **LBK** C5 fails.
+
+### Run 2 (19 Dec 2026)
+
+`node runs/lbr/lbr2.mjs` (run 1's script with the two changes, marked RUN 2) ran 176 browses of 2,000 acts in 7 s. Its
+output is `runs/lbr/run2.txt`, with every row in `run2.json`; the sha256 values are in `run2-sha256.txt`. **C0 and C1
+held. C2 (LBH), C3 (LBI), C4 (LBJ) and C5 (LBK) were killed.**
+
+| detector | K | acts at the floor, unwritten | written | pivot range (s) | windows visited | balance found | random found, median and 19th of 20 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| H1 | 16 | 1,994 | 1,929 | 0.82 | 1 | 0 | 0, 0 |
+| H1 | 32 | 1,996 | 1,953 | 0.74 | 1 | 0 | 0, 0 |
+| H1 | 64 | 1,994 | 1,945 | 0.87 | 2 | 0 | 0, 0 |
+| H1 | 128 | 1,997 | 1,912 | 0.72 | 1 | 0 | 0, 0 |
+| L1 | 16 | 1,992 | 1,986 | 1.72 | 1 | 0 | 0, 0 |
+| L1 | 32 | 1,996 | 1,960 | 37.44 | 1 | 0 | 0, 0 |
+| L1 | 64 | 1,992 | 1,925 | 1.30 | 1 | 0 | 0, 0 |
+| L1 | 128 | 1,995 | 1,961 | 2.12 | 1 | 0 | 0, 0 |
+
+- **C0 held.** With the shares held to 2⁻³⁰, the routes kept the same slot in every balance write: 64,000 writes with
+  ties now exact. Every quarter's span was at the level after its write to within 1.8·10⁻¹⁵, relative.
+- **C1 held.** Without the writes, 1,992 to 1,997 acts rest at one sample.
+- **C2 killed (LBH).** With the writes and the floor at one sample, the browse still rests there in 1,912 to 1,986 acts,
+  nowhere near half. The quarter frees the cycle on the page's stream but not on LIGO's.
+- **C3 killed (LBI).** The pivots range over 0.7 to 2.1 s, except L1 at K = 32 with 37 s. The browse stays where it
+  began.
+- **C4 and C5 killed (LBJ, LBK).** Nothing finds any of the ten loud places: neither the balance nor any random browse.
+
+**A look after the run, not a result.** The two streams differ in where their brightness lives.
+- **The page's stream** has the same amplitude at every scale from 10⁻⁶ to 10⁶ thumbs. A span's mean there varies as
+  much at a coarse scale as at a fine one, so zooming out can pay.
+- **Whitened LIGO power** is flat by construction: e is about independent sample to sample. A span of n samples has a
+  mean that varies only as 1/√n, while one sample's power varies by about its own size.
+- **So on LIGO** the balance, comparing halves whose near slots are one or two samples, is always drawn to the brighter
+  nearby sample. Coarse spans hold about the level. The quarter's mark, ±0.41 of a sample at the floor, darkens one
+  sample, and the next is as bright.
+- **The browse finds a sample's worth of brightness:** the scale where the paint varies most, which for white noise is
+  the finest. The ten loud places, 1/8 s windows 0.1 to 0.2 above the level, are about the noise's own extremes at that
+  scale, and nothing draws a read toward them.
+
+That reading is not shown here. It would predict that a paint with structure at coarse scales draws the browse out. Two
+candidates:
+- LIGO's unwhitened power, dominated by low frequencies;
+- a segment holding a loud event, such as GW150914.
+
+A run 3 would have its own predictions.
