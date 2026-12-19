@@ -10470,6 +10470,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     grain, a floor of its own.
   - **B3 and B4 killed.** Nothing found the ten loud places. A run 2 would set the floor at one sample, with a tie
     rule.
+- **KSC run 5 planned** (19 Dec 2026; Tom, offered a rerun of runs 1 to 3 with no arctangent after R1697: "yes"; `plans/ksc-plan.md` "Run 5 plan"). Runs 1 to 3 carried again act by act with every transcendental call disabled: run 1's whole-turn slots as the whole line's K equal-heat slots, read by the handover on pairs, (x, y) ↦ (2xy, y² − x²), the kept frame an integer with whole turns counted, its middle by inverse handovers; the fixed thumb on the const, smooth and rough plays; the gears; and float64. Predictions V1 to V8, every error as (p, σ), worked out first by `slopes.py`'s shortcut; the arctangent only afterwards as the writer's check against the radians recorded.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
