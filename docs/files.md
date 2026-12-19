@@ -1,3 +1,18 @@
+*The cycle closed on `browse-cycle.html` (19 Dec 2026, Tom: "yes, close the cycle on the page", after "does the read read the previous write").* The page already laid each read on the last write (the kept slot's middle the pivot, the old pivot the picked point, on a corner). What it lacked was the write reaching the stream: the next read held the stream as if nothing had been written.
+
+Now each write is written into the stream (`#written`, on by default; `?written=0` turns it off). The write takes the paint in the span it kept: a mark {a, b, v} takes v, the span's mean when it was kept, off every moment of the span, so the stream there is left at its level (checked: the kept span's mean after the write is within 4.4·10⁻¹⁶ of 0). The marks are the paint's (`marks`, read only by `paintMean`), not a ledger. The stream grows back, each mark fading by e^(−1/40) an act (`GROW`, `growBack`, the play's). A new line of the use-check (`__uses.ledger`) checks on their text that the read and the write's two routes name neither the record nor the marks: 0 times. The read holds the stream, and the stream carries the writes (R1607).
+
+"The stream changes" is now off by default (`?change=1`), so what moves the browse is the cycle itself. Measured with the stream not changing, over 2,000 acts:
+
+| | Acts at rest at the finest grain |
+| --- | --- |
+| K = 16, the writes not written | 1,989 |
+| K = 16, the writes written | 462 (thumbs over fifteen half-decades) |
+| K = 32, the writes written | 631 |
+| K = 4, the writes written | 1,970 |
+
+At K = 4 writing frees nothing: its two far slots reach the horizon and hold the stream's level, so with the near paint taken every pan is level. The two routes kept the same slot in all 8,000 writes, and no page errors were raised. The rose marks under the frame's trace are the writes the stream still carries. `demos.html`'s card and its try links follow.
+
 *UNQ, only the Cauchy keeps the routes together (19 Dec 2026, Tom: "yes, plan and run the uniqueness proof").* `plans/unq-plan.md`, with two runs in `runs/unq/` (`unq.py`, `unq2.py`; they need sympy and mpmath). This is HOV's converse.
 
 - **The address.** The handover's address (the binary number spelled by the signs of s, h(s), h(h(s)), and so on) is the Cauchy's heat fraction, defined by signs alone.
