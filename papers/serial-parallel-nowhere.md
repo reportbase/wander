@@ -10454,6 +10454,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (π/2)(1 + N²), landing on R1659. All classical; the reading as a calibration is the series' and was not searched for;
   no number the classical account lacks. Four references added (Jaynes 1963, Sanov 1957, Iwasawa 1949, Cover and Thomas
   2006), given from memory and not looked up. Checks in scratch, no script kept; `npm test` not run.
+- **What is forced of K** (19 Dec 2026; Tom: "I think all those are good, but I'm also thinking what this means for
+  number theory, K may be forced, as discrete things can't interface with continuous things, they must do something to
+  throttle the continuous flow, but it need not flow. this creates the interesting possibility for novel number theory
+  ideas."; `plans/calibrated-capacity.md` §5, a working note, no run, R1698). A first working of "K may be forced". Not
+  forced: which K a read has (R1661). Forced, by the composition alone: a throttle is a whole number (a map of the
+  sweep that respects the composition is the K-fold, K whole; under adding and scaling any factor will do), and the
+  whole numbers with their sum and product are the throttles ([K] ⊕ [L] = [K + L], [K] after [L] = [KL]; 33,744 cases
+  in pairs, no failure); the least that throttles is 2. Laying K slots exactly costs φ(K), the degree of the edges (K =
+  2 to 13 by least polynomial): only K = 2 in fractions; one square root lays 3, 4 or 6; square roots alone lay K when
+  φ(K) is a power of 2 (not 7, 9, 11, 13); the most slots for a cost of 1, 2, 4, 8, 16, 32 are 2, 6, 12, 30, 60, 120.
+  "It need not flow": no whole K finishes a fraction (Niven), so what a count names exactly and what a capacity lays
+  exactly meet only at home, the corner and the horizon; the address of 1/2 to 100,000 digits (49,957 ones, longest run
+  15, leans under the sampling bias at K = 2 to 256) is not told from an even paint, its evenness without end a
+  classical open question. *Reads and Writes* §3 gains "What the composition forces of K"; three references added
+  (Gauss 1801, Lehmer 1933, Wantzel 1837) and Baker 1966 cited in the note, all from memory and not looked up. All
+  classical; the reading (whole numbers as throttles, φ(K) as a calibration's cost) is the series' and was not searched
+  for; no new result claimed. Checks in scratch, no script kept; `npm test` not run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
