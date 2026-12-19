@@ -177,3 +177,30 @@ bounded error, but only by carrying a thumb that grows a bit a step, a link that
 between pivots is a write). So the information moves: from the exact record (15 bits a step) or the count (29 bits, N's)
 into a thumb (1 bit a step, converging). A gear with a floor would cap the thumb and bring linear drift back at the
 floor's residual; not tested. Nor is a step that varies, where a geared thumb must track and a fixed one may cancel.
+
+## Run 2 record
+
+**Run 2 (19 December 2026; Tom: "yes, run ksc run 2"): nothing killed.** `runs/ksc/ksc2.py` (sha256 433e9541…), output
+`runs/ksc/run2.txt` (sha256 582241bc…); 4 min 50 s.
+
+- **Z1 held, 20/20.** With a thumb at the step's scale every K keeps a nonzero turn (K = 2 keeps −0.00647 a step against
+  Ω₁ = −0.01333; slot 0, u_mid = √2 − 1), and the cycle run step by step equals N times that turn to 10⁻³⁰ at N = 10, 100,
+  1,000. The constancy is by construction (the leftover relative to the pivot is α every step); what the run checks is that
+  the slot read and the kept middle do not drift.
+- **Z2 held, 20/20.** Every error at N = 1,000 is the predicted value to 3 figures, and below run 1's at every K: 6.86 rad
+  at K = 2 (run 1 13.33), 0.0192 at 128 (13.33), 1.74·10⁻⁴ at 16,384 (0.0914), 7.90·10⁻⁶ at 2²⁰ (0.00154). The errors do
+  not fall steadily with K (0.831 at 16 above 0.508 at 8; 4.73·10⁻⁴ at 32,768 above 1.74·10⁻⁴ at 16,384): where u₁ falls
+  in its slot decides. Calls: 20,000 arctangents and 20,000 tangents, one each a step.
+- **Z3 held.** The gear's signed error (|kept| − N|Ω₁|) is +0.0022937681 at N = 1, −0.0051676908 at N = 10 (both within
+  the 6 figures they were predicted to; the kill's 10⁻¹² applied to the 13-figure value), and −0.0051797408135875 at
+  N = 60, 1,000 and 10,000, within 10⁻¹² of the prediction; E(1,000) and E(10,000) differ by 2·10⁻³⁶, and the widest spread
+  over N = 60 to 10,000 is 5.5·10⁻²¹. The drift stops.
+- **Z4 held.** The thumb's denominator is 2^(n + 6) at every step to 10,000 (1,006 bits at N = 1,000), and no thumb ever
+  equals |s₁|. Calls in the gear: none; each read a comparison of two fractions, each write a halving.
+
+**Not predicted.** The frame kept in fractions as the product of the pairs (1 − iH_n)² agrees with the summed kept steps to
+7.5·10⁻³⁹ rad, but its pair's denominator is 1,013,001 bits at N = 1,000: each step multiplies in a thumb of n + 6 bits, so
+the exact frame grows as n², sixty-six times the exact record's 15,288 bits. The plan's Z4 counted only the thumb. What the
+gear makes cheap is the thumb (1 bit a step) and the bounded error; a frame kept exactly under a learning thumb is the
+dearest record of all. Kept as the turn's size alone (the summed steps), or rounded to a fixed width, it would be cheap and
+the bounded error would then rest on that rounding: not tested.

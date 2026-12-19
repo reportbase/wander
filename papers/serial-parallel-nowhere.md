@@ -10250,6 +10250,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 
   All three are stated in shares, with no angle. The doubling's digits and the invariant law are marked classical, and
   the finite-K criterion and band as the series' own, not searched for. A dated line was added to the status.
+- **KSC run 2** (19 Dec 2026; Tom: "yes, run ksc run 2"): `runs/ksc/ksc2.py`, `run2.txt`; nothing killed. Z1 held 20/20
+  (a thumb at the step's scale keeps a turn at every K, no dead band); Z2 held 20/20 (each error at N = 1,000 as predicted
+  to 3 figures, below run 1's at every K, still linear in N); Z3 held (the geared K = 2 cycle's error stops at
+  −0.0051797408136 rad from N = 60 to 10,000; the N = 1 and 10 values checked to the 6 figures they were given in, the
+  kill's 10⁻¹² read as the 13-figure value's); Z4 held (thumb denominator 2^(n + 6), no tie; no call in the gear). Not
+  predicted: the frame kept in fractions under the learning thumb is 1,013,001 bits at N = 1,000 (n² growth), against the
+  exact record's 15,288; Z4 had counted only the thumb. Reading: where the slots are laid matters as much as how many
+  (R1661); a learning thumb is a carried link and so a record (R1639), and the information moves into it.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

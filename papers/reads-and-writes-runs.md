@@ -1,9 +1,9 @@
 
 
 
-## 78. Thomas's step kept in K slots (KSC run 1)
+## 78. Thomas's step kept in K slots (KSC runs 1 and 2)
 
-`plans/ksc-plan.md`, `runs/ksc/ksc.py` (`run1.txt`); SPN "KSC run 1". mpmath at 40 digits for the slot write (its middles
+`plans/ksc-plan.md`, `runs/ksc/ksc.py` (`run1.txt`), `ksc2.py` (`run2.txt`); SPN "KSC run 1", "KSC run 2". mpmath at 40 digits for the slot write (its middles
 and edges pay π), fractions for the record and the count. Predictions K1 to K5 written first and merged before any script.
 
 - Run 1 (19 Dec 2026, Tom: "yes, run ksc"): **nothing killed.** THP's cycle (a = ½, t = 1/100, 1,000 steps) kept in one of
@@ -12,6 +12,12 @@ and edges pay π), fractions for the record and the count. Predictions K1 to K5 
   error is N·|Ω₁ − n_K w|, linear in N (11.21 rad at K = 256, 0.0045 at 2¹⁶, 0.0015 at 2²⁰). The count (N and the step pair,
   29 bits) gives the exact α^N; the record held 15,288 bits. The first K to move is 256, 2,048, 8,192 at a = ½, ¼, 1/10.
   Not predicted: the error plateaus where |Ω₁|/2π's binary digits are 0; the slot write keeps log₂ K digits of the step.
+- Run 2 (19 Dec 2026, Tom: "yes, run ksc run 2"): **nothing killed** (`ksc2.py`, `run2.txt`). The read laid about the
+  kept frame in the step's facing, thumb at the step's scale. Fixed thumb H = 1/128, K = 2 to 2²⁰: no dead band at any K,
+  each error at N = 1,000 as predicted to 3 figures and below run 1's at every K (6.86 rad at K = 2, 0.0192 at 128,
+  7.9·10⁻⁶ at 2²⁰), still linear in N. Geared thumb, K = 2, one bit a step and no call: the error stops at
+  −0.0051797408136 rad from N = 60 to 10,000 (spread 5.5·10⁻²¹); the thumb's denominator 2^(n + 6), 1,006 bits at
+  N = 1,000. Not predicted: the frame kept in fractions under the learning thumb is 1,013,001 bits at N = 1,000, growing as n².
 
 ## 77. Thomas's ½ by the two routes (THP runs 1 and 2)
 
