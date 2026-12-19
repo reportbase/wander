@@ -10545,6 +10545,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **D6 killed (LBT):** from 0.5 s away, the balance found the event in 8 of 16 browses, all of them H1's, tying the
     random seeds' 19th of 20. The event does not stand out in L1's whitened full-band power (its window ranks 306th),
     and H1 also finds it from 4 s before the merger.
+- **KSC run 7** (19 Dec 2026; Tom: "yes"): `runs/ksc/ksc7.py`, `run7.txt`; nothing killed (Q1 to Q5, 15/15). A step drawn at random, 40 test seeds a play, exact, no call. IID: gears keep the median, lower medians −0.595, −0.590, −0.557 against the theory's −0.55 (R1605); walk: −0.0063 to −0.0094; fixed K = 2²⁰ about 10⁻⁶ on both; halving off on both. Memory in the write pays only where the play has memory; a memoryless play is kept by capacity in the read (R1628).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
