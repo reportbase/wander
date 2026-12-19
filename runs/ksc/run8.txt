@@ -1,0 +1,90 @@
+KSC run 8: the rough play zoomed by z; one-bit gears in fractions; leftover in mpmath at 256 bits, no arctangent
+
+Z6: transcendental call while the cycles ran: none; square roots 0; ties 0
+  Z6 held: no call, no root, no tie
+
+reopen
+  Z1 held: z = 2^-12: (p, sigma/z) = (+0, 2.666187109), predicted (+0, 2.66618711); relative gap 4.34e-10
+  Z4 held: z = 2^-12: thumb 204 bits at act 1,000 (predicted 204); float64 gear's bits the same 823/1000 (predicted 823)
+  Z1 held: z = 2^-8: (p, sigma/z) = (+0, 2.666283146), predicted (+0, 2.66628315); relative gap 1.58e-9
+  Z4 held: z = 2^-8: thumb 200 bits at act 1,000 (predicted 200); float64 gear's bits the same 835/1000 (predicted 835)
+  Z1 held: z = 2^-4: (p, sigma/z) = (+0, 2.691141801), predicted (+0, 2.6911418); relative gap 2.08e-10
+  Z4 held: z = 2^-4: thumb 202 bits at act 1,000 (predicted 202); float64 gear's bits the same 844/1000 (predicted 844)
+  Z1 held: z = 2^0: (p, sigma/z) = (+1, -0.5148474132), predicted (+1, -0.514847413); relative gap 4.24e-10
+  Z4 held: z = 2^0: thumb 202 bits at act 1,000 (predicted 202); float64 gear's bits the same 803/1000 (predicted 803)
+
+floor24
+  Z2 held: z = 2^-12: (p, sigma/z) = (+0, 0.04975494342), predicted (+0, 0.0497549434); relative gap 4.09e-10
+  Z4 held: z = 2^-12: thumb 24 bits at act 1,000 (predicted 24); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z2 held: z = 2^-8: (p, sigma/z) = (+0, 0.1041525322), predicted (+0, 0.104152532); relative gap 1.66e-9
+  Z4 held: z = 2^-8: thumb 22 bits at act 1,000 (predicted 22); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z2 held: z = 2^-4: (p, sigma/z) = (+0, 0.1207439832), predicted (+0, 0.120743983); relative gap 1.63e-9
+  Z4 held: z = 2^-4: thumb 25 bits at act 1,000 (predicted 25); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z2 held: z = 2^0: (p, sigma/z) = (+0, 0.2089885246), predicted (+0, 0.208988525); relative gap 2.0e-9
+  Z4 held: z = 2^0: thumb 20 bits at act 1,000 (predicted 20); float64 gear's bits the same 1000/1000 (predicted 1000)
+
+floor18
+  Z2 held: z = 2^-12: (p, sigma/z) = (+0, 3.698437589), predicted (+0, 3.69843759); relative gap 2.38e-10
+  Z4 held: z = 2^-12: thumb 19 bits at act 1,000 (predicted 19); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z2 held: z = 2^-8: (p, sigma/z) = (+0, -0.0466806039), predicted (+0, -0.0466806039); relative gap 9.48e-11
+  Z4 held: z = 2^-8: thumb 19 bits at act 1,000 (predicted 19); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z2 held: z = 2^-4: (p, sigma/z) = (+0, 0.04755781967), predicted (+0, 0.0475578197); relative gap 6.77e-10
+  Z4 held: z = 2^-4: thumb 18 bits at act 1,000 (predicted 18); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z2 held: z = 2^0: (p, sigma/z) = (+0, 0.08984054249), predicted (+0, 0.0898405425); relative gap 1.41e-10
+  Z4 held: z = 2^0: thumb 19 bits at act 1,000 (predicted 19); float64 gear's bits the same 1000/1000 (predicted 1000)
+
+rel17
+  Z1 held: z = 2^-12: (p, sigma/z) = (+0, 0.04874052772), predicted (+0, 0.0487405277); relative gap 4.86e-10
+  Z4 held: z = 2^-12: thumb 5755 bits at act 1,000 (predicted 5755); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z1 held: z = 2^-8: (p, sigma/z) = (+0, 0.04874052774), predicted (+0, 0.0487405277); relative gap 8.18e-10
+  Z4 held: z = 2^-8: thumb 5853 bits at act 1,000 (predicted 5853); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z1 held: z = 2^-4: (p, sigma/z) = (+0, 0.04874068246), predicted (+0, 0.0487406825); relative gap 8.29e-10
+  Z4 held: z = 2^-4: thumb 5951 bits at act 1,000 (predicted 5951); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z1 held: z = 2^0: (p, sigma/z) = (+0, 0.04878048091), predicted (+0, 0.0487804809); relative gap 2.13e-10
+  Z4 held: z = 2^0: thumb 6049 bits at act 1,000 (predicted 6049); float64 gear's bits the same 1000/1000 (predicted 1000)
+
+rel11
+  Z1 held: z = 2^-12: (p, sigma/z) = (+0, -0.02904400572), predicted (+0, -0.0290440057); relative gap 7.76e-10
+  Z4 held: z = 2^-12: thumb 6217 bits at act 1,000 (predicted 6217); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z1 held: z = 2^-8: (p, sigma/z) = (+0, -0.02904636885), predicted (+0, -0.0290463689); relative gap 1.65e-9
+  Z4 held: z = 2^-8: thumb 6279 bits at act 1,000 (predicted 6279); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z1 held: z = 2^-4: (p, sigma/z) = (+0, -0.02904875495), predicted (+0, -0.0290487549); relative gap 1.58e-9
+  Z4 held: z = 2^-4: thumb 6341 bits at act 1,000 (predicted 6341); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z1 held: z = 2^0: (p, sigma/z) = (+0, -0.02905702319), predicted (+0, -0.0290570232); relative gap 4.13e-10
+  Z4 held: z = 2^0: thumb 6403 bits at act 1,000 (predicted 6403); float64 gear's bits the same 1000/1000 (predicted 1000)
+
+log11
+  Z3 held: z = 2^-12: (p, sigma/z) = (+0, 0.0304121516), predicted (+0, 0.0304121516); relative gap 1.15e-11
+  Z4 held: z = 2^-12: thumb 174 bits at act 1,000 (predicted 174); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z3 held: z = 2^-8: (p, sigma/z) = (+0, 0.07845792775), predicted (+0, 0.0784579277); relative gap 6.13e-10
+  Z4 held: z = 2^-8: thumb 183 bits at act 1,000 (predicted 183); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z3 held: z = 2^-4: (p, sigma/z) = (+0, 0.07845855645), predicted (+0, 0.0784585565); relative gap 6.23e-10
+  Z4 held: z = 2^-4: thumb 183 bits at act 1,000 (predicted 183); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z3 held: z = 2^0: (p, sigma/z) = (+0, 0.03084033582), predicted (+0, 0.0308403358); relative gap 5.94e-10
+  Z4 held: z = 2^0: thumb 191 bits at act 1,000 (predicted 191); float64 gear's bits the same 1000/1000 (predicted 1000)
+
+log7
+  Z3 held: z = 2^-12: (p, sigma/z) = (+0, -4.637004718e-5), predicted (+0, -4.63700472e-5); relative gap 4.73e-10
+  Z4 held: z = 2^-12: thumb 84 bits at act 1,000 (predicted 84); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z3 held: z = 2^-8: (p, sigma/z) = (+0, -0.001646661751), predicted (+0, -0.00164666175); relative gap 4.97e-10
+  Z4 held: z = 2^-8: thumb 86 bits at act 1,000 (predicted 86); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z3 held: z = 2^-4: (p, sigma/z) = (+0, -0.001646654042), predicted (+0, -0.00164665404); relative gap 1.35e-9
+  Z4 held: z = 2^-4: thumb 86 bits at act 1,000 (predicted 86); float64 gear's bits the same 1000/1000 (predicted 1000)
+  Z3 held: z = 2^0: (p, sigma/z) = (+0, -0.006641031505), predicted (+0, -0.0066410315); relative gap 7.26e-10
+  Z4 held: z = 2^0: thumb 80 bits at act 1,000 (predicted 80); float64 gear's bits the same 1000/1000 (predicted 1000)
+
+Z5: the whole run at z = 1 against pred8.txt and run 6 (V7)
+  Z5 held: reopen: (+1, -0.5174929229); pred8 (+1, -0.517492923); run 6 (+1, -0.51749292)
+  Z5 held: floor24: (+0, 0.2068094891); pred8 (+0, 0.206809489); run 6 (+0, 0.20680949)
+
+The reading, by the writer after the run (not killed on): spread of sigma/z over the four zooms, and over the three
+zoomed-in ones (2^-12, 2^-8, 2^-4), as (largest - least) / |least in size|
+    reopen: all four 6.23; zoomed in 0.00936; p [0, 0, 0, 1]
+   floor24: all four 3.2; zoomed in 1.43; p [0, 0, 0, 0]
+   floor18: all four 80.2; zoomed in 80.2; p [0, 0, 0, 0]
+     rel17: all four 0.00082; zoomed in 3.17e-6; p [0, 0, 0, 0]
+     rel11: all four 0.000448; zoomed in 0.000164; p [0, 0, 0, 0]
+     log11: all four 1.58; zoomed in 1.58; p [0, 0, 0, 0]
+      log7: all four 142.0; zoomed in 34.5; p [0, 0, 0, 0]
+
+Verdicts: Z6 held (1/1); Z1 held (12/12); Z4 held (28/28); Z2 held (8/8); Z3 held (8/8); Z5 held (2/2)
