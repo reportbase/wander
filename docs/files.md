@@ -192,3 +192,9 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 - **THP run 1** (19 Dec 2026, Tom: "yes"): `runs/thp/thp.py` (the single vantage's route in an evidence block checked for
   roots and calls, the double vantage's in mpmath), output `runs/thp/run1.txt`; `thp-diag.py` and `run1-diag.txt` the
   diagnosis of P4's kill, written after it. Plan, runs file §77, *Reads and Writes* (Three loops), SPN "THP run 1".
+
+- **THP run 2 planned** (19 Dec 2026, Tom: "yes"): `plans/thp-plan.md`, Q1 to Q4 below run 1's record: P4's series with a
+  band scaled to the next term, at fresh speeds and steps, and the t⁶ term new. SPN "THP run 2 planned".
+
+- **THP run 2** (19 Dec 2026, Tom: "yes"): `runs/thp/thp2.py`, output `runs/thp/run2.txt`, nothing killed: P4's series with
+  the band scaled to the next term, c₆ new. Plan, runs file §77, *Reads and Writes* (Three loops), SPN "THP run 2".

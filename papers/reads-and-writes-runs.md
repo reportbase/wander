@@ -1,7 +1,7 @@
 
 
 
-## 77. Thomas's ½ by the two routes (THP run 1)
+## 77. Thomas's ½ by the two routes (THP runs 1 and 2)
 
 `plans/thp-plan.md`, `runs/thp/thp.py` (`run1.txt`), `thp-diag.py` (`run1-diag.txt`, written after the run); SPN "THP run
 1". Fractions for the single vantage's route, mpmath at 60 digits for the double vantage's and the referee. Predictions P1
@@ -13,6 +13,10 @@ to P6 written first and merged before any script.
   The angle ratio's t² term, −γ(1 + γ)/3, is right (the gap falls 100-fold per tenfold t), but at a = 4/5 and 9/10 the next
   term passed the fixed 10⁻⁶ band. The cycle of 1,000 frame steps keeps α^N exactly at 12.55 bits a step; float pairs (no
   call) and float angles (five calls a step) both end within 2·10⁻¹⁴ rad of Ω₁₀₀₀ = −13.33.
+- Run 2 (19 Dec 2026, Tom: "yes"; `thp2.py`, `run2.txt`): **nothing killed.** P4's series again with the band scaled to the
+  next term, at speeds and steps not used in run 1 (γ to 99.5): the t² term c₂ = −γ(γ + 1)/3 and the t⁴ term
+  c₄ = γ(γ + 1)(9γ² + 4)/45 each within half their band (10/10), the new t⁶ term c₆ = −γ(γ + 1)(135γ⁴ + 72γ² + 44)/945
+  within 7.7·10⁻⁷ relative (5/5); the slope route's (1 − γ)/(1 + γt²) exact at the fresh inputs. Run 1's kill was the band's.
 
 ## 76. The tick on a write that keeps (ZNO runs 1 and 2)
 

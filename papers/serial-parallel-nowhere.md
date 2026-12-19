@@ -10174,6 +10174,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     - the Cauchy's uniqueness under ½(x − 1/x) (Chin, Jung and Markowsky 2019, Lemma 6; Umeno 1998; Aaronson 1978);
     - BIT's laid edges.
   - Papers not touched.
+- **THP run 2 planned** (19 Dec 2026; Tom, asked "Shall I plan THP run 2 with a band scaled to the next term?": "yes"):
+  `plans/thp-plan.md`, Q1 to Q4 written before any script. P4 again with the band 2|c₄|t², the t⁴ term c₄ = γ(γ + 1)(9γ² +
+  4)/45 and the new t⁶ term c₆ = −γ(γ + 1)(135γ⁴ + 72γ² + 44)/945 at speeds and steps not used before (γ to 99.5); c₄ was
+  derived after run 1's diagnosis had measured it, and is said so. Run 1's kill stands.
+- **THP run 2** (19 Dec 2026; Tom: "yes"): `runs/thp/thp2.py`, `run2.txt`; nothing killed. Q1 to Q3 held at speeds and
+  steps not used in run 1 (a = 1/20 to 99/100, γ to 99.5; t = 10⁻⁴, 10⁻⁵): with the band scaled to the next term, c₂ and c₄
+  each within half their band (10/10), the new c₆ within 7.7·10⁻⁷ relative (5/5); Q4, the slope route's identity, exact.
+  Run 1's P4 kill stands, and is now shown to be the band's: the angle route's departure from the slope route's single
+  rational function is the arctangents' series, its terms growing as γ^(k+1)·t^(2k).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
