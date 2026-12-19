@@ -10304,6 +10304,25 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   wings and the confidence interval are the authors' own remark, the statement in slopes the series'. Recorded in the
   plan's Runs, the runs file §82 and *Reads and Writes* §15 ("The handover's route, measured", with six references).
   `npm test` not run.
+- **SFT plan written** (19 Dec 2026; Tom: "what's next", then "yes" to looking for a measured spread of estimates and
+  planning the median test; `plans/sft-plan.md`; no new rule). The code was checked free. HND left its second half
+  unmeasured (one read a digit: the leftover's median falls as 1/L, its mean square stays at 1). Six e-prints were read
+  as text for a measured spread of repeated estimates with one read a digit; none draws one (Higgins et al. 2009,
+  Danilin et al. 2018, Bonato et al. 2016, Córcoles et al. 2021 draw deviations, single runs, or averages of several
+  reads a digit), so the median, the 90% point and the tail stay unmeasured and the plan says so first. What was found
+  is narrower: Martín-López et al. 2012 (arXiv 1111.4147), the order 3 of 4 modulo 21 found to two bits by one control
+  photon used twice, the pivot moved by the digit kept (the semiclassical Fourier transform of Griffiths and Niu, the
+  nearer name for what HND called Kitaev's), then the pivot set wrong on purpose at sixteen places. Worked out
+  beforehand, X1 to X5: at L = 4 with the paint a third of a turn the slots are kept in 1/16, 3(2 + √3)/16, 3/16, 3(2 −
+  √3)/16, the product of the heats along the orbit 2 − √3, 1/√3, √3, and mixed over the three paints 3/8, 1/4, 1/8,
+  1/4, the paper's ideal; the first digit is even; with the pivot off by a half-slope f the four shares are (1/2)/(1 +
+  f²), 1/4, (1/2)f²/(1 + f²), 1/4, the heat where the pair arrives whole and the corner where it does not; a slot is
+  kept in 1/(1 + f²) of the records. Measured, M1 to M5, on the paper's Fig. 3, against bands from simulated whole
+  samples (R1668; `runs/sft/bands.py`, run before the plan, `bands.txt`), the size taken from the figure's own bars.
+  Declared: the TeX read, so panels a and b are not blind to the stated fidelities; the stated 91.6% on panels c and d
+  is further from the ideal than counting leaves, so the contrast is the play's and the levels are reported, and the
+  shape, the flat lines and the complement are judged against counting alone and may be killed by it; no figure opened.
+  Monz et al. 2016 (15 factored to three digits, paints on edges) is reported and not judged.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
