@@ -1,0 +1,4 @@
+H1: sha256 1de4aa92ace306652da8c9d2143f37fd0a8142df9a37e5722705858b09ebbe45 (as FWD run 2); 2080768 samples, T = 508.000 s; paint sha256 42cf02ab2d20660d6365db0217b23f28a034610dfbcaeec1cd717896ce97cc15
+H1: the full scan's ten loud places (1/8-s windows of 4064): 80.750 s (0.2), 15.625 s (0.2), 320.000 s (0.2), 70.125 s (0.2), 98.625 s (0.2), 495.500 s (0.2), 375.625 s (0.2), 319.875 s (0.2), 30.125 s (0.1), 423.750 s (0.1); median window -0.002
+L1: sha256 80c78cc647010480fea23b078f68b8b9cad945f477f783dfa481200c6fe435dc (as FWD run 2); 2080768 samples, T = 508.000 s; paint sha256 8d69c728f4276c8dddc466938e7b08325dbc5e752916deb468fda9d3a4ecda58
+L1: the full scan's ten loud places (1/8-s windows of 4064): 0.375 s (0.2), 409.250 s (0.2), 39.750 s (0.2), 409.375 s (0.2), 409.750 s (0.2), 409.875 s (0.2), 378.875 s (0.2), 223.125 s (0.2), 242.375 s (0.2), 284.500 s (0.2); median window -0.004

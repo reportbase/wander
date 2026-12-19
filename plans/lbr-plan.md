@@ -82,3 +82,57 @@ For each K and detector:
 - the spans read.
 
 ## Runs
+
+### Run 1 (19 Dec 2026)
+
+`python3 -I runs/lbr/prep.py` (output `runs/lbr/prep.txt`) checked both strains' sha256 against FWD run 2, and they
+matched. It made the paint and its running sum, and the full scan's ten loud places. `node runs/lbr/lbr.mjs` (output
+`runs/lbr/run1.txt`, rows in `run1.json`, sha256 values in `run1-sha256.txt`) ran 176 browses of 2,000 acts in 7 s.
+
+**Verdict: B0 was killed (LBA), so the run is void as planned. B3 (LBD) and B4 (LBE) were killed too; B1 and B2
+held.** Because B0 fell, none of B1 to B4 counts as evidence. They are recorded as they fell, with what a look after the
+run found.
+
+| detector | K | acts at the floor, unwritten | written | balance found | random found, median and 19th of 20 |
+| --- | --- | --- | --- | --- | --- |
+| H1 | 16 | 1,989 | 133 | 0 | 0, 0 |
+| H1 | 32 | 1,992 | 80 | 0 | 0, 0 |
+| H1 | 64 | 1,991 | 103 | 0 | 0, 0 |
+| H1 | 128 | 1,993 | 94 | 0 | 0, 0 |
+| L1 | 16 | 1,988 | 163 | 0 | 0, 0 |
+| L1 | 32 | 1,991 | 70 | 0 | 0, 0 |
+| L1 | 64 | 1,988 | 84 | 0 | 0, 0 |
+| L1 | 128 | 1,991 | 88 | 0 | 0, 0 |
+
+The full scan read 2,080,768 samples a detector. The balance read 32,000 to 256,000 spans.
+
+The loud places are mild. In this segment the full scan's ten loudest 1/8-s windows stand 0.1 to 0.2 above the record's
+mean power, against a median window near 0. H1 has no loud transient. L1's best four lie together at 409.25 to 409.9 s.
+
+- **B0 killed (LBA): the routes parted once in 352,000 writes.** It was L1, K = 32, without the writes, act 10, with the
+  thumb at 1.3·10⁻⁶ s, inside one sample. A look after the run found why:
+  - inside a sample the paint is flat, so every finite slot holds the same mean (2.3411166524…);
+  - the slots differ only in the running sum's rounding, about 10⁻¹⁰, and lie as a palindrome either side of home;
+  - route A's root compared the halves as 35.116749786786 against 35.116749786786**01**, a tie broken by the last digit;
+    route B, summing in another order, went the other way.
+
+  HOV's guarantee is for exact arithmetic on a paint with no ties. On sampled data an exact tie is common below one
+  sample, and float breaks it differently on the two routes. The guarantee is not contradicted. A run 2 must name a
+  rule for ties.
+- **B2 held, but hollow.** The written browse is at the floor in only 70 to 163 acts. But a look after the run (H1, K =
+  16 and 128) found it never left the record's middle: every pivot was within 0.1 s of 254.7 s, and the thumb's
+  quartiles were 10⁻⁵·⁴ to 10⁻⁴·⁴ s, below one sample (2.4·10⁻⁴ s).
+  - It moves, but only within a sample or two, where the paint is flat and the only structure is its own marks and
+    float rounding.
+  - On sampled data a sample is the stream's finest grain, as the page's 10⁻⁶ thumb is its: below it the paint has
+    nothing to read.
+  - The bright-seeking dive found the start's brightest sample and stayed there.
+- **B3 and B4 killed.** Neither the balance nor any random browse found any of the ten loud places. The browse never
+  reached them; it stayed inside a sample at the start.
+
+**For a run 2, with its own predictions:**
+- the floor set at one sample, not 10⁻⁶ s;
+- a tie rule both routes share, such as a slot that holds exactly what its neighbour holds keeps the side nearer home;
+- the found count measured once the browse can travel.
+
+Whether a floor at one sample frees the browse on real paint is open.
