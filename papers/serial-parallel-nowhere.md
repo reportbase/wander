@@ -10207,6 +10207,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the slot moves n_K = round(Ω₁K/2π) a step; a dead band below K* = π/|Ω₁| = 235.7 where the frame never turns; linear
   drift above it; the count exact in 36 bits; the K Thomas's step demands growing as 1/(β²t). A test of what the cycle's
   write keeps (R1696); quantization's behaviour classical.
+- **KSC run 1** (19 Dec 2026; Tom: "yes, run ksc"): `runs/ksc/ksc.py`, `run1.txt`; nothing killed. K1 to K5 held: the
+  K-slot cycle moves n_K = round(Ω₁K/2π) slots a step (K = 2 to 2²⁰); a dead band to K = 128 where the frame is kept at 0;
+  linear drift above (11.21 rad at K = 256, 0.0015 at 2²⁰, N = 1,000); the count exact in 29 bits (the plan said 36,
+  miscounting the pair), the record 15,288; the first moving K 256, 2,048, 8,192 at a = ½, ¼, 1/10. Unpredicted: the
+  error plateaus at the zero digits of |Ω₁|/2π in binary; a slot write keeps log₂ K digits of the step. Home was set at a
+  slot's middle before the run (the plan had not fixed it).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

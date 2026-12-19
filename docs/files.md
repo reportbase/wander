@@ -206,3 +206,6 @@ Edited: the physics paper (§9 retitled "Two detectors, one ratio", plus §2, th
 
 - **KSC planned** (19 Dec 2026, Tom: "yes, plan the K-slot Thomas cycle"): `plans/ksc-plan.md`, THP's cycle kept in K
   slots against the exact record, floats and the count; K1 to K5 and kills written first; no `runs/ksc/` yet. SPN "KSC planned".
+
+- **KSC run 1** (19 Dec 2026, Tom: "yes, run ksc"): `runs/ksc/ksc.py`, output `runs/ksc/run1.txt`, nothing killed. Plan,
+  runs file §78, *Reads and Writes* (Three loops), SPN "KSC run 1".

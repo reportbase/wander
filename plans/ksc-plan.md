@@ -90,3 +90,32 @@ which would put the slots where the step is; a step that varies, where rounding 
 Those are the next questions if this holds.
 
 ## Runs
+
+### Run 1 (19 Dec 2026, Tom: "yes, run ksc"), `runs/ksc/ksc.py`, output `runs/ksc/run1.txt`; nothing killed
+
+The layout, not fixed by the plan, was set before the run: home at a slot's middle (slot j spans (j − ½)w to (j + ½)w), so
+the start lies inside a slot. Ω₁ = −0.0133309140545510, π/|Ω₁| = 235.662.
+
+- K1 held, 20/20: at every K = 2 to 2²⁰ the cycle, run step by step (the kept slot's middle composed with α as a pair, read
+  back into a slot by an arctangent), kept j_N = N·n_K at N = 10, 100, 1,000; no composed pair came within 1.46·10⁻⁶ rad
+  of an edge. The write paid three calls a step (cos, sin, atan2), 60,000 in all.
+- K2 held, 7/7: K = 2 to 128 never moved; the frame was kept at 0, error 13.3309 rad at N = 1,000.
+- K3 held, 13/13: above, the error is N·|Ω₁ − n_K w| at every N, under Nπ/K. At N = 1,000: K = 256, 11.21 rad (one slot
+  a step, an 84% overshoot); 512 to 2,048, 1.059; 4,096, 0.475; 8,192, 0.292; 16,384 and 32,768, 0.0914; 2¹⁶ to 2¹⁹,
+  0.00446; 2²⁰, 0.00154.
+- K4 held: the count, N (10 bits) and the step pair 6001 − 40i (13 + 6 bits), 29 bits, gives α^N equal to the exact
+  record's pair at N = 10, 100, 1,000 (the plan said 36 bits, counting the pair as 13 + 13; it is 29). The record, kept as
+  the fraction pair with its denominators, held 15,288 bits at N = 1,000 (THP's 12,551 was the projective pair, a real
+  scale divided out). The count evaluated in float64 by repeated squaring: 2.9·10⁻¹⁵ rad.
+- K5 held, 3/3: the first moving K is 8,192, 2,048 and 256 at a = 1/10, 1/4, 1/2 (π/|Ω₁| = 7,776.2, 1,178.2, 235.7).
+
+Seen in the numbers, and not predicted: the error does not fall with every doubling of K. It plateaus (512 to 2,048;
+16,384 to 32,768; 2¹⁶ to 2¹⁹) exactly where the binary expansion of |Ω₁|/2π, 0.000000001000101100001…, has zeros: a K-slot
+write keeps the step's turn rounded to log₂ K binary digits of a turn, a doubling of K buys the next digit, and a zero
+digit buys nothing. The drift a step is the residual of that rounding.
+
+Reading: on a play whose step never changes, the cycle's slot write keeps the step's turn to log₂ K bits of a turn and
+repeats its rounding every step, so it drifts linearly, and below K = π/|Ω₁| it keeps nothing. The count keeps the whole
+exactly in 29 bits; the exact record in 15,288 and growing; floats in 128, to 10⁻¹⁴. For Thomas's turn, second order in
+the speed, the K needed just to register a step grows as 1/(β² t). Not tested: a layout zoomed to the step, a varying step,
+any measured stream.
