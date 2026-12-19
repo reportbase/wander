@@ -10284,6 +10284,26 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   record kept at full contrast, assumed; draw's labs searched, nothing found; a second candidate (Peaudecerf et al.
   2014) not used, no e-print found. A reproduction (R1598) of Kitaev's algorithm and its known analysis; the slots are
   even in the writer's turn, the play's, so nothing bears on the stage (R1695).
+- **HND run 1** (19 Dec 2026; `runs/hnd/hnd.py`, `hnd_data.py`; `run1.txt`, `run1-data.txt`; no new rule). Nothing
+  killed: X1 to X5, M1 to M5 and S1 held; two of M1's six points are not drawn in the figure and were not testable.
+  Exact: on an edge, with the pivot moved by the digits kept, all 18,434 reads over L = 2 to 1024 stand at home or at
+  the horizon, the digits last first, a bit a read; with no pivot moved, or first digit first with the best pivot at
+  each read, the reads hold 1.5 bits of 2 and 3.28 of 6. Off an edge the chance of a slot is the product of the heats
+  along the handover's orbit (3,200 of 3,200 as fractions); the sharpness is N/(N + 1), so V_H = (2N + 1)/N², the pair
+  (N, √(2N + 1)); the nearest edge is kept in 0.7737, the leftover's median is 0.2705 of a slot's width, its mean falls
+  as (ln L)/L, its mean square is 1 at every L and the capped mean 1/(2L), both exactly; the record holds K + 1 − 1.22
+  bits. Measured: Fig. 4's file writes every mark as coordinates; sixteen points are drawn (the axis begins at N = 5),
+  all in their bands and in the sharper bands; six reads a digit give 0.486 to 0.0153 at N = 6 to 378, 0.93 to 1.84
+  times π/N; the slopes −0.845, −0.535 and −0.422 (M = 1's four points against the four-point band of `bands.txt`, the
+  plan having tabled only the six-point one). Reported only: the points lie within a tenth of the simulated medians at
+  the typical contrasts; the paper's own lines, drawn in the file and not foreseen by the plan, agree with the rebuilt
+  scheme within 0.5%; simulated, one read a digit keeps the median at 0.54π/N while the deviation grows to 10.1π/N at N
+  = 511, and six reads a digit put the deviation at 1.56π/N and the median at 1.01π/N. Faults: a doubled percent sign
+  and two error bars matched to axis ticks, both reported-only, put right and both parts executed again, no verdict
+  moved. Not measured: the median and the 90% point (the paper draws deviations only). A reproduction (R1598); the
+  wings and the confidence interval are the authors' own remark, the statement in slopes the series'. Recorded in the
+  plan's Runs, the runs file §82 and *Reads and Writes* §15 ("The handover's route, measured", with six references).
+  `npm test` not run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

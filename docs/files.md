@@ -2,6 +2,10 @@
 
 The thumb settles where the stream's amplitude lies, and travel follows it (T0 and T2 held, T1, T3 and T4 killed). This ends the browsing series.
 
+*HND, the handover's route to a write, on a measured play (19 Dec 2026, Tom: "what's next", then "yes").* `plans/hnd-plan.md` and `runs/hnd/`. `kit.py` rebuilds the scheme of Higgins et al. (2007, arXiv 0709.2996): one read of a turn stretched p times, the feedback that makes the expected sharpness greatest, the stages' halving, the estimate, Holevo's variance, and `exact`, which enumerates every record. `bands.py` simulates each of the figure's points as whole samples of 1,000 estimates at three settings of the stated contrasts (`bands.txt`, 17 minutes on four processes; run before the plan). `hnd.py` is the exact part (whole numbers and fractions, a slope held as a pair; 14 minutes, most of it the simulated rows). `hnd_data.py` (`python3 -I`, given the e-print's unpacked folder) reads Fig. 4's PDF as coordinates: the axes from their ticks and labels, the three series by the key's shapes and colours, the authors' bars and lines too.
+
+Run 1: nothing killed. With the pivot moved by the digits kept, every read on an edge is a bit, last digit first; off an edge a slot's chance is the product of the heats along the handover's orbit. One read a digit has the limit's median and not its mean (the mean square of the leftover slope is 1 at every L); six reads a digit buy the mean. All sixteen points drawn lie in their simulated bands.
+
 *LBR run 5 (19 Dec 2026, Tom: "yes").* `runs/lbr/lbr5.mjs` is run 4's script with the floor back at one sample and the page's `write` replaced by the same code with the mark at half-width max((√2 − 1)·H₁, M), M = 1/8, 1/2 and 2 s (18 s). A job's `d` is its M; the unwritten balance is run once with d = 0. "Thumb at most 1/8 s" allows 10⁻⁷ (run 4's flaw).
 
 A mark wider than the next read's near field takes the same constant from every near slot. The written browse then retraces the unwritten one (H1 to H5 killed).
