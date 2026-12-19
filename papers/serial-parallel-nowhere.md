@@ -10183,6 +10183,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   each within half their band (10/10), the new c₆ within 7.7·10⁻⁷ relative (5/5); Q4, the slope route's identity, exact.
   Run 1's P4 kill stands, and is now shown to be the band's: the angle route's departure from the slope route's single
   rational function is the arctangents' series, its terms growing as γ^(k+1)·t^(2k).
+- **Essay 48** (19 Dec 2026; Tom: "write an essay on what thp taught"): `papers/essays/48-the-half.md`, *The half: what
+  Thomas's precession taught*, THP runs 1 and 2: the ½ by both routes, the slope route exact at every finite step, the
+  angle route's gap the arctangents' series, π paid at the orbit's declared total, the cycle's two prices (a growing exact
+  record, or drift at fixed size), the band kill owned; a reproduction, the boost a play (R1692). Card `#e48`, README row.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
