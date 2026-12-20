@@ -452,6 +452,26 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   3,000; round ten numerals at 4 (1 3 7 9); round seven letters at 6. The labels left out are the ones a ring inside
   the K ring strikes, or the join itself where K is prime. Classical: the sieve; the equal shares among the labels left
   in are Dirichlet's (from memory, not looked up). No new number (R1698).
+- **The sieve as reads and writes.** Tom, of the letters: "this is important clue and it connects to read write
+  somehow" What the sieve did, set out as acts, with one thing added and checked in scratch (not committed). There are
+  three acts and no other. A ring is made, with a place for each place from the mark to a place nothing has been
+  written on. The ring is rolled along the row, K places at a time, the row never held whole. And each time the ring is
+  at its join, something is written on the row's place under it: which ring, and a pointer back along the row that
+  steps one place for each crossing (the crossings kept as a place; R1704's n = qK + r with r at the join). Nothing
+  else is written and no label is looked at. Over 3,000 places: 430 rings begun and 6,416 crossings written, the same
+  under numerals, shuffled letters and nothing. What the record holds, read back by following what was written from a
+  place down to places with nothing written: the place's factoring with its repeats, right at every place (wrong 0);
+  one reading only, whichever way the pointers are followed (places with more than one reading 0; unique factoring, as
+  the record agreeing with itself); as many rings written at a place as it has different prime factors (wrong 0); and
+  every pointer back points at the place that, turned by that ring, gives this one (wrong 0). The places with nothing
+  written are the primes. So the letters work because the number was never in the place. What a place is,
+  arithmetically, is what the rings wrote there; a prime is a place no ring wrote on, and so the place where a new ring
+  begins. The split falls where Tom's conjecture above puts it: the rings are the capacity, K places rolled along N and
+  N never held; the record is the writes; and each write here is a join crossed and nothing more, an instance of
+  R1704's conjecture (the bit a cycle keeps is whether its handover crossed the join). The note's reading, not shown
+  beyond the sieve: that a write in general is a join's crossing recorded. What a write is stays not understood
+  (R1706). Classical: Eratosthenes' sieve kept with its smallest-factor links, and the division of n by K; from memory,
+  not looked up. No new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
