@@ -10827,6 +10827,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (R1661), and R1702's "none first" stands beside Tom's "creates". Second half, recorded as Tom's: a write assigns what
   a pointer points at; it agrees with R1679 and is wider than one slot kept of K (R1664), not reconciled. Scratch
   check, not committed; no run (R1698).
+- **K has the pointers, not the Cauchy** (20 Dec 2026; Tom: "k is created by the single vantage and the capacity of the
+  reader. k has the pointers, not cauchy."). No ruling. Tom corrects the first half of the entry above, which the note
+  had under "The Cauchy makes the pointers". The bullet is retitled and reworded: the pointers are K's, and K is the
+  single vantage's and the capacity's (R1703, R1702); a ring of pointers stands with no map (a ring of fruit, the
+  shares at a prime); the Cauchy is the one map on which a ring of K pointers lies evenly, each slot the last one
+  turned (the same check, K = 3 to 16), which is R1700 said with pointers. The second half, a write assigning what each
+  pointer points at, stands as recorded, beside R1664 and not reconciled. No new check; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
