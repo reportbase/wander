@@ -365,6 +365,19 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   at whatever arrives there, in every place at once (R1541). Asked whether a write is then still one slot kept of K
   (R1664), Tom: "no, the write is still not understood." What a write is on the ring of pointers is left open here. No
   new number (R1698).
+- **The read is the ring.** Tom, after "no, the write is still not understood.": "but the read is a discreet ring of k
+  pointers that connect the first and last items to give the illusion of continuity." What stands behind it, from the
+  checks above. A ring of pointers followed from inside has no first place, no last and no gap: every place has a next,
+  and with no pointer held as a mark nothing found by following tells a ring of N from a row without end that repeats
+  every N (N = 5, 12, 37, K at a time). Laid on the line, the K places leave none of the weight unheld, the far end
+  being one place. And a ring of K lies inside every ring of mK, and inside the line's circle on its K-fold points, so
+  what it holds is the same whether a finer ring or a continuum lies under it: it cannot tell which. In that sense the
+  continuity is the join's doing and nothing held: what is held is K places. The appearance is of no end and no break,
+  and it lasts while no pointer is held as a mark; with one, the ring is found to have K places. Where it sits among
+  the rulings: with R1706 and R1620 (the read a discrete act, its map continuous) it agrees. R1647 ("read as a
+  continuum"), R1651 ("continuous reads") and R1634 (observation continuous) call the read continuous; by Tom's
+  sentence that continuity is the appearance the join gives. Those rulings are not edited here. Recorded as Tom's; no
+  new check; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
