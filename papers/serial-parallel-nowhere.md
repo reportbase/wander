@@ -10471,6 +10471,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (Gauss 1801, Lehmer 1933, Wantzel 1837) and Baker 1966 cited in the note, all from memory and not looked up. All
   classical; the reading (whole numbers as throttles, φ(K) as a calibration's cost) is the series' and was not searched
   for; no new result claimed. Checks in scratch, no script kept; `npm test` not run.
+- **More classical results in the reading** (20 Dec 2026; Tom, of "What is forced of K": "that is wonderful. I suspect
+  that is not the only classical result that can be framed through or framing."; `plans/calibrated-capacity.md` §6, a
+  working note, no run, R1698). Five, each worked once. (A) Fractions factor one way under relating: every rational
+  share is one of the four exact points composed with whole multiples of prime shares, one for each prime that is a sum
+  of two squares (1/2 for 5, 2/3 for 13, 1/4 for 17); exact on 1,960 shares, 154 prime shares used; Machin's identity
+  is the prime share 2/3 cancelling. (B) Euler's product for φ is the price list of passes: the first pass at p costs p
+  − 1, each later one p, different primes multiply; sixteen K to 30 by least polynomial; this answers the note's
+  question of what a synthesis costs. (C) Fermat's little theorem is how soon an edge returns: after K's order among
+  M's remainders (to 40 digits, K = 2 and 3, eighteen M); how often the handover visits every edge of a prime is
+  Artin's conjecture, 3,603 of 9,591 primes below 100,000, 0.3757 against 0.3740. (D) Archimedes' polygons are the
+  calibration: K times the first slot is a quarter of the circumscribed 2K-gon, closing on the total by 4 a pass and
+  reaching it at no K. (E) Half the total is a product over the odd primes sorted by whether they give a prime share,
+  and its value π/4 is the same fact as the one-way factoring (Dirichlet's class number formula; cited, the product
+  worked to 2,000,000: 0.785440). *Reads and Writes* §3 gains "More of number theory in the same reading"; five
+  references added (Dirichlet 1839, Gauss 1832, Hooley 1967, Størmer 1897, Tan 1996) from memory and not looked up. All
+  classical, none a result of the series; the dictionary was not searched for. A check at 80 digits failed for M = 127
+  at K = 3 by rounding over 126 passes and held at 200. Checks in scratch, no script kept; `npm test` not run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

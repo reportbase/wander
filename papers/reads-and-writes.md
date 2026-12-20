@@ -33,6 +33,9 @@ working (Tom: "add the four ideas to the paper, and let's start exploring them."
 *19 December 2026, after the four: §3 gains "What the composition forces of K", the whole numbers as throttles and φ(K)
 as the cost of a calibration (Tom: "K may be forced, as discrete things can't interface with continuous things").*
 
+*20 December 2026: §3 gains "More of number theory in the same reading", five classical results each worked once (Tom:
+"I suspect that is not the only classical result that can be framed").*
+
 ---
 
 ## Opening
@@ -404,6 +407,25 @@ paint: 49,957 ones, a longest run of 15, a lean below an even paint's own sampli
 Whether it is even without end is a classical open question, the normality of an arctangent's digits. Every fact here
 is classical; the reading, the whole numbers as throttles and φ(K) as what a calibration costs, is the series' and was
 not searched for (`plans/calibrated-capacity.md`).
+
+**More of number theory in the same reading.** Five classical results, each worked once and each said in the terms
+above (`plans/calibrated-capacity.md`). *Fractions factor one way under relating.* Every rational share is, in one way
+only, one of the four exact points (home, the corner, the horizon, the corner mirrored) composed with whole multiples
+of prime shares, one for each prime that is a sum of two squares: 1/2 for 5, 2/3 for 13, 1/4 for 17, 2/5 for 29
+(Fermat; Gauss 1832; Tan 1996; exact on 1,960 shares). So 1/3 is the corner less 1/2, 1/5 the corner less 2/3, and
+Machin's identity (§11) is the one prime share 2/3 cancelling (Størmer 1897). *Euler's product for φ is the price list
+of passes.* The first pass at a prime p costs p − 1, each later pass at p costs p, a root of that degree, and passes at
+different primes multiply: at 2 the first pass is free and each later one a square root, which is the handover (found
+so for sixteen K to 30). *Fermat's little theorem is how soon an edge comes back.* Under the K-fold an edge of M slots
+returns after as many passes as K's order among the remainders of M, never more than φ(M): at K = 2, three passes for M
+= 7, five for 31, seven for 127. For how many primes the handover visits every edge is Artin's conjecture, open; of the
+9,591 odd primes below 100,000 it does for 3,603, a share 0.3757 against Artin's 0.3740 (Hooley 1967). *Archimedes'
+polygons are the calibration.* K times the first slot's width is a quarter of the 2K-sided polygon drawn round the
+circle; by the handover's square roots alone it closes on the total by a factor of 4 a pass and reaches it at no K
+(Archimedes; Viète 1593). *The total knows the primes.* Half the total is a product over the odd primes, p/(p − 1) for
+each that gives a prime share and p/(p + 1) for each that gives none; that its value is π/4 is the same fact as the
+factoring being of one kind (Dirichlet 1839), so the one number a read lacks is fixed by the arithmetic of what counts
+can name. All five are classical and none is a result of the series; what the reading adds is the roles.
 
 **The corner is the thumb.** The single vantage gives neither relation a size (§6), and its one reference is the thumb,
 the median (R1580): the corner, a = b, s = 1, is the thumb itself. Half the heat falls where b stands below a and half
@@ -2541,6 +2563,8 @@ reportbase/calendar
   181–199.
 - Dampney, C. N. G. (1969). The equivalent source technique. *Geophysics* 34(1), 39–53.
 - de Moivre, A. (1733). *Approximatio ad summam terminorum binomii (a + b)ⁿ in seriem expansi.* London.
+- Dirichlet, P. G. L. (1839). Recherches sur diverses applications de l'analyse infinitésimale à la théorie des
+  nombres. *Journal für die reine und angewandte Mathematik* 19, 324–369.
 - Ellis, G. F. R. and Baldwin, J. E. (1984). On the expected anisotropy of radio source counts. *Monthly Notices of the
   Royal Astronomical Society* 206, 377.
 - Englert, B.-G. (1996). Fringe visibility and which-way information: an inequality. *Physical Review Letters* 77,
@@ -2554,6 +2578,8 @@ reportbase/calendar
 - Gauss, C. F. (1801). *Disquisitiones Arithmeticae*, Section VII. Leipzig: Fleischer.
 - Gauss, C. F. (1828). Disquisitiones generales circa superficies curvas. *Commentationes Societatis Regiae Scientiarum
   Gottingensis Recentiores* 6, 99–146.
+- Gauss, C. F. (1832). Theoria residuorum biquadraticorum, commentatio secunda. *Commentationes Societatis Regiae
+  Scientiarum Gottingensis Recentiores* 7.
 - Gibbs, J. W. (1899). Fourier's series. *Nature* 59, 606.
 - Gibson, J. J. (1979). *The Ecological Approach to Visual Perception.* Houghton Mifflin.
 - Gill, R. D. (2023). Optimal statistical analyses of Bell experiments. *Entropy*; arXiv:2209.00702.
@@ -2567,6 +2593,7 @@ reportbase/calendar
 - Hammer, S. (1945). Estimating ore masses in gravity prospecting. *Geophysics* 10(1), 50–62.
 - Hecke, E. (1918, 1920). Eine neue Art von Zetafunktionen und ihre Beziehungen zur Verteilung der Primzahlen.
   *Mathematische Zeitschrift* 1, 357–376; 6, 11–51.
+- Hooley, C. (1967). On Artin's conjecture. *Journal für die reine und angewandte Mathematik* 225, 209–220.
 - Hopf, H. (1935). Über die Drehung der Tangenten und Sehnen ebener Kurven. *Compositio Mathematica* 2, 50–62. (From
   memory, unchecked.)
 - Hölder, O. (1889). Ueber einen Mittelwerthssatz. *Göttinger Nachrichten*, 38–47.
@@ -2627,12 +2654,15 @@ reportbase/calendar
   landings on flat surfaces. *Biological Cybernetics* 83(3), 171–183.
 - Staudt, K. G. C. von (1847). *Geometrie der Lage.* Nürnberg: Bauer und Raspe.
 - Stolfi, J. (1991). *Oriented Projective Geometry: A Framework for Geometric Computations.* Academic Press.
+- Størmer, C. (1897). Sur l'application de la théorie des nombres entiers complexes à la solution en nombres rationnels
+  de l'équation c₁ arctg x₁ + … + cₙ arctg xₙ = kπ/4. *Archiv for Mathematik og Naturvidenskab* 19(3).
 - Stray, B., Lamb, A., Kaushik, A., Vovrosh, J., Rodgers, A., Winch, J., Hayati, F., Boddice, D., Stabrawa, A.,
   Niggebaum, A., Langlois, M., Lien, Y.-H., Lellouch, S., Roshanmanesh, S., Ridley, K., de Villiers, G., Brown, G.,
   Cross, T., Tuckwell, G., Faramarzi, A., Metje, N., Bongs, K. and Holynski, M. (2022). Quantum sensing for gravity
   cartography. *Nature* 602, 590–594.
 - Takenaka, S. (1925). On the orthogonal functions and a new formula of interpolation. *Japanese Journal of
   Mathematics* 2, 129–145.
+- Tan, L. (1996). The group of rational points on the unit circle. *Mathematics Magazine* 69(3), 163–171.
 - Tate, J. T. (1950). *Fourier Analysis in Number Fields and Hecke's Zeta-Functions.* Thesis, Princeton. In Cassels,
   J. W. S. and Fröhlich, A. (eds.) (1967), *Algebraic Number Theory*, 305–347. London: Academic Press.
 - Thomas, L. H. (1926). The motion of the spinning electron. *Nature* 117, 514.

@@ -173,6 +173,62 @@ Only K = 2 is laid in fractions. One square root lays 3, 4 or 6 slots: √2 lays
   at 3 against K = 6 laid whole), where the costs may add or multiply; (c) which K lay their edges inside a field
   already paid for, the series' form of asking which regular polygons share a ruler. No result is claimed.
 
+## 6. More classical results in the same reading
+Tom, 20 Dec 2026, of §5: "that is wonderful. I suspect that is not the only classical result that can be framed through
+or framing." Five more, each worked once. Each is a known theorem; the reading gives its parts the roles the series
+already has (a share, a pass, a throttle, an edge, the total), and none is a result of the series. The second answers
+§5's question (b).
+- **A. Fractions factor one way under relating** (Fermat's two squares; Gauss 1832, the whole numbers of a + ib; Tan
+  1996, the rational points of the circle as a group). Hold a share as the pair (q, p). Composing is multiplying q +
+  ip, so factoring q + ip factors the share. Every rational share is, in one way only, one of four exact points (home,
+  the corner, the horizon, the corner mirrored: the rational members of every K's edges, §5) composed with whole
+  multiples of **prime shares**, one for each prime that is a sum of two squares: 1/2 for 5, 2/3 for 13, 1/4 for 17,
+  2/5 for 29, 1/6 for 37, 4/5 for 41, 2/7 for 53, 5/6 for 61. A prime that is no sum of two squares (3, 7, 11) gives
+  none. Checked on the 1,960 shares to height 40: each factored, 154 prime shares used, nothing left over but one of
+  the four, no two shares with one factoring. Examples: 1/3 is the corner less 1/2; 1/5 the corner less 2/3; 1/7 the
+  mirrored corner and twice 1/2; 1/18 the horizon less twice 1/2 less 2/3. Machin's identity is one prime share
+  cancelling: four of 1/5 are four of 2/3 taken away, 120/119, and 1/239 is the mirrored corner less four of 2/3 (239²
+  + 1 = 2·13⁴), so the two differ by the corner (Størmer 1897 found all such). The reading: the fractions, what counts
+  can name, are a free composition on the primes that are sums of two squares, and what is not free in them is exactly
+  the four points where count and capacity meet. No fraction off those four comes home under any K, which is §5's
+  endless address, now with its reason in the factoring.
+- **B. Euler's product for φ is the price list of passes.** φ(K) = Π p^(a−1)(p − 1) over the primes of K. As a cost
+  (§5): the first pass at a prime p costs p − 1; each later pass at the same p costs p, a root of degree p (CBU run 6's
+  root, priced); passes at different primes multiply, their edges composing one with another (the Chinese remainder
+  theorem: every edge of KL slots is one of K's composed with one of L's, in one way, when K and L share no factor). At
+  p = 2 the first pass is free, the corner being a fraction, and each later pass is one square root: the handover.
+  Found by least polynomial for K = 2, 4, 8, 16 (1, 2, 4, 8), 3, 9, 27 (2, 6, 18), 5, 25 (4, 20), and 6, 10, 12, 15,
+  18, 20, 30 (2, 4, 4, 8, 6, 8, 8). So a synthesis costs the product of its passes' costs, not the sum, and K = 6 at
+  cost 2 is a free pass at 2 with one pass at 3.
+- **C. Fermat's little theorem is how soon an edge comes back** (Fermat; Euler). The K-fold sends the edges of M slots
+  among themselves when K and M share no factor, as multiplying by K among the remainders of M. An edge returns after
+  as many passes as K's order there, which divides φ(M), and M − 1 when M is prime. At K = 2, to 40 digits and not
+  before: M = 3, 5, 7, 9, 11, 13, 15, 17, 31, 127 return in 2, 4, 3, 6, 10, 12, 4, 8, 5, 7 passes; the same at K = 3.
+  So the shares with repeating addresses are the edges of odd M, M = 2ⁿ − 1 returning in n. Whether the handover visits
+  every edge of a prime M before returning is whether 2 is a primitive root, and for what share of primes that happens
+  is Artin's conjecture, open (proved on the generalized Riemann hypothesis, Hooley 1967): of the 9,591 odd primes
+  below 100,000 it happens for 3,603, a share 0.3757 against Artin's constant 0.3740.
+- **D. Archimedes' polygons are the calibration** (Archimedes, *Measurement of a Circle*; Viète 1593). The first edge
+  of K slots is e_K, and K·e_K is a quarter of the perimeter of the regular 2K-sided polygon drawn round the unit
+  circle: at K = 48, his 96 sides, twice K·e_K is 3.14271, under his 22/7. The handover run backwards, e ↦ (√(1 + e²) −
+  1)/e, one square root a pass, takes K to 2K. K·e_K less the total is 0.43, 1.3·10⁻³, 1.2·10⁻⁶, 1.2·10⁻¹², 1.1·10⁻¹⁸
+  at K = 2, 2⁵, 2¹⁰, 2²⁰, 2³⁰, falling by 4.000003 a pass at the tenth. So R1639's "the total is a completion" has its
+  oldest case here: the total is what K times the first slot closes on, and no K reaches it.
+- **E. The total knows the primes** (Leibniz; Euler; Dirichlet 1839). Half the total, π/4, is the product over the odd
+  primes of p/(p − 1) for each prime that gives a prime share (a sum of two squares) and p/(p + 1) for each that gives
+  none: (3/4)(5/4)(7/8)(11/12)(13/12)… Multiplied out to 2,000,000 it stands at 0.785440 against 0.785398; it closes
+  slowly. By Dirichlet's class number formula, that the product's value is π/4 is the same fact as A's factoring being
+  of one kind (class number 1). So the one number a read lacks, the total, is fixed by the arithmetic of the fractions,
+  the shares a count can name. Cited; only the product's value was worked.
+- **What the five share.** In each, a theorem about whole numbers is a statement about shares composed: the primes that
+  are sums of two squares are the prime shares; Euler's φ is a cost; an order is a return time; polygons are
+  calibrations; the total is a product over the prime shares' primes. The dictionary is not new mathematics (it is the
+  arithmetic of a + ib and of the circle's divisions), and whether it is set out anywhere as a dictionary of reads and
+  writes was not searched for. Others that look as if they would go the same way, not worked: quadratic reciprocity
+  (which square roots a calibration at a prime p pays); the sum of four squares and three parties; Farey fractions and
+  Ford circles beside Euclid's fold (EUC); the count of fractions to a given height against the total (Gauss's circle
+  problem); Gauss's lemniscate, a second composition with its own whole numbers.
+
 ## How it stands
 - **What is exact.** The split log₂ K = H_K + D_K; the three statements of idea 2; the digits of a still paint.
 - **What is classical.** All of it: relative entropy and its monotone rise, Sanov and Stein, Jaynes's reference
