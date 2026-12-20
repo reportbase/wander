@@ -155,6 +155,11 @@ monomials p, q and r, Pythagoras's sides x, y and r, a baseline ℓ, a bounce's 
 and Q, the beam's reading x. Left with their own meanings: the handover h(s), a tick h, a speed v, a visibility V, the
 detectors H1 and L1, an entropy H. Earlier pages, quoted rulings and the lines above keep h, v, H and V.*
 
+*20 December 2026: the weight per unit of slope, 1/(1 + s²), is the **density**, where it read "the heat", and an
+amount of it is the weight (equal-weight slots, half the weight each side of the nexus); heat is kept for the physical
+thing (R1726). The lines above keep "heat", in the section's title "The same heat at a prime" among them, which now
+reads "The same density at a prime".*
+
 ---
 
 ## Opening
@@ -312,7 +317,8 @@ three (§10).
 
   1/(1 + s²) per unit of s,
 
-the **heat**, with no constant in front; on the chord, with s = b/a and a = 1/(1 + s), the same weight is
+the **density**, with no constant in front (earlier pages and quoted rulings call it the heat); on the chord, with s =
+b/a and a = 1/(1 + s), the same weight is
 
   da/(a² + b²),
 
@@ -321,17 +327,17 @@ Cauchy law: in the series' word, the **stage**, the same whatever stuff a and b 
 it (R1560, R1636, R1693).
 
 **What it rests on.** The weight is a premise, the even turn's, and is named as one (R1645, R1646). Without an angle it
-can be stated as the one smooth rational weight that the exchange and one bit's cycle leave unchanged: within the Cauchy
-family CBU checked that the doubling w ↦ ±w² (k = 2) keeps only it, and its uniqueness over all densities is classical
-(Chin, Jung and Markowsky 2019; its identity checked in CBU run 2). Jaynes's method of transformation groups is the
-anchor: the measure a group of undetectable changes leaves unmoved, here the exchange and the doubling. Two more
+can be stated as the one smooth rational weight that the exchange and one bit's cycle leave unchanged: within the
+Cauchy family CBU checked that the doubling w ↦ ±w² (k = 2) keeps only it, and its uniqueness over all densities is
+classical (Chin, Jung and Markowsky 2019; its identity checked in CBU run 2). Jaynes's method of transformation groups
+is the anchor: the measure a group of undetectable changes leaves unmoved, here the exchange and the doubling. Two more
 statements of the same premise come from the cycle (§5): the weight every other weight is carried to, pass by pass
 (OBP), and, among the laws the handover keeps, the one under which a pass yields a whole bit, each of the 2ⁿ slots cut
-by the nexus and its preimages carrying 2⁻ⁿ of the heat (Parry 1964; Zdunik 1990); another fold, the tent on the chord,
-gives Bayes–Laplace a whole bit too, so the handover itself carries the premise (R1686). The last is stated in a and b
-alone, with no chart; the familiar maximum-entropy statement on the line (Kapur) needs a constraint that is the angle's
-chart in disguise, the double vantage's (§15). Each moves the premise; none removes it. What is the relation space's
-own, needing no premise, is the pair, the ends, the nexus and the exchange (§1); the weight is laid on them.
+by the nexus and its preimages carrying 2⁻ⁿ of the weight (Parry 1964; Zdunik 1990); another fold, the tent on the
+chord, gives Bayes–Laplace a whole bit too, so the handover itself carries the premise (R1686). The last is stated in a
+and b alone, with no chart; the familiar maximum-entropy statement on the line (Kapur) needs a constraint that is the
+angle's chart in disguise, the double vantage's (§15). Each moves the premise; none removes it. What is the relation
+space's own, needing no premise, is the pair, the ends, the nexus and the exchange (§1); the weight is laid on them.
 
 **Where the weight comes from.** The premise can be stated in a and b with no angle, as two (R1686). *Relations compose
 by recombining their two parts*: a′ = pa + qb, b′ = ra + ub, which moves the share by a fractional-linear map. A way of
@@ -339,7 +345,7 @@ composing that can be repeated and run backwards is one of three kinds (classica
 PSL(2, ℝ)): adding, s ↦ s + t, which leaves unchanged the weight even in s; scaling, s ↦ ts, whose weight is 1/s; and
 relating, s ⊕ t = (s + t)/(1 − st), whose weight is 1/(1 + s²). *The composition reaches every way of standing, the
 ends included*: only relating does. Adding never moves the horizon and scaling never moves either end; relating carries
-home to t and the horizon to −1/t, and s ⊕ ∞ = −1/s is the exchange with the share's sign turned. So the heat is the
+home to t and the horizon to −1/t, and s ⊕ ∞ = −1/s is the exchange with the share's sign turned. So the density is the
 weight of relations composed. It comes with no constant, and its one free number is a scale, where the nexus sits: the
 thumb, which nothing in the two premises sets (§3). The handover of §5 is a relation composed with itself, s ⊕ s. The
 angle, the circle and π are a drawing of this composition at B = A (§6). The three kinds and their weights are
@@ -356,9 +362,9 @@ this. Adding and scaling leave nothing: 2s and, on shares, s² are one to one, a
 with itself to home. For a composition that can be repeated and run backwards these are one fact said four ways
 (classical: such a composition is a line or a circle): it reaches both ends; its weight's integral is proper; some way
 of standing other than home, composed with itself, is home; composed with itself it is two to one. So a pair is left
-exactly where the weight's total is proper, and the two premises that give the heat give the pair.
+exactly where the weight's total is proper, and the two premises that give the density give the pair.
 
-The weight says what becomes of the pair. Under the heat f, with T the handover, each of the two shares that land on
+The weight says what becomes of the pair. Under the density f, with T the handover, each of the two shares that land on
 T(s) carries exactly half of what stands there, f(s)/|T′(s)| = f(T(s))/2, a rational identity: the stage is the same
 after, and which of the two is fair and independent of what remains (§5, §15). Under another weight the exchange keeps,
 the first which is fair and the stage is changed; under one it does not keep, the which leans. So the stage carries no
@@ -367,7 +373,7 @@ keeps (§4). Which of the two is kept, and that anything keeps it, are not the c
 write; the composition whose weight it is leaves the pair a write keeps one of. The identities were checked in exact
 fractions on 1,960 shares held as pairs (`plans/far-end-twice.md`). Each fact is classical: the circle's members of
 finite order, the squaring map's degree, the doubling's fair digits (Parry 1964). The statement in a and b, the bit's
-two values as the relation space's two ends, from the heat's own premises, is the series', and was not searched for.
+two values as the relation space's two ends, from the density's own premises, is the series', and was not searched for.
 
 **What each premise gives.** The two premises do separate work, and a composition that keeps the second without the
 first shows which gives what. The lemniscate's weight, dr/√(1 − r⁴) on r from 0 to 1, composes: r ⊕ t = (r√(1 − t⁴) +
@@ -387,17 +393,17 @@ reciprocity), and a search found the contrast nowhere tied to the Cauchy's weigh
 (`plans/calibrated-capacity.md` §7, §8).
 
 **The nexus is the stage's median.** The nexus is a = b, the one place the exchange leaves unmoved, and it is there
-before any weight. A median is where half of a weight lies on each side, and it needs the weight. Under the heat the
-two are one place: the exchange carries the weight below the nexus onto the weight above it, so half the heat lies on
+before any weight. A median is where half of a weight lies on each side, and it needs the weight. Under the density the
+two are one place: the exchange carries the weight below the nexus onto the weight above it, so half the weight lies on
 each side of s = 1, with no total taken; the halves are equal because the exchange swaps them. So it is for every
 weight the exchange keeps, not the Cauchy alone, whatever stuff a and b are, and the nexus is found by every read
 (R1580). The nexus is therefore the stage's median, and is called so. "Median" with no owner named is the paint's:
 where half of what arrives falls on each side, the play's, which need not be the nexus (R1718).
 
-**There is no mean.** The heat falls off as 1/s² toward the horizon, too slowly for the share to have an average: the
-integral of s against the heat grows without bound. A mean needs a finite first moment, and the Cauchy has none (Poisson
-1824). The median is the read's statistic; the mean, where one is wanted, is carried, and needs a total (§6). The sample
-median estimates the Cauchy's centre with asymptotic efficiency 8/π² (classical).
+**There is no mean.** The density falls off as 1/s² toward the horizon, too slowly for the share to have an average:
+the integral of s against the density grows without bound. A mean needs a finite first moment, and the Cauchy has none
+(Poisson 1824). The median is the read's statistic; the mean, where one is wanted, is carried, and needs a total (§6).
+The sample median estimates the Cauchy's centre with asymptotic efficiency 8/π² (classical).
 
 **The total is a completion.** On the chord the weight integrated from all a to all b,
 
@@ -406,7 +412,7 @@ median estimates the Cauchy's centre with asymptotic efficiency 8/π² (classica
 is a proper integral: both ends are reached, a = 0 is an ordinary end of the chord, and no infinity is declared. Its
 value is the one number that does not depend on the chart, 1.5707963…, which the angle's chart names π/2. Writing the
 decimals does not remove π: evaluating the total is a completion, by a limit or a transcendental call, and that is where
-π enters a relation space, and the only place (R1633, R1639). The read's own operations, the heat, its ratios, the
+π enters a relation space, and the only place (R1633, R1639). The read's own operations, the density, its ratios, the
 nexus and the composition of shares (§5), stay rational. The total has two routes and one number: integrated on the
 chord, each point a fraction, float64 rounding is reached at 20 Gauss–Legendre points (12 when split at the nexus),
 exact Simpson error falling as m⁻⁶; by the round trip through a hemisphere's arc it is still 0.014 off at 40 points,
@@ -436,19 +442,19 @@ evenly or any other way, and it may not have moved at all between one act and th
 holds turned round as well: the paint says nothing about the stage. Nothing said of the stage turns on what lies in its
 places, of whatever kinds and mixed, so no meaning found in what a place holds is the stage's, and no data settle the
 weight (R1705, R1695). What the map gives a read is something to calibrate a capacity against: K slots, each 1/K of the
-heat, laid from the map and K alone, the same whatever arrives; what the paint fills of them is the play's (§3; R1700).
-The capacity is a ring of K pointers, each to the next and the last to the first, and it is the single vantage's
-(R1703); the map has no pointers and makes none. Each pointer points at whatever shows up there. The read is that ring,
-K places and no more. Joined, it has no first place, no last and no gap, and that is the continuity a read has; the
-continuum is the relation space's, the map's and the paint's (R1707). It is the one map on which such a ring lies
-evenly, each slot the last one turned (R1706). Written, it is a statement about a paint: that a record's draws fall as
-the heat, which is so when the paint is even and not otherwise, the play's to settle and never the stage's (R1695). Of
-everything the derivation gives, only the pair is the write's: it is where the read's own composition stops being able
-to hold something, and what it cannot hold is two-valued. The pair is the stage's as well, left whatever is painted, by
-a paint that stood still as by one that moved. That is as far as the connection is shown. It does not show that a
-record is kept, why a draw lands where it does, or that anything in the paint changed, and it commits to no number the
-classical account lacks (R1698). The classical routes are listed as known; the derivation from the thumb was searched
-for and not found stated (`plans/far-end-twice.md`).
+weight, laid from the map and K alone, the same whatever arrives; what the paint fills of them is the play's (§3;
+R1700). The capacity is a ring of K pointers, each to the next and the last to the first, and it is the single
+vantage's (R1703); the map has no pointers and makes none. Each pointer points at whatever shows up there. The read is
+that ring, K places and no more. Joined, it has no first place, no last and no gap, and that is the continuity a read
+has; the continuum is the relation space's, the map's and the paint's (R1707). It is the one map on which such a ring
+lies evenly, each slot the last one turned (R1706). Written, it is a statement about a paint: that a record's draws
+fall as the density, which is so when the paint is even and not otherwise, the play's to settle and never the stage's
+(R1695). Of everything the derivation gives, only the pair is the write's: it is where the read's own composition stops
+being able to hold something, and what it cannot hold is two-valued. The pair is the stage's as well, left whatever is
+painted, by a paint that stood still as by one that moved. That is as far as the connection is shown. It does not show
+that a record is kept, why a draw lands where it does, or that anything in the paint changed, and it commits to no
+number the classical account lacks (R1698). The classical routes are listed as known; the derivation from the thumb was
+searched for and not found stated (`plans/far-end-twice.md`).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
 of ln s it is flat at the nexus; in log-odds it is the hyperbolic secant, Jeffreys's prior at twice the scale (R1643);
@@ -467,9 +473,9 @@ predicted). The arc is the double vantage's drawing of the same weight (§6); th
 ## 3. The read
 
 **What a read is.** A read holds a relation space whole: every way a and b stand, from home to the horizon, with the
-heat over it, at once (R1540, R1584). It is one act, discrete, with no duration; what is continuous is the map it
+density over it, at once (R1540, R1584). It is one act, discrete, with no duration; what is continuous is the map it
 holds, never the act (R1620). It is synchronous: whatever arrives lands in every slot of the layout in one frame, not
-in a sequence or a lookup (R1541). It is the heat map itself, never a value or a point in the relation space: the
+in a sequence or a lookup (R1541). It is the density map itself, never a value or a point in the relation space: the
 arctangent, which turns a share into an angle, conflates the two (R1540). The relation space is not walked, run,
 covered or indexed; nothing in a read goes some way toward the horizon (R1584, R1546).
 
@@ -478,10 +484,10 @@ piece loses home or the horizon, and with them the exchange that fixes the nexus
 an address, an index, is the play's (R1596). It is smallest as a unit, not as a size. Its ends are the bit's 0 and 1
 (§5).
 
-**Throttled to K, not truncated.** A read holds the relation space in K slots of equal heat, each 1/K of the whole, the
-first from home and the last reaching the horizon, so that the whole relation space is held at every K and only the
+**Throttled to K, not truncated.** A read holds the relation space in K slots of equal weight, each 1/K of the whole,
+the first from home and the last reaching the horizon, so that the whole relation space is held at every K and only the
 resolution changes (R1630, R1675). Nothing past an edge is cut away. The last slot's far edge is the horizon, reached
-in K equal steps at 1/K of the heat each; the Cauchy is the law under which finitely many even slots reach both ends,
+in K equal steps at 1/K of the weight each; the Cauchy is the law under which finitely many even slots reach both ends,
 and it does not resolve infinity: past the last edge, distance is a writer's to count (R1630). K is not set after the
 thumb, nor the thumb after K: the capacity, the thumb and the map come as **one package** (below; R1702). The nexus
 places the read, and K sets how finely it is laid.
@@ -492,7 +498,7 @@ another route or not at all: counted, as the record of many writes, or declared,
 This is the **cull**: the Cauchy holds K, not N (R1575). **Checked**: a ring of 23 tools held the same at every N from
 100 to 10¹⁵ and without end (`ring.html`).
 
-**Where the slots fall.** The edges lie where the heat's share reaches j/K. Their positions in shares are written, by
+**Where the slots fall.** The edges lie where the weight's share reaches j/K. Their positions in shares are written, by
 the double vantage, s_j = tan(jπ/2K), and only home and the nexus are rational (Niven; CBU run 6). Scaled by the thumb
 they run from about π/(2K) to 2K/π thumbs, centred on the nexus on a logarithmic scale (R1629): the reach spans a
 factor (2K/π)², and the step at the nexus is about π/K. At K = 256 the edges run from about thumb/163 to 163 × thumb.
@@ -504,16 +510,16 @@ to 2.6·10⁻⁴ bits of log₂ K; the chord's equal steps, rational and π-free
 ties at an edge a symmetry fixes must be allowed for: 553 KiDS float32 shares sit exactly on the nexus, and numpy's
 tan(π/4) is one unit in the last place below 1, where the π-free nexus is exact.
 
-**What K slots hold of the whole.** A read of K equal-heat slots holds the share sinc²(π/2K) of what the whole relation
-space holds about where the nexus sits (its Fisher information, ½ under the weight): 8/π² for one bit, 0.95 for two,
-0.997 for four, rising as 1 − π²/(12K²) (KAL's closed form; checked to 15 digits at K = 2 to 64). The slots need no
-total; the share does, since it is stated against the whole, and as a ratio of two informations it is the same in every
-chart. The median's 8/π² (§2) is its K = 2 case, and so are the price of a bit met in AUG's dipole and BTL's loops;
-XTL's and CRS's are the same computation on other paints, an exponential tail's (ln 2)² and a power law's, which depends
-on its window (`plans/information-theory.md` Part D).
+**What K slots hold of the whole.** A read of K equal-weight slots holds the share sinc²(π/2K) of what the whole
+relation space holds about where the nexus sits (its Fisher information, ½ under the weight): 8/π² for one bit, 0.95
+for two, 0.997 for four, rising as 1 − π²/(12K²) (KAL's closed form; checked to 15 digits at K = 2 to 64). The slots
+need no total; the share does, since it is stated against the whole, and as a ratio of two informations it is the same
+in every chart. The median's 8/π² (§2) is its K = 2 case, and so are the price of a bit met in AUG's dipole and BTL's
+loops; XTL's and CRS's are the same computation on other paints, an exponential tail's (ln 2)² and a power law's, which
+depends on its window (`plans/information-theory.md` Part D).
 
 **Calibrated against the map.** The Cauchy is a density map, and what it gives a read is something to calibrate a
-capacity against (R1700): K slots, each 1/K of the heat, their edges laid from the map and K alone, by the handover's
+capacity against (R1700): K slots, each 1/K of the weight, their edges laid from the map and K alone, by the handover's
 signs with no total and no π (§5). The calibration is against the stage and never the paint, so it is the same whatever
 arrives, moved or still, and whatever N. Four things follow from holding the map this way. Each is an identity or a
 classical theorem, none gives a number the classical account lacks (R1698), and each has had a first working, in exact
@@ -532,19 +538,19 @@ fractions or to 30 digits, in `plans/calibrated-capacity.md`.
   stage.
 - **Recalibrating is a Möbius map.** A calibration is a pivot m and a thumb c, and the share against it is w = (x −
   m)/c. Recombine the two parts by any real Möbius map g that keeps the order: the pivot and the thumb go to g(m + ic)
-  (McCullagh 1992), the heat's form c dx/((x − m)² + c²) is unchanged, and the new share is the old with one relation
-  composed, w′ = w ⊕ τ, τ the same for every x. So two calibrations differ by three numbers and no more: a pivot moved,
-  a thumb changed, the slots slid. These are §2's three ways of composing, adding, scaling and relating, each doing one
-  part of every recalibration (classical: Iwasawa 1949). The Cauchy family's closure under Möbius maps, which classical
-  has as a fact about a family of laws, is here the set of all calibrations of one map. K slots land on K slots only
-  when τ composed K times is home; otherwise they are slid. Checked exactly on 209 maps.
+  (McCullagh 1992), the density's form c dx/((x − m)² + c²) is unchanged, and the new share is the old with one
+  relation composed, w′ = w ⊕ τ, τ the same for every x. So two calibrations differ by three numbers and no more: a
+  pivot moved, a thumb changed, the slots slid. These are §2's three ways of composing, adding, scaling and relating,
+  each doing one part of every recalibration (classical: Iwasawa 1949). The Cauchy family's closure under Möbius maps,
+  which classical has as a fact about a family of laws, is here the set of all calibrations of one map. K slots land on
+  K slots only when τ composed K times is home; otherwise they are slid. Checked exactly on 209 maps.
 - **A still paint and a moved one.** With the pivot, the thumb and K left as they are, a paint that has not moved
   leaves the same slot, and a change registers only when an edge is crossed. Under the handover it is otherwise: a
   paint that has not moved leaves another bit at every pass, the next digit of its address, and the digits do not end.
   Of 294 rational shares none came to home, the nexus or the horizon in 11 passes, and each one's bits were the binary
-  digits of its heat fraction (classical: Niven; the doubling map); the exact remainder is a fraction twice as long at
-  each pass. So the cycle's writes do not need the paint to move. A finite capacity laid on a continuous paint leaves a
-  remainder at every pass, and under the Cauchy the remainder stands on the same calibrated stage (§5), so one
+  digits of its weight fraction (classical: Niven; the doubling map); the exact remainder is a fraction twice as long
+  at each pass. So the cycle's writes do not need the paint to move. A finite capacity laid on a continuous paint
+  leaves a remainder at every pass, and under the Cauchy the remainder stands on the same calibrated stage (§5), so one
   calibration serves every pass. A lean is paid in the first passes: Bayes–Laplace's carry 1, 0.979, 0.992, 0.998 bits,
   and 0.99999 at the eighth. That a paint moved shows as digits that differ on a second reading; that it has not moved
   is never shown, only bounded, the bound halving at each pass. This ties the tick to nothing: a pass on a still paint
@@ -556,21 +562,21 @@ fractions or to 30 digits, in `plans/calibrated-capacity.md`.
   the step and the reach as they are already tied (R1659) and adds only where the unit comes from.
 
 **What the composition forces of K.** Which K a read is laid in is not forced: K comes with the thumb and the map as
-one package (R1702). That a throttle is a whole number is forced, and by the same two premises as the heat and the pair
-(§2). A map of the relation space to itself that respects the composition is a relation composed with itself K times, K
-a whole number (classical: the circle's endomorphisms); under adding and under scaling any factor will do, and no count
-is singled out. So a discrete count comes out of a continuous composition, whether or not anything flows. The K-fold
-composed with the L-fold is the (K + L)-fold, and one after the other is the KL-fold: the whole numbers, with their sum
-and their product, are the throttles of a relation space (exact in pairs on 33,744 cases). The 1-fold holds nothing
-back and leaves nothing; the least that throttles is 2, the pair. The K that land on home are the slot edges, and
-laying them exactly costs Euler's φ(K), the degree of the edges as algebraic numbers (Lehmer 1933; Niven 1956; found so
-for K = 2 to 13): 1 at K = 2, the one capacity laid in fractions; 2 at K = 3, 4 and 6, one square root, √2 laying four
-slots and √3 six; and at K = 7, 9, 11 and 13 no power of 2, so no chain of square roots lays them (Gauss 1801; Wantzel
-1837). The most slots for a cost of 1, 2, 4, 8, 16, 32 are 2, 6, 12, 30, 60, 120. And no whole K finishes a fraction: a
-rational share other than home and the nexus has an endless address at every K (Niven), so what a count names exactly
-and what a capacity lays exactly meet only at home, the nexus and the horizon. The address of 1/2, taken to 100,000
-digits, is not told from an even paint: 49,957 ones, a longest run of 15, a lean below an even paint's own sampling
-bias at K = 2, 4, 16 and 256. Whether it is even without end is a classical open question, the normality of an
+one package (R1702). That a throttle is a whole number is forced, and by the same two premises as the density and the
+pair (§2). A map of the relation space to itself that respects the composition is a relation composed with itself K
+times, K a whole number (classical: the circle's endomorphisms); under adding and under scaling any factor will do, and
+no count is singled out. So a discrete count comes out of a continuous composition, whether or not anything flows. The
+K-fold composed with the L-fold is the (K + L)-fold, and one after the other is the KL-fold: the whole numbers, with
+their sum and their product, are the throttles of a relation space (exact in pairs on 33,744 cases). The 1-fold holds
+nothing back and leaves nothing; the least that throttles is 2, the pair. The K that land on home are the slot edges,
+and laying them exactly costs Euler's φ(K), the degree of the edges as algebraic numbers (Lehmer 1933; Niven 1956;
+found so for K = 2 to 13): 1 at K = 2, the one capacity laid in fractions; 2 at K = 3, 4 and 6, one square root, √2
+laying four slots and √3 six; and at K = 7, 9, 11 and 13 no power of 2, so no chain of square roots lays them (Gauss
+1801; Wantzel 1837). The most slots for a cost of 1, 2, 4, 8, 16, 32 are 2, 6, 12, 30, 60, 120. And no whole K finishes
+a fraction: a rational share other than home and the nexus has an endless address at every K (Niven), so what a count
+names exactly and what a capacity lays exactly meet only at home, the nexus and the horizon. The address of 1/2, taken
+to 100,000 digits, is not told from an even paint: 49,957 ones, a longest run of 15, a lean below an even paint's own
+sampling bias at K = 2, 4, 16 and 256. Whether it is even without end is a classical open question, the normality of an
 arctangent's digits. Every fact here is classical; the reading, the whole numbers as throttles and φ(K) as what a
 calibration costs, is the series' and was not searched for (`plans/calibrated-capacity.md`).
 
@@ -605,9 +611,9 @@ the arithmetic of pairs. With three, a direction of whole parts is a triple and 
 is the size of a turn (Lagrange 1770; Jacobi 1828 for how many), those of the form 4^a(8b + 7) are the size of no
 direction (Legendre 1798), and turns do not commute. *Farey neighbours are a unit share apart.* Two fractions p/q and
 p′/q′ differ under relating by (p′q − pq′)/(qq′ + pp′), and neighbours among the fractions to a height N by 1/(qq′ +
-pp′), whose heat is the slot between them. So counting lays slots too, about 3N²/π² in the near field, with no root and
-not from the map. Held against the map they fall short of equal slots by a lean that tends to 0.42154 bits whatever N:
-0.39051 the count's own, (ln(3/π²) + 12ζ(3)/π²)/ln 2 (from the even spread of neighbours' heights, Kargaev and
+pp′), whose weight is the slot between them. So counting lays slots too, about 3N²/π² in the near field, with no root
+and not from the map. Held against the map they fall short of equal slots by a lean that tends to 0.42154 bits whatever
+N: 0.39051 the count's own, (ln(3/π²) + 12ζ(3)/π²)/ln 2 (from the even spread of neighbours' heights, Kargaev and
 Zhigljavsky 1997; the constant was searched for and not found stated), and the chord's 0.03104 above, the chord being
 the slope taken from the nexus. *The total can be counted.* The pairs of whole parts to height R, over R², close on
 half the total (0.78539814 at R = 10⁵), a third route beside declaring it and laying it; how fast is Gauss's circle
@@ -619,47 +625,48 @@ end, and the fractions, with the prime shares and the nexus at a fraction, are a
 polynomials: adding, scaling and relating are the only kinds (classical; cited, not worked), and relating alone of them
 reaches its ends (§2). All five are classical and none is a result of the series.
 
-**The same heat at a prime.** The identity that makes the heat the weight relating leaves unchanged is algebra, so it
-holds however size is taken, so long as size respects multiplying. Take size at a prime p, a number small as p divides
-it more often (Hensel 1897): the weight relating leaves unchanged is ds/|1 + s²| again, with that size. What it is like
-turns on whether −1 is a square at p. Where it is not (3, 7, 11, …), relating leaves no share where it was, the total
-is proper, (p + 1)/p, and the p + 1 classes of shares by their remainders are equal slots, with p more in each at every
-further pass: slots named by fractions at no cost, where on the line only K = 2 is (above). Where it is (5, 13, 17, …),
-two shares are left where they were, the w = (1 + is)/(1 − is) of §5 is a number there and turns relating into scaling,
-and there is no total: every shell about a fixed share holds (p − 1)/p. Those are the primes with a prime share, and
-the prime share is the fraction whose composing is one step of that scaling at its own prime and moves no shell at any
-other, so a fraction's factoring into prime shares is its shell at each. At p every share is an edge: the (p + 1)-fold,
-or the (p − 1)-fold, sends it home. The handover there is two-to-one and lands on half the shares only, and after as
-many passes as 2 divides p ± 1 it loses nothing more, so the cycle of §5, a fair which on every pass, is had with size
-taken on the line and not at a prime. And the product for half the total is the heats multiplied: π for all slopes, 2
-at the prime 2, and for each odd prime its total or one shell come to 8, a whole number (Dirichlet 1839: the four exact
-points, and fractions factoring one way). What is painted at a prime is numbers by their remainders, and the primes are
-an even paint there, as their prime shares are on the line (Dirichlet 1837; Hecke 1918, 1920; GPD): how fast that
-paint's lean falls away is the open question about the primes, and it is the paint's, never the stage's (R1699). A
-prime is a K. The whole numbers are browsed K at a time by their remainders: K equal slots, fixed from K alone however
-far the numbers go, and a ring, the first slot joined to the last, on which slots are added and multiplied with no
-count of how many times round (Gauss 1801); that count is what the next act browses, a digit an act. The join of last
-to first is known from inside and takes no N: a step across it is one whole turn, and N is those crossings, counted. On
-the line the seam is the horizon: the handover of a share crosses it exactly when the share is past the nexus, so the
-bit a cycle keeps is whether its handover crossed the seam, and for any K a share's slot is how many times its K steps
-pass the horizon or home (the slot by signs of R1697 and R1700). None of this needs numbers: a ring of K places holding
-fruit closes the same way, and the numbers are a paint on the ring as the fruit would be. A browse of K is its primes'
-browses, side by side and one after another, in one way (a ring of six places is a ring of two and a ring of three
-turned together, so which K split is the rings' own; and a prime needs no number either, being a ring of places that
-every turning other than none takes one place through every place, on which fruit of several kinds, unless all one
-kind, looks different under every turning, which counted is Fermat's theorem, Golomb 1956), and the stage at p is the
-browse p at a time carried on without end, where no whole number is far. The shares at p are a ring too, of p + 1 or p
-− 1, its size found from inside by composing until home returns. The edges of K slots, which cost φ(K) on the line, are
-remainders at p exactly when 2K divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes
-below five million), the primes falling evenly in φ(K) of a browse's K slots: what a capacity costs on the line is how
-rare the primes are at which its edges are remainders, and K = 2 is free on the line and at every odd prime. So for the
-odd primes below 200 and by exact count (`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and
-nothing read is shown at a prime (R1692); what is shown is the heat's form where size is a prime's.
+**The same density at a prime.** The identity that makes the density the weight relating leaves unchanged is algebra,
+so it holds however size is taken, so long as size respects multiplying. Take size at a prime p, a number small as p
+divides it more often (Hensel 1897): the weight relating leaves unchanged is ds/|1 + s²| again, with that size. What it
+is like turns on whether −1 is a square at p. Where it is not (3, 7, 11, …), relating leaves no share where it was, the
+total is proper, (p + 1)/p, and the p + 1 classes of shares by their remainders are equal slots, with p more in each at
+every further pass: slots named by fractions at no cost, where on the line only K = 2 is (above). Where it is (5, 13,
+17, …), two shares are left where they were, the w = (1 + is)/(1 − is) of §5 is a number there and turns relating into
+scaling, and there is no total: every shell about a fixed share holds (p − 1)/p. Those are the primes with a prime
+share, and the prime share is the fraction whose composing is one step of that scaling at its own prime and moves no
+shell at any other, so a fraction's factoring into prime shares is its shell at each. At p every share is an edge: the
+(p + 1)-fold, or the (p − 1)-fold, sends it home. The handover there is two-to-one and lands on half the shares only,
+and after as many passes as 2 divides p ± 1 it loses nothing more, so the cycle of §5, a fair which on every pass, is
+had with size taken on the line and not at a prime. And the product for half the total is the weights multiplied: π for
+all slopes, 2 at the prime 2, and for each odd prime its total or one shell come to 8, a whole number (Dirichlet 1839:
+the four exact points, and fractions factoring one way). What is painted at a prime is numbers by their remainders, and
+the primes are an even paint there, as their prime shares are on the line (Dirichlet 1837; Hecke 1918, 1920; GPD): how
+fast that paint's lean falls away is the open question about the primes, and it is the paint's, never the stage's
+(R1699). A prime is a K. The whole numbers are browsed K at a time by their remainders: K equal slots, fixed from K
+alone however far the numbers go, and a ring, the first slot joined to the last, on which slots are added and
+multiplied with no count of how many times round (Gauss 1801); that count is what the next act browses, a digit an act.
+The join of last to first is known from inside and takes no N: a step across it is one whole turn, and N is those
+crossings, counted. On the line the seam is the horizon: the handover of a share crosses it exactly when the share is
+past the nexus, so the bit a cycle keeps is whether its handover crossed the seam, and for any K a share's slot is how
+many times its K steps pass the horizon or home (the slot by signs of R1697 and R1700). None of this needs numbers: a
+ring of K places holding fruit closes the same way, and the numbers are a paint on the ring as the fruit would be. A
+browse of K is its primes' browses, side by side and one after another, in one way (a ring of six places is a ring of
+two and a ring of three turned together, so which K split is the rings' own; and a prime needs no number either, being
+a ring of places that every turning other than none takes one place through every place, on which fruit of several
+kinds, unless all one kind, looks different under every turning, which counted is Fermat's theorem, Golomb 1956), and
+the stage at p is the browse p at a time carried on without end, where no whole number is far. The shares at p are a
+ring too, of p + 1 or p − 1, its size found from inside by composing until home returns. The edges of K slots, which
+cost φ(K) on the line, are remainders at p exactly when 2K divides that count, and that is so at 1/φ(K) of the primes
+(K = 2 to 16, the primes below five million), the primes falling evenly in φ(K) of a browse's K slots: what a capacity
+costs on the line is how rare the primes are at which its edges are remainders, and K = 2 is free on the line and at
+every odd prime. So for the odd primes below 200 and by exact count (`plans/stage-at-a-prime.md`). Every piece is
+classical. No relation space and nothing read is shown at a prime (R1692); what is shown is the density's form where
+size is a prime's.
 
 **Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703): one
 vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's. The facing
 gives the relation space its orientation: which end is home, all a, and which the horizon, all b. In shares the read
-needs nothing more: the nexus, s = 1, and the heat carry no scale and no point; the weight stays a premise (§2). The
+needs nothing more: the nexus, s = 1, and the density carry no scale and no point; the weight stays a premise (§2). The
 single vantage forces *that* a point is selected: K slots must have edges, the first the nexus, and they cannot leave a
 continuous paint unheld, so a slot is kept each act, and a capacity is never done with it, moved or still. Which slot
 is kept is the play's: the write's tip comes from outside (R1669). "The thumb" stays, as a metaphor for what the
@@ -681,7 +688,7 @@ kept slot laid over the whole again, and the Cauchy is the one map the same afte
 quantization.
 
 **The nexus is the thumb.** The single vantage gives neither relation a size (§6), and its one reference is the thumb,
-the stage's median (R1580): the nexus, a = b, s = 1, is the thumb itself. Half the heat falls where b stands below a
+the stage's median (R1580): the nexus, a = b, s = 1, is the thumb itself. Half the weight falls where b stands below a
 and half where it stands above, whatever N. The nexus has no unit, needs no B = A, and is unmoved by the exchange; and
 "below or above the thumb" is one bit, the K = 2 read, whose single edge is the nexus (R1644, R1677). Two equal
 amounts are the same nexus once sizes are given, a step toward the double vantage.
@@ -691,10 +698,10 @@ compression a pair holds (R1660). A word of log₂ K bits, a byte at K = 256, do
 log₂ K reads, a bit each (§4). One read never writes a word.
 
 **The river and the reservoir.** A picture for the throttle (R1678): N is a river, flowing continuously, the play's; K
-is a reservoir, the relation space laid in K slots of equal heat, the whole river held at every K. The reservoir is not
-a volume (K is a count of slots, with no unit) and does not fill over time (the read is one act; what builds up is the
-record of writes). What keeps the river throttled is the exchange, folding the far field onto the near so that half of
-an endless river stands each side of the nexus. No water device does that: a spillway holds a level by throwing the
+is a reservoir, the relation space laid in K slots of equal weight, the whole river held at every K. The reservoir is
+not a volume (K is a count of slots, with no unit) and does not fill over time (the read is one act; what builds up is
+the record of writes). What keeps the river throttled is the exchange, folding the far field onto the near so that half
+of an endless river stands each side of the nexus. No water device does that: a spillway holds a level by throwing the
 excess away, which the Cauchy never does; a valve meters a rate, and a read has none. The picture is a picture only.
 
 **A far field never outruns the read.** However large the far side grows, the stage's median stays at the nexus (the
@@ -773,8 +780,8 @@ no B*. Its layouts are free to every thing, as the relation space is (R1669): pa
 zoom; none names a setter, and the count and the push are physics, the thing's and the play's.
 
 **K's settings and its trade-off.** K mirrors an instrument's settings, as analogies only (R1663): the thumb the zoom
-(where the nexus sits), K the resolution, the packing about the nexus the aperture (tighter than equal heat sharpens
-the nexus and carries fewer bits: K = 256 at half the nexus step holds 5.15 bits, not 8), equal heat the default
+(where the nexus sits), K the resolution, the packing about the nexus the aperture (tighter than equal weight sharpens
+the nexus and carries fewer bits: K = 256 at half the nexus step holds 5.15 bits, not 8), equal weight the default
 curve, a synthesis of reads exposures stacked. Small K stays near the bit (exact at K = 2, one part); large K reaches
 farther and steps finer at the nexus, pays a root at inner edges and, as faces summed, needs about 0.234 K² parts,
 four times the parts a bit; as K grows without bound the slots become the continuous angle, the double vantage's
@@ -805,15 +812,15 @@ continuous; the pick implies it. The classical pieces are superposition, the int
 the reading is the series'.
 
 **One pair, two uses.** The pair {0, 1} is the same in both acts (R1647). Read, its ends bound the relation space
-between any two parties, the heat over it, the nexus their equal share; written, the record keeps one end, and the old
-nexus becomes an end of the next read. Bits are read over a continuum and written as a choice, the continuum being the
-relation space's and its map's and the read a ring of K places (R1707); the read is not "a continuous bit", since "bit"
-is the record (R1644). Only under the Cauchy is the next read's structure the same again (CBU).
+between any two parties, the density over it, the nexus their equal share; written, the record keeps one end, and the
+old nexus becomes an end of the next read. Bits are read over a continuum and written as a choice, the continuum being
+the relation space's and its map's and the read a ring of K places (R1707); the read is not "a continuous bit", since
+"bit" is the record (R1644). Only under the Cauchy is the next read's structure the same again (CBU).
 
-**The ends and infinity.** In the share's chart home has the most heat and the horizon none, and the horizon is where
-each write's old nexus lands; the exchange swaps them, so which is home is the chart's choice (on the chord both ends
-weigh 1 and the nexus 2). Through the pair a read of capacity K meets infinity, the last slot's far edge, reached in K
-equal steps and met again every cycle (R1648).
+**The ends and infinity.** In the share's chart home has the greatest density and the horizon none, and the horizon is
+where each write's old nexus lands; the exchange swaps them, so which is home is the chart's choice (on the chord both
+ends weigh 1 and the nexus 2). Through the pair a read of capacity K meets infinity, the last slot's far edge, reached
+in K equal steps and met again every cycle (R1648).
 
 **The handover.** After a write keeps a slot, the slot is laid over the whole relation space again, with the kept
 half's nexus as the new home: on the focused slot by s ↦ 2s/(1 − s²), on the diffuse by s ↦ ½(s − 1/s), each a
@@ -842,11 +849,11 @@ steps (K = 2 to 16, exact in whole numbers; `plans/stage-at-a-prime.md` §8). So
 crossings are what writes count, and N is the two together, had by neither alone (R1675, R1607). That the join is how
 reads and writes are connected is a conjecture: what is shown is the bit and the slot as crossings, not that every
 write is one. A second conjecture stands beside it: that the join, the first pointer and the last connected, is how the
-discrete connects to the continuous (R1714). Half of it is shown. K pieces with ends on the line leave some of the heat
-unheld however far out the ends are put; joined, the last piece's far end and the first's are one place, the horizon,
-and nothing is left out (R1630; classically the line with one point added is covered by finitely many pieces, and the
-open line by none with ends). So the join is why K places can hold the whole; how the whole is shared among them is the
-map's (R1700, R1702), and that the join alone is the connection is not shown.
+discrete connects to the continuous (R1714). Half of it is shown. K pieces with ends on the line leave some of the
+weight unheld however far out the ends are put; joined, the last piece's far end and the first's are one place, the
+horizon, and nothing is left out (R1630; classically the line with one point added is covered by finitely many pieces,
+and the open line by none with ends). So the join is why K places can hold the whole; how the whole is shared among
+them is the map's (R1700, R1702), and that the join alone is the connection is not shown.
 
 **What the rings write.** The sieve is the join at work on a row of places, and it asks nothing of what the places
 hold. There are three acts and no other. A ring is begun at a place nothing is written on, with a place for each place
@@ -862,10 +869,10 @@ only: that a write in general is a join's crossing recorded is not shown, and th
 lacks (R1698).
 
 **The tie.** A tie is a place that lands exactly on a join. On the line the places that land are the stage's own edges:
-the edges of K equal-heat slots are the places the K-fold step takes to the horizon or home (K = 2 to 40), so a tie is
-a paint's place being one of those edges. An edge belongs to both slots it parts, so a place on it has two records, the
-two neighbouring slots, and a rule, not the ring, says which is kept (R1646's tie: a value on an edge goes up). On a
-row of counted places a ring of k places is at its join exactly where k divides. So divisibility is a tie, a place's
+the edges of K equal-weight slots are the places the K-fold step takes to the horizon or home (K = 2 to 40), so a tie
+is a paint's place being one of those edges. An edge belongs to both slots it parts, so a place on it has two records,
+the two neighbouring slots, and a rule, not the ring, says which is kept (R1646's tie: a value on an edge goes up). On
+a row of counted places a ring of k places is at its join exactly where k divides. So divisibility is a tie, a place's
 arithmetic is its list of ties, and a prime is a place no shorter ring of two places or more lands on (R1715; 3,000
 places, 430 such, the primes). Counted lots always land on rings of their own, pairing off ending on their common
 measure; lengths with no common measure never do (Euclid, *Elements* X.2); and with a continuous paint a tie almost
@@ -920,8 +927,8 @@ division with remainder, the doubling map and its digits, the winding number, th
 laid round the circle), and there is no number the classical account lacks (R1698).
 
 **One write, two routes: a guarantee.** A write of K slots can be had two ways.
-- **Held whole.** Every two neighbouring spans of equal heat are a fair beam, K − 1 beams in a tree. With the paint in
-  the slots, all of them tip at once, and the write is the path down them.
+- **Held whole.** Every two neighbouring spans of equal weight are a fair beam, K − 1 beams in a tree. With the paint
+  in the slots, all of them tip at once, and the write is the path down them.
 - **Read at K = 2, log₂ K times.** Each read splits only at home. Between reads, the handover lays the kept half over
   the whole relation space by s ↦ ½(s − 1/s).
 
@@ -939,13 +946,13 @@ digits, which is classical, so it is a reproduction. The statement in shares, as
 series'.
 
 **Only the Cauchy.** The converse holds too.
-- **The address.** The signs of s, h(s), h(h(s)), … spell a binary number, and that number is the Cauchy's heat
+- **The address.** The signs of s, h(s), h(h(s)), … spell a binary number, and that number is the Cauchy's weight
   fraction from the left horizon. So the Cauchy's slots are defined by signs alone, with no total and no π. Checked
   against ½ + arctan(s)/π, the double vantage's name for it, it agrees within 4·10⁻¹¹⁵.
 - **At one K.** Lay the K slots by any other law with its median at home. The two routes then agree for every paint
   exactly when each slot's middle lies in the Cauchy slot that holds its pair at K/2.
 - **At every K.** They agree at every K only when the law is the Cauchy (UNQ runs 1 and 2).
-- **The band.** A law whose heat fraction differs from the Cauchy's by at most δ keeps the routes together for every
+- **The band.** A law whose weight fraction differs from the Cauchy's by at most δ keeps the routes together for every
   K ≤ 1/2δ, so the band closes on the Cauchy as K grows. The chord's equal steps part them at K = 32. A law laid in
   s^σ, which keeps home, the nexus and the exchange, parts them at K = 1024 when σ = 1 ± 1/128. In all 27 laws tried,
   the parting came at the first power of 2 past 1/2δ or the next.
@@ -963,9 +970,9 @@ pairs: in it two land together and no third, so the bit is a bit in every one. O
 each direction: a direction is a turn that composed with itself is home, and the which at home is which relation space.
 The weight is not kept. Composing leaves unchanged d³w/(1 + |w|²)², under which a turn's share t about its direction
 has weight t²/(1 + t²)², its nexus not its median (0.18169 inside it); the two that land together carry weights as t²
-to 1, and added they give exactly 1/(1 + t²). So one handover takes the three-party weight to the pair's heat, its
+to 1, and added they give exactly 1/(1 + t²). So one handover takes the three-party weight to the pair's density, its
 which telling 2 − 1/ln 2 = 0.55730 bits, and every later one is a whole bit on an unchanged stage. On directions, with
-a home named, the two carry weights as t to 1, and the even weight closes on the pair's heat by a factor of 4 a pass
+a home named, the two carry weights as t to 1, and the even weight closes on the pair's density by a factor of 4 a pass
 (the which 0.79825, 0.99335, 0.99963 bits). So three parties are held as a direction and a relation space about it;
 that relation space carries the cycle, and the direction is not had by a handover (§1, "More than two"; R1564). The
 edges of three equal slots, which cost a pair a square root (§3), are whole numbers in the relation space about (1, 1,
@@ -1080,10 +1087,9 @@ the tick is tied to something the cycle names, the world of cycles is a reading,
 
 **Sizes or none.** The two vantages differ on one question: does the relation get sizes? (R1674, R1681)
 
-- The **single vantage** (SHV) gives a and b no size. It reads how they stand, the share s = b/a or the chord's
-  a = 1/(1 + s), held in K slots, half the heat each side of the nexus whatever N. Its one declaration is the thumb as
-  the
-  median (R1580).
+- The **single vantage** (SHV) gives a and b no size. It reads how they stand, the share s = b/a or the chord's a =
+  1/(1 + s), held in K slots, half the weight each side of the nexus whatever N. Its one declaration is the thumb as
+  the median (R1580).
 - The **double vantage** (DHV) gives a a size A and b a size B and declares them equal, B = A. That buys a closed
   figure, the
   sphere held whole, with a total 2A, scale, places, a mean, the circle and π. It assumes what there is fits, so every
@@ -1169,9 +1175,9 @@ second relation space (R1682, R1694).
 
 **Take any point; from it pick another.** That is geometry's way in (R1156, R1157), and it describes the outcome, never
 an act: nothing picks, a thing faces and the single vantage forces the selected point (§3; R1701, R1703). The point
-taken is the **pivot**. Alone it has every direction from it, all alike: no heat, no corner, no near or far, no length
-(R1286). The selected point breaks that sameness. What is picked is not one point in a relation space but the
-**relation space** itself, the whole heat map, centred on the pick (R1590). Nothing selects the pair (R1631).
+taken is the **pivot**. Alone it has every direction from it, all alike: no density, no corner, no near or far, no
+length (R1286). The selected point breaks that sameness. What is picked is not one point in a relation space but the
+**relation space** itself, the whole density map, centred on the pick (R1590). Nothing selects the pair (R1631).
 
 **The thumb.** The gap from the pivot to the point picked is the **thumb**, the one length given (R1154). It is forced,
 neither measured nor chosen: the single vantage forces the point (§3), and whatever is selected is one thumb off; "the
@@ -1195,15 +1201,15 @@ and the turn does not keep it; so the hypotenuse is the one consistent choice, a
 readings. Dividing x² + y² + z² = r² by x² gives 1 + s² + s₂² = (r/x)², done to the readings, never to the thumb.
 "Radius" is the double vantage's word for the hypotenuse (R1110).
 
-**The turn, and the premise it carries.** For the read the relation space is the heat map, given at every reading at
+**The turn, and the premise it carries.** For the read the relation space is the density map, given at every reading at
 once (R1540, R1541, R1546); the **turn** is how the double vantage draws it. The turn keeps the hypotenuse, so a² + b²
 = 1 in every direction. That is not free: a drawing that is one motion repeated, continuous, and returns after a whole
 turn keeps exactly one inner product, and in it the legs are square (OFS Proposition 3(g); R263, R547). So the premise
 is a rigid motion that returns. Other measures taken as the length kept (the sum, a + b = 1, a pick on a straight edge;
-the largest component, on a square) give other heats; only the round one gives the Cauchy (§2's four fills, FRM). Every
-rational direction with rational shares comes from one half-slope t: a = (1 − t²)/(1 + t²), b = 2t/(1 + t²) (G3).
+the largest component, on a square) give other densities; only the round one gives the Cauchy (§2's four fills, FRM).
+Every rational direction with rational shares comes from one half-slope t: a = (1 − t²)/(1 + t²), b = 2t/(1 + t²) (G3).
 
-**The heat per unit of slope.** Each step ds carries heat ds/(1 + s²) = a²·ds (G5), the Cauchy's shape before any
+**The weight per unit of slope.** Each step ds carries weight ds/(1 + s²) = a²·ds (G5), the Cauchy's shape before any
 constant. It is the cost of laying the readings on a line (R1163, R1170): lay each s as a place on a line square to a
 one thumb out, the lighthouse's shore, and a step ds along the line moves the pick by a²·ds, one a for the slant and
 one for the line's being 1/a thumbs out. No angle, no arctangent, no change of variable. On a screen of n readings
@@ -1211,13 +1217,11 @@ there is one slant and n factors of distance, so the measure per unit of screen 
 1/(1 + s²) in the plane, (1 + s² + s₂²)^(−3/2) in space (GEN run 3). The lighthouse, the flat screen's cos³ and the
 Jacobian of central projection are classical; that they are one cost is the paper's reading.
 
-**The exchange, the corner, the horizon.** Laid on the other leg's line the slope is 1/s, the exchange, and the heat is
-the same read either way, so as much lies below s = 1 as above: the **corner** halves the heat with no total (G6). The
-heat
-thins to nothing while the slope runs on: the **horizon**, s = ∞ in the slope chart, a = 0 on the chord, an end.
-Weighted
-by heat, s·ds/(1 + s²) never closes: a median and no mean (G7). The quartiles are √2 − 1 and √2 + 1, values the double
-vantage computes; a read has the order, the corner and the directions.
+**The exchange, the corner, the horizon.** Laid on the other leg's line the slope is 1/s, the exchange, and the density
+is the same read either way, so as much lies below s = 1 as above: the **corner** halves the weight with no total (G6).
+The density thins to nothing while the slope runs on: the **horizon**, s = ∞ in the slope chart, a = 0 on the chord, an
+end. Weighted by the density, s·ds/(1 + s²) never closes: a median and no mean (G7). The quartiles are √2 − 1 and √2 +
+1, values the double vantage computes; a read has the order, the corner and the directions.
 
 **The total and the one constant.** On the chord the total is a proper integral, ∫₀¹ da/(a² + b²), both ends reached;
 its value, 1.5707963…, is a completion, named π/2 in the angle's chart (R1633, R1639; §2). Dividing by it is the only
@@ -1226,24 +1230,26 @@ the pivot (R1591); that the two multiply to 1 is arithmetic, that they sit at th
 and nothing performs the product (R1389, R1592). No rational step of the turn reaches the horizon; of all rational
 half-slopes only 0 and 1 come back home (G8).
 
-**Turns compose.** s ⊕ t = (s + t)/(1 − st), exactly in fractions, and the composed shares again square to 1. The heat
-is the one weight composition leaves alone (G4, G5). The landing map w(s) = (1 + is)/(1 − is) sends home to +1, the
-corner to i, the horizon toward −1, and a pointing and its exchange multiply to w(s)·w(1/s) = −1 for every s (G12): the
-read's form of Euler's identity, whose one member pairing home with the horizon, e^(iπ) = −1, is the double vantage's.
+**Turns compose.** s ⊕ t = (s + t)/(1 − st), exactly in fractions, and the composed shares again square to 1. The
+density is the one weight composition leaves alone (G4, G5). The landing map w(s) = (1 + is)/(1 − is) sends home to +1,
+the corner to i, the horizon toward −1, and a pointing and its exchange multiply to w(s)·w(1/s) = −1 for every s (G12):
+the read's form of Euler's identity, whose one member pairing home with the horizon, e^(iπ) = −1, is the double
+vantage's.
 
 **Two rotations** (R1595). The double vantage rotates by θ ↦ θ + t, which needs B = A. The single vantage rotates by
-tangent addition, s ↦ (s + t)/(1 − st), which leaves the heat map in place: the standpoint m + iγ = i goes to (i +
+tangent addition, s ↦ (s + t)/(1 − st), which leaves the density map in place: the standpoint m + iγ = i goes to (i +
 t)/(1 − it) = i exactly, for every t (R243's undetectable turn). A turn moves the paint, not the stage. An off-home
-heat map is carried as a point (McCullagh 1992): at t = 1, centre 1 width 1 goes to centre −1 width 2. A shift s ↦ s +
-c keeps the width and moves the centre: on a line one thumb off, that is the pivot moved, parallax, a write (§9). Both
-keep a Cauchy a Cauchy, and they agree only near home for a small turn. **Checked** exactly, and in two million draws:
-a turn of 0.7 left the centred map at median 0.0001, width 0.999; t = 1 took 1 + i to median −0.9992, width 2.0001.
+density map is carried as a point (McCullagh 1992): at t = 1, centre 1 width 1 goes to centre −1 width 2. A shift s ↦ s
++ c keeps the width and moves the centre: on a line one thumb off, that is the pivot moved, parallax, a write (§9).
+Both keep a Cauchy a Cauchy, and they agree only near home for a small turn. **Checked** exactly, and in two million
+draws: a turn of 0.7 left the centred map at median 0.0001, width 0.999; t = 1 took 1 + i to median −0.9992, width
+2.0001.
 
 **Trigonometry is the double vantage's** (R1577, R1579). The double vantage's circle is x = A cos θ, y = B sin θ, round
 only
 when B = A; cos and sin exist only because it declares B = A. Divided by x², the circle's equation is 1 + s² = (r/x)²,
 and
-turned over, 1/(1 + s²) = (x/r)² = a², the read's heat. So the circle and the Cauchy are one equation in two
+turned over, 1/(1 + s²) = (x/r)² = a², the read's density. So the circle and the Cauchy are one equation in two
 denominators:
 
 | | the double vantage's circle | the read's Cauchy |
@@ -1292,26 +1298,22 @@ does not own the Cauchy; it is the read's route. "Find the turn" becomes "find t
 standpoints the Fisher metric of C(m, γ) is (dm² + dγ²)/(2γ²), half the Poincaré metric, the divergence 2·ln cosh(d/2)
 (Chyzak and Nielsen); at one foot it is |ln r| for heights in ratio r. **Checked** (FRG).
 
-**What the heat is counted per.** Per direction there is none. Per slope, 1/(1 + s²); per unit of a flat screen,
-(1 + r²)^(−3/2) over 2π: the 2D Cauchy, 0.35 of its peak at r = 1, ⅛ at √3, none at the horizon; half-peak at
-r = √(2^(2/3) − 1) ≈ 0.77, with a fifth of the directions inside; the share within r, 1 − 1/√(1 + r²), half within √3. A
-camera's vignetting is that heat times one more (1 + r²)^(−1/2) for the aperture's slant: 0.35 against the photograph's
-0.25 at one thumb. The heat is the half-plane's Poisson kernel, and stepping back composes kernels as e^(−d|k|):
-Laplace's
-equation, steady, not the heat equation, the Gaussian e^(−tk²). "Heat" is a weight over readings, never diffusion in
-time. Heat maps have no boundary, so they add without reconciling: readings added give one Cauchy (standpoints adding,
-z₁ + z₂); maps overlaid stay two peaks. Averaging n readings gives the same Cauchy, no narrower; the median gains.
+**What the density is counted per.** Per direction there is none. Per slope, 1/(1 + s²); per unit of a flat screen, (1
++ r²)^(−3/2) over 2π: the 2D Cauchy, 0.35 of its peak at r = 1, ⅛ at √3, none at the horizon; half-peak at r =
+√(2^(2/3) − 1) ≈ 0.77, with a fifth of the directions inside; the share within r, 1 − 1/√(1 + r²), half within √3. A
+camera's vignetting is that density times one more (1 + r²)^(−1/2) for the aperture's slant: 0.35 against the
+photograph's 0.25 at one thumb. The density is the half-plane's Poisson kernel, and stepping back composes kernels as
+e^(−d|k|): Laplace's equation, steady, not the heat equation, the Gaussian e^(−tk²). The density is a weight over
+readings, never diffusion in time. Density maps have no boundary, so they add without reconciling: readings added give
+one Cauchy (standpoints adding, z₁ + z₂); maps overlaid stay two peaks. Averaging n readings gives the same Cauchy, no
+narrower; the median gains.
 
-**Gradients** (R1597). A read has rates exactly: heat 1/(1 + s²), gradient −2s/(1 + s²)², had over the whole map at
-once.
-A potential is a total from the far end of distance, fixed up to a constant, which no finite span reaches; physics
-measures
-gradients and carries potentials as bookkeeping. A gradient belongs to a chart: per slope it is zero at home and
-steepest
-at s = 1/√3, −9/(8√3) ≈ −0.6495; per ln s, heat ½ sech(ln s), it is zero at the corner. The stage's gradient is the same
-for
-every read; the paint's tells reads apart. Following a gradient moves the pivot, a write: finding by gradient is read,
-step, read.
+**Gradients** (R1597). A read has rates exactly: density 1/(1 + s²), gradient −2s/(1 + s²)², had over the whole map at
+once. A potential is a total from the far end of distance, fixed up to a constant, which no finite span reaches;
+physics measures gradients and carries potentials as bookkeeping. A gradient belongs to a chart: per slope it is zero
+at home and steepest at s = 1/√3, −9/(8√3) ≈ −0.6495; per ln s, density ½ sech(ln s), it is zero at the corner. The
+stage's gradient is the same for every read; the paint's tells reads apart. Following a gradient moves the pivot, a
+write: finding by gradient is read, step, read.
 
 **Calculus.** The pivot carries the rate, 1/(1 + s²), a fraction at every fractional s with no limit taken: the
 derivative, needing no Ω. The relation space carries the total: the integral, a completion. The turn between them is
@@ -1356,21 +1358,19 @@ numbers **checked**.
 
 **Near and far.** The split is at one thumb on every direction. In the near field a thing reads as d/A, in proportion;
 in
-the far field as A/d, in ratios: one in two, one in four, one in eight (R1116, R1117). The heat in distance,
+the far field as A/d, in ratios: one in two, one in four, one in eight (R1116, R1117). The density in distance,
 (1/π)·sech(ln(d/A)), splits half and half at the thumb: sech is 0.8 at two thumbs, 0.47 at four, 0.25 at eight, and the
 share beyond is 0.295, 0.156, 0.079. Laid by address count the far field runs 1 + ln(d/A); laid in place, 2 − A/d. The
 Cauchy itself has no near and far: the split is an overlay the thumb lays on it, and its law is a chart chosen (R703).
 The
 point picked is where the read is finest, the focus at the corner (R500, R701); another selected point moves the split, no law
-moving with it (R1107). Per ln s the heat is 2ab = sech(ln s), the same at s and 1/s.
+moving with it (R1107). Per ln s the density is 2ab = sech(ln s), the same at s and 1/s.
 
 **The crosshairs.** The pivot's two legs crossed at one thumb are the crosshairs: the corner is their diagonal, √2
-thumbs in
-the plane and √3 in space. In the 2D Cauchy the share within one thumb of the centre is 1 − 1/√2 = 0.293, the hot spot.
-Laid flat on Lambert's equal-area map about the centre, a reading r lands at radius √(2(1 − 1/√(1 + r²))), so equal
-rings
-hold equal shares; its radial scale is off by 0.9%, 3.4% and 7.6% at what the double vantage calls 15°, 30° and 45°
-(`crosshairs.html`). Three thumbs at the crosshair: THM.
+thumbs in the plane and √3 in space. In the 2D Cauchy the share within one thumb of the centre is 1 − 1/√2 = 0.293, the
+dense spot. Laid flat on Lambert's equal-area map about the centre, a reading r lands at radius √(2(1 − 1/√(1 + r²))),
+so equal rings hold equal shares; its radial scale is off by 0.9%, 3.4% and 7.6% at what the double vantage calls 15°,
+30° and 45° (`crosshairs.html`). Three thumbs at the crosshair: THM.
 
 **A is a zoom; K comes first.** The thumb places the read and K sets how finely it is laid (R1661): a small thumb is
 fine
@@ -1379,38 +1379,33 @@ near, a large one fine far, and re-sizing is not zooming. The cull's span is (2K
 A ring of 23 tools at A = 8 across 1,200 pixels is the toolbar's case, where the line chart tells about 27 apart.
 **Where K goes** (KAL, runs 1 and 2; R1628): slots spent all near the corner carry 1 + ½·log₂(K − 1) bits with an error
 in
-ln r of at least 0.375; laid by the square root of the heat's density they place best, error about (ln K)/K, twice the
+ln r of at least 0.375; laid by the square root of the density they place best, error about (ln K)/K, twice the
 best
 at K = 512; the prediction was killed by 0.012 bits. Lambert's rings fall at √(j/(K − j)), within 0.05% at K = 512.
 
-**Something to read in every doubling.** The heat at 2^k thumbs is sech(k ln 2): a read finds something at every scale,
-a
-decimal digit per 3⅓ doublings; measured on the walk at about 4.5 doublings a factor against π/ln 2 ≈ 4.53 (TWK runs 4
-and
-5). As a control, the read is a dial: s = sinh ζ, the corner at ζ = 0.881, a turn of the dial a scale (`dial.js`, the
-calendar's; Shepard 1964 for a scale that never ends). A record at the size of what it records is a map at full scale
-(Carroll 1893, Borges 1946); a circle that cycles is N known (R1289; PYT, BLD).
+**Something to read in every doubling.** The density at 2^k thumbs is sech(k ln 2): a read finds something at every
+scale, a decimal digit per 3⅓ doublings; measured on the walk at about 4.5 doublings a factor against π/ln 2 ≈ 4.53
+(TWK runs 4 and 5). As a control, the read is a dial: s = sinh ζ, the corner at ζ = 0.881, a turn of the dial a scale
+(`dial.js`, the calendar's; Shepard 1964 for a scale that never ends). A record at the size of what it records is a map
+at full scale (Carroll 1893, Borges 1946); a circle that cycles is N known (R1289; PYT, BLD).
 
-**Heat and paint.** The heat is the read's; the **paint** is what arrives, coloured light, a count, a state (R1560). No
-colour carries distance: the *of* is the paint, the *per* the read (Gibson 1979 for the hand's case). The payload is not
-lost
-under the heat, four ways: by ratios (Stokes U/Q; Faraday rotation, RM·λ², Burn 1966); by dividing the heat out, a flat
-field; by undoing the blur, the Cauchy kernel e^(−γ|k|), though "unique in principle is not the same as stable"; and by
-averaging. A shape drawn by Cauchy kernels is a sum of wrapped Cauchys, the Takenaka–Malmquist basis (Qian and Wang
-2011):
-the best 85 circles held an outline to a part in a thousand with eleven such terms, ten against nineteen of the even
-grid's
-(EPI).
+**Density and paint.** The density is the read's; the **paint** is what arrives, coloured light, a count, a state
+(R1560). No colour carries distance: the *of* is the paint, the *per* the read (Gibson 1979 for the hand's case). The
+payload is not lost under the density, four ways: by ratios (Stokes U/Q; Faraday rotation, RM·λ², Burn 1966); by
+dividing the density out, a flat field; by undoing the blur, the Cauchy kernel e^(−γ|k|), though "unique in principle
+is not the same as stable"; and by averaging. A shape drawn by Cauchy kernels is a sum of wrapped Cauchys, the
+Takenaka–Malmquist basis (Qian and Wang 2011): the best 85 circles held an outline to a part in a thousand with eleven
+such terms, ten against nineteen of the even grid's (EPI).
 
 **The lighthouse and Mercator.** A lamp at distance β from a shore turning evenly lands at (x − α)/β = tan θ, the double
 vantage's form; read β from half the interquartile range, α from the median. Mercator's chart (1569) stretches latitude
 as
 tan ψ′ = tan ψ/c, Greenland some fourteen times its area; an ellipse at c ≠ 1 is the same turn in other units (R1614).
 
-**A moving sky.** Aberration is z ↦ z/k, k = e^η, a Möbius map: the stage unmoved, the paint slid. The sky's even heat,
-(1/π)·dA/(1 + |z|²)², is carried to density D²/4π, with D = √(1 − β²)/(1 − β cos θ′), and the D⁴ of a moving source is
-D² × D². In pseudorapidity, ξ = −ln tan(θ/2), aberration is a slide by η. The rapidity is no read: it is a coordinate of
-the map between standpoints (R827).
+**A moving sky.** Aberration is z ↦ z/k, k = e^η, a Möbius map: the stage unmoved, the paint slid. The sky's even
+density, (1/π)·dA/(1 + |z|²)², is carried to density D²/4π, with D = √(1 − β²)/(1 − β cos θ′), and the D⁴ of a moving
+source is D² × D². In pseudorapidity, ξ = −ln tan(θ/2), aberration is a slide by η. The rapidity is no read: it is a
+coordinate of the map between standpoints (R827).
 
 ## 9. Extents and amounts
 
@@ -1524,16 +1519,13 @@ vantage's cube. Sweeping the thumbs one after another by angle piles directions 
 near field 0.233, not ⅓); swept together the fill is even, Haar's measure (SWP). A linear map gives an elliptical
 Cauchy, the standpoint 5 numbers in space against the plane's m + iγ.
 
-**The wedge is the double vantage's; a read has the hemisphere's heat.** The wedge with its faces and edges is drawn
-whole
-from outside. A read has the heat over every direction in front out to the horizon, hottest where it points; pointed
-down
-the diagonal [1 : 1 : 1], every pair is at its corner. A screen of half-width slope 1.2 on a 16:9 window takes about
-1.78 of
-the 2π in front, some 28% of directions and heat; no flat screen reaches the horizon (`sky-city.html`). An equal-area
-disc
-reads as a ball and gives the read a false shape. In a cube of dots read from one of them (`heat-cube.html`, 12 a side),
-436 lie nearer than one thumb and 1,291 farther, each field holding half the heat; the box closes, the heat map is open.
+**The wedge is the double vantage's; a read has the hemisphere's density.** The wedge with its faces and edges is drawn
+whole from outside. A read has the density over every direction in front out to the horizon, densest where it points;
+pointed down the diagonal [1 : 1 : 1], every pair is at its corner. A screen of half-width slope 1.2 on a 16:9 window
+takes about 1.78 of the 2π in front, some 28% of directions and weight; no flat screen reaches the horizon
+(`sky-city.html`). An equal-area disc reads as a ball and gives the read a false shape. In a cube of dots read from one
+of them (`heat-cube.html`, 12 a side), 436 lie nearer than one thumb and 1,291 farther, each field holding half the
+weight; the box closes, the density map is open.
 
 **The sphere without B, and the cone of one read.** A, B and C held as amounts make the double vantage's sphere. With B
 unknown two things go: the sign (the sphere folds onto the projective plane) and the closing (the great circle square
@@ -1545,14 +1537,14 @@ size, which is why A only zooms. In the plane, a quarter disc with its arc again
 **One pick, three surfaces, and where π enters.** The pivot and the pick set three surfaces touching at the pick: the
 screen, the thumb's sphere x² + y² + z² = A², and the near sphere on the diameter from pivot to pick. Inversion in the
 thumb's sphere, d ↦ A²/d, swaps the screen and the near sphere, the pivot with the horizon, and carries the far field
-onto the near, which is why each holds half of every direction's distance heat, A/(Ω(A² + d²)) along a ray. Projection
-from the pivot carries measure for measure: 1 + s² + s₂² = (A/x)², area A²·ds·ds₂/(1 + s² + s₂²)^(3/2), exactly the 2D
-Cauchy over the front half. Free with the pick, with no π: the heat, the ratios, the corner halving, the shares round
-the centre. Every total takes π: 4πA², and the 1/(2π). **The Cauchy is the single vantage's, given by the pick; the
-sphere held whole, closed and even, is the double vantage's, inferred with π.** Without π, by differences: one read
-gives a direction, two a distance, three a curvature (Menger, curvature² = 16·Area²/(a²b²c²), in fractions); a loop of
-three reads on a surface returns turned by its excess (Girard), whose half-slope is a fraction (Van Oosterom–Strackee);
-summed over the whole, 4π (SCI; `thumb-sphere.html`).
+onto the near, which is why each holds half of every direction's weight in distance, the density A/(Ω(A² + d²)) along a
+ray. Projection from the pivot carries measure for measure: 1 + s² + s₂² = (A/x)², area A²·ds·ds₂/(1 + s² + s₂²)^(3/2),
+exactly the 2D Cauchy over the front half. Free with the pick, with no π: the density, the ratios, the corner halving,
+the shares round the centre. Every total takes π: 4πA², and the 1/(2π). **The Cauchy is the single vantage's, given by
+the pick; the sphere held whole, closed and even, is the double vantage's, inferred with π.** Without π, by
+differences: one read gives a direction, two a distance, three a curvature (Menger, curvature² = 16·Area²/(a²b²c²), in
+fractions); a loop of three reads on a surface returns turned by its excess (Girard), whose half-slope is a fraction
+(Van Oosterom–Strackee); summed over the whole, 4π (SCI; `thumb-sphere.html`).
 
 **A sphere needs a mechanism; the Cauchy does not** (R1516, R1521). The Cauchy is given whole. A sphere held whole is
 eight quarter turns joined (R1637), and that needs the same thumb, the same step repeated, signs held, and in space one
@@ -1572,45 +1564,52 @@ the composition fails exactly at g₁·g₂ = 1 and unit quaternions take over (
 two, a loop comes back turned.
 
 **Three loops.** A turn and a scaling close. Two turns leave cos(Θ/2) = 1 − 2·sin²(α/2)·sin²(β/2)·sin²φ, about αβ·sin φ
-(1.741° at 10° and 10°, against 1.745°), bounded. A turn and an unequal stretch, B = cA, leave
-cosh ζ = 1 + 2·sin²α·sinh²(½ ln c), about |α·ln c|, the same at c and 1/c (0.220 against 0.209 at α = 0.3, c = 2),
-growing
-n-fold when repeated: they close only at c = 1 (BRL). Two boosts along one axis add rapidities; along two,
-Thomas–Wigner,
-tan(Θ/2) = ab·sin φ/(1 + ab·cos φ), inferred from three stars with no frequency or distance, its small loop ε²·sin φ, of
-curvature −1 against the turns' +1 (TWG, to 10⁻⁵⁸; Thomas 1926, Wigner 1939; Liouville for the premise that
-angle-keeping maps of the sky are Möbius). Held as pairs at rational half-slopes, two boosts leave the turn 1 + q p̄ in fractions, and Thomas's
-step is exact in slopes, tan(Ω/2)/t = (1 − γ)/(1 + γt²), its ½ the limit of γ²/(γ + 1); the angle route reaches 1 − γ only
-as the step shrinks, and a cycle of steps keeps the pair exactly at a price in bits each step (THP run 1; Thomas 1926; the
-pair is Ungar's gyration); the angle route's departure is the arctangents' series, its terms growing as γ^(k+1)·t^(2k) (THP
-run 2, to γ ≈ 99.5). Kept through the cycle in K slots of the frame's turn, the step is held to log₂ K binary digits of a turn and
-its rounding repeats: nothing is kept until the step reaches past the middle of home's slot (K = 256 here), and above it the drift is linear; the count of steps with the one
-step pair keeps the whole exactly in 29 bits (KSC run 1). Laid about the kept frame with the thumb at the step's own scale,
-the slots keep a turn at every K and the drift falls one to three orders at the same K; with the thumb geared by the one-bit
-read, K = 2 and no call, the drift stops at a leftover slope of 0.0026, paid for by a thumb that gains a bit each step (KSC run 2). When the step varies, the count's shortcut is gone and the one-bit
-cycle follows only with memory in its gear: a gear that only converges fails, one that re-opens follows a smooth change but
-sinks below a jump, and a floor on its step bounds a jump's lag (a leftover slope of 0.21 here) by giving up precision (KSC run 3). The slots need no call: read by the handover's signs they are the slots the angle route gives at
-every K to 2²⁰, and the kept middle needs only square roots; a gear moved in equal heat is no cheaper than one moved in the
-slope, so the read is free in heat and the thumb's write cheapest in the slope (KSC run 4, HOV's route). KSC's errors are leftover slopes, the whole's pair against the kept frame's with whole turns counted, and runs 1 to 3's angles are the writer's (R1697); carried again with every transcendental call barred, the whole turn's slots read by the handover on the frame's pair, they come out the same in every slot and slope, the whole turns counted only when the kept pair keeps its sign (KSC runs 5 and 6). With the step drawn at random, a one-bit gear keeps the median and the whole drifts from it by the mean's excess; its memory pays only on a play with memory of its own, and a play with none is kept only by holding more of each step in the read (KSC run 7). A floor carried as an amount ties the gear to one zoom of the play; for a gear with no amount, a ratio floor or the gear in the log of the thumb, a zoom is only a move of its start (KSC run 8, R1449, R1635). On a periodic play a gear whose moves up and down undo each other falls into an exact cycle and carries its start for ever as which cycle, its record bounded; a ratio floor never repeats, pays about six bits an act, and still keeps part of its start (KSC run 9). On a measured stream, the solar wind's density, the one-bit write keeps the read at the stream's corner by a count, half the hours above the thumb, where a mean carried at the same rate has 43% above it (SWN run 1, R1605).
+(1.741° at 10° and 10°, against 1.745°), bounded. A turn and an unequal stretch, B = cA, leave cosh ζ = 1 +
+2·sin²α·sinh²(½ ln c), about |α·ln c|, the same at c and 1/c (0.220 against 0.209 at α = 0.3, c = 2), growing n-fold
+when repeated: they close only at c = 1 (BRL). Two boosts along one axis add rapidities; along two, Thomas–Wigner,
+tan(Θ/2) = ab·sin φ/(1 + ab·cos φ), inferred from three stars with no frequency or distance, its small loop ε²·sin φ,
+of curvature −1 against the turns' +1 (TWG, to 10⁻⁵⁸; Thomas 1926, Wigner 1939; Liouville for the premise that
+angle-keeping maps of the sky are Möbius). Held as pairs at rational half-slopes, two boosts leave the turn 1 + q p̄ in
+fractions, and Thomas's step is exact in slopes, tan(Ω/2)/t = (1 − γ)/(1 + γt²), its ½ the limit of γ²/(γ + 1); the
+angle route reaches 1 − γ only as the step shrinks, and a cycle of steps keeps the pair exactly at a price in bits each
+step (THP run 1; Thomas 1926; the pair is Ungar's gyration); the angle route's departure is the arctangents' series,
+its terms growing as γ^(k+1)·t^(2k) (THP run 2, to γ ≈ 99.5). Kept through the cycle in K slots of the frame's turn,
+the step is held to log₂ K binary digits of a turn and its rounding repeats: nothing is kept until the step reaches
+past the middle of home's slot (K = 256 here), and above it the drift is linear; the count of steps with the one step
+pair keeps the whole exactly in 29 bits (KSC run 1). Laid about the kept frame with the thumb at the step's own scale,
+the slots keep a turn at every K and the drift falls one to three orders at the same K; with the thumb geared by the
+one-bit read, K = 2 and no call, the drift stops at a leftover slope of 0.0026, paid for by a thumb that gains a bit
+each step (KSC run 2). When the step varies, the count's shortcut is gone and the one-bit cycle follows only with
+memory in its gear: a gear that only converges fails, one that re-opens follows a smooth change but sinks below a jump,
+and a floor on its step bounds a jump's lag (a leftover slope of 0.21 here) by giving up precision (KSC run 3). The
+slots need no call: read by the handover's signs they are the slots the angle route gives at every K to 2²⁰, and the
+kept middle needs only square roots; a gear moved in equal weight is no cheaper than one moved in the slope, so the
+read is free in weight and the thumb's write cheapest in the slope (KSC run 4, HOV's route). KSC's errors are leftover
+slopes, the whole's pair against the kept frame's with whole turns counted, and runs 1 to 3's angles are the writer's
+(R1697); carried again with every transcendental call barred, the whole turn's slots read by the handover on the
+frame's pair, they come out the same in every slot and slope, the whole turns counted only when the kept pair keeps its
+sign (KSC runs 5 and 6). With the step drawn at random, a one-bit gear keeps the median and the whole drifts from it by
+the mean's excess; its memory pays only on a play with memory of its own, and a play with none is kept only by holding
+more of each step in the read (KSC run 7). A floor carried as an amount ties the gear to one zoom of the play; for a
+gear with no amount, a ratio floor or the gear in the log of the thumb, a zoom is only a move of its start (KSC run 8,
+R1449, R1635). On a periodic play a gear whose moves up and down undo each other falls into an exact cycle and carries
+its start for ever as which cycle, its record bounded; a ratio floor never repeats, pays about six bits an act, and
+still keeps part of its start (KSC run 9). On a measured stream, the solar wind's density, the one-bit write keeps the
+read at the stream's corner by a count, half the hours above the thumb, where a mean carried at the same rate has 43%
+above it (SWN run 1, R1605).
 
 **Gauss–Bonnet, from no standpoint and from one.** Whole, it is Girard (1629), Gauss (1828), Bonnet (1848): 4π for the
 sphere, the double vantage's, a completion. From one standpoint the turn between frames is ρ = −z_ij/z_ji, composed by
-⊕,
-and the leftover's half-slope squared is rational (HLX); the angle sum's π is a name. In the plane, three standpoints'
-turns multiply to exactly 1, their readings to exactly −1; six mutual bearings carry 5 numbers in the plane, 11 in
-space.
-On the sphere the mutual rule stops with every edge off by S/3, and the one-way rule turns every frame α·S/3 a round for
-ever. N standpoints split into their own turns plus E − N + 1 loop leftovers (the discrete Hodge decomposition),
-settling
-at the Laplacian's rate. **Checked** (TLP, MNY, exact at 50 digits). What survives in space: direction against payload,
-the
-corners, every pair's median at its corner; the plane's one law parts on the sphere, harmonic measure keeping the powers
-and
-the mean, the spherical Cauchy the Möbius maps. No flat chart keeps turns of space rigid: turned by φ, Lambert's
-equal-area chart is
-stretched by 1/cos(φ/2) at the old centre and up to 2 at a quarter turn, and the stereographic chart keeps angles and
-loses heat, a quarter as hot at its rim (Euler 1777; Gauss 1828); the plane's chart keeps both because a line times a
-circle is flat (FLC).
+⊕, and the leftover's half-slope squared is rational (HLX); the angle sum's π is a name. In the plane, three
+standpoints' turns multiply to exactly 1, their readings to exactly −1; six mutual bearings carry 5 numbers in the
+plane, 11 in space. On the sphere the mutual rule stops with every edge off by S/3, and the one-way rule turns every
+frame α·S/3 a round for ever. N standpoints split into their own turns plus E − N + 1 loop leftovers (the discrete
+Hodge decomposition), settling at the Laplacian's rate. **Checked** (TLP, MNY, exact at 50 digits). What survives in
+space: direction against payload, the corners, every pair's median at its corner; the plane's one law parts on the
+sphere, harmonic measure keeping the powers and the mean, the spherical Cauchy the Möbius maps. No flat chart keeps
+turns of space rigid: turned by φ, Lambert's equal-area chart is stretched by 1/cos(φ/2) at the old centre and up to 2
+at a quarter turn, and the stereographic chart keeps angles and loses density, a quarter as dense at its rim (Euler
+1777; Gauss 1828); the plane's chart keeps both because a line times a circle is flat (FLC).
 
 **The relation creates the curve** (CRV, R1690 to R1692). The one relation space, a and b composed by the turn, stands
 in a curve. With three parties read in slopes, the turn's compositions keep one metric up to scale, the one whose area
@@ -1638,7 +1637,7 @@ corner do not meet at 1 (1.1107 and 0.9003). The read's s and 1/s multiply to 1 
 
 **Tangent addition is the read's; tan and arctan the double vantage's.** A read composes, (s + t)/(1 − st), turns s to
 1/s and orders readings. Trigonometry rests on B = A. The arctangent also names a single place as if it could be had
-apart from the whole heat map (R1584), and is kept to the double vantage's formulas.
+apart from the whole density map (R1584), and is kept to the double vantage's formulas.
 
 **Run as code.** A turn is a half-slope p/q, giving ((q² − p²)/(q² + p²), 2pq/(q² + p²)); a heading is whole steps;
 1/(2π)
@@ -1652,37 +1651,27 @@ inverse depth, CORDIC's direction) were exact where their angle forms misrounded
 CORDIC's gain, the DFT's roots of unity and the mean are completions (ALG, 15 of 16, the sixteenth's successor not
 killed).
 
-**The Tangent Bridge: proved from no standpoint, run from one.** Draw's *Tangent Bridge* proves, in the angle chart, the
-Dirichlet kernel K_N(φ) = sin(Nφ/2)/(N·tan(φ/2)) exact at its places, its error within the Lebesgue constant,
-≈ (2/π)·ln N times the change over one spacing, convergent when the modulus of continuity beats the log. In the slope
-chart,
-s_k = tan(θ_k/2), its places are for even N exactly N evenly spaced Cauchy quantiles; K₂ = 1/(1 + s²), K₄ = (1 − s²)/(1
-+
-s²)²; the places are built from s = 1 by halving, s ↦ s/(1 + √(1 + s²)), and tangent addition. With the trig counter at
-zero the round trip held to 10⁻¹⁶ at N up to 64, the lattice alone to N = 2,048 within 3·10⁻¹⁵; the textbook
-(√(1 + s²) − 1)/s drifts to 1.6·10⁻⁹ there, where the other form holds 10⁻¹³. The double vantage enters at the halving's
-root: reachable N are 2^m, and with seeds 1/√3 and tan(π/10) also 3·2^m and 5·2^m, not 33 or 72 (Gauss); roots of unity
-are
-exact in fractions only for N = 1, 2, 4. The bridge sorts its own field: the constructive half (Lebesgue's lemma, 1 + Λ,
-each
-doubling adding (2/π)·ln 2 = 0.44127; aliasing by counting; Jackson; Bernstein) needs no completed total; the existence
-of a
-best approximation, density as a limit and equioscillation are the double vantage's. In energy it is a tight frame with
-bounds ½ and 1 at every N, no logarithm; the log is the sup norm's, the worst point's. Line by line through the read's
-direction (TBH): a², b², ab and b·c held to 10⁻¹⁴ from 8 × 4 places, smooth content to 10⁻¹² by N = 64 with no trig;
-signed
-b and c ring at the rim at every N and come out exact only with the back hemisphere; half the places lie within one
-thumb,
-against 29% of the heat. Tao (2026) proved the sharp floor (4|I|/π²)·log n for the average Lebesgue function by Fourier
-series and residues, the double vantage's route; whether order and counting reach it is open; the toy's constant 8 = 4 ×
-2
-came with no angle, even spacing least in every minimization tried (FAB). Behind the calendar's dial, y = (x − c)/(x +
-c)
-with Chebyshev leaves held ratio content to the same error from 10 to 10¹² thumbs (1.14 to 1.23·10⁻³ at 24 leaves), K
-terms
-and no N, while content with a size was lost by a ratio window at once (DBR, `dial-bridge.html`). **Checked**
-(`tb_classical.md`,
-`tb_algebra.md`, `tb_spectral.md`; Merilees 1973, Orszag 1974).
+**The Tangent Bridge: proved from no standpoint, run from one.** Draw's *Tangent Bridge* proves, in the angle chart,
+the Dirichlet kernel K_N(φ) = sin(Nφ/2)/(N·tan(φ/2)) exact at its places, its error within the Lebesgue constant, ≈
+(2/π)·ln N times the change over one spacing, convergent when the modulus of continuity beats the log. In the slope
+chart, s_k = tan(θ_k/2), its places are for even N exactly N evenly spaced Cauchy quantiles; K₂ = 1/(1 + s²), K₄ = (1 −
+s²)/(1 + s²)²; the places are built from s = 1 by halving, s ↦ s/(1 + √(1 + s²)), and tangent addition. With the trig
+counter at zero the round trip held to 10⁻¹⁶ at N up to 64, the lattice alone to N = 2,048 within 3·10⁻¹⁵; the textbook
+(√(1 + s²) − 1)/s drifts to 1.6·10⁻⁹ there, where the other form holds 10⁻¹³. The double vantage enters at the
+halving's root: reachable N are 2^m, and with seeds 1/√3 and tan(π/10) also 3·2^m and 5·2^m, not 33 or 72 (Gauss);
+roots of unity are exact in fractions only for N = 1, 2, 4. The bridge sorts its own field: the constructive half
+(Lebesgue's lemma, 1 + Λ, each doubling adding (2/π)·ln 2 = 0.44127; aliasing by counting; Jackson; Bernstein) needs no
+completed total; the existence of a best approximation, density as a limit and equioscillation are the double
+vantage's. In energy it is a tight frame with bounds ½ and 1 at every N, no logarithm; the log is the sup norm's, the
+worst point's. Line by line through the read's direction (TBH): a², b², ab and b·c held to 10⁻¹⁴ from 8 × 4 places,
+smooth content to 10⁻¹² by N = 64 with no trig; signed b and c ring at the rim at every N and come out exact only with
+the back hemisphere; half the places lie within one thumb, against 29% of the weight. Tao (2026) proved the sharp floor
+(4|I|/π²)·log n for the average Lebesgue function by Fourier series and residues, the double vantage's route; whether
+order and counting reach it is open; the toy's constant 8 = 4 × 2 came with no angle, even spacing least in every
+minimization tried (FAB). Behind the calendar's dial, y = (x − c)/(x + c) with Chebyshev leaves held ratio content to
+the same error from 10 to 10¹² thumbs (1.14 to 1.23·10⁻³ at 24 leaves), K terms and no N, while content with a size was
+lost by a ratio window at once (DBR, `dial-bridge.html`). **Checked** (`tb_classical.md`, `tb_algebra.md`,
+`tb_spectral.md`; Merilees 1973, Orszag 1974).
 
 **What the read alone holds: what is rational in its slopes** (RAH). Of the 84 monomials a^p b^q c^r to degree 6, the
 50 of even degree are rational in the slopes and the 34 of odd degree carry √(1 + s₁² + s₂²). The read alone holds the
@@ -1738,9 +1727,9 @@ predictability and visibility, and |w| = 1 their bound (Part III).
 
 **What the one pole carried, and the rest of the count.** Reads add as z₁ + z₂, parallax depth is exactly Cauchy, and a
 relay of n rounds is one read from Σ(m_k + iγ_k) (RLY, to 10⁻⁴¹; Lévy; McCullagh 1996): a demonstrated unity, not a
-principle. A step passing the same heat each time never lands on the corner or the horizon except at t = 1 (Niven), and
-reaches the horizon in ⌈(π/2)/arctan t⌉ steps (CLK); Kepler's orbit at e = 0.88 clocked by heat held its pericentre to
-1.2·10⁻¹⁴ rad in 1,000 orbits against a fixed tick's 1.4·10⁻³ a orbit (Bondi 1964; Mikkola–Tanikawa 1999;
+principle. A step passing the same weight each time never lands on the corner or the horizon except at t = 1 (Niven),
+and reaches the horizon in ⌈(π/2)/arctan t⌉ steps (CLK); Kepler's orbit at e = 0.88 clocked by weight held its
+pericentre to 1.2·10⁻¹⁴ rad in 1,000 orbits against a fixed tick's 1.4·10⁻³ a orbit (Bondi 1964; Mikkola–Tanikawa 1999;
 Preto–Tremaine 1999). Completions sort by the degree under the root: the read sits at degree two, √(1 + s²); eleven
 runs found no closed form past it (WOS, CPL, ARC, SEC, PND, PDM, DEG, RPT, RGZ, TPG, TPS; Liouville, Abel, Schneider).
 The Student t's peaks carry π at odd ν (1/π, 2/(π√3), 8/(3π√5)) and none at even (1/(2√2), 3/8) (STT). The doubling map
@@ -1766,8 +1755,8 @@ unless it says otherwise.
 
 **What these runs test.** The stage is the read's weight, a premise (§2); no stream measured can confirm it, since
 whatever a stream does is paint (R1695). The runs below asked measured streams whether they fall as the Cauchy. What
-they show is how each play paints: an even turn's paint fills the stage's equal-heat slots alike, and a paint that is not
-even does not. They are reproductions about the plays (a galaxy's shape is isotropic, a tide's phase goes evenly in
+they show is how each play paints: an even turn's paint fills the stage's equal-weight slots alike, and a paint that is
+not even does not. They are reproductions about the plays (a galaxy's shape is isotropic, a tide's phase goes evenly in
 time), kept as such; the read itself is tested where a stream is put through K slots, the cycle or the two vantages'
 routes (§15; `plans/stage-audit.md`).
 
@@ -1804,8 +1793,8 @@ space, the share s = η′/(ωη) from home (all height) to the horizon (all rat
 equal; it is fixed by the relation alone, with no size and nothing fitted, and it is the same at every coast. The paint
 is the tide: how high it runs at each place, whether the day's tide is semidiurnal or mixed, the weather on it, what
 the Moon and the basin put there. The hours are a count laid on the map (R1687). Because the turn goes evenly in time,
-the paint falls evenly over the map, so the count fills its equal-heat slots alike: four slots have their edges at −1,
-0 and +1, and on six coasts in 2025 the hours' quartiles land within 0.003 of those edges and 0.002 of the centre,
+the paint falls evenly over the map, so the count fills its equal-weight slots alike: four slots have their edges at
+−1, 0 and +1, and on six coasts in 2025 the hours' quartiles land within 0.003 of those edges and 0.002 of the centre,
 every statistic inside bands sized from each station's 2024. η itself is far from normal (excess kurtosis −1.49, a
 sine's): the even fill is the turn's, not the paint's shape. The tide's height, 0.35 m at Newport and 0.95 m at Boston,
 the mixed tides of the Pacific with M2 under half the variance, move nothing on the stage. In the pole, a and b are its
@@ -1902,35 +1891,31 @@ light, mass or the arriving state, is the play, different for each, and never th
 geometry,
 understood in its own terms (R1636).
 
-**Light: the inverse square as heat and paint** (physics §6.1–6.3). The relation space is near and far about a source,
-s = d/a, distance over the disc's radius: flat in the near field, 1/s² in the far, the exchange making the two
-complements
-and the corner d = a. The paint per direction does not carry the law (the radiance theorem); the law is in the count of
-directions. An even emitter on a flat receiver is the (D − 1)-dimensional Cauchy of scale d, ½·c_D·d/(d² + r²)^(D/2),
-c_D = Γ(D/2)/π^(D/2); its height is the inverse square only at D = 3, the receiver catching exactly half: the cos³ law,
-a
-lens adding the fourth cosine. On its axis a Lambertian disc gives E/(πL) = 1/(1 + s²), so E(s) + E(1/s) = πL, half each
-at the corner (ISX, exact at 50 digits); the log slope is −2s²/(1 + s²), σ(s) + σ(1/s) = −2; only at D = 3 does the
-disc's share keep its exchange and its half at one radius (ISD, D = 2 to 5). A payload summed with no face counts plain
-solid angle, (1 − cos α)/2, and keeps the falloff, (a/d)²/4, but loses the corner: the falloff belongs to every read,
-the
-corner to a face (R1345, R1632). Paired sources (PRX, exact at 40 digits): E(d) + E(c²/d) = πL exactly when the law of
-ln ρ
-over the turn is symmetric about ln c. On Hipparcos, G0–G5 dwarfs fall as d^(−2.02) (83 stars) and K0 giants as
-d^(−1.93)
-(533); counts by light go as S^(−1.23), not 1.5, a count by flux being a read and needing no distance. The order Cauchy,
-inverse square, gravity or light is one of need, and the last step, the inverse square carrying an amount, is a premise
-(R1343, R1344). The thin lens and Brewster's angle are the same share: x·x′ = f² is s · 1/s = 1, f/u + f/v = 1 is
-a + b = 1, r_p = 0 where the slopes multiply to 1, and r_s = (1 − n²)/(1 + n²) = a² − b² of [1 : n] (BLS, RWX).
+**Light: the inverse square as density and paint** (physics §6.1–6.3). The relation space is near and far about a
+source, s = d/a, distance over the disc's radius: flat in the near field, 1/s² in the far, the exchange making the two
+complements and the corner d = a. The paint per direction does not carry the law (the radiance theorem); the law is in
+the count of directions. An even emitter on a flat receiver is the (D − 1)-dimensional Cauchy of scale d, ½·c_D·d/(d² +
+r²)^(D/2), c_D = Γ(D/2)/π^(D/2); its height is the inverse square only at D = 3, the receiver catching exactly half:
+the cos³ law, a lens adding the fourth cosine. On its axis a Lambertian disc gives E/(πL) = 1/(1 + s²), so E(s) +
+E(1/s) = πL, half each at the corner (ISX, exact at 50 digits); the log slope is −2s²/(1 + s²), σ(s) + σ(1/s) = −2;
+only at D = 3 does the disc's share keep its exchange and its half at one radius (ISD, D = 2 to 5). A payload summed
+with no face counts plain solid angle, (1 − cos α)/2, and keeps the falloff, (a/d)²/4, but loses the corner: the
+falloff belongs to every read, the corner to a face (R1345, R1632). Paired sources (PRX, exact at 40 digits): E(d) +
+E(c²/d) = πL exactly when the law of ln ρ over the turn is symmetric about ln c. On Hipparcos, G0–G5 dwarfs fall as
+d^(−2.02) (83 stars) and K0 giants as d^(−1.93) (533); counts by light go as S^(−1.23), not 1.5, a count by flux being
+a read and needing no distance. The order Cauchy, inverse square, gravity or light is one of need, and the last step,
+the inverse square carrying an amount, is a premise (R1343, R1344). The thin lens and Brewster's angle are the same
+share: x·x′ = f² is s · 1/s = 1, f/u + f/v = 1 is a + b = 1, r_p = 0 where the slopes multiply to 1, and r_s = (1 −
+n²)/(1 + n²) = a² − b² of [1 : n] (BLS, RWX).
 
 **Spin: the stage and the play** (R1626; physics §8). The relation space is a spin's two amplitudes, |α|² = 1/(1 + t²)
 and |β|² = t²/(1 + t²), t = |β/α| = tan(θ/2): two parts of one whole in the arc's form, the corner equal amplitudes.
-The half-angle relation space about an orientation is the stage, heat 1/(1 + t²): pivot along n (heat 1), corner at the
-equator (½), horizon at the opposite pole. The spin is played on it: its orientation is where the play puts the pivot,
-never the pivot; precession and measurement are physics on the play; taking the state's orientation rather than the
-measurement's axis for the pivot is a choice, named. The paint is the arriving state, met only as ρ; a click is a
+The half-angle relation space about an orientation is the stage, density 1/(1 + t²): pivot along n (density 1), corner
+at the equator (½), horizon at the opposite pole. The spin is played on it: its orientation is where the play puts the
+pivot, never the pivot; precession and measurement are physics on the play; taking the state's orientation rather than
+the measurement's axis for the pivot is a choice, named. The paint is the arriving state, met only as ρ; a click is a
 write, recording one of the two ends the play names, the only place the relation space is met as a bit (R1643). Born's
-weight is the stage's heat at one slope, a² = 1/(1 + |ζ|²); what is not Born's weight is that heat totalled, the
+weight is the stage's density at one slope, a² = 1/(1 + |ζ|²); what is not Born's weight is that density totalled, the
 arctangent (R1557, R1558). The Bloch point (2ab, 0, a² − b²) is the doubled angle, in slopes (1 + is)/(1 − is)
 (Majorana 1932; Bloch 1946); the reading as pivot, corner and horizon is ours. Checked exactly: the spin-½ weight (1 +
 n·u)/2 = 1/(1 + t²), averaged over orientations I/2, cancelling exactly on any balanced set (SML). Real amplitudes
@@ -1946,11 +1931,11 @@ Spalding 2016), on neutrons foils keeping √a and a chopper a (DUO). A Bell tes
 the linear share a total would give needs v = 1.365 ± 0.012 to meet Weihs et al.'s S = 2.728 ± 0.024, 30σ past 1, and
 is killed, while the read's at v = 0.965 gives 2.729; on Dehlinger and Mitchell the triangle's third harmonic is
 excluded at 8.3σ (BNT). No mechanism for the correlations is offered; that is Bell's. Concurrence is 2ab = sech(ln s),
-the heat per ratio (Wootters 1998), and the Bell maximum 2√(1 + (2ab)²) runs from 2 at home to 2√2 at the corner (ENH,
-exact on 2,000 rational slopes). Berry's phase per turn round a cone is a full turn × b² (BWL, HOL): held at 1% on Leek
-et al., killed on an NV centre whose field path bent (slope 1.204 ± 0.003), a line slope of 1.0065 ± 0.0025 on Ericsson
-et al. Faraday rotation from the angle alone gives the rotation measure on 14 of 15 sources, median 0.19σ from the full
-fit, dividing by intensity moving it 10⁻¹⁴ (FRD; Anderson et al. 2016).
+the density per ratio (Wootters 1998), and the Bell maximum 2√(1 + (2ab)²) runs from 2 at home to 2√2 at the corner
+(ENH, exact on 2,000 rational slopes). Berry's phase per turn round a cone is a full turn × b² (BWL, HOL): held at 1%
+on Leek et al., killed on an NV centre whose field path bent (slope 1.204 ± 0.003), a line slope of 1.0065 ± 0.0025 on
+Ericsson et al. Faraday rotation from the angle alone gives the rotation measure on 14 of 15 sources, median 0.19σ from
+the full fit, dividing by intensity moving it 10⁻¹⁴ (FRD; Anderson et al. 2016).
 
 **A pull** (R1632; physics §6.4). A pull at a place is a read whose payload's parts' orientations cancel: both
 hemispheres,
@@ -2229,11 +2214,11 @@ most a fifth of a keeping write landed: a pair's own turning does not write. The
 records a read (R1319), and physics has measured it as decoherence: a pair (one thing on two paths) is met by a third
 party, which leaves in one of two states by the path it met. Those two states are anchored and turned, a and b
 themselves (R1693): a is their overlap, s = b/a. With the third party not looked at, the pair's contrast is multiplied
-by a = 1/√(1 + s²), and a² is the heat at that slope, Born's weight (R1558); what the third party alone can tell of the
-path is b, so the contrast and the knowledge lie on the arc (Englert 1996); meetings compose as products. Exactly, in
-fractions at twelve Pythagorean slopes and on the joint state built to ten meetings: for the pair, a meeting of overlap
-a is a whole write landing with chance 1 − a; at the corner 0.7071 of the contrast is kept and the best K = 2 read of
-the third party holds 0.3991 bits (Helstrom 1976); at home both go by s², 1/ln 2 = 1.4427 bits for each unit of
+by a = 1/√(1 + s²), and a² is the density at that slope, Born's weight (R1558); what the third party alone can tell of
+the path is b, so the contrast and the knowledge lie on the arc (Englert 1996); meetings compose as products. Exactly,
+in fractions at twelve Pythagorean slopes and on the joint state built to ten meetings: for the pair, a meeting of
+overlap a is a whole write landing with chance 1 − a; at the corner 0.7071 of the contrast is kept and the best K = 2
+read of the third party holds 0.3991 bits (Helstrom 1976); at home both go by s², 1/ln 2 = 1.4427 bits for each unit of
 contrast lost; and the record's bits do not add (64 meetings at s = 1/8 hold 0.520 bits, not 0.712). For a photon
 scattered the overlap is the characteristic function of its kick at the paths' separation (Stern, Aharonov and Imry
 1990), g(x) = (3/2)[sin x/x + cos x/x² − sin x/x³] for the dipole's pattern, x the separation in the photon's unit. So
@@ -2265,33 +2250,33 @@ the contrast by selecting on the photon), and R1435 stays open. The reading is o
 **One write by many reads** (QND). DCH measured what a pair loses at a meeting and never which slot was kept. §5 says a
 write of K slots can be held whole or synthesized from reads at K = 2, and a measured play does the second (Guerlin et
 al. 2007). A field of a few photons stands in one of eight slots. Atoms cross it one at a time; each leaves at a
-half-slope s from a pivot, set by the slot, and is read at K = 2 with the heat 1/(1 + s²) as its chance. Exactly: two
-slots at half-slopes s and t from the pivot give records of overlap (1 + |s||t|)/√((1 + s²)(1 + t²)), the overlap a of
-the two slopes' sizes subtracted by tangent addition. So a read holds a slope's size from its pivot and not its side: a
-slot and its mirror image in the pivot are not told apart, and with one pivot the eight slots are five classes however
-many reads (2.25 of log₂ 5 = 2.32 bits at 64 reads). The play moves the pivot (R1665); four pivots an eighth of a turn
-apart tell every two slots apart, neighbours at the pair's own overlap. No read tells two slots apart at less than
-their own overlap (Fuchs and Caves 1994): the loss DCH measured and the record's gain are two sides of one meeting, and
-the gain is never the faster. One read holds 0.45 bits at full contrast and c²/(4 ln 2) at small contrast c, the level
-start again; bits do not add (a cycle of four holds 1.40, not 1.80); and the chance that the kept slot is wrong falls,
-late, by the neighbours' overlap a read (0.0834 a read against 0.0792 at full contrast). From a flat start, 100,000
-simulated sequences keep each slot as often as the paint weights it, within 1.9 standard errors. On the measurement, at
-the paper's stated numbers (contrast 0.674, a photon's turn 0.233π, four pivots in random order, 110 atoms in 0.0256 s,
-the cavity's time 0.130 s, a mean of 3.82 photons, 2,000 sequences) and with nothing fitted: the eight peaks of the
-paper's histogram, read from its picture, are 0.043, 0.089, 0.142, 0.158, 0.145, 0.098, 0.058, 0.032 against simulated
-0.036, 0.089, 0.149, 0.163, 0.142, 0.100, 0.057, 0.032, all eight inside the band for 2,000 sequences; the share of
-sequences that settle is 0.769 against the paper's 0.77; and the kept slots follow the paint as it stood at the middle
-of the reading (a mean of 3.46 against 3.82·e^(−T/2T_c) = 3.461, not blind, and the paper's own account). The stream
-wrote by itself, a photon lost, in half the sequences while it was read. A read there holds 0.176 bits, so 3 bits need
-at least 17 reads and the play used 110; the record holds 1.14 bits at 10 reads and 2.74 at 110. The reads a write
-costs were tested only weakly (the paper's "after ~50 atoms" of two sequences against a simulated median of 49). Two
-predictions could not be tested: the paper draws the same slot read again and the stream's own steps down, and states
-no number for either. The paper names the other route itself, a photon's turn halved from read to read, "each atom
-providing a bit", the fewest atoms: that is the handover's route (§5), not taken there and not tested here. The eight
-slots are even in the writer's turn, the play's layout, so nothing here bears on the Cauchy's slots. Every piece is the
-theory of repeated measurement (Brune et al. 1990; Bauer and Bernard 2011), a reproduction (R1598) with nothing killed;
-the plan's first clause on the two routes was misstated and is recorded so. The reading, one route of a write by two on
-a measured play, is ours and was not searched for.
+half-slope s from a pivot, set by the slot, and is read at K = 2 with the density 1/(1 + s²) as its chance. Exactly:
+two slots at half-slopes s and t from the pivot give records of overlap (1 + |s||t|)/√((1 + s²)(1 + t²)), the overlap a
+of the two slopes' sizes subtracted by tangent addition. So a read holds a slope's size from its pivot and not its
+side: a slot and its mirror image in the pivot are not told apart, and with one pivot the eight slots are five classes
+however many reads (2.25 of log₂ 5 = 2.32 bits at 64 reads). The play moves the pivot (R1665); four pivots an eighth of
+a turn apart tell every two slots apart, neighbours at the pair's own overlap. No read tells two slots apart at less
+than their own overlap (Fuchs and Caves 1994): the loss DCH measured and the record's gain are two sides of one
+meeting, and the gain is never the faster. One read holds 0.45 bits at full contrast and c²/(4 ln 2) at small contrast
+c, the level start again; bits do not add (a cycle of four holds 1.40, not 1.80); and the chance that the kept slot is
+wrong falls, late, by the neighbours' overlap a read (0.0834 a read against 0.0792 at full contrast). From a flat
+start, 100,000 simulated sequences keep each slot as often as the paint weights it, within 1.9 standard errors. On the
+measurement, at the paper's stated numbers (contrast 0.674, a photon's turn 0.233π, four pivots in random order, 110
+atoms in 0.0256 s, the cavity's time 0.130 s, a mean of 3.82 photons, 2,000 sequences) and with nothing fitted: the
+eight peaks of the paper's histogram, read from its picture, are 0.043, 0.089, 0.142, 0.158, 0.145, 0.098, 0.058, 0.032
+against simulated 0.036, 0.089, 0.149, 0.163, 0.142, 0.100, 0.057, 0.032, all eight inside the band for 2,000
+sequences; the share of sequences that settle is 0.769 against the paper's 0.77; and the kept slots follow the paint as
+it stood at the middle of the reading (a mean of 3.46 against 3.82·e^(−T/2T_c) = 3.461, not blind, and the paper's own
+account). The stream wrote by itself, a photon lost, in half the sequences while it was read. A read there holds 0.176
+bits, so 3 bits need at least 17 reads and the play used 110; the record holds 1.14 bits at 10 reads and 2.74 at 110.
+The reads a write costs were tested only weakly (the paper's "after ~50 atoms" of two sequences against a simulated
+median of 49). Two predictions could not be tested: the paper draws the same slot read again and the stream's own steps
+down, and states no number for either. The paper names the other route itself, a photon's turn halved from read to
+read, "each atom providing a bit", the fewest atoms: that is the handover's route (§5), not taken there and not tested
+here. The eight slots are even in the writer's turn, the play's layout, so nothing here bears on the Cauchy's slots.
+Every piece is the theory of repeated measurement (Brune et al. 1990; Bauer and Bernard 2011), a reproduction (R1598)
+with nothing killed; the plan's first clause on the two routes was misstated and is recorded so. The reading, one route
+of a write by two on a measured play, is ours and was not searched for.
 
 **What a later read sorts** (ERA). DCH closed on a record never read and QND on one write by many reads. Between them
 stands what the eraser experiments ask (Scully and Drühl 1982): a pair is met by a third party at overlap a, and the
@@ -2333,7 +2318,7 @@ ever read, so nothing measured on the pair alone says whether a record never rea
 pivot moved, and the paper it read names the other. Higgins, Berry, Bartlett, Wiseman and Pryde (2007) take it: a
 photon, a pair on two ways, is sent p times through an unknown turn and read at K = 2, p halved from stage to stage,
 with a feedback set by the earlier outcomes (Kitaev's algorithm at one read a stage). In slopes: a read at K = 2 has
-the heat 1/(1 + t²) at the half-slope t of the stretched turn; the passes doubled is t ↦ t ⊕ t, the handover on the
+the density 1/(1 + t²) at the half-slope t of the stretched turn; the passes doubled is t ↦ t ⊕ t, the handover on the
 focused slot (§5), the paint moved; the feedback is t ⊖ f, the pivot moved. Both ways stand in one scheme, each with
 its part. A slope read by its sign is certain everywhere, so §5's digits come first digit first with no pivot moved. A
 share is certain only at home and at the horizon. With the paint on an edge of L = 2^(K+1) slots even in the writer's
@@ -2341,52 +2326,52 @@ turn, the most stretched read stands at home or at the horizon and holds the las
 digits kept, so does every later read: K + 1 reads, K + 1 bits, exactly, on every edge to L = 1024. With no pivot moved
 the same reads hold 1.5 bits of 2 and 3.28 of 6, and first digit first holds no more with the best pivot at each read.
 Off an edge, with the paint a leftover half-slope u from it, the chance that the edge's slot is kept is the product of
-the heats along the handover's orbit, Π 1/(1 + u_j²) with u_(j+1) = u_j ⊕ u_j, equal in fractions to U²(1 + u²)/(L²u²(1
-+ U²)), U the orbit's last (Fejér's kernel in the writer's chart). Over paint even in the turn the sharpness, the mean
-of (1 − u²)/(1 + u²), is exactly N/(N + 1), N = L − 1 the passes, so Holevo's variance is (2N + 1)/N², the paper's 2/N
-+ 1/N²: the pair (N, √(2N + 1)) on the hypotenuse N + 1, the deviation a leftover slope (R1697). The leftover parts the
-two measures. The nearest edge is kept in 0.7737 of the records, and the median of |u| falls as 1/L (0.2705 of a slot's
-width), the limit's scaling, from the first; the mean of |u| falls as (ln L)/L; the mean of u² does not fall at all, 1
-exactly at every L; and the double vantage's capped mean, of u²/(1 + u²), is 1/(2L) exactly, which falls only as N
-single reads' does. The tail is an inverse square, L·P(|u| > 1) → 1/π. So one read a digit has the limit's median and
-not its mean: simulated, its median stays at 0.54π/N while its deviation grows past it as √N (10.1π/N at N = 511), all
-but 0.4% of the capped squared slope beyond the 90% point; with six reads a digit the deviation settles at 1.56π/N
-(simulated at N = 3,066) and the median at 1.01π/N, nearly twice the single read's. The repeats buy the mean and cost
-the median. The record of K + 1 single reads holds K + 1 − 1.22 bits about the slot, 0.88 of a bit a read at L = 1024,
-where QND's reads held 0.176 (0.45 at full contrast). On the measurement, Fig. 4's points taken from its file as
-coordinates, each against a band from simulated whole samples of 1,000 estimates (R1668) running from full contrast to
-the lowest the paper states, nothing fitted: all sixteen points drawn lie in their bands, and in the sharper bands that
-end at the paper's typical contrasts (two of the single-read series' six are off the figure's axis). Six reads a digit
-give 0.486, 0.209, 0.109, 0.0540, 0.0269, 0.0153 at N = 6 to 378, which is 0.93 to 1.84 times π/N, the last 1/√4,266
-against the paper's stated 4,333. The slopes on logarithms are −0.845 (six reads a digit), −0.535 (N single reads) and
-−0.422 (one read a digit, four points), each in its band. The points lie within a tenth of the simulated medians at the
-typical contrasts, and the paper's own lines, drawn in the file, agree with the scheme as rebuilt from its words within
-0.5%. Nothing was killed. The median and the 90% point were not measured: the paper draws deviations only. The slots
-are even in the writer's turn, the play's layout, so nothing here bears on the stage (R1695). Every piece is known:
-Kitaev's algorithm, the phase estimation of Cleve et al., Fejér's kernel, Holevo's variance, Berry and Wiseman's limit,
-and the authors' own remark that with one read a stage a confidence interval narrows as 2^(−K) while the deviation does
-not, for the "broad wings". A reproduction (R1598). The series' part is the statement in slopes: §4's two ways in one
-measured scheme, the chance of a slot as the product of the heats along the handover's orbit, the pair (N, √(2N + 1)),
-and the mean square that stays at 1; it was not searched for.
+the densities along the handover's orbit, Π 1/(1 + u_j²) with u_(j+1) = u_j ⊕ u_j, equal in fractions to U²(1 +
+u²)/(L²u²(1 + U²)), U the orbit's last (Fejér's kernel in the writer's chart). Over paint even in the turn the
+sharpness, the mean of (1 − u²)/(1 + u²), is exactly N/(N + 1), N = L − 1 the passes, so Holevo's variance is (2N +
+1)/N², the paper's 2/N + 1/N²: the pair (N, √(2N + 1)) on the hypotenuse N + 1, the deviation a leftover slope (R1697).
+The leftover parts the two measures. The nearest edge is kept in 0.7737 of the records, and the median of |u| falls as
+1/L (0.2705 of a slot's width), the limit's scaling, from the first; the mean of |u| falls as (ln L)/L; the mean of u²
+does not fall at all, 1 exactly at every L; and the double vantage's capped mean, of u²/(1 + u²), is 1/(2L) exactly,
+which falls only as N single reads' does. The tail is an inverse square, L·P(|u| > 1) → 1/π. So one read a digit has
+the limit's median and not its mean: simulated, its median stays at 0.54π/N while its deviation grows past it as √N
+(10.1π/N at N = 511), all but 0.4% of the capped squared slope beyond the 90% point; with six reads a digit the
+deviation settles at 1.56π/N (simulated at N = 3,066) and the median at 1.01π/N, nearly twice the single read's. The
+repeats buy the mean and cost the median. The record of K + 1 single reads holds K + 1 − 1.22 bits about the slot, 0.88
+of a bit a read at L = 1024, where QND's reads held 0.176 (0.45 at full contrast). On the measurement, Fig. 4's points
+taken from its file as coordinates, each against a band from simulated whole samples of 1,000 estimates (R1668) running
+from full contrast to the lowest the paper states, nothing fitted: all sixteen points drawn lie in their bands, and in
+the sharper bands that end at the paper's typical contrasts (two of the single-read series' six are off the figure's
+axis). Six reads a digit give 0.486, 0.209, 0.109, 0.0540, 0.0269, 0.0153 at N = 6 to 378, which is 0.93 to 1.84 times
+π/N, the last 1/√4,266 against the paper's stated 4,333. The slopes on logarithms are −0.845 (six reads a digit),
+−0.535 (N single reads) and −0.422 (one read a digit, four points), each in its band. The points lie within a tenth of
+the simulated medians at the typical contrasts, and the paper's own lines, drawn in the file, agree with the scheme as
+rebuilt from its words within 0.5%. Nothing was killed. The median and the 90% point were not measured: the paper draws
+deviations only. The slots are even in the writer's turn, the play's layout, so nothing here bears on the stage
+(R1695). Every piece is known: Kitaev's algorithm, the phase estimation of Cleve et al., Fejér's kernel, Holevo's
+variance, Berry and Wiseman's limit, and the authors' own remark that with one read a stage a confidence interval
+narrows as 2^(−K) while the deviation does not, for the "broad wings". A reproduction (R1598). The series' part is the
+statement in slopes: §4's two ways in one measured scheme, the chance of a slot as the product of the densities along
+the handover's orbit, the pair (N, √(2N + 1)), and the mean square that stays at 1; it was not searched for.
 
-**The kept slot off an edge, measured** (SFT). HND's product of the heats was arithmetic; its paper draws deviations
-only. A search for a measured spread of repeated estimates made with one read a digit found none in six papers, so the
-leftover's median, its 90% point and its tail stay unmeasured. What was found is the smallest case in which the product
-is not trivial. Martín-López, Laing, Lawson, Alvarez, Zhou and O'Brien (2012) find the order 3 of 4 modulo 21 to two
-bits with one control photon used twice, by the semiclassical Fourier transform of Griffiths and Niu: the paint is at
-none, a third or two thirds of a turn, mixed evenly; the slots are four; a photon is sent through the turn doubled and
-read at K = 2, the last digit, and a second through the turn as it is, with the pivot moved a quarter turn if that
-digit was 1. Two paints of three are a third of a slot's width off an edge. There the leftover half-slopes from the
-four edges are √3, 2 − √3, −1/√3 and −(2 + √3), and the product of the heats along each orbit keeps the slots in 1/16,
-3/8 + (3/16)√3, 3/16 and 3/8 − (3/16)√3, exactly: the nearest slot in 0.6998 of the records. Mixed over the paints the
-four outputs are 3/8, 1/4, 1/8, 1/4, the paper's ideal, and the compiled circuit's amplitudes give the same. The
-experiment then sets the pivot wrong on purpose. With the pivot off by a half-slope f the read parts in two: on the
-half of the records where the pair arrives whole its shares are the heat 1/(1 + f²) and f²/(1 + f²), and on the other
-half they are a half each, whatever the pivot. Where the pair arrives whole its slot is kept in 1/(1 + f²) of the
-records, half of them at f = 1. On the measurement, the paper's Fig. 3 taken from its file as coordinates, against
+**The kept slot off an edge, measured** (SFT). HND's product of the densities was arithmetic; its paper draws
+deviations only. A search for a measured spread of repeated estimates made with one read a digit found none in six
+papers, so the leftover's median, its 90% point and its tail stay unmeasured. What was found is the smallest case in
+which the product is not trivial. Martín-López, Laing, Lawson, Alvarez, Zhou and O'Brien (2012) find the order 3 of 4
+modulo 21 to two bits with one control photon used twice, by the semiclassical Fourier transform of Griffiths and Niu:
+the paint is at none, a third or two thirds of a turn, mixed evenly; the slots are four; a photon is sent through the
+turn doubled and read at K = 2, the last digit, and a second through the turn as it is, with the pivot moved a quarter
+turn if that digit was 1. Two paints of three are a third of a slot's width off an edge. There the leftover half-slopes
+from the four edges are √3, 2 − √3, −1/√3 and −(2 + √3), and the product of the densities along each orbit keeps the
+slots in 1/16, 3/8 + (3/16)√3, 3/16 and 3/8 − (3/16)√3, exactly: the nearest slot in 0.6998 of the records. Mixed over
+the paints the four outputs are 3/8, 1/4, 1/8, 1/4, the paper's ideal, and the compiled circuit's amplitudes give the
+same. The experiment then sets the pivot wrong on purpose. With the pivot off by a half-slope f the read parts in two:
+on the half of the records where the pair arrives whole its shares are the density 1/(1 + f²) and f²/(1 + f²), and on
+the other half they are a half each, whatever the pivot. Where the pair arrives whole its slot is kept in 1/(1 + f²) of
+the records, half of them at f = 1. On the measurement, the paper's Fig. 3 taken from its file as coordinates, against
 bands from simulated whole samples (R1668): the four outputs are 0.386, 0.243, 0.124, 0.247 on 121 counts, each within
 0.011 of the product's shares where the bands are a tenth wide; the first digit is 0 in 0.510; over sixteen pivots,
-about 400 counts each, the share where the pair arrives whole follows the heat's shape with an rms of 0.025 (band
+about 400 counts each, the share where the pair arrives whole follows the density's shape with an rms of 0.025 (band
 0.050) at a contrast of 0.986, and where it does not it holds at a half, its fitted part along the pivot 0.007 (band
 0.041). Nothing was killed. Three things are said plainly. The figure's two panels are one series and its complement to
 a half, so the complement predicted was the figure's construction and tested nothing. The settings are a fourteenth of
@@ -2398,8 +2383,8 @@ slots, where the arithmetic has every read at home or at the horizon. The slots 
 play's layout, so nothing here bears on the stage (R1695). Every piece is known: Shor's order finding, the
 semiclassical Fourier transform, the iterative order finding of Parker and Plenio and of Mosca and Ekert, Fejér's
 kernel, and the authors' own ideal curves. A reproduction (R1598). The series' part is the statement in slopes: the
-four shares as products of heats along the handover's orbit, and the read against the pivot as the heat from home to
-the horizon, with the corner where the pair does not arrive whole.
+four shares as products of densities along the handover's orbit, and the read against the pivot as the density from
+home to the horizon, with the corner where the pair does not arrive whole.
 
 **One bit a pass** (OBP). The handover T has stretch T′(s) = 2(1 + T(s)²)/(1 + s²) on both branches, and
 (1/n)Σ ln T′ = ln 2 + [ln(1 + (Tⁿs)²) − ln(1 + s²)]/n: under the Cauchy the mean stretch is ln 2 exactly, one bit a pass
@@ -2446,7 +2431,7 @@ leans 0.169 and 0.187 bits against its exposure's 0.170 and 0.184; every predict
 by
 √2 − 1 and reading against 1 (no difference on a million slopes); the handover is a zoom; BYS's two routes give one byte
 bit
-for bit. Carried on, the moved pivots give every value its exact equal-heat address, address order slope order: every
+for bit. Carried on, the moved pivots give every value its exact equal-weight address, address order slope order: every
 LIGO
 and KiDS slope's 8-, 16- and 24-bit address exact, LIGO's slots filling as evenly as chance with every edge from K alone
 (PBY). Two streams addressed apart merge by address into their joint sort, bit for bit, lookups stepping out of the slot
@@ -2489,16 +2474,16 @@ ankle
 at 5.4σ, one read holding about ¾ of the information and six all of it, blind 3.296 against 3.31 (CRS); Λ 49.6 ± 4.0
 against 47.9 ± 2.9 g/cm² (XTL).
 
-**The beam, measured** (R1654). On the beam the reading is x = a − b = (1 − s)/(1 + s), the heat over its travel 1/(1 +
-x²); the next pick √2 − 1 after bit 0, 1 + √2 after bit 1; halving locks in O(log 1/ε) but follows no jump. A lock
-matched the full record's median within 3% to 9% and followed none of 36 jumps (RTD); a hold band lowered the steady
-error toward √(δ/2), beating the finer move by 0.69 to 0.77 (TOB); gear plus band settled at 0.095 to 0.115 in ln and
-followed 5- and 10-decade jumps in 40 to 66 cycles (BGR). The variance of the pivots, carried in six running sums with
-no sample stored, gave a tail index within 0.89 to 1.01 of α on every stream, true where the centre was wrong (TIX),
-and matched Hill's estimator with about 256 kept values (HLR). The loop's recovery (BTL runs 1 to 5), all of it the
-write's (R1699, R1700), is in §6: held scale at 1.013 and 0.993 of the log filter's error, the turn's rational score
-10% tighter (0.909 and 0.901 against √8/π = 0.900), efficiency sinc²(π/2K), the one-bit loop's predicted lead at small
-jumps killed.
+**The beam, measured** (R1654). On the beam the reading is x = a − b = (1 − s)/(1 + s), the density over its travel
+1/(1 + x²); the next pick √2 − 1 after bit 0, 1 + √2 after bit 1; halving locks in O(log 1/ε) but follows no jump. A
+lock matched the full record's median within 3% to 9% and followed none of 36 jumps (RTD); a hold band lowered the
+steady error toward √(δ/2), beating the finer move by 0.69 to 0.77 (TOB); gear plus band settled at 0.095 to 0.115 in
+ln and followed 5- and 10-decade jumps in 40 to 66 cycles (BGR). The variance of the pivots, carried in six running
+sums with no sample stored, gave a tail index within 0.89 to 1.01 of α on every stream, true where the centre was wrong
+(TIX), and matched Hill's estimator with about 256 kept values (HLR). The loop's recovery (BTL runs 1 to 5), all of it
+the write's (R1699, R1700), is in §6: held scale at 1.013 and 0.993 of the log filter's error, the turn's rational
+score 10% tighter (0.909 and 0.901 against √8/π = 0.900), efficiency sinc²(π/2K), the one-bit loop's predicted lead at
+small jumps killed.
 
 **The two laws as Haar measures.** The Cauchy is the circle's Haar measure through the Cayley map, dx/x the ray's; ℂ× is
 ray
@@ -2520,7 +2505,7 @@ nor says anything of observation.
 
 **The cutoff paints, the Cauchy culls** (HTS, HTT). A pair of whole numbers in lowest terms, b/a, is a relation of two
 counts with the size removed: the rational slopes are a discrete count, N points laid on the relation space of counts.
-The Cauchy is the density map over that relation space, K slots of equal heat from home to the horizon, fixed from K
+The Cauchy is the density map over that relation space, K slots of equal weight from home to the horizon, fixed from K
 alone, and its purpose is to cull N into K: it is how the discrete meets the continuous (R1687). Counting the points
 needs a declared size, and the size sets how the paint falls on the map, never the map. Sized by the Euclidean norm (the
 Gaussian integers) the paint falls on the map's own edges, its quartiles tan(π/8) and tan(3π/8); sized by the sum
@@ -2556,29 +2541,29 @@ Stern–Brocot tree. Read as a binary number the word is Minkowski's ?(b/(a + b)
 fold to the doubling, as the turn's share (the double vantage's writing) carries the handover, and it sends every
 fraction to a dyadic one, where the turn's share of a rational slope is rational only at home and the corner (Niven).
 What Euclid's fold keeps is ds/s, the product's paint above, which has no total; a law with a total passed through it
-drains to the ends, the heat between ½ and 2 falling from 1/3 to 0.185 in twenty passes from Bayes–Laplace and from
+drains to the ends, the weight between ½ and 2 falling from 1/3 to 0.185 in twenty passes from Bayes–Laplace and from
 0.410 to 0.187 from the Cauchy, where the doubling brings Bayes–Laplace within 10⁻⁸ of the Cauchy's 0.409666 in twelve.
-Its bits are fair only under Minkowski's law, which has no density (Salem 1943). Under a law with a heat the n-th bit
-holds less each pass, 0.918, 0.865, … 0.596 at n = 24 under Bayes–Laplace and 0.976, 0.919, … 0.602 under the Cauchy,
-the shortfall 7.03 bits of 24 and rising where the doubling's stops at the lean, 0.0323; and its 2ⁿ slots hold heats
-from (2/π)·arctan(1/n) at the ends to (2/π)·arctan(1/F₂ₙ) at the alternating word, 2·10⁸ to 1 at n = 24. The record is
-long: over the fractions with a + b ≤ 3·10⁴ the mean word is 72.6 bits, (6/π²)·ln²N to leading order (Yao and Knuth
-1975), against the 28.0 that naming one of them needs. And Euclid's fold is the chord's fold (§2) with its factor 2
-taken out: λs/(1 − s) below the corner and (s − 1)/λ above keeps ds/((s + c)(1 + cs)), c = λ − 1, the sum's paint and a
-whole bit at λ = 2; its total is 2 ln(1/c)/(1 − c²) and a pass's entropy goes as π²/(6 ln(1/c)) when λ → 1, the bit a
+Its bits are fair only under Minkowski's law, which has no density (Salem 1943). Under a law with a density the n-th
+bit holds less each pass, 0.918, 0.865, … 0.596 at n = 24 under Bayes–Laplace and 0.976, 0.919, … 0.602 under the
+Cauchy, the shortfall 7.03 bits of 24 and rising where the doubling's stops at the lean, 0.0323; and its 2ⁿ slots hold
+weights from (2/π)·arctan(1/n) at the ends to (2/π)·arctan(1/F₂ₙ) at the alternating word, 2·10⁸ to 1 at n = 24. The
+record is long: over the fractions with a + b ≤ 3·10⁴ the mean word is 72.6 bits, (6/π²)·ln²N to leading order (Yao and
+Knuth 1975), against the 28.0 that naming one of them needs. And Euclid's fold is the chord's fold (§2) with its factor
+2 taken out: λs/(1 − s) below the corner and (s − 1)/λ above keeps ds/((s + c)(1 + cs)), c = λ − 1, the sum's paint and
+a whole bit at λ = 2; its total is 2 ln(1/c)/(1 − c²) and a pass's entropy goes as π²/(6 ln(1/c)) when λ → 1, the bit a
 pass going to nothing as the total goes without bound (Giampieri and Isola 2005, in another form). So each of the four
 paints is the kept law of a fold with the exchange: the length's of the composition, the sum's of the chord's fold, the
 larger's of the doubling carried through its own share (four pieces), the product's of Euclid's. The reading: Euclid's
 fold works on the counts and ends at their common unit, a counted total reached in finitely many steps (R1607), a
-writer's arithmetic; the doubling works on the relation and asks no count. A heat, a total and a whole bit a pass come
-together only for the doubling of the two; an end on every fraction is Euclid's alone. In the map's terms (R1687): the
-discrete side's own fold keeps no density map that culls. Its ds/s reaches neither end in any number of slots of equal
-heat, where the Cauchy reaches both in K (R1630); its 2²⁴ slots, cut at fractions, hold on the Cauchy density map what
-about 172,000 slots of equal heat would (24 less the 6.61 short), the map's own edges being fractions only at home and
-the corner (Niven); and the cull's cost is fixed from K where Euclid's is set by N. Every piece is classical (Euclid;
-Stern 1858; Brocot 1861; Minkowski 1904; Parry 1962; Thaler 1983): a reproduction, nothing killed, the reading ours. It
-places Euclid's fold beside the handover and does not force the Cauchy, since the chord's fold has a whole bit too
-(R1686).
+writer's arithmetic; the doubling works on the relation and asks no count. A density, a total and a whole bit a pass
+come together only for the doubling of the two; an end on every fraction is Euclid's alone. In the map's terms (R1687):
+the discrete side's own fold keeps no density map that culls. Its ds/s reaches neither end in any number of slots of
+equal weight, where the Cauchy reaches both in K (R1630); its 2²⁴ slots, cut at fractions, hold on the Cauchy density
+map what about 172,000 slots of equal weight would (24 less the 6.61 short), the map's own edges being fractions only
+at home and the corner (Niven); and the cull's cost is fixed from K where Euclid's is set by N. Every piece is
+classical (Euclid; Stern 1858; Brocot 1861; Minkowski 1904; Parry 1962; Thaler 1983): a reproduction, nothing killed,
+the reading ours. It places Euclid's fold beside the handover and does not force the Cauchy, since the chord's fold has
+a whole bit too (R1686).
 
 ## 16. The thesis met
 
@@ -2598,30 +2583,19 @@ and they part only where a quantity depends on the chart or a completed whole (R
 mathematics, not the universe (R1652), and a known number reached by the read's route counts by that agreement (R1651).
 
 **The π-free core, exact.** Tangent addition leaves 1/(1 + s²) unchanged and the small turn leaves only C/(1 + s²) with
-C
-free; on the plane C(1 + s₁² + s₂²)^(−3/2); only the total fixes C, the one step with π (RCP; "searched for and not
-found":
-the free constant as π's one door). On the line (SHX): the quarter point √2 − 1, the equal-heat test rational, the near
-field
-⅓ by an order-three rational map, the mean angle π/4 the slope-1 median, floats exact on integer turns below 2⁵³ and 2
-to 4
-times as accurate as angles on random chains. The q equal-heat cuts from Re(1 + it)^q with no π, exact to q = 64, and
-every
-rational slope but the corner with an irrational share (SHR, 2,203 slopes; Niven). On the sphere (SHS): the Gibbs
-vector,
-the median cap slope √3 (the hat-box), about twice the float accuracy of angles or Rodrigues matrices; the mean polar
-angle
-1 radian, slope 1.557, 10% off √3. Where π comes from in the 39 results that agree by construction: 10 have none, 10
-only at
-totals, none from the geometry or the heat; the rest from a declared B, mostly a period in radians, or a convention
-(PIT; the
-prediction that every total is the stage's own killed by three laws laid over the stage). Simpler to derive? On three
-cases,
-no: widths adding equal, carrying up 7 steps against 4, a ratio of normals equal (DRV). A live different number? Of 49
-tagged passages, classed blind, 39 the textbook's formula by construction, 7 a reading, 2 mathematics only, 1 different
-and
-killed by the binary pulsars and Mercury (the cycle's late and aimed reads): "the framing is a reformulation, and its
-evidence is reproduction" (DIF).
+C free; on the plane C(1 + s₁² + s₂²)^(−3/2); only the total fixes C, the one step with π (RCP; "searched for and not
+found": the free constant as π's one door). On the line (SHX): the quarter point √2 − 1, the equal-weight test
+rational, the near field ⅓ by an order-three rational map, the mean angle π/4 the slope-1 median, floats exact on
+integer turns below 2⁵³ and 2 to 4 times as accurate as angles on random chains. The q equal-weight cuts from Re(1 +
+it)^q with no π, exact to q = 64, and every rational slope but the corner with an irrational share (SHR, 2,203 slopes;
+Niven). On the sphere (SHS): the Gibbs vector, the median cap slope √3 (the hat-box), about twice the float accuracy of
+angles or Rodrigues matrices; the mean polar angle 1 radian, slope 1.557, 10% off √3. Where π comes from in the 39
+results that agree by construction: 10 have none, 10 only at totals, none from the geometry or the density; the rest
+from a declared B, mostly a period in radians, or a convention (PIT; the prediction that every total is the stage's own
+killed by three laws laid over the stage). Simpler to derive? On three cases, no: widths adding equal, carrying up 7
+steps against 4, a ratio of normals equal (DRV). A live different number? Of 49 tagged passages, classed blind, 39 the
+textbook's formula by construction, 7 a reading, 2 mathematics only, 1 different and killed by the binary pulsars and
+Mercury (the cycle's late and aimed reads): "the framing is a reformulation, and its evidence is reproduction" (DIF).
 
 **The seams, by kind** (R1606, R1612; physics §13). Where the vantages part is mapped by what each needs: a total, π, a
 B,
@@ -2684,11 +2658,11 @@ that the three conditions follow from one thing, the K relation space against th
 
 **What stays a reading.** What sets K for a thing (R1659): shot noise was reproduced (KMS, Fermi GBM, entropy within
 0.014 bits of the binomial's, K_eff = √(πen/2) to 0.71%), and a Fabry–Pérot cavity's finesse is K, transmission the
-heat in tan(δ/2) and the reach 1 + (2𝓕/π)² exactly, though on the measured wedge cavity the routes parted (FPK); Tom:
-"inferring k through logic is fine for now". Energy not at a point (R1607), how much of B is counted (R1608) and facts
-relative to an observer have no data test that would not be the play's physics reproduced. The weight on the relation
-space is the stage, a premise; no data settle it (R1695), and the runs once cited for it (FWD, ISO) show how their
-plays paint.
+density in tan(δ/2) and the reach 1 + (2𝓕/π)² exactly, though on the measured wedge cavity the routes parted (FPK);
+Tom: "inferring k through logic is fine for now". Energy not at a point (R1607), how much of B is counted (R1608) and
+facts relative to an observer have no data test that would not be the play's physics reproduced. The weight on the
+relation space is the stage, a premise; no data settle it (R1695), and the runs once cited for it (FWD, ISO) show how
+their plays paint.
 
 **How much the reproductions persuade.** Plainly: they show the single vantage's math consistent with known physics in
 many
