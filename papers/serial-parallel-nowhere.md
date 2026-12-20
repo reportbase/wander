@@ -10633,6 +10633,25 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   to the lookups put wrongly); what was searched for and not found stated; and what is owed. It says plainly that
   nothing in it is new and that it commits to no number the classical account lacks. Listed in the essays' README and
   on `essays.html` (card `e57`).
+- **The stage at a prime** (20 Dec 2026; Tom passed on a review by ChatGPT, "the current paper does not yet establish
+  that primes and the Cauchy map are mathematically the same kind of object", then "yes" to working it;
+  `plans/stage-at-a-prime.md`, a working note, no run, R1698). The identities that make the heat relating's unchanged
+  weight are algebra, so with size taken at a prime p the unchanged weight is ds/|1 + s²| again. Where −1 is no square
+  (3, 7, 11, …; and 2) no share is left where it was and the total is proper, (p + 1)/p (2 at the prime 2), the p + 1
+  classes by remainder equal slots named by fractions. Where −1 is a square (5, 13, 17, …) two shares are fixed, the
+  paper's w turns relating into scaling, there is no total and each shell holds (p − 1)/p: §2's sorting (Coleman and
+  McGuinness 1991), prime by prime, and those are the primes with a prime share. A prime share is one step of scaling
+  at its own prime and a permuting of slots at every other; a fraction's factoring is its shells (980 fractions,
+  exact). Every share at p is an edge of the (p ± 1)-fold (the odd primes below 200). The handover at a prime is
+  two-to-one onto half, for as many passes as 2 divides p ± 1, then loses nothing: the cycle is had with size on the
+  line. The total π, the 2 at the prime 2 and the heats at the odd primes multiply to 8 (Dirichlet's formula). Expected
+  beforehand and wrong: equal slots at every prime (only where −1 is no square). One check was written with the wrong
+  map and corrected. Sources looked up before writing: Coleman and McGuinness 1991, Lemmermeyer 2003 and Kulkarni and
+  Lerario 2021 read; Hensel, Ostrowski, Tate and Davenport's form of Dirichlet's formula from records; Ono 1963 as
+  quoted by later papers, not opened. Searched for and not found: a Cauchy law at a prime under that name; the total as
+  a product of the circle's volumes in a plain form; the Cauchy and all the sizes of the fractions together. *Reads and
+  Writes* §3, "The same heat at a prime". Nothing is claimed as a relation space or a read at a prime (R1692), and
+  there is no new number.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

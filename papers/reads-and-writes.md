@@ -50,6 +50,9 @@ both").*
 and not found stated; §5 gains four parties, whose directions compose and whose weight the handover still does not keep
 (Tom: "do both").*
 
+*20 December 2026: §3 gains "The same heat at a prime": the weight relating leaves unchanged is one formula with size
+taken on the line or at a prime; what holds there and what is the line's (Tom: "yes").*
+
 *20 December 2026, after R1703: §3 and §7 put the forcing in the single vantage, never a thing's, and §3 sets it
 against the double vantage's declared point (Tom: "maybe it's better  stated that a single vantage inherently forces
 this", then "yes").*
@@ -494,6 +497,24 @@ when composed with itself (Fermat). So the pair and the whole-number throttle ar
 end, and the fractions, with the prime shares and the corner at a fraction, are a composition's whose law is a ratio of
 polynomials: adding, scaling and relating are the only kinds (classical; cited, not worked), and relating alone of them
 reaches its ends (§2). All five are classical and none is a result of the series.
+
+**The same heat at a prime.** The identity that makes the heat the weight relating leaves unchanged is algebra, so it
+holds however size is taken, so long as size respects multiplying. Take size at a prime p, a number small as p divides
+it more often (Hensel 1897): the weight relating leaves unchanged is ds/|1 + s²| again, with that size. What it is like
+turns on whether −1 is a square at p. Where it is not (3, 7, 11, …), relating leaves no share where it was, the total
+is proper, (p + 1)/p, and the p + 1 classes of shares by their remainders are equal slots, with p more in each at every
+further pass: slots named by fractions at no cost, where on the line only K = 2 is (above). Where it is (5, 13, 17, …),
+two shares are left where they were, the w = (1 + is)/(1 − is) of §5 is a number there and turns relating into scaling,
+and there is no total: every shell about a fixed share holds (p − 1)/p. Those are the primes with a prime share, and
+the prime share is the fraction whose composing is one step of that scaling at its own prime and moves no shell at any
+other, so a fraction's factoring into prime shares is its shell at each. At p every share is an edge: the (p + 1)-fold,
+or the (p − 1)-fold, sends it home. The handover there is two-to-one and lands on half the shares only, and after as
+many passes as 2 divides p ± 1 it loses nothing more, so the cycle of §5, a fair which on every pass, is had with size
+taken on the line and not at a prime. And the product for half the total is the heats multiplied: π for all slopes, 2
+at the prime 2, and for each odd prime its total or one shell come to 8, a whole number (Dirichlet 1839: the four exact
+points, and fractions factoring one way). So for the odd primes below 200 and by exact count
+(`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and nothing read is shown at a prime
+(R1692); what is shown is the heat's form where size is a prime's.
 
 **Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703): one
 vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's. The facing
@@ -2723,6 +2744,8 @@ reportbase/calendar
   263–283.
 - Hecke, E. (1918, 1920). Eine neue Art von Zetafunktionen und ihre Beziehungen zur Verteilung der Primzahlen.
   *Mathematische Zeitschrift* 1, 357–376; 6, 11–51.
+- Hensel, K. (1897). Über eine neue Begründung der Theorie der algebraischen Zahlen. *Jahresbericht der Deutschen
+  Mathematiker-Vereinigung* 6, 83–88. (The volume is for 1897; some sources date it 1899.)
 - Hooley, C. (1967). On Artin's conjecture. *Journal für die reine und angewandte Mathematik* 225, 209–220.
 - Hopf, H. (1935). Über die Drehung der Tangenten und Sehnen ebener Kurven. *Compositio Mathematica* 2, 50–62. (From
   memory, unchecked.)
