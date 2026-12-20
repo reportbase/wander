@@ -309,6 +309,19 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   2, 3, 5, 10; n to 1,999, or to K⁶ − 1 where that is less): "the carry is the next act", as pointers. A picture
   (R1672) and no ruling; that following is the read's part and a pointer written the write's is this note's reading of
   it, not shown; no new number (R1698).
+- **What the pointer points at.** Tom: "looking for meaning in the dereferenced pointer is meaningless." Of the ring
+  this is exact. Nothing said of the ring (a prime, a turning, a wrapping, the join) can turn on what a place points
+  at, the test above never looking; so no meaning found by looking there is the ring's. It is R1699 turned round: the
+  stage says nothing of the paint, and the paint says nothing of the stage. Classically structuralism: a mathematical
+  object has no properties of its own, only its place in a structure, 1 being wholly what follows 0 (Benacerraf 1965,
+  as a page on structuralism has it). Two cautions. What is pointed at keeps its meaning in its own play (R1636); it is
+  meaningless only as a statement about the ring. And a paint laid by a rule does tell of the ring, through the rule:
+  two numbers in one slot of a browse differ by a multiple of K. That is the rule's, the play's, and takes the numbers
+  as numbers. The number of a ring is not in the ring either: a ring of pointers holds no length, and "seven" is what a
+  count from a held pointer writes down about one. So the primes as numbers in order of size are records about rings.
+  Larger and smaller are had with the join forgotten, one collection of places laid along another; a prime is had only
+  with the join kept. The open questions ask of a thing defined with the join kept where it falls in an order had with
+  the join forgotten. This note's reading; classically, multiplying against adding; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
@@ -387,7 +400,8 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   encyclopedia page; primes and places, from a summary of one; Petersen 1872 and the dates of Jordan and Hölder from
   memory. For the ring of pointers: parametricity (Reynolds 1983, "Types, abstraction, and parametric polymorphism",
   *Information Processing*, 513–523; Wadler 1989, "Theorems for free!") and the two-pointer algorithm with its doubtful
-  attribution to Floyd, each from an encyclopedia page.
+  attribution to Floyd, each from an encyclopedia page. Benacerraf 1965 ("What numbers could not be", *Philosophical
+  Review* 74(1), 47–73) as a page on structuralism cites and describes it; the paper not opened.
 - **A caution from the lookups.** The shares are the whole of the circle's group through w = (1 + is)/(1 − is), a pair
   taken up to its scale. Through a point's own slope they would be the circle with a point and its opposite counted
   once. Every count above is of pairs up to scale.
