@@ -11254,6 +11254,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the whole numbers already had; it was not found building it before them, a search's result. The ring from a finite
   set and its unrolling are classical lemmas, so R1716's candidate is the order and the Cauchy in the same chain.
   CLAUDE.md's R1716 line is extended; *Reads and Writes* §5's sentence is tagged. No check run.
+- **Classical treats the Cauchy as a write: the searches' tally** (20 Dec 2026; Tom: "classical trears cauchy as a
+  write"; the prime-stage note §8). The Cauchy's appearances in the two search passes sorted by use: nine as the law of
+  a record or a draw (the ray, the ratio of normals, the Brownian exit, the law kept under maps, Vardi, Kesten,
+  cotangent sums, Najnudel and Nikeghbali, Spitzer), one as a kernel totalled with π for a mean (the Poisson kernel),
+  none as the map a capacity is laid on with no total. Where classical has the Cauchy and arithmetic together,
+  arithmetic comes first and the Cauchy is how its records fall; the chain (R1716) has the map before the record. Two
+  reversals with R1717. A reading and a tally of thin searches; R1699 already rules the line; no new ruling.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
