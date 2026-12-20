@@ -10587,6 +10587,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   place of "cited from memory, not worked". One reference added (Coleman and McGuinness 1991), from memory and not
   looked up; that every ratio law has that form is theirs and was not worked, nor was the setting of the lemniscate
   beside the two premises searched for. Checks in scratch, no script kept; `npm test` not run.
+- **The pair in three parties** (20 Dec 2026; Tom, to "Shall I work the pair in three parties, or look up the
+  references first?": "do both"; `plans/pair-three-parties.md`, a working note, no run, R1698). Expected and written
+  first: off home a pair, over home one partner for each direction. It held. Directions do not compose; turns
+  (quadruples) do, in slope vectors (w + w′ + w × w′)/(1 − w·w′) (2,384 pairs exact, order mattering in 2,369). A turn
+  composed with itself keeps its direction; (a; v) and (−|v|²; av) land together and no third (2,638 turns); the turns
+  about a direction of size √m compose as pairs with −m. Over home: home and every (0; v), 289 of 2,928 turns with
+  parts to 4, in whole numbers r₃(n) of size n. Turns come home in whole numbers after 1, 2, 3, 4 or 6 composings only
+  (1, 289, 8, 30, 8 in the box); (1; 1, 1, 1) in three and (3; 1, 1, 1) in six, so three equal slots are whole on that
+  sweep. Not expected: the weight is not kept. Composing keeps d³w/(1 + |w|²)² (Jacobian at 40 pairs to 10⁻²⁴); a
+  turn's share about its direction has weight t²/(1 + t²)², 1/2 − 1/π inside the corner, half inside 2.26444; the two
+  that land together weigh as t² to 1 and add to 1/(1 + t²) exactly, so one handover gives the pair's heat, its which 2
+  − 1/ln 2 = 0.55730 bits (8 digits), later ones whole. On directions with a home named: weights as t to 1, the even
+  weight closing on the pair's heat by 4 a pass (0.137, 0.033, 0.0082, 0.0020), the which 0.79825, 0.99335, 0.99963,
+  0.99998. So the cycle is a pair's, and three parties are a direction and a sweep: the reason, in the composition, for
+  §1's "three parties are three pairs" and R1564. *Reads and Writes* §5 gains "With three parties the cycle is still a
+  pair's". All classical; the reading not searched for; two facts (the squared turn's even share, the 0.5573 bits) sent
+  to be looked up with the references. Four parties not worked. Checks in scratch, no script kept; `npm test` not run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
