@@ -707,6 +707,17 @@ found from inside by composing until home returns. Counted in scratch on the 348
   with the primes had first. What was not found is the connection the chain makes: the same ring whose landings leave
   the primes as the places no shorter ring lands on (R1715) being the ring the Cauchy is the map for (R1716), nor the
   heat at a prime under that name (§1; searched before). Six searches in all for this, no paper opened.
+- **The crux, in Tom's words.** "K discrete pointers come from cauchy density, which can point to anything, and are
+  connected continuously is the crux of it" Three things in one sentence, each already ruled apart. The pointers point
+  at anything (R1705). They are connected last to first, the join, which is all the continuity a read has (R1707); that
+  the join is how the discrete connects to the continuous is his second conjecture, half shown (R1714). And they stand
+  on the Cauchy density: the edges of the K slots are laid from the map and K alone (R1700), and it is the one map on
+  which a ring of K lies evenly, each slot the last one turned (R1706). Together they are R1702's package said from the
+  pointers' side, and steps two, three and seven of the chain (R1716). One word needs his answer before any ruling:
+  "come from". R1706, in his words, has it that "k has the pointers, not cauchy", K being the single vantage's and the
+  capacity's, and the Cauchy creating nothing. Both hold if the count, K, comes from the capacity and where the K
+  pointers stand comes from the Cauchy density; then "come from" is "are laid on". If he means the density makes the
+  pointers, that reverses R1706. Not ruled until he says which.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

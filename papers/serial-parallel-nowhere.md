@@ -11269,6 +11269,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   geodesics' linking and winding (Sarnak; Mozzochi 2013; Burrin and von Essen). Each the Cauchy as a write (R1699), the
   primes had first. Not found: a Cauchy law for the primes' own places or gaps; the chain's connection, one ring for
   the landings and the map (R1715, R1716). No ruling.
+- **The crux, in Tom's words** (20 Dec 2026; Tom: "K discrete pointers come from cauchy density, which can point to
+  anything, and are connected continuously is the crux of it"; the prime-stage note §8). The sentence gathers R1705
+  (point at anything), R1707 and R1714 (joined, the join's continuity; his second conjecture) and R1700 with R1706
+  (laid on the Cauchy density). "Come from" stands against R1706's "k has the pointers, not cauchy" unless the count
+  comes from the capacity and the pointers' places from the density; asked of Tom, not ruled.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
