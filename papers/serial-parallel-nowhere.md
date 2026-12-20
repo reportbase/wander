@@ -9189,6 +9189,24 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     tells of the stage through the rule, the play's (two numbers in one slot of a browse differ by a multiple of K).
     For the Cauchy it is R1695 already: no data settle the weight. Classically parametricity (Reynolds 1983; Wadler
     1989) and structuralism (Benacerraf 1965, from a page citing it). No new number (R1698).
+- **R1706** (20 Dec 2026; Tom: "k is created by the single vantage and the capacity of the reader. k has the pointers,
+  not cauchy."; then "yes". Before it the same day: "continuous catchy creates the discrete k pointers. the write
+  assigns a value to each k pointer.", whose first half this corrects). K has the pointers; the Cauchy has none.
+  - **The ruling.** The capacity is a ring of K pointers, the discrete thing: each points to the next and the last to
+    the first (the join, R1704). K is the single vantage's and the capacity's (R1703, R1702). The Cauchy is the
+    continuous map the pointers are laid on and calibrated against (R1700). It creates nothing and has no pointers.
+  - **How the two fit** (scratch, not committed). On the line the K equal slots of the heat, both signs, the horizon
+    the K-th edge, are one slot turned K times: one share carries every edge to the next and the last to the first
+    through the horizon. K = 3 to 16: so for the Cauchy, to rounding; never for the Gaussian, the logistic or Laplace's
+    law; for the weight even on the chord only at K = 4, where the exchange fixes the edges. So the Cauchy is the one
+    map on which a ring of K pointers lies evenly. Classically the weight the composition leaves unchanged (R1649,
+    R1686). A ring of pointers stands with no map: a ring of fruit, the shares at a prime.
+  - **Wording.** Never say the Cauchy creates, makes or has the pointers or K. The slots' edges are laid from the map
+    and K (R1700). Say "the capacity to read", naming no reader (R1679, R1332); Tom's "of the reader" is kept only
+    where quoted.
+  - **What it does not change.** R1702's package stands, none first: this says whose the pointers are. What a pointer
+    points at is the paint (R1705). Open: whether a write assigns what every pointer points at or keeps one slot of K
+    (R1664). No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -10834,6 +10852,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   shares at a prime); the Cauchy is the one map on which a ring of K pointers lies evenly, each slot the last one
   turned (the same check, K = 3 to 16), which is R1700 said with pointers. The second half, a write assigning what each
   pointer points at, stands as recorded, beside R1664 and not reconciled. No new check; no run (R1698).
+- **R1706 recorded** (20 Dec 2026; Tom: "yes"). The ruling above; a line in CLAUDE.md at the head of "The sweep, the
+  read and Ω"; *Reads and Writes* §2 gains two sentences where the capacity is calibrated against the map, and a dated
+  status line; the prime-stage note's bullet is tagged. No new check; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

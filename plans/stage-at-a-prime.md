@@ -347,23 +347,23 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   them. Tom's sentence is recorded as his; what is shown is that half. No new number (R1698).
 - **K has the pointers; the Cauchy is what they are laid on.** Tom: "continuous catchy creates the discrete k pointers.
   the write assigns a value to each k pointer."; then, of the first half, "k is created by the single vantage and the
-  capacity of the reader. k has the pointers, not cauchy." The correction stands and is how this bullet now reads. What
-  is exact on the line is how the two fit. The K equal slots of the heat, both signs, the horizon the K-th edge, are
-  one slot turned K times: one share, related with each edge, gives the next edge, and related with the last gives the
-  first, through the horizon. That share is the ring's pointer to the next place, and the join is the composition's
-  own. K = 3 to 16: so for the Cauchy, to rounding; never for the Gaussian, the logistic or Laplace's law; for the
-  weight even on the chord only at K = 4, whose edges −1, 0, 1 and the horizon the exchange fixes whatever weight keeps
-  it. Classically the heat is the weight the composition leaves unchanged (R1649, R1686), and equal shares of an
-  unchanged weight are each other's turnings. So the Cauchy is the one map on which a ring of K pointers lies evenly,
-  each slot the last one turned, and that is all it does here: it has no pointers. The pointers are K's, and K is the
-  single vantage's and the capacity's (R1703, R1702); a ring of pointers stands with no map at all, as a ring of fruit
-  and as the shares at a prime, where the slots are equal with no map. Laid on the line, the ring's join falls on the
-  horizon and its step is a share, so there the join and the map fit as one, which betters the bullet above. This is
-  R1700 said with pointers: the capacity is calibrated against the map, the map creating nothing. The second half: what
-  a pointer points at is assigned by a write. That agrees with R1679 (a thing is a write, and what a place points at is
-  a thing) and with the ring of pointers above (the ring's tests follow pointers; a value is set and never read by
-  them). It is wider than a write as one slot kept of K (R1664): a value to each of K pointers against one slot kept.
-  Not reconciled here, and recorded as Tom's. No new number (R1698).
+  capacity of the reader. k has the pointers, not cauchy." The correction stands, is how this bullet now reads, and
+  since Tom's "yes" is a ruling (R1706). What is exact on the line is how the two fit. The K equal slots of the heat,
+  both signs, the horizon the K-th edge, are one slot turned K times: one share, related with each edge, gives the next
+  edge, and related with the last gives the first, through the horizon. That share is the ring's pointer to the next
+  place, and the join is the composition's own. K = 3 to 16: so for the Cauchy, to rounding; never for the Gaussian,
+  the logistic or Laplace's law; for the weight even on the chord only at K = 4, whose edges −1, 0, 1 and the horizon
+  the exchange fixes whatever weight keeps it. Classically the heat is the weight the composition leaves unchanged
+  (R1649, R1686), and equal shares of an unchanged weight are each other's turnings. So the Cauchy is the one map on
+  which a ring of K pointers lies evenly, each slot the last one turned, and that is all it does here: it has no
+  pointers. The pointers are K's, and K is the single vantage's and the capacity's (R1703, R1702); a ring of pointers
+  stands with no map at all, as a ring of fruit and as the shares at a prime, where the slots are equal with no map.
+  Laid on the line, the ring's join falls on the horizon and its step is a share, so there the join and the map fit as
+  one, which betters the bullet above. This is R1700 said with pointers: the capacity is calibrated against the map,
+  the map creating nothing. The second half: what a pointer points at is assigned by a write. That agrees with R1679 (a
+  thing is a write, and what a place points at is a thing) and with the ring of pointers above (the ring's tests follow
+  pointers; a value is set and never read by them). It is wider than a write as one slot kept of K (R1664): a value to
+  each of K pointers against one slot kept. Not reconciled here, and recorded as Tom's. No new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
