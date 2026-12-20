@@ -915,6 +915,23 @@ found from inside by composing until home returns. Counted in scratch on the 348
   relation space are, and that takes a root (from all a to all b is √(H² + V²), √2 thumbs at V = H) where its square
   does not (Wildberger's quadrance, R1600): the same border as the last bullet's √2 − 1 and √2 + 1. Classical; nothing
   run; no new number (R1698).
+- **a and b are h and v.** Tom: "Seems like they are the same thing a b is h v. So H becomes A and V becomes B". Set
+  against what is recorded (not ruled until Tom says). That they are the same thing is already recorded from the other
+  side: one relation space is identified, h and v, and whatever is anchored and turned is h and v itself (R1692,
+  R1693). The letters a and b were brought in as the neutral ones, with h and v the canonical example and not the
+  definition (R1682), and R1721 kept both, a and b where the relation space is stated and h and v where it is drawn as
+  directions. Taken as one thing, the middle step of the last bullet goes: two letters in two cases, a and b the
+  relations with no length, A and B the same two given lengths, and "the relation space becomes geometry when a and b
+  become A and B" says the change in the letters themselves. V = H is then B = A, V* is B*, the third party is c and C
+  where it was v₂ and V₂, and the case rule (never read v as V) is the same rule in the new letters. What it would
+  touch, counted: in *Reads and Writes* h 127 times, v 86, H 106 and V 78 (V = H 25, V* 7), nearly all in Parts II and
+  III, whose titles name h and v; in CLAUDE.md H 107 and V 89, with its section on the case of h, v, H and V; most of
+  the 103 pages, and draw's papers and labs, use H and V. What it would meet: A and B are already in the paper as two
+  strengths on a beam, read (A − B)/(A + B) = a − b (R1654, R1709), which fits, being amounts of the two relations; as
+  a baseline B and as two balls A and B, which would take other letters; and A is also the article, so the length is
+  best never left to begin a sentence. Not decided: how far the rename goes (the paper's three parts and the rules
+  file, with the pages and draw keeping theirs as they kept the sweep and the corner, R1720 and R1722, or new writing
+  only).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
