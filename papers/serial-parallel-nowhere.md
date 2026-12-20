@@ -11605,6 +11605,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1580's line. The relations are the same in all four (on the ellipse b/a = tan t whatever A and B). Noted: the double
   vantage's figure is still closed by a total (R1711), and in the single vantage the pivot is a point and the thumb is
   A (R1633, R1724). No new number (R1698).
+- **NA** (20 Dec 2026; Tom: "not given = NA"; `plans/stage-at-a-prime.md` §8). Added to the bullet "Closed and open, by
+  the lengths": the single vantage's line is A = the thumb, B = NA, read as not applicable (a read is given no B,
+  R1633), not as a missing value. A working note, not a ruling.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
