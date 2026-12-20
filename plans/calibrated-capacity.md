@@ -224,10 +224,89 @@ already has (a share, a pass, a throttle, an edge, the total), and none is a res
   are sums of two squares are the prime shares; Euler's φ is a cost; an order is a return time; polygons are
   calibrations; the total is a product over the prime shares' primes. The dictionary is not new mathematics (it is the
   arithmetic of a + ib and of the circle's divisions), and whether it is set out anywhere as a dictionary of reads and
-  writes was not searched for. Others that look as if they would go the same way, not worked: quadratic reciprocity
-  (which square roots a calibration at a prime p pays); the sum of four squares and three parties; Farey fractions and
-  Ford circles beside Euclid's fold (EUC); the count of fractions to a given height against the total (Gauss's circle
-  problem); Gauss's lemniscate, a second composition with its own whole numbers.
+  writes was not searched for. Others that looked as if they would go the same way are worked in §7: quadratic
+  reciprocity, the sum of four squares and three parties, Farey fractions, the count of fractions to a given height
+  against the total (Gauss's circle problem), and Gauss's lemniscate.
+
+## 7. A second batch
+Tom, 20 Dec 2026, to "Shall I work the next batch of classical results the same way?": "yes." The five §6 named, each
+worked once. Again each is a known theorem, the reading gives its parts roles, and none is a result of the series. One
+check was first written wrong and is recorded (H).
+- **F. Quadratic reciprocity is two throttles on each other's edges** (Gauss 1801; Eisenstein 1845, whose proof this
+  is, in tangents where he has sines). For an odd q the shares the q-fold sends home are home and ±f_k, f_k =
+  tan(kπ/q), k up to (q − 1)/2: call them q's edges. First, the q-fold is the share composed with every edge and
+  multiplied out: [q](s) = s · Π (f_k ⊕ s)(f_k ⊖ s) (seven q, four s each, worst miss 7·10⁻⁴⁷). Second, q's positive
+  edges multiply to √q (odd q to 61, to 48 digits), and all its edges but home to ±q, the q-fold's stretch at home
+  (exact for odd q to 39): the square root a calibration at q pays is the product of its own edges. Third, for a prime
+  p with positive edges e_j, the q-fold sends each e_j to an edge of p or to its mirror, and the mirrored ones are even
+  or odd in number as q is or is not a square among p's remainders (Gauss's lemma): the symbol (q/p) is Π [q](e_j)/e_j.
+  Put the first into the third: (q/p) is the product, over every pair of a positive edge e of p and a positive edge f
+  of q, of (f ⊕ e)(f ⊖ e), and (p/q) is the same with e and f changed about. Relating keeps its value when the two are
+  changed about and taking back changes its sign, so the two symbols differ by one sign a pair, (p − 1)(q − 1)/4 pairs.
+  Checked against the symbol for the 240 ordered pairs of odd primes below 60, both forms, no failure. The reading:
+  whether one prime is a square to another is asked by letting each prime's throttle act on the other's edges, and
+  reciprocity is that relating is symmetric and taking back is not.
+- **G. In three parties a direction and a turn part** (Euler 1748, the four-square identity; Lagrange 1770; Legendre
+  1798; Jacobi; Rodrigues 1840). With two parties a share held as a pair (q, p) is a direction and a turn at once:
+  composing is multiplying pairs (§6 A), and q² + p² is its size. With three parties the two are different things. A
+  direction of whole parts is a triple, and a whole number n is the size a² + b² + c² of one unless n is 4^a(8b + 7)
+  (Legendre; so, exactly, for n to 1000). A turn is a quadruple, composed by Euler's identity, under which sizes
+  multiply (exact on 2,000 pairs; each quadruple gives a turn of the three parts whose entries are fractions, each row
+  of size 1 and square to the others, exactly), and every whole number is the size of one (Lagrange; so for n to 1000;
+  a prime p of 8(p + 1), Jacobi, so for the odd primes below 200). Turns do not commute (1,999 of the 2,000 pairs),
+  which the Tangent Bridge §15.2 has for space. The reading: the arithmetic of shares in A and E is special to two
+  parties, where a direction and a turn are one pair; with three, 7 is the size of no direction and of 64 turns. What
+  of §5 carries over to three parties (which throttles, what cost) was not worked.
+- **H. Farey neighbours are a unit share apart, and a count's calibration is short by 0.42 bits** (Farey 1816; Hall
+  1970). Take one fraction back from another: p′/q′ ⊖ p/q = (p′q − pq′)/(qq′ + pp′), the two pairs' cross product over
+  their dot product (exact on all 1,081 pairs to height 12). Neighbours among the fractions to height N have cross
+  product 1, so they are a unit share apart, 1/(qq′ + pp′), and that share's heat is the slot between them (exact on
+  the 12,232 neighbours at N = 200). The converse was first written as true and is false: 56 pairs to height 12 are a
+  unit share apart and are no neighbours, their two products sharing a factor (1/12 and 1/7 give 5/85). So the
+  fractions to height N lay the near field in slots, about 3N²/π² of them (778,232 at N = 1600 against 778,147): a
+  calibration made by counting, with no root and not from the map. Its slots are not equal in heat. By §1's split, with
+  the stage in the paint's place, it holds log₂ of its slots less a lean, and the lean tends to a constant, in bits
+  (ln(3/π²) + 12ζ(3)/π²)/ln 2 + (4G/π − ln π)/ln 2 = 0.39051 + 0.03104 = 0.42154 (found 0.4051, 0.4174, 0.4205, 0.4210
+  at N = 100, 400, 1600, 3200). The first part is the count's own: neighbours' two denominators over N fall evenly over
+  a triangle (Hall), and the integral is ∫ ln x ln(1 − x)/x dx = ζ(3) (to 12 digits); under the even law the fractions
+  fall short by it alone (0.3900 at N = 3200). The second is the stage against even steps in the slope over the near
+  field, and it is the chord's 0.0310378 the paper has from EUC: the chord is the slope taken from the corner, 2h − 1 =
+  1 ⊖ s, so even steps on the chord and even steps in the near field's slope are one lean. The reading: counting
+  calibrates too, and pays a fixed 0.42 bits for it at every height, where equal heat pays roots (§5) and loses
+  nothing. The constant follows from Hall's distribution; whether it is stated anywhere was not searched for. Ford's
+  circles and Euclid's fold (EUC) were not worked.
+- **I. The total can be counted, slowly** (Gauss; Hardy 1915; Huxley 2003). The pairs of whole parts (q ≥ 1, p ≥ 0)
+  with q² + p² ≤ R² are exactly a quarter of the whole-number points in the circle of radius R, the centre left out,
+  and over R² they close on π/4, half the total: 0.79, 0.7854, 0.785387, 0.78539763, 0.78539814 at R = 10, 10², 10³,
+  10⁴, 10⁵. The shares named once (no common factor) over R² close on 3/(2π), which is π/4 over ζ(2): 0.477461 at R =
+  3000 against 0.477465. So the total has three routes: declared (R1639), laid (§6 D: K slots by square roots, short by
+  about 1/K²) and counted (pairs to a height, no root). How fast the count closes is Gauss's circle problem, open: the
+  miss in the count grows as a power of R that is at least 1/2 (Hardy), at most 131/208 (Huxley) and conjectured 1/2;
+  single values at R = 10³, 10⁴, 10⁵ give 0.35, 0.43, 0.49 and settle nothing. In items used, laying K slots misses by
+  about K⁻² and counting M pairs by about M^(−3/4) if the conjecture holds. And E's product is this count's leading
+  term: the average number of ways a whole number is a sum of two squares.
+- **J. The lemniscate reaches its end and has no fractions** (Fagnano 1718; Euler; Gauss; Abel 1827; Fermat). Take the
+  weight dr/√(1 − r⁴) on r from 0 to 1. Its total is proper, 1.311029, both ends reached. It composes: r ⊕ t = (r√(1 −
+  t⁴) + t√(1 − r⁴))/(1 + r²t²) (Euler; to 10⁻⁵¹ against the lemniscate's sine). Its far end taken twice is home (to
+  10⁻³¹), so it leaves the same pair relating does, and whole numbers throttle it. That agrees with
+  `plans/far-end-twice.md`, whose "a line or a circle" it is: a circle in its own arc. What it lacks is a law that is a
+  ratio of its parts. Its corner, the edge of two equal slots, is √(√2 − 1), a root of degree 4 (of x⁴ + 2x² − 1) where
+  relating's is the fraction 1; an edge of its three slots has degree 8 (of x⁸ + 6x⁴ − 3) where relating's has 2;
+  neither polynomial factors. And no fraction between its ends stays a fraction when composed with itself: that needs
+  q⁴ − p⁴ a square, which happens only at the ends (none for q to 2000; Fermat's descent, in general). So it has no
+  addresses in fractions, no prime shares, no free K = 2. The roles of A are changed about: on the circle the a + ib
+  are the shares and the whole numbers the throttles; on the lemniscate the a + ib are the throttles (Gauss; Abel) and
+  there are no shares for a count to name. Abel's theorem, that the lemniscate divides by square roots for the same
+  numbers of parts as the circle, is cited and was not worked. The reading: of what §2 and §5 found, the pair and the
+  whole-number throttle belong to any composition that reaches its end; the fractions belong to a composition whose law
+  is a ratio of polynomials. Of those there are three kinds only, adding, scaling and relating (classical: the
+  one-parameter algebraic groups are these and the cubic curves', of which the lemniscate is one; cited from memory,
+  not worked), and relating alone reaches its ends. So R1686's two premises do separate work: reaching the ends leaves
+  the pair, and recombining the parts linearly keeps the fractions.
+- **What the second five share.** Each sets a limit on the first five. Reciprocity ties two calibrations together,
+  where B priced one. Three parties show that the arithmetic of shares is the plane's. Farey's slots put a price in
+  bits on calibrating by count. The circle problem prices the total by count. The lemniscate says which findings are
+  the Cauchy's own. All ten are classical; none commits to a number the classical account lacks (R1698).
 
 ## How it stands
 - **What is exact.** The split log₂ K = H_K + D_K; the three statements of idea 2; the digits of a still paint.
