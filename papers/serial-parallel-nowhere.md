@@ -10559,6 +10559,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   *Reads and Writes* §3 gains "A second batch"; six references added (Abel 1827, Eisenstein 1845, Hall 1970, Huxley
   2003, Lagrange 1770, Legendre 1798) from memory and not looked up. All classical, none a result of the series;
   neither the reading nor the Farey constant was searched for. Checks in scratch, no script kept; `npm test` not run.
+- **What each premise gives, in §2** (20 Dec 2026; Tom, to "Shall I carry the lemniscate's finding into §2?": "yes").
+  *Reads and Writes* §2 gains "What each premise gives", after the pair and before the corner. R1686's two premises do
+  separate work: the lemniscate keeps the second (it reaches its ends: a proper total, 1.311029, its far end composed
+  with itself home) and leaves the same pair; it lacks the first (its law has roots in it), and with it the fractions:
+  1/2 composed with itself is 4√15/17, and its corner is √(√2 − 1), of degree 4. A law that is a ratio of polynomials
+  is (s + t + αst)/(1 + βst); checked exactly that it is associative and symmetric with home at 0, that as a
+  recombination of the two parts its trace squared less four times its determinant is t²(α² + 4β), and that the shares
+  no composing moves are the roots of βs² − αs − 1, so adding, scaling and relating are the three signs and relating
+  alone leaves no share where it was. So the pair is not the Cauchy's alone; the pair with the fractions is.
+  `plans/far-end-twice.md` gains a bullet saying so, and `plans/calibrated-capacity.md` §7 J now gives the form in
+  place of "cited from memory, not worked". One reference added (Coleman and McGuinness 1991), from memory and not
+  looked up; that every ratio law has that form is theirs and was not worked, nor was the setting of the lemniscate
+  beside the two premises searched for. Checks in scratch, no script kept; `npm test` not run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

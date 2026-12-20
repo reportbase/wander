@@ -141,6 +141,14 @@ who holds the record is open (R1664).
   the derivation gives, the pair of this note is the one thing that is the write's: it is where the read's own
   composition stops being able to hold something, and what it cannot hold is two-valued. That is as far as the
   connection is shown here. It does not show that a record is kept, or why a draw lands where it does.
+- **The pair is not the Cauchy's alone** (20 Dec 2026; `plans/calibrated-capacity.md` §7 J; *Reads and Writes* §2,
+  "What each premise gives"). The lemniscate's weight dr/√(1 − r⁴) composes, has a proper total and a far end that
+  composed with itself is home: it is this note's circle, in its own arc, and it leaves the same pair. What it lacks is
+  the first premise: its law is no recombination of two parts, and no fraction between its ends stays a fraction when
+  composed with itself (Fermat). A law that is a ratio of polynomials is (s + t + αst)/(1 + βst): associative, and
+  adding, scaling or relating as α² + 4β is zero, above zero or below it (checked exactly; the form is Coleman and
+  McGuinness 1991, from memory). So reaching the ends leaves the pair, and recombining the parts keeps the fractions;
+  the Cauchy is where both hold.
 - **In the paper** (Tom, 19 Dec 2026: "yes", to writing the read-and-write account of the Cauchy into Part I §2).
   *Reads and Writes* §2 has it since that day: "Where the weight comes from", "What the composition leaves: a pair" and
   "One function, two uses". This note keeps the steps, the checks and the K-fold part, which the paper does not carry.
