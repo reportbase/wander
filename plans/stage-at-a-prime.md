@@ -345,7 +345,8 @@ found from inside by composing until home returns. Counted in scratch on the 348
   40). Classically, the line with one point added is a circle, which finitely many pieces cover, and the open line is
   covered by no finitely many pieces with ends. What the join does not do is say how much each place holds: that is the
   map's (R1700, R1702). So the join is why K places can hold the whole, and the map is how the whole is shared among
-  them. Tom's sentence is recorded as his; what is shown is that half. No new number (R1698).
+  them. Tom's sentence is recorded as his conjecture, the second beside R1704's (R1714); what is shown is that half. No
+  new number (R1698).
 - **K has the pointers; the Cauchy is what they are laid on.** Tom: "continuous catchy creates the discrete k pointers.
   the write assigns a value to each k pointer."; then, of the first half, "k is created by the single vantage and the
   capacity of the reader. k has the pointers, not cauchy." The correction stands, is how this bullet now reads, and
