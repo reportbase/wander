@@ -376,8 +376,8 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   and it lasts while no pointer is held as a mark; with one, the ring is found to have K places. Where it sits among
   the rulings: with R1706 and R1620 (the read a discrete act, its map continuous) it agrees. R1647 ("read as a
   continuum"), R1651 ("continuous reads") and R1634 (observation continuous) call the read continuous; by Tom's
-  sentence that continuity is the appearance the join gives. Those rulings are not edited here. Recorded as Tom's; no
-  new check; no new number (R1698).
+  sentence that continuity is the appearance the join gives. Since Tom's "you can improve the wording" this is a ruling
+  (R1707), and the standing lines of those three and of R1645 are reworded to it. No new check; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
