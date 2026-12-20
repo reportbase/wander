@@ -931,7 +931,8 @@ found from inside by composing until home returns. Counted in scratch on the 348
   a baseline B and as two balls A and B, which would take other letters; and A is also the article, so the length is
   best never left to begin a sentence. Not decided: how far the rename goes (the paper's three parts and the rules
   file, with the pages and draw keeping theirs as they kept the sweep and the corner, R1720 and R1722, or new writing
-  only).
+  only). Recorded since (R1724): the paper's three parts and the rule in the rules file; the pages, the plans and draw
+  keep their letters.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
