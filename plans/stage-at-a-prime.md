@@ -785,6 +785,19 @@ found from inside by composing until home returns. Counted in scratch on the 348
   `plans/pair-three-parties.md`). So "a relation space between a, b and c" is either the paper's three pairs drawn
   together or one relation space of three, a step past the paper's line. The triangle's numbers are the same either
   way. Not ruled.
+- **Adding to a.** Tom: "Adding to A subtracts from B and C." Read here (ours, not ruled) as the paper's own test,
+  asked of three: "does more of a mean less of b because of what a and b are?" (§1). With a + b + c = 1 more of a is
+  less of b and c, and nothing is added to make it so; by that test the three are one relation space, where the paper's
+  line is "a relation space is a pair". What the trade fixes and what it leaves: it fixes how much b and c lose
+  together and not how the loss falls between them. With two the trade is the whole of it; with three there is one
+  freedom more, and that freedom is b against c, a pair. So three points hold two freedoms, not three: of the three
+  pairs' shares the third is the product of the other two, (b/a)(c/b) = c/a. On the triangle's weight the two are not
+  alike (scratch, 20 digits). b against c, whatever a is, is halved at its corner b = c (0.5 at a = 0.3; the 2D Cauchy
+  is even in the bearing, classical), so the pair inside keeps the stage. a against the other two does not: a greater
+  than b + c holds 0.21635 of the weight, a² greater than b² + c² holds 1 − 1/√2 = 0.29289, a the greatest of the three
+  holds a third, and along b = c half the weight is passed at a = 0.39011, not at a = b = c. So with three there is no
+  one place that is both a's corner against the rest and its median; that agrees with §5's "its corner not its median"
+  for three parties. No new number (R1698). Not ruled.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
