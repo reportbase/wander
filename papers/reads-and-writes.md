@@ -74,6 +74,10 @@ first, the bit a cycle keeps as its handover crossing it, and numbers as a paint
 first and last items connects the circle from the inside with out knowing N"; "numbers are not even needed, it would
 work with fruit. numbers and fruit are the paint.").*
 
+*20 December 2026, R1704: §5 gains "The join": a circle closed from inside by one step, the stage's and no paint's; the
+place what a read holds and the crossings what writes count; that the join connects reads and writes recorded as a
+conjecture (Tom: "it's all the stage"; then "yes").*
+
 ---
 
 ## Opening
@@ -670,6 +674,21 @@ equal steps and met again every cycle (R1648).
 as the new home: on the focused slot by s ↦ 2s/(1 − s²), on the diffuse by s ↦ ½(s − 1/s), each a rational map (R1653).
 This is the baker's fold: stretch, fold, and the slab is a slab again, even, ready for the next (essay 42). The kept
 slot's bit is recorded; the relation space is renewed.
+
+**The join.** K places are a circle when a step on from the last is the first, and that join is all that closes it: one
+step, the same whether the circle has two places, the p + 1 of a prime (§3) or the line's continuum, and whatever is in
+the places. From outside a circle is closed by a total, π or N; from inside by the join, with no total: on the line the
+join is the horizon, and four steps of the corner are home, in whole numbers. The join is the stage's (R1704): no paint
+enters it, numbers or anything else, and the paint decides only where a thing lies, and so whether its next step
+crosses. The join is also where going round is registered. A step across it is one whole turn; the whole numbers that
+count turns are the circle's own (classically the winding number; Poincaré 1895); and anything wrapped K at a time is n
+= qK + r, r the place and q the crossings. The bit a cycle keeps is whether its handover crossed the join, since the
+handover of a share passes the horizon exactly when the share is past the corner, and a slot among K is the number of
+crossings in K steps (K = 2 to 16, exact in whole numbers; `plans/stage-at-a-prime.md` §8). So the place is what a read
+holds, the crossings are what writes count, and N is the two together, had by neither alone (R1675, R1607). That the
+join is how reads and writes are connected is a conjecture: what is shown is the bit and the slot as crossings, not
+that every write is one. The pieces are classical (division with remainder, the doubling map and its digits, the
+winding number), and there is no number the classical account lacks (R1698).
 
 **One write, two routes: a guarantee.** A write of K slots can be had two ways.
 - **Held whole.** Every two neighbouring spans of equal heat are a fair beam, K − 1 beams in a tree. With the paint in
@@ -2828,6 +2847,8 @@ reportbase/calendar
   Mechanics and Dynamical Astronomy* 74, 287–295.
 - Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica.* London.
 - Niven, I. (1956). *Irrational Numbers.* Carus Mathematical Monographs 11. Mathematical Association of America.
+- Poincaré, H. (1895). Analysis situs. *Journal de l'École Polytechnique* (2) 1, 1–121. (The journal and pages from
+  memory.)
 - Poincaré, H. (1902). *La Science et l'hypothèse.* Paris. (1908). *Science et méthode.* Paris.
 - Preto, M. and Tremaine, S. (1999). A class of symplectic integrators with adaptive time step for separable Hamiltonian
   systems. *The Astronomical Journal* 118, 2532–2541.

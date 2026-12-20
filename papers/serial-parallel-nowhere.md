@@ -9144,6 +9144,27 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     "the corner is the thumb" stand as the outcome the single vantage forces, never an act (R1701).
   - **What it does not change.** No number (R1698); R1701's facing, R1702's package and its withdrawal of R1661's
     order stand; the essays' R1701 notes are read through it.
+- **R1704** (20 Dec 2026; Tom: "the fact that the first and last connect for any. size N is the most beautiful truth in
+  math, I would not be surprised if this how readsb and writes are connected. furthermore, this has nothing to do with
+  the paint, it's all the stage. the paint, the numbers or apples, is irrelevant to this property, is all the stage.";
+  then "yes". Earlier the same day: "the think about k is that you browse n, k at a time. the reader has no concept of
+  n."; "and k is presented as a circle, with the first item connecting to the last item"; "the fact the first and last
+  items connects the circle from the inside with out knowing N"; "numbers are not even needed, it would work with
+  fruit. numbers and fruit are the paint.").
+  - **The ruling.** K places are a circle by one join, the last to the first. The join closes it from inside, with no
+    total and no N, the same for a circle of any size (two places, a prime's p + 1, the line's continuum) and whatever
+    is in the places. The join, the circle and the wrapping of any N onto K places are the stage's; the paint (numbers,
+    fruit) is irrelevant to them and decides only where a thing lies, and so whether its next step crosses the join.
+  - **The conjecture.** That the join is how reads and writes are connected is Tom's conjecture, recorded as one.
+    Shown, exactly: the bit a cycle keeps is whether its handover crossed the join; a slot among K is the crossings in
+    K steps; anything wrapped K at a time is n = qK + r, r the place a read holds and q the crossings writes count. Not
+    shown: that every write is a crossing.
+  - **Wording.** The join (or the seam) is the stage's, never the paint's. "Closed from inside by the join" against
+    "closed from outside by a total", π or N. The crossings counted are the circle's own (classically the winding
+    number), never a paint; N is the place and the crossings together, counted (R1607), never read (R1675). The
+    conjecture is stated as a conjecture.
+  - **What it does not change.** No number (R1698). R1695 stands: the join comes before the weight and says nothing of
+    it. Which slot is kept stays the play's (R1669, R1701). Nothing is shown of a relation space at a prime (R1692).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -10700,6 +10721,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   inside by composing until home returns (the odd primes below 200), and not an N. No numbered ruling was made;
   classical (the doubling map and its digits), no new number (R1698). Checks in scratch, no run. *Reads and Writes* §3,
   "The same heat at a prime".
+- **R1704 recorded** (20 Dec 2026; Tom: "yes"). The ruling above; a line in CLAUDE.md under "The stage and the paint";
+  *Reads and Writes* §5 gains "The join", with Poincaré 1895 in the references (the year and title from a record, the
+  journal from memory) and a dated status line; `plans/stage-at-a-prime.md` §8 gains "All the stage" and §9 what the
+  line and every prime have alike, the closed circle, still a possibility. That the circle's loops are counted by the
+  whole numbers was looked up (two encyclopedia pages); the line wrapping onto the circle was not found stated in what
+  was read of them. Nothing run; the bit and the slot as crossings were checked exactly the turn before, in scratch.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
