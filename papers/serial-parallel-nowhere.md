@@ -9358,6 +9358,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     whole is shared among them is the map's (R1700), and capacity, thumb and map still come as one package (R1702).
   - **What it adds to.** R1704's standing line in CLAUDE.md gains the second conjecture; R1704's entry here stays as
     the record. R1707 (the continuity a read has is the join's) stands. No new number (R1698).
+- **R1715** (20 Dec 2026; the wording offered after the tie's checks, "divisibility is a tie; a prime is a place no
+  shorter ring lands on"; Tom: "Record the ruling"). Divisibility is a tie.
+  - **The ruling.** A tie is a place that lands exactly on a join. On a row of counted places a ring of k places is at
+    its join exactly where k divides: divisibility is a tie, a place's arithmetic is its list of ties, and a prime is a
+    place no shorter ring of two places or more lands on.
+  - **What was checked** (scratch, not committed; the log's "The tie"). Rings of every size from 2 rolled along 3,000
+    places: 430 places no shorter ring lands on, the primes. On the line the edges of K equal-heat slots are the places
+    the K-fold step takes to the horizon or home (780 edges, K = 2 to 40, to 60 figures). A tie's two records are the
+    two neighbouring slots sharing the edge (485 of 485 among 11,175 shares). Pairing off lands for every pair of lots
+    up to 150; the diagonal against the side and the golden cut do not in 40 acts.
+  - **Wording.** On the line a tie is a paint's place being one of the stage's edges, and a rule, not the ring, says
+    which of its two records is kept (R1646's tie). With a continuous paint a tie almost never happens, so ask of ties
+    in measured data whether the data are a record (R1644's 553 slopes at the corner). Classical (Euclid's algorithm
+    and *Elements* X.2; the two expansions of a fraction with a power of two beneath; Niven's theorem, from memory);
+    the wording is the series'.
+  - **What it does not rule.** That a write is a landing, or that the choice at a tie is what "written as a choice"
+    means (R1647). What a write is stays not understood (R1706, R1713). No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11133,6 +11150,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   handover share, to ten and twelve halvings, is the corner (Niven). A reading, not ruled: a record ends only at a
   landing, where the ring leaves two slots and a rule picks. What a write is stays not understood (R1706, R1713).
   Classical; no new number (R1698).
+- **R1715 recorded** (20 Dec 2026; Tom: "Record the ruling"). Divisibility is a tie and a prime is a place no shorter
+  ring lands on: the ruling above; a line in CLAUDE.md at the head of "The stage and the paint"; a paragraph "The tie"
+  in *Reads and Writes* §5 with a dated status line; the prime-stage note's bullet tagged. No new check; no run
+  (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

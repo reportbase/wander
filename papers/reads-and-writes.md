@@ -115,6 +115,9 @@ wrote on (R1712); and "What counts as a write" marks the statements of what a wr
 *20 December 2026: "What crosses the join" gains the second conjecture, that the join is how the discrete connects to
 the continuous, with the half of it that is shown (R1714).*
 
+*20 December 2026: §5 gains "The tie": a place that lands exactly on a join, with two records where it does;
+divisibility is a tie and a prime a place no shorter ring lands on (R1715).*
+
 ---
 
 ## Opening
@@ -777,6 +780,18 @@ crossings recorded. The mathematics is classical (Eratosthenes' sieve; Euler's, 
 Pritchard's wheel, 1979 to 1987), and the wording is the series', a wording and no result. It is said of the sieve
 only: that a write in general is a join's crossing recorded is not shown, and there is no number the classical account
 lacks (R1698).
+
+**The tie.** A tie is a place that lands exactly on a join. On the line the places that land are the stage's own edges:
+the edges of K equal-heat slots are the places the K-fold step takes to the horizon or home (K = 2 to 40), so a tie is
+a paint's place being one of those edges. An edge belongs to both slots it parts, so a place on it has two records, the
+two neighbouring slots, and a rule, not the ring, says which is kept (R1646's tie: a value on an edge goes up). On a
+row of counted places a ring of k places is at its join exactly where k divides. So divisibility is a tie, a place's
+arithmetic is its list of ties, and a prime is a place no shorter ring of two places or more lands on (R1715; 3,000
+places, 430 such, the primes). Counted lots always land on rings of their own, pairing off ending on their common
+measure; lengths with no common measure never do (Euclid, *Elements* X.2); and with a continuous paint a tie almost
+never happens. Halving the link and halving by the handover share one edge only, the corner (Niven's theorem), which is
+why a balance's tips and the cycle's bits agree in the first bit and no further. Every piece is classical
+(`plans/stage-at-a-prime.md` §8). That a write is a landing is not shown (R1706).
 
 **A paint on the stage.** A paint laid on the stage finds no ends to have. The line of shares has one far place, the
 horizon, the same to either side, before any paint is on it. So a paint laid in order along it, however long, has its
