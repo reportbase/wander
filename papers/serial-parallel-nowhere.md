@@ -9343,6 +9343,21 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     §4 "What counts as a write" says so. Their entries here stay as the record.
   - **What it does not change.** None is withdrawn or reworded, and nothing is put in their place: what replaces them
     is not known (R1706).
+- **R1714** (20 Dec 2026; Tom: "the discrete thing is the pointer, and the fact that first and last pointer are
+  connected is how discreet connects to continuous."; asked whether to add it to R1704 as his second conjecture,
+  "Yes"). A second conjecture on the join.
+  - **The conjecture.** The join, the first and last pointer connected, is how the discrete connects to the continuous.
+    Tom's; stated as a conjecture, never as shown, beside R1704's first (that the join is how reads and writes are
+    connected).
+  - **What is shown** (the prime-stage note §8, "The pointer is the discrete thing"; scratch, not committed). K pieces
+    with ends on the line leave some of the heat unheld however far out the ends are put (10³ to 10¹², never none);
+    joined, the last piece's far end and the first's are one place, the horizon, and nothing is left out (R1630). A
+    slot lying across the horizon holds 1/K as every other does (1,800 turnings, K = 2 to 64). Classically, the line
+    with one point added is covered by finitely many pieces, and the open line by none with ends.
+  - **What is not shown.** That the join alone is the connection. The join is why K places can hold the whole; how the
+    whole is shared among them is the map's (R1700), and capacity, thumb and map still come as one package (R1702).
+  - **What it adds to.** R1704's standing line in CLAUDE.md gains the second conjecture; R1704's entry here stays as
+    the record. R1707 (the continuity a read has is the join's) stands. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11091,6 +11106,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the rings write" in *Reads and Writes* §5, the note's bullet tagged; the number is the record read back, not a write,
   so R896 stands. R1713: the standing statements of what a write is (R1664, R1679, R1607) are marked provisional in
   CLAUDE.md and in the paper's "What counts as a write"; none withdrawn. No new check; no run (R1698).
+- **R1714 recorded** (20 Dec 2026; Tom: "Yes"). Tom's second conjecture on the join, that it is how the discrete
+  connects to the continuous, is added to R1704's line in CLAUDE.md and to *Reads and Writes* §5 "What crosses the
+  join", with the half that is shown and what is not; the prime-stage note's bullet is tagged. No new check; no run
+  (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

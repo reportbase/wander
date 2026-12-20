@@ -112,6 +112,9 @@ gains "What the rings write", the sieve's record, a number what the rings write 
 wrote on (R1712); and "What counts as a write" marks the statements of what a write is as working wording, provisional
 (R1713).*
 
+*20 December 2026: "What crosses the join" gains the second conjecture, that the join is how the discrete connects to
+the continuous, with the half of it that is shown (R1714).*
+
 ---
 
 ## Opening
@@ -755,7 +758,12 @@ share passes the horizon exactly when the share is past the corner, and a slot a
 steps (K = 2 to 16, exact in whole numbers; `plans/stage-at-a-prime.md` §8). So the place is what a read holds, the
 crossings are what writes count, and N is the two together, had by neither alone (R1675, R1607). That the join is how
 reads and writes are connected is a conjecture: what is shown is the bit and the slot as crossings, not that every
-write is one.
+write is one. A second conjecture stands beside it: that the join, the first pointer and the last connected, is how the
+discrete connects to the continuous (R1714). Half of it is shown. K pieces with ends on the line leave some of the heat
+unheld however far out the ends are put; joined, the last piece's far end and the first's are one place, the horizon,
+and nothing is left out (R1630; classically the line with one point added is covered by finitely many pieces, and the
+open line by none with ends). So the join is why K places can hold the whole; how the whole is shared among them is the
+map's (R1700, R1702), and that the join alone is the connection is not shown.
 
 **What the rings write.** The sieve is the join at work on a row of places, and it asks nothing of what the places
 hold. There are three acts and no other. A ring is begun at a place nothing is written on, with a place for each place
