@@ -137,6 +137,10 @@ premise; linear recombination is the one thing still put in for the read's geome
 into either, so the text says the relation space, and a read where acts were counted ("One read, one bit"); §1 keeps
 one line for earlier pages and quoted rulings (R1720).*
 
+*20 December 2026: §1's "More than two" is rewritten: three points give one relation space of three, a, b and c, the
+triangle a + b + c = 1, where it read "a relation space is a pair. Three parties are three pairs"; and §1's "gain",
+"loss" and "trade" become a comparison between places, nothing added or taken away (R1721).*
+
 ---
 
 ## Opening
@@ -202,9 +206,10 @@ frame, the chord, they add to one,
 Nothing else is in the definition. Four things follow from it.
 
 *More of a is less of b, by what they are.* a and b are not two of anything. They are the two sides of one relation, so
-a gain on one side is a loss on the other without any total being fixed from outside; the trade is the relation. This is
-the test that separates a relation space from its imitations: **does more of a mean less of b because of what a and b
-are?** If the trade has to be added, there are two things, not one relation.
+a place with more of a is a place with less of b, with no total fixed from outside. Nothing is added or taken away: the
+relation space is every such place at once, and "more" and "less" compare two of them (R1721). This is the test that
+separates a relation space from its imitations: **does more of a mean less of b because of what a and b are?** If that
+has to be arranged from outside, there are two things, not one relation.
 
 *Two ends and a middle.* All a is **home**, all b is the **horizon**, and a = b is the **corner**. Between them every
 split is one way the two can stand, and all of them at once are the relation space. There is no index into it: no place
@@ -270,9 +275,20 @@ thing). A split of two totals, which arrives as totals and carries a different w
 III). Essay 43 gives examples at length; it predates R1692, and the pairs it counts as relation spaces are read here as
 above.
 
-**More than two.** A relation space is a pair. Three parties are three pairs, each with its own corner, and drawn
-together their even measure is the two-dimensional Cauchy, the near field a third in both readings (R220, R221); with n
-other parties, once per party, the near field 1/(n + 1) (R225). More parties are more pairs on the same structure.
+**More than two.** Three points give a relation space of three: relation a, relation b and relation c, and every way
+the three can stand, given at once (R1721). In its own frame it is the triangle,
+
+  a + b + c = 1,
+
+as two are the chord. A place with more of a is a place with less of b and c together; nothing is added or taken away.
+A place in it takes two shares to say: of the three pairs' shares one is the product of the other two, (b/a)(c/b) =
+c/a. Each two of the three are a pair with its own corner, the lines a = b, b = c and a = c, which meet at a = b = c.
+The even measure is the two-dimensional Cauchy, on the triangle db dc/(a² + b² + c²)^(3/2): each pair's corner halves
+it, and the near field, where a is the greatest, is a third (R220, R221). One against the other two is not a pair of
+that kind: no place is both its corner and its median (a greater than b + c holds 0.21635 of the weight). The
+composition and the handover that leave the stage as it was are a pair's alone, so the cycle is still a pair's (§5).
+With n other parties the same, once per party, the near field 1/(n + 1) (R225). Drawn as directions the three are h, v
+and v₂ (§10).
 
 ## 2. The weight on a relation space
 
@@ -1504,19 +1520,14 @@ wide and ten miles off.
 
 ## 10. In space
 
-**Three parties.** With a third party the relation space is [h : v : v₂], two slopes a direction, and the directions
-fill
-one octant, **the wedge**. Its even measure is even in azimuth and in height (Archimedes' hat-box; Lambert), and in the
-slopes it is the 2D Cauchy, 1/(Ω(1 + a² + b²)^(3/2)) over the octant, 1/(2π(1 + r²)^(3/2)) over the whole screen. Every
-pair
-keeps its corner with half its readings each side; the near field in both is a third; each of the six orders of the legs
-is
-a sixth (G9; R220, R221). With n other parties, the same once per party: the near field in all is 1/(n + 1) (R225).
-Unequal
-extents move the corner off 1 (G10). The triple corner, h = v = v₂, lies at what the double vantage calls azimuth 45°
-and
-altitude 35.26°, 54.74° off a leg, each leg 1/√3 of the thumb; the three pairs' corners are three planes meeting in one
-line. **Checked** (THM).
+**Three parties.** With a third party the relation space is [h : v : v₂], the relation space of three (§1) drawn as
+directions, two slopes a direction, and the directions fill one octant, **the wedge**. Its even measure is even in
+azimuth and in height (Archimedes' hat-box; Lambert), and in the slopes it is the 2D Cauchy, 1/(Ω(1 + a² + b²)^(3/2))
+over the octant, 1/(2π(1 + r²)^(3/2)) over the whole screen. Every pair keeps its corner with half its readings each
+side; the near field in both is a third; each of the six orders of the legs is a sixth (G9; R220, R221). With n other
+parties, the same once per party: the near field in all is 1/(n + 1) (R225). Unequal extents move the corner off 1
+(G10). The triple corner, h = v = v₂, lies at what the double vantage calls azimuth 45° and altitude 35.26°, 54.74° off
+a leg, each leg 1/√3 of the thumb; the three pairs' corners are three planes meeting in one line. **Checked** (THM).
 
 **Two thumbs crossed.** Space is the one thumb crossed with itself, not Cartesian: dimension is the number of thumbs
 square
