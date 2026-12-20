@@ -10849,6 +10849,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   model streams, was a kill only a script could fail. Noted under the plan's Runs; no further run on the cycle is
   planned until a claim commits to a number the classical account does not give.
 - **Essays in line with R1698** (20 Dec 2026; Tom: "yes", to bringing the essays in line; no new rule). Essays 42 and 49 to 56, which tell runs put to the read–write hypothesis, each end with a dated note: what the essay tells is identities of the construction or reproductions (ZNO, DCH, QND, ERA, HND, SFT, KSC), its measured kills the plan's simple model against a laboratory's own account, and none could have failed because the hypothesis was wrong; the cycle a complete π-free reformulation that predicts nothing of its own, runs waiting for a committed number. Bodies unchanged (the history rule allows an essay's own dated note); the essays' README gains "Where the cycle stands". Essays 43 to 48 tell mathematics and relation space, no claim on the hypothesis, and were left as they stand.
+- **The recent runs read under R1698 to R1700** (20 Dec 2026; Tom: "classical cauchy is the baseline, but we read it
+  as a read, not a write, as classical does.", then "yes.   revisit the recent results through the new  rulings";
+  `plans/recent-runs-r1699.md`). BIT run 1, BTL runs 1 to 5, KSW runs 1 to 5, LBR runs 1 to 5, TRV run 1, QRT (not run)
+  and APR run 1, sorted by the read's part and the write's or the paint's.
+  - **No statement of these runs contradicts the baseline.**
+  - **Every number measured on data was the write's or the paint's**: the bits a paint filled, the tracking, the travel
+    and the finding. The read's parts were identities. None of these runs could fail because the hypothesis was wrong.
+  - **APR's aperture counter is a calibration against the paint**, so by R1700 it is the write's, Jayant's quantizer.
+    The read's part of APR is the equal-heat layout and its two comparisons (APR's Runs, the note of 20 December).
+  - **LBR asked the cycle to find the paint's loudest moments**, a statement about the paint that the stage does not
+    give (R1699 refined). TRV's "travel is the stream's" is that refinement in data form.
+  - **Flagged, not changed**: `browse-cycle.html`'s mark is a play's rule, a write that changes the paint. KSW's mark
+    has a classical counterpart in inhibition of return (Posner and Cohen 1984; Itti, Koch and Niebur 1998), not
+    searched further. The papers' citations of BTL would have the record, not the read, hold the scale.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a
