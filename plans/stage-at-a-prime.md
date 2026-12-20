@@ -486,13 +486,30 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   taken: closed from outside, the double vantage's (R1704's "closed from outside by a total, π or N"; R1032 gives it
   the word circle). The telling above uses rings: places joined last to first, made by pairing off against the row with
   no count taken, rolled K at a time with N never held, and no π. Closed from inside by the join, the single vantage's
-  side. The two give the same primes and the same factorings at every place (the checks above): two routes and one
-  answer (R1651), so the sieve by rings is a reproduction, in the single vantage's terms, of what classical tells with
-  the double vantage's circles (R1598). Two cautions. A classical author may mean the circle only as a picture of
-  counting round; what the telling needs is still a circumference, a number, where the ring needs a join. And this
-  note, R1704 and the paper have themselves said "circle" for the joined ring ("K places are a circle by one join",
-  "the line's circle"): by Tom's sentence that word is the double vantage's, and "ring" is the one for places joined.
-  Those are not reworded here. No new check; no new number (R1698).
+  side. The two give the same primes and the same factorings at every place (the checks above), so here the sieve by
+  rings is a reproduction, in the single vantage's terms, of what classical tells with the double vantage's circles
+  (R1598). That they agree here is found, not owed: the two are different things and need not agree (the next bullet).
+  Two cautions. A classical author may mean the circle only as a picture of counting round; what the telling needs is
+  still a circumference, a number, where the ring needs a join. And this note, R1704 and the paper have themselves said
+  "circle" for the joined ring ("K places are a circle by one join", "the line's circle"): by Tom's sentence that word
+  is the double vantage's, and "ring" is the one for places joined. Those are not reworded here. No new check; no new
+  number (R1698).
+- **The two vantages are not the same, and need not agree.** Tom, of the bullet above: "shv and dhv are not the same.
+  they are fundamentally different, that typically give identical resukts but need not." Where they part among the
+  primes, checked in scratch (not committed; both numbers classical). The ring's side says a share, fixed from the
+  rings alone: on the rings of 2, 3, 5, 7, 11 and 13 the share of places on no ring's join is 192/1001. The row's side
+  says a count, the row held to its end. Over whole turns of the six rings geared, 30,030 places a turn, the two are
+  equal to the unit: 5,760, 40,320 and 172,800 at 1, 7 and 30 turns. Over a row that is no whole number of turns they
+  differ, here by under two places (1,000 places: 190 counted, 191.81 by the share). That is the typical case, and why
+  the two are taken for one. They part in earnest when the rings in play grow with the row. A sieve of a row of x
+  places uses every ring up to the root of x, and one turn of all of those geared is far longer than the row (about
+  10⁴¹⁵ places for x = 10⁶): the row is never a whole turn, nor any large part of one. The share on no join times the
+  row, against the primes counted between the root and x, stands at 0.974, 0.999, 1.013, 1.034, 1.048 and 1.057 for x =
+  10³ to 10⁸, and tends to 2e^(−γ) = 1.1229 (Mertens' theorem; the sieve's known overcount; from memory, not looked
+  up). So the share from the rings alone and the count along the row are two numbers, and need not be one: the same
+  over whole turns, where the row closes as the rings do, and apart where the row is cut at a mark and an end the rings
+  do not have. It is one of the seams (R1606), of the kind where the questions differ (R1612): a share asked of rings,
+  a count asked of a row. Neither number is wrong and neither is new (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
