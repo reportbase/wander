@@ -9205,13 +9205,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     and K (R1700). Say "the capacity to read", naming no reader (R1679, R1332); Tom's "of the reader" is kept only
     where quoted.
   - **What it does not change.** R1702's package stands, none first: this says whose the pointers are. What a pointer
-    points at is the paint (R1705). A write is one slot kept of K (R1664). No new number (R1698).
+    points at is the paint (R1705). No new number (R1698).
   - **What the pointers point at** (added the same day; Tom: "the single vantage creates the k pointers and they just
-    point to what ever shows up at that pointer."). This answers what the ruling had left open, Tom's earlier "the
-    write assigns a value to each k pointer" against one slot kept of K. Nothing assigns what a pointer points at: it
-    is whatever shows up there, the paint, in every place at once (R1541, R1620). Wording: never say a write assigns
-    what the pointers point at. That R1664's write stands unchanged is this entry's reading of his sentence; he did not
-    say it in those words.
+    point to what ever shows up at that pointer."). A pointer points at whatever shows up there, the paint, in every
+    place at once (R1541, R1620). This sets aside Tom's earlier "the write assigns a value to each k pointer".
+  - **The write** (added the same day; Tom: "no, the write is still not understood."). Said of this entry's first form,
+    which had read his sentence as leaving a write one slot kept of K (R1664) and had put that in the ruling and its
+    CLAUDE.md line before he had confirmed it. It is taken out. What a write is on the ring of pointers is not
+    understood: state nothing of it there as settled, neither that a write assigns what the pointers point at nor that
+    it keeps one slot of them. R1664 and the other rulings on writes are not edited by this entry.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -10865,6 +10867,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   keeps one slot of K. Tom's answer: the pointers point at whatever shows up. R1706 gains a sub-bullet and loses its
   open clause, its CLAUDE.md line the same; *Reads and Writes* §2 gains a sentence; the prime-stage note's bullet is
   reworded. R1664 is not changed. No check; no run (R1698).
+- **The write is not understood** (20 Dec 2026; Tom: "no, the write is still not understood."). Asked whether a write
+  is still one slot kept of K, as the entry above had read his sentence. That reading is taken out of R1706, its
+  CLAUDE.md line, the paper's sentence and the prime-stage note; in its place, what a write is on the ring of pointers
+  is not understood, and nothing of it is stated there as settled. R1664 and the other rulings on writes are not
+  edited. No check; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

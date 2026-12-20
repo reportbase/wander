@@ -358,15 +358,15 @@ places, of whatever kinds and mixed, so no meaning found in what a place holds i
 weight (R1705, R1695). What the map gives a read is something to calibrate a capacity against: K slots, each 1/K of the
 heat, laid from the map and K alone, the same whatever arrives; what the paint fills of them is the play's (§3; R1700).
 The capacity is a ring of K pointers, each to the next and the last to the first, and it is the single vantage's
-(R1703); the map has no pointers and makes none. Each pointer points at whatever shows up there, and nothing assigns
-it. It is the one map on which such a ring lies evenly, each slot the last one turned (R1706). Written, it is a
-statement about a paint: that a record's draws fall as the heat, which is so when the paint is even and not otherwise,
-the play's to settle and never the stage's (R1695). Of everything the derivation gives, only the pair is the write's:
-it is where the read's own composition stops being able to hold something, and what it cannot hold is two-valued. The
-pair is the stage's as well, left whatever is painted, by a paint that stood still as by one that moved. That is as far
-as the connection is shown. It does not show that a record is kept, why a draw lands where it does, or that anything in
-the paint changed, and it commits to no number the classical account lacks (R1698). The classical routes are listed as
-known; the derivation from the thumb was searched for and not found stated (`plans/far-end-twice.md`).
+(R1703); the map has no pointers and makes none. Each pointer points at whatever shows up there. It is the one map on
+which such a ring lies evenly, each slot the last one turned (R1706). Written, it is a statement about a paint: that a
+record's draws fall as the heat, which is so when the paint is even and not otherwise, the play's to settle and never
+the stage's (R1695). Of everything the derivation gives, only the pair is the write's: it is where the read's own
+composition stops being able to hold something, and what it cannot hold is two-valued. The pair is the stage's as well,
+left whatever is painted, by a paint that stood still as by one that moved. That is as far as the connection is shown.
+It does not show that a record is kept, why a draw lands where it does, or that anything in the paint changed, and it
+commits to no number the classical account lacks (R1698). The classical routes are listed as known; the derivation from
+the thumb was searched for and not found stated (`plans/far-end-twice.md`).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
 of ln s it is flat at the corner; in log-odds it is the hyperbolic secant, Jeffreys's prior at twice the scale (R1643);
