@@ -758,6 +758,20 @@ found from inside by composing until home returns. Counted in scratch on the 348
   directions across and not one direction; the pointers lie on a plane of slopes, addressed as face, ring and bearing
   (CBU run 7); the bearing closes on itself with no horizon, the reach from home closes through the horizon; and what
   the join is there, one join or two, is not worked. Not ruled.
+- **Two points, three points.** Tom: "two points create a relation space between h and v. Three points to create a
+  relation space between h v and z" Read here (ours, not ruled) with the points as poles. Two points are the two poles
+  of the chord, h + v = 1, every way the two stand, its weight dh/(h² + v²) and its corner the midpoint (R1646, R1670).
+  Three points are the three poles of a triangle, h + v + z = 1, every way the three stand; the paper has this as the
+  third party, written v₂ (§10, "Three parties"; R220, R236 to R240), without the one line that a point more is a
+  relation more. The weight on the triangle is dv dz/(h² + v² + z²)^(3/2), the 2D Cauchy carried there, with a root
+  where the chord's has none. Checked in scratch (25 digits): its total over the triangle is 1.5707963…, the same
+  number as the chord's total (classically a quarter of a circle of unit radius and an eighth of a unit sphere are both
+  π/2; a total, so a completion, R1639); the part where h is the greatest holds a third, and each pair's corner, the
+  line where two of the three are equal, halves it; the three lines meet at the triple corner, h = v = z. So each pair
+  of the three points is a two-point relation space with its own corner, and no one of the three is depth before a pole
+  is faced: depth is whichever is faced. n points give n relations and the same once more (R225). One caution on the
+  letter: z already stands for a complex reading in the papers ("reads add as z₁ + z₂"; "find the z"), and the third
+  relation is v₂ there. Not ruled.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
