@@ -10989,6 +10989,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   wrong; with letters in order the primes stand at b, c, e, g, k, m, q, s, w. The row needs its mark and its order,
   never the labels. Which labels stand at the primes turns on the ring the labels go round (12 of 26 letters, 4 of 10
   numerals, 6 of 7). Classical; no run (R1698).
+- **The sieve as reads and writes** (20 Dec 2026; Tom: "this is important clue and it connects to read write somehow").
+  No ruling. The prime-stage note §8 gains a bullet with a scratch check (not committed): the sieve run as three acts
+  (a ring begun where nothing is written, the ring rolled along the row, a crossing of its join written with a pointer
+  back), 3,000 places, 430 rings, 6,416 crossings, the same under numerals, shuffled letters and nothing. The record
+  read back gives every place's factoring with repeats (wrong 0), one reading only whichever way it is followed (0 with
+  more), and the places with nothing written are the primes. Each write in it is a join crossed, an instance of R1704's
+  conjecture; that a write in general is that is the note's reading, not shown. Classical; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
