@@ -10818,6 +10818,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (1,800 turnings, K = 2 to 64); a ring of K pointers lies in the line's circle as its K-fold points, join on join (K =
   2 to 40). Not shown: more than that half, the map still saying how much each place holds (R1700, R1702). No ruling
   made of the second sentence. Scratch checks, not committed; no run (R1698).
+- **The Cauchy makes the pointers; the write fills them** (20 Dec 2026; Tom: "continuous catchy creates the discrete k
+  pointers. the write assigns a value to each k pointer."). No ruling. The prime-stage note §8 gains a bullet. First
+  half, shown on the line: the K equal slots of the heat are one slot turned K times, one share carrying each edge to
+  the next and the last to the first through the horizon (K = 3 to 16: the Cauchy to rounding; the Gaussian, the
+  logistic and Laplace's law never; the weight even on the chord only at K = 4, fixed by the exchange); so the ring's
+  next and its join are the composition's, whose unchanged weight the Cauchy is (R1649, R1686). K is not fixed by it
+  (R1661), and R1702's "none first" stands beside Tom's "creates". Second half, recorded as Tom's: a write assigns what
+  a pointer points at; it agrees with R1679 and is wider than one slot kept of K (R1664), not reconciled. Scratch
+  check, not committed; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
