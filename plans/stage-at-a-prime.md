@@ -798,6 +798,17 @@ found from inside by composing until home returns. Counted in scratch on the 348
   holds a third, and along b = c half the weight is passed at a = 0.39011, not at a = b = c. So with three there is no
   one place that is both a's corner against the rest and its median; that agrees with §5's "its corner not its median"
   for three parties. No new number (R1698). Not ruled.
+- **No adding, a sweep.** Tom: "But you don't actually add and subtract. It's a sweep over all possible values." Read
+  here (ours, not ruled): this is the standing rule for two, said of three. The sweep is every way the parts stand,
+  given whole and at once, and nothing on it moves (R1643, R1584, R1673). So a + b + c = 1 is not something done to a,
+  b and c. It says which ways of standing there are, and the triangle is all of them at once: the sweep of three. "More
+  of a is less of b and c" compares two places in that sweep; no place becomes another. The bullet above is to be read
+  so: its "lose", "falls" and "the trade fixes" are comparisons between places, and its "two freedoms" says that a
+  place in the sweep of three takes two shares to say, where a place on the chord takes one. The numbers there are
+  shares of the whole sweep's weight and stand as they are. The paper's §1 has the same slip in its own words: "a gain
+  on one side is a loss on the other", "the trade is the relation", "if the trade has to be added". They mean the
+  comparison, and could be reworded to say so. One sweep over every value of a, b and c also reads as one relation
+  space of three, not three sweeps; still not ruled.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
