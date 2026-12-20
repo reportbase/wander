@@ -877,6 +877,25 @@ found from inside by composing until home returns. Counted in scratch on the 348
   "assemble" holds of the cycle's frame and not of the write itself. Against R1719: there the forced vantage has a
   relation space; here the relation space is enough for the frame, and the vantage's other share, a finite capacity, is
   met at K = 2 by the nexus. No new number (R1698).
+- **The write needs scale.** Tom, asked whether how relations compose is the relation space's own or put in beside it:
+  "Leave it. The write needs scale." The question is left as it stands. The remark set against what is recorded (a
+  reading, ours, not ruled). A relation space has no size and one read has no scale (R1635), which is why the last
+  bullet could state a read, a bit and the next read in the relation space's own terms and could not state the write.
+  Scale is recorded as coming three ways, none of them one read's: two reads from pivots a link apart, the pointers
+  compared, give a place in thumbs (parallax; R1635, R1708); a count gives a size (R1607); and the double vantage has
+  scale by declaring V = H (R1635). The first is the least, two pivots and the gap between them, and a link carried
+  between pivots is already counted a write where the thumb is not (R1639). What the remark stands beside: R896 allows
+  "write" two ways, a thing with a size or an amount in a unit, or the slot a cycle keeps. The remark is the first; the
+  second has no scale, a slot among K being a place among K slots and not a scale in thumbs (R1665, R1640). Both are
+  working wording (R1713), so nothing recorded is contradicted, but the two do not say the same thing, and which stands
+  is Tom's. Where the scale is in the cycle: the handover lays the kept half over the whole again and so drops how far
+  the nexus moved. In the old read's shares the kept half's own nexus stands at √2 − 1 (the near half kept, 2s/(1 − s²)
+  = 1) or at √2 + 1 (the far half, ½(s − 1/s) = 1), each the other's inverse, so the new thumb is that many of the old:
+  a scale in thumbs, had only by holding two reads together, and it takes a root where everything a read does is
+  rational (R1649, halving needs a root and a choice; R1657, the write's price). So the place where the cycle leaves
+  the relation space's own arithmetic is the place where the scale is. Classical (the half-angle slopes); worked by
+  hand, nothing run; no new number (R1698). Not ruled: that the slot kept is no write until a link is carried, and that
+  the record of moves is the write.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

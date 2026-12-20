@@ -11494,6 +11494,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   turn of the cycle at K = 2 is in its own terms; for the cycle to repeat on the same stage it takes how relations
   compose (the handover s ⊕ s, the Cauchy; R1692 against R1719 on whether that is the relation space's own); K past 2
   is log₂ K reads at K = 2. Not given: which side is kept, who carries the bit, what a write is. Asked of Tom.
+- **The write needs scale** (20 Dec 2026; Tom: "Leave it. The write needs scale."; the prime-stage note §8). The
+  question whether how relations compose is the relation space's own is left as it stands. Read in the note (ours, not
+  ruled): one read has no scale (R1635), so the relation space states the read and not the write; scale is recorded as
+  two reads from pivots a link apart (R1635, R1708), a count (R1607) or V = H declared; R896's two senses of "write"
+  part here, the thing with a size against the slot kept, which has none (R1665); in the cycle the handover drops the
+  scale, the kept half's nexus at √2 − 1 or √2 + 1 of the old thumb, a root, where a read's arithmetic is rational
+  (R1649). Not ruled: that the slot kept is no write until a link is carried.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
