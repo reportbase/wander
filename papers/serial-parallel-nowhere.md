@@ -11507,6 +11507,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   side; left to settle are the letters (recorded: a and b stated, h and v drawn with no length, H and V with length, so
   the remark reads "a and b become H and V" unless h and v are now to carry length) and how much length (one is a zoom;
   a scale takes two set against each other, or V = H). Asked of Tom.
+- **a and b are h and v** (20 Dec 2026; Tom: "Seems like they are the same thing a b is h v. So H becomes A and V
+  becomes B"; the prime-stage note §8). Set down in the note, not ruled: the sameness is R1692's and R1693's from the
+  other side; as one thing the letters are a and b with no length and A and B with it, V = H becoming B = A and V* B*;
+  counted in *Reads and Writes*: h 127, v 86, H 106, V 78, nearly all in Parts II and III; A and B already stand there
+  as two strengths on a beam (fits), a baseline B and two balls (would take other letters). How far the rename goes is
+  asked of Tom.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
