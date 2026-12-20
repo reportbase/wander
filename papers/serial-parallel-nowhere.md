@@ -9105,6 +9105,30 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **Flagged, not ruled (Claude).** R1661 says K "is set after the thumb", the thumb placing the read and K setting
     how focused it is. Under R1701 the order reads the other way: what the thumb names is forced by the capacity. Whether
     R1661's order is withdrawn is Tom's.
+- **R1702** (20 Dec 2026; Tom: "so the forcing statement of k geometry becomes that discreteness has a capacity to read, which forces a thumb, a unit in terms of the reads scale, which forces a density map.", then "it's still unclear the order, it all seems to come to together as a package", then "yes").
+  - **The ruling.** The discrete meets a continuous stream as one package: a finite capacity (K slots), the thumb (the
+    corner, the read's own unit, s = 1, no size) and a density map (equal shares of the whole about that unit, the
+    exchange fixed there). Each implies the others, and none comes first:
+    - **The slots need the thumb.** K slots must have edges, and the first is the corner.
+    - **The thumb needs the slots.** Nothing selects a point but the capacity (R1701); the corner is the slots' edge.
+    - **The map needs both, and they need it.** Equal shares are laid about a unit, so many of them; without the map
+      the slots have no equal shares and the corner no exchange to fix it.
+    The pattern is R1645's, the bit and the sweep each implying the other.
+  - **Which map.** Capacity alone does not make the map the Cauchy: any density can be cut into K equal shares. The
+    cycle repeating does: the kept slot is laid over the whole again, and the Cauchy is the one map the same after it
+    (CBU run 2; Chin, Jung and Markowsky 2019). That is R1686's premise stated as the cycle's; the weight stays a
+    premise (R1695).
+  - **What it withdraws.** R1661's order: "K is set after the thumb" is withdrawn, not reversed (Claude first read
+    Tom's chain as capacity, then thumb, then map; Tom: "it's still unclear the order"). Neither comes after the other.
+    What R1661 says K sets stands: a small K a focus (at K = 2 one edge, the corner), a large K a spread (at K = 256
+    edges from about thumb/163 to 163 × thumb). The "after the thumb" clauses of R1657, R1658 and R1700 go with
+    it, and R1661's "by the reader" (R1663's options stand, no setter named, R1669).
+  - **Wording.** "The discrete meets the stream through a capacity to read", never that discreteness or a thing reads
+    (R1679). The thumb is a unit in the read's own terms, the 1 every share is measured against, with no size; a scale
+    only where amounts are laid on (R1635, R1701).
+  - **What it does not change.** No number the classical account lacks (R1698): a finite-state system on a continuous
+    input quantizes, its cells needing edges and a measure to make them equal, classical quantization; the package is
+    the reading.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
