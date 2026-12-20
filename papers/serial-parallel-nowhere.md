@@ -11370,6 +11370,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   b against c; two freedoms, the third share the product of the other two. In scratch: b against c is halved at b = c
   at every a; a against the rest is not halved at any corner (a > b + c holds 0.21635, a² > b² + c² holds 0.29289, a
   greatest a third). Asked of Tom whether to rule it.
+- **No adding, a sweep** (20 Dec 2026; Tom: "But you don't actually add and subtract. It's a sweep over all possible
+  values."; the prime-stage note §8). Read in the note (ours, not ruled): R1643 and R1584 said of three; a + b + c = 1
+  says which ways of standing there are, the triangle all of them at once, and "more of a is less of b and c" compares
+  two places in it. The bullet before it is to be read so. Noted: §1 of *Reads and Writes* words the same comparison as
+  a gain, a loss and a trade. Asked of Tom whether to rule and reword.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
