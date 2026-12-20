@@ -86,6 +86,10 @@ inside a paint has no end, and its size is counted, never read (Tom: "despite no
 finite capacity with no last place having to close; "What crosses the join" and "A paint on the stage" follow as their
 own paragraphs (Tom: "but this is all created before the paint even appears, or numbe or fruit."; then "yes").*
 
+*20 December 2026: §3 says a prime with no number, a ring of places that every turning takes one place through
+every place, with Fermat's theorem as fruit on it (Golomb 1956); the working note carries Wilson's, Euclid's and unique
+factoring the same way, and the order of the primes by size as the row's, counted.*
+
 ---
 
 ## Opening
@@ -549,14 +553,16 @@ bit a cycle keeps is whether its handover crossed the seam, and for any K a shar
 pass the horizon or home (the slot by signs of R1697 and R1700). None of this needs numbers: a ring of K places holding
 fruit closes the same way, and the numbers are a paint on the circle as the fruit would be. A browse of K is its
 primes' browses, side by side and one after another, in one way (a ring of six places is a ring of two and a ring of
-three turned together, so which K split is the circles' own), and the stage at p is the browse p at a time carried on
-without end, where no whole number is far. The shares at p are a circle too, of p + 1 or p − 1, its size found from
-inside by composing until home returns. The edges of K slots, which cost φ(K) on the line, are remainders at p exactly
-when 2K divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes below five million), the
-primes falling evenly in φ(K) of a browse's K slots: what a capacity costs on the line is how rare the primes are at
-which its edges are remainders, and K = 2 is free on the line and at every odd prime. So for the odd primes below 200
-and by exact count (`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and nothing read is shown
-at a prime (R1692); what is shown is the heat's form where size is a prime's.
+three turned together, so which K split is the circles' own; and a prime needs no number either, being a ring of places
+that every turning other than none takes one place through every place, on which fruit of several kinds, unless all one
+kind, looks different under every turning, which counted is Fermat's theorem, Golomb 1956), and the stage at p is the
+browse p at a time carried on without end, where no whole number is far. The shares at p are a circle too, of p + 1 or
+p − 1, its size found from inside by composing until home returns. The edges of K slots, which cost φ(K) on the line,
+are remainders at p exactly when 2K divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes
+below five million), the primes falling evenly in φ(K) of a browse's K slots: what a capacity costs on the line is how
+rare the primes are at which its edges are remainders, and K = 2 is free on the line and at every odd prime. So for the
+odd primes below 200 and by exact count (`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and
+nothing read is shown at a prime (R1692); what is shown is the heat's form where size is a prime's.
 
 **Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703): one
 vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's. The facing
@@ -2812,6 +2818,7 @@ reportbase/calendar
 - Gillessen, S., Plewa, P. M., Eisenhauer, F. et al. (2017). An update on monitoring stellar orbits in the Galactic
   Center. *The Astrophysical Journal* 837, 30.
 - Girard, A. (1629). *Invention nouvelle en l'algèbre.* Blaeuw, Amsterdam.
+- Golomb, S. W. (1956). Combinatorial proof of Fermat's "little" theorem. *American Mathematical Monthly* 63(10), 718.
 - Gosset, W. S. ("Student") (1908). The probable error of a mean. *Biometrika* 6(1), 1–25.
 - Greenberger, D. M. and Yasin, A. (1988). Simultaneous wave and particle knowledge in a neutron interferometer.
   *Physics Letters A* 128, 391–394.

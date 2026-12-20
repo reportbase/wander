@@ -10755,6 +10755,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   leads to (Peano 1889, from a record); then "What crosses the join" and "A paint on the stage". R1704 gains "Before
   the paint, and before number", and its CLAUDE.md line the same; the prime-stage note §8 likewise. Dedekind 1888 and
   Peano 1889 join the references, their publishers from memory. No new number (R1698); no run.
+- **Primes with fruit** (20 Dec 2026; Tom: "I think this is why primes are misunderstood. they are confusing the read
+  and the write. numbers aee irrelevant, they are just paint. primes could be fruit."; then "you could do this
+  yourself, replace numbers with fruit, it still works."). No ruling; the conjecture is his and is recorded as one. The
+  prime-stage note §8 gains seven bullets, each statement naming places, kinds of fruit and turnings and no count: a
+  prime ring (every turning other than none takes one place through every place; rings of 2 to 1,199 places, no
+  exception); Fermat's theorem as fruit of several kinds on a ring (31 rings, exact on the primes; Golomb 1956), the
+  ring's statement having no exceptions where the count has (341, 561); Wilson's theorem as threadings (3 to 9 places;
+  4 the one exception, as classically); unique factoring as rings taken apart (2 to 2,000, one answer each;
+  Jordan–Hölder); Euclid as one place put in, the join opened; the ring against the row (what a prime is is the ring's,
+  the stage's; order by size, the counts, gaps, twins and the Riemann hypothesis the row's, counted from a mark,
+  R1607); and what stands for and against the conjecture (the ring's side known classically, primes as places and as
+  knots; the split as read and write not searched for; no new number, R1698). *Reads and Writes* §3 gains a clause.
+  Checks in scratch, not committed; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

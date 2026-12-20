@@ -239,6 +239,56 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   index, after the last the first. Its code uses the count of buttons twice, to wrap and to space them (one tan(π/n) a
   layout), so with many buttons it flattens toward an even row. Neither use is needed: each button knowing its
   neighbour, the last one's being the first, and a step fixed from K, would do. Read in the code; not changed.
+- **Primes, with fruit.** Tom: "I think this is why primes are misunderstood. they are confusing the read and the
+  write. numbers aee irrelevant, they are just paint. primes could be fruit."; then "you could do this yourself,
+  replace numbers with fruit, it still works." Done in the bullets that follow: each names places, kinds of fruit and
+  turnings, and no count. A ring of places is prime when every turning other than none, carried on, takes one place
+  through every place. Said of the rings inside it: the places a turning reaches are a ring within the ring, and a
+  prime ring has none but itself and the single place. Rings of 2 to 1,199 places: prime by this exactly when the count
+  is prime, no exception.
+- **Fermat's theorem, with fruit.** Put fruit of several kinds round a ring. On a prime ring every arrangement that is
+  not all one kind looks different under every turning other than none; on any other ring some arrangement does not, a
+  pattern the length of a ring within, laid round. Thirty-one rings (two kinds to 16 places, three to 10, four to 8):
+  so exactly on the prime ones. Counted, it is Fermat's little theorem, the arrangements not all alike, aᵖ − a of them
+  with a kinds, falling in sets of p; that proof, with strings of beads, is Golomb's (1956). The ring says more than
+  the count taken from it. aⁿ − a is a multiple of n for some rings that are not prime (341 = 11 × 31 with two kinds;
+  561 with any number of kinds, checked), and on those rings a pattern of 11 places laid 31 times still repeats under a
+  turning: the statement about the ring has no exceptions, the number has.
+- **Wilson's theorem, with fruit.** Thread one string through every place and back to the first. A regular star takes
+  the same turning at every step. On a prime ring every other threading looks different under every turning. Rings of 3
+  to 9 places, every threading: so at 3, 5 and 7, not at 6, 8 and 9, and so at 4 too, the one exception, the same 4 the
+  classical statement excepts ((n − 1)! is a multiple of n for every composite n but 4). Counted, it is Wilson's
+  theorem, (p − 1)! − (p − 1) a multiple of p. From memory this proof is Petersen's (1872); the page read gives other
+  proofs and not this one.
+- **Unique factoring, with fruit.** A ring wraps onto a smaller one when, laid round it place for place, it closes
+  where it began; the places lying over one place are then a ring too. A prime ring wraps onto none but the single
+  place. Take any ring apart this way, one prime ring at a time, in whatever order: the same prime rings come out
+  (rings of 2 to 2,000 places, one answer each). "The same" asks no count, only two rings matched place for place with
+  the join kept. Classically the Jordan–Hölder theorem, of which unique factoring is the case of a ring of places
+  (looked up; its dates, Jordan 1869 and Hölder 1889, from memory).
+- **Euclid, with fruit, and where the join is opened.** Given any prime rings, turn them together into one ring (side
+  by side, above) and put one more place in. The new ring wraps onto none of the given ones, so the prime rings it
+  comes apart into are not among them: no collection of prime rings is all of them. The first seventeen collections,
+  none wrong. What is said is about rings alone. What proves it puts a place in, and to put a place in a ring the join
+  is opened and made again: the one step in these bullets that is neither a turning nor a wrapping.
+- **The ring and the row.** Fruit can stand for everything, a count being a pile of fruit, so the line that matters is
+  not numbers against fruit: it is the ring against the row. What a prime is, what a ring comes apart into, how fruit
+  lies on it: turnings and wrappings, the join kept, and so the stage's, before number (R1704). Which of two rings is
+  the larger is another kind of question: both are opened and laid side by side as rows from a marked first place, to
+  see which runs out. The primes in order of size, how many lie below a size, the gaps between them, twin primes (two
+  prime rings, one made from the other by two places put in), the Riemann hypothesis: all are the row's. A row has a
+  first place, a mark, and what is counted from a mark is a record (R1607). The even paint of §7 is the row's as well,
+  evenness there being a limit taken in order of size. Every open question about primes known to this note is the
+  row's; what is settled above is the ring's. Classically the difference is that of multiplying and adding.
+- **The conjecture.** Tom's, in his words above: primes are misunderstood because the read and the write are taken for
+  one. Stated as a conjecture, not shown. What stands with it: a prime is defined, and Fermat's, Wilson's and Euclid's
+  theorems and unique factoring are stated and hold, on a ring of fruit with no count; the count taken from the ring is
+  the weaker statement where the two differ (341, 561); and the open questions are all about size. What stands against
+  making more of it: the ring's side is known classically, a prime as a place beside the line (primes and places named
+  together in algebraic number theory; Hensel's part from memory) and prime ideals as knots (Mumford and,
+  independently, Manin, taken further by Mazur; arithmetic topology), so "misunderstood" is too strong for the
+  mathematics as it stands; the split named as read and write was not searched for; and it gives no way into any open
+  question and no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
@@ -281,7 +331,10 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   circle of shares has p + 1 or p − 1, its own size, found from inside. The circle is closed by one join, last to
   first, with no total; the join is where a turn is registered, and the bit a cycle keeps is whether its handover
   crossed it. None of it needs numbers: numbers, like fruit, are the paint, and the join is all the stage (R1704). That
-  the join is how reads and writes are connected is Tom's conjecture, not shown.
+  the join is how reads and writes are connected is Tom's conjecture, not shown. A prime itself needs no number: a ring
+  of places that every turning takes one place through every place. Fermat's, Wilson's and Euclid's theorems and unique
+  factoring are statements about such rings, whatever lies in the places; the order of the primes by size is the row's,
+  counted. That primes are misunderstood for want of that split is Tom's conjecture too.
 - **On the question asked.** Primes and the Cauchy map are the same kind of object in this sense and no further: one
   composition, one formula for its unchanged weight, size taken on the line or at a prime, and the total on the line
   fixed by the counts at the primes. It is not shown that there is a relation space at a prime, or anything read there
@@ -308,7 +361,11 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   remainder theorem from memory; that the whole numbers at p and Prüfer's group are each the other's dual, from two
   encyclopedia pages. For the paint's two ends: that the line closed by one point is a circle, and that the line laid
   round the circle covers it, from three more. Dedekind's finite and Peano's first that nothing leads to, from two
-  more.
+  more. For the primes with fruit: Golomb 1956 (*American Mathematical Monthly* 63(10), 718) as the page on proofs of
+  Fermat's theorem cites it; that (n − 1)! is a multiple of every composite n but 4, the Jordan–Hölder theorem and its
+  yielding unique factoring for a cyclic group, and prime ideals as knots (Mumford, Manin, Mazur), each from an
+  encyclopedia page; primes and places, from a summary of one; Petersen 1872 and the dates of Jordan and Hölder from
+  memory.
 - **A caution from the lookups.** The shares are the whole of the circle's group through w = (1 + is)/(1 − is), a pair
   taken up to its scale. Through a point's own slope they would be the circle with a point and its opposite counted
   once. Every count above is of pairs up to scale.
