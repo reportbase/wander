@@ -11274,6 +11274,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (point at anything), R1707 and R1714 (joined, the join's continuity; his second conjecture) and R1700 with R1706
   (laid on the Cauchy density). "Come from" stands against R1706's "k has the pointers, not cauchy" unless the count
   comes from the capacity and the pointers' places from the density; asked of Tom, not ruled.
+- **An assembly, in Tom's words** (20 Dec 2026; Tom: "It's a large assembly of interconnected ideas", when asked
+  whether the K pointers come from the Cauchy density or are laid on it; the prime-stage note §8). Read in the note
+  (ours, not ruled) as declining an order, R1702 having withdrawn one; R1706's wording stands. The note lists what the
+  assembly holds and what joins it (R1704, R1705, R1700, R1706, R1707 to R1710, R1712, R1715 to R1717), and what is
+  missing: what a write is, and R1704's two conjectures. "Come from" not ruled.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
