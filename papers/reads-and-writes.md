@@ -141,6 +141,9 @@ one line for earlier pages and quoted rulings (R1720).*
 triangle a + b + c = 1, where it read "a relation space is a pair. Three parties are three pairs"; and §1's "gain",
 "loss" and "trade" become a comparison between places, nothing added or taken away (R1721).*
 
+*20 December 2026: slopes are no longer written a and b, which are the relations' letters (R1721): §10's two formulas
+take s and s₂, §7's "Two rotations" t, and §15's half-slopes s and t.*
+
 ---
 
 ## Opening
@@ -1221,13 +1224,13 @@ i, the horizon toward −1, and a pointing and its exchange multiply to w(s)·w(
 form
 of Euler's identity, whose one member pairing home with the horizon, e^(iπ) = −1, is the double vantage's.
 
-**Two rotations** (R1595). The double vantage rotates by θ ↦ θ + a, which needs V = H. The single vantage rotates by
-tangent addition, s ↦ (s + a)/(1 − sa), which leaves the heat map in place: the standpoint m + iγ = i goes to (i +
-a)/(1 − ia) = i exactly, for every a (R243's undetectable turn). A turn moves the paint, not the stage. An off-home
-heat map is carried as a point (McCullagh 1992): at a = 1, centre 1 width 1 goes to centre −1 width 2. A shift s ↦ s +
+**Two rotations** (R1595). The double vantage rotates by θ ↦ θ + t, which needs V = H. The single vantage rotates by
+tangent addition, s ↦ (s + t)/(1 − st), which leaves the heat map in place: the standpoint m + iγ = i goes to (i +
+t)/(1 − it) = i exactly, for every t (R243's undetectable turn). A turn moves the paint, not the stage. An off-home
+heat map is carried as a point (McCullagh 1992): at t = 1, centre 1 width 1 goes to centre −1 width 2. A shift s ↦ s +
 c keeps the width and moves the centre: on a line one thumb off, that is the pivot moved, parallax, a write (§9). Both
 keep a Cauchy a Cauchy, and they agree only near home for a small turn. **Checked** exactly, and in two million draws:
-a turn of 0.7 left the centred map at median 0.0001, width 0.999; a = 1 took 1 + i to median −0.9992, width 2.0001.
+a turn of 0.7 left the centred map at median 0.0001, width 0.999; t = 1 took 1 + i to median −0.9992, width 2.0001.
 
 **Trigonometry is the double vantage's** (R1577, R1579). The double vantage's circle is x = H cos θ, y = V sin θ, round
 only
@@ -1522,7 +1525,7 @@ wide and ten miles off.
 
 **Three parties.** With a third party the relation space is [h : v : v₂], the relation space of three (§1) drawn as
 directions, two slopes a direction, and the directions fill one octant, **the wedge**. Its even measure is even in
-azimuth and in height (Archimedes' hat-box; Lambert), and in the slopes it is the 2D Cauchy, 1/(Ω(1 + a² + b²)^(3/2))
+azimuth and in height (Archimedes' hat-box; Lambert), and in the slopes it is the 2D Cauchy, 1/(Ω(1 + s² + s₂²)^(3/2))
 over the octant, 1/(2π(1 + r²)^(3/2)) over the whole screen. Every pair keeps its corner with half its readings each
 side; the near field in both is a third; each of the six orders of the legs is a sixth (G9; R220, R221). With n other
 parties, the same once per party: the near field in all is 1/(n + 1) (R225). Unequal extents move the corner off 1
@@ -1563,18 +1566,14 @@ why H only zooms. In the plane, a quarter disc with its arc against a right angl
 **One pick, three surfaces, and where π enters.** The pivot and the pick set three surfaces touching at the pick: the
 screen, the thumb's sphere x² + y² + z² = H², and the near sphere on the diameter from pivot to pick. Inversion in the
 thumb's sphere, d ↦ H²/d, swaps the screen and the near sphere, the pivot with the horizon, and carries the far field
-onto
-the near, which is why each holds half of every direction's distance heat, H/(Ω(H² + d²)) along a ray. Projection from
-the
-pivot carries measure for measure: 1 + a² + b² = (H/x)², area H²·da·db/(1 + a² + b²)^(3/2), exactly the 2D Cauchy over
-the
-front half. Free with the pick, with no π: the heat, the ratios, the corner halving, the shares round the centre. Every
-total takes π: 4πH², and the 1/(2π). **The Cauchy is the single vantage's, given by the pick; the sphere held whole,
-closed and even, is the double vantage's, inferred with π.** Without π, by differences: one read gives a direction, two
-a
-distance, three a curvature (Menger, curvature² = 16·Area²/(a²b²c²), in fractions); a loop of three reads on a surface
-returns turned by its excess (Girard), whose half-slope is a fraction (Van Oosterom–Strackee); summed over the whole, 4π
-(SCI; `thumb-sphere.html`).
+onto the near, which is why each holds half of every direction's distance heat, H/(Ω(H² + d²)) along a ray. Projection
+from the pivot carries measure for measure: 1 + s² + s₂² = (H/x)², area H²·ds·ds₂/(1 + s² + s₂²)^(3/2), exactly the 2D
+Cauchy over the front half. Free with the pick, with no π: the heat, the ratios, the corner halving, the shares round
+the centre. Every total takes π: 4πH², and the 1/(2π). **The Cauchy is the single vantage's, given by the pick; the
+sphere held whole, closed and even, is the double vantage's, inferred with π.** Without π, by differences: one read
+gives a direction, two a distance, three a curvature (Menger, curvature² = 16·Area²/(a²b²c²), in fractions); a loop of
+three reads on a surface returns turned by its excess (Girard), whose half-slope is a fraction (Van Oosterom–Strackee);
+summed over the whole, 4π (SCI; `thumb-sphere.html`).
 
 **A sphere needs a mechanism; the Cauchy does not** (R1516, R1521). The Cauchy is given whole. A sphere held whole is
 eight quarter turns joined (R1637), and that needs the same thumb, the same step repeated, signs held, and in space one
@@ -2321,8 +2320,8 @@ the contrast by selecting on the photon), and R1435 stays open. The reading is o
 **One write by many reads** (QND). DCH measured what a pair loses at a meeting and never which slot was kept. §5 says a
 write of K slots can be held whole or synthesized from reads at K = 2, and a measured play does the second (Guerlin et
 al. 2007). A field of a few photons stands in one of eight slots. Atoms cross it one at a time; each leaves at a
-half-slope a from a pivot, set by the slot, and is read at K = 2 with the heat 1/(1 + a²) as its chance. Exactly: two
-slots at half-slopes a and b from the pivot give records of overlap (1 + |a||b|)/√((1 + a²)(1 + b²)), the h of the two
+half-slope s from a pivot, set by the slot, and is read at K = 2 with the heat 1/(1 + s²) as its chance. Exactly: two
+slots at half-slopes s and t from the pivot give records of overlap (1 + |s||t|)/√((1 + s²)(1 + t²)), the h of the two
 slopes' sizes subtracted by tangent addition. So a read holds a slope's size from its pivot and not its side: a slot
 and its mirror image in the pivot are not told apart, and with one pivot the eight slots are five classes however many
 reads (2.25 of log₂ 5 = 2.32 bits at 64 reads). The play moves the pivot (R1665); four pivots an eighth of a turn apart
