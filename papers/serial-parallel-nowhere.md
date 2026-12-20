@@ -9205,8 +9205,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     and K (R1700). Say "the capacity to read", naming no reader (R1679, R1332); Tom's "of the reader" is kept only
     where quoted.
   - **What it does not change.** R1702's package stands, none first: this says whose the pointers are. What a pointer
-    points at is the paint (R1705). Open: whether a write assigns what every pointer points at or keeps one slot of K
-    (R1664). No new number (R1698).
+    points at is the paint (R1705). A write is one slot kept of K (R1664). No new number (R1698).
+  - **What the pointers point at** (added the same day; Tom: "the single vantage creates the k pointers and they just
+    point to what ever shows up at that pointer."). This answers what the ruling had left open, Tom's earlier "the
+    write assigns a value to each k pointer" against one slot kept of K. Nothing assigns what a pointer points at: it
+    is whatever shows up there, the paint, in every place at once (R1541, R1620). Wording: never say a write assigns
+    what the pointers point at. That R1664's write stands unchanged is this entry's reading of his sentence; he did not
+    say it in those words.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -10855,6 +10860,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1706 recorded** (20 Dec 2026; Tom: "yes"). The ruling above; a line in CLAUDE.md at the head of "The sweep, the
   read and Ω"; *Reads and Writes* §2 gains two sentences where the capacity is calibrated against the map, and a dated
   status line; the prime-stage note's bullet is tagged. No new check; no run (R1698).
+- **What the pointers point at** (20 Dec 2026; Tom: "the single vantage creates the k pointers and they just point to
+  what ever shows up at that pointer."). R1706 had left open whether a write assigns what every pointer points at or
+  keeps one slot of K. Tom's answer: the pointers point at whatever shows up. R1706 gains a sub-bullet and loses its
+  open clause, its CLAUDE.md line the same; *Reads and Writes* §2 gains a sentence; the prime-stage note's bullet is
+  reworded. R1664 is not changed. No check; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
