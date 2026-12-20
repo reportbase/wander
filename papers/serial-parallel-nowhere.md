@@ -9282,6 +9282,26 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **What it does not change.** The balance stays a candidate picture of how the next act is set (R1654). It gives no
     strength in a unit and no reason a thing has its strength. What a write is stays not understood (R1706). No new
     number (R1698).
+- **R1710** (20 Dec 2026; Tom: "shv and dhv are not the same. they are fundamentally different, that typically give
+  identical resukts but need not."; asked whether to record it, "Record the ruling"). The two vantages are not the
+  same.
+  - **The ruling.** The single vantage and the double vantage are fundamentally different. They typically give
+    identical results, and need not.
+  - **Wording.** Never write their agreement as owed, guaranteed, or the same thing said twice. "Two routes, one
+    answer" reports an agreement found, case by case. Where they agree, say so as found; where they part, say what each
+    asks (a share fixed from K alone against a count or total over the whole, R1658) and the size of the gap, measured.
+  - **An instance, checked** (scratch, not committed; both numbers classical). On the rings of 2, 3, 5, 7, 11 and 13
+    the share of places on no ring's join is 192/1001. A row's count of such places equals the share to the unit over
+    whole turns of the six rings geared (30,030 places a turn: 5,760, 40,320, 172,800 at 1, 7, 30 turns) and is off by
+    under two places over rows that are no whole number of turns. With every ring up to the root of the row in play,
+    the share times the row against the primes counted between the root and x stands at 0.974, 0.999, 1.013, 1.034,
+    1.048 and 1.057 for x = 10³ to 10⁸, and tends to 2e^(−γ) = 1.1229 (Mertens' theorem; from memory, not looked up). A
+    seam of the kind where the questions differ (R1612).
+  - **What it rewords.** R1652's standing line in CLAUDE.md: "are expected to share its results" becomes "typically
+    share its results, though they need not". Its entry here stays as the record.
+  - **What it does not change.** R1615 (they part where a quantity depends on the chart or a completed whole), R1651
+    (an agreement reached by the read's route counts) and R1606 (map where they part) stand. A difference between two
+    classical numbers is not a new number (R1698); a new one still takes R1598's test.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11019,6 +11039,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   to the root of x in play, the share times the row against the primes counted is 0.974 to 1.057 for x = 10³ to 10⁸,
   tending to 2e^(−γ) = 1.1229 (Mertens; from memory). A share asked of rings and a count asked of a row are two
   numbers; both classical, neither new (R1698).
+- **R1710 recorded** (20 Dec 2026; Tom: "Record the ruling"). The ruling above; a line in CLAUDE.md at the head of "The
+  two vantages", and R1652's line reworded there; *Reads and Writes* §6's paragraph on the vantages' agreement is
+  rewritten as "The two are different, and need not agree", with a dated status line; the prime-stage note's bullet is
+  tagged. No new check; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -104,6 +104,9 @@ compared and none followed, the value the record the moves leave (R1708).*
 *20 December 2026: §5 gains "Strengths are told against each other": a strength comes out only against another, by
 which way two tip, as a share (R1709).*
 
+*20 December 2026: §6's paragraph on the vantages' agreement now says the two are fundamentally different, typically
+give identical results and need not, with the primes' share and count as the instance (R1710).*
+
 ---
 
 ## Opening
@@ -979,11 +982,15 @@ measured there.
 carried, needs V and a total, and is the double vantage's. Real time against history is that split, following from the
 declarations (R1580, R1605); it is not a primary axis of its own. Averaging a read's steps does not make it Gaussian.
 
-**Their agreement is about the mathematics.** The two share the physics and are expected to share its results; they
-offer different conceptions in the mathematics that carries it, the sphere held whole with angles and π built in,
-against shares, one side at a time, rational weights and π at declared totals (R1652). Showing that read and write reach
-the same results is the result: a known number reached by the read's route counts by that agreement, two routes and one
-answer, never by the single vantage beating the double (R1651).
+**The two are different, and need not agree.** The single vantage and the double vantage are fundamentally different:
+the sphere held whole with angles and π built in, against shares, one side at a time, rational weights and π at
+declared totals. They share the physics and typically give identical results, but need not (R1710). Where they agree,
+the agreement is found, case by case, and it is a statement about the mathematics that carries the physics, not a
+second confirmation of it (R1652). Where they part, each has asked its own question: a share fixed from K alone, or a
+count or total over the whole. Among the primes the rings' share of places on no join equals a row's count over whole
+turns of the rings and stands off it otherwise, by a ratio that tends to 2e^(−γ) = 1.1229 where every ring to the root
+of the row is in play (classical; Mertens). A known number reached by the read's route still counts by that agreement,
+never by the single vantage beating the double (R1651).
 
 ---
 
