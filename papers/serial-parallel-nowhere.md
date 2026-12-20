@@ -10604,6 +10604,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   §1's "three parties are three pairs" and R1564. *Reads and Writes* §5 gains "With three parties the cycle is still a
   pair's". All classical; the reading not searched for; two facts (the squared turn's even share, the 0.5573 bits) sent
   to be looked up with the references. Four parties not worked. Checks in scratch, no script kept; `npm test` not run.
+- **The references looked up, and four parties** (20 Dec 2026; Tom, to "Shall I work the pair in three parties, or look
+  up the references first?": "do both"; the second half). The nineteen references the number-theory passages gave from
+  memory were looked up on the web. Twelve stand. Corrected: Eisenstein 1845 (title in the plural; the proof is in
+  sines, with a remark that tangents spare a constant), Gauss 1832 (pages 89–148), Størmer 1897 (pages 1–95), Legendre
+  (an VI, 1797–98), Lagrange (the volume for 1770, printed 1772), the even spread of Farey neighbours' heights (Kargaev
+  and Zhigljavsky 1997, not Hall 1970, which has the gaps' law), Huxley 2003 (the bound carries a power of log R and is
+  no longer the best claimed), Hardy (1915, 1916). Coleman and McGuinness 1991 was read: the ratio laws are (x + y +
+  cxy)/(1 − dxy), sorted by c² − 4d, the note's α² + 4β. A duplicate Wantzel left the paper's list. Searched for and
+  not found stated: the Farey count's 0.39051 bits; the derivation of the weight from the two premises (found from the
+  circle's even measure and an angle); the lemniscate beside the Cauchy's weight or the pair; the 2 − 1/ln 2 bits of
+  the first which in three parties. Found stated: an evenly drawn turn composed with itself has an even share about its
+  direction (Rains 2003; Eckmann and Tlusty 2025), with a quadruple and its negative counted once. Not opened: Hall
+  1970, Hardy's two papers, Gauss's volume, Legendre's pages. Added, with no new check: the turns of three parties are
+  the directions of four, so four parties compose and the handover still does not keep their weight; for n parties the
+  two that land together carry weights as t^(n − 2) to 1; two alone have both (`plans/pair-three-parties.md` §5,
+  `plans/calibrated-capacity.md` §8, *Reads and Writes* §2, §3, §5). No run, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

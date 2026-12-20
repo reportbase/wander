@@ -130,7 +130,9 @@ who holds the record is open (R1664).
   pair comes from the same premises: the bit's two values are the sweep's two ends, exactly what a relation composed
   with itself cannot tell apart, where adding and scaling leave nothing. Begun from the whole, the pair is out of
   sight, inside the angle's "mod π"; begun from the single vantage, the weight and the pair come together. The
-  classical routes are listed from memory; whether the derivation is stated elsewhere was not searched for (R1619).
+  classical routes were looked up on 20 Dec 2026 and stand as cited. A search found the weight as the circle's even
+  measure carried through the tangent chart, begun from an angle; the derivation from the two premises, with no angle
+  and no total, was not found stated (R1619; `plans/calibrated-capacity.md` §8).
 - **Read and write** (Tom, 19 Dec 2026: "the thumb derivation of the cauchy defines many things ignored by classical.
   the density map, the near field, the far field, the corner.  but those are all part of he read, not the write.
   classical interprets the cauchy as a write." R1699). What the thumb derivation defines is the read's: the density
@@ -146,9 +148,9 @@ who holds the record is open (R1664).
   composed with itself is home: it is this note's circle, in its own arc, and it leaves the same pair. What it lacks is
   the first premise: its law is no recombination of two parts, and no fraction between its ends stays a fraction when
   composed with itself (Fermat). A law that is a ratio of polynomials is (s + t + αst)/(1 + βst): associative, and
-  adding, scaling or relating as α² + 4β is zero, above zero or below it (checked exactly; the form is Coleman and
-  McGuinness 1991, from memory). So reaching the ends leaves the pair, and recombining the parts keeps the fractions;
-  the Cauchy is where both hold.
+  adding, scaling or relating as α² + 4β is zero, above zero or below it (checked exactly; the form and its three kinds
+  are Coleman and McGuinness 1991, read). So reaching the ends leaves the pair, and recombining the parts keeps the
+  fractions; the Cauchy is where both hold.
 - **In the paper** (Tom, 19 Dec 2026: "yes", to writing the read-and-write account of the Cauchy into Part I §2).
   *Reads and Writes* §2 has it since that day: "Where the weight comes from", "What the composition leaves: a pair" and
   "One function, two uses". This note keeps the steps, the checks and the K-fold part, which the paper does not carry.

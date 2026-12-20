@@ -233,19 +233,19 @@ Tom, 20 Dec 2026, to "Shall I work the next batch of classical results the same 
 worked once. Again each is a known theorem, the reading gives its parts roles, and none is a result of the series. One
 check was first written wrong and is recorded (H).
 - **F. Quadratic reciprocity is two throttles on each other's edges** (Gauss 1801; Eisenstein 1845, whose proof this
-  is, in tangents where he has sines). For an odd q the shares the q-fold sends home are home and ±f_k, f_k =
-  tan(kπ/q), k up to (q − 1)/2: call them q's edges. First, the q-fold is the share composed with every edge and
-  multiplied out: [q](s) = s · Π (f_k ⊕ s)(f_k ⊖ s) (seven q, four s each, worst miss 7·10⁻⁴⁷). Second, q's positive
-  edges multiply to √q (odd q to 61, to 48 digits), and all its edges but home to ±q, the q-fold's stretch at home
-  (exact for odd q to 39): the square root a calibration at q pays is the product of its own edges. Third, for a prime
-  p with positive edges e_j, the q-fold sends each e_j to an edge of p or to its mirror, and the mirrored ones are even
-  or odd in number as q is or is not a square among p's remainders (Gauss's lemma): the symbol (q/p) is Π [q](e_j)/e_j.
-  Put the first into the third: (q/p) is the product, over every pair of a positive edge e of p and a positive edge f
-  of q, of (f ⊕ e)(f ⊖ e), and (p/q) is the same with e and f changed about. Relating keeps its value when the two are
-  changed about and taking back changes its sign, so the two symbols differ by one sign a pair, (p − 1)(q − 1)/4 pairs.
-  Checked against the symbol for the 240 ordered pairs of odd primes below 60, both forms, no failure. The reading:
-  whether one prime is a square to another is asked by letting each prime's throttle act on the other's edges, and
-  reciprocity is that relating is symmetric and taking back is not.
+  is, in tangents where he has sines; he remarks that tangents spare a constant). For an odd q the shares the q-fold
+  sends home are home and ±f_k, f_k = tan(kπ/q), k up to (q − 1)/2: call them q's edges. First, the q-fold is the share
+  composed with every edge and multiplied out: [q](s) = s · Π (f_k ⊕ s)(f_k ⊖ s) (seven q, four s each, worst miss
+  7·10⁻⁴⁷). Second, q's positive edges multiply to √q (odd q to 61, to 48 digits), and all its edges but home to ±q,
+  the q-fold's stretch at home (exact for odd q to 39): the square root a calibration at q pays is the product of its
+  own edges. Third, for a prime p with positive edges e_j, the q-fold sends each e_j to an edge of p or to its mirror,
+  and the mirrored ones are even or odd in number as q is or is not a square among p's remainders (Gauss's lemma): the
+  symbol (q/p) is Π [q](e_j)/e_j. Put the first into the third: (q/p) is the product, over every pair of a positive
+  edge e of p and a positive edge f of q, of (f ⊕ e)(f ⊖ e), and (p/q) is the same with e and f changed about. Relating
+  keeps its value when the two are changed about and taking back changes its sign, so the two symbols differ by one
+  sign a pair, (p − 1)(q − 1)/4 pairs. Checked against the symbol for the 240 ordered pairs of odd primes below 60,
+  both forms, no failure. The reading: whether one prime is a square to another is asked by letting each prime's
+  throttle act on the other's edges, and reciprocity is that relating is symmetric and taking back is not.
 - **G. In three parties a direction and a turn part** (Euler 1748, the four-square identity; Lagrange 1770; Legendre
   1798; Jacobi; Rodrigues 1840). With two parties a share held as a pair (q, p) is a direction and a turn at once:
   composing is multiplying pairs (§6 A), and q² + p² is its size. With three parties the two are different things. A
@@ -253,38 +253,40 @@ check was first written wrong and is recorded (H).
   (Legendre; so, exactly, for n to 1000). A turn is a quadruple, composed by Euler's identity, under which sizes
   multiply (exact on 2,000 pairs; each quadruple gives a turn of the three parts whose entries are fractions, each row
   of size 1 and square to the others, exactly), and every whole number is the size of one (Lagrange; so for n to 1000;
-  a prime p of 8(p + 1), Jacobi, so for the odd primes below 200). Turns do not commute (1,999 of the 2,000 pairs),
-  which the Tangent Bridge §15.2 has for space. The reading: the arithmetic of shares in A and E is special to two
-  parties, where a direction and a turn are one pair; with three, 7 is the size of no direction and of 64 turns. What
-  of §5 carries over to three parties (which throttles, what cost) was not worked.
+  a prime p of 8(p + 1), Jacobi 1828, so for the odd primes below 200). Turns do not commute (1,999 of the 2,000
+  pairs), which the Tangent Bridge §15.2 has for space. The reading: the arithmetic of shares in A and E is special to
+  two parties, where a direction and a turn are one pair; with three, 7 is the size of no direction and of 64 turns.
+  What of §5 carries over to three parties (which throttles, what cost) was not worked.
 - **H. Farey neighbours are a unit share apart, and a count's calibration is short by 0.42 bits** (Farey 1816; Hall
-  1970). Take one fraction back from another: p′/q′ ⊖ p/q = (p′q − pq′)/(qq′ + pp′), the two pairs' cross product over
-  their dot product (exact on all 1,081 pairs to height 12). Neighbours among the fractions to height N have cross
-  product 1, so they are a unit share apart, 1/(qq′ + pp′), and that share's heat is the slot between them (exact on
-  the 12,232 neighbours at N = 200). The converse was first written as true and is false: 56 pairs to height 12 are a
-  unit share apart and are no neighbours, their two products sharing a factor (1/12 and 1/7 give 5/85). So the
-  fractions to height N lay the near field in slots, about 3N²/π² of them (778,232 at N = 1600 against 778,147): a
-  calibration made by counting, with no root and not from the map. Its slots are not equal in heat. By §1's split, with
-  the stage in the paint's place, it holds log₂ of its slots less a lean, and the lean tends to a constant, in bits
-  (ln(3/π²) + 12ζ(3)/π²)/ln 2 + (4G/π − ln π)/ln 2 = 0.39051 + 0.03104 = 0.42154 (found 0.4051, 0.4174, 0.4205, 0.4210
-  at N = 100, 400, 1600, 3200). The first part is the count's own: neighbours' two denominators over N fall evenly over
-  a triangle (Hall), and the integral is ∫ ln x ln(1 − x)/x dx = ζ(3) (to 12 digits); under the even law the fractions
-  fall short by it alone (0.3900 at N = 3200). The second is the stage against even steps in the slope over the near
-  field, and it is the chord's 0.0310378 the paper has from EUC: the chord is the slope taken from the corner, 2h − 1 =
-  1 ⊖ s, so even steps on the chord and even steps in the near field's slope are one lean. The reading: counting
-  calibrates too, and pays a fixed 0.42 bits for it at every height, where equal heat pays roots (§5) and loses
-  nothing. The constant follows from Hall's distribution; whether it is stated anywhere was not searched for. Ford's
-  circles and Euclid's fold (EUC) were not worked.
-- **I. The total can be counted, slowly** (Gauss; Hardy 1915; Huxley 2003). The pairs of whole parts (q ≥ 1, p ≥ 0)
-  with q² + p² ≤ R² are exactly a quarter of the whole-number points in the circle of radius R, the centre left out,
+  1970; Kargaev and Zhigljavsky 1997). Take one fraction back from another: p′/q′ ⊖ p/q = (p′q − pq′)/(qq′ + pp′), the
+  two pairs' cross product over their dot product (exact on all 1,081 pairs to height 12). Neighbours among the
+  fractions to height N have cross product 1, so they are a unit share apart, 1/(qq′ + pp′), and that share's heat is
+  the slot between them (exact on the 12,232 neighbours at N = 200). The converse was first written as true and is
+  false: 56 pairs to height 12 are a unit share apart and are no neighbours, their two products sharing a factor (1/12
+  and 1/7 give 5/85). So the fractions to height N lay the near field in slots, about 3N²/π² of them (778,232 at N =
+  1600 against 778,147): a calibration made by counting, with no root and not from the map. Its slots are not equal in
+  heat. By §1's split, with the stage in the paint's place, it holds log₂ of its slots less a lean, and the lean tends
+  to a constant, in bits (ln(3/π²) + 12ζ(3)/π²)/ln 2 + (4G/π − ln π)/ln 2 = 0.39051 + 0.03104 = 0.42154 (found 0.4051,
+  0.4174, 0.4205, 0.4210 at N = 100, 400, 1600, 3200). The first part is the count's own: neighbours' two denominators
+  over N fall evenly over a triangle (Kargaev and Zhigljavsky 1997; Hall 1970 has the law of the gaps), and the
+  integral is ∫ ln x ln(1 − x)/x dx = ζ(3) (to 12 digits); under the even law the fractions fall short by it alone
+  (0.3900 at N = 3200). The second is the stage against even steps in the slope over the near field, and it is the
+  chord's 0.0310378 the paper has from EUC: the chord is the slope taken from the corner, 2h − 1 = 1 ⊖ s, so even steps
+  on the chord and even steps in the near field's slope are one lean. The reading: counting calibrates too, and pays a
+  fixed 0.42 bits for it at every height, where equal heat pays roots (§5) and loses nothing. The constant follows in
+  one line from that even spread; it was searched for and not found stated (§8). Ford's circles and Euclid's fold (EUC)
+  were not worked.
+- **I. The total can be counted, slowly** (Gauss; Hardy 1915, 1916; Huxley 2003). The pairs of whole parts (q ≥ 1, p ≥
+  0) with q² + p² ≤ R² are exactly a quarter of the whole-number points in the circle of radius R, the centre left out,
   and over R² they close on π/4, half the total: 0.79, 0.7854, 0.785387, 0.78539763, 0.78539814 at R = 10, 10², 10³,
   10⁴, 10⁵. The shares named once (no common factor) over R² close on 3/(2π), which is π/4 over ζ(2): 0.477461 at R =
   3000 against 0.477465. So the total has three routes: declared (R1639), laid (§6 D: K slots by square roots, short by
   about 1/K²) and counted (pairs to a height, no root). How fast the count closes is Gauss's circle problem, open: the
-  miss in the count grows as a power of R that is at least 1/2 (Hardy), at most 131/208 (Huxley) and conjectured 1/2;
-  single values at R = 10³, 10⁴, 10⁵ give 0.35, 0.43, 0.49 and settle nothing. In items used, laying K slots misses by
-  about K⁻² and counting M pairs by about M^(−3/4) if the conjecture holds. And E's product is this count's leading
-  term: the average number of ways a whole number is a sum of two squares.
+  miss in the count grows as a power of R that is at least 1/2 (Hardy: the miss is not within a constant times
+  R^(1/2)), at most 131/208 with a power of log R (Huxley; later improvements are claimed and were not checked) and
+  conjectured 1/2; single values at R = 10³, 10⁴, 10⁵ give 0.35, 0.43, 0.49 and settle nothing. In items used, laying K
+  slots misses by about K⁻² and counting M pairs by about M^(−3/4) if the conjecture holds. And E's product is this
+  count's leading term: the average number of ways a whole number is a sum of two squares.
 - **J. The lemniscate reaches its end and has no fractions** (Fagnano 1718; Euler; Gauss; Abel 1827; Fermat). Take the
   weight dr/√(1 − r⁴) on r from 0 to 1. Its total is proper, 1.311029, both ends reached. It composes: r ⊕ t = (r√(1 −
   t⁴) + t√(1 − r⁴))/(1 + r²t²) (Euler; to 10⁻⁵¹ against the lemniscate's sine). Its far end taken twice is home (to
@@ -299,7 +301,7 @@ check was first written wrong and is recorded (H).
   there are no shares for a count to name. Abel's theorem, that the lemniscate divides by square roots for the same
   numbers of parts as the circle, is cited and was not worked. The reading: of what §2 and §5 found, the pair and the
   whole-number throttle belong to any composition that reaches its end; the fractions belong to a composition whose law
-  is a ratio of polynomials. Such a law is (s + t + αst)/(1 + βst) (Coleman and McGuinness 1991, from memory), a
+  is a ratio of polynomials. Such a law is (s + t + αst)/(1 + βst) (Coleman and McGuinness 1991, read; §8), a
   recombination of the two parts; it is associative, and it is adding, scaling or relating as α² + 4β is zero, above
   zero or below it, the sign that says whether some share is left where it was by every composing (checked exactly).
   Relating alone reaches its ends. The other one-parameter laws that are algebraic are the cubic curves', of which the
@@ -309,6 +311,41 @@ check was first written wrong and is recorded (H).
   where B priced one. Three parties show that the arithmetic of shares is the plane's. Farey's slots put a price in
   bits on calibrating by count. The circle problem prices the total by count. The lemniscate says which findings are
   the Cauchy's own. All ten are classical; none commits to a number the classical account lacks (R1698).
+
+## 8. The references, looked up
+
+Tom, 20 Dec 2026: "do both" (to working the pair in three parties, or looking up the references first). The references
+this note and the paper's §2, §3 and §5 gave from memory were looked up on the web, and three readings were searched
+for. What was opened and what was not is said.
+- **Stand as written.** Abel 1827–1828; Coleman and McGuinness 1991 (read); Cover and Thomas 2006; Dirichlet 1839 (the
+  memoir goes on in volume 21, 1840); Gauss 1801; Hooley 1967; Iwasawa 1949; Lagrange (the volume for 1770, printed
+  1772); Lehmer 1933 (for the cosine; his statement for the sine is reported to fail at 12 parts and is not used);
+  Sanov 1957; Tan 1996; Wantzel 1837 (it stood twice in the paper's list, once now).
+- **Corrected.** Eisenstein 1845: the title is in the plural, and the proof is written in sines, with one remark that
+  tangents spare a constant; F's tangents are this note's. Gauss 1832: pages 89–148 (one source dates the volume 1831).
+  Størmer 1897: pages 1–95. Legendre: an VI, 1797–98. Jaynes 1963 calls m(x) the measure; "the limiting density of
+  discrete points" is the later name (with Jaynes 1968). Hall 1970 has the law of the gaps; that neighbours' heights
+  fall evenly over the triangle is credited to Kargaev and Zhigljavsky 1997 (by Anderson, Boca, Cobeli and Zaharescu).
+  Huxley 2003: the bound carries a power of log R, and later improvements are claimed (not checked). Hardy 1915, 1916:
+  the miss is not within a constant times R^(1/2).
+- **Jacobi.** The ways a number is four squares are 8 times the sum of its divisors not divisible by 4 (Jacobi 1828,
+  1834), so 8(p + 1) at an odd prime, as G has it.
+- **The ratio law** (J). Coleman and McGuinness's corollary, read: over a field of characteristic zero the laws that
+  are ratios of polynomials are (x + y + cxy)/(1 − dxy); such a law is like adding when c² − 4d = 0, and otherwise like
+  x + y + xy once √(c² − 4d) is joined. With α = c and β = −d that is this note's α² + 4β. Relating is c = 0, d = 1:
+  like scaling only once √−1 is joined, which is why among shares it is a kind of its own.
+- **Searched for and not found stated.** (1) H's 0.39051 bits. The nearest: a leading term for almost every point, 2
+  log N (Berthé, Cesaratto, Rotondo and Safe 2022); sums of (qq′)^(−m) for whole m ≥ 2 (Hall 1970; Kanemitsu and others
+  1982, 2000); Rényi entropies of the Farey tree, not the sequence (Moshchevitin and Zhigljavsky 2004). It follows in
+  one line from the even spread, so it is a consequence and no result. (2) The derivation of the weight from the two
+  premises. Found: the weight as the circle's even measure carried through the tangent chart, begun from an angle (in
+  search summaries, the papers not read), beside Knight 1976, Letac 1977, McCullagh 1996 and Chin, Jung and Markowsky
+  2019. Not found: linear recombination giving three kinds, reaching both ends choosing the third, and 1/(1 + s²) as
+  its unchanged weight with no angle and no total. (3) The lemniscate set beside the Cauchy's weight or the pair.
+  Expositions set the circle and the lemniscate side by side, and Eisenstein 1845 does for reciprocity; none in this
+  setting.
+- **Not opened.** Hall 1970, Hardy 1915 and 1916, Gauss's 1832 volume and Legendre's pages; what is said of them is
+  from papers that cite them. A search that finds nothing shows only that it was not found.
 
 ## How it stands
 - **What is exact.** The split log₂ K = H_K + D_K; the three statements of idea 2; the digits of a still paint.

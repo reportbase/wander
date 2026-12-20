@@ -73,6 +73,25 @@ other two. So here too the which at home is not a bit: it is a share.
 - **The pattern.** The two that land together carry weights as 1 to 1 for a pair, t to 1 for directions, t² to 1 for
   turns: one power of the share for each party added. Only at 1 to 1 is the which fair and the stage unchanged.
 
+## 5. Four parties
+
+- **Three parties' turns are four parties' directions.** A direction of four parties is a quadruple taken up to its
+  size and sign, and that is a turn of three. So four parties' directions compose with one another, as two parties' do
+  and three parties' do not, and nothing new has to be checked: §2 and §4 are said of four parties as they stand.
+- **The handover does not keep their weight.** A direction of four composed with itself keeps its sweep; two land
+  together on it; over home lands a whole sphere of far ends; the two that land together carry weights as t² to 1. One
+  handover takes the even weight to the pair's heat on the sweep, its which telling 0.55730 bits.
+- **One rule for any number.** About a named home the even weight on the directions of n parties is t^(n − 2) dt/(1 +
+  t²)^(n/2) in the share t from home: the pair's heat at 2, §4's t/(1 + t²)^(3/2) at 3 and t²/(1 + t²)² at 4. The
+  handover from home lands t and 1/t together, so they carry weights as t^(n − 2) to 1: §4's pattern, one power of the
+  share for each party added, counted by parties.
+- **Two alone have both.** Of two, three and four parties: two compose and the handover leaves the stage as it was;
+  three do not compose; four compose and the handover does not leave the stage as it was. With two parties home has one
+  far end, so two land together everywhere, home included, at equal weights. With more the far end is a sphere of
+  directions, and the weight leans to it. That directions compose, each one undone by another, only for two and four
+  parties is classical (Frobenius 1878, from memory); eight (Hurwitz's composition, where the order of three matters)
+  was not worked.
+
 ## What it comes to
 
 - **The cycle is a pair's.** A handover with a fair which on an unchanged stage (§5 of the paper, "Only the Cauchy") is
@@ -85,10 +104,13 @@ other two. So here too the which at home is not a bit: it is a share.
   itself is home. So the two-valued thing a pair leaves becomes, at home, a direction-valued thing: the which sweep.
   Which sweep is the play's (R1669), as which slot is.
 - **What it does not give.** A number the classical account lacks (R1698). How a direction is held in slots (the
-  paper's §10 and HPX have equal-area words for it). The same for four parties and more, not worked: quadruples
-  compose, so four parties may differ from three.
+  paper's §10 and HPX have equal-area words for it). Four parties are §5; eight and more were not worked.
 - **Classical, and the series'.** Hamilton's quadruples and Rodrigues's law; the even measure on turns and its share
   t²/(1 + t²)²; the crystallographic restriction; Legendre's three squares; that squaring does not keep the even
   measure on turns. The series' part is the reading: the pair, the far end as a direction, the cycle as the pair's.
-  That the square of an evenly drawn turn has an even share about its direction, and the 2 − 1/ln 2 bits, were being
-  looked up when this was written; the reading was not searched for.
+  That an evenly drawn turn composed with itself has an even share about its direction is stated: Rains 2003 (Corollary
+  1.6, for turns of space from the second power on) and Eckmann and Tlusty 2025 (arXiv:2502.14367), whose sum of the
+  two branches' densities gives the weights of the two that land together without naming them. It is so with a
+  quadruple and its negative counted once, as slopes count them; counted apart, the angle is even only from the third
+  power. The 2 − 1/ln 2 bits were searched for and not found stated; they are the mean of the two-way entropy of sin²u
+  over an even u. The reading was not searched for.
