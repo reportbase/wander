@@ -730,6 +730,22 @@ found from inside by composing until home returns. Counted in scratch on the 348
   assembly's, each piece classical and cited. What is missing from it is the same as before: what a write is (R1706,
   R1713), and R1704's two conjectures, which would join reads to writes and the discrete to the continuous if shown.
   The question of "come from" is left as it was, not ruled.
+- **All you need, in Tom's words.** "The Capacity of the read and the single vantage is all you need to create the full
+  geometry. That is important because the forcing a vantage has everything needed for a relation space." Set against
+  the rulings (a reading, ours, not ruled). The vantage's share: one hemisphere faced has a home and a horizon, two
+  ends anchored and different (the direction faced and the one across it, R1689), with no size, so only how they stand,
+  from all a to all b; that is a relation space, and the one identified (h and v, R1692). With no size the exchange has
+  one place it leaves unmoved, the corner (R1677, R1718). The capacity's share: K places with no last place close into
+  a ring by the join (R1704), and K equal shares need a map (R1702). Together: the ring is joined through the horizon,
+  so neither end is kept fixed, and of the ways a and b recombine linearly only the turn fixes no end (adding fixes
+  one, scaling two; classical, R1686), so the map a ring of K lies evenly on is the Cauchy (R1706). What the remark
+  would change: R1716 lists "that what is read is a relation space" (R1684) among what the chain puts in; on this
+  reading the forced vantage has it, and it is no separate premise. What stays put in for the geometry: linear
+  recombination (R1686), still named. Two cautions for the wording. A vantage is never the thing it holds (R1642,
+  R1694), so "has", as Tom says, never "is". And "the full geometry" needs its owner said: the read's (the corner, the
+  exchange, the heat, the K slots, the bit) follows as above; geometry held whole, with sizes, the circle and π, still
+  takes a declaration, V = H (R1694), which R1631 has as the same declaration as the thumb, carried and then declared
+  for the whole. Not ruled.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

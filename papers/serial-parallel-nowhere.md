@@ -11309,6 +11309,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   wording"; R1718). Answered that on the stage it is, and that both words are kept: the corner is defined with no
   weight, the median by one, and the paint has a median of its own. Recorded as R1718; *Reads and Writes* §2 reworded
   and two lines of §5; CLAUDE.md's Wording group. No mathematics, nothing run.
+- **All you need, in Tom's words** (20 Dec 2026; Tom: "The Capacity of the read and the single vantage is all you need
+  to create the full geometry. That is important because the forcing a vantage has everything needed for a relation
+  space."; the prime-stage note §8). Read in the note (ours, not ruled): the faced hemisphere's home and horizon, with
+  no size, are a relation space, so R1684's premise would be the vantage's own and leave R1716's list of what is put
+  in; linear recombination (R1686) stays put in; "the full geometry" is the read's, geometry held whole still taking V
+  = H (R1694, R1631). Asked of Tom whether to rule it.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
