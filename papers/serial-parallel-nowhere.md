@@ -9165,6 +9165,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     conjecture is stated as a conjecture.
   - **What it does not change.** No number (R1698). R1695 stands: the join comes before the weight and says nothing of
     it. Which slot is kept stays the play's (R1669, R1701). Nothing is shown of a relation space at a prime (R1692).
+  - **Before the paint, and before number** (added the same day; Tom: "but this is all created before the paint even
+    appears, or numbe or fruit."; then "yes"). The join is there before anything is in the places. A finite capacity
+    with no last place must close (the steps come back; finite takes no number, Dedekind 1888), and the paper has both
+    halves (R1702, R1630). Number comes after and takes a mark, a first that nothing leads to (Peano 1889). Wording:
+    never say the stage joins the ends a paint brings; a paint laid on the stage finds no ends to have.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -10741,6 +10746,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   uses the count of buttons twice, to wrap and to space (tan(π/n)), neither needed (links and a step from K would do);
   read, not changed. *Reads and Writes* §5 "The join"; `plans/stage-at-a-prime.md` §8. Checks in scratch, no run; no
   new number (R1698).
+- **The join comes first** (20 Dec 2026; Tom: "but this is all created before the paint even appears, or numbe or
+  fruit."; then "yes"). The entry above this one put it from the paint's side ("a paint's own two ends meet at the
+  join"); the join is there first. *Reads and Writes* §5 "The join" is reordered into three paragraphs, the stage
+  first: a finite capacity with no last place must close (step to the next and go on, and finitely many places bring
+  the steps back; 20,000 sets of up to sixty places, no exception), finite taking no number (Dedekind 1888, from a
+  record), both halves already the paper's (R1702, R1630); number comes after and takes a mark, a first that nothing
+  leads to (Peano 1889, from a record); then "What crosses the join" and "A paint on the stage". R1704 gains "Before
+  the paint, and before number", and its CLAUDE.md line the same; the prime-stage note §8 likewise. Dedekind 1888 and
+  Peano 1889 join the references, their publishers from memory. No new number (R1698); no run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

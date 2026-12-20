@@ -215,16 +215,25 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   crossings, which is what writes count; N is the two together and neither alone. That the join is how reads and writes
   are connected is Tom's conjecture, recorded as one. Shown: the bit a cycle keeps is whether its handover crossed the
   join, and a slot among K is its crossings (above). Not shown: that every write is a crossing.
+- **Before the paint, and before number.** Tom: "but this is all created before the paint even appears, or numbe or
+  fruit." A finite set of places with no last place must close: step from any place to its next and go on, and the
+  steps come back to a place already had; where no two places share a next, to the one begun from (20,000 sets of up to
+  sixty places, no exception; the pigeonhole argument). Finite takes no number here: a collection is finite when it
+  cannot be matched one to one with a part of itself (Dedekind 1888, from a record). The paper has both halves: the
+  capacity is finite (R1702), and the horizon is a place and no edge, relating always giving a share (R1630). So the
+  join is there before any paint. Number comes after and takes a mark: the counting numbers begin at a first that
+  nothing leads to (Peano 1889, from a record), a circle cut at a marked place. The circle needs no mark.
 - **The paint's two ends.** Tom: "think about what this means, despite not knowing the size of the paint, it still
   connexts the pants first and last items." The line has one far place, the horizon, the same to either side
   (classically the line closed by one point is a circle). A paint laid in order along it, its middle at the focus, has
   its first and last items in the two slots adjoining the horizon exactly when it runs past the last inner edge (K = 2
-  to 64, N from 11 to a million and one, three pitches, no exception), and an endless paint has both its ends there. So
-  the stage joins a paint's ends with no count of what lies between. From inside, then, a paint has no end: its end is
-  one more pair of neighbours, and a ring of N seen K at a time shows the same windows as an endless row repeating
-  every N (N = 5, 12 and 37 at K = 2, 3 and 5; classically the line laid round the circle). N is had from inside in one
-  way only, by marking an item and counting until it comes round again, which takes a record: the size of the paint is
-  never read, it is counted, and what is counted is crossings of the join (R1607, R1704).
+  to 64, N from 11 to a million and one, three pitches, no exception), and an endless paint has both its ends there.
+  The far place is there before any paint: a paint laid on it finds its ends already neighbours, with no count of what
+  lies between. From inside, then, a paint has no end: its end is one more pair of neighbours, and a ring of N seen K
+  at a time shows the same windows as an endless row repeating every N (N = 5, 12 and 37 at K = 2, 3 and 5; classically
+  the line laid round the circle). N is had from inside in one way only, by marking an item and counting until it comes
+  round again, which takes a record: the size of the paint is never read, it is counted, and what is counted is
+  crossings of the join (R1607, R1704).
 - **The toolbar.** Tom: "the toolbar in games does this, k is the number of buttons that are visible." In `games.html`
   the ring (`RING_CAUCHY`, `makeRing`) shows only the chips whose place falls within the strip, K of them, and wraps by
   index, after the last the first. Its code uses the count of buttons twice, to wrap and to space them (one tan(π/n) a
@@ -298,7 +307,8 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   Hecke and Chebotarev's theorem from memory. For §8 as rewritten: arithmetic by remainders (Gauss 1801) and the
   remainder theorem from memory; that the whole numbers at p and Prüfer's group are each the other's dual, from two
   encyclopedia pages. For the paint's two ends: that the line closed by one point is a circle, and that the line laid
-  round the circle covers it, from three more.
+  round the circle covers it, from three more. Dedekind's finite and Peano's first that nothing leads to, from two
+  more.
 - **A caution from the lookups.** The shares are the whole of the circle's group through w = (1 + is)/(1 − is), a pair
   taken up to its scale. Through a point's own slope they would be the circle with a point and its opposite counted
   once. Every count above is of pairs up to scale.

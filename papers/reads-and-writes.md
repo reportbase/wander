@@ -82,6 +82,10 @@ conjecture (Tom: "it's all the stage"; then "yes").*
 inside a paint has no end, and its size is counted, never read (Tom: "despite not knowing the size of the paint"; then
 "yes").*
 
+*20 December 2026: "The join" is put in order, the stage first: the join is there before any paint and before number, a
+finite capacity with no last place having to close; "What crosses the join" and "A paint on the stage" follow as their
+own paragraphs (Tom: "but this is all created before the paint even appears, or numbe or fruit."; then "yes").*
+
 ---
 
 ## Opening
@@ -680,27 +684,36 @@ This is the baker's fold: stretch, fold, and the slab is a slab again, even, rea
 slot's bit is recorded; the relation space is renewed.
 
 **The join.** K places are a circle when a step on from the last is the first, and that join is all that closes it: one
-step, the same whether the circle has two places, the p + 1 of a prime (§3) or the line's continuum, and whatever is in
-the places. From outside a circle is closed by a total, π or N; from inside by the join, with no total: on the line the
-join is the horizon, and four steps of the corner are home, in whole numbers. The join is the stage's (R1704): no paint
-enters it, numbers or anything else, and the paint decides only where a thing lies, and so whether its next step
-crosses. The join is also where going round is registered. A step across it is one whole turn; the whole numbers that
-count turns are the circle's own (classically the winding number; Poincaré 1895); and anything wrapped K at a time is n
-= qK + r, r the place and q the crossings. The bit a cycle keeps is whether its handover crossed the join, since the
-handover of a share passes the horizon exactly when the share is past the corner, and a slot among K is the number of
-crossings in K steps (K = 2 to 16, exact in whole numbers; `plans/stage-at-a-prime.md` §8). So the place is what a read
-holds, the crossings are what writes count, and N is the two together, had by neither alone (R1675, R1607). That the
-join is how reads and writes are connected is a conjecture: what is shown is the bit and the slot as crossings, not
-that every write is one. A paint's own two ends meet at the join too. The line of shares has one far place, the
-horizon, the same to either side, so a paint laid in order along it, however long, has its first and last items in the
-two slots adjoining the horizon once it runs past the last edge, and an endless paint has both its ends there: the
-stage joins them with no count of what lies between. So from inside a paint has no end: its end is one more pair of
+step, the same whether the circle has two places, the p + 1 of a prime (§3) or the line's continuum. It is there before
+anything is in the places, and before number. A finite capacity with no last place must close: step from any place to
+its next and go on, and with finitely many places, each with a next, the steps come back to a place already had; where
+no two places share a next, they come back to the one begun from. Finite, here, takes no number: a collection is finite
+when it cannot be matched one to one with a part of itself (Dedekind 1888). Both halves are already in hand: the
+capacity is finite (R1702), and the horizon is a place and no edge, relating two shares always giving a share (R1630).
+So the join is the stage's, all of it (R1704): no paint enters it, numbers or anything else. Number comes after, and
+takes a mark: the counting numbers begin at a first that nothing leads to (Peano 1889), which is a circle cut at a
+marked place. From outside a circle is closed by a total, π or N; from inside by the join, with no total: on the line
+the join is the horizon, and four steps of the corner are home, in whole numbers.
+
+**What crosses the join.** The join is where going round is registered. A step across it is one whole turn; the whole
+numbers that count turns are the circle's own (classically the winding number; Poincaré 1895); and anything wrapped K
+at a time is n = qK + r, r the place and q the crossings. The paint decides only where a thing lies, and so whether its
+next step crosses. The bit a cycle keeps is whether its handover crossed the join, since the handover of a share passes
+the horizon exactly when the share is past the corner, and a slot among K is the number of crossings in K steps (K = 2
+to 16, exact in whole numbers; `plans/stage-at-a-prime.md` §8). So the place is what a read holds, the crossings are
+what writes count, and N is the two together, had by neither alone (R1675, R1607). That the join is how reads and
+writes are connected is a conjecture: what is shown is the bit and the slot as crossings, not that every write is one.
+
+**A paint on the stage.** A paint laid on the stage finds no ends to have. The line of shares has one far place, the
+horizon, the same to either side, before any paint is on it. So a paint laid in order along it, however long, has its
+first and last items in the two slots adjoining the horizon once it runs past the last edge, and an endless paint has
+both there, with no count of what lies between. From inside, then, a paint has no end: its end is one more pair of
 neighbours, and a ring of N items seen K at a time shows what an endless row repeating every N shows. N is had from
 inside in one way only, by marking an item and counting until it comes round again, which takes a record: the size of
 the paint is never read, it is counted, and what is counted is crossings of the join (R1607). The games page's toolbar
-ring is the example, K the buttons shown (R1574). The pieces are classical (division with remainder, the doubling map
-and its digits, the winding number, the line closed by one point and the line laid round the circle), and there is no
-number the classical account lacks (R1698).
+ring is the example, K the buttons shown (R1574). The pieces are classical (the pigeonhole argument, Dedekind's finite,
+division with remainder, the doubling map and its digits, the winding number, the line closed by one point and the line
+laid round the circle), and there is no number the classical account lacks (R1698).
 
 **One write, two routes: a guarantee.** A write of K slots can be had two ways.
 - **Held whole.** Every two neighbouring spans of equal heat are a fair beam, K − 1 beams in a tree. With the paint in
@@ -2770,6 +2783,7 @@ reportbase/calendar
   181–199.
 - Dampney, C. N. G. (1969). The equivalent source technique. *Geophysics* 34(1), 39–53.
 - de Moivre, A. (1733). *Approximatio ad summam terminorum binomii (a + b)ⁿ in seriem expansi.* London.
+- Dedekind, R. (1888). *Was sind und was sollen die Zahlen?* Braunschweig: Vieweg. (The publisher from memory.)
 - Dirichlet, P. G. L. (1837). Beweis des Satzes, dass jede unbegrenzte arithmetische Progression, deren erstes Glied
   und Differenz ganze Zahlen ohne gemeinschaftlichen Factor sind, unendlich viele Primzahlen enthält. *Abhandlungen der
   Königlichen Preußischen Akademie der Wissenschaften zu Berlin* 48, 45–71.
@@ -2859,6 +2873,7 @@ reportbase/calendar
   Mechanics and Dynamical Astronomy* 74, 287–295.
 - Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica.* London.
 - Niven, I. (1956). *Irrational Numbers.* Carus Mathematical Monographs 11. Mathematical Association of America.
+- Peano, G. (1889). *Arithmetices principia, nova methodo exposita.* Turin: Bocca. (The publisher from memory.)
 - Poincaré, H. (1895). Analysis situs. *Journal de l'École Polytechnique* (2) 1, 1–121. (The journal and pages from
   memory.)
 - Poincaré, H. (1902). *La Science et l'hypothèse.* Paris. (1908). *Science et méthode.* Paris.
