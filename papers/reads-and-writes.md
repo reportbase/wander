@@ -130,6 +130,9 @@ classical builds a circle: from the whole numbers already had (R1717).*
 *20 December 2026: §2's "The corner is the median" becomes "The corner is the stage's median": the corner is there
 before any weight, the median needs one, and "median" with no owner named is the paint's (R1718).*
 
+*20 December 2026: §5 gains "What the vantage has": the forced vantage has a relation space, so that is no separate
+premise; linear recombination is the one thing still put in for the read's geometry (R1719).*
+
 ---
 
 ## Opening
@@ -227,7 +230,8 @@ enters; only how a stands to b. A relation is never negative, and its two parts 
 every way they stand, which is the next read (R1645, R1679). The premise of the series is this, in its plainest form:
 what a read holds is a relation space; the classical echoes are Leibniz's space as relations, Kant's space given before
 experience and Rovelli's relational quantum mechanics (R1672). What the series adds is that one specific structure
-follows from two relations alone and is the same for every pair.
+follows from two relations alone and is the same for every pair. Where a relation space comes from is the single
+vantage: forced, it has one (§5; R1719).
 
 **One relation space, and prior to geometry.** Relation spaces are rare: one has been identified, and it is h and v
 (R1692). Whatever two things are anchored to each other, different, and composed by the turn are h and v itself,
@@ -839,16 +843,29 @@ divisibility, the primes, the common measure and a number's digits (shown, in wh
 map, and the cycle repeating makes it the Cauchy (R1702, R1686). So the Cauchy and the arithmetic of whole numbers both
 come out of one premise about a vantage (R1716), in the reverse of the classical order: the ring first, from the
 capacity, and the whole numbers after, as the record of times round. The chain puts in what the vantage does not give:
-that what is read is a relation space (R1684), linear recombination (R1686), a row of discrete things, same or
-different, and a mark. Every piece is classical. The two derived together from one premise were searched for and not
-found, on a thin search (some thirty web searches, two papers read, no book). The nearest are the Cauchy as a Brownian
-particle's first exit from the half-plane, its parameter the point it began at (McCullagh 1996), beside the Farey
-tessellation's continued fractions in the same plane (Series 1985); the circle's loops as the whole numbers (Poincaré
-1895); and the carry, the classical name for the crossing written (Isaksen 2002). Each of these takes the circle, or
-the plane it lies in, as given; the chain builds the ring up from the capacity. Where classical does build a circle, it
-builds it from the whole numbers already had (as the Z-torsors, Bezem, Buchholtz, Grayson and Shulman 2021; as the
-completion of the finite rings at a prime, Prüfer's group); it was not found building it before them (R1717). It is a
-candidate for new as an assembly and a derivation, and it names no number the classical account lacks (R1698).
+linear recombination (R1686) and, for the arithmetic, a row of discrete things, same or different, and a mark. The
+relation space is not among them: the vantage has it (next; R1719). Every piece is classical. The two derived together
+from one premise were searched for and not found, on a thin search (some thirty web searches, two papers read, no
+book). The nearest are the Cauchy as a Brownian particle's first exit from the half-plane, its parameter the point it
+began at (McCullagh 1996), beside the Farey tessellation's continued fractions in the same plane (Series 1985); the
+circle's loops as the whole numbers (Poincaré 1895); and the carry, the classical name for the crossing written
+(Isaksen 2002). Each of these takes the circle, or the plane it lies in, as given; the chain builds the ring up from
+the capacity. Where classical does build a circle, it builds it from the whole numbers already had (as the Z-torsors,
+Bezem, Buchholtz, Grayson and Shulman 2021; as the completion of the finite rings at a prime, Prüfer's group); it was
+not found building it before them (R1717). It is a candidate for new as an assembly and a derivation, and it names no
+number the classical account lacks (R1698).
+
+**What the vantage has.** One hemisphere faced has a home and a horizon: the direction faced and the one across it.
+They are anchored, neither had without the other, and different (R1689); and with no size there is nothing of them but
+how they stand, from all a to all b. That is a relation space, the one identified, h and v. So the single vantage,
+forced, has everything a relation space needs: it has one, and is not one (R1642). With no size the exchange leaves one
+place unmoved, the corner (§2). The capacity gives the rest: K places closed into a ring by the join, and the need of a
+map for K equal shares. The ring is joined through the horizon, so neither end is kept fixed; and of the ways a and b
+recombine linearly only the turn fixes no end (adding fixes one, scaling two; §2), so the map the ring lies evenly on
+is the Cauchy. The capacity to read and the single vantage are then all the read's geometry needs, with one premise
+named: that a and b recombine linearly (R1686, R1719). Geometry held whole, with sizes, the circle and π, takes one
+thing more, the declaration V = H (§6), and that is the thumb's own declaration, carried and then made for the whole
+(R1631).
 
 **A paint on the stage.** A paint laid on the stage finds no ends to have. The line of shares has one far place, the
 horizon, the same to either side, before any paint is on it. So a paint laid in order along it, however long, has its
