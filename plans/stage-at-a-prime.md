@@ -718,6 +718,18 @@ found from inside by composing until home returns. Counted in scratch on the 348
   capacity's, and the Cauchy creating nothing. Both hold if the count, K, comes from the capacity and where the K
   pointers stand comes from the Cauchy density; then "come from" is "are laid on". If he means the density makes the
   pointers, that reverses R1706. Not ruled until he says which.
+- **An assembly, in Tom's words.** "It's a large assembly of interconnected ideas", said when asked whether the K
+  pointers come from the Cauchy density or are laid on it. Read here (ours, not ruled) as declining an order: R1702 had
+  already withdrawn one, the capacity, the thumb and the map coming as one package, each implying the others and none
+  first, so "come from" need not name a source, and R1706's wording stands as it is (the Cauchy creates nothing; K has
+  the pointers). What the assembly holds, and what joins each idea to the next: a ring of K pointers, closed by the
+  join (R1704, R1707); what a pointer points at, anything (R1705); the one map a ring of K lies evenly on, the Cauchy
+  (R1700, R1706); the ring rolled along a row, giving divisibility, the primes and the tie (R1712, R1715); pointers
+  compared, parallax (R1708); two things tipped, a share of strength (R1709); the two vantages, different and typically
+  agreeing (R1710); and the chain that runs through them from the single vantage (R1716, R1717). Its claim is the
+  assembly's, each piece classical and cited. What is missing from it is the same as before: what a write is (R1706,
+  R1713), and R1704's two conjectures, which would join reads to writes and the discrete to the continuous if shown.
+  The question of "come from" is left as it was, not ruled.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
