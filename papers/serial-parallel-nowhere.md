@@ -11348,6 +11348,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   above as "All you need, in Tom's words", recorded: the faced hemisphere's home and horizon, with no size, are a
   relation space, so R1684's premise leaves R1716's list of what is put in, and linear recombination stays. *Reads and
   Writes* §5, "What the vantage has"; the map note and CLAUDE.md follow. No mathematics run.
+- **What about depth** (20 Dec 2026; Tom: "We talk about v and h but what about depth"; the prime-stage note §8).
+  Answered from *Reads and Writes* §10: depth as a direction is the direction faced, h, home; the direction left out of
+  "h and v" is the second one across, v₂ (two thumbs crossed, the 2D Cauchy); depth as how far is not read and comes by
+  parallax in thumbs (R1708, R1635). Left open: the chain of R1716 to R1719 is stated with one thumb, and what the join
+  is with two is not worked. Not ruled.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

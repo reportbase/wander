@@ -746,6 +746,18 @@ found from inside by composing until home returns. Counted in scratch on the 348
   exchange, the heat, the K slots, the bit) follows as above; geometry held whole, with sizes, the circle and π, still
   takes a declaration, V = H (R1694), which R1631 has as the same declaration as the thumb, carried and then declared
   for the whole. Recorded since (R1719).
+- **What about depth.** Tom: "We talk about v and h but what about depth" Answered from the paper (§10, "Three
+  parties", "Two thumbs crossed"), nothing new. Depth as a direction is already there: it is the direction faced, home,
+  the relation every slope is taken against (s = v/h, h along the read's direction). What "h and v" leaves out is the
+  second direction across, v₂: in space the relation space is [h : v : v₂], two slopes a direction, two thumbs crossed
+  square to the read's direction, the stage the 2D Cauchy, every pair keeping its corner, the near field in both a
+  third (R220, R221, R1564). Depth as how far is not read: [h : v : v₂] is the same when all three are scaled, so
+  everything along one direction lies at one pointer (R1635); how far comes from pointers compared across a link, in
+  thumbs (R1708), or along a surface as a slope against one's own height (`ground.html`, `depth.html`). What this
+  leaves open for the chain (R1716 to R1719), which is stated with one thumb: with two, the horizon is a ring of
+  directions across and not one direction; the pointers lie on a plane of slopes, addressed as face, ring and bearing
+  (CBU run 7); the bearing closes on itself with no horizon, the reach from home closes through the horizon; and what
+  the join is there, one join or two, is not worked. Not ruled.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
