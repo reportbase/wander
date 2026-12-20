@@ -1,0 +1,94 @@
+# The pair in three parties
+
+A working note, 20 Dec 2026 (Tom, to "Shall I work the pair in three parties, or look up the references first?": "do
+both"). No run and no script kept (R1698): identities checked in whole numbers and by quadrature, in scratch. *Reads
+and Writes* §2 says a relation composed with itself leaves a pair, its two ends. This asks what it leaves when there
+are three parties. Every piece is classical; the reading is the series'.
+
+## What was expected
+
+Written before the checks: off home still a pair; at home the partner no longer one far end but one for each direction,
+so that the which at home is a whole direction. That held. What was not expected is §4: the handover does not leave the
+three-party weight unchanged.
+
+## 1. Directions do not compose; turns do
+
+With two parties a share is a pair (a, b), and a share composes with a share: the relation space acts on itself (§2 of
+the paper). With three parties a way of standing is a direction, a triple (a, b, c) up to scale, and directions cannot
+be composed with one another (classical: of the spheres only the pair's and the quadruple's compose). What composes is
+a turn, a quadruple (a; v) up to scale with v a triple, by Hamilton's product; turns act on directions. In slope
+vectors, w = v/a, the law is
+
+    w ⊕ w′ = (w + w′ + w × w′)/(1 − w·w′)
+
+(Rodrigues 1840): the pair's relating with one term more, the cross product, which is why order matters. Checked on
+2,384 pairs of whole quadruples, exact; the order mattered in 2,369. So the two things a pair is at once, a way of
+standing and a composing, are two things here (`plans/calibrated-capacity.md` §7 G).
+
+## 2. A turn composed with itself
+
+- **It keeps its direction and leaves a pair.** (a; v) composed with itself is (a² − |v|²; 2av): the same v. The turns
+  about one direction v are a sweep of their own, from home (1; 0) to a far end (0; v), which a writer calls the
+  half-turn about v; they compose as pairs with −m for −1, m = |v|²: (a, k)(a′, k′) = (aa′ − m kk′, ak′ + a′k) (exact,
+  2,000 cases). On that sweep the handover is the pair's: (a; v) and (−|v|²; av) land together, the second being the
+  first composed with its own far end, and no third lands with them (2,638 turns, exact; no third among every quadruple
+  with parts to 6, for 40 of them). So the bit is still a bit, on every sweep.
+- **Over home, a direction.** A turn with no direction has no sweep of its own. What lands on home is home and every
+  far end (0; v), one for each direction: of 2,928 turns with parts to 4, home and all 289 with first part nothing. In
+  whole numbers of size n they are the r₃(n) directions of that size (and home twice when n is a square; n to 59): none
+  at 7, eight at 3. So a direction is a turn that composed with itself is home; the far end, one point for a pair, is
+  here every direction; and the which at home is which sweep.
+- **The root the pair pays is a direction's size.** A turn that comes home in whole numbers does so after 1, 2, 3, 4 or
+  6 composings and no other count (in the box: 1, 289, 8, 30 and 8 of them; classical, the crystallographic
+  restriction). Three and six are new: the pair has only 1, 2 and 4 (Niven). (1; 1, 1, 1) comes home in three and (3;
+  1, 1, 1) in six, their shares about that direction √3 and 1/√3: the edges of three equal slots, which cost the pair a
+  square root (`plans/calibrated-capacity.md` §5) and are whole numbers here, the root being the size of (1, 1, 1). Two
+  equal slots are whole on a direction whose size is a whole number, three on one whose size is √3 times one, and no
+  direction has both.
+
+## 3. The same on directions
+
+A direction has no turn of its own until a home is named. Name one, and take for a direction's turn the short one from
+home to it: a choice, named here. Composed with itself it doubles the direction's share from home along its bearing: in
+the two slopes u, u ↦ 2u/(1 − |u|²), the pair's handover on each bearing. So u and −u/|u|² land together, a pair. Over
+home lands home and the whole horizon, every bearing: and the horizon of three parties is the relation space of the
+other two. So here too the which at home is not a bit: it is a share.
+
+## 4. The weight is not kept
+
+- **The weights.** Composing leaves unchanged d³w/(1 + |w|²)² on turns, the Cauchy in three slopes (the Jacobian
+  checked at 40 pairs, to 10⁻²⁴; classical, the even measure on turns), and turns leave unchanged d²u/(1 + |u|²)^(3/2)
+  on directions, the Cauchy in two (§10 of the paper). About its direction a turn's share t then has weight t²/(1 +
+  t²)², total π/4. Its corner is not its median: the weight inside t = 1 is 1/2 − 1/π = 0.18169, and half lies inside t
+  = 2.26444. The exchange t ↔ 1/t does not keep it.
+- **One handover takes turns to the pair's heat.** The two that land together, t and 1/t on one sweep, carry weights as
+  t² to 1, not 1 to 1. Added, they give the image exactly 1/(1 + t²): after one handover a turn's share about its
+  direction has the two-party heat, the direction even. The first which is not fair: it is the near one with chance 1/2
+  − 1/π overall, and tells 2 − 1/ln 2 = 0.55730 bits (to 8 digits by quadrature). Every later handover leaves the
+  weight as it is and its which is a whole bit.
+- **Directions close on it by 4 a pass.** On directions the two carry weights as t to 1. The even weight is not kept
+  either; it closes on the two-party heat along the bearing, missing by 0.137, 0.033, 0.0082, 0.0020, 0.00051 after 1
+  to 5 passes, a factor of 4 a pass. The which tells 0.79825, 0.99335, 0.99963, 0.99998 bits; the near one has chance 1
+  − 1/√2 = 0.29289 at the first.
+- **The pattern.** The two that land together carry weights as 1 to 1 for a pair, t to 1 for directions, t² to 1 for
+  turns: one power of the share for each party added. Only at 1 to 1 is the which fair and the stage unchanged.
+
+## What it comes to
+
+- **The cycle is a pair's.** A handover with a fair which on an unchanged stage (§5 of the paper, "Only the Cauchy") is
+  had with two parties and not with three taken whole. Three parties are held as a direction and a sweep about it: the
+  sweep carries the cycle, bit after bit; the direction is not had by a handover, and the first handover is what takes
+  the three-party weight down to the sweep's. That is the paper's §1, "A relation space is a pair. Three parties are
+  three pairs", and R1564's "the stage is one law only on a line", with a reason in the composition; and it agrees with
+  CBU run 7, whose word on a plane takes the bearing by the bit cycle and the ring by edges.
+- **What a direction is.** With three parties the far end is every direction, and a direction is what composed with
+  itself is home. So the two-valued thing a pair leaves becomes, at home, a direction-valued thing: the which sweep.
+  Which sweep is the play's (R1669), as which slot is.
+- **What it does not give.** A number the classical account lacks (R1698). How a direction is held in slots (the
+  paper's §10 and HPX have equal-area words for it). The same for four parties and more, not worked: quadruples
+  compose, so four parties may differ from three.
+- **Classical, and the series'.** Hamilton's quadruples and Rodrigues's law; the even measure on turns and its share
+  t²/(1 + t²)²; the crystallographic restriction; Legendre's three squares; that squaring does not keep the even
+  measure on turns. The series' part is the reading: the pair, the far end as a direction, the cycle as the pair's.
+  That the square of an evenly drawn turn has an even share about its direction, and the 2 − 1/ln 2 bits, were being
+  looked up when this was written; the reading was not searched for.

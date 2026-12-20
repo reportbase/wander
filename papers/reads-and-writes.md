@@ -42,6 +42,10 @@ Farey fractions, the total counted, the lemniscate (Tom: "yes.").*
 *20 December 2026: §2 gains "What each premise gives": the lemniscate reaches its ends and leaves the pair, with no
 fractions, so the pair is the second premise's and the fractions the first's (Tom: "yes").*
 
+*20 December 2026: §5 gains "With three parties the cycle is still a pair's": a turn composed with itself leaves a pair
+on each sweep and every direction over home, and the handover takes the three-party weight to the pair's (Tom: "do
+both").*
+
 *20 December 2026, after R1703: §3 and §7 put the forcing in the single vantage, never a thing's, and §3 sets it
 against the double vantage's declared point (Tom: "maybe it's better  stated that a single vantage inherently forces
 this", then "yes").*
@@ -644,6 +648,22 @@ So keeping home, the corner and the exchange is not enough; the Cauchy's weight 
 Cauchy is the one law the handover leaves unchanged (Chin, Jung and Markowsky 2019, Lemma 6; Umeno 1998; Aaronson 1978).
 The criterion at finite K and its band are the series' own statements; they were not searched for. UNQ's first run put
 the criterion at K, not K/2, and was killed where a middle strayed into its sibling's slot without parting the routes.
+
+**With three parties the cycle is still a pair's.** A share composes with a share; a direction of three parties does
+not compose with a direction. What composes there is a turn, a quadruple (a; v), and in slope vectors the law is the
+pair's with one term more, w ⊕ w′ = (w + w′ + w × w′)/(1 − w·w′) (Rodrigues 1840). A turn composed with itself keeps
+its direction v, and the turns about one direction are a sweep of their own, home to a far end, composing as pairs: on
+it two land together and no third, so the bit is a bit on every sweep. Over home lands every far end, one for each
+direction: a direction is a turn that composed with itself is home, and the which at home is which sweep. The weight is
+not kept. Composing leaves unchanged d³w/(1 + |w|²)², under which a turn's share t about its direction has weight t²/(1
++ t²)², its corner not its median (0.18169 inside it); the two that land together carry weights as t² to 1, and added
+they give exactly 1/(1 + t²). So one handover takes the three-party weight to the pair's heat, its which telling 2 −
+1/ln 2 = 0.55730 bits, and every later one is a whole bit on an unchanged stage. On directions, with a home named, the
+two carry weights as t to 1, and the even weight closes on the pair's heat by a factor of 4 a pass (the which 0.79825,
+0.99335, 0.99963 bits). So three parties are held as a direction and a sweep about it; the sweep carries the cycle, and
+the direction is not had by a handover (§1, "More than two"; R1564). The edges of three equal slots, which cost a pair
+a square root (§3), are whole numbers on the sweep about (1, 1, 1), whose size is that root. Checked in whole numbers
+and by quadrature (`plans/pair-three-parties.md`); each piece is classical, the reading the series'.
 
 **The Cauchy as a number system.** On shares the cycle is arithmetic (R1649). Writing a share as w = (1 + is)/(1 − is),
 eight cycles read a byte, w ↦ ±w²⁵⁶; adding two shares by tangent addition adds their positions mod 1 with carries; w ↦
