@@ -361,9 +361,10 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   Laid on the line, the ring's join falls on the horizon and its step is a share, so there the join and the map fit as
   one, which betters the bullet above. This is R1700 said with pointers: the capacity is calibrated against the map,
   the map creating nothing. The second half, a write assigning what each pointer points at, Tom then set aside: "the
-  single vantage creates the k pointers and they just point to what ever shows up at that pointer." So nothing assigns
-  what a pointer points at; it is whatever arrives there, in every place at once (R1541), and a write stays one slot
-  kept of K (R1664). That last clause is this note's reading of his sentence. No new number (R1698).
+  single vantage creates the k pointers and they just point to what ever shows up at that pointer." So a pointer points
+  at whatever arrives there, in every place at once (R1541). Asked whether a write is then still one slot kept of K
+  (R1664), Tom: "no, the write is still not understood." What a write is on the ring of pointers is left open here. No
+  new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
