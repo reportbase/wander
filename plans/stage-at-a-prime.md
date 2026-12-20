@@ -215,6 +215,21 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   crossings, which is what writes count; N is the two together and neither alone. That the join is how reads and writes
   are connected is Tom's conjecture, recorded as one. Shown: the bit a cycle keeps is whether its handover crossed the
   join, and a slot among K is its crossings (above). Not shown: that every write is a crossing.
+- **The paint's two ends.** Tom: "think about what this means, despite not knowing the size of the paint, it still
+  connexts the pants first and last items." The line has one far place, the horizon, the same to either side
+  (classically the line closed by one point is a circle). A paint laid in order along it, its middle at the focus, has
+  its first and last items in the two slots adjoining the horizon exactly when it runs past the last inner edge (K = 2
+  to 64, N from 11 to a million and one, three pitches, no exception), and an endless paint has both its ends there. So
+  the stage joins a paint's ends with no count of what lies between. From inside, then, a paint has no end: its end is
+  one more pair of neighbours, and a ring of N seen K at a time shows the same windows as an endless row repeating
+  every N (N = 5, 12 and 37 at K = 2, 3 and 5; classically the line laid round the circle). N is had from inside in one
+  way only, by marking an item and counting until it comes round again, which takes a record: the size of the paint is
+  never read, it is counted, and what is counted is crossings of the join (R1607, R1704).
+- **The toolbar.** Tom: "the toolbar in games does this, k is the number of buttons that are visible." In `games.html`
+  the ring (`RING_CAUCHY`, `makeRing`) shows only the chips whose place falls within the strip, K of them, and wraps by
+  index, after the last the first. Its code uses the count of buttons twice, to wrap and to space them (one tan(π/n) a
+  layout), so with many buttons it flattens toward an even row. Neither use is needed: each button knowing its
+  neighbour, the last one's being the first, and a step fixed from K, would do. Read in the code; not changed.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
@@ -282,7 +297,8 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   (arXiv:1910.01469) and by Liang, Oki, Yang and Yu (arXiv:2109.04121). For §7 and §8, Dirichlet 1837 from a record;
   Hecke and Chebotarev's theorem from memory. For §8 as rewritten: arithmetic by remainders (Gauss 1801) and the
   remainder theorem from memory; that the whole numbers at p and Prüfer's group are each the other's dual, from two
-  encyclopedia pages.
+  encyclopedia pages. For the paint's two ends: that the line closed by one point is a circle, and that the line laid
+  round the circle covers it, from three more.
 - **A caution from the lookups.** The shares are the whole of the circle's group through w = (1 + is)/(1 − is), a pair
   taken up to its scale. Through a point's own slope they would be the circle with a point and its opposite counted
   once. Every count above is of pairs up to scale.
