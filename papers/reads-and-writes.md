@@ -46,6 +46,10 @@ fractions, so the pair is the second premise's and the fractions the first's (To
 on each sweep and every direction over home, and the handover takes the three-party weight to the pair's (Tom: "do
 both").*
 
+*20 December 2026: the references of §2, §3 and §5's number theory looked up and corrected; three readings searched for
+and not found stated; §5 gains four parties, whose directions compose and whose weight the handover still does not keep
+(Tom: "do both").*
+
 *20 December 2026, after R1703: §3 and §7 put the forcing in the single vantage, never a thing's, and §3 sets it
 against the double vantage's declared point (Tom: "maybe it's better  stated that a single vantage inherently forces
 this", then "yes").*
@@ -93,8 +97,9 @@ and relation b, from which one structure follows for every pair, read whole and 
 as the writes it leaves. That is a reading. It adds a derivation too: the Cauchy's weight from relations composed,
 begun from the thumb and from no whole, with the pair the composition leaves and with what it defines taken as the
 read's, where classical takes the Cauchy as the law of a record (§2; R1699). The classical law is the baseline it
-agrees with; whether the derivation is stated elsewhere was not searched for. Where a claim was checked, the run is
-named; where it is a reading, it is called one (R1530). Sorted by what could show it false, every claim of the cycle
+agrees with. A search found the weight carried from the circle's even measure through the tangent chart, begun from an
+angle and a whole; the derivation from the two premises was not found stated (§2). Where a claim was checked, the run
+is named; where it is a reading, it is called one (R1530). Sorted by what could show it false, every claim of the cycle
 checked so far is an identity of its construction or a reproduction: it stands as a complete π-free reformulation,
 adequate wherever it has been taken, that as stated predicts nothing of its own. It would predict something once its
 tick is tied to something it names or a thing's K is named before its data (§4, §5, §16; R1698).
@@ -262,9 +267,10 @@ shares (§3). A law that is a ratio of polynomials is (s + t + αst)/(1 + βst),
 is adding, scaling or relating as α² + 4β is zero, above zero or below it; only when it is below is there no share that
 composing leaves where it was, so relating alone reaches every way of standing. The pair, then, is not the Cauchy's
 alone; the pair together with the fractions is. Each piece is classical (Fagnano 1718; Euler; Abel 1827; Fermat;
-Coleman and McGuinness 1991 for the ratio law's form, which was checked here only as far as that the form composes and
-sorts into the three kinds); setting the lemniscate beside the two premises is the series', and was not searched for
-(`plans/calibrated-capacity.md` §7).
+Coleman and McGuinness 1991 for the ratio law's form and its three kinds). Setting the lemniscate beside the two
+premises is the series': the circle and the lemniscate are often set side by side (Eisenstein 1845 does it for
+reciprocity), and a search found the contrast nowhere tied to the Cauchy's weight or to the pair
+(`plans/calibrated-capacity.md` §7, §8).
 
 **The corner is the median.** The exchange carries the weight below the corner onto the weight above it, so half the
 heat lies on each side of s = 1, with no total taken: the halves are equal because the exchange swaps them. The corner
@@ -318,7 +324,7 @@ the read's own composition stops being able to hold something, and what it canno
 stage's as well, left whatever is painted, by a paint that stood still as by one that moved. That is as far as the
 connection is shown. It does not show that a record is kept, why a draw lands where it does, or that anything in the
 paint changed, and it commits to no number the classical account lacks (R1698). The classical routes are listed as
-known; whether the derivation from the thumb is stated elsewhere was not searched for.
+known; the derivation from the thumb was searched for and not found stated (`plans/far-end-twice.md`).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
 of ln s it is flat at the corner; in log-odds it is the hyperbolic secant, Jeffreys's prior at twice the scale (R1643);
@@ -469,24 +475,25 @@ share composed with each of them and multiplied out, [q](s) = s · Π (f ⊕ s)(
 themselves multiply to √q. Whether q is a square among the remainders of a prime p is the sign of the q-fold on p's
 positive edges (Gauss's lemma), so it is a product over every pair of an edge of p and an edge of q. With the two
 changed about, relating keeps its value and taking back changes its sign, one sign a pair, and that is the law
-(Eisenstein 1845, in tangents here; so for the 240 pairs of odd primes below 60). *In three parties a direction and a
-turn part.* With two parties a pair is both, and the arithmetic above is the arithmetic of pairs. With three, a
-direction of whole parts is a triple and a turn a quadruple: every whole number is the size of a turn (Lagrange 1770),
-those of the form 4^a(8b + 7) are the size of no direction (Legendre 1798), and turns do not commute. *Farey neighbours
-are a unit share apart.* Two fractions p/q and p′/q′ differ under relating by (p′q − pq′)/(qq′ + pp′), and neighbours
-among the fractions to a height N by 1/(qq′ + pp′), whose heat is the slot between them. So counting lays slots too,
-about 3N²/π² in the near field, with no root and not from the map. Held against the map they fall short of equal slots
-by a lean that tends to 0.42154 bits whatever N: 0.39051 the count's own, (ln(3/π²) + 12ζ(3)/π²)/ln 2 (from Hall 1970),
-and the chord's 0.03104 above, the chord being the slope taken from the corner. *The total can be counted.* The pairs
-of whole parts to height R, over R², close on half the total (0.78539814 at R = 10⁵), a third route beside declaring it
-and laying it; how fast is Gauss's circle problem, open (Huxley 2003). *The lemniscate reaches its end and has no
-fractions.* The weight dr/√(1 − r⁴) has a proper total and composes (Fagnano; Euler; Abel 1827), and its far end taken
-twice is home, so it leaves the same pair. But its law has roots in it, its corner is a root of degree 4, and no
-fraction between its ends stays a fraction when composed with itself (Fermat). So the pair and the whole-number
-throttle are any composition's that reaches its end, and the fractions, with the prime shares and the corner at a
-fraction, are a composition's whose law is a ratio of polynomials: adding, scaling and relating are the only kinds
-(classical; cited, not worked), and relating alone of them reaches its ends (§2). All five are classical and none is a
-result of the series.
+(Eisenstein 1845, who has it in sines and remarks that tangents spare a constant; so for the 240 pairs of odd primes
+below 60). *In three parties a direction and a turn part.* With two parties a pair is both, and the arithmetic above is
+the arithmetic of pairs. With three, a direction of whole parts is a triple and a turn a quadruple: every whole number
+is the size of a turn (Lagrange 1770; Jacobi 1828 for how many), those of the form 4^a(8b + 7) are the size of no
+direction (Legendre 1798), and turns do not commute. *Farey neighbours are a unit share apart.* Two fractions p/q and
+p′/q′ differ under relating by (p′q − pq′)/(qq′ + pp′), and neighbours among the fractions to a height N by 1/(qq′ +
+pp′), whose heat is the slot between them. So counting lays slots too, about 3N²/π² in the near field, with no root and
+not from the map. Held against the map they fall short of equal slots by a lean that tends to 0.42154 bits whatever N:
+0.39051 the count's own, (ln(3/π²) + 12ζ(3)/π²)/ln 2 (from the even spread of neighbours' heights, Kargaev and
+Zhigljavsky 1997; the constant was searched for and not found stated), and the chord's 0.03104 above, the chord being
+the slope taken from the corner. *The total can be counted.* The pairs of whole parts to height R, over R², close on
+half the total (0.78539814 at R = 10⁵), a third route beside declaring it and laying it; how fast is Gauss's circle
+problem, open (Hardy 1915; Huxley 2003). *The lemniscate reaches its end and has no fractions.* The weight dr/√(1 − r⁴)
+has a proper total and composes (Fagnano; Euler; Abel 1827), and its far end taken twice is home, so it leaves the same
+pair. But its law has roots in it, its corner is a root of degree 4, and no fraction between its ends stays a fraction
+when composed with itself (Fermat). So the pair and the whole-number throttle are any composition's that reaches its
+end, and the fractions, with the prime shares and the corner at a fraction, are a composition's whose law is a ratio of
+polynomials: adding, scaling and relating are the only kinds (classical; cited, not worked), and relating alone of them
+reaches its ends (§2). All five are classical and none is a result of the series.
 
 **Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703): one
 vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's. The facing
@@ -662,8 +669,13 @@ they give exactly 1/(1 + t²). So one handover takes the three-party weight to t
 two carry weights as t to 1, and the even weight closes on the pair's heat by a factor of 4 a pass (the which 0.79825,
 0.99335, 0.99963 bits). So three parties are held as a direction and a sweep about it; the sweep carries the cycle, and
 the direction is not had by a handover (§1, "More than two"; R1564). The edges of three equal slots, which cost a pair
-a square root (§3), are whole numbers on the sweep about (1, 1, 1), whose size is that root. Checked in whole numbers
-and by quadrature (`plans/pair-three-parties.md`); each piece is classical, the reading the series'.
+a square root (§3), are whole numbers on the sweep about (1, 1, 1), whose size is that root. The turns of three parties
+are the directions of four: quadruples compose, so four parties compose with one another as two do, and still the
+handover does not keep their weight. For n parties the two that land together carry weights as t^(n − 2) to 1, and only
+at two is that 1 to 1. Of two, three and four parties, two alone have both a composition and a handover that leaves the
+stage as it was. Checked in whole numbers and by quadrature (`plans/pair-three-parties.md`); each piece is classical
+(that an evenly drawn turn composed with itself has an even share about its direction: Rains 2003), the reading the
+series'; the 0.55730 bits were searched for and not found stated.
 
 **The Cauchy as a number system.** On shares the cycle is arithmetic (R1649). Writing a share as w = (1 + is)/(1 − is),
 eight cycles read a byte, w ↦ ±w²⁵⁶; adding two shares by tangent addition adds their positions mod 1 with carries; w ↦
@@ -2678,7 +2690,7 @@ reportbase/calendar
 - de Moivre, A. (1733). *Approximatio ad summam terminorum binomii (a + b)ⁿ in seriem expansi.* London.
 - Dirichlet, P. G. L. (1839). Recherches sur diverses applications de l'analyse infinitésimale à la théorie des
   nombres. *Journal für die reine und angewandte Mathematik* 19, 324–369.
-- Eisenstein, G. (1845). Application de l'algèbre à l'arithmétique transcendante. *Journal für die reine und
+- Eisenstein, G. (1845). Applications de l'algèbre à l'arithmétique transcendante. *Journal für die reine und
   angewandte Mathematik* 29, 177–184.
 - Ellis, G. F. R. and Baldwin, J. E. (1984). On the expected anisotropy of radio source counts. *Monthly Notices of the
   Royal Astronomical Society* 206, 377.
@@ -2694,7 +2706,7 @@ reportbase/calendar
 - Gauss, C. F. (1828). Disquisitiones generales circa superficies curvas. *Commentationes Societatis Regiae Scientiarum
   Gottingensis Recentiores* 6, 99–146.
 - Gauss, C. F. (1832). Theoria residuorum biquadraticorum, commentatio secunda. *Commentationes Societatis Regiae
-  Scientiarum Gottingensis Recentiores* 7.
+  Scientiarum Gottingensis Recentiores* 7, 89–148.
 - Gibbs, J. W. (1899). Fourier's series. *Nature* 59, 606.
 - Gibson, J. J. (1979). *The Ecological Approach to Visual Perception.* Houghton Mifflin.
 - Gill, R. D. (2023). Optimal statistical analyses of Bell experiments. *Entropy*; arXiv:2209.00702.
@@ -2707,6 +2719,8 @@ reportbase/calendar
 - Haar, A. (1933). Der Massbegriff in der Theorie der kontinuierlichen Gruppen. *Annals of Mathematics* 34, 147–169.
 - Hall, R. R. (1970). A note on Farey series. *Journal of the London Mathematical Society* (2) 2, 139–148.
 - Hammer, S. (1945). Estimating ore masses in gravity prospecting. *Geophysics* 10(1), 50–62.
+- Hardy, G. H. (1915). On the expression of a number as the sum of two squares. *Quarterly Journal of Mathematics* 46,
+  263–283.
 - Hecke, E. (1918, 1920). Eine neue Art von Zetafunktionen und ihre Beziehungen zur Verteilung der Primzahlen.
   *Mathematische Zeitschrift* 1, 357–376; 6, 11–51.
 - Hooley, C. (1967). On Artin's conjecture. *Journal für die reine und angewandte Mathematik* 225, 209–220.
@@ -2718,6 +2732,8 @@ reportbase/calendar
 - IAU (2015). Resolution B2, on recommended zero points for the absolute and apparent bolometric magnitude scales
   (the parsec as 648000/π au). XXIXth General Assembly, Honolulu.
 - Iwasawa, K. (1949). On some types of topological groups. *Annals of Mathematics* 50(3), 507–558.
+- Jacobi, C. G. J. (1828). Note sur la décomposition d'un nombre donné en quatre quarrés. *Journal für die reine und
+  angewandte Mathematik* 3, 191.
 - Jain, R. and Chlamtac, I. (1985). The P² algorithm for dynamic calculation of quantiles and histograms without storing
   observations. *Communications of the ACM* 28(10), 1076–1085.
 - Jaynes, E. T. (1963). Information theory and statistical mechanics. In K. W. Ford (ed.), *Statistical Physics*
@@ -2726,16 +2742,18 @@ reportbase/calendar
 - Jaynes, E. T. (1973). The well-posed problem. *Foundations of Physics* 3, 477–492.
 - Kakutani, S. (1944). Two-dimensional Brownian motion and harmonic functions. *Proceedings of the Imperial Academy
   (Tokyo)* 20(10), 706–714.
+- Kargaev, P. and Zhigljavsky, A. (1997). Asymptotic distribution of the distance function to the Farey points.
+  *Journal of Number Theory* 65, 130–149. (The title from memory.)
 - Klein, F. (1871). Über die sogenannte Nicht-Euklidische Geometrie. *Mathematische Annalen* 4, 573–625.
 - Klein, F. (1872). *Vergleichende Betrachtungen über neuere geometrische Forschungen.* Erlangen.
 - Lambert, J. H. (1772). *Anmerkungen und Zusätze zur Entwerfung der Land- und Himmelscharten.* In *Beyträge zum
   Gebrauche der Mathematik*, Theil III. Berlin.
 - Lagrange, J. L. (1770). Démonstration d'un théorème d'arithmétique. *Nouveaux Mémoires de l'Académie Royale des
-  Sciences et Belles-Lettres de Berlin*, 123–133.
+  Sciences et Belles-Lettres de Berlin*, année 1770 (printed 1772), 123–133.
 - Laguerre, E. (1853). Note sur la théorie des foyers. *Nouvelles annales de mathématiques* 12, 57–66.
 - Lee, D. N. (1976). A theory of visual control of braking based on information about time-to-collision. *Perception*
   5, 437–459.
-- Legendre, A.-M. (1798). *Essai sur la théorie des nombres.* Paris: Duprat.
+- Legendre, A.-M. (1798). *Essai sur la théorie des nombres.* Paris: Duprat, an VI (1797–98).
 - Lehmer, D. H. (1933). A note on trigonometric algebraic numbers. *American Mathematical Monthly* 40(3), 165–166.
 - Leibniz, G. W., and Clarke, S. (1717). *A Collection of Papers … Relating to the Principles of Natural Philosophy and
   Religion.* London.
@@ -2759,6 +2777,8 @@ reportbase/calendar
   systems. *The Astronomical Journal* 118, 2532–2541.
 - Qian, T. and Wang, Y.-B. (2011). Adaptive Fourier series, a variation of greedy algorithm. *Advances in
   Computational Mathematics* 34, 279–293.
+- Rains, E. M. (2003). Images of eigenvalue distributions under power maps. *Probability Theory and Related Fields*
+  125, 522–538.
 - Rieger, D., Günzler, S. et al. (2023). Fano interference in microwave resonator measurements. Data: Zenodo
   10.5281/zenodo.7767046.
 - Rodrigues, O. (1840). Des lois géométriques qui régissent les déplacements d'un système solide dans l'espace. *Journal
@@ -2776,7 +2796,7 @@ reportbase/calendar
 - Staudt, K. G. C. von (1847). *Geometrie der Lage.* Nürnberg: Bauer und Raspe.
 - Stolfi, J. (1991). *Oriented Projective Geometry: A Framework for Geometric Computations.* Academic Press.
 - Størmer, C. (1897). Sur l'application de la théorie des nombres entiers complexes à la solution en nombres rationnels
-  de l'équation c₁ arctg x₁ + … + cₙ arctg xₙ = kπ/4. *Archiv for Mathematik og Naturvidenskab* 19(3).
+  de l'équation c₁ arctg x₁ + … + cₙ arctg xₙ = kπ/4. *Archiv for Mathematik og Naturvidenskab* 19(3), 1–95.
 - Stray, B., Lamb, A., Kaushik, A., Vovrosh, J., Rodgers, A., Winch, J., Hayati, F., Boddice, D., Stabrawa, A.,
   Niggebaum, A., Langlois, M., Lien, Y.-H., Lellouch, S., Roshanmanesh, S., Ridley, K., de Villiers, G., Brown, G.,
   Cross, T., Tuckwell, G., Faramarzi, A., Metje, N., Bongs, K. and Holynski, M. (2022). Quantum sensing for gravity
@@ -2793,8 +2813,6 @@ reportbase/calendar
   56(3), 385–458.
 - Trotter, H. F. (1959). On the product of semi-groups of operators. *Proceedings of the American Mathematical Society*
   10, 545–551.
-- Wantzel, P. L. (1837). Recherches sur les moyens de reconnaître si un problème de géométrie peut se résoudre avec la
-  règle et le compas. *Journal de Mathématiques Pures et Appliquées* 2, 366–372.
 - Uieda, L., Barbosa, V. C. F. and Braitenberg, C. (2016). Tesseroids: forward-modeling gravitational fields in
   spherical coordinates. *Geophysics* 81(5), F41–F48.
 - Ulam, S. M. and von Neumann, J. (1947). On combination of stochastic and deterministic processes (abstract).
