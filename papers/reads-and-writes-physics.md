@@ -20,6 +20,11 @@ abstract, §1.3, §2, §6.4's table, §13); the DHV reconciles discrete, scaled 
 by V = H, its scale by definition where the SHV builds scale from several reads (the abstract, §13); the stage has one
 geometry and each play its own (the abstract, §13).*
 
+*Since R1701–R1702 (20 December 2026; Tom: "update the papers and essays"): nothing picks a point; a thing faces, and
+the read's finite capacity forces the selected point, "the thumb" a metaphor for what it forces (§2's read); the
+capacity, the thumb and the map come as one package, none first, K no longer set after the thumb (§13). No number
+changes.*
+
 *Since R1530: Reads and Writes' classical physics moved here and folded into its sections (R1531, R1532: light §6.1 and
 §6.5, gravity §6.4, cases in data §4.4, §4.5, §5.2, §8.6); a Regge hinge in half-slopes, two and three dimensions
 (§5.4; R1533, R1534); the Bell correlation's shape on hand-turned scans (§8.4; R1535); the read as the
@@ -333,8 +338,9 @@ where the vantages part, is the paper's finding: the seams between the two vanta
 
 What follows is *Reads and Writes*'s, stated only as far as this paper needs it.
 
-**The read.** A read is taken from one standpoint, *home*. A read has a pivot and a picked point, nothing more (R1633): the gap between
-them is the thumb, the read's one 1; it picks no H (a picked H would imply a missing V) and holds no V. A reading is a direction met from home, [h : v], h and v each a share of the
+**The read.** A read is taken from one standpoint, *home*. A read has a pivot and a picked point, nothing more (R1633), the point selected by
+the read's finite capacity, nothing picking it (R1701): the gap between
+them is the thumb, the read's one 1, a metaphor for what the capacity forces; it picks no H (a picked H would imply a missing V) and holds no V. A reading is a direction met from home, [h : v], h and v each a share of the
 thumb between 0 and 1, charted as the ratio v/h. Neither share can pass 1, so every relation turns over at one point,
 v = h, the *corner*, the one reading the reciprocal x ↦ 1/x leaves where it is. At one end is *home*, v/h = 0; at the
 other the *horizon*, [0 : 1], reached by no reading. V, the other party's breadth, never enters a read: every reading is
@@ -2731,7 +2737,7 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 
 Under the three kinds lies one axis (R1658), and it is what is new in the series (R1666), a framing not found in the
 searches made (§13.4), not a number: the SHV is the K relation space, the DHV the N relation space (here N is a count of things, not the
-kind N above). A read is fixed by K alone, set after the thumb, with how tightly its slots are
+kind N above). A read is fixed by K alone, K one package with the thumb and the map (R1702), with how tightly its slots are
 packed about the corner, a layout free to every thing (R1661, R1663, R1669): its slots, their edges, its reach and its bit, at a cost that does not grow with
 what lies out there; it has the median, the corner, ratios and the bit, and no total, mean, scale or place. The DHV
 needs the whole, counted or, where N is endless, declared (V = H, with π): it has the mean, scale, places and mass.
