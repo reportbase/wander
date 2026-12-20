@@ -11375,6 +11375,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   says which ways of standing there are, the triangle all of them at once, and "more of a is less of b and c" compares
   two places in it. The bullet before it is to be read so. Noted: §1 of *Reads and Writes* words the same comparison as
   a gain, a loss and a trade. Asked of Tom whether to rule and reword.
+- **Sweep and relation space** (20 Dec 2026; Tom: "You can't index into a relation space for example. So a sweep and a
+  relation space are the same. Should we drop sweep.?"; the prime-stage note §8). The note counts the uses (54 in
+  *Reads and Writes*, 34 of them in Part I; 68 in CLAUDE.md; 54 pages) and says what each would become: the relation
+  space, a read (R1664), the pair about a direction; the open sweep against the sweep between two picked points (R1670)
+  has no word ready. Ours: drop it from new writing and the paper's body, keep it where quoted and in names. Asked of
+  Tom.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
