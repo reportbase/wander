@@ -10777,6 +10777,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   A prime asks only pointers followed; a place put in writes them. Rings whose joins point at the next ring hold n as
   held pointers, last digit first. That following is the read's part and a pointer written the write's is the note's
   reading, not shown. Checks in scratch, not committed; no run (R1698).
+- **What the pointer points at** (20 Dec 2026; Tom: "looking for meaning in the dereferenced pointer is meaningless.").
+  No ruling. The prime-stage note §8 gains a bullet: nothing said of the ring can turn on what a place points at, so no
+  meaning found there is the ring's, R1699 turned round (the paint says nothing of the stage); classically
+  structuralism (Benacerraf 1965, from a page citing it). Two cautions kept: what is pointed at has its meaning in its
+  own play (R1636), and a paint laid by a rule tells of the ring through the rule. The number of a ring is not in the
+  ring, a count writes it; larger and smaller are had with the join forgotten, a prime with the join kept. No check
+  run; no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
