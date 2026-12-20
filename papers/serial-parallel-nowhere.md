@@ -11598,6 +11598,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   "heat", nearly all the map's, beside a few physical ones, with "density" already there 16 times. Offered and taken
   ("yes,"): the map's word is "density", an amount of it "weight"; the paper reworded in 112 lines, R1726 in the
   R-list, a line in CLAUDE.md.
+- **Closed and open, by the lengths** (20 Dec 2026; Tom: "closed / relation A = 10. relation B = 20. ellipse / relation
+  A = 10. relation B = 10. circle / open / relation A = 10. relation B = A. DHV / relation A = Pivot. relation B =
+  thumb SHV"; `plans/stage-at-a-prime.md` §8). A working note, not a ruling. Closed is both lengths known (ellipse,
+  circle); open is a length missing (the double vantage declares B = A, the single vantage is given no B), which is
+  R1580's line. The relations are the same in all four (on the ellipse b/a = tan t whatever A and B). Noted: the double
+  vantage's figure is still closed by a total (R1711), and in the single vantage the pivot is a point and the thumb is
+  A (R1633, R1724). No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

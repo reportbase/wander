@@ -979,6 +979,27 @@ found from inside by composing until home returns. Counted in scratch on the 348
   four clauses are four rulings in one sentence; what the sentence adds is their order, the map first, the place of
   balance on it, the capacity laid from that place, the paint last and not held. Classical piece by piece (the
   half-Cauchy on the chord; the quantile quantizer for equal slots); no new number (R1698); nothing run.
+- **Closed and open, by the lengths.** Tom, as a table (his lines joined by strokes): "closed / relation A = 10.
+  relation B = 20. ellipse / relation A = 10. relation B = 10. circle / open / relation A = 10. relation B = A. DHV /
+  relation A = Pivot. relation B = thumb SHV". His first version had the double vantage under closed and moved it. Set
+  against what is recorded (a reading, ours, not ruled). The grouping is by what is known of the two lengths, and it is
+  the recorded line between a shape that declares nothing and a vantage that rests on a declaration: "only a completed
+  shape held whole, V and H known, declares nothing" (R1580). Closed: A and B both known, an ellipse where they differ
+  and a circle where they are equal. Open: a length is missing. In the double vantage A is had and B is declared equal
+  to it, never measured (R1613), so its amounts are off by B*/A until a bridge. In the single vantage neither is sized
+  (R1681). The relations are the same in all four lines: a and b are each length in its own unit, and on the ellipse x
+  = A cos t, y = B sin t the share b/a is tan t whatever A and B are, so the ellipse, the circle and the double
+  vantage's circle are one relation space with one nexus (R1614: an ellipse is the circle in other units); the 10 and
+  the 20 enter only where amounts are wanted. Two things to keep straight. First, "open" has a second sense in the
+  record: the double vantage's figure is closed, a circle with a total and π, closed from outside (R1711); what is open
+  in it is what is known of B. The single vantage is open in both senses, no figure and no total, its K places a ring
+  closed from inside by the join (R1704). Second, the single vantage's line. As recorded the pivot is a point and
+  belongs to neither relation; the thumb is the gap from the pivot to the picked point, named A as a length (R1633,
+  R1724), and no B is given. So in the table's terms the two open lines differ in one thing only: A is the thumb in
+  both, and the double vantage declares B = A where the single vantage declares no B and takes its thumb for the median
+  (R1580, R1631: the thumb and B = A are one declaration, carried and then made for the whole). The ladder is then both
+  lengths known, one had and the other declared, one had and the other not given. Classical; nothing run; no new number
+  (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
