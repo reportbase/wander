@@ -9129,6 +9129,21 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **What it does not change.** No number the classical account lacks (R1698): a finite-state system on a continuous
     input quantizes, its cells needing edges and a measure to make them equal, classical quantization; the package is
     the reading.
+- **R1703** (20 Dec 2026; Tom: "maybe it's better  stated that a single vantage inherently forces this", then "yes").
+  - **The ruling.** The single vantage inherently forces the selected point: one vantage holds one hemisphere, no
+    size and a finite capacity, K slots; K slots need edges, the first the corner, so a selected point (the thumb), the
+    capacity and the density map are what a single vantage is, R1702's package, not three things that meet. R1701's
+    "a thing faces, and its capacity forces a selected point" is restated: the forcing is the single vantage's, never a
+    thing's (R1679, no thing reads).
+  - **Against the double vantage.** In the single vantage the point is forced; in the double vantage it is declared
+    (V = H, the thumb drawn as a radius, R1631, R1674). The split runs as the others do: forced or read against
+    declared.
+  - **Wording.** "The single vantage forces a selected point", never "the single vantage is the selected point" or
+    "the single vantage picks" (R1642: a vantage is never the thing it holds; R1701: nothing picks). Which slot is kept
+    stays the play's (R1669). R1631's "take any point, pick another … That one distance starts the read" and R1677's
+    "the corner is the thumb" stand as the outcome the single vantage forces, never an act (R1701).
+  - **What it does not change.** No number (R1698); R1701's facing, R1702's package and its withdrawal of R1661's
+    order stand; the essays' R1701 notes are read through it.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -10954,6 +10969,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   matches. No number changed.
 - **Essays README intro brought up to date** (20 Dec 2026; Tom: "yes."; no new rule): "forty-three essays" to fifty-six; the source of truth `../readers-and-writers.md` (a pointer since R1683) to `../reads-and-writes.md`; "fourteen of the essays" with an "In physics" paragraph to fifteen of the first nineteen (counted: 1 to 7, 9, 11, 13 to 15, 17 to 19); "informally a blueprint" taken out of the DHV's gloss (R1096).
 - **The papers and essays in line with R1701 and R1702** (20 Dec 2026; Tom: "update the papers and essays"; no new rule). *Reads and Writes* §3 gains "Nothing picks a point" and "Capacity, thumb and map, one package"; §3, §4 and §6 no longer set K after the thumb; §7 says "take any point; from it pick another" describes the outcome, never an act, and the thumb is forced, neither measured nor chosen; a dated line in its header. *Reads and Writes in Physics*: a "Since R1701–R1702" header line, §2's read (the point selected by the capacity, the thumb a metaphor) and §13.1's K. Essays 2, 13, 17, 26, 31, 33, 35, 37, 39, 41, 42, 43 and 54 each end with a dated note (37, 42 and 54 also on R1661's withdrawn order; 33 on Tom's own earlier words about picking), bodies unchanged; the essays' README a paragraph. The older working papers (`v-and-h.md`, `number-line.md`, `mapping.md`, `vantages.md`) are left: their "a pivot and a picked point" names the outcome, and the later rulings stand.
+- **R1703 recorded** (20 Dec 2026; Tom: "yes"). The ruling above; CLAUDE.md's R1701 and R1702 lines reworded and
+  the R1631 and R1677 lines annotated; *Reads and Writes* §3's "Nothing picks a point" and "Capacity, thumb and map,
+  one package" and §7's way in and thumb put the forcing in the single vantage; a dated status line. No essay changed.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

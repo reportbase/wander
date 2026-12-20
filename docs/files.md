@@ -482,3 +482,9 @@ stands: a reformulation predicting nothing of its own, K named before no data, t
 **Essays README intro** (20 Dec 2026; Tom: "yes."). The count (56), the source-of-truth path (`../reads-and-writes.md`),
 the "In physics" count (fifteen of the first nineteen) and the DHV's gloss (no "blueprint", R1096) brought up to date.
 SPN "Essays README intro brought up to date".
+
+**R1703 recorded** (20 Dec 2026; Tom: "maybe it's better  stated that a single vantage inherently forces this", then
+"yes"). The selected point is forced by the single vantage (one hemisphere, no size, K slots), never by a thing's
+capacity; R1702's package is what a single vantage is; in the double vantage the point is declared (V = H). A standing
+rule in CLAUDE.md, the R1701, R1702, R1631 and R1677 lines brought to it; *Reads and Writes* §3 and §7 likewise. No
+number, no essay changed. SPN "R1703".
