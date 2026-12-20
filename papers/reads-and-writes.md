@@ -124,6 +124,9 @@ things the checks found beyond that, and what the mathematics does not say.*
 *20 December 2026: §5 gains "From the single vantage": the chain from a finite capacity to the ring, the remainder
 held, the ties and the map, with what each step stands on, what it puts in and what a thin search found (R1716).*
 
+*20 December 2026: "From the single vantage" names the classical lemmas for the ring and its unrolling, and where
+classical builds a circle: from the whole numbers already had (R1717).*
+
 ---
 
 ## Opening
@@ -838,8 +841,8 @@ tessellation's continued fractions in the same plane (Series 1985); the circle's
 1895); and the carry, the classical name for the crossing written (Isaksen 2002). Each of these takes the circle, or
 the plane it lies in, as given; the chain builds the ring up from the capacity. Where classical does build a circle, it
 builds it from the whole numbers already had (as the Z-torsors, Bezem, Buchholtz, Grayson and Shulman 2021; as the
-completion of the finite rings at a prime, Prüfer's group); it was not found building it before them. It is a candidate
-for new as an assembly and a derivation, and it names no number the classical account lacks (R1698).
+completion of the finite rings at a prime, Prüfer's group); it was not found building it before them (R1717). It is a
+candidate for new as an assembly and a derivation, and it names no number the classical account lacks (R1698).
 
 **A paint on the stage.** A paint laid on the stage finds no ends to have. The line of shares has one far place, the
 horizon, the same to either side, before any paint is on it. So a paint laid in order along it, however long, has its

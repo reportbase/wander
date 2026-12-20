@@ -9403,6 +9403,25 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     always a conjecture; cite the classical piece for each fact (R1650).
   - **What it does not rule.** That the times round must be written (R1704's conjecture stays one); what a write is
     (R1706, R1713); that the assembly is new, which a deeper search could undo; any value of K. No new number (R1698).
+- **R1717** (20 Dec 2026; Tom: "Classical takes the circle as a given, we build it up."; after the deeper search, "Add
+  the refinement"). Where classical builds a circle; refines R1716.
+  - **The ruling.** Classical takes the circle as given or builds it from the whole numbers already had; it was not
+    found building it before them. The chain (R1716) builds the ring from the capacity, before the whole numbers.
+  - **What was found** (the log's "Searched deeper: where classical builds a circle"). The circle given: McCullagh's
+    half-plane, Series's plane, Poincaré's circle, Licata and Shulman's type with one point and one loop, the whole
+    numbers defined there beforehand (read in the paper). The circle built from the whole numbers: as the Z-torsors
+    (Bezem, Buchholtz, Grayson and Shulman 2021, from a summary); as the completion of the finite rings at a prime
+    joined one inside the next (Prüfer's group). The chain's steps two to four are classical lemmas: a cyclic order on
+    a finite set is a permutation with a single cycle (Huntington 1916, 1924), and unrolled along a line it is Z × K,
+    its universal cover, the whole numbers given to unroll with.
+  - **Wording.** Say "classical takes the circle as given or builds it from the whole numbers already had", never that
+    classical does not or cannot build a circle. "Not found building it before them" is a search's result (some thirty
+    web searches, two papers read, no book), never a theorem. Cite the two lemmas wherever the ring from a finite set
+    or its unrolling is stated (R1650).
+  - **What it narrows.** R1716's candidate is the order (the capacity first, the whole numbers as what the unrolling
+    records) and the Cauchy in the same chain; the ring and its unrolling are not ours.
+  - **What it does not rule.** That no classical build of a circle before the whole numbers exists; that the order is
+    new, which a deeper search could undo; what a write is (R1706, R1713). No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11231,6 +11250,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the profinite numbers (Pin 2009); Spitzer's law (1958) for windings. What is left not found is the order, capacity
   first, and the Cauchy in the same chain. *Reads and Writes* §5's paragraph names the two classical lemmas and the
   builds; R1716's entry is not changed.
+- **R1717 recorded** (20 Dec 2026; Tom: "Add the refinement"). Classical takes the circle as given or builds it from
+  the whole numbers already had; it was not found building it before them, a search's result. The ring from a finite
+  set and its unrolling are classical lemmas, so R1716's candidate is the order and the Cauchy in the same chain.
+  CLAUDE.md's R1716 line is extended; *Reads and Writes* §5's sentence is tagged. No check run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
