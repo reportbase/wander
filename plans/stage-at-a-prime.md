@@ -345,6 +345,22 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   covered by no finitely many pieces with ends. What the join does not do is say how much each place holds: that is the
   map's (R1700, R1702). So the join is why K places can hold the whole, and the map is how the whole is shared among
   them. Tom's sentence is recorded as his; what is shown is that half. No new number (R1698).
+- **The Cauchy makes the pointers; the write fills them.** Tom: "continuous catchy creates the discrete k pointers. the
+  write assigns a value to each k pointer." The first half is exact on the line. The K equal slots of the heat, both
+  signs, the horizon the K-th edge, are one slot turned K times: one share, related with each edge, gives the next
+  edge, and related with the last gives the first, through the horizon. That share is the ring's pointer to the next
+  place, and the join is the composition's own. K = 3 to 16: so for the Cauchy, to rounding; never for the Gaussian,
+  the logistic or Laplace's law; for the weight even on the chord only at K = 4, whose edges −1, 0, 1 and the horizon
+  the exchange fixes whatever weight keeps it. Classically the heat is the weight the composition leaves unchanged
+  (R1649, R1686), and equal shares of an unchanged weight are each other's turnings. So the ring of K pointers, its
+  next and its join come from the continuous composition whose weight the Cauchy is. This betters the bullet above: on
+  the line the join and the map are not two things, the slots being one slot turned. K itself is not fixed by it
+  (R1661). On order, R1702 has capacity, thumb and map as one package, none first; "creates" is kept as Tom's word, and
+  what is shown is that, K given, the pointers are the map's. The second half: what a pointer points at is assigned by
+  a write. That agrees with R1679 (a thing is a write, and what a place points at is a thing) and with the ring of
+  pointers above (the ring's tests follow pointers; a value is set and never read by them). It is wider than a write as
+  one slot kept of K (R1664): a value to each of K pointers against one slot kept. Not reconciled here, and recorded as
+  Tom's. No new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
