@@ -69,6 +69,11 @@ remainders, the slots a circle, the count at a prime a count and no capacity (To
 browse n, k at a time. the reader has no concept of n."; "and k is presented as a circle, with the first item
 connecting to the last item").*
 
+*20 December 2026: "The same heat at a prime" gains the seam: the circle closed from inside by the join of last to
+first, the bit a cycle keeps as its handover crossing it, and numbers as a paint on the circle (Tom: "the fact the
+first and last items connects the circle from the inside with out knowing N"; "numbers are not even needed, it would
+work with fruit. numbers and fruit are the paint.").*
+
 ---
 
 ## Opening
@@ -525,15 +530,21 @@ an even paint there, as their prime shares are on the line (Dirichlet 1837; Heck
 paint's lean falls away is the open question about the primes, and it is the paint's, never the stage's (R1699). A
 prime is a K. The whole numbers are browsed K at a time by their remainders: K equal slots, fixed from K alone however
 far the numbers go, and a circle, the first slot joined to the last, on which slots are added and multiplied with no
-count of how many times round (Gauss 1801); that count is what the next act browses, a digit an act. A browse of K is
-its primes' browses, side by side and one after another, in one way, and the stage at p is the browse p at a time
-carried on without end, where no whole number is far. The shares at p are a circle too, of p + 1 or p − 1, a count of
-everything there and no capacity. The edges of K slots, which cost φ(K) on the line, are remainders at p exactly when
-2K divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes below five million), the primes
-falling evenly in φ(K) of a browse's K slots: what a capacity costs on the line is how rare the primes are at which its
-edges are remainders, and K = 2 is free on the line and at every odd prime. So for the odd primes below 200 and by
-exact count (`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and nothing read is shown at a
-prime (R1692); what is shown is the heat's form where size is a prime's.
+count of how many times round (Gauss 1801); that count is what the next act browses, a digit an act. The join of last
+to first is known from inside and takes no N: a step across it is one whole turn, and N is those crossings, counted. On
+the line the seam is the horizon: the handover of a share crosses it exactly when the share is past the corner, so the
+bit a cycle keeps is whether its handover crossed the seam, and for any K a share's slot is how many times its K steps
+pass the horizon or home (the slot by signs of R1697 and R1700). None of this needs numbers: a ring of K places holding
+fruit closes the same way, and the numbers are a paint on the circle as the fruit would be. A browse of K is its
+primes' browses, side by side and one after another, in one way (a ring of six places is a ring of two and a ring of
+three turned together, so which K split is the circles' own), and the stage at p is the browse p at a time carried on
+without end, where no whole number is far. The shares at p are a circle too, of p + 1 or p − 1, its size found from
+inside by composing until home returns. The edges of K slots, which cost φ(K) on the line, are remainders at p exactly
+when 2K divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes below five million), the
+primes falling evenly in φ(K) of a browse's K slots: what a capacity costs on the line is how rare the primes are at
+which its edges are remainders, and K = 2 is free on the line and at every odd prime. So for the odd primes below 200
+and by exact count (`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and nothing read is shown
+at a prime (R1692); what is shown is the heat's form where size is a prime's.
 
 **Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703): one
 vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's. The facing
