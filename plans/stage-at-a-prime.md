@@ -838,6 +838,18 @@ found from inside by composing until home returns. Counted in scratch on the 348
   balance line and a balance point in the triangle). Ours: use "balance point" where the relation space is stated, Part
   I, as a, b and c are used there, with the one guarding sentence; keep "corner" where it is drawn, Part II and the
   pages, as h and v are kept. Not ruled.
+- **Nexus or apex.** Tom: "How about nexus or apex" Looked up. "Apex" is already in 34 files here, and for the other
+  end: the wedge's apex is home, where one stands ("Stand at the apex and look down the triple corner", `wedge.html`),
+  visual solid angles have "a common apex at the point of observation", and the solar apex is a direction of motion. In
+  the triangle of three an apex is a vertex, all a. As "the top" it is true only of the weight in one chart: on the
+  chord the weight is 2 at a = b and 1 at the ends, on the triangle 3√3 at a = b = c and 1 at the poles, but in shares
+  the heat is greatest at home; and a top needs a weight, where the place meant needs none (R1718). "Nexus" is in no
+  file. It carries no geometry, no weight and no statistic, so neither the mean nor the beam's loads come with it; it
+  says a meeting place, and this place is where near and far meet, the one edge of a read at K = 2, where the
+  exchange's two sides meet, and with three where the pairs' lines meet. It does not say a = b, so it would be defined,
+  as "corner" was. One thing sits near it: the join is also a place of connecting (the last pointer to the first,
+  R1704), at the other side of the ring from this place, and the two must not be run together. Ours: of the three
+  offered, nexus; then balance point; not apex. Not ruled.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
