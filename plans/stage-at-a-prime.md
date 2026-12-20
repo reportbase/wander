@@ -311,17 +311,18 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   it, not shown; no new number (R1698).
 - **What the pointer points at.** Tom: "looking for meaning in the dereferenced pointer is meaningless." Of the ring
   this is exact. Nothing said of the ring (a prime, a turning, a wrapping, the join) can turn on what a place points
-  at, the test above never looking; so no meaning found by looking there is the ring's. It is R1699 turned round: the
-  stage says nothing of the paint, and the paint says nothing of the stage. Classically structuralism: a mathematical
-  object has no properties of its own, only its place in a structure, 1 being wholly what follows 0 (Benacerraf 1965,
-  as a page on structuralism has it). Two cautions. What is pointed at keeps its meaning in its own play (R1636); it is
-  meaningless only as a statement about the ring. And a paint laid by a rule does tell of the ring, through the rule:
-  two numbers in one slot of a browse differ by a multiple of K. That is the rule's, the play's, and takes the numbers
-  as numbers. The number of a ring is not in the ring either: a ring of pointers holds no length, and "seven" is what a
-  count from a held pointer writes down about one. So the primes as numbers in order of size are records about rings.
-  Larger and smaller are had with the join forgotten, one collection of places laid along another; a prime is had only
-  with the join kept. The open questions ask of a thing defined with the join kept where it falls in an order had with
-  the join forgotten. This note's reading; classically, multiplying against adding; no new number (R1698).
+  at, the test above never looking; so no meaning found by looking there is the ring's. It is R1699 turned round, and
+  since Tom's "yes" a ruling (R1705): the stage says nothing of the paint, and the paint says nothing of the stage.
+  Classically structuralism: a mathematical object has no properties of its own, only its place in a structure, 1 being
+  wholly what follows 0 (Benacerraf 1965, as a page on structuralism has it). Two cautions. What is pointed at keeps
+  its meaning in its own play (R1636); it is meaningless only as a statement about the ring. And a paint laid by a rule
+  does tell of the ring, through the rule: two numbers in one slot of a browse differ by a multiple of K. That is the
+  rule's, the play's, and takes the numbers as numbers. The number of a ring is not in the ring either: a ring of
+  pointers holds no length, and "seven" is what a count from a held pointer writes down about one. So the primes as
+  numbers in order of size are records about rings. Larger and smaller are had with the join forgotten, one collection
+  of places laid along another; a prime is had only with the join kept. The open questions ask of a thing defined with
+  the join kept where it falls in an order had with the join forgotten. This note's reading; classically, multiplying
+  against adding; no new number (R1698).
 - **Fruit, vegetables and numbers together.** Tom: "the pointers could point to fruit vegetables and numbers together."
   They can: the places of one ring pointing at fruit, vegetables, numbers, nothing and other rings, mixed, the test of
   a prime is right as before (897 rings of 2 to 300 places). So what is pointed at need not be of one kind, and what a
@@ -332,6 +333,18 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   be asked of a mixed ring at all, an apple, a carrot and 7 having no order among them; it is asked only where every
   place points at a number, and then it is asked of the numbers. The first two kinds are all the ring has. No new
   number (R1698).
+- **The pointer is the discrete thing.** Tom: "the discrete thing is the pointer, and the fact that first and last
+  pointer are connected is how discreet connects to continuous." The capacity is the ring of K pointers; what a pointer
+  points at may be a stretch of something continuous, a slot of the sweep. What the join does there, shown. K pieces
+  with ends on the line leave some of the heat unheld however far out the ends are put (10³ to 10¹², never none);
+  joined, the last piece's far end and the first's are one place, the horizon, and nothing is left out (R1630). Turn K
+  equal slots by any share and one slot lies across the horizon, in two pieces without end: taken as one place it holds
+  1/K as every other does (1,800 turnings, K = 2 to 64), and its two pieces apart are not alike, differing by up to
+  0.495 of the whole. And a ring of K pointers lies in the line's circle as its K-fold points, join on join (K = 2 to
+  40). Classically, the line with one point added is a circle, which finitely many pieces cover, and the open line is
+  covered by no finitely many pieces with ends. What the join does not do is say how much each place holds: that is the
+  map's (R1700, R1702). So the join is why K places can hold the whole, and the map is how the whole is shared among
+  them. Tom's sentence is recorded as his; what is shown is that half. No new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
