@@ -861,6 +861,22 @@ found from inside by composing until home returns. Counted in scratch on the 348
   shares (finest at home) and not in the angle's chart (flat); the place meant needs no weight (R1718). In its favour:
   5 uses in the paper and 7 in CLAUDE.md, so the other jobs could be reworded (the near slot; sharp or spread; pivots).
   Ours, of the four offered: nexus, balance point, focus, not apex. Recorded since (R1722).
+- **The relation space and the cycle.** Tom: "Seems like the relation space is all you need to assemble the read write
+  cycle." Set against what is recorded (a reading, ours, not ruled). What the relation space has with nothing added:
+  two ends, which are a bit's two values (R1647); the nexus, the one place the exchange leaves unmoved, which is the
+  single edge of a read at K = 2, so that read is which side of the nexus, the sign of a − b, and half the weight lies
+  each side for every weight the exchange keeps (R1718); and no size, so no N. A bit kept has two ends and every way
+  they stand, which is a relation space again, the next read (R1645). So one turn of the cycle at K = 2 (a read, a bit,
+  the next read) is stated in the relation space's own terms. What is added for the cycle to repeat on the same stage:
+  how relations compose. The handover lays the kept half over the whole by a share composed with itself, s ⊕ s, and
+  only under the Cauchy are the later bits fair and independent (CBU; R1702, R1686); R1692 counts "composed by the
+  turn" in what a relation space is, R1719 keeps linear recombination as the one thing put in, and which of the two is
+  meant decides whether this is "all you need". K past 2 asks nothing more: a write of K slots is a synthesis of log₂ K
+  reads at K = 2 (R1664; BYS). What the relation space does not give: which side is kept, the play's (R1669, R1705);
+  who carries a bit from one cycle to the next (open, R1664); and what a write is, not understood (R1706, R1713), so
+  "assemble" holds of the cycle's frame and not of the write itself. Against R1719: there the forced vantage has a
+  relation space; here the relation space is enough for the frame, and the vantage's other share, a finite capacity, is
+  met at K = 2 by the nexus. No new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
