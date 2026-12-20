@@ -9375,6 +9375,34 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     the wording is the series'.
   - **What it does not rule.** That a write is a landing, or that the choice at a tie is what "written as a choice"
     means (R1647). What a write is stays not understood (R1706, R1713). No new number (R1698).
+- **R1716** (20 Dec 2026; Tom: "That it all falls out of shv feels new"; after the search, "Record the ruling"). The
+  chain from the single vantage.
+  - **The ruling.** The Cauchy and the arithmetic of whole numbers both come out of one premise about a single vantage:
+    a finite capacity, K places, with no size and no N. The order is the reverse of the classical one: the ring comes
+    first, from the capacity, and the whole numbers after, as the record of times round. Tom, as it was recorded:
+    "Classical takes the circle as a given, we build it up." Each nearest classical piece begins from a circle or a
+    plane held whole (McCullagh's half-plane, Series's plane, Poincaré's circle, Licata and Shulman's circle given as
+    one point and one loop); the chain begins from the capacity and gets the ring, closed from inside by the join
+    (R1711).
+  - **The chain, and what each step stands on.** One: a single vantage holds one hemisphere, no size and K places
+    (R1703, R1702; the premise). Two: a finite capacity with no last place must close, a ring (R1704; shown). Three: no
+    N in the ring (R1675, R1706). Four: anything longer wraps, n = qK + r, the ring holding r and not q (shown). Five:
+    q, if had at all, is had as a record (R1704's first conjecture; not shown). Six: a ring rolled along a row lands
+    where it divides, so divisibility, the primes, the common measure and digits (R1712, R1715; shown, in whole
+    numbers). Seven: K equal shares need a map, the cycle repeating making it the Cauchy (R1702, R1686).
+  - **What it puts in.** That what is read is a relation space (R1684); linear recombination (R1686); a row of discrete
+    things; same or different; a mark. Not had from it: N, what does the writing, an amount in a unit, mass.
+  - **What was searched** (the log's "Searched: the Cauchy and arithmetic derived together"). Fifteen web searches and
+    four pages opened; no book or full paper. Not found: the two derived together from one premise, or joined through a
+    vantage or a finite capacity. Nearest, all classical: McCullagh 1996 beside Series 1985 in the half-plane; the
+    Cauchy as a limit law of arithmetic records (Vardi 1993, Kesten 1960, Najnudel and Nikeghbali 2026); Rédei's
+    functions; the circle's loops as the whole numbers (Poincaré 1895; Licata and Shulman 2013); the carry (Isaksen
+    2002).
+  - **Wording.** Say "come out of one premise about the single vantage", naming what is put in, never "from nothing";
+    say "a candidate for new as an assembly and a derivation, on a thin search" (R1619), never a result; step five is
+    always a conjecture; cite the classical piece for each fact (R1650).
+  - **What it does not rule.** That the times round must be written (R1704's conjecture stays one); what a write is
+    (R1706, R1713); that the assembly is new, which a deeper search could undo; any value of K. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11188,6 +11216,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   places; the circle's loops as the whole numbers (Licata and Shulman 2013); the carry as a 2-cocycle (Isaksen 2002). A
   thin search: no book or full paper opened. The candidate stands as an assembly and a derivation (R1619); no new
   number (R1698); no ruling.
+- **R1716 recorded** (20 Dec 2026; Tom: "Record the ruling"). The chain from the single vantage: the Cauchy and the
+  arithmetic of whole numbers both out of one premise, a finite capacity with no N, each step marked premise, shown or
+  conjecture, what it puts in named, and its standing a candidate for new as an assembly on a thin search. *Reads and
+  Writes* §5 gains "From the single vantage" and three references (Isaksen 2002, McCullagh 1996, Series 1985);
+  CLAUDE.md gains the line; the note's two bullets are tagged. No check run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

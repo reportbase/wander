@@ -615,7 +615,7 @@ found from inside by composing until home returns. Counted in scratch on the 348
   commonplace (from memory, not looked up). Whether the Cauchy and arithmetic are derived together from one premise
   about a single vantage was searched next (the bullet below) and not found. By the series' own test (R1598, R1619)
   that leaves it a candidate for new as an assembly and a derivation, on a thin search; it names no number the
-  classical account lacks (R1698). No ruling.
+  classical account lacks (R1698). Ruled since, as a candidate (R1716).
 - **Searched: the two derived together.** Tom, asked whether to search before recording it: "Yes" Fifteen web searches
   and four pages opened (20 Dec 2026). Not found: the Cauchy and the arithmetic of whole numbers derived together from
   one premise, and nothing that joins them through an observer, a vantage, a finite capacity or a ring of K places. The
@@ -642,7 +642,15 @@ found from inside by composing until home returns. Counted in scratch on the 348
   half-plane with the modular group; the line at every prime and at the line together). What the chain has and was not
   found there: the premise, a finite capacity with no N, and the two got from it in one order. Not searched: books, the
   full papers, the constructive and finitist literature beyond one search. So the candidate stands as an assembly and a
-  derivation on a thin search (R1619), with no number the classical account lacks (R1698). No ruling.
+  derivation on a thin search (R1619), with no number the classical account lacks (R1698). Recorded so after the search
+  (R1716).
+- **The circle given, the ring built.** Tom, as R1716 was recorded: "Classical takes the circle as a given, we build it
+  up." It is what the search's nearest pieces share. McCullagh's point stands in a half-plane held whole; Series's
+  geodesics cross a plane already tiled; Poincaré's loops go round a circle that is there; Licata and Shulman's circle
+  is given, as one point and one loop. In each the closed thing comes first and from outside. The chain begins a step
+  earlier, from a capacity of K places with no last place, and the ring is what that must be (the pigeonhole), closed
+  from inside by the join (R1711). What the build still puts in is the capacity itself and what the bullet above lists;
+  it is not from nothing. Folded into R1716.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
