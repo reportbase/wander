@@ -9473,6 +9473,27 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **In the papers.** *Reads and Writes* §5 gains "What the vantage has", "From the single vantage" names what is
     still put in, and §1's "The relation space is what is read" points to it; `plans/assembly-map.md` moves the
     relation space out of "Put in".
+- **R1720** (20 Dec 2026; Tom: "You can't index into a relation space for example. So a sweep and a relation space are
+  the same. Should we drop sweep.?"; to the wording offered, "Drop sweep"). The word "sweep" is dropped; supersedes
+  R1590's "say the sweep"; refines R1643, R1584, R1673, R1684.
+  - **The ruling.** A sweep and a relation space are the same thing, so say "relation space". It is every way its parts
+    stand, given whole and at once, with no index into it: no place in it is looked up, and none is reached before
+    another (R1643, R1596, R1584).
+  - **What each use becomes.** Where "sweep" meant every way the parts stand: the relation space. Where it counted acts
+    ("one sweep, one bit", "a synthesis of log₂ K sweeps", "the next sweep"): a read (R1664, R1660). Where it meant the
+    weight: the heat map or the density map (R1637). Where it was the double vantage's motion: the turn. R1670's two
+    kinds are the relation space open to the horizon and the one between two picked points.
+  - **Where the word stays.** In quoted words, in this record, in CLAUDE.md's earlier lines (which keep their words,
+    the group heading "The sweep, the read and Ω" among them), in the pages' names (`sweep.html`, `sweep-zero.html`,
+    `array-sweeps.html`, `paths.html`) and in draw's papers and labs; there it means the relation space. An engine's
+    pass over its bodies is the ordinary word, not the term.
+  - **In the paper.** *Reads and Writes*' body is reworded (every use but the engine's pass in §14 and the dated header
+    lines); §1 keeps one line saying earlier pages and quoted rulings call it the sweep; §3's headings become "The
+    relation space is the unit" and "One read, one bit".
+  - **Not ruled.** Whether a, b and c are one relation space of three, where the paper has "a relation space is a pair.
+    Three parties are three pairs" (Tom: "Adding to A subtracts from B and C."; "But you don't actually add and
+    subtract. It's a sweep over all possible values."; the prime-stage note §8); §1's "gain", "loss" and "trade" stand
+    as they were. A rewording, no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11381,6 +11402,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   space, a read (R1664), the pair about a direction; the open sweep against the sweep between two picked points (R1670)
   has no word ready. Ours: drop it from new writing and the paper's body, keep it where quoted and in names. Asked of
   Tom.
+- **"Sweep" is dropped** (20 Dec 2026; Tom: "Drop sweep"; R1720). The ruling as offered in the note: a sweep and a
+  relation space are the same. *Reads and Writes* reworded: 52 uses in the body, to "the relation space", to "a read"
+  where acts were counted, to "the heat map" and "a drawing" once each; the engine's "sweep over all balls" (§14) and
+  the dated header lines are left. CLAUDE.md gains the rule under Wording; its earlier lines keep their words. Nothing
+  was run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
