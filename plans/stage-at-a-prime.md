@@ -103,6 +103,67 @@ was written (s − i)/(s + i), which is multiplicative only up to a sign; it is 
   plain a form. So the one number a read lacks, the total, is fixed by the heats at the primes, each of which is a
   count: π is paid once, where size is taken on the line, because at every prime the heat is counted.
 
+## 7. What is painted there
+
+Tom, the same day: "it's interesting that primes are a kind of stage", then "so if primes are stage, what is the
+paint". A first answer, with one count in scratch.
+- **Numbers, by their remainders.** A slot at p is a class of shares by remainder. What can land there is anything made
+  of whole numbers: counts, fractions, shares of pairs. A stream of them paints the weight at p by the class each falls
+  in.
+- **The primes are an even paint on every one.** The prime shares of the primes below two million, 74,416 of them, each
+  with its mirror about the corner, were sorted by remainder at other primes. At 3 the four slots held 0.2496 to 0.2508
+  of them; at 7 the eight held 0.1247 to 0.1255; at 11 the twelve held 0.0828 to 0.0837. At 5 and at 13 they filled the
+  slots relating moves evenly (0.2505 at most of the four, 0.0837 of the twelve) and left the two fixed ones empty but
+  for the prime's own share. The whole primes do the same by plain remainder: at 7, the six classes held 0.1665 to
+  0.1669. That the primes fall evenly among the remainders is Dirichlet 1837 and its later forms; for the prime shares
+  it is Hecke 1918, 1920. On the line it is the paper's GPD: the prime shares fall evenly on the Cauchy.
+- **Where that puts the open question.** The stage says nothing of the paint (R1699), and it holds here: the slots, the
+  totals and the product of 8 are counts, all known. What is open is the paint's: how fast the primes' lean from even
+  falls away as more arrive. That rate is what the generalized Riemann hypothesis is about. In the capacity note's
+  terms it is one paint's D_K. This restates a known open problem and gives no way into it.
+
+## 8. K and the primes
+
+Tom: "k is still a place holder. maybe k and prints have a connection". Counted in scratch on the 348,512 odd primes
+below five million.
+- **At a prime the capacity is the prime's.** On the line any whole K will do, at a price. At p the shares relating
+  moves are p + 1 or p − 1 and no other number: 4 at 3 and at 5, 8 at 7, 12 at 11 and at 13, 16 at 17, 20 at 19, 32 at
+  31. Each is a multiple of 4, the four exact points being among them at every prime.
+- **What K costs on the line is how rare its primes are.** The edges of K slots in one facing, which cost φ(K) on the
+  line, are remainders at p exactly when 2K divides the count of shares there (K = 2 to 16 at the first sixty odd
+  primes, no exception). The share of primes at which that is so is 1/φ(K): 1 at K = 2; 0.4997 at K = 3, 4 and 6 (cost
+  2); 0.2497 to 0.2498 at 5, 8, 10 and 12 (cost 4); 0.1664 to 0.1667 at 7, 9 and 14 (cost 6); 0.1249 at 15 and 16 (cost
+  8); 0.1000 at 11; 0.0834 at 13. So the price list of the capacity note's §5 and the primes are one fact from two
+  sides: a capacity dear on the line is free at few primes, a cheap one at many. Classical: the primes falling evenly
+  among remainders (Dirichlet 1837), and for edges in general Chebotarev's theorem; the reading as a cost is the
+  series'.
+- **The bit is free everywhere.** K = 2 is the one capacity laid in fractions on the line, and its edge, the corner, is
+  a remainder at every odd prime.
+- **The handover's capacities have their own primes.** A prime whose count is a power of 2 has exactly a capacity the
+  handover lays: 4 at 3 and 5, 8 at 7, 16 at 17, 32 at 31, 128 at 127, and 256, a byte, at 257; then 8,191, 65,537,
+  131,071, 524,287. These are the primes one less or one more than a power of 2 (Mersenne's and Fermat's). Fermat's are
+  also the primes that decide which K square roots lay on the line (Gauss 1801; Wantzel 1837).
+- **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
+  says each K has its primes and each prime its K.
+
+## 9. A stage before size: a possibility, no ruling
+
+- **Tom's words.** "maybe the stage is prior to primes and cauchy. primes and catchy are types of stages"; then, asked
+  whether to record it as a ruling: "seems like we are missing something, it's just interesting possible connection,
+  particularly because primes are such a mystery". So it is recorded here as a possibility and is no ruling: R1695
+  stands as it is.
+- **What would support it.** The composition and the expression ds/(1 + s²) are written in fractions alone and need no
+  size; a weight appears once size is taken. The sizes are the line's and one for each prime and no others (Ostrowski
+  1916), so the kinds would be the Cauchy and the primes, a complete list. For every fraction its sizes multiply to 1,
+  which is why the total on the line is fixed by the counts at the primes.
+- **What may be missing** (from memory, not worked, not looked up). On the line alone the fractions are dense, and at
+  one prime alone; taken on the line and at every prime together they are discrete, each pinned down, with a finite
+  amount left over. A fraction's shells (§4) are a finite address that fixes its endless address on the line. And all
+  of this uses the heat itself and the primes one at a time: the heat raised to a power and summed over the fractions
+  is a zeta function, where the primes' spacing lives; on the line the heat to a power is Student's t, which the paper
+  has. How fast the count of fractions to a height closes on its limit (0.477461 against 0.477465 at 3,000, capacity
+  note §7 I) is tied to that function's zeros.
+
 ## What it comes to
 
 - **What is the same everywhere.** The composition; the heat's formula; the far end composed with itself being home;
@@ -134,7 +195,8 @@ was written (s − i)/(s + i), which is multiplicative only up to a sign; it is 
   Ostrowski 1916; Tate 1950 (printed in Cassels and Fröhlich 1967); Dirichlet's formula as Davenport's *Multiplicative
   Number Theory* has it, h = w√|d|·L(1, χ)/2π with w = 4 at d = −4; Lucas 1878, Lehmer 1930 and Williams 1982. Not
   opened: Ono 1961 and 1963, whose theorem and whose 2 for a pair are as quoted by Hoshi, Kanai and Yamasaki
-  (arXiv:1910.01469) and by Liang, Oki, Yang and Yu (arXiv:2109.04121).
+  (arXiv:1910.01469) and by Liang, Oki, Yang and Yu (arXiv:2109.04121). For §7 and §8, Dirichlet 1837 from a record;
+  Hecke and Chebotarev's theorem from memory.
 - **A caution from the lookups.** The shares are the whole of the circle's group through w = (1 + is)/(1 − is), a pair
   taken up to its scale. Through a point's own slope they would be the circle with a point and its opposite counted
   once. Every count above is of pairs up to scale.

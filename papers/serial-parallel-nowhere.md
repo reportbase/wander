@@ -10652,6 +10652,21 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   a product of the circle's volumes in a plain form; the Cauchy and all the sizes of the fractions together. *Reads and
   Writes* §3, "The same heat at a prime". Nothing is claimed as a relation space or a read at a prime (R1692), and
   there is no new number.
+- **The stage at a prime: the paint, and K** (20 Dec 2026; Tom: "it's interesting that primes are a kind of stage";
+  "maybe the stage is prior to primes and cauchy. primes and catchy are types of stages"; "seems like we are missing
+  something, it's just interesting possible connection, particularly because primes are such a mystery"; "so if primes
+  are stage, what is the paint"; "k is still a place holder. maybe k and prints have a connection"; then "yes" to
+  adding the findings; `plans/stage-at-a-prime.md` §7 to §9). No ruling was made: the stage before size, with the
+  Cauchy and the primes as its kinds, is recorded as a possibility, and R1695 stands. The paint at a prime is numbers
+  by their remainders, and the primes are an even paint on every stage: the 74,416 prime shares of the primes below two
+  million fill the slots at 3, 7 and 11 within 0.0005 of even, and at 5 and 13 the slots relating moves (Dirichlet
+  1837; Hecke; on the line, GPD). So the open question about the primes is the paint's lean, never the stage's (R1699).
+  K: at a prime the capacity is the prime's own, p + 1 or p − 1; the edges of K slots are remainders at p exactly when
+  2K divides it, at 1/φ(K) of the primes (K = 2 to 16, the 348,512 odd primes below five million: 0.4997 at cost 2,
+  0.2497 to 0.2498 at cost 4, 0.1664 to 0.1667 at cost 6), so what K costs on the line is how rare its primes are; K =
+  2 is free on the line and at every odd prime; the powers of 2 are the capacities at Mersenne's and Fermat's primes
+  (256 at 257). It does not say which K anything has on the line (R1661), and there is no new number (R1698). Counts in
+  scratch, no run. *Reads and Writes* §3, "The same heat at a prime".
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
