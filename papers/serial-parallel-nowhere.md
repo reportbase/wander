@@ -9583,6 +9583,27 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     Writes* is in a, b, A and B and stays so.
   - **Not ruled.** Which papers count as legacy beyond those already in the old letters, and which letters an addition
     to one of them takes. A wording rule, no new number (R1698).
+- **R1726** (20 Dec 2026; Tom: "we can feel the suns heat"; "yes, the word heat is means two different things here.";
+  "yes,"). The map's "heat" is the density; heat is kept for the physical thing. Refines R882, R1540, R1637.
+  - **The ruling.** "Heat" stood for two different things: the weight of the map, a picture (R882), and physical heat,
+    which is paint. They share a word and nothing else, so the warmth felt says nothing of the map (R1699). The map's
+    word is now "density": the weight per unit of slope, 1/(1 + s²) per unit of s, is the density, the map the density
+    map, and where it is greatest it is densest. Heat is kept for the physical thing: the sun's warmth, a thermal
+    width, the heat equation.
+  - **Two words, not one.** "Heat" had also stood for an amount of the map, what a slot holds or what lies on one side
+    of the nexus. A density is per unit and cannot be halved or shared out, so an amount of it is the weight, the word
+    §2 of *Reads and Writes* already had ("half of a weight lies on each side"): equal-weight slots, each 1/K of the
+    weight, half the weight each side of the nexus, a weight fraction. The offer made to Tom said "equal-density slots"
+    and "half the density each side"; those would have been wrong, and the paper says weight there.
+  - **Carried out.** *Reads and Writes*, the three parts, 112 lines: "heat" to "density" where it is the weight per
+    unit and to "weight" where it is an amount; "hottest" to "densest", "the hot spot" to "the dense spot"; §3's "The
+    same heat at a prime" is "The same density at a prime", §8's "Heat and paint" is "Density and paint". §2 says once
+    that earlier pages and quoted rulings call it the heat. Checked by a word-by-word comparison with the version
+    before. CLAUDE.md: a line under Wording.
+  - **What keeps the word.** In the paper: the heat equation, "no heat, bath or carrier" (physical), the page
+    `heat-cube.html` and the dated header lines. Elsewhere: quoted words, this record, earlier lines of CLAUDE.md
+    ("equal-heat slots", "the heat map"), the legacy papers (R1725), the plans, the pages and draw's papers and labs,
+    where it means the density or the weight. A rewording, no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11571,6 +11592,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   = b, so "hottest where the relations balance" holds in the relation space's own frame (in the slope chart the heat is
   greatest at home); K equal-heat slots there are narrowest at the nexus and widest at the ends, the ratio √2 at K = 4,
   1.668 at K = 8, tending to 2. No new number (R1698).
+- **Heat means two things** (20 Dec 2026; Tom: "we can feel the suns heat"; "yes, the word heat is means two different
+  things here."; R1726). The sun's warmth is paint, told one side against another (R1709) and landing at once (R1541);
+  the map's "heat" is a picture for its weight and shares only the word. Counted in *Reads and Writes*: 119 uses of
+  "heat", nearly all the map's, beside a few physical ones, with "density" already there 16 times. Offered and taken
+  ("yes,"): the map's word is "density", an amount of it "weight"; the paper reworded in 112 lines, R1726 in the
+  R-list, a line in CLAUDE.md.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
