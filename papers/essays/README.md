@@ -8,6 +8,11 @@ the two tests, is gathered in *Reads and Writes in Physics* (`../reads-and-write
 are archived (`../archive/ofs/`), kept unchanged for reference: their proofs stand, and where their wording differs from the
 later rulings, the later rulings stand.
 
+**Where the cycle stands** (20 December 2026, R1698). Essays 42 and 49 to 56 tell runs that put things to the
+read–write hypothesis. Each now ends with a dated note: every claim checked so far is an identity of the construction or
+a reproduction, so the cycle stands as a complete π-free reformulation that, as stated, predicts nothing of its own
+(`../../plans/stock-take-3-dec-2026.md`).
+
 Two ideas run through all of them:
 - **Reading and writing.** Two properties sort everything (since 12 November, R896; a reading, the series' own):
   continuous or discrete, and moved or unmoved when the world is scaled, the thumb and stride with it and the units left

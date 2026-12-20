@@ -463,3 +463,6 @@ hypothesis until a claim commits to a number the classical account does not give
 **Part I in line with R1698** (19 Dec 2026; Tom: "yes"). *Reads and Writes*' opening, §4 and §5 say where the hypothesis
 stands: a reformulation predicting nothing of its own, K named before no data, the tick bounded and fixed by nothing. SPN
 "Part I in line with R1698".
+
+**Essays in line with R1698** (20 Dec 2026; Tom: "yes"). Essays 42 and 49 to 56 end with a dated note under R1698, and
+`papers/essays/README.md` gains "Where the cycle stands". Bodies unchanged. SPN "Essays in line with R1698".

@@ -10848,6 +10848,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   quantizer read as the cycle) and supports nothing over the classical account; KAP, banded from the same code on
   model streams, was a kill only a script could fail. Noted under the plan's Runs; no further run on the cycle is
   planned until a claim commits to a number the classical account does not give.
+- **Essays in line with R1698** (20 Dec 2026; Tom: "yes", to bringing the essays in line; no new rule). Essays 42 and 49 to 56, which tell runs put to the read–write hypothesis, each end with a dated note: what the essay tells is identities of the construction or reproductions (ZNO, DCH, QND, ERA, HND, SFT, KSC), its measured kills the plan's simple model against a laboratory's own account, and none could have failed because the hypothesis was wrong; the cycle a complete π-free reformulation that predicts nothing of its own, runs waiting for a committed number. Bodies unchanged (the history rule allows an essay's own dated note); the essays' README gains "Where the cycle stands". Essays 43 to 48 tell mathematics and relation space, no claim on the hypothesis, and were left as they stand.
 - **The recent runs read under R1698 to R1700** (20 Dec 2026; Tom: "classical cauchy is the baseline, but we read it
   as a read, not a write, as classical does.", then "yes.   revisit the recent results through the new  rulings";
   `plans/recent-runs-r1699.md`). BIT run 1, BTL runs 1 to 5, KSW runs 1 to 5, LBR runs 1 to 5, TRV run 1, QRT (not run)
