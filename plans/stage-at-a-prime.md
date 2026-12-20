@@ -416,7 +416,25 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   (triangulation's false intersections; from memory, not looked up). And a pointer a thing: five pointers at one and
   the same apple are one pointer, so five apples are five things. The note's reading, not shown: a bit is the record
   (R1644), so on this account reading and the moved pivot work on pointers throughout, and a value first appears as a
-  record of moves. What a write is stays not understood (R1706). No new number (R1698).
+  record of moves. What a write is stays not understood (R1706). No new number (R1698). Since Tom's "yes" the first
+  part is a ruling (R1708): parallax compares pointers and follows none, and a value first appears as the record of
+  moves.
+- **Telling strengths apart.** Tom, with his yes to R1708: "but how do we distinguish between strengths of the values."
+  Checked in scratch (not committed). (1) Pointers compared cannot. With the strengths of five things redrawn over
+  twelve decades, the pairs of places are the same every time (500 scenes, bad 0). Same or different gives places and
+  nothing of strength; strength is the paint's (R1705). (2) One more question does it, and its answer is a bit, not a
+  number: which way two tip. Two things on a link, the pivot between them moved by halving, each move asked only which
+  side is down: the record of sixteen tips read back is the share B/(A + B), exact (4,000 pairs, bad 0), and the record
+  is the same when both strengths are scaled alike (bad 0). So a strength comes out as a place, the level point between
+  two, and only against another: a strength alone has no value, as a place has none without the link. One taken as the
+  thumb, the rest are in thumbs. This is the balance of R1654 (a picture, never shown; the lever's law, classical). (3)
+  Where a strength is how many, pairing off does it with same or different alone: two lots of sealed things, the
+  smaller taken from the larger and the remainder from the smaller in turn, and the tallies read back as the ratio
+  (2,000 pairs of lots up to 200, bad 0; Euclid's taking away in turn, from memory, not looked up). So three questions,
+  by what they ask of what is pointed at. Same or different, of two: places. Which is more, of two: shares of strength.
+  How much, of one: an amount, which is not read (R1675, R1613). The second is asked of the paint, of two things
+  together; it follows no pointer to a value of its own. What this does not give: a strength in a unit, or why a thing
+  has the strength it has. No ruling; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

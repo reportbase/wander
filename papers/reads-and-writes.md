@@ -98,6 +98,9 @@ K pointers lies evenly on (R1706).*
 *20 December 2026: §2 and §5 say the read is a discrete ring of K places whose continuity is the join's; the continuum
 is the relation space's, the map's and the paint's (R1707).*
 
+*20 December 2026: §5 gains "Parallax compares pointers": a place in thumbs from two rings and the link, the pointers
+compared and none followed, the value the record the moves leave (R1708).*
+
 ---
 
 ## Opening
@@ -647,6 +650,12 @@ as parallax moves a standpoint; and the **paint moved**, the handover laying the
 **Three kinds of synthesis.** A write: one slot kept of K, a place among K slots, with no total. Parallax or a carried
 link: a scale, in thumbs. The double vantage: every read joined into one figure with V = H declared, the whole, π at the
 declaration (§6). And a fourth way to the whole: the record of many writes, counted (R1667). One read is none of these.
+
+**Parallax compares pointers.** Two rings laid from pivots a link apart give a thing's place in thumbs from its two
+places on the rings and the link. The pointers are compared, this one with that one, and none is followed: nothing is
+asked of the thing but that it is the same thing in both rings, so the place comes out the same whatever the thing is.
+With the pivot moved by halving, each move leaves a bit and the record of the bits, read back, is the place. The value
+is the record the moves leave; it is not fetched from the thing (R1708).
 
 **The record.** The world's state is the record of its writes, kept nowhere else (R1607). A total is either declared (V
 = H, with π) or counted (finitely many writes, no declaration; a count gives a size); an open sweep has neither, so a

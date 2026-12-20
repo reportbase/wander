@@ -9237,6 +9237,30 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     on rereading.
   - **What it does not change.** R1644 and R1620 (one discrete act, its map continuous) and R1679 (the relation space
     continuous, what is read) stand. What a write is stays not understood (R1706). No new number (R1698).
+- **R1708** (20 Dec 2026; Tom: "we know the write has something to do with parallax. some how parallax dereferences the
+  k ring pointers to their actual values."; then "but maybe parallax can work with pointers directly and not need to
+  dereference."; asked whether to record "parallax compares pointers and follows none; a value first appears as the
+  record of moves", "yes."). Parallax compares pointers and follows none.
+  - **The ruling.** Two rings laid from pivots a link apart give a thing's place in thumbs from its two places on the
+    rings and the link. The pointers are compared, this one with that one; none is followed, and nothing is asked of
+    what is pointed at but that it is the same thing in both rings. A value first appears as the record of moves: the
+    pivot moved by halving leaves a bit a move, and the record read back is the place. It is not fetched from the
+    thing.
+  - **Checked** (scratch, not committed). A place from two slopes and the link, y = b/(s₁ − s₂), in exact fractions:
+    5,000 things, bad 0. A routine given two rings and nothing else, comparing pointers: 900 scenes of five things (K =
+    16, 64, 256), 4,500 pairs of places, none wrong, the same for eight kinds of thing, some sealed against being
+    looked into. A turn moves every thing one slot whatever its distance (K = 4 to 256, bad 0); the moved pivot moves
+    it by its depth. With K slots a depth is bounded both ways only where the two slots are two or more apart (bad 0),
+    so far pointers stay pointers. On the ring of four with the pivot moved by halving, the record of bits read back is
+    the place: 3,000 sealed things, 42 bits each, none wrong. Without the comparing, two things give two readings of
+    the same two rings (338 of 1,939 pairs of rings at K = 16 part in depth). Each thing must be its own pointer.
+    Classical triangulation.
+  - **Wording.** Say parallax "compares pointers"; never that it dereferences, follows a pointer to a value or looks
+    into what is pointed at. Say the value "is the record the moves leave", never that it is fetched or found in the
+    thing. The value is a place in thumbs (R1635), never what the thing is, nor an amount (R1613).
+  - **What it does not change.** R1705 stands: nothing of the stage or of a place on it turns on what is pointed at.
+    R1665 and R1670 stand as they are. That the record is the write is not ruled: what a write is stays not understood
+    (R1706). No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -10924,6 +10948,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   give two readings (338 of 1,939 pairs of rings at K = 16 part in depth); and each thing must be its own pointer. The
   entry above's "dereference" is withdrawn there: no pointer is followed to a value. What a write is stays not
   understood (R1706); no run (R1698).
+- **R1708 recorded, and telling strengths apart** (20 Dec 2026; Tom: "yes. but how do we distinguish between strengths
+  of the values."). The ruling above; a line in CLAUDE.md at the head of "The sweep, the read and Ω"; *Reads and
+  Writes* §5 gains "Parallax compares pointers" and a dated status line; the prime-stage note's bullet is tagged. On
+  strengths, no ruling: the note gains a bullet with a scratch check (not committed). Pointers compared give the same
+  places whatever the strengths (500 scenes, strengths redrawn over twelve decades, bad 0). Asked only which way two
+  tip, with the pivot between them moved by halving, the record of sixteen tips read back is the share B/(A + B) (4,000
+  pairs, bad 0), the same when both are scaled alike (bad 0): R1654's balance. Where a strength is how many, two lots
+  of sealed things paired off again and again give the ratio from the tallies (2,000 pairs, bad 0). So
+  same-or-different gives places, which-is-more of two gives shares of strength, and how-much of one is an amount, not
+  read. No run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
