@@ -9170,6 +9170,25 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     with no last place must close (the steps come back; finite takes no number, Dedekind 1888), and the paper has both
     halves (R1702, R1630). Number comes after and takes a mark, a first that nothing leads to (Peano 1889). Wording:
     never say the stage joins the ends a paint brings; a paint laid on the stage finds no ends to have.
+- **R1705** (20 Dec 2026; Tom: "looking for meaning in the dereferenced pointer is meaningless."; "the pointers could
+  point to fruit vegetables and numbers together."; then "yes". Earlier the same day: "think of it as a ring of
+  pointers, the pointer could point to anything."). The paint says nothing of the stage.
+  - **The ruling.** R1699 turned round. The stage's places are pointers that may point at anything, of any kinds
+    together. Nothing said of the stage (the ring and its join, a prime, a turning, a wrapping, the slots and their
+    edges) turns on what is pointed at, so no meaning found by looking there is the stage's. A statement is the stage's
+    when it asks nothing of what is pointed at, or only whether two things pointed at are the same thing, and it then
+    holds whatever they are. An order or an arithmetic among the things pointed at is the paint's: it can be asked only
+    where every place points at a number, and is then a statement about the numbers.
+  - **Checked** (scratch, not committed). A test of a prime written on a ring of pointers follows and compares pointers
+    to places and never reads what is pointed at: 2,093 rings under seven paints, and 897 rings pointing at fruit,
+    vegetables, numbers, nothing and rings together, none wrong. Fermat's arrangements ask only same or different: an
+    apple, a carrot and 7 on rings of 2 to 10 places, exact on the primes.
+  - **Wording.** Never look for the stage's meaning in what a place holds. Of a stage statement say it "holds whatever
+    is pointed at". The number of a ring is not in the ring: a count from a mark writes it (R1607).
+  - **What it does not change.** What is pointed at keeps its meaning in its own play (R1636). A paint laid by a rule
+    tells of the stage through the rule, the play's (two numbers in one slot of a browse differ by a multiple of K).
+    For the Cauchy it is R1695 already: no data settle the weight. Classically parametricity (Reynolds 1983; Wadler
+    1989) and structuralism (Benacerraf 1965, from a page citing it). No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -10790,6 +10809,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   turnings, the join, unique factoring, Euclid), same-or-different only (Fermat's arrangements; an apple, a carrot and
   7 on rings of 2 to 10 places), or an order or arithmetic among them (remainders, the even paint), which a mixed ring
   cannot be asked. Scratch check, not committed; no run (R1698).
+- **R1705 recorded, and the pointer as the discrete thing** (20 Dec 2026; Tom: "yes. the discrete thing is the pointer,
+  and the fact that first and last pointer are connected is how discreet connects to continuous."). R1705 above; a line
+  in CLAUDE.md at the head of "The stage and the paint"; *Reads and Writes* §2 gains two sentences where R1699 is said.
+  Tom's second sentence is recorded in the prime-stage note §8 as his, with the half of it that is shown: K pieces with
+  ends on the line leave heat unheld however far out their ends (10³ to 10¹²), and joined at the horizon leave none; K
+  equal slots turned by any share keep the slot lying across the horizon at 1/K when its two pieces are one place
+  (1,800 turnings, K = 2 to 64); a ring of K pointers lies in the line's circle as its K-fold points, join on join (K =
+  2 to 40). Not shown: more than that half, the map still saying how much each place holds (R1700, R1702). No ruling
+  made of the second sentence. Scratch checks, not committed; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

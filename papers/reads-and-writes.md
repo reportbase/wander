@@ -90,6 +90,8 @@ own paragraphs (Tom: "but this is all created before the paint even appears, or 
 every place, with Fermat's theorem as fruit on it (Golomb 1956); the working note carries Wilson's, Euclid's and unique
 factoring the same way, and the order of the primes by size as the row's, counted.*
 
+*20 December 2026: §2 says R1699 turned round, the paint says nothing about the stage (R1705).*
+
 ---
 
 ## Opening
@@ -347,16 +349,19 @@ field, the corner, the exchange. None of them is a record. Classical has each as
 
 So it is one function used two ways, and they say different things. Read, it is the stage to a continuous paint: the
 weight by which one act holds the sweep whole, and it says nothing about the paint itself. The paint may fall evenly or
-any other way, and it may not have moved at all between one act and the next; the stage is the same (§8). What the map
-gives a read is something to calibrate a capacity against: K slots, each 1/K of the heat, laid from the map and K
-alone, the same whatever arrives; what the paint fills of them is the play's (§3; R1700). Written, it is a statement
-about a paint: that a record's draws fall as the heat, which is so when the paint is even and not otherwise, the play's
-to settle and never the stage's (R1695). Of everything the derivation gives, only the pair is the write's: it is where
-the read's own composition stops being able to hold something, and what it cannot hold is two-valued. The pair is the
-stage's as well, left whatever is painted, by a paint that stood still as by one that moved. That is as far as the
-connection is shown. It does not show that a record is kept, why a draw lands where it does, or that anything in the
-paint changed, and it commits to no number the classical account lacks (R1698). The classical routes are listed as
-known; the derivation from the thumb was searched for and not found stated (`plans/far-end-twice.md`).
+any other way, and it may not have moved at all between one act and the next; the stage is the same (§8). It holds
+turned round as well: the paint says nothing about the stage. Nothing said of the stage turns on what lies in its
+places, of whatever kinds and mixed, so no meaning found in what a place holds is the stage's, and no data settle the
+weight (R1705, R1695). What the map gives a read is something to calibrate a capacity against: K slots, each 1/K of the
+heat, laid from the map and K alone, the same whatever arrives; what the paint fills of them is the play's (§3; R1700).
+Written, it is a statement about a paint: that a record's draws fall as the heat, which is so when the paint is even
+and not otherwise, the play's to settle and never the stage's (R1695). Of everything the derivation gives, only the
+pair is the write's: it is where the read's own composition stops being able to hold something, and what it cannot hold
+is two-valued. The pair is the stage's as well, left whatever is painted, by a paint that stood still as by one that
+moved. That is as far as the connection is shown. It does not show that a record is kept, why a draw lands where it
+does, or that anything in the paint changed, and it commits to no number the classical account lacks (R1698). The
+classical routes are listed as known; the derivation from the thumb was searched for and not found stated
+(`plans/far-end-twice.md`).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
 of ln s it is flat at the corner; in log-odds it is the hyperbolic secant, Jeffreys's prior at twice the scale (R1643);
