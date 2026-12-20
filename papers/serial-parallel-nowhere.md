@@ -9214,6 +9214,29 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     CLAUDE.md line before he had confirmed it. It is taken out. What a write is on the ring of pointers is not
     understood: state nothing of it there as settled, neither that a write assigns what the pointers point at nor that
     it keeps one slot of them. R1664 and the other rulings on writes are not edited by this entry.
+- **R1707** (20 Dec 2026; Tom: "but the read is a discreet ring of k pointers that connect the first and last items to
+  give the illusion of continuity."; asked whether to record it and reword the older rulings, "you can improve the
+  wording"). The read is a discrete ring of K pointers, and its continuity is the join's.
+  - **The ruling.** What a read holds is K places, each pointing to the next and the last to the first, each pointing
+    at whatever shows up there (R1706). It is discrete. Joined, the ring has no first place, no last and no gap, so
+    held from inside it has no end and no break: that is all the continuity a read has, an appearance the join gives
+    and no continuum held. The continuum is the relation space's, its map's (the Cauchy, R1700) and the paint's
+    (R1620).
+  - **What stands behind it** (earlier scratch checks, not committed). Without a pointer held as a mark, nothing found
+    by following tells a ring of N from a row without end repeating every N (N = 5, 12, 37, K at a time). Laid on the
+    line, the K places leave no weight unheld, the far end being one place. A ring of K lies inside every ring of mK
+    and inside the line's circle on its K-fold points, so it cannot tell a finer ring from a continuum under it. A
+    pointer held as a mark finds the ring has K places.
+  - **Wording.** Say "a discrete read on a continuous map"; never "a continuous read", "read as a continuum" or "reads
+    continuously". In our own prose "the appearance of continuity"; Tom's "illusion" only where quoted (R900).
+  - **What it rewords.** The standing lines of four rulings in CLAUDE.md, each with the tag R1707: R1647 ("read as a
+    continuum" becomes "read over a continuum", the continuum the relation space's and its map's), R1651 ("continuous
+    reads have one geometry" becomes "reads have one geometry, the continuous stage's"), R1645 ("the read, continuous
+    and whole" becomes "the read, whole on its continuous map") and R1634 ("observation (continuous" becomes
+    "observation (on a continuous map"). Their entries here stay as the record. Tom was told of three; R1645 was found
+    on rereading.
+  - **What it does not change.** R1644 and R1620 (one discrete act, its map continuous) and R1679 (the relation space
+    continuous, what is read) stand. What a write is stays not understood (R1706). No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -10879,6 +10902,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   ring and inside the line's circle, so it cannot tell a finer ring from a continuum under it. It agrees with R1706 and
   R1620 and sits against the wording of R1647, R1651 and R1634, which call the read continuous; those are not edited.
   No new check; no run (R1698).
+- **R1707 recorded** (20 Dec 2026; Tom: "you can improve the wording"). The ruling above; a line in CLAUDE.md at the
+  head of "The sweep, the read and Ω", and the lines of R1647, R1651, R1645 and R1634 reworded there; *Reads and
+  Writes* §2 gains two sentences, §5's "One pair, two uses" and one line of the physics list are reworded, and a dated
+  status line; the prime-stage note's bullet is tagged. No new check; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

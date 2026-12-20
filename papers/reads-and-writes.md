@@ -95,6 +95,9 @@ factoring the same way, and the order of the primes by size as the row's, counte
 *20 December 2026: §2 says whose the pointers are: K's, the single vantage's; the map has none and is the one a ring of
 K pointers lies evenly on (R1706).*
 
+*20 December 2026: §2 and §5 say the read is a discrete ring of K places whose continuity is the join's; the continuum
+is the relation space's, the map's and the paint's (R1707).*
+
 ---
 
 ## Opening
@@ -358,15 +361,17 @@ places, of whatever kinds and mixed, so no meaning found in what a place holds i
 weight (R1705, R1695). What the map gives a read is something to calibrate a capacity against: K slots, each 1/K of the
 heat, laid from the map and K alone, the same whatever arrives; what the paint fills of them is the play's (§3; R1700).
 The capacity is a ring of K pointers, each to the next and the last to the first, and it is the single vantage's
-(R1703); the map has no pointers and makes none. Each pointer points at whatever shows up there. It is the one map on
-which such a ring lies evenly, each slot the last one turned (R1706). Written, it is a statement about a paint: that a
-record's draws fall as the heat, which is so when the paint is even and not otherwise, the play's to settle and never
-the stage's (R1695). Of everything the derivation gives, only the pair is the write's: it is where the read's own
-composition stops being able to hold something, and what it cannot hold is two-valued. The pair is the stage's as well,
-left whatever is painted, by a paint that stood still as by one that moved. That is as far as the connection is shown.
-It does not show that a record is kept, why a draw lands where it does, or that anything in the paint changed, and it
-commits to no number the classical account lacks (R1698). The classical routes are listed as known; the derivation from
-the thumb was searched for and not found stated (`plans/far-end-twice.md`).
+(R1703); the map has no pointers and makes none. Each pointer points at whatever shows up there. The read is that ring,
+K places and no more. Joined, it has no first place, no last and no gap, and that is the continuity a read has; the
+continuum is the relation space's, the map's and the paint's (R1707). It is the one map on which such a ring lies
+evenly, each slot the last one turned (R1706). Written, it is a statement about a paint: that a record's draws fall as
+the heat, which is so when the paint is even and not otherwise, the play's to settle and never the stage's (R1695). Of
+everything the derivation gives, only the pair is the write's: it is where the read's own composition stops being able
+to hold something, and what it cannot hold is two-valued. The pair is the stage's as well, left whatever is painted, by
+a paint that stood still as by one that moved. That is as far as the connection is shown. It does not show that a
+record is kept, why a draw lands where it does, or that anything in the paint changed, and it commits to no number the
+classical account lacks (R1698). The classical routes are listed as known; the derivation from the thumb was searched
+for and not found stated (`plans/far-end-twice.md`).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
 of ln s it is flat at the corner; in log-odds it is the hyperbolic secant, Jeffreys's prior at twice the scale (R1643);
@@ -685,9 +690,9 @@ the reading is the series'.
 
 **One pair, two uses.** The pair {0, 1} is the same in both acts (R1647). Read, its ends bound the relation space
 between any two parties, the heat over it, the corner their equal share; written, the record keeps one end, and the old
-corner becomes an end of the next read. Bits are read as a continuum and written as a choice; the read is not "a
-continuous bit", since "bit" is the record (R1644). Only under the Cauchy is the next sweep's structure the same again
-(CBU).
+corner becomes an end of the next read. Bits are read over a continuum and written as a choice, the continuum being the
+relation space's and its map's and the read a ring of K places (R1707); the read is not "a continuous bit", since "bit"
+is the record (R1644). Only under the Cauchy is the next sweep's structure the same again (CBU).
 
 **The ends and infinity.** In the share's chart home has the most heat and the horizon none, and the horizon is where
 each write's old corner lands; the exchange swaps them, so which is home is the chart's choice (on the chord both ends
@@ -1921,23 +1926,16 @@ is
   (GWR). Both roads stop where the tensor and the second-order source are put in rather than derived, short of strong
   fields.
 - *Bookkeeping and measured ground.* Overlapping Cauchys pulled apart, each a standpoint m + iγ, the difficulty a
-  function of their half-plane distance alone
-  (SEP); a row of stations' twin x/sin x (ACS); past the corner a continuous read cannot tell discrete writes from a
-  continuum, the ripple about 2e^(−2πH) (CDW). Tunnels from gravity: Březno's depths 18.9 ± 2.3 m and 13.6 ± 1.8 m
-  against 16.25 and
-  17.25 m (FCL run 11); 1.64 ± 0.39 m against 2.0 m on Stray et al.'s quantum gravimeter (FCL runs 13 and 14); the mass
-  line
-  −3,778 ± 1,434 kg/m against −7,454, killed at 2.6σ and within half an error of the site model's −4,377 (DEN); the
-  curve's total gives the missing mass, 71
-  and 61 t/m against 75–97 (OCD). The whole
-  pull with no π, by half-slope pairs joined by multiplying (Van Oosterom and Strackee 1983), to 5.6·10⁻¹⁵ (GSH). A
-  smear and
-  a row of N masses part at K = 4.807·N, by |x/sinh x − 1| = 1, within 0.4% across six geometries, the first result the
-  framing predicted rather than recovered, its closed form not found in a snippet-depth search (ACT; Trefethen and
-  Weideman
-  2014). S2 about Sgr A\* gives 8.6 kpc and 4.6·10⁶ suns within 4%, the period in the observer's years from the reads
-  alone
-  (KPL; Gillessen et al. 2017).
+  function of their half-plane distance alone (SEP); a row of stations' twin x/sin x (ACS); past the corner a read
+  cannot tell discrete writes from a continuum, the ripple about 2e^(−2πH) (CDW). Tunnels from gravity: Březno's depths
+  18.9 ± 2.3 m and 13.6 ± 1.8 m against 16.25 and 17.25 m (FCL run 11); 1.64 ± 0.39 m against 2.0 m on Stray et al.'s
+  quantum gravimeter (FCL runs 13 and 14); the mass line −3,778 ± 1,434 kg/m against −7,454, killed at 2.6σ and within
+  half an error of the site model's −4,377 (DEN); the curve's total gives the missing mass, 71 and 61 t/m against 75–97
+  (OCD). The whole pull with no π, by half-slope pairs joined by multiplying (Van Oosterom and Strackee 1983), to
+  5.6·10⁻¹⁵ (GSH). A smear and a row of N masses part at K = 4.807·N, by |x/sinh x − 1| = 1, within 0.4% across six
+  geometries, the first result the framing predicted rather than recovered, its closed form not found in a
+  snippet-depth search (ACT; Trefethen and Weideman 2014). S2 about Sgr A\* gives 8.6 kpc and 4.6·10⁶ suns within 4%,
+  the period in the observer's years from the reads alone (KPL; Gillessen et al. 2017).
 
 **When faces cancel.** The aggregation law, named where it is used (R1624): the paint along each direction,
 P(u) = ∫ρ dr (or ∫T_μν dr), and the pull Σᵢ ∫ w(nᵢ·u) P(u) u dΩ, faceless when W(u) = Σᵢ w(nᵢ·u) is constant; then
