@@ -11122,6 +11122,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   tips and the cycle's bits agree in the first bit always (2,978 of 2,978) and then part; the sieve's pointer left and
   the order kept are not crossings. No ruling; what a write is stays not understood (R1706, R1713). Classical; no new
   number (R1698).
+- **The tie** (20 Dec 2026; Tom: "Follow the tie"; the prime-stage note §8; scratch, not committed). A place that lands
+  exactly on the join. The edges of K equal-heat slots are the places the K-fold step takes to the horizon or home (780
+  edges, K = 2 to 40, to 60 figures; a slot's middle goes to the corner). A tie's two records are the two neighbouring
+  slots that share the edge (485 of 485 among 11,175 shares B/T, T to 150), landing exactly when the share in lowest
+  terms has a power of two beneath; the 10,690 others come back to a place had before. Divisibility is a tie: rings of
+  every size rolled along 3,000 places leave 430 places no shorter ring lands on, the primes. Counted lots always land
+  under pairing off (22,500 of 22,500); the diagonal against the side and the golden cut never do (40 acts, in whole
+  numbers); the same lots land under halving the link in 734 (3.3%). The only edge halving the link and halving by the
+  handover share, to ten and twelve halvings, is the corner (Niven). A reading, not ruled: a record ends only at a
+  landing, where the ring leaves two slots and a rule picks. What a write is stays not understood (R1706, R1713).
+  Classical; no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
