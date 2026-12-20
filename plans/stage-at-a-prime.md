@@ -129,56 +129,57 @@ at a time. the reader has no concept of n." and "and k is presented as a circle,
 last item"; "the fact the first and last items connects the circle from the inside with out knowing N"; and "numbers
 are not even needed, it would work with fruit. numbers and fruit are the paint." A first pass at this section called
 the count of shares at a prime that relating moves, p + 1 or p − 1, the capacity there, and asked which K fit it. Read
-as Tom has it, the prime is the K, and that count is the size of the circle relating makes of the first act's slots at
-p, found from inside by composing until home returns. Counted in scratch on the 348,512 odd primes below five million.
-- **The circle, and what is in it.** K places, the first joined to the last: that is all that is held K at a time, and
-  it needs no numbers. It would work with fruit: a ring of K places, and a step on from the last is the first. Numbers
-  and fruit are the paint. Below the whole numbers are the paint, because they can be counted and checked; what is the
-  circle's own is said where it is.
+as Tom has it, the prime is the K, and that count is the size of the ring relating makes of the first act's slots at p,
+found from inside by composing until home returns. Counted in scratch on the 348,512 odd primes below five million.
+- **The ring, and what is in it.** K places, the first joined to the last: that is all that is held K at a time, and it
+  needs no numbers. It would work with fruit: a ring of K places, and a step on from the last is the first. Numbers and
+  fruit are the paint. Below the whole numbers are the paint, because they can be counted and checked; what is the
+  ring's own is said where it is.
 - **The numbers, browsed K at a time, lie by their remainders.** A whole number n is qK + r, with r one of K
   remainders. The remainders are K slots, each holding one number in K of any run of them, fixed from K alone and the
   same however far the numbers go. r is the slot. q, how many times K went into n, is had only by counting n, and
   nothing of it is in the slot: what is held K at a time has no N in it (R1675).
-- **The slots are a circle.** After the slot K − 1 comes the slot 0: the first joins the last. On that circle the slots
-  are added and multiplied, and the result is the slot of the sum or of the product whatever the numbers were (Gauss
-  1801). So there is arithmetic on what is held, exact, with no N. The join is one step and is known from inside:
-  nothing of how far the numbers go is in it. The step, and steps composed, are the circle's own; the remainders are
-  how the numbers lie on it.
+- **The slots are a ring.** After the slot K − 1 comes the slot 0: the first joins the last. On that ring the slots are
+  added and multiplied, and the result is the slot of the sum or of the product whatever the numbers were (Gauss 1801).
+  So there is arithmetic on what is held, exact, with no N. The join is one step and is known from inside: nothing of
+  how far the numbers go is in it. The step, and steps composed, are the ring's own; the remainders are how the numbers
+  lie on it.
 - **The carry is the next act.** q is how many times round. Browsed K at a time in its turn it gives a slot and a new
   q, and the slots in the order had are n's digits in base K, the last first (the whole numbers below 3,000 rebuilt
   from them at K = 2, 3, 5 and 10, no exception). N comes in only as the record of those slots, counted (R1607).
 - **The seam.** The join of last to first is the one place where going round is registered. A step across it is one
-  whole turn, handed on as the carry, and N is those crossings, counted, and nothing else. A circle closed from outside
-  takes a total, π or N; closed from inside it takes one join. On the line the seam is the horizon, with home opposite:
-  relating past the horizon comes back on the other side, and in pairs, (a, b) with (c, d) giving (ac − bd, ad + bc),
-  it is the first part changing sign. Four steps of the corner are home: (1, 1), (0, 2), (−2, 2), (−4, 0). The handover
-  of a share crosses the horizon exactly when the share is past the corner (19,997 pairs, exact), so the bit a cycle
-  keeps is whether its handover crossed the seam. For any K, a share composed with itself K times passes the horizon or
-  home as many times as the number of its slot, counted from 0 (K = 2 to 16, 44,876 shares in whole numbers against the
-  arctangent's slot, no exception; 124 landing on an edge left out). So the slot is had from inside, by crossings, with
-  no total and no π. The paper's slot by the handover's signs (R1697, R1700) is this seam.
+  whole turn, handed on as the carry, and N is those crossings, counted, and nothing else. A circle is closed from
+  outside and takes a total, π or N; a ring is closed from inside and takes one join (R1711). On the line the seam is
+  the horizon, with home opposite: relating past the horizon comes back on the other side, and in pairs, (a, b) with
+  (c, d) giving (ac − bd, ad + bc), it is the first part changing sign. Four steps of the corner are home: (1, 1), (0,
+  2), (−2, 2), (−4, 0). The handover of a share crosses the horizon exactly when the share is past the corner (19,997
+  pairs, exact), so the bit a cycle keeps is whether its handover crossed the seam. For any K, a share composed with
+  itself K times passes the horizon or home as many times as the number of its slot, counted from 0 (K = 2 to 16,
+  44,876 shares in whole numbers against the arctangent's slot, no exception; 124 landing on an edge left out). So the
+  slot is had from inside, by crossings, with no total and no π. The paper's slot by the handover's signs (R1697,
+  R1700) is this seam.
 - **No whole number is far at a prime.** On the line a large number is far, and that is how N is known there. At p
   every whole number's size is 1 or less: taken as a share it falls in one of the p slots short of the horizon's, and
   only a fraction with p beneath falls in the horizon's. How large a number is does not register.
 - **A prime is a K that does not split.** Browsing ab at a time, a and b sharing no factor, is browsing a at a time and
   b at a time side by side: the pair of slots names the one slot and the reverse (the remainder theorem, Sunzi's; five
   pairs checked). Browsing p² at a time is two acts of p. So every browse is made of prime browses, side by side and
-  one after another, in one way, which is unique factoring. This is the circles' own and needs no numbers: a ring of
-  six places turned a step at a time is a ring of two and a ring of three turned together. So which K split is the
-  stage's, and the primes are there twice: as the circles that do not split, and as numbers painted on other circles
-  (§7). The stage at p of §1 to §3 is the browse p at a time carried on without end: p + 1 slots for the shares, the
-  horizon's among them, then p in each.
+  one after another, in one way, which is unique factoring. This is the rings' own and needs no numbers: a ring of six
+  places turned a step at a time is a ring of two and a ring of three turned together. So which K split is the stage's,
+  and the primes are there twice: as the rings that do not split, and as numbers painted on other rings (§7). The stage
+  at p of §1 to §3 is the browse p at a time carried on without end: p + 1 slots for the shares, the horizon's among
+  them, then p in each.
 - **The primes, browsed K at a time.** They fall in φ(K) of the K slots, the ones sharing no factor with K, evenly: at
   K = 3, 4, 5, 6, 7, 8, 10, 12, 16 and 30 each such slot held within 0.0003 of 1/φ(K) of the odd primes below five
   million, and the other slots held only the primes dividing K (Dirichlet 1837).
-- **The count at a prime, read this way.** The shares at p that relating moves are a circle too (§3), of p + 1 or p −
-  1: 4 at 3 and at 5, 8 at 7, 12 at 11 and at 13, 16 at 17, 20 at 19, 32 at 31, each a multiple of 4, the four exact
-  points being among them at every prime. Its size is the circle's own, found from inside: the most steps any share
-  takes to come home (the odd primes below 200, exact). The edges of K slots between home and the horizon, which cost
-  φ(K) on the line, are remainders at p exactly when 2K divides that count (K = 2 to 16 at the first sixty odd primes,
-  no exception). That is exactly when the prime, browsed 2K at a time for an even K and 4K at a time for an odd one,
-  falls in the slot of 1 or in the last slot (K = 2 to 16 at the first 20,000 odd primes, no exception): two of the
-  2φ(K) slots the primes fall in. So the share of such primes is 1/φ(K): 1 at K = 2; 0.4997 at K = 3, 4 and 6 (cost 2);
+- **The count at a prime, read this way.** The shares at p that relating moves are a ring too (§3), of p + 1 or p − 1:
+  4 at 3 and at 5, 8 at 7, 12 at 11 and at 13, 16 at 17, 20 at 19, 32 at 31, each a multiple of 4, the four exact
+  points being among them at every prime. Its size is the ring's own, found from inside: the most steps any share takes
+  to come home (the odd primes below 200, exact). The edges of K slots between home and the horizon, which cost φ(K) on
+  the line, are remainders at p exactly when 2K divides that count (K = 2 to 16 at the first sixty odd primes, no
+  exception). That is exactly when the prime, browsed 2K at a time for an even K and 4K at a time for an odd one, falls
+  in the slot of 1 or in the last slot (K = 2 to 16 at the first 20,000 odd primes, no exception): two of the 2φ(K)
+  slots the primes fall in. So the share of such primes is 1/φ(K): 1 at K = 2; 0.4997 at K = 3, 4 and 6 (cost 2);
   0.2497 to 0.2498 at 5, 8, 10 and 12 (cost 4); 0.1664 to 0.1667 at 7, 9 and 14 (cost 6); 0.1249 at 15 and 16 (cost 8);
   0.1000 at 11; 0.0834 at 13. The price list of the capacity note's §5 and the primes are one fact from two sides: a
   capacity dear on the line has its edges as remainders at few primes, a cheap one at many. Classical: the primes
@@ -186,34 +187,34 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   cost is the series'.
 - **The bit is free everywhere.** K = 2 is the one capacity laid in fractions on the line, and its edge, the corner, is
   a remainder at every odd prime.
-- **The handover's circles have their own primes.** A prime whose count of shares is a power of 2 has a circle of
-  exactly a size the handover lays: 4 at 3 and 5, 8 at 7, 16 at 17, 32 at 31, 128 at 127, and 256, a byte, at 257; then
-  8,191, 65,537, 131,071, 524,287. These are the primes one less or one more than a power of 2 (Mersenne's and
-  Fermat's). Fermat's are also the primes that decide which K square roots lay on the line (Gauss 1801; Wantzel 1837).
-- **The same circle on the line.** The shares of both signs, closed at the horizon, are a circle, home and the horizon
+- **The handover's rings have their own primes.** A prime whose count of shares is a power of 2 has a ring of exactly a
+  size the handover lays: 4 at 3 and 5, 8 at 7, 16 at 17, 32 at 31, 128 at 127, and 256, a byte, at 257; then 8,191,
+  65,537, 131,071, 524,287. These are the primes one less or one more than a power of 2 (Mersenne's and Fermat's).
+  Fermat's are also the primes that decide which K square roots lay on the line (Gauss 1801; Wantzel 1837).
+- **The same ring on the line.** The shares of both signs, closed at the horizon, are a ring, home and the horizon
   opposite, and relating adds on it. The shares the K-fold takes home are K, equal steps of the heat apart, and they
-  relate as remainders add (K = 3, 5, 7, 9 and 11 in floating point, no exception): a copy of the K circle. The line's
-  circle holds one for every K at once, which is why any whole K serves there (R1661). At a prime the shares the K-fold
-  takes home are as many as the largest number dividing both K and the count there, and a circle (eleven primes, eight
-  K, exact, no exception). K slots between home and the horizon are half of the circle of 2K, which is why 2K is what
-  must divide the count at a prime.
-- **One circle, digits from both ends.** Browsing a whole number K at a time gives its last digit first. The K-fold on
+  relate as remainders add (K = 3, 5, 7, 9 and 11 in floating point, no exception): a copy of the K ring. The line's
+  ring holds one for every K at once, which is why any whole K serves there (R1661). At a prime the shares the K-fold
+  takes home are as many as the largest number dividing both K and the count there, and a ring (eleven primes, eight K,
+  exact, no exception). K slots between home and the horizon are half of the ring of 2K, which is why 2K is what must
+  divide the count at a prime.
+- **One ring, digits from both ends.** Browsing a whole number K at a time gives its last digit first. The K-fold on
   the line gives the first digit first: on the shares some power of the K-fold takes home it multiplies the place round
-  the circle by K, which drops the leading digit of the place written in base K (K = 3 on the 27 such shares, in
-  floating point; places rebuilt from their digits at K = 2, 3, 5 and 10). Classically the two are duals: for a prime
-  p, the whole numbers as p's size completes them, and the fractions with a power of p beneath taken up to whole
-  numbers (Prüfer's group), are each the other's dual in Pontryagin's sense (from a record). Whether that is what would
-  make the line's stage and a prime's kinds of one thing (§9) is not worked.
+  the ring by K, which drops the leading digit of the place written in base K (K = 3 on the 27 such shares, in floating
+  point; places rebuilt from their digits at K = 2, 3, 5 and 10). Classically the two are duals: for a prime p, the
+  whole numbers as p's size completes them, and the fractions with a power of p beneath taken up to whole numbers
+  (Prüfer's group), are each the other's dual in Pontryagin's sense (from a record). Whether that is what would make
+  the line's stage and a prime's kinds of one thing (§9) is not worked.
 - **All the stage (R1704).** Tom: "the fact that the first and last connect for any. size N is the most beautiful truth
   in math, I would not be surprised if this how readsb and writes are connected. furthermore, this has nothing to do
   with the paint, it's all the stage. the paint, the numbers or apples, is irrelevant to this property, is all the
-  stage." The join closes a circle of any size by one step: two places, the p + 1 of a prime, the line's continuum. The
-  circle, its join and the wrapping of any N onto K places say nothing of what is wrapped; the paint decides only where
-  a thing lies, and so whether its next step crosses. The whole numbers that count times round are the circle's own,
-  not anything painted on it: classically the winding number (the circle's loops are counted by the whole numbers;
-  Poincaré 1895, from a record). Put as one line: n = qK + r, r the place, which is what a read holds, and q the
-  crossings, which is what writes count; N is the two together and neither alone. That the join is how reads and writes
-  are connected is Tom's conjecture, recorded as one. Shown: the bit a cycle keeps is whether its handover crossed the
+  stage." The join closes a ring of any size by one step: two places, the p + 1 of a prime, the line's continuum. The
+  ring, its join and the wrapping of any N onto K places say nothing of what is wrapped; the paint decides only where a
+  thing lies, and so whether its next step crosses. The whole numbers that count times round are the ring's own, not
+  anything painted on it: classically the winding number (the circle's loops are counted by the whole numbers; Poincaré
+  1895, from a record). Put as one line: n = qK + r, r the place, which is what a read holds, and q the crossings,
+  which is what writes count; N is the two together and neither alone. That the join is how reads and writes are
+  connected is Tom's conjecture, recorded as one. Shown: the bit a cycle keeps is whether its handover crossed the
   join, and a slot among K is its crossings (above). Not shown: that every write is a crossing.
 - **Before the paint, and before number.** Tom: "but this is all created before the paint even appears, or numbe or
   fruit." A finite set of places with no last place must close: step from any place to its next and go on, and the
@@ -222,7 +223,7 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   cannot be matched one to one with a part of itself (Dedekind 1888, from a record). The paper has both halves: the
   capacity is finite (R1702), and the horizon is a place and no edge, relating always giving a share (R1630). So the
   join is there before any paint. Number comes after and takes a mark: the counting numbers begin at a first that
-  nothing leads to (Peano 1889, from a record), a circle cut at a marked place. The circle needs no mark.
+  nothing leads to (Peano 1889, from a record), a ring cut at a marked place. The ring needs no mark.
 - **The paint's two ends.** Tom: "think about what this means, despite not knowing the size of the paint, it still
   connexts the pants first and last items." The line has one far place, the horizon, the same to either side
   (classically the line closed by one point is a circle). A paint laid in order along it, its middle at the focus, has
@@ -340,7 +341,7 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   joined, the last piece's far end and the first's are one place, the horizon, and nothing is left out (R1630). Turn K
   equal slots by any share and one slot lies across the horizon, in two pieces without end: taken as one place it holds
   1/K as every other does (1,800 turnings, K = 2 to 64), and its two pieces apart are not alike, differing by up to
-  0.495 of the whole. And a ring of K pointers lies in the line's circle as its K-fold points, join on join (K = 2 to
+  0.495 of the whole. And a ring of K pointers lies in the line's ring as its K-fold points, join on join (K = 2 to
   40). Classically, the line with one point added is a circle, which finitely many pieces cover, and the open line is
   covered by no finitely many pieces with ends. What the join does not do is say how much each place holds: that is the
   map's (R1700, R1702). So the join is why K places can hold the whole, and the map is how the whole is shared among
@@ -370,7 +371,7 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   checks above. A ring of pointers followed from inside has no first place, no last and no gap: every place has a next,
   and with no pointer held as a mark nothing found by following tells a ring of N from a row without end that repeats
   every N (N = 5, 12, 37, K at a time). Laid on the line, the K places leave none of the weight unheld, the far end
-  being one place. And a ring of K lies inside every ring of mK, and inside the line's circle on its K-fold points, so
+  being one place. And a ring of K lies inside every ring of mK, and inside the line's ring on its K-fold points, so
   what it holds is the same whether a finer ring or a continuum lies under it: it cannot tell which. In that sense the
   continuity is the join's doing and nothing held: what is held is K places. The appearance is of no end and no break,
   and it lasts while no pointer is held as a mark; with one, the ring is found to have K places. Where it sits among
@@ -466,18 +467,18 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   every pointer back points at the place that, turned by that ring, gives this one (wrong 0). The places with nothing
   written are the primes. So the letters work because the number was never in the place. What a place is,
   arithmetically, is what the rings wrote there; a prime is a place no ring wrote on, and so the place where a new ring
-  begins. The split falls where Tom's conjecture above puts it: the rings are the capacity, K places rolled along N and
-  N never held; the record is the writes; and each write here is a join crossed and nothing more, an instance of
-  R1704's conjecture (the bit a cycle keeps is whether its handover crossed the join). The note's reading, not shown
-  beyond the sieve: that a write in general is a join's crossing recorded. What a write is stays not understood
-  (R1706). Asked "is this classical", looked up (three encyclopedia pages, a thin search): yes, the mathematics.
-  Marking the multiples of each prime and taking the unmarked for the primes is Eratosthenes' sieve. Striking each
-  composite once is in Euler's proof of the product formula, found again as a linear sieve by Gries and Misra (1978).
-  The wheel rolled along the number line, marking where it touches, is Pritchard's (1979 to 1987). Not on those pages,
-  and from memory: keeping the smallest factor at each place so that factorings are read back. Not found stated there:
-  that the sieve asks nothing of the labels, and the sieve said as rings rolled, joins crossed and a record written.
-  The first is the structuralist's commonplace; the second is this note's wording, and a wording, not a result. No new
-  number (R1698).
+  begins (R1712). The split falls where Tom's conjecture above puts it: the rings are the capacity, K places rolled
+  along N and N never held; the record is the writes; and each write here is a join crossed and nothing more, an
+  instance of R1704's conjecture (the bit a cycle keeps is whether its handover crossed the join). The note's reading,
+  not shown beyond the sieve: that a write in general is a join's crossing recorded. What a write is stays not
+  understood (R1706). Asked "is this classical", looked up (three encyclopedia pages, a thin search): yes, the
+  mathematics. Marking the multiples of each prime and taking the unmarked for the primes is Eratosthenes' sieve.
+  Striking each composite once is in Euler's proof of the product formula, found again as a linear sieve by Gries and
+  Misra (1978). The wheel rolled along the number line, marking where it touches, is Pritchard's (1979 to 1987). Not on
+  those pages, and from memory: keeping the smallest factor at each place so that factorings are read back. Not found
+  stated there: that the sieve asks nothing of the labels, and the sieve said as rings rolled, joins crossed and a
+  record written. The first is the structuralist's commonplace; the second is this note's wording, and a wording, not a
+  result. No new number (R1698).
 - **Circles are the double vantage's.** Tom, told that classical pays π only over all the primes together: "if it's
   using circles, that is the dhv" It sorts the two tellings of the sieve. The classical one uses circles that have a
   size. Pritchard's wheel is "a circle of circumference" the product of the primes so far, rolled along the number
@@ -490,10 +491,10 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   rings is a reproduction, in the single vantage's terms, of what classical tells with the double vantage's circles
   (R1598). That they agree here is found, not owed: the two are different things and need not agree (the next bullet).
   Two cautions. A classical author may mean the circle only as a picture of counting round; what the telling needs is
-  still a circumference, a number, where the ring needs a join. And this note, R1704 and the paper have themselves said
+  still a circumference, a number, where the ring needs a join. And this note, R1704 and the paper had themselves said
   "circle" for the joined ring ("K places are a circle by one join", "the line's circle"): by Tom's sentence that word
-  is the double vantage's, and "ring" is the one for places joined. Those are not reworded here. No new check; no new
-  number (R1698).
+  is the double vantage's, and "ring" is the one for places joined. They are reworded since (R1711), "circle" kept
+  where classical or the double vantage speaks and in quoted words. No new check; no new number (R1698).
 - **The two vantages are not the same, and need not agree.** Tom, of the bullet above: "shv and dhv are not the same.
   they are fundamentally different, that typically give identical resukts but need not." Where they part among the
   primes, checked in scratch (not committed; both numbers classical). The ring's side says a share, fixed from the
@@ -512,7 +513,7 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   a count asked of a row. Neither number is wrong and neither is new (R1698). Since Tom's "Record the ruling" his
   sentence is a ruling (R1710).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
-  names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
+  names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
   (R1698).
 
@@ -526,10 +527,10 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   size; a weight appears once size is taken. The sizes are the line's and one for each prime and no others (Ostrowski
   1916), so the kinds would be the Cauchy and the primes, a complete list. For every fraction its sizes multiply to 1,
   which is why the total on the line is fixed by the counts at the primes.
-- **What the line and every prime have alike (after R1704).** The composition closes into a circle at each: the
-  continuum of shares on the line, and by remainders a circle of p + 1 or p − 1 at every odd prime below 200 (§3). The
-  join is one step at every size, and no size is taken in saying so. If there is a stage before size, the closed circle
-  is the candidate for it; this is still the possibility of this section and no more.
+- **What the line and every prime have alike (after R1704).** The composition closes into a ring at each: the continuum
+  of shares on the line, and by remainders a ring of p + 1 or p − 1 at every odd prime below 200 (§3). The join is one
+  step at every size, and no size is taken in saying so. If there is a stage before size, the closed ring is the
+  candidate for it; this is still the possibility of this section and no more.
 - **What may be missing** (from memory, not worked, not looked up). On the line alone the fractions are dense, and at
   one prime alone; taken on the line and at every prime together they are discrete, each pinned down, with a finite
   amount left over. A fraction's shells (§4) are a finite address that fixes its endless address on the line. And all
@@ -548,15 +549,15 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   cycle.
 - **What is a prime's.** Slots named by fractions at no cost; every share an edge; at the primes with a prime share,
   relating turned to scaling and a fraction's factoring read as shells.
-- **On K.** A prime is a K browsed, and every K is its primes' browses. The slots of a browse are a circle, the first
-  joined to the last, with arithmetic on it and no N. The line's circle of shares holds every K's circle; a prime's
-  circle of shares has p + 1 or p − 1, its own size, found from inside. The circle is closed by one join, last to
-  first, with no total; the join is where a turn is registered, and the bit a cycle keeps is whether its handover
-  crossed it. None of it needs numbers: numbers, like fruit, are the paint, and the join is all the stage (R1704). That
-  the join is how reads and writes are connected is Tom's conjecture, not shown. A prime itself needs no number: a ring
-  of places that every turning takes one place through every place. Fermat's, Wilson's and Euclid's theorems and unique
-  factoring are statements about such rings, whatever lies in the places; the order of the primes by size is the row's,
-  counted. That primes are misunderstood for want of that split is Tom's conjecture too.
+- **On K.** A prime is a K browsed, and every K is its primes' browses. The slots of a browse are a ring, the first
+  joined to the last, with arithmetic on it and no N. The line's ring of shares holds every K's ring; a prime's ring of
+  shares has p + 1 or p − 1, its own size, found from inside. The ring is closed by one join, last to first, with no
+  total; the join is where a turn is registered, and the bit a cycle keeps is whether its handover crossed it. None of
+  it needs numbers: numbers, like fruit, are the paint, and the join is all the stage (R1704). That the join is how
+  reads and writes are connected is Tom's conjecture, not shown. A prime itself needs no number: a ring of places that
+  every turning takes one place through every place. Fermat's, Wilson's and Euclid's theorems and unique factoring are
+  statements about such rings, whatever lies in the places; the order of the primes by size is the row's, counted. That
+  primes are misunderstood for want of that split is Tom's conjecture too.
 - **On the question asked.** Primes and the Cauchy map are the same kind of object in this sense and no further: one
   composition, one formula for its unchanged weight, size taken on the line or at a prime, and the total on the line
   fixed by the counts at the primes. It is not shown that there is a relation space at a prime, or anything read there
