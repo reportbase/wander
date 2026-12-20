@@ -101,6 +101,9 @@ is the relation space's, the map's and the paint's (R1707).*
 *20 December 2026: §5 gains "Parallax compares pointers": a place in thumbs from two rings and the link, the pointers
 compared and none followed, the value the record the moves leave (R1708).*
 
+*20 December 2026: §5 gains "Strengths are told against each other": a strength comes out only against another, by
+which way two tip, as a share (R1709).*
+
 ---
 
 ## Opening
@@ -656,6 +659,14 @@ places on the rings and the link. The pointers are compared, this one with that 
 asked of the thing but that it is the same thing in both rings, so the place comes out the same whatever the thing is.
 With the pivot moved by halving, each move leaves a bit and the record of the bits, read back, is the place. The value
 is the record the moves leave; it is not fetched from the thing (R1708).
+
+**Strengths are told against each other.** Pointers compared give places and nothing of how strong a thing is: the
+places are the same whatever the strengths. A strength is told against another. Two things on a link, the pivot between
+them moved by halving, each move asked only which side is down: the answer is a bit, and the record of the bits, read
+back, is the share B/(A + B), the same when both are scaled alike. So a strength alone has no value; one taken as the
+thumb, the rest are in thumbs. Three questions, then, by what they ask of what is pointed at: same or different, of
+two, gives places; which is more, of two, gives shares of strength; how much, of one, is an amount, and is not read
+(R1709). The balance is the lever's, classical, and here a picture (§5; R1654).
 
 **The record.** The world's state is the record of its writes, kept nowhere else (R1607). A total is either declared (V
 = H, with π) or counted (finitely many writes, no declaration; a count gives a size); an open sweep has neither, so a
