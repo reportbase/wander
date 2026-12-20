@@ -10727,6 +10727,20 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   line and every prime have alike, the closed circle, still a possibility. That the circle's loops are counted by the
   whole numbers was looked up (two encyclopedia pages); the line wrapping onto the circle was not found stated in what
   was read of them. Nothing run; the bit and the slot as crossings were checked exactly the turn before, in scratch.
+- **The join: the paint's two ends** (20 Dec 2026; Tom: "the toolbar in games does this, k is the number of buttons
+  that are visible."; "think about what this means, despite not knowing the size of the paint, it still connexts the
+  pants first and last items."; then "yes" to adding it to "The join"). Under R1704, no new ruling and no change to
+  CLAUDE.md. The line has one far place, the horizon, the same to either side, so a paint laid in order along it has
+  its first and last items in the two slots adjoining the horizon exactly when it runs past the last inner edge (K = 2
+  to 64, N from 11 to a million and one, 75 cases, no exception), and an endless paint has both ends there: the stage
+  joins a paint's ends with no count of what lies between. From inside a paint then has no end, only neighbours: a ring
+  of N seen K at a time shows the same windows as an endless row repeating every N. N is had from inside only by
+  marking an item and counting until it comes round, a record: the paint's size is never read, it is counted, and what
+  is counted is crossings of the join (R1607). Classical, from records: the line closed by one point is a circle, and
+  the line laid round the circle covers it. The games toolbar: K is the chips shown and the wrap is by index; its code
+  uses the count of buttons twice, to wrap and to space (tan(π/n)), neither needed (links and a step from K would do);
+  read, not changed. *Reads and Writes* §5 "The join"; `plans/stage-at-a-prime.md` §8. Checks in scratch, no run; no
+  new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

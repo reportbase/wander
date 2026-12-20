@@ -78,6 +78,10 @@ work with fruit. numbers and fruit are the paint.").*
 place what a read holds and the crossings what writes count; that the join connects reads and writes recorded as a
 conjecture (Tom: "it's all the stage"; then "yes").*
 
+*20 December 2026: "The join" gains the paint's two ends: they meet at the horizon whatever the paint's size, so from
+inside a paint has no end, and its size is counted, never read (Tom: "despite not knowing the size of the paint"; then
+"yes").*
+
 ---
 
 ## Opening
@@ -687,8 +691,16 @@ handover of a share passes the horizon exactly when the share is past the corner
 crossings in K steps (K = 2 to 16, exact in whole numbers; `plans/stage-at-a-prime.md` §8). So the place is what a read
 holds, the crossings are what writes count, and N is the two together, had by neither alone (R1675, R1607). That the
 join is how reads and writes are connected is a conjecture: what is shown is the bit and the slot as crossings, not
-that every write is one. The pieces are classical (division with remainder, the doubling map and its digits, the
-winding number), and there is no number the classical account lacks (R1698).
+that every write is one. A paint's own two ends meet at the join too. The line of shares has one far place, the
+horizon, the same to either side, so a paint laid in order along it, however long, has its first and last items in the
+two slots adjoining the horizon once it runs past the last edge, and an endless paint has both its ends there: the
+stage joins them with no count of what lies between. So from inside a paint has no end: its end is one more pair of
+neighbours, and a ring of N items seen K at a time shows what an endless row repeating every N shows. N is had from
+inside in one way only, by marking an item and counting until it comes round again, which takes a record: the size of
+the paint is never read, it is counted, and what is counted is crossings of the join (R1607). The games page's toolbar
+ring is the example, K the buttons shown (R1574). The pieces are classical (division with remainder, the doubling map
+and its digits, the winding number, the line closed by one point and the line laid round the circle), and there is no
+number the classical account lacks (R1698).
 
 **One write, two routes: a guarantee.** A write of K slots can be had two ways.
 - **Held whole.** Every two neighbouring spans of equal heat are a fair beam, K − 1 beams in a tree. With the paint in
