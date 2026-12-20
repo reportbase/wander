@@ -401,6 +401,22 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   would have to be: the note's reading, not shown. What a write is stays not understood (R1706), and that parallax is
   how the pointers come to values is recorded as Tom's. From memory, not looked up: triangulation by intersection in
   surveying; a star's distance as the reciprocal of its parallax. No new number (R1698).
+- **Parallax on the pointers themselves.** Tom: "but maybe parallax can work with pointers directly and not need to
+  dereference." It can; checked in scratch (not committed). A routine is given two rings laid from pivots a link apart
+  and nothing else. It compares pointers, this one with that one, and follows none: 900 scenes of five things (K = 16,
+  64, 256), 4,500 pairs of places, none wrong, and the same pairs whether the things are apples, carrots, numbers,
+  nothing at all, or sealed things that raise if anything is asked of them. A pointer compared is not a pointer
+  followed: comparing asks which place, never what. So the bullet above should not have said "dereference": no pointer
+  is followed to a value at any step. What comes out is a pair of places, one on each ring. With the pivot moved by
+  halving on the ring of four, each move asks only which place holds this pointer now, the answer is a bit, and the
+  record of the bits read back is the place in thumbs: 3,000 sealed things, 42 bits each, none wrong. The value is not
+  fetched from the thing; it is the record the moves leave beside it. Two things the check found needed. The comparing:
+  where a place says only that something is there, two things give two readings of the same two rings, and of 1,939
+  such pairs of rings at K = 16, 338 put a thing at a depth it has in neither cell of the other reading
+  (triangulation's false intersections; from memory, not looked up). And a pointer a thing: five pointers at one and
+  the same apple are one pointer, so five apples are five things. The note's reading, not shown: a bit is the record
+  (R1644), so on this account reading and the moved pivot work on pointers throughout, and a value first appears as a
+  record of moves. What a write is stays not understood (R1706). No new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

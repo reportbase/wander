@@ -10916,6 +10916,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   ring of four the pivot moved by halving places a thing exactly, a bit a move (4,000, bad 0). The value is a place in
   thumbs, never what the thing is, and it needs a ring kept while another is laid. Classical triangulation; what a
   write is stays not understood (R1706); no run (R1698).
+- **Parallax on the pointers themselves** (20 Dec 2026; Tom: "but maybe parallax can work with pointers directly and
+  not need to dereference."). No ruling. The prime-stage note §8 gains a bullet with a scratch check (not committed): a
+  routine given two rings compares pointers and follows none, and gets every pair of places right (900 scenes, 4,500
+  pairs, eight kinds of thing, some sealed against being looked into); on the ring of four with the pivot moved by
+  halving, the record of bits read back is the place (3,000 sealed things, none wrong); without comparing, two things
+  give two readings (338 of 1,939 pairs of rings at K = 16 part in depth); and each thing must be its own pointer. The
+  entry above's "dereference" is withdrawn there: no pointer is followed to a value. What a write is stays not
+  understood (R1706); no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
