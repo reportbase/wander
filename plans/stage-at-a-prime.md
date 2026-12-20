@@ -809,6 +809,19 @@ found from inside by composing until home returns. Counted in scratch on the 348
   on one side is a loss on the other", "the trade is the relation", "if the trade has to be added". They mean the
   comparison, and could be reworded to say so. One sweep over every value of a, b and c also reads as one relation
   space of three, not three sweeps; still not ruled.
+- **Sweep and relation space.** Tom: "You can't index into a relation space for example. So a sweep and a relation
+  space are the same. Should we drop sweep.?" What the paper has now: §1 defines the sweep as every way the two can
+  stand, all at once, and §3 says a read "holds a relation space whole: the sweep, every way a and b stand"; that is
+  one thing named twice. "Sweep" also has to be fenced off from what the word suggests (not walked, run or covered,
+  R1584; not iterated or indexed, R1643, R1596), which "relation space" does not need. Counted: 54 uses in *Reads and
+  Writes* (34 in Part I) against 85 of "relation space"; 68 in CLAUDE.md; 54 pages. What each use would become, read
+  from Part I: "the sweep", "the whole sweep" are the relation space; "one sweep, one bit" and "log₂ K sweeps" are
+  reads, R1664's own words; "the next sweep" is the next read; "a sweep about a direction" (three parties, §5) is the
+  pair about it. One use has no word ready: the open sweep against the sweep between two picked points (R1670), which
+  would be a relation space with a horizon and one without. And "relation space" already serves both for the kind (h
+  and v, R1692) and for each case of it (two points and every way they relate, R1679); "sweep" was carrying some of the
+  second. Ours: drop it from new writing and from the paper's body, keep it in quoted rulings, in SPN, in the pages'
+  names and in draw's papers, with one line saying it is the older word. Not ruled.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
