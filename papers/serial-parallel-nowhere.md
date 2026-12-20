@@ -9547,6 +9547,31 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     *Reads and Writes* Parts II and III, the pages and draw's papers keep that word as they stand.
   - **What it settles.** R1722 left the scope asked of Tom; the scope carried out there (Part I, with one line at the
     head of Part II) is the scope. No further rename. A rewording, no new number (R1698).
+- **R1724** (20 Dec 2026; Tom: "Seems like they are the same thing a b is h v. So H becomes A and V becomes B"; "Rename
+  in the paper"). a and b are h and v; the letters are a, b, A and B. Supersedes R1721's letters for directions;
+  refines R1694, R1682, R1692.
+  - **The ruling.** a and b are h and v, one thing under two pairs of letters: the one relation space identified
+    (R1692, R1693). The letters are a and b for the two relations, unit relations from 0 to 1 with no length, and A and
+    B for the same two given lengths. V = H is B = A, V* is B*, the slope s = b/a, the third party c and C where it was
+    v₂ and V₂. The case rule is unchanged in the new letters: never read b as B or b/a as B/A; the only bridge is a
+    unit relation times its breadth.
+  - **What it changes.** R1721 kept a, b and c where the relation space is stated and h, v and v₂ where it is drawn as
+    directions; there is now one set. R1682's "canonical example, not its definition" and R1694's "relation space is h
+    and v" come to one thing: a and b are that relation space. R1694's line at the change of case stands, as a and b
+    against A and B.
+  - **Carried out.** *Reads and Writes*, the three parts: 346 uses reworded (h, v, H, V, v₂, V₂ and their products),
+    Part II titled "Geometry, a and b completed" and Part III "a and b in other stuff". Letters in the way were moved:
+    a second slope t where it read a, the exponents of §11's monomials p, q and r, Pythagoras's sides x, y and r, a
+    baseline ℓ, a bounce's height y, the altitude α, two points P and Q, the beam's reading x. Left, with their own
+    meanings: the handover h(s), the tick h, a speed v, a visibility V, the detectors H1 and L1, an entropy H, a lens's
+    f/v, the quadruple (a; v), Euler's V − E + F, hours, two balls A and B, two strengths A and B on a beam. CLAUDE.md:
+    a line under Wording and a paragraph at the head of its section on the case.
+  - **What keeps its letters.** Quoted words, this record, earlier lines of CLAUDE.md, the paper's dated header lines,
+    the plans, the pages and their names (`h-limits.html`, `h-chain.html`, the H dial) and draw's papers and labs. SHV
+    and DHV are unchanged.
+  - **Not ruled.** That the relation space becomes geometry when a and b are given lengths (Tom: "Maybe the relation
+    space becomes geometry when a b becomes h v with length"), and that a write needs scale. A relettering, no new
+    number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11513,6 +11538,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   counted in *Reads and Writes*: h 127, v 86, H 106, V 78, nearly all in Parts II and III; A and B already stand there
   as two strengths on a beam (fits), a baseline B and two balls (would take other letters). How far the rename goes is
   asked of Tom.
+- **a, b, A and B through the paper** (20 Dec 2026; Tom: "Rename in the paper"; R1724). *Reads and Writes* reworded in
+  its three parts, 346 uses; the letters moved out of the way and the ones left with their own meanings are listed in
+  R1724. Checked by a word-by-word comparison with the version before: every change is one of the letters, a listed
+  move or a reworded sentence. CLAUDE.md gains the rule and a paragraph at the head of the case section; its earlier
+  lines, the pages, the plans and draw keep h, v, H and V.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
