@@ -10667,6 +10667,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   2 is free on the line and at every odd prime; the powers of 2 are the capacities at Mersenne's and Fermat's primes
   (256 at 257). It does not say which K anything has on the line (R1661), and there is no new number (R1698). Counts in
   scratch, no run. *Reads and Writes* §3, "The same heat at a prime".
+- **The stage at a prime: a prime is a K browsed** (20 Dec 2026; Tom: "the think about k is that you browse n, k at a
+  time. the reader has no concept of n."; "and k is presented as a circle, with the first item connecting to the last
+  item"; then "yes" to rewriting the section; `plans/stage-at-a-prime.md` §8). The section's first pass called the
+  count of shares at a prime, p + 1 or p − 1, the capacity there; that count is of everything on that stage, an N, and
+  the section is rewritten with the prime as the K. Browsing K at a time is taking remainders: n = qK + r, r the slot,
+  q how many times round and had only by counting, so what is held has no N (R1675); the slots are a circle, the first
+  joined to the last, with exact arithmetic on it (Gauss 1801); q browsed in turn is the next digit, so N comes in only
+  as the record, counted (R1607); at a prime no whole number is far; a browse of ab is a's and b's side by side and of
+  p² two acts of p, so every browse is its primes' browses, which is unique factoring; the primes fall evenly in φ(K)
+  of a browse's K slots (ten K, each slot within 0.0003; Dirichlet 1837), and the earlier 1/φ(K) is that fact: 2K
+  divides the count at p exactly when p falls in two named slots of a browse 2K or 4K at a time (K = 2 to 16, 20,000
+  primes, no exception). The line's circle of shares holds a copy of every K's circle (the shares the K-fold takes home
+  relate as remainders add), and K slots between home and the horizon are half of the circle of 2K. Whole numbers
+  browsed give the last digit first and the K-fold on the line the first; classically the two are duals (Pontryagin;
+  Prüfer's group, from a record), not worked further. No numbered ruling was made: N never read is R1675, and the
+  circle is recorded in Tom's words. No corner or thumb is named on a circle of remainders; classical, no new number
+  (R1698). Checks in scratch, no run. *Reads and Writes* §3, "The same heat at a prime".
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
