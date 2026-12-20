@@ -11443,6 +11443,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   t for the turn, and the photon-counting passage's half-slopes (§15) are s and t. Left, not slopes: Pythagoras's a² +
   b² = c² and Menger's a²b²c² (a triangle's sides, the classical letters), Legendre's 4^a(8b + 7) (exponents), the
   turn's quadruple (a; v), and the shift s ↦ s + c. Nothing was run.
+- **Corner and balance point** (20 Dec 2026; Tom: "How about renaming corner to balance point, relation space balance
+  point"; the prime-stage note §8). The note sets out what "corner" does now (geometry's word, the square chart's),
+  where the paper already says balanced and level, and three cautions: a weight's balance point is its mean, where this
+  place is the stage's median with no mean (R1718); the loads on a balance beam are buckets (R1681) and the beam is the
+  write's candidate picture (R1654); and the size (178 uses in the paper, 90 in CLAUDE.md, 81 pages). Ours: "balance
+  point" in Part I, "corner" where drawn. Asked of Tom.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
