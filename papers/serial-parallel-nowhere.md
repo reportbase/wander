@@ -9079,6 +9079,32 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **The ruling.** The Cauchy is a density map, and what it is to a read is the thing its capacity is calibrated against: K slots, each 1/K of the heat, their edges laid from the map and K alone (R1657, R1675, R1687), by the handover's signs with no total and no π (HOV, UNQ; R1644). Calibration is against the stage, never against the paint: the map says nothing of the paint (R1699), so the calibration is the same whatever arrives, whether it moved or stood still, and whatever N. What the paint fills of a calibrated capacity is the play's, measured (within 10⁻⁴ bits of log₂ K on LIGO and KiDS, BIT run 1; less under a paint that is not even).
   - **What it does not change.** K is still set after the thumb and is no fixed property of a thing (R1661); the map is still a premise (R1695); "the read can calibrate" is Tom's wording, and the papers say the capacity is calibrated against the map, naming no one who calibrates (R1332, R1669). It commits to no number the classical account lacks (R1698): equal-weight slots carrying the most bits is the quantile quantizer's classical result.
   - **Claude's reading, not ruled.** A write keeps one slot of K, so the map that calibrates the capacity is what gives a write its unit, one of K, the same at every cycle and under every paint. That is a second place the Cauchy touches the write, beside the pair (`plans/far-end-twice.md`), and like it shows no record kept.
+- **R1701** (20 Dec 2026; Tom: "just by picking a point from a pivot creates catchy and a complete geometry.  but picking a point is not even necessary, it's just direction the relation space is facing.", then "nothing  picks a point, they are just facing and  their capacity forces a selected point.", then "the thumb works a metaphor if it means what is forced by the capacity of the read").
+  - **The ruling.** Nothing picks a point. A thing faces, and the read's finite capacity forces a selected point. The
+    parts, each with its owner:
+    - **The facing** gives the relation space its orientation: which end is home (all a), which the horizon (all b).
+      In shares the read needs nothing more. The corner s = 1 and the heat 1/(1 + s²) carry no scale and no point; the
+      weight stays the premise of relations composed (R1686, R1695).
+    - **The capacity** forces *that* a point is selected. K slots must have edges (the first the corner, at K = 2,
+      fixed by the exchange with no thumb), and they cannot leave a continuous paint unheld, so a slot is kept each act.
+      A capacity is never done with a continuous paint, moved or still (`plans/calibrated-capacity.md` §4), so the
+      selection comes again every act.
+    - **Which slot is kept** is the play's: the write's tip is injected from outside (R1669).
+  - **The thumb, as a metaphor.** "The thumb" stays, as a metaphor for what the read's capacity forces: the selected
+    point, and the gap a write leaves between the old pivot and the new. It is never a choice and never a length the
+    read holds. Where amounts are laid on the relation space it is the Cauchy's scale parameter (classically a fitted
+    amount, the write's, R1699), and the metaphor names where that scale comes from: the capacity, through the write.
+  - **What it revises.** R1633: the read is the relation space and its orientation; the selected point is forced by its
+    capacity and kept by a write. R1631: "take any point, pick another" describes the outcome, never an act; nothing
+    selects the pair, and nothing picks either. R1677: the corner is s = 1 in shares, and the thumb places it among
+    amounts. Wording: "faces" as a verb, R1624's orientation; the noun "facing" stays the double vantage's (R1637,
+    R1679).
+  - **What it does not change.** No number the classical account lacks (R1698): a finite-state system on a continuous
+    input must quantize, and which cell is kept is the input's, classical quantization. The browse cycle already ran
+    this way (the kept slot's middle the next pivot, the old pivot the picked point); the ruling puts it at the start.
+  - **Flagged, not ruled (Claude).** R1661 says K "is set after the thumb", the thumb placing the read and K setting
+    how focused it is. Under R1701 the order reads the other way: what the thumb names is forced by the capacity. Whether
+    R1661's order is withdrawn is Tom's.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
