@@ -10784,6 +10784,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   own play (R1636), and a paint laid by a rule tells of the ring through the rule. The number of a ring is not in the
   ring, a count writes it; larger and smaller are had with the join forgotten, a prime with the join kept. No check
   run; no new number (R1698).
+- **Fruit, vegetables and numbers together** (20 Dec 2026; Tom: "the pointers could point to fruit vegetables and
+  numbers together."). No ruling. The prime-stage note §8 gains a bullet: a ring whose places point at a mixed lot
+  tests prime as before (897 rings), and statements sort by what they ask of what is pointed at: nothing (a prime,
+  turnings, the join, unique factoring, Euclid), same-or-different only (Fermat's arrangements; an apple, a carrot and
+  7 on rings of 2 to 10 places), or an order or arithmetic among them (remainders, the even paint), which a mixed ring
+  cannot be asked. Scratch check, not committed; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
