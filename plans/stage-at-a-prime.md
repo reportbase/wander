@@ -470,8 +470,14 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   N never held; the record is the writes; and each write here is a join crossed and nothing more, an instance of
   R1704's conjecture (the bit a cycle keeps is whether its handover crossed the join). The note's reading, not shown
   beyond the sieve: that a write in general is a join's crossing recorded. What a write is stays not understood
-  (R1706). Classical: Eratosthenes' sieve kept with its smallest-factor links, and the division of n by K; from memory,
-  not looked up. No new number (R1698).
+  (R1706). Asked "is this classical", looked up (three encyclopedia pages, a thin search): yes, the mathematics.
+  Marking the multiples of each prime and taking the unmarked for the primes is Eratosthenes' sieve. Striking each
+  composite once is in Euler's proof of the product formula, found again as a linear sieve by Gries and Misra (1978).
+  The wheel rolled along the number line, marking where it touches, is Pritchard's (1979 to 1987). Not on those pages,
+  and from memory: keeping the smallest factor at each place so that factorings are read back. Not found stated there:
+  that the sieve asks nothing of the labels, and the sieve said as rings rolled, joins crossed and a record written.
+  The first is the structuralist's commonplace; the second is this note's wording, and a wording, not a result. No new
+  number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

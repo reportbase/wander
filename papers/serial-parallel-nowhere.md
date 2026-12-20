@@ -10996,6 +10996,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   read back gives every place's factoring with repeats (wrong 0), one reading only whichever way it is followed (0 with
   more), and the places with nothing written are the primes. Each write in it is a join crossed, an instance of R1704's
   conjecture; that a write in general is that is the note's reading, not shown. Classical; no run (R1698).
+- **Is the sieve classical** (20 Dec 2026; Tom: "is this classical"). Yes, the mathematics; looked up on three
+  encyclopedia pages, a thin search. Eratosthenes' sieve marks multiples and takes the unmarked for primes; each
+  composite struck once is in Euler's proof of the product formula and Gries and Misra's linear sieve (1978); the wheel
+  rolled along the number line is Pritchard's (1979 to 1987). Keeping the smallest factor to read factorings back is
+  from memory. Not found stated there: that the sieve asks nothing of the labels, or the sieve said as rings rolled,
+  joins crossed and a record written; the second is the note's wording, not a result. The prime-stage note's bullet now
+  says so in place of "from memory".
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
