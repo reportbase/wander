@@ -513,6 +513,36 @@ found from inside by composing until home returns. Counted in scratch on the 348
   do not have. It is one of the seams (R1606), of the kind where the questions differ (R1612): a share asked of rings,
   a count asked of a row. Neither number is wrong and neither is new (R1698). Since Tom's "Record the ruling" his
   sentence is a ruling (R1710).
+- **The first conjecture, tried on three more records.** Tom: "Test the conjecture" R1704's first conjecture is that
+  the join is how reads and writes are connected, and a write has been a join's crossing in three places: the bit a
+  cycle keeps, a slot among K, the sieve's marks. Three records in this note had not been asked: pairing off (R1709),
+  the balance (R1709) and parallax by a moved pivot (R1708). Each procedure was run as it stands, and beside it a ring
+  of pointers made of that procedure's own things, stepped round, its join's crossings counted (scratch, not
+  committed). Pairing off: the smaller lot is the ring, rolled along the larger; the tally is the crossings, what is
+  left over is the place the roll stopped at, and that many places are the next ring (2,000 pairs of lots up to 200,
+  8,993 acts, wrong 0). It ends when a ring lands on its own join, and that ring is the two lots' common measure (2,000
+  of 2,000; Euclid's). The balance: the two lots together are the ring, the walker B places from the mark, and each
+  move carries the arc from the mark on again; the tip is whether the carried arc crossed (1,500 pairs, 12 tips each,
+  wrong 0). Parallax: the link is the ring, halved each move and rolled along what the last move left over; the move is
+  the crossing (450 records of 14 moves from the ring of four, wrong 0). So in all six what is written is how many
+  times round, and what is not written is the place, which is what the next act starts from: n = qK + r again, q
+  written and r held (R1704).
+- **What that test can and cannot say.** It could hardly have failed: any record that is a division with a remainder is
+  a count of crossings, by what division is. What was open was whether the ring is the procedure's own, and it is in
+  each (the smaller lot, the two lots, the link), though for the balance the ring is built from the lots and is nothing
+  a beam shows. Three things came out that were not put in. A place on the join has two records: 501 of the 1,500 pairs
+  gave two records of tips, one with the crossing counted on arriving at the mark (level falls to B) and one on leaving
+  it (level falls to A), and they are all and only the pairs whose carried arc lands on the join. The ring does not say
+  which; a rule does (classically 0.1000… and 0.0111…; the tie named in R1646). Which ring is not settled by the share:
+  for the same B/A the balance's tips and the cycle's bits (the handover in slopes, the horizon crossed) agree in the
+  first bit always (2,978 of 2,978, the corner) and then part (0.92 and 0.78 of pairs at the second and third, then
+  about a half), the balance stepping by doubling a place along the link and the cycle by the turn; only the corner's
+  bit is the same on both. And a crossing is not all of a record: the sieve also leaves a pointer where it crosses, and
+  every record keeps its crossings in order, which no crossing says. So the conjecture has six instances and no
+  exception, on a test that could not easily have made one. What a write is beyond a crossing counted (the rule at a
+  tie, which ring, the pointer left, the order kept) is where it stays not understood (R1706, R1713). Classical
+  throughout: division with remainder, Euclid's taking away in turn, a number's binary digits as the crossings of a
+  place doubled round (from memory, not looked up). No ruling; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
