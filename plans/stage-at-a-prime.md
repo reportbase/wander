@@ -634,16 +634,16 @@ found from inside by composing until home returns. Counted in scratch on the 348
   multiplier shares no factor with the ring's count, and compose as multipliers do (Ding and Zieve, arXiv:2103.08128;
   from summaries); §5's handover is the multiplier 2, into and not onto, as that rule gives. The whole numbers from the
   ring: the circle's loops are the whole numbers (the fundamental group; Licata and Shulman 2013, arXiv:1301.3443,
-  prove it with the circle given as one point and one loop, the abstract read, and from memory the whole numbers are
-  defined there beforehand and shown to match); and the carry is the classical name for the crossing written, a
-  2-cocycle that builds the remainders at 100 from two copies of the remainders at 10 (Isaksen 2002, *American
-  Mathematical Monthly* 109(9), 796–805, crediting Dolan; from an encyclopedia page). The automaton's commonplace found
-  no source in one search and stays from memory. What classical has and the chain has not: a home where both live (the
-  half-plane with the modular group; the line at every prime and at the line together). What the chain has and was not
-  found there: the premise, a finite capacity with no N, and the two got from it in one order. Not searched: books, the
-  full papers, the constructive and finitist literature beyond one search. So the candidate stands as an assembly and a
-  derivation on a thin search (R1619), with no number the classical account lacks (R1698). Recorded so after the search
-  (R1716).
+  prove it with the circle given as one point and one loop, and the whole numbers defined beforehand as a datatype of
+  their own, then shown to match; read in the paper since); and the carry is the classical name for the crossing
+  written, a 2-cocycle that builds the remainders at 100 from two copies of the remainders at 10 (Isaksen 2002,
+  *American Mathematical Monthly* 109(9), 796–805, crediting Dolan; from an encyclopedia page). The automaton's
+  commonplace found no source in one search and stays from memory. What classical has and the chain has not: a home
+  where both live (the half-plane with the modular group; the line at every prime and at the line together). What the
+  chain has and was not found there: the premise, a finite capacity with no N, and the two got from it in one order.
+  Not searched: books, the full papers, the constructive and finitist literature beyond one search. So the candidate
+  stands as an assembly and a derivation on a thin search (R1619), with no number the classical account lacks (R1698).
+  Recorded so after the search (R1716).
 - **The circle given, the ring built.** Tom, as R1716 was recorded: "Classical takes the circle as a given, we build it
   up." It is what the search's nearest pieces share. McCullagh's point stands in a half-plane held whole; Series's
   geodesics cross a plane already tiled; Poincaré's loops go round a circle that is there; Licata and Shulman's circle
@@ -651,6 +651,32 @@ found from inside by composing until home returns. Counted in scratch on the 348
   earlier, from a capacity of K places with no last place, and the ring is what that must be (the pigeonhole), closed
   from inside by the join (R1711). What the build still puts in is the capacity itself and what the bullet above lists;
   it is not from nothing. Folded into R1716.
+- **Searched deeper: where classical builds a circle.** Tom: "Search deeper" Twelve more web searches; one paper read
+  in part (Licata and Shulman 2013, its first four pages), one read whole as a page (Chin, Jung and Markowsky 2019),
+  two encyclopedia pages; still no book. The two derived together, or a circle built from a finite capacity with the
+  whole numbers and the Cauchy after it: still not found. What was found narrows the candidate. Step two has classical
+  names: a cyclic order on a finite set is the same as a permutation with a single cycle (axioms from Huntington 1916,
+  1924; an encyclopedia page), and one thing applied over and over in a finite set gives a tail and then a cycle, the
+  cycle alone when nothing is left behind (a semigroup with one generator, its index and period; the *Encyclopedia of
+  Mathematics*). Steps three and four have one too: a cyclic order K unrolled along a line is Z × K, its universal
+  cover, with coverings of n turns for finite n (the same page); that is n = qK + r as the pair (q, r), and the whole
+  numbers are given there to unroll with. Where classical builds a circle, it builds it from the whole numbers already
+  had: as the Z-torsors, from the whole numbers and their successor (Bezem, Buchholtz, Grayson and Shulman 2021,
+  *Journal of Pure and Applied Algebra* 225, 106687; from a summary), or as the completion of the finite rings at a
+  prime joined one inside the next (Prüfer's group; an encyclopedia page). Licata and Shulman give the circle as a type
+  with one point and one loop and define the whole numbers beforehand; their proof turns a path on the circle into its
+  winding number. Numbers got after a geometry have a classical precedent of another kind: von Staudt's throws (1857),
+  a field from constructions on a line already given (an encyclopedia page). What every finite machine together can
+  tell of a number is classical too: the profinite numbers (Pin 2009, from a summary), which is the note's "all stages
+  at once". The Cauchy and windings meet in Spitzer's law (1958, as later papers give it): the turns of a Brownian path
+  about a point, over the logarithm of the time, tend to the Cauchy; the law of a record again (R1699). Chin, Jung and
+  Markowsky get the Cauchy from the Brownian exit of the half-plane and carry the handover, ½(x − 1/x), to z ↦ −z² on
+  the unit circle, the circle given. Not found: a finitist arithmetic that wraps (Van Bendegem's has a largest number);
+  the Cauchy from a finite thing with no angle, sphere or circle; whole numbers got from a bounded observer. So the
+  ring from a finite capacity and its unrolling are classical lemmas, each with the whole numbers or the circle given
+  first. What is still not found is the order (the capacity first, the whole numbers as what the unrolling records) and
+  the Cauchy in the same chain. Tom's sentence takes one refinement from this: classical takes the circle as given or
+  builds it from the whole numbers; it was not found building it before them. Not written into R1716.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

@@ -11221,6 +11221,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   conjecture, what it puts in named, and its standing a candidate for new as an assembly on a thin search. *Reads and
   Writes* §5 gains "From the single vantage" and three references (Isaksen 2002, McCullagh 1996, Series 1985);
   CLAUDE.md gains the line; the note's two bullets are tagged. No check run.
+- **Searched deeper: where classical builds a circle** (20 Dec 2026; Tom: "Search deeper"; the prime-stage note §8).
+  Twelve more searches, Licata and Shulman 2013 read in part, Chin, Jung and Markowsky 2019 read as a page; no book.
+  Still not found: the two derived together, or a circle built from a finite capacity before the whole numbers. Found,
+  narrowing R1716's candidate: the ring from a finite set is a permutation with a single cycle (a cyclic order;
+  Huntington 1916, 1924) and its unrolling is the universal cover Z × K, the whole numbers given; classical builds a
+  circle from the whole numbers (the Z-torsors, Bezem, Buchholtz, Grayson and Shulman 2021; Prüfer's group completed);
+  Licata and Shulman define the whole numbers beforehand (read); von Staudt's throws (1857) get a field after a line;
+  the profinite numbers (Pin 2009); Spitzer's law (1958) for windings. What is left not found is the order, capacity
+  first, and the Cauchy in the same chain. *Reads and Writes* §5's paragraph names the two classical lemmas and the
+  builds; R1716's entry is not changed.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
