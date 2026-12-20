@@ -11010,6 +11010,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   uses rings closed from inside by the join, no count of the ring, N never held, no π; the same primes and factorings,
   two routes and one answer (R1651), a reproduction (R1598). The note, R1704 and the paper have said "circle" for the
   joined ring; not reworded. No new check; no run (R1698).
+- **The two vantages are not the same, and need not agree** (20 Dec 2026; Tom: "shv and dhv are not the same. they are
+  fundamentally different, that typically give identical resukts but need not."). No ruling yet. The prime-stage note's
+  bullet "Circles are the double vantage's" no longer says "two routes and one answer" as if owed: the agreement at the
+  primes' places is found. A new bullet has a scratch check (not committed) of where the two part among the primes. The
+  share of places on no join of the rings of 2 to 13 is 192/1001, and the row's count equals it to the unit over whole
+  turns (5,760, 40,320, 172,800 at 1, 7, 30 turns of 30,030) and is off by under two places otherwise. With every ring
+  to the root of x in play, the share times the row against the primes counted is 0.974 to 1.057 for x = 10³ to 10⁸,
+  tending to 2e^(−γ) = 1.1229 (Mertens; from memory). A share asked of rings and a count asked of a row are two
+  numbers; both classical, neither new (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
