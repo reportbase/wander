@@ -107,6 +107,11 @@ which way two tip, as a share (R1709).*
 *20 December 2026: §6's paragraph on the vantages' agreement now says the two are fundamentally different, typically
 give identical results and need not, with the primes' share and count as the instance (R1710).*
 
+*20 December 2026: joined places are called a ring, "circle" kept for the double vantage and for classical (R1711); §5
+gains "What the rings write", the sieve's record, a number what the rings write at a place and a prime a place no ring
+wrote on (R1712); and "What counts as a write" marks the statements of what a write is as working wording, provisional
+(R1713).*
+
 ---
 
 ## Opening
@@ -569,20 +574,20 @@ points, and fractions factoring one way). What is painted at a prime is numbers 
 an even paint there, as their prime shares are on the line (Dirichlet 1837; Hecke 1918, 1920; GPD): how fast that
 paint's lean falls away is the open question about the primes, and it is the paint's, never the stage's (R1699). A
 prime is a K. The whole numbers are browsed K at a time by their remainders: K equal slots, fixed from K alone however
-far the numbers go, and a circle, the first slot joined to the last, on which slots are added and multiplied with no
+far the numbers go, and a ring, the first slot joined to the last, on which slots are added and multiplied with no
 count of how many times round (Gauss 1801); that count is what the next act browses, a digit an act. The join of last
 to first is known from inside and takes no N: a step across it is one whole turn, and N is those crossings, counted. On
 the line the seam is the horizon: the handover of a share crosses it exactly when the share is past the corner, so the
 bit a cycle keeps is whether its handover crossed the seam, and for any K a share's slot is how many times its K steps
 pass the horizon or home (the slot by signs of R1697 and R1700). None of this needs numbers: a ring of K places holding
-fruit closes the same way, and the numbers are a paint on the circle as the fruit would be. A browse of K is its
-primes' browses, side by side and one after another, in one way (a ring of six places is a ring of two and a ring of
-three turned together, so which K split is the circles' own; and a prime needs no number either, being a ring of places
-that every turning other than none takes one place through every place, on which fruit of several kinds, unless all one
+fruit closes the same way, and the numbers are a paint on the ring as the fruit would be. A browse of K is its primes'
+browses, side by side and one after another, in one way (a ring of six places is a ring of two and a ring of three
+turned together, so which K split is the rings' own; and a prime needs no number either, being a ring of places that
+every turning other than none takes one place through every place, on which fruit of several kinds, unless all one
 kind, looks different under every turning, which counted is Fermat's theorem, Golomb 1956), and the stage at p is the
-browse p at a time carried on without end, where no whole number is far. The shares at p are a circle too, of p + 1 or
-p − 1, its size found from inside by composing until home returns. The edges of K slots, which cost φ(K) on the line,
-are remainders at p exactly when 2K divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes
+browse p at a time carried on without end, where no whole number is far. The shares at p are a ring too, of p + 1 or p
+− 1, its size found from inside by composing until home returns. The edges of K slots, which cost φ(K) on the line, are
+remainders at p exactly when 2K divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes
 below five million), the primes falling evenly in φ(K) of a browse's K slots: what a capacity costs on the line is how
 rare the primes are at which its edges are remainders, and K = 2 is free on the line and at every odd prime. So for the
 odd primes below 200 and by exact count (`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and
@@ -642,10 +647,12 @@ left, and the record those build. The smallest thing is the smallest write, one 
 structure of §1–§3 does not come from things. Carrying a thing into the read, as if it read or owned the sweep, is the
 confusion this division keeps out.
 
-**What counts as a write.** "Write" is used only for a thing with a size or an amount in a unit, or for the slot a cycle
-keeps (R896, R1664). A number in a unit is an amount, never a write; a count gives a size and does not write one; a
-convention, a frame, a count or a number is never a write (R1421, R1176, R1175). A write need not have mass (R1463), and
-there is no write without a read: the pair is read–write (R1128).
+**What counts as a write.** "Write" is used only for a thing with a size or an amount in a unit, or for the slot a
+cycle keeps (R896, R1664). A number in a unit is an amount, never a write; a count gives a size and does not write one;
+a convention, a frame, a count or a number is never a write (R1421, R1176, R1175). A write need not have mass (R1463),
+and there is no write without a read: the pair is read–write (R1128). These statements of what a write is, with "a
+thing is a write" above, the synthesis below and the record, are the working wording. What a write is is not understood
+(R1706), and each stands provisionally until it is (R1713).
 
 **Reads are synthesized into writes.** A read leaves one bit; a write is the slot kept, one of K, and holds log₂ K bits,
 so it is a synthesis of log₂ K reads: a byte, a write of 256 slots, is eight reads (R1664). Two ways of synthesis give
@@ -727,26 +734,41 @@ as the new home: on the focused slot by s ↦ 2s/(1 − s²), on the diffuse by 
 This is the baker's fold: stretch, fold, and the slab is a slab again, even, ready for the next (essay 42). The kept
 slot's bit is recorded; the relation space is renewed.
 
-**The join.** K places are a circle when a step on from the last is the first, and that join is all that closes it: one
-step, the same whether the circle has two places, the p + 1 of a prime (§3) or the line's continuum. It is there before
+**The join.** K places are a ring when a step on from the last is the first, and that join is all that closes it: one
+step, the same whether the ring has two places, the p + 1 of a prime (§3) or the line's continuum. It is there before
 anything is in the places, and before number. A finite capacity with no last place must close: step from any place to
 its next and go on, and with finitely many places, each with a next, the steps come back to a place already had; where
 no two places share a next, they come back to the one begun from. Finite, here, takes no number: a collection is finite
 when it cannot be matched one to one with a part of itself (Dedekind 1888). Both halves are already in hand: the
 capacity is finite (R1702), and the horizon is a place and no edge, relating two shares always giving a share (R1630).
 So the join is the stage's, all of it (R1704): no paint enters it, numbers or anything else. Number comes after, and
-takes a mark: the counting numbers begin at a first that nothing leads to (Peano 1889), which is a circle cut at a
-marked place. From outside a circle is closed by a total, π or N; from inside by the join, with no total: on the line
-the join is the horizon, and four steps of the corner are home, in whole numbers.
+takes a mark: the counting numbers begin at a first that nothing leads to (Peano 1889), which is a ring cut at a marked
+place. A circle is closed from outside, by a total, π or N, and is the double vantage's; a ring from inside, by the
+join, with no total (R1711): on the line the join is the horizon, and four steps of the corner are home, in whole
+numbers.
 
 **What crosses the join.** The join is where going round is registered. A step across it is one whole turn; the whole
-numbers that count turns are the circle's own (classically the winding number; Poincaré 1895); and anything wrapped K
-at a time is n = qK + r, r the place and q the crossings. The paint decides only where a thing lies, and so whether its
-next step crosses. The bit a cycle keeps is whether its handover crossed the join, since the handover of a share passes
-the horizon exactly when the share is past the corner, and a slot among K is the number of crossings in K steps (K = 2
-to 16, exact in whole numbers; `plans/stage-at-a-prime.md` §8). So the place is what a read holds, the crossings are
-what writes count, and N is the two together, had by neither alone (R1675, R1607). That the join is how reads and
-writes are connected is a conjecture: what is shown is the bit and the slot as crossings, not that every write is one.
+numbers that count turns are the ring's own (classically the circle's winding number; Poincaré 1895); and anything
+wrapped K at a time is n = qK + r, r the place and q the crossings. The paint decides only where a thing lies, and so
+whether its next step crosses. The bit a cycle keeps is whether its handover crossed the join, since the handover of a
+share passes the horizon exactly when the share is past the corner, and a slot among K is the number of crossings in K
+steps (K = 2 to 16, exact in whole numbers; `plans/stage-at-a-prime.md` §8). So the place is what a read holds, the
+crossings are what writes count, and N is the two together, had by neither alone (R1675, R1607). That the join is how
+reads and writes are connected is a conjecture: what is shown is the bit and the slot as crossings, not that every
+write is one.
+
+**What the rings write.** The sieve is the join at work on a row of places, and it asks nothing of what the places
+hold. There are three acts and no other. A ring is begun at a place nothing is written on, with a place for each place
+from the mark to there. It is rolled along the row, K places at a time, the row never held whole. And each time it is
+at its join, that crossing is written on the place under it, with a pointer back along the row. The record read back
+gives every place its factoring, in one way only, and the places with nothing written are the primes (3,000 places, 430
+rings begun, 6,416 crossings written, the same under numerals, letters and no labels, no exception;
+`plans/stage-at-a-prime.md` §8). So a number is what the rings write at a place, and a prime is a place no ring wrote
+on, where a new ring begins (R1712). The number is the record read back and not itself a write; the writes are the
+crossings recorded. The mathematics is classical (Eratosthenes' sieve; Euler's, found again by Gries and Misra 1978;
+Pritchard's wheel, 1979 to 1987), and the wording is the series', a wording and no result. It is said of the sieve
+only: that a write in general is a join's crossing recorded is not shown, and there is no number the classical account
+lacks (R1698).
 
 **A paint on the stage.** A paint laid on the stage finds no ends to have. The line of shares has one far place, the
 horizon, the same to either side, before any paint is on it. So a paint laid in order along it, however long, has its

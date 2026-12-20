@@ -9302,6 +9302,47 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **What it does not change.** R1615 (they part where a quantity depends on the chart or a completed whole), R1651
     (an agreement reached by the read's route counts) and R1606 (map where they part) stand. A difference between two
     classical numbers is not a new number (R1698); a new one still takes R1598's test.
+- **R1711** (20 Dec 2026; Tom: "if it's using circles, that is the dhv"; asked whether to reword "circle" to "ring" for
+  joined places in R1704, the note and the paper, "Yes proceed"). A ring is joined; a circle is the double vantage's.
+  - **The ruling.** Places joined last to first are a ring: closed from inside by the join, with no total. A circle is
+    closed from outside by a total, a circumference, π or N, and is the double vantage's word (R1032).
+  - **Wording.** In our own prose say "ring" for the K places of a read, the shares at a prime and the line joined at
+    the horizon. "Circle" stays where classical or the double vantage speaks (the unit circle at V = H, the circle's
+    group, the winding number, "the line closed by one point is a circle", Pritchard's wheel) and in quoted words.
+  - **What it rewords.** R1704's standing line in CLAUDE.md ("K places are a circle by one join", "a circle of any
+    size", "the join, the circle and the wrapping", "the circle's own") and R1707's ("the line's circle"); *Reads and
+    Writes* §3 "The same heat at a prime" and §5 "The join" and "What crosses the join"; the prime-stage note's §8 and
+    §9. The entries of R1704 and R1707 here, and the paper's dated status lines, stay as the record.
+  - **What it does not change.** No statement: a rewording. The join is the stage's (R1704), and the continuity a read
+    has is the join's (R1707). No new number (R1698).
+- **R1712** (20 Dec 2026; the wording offered after the sieve's check, "a number is what the rings write at a place; a
+  prime is a place no ring wrote on"; Tom: "Yes proceed"). The sieve's record.
+  - **The ruling.** In the sieve a number is what the rings write at a place, and a prime is a place no ring wrote on,
+    where a new ring begins.
+  - **What was checked** (scratch, not committed; the log's "The sieve as reads and writes"). Three acts and no other:
+    a ring begun at a place nothing is written on; the ring rolled along the row K places at a time, the row never held
+    whole; each crossing of its join written on the place under it, with a pointer back. Over 3,000 places: 430 rings
+    begun and 6,416 crossings written, the same under numerals, shuffled letters and no labels; the record read back
+    gives every place's factoring (wrong 0), in one way only (places with more than one reading 0); the places with
+    nothing written are the primes.
+  - **Wording.** The number is the record read back, never itself a write (R896, R1421, R1176 stand: a count or a
+    number is never a write); the writes are the crossings recorded (R1607). Say it of the sieve only. The mathematics
+    is classical (Eratosthenes' sieve; Euler's, found again by Gries and Misra 1978; Pritchard's wheel, 1979 to 1987;
+    three encyclopedia pages, a thin search); the wording is the series', a wording and no result.
+  - **What it does not rule.** That a write in general is a join's crossing recorded: not shown. What a write is stays
+    not understood (R1706, R1713), and R1704's conjecture, that the join is how reads and writes are connected, stays a
+    conjecture. No new number (R1698).
+- **R1713** (20 Dec 2026; Tom: "no, the write is still not understood."; asked whether to mark the older rulings that
+  define a write as provisional, "Yes proceed"). The definitions of a write are provisional.
+  - **The ruling.** Every standing statement of what a write is is the working wording, provisional until a write is
+    understood: the slot a cycle keeps and a synthesis of reads (R1664), a thing is a write (R1679), the world's state
+    the record of its writes (R1607), and the lines that lean on them (R896, R1660, R1665, R1667, R1670).
+  - **Wording.** Keep them as the series' vocabulary; say "provisional" where a claim rests on what a write is, and
+    build no conclusion on one as if settled.
+  - **What it marks.** The standing lines of R1664, R1679 and R1607 in CLAUDE.md carry the mark, and *Reads and Writes*
+    §4 "What counts as a write" says so. Their entries here stay as the record.
+  - **What it does not change.** None is withdrawn or reworded, and nothing is put in their place: what replaces them
+    is not known (R1706).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11043,6 +11084,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   two vantages", and R1652's line reworded there; *Reads and Writes* §6's paragraph on the vantages' agreement is
   rewritten as "The two are different, and need not agree", with a dated status line; the prime-stage note's bullet is
   tagged. No new check; no run (R1698).
+- **R1711 to R1713 recorded** (20 Dec 2026; Tom: "Yes proceed", to three things offered). R1711: "ring" for places
+  joined last to first, "circle" kept for the double vantage and classical; R1704's and R1707's lines in CLAUDE.md,
+  *Reads and Writes* §3 and §5 and the prime-stage note are reworded, quoted words and classical clauses left. R1712:
+  in the sieve a number is what the rings write at a place and a prime is a place no ring wrote on; a paragraph "What
+  the rings write" in *Reads and Writes* §5, the note's bullet tagged; the number is the record read back, not a write,
+  so R896 stands. R1713: the standing statements of what a write is (R1664, R1679, R1607) are marked provisional in
+  CLAUDE.md and in the paper's "What counts as a write"; none withdrawn. No new check; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
