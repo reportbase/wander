@@ -9494,6 +9494,33 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     Three parties are three pairs" (Tom: "Adding to A subtracts from B and C."; "But you don't actually add and
     subtract. It's a sweep over all possible values."; the prime-stage note §8); §1's "gain", "loss" and "trade" stand
     as they were. A rewording, no new number (R1698).
+- **R1721** (20 Dec 2026; Tom: "two points create a relation space between h and v. Three points to create a relation
+  space between h v and z"; "H and v imply geometry, how about a b and c"; "Adding to A subtracts from B and C."; "But
+  you don't actually add and subtract. It's a sweep over all possible values."; to the wording offered, "Record and
+  reword"). Three points are one relation space of three; refines R1679, R1681, R1673, R1692, R225.
+  - **The ruling.** Three points give one relation space of three: relation a, relation b and relation c, and every way
+    the three stand, given whole. In its own frame it is the triangle a + b + c = 1, as two points are the chord a + b
+    = 1. The paper's "a relation space is a pair. Three parties are three pairs" is replaced.
+  - **The letters.** a, b and c where the relation space is stated; h, v and v₂ where it is drawn as directions (*Reads
+    and Writes* §10). Not z, which is a complex reading's letter.
+  - **No act.** "More of a is less of b and c" compares two places in the relation space. Nothing is added, subtracted,
+    gained, lost or traded; the relation space is every place at once (R1720, R1643). §1's "a gain on one side is a
+    loss on the other", "the trade is the relation" and "if the trade has to be added" are reworded so.
+  - **Shown, each piece classical** (scratch, mpmath, not kept). The weight on the triangle is db dc/(a² + b² +
+    c²)^(3/2), the two-dimensional Cauchy carried there (R220, R221, R1564); its total is the same number as the
+    chord's (a quarter of a unit circle and an eighth of a unit sphere, π/2 both; a completion, R1639). Each pair's
+    corner, a = b, b = c or a = c, halves the weight; the three lines meet at a = b = c; the part where a is the
+    greatest holds a third. A place takes two shares to say, and of the three pairs' shares one is the product of the
+    other two.
+  - **What stays a pair's.** One against the other two has no place that is both its corner and its median: a greater
+    than b + c holds 0.21635 of the weight, a² greater than b² + c² holds 1 − 1/√2 = 0.29289. The composition and the
+    handover that leave the stage as it was are a pair's alone (§5, `plans/pair-three-parties.md`), so the cycle is
+    still a pair's.
+  - **Standing.** It is h and v with the second direction across, not a second relation space identified in other stuff
+    (R1692). With n points the same, once per party (R225). Earlier lines that say a relation space is a pair or two
+    points keep their words. §10's formulas still write a and b for the two slopes; left as they are. Not ruled: that
+    depth is whichever of the three is faced (a reading in the prime-stage note); what the join is with two directions
+    across. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11407,6 +11434,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   where acts were counted, to "the heat map" and "a drawing" once each; the engine's "sweep over all balls" (§14) and
   the dated header lines are left. CLAUDE.md gains the rule under Wording; its earlier lines keep their words. Nothing
   was run.
+- **One relation space of three** (20 Dec 2026; Tom: "Record and reword"; R1721). *Reads and Writes* §1: "More than
+  two" rewritten (the triangle a + b + c = 1, the pairs' corners, the weight, what stays a pair's), and "gain", "loss"
+  and "trade" reworded as a comparison between places; §10 points back to §1. CLAUDE.md gains the rule. The four
+  bullets of the prime-stage note are marked recorded. Nothing was run beyond the scratch checks already noted.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

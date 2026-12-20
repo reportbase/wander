@@ -771,7 +771,7 @@ found from inside by composing until home returns. Counted in scratch on the 348
   of the three points is a two-point relation space with its own corner, and no one of the three is depth before a pole
   is faced: depth is whichever is faced. n points give n relations and the same once more (R225). One caution on the
   letter: z already stands for a complex reading in the papers ("reads add as z₁ + z₂"; "find the z"), and the third
-  relation is v₂ there. Not ruled.
+  relation is v₂ there. Recorded since (R1721), with a, b and c for the letters.
 - **a, b and c.** Tom: "H and v imply geometry, how about a b and c" Read here (ours, not ruled): this is the paper's
   own order (R1682). A relation space is stated in a and b before any geometry (*Reads and Writes* §1, "Relation a and
   relation b"), and h and v are its example in geometry (Part II). So the third is c where the relation space is stated
@@ -784,7 +784,7 @@ found from inside by composing until home returns. Counted in scratch on the 348
   three and four parties two alone have both a composition and a handover that leaves the stage as it was (§5;
   `plans/pair-three-parties.md`). So "a relation space between a, b and c" is either the paper's three pairs drawn
   together or one relation space of three, a step past the paper's line. The triangle's numbers are the same either
-  way. Not ruled.
+  way. Recorded since (R1721): one relation space of three.
 - **Adding to a.** Tom: "Adding to A subtracts from B and C." Read here (ours, not ruled) as the paper's own test,
   asked of three: "does more of a mean less of b because of what a and b are?" (§1). With a + b + c = 1 more of a is
   less of b and c, and nothing is added to make it so; by that test the three are one relation space, where the paper's
@@ -797,7 +797,7 @@ found from inside by composing until home returns. Counted in scratch on the 348
   than b + c holds 0.21635 of the weight, a² greater than b² + c² holds 1 − 1/√2 = 0.29289, a the greatest of the three
   holds a third, and along b = c half the weight is passed at a = 0.39011, not at a = b = c. So with three there is no
   one place that is both a's corner against the rest and its median; that agrees with §5's "its corner not its median"
-  for three parties. No new number (R1698). Not ruled.
+  for three parties. No new number (R1698). Recorded since (R1721).
 - **No adding, a sweep.** Tom: "But you don't actually add and subtract. It's a sweep over all possible values." Read
   here (ours, not ruled): this is the standing rule for two, said of three. The sweep is every way the parts stand,
   given whole and at once, and nothing on it moves (R1643, R1584, R1673). So a + b + c = 1 is not something done to a,
@@ -808,7 +808,7 @@ found from inside by composing until home returns. Counted in scratch on the 348
   shares of the whole sweep's weight and stand as they are. The paper's §1 has the same slip in its own words: "a gain
   on one side is a loss on the other", "the trade is the relation", "if the trade has to be added". They mean the
   comparison, and could be reworded to say so. One sweep over every value of a, b and c also reads as one relation
-  space of three, not three sweeps; still not ruled.
+  space of three, not three sweeps. Recorded since (R1721); the word "sweep" itself is dropped (R1720).
 - **Sweep and relation space.** Tom: "You can't index into a relation space for example. So a sweep and a relation
   space are the same. Should we drop sweep.?" What the paper has now: §1 defines the sweep as every way the two can
   stand, all at once, and §3 says a read "holds a relation space whole: the sweep, every way a and b stand"; that is
