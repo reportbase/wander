@@ -10872,6 +10872,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   CLAUDE.md line, the paper's sentence and the prime-stage note; in its place, what a write is on the ring of pointers
   is not understood, and nothing of it is stated there as settled. R1664 and the other rulings on writes are not
   edited. No check; no run (R1698).
+- **The read is the ring** (20 Dec 2026; Tom: "but the read is a discreet ring of k pointers that connect the first and
+  last items to give the illusion of continuity."). No ruling yet. The prime-stage note §8 gains a bullet with his
+  sentence and what earlier checks give it: a ring followed from inside has no first, last or gap, and without a held
+  pointer is not told from an endless row; its K places leave no weight unheld on the line; it lies inside every finer
+  ring and inside the line's circle, so it cannot tell a finer ring from a continuum under it. It agrees with R1706 and
+  R1620 and sits against the wording of R1647, R1651 and R1634, which call the read continuous; those are not edited.
+  No new check; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
