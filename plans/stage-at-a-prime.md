@@ -1002,6 +1002,34 @@ found from inside by composing until home returns. Counted in scratch on the 348
   line reads A = the thumb, B = NA, and NA is read as "not applicable", not as a value that is missing: a read is given
   no B at all (R1633), where a missing B would be the true breadth B*, a writer's. Classical; nothing run; no new
   number (R1698).
+- **K slots over the map, the classical optimum.** Tom: "this is I think is where we can lean on classical, what is the
+  optimal way to lay k over a density map"; "let's create a relation space. how about blue to red. the mean would be
+  green. this is the paint." Classical quantization theory answers by what is asked of the layout, and gives two
+  answers. Asked to carry the most bits, the best layout is the one with equal weight in every slot (the quantile
+  quantizer, the quantizer of greatest output entropy; Messerschmitt 1971): exactly log₂ K bits, which is the layout
+  this note and R1644 already use. Asked for the least mean-square error in a chosen coordinate, the best is Lloyd's
+  and Max's (Lloyd 1957, printed 1982; Max 1960), whose slots at large K crowd as the cube root of the density (Panter
+  and Dite 1951; Bennett 1948; Zador's 1/(1 + r) power for an r-th power error). The citations are from memory and were
+  not looked up. Worked in scratch on the chord, the density 1/(a² + b²) made to total 1: at K = 8 equal weight carries
+  3.0000 bits at an rms error of 0.03675 of the chord, its widest slot 1.668 times its narrowest; Lloyd–Max carries
+  2.9872 bits at 0.03577 (the cube-root rule 2.9873 and 0.03577; widest over narrowest 1.195); even widths carry 2.9708
+  bits at 0.03601. At K = 64: 6.0000 bits and 0.00462, against 5.9864 and 0.00448, against 5.9690 and 0.00451. So on
+  the chord the two optima stand close: the mean-square layout gains about 3% in error and gives up about 0.013 bits,
+  and its slots are nearer even. In the slope chart they part altogether: the cube root of 1/(1 + s²) has no finite
+  total (it grows as 3·S^(1/3): about 13.9, 64.6 and 300 out to s = 10², 10⁴ and 10⁶), so no mean-square layout exists
+  there, the Cauchy having no variance, the missing mean said again. The mean-square answer needs a ruler in a chosen
+  coordinate and changes with the chart; equal weight is the one layout that is the same in every chart, and a read has
+  no ruler (no size, R1681), so the classical answer that fits the read is the equal-weight one. Blue to red as the
+  paint: wavelength laid evenly along the chord from all a at 450 nm to all b at 650 nm, green (550 nm) at the nexus.
+  The eight equal-weight slots have their edges at 483, 509, 530, 550, 570, 591 and 617 nm and point at about 467, 496,
+  520, 540, 560, 580, 604 and 633 nm: five of the eight between 520 and 604, the greens and yellows held finest, the
+  blue and the red ends coarsest. The slots are laid before the colours and are the same whatever is laid on them
+  (R1705, R1700); the colours are the paint, as Tom says. Two cautions for the wording. Blue and red light mixed in
+  equal parts is magenta, not green, so the example is a spectrum laid along the relation space, never blue and red as
+  the two relations (two bands of light are two pools, R1688). And green at "the mean" holds on the chord, where the
+  weight is mirrored about a = b, so mean, median and nexus are one place; in the slope chart there is no mean, and the
+  word that holds in every chart is the stage's median (R1718). Classical throughout; nothing run; no new number
+  (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
