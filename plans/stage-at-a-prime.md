@@ -691,6 +691,22 @@ found from inside by composing until home returns. Counted in scratch on the 348
   Cauchy as the law of a record, the chain as the map before the record. That this is why no joint derivation was found
   is a reading, not shown, and "write" here is the working wording, the law of a record (R1713). A tally of what two
   thin searches returned, not a survey of the Cauchy's literature. No ruling beyond R1699.
+- **Has the Cauchy been connected to the primes.** Tom: "Has cauchy been connected to primes" Yes, classically, in four
+  ways, and none of them the chain's. One, as a paint: the primes that leave 1 when divided by 4 are sums of two
+  squares, a² + b², and their angles fall evenly round the circle (Hecke 1918, 1920; narrow sectors Kubilius, Ricci,
+  and lately Rudnick and Waxman, arXiv:1705.07498), so their slopes b/a fall as the Cauchy; it is §7's even paint and
+  the paper's GPD. Two, as a total: the Cauchy's total, π, is a product over the primes by their kind (Euler; Dirichlet
+  1839), §6's product of 8. Three, as a kernel: the real part of zeta's logarithmic derivative is a sum of the Cauchy's
+  own shape, one at each zero, of width the distance from the middle line, and the explicit formula sets that sum
+  against a sum over the powers of the primes (Guinand and Weil, from summaries); Najnudel and Nikeghbali 2026 give its
+  limit law, the Cauchy. Four, by analogy: the closed geodesics of the modular surface stand to its group as the primes
+  to the whole numbers, and their linking with the trefoil, over their length, falls as the Cauchy (Sarnak's note and
+  his 2008 letter, by the trace formula; Mozzochi 2013; windings, Burrin and von Essen, arXiv:2209.06233; from
+  summaries). Not found in one search: a theorem that the primes' own places on the row, or their gaps, follow a Cauchy
+  law. By use (the tally above) these are a paint's law twice, a total and a kernel: the Cauchy as a write (R1699),
+  with the primes had first. What was not found is the connection the chain makes: the same ring whose landings leave
+  the primes as the places no shorter ring lands on (R1715) being the ring the Cauchy is the map for (R1716), nor the
+  heat at a prime under that name (§1; searched before). Six searches in all for this, no paper opened.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

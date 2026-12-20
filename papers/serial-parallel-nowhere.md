@@ -11261,6 +11261,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   none as the map a capacity is laid on with no total. Where classical has the Cauchy and arithmetic together,
   arithmetic comes first and the Cauchy is how its records fall; the chain (R1716) has the map before the record. Two
   reversals with R1717. A reading and a tally of thin searches; R1699 already rules the line; no new ruling.
+- **Has the Cauchy been connected to the primes** (20 Dec 2026; Tom: "Has cauchy been connected to primes"; the
+  prime-stage note §8). Looked up, four searches, summaries only. Yes, four ways: the slopes of the primes that are
+  sums of two squares fall as the Cauchy (Hecke 1918, 1920), the note's §7; π as a product over the primes (Euler;
+  Dirichlet 1839), §6; zeta's logarithmic derivative as a sum of the Cauchy's shape at the zeros, set against the
+  primes by the explicit formula (Guinand and Weil), with a Cauchy limit law (Najnudel and Nikeghbali 2026); prime
+  geodesics' linking and winding (Sarnak; Mozzochi 2013; Burrin and von Essen). Each the Cauchy as a write (R1699), the
+  primes had first. Not found: a Cauchy law for the primes' own places or gaps; the chain's connection, one ring for
+  the landings and the map (R1715, R1716). No ruling.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
