@@ -11353,6 +11353,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   "h and v" is the second one across, v₂ (two thumbs crossed, the 2D Cauchy); depth as how far is not read and comes by
   parallax in thumbs (R1708, R1635). Left open: the chain of R1716 to R1719 is stated with one thumb, and what the join
   is with two is not worked. Not ruled.
+- **Two points, three points** (20 Dec 2026; Tom: "two points create a relation space between h and v. Three points to
+  create a relation space between h v and z"; the prime-stage note §8). Read in the note (ours, not ruled): the points
+  as poles, two the chord h + v = 1, three the triangle h + v + z = 1 with weight dv dz/(h² + v² + z²)^(3/2); in
+  scratch its total equals the chord's (π/2 both, classical), the part where h is greatest a third, each pair's corner
+  a half. The paper's v₂ is Tom's z; z is already the papers' letter for a complex reading. Asked of Tom whether to
+  rule it and which letter.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
