@@ -772,6 +772,19 @@ found from inside by composing until home returns. Counted in scratch on the 348
   is faced: depth is whichever is faced. n points give n relations and the same once more (R225). One caution on the
   letter: z already stands for a complex reading in the papers ("reads add as z₁ + z₂"; "find the z"), and the third
   relation is v₂ there. Not ruled.
+- **a, b and c.** Tom: "H and v imply geometry, how about a b and c" Read here (ours, not ruled): this is the paper's
+  own order (R1682). A relation space is stated in a and b before any geometry (*Reads and Writes* §1, "Relation a and
+  relation b"), and h and v are its example in geometry (Part II). So the third is c where the relation space is stated
+  and v₂ where it is drawn as directions (§10), as a and b are h and v there. Two points: a + b = 1, the chord. Three
+  points: a + b + c = 1, the triangle, weight db dc/(a² + b² + c²)^(3/2), the corners of its pairs the lines a = b, b =
+  c and a = c, meeting at a = b = c; the numbers of the bullet above are unchanged by the letters. z is left to complex
+  readings; c is elsewhere only the ratio a drawing is off by (c ≠ 1, R1614), in Part II. One thing the letters do not
+  settle. The paper says "a relation space is a pair. Three parties are three pairs" (§1, "More than two"), and that
+  with three parties the cycle is still a pair's: a direction of three does not compose with a direction, and of two,
+  three and four parties two alone have both a composition and a handover that leaves the stage as it was (§5;
+  `plans/pair-three-parties.md`). So "a relation space between a, b and c" is either the paper's three pairs drawn
+  together or one relation space of three, a step past the paper's line. The triangle's numbers are the same either
+  way. Not ruled.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
