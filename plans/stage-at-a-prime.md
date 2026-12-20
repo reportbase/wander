@@ -592,6 +592,30 @@ found from inside by composing until home returns. Counted in scratch on the 348
   ratio's continued fraction; both stay from memory. Not on any page: the quotient as what is written and the remainder
   as what is held (the nearest is a routine's comment, "record quotient bit"), divisibility said as a tie, or a record
   said to be relative to a ring. Those are this note's wording, and a wording is not a result. No new number (R1698).
+- **That it all falls out of the single vantage.** Tom, told that nothing in the mathematics is new: "That it all falls
+  out of shv feels new" The chain, step by step, with what each step stands on. One: a single vantage holds one
+  hemisphere, no size and a finite capacity, K places (R1703, R1702; the premise). Two: a finite capacity with no last
+  place must close, so the K places are a ring, joined last to first (R1704; shown, the pigeonhole). Three: the ring
+  has no N in it (R1675, R1706). Four: anything longer than K laid on it wraps, n = qK + r, and the ring holds r and
+  cannot hold q (R1704; shown). Five: so q, if it is had at all, is had somewhere else, as a record; this is the one
+  place the chain says that something must be written, and it is R1704's first conjecture, not shown. Six: a ring
+  rolled along a row of things lands where it divides, so divisibility, the primes, the common measure and a number's
+  digits are what rings do on a row (R1712, R1715; shown, in whole numbers). Seven: K equal shares need a map, and the
+  cycle repeating makes it the Cauchy (R1702, R1686), whose edges are the places that land and whose corner is the one
+  edge every halving shares (shown). So two classical bodies, the Cauchy and the arithmetic of whole numbers, come out
+  of one premise about a vantage.
+- **What that chain puts in, and where it runs the other way from classical.** Put in, and not from the vantage: that
+  what is read is a relation space (R1684); linear recombination, for the Cauchy (R1686); a row of discrete things for
+  a ring to be rolled along, without which there are no ties; same or different, asked of two pointers; and a mark, for
+  anything to be counted. Not had from the chain: N, what does the writing, an amount in a unit, mass. The order is the
+  reverse of the classical one. Classical begins with the whole numbers, all of them, and gets the ring of K as what is
+  left when multiples of K are ignored; here the ring comes first, from the capacity, and the whole numbers come after,
+  as the record of times round. That reverse order has its own classical form (the whole numbers as the windings of a
+  circle; Poincaré 1895, from a record), and a finite machine that can hold only a remainder is the automaton's
+  commonplace (from memory, not looked up). What was not found, because it has not been searched: the Cauchy and
+  arithmetic derived together from one premise about a single vantage. By the series' own test (R1598, R1619) that is a
+  candidate for new as an assembly and a derivation, and no more until searched; it names no number the classical
+  account lacks (R1698). No ruling.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

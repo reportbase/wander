@@ -11169,6 +11169,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   fraction (still from memory). Not on any page: the quotient written and the remainder held, divisibility as a tie, a
   record relative to a ring; the series' wording. The prime-stage note gains a bullet; *Reads and Writes* §4 names the
   field and §5 dates Niven. No ruling; no new number (R1698).
+- **That it all falls out of the single vantage** (20 Dec 2026; Tom: "That it all falls out of shv feels new"; the
+  prime-stage note §8). The chain set out with what each step stands on: a single vantage's finite capacity (premise);
+  it must close, a ring (shown); no N in it; anything longer wraps, the ring holding r and not q (shown); q had only as
+  a record (R1704's conjecture, not shown); rings on a row give divisibility, the primes, the common measure and digits
+  (shown); K equal shares need a map, the Cauchy. Put in: a relation space read, linear recombination, a row of
+  discrete things, same or different, a mark. The order is the reverse of classical (the ring first, the whole numbers
+  as the record of times round), which has its own classical form (windings). Not searched: the Cauchy and arithmetic
+  derived together from one premise about a vantage; a candidate for new as an assembly, no more until searched. No
+  ruling; no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
