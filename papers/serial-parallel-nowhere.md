@@ -11488,6 +11488,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   use (87 uses, by word, no line rewrapped but two paragraphs); §1 says a = b is the nexus, where the two are equal,
   and that earlier pages and quoted rulings call it the corner; the head of Part II says the nexus drawn is the corner
   and that Parts II and III keep that word. CLAUDE.md gains the rule under Wording. Nothing was run.
+- **The relation space and the cycle** (20 Dec 2026; Tom: "Seems like the relation space is all you need to assemble
+  the read write cycle."; the prime-stage note §8). Read in the note (ours, not ruled): the relation space alone has
+  the bit's two ends, the nexus as the one edge of a read at K = 2, and the next read from a bit kept (R1645), so one
+  turn of the cycle at K = 2 is in its own terms; for the cycle to repeat on the same stage it takes how relations
+  compose (the handover s ⊕ s, the Cauchy; R1692 against R1719 on whether that is the relation space's own); K past 2
+  is log₂ K reads at K = 2. Not given: which side is kept, who carries the bit, what a write is. Asked of Tom.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
