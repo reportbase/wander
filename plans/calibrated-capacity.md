@@ -299,9 +299,11 @@ check was first written wrong and is recorded (H).
   there are no shares for a count to name. Abel's theorem, that the lemniscate divides by square roots for the same
   numbers of parts as the circle, is cited and was not worked. The reading: of what §2 and §5 found, the pair and the
   whole-number throttle belong to any composition that reaches its end; the fractions belong to a composition whose law
-  is a ratio of polynomials. Of those there are three kinds only, adding, scaling and relating (classical: the
-  one-parameter algebraic groups are these and the cubic curves', of which the lemniscate is one; cited from memory,
-  not worked), and relating alone reaches its ends. So R1686's two premises do separate work: reaching the ends leaves
+  is a ratio of polynomials. Such a law is (s + t + αst)/(1 + βst) (Coleman and McGuinness 1991, from memory), a
+  recombination of the two parts; it is associative, and it is adding, scaling or relating as α² + 4β is zero, above
+  zero or below it, the sign that says whether some share is left where it was by every composing (checked exactly).
+  Relating alone reaches its ends. The other one-parameter laws that are algebraic are the cubic curves', of which the
+  lemniscate is one (classical; cited, not worked). So R1686's two premises do separate work: reaching the ends leaves
   the pair, and recombining the parts linearly keeps the fractions.
 - **What the second five share.** Each sets a limit on the first five. Reciprocity ties two calibrations together,
   where B priced one. Three parties show that the arithmetic of shares is the plane's. Farey's slots put a price in

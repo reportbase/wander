@@ -39,6 +39,9 @@ as the cost of a calibration (Tom: "K may be forced, as discrete things can't in
 *20 December 2026: §3 gains "A second batch", five more worked the same way: quadratic reciprocity, three parties,
 Farey fractions, the total counted, the lemniscate (Tom: "yes.").*
 
+*20 December 2026: §2 gains "What each premise gives": the lemniscate reaches its ends and leaves the pair, with no
+fractions, so the pair is the second premise's and the fractions the first's (Tom: "yes").*
+
 *20 December 2026, after R1701 and R1702: §3 gains "Nothing picks a point" and "Capacity, thumb and map, one package";
 §3, §4 and §6 no longer set K after the thumb; §7's way in is the outcome, never an act (Tom: "update the papers and
 essays").*
@@ -238,6 +241,22 @@ write; the composition whose weight it is leaves the pair a write keeps one of. 
 fractions on 1,960 shares held as pairs (`plans/far-end-twice.md`). Each fact is classical: the circle's members of
 finite order, the squaring map's degree, the doubling's fair digits (Parry 1964). The statement in a and b, the bit's
 two values as the sweep's two ends, from the heat's own premises, is the series', and was not searched for.
+
+**What each premise gives.** The two premises do separate work, and a composition that keeps the second without the
+first shows which gives what. The lemniscate's weight, dr/√(1 − r⁴) on r from 0 to 1, composes: r ⊕ t = (r√(1 − t⁴) +
+t√(1 − r⁴))/(1 + r²t²). Its total is proper, 1.311029, and its far end composed with itself is home. So it leaves a
+pair as relating does: the pair is the second premise's, any composition's that reaches its ends. But its law is no
+recombination of two parts; it has roots in it. A fraction composed with itself is then no fraction (1/2 gives 4√15/17;
+a fraction would need q⁴ − p⁴ a square, which Fermat's descent allows only at the ends), and its corner, the edge of
+two equal slots, is √(√2 − 1), of degree 4, where relating's is the fraction 1. What the first premise gives is what a
+count can name: fractions that compose to fractions, the corner at a fraction, the K = 2 read exact and the prime
+shares (§3). A law that is a ratio of polynomials is (s + t + αst)/(1 + βst), a recombination of the two parts, and it
+is adding, scaling or relating as α² + 4β is zero, above zero or below it; only when it is below is there no share that
+composing leaves where it was, so relating alone reaches every way of standing. The pair, then, is not the Cauchy's
+alone; the pair together with the fractions is. Each piece is classical (Fagnano 1718; Euler; Abel 1827; Fermat;
+Coleman and McGuinness 1991 for the ratio law's form, which was checked here only as far as that the form composes and
+sorts into the three kinds); setting the lemniscate beside the two premises is the series', and was not searched for
+(`plans/calibrated-capacity.md` §7).
 
 **The corner is the median.** The exchange carries the weight below the corner onto the weight above it, so half the
 heat lies on each side of s = 1, with no total taken: the halves are equal because the exchange swaps them. The corner
@@ -2623,6 +2642,8 @@ reportbase/calendar
 - Cayley, A. (1846). Sur quelques propriétés des déterminants gauches. *Journal für die reine und angewandte
   Mathematik* 32, 119–123.
 - Cayley, A. (1859). A sixth memoir upon quantics. *Philosophical Transactions of the Royal Society* 149, 61–90.
+- Coleman, R. F. and McGuinness, F. O. (1991). Rational formal group laws. *Pacific Journal of Mathematics* 147(1),
+  25–27.
 - Cover, T. M. and Thomas, J. A. (2006). *Elements of Information Theory*, 2nd ed. Wiley.
 - Crofton, M. W. (1868). On the theory of local probability. *Philosophical Transactions of the Royal Society* 158,
   181–199.
