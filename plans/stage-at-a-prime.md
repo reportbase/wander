@@ -676,7 +676,7 @@ found from inside by composing until home returns. Counted in scratch on the 348
   ring from a finite capacity and its unrolling are classical lemmas, each with the whole numbers or the circle given
   first. What is still not found is the order (the capacity first, the whole numbers as what the unrolling records) and
   the Cauchy in the same chain. Tom's sentence takes one refinement from this: classical takes the circle as given or
-  builds it from the whole numbers; it was not found building it before them. Not written into R1716.
+  builds it from the whole numbers; it was not found building it before them. Recorded since (R1717).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
