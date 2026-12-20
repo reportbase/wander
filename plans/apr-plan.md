@@ -343,3 +343,19 @@ started; this session saw it only afterwards. Read under it:
   committing to a number the classical account does not give, was at stake.
 - What run 1 does record is the cycle's machinery working as stated on measured streams: two comparisons and a
   two-bit write a cycle, no transcendental call, and location and spread held at every width.
+
+### Note on run 1, R1699 and R1700 (20 December 2026, after the run)
+
+Tom: "classical cauchy is the baseline, but we read it as a read, not a write, as classical does.", then "yes". Read
+under R1699 (the read's side and the write's) and R1700 (the capacity is calibrated against the map, never the paint):
+- **The read's part** of the cycle at K = 4 is the equal-heat layout about the pivot and the two comparisons that place
+  a sample in it, at a cost fixed from K.
+- **The write's part** is the aperture counter z and the pivot's walk, a record of far and near keeps. The counter
+  re-lays the slots until a far keep is as likely as a near one. On the stage's paint that rest is β = 1. On any other
+  paint it is where the paint's quartiles lie. That is a calibration against the paint, so by R1700 it is not the
+  read's. It is Jayant's adaptive quantizer: the classical use of the Cauchy as a write, a step fitted to a record.
+- **So everything run 1 measured is the write's**: the spread at every width, the location, the ten-decade recovery
+  and the kept slots' shares. Both of its routes were write routes, a record of keeps against a carried mean and
+  spread. "The cycle holds location and spread" is better said as: the read lays four slots from the map, and the
+  record of keeps fits them to the paint.
+- The whole stretch's runs are read the same way in `plans/recent-runs-r1699.md`.
