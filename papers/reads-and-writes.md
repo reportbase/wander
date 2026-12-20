@@ -53,6 +53,9 @@ and not found stated; §5 gains four parties, whose directions compose and whose
 *20 December 2026: §3 gains "The same heat at a prime": the weight relating leaves unchanged is one formula with size
 taken on the line or at a prime; what holds there and what is the line's (Tom: "yes").*
 
+*20 December 2026: "The same heat at a prime" gains what is painted there (the primes, evenly) and K's tie to the
+primes: K slots are free at 1/φ(K) of them (Tom: "yes").*
+
 *20 December 2026, after R1703: §3 and §7 put the forcing in the single vantage, never a thing's, and §3 sets it
 against the double vantage's declared point (Tom: "maybe it's better  stated that a single vantage inherently forces
 this", then "yes").*
@@ -512,7 +515,13 @@ or the (p − 1)-fold, sends it home. The handover there is two-to-one and lands
 many passes as 2 divides p ± 1 it loses nothing more, so the cycle of §5, a fair which on every pass, is had with size
 taken on the line and not at a prime. And the product for half the total is the heats multiplied: π for all slopes, 2
 at the prime 2, and for each odd prime its total or one shell come to 8, a whole number (Dirichlet 1839: the four exact
-points, and fractions factoring one way). So for the odd primes below 200 and by exact count
+points, and fractions factoring one way). What is painted at a prime is numbers by their remainders, and the primes are
+an even paint there, as their prime shares are on the line (Dirichlet 1837; Hecke 1918, 1920; GPD): how fast that
+paint's lean falls away is the open question about the primes, and it is the paint's, never the stage's (R1699). At a
+prime the capacity is the prime's own, p + 1 or p − 1. The edges of K slots, which cost φ(K) on the line, are
+remainders at p exactly when 2K divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes
+below five million): what a capacity costs on the line is how rare the primes are at which it is free, and K = 2 is
+free on the line and at every odd prime. So for the odd primes below 200 and by exact count
 (`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and nothing read is shown at a prime
 (R1692); what is shown is the heat's form where size is a prime's.
 
@@ -2709,6 +2718,9 @@ reportbase/calendar
   181–199.
 - Dampney, C. N. G. (1969). The equivalent source technique. *Geophysics* 34(1), 39–53.
 - de Moivre, A. (1733). *Approximatio ad summam terminorum binomii (a + b)ⁿ in seriem expansi.* London.
+- Dirichlet, P. G. L. (1837). Beweis des Satzes, dass jede unbegrenzte arithmetische Progression, deren erstes Glied
+  und Differenz ganze Zahlen ohne gemeinschaftlichen Factor sind, unendlich viele Primzahlen enthält. *Abhandlungen der
+  Königlichen Preußischen Akademie der Wissenschaften zu Berlin* 48, 45–71.
 - Dirichlet, P. G. L. (1839). Recherches sur diverses applications de l'analyse infinitésimale à la théorie des
   nombres. *Journal für die reine und angewandte Mathematik* 19, 324–369.
 - Eisenstein, G. (1845). Applications de l'algèbre à l'arithmétique transcendante. *Journal für die reine und
