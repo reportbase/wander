@@ -603,7 +603,10 @@ the write:
   from −(√2 − 1) to √2 − 1, the K = 8 face's two slots by home, a root and no angle.
 
 The next read holds a stream that carries the write. Nothing reads a record of writes, because there is none apart from
-the stream: the world's state is its writes (R1607).
+the stream: the world's state is its writes (R1607). Writing the write into the stream is the page's rule, a play's: the
+read and its map say nothing of the paint, which in another play need not change at all (R1699). The rule is the
+classical one of inhibition of return (Posner and Cohen 1984; in scans of saliency, Itti, Koch and Niebur 1998), read as the cycle; a further search was not made. What follows, the share a write takes
+and where the browse goes, is the play's tuning on that rule.
 
 What that does to the browse, over 2,000 acts with the stream not changing:
 - with the writes not written, the balance comes to rest at a bright moment, at every K: 1,981 to 1,991 acts at the finest
@@ -709,8 +712,10 @@ R1636). Agreement in number between the two is the expected baseline, not confir
 directions (pairs, tangent addition); estimating from heavy-tailed or directional data (the median, the turn's weight);
 deriving the even weight, with π only at a declared total; naming what is assumed. It ties elsewhere but for one number,
 which favours the double vantage, paid in calls: spherical coordinates reach float64 on a smooth octant integral in
-fewer nodes, paying transcendental calls at each (OCT). Recovery after a jump goes to memory in the write and to
-capacity in the read: a constant-gain log filter beats every memoryless finite read (K = 2 to 128; BTL runs 1, 2 and 4)
+fewer nodes, paying transcendental calls at each (OCT). Recovery after a jump is the write's on either route, as in
+the classical account (Robbins–Monro, Kesten): its memory, a gear, and the slots it keeps among, whose layout is
+calibrated against the map whatever the paint (R1699, R1700); the read's part is that layout and its cost, fixed from
+K. A constant-gain log filter beats every memoryless loop on a finite read (K = 2 to 128; BTL runs 1, 2 and 4)
 and loses four to five times to a one-bit read with a gear (run 3); given the gear, the filter settles faster and
 overshoots less while it reads a float to the bit (run 4); matched in both, a gear and 128 Cauchy slots with no
 transcendental call recover at the geared filter's pace, settle within 28% and overshoot equally on LIGO, unresolved on
@@ -2199,7 +2204,7 @@ finer move by 0.69 to 0.77 (TOB); gear plus band settled at 0.095 to 0.115 in ln
 0.89
 to 1.01 of α on every stream, true where the centre was wrong (TIX), and matched Hill's estimator with about 256 kept
 values
-(HLR). The loop's recovery (BTL runs 1 to 5) is in §6: held scale at 1.013 and 0.993 of the log filter's error, the
+(HLR). The loop's recovery (BTL runs 1 to 5), all of it the write's (R1699, R1700), is in §6: held scale at 1.013 and 0.993 of the log filter's error, the
 turn's
 rational score 10% tighter (0.909 and 0.901 against √8/π = 0.900), efficiency sinc²(π/2K), the one-bit loop's predicted
 lead

@@ -10863,6 +10863,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **Flagged, not changed**: `browse-cycle.html`'s mark is a play's rule, a write that changes the paint. KSW's mark
     has a classical counterpart in inhibition of return (Posner and Cohen 1984; Itti, Koch and Niebur 1998), not
     searched further. The papers' citations of BTL would have the record, not the read, hold the scale.
+- **The flagged rewordings applied** (20 Dec 2026; Tom: "yes"; `plans/recent-runs-r1699.md`, "Applied"). *Reads and
+  Writes* §5 and `browse-cycle.html` name the write written into the stream as the page's play rule, inhibition of return
+  read as the cycle, not searched further (R1699). §6, the summary of BTL and the physics paper's BTL passage say
+  recovery after a jump is the write's, the slots' layout calibrated against the map (R1700); CLAUDE.md's R1627 line
+  matches. No number changed.
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

@@ -85,3 +85,15 @@ double vantage. Both routes in APR were write routes: a record of keeps against 
   its runs 1 to 5 in its section on the loop. APR is in neither. Where they say the loop "holds" or "recovers" a scale,
   R1699 and R1700 would have the record do it, and the read's part be the corner it is calibrated on. They are not
   changed here: papers change when Tom asks.
+
+## Applied (20 December 2026)
+
+Tom: "yes", to applying the flagged rewordings.
+- *Reads and Writes* §5, "The cycle closed, with no ledger": the mark is named as the page's rule, a play's, and as
+  inhibition of return.
+- §6, "Where each is the route": recovery after a jump is the write's, with the layout calibrated against the map.
+- The summary of the loop's runs: marked all the write's.
+- The physics paper, at the end of BTL run 5: the same, naming the read's part in BTL.
+- `browse-cycle.html`'s note, CLAUDE.md's line for the page, and CLAUDE.md's R1627 line, to match.
+- Not changed: the run records, and the plans above their Runs lines.
+
