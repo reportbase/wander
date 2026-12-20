@@ -10684,6 +10684,22 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   Prüfer's group, from a record), not worked further. No numbered ruling was made: N never read is R1675, and the
   circle is recorded in Tom's words. No corner or thumb is named on a circle of remainders; classical, no new number
   (R1698). Checks in scratch, no run. *Reads and Writes* §3, "The same heat at a prime".
+- **The stage at a prime: the seam, and numbers as paint** (20 Dec 2026; Tom: "the fact the first and last items
+  connects the circle from the inside with out knowing N"; then "yes, but numbers are not even needed, it would work
+  with fruit. numbers and fruit are the paint."; `plans/stage-at-a-prime.md` §8). A circle closed from outside takes a
+  total, π or N; closed from inside it takes one join, last to first. The join is where going round is registered: a
+  step across it is one whole turn, and N is those crossings, counted. On the line the seam is the horizon: the
+  handover of a share crosses it exactly when the share is past the corner (19,997 pairs, exact), so the bit a cycle
+  keeps is whether its handover crossed the seam; for any K a share's slot, counted from 0, is how many times its K
+  steps pass the horizon or home (K = 2 to 16, 44,876 shares in whole numbers, no exception), which is the slot by
+  signs of R1697 and R1700. The circle and its join need no numbers: K places, and a ring of fruit closes the same way;
+  numbers and fruit are the paint, the whole numbers the paint taken because it can be counted. That a ring of ab
+  places is a ring of a and one of b turned together is the circles' own, so which K split is the stage's, and the
+  primes are there twice, as the circles that do not split and as numbers painted on other circles. One sentence of the
+  entry above is put right: the count at a prime, p + 1 or p − 1, is the size of the circle of shares there, found from
+  inside by composing until home returns (the odd primes below 200), and not an N. No numbered ruling was made;
+  classical (the doubling map and its digits), no new number (R1698). Checks in scratch, no run. *Reads and Writes* §3,
+  "The same heat at a prime".
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
