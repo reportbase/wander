@@ -11279,6 +11279,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (ours, not ruled) as declining an order, R1702 having withdrawn one; R1706's wording stands. The note lists what the
   assembly holds and what joins it (R1704, R1705, R1700, R1706, R1707 to R1710, R1712, R1715 to R1717), and what is
   missing: what a write is, and R1704's two conjectures. "Come from" not ruled.
+- **Map of the assembly** (20 Dec 2026; Tom: "Draw the map"; `plans/assembly-map.md`). One note setting out the ideas
+  round the ring of pointers together: what is put in, what is shown with its classical piece, the two conjectures and
+  what is not understood, and where the chain runs the other way from classical. It adds nothing: every line points to
+  its ruling (R1698 to R1717). A drawing of it was made for Tom as a page, not kept in the repository.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
