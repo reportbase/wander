@@ -11364,6 +11364,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   where it is drawn as directions; the triangle a + b + c = 1, its numbers unchanged. Not settled by the letters: the
   paper's "a relation space is a pair. Three parties are three pairs" (§1) against one relation space of three. Asked
   of Tom.
+- **Adding to a** (20 Dec 2026; Tom: "Adding to A subtracts from B and C."; the prime-stage note §8). Read in the note
+  (ours, not ruled) as §1's test asked of three: by it a, b and c are one relation space, against the paper's "a
+  relation space is a pair". The trade fixes what b and c lose together and leaves how it falls between them, the pair
+  b against c; two freedoms, the third share the product of the other two. In scratch: b against c is halved at b = c
+  at every a; a against the rest is not halved at any corner (a > b + c holds 0.21635, a² > b² + c² holds 0.29289, a
+  greatest a third). Asked of Tom whether to rule it.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
