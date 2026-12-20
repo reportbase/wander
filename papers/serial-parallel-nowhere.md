@@ -10906,6 +10906,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   head of "The sweep, the read and Ω", and the lines of R1647, R1651, R1645 and R1634 reworded there; *Reads and
   Writes* §2 gains two sentences, §5's "One pair, two uses" and one line of the physics list are reworded, and a dated
   status line; the prime-stage note's bullet is tagged. No new check; no run (R1698).
+- **Parallax and what the pointers point at** (20 Dec 2026; Tom: "we know the write has something to do with parallax.
+  some how parallax dereferences the k ring pointers to their actual values."). No ruling. The prime-stage note §8
+  gains a bullet with a scratch check (not committed) of what a moved pivot does to a ring of pointers: a thing's place
+  from its two slopes and the link, y = b/(s₁ − s₂), exact in fractions (5,000, bad 0), asking of the thing only that
+  it is the same in both rings; a turn moves every thing one slot whatever its distance (bad 0) where the moved pivot
+  moves it by its depth; with K slots the depth is bounded both ways only where the two slots are two or more apart
+  (bad 0), so far pointers stay pointers (at ten thumbs 4%, 48%, 87% of things change slot at K = 4, 64, 256); on the
+  ring of four the pivot moved by halving places a thing exactly, a bit a move (4,000, bad 0). The value is a place in
+  thumbs, never what the thing is, and it needs a ring kept while another is laid. Classical triangulation; what a
+  write is stays not understood (R1706); no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
