@@ -118,6 +118,9 @@ the continuous, with the half of it that is shown (R1714).*
 *20 December 2026: §5 gains "The tie": a place that lands exactly on a join, with two records where it does;
 divisibility is a tie and a prime a place no shorter ring lands on (R1715).*
 
+*20 December 2026: §4 gains "What the mathematics says of a write": the quotient written and the remainder held, five
+things the checks found beyond that, and what the mathematics does not say.*
+
 ---
 
 ## Opening
@@ -687,6 +690,23 @@ two, gives places; which is more, of two, gives shares of strength; how much, of
 **The record.** The world's state is the record of its writes, kept nowhere else (R1607). A total is either declared (V
 = H, with π) or counted (finitely many writes, no declaration; a count gives a size); an open sweep has neither, so a
 read is never given a total. The counted total is never called the true one.
+
+**What the mathematics says of a write.** In every record the series has, what is written is the quotient of a division
+and what a read holds is its remainder: n = qK + r, r the place among K and q the times round (§5). That is exact for
+the bit a cycle keeps, a slot among K, the sieve's marks, lots paired off, a balance's tips and parallax by a moved
+pivot, each on a ring made of its own things (`plans/stage-at-a-prime.md` §8). It is weaker than six instances sound,
+since any record that is a division with a remainder is a count of times round by what division is. Five things were
+not put in. A write is forced except at a tie: where the paint lies decides every bit, and only a place exactly on an
+edge leaves two records and a rule to pick one (§5, "The tie"). The remainder is the next read: each act writes its
+quotient and hands its remainder on, and in pairing off the remainder is the next ring, so Euclid's taking away in turn
+has the cycle's form in whole numbers. A record ends only at a landing: counted things paired against each other always
+land, with same or different alone and no number, and a continuous paint almost never does. A record is relative to a
+ring: the same share gives different records on different rings, and only the first bit, which of two is more, is the
+same on all. And times round are not the whole record: the order they came in, and in the sieve the pointer left at
+each, are kept too. The mathematics does not say what does the writing, why the paint lies where it does, which ring or
+which rule at a tie, or whether an amount in a unit or a mass is a count of times round at all. Every piece is
+classical, and there is no number the classical account lacks (R1698); the working wording above stays provisional
+(R1713).
 
 **K, where read and write meet.** K is the slots a write keeps one of (R1679): the count both sides name, how finely a
 read is laid and how many parts a write has. It is unitless, so it crosses from the read to the write with no V = H and
