@@ -64,6 +64,11 @@ this", then "yes").*
 §3, §4 and §6 no longer set K after the thumb; §7's way in is the outcome, never an act (Tom: "update the papers and
 essays").*
 
+*20 December 2026: in "The same heat at a prime" a prime is a K browsed: the whole numbers browsed K at a time by their
+remainders, the slots a circle, the count at a prime a count and no capacity (Tom: "the think about k is that you
+browse n, k at a time. the reader has no concept of n."; "and k is presented as a circle, with the first item
+connecting to the last item").*
+
 ---
 
 ## Opening
@@ -517,13 +522,18 @@ taken on the line and not at a prime. And the product for half the total is the 
 at the prime 2, and for each odd prime its total or one shell come to 8, a whole number (Dirichlet 1839: the four exact
 points, and fractions factoring one way). What is painted at a prime is numbers by their remainders, and the primes are
 an even paint there, as their prime shares are on the line (Dirichlet 1837; Hecke 1918, 1920; GPD): how fast that
-paint's lean falls away is the open question about the primes, and it is the paint's, never the stage's (R1699). At a
-prime the capacity is the prime's own, p + 1 or p − 1. The edges of K slots, which cost φ(K) on the line, are
-remainders at p exactly when 2K divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes
-below five million): what a capacity costs on the line is how rare the primes are at which it is free, and K = 2 is
-free on the line and at every odd prime. So for the odd primes below 200 and by exact count
-(`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and nothing read is shown at a prime
-(R1692); what is shown is the heat's form where size is a prime's.
+paint's lean falls away is the open question about the primes, and it is the paint's, never the stage's (R1699). A
+prime is a K. The whole numbers are browsed K at a time by their remainders: K equal slots, fixed from K alone however
+far the numbers go, and a circle, the first slot joined to the last, on which slots are added and multiplied with no
+count of how many times round (Gauss 1801); that count is what the next act browses, a digit an act. A browse of K is
+its primes' browses, side by side and one after another, in one way, and the stage at p is the browse p at a time
+carried on without end, where no whole number is far. The shares at p are a circle too, of p + 1 or p − 1, a count of
+everything there and no capacity. The edges of K slots, which cost φ(K) on the line, are remainders at p exactly when
+2K divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes below five million), the primes
+falling evenly in φ(K) of a browse's K slots: what a capacity costs on the line is how rare the primes are at which its
+edges are remainders, and K = 2 is free on the line and at every odd prime. So for the odd primes below 200 and by
+exact count (`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and nothing read is shown at a
+prime (R1692); what is shown is the heat's form where size is a prime's.
 
 **Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703): one
 vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's. The facing

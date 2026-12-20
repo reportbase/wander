@@ -122,29 +122,70 @@ paint". A first answer, with one count in scratch.
   falls away as more arrive. That rate is what the generalized Riemann hypothesis is about. In the capacity note's
   terms it is one paint's D_K. This restates a known open problem and gives no way into it.
 
-## 8. K and the primes
+## 8. K and the primes: a prime is a K browsed
 
-Tom: "k is still a place holder. maybe k and prints have a connection". Counted in scratch on the 348,512 odd primes
-below five million.
-- **At a prime the capacity is the prime's.** On the line any whole K will do, at a price. At p the shares relating
-  moves are p + 1 or p − 1 and no other number: 4 at 3 and at 5, 8 at 7, 12 at 11 and at 13, 16 at 17, 20 at 19, 32 at
-  31. Each is a multiple of 4, the four exact points being among them at every prime.
-- **What K costs on the line is how rare its primes are.** The edges of K slots in one facing, which cost φ(K) on the
-  line, are remainders at p exactly when 2K divides the count of shares there (K = 2 to 16 at the first sixty odd
-  primes, no exception). The share of primes at which that is so is 1/φ(K): 1 at K = 2; 0.4997 at K = 3, 4 and 6 (cost
-  2); 0.2497 to 0.2498 at 5, 8, 10 and 12 (cost 4); 0.1664 to 0.1667 at 7, 9 and 14 (cost 6); 0.1249 at 15 and 16 (cost
-  8); 0.1000 at 11; 0.0834 at 13. So the price list of the capacity note's §5 and the primes are one fact from two
-  sides: a capacity dear on the line is free at few primes, a cheap one at many. Classical: the primes falling evenly
-  among remainders (Dirichlet 1837), and for edges in general Chebotarev's theorem; the reading as a cost is the
-  series'.
+Tom: "k is still a place holder. maybe k and prints have a connection"; then "the think about k is that you browse n, k
+at a time. the reader has no concept of n." and "and k is presented as a circle, with the first item connecting to the
+last item". A first pass at this section called the count of shares at a prime, p + 1 or p − 1, the capacity there, and
+asked which K fit it. That count is of everything on that stage: it is an N, and which K fit it is a question for
+whoever has N. Read as Tom has it, the prime is the K. Counted in scratch on the 348,512 odd primes below five million.
+- **Browsing K at a time is taking remainders.** A whole number n is qK + r, with r one of K remainders. The remainders
+  are K slots, each holding one number in K of any run of them, fixed from K alone and the same however far the numbers
+  go. r is the slot. q, how many times K went into n, is had only by counting n, and nothing of it is in the slot: what
+  is held K at a time has no N in it (R1675).
+- **The slots are a circle.** After the slot K − 1 comes the slot 0: the first joins the last. On that circle the slots
+  are added and multiplied, and the result is the slot of the sum or of the product whatever the numbers were (Gauss
+  1801). So there is arithmetic on what is held, exact, with no N.
+- **The carry is the next act.** q is how many times round. Browsed K at a time in its turn it gives a slot and a new
+  q, and the slots in the order had are n's digits in base K, the last first (the whole numbers below 3,000 rebuilt
+  from them at K = 2, 3, 5 and 10, no exception). N comes in only as the record of those slots, counted (R1607).
+- **No whole number is far at a prime.** On the line a large number is far, and that is how N is known there. At p
+  every whole number's size is 1 or less: taken as a share it falls in one of the p slots short of the horizon's, and
+  only a fraction with p beneath falls in the horizon's. How large a number is does not register.
+- **A prime is a K that does not split.** Browsing ab at a time, a and b sharing no factor, is browsing a at a time and
+  b at a time side by side: the pair of slots names the one slot and the reverse (the remainder theorem, Sunzi's; five
+  pairs checked). Browsing p² at a time is two acts of p. So every browse is made of prime browses, side by side and
+  one after another, in one way, which is unique factoring. The stage at p of §1 to §3 is the browse p at a time
+  carried on without end: p + 1 slots for the shares, the horizon's among them, then p in each.
+- **The primes, browsed K at a time.** They fall in φ(K) of the K slots, the ones sharing no factor with K, evenly: at
+  K = 3, 4, 5, 6, 7, 8, 10, 12, 16 and 30 each such slot held within 0.0003 of 1/φ(K) of the odd primes below five
+  million, and the other slots held only the primes dividing K (Dirichlet 1837).
+- **The count at a prime, read this way.** The shares at p that relating moves are a circle too (§3), of p + 1 or p −
+  1: 4 at 3 and at 5, 8 at 7, 12 at 11 and at 13, 16 at 17, 20 at 19, 32 at 31, each a multiple of 4, the four exact
+  points being among them at every prime. The edges of K slots between home and the horizon, which cost φ(K) on the
+  line, are remainders at p exactly when 2K divides that count (K = 2 to 16 at the first sixty odd primes, no
+  exception). That is exactly when the prime, browsed 2K at a time for an even K and 4K at a time for an odd one, falls
+  in the slot of 1 or in the last slot (K = 2 to 16 at the first 20,000 odd primes, no exception): two of the 2φ(K)
+  slots the primes fall in. So the share of such primes is 1/φ(K): 1 at K = 2; 0.4997 at K = 3, 4 and 6 (cost 2);
+  0.2497 to 0.2498 at 5, 8, 10 and 12 (cost 4); 0.1664 to 0.1667 at 7, 9 and 14 (cost 6); 0.1249 at 15 and 16 (cost 8);
+  0.1000 at 11; 0.0834 at 13. The price list of the capacity note's §5 and the primes are one fact from two sides: a
+  capacity dear on the line has its edges as remainders at few primes, a cheap one at many. Classical: the primes
+  falling evenly among remainders (Dirichlet 1837), and for edges in general Chebotarev's theorem; the reading as a
+  cost is the series'.
 - **The bit is free everywhere.** K = 2 is the one capacity laid in fractions on the line, and its edge, the corner, is
   a remainder at every odd prime.
-- **The handover's capacities have their own primes.** A prime whose count is a power of 2 has exactly a capacity the
-  handover lays: 4 at 3 and 5, 8 at 7, 16 at 17, 32 at 31, 128 at 127, and 256, a byte, at 257; then 8,191, 65,537,
-  131,071, 524,287. These are the primes one less or one more than a power of 2 (Mersenne's and Fermat's). Fermat's are
-  also the primes that decide which K square roots lay on the line (Gauss 1801; Wantzel 1837).
+- **The handover's circles have their own primes.** A prime whose count of shares is a power of 2 has a circle of
+  exactly a size the handover lays: 4 at 3 and 5, 8 at 7, 16 at 17, 32 at 31, 128 at 127, and 256, a byte, at 257; then
+  8,191, 65,537, 131,071, 524,287. These are the primes one less or one more than a power of 2 (Mersenne's and
+  Fermat's). Fermat's are also the primes that decide which K square roots lay on the line (Gauss 1801; Wantzel 1837).
+- **The same circle on the line.** The shares of both signs, closed at the horizon, are a circle, home and the horizon
+  opposite, and relating adds on it. The shares the K-fold takes home are K, equal steps of the heat apart, and they
+  relate as remainders add (K = 3, 5, 7, 9 and 11 in floating point, no exception): a copy of the K circle. The line's
+  circle holds one for every K at once, which is why any whole K serves there (R1661). At a prime the shares the K-fold
+  takes home are as many as the largest number dividing both K and the count there, and a circle (eleven primes, eight
+  K, exact, no exception). K slots between home and the horizon are half of the circle of 2K, which is why 2K is what
+  must divide the count at a prime.
+- **One circle, digits from both ends.** Browsing a whole number K at a time gives its last digit first. The K-fold on
+  the line gives the first digit first: on the shares some power of the K-fold takes home it multiplies the place round
+  the circle by K, which drops the leading digit of the place written in base K (K = 3 on the 27 such shares, in
+  floating point; places rebuilt from their digits at K = 2, 3, 5 and 10). Classically the two are duals: for a prime
+  p, the whole numbers as p's size completes them, and the fractions with a power of p beneath taken up to whole
+  numbers (Prüfer's group), are each the other's dual in Pontryagin's sense (from a record). Whether that is what would
+  make the line's stage and a prime's kinds of one thing (§9) is not worked.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
-  says each K has its primes and each prime its K.
+  names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
+  with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
+  (R1698).
 
 ## 9. A stage before size: a possibility, no ruling
 
@@ -174,6 +215,9 @@ below five million.
   cycle.
 - **What is a prime's.** Slots named by fractions at no cost; every share an edge; at the primes with a prime share,
   relating turned to scaling and a fraction's factoring read as shells.
+- **On K.** A prime is a K browsed, and every K is its primes' browses. The slots of a browse are a circle, the first
+  joined to the last, with arithmetic on it and no N. The line's circle of shares holds every K's circle; a prime's
+  holds p + 1 or p − 1 shares, a count of everything there and no capacity.
 - **On the question asked.** Primes and the Cauchy map are the same kind of object in this sense and no further: one
   composition, one formula for its unchanged weight, size taken on the line or at a prime, and the total on the line
   fixed by the counts at the primes. It is not shown that there is a relation space at a prime, or anything read there
@@ -196,7 +240,9 @@ below five million.
   Number Theory* has it, h = w√|d|·L(1, χ)/2π with w = 4 at d = −4; Lucas 1878, Lehmer 1930 and Williams 1982. Not
   opened: Ono 1961 and 1963, whose theorem and whose 2 for a pair are as quoted by Hoshi, Kanai and Yamasaki
   (arXiv:1910.01469) and by Liang, Oki, Yang and Yu (arXiv:2109.04121). For §7 and §8, Dirichlet 1837 from a record;
-  Hecke and Chebotarev's theorem from memory.
+  Hecke and Chebotarev's theorem from memory. For §8 as rewritten: arithmetic by remainders (Gauss 1801) and the
+  remainder theorem from memory; that the whole numbers at p and Prüfer's group are each the other's dual, from two
+  encyclopedia pages.
 - **A caution from the lookups.** The shares are the whole of the circle's group through w = (1 + is)/(1 − is), a pair
   taken up to its scale. Through a point's own slope they would be the circle with a point and its opposite counted
   once. Every count above is of pairs up to scale.
