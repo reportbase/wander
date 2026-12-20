@@ -998,8 +998,10 @@ found from inside by composing until home returns. Counted in scratch on the 348
   R1724), and no B is given. So in the table's terms the two open lines differ in one thing only: A is the thumb in
   both, and the double vantage declares B = A where the single vantage declares no B and takes its thumb for the median
   (R1580, R1631: the thumb and B = A are one declaration, carried and then made for the whole). The ladder is then both
-  lengths known, one had and the other declared, one had and the other not given. Classical; nothing run; no new number
-  (R1698).
+  lengths known, one had and the other declared, one had and the other not given. Tom: "not given = NA". So the last
+  line reads A = the thumb, B = NA, and NA is read as "not applicable", not as a value that is missing: a read is given
+  no B at all (R1633), where a missing B would be the true breadth B*, a writer's. Classical; nothing run; no new
+  number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
