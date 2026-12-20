@@ -11003,6 +11003,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   from memory. Not found stated there: that the sieve asks nothing of the labels, or the sieve said as rings rolled,
   joins crossed and a record written; the second is the note's wording, not a result. The prime-stage note's bullet now
   says so in place of "from memory".
+- **Circles are the double vantage's** (20 Dec 2026; Tom, asked "does classical use pi?" and told only over all the
+  primes together: "if it's using circles, that is the dhv"). No ruling. The prime-stage note §8 gains a bullet: the
+  classical sieve is told with circles that have a size (Pritchard's wheel of a circumference, numbers written round a
+  circle, π where all the primes' counts are multiplied), the whole taken, the double vantage's; the note's telling
+  uses rings closed from inside by the join, no count of the ring, N never held, no π; the same primes and factorings,
+  two routes and one answer (R1651), a reproduction (R1598). The note, R1704 and the paper have said "circle" for the
+  joined ring; not reworded. No new check; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
