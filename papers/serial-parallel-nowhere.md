@@ -11563,6 +11563,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   length first comes in at B = A. What a and b are made of and what the K places hold are neither asked (R1693, R1705);
   the rules a pair must meet are three (anchored, different, composed by the turn), and they keep "anything" narrow:
   buckets and pairs under a boost fail. No number (R1698); nothing run.
+- **The key idea, in a line** (20 Dec 2026; Tom: "the key idea about a relation space is that it's just a density heat
+  map. hottest at the apex where the relations are in balance. from that balance point a read can snoothky allocate its
+  read capacity across it. but the capacity is just pointers to the paint, not the paint itself .";
+  `plans/stage-at-a-prime.md` §8). A working note, not a ruling: the four clauses set against R1643 and R1700, R1648
+  and R1718, R1700 and R1702, R1706 and R1705. Checked in scratch: on the chord the weight is 1 at each end and 2 at a
+  = b, so "hottest where the relations balance" holds in the relation space's own frame (in the slope chart the heat is
+  greatest at home); K equal-heat slots there are narrowest at the nexus and widest at the ends, the ratio √2 at K = 4,
+  1.668 at K = 8, tending to 2. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
