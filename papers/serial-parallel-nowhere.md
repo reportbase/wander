@@ -9572,6 +9572,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **Not ruled.** That the relation space becomes geometry when a and b are given lengths (Tom: "Maybe the relation
     space becomes geometry when a b becomes h v with length"), and that a write needs scale. A relettering, no new
     number (R1698).
+- **R1725** (20 Dec 2026; Tom: "H V is still ok for legacy papers"). The papers already written in h, v, H and V keep
+  them. Refines R1724.
+  - **The ruling.** h, v, H and V are still right in the legacy papers: a paper written in those letters before R1724
+    is not relettered, and its letters are no fault to find. They mean what a, b, A and B mean (R1724), and the case
+    rule is the same in either set.
+  - **What it settles.** R1724 listed what keeps its letters (quoted words, this record, earlier lines of CLAUDE.md,
+    the plans, the pages, draw) and did not name wander's other papers; they are on that list now. The earlier lines of
+    CLAUDE.md stay as R1724 has them; Tom was asked whether to reletter them and answered for the papers. *Reads and
+    Writes* is in a, b, A and B and stays so.
+  - **Not ruled.** Which papers count as legacy beyond those already in the old letters, and which letters an addition
+    to one of them takes. A wording rule, no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11543,6 +11554,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1724. Checked by a word-by-word comparison with the version before: every change is one of the letters, a listed
   move or a reworded sentence. CLAUDE.md gains the rule and a paragraph at the head of the case section; its earlier
   lines, the pages, the plans and draw keep h, v, H and V.
+- **H and V in the legacy papers** (20 Dec 2026; Tom: "H V is still ok for legacy papers"; R1725). Asked whether the
+  earlier lines of CLAUDE.md should be relettered, Tom answered for the papers: those already in h, v, H and V keep
+  them. Nothing relettered; R1725 in the R-list and a line in CLAUDE.md.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
