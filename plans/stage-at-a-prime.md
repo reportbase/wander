@@ -556,8 +556,8 @@ found from inside by composing until home returns. Counted in scratch on the 348
   checked here).
 - **Divisibility is a tie.** Rings of every size from 2, rolled along 3,000 places, are at their joins at 18,497 places
   past their first turn, and the places no shorter ring lands on are 430, the primes. Where a ring of k lands is where
-  k divides, so a place's arithmetic is its list of ties and a prime is a place with none (R1712, said as ties). In a
-  read of a continuous paint a tie almost never happens, the edges being K places among a continuum; on a row of
+  k divides, so a place's arithmetic is its list of ties and a prime is a place with none (R1712, said as ties; R1715).
+  In a read of a continuous paint a tie almost never happens, the edges being K places among a continuum; on a row of
   counted places ties are all that is written. Counted lots always land on rings of their own: pairing off ended on a
   landing, the common measure, for every pair of lots up to 150 (22,500 of 22,500). Lengths with no common measure
   never do: the diagonal against the side gives 1, 2, 2, 2 and so on, and the golden cut 1, 1, 1, for 40 acts with no
