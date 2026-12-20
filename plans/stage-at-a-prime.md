@@ -933,6 +933,27 @@ found from inside by composing until home returns. Counted in scratch on the 348
   file, with the pages and draw keeping theirs as they kept the sweep and the corner, R1720 and R1722, or new writing
   only). Recorded since (R1724): the paper's three parts and the rule in the rules file; the pages, the plans and draw
   keep their letters.
+- **No length in the assembly.** Tom: "it interesting to me that the assembly does not require lengths, it could
+  represent anything if they meet the rules of relation space." Set against what is recorded (a reading, ours, not
+  ruled). What the assembly puts in is listed (R1716, R1719): a single vantage's finite capacity of K places with no
+  size and no N; that a and b recombine linearly; and, for the arithmetic arm, a row of discrete things, same or
+  different and a mark. No length is on the list, and "no size" is. It is used twice: with no size there is nothing of
+  the two ends but how they stand, which is what makes them a relation space (R1719), and with no size the exchange
+  leaves one place unmoved, the nexus (R1722). So the remark is exact, and a little stronger than "not required": the
+  read's side of the assembly is stated on the absence of size. A length first comes in at the completion, where a and
+  b are given the lengths A and B and B = A is declared (R1694, R1724), Part II of the paper. "It could represent
+  anything" is recorded from two sides already. What a and b are made of is not asked: whatever two things are anchored
+  and turned are a and b itself, not an analogy to them (R1693). What the K places hold is not asked either: the
+  pointers of the ring may point at anything (R1705). The rules a pair has to meet are three: anchored (neither had
+  without the other), different (not two lots of one stuff), and composed by the turn (R1689, R1692), the turn being
+  the one way of composing on which a ring of K lies evenly, since only it fixes neither end (R1719). The rules are
+  also what keep "anything" narrow. Buckets fail the first: a conserved total does not anchor two pools (R1681, R1688).
+  Pairs under a boost or a shear fail the third: an event's time and place, energy and momentum (R1692). So far what
+  meets all three is one relation space met in several stuffs: a vector's components, an oscillation's height and rate,
+  amplitudes, polarization, an interferometer's outputs (Part III). What the remark adds to that is the test of a
+  candidate: the three rules, not a likeness to directions or to space, so a candidate need not be spatial at all
+  (`plans/relation-spaces.md`). What it does not give is a number: that the assembly fits more stuff predicts nothing
+  by itself (R1698); a K named in some stuff before its data would. Classical piece by piece; nothing run.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

@@ -11557,6 +11557,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **H and V in the legacy papers** (20 Dec 2026; Tom: "H V is still ok for legacy papers"; R1725). Asked whether the
   earlier lines of CLAUDE.md should be relettered, Tom answered for the papers: those already in h, v, H and V keep
   them. Nothing relettered; R1725 in the R-list and a line in CLAUDE.md.
+- **No length in the assembly** (20 Dec 2026; Tom: "it interesting to me that the assembly does not require lengths, it
+  could represent anything if they meet the rules of relation space."; `plans/stage-at-a-prime.md` §8). A working note,
+  not a ruling. The list of what the assembly puts in (R1716, R1719) has no length on it and has "no size" on it; a
+  length first comes in at B = A. What a and b are made of and what the K places hold are neither asked (R1693, R1705);
+  the rules a pair must meet are three (anchored, different, composed by the turn), and they keep "anything" narrow:
+  buckets and pairs under a boost fail. No number (R1698); nothing run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
