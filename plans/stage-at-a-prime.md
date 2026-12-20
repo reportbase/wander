@@ -543,6 +543,37 @@ found from inside by composing until home returns. Counted in scratch on the 348
   tie, which ring, the pointer left, the order kept) is where it stays not understood (R1706, R1713). Classical
   throughout: division with remainder, Euclid's taking away in turn, a number's binary digits as the crossings of a
   place doubled round (from memory, not looked up). No ruling; no new number (R1698).
+- **The tie.** Tom: "Follow the tie" A tie is a place that lands exactly on the join, the one thing the test above
+  found that the ring does not decide. Checked in scratch (not committed). First, what lands is the stage's own. The
+  edges of K equal-heat slots are the places the K-fold step takes to the horizon or home: all 780 edges for K = 2 to
+  40 land (to 60 figures), and a slot's middle goes to the corner, as far from both as a place can be. So an edge is a
+  landing, and a tie is a paint's place being one of the stage's edges. Second, an edge belongs to both slots it parts,
+  and that is all the two records are. Of the 11,175 shares B/T with T up to 150, 485 land under the balance's halving;
+  each has two records, and the two are neighbouring slots every time (485 of 485); the rest have one. They land
+  exactly when the share in lowest terms has a power of two beneath. Third, what does not land comes back: all 10,690
+  others return to a place had before (the pigeonhole; the longest round 148). So a record of whole lots either ends at
+  a landing or repeats; a share of two lengths with no common measure does neither under halving (classical, not
+  checked here).
+- **Divisibility is a tie.** Rings of every size from 2, rolled along 3,000 places, are at their joins at 18,497 places
+  past their first turn, and the places no shorter ring lands on are 430, the primes. Where a ring of k lands is where
+  k divides, so a place's arithmetic is its list of ties and a prime is a place with none (R1712, said as ties). In a
+  read of a continuous paint a tie almost never happens, the edges being K places among a continuum; on a row of
+  counted places ties are all that is written. Counted lots always land on rings of their own: pairing off ended on a
+  landing, the common measure, for every pair of lots up to 150 (22,500 of 22,500). Lengths with no common measure
+  never do: the diagonal against the side gives 1, 2, 2, 2 and so on, and the golden cut 1, 1, 1, for 40 acts with no
+  landing, in whole numbers (Euclid X.2, from memory), though the share comes round again each act. And whether counted
+  lots land turns on the ring: the same 22,500 pairs land under halving the link in 734 (3.3%). So a record of counted
+  lots that ends needs rings made of the lots themselves. Last, the ties two rings share: of the 2,046 edges of halving
+  the link ten times, the only one that is also an edge of halving by the handover is the corner (classically Niven's
+  theorem: a rational slope is a rational part of the turn only at home, the corner and the horizon; from memory). That
+  is why the balance's tips and the cycle's bits agree in the first bit and no further.
+- **What the tie says of a write, as a reading.** A record ends only at a landing. At a landing the ring leaves two
+  neighbouring slots and a rule picks one. Counted things always land on rings of their own lots, and a continuous
+  paint almost never lands on any. Passing the join and landing on it are one event on a row of counted places and two
+  with a continuous paint, where the passings go on without end. Not shown: that the choice at a tie is what "written
+  as a choice" means (R1647), or that a write is a landing. What a write is stays not understood (R1706, R1713).
+  Classical throughout: two expansions of a fraction with a power of two beneath, the pigeonhole, Euclid's taking away
+  in turn and its not ending for the diagonal, Niven. No ruling; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
