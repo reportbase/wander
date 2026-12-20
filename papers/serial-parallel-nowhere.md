@@ -9541,6 +9541,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     paper (every use there, where the relation space is stated), with one line in §1 and one at the head of Part II.
     Whether the word is carried into Parts II and III, the earlier rule lines and the pages was asked of Tom. A
     rewording, no new number (R1698).
+- **R1723** (20 Dec 2026; Tom: "Nexus is only for relation space"). The scope of R1722, settled; refines R1722.
+  - **The ruling.** "Nexus" is said only of a relation space: the place a = b where the relation space is stated. It is
+    not carried into geometry. Where the relation space is drawn as directions the place is the corner, h = v, and
+    *Reads and Writes* Parts II and III, the pages and draw's papers keep that word as they stand.
+  - **What it settles.** R1722 left the scope asked of Tom; the scope carried out there (Part I, with one line at the
+    head of Part II) is the scope. No further rename. A rewording, no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
