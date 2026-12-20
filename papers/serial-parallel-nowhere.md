@@ -11178,6 +11178,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   as the record of times round), which has its own classical form (windings). Not searched: the Cauchy and arithmetic
   derived together from one premise about a vantage; a candidate for new as an assembly, no more until searched. No
   ruling; no new number (R1698).
+- **Searched: the Cauchy and arithmetic derived together** (20 Dec 2026; Tom: "Yes", asked whether to search before
+  recording it; the prime-stage note §8). Fifteen web searches, four pages opened. Not found: the two derived together
+  from one premise, or joined through a vantage, a finite capacity or a ring of K places. Nearest, all classical: the
+  Cauchy as a Brownian particle's first exit from the half-plane, its parameter the starting point (McCullagh 1996);
+  the Farey tessellation's cutting sequences as continued fractions in the same plane (Series 1985), no source found
+  saying the two together; the Cauchy as a limit law of arithmetic records (Vardi 1993, Kesten 1960, Najnudel and
+  Nikeghbali 2026), statements about a paint (R1699); Rédei's functions for the tangent's multiplication on the p + 1
+  places; the circle's loops as the whole numbers (Licata and Shulman 2013); the carry as a 2-cocycle (Isaksen 2002). A
+  thin search: no book or full paper opened. The candidate stands as an assembly and a derivation (R1619); no new
+  number (R1698); no ruling.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
