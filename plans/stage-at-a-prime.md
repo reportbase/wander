@@ -954,6 +954,31 @@ found from inside by composing until home returns. Counted in scratch on the 348
   candidate: the three rules, not a likeness to directions or to space, so a candidate need not be spatial at all
   (`plans/relation-spaces.md`). What it does not give is a number: that the assembly fits more stuff predicts nothing
   by itself (R1698); a K named in some stuff before its data would. Classical piece by piece; nothing run.
+- **The key idea, in a line.** Tom: "the key idea about a relation space is that it's just a density heat map. hottest
+  at the apex where the relations are in balance. from that balance point a read can snoothky allocate its read
+  capacity across it. but the capacity is just pointers to the paint, not the paint itself ." Set against what is
+  recorded, clause by clause (a reading, ours, not ruled). *A density heat map.* Recorded: the relation space is given
+  whole as a density map, never a value or a place on it (R1540, R1643), and the Cauchy is the map a capacity is
+  calibrated against (R1700). One thing rides with it: the relation space alone gives the nexus and no weight; the map
+  comes with how relations compose, the turn (R1686, R1719), so "just a heat map" is the relation space with its
+  composition. *Hottest where the relations are in balance.* True in the relation space's own frame, the chord (R1618),
+  and checked in fractions: the weight da/(a² + b²) is 1 at each end, 8/5 at a quarter of the way and 2 at a = b,
+  greatest there and mirrored about it. It is the chart's, though: in the slope chart the heat 1/(1 + s²) is greatest
+  at home (1, against 1/2 at the nexus), and the angle's chart is flat (R1648). What holds in every chart is that the
+  place of balance halves the heat, the two sides equal by the exchange with nothing totalled (R1718). The recorded
+  word for the place is the nexus (R1722); apex was left as home's word and balance point as a mean's, and the remark
+  is kept in Tom's words. *Allocated smoothly from there.* Recorded as the capacity calibrated against the map, K
+  equal-heat slots laid from the map and K alone, the nexus the first edge (R1700, R1702), naming no one who allocates
+  (R1332). On the chord "smoothly" has a size: the weight varies by a factor of two and no more, so K equal-heat slots
+  are narrowest at the nexus and widest at the two ends, mirrored, the widest over the narrowest √2 at K = 4, 1.668 at
+  K = 8, 1.952 at K = 64 and tending to 2 (scratch); no slot is starved and none is past reach, where in the slope
+  chart the last slot runs to the horizon without end (R1630). The capacity is finest where the two relations balance
+  and half as fine at all a and at all b. The slots themselves are discrete; what is smooth is the map they lie on
+  (R1707). *Pointers to the paint, not the paint.* Recorded word for word: the capacity is a ring of K pointers, each
+  pointing at whatever shows up there (R1706), and nothing said of the stage turns on what is pointed at (R1705). The
+  four clauses are four rulings in one sentence; what the sentence adds is their order, the map first, the place of
+  balance on it, the capacity laid from that place, the paint last and not held. Classical piece by piece (the
+  half-Cauchy on the chord; the quantile quantizer for equal slots); no new number (R1698); nothing run.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
