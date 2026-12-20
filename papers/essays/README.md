@@ -13,6 +13,12 @@ read–write hypothesis. Each now ends with a dated note: every claim checked so
 a reproduction, so the cycle stands as a complete π-free reformulation that, as stated, predicts nothing of its own
 (`../../plans/stock-take-3-dec-2026.md`).
 
+**Nothing picks a point** (20 December 2026, R1701, R1702). Where an essay takes a point and picks another, read it
+as the outcome, never an act: a thing faces, and the read's finite capacity forces the selected point; "the thumb" is a
+metaphor for what it forces; the capacity, the thumb and the density map come as one package, none first, so K is no
+longer set after the thumb. Essays 2, 13, 17, 26, 31, 33, 35, 37, 39, 41, 42, 43 and 54, where the pick or the order is
+stated, each end with a dated note; their bodies are unchanged.
+
 Two ideas run through all of them:
 - **Reading and writing.** Two properties sort everything (since 12 November, R896; a reading, the series' own):
   continuous or discrete, and moved or unmoved when the world is scaled, the thumb and stride with it and the units left

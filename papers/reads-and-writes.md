@@ -39,6 +39,10 @@ as the cost of a calibration (Tom: "K may be forced, as discrete things can't in
 *20 December 2026: §3 gains "A second batch", five more worked the same way: quadratic reciprocity, three parties,
 Farey fractions, the total counted, the lemniscate (Tom: "yes.").*
 
+*20 December 2026, after R1701 and R1702: §3 gains "Nothing picks a point" and "Capacity, thumb and map, one package";
+§3, §4 and §6 no longer set K after the thumb; §7's way in is the outcome, never an act (Tom: "update the papers and
+essays").*
+
 ---
 
 ## Opening
@@ -320,8 +324,9 @@ index, is the play's (R1596). It is smallest as a unit, not as a size. Its ends 
 from home and the last reaching the horizon, so that the whole relation space is held at every K and only the resolution
 changes (R1630, R1675). Nothing past an edge is cut away. The last slot's far edge is the horizon, reached in K equal
 steps at 1/K of the heat each; the Cauchy is the law under which finitely many even slots reach both ends, and it does
-not resolve infinity: past the last edge, distance is a writer's to count (R1630). K is **set after the thumb** (§4):
-the corner places the read, and K sets how finely it is laid.
+not resolve infinity: past the last edge, distance is a writer's to count (R1630). K is not set after the thumb, nor
+the thumb after K: the capacity, the thumb and the map come as **one package** (below; R1702). The corner places the
+read, and K sets how finely it is laid.
 
 **N is never read, only K.** N, how much there is or how many things lie out there, never enters a read. The slots,
 their edges and their reach follow from K alone, and a read costs the same whatever N (R1658, R1675). N comes in by
@@ -392,7 +397,8 @@ fractions or to 30 digits, in `plans/calibrated-capacity.md`.
   it. To place a thing N thumbs out to within a thumb takes K = (π/2)(1 + N²) slots, about 2 log₂ N bits. This lands on
   the step and the reach as they are already tied (R1659) and adds only where the unit comes from.
 
-**What the composition forces of K.** Which K a read is laid in is not forced: K is set after the thumb (§4). That a
+**What the composition forces of K.** Which K a read is laid in is not forced: K comes with the thumb and the map as one package
+(R1702). That a
 throttle is a whole number is forced, and by the same two premises as the heat and the pair (§2). A map of the sweep to
 itself that respects the composition is a relation composed with itself K times, K a whole number (classical: the
 circle's endomorphisms); under adding and under scaling any factor will do, and no count is singled out. So a discrete
@@ -455,6 +461,27 @@ fraction, are a composition's whose law is a ratio of polynomials: adding, scali
 (classical; cited, not worked), and relating alone of them reaches its ends (§2). All five are classical and none is a
 result of the series.
 
+**Nothing picks a point.** A thing faces, and the read's finite capacity forces a selected point (R1701). The facing
+gives the relation space its orientation: which end is home, all a, and which the horizon, all b. In shares the read
+needs nothing more: the corner, s = 1, and the heat carry no scale and no point; the weight stays a premise (§2). The
+capacity forces *that* a point is selected: K slots must have edges, the first the corner, and they cannot leave a
+continuous paint unheld, so a slot is kept each act, and a capacity is never done with it, moved or still. Which slot
+is kept is the play's: the write's tip comes from outside (R1669). "The thumb" stays, as a metaphor for what the
+capacity forces, the selected point and the gap a write leaves between the old pivot and the new; it is never a choice
+and never a length the read holds, and it is the Cauchy's scale parameter only where amounts are laid on. "Take any
+point; from it pick another" (§7) describes the outcome, never an act. Classical: a finite-state system on a
+continuous input must quantize, and which cell is kept is the input's.
+
+**Capacity, thumb and map, one package.** The discrete meets a continuous stream through a finite capacity, K slots,
+and three things come together, each implying the others, none first (R1702). The slots need the thumb: they must
+have edges, and the first is the corner. The thumb needs the slots: nothing selects a point but the capacity. The map
+needs both, and they need it: equal shares of the whole are laid about a unit, so many of them, and without the map
+the slots have no equal shares and the corner no exchange to fix it. The pattern is §5's, a bit and its relation space
+each implying the other (R1645). Capacity alone does not make the map the Cauchy, since any density can be cut into K
+equal shares; the cycle repeating does, the kept slot laid over the whole again, and the Cauchy is the one map the same
+after it (§5; CBU; Chin, Jung and Markowsky 2019). That is §2's premise stated as the cycle's. No number changes
+(R1698): the package is the reading of classical quantization.
+
 **The corner is the thumb.** The single vantage gives neither relation a size (§6), and its one reference is the thumb,
 the median (R1580): the corner, a = b, s = 1, is the thumb itself. Half the heat falls where b stands below a and half
 where it stands above, whatever N. The corner has no unit, needs no V = H, and is unmoved by the exchange; and "below or
@@ -516,7 +543,7 @@ curve, a synthesis of sweeps exposures stacked. Small K stays near the bit (exac
 farther and steps finer at the corner, pays a root at inner edges and, as faces summed, needs about 0.234 K² parts, four
 times the parts a bit; as K grows without bound the slots become the continuous angle, the double vantage's (R1662). A
 large-K sweep still leaves one bit: the trade-off is in what a sweep holds, not what it leaves. K is not special; it is
-set second, as large as it needs to be (R1661).
+as large as it needs to be, and comes with the thumb and the map as one package, not after them (R1661, R1702).
 
 **K is the connection to physics.** Because K is unitless and named by both sides, it is what can be measured across
 them: only when routes sharing no premise agree on one thing's K, from its parts (about √(πen/2) for n independent
@@ -714,8 +741,8 @@ the single vantage has h and v, the unit relations, shares with no size, and no 
 breadths placed on h and v, declared equal (R1633, R1694). Neither vantage is clean: each rests on a declaration, the
 thumb as median or V = H. Only a completed shape held whole, both sizes and N known, declares nothing (R1578).
 
-**K and N relation spaces.** The single vantage is the **K relation space**: everything from K, set after the thumb,
-alone; N never enters; the cost is the same whatever N; it has the median, the corner, ratios and the bit, and no total,
+**K and N relation spaces.** The single vantage is the **K relation space**: everything from K alone, K
+one package with the thumb and the map (R1702); N never enters; the cost is the same whatever N; it has the median, the corner, ratios and the bit, and no total,
 mean, scale or place. The double vantage is the **N relation space**: the whole, counted or declared (V = H, with π
 where N is endless); it has the mean, scale, places and mass, at a cost that grows with N or is paid once as a
 declaration (R1658). The read is the K relation space, the record of writes N. The contrast is "fixed from K alone, no
@@ -776,15 +803,18 @@ the circle, angles and π) is named as it comes in; it is a completion, not a se
 
 ## 7. Two points
 
-**Take any point; from it pick another.** That is geometry's way in (R1156, R1157). The point taken is the **pivot**.
+**Take any point; from it pick another.** That is geometry's way in (R1156, R1157), and it describes the outcome, never
+an act: nothing picks, a thing faces and the read's capacity forces the selected point (§3; R1701). The point taken is
+the **pivot**.
 Alone
-it has every direction from it, all alike: no heat, no corner, no near or far, no length (R1286). The pick breaks that
+it has every direction from it, all alike: no heat, no corner, no near or far, no length (R1286). The selected point breaks that
 sameness. What is picked is not one point on a sweep but the **sweep** itself, the whole heat map, centred on the pick
 (R1590). Nothing selects the pair (R1631).
 
 **The thumb.** The gap from the pivot to the point picked is the **thumb**, the one length given (R1154). It is
-assigned,
-not measured: whatever is picked is one thumb off. H is the thumb's name as a length, a writer's (R1633); the read has a
+forced,
+neither measured nor chosen: the capacity selects the point (§3), and whatever is selected is one thumb off; "the
+thumb" names that, a metaphor for what the capacity forces (R1701). H is the thumb's name as a length, a writer's (R1633); the read has a
 pivot and a picked point, nothing more, and no H or V. The thumb is a reference, not a write: one read's thumb scales
 with
 the world. A link carried between pivots, whose size scaling moves, is a write (R1639; §9).
@@ -997,7 +1027,7 @@ the far field as H/d, in ratios: one in two, one in four, one in eight (R1116, R
 share beyond is 0.295, 0.156, 0.079. Laid by address count the far field runs 1 + ln(d/H); laid in place, 2 − H/d. The
 Cauchy itself has no near and far: the split is an overlay the thumb lays on it, and its law is a chart chosen (R703).
 The
-point picked is where the read is finest, the focus at the corner (R500, R701); pick another and the split moves, no law
+point picked is where the read is finest, the focus at the corner (R500, R701); another selected point moves the split, no law
 moving with it (R1107). Per ln s the heat is 2hv = sech(ln s), the same at s and 1/s.
 
 **The crosshairs.** The pivot's two legs crossed at one thumb are the crosshairs: the corner is their diagonal, √2
@@ -1078,7 +1108,7 @@ in fractions at 3600/7, 18000/7 and 900000/7 (WLK). Touch and a count of steps a
 few terms overshoots by about 9% (Wilbraham 1848, Gibbs 1899); on 73 outlines, turns, counts and corners as text ranked
 with ρ 0.85, 0.55, 0.59 and 0.00 by kind (TXT).
 
-**A chain of pivots** (R1387–R1390). Take the picked point as the next pivot and pick again: the whole of §7 repeats
+**A chain of pivots** (R1387–R1390). Take the picked point as the next pivot, the next point selected as the first was, by the capacity (R1701): the whole of §7 repeats
 there,
 the same stage on a new pivot (R1107). Moving the pivot is the write; a new pick from the same pivot moves none and is a
 new
