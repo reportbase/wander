@@ -11110,6 +11110,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   connects to the continuous, is added to R1704's line in CLAUDE.md and to *Reads and Writes* §5 "What crosses the
   join", with the half that is shown and what is not; the prime-stage note's bullet is tagged. No new check; no run
   (R1698).
+- **The first conjecture, tried on three more records** (20 Dec 2026; Tom: "Test the conjecture"; the prime-stage note
+  §8; scratch, not committed). Pairing off, the balance and parallax by a moved pivot, each run beside a ring of
+  pointers made of its own things with the join's crossings counted. Pairing off: tallies are the crossings of the
+  smaller lot rolled along the larger (2,000 pairs, 8,993 acts, wrong 0), ending on the ring that lands on its own
+  join, the common measure. The balance: tips are the crossings of the arc carried on round a ring of the two lots
+  (1,500 pairs, 12 tips, wrong 0). Parallax: moves are the crossings of the halved link rolled along what is left (450
+  records of 14, wrong 0). Six instances, no exception; but a record that is a division with remainder is a count of
+  crossings by what division is, so the test could hardly have failed. Not put in: a place on the join has two records
+  (501 pairs, all and only those landing on it), the rule at a tie not the ring's; for the same share the balance's
+  tips and the cycle's bits agree in the first bit always (2,978 of 2,978) and then part; the sieve's pointer left and
+  the order kept are not crossings. No ruling; what a write is stays not understood (R1706, R1713). Classical; no new
+  number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
