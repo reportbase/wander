@@ -436,6 +436,22 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   together; it follows no pointer to a value of its own. What this does not give: a strength in a unit, or why a thing
   has the strength it has. No new number (R1698). Since Tom's "yes" this is a ruling (R1709): a strength is told only
   against another, by which way two tip.
+- **Letters for numbers.** Tom: "what if we replaced numbers with letters, would primes still show up in the same
+  places" They do; checked in scratch (not committed). Take a row of 3,000 places, each pointing to the next, the first
+  one marked. The sieve is done with rings and no number: for each place not yet struck, a ring is made with a place
+  for each place from the mark to it and rolled along the row from the mark; each time the ring comes round to its join
+  the row's place under it is struck, the first time excepted. The places never struck are the primes (Eratosthenes'
+  sieve, as wheels). Nothing in it looks at a label. Seven labellings: numerals; letters in order (a to z, aa, ab and
+  on); the same letters shuffled; a to z round and round; five fruit round; one letter everywhere; nothing at all. 430
+  primes each time, in the same places, none wrong. With the letters in order they stand at b, c, e, g, k, m, q, s, w,
+  ac, ae, ak; shuffled, at whatever letters lie there. So the labels are paint and the places are the row's (R1705).
+  What the row does need is the mark and the pointers to the next: a first place and an order, the join opened (the
+  ring and the row, above). A bag of letters with no next has no places and no primes. What does turn on the labelling
+  is which labels stand at the primes when the labels go round a ring, and that is a ring of K again, geared to the
+  row. Round 26 letters, the primes past the first turn stand at 12 of them (a c e g i k o q s u w y), 31 to 38 each to
+  3,000; round ten numerals at 4 (1 3 7 9); round seven letters at 6. The labels left out are the ones a ring inside
+  the K ring strikes, or the join itself where K is prime. Classical: the sieve; the equal shares among the labels left
+  in are Dirichlet's (from memory, not looked up). No new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
