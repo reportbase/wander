@@ -71,10 +71,10 @@ The chain never starts from nothing (R1716). Its premises:
   common measure, digits (R1712). Checked in scratch on 3,000 places: 430 rings begun, the primes, the factoring read
   back wrong at none. Rests on the wrapping, ring after ring. Classical: Eratosthenes; Euclid; Gries and Misra 1978.
 - **The tie.** A place that lands exactly on a join; a prime is a place no shorter ring lands on; on the line a tie has
-  two records and a rule says which (R1715). Rests on the ring rolled. Classical: Euclid; Niven for the corner. The
-  wording is ours.
-- **K equal shares need a map.** A capacity, the corner and a density map come as one package, none first (R1702).
-  Rests on the ring and on a relation space being read.
+  two records and a rule says which (R1715). Rests on the ring rolled. Classical: Euclid; Niven for the nexus (the
+  corner, drawn; R1722). The wording is ours.
+- **K equal shares need a map.** A capacity, the nexus and a density map come as one package, none first (R1702). Rests
+  on the ring and on a relation space being read.
 - **The cycle repeating makes the map the Cauchy.** The kept slot laid over the whole again is the same geometry only
   under the Cauchy; it is the one map a ring of K pointers lies evenly on, and it creates nothing: K has the pointers
   (R1686, R1700, R1706). Rests on equal shares and linear recombination. Classical: Chin, Jung and Markowsky 2019.

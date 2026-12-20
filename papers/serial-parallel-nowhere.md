@@ -9521,6 +9521,26 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     points keep their words. §10's formulas still write a and b for the two slopes; left as they are. Not ruled: that
     depth is whichever of the three is faced (a reading in the prime-stage note); what the join is with two directions
     across. No new number (R1698).
+- **R1722** (20 Dec 2026; Tom: "How about renaming corner to balance point, relation space balance point"; "How about
+  nexus or apex"; "How about the relation space focus"; "Use nexus"). The place a = b of a relation space is the nexus;
+  refines R1718, R1677, R1721.
+  - **The ruling.** The place a = b of a relation space is the nexus: where the two relations are equal, the one place
+    the exchange leaves unmoved, there before any weight (R1718). With three, a pair's nexus is the line a = b, and the
+    three lines meet at a = b = c (R1721). R1718's wording is said with the new word where the relation space is
+    stated: "the nexus, the stage's median".
+  - **"Corner".** Geometry's word for the nexus drawn: the square chart's corner, h = v, 45° once a turn is drawn. It
+    stays in Parts II and III of *Reads and Writes*, in the pages and their names, in draw's papers, in quoted words,
+    in this record and in CLAUDE.md's earlier lines, which keep their words.
+  - **Kept apart.** The join (R1704) is where the ring closes, the last pointer to the first; the nexus is a = b. Both
+    are places of meeting and are not to be run together.
+  - **Not chosen, and why.** Balance point: a weight's balance point is its mean, where this place is the stage's
+    median with no mean, and the loads on a balance beam are buckets (R1681). Apex: already the other end's word (the
+    wedge's apex is home; a vertex of the triangle of three), and a top needs a weight. Focus: "focused" is the whole
+    near half (R1653), "a focus" is small K (R1661) and a pivot elsewhere, and "finest" needs a weight and a chart.
+  - **Scope, and what was done.** Tom chose the word; the scope carried out is the one offered beside it, Part I of the
+    paper (every use there, where the relation space is stated), with one line in §1 and one at the head of Part II.
+    Whether the word is carried into Parts II and III, the earlier rule lines and the pages was asked of Tom. A
+    rewording, no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11458,6 +11478,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   in R1653 and the handover, "a focus" is small K in R1661, and a focus is a pivot in GSC and home in the apps' rings
   (R1574); as "finest" it needs a weight and holds on the chord, not in shares. Ours: nexus, balance point, focus, not
   apex. Asked of Tom.
+- **The nexus** (20 Dec 2026; Tom: "Use nexus"; R1722). *Reads and Writes* Part I: "corner" becomes "nexus" at every
+  use (87 uses, by word, no line rewrapped but two paragraphs); §1 says a = b is the nexus, where the two are equal,
+  and that earlier pages and quoted rulings call it the corner; the head of Part II says the nexus drawn is the corner
+  and that Parts II and III keep that word. CLAUDE.md gains the rule under Wording. Nothing was run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
