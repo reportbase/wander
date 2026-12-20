@@ -42,6 +42,10 @@ Farey fractions, the total counted, the lemniscate (Tom: "yes.").*
 *20 December 2026: §2 gains "What each premise gives": the lemniscate reaches its ends and leaves the pair, with no
 fractions, so the pair is the second premise's and the fractions the first's (Tom: "yes").*
 
+*20 December 2026, after R1703: §3 and §7 put the forcing in the single vantage, never a thing's, and §3 sets it
+against the double vantage's declared point (Tom: "maybe it's better  stated that a single vantage inherently forces
+this", then "yes").*
+
 *20 December 2026, after R1701 and R1702: §3 gains "Nothing picks a point" and "Capacity, thumb and map, one package";
 §3, §4 and §6 no longer set K after the thumb; §7's way in is the outcome, never an act (Tom: "update the papers and
 essays").*
@@ -480,20 +484,23 @@ fraction, are a composition's whose law is a ratio of polynomials: adding, scali
 (classical; cited, not worked), and relating alone of them reaches its ends (§2). All five are classical and none is a
 result of the series.
 
-**Nothing picks a point.** A thing faces, and the read's finite capacity forces a selected point (R1701). The facing
+**Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703): one
+vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's. The facing
 gives the relation space its orientation: which end is home, all a, and which the horizon, all b. In shares the read
 needs nothing more: the corner, s = 1, and the heat carry no scale and no point; the weight stays a premise (§2). The
-capacity forces *that* a point is selected: K slots must have edges, the first the corner, and they cannot leave a
+single vantage forces *that* a point is selected: K slots must have edges, the first the corner, and they cannot leave a
 continuous paint unheld, so a slot is kept each act, and a capacity is never done with it, moved or still. Which slot
 is kept is the play's: the write's tip comes from outside (R1669). "The thumb" stays, as a metaphor for what the
-capacity forces, the selected point and the gap a write leaves between the old pivot and the new; it is never a choice
+single vantage forces, the selected point and the gap a write leaves between the old pivot and the new; it is never a choice
 and never a length the read holds, and it is the Cauchy's scale parameter only where amounts are laid on. "Take any
 point; from it pick another" (§7) describes the outcome, never an act. Classical: a finite-state system on a
-continuous input must quantize, and which cell is kept is the input's.
+continuous input must quantize, and which cell is kept is the input's. In the double vantage the point is not forced but
+declared: V = H, the thumb drawn as a radius (§7).
 
 **Capacity, thumb and map, one package.** The discrete meets a continuous stream through a finite capacity, K slots,
 and three things come together, each implying the others, none first (R1702). The slots need the thumb: they must
-have edges, and the first is the corner. The thumb needs the slots: nothing selects a point but the capacity. The map
+have edges, and the first is the corner. The thumb needs the slots: nothing selects a point but the capacity. The three are what a single vantage is,
+which is why they come together (R1703). The map
 needs both, and they need it: equal shares of the whole are laid about a unit, so many of them, and without the map
 the slots have no equal shares and the corner no exchange to fix it. The pattern is §5's, a bit and its relation space
 each implying the other (R1645). Capacity alone does not make the map the Cauchy, since any density can be cut into K
@@ -823,7 +830,7 @@ the circle, angles and π) is named as it comes in; it is a completion, not a se
 ## 7. Two points
 
 **Take any point; from it pick another.** That is geometry's way in (R1156, R1157), and it describes the outcome, never
-an act: nothing picks, a thing faces and the read's capacity forces the selected point (§3; R1701). The point taken is
+an act: nothing picks, a thing faces and the single vantage forces the selected point (§3; R1701, R1703). The point taken is
 the **pivot**.
 Alone
 it has every direction from it, all alike: no heat, no corner, no near or far, no length (R1286). The selected point breaks that
@@ -832,8 +839,8 @@ sameness. What is picked is not one point on a sweep but the **sweep** itself, t
 
 **The thumb.** The gap from the pivot to the point picked is the **thumb**, the one length given (R1154). It is
 forced,
-neither measured nor chosen: the capacity selects the point (§3), and whatever is selected is one thumb off; "the
-thumb" names that, a metaphor for what the capacity forces (R1701). H is the thumb's name as a length, a writer's (R1633); the read has a
+neither measured nor chosen: the single vantage forces the point (§3), and whatever is selected is one thumb off; "the
+thumb" names that, a metaphor for what the single vantage forces (R1701, R1703). H is the thumb's name as a length, a writer's (R1633); the read has a
 pivot and a picked point, nothing more, and no H or V. The thumb is a reference, not a write: one read's thumb scales
 with
 the world. A link carried between pivots, whose size scaling moves, is a write (R1639; §9).
