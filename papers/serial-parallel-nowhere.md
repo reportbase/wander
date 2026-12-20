@@ -10488,6 +10488,27 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   references added (Dirichlet 1839, Gauss 1832, Hooley 1967, Størmer 1897, Tan 1996) from memory and not looked up. All
   classical, none a result of the series; the dictionary was not searched for. A check at 80 digits failed for M = 127
   at K = 3 by rounding over 126 passes and held at 200. Checks in scratch, no script kept; `npm test` not run.
+- **More classical results, second batch** (20 Dec 2026; Tom, to "Shall I work the next batch of classical results the
+  same way?": "yes."; `plans/calibrated-capacity.md` §7, a working note, no run, R1698). The five §6 left unworked. (F)
+  Quadratic reciprocity: the q-fold is the share composed with each of q's edges and multiplied out (worst miss
+  7·10⁻⁴⁷); q's positive edges multiply to √q; (q/p) is the product over pairs of edges of (f ⊕ e)(f ⊖ e), and
+  reciprocity is relating symmetric, taking back antisymmetric, one sign a pair (Eisenstein's proof in tangents; 240
+  ordered pairs of odd primes below 60, no failure). (G) Three parties: a direction a triple (Legendre, exact to 1000),
+  a turn a quadruple (Lagrange, to 1000; Euler's identity exact on 2,000 pairs), turns not commuting; the arithmetic of
+  shares is the plane's. (H) Farey: two fractions differ under relating by (p′q − pq′)/(qq′ + pp′) (1,081 pairs),
+  neighbours by the unit share 1/(qq′ + pp′) (12,232 at N = 200); the converse, first written as true, is false (56
+  pairs to height 12; the combined check had reported 56 failures and was split). The fractions' slots fall short of
+  equal slots by a lean tending to 0.42154 bits: 0.39051, (ln(3/π²) + 12ζ(3)/π²)/ln 2, the count's own, and 0.03104,
+  (4G/π − ln π)/ln 2, the chord's number from EUC, the chord being the slope taken from the corner (found 0.4210 at N =
+  3200; 0.3900 under the even law). (I) The total counted: pairs to height R over R² close on π/4 (0.78539814 at 10⁵),
+  shares named once on 3/(2π); the rate is Gauss's circle problem, open. (J) The lemniscate: a proper total, a
+  composition, the far end twice home, so the same pair; a corner of degree 4, three slots' edges of degree 8, and no
+  fraction kept under doubling (q to 2000; Fermat). So the pair and the whole-number throttle are any end-reaching
+  composition's; the fractions are the ratio law's, and of adding, scaling and relating only relating reaches its ends:
+  R1686's two premises do separate work. That the ratio laws are those three is cited from memory and was not worked.
+  *Reads and Writes* §3 gains "A second batch"; six references added (Abel 1827, Eisenstein 1845, Hall 1970, Huxley
+  2003, Lagrange 1770, Legendre 1798) from memory and not looked up. All classical, none a result of the series;
+  neither the reading nor the Farey constant was searched for. Checks in scratch, no script kept; `npm test` not run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

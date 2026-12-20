@@ -36,6 +36,9 @@ as the cost of a calibration (Tom: "K may be forced, as discrete things can't in
 *20 December 2026: §3 gains "More of number theory in the same reading", five classical results each worked once (Tom:
 "I suspect that is not the only classical result that can be framed").*
 
+*20 December 2026: §3 gains "A second batch", five more worked the same way: quadratic reciprocity, three parties,
+Farey fractions, the total counted, the lemniscate (Tom: "yes.").*
+
 ---
 
 ## Opening
@@ -426,6 +429,31 @@ circle; by the handover's square roots alone it closes on the total by a factor 
 each that gives a prime share and p/(p + 1) for each that gives none; that its value is π/4 is the same fact as the
 factoring being of one kind (Dirichlet 1839), so the one number a read lacks is fixed by the arithmetic of what counts
 can name. All five are classical and none is a result of the series; what the reading adds is the roles.
+
+**A second batch.** Five more, the same way (`plans/calibrated-capacity.md` §7). *Quadratic reciprocity is two
+throttles on each other's edges.* For an odd q, call the shares the q-fold sends home q's edges. The q-fold is the
+share composed with each of them and multiplied out, [q](s) = s · Π (f ⊕ s)(f ⊖ s) over q's positive edges f, which
+themselves multiply to √q. Whether q is a square among the remainders of a prime p is the sign of the q-fold on p's
+positive edges (Gauss's lemma), so it is a product over every pair of an edge of p and an edge of q. With the two
+changed about, relating keeps its value and taking back changes its sign, one sign a pair, and that is the law
+(Eisenstein 1845, in tangents here; so for the 240 pairs of odd primes below 60). *In three parties a direction and a
+turn part.* With two parties a pair is both, and the arithmetic above is the arithmetic of pairs. With three, a
+direction of whole parts is a triple and a turn a quadruple: every whole number is the size of a turn (Lagrange 1770),
+those of the form 4^a(8b + 7) are the size of no direction (Legendre 1798), and turns do not commute. *Farey neighbours
+are a unit share apart.* Two fractions p/q and p′/q′ differ under relating by (p′q − pq′)/(qq′ + pp′), and neighbours
+among the fractions to a height N by 1/(qq′ + pp′), whose heat is the slot between them. So counting lays slots too,
+about 3N²/π² in the near field, with no root and not from the map. Held against the map they fall short of equal slots
+by a lean that tends to 0.42154 bits whatever N: 0.39051 the count's own, (ln(3/π²) + 12ζ(3)/π²)/ln 2 (from Hall 1970),
+and the chord's 0.03104 above, the chord being the slope taken from the corner. *The total can be counted.* The pairs
+of whole parts to height R, over R², close on half the total (0.78539814 at R = 10⁵), a third route beside declaring it
+and laying it; how fast is Gauss's circle problem, open (Huxley 2003). *The lemniscate reaches its end and has no
+fractions.* The weight dr/√(1 − r⁴) has a proper total and composes (Fagnano; Euler; Abel 1827), and its far end taken
+twice is home, so it leaves the same pair. But its law has roots in it, its corner is a root of degree 4, and no
+fraction between its ends stays a fraction when composed with itself (Fermat). So the pair and the whole-number
+throttle are any composition's that reaches its end, and the fractions, with the prime shares and the corner at a
+fraction, are a composition's whose law is a ratio of polynomials: adding, scaling and relating are the only kinds
+(classical; cited, not worked), and relating alone of them reaches its ends (§2). All five are classical and none is a
+result of the series.
 
 **The corner is the thumb.** The single vantage gives neither relation a size (§6), and its one reference is the thumb,
 the median (R1580): the corner, a = b, s = 1, is the thumb itself. Half the heat falls where b stands below a and half
@@ -2519,6 +2547,8 @@ reportbase/calendar
 - Abbott, R. et al. (LIGO, Virgo and KAGRA Collaborations) (2023). Open data from the third observing run of LIGO,
   Virgo,
   KAGRA and GEO. *Astrophysical Journal Supplement Series* 267, 29.
+- Abel, N. H. (1827–1828). Recherches sur les fonctions elliptiques. *Journal für die reine und angewandte
+  Mathematik* 2, 101–181; 3, 160–190.
 - Anderson, C. S., Gaensler, B. M., Feain, I. J. et al. (2016). A study of broadband Faraday rotation and polarization
   behavior over 1.3–10 GHz in 36 discrete radio sources. *Astrophysical Journal* 825, 59. Data: VizieR J/ApJ/825/59.
 - Archimedes. *On the Sphere and Cylinder*, Book I.
@@ -2570,6 +2600,8 @@ reportbase/calendar
 - de Moivre, A. (1733). *Approximatio ad summam terminorum binomii (a + b)ⁿ in seriem expansi.* London.
 - Dirichlet, P. G. L. (1839). Recherches sur diverses applications de l'analyse infinitésimale à la théorie des
   nombres. *Journal für die reine und angewandte Mathematik* 19, 324–369.
+- Eisenstein, G. (1845). Application de l'algèbre à l'arithmétique transcendante. *Journal für die reine und
+  angewandte Mathematik* 29, 177–184.
 - Ellis, G. F. R. and Baldwin, J. E. (1984). On the expected anisotropy of radio source counts. *Monthly Notices of the
   Royal Astronomical Society* 206, 377.
 - Englert, B.-G. (1996). Fringe visibility and which-way information: an inequality. *Physical Review Letters* 77,
@@ -2595,6 +2627,7 @@ reportbase/calendar
 - Greenberger, D. M. and Yasin, A. (1988). Simultaneous wave and particle knowledge in a neutron interferometer.
   *Physics Letters A* 128, 391–394.
 - Haar, A. (1933). Der Massbegriff in der Theorie der kontinuierlichen Gruppen. *Annals of Mathematics* 34, 147–169.
+- Hall, R. R. (1970). A note on Farey series. *Journal of the London Mathematical Society* (2) 2, 139–148.
 - Hammer, S. (1945). Estimating ore masses in gravity prospecting. *Geophysics* 10(1), 50–62.
 - Hecke, E. (1918, 1920). Eine neue Art von Zetafunktionen und ihre Beziehungen zur Verteilung der Primzahlen.
   *Mathematische Zeitschrift* 1, 357–376; 6, 11–51.
@@ -2602,6 +2635,8 @@ reportbase/calendar
 - Hopf, H. (1935). Über die Drehung der Tangenten und Sehnen ebener Kurven. *Compositio Mathematica* 2, 50–62. (From
   memory, unchecked.)
 - Hölder, O. (1889). Ueber einen Mittelwerthssatz. *Göttinger Nachrichten*, 38–47.
+- Huxley, M. N. (2003). Exponential sums and lattice points III. *Proceedings of the London Mathematical Society* (3)
+  87, 591–609.
 - IAU (2015). Resolution B2, on recommended zero points for the absolute and apparent bolometric magnitude scales
   (the parsec as 648000/π au). XXIXth General Assembly, Honolulu.
 - Iwasawa, K. (1949). On some types of topological groups. *Annals of Mathematics* 50(3), 507–558.
@@ -2617,9 +2652,12 @@ reportbase/calendar
 - Klein, F. (1872). *Vergleichende Betrachtungen über neuere geometrische Forschungen.* Erlangen.
 - Lambert, J. H. (1772). *Anmerkungen und Zusätze zur Entwerfung der Land- und Himmelscharten.* In *Beyträge zum
   Gebrauche der Mathematik*, Theil III. Berlin.
+- Lagrange, J. L. (1770). Démonstration d'un théorème d'arithmétique. *Nouveaux Mémoires de l'Académie Royale des
+  Sciences et Belles-Lettres de Berlin*, 123–133.
 - Laguerre, E. (1853). Note sur la théorie des foyers. *Nouvelles annales de mathématiques* 12, 57–66.
 - Lee, D. N. (1976). A theory of visual control of braking based on information about time-to-collision. *Perception*
   5, 437–459.
+- Legendre, A.-M. (1798). *Essai sur la théorie des nombres.* Paris: Duprat.
 - Lehmer, D. H. (1933). A note on trigonometric algebraic numbers. *American Mathematical Monthly* 40(3), 165–166.
 - Leibniz, G. W., and Clarke, S. (1717). *A Collection of Papers … Relating to the Principles of Natural Philosophy and
   Religion.* London.
