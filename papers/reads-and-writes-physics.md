@@ -2224,8 +2224,11 @@ cycle. At K = 128 (7 bits) it recovered at the geared filter's pace on both stre
 overshoot at ten decades was 1.27 against 0.67, 0.601 above (the band 0.6), with its five-decade first hit faster than
 its band (21.5 cycles against 38): killed there; the twelve overshoots behind each median spread 0.4 to 2.9 for both.
 One bit with this capped gear overshot 0.88 to 1.29 against the gearshift's 1.21 to 2.97: most of run 3's overshoot was
-its step cap, not its one bit. Recovery after a jump goes to memory in the write and capacity in the read, on either
-route. A reproduction (adaptive gain on a quantized read). [data]
+its step cap, not its one bit. Recovery after a jump is the write's on either route: its memory, a gear, and the
+slots it keeps among, whose layout is calibrated against the map whatever the paint (R1699, R1700). The read's part in
+BTL is that layout (the corner at K = 2, the Cauchy slots at K > 2) and its cost, fixed from K; every number the five
+runs measured, held scale, recovery and overshoot, is the record's, against the log filter's record. A reproduction
+(adaptive gain on a quantized read). [data]
 
 ## 10. Many bodies [simulation]
 
