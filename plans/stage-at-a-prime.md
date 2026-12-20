@@ -378,6 +378,29 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   continuum"), R1651 ("continuous reads") and R1634 (observation continuous) call the read continuous; by Tom's
   sentence that continuity is the appearance the join gives. Since Tom's "you can improve the wording" this is a ruling
   (R1707), and the standing lines of those three and of R1645 are reworded to it. No new check; no new number (R1698).
+- **Parallax and what the pointers point at.** Tom: "we know the write has something to do with parallax. some how
+  parallax dereferences the k ring pointers to their actual values." What a moved pivot does to a ring of pointers,
+  checked in scratch (not committed; classical triangulation). Take two pivots a link b apart and a thing at (x, y)
+  ahead, its slope from a pivot at p being (x − p)/y. (1) The two slopes differ by b/y, so the thing's place is y =
+  b/(s₁ − s₂), x = b s₁/(s₁ − s₂): rational, in thumbs; 5,000 things in exact fractions, bad 0. The place is made from
+  two places on two rings and the link carried between the pivots; nothing is asked of the thing pointed at but that it
+  is the same thing in both rings. So this dereference never looks inside what is pointed at, and R1705 stands: the
+  meaning is not found in the thing, the place is made from the pointers. (2) A turn does not do it. Turning the ring
+  by one slot's share moves every thing one slot whatever its distance (K = 4 to 256, 20,000 things each, bad 0); the
+  moved pivot moves a thing's slope by b/y, by its depth (R1595's split, a turn against parallax). (3) It reaches the
+  near things only. With K slots, a thing whose slots in the two rings are the same or next to each other has no upper
+  bound on its depth (met to the sample's end, 10⁶ thumbs); two slots or more apart, its depth lies between two bounds
+  the edges give (K = 8, 16, 64; 200,000 things each, bad 0). At ten thumbs' distance the slot changes for 4% of things
+  at K = 4, 48% at K = 64 and 87% at K = 256; at a thousand thumbs for none, 0.6% and 2%. The far pointers stay
+  pointers. (4) Bit by bit: on the ring of four, its edges home, the two corners and the horizon (the rational edges),
+  the pivot moved by halving gives x − y, x and x + y a bit a move, fourteen moves a crossing; 4,000 things on a grid
+  of 1/256 placed exactly, bad 0 (BYS's first route, the pivot moved). What the check does not give: the value is a
+  place in thumbs (R1635, R1640), off from amounts by V*/H until a bridge (R1613), never what the thing is. And it
+  needs what one read does not hold: a first ring kept while a second is laid, the link between them, and the same
+  thing known in both. R1665 and R1670 already put the write with the moved pivot, and that keeping is where a write
+  would have to be: the note's reading, not shown. What a write is stays not understood (R1706), and that parallax is
+  how the pointers come to values is recorded as Tom's. From memory, not looked up: triangulation by intersection in
+  surveying; a star's distance as the reciprocal of its parallax. No new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
