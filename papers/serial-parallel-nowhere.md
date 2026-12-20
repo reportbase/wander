@@ -9261,6 +9261,27 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **What it does not change.** R1705 stands: nothing of the stage or of a place on it turns on what is pointed at.
     R1665 and R1670 stand as they are. That the record is the write is not ruled: what a write is stays not understood
     (R1706). No new number (R1698).
+- **R1709** (20 Dec 2026; Tom: "yes. but how do we distinguish between strengths of the values."; asked whether to
+  record "a strength is told only against another, by which way two tip", "yes"). A strength is told only against
+  another, by which way two tip.
+  - **The ruling.** Pointers compared give places and nothing of strength; strength is the paint's (R1705). A strength
+    is told against another: two things on a link, the pivot between them moved, each move asked only which side is
+    down. The answer is a bit, and the record read back is the share B/(A + B). A strength alone has no value; one
+    taken as the thumb, the rest are in thumbs. Where a strength is how many, lots paired off give the ratio with same
+    or different alone.
+  - **Three questions**, by what they ask of what is pointed at. Same or different, of two: places (R1708). Which is
+    more, of two: shares of strength. How much, of one: an amount, which is not read (R1675, R1613).
+  - **Checked** (scratch, not committed). The same pairs of places with the strengths of five things redrawn over
+    twelve decades: 500 scenes, bad 0. The pivot moved by halving, sixteen tips: the record read back is B/(A + B)
+    exactly, 4,000 pairs, bad 0; the same record when both strengths are scaled alike, bad 0. Two lots of sealed things
+    paired off in turn, the tallies read back as the ratio: 2,000 pairs of lots up to 200, bad 0. The lever's law and
+    Euclid's taking away in turn, classical; the second from memory, not looked up.
+  - **Wording.** Say a strength is "told against another" and comes out as a "share of strength"; never a strength's
+    own value, a strength read or measured, or two strengths a relation space (R1692). The tip is asked of the paint,
+    of two together; what tips them is the play's (R1655).
+  - **What it does not change.** The balance stays a candidate picture of how the next act is set (R1654). It gives no
+    strength in a unit and no reason a thing has its strength. What a write is stays not understood (R1706). No new
+    number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -10958,6 +10979,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   of sealed things paired off again and again give the ratio from the tallies (2,000 pairs, bad 0). So
   same-or-different gives places, which-is-more of two gives shares of strength, and how-much of one is an amount, not
   read. No run (R1698).
+- **R1709 recorded** (20 Dec 2026; Tom: "yes"). The ruling above; a line in CLAUDE.md at the head of "The sweep, the
+  read and Ω"; *Reads and Writes* §5 gains "Strengths are told against each other" and a dated status line; the
+  prime-stage note's bullet is tagged. No new check; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -434,7 +434,8 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   by what they ask of what is pointed at. Same or different, of two: places. Which is more, of two: shares of strength.
   How much, of one: an amount, which is not read (R1675, R1613). The second is asked of the paint, of two things
   together; it follows no pointer to a value of its own. What this does not give: a strength in a unit, or why a thing
-  has the strength it has. No ruling; no new number (R1698).
+  has the strength it has. No new number (R1698). Since Tom's "yes" this is a ruling (R1709): a strength is told only
+  against another, by which way two tip.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
