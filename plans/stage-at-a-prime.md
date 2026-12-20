@@ -822,6 +822,22 @@ found from inside by composing until home returns. Counted in scratch on the 348
   and v, R1692) and for each case of it (two points and every way they relate, R1679); "sweep" was carrying some of the
   second. Ours: drop it from new writing and from the paper's body, keep it in quoted rulings, in SPN, in the pages'
   names and in draw's papers, with one line saying it is the older word. Recorded since (R1720).
+- **Corner and balance point.** Tom: "How about renaming corner to balance point, relation space balance point" What
+  the word is doing now. "Corner" is geometry's: it is the corner of the square chart, where v has filled against a
+  full h and h begins to empty, at 45° once drawn; that is the same objection as h and v had (R1682). The paper already
+  leans the other way in two places: §1's table gives an interferometer's corner as "balanced", and the beam is "level
+  at the corner" (§5; R1654). a = b is the two relations in balance, and with three a = b = c (R1721). Three cautions.
+  First, in statistics the balance point of a weight is its mean, the centre of gravity, and the place meant here is
+  the stage's median with no mean to be had (R1718, R1605): the name invites the one reading the series guards against,
+  so it would have to be defined as the balance of a and b, the place the exchange leaves unmoved, never the balance of
+  a weight. Second, §1 lists the loads on a balance beam among buckets, "not relation spaces" (R1681), and the beam is
+  the candidate picture for a write's tip, the paint's (R1654, R1709); the beam's tilt is the relation, its loads are
+  not, and the name sits close to the loads. Third, the size: 178 uses in *Reads and Writes* (87 in Part I), 90 in
+  CLAUDE.md, 81 pages, three pages named for it, draw's papers ("the corner (π/4)"), and R1718's wording "the corner,
+  the stage's median" recorded today. Compounds would follow: the corner step, a pair's corner, the triple corner (a
+  balance line and a balance point in the triangle). Ours: use "balance point" where the relation space is stated, Part
+  I, as a, b and c are used there, with the one guarding sentence; keep "corner" where it is drawn, Part II and the
+  pages, as h and v are kept. Not ruled.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
