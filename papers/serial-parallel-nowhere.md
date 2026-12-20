@@ -10982,6 +10982,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
 - **R1709 recorded** (20 Dec 2026; Tom: "yes"). The ruling above; a line in CLAUDE.md at the head of "The sweep, the
   read and Ω"; *Reads and Writes* §5 gains "Strengths are told against each other" and a dated status line; the
   prime-stage note's bullet is tagged. No new check; no run (R1698).
+- **Letters for numbers** (20 Dec 2026; Tom: "what if we replaced numbers with letters, would primes still show up in
+  the same places"). No ruling. The prime-stage note §8 gains a bullet with a scratch check (not committed): a sieve
+  done with rings rolled along a row of 3,000 places, by pointers alone, finds the same 430 prime places under seven
+  labellings (numerals, letters in order, letters shuffled, a to z round and round, fruit, one letter, nothing), none
+  wrong; with letters in order the primes stand at b, c, e, g, k, m, q, s, w. The row needs its mark and its order,
+  never the labels. Which labels stand at the primes turns on the ring the labels go round (12 of 26 letters, 4 of 10
+  numerals, 6 of 7). Classical; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
