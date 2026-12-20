@@ -10620,6 +10620,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the directions of four, so four parties compose and the handover still does not keep their weight; for n parties the
   two that land together carry weights as t^(n − 2) to 1; two alone have both (`plans/pair-three-parties.md` §5,
   `plans/calibrated-capacity.md` §8, *Reads and Writes* §2, §3, §5). No run, no new number (R1698).
+- **Essay 57** (20 Dec 2026; Tom: "yes", to "Shall I write the essay once the references land?"):
+  `papers/essays/57-a-whole-number-of-teeth.md`, *A whole number of teeth: what the calibrated capacity taught*, on the
+  three working notes of 19 and 20 Dec (`plans/calibrated-capacity.md`, `plans/far-end-twice.md`,
+  `plans/pair-three-parties.md`); no run (R1698). It opens on a gear wheel, whose teeth are a whole number because the
+  rim closes whether or not it turns, and on the clockmaker's plates for the counts geometry will not lay; it marks
+  where the wheel is too simple (drawn whole, with a size, where the single vantage holds one hemisphere and no size,
+  and composing stands in for going round). It tells the capacity calibrated against the map (R1700); the whole numbers
+  as the only throttles of the composition that reaches its ends; φ(K) as what a calibration costs; ten classical
+  theorems given roles; the lemniscate, by which the pair and the fractions have different sources; three parties and
+  four, by which the cycle is a pair's; what went wrong (the Farey converse, the references from memory, one question
+  to the lookups put wrongly); what was searched for and not found stated; and what is owed. It says plainly that
+  nothing in it is new and that it commits to no number the classical account lacks. Listed in the essays' README and
+  on `essays.html` (card `e57`).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
