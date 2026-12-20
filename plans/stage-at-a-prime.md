@@ -837,7 +837,7 @@ found from inside by composing until home returns. Counted in scratch on the 348
   the stage's median" recorded today. Compounds would follow: the corner step, a pair's corner, the triple corner (a
   balance line and a balance point in the triangle). Ours: use "balance point" where the relation space is stated, Part
   I, as a, b and c are used there, with the one guarding sentence; keep "corner" where it is drawn, Part II and the
-  pages, as h and v are kept. Not ruled.
+  pages, as h and v are kept. Recorded since (R1722), with the word nexus.
 - **Nexus or apex.** Tom: "How about nexus or apex" Looked up. "Apex" is already in 34 files here, and for the other
   end: the wedge's apex is home, where one stands ("Stand at the apex and look down the triple corner", `wedge.html`),
   visual solid angles have "a common apex at the point of observation", and the solar apex is a direction of motion. In
@@ -849,7 +849,7 @@ found from inside by composing until home returns. Counted in scratch on the 348
   exchange's two sides meet, and with three where the pairs' lines meet. It does not say a = b, so it would be defined,
   as "corner" was. One thing sits near it: the join is also a place of connecting (the last pointer to the first,
   R1704), at the other side of the ring from this place, and the two must not be run together. Ours: of the three
-  offered, nexus; then balance point; not apex. Not ruled.
+  offered, nexus; then balance point; not apex. Recorded since (R1722).
 - **Focus.** Tom: "How about the relation space focus" Looked up. The series has said it: a page is named "the focus is
   the corner" (`focus.html`), and *Reads and Writes* §8 has "the point picked is where the read is finest, the focus at
   the corner" (R500, R701). But the word does three other jobs in the standing rules. The thesis sentence has the stage
@@ -860,7 +860,7 @@ found from inside by composing until home returns. Counted in scratch on the 348
   that the read is finest there, which holds on the chord (2 at a = b against 1 at the ends) and in logarithms, not in
   shares (finest at home) and not in the angle's chart (flat); the place meant needs no weight (R1718). In its favour:
   5 uses in the paper and 7 in CLAUDE.md, so the other jobs could be reworded (the near slot; sharp or spread; pivots).
-  Ours, of the four offered: nexus, balance point, focus, not apex. Not ruled.
+  Ours, of the four offered: nexus, balance point, focus, not apex. Recorded since (R1722).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
