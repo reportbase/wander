@@ -322,6 +322,16 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   Larger and smaller are had with the join forgotten, one collection of places laid along another; a prime is had only
   with the join kept. The open questions ask of a thing defined with the join kept where it falls in an order had with
   the join forgotten. This note's reading; classically, multiplying against adding; no new number (R1698).
+- **Fruit, vegetables and numbers together.** Tom: "the pointers could point to fruit vegetables and numbers together."
+  They can: the places of one ring pointing at fruit, vegetables, numbers, nothing and other rings, mixed, the test of
+  a prime is right as before (897 rings of 2 to 300 places). So what is pointed at need not be of one kind, and what a
+  statement asks of it sorts the statements three ways. Nothing at all: a prime, turnings, wrappings, the join, unique
+  factoring, Euclid. Only whether two things pointed at are the same thing: Fermat's arrangements, right on rings of 2
+  to 10 places with an apple, a carrot and the number 7 as the three kinds, never asking more of them. An order or an
+  arithmetic among the things pointed at: the numbers by their remainders, the even paint of §7. The third kind cannot
+  be asked of a mixed ring at all, an apple, a carrot and 7 having no order among them; it is asked only where every
+  place points at a number, and then it is asked of the numbers. The first two kinds are all the ring has. No new
+  number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
