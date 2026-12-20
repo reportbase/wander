@@ -11154,6 +11154,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   ring lands on: the ruling above; a line in CLAUDE.md at the head of "The stage and the paint"; a paragraph "The tie"
   in *Reads and Writes* §5 with a dated status line; the prime-stage note's bullet tagged. No new check; no run
   (R1698).
+- **What the mathematics says of a write** (20 Dec 2026; Tom: "What does the math say about writes", then "Add to the
+  paper"). *Reads and Writes* §4 gains a paragraph of that name, gathering the checks of the prime-stage note §8: the
+  quotient written and the remainder held, exact in six records and weaker than that sounds; a write forced except at a
+  tie; the remainder the next read; a record ending only at a landing; a record relative to a ring; times round not the
+  whole record; and what the mathematics does not say. No ruling, no new check; what a write is stays not understood
+  (R1706, R1713). No run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
