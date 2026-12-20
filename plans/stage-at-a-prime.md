@@ -612,10 +612,37 @@ found from inside by composing until home returns. Counted in scratch on the 348
   left when multiples of K are ignored; here the ring comes first, from the capacity, and the whole numbers come after,
   as the record of times round. That reverse order has its own classical form (the whole numbers as the windings of a
   circle; Poincaré 1895, from a record), and a finite machine that can hold only a remainder is the automaton's
-  commonplace (from memory, not looked up). What was not found, because it has not been searched: the Cauchy and
-  arithmetic derived together from one premise about a single vantage. By the series' own test (R1598, R1619) that is a
-  candidate for new as an assembly and a derivation, and no more until searched; it names no number the classical
-  account lacks (R1698). No ruling.
+  commonplace (from memory, not looked up). Whether the Cauchy and arithmetic are derived together from one premise
+  about a single vantage was searched next (the bullet below) and not found. By the series' own test (R1598, R1619)
+  that leaves it a candidate for new as an assembly and a derivation, on a thin search; it names no number the
+  classical account lacks (R1698). No ruling.
+- **Searched: the two derived together.** Tom, asked whether to search before recording it: "Yes" Fifteen web searches
+  and four pages opened (20 Dec 2026). Not found: the Cauchy and the arithmetic of whole numbers derived together from
+  one premise, and nothing that joins them through an observer, a vantage, a finite capacity or a ring of K places. The
+  nearest, each classical and each short of it. The Cauchy from a point: a Brownian particle begun at a point of the
+  upper half-plane first leaves it with the Cauchy's law whose parameter is that point, and real linear fractional maps
+  carry the family into itself (McCullagh 1996, as an encyclopedia page quotes him; the Poisson kernel); the point
+  there stands in a plane held whole, with no capacity. Arithmetic in the same plane: the modular group's Farey
+  tessellation, where the edges a geodesic cuts spell a continued fraction (Series 1985, *Journal of the London
+  Mathematical Society*, from two later accounts); so the Cauchy and Euclid's pairing off have one classical home, and
+  no source was found saying the two in one statement. The Cauchy as the limit law of an arithmetic record: Dedekind
+  sums over ln k (Vardi 1993, as later papers cite it), the sums of {kα} − ½ over ln n (Kesten 1960, the same),
+  cotangent sums, and the logarithmic derivative of zeta (Najnudel and Nikeghbali 2026, arXiv:2609.15862, the abstract
+  read); each is a statement about a paint (R1699), not a common derivation. At a prime: the tree with p + 1 edges at
+  every vertex whose far end is the line of shares at p (Bruhat and Tits; from summaries), and the tangent's
+  multiplication there under its classical name, Rédei's functions, which permute the p + 1 places exactly when the
+  multiplier shares no factor with the ring's count, and compose as multipliers do (Ding and Zieve, arXiv:2103.08128;
+  from summaries); §5's handover is the multiplier 2, into and not onto, as that rule gives. The whole numbers from the
+  ring: the circle's loops are the whole numbers (the fundamental group; Licata and Shulman 2013, arXiv:1301.3443,
+  prove it with the circle given as one point and one loop, the abstract read, and from memory the whole numbers are
+  defined there beforehand and shown to match); and the carry is the classical name for the crossing written, a
+  2-cocycle that builds the remainders at 100 from two copies of the remainders at 10 (Isaksen 2002, *American
+  Mathematical Monthly* 109(9), 796–805, crediting Dolan; from an encyclopedia page). The automaton's commonplace found
+  no source in one search and stays from memory. What classical has and the chain has not: a home where both live (the
+  half-plane with the modular group; the line at every prime and at the line together). What the chain has and was not
+  found there: the premise, a finite capacity with no N, and the two got from it in one order. Not searched: books, the
+  full papers, the constructive and finitist literature beyond one search. So the candidate stands as an assembly and a
+  derivation on a thin search (R1619), with no number the classical account lacks (R1698). No ruling.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
