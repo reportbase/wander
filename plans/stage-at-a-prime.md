@@ -896,6 +896,25 @@ found from inside by composing until home returns. Counted in scratch on the 348
   the relation space's own arithmetic is the place where the scale is. Classical (the half-angle slopes); worked by
   hand, nothing run; no new number (R1698). Not ruled: that the slot kept is no write until a link is carried, and that
   the record of moves is the write.
+- **Where relation space becomes geometry.** Tom: "Maybe the relation space becomes geometry when a b becomes h v with
+  length". Set against what is recorded (a reading, ours, not ruled). It agrees with where the line already falls:
+  geometry is the relation space's completion, h and v as directions from a point plus sizes (R1694, R1682), and the
+  two relations get sizes only in the double vantage, which gives a and b the breadths H and V and declares them equal
+  (R1681, R1674). It joins the last bullet: a length is a scale, so if the write needs scale and geometry is the
+  relation space with length, the write stands on geometry's side of the line, which is what "write geometry" already
+  says of writes put together (R1679, R1651); that the single write does is not ruled. Two things the remark leaves to
+  settle. First, the letters. As recorded there are three steps, not two: a and b where the relation space is stated; h
+  and v where it is drawn as directions, still unit relations with no length (R1721, the case rule); and H and V, the
+  breadths, with length. In those letters the remark reads "when a and b become H and V", and h and v with no length
+  are still relation space ("relation space is h and v", R1694). Read the other way, with h and v themselves carrying
+  length, the middle step goes and the case rule changes: a and b the relations, h and v the lengths. Second, how much
+  length. One length changes nothing a read holds: the thumb named as a length is only a zoom (R226, R1633), the shares
+  the same at every size. A scale takes two lengths, one told against the other (R1709), or the two declared equal, V =
+  H, which is where the circle, angles and π come in (R1694, R1613). So "with length" is exact as "with a length for
+  each, and the two set against each other". What length first makes askable is how far apart two places of the
+  relation space are, and that takes a root (from all a to all b is √(H² + V²), √2 thumbs at V = H) where its square
+  does not (Wildberger's quadrance, R1600): the same border as the last bullet's √2 − 1 and √2 + 1. Classical; nothing
+  run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

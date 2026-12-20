@@ -11501,6 +11501,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   part here, the thing with a size against the slot kept, which has none (R1665); in the cycle the handover drops the
   scale, the kept half's nexus at √2 − 1 or √2 + 1 of the old thumb, a root, where a read's arithmetic is rational
   (R1649). Not ruled: that the slot kept is no write until a link is carried.
+- **Where relation space becomes geometry** (20 Dec 2026; Tom: "Maybe the relation space becomes geometry when a b
+  becomes h v with length"; the prime-stage note §8). Read in the note (ours, not ruled): it agrees with R1694 and
+  R1681 (geometry the completion, sizes the double vantage's) and puts the write, if it needs scale, on geometry's
+  side; left to settle are the letters (recorded: a and b stated, h and v drawn with no length, H and V with length, so
+  the remark reads "a and b become H and V" unless h and v are now to carry length) and how much length (one is a zoom;
+  a scale takes two set against each other, or V = H). Asked of Tom.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
