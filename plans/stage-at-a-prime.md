@@ -509,7 +509,8 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   up). So the share from the rings alone and the count along the row are two numbers, and need not be one: the same
   over whole turns, where the row closes as the rings do, and apart where the row is cut at a mark and an end the rings
   do not have. It is one of the seams (R1606), of the kind where the questions differ (R1612): a share asked of rings,
-  a count asked of a row. Neither number is wrong and neither is new (R1698).
+  a count asked of a row. Neither number is wrong and neither is new (R1698). Since Tom's "Record the ruling" his
+  sentence is a ruling (R1710).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
