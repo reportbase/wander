@@ -289,6 +289,26 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   independently, Manin, taken further by Mazur; arithmetic topology), so "misunderstood" is too strong for the
   mathematics as it stands; the split named as read and write was not searched for; and it gives no way into any open
   question and no new number (R1698).
+- **A ring of pointers.** Tom: "think of it as a ring of pointers, the pointer could point to anything." A place holds
+  two pointers, one to the next place and one to anything. The ring is the first kind alone; the paint is whatever the
+  second kind point at. Written so, the test of a prime follows pointers to places and compares them, and does nothing
+  else: it never looks through a pointer to what is pointed at, counts nothing and indexes nothing. 2,093 rings (2 to
+  300 places under seven paints: nothing, numbers, fruit, all one fruit, the ring itself, a place of the ring, another
+  ring), right every time. That is what "the paint is irrelevant" comes to, and classically it is parametricity: a rule
+  written with no regard to the type it holds acts the same way at every type (Reynolds 1983; Wadler 1989, "Theorems
+  for free!"). The picture makes three things plain. First, a ring of pointers has no length in it. That it closes is
+  found from inside by two held pointers, one stepping once and one twice, which meet where they began, the slow one
+  once round (rings of 2 to 599); this is the pointer algorithm called Floyd's, whose only test is whether two pointers
+  are the same (first printed in Knuth 1969, crediting Floyd; perhaps no one person's), and the pointer stepping twice
+  is the handover. The ring's size is had only by holding a pointer and counting the steps back to it: the mark of
+  R1704 is a held pointer. The toolbar's "each button knowing its neighbour", above, is this ring. Second, what a prime
+  is asks only that pointers be followed. A place put in, Euclid's step, writes pointers: the new place's is set and
+  one old one is redirected. So the ring and the row part as following and writing do: a turning or a wrapping follows,
+  a mark holds a pointer, a place put in writes one. Third, a pointer can point to a ring. Rings of K places, each
+  one's join pointing at the next ring, stepped n times, hold n as one held pointer a ring, the last digit first (K =
+  2, 3, 5, 10; n to 1,999, or to K⁶ − 1 where that is less): "the carry is the next act", as pointers. A picture
+  (R1672) and no ruling; that following is the read's part and a pointer written the write's is this note's reading of
+  it, not shown; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
@@ -365,7 +385,9 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   Fermat's theorem cites it; that (n − 1)! is a multiple of every composite n but 4, the Jordan–Hölder theorem and its
   yielding unique factoring for a cyclic group, and prime ideals as knots (Mumford, Manin, Mazur), each from an
   encyclopedia page; primes and places, from a summary of one; Petersen 1872 and the dates of Jordan and Hölder from
-  memory.
+  memory. For the ring of pointers: parametricity (Reynolds 1983, "Types, abstraction, and parametric polymorphism",
+  *Information Processing*, 513–523; Wadler 1989, "Theorems for free!") and the two-pointer algorithm with its doubtful
+  attribution to Floyd, each from an encyclopedia page.
 - **A caution from the lookups.** The shares are the whole of the circle's group through w = (1 + is)/(1 − is), a pair
   taken up to its scale. Through a point's own slope they would be the circle with a point and its opposite counted
   once. Every count above is of pairs up to scale.

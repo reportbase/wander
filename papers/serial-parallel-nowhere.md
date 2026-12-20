@@ -10768,6 +10768,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1607); and what stands for and against the conjecture (the ring's side known classically, primes as places and as
   knots; the split as read and write not searched for; no new number, R1698). *Reads and Writes* §3 gains a clause.
   Checks in scratch, not committed; no run (R1698).
+- **A ring of pointers** (20 Dec 2026; Tom: "think of it as a ring of pointers, the pointer could point to anything.").
+  No ruling. The prime-stage note §8 gains a bullet: a place holds a pointer to the next place and a pointer to
+  anything; the ring is the first kind alone. The test of a prime written so follows and compares pointers to places
+  and never looks at what is pointed at (2,093 rings under seven paints, none wrong): the paint's irrelevance is
+  parametricity (Reynolds 1983; Wadler 1989). A ring of pointers holds no length; that it closes is found by two held
+  pointers, one stepping twice (rings of 2 to 599), and its size only by a held pointer and a count, the mark of R1704.
+  A prime asks only pointers followed; a place put in writes them. Rings whose joins point at the next ring hold n as
+  held pointers, last digit first. That following is the read's part and a pointer written the write's is the note's
+  reading, not shown. Checks in scratch, not committed; no run (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
