@@ -11160,6 +11160,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   tie; the remainder the next read; a record ending only at a landing; a record relative to a ring; times round not the
   whole record; and what the mathematics does not say. No ruling, no new check; what a write is stays not understood
   (R1706, R1713). No run (R1698).
+- **Is the write's mathematics classical** (20 Dec 2026; Tom: "Is this classical"). Looked up, seven encyclopedia
+  pages, a thin search: Euclidean division; the doubling map (binary digits as a shift, whole shares eventually
+  periodic, a finite expansion's two forms 0.1000… = 0.0111…); Euclid's algorithm (multiples taken away, the last
+  remainder the common measure, natural numbers and lengths); Niven's theorem for the tangent (Lehmer 1933, Niven
+  1956); symbolic dynamics (itineraries; Hadamard 1898, Morse and Hedlund 1938) and Sturmian words as codings of
+  rotations (Morse and Hedlund 1940). Not found in the parts read: *Elements* X.2 and the tallies as the continued
+  fraction (still from memory). Not on any page: the quotient written and the remainder held, divisibility as a tie, a
+  record relative to a ring; the series' wording. The prime-stage note gains a bullet; *Reads and Writes* §4 names the
+  field and §5 dates Niven. No ruling; no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -705,8 +705,11 @@ ring: the same share gives different records on different rings, and only the fi
 same on all. And times round are not the whole record: the order they came in, and in the sieve the pointer left at
 each, are kept too. The mathematics does not say what does the writing, why the paint lies where it does, which ring or
 which rule at a tie, or whether an amount in a unit or a mass is a count of times round at all. Every piece is
-classical, and there is no number the classical account lacks (R1698); the working wording above stays provisional
-(R1713).
+classical, and so is the shape: a record as the pieces an orbit visits in turn is an itinerary (symbolic dynamics;
+Hadamard 1898, Morse and Hedlund 1938), a place doubled round giving a number's binary digits and a ring rolled along a
+row a cutting sequence (Morse and Hedlund 1940). The wording, the quotient written and the remainder held, was not
+found there in a thin search. There is no number the classical account lacks (R1698); the working wording above stays
+provisional (R1713).
 
 **K, where read and write meet.** K is the slots a write keeps one of (R1679): the count both sides name, how finely a
 read is laid and how many parts a write has. It is unitless, so it crosses from the read to the write with no V = H and
@@ -809,9 +812,9 @@ row of counted places a ring of k places is at its join exactly where k divides.
 arithmetic is its list of ties, and a prime is a place no shorter ring of two places or more lands on (R1715; 3,000
 places, 430 such, the primes). Counted lots always land on rings of their own, pairing off ending on their common
 measure; lengths with no common measure never do (Euclid, *Elements* X.2); and with a continuous paint a tie almost
-never happens. Halving the link and halving by the handover share one edge only, the corner (Niven's theorem), which is
-why a balance's tips and the cycle's bits agree in the first bit and no further. Every piece is classical
-(`plans/stage-at-a-prime.md` §8). That a write is a landing is not shown (R1706).
+never happens. Halving the link and halving by the handover share one edge only, the corner (Niven's theorem for the
+tangent; Lehmer 1933, Niven 1956), which is why a balance's tips and the cycle's bits agree in the first bit and no
+further. Every piece is classical (`plans/stage-at-a-prime.md` §8). That a write is a landing is not shown (R1706).
 
 **A paint on the stage.** A paint laid on the stage finds no ends to have. The line of shares has one far place, the
 horizon, the same to either side, before any paint is on it. So a paint laid in order along it, however long, has its

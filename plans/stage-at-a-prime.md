@@ -574,6 +574,24 @@ found from inside by composing until home returns. Counted in scratch on the 348
   as a choice" means (R1647), or that a write is a landing. What a write is stays not understood (R1706, R1713).
   Classical throughout: two expansions of a fraction with a power of two beneath, the pigeonhole, Euclid's taking away
   in turn and its not ending for the diagonal, Niven. No ruling; no new number (R1698).
+- **Is this classical.** Tom, of the paragraph in the paper on what the mathematics says of a write: "Is this
+  classical" Looked up (seven encyclopedia pages, a thin search): yes, the mathematics, and its shape too. Division
+  with a remainder, a = bq + r with q and r unique, the quotient had by taking b away again and again, is Euclidean
+  division. A number's binary digits as a place doubled round, "shifting the binary point one bit to the right", is the
+  doubling map, called there the angle doubling map; whole shares come back ("eventually periodic"), those with a
+  finite expansion "reach the fixed point 0", and such a share "has not one, but two distinct representations",
+  "0.1000… = 0.0111…": the tie and its two records. Euclid's algorithm is given as multiples taken away until what is
+  left is less, the last one left that is not nothing the common measure, "for natural numbers and geometric lengths",
+  pictured as a rectangle covered with square tiles. That a rational slope is a rational part of the turn only at 0 and
+  ±1 is Niven's theorem for the tangent (Lehmer 1933 for the sine and cosine; Niven 1956). And a record as the pieces
+  an orbit visits in turn is a field of its own, symbolic dynamics ("itinerary of point with respect to the partition";
+  Hadamard 1898, Morse and Hedlund 1938), in which a ring rolled along a row is the coding of a rotation, a cutting
+  sequence (Sturmian words; Johann III Bernoulli 1772, Morse and Hedlund 1940), tied there to the slope's continued
+  fraction. So the marks "from memory" above are lifted for those. Not found in the parts of the pages read: that
+  taking away in turn never ends for lengths with no common measure (*Elements* X.2), and that the tallies are the
+  ratio's continued fraction; both stay from memory. Not on any page: the quotient as what is written and the remainder
+  as what is held (the nearest is a routine's comment, "record quotient bit"), divisibility said as a tie, or a record
+  said to be relative to a ring. Those are this note's wording, and a wording is not a result. No new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
