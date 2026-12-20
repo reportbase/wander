@@ -821,7 +821,7 @@ found from inside by composing until home returns. Counted in scratch on the 348
   would be a relation space with a horizon and one without. And "relation space" already serves both for the kind (h
   and v, R1692) and for each case of it (two points and every way they relate, R1679); "sweep" was carrying some of the
   second. Ours: drop it from new writing and from the paper's body, keep it in quoted rulings, in SPN, in the pages'
-  names and in draw's papers, with one line saying it is the older word. Not ruled.
+  names and in draw's papers, with one line saying it is the older word. Recorded since (R1720).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

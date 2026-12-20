@@ -133,6 +133,10 @@ before any weight, the median needs one, and "median" with no owner named is the
 *20 December 2026: §5 gains "What the vantage has": the forced vantage has a relation space, so that is no separate
 premise; linear recombination is the one thing still put in for the read's geometry (R1719).*
 
+*20 December 2026: the word "sweep" is dropped from the body: a sweep and a relation space are the same, with no index
+into either, so the text says the relation space, and a read where acts were counted ("One read, one bit"); §1 keeps
+one line for earlier pages and quoted rulings (R1720).*
+
 ---
 
 ## Opening
@@ -203,7 +207,9 @@ the test that separates a relation space from its imitations: **does more of a m
 are?** If the trade has to be added, there are two things, not one relation.
 
 *Two ends and a middle.* All a is **home**, all b is the **horizon**, and a = b is the **corner**. Between them every
-split is one way the two can stand, and all of them at once are the **sweep**.
+split is one way the two can stand, and all of them at once are the relation space. There is no index into it: no place
+in it is looked up, and none is reached before another (R1720). Earlier pages and quoted rulings call it the sweep; it
+is the same thing.
 
 *The exchange.* Swapping a and b turns home into the horizon and the horizon into home, and leaves the corner where it
 is. Written as the share s = b/a, which runs from 0 at home without end toward the horizon, the exchange is s ↔ 1/s, and
@@ -311,7 +317,7 @@ classical; the derivation in a and b, begun from the thumb, is the series' (`pla
 bc), with no division, so the ends compose like any other way of standing. Then the horizon composed with itself is
 home: (0, 1)(0, 1) = (−1, 0), ∞ ⊕ ∞ = 0. So a relation composed with itself cannot tell s from s ⊕ ∞: both land on s ⊕
 s. No third does, since s ⊕ s = t ⊕ t only when s ⊖ t is home or the horizon. What the handover cannot tell apart is a
-pair, and the pair is the sweep's own two ends (§5). On the sweep the two are s and 1/s, the far one with its sign
+pair, and the pair is the relation space's own two ends (§5). In it the two are s and 1/s, the far one with its sign
 turned; the edge between them is the corner; and which of the two it was is the sign of a − b, the K = 2 read's slot
 (§3). With the which kept, nothing is lost: s ↦ (which, s ⊕ s) is one to one. No weight, total or π is used in any of
 this. Adding and scaling leave nothing: 2s and, on shares, s² are one to one, and neither has a far end that composes
@@ -329,7 +335,7 @@ keeps (§4). Which of the two is kept, and that anything keeps it, are not the c
 write; the composition whose weight it is leaves the pair a write keeps one of. The identities were checked in exact
 fractions on 1,960 shares held as pairs (`plans/far-end-twice.md`). Each fact is classical: the circle's members of
 finite order, the squaring map's degree, the doubling's fair digits (Parry 1964). The statement in a and b, the bit's
-two values as the sweep's two ends, from the heat's own premises, is the series', and was not searched for.
+two values as the relation space's two ends, from the heat's own premises, is the series', and was not searched for.
 
 **What each premise gives.** The two premises do separate work, and a composition that keeps the second without the
 first shows which gives what. The lemniscate's weight, dr/√(1 − r⁴) on r from 0 to 1, composes: r ⊕ t = (r√(1 − t⁴) +
@@ -393,9 +399,9 @@ field, the corner, the exchange. None of them is a record. Classical has each as
 | the density map, with no constant | the density, normalized by 1/π |
 
 So it is one function used two ways, and they say different things. Read, it is the stage to a continuous paint: the
-weight by which one act holds the sweep whole, and it says nothing about the paint itself. The paint may fall evenly or
-any other way, and it may not have moved at all between one act and the next; the stage is the same (§8). It holds
-turned round as well: the paint says nothing about the stage. Nothing said of the stage turns on what lies in its
+weight by which one act holds the relation space whole, and it says nothing about the paint itself. The paint may fall
+evenly or any other way, and it may not have moved at all between one act and the next; the stage is the same (§8). It
+holds turned round as well: the paint says nothing about the stage. Nothing said of the stage turns on what lies in its
 places, of whatever kinds and mixed, so no meaning found in what a place holds is the stage's, and no data settle the
 weight (R1705, R1695). What the map gives a read is something to calibrate a capacity against: K slots, each 1/K of the
 heat, laid from the map and K alone, the same whatever arrives; what the paint fills of them is the play's (§3; R1700).
@@ -428,24 +434,25 @@ predicted). The arc is the double vantage's drawing of the same weight (§6); th
 
 ## 3. The read
 
-**What a read is.** A read holds a relation space whole: the sweep, every way a and b stand, from home to the horizon,
-with the heat over it, at once (R1540, R1584). It is one act, discrete, with no duration; what is continuous is the map
-it holds, never the act (R1620). It is synchronous: whatever arrives lands in every slot of the layout in one frame, not
-in a sequence or a lookup (R1541). It is the heat map itself, never a value or a point on the sweep: the arctangent,
-which turns a share into an angle, conflates the two (R1540). The sweep is not walked, run or covered; nothing in a read
-goes some way toward the horizon (R1584, R1546).
+**What a read is.** A read holds a relation space whole: every way a and b stand, from home to the horizon, with the
+heat over it, at once (R1540, R1584). It is one act, discrete, with no duration; what is continuous is the map it
+holds, never the act (R1620). It is synchronous: whatever arrives lands in every slot of the layout in one frame, not
+in a sequence or a lookup (R1541). It is the heat map itself, never a value or a point in the relation space: the
+arctangent, which turns a share into an angle, conflates the two (R1540). The relation space is not walked, run,
+covered or indexed; nothing in a read goes some way toward the horizon (R1584, R1546).
 
-**The sweep is the unit.** The sweep is given whole and is indivisible: no part of it is a sweep, for a piece loses home
-or the horizon, and with them the exchange that fixes the corner (R1643). What is laid on it, a slot, an address, an
-index, is the play's (R1596). It is smallest as a unit, not as a size. Its ends are the bit's 0 and 1 (§5).
+**The relation space is the unit.** It is given whole and is indivisible: no part of it is that relation space, for a
+piece loses home or the horizon, and with them the exchange that fixes the corner (R1643). What is laid on it, a slot,
+an address, an index, is the play's (R1596). It is smallest as a unit, not as a size. Its ends are the bit's 0 and 1
+(§5).
 
-**Throttled to K, not truncated.** A read holds the sweep in K slots of equal heat, each 1/K of the whole, the first
-from home and the last reaching the horizon, so that the whole relation space is held at every K and only the resolution
-changes (R1630, R1675). Nothing past an edge is cut away. The last slot's far edge is the horizon, reached in K equal
-steps at 1/K of the heat each; the Cauchy is the law under which finitely many even slots reach both ends, and it does
-not resolve infinity: past the last edge, distance is a writer's to count (R1630). K is not set after the thumb, nor
-the thumb after K: the capacity, the thumb and the map come as **one package** (below; R1702). The corner places the
-read, and K sets how finely it is laid.
+**Throttled to K, not truncated.** A read holds the relation space in K slots of equal heat, each 1/K of the whole, the
+first from home and the last reaching the horizon, so that the whole relation space is held at every K and only the
+resolution changes (R1630, R1675). Nothing past an edge is cut away. The last slot's far edge is the horizon, reached
+in K equal steps at 1/K of the heat each; the Cauchy is the law under which finitely many even slots reach both ends,
+and it does not resolve infinity: past the last edge, distance is a writer's to count (R1630). K is not set after the
+thumb, nor the thumb after K: the capacity, the thumb and the map come as **one package** (below; R1702). The corner
+places the read, and K sets how finely it is laid.
 
 **N is never read, only K.** N, how much there is or how many things lie out there, never enters a read. The slots,
 their edges and their reach follow from K alone, and a read costs the same whatever N (R1658, R1675). N comes in by
@@ -516,25 +523,24 @@ fractions or to 30 digits, in `plans/calibrated-capacity.md`.
   it. To place a thing N thumbs out to within a thumb takes K = (π/2)(1 + N²) slots, about 2 log₂ N bits. This lands on
   the step and the reach as they are already tied (R1659) and adds only where the unit comes from.
 
-**What the composition forces of K.** Which K a read is laid in is not forced: K comes with the thumb and the map as one package
-(R1702). That a
-throttle is a whole number is forced, and by the same two premises as the heat and the pair (§2). A map of the sweep to
-itself that respects the composition is a relation composed with itself K times, K a whole number (classical: the
-circle's endomorphisms); under adding and under scaling any factor will do, and no count is singled out. So a discrete
-count comes out of a continuous composition, whether or not anything flows. The K-fold composed with the L-fold is the
-(K + L)-fold, and one after the other is the KL-fold: the whole numbers, with their sum and their product, are the
-throttles of a relation space (exact in pairs on 33,744 cases). The 1-fold holds nothing back and leaves nothing; the
-least that throttles is 2, the pair. The K that land on home are the slot edges, and laying them exactly costs Euler's
-φ(K), the degree of the edges as algebraic numbers (Lehmer 1933; Niven 1956; found so for K = 2 to 13): 1 at K = 2, the
-one capacity laid in fractions; 2 at K = 3, 4 and 6, one square root, √2 laying four slots and √3 six; and at K = 7, 9,
-11 and 13 no power of 2, so no chain of square roots lays them (Gauss 1801; Wantzel 1837). The most slots for a cost of
-1, 2, 4, 8, 16, 32 are 2, 6, 12, 30, 60, 120. And no whole K finishes a fraction: a rational share other than home and
-the corner has an endless address at every K (Niven), so what a count names exactly and what a capacity lays exactly
-meet only at home, the corner and the horizon. The address of 1/2, taken to 100,000 digits, is not told from an even
-paint: 49,957 ones, a longest run of 15, a lean below an even paint's own sampling bias at K = 2, 4, 16 and 256.
-Whether it is even without end is a classical open question, the normality of an arctangent's digits. Every fact here
-is classical; the reading, the whole numbers as throttles and φ(K) as what a calibration costs, is the series' and was
-not searched for (`plans/calibrated-capacity.md`).
+**What the composition forces of K.** Which K a read is laid in is not forced: K comes with the thumb and the map as
+one package (R1702). That a throttle is a whole number is forced, and by the same two premises as the heat and the pair
+(§2). A map of the relation space to itself that respects the composition is a relation composed with itself K times, K
+a whole number (classical: the circle's endomorphisms); under adding and under scaling any factor will do, and no count
+is singled out. So a discrete count comes out of a continuous composition, whether or not anything flows. The K-fold
+composed with the L-fold is the (K + L)-fold, and one after the other is the KL-fold: the whole numbers, with their sum
+and their product, are the throttles of a relation space (exact in pairs on 33,744 cases). The 1-fold holds nothing
+back and leaves nothing; the least that throttles is 2, the pair. The K that land on home are the slot edges, and
+laying them exactly costs Euler's φ(K), the degree of the edges as algebraic numbers (Lehmer 1933; Niven 1956; found so
+for K = 2 to 13): 1 at K = 2, the one capacity laid in fractions; 2 at K = 3, 4 and 6, one square root, √2 laying four
+slots and √3 six; and at K = 7, 9, 11 and 13 no power of 2, so no chain of square roots lays them (Gauss 1801; Wantzel
+1837). The most slots for a cost of 1, 2, 4, 8, 16, 32 are 2, 6, 12, 30, 60, 120. And no whole K finishes a fraction: a
+rational share other than home and the corner has an endless address at every K (Niven), so what a count names exactly
+and what a capacity lays exactly meet only at home, the corner and the horizon. The address of 1/2, taken to 100,000
+digits, is not told from an even paint: 49,957 ones, a longest run of 15, a lean below an even paint's own sampling
+bias at K = 2, 4, 16 and 256. Whether it is even without end is a classical open question, the normality of an
+arctangent's digits. Every fact here is classical; the reading, the whole numbers as throttles and φ(K) as what a
+calibration costs, is the series' and was not searched for (`plans/calibrated-capacity.md`).
 
 **More of number theory in the same reading.** Five classical results, each worked once and each said in the terms
 above (`plans/calibrated-capacity.md`). *Fractions factor one way under relating.* Every rational share is, in one way
@@ -648,9 +654,9 @@ and half where it stands above, whatever N. The corner has no unit, needs no V =
 "below or above the thumb" is one bit, the K = 2 read, whose single edge is the corner (R1644, R1677). Two equal
 amounts are the same corner once sizes are given, a step toward the double vantage.
 
-**One sweep, one bit.** The sweep given whole leaves which side of the corner: one bit, the one exact compression a pair
-holds (R1660). A word of log₂ K bits, a byte at K = 256, does not fit one sweep: it is a synthesis of log₂ K sweeps, a
-bit each (§4). One sweep never writes a word.
+**One read, one bit.** The relation space given whole leaves which side of the corner: one bit, the one exact
+compression a pair holds (R1660). A word of log₂ K bits, a byte at K = 256, does not fit one read: it is a synthesis of
+log₂ K reads, a bit each (§4). One read never writes a word.
 
 **The river and the reservoir.** A picture for the throttle (R1678): N is a river, flowing continuously, the play's; K
 is a reservoir, the relation space laid in K slots of equal heat, the whole river held at every K. The reservoir is not
@@ -667,10 +673,10 @@ law and ordinary matter's volume.
 
 ## 4. Things are writes
 
-**A thing is a write.** A relation space is continuous and read; a thing is discrete and written: the slot kept, the bit
-left, and the record those build. The smallest thing is the smallest write, one bit (R1679). No thing reads, and the
-structure of §1–§3 does not come from things. Carrying a thing into the read, as if it read or owned the sweep, is the
-confusion this division keeps out.
+**A thing is a write.** A relation space is continuous and read; a thing is discrete and written: the slot kept, the
+bit left, and the record those build. The smallest thing is the smallest write, one bit (R1679). No thing reads, and
+the structure of §1–§3 does not come from things. Carrying a thing into the read, as if it read or owned the relation
+space, is the confusion this division keeps out.
 
 **What counts as a write.** "Write" is used only for a thing with a size or an amount in a unit, or for the slot a
 cycle keeps (R896, R1664). A number in a unit is an amount, never a write; a count gives a size and does not write one;
@@ -679,11 +685,12 @@ and there is no write without a read: the pair is read–write (R1128). These st
 thing is a write" above, the synthesis below and the record, are the working wording. What a write is is not understood
 (R1706), and each stands provisionally until it is (R1713).
 
-**Reads are synthesized into writes.** A read leaves one bit; a write is the slot kept, one of K, and holds log₂ K bits,
-so it is a synthesis of log₂ K reads: a byte, a write of 256 slots, is eight reads (R1664). Two ways of synthesis give
-the same write bit for bit (BYS run 1): the **pivot moved**, each new read laid at the corner of the half kept so far,
-as parallax moves a standpoint; and the **paint moved**, the handover laying the kept slot over the whole sweep again
-(§5). The way is named, and nothing is said about what does the synthesizing (R1332). Who holds the write is open.
+**Reads are synthesized into writes.** A read leaves one bit; a write is the slot kept, one of K, and holds log₂ K
+bits, so it is a synthesis of log₂ K reads: a byte, a write of 256 slots, is eight reads (R1664). Two ways of synthesis
+give the same write bit for bit (BYS run 1): the **pivot moved**, each new read laid at the corner of the half kept so
+far, as parallax moves a standpoint; and the **paint moved**, the handover laying the kept slot over the whole relation
+space again (§5). The way is named, and nothing is said about what does the synthesizing (R1332). Who holds the write
+is open.
 
 **Three kinds of synthesis.** A write: one slot kept of K, a place among K slots, with no total. Parallax or a carried
 link: a scale, in thumbs. The double vantage: every read joined into one figure with V = H declared, the whole, π at the
@@ -704,8 +711,8 @@ two, gives places; which is more, of two, gives shares of strength; how much, of
 (R1709). The balance is the lever's, classical, and here a picture (§5; R1654).
 
 **The record.** The world's state is the record of its writes, kept nowhere else (R1607). A total is either declared (V
-= H, with π) or counted (finitely many writes, no declaration; a count gives a size); an open sweep has neither, so a
-read is never given a total. The counted total is never called the true one.
+= H, with π) or counted (finitely many writes, no declaration; a count gives a size); a relation space open to the
+horizon has neither, so a read is never given a total. The counted total is never called the true one.
 
 **What the mathematics says of a write.** In every record the series has, what is written is the quotient of a division
 and what a read holds is its remainder: n = qK + r, r the place among K and q the times round (§5). That is exact for
@@ -735,11 +742,12 @@ zoom; none names a setter, and the count and the push are physics, the thing's a
 **K's settings and its trade-off.** K mirrors an instrument's settings, as analogies only (R1663): the thumb the zoom
 (where the corner sits), K the resolution, the packing about the corner the aperture (tighter than equal heat sharpens
 the corner and carries fewer bits: K = 256 at half the corner step holds 5.15 bits, not 8), equal heat the default
-curve, a synthesis of sweeps exposures stacked. Small K stays near the bit (exact at K = 2, one part); large K reaches
-farther and steps finer at the corner, pays a root at inner edges and, as faces summed, needs about 0.234 K² parts, four
-times the parts a bit; as K grows without bound the slots become the continuous angle, the double vantage's (R1662). A
-large-K sweep still leaves one bit: the trade-off is in what a sweep holds, not what it leaves. K is not special; it is
-as large as it needs to be, and comes with the thumb and the map as one package, not after them (R1661, R1702).
+curve, a synthesis of reads exposures stacked. Small K stays near the bit (exact at K = 2, one part); large K reaches
+farther and steps finer at the corner, pays a root at inner edges and, as faces summed, needs about 0.234 K² parts,
+four times the parts a bit; as K grows without bound the slots become the continuous angle, the double vantage's
+(R1662). A large-K read still leaves one bit: the trade-off is in what a read holds, not what it leaves. K is not
+special; it is as large as it needs to be, and comes with the thumb and the map as one package, not after them (R1661,
+R1702).
 
 **K is the connection to physics.** Because K is unitless and named by both sides, it is what can be measured across
 them: only when routes sharing no premise agree on one thing's K, from its parts (about √(πen/2) for n independent
@@ -757,7 +765,7 @@ only (R1670).
 
 ## 5. The cycle
 
-**A bit and its relation space imply each other.** A write leaves a bit and, by moving the pivot, fixes the next sweep's
+**A bit and its relation space imply each other.** A write leaves a bit and, by moving the pivot, fixes the next read's
 two ends; a bit picked implies its relation space, two ends and every way they relate, which is the next read (R1645).
 The bit implies the space, never its weight: the weight is the premise of §2. Nothing carries the discrete over to the
 continuous; the pick implies it. The classical pieces are superposition, the interval of chances and the convex hull;
@@ -767,17 +775,17 @@ the reading is the series'.
 between any two parties, the heat over it, the corner their equal share; written, the record keeps one end, and the old
 corner becomes an end of the next read. Bits are read over a continuum and written as a choice, the continuum being the
 relation space's and its map's and the read a ring of K places (R1707); the read is not "a continuous bit", since "bit"
-is the record (R1644). Only under the Cauchy is the next sweep's structure the same again (CBU).
+is the record (R1644). Only under the Cauchy is the next read's structure the same again (CBU).
 
 **The ends and infinity.** In the share's chart home has the most heat and the horizon none, and the horizon is where
 each write's old corner lands; the exchange swaps them, so which is home is the chart's choice (on the chord both ends
 weigh 1 and the corner 2). Through the pair a read of capacity K meets infinity, the last slot's far edge, reached in K
 equal steps and met again every cycle (R1648).
 
-**The handover.** After a write keeps a slot, the slot is laid over the whole sweep again, with the kept half's corner
-as the new home: on the focused slot by s ↦ 2s/(1 − s²), on the diffuse by s ↦ ½(s − 1/s), each a rational map (R1653).
-This is the baker's fold: stretch, fold, and the slab is a slab again, even, ready for the next (essay 42). The kept
-slot's bit is recorded; the relation space is renewed.
+**The handover.** After a write keeps a slot, the slot is laid over the whole relation space again, with the kept
+half's corner as the new home: on the focused slot by s ↦ 2s/(1 − s²), on the diffuse by s ↦ ½(s − 1/s), each a
+rational map (R1653). This is the baker's fold: stretch, fold, and the slab is a slab again, even, ready for the next
+(essay 42). The kept slot's bit is recorded; the relation space is renewed.
 
 **The join.** K places are a ring when a step on from the last is the first, and that join is all that closes it: one
 step, the same whether the ring has two places, the p + 1 of a prime (§3) or the line's continuum. It is there before
@@ -881,8 +889,8 @@ laid round the circle), and there is no number the classical account lacks (R169
 **One write, two routes: a guarantee.** A write of K slots can be had two ways.
 - **Held whole.** Every two neighbouring spans of equal heat are a fair beam, K − 1 beams in a tree. With the paint in
   the slots, all of them tip at once, and the write is the path down them.
-- **Read at K = 2, log₂ K times.** Each read splits only at home. Between reads, the handover lays the kept half over the
-  whole sweep by s ↦ ½(s − 1/s).
+- **Read at K = 2, log₂ K times.** Each read splits only at home. Between reads, the handover lays the kept half over
+  the whole relation space by s ↦ ½(s − 1/s).
 
 The two routes keep the same slot for every paint and every K = 2ⁿ. The relation space's own arithmetic guarantees it,
 with no angle:
@@ -917,23 +925,24 @@ the criterion at K, not K/2, and was killed where a middle strayed into its sibl
 **With three parties the cycle is still a pair's.** A share composes with a share; a direction of three parties does
 not compose with a direction. What composes there is a turn, a quadruple (a; v), and in slope vectors the law is the
 pair's with one term more, w ⊕ w′ = (w + w′ + w × w′)/(1 − w·w′) (Rodrigues 1840). A turn composed with itself keeps
-its direction v, and the turns about one direction are a sweep of their own, home to a far end, composing as pairs: on
-it two land together and no third, so the bit is a bit on every sweep. Over home lands every far end, one for each
-direction: a direction is a turn that composed with itself is home, and the which at home is which sweep. The weight is
-not kept. Composing leaves unchanged d³w/(1 + |w|²)², under which a turn's share t about its direction has weight t²/(1
-+ t²)², its corner not its median (0.18169 inside it); the two that land together carry weights as t² to 1, and added
-they give exactly 1/(1 + t²). So one handover takes the three-party weight to the pair's heat, its which telling 2 −
-1/ln 2 = 0.55730 bits, and every later one is a whole bit on an unchanged stage. On directions, with a home named, the
-two carry weights as t to 1, and the even weight closes on the pair's heat by a factor of 4 a pass (the which 0.79825,
-0.99335, 0.99963 bits). So three parties are held as a direction and a sweep about it; the sweep carries the cycle, and
-the direction is not had by a handover (§1, "More than two"; R1564). The edges of three equal slots, which cost a pair
-a square root (§3), are whole numbers on the sweep about (1, 1, 1), whose size is that root. The turns of three parties
-are the directions of four: quadruples compose, so four parties compose with one another as two do, and still the
-handover does not keep their weight. For n parties the two that land together carry weights as t^(n − 2) to 1, and only
-at two is that 1 to 1. Of two, three and four parties, two alone have both a composition and a handover that leaves the
-stage as it was. Checked in whole numbers and by quadrature (`plans/pair-three-parties.md`); each piece is classical
-(that an evenly drawn turn composed with itself has an even share about its direction: Rains 2003), the reading the
-series'; the 0.55730 bits were searched for and not found stated.
+its direction v, and the turns about one direction are a relation space of their own, home to a far end, composing as
+pairs: in it two land together and no third, so the bit is a bit in every one. Over home lands every far end, one for
+each direction: a direction is a turn that composed with itself is home, and the which at home is which relation space.
+The weight is not kept. Composing leaves unchanged d³w/(1 + |w|²)², under which a turn's share t about its direction
+has weight t²/(1 + t²)², its corner not its median (0.18169 inside it); the two that land together carry weights as t²
+to 1, and added they give exactly 1/(1 + t²). So one handover takes the three-party weight to the pair's heat, its
+which telling 2 − 1/ln 2 = 0.55730 bits, and every later one is a whole bit on an unchanged stage. On directions, with
+a home named, the two carry weights as t to 1, and the even weight closes on the pair's heat by a factor of 4 a pass
+(the which 0.79825, 0.99335, 0.99963 bits). So three parties are held as a direction and a relation space about it;
+that relation space carries the cycle, and the direction is not had by a handover (§1, "More than two"; R1564). The
+edges of three equal slots, which cost a pair a square root (§3), are whole numbers in the relation space about (1, 1,
+1), whose size is that root. The turns of three parties are the directions of four: quadruples compose, so four parties
+compose with one another as two do, and still the handover does not keep their weight. For n parties the two that land
+together carry weights as t^(n − 2) to 1, and only at two is that 1 to 1. Of two, three and four parties, two alone
+have both a composition and a handover that leaves the stage as it was. Checked in whole numbers and by quadrature
+(`plans/pair-three-parties.md`); each piece is classical (that an evenly drawn turn composed with itself has an even
+share about its direction: Rains 2003), the reading the series'; the 0.55730 bits were searched for and not found
+stated.
 
 **The Cauchy as a number system.** On shares the cycle is arithmetic (R1649). Writing a share as w = (1 + is)/(1 − is),
 eight cycles read a byte, w ↦ ±w²⁵⁶; adding two shares by tangent addition adds their positions mod 1 with carries; w ↦
@@ -1124,12 +1133,10 @@ the circle, angles and π) is named as it comes in; it is a completion, not a se
 ## 7. Two points
 
 **Take any point; from it pick another.** That is geometry's way in (R1156, R1157), and it describes the outcome, never
-an act: nothing picks, a thing faces and the single vantage forces the selected point (§3; R1701, R1703). The point taken is
-the **pivot**.
-Alone
-it has every direction from it, all alike: no heat, no corner, no near or far, no length (R1286). The selected point breaks that
-sameness. What is picked is not one point on a sweep but the **sweep** itself, the whole heat map, centred on the pick
-(R1590). Nothing selects the pair (R1631).
+an act: nothing picks, a thing faces and the single vantage forces the selected point (§3; R1701, R1703). The point
+taken is the **pivot**. Alone it has every direction from it, all alike: no heat, no corner, no near or far, no length
+(R1286). The selected point breaks that sameness. What is picked is not one point in a relation space but the
+**relation space** itself, the whole heat map, centred on the pick (R1590). Nothing selects the pair (R1631).
 
 **The thumb.** The gap from the pivot to the point picked is the **thumb**, the one length given (R1154). It is
 forced,
@@ -1156,16 +1163,13 @@ and the turn does not keep it; so the hypotenuse is the one consistent choice, a
 readings. Dividing x² + y² + z² = r² by x² gives 1 + s² + s₂² = (r/x)², done to the readings, never to the thumb.
 "Radius" is the double vantage's word for the hypotenuse (R1110).
 
-**The turn, and the premise it carries.** For the read the sweep is the heat map, given at every reading at once (R1540,
-R1541, R1546); the **turn** is how the double vantage draws it. The turn keeps the hypotenuse, so h² + v² = 1 in every
-direction. That is not free: a sweep that is one motion repeated, continuous, and returns after a whole turn keeps
-exactly
-one inner product, and in it the legs are square (OFS Proposition 3(g); R263, R547). So the premise is a rigid motion
-that
-returns. Other measures taken as the length kept (the sum, h + v = 1, a pick on a straight edge; the largest component,
-on
-a square) give other heats; only the round one gives the Cauchy (§2's four fills, FRM). Every rational direction with
-rational shares comes from one half-slope t: h = (1 − t²)/(1 + t²), v = 2t/(1 + t²) (G3).
+**The turn, and the premise it carries.** For the read the relation space is the heat map, given at every reading at
+once (R1540, R1541, R1546); the **turn** is how the double vantage draws it. The turn keeps the hypotenuse, so h² + v²
+= 1 in every direction. That is not free: a drawing that is one motion repeated, continuous, and returns after a whole
+turn keeps exactly one inner product, and in it the legs are square (OFS Proposition 3(g); R263, R547). So the premise
+is a rigid motion that returns. Other measures taken as the length kept (the sum, h + v = 1, a pick on a straight edge;
+the largest component, on a square) give other heats; only the round one gives the Cauchy (§2's four fills, FRM). Every
+rational direction with rational shares comes from one half-slope t: h = (1 − t²)/(1 + t²), v = 2t/(1 + t²) (G3).
 
 **The heat per unit of slope.** Each step ds carries heat ds/(1 + s²) = h²·ds (G5), the Cauchy's shape before any
 constant.
@@ -1187,15 +1191,11 @@ by heat, s·ds/(1 + s²) never closes: a median and no mean (G7). The quartiles 
 vantage computes; a read has the order, the corner and the directions.
 
 **The total and the one constant.** On the chord the total is a proper integral, ∫₀¹ dh/(h² + v²), both ends reached;
-its
-value, 1.5707963…, is a completion, named π/2 in the angle's chart (R1633, R1639; §2). Dividing by it is the only place
-a
-constant enters: the law (1/Ω)·1/(1 + s²) totals 1. Ω is the sweep's total and 1/Ω the law's height at the pivot
-(R1591);
-that the two multiply to 1 is arithmetic, that they sit at the two points is the paper's reading, and nothing performs
-the
-product (R1389, R1592). No rational step of the turn reaches the horizon; of all rational half-slopes only 0 and 1 come
-back home (G8).
+its value, 1.5707963…, is a completion, named π/2 in the angle's chart (R1633, R1639; §2). Dividing by it is the only
+place a constant enters: the law (1/Ω)·1/(1 + s²) totals 1. Ω is the relation space's total and 1/Ω the law's height at
+the pivot (R1591); that the two multiply to 1 is arithmetic, that they sit at the two points is the paper's reading,
+and nothing performs the product (R1389, R1592). No rational step of the turn reaches the horizon; of all rational
+half-slopes only 0 and 1 come back home (G8).
 
 **Turns compose.** s ⊕ a = (s + a)/(1 − sa), exactly in fractions, and the composed shares again square to 1. The heat
 is
@@ -1206,14 +1206,12 @@ form
 of Euler's identity, whose one member pairing home with the horizon, e^(iπ) = −1, is the double vantage's.
 
 **Two rotations** (R1595). The double vantage rotates by θ ↦ θ + a, which needs V = H. The single vantage rotates by
-tangent addition, s ↦ (s + a)/(1 − sa), which leaves the heat map in place: the standpoint m + iγ = i goes to
-(i + a)/(1 − ia) = i exactly, for every a (R243's undetectable turn). A turn moves the paint, not the stage. An off-home
-sweep is carried as a point (McCullagh 1992): at a = 1, centre 1 width 1 goes to centre −1 width 2. A shift s ↦ s + c
-keeps the width and moves the centre: on a line one thumb off, that is the pivot moved, parallax, a write (§9). Both
-keep a
-Cauchy a Cauchy, and they agree only near home for a small turn. **Checked** exactly, and in two million draws: a turn
-of
-0.7 left the centred map at median 0.0001, width 0.999; a = 1 took 1 + i to median −0.9992, width 2.0001.
+tangent addition, s ↦ (s + a)/(1 − sa), which leaves the heat map in place: the standpoint m + iγ = i goes to (i +
+a)/(1 − ia) = i exactly, for every a (R243's undetectable turn). A turn moves the paint, not the stage. An off-home
+heat map is carried as a point (McCullagh 1992): at a = 1, centre 1 width 1 goes to centre −1 width 2. A shift s ↦ s +
+c keeps the width and moves the centre: on a line one thumb off, that is the pivot moved, parallax, a write (§9). Both
+keep a Cauchy a Cauchy, and they agree only near home for a small turn. **Checked** exactly, and in two million draws:
+a turn of 0.7 left the centred map at median 0.0001, width 0.999; a = 1 took 1 + i to median −0.9992, width 2.0001.
 
 **Trigonometry is the double vantage's** (R1577, R1579). The double vantage's circle is x = H cos θ, y = V sin θ, round
 only
@@ -1290,10 +1288,9 @@ every read; the paint's tells reads apart. Following a gradient moves the pivot,
 step, read.
 
 **Calculus.** The pivot carries the rate, 1/(1 + s²), a fraction at every fractional s with no limit taken: the
-derivative,
-needing no Ω. The sweep carries the total: the integral, a completion. The turn between them is the fundamental theorem
-(R1113). The identities invert numbers and the theorem inverts operations: Ω × 1/Ω = 1 is not it; its 1 is the thumb's
-(R1593).
+derivative, needing no Ω. The relation space carries the total: the integral, a completion. The turn between them is
+the fundamental theorem (R1113). The identities invert numbers and the theorem inverts operations: Ω × 1/Ω = 1 is not
+it; its 1 is the thumb's (R1593).
 
 **The plane.** ln(z/H) = ln(d/H) + iθ: direction up, distance across (Euler's plane). Up is the read, the direction [h :
 v];
@@ -1428,39 +1425,28 @@ in fractions at 3600/7, 18000/7 and 900000/7 (WLK). Touch and a count of steps a
 few terms overshoots by about 9% (Wilbraham 1848, Gibbs 1899); on 73 outlines, turns, counts and corners as text ranked
 with ρ 0.85, 0.55, 0.59 and 0.00 by kind (TXT).
 
-**A chain of pivots** (R1387–R1390). Take the picked point as the next pivot, the next point selected as the first was, by the capacity (R1701): the whole of §7 repeats
-there,
-the same stage on a new pivot (R1107). Moving the pivot is the write; a new pick from the same pivot moves none and is a
-new
-sweep (R1168, R1328). A **shape** is a chain of pivots: the sweep at each is the read, continuous and scale-free, ending
-on
-the next pivot as a direction; the link between them, with a size and no face, is the write. Every link is s from its
-near
-end and 1/s from its far end. The unit circle is at each pivot, never round the whole shape; the one-pivot round is a
-chain
-of one. For a closed chain the interior is the near field, the exterior the far, the outline the corner all round, with
-the reach to the outline as the thumb (R1484, R1398). A shape has no face, so the next pivot may lie back past square,
-as at
-a star's tip: a pair's sign says so where a single slope cannot. Read, write, read, write: the cycle drawn as a shape,
-the
+**A chain of pivots** (R1387–R1390). Take the picked point as the next pivot, the next point selected as the first was,
+by the capacity (R1701): the whole of §7 repeats there, the same stage on a new pivot (R1107). Moving the pivot is the
+write; a new pick from the same pivot moves none and is a new relation space (R1168, R1328). A **shape** is a chain of
+pivots: the relation space at each is the read's, continuous and scale-free, ending on the next pivot as a direction;
+the link between them, with a size and no face, is the write. Every link is s from its near end and 1/s from its far
+end. The unit circle is at each pivot, never round the whole shape; the one-pivot round is a chain of one. For a closed
+chain the interior is the near field, the exterior the far, the outline the corner all round, with the reach to the
+outline as the thumb (R1484, R1398). A shape has no face, so the next pivot may lie back past square, as at a star's
+tip: a pair's sign says so where a single slope cannot. Read, write, read, write: the cycle drawn as a shape, the
 central hypothesis, not a result. **Checked** exactly (CHN): with the read at a pivot defined as the next link against
-the
-last, n pivots are 2n − 4 fractions, unmoved by place, turn and size; the outline is rebuilt exactly; walked back each
-read
-is the reciprocal pair; one pivot sees 72% of a letter U and 38% of a spiral, the chain all of both; a misread link
-shows as
-a gap at closure. Several checks are identities by construction. A square's unit disc lies 75% outside it, a star tip's
-92%.
+the last, n pivots are 2n − 4 fractions, unmoved by place, turn and size; the outline is rebuilt exactly; walked back
+each read is the reciprocal pair; one pivot sees 72% of a letter U and 38% of a spiral, the chain all of both; a
+misread link shows as a gap at closure. Several checks are identities by construction. A square's unit disc lies 75%
+outside it, a star tip's 92%.
 
-**Irregular shapes are the split's worked example** (R1431, R1610). The read gives the stage: the median at each pivot's
-corner whatever the figure, and from one pivot every star-shaped outline reads alike (R1331). The write gives the shape:
-a
-moved pivot tells outlines apart, and the chain of moves is the outline (R1458). The shape is in how sweeps are
-organized,
-never in one sweep (R1520). The single vantage draws it forward, one pivot at a time, the limit the pivots ahead, never
-closing exactly; the double vantage holds it whole, every vertex a position, which is the chain completed and plotted
-(R1428), and only it has a mean of the figure. A circle needs neither: one length turned (R1427). **Checked** (PTB): two
-pivots place what one cannot; silhouettes give the convex hull.
+**Irregular shapes are the split's worked example** (R1431, R1610). The read gives the stage: the median at each
+pivot's corner whatever the figure, and from one pivot every star-shaped outline reads alike (R1331). The write gives
+the shape: a moved pivot tells outlines apart, and the chain of moves is the outline (R1458). The shape is in how
+relation spaces are organized, never in one (R1520). The single vantage draws it forward, one pivot at a time, the
+limit the pivots ahead, never closing exactly; the double vantage holds it whole, every vertex a position, which is the
+chain completed and plotted (R1428), and only it has a mean of the figure. A circle needs neither: one length turned
+(R1427). **Checked** (PTB): two pivots place what one cannot; silhouettes give the convex hull.
 
 **The zero: a unit carried in.** No read or extent gives a size; an amount needs a unit carried in, a write (R230,
 R231).
@@ -1580,17 +1566,14 @@ returns turned by its excess (Girard), whose half-slope is a fraction (Van Ooste
 (SCI; `thumb-sphere.html`).
 
 **A sphere needs a mechanism; the Cauchy does not** (R1516, R1521). The Cauchy is given whole. A sphere held whole is
-eight
-quarter turns joined (R1637), and that needs the same thumb, the same step repeated, signs held, and in space one
-bounded
-rigid kind of turn. The sweep never changes; shape lives in how sweeps are organized: one axis and one thumb a circle,
-every axis evenly a sphere, spin a spheroid (Newton 1687; Maclaurin 1742, Jacobi 1834), a thumb or pivot changing an
-irregular shape, no join an open path. A roundness gauge measures against a spindle's turn (R1517); circles joined by
-anything but true rotations leave a twist (BRL); a ball lapped about every axis has half-slopes that are the 3D Cauchy
-(CLK). Writes laid evenly on a sphere are at most 60 marks in one orbit (120 with reflections), and a hexagon
-near-tiling
-carries exactly 12 pentagons (Euler, V − E + F = 2), each a deficit of π/3, totalling Descartes's 4π (R1522). A regular
-sphere is the record of one mechanism repeated. A **reading**.
+eight quarter turns joined (R1637), and that needs the same thumb, the same step repeated, signs held, and in space one
+bounded rigid kind of turn. The relation space never changes; shape lives in how relation spaces are organized: one
+axis and one thumb a circle, every axis evenly a sphere, spin a spheroid (Newton 1687; Maclaurin 1742, Jacobi 1834), a
+thumb or pivot changing an irregular shape, no join an open path. A roundness gauge measures against a spindle's turn
+(R1517); circles joined by anything but true rotations leave a twist (BRL); a ball lapped about every axis has
+half-slopes that are the 3D Cauchy (CLK). Writes laid evenly on a sphere are at most 60 marks in one orbit (120 with
+reflections), and a hexagon near-tiling carries exactly 12 pentagons (Euler, V − E + F = 2), each a deficit of π/3,
+totalling Descartes's 4π (R1522). A regular sphere is the record of one mechanism repeated. A **reading**.
 
 **Turns of space by their half-slopes** (R1486; RGC). g = n̂·tan(θ/2) (Rodrigues 1840; Gibbs 1901); composition
 R(g₂)R(g₁) = R((g₁ + g₂ + g₂ × g₁)/(1 − g₁·g₂)), the plane's tangent addition plus one term, exact in fractions. The two
@@ -1727,20 +1710,15 @@ cycle needs 48 leaves in a 96 h window anywhere in the year, and a ratio window 
 four.
 
 **One length counted makes the rationals; two lengths make square roots; a limit makes the transcendentals.** Counting
-thumbs gives rational multiples of the thumb, and the read's operations (reciprocal, ⊕, order) keep a rational direction
-rational; the corner is 1, met whole. √2 is the diagonal of [1 : 1] and needs two axes held at once; halving a length is
-the read's, halving a turn, (√(1 + s²) − 1)/s, the double vantage's; straightedge and compass give nested square roots
-only
-(Wantzel 1837). A transcendental is reached as a value only through a limit, though it may have a finite exact
-definition
-(tan 1, Ω = 2·arctan 1); a read meets tan 1 whole and does not make it. Ω completes the sweep: Ω/2 = 1 − 1/3 + 1/5 − …
-(Madhava, Gregory, Leibniz); Machin's 1/5 composed four times by ⊕ is 120/119, taken back by 1/239 to exactly 1, the
-corner,
-rational; Viète's 1/Ω is a product of nested roots. e completes the scale: a read reads one in eight as a ratio; ln 2 is
-a
-series. Three grades: free, a square root, a limit. Counted, π comes as fractions (11/7, 355/226); Niven (1956): the
-rational
-shares with rational angles are 0, ½ and 1 only.
+thumbs gives rational multiples of the thumb, and the read's operations (reciprocal, ⊕, order) keep a rational
+direction rational; the corner is 1, met whole. √2 is the diagonal of [1 : 1] and needs two axes held at once; halving
+a length is the read's, halving a turn, (√(1 + s²) − 1)/s, the double vantage's; straightedge and compass give nested
+square roots only (Wantzel 1837). A transcendental is reached as a value only through a limit, though it may have a
+finite exact definition (tan 1, Ω = 2·arctan 1); a read meets tan 1 whole and does not make it. Ω completes the
+relation space: Ω/2 = 1 − 1/3 + 1/5 − … (Madhava, Gregory, Leibniz); Machin's 1/5 composed four times by ⊕ is 120/119,
+taken back by 1/239 to exactly 1, the corner, rational; Viète's 1/Ω is a product of nested roots. e completes the
+scale: a read reads one in eight as a ratio; ln 2 is a series. Three grades: free, a square root, a limit. Counted, π
+comes as fractions (11/7, 355/226); Niven (1956): the rational shares with rational angles are 0, ½ and 1 only.
 
 **Euler's formula as a count of reads** (ELM). n reads [1 : θ/n] composed by ⊕ give (1 + iθ/n)ⁿ, exact at every n and
 rational when θ/n is, tending to e^(iθ). At finite n the turn falls short by θ − n·arctan(θ/n), about θ³/(3n²), and the
@@ -1788,20 +1766,17 @@ predictability and visibility, and |w| = 1 their bound (Part III).
 relay of n rounds is one read from Σ(m_k + iγ_k) (RLY, to 10⁻⁴¹; Lévy; McCullagh 1996): a demonstrated unity, not a
 principle. A step passing the same heat each time never lands on the corner or the horizon except at a = 1 (Niven), and
 reaches the horizon in ⌈(π/2)/arctan a⌉ steps (CLK); Kepler's orbit at e = 0.88 clocked by heat held its pericentre to
-1.2·10⁻¹⁴ rad in 1,000 orbits against a fixed tick's 1.4·10⁻³ a orbit (Bondi 1964; Mikkola–Tanikawa 1999; Preto–Tremaine
-1999). Completions sort by the degree under the root: the read sits at degree two, √(1 + s²); eleven runs found no
-closed
-form past it (WOS, CPL, ARC, SEC, PND, PDM, DEG, RPT, RGZ, TPG, TPS; Liouville, Abel, Schneider). The Student t's peaks
-carry
-π at odd ν (1/π, 2/(π√3), 8/(3π√5)) and none at even (1/(2√2), 3/8) (STT). The doubling map s ↦ 2s/(1 − s²) is Boole's
-(1857) and the logistic map's (Ulam–von Neumann 1947), ln 2 a step; from 3/7 its twelfth denominator has 9,950 binary
-digits
-(CHS); the fold that does end on every fraction is Euclid's subtraction, which keeps no law with a total (EUC, §15). A
-gain in the pool engine runs 1.5 to 2 digits a contact (POL runs 8 and 9). The thumb is a mean share times a
-length:
-∫ h dℓ = 1, chord 1/√2 × √2, arc 1/Ω × Ω, square ½ × 2 (Cauchy 1841, Crofton 1868, Buffon 1777; ONE, exact). The joins:
-2Ω = π the semicircle, 4Ω = 2π the circle, 8Ω = 4π the sphere, each a join of sweeps that changes none (R1105, R1114).
-tan 1 = 1.5574… is the double vantage's account of where a direction is: met, not made.
+1.2·10⁻¹⁴ rad in 1,000 orbits against a fixed tick's 1.4·10⁻³ a orbit (Bondi 1964; Mikkola–Tanikawa 1999;
+Preto–Tremaine 1999). Completions sort by the degree under the root: the read sits at degree two, √(1 + s²); eleven
+runs found no closed form past it (WOS, CPL, ARC, SEC, PND, PDM, DEG, RPT, RGZ, TPG, TPS; Liouville, Abel, Schneider).
+The Student t's peaks carry π at odd ν (1/π, 2/(π√3), 8/(3π√5)) and none at even (1/(2√2), 3/8) (STT). The doubling map
+s ↦ 2s/(1 − s²) is Boole's (1857) and the logistic map's (Ulam–von Neumann 1947), ln 2 a step; from 3/7 its twelfth
+denominator has 9,950 binary digits (CHS); the fold that does end on every fraction is Euclid's subtraction, which
+keeps no law with a total (EUC, §15). A gain in the pool engine runs 1.5 to 2 digits a contact (POL runs 8 and 9). The
+thumb is a mean share times a length: ∫ h dℓ = 1, chord 1/√2 × √2, arc 1/Ω × Ω, square ½ × 2 (Cauchy 1841, Crofton
+1868, Buffon 1777; ONE, exact). The joins: 2Ω = π the semicircle, 4Ω = 2π the circle, 8Ω = 4π the sphere, each a join
+of relation spaces that changes none (R1105, R1114). tan 1 = 1.5574… is the double vantage's account of where a
+direction is: met, not made.
 
 # Part III. h and v in other stuff
 
@@ -1982,26 +1957,22 @@ inverse square, gravity or light is one of need, and the last step, the inverse 
 (R1343, R1344). The thin lens and Brewster's angle are the same share: x·x′ = f² is s · 1/s = 1, f/u + f/v = 1 is
 h + v = 1, r_p = 0 where the slopes multiply to 1, and r_s = (1 − n²)/(1 + n²) = h² − v² of [1 : n] (BLS, RWX).
 
-**Spin: the stage and the play** (R1626; physics §8). The relation space is a spin's two amplitudes,
-|α|² = 1/(1 + t²) and |β|² = t²/(1 + t²), t = |β/α| = tan(θ/2): two parts of one whole in the arc's form, the corner equal
-amplitudes. The half-angle sweep about an orientation is the stage, heat 1/(1 + t²): pivot along n (heat 1), corner at
-the
+**Spin: the stage and the play** (R1626; physics §8). The relation space is a spin's two amplitudes, |α|² = 1/(1 + t²)
+and |β|² = t²/(1 + t²), t = |β/α| = tan(θ/2): two parts of one whole in the arc's form, the corner equal amplitudes.
+The half-angle relation space about an orientation is the stage, heat 1/(1 + t²): pivot along n (heat 1), corner at the
 equator (½), horizon at the opposite pole. The spin is played on it: its orientation is where the play puts the pivot,
 never the pivot; precession and measurement are physics on the play; taking the state's orientation rather than the
-measurement's axis for the pivot is a choice, named. The paint is the arriving state, met only as ρ; a click is a write,
-recording one of the two ends the play names, the only place the sweep is met as a bit (R1643). Born's weight is the
-stage's heat at one slope, h² = 1/(1 + |ζ|²); what is not Born's weight is that heat totalled, the arctangent (R1557,
-R1558). The Bloch point (2hv, 0, h² − v²) is the doubled angle, in slopes (1 + is)/(1 − is) (Majorana 1932; Bloch 1946);
-the reading as pivot, corner and horizon is ours. Checked exactly: the spin-½ weight (1 + n·u)/2 = 1/(1 + t²), averaged
-over orientations I/2, cancelling exactly on any balanced set (SML). Real amplitudes spread evenly give ζ the standard
-Cauchy and the arcsine law for Born's weights; complex ones give 1/(π(1 + |ζ|²)²) (Fubini–Study), weights uniform; only
-the
-corner is shared (QRC). On a plane, name the law (R1564): counted plainly h³, the 2D Cauchy, half within √3 and no
-exchange; through a face h⁴, Born's weight squared, half within the corner and s ↔ 1/s exact; a complex phase does what
-a
-face does (PFL). Arctan replaced by slopes and a count of quarter turns agrees to 10⁻⁴⁰ with no trig call: CHSH = 82/29
-at
-slopes 0, 1 | ±2/5, and exactly 2√2 at √2 − 1 (QSL).
+measurement's axis for the pivot is a choice, named. The paint is the arriving state, met only as ρ; a click is a
+write, recording one of the two ends the play names, the only place the relation space is met as a bit (R1643). Born's
+weight is the stage's heat at one slope, h² = 1/(1 + |ζ|²); what is not Born's weight is that heat totalled, the
+arctangent (R1557, R1558). The Bloch point (2hv, 0, h² − v²) is the doubled angle, in slopes (1 + is)/(1 − is)
+(Majorana 1932; Bloch 1946); the reading as pivot, corner and horizon is ours. Checked exactly: the spin-½ weight (1 +
+n·u)/2 = 1/(1 + t²), averaged over orientations I/2, cancelling exactly on any balanced set (SML). Real amplitudes
+spread evenly give ζ the standard Cauchy and the arcsine law for Born's weights; complex ones give 1/(π(1 + |ζ|²)²)
+(Fubini–Study), weights uniform; only the corner is shared (QRC). On a plane, name the law (R1564): counted plainly h³,
+the 2D Cauchy, half within √3 and no exchange; through a face h⁴, Born's weight squared, half within the corner and s ↔
+1/s exact; a complex phase does what a face does (PFL). Arctan replaced by slopes and a count of quarter turns agrees
+to 10⁻⁴⁰ with no trig call: CHSH = 82/29 at slopes 0, 1 | ±2/5, and exactly 2√2 at √2 − 1 (QSL).
 
 **Spin in data.** The duality relation V² + P² ≤ 1 has V ≤ 2hv = sech(ln(v/h)) and P = |h² − v²| (Greenberger and Yasin
 1988; Englert 1996): on single photons 2hv = 0.997 and 1.000 against contrasts 0.69 and 0.56 (WVP; Aspden, Padgett and
@@ -2766,13 +2737,12 @@ is
 that the three conditions follow from one thing, the K relation space against the N relation space.
 
 **What stays a reading.** What sets K for a thing (R1659): shot noise was reproduced (KMS, Fermi GBM, entropy within
-0.014
-bits of the binomial's, K_eff = √(πen/2) to 0.71%), and a Fabry–Pérot cavity's finesse is K, transmission the heat in
-tan(δ/2) and the reach 1 + (2𝓕/π)² exactly, though on the measured wedge cavity the routes parted (FPK); Tom: "inferring
-k
-through logic is fine for now". Energy not at a point (R1607), how much of V is counted (R1608) and facts relative to an
-observer have no data test that would not be the play's physics reproduced. The weight on the sweep is the stage, a premise; no
-data settle it (R1695), and the runs once cited for it (FWD, ISO) show how their plays paint.
+0.014 bits of the binomial's, K_eff = √(πen/2) to 0.71%), and a Fabry–Pérot cavity's finesse is K, transmission the
+heat in tan(δ/2) and the reach 1 + (2𝓕/π)² exactly, though on the measured wedge cavity the routes parted (FPK); Tom:
+"inferring k through logic is fine for now". Energy not at a point (R1607), how much of V is counted (R1608) and facts
+relative to an observer have no data test that would not be the play's physics reproduced. The weight on the relation
+space is the stage, a premise; no data settle it (R1695), and the runs once cited for it (FWD, ISO) show how their
+plays paint.
 
 **How much the reproductions persuade.** Plainly: they show the single vantage's math consistent with known physics in
 many
