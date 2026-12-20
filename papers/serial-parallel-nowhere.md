@@ -9422,6 +9422,28 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     records) and the Cauchy in the same chain; the ring and its unrolling are not ours.
   - **What it does not rule.** That no classical build of a circle before the whole numbers exists; that the order is
     new, which a deeper search could undo; what a write is (R1706, R1713). No new number (R1698).
+- **R1718** (20 Dec 2026; Tom: "Why not call the corner simply the median"; to the wording offered, "Record the
+  wording"). The corner is the stage's median; refines R1677, R1580, R1609.
+  - **The ruling.** Say "the corner, the stage's median" where the corner is introduced, and keep both words. "Median"
+    with no owner named is the paint's.
+  - **Why both words.** The corner is a = b, the one place the exchange leaves unmoved; it needs no weight. A median is
+    where half of a weight lies on each side; it needs the weight. They are one place because the exchange carries one
+    side onto the other, the halves equal with nothing totalled, and so for every weight the exchange keeps (OFS
+    Theorem 6(e); R1686), never the Cauchy's alone. "Corner" names the cause, "median" the effect; that they agree is a
+    result, and one word for both would make it a definition.
+  - **Whose median.** The stage's median is the corner, the same whatever arrives. A stream's, a sample's or a record's
+    median is the paint's, the play's, and need not lie at the corner; nothing about the one is read off the other
+    (R1699, R1705). The thumb declared the median (R1578, R1580) is the stage's median, standing in for where the thing
+    read lies. In answering Tom this was glossed as the corner "laid at the paint's median"; R1580's own words are the
+    ones kept.
+  - **What the classical word gives.** Median is the classical word (the half-Cauchy's median is its scale), and it
+    places the corner in a family: the edges of K equal-heat slots are the stage's K-quantiles, the corner the one at K
+    = 2 (R1644).
+  - **What it does not change.** Earlier entries that say "the median" of the stage (R1605, R1609, R1610) keep their
+    words, as the record. No mathematics; no new number (R1698).
+  - **In the papers.** *Reads and Writes* §2's "The corner is the median" becomes "The corner is the stage's median",
+    with the two definitions set apart; "the stage's" added in §5's "The corner is the thumb" and "A far field never
+    outruns the read".
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11283,6 +11305,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   round the ring of pointers together: what is put in, what is shown with its classical piece, the two conjectures and
   what is not understood, and where the chain runs the other way from classical. It adds nothing: every line points to
   its ruling (R1698 to R1717). A drawing of it was made for Tom as a page, not kept in the repository.
+- **The corner is the stage's median** (20 Dec 2026; Tom: "Why not call the corner simply the median", then "Record the
+  wording"; R1718). Answered that on the stage it is, and that both words are kept: the corner is defined with no
+  weight, the median by one, and the paint has a median of its own. Recorded as R1718; *Reads and Writes* §2 reworded
+  and two lines of §5; CLAUDE.md's Wording group. No mathematics, nothing run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

@@ -127,6 +127,9 @@ held, the ties and the map, with what each step stands on, what it puts in and w
 *20 December 2026: "From the single vantage" names the classical lemmas for the ring and its unrolling, and where
 classical builds a circle: from the whole numbers already had (R1717).*
 
+*20 December 2026: §2's "The corner is the median" becomes "The corner is the stage's median": the corner is there
+before any weight, the median needs one, and "median" with no owner named is the paint's (R1718).*
+
 ---
 
 ## Opening
@@ -341,10 +344,13 @@ premises is the series': the circle and the lemniscate are often set side by sid
 reciprocity), and a search found the contrast nowhere tied to the Cauchy's weight or to the pair
 (`plans/calibrated-capacity.md` §7, §8).
 
-**The corner is the median.** The exchange carries the weight below the corner onto the weight above it, so half the
-heat lies on each side of s = 1, with no total taken: the halves are equal because the exchange swaps them. The corner
-is the median of the relation space under this weight, whatever stuff a and b are, and it is found by every read
-(R1580).
+**The corner is the stage's median.** The corner is a = b, the one place the exchange leaves unmoved, and it is there
+before any weight. A median is where half of a weight lies on each side, and it needs the weight. Under the heat the
+two are one place: the exchange carries the weight below the corner onto the weight above it, so half the heat lies on
+each side of s = 1, with no total taken; the halves are equal because the exchange swaps them. So it is for every
+weight the exchange keeps, not the Cauchy alone, whatever stuff a and b are, and the corner is found by every read
+(R1580). The corner is therefore the stage's median, and is called so. "Median" with no owner named is the paint's:
+where half of what arrives falls on each side, the play's, which need not be the corner (R1718).
 
 **There is no mean.** The heat falls off as 1/s² toward the horizon, too slowly for the share to have an average: the
 integral of s against the heat grows without bound. A mean needs a finite first moment, and the Cauchy has none (Poisson
@@ -633,10 +639,10 @@ after it (§5; CBU; Chin, Jung and Markowsky 2019). That is §2's premise stated
 (R1698): the package is the reading of classical quantization.
 
 **The corner is the thumb.** The single vantage gives neither relation a size (§6), and its one reference is the thumb,
-the median (R1580): the corner, a = b, s = 1, is the thumb itself. Half the heat falls where b stands below a and half
-where it stands above, whatever N. The corner has no unit, needs no V = H, and is unmoved by the exchange; and "below or
-above the thumb" is one bit, the K = 2 read, whose single edge is the corner (R1644, R1677). Two equal amounts are the
-same corner once sizes are given, a step toward the double vantage.
+the stage's median (R1580): the corner, a = b, s = 1, is the thumb itself. Half the heat falls where b stands below a
+and half where it stands above, whatever N. The corner has no unit, needs no V = H, and is unmoved by the exchange; and
+"below or above the thumb" is one bit, the K = 2 read, whose single edge is the corner (R1644, R1677). Two equal
+amounts are the same corner once sizes are given, a step toward the double vantage.
 
 **One sweep, one bit.** The sweep given whole leaves which side of the corner: one bit, the one exact compression a pair
 holds (R1660). A word of log₂ K bits, a byte at K = 256, does not fit one sweep: it is a synthesis of log₂ K sweeps, a
@@ -649,11 +655,11 @@ record of writes). What keeps the river throttled is the exchange, folding the f
 an endless river stands each side of the corner. No water device does that: a spillway holds a level by throwing the
 excess away, which the Cauchy never does; a valve meters a rate, and a read has none. The picture is a picture only.
 
-**A far field never outruns the read.** However large the far side grows, the median stays at the corner (the exchange),
-the read holds the far field at once in ratios, and heavy tails make a carried mean fail, never the median (R1609). As
-the far side grows, less of it is counted and more read in ratios: a read's addresses grow as its logarithm, the count
-per unit falling as 1/s (R1608), a law of its own, kept apart from the holographic bound's area law and ordinary
-matter's volume.
+**A far field never outruns the read.** However large the far side grows, the stage's median stays at the corner (the
+exchange), the read holds the far field at once in ratios, and heavy tails make a carried mean fail, never the median
+(R1609). As the far side grows, less of it is counted and more read in ratios: a read's addresses grow as its
+logarithm, the count per unit falling as 1/s (R1608), a law of its own, kept apart from the holographic bound's area
+law and ordinary matter's volume.
 
 ## 4. Things are writes
 
