@@ -821,22 +821,25 @@ further. Every piece is classical (`plans/stage-at-a-prime.md` §8). That a writ
 
 **From the single vantage.** The ring, the remainder held, the ties and the map can be set in one chain, each step
 marked for what it stands on. A single vantage holds one hemisphere, no size and a finite capacity, K places (R1703,
-R1702; the premise). A finite capacity with no last place must close, so the K places are a ring (shown). The ring has
-no N in it. Anything longer laid on it wraps, n = qK + r, and the ring holds the place r and cannot hold the times
-round, q (shown). That q, if it is had at all, is had as a record is the first conjecture above, not shown. A ring
-rolled along a row lands where it divides, which gives divisibility, the primes, the common measure and a number's
-digits (shown, in whole numbers). K equal shares need a map, and the cycle repeating makes it the Cauchy (R1702,
-R1686). So the Cauchy and the arithmetic of whole numbers both come out of one premise about a vantage (R1716), in the
-reverse of the classical order: the ring first, from the capacity, and the whole numbers after, as the record of times
-round. The chain puts in what the vantage does not give: that what is read is a relation space (R1684), linear
-recombination (R1686), a row of discrete things, same or different, and a mark. Every piece is classical. The two
-derived together from one premise were searched for and not found, on a thin search (fifteen web searches, no book or
-full paper opened). The nearest are the Cauchy as a Brownian particle's first exit from the half-plane, its parameter
-the point it began at (McCullagh 1996), beside the Farey tessellation's continued fractions in the same plane (Series
-1985); the circle's loops as the whole numbers (Poincaré 1895); and the carry, the classical name for the crossing
-written (Isaksen 2002). Each of these takes the circle, or the plane it lies in, as given; the chain builds the ring up
-from the capacity. It is a candidate for new as an assembly and a derivation, and it names no number the classical
-account lacks (R1698).
+R1702; the premise). A finite capacity with no last place must close, so the K places are a ring (shown; classically a
+cyclic order on a finite set is a permutation with a single cycle). The ring has no N in it. Anything longer laid on it
+wraps, n = qK + r, and the ring holds the place r and cannot hold the times round, q (shown; classically the ring
+unrolled along a line, its universal cover, the whole numbers given to unroll with). That q, if it is had at all, is
+had as a record is the first conjecture above, not shown. A ring rolled along a row lands where it divides, which gives
+divisibility, the primes, the common measure and a number's digits (shown, in whole numbers). K equal shares need a
+map, and the cycle repeating makes it the Cauchy (R1702, R1686). So the Cauchy and the arithmetic of whole numbers both
+come out of one premise about a vantage (R1716), in the reverse of the classical order: the ring first, from the
+capacity, and the whole numbers after, as the record of times round. The chain puts in what the vantage does not give:
+that what is read is a relation space (R1684), linear recombination (R1686), a row of discrete things, same or
+different, and a mark. Every piece is classical. The two derived together from one premise were searched for and not
+found, on a thin search (some thirty web searches, two papers read, no book). The nearest are the Cauchy as a Brownian
+particle's first exit from the half-plane, its parameter the point it began at (McCullagh 1996), beside the Farey
+tessellation's continued fractions in the same plane (Series 1985); the circle's loops as the whole numbers (Poincaré
+1895); and the carry, the classical name for the crossing written (Isaksen 2002). Each of these takes the circle, or
+the plane it lies in, as given; the chain builds the ring up from the capacity. Where classical does build a circle, it
+builds it from the whole numbers already had (as the Z-torsors, Bezem, Buchholtz, Grayson and Shulman 2021; as the
+completion of the finite rings at a prime, Prüfer's group); it was not found building it before them. It is a candidate
+for new as an assembly and a derivation, and it names no number the classical account lacks (R1698).
 
 **A paint on the stage.** A paint laid on the stage finds no ends to have. The line of shares has one far place, the
 horizon, the same to either side, before any paint is on it. So a paint laid in order along it, however long, has its
@@ -2848,6 +2851,8 @@ reportbase/calendar
 - Aaronson, J. (1978). Ergodic theory for inner functions of the upper half plane. *Annales de l'Institut Henri Poincaré
   B*
   14(3), 233–253.
+- Bezem, M., Buchholtz, U., Grayson, D. R. and Shulman, M. (2021). Construction of the circle in UniMath. *Journal of
+  Pure and Applied Algebra* 225(10), 106687 (arXiv:1910.01856). (From a summary; the paper not opened.)
 - Chin, W., Jung, P. and Markowsky, G. (2019). A note on invariance of the Cauchy and related distributions
   (arXiv:1908.04006).
 - Isaksen, D. C. (2002). A cohomological viewpoint on elementary school arithmetic. *American Mathematical Monthly*
