@@ -677,6 +677,20 @@ found from inside by composing until home returns. Counted in scratch on the 348
   first. What is still not found is the order (the capacity first, the whole numbers as what the unrolling records) and
   the Cauchy in the same chain. Tom's sentence takes one refinement from this: classical takes the circle as given or
   builds it from the whole numbers; it was not found building it before them. Recorded since (R1717).
+- **Classical treats the Cauchy as a write, and the searches show it.** Tom, after the searches: "classical trears
+  cauchy as a write" It is R1699's line, and the two passes are a tally of it. Every Cauchy they turned up, sorted by
+  its use: as the law of a record or of a draw, nine (the ray at an even angle; the ratio of two normal draws; the
+  Brownian particle's exit, McCullagh 1996, whose paper fits the parameter to draws; the law kept under maps, Chin,
+  Jung and Markowsky 2019; Dedekind sums, Vardi 1993; the sums of fractional parts, Kesten 1960; cotangent sums; zeta's
+  logarithmic derivative, Najnudel and Nikeghbali 2026; windings, Spitzer 1958); as a kernel made to total 1 with π so
+  that a mean can be taken, one (the Poisson kernel); as the map a capacity of K places is laid on with no total, none.
+  So where classical has the Cauchy and arithmetic together, the arithmetic comes first and the Cauchy is how its
+  records fall: the turns counted, then their law. The chain has it the other way round, the map on the ring before
+  anything is recorded (R1700, R1716). With R1717 that makes two reversals, one for each body: classical has the circle
+  given and the whole numbers first, the chain the ring first and the whole numbers as the record; classical has the
+  Cauchy as the law of a record, the chain as the map before the record. That this is why no joint derivation was found
+  is a reading, not shown, and "write" here is the working wording, the law of a record (R1713). A tally of what two
+  thin searches returned, not a survey of the Cauchy's literature. No ruling beyond R1699.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
