@@ -468,3 +468,7 @@ stands: a reformulation predicting nothing of its own, K named before no data, t
 
 **Essays in line with R1698** (20 Dec 2026; Tom: "yes"). Essays 42 and 49 to 56 end with a dated note under R1698, and
 `papers/essays/README.md` gains "Where the cycle stands". Bodies unchanged. SPN "Essays in line with R1698".
+
+**Essays README intro** (20 Dec 2026; Tom: "yes."). The count (56), the source-of-truth path (`../reads-and-writes.md`),
+the "In physics" count (fifteen of the first nineteen) and the DHV's gloss (no "blueprint", R1096) brought up to date.
+SPN "Essays README intro brought up to date".

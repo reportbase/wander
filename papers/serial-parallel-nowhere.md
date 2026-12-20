@@ -10868,6 +10868,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   read as the cycle, not searched further (R1699). §6, the summary of BTL and the physics paper's BTL passage say
   recovery after a jump is the write's, the slots' layout calibrated against the map (R1700); CLAUDE.md's R1627 line
   matches. No number changed.
+- **Essays README intro brought up to date** (20 Dec 2026; Tom: "yes."; no new rule): "forty-three essays" to fifty-six; the source of truth `../readers-and-writers.md` (a pointer since R1683) to `../reads-and-writes.md`; "fourteen of the essays" with an "In physics" paragraph to fifteen of the first nineteen (counted: 1 to 7, 9, 11, 13 to 15, 17 to 19); "informally a blueprint" taken out of the DHV's gloss (R1096).
 - **Essay 42 and the cycle search** (14 Dec 2026; Tom: "let's turn out attention to the read write hypothesis and how
   the read and write differ in how they manage the bit, and the cycle that that creates."; "much of this is also been
   explored classically.   however, we have some new ideas that may finally explain how that are connected into a

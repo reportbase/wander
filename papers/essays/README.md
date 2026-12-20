@@ -1,9 +1,9 @@
 # What can be known from where one stands
 
-A series of forty-three essays, read in order, drafted from 28 October 2026. Each opens on something familiar, shows the geometry in
-full, says which older work saw which piece, and ends with what it changes. *Reads and Writes* (`../readers-and-writers.md`)
+A series of fifty-six essays, read in order, drafted from 28 October 2026. Each opens on something familiar, shows the geometry in
+full, says which older work saw which piece, and ends with what it changes. *Reads and Writes* (`../reads-and-writes.md`)
 is the source of truth; where an essay and it differ, the essay is the one to fix. Its physics, known physics sorted by
-the two tests, is gathered in *Reads and Writes in Physics* (`../reads-and-writes-physics.md`), and fourteen of the essays (all but 8, 10,
+the two tests, is gathered in *Reads and Writes in Physics* (`../reads-and-writes-physics.md`), and fifteen of the first nineteen (all but 8, 10,
 12 and 16) end their body with a paragraph, "In physics", on the known physics that carries their geometry. *Observation from Somewhere* and its companions
 are archived (`../archive/ofs/`), kept unchanged for reference: their proofs stand, and where their wording differs from the
 later rulings, the later rulings stand.
@@ -37,7 +37,7 @@ distinction of dimensional analysis; the names say more, since they name the act
 amount carried in, as no function of invariants can vary) and the vantage that holds each. Together they say why the two
 acts never race: a read adds nothing, and a write to the payload moves no direction. The heat is given; the paint is met.
 
-Where the essays say **the dual hemispherical vantage** (the DHV, informally a blueprint) they mean classical geometry's view from no standpoint, both hemispheres at once.
+Where the essays say **the dual hemispherical vantage** (the DHV) they mean classical geometry's view from no standpoint, both hemispheres at once.
 It exists only as drawn; a read is the single hemispherical vantage. It has no standpoint, so it is neither a read nor a write and not what they add up to; it is set beside them for comparison.
 
 **What is new, and what is not** (R1530). The mathematics and physics in these essays are classical unless an essay says
