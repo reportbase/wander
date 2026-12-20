@@ -204,6 +204,17 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   p, the whole numbers as p's size completes them, and the fractions with a power of p beneath taken up to whole
   numbers (Prüfer's group), are each the other's dual in Pontryagin's sense (from a record). Whether that is what would
   make the line's stage and a prime's kinds of one thing (§9) is not worked.
+- **All the stage (R1704).** Tom: "the fact that the first and last connect for any. size N is the most beautiful truth
+  in math, I would not be surprised if this how readsb and writes are connected. furthermore, this has nothing to do
+  with the paint, it's all the stage. the paint, the numbers or apples, is irrelevant to this property, is all the
+  stage." The join closes a circle of any size by one step: two places, the p + 1 of a prime, the line's continuum. The
+  circle, its join and the wrapping of any N onto K places say nothing of what is wrapped; the paint decides only where
+  a thing lies, and so whether its next step crosses. The whole numbers that count times round are the circle's own,
+  not anything painted on it: classically the winding number (the circle's loops are counted by the whole numbers;
+  Poincaré 1895, from a record). Put as one line: n = qK + r, r the place, which is what a read holds, and q the
+  crossings, which is what writes count; N is the two together and neither alone. That the join is how reads and writes
+  are connected is Tom's conjecture, recorded as one. Shown: the bit a cycle keeps is whether its handover crossed the
+  join, and a slot among K is its crossings (above). Not shown: that every write is a crossing.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
@@ -219,6 +230,10 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   size; a weight appears once size is taken. The sizes are the line's and one for each prime and no others (Ostrowski
   1916), so the kinds would be the Cauchy and the primes, a complete list. For every fraction its sizes multiply to 1,
   which is why the total on the line is fixed by the counts at the primes.
+- **What the line and every prime have alike (after R1704).** The composition closes into a circle at each: the
+  continuum of shares on the line, and by remainders a circle of p + 1 or p − 1 at every odd prime below 200 (§3). The
+  join is one step at every size, and no size is taken in saying so. If there is a stage before size, the closed circle
+  is the candidate for it; this is still the possibility of this section and no more.
 - **What may be missing** (from memory, not worked, not looked up). On the line alone the fractions are dense, and at
   one prime alone; taken on the line and at every prime together they are discrete, each pinned down, with a finite
   amount left over. A fraction's shells (§4) are a finite address that fixes its endless address on the line. And all
@@ -241,7 +256,8 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   joined to the last, with arithmetic on it and no N. The line's circle of shares holds every K's circle; a prime's
   circle of shares has p + 1 or p − 1, its own size, found from inside. The circle is closed by one join, last to
   first, with no total; the join is where a turn is registered, and the bit a cycle keeps is whether its handover
-  crossed it. None of it needs numbers: numbers, like fruit, are the paint.
+  crossed it. None of it needs numbers: numbers, like fruit, are the paint, and the join is all the stage (R1704). That
+  the join is how reads and writes are connected is Tom's conjecture, not shown.
 - **On the question asked.** Primes and the Cauchy map are the same kind of object in this sense and no further: one
   composition, one formula for its unchanged weight, size taken on the line or at a prime, and the total on the line
   fixed by the counts at the primes. It is not shown that there is a relation space at a prime, or anything read there
