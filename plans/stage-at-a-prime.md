@@ -850,6 +850,17 @@ found from inside by composing until home returns. Counted in scratch on the 348
   as "corner" was. One thing sits near it: the join is also a place of connecting (the last pointer to the first,
   R1704), at the other side of the ring from this place, and the two must not be run together. Ours: of the three
   offered, nexus; then balance point; not apex. Not ruled.
+- **Focus.** Tom: "How about the relation space focus" Looked up. The series has said it: a page is named "the focus is
+  the corner" (`focus.html`), and *Reads and Writes* §8 has "the point picked is where the read is finest, the focus at
+  the corner" (R500, R701). But the word does three other jobs in the standing rules. The thesis sentence has the stage
+  "focused to the corner and diffuse past it" (R1653), and the handover acts "on the focused slot": there focused is
+  the whole near half, home to the corner, and the corner is where it ends. K sets "how focused or diffuse" a read is,
+  "small K a focus" (R1661): there it is a read's spread, no place. And a focus is a pivot: GSC's "4,000 foci" (§12),
+  and in the three apps' rings the focus f is the chip at slope 0, home (R1574). It also says something of the weight,
+  that the read is finest there, which holds on the chord (2 at a = b against 1 at the ends) and in logarithms, not in
+  shares (finest at home) and not in the angle's chart (flat); the place meant needs no weight (R1718). In its favour:
+  5 uses in the paper and 7 in CLAUDE.md, so the other jobs could be reworded (the near slot; sharp or spread; pivots).
+  Ours, of the four offered: nexus, balance point, focus, not apex. Not ruled.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

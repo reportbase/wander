@@ -11453,6 +11453,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   files and names the other end (the wedge's apex is home; a vertex of the triangle of three); as a top it needs a
   weight and holds in one chart. "Nexus" is in no file and carries no geometry, weight or statistic; it sits near the
   join (R1704) and would be defined. Ours: nexus, then balance point, not apex. Asked of Tom.
+- **Focus** (20 Dec 2026; Tom: "How about the relation space focus"; the prime-stage note §8). Looked up: `focus.html`
+  is "the focus is the corner" and §8 has "the focus at the corner" (R500, R701); but "focused" is the whole near half
+  in R1653 and the handover, "a focus" is small K in R1661, and a focus is a pivot in GSC and home in the apps' rings
+  (R1574); as "finest" it needs a weight and holds on the chord, not in shares. Ours: nexus, balance point, focus, not
+  apex. Asked of Tom.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
