@@ -478,6 +478,21 @@ p, found from inside by composing until home returns. Counted in scratch on the 
   that the sieve asks nothing of the labels, and the sieve said as rings rolled, joins crossed and a record written.
   The first is the structuralist's commonplace; the second is this note's wording, and a wording, not a result. No new
   number (R1698).
+- **Circles are the double vantage's.** Tom, told that classical pays π only over all the primes together: "if it's
+  using circles, that is the dhv" It sorts the two tellings of the sieve. The classical one uses circles that have a
+  size. Pritchard's wheel is "a circle of circumference" the product of the primes so far, rolled along the number
+  line; the wheel method begins "write the numbers 1 to n in a circle"; and π comes in where every prime's count is
+  multiplied into one total (§6). A circumference, a count round and a total over all the primes are each the whole
+  taken: closed from outside, the double vantage's (R1704's "closed from outside by a total, π or N"; R1032 gives it
+  the word circle). The telling above uses rings: places joined last to first, made by pairing off against the row with
+  no count taken, rolled K at a time with N never held, and no π. Closed from inside by the join, the single vantage's
+  side. The two give the same primes and the same factorings at every place (the checks above): two routes and one
+  answer (R1651), so the sieve by rings is a reproduction, in the single vantage's terms, of what classical tells with
+  the double vantage's circles (R1598). Two cautions. A classical author may mean the circle only as a picture of
+  counting round; what the telling needs is still a circumference, a number, where the ring needs a join. And this
+  note, R1704 and the paper have themselves said "circle" for the joined ring ("K places are a circle by one join",
+  "the line's circle"): by Tom's sentence that word is the double vantage's, and "ring" is the one for places joined.
+  Those are not reworded here. No new check; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a circle of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
