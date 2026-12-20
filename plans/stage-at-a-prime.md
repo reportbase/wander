@@ -745,7 +745,7 @@ found from inside by composing until home returns. Counted in scratch on the 348
   R1694), so "has", as Tom says, never "is". And "the full geometry" needs its owner said: the read's (the corner, the
   exchange, the heat, the K slots, the bit) follows as above; geometry held whole, with sizes, the circle and π, still
   takes a declaration, V = H (R1694), which R1631 has as the same declaration as the thumb, carried and then declared
-  for the whole. Not ruled.
+  for the whole. Recorded since (R1719).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

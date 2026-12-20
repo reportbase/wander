@@ -12,9 +12,10 @@ Three columns hang from one row of premises. The middle is the ring. The left is
 unrolled along a row; the right is what it gives when it is shared out on a map. An arrow reads "gives, by".
 
 ```
-a row of discrete things,        the single vantage:              a relation space is read;
-same or different, a mark        one hemisphere, no size,         a and b recombined linearly
-        |                        a finite capacity K                      |
+a row of discrete things,        the single vantage:              a and b recombine
+same or different, a mark        one hemisphere, no size,         linearly
+        |                        a finite capacity K; it has              |
+        |                        a relation space                         |
         | longer than K                  | must close                     | held in K slots
         v                                v                                v
 anything longer wraps  <-unrolled-  A RING OF K POINTERS  -shared out->  K equal shares need a map
@@ -45,15 +46,18 @@ The chain never starts from nothing (R1716). Its premises:
 
 - **The single vantage.** One hemisphere, no size, a finite capacity of K places; it forces a selected point, nothing
   picks one (R1703, R1702, R1701). The premise.
-- **What is read is a relation space.** Relation a and relation b and every way they stand, given whole; a statement
-  about the read, not about existence (R1684).
 - **Linear recombination.** Relations compose as (s + t)/(1 − st), the one linear recombination of a and b that reaches
-  every way of standing (R1686). The premise for the Cauchy; no data settle the weight (R1695).
+  every way of standing (R1686). The premise for the Cauchy; no data settle the weight (R1695). The ring's join picks
+  the turn from among the linear ways (it fixes no end); it does not give linearity (R1719).
 - **A row of discrete things, same or different, a mark.** What the arithmetic arm needs beyond the ring (R1716); the
   things can be fruit, no label looked at (R1705).
 
 ## Shown, each piece classical
 
+- **The vantage has a relation space.** One hemisphere faced has a home and a horizon, two ends anchored and different,
+  with no size, so nothing of them but how they stand, from all a to all b: a relation space, the one identified, h and
+  v (R1719, R1692). It has one and is not one (R1642). So "what is read is a relation space" (R1684) is the vantage's
+  own, no separate premise. Rests on the single vantage alone.
 - **The ring, closed by the join.** A finite capacity with no last place must close, the last pointing to the first,
   closed from inside with no total and no N (R1704, R1711). Rests on the single vantage alone. Classical: a cyclic
   order on a finite set is a permutation with a single cycle (Huntington 1916, 1924).

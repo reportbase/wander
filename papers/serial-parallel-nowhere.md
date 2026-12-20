@@ -9444,6 +9444,35 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   - **In the papers.** *Reads and Writes* §2's "The corner is the median" becomes "The corner is the stage's median",
     with the two definitions set apart; "the stage's" added in §5's "The corner is the thumb" and "A far field never
     outruns the read".
+- **R1719** (20 Dec 2026; Tom: "The Capacity of the read and the single vantage is all you need to create the full
+  geometry. That is important because the forcing a vantage has everything needed for a relation space."; to the
+  wording offered, "Record the ruling"). The relation space is the forced vantage's own; refines R1716, R1684, R1703,
+  R1702.
+  - **The ruling.** The single vantage, forced, has everything a relation space needs, so "that what is read is a
+    relation space" (R1684) is the vantage's own and no separate premise. With the capacity to read, the read's
+    geometry follows. One premise is still put in: that a and b recombine linearly (R1686).
+  - **The vantage's share.** One hemisphere faced has a home and a horizon, the direction faced and the one across it:
+    two ends anchored and different (R1689), with no size, so nothing of them but how they stand, from all a to all b.
+    That is a relation space, the one identified (h and v, R1692). With no size the exchange leaves one place unmoved,
+    the corner (R1677, R1718).
+  - **The capacity's share.** K places with no last place close into a ring by the join (R1704); K equal shares need a
+    map (R1702).
+  - **Together.** The ring is joined through the horizon, so neither end is kept fixed; of the ways a and b recombine
+    linearly only the turn fixes no end (adding fixes one, scaling two; classical, R1686), so the map a ring of K lies
+    evenly on is the Cauchy (R1706). The join picks the turn from among the linear ways; it does not give linearity.
+  - **Wording.** Say the vantage "has" a relation space, never that it is one (R1642, R1694). "The full geometry" takes
+    its owner: the read's (the corner, the exchange, the heat, the K slots, the bit) follows from the vantage and the
+    capacity; geometry held whole (sizes, the circle, π) still takes the declaration V = H (R1694), the thumb's own
+    declaration carried and then made for the whole (R1631), no second input. Name linear recombination wherever the
+    chain is stated, and never say "from nothing" (R1716).
+  - **What it changes.** R1716's list of what the chain puts in loses the relation space: linear recombination for the
+    geometry; a row of discrete things, same or different and a mark for the arithmetic. R1684 stands as what the claim
+    is about (the read, not existence).
+  - **What it does not rule.** That linear recombination is forced; what a write is (R1706, R1713); R1704's
+    conjectures. Every piece classical; no new number (R1698).
+  - **In the papers.** *Reads and Writes* §5 gains "What the vantage has", "From the single vantage" names what is
+    still put in, and §1's "The relation space is what is read" points to it; `plans/assembly-map.md` moves the
+    relation space out of "Put in".
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11315,6 +11344,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   no size, are a relation space, so R1684's premise would be the vantage's own and leave R1716's list of what is put
   in; linear recombination (R1686) stays put in; "the full geometry" is the read's, geometry held whole still taking V
   = H (R1694, R1631). Asked of Tom whether to rule it.
+- **The relation space is the forced vantage's own** (20 Dec 2026; Tom: "Record the ruling"; R1719). The reading logged
+  above as "All you need, in Tom's words", recorded: the faced hemisphere's home and horizon, with no size, are a
+  relation space, so R1684's premise leaves R1716's list of what is put in, and linear recombination stays. *Reads and
+  Writes* §5, "What the vantage has"; the map note and CLAUDE.md follow. No mathematics run.
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
