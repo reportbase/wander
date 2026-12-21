@@ -1246,6 +1246,23 @@ found from inside by composing until home returns. Counted in scratch on the 348
   faced and the one across it", which put home ahead and the horizon at the edge, so a quarter turn each side; read so,
   the hemisphere would hold two relation spaces back to back and two apexes. Which he means is his to say. Nothing run
   in the repo; no new number (R1698).
+- **The turn traces the whole in half a turn.** (21 Dec 2026; Tom, of the page: "rotating the pivot should change what
+  part of the relation space your seeing. me guess is that this will trace out the complete relation space") The page
+  was changed so the relation space stays fixed on the stage, all a at one end of the ground, all b at the other and
+  the apex a = b above the pivot, and only the look, one hemisphere, turns at the pivot; the part of the relation space
+  inside the look is the part seen. Turned to the pair (c, s), the look faces straight ahead (−s, c), and the place
+  there has b/a = c/(1 + s): rational, no angle, the double turn of the hemisphere read back by the half-turn slope.
+  The guess holds, with a split: half a turn, from facing all a over the apex to facing all b, carries the look over
+  every place, and the other half of the turn faces below the ground, where the relation space is not (c < 0), and sees
+  none of it (on the page, eight eighth-turns: b/a 1, 2.41, all b, then three with none of it, all a, 0.41 and 1
+  again). So the turn's circle holds the relation space in one half and nothing in the other, the half a circle would
+  need for its second apex (R1731); facing all a or all b the look holds half of it, the edge leaned on and never
+  reached. At a closer view the K places follow to the place faced (the portion's middle there, as near as the ends
+  allow), and a place tapped turns the look to it. With it the page marks b/a doubling inside the arc (Tom, the same
+  day: "the relation space is aggressively compressed at the horizons with cauchy"): each doubling takes about half the
+  arc of the one before, and everything from b/a = 8 on, without end, is under a twelfth of the look. The note's
+  reading, not ruled: that the half of the turn which sees nothing is the second apex's half. Nothing run in the repo;
+  no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
