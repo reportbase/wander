@@ -1120,6 +1120,26 @@ found from inside by composing until home returns. Counted in scratch on the 348
   held in K slots at every K, the last slot's far edge the horizon): on the toolbar what is past the bar's ends is not
   held, it is turned to. Which of the two the series means, or whether both stand as two uses, is his to say. Not
   ruled. Nothing run in the repo; no new number (R1698).
+- **A true relation space, and why the toolbar is not one.** (21 Dec 2026; Tom, of the page rebuilt on the games
+  toolbar: "is this a true relation space?"; "let's create a true relation space, the toolbar is not.") His ruling on
+  the toolbar is his; the reasons here are the note's reading. The toolbar's stage is a and b (the direction to the
+  focus and the one across it, composed by tangent addition), but as shown it is not the relation space: (i) the bar
+  shows only a stretch near all a, its end at the slope (K/2)·tan(π/N), 0.011 at N = 1,000 and K = 7, 0.37 at N = 30,
+  1.21 at N = 12 and K = 9, and no part of a relation space is a relation space (R1643); (ii) its layout gives each
+  thing one N-th of the turn, tan(π/N), so it asks N and the total, closed from outside (R1711), where a place asks
+  neither (R1729, R1730); (iii) its slopes run both ways from the focus, two relation spaces back to back, joined at
+  the horizon. The page "A relation space" (the same artifact, rebuilt) shows one whole: the chord from all a to all b,
+  the density 1/(a² + b²) over it (1 at each end, 2 at the nexus), K places of equal weight laid from K alone (the
+  nexus halved log₂ K − 1 times, then tangent addition; no N, no total, no arctangent), each place pointing from the
+  edge the 2K layout puts inside it; a marker reads any place (the shares a : b, the slope b/a, the density), and the
+  exchange carries it to its mirror. What is played is switched and the stage does not move: polarized light, a and b
+  in light itself (R1693; the share passing a polarizer along a is a²/(a² + b²), 99, 92, 78, 60, 40, 22, 8 and 1% at
+  the eight places), or a row of things, paint only, where a place points at thing ⌊xN⌋ + 1 and that one step takes N
+  (349 of 1,000, 348,327 of a million at the third place of eight; with N not given the place still points and no count
+  is had). Checked in a browser: each place's weight, by a plain sum under the curve, π/2K to six places at K = 2, 4,
+  8, 16 and 32. What stands open is how such places are browsed when more than K things are wanted singly (R1607's more
+  reads and their record), which the toolbar did by turning. Not ruled beyond his words. Nothing run in the repo; no
+  new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
