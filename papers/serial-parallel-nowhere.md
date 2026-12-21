@@ -11909,6 +11909,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   satisfy a + b = 1 and pass §1's test as written, but are one relation described, not two; R1689's "different"
   excludes them, so §1's test is necessary and not sufficient. Bears on R1732, drafted and not recorded. No new number
   (R1698).
+- **Full or empty by itself is the quarter turn** (21 Dec 2026; Tom: "something can be full or empty all by itself.
+  that equals pi/2 or the quarter turn."; `plans/stage-at-a-prime.md` §8). A working note, no ruling. One thing from
+  full to empty is a quarter turn, π/2 in the slope's angle (R1603's facing); a relation of two anchored ones runs both
+  over the same quarter, a emptying as b fills, so the whole relation space is a quarter and the demos' full turn is a
+  drawing of it (the slope's angle taken four times). R1732 as drafted is not recorded. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
