@@ -11715,6 +11715,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   vantage's step (R1607, R1675). The K slot edges are K proportions and point into N whatever N is. Read this way the
   point R1728 left open is answered: the relation space gives the proportions, K is how many are held (R1706). A
   proportion does not give how many things there are. Nothing run; no new number (R1698).
+- **N is unknowable, so K is not based on it** (21 Dec 2026; Tom: "n is unknowable, so k is actually not based on n";
+  `plans/stage-at-a-prime.md` §8). A working note, no ruling. The record already lays K from the map and K alone
+  (R1700) and gives K to the single vantage and the capacity (R1703, R1706); the remark says why N could not come in: a
+  read never has it (R1675, R1729). So K is not a part of N, not a fraction of it and not sized by it, there is no K/N
+  a read has, and the same K stands over a paint of any size; "k would just be a a subset of n" is set aside. On the
+  point R1728 and R1729 left open: K does not stand on N; its K proportions point into it. What grows with N (the reads
+  to single out one thing, about the logarithm of N to the base K, and their record) is not the read's. "Unknowable" is
+  read as the read's (a record counts a total, the double vantage declares one, R1607): not ruled. Nothing run; no new
+  number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
