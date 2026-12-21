@@ -1386,6 +1386,15 @@ found from inside by composing until home returns. Counted in scratch on the 348
   always sums to pi/2" (R1728) holds for two members and three and not past them; the total depends on how many members
   there are and is never the read's. Tom's sentence is R1684 said in fills and for any number of members; the note's
   reading, not ruled. Nothing run in the repo; no new number (R1698).
+- **A new member changes the stage, not the paint** (21 Dec 2026; Tom: "add new relations does not change the paint,
+  just the stage") What the last note found changing with the number of members is all the stage's: the freedoms (n −
+  1), the weight (1/|x|ⁿ), how dense the nexus is (2 for two, 3√3 for three), the total (π/2, π/2, π²/8, π²/12), and so
+  where K pointers lie when laid on it. What a pointer points at is the paint (R1705), and a member added asks nothing
+  of it: the same fruit, colours or numbers show up wherever the pointers now point. The old stage is kept whole inside
+  the new one: the places where the new member is empty (c = 0) are the chord a + b = 1, an edge of the triangle, so a
+  member added loses no way the others stood and adds the ways they stand with it. It is R1705 again from the stage's
+  side: the paint says nothing of the stage, and the stage changed says nothing of the paint. The note's reading, not
+  ruled. Nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
