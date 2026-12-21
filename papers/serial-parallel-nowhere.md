@@ -11856,6 +11856,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   the look over every place, the other half faces where the relation space is not and sees none of it (R1731); b/a
   doublings marked, each about half the arc of the last (Tom: "the relation space is aggressively compressed at the
   horizons with cauchy"). That the empty half is the second apex's is the note's reading. No new number (R1698).
+- **Once round the turn is the whole relation space** (21 Dec 2026; Tom, of the page: "the hemisphere does not follow
+  the pivot around. the hemisphere shows the complete relation space, but the center point traces the relation space
+  over the full circle."; `plans/stage-at-a-prime.md` §8). A working note, no ruling, correcting the one before it. The
+  hemisphere stays and shows the whole relation space; the turn at the pivot moves its centre, once round from all a to
+  all b, equal turn equal weight; place to turn rational (u = 1 − 2x, the handover twice), turn to place two halvings
+  with roots; behind, the centre jumps from one edge to the other. That the point behind is R1704's join, met as a
+  jump, is the note's reading. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

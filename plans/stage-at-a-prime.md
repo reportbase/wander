@@ -1263,6 +1263,22 @@ found from inside by composing until home returns. Counted in scratch on the 348
   arc of the one before, and everything from b/a = 8 on, without end, is under a twelfth of the look. The note's
   reading, not ruled: that the half of the turn which sees nothing is the second apex's half. Nothing run in the repo;
   no new number (R1698).
+- **Once round the turn is the whole relation space.** (21 Dec 2026; Tom, of the page: "the hemisphere does not follow
+  the pivot around. the hemisphere shows the complete relation space, but the center point traces the relation space
+  over the full circle.") This corrects the bullet before it, whose page turned the hemisphere. Now the hemisphere
+  stays as it is and shows the whole relation space, all a to all b with the apex a = b ahead; the turn at the pivot
+  moves only its centre, and once round the circle carries the centre from all a to all b. Equal turn is equal weight,
+  so the whole turn holds the whole weight: a quarter turn from the apex puts the centre at b/a = 0.41 or 2.41 (√2 ∓
+  1), half a turn at all a or all b, and each eighth moves the K places an eighth of the weight (on the page, 28, 36,
+  44, 52 of 64 places). From a place to the turn is rational: u = 1 − 2x for b's share x, doubled twice by tangent
+  addition, h = 2u/(1 − u²), the pair ((1 − h²), 2h)/(1 + h²), the handover s ⊕ s twice (R1686). From the turn to the
+  place is the same undone, halving with a root twice: h = s/(1 + c), u = h/(1 + √(1 + h²)), x = (1 − u)/2. Turned
+  right behind, (−1, 0), there is no centre: all a and all b meet there, and the centre jumps from one edge to the
+  other, neither reached. Classically the turn is four times the slope's angle, so the circle is the relation space's
+  weight four times over, π/2 to the full turn's 2π. The note's reading, not ruled: that the point behind is the join
+  of R1704, met as a jump (R1731's reading of the ring of pointers), and that the relation space is still not on the
+  circle, only the centre's run along the hemisphere is laid against it. Nothing run in the repo; no new number
+  (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
