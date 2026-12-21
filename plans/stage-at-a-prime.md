@@ -1437,6 +1437,15 @@ found from inside by composing until home returns. Counted in scratch on the 348
   under every configuration. What they read beyond that stays not ruled where it is said: whether a member is a share
   or a facing, the quarter turn against the pages' full turn (the full-turn draft once numbered R1732 is withdrawn),
   and why a read has the members it has.
+- **A member is a facing, expanded** (21 Dec 2026; Tom: "a member is just an expanded definition of a facing") This
+  answers R1732's first open point: a member is counted as a facing, not as a share. One member is one facing, the
+  quarter turn, π/2, and n members map the paint to n·π/2, four the turn and eight the sphere held whole (the note "A
+  facing a member"). "Expanded" reads as the word carried past two relations: R1106's facing is every way the vertical
+  and the horizontal relate, a pair; a member is the same unit whatever stands in it. What the shares counted (a, b, c
+  on the chord and the triangle, the simplex's totals π/2, π/2, π²/8) is then how many relations share one whole, not
+  how many members there are. One tension is left: three relations make three pairs, each with its own nexus (R1721),
+  yet the triangle's total is π/2, one facing's, not three. Whether three relations are one member or three is not
+  ruled. The note's reading; nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
