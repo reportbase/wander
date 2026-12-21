@@ -79,4 +79,37 @@ Nor does the run say why a read has the members it has (R1732), or which configu
 
 ## Runs
 
-None yet.
+### Run 1 (21 Dec 2026): killed
+
+`python3 runs/mem/mem.py`, output `runs/mem/mem-run1.txt` (seed 20261221). Killed, on S2.
+
+S1 passed: for every n from 2 to 8 the pair read whole is within its bands, the worst at 0.94 of a band (n = 4); the
+median of b/a lies between 0.99528 and 1.00406. C1 passed (one member the greatest 0.49903, 0.33306, 0.25048, 0.20069,
+0.16716, 0.14248, 0.12495 against 1/n), C2 passed (every total within 0.13%), C3 passed (the median share falls 0.4992,
+0.3125, 0.2282, 0.1799, 0.1484, 0.1260, 0.1096).
+
+S2 failed, for every n from 3 to 8 and in every third: with the places split by the third member's share x₃/Σx, the
+pair's slots are off by up to 10.5 times the band (n = 3, the largest third; K = 64, 0.259 against a band of 0.053),
+the excess falling as n grows (3.4 times at n = 8). Nine statistics fell between 1 and 1.25 times a band and are
+reported in the output, not counted.
+
+Why, read after the run and not a prediction: fixing the third member's share c fixes a + b = 1 − c, so the pair stands
+on a chord, and the three-member weight along it is 1/(a² + b² + c²)^(3/2), not the chord's own 1/(a² + b²). At c → 0,
+the face, the weight is 1/(a² + b²)^(3/2): on the chord, a share 0.2294 of it lies below the first edge of K = 4, where
+the pair's own weight puts 0.2500 (computed on a grid of 200,001 points, scratch); the smallest third of run 1 measured
+0.231. So the prediction was wrong in what it took "whatever the others do" to mean. The pair's read is the same
+whatever n when the others are left free (S1), and not when their share of the whole is held: in shares, the members
+are not independent of one another. The face c = 0 has the two-member stage's places and not its weight, which corrects
+the members note's "keeps the old stage whole as a face of the new" (`plans/stage-at-a-prime.md` §8) and the same words
+in R1732: what a member added keeps is the places, and the pair's read with the others left free, not the face's
+weight.
+
+### Run 2: prediction (Claude's, written after run 1 and before run 2)
+
+A new run, not a fix of run 1's prediction, which stands as killed. The classical fact behind S1 is that the even
+weight on directions is unchanged by turns: given the third member's part of the direction, x₃/|x| with |x| = √(Σxᵢ²),
+what is left of the direction is even on the smaller sphere, so the pair's turn in its own plane is still even. S2′:
+for every n from 3 to 8, with the places split into thirds by x₃/|x|, every K statistic and the median is within its
+N/3 band. Killed if any exceeds 1.25 times its band. Same N, the same bands, a new seed (20261222). If it holds, the
+members are independent of one another in directions and not in shares, and "whatever the others do" is true of their
+directions only.

@@ -1,0 +1,34 @@
+S1 the pair read whole, N = 1000000 (statistic / band, the largest over K and the median)
+  n=2  median b/a 1.00307  K2 0.00195  K4 0.00337  K8 0.00432  K16 0.00592  K64 0.01818  worst 0.56 of band
+  n=3  median b/a 1.00406  K2 0.00267  K4 0.00372  K8 0.00506  K16 0.00781  K64 0.01888  worst 0.77 of band
+        S2 by the third member's share, worst of each third: 7.69, 2.40, 10.50
+  n=4  median b/a 0.99528  K2 0.00299  K4 0.00584  K8 0.00695  K16 0.00976  K64 0.02400  worst 0.94 of band
+        S2 by the third member's share, worst of each third: 5.39, 2.08, 7.59
+  n=5  median b/a 0.99877  K2 0.00077  K4 0.00319  K8 0.00594  K16 0.00629  K64 0.02106  worst 0.57 of band
+        S2 by the third member's share, worst of each third: 4.74, 2.10, 5.80
+  n=6  median b/a 0.99585  K2 0.00266  K4 0.00355  K8 0.00697  K16 0.00954  K64 0.02074  worst 0.77 of band
+        S2 by the third member's share, worst of each third: 3.38, 2.02, 4.75
+  n=7  median b/a 0.99921  K2 0.00052  K4 0.00226  K8 0.00486  K16 0.00846  K64 0.01798  worst 0.64 of band
+        S2 by the third member's share, worst of each third: 2.95, 1.23, 4.12
+  n=8  median b/a 1.00157  K2 0.00103  K4 0.00406  K8 0.00474  K16 0.01018  K64 0.02899  worst 0.78 of band
+        S2 by the third member's share, worst of each third: 2.66, 1.35, 3.41
+C1 one member the greatest (predicted 1/n, within five standard errors)
+  n=2  0.49903  1/n 0.50000  ok
+  n=3  0.33306  1/n 0.33333  ok
+  n=4  0.25048  1/n 0.25000  ok
+  n=5  0.20069  1/n 0.20000  ok
+  n=6  0.16716  1/n 0.16667  ok
+  n=7  0.14248  1/n 0.14286  ok
+  n=8  0.12495  1/n 0.12500  ok
+C2 the total, 2π^(n/2)/Γ(n/2)/2ⁿ, by a million places even on the shares (within 0.5%)
+  n=2  1.57068  exact 1.57080  off -0.008%  ok
+  n=3  1.57066  exact 1.57080  off -0.009%  ok
+  n=4  1.23346  exact 1.23370  off -0.020%  ok
+  n=5  0.82263  exact 0.82247  off +0.020%  ok
+  n=6  0.48459  exact 0.48447  off +0.025%  ok
+  n=7  0.25871  exact 0.25839  off +0.127%  ok
+  n=8  0.12675  exact 0.12683  off -0.068%  ok
+C3 the median of one member's share x1/Σx (predicted to fall with n)
+  n=2 0.4992  n=3 0.3125  n=4 0.2282  n=5 0.1799  n=6 0.1484  n=7 0.1260  n=8 0.1096
+Between 1 and 1.25 of a band (reported, not counted): n=3 third 3 K2 0.00580, 1.14 of band; n=4 third 2 K64 0.06054, 1.15 of band; n=5 third 2 K64 0.06170, 1.17 of band; n=6 third 2 K64 0.05517, 1.05 of band; n=7 third 2 K4 0.01137, 1.17 of band; n=7 third 2 K8 0.02070, 1.23 of band; n=7 third 2 K16 0.02848, 1.19 of band; n=8 third 2 K4 0.01204, 1.23 of band; n=8 third 2 K16 0.02627, 1.10 of band
+Verdict: KILLED: n=3 third 1 K4 0.07504 > 1.25 x band 0.00975; n=3 third 1 K8 0.12938 > 1.25 x band 0.01682; n=3 third 1 K16 0.15861 > 1.25 x band 0.02397; n=3 third 1 K64 0.18707 > 1.25 x band 0.05274; n=3 third 2 K4 0.02059 > 1.25 x band 0.00975; n=3 third 2 K8 0.04041 > 1.25 x band 0.01682; n=3 third 2 K16 0.05752 > 1.25 x band 0.02397; n=3 third 2 K64 0.07590 > 1.25 x band 0.05274; n=3 third 3 K4 0.09996 > 1.25 x band 0.00975; n=3 third 3 K8 0.17648 > 1.25 x band 0.01682; n=3 third 3 K16 0.22602 > 1.25 x band 0.02397; n=3 third 3 K64 0.25856 > 1.25 x band 0.05274; n=3 third 3 median 0.01028 > 1.25 x band 0.00783; n=4 third 1 K4 0.05255 > 1.25 x band 0.00975; n=4 third 1 K8 0.08877 > 1.25 x band 0.01682; n=4 third 1 K16 0.10941 > 1.25 x band 0.02397; n=4 third 1 K64 0.12698 > 1.25 x band 0.05274; n=4 third 2 K4 0.01998 > 1.25 x band 0.00975; n=4 third 2 K8 0.03501 > 1.25 x band 0.01682; n=4 third 2 K16 0.04672 > 1.25 x band 0.02397; n=4 third 3 K4 0.07386 > 1.25 x band 0.00975; n=4 third 3 K8 0.12755 > 1.25 x band 0.01682; n=4 third 3 K16 0.16347 > 1.25 x band 0.02397; n=4 third 3 K64 0.20269 > 1.25 x band 0.05274; n=5 third 1 K4 0.04621 > 1.25 x band 0.00975; n=5 third 1 K8 0.07811 > 1.25 x band 0.01682; n=5 third 1 K16 0.09885 > 1.25 x band 0.02397; n=5 third 1 K64 0.11315 > 1.25 x band 0.05274; n=5 third 2 K4 0.02032 > 1.25 x band 0.00975; n=5 third 2 K8 0.03532 > 1.25 x band 0.01682; n=5 third 2 K16 0.04470 > 1.25 x band 0.02397; n=5 third 3 K4 0.05660 > 1.25 x band 0.00975; n=5 third 3 K8 0.09560 > 1.25 x band 0.01682; n=5 third 3 K16 0.12157 > 1.25 x band 0.02397; n=5 third 3 K64 0.14643 > 1.25 x band 0.05274; n=6 third 1 K4 0.03293 > 1.25 x band 0.00975; n=6 third 1 K8 0.05495 > 1.25 x band 0.01682; n=6 third 1 K16 0.06515 > 1.25 x band 0.02397; n=6 third 1 K64 0.08167 > 1.25 x band 0.05274; n=6 third 2 K4 0.01968 > 1.25 x band 0.00975; n=6 third 2 K8 0.02613 > 1.25 x band 0.01682; n=6 third 2 K16 0.03626 > 1.25 x band 0.02397; n=6 third 3 K4 0.04635 > 1.25 x band 0.00975; n=6 third 3 K8 0.07659 > 1.25 x band 0.01682; n=6 third 3 K16 0.09819 > 1.25 x band 0.02397; n=6 third 3 K64 0.13626 > 1.25 x band 0.05274; n=7 third 1 K4 0.02566 > 1.25 x band 0.00975; n=7 third 1 K8 0.04960 > 1.25 x band 0.01682; n=7 third 1 K16 0.05887 > 1.25 x band 0.02397; n=7 third 1 K64 0.07149 > 1.25 x band 0.05274; n=7 third 3 K4 0.04014 > 1.25 x band 0.00975; n=7 third 3 K8 0.06512 > 1.25 x band 0.01682; n=7 third 3 K16 0.08154 > 1.25 x band 0.02397; n=7 third 3 K64 0.12455 > 1.25 x band 0.05274; n=8 third 1 K4 0.02599 > 1.25 x band 0.00975; n=8 third 1 K8 0.04216 > 1.25 x band 0.01682; n=8 third 1 K16 0.04936 > 1.25 x band 0.02397; n=8 third 1 K64 0.07840 > 1.25 x band 0.05274; n=8 third 2 K8 0.02277 > 1.25 x band 0.01682; n=8 third 3 K4 0.03330 > 1.25 x band 0.00975; n=8 third 3 K8 0.05648 > 1.25 x band 0.01682; n=8 third 3 K16 0.07232 > 1.25 x band 0.02397; n=8 third 3 K64 0.08231 > 1.25 x band 0.05274
