@@ -1101,6 +1101,25 @@ found from inside by composing until home returns. Counted in scratch on the 348
   R1658), an endless N included, where K is small relative to it whatever K is (R1630). With K at or above N every
   thing could have a place of its own and nothing would be culled; on the page that showed as slots with no thing in
   them. Not ruled. Nothing run; no new number (R1698).
+- **K as the games toolbar has it.** Tom, of the page "Blue to red": "k is all wrong. see the games toolbar". The page
+  had cut the whole strip into K slots, each holding N/K of the things, a quantizer's bins. The games toolbar
+  (`RING_CAUCHY` and `makeRing` in games.html) does another thing, and the page is rebuilt on it: the N buttons share
+  one turn evenly, button k at the turn (k − f)·π/N from the focus f, each laid along the bar by its slope at P times
+  it, with P set so the focus's neighbours stand a pitch apart; a button past the bar's ends is off until the bar is
+  turned to it. K is then the number of buttons the bar shows at once, the bar's width over the pitch, and N is browsed
+  K at a time (his earlier "the toolbar in games does this, k is the number of buttons that are visible", "you browse
+  n, k at a time", "k would only show a portion of the relation space at once"). What the page shows, checked in a
+  browser. With N at 30, 1,000, a million or not given, and room for 3, 7 or 9, the bar shows exactly its room: K is
+  not taken from N (R1730). With N at 12 the things spread toward the ends and fewer show (5 with room for 7, 7 with
+  room for 9). The density of the turn at the bar's ends is 0.41 at N = 12 with room for 9, 0.88 at N = 30 with room
+  for 7 and 0.999879 at N = 1,000: where K is small relative to N the bar holds a short stretch next to the focus,
+  where the density is flat, and the places stand evenly. The first thing stands next to the last (the join, R1704),
+  and with N not given the only way to N is to turn the bar and count until the join comes round (R1607). How it sits
+  with the record: of the two readings left open by R1728 and R1730 this is the stretch of neighbours, not K places
+  spread across the whole. It does not sit with R1675 and R1630 as they stand ("throttled, not truncated", the whole
+  held in K slots at every K, the last slot's far edge the horizon): on the toolbar what is past the bar's ends is not
+  held, it is turned to. Which of the two the series means, or whether both stand as two uses, is his to say. Not
+  ruled. Nothing run in the repo; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
