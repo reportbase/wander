@@ -1370,6 +1370,22 @@ found from inside by composing until home returns. Counted in scratch on the 348
   turn at the pivot is the slope's angle taken four times (the turn's pair halved twice), a drawing of the quarter, and
   the head's own turn from home to the horizon is a quarter; R1732 as drafted (the whole relation space a full turn) is
   not recorded and is to be redrafted. The note's reading, not ruled. Nothing run; no new number (R1698).
+- **The members, full or empty relative to each other** (21 Dec 2026; Tom: "add a second thing which can also be full
+  or empty, but now it is full or empty relative to the first thing. add a third thing, now three things are full our
+  empty relative to each other. the relation space is the set of all possible ways the members can be full or entity
+  relative to each other.") Built one member at a time. One thing full or empty by itself is one freedom, a share from
+  0 to 1, the quarter turn (the last note). A second, full or empty relative to the first, adds a partner and no
+  freedom: the chord a + b = 1, still one share, still the quarter, which is why one thing's fill and the relation of
+  two measured the same. A third adds one freedom: a + b + c = 1, the triangle of R1721, each member full only as the
+  others are empty, a place given by two shares. With n members the relation space is every way n shares stand that
+  total 1, n − 1 freedoms (classically the simplex), and the weight on it is 1/|x|ⁿ per unit, |x| the length of the
+  shares taken as a vector: 1 where one member is full and the rest empty, greatest at the nexus where all are equal (2
+  for two, 3√3 ≈ 5.20 for three). Its total is the share of the whole sphere of n directions that has every direction
+  positive, 2π^(n/2)/Γ(n/2)/2ⁿ (classical), a completion (R1639): π/2 for two, π/2 again for three (the octant, 4π/8),
+  π²/8 ≈ 1.2337 for four, π²/12 ≈ 0.8225 for five (checked by drawing two million places on each, scratch). So "it
+  always sums to pi/2" (R1728) holds for two members and three and not past them; the total depends on how many members
+  there are and is never the read's. Tom's sentence is R1684 said in fills and for any number of members; the note's
+  reading, not ruled. Nothing run in the repo; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
