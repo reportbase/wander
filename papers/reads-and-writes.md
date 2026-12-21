@@ -196,6 +196,10 @@ ways the facing stand relative to each other"; "yes"): §1's definition and its 
 members to the relation space should not matter, the should give the same result"; "Write and run MEM"): the pair's
 read is the same for 2 to 8 members; and a member added keeps the old places as a face, not the old weight there.*
 
+*21 December 2026: MEM carried further (Tom: "yes, fix and update the papers and essays. this helps out thesis
+significantly"): §2's "Configured by the read" says what MEM measures of R1732, and §16's "What counts" names the split
+reproduced. Essay 60 tells it.*
+
 ---
 
 ## Opening
@@ -543,7 +547,10 @@ samples, while one member's being the greatest (1/n), the total and one member's
 configuration's own (MEM run 1). The same holds with the others held in direction (x₃/|x| in thirds, run 2) and fails
 with their share of the whole held (x₃/Σx in thirds, run 1, killed, by up to 10.5 times the band): in directions the
 members are independent of one another, in shares they are not. A reproduction, the classical fact the turn-invariance
-of the even weight on directions; no new number (R1698; `plans/mem-plan.md`).
+of the even weight on directions; no new number (R1698; `plans/mem-plan.md`). It measures the half of R1732 that is not
+true by definition: the read's own result is the same under every count of members while the stage's numbers move on
+the same draws, and the one place the count reaches into a pair is where a whole, the double vantage's, has been put in
+(essay 60).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
 of ln s it is flat at the nexus; in log-odds it is the hyperbolic secant, Jeffreys's prior at twice the scale (R1643);
@@ -2718,19 +2725,17 @@ a whole bit too (R1686).
 ## 16. The thesis met
 
 **What counts.** The thesis is reproduction (R1598; Tom: "Reproducing known dhv results with shv math is the thesis.
-The
-stretch goal is new results, and that now seems more and more likely"): known results of the double vantage got again by
-the
-single vantage's math. New results are not hunted (R1599). The single vantage is the π-free geometry carried into
-physics by
-the Cauchy reimagined as the stage (R1600; Tom: "It's not a small reformulation,  it's the pi free version of
-geometry."),
-beside Wildberger's rational trigonometry (2005), π-free but with no even weight on directions; π-free proofs show it
-exists
-as a structure of its own (R1602). The two are one turn in two charts with one weight, so every chart-free number is
-shared,
-and they part only where a quantity depends on the chart or a completed whole (R1615); their agreement is about the
-mathematics, not the universe (R1652), and a known number reached by the read's route counts by that agreement (R1651).
+The stretch goal is new results, and that now seems more and more likely"): known results of the double vantage got
+again by the single vantage's math. New results are not hunted (R1599). The single vantage is the π-free geometry
+carried into physics by the Cauchy reimagined as the stage (R1600; Tom: "It's not a small reformulation, it's the pi
+free version of geometry."), beside Wildberger's rational trigonometry (2005), π-free but with no even weight on
+directions; π-free proofs show it exists as a structure of its own (R1602). The two are one turn in two charts with one
+weight, so every chart-free number is shared, and they part only where a quantity depends on the chart or a completed
+whole (R1615); their agreement is about the mathematics, not the universe (R1652), and a known number reached by the
+read's route counts by that agreement (R1651). The split between stage and paint is itself reproduced (MEM): a pair's
+nexus and its K equal-weight slots come out the same for 2 to 8 members, within bands sized first, while the
+configuration's own numbers (1/n, the totals) change, the classical fact the turn-invariance of the even weight on
+directions (§2).
 
 **The π-free core, exact.** Tangent addition leaves 1/(1 + s²) unchanged and the small turn leaves only C/(1 + s²) with
 C free; on the plane C(1 + s₁² + s₂²)^(−3/2); only the total fixes C, the one step with π (RCP; "searched for and not

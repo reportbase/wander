@@ -136,3 +136,7 @@ R1732 in `papers/serial-parallel-nowhere.md`. Classical: the simplex; the area o
 places, not of the weight. Where the new member is empty, the triangle's weight along the chord is 1/(a² + b²)^(3/2),
 not the chord's own 1/(a² + b²). What does stay the same, for any number of members, is the read of a pair with the
 others left free (MEM).*
+
+*Erratum, 21 December 2026 (R1733): "Whether a member is a share or a facing is not ruled" was ruled the same day: a
+member is a facing. MEM measured what this essay said is the same under every count: a pair's read, for 2 to 8 members
+(essay 60).*
