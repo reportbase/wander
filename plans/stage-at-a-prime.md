@@ -1053,8 +1053,10 @@ found from inside by composing until home returns. Counted in scratch on the 348
   subset of is that total, a weight and not a count: an equal-weight slot holds π/2K of it (π/16 at K = 8), a read
   after m writes spans π/2K^m, and each of its slots π/2K^(m + 1). The total is a completion (R1639): the slots are
   laid without it, by halving from the nexus and tangent addition, as the page's script does. That N is this total and
-  not a count is read from his three lines together and is not ruled. Classical (nested partitions, digits in base K);
-  nothing run; no new number (R1698).
+  not a count is read from his three lines together and is not ruled. Since ruled, on his yes and in his words (R1727):
+  the relation space is N, whole it always totals π/2, and K, the capacity to read, is a subset of it. Still not ruled:
+  the stretch or the spread, and that the whole is a weight and not a count. Classical (nested partitions, digits in
+  base K); nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
