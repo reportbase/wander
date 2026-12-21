@@ -1093,6 +1093,14 @@ found from inside by composing until home returns. Counted in scratch on the 348
   it of N altogether is his to say. Ruled on his yes (R1730), with his next words, "k is simply the capacity to read":
   N is unknowable to a read, K is not based on N; whether N is unknowable altogether is still not ruled. Nothing run;
   no new number (R1698).
+- **K small relative to N.** Tom, of the page "Blue to red", which had offered ten things under 64 slots: "k should
+  small relative to n." The page now offers no fewer than a thousand things to its 64 slots at most. Read beside R1730
+  the two do not collide. K is not based on N: nothing that lays the slots asks for N. That K is small relative to N is
+  said from outside, by whoever holds both numbers (a writer, the page's maker); a read has no K/N to compare (R1730).
+  It names the case the slots are for: a few places holding however many things there are, N held K at a time (R1675,
+  R1658), an endless N included, where K is small relative to it whatever K is (R1630). With K at or above N every
+  thing could have a place of its own and nothing would be culled; on the page that showed as slots with no thing in
+  them. Not ruled. Nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
