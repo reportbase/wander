@@ -11836,6 +11836,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   two apexes: the exchange s to 1/s fixes s = 1 and s = −1, and a closed loop of slopes reaches a = −b (classical;
   checked in fractions). The tensions with R1630, R1633 and R1648 (the horizon reached) and with R1704, R1707 and R1711
   (the ring closed from inside) are the note's reading, not ruled. No new number (R1698).
+- **The circle is the turn's** (21 Dec 2026; Tom, after R1731: "but you can rotate all the way around at the pivot";
+  `plans/stage-at-a-prime.md` §8). A working note, no ruling. The look turns all the way round at its pivot; the circle
+  is the turn's, not the relation space's. A turn by any pair but (1, 0) leaves no direction where it was (checked in
+  fractions), so the turn has no apex (R1719: only the turn fixes no end), while the exchange inside the look fixes a =
+  b wherever the look faces. The page labels its circle as the turn's. That the turn's circle has no apex because it
+  fixes nothing is the note's reading. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
