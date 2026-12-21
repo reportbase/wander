@@ -11863,6 +11863,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   all b, equal turn equal weight; place to turn rational (u = 1 − 2x, the handover twice), turn to place two halvings
   with roots; behind, the centre jumps from one edge to the other. That the point behind is R1704's join, met as a
   jump, is the note's reading. No new number (R1698).
+- **The current look, a second semicircle** (21 Dec 2026; Tom, of the page: "seems like we need snother semi circle to
+  show the current look"; `plans/stage-at-a-prime.md` §8). A working note, no ruling. Outside the fixed hemisphere, a
+  semicircle turned with the pivot, apex the centre, holding half the relation space about it (a hemisphere half the
+  turn, the turn the whole weight); near an edge it runs on through the point behind, all a meeting all b. That this is
+  R1704's join is the note's reading. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

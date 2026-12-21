@@ -1279,6 +1279,15 @@ found from inside by composing until home returns. Counted in scratch on the 348
   of R1704, met as a jump (R1731's reading of the ring of pointers), and that the relation space is still not on the
   circle, only the centre's run along the hemisphere is laid against it. Nothing run in the repo; no new number
   (R1698).
+- **The current look, a second semicircle.** (21 Dec 2026; Tom, of the page: "seems like we need snother semi circle to
+  show the current look") The page now has, outside the fixed hemisphere of the whole relation space, a second
+  semicircle turned with the pivot, its apex the centre: the look as it stands. A hemisphere is half the turn and the
+  whole turn is the whole weight, so the current look holds half the relation space, a quarter of the weight either
+  side of the centre, laid as equal arcs. Facing the apex it holds b/a from √2 − 1 to √2 + 1 (0.41 to 2.41); turned so
+  the centre is within a quarter of the weight of an edge, it runs on through the point behind, where all a meets all
+  b, and holds a part of the far side too, so the look is joined through that point as the ring of K pointers is
+  (R1704, R1707), while the relation space under it is not (R1731). The note's reading, not ruled: that this is the
+  join. Nothing run in the repo; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
