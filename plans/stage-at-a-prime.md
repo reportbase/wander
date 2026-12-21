@@ -1359,6 +1359,17 @@ found from inside by composing until home returns. Counted in scratch on the 348
   the relation. The note's reading, not ruled; it bears on R1732, drafted and not recorded (the whole relation space a
   full turn at the pivot). R204's "I don't like the term fill levels" said something near it. Nothing run; no new
   number (R1698).
+- **Full or empty by itself is the quarter turn** (21 Dec 2026; Tom: "something can be full or empty all by itself.
+  that equals pi/2 or the quarter turn.", answering whether the demos' full turn is a drawing of the facing) The last
+  note's description, one thing from full to empty with nothing else, has a measure: a quarter turn, π/2 in the slope's
+  angle, R1603's facing. Drawn at V = H (the double vantage's, R1577) a = cos φ runs from 1 to 0 as φ runs from 0 to
+  π/2; on the chord a = 1/(1 + s) runs from 1 to 0 over the same slopes, with no angle. Two anchored relations add no
+  turn to it: a empties as b fills over the one quarter (classically cos and sin, complementary angles), so the whole
+  relation space and one thing's full to empty are the same quarter turn, the relation being the two descriptions run
+  opposite. So a relation is a new word for facing, as Tom said, and the facing is a quarter. Read so, the demos' full
+  turn at the pivot is the slope's angle taken four times (the turn's pair halved twice), a drawing of the quarter, and
+  the head's own turn from home to the horizon is a quarter; R1732 as drafted (the whole relation space a full turn) is
+  not recorded and is to be redrafted. The note's reading, not ruled. Nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
