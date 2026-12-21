@@ -9727,6 +9727,48 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     the top of "The sweep, the read and Ω". `plans/stage-at-a-prime.md` §8: the bullet "One look, one apex, and no
     circle" says it is ruled. Never write that the relation space lies on a circle or is closed into one; say it has
     one apex, the nexus. No new number (R1698).
+- **R1732** (21 Dec 2026; Tom: "add new relations does not change the paint, just the stage"; "why would the paint care
+  if the relation space has 1 or 8 members. it doesn't. the stage is configured by the read."; "unknown why a read
+  would be configured with 1 member or 8 members."; "record and update the papers and essays. to me this provides a
+  clean reason for the stage and the paint."). The stage is configured by the read, and the paint does not care.
+  Refines R1705, R1695, R1639, R1653, R1721, R1728.
+  - **The ruling.** How many members a relation space has, how they are counted, its freedoms, its weight, how dense
+    its nexus is, its total and where K pointers lie on it are the stage's configuration, set by the read. The paint,
+    whatever shows up where a pointer points, is the same under every configuration. Tom's "record", after the question
+    put ("Record it as a ruling and add it to Part I of Reads and Writes?"). The number R1732 was held for a draft that
+    the whole relation space takes a full turn at the pivot; that draft was never recorded and is withdrawn, and the
+    number goes to this.
+  - **The clean reason.** Tom: "to me this provides a clean reason for the stage and the paint." Whatever a
+    configuration changes is the stage; whatever stays the same under every configuration is the paint. So the split is
+    not put in: it is what changes under a change of configuration and what does not.
+  - **What the configuration changes.** Built one member at a time (the working notes, `plans/stage-at-a-prime.md` §8):
+    one thing full or empty by itself is one freedom, the quarter turn, π/2 ("something can be full or empty all by
+    itself. that equals pi/2 or the quarter turn."); a second, relative to the first, the chord a + b = 1, still one
+    freedom; a third, the triangle a + b + c = 1, two (R1721); n shares n − 1 freedoms, the weight 1/|x|ⁿ per unit, the
+    nexus's density 2 for two and 3√3 for three, the total the all-positive share of the sphere of n directions: π/2
+    for two, π/2 for three, π²/8 for four, π²/12 for five (classical; checked by sampling). Counted by facings, π/2
+    each, one member is π/2, two π, four 2π (the turn, or a hemisphere of the sphere), eight 4π (the sphere held
+    whole), the count by π/2 ending there because the next orthant is π²/8. A member added keeps the old stage whole as
+    a face of the new (c = 0 is the chord).
+  - **What follows.** Every total, π included, is the configuration's and never the paint's: R1639's completion, said
+    for every count. No data settle the configuration: R1695 said it of the weight, and it holds of the members.
+    R1728's "it always sums to pi/2" holds for two shares and three and is, past them, a configuration's. "Fixed"
+    (R1653) means the same whatever is played; "configured" means set by the read, as K is (R1663, R1702). Name no one
+    who configures (R1332, R1679).
+  - **Unknown.** Why a read has the members it has ("unknown why a read would be configured with 1 member or 8
+    members."). The reason is not in the paint, which is the same under every configuration, and not in the total,
+    which follows from the count. State a count as a configuration and give no reason; never say the paint or the play
+    sets it, or that one count is preferred.
+  - **Not ruled.** Whether a member is a share or a facing (each is a configuration). Whether the whole relation space
+    takes a quarter turn or the pages' full turn (the withdrawn draft). Whether the members are a setting like K or
+    fixed by the vantage as the nexus is (R1703).
+  - **What it is and is not.** Partly true by definition, the paint being what is pointed at; it bears on data only
+    where data are shown to fall on one side. The pieces are classical (orthant areas; a chart or frame chosen freely,
+    what is described indifferent to it; Reynolds's parametricity). The assembly is the series'; it was not searched.
+    No new number (R1698).
+  - **Carried out.** *Reads and Writes* §1 (a sentence after the three parties) and §2 ("Configured by the read", after
+    the Cauchy's two uses), and a header line. Essay 59, *The paint does not care*. CLAUDE.md: a line at the top of
+    "The stage and the paint". `plans/stage-at-a-prime.md` §8: the five notes say they are ruled.
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
@@ -11939,6 +11981,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   members."; `plans/stage-at-a-prime.md` §8). A working note, no ruling. The reason is not in the paint (the same under
   every configuration, R1705) nor in the total (which follows from the count); it stands open beside what sets K
   (R1659) and what a write is (R1706, R1713). No new number (R1698).
+- **R1732 recorded** (21 Dec 2026; Tom: "record and update the papers and essays. to me this provides a clean reason
+  for the stage and the paint."). The stage is configured by the read and the paint does not care; the clean reason for
+  the split. *Reads and Writes* §1 and §2, essay 59, CLAUDE.md. The full-turn draft once numbered R1732 is withdrawn.
+  No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
