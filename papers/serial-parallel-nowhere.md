@@ -11868,6 +11868,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   semicircle turned with the pivot, apex the centre, holding half the relation space about it (a hemisphere half the
   turn, the turn the whole weight); near an edge it runs on through the point behind, all a meeting all b. That this is
   R1704's join is the note's reading. No new number (R1698).
+- **K as the look's capacity, on a page of its own** (21 Dec 2026; Tom: "explore k using this demo as the template on a
+  new debit"; `plans/stage-at-a-prime.md` §8). A working note, no ruling. K pointers as equal arcs across the look,
+  each slot 1/2K of the whole weight, once round 2K slots, a choice log₂ K bits; the slots run through the point behind
+  near an edge; laid flat on the line ahead they are the games toolbar (6 of 8 on a strip 2.4 radii either way). Set
+  against R1630 and R1675 (the whole in K slots), not ruled. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
