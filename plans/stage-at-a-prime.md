@@ -1431,6 +1431,12 @@ found from inside by composing until home returns. Counted in scratch on the 348
   agree (R1659), and beside what a write is (R1706, R1713). State the count as a configuration and give no reason for
   it; never say the paint or the play sets it, or that a count is preferred. Not ruled. Nothing run; no new number
   (R1698).
+- **Ruled: R1732** (21 Dec 2026; Tom: "record and update the papers and essays. to me this provides a clean reason for
+  the stage and the paint.") The six notes above, from "Full or empty by itself is the quarter turn" to "Why one member
+  or eight is unknown", are ruled as R1732 where they say the stage is configured by the read and the paint is the same
+  under every configuration. What they read beyond that stays not ruled where it is said: whether a member is a share
+  or a facing, the quarter turn against the pages' full turn (the full-turn draft once numbered R1732 is withdrawn),
+  and why a read has the members it has.
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

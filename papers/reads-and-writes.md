@@ -182,6 +182,11 @@ shares the density is mild", §3 "A look and the turn", §6 "One look, and once 
 (https://claude.ai/artifact/S62PxwtRZb7jTYZHNFXazg), made with Claude; the working notes are
 `plans/stage-at-a-prime.md` §8. What the pages read that no ruling has said is marked not ruled where it is said.*
 
+*21 December 2026, R1732: §2 gains "Configured by the read": how many members a relation space has, its weight and its
+total are the stage's configuration, set by the read, and the paint is the same under every one, the clean reason for
+the split (Tom: "record and update the papers and essays. to me this provides a clean reason for the stage and the
+paint."); §1 points to it. Essay 59 tells it.*
+
 ---
 
 ## Opening
@@ -345,7 +350,8 @@ it, and the near field, where a is the greatest, is a third (R220, R221). One ag
 that kind: no place is both its nexus and its median (a greater than b + c holds 0.21635 of the weight). The
 composition and the handover that leave the stage as it was are a pair's alone, so the cycle is still a pair's (§5).
 With n other parties the same, once per party, the near field 1/(n + 1) (R225). Drawn as directions they are the same
-three (§10).
+three (§10). How many members a relation space has, and so its freedoms, its weight and its total, is the stage's
+configuration, set by the read; the paint is the same under every one (§2, R1732).
 
 ## 2. The weight on a relation space
 
@@ -493,6 +499,29 @@ painted, by a paint that stood still as by one that moved. That is as far as the
 that a record is kept, why a draw lands where it does, or that anything in the paint changed, and it commits to no
 number the classical account lacks (R1698). The classical routes are listed as known; the derivation from the thumb was
 searched for and not found stated (`plans/far-end-twice.md`).
+
+**Configured by the read.** Build a relation space one member at a time. One thing full or empty by itself is one
+freedom, a share from 0 to 1, the quarter turn, π/2 in the share's angle. A second thing, full or empty relative to the
+first, adds a partner and no freedom: the chord a + b = 1, still one share. A third adds one: the triangle a + b + c =
+1 (§1). With n members the relation space is every way n shares stand that total 1, n − 1 freedoms (classically the
+simplex). The weight on it is 1/|x|ⁿ per unit, |x| the length of the shares taken as a vector: 1 where one member is
+full and the rest empty, greatest at the nexus where all are equal, 2 for two and 3√3 for three. Its total is the
+all-positive share of the sphere of n directions, 2π^(n/2)/Γ(n/2)/2ⁿ: π/2 for two, π/2 again for three (an octant,
+4π/8), π²/8 for four, π²/12 for five. Counted instead by facings, π/2 each, one is π/2, two π, four 2π, eight 4π, the
+sphere held whole, and the count stops there because the next orthant is π²/8. A member added keeps the old relation
+space whole as a face of the new: where the new member is empty is the old one. All of it, the count and how it is
+counted, the freedoms, the weight, the total and where K pointers lie, is the stage's configuration, set by the read.
+The paint is whatever shows up where a pointer points, and it is the same under every configuration: the paint has no
+reason to care whether the relation space has one member or eight (R1732). That gives the split a clean reason.
+Whatever a configuration changes is the stage, and whatever stays the same under every configuration is the paint. So
+every total, π included, is a configuration's and never the paint's, the completion said for every count (R1639),
+and no data settle the configuration, as none settle the weight (R1695). "The stage is fixed" means the same whatever
+is played; configured means set by the read, as K is (§3). Why a read has the members it has is not known: the reason
+is not in the paint, which is the same under all of them, and not in the total, which follows from the count. Whether a
+member is a share or a facing is itself a configuration, and is not ruled. The statement is partly true by definition,
+the paint being what is pointed at, and bears on data only where data are shown to fall on one side. The pieces are
+classical (the orthants' areas; a chart chosen freely and what is described indifferent to it; parametricity, Reynolds
+1983); the assembly is the series', not searched; no new number (R1698).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
 of ln s it is flat at the nexus; in log-odds it is the hyperbolic secant, Jeffreys's prior at twice the scale (R1643);
