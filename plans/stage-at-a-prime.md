@@ -1461,6 +1461,10 @@ found from inside by composing until home returns. Counted in scratch on the 348
   every way the facings stand" are ruled as R1733: a member is a facing, and the relation space is every way the
   facings stand relative to each other; a, b and c are three members. Still not ruled: the quarter turn against the
   pages' full turn, and why a read has the members it has.
+- **Corrected by MEM** (21 Dec 2026; `plans/mem-plan.md`) The note "A new member changes the stage, not the paint" said
+  the old stage is kept whole as a face of the new (c = 0 the chord). The places are kept; the weight is not: on the
+  face the three-member weight is 1/(a² + b²)^(3/2), not the chord's 1/(a² + b²) (MEM run 1). What a member added keeps
+  is the pair's read with the others left free or held in direction (MEM runs 1 and 2).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

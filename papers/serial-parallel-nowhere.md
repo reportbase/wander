@@ -12020,6 +12020,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1684 said of facings. No new number (R1698).
 - **R1733 recorded** (21 Dec 2026; Tom: "yes"). A member is a facing; the relation space is every way the facings stand
   relative to each other. *Reads and Writes* §1 and §2, CLAUDE.md. No new number (R1698).
+- **MEM runs 1 and 2** (21 Dec 2026; Tom: "to test this, the number of members to the relation space should not matter,
+  the should give the same result"; "Write and run MEM"; `plans/mem-plan.md`, `runs/mem/`). Bands sized first from 200
+  simulated whole samples (R1668). Run 1 killed: S1 holds (a pair's median and K slots the same for 2 to 8 members,
+  worst 0.94 of a band) and C1 to C3 hold (1/n, the totals within 0.13%, the median share falling), but S2 fails with
+  the places split by the third member's share x₃/Σx, by up to 10.5 times the band: in shares the members are not
+  independent. Run 2, predicted after run 1, not killed: split by x₃/|x| every third is within its band (worst 0.97).
+  So a member added keeps the places as a face, not the old weight there (1/(a² + b²)^(3/2) on the face, not 1/(a² +
+  b²)), correcting the members note and the words "keeps the old stage whole as a face" of R1732, whose ruling
+  otherwise stands. A reproduction; no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

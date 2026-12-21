@@ -1,0 +1,8 @@
+n=3  S2' worst of each third, as a share of its band: 0.76, 0.75, 0.77
+n=4  S2' worst of each third, as a share of its band: 0.97, 0.90, 0.62
+n=5  S2' worst of each third, as a share of its band: 0.58, 0.64, 0.87
+n=6  S2' worst of each third, as a share of its band: 0.59, 0.72, 0.55
+n=7  S2' worst of each third, as a share of its band: 0.79, 0.56, 0.73
+n=8  S2' worst of each third, as a share of its band: 0.57, 0.68, 0.72
+Between 1 and 1.25 of a band (reported, not counted): none
+Verdict: not killed
