@@ -9702,6 +9702,31 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     at the top of "The sweep, the read and Ω". `plans/stage-at-a-prime.md` §8: the bullet "N is unknowable, so K is not
     based on it" says it is ruled. Never write that K is a subset, a part or a fraction of N, that K is taken from N or
     that a read has K/N. No new number (R1698).
+- **R1731** (21 Dec 2026; Tom: "the problem that I see is that we can't put the relation space on a circle it requires
+  two apex"; "yes"). The relation space cannot be put on a circle: a circle requires two apexes. Refines R1704, R1711,
+  R1722, R1648.
+  - **The ruling.** Tom's sentence, said of the page, and his yes to the question put ("Should 'the relation space
+    cannot go on a circle; a circle requires two apexes' be recorded as a ruling?"). The relation space cannot be put
+    on a circle. A circle requires two apexes.
+  - **Why two.** The exchange, a and b changing places, is s ↔ 1/s on the share s = b/a, and it leaves unmoved exactly
+    the shares with s² = 1: s = 1, a = b, and s = −1, a = −b. In the relation space a and b are never negative (R240),
+    so only a = b is there, the one nexus (R1722). A closed loop of shares runs past the horizon into the negative ones
+    and meets a = −b, so any circle the relation space is laid on has two places the exchange fixes: the second apex.
+    Classical (an involution of the projective line with a fixed point has two; checked in fractions). On the double
+    vantage's circle drawn on the relation space as a diameter the second apex is a = b met again on the way back past
+    all b, and the round, π, counts the relation space twice (the page "A relation space", kept there as the problem).
+  - **How it sits with the record.** "Circle" is the double vantage's word, closed from outside by a total (R1711); the
+    ruling says the relation space is not closed that way either. The ring of R1704 and R1711, K places joined last to
+    first, is a ring of pointers (R1706, R1707); whether its join, laid on the relation space, is a jump from the
+    horizon to home and not a continuation through a second apex is the working note's reading and not ruled. R1648's
+    two ends not alike, home and the horizon, stand.
+  - **Not ruled.** That the horizon is approached and never reached (said of the page, against R1630, R1633 and R1648's
+    "reached"). How the ring of K pointers stands to the relation space it is laid on. Whether "the join is the
+    horizon" (R1704, *Reads and Writes* §5) is to be reworded.
+  - **Carried out.** *Reads and Writes* §1, after "The exchange": a paragraph, and a header line. CLAUDE.md: a line at
+    the top of "The sweep, the read and Ω". `plans/stage-at-a-prime.md` §8: the bullet "One look, one apex, and no
+    circle" says it is ruled. Never write that the relation space lies on a circle or is closed into one; say it has
+    one apex, the nexus. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
