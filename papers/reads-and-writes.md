@@ -163,6 +163,9 @@ reads "The same density at a prime".*
 *20 December 2026: §2 and §6 say that the relation space, whole, is what N names and that it always totals π/2, K the
 capacity to read being a subset of it (R1727).*
 
+*21 December 2026: the line above is corrected (R1728): the relation space is not N. It is always the same, the slope s
+= b/a through every value, totalling π/2; N is what it points at. §2 and §6 say so.*
+
 ---
 
 ## Opening
@@ -420,8 +423,8 @@ the nexus and the composition of shares (§5), stay rational. The total has two 
 chord, each point a fraction, float64 rounding is reached at 20 Gauss–Legendre points (12 when split at the nexus),
 exact Simpson error falling as m⁻⁶; by the round trip through a hemisphere's arc it is still 0.014 off at 40 points,
 about 1/n (SWD run 1). The result does not change, only the route. The relation space is every way its two parts stand,
-and whole it always totals this one number, whatever the two things are and whatever is laid on them; that whole is
-what N names (R1727; §6).
+the slope s = b/a through every value, and it is always the same: whole it totals this one number, whatever the two
+things are and whatever it points at (R1727, R1728).
 
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
@@ -1114,11 +1117,11 @@ thumb as median or B = A. Only a completed shape held whole, both sizes and N kn
 with the thumb and the map (R1702); N never enters; the cost is the same whatever N; it has the median, the nexus,
 ratios and the bit, and no total, mean, scale or place. The double vantage is the **N relation space**: the whole,
 counted or declared (B = A, with π where N is endless); it has the mean, scale, places and mass, at a cost that grows
-with N or is paid once as a declaration (R1658). The read is the K relation space, the record of writes N. N names the
-relation space whole, every way the two stand, and whole it always totals π/2 (§2); K is the capacity to read, a subset
-of it, an equal-weight slot holding π/2K of the whole (R1727). The contrast is "fixed from K alone, no total" against
-"needs the whole", never small against large. The separation is what is new in the series as an assembly, resting on
-searches already made, and it is a framing, not a new number (R1666).
+with N or is paid once as a declaration (R1658). The read is the K relation space, the record of writes N. The relation
+space itself is not N: it is always the same, the slope s = b/a through every value, totalling π/2 (§2); N is what it
+points at; K is the capacity to read, an equal-weight slot holding π/2K of the whole (R1727, R1728). The contrast is
+"fixed from K alone, no total" against "needs the whole", never small against large. The separation is what is new in
+the series as an assembly, resting on searches already made, and it is a framing, not a new number (R1666).
 
 **B = A and B*.** B = A is declared in every case where amounts are wanted; what is inferred is B*, b's true size. A
 wrong B* costs one factor in amounts, the same on both sides of the nexus and least at the median, and one bridge

@@ -9629,6 +9629,31 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     `plans/stage-at-a-prime.md` §8: the bullet "The relation space is N, K a subset" says it is now ruled. The page
     "Blue to red", an artifact outside the repository, shows the whole as π/2 and a slot's share of it. In our own
     prose "totals", "sums" where quoted. Classical (the arctangent's total); no new number (R1698).
+- **R1728** (21 Dec 2026; Tom: "no, the relation space is always the same. it points to n, but it is not N. it is the
+  slope if we used h and v."). The relation space is always the same; it points to N and is not N; it is the slope.
+  Corrects R1727; refines R1675, R1678, R1603.
+  - **The ruling.** Tom's three sentences, said against R1727 as recorded. The relation space is always the same. It
+    points to N and is not N. It is the slope, v/h in the letters he uses here, s = b/a in the paper's (R1724), through
+    every value.
+  - **What is withdrawn.** R1727's "the relation space is N", that N names the relation space whole, that N is its
+    total, and that K is a subset of the relation space. R1727 took them from Tom's earlier line, "the relation space
+    is N. k would just be a a subset of n.", and from his yes to the question put; this line corrects them. R1727's tie
+    of N to R1685's N relation space goes with them; R1685 stands as it was.
+  - **What stands of R1727.** The relation space is every relation between two things. Whole, it always totals π/2, in
+    every chart (R1603), whatever the two things. K is the capacity to read; an equal-weight slot holds π/2K of the
+    whole. The total is declared, a completion, never a number a read has, and the slots are laid without it (R1639,
+    R1700).
+  - **How it sits with the record.** "Always the same" is the stage's one geometry, the same whatever is played (R1636)
+    and whatever is pointed at (R1705). "It points to n": what is pointed at is the paint (R1705), so N is on the
+    paint's side, as R1675 and R1678 have it (the river; "N is never read, only K"); the open point R1727 left, how two
+    uses of N stand together, is closed, there being one. "It is the slope": R1674's share s = b/a, from 0 without end.
+  - **Not ruled.** How K stands to N now: "k would just be a a subset of n" was said together with the line withdrawn.
+    Whether the K places are a stretch of neighbours or are spread across the whole. How "it points to n", said of the
+    relation space, stands with the pointers being K's (R1706).
+  - **Carried out.** *Reads and Writes*: §2's and §6's sentences reworded, a header line. CLAUDE.md: R1727's line
+    replaced by this ruling's. `plans/stage-at-a-prime.md` §8: the bullet "The relation space is N, K a subset" says it
+    is corrected. R1727's entry above stays as the record. Never write that the relation space is N, that N names it or
+    that N is its total. Classical; no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

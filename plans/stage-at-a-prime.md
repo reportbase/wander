@@ -1055,8 +1055,11 @@ found from inside by composing until home returns. Counted in scratch on the 348
   laid without it, by halving from the nexus and tangent addition, as the page's script does. That N is this total and
   not a count is read from his three lines together and is not ruled. Since ruled, on his yes and in his words (R1727):
   the relation space is N, whole it always totals π/2, and K, the capacity to read, is a subset of it. Still not ruled:
-  the stretch or the spread, and that the whole is a weight and not a count. Classical (nested partitions, digits in
-  base K); nothing run; no new number (R1698).
+  the stretch or the spread, and that the whole is a weight and not a count. Corrected the next day (R1728; Tom: "no,
+  the relation space is always the same. it points to n, but it is not N. it is the slope if we used h and v."): the
+  relation space is not N. It is always the same, the slope through every value, and N is what it points to; what
+  stands is the total π/2 and K as the capacity to read. The bullet's title and its reading of N as the total are
+  superseded. Classical (nested partitions, digits in base K); nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
