@@ -9750,6 +9750,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     each, one member is π/2, two π, four 2π (the turn, or a hemisphere of the sphere), eight 4π (the sphere held
     whole), the count by π/2 ending there because the next orthant is π²/8. A member added keeps the old stage whole as
     a face of the new (c = 0 is the chord).
+  - **Corrected by MEM** (21 Dec 2026; Tom: "yes, fix and update the papers and essays. this helps out thesis
+    significantly"). The last sentence of the item above holds of the places, not the weight: on the face c = 0 the
+    three-member weight is 1/(a² + b²)^(3/2), not the chord's 1/(a² + b²) (MEM run 1). What is the same under every
+    count is the read of a pair with the others left free or held in direction (MEM runs 1 and 2, n = 2 to 8); with
+    their share of the whole held it is not. The ruling otherwise stands, and its half that is not true by definition
+    is measured (`plans/mem-plan.md`, essay 60).
   - **What follows.** Every total, π included, is the configuration's and never the paint's: R1639's completion, said
     for every count. No data settle the configuration: R1695 said it of the weight, and it holds of the members.
     R1728's "it always sums to pi/2" holds for two shares and three and is, past them, a configuration's. "Fixed"
@@ -12029,6 +12035,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   So a member added keeps the places as a face, not the old weight there (1/(a² + b²)^(3/2) on the face, not 1/(a² +
   b²)), correcting the members note and the words "keeps the old stage whole as a face" of R1732, whose ruling
   otherwise stands. A reproduction; no new number (R1698).
+- **MEM carried into the papers and essays** (21 Dec 2026; Tom: "yes, fix and update the papers and essays. this helps
+  out thesis significantly"). CLAUDE.md's R1732 line corrected and measured; R1732 a "Corrected by MEM" sub-bullet;
+  *Reads and Writes* §2 and §16 and a header line; essay 60, "The same read, any number: what MEM taught"; essay 59's
+  erratum extended. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
