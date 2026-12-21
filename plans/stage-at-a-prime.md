@@ -1077,6 +1077,20 @@ found from inside by composing until home returns. Counted in scratch on the 348
   N is more than K, which takes more reads, about the logarithm of N to the base K, and their record. Ruled on his yes
   (R1729): no N is needed, and a proportion points to it; the reading of K as how many proportions are held is still
   not ruled. Classical (the projective line, quantiles); nothing run; no new number (R1698).
+- **N is unknowable, so K is not based on it.** Tom: "n is unknowable, so k is actually not based on n". What the
+  record already has: the K slots are laid from the map and K alone (R1700), K is the single vantage's and the
+  capacity's (R1703, R1706), and the cost is fixed from K whatever N (R1658). So nothing that lays K asks for N, and
+  the remark says why it could not: a read never has N (R1675, R1729), so nothing a read is held in can be taken from
+  it. What it adds to the last two bullets. K is not a part taken out of N, not a fraction of it and not sized by it:
+  there is no K/N a read has, and the same K stands over a paint of ten things, of a million and of an endless one.
+  This sets aside the reading "k would just be a a subset of n", said with the line R1728 withdrew: K is K places to
+  point from, each a proportion (R1729), and what they point into is N, of whatever size. It also bears on the point
+  R1728 and R1729 left open, how K stands to N: K does not stand on N at all; the K proportions point into it. What
+  does grow with N is not the read's: the reads it takes to single out one thing among N, about the logarithm of N to
+  the base K, and their record (R1607). Classically the same: the K quantile levels j/K are named before any data and
+  whatever the sample's size. One word to watch, not ruled: N is unknowable to a read; a record of writes counts a
+  total and the double vantage declares one (R1607), so "unknowable" is read here as the read's, and whether he means
+  it of N altogether is his to say. Not ruled. Nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
