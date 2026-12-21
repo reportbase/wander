@@ -11800,6 +11800,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   a square root for each halving past four places, π a sum, a sign at each pass. That it captures a read is his; which
   standing line each part answers to (R1730, R1706, R1729, R1700, R1707, R1704) is the note's reading. The page has no
   write; the tap into a place is not claimed as one (R1713). No new number (R1698).
+- **One look, one apex, and no circle** (21 Dec 2026; Tom, of the page: "two apex in the relation space is probably
+  wrong, leave the circle to show why it's problematic. the relation side is better visualized as a quarter turn and
+  you can approach the horizon but never reach it ."; "shv is one look from a pivot. it is not panned. the pan comes
+  from rotating at the pivot, and that can be a full circle."; "the problem that I see is that we can't put the
+  relation space on a circle it requires two apex"; `plans/stage-at-a-prime.md` §8). A working note, no ruling. The
+  page is one quarter turn, home toward the horizon, one apex, the horizon approached and never reached; the pan is the
+  whole look turned at the pivot, as far as a full circle, the relation space unchanged by it; the double vantage's
+  circle kept as the problem (it passes all b, has a second apex, counts the relation space twice). Why a circle needs
+  two apexes: the exchange s to 1/s fixes s = 1 and s = −1, and a closed loop of slopes reaches a = −b (classical;
+  checked in fractions). The tensions with R1630, R1633 and R1648 (the horizon reached) and with R1704, R1707 and R1711
+  (the ring closed from inside) are the note's reading, not ruled. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

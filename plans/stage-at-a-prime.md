@@ -1196,6 +1196,28 @@ found from inside by composing until home returns. Counted in scratch on the 348
   it (the wrap; K showing a portion where R1675 and R1630 have the whole held). The page has no write: the tap that
   goes into one place and lays it over the K places again is the nearest thing on it to R1653's kept slot, and is not
   claimed as one (R1706, R1713). Nothing run in the repo; no new number (R1698).
+- **One look, one apex, and no circle.** (21 Dec 2026; Tom, of the page: "two apex in the relation space is probably
+  wrong, leave the circle to show why it's problematic. the relation side is better visualized as a quarter turn and
+  you can approach the horizon but never reach it ."; then "shv is one look from a pivot. it is not panned. the pan
+  comes from rotating at the pivot, and that can be a full circle."; then "the problem that I see is that we can't put
+  the relation space on a circle it requires two apex") The page was rebuilt to it. The relation space is one quarter
+  turn from home, all a, toward the horizon, all b, with one apex, a = b; the horizon's end is open, and going into the
+  last place again and again moves it on toward the horizon (its slope 20, 163, 1,304, 10,430, 41,722 in the check)
+  with some a always left. The look is not panned along: the pan is the whole look turned at the pivot, held as the
+  pair home faces and multiplied, no angle, round a full circle and on, and turning it leaves the relation space and
+  its places as they were. The circle of the double vantage stays on the page as the problem: on the relation space as
+  a diameter it reaches all b and passes it, comes back through a = b a second time, and its round, π, counts the
+  relation space twice. Why a circle needs the second apex, classical and checked in fractions: the exchange, s to 1/s
+  (a and b changing places), leaves unmoved exactly the slopes with s² = 1, that is a = b and a = −b; on the quarter
+  turn, a and b never negative, only a = b is there, but a closed loop of slopes runs past the horizon into a = −b (one
+  relation negative), so any circle the relation space is laid on has two places the exchange fixes (an involution of
+  the projective line has two fixed points). That the relation space cannot go on a circle is his. That this sits
+  against standing lines is the note's reading, not ruled: the horizon reached (R1630, R1633, R1648) against approached
+  and never reached; the ring closed from inside (R1704, R1707, R1711) against no circle, where the note's reading is
+  that the pointers can be joined last to first while the relation space they are laid on is not, the join a jump from
+  the horizon to home and no continuation through a second apex. The earlier notes' ring and "π is the full cycle"
+  describe the page before this; the page now keeps the ring and π only on the circle, as the problem. Nothing run in
+  the repo; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
