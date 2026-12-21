@@ -11849,6 +11849,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   vantage's circle and only that half (R1731). That the look faces the apex is the note's reading; it sits against
   R1719's "the direction faced and the one across it" (home ahead, the horizon at the edge), which would put two
   relation spaces and two apexes in the hemisphere. No new number (R1698).
+- **The turn traces the whole in half a turn** (21 Dec 2026; Tom, of the page: "rotating the pivot should change what
+  part of the relation space your seeing. me guess is that this will trace out the complete relation space";
+  `plans/stage-at-a-prime.md` §8). A working note, no ruling. The page changed: the relation space fixed on the stage,
+  the look a hemisphere turning at the pivot, the place faced b/a = c/(1 + s) for the pair (c, s); half a turn carries
+  the look over every place, the other half faces where the relation space is not and sees none of it (R1731); b/a
+  doublings marked, each about half the arc of the last (Tom: "the relation space is aggressively compressed at the
+  horizons with cauchy"). That the empty half is the second apex's is the note's reading. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
