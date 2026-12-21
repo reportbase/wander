@@ -169,6 +169,9 @@ capacity to read being a subset of it (R1727).*
 *21 December 2026: §6 says that with a relation space no N is needed: neither relation is sized, and a proportion
 points into N whatever N is (R1729).*
 
+*21 December 2026: §6 says that N is unknowable to a read, so K is not based on it: K is simply the capacity to read
+(R1730).*
+
 ---
 
 ## Opening
@@ -1125,9 +1128,10 @@ space itself is not N: it is always the same, the slope s = b/a through every va
 points at; K is the capacity to read, an equal-weight slot holding π/2K of the whole (R1727, R1728). No N is needed for
 the pointing: neither relation is sized, the proportion b/a is the same when both are scaled alike, and a proportion
 points into N whatever N is, as a quantile does. N enters only where a proportion is turned into a count, and that step
-is never the read's (R1729). The contrast is "fixed from K alone, no total" against "needs the whole", never small
-against large. The separation is what is new in the series as an assembly, resting on searches already made, and it is
-a framing, not a new number (R1666).
+is never the read's (R1729). N is unknowable to a read, so K is not based on it: K is simply the capacity to read, not
+a part of N and not sized by it, the same K over a paint of any size (R1730). The contrast is "fixed from K alone, no
+total" against "needs the whole", never small against large. The separation is what is new in the series as an
+assembly, resting on searches already made, and it is a framing, not a new number (R1666).
 
 **B = A and B*.** B = A is declared in every case where amounts are wanted; what is inferred is B*, b's true size. A
 wrong B* costs one factor in amounts, the same on both sides of the nexus and least at the median, and one bridge
