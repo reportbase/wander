@@ -11792,6 +11792,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   total over the whole line of slopes; a line's direction returning after a half turn; the tangent's period); the
   reading his, not searched. The closing takes no π; the number is still a total (R1639). Not ruled: whether the full
   cycle is the read–write cycle. No new number (R1698).
+- **The page captures what a read is** (21 Dec 2026; Tom, of the page: "how is the math, it should be simple and
+  clean"; "so if you can make it clean as possible"; "there is alot going on in this demo, it captures what a read is
+  very well"; `plans/stage-at-a-prime.md` §8). A working note, no ruling. The page states the math in four whole-number
+  lines (a place a pair up to scale; one step (a, b) to (a − b, a + b); two steps one pass; four the full cycle),
+  labels its strip with the pairs the step gives and uses no angle and no π in its own arithmetic; unclean and said so:
+  a square root for each halving past four places, π a sum, a sign at each pass. That it captures a read is his; which
+  standing line each part answers to (R1730, R1706, R1729, R1700, R1707, R1704) is the note's reading. The page has no
+  write; the tap into a place is not claimed as one (R1713). No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
