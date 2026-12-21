@@ -11629,6 +11629,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   among K^(m + 1), placed by m digits in base K. Checked in scratch at K = 8, slots 0, 3 and 7, to 1.2·10⁻¹⁵. Not
   ruled: which Tom means, and that N is the relation space's and not the paint's (a new ruling if so). Nothing run; no
   new number (R1698).
+- **The whole is π/2** (20 Dec 2026; Tom: "the relation space should be pi/2"; `plans/stage-at-a-prime.md` §8). Added
+  to the bullet "The relation space is N, K a subset": R1603's total, π/2 in every chart, is the whole K is a subset
+  of, a weight and not a count; an equal-weight slot holds π/2K of it, a read after m writes spans π/2K^m. The slots
+  are laid without the total (R1639). That N is this total is read from Tom's three lines together and is not ruled. A
+  working note, no ruling; nothing run; no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
