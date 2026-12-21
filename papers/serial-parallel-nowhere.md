@@ -11749,6 +11749,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   to single out one thing, about the logarithm of N to the base K, and their record) is not the read's. "Unknowable" is
   read as the read's (a record counts a total, the double vantage declares one, R1607): not ruled. Nothing run; no new
   number (R1698).
+- **K small relative to N** (21 Dec 2026; Tom, of the page "Blue to red": "k should small relative to n.";
+  `plans/stage-at-a-prime.md` §8). A working note, no ruling. The page had offered ten things under 64 slots and now
+  offers no fewer than a thousand. Beside R1730: K is not based on N (nothing that lays the slots asks for it), and
+  that K is small relative to N is said from outside, by whoever holds both numbers, a read having no K/N; it names the
+  case the slots are for, N held K at a time (R1675, R1658). Not ruled. Nothing run; no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
