@@ -174,6 +174,14 @@ points into N whatever N is (R1729).*
 
 *21 December 2026: §1 says that the relation space cannot be put on a circle: a circle requires two apexes (R1731).*
 
+*21 December 2026: what three pages showed is written in (Tom: "update the read write papers and essays with what we
+learned in these demos.. you can reference them in the papers if it's help ful."): §1 gains "Laid straight", §2 "On
+shares the density is mild", §3 "A look and the turn", §6 "One look, and once round" and "Swap what is pointed at", and
+§14 "The cut shot on the chord". The pages are *A relation space* (https://claude.ai/artifact/29PMqCQ5p7QusswrCNgUw4),
+*K, the capacity to read* (https://claude.ai/artifact/Egc2ZchykWHw7B16XmCN3B) and *K on a straight relation space*
+(https://claude.ai/artifact/S62PxwtRZb7jTYZHNFXazg), made with Claude; the working notes are
+`plans/stage-at-a-prime.md` §8. What the pages read that no ruling has said is marked not ruled where it is said.*
+
 ---
 
 ## Opening
@@ -265,6 +273,13 @@ twice.
 
 *No size.* Nothing in a relation space is a length, a volume or an amount. How much there is of either party never
 enters; only how a stands to b. A relation is never negative, and its two parts are its only coordinates (R240).
+
+*Laid straight.* Drawn as its own frame, the chord a + b = 1 with b's share standing that far from all a, the relation
+space is even: no place is favoured, which is the definition's symmetry and nothing more. Two things are not in the
+equation. The weight a read lays on it is §2's, the turn's premise. And the anchoring is the test above: two pools with
+a fixed total satisfy a + b = 1 as well, and are buckets (R1689). So a relation space is a + b = 1 for an anchored
+pair, and the nexus follows from the exchange once a and b are named alike. *K on a straight relation space* draws it
+so, the chord through the pivot (the working note's reading, not ruled).
 
 **What it is not.** Three pictures have been tried and each fails in a way that teaches.
 
@@ -487,6 +502,15 @@ exception), a rational multiple of π only at s = 0 and s = 1 (Niven). The ratio
 total; the angle's chart pays a transcendental in the coordinate at every point but home (R1619). Geometry's charts are
 Part II's.
 
+**On shares the density is mild.** Per unit of b's share x the density is 1/(a² + b²): 1 at both ends and 2 at the
+nexus, so K slots of equal weight laid on the chord differ in width by at most 2 to 1 (on the page, 1.13 to 1 with the
+look facing the nexus at K = 8, 1.88 to 1 with it through the join at K = 16). What crowds the ends is the slope, not
+the weight: b/a = 2ⁿ stands at the share 2ⁿ/(1 + 2ⁿ), so the doublings bunch against the ends of any drawing in shares,
+each taking about half the room of the one before. Drawn instead on a semicircle at r·(b² − a², 2ab)/(a² + b²), the
+circle's rational parametrisation (classical), equal arc is equal weight with no angle computed: the arc from home is
+2·arctan(b/a), whose step is 2·ds/(1 + s²). Laying shares evenly round a semicircle would need cos πx at every point,
+the double vantage's price. *A relation space* draws both, the hemisphere and the chord.
+
 **Four ways two parts fill a whole.** The chord, a + b = 1, is how two parts stand end to end, and it is the relation
 space's own frame. Three other forms are set by other ways of standing: the arc, a² + b² = 1, for one thing's two legs
 at a square, geometry's; the square, max(a, b) = 1, capped, a chart and no law's; the exchange, x · 1/x = 1, a ratio and
@@ -514,6 +538,21 @@ in K equal steps at 1/K of the weight each; the Cauchy is the law under which fi
 and it does not resolve infinity: past the last edge, distance is a writer's to count (R1630). K is not set after the
 thumb, nor the thumb after K: the capacity, the thumb and the map come as **one package** (below; R1702). The nexus
 places the read, and K sets how finely it is laid.
+
+**A look and the turn** (the pages' reading, not ruled). *K, the capacity to read* lays the relation space as a fixed
+hemisphere about a pivot and a look as one hemisphere from it. The turn at the pivot, a unit pair (p, q), moves only
+the look's centre, and once round it carries the centre over the whole relation space, equal turn equal weight: from
+the turn, t = q/(1 + p) and u = t/(1 + √(1 + t²)) give b's share (1 − u)/2; back, all in fractions, u = 1 − 2x, t =
+2u/(1 − u²) and the pair ((1 − t²), 2t)/(1 + t²). Facing behind, (−1, 0), there is no centre: halving the turn has two
+answers, and the centre goes from all a to all b there, the join (R1704). The look holds half the relation space about
+its centre, laid as K equal arcs, so a slot is 1/K of the look and 1/2K of the whole, once round the turn is 2K slots,
+and one slot among K is log₂ K bits. A turn of one slot is the quarter turn (0, 1) halved, (1 + p, q) made a unit, once
+for each doubling of K: a root a halving, no angle. Near an edge the look's slots run through the join. Laid flat on
+the line ahead, slot j meets it at the slope of its turn from straight ahead, which is the games toolbar's layout: on a
+strip 2.4 radii either way 2 of 2, 2 of 4, 6 of 8, 12 of 16, 24 of 32 and 48 of 64 slots fall. This stands against the
+paragraph above, which puts the whole relation space in K slots (R1630, R1675): on the pages the whole takes two looks.
+The factor of two is the drawing's choice, the inner hemisphere holding the whole in a half turn and the turn needing a
+whole one, and which is the read's is Tom's to say.
 
 **N is never read, only K.** N, how much there is or how many things lie out there, never enters a read. The slots,
 their edges and their reach follow from K alone, and a read costs the same whatever N (R1658, R1675). N comes in by
@@ -1187,6 +1226,25 @@ count or total over the whole. Among the primes the rings' share of places on no
 turns of the rings and stands off it otherwise, by a ratio that tends to 2e^(−γ) = 1.1229 where every ring to the root
 of the row is in play (classical; Mertens). A known number reached by the read's route still counts by that agreement,
 never by the single vantage beating the double (R1651).
+
+**One look, and once round** (the pages' reading, not ruled). One look from the pivot is the single vantage: K
+pointers, each pointing at whatever is there, nothing kept from one look to the next. *K on a straight relation space*
+can also turn the pivot once round, a slot at a time, and store what the centre found at each step: 2K finds, evenly in
+weight (at K = 8, from 50 : 50 toward all a, through one join, and back from all b), the turn ending where it began.
+That is a record of the whole at the slots' resolution, counted find by find, with no π and nothing declared (R1607).
+R1667 names the record of many writes, counted, a third way to the whole beside the double vantage, which joins every
+read into one sphere by declaring the whole at once, every point and π at the total; on the page it is the turn's
+dotted circle, closed behind where the turn crosses the join (R1711, R1731). The two typically agree and need not
+(R1710). Whether the double vantage is the full turn and its record (Tom: "the dhv would be the full rotation and
+storing what we found at each point") or the declared circle the record approaches is not ruled.
+
+**Swap what is pointed at.** On the same page the paint can be swapped: the colours, a continuum with no count; ten
+fruit laid along the chord; or a million things numbered. The pointers, the slots, the turn, the join and the record do
+not change, since they are laid from the map and K alone; only what shows up at each pointer does, and a record made
+over one paint reads over another unchanged in its places (checked on the page: the sixteen stored places identical
+before and after each swap). A proportion points into a paint of any size (R1729). Singling out one thing among N takes
+about log of N to the base K reads, 2 for ten at K = 8, 7 for a million, 4 for a million at K = 64, and that count is
+the record's, never the read's (R1730). What is swapped is the paint: the relation space is the same in each (R1728).
 
 ---
 
@@ -2072,6 +2130,18 @@ and 9). Contact is the chord's sum, not the arc's squares (R1325): the two agree
 corner, (½, ½) against (1/√2, 1/√2); the sum joins two parties' readings, stays a sum in every dimension, and needs no
 root. In space whether two balls touch is one sum on one line; where the contact points takes legs, one slope in the
 plane and two in space; an engine holding positions compares d² with (r_A + r_B)², the frame's (R1326).
+
+**The cut shot on the chord.** The engine holds a direction as a pair, along and across, with along² + across² = 1
+(R1604); squared, a = along² and b = across², it lies on the chord, and along and across are anchored, an axis and the
+axis across it (R1689). A cut shot reads it off. Between two equal balls with no spin and nothing lost, the cue ball
+comes in as the pair (√a, √b) about the line of centres; the object ball leaves along it with speed √a and the cue ball
+across it with √b, at right angles, sharing the energy as a and b (classically the 90° rule; in the engine near it,
+since E_BALL < 1). A full hit is all a, the cue ball stopping; a graze is all b; and the energy is shared equally at
+the nexus, a cut of slope 1, 45° (a half-ball hit is a 30° cut, 3/4 to 1/4). The engine's own cut slope, across over
+along, is √(b/a). The split of speed on a full hit, (1 + e)/2 to the object ball and (1 − e)/2 kept by the cue ball,
+also sums to 1, but that 1 is a total kept between two balls: buckets. The three pages draw the cut from the centre the
+turn puts on the relation space, with each of the K places or pointers a cut as well, K cuts held at once on the
+energy's chord. No new number (R1698).
 
 **Audited** (ENG). Every arithmetic call counted over 60 shots: contact, push direction and mass ratio use no angle and
 no
