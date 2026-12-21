@@ -1047,7 +1047,13 @@ found from inside by composing until home returns. Counted in scratch on the 348
   the horizon at its far edge), which is why a read cannot tell which it is (R1707). The toolbar is the stretch: K
   buttons showing of N, turned to the rest. "A portion at once" reads as the stretch. Not ruled: which of the two Tom
   means, and that N is the relation space's and not the paint's, which would be a new ruling refining R1675 and R1678;
-  no ruling is changed here. The page "Blue to red" draws the spread. Classical (nested partitions, digits in base K);
+  no ruling is changed here. The page "Blue to red" draws the spread. Tom, next: "the relation space should be pi/2".
+  That is R1603, his own ruling: the whole relation space, from all a to all b, totals π/2, the same in every chart (on
+  the chord the area under 1/(a² + b²), 1.5708 by the page's sum). Read with the lines above, the whole that K is a
+  subset of is that total, a weight and not a count: an equal-weight slot holds π/2K of it (π/16 at K = 8), a read
+  after m writes spans π/2K^m, and each of its slots π/2K^(m + 1). The total is a completion (R1639): the slots are
+  laid without it, by halving from the nexus and tangent addition, as the page's script does. That N is this total and
+  not a count is read from his three lines together and is not ruled. Classical (nested partitions, digits in base K);
   nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
