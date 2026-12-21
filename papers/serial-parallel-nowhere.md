@@ -11914,6 +11914,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   full to empty is a quarter turn, π/2 in the slope's angle (R1603's facing); a relation of two anchored ones runs both
   over the same quarter, a emptying as b fills, so the whole relation space is a quarter and the demos' full turn is a
   drawing of it (the slope's angle taken four times). R1732 as drafted is not recorded. No new number (R1698).
+- **The members, full or empty relative to each other** (21 Dec 2026; Tom: "the relation space is the set of all
+  possible ways the members can be full or entity relative to each other."; `plans/stage-at-a-prime.md` §8). A working
+  note, no ruling. One member alone and two relative to each other are one freedom, the quarter; a third adds one (the
+  triangle, R1721); n members are n − 1 freedoms with weight 1/|x|ⁿ, greatest at the nexus. The total is π/2 for two
+  and for three, π²/8 for four, π²/12 for five (classical, checked by sampling), so R1728's π/2 holds for two and three
+  only. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
