@@ -11895,6 +11895,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   counted (R1607), which R1667 names a third way to the whole beside the double vantage's declared sphere. Not ruled:
   whether the double vantage is the full rotation and its record, or the declared circle the record approaches. No new
   number (R1698).
+- **The papers and essays from three pages** (21 Dec 2026; Tom: "update the read write papers and essays with what we
+  learned in these demos.. you can reference them in the papers if it's help ful."). *Reads and Writes* gains §1 "Laid
+  straight", §2 "On shares the density is mild", §3 "A look and the turn", §6 "One look, and once round" and "Swap what
+  is pointed at", and §14 "The cut shot on the chord", with a dated header line linking the pages (*A relation space*,
+  *K, the capacity to read*, *K on a straight relation space*); essay 58, *The cut and the chord*, tells them. What the
+  pages read that no ruling has said is marked not ruled: whether a look holds half the relation space or all of it
+  (against R1630, R1675), the join behind, and which the double vantage is (the full turn and its record, or the
+  declared circle). No ruling, no run, no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
