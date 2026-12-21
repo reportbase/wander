@@ -17,7 +17,7 @@
 
 import { chromium } from 'playwright';
 import { createServer } from 'node:http';
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 import { extname, join, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -1861,7 +1861,7 @@ try {
   await page.goto(new URL('index.html', base).href, { waitUntil: 'load' });
   await Promise.all([page.waitForURL(/demos\.html/, { timeout: 15000 }), page.click('#demosOpen')]);
   console.log(`${failures.length === before7 ? 'ok  ' : 'FAIL'} demos.html (${pages.length} pages, ${links.length} links)`);
-  // essays.html: the essays' own page, every page of the site it links to there, thirty essays
+  // essays.html: the essays' own page, every page of the site it links to there, a card for every essay
   const before7e = failures.length;
   await page.goto(new URL('essays.html', base).href, { waitUntil: 'load' });
   const elinks = await page.evaluate(() => ({ cards: document.querySelectorAll('main .card').length,
@@ -1870,7 +1870,9 @@ try {
     const r = await page.request.get(new URL(pth, base).href);
     if (!r.ok()) failures.push(`[essays.html] ${pth} answers ${r.status()}`);
   }
-  if (elinks.cards !== 42) failures.push(`[essays.html] ${elinks.cards} essays, not 42`);
+  // as many cards as numbered essays in papers/essays (21 Dec 2026: a fixed 42 had gone stale at 60)
+  const nEssays = (await readdir(join(ROOT, 'papers', 'essays'))).filter(f => /^\d\d-.*\.md$/.test(f)).length;
+  if (elinks.cards !== nEssays) failures.push(`[essays.html] ${elinks.cards} essays, not ${nEssays}`);
   console.log(`${failures.length === before7e ? 'ok  ' : 'FAIL'} essays.html (${elinks.cards} essays, ${elinks.local.length} links into the site)`);
   // explainers.html: the explainers' page beside it, its links into the site answering
   const before7x = failures.length;
