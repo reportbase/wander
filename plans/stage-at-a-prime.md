@@ -1327,11 +1327,13 @@ found from inside by composing until home returns. Counted in scratch on the 348
   equation both ways. A direction is held as a pair (c, s), along and across, c² + s² = 1 (R1604); squared, a = c² and
   b = s², it lies on the chord, and along and across are anchored, so this is a relation space. A cut shot reads it
   off: the object ball leaves along the line of centres and the cue ball across it, sharing the energy as c² and s², a
-  full hit all a, a graze all b, a half-ball hit the nexus (classically the 90° rule, equal masses and no spin; in the
-  engine near it, since E_BALL < 1). The split of speed on a full hit, (1 + e)/2 to the object ball and (1 − e)/2 kept
-  by the cue ball (`followPred`), also sums to 1, but that 1 is a total kept between two balls, buckets by R1689. In
-  one line: a relation space is a + b = 1 for an anchored pair, and the Cauchy is what a turn lays on it. The note's
-  reading, not ruled. Nothing run; no new number (R1698).
+  full hit all a, a graze all b, the nexus the energy shared equally, along = across, a cut slope of 1 (45°; a
+  half-ball hit is a 30° cut, 3/4 : 1/4) (classically the 90° rule, equal masses and no spin; in the engine near it,
+  since E_BALL < 1). The page "A relation space" draws the cut from the centre the turn puts on the relation space. The
+  split of speed on a full hit, (1 + e)/2 to the object ball and (1 − e)/2 kept by the cue ball (`followPred`), also
+  sums to 1, but that 1 is a total kept between two balls, buckets by R1689. In one line: a relation space is a + b = 1
+  for an anchored pair, and the Cauchy is what a turn lays on it. The note's reading, not ruled. Nothing run; no new
+  number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

@@ -11883,6 +11883,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (the turn's, R1686) and the anchoring (R1689) are not in the equation, the nexus follows from the exchange. In the
   pool engine a direction's pair squared lies on the chord, a relation space (a cut shares its energy as c² and s²);
   the speed split of a full hit sums to 1 between two balls, buckets. No new number (R1698).
+- **The cut shot, on the page** (21 Dec 2026; Tom: "add the cut shot to the relation space demo";
+  `plans/stage-at-a-prime.md` §8). The page "A relation space" draws a cut between two equal balls with no spin from
+  the centre the turn puts on the relation space: the cue ball in as the pair (√a, √b), the object ball out along with
+  speed √a, the cue ball across with √b, the energy's shares a and b on the chord. The note is corrected: the nexus is
+  a cut of slope 1 (45°), not a half-ball hit (30°, 3/4 : 1/4), which the note had said. A working note, no ruling. No
+  new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
