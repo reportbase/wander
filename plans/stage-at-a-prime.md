@@ -1178,6 +1178,24 @@ found from inside by composing until home returns. Counted in scratch on the 348
   R1711), and the number π is still that cycle's weight totalled, a completion (R1639); R1603's π/2 stands as one pass.
   The page says it in a line. Not ruled, and his to say: whether the full cycle is the read–write cycle, and whether
   the pass back is anything but the pass out met in reverse. Nothing run in the repo; no new number (R1698).
+- **The page captures what a read is.** (21 Dec 2026; Tom, of the page: "how is the math, it should be simple and
+  clean"; "so if you can make it clean as possible"; then, of the page so cleaned: "there is alot going on in this
+  demo, it captures what a read is very well") The math as the page now states it, four lines in whole numbers: a place
+  is a pair (a, b), the same place when both are scaled alike; one step is (a, b) to (a − b, a + b); two steps are one
+  pass, (−2b, 2a); four are the full cycle, (−4a, −4b). A step leaves the weight between two places, (a db − b da)/(a²
+  + b²), unchanged (it doubles the top and the bottom), so the four steps weigh the same, one step 1 − 1/3 + 1/5 − …,
+  the cycle π. The strip is labelled with the pairs the step gives, (1, 0), (1, 1), (0, 2), (−2, 2), (−4, 0), and the
+  page's own arithmetic has no angle and no π: positions between places are read off a finer layout by a straight line
+  between neighbours. What stays unclean, said on the page: places finer than the four cost a square root a halving
+  (the only steps that close the ring in fractions are the nexus and the exchange; Niven), π is a sum, and one pass
+  turns one sign. Laying finer places by adding neighbouring pairs (the mediant, whole numbers only) was not taken: the
+  places would not hold equal weight. That the page captures a read is his. Which standing line each part of it answers
+  to is this note's reading: K places and no more (R1730); each a proportion, with no size, pointing at what stands
+  there (R1706, R1729); equal weight a place, laid against the map (R1700); discrete places on a continuous map
+  (R1707); the ring closed from inside (R1704, R1711). Where the page goes past the record stays as the note above has
+  it (the wrap; K showing a portion where R1675 and R1630 have the whole held). The page has no write: the tap that
+  goes into one place and lays it over the K places again is the nearest thing on it to R1653's kept slot, and is not
+  claimed as one (R1706, R1713). Nothing run in the repo; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
