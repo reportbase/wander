@@ -1288,6 +1288,20 @@ found from inside by composing until home returns. Counted in scratch on the 348
   b, and holds a part of the far side too, so the look is joined through that point as the ring of K pointers is
   (R1704, R1707), while the relation space under it is not (R1731). The note's reading, not ruled: that this is the
   join. Nothing run in the repo; no new number (R1698).
+- **K as the look's capacity, on a page of its own.** (21 Dec 2026; Tom: "explore k using this demo as the template on
+  a new debit", after "how do you handle k") A second page, "K, the capacity to read", built from the first, takes K as
+  the current look's: K pointers, equal arcs across the one hemisphere the look is, each pointing at whatever place of
+  the fixed relation space lies under it (R1706). The look holds half the relation space, so a slot holds 1/K of the
+  look and 1/2K of the whole, the same weight wherever the look is turned; once round the turn is 2K slots; one slot
+  among K is log₂ K bits. A turn of one slot is a Kth of the half turn, the quarter turn (0, 1) halved as (1 + c, s)
+  made a unit for each doubling of K, a root a halving. Turned so the centre is within a quarter of the weight of an
+  edge, the look's slots run on through the point behind, all a meeting all b, which falls inside a slot (split) or on
+  an edge between two. Laid flat, each slot's line meets the look's line ahead at the slope of its turn from straight
+  ahead, the middle slots close and the edge ones without end, which is the games toolbar's layout (button k at the
+  turn (k − f)·π/n, set down by its slope): on a strip 2.4 radii either way 2 of 2, 2 of 4, 6 of 8, 12 of 16, 24 of 32
+  and 48 of 64 slots fall. Doubling K halves the slot and adds a bit and leaves the look's half unchanged. Not ruled,
+  and set against R1630 and R1675, which put the whole relation space, home to the horizon, in K slots: here the whole
+  takes two looks, once round the turn. Nothing run in the repo; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
