@@ -11762,6 +11762,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   12 fewer (5 of 7, 7 of 9); the density at the bar's ends 0.41, 0.88 and 0.999879 at N = 12, 30 and 1,000. Of the
   readings R1728 and R1730 left open this is the stretch of neighbours; it does not sit with R1675 and R1630 as they
   stand (the whole held in K slots at every K), and which the series means is not ruled. No new number (R1698).
+- **A true relation space, and why the toolbar is not one** (21 Dec 2026; Tom, of the page rebuilt on the games
+  toolbar: "is this a true relation space?"; "let's create a true relation space, the toolbar is not.";
+  `plans/stage-at-a-prime.md` §8). A working note, no ruling. That the toolbar is not a true relation space is his; the
+  reasons are the note's reading: the bar shows a stretch near all a (its end at the slope (K/2)·tan(π/N), 0.011 at N =
+  1,000 and K = 7), no part of a relation space being one (R1643); its layout asks N and the total (tan(π/N); R1711,
+  R1729, R1730); its slopes run both ways from the focus. The page is rebuilt as one relation space whole, all a to all
+  b, the density over it, K equal-weight places laid from K alone, a marker and the exchange, and what is played
+  switched under a stage that does not move (polarized light, R1693; a row of things, where only turning a proportion
+  into a count takes N). Checked in a browser: each place's weight π/2K to six places at K = 2 to 32. Open: how such
+  places are browsed when more than K things are wanted singly. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
