@@ -9604,6 +9604,31 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     `heat-cube.html` and the dated header lines. Elsewhere: quoted words, this record, earlier lines of CLAUDE.md
     ("equal-heat slots", "the heat map"), the legacy papers (R1725), the plans, the pages and draw's papers and labs,
     where it means the density or the weight. A rewording, no new number (R1698).
+- **R1727** (20 Dec 2026; Tom: "k would only show a portion of the relation space at once."; "the relation space is N.
+  k would just be a a subset of n."; "the relation space should be pi/2"; "yes, the relation space is every relation
+  between to things. it always sums to pi/2. k is reads capacity to read"). The relation space is N; whole, it always
+  totals π/2; K is the capacity to read, a subset of it. Refines R1685, R1675, R1678, R1603.
+  - **The ruling.** Three statements, Tom's. The relation space is every relation between two things (R1673, R1684).
+    Whole, it is what N names, and it always totals π/2. K is the read's capacity to read, and is a subset of N. The
+    fourth line quoted is his yes to the question put: whether to record that N is the relation space's total, π/2, and
+    K a subset of it.
+  - **How it sits with the record.** The total is R1603's, Tom's own ("Pi/2 is total of the vertical horizon relation
+    space with one facing"), the same number in every chart, on the chord the area under 1/(a² + b²) (R1639). "Always":
+    whatever the two things and whatever is laid on them, the total being the map's and never the paint's (R1699,
+    R1705). N as the whole is R1685's N relation space. K as the capacity to read is R1628 and R1706; an equal-weight
+    slot holds π/2K of the whole. Unchanged: the total is declared, a completion, never a number a read has, and the
+    slots are laid without it (R1639, R1700); what counts as a relation space is R1692's.
+  - **What it changes.** R1675 and R1678 give N to the paint (the river; "N is never read, only K"). Here N names the
+    relation space. Those lines keep their words, and how the two uses of N stand together is not ruled.
+  - **Not ruled.** Whether the K places are a stretch of neighbours or are spread across the whole: the first line
+    quoted says a portion at once, the question was put, and the answer given was the total. How a count of things laid
+    on the relation space (a toolbar's buttons) stands to the total. That the whole is a weight and not a count, which
+    is the working note's reading and not Tom's words.
+  - **Carried out.** *Reads and Writes*: a sentence in §2's "The total is a completion", a sentence in §6's "K and N
+    relation spaces", a header line. CLAUDE.md: a line at the top of "The sweep, the read and Ω".
+    `plans/stage-at-a-prime.md` §8: the bullet "The relation space is N, K a subset" says it is now ruled. The page
+    "Blue to red", an artifact outside the repository, shows the whole as π/2 and a slot's share of it. In our own
+    prose "totals", "sums" where quoted. Classical (the arctangent's total); no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

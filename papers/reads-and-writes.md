@@ -160,6 +160,9 @@ amount of it is the weight (equal-weight slots, half the weight each side of the
 thing (R1726). The lines above keep "heat", in the section's title "The same heat at a prime" among them, which now
 reads "The same density at a prime".*
 
+*20 December 2026: §2 and §6 say that the relation space, whole, is what N names and that it always totals π/2, K the
+capacity to read being a subset of it (R1727).*
+
 ---
 
 ## Opening
@@ -411,12 +414,14 @@ The sample median estimates the Cauchy's centre with asymptotic efficiency 8/π�
 
 is a proper integral: both ends are reached, a = 0 is an ordinary end of the chord, and no infinity is declared. Its
 value is the one number that does not depend on the chart, 1.5707963…, which the angle's chart names π/2. Writing the
-decimals does not remove π: evaluating the total is a completion, by a limit or a transcendental call, and that is where
-π enters a relation space, and the only place (R1633, R1639). The read's own operations, the density, its ratios, the
-nexus and the composition of shares (§5), stay rational. The total has two routes and one number: integrated on the
+decimals does not remove π: evaluating the total is a completion, by a limit or a transcendental call, and that is
+where π enters a relation space, and the only place (R1633, R1639). The read's own operations, the density, its ratios,
+the nexus and the composition of shares (§5), stay rational. The total has two routes and one number: integrated on the
 chord, each point a fraction, float64 rounding is reached at 20 Gauss–Legendre points (12 when split at the nexus),
 exact Simpson error falling as m⁻⁶; by the round trip through a hemisphere's arc it is still 0.014 off at 40 points,
-about 1/n (SWD run 1). The result does not change, only the route.
+about 1/n (SWD run 1). The result does not change, only the route. The relation space is every way its two parts stand,
+and whole it always totals this one number, whatever the two things are and whatever is laid on them; that whole is
+what N names (R1727; §6).
 
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
@@ -1109,9 +1114,11 @@ thumb as median or B = A. Only a completed shape held whole, both sizes and N kn
 with the thumb and the map (R1702); N never enters; the cost is the same whatever N; it has the median, the nexus,
 ratios and the bit, and no total, mean, scale or place. The double vantage is the **N relation space**: the whole,
 counted or declared (B = A, with π where N is endless); it has the mean, scale, places and mass, at a cost that grows
-with N or is paid once as a declaration (R1658). The read is the K relation space, the record of writes N. The contrast
-is "fixed from K alone, no total" against "needs the whole", never small against large. The separation is what is new
-in the series as an assembly, resting on searches already made, and it is a framing, not a new number (R1666).
+with N or is paid once as a declaration (R1658). The read is the K relation space, the record of writes N. N names the
+relation space whole, every way the two stand, and whole it always totals π/2 (§2); K is the capacity to read, a subset
+of it, an equal-weight slot holding π/2K of the whole (R1727). The contrast is "fixed from K alone, no total" against
+"needs the whole", never small against large. The separation is what is new in the series as an assembly, resting on
+searches already made, and it is a framing, not a new number (R1666).
 
 **B = A and B*.** B = A is declared in every case where amounts are wanted; what is inferred is B*, b's true size. A
 wrong B* costs one factor in amounts, the same on both sides of the nexus and least at the median, and one bridge
