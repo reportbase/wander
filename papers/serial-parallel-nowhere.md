@@ -11889,6 +11889,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   speed √a, the cue ball across with √b, the energy's shares a and b on the chord. The note is corrected: the nexus is
   a cut of slope 1 (45°), not a half-ball hit (30°, 3/4 : 1/4), which the note had said. A working note, no ruling. No
   new number (R1698).
+- **One demo, both vantages** (21 Dec 2026; Tom: "so this is a demo of both shv and dhv. the dhv would be the full
+  rotation and storing what we found at each point."; `plans/stage-at-a-prime.md` §8). A working note, no ruling. One
+  look is the single vantage; the full turn with what each slot found stored is a record of the whole in 2K finds,
+  counted (R1607), which R1667 names a third way to the whole beside the double vantage's declared sphere. Not ruled:
+  whether the double vantage is the full rotation and its record, or the declared circle the record approaches. No new
+  number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
