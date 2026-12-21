@@ -1074,8 +1074,9 @@ found from inside by composing until home returns. Counted in scratch on the 348
   when the paint is changed. Read this way it also answers the point R1728 left open, how "it points to n" stands with
   the pointers being K's: the relation space gives the proportions, every place there is to point from, and K is how
   many of them are held (R1706). What a proportion does not give: how many things there are, and one thing among N when
-  N is more than K, which takes more reads, about the logarithm of N to the base K, and their record. Not ruled.
-  Classical (the projective line, quantiles); nothing run; no new number (R1698).
+  N is more than K, which takes more reads, about the logarithm of N to the base K, and their record. Ruled on his yes
+  (R1729): no N is needed, and a proportion points to it; the reading of K as how many proportions are held is still
+  not ruled. Classical (the projective line, quantiles); nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

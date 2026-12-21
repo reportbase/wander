@@ -9654,6 +9654,29 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     replaced by this ruling's. `plans/stage-at-a-prime.md` §8: the bullet "The relation space is N, K a subset" says it
     is corrected. R1727's entry above stays as the record. Never write that the relation space is N, that N names it or
     that N is its total. Classical; no new number (R1698).
+- **R1729** (21 Dec 2026; Tom: "think about it, with a relation space, we dont need N. each relation is of unknown
+  size, but with proportion we can point to N"; "yes"). With a relation space no N is needed: each relation is of
+  unknown size, and a proportion points to N. Refines R1728, R1675, R1674, R1706.
+  - **The ruling.** Tom's sentence, and his yes to the question put ("no N is needed, a proportion points to it"). With
+    a relation space N is not needed. Each relation is of unknown size. With proportion N can be pointed to.
+  - **Thought through, as he asked.** Neither relation is sized (R1681), and scaling both by one factor leaves the
+    proportion b/a unchanged, so a place in the relation space is a proportion and nothing else. Classically the
+    projective line: a point is a ratio a : b, the pairs (a, b) and (λa, λb) the same point for every λ (homogeneous
+    coordinates). A proportion is a pointer that needs no N: the same proportion points into a paint of any size, as a
+    quantile does (the median is the proportion ½, R1718), at whatever shows up there (R1706). N would be needed only
+    to turn a proportion into a count, the n-th thing being the proportion times N, and that step is never the read's:
+    it is a count, the record's or the double vantage's (R1607, R1675). The K slot edges are K proportions, laid from
+    the map and K alone (R1700), and point into N whatever N is, an endless one included (R1630).
+  - **How it sits with the record.** It is R1674's "N, how much there is, unknown" and R1675's "N is never read, only
+    K", with the reason given: a proportion needs no N. It gives R1728's "it points to n" its means, proportion.
+  - **What a proportion does not give.** How many things there are; and one thing among N when N is more than K, which
+    takes more reads, about the logarithm of N to the base K, and their record.
+  - **Not ruled.** That the relation space gives the proportions and K is how many of them are held, the working note's
+    reading of the point R1728 left open; how K stands to N.
+  - **Carried out.** *Reads and Writes* §6, "K and N relation spaces": two sentences, and a header line. CLAUDE.md: a
+    line at the top of "The sweep, the read and Ω". `plans/stage-at-a-prime.md` §8: the bullet "No N needed: a
+    proportion points" says it is ruled. Say "points to N" or "points into N" of a proportion; never that a read has,
+    knows, reads or needs N. Classical (the projective line, quantiles); no new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no
