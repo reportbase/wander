@@ -1411,6 +1411,18 @@ found from inside by composing until home returns. Counted in scratch on the 348
   against the demos: they stretch one facing round the whole turn (the turn four times the slope's angle), where the
   orthants put four facings side by side round it, the same 2π carrying one relation space or four. Not ruled; which
   the demos should draw is not settled. Nothing run; no new number (R1698).
+- **The stage is configured by the read** (21 Dec 2026; Tom: "this is paint vs stage distinction. why would the paint
+  care if the relation space has 1 or 8 members. it doesn't. the stage is configured by the read.") The last three
+  notes counted members two ways (a share, a facing) and found totals that change with the count; Tom's answer puts the
+  whole question on the stage's side. How many members, how they are counted, the freedoms, the weight, the total and
+  where K pointers lie are the stage's configuration, set by the read; the paint is whatever shows up where the
+  pointers point and is the same under every configuration (R1705, the stage note above). So which count is right is
+  not asked of the paint and need not be settled for it: each is a configuration a read may have. This sits beside "the
+  stage is fixed, only thing that changes is play" (R1653): fixed there means the same whatever is played, never moved
+  by the paint, and configured here means set by the read, as K is (R1663, K has options; R1702, capacity, thumb and
+  map one package). Say the stage is configured by the read, naming no one who configures it (R1332, R1679). Not ruled:
+  whether the number of members is a setting like K or fixed by the vantage, as the corner is (R1703). The note's
+  reading. Nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
