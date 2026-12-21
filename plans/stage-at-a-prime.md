@@ -1060,6 +1060,22 @@ found from inside by composing until home returns. Counted in scratch on the 348
   relation space is not N. It is always the same, the slope through every value, and N is what it points to; what
   stands is the total π/2 and K as the capacity to read. The bullet's title and its reading of N as the total are
   superseded. Classical (nested partitions, digits in base K); nothing run; no new number (R1698).
+- **No N needed: a proportion points.** Tom: "think about it, with a relation space, we dont need N. each relation is
+  of unknown size, but with proportion we can point to N". Thought through. A relation's size is not given and is not
+  needed (R1681: neither is sized): scale both relations by any one factor and the proportion b/a is unchanged, so a
+  place in the relation space is a proportion and nothing else. Classically this is the projective line: a point is a
+  ratio a : b, the pairs (a, b) and (λa, λb) the same point for every λ (homogeneous coordinates). A proportion is then
+  a pointer that needs no N. The same proportion points into a paint of any size: half way is half way along ten things
+  or a million, as a quantile does (the median is the proportion ½, R1718), and what it points at is whatever shows up
+  there (R1706). N would be needed only to turn the proportion into a count, the n-th thing being the proportion times
+  N, and that step is never the read's: it is a count, the record's or the double vantage's (R1607, R1675). So the K
+  proportions that are the slots' edges, laid from the map and K alone (R1700), point into N whatever N is, an endless
+  one included, whose far end is the last slot's (R1630). This is why the slots on the page "Blue to red" do not move
+  when the paint is changed. Read this way it also answers the point R1728 left open, how "it points to n" stands with
+  the pointers being K's: the relation space gives the proportions, every place there is to point from, and K is how
+  many of them are held (R1706). What a proportion does not give: how many things there are, and one thing among N when
+  N is more than K, which takes more reads, about the logarithm of N to the base K, and their record. Not ruled.
+  Classical (the projective line, quantiles); nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

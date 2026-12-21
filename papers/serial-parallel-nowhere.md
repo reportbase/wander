@@ -11684,6 +11684,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   of, a weight and not a count; an equal-weight slot holds π/2K of it, a read after m writes spans π/2K^m. The slots
   are laid without the total (R1639). That N is this total is read from Tom's three lines together and is not ruled. A
   working note, no ruling; nothing run; no new number (R1698).
+- **No N needed: a proportion points** (21 Dec 2026; Tom: "think about it, with a relation space, we dont need N. each
+  relation is of unknown size, but with proportion we can point to N"; `plans/stage-at-a-prime.md` §8). A working note,
+  no ruling. Neither relation is sized, and scaling both by one factor leaves b/a unchanged, so a place in the relation
+  space is a proportion (classically the projective line, homogeneous coordinates). A proportion points into a paint of
+  any size, as a quantile does; N would be needed only to turn it into a count, which is the record's or the double
+  vantage's step (R1607, R1675). The K slot edges are K proportions and point into N whatever N is. Read this way the
+  point R1728 left open is answered: the relation space gives the proportions, K is how many are held (R1706). A
+  proportion does not give how many things there are. Nothing run; no new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
