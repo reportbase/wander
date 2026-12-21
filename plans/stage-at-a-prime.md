@@ -1446,6 +1446,17 @@ found from inside by composing until home returns. Counted in scratch on the 348
   how many members there are. One tension is left: three relations make three pairs, each with its own nexus (R1721),
   yet the triangle's total is π/2, one facing's, not three. Whether three relations are one member or three is not
   ruled. The note's reading; nothing run; no new number (R1698).
+- **The relation space is every way the facings stand** (21 Dec 2026; Tom: "the relation space is just the set of all
+  possible ways the facing stand relative to each other") Put beside his earlier sentence ("the relation space is the
+  set of all possible ways the members can be full or entity relative to each other") and "a member is just an expanded
+  definition of a facing", the three say one thing: the members are facings, each full or empty, and the relation space
+  is every way they stand relative to each other. That answers the tension of the last note. a, b and c are three
+  facings, three members, and the triangle a + b + c = 1 is every way the three stand relative to each other; its
+  total, π/2, is what that configuration gives, not the sum of three facings' quarter turns. The count n·π/2 (four the
+  turn, eight the sphere) is another configuration, facings laid side by side, each its own quarter, not standing
+  relative to one another. Both are the stage's (R1732), and the paint is the same under either. It is R1684 ("the set
+  of all possible ways two relations stand relative to each other") said of facings and for any number. The note's
+  reading, not ruled. Nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
