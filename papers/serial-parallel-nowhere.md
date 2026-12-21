@@ -11754,6 +11754,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   offers no fewer than a thousand. Beside R1730: K is not based on N (nothing that lays the slots asks for it), and
   that K is small relative to N is said from outside, by whoever holds both numbers, a read having no K/N; it names the
   case the slots are for, N held K at a time (R1675, R1658). Not ruled. Nothing run; no new number (R1698).
+- **K as the games toolbar has it** (21 Dec 2026; Tom, of the page "Blue to red": "k is all wrong. see the games
+  toolbar"; `plans/stage-at-a-prime.md` §8). A working note, no ruling. The page had cut the whole strip into K slots
+  each holding N/K things; the toolbar (`RING_CAUCHY`, `makeRing` in games.html) lays N buttons on one turn by their
+  slopes from the focus and shows the K that fall on the bar, the rest turned to, and the page is rebuilt on it.
+  Checked in a browser: with N at 30, 1,000, a million or not given the bar shows exactly its room (3, 7 or 9); at N =
+  12 fewer (5 of 7, 7 of 9); the density at the bar's ends 0.41, 0.88 and 0.999879 at N = 12, 30 and 1,000. Of the
+  readings R1728 and R1730 left open this is the stretch of neighbours; it does not sit with R1675 and R1630 as they
+  stand (the whole held in K slots at every K), and which the series means is not ruled. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
