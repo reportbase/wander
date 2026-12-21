@@ -1302,6 +1302,18 @@ found from inside by composing until home returns. Counted in scratch on the 348
   and 48 of 64 slots fall. Doubling K halves the slot and adds a bit and leaves the look's half unchanged. Not ruled,
   and set against R1630 and R1675, which put the whole relation space, home to the horizon, in K slots: here the whole
   takes two looks, once round the turn. Nothing run in the repo; no new number (R1698).
+- **The relation space laid straight, the Cauchy in the look.** (21 Dec 2026; Tom: "I'm wondering if the inner
+  hemisphere should be uniform and cauchy used only in the outer circle."; then "yes, try in a new demo.") A third
+  page, "K on a straight relation space", built from the second, lays the relation space as the chord a + b = 1, even
+  in shares, and keeps the Cauchy only in the look: K equal arcs around it, each pointing at the share under it. On the
+  chord a slot's width in shares goes as a² + b², the inverse of the density, so it is widest at the nexus and
+  narrowest at the ends, and never more than 2 : 1 (the density 2 at the nexus against 1 at either end). Measured on
+  the page: the widest slot of the look to the narrowest 1.13 : 1 facing the nexus at K = 8, 1.55 : 1 three slots off
+  it, 1.29, 1.45, 1.61, 1.64 and 1.66 : 1 at K = 2, 4, 16, 32 and 64 with the centre at 65 : 35, and 1.88 : 1 at K = 16
+  with the look through the join. So what crowds the edges is the slope, not the share: the doublings of b/a (1/8, 1/4,
+  1/2, 2, 4, 8) still bunch toward the ends of the straight chord, because b/a = 2ⁿ stands at the share 2ⁿ/(1 + 2ⁿ),
+  and the Cauchy laid on shares is mild. Not ruled: whether the relation space is better drawn straight in shares with
+  the Cauchy only in the look. Nothing run in the repo; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
