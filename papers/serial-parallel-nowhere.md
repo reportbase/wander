@@ -11620,6 +11620,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   chart. Blue to red laid evenly on the chord, 450 to 650 nm, green at the nexus: the eight slots' edges at 483, 509,
   530, 550, 570, 591 and 617 nm. Cautions kept in the note: the example is a spectrum as paint, not blue and red as the
   two relations (R1688), and "mean" holds on the chord only (R1718). Nothing run; no new number (R1698).
+- **The relation space is N, K a subset** (20 Dec 2026; Tom: "k would only show a portion of the relation space at
+  once."; "the relation space is N. k would just be a a subset of n."; `plans/stage-at-a-prime.md` §8). A working note,
+  no ruling. It agrees with R1685 (the whole is the N relation space) and R1707 (a ring of K lies inside every finer
+  ring), and differs in wording from R1675 and R1678 (N the paint's; the whole held at every K). Two exact ways K
+  places are a subset of N: spread (every (N/K)th edge, the whole held coarsely) and a stretch (K neighbouring slots, a
+  window), the stretch being what a read is after a write: slots jK to jK + K − 1 of the K² layout, after m writes K
+  among K^(m + 1), placed by m digits in base K. Checked in scratch at K = 8, slots 0, 3 and 7, to 1.2·10⁻¹⁵. Not
+  ruled: which Tom means, and that N is the relation space's and not the paint's (a new ruling if so). Nothing run; no
+  new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
