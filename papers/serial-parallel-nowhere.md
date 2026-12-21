@@ -11903,6 +11903,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   pages read that no ruling has said is marked not ruled: whether a look holds half the relation space or all of it
   (against R1630, R1675), the join behind, and which the double vantage is (the full turn and its record, or the
   declared circle). No ruling, no run, no new number (R1698).
+- **Empty to full is a description, not a relation** (21 Dec 2026; Tom: "this is a good question. a single relation can
+  be empty to full. the more full it is, the less empty it is. but that is not a relation, it just a description of the
+  situation,"; `plans/stage-at-a-prime.md` §8). A working note, no ruling. One relation's full and empty, x and 1 − x,
+  satisfy a + b = 1 and pass §1's test as written, but are one relation described, not two; R1689's "different"
+  excludes them, so §1's test is necessary and not sufficient. Bears on R1732, drafted and not recorded. No new number
+  (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
