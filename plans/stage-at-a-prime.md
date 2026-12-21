@@ -1314,6 +1314,24 @@ found from inside by composing until home returns. Counted in scratch on the 348
   1/2, 2, 4, 8) still bunch toward the ends of the straight chord, because b/a = 2ⁿ stands at the share 2ⁿ/(1 + 2ⁿ),
   and the Cauchy laid on shares is mild. Not ruled: whether the relation space is better drawn straight in shares with
   the Cauchy only in the look. Nothing run in the repo; no new number (R1698).
+- **The relation space is a + b = 1, for an anchored pair.** (21 Dec 2026; Tom: "yes. so a relation space is just
+  a+b=1"; then "because we use that equation in the pool game engine nice how it all comes together.") As places, yes:
+  every way relation a and relation b stand is one point of a + b = 1, neither negative, more of a less of b with
+  nothing added or taken (R1681); with three, the triangle a + b + c = 1 (R1721); classically a simplex, in ratios the
+  projective line. The equation favours no point, which is why the chord can be drawn even in shares. Two things are
+  not in it. The weight: the Cauchy, 1/(a² + b²), is where equal turns land when relations are composed by tangent
+  addition, and adding instead gives the even weight on the same line (R1686), so the equation is the stage's places
+  and the turn its premise. The anchoring: two pools with a fixed total satisfy a + b = 1 too and are buckets (R1689),
+  so the equation does not say that a and b are anchored and different. The nexus does follow, once a and b are named
+  alike: the exchange mirrors the chord and leaves only a = b unmoved. The pool engine (`pool-engine.js`) uses the
+  equation both ways. A direction is held as a pair (c, s), along and across, c² + s² = 1 (R1604); squared, a = c² and
+  b = s², it lies on the chord, and along and across are anchored, so this is a relation space. A cut shot reads it
+  off: the object ball leaves along the line of centres and the cue ball across it, sharing the energy as c² and s², a
+  full hit all a, a graze all b, a half-ball hit the nexus (classically the 90° rule, equal masses and no spin; in the
+  engine near it, since E_BALL < 1). The split of speed on a full hit, (1 + e)/2 to the object ball and (1 − e)/2 kept
+  by the cue ball (`followPred`), also sums to 1, but that 1 is a total kept between two balls, buckets by R1689. In
+  one line: a relation space is a + b = 1 for an anchored pair, and the Cauchy is what a turn lays on it. The note's
+  reading, not ruled. Nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
