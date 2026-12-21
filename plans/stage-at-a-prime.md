@@ -1218,6 +1218,18 @@ found from inside by composing until home returns. Counted in scratch on the 348
   is not, the join a jump from the horizon to home and no continuation through a second apex. The earlier notes' ring
   and "π is the full cycle" describe the page before this; the page now keeps the ring and π only on the circle, as the
   problem. Nothing run in the repo; no new number (R1698).
+- **The circle is the turn's.** (21 Dec 2026; Tom, after R1731: "but you can rotate all the way around at the pivot")
+  The look can be turned all the way round at its pivot, and that is no circle for the relation space: the circle is
+  the turn's. Turning the look by a pair (c, s), home's direction carried to it, moves every direction unless the pair
+  is (1, 0): the turn by any other pair leaves no direction where it was (checked in fractions on 80 rational
+  directions for turns by (3/5, 4/5), (0, 1) and (5/13, −12/13); the half turn (−1, 0) sends each to its opposite, on
+  its own line). So the turn has no apex: it prefers no facing, as R1719 has it ("of the ways a and b recombine
+  linearly only the turn fixes no end"). The exchange, inside the look, fixes a = b, the one apex, wherever the look
+  faces. The two are kept apart: a full circle of facings, turned through, and the relation space each facing carries,
+  a quarter turn from home toward the horizon with one apex, never laid on a circle (R1731). The page "A relation
+  space" labels its faint circle "the turn at the pivot: all the way round" and says so in its panel. That the full
+  turn is the pan is his (said of the page before R1731); that the turn's circle has no apex because it fixes nothing
+  is the note's reading, not ruled. Nothing run in the repo; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
