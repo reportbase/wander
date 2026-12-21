@@ -11924,6 +11924,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   just the stage"; `plans/stage-at-a-prime.md` §8). A working note, no ruling. The freedoms, the weight, the nexus's
   density and the total change with the members, all the stage's; what the pointers point at is untouched (R1705). The
   old stage stays as a face of the new (c = 0 is the chord). No new number (R1698).
+- **A facing a member, π/2 each, up to eight** (21 Dec 2026; Tom: "a 1 member relation maps the paint to pi/2. a 2
+  member relation maps the paint to Pi. etc to 8 members"; `plans/stage-at-a-prime.md` §8). A working note, no ruling.
+  A member read as a facing: n members map the paint to n·π/2, the orthants (four quadrants, the turn 2π; eight
+  octants, the sphere 4π); it stops at eight because quadrant and octant are both π/2 and the next orthant is π²/8.
+  Counts members otherwise than the members note, and puts four facings round the turn where the demos stretch one. No
+  new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at

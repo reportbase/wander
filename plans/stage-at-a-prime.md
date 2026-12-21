@@ -1395,6 +1395,22 @@ found from inside by composing until home returns. Counted in scratch on the 348
   member added loses no way the others stood and adds the ways they stand with it. It is R1705 again from the stage's
   side: the paint says nothing of the stage, and the stage changed says nothing of the paint. The note's reading, not
   ruled. Nothing run; no new number (R1698).
+- **A facing a member, π/2 each, up to eight** (21 Dec 2026; Tom: "think about it, a 1 member relation maps the paint
+  to pi/2. a 2 member relation maps the paint to Pi. etc to 8 members") Read with a member as a facing (Tom: "a
+  relation is just a new word for facing"), each member is one relation space laid side by side with the others, π/2
+  apiece, so n members map the paint to n·π/2: one π/2, two π, four 2π, eight 4π. Classically these are the orthants,
+  one for each way of choosing the signs: the plane has four quadrants of π/2, the full turn 2π; the sphere has eight
+  octants of π/2 each in solid angle, the whole sphere 4π. Two members, π, are a look's half turn, R1624's hemisphere
+  as two facings and R1731's "round π counts the relation space twice"; four are the turn at the pivot in the plane
+  and, in the same number, a hemisphere of the sphere (2π); eight are the double vantage's sphere held whole. R240
+  already reads the other octants as only facings, since a relation is never negative. Why it stops at eight: a
+  quadrant and an octant are both π/2 (the coincidence the members note found, the total the same for two shares and
+  three), but the next, the sixteen orthants of the sphere in four directions, are π²/8 each, 2π² in all, so the count
+  by π/2 ends with the ordinary sphere (classical, sphere areas). This counts members otherwise than the members note,
+  where a member was a share (a, b, c) and two shares together were one facing; here a member is a facing. It also sits
+  against the demos: they stretch one facing round the whole turn (the turn four times the slope's angle), where the
+  orthants put four facings side by side round it, the same 2π carrying one relation space or four. Not ruled; which
+  the demos should draw is not settled. Nothing run; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
