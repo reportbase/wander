@@ -1211,13 +1211,13 @@ found from inside by composing until home returns. Counted in scratch on the 348
   (a and b changing places), leaves unmoved exactly the slopes with s² = 1, that is a = b and a = −b; on the quarter
   turn, a and b never negative, only a = b is there, but a closed loop of slopes runs past the horizon into a = −b (one
   relation negative), so any circle the relation space is laid on has two places the exchange fixes (an involution of
-  the projective line has two fixed points). That the relation space cannot go on a circle is his. That this sits
-  against standing lines is the note's reading, not ruled: the horizon reached (R1630, R1633, R1648) against approached
-  and never reached; the ring closed from inside (R1704, R1707, R1711) against no circle, where the note's reading is
-  that the pointers can be joined last to first while the relation space they are laid on is not, the join a jump from
-  the horizon to home and no continuation through a second apex. The earlier notes' ring and "π is the full cycle"
-  describe the page before this; the page now keeps the ring and π only on the circle, as the problem. Nothing run in
-  the repo; no new number (R1698).
+  the projective line has two fixed points). That the relation space cannot go on a circle is his, ruled on his yes
+  (R1731). That this sits against standing lines is the note's reading, not ruled: the horizon reached (R1630, R1633,
+  R1648) against approached and never reached; the ring closed from inside (R1704, R1707, R1711) against no circle,
+  where the note's reading is that the pointers can be joined last to first while the relation space they are laid on
+  is not, the join a jump from the horizon to home and no continuation through a second apex. The earlier notes' ring
+  and "π is the full cycle" describe the page before this; the page now keeps the ring and π only on the circle, as the
+  problem. Nothing run in the repo; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number

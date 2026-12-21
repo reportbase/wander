@@ -172,6 +172,8 @@ points into N whatever N is (R1729).*
 *21 December 2026: §6 says that N is unknowable to a read, so K is not based on it: K is simply the capacity to read
 (R1730).*
 
+*21 December 2026: §1 says that the relation space cannot be put on a circle: a circle requires two apexes (R1731).*
+
 ---
 
 ## Opening
@@ -253,6 +255,13 @@ the same things (R1720, R1722, R1724).
 is. Written as the share s = b/a, which runs from 0 at home without end toward the horizon, the exchange is s ↔ 1/s, and
 the nexus is its one fixed point, s = 1. Because the exchange is a symmetry of the definition, neither end is
 preferred: which end is called home is a choice of chart.
+
+*No circle.* The relation space cannot be put on a circle: a circle requires two apexes (R1731). The exchange leaves
+unmoved exactly the shares with s² = 1, s = 1 and s = −1; with a and b never negative only a = b is here, the one
+nexus. A closed loop of shares runs past the horizon into the negative ones and meets a = −b, a second place the
+exchange fixes (classically, an involution of the projective line with a fixed point has two). A circle drawn on the
+relation space as a diameter meets a = b again on its way back past all b, and its round counts the relation space
+twice.
 
 *No size.* Nothing in a relation space is a length, a volume or an amount. How much there is of either party never
 enters; only how a stands to b. A relation is never negative, and its two parts are its only coordinates (R240).
