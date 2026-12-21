@@ -9677,6 +9677,31 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
     line at the top of "The sweep, the read and Ω". `plans/stage-at-a-prime.md` §8: the bullet "No N needed: a
     proportion points" says it is ruled. Say "points to N" or "points into N" of a proportion; never that a read has,
     knows, reads or needs N. Classical (the projective line, quantiles); no new number (R1698).
+- **R1730** (21 Dec 2026; Tom: "n is unknowable, so k is actually not based on n"; "yes"; "k is simply the capacity to
+  read"). N is unknowable to a read, so K is not based on N; K is simply the capacity to read. Refines R1729, R1728,
+  R1700, R1675.
+  - **The ruling.** Tom's first sentence, his yes to the question put ("N is unknowable to a read and K is not based on
+    N"), and his second sentence, said as the ruling was being written. N is unknowable to a read. K is not based on N.
+    K is simply the capacity to read.
+  - **How it sits with the record.** The K slots are laid from the map and K alone (R1700), K is the single vantage's
+    and the capacity's (R1703, R1706), the cost is fixed from K whatever N (R1658), and a read never has N (R1675,
+    R1729). The ruling gives the reason N could not come in: nothing a read is held in can be taken from what a read
+    never has. "K is the capacity to read" is R1728's ("k is reads capacity to read") and R1628's; "simply" says it is
+    nothing more.
+  - **What it settles.** K is not a part taken out of N, not a fraction of it and not sized by it; there is no K/N a
+    read has; the same K stands over a paint of ten things, a million or an endless one. "k would just be a a subset of
+    n", said with the line R1728 withdrew, is set aside. Of the point R1728 and R1729 left open, how K stands to N: K
+    does not stand on N; the K proportions point into it (R1729).
+  - **What grows with N.** The reads it takes to single out one thing among N, about the logarithm of N to the base K,
+    and their record (R1607): not the read's. Classically the K quantile levels j/K are named before any data and
+    whatever the sample's size.
+  - **Not ruled.** Whether N is unknowable altogether: the yes was to "unknowable to a read", and a record of writes
+    counts a total and the double vantage declares one (R1607). Whether the K places are a stretch of neighbours or
+    spread across the whole. That the relation space gives the proportions and K is how many are held.
+  - **Carried out.** *Reads and Writes* §6, "K and N relation spaces": a sentence, and a header line. CLAUDE.md: a line
+    at the top of "The sweep, the read and Ω". `plans/stage-at-a-prime.md` §8: the bullet "N is unknowable, so K is not
+    based on it" says it is ruled. Never write that K is a subset, a part or a fraction of N, that K is taken from N or
+    that a read has K/N. No new number (R1698).
 - **PBY run 1** (16 Dec 2026; Tom: "Let's the put the parallax to work organizing bytes."; `plans/pby-plan.md`,
   `runs/pby/pby.py`, `run1.txt`). None killed. BYS's parallax carried on byte after byte as an index: 24 reads a
   slope, each corner the middle in heat of the slot kept, from the slot's edges and their roots, one root a read, no

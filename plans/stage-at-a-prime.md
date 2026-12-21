@@ -1090,7 +1090,9 @@ found from inside by composing until home returns. Counted in scratch on the 348
   the base K, and their record (R1607). Classically the same: the K quantile levels j/K are named before any data and
   whatever the sample's size. One word to watch, not ruled: N is unknowable to a read; a record of writes counts a
   total and the double vantage declares one (R1607), so "unknowable" is read here as the read's, and whether he means
-  it of N altogether is his to say. Not ruled. Nothing run; no new number (R1698).
+  it of N altogether is his to say. Ruled on his yes (R1730), with his next words, "k is simply the capacity to read":
+  N is unknowable to a read, K is not based on N; whether N is unknowable altogether is still not ruled. Nothing run;
+  no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
