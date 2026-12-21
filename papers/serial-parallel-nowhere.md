@@ -11772,6 +11772,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   switched under a stage that does not move (polarized light, R1693; a row of things, where only turning a proportion
   into a count takes N). Checked in a browser: each place's weight π/2K to six places at K = 2 to 32. Open: how such
   places are browsed when more than K things are wanted singly. No new number (R1698).
+- **A page that feels like a relation space** (21 Dec 2026; Tom, of four versions of the page in turn: "k is wrong
+  again"; "in don't follow. the entire point of this demo is relation space."; "it does not seem like a relation space.
+  iits the full color spectrum not blue and red and it does not wrap around"; "this feels like a relation space";
+  `plans/stage-at-a-prime.md` §8). A working note, no ruling. Turned down: K places over the whole with a row of N laid
+  on by proportion; a row slid through a fixed stage; the whole with K showing a portion, as a spectrum with two ends.
+  Accepted as feeling like one: only a and b (blue and red, a place its own mix), every way they stand from all a to
+  all b and round again to all a, a ring turned without end, K places showing a portion, each a proportion that stays
+  its own, closer and wider halving and doubling the portion, the places laid by halving from the nexus and tangent
+  addition with no N. Two of the reasons the note before gave for the toolbar not being one (a stretch only; slopes
+  both ways) are withdrawn. Not ruled: that a relation space wraps (R1704, R1648), that K shows a portion (R1675,
+  R1630, R1643), and which wrap. No new number (R1698).
 - **BKT plan** (18 Dec 2026; Tom: "yes, plan the buckets test"; `plans/bkt-plan.md`, `runs/bkt/bands.py`). "Find the z"
   put where it should fail. B1, buckets: K1 over M2 at one station (Seattle, Los Angeles), predicted the ratio of two
   independent sines (|s|/median quartiles 0.5906, 1.6946), not the turn's (0.4142, 2.4142). B2, one turn seen twice: M2 at
