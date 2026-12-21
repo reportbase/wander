@@ -1230,6 +1230,22 @@ found from inside by composing until home returns. Counted in scratch on the 348
   space" labels its faint circle "the turn at the pivot: all the way round" and says so in its panel. That the full
   turn is the pan is his (said of the page before R1731); that the turn's circle has no apex because it fixes nothing
   is the note's reading, not ruled. Nothing run in the repo; no new number (R1698).
+- **The look sees one hemisphere.** (21 Dec 2026; Tom, of the page: "your showing the full relation space in a quarter
+  turn. the look can see 1 hemisphere") The page was redrawn to the note's reading of it: the look from the pivot is
+  one hemisphere, it faces the apex, a = b, and the relation space runs right across it, all a at one edge and all b at
+  the other, neither edge reached. A place with b's share x stands in the look at (b² − a², 2ab)/(a² + b²) of the
+  radius, whole numbers and a division: twice the turn of the quarter turn it replaces, so places of equal weight are
+  still equal arcs, now across the half turn. A place's line from the pivot meets the line ahead, touching the look at
+  the apex, at (b² − a²)/2ab of the radius, which grows without end toward either edge; the edges' own lines run beside
+  it and never meet it, so both ends are approached and never reached (on the page the first place goes in toward all
+  a, 83.4 : 16.6 to 99.962 : 0.038, as the last goes toward all b). The hemisphere is the top half of the double
+  vantage's circle on the relation space as a diameter, and only that half: the half that would close it is what brings
+  the second apex (R1731). The turn at the pivot, all the way round, is unchanged. The quarter turn put the whole
+  relation space in a quarter of what the look sees; the hemisphere fills it. Not ruled, and the note's reading: that
+  the look faces the apex. It sits against R1719's words, "one hemisphere faced has a home and a horizon: the direction
+  faced and the one across it", which put home ahead and the horizon at the edge, so a quarter turn each side; read so,
+  the hemisphere would hold two relation spaces back to back and two apexes. Which he means is his to say. Nothing run
+  in the repo; no new number (R1698).
 - **What it does not do.** It does not say which K anything has on the line: K there is as free as it was (R1661). It
   names no corner and no thumb on a ring of remainders, where no slot is nearer than another and the slots are equal
   with no map: what the package of R1702 is there is not worked. It is classical throughout and gives no new number
